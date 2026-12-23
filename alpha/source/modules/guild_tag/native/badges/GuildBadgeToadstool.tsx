@@ -1,12 +1,12 @@
-// Module ID: 15720
-// Function ID: 15721
+// Module ID: 15837
+// Function ID: 15838
 // Name: GuildBadgeToadstool
-// Dependencies: [19, 21, 15716, 8176, 2]
+// Dependencies: [19, 21, 15833, 8274, 2]
 // Exports: GuildBadgeToadstool
 
-// Module 15720 (GuildBadgeToadstool)
-import inlineStyles from "inlineStyles" /* 8176 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15716 */;
+// Module 15837 (GuildBadgeToadstool)
+import inlineStyles from "inlineStyles" /* 8274 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15833 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

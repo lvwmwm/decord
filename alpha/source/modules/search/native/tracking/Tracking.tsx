@@ -1,22 +1,22 @@
-// Module ID: 12291
-// Function ID: 12292
+// Module ID: 12405
+// Function ID: 12406
 // Name: Tracking
-// Dependencies: [5151, 5669, 12284, 9187, 1071, 12292, 12277, 5687, 5502, 12297, 12298, 1272, 5127, 12299, 2]
+// Dependencies: [5248, 5765, 12398, 9301, 1071, 12406, 12391, 5783, 5599, 12411, 12412, 1273, 5224, 12413, 2]
 
-// Module 12291 (Tracking)
-import v1 from "v1" /* 1272 */;
-import UserSettings from "UserSettings" /* 5127 */;
-import FavoritesUtils from "FavoritesUtils" /* 5502 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
-import TrackingConstants from "TrackingConstants" /* 9187 */;
-import SearchUtils from "SearchUtils" /* 12277 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12292 */;
-import getSearchQueryContentCounts from "getSearchQueryContentCounts" /* 12297 */;
-import getSearchFilterCountsFromTokens from "getSearchFilterCountsFromTokens" /* 12298 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12299 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
-import SearchQueryStore from "SearchQueryStore" /* 12284 */;
+// Module 12405 (Tracking)
+import v1 from "v1" /* 1273 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import FavoritesUtils from "FavoritesUtils" /* 5599 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5783 */;
+import TrackingConstants from "TrackingConstants" /* 9301 */;
+import SearchUtils from "SearchUtils" /* 12391 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12406 */;
+import getSearchQueryContentCounts from "getSearchQueryContentCounts" /* 12411 */;
+import getSearchFilterCountsFromTokens from "getSearchFilterCountsFromTokens" /* 12412 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12413 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import SearchQueryStore from "SearchQueryStore" /* 12398 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,28 +1,28 @@
-// Module ID: 16831
-// Function ID: 16832
+// Module ID: 16946
+// Function ID: 16947
 // Name: EmbeddedActivitiesNativeManager
-// Dependencies: [17, 5151, 5495, 5150, 1071, 1382, 16832, 16833, 1109, 5720, 5221, 1259, 572, 16727, 16728, 10047, 5893, 5735, 1114, 6018, 1258, 14613, 2]
+// Dependencies: [17, 5248, 5592, 5247, 1071, 1383, 16947, 16948, 1109, 5816, 5318, 1259, 572, 16850, 16851, 10161, 5989, 5831, 1114, 6114, 1258, 14730, 2]
 
-// Module 16831 (EmbeddedActivitiesNativeManager)
+// Module 16946 (EmbeddedActivitiesNativeManager)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import intl2 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ThermalUtilsDefault from "ThermalUtils" /* 5720 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5735 */;
-import ChatInputUtils from "ChatInputUtils" /* 5893 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
-import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10047 */;
-import activityWebViewController from "activityWebViewController" /* 14613 */;
-import react_nativeDefault from "react-native" /* 16832 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
+import ThermalUtilsDefault from "ThermalUtils" /* 5816 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5831 */;
+import ChatInputUtils from "ChatInputUtils" /* 5989 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import EmbeddedActivitiesActionCreators from "EmbeddedActivitiesActionCreators" /* 10161 */;
+import activityWebViewController from "activityWebViewController" /* 14730 */;
+import react_nativeDefault from "react-native" /* 16947 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import EmbeddedActivitiesManager from "EmbeddedActivitiesManager" /* 16833 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import EmbeddedActivitiesManager from "EmbeddedActivitiesManager" /* 16948 */;
 import size from "module_2" /* 2 */;
 
 let basicChannel, currentEmbeddedActivity, rawThermalState;

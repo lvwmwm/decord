@@ -1,16 +1,16 @@
-// Module ID: 12784
-// Function ID: 12785
+// Module ID: 12899
+// Function ID: 12900
 // Name: ChannelSelectComponentActionSheet
-// Dependencies: [19, 5151, 5163, 21, 8764, 12783, 11135, 8766, 1189, 9339, 2]
+// Dependencies: [19, 5248, 5260, 21, 8868, 12898, 11249, 8870, 1189, 9453, 2]
 // Exports: default
 
-// Module 12784 (ChannelSelectComponentActionSheet)
+// Module 12899 (ChannelSelectComponentActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import SearchableSelectActionComponentUtils from "SearchableSelectActionComponentUtils" /* 8764 */;
-import NativeSearchableSelectActionComponentUtils from "NativeSearchableSelectActionComponentUtils" /* 8766 */;
+import SearchableSelectActionComponentUtils from "SearchableSelectActionComponentUtils" /* 8868 */;
+import NativeSearchableSelectActionComponentUtils from "NativeSearchableSelectActionComponentUtils" /* 8870 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildStore from "GuildStore" /* 5163 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildStore from "GuildStore" /* 5260 */;
 import size from "module_2" /* 2 */;
 
 let channel;

@@ -1,17 +1,17 @@
-// Module ID: 9710
-// Function ID: 9711
+// Module ID: 9824
+// Function ID: 9825
 // Name: PromotionsHooks
-// Dependencies: [19, 1391, 9711, 1393, 504, 9774, 2182, 9775, 2]
+// Dependencies: [19, 1392, 9825, 1394, 504, 9888, 2183, 9889, 2]
 // Exports: useHasActiveBogoPromotion, useOutboundPromotions, useUnseenOutboundPromotions
 
-// Module 9710 (PromotionsHooks)
+// Module 9824 (PromotionsHooks)
 import get_initialized from "get initialized" /* 504 */;
-import PremiumConstants from "PremiumConstants" /* 1393 */;
-import PromotionUtils from "PromotionUtils" /* 9774 */;
-import PromotionsActionCreators from "PromotionsActionCreators" /* 9775 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import PromotionUtils from "PromotionUtils" /* 9888 */;
+import PromotionsActionCreators from "PromotionsActionCreators" /* 9889 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
-import PromotionsStore from "PromotionsStore" /* 9711 */;
+import UserStore from "UserStore" /* 1392 */;
+import PromotionsStore from "PromotionsStore" /* 9825 */;
 import size from "module_2" /* 2 */;
 
 const PromotionsActionCreatorsDefault = PromotionsActionCreators;
@@ -53,7 +53,7 @@ function useEligibleActiveOutboundPromotions(arg0) {
         let result1 = obj.shouldShowOutboundPromotionOnPlatform(id);
         const tmp2 = require;
         if (result1) {
-          const tmp2Result = tmp2(9774);
+          const tmp2Result = tmp2(9888);
           const result = tmp2Result.isDedicatedSurfacePromotion(id);
           flag = !result;
           if (flag) {
@@ -96,9 +96,9 @@ export function useOutboundPromotions() {
   let obj3 = flag(504);
   const items1 = [activeOutboundPromotions];
   const stateFromStores1 = obj3.useStateFromStores(items1, () => activeOutboundPromotions.getCurrentUser());
-  let obj4 = stateFromStores(2182);
+  let obj4 = stateFromStores(2183);
   const isPremiumExactlyResult = obj4.isPremiumExactly(stateFromStores1, PremiumTypes.TIER_2);
-  const obj5 = stateFromStores(2182);
+  const obj5 = stateFromStores(2183);
   const isPremiumResult = obj5.isPremium(stateFromStores1);
   let tmp8 = !isPremiumResult;
   if (isPremiumResult) {

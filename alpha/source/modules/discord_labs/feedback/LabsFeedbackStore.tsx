@@ -1,28 +1,31 @@
-// Module ID: 15979
-// Function ID: 15980
+// Module ID: 16096
+// Function ID: 16097
 // Name: LabsFeedbackStore
-// Dependencies: [1391, 15980, 15981, 504, 572, 2]
+// Dependencies: [5926, 9934, 1392, 16097, 16098, 16099, 504, 572, 2]
 
-// Module 15979 (LabsFeedbackStore)
+// Module 16096 (LabsFeedbackStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LabsFeedbackGate from "LabsFeedbackGate" /* 15980 */;
-import LabsFeedbackTypes from "LabsFeedbackTypes" /* 15981 */;
-import UserStore from "UserStore" /* 1391 */;
+import isLabsFeedbackBypassEnabledDefault from "isLabsFeedbackBypassEnabled" /* 16097 */;
+import LabsFeedbackGate from "LabsFeedbackGate" /* 16098 */;
+import LabsFeedbackTypes from "LabsFeedbackTypes" /* 16099 */;
+import DevSettingsStore from "DevSettingsStore" /* 5926 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9934 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let obj = { onSince: {}, promptedAt: {}, lastActivePromptAt: null };
-let closure_5 = {};
+let closure_8 = {};
 let id = null;
-let closure_7 = null;
+let closure_10 = null;
 const PersistedStore = get_initializedDefault.PersistedStore;
 class LabsFeedbackStore extends PersistedStore {
   initialize(arg0) {
     let tmp4;
     obj = UserStore;
-    this.waitFor(UserStore);
-    closure_5 = {};
-    closure_7 = null;
+    this.waitFor(DevSettingsStore, DeveloperExperimentStore, UserStore);
+    closure_8 = {};
+    closure_10 = null;
     const currentUser = UserStore.getCurrentUser();
     id = undefined;
     if (currentUser != null) {
@@ -80,7 +83,7 @@ class LabsFeedbackStore extends PersistedStore {
     return tmp;
   }
   getLastTypedAt() {
-    return closure_7;
+    return closure_10;
   }
 }
 const prototype = LabsFeedbackStore.prototype;
@@ -88,8 +91,8 @@ LabsFeedbackStore.displayName = "LabsFeedbackStore";
 LabsFeedbackStore.persistKey = "LabsFeedbackStore";
 let obj2 = {
   LOGOUT: function resetAccount() {
-    closure_5 = {};
-    closure_7 = null;
+    closure_8 = {};
+    closure_10 = null;
     id = null;
     return true;
   },
@@ -104,8 +107,8 @@ let obj2 = {
       id = null;
     }
     if (null != id && id !== id) {
-      closure_5 = {};
-      closure_7 = null;
+      closure_8 = {};
+      closure_10 = null;
       id = null;
     }
     let labs2;
@@ -157,8 +160,8 @@ let obj2 = {
       id = null;
     }
     if (null != id && id !== id) {
-      closure_5 = {};
-      closure_7 = null;
+      closure_8 = {};
+      closure_10 = null;
       id = null;
     }
     let tmp6 = tmp3;
@@ -215,16 +218,16 @@ let obj2 = {
       id = null;
     }
     if (null != id && id !== id) {
-      closure_5 = {};
-      closure_7 = null;
+      closure_8 = {};
+      closure_10 = null;
       id = null;
     }
     if (null != id) {
       obj = {};
-      const merged = Object.assign(closure_5);
+      const merged = Object.assign(closure_8);
       const obj2 = { requestId, enabled };
       obj[labId] = obj2;
-      closure_5 = obj;
+      closure_8 = obj;
     }
     return null != id && id !== id;
   },
@@ -241,12 +244,12 @@ let obj2 = {
     }
     let flag = null != id && id !== id;
     if (flag) {
-      closure_5 = {};
-      closure_7 = null;
+      closure_8 = {};
+      closure_10 = null;
       id = null;
     }
     let requestId1;
-    if (closure_5[labId] != null) {
+    if (closure_8[labId] != null) {
       requestId1 = tmp5.requestId;
     }
     if (requestId1 === requestId) {
@@ -254,8 +257,8 @@ let obj2 = {
       const _Object3 = Object;
       const _Object4 = Object;
       const fromEntries2 = Object.fromEntries;
-      const entries = Object.entries(closure_5);
-      closure_5 = fromEntries2(entries.filter((item) => {
+      const entries = Object.entries(closure_8);
+      closure_8 = fromEntries2(entries.filter((item) => {
         let tmp;
         [tmp] = item;
         return tmp !== labId;
@@ -299,19 +302,19 @@ let obj2 = {
       id = null;
     }
     if (null != id && id !== id) {
-      closure_5 = {};
-      closure_7 = null;
+      closure_8 = {};
+      closure_10 = null;
       id = null;
     }
     let requestId1;
-    if (closure_5[labId] != null) {
+    if (closure_8[labId] != null) {
       requestId1 = tmp6.requestId;
     }
     if (requestId1 === requestId) {
       const _Object = Object;
       const _Object2 = Object;
-      const entries = Object.entries(closure_5);
-      closure_5 = fromEntries(entries.filter((item) => {
+      const entries = Object.entries(closure_8);
+      closure_8 = fromEntries(entries.filter((item) => {
         let tmp;
         [tmp] = item;
         return tmp !== labId;
@@ -326,27 +329,26 @@ let obj2 = {
     let shownAt;
     let surface;
     ({ surface, shownAt } = arg0);
-    obj = { promptedAt: obj2, lastActivePromptAt: shownAt };
     ({ labId, promptVersion } = arg0);
-    const merged = Object.assign(obj);
-    obj2 = {};
-    const merged1 = Object.assign(obj.promptedAt);
-    obj2[LabsFeedbackGate.getPromptKey(labId, promptVersion, surface)] = shownAt;
-    LabsFeedbackGate;
-    const obj4 = LabsFeedbackTypes;
-    if (!obj4.isActiveSurface(surface)) {
-      shownAt = obj.lastActivePromptAt;
+    let flag = !isLabsFeedbackBypassEnabledDefault();
+    isLabsFeedbackBypassEnabledDefault();
+    if (flag) {
+      obj = { promptedAt: obj2, lastActivePromptAt: shownAt };
+      const merged = Object.assign(obj);
+      obj2 = {};
+      const merged1 = Object.assign(obj.promptedAt);
+      obj2[LabsFeedbackGate.getPromptKey(labId, promptVersion, surface)] = shownAt;
+      LabsFeedbackGate;
+      const obj4 = LabsFeedbackTypes;
+      if (!obj4.isActiveSurface(surface)) {
+        shownAt = obj.lastActivePromptAt;
+      }
+      flag = true;
     }
-    return true;
+    return flag;
   },
   TYPING_START_LOCAL: function handleTypingStartLocal() {
-    closure_7 = Date.now();
-    return false;
-  },
-  DISCORD_LABS_FEEDBACK_DEV_OVERRIDE: function handleDevOverride(arg0) {
-    let forgetPrompts;
-    let onSince;
-    ({ onSince, forgetPrompts } = arg0);
+    closure_10 = Date.now();
     return false;
   }
 };

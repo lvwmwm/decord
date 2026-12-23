@@ -1,23 +1,23 @@
-// Module ID: 15615
-// Function ID: 15616
+// Module ID: 15732
+// Function ID: 15733
 // Name: useSteamContactSync
-// Dependencies: [5, 32, 19, 17, 502, 7543, 5241, 1071, 3, 504, 15614, 559, 15572, 15573, 7757, 1288, 6047, 1383, 7758, 8094, 2]
+// Dependencies: [5, 32, 19, 17, 502, 7639, 5338, 1071, 3, 504, 15731, 559, 15689, 15690, 7855, 1289, 6143, 1384, 7856, 8192, 2]
 // Exports: default
 
-// Module 15615 (useSteamContactSync)
+// Module 15732 (useSteamContactSync)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import BackoffDefault from "Backoff" /* 559 */;
-import BrowserManager from "BrowserManager" /* 6047 */;
-import SteamContactSyncConnection from "SteamContactSyncConnection" /* 15572 */;
-import SteamContactSyncSettings from "SteamContactSyncSettings" /* 15573 */;
-import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15614 */;
+import BrowserManager from "BrowserManager" /* 6143 */;
+import SteamContactSyncConnection from "SteamContactSyncConnection" /* 15689 */;
+import SteamContactSyncSettings from "SteamContactSyncSettings" /* 15690 */;
+import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15731 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7543 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7639 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -26,10 +26,10 @@ let c13, c7, c8, closure_1, closure_2, closure_4, closure_6, constants, set, set
 let c10;
 let closure_12;
 let unpackModuleId;
-const f111540 = (type) => type.type === constants.STEAM && !type.revoked;
+const f112068 = (type) => type.type === constants.STEAM && !type.revoked;
 function getSteamConnection() {
   const accounts = ConnectedAccountsStore.getAccounts();
-  return accounts.find(f111540);
+  return accounts.find(f112068);
 }
 const AppState = react_native.AppState;
 ({ PlatformTypes: c10, RelationshipTypes: unpackModuleId, WebBrowserType: closure_12 } = Constants);
@@ -2083,7 +2083,7 @@ export default function useSteamContactSync(current) {
                       callback12();
                     } else {
                       const accounts = ConnectedAccountsStore.getAccounts();
-                      if (null != accounts.find(f111540)) {
+                      if (null != accounts.find(f112068)) {
                         callback21();
                       } else {
                         callback12();

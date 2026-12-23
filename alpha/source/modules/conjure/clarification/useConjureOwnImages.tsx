@@ -1,12 +1,12 @@
-// Module ID: 19660
-// Function ID: 19661
+// Module ID: 19773
+// Function ID: 19774
 // Name: useConjureOwnImages
-// Dependencies: [109, 32, 19, 1114, 4434, 11067, 2]
+// Dependencies: [109, 32, 19, 1114, 4497, 11181, 2]
 // Exports: inertOwnImageControls, useConjureOwnImages
 
-// Module 19660 (useConjureOwnImages)
-import _modDef4434 from "module_4434" /* 4434 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11067 */;
+// Module 19773 (useConjureOwnImages)
+import _modDef4497 from "module_4497" /* 4497 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11181 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -75,7 +75,7 @@ export function useConjureOwnImages(projectId, arg1, arg2) {
   [first1, closure_6] = first1.useState({});
   [first2, closure_8] = first1.useState({});
   let intl = require("intl").intl;
-  const stringResult = intl.string(_modDef4434.wTsP5l);
+  const stringResult = intl.string(_modDef4497.wTsP5l);
   const text = stringResult;
   let items = [first];
   const items1 = [arg1, first, first2];
@@ -131,7 +131,7 @@ export function useConjureOwnImages(projectId, arg1, arg2) {
       let busy;
       let closure_3;
       let error;
-      const f146030 = (arg0) => {
+      const f146601 = (arg0) => {
         obj = {};
         const merged = Object.assign(arg0);
         obj[obj] = true;
@@ -264,7 +264,7 @@ export function useConjureOwnImages(projectId, arg1, arg2) {
                   });
                   const tmp5 = closure_1;
                   if (tmp5) {
-                    closure_1_8(f146030);
+                    closure_1_8(f146601);
                   } else {
                     _null((arg0) => {
                       let tmp2 = arg0;
@@ -327,7 +327,7 @@ export function useConjureOwnImages(projectId, arg1, arg2) {
                 });
                 const tmp3 = closure_1;
                 if (tmp3) {
-                  closure_1_8(f146030);
+                  closure_1_8(f146601);
                 } else {
                   _null((arg0) => {
                     let tmp2 = arg0;

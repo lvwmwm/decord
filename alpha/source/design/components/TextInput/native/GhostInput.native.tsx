@@ -1,21 +1,21 @@
-// Module ID: 15860
-// Function ID: 15861
+// Module ID: 15977
+// Function ID: 15978
 // Name: GhostInput
-// Dependencies: [109, 19, 21, 5299, 5827, 575, 7057, 5334, 7045, 7038, 7060, 7385, 7039, 2]
+// Dependencies: [109, 19, 21, 5396, 5923, 575, 7153, 5431, 7141, 7134, 7156, 7481, 7135, 2]
 // Exports: GhostInput
 
-// Module 15860 (GhostInput)
+// Module 15977 (GhostInput)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useFieldLabelA11yNative from "useFieldLabelA11yNative" /* 5334 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import getRequiredFieldA11yName from "getRequiredFieldA11yName" /* 7039 */;
-import useTextField from "useTextField" /* 7045 */;
-import InputFieldContainer from "InputFieldContainer" /* 7057 */;
-import _objectWithoutProperties2 from "_objectWithoutProperties" /* 7385 */;
+import useFieldLabelA11yNative from "useFieldLabelA11yNative" /* 5431 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import getRequiredFieldA11yName from "getRequiredFieldA11yName" /* 7135 */;
+import useTextField from "useTextField" /* 7141 */;
+import InputFieldContainer from "InputFieldContainer" /* 7153 */;
+import _objectWithoutProperties2 from "_objectWithoutProperties" /* 7481 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = ["labelId", "accessibilityLabel"];
@@ -65,7 +65,7 @@ export function GhostInput(size) {
   const tmpResult4 = useTextField;
   const textField = tmpResult4.useTextField(size, undefined);
   ({ innerRef, inputProps } = textField);
-  const Input = tmp(7038).Input;
+  const Input = tmp(7134).Input;
   const merged = Object.assign(size);
   const items = [size.containerStyle, ];
   let prop;
@@ -73,7 +73,7 @@ export function GhostInput(size) {
     prop = tmp4.centeredContainerStyle;
   }
   items[1] = prop;
-  const NativeTextInput = tmp(7060).NativeTextInput;
+  const NativeTextInput = tmp(7156).NativeTextInput;
   const tmpResult5 = _objectWithoutProperties2;
   const merged1 = Object.assign(tmpResult5.propsForNativeTextInput(inputProps));
   const merged2 = Object.assign(tmp8);

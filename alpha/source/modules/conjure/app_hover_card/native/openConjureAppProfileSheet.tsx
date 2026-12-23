@@ -1,18 +1,18 @@
-// Module ID: 12709
-// Function ID: 12710
+// Module ID: 12824
+// Function ID: 12825
 // Name: openConjureAppProfileSheet
-// Dependencies: [5, 2173, 5203, 5453, 12238, 5736, 12710, 2127, 12706, 5391, 2]
+// Dependencies: [5, 2174, 5300, 5550, 12352, 5832, 12825, 2128, 12821, 5488, 2]
 // Exports: default
 
-// Module 12709 (openConjureAppProfileSheet)
-import asyncRequire from "asyncRequire" /* 2127 */;
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5391 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+// Module 12824 (openConjureAppProfileSheet)
+import asyncRequire from "asyncRequire" /* 2128 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5488 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2173 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12238 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12352 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,7 +21,7 @@ let closure_7, closure_8;
 function openSheet(applicationId, guildId, ticket, channelId) {
   obj = ActionSheetActionCreatorsDefault;
   const obj2 = { applicationId, guildId, channelId, ticket };
-  obj.openLazy(asyncRequire(12710, dependencyMap.paths), ConjureAppProfileSheet, obj2);
+  obj.openLazy(asyncRequire(12825, dependencyMap.paths), ConjureAppProfileSheet, obj2);
 }
 let obj = function _openLiveOrSheet() {
   let paths;
@@ -127,6 +127,6 @@ export default function openConjureAppProfileSheet(applicationId, guildId, ticke
   }
   const obj2 = ActionSheetActionCreatorsDefault;
   const obj3 = { applicationId, guildId, channelId, ticket };
-  obj2.openLazy(asyncRequire(12710, dependencyMap.paths), ConjureAppProfileSheet, obj3);
+  obj2.openLazy(asyncRequire(12825, dependencyMap.paths), ConjureAppProfileSheet, obj3);
 };
 export const CONJURE_APP_PROFILE_SHEET_KEY = "ConjureAppProfileSheet";

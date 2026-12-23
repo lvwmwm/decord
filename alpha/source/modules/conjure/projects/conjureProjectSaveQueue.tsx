@@ -1,10 +1,10 @@
-// Module ID: 10937
-// Function ID: 10938
+// Module ID: 11052
+// Function ID: 11053
 // Name: conjureProjectSaveQueue
 // Dependencies: [5, 2]
 // Exports: queueConjureProjectSave
 
-// Module 10937 (conjureProjectSaveQueue)
+// Module 11052 (conjureProjectSaveQueue)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 9280
-// Function ID: 9281
+// Module ID: 9394
+// Function ID: 9395
 // Name: useCreateChannelSubmit
-// Dependencies: [5, 32, 19, 1071, 2125, 1083, 9281, 5306, 1114, 2]
+// Dependencies: [5, 32, 19, 1071, 2126, 1083, 9395, 5403, 1114, 2]
 // Exports: default
 
-// Module 9280 (useCreateChannelSubmit)
+// Module 9394 (useCreateChannelSubmit)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

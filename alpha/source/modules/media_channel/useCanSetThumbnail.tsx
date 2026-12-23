@@ -1,11 +1,11 @@
-// Module ID: 11797
-// Function ID: 11798
+// Module ID: 11911
+// Function ID: 11912
 // Name: useCanSetThumbnail
-// Dependencies: [5151, 563, 2]
+// Dependencies: [5248, 563, 2]
 // Exports: default
 
-// Module 11797 (useCanSetThumbnail)
-import ChannelStore from "ChannelStore" /* 5151 */;
+// Module 11911 (useCanSetThumbnail)
+import ChannelStore from "ChannelStore" /* 5248 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

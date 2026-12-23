@@ -1,14 +1,14 @@
-// Module ID: 12264
-// Function ID: 12265
+// Module ID: 12378
+// Function ID: 12379
 // Name: handleMessagesTapImage
-// Dependencies: [5241, 1391, 8996, 12262, 12265, 8993, 6015, 6248, 5924, 6822, 12266, 12267, 8987, 2]
+// Dependencies: [5338, 1392, 9110, 12376, 12379, 9107, 6111, 6344, 6020, 6918, 12380, 12381, 9101, 2]
 // Exports: handleMessagesTapImage
 
-// Module 12264 (handleMessagesTapImage)
-import LinkingDefault from "Linking" /* 6015 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8993 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
+// Module 12378 (handleMessagesTapImage)
+import LinkingDefault from "Linking" /* 6111 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 9107 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -109,28 +109,28 @@ export function handleMessagesTapImage(tapImageData) {
         const obj4 = { disableDownload: tmp41, initialSources: found1, initialIndex: tmp42, originViewOrOriginLayout: layout, analyticsSource: "Channel", channelId: messageChannel.id, contextName: channelName, contextIcon: channelIcon };
         channelName = undefined;
         if (showContextName) {
-          const tmp19Result = tmp19(5924);
+          const tmp19Result = tmp19(6020);
           channelName = tmp19Result.computeChannelName(messageChannel, UserStore, RelationshipStore, false);
         }
         channelIcon = undefined;
         if (showContextName) {
-          const tmp19Result6 = tmp19(6822);
+          const tmp19Result6 = tmp19(6918);
           channelIcon = tmp19Result6.getChannelIcon(messageChannel);
         }
-        const tmp19Result7 = tmp19(8993);
+        const tmp19Result7 = tmp19(9107);
         let flattenSourceResult = tmp19Result7.flattenSource(found1[_require]);
         let noCarousel;
         if (flattenSourceResult != null) {
           noCarousel = flattenSourceResult.noCarousel;
         }
         if (true !== noCarousel) {
-          const tmp19Result8 = tmp19(12266);
+          const tmp19Result8 = tmp19(12380);
           if (tmp19Result8.getIsMediaViewerChannelMediaEnabled("handleMessagesTapImage")) {
-            const tmp19Result9 = tmp19(12267);
+            const tmp19Result9 = tmp19(12381);
             const result1 = tmp19Result9.openChannelMediaModal(obj4, message, messageChannel);
           }
         }
-        const tmp19Result10 = tmp19(8987);
+        const tmp19Result10 = tmp19(9101);
         tmp19Result10.openMediaModal(obj4);
       }
     }
@@ -200,13 +200,13 @@ export function handleMessagesTapImage(tapImageData) {
         if (flattenSourceResult1.noCarousel) {
           const items1 = [result4[num2]];
           _require = 0;
-          const tmp14Result = tmp14(8993);
+          const tmp14Result = tmp14(9107);
           tmp14Result.setMediaSourcePortal(items1[0], portal);
           found1 = items1;
           tmp19 = tmp14;
         } else {
           _require = num2;
-          const tmp14Result2 = tmp14(8993);
+          const tmp14Result2 = tmp14(9107);
           tmp14Result2.setMediaSourcePortal(result4[num2], portal);
           found1 = result4.filter((item, index) => {
             const obj = MediaSourceUtil;

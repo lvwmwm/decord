@@ -1,22 +1,22 @@
-// Module ID: 20589
-// Function ID: 20590
+// Module ID: 20708
+// Function ID: 20709
 // Name: DmSettingsUpsellActionSheet
-// Dependencies: [19, 17, 5163, 21, 5299, 575, 504, 20586, 20590, 7776, 6023, 12057, 5827, 1114, 6775, 5841, 7432, 5127, 6018, 5736, 15702, 2]
+// Dependencies: [19, 17, 5260, 21, 5396, 575, 504, 20705, 20709, 7874, 6119, 12171, 5923, 1114, 6871, 5937, 7528, 5224, 6114, 5832, 15819, 2]
 // Exports: default
 
-// Module 20589 (DmSettingsUpsellActionSheet)
+// Module 20708 (DmSettingsUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import UserSettings from "UserSettings" /* 5127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7432 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15702 */;
-import DmSettingsUpsellManager from "DmSettingsUpsellManager" /* 20586 */;
-import DmSettingsUpsellUtils from "DmSettingsUpsellUtils" /* 20590 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7528 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15819 */;
+import DmSettingsUpsellManager from "DmSettingsUpsellManager" /* 20705 */;
+import DmSettingsUpsellUtils from "DmSettingsUpsellUtils" /* 20709 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5163 */;
+import GuildStore from "GuildStore" /* 5260 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -66,30 +66,30 @@ export default function DmSettingsUpsellActionSheet(guildId) {
   if (null != stateFromStores) {
     let obj2 = { startExpanded: true, children: closure_7(View, obj3) };
     obj3 = { style: tmp.container, children: items2 };
-    const ActionSheet = tmp2(7776).ActionSheet;
-    let obj4 = { source: stateFromStores(12057), style: tmp.headerImage };
-    const tmp11 = stateFromStores(6023);
+    const ActionSheet = tmp2(7874).ActionSheet;
+    let obj4 = { source: stateFromStores(12171), style: tmp.headerImage };
+    const tmp11 = stateFromStores(6119);
     items2 = [closure_6(tmp11, obj4), , , , , , ];
     const obj5 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: intl.string(guildId(1114).t.w2BvnL) };
-    const Text = tmp2(5827).Text;
+    const Text = tmp2(5923).Text;
     intl = tmp2(1114).intl;
     items2[1] = closure_6(Text, obj5);
     const obj6 = { variant: "body-md/normal", color: "text-default", style: tmp.body, children: intl2.format(guildId(1114).t.Depjkv, obj7) };
-    const Text2 = tmp2(5827).Text;
+    const Text2 = tmp2(5923).Text;
     intl2 = tmp2(1114).intl;
     obj7 = { guild_name: stateFromStores.name };
     items2[2] = closure_6(Text2, obj6);
     const obj8 = { style: tmp.guildContainer, children: items3 };
     const obj9 = { variant: "body-sm/medium", color: "text-default", children: intl3.string(guildId(1114).t.KPB2iw) };
-    const Text3 = tmp2(5827).Text;
+    const Text3 = tmp2(5923).Text;
     intl3 = tmp2(1114).intl;
     items3 = [closure_6(Text3, obj9), ];
     const obj10 = { style: tmp.guildInfo, children: items4 };
-    const obj11 = { guild: stateFromStores, size: guildId(6775).GuildIconSizes.SMALL_32 };
-    const tmp12 = stateFromStores(6775);
+    const obj11 = { guild: stateFromStores, size: guildId(6871).GuildIconSizes.SMALL_32 };
+    const tmp12 = stateFromStores(6871);
     items4 = [closure_6(tmp12, obj11), ];
     const obj12 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: stateFromStores.name };
-    items4[1] = closure_6(guildId(5827).Text, obj12);
+    items4[1] = closure_6(guildId(5923).Text, obj12);
     items3[1] = closure_7(View, obj10);
     items2[3] = closure_7(View, obj8);
     const obj13 = {
@@ -115,7 +115,7 @@ export default function DmSettingsUpsellActionSheet(guildId) {
         },
       text: intl4.string(guildId(1114).t.TD7iUx)
     };
-    const Button = tmp2(5841).Button;
+    const Button = tmp2(5937).Button;
     intl4 = tmp2(1114).intl;
     items2[4] = closure_6(Button, obj13);
     const obj14 = {
@@ -129,11 +129,11 @@ export default function DmSettingsUpsellActionSheet(guildId) {
         },
       text: intl5.string(guildId(1114).t.PsWbcp)
     };
-    const Button2 = tmp2(5841).Button;
+    const Button2 = tmp2(5937).Button;
     intl5 = tmp2(1114).intl;
     items2[5] = closure_6(Button2, obj14);
     const obj15 = { variant: "body-xs/normal", style: tmp.footer, children: intl6.format(guildId(1114).t.IzZxXW, obj16) };
-    const Text4 = tmp2(5827).Text;
+    const Text4 = tmp2(5923).Text;
     intl6 = tmp2(1114).intl;
     obj16 = {
       onClick: function handleGotoServerPrivacySettings() {

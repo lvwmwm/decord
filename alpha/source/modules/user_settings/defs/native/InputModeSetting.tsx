@@ -1,16 +1,16 @@
-// Module ID: 17742
-// Function ID: 17743
+// Module ID: 17857
+// Function ID: 17858
 // Name: InputModeSetting
-// Dependencies: [2139, 8558, 5503, 504, 1114, 12191, 14742, 2]
+// Dependencies: [2140, 8656, 5600, 504, 1114, 12305, 14859, 2]
 
-// Module 17742 (InputModeSetting)
+// Module 17857 (InputModeSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl3 from "intl" /* 1114 */;
-import Constants from "Constants" /* 5503 */;
-import SettingsConstants from "SettingsConstants" /* 8558 */;
-import UserSettingsVoiceInputOptions from "UserSettingsVoiceInputOptions" /* 14742 */;
-import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import SettingBuilders from "SettingBuilders" /* 12191 */;
+import Constants from "Constants" /* 5600 */;
+import SettingsConstants from "SettingsConstants" /* 8656 */;
+import UserSettingsVoiceInputOptions from "UserSettingsVoiceInputOptions" /* 14859 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

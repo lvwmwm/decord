@@ -1,20 +1,20 @@
-// Module ID: 10379
-// Function ID: 10380
+// Module ID: 10494
+// Function ID: 10495
 // Name: ShineAnimation
-// Dependencies: [19, 17, 21, 5299, 575, 1661, 5853, 671, 10237, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 1662, 5949, 671, 10351, 2]
 
-// Module 10379 (ShineAnimation)
+// Module 10494 (ShineAnimation)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5853 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import timing_timing from "timing/timing" /* 5949 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 let set;
 
 let StyleSheet;
@@ -62,22 +62,22 @@ const memoResult = react.memo(function ShineAnimation(arg0) {
   ({ image, style } = arg0);
   const tmp = closure_8();
   const tmp2 = sharedValue;
-  let obj = sharedValue(1661);
+  let obj = sharedValue(1662);
   sharedValue = obj.useSharedValue(0);
   let items = [sharedValue];
   const effect = react.useEffect(() => {
     set = sharedValue.set;
-    const withDelay = _mod1661.withDelay;
-    _mod1661;
-    const withRepeat = _mod1661.withRepeat;
-    _mod1661;
+    const withDelay = _mod1662.withDelay;
+    _mod1662;
+    const withRepeat = _mod1662.withRepeat;
+    _mod1662;
     const obj = timing_timing;
     const result = set(withDelay(400, withRepeat(obj.withTiming(1, { duration: 1000 }), -1, false)));
   }, items);
   let items1 = [closure_9, , ];
-  const useAnimatedStyle = sharedValue(1661).useAnimatedStyle;
-  sharedValue(1661);
-  items1[1] = sharedValue(1661).interpolate;
+  const useAnimatedStyle = sharedValue(1662).useAnimatedStyle;
+  sharedValue(1662);
+  items1[1] = sharedValue(1662).interpolate;
   items1[2] = sharedValue;
   let c0;
   let c1;
@@ -103,9 +103,9 @@ const memoResult = react.memo(function ShineAnimation(arg0) {
   const alphaResult1 = tmp14Result.alpha(1);
   const items3 = [closure_10, FLASH_TIME_PERCENT, FLASH_DURATION_PERCENT, , , , ];
   const hexResult1 = alphaResult1.hex();
-  const useAnimatedStyle2 = tmp2(1661).useAnimatedStyle;
-  tmp2(1661);
-  items3[3] = tmp2(1661).interpolateColor;
+  const useAnimatedStyle2 = tmp2(1662).useAnimatedStyle;
+  tmp2(1662);
+  items3[3] = tmp2(1662).interpolateColor;
   items3[4] = sharedValue;
   items3[5] = hexResult;
   items3[6] = hexResult1;
@@ -134,12 +134,12 @@ const memoResult = react.memo(function ShineAnimation(arg0) {
   const obj2 = { style: items5, children: items7 };
   items5 = [tmp.container, style, animatedStyle2];
   const obj3 = { style: tmp.shineContainer, children: items6 };
-  const View = tmp11(1661).View;
-  items6 = [closure_5(_modDef1661.View, { style: animatedStyle }), ];
+  const View = tmp11(1662).View;
+  items6 = [closure_5(_modDef1662.View, { style: animatedStyle }), ];
   const obj4 = { style: tmp.shine, children: closure_5(closure_4, obj5) };
   obj5 = { style: tmp.shineInner };
   items6[1] = closure_5(closure_4, obj4);
-  items7 = [closure_6(closure_4, obj3), closure_5(tmp2(10237).PremiumImage, { image })];
+  items7 = [closure_6(closure_4, obj3), closure_5(tmp2(10351).PremiumImage, { image })];
   return closure_6(View, obj2);
 });
 size = size_mod;

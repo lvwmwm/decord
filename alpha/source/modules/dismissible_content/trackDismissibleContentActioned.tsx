@@ -1,18 +1,18 @@
-// Module ID: 16335
-// Function ID: 16336
+// Module ID: 16458
+// Function ID: 16459
 // Name: trackDismissibleContentActioned
-// Dependencies: [32, 5138, 5143, 1071, 10899, 1259, 5135, 5139, 2]
+// Dependencies: [32, 5235, 5240, 1071, 11012, 1259, 5232, 5236, 2]
 // Exports: trackDismissibleContentActioned
 
-// Module 16335 (trackDismissibleContentActioned)
+// Module 16458 (trackDismissibleContentActioned)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import dismissible_content from "dismissible_content" /* 5135 */;
-import DismissibleContentFatigueConfig from "DismissibleContentFatigueConfig" /* 5139 */;
-import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 5143 */;
-import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10899 */;
+import dismissible_content from "dismissible_content" /* 5232 */;
+import DismissibleContentFatigueConfig from "DismissibleContentFatigueConfig" /* 5236 */;
+import DismissibleContentShownStateStore from "DismissibleContentShownStateStore" /* 5240 */;
+import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 11012 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5138 */;
+import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5235 */;
 import size from "module_2" /* 2 */;
 
 const getCurrentlyShownCounts = DismissibleContentShownStateStore.getCurrentlyShownCounts;

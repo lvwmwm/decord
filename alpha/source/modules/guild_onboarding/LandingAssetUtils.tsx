@@ -1,10 +1,10 @@
-// Module ID: 7539
-// Function ID: 7540
+// Module ID: 7635
+// Function ID: 7636
 // Name: LandingAssetUtils
 // Dependencies: [2]
 // Exports: default
 
-// Module 7539 (LandingAssetUtils)
+// Module 7635 (LandingAssetUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_onboarding/LandingAssetUtils.tsx");

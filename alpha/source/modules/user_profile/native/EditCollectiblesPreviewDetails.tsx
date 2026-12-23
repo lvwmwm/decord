@@ -1,22 +1,22 @@
-// Module ID: 15175
-// Function ID: 15176
+// Module ID: 15291
+// Function ID: 15292
 // Name: EditCollectiblesPreviewDetails
-// Dependencies: [19, 17, 2198, 21, 5299, 504, 2182, 8434, 5124, 5827, 1114, 8802, 2]
+// Dependencies: [19, 17, 2199, 21, 5396, 504, 2183, 8532, 5221, 5923, 1114, 8917, 2]
 // Exports: default
 
-// Module 15175 (EditCollectiblesPreviewDetails)
+// Module 15291 (EditCollectiblesPreviewDetails)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl6 from "intl" /* 1114 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
-import DateUtils from "DateUtils" /* 5124 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8434 */;
-import useCollectiblesDataDefault from "useCollectiblesData" /* 8802 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
+import DateUtils from "DateUtils" /* 5221 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8532 */;
+import useCollectiblesDataDefault from "useCollectiblesData" /* 8917 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2198 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -80,7 +80,7 @@ function EditCollectiblesPreviewDescription(arg0) {
       const tmp15 = metroRequire;
       if (tmp16) {
         const obj4 = { variant: "body-sm/medium", color: "text-default", children: format(Io7ozn, obj5) };
-        const Text = tmp(5827).Text;
+        const Text = tmp(5923).Text;
         const intl = tmp(1114).intl;
         format = intl.format;
         obj5 = { days: str.toString() };
@@ -89,7 +89,7 @@ function EditCollectiblesPreviewDescription(arg0) {
         tmp16 = hasOwnProperty(Text, obj4);
       }
       const items1 = [tmp16, , ];
-      const Text2 = tmp(5827).Text;
+      const Text2 = tmp(5923).Text;
       const intl2 = tmp(1114).intl;
       const format2 = intl2.format;
       let toLocaleDateStringResult;
@@ -108,7 +108,7 @@ function EditCollectiblesPreviewDescription(arg0) {
       let tmp18Result = null != expiresAt2;
       if (tmp18Result) {
         const obj8 = { variant: "body-sm/medium", color: "text-default", children: format3(eZSTa5, obj9) };
-        const Text3 = tmp(5827).Text;
+        const Text3 = tmp(5923).Text;
         const intl3 = tmp(1114).intl;
         format3 = intl3.format;
         obj9 = { date: expiresAt.toLocaleDateString(stateFromStores, { minute: "numeric", hour: "numeric", day: "numeric", month: "long", year: "numeric" }) };
@@ -125,13 +125,13 @@ function EditCollectiblesPreviewDescription(arg0) {
     let tmp25Result;
     if (canUseCollectiblesResult) {
       const obj11 = { variant: "body-sm/medium", color: "text-default", children: intl5.string(intl6.t.hmyYK8) };
-      const Text6 = tmp(5827).Text;
+      const Text6 = tmp(5923).Text;
       intl5 = tmp(1114).intl;
       tmp25Result = hasOwnProperty(Text6, obj11);
     } else {
       const tmp4Result = PremiumUtilsDefault;
       const isPremiumResult = tmp4Result.isPremium(user);
-      const Text5 = tmp(5827).Text;
+      const Text5 = tmp(5923).Text;
       const obj12 = { variant: "body-sm/medium", color: "text-default", children: null };
       if (isPremiumResult) {
         obj12.children = nitroUpgradeCTA;
@@ -144,7 +144,7 @@ function EditCollectiblesPreviewDescription(arg0) {
     tmp23 = tmp25Result;
   } else {
     const obj13 = { variant: "body-sm/medium", color: "text-default", children: intl4.string(intl6.t.fEGjVQ) };
-    const Text4 = tmp(5827).Text;
+    const Text4 = tmp(5923).Text;
     intl4 = tmp(1114).intl;
     tmp23 = hasOwnProperty(Text4, obj13);
   }

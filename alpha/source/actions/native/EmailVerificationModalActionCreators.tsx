@@ -1,13 +1,13 @@
-// Module ID: 6949
-// Function ID: 6950
+// Module ID: 7045
+// Function ID: 7046
 // Name: EmailVerificationModalActionCreators
-// Dependencies: [1071, 1259, 5875, 6950, 2127, 2]
+// Dependencies: [1071, 1259, 5971, 7046, 2128, 2]
 
-// Module 6949 (EmailVerificationModalActionCreators)
+// Module 7045 (EmailVerificationModalActionCreators)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import asyncRequire from "asyncRequire" /* 2127 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -23,7 +23,7 @@ let obj = {
       obj.track(AnalyticEvents.USER_ACCOUNT_EMAIL_CHANGE_ATTEMPTED);
     }
     const obj2 = ModalActionCreatorsDefault;
-    obj2.pushLazy(asyncRequire(6950, dependencyMap.paths), { isChangeEmail: flag }, EMAIL_VERIFICATION_MODAL_KEY);
+    obj2.pushLazy(asyncRequire(7046, dependencyMap.paths), { isChangeEmail: flag }, EMAIL_VERIFICATION_MODAL_KEY);
   },
   close() {
     const obj = ModalActionCreatorsDefault;

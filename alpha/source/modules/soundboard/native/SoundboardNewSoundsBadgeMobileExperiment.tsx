@@ -1,12 +1,12 @@
-// Module ID: 19150
-// Function ID: 19151
+// Module ID: 19268
+// Function ID: 19269
 // Name: SoundboardNewSoundsBadgeMobileExperiment
-// Dependencies: [5151, 1455, 504, 19149, 2]
+// Dependencies: [5248, 1456, 504, 19267, 2]
 // Exports: useShowSoundboardNewSoundsDotMobile
 
-// Module 19150 (SoundboardNewSoundsBadgeMobileExperiment)
-import ChannelStore from "ChannelStore" /* 5151 */;
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 19268 (SoundboardNewSoundsBadgeMobileExperiment)
+import ChannelStore from "ChannelStore" /* 5248 */;
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

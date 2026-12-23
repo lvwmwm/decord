@@ -1,10 +1,10 @@
-// Module ID: 11058
-// Function ID: 11059
+// Module ID: 11172
+// Function ID: 11173
 // Name: ConjureLiveDestinationTypes
 // Dependencies: [2]
 // Exports: parseConjureDeepLink
 
-// Module 11058 (ConjureLiveDestinationTypes)
+// Module 11172 (ConjureLiveDestinationTypes)
 import size from "module_2" /* 2 */;
 
 let c0 = "conjure://";

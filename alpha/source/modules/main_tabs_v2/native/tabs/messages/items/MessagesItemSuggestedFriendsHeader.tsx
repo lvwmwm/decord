@@ -1,17 +1,17 @@
-// Module ID: 18715
-// Function ID: 18716
+// Module ID: 18830
+// Function ID: 18831
 // Name: MessagesItemSuggestedFriendsHeader
-// Dependencies: [19, 17, 21, 5827, 575, 5299, 1661, 8995, 10701, 1114, 2]
+// Dependencies: [19, 17, 21, 5923, 575, 5396, 1662, 9109, 10814, 1114, 2]
 
-// Module 18715 (MessagesItemSuggestedFriendsHeader)
+// Module 18830 (MessagesItemSuggestedFriendsHeader)
 import nativeDefault from "native" /* 575 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8995 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
@@ -26,7 +26,7 @@ let obj3;
 let tmp2;
 let tmp8;
 const intl2 = tmp2(1114);
-const ThemedGradientDefault = tmp8(10701);
+const ThemedGradientDefault = tmp8(10814);
 ({ View: closure_4, StyleSheet } = react_native);
 ({ jsx: hasOwnProperty, Fragment: metroRequire, jsxs: metroImportDefault } = Fragment);
 const sum = Text_Text.TextStyleSheet["body-md/semibold"].lineHeight + nativeDefault.space.PX_24;
@@ -56,7 +56,7 @@ const memoResult = react.memo(function MessagesItemSuggestedFriendsHeader(sticky
   let c0;
   let c1;
   [tmp4, tmp5, tmp6] = items;
-  const obj = _mod1661;
+  const obj = _mod1662;
   class MessagesItemSuggestedFriendsHeaderTsx1 {
     constructor() {
       tmp2 = null != closure_0;

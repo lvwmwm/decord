@@ -1,16 +1,16 @@
-// Module ID: 16410
-// Function ID: 16411
+// Module ID: 16533
+// Function ID: 16534
 // Name: KeyboardUtils
-// Dependencies: [32, 9865, 1382, 12, 16411, 16412, 16413, 1258, 2]
+// Dependencies: [32, 9979, 1383, 12, 16534, 16535, 16536, 1258, 2]
 // Exports: areKeyCombosEqual, codeToKey, getEnv, getRawCodeFromKey, isKeyboardActivatedMouseEvent, normalizeModifierDeviceTypes, toBrowserEvents, toCombo, toKeyNames, toString
 
-// Module 16410 (KeyboardUtils)
+// Module 16533 (KeyboardUtils)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import keyCodeDefault from "keyCode" /* 16411 */;
-import KeyboardLayoutMapUtils from "KeyboardLayoutMapUtils" /* 16412 */;
+import keyCodeDefault from "keyCode" /* 16534 */;
+import KeyboardLayoutMapUtils from "KeyboardLayoutMapUtils" /* 16535 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import KeyboardConstants from "KeyboardConstants" /* 9865 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
+import KeyboardConstants from "KeyboardConstants" /* 9979 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1383 */;
 import module_12_mod from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -43,7 +43,7 @@ function _codeToKey(items1) {
   }
   return tmp14;
 }
-const f113361 = (item) => {
+const f113911 = (item) => {
   let combined;
   let items1;
   let tmp;
@@ -353,7 +353,7 @@ function codeToKey(items1) {
   }
 }
 function toKeyNames(arr) {
-  const mapped = arr.map(f113361);
+  const mapped = arr.map(f113911);
   return mapped.filter(GlobalUtils.isNotNullish);
 }
 const frozen2 = Object.freeze(invertResult2);
@@ -454,18 +454,18 @@ export function toCombo(shortcut) {
     let MACOS;
     let tmp2 = KEYBOARD_KEY;
     let tmp3 = dependencyMap;
-    let obj = KEYBOARD_KEY(1382);
+    let obj = KEYBOARD_KEY(1383);
     if (obj.isLinux()) {
       let tmp6 = KeyboardEnvs;
       MACOS = KeyboardEnvs.LINUX;
     } else {
-      const tmp2Result = tmp2(1382);
+      const tmp2Result = tmp2(1383);
       if (tmp2Result.isMac()) {
         const tmp5 = KeyboardEnvs;
         MACOS = KeyboardEnvs.MACOS;
       } else {
         let tmp4 = KeyboardEnvs;
-        const tmp2Result2 = tmp2(1382);
+        const tmp2Result2 = tmp2(1383);
         MACOS = tmp2Result2.isWindows() ? tmp4.WINDOWS : tmp4.BROWSER;
       }
     }
@@ -478,7 +478,7 @@ export function toCombo(shortcut) {
   }
   let str = shortcut.replace(/numpad plus/i, "");
   const str2 = str.replace(/NUMPAD \+/i, "numpad plus");
-  const str3 = str2.replace(/mod/i, KEYBOARD_KEY(16413).modKey);
+  const str3 = str2.replace(/mod/i, KEYBOARD_KEY(16536).modKey);
   const parts = str3.split("+");
   const mapped = parts.map((item) => {
     const str = item.trim();
@@ -556,7 +556,7 @@ export function toString(arr) {
   if (arg1 === undefined) {
     flag = false;
   }
-  const mapped = arr.map(f113361);
+  const mapped = arr.map(f113911);
   const found = mapped.filter(GlobalUtils.isNotNullish);
   if (flag) {
     const tmp2 = global;

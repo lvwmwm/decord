@@ -1,14 +1,14 @@
-// Module ID: 6868
-// Function ID: 6869
+// Module ID: 6964
+// Function ID: 6965
 // Name: TextWarningIcon
-// Dependencies: [19, 21, 575, 6022, 6838, 2]
+// Dependencies: [19, 21, 575, 6118, 6934, 2]
 // Exports: TextWarningIcon
 
-// Module 6868 (TextWarningIcon)
+// Module 6964 (TextWarningIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 6838 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 6934 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

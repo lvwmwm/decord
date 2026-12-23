@@ -1,17 +1,17 @@
-// Module ID: 10940
-// Function ID: 10941
+// Module ID: 11054
+// Function ID: 11055
 // Name: ChannelPickerActionSheet
-// Dependencies: [19, 5241, 1391, 21, 1636, 7777, 5736, 7719, 7016, 6936, 10941, 7776, 7063, 7013, 6822, 5924, 2]
+// Dependencies: [19, 5338, 1392, 21, 1637, 7875, 5832, 7815, 7112, 7032, 11055, 7874, 7159, 7109, 6918, 6020, 2]
 // Exports: default
 
-// Module 10940 (ChannelPickerActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import useChannelName from "useChannelName" /* 5924 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6822 */;
-import TableRadioRow2 from "TableRadioRow" /* 7016 */;
+// Module 11054 (ChannelPickerActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import useChannelName from "useChannelName" /* 6020 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6918 */;
+import TableRadioRow2 from "TableRadioRow" /* 7112 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ let _require;
 let hasOwnProperty;
 let metroRequire;
 let tmp;
-const TableRowIcon2 = tmp(6936);
+const TableRowIcon2 = tmp(7032);
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 const result = size.fileFinishedImporting("modules/channel/native/ChannelPickerActionSheet.tsx");
 

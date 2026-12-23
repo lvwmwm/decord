@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9xdWFsdHJpY3M=", scales: [1], hash: "49261af4b71bec9fe5fa7f0542fb71d2", name: "sv-SE.messages.49261af4b71bec9fe5fa7f0542fb71d2.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/discord_labs/web", scales: [1], hash: "910a8a31b2ccf034f67c40746a40e2eb", name: "DiscordLabsSettings.compiled.messages", type: "jsona" });

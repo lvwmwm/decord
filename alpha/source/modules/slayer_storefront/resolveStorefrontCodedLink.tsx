@@ -1,13 +1,13 @@
-// Module ID: 20666
-// Function ID: 20667
+// Module ID: 20786
+// Function ID: 20787
 // Name: resolveStorefrontCodedLink
-// Dependencies: [32, 5, 6696, 12210, 5949, 5929, 12234, 12235, 10507, 572, 10508, 2]
+// Dependencies: [32, 5, 6792, 12324, 6045, 6025, 12348, 12349, 10621, 572, 10622, 2]
 // Exports: default
 
-// Module 20666 (resolveStorefrontCodedLink)
+// Module 20786 (resolveStorefrontCodedLink)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SKUStore from "SKUStore" /* 6696 */;
+import SKUStore from "SKUStore" /* 6792 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, closure_2;
@@ -17,7 +17,7 @@ let result = size.fileFinishedImporting("modules/slayer_storefront/resolveStoref
 
 export default function resolveStorefrontCodedLink(arg0, code) {
   let obj3;
-  const f123905 = function*(arg0, value) {
+  const f124455 = function*(arg0, value) {
     if (c4 === 2) {
       c4 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -82,20 +82,20 @@ export default function resolveStorefrontCodedLink(arg0, code) {
   };
   const tmp = obj3;
   const tmp2 = dependencyMap;
-  let obj = obj3(5949);
+  let obj = obj3(6045);
   const result = obj.parseStorefrontCodedLink(code);
   if (null != result) {
     let skuId;
-    if (arg0 === tmp(5929).CodedLinkType.SOCIAL_LAYER_STOREFRONT_APP) {
+    if (arg0 === tmp(6025).CodedLinkType.SOCIAL_LAYER_STOREFRONT_APP) {
       let obj2 = { type: "application", applicationId: result.scopeId };
       obj3 = obj2;
     } else {
       obj3 = { type: "guild", guildId: result.scopeId };
     }
     if (result.skuIds.length > 1) {
-      const tmpResult = tmp(12234);
+      const tmpResult = tmp(12348);
       if (tmpResult.getIsEligibleForSocialLayerStorefrontMobileEmbed({ location: "resolveStorefrontCodedLink" })) {
-        const tmpResult5 = tmp(12235);
+        const tmpResult5 = tmp(12349);
         if (tmpResult5.getIsEligibleForSocialLayerStorefrontMobileMultiSkuEmbed({ location: "resolveStorefrontCodedLink" })) {
           const _HermesInternal = HermesInternal;
           const combined = "" + arg0 + ":" + result.scopeId;
@@ -168,8 +168,8 @@ export default function resolveStorefrontCodedLink(arg0, code) {
           const obj10 = set;
           if (!set.has(combined)) {
             obj10.add(combined);
-            const tmpResult6 = tmp(12210);
-            const result1 = tmpResult6.queueMessageLinkFetch(tmp14(f123905));
+            const tmpResult6 = tmp(12324);
+            const result1 = tmpResult6.queueMessageLinkFetch(tmp14(f124455));
           }
         }
       }
@@ -178,11 +178,11 @@ export default function resolveStorefrontCodedLink(arg0, code) {
       const tmp4 = null != SKUStore.get(skuId) || obj12.isFetching(skuId) || obj12.didFetchingSkuFail(skuId);
       if (!tmp4) {
         const tmp6 = skuId(572);
-        let obj4 = { type: "STORE_LISTINGS_FETCH_START", skuId, withGoogleSkuIds: skuId(10508)().withGoogleSkuIds };
+        let obj4 = { type: "STORE_LISTINGS_FETCH_START", skuId, withGoogleSkuIds: skuId(10622)().withGoogleSkuIds };
         const dispatch = tmp6.dispatch;
         dispatch(obj4);
         const items = [skuId];
-        const tmpResult7 = tmp(5949);
+        const tmpResult7 = tmp(6045);
         const storefrontCodedLink = tmpResult7.makeStorefrontCodedLink(items, result.scopeId);
         skuId = _asyncToGenerator(async (arg0, value) => {
           let v1;
@@ -257,8 +257,8 @@ export default function resolveStorefrontCodedLink(arg0, code) {
         const tmp9 = _asyncToGenerator;
         if (!set.has(storefrontCodedLink)) {
           obj6.add(storefrontCodedLink);
-          const tmpResult8 = tmp(12210);
-          const result2 = tmpResult8.queueMessageLinkFetch(tmp9(f123905));
+          const tmpResult8 = tmp(12324);
+          const result2 = tmpResult8.queueMessageLinkFetch(tmp9(f124455));
         }
       }
     }

@@ -1,8 +1,8 @@
-// Module ID: 17477
-// Function ID: 17478
+// Module ID: 17592
+// Function ID: 17593
 // Dependencies: [2]
 
-// Module 17477
+// Module 17592
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/empties/empty_quest_home-3x.png.js");

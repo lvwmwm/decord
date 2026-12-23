@@ -1,26 +1,35 @@
 // Module ID: 1941
 // Function ID: 1942
-// Dependencies: [1881, 1942, 1954, 1880]
+// Dependencies: []
+// Exports: cloneWorklet
 
 // Module 1941
-import SharedTransition from "SharedTransition" /* 1880 */;
-import _mod1881 from "module_1881" /* 1881 */;
-import _mod1942 from "module_1942" /* 1942 */;
-import _mod1954 from "module_1954" /* 1954 */;
+const f86245 = () => {
 
-for (const key10013 in _mod1881) {
-  exports[key10013] = _mod1881[key10013];
-  continue;
+};
+function worklet(arg0) {
+  let fn = arg0;
+  if (arg0 == null) {
+    fn = f86245;
+  }
+  fn.__workletHash = Math.random();
+  return fn;
 }
-for (const key10017 in _mod1942) {
-  exports[key10017] = _mod1942[key10017];
-  continue;
-}
-for (const key10021 in _mod1954) {
-  exports[key10021] = _mod1954[key10021];
-  continue;
-}
-for (const key10025 in SharedTransition) {
-  exports[key10025] = SharedTransition[key10025];
-  continue;
-}
+
+export { worklet };
+export const cloneWorklet = (__workletHash) => {
+  if (typeof worklet === "function") {
+    const fn = f86245;
+    const _Math = Math;
+    fn.__workletHash = Math.random();
+    fn.__workletHash = __workletHash.__workletHash;
+    if (undefined !== __workletHash.__closure) {
+      const items = [];
+      HermesBuiltin.arraySpread(items, __workletHash.__closure, 0);
+      fn.__closure = items;
+    }
+    return fn;
+  } else {
+    throw new TypeError("Trying to call a non-function");
+  }
+};

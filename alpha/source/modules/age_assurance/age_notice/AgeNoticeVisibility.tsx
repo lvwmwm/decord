@@ -1,15 +1,15 @@
-// Module ID: 17096
-// Function ID: 17097
+// Module ID: 17211
+// Function ID: 17212
 // Name: AgeNoticeVisibility
-// Dependencies: [1391, 2125, 5967, 5966, 504, 2]
+// Dependencies: [1392, 2126, 6063, 6062, 504, 2]
 // Exports: shouldShowAgeNotice, useShouldShowAgeNotice, useShouldShowAgeNoticePromo
 
-// Module 17096 (AgeNoticeVisibility)
+// Module 17211 (AgeNoticeVisibility)
 import get_initialized from "get initialized" /* 504 */;
-import Server from "Server" /* 2125 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 5966 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5967 */;
-import UserStore from "UserStore" /* 1391 */;
+import Server from "Server" /* 2126 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 6062 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6063 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/age_assurance/age_notice/AgeNoticeVisibility.tsx");

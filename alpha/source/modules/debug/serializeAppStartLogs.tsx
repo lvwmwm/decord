@@ -1,12 +1,12 @@
-// Module ID: 11338
-// Function ID: 11339
+// Module ID: 11452
+// Function ID: 11453
 // Name: serializeAppStartLogs
-// Dependencies: [10, 12, 8386, 2]
+// Dependencies: [10, 12, 8484, 2]
 // Exports: default
 
-// Module 11338 (serializeAppStartLogs)
+// Module 11452 (serializeAppStartLogs)
 import _modDef12 from "module_12" /* 12 */;
-import ThreadUtils from "ThreadUtils" /* 8386 */;
+import ThreadUtils from "ThreadUtils" /* 8484 */;
 import size from "module_2" /* 2 */;
 
 let item, prefix, set;

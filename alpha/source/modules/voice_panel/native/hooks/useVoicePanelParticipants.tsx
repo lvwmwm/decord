@@ -1,21 +1,21 @@
-// Module ID: 20336
-// Function ID: 20337
+// Module ID: 20455
+// Function ID: 20456
 // Name: useVoicePanelParticipants
-// Dependencies: [32, 19, 5479, 6149, 502, 5151, 5495, 5491, 5496, 11997, 1071, 11957, 19171, 504, 18852, 11996, 11999, 2]
+// Dependencies: [32, 19, 5576, 6245, 502, 5248, 5592, 5588, 5593, 12111, 1071, 12071, 19289, 504, 18970, 12110, 12113, 2]
 // Exports: default, useChunkedParticipants
 
-// Module 20336 (useVoicePanelParticipants)
+// Module 20455 (useVoicePanelParticipants)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6149 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6245 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
-import VoiceStateStore from "VoiceStateStore" /* 5491 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5496 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11997 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5593 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12111 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

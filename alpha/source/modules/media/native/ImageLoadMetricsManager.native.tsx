@@ -1,19 +1,19 @@
-// Module ID: 20651
-// Function ID: 20652
+// Module ID: 20771
+// Function ID: 20772
 // Name: ImageLoadMetricsManager
-// Dependencies: [17, 1249, 1196, 5640, 1071, 20652, 1455, 7687, 20653, 1259, 2]
+// Dependencies: [17, 1249, 1196, 5737, 1071, 20772, 1456, 7783, 20773, 1259, 2]
 
-// Module 20651 (ImageLoadMetricsManager)
+// Module 20771 (ImageLoadMetricsManager)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import react_nativeDefault from "react-native" /* 20652 */;
-import buildImageLoadMetricProperties from "buildImageLoadMetricProperties" /* 20653 */;
+import react_nativeDefault from "react-native" /* 20772 */;
+import buildImageLoadMetricProperties from "buildImageLoadMetricProperties" /* 20773 */;
 import react_native from "react-native" /* 17 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
-import NetworkStore from "NetworkStore" /* 5640 */;
-import ApexExperiment from "ApexExperiment" /* 1455 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
+import NetworkStore from "NetworkStore" /* 5737 */;
+import ApexExperiment from "ApexExperiment" /* 1456 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 import size from "module_2" /* 2 */;
 
 let NativeEventEmitter;

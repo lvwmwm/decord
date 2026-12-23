@@ -1,31 +1,31 @@
-// Module ID: 19369
-// Function ID: 19370
+// Module ID: 19487
+// Function ID: 19488
 // Name: ConjureStandaloneScreen
-// Dependencies: [32, 19, 17, 5212, 5163, 5231, 5453, 1071, 21, 5299, 575, 9168, 504, 5456, 19370, 1508, 19379, 19372, 12369, 19384, 5692, 9807, 7884, 6952, 1114, 4434, 19704, 19730, 19739, 19740, 19444, 7436, 2]
+// Dependencies: [32, 19, 17, 5309, 5260, 5328, 5550, 1071, 21, 5396, 575, 9282, 504, 5553, 19488, 1509, 19497, 19490, 12483, 19502, 5788, 9921, 7982, 7048, 1114, 4497, 19817, 19843, 19854, 19855, 19559, 7532, 2]
 // Exports: default
 
-// Module 19369 (ConjureStandaloneScreen)
+// Module 19487 (ConjureStandaloneScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import ConjureActivity from "ConjureActivity" /* 5456 */;
-import NavigatorHeader2 from "NavigatorHeader" /* 6952 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7884 */;
-import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9168 */;
-import ConjureChatSceneDefault from "ConjureChatScene" /* 19370 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19379 */;
-import ConjureAddToServerSceneDefault from "ConjureAddToServerScene" /* 19739 */;
-import ConjureDebugSceneDefault from "ConjureDebugScene" /* 19740 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ConjureActivity from "ConjureActivity" /* 5553 */;
+import NavigatorHeader2 from "NavigatorHeader" /* 7048 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7982 */;
+import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9282 */;
+import ConjureChatSceneDefault from "ConjureChatScene" /* 19488 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19497 */;
+import ConjureAddToServerSceneDefault from "ConjureAddToServerScene" /* 19854 */;
+import ConjureDebugSceneDefault from "ConjureDebugScene" /* 19855 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -60,7 +60,7 @@ function GlobalChatScene(projectId) {
     }
     return result;
   }, items1);
-  return closure_11(fallbackGuildId(19370), { guildId, projectId, entryPoint, onExit });
+  return closure_11(fallbackGuildId(19488), { guildId, projectId, entryPoint, onExit });
 }
 function RoutedProjectOpener(request) {
   request = request.request;
@@ -236,7 +236,7 @@ export default function ConjureStandaloneScreen(guildId) {
       let intl;
       let tmp = null;
       if (closure_5) {
-        const obj = { title: intl.string(_modDef4434.uk6jhJ) };
+        const obj = { title: intl.string(_modDef4497.uk6jhJ) };
         const NavigatorHeader = NavigatorHeader2.NavigatorHeader;
         intl = intl2.intl;
         tmp = unpackModuleId(NavigatorHeader, obj);
@@ -255,10 +255,10 @@ export default function ConjureStandaloneScreen(guildId) {
       const children = [tmp4, ];
       if (closure_5) {
         const obj2 = { focusRequest };
-        tmp9Result = tmp9(tmp10(19704), obj2);
+        tmp9Result = tmp9(tmp10(19817), obj2);
       } else {
         const obj3 = { guildId };
-        tmp9Result = tmp9(tmp10(19730), obj3);
+        tmp9Result = tmp9(tmp10(19843), obj3);
       }
       children[1] = tmp9Result;
       return tmp(tmp2, { children });

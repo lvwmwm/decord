@@ -1,18 +1,18 @@
-// Module ID: 19300
-// Function ID: 19301
+// Module ID: 19418
+// Function ID: 19419
 // Name: MainTabsContentScrim
-// Dependencies: [17, 21, 5299, 575, 1661, 2]
+// Dependencies: [17, 21, 5396, 575, 1662, 2]
 // Exports: MainTabsContentScrim
 
-// Module 19300 (MainTabsContentScrim)
+// Module 19418 (MainTabsContentScrim)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 
 let obj2;
 const StyleSheet = react_native.StyleSheet;
@@ -36,11 +36,11 @@ export function MainTabsContentScrim(arg0) {
   let translateX;
   ({ translateX, maxWidth } = arg0);
   const tmp = closure_4();
-  const CLAMP = _mod1661.Extrapolation.CLAMP;
+  const CLAMP = _mod1662.Extrapolation.CLAMP;
   let items = [closure_5, , , , ];
-  const useAnimatedStyle = _mod1661.useAnimatedStyle;
-  _mod1661;
-  items[1] = _mod1661.interpolate;
+  const useAnimatedStyle = _mod1662.useAnimatedStyle;
+  _mod1662;
+  items[1] = _mod1662.interpolate;
   items[2] = translateX;
   items[3] = maxWidth;
   items[4] = CLAMP;
@@ -65,5 +65,5 @@ export function MainTabsContentScrim(arg0) {
   MainTabsContentScrimTsx1.__initData = tmp4;
   const animatedStyle = useAnimatedStyle(MainTabsContentScrimTsx1);
   const items2 = [tmp.scrim, animatedStyle];
-  return jsx(_modDef1661.View, { style: items2, pointerEvents: "none" });
+  return jsx(_modDef1662.View, { style: items2, pointerEvents: "none" });
 }

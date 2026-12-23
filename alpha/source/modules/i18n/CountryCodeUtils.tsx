@@ -1,14 +1,14 @@
-// Module ID: 5956
-// Function ID: 5957
+// Module ID: 6052
+// Function ID: 6053
 // Name: CountryCodeUtils
-// Dependencies: [5957, 38, 1114, 5958, 5959, 2]
+// Dependencies: [6053, 38, 1114, 6054, 6055, 2]
 // Exports: convertToAlpha2, getCountryCodeByAlpha2, getCountryCodeByCountryName, getDefaultCountryCode, getI18NCountryName, getI18NCountryNameSafe
 
-// Module 5956 (CountryCodeUtils)
+// Module 6052 (CountryCodeUtils)
 import intl2 from "intl" /* 1114 */;
-import CountriesDefault from "Countries" /* 5957 */;
-import CountryCodes from "CountryCodes" /* 5958 */;
-import CountryCodesISO3to2 from "CountryCodesISO3to2" /* 5959 */;
+import CountriesDefault from "Countries" /* 6053 */;
+import CountryCodes from "CountryCodes" /* 6054 */;
+import CountryCodesISO3to2 from "CountryCodesISO3to2" /* 6055 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

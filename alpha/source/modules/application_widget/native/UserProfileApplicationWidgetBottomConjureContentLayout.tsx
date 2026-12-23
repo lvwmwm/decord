@@ -1,19 +1,19 @@
-// Module ID: 15337
-// Function ID: 15338
+// Module ID: 15453
+// Function ID: 15454
 // Name: UserProfileApplicationWidgetBottomConjureContentLayout
-// Dependencies: [19, 17, 21, 5299, 575, 15327, 10973, 10970, 15329, 15328, 5827, 6023, 8054, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 15443, 11087, 11084, 15445, 15444, 5923, 6119, 8152, 2]
 // Exports: default
 
-// Module 15337 (UserProfileApplicationWidgetBottomConjureContentLayout)
+// Module 15453 (UserProfileApplicationWidgetBottomConjureContentLayout)
 import nativeDefault from "native" /* 575 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8054 */;
-import _mod10970 from "module_10970" /* 10970 */;
-import UserProfileApplicationWidgetSkeletons from "UserProfileApplicationWidgetSkeletons" /* 15328 */;
-import ApplicationWidgetMarkupUtils from "ApplicationWidgetMarkupUtils" /* 15329 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8152 */;
+import _mod11084 from "module_11084" /* 11084 */;
+import UserProfileApplicationWidgetSkeletons from "UserProfileApplicationWidgetSkeletons" /* 15444 */;
+import ApplicationWidgetMarkupUtils from "ApplicationWidgetMarkupUtils" /* 15445 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -84,14 +84,14 @@ function ConjureContentItem(widgetName) {
   let c7;
   const tmp = closure_8();
   const tmp3 = dependencyMap;
-  let obj = fields(15327);
+  let obj = fields(15443);
   let closure_4 = obj.useEmojiOverflowStyle("body-sm/normal");
-  let obj2 = fields(15327);
+  let obj2 = fields(15443);
   let closure_5 = obj2.useEmojiOverflowStyle("body-xs/normal");
-  const WIDGET_BOTTOM_CONJURE_SINGLE_LINE_LIST = fields(10973).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_SINGLE_LINE_LIST;
-  const WIDGET_BOTTOM_CONJURE_GRID = fields(10973).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_GRID;
+  const WIDGET_BOTTOM_CONJURE_SINGLE_LINE_LIST = fields(11087).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_SINGLE_LINE_LIST;
+  const WIDGET_BOTTOM_CONJURE_GRID = fields(11087).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_GRID;
   const url = fields.url;
-  let items = [fields(10970).ResolvedValueType.STRING];
+  let items = [fields(11084).ResolvedValueType.STRING];
   let iter = resolveFieldValue(url, items);
   let value;
   if (iter != null) {
@@ -100,21 +100,21 @@ function ConjureContentItem(widgetName) {
   c6 = value;
   let isSafeConjureItemUrlResult = !disableInteraction;
   if (isSafeConjureItemUrlResult) {
-    const tmp2Result = fields(10970);
+    const tmp2Result = fields(11084);
     isSafeConjureItemUrlResult = tmp2Result.isSafeConjureItemUrl(value);
   }
   c7 = isSafeConjureItemUrlResult;
   let fieldValue = null;
   if (slots.has("thumbnail")) {
     const thumbnail = fields.thumbnail;
-    const items1 = [tmp2(10970).ResolvedValueType.MEDIA];
+    const items1 = [tmp2(11084).ResolvedValueType.MEDIA];
     fieldValue = resolveFieldValue(thumbnail, items1);
   }
   const current = fields.current;
-  const items2 = [tmp2(10970).ResolvedValueType.NUMBER];
+  const items2 = [tmp2(11084).ResolvedValueType.NUMBER];
   const iter2 = resolveFieldValue(current, items2);
   const max = fields.max;
-  const items3 = [tmp2(10970).ResolvedValueType.NUMBER];
+  const items3 = [tmp2(11084).ResolvedValueType.NUMBER];
   const iter3 = resolveFieldValue(max, items3);
   let isFiniteResult = null != iter2;
   if (isFiniteResult) {
@@ -130,7 +130,7 @@ function ConjureContentItem(widgetName) {
       if (Number.isFinite(iter3.value)) {
         num = 0;
         if (iter3.value > 0) {
-          const tmp2Result2 = fields(10970);
+          const tmp2Result2 = fields(11084);
           num = tmp2Result2.resolveProgressPercentage(iter2, iter3);
         }
       }
@@ -150,11 +150,11 @@ function ConjureContentItem(widgetName) {
     if (null != fieldValue) {
       let obj3 = { source: obj4, style: singleThumbnail, resizeMode: "cover" };
       obj4 = { uri: fieldValue.media.url };
-      tmp14 = closure_5(resolveFieldValue(6023), obj3);
+      tmp14 = closure_5(resolveFieldValue(6119), obj3);
     } else {
       let tmp13 = closure_5;
       const obj5 = { style: singleThumbnail };
-      tmp14 = closure_5(tmp2(15328).ImageSkeleton, obj5);
+      tmp14 = closure_5(tmp2(15444).ImageSkeleton, obj5);
     }
     tmp12 = tmp14;
   }
@@ -167,7 +167,7 @@ function ConjureContentItem(widgetName) {
       if ("label" === label) {
         str = "body-sm/normal";
       }
-      const items = [_mod10970.ResolvedValueType.STRING, _mod10970.ResolvedValueType.NUMBER];
+      const items = [_mod11084.ResolvedValueType.STRING, _mod11084.ResolvedValueType.NUMBER];
       const iter = resolveFieldValue(fields[label], items);
       if (null == iter) {
         const obj = { variant: str };
@@ -190,7 +190,7 @@ function ConjureContentItem(widgetName) {
           }
           const obj3 = { variant: str, color: str5, lineClamp: 1, style: "label" === label ? closure_4 : hasOwnProperty, children: result };
           str5 = "text-link";
-          const Text = tmp3(5827).Text;
+          const Text = tmp3(5923).Text;
           const tmp13 = hasOwnProperty;
           if (!tmp6) {
             let str6 = "text-subtle";
@@ -264,7 +264,7 @@ function ConjureContentItem(widgetName) {
     if (null == label) {
       return null;
     } else {
-      const items = [_mod10970.ResolvedValueType.STRING, _mod10970.ResolvedValueType.NUMBER];
+      const items = [_mod11084.ResolvedValueType.STRING, _mod11084.ResolvedValueType.NUMBER];
       const iter = resolveFieldValue(label, items);
       const tmp7 = require;
       if (null == iter) {
@@ -277,7 +277,7 @@ function ConjureContentItem(widgetName) {
         } else {
           formatResult = iter.value;
         }
-        const tmp7Result = tmp7(15329);
+        const tmp7Result = tmp7(15445);
         const result = tmp7Result.parseApplicationWidgetTextToAST(formatResult);
         const _Array = Array;
         if (Array.isArray(result)) {
@@ -463,9 +463,9 @@ export default function UserProfileApplicationWidgetBottomConjureContentLayout(w
   const gridRow = tmp;
   const layout = bottomConfig.layout;
   const components = bottomConfig.components;
-  let obj = require("module_10970");
+  let obj = require("module_11084");
   const orderedConjureItemsResult = obj.orderedConjureItems(components);
-  let obj2 = require("module_10970");
+  let obj2 = require("module_11084");
   const slots = obj2.conjureItemSlots(orderedConjureItemsResult);
   if (layout === require("ApplicationWidgetLayoutName").ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_GRID) {
     const grid = components.grid;

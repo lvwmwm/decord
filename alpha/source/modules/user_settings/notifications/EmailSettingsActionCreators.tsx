@@ -1,17 +1,17 @@
-// Module ID: 18001
-// Function ID: 18002
+// Module ID: 18116
+// Function ID: 18117
 // Name: EmailSettingsActionCreators
-// Dependencies: [5, 16047, 18002, 1071, 572, 5674, 1267, 5162, 18003, 2]
+// Dependencies: [5, 16165, 18117, 1071, 572, 5770, 1267, 5259, 18118, 2]
 // Exports: fetchEmailSettings, updateEmailSetting, updateMarketingEmailSettings
 
-// Module 18001 (EmailSettingsActionCreators)
+// Module 18116 (EmailSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5674 */;
-import EmailSettingsConstants from "EmailSettingsConstants" /* 18002 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5770 */;
+import EmailSettingsConstants from "EmailSettingsConstants" /* 18117 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmailSettingsStore from "EmailSettingsStore" /* 16047 */;
+import EmailSettingsStore from "EmailSettingsStore" /* 16165 */;
 import size from "module_2" /* 2 */;
 
 let c4, closure_3, closure_4;

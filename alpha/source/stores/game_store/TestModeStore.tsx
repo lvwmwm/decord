@@ -1,15 +1,15 @@
-// Module ID: 5485
-// Function ID: 5486
+// Module ID: 5582
+// Function ID: 5583
 // Name: TestModeStore
-// Dependencies: [1195, 1234, 2171, 504, 5127, 572, 2]
+// Dependencies: [1195, 1234, 2172, 504, 5224, 572, 2]
 
-// Module 5485 (TestModeStore)
+// Module 5582 (TestModeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import UserSettings from "UserSettings" /* 5127 */;
+import UserSettings from "UserSettings" /* 5224 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import LibraryApplicationStore from "LibraryApplicationStore" /* 2171 */;
+import LibraryApplicationStore from "LibraryApplicationStore" /* 2172 */;
 import size from "module_2" /* 2 */;
 
 let originURL;

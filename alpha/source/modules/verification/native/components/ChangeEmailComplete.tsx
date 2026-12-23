@@ -1,22 +1,22 @@
-// Module ID: 7435
-// Function ID: 7436
+// Module ID: 7531
+// Function ID: 7532
 // Name: ChangeEmailComplete
-// Dependencies: [19, 17, 6951, 21, 5299, 575, 6949, 6023, 7033, 5827, 1114, 5841, 2]
+// Dependencies: [19, 17, 7047, 21, 5396, 575, 7045, 6119, 7129, 5923, 1114, 5937, 2]
 // Exports: default
 
-// Module 7435 (ChangeEmailComplete)
+// Module 7531 (ChangeEmailComplete)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import components_Button_Button from "components/Button/Button" /* 5841 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 6949 */;
-import ChangeEmailStore from "ChangeEmailStore" /* 6951 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7033 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 7045 */;
+import ChangeEmailStore from "ChangeEmailStore" /* 7047 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7129 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c3;

@@ -1,26 +1,26 @@
-// Module ID: 16942
-// Function ID: 16943
+// Module ID: 17057
+// Function ID: 17058
 // Name: EditableTileBannerImageButton
-// Dependencies: [19, 17, 5300, 21, 504, 5127, 16931, 1114, 6023, 1418, 1089, 2]
+// Dependencies: [19, 17, 5397, 21, 504, 5224, 17046, 1114, 6119, 1419, 1089, 2]
 // Exports: default
 
-// Module 16942 (EditableTileBannerImageButton)
+// Module 17057 (EditableTileBannerImageButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import intl2 from "intl" /* 1114 */;
-import AvatarUtils from "AvatarUtils" /* 1418 */;
-import UserSettings from "UserSettings" /* 5127 */;
-import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 16931 */;
+import AvatarUtils from "AvatarUtils" /* 1419 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import UserProfileEditableTileBaseDefault from "UserProfileEditableTileBase" /* 17046 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 import size from "module_2" /* 2 */;
 
 let c3;
 let closure_4;
 let tmp8;
-const FastImageDefault = tmp8(6023);
+const FastImageDefault = tmp8(6119);
 ({ StyleSheet: c3, View: closure_4 } = react_native);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/user_profile/native/EditableTileBannerImageButton.tsx");

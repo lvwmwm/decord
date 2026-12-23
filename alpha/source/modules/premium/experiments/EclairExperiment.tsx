@@ -1,11 +1,11 @@
-// Module ID: 10076
-// Function ID: 10077
+// Module ID: 10190
+// Function ID: 10191
 // Name: EclairExperiment
-// Dependencies: [1455, 2]
+// Dependencies: [1456, 2]
 // Exports: getIsEclairEnabled
 
-// Module 10076 (EclairExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 10190 (EclairExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-11-eclair", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

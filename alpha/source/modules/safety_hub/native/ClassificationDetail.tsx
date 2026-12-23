@@ -1,32 +1,32 @@
-// Module ID: 12921
-// Function ID: 12922
+// Module ID: 13036
+// Function ID: 13037
 // Name: ClassificationDetail
-// Dependencies: [19, 17, 2198, 8139, 8113, 1071, 21, 5299, 575, 5827, 8114, 1114, 504, 3750, 12922, 6015, 11216, 6924, 5841, 12923, 12925, 1259, 12926, 6063, 6068, 12927, 7692, 12932, 8112, 2]
+// Dependencies: [19, 17, 2199, 8237, 8211, 1071, 21, 5396, 575, 5923, 8212, 1114, 504, 3813, 13037, 6111, 11330, 7020, 5937, 13038, 13040, 1259, 13041, 6159, 6164, 13042, 7788, 13047, 8210, 2]
 // Exports: default
 
-// Module 12921 (ClassificationDetail)
+// Module 13036 (ClassificationDetail)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import _modDef3750 from "module_3750" /* 3750 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import components_Button_Button from "components/Button/Button" /* 5841 */;
-import LinkingDefault from "Linking" /* 6015 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 6063 */;
-import MetricEvents from "MetricEvents" /* 6068 */;
-import TableRow2 from "TableRow" /* 6924 */;
-import SafetyHubModels from "SafetyHubModels" /* 8114 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 12922 */;
-import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 12926 */;
-import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 12927 */;
+import _modDef3813 from "module_3813" /* 3813 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import LinkingDefault from "Linking" /* 6111 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6159 */;
+import MetricEvents from "MetricEvents" /* 6164 */;
+import TableRow2 from "TableRow" /* 7020 */;
+import SafetyHubModels from "SafetyHubModels" /* 8212 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13037 */;
+import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 13041 */;
+import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 13042 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import LocaleStore from "LocaleStore" /* 2198 */;
-import SafetyHubStore from "SafetyHubStore" /* 8139 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8113 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
+import SafetyHubStore from "SafetyHubStore" /* 8237 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8211 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -60,7 +60,7 @@ function ClassificationHeader(classificationTypeText) {
   guildMetadata = classificationTypeText.guildMetadata;
   const tmp = closure_16();
   const items = [classificationTypeText, guildMetadata];
-  let obj = { style: tmp.header, children: closure_13(classificationTypeText(5827).Text, obj2) };
+  let obj = { style: tmp.header, children: closure_13(classificationTypeText(5923).Text, obj2) };
   const memo = react.useMemo(() => {
     let formatResult;
     let name;
@@ -207,7 +207,7 @@ function ManualReviewDecidedUnderageActionsTaken() {
   intl = intl4.intl;
   items = [map1(SectionHeader, obj2), ];
   const obj3 = { style: tmp.actionsTaken, children: map1(BulletRow, obj4) };
-  obj4 = { large: true, children: intl2.string(_modDef3750.rn3Gto) };
+  obj4 = { large: true, children: intl2.string(_modDef3813.rn3Gto) };
   intl2 = intl4.intl;
   items[1] = map1(React3, obj3);
   return gesture(React3, obj);
@@ -235,7 +235,7 @@ function ManualReviewDecidedUnderageGuidance() {
   intl = intl4.intl;
   items = [map1(SectionHeader, obj2), ];
   const obj3 = { style: tmp.actionsTaken, children: map1(BulletRow, obj4) };
-  obj4 = { large: true, children: intl2.string(_modDef3750["yV/t/V"]) };
+  obj4 = { large: true, children: intl2.string(_modDef3813["yV/t/V"]) };
   intl2 = intl4.intl;
   items[1] = map1(React3, obj3);
   return gesture(React3, obj);
@@ -287,11 +287,11 @@ function ClassificationPolicyCard(policyExplainerLink) {
   const obj3 = { style: tmp.classificationPolicyCardIcon, children: closure_13(ShieldIcon, obj4) };
   obj4 = { size: "sm", color: nativeDefault.colors.TEXT_LINK };
   tmp2 = TouchableHitBoxDefault;
-  ShieldIcon = policyExplainerLink(11216).ShieldIcon;
+  ShieldIcon = policyExplainerLink(11330).ShieldIcon;
   items = [closure_13(closure_4, obj3), ];
   const obj5 = { style: tmp.classificationPolicyCardContent, children: closure_13(Text, obj6) };
   obj6 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.format(policyExplainerLink(1114).t.zxUdpj, { classificationDescription: classificationTypeText }) };
-  Text = policyExplainerLink(5827).Text;
+  Text = policyExplainerLink(5923).Text;
   intl = policyExplainerLink(1114).intl;
   items[1] = closure_13(closure_4, obj5);
   return closure_13(closure_4, obj);
@@ -378,7 +378,7 @@ function ManualReviewDecidedUnderageFooter(arg0) {
   let intl;
   let tosLink;
   ({ tosLink, communityGuidelinesLink } = arg0);
-  const obj = { variant: "body-sm/normal", color: "text-muted", children: intl.format(_modDef3750.vPOpia, { tosLink, communityGuidelinesLink }) };
+  const obj = { variant: "body-sm/normal", color: "text-muted", children: intl.format(_modDef3813.vPOpia, { tosLink, communityGuidelinesLink }) };
   const Text = Text_Text.Text;
   intl = intl4.intl;
   return map1(Text, obj);

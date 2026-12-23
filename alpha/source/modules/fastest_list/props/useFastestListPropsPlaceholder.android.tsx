@@ -1,13 +1,13 @@
-// Module ID: 7499
-// Function ID: 7500
+// Module ID: 7595
+// Function ID: 7596
 // Name: useFastestListPropsPlaceholder
-// Dependencies: [19, 17, 7500, 5296, 2]
+// Dependencies: [19, 17, 7596, 5393, 2]
 // Exports: default
 
-// Module 7499 (useFastestListPropsPlaceholder)
+// Module 7595 (useFastestListPropsPlaceholder)
 import react_native from "react-native" /* 17 */;
-import ColorUtils from "ColorUtils" /* 5296 */;
-import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7500 */;
+import ColorUtils from "ColorUtils" /* 5393 */;
+import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7596 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -24,7 +24,7 @@ function createNativePlaceholderConfig(listFooter) {
   if (type == null) {
     NONE = FastestListPropsPlaceholder.FastestListPropsPlaceholderType.NONE;
   }
-  size = { borderRadius: "t", borderTopLeftRadius: "description", borderTopRightRadius: "code", borderBottomLeftRadius: "registerAsset", borderBottomRightRadius: "push", divider: "t", dividerColor: "code", dividerPaddingLeft: "guild", dividerPaddingRight: "username", placeholderShape: "JSON", placeholderShapeColor: "t", placeholderShapeCount: "fileBytes", placeholderShapeGap: "Date", placeholderShapePaddingHorizontal: "AnalyticEvents", placeholderShapePaddingVertical: "AnalyticEvents", placeholderFeedBackgroundColor: "AnalyticEvents", placeholderFeedColor: "color", placeholderFeedLabelPadding: "floor", placeholderFeedLabelPaddingInnerRatio: "getGuild", placeholderFeedLabelSize: "icon", placeholderFeedLabelSecondarySize: "space", placeholderFeedPadding: "code", placeholderFeedShape: "resolve", placeholderFeedShapeSize: "paddingTop", placeholderType: NONE, width: "\u{1F46E}\u{1F3FC}\u200D\u2640\uFE0F", height: true, verticalAlignment: null, horizontalAlignment: 8 };
+  size = { borderRadius: "t", borderTopLeftRadius: "description", borderTopRightRadius: "flags", borderBottomLeftRadius: "JSON", borderBottomRightRadius: "Date", divider: "AnalyticEvents", dividerColor: "AnalyticEvents", dividerPaddingLeft: "LengthDelimited", dividerPaddingRight: "Date", placeholderShape: "AnalyticEvents", placeholderShapeColor: "AnalyticEvents", placeholderShapeCount: "d", placeholderShapeGap: "Date", placeholderShapePaddingHorizontal: "AnalyticEvents", placeholderShapePaddingVertical: "AnalyticEvents", placeholderFeedBackgroundColor: "Map", placeholderFeedColor: "Date", placeholderFeedLabelPadding: "AnalyticEvents", placeholderFeedLabelPaddingInnerRatio: "AnalyticEvents", placeholderFeedLabelSize: "Math", placeholderFeedLabelSecondarySize: "Date", placeholderFeedPadding: "AnalyticEvents", placeholderFeedShape: "AnalyticEvents", placeholderFeedShapeSize: "code", placeholderType: NONE, width: null, height: null, verticalAlignment: null, horizontalAlignment: null };
   if (null == listFooter) {
     return size;
   } else {

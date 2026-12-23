@@ -1,30 +1,30 @@
-// Module ID: 9872
-// Function ID: 9873
+// Module ID: 9986
+// Function ID: 9987
 // Name: ChannelListStore
-// Dependencies: [5150, 5204, 5938, 6231, 5233, 1234, 502, 7686, 5151, 9873, 5231, 5478, 5203, 6167, 1081, 9874, 12, 1258, 5221, 11, 504, 572, 2]
+// Dependencies: [5247, 5301, 6034, 6327, 5330, 1234, 502, 7782, 5248, 9987, 5328, 5575, 5300, 6263, 1081, 9988, 12, 1258, 5318, 11, 504, 572, 2]
 
-// Module 9872 (ChannelListStore)
+// Module 9986 (ChannelListStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5221 */;
-import ChannelListStateDefault from "ChannelListState" /* 9874 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
-import GatedChannelStore from "GatedChannelStore" /* 5204 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5938 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6231 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5233 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5318 */;
+import ChannelListStateDefault from "ChannelListState" /* 9988 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
+import GatedChannelStore from "GatedChannelStore" /* 5301 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6034 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6327 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5330 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7686 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9873 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import ReadStateStore from "ReadStateStore" /* 5478 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7782 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9987 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import ReadStateStore from "ReadStateStore" /* 5575 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

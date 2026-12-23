@@ -1,13 +1,13 @@
-// Module ID: 6127
-// Function ID: 6128
+// Module ID: 6223
+// Function ID: 6224
 // Name: UserTrialOfferRecord
-// Dependencies: [1411, 6128, 1393, 6129, 2]
+// Dependencies: [1412, 6224, 1394, 6225, 2]
 
-// Module 6127 (UserTrialOfferRecord)
-import PremiumConstants from "PremiumConstants" /* 1393 */;
-import OfferDateUtils from "OfferDateUtils" /* 6129 */;
-import Record from "Record" /* 1411 */;
-import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6128 */;
+// Module 6223 (UserTrialOfferRecord)
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import OfferDateUtils from "OfferDateUtils" /* 6225 */;
+import Record from "Record" /* 1412 */;
+import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6224 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = PremiumConstants.PREMIUM_TIER_2_REFERRAL_TRIAL_ID;
@@ -15,7 +15,7 @@ class UserTrialOfferRecord extends Record {
   constructor(referrer) {
     let expiresAt;
     let referrerId;
-    const tmp = new UserTrialOfferRecord(new.target, this, referrer);
+    const tmp = new UserTrialOfferRecord(new.target, this, referrer, UserTrialOfferRecord);
     ({ id: tmp.id, userId: tmp.userId, trialId: tmp.trialId, expiresAt } = referrer);
     if (expiresAt == null) {
       expiresAt = null;
@@ -46,6 +46,11 @@ class UserTrialOfferRecord extends Record {
       flag = false;
     }
     tmp.isGeneric = flag;
+    let prop = referrer.paymentGatewayOfferNames;
+    if (prop == null) {
+      prop = {};
+    }
+    tmp.paymentGatewayOfferNames = prop;
     return tmp;
   }
   static createFromServer(id) {
@@ -55,9 +60,10 @@ class UserTrialOfferRecord extends Record {
     let fromServer;
     let obj2;
     let obj3;
+    let prop;
     let referrer;
     let referrer_id;
-    const obj = { id: id.id, userId: id.user_id, trialId: id.trial_id, expiresAt: date, acknowledgedAt: obj2.parseOptionalOfferDate(id.acknowledged_at), offerExpiresAt: obj3.parseOptionalOfferDate(id.offer_expires_at), referrerId: referrer_id, referrer, subscriptionTrial: fromServer, redeemedAt: date1, isGeneric: flag };
+    const obj = { id: id.id, userId: id.user_id, trialId: id.trial_id, expiresAt: date, acknowledgedAt: obj2.parseOptionalOfferDate(id.acknowledged_at), offerExpiresAt: obj3.parseOptionalOfferDate(id.offer_expires_at), referrerId: referrer_id, referrer, subscriptionTrial: fromServer, redeemedAt: date1, isGeneric: flag, paymentGatewayOfferNames: prop };
     date = null;
     const tmp = UserTrialOfferRecord;
     if (null != id.expires_at) {
@@ -90,6 +96,10 @@ class UserTrialOfferRecord extends Record {
     flag = id.is_generic;
     if (flag == null) {
       flag = false;
+    }
+    prop = id.payment_gateway_offer_names;
+    if (prop == null) {
+      prop = {};
     }
     return new tmp(obj);
   }

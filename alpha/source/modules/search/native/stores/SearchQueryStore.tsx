@@ -1,22 +1,22 @@
-// Module ID: 12284
-// Function ID: 12285
+// Module ID: 12398
+// Function ID: 12399
 // Name: SearchQueryStore
-// Dependencies: [5151, 5241, 1391, 9188, 9187, 1071, 5924, 1114, 12277, 12285, 2169, 504, 572, 2]
+// Dependencies: [5248, 5338, 1392, 9302, 9301, 1071, 6020, 1114, 12391, 12399, 2170, 504, 572, 2]
 
-// Module 12284 (SearchQueryStore)
+// Module 12398 (SearchQueryStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1114 */;
-import useChannelName from "useChannelName" /* 5924 */;
-import TrackingConstants from "TrackingConstants" /* 9187 */;
-import SearchUtils from "SearchUtils" /* 12277 */;
-import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 12285 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
-import SearchConstants from "SearchConstants" /* 9188 */;
+import useChannelName from "useChannelName" /* 6020 */;
+import TrackingConstants from "TrackingConstants" /* 9301 */;
+import SearchUtils from "SearchUtils" /* 12391 */;
+import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 12399 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
+import SearchConstants from "SearchConstants" /* 9302 */;
 import Constants from "Constants" /* 1071 */;
-import FunctionUtils from "FunctionUtils" /* 2169 */;
+import FunctionUtils from "FunctionUtils" /* 2170 */;
 import size from "module_2" /* 2 */;
 
 let c10;

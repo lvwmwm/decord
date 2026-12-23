@@ -1,13 +1,13 @@
-// Module ID: 5481
-// Function ID: 5482
+// Module ID: 5578
+// Function ID: 5579
 // Name: FramesConstants
-// Dependencies: [1071, 5482, 38, 2]
+// Dependencies: [1071, 5579, 38, 2]
 // Exports: asLaunched, getFrameHostWindowKey, getFrameIntentForSurface, getFrameLaunchChannelId, getFrameLaunchParams, getFrameSurfaceForChannel, getPipOrientationLockStateForFrame, isLaunched, makeFrameId
 
-// Module 5481 (FramesConstants)
+// Module 5578 (FramesConstants)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
 import size from "module_2" /* 2 */;
 
 const ChannelTypes = Constants.ChannelTypes;

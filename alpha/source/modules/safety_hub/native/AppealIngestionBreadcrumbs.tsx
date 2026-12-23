@@ -1,16 +1,16 @@
-// Module ID: 12941
-// Function ID: 12942
+// Module ID: 13056
+// Function ID: 13057
 // Name: AppealIngestionBreadcrumbs
-// Dependencies: [19, 17, 21, 5299, 575, 5827, 1114, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 5923, 1114, 2]
 // Exports: default
 
-// Module 12941 (AppealIngestionBreadcrumbs)
+// Module 13056 (AppealIngestionBreadcrumbs)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5827 */;
+import Text_Text from "Text/Text" /* 5923 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

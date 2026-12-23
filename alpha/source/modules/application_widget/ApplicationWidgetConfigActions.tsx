@@ -1,15 +1,15 @@
-// Module ID: 7917
-// Function ID: 7918
+// Module ID: 8015
+// Function ID: 8016
 // Name: ApplicationWidgetConfigActions
-// Dependencies: [5, 7885, 1071, 5391, 559, 1088, 572, 1288, 1245, 2]
+// Dependencies: [5, 7983, 1071, 5488, 559, 1088, 572, 1289, 1245, 2]
 // Exports: fetchDeveloperWidgetConfigs, fetchFeaturedWidgetConfigs, fetchWidgetConfigs
 
-// Module 7917 (ApplicationWidgetConfigActions)
+// Module 8015 (ApplicationWidgetConfigActions)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5391 */;
-import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 7885 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5488 */;
+import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 7983 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Backoff from "Backoff" /* 559 */;
 import Dispatcher from "Dispatcher" /* 572 */;

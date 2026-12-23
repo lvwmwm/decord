@@ -1,12 +1,12 @@
-// Module ID: 15751
-// Function ID: 15752
+// Module ID: 15868
+// Function ID: 15869
 // Name: GuildBadgeMaple
-// Dependencies: [19, 21, 15716, 8176, 2]
+// Dependencies: [19, 21, 15833, 8274, 2]
 // Exports: GuildBadgeMaple
 
-// Module 15751 (GuildBadgeMaple)
-import inlineStyles from "inlineStyles" /* 8176 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15716 */;
+// Module 15868 (GuildBadgeMaple)
+import inlineStyles from "inlineStyles" /* 8274 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15833 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

@@ -1,21 +1,21 @@
-// Module ID: 7935
-// Function ID: 7936
+// Module ID: 8033
+// Function ID: 8034
 // Name: UserActionCreators
-// Dependencies: [5, 1410, 1391, 1071, 1072, 3, 1288, 572, 5674, 1351, 38, 5980, 2]
+// Dependencies: [5, 1411, 1392, 1071, 1072, 3, 1289, 572, 5770, 1352, 38, 6076, 2]
 // Exports: acceptAgreements, fetchCurrentUser, fetchMutualFriends, fetchProfile, getUser, insertStaticUser, setFlag
 
-// Module 7935 (UserActionCreators)
+// Module 8033 (UserActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import RouteConstants from "RouteConstants" /* 1072 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import AnalyticsSchema from "AnalyticsSchema" /* 1351 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5674 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import AnalyticsSchema from "AnalyticsSchema" /* 1352 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5770 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserRecord from "UserRecord" /* 1410 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserRecord from "UserRecord" /* 1411 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

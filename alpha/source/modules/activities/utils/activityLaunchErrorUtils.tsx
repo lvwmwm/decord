@@ -1,24 +1,24 @@
-// Module ID: 9995
-// Function ID: 9996
+// Module ID: 10109
+// Function ID: 10110
 // Name: activityLaunchErrorUtils
-// Dependencies: [5, 19, 9996, 5486, 1071, 21, 1114, 6750, 5042, 7914, 5127, 9997, 6243, 8759, 5976, 2197, 9998, 2]
+// Dependencies: [5, 19, 10110, 5583, 1071, 21, 1114, 6846, 5105, 8012, 5224, 10111, 6339, 8863, 6072, 2198, 10112, 2]
 // Exports: getActivityLaunchErrorInfo
 
-// Module 9995 (activityLaunchErrorUtils)
+// Module 10109 (activityLaunchErrorUtils)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl12 from "intl" /* 1114 */;
-import _modDef5042 from "module_5042" /* 5042 */;
-import UserSettings from "UserSettings" /* 5127 */;
-import DeveloperActivityShelfStore2 from "DeveloperActivityShelfStore" /* 5486 */;
-import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6243 */;
-import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6750 */;
-import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 7914 */;
-import InteractionUtils from "InteractionUtils" /* 8759 */;
-import fetchDeveloperApplications from "fetchDeveloperApplications" /* 9997 */;
+import _modDef5105 from "module_5105" /* 5105 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import DeveloperActivityShelfStore2 from "DeveloperActivityShelfStore" /* 5583 */;
+import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6339 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6846 */;
+import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 8012 */;
+import InteractionUtils from "InteractionUtils" /* 8863 */;
+import fetchDeveloperApplications from "fetchDeveloperApplications" /* 10111 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import LocationMetadataStore from "LocationMetadataStore" /* 9996 */;
+import LocationMetadataStore from "LocationMetadataStore" /* 10110 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, fetchState;
@@ -70,7 +70,7 @@ let obj = function _getActivityLaunchErrorInfo() {
             const intl9 = intl12.intl;
             const string = intl9.string;
             const pickCopyRefreshV3Split = CopyRefreshV3Split.pickCopyRefreshV3Split;
-            message = string(pickCopyRefreshV3Split(intl12.t["IOy+I5"], _modDef5042.KxWFP3));
+            message = string(pickCopyRefreshV3Split(intl12.t["IOy+I5"], _modDef5105.KxWFP3));
             const tmp106 = closure_1;
             if (closure_0 instanceof EmbeddedActivityClientErrorDefault) {
               ApiError = ClientError.ClientError;

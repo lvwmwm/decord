@@ -1,11 +1,11 @@
-// Module ID: 11783
-// Function ID: 11784
+// Module ID: 11897
+// Function ID: 11898
 // Name: useVerifyMentionResults
-// Dependencies: [19, 11784, 2]
+// Dependencies: [19, 11898, 2]
 // Exports: default
 
-// Module 11783 (useVerifyMentionResults)
-import useGuildMemberVerificationDefault from "useGuildMemberVerification" /* 11784 */;
+// Module 11897 (useVerifyMentionResults)
+import useGuildMemberVerificationDefault from "useGuildMemberVerification" /* 11898 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

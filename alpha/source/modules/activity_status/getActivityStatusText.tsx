@@ -1,18 +1,18 @@
-// Module ID: 10724
-// Function ID: 10725
+// Module ID: 10837
+// Function ID: 10838
 // Name: getActivityStatusText
-// Dependencies: [5689, 10725, 9451, 5690, 10726, 1114, 10727, 10728, 8890, 2]
+// Dependencies: [5785, 10838, 9565, 5786, 10839, 1114, 10840, 10841, 9004, 2]
 // Exports: default
 
-// Module 10724 (getActivityStatusText)
+// Module 10837 (getActivityStatusText)
 import intl9 from "intl" /* 1114 */;
-import ActivityTypes from "ActivityTypes" /* 5689 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 5690 */;
-import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8890 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9451 */;
-import StatusDisplayTypes from "StatusDisplayTypes" /* 10725 */;
-import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10727 */;
-import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10728 */;
+import ActivityTypes from "ActivityTypes" /* 5785 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5786 */;
+import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 9004 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9565 */;
+import StatusDisplayTypes from "StatusDisplayTypes" /* 10838 */;
+import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10840 */;
+import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10841 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activity_status/getActivityStatusText.tsx");
@@ -210,6 +210,6 @@ export default function getActivityStatusText(name) {
       obj17 = {};
     }
   }
-  const text = tmp20(10726)(tmp2);
+  const text = tmp20(10839)(tmp2);
   return { text, tooltip: text };
 };

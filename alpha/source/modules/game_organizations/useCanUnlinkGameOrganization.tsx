@@ -1,16 +1,16 @@
-// Module ID: 21026
-// Function ID: 21027
+// Module ID: 21147
+// Function ID: 21148
 // Name: useCanUnlinkGameOrganization
-// Dependencies: [5212, 5206, 5231, 1391, 1071, 504, 20962, 2]
+// Dependencies: [5309, 5303, 5328, 1392, 1071, 504, 21083, 2]
 // Exports: default
 
-// Module 21026 (useCanUnlinkGameOrganization)
+// Module 21147 (useCanUnlinkGameOrganization)
 import Constants from "Constants" /* 1071 */;
-import isGameOrganizationRole from "isGameOrganizationRole" /* 20962 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import UserStore from "UserStore" /* 1391 */;
+import isGameOrganizationRole from "isGameOrganizationRole" /* 21083 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

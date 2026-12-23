@@ -1,8 +1,8 @@
-// Module ID: 6597
-// Function ID: 6598
+// Module ID: 6693
+// Function ID: 6694
 // Dependencies: [2]
 
-// Module 6597
+// Module 6693
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/aura/magnetic.png.js");

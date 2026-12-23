@@ -1,13 +1,13 @@
-// Module ID: 16968
-// Function ID: 16969
+// Module ID: 17083
+// Function ID: 17084
 // Name: UserProfileClipsWidgetNotice
-// Dependencies: [19, 21, 1114, 15273, 15351, 8170, 2]
+// Dependencies: [19, 21, 1114, 15389, 15467, 8268, 2]
 // Exports: default
 
-// Module 16968 (UserProfileClipsWidgetNotice)
+// Module 17083 (UserProfileClipsWidgetNotice)
 import Fragment from "Fragment" /* 21 */;
-import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15273 */;
-import BoardWidgetUtils from "BoardWidgetUtils" /* 15351 */;
+import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15389 */;
+import BoardWidgetUtils from "BoardWidgetUtils" /* 15467 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,20 +1,20 @@
-// Module ID: 18806
-// Function ID: 18807
+// Module ID: 18921
+// Function ID: 18922
 // Name: AccountLinkBanner
-// Dependencies: [19, 17, 1391, 5146, 21, 575, 7744, 5865, 5846, 5299, 563, 7734, 7761, 6926, 6933, 7008, 1189, 5827, 1114, 5841, 9591, 2]
+// Dependencies: [19, 17, 1392, 5243, 21, 575, 7842, 5961, 5942, 5396, 563, 7832, 7859, 7022, 7029, 7104, 1189, 5923, 1114, 5937, 9705, 2]
 // Exports: getScaledAccountLinkBannerHeight
 
-// Module 18806 (AccountLinkBanner)
+// Module 18921 (AccountLinkBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
-import ButtonConstants from "ButtonConstants" /* 5846 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5865 */;
-import GameIcon from "GameIcon" /* 7744 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import ButtonConstants from "ButtonConstants" /* 5942 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5961 */;
+import GameIcon from "GameIcon" /* 7842 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -77,7 +77,7 @@ function AccountLinkLargeBanner(arg0) {
     const obj9 = { style: tmp.ellipsisDot };
     items3[2] = closure_6(View, obj9);
     items2[1] = closure_7(View, obj6);
-    const obj10 = { user: stateFromStores, size: require("native").AvatarSizes.LARGE_48, guildId: "backgroundColor" };
+    const obj10 = { user: stateFromStores, size: require("native").AvatarSizes.LARGE_48, guildId: "t" };
     const Avatar = tmp2(tmp3[16]).Avatar;
     items2[2] = closure_6(Avatar, obj10);
     items1[1] = closure_7(View, obj4);

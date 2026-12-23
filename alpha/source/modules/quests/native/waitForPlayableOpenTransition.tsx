@@ -1,10 +1,10 @@
-// Module ID: 20130
-// Function ID: 20131
+// Module ID: 20249
+// Function ID: 20250
 // Name: waitForPlayableOpenTransition
 // Dependencies: [2]
 // Exports: default
 
-// Module 20130 (waitForPlayableOpenTransition)
+// Module 20249 (waitForPlayableOpenTransition)
 import size from "module_2" /* 2 */;
 
 let c4;
@@ -14,7 +14,7 @@ const result = size.fileFinishedImporting("modules/quests/native/waitForPlayable
 export default function waitForPlayableOpenTransition(addListener, arg1) {
   let closure_2;
   let timeout;
-  const f140002 = () => {
+  const f140568 = () => {
     const isFocusedResult = closure_1_3 && !c4 && focused.isFocused();
     if (isFocusedResult) {
       c4 = true;
@@ -40,7 +40,7 @@ export default function waitForPlayableOpenTransition(addListener, arg1) {
         let isFocusedResult = c3 && !closure_4 && addListener.isFocused();
         if (isFocusedResult) {
           const _setTimeout = setTimeout;
-          timeout = setTimeout(f140002, 1000);
+          timeout = setTimeout(f140568, 1000);
         }
       }
     }
@@ -51,7 +51,7 @@ export default function waitForPlayableOpenTransition(addListener, arg1) {
     const isFocusedResult = c3 && !closure_4 && addListener.isFocused();
     if (isFocusedResult) {
       const _setTimeout = setTimeout;
-      timeout = setTimeout(f140002, 1000);
+      timeout = setTimeout(f140568, 1000);
     }
   });
   let closure_7 = addListener.addListener("blur", function clearFallback() {
@@ -67,7 +67,7 @@ export default function waitForPlayableOpenTransition(addListener, arg1) {
   }
   if (isFocusedResult) {
     let _setTimeout = setTimeout;
-    timeout = setTimeout(f140002, 1000);
+    timeout = setTimeout(f140568, 1000);
   }
   return () => {
     c3 = false;

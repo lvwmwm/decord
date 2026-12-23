@@ -1,14 +1,14 @@
-// Module ID: 6875
-// Function ID: 6876
+// Module ID: 6971
+// Function ID: 6972
 // Name: ForumSpoilerIcon
-// Dependencies: [19, 21, 575, 6022, 6845, 2]
+// Dependencies: [19, 21, 575, 6118, 6941, 2]
 // Exports: ForumSpoilerIcon
 
-// Module 6875 (ForumSpoilerIcon)
+// Module 6971 (ForumSpoilerIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 6845 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 6941 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

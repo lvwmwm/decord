@@ -1,13 +1,13 @@
-// Module ID: 14607
-// Function ID: 14608
+// Module ID: 14724
+// Function ID: 14725
 // Name: getDefaultOrientationLockState
-// Dependencies: [1502, 5449, 572, 2]
+// Dependencies: [1503, 5546, 572, 2]
 // Exports: getDefaultOrientationLockState, getIsTabletActivitySurface, setOrientationLockState
 
-// Module 14607 (getDefaultOrientationLockState)
+// Module 14724 (getDefaultOrientationLockState)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import useWindowDimensions from "useWindowDimensions" /* 1502 */;
-import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5449 */;
+import useWindowDimensions from "useWindowDimensions" /* 1503 */;
+import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5546 */;
 import size_mod from "module_2" /* 2 */;
 
 let size = size_mod;

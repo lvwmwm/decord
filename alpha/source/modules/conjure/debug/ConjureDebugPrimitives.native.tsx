@@ -1,10 +1,10 @@
-// Module ID: 19763
-// Function ID: 19764
+// Module ID: 19878
+// Function ID: 19879
 // Name: debug/ConjureDebugPrimitives
-// Dependencies: [2, 19761]
+// Dependencies: [2, 19876]
 
-// Module 19763 (debug/ConjureDebugPrimitives)
-import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19761 */;
+// Module 19878 (debug/ConjureDebugPrimitives)
+import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19876 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/debug/ConjureDebugPrimitives.native.tsx");

@@ -1,15 +1,15 @@
-// Module ID: 13809
-// Function ID: 13810
+// Module ID: 13926
+// Function ID: 13927
 // Name: GuildPowerupsActionCreators
-// Dependencies: [8598, 1071, 572, 13810, 6057, 1288, 13811, 1258, 2]
+// Dependencies: [8696, 1071, 572, 13927, 6153, 1289, 13928, 1258, 2]
 // Exports: disablePowerupForGuild, enablePowerupForGuild, fetchGuildBoostEntitlements, fetchPowerupCatalogForGuild, guildPowerupsAckNotification, guildPowerupsResetNotifications
 
-// Module 13809 (GuildPowerupsActionCreators)
+// Module 13926 (GuildPowerupsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8598 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8696 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

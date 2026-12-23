@@ -1,31 +1,74 @@
 // Module ID: 1986
 // Function ID: 1987
-// Dependencies: [1987, 1988, 1989, 1990, 1991]
+// Dependencies: [32, 19, 1981, 1652]
+// Exports: useKeyboardState
 
 // Module 1986
-import _mod1987 from "module_1987" /* 1987 */;
-import _mod1988 from "module_1988" /* 1988 */;
-import _mod1989 from "module_1989" /* 1989 */;
-import _mod1990 from "module_1990" /* 1990 */;
-import _mod1991 from "module_1991" /* 1991 */;
+import KeyboardController3 from "KeyboardController" /* 1981 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
+import react from "react" /* 19 */;
 
-for (const key10013 in _mod1987) {
-  exports[key10013] = _mod1987[key10013];
-  continue;
+let c3;
+let closure_4;
+({ useEffect: c3, useState: closure_4 } = react);
+let closure_5 = ["keyboardWillShow", "keyboardDidHide"];
+function getLatestState() {
+
 }
-for (const key10017 in _mod1988) {
-  exports[key10017] = _mod1988[key10017];
-  continue;
+function defaultSelector(arg0) {
+  return arg0;
 }
-for (const key10021 in _mod1989) {
-  exports[key10021] = _mod1989[key10021];
-  continue;
-}
-for (const key10025 in _mod1990) {
-  exports[key10025] = _mod1990[key10025];
-  continue;
-}
-for (const key10029 in _mod1991) {
-  exports[key10029] = _mod1991[key10029];
-  continue;
+
+export function useKeyboardState(arg0) {
+  let closure_1;
+  let first;
+  let tmp = arg0;
+  if (arg0 === undefined) {
+    tmp = defaultSelector;
+  }
+  let closure_0 = tmp;
+  closure_1 = undefined;
+  [first, closure_1] = closure_4(() => {
+    let KeyboardController2;
+    if (typeof getLatestState === "function") {
+      const obj = { isVisible: KeyboardController2.isVisible() };
+      const KeyboardController = KeyboardController3.KeyboardController;
+      const merged = Object.assign(KeyboardController.state());
+      KeyboardController2 = KeyboardController3.KeyboardController;
+      return tmp(obj);
+    } else {
+      throw new TypeError("Trying to call a non-function");
+    }
+  });
+  const tmp4 = closure_3(() => {
+    let KeyboardController2;
+    closure_0 = closure_1_5.map((item) => {
+      const KeyboardEvents = closure_0(closure_1[3]).KeyboardEvents;
+      return KeyboardEvents.addListener(item, () => {
+        let KeyboardController2;
+        if (typeof closure_2_6 === "function") {
+          const obj = { isVisible: KeyboardController2.isVisible() };
+          const KeyboardController = closure_0(closure_2_1[2]).KeyboardController;
+          const merged = Object.assign(KeyboardController.state());
+          KeyboardController2 = closure_0(closure_2_1[2]).KeyboardController;
+          return tmp(tmp2(obj));
+        } else {
+          throw new TypeError("Trying to call a non-function");
+        }
+      });
+    });
+    if (typeof getLatestState === "function") {
+      let obj = { isVisible: KeyboardController2.isVisible() };
+      let KeyboardController = closure_0(closure_1[2]).KeyboardController;
+      let merged = Object.assign(KeyboardController.state());
+      KeyboardController2 = closure_0(closure_1[2]).KeyboardController;
+      tmp(tmp2(obj));
+      return () => {
+        const item = closure_0.forEach((remove) => remove.remove());
+      };
+    } else {
+      throw new TypeError("Trying to call a non-function");
+    }
+  }, []);
+  return first;
 }

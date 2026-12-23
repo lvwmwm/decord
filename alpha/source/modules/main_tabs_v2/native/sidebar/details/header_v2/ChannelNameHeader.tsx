@@ -1,28 +1,28 @@
-// Module ID: 19928
-// Function ID: 19929
+// Module ID: 20050
+// Function ID: 20051
 // Name: ChannelNameHeader
-// Dependencies: [19, 17, 5151, 5163, 5231, 5688, 1391, 1071, 21, 5299, 575, 504, 1189, 5924, 1508, 5867, 6933, 5827, 1114, 5915, 4370, 10137, 6822, 10550, 7734, 5879, 2]
+// Dependencies: [19, 17, 5248, 5260, 5328, 5784, 1392, 1071, 21, 5396, 575, 504, 1189, 6020, 1509, 5963, 7029, 5923, 1114, 6011, 4433, 10251, 6918, 10664, 7832, 5975, 2]
 
-// Module 19928 (ChannelNameHeader)
+// Module 20050 (ChannelNameHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import _modDef4370 from "module_4370" /* 4370 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import transitionToChannel from "transitionToChannel" /* 5867 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
-import ChannelUtils from "ChannelUtils" /* 5915 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6822 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10137 */;
+import _modDef4433 from "module_4433" /* 4433 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import transitionToChannel from "transitionToChannel" /* 5963 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
+import ChannelUtils from "ChannelUtils" /* 6011 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6918 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10251 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import PresenceStore from "PresenceStore" /* 5688 */;
-import UserStore from "UserStore" /* 1391 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import PresenceStore from "PresenceStore" /* 5784 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -127,9 +127,9 @@ function ChannelSubtitle(channel) {
     let stringResult;
     if (channel.isGameInvitesChannel()) {
       const intl = tmp(1114).intl;
-      stringResult = intl.string(_modDef4370["D+2/QP"]);
+      stringResult = intl.string(_modDef4433["D+2/QP"]);
     } else {
-      const tmpResult = tmp(5915);
+      const tmpResult = tmp(6011);
       stringResult = tmpResult.channelTypeString(channel);
     }
     stateFromStores = stringResult;
@@ -139,7 +139,7 @@ function ChannelSubtitle(channel) {
     tmp6 = null;
     if ("" !== stateFromStores) {
       const obj2 = { variant: "body-sm/medium", color: "text-muted", lineClamp: 1, children: stateFromStores };
-      tmp6 = closure_12(tmp(5827).Text, obj2);
+      tmp6 = closure_12(tmp(5923).Text, obj2);
     }
   }
   return tmp6;
@@ -255,7 +255,7 @@ function DMChannelNameHeader(channel) {
   let analyticsLocations;
   const containerStyle = channel.containerStyle;
   let tmp = closure_15();
-  analyticsLocations = analyticsLocations(7734)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7832)().analyticsLocations;
   const items = [channel, analyticsLocations];
   const callback = react.useCallback(() => {
     const recipientId = channel.getRecipientId();
@@ -267,7 +267,7 @@ function DMChannelNameHeader(channel) {
   }, items);
   let obj = { style: items1, onPress: callback, children: closure_12(ChannelNameHeaderContent, { channel }) };
   items1 = [tmp.container, containerStyle];
-  const PressableOpacity = channel(6933).PressableOpacity;
+  const PressableOpacity = channel(7029).PressableOpacity;
   return closure_12(PressableOpacity, obj);
 }
 function DefaultChannelNameHeader(arg0) {

@@ -1,14 +1,14 @@
-// Module ID: 15027
-// Function ID: 15028
+// Module ID: 15144
+// Function ID: 15145
 // Name: ChannelMemberCountStore
-// Dependencies: [5882, 5151, 11, 504, 572, 2]
+// Dependencies: [5978, 5248, 11, 504, 572, 2]
 
-// Module 15027 (ChannelMemberCountStore)
+// Module 15144 (ChannelMemberCountStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5882 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5978 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import size from "module_2" /* 2 */;
 
 let closure_6;

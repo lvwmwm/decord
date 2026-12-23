@@ -1,13 +1,13 @@
-// Module ID: 12650
-// Function ID: 12651
+// Module ID: 12765
+// Function ID: 12766
 // Name: trackGameOrganizationInviteJoinClicked
-// Dependencies: [502, 1071, 5687, 12651, 2]
+// Dependencies: [502, 1071, 5783, 12766, 2]
 // Exports: default
 
-// Module 12650 (trackGameOrganizationInviteJoinClicked)
+// Module 12765 (trackGameOrganizationInviteJoinClicked)
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
-import getGameOrganizationInviteAnalyticsPropertiesDefault from "getGameOrganizationInviteAnalyticsProperties" /* 12651 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5783 */;
+import getGameOrganizationInviteAnalyticsPropertiesDefault from "getGameOrganizationInviteAnalyticsProperties" /* 12766 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

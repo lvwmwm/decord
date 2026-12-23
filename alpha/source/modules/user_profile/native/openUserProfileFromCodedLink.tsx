@@ -1,13 +1,13 @@
-// Module ID: 12649
-// Function ID: 12650
+// Module ID: 12764
+// Function ID: 12765
 // Name: openUserProfileFromCodedLink
-// Dependencies: [1391, 12208, 5879, 2]
+// Dependencies: [1392, 12322, 5975, 2]
 // Exports: default
 
-// Module 12649 (openUserProfileFromCodedLink)
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
-import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 12208 */;
-import UserStore from "UserStore" /* 1391 */;
+// Module 12764 (openUserProfileFromCodedLink)
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
+import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 12322 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/native/openUserProfileFromCodedLink.tsx");

@@ -1,8 +1,8 @@
-// Module ID: 13340
-// Function ID: 13341
+// Module ID: 13457
+// Function ID: 13458
 // Dependencies: [2]
 
-// Module 13340
+// Module 13457
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/EmojiAngryExample-1x.png.js");

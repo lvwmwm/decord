@@ -1,13 +1,13 @@
-// Module ID: 12207
-// Function ID: 12208
+// Module ID: 12321
+// Function ID: 12322
 // Name: getUserProfileEmbedProfileFrame
-// Dependencies: [8422, 8438, 8429, 2]
+// Dependencies: [8520, 8536, 8527, 2]
 // Exports: getUserProfileEmbedProfileFrame
 
-// Module 12207 (getUserProfileEmbedProfileFrame)
-import ProfileFrameRecord from "ProfileFrameRecord" /* 8429 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8422 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8438 */;
+// Module 12321 (getUserProfileEmbedProfileFrame)
+import ProfileFrameRecord from "ProfileFrameRecord" /* 8527 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8520 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8536 */;
 import size from "module_2" /* 2 */;
 
 const isProfileFrameRecord = ProfileFrameRecord.isProfileFrameRecord;

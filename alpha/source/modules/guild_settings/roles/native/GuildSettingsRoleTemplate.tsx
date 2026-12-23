@@ -1,28 +1,28 @@
-// Module ID: 20952
-// Function ID: 20953
+// Module ID: 21072
+// Function ID: 21073
 // Name: GuildSettingsRoleTemplate
-// Dependencies: [32, 19, 17, 5300, 5163, 20948, 1071, 21, 5299, 575, 7393, 1502, 5810, 1661, 1259, 5687, 9005, 6933, 5827, 10595, 1189, 12339, 5841, 1114, 2]
+// Dependencies: [32, 19, 17, 5397, 5260, 21068, 1071, 21, 5396, 575, 7489, 1503, 5906, 1662, 1259, 5783, 9119, 7029, 5923, 10708, 1189, 12453, 5937, 1114, 2]
 // Exports: default
 
-// Module 20952 (GuildSettingsRoleTemplate)
+// Module 21072 (GuildSettingsRoleTemplate)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5687 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5810 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7393 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12339 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5783 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5906 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7489 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12453 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20948 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 21068 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let title;
@@ -41,9 +41,9 @@ let obj3;
 let tmp11;
 let tmp2;
 let unpackModuleId;
-const _mod1661 = tmp11(1661);
-const _modDef9005 = tmp2(9005);
-const PaginationDefault = tmp2(10595);
+const _mod1662 = tmp11(1662);
+const _modDef9119 = tmp2(9119);
+const PaginationDefault = tmp2(10708);
 let _slicedToArray = _slicedToArray_mod;
 ({ View: hasOwnProperty, Dimensions, ScrollView: metroRequire } = react_native);
 ({ PermissionTemplateTypes: c9, PermissionTemplates: c10, DEFAULT_TEMPLATE_TYPE: unpackModuleId } = GuildSettingsRoleConstants);
@@ -126,10 +126,10 @@ export default function GuildSettingsRoleTemplate(arg0) {
       });
     }
   }, items);
-  const CLAMP = _mod1661.Extrapolation.CLAMP;
+  const CLAMP = _mod1662.Extrapolation.CLAMP;
   let items1 = [closure_18, , , , , ];
   const useCallback = obj.useCallback;
-  items1[1] = _mod1661.interpolate;
+  items1[1] = _mod1662.interpolate;
   items1[2] = tmp10;
   items1[3] = bound;
   items1[4] = CLAMP;
@@ -173,7 +173,7 @@ export default function GuildSettingsRoleTemplate(arg0) {
   const values = Object.values(closure_10);
   let obj3 = { ref, style: tmp.container, children: items5 };
   let obj4 = { style: tmp.sliderContainer, children: items4 };
-  let obj5 = { accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_14(_modDef9005, obj6) };
+  let obj5 = { accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_14(_modDef9119, obj6) };
   obj6 = { maximumValue: values.length - 1, minimumTrackTintColor: values[value].color, minimumValue: constants.COSMETIC, onSlidingComplete: updateLevel, style: tmp.slider, thumbTintColor: values[value].color, value, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no" };
   items4 = [closure_14(ref1, obj5), ];
   let obj7 = {

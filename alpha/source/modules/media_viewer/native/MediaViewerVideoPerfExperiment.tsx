@@ -1,11 +1,11 @@
-// Module ID: 9001
-// Function ID: 9002
+// Module ID: 9115
+// Function ID: 9116
 // Name: MediaViewerVideoPerfExperiment
-// Dependencies: [1455, 1382, 2]
+// Dependencies: [1456, 1383, 2]
 
-// Module 9001 (MediaViewerVideoPerfExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
+// Module 9115 (MediaViewerVideoPerfExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,16 +1,16 @@
-// Module ID: 9601
-// Function ID: 9602
+// Module ID: 9715
+// Function ID: 9716
 // Name: useFormattedExpirationLabel
-// Dependencies: [2177, 1114, 2]
+// Dependencies: [2178, 1114, 2]
 // Exports: default
 
-// Module 9601 (useFormattedExpirationLabel)
+// Module 9715 (useFormattedExpirationLabel)
 import intl4 from "intl" /* 1114 */;
-import _modDef2177 from "module_2177" /* 2177 */;
+import _modDef2178 from "module_2178" /* 2178 */;
 import size from "module_2" /* 2 */;
 
 function formatExpirationLabel(expiry) {
-  const tmp2 = _modDef2177();
+  const tmp2 = _modDef2178();
   if (expiry > tmp2) {
     const diffResult = expiry.diff(tmp2, "days");
     if (diffResult > 1) {

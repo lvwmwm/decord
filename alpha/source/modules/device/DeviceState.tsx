@@ -1,12 +1,12 @@
-// Module ID: 5642
-// Function ID: 5643
+// Module ID: 5739
+// Function ID: 5740
 // Name: DeviceState
-// Dependencies: [5643, 2, 5644]
+// Dependencies: [5740, 2, 5741]
 // Exports: logDeviceState
 
-// Module 5642 (DeviceState)
-import device_DeviceState from "device/DeviceState" /* 5643 */;
-import constants_DeviceState from "constants/DeviceState" /* 5644 */;
+// Module 5739 (DeviceState)
+import device_DeviceState from "device/DeviceState" /* 5740 */;
+import constants_DeviceState from "constants/DeviceState" /* 5741 */;
 import size from "module_2" /* 2 */;
 
 let logger;

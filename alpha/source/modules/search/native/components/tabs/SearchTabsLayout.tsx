@@ -1,28 +1,28 @@
-// Module ID: 19808
-// Function ID: 19809
+// Module ID: 19930
+// Function ID: 19931
 // Name: SearchTabsLayout
-// Dependencies: [19, 17, 8379, 12284, 12301, 9188, 1071, 21, 5299, 12, 12291, 19809, 12277, 19810, 12292, 12269, 19912, 13739, 7091, 1661, 12299, 12313, 12314, 12300, 1109, 19913, 19915, 19916, 13939, 504, 19917, 19918, 19919, 19920, 2]
+// Dependencies: [19, 17, 8477, 12398, 12415, 9302, 1071, 21, 5396, 12, 12405, 19931, 12391, 19932, 12406, 12383, 20034, 13856, 7187, 1662, 12413, 12427, 12428, 12414, 1109, 20035, 20037, 20038, 14056, 504, 20039, 20040, 20041, 20042, 2]
 // Exports: default
 
-// Module 19808 (SearchTabsLayout)
+// Module 19930 (SearchTabsLayout)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
-import SearchUtils from "SearchUtils" /* 12277 */;
-import TrackingDefault from "Tracking" /* 12291 */;
-import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12292 */;
-import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12299 */;
-import SearchActionCreatorsDefault from "SearchActionCreators" /* 12313 */;
-import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12314 */;
-import SearchTabsPageDefault from "SearchTabsPage" /* 19810 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import SearchUtils from "SearchUtils" /* 12391 */;
+import TrackingDefault from "Tracking" /* 12405 */;
+import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12406 */;
+import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12413 */;
+import SearchActionCreatorsDefault from "SearchActionCreators" /* 12427 */;
+import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12428 */;
+import SearchTabsPageDefault from "SearchTabsPage" /* 19932 */;
 import react from "react" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 8379 */;
-import SearchQueryStore from "SearchQueryStore" /* 12284 */;
-import SearchTabsLayoutStore from "SearchTabsLayoutStore" /* 12301 */;
-import SearchConstants from "SearchConstants" /* 9188 */;
+import SearchMessageStore from "SearchMessageStore" /* 8477 */;
+import SearchQueryStore from "SearchQueryStore" /* 12398 */;
+import SearchTabsLayoutStore from "SearchTabsLayoutStore" /* 12415 */;
+import SearchConstants from "SearchConstants" /* 9302 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -35,7 +35,7 @@ let closure_14;
 let map1;
 let metroImportAll;
 let tmp;
-const SearchPlatformUtilsDefault = tmp(12269);
+const SearchPlatformUtilsDefault = tmp(12383);
 const View = react_native.View;
 ({ MESSAGE_SEARCH_RESULT_TABS_SET: metroImportAll, SEARCH_MESSAGE_TAB_SENTINEL: c9, SearchTabs: c10 } = SearchConstants);
 const ComponentActions = Constants.ComponentActions;
@@ -330,13 +330,13 @@ export default function ConnectedSearchTabsLayout(searchContext) {
     set = new Set(candidateTabs);
     return set;
   }, items2);
-  const obj3 = searchContext(19917);
+  const obj3 = searchContext(20039);
   const autoSearchGuildChannelTab = obj3.useAutoSearchGuildChannelTab(searchContext, !memo.has(constants.GUILD_CHANNELS));
-  const obj4 = searchContext(19918);
+  const obj4 = searchContext(20040);
   const autoSearchMembersTab = obj4.useAutoSearchMembersTab(searchContext, !memo.has(constants.MEMBERS));
-  const obj5 = searchContext(19919);
+  const obj5 = searchContext(20041);
   const autoSearchPeopleTab = obj5.useAutoSearchPeopleTab(searchContext, !memo.has(constants.PEOPLE));
-  const obj6 = searchContext(19920);
+  const obj6 = searchContext(20042);
   const autoTrackSearchTabCountsViewedAnalytics = obj6.useAutoTrackSearchTabCountsViewedAnalytics({ searchContext, contextualProperties, visibleTabCounts, visibleTabs });
   return closure_12(closure_20, { searchContext, contextualProperties, visibleTabs, visibleTabCounts, width });
 };

@@ -1,11 +1,11 @@
-// Module ID: 2143
-// Function ID: 2144
+// Module ID: 2144
+// Function ID: 2145
 // Name: VoiceEngineModule
-// Dependencies: [17, 2144, 2]
+// Dependencies: [17, 2145, 2]
 
-// Module 2143 (VoiceEngineModule)
+// Module 2144 (VoiceEngineModule)
 import react_native from "react-native" /* 17 */;
-import react_native2_mod from "react-native" /* 2144 */;
+import react_native2_mod from "react-native" /* 2145 */;
 import size from "module_2" /* 2 */;
 
 const NativeEventEmitter = react_native.NativeEventEmitter;

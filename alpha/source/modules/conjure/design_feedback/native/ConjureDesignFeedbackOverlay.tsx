@@ -1,18 +1,18 @@
-// Module ID: 19449
-// Function ID: 19450
+// Module ID: 19564
+// Function ID: 19565
 // Name: ConjureDesignFeedbackOverlay
-// Dependencies: [32, 19, 17, 21, 5299, 575, 5736, 19450, 7968, 15419, 1114, 4434, 5827, 2]
+// Dependencies: [32, 19, 17, 21, 5396, 575, 5832, 19565, 8066, 15535, 1114, 4497, 5923, 2]
 // Exports: default
 
-// Module 19449 (ConjureDesignFeedbackOverlay)
+// Module 19564 (ConjureDesignFeedbackOverlay)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
-import ConjureDesignRemarkSheet from "ConjureDesignRemarkSheet" /* 19450 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5832 */;
+import ConjureDesignRemarkSheet from "ConjureDesignRemarkSheet" /* 19565 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const ConjureDesignRemarkSheetDefault = ConjureDesignRemarkSheet;
@@ -158,7 +158,7 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
   }, items4);
   const intl = projectId(1114).intl;
   const string = intl.string;
-  const tmp19 = size(4434);
+  const tmp19 = size(4497);
   if (first2) {
     prop = tmp19["URbF/7"];
     tmp21 = tmp18;
@@ -174,7 +174,7 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
   if (at == null) {
     at = first;
   }
-  let obj = { style: tmp.surface, onLayout: callback, onPress: callback2, accessibilityRole: "button", accessibilityLabel: intl2.string(tmp21(4434)["DesV7/"]), testID: "conjure-design-surface", children: tmp26(first2, obj2) };
+  let obj = { style: tmp.surface, onLayout: callback, onPress: callback2, accessibilityRole: "button", accessibilityLabel: intl2.string(tmp21(4497)["DesV7/"]), testID: "conjure-design-surface", children: tmp26(first2, obj2) };
   intl2 = tmp16(1114).intl;
   obj2 = { style: tmp.surface, pointerEvents: "none", children: items6 };
   let tmp24Result = null;
@@ -238,7 +238,7 @@ export default function ConjureDesignFeedbackOverlay(projectId) {
     tmp24Result2 = tmp24(tmp27, obj6);
   }
   items6[1] = tmp24Result2;
-  const obj7 = { style: tmp.hint, accessibilityLiveRegion: "polite", children: closure_8(projectId(5827).Text, obj8) };
+  const obj7 = { style: tmp.hint, accessibilityLiveRegion: "polite", children: closure_8(projectId(5923).Text, obj8) };
   obj8 = { variant: "body-sm/medium", color: "text-default", style: tmp.hintText, children: stringResult };
   items6[2] = closure_8(first2, obj7);
   return closure_8(tmp25, obj);

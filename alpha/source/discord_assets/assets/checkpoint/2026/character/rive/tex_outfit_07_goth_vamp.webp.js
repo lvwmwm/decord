@@ -1,8 +1,8 @@
-// Module ID: 13140
-// Function ID: 13141
+// Module ID: 13257
+// Function ID: 13258
 // Dependencies: [2]
 
-// Module 13140
+// Module 13257
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_07_goth_vamp.webp.js");

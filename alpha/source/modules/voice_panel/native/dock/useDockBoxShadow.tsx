@@ -1,11 +1,11 @@
-// Module ID: 16170
-// Function ID: 16171
+// Module ID: 16294
+// Function ID: 16295
 // Name: useDockBoxShadow
-// Dependencies: [19, 5332, 5296, 2]
+// Dependencies: [19, 5429, 5393, 2]
 // Exports: default
 
-// Module 16170 (useDockBoxShadow)
-import ColorUtils from "ColorUtils" /* 5296 */;
+// Module 16294 (useDockBoxShadow)
+import ColorUtils from "ColorUtils" /* 5393 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

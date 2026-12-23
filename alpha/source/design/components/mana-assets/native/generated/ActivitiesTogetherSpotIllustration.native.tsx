@@ -1,14 +1,14 @@
-// Module ID: 18670
-// Function ID: 18671
+// Module ID: 18785
+// Function ID: 18786
 // Name: ActivitiesTogetherSpotIllustration
-// Dependencies: [19, 21, 18671, 18672, 18673, 7024, 6023, 2]
+// Dependencies: [19, 21, 18786, 18787, 18788, 7120, 6119, 2]
 
-// Module 18670 (ActivitiesTogetherSpotIllustration)
+// Module 18785 (ActivitiesTogetherSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7024 */;
-import _modDef18671 from "module_18671" /* 18671 */;
-import _modDef18672 from "module_18672" /* 18672 */;
-import _modDef18673 from "module_18673" /* 18673 */;
+import react_native from "react-native" /* 7120 */;
+import _modDef18786 from "module_18786" /* 18786 */;
+import _modDef18787 from "module_18787" /* 18787 */;
+import _modDef18788 from "module_18788" /* 18788 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class ActivitiesTogetherSpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef18671 };
+let obj2 = { uri: _modDef18786 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef18672 };
+let obj3 = { uri: _modDef18787 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef18673 };
+obj[3] = { uri: _modDef18788 };
 ActivitiesTogetherSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
-({ uri: _modDef18673 });
+({ uri: _modDef18788 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ActivitiesTogetherSpotIllustration.native.tsx");
 

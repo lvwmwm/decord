@@ -1,9 +1,9 @@
-// Module ID: 7952
-// Function ID: 7953
+// Module ID: 8050
+// Function ID: 8051
 // Name: ConjureVoiceChannelPinStore
 // Dependencies: [504, 572, 2]
 
-// Module 7952 (ConjureVoiceChannelPinStore)
+// Module 8050 (ConjureVoiceChannelPinStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

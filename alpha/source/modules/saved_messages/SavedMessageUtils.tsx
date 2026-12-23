@@ -1,18 +1,18 @@
-// Module ID: 11929
-// Function ID: 11930
+// Module ID: 12043
+// Function ID: 12044
 // Name: SavedMessageUtils
-// Dependencies: [5, 19, 5154, 502, 5151, 1071, 1114, 2177, 504, 8091, 7801, 5444, 2]
+// Dependencies: [5, 19, 5251, 502, 5248, 1071, 1114, 2178, 504, 8189, 7899, 5541, 2]
 // Exports: savedMessageJumpToMessage, useDueInString, useSavedMessageChannel
 
-// Module 11929 (SavedMessageUtils)
+// Module 12043 (SavedMessageUtils)
 import intl2 from "intl" /* 1114 */;
-import _modDef2177 from "module_2177" /* 2177 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
+import _modDef2178 from "module_2178" /* 2178 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8189 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelRecord from "ChannelRecord" /* 5154 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -180,8 +180,8 @@ export function useDueInString(arg0) {
     const intl = tmp(1114).intl;
     formatToPlainString = intl.formatToPlainString;
     obj2 = { duration: durationResult.humanize() };
-    const duration = _modDef2177.duration;
-    _modDef2177;
+    const duration = _modDef2178.duration;
+    _modDef2178;
     const time = dueAt.getTime();
     durationResult = duration(time - now.getTime(), "millisecond");
     return obj;

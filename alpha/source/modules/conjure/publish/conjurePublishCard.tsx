@@ -1,11 +1,11 @@
-// Module ID: 19489
-// Function ID: 19490
+// Module ID: 19605
+// Function ID: 19606
 // Name: conjurePublishCard
-// Dependencies: [4434, 2]
+// Dependencies: [4497, 2]
 // Exports: isConjurePublishCtaVisible, isPublishCardLive, livePublishCardMessageId, publishNoticeMessage, withLivePublishCard
 
-// Module 19489 (conjurePublishCard)
-import _modDef4434 from "module_4434" /* 4434 */;
+// Module 19605 (conjurePublishCard)
+import _modDef4497 from "module_4497" /* 4497 */;
 import size from "module_2" /* 2 */;
 
 const weakMap = new WeakMap();
@@ -81,14 +81,14 @@ export function livePublishCardMessageId(arg0, safetyHold) {
 export function publishNoticeMessage(notice, name, automod) {
   let KORRGl;
   if (true === notice.commands_failed) {
-    const tmp11 = _modDef4434;
+    const tmp11 = _modDef4497;
     KORRGl = tmp ? tmp11.ESu5eZ : tmp11["PrQg+B"];
   } else if (true === notice.channel_skipped) {
-    const tmp8 = _modDef4434;
+    const tmp8 = _modDef4497;
     KORRGl = tmp ? tmp8.ZnQW4S : tmp8.ev23Cw;
   } else {
     const update = notice.update;
-    const tmp4 = _modDef4434;
+    const tmp4 = _modDef4497;
     if (update) {
       KORRGl = tmp ? tmp4["LuS8a/"] : tmp4.gQzuLC;
     } else {
@@ -102,35 +102,35 @@ export function publishNoticeMessage(notice, name, automod) {
   }
   return KORRGl;
 }
-export function withLivePublishCard(stateFromStores1, stateFromStores2) {
-  let diff = stateFromStores1.length - 1;
+export function withLivePublishCard(stateFromStores2, stateFromStores3) {
+  let diff = stateFromStores2.length - 1;
   let tmp2 = null;
   if (0 <= diff) {
-    const publishCta = stateFromStores1[diff].publishCta;
+    const publishCta = stateFromStores2[diff].publishCta;
     while (null == publishCta) {
       diff = diff - 1;
       tmp2 = null;
     }
-    let tmp5 = null != stateFromStores2 && true !== stateFromStores2.safetyHold;
+    let tmp5 = null != stateFromStores3 && true !== stateFromStores3.safetyHold;
     if (tmp5) {
       let tmp6;
       if ("new_ui" === publishCta.reason) {
-        tmp6 = true === stateFromStores2.newUiUnpublished;
+        tmp6 = true === stateFromStores3.newUiUnpublished;
       } else {
-        tmp6 = "not_live" === stateFromStores2.publishState;
+        tmp6 = "not_live" === stateFromStores3.publishState;
       }
       tmp5 = tmp6;
     }
     let id = null;
     if (tmp5) {
-      id = stateFromStores1[diff].id;
+      id = stateFromStores2[diff].id;
     }
     tmp2 = id;
   }
   id = tmp2;
-  let mapped = stateFromStores1;
-  if (!stateFromStores1.every((publishCta) => null == publishCta.publishCta || publishCta.id === id)) {
-    mapped = stateFromStores1.map((publishCta) => {
+  let mapped = stateFromStores2;
+  if (!stateFromStores2.every((publishCta) => null == publishCta.publishCta || publishCta.id === id)) {
+    mapped = stateFromStores2.map((publishCta) => {
       if (null != publishCta.publishCta) {
         if (publishCta.id !== id) {
           let value = weakMap.get(publishCta);

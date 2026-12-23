@@ -1,23 +1,23 @@
-// Module ID: 8757
-// Function ID: 8758
+// Module ID: 8861
+// Function ID: 8862
 // Name: LocalInteractionComponentStateStore
-// Dependencies: [8758, 504, 572, 2]
+// Dependencies: [8862, 504, 572, 2]
 
-// Module 8757 (LocalInteractionComponentStateStore)
+// Module 8861 (LocalInteractionComponentStateStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LimitedMapDefault from "LimitedMap" /* 8758 */;
+import LimitedMapDefault from "LimitedMap" /* 8862 */;
 import size from "module_2" /* 2 */;
 
 let map;
 
-const React = new LimitedMapDefault(196606);
+let tmp2 = new LimitedMapDefault(196606);
+const React = tmp2;
 let closure_1 = 0;
-const tmp2 = new LimitedMapDefault(196606);
 let closure_2 = new LimitedMapDefault(196606);
 const tmp3 = new LimitedMapDefault(196606);
-let closure_3 = new LimitedMapDefault(196606);
-new LimitedMapDefault(196606);
+let tmp4 = new LimitedMapDefault(196606);
+let closure_3 = tmp4;
 const Store = get_initializedDefault.Store;
 class LocalInteractionComponentStateStore extends Store {
   getInteractionComponentStates() {
@@ -125,14 +125,19 @@ let obj = {
       return false;
     } else {
       const value = closure_3.get(nonce);
+      let tmp2 = null != value;
       const obj = closure_3;
-      if (null == value) {
-        return false;
-      } else {
-        closure_2.delete(value.messageId);
+      if (tmp2) {
         obj.delete(nonce);
-        closure_1 = closure_1 + 1;
+        const tmp4 = closure_2.get(value.messageId) === nonce;
+        const obj2 = closure_2;
+        if (tmp4) {
+          obj2.delete(value.messageId);
+          closure_1 = +closure_1 + 1;
+        }
+        tmp2 = tmp4;
       }
+      return tmp2;
     }
   },
   INTERACTION_FAILURE: function handleInteractionFailure(nonce) {
@@ -143,22 +148,30 @@ let obj = {
       return false;
     } else {
       const value = closure_3.get(nonce);
-      if (null == value) {
-        return false;
-      } else {
-        ({ componentId, messageId } = value);
-        const value2 = closure_0.get(messageId);
-        const obj = closure_0;
-        if (null != value2) {
-          if (value2.has(componentId)) {
-            value2.delete(componentId);
-            if (0 === value2.size) {
-              obj.delete(messageId);
+      let tmp7 = null != value;
+      const obj4 = closure_3;
+      if (tmp7) {
+        obj4.delete(nonce);
+        const tmp2 = closure_2.get(value.messageId) === nonce;
+        const obj = closure_2;
+        if (tmp2) {
+          obj.delete(value.messageId);
+          ({ componentId, messageId } = value);
+          const value2 = closure_0.get(messageId);
+          const obj2 = closure_0;
+          if (null != value2) {
+            if (value2.has(componentId)) {
+              value2.delete(componentId);
+              if (0 === value2.size) {
+                obj2.delete(messageId);
+              }
+              closure_1 = closure_1 + 1;
             }
-            closure_1 = closure_1 + 1;
           }
         }
+        tmp7 = tmp2;
       }
+      return tmp7;
     }
   },
   CLEAR_INTERACTION_MODAL_STATE: function handleClearInteractionModalState(customId) {

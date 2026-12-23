@@ -1,13 +1,13 @@
-// Module ID: 5708
-// Function ID: 5709
+// Module ID: 5804
+// Function ID: 5805
 // Name: getReportedPresetResolution
-// Dependencies: [1391, 5598, 5648, 2]
+// Dependencies: [1392, 5695, 5745, 2]
 // Exports: default
 
-// Module 5708 (getReportedPresetResolution)
-import getFrontierTuningConfigIfEligibleDefault from "getFrontierTuningConfigIfEligible" /* 5648 */;
-import UserStore from "UserStore" /* 1391 */;
-import StreamSettingsConstants from "StreamSettingsConstants" /* 5598 */;
+// Module 5804 (getReportedPresetResolution)
+import getFrontierTuningConfigIfEligibleDefault from "getFrontierTuningConfigIfEligible" /* 5745 */;
+import UserStore from "UserStore" /* 1392 */;
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5695 */;
 import size from "module_2" /* 2 */;
 
 let c3;

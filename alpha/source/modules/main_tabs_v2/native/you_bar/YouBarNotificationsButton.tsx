@@ -1,19 +1,19 @@
-// Module ID: 19072
-// Function ID: 19073
+// Module ID: 19190
+// Function ID: 19191
 // Name: YouBarNotificationsButton
-// Dependencies: [19, 17, 11919, 17553, 21, 5299, 575, 16921, 1661, 5838, 504, 5738, 11914, 11915, 18980, 7761, 5445, 1114, 9346, 19069, 8173, 1189, 2]
+// Dependencies: [19, 17, 12033, 17668, 21, 5396, 575, 17036, 1662, 5934, 504, 5834, 12028, 12029, 19098, 7859, 5542, 1114, 9460, 19187, 8271, 1189, 2]
 
-// Module 19072 (YouBarNotificationsButton)
+// Module 19190 (YouBarNotificationsButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import RootNavigationRef from "RootNavigationRef" /* 5445 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
-import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 18980 */;
+import RootNavigationRef from "RootNavigationRef" /* 5542 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19098 */;
 import react from "react" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11919 */;
-import YouBarConstants from "YouBarConstants" /* 17553 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 12033 */;
+import YouBarConstants from "YouBarConstants" /* 17668 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -54,8 +54,8 @@ const memoResult = react.memo(function YouBarNotificationsButton(hasNameplate) {
   _require = value;
   const PX_4 = require("native").space.PX_4;
   let items = [closure_11, , , , ];
-  const useAnimatedStyle = require("module_1661").useAnimatedStyle;
-  require("module_1661");
+  const useAnimatedStyle = require("module_1662").useAnimatedStyle;
+  require("module_1662");
   items[1] = require("spring/spring").withSpring;
   items[2] = value;
   items[3] = closure_6;

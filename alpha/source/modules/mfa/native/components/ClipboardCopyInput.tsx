@@ -1,17 +1,17 @@
-// Module ID: 18195
-// Function ID: 18196
+// Module ID: 18310
+// Function ID: 18311
 // Name: ClipboardCopyInput
-// Dependencies: [5, 19, 17, 2126, 1071, 21, 5299, 504, 7412, 7475, 7768, 7037, 2]
+// Dependencies: [5, 19, 17, 2127, 1071, 21, 5396, 504, 7508, 7571, 7866, 7133, 2]
 // Exports: default
 
-// Module 18195 (ClipboardCopyInput)
+// Module 18310 (ClipboardCopyInput)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import AppStateStore from "AppStateStore" /* 2126 */;
-import createStyles from "createStyles" /* 5299 */;
+import AppStateStore from "AppStateStore" /* 2127 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

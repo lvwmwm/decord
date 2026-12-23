@@ -1,40 +1,40 @@
-// Module ID: 17069
-// Function ID: 17070
+// Module ID: 17184
+// Function ID: 17185
 // Name: SettingRenderer
-// Dependencies: [32, 109, 19, 17, 2198, 17068, 5163, 12192, 21, 5299, 575, 1189, 6924, 504, 1508, 17070, 1114, 10649, 6775, 17072, 17073, 5827, 7780, 7779, 5313, 7013, 7016, 7768, 6017, 14745, 5738, 5739, 6926, 5826, 2033, 1382, 14746, 6933, 5841, 5818, 17074, 2026, 2]
+// Dependencies: [32, 109, 19, 17, 2199, 17183, 5260, 12306, 21, 5396, 575, 1189, 7020, 504, 1509, 17185, 1114, 10762, 6871, 17187, 17188, 5923, 7878, 7877, 5410, 7109, 7112, 7866, 6113, 14862, 5834, 5835, 7022, 5922, 2034, 1383, 14863, 7029, 5937, 5914, 17189, 2027, 2]
 // Exports: renderSettingItem, renderSettingSearchResultItem, renderSettingSearchResultPlaceholderItem
 
-// Module 17069 (SettingRenderer)
+// Module 17184 (SettingRenderer)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
-import react2 from "react" /* 5313 */;
-import HapticUtils from "HapticUtils" /* 5738 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5739 */;
-import useToken from "useToken" /* 5818 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import ToastUtils from "ToastUtils" /* 6017 */;
-import GuildIcon from "GuildIcon" /* 6775 */;
-import TableRadioRow from "TableRadioRow" /* 7016 */;
-import ClipboardUtils from "ClipboardUtils" /* 7768 */;
-import FormSwitch from "FormSwitch" /* 7780 */;
-import ClydeIcon from "ClydeIcon" /* 10649 */;
-import VolumeSliderDefault from "VolumeSlider" /* 14745 */;
-import SettingRendererUtils from "SettingRendererUtils" /* 17070 */;
-import useHighlightSettingItem from "useHighlightSettingItem" /* 17072 */;
-import SettingListItemHighlightDefault from "SettingListItemHighlight" /* 17073 */;
-import Tracking from "Tracking" /* 17074 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
+import react2 from "react" /* 5410 */;
+import HapticUtils from "HapticUtils" /* 5834 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5835 */;
+import useToken from "useToken" /* 5914 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import ToastUtils from "ToastUtils" /* 6113 */;
+import GuildIcon from "GuildIcon" /* 6871 */;
+import TableRadioRow from "TableRadioRow" /* 7112 */;
+import ClipboardUtils from "ClipboardUtils" /* 7866 */;
+import FormSwitch from "FormSwitch" /* 7878 */;
+import ClydeIcon from "ClydeIcon" /* 10762 */;
+import VolumeSliderDefault from "VolumeSlider" /* 14862 */;
+import SettingRendererUtils from "SettingRendererUtils" /* 17185 */;
+import useHighlightSettingItem from "useHighlightSettingItem" /* 17187 */;
+import SettingListItemHighlightDefault from "SettingListItemHighlight" /* 17188 */;
+import Tracking from "Tracking" /* 17189 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _objectWithoutProperties_mod from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2198 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 17068 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import SettingRendererConstants from "SettingRendererConstants" /* 12192 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17183 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import SettingRendererConstants from "SettingRendererConstants" /* 12306 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -51,8 +51,8 @@ let obj4;
 let size;
 let tmp;
 let tmp2;
-const TableRow2 = tmp(6924);
-const TableRadioGroup2 = tmp2(7013);
+const TableRow2 = tmp(7020);
+const TableRadioGroup2 = tmp2(7109);
 class GuildSelectDefaultIcon {
   constructor(size) {
     let obj2;
@@ -444,19 +444,19 @@ let closure_21 = react.memo(function PressableSetting(arg0) {
   }
   const obj3 = { label: title, subLabel: description, arrow: withArrow, variant, icon: tmp11Result, onPress, disabled: true === isDisabled, trailing: tmp13, start, end };
   tmp11Result = null;
-  const TableRow = tmp(6924).TableRow;
+  const TableRow = tmp(7020).TableRow;
   const tmp10 = closure_15;
   const tmp9 = authStore3;
   if (null != IconComponent) {
     const obj4 = { IconComponent, variant };
-    tmp11Result = tmp11(tmp(6924).TableRow.Icon, obj4);
+    tmp11Result = tmp11(tmp(7020).TableRow.Icon, obj4);
   }
   tmp13 = undefined;
   if (null != trailing) {
     let tmp11Result2 = trailing;
     if (typeof trailing === "string") {
       const obj5 = { text: trailing };
-      tmp11Result2 = tmp11(tmp(6924).TableRow.TrailingText, obj5);
+      tmp11Result2 = tmp11(tmp(7020).TableRow.TrailingText, obj5);
     }
     tmp13 = tmp11Result2;
   }
@@ -507,11 +507,11 @@ let closure_23 = react.memo(function ToggleSetting(arg0) {
   tmp9 = null;
   if (null != IconComponent) {
     const obj4 = { IconComponent, variant };
-    tmp9 = gesture(tmp(6924).TableRow.Icon, obj4);
+    tmp9 = gesture(tmp(7020).TableRow.Icon, obj4);
   }
   if (typeof isDisabled === "object") {
     const obj6 = { subLabel: gesture(DisabledActionDescriptionWithLink, obj7), accessible: true, trailing: gesture(View, obj8) };
-    const TableRow = tmp(6924).TableRow;
+    const TableRow = tmp(7020).TableRow;
     const merged = Object.assign(obj3);
     obj7 = { disabledActionLabel: isDisabled.label, description };
     ({ accessibilityHint: obj5.accessibilityHint, onPress: obj5.onPress } = isDisabled);
@@ -521,7 +521,7 @@ let closure_23 = react.memo(function ToggleSetting(arg0) {
     tmp18 = gesture;
   } else {
     const obj10 = { disabled: isDisabled, onValueChange, value };
-    const TableSwitchRow = tmp(7779).TableSwitchRow;
+    const TableSwitchRow = tmp(7877).TableSwitchRow;
     const merged1 = Object.assign(obj3);
     tmp17 = gesture(TableSwitchRow, obj10);
     tmp18 = gesture;
@@ -619,7 +619,7 @@ let closure_26 = react.memo(function StaticSetting(arg0) {
   let trailing;
   const tmp = trailing;
   ({ setting, useTitle } = arg0);
-  let obj = trailing(17072);
+  let obj = trailing(17187);
   let highlightSettingItem = obj.useHighlightSettingItem(setting);
   let obj2 = trailing(504);
   const items = [LocaleStore];
@@ -648,7 +648,7 @@ let closure_26 = react.memo(function StaticSetting(arg0) {
   }, items1);
   const obj3 = { label: title, subLabel: description, onPress: tmp13, variant, disabled: isDisabled, icon: tmp12Result, trailing: tmp12Result2, start, end };
   tmp13 = null;
-  const TableRow = tmp(6924).TableRow;
+  const TableRow = tmp(7020).TableRow;
   const tmp10 = closure_16;
   const tmp11 = closure_15;
   if (null != trailing) {
@@ -657,12 +657,12 @@ let closure_26 = react.memo(function StaticSetting(arg0) {
   tmp12Result = null;
   if (null != IconComponent) {
     const obj4 = { IconComponent, variant };
-    tmp12Result = tmp12(tmp(6924).TableRow.Icon, obj4);
+    tmp12Result = tmp12(tmp(7020).TableRow.Icon, obj4);
   }
   tmp12Result2 = null;
   if (null != trailing) {
     const obj5 = { text: trailing };
-    tmp12Result2 = tmp12(tmp(6924).TableRow.TrailingText, obj5);
+    tmp12Result2 = tmp12(tmp(7020).TableRow.TrailingText, obj5);
   }
   const children = [closure_14(TableRow, obj3), ];
   if (highlightSettingItem) {

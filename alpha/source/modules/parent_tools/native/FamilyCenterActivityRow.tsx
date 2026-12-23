@@ -1,30 +1,30 @@
-// Module ID: 17292
-// Function ID: 17293
+// Module ID: 17407
+// Function ID: 17408
 // Name: FamilyCenterActivityRow
-// Dependencies: [19, 17, 1391, 8416, 8417, 1071, 21, 5299, 575, 1189, 38, 563, 11, 5827, 5499, 8483, 6775, 6779, 1114, 2870, 17293, 17296, 17297, 2]
+// Dependencies: [19, 17, 1392, 8514, 8515, 1071, 21, 5396, 575, 1189, 38, 563, 11, 5923, 5596, 8581, 6871, 6875, 1114, 2933, 17408, 17411, 17412, 2]
 // Exports: default
 
-// Module 17292 (FamilyCenterActivityRow)
+// Module 17407 (FamilyCenterActivityRow)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
-import _modDef2870 from "module_2870" /* 2870 */;
-import UserUtilsDefault from "UserUtils" /* 5499 */;
-import GuildIconDefault from "GuildIcon" /* 6775 */;
-import GuildBadgeDefault from "GuildBadge" /* 6779 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8417 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8483 */;
-import FamilyCenterActivityPurchaseRowDefault from "FamilyCenterActivityPurchaseRow" /* 17293 */;
-import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 17296 */;
-import FamilyCenterActivityGiftRowDefault from "FamilyCenterActivityGiftRow" /* 17297 */;
+import _modDef2933 from "module_2933" /* 2933 */;
+import UserUtilsDefault from "UserUtils" /* 5596 */;
+import GuildIconDefault from "GuildIcon" /* 6871 */;
+import GuildBadgeDefault from "GuildBadge" /* 6875 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8515 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8581 */;
+import FamilyCenterActivityPurchaseRowDefault from "FamilyCenterActivityPurchaseRow" /* 17408 */;
+import FamilyCenterActivityGiftRowUtils from "FamilyCenterActivityGiftRowUtils" /* 17411 */;
+import FamilyCenterActivityGiftRowDefault from "FamilyCenterActivityGiftRow" /* 17412 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8416 */;
+import UserStore from "UserStore" /* 1392 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8514 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;
@@ -69,16 +69,16 @@ const memoResult = react.memo(function(action) {
     items1 = [closure_8(View, obj3), ];
     const obj5 = { style: tmp.textContainer, children: items2 };
     const obj6 = { style: tmp.text, variant: "body-md/semibold", color: "interactive-text-active", ellipsizeMode: "tail", lineClamp: 1, children: tmp3Result2.getName(stateFromStores) };
-    const Text = tmp6(5827).Text;
+    const Text = tmp6(5923).Text;
     tmp3Result2 = UserUtilsDefault;
     items2 = [closure_8(Text, obj6), ];
     const obj7 = { variant: "body-xs/medium", color: "channels-default", children: formatUserActivityTimestamp(date.getTime(), value.timestampFormatter) };
-    const Text2 = tmp6(5827).Text;
+    const Text2 = tmp6(5923).Text;
     const _Date = Date;
     const self = this;
     const self2 = this;
-    formatUserActivityTimestamp = action(8483).formatUserActivityTimestamp;
-    action(8483);
+    formatUserActivityTimestamp = action(8581).formatUserActivityTimestamp;
+    action(8581);
     date = new Date(extractTimestampResult);
     items2[1] = closure_8(Text2, obj7);
     items1[1] = closure_9(View, obj5);
@@ -121,7 +121,7 @@ const memoResult1 = react.memo((action) => {
     const name = stateFromStores.name;
     const obj2 = { style: tmp.container, children: items1 };
     ({ avatar: obj3.style, avatarText: obj3.textStyle } = tmp);
-    const obj4 = { style: null, textStyle: null, guild: stateFromStores, size: action(6775).GuildIconSizes.NORMAL, animate: true };
+    const obj4 = { style: null, textStyle: null, guild: stateFromStores, size: action(6871).GuildIconSizes.NORMAL, animate: true };
     const tmp6Result = GuildIconDefault;
     items1 = [closure_8(tmp6Result, obj4), ];
     const obj5 = { style: tmp.text, children: items3 };
@@ -135,12 +135,12 @@ const memoResult1 = react.memo((action) => {
     }
     items2 = [tmp11Result, ];
     const obj9 = { style: tmp.header, variant: "body-md/semibold", color: "interactive-text-active", ellipsizeMode: "tail", lineClamp: 1, children: name };
-    items2[1] = closure_8(action(5827).Text, obj9);
+    items2[1] = closure_8(action(5923).Text, obj9);
     items3 = [closure_8(View, obj6), ];
     let tmp11Result2 = null;
     if (undefined !== stateFromStores.approximateMemberCount) {
-      const obj10 = { variant: "body-xs/medium", color: "channels-default", children: intl.format(_modDef2870["5JmNgg"], obj19) };
-      const Text = tmp2(5827).Text;
+      const obj10 = { variant: "body-xs/medium", color: "channels-default", children: intl.format(_modDef2933["5JmNgg"], obj19) };
+      const Text = tmp2(5923).Text;
       intl = tmp2(1114).intl;
       obj19 = { members: stateFromStores.approximateMemberCount };
       tmp11Result2 = tmp11(Text, obj10);

@@ -1,9 +1,9 @@
-// Module ID: 7870
-// Function ID: 7871
+// Module ID: 7968
+// Function ID: 7969
 // Name: ApplicationAssetsStore
 // Dependencies: [12, 504, 572, 2]
 
-// Module 7870 (ApplicationAssetsStore)
+// Module 7968 (ApplicationAssetsStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

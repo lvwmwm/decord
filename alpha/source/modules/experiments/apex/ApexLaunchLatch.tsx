@@ -1,9 +1,9 @@
-// Module ID: 1389
-// Function ID: 1390
+// Module ID: 1390
+// Function ID: 1391
 // Name: ApexLaunchLatch
-// Dependencies: [32, 502, 1082, 4, 510, 1254, 1255, 1368, 1390, 1256, 2]
+// Dependencies: [32, 502, 1082, 4, 510, 1254, 1255, 1369, 1391, 1256, 2]
 
-// Module 1389 (ApexLaunchLatch)
+// Module 1390 (ApexLaunchLatch)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Storage2 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1082 */;
@@ -463,7 +463,7 @@ class ApexLaunchLatchController {
           if (null != apexLaunchLatch) {
             const self = this;
             const self2 = this;
-            libdiscoreLaunchLatchBackend = new tmp2(1390).LibdiscoreLaunchLatchBackend(tmp5);
+            libdiscoreLaunchLatchBackend = new tmp2(1391).LibdiscoreLaunchLatchBackend(tmp5);
             const self3 = this;
             if (!libdiscoreLaunchLatchBackend.hasLoadFailure) {
               obj.latch = new ApexLaunchLatch(libdiscoreLaunchLatchBackend);

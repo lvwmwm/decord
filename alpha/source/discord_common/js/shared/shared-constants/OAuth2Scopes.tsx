@@ -1,9 +1,9 @@
-// Module ID: 5944
-// Function ID: 5945
+// Module ID: 6040
+// Function ID: 6041
 // Name: OAuth2Scopes
 // Dependencies: [2]
 
-// Module 5944 (OAuth2Scopes)
+// Module 6040 (OAuth2Scopes)
 import size from "module_2" /* 2 */;
 
 let obj2;

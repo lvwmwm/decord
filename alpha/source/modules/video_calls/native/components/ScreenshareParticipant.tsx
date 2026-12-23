@@ -1,17 +1,17 @@
-// Module ID: 14811
-// Function ID: 14812
+// Module ID: 14928
+// Function ID: 14929
 // Name: ScreenshareParticipant
-// Dependencies: [19, 17, 5888, 1071, 21, 5299, 575, 14549, 504, 7091, 5827, 1114, 5841, 12617, 2]
+// Dependencies: [19, 17, 5984, 1071, 21, 5396, 575, 14666, 504, 7187, 5923, 1114, 5937, 12732, 2]
 // Exports: default
 
-// Module 14811 (ScreenshareParticipant)
+// Module 14928 (ScreenshareParticipant)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5984 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let currentUserActiveStream;

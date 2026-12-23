@@ -1,10 +1,10 @@
-// Module ID: 18431
-// Function ID: 18432
+// Module ID: 18546
+// Function ID: 18547
 // Name: appendSearchPageSkus
 // Dependencies: [2]
 // Exports: appendSearchPageSkus
 
-// Module 18431 (appendSearchPageSkus)
+// Module 18546 (appendSearchPageSkus)
 import size from "module_2" /* 2 */;
 
 let set;

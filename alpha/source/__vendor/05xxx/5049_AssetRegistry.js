@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/people/web", scales: [1], hash: "32af0bb9b844a8fed4374318be109bf4", name: "SteamFriendMatching.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcw==", scales: [1], hash: "5f6b6b29a4bcb31e3fd310d2dafa7684", name: "es-ES.messages.5f6b6b29a4bcb31e3fd310d2dafa7684.compiled.messages", type: "jsona" });

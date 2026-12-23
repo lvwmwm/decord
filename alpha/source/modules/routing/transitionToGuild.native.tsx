@@ -1,13 +1,13 @@
-// Module ID: 9088
-// Function ID: 9089
+// Module ID: 9202
+// Function ID: 9203
 // Name: transitionToGuild
-// Dependencies: [32, 1071, 5451, 1100, 2]
+// Dependencies: [32, 1071, 5548, 1100, 2]
 // Exports: transitionToGuild
 
-// Module 9088 (transitionToGuild)
+// Module 9202 (transitionToGuild)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;
-import getGuildTransitionRoute from "getGuildTransitionRoute" /* 5451 */;
+import getGuildTransitionRoute from "getGuildTransitionRoute" /* 5548 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

@@ -1,18 +1,18 @@
-// Module ID: 19685
-// Function ID: 19686
+// Module ID: 19798
+// Function ID: 19799
 // Name: useConjureDiscordAccessCard
-// Dependencies: [5, 32, 19, 7877, 5453, 1114, 4434, 504, 7884, 5306, 2]
+// Dependencies: [5, 32, 19, 7975, 5550, 1114, 4497, 504, 7982, 5403, 2]
 // Exports: default
 
-// Module 19685 (useConjureDiscordAccessCard)
+// Module 19798 (useConjureDiscordAccessCard)
 import intl4 from "intl" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import shared from "shared" /* 5306 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5453 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import shared from "shared" /* 5403 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5550 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7877 */;
+import ConjureChatStore from "ConjureChatStore" /* 7975 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -26,10 +26,10 @@ function conjureDiscordAccessAnswer(messages, arg1, stateFromStores1) {
     return null;
   } else {
     const intl = intl4.intl;
-    const stringResult = intl.string(_modDef4434.Mt9ElY);
+    const stringResult = intl.string(_modDef4497.Mt9ElY);
     const intl2 = intl4.intl;
     let flag = false;
-    const stringResult1 = intl2.string(_modDef4434.peWVwI);
+    const stringResult1 = intl2.string(_modDef4497.peWVwI);
     const substr = messages.slice(findIndexResult + 1);
     const iter = substr[Symbol.iterator]();
     const nextResult = iter.next();

@@ -1,14 +1,14 @@
-// Module ID: 15712
-// Function ID: 15713
+// Module ID: 15829
+// Function ID: 15830
 // Name: GuildTagActionCreators
-// Dependencies: [5, 1391, 1071, 1288, 572, 2]
+// Dependencies: [5, 1392, 1071, 1289, 572, 2]
 // Exports: adoptGuildIdentity
 
-// Module 15712 (GuildTagActionCreators)
+// Module 15829 (GuildTagActionCreators)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, closure_3;

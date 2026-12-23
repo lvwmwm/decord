@@ -1,21 +1,21 @@
-// Module ID: 15067
-// Function ID: 15068
+// Module ID: 15184
+// Function ID: 15185
 // Name: MediaModalOverlayFooterAction
-// Dependencies: [19, 17, 21, 5299, 575, 9018, 7692, 1382, 5813, 15060, 5841, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 9132, 7788, 1383, 5909, 15177, 5937, 2]
 // Exports: MediaModalOverlayFooterAction
 
-// Module 15067 (MediaModalOverlayFooterAction)
+// Module 15184 (MediaModalOverlayFooterAction)
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5813 */;
-import components_Button_Button from "components/Button/Button" /* 5841 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7692 */;
-import useMediaViewerSyncer from "useMediaViewerSyncer" /* 9018 */;
-import MediaViewerThumbnailsDefault from "MediaViewerThumbnails" /* 15060 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5909 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7788 */;
+import useMediaViewerSyncer from "useMediaViewerSyncer" /* 9132 */;
+import MediaViewerThumbnailsDefault from "MediaViewerThumbnails" /* 15177 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c3;

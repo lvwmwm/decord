@@ -1,9 +1,9 @@
-// Module ID: 11995
-// Function ID: 11996
+// Module ID: 12109
+// Function ID: 12110
 // Name: VoicePanelControlsConstants
 // Dependencies: [2]
 
-// Module 11995 (VoicePanelControlsConstants)
+// Module 12109 (VoicePanelControlsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_panel/native/controls/VoicePanelControlsConstants.tsx");

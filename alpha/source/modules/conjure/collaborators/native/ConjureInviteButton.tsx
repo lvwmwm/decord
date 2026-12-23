@@ -1,16 +1,16 @@
-// Module ID: 19471
-// Function ID: 19472
+// Module ID: 19586
+// Function ID: 19587
 // Name: ConjureInviteButton
-// Dependencies: [19, 21, 19472, 8173, 6026, 575, 5736, 19473, 2127, 1114, 4434, 2]
+// Dependencies: [19, 21, 19587, 8271, 6122, 575, 5832, 19588, 2128, 1114, 4497, 2]
 // Exports: default
 
-// Module 19471 (ConjureInviteButton)
+// Module 19586 (ConjureInviteButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2127 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import useConjureInviteGuildIdDefault from "useConjureInviteGuildId" /* 19472 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import useConjureInviteGuildIdDefault from "useConjureInviteGuildId" /* 19587 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -26,15 +26,15 @@ export default function ConjureInviteButton(projectId) {
   importDefault = tmp3;
   let tmp4 = null;
   if (null != tmp3) {
-    const IconButton = projectId(8173).IconButton;
+    const IconButton = projectId(8271).IconButton;
     let obj2 = { color: nativeDefault.colors.CONTROL_ICON_ONLY_ICON_DEFAULT };
-    const UserPlusIcon = projectId(6026).UserPlusIcon;
+    const UserPlusIcon = projectId(6122).UserPlusIcon;
     const intl = projectId(1114).intl;
     tmp4 = <IconButton variant="icon-only" icon={null} onPress={function onPress() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { projectId, guildId };
-      return obj.openLazy(asyncRequire(19473, dependencyMap.paths), "ConjureInviteSheet", obj2);
-    }} accessibilityLabel={intl.string(_modDef4434["08CnFY"])} />;
+      return obj.openLazy(asyncRequire(19588, dependencyMap.paths), "ConjureInviteSheet", obj2);
+    }} accessibilityLabel={intl.string(_modDef4497["08CnFY"])} />;
   }
   return tmp4;
 };

@@ -1,14 +1,14 @@
-// Module ID: 20517
-// Function ID: 20518
+// Module ID: 20636
+// Function ID: 20637
 // Name: DisguiseSpotIllustration
-// Dependencies: [19, 21, 20518, 20519, 20520, 7024, 6023, 2]
+// Dependencies: [19, 21, 20637, 20638, 20639, 7120, 6119, 2]
 
-// Module 20517 (DisguiseSpotIllustration)
+// Module 20636 (DisguiseSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7024 */;
-import _modDef20518 from "module_20518" /* 20518 */;
-import _modDef20519 from "module_20519" /* 20519 */;
-import _modDef20520 from "module_20520" /* 20520 */;
+import react_native from "react-native" /* 7120 */;
+import _modDef20637 from "module_20637" /* 20637 */;
+import _modDef20638 from "module_20638" /* 20638 */;
+import _modDef20639 from "module_20639" /* 20639 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class DisguiseSpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20518 };
+let obj2 = { uri: _modDef20637 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20519 };
+let obj3 = { uri: _modDef20638 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20520 };
+obj[3] = { uri: _modDef20639 };
 DisguiseSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
-({ uri: _modDef20520 });
+({ uri: _modDef20639 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DisguiseSpotIllustration.native.tsx");
 

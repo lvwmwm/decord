@@ -1,20 +1,22 @@
 // Module ID: 7286
 // Function ID: 7287
-// Dependencies: [7287, 7294, 7295, 7296, 7297, 7298]
+// Dependencies: [7258, 7275, 7249]
+// Exports: useManualGesture
 
 // Module 7286
-import createBottomSheetScrollableComponent from "createBottomSheetScrollableComponent" /* 7287 */;
-import BottomSheetSectionListDefault from "BottomSheetSectionList" /* 7294 */;
-import BottomSheetFlatListDefault from "BottomSheetFlatList" /* 7295 */;
-import BottomSheetScrollViewDefault from "BottomSheetScrollView" /* 7296 */;
-import BottomSheetVirtualizedListDefault from "BottomSheetVirtualizedList" /* 7297 */;
-import BottomSheetFlashListDefault from "BottomSheetFlashList" /* 7298 */;
+import ComposedGestureName from "ComposedGestureName" /* 7249 */;
+import _mod7258 from "module_7258" /* 7258 */;
+import _mod7275 from "module_7275" /* 7275 */;
 
-const createBottomSheetScrollableComponent_export = createBottomSheetScrollableComponent.createBottomSheetScrollableComponent;
+let closure_2 = {};
 
-export { createBottomSheetScrollableComponent_export as createBottomSheetScrollableComponent };
-export const BottomSheetSectionList = BottomSheetSectionListDefault;
-export const BottomSheetFlatList = BottomSheetFlatListDefault;
-export const BottomSheetScrollView = BottomSheetScrollViewDefault;
-export const BottomSheetVirtualizedList = BottomSheetVirtualizedListDefault;
-export const BottomSheetFlashList = BottomSheetFlashListDefault;
+export function useManualGesture(gestureHandlerProps) {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_2;
+  }
+  const obj = _mod7258;
+  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp);
+  const obj2 = _mod7275;
+  return obj2.useGesture(ComposedGestureName.SingleGestureName.Manual, clonedAndRemappedConfig);
+}

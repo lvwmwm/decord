@@ -1,23 +1,18 @@
-// Module ID: 8300
-// Function ID: 8301
+// Module ID: 8398
+// Function ID: 8399
 // Name: AppStoreAgeSignalCache
-// Dependencies: [1391, 8299, 1381, 8301, 8304, 510, 1245, 2]
+// Dependencies: [1392, 1382, 8399, 8402, 510, 1245, 2]
 // Exports: isAgeSignalCached, recordAgeSignalSubmitted
 
-// Module 8300 (AppStoreAgeSignalCache)
+// Module 8398 (AppStoreAgeSignalCache)
 import Storage2 from "Storage" /* 510 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import react_native from "react-native" /* 1381 */;
-import AppStoreConsentReinstateEndpointExperiment from "AppStoreConsentReinstateEndpointExperiment" /* 8299 */;
-import u8 from "u8" /* 8301 */;
-import SHA256 from "SHA256" /* 8304 */;
-import UserStore from "UserStore" /* 1391 */;
+import react_native from "react-native" /* 1382 */;
+import u8 from "u8" /* 8399 */;
+import SHA256 from "SHA256" /* 8402 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
-function isAgeSignalCacheEnabled() {
-  const obj = AppStoreConsentReinstateEndpointExperiment;
-  return obj.getIsAppStoreConsentReinstateEndpointEnabled("appStoreAgeSignalCache", false);
-}
 function getAppVersion() {
   const obj = react_native;
   return obj.getConstants().Version;
@@ -37,7 +32,7 @@ function storageKey() {
 }
 function hashAgeSignal(ageUpper) {
   let ageLower;
-  const items = [, , , , , , , ];
+  const items = [, , , , , , ];
   ({ platform: arr[0], ageLower } = ageUpper);
   if (ageLower == null) {
     ageLower = "";
@@ -63,16 +58,11 @@ function hashAgeSignal(ageUpper) {
     str4 = "";
   }
   items[5] = str4;
-  let str5 = ageUpper.googleSignificantChangeStatus;
+  let str5 = ageUpper.googleInstallId;
   if (str5 == null) {
     str5 = "";
   }
   items[6] = str5;
-  let str6 = ageUpper.googleInstallId;
-  if (str6 == null) {
-    str6 = "";
-  }
-  items[7] = str6;
   const joined = items.join("|");
   const bytesToHex = u8.bytesToHex;
   u8;
@@ -85,7 +75,7 @@ const set = new Set(["no_change", "stronger_verification", "underage_banned", "n
 let result = size.fileFinishedImporting("modules/age_assurance/native/AppStoreAgeSignalCache.tsx");
 
 export { hashAgeSignal };
-export function isAgeSignalCached(signal) {
+export function isAgeSignalCached(value) {
   const currentUser = UserStore.getCurrentUser();
   let id;
   if (currentUser != null) {
@@ -96,26 +86,25 @@ export function isAgeSignalCached(signal) {
     const _HermesInternal = HermesInternal;
     combined = "AppStoreAgeSignalLastSubmitted_" + id;
   }
-  if (null != combined) {
-    const obj2 = AppStoreConsentReinstateEndpointExperiment;
-    if (obj2.getIsAppStoreConsentReinstateEndpointEnabled("appStoreAgeSignalCache", false)) {
-      const Storage = tmp9(510).Storage;
-      const value = Storage.get(combined);
-      let tmp6 = null != value;
-      if (tmp6) {
-        const appVersion = value.appVersion;
-        const tmp9Result = react_native;
-        tmp6 = appVersion === tmp9Result.getConstants().Version;
-      }
-      if (tmp6) {
-        tmp6 = value.hash === hashAgeSignal(signal);
-      }
-      return tmp6;
+  if (null == combined) {
+    return false;
+  } else {
+    const Storage = Storage2.Storage;
+    value = Storage.get(combined);
+    let tmp8 = null != value;
+    const tmp5 = require;
+    if (tmp8) {
+      const appVersion = value.appVersion;
+      const tmp5Result = tmp5(1382);
+      tmp8 = appVersion === tmp5Result.getConstants().Version;
     }
+    if (tmp8) {
+      tmp8 = value.hash === hashAgeSignal(value);
+    }
+    return tmp8;
   }
-  return false;
 }
-export function recordAgeSignalSubmitted(signal, value) {
+export function recordAgeSignalSubmitted(ageUpper, value) {
   function isHandledByServer(reason) {
     reason = reason.reason;
     let tmp = "accepted" === reason.result;
@@ -126,19 +115,17 @@ export function recordAgeSignalSubmitted(signal, value) {
     return tmp;
   }
   if (isHandledByServer(value)) {
-    let tmp = isAgeSignalCacheEnabled;
-    if (isAgeSignalCacheEnabled()) {
-      const tmp3 = storageKey();
-      if (null != tmp3) {
-        try {
-          const obj = { hash: hashAgeSignal(signal), appVersion: getAppVersion() };
-          const Storage = Storage2.Storage;
-          const result = Storage.set(tmp3, obj);
-        } catch (tmp11) {
-          const obj3 = { tags: { source: "app_store_age_signal_cache", step: "record" } };
-          const obj2 = SentryUtilsDefault;
-          obj2.captureException(tmp11, obj3);
-        }
+    let tmp = storageKey;
+    const tmp2 = storageKey();
+    if (null != tmp2) {
+      try {
+        const obj = { hash: hashAgeSignal(ageUpper), appVersion: getAppVersion() };
+        const Storage = Storage2.Storage;
+        const result = Storage.set(tmp2, obj);
+      } catch (tmp10) {
+        const obj3 = { tags: { source: "app_store_age_signal_cache", step: "record" } };
+        const obj2 = SentryUtilsDefault;
+        obj2.captureException(tmp10, obj3);
       }
     }
   }

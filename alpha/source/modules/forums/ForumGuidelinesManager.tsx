@@ -1,11 +1,11 @@
-// Module ID: 11416
-// Function ID: 11417
+// Module ID: 11530
+// Function ID: 11531
 // Name: ForumGuidelinesManager
-// Dependencies: [7687, 510, 2]
+// Dependencies: [7783, 510, 2]
 
-// Module 11416 (ForumGuidelinesManager)
+// Module 11530 (ForumGuidelinesManager)
 import Storage2 from "Storage" /* 510 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 import size from "module_2" /* 2 */;
 
 let set;

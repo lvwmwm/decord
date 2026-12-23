@@ -1,20 +1,20 @@
-// Module ID: 18224
-// Function ID: 18225
+// Module ID: 18339
+// Function ID: 18340
 // Name: OrbWalletEntryRow
-// Dependencies: [19, 17, 16048, 21, 5299, 575, 6940, 1114, 2440, 6926, 8841, 5827, 7787, 2]
+// Dependencies: [19, 17, 16166, 21, 5396, 575, 7036, 1114, 2503, 7022, 8955, 5923, 7885, 2]
 // Exports: OrbWalletEntryRow
 
-// Module 18224 (OrbWalletEntryRow)
+// Module 18339 (OrbWalletEntryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import _modDef2440 from "module_2440" /* 2440 */;
-import Card_Card from "Card/Card" /* 6926 */;
-import Badge_Badge from "Badge/Badge" /* 6940 */;
-import OrbChallengesStore from "OrbChallengesStore" /* 16048 */;
+import _modDef2503 from "module_2503" /* 2503 */;
+import Card_Card from "Card/Card" /* 7022 */;
+import Badge_Badge from "Badge/Badge" /* 7036 */;
+import OrbChallengesStore from "OrbChallengesStore" /* 16166 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -30,7 +30,7 @@ function OrbWalletEntryBadge(notificationType) {
     return hasOwnProperty(Badge_Badge.Badge, { type: "new", variant: "primary" });
   } else if (tmp.UNCLAIMED_ACHIEVEMENT === notificationType) {
     const obj = { type: obj2, variant: "primary" };
-    obj2 = { text: intl.string(_modDef2440.WmfVjs) };
+    obj2 = { text: intl.string(_modDef2503.WmfVjs) };
     const Badge = Badge_Badge.Badge;
     intl = intl3.intl;
     return hasOwnProperty(Badge, obj);
@@ -82,17 +82,17 @@ export function OrbWalletEntryRow(onPress) {
   obj2 = { style: tmp.row, children: items1 };
   const obj3 = { style: tmp.balance, children: items };
   const obj4 = { size: "sm", color: nativeDefault.colors.ICON_SUBTLE, accessible: false };
-  const OrbsIcon = tmp3(8841).OrbsIcon;
+  const OrbsIcon = tmp3(8955).OrbsIcon;
   items = [hasOwnProperty(OrbsIcon, obj4), ];
   const obj5 = { variant: "body-sm/medium", color: "text-subtle", lineClamp: 1, style: tmp.balanceText, children: intl2.formatToPlainString(intl3.t["8xDISf"], { balance: str }) };
-  const Text = tmp3(5827).Text;
+  const Text = tmp3(5923).Text;
   intl2 = tmp3(1114).intl;
   items[1] = hasOwnProperty(Text, obj5);
   items1 = [metroRequire(View, obj3), ];
   const obj6 = { style: tmp.trailing, children: items2 };
   items2 = [hasOwnProperty(OrbWalletEntryBadge, { notificationType }), ];
   const obj7 = { size: "refresh_sm", color: nativeDefault.colors.ICON_SUBTLE, accessible: false };
-  const ChevronSmallRightIcon = tmp3(7787).ChevronSmallRightIcon;
+  const ChevronSmallRightIcon = tmp3(7885).ChevronSmallRightIcon;
   items2[1] = hasOwnProperty(ChevronSmallRightIcon, obj7);
   items1[1] = metroRequire(View, obj6);
   return hasOwnProperty(Card, obj);

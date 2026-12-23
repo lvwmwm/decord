@@ -1,11 +1,11 @@
-// Module ID: 5649
-// Function ID: 5650
+// Module ID: 5746
+// Function ID: 5747
 // Name: FrontierTuningExperiment
-// Dependencies: [5598, 1456, 2]
+// Dependencies: [5695, 1457, 2]
 
-// Module 5649 (FrontierTuningExperiment)
-import StreamSettingsConstants from "StreamSettingsConstants" /* 5598 */;
-import ApexExperiment from "apex/ApexExperiment" /* 1456 */;
+// Module 5746 (FrontierTuningExperiment)
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5695 */;
+import ApexExperiment from "apex/ApexExperiment" /* 1457 */;
 import size from "module_2" /* 2 */;
 
 let ApplicationStreamFPS;

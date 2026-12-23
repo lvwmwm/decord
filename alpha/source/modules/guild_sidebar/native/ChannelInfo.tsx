@@ -1,32 +1,32 @@
-// Module ID: 18844
-// Function ID: 18845
+// Module ID: 18962
+// Function ID: 18963
 // Name: ChannelInfo
-// Dependencies: [19, 9878, 5163, 5231, 5478, 5491, 1071, 21, 5299, 504, 13394, 9197, 18845, 18846, 5916, 1189, 18848, 18849, 18735, 6146, 13620, 18736, 18850, 16140, 2]
+// Dependencies: [19, 9992, 5260, 5328, 5575, 5588, 1071, 21, 5396, 504, 13511, 9311, 18963, 18964, 6012, 1189, 18966, 18967, 18850, 6242, 13737, 18851, 18968, 16264, 2]
 // Exports: default
 
-// Module 18844 (ChannelInfo)
+// Module 18962 (ChannelInfo)
 import Fragment from "Fragment" /* 21 */;
-import StageMediaHooks from "StageMediaHooks" /* 6146 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13394 */;
-import useShowConnectedUserLimitDefault from "useShowConnectedUserLimit" /* 13620 */;
-import showChannelBadgeDefault from "showChannelBadge" /* 18845 */;
-import ChannelBadgeDefault from "ChannelBadge" /* 18846 */;
-import useVoiceChannelStartTime from "useVoiceChannelStartTime" /* 18850 */;
+import StageMediaHooks from "StageMediaHooks" /* 6242 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13511 */;
+import useShowConnectedUserLimitDefault from "useShowConnectedUserLimit" /* 13737 */;
+import showChannelBadgeDefault from "showChannelBadge" /* 18963 */;
+import ChannelBadgeDefault from "ChannelBadge" /* 18964 */;
+import useVoiceChannelStartTime from "useVoiceChannelStartTime" /* 18968 */;
 import react from "react" /* 19 */;
-import NewChannelsStore from "NewChannelsStore" /* 9878 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import ReadStateStore from "ReadStateStore" /* 5478 */;
-import VoiceStateStore from "VoiceStateStore" /* 5491 */;
+import NewChannelsStore from "NewChannelsStore" /* 9992 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import ReadStateStore from "ReadStateStore" /* 5575 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let Fonts;
 let c9;
 let metroImportAll;
 let tmp2;
-const Badges = tmp2(16140);
+const Badges = tmp2(16264);
 function LimitAndDurationInfo(channel) {
   let hasMedia;
   let hasVideo;
@@ -58,7 +58,7 @@ function LimitAndDurationInfo(channel) {
   }
   if (tmp4(obj2)) {
     const obj3 = { userCount: voiceStatesCount, video: hasVideo, channel };
-    const ConnectedUserLimit = tmp(18736).ConnectedUserLimit;
+    const ConnectedUserLimit = tmp(18851).ConnectedUserLimit;
     if (!hasVideo) {
       hasVideo = hasMedia;
     }
@@ -113,7 +113,7 @@ export default function ChannelInfo(channel) {
   ({ guild, mentionsCount, isNewChannel } = stateFromStoresObject);
   const isMentionLowImportance = stateFromStoresObject.isMentionLowImportance;
   const tmp5 = useEmbeddedAppsForChannelDefault(channel);
-  const obj2 = channel(9197);
+  const obj2 = channel(9311);
   const postsWithUnreadsCount = obj2.useUnreadThreadsCountForParent(channel.guild_id, channel.id);
   if (showChannelBadgeDefault({ mentionsCount, isNewChannel, postsWithUnreadsCount, muted })) {
     const obj3 = { mentionCount: mentionsCount, isMentionLowImportance, isNewChannel, postsWithUnreadsCount: tmp18, muted };
@@ -133,7 +133,7 @@ export default function ChannelInfo(channel) {
           hasItem = features.has(constants.COMMUNITY);
         }
         if (hasItem) {
-          const tmpResult = channel(5916);
+          const tmpResult = channel(6012);
           if (tmpResult.hasStream(voiceStates)) {
             tmp11Result = jsx(tmp(1189).LiveTag, {});
           }
@@ -142,16 +142,16 @@ export default function ChannelInfo(channel) {
     }
     if (null != enableActivities) {
       if (enableActivities) {
-        const tmpResult2 = channel(18848);
+        const tmpResult2 = channel(18966);
         if (tmpResult2.showChannelItemEmbeddedActivities(tmp5)) {
-          tmp11Result = jsx(tmp4(18849), { embeddedApps: tmp5, muted });
+          tmp11Result = jsx(tmp4(18967), { embeddedApps: tmp5, muted });
         }
       }
     }
     if (null != isSubscriptionGated) {
       if (null != needSubscriptionToAccess) {
         if (isSubscriptionGated) {
-          tmp11Result = jsx(tmp4(18735), { locked: needSubscriptionToAccess });
+          tmp11Result = jsx(tmp4(18850), { locked: needSubscriptionToAccess });
         }
       }
     }

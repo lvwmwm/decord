@@ -1,12 +1,12 @@
-// Module ID: 20013
-// Function ID: 20014
+// Module ID: 20135
+// Function ID: 20136
 // Name: SecondsSliderUtils
-// Dependencies: [1114, 2177, 2]
+// Dependencies: [1114, 2178, 2]
 // Exports: getSecondsSliderLabel
 
-// Module 20013 (SecondsSliderUtils)
+// Module 20135 (SecondsSliderUtils)
 import intl7 from "intl" /* 1114 */;
-import _modDef2177 from "module_2177" /* 2177 */;
+import _modDef2178 from "module_2178" /* 2178 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/SecondsSliderUtils.tsx");
@@ -21,7 +21,7 @@ export function getSecondsSliderLabel(arg0, arg1, intl) {
     intl = intl7.intl;
     stringResult = intl.string(intl7.t.Yl1D84);
   }
-  const obj = _modDef2177;
+  const obj = _modDef2178;
   const time = obj.duration(arg0, "seconds");
   if (time.days() > 0) {
     const intl6 = intl7.intl;

@@ -1,14 +1,14 @@
-// Module ID: 16940
-// Function ID: 16941
+// Module ID: 17055
+// Function ID: 17056
 // Name: UserProfileEditableTileBannerImageButton
-// Dependencies: [19, 8789, 7925, 21, 8882, 504, 16941, 16932, 7734, 7761, 16886, 8795, 16942, 2]
+// Dependencies: [19, 8897, 8023, 21, 8996, 504, 17056, 17047, 7832, 7859, 17001, 8905, 17057, 2]
 // Exports: default
 
-// Module 16940 (UserProfileEditableTileBannerImageButton)
+// Module 17055 (UserProfileEditableTileBannerImageButton)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8789 */;
-import UserProfileStore from "UserProfileStore" /* 7925 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8897 */;
+import UserProfileStore from "UserProfileStore" /* 8023 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -24,10 +24,10 @@ export default function UserProfileEditableTileBannerImageButton(disabled) {
   ({ user, guildId } = disabled);
   let tmp = id;
   disabled = disabled.disabled;
-  const tmp3 = id(7734);
+  const tmp3 = id(7832);
   id = user.id;
-  const analyticsLocations = tmp3(id(7761).EDIT_BANNER).analyticsLocations;
-  let obj = id(8882)(id, guildId);
+  const analyticsLocations = tmp3(id(7859).EDIT_BANNER).analyticsLocations;
+  let obj = id(8996)(id, guildId);
   const items = [UserProfileSettingsStore, UserProfileStore];
   const items1 = [guildId, id];
   const obj2 = guildId(504);
@@ -51,7 +51,7 @@ export default function UserProfileEditableTileBannerImageButton(disabled) {
     return obj;
   }, items1);
   ({ pendingBanner, currentProfileBanner } = stateFromStoresObject);
-  const bannerColor = id(16941)(user, obj, guildId).bannerColor;
+  const bannerColor = id(17056)(user, obj, guildId).bannerColor;
   if (null != guildId) {
     let flag;
     if (obj != null) {
@@ -62,12 +62,12 @@ export default function UserProfileEditableTileBannerImageButton(disabled) {
     }
   }
   if (null === pendingBanner) {
-    const tmp4Result = guildId(16932);
+    const tmp4Result = guildId(17047);
     const bannerAccessibleValue = tmp4Result.getBannerAccessibleValue(pendingBanner, currentProfileBanner);
     const obj3 = { user, guildId, analyticsLocations, showRemoveBanner: tmp4Result2.showRemoveBanner(pendingBanner, currentProfileBanner) };
-    const tmpResult = tmp(16886);
-    tmp4Result2 = guildId(8795);
+    const tmpResult = tmp(17001);
+    tmp4Result2 = guildId(8905);
     tmpResult(obj3);
-    return jsx(tmp(16942), { displayProfile: obj, bannerChange: pendingBanner, bannerColor, accessibilityValue: bannerAccessibleValue, onPress: tmpResult(obj3), disabled });
+    return jsx(tmp(17057), { displayProfile: obj, bannerChange: pendingBanner, bannerColor, accessibilityValue: bannerAccessibleValue, onPress: tmpResult(obj3), disabled });
   }
 };

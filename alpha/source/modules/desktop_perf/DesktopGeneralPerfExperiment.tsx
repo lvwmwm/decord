@@ -1,12 +1,12 @@
-// Module ID: 5620
-// Function ID: 5621
+// Module ID: 5717
+// Function ID: 5718
 // Name: DesktopGeneralPerfExperiment
-// Dependencies: [1455, 1382, 2]
+// Dependencies: [1456, 1383, 2]
 // Exports: getDesktopGeneralPerfExperimentConfig, getIsQuestRingVisibleStepsEnabled
 
-// Module 5620 (DesktopGeneralPerfExperiment)
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 5717 (DesktopGeneralPerfExperiment)
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-10-desktop-general-perf", kind: "user", defaultConfig: { skipSilentDelayEstimatorFfts: false, processPollingPerf: false, keepRendererLogFileOpen: false, questRingVisibleSteps: false }, variations: { 0: { skipSilentDelayEstimatorFfts: false, processPollingPerf: false, keepRendererLogFileOpen: false, questRingVisibleSteps: false }, 1: { skipSilentDelayEstimatorFfts: true, processPollingPerf: true, keepRendererLogFileOpen: true, questRingVisibleSteps: true } } };

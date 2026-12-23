@@ -1,12 +1,12 @@
-// Module ID: 11053
-// Function ID: 11054
+// Module ID: 11167
+// Function ID: 11168
 // Name: conjureSettingsSaveError
-// Dependencies: [1114, 4434, 2]
+// Dependencies: [1114, 4497, 2]
 // Exports: conjureSettingsSaveErrorMessage
 
-// Module 11053 (conjureSettingsSaveError)
+// Module 11167 (conjureSettingsSaveError)
 import intl2 from "intl" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
+import _modDef4497 from "module_4497" /* 4497 */;
 import size from "module_2" /* 2 */;
 
 function parseConjureSettingsSaveError(detail, arr) {
@@ -33,7 +33,7 @@ function parseConjureSettingsSaveError(detail, arr) {
       }
     }
   }
-  const obj3 = { message: intl.string(_modDef4434["A5TC+K"]), fieldKey: null };
+  const obj3 = { message: intl.string(_modDef4497["A5TC+K"]), fieldKey: null };
   intl = intl2.intl;
   return obj3;
 }

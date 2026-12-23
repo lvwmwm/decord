@@ -1,12 +1,12 @@
-// Module ID: 9639
-// Function ID: 9640
+// Module ID: 9753
+// Function ID: 9754
 // Name: useOrderSigning
-// Dependencies: [5, 32, 19, 6053, 6060, 5982, 6103, 9640, 1114, 6104, 2]
+// Dependencies: [5, 32, 19, 6149, 6156, 6078, 6199, 9754, 1114, 6200, 2]
 // Exports: useOrderSigning
 
-// Module 9639 (useOrderSigning)
-import PaymentConstants from "PaymentConstants" /* 6053 */;
-import ClientBillingError2 from "ClientBillingError" /* 6060 */;
+// Module 9753 (useOrderSigning)
+import PaymentConstants from "PaymentConstants" /* 6149 */;
+import ClientBillingError2 from "ClientBillingError" /* 6156 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

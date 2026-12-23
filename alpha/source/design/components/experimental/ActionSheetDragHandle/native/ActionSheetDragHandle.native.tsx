@@ -1,17 +1,17 @@
-// Module ID: 9254
-// Function ID: 9255
+// Module ID: 9368
+// Function ID: 9369
 // Name: ActionSheetDragHandle
-// Dependencies: [19, 17, 9246, 21, 5299, 575, 1114, 1661, 2]
+// Dependencies: [19, 17, 9360, 21, 5396, 575, 1114, 1662, 2]
 
-// Module 9254 (ActionSheetDragHandle)
+// Module 9368 (ActionSheetDragHandle)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef1661 from "module_1661" /* 1661 */;
+import _modDef1662 from "module_1662" /* 1662 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ActionSheetDragHandleConstants from "ActionSheetDragHandleConstants" /* 9246 */;
-import createStyles from "createStyles" /* 5299 */;
+import ActionSheetDragHandleConstants from "ActionSheetDragHandleConstants" /* 9360 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let DRAG_HANDLE_BAR_HEIGHT;
@@ -48,7 +48,7 @@ const memoResult = react.memo(function DragHandle(accessibilityLabel) {
   if (null != animatedBarStyles) {
     const obj3 = { style: items1 };
     items1 = [tmp4.bar, animatedBarStyles];
-    let tmp5Result = tmp5(_modDef1661.View, obj3);
+    let tmp5Result = tmp5(_modDef1662.View, obj3);
   } else {
     const obj4 = { style: tmp4.bar };
     tmp5Result = tmp5(tmp8, obj4);

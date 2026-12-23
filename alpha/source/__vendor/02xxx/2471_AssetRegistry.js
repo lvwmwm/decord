@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/virtual_currency/messages", scales: [1], hash: "16bfac0e1757a9ef7097b492fce7935a", name: "OrbWallet.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/user_settings/authorized_apps", scales: [1], hash: "b27b5e2364cb4eac2a151a2002e9548a", name: "AuthorizedApps.compiled.messages", type: "jsona" });

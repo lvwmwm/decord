@@ -1,18 +1,18 @@
-// Module ID: 10566
-// Function ID: 10567
+// Module ID: 10680
+// Function ID: 10681
 // Name: handlePremiumPurchase
-// Dependencies: [109, 5, 19, 10213, 502, 2187, 6106, 1071, 1082, 1288, 10567, 5980, 10380, 1114, 5982, 5734, 8693, 504, 6120, 10391, 10568, 10372, 10574, 6096, 5115, 10212, 1259, 2]
+// Dependencies: [109, 5, 19, 10327, 502, 2188, 6202, 1071, 1082, 1289, 10681, 6076, 10495, 1114, 6078, 5830, 8799, 8791, 504, 6216, 10449, 10682, 10487, 10688, 6192, 5212, 10326, 1259, 2]
 // Exports: useHandlePremiumPurchase
 
-// Module 10566 (handlePremiumPurchase)
+// Module 10680 (handlePremiumPurchase)
 import Constants2 from "Constants" /* 1082 */;
-import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10213 */;
+import GPlayAnalyticsStore from "GPlayAnalyticsStore" /* 10327 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SubscriptionStore from "SubscriptionStore" /* 2187 */;
-import IAPStore from "IAPStore" /* 6106 */;
+import SubscriptionStore from "SubscriptionStore" /* 2188 */;
+import IAPStore from "IAPStore" /* 6202 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -139,14 +139,14 @@ export function useHandlePremiumPurchase() {
   let premiumDiscountOffer;
   let premiumTypeSubscription;
   let stateFromStores;
-  obj = stateFromStores(premiumDiscountOffer[17]);
+  obj = stateFromStores(premiumDiscountOffer[18]);
   const items = [SubscriptionStore];
   stateFromStores = obj.useStateFromStores(items, () => premiumTypeSubscription.getPremiumTypeSubscription());
-  let obj2 = stateFromStores(premiumDiscountOffer[18]);
+  let obj2 = stateFromStores(premiumDiscountOffer[19]);
   const premiumTrialOffer = obj2.usePremiumTrialOffer();
-  const obj3 = stateFromStores(premiumDiscountOffer[19]);
+  const obj3 = stateFromStores(premiumDiscountOffer[20]);
   premiumDiscountOffer = obj3.usePremiumDiscountOffer();
-  const obj4 = stateFromStores(premiumDiscountOffer[20]);
+  const obj4 = stateFromStores(premiumDiscountOffer[21]);
   const isEligibleForBogoOffer = obj4.useIsEligibleForBogoOffer();
   let tmp5 = null != stateFromStores;
   let closure_4 = tmp5;
@@ -207,24 +207,26 @@ export function useHandlePremiumPurchase() {
       }
       return tmp;
     }
-    function getOfferId(c0, c3, price1, arg3, offerIds) {
+    function getOfferId(c0, c3, price1, premiumDiscountOfferCandidates, offerIds) {
       offerIds = undefined;
       if (offerIds != null) {
         offerIds = offerIds.offerIds;
       }
       if (null != offerIds) {
         if (null != price1) {
-          const tmp13 = closure_1_0(analyticsLoadId[16]).TrialIdToProductOfferId[price1.trialId];
+          const obj2 = closure_1_0(analyticsLoadId[16]);
+          const trialPaymentGatewayOfferNames = obj2.getTrialPaymentGatewayOfferNames(price1);
           let tmp14;
-          if (tmp13 != null) {
-            tmp14 = tmp13[c0];
+          if (trialPaymentGatewayOfferNames != null) {
+            tmp14 = trialPaymentGatewayOfferNames[c0];
           }
           return tmp14;
-        } else if (null != arg3) {
-          const tmp9 = closure_1_0(analyticsLoadId[16]).DiscountIdToProductOfferId[arg3.discountId];
+        } else if (null != premiumDiscountOfferCandidates) {
+          obj = closure_1_0(analyticsLoadId[16]);
+          const discountPaymentGatewayOfferNames = obj.getDiscountPaymentGatewayOfferNames(premiumDiscountOfferCandidates);
           let tmp10;
-          if (tmp9 != null) {
-            tmp10 = tmp9[c0];
+          if (discountPaymentGatewayOfferNames != null) {
+            tmp10 = discountPaymentGatewayOfferNames[c0];
           }
           return tmp10;
         }
@@ -234,8 +236,8 @@ export function useHandlePremiumPurchase() {
         BOGO_OFFER_ID = null;
         const tmp5 = closure_1_0;
         const tmp6 = analyticsLoadId;
-        if (c0 === closure_1_0(analyticsLoadId[16]).ProductIds.PREMIUM_TIER_2_MONTHLY) {
-          BOGO_OFFER_ID = tmp5(tmp6[16]).BOGO_OFFER_ID;
+        if (c0 === closure_1_0(analyticsLoadId[17]).ProductIds.PREMIUM_TIER_2_MONTHLY) {
+          BOGO_OFFER_ID = tmp5(tmp6[17]).BOGO_OFFER_ID;
         }
       }
       return BOGO_OFFER_ID;
@@ -292,7 +294,7 @@ export function useHandlePremiumPurchase() {
         }
         price = price1;
         const obj6 = { isGift, analyticsLoadId, analyticsLocation, analyticsLocations };
-        const obj11 = premiumSubscription(premiumDiscountOffer[21]);
+        const obj11 = premiumSubscription(premiumDiscountOffer[22]);
         const basePurchaseFlowAnalyticsFields = obj11.getBasePurchaseFlowAnalyticsFields(obj6);
         let closure_2 = c5;
         if (c5 == null) {
@@ -332,7 +334,7 @@ export function useHandlePremiumPurchase() {
             } else {
               const tmp115 = null != closure_6 && null != c7 && null != closure_5;
               if (tmp115) {
-                const obj15 = premiumSubscription(premiumDiscountOffer[25]);
+                const obj15 = premiumSubscription(premiumDiscountOffer[26]);
                 let result = obj15.updatePendingDowngrade(productId, closure_6, c7, closure_5);
               }
               const obj13 = { productId, premiumSubscription, offerId };
@@ -345,12 +347,12 @@ export function useHandlePremiumPurchase() {
         }
         const tmp141 = isGift && null != c10;
         if (tmp141) {
-          const tmp146 = null != premiumTrialOffer(premiumDiscountOffer[22]).giftInfoOptionsCache && null != premiumTrialOffer(premiumDiscountOffer[22]).giftInfoOptionsCache[productId];
+          const tmp146 = null != premiumTrialOffer(premiumDiscountOffer[23]).giftInfoOptionsCache && null != premiumTrialOffer(premiumDiscountOffer[23]).giftInfoOptionsCache[productId];
           if (tmp146) {
-            delete premiumTrialOffer(undefined, premiumDiscountOffer[22]).giftInfoOptionsCache[productId];
+            delete premiumTrialOffer(undefined, premiumDiscountOffer[23]).giftInfoOptionsCache[productId];
           }
           const obj16 = {};
-          const giftInfoOptionsCache = premiumTrialOffer(premiumDiscountOffer[22]).giftInfoOptionsCache;
+          const giftInfoOptionsCache = premiumTrialOffer(premiumDiscountOffer[23]).giftInfoOptionsCache;
           const merged3 = Object.assign(c10);
           giftInfoOptionsCache[productId] = obj16;
         }
@@ -367,7 +369,7 @@ export function useHandlePremiumPurchase() {
         price2 = null;
         if (null != product2) {
           if (null != price) {
-            const obj20 = premiumSubscription(premiumDiscountOffer[23]);
+            const obj20 = premiumSubscription(premiumDiscountOffer[24]);
             price2 = obj20.convertToMinorCurrencyUnits(price / 100, product2.currencyCode);
             c7 = 1;
           }
@@ -389,15 +391,15 @@ export function useHandlePremiumPurchase() {
       c7 = 0;
       let message = closure_6;
       const obj19 = { payment_gateway: constants2.GOOGLE, error_message: message.message };
-      const track = premiumTrialOffer(premiumDiscountOffer[26]).track;
+      const track = premiumTrialOffer(premiumDiscountOffer[27]).track;
       const PAYMENT_FLOW_FAILED = constants.PAYMENT_FLOW_FAILED;
-      const tmp38 = premiumTrialOffer(premiumDiscountOffer[26]);
+      const tmp38 = premiumTrialOffer(premiumDiscountOffer[27]);
       const merged4 = Object.assign(obj7);
       track(PAYMENT_FLOW_FAILED, obj19);
       if (constants2 != null) {
         constants2();
       }
-      const obj10 = premiumSubscription(premiumDiscountOffer[24]);
+      const obj10 = premiumSubscription(premiumDiscountOffer[25]);
       const result1 = obj10.captureBillingException(message);
       showPurchaseErrorModal(message);
       if (message instanceof premiumTrialOffer(premiumDiscountOffer[10])) {
@@ -406,7 +408,7 @@ export function useHandlePremiumPurchase() {
     } else if (3 === tmp4) {
       c7 = 1;
       let closure_25 = closure_6;
-      const obj8 = premiumSubscription(premiumDiscountOffer[24]);
+      const obj8 = premiumSubscription(premiumDiscountOffer[25]);
       const result2 = obj8.captureBillingException(closure_25);
     } else if (4 === tmp4) {
       if (arg0 === 1) {
@@ -419,8 +421,8 @@ export function useHandlePremiumPurchase() {
         return obj21;
       } else {
         offerId = undefined;
-        const purchase = premiumSubscription(premiumDiscountOffer[25]).purchase;
-        const tmp19 = premiumSubscription(premiumDiscountOffer[25]);
+        const purchase = premiumSubscription(premiumDiscountOffer[26]).purchase;
+        const tmp19 = premiumSubscription(premiumDiscountOffer[26]);
         const tmp20 = productId;
         const tmp21 = id2;
         if (closure_16 != null) {
@@ -457,10 +459,8 @@ export function useHandlePremiumPurchase() {
       } else {
         let tmp5 = closure_4;
         let tmp6 = closure_5;
-        const obj2 = premiumSubscription(premiumDiscountOffer[25]);
-        let tmp9 = productId;
+        let obj2 = premiumSubscription(premiumDiscountOffer[26]);
         let tmp10 = id2;
-        let tmp13 = offerId;
         let tmp14 = obj2;
         c8 = 7;
         application_id = 1;

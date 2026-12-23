@@ -1,27 +1,27 @@
-// Module ID: 20774
-// Function ID: 20775
+// Module ID: 20894
+// Function ID: 20895
 // Name: AssetChooserGradientImage
-// Dependencies: [19, 21, 20775, 20776, 6023, 7024, 2]
+// Dependencies: [19, 21, 20895, 20896, 6119, 7120, 2]
 // Exports: AssetChooserGradientImage
 
-// Module 20774 (AssetChooserGradientImage)
+// Module 20894 (AssetChooserGradientImage)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import react_native from "react-native" /* 7024 */;
-import _modDef20775 from "module_20775" /* 20775 */;
-import _modDef20776 from "module_20776" /* 20776 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import react_native from "react-native" /* 7120 */;
+import _modDef20895 from "module_20895" /* 20895 */;
+import _modDef20896 from "module_20896" /* 20896 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20775 };
+let obj2 = { uri: _modDef20895 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef20775 };
-({ uri: _modDef20775 });
-obj[3] = { uri: _modDef20776 };
+obj[2] = { uri: _modDef20895 };
+({ uri: _modDef20895 });
+obj[3] = { uri: _modDef20896 };
 let closure_5 = { width: 343, height: 193 };
-({ uri: _modDef20776 });
+({ uri: _modDef20896 });
 const result = size.fileFinishedImporting("modules/guild_settings/native/AssetChooserGradientImage.tsx");
 
 export function AssetChooserGradientImage(arg0) {

@@ -1,11 +1,11 @@
-// Module ID: 6725
-// Function ID: 6726
+// Module ID: 6821
+// Function ID: 6822
 // Name: useCurrentUserGuildJoinRequest
-// Dependencies: [5670, 504, 2]
+// Dependencies: [5766, 504, 2]
 // Exports: useCurrentUserGuildJoinRequest
 
-// Module 6725 (useCurrentUserGuildJoinRequest)
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5670 */;
+// Module 6821 (useCurrentUserGuildJoinRequest)
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5766 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

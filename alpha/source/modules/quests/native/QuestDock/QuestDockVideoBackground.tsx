@@ -1,35 +1,34 @@
-// Module ID: 17677
-// Function ID: 17678
+// Module ID: 17792
+// Function ID: 17793
 // Name: QuestDockVideoBackground
-// Dependencies: [32, 19, 17, 5300, 6173, 17550, 1071, 21, 5299, 17551, 1661, 5838, 17554, 17650, 8995, 1502, 1636, 504, 17549, 671, 17678, 1382, 9809, 17679, 2031, 9026, 6023, 5854, 2]
+// Dependencies: [32, 19, 17, 5397, 6269, 17665, 1071, 21, 5396, 17666, 1662, 5934, 17669, 17765, 9109, 1503, 1637, 504, 17664, 671, 17793, 1383, 9923, 17794, 2032, 9140, 6119, 5950, 2]
 
-// Module 17677 (QuestDockVideoBackground)
+// Module 17792 (QuestDockVideoBackground)
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import react_nativeDefault from "react-native" /* 2031 */;
-import spring_spring from "spring/spring" /* 5838 */;
-import QuestDockUtils from "QuestDockUtils" /* 17549 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17551 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import react_nativeDefault from "react-native" /* 2032 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import QuestDockUtils from "QuestDockUtils" /* 17664 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17666 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
-import QuestConstants from "QuestConstants" /* 6173 */;
-import QuestDockConstants from "QuestDockConstants" /* 17550 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import QuestConstants from "QuestConstants" /* 6269 */;
+import QuestDockConstants from "QuestDockConstants" /* 17665 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1661 = _mod1661;
-let constants;
+const _modDef1662 = _mod1662;
 
 let StyleSheet;
-let c10;
-let c9;
 let closure_12;
 let closure_14;
 let closure_15;
+let closure_16;
+let closure_17;
 let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
@@ -51,14 +50,14 @@ function QuestDockBackgroundMediaFade(arg0) {
   let tmp7;
   let tmp8;
   ({ children, style } = arg0);
-  let tmp = closure_19();
+  let tmp = closure_21();
   const activeQuestDockMode = react.useContext(QuestDockGestureContext.QuestDockGestureContext).activeQuestDockMode;
-  const items = [closure_20, , , , ];
-  const useAnimatedStyle = _mod1661.useAnimatedStyle;
-  _mod1661;
+  const items = [closure_22, , , , ];
+  const useAnimatedStyle = _mod1662.useAnimatedStyle;
+  _mod1662;
   items[1] = spring_spring.withSpring;
   items[2] = activeQuestDockMode;
-  items[3] = React4;
+  items[3] = authStore4;
   items[4] = unpackModuleId;
   let c0;
   let c1;
@@ -69,7 +68,7 @@ function QuestDockBackgroundMediaFade(arg0) {
     constructor() {
       tmp = closure_0;
       num = 0;
-      if (closure_1.get() === closure_2.EXPANDED) {
+      if (closure_1.get() === closure_2) {
         num = 1;
       }
       obj = { opacity: tmp(num, closure_3) };
@@ -78,21 +77,23 @@ function QuestDockBackgroundMediaFade(arg0) {
   }
   const items1 = [tmp5, tmp6, tmp7, tmp8];
   QuestDockVideoBackgroundTsx1.__closure = items1;
-  QuestDockVideoBackgroundTsx1.__workletHash = 17022773946287;
+  QuestDockVideoBackgroundTsx1.__workletHash = 5819350328870;
   QuestDockVideoBackgroundTsx1.__initData = tmp4;
   const animatedStyle = useAnimatedStyle(QuestDockVideoBackgroundTsx1);
   let obj = { style: items2, children };
   items2 = [tmp.media, style, animatedStyle];
-  return gesture(_modDef1661.View, obj);
+  return gesture(_modDef1662.View, obj);
 }
 let _slicedToArray = _slicedToArray_mod;
 ({ AppState: hasOwnProperty, Pressable: metroRequire, StyleSheet, View: metroImportDefault } = react_native);
-({ QuestDockMode: c9, QuestsExperimentLocations: c10 } = QuestConstants);
+let QuestDockMode = QuestConstants.QuestDockMode;
+const QuestsExperimentLocations = QuestConstants.QuestsExperimentLocations;
 ({ QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED: unpackModuleId, QUEST_DOCK_UNENROLLED_HEADER_INSET_EXPANDED: closure_12 } = QuestDockConstants);
 const VerticalGradient = Constants.VerticalGradient;
 let Fragment = Fragment_mod;
 ({ jsx: closure_14, jsxs: closure_15 } = Fragment);
-let closure_16 = [0, 0.1, 0.8, 1];
+({ COLLAPSED: closure_16, EXPANDED: closure_17 } = QuestDockMode);
+let closure_18 = [0, 0.1, 0.8, 1];
 const locations = [0, 0.33, 0.76, 1];
 const QuestDockBackgroundCollapsedMediaMode = { PAUSED: "paused", HIDDEN: "hidden" };
 let createStyles = createStyles_mod;
@@ -112,10 +113,10 @@ obj8 = {};
 const merged5 = Object.assign(StyleSheet.absoluteFillObject);
 obj9 = {};
 const merged6 = Object.assign(StyleSheet.absoluteFillObject);
-let closure_19 = createStyles(obj2);
-let closure_20 = { code: "(function QuestDockVideoBackgroundTsx1(){let[withSpring,activeQuestDockMode,QuestDockMode,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED]=this.__closure;return{opacity:withSpring(activeQuestDockMode.get()===QuestDockMode.EXPANDED?1:0,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)};})" };
-let closure_22 = { code: "(function QuestDockVideoBackgroundTsx2(){let[withSpring,activeQuestDockMode,QuestDockMode,QUEST_DOCK_UNENROLLED_HEADER_INSET_EXPANDED,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED,windowDimensions]=this.__closure;return{transform:[{translateX:withSpring(activeQuestDockMode.get()===QuestDockMode.COLLAPSED?QUEST_DOCK_UNENROLLED_HEADER_INSET_EXPANDED*-1:0,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)},{translateY:withSpring(activeQuestDockMode.get()===QuestDockMode.COLLAPSED?QUEST_DOCK_UNENROLLED_HEADER_INSET_EXPANDED*-1:0,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)}],width:windowDimensions.get().width};})" };
-let closure_23 = { code: "(function QuestDockVideoBackgroundTsx3(){let[withSpring,shouldShowVideo,isVideoReadyForDisplay,isMediaHiddenWhenCollapsed,activeQuestDockMode,QuestDockMode,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED]=this.__closure;return{opacity:withSpring(shouldShowVideo&&isVideoReadyForDisplay&&(isMediaHiddenWhenCollapsed||activeQuestDockMode.get()===QuestDockMode.EXPANDED)?0:1,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)};})" };
+let closure_21 = createStyles(obj2);
+let closure_22 = { code: "(function QuestDockVideoBackgroundTsx1(){let[withSpring,activeQuestDockMode,QUEST_DOCK_MODE_EXPANDED,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED]=this.__closure;return{opacity:withSpring(activeQuestDockMode.get()===QUEST_DOCK_MODE_EXPANDED?1:0,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)};})" };
+let closure_24 = { code: "(function QuestDockVideoBackgroundTsx2(){let[withSpring,activeQuestDockMode,QUEST_DOCK_MODE_COLLAPSED,QUEST_DOCK_UNENROLLED_HEADER_INSET_EXPANDED,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED,windowDimensions]=this.__closure;return{transform:[{translateX:withSpring(activeQuestDockMode.get()===QUEST_DOCK_MODE_COLLAPSED?QUEST_DOCK_UNENROLLED_HEADER_INSET_EXPANDED*-1:0,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)},{translateY:withSpring(activeQuestDockMode.get()===QUEST_DOCK_MODE_COLLAPSED?QUEST_DOCK_UNENROLLED_HEADER_INSET_EXPANDED*-1:0,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)}],width:windowDimensions.get().width};})" };
+let closure_25 = { code: "(function QuestDockVideoBackgroundTsx3(){let[withSpring,shouldShowVideo,isVideoReadyForDisplay,isMediaHiddenWhenCollapsed,activeQuestDockMode,QUEST_DOCK_MODE_EXPANDED,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED]=this.__closure;return{opacity:withSpring(shouldShowVideo&&isVideoReadyForDisplay&&(isMediaHiddenWhenCollapsed||activeQuestDockMode.get()===QUEST_DOCK_MODE_EXPANDED)?0:1,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)};})" };
 const memoResult = react.memo(function QuestDockVideoBackground(imageUrl) {
   let _undefined2;
   let backdropColor;
@@ -137,13 +138,13 @@ const memoResult = react.memo(function QuestDockVideoBackground(imageUrl) {
   let obj8;
   let onPress;
   let str;
+  let tmp14;
   let tmp15;
   let tmp16;
   let tmp17;
   let tmp18;
   let tmp19;
   let tmp20;
-  let tmp21;
   let tmp26;
   let tmp36;
   let tmp37;
@@ -172,10 +173,10 @@ const memoResult = react.memo(function QuestDockVideoBackground(imageUrl) {
   }
   let activeQuestDockMode;
   c8 = undefined;
-  constants = undefined;
+  QuestDockMode = undefined;
   let tmp2 = collapsedMediaMode === obj.HIDDEN;
   _slicedToArray = tmp2;
-  let tmp3 = closure_19();
+  let tmp3 = closure_21();
   obj = activeQuestDockMode;
   const tmp4 = imageUrl;
   const context = activeQuestDockMode.useContext(imageUrl(expandedHeight[9]).QuestDockGestureContext);
@@ -199,17 +200,17 @@ const memoResult = react.memo(function QuestDockVideoBackground(imageUrl) {
   const items2 = [gradientBaseColor];
   const memo1 = activeQuestDockMode.useMemo(() => {
     let closure_0 = _modDef671(gradientBaseColor);
-    return closure_16.map((item) => {
+    return closure_18.map((item) => {
       const alphaResult = closure_0.alpha(item);
       return alphaResult.hex();
     });
   }, items2);
-  const items3 = [closure_22, , , , , , ];
+  const items3 = [closure_24, , , , , , ];
   const useAnimatedStyle = imageUrl(expandedHeight[10]).useAnimatedStyle;
   imageUrl(expandedHeight[10]);
   items3[1] = imageUrl(expandedHeight[11]).withSpring;
   items3[2] = activeQuestDockMode;
-  items3[3] = constants;
+  items3[3] = closure_16;
   items3[4] = closure_12;
   items3[5] = closure_11;
   items3[6] = windowDimensions;
@@ -219,37 +220,38 @@ const memoResult = react.memo(function QuestDockVideoBackground(imageUrl) {
   let c3;
   let c4;
   let c5;
-  [tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21] = items3;
+  [tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20] = items3;
   class QuestDockVideoBackgroundTsx2 {
     constructor() {
       let num = 0;
       const obj = _undefined;
-      const tmp2 = _undefined2;
-      if (_undefined.get() === _undefined2.COLLAPSED) {
+      const tmp2 = c2;
+      if (_undefined.get() === c2) {
         num = -1 * c3;
       }
       const items = [{ translateX: _undefined(num, c4) }, ];
       let num3 = 0;
       ({ translateX: _undefined(num, c4) });
-      if (obj.get() === tmp2.COLLAPSED) {
+      if (obj.get() === tmp2) {
         num3 = -1 * c3;
       }
-      const obj3 = { transform: items, width: _undefined3.get().width };
+      const obj3 = { transform: items, width: _undefined2.get().width };
       items[1] = { translateY: _undefined(num3, c4) };
       ({ translateY: _undefined(num3, c4) });
       return obj3;
     }
   }
-  const items4 = [tmp16, tmp17, tmp18, tmp19, tmp20, tmp21];
+  const items4 = [tmp15, tmp16, tmp17, tmp18, tmp19, tmp20];
   QuestDockVideoBackgroundTsx2.__closure = items4;
-  QuestDockVideoBackgroundTsx2.__workletHash = 3758457817349;
-  QuestDockVideoBackgroundTsx2.__initData = tmp15;
+  QuestDockVideoBackgroundTsx2.__workletHash = 17228303144341;
+  QuestDockVideoBackgroundTsx2.__initData = tmp14;
   const animatedStyle = useAnimatedStyle(QuestDockVideoBackgroundTsx2);
-  const tmp23 = gradientBaseColor(expandedHeight[20])(constants.EXPANDED);
+  const tmp23 = gradientBaseColor(expandedHeight[20])(QuestDockMode.EXPANDED);
   [tmp26, c8] = obj.useState("active" !== setRestingQuestDockMode.currentState);
   const items5 = [activeQuestDockMode, setRestingQuestDockMode];
   _slicedToArray(obj.useState("active" !== setRestingQuestDockMode.currentState), 2);
   const effect = obj.useEffect(() => {
+    let constants;
     let closure_0 = setRestingQuestDockMode.addEventListener("change", (event) => {
       _undefined("active" !== event);
       const obj = imageUrl(expandedHeight[21]);
@@ -263,7 +265,8 @@ const memoResult = react.memo(function QuestDockVideoBackground(imageUrl) {
     };
   }, items5);
   let isHeroVideoSupportedResult = !tmp26 && isRendered && !stateFromStores;
-  const tmp14 = closure_11;
+  const tmp13 = closure_11;
+  const tmp22 = QuestDockMode;
   if (isHeroVideoSupportedResult) {
     isHeroVideoSupportedResult = null != videoUrl;
   }
@@ -289,7 +292,7 @@ const memoResult = react.memo(function QuestDockVideoBackground(imageUrl) {
     isHeroVideoSupportedResult = tmp34;
   }
   [tmp36, tmp37] = _slicedToArray(obj.useState(false), 2);
-  constants = tmp37;
+  QuestDockMode = tmp37;
   let tmp39 = tmp36;
   _slicedToArray(obj.useState(false), 2);
   const callback = obj.useCallback(() => {
@@ -314,7 +317,7 @@ const memoResult = react.memo(function QuestDockVideoBackground(imageUrl) {
       obj.preload(obj2);
     }
   }, items6);
-  const items7 = [closure_23, , , , , , , ];
+  const items7 = [closure_25, , , , , , , ];
   const useAnimatedStyle2 = tmp4(tmp5[10]).useAnimatedStyle;
   tmp4(expandedHeight[10]);
   items7[1] = tmp4(expandedHeight[11]).withSpring;
@@ -322,8 +325,8 @@ const memoResult = react.memo(function QuestDockVideoBackground(imageUrl) {
   items7[3] = tmp36;
   items7[4] = tmp2;
   items7[5] = activeQuestDockMode;
-  items7[6] = constants;
-  items7[7] = tmp14;
+  items7[6] = closure_17;
+  items7[7] = tmp13;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -353,14 +356,14 @@ const memoResult = react.memo(function QuestDockVideoBackground(imageUrl) {
   }
   const items8 = [tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50];
   QuestDockVideoBackgroundTsx3.__closure = items8;
-  QuestDockVideoBackgroundTsx3.__workletHash = 1846993177152;
+  QuestDockVideoBackgroundTsx3.__workletHash = 5534213200457;
   QuestDockVideoBackgroundTsx3.__initData = tmp43;
   let tmp52 = null;
   const animatedStyle2 = useAnimatedStyle2(QuestDockVideoBackgroundTsx3);
   if (isHeroVideoSupportedResult) {
     tmp52 = null;
     if (null != videoUrl) {
-      let obj3 = { style: tmp3.backgroundVideo, onReadyForDisplay: callback, source: obj4, paused: tmp8 !== constants.EXPANDED, resizeMode: "cover", muted: true, disableFocus: true, preventsDisplaySleepDuringVideoPlayback: false };
+      let obj3 = { style: tmp3.backgroundVideo, onReadyForDisplay: callback, source: obj4, paused: tmp8 !== tmp22.EXPANDED, resizeMode: "cover", muted: true, disableFocus: true, preventsDisplaySleepDuringVideoPlayback: false };
       obj4 = { uri: videoUrl };
       tmp52 = closure_14(tmp4(tmp5[25]).VideoComponent, obj3);
     }

@@ -1,11 +1,11 @@
-// Module ID: 14190
-// Function ID: 14191
+// Module ID: 14307
+// Function ID: 14308
 // Name: useConjureAppCreator
-// Dependencies: [19, 14191, 14193, 14194, 2]
+// Dependencies: [19, 14308, 14310, 14311, 2]
 // Exports: default
 
-// Module 14190 (useConjureAppCreator)
-import react_native from "react-native" /* 14194 */;
+// Module 14307 (useConjureAppCreator)
+import react_native from "react-native" /* 14311 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -43,7 +43,7 @@ export default function useConjureAppCreator(conjureProjectId, arg1, arg2) {
   }
   const items = [arg2, avatarURL];
   const effect = remixProject.useEffect(() => {
-    const tmp = closure_1 && null != avatarURL;
+    const tmp = closure_1 && typeof avatarURL === "string";
     if (tmp) {
       const obj = react_native;
       obj.preloadImage(avatarURL);

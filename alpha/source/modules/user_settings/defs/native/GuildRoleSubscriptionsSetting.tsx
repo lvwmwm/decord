@@ -1,16 +1,16 @@
-// Module ID: 17696
-// Function ID: 17697
+// Module ID: 17811
+// Function ID: 17812
 // Name: GuildRoleSubscriptionsSetting
-// Dependencies: [8558, 1071, 17697, 17698, 12191, 1114, 17699, 17701, 2]
+// Dependencies: [8656, 1071, 17812, 17813, 12305, 1114, 17814, 17816, 2]
 
-// Module 17696 (GuildRoleSubscriptionsSetting)
+// Module 17811 (GuildRoleSubscriptionsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import SettingsConstants from "SettingsConstants" /* 8558 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17697 */;
-import useUserRoleSubscriptionRelationshipDefault from "useUserRoleSubscriptionRelationship" /* 17698 */;
-import TicketIcon from "TicketIcon" /* 17699 */;
-import SettingBuilders from "SettingBuilders" /* 12191 */;
+import SettingsConstants from "SettingsConstants" /* 8656 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17812 */;
+import useUserRoleSubscriptionRelationshipDefault from "useUserRoleSubscriptionRelationship" /* 17813 */;
+import TicketIcon from "TicketIcon" /* 17814 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

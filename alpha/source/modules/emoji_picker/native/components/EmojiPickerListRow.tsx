@@ -1,25 +1,25 @@
-// Module ID: 11455
-// Function ID: 11456
+// Module ID: 11569
+// Function ID: 11570
 // Name: EmojiPickerListRow
-// Dependencies: [19, 17, 1194, 11437, 1230, 21, 5299, 575, 1382, 671, 6887, 11456, 6933, 6023, 5306, 7701, 7702, 1189, 11457, 2]
+// Dependencies: [19, 17, 1194, 11551, 1230, 21, 5396, 575, 1383, 671, 6983, 11570, 7029, 6119, 5403, 7797, 7798, 1189, 11571, 2]
 
-// Module 11455 (EmojiPickerListRow)
+// Module 11569 (EmojiPickerListRow)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
-import shared from "shared" /* 5306 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import LockIcon from "LockIcon" /* 6887 */;
-import Pressables from "Pressables" /* 6933 */;
-import getEmojiItemUrlDefault from "getEmojiItemUrl" /* 11456 */;
-import EmojiPickerListRowViewDefault from "EmojiPickerListRowView" /* 11457 */;
+import shared from "shared" /* 5403 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import LockIcon from "LockIcon" /* 6983 */;
+import Pressables from "Pressables" /* 7029 */;
+import getEmojiItemUrlDefault from "getEmojiItemUrl" /* 11570 */;
+import EmojiPickerListRowViewDefault from "EmojiPickerListRowView" /* 11571 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
-import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11437 */;
+import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11551 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -84,9 +84,9 @@ class EmojiItem {
       const tmp2Result = FastImageDefault;
       const tmp6Result = shared;
       if (tmp6Result.isThemeDark(ThemeStore.theme)) {
-        tmp2Result2 = tmp2(7701);
+        tmp2Result2 = tmp2(7797);
       } else {
-        tmp2Result2 = tmp2(7702);
+        tmp2Result2 = tmp2(7798);
       }
       obj3 = { uri: tmp4 };
       tmp10Result = tmp10(tmp2Result, obj2);

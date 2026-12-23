@@ -1,9 +1,9 @@
-// Module ID: 9487
-// Function ID: 9488
+// Module ID: 9601
+// Function ID: 9602
 // Name: GameProfileStore
 // Dependencies: [504, 572, 2]
 
-// Module 9487 (GameProfileStore)
+// Module 9601 (GameProfileStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

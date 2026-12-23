@@ -1,10 +1,10 @@
-// Module ID: 19305
-// Function ID: 19306
+// Module ID: 19423
+// Function ID: 19424
 // Name: NavigationTTIExperiment
-// Dependencies: [1455, 2]
+// Dependencies: [1456, 2]
 
-// Module 19305 (NavigationTTIExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 19423 (NavigationTTIExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

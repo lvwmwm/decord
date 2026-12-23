@@ -1,13 +1,13 @@
-// Module ID: 18883
-// Function ID: 18884
+// Module ID: 19001
+// Function ID: 19002
 // Name: useShowConjureChannel
-// Dependencies: [5231, 5453, 504, 5455, 5454, 1455, 7804, 2]
+// Dependencies: [5328, 5550, 504, 5552, 5551, 1456, 7902, 2]
 // Exports: default
 
-// Module 18883 (useShowConjureChannel)
-import ConjureUtils from "ConjureUtils" /* 7804 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+// Module 19001 (useShowConjureChannel)
+import ConjureUtils from "ConjureUtils" /* 7902 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

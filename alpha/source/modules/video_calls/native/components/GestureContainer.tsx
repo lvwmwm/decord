@@ -1,24 +1,24 @@
-// Module ID: 14808
-// Function ID: 14809
+// Module ID: 14925
+// Function ID: 14926
 // Name: GestureContainer
-// Dependencies: [19, 17, 10002, 10009, 21, 5299, 575, 1502, 1661, 5875, 7091, 1714, 5853, 1189, 2]
+// Dependencies: [19, 17, 10116, 10123, 21, 5396, 575, 1503, 1662, 5971, 7187, 1715, 5949, 1189, 2]
 // Exports: default
 
-// Module 14808 (GestureContainer)
+// Module 14925 (GestureContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import _mod1714 from "module_1714" /* 1714 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
-import ChannelCallStore from "ChannelCallStore" /* 10002 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import ChannelCallStore from "ChannelCallStore" /* 10116 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 10009 */;
-import createStyles from "createStyles" /* 5299 */;
+import Constants from "Constants" /* 10123 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -55,7 +55,7 @@ export default function GestureContainer(children) {
   const tmp = closure_8();
   const tmp2 = useChannelCallStore((isGestureEnabled) => isGestureEnabled.isGestureEnabled);
   const height = useWindowDimensionsDefault().height;
-  let obj = _mod1661;
+  let obj = _mod1662;
   const sharedValue = obj.useSharedValue(0);
   const pop = ModalActionCreatorsDefault.pop;
   const Gesture = LegacyBaseButton.Gesture;
@@ -77,7 +77,7 @@ export default function GestureContainer(children) {
   const items2 = [closure_10, sharedValue, 500, , , , ];
   const onEnd = enabledResult.onUpdate(GestureContainerTsx1).onEnd;
   enabledResult.onUpdate(GestureContainerTsx1);
-  items2[3] = _mod1714.scheduleOnRN;
+  items2[3] = _mod1715.scheduleOnRN;
   items2[4] = pop;
   items2[5] = timing_timing.withTiming;
   items2[6] = native.DECELERATED_EASING;
@@ -111,9 +111,9 @@ export default function GestureContainer(children) {
   const activeOffsetYResult = onEndResult.activeOffsetY(items4);
   const items6 = [closure_11, , , ];
   const failOffsetXResult = activeOffsetYResult.failOffsetX(items5);
-  const useAnimatedStyle = tmp5(1661).useAnimatedStyle;
-  _mod1661;
-  items6[1] = _mod1661.interpolate;
+  const useAnimatedStyle = tmp5(1662).useAnimatedStyle;
+  _mod1662;
+  items6[1] = _mod1662.interpolate;
   items6[2] = sharedValue;
   items6[3] = height;
   c0 = undefined;
@@ -138,6 +138,6 @@ export default function GestureContainer(children) {
   GestureContainerTsx3.__initData = tmp20;
   const animatedStyle = useAnimatedStyle(GestureContainerTsx3);
   const obj3 = { gesture: failOffsetXResult, children: null };
-  const GestureDetector = tmp5(7091).GestureDetector;
+  const GestureDetector = tmp5(7187).GestureDetector;
   return <View style={tmp.background}>{null}</View>;
 };

@@ -1,11 +1,11 @@
-// Module ID: 5951
-// Function ID: 5952
+// Module ID: 6047
+// Function ID: 6048
 // Name: UnicodeSanitizationUtils
-// Dependencies: [1383, 2]
+// Dependencies: [1384, 2]
 // Exports: safelyMakeUrlHumanReadable, sanitizeUnicodeConfusables, sanitizeWhitespace, sanitizeWhitespaceExcludingTabs
 
-// Module 5951 (UnicodeSanitizationUtils)
-import URLUtilsDefault from "URLUtils" /* 1383 */;
+// Module 6047 (UnicodeSanitizationUtils)
+import URLUtilsDefault from "URLUtils" /* 1384 */;
 import size from "module_2" /* 2 */;
 
 let regExp2;

@@ -1,14 +1,14 @@
-// Module ID: 6885
-// Function ID: 6886
+// Module ID: 6981
+// Function ID: 6982
 // Name: AnnouncementsLockIcon
-// Dependencies: [19, 21, 575, 6022, 6859, 2]
+// Dependencies: [19, 21, 575, 6118, 6955, 2]
 // Exports: AnnouncementsLockIcon
 
-// Module 6885 (AnnouncementsLockIcon)
+// Module 6981 (AnnouncementsLockIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 6859 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 6955 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

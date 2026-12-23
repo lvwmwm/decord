@@ -1,18 +1,18 @@
-// Module ID: 16917
-// Function ID: 16918
+// Module ID: 17032
+// Function ID: 17033
 // Name: useProfileEditorExitHandling
-// Dependencies: [5, 32, 19, 10527, 10520, 7423, 10917, 5445, 1509, 1508, 5666, 5679, 15107, 2]
+// Dependencies: [5, 32, 19, 10640, 10631, 7519, 11030, 5542, 1510, 1509, 5762, 5775, 15224, 2]
 // Exports: default
 
-// Module 16917 (useProfileEditorExitHandling)
-import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7423 */;
-import MainTabsConstants from "MainTabsConstants" /* 10520 */;
-import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 10917 */;
-import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15107 */;
+// Module 17032 (useProfileEditorExitHandling)
+import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7519 */;
+import MainTabsConstants from "MainTabsConstants" /* 10631 */;
+import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 11030 */;
+import maybeShowUnsavedChangesAlertDefault from "maybeShowUnsavedChangesAlert" /* 15224 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10527 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10640 */;
 import size from "module_2" /* 2 */;
 
 function discardPendingChanges() {

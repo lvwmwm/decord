@@ -1,24 +1,24 @@
-// Module ID: 18372
-// Function ID: 18373
+// Module ID: 18487
+// Function ID: 18488
 // Name: ProfileCustomizationTryItOutSettingScreen
-// Dependencies: [19, 17, 1391, 1071, 1400, 1393, 21, 5299, 575, 7734, 7761, 504, 10516, 8788, 8879, 8434, 17836, 8796, 1399, 1259, 17014, 2]
+// Dependencies: [19, 17, 1392, 1071, 1401, 1394, 21, 5396, 575, 7832, 7859, 504, 8909, 10663, 8993, 8532, 17951, 10635, 1400, 1259, 17129, 2]
 // Exports: default
 
-// Module 18372 (ProfileCustomizationTryItOutSettingScreen)
+// Module 18487 (ProfileCustomizationTryItOutSettingScreen)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import PremiumConstants from "PremiumConstants" /* 1393 */;
-import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1399 */;
-import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1400 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8434 */;
-import UserProfileActionCreators from "UserProfileActionCreators" /* 8796 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8879 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1400 */;
+import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1401 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8532 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8993 */;
+import UserProfileActionCreators from "UserProfileActionCreators" /* 10635 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;

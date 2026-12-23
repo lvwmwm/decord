@@ -1,55 +1,66 @@
-// Module ID: 9294
-// Function ID: 9295
+// Module ID: 9408
+// Function ID: 9409
 // Name: AppChannelApplicationActionSheet
-// Dependencies: [19, 21, 9291, 5736, 7776, 7719, 1114, 7013, 7016, 9295, 9293, 2]
+// Dependencies: [19, 21, 5579, 1114, 9405, 5832, 7112, 9409, 9407, 4595, 7874, 7815, 7109, 2]
 // Exports: default
 
-// Module 9294 (AppChannelApplicationActionSheet)
+// Module 9408 (AppChannelApplicationActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import getAppChannelApplicationUnsupportedTextDefault from "getAppChannelApplicationUnsupportedText" /* 9295 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import TableRadioRow2 from "TableRadioRow" /* 7112 */;
+import getAppChannelApplicationUnsupportedTextDefault from "getAppChannelApplicationUnsupportedText" /* 9409 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/app_channels/native/AppChannelApplicationActionSheet.tsx");
 
-export default function AppChannelApplicationActionSheet(arg0) {
-  let channelId;
+export default function AppChannelApplicationActionSheet(surface) {
   let guildId;
-  let intl;
-  let intl2;
   let onChange;
   let selectedApplicationId;
-  ({ selectedApplicationId, onChange } = arg0);
-  ({ guildId, channelId } = arg0);
-  let obj = onChange(9291);
-  const options = obj.useAppChannelApplicationOptions(guildId, channelId, selectedApplicationId).options;
+  let APP_CHANNEL = surface.surface;
+  if (APP_CHANNEL === undefined) {
+    let tmp = APP_CHANNEL;
+    let tmp2 = dependencyMap;
+    APP_CHANNEL = APP_CHANNEL(5579).EmbeddedSurfaceType.APP_CHANNEL;
+  }
+  let label = surface.label;
+  if (label === undefined) {
+    const intl = APP_CHANNEL(1114).intl;
+    label = intl.string(APP_CHANNEL(1114).t.F2FMFR);
+  }
+  ({ guildId, selectedApplicationId, onChange } = surface);
+  const channelId = surface.channelId;
+  const VOICE_CHANNEL = APP_CHANNEL(5579).EmbeddedSurfaceType.VOICE_CHANNEL;
+  let obj = APP_CHANNEL(9405);
+  const options = obj.useAppChannelApplicationOptions(guildId, channelId, selectedApplicationId, APP_CHANNEL).options;
   const items = [onChange];
   const callback = react.useCallback((arg0) => {
-    onChange(arg0);
+    let tmp2 = null;
+    const tmp = onChange;
+    if ("" !== arg0) {
+      tmp2 = arg0;
+    }
+    tmp(tmp2);
     const obj = ActionSheetActionCreatorsDefault;
     obj.hideActionSheet();
   }, items);
-  const ActionSheet = onChange(7776).ActionSheet;
-  ({ title: intl.string(onChange(1114).t.F2FMFR) });
-  const BottomSheetTitleHeader = onChange(7719).BottomSheetTitleHeader;
-  intl = onChange(1114).intl;
-  ({
-    accessibilityLabel: intl2.string(onChange(1114).t.F2FMFR),
-    value: selectedApplicationId,
-    onChange: callback,
-    hasIcons: true,
-    children: options.map((item) => {
-      let application;
-      let status;
-      ({ application, status } = item);
-      const TableRadioRow = onChange(dependencyMap[8]).TableRadioRow;
-      return <TableRadioRow key={application.id} value={application.id} label={application.name} subLabel={getAppChannelApplicationUnsupportedTextDefault(status)} disabled={!status.supported} icon={null} />;
-    })
+  const mapped = options.map((item) => {
+    let application;
+    let status;
+    ({ application, status } = item);
+    const TableRadioRow = TableRadioRow2.TableRadioRow;
+    return <TableRadioRow key={application.id} value={application.id} label={application.name} subLabel={getAppChannelApplicationUnsupportedTextDefault(status, APP_CHANNEL)} disabled={!status.supported} icon={null} />;
   });
-  const TableRadioGroup = onChange(7013).TableRadioGroup;
-  intl2 = onChange(1114).intl;
+  if (APP_CHANNEL === VOICE_CHANNEL) {
+    const push = mapped.push;
+    let TableRadioRow = tmp5(7112).TableRadioRow;
+    const intl2 = tmp5(1114).intl;
+    push(<TableRadioRow key="none" value="" label={intl2.string(onChange(4595).KEB4Rm)} />);
+  }
+  const ActionSheet = tmp5(7874).ActionSheet;
+  const TableRadioGroup = tmp5(7109).TableRadioGroup;
   if (selectedApplicationId == null) {
     selectedApplicationId = "";
   }

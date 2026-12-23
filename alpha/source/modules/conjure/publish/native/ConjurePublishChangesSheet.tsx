@@ -1,27 +1,27 @@
-// Module ID: 19443
-// Function ID: 19444
+// Module ID: 19558
+// Function ID: 19559
 // Name: ConjurePublishChangesSheet
-// Dependencies: [5, 19, 17, 21, 12732, 8947, 6040, 6879, 17960, 11216, 1114, 4434, 5299, 575, 5827, 7884, 5736, 19427, 8950, 5818, 10955, 19442, 5854, 671, 7692, 5841, 7776, 7719, 2]
+// Dependencies: [5, 19, 17, 21, 12847, 9061, 6136, 6975, 18075, 11330, 1114, 4497, 5396, 575, 5923, 7982, 5832, 19542, 9064, 5914, 11069, 19557, 5950, 671, 7788, 5937, 7874, 7815, 2]
 // Exports: default
 
-// Module 19443 (ConjurePublishChangesSheet)
+// Module 19558 (ConjurePublishChangesSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6040 */;
-import ImageIcon from "ImageIcon" /* 6879 */;
-import TagIcon from "TagIcon" /* 8947 */;
-import ShieldIcon from "ShieldIcon" /* 11216 */;
-import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12732 */;
-import ImageTextIcon from "ImageTextIcon" /* 17960 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 19427 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6136 */;
+import ImageIcon from "ImageIcon" /* 6975 */;
+import TagIcon from "TagIcon" /* 9061 */;
+import ShieldIcon from "ShieldIcon" /* 11330 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12847 */;
+import ImageTextIcon from "ImageTextIcon" /* 18075 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19542 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -80,7 +80,7 @@ let obj2 = {
   group: "added",
   label() {
     const intl = intl6.intl;
-    return intl.string(_modDef4434.X26fLM);
+    return intl.string(_modDef4497.X26fLM);
   },
   color: "text-feedback-positive"
 };
@@ -90,7 +90,7 @@ let items = [
     group: "modified",
     label() {
       const intl = intl6.intl;
-      return intl.string(_modDef4434.A7KWfD);
+      return intl.string(_modDef4497.A7KWfD);
     },
     color: "text-subtle"
   },
@@ -98,7 +98,7 @@ let items = [
     group: "removed",
     label() {
       const intl = intl6.intl;
-      return intl.string(_modDef4434.XhxiEn);
+      return intl.string(_modDef4497.XhxiEn);
     },
     color: "text-feedback-critical"
   },
@@ -106,7 +106,7 @@ let items = [
     group: "cant_add",
     label() {
       const intl = intl6.intl;
-      return intl.string(_modDef4434.TK2mQq);
+      return intl.string(_modDef4497.TK2mQq);
     },
     color: "text-feedback-warning"
   }
@@ -159,7 +159,7 @@ export default function ConjurePublishChangesSheet(projectId) {
       let pendingBotPermissions;
       let setState;
       function allowBotPermissions(id, pendingBotPermissions) {
-        const f148875 = (arg0, arg1) => {
+        const f149451 = (arg0, arg1) => {
           const timeout = setTimeout(() => {
             const error = new Error("Timed out allowing bot permissions");
             return closure_0(error);
@@ -168,8 +168,8 @@ export default function ConjurePublishChangesSheet(projectId) {
         items = [, ];
         obj = viewMounts(closure_1_2[15]);
         items[0] = obj.approveConjureBotPermissions(id, pendingBotPermissions);
-        items[1] = new Promise(f148875);
-        new Promise(f148875);
+        items[1] = new Promise(f149451);
+        new Promise(f149451);
         const raceResult = race(items);
         return raceResult.finally(() => clearTimeout(closure_0));
       }
@@ -463,7 +463,7 @@ export default function ConjurePublishChangesSheet(projectId) {
           tmp7Result = null;
           if (null != closure_7) {
             obj = { variant: "body-xs/normal", color: "text-feedback-warning", children: tmp2 };
-            tmp7Result = tmp7(tmp8(5827).Text, obj);
+            tmp7Result = tmp7(tmp8(5923).Text, obj);
           }
         }
         items[2] = tmp7Result;

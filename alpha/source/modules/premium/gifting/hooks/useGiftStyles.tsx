@@ -1,11 +1,11 @@
-// Module ID: 10564
-// Function ID: 10565
+// Module ID: 10678
+// Function ID: 10679
 // Name: useGiftStyles
-// Dependencies: [1393, 2]
+// Dependencies: [1394, 2]
 // Exports: useGiftStyles
 
-// Module 10564 (useGiftStyles)
-import PremiumConstants from "PremiumConstants" /* 1393 */;
+// Module 10678 (useGiftStyles)
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 
 const PremiumGiftStyles = PremiumConstants.PremiumGiftStyles;

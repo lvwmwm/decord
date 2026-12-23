@@ -1,20 +1,20 @@
-// Module ID: 18188
-// Function ID: 18189
+// Module ID: 18303
+// Function ID: 18304
 // Name: WebAuthnScreen
-// Dependencies: [32, 19, 21, 5299, 575, 5994, 1114, 1189, 1382, 1288, 7399, 18189, 17169, 7397, 18192, 2]
+// Dependencies: [32, 19, 21, 5396, 575, 6090, 1114, 1189, 1383, 1289, 7495, 18304, 17284, 7493, 18307, 2]
 // Exports: default
 
-// Module 18188 (WebAuthnScreen)
+// Module 18303 (WebAuthnScreen)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import react_nativeDefault from "react-native" /* 5994 */;
-import NativeCeremoniesDefault from "NativeCeremonies" /* 7397 */;
-import MfaOptionScreenDefault from "MfaOptionScreen" /* 18189 */;
+import react_nativeDefault from "react-native" /* 6090 */;
+import NativeCeremoniesDefault from "NativeCeremonies" /* 7493 */;
+import MfaOptionScreenDefault from "MfaOptionScreen" /* 18304 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -23,7 +23,7 @@ let ANDROID_PASSKEY;
 let AUTHENTICATE;
 let obj2;
 let tmp17;
-const buttonDefault = tmp17(18192);
+const buttonDefault = tmp17(18307);
 function AndroidAuthRadioGroup(setAuthenticator) {
   let authenticatorSelection;
   let inProgress;
@@ -82,7 +82,7 @@ export default function WebAuthnScreen(arg0) {
   dependencyMap = tmp4[1];
   const first = tmp4[0];
   const useState = react.useState;
-  const obj2 = finish(1382);
+  const obj2 = finish(1383);
   let tmpResult = tmp(useState(obj2.isAndroid() ? tmp8.ANDROID_PASSKEY : tmp8.AUTHENTICATE), 2);
   first1 = tmpResult[0];
   const tmp11 = tmpResult[1];
@@ -114,7 +114,7 @@ export default function WebAuthnScreen(arg0) {
     });
     catchPromise.finally(() => _undefined(false));
   }, items1);
-  obj3 = { headerText: intl.string(finish(1114).t.saHocI), subtitle: intl2.string(finish(1114).t.YpMrqM), headerImage: challenge(finish(17169).KeyImage, {}), content: shouldDisplayAndroidFidoSelector, submit: challenge(tmp17Result, obj5), screenProps: { mfaChallenge, finish }, mfaMethod: "webauthn", error: first };
+  obj3 = { headerText: intl.string(finish(1114).t.saHocI), subtitle: intl2.string(finish(1114).t.YpMrqM), headerImage: challenge(finish(17284).KeyImage, {}), content: shouldDisplayAndroidFidoSelector, submit: challenge(tmp17Result, obj5), screenProps: { mfaChallenge, finish }, mfaMethod: "webauthn", error: first };
   const tmp18 = MfaOptionScreenDefault;
   intl = tmp6(1114).intl;
   intl2 = tmp6(1114).intl;

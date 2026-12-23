@@ -1,22 +1,22 @@
-// Module ID: 19703
-// Function ID: 19704
+// Module ID: 19816
+// Function ID: 19817
 // Name: ConjureNativeQueuedBar
-// Dependencies: [32, 19, 17, 1391, 21, 5299, 575, 504, 19490, 1114, 4434, 6933, 5827, 12477, 11069, 14253, 13301, 7008, 2]
+// Dependencies: [32, 19, 17, 1392, 21, 5396, 575, 504, 19606, 1114, 4497, 7029, 5923, 12591, 11183, 14370, 13418, 7104, 2]
 // Exports: default
 
-// Module 19703 (ConjureNativeQueuedBar)
+// Module 19816 (ConjureNativeQueuedBar)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import conjureQueuedMessage from "conjureQueuedMessage" /* 19490 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import conjureQueuedMessage from "conjureQueuedMessage" /* 19606 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let currentUser;
@@ -56,9 +56,9 @@ function ConjureNativeQueuedMultiBar(arg0) {
   const first = queued[0];
   const intl = intl8.intl;
   let obj = { count: queued.length };
-  const formatToPlainStringResult = intl.formatToPlainString(_modDef4434.FcsvKd, obj);
+  const formatToPlainStringResult = intl.formatToPlainString(_modDef4497.FcsvKd, obj);
   const intl2 = intl8.intl;
-  const stringResult = intl2.string(_modDef4434["+iqa8J"]);
+  const stringResult = intl2.string(_modDef4497["+iqa8J"]);
   if (first1) {
     let content;
     const attachments = first.attachments;
@@ -73,7 +73,7 @@ function ConjureNativeQueuedMultiBar(arg0) {
       content = first.content;
     } else {
       const intl3 = tmp5(1114).intl;
-      content = intl3.string(tmp7(4434)["07XimM"]);
+      content = intl3.string(tmp7(4497)["07XimM"]);
     }
     let obj2 = { style: tmp.bar, testID: "conjure-queued-bar", children: closure_9(PressableOpacity2, obj3) };
     const _HermesInternal2 = HermesInternal;
@@ -88,19 +88,19 @@ function ConjureNativeQueuedMultiBar(arg0) {
         },
       children: items2
     };
-    PressableOpacity2 = tmp5(6933).PressableOpacity;
+    PressableOpacity2 = tmp5(7029).PressableOpacity;
     const obj4 = { style: tmp.rowMain, children: items };
     const obj5 = { variant: "body-sm/semibold", color: "text-muted", children: formatToPlainStringResult };
     items = [closure_8(Text_Text.Text, obj5), closure_8(Text_Text.Text, { variant: "body-sm/normal", color: "text-muted", accessible: false, children: "\u00B7" }), , , ];
     let tmp16Result = null;
     if (null != first.in_reply_to) {
       const obj6 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-      const ArrowAngleLeftUpIcon = tmp5(12477).ArrowAngleLeftUpIcon;
+      const ArrowAngleLeftUpIcon = tmp5(12591).ArrowAngleLeftUpIcon;
       tmp16Result = tmp16(ArrowAngleLeftUpIcon, obj6);
     }
     items[2] = tmp16Result;
     let str5 = "text-default";
-    const Text = tmp5(5827).Text;
+    const Text = tmp5(5923).Text;
     if ("" === first.content) {
       str5 = "text-muted";
     }
@@ -110,7 +110,7 @@ function ConjureNativeQueuedMultiBar(arg0) {
     if (num > 0) {
       const obj8 = { style: tmp.attachmentBadge, children: items1 };
       const obj9 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-      const FileIcon = tmp5(11069).FileIcon;
+      const FileIcon = tmp5(11183).FileIcon;
       items1 = [closure_8(FileIcon, obj9), ];
       const obj10 = { variant: "body-xs/medium", color: "text-muted", children: num };
       items1[1] = closure_8(Text_Text.Text, obj10);
@@ -119,7 +119,7 @@ function ConjureNativeQueuedMultiBar(arg0) {
     items[4] = tmp18Result;
     items2 = [closure_9(closure_6, obj4), ];
     const obj11 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-    const ChevronSmallUpIcon = tmp5(14253).ChevronSmallUpIcon;
+    const ChevronSmallUpIcon = tmp5(14370).ChevronSmallUpIcon;
     items2[1] = closure_8(ChevronSmallUpIcon, obj11);
     return closure_8(closure_6, obj2);
   } else {
@@ -136,7 +136,7 @@ function ConjureNativeQueuedMultiBar(arg0) {
         },
       children: items4
     };
-    const PressableOpacity = tmp5(6933).PressableOpacity;
+    const PressableOpacity = tmp5(7029).PressableOpacity;
     const obj14 = { style: tmp.headerText, children: items3 };
     const obj15 = { variant: "body-xs/semibold", color: "text-default", children: formatToPlainStringResult };
     items3 = [closure_8(Text_Text.Text, obj15), closure_8(Text_Text.Text, { variant: "body-xs/normal", color: "text-muted", accessible: false, children: "\u00B7" }), ];
@@ -144,7 +144,7 @@ function ConjureNativeQueuedMultiBar(arg0) {
     items3[2] = closure_8(Text_Text.Text, obj16);
     items4 = [closure_9(closure_6, obj14), ];
     const obj17 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-    const ChevronSmallDownIcon = tmp5(13301).ChevronSmallDownIcon;
+    const ChevronSmallDownIcon = tmp5(13418).ChevronSmallDownIcon;
     items4[1] = closure_8(ChevronSmallDownIcon, obj17);
     items5 = [closure_9(PressableOpacity, obj13), ];
     const obj18 = {
@@ -223,13 +223,13 @@ function ConjureNativeQueuedRow(steerable) {
   const callback = react.useCallback((nativeEvent) => _undefined2(nativeEvent.nativeEvent.lines.length > 1), []);
   if ("" === content) {
     const intl = intl8.intl;
-    stringResult = intl.string(_modDef4434["07XimM"]);
+    stringResult = intl.string(_modDef4497["07XimM"]);
   }
   const intl2 = intl8.intl;
-  const stringResult1 = intl2.string(_modDef4434.CXtLD2);
+  const stringResult1 = intl2.string(_modDef4497.CXtLD2);
   const intl3 = intl8.intl;
   const items = [tmp.row, , ];
-  const stringResult2 = intl3.string(_modDef4434.urZwpN);
+  const stringResult2 = intl3.string(_modDef4497.urZwpN);
   if (flag) {
     flag = tmp.rowSingle;
   }
@@ -239,7 +239,7 @@ function ConjureNativeQueuedRow(steerable) {
   items[2] = tmp18;
   const items1 = [tmp.rowMain, ];
   let rowMainExpanded = tmp3;
-  const PressableOpacity = tmp11(6933).PressableOpacity;
+  const PressableOpacity = tmp11(7029).PressableOpacity;
   if (tmp3) {
     rowMainExpanded = tmp.rowMainExpanded;
   }
@@ -261,8 +261,8 @@ function ConjureNativeQueuedRow(steerable) {
   let tmp16Result = null;
   if (showQueuedPrefix) {
     const obj4 = { children: items2 };
-    const obj5 = { variant: "body-sm/semibold", color: "text-muted", children: intl4.string(_modDef4434["8gvVyp"]) };
-    const Text = tmp11(5827).Text;
+    const obj5 = { variant: "body-sm/semibold", color: "text-muted", children: intl4.string(_modDef4497["8gvVyp"]) };
+    const Text = tmp11(5923).Text;
     intl4 = tmp11(1114).intl;
     items2 = [metroImportAll(Text, obj5), metroImportAll(Text_Text.Text, { variant: "body-sm/normal", color: "text-muted", accessible: false, children: "\u00B7" })];
     tmp16Result = tmp16(authStore, obj4);
@@ -276,13 +276,13 @@ function ConjureNativeQueuedRow(steerable) {
     }
     const obj6 = { style: metaIconExpanded, children: metroImportAll(ArrowAngleLeftUpIcon, obj7) };
     obj7 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-    ArrowAngleLeftUpIcon = tmp11(12477).ArrowAngleLeftUpIcon;
+    ArrowAngleLeftUpIcon = tmp11(12591).ArrowAngleLeftUpIcon;
     tmp24Result = tmp24(tmp17, obj6);
   }
   items3[1] = tmp24Result;
   if ("" === content) {
-    const obj8 = { variant: "body-sm/normal", color: "text-muted", lineClamp: 1, style: tmp.contentBox, children: intl5.string(_modDef4434["07XimM"]) };
-    const Text2 = tmp11(5827).Text;
+    const obj8 = { variant: "body-sm/normal", color: "text-muted", lineClamp: 1, style: tmp.contentBox, children: intl5.string(_modDef4497["07XimM"]) };
+    const Text2 = tmp11(5923).Text;
     intl5 = tmp11(1114).intl;
     tmp16Result4 = metroImportAll(Text2, obj8);
     tmp28 = metroImportAll;
@@ -292,7 +292,7 @@ function ConjureNativeQueuedRow(steerable) {
     const obj10 = { style: tmp.measure, pointerEvents: "none", accessible: false, importantForAccessibility: "no-hide-descendants", children: metroImportAll(Text_Text.Text, obj11) };
     obj11 = { variant: "body-sm/normal", color: "text-default", onTextLayout: callback, children: content };
     items4 = [metroImportAll(metroRequire, obj10), ];
-    const Text3 = tmp11(5827).Text;
+    const Text3 = tmp11(5923).Text;
     const obj12 = { variant: "body-sm/normal", color: "text-default", lineClamp: 1, children: content };
     items4[1] = tmp28(Text3, obj12);
     tmp16Result4 = tmp16(tmp17, obj9);
@@ -302,7 +302,7 @@ function ConjureNativeQueuedRow(steerable) {
   if (num > 0) {
     const obj13 = { style: tmp.attachmentBadge, children: items5 };
     const obj14 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-    const FileIcon = tmp11(11069).FileIcon;
+    const FileIcon = tmp11(11183).FileIcon;
     items5 = [tmp28(FileIcon, obj14), ];
     const obj15 = { variant: "body-xs/medium", color: "text-muted", children: num };
     items5[1] = tmp28(Text_Text.Text, obj15);
@@ -319,14 +319,14 @@ function ConjureNativeQueuedRow(steerable) {
         style: tmp.sendNowButton,
         hitSlop: 8,
         accessibilityRole: "button",
-        accessibilityLabel: intl6.formatToPlainString(_modDef4434["/te74h"], obj18),
+        accessibilityLabel: intl6.formatToPlainString(_modDef4497["/te74h"], obj18),
         testID: "conjure-queued-row-steer",
         onPress() {
               return onAction("steer");
             },
         children: tmp28(Text_Text.Text, obj19)
       };
-      const PressableOpacity2 = tmp11(6933).PressableOpacity;
+      const PressableOpacity2 = tmp11(7029).PressableOpacity;
       intl6 = tmp11(1114).intl;
       obj18 = { action: stringResult1, message: stringResult };
       obj19 = { variant: "body-xs/medium", color: "text-default", children: stringResult1 };
@@ -337,18 +337,18 @@ function ConjureNativeQueuedRow(steerable) {
       style: tmp.removeButton,
       hitSlop: 8,
       accessibilityRole: "button",
-      accessibilityLabel: intl7.formatToPlainString(_modDef4434["/te74h"], obj21),
+      accessibilityLabel: intl7.formatToPlainString(_modDef4497["/te74h"], obj21),
       testID: "conjure-queued-row-remove",
       onPress() {
           return onAction("cancel");
         },
       children: tmp28(XSmallIcon, obj22)
     };
-    const PressableOpacity3 = tmp11(6933).PressableOpacity;
+    const PressableOpacity3 = tmp11(7029).PressableOpacity;
     intl7 = tmp11(1114).intl;
     obj21 = { action: stringResult2, message: stringResult };
     obj22 = { size: "xs", color: nativeDefault.colors.ICON_MUTED };
-    XSmallIcon = tmp11(7008).XSmallIcon;
+    XSmallIcon = tmp11(7104).XSmallIcon;
     items7[1] = tmp28(PressableOpacity3, obj20);
     tmp16Result6 = tmp16(tmp17, obj16);
   }

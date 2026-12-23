@@ -1,10 +1,10 @@
-// Module ID: 5986
-// Function ID: 5987
+// Module ID: 6082
+// Function ID: 6083
 // Name: FileSizeUtils
 // Dependencies: [1114, 2]
 // Exports: formatKbSize
 
-// Module 5986 (FileSizeUtils)
+// Module 6082 (FileSizeUtils)
 import intl3 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 10690
-// Function ID: 10691
+// Module ID: 10803
+// Function ID: 10804
 // Name: UnifiedGiftModalRecipientSelectScreen
-// Dependencies: [19, 17, 9104, 21, 5299, 575, 1508, 10691, 10658, 2]
+// Dependencies: [19, 17, 9218, 21, 5396, 575, 1509, 10804, 10771, 2]
 // Exports: default
 
-// Module 10690 (UnifiedGiftModalRecipientSelectScreen)
+// Module 10803 (UnifiedGiftModalRecipientSelectScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import UserRowConstants from "UserRowConstants" /* 9104 */;
-import UnifiedGiftModalTypes from "UnifiedGiftModalTypes" /* 10658 */;
+import UserRowConstants from "UserRowConstants" /* 9218 */;
+import UnifiedGiftModalTypes from "UnifiedGiftModalTypes" /* 10771 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -27,7 +27,7 @@ const result = size.fileFinishedImporting("modules/checkout/native/gifting/Unifi
 
 export default function UnifiedGiftModalRecipientSelectScreen(setRecipientUser) {
   setRecipientUser = setRecipientUser.setRecipientUser;
-  const obj = setRecipientUser(1508);
+  const obj = setRecipientUser(1509);
   importDefault = obj.useNavigation();
   return <View style={closure_6().container}>{null}</View>;
 };

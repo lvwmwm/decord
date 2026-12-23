@@ -1,11 +1,11 @@
-// Module ID: 6935
-// Function ID: 6936
+// Module ID: 7031
+// Function ID: 7032
 // Name: useIOSPressEffects
-// Dependencies: [19, 1502, 1661, 1382, 5838, 2]
+// Dependencies: [19, 1503, 1662, 1383, 5934, 2]
 // Exports: useIOSPressEffects
 
-// Module 6935 (useIOSPressEffects)
-import PlatformUtils from "PlatformUtils" /* 1382 */;
+// Module 7031 (useIOSPressEffects)
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -35,13 +35,13 @@ export function useIOSPressEffects(arg0) {
   let sharedValue;
   let sharedValue1;
   width = width(sharedValue[1])().width;
-  let obj = require("module_1661");
+  let obj = require("module_1662");
   sharedValue = obj.useSharedValue(1 - arg0 / width);
   let items = [width, arg0, sharedValue];
   const effect = sharedValue1.useEffect(() => {
     const result = sharedValue.set(1 - closure_0 / width);
   }, items);
-  let obj2 = require("module_1661");
+  let obj2 = require("module_1662");
   sharedValue1 = obj2.useSharedValue(0);
   let items1 = [sharedValue1];
   let items2 = [sharedValue1];
@@ -55,11 +55,11 @@ export function useIOSPressEffects(arg0) {
     const isIOSResult = obj.isIOS() && sharedValue1.set(0);
     return isIOSResult;
   }, items2);
-  let tmp6 = require("module_1661");
+  let tmp6 = require("module_1662");
   const items3 = [closure_5, , , , , , ];
   const useAnimatedStyle = tmp6.useAnimatedStyle;
   items3[1] = require("spring/spring").withSpring;
-  items3[2] = require("module_1661").interpolate;
+  items3[2] = require("module_1662").interpolate;
   items3[3] = sharedValue1;
   items3[4] = sharedValue;
   items3[5] = obj;

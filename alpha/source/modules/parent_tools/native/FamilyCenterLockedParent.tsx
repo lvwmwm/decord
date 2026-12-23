@@ -1,28 +1,28 @@
-// Module ID: 17263
-// Function ID: 17264
+// Module ID: 17378
+// Function ID: 17379
 // Name: FamilyCenterLockedParent
-// Dependencies: [19, 17, 8417, 21, 5299, 575, 8107, 5964, 17258, 17264, 17259, 8171, 5827, 6159, 5841, 1114, 3686, 2870, 2]
+// Dependencies: [19, 17, 8515, 21, 5396, 575, 8205, 6060, 17373, 17379, 17374, 8269, 5923, 6255, 5937, 1114, 3749, 2933, 2]
 // Exports: default
 
-// Module 17263 (FamilyCenterLockedParent)
+// Module 17378 (FamilyCenterLockedParent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef3686 from "module_3686" /* 3686 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5964 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8107 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8417 */;
-import useUserAgeGroupDefault from "useUserAgeGroup" /* 17258 */;
-import useSelectedTabDefault from "useSelectedTab" /* 17259 */;
+import _modDef3749 from "module_3749" /* 3749 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6060 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8205 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8515 */;
+import useUserAgeGroupDefault from "useUserAgeGroup" /* 17373 */;
+import useSelectedTabDefault from "useSelectedTab" /* 17374 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp2;
-const _modDef2870 = tmp2(2870);
+const _modDef2933 = tmp2(2933);
 function handleConfirmAge() {
   const obj = AgeVerificationActionCreatorsDefault;
   const obj2 = { entryPoint: AgeVerificationAnalyticsUtils.AgeVerificationModalEntryPoint.FAMILY_CENTER_CONNECTION };
@@ -50,7 +50,7 @@ export default function FamilyCenterLockedParent(showDisconnect) {
   let handleTabChange;
   const tmp = closure_8();
   const tmp4 = useUserAgeGroupDefault();
-  const obj = handleTabChange(17264);
+  const obj = handleTabChange(17379);
   const parentAgeLockoutCopy = obj.getParentAgeLockoutCopy("teen" === tmp4);
   ({ title, description } = parentAgeLockoutCopy);
   handleTabChange = useSelectedTabDefault().handleTabChange;
@@ -60,23 +60,23 @@ export default function FamilyCenterLockedParent(showDisconnect) {
     handleTabChange(FamilyCenterSubPages.REQUESTS);
   }, items);
   const obj3 = { size: "lg", color: nativeDefault.colors.ICON_FEEDBACK_WARNING };
-  const WarningIcon = handleTabChange(8171).WarningIcon;
+  const WarningIcon = handleTabChange(8269).WarningIcon;
   items1 = [closure_6(WarningIcon, obj3), , , ];
   const obj4 = { variant: "heading-xl/semibold", color: "text-strong", style: tmp.text, children: title };
-  items1[1] = closure_6(handleTabChange(5827).Heading, obj4);
+  items1[1] = closure_6(handleTabChange(5923).Heading, obj4);
   const obj5 = { variant: "body-md/normal", color: "text-default", style: tmp.text, children: description };
-  items1[2] = closure_6(handleTabChange(5827).Text, obj5);
+  items1[2] = closure_6(handleTabChange(5923).Text, obj5);
   const obj6 = { style: tmp.actions, children: items2 };
-  const ButtonGroup = handleTabChange(6159).ButtonGroup;
-  const obj7 = { variant: "primary", size: "md", grow: true, text: intl.string(_modDef3686["cI+bc/"]), onPress: handleConfirmAge };
-  const Button = handleTabChange(5841).Button;
+  const ButtonGroup = handleTabChange(6255).ButtonGroup;
+  const obj7 = { variant: "primary", size: "md", grow: true, text: intl.string(_modDef3749["cI+bc/"]), onPress: handleConfirmAge };
+  const Button = handleTabChange(5937).Button;
   intl = handleTabChange(1114).intl;
   items2 = [closure_6(Button, obj7), ];
   const tmp10 = closure_6;
   const tmp9 = View;
   if (flag) {
-    const obj8 = { variant: "secondary", size: "md", grow: true, text: intl2.string(_modDef2870["c5L+sl"]), onPress: callback };
-    const Button2 = tmp5(5841).Button;
+    const obj8 = { variant: "secondary", size: "md", grow: true, text: intl2.string(_modDef2933["c5L+sl"]), onPress: callback };
+    const Button2 = tmp5(5937).Button;
     intl2 = tmp5(1114).intl;
     flag = tmp10(Button2, obj8);
   }

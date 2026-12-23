@@ -1,10 +1,10 @@
-// Module ID: 9076
-// Function ID: 9077
+// Module ID: 9190
+// Function ID: 9191
 // Name: DiscoverRequestDeadline
 // Dependencies: [5, 2]
 // Exports: withDiscoverRequestDeadline
 
-// Module 9076 (DiscoverRequestDeadline)
+// Module 9190 (DiscoverRequestDeadline)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -19,7 +19,7 @@ let obj = function _withDiscoverRequestDeadline() {
     let c5 = 0;
     return (async function(arg0, value) {
       let tmp2;
-      const f143568 = function(arg0, arg1) {
+      const f144137 = function(arg0, arg1) {
         let tmp2;
         function observeRequest() {
           return obj(...arguments);
@@ -121,8 +121,8 @@ let obj = function _withDiscoverRequestDeadline() {
                 let self2 = this;
                 c3 = 2;
                 c6 = 1;
-                let obj4 = { value: new Promise(f143568), done: false };
-                const promise = new Promise(f143568);
+                let obj4 = { value: new Promise(f144137), done: false };
+                const promise = new Promise(f144137);
                 return obj4;
               }
             } else if (1 === tmp3) {

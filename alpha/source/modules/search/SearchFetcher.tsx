@@ -1,13 +1,13 @@
-// Module ID: 12316
-// Function ID: 12317
+// Module ID: 12430
+// Function ID: 12431
 // Name: SearchFetcher
-// Dependencies: [5, 5151, 1071, 1088, 3, 1288, 1495, 2]
+// Dependencies: [5, 5248, 1071, 1088, 3, 1289, 1496, 2]
 
-// Module 12316 (SearchFetcher)
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import _modDef1495 from "module_1495" /* 1495 */;
+// Module 12430 (SearchFetcher)
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import _modDef1496 from "module_1496" /* 1496 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -208,7 +208,7 @@ class SearchFetcherImpl extends SearchFetcher {
       const HTTP = HTTPUtils.HTTP;
       const request = { url: endpoint, query: obj2.stringify(this.query), oldFormErrors: true, rejectWithError };
       const get = HTTP.get;
-      obj2 = _modDef1495;
+      obj2 = _modDef1496;
       value = get(request);
     }
     return value;

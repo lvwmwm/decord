@@ -1,19 +1,19 @@
-// Module ID: 18718
-// Function ID: 18719
+// Module ID: 18833
+// Function ID: 18834
 // Name: MessagesFlashList
-// Dependencies: [32, 19, 21, 18675, 18647, 18714, 18715, 18658, 18657, 18661, 18676, 18713, 18716, 7694, 2]
+// Dependencies: [32, 19, 21, 18790, 18762, 18829, 18830, 18773, 18772, 18776, 18791, 18828, 18831, 7790, 2]
 
-// Module 18718 (MessagesFlashList)
+// Module 18833 (MessagesFlashList)
 import Fragment from "Fragment" /* 21 */;
-import MessagesItemChannel from "MessagesItemChannel" /* 18647 */;
-import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18657 */;
-import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 18658 */;
-import useMessagesData from "useMessagesData" /* 18661 */;
-import MessagesItemHappeningNowDefault from "MessagesItemHappeningNow" /* 18676 */;
-import MessagesItemEmptyStateDefault from "MessagesItemEmptyState" /* 18713 */;
-import MessagesItemSeparatorDefault from "MessagesItemSeparator" /* 18714 */;
-import MessagesItemSuggestedFriendsHeaderDefault from "MessagesItemSuggestedFriendsHeader" /* 18715 */;
-import MessagesItemAddFriendsWidgetDefault from "MessagesItemAddFriendsWidget" /* 18716 */;
+import MessagesItemChannel from "MessagesItemChannel" /* 18762 */;
+import MessagesItemPlaceholderDefault from "MessagesItemPlaceholder" /* 18772 */;
+import MessagesItemSuggestedFriend from "MessagesItemSuggestedFriend" /* 18773 */;
+import useMessagesData from "useMessagesData" /* 18776 */;
+import MessagesItemHappeningNowDefault from "MessagesItemHappeningNow" /* 18791 */;
+import MessagesItemEmptyStateDefault from "MessagesItemEmptyState" /* 18828 */;
+import MessagesItemSeparatorDefault from "MessagesItemSeparator" /* 18829 */;
+import MessagesItemSuggestedFriendsHeaderDefault from "MessagesItemSuggestedFriendsHeader" /* 18830 */;
+import MessagesItemAddFriendsWidgetDefault from "MessagesItemAddFriendsWidget" /* 18831 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

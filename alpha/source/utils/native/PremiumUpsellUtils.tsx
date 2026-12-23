@@ -1,34 +1,34 @@
-// Module ID: 10074
-// Function ID: 10075
+// Module ID: 10188
+// Function ID: 10189
 // Name: PremiumUpsellUtils
-// Dependencies: [19, 1391, 1071, 1393, 21, 6673, 10075, 5986, 2182, 2116, 10076, 1114, 3006, 10077, 10078, 10106, 10107, 10108, 10109, 5735, 10178, 2127, 6120, 10208, 5893, 1259, 5736, 10332, 2]
+// Dependencies: [19, 1392, 1071, 1394, 21, 6769, 10189, 6082, 2183, 2117, 10190, 1114, 3069, 10191, 10192, 10220, 10221, 10222, 10223, 5831, 10292, 2128, 6216, 10322, 5989, 1259, 5832, 10446, 2]
 // Exports: getUpsellItems, usePremiumUpsellConfig
 
-// Module 10074 (PremiumUpsellUtils)
+// Module 10188 (PremiumUpsellUtils)
 import Fragment from "Fragment" /* 21 */;
 import intl18 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2116 */;
-import asyncRequire from "asyncRequire" /* 2127 */;
-import PremiumUtils from "PremiumUtils" /* 2182 */;
-import _modDef3006 from "module_3006" /* 3006 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import ChatInputUtils from "ChatInputUtils" /* 5893 */;
-import FileSizeUtils from "FileSizeUtils" /* 5986 */;
-import UploadLimits from "UploadLimits" /* 6673 */;
-import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10075 */;
-import EclairExperiment from "EclairExperiment" /* 10076 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10077 */;
-import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 10078 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10106 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 10107 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 10108 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10208 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10332 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import PremiumUtils from "PremiumUtils" /* 2183 */;
+import _modDef3069 from "module_3069" /* 3069 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ChatInputUtils from "ChatInputUtils" /* 5989 */;
+import FileSizeUtils from "FileSizeUtils" /* 6082 */;
+import UploadLimits from "UploadLimits" /* 6769 */;
+import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10189 */;
+import EclairExperiment from "EclairExperiment" /* 10190 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10191 */;
+import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 10192 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10220 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10221 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10222 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10322 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10446 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1393 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -56,7 +56,7 @@ function getUploadUpsellDescription(stateFromStores) {
     const tmpResult = EclairExperiment;
     if (tmpResult.getIsEclairEnabled("PremiumUpsellUploadDescription")) {
       const intl2 = tmp(1114).intl;
-      formatResult = intl2.format(_modDef3006.zrDnxE, obj2);
+      formatResult = intl2.format(_modDef3069.zrDnxE, obj2);
     }
     return formatResult;
   }
@@ -265,7 +265,7 @@ let obj = {
           importer() {
                 let imageSource;
                 let largestFileSize;
-                const promise = asyncRequire(10178, dependencyMap.paths);
+                const promise = asyncRequire(10292, dependencyMap.paths);
                 return promise.then((result) => {
                   let closure_0 = result.default;
                   return (arg0) => {

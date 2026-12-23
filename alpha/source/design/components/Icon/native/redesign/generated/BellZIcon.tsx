@@ -1,14 +1,14 @@
-// Module ID: 11937
-// Function ID: 11938
+// Module ID: 12051
+// Function ID: 12052
 // Name: BellZIcon
-// Dependencies: [19, 21, 575, 6022, 11938, 2]
+// Dependencies: [19, 21, 575, 6118, 12052, 2]
 // Exports: BellZIcon
 
-// Module 11937 (BellZIcon)
+// Module 12051 (BellZIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 11938 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 12052 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

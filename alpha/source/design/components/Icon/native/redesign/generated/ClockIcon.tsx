@@ -1,14 +1,14 @@
-// Module ID: 6045
-// Function ID: 6046
+// Module ID: 6141
+// Function ID: 6142
 // Name: ClockIcon
-// Dependencies: [19, 21, 575, 6022, 6046, 2]
+// Dependencies: [19, 21, 575, 6118, 6142, 2]
 // Exports: ClockIcon
 
-// Module 6045 (ClockIcon)
+// Module 6141 (ClockIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 6046 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 6142 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

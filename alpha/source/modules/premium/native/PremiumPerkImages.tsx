@@ -1,44 +1,44 @@
-// Module ID: 10448
-// Function ID: 10449
+// Module ID: 10562
+// Function ID: 10563
 // Name: PremiumPerkImages
-// Dependencies: [10237, 10449, 10450, 10451, 10452, 10453, 10454, 10455, 10456, 10457, 10458, 10459, 10460, 10461, 10462, 10463, 10464, 10465, 10466, 10467, 10468, 10469, 10470, 10471, 10472, 10473, 10474, 10475, 10476, 10477, 10478, 10479, 10480, 10481, 10482, 10483, 10484, 10485, 10486, 10487, 10488, 10489, 10490, 10491, 10492, 10493, 10494, 10495, 10496, 2]
+// Dependencies: [10351, 10563, 10564, 10565, 10566, 10567, 10568, 10569, 10570, 10571, 10572, 10573, 10574, 10575, 10576, 10577, 10578, 10579, 10580, 10581, 10582, 10583, 10584, 10585, 10586, 10587, 10588, 10589, 10590, 10591, 10592, 10593, 10594, 10595, 10596, 10597, 10598, 10599, 10600, 10601, 10602, 10603, 10604, 10605, 10606, 10607, 10608, 10609, 10610, 2]
 
-// Module 10448 (PremiumPerkImages)
-import _modDef10451 from "module_10451" /* 10451 */;
-import _modDef10454 from "module_10454" /* 10454 */;
-import _modDef10457 from "module_10457" /* 10457 */;
-import _modDef10460 from "module_10460" /* 10460 */;
-import _modDef10463 from "module_10463" /* 10463 */;
-import _modDef10466 from "module_10466" /* 10466 */;
-import _modDef10469 from "module_10469" /* 10469 */;
-import _modDef10472 from "module_10472" /* 10472 */;
-import _modDef10475 from "module_10475" /* 10475 */;
-import _modDef10478 from "module_10478" /* 10478 */;
-import _modDef10481 from "module_10481" /* 10481 */;
-import _modDef10484 from "module_10484" /* 10484 */;
-import _modDef10487 from "module_10487" /* 10487 */;
-import _modDef10490 from "module_10490" /* 10490 */;
-import _modDef10493 from "module_10493" /* 10493 */;
-import _modDef10496 from "module_10496" /* 10496 */;
-import PremiumImage_mod from "PremiumImage" /* 10237 */;
+// Module 10562 (PremiumPerkImages)
+import _modDef10565 from "module_10565" /* 10565 */;
+import _modDef10568 from "module_10568" /* 10568 */;
+import _modDef10571 from "module_10571" /* 10571 */;
+import _modDef10574 from "module_10574" /* 10574 */;
+import _modDef10577 from "module_10577" /* 10577 */;
+import _modDef10580 from "module_10580" /* 10580 */;
+import _modDef10583 from "module_10583" /* 10583 */;
+import _modDef10586 from "module_10586" /* 10586 */;
+import _modDef10589 from "module_10589" /* 10589 */;
+import _modDef10592 from "module_10592" /* 10592 */;
+import _modDef10595 from "module_10595" /* 10595 */;
+import _modDef10598 from "module_10598" /* 10598 */;
+import _modDef10601 from "module_10601" /* 10601 */;
+import _modDef10604 from "module_10604" /* 10604 */;
+import _modDef10607 from "module_10607" /* 10607 */;
+import _modDef10610 from "module_10610" /* 10610 */;
+import PremiumImage_mod from "PremiumImage" /* 10351 */;
 import "AssetRegistry";
-import "module_10450";
-import "module_10453";
-import "module_10456";
-import "module_10459";
-import "module_10462";
-import "module_10465";
-import "module_10468";
-import "module_10471";
-import "module_10474";
-import "module_10477";
-import "module_10480";
-import "module_10483";
-import "module_10486";
-import "module_10489";
-import "module_10492";
-import AssetRegistry_mod from "AssetRegistry" /* 10494 */;
-import metadata_mod from "module_10495" /* 10495 */;
+import "module_10564";
+import "module_10567";
+import "module_10570";
+import "module_10573";
+import "module_10576";
+import "module_10579";
+import "module_10582";
+import "module_10585";
+import "module_10588";
+import "module_10591";
+import "module_10594";
+import "module_10597";
+import "module_10600";
+import "module_10603";
+import "module_10606";
+import AssetRegistry_mod from "AssetRegistry" /* 10608 */;
+import metadata_mod from "module_10609" /* 10609 */;
 import size from "module_2" /* 2 */;
 
 let AssetRegistry;
@@ -59,7 +59,7 @@ let remoteImage6;
 let remoteImage7;
 let remoteImage8;
 let remoteImage9;
-const obj = { badge: remoteImage(AssetRegistry, metadata, _modDef10451, 300, 175), clientTheme: remoteImage2(AssetRegistry, metadata, _modDef10454, 300.5, 175), customIcons: remoteImage3(AssetRegistry, metadata, _modDef10457, 300, 175), customProfile: remoteImage4(AssetRegistry, metadata, _modDef10460, 300.5, 175), customSounds: remoteImage5(AssetRegistry, metadata, _modDef10463, 300, 175), earlyAccess: remoteImage6(AssetRegistry, metadata, _modDef10466, 320.5, 175), emoji: remoteImage7(AssetRegistry, metadata, _modDef10469, 300, 175), entranceSounds: remoteImage8(AssetRegistry, metadata, _modDef10472, 300, 175), greyBadge: remoteImage9(AssetRegistry, metadata, _modDef10475, 300, 175), greyServerBoosts: remoteImage10(AssetRegistry, metadata, _modDef10478, 300.5, 175), hdVideo: remoteImage11(AssetRegistry, metadata, _modDef10481, 300, 175), largeUploads: remoteImage12(AssetRegistry, metadata, _modDef10484, 300, 175), memberPricing: remoteImage13(AssetRegistry, metadata, _modDef10487, 300, 175), serverBoosts: remoteImage14(AssetRegistry, metadata, _modDef10490, 300.5, 175), sticker: remoteImage15(AssetRegistry, metadata, _modDef10493, 300, 175), superReaction: remoteImage16(AssetRegistry, metadata, _modDef10496, 300, 175) };
+const obj = { badge: remoteImage(AssetRegistry, metadata, _modDef10565, 300, 175), clientTheme: remoteImage2(AssetRegistry, metadata, _modDef10568, 300.5, 175), customIcons: remoteImage3(AssetRegistry, metadata, _modDef10571, 300, 175), customProfile: remoteImage4(AssetRegistry, metadata, _modDef10574, 300.5, 175), customSounds: remoteImage5(AssetRegistry, metadata, _modDef10577, 300, 175), earlyAccess: remoteImage6(AssetRegistry, metadata, _modDef10580, 320.5, 175), emoji: remoteImage7(AssetRegistry, metadata, _modDef10583, 300, 175), entranceSounds: remoteImage8(AssetRegistry, metadata, _modDef10586, 300, 175), greyBadge: remoteImage9(AssetRegistry, metadata, _modDef10589, 300, 175), greyServerBoosts: remoteImage10(AssetRegistry, metadata, _modDef10592, 300.5, 175), hdVideo: remoteImage11(AssetRegistry, metadata, _modDef10595, 300, 175), largeUploads: remoteImage12(AssetRegistry, metadata, _modDef10598, 300, 175), memberPricing: remoteImage13(AssetRegistry, metadata, _modDef10601, 300, 175), serverBoosts: remoteImage14(AssetRegistry, metadata, _modDef10604, 300.5, 175), sticker: remoteImage15(AssetRegistry, metadata, _modDef10607, 300, 175), superReaction: remoteImage16(AssetRegistry, metadata, _modDef10610, 300, 175) };
 let PremiumImage = PremiumImage_mod;
 remoteImage = PremiumImage.remoteImage;
 PremiumImage = PremiumImage_mod;

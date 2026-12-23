@@ -1,13 +1,13 @@
-// Module ID: 16261
-// Function ID: 16262
+// Module ID: 16384
+// Function ID: 16385
 // Name: useUserProfileGameFriendApplicationIds
-// Dependencies: [19, 5241, 1391, 504, 16195, 2]
+// Dependencies: [19, 5338, 1392, 504, 16319, 2]
 // Exports: useUserProfileGameFriendApplicationIds
 
-// Module 16261 (useUserProfileGameFriendApplicationIds)
+// Module 16384 (useUserProfileGameFriendApplicationIds)
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let closure_5 = [];

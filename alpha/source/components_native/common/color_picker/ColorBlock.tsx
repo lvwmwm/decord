@@ -1,17 +1,17 @@
-// Module ID: 12858
-// Function ID: 12859
+// Module ID: 12973
+// Function ID: 12974
 // Name: ColorBlock
-// Dependencies: [19, 17, 21, 5299, 575, 1089, 6933, 5296, 1189, 12339, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 1089, 7029, 5393, 1189, 12453, 2]
 
-// Module 12858 (ColorBlock)
+// Module 12973 (ColorBlock)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import ColorUtils from "ColorUtils" /* 5296 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12339 */;
+import ColorUtils from "ColorUtils" /* 5393 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12453 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let color;
@@ -57,7 +57,7 @@ const memoResult = react.memo((color) => {
       style: items,
       children: tmp7Result
     };
-    const PressableOpacity = tmp2(6933).PressableOpacity;
+    const PressableOpacity = tmp2(7029).PressableOpacity;
     hexToColorName = ColorUtils.hexToColorName;
     ColorUtils;
     items = [tmp.colorBlock, style, ];

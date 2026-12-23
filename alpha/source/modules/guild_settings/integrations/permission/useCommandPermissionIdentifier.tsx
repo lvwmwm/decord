@@ -1,17 +1,17 @@
-// Module ID: 20920
-// Function ID: 20921
+// Module ID: 21040
+// Function ID: 21041
 // Name: useCommandPermissionIdentifier
-// Dependencies: [5151, 5212, 5206, 5241, 5500, 1391, 8383, 504, 5924, 2]
+// Dependencies: [5248, 5309, 5303, 5338, 5597, 1392, 8481, 504, 6020, 2]
 // Exports: useCommandPermissionChannel, useCommandPermissionRole, useCommandPermissionUser
 
-// Module 20920 (useCommandPermissionIdentifier)
-import useChannelName from "useChannelName" /* 5924 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import StreamerModeStore from "StreamerModeStore" /* 5500 */;
-import UserStore from "UserStore" /* 1391 */;
+// Module 21040 (useCommandPermissionIdentifier)
+import useChannelName from "useChannelName" /* 6020 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import StreamerModeStore from "StreamerModeStore" /* 5597 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,7 +33,7 @@ export function useCommandPermissionChannel(id, id2, getChannelIconComponentWith
     let channelName1;
     const tmp = closure_3;
     if (tmp) {
-      return { icon: "memo", name: "code", categoryName: "start" };
+      return { icon: "AnalyticEvents", name: "code", categoryName: "flexDirection" };
     } else {
       const channel = ChannelStore.getChannel(closure_1);
       let parent_id;

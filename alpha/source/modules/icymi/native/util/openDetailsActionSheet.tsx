@@ -1,13 +1,13 @@
-// Module ID: 19266
-// Function ID: 19267
+// Module ID: 19384
+// Function ID: 19385
 // Name: openDetailsActionSheet
-// Dependencies: [9071, 5736, 19232, 2127, 2]
+// Dependencies: [9185, 5832, 19350, 2128, 2]
 // Exports: openDetailsActionSheet
 
-// Module 19266 (openDetailsActionSheet)
-import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9071 */;
+// Module 19384 (openDetailsActionSheet)
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9185 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/icymi/native/util/openDetailsActionSheet.tsx");
@@ -24,5 +24,5 @@ export function openDetailsActionSheet(arg0) {
   const obj2 = ICYMIActionCreatorsDefault;
   obj2.feedItemActioned({ itemId: id, itemType: type, actionParameters: { actionGestureType: "press", actionTargetElement: "overflow_menu_button", actionIntentType: "open", actionDestinationType: null } });
   const obj3 = ActionSheetActionCreatorsDefault;
-  obj3.openLazy(asyncRequire(19232, dependencyMap.paths), "ItemDetailsActionSheet", { guildId, channelId, id });
+  obj3.openLazy(asyncRequire(19350, dependencyMap.paths), "ItemDetailsActionSheet", { guildId, channelId, id });
 }

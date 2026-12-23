@@ -1,14 +1,14 @@
-// Module ID: 9551
-// Function ID: 9552
+// Module ID: 9665
+// Function ID: 9666
 // Name: useGameProfileReviewDisplayData
-// Dependencies: [19, 9495, 9541, 2170, 1114, 9542, 2]
+// Dependencies: [19, 9609, 9655, 2171, 1114, 9656, 2]
 // Exports: useGameProfileReviewDisplayData
 
-// Module 9551 (useGameProfileReviewDisplayData)
-import GameDetectionTypes from "GameDetectionTypes" /* 2170 */;
-import SteamReleaseStatus from "SteamReleaseStatus" /* 9495 */;
-import calculateSteamReviewScoreDescription from "calculateSteamReviewScoreDescription" /* 9541 */;
-import GameProfileReviewUtils from "GameProfileReviewUtils" /* 9542 */;
+// Module 9665 (useGameProfileReviewDisplayData)
+import GameDetectionTypes from "GameDetectionTypes" /* 2171 */;
+import SteamReleaseStatus from "SteamReleaseStatus" /* 9609 */;
+import calculateSteamReviewScoreDescription from "calculateSteamReviewScoreDescription" /* 9655 */;
+import GameProfileReviewUtils from "GameProfileReviewUtils" /* 9656 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

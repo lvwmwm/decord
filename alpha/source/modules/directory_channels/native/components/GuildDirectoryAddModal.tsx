@@ -1,20 +1,20 @@
-// Module ID: 13634
-// Function ID: 13635
+// Module ID: 13751
+// Function ID: 13752
 // Name: GuildDirectoryAddModal
-// Dependencies: [19, 13635, 21, 5299, 7010, 1267, 6952, 13633, 13636, 13644, 13648, 13658, 7692, 6786, 7436, 1114, 2]
+// Dependencies: [19, 13752, 21, 5396, 7106, 1267, 7048, 13750, 13753, 13761, 13765, 13775, 7788, 6882, 7532, 1114, 2]
 // Exports: GuildDirectoryAddModalScreen, default
 
-// Module 13634 (GuildDirectoryAddModal)
+// Module 13751 (GuildDirectoryAddModal)
 import Fragment from "Fragment" /* 21 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import reactDefault from "react" /* 6786 */;
-import NavigatorHeader from "NavigatorHeader" /* 6952 */;
-import NavigatorConstants from "NavigatorConstants" /* 7010 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7692 */;
-import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13633 */;
-import directory_channels_GuildDirectoryConstants from "directory_channels/GuildDirectoryConstants" /* 13635 */;
+import reactDefault from "react" /* 6882 */;
+import NavigatorHeader from "NavigatorHeader" /* 7048 */;
+import NavigatorConstants from "NavigatorConstants" /* 7106 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7788 */;
+import GuildDirectoryAddModalActionCreatorsDefault from "GuildDirectoryAddModalActionCreators" /* 13750 */;
+import directory_channels_GuildDirectoryConstants from "directory_channels/GuildDirectoryConstants" /* 13752 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

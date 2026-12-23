@@ -1,26 +1,26 @@
-// Module ID: 7845
-// Function ID: 7846
+// Module ID: 7943
+// Function ID: 7944
 // Name: ThreadHooks
-// Dependencies: [32, 19, 5724, 5154, 502, 5151, 5231, 6231, 7846, 1071, 504, 1083, 6694, 11, 12, 12510, 12511, 10041, 12839, 5953, 5970, 2]
+// Dependencies: [32, 19, 5820, 5251, 502, 5248, 5328, 6327, 7944, 1071, 504, 1083, 6790, 11, 12, 12624, 12625, 10155, 12954, 6049, 6066, 2]
 // Exports: computeCanStartPrivateThread, computeCanStartPublicThread, computeIsReadOnlyThread, getIsActiveChannelOrUnarchivableThread, isNonModInLockedThread, isThreadModerator, useCanJoinThreadVoice, useCanManageThread, useCanRemoveThreadMember, useCanStartPublicThread, useCanStartThread, useCanViewThreadForMessage, useHasActiveThreads, useHasPermissionToJoinThreadVoice, useIsActiveChannelOrUnarchivableThread, useIsNonModInLockedThread, useIsThreadMember, useIsThreadModerator
 
-// Module 7845 (ThreadHooks)
+// Module 7943 (ThreadHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ChannelRecord from "ChannelRecord" /* 5154 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6694 */;
-import useIsRemoteDefault from "useIsRemote" /* 10041 */;
-import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12510 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12511 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6790 */;
+import useIsRemoteDefault from "useIsRemote" /* 10155 */;
+import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12624 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12625 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createExperiment from "createExperiment" /* 5724 */;
+import createExperiment from "createExperiment" /* 5820 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6231 */;
-import ThreadMemberListStore from "ThreadMemberListStore" /* 7846 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6327 */;
+import ThreadMemberListStore from "ThreadMemberListStore" /* 7944 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ let closure_12;
 let closure_14;
 let items;
 let map1;
-const f94922 = () => {
+const f95419 = () => {
   let SEND_MESSAGES;
   const tmp = channel;
   if (channel.isForumLikeChannel()) {
@@ -42,7 +42,7 @@ const f94922 = () => {
   }
   return PermissionStore.can(SEND_MESSAGES, tmp);
 };
-const f94926 = () => {
+const f95423 = () => {
   const items = [PermissionStore];
   const first = _slicedToArray(items, 1)[0];
   let canResult = null != channel;
@@ -52,7 +52,7 @@ const f94926 = () => {
   }
   return canResult;
 };
-const f94927 = () => PermissionStore.can(constants.CONNECT, channel);
+const f95424 = () => PermissionStore.can(constants.CONNECT, channel);
 function useCanStartPrivateThread(type) {
   _require = type;
   let obj = require("get initialized");
@@ -101,7 +101,7 @@ function useCanUnarchiveThread(channel) {
   }, items2);
   const items3 = [PermissionStore];
   const obj3 = require("get initialized");
-  const stateFromStores2 = obj3.useStateFromStores(items3, f94926);
+  const stateFromStores2 = obj3.useStateFromStores(items3, f95423);
   if (stateFromStores) {
     stateFromStores = stateFromStores1;
   }
@@ -162,7 +162,7 @@ export function useCanStartPublicThread(type, arg1) {
   const items1 = [type];
   let flag = false;
   const obj = require("get initialized");
-  if (obj.useStateFromStores(items, f94922, items1)) {
+  if (obj.useStateFromStores(items, f95419, items1)) {
     flag = false;
     if (THREADED_CHANNEL_TYPES.has(type.type)) {
       flag = true;
@@ -239,7 +239,7 @@ export function useCanStartThread(channel) {
   const items = [PermissionStore];
   const items1 = [channel];
   let flag = false;
-  if (obj.useStateFromStores(items, f94922, items1)) {
+  if (obj.useStateFromStores(items, f95419, items1)) {
     let tmp = THREADED_CHANNEL_TYPES;
     flag = false;
     if (THREADED_CHANNEL_TYPES.has(channel.type)) {
@@ -405,7 +405,7 @@ export function useIsThreadModerator(channel) {
   _require = channel;
   const items = [PermissionStore];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f94926);
+  return obj.useStateFromStores(items, f95423);
 }
 export function isThreadModerator(arg0) {
   let tmp = arg1;
@@ -480,7 +480,7 @@ export function useHasPermissionToJoinThreadVoice(isThread) {
   _require = isThread;
   const items = [PermissionStore];
   const obj = require("get initialized");
-  let stateFromStores = obj.useStateFromStores(items, f94927);
+  let stateFromStores = obj.useStateFromStores(items, f95424);
   let tmp3 = null != isThread;
   if (tmp3) {
     const isThreadResult = isThread.isThread();
@@ -515,7 +515,7 @@ export function useCanJoinThreadVoice(channel) {
   const items = [PermissionStore];
   const tmp2 = useIsRemoteDefault();
   const obj = require("get initialized");
-  let stateFromStores = obj.useStateFromStores(items, f94927);
+  let stateFromStores = obj.useStateFromStores(items, f95424);
   let tmp6 = null != channel;
   if (tmp6) {
     const isThreadResult = channel.isThread();
@@ -572,7 +572,7 @@ export function useIsNonModInLockedThread(channel) {
   _require = channel;
   let items = [PermissionStore];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f94926);
+  const stateFromStores = obj.useStateFromStores(items, f95423);
   const tmp2 = channel.isLockedThread() && !stateFromStores;
   return tmp2;
 }

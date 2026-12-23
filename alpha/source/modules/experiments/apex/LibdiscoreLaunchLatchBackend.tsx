@@ -1,9 +1,9 @@
-// Module ID: 1390
-// Function ID: 1391
+// Module ID: 1391
+// Function ID: 1392
 // Name: LibdiscoreLaunchLatchBackend
 // Dependencies: [4, 2]
 
-// Module 1390 (LibdiscoreLaunchLatchBackend)
+// Module 1391 (LibdiscoreLaunchLatchBackend)
 import logger_Logger from "logger/Logger" /* 4 */;
 import size from "module_2" /* 2 */;
 

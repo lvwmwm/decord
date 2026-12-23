@@ -1,12 +1,12 @@
-// Module ID: 16101
-// Function ID: 16102
+// Module ID: 16225
+// Function ID: 16226
 // Name: useSheetDismissPointerEvents
-// Dependencies: [7063, 7091, 1661, 2]
+// Dependencies: [7159, 7187, 1662, 2]
 // Exports: default
 
-// Module 16101 (useSheetDismissPointerEvents)
-import _mod1661 from "module_1661" /* 1661 */;
-import BottomSheetModal from "BottomSheetModal" /* 7063 */;
+// Module 16225 (useSheetDismissPointerEvents)
+import _mod1662 from "module_1662" /* 1662 */;
+import BottomSheetModal from "BottomSheetModal" /* 7159 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = { code: "(function useSheetDismissPointerEventsTsx1(){let[contentGestureState,workletStateActive,handleGestureState]=this.__closure;var _contentGestureState,_handleGestureState;const isDragging=((_contentGestureState=contentGestureState)===null||_contentGestureState===void 0?void 0:_contentGestureState.get())===workletStateActive||((_handleGestureState=handleGestureState)===null||_handleGestureState===void 0?void 0:_handleGestureState.get())===workletStateActive;return{pointerEvents:isDragging?'none':'box-none'};})" };
@@ -27,7 +27,7 @@ export default function useSheetDismissPointerEvents() {
   if (bottomSheetInternal != null) {
     prop1 = bottomSheetInternal.animatedHandleGestureState;
   }
-  const ACTIVE = tmp(7091).State.ACTIVE;
+  const ACTIVE = tmp(7187).State.ACTIVE;
   const items = [closure_2, prop, ACTIVE, prop1];
   let c0;
   let c1;
@@ -56,6 +56,6 @@ export default function useSheetDismissPointerEvents() {
   useSheetDismissPointerEventsTsx1.__closure = items1;
   useSheetDismissPointerEventsTsx1.__workletHash = 5436989139417;
   useSheetDismissPointerEventsTsx1.__initData = tmp6;
-  const tmpResult = _mod1661;
+  const tmpResult = _mod1662;
   return tmpResult.useAnimatedStyle(useSheetDismissPointerEventsTsx1);
 };

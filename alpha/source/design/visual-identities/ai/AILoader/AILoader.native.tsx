@@ -1,17 +1,17 @@
-// Module ID: 15806
-// Function ID: 15807
+// Module ID: 15923
+// Function ID: 15924
 // Name: AILoader
-// Dependencies: [19, 17, 15807, 21, 5299, 1661, 5853, 15808, 5332, 2]
+// Dependencies: [19, 17, 15924, 21, 5396, 1662, 5949, 15925, 5429, 2]
 
-// Module 15806 (AILoader)
+// Module 15923 (AILoader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import AIGlyphText from "AIGlyphText" /* 15808 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import AIGlyphText from "AIGlyphText" /* 15925 */;
 import react from "react" /* 19 */;
-import AILoaderConstants from "AILoaderConstants" /* 15807 */;
-import createStyles from "createStyles" /* 5299 */;
+import AILoaderConstants from "AILoaderConstants" /* 15924 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -42,26 +42,26 @@ function Slot(index) {
   const stagger = index.stagger;
   const tmp = closure_13(size);
   const glyph = tmp;
-  let obj = index(1661);
+  let obj = index(1662);
   const sharedValue = obj.useSharedValue(0);
   let items = [cycle, index, sharedValue, stagger];
   const effect = cycle.useEffect(() => {
     const result = sharedValue.set(0);
     set = sharedValue.set;
-    const withDelay = _mod1661.withDelay;
+    const withDelay = _mod1662.withDelay;
     const result1 = index * stagger;
-    _mod1661;
-    const withRepeat = _mod1661.withRepeat;
-    _mod1661;
+    _mod1662;
+    const withRepeat = _mod1662.withRepeat;
+    _mod1662;
     let obj = timing_timing;
-    const obj2 = { duration: cycle, easing: _mod1661.Easing.linear };
+    const obj2 = { duration: cycle, easing: _mod1662.Easing.linear };
     const result2 = set(withDelay(result1, withRepeat(obj.withTiming(1, obj2, "animate-always"), -1)));
     return () => {
       const obj = index(dependencyMap[5]);
       return obj.cancelAnimation(sharedValue);
     };
   }, items);
-  let obj2 = index(1661);
+  let obj2 = index(1662);
   const items1 = [closure_14, trackStepAt, sharedValue, size];
   let c0;
   let c1;
@@ -82,7 +82,7 @@ function Slot(index) {
   AILoaderNativeTsx2.__initData = tmp5;
   const animatedStyle = obj2.useAnimatedStyle(AILoaderNativeTsx2);
   ({ style: animatedStyle, children: closure_7.map((children) => jsx(AIGlyphText.AIGlyphText, { size, color: dependencyMap, allowFontScaling: false, style: glyph.glyph, children }, children)) });
-  View = size(1661).View;
+  View = size(1662).View;
   return <stagger style={tmp.slot}>{null}</stagger>;
 }
 let View = react_native.View;
@@ -129,7 +129,7 @@ const memoResult = react.memo(function AILoader(size) {
   let num2;
   const style = size.style;
   const tmp = closure_13(num);
-  const reducedMotion = num2.useContext(num(5332).AccessibilityPreferencesContext).reducedMotion;
+  const reducedMotion = num2.useContext(num(5429).AccessibilityPreferencesContext).reducedMotion;
   dependencyMap = reducedMotion.enabled ? closure_8 : closure_5;
   num2 = 0;
   if (!reducedMotion.enabled) {

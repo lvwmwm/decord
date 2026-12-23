@@ -1,13 +1,13 @@
-// Module ID: 16041
-// Function ID: 16042
+// Module ID: 16159
+// Function ID: 16160
 // Name: SharedSpacesWarningStore
-// Dependencies: [1088, 560, 5898, 9783, 2]
+// Dependencies: [1088, 560, 5994, 9897, 2]
 // Exports: dequeueBlockWarning, gdmBlockedWarningInCooldown, getChannelDismissTimestamp, getGlobalDismissTimestamp, getUserDismissTimestamp, isBlockedWarningQueued, queueBlockWarning, setDismissalTimeForChannel, setDismissalTimeForUser, setDismissalTimeForUsers, userBlockedWarningInCooldown, voiceBlockedWarningInCooldownForUsers
 
-// Module 16041 (SharedSpacesWarningStore)
+// Module 16159 (SharedSpacesWarningStore)
 import DurationsDefault from "Durations" /* 1088 */;
 import module_560 from "module_560" /* 560 */;
-import combine_mod from "combine" /* 5898 */;
+import combine_mod from "combine" /* 5994 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,13 +1,13 @@
-// Module ID: 9737
-// Function ID: 9738
+// Module ID: 9851
+// Function ID: 9852
 // Name: nagbar
-// Dependencies: [32, 1199, 9720, 9719, 9718, 1229, 2]
+// Dependencies: [32, 1199, 9834, 9833, 9832, 1229, 2]
 
-// Module 9737 (nagbar)
+// Module 9851 (nagbar)
 import _mod1199 from "module_1199" /* 1199 */;
 import wrappers from "wrappers" /* 1229 */;
-import localized_string from "localized_string" /* 9718 */;
-import help_article from "help_article" /* 9719 */;
+import localized_string from "localized_string" /* 9832 */;
+import help_article from "help_article" /* 9833 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

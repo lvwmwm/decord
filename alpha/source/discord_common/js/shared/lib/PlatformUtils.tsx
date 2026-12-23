@@ -1,13 +1,13 @@
-// Module ID: 5718
-// Function ID: 5719
+// Module ID: 5814
+// Function ID: 5815
 // Name: shared/PlatformUtils
-// Dependencies: [1358, 2]
+// Dependencies: [1359, 2]
 
-// Module 5718 (shared/PlatformUtils)
-import module_1358_mod from "module_1358" /* 1358 */;
+// Module 5814 (shared/PlatformUtils)
+import module_1359_mod from "module_1359" /* 1359 */;
 import size from "module_2" /* 2 */;
 
-let module_1358;
+let module_1359;
 const set = new Set(["iPad", "Kindle", "Kindle Fire", "Nook", "PlayBook"]);
 let platform;
 const set1 = new Set(["Android", "iOS", "Windows Phone"]);
@@ -39,7 +39,7 @@ if (tmp5) {
   tmp5 = maxTouchPoints > 1;
 }
 const has = set.has;
-let str = module_1358.product;
+let str = module_1359.product;
 if (str == null) {
   str = "";
 }
@@ -47,7 +47,7 @@ const tmp8 = has(str) || tmp5;
 let has2Result = !tmp8;
 if (has2Result) {
   const has2 = set1.has;
-  const importDefaultResult = module_1358;
+  const importDefaultResult = module_1359;
   let str2;
   if (importDefaultResult != null) {
     const os = importDefaultResult.os;
@@ -60,18 +60,18 @@ if (has2Result) {
   }
   has2Result = has2(str2);
 }
-module_1358 = module_1358_mod;
+module_1359 = module_1359_mod;
 let family;
-if (module_1358 != null) {
-  const os2 = module_1358.os;
+if (module_1359 != null) {
+  const os2 = module_1359.os;
   if (os2 != null) {
     family = os2.family;
   }
 }
-module_1358 = module_1358_mod;
+module_1359 = module_1359_mod;
 let family1;
-if (module_1358 != null) {
-  const os3 = module_1358.os;
+if (module_1359 != null) {
+  const os3 = module_1359.os;
   if (os3 != null) {
     family1 = os3.family;
   }

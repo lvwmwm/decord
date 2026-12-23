@@ -1,10 +1,10 @@
-// Module ID: 15307
-// Function ID: 15308
+// Module ID: 15423
+// Function ID: 15424
 // Name: getSortableReorderIndices
 // Dependencies: [2]
 // Exports: getSortableReorderIndices
 
-// Module 15307 (getSortableReorderIndices)
+// Module 15423 (getSortableReorderIndices)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_profile/native/getSortableReorderIndices.tsx");

@@ -1,8 +1,8 @@
-// Module ID: 13199
-// Function ID: 13200
+// Module ID: 13316
+// Function ID: 13317
 // Dependencies: [2]
 
-// Module 13199
+// Module 13316
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_wearable_10_sword_spritesheet.webp.js");

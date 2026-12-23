@@ -1,12 +1,12 @@
-// Module ID: 18797
-// Function ID: 18798
+// Module ID: 18912
+// Function ID: 18913
 // Name: LiveChannelNoticesStore
-// Dependencies: [5156, 504, 572, 2]
+// Dependencies: [5253, 504, 572, 2]
 
-// Module 18797 (LiveChannelNoticesStore)
+// Module 18912 (LiveChannelNoticesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5156 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5253 */;
 import size from "module_2" /* 2 */;
 
 let closure_1;

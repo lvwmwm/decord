@@ -1,14 +1,14 @@
-// Module ID: 7815
-// Function ID: 7816
+// Module ID: 7913
+// Function ID: 7914
 // Name: canUserSeeMonetizationOnboarding
-// Dependencies: [1391, 7816, 7817, 5224, 2]
+// Dependencies: [1392, 7914, 7915, 5321, 2]
 // Exports: canUserSeeMonetizationOnboarding
 
-// Module 7815 (canUserSeeMonetizationOnboarding)
-import CreatorMonetizationRestrictionsUtils from "CreatorMonetizationRestrictionsUtils" /* 5224 */;
-import GuildRoleSubscriptionSettingUtils from "GuildRoleSubscriptionSettingUtils" /* 7816 */;
-import CreatorMonetizationEligibilityExperimentUtils from "CreatorMonetizationEligibilityExperimentUtils" /* 7817 */;
-import UserStore from "UserStore" /* 1391 */;
+// Module 7913 (canUserSeeMonetizationOnboarding)
+import CreatorMonetizationRestrictionsUtils from "CreatorMonetizationRestrictionsUtils" /* 5321 */;
+import GuildRoleSubscriptionSettingUtils from "GuildRoleSubscriptionSettingUtils" /* 7914 */;
+import CreatorMonetizationEligibilityExperimentUtils from "CreatorMonetizationEligibilityExperimentUtils" /* 7915 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_settings/creator_monetization/canUserSeeMonetizationOnboarding.tsx");

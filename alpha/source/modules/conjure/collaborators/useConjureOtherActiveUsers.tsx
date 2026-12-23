@@ -1,14 +1,14 @@
-// Module ID: 19470
-// Function ID: 19471
+// Module ID: 19585
+// Function ID: 19586
 // Name: useConjureOtherActiveUsers
-// Dependencies: [19, 1391, 7941, 504, 12244, 2]
+// Dependencies: [19, 1392, 8039, 504, 12358, 2]
 // Exports: default
 
-// Module 19470 (useConjureOtherActiveUsers)
-import conjureMessageAuthors from "conjureMessageAuthors" /* 12244 */;
+// Module 19585 (useConjureOtherActiveUsers)
+import conjureMessageAuthors from "conjureMessageAuthors" /* 12358 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
-import ConjureActiveUsersStore from "ConjureActiveUsersStore" /* 7941 */;
+import UserStore from "UserStore" /* 1392 */;
+import ConjureActiveUsersStore from "ConjureActiveUsersStore" /* 8039 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,15 +1,15 @@
-// Module ID: 9078
-// Function ID: 9079
+// Module ID: 9192
+// Function ID: 9193
 // Name: DiscoverAnnouncement
-// Dependencies: [9074, 9073, 9075, 2177, 1088, 2]
+// Dependencies: [9188, 9187, 9189, 2178, 1088, 2]
 // Exports: parseDiscoverAnnouncement
 
-// Module 9078 (DiscoverAnnouncement)
+// Module 9192 (DiscoverAnnouncement)
 import DurationsDefault from "Durations" /* 1088 */;
-import _modDef2177 from "module_2177" /* 2177 */;
-import WaterwheelsDiscoverContentTypesExperiment from "WaterwheelsDiscoverContentTypesExperiment" /* 9073 */;
-import parseWaterwheelsCard from "parseWaterwheelsCard" /* 9074 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9075 */;
+import _modDef2178 from "module_2178" /* 2178 */;
+import WaterwheelsDiscoverContentTypesExperiment from "WaterwheelsDiscoverContentTypesExperiment" /* 9187 */;
+import parseWaterwheelsCard from "parseWaterwheelsCard" /* 9188 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9189 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/waterwheels/discover/DiscoverAnnouncement.tsx");
@@ -55,8 +55,8 @@ export function parseDiscoverAnnouncement(announcement) {
                                 tmp3Result = null;
                                 const obj4 = /(?:Z|[\+\x2D]00(?::?00)?)$/;
                                 if (obj4.test(layout.timestamp)) {
-                                  const tmp3 = _modDef2177;
-                                  tmp3Result = tmp3(layout.timestamp, _modDef2177.ISO_8601, true);
+                                  const tmp3 = _modDef2178;
+                                  tmp3Result = tmp3(layout.timestamp, _modDef2178.ISO_8601, true);
                                 }
                               }
                               const obj = { title, body, itemId: parseWaterwheelsCardResult.card.id, messageId: message_id, guildId: iter.value.guild_id, iconUrl: guild_icon_url, channelName: channel_name, timestamp: valueOfResult, guildVerified: true === layout.guild_verified, guildPartnered: true === layout.guild_partnered, expiresInMs: min(result, WaterwheelsDiscoverContentTypesExperiment.DISCOVER_ANNOUNCEMENT_TTL_MS) };

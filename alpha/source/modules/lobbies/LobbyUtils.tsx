@@ -1,12 +1,12 @@
-// Module ID: 10792
-// Function ID: 10793
+// Module ID: 10905
+// Function ID: 10906
 // Name: LobbyUtils
-// Dependencies: [5231, 1071, 504, 2]
+// Dependencies: [5328, 1071, 504, 2]
 // Exports: canUnlinkLobbyChannel, useCanUnlinkLobbyChannel
 
-// Module 10792 (LobbyUtils)
+// Module 10905 (LobbyUtils)
 import Constants from "Constants" /* 1071 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

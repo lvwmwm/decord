@@ -1,12 +1,12 @@
-// Module ID: 20438
-// Function ID: 20439
+// Module ID: 20557
+// Function ID: 20558
 // Name: useDrawerToggle
-// Dependencies: [19, 11995, 11996, 1661, 8995, 19097, 1114, 2]
+// Dependencies: [19, 12109, 12110, 1662, 9109, 19215, 1114, 2]
 // Exports: default
 
-// Module 20438 (useDrawerToggle)
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11995 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 19097 */;
+// Module 20557 (useDrawerToggle)
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12109 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 19215 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -45,7 +45,7 @@ export default function useDrawerToggle(arg0) {
   useDrawerToggleTsx1.__closure = items1;
   useDrawerToggleTsx1.__workletHash = 15533413110619;
   useDrawerToggleTsx1.__initData = tmp5;
-  const obj2 = require("module_1661");
+  const obj2 = require("module_1662");
   const derivedValue = obj2.useDerivedValue(useDrawerToggleTsx1);
   const tmp9 = controlsSpecs(connected[4])(derivedValue);
   const items2 = [arg0, dismissPanel, connected, controlsSpecs];

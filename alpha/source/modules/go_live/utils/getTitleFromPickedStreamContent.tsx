@@ -1,10 +1,10 @@
-// Module ID: 5891
-// Function ID: 5892
+// Module ID: 5987
+// Function ID: 5988
 // Name: getTitleFromPickedStreamContent
 // Dependencies: [1114, 2]
 // Exports: default
 
-// Module 5891 (getTitleFromPickedStreamContent)
+// Module 5987 (getTitleFromPickedStreamContent)
 import intl2 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

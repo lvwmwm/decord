@@ -1,17 +1,17 @@
-// Module ID: 15315
-// Function ID: 15316
+// Module ID: 15431
+// Function ID: 15432
 // Name: UserProfileReorderGrid
-// Dependencies: [19, 17, 21, 5299, 1661, 15305, 5853, 6763, 1114, 7091, 7412, 1714, 15306, 2]
+// Dependencies: [19, 17, 21, 5396, 1662, 15421, 5949, 6859, 1114, 7187, 7508, 1715, 15422, 2]
 // Exports: default
 
-// Module 15315 (UserProfileReorderGrid)
-import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import timingPresets from "timingPresets" /* 6763 */;
+// Module 15431 (UserProfileReorderGrid)
+import _mod1662 from "module_1662" /* 1662 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import timingPresets from "timingPresets" /* 6859 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -22,7 +22,7 @@ let metroImportDefault;
 let metroRequire;
 let tmp21;
 let tmp4;
-const _modDef1661 = tmp21(1661);
+const _modDef1662 = tmp21(1662);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = react_native);
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 let closure_8 = createStyles.createStyles({ grid: { position: "relative", width: "100%" }, tile: { position: "absolute" }, unmeasured: { opacity: 0 } });
@@ -136,7 +136,7 @@ let closure_15 = react.memo(function ReorderableTileInner(id) {
   const items3 = [closure_11, , , , , ];
   const callback = react.useCallback(UserProfileReorderGridTsx2, items2);
   const useCallback = tmp3.useCallback;
-  items3[1] = _mod1661.clamp;
+  items3[1] = _mod1662.clamp;
   items3[2] = itemWidth;
   items3[3] = gap;
   items3[4] = columns;
@@ -183,7 +183,7 @@ let closure_15 = react.memo(function ReorderableTileInner(id) {
     c3 = undefined;
     c4 = undefined;
     let c5;
-    const tmp12Result = _mod1661;
+    const tmp12Result = _mod1662;
     class UserProfileReorderGridTsx2 {
       constructor(arg0) {
         return _undefined(arg0, c1, c2, c3, c4);
@@ -267,7 +267,7 @@ let closure_15 = react.memo(function ReorderableTileInner(id) {
     c4 = undefined;
     c5 = undefined;
     [tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55] = items9;
-    const tmp12Result2 = _mod1661;
+    const tmp12Result2 = _mod1662;
     class UserProfileReorderGridTsx6 {
       constructor() {
         let items1;
@@ -345,7 +345,7 @@ let closure_15 = react.memo(function ReorderableTileInner(id) {
       children: items13
     };
     stringResult = undefined;
-    const View = _modDef1661.View;
+    const View = _modDef1662.View;
     const tmp63 = metroImportDefault;
     if (arr12.length > 0) {
       const intl = tmp12(1114).intl;
@@ -364,7 +364,7 @@ let closure_15 = react.memo(function ReorderableTileInner(id) {
     items12[3] = animatedStyle;
     const obj5 = { gesture: holdGesture, children: metroRequire(hasOwnProperty, obj6) };
     obj6 = { "aria-hidden": true, children: renderItem(id, handleGesture) };
-    const GestureDetector = tmp12(7091).GestureDetector;
+    const GestureDetector = tmp12(7187).GestureDetector;
     items13 = [metroRequire(GestureDetector, obj5), ];
     let tmp65Result = null;
     const tmp65 = metroRequire;
@@ -410,13 +410,13 @@ export default function UserProfileReorderGrid(ids) {
   c20 = undefined;
   let getMovedAnnouncement = ids.getMovedAnnouncement;
   let tmp = renderItem();
-  let obj = ids(1661);
+  let obj = ids(1662);
   const sharedValue = obj.useSharedValue(ids);
-  const obj2 = ids(1661);
+  const obj2 = ids(1662);
   const sharedValue1 = obj2.useSharedValue(false);
   const ref = itemHeight.useRef(ids);
   const ref2 = itemHeight.useRef(false);
-  const onCommitOrder = columns(7412)((arg0, arg1) => {
+  const onCommitOrder = columns(7508)((arg0, arg1) => {
     ref2.current = false;
     const tmp = false !== closure_7(arg0, arg1);
     if (!tmp) {
@@ -424,8 +424,8 @@ export default function UserProfileReorderGrid(ids) {
     }
     return tmp;
   });
-  getMovedAnnouncement = columns(7412)(getMovedAnnouncement);
-  const onExtraAccessibilityAction = columns(7412)((arg0, arg1) => {
+  getMovedAnnouncement = columns(7508)(getMovedAnnouncement);
+  const onExtraAccessibilityAction = columns(7508)((arg0, arg1) => {
     let tmpResult;
     if (closure_11 != null) {
       tmpResult = tmp(arg0, arg1);
@@ -458,7 +458,7 @@ export default function UserProfileReorderGrid(ids) {
   let c0;
   [tmp10, tmp11] = items2;
   const tmp2 = ids;
-  const tmp9 = ids(1661);
+  const tmp9 = ids(1662);
   class UserProfileReorderGridTsx7 {
     constructor() {
       return _undefined.get();
@@ -470,7 +470,7 @@ export default function UserProfileReorderGrid(ids) {
   UserProfileReorderGridTsx7.__initData = tmp10;
   const items4 = [getMovedAnnouncement, , ];
   const useAnimatedReaction = tmp9.useAnimatedReaction;
-  items4[1] = tmp2(1714).scheduleOnRN;
+  items4[1] = tmp2(1715).scheduleOnRN;
   items4[2] = callback;
   c0 = undefined;
   let c1;
@@ -488,8 +488,8 @@ export default function UserProfileReorderGrid(ids) {
   UserProfileReorderGridTsx8.__workletHash = 1897461921958;
   UserProfileReorderGridTsx8.__initData = tmp12;
   const animatedReaction = useAnimatedReaction(UserProfileReorderGridTsx7, UserProfileReorderGridTsx8);
-  ({ scrollOffset: c19, autoScrollSpeed: c20 } = columns(15306)(scrollRef));
-  columns(15306)(scrollRef);
+  ({ scrollOffset: c19, autoScrollSpeed: c20 } = columns(15422)(scrollRef));
+  columns(15422)(scrollRef);
   const rounded = Math.ceil(ids.length / columns);
   let num = 0;
   if (rounded > 0) {

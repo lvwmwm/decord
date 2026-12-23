@@ -1,18 +1,18 @@
-// Module ID: 14269
-// Function ID: 14270
+// Module ID: 14386
+// Function ID: 14387
 // Name: BadgeDirectoryScreen
-// Dependencies: [19, 1391, 21, 5299, 7010, 575, 504, 1114, 6952, 14268, 14270, 7436, 12507, 2]
+// Dependencies: [19, 1392, 21, 5396, 7106, 575, 504, 1114, 7048, 14385, 14387, 7532, 12621, 2]
 // Exports: default
 
-// Module 14269 (BadgeDirectoryScreen)
+// Module 14386 (BadgeDirectoryScreen)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 6952 */;
-import NavigatorConstants from "NavigatorConstants" /* 7010 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14268 */;
+import NavigatorHeader from "NavigatorHeader" /* 7048 */;
+import NavigatorConstants from "NavigatorConstants" /* 7106 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14385 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import UserStore from "UserStore" /* 1392 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let currentUser, dependencyMap;
@@ -89,14 +89,14 @@ export default function BadgeDirectoryScreen(targetUserId) {
         obj3 = NavigatorHeader;
         return obj;
       }, items2);
-      const tmp2Result = targetUserId(14268);
+      const tmp2Result = targetUserId(14385);
       if (tmp2Result.isBadgeDirectoryIOSPageSheet()) {
         const obj4 = { screens: memo, initialRouteName, headerStatusBarHeight: 0, headerStyle: null, viewStyle: null };
         ({ sheetHeader: obj6.headerStyle, view: obj6.viewStyle } = tmp);
-        tmp9Result = tmp9(tmp2(7436).Navigator, obj4);
+        tmp9Result = tmp9(tmp2(7532).Navigator, obj4);
       } else {
         const obj5 = { screens: memo, initialRouteName, viewStyle: tmp.view };
-        tmp9Result = tmp9(tmp2(12507).Modal, obj5);
+        tmp9Result = tmp9(tmp2(12621).Modal, obj5);
       }
       return tmp9Result;
     }

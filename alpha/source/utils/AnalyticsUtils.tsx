@@ -1,7 +1,7 @@
 // Module ID: 1259
 // Function ID: 1260
 // Name: AnalyticsUtils
-// Dependencies: [109, 19, 1260, 1364, 1071, 1366, 1367, 1368, 1374, 1267, 1375, 1245, 572, 1376, 1114, 7, 1272, 2, 1378]
+// Dependencies: [109, 19, 1260, 1365, 1071, 1367, 1368, 1369, 1375, 1267, 1376, 1245, 572, 1377, 1114, 7, 1273, 2, 1379]
 // Exports: addExtraAnalyticsDecorator, clearAnalyticsEventsRecording, debugLogEvent, expandLocation, getAnalyticsEventsRecording, getNewAnalyticsLoadId, isGameApplicationType, setUTMContext, startRecordingAnalyticsEvents, stopRecordingAnalyticsEvents, trackNetworkAction
 
 // Module 1259 (AnalyticsUtils)
@@ -9,19 +9,19 @@ import LogAggregatorAll from "LogAggregator" /* 7 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl from "intl" /* 1114 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import v1 from "v1" /* 1272 */;
-import AccessibilityConstants from "AccessibilityConstants" /* 1366 */;
-import ApplicationConstants from "ApplicationConstants" /* 1367 */;
-import utils_GlobalUtils from "utils/GlobalUtils" /* 1374 */;
-import CommonSentryInitUtils from "CommonSentryInitUtils" /* 1375 */;
-import ProcessUtilsDefault from "ProcessUtils" /* 1376 */;
-import utils_AnalyticsSchemaAll from "utils/AnalyticsSchema" /* 1378 */;
+import v1 from "v1" /* 1273 */;
+import AccessibilityConstants from "AccessibilityConstants" /* 1367 */;
+import ApplicationConstants from "ApplicationConstants" /* 1368 */;
+import utils_GlobalUtils from "utils/GlobalUtils" /* 1375 */;
+import CommonSentryInitUtils from "CommonSentryInitUtils" /* 1376 */;
+import ProcessUtilsDefault from "ProcessUtils" /* 1377 */;
+import utils_AnalyticsSchemaAll from "utils/AnalyticsSchema" /* 1379 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import ImpressionStore from "ImpressionStore" /* 1260 */;
-import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1364 */;
+import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1365 */;
 import Constants from "Constants" /* 1071 */;
-import shim from "shim" /* 1368 */;
+import shim from "shim" /* 1369 */;
 import AnalyticsUtils_mod from "discord_common/AnalyticsUtils" /* 1267 */;
 import size from "module_2" /* 2 */;
 

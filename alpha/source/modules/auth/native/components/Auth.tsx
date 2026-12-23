@@ -1,30 +1,30 @@
-// Module ID: 18553
-// Function ID: 18554
+// Module ID: 18668
+// Function ID: 18669
 // Name: Auth
-// Dependencies: [32, 19, 17, 13717, 1071, 21, 18554, 18555, 6952, 18563, 7439, 7399, 5299, 575, 18605, 7392, 18560, 1650, 6764, 18606, 6761, 7415, 7436, 1362, 1114, 18607, 9836, 18609, 2]
+// Dependencies: [32, 19, 17, 13834, 1071, 21, 18669, 18670, 7048, 18678, 7535, 7495, 5396, 575, 18720, 7488, 18675, 1651, 6860, 18721, 6857, 7511, 7532, 1363, 1114, 18722, 9950, 18724, 2]
 
-// Module 18553 (Auth)
+// Module 18668 (Auth)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1650 */;
-import BackgroundImageDefault from "BackgroundImage" /* 6764 */;
-import useWideAuthViewDefault from "useWideAuthView" /* 7392 */;
-import MFAUtils from "MFAUtils" /* 7399 */;
-import _mod7439 from "module_7439" /* 7439 */;
-import RegistrationHandoff from "RegistrationHandoff" /* 18554 */;
-import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 18560 */;
-import RegistrationUtils from "RegistrationUtils" /* 18563 */;
-import useIsHCaptchaModalOpenTracking from "useIsHCaptchaModalOpenTracking" /* 18605 */;
-import AssetRegistry from "AssetRegistry" /* 18606 */;
-import AuthManagerDefault from "AuthManager" /* 18607 */;
-import useOrientationLockDefault from "useOrientationLock" /* 18609 */;
+import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1651 */;
+import BackgroundImageDefault from "BackgroundImage" /* 6860 */;
+import useWideAuthViewDefault from "useWideAuthView" /* 7488 */;
+import MFAUtils from "MFAUtils" /* 7495 */;
+import _mod7535 from "module_7535" /* 7535 */;
+import RegistrationHandoff from "RegistrationHandoff" /* 18669 */;
+import useShouldShowChooseAccountDefault from "useShouldShowChooseAccount" /* 18675 */;
+import RegistrationUtils from "RegistrationUtils" /* 18678 */;
+import useIsHCaptchaModalOpenTracking from "useIsHCaptchaModalOpenTracking" /* 18720 */;
+import AssetRegistry from "AssetRegistry" /* 18721 */;
+import AuthManagerDefault from "AuthManager" /* 18722 */;
+import useOrientationLockDefault from "useOrientationLock" /* 18724 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import MultiAccountStore from "MultiAccountStore" /* 13717 */;
+import MultiAccountStore from "MultiAccountStore" /* 13834 */;
 import Fragment from "Fragment" /* 21 */;
-import RegistrationStepsUtils_mod from "RegistrationStepsUtils" /* 18555 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import RegistrationStepsUtils_mod from "RegistrationStepsUtils" /* 18670 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let importDefault, set;
@@ -40,9 +40,9 @@ let size;
 let tmp;
 let unpackModuleId;
 const intl2 = tmp(1114);
-const utils_PlatformUtils = tmp(1362);
-const react2 = tmp(7415);
-const Navigator3 = tmp(7436);
+const utils_PlatformUtils = tmp(1363);
+const react2 = tmp(7511);
+const Navigator3 = tmp(7532);
 function getInitialAuthRouteStack() {
   let items1;
   obj = RegistrationHandoff;
@@ -112,7 +112,7 @@ function NavigatorWithCaptchaHook() {
     if (tmp9 === AuthStates.WELCOME) {
       tmp19Result = null;
       if (tmp7) {
-        tmp19Result = tmp19(tmp4(6761), {});
+        tmp19Result = tmp19(tmp4(6857), {});
       }
     }
   }
@@ -219,8 +219,8 @@ const screens = fromEntries(RegistrationStepsUtils.map((item) => {
   let tmp8 = null;
   set = new Set(items1);
   if (set.has(tmp)) {
-    tmp8 = { cardStyleInterpolator: _mod7439.CardStyleInterpolators.forFadeFromCenter };
-    const obj4 = { cardStyleInterpolator: _mod7439.CardStyleInterpolators.forFadeFromCenter };
+    tmp8 = { cardStyleInterpolator: _mod7535.CardStyleInterpolators.forFadeFromCenter };
+    const obj4 = { cardStyleInterpolator: _mod7535.CardStyleInterpolators.forFadeFromCenter };
   }
   const merged3 = Object.assign(tmp8);
   items[1] = obj;

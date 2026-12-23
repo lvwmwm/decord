@@ -1,14 +1,14 @@
-// Module ID: 5457
-// Function ID: 5458
+// Module ID: 5554
+// Function ID: 5555
 // Name: conjurePageRoutes
-// Dependencies: [1071, 5157, 5458, 5471, 2]
+// Dependencies: [1071, 5254, 5555, 5568, 2]
 // Exports: conjureAppProjectId, conjureAppRoute, conjureOpenProjectId, conjurePageProjectId, conjurePageRoute, conjureServerHomeRoute, conjureServerProjectRoute, isConjureAppPath, isConjurePagePath
 
-// Module 5457 (conjurePageRoutes)
+// Module 5554 (conjurePageRoutes)
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5157 */;
-import matchPathCompat from "matchPathCompat" /* 5458 */;
-import RouteUtils from "RouteUtils" /* 5471 */;
+import ChannelConstants from "ChannelConstants" /* 5254 */;
+import matchPathCompat from "matchPathCompat" /* 5555 */;
+import RouteUtils from "RouteUtils" /* 5568 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;

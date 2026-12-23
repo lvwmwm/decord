@@ -1,21 +1,21 @@
-// Module ID: 1452
-// Function ID: 1453
+// Module ID: 1453
+// Function ID: 1454
 // Name: ImageLoaderUtils
-// Dependencies: [32, 5, 1071, 1453, 1459, 1483, 1484, 1495, 1383, 1498, 1499, 1454, 2030, 12, 2]
+// Dependencies: [32, 5, 1071, 1454, 1460, 1484, 1485, 1496, 1384, 1499, 1500, 1455, 2031, 12, 2]
 // Exports: getBestMediaProxySize, getImageSrc, invalidateLoadedImage, isImageLoaded, loadImage
 
-// Module 1452 (ImageLoaderUtils)
+// Module 1453 (ImageLoaderUtils)
 import _modDef12 from "module_12" /* 12 */;
-import URLUtilsDefault from "URLUtils" /* 1383 */;
-import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1453 */;
-import AttachmentImageLadder from "AttachmentImageLadder" /* 1454 */;
-import LRUCacheDefault from "LRUCache" /* 1459 */;
-import networkAwareRetryDefault from "networkAwareRetry" /* 1483 */;
-import NetworkUtilsDefault from "NetworkUtils" /* 1484 */;
-import _modDef1495 from "module_1495" /* 1495 */;
-import MediaAnimationUtils from "MediaAnimationUtils" /* 1498 */;
-import ImageUtils from "ImageUtils" /* 1499 */;
-import react_nativeDefault from "react-native" /* 2030 */;
+import URLUtilsDefault from "URLUtils" /* 1384 */;
+import AttachmentImageLadderExperiment from "AttachmentImageLadderExperiment" /* 1454 */;
+import AttachmentImageLadder from "AttachmentImageLadder" /* 1455 */;
+import LRUCacheDefault from "LRUCache" /* 1460 */;
+import networkAwareRetryDefault from "networkAwareRetry" /* 1484 */;
+import NetworkUtilsDefault from "NetworkUtils" /* 1485 */;
+import _modDef1496 from "module_1496" /* 1496 */;
+import MediaAnimationUtils from "MediaAnimationUtils" /* 1499 */;
+import ImageUtils from "ImageUtils" /* 1500 */;
+import react_nativeDefault from "react-native" /* 2031 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
@@ -273,7 +273,7 @@ function getSrcWithWidthAndHeight(quality) {
     if (!obj.isDiscordCdnUrl(src)) {
       let tmp5 = _slicedToArray(src.split("?"), 2);
       [tmp6, tmp7] = tmp5;
-      const tmp2Result = _modDef1495;
+      const tmp2Result = _modDef1496;
       const parsed = tmp2Result.parse(tmp7);
       delete tmp8[""];
       const items = [tmp6, parsed];
@@ -323,7 +323,7 @@ function getSrcWithWidthAndHeight(quality) {
       let text = tmp10;
       const tmp2Result3 = _modDef12;
       if (!tmp2Result3.isEmpty(tmp11)) {
-        _modDef1495;
+        _modDef1496;
         text = `${tmp10}?${obj10.stringify(tmp11)}`;
       }
       return text;

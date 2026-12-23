@@ -1,18 +1,18 @@
-// Module ID: 12825
-// Function ID: 12826
+// Module ID: 12940
+// Function ID: 12941
 // Name: MessageAttachmentUtils
-// Dependencies: [5231, 1071, 8739, 8744, 8743, 9083, 563, 5127, 8999, 1114, 2]
+// Dependencies: [5328, 1071, 8843, 8848, 8847, 9197, 563, 5224, 9113, 1114, 2]
 // Exports: getObscureReasonForAttachment, getObscureReasonForEmbed, getObscureReasonForUnfurledMediaItem, getObscuredAlt, useShouldObscure
 
-// Module 12825 (MessageAttachmentUtils)
+// Module 12940 (MessageAttachmentUtils)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8739 */;
-import ObscureMediaModels from "ObscureMediaModels" /* 8743 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8744 */;
-import computeGlobalSpoilerDisplayDefault from "computeGlobalSpoilerDisplay" /* 8999 */;
-import ForumPostMediaUtils from "ForumPostMediaUtils" /* 9083 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8843 */;
+import ObscureMediaModels from "ObscureMediaModels" /* 8847 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8848 */;
+import computeGlobalSpoilerDisplayDefault from "computeGlobalSpoilerDisplay" /* 9113 */;
+import ForumPostMediaUtils from "ForumPostMediaUtils" /* 9197 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 import size from "module_2" /* 2 */;
 
 function getForumPostShouldObscure(media, arg1, enabledHarmTypesBitmaskForChannelType) {
@@ -83,11 +83,11 @@ export function getObscureReasonForAttachment(attachment, enabledHarmTypesBitmas
   if (mediaObscuredReasonFromBitmask.length > 0) {
     first = mediaObscuredReasonFromBitmask[0];
   } else if (tmp4) {
-    first = tmp(8743).ObscureReason.POTENTIAL_EXPLICIT_CONTENT;
+    first = tmp(8847).ObscureReason.POTENTIAL_EXPLICIT_CONTENT;
   } else {
     first = null;
     if (flag) {
-      first = tmp(8743).ObscureReason.SPOILER;
+      first = tmp(8847).ObscureReason.SPOILER;
     }
   }
   return first;
@@ -107,11 +107,11 @@ export function getObscureReasonForEmbed(embed, message, flag2, enabledContentHa
   if (mediaObscuredReasonFromBitmask.length > 0) {
     first = mediaObscuredReasonFromBitmask[0];
   } else if (isMediaScanPendingResult) {
-    first = tmp(8743).ObscureReason.POTENTIAL_EXPLICIT_CONTENT;
+    first = tmp(8847).ObscureReason.POTENTIAL_EXPLICIT_CONTENT;
   } else {
     first = null;
     if (flag2) {
-      first = tmp(8743).ObscureReason.SPOILER;
+      first = tmp(8847).ObscureReason.SPOILER;
     }
   }
   return first;
@@ -137,17 +137,17 @@ export function getObscureReasonForUnfurledMediaItem(unfurledMediaItem, enabledH
     isMediaScanPendingResult = isMediaScanPending(obj3, enabledHarmTypesBitmaskForChannelAndAuthorId);
   }
   if (mediaObscuredReasonFromBitmask.includes(ObscureMediaModels.ObscureReason.EXPLICIT_CONTENT)) {
-    EXPLICIT_CONTENT = tmp(8743).ObscureReason.EXPLICIT_CONTENT;
+    EXPLICIT_CONTENT = tmp(8847).ObscureReason.EXPLICIT_CONTENT;
   } else if (mediaObscuredReasonFromBitmask.includes(ObscureMediaModels.ObscureReason.GORE_CONTENT)) {
-    EXPLICIT_CONTENT = tmp(8743).ObscureReason.GORE_CONTENT;
+    EXPLICIT_CONTENT = tmp(8847).ObscureReason.GORE_CONTENT;
   } else if (mediaObscuredReasonFromBitmask.includes(ObscureMediaModels.ObscureReason.SELF_HARM_CONTENT)) {
-    EXPLICIT_CONTENT = tmp(8743).ObscureReason.SELF_HARM_CONTENT;
+    EXPLICIT_CONTENT = tmp(8847).ObscureReason.SELF_HARM_CONTENT;
   } else if (isMediaScanPendingResult) {
-    EXPLICIT_CONTENT = tmp(8743).ObscureReason.POTENTIAL_EXPLICIT_CONTENT;
+    EXPLICIT_CONTENT = tmp(8847).ObscureReason.POTENTIAL_EXPLICIT_CONTENT;
   } else {
     EXPLICIT_CONTENT = null;
     if (flag) {
-      EXPLICIT_CONTENT = tmp(8743).ObscureReason.SPOILER;
+      EXPLICIT_CONTENT = tmp(8847).ObscureReason.SPOILER;
     }
   }
   return EXPLICIT_CONTENT;
@@ -162,10 +162,10 @@ export function useShouldObscure(channel) {
     const canResult = null != channel && PermissionStore.can(Permissions.MANAGE_MESSAGES, tmp);
     return canResult;
   });
-  const RenderSpoilers = channel(5127).RenderSpoilers;
+  const RenderSpoilers = channel(5224).RenderSpoilers;
   const setting = RenderSpoilers.useSetting();
-  const obj2 = channel(8739);
-  const enabledHarmTypesBitmaskForChannelType = obj2.getEnabledHarmTypesBitmaskForChannelType(channel(8744).ContentHarmTypeChannel.GUILD);
+  const obj2 = channel(8843);
+  const enabledHarmTypesBitmaskForChannelType = obj2.getEnabledHarmTypesBitmaskForChannelType(channel(8848).ContentHarmTypeChannel.GUILD);
   return getForumPostShouldObscure(media, !computeGlobalSpoilerDisplayDefault(setting, stateFromStores), enabledHarmTypesBitmaskForChannelType);
 }
 export function getObscuredAlt(arg0) {

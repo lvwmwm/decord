@@ -1,8 +1,8 @@
-// Module ID: 20862
-// Function ID: 20863
+// Module ID: 20982
+// Function ID: 20983
 // Dependencies: [2]
 
-// Module 20862
+// Module 20982
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/illustrations/empty_server_settings_emoji_light-2x.png.js");

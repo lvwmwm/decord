@@ -1,12 +1,12 @@
-// Module ID: 15614
-// Function ID: 15615
+// Module ID: 15731
+// Function ID: 15732
 // Name: SteamContactSyncUtils
-// Dependencies: [1071, 2177, 2]
+// Dependencies: [1071, 2178, 2]
 // Exports: countSteamContactSyncAddableFriends, findSteamMatch, getDiscordMatchIdentity, getSteamContactSyncFocusRef, getSteamContactSyncSecondaryCompletionReason, getSteamMatchIdentity, shouldAnnounceSteamContactSyncStatus, shouldShowSteamContactSyncHeaderSkip
 
-// Module 15614 (SteamContactSyncUtils)
+// Module 15731 (SteamContactSyncUtils)
 import Constants from "Constants" /* 1071 */;
-import _modDef2177 from "module_2177" /* 2177 */;
+import _modDef2178 from "module_2178" /* 2178 */;
 import size from "module_2" /* 2 */;
 
 const RelationshipTypes = Constants.RelationshipTypes;
@@ -219,8 +219,8 @@ export function getSteamMatchIdentity(match, arg1) {
   if (null == tmp7) {
     parseZoneResult = null;
     if (null != tmp13) {
-      const obj = _modDef2177;
-      parseZoneResult = obj.parseZone(tmp13, _modDef2177.ISO_8601, true);
+      const obj = _modDef2178;
+      parseZoneResult = obj.parseZone(tmp13, _modDef2178.ISO_8601, true);
     }
   }
   let isValidResult;

@@ -1,20 +1,20 @@
-// Module ID: 19081
-// Function ID: 19082
+// Module ID: 19199
+// Function ID: 19200
 // Name: SurveyModalScreen
-// Dependencies: [19, 17, 7721, 21, 5299, 575, 6952, 18174, 7420, 5820, 7703, 5827, 1114, 5841, 2209, 5826, 2]
+// Dependencies: [19, 17, 7817, 21, 5396, 575, 7048, 18289, 7516, 5916, 7799, 5923, 1114, 5937, 2242, 5922, 2]
 // Exports: SurveyModalHeader, default
 
-// Module 19081 (SurveyModalScreen)
+// Module 19199 (SurveyModalScreen)
 import nativeDefault from "native" /* 575 */;
-import react_native from "react-native" /* 5820 */;
-import NavigatorHeader2 from "NavigatorHeader" /* 6952 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7420 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7721 */;
-import ClipboardCheckIcon2 from "ClipboardCheckIcon" /* 18174 */;
+import react_native from "react-native" /* 5916 */;
+import NavigatorHeader2 from "NavigatorHeader" /* 7048 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7516 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7817 */;
+import ClipboardCheckIcon2 from "ClipboardCheckIcon" /* 18289 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let importDefault;
@@ -26,7 +26,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroRequire;
 let tmp;
-const _modDef2209 = tmp(2209);
+const _modDef2242 = tmp(2242);
 ({ Keyboard: closure_4, ScrollView: hasOwnProperty, View: metroRequire } = react_native2);
 const ACTION_SHEET_MAX_WIDTH = ActionSheetConstants.ACTION_SHEET_MAX_WIDTH;
 ({ jsx: metroImportAll, Fragment: c9, jsxs: c10 } = Fragment);
@@ -108,17 +108,17 @@ export default function SurveyModalScreen(arg0) {
   if (null == question) {
     obj5.style = tmp3.successIcon;
     const obj6 = { size: "md", color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE };
-    const CheckmarkSmallIcon = ref(7703).CheckmarkSmallIcon;
+    const CheckmarkSmallIcon = ref(7799).CheckmarkSmallIcon;
     obj5.children = closure_8(CheckmarkSmallIcon, obj6);
     const items2 = [closure_8(closure_6, obj5), , , ];
     const obj7 = { ref, variant: "heading-lg/semibold", children: intl2.string(ref(1114).t.kZbFIO) };
-    const Heading = ref(5827).Heading;
+    const Heading = ref(5923).Heading;
     intl2 = ref(1114).intl;
     items2[1] = closure_8(Heading, obj7);
     const obj8 = { variant: "body-md/normal", color: "text-subtle", style: tmp3.thanksBody, children: thanksBody };
-    items2[2] = closure_8(ref(5827).Text, obj8);
+    items2[2] = closure_8(ref(5923).Text, obj8);
     const obj9 = { text: intl3.string(ref(1114).t.cpT0Cq), variant: "secondary", onPress: onClose };
-    const Button = ref(5841).Button;
+    const Button = ref(5937).Button;
     intl3 = ref(1114).intl;
     items2[3] = closure_8(Button, obj9);
     obj4.children = items2;
@@ -126,8 +126,8 @@ export default function SurveyModalScreen(arg0) {
     tmp14 = obj4;
   } else {
     obj5.style = tmp3.progress;
-    const obj10 = { variant: "body-sm/medium", color: "text-subtle", children: intl.format(_modDef2209.oVt9CC, obj11) };
-    const Text = ref(5827).Text;
+    const obj10 = { variant: "body-sm/medium", color: "text-subtle", children: intl.format(_modDef2242.oVt9CC, obj11) };
+    const Text = ref(5923).Text;
     intl = ref(1114).intl;
     obj11 = { step: question };
     const items3 = [closure_8(Text, obj10), ];
@@ -147,7 +147,7 @@ export default function SurveyModalScreen(arg0) {
     if (null != footer) {
       const obj14 = { style: tmp3.footer, children: closure_8(Stack, obj15) };
       obj15 = { direction: "horizontal", spacing: nativeDefault.space.PX_8, style: tmp3.actions, children: footer };
-      Stack = tmp13(5826).Stack;
+      Stack = tmp13(5922).Stack;
       tmp9Result = tmp9(tmp8, obj14);
     }
   }

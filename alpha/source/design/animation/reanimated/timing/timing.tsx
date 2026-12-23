@@ -1,13 +1,13 @@
-// Module ID: 5853
-// Function ID: 5854
+// Module ID: 5949
+// Function ID: 5950
 // Name: timing/timing
-// Dependencies: [5839, 1661, 5840, 2]
+// Dependencies: [5935, 1662, 5936, 2]
 // Exports: withTiming
 
-// Module 5853 (timing/timing)
-import _mod1661 from "module_1661" /* 1661 */;
-import ReanimatedConstants from "ReanimatedConstants" /* 5839 */;
-import reanimated_AccessibilityPreferencesSharedValue from "reanimated/AccessibilityPreferencesSharedValue" /* 5840 */;
+// Module 5949 (timing/timing)
+import _mod1662 from "module_1662" /* 1662 */;
+import ReanimatedConstants from "ReanimatedConstants" /* 5935 */;
+import reanimated_AccessibilityPreferencesSharedValue from "reanimated/AccessibilityPreferencesSharedValue" /* 5936 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
@@ -17,11 +17,11 @@ let tmp5;
 let tmp6;
 const CONFIG_NEVER_ANIMATE_TIMING = ReanimatedConstants.CONFIG_NEVER_ANIMATE_TIMING;
 const items = [{ code: "(function withTiming_timingTsx1(toValue,config,shouldAnimate='respect-motion-settings',callback){let[accessibilityPreferencesSharedValue,CONFIG_NEVER_ANIMATE_TIMING,REDUCE_MOTION_NEVER,REAwithTiming]=this.__closure;const reducedMotionEnabled=accessibilityPreferencesSharedValue.get().reduceMotion;const animate=shouldAnimate==='animate-always'||shouldAnimate==='respect-motion-settings'&&!reducedMotionEnabled;const configForRea=!animate?CONFIG_NEVER_ANIMATE_TIMING:shouldAnimate==='animate-always'?{...(config!==null&&config!==void 0?config:{}),reduceMotion:REDUCE_MOTION_NEVER}:config;return REAwithTiming(toValue,configForRea,callback);})" }, , , , ];
-const Never = _mod1661.ReduceMotion.Never;
+const Never = _mod1662.ReduceMotion.Never;
 items[1] = reanimated_AccessibilityPreferencesSharedValue.accessibilityPreferencesSharedValue;
 items[2] = CONFIG_NEVER_ANIMATE_TIMING;
 items[3] = Never;
-items[4] = _mod1661.withTiming;
+items[4] = _mod1662.withTiming;
 let c0;
 let c1;
 let c2;

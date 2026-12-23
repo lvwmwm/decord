@@ -1,55 +1,71 @@
-// Module ID: 21019
-// Function ID: 21020
+// Module ID: 21140
+// Function ID: 21141
 // Name: GameOrganizationSection
-// Dependencies: [19, 21, 5299, 5826, 575, 5827, 8173, 12309, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 5922, 5923, 12422, 7029, 2]
 // Exports: default
 
-// Module 21019 (GameOrganizationSection)
+// Module 21140 (GameOrganizationSection)
+import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5826 */;
-import Text_Text from "Text/Text" /* 5827 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import Text_Text from "Text/Text" /* 5923 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
-import size from "module_2" /* 2 */;
+import createStyles from "createStyles" /* 5396 */;
+import size_mod from "module_2" /* 2 */;
 
-let c3;
 let closure_4;
-let tmp3;
-let tmp5;
-const IconButton2 = tmp3(8173);
-const AssetRegistryDefault = tmp5(12309);
-({ jsx: c3, jsxs: closure_4 } = Fragment);
-let closure_5 = createStyles.createStyles({ headerText: { flex: 1 } });
+let hasOwnProperty;
+let size;
+const View = react_native.View;
+({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
+let obj = { headerText: { flex: 1 }, chevron: size };
+size = { width: nativeDefault.space.PX_32, height: nativeDefault.space.PX_32, alignItems: "center", justifyContent: "center", flexShrink: 0 };
+let closure_6 = createStyles.createStyles(obj);
+size = size_mod;
 const result = size.fileFinishedImporting("modules/game_organizations/native/GameOrganizationSection.tsx");
 
-export default function GameOrganizationSection(arg0) {
-  let children;
+export default function GameOrganizationSection(children) {
+  let ChevronLargeRightIcon;
   let description;
   let items;
   let items1;
   let items2;
+  let obj4;
   let onPress;
   let title;
-  ({ title, onPress } = arg0);
-  ({ description, children } = arg0);
-  const obj = { spacing: nativeDefault.space.PX_24, children: items2 };
-  const tmp = closure_5();
+  ({ title, description, onPress } = children);
+  children = children.children;
+  const tmp = closure_6();
+  const obj = { direction: "horizontal", align: "center", spacing: nativeDefault.space.PX_16, children: items1 };
   const Stack = Stack_Stack.Stack;
-  const obj2 = { direction: "horizontal", align: "center", spacing: nativeDefault.space.PX_16, children: items1 };
+  const obj2 = { spacing: nativeDefault.space.PX_4, style: tmp.headerText, children: items };
   const Stack2 = Stack_Stack.Stack;
-  const obj3 = { spacing: nativeDefault.space.PX_4, style: tmp.headerText, children: items };
-  const Stack3 = Stack_Stack.Stack;
-  items = [_false(Text_Text.Text, { variant: "body-md/semibold", color: "text-strong", accessibilityRole: "header", children: title }), _false(Text_Text.Text, { variant: "body-sm/normal", color: "text-subtle", children: description })];
-  items1 = [React3(Stack3, obj3), ];
+  let str;
+  const Text = Text_Text.Text;
+  if (null == onPress) {
+    str = "header";
+  }
+  items = [React3(Text, { variant: "body-md/semibold", color: "text-strong", accessibilityRole: str, children: title }), React3(Text_Text.Text, { variant: "body-sm/normal", color: "text-subtle", children: description })];
+  items1 = [hasOwnProperty(Stack2, obj2), ];
   let tmp6Result = null;
-  const tmp6 = _false;
   if (null != onPress) {
-    const obj4 = { icon: AssetRegistryDefault, accessibilityLabel: title, variant: "tertiary", size: "sm", onPress };
-    const IconButton = IconButton2.IconButton;
-    tmp6Result = tmp6(IconButton, obj4);
+    const obj3 = { style: tmp.chevron, accessible: false, importantForAccessibility: "no-hide-descendants", children: React3(ChevronLargeRightIcon, obj4) };
+    obj4 = { size: "sm", color: nativeDefault.colors.ICON_DEFAULT, accessible: false };
+    ChevronLargeRightIcon = tmp3(12422).ChevronLargeRightIcon;
+    tmp6Result = tmp6(View, obj3);
   }
   items1[1] = tmp6Result;
-  items2 = [React3(Stack2, obj2), children];
-  return React3(Stack, obj);
+  const tmp2Result = hasOwnProperty(Stack, obj);
+  const obj5 = { spacing: nativeDefault.space.PX_24, children: items2 };
+  const Stack3 = tmp3(5922).Stack;
+  let tmp6Result2 = tmp2Result;
+  if (null != onPress) {
+    const _HermesInternal = HermesInternal;
+    const obj6 = { onPress, accessibilityRole: "button", accessibilityLabel: "" + title + ", " + description, children: tmp2Result };
+    const PressableOpacity = tmp3(7029).PressableOpacity;
+    tmp6Result2 = tmp6(PressableOpacity, obj6);
+  }
+  items2 = [tmp6Result2, children];
+  return hasOwnProperty(Stack3, obj5);
 };

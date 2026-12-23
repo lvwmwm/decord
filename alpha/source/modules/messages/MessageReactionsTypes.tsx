@@ -1,9 +1,9 @@
-// Module ID: 8530
-// Function ID: 8531
+// Module ID: 8628
+// Function ID: 8629
 // Name: MessageReactionsTypes
 // Dependencies: [2]
 
-// Module 8530 (MessageReactionsTypes)
+// Module 8628 (MessageReactionsTypes)
 import size from "module_2" /* 2 */;
 
 const obj = { NORMAL: 0, [0]: "NORMAL", BURST: 1, [1]: "BURST", VOTE: 2, [2]: "VOTE", SOUND: 3, [3]: "SOUND" };

@@ -1,9 +1,9 @@
-// Module ID: 16239
-// Function ID: 16240
+// Module ID: 16363
+// Function ID: 16364
 // Name: ApplicationWidgetConstants
 // Dependencies: [2]
 
-// Module 16239 (ApplicationWidgetConstants)
+// Module 16363 (ApplicationWidgetConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationWidgetConstants.tsx");

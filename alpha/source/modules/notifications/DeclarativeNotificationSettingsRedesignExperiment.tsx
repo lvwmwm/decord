@@ -1,11 +1,11 @@
-// Module ID: 15953
-// Function ID: 15954
+// Module ID: 16070
+// Function ID: 16071
 // Name: DeclarativeNotificationSettingsRedesignExperiment
-// Dependencies: [1455, 2]
+// Dependencies: [1456, 2]
 // Exports: isDeclarativeNotificationSettingsRedesignEnabled, useIsDeclarativeNotificationSettingsRedesignEnabled
 
-// Module 15953 (DeclarativeNotificationSettingsRedesignExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 16070 (DeclarativeNotificationSettingsRedesignExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-09-declarative-notification-settings-redesign", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

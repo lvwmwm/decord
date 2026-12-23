@@ -1,14 +1,14 @@
-// Module ID: 1397
-// Function ID: 1398
+// Module ID: 1398
+// Function ID: 1399
 // Name: PerksStateUtils
-// Dependencies: [32, 1398, 1399, 1083, 1404, 2]
+// Dependencies: [32, 1399, 1400, 1083, 1405, 2]
 // Exports: getPerkConfig, hasPerk, hasUnrestrictedPerk, parseServerPerks
 
-// Module 1397 (PerksStateUtils)
+// Module 1398 (PerksStateUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import types from "types" /* 1398 */;
-import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1399 */;
-import user from "user" /* 1404 */;
+import types from "types" /* 1399 */;
+import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1400 */;
+import user from "user" /* 1405 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

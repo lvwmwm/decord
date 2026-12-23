@@ -1,17 +1,17 @@
-// Module ID: 5480
-// Function ID: 5481
+// Module ID: 5577
+// Function ID: 5578
 // Name: FramesStore
-// Dependencies: [5481, 5483, 1082, 5484, 1383, 504, 5487, 5488, 572, 2]
+// Dependencies: [5578, 5580, 1082, 5581, 1384, 504, 5584, 5585, 572, 2]
 
-// Module 5480 (FramesStore)
+// Module 5577 (FramesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5483 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5484 */;
-import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5487 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5488 */;
-import FramesConstants from "FramesConstants" /* 5481 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5580 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5581 */;
+import EmbeddedAppTypes from "EmbeddedAppTypes" /* 5584 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5585 */;
+import FramesConstants from "FramesConstants" /* 5578 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -156,7 +156,7 @@ let obj = {
         if (null != tmp5) {
           tmp6 = tmp5;
           if (null != launch.path) {
-            const tmp3Result = tmp3(1383);
+            const tmp3Result = tmp3(1384);
             const str = tmp3Result.toURLSafe(launch.path, tmp5);
             let str1;
             if (str != null) {

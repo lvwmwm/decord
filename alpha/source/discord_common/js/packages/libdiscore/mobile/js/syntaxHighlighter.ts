@@ -1,11 +1,11 @@
-// Module ID: 8647
-// Function ID: 8648
+// Module ID: 8745
+// Function ID: 8746
 // Name: syntaxHighlighter
-// Dependencies: [1370, 2]
+// Dependencies: [1371, 2]
 // Exports: hasCodeHighlighter, highlightCode, highlightCodeAsync, loadGrammarPack, needsGrammarPack
 
-// Module 8647 (syntaxHighlighter)
-import global_types from "global_types" /* 1370 */;
+// Module 8745 (syntaxHighlighter)
+import global_types from "global_types" /* 1371 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/libdiscore/mobile/js/syntaxHighlighter.ts");

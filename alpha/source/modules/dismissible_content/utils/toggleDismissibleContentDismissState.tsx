@@ -1,18 +1,18 @@
-// Module ID: 18131
-// Function ID: 18132
+// Module ID: 18246
+// Function ID: 18247
 // Name: toggleDismissibleContentDismissState
-// Dependencies: [19, 5669, 10899, 5149, 5136, 5132, 11, 504, 7830, 1088, 5142, 2]
+// Dependencies: [19, 5765, 11012, 5246, 5233, 5229, 11, 504, 7928, 1088, 5239, 2]
 // Exports: default
 
-// Module 18131 (toggleDismissibleContentDismissState)
+// Module 18246 (toggleDismissibleContentDismissState)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react from "react" /* 19 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5132 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5136 */;
-import DismissibleContentTypes from "DismissibleContentTypes" /* 5142 */;
-import VersionedDismissibleContentUtils from "VersionedDismissibleContentUtils" /* 5149 */;
-import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 10899 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5229 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5233 */;
+import DismissibleContentTypes from "DismissibleContentTypes" /* 5239 */;
+import VersionedDismissibleContentUtils from "VersionedDismissibleContentUtils" /* 5246 */;
+import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 11012 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -86,7 +86,7 @@ export default function useToggleDismissibleContentDismissState(APP_LAUNCHER_ONB
             const fromTimestamp2 = SnowflakeUtilsDefault.fromTimestamp;
             SnowflakeUtilsDefault;
             const timestamp = Date.now();
-            const result5 = addSnowflakeBoundDismissedContent(tmp3, fromTimestamp2(timestamp + tmp(5136).SNOWFLAKE_BOUND_DISMISSIBLE_CONTENT_DURATION_MS), nextNumTimesDismissed1);
+            const result5 = addSnowflakeBoundDismissedContent(tmp3, fromTimestamp2(timestamp + tmp(5233).SNOWFLAKE_BOUND_DISMISSIBLE_CONTENT_DURATION_MS), nextNumTimesDismissed1);
             flag9 = true;
           }
           flag = flag9;
@@ -200,7 +200,7 @@ export default function useToggleDismissibleContentDismissState(APP_LAUNCHER_ONB
                       const fromTimestamp = SnowflakeUtilsDefault.fromTimestamp;
                       SnowflakeUtilsDefault;
                       const timestamp1 = Date.now();
-                      const result17 = UNSAFE_addSnowflakeBoundGuildDismissedContent(tmp3, fromTimestamp(timestamp1 + tmp(5136).SNOWFLAKE_BOUND_DISMISSIBLE_CONTENT_DURATION_MS), tmp10, num2);
+                      const result17 = UNSAFE_addSnowflakeBoundGuildDismissedContent(tmp3, fromTimestamp(timestamp1 + tmp(5233).SNOWFLAKE_BOUND_DISMISSIBLE_CONTENT_DURATION_MS), tmp10, num2);
                       flag3 = true;
                     }
                     flag2 = flag3;

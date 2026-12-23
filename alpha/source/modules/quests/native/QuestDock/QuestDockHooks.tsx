@@ -1,52 +1,57 @@
-// Module ID: 17547
-// Function ID: 17548
+// Module ID: 17662
+// Function ID: 17663
 // Name: QuestDockHooks
-// Dependencies: [32, 19, 17548, 6173, 17550, 504, 17551, 17554, 12028, 17552, 17556, 1661, 10031, 1714, 17549, 1088, 6176, 9953, 9817, 9919, 17558, 9829, 5736, 17559, 2127, 5820, 1502, 9928, 9182, 5818, 575, 2]
+// Dependencies: [32, 19, 17663, 6269, 17665, 504, 17666, 17669, 12142, 17667, 17671, 1662, 10145, 1715, 17664, 1088, 6272, 10067, 9931, 10033, 17673, 9943, 5832, 17674, 2128, 5916, 1503, 10042, 9296, 5914, 575, 2]
 // Exports: useActionSheetPressHandlerWithFocus, useBountyPreviewImageUrl, useIsQuestDockExpanded, useQuestDockAppThemedBackgroundColor, useQuestDockDismissalReset, useQuestDockExpandHandler, useQuestDockExternalOffset, useQuestDockModeAnimatedReaction
 
-// Module 17547 (QuestDockHooks)
+// Module 17662 (QuestDockHooks)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import useToken from "useToken" /* 5818 */;
-import react_native from "react-native" /* 5820 */;
-import QuestTypes from "QuestTypes" /* 6176 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9182 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9817 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9919 */;
-import AssetUtils from "AssetUtils" /* 9928 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 12028 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17551 */;
-import useYouBarMargins from "useYouBarMargins" /* 17552 */;
-import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 17554 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17556 */;
-import AdCreativeUtils from "AdCreativeUtils" /* 17558 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import useToken from "useToken" /* 5914 */;
+import react_native from "react-native" /* 5916 */;
+import QuestTypes from "QuestTypes" /* 6272 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9296 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9931 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9943 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10033 */;
+import AssetUtils from "AssetUtils" /* 10042 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 12142 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17666 */;
+import useYouBarMargins from "useYouBarMargins" /* 17667 */;
+import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 17669 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17671 */;
+import AdCreativeUtils from "AdCreativeUtils" /* 17673 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17548 */;
-import QuestConstants from "QuestConstants" /* 6173 */;
-import QuestDockConstants from "QuestDockConstants" /* 17550 */;
+import QuestDockStore from "QuestDockStore" /* 17663 */;
+import QuestConstants from "QuestConstants" /* 6269 */;
+import QuestDockConstants from "QuestDockConstants" /* 17665 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, maxHeight, merged1, merged2, minHeight, num, num2, num3, obj1, obj5, restingQuestDockMode1, restingQuestDockMode2, result1, result2, result3, set, set2, set2Result, set3, set3Result, tmp32, tmp35, tmp35Result, tmp36, tmp39, tmp4, tmp40, tmp41, tmp6, tmp7;
+let _require, maxHeight, merged1, merged2, minHeight, num, num2, num3, obj1, obj5, restingQuestDockMode1, restingQuestDockMode2, result1, result2, result3, set, set2, set2Result, set3, set3Result, tmp35, tmp35Result, tmp36, tmp40, tmp41, tmp43, tmp44, tmp45, tmp6, tmp7;
 
+let QuestDockMode;
 let c10;
 let c9;
 let closure_12;
+let closure_14;
+let closure_15;
+let closure_16;
+let closure_17;
+let closure_18;
 let map1;
 let metroImportAll;
-let metroImportDefault;
 let metroRequire;
 let tmp;
 let unpackModuleId;
-const _mod1714 = tmp(1714);
-const cheapWorkletShallowEqual = tmp(10031);
-const QuestDockUtils = tmp(17549);
+const _mod1715 = tmp(1715);
+const cheapWorkletShallowEqual = tmp(10145);
+const QuestDockUtils = tmp(17664);
 function useActionSheetPressHandler(bountyCreative, stack, arg2) {
   let creative;
   _require = bountyCreative;
@@ -78,13 +83,14 @@ function useActionSheetPressHandler(bountyCreative, stack, arg2) {
     captureAdUserAction(obj);
     const obj3 = ActionSheetActionCreatorsDefault;
     const obj4 = { creative, impressionId: questImpressionId, onClose, onNavigateAway };
-    obj3.openLazy(asyncRequire(17559, dependencyMap.paths), "QuestDockContextMenuActionSheet", obj4, stack);
+    obj3.openLazy(asyncRequire(17674, dependencyMap.paths), "QuestDockContextMenuActionSheet", obj4, stack);
   }, items);
 }
-({ DEFAULT_PORTRAIT_ASPECT_RATIO: metroRequire, QuestDockMode: metroImportDefault } = QuestConstants);
+({ DEFAULT_PORTRAIT_ASPECT_RATIO: metroRequire, QuestDockMode } = QuestConstants);
 ({ QUEST_DOCK_CLOSED_HEIGHT: metroImportAll, QUEST_DOCK_COLLAPSED_HEIGHT: c9, QUEST_DOCK_EXTERNAL_OFFSET_CLOSED: c10, QUEST_DOCK_EXTERNAL_OFFSET_COLLAPSED_WITH_YOU_BAR: unpackModuleId, QUEST_DOCK_EXTERNAL_OFFSET_EXPANDED_WITH_YOU_BAR: closure_12, QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED: map1 } = QuestDockConstants);
-let closure_14 = { code: "(function QuestDockHooksTsx1(){let[restingQuestDockMode,minExpandedContentHeight,windowDimensions,safeArea,youBarHorizontalMargin]=this.__closure;return{restingQuestDockMode:restingQuestDockMode.get(),minExpandedContentHeight:minExpandedContentHeight.get(),windowWidth:windowDimensions.get().width,windowHeight:windowDimensions.get().height,safeArea:safeArea.get(),youBarHorizontalMargin:youBarHorizontalMargin};})" };
-let closure_15 = { code: "(function QuestDockHooksTsx2(props,previous){let[cheapWorkletShallowEqual,QuestDockMode,scheduleOnRN,setRestingQuestDockMode,questDockWrapperSpecs,getQuestDockCollapsedWidth,youBarHorizontalMargin,QUEST_DOCK_COLLAPSED_HEIGHT,activeQuestDockMode,getQuestDockClosedWidth,QUEST_DOCK_CLOSED_HEIGHT,getQuestDockExpandedHeightLimits,youBarHeight,QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED,getQuestDockExpandedWidth]=this.__closure;var _previous$restingQues;if(cheapWorkletShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const{restingQuestDockMode:restingQuestDockMode,minExpandedContentHeight:minExpandedContentHeight,windowWidth:windowWidth,windowHeight:windowHeight,safeArea:safeArea}=props;switch(restingQuestDockMode){case QuestDockMode.RESET_TO_PREVIOUS:if((previous===null||previous===void 0?void 0:previous.restingQuestDockMode)===QuestDockMode.RESET_TO_PREVIOUS)return;scheduleOnRN(setRestingQuestDockMode,(_previous$restingQues=previous===null||previous===void 0?void 0:previous.restingQuestDockMode)!==null&&_previous$restingQues!==void 0?_previous$restingQues:QuestDockMode.COLLAPSED);return;case QuestDockMode.COLLAPSED:questDockWrapperSpecs.set({...questDockWrapperSpecs.get(),x:0,y:0,width:getQuestDockCollapsedWidth(windowWidth,safeArea.left,safeArea.right,youBarHorizontalMargin),height:QUEST_DOCK_COLLAPSED_HEIGHT});activeQuestDockMode.set(QuestDockMode.COLLAPSED);break;case QuestDockMode.CLOSED:case QuestDockMode.SOFT_DISMISSED:questDockWrapperSpecs.set({...questDockWrapperSpecs.get(),x:0,y:0,width:getQuestDockClosedWidth(windowWidth,safeArea.left,safeArea.right,youBarHorizontalMargin),height:QUEST_DOCK_CLOSED_HEIGHT});activeQuestDockMode.set(restingQuestDockMode);break;case QuestDockMode.EXPANDED:const minContentHeight=minExpandedContentHeight;const{minHeight:minHeight,maxHeight:maxHeight}=getQuestDockExpandedHeightLimits(windowHeight,safeArea.top,minContentHeight);const heightMidpoint=(maxHeight+minHeight)/2;let height;if(questDockWrapperSpecs.get().height<=QUEST_DOCK_COLLAPSED_HEIGHT){height=maxHeight;}else if(previous!=null&&questDockWrapperSpecs.get().height===getQuestDockExpandedHeightLimits(previous.windowHeight,previous.safeArea.top,minContentHeight).maxHeight){height=maxHeight;}else if(questDockWrapperSpecs.get().height>=heightMidpoint){height=maxHeight;}else{height=maxHeight;}questDockWrapperSpecs.set({...questDockWrapperSpecs.get(),x:0,y:youBarHeight>0?youBarHeight:QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED,width:getQuestDockExpandedWidth(windowWidth,safeArea.left,safeArea.right),height:height});activeQuestDockMode.set(QuestDockMode.EXPANDED);break;}})" };
+({ CLOSED: closure_14, COLLAPSED: closure_15, EXPANDED: closure_16, RESET_TO_PREVIOUS: closure_17, SOFT_DISMISSED: closure_18 } = QuestDockMode);
+let closure_19 = { code: "(function QuestDockHooksTsx1(){let[restingQuestDockMode,minExpandedContentHeight,windowDimensions,safeArea,youBarHorizontalMargin]=this.__closure;return{restingQuestDockMode:restingQuestDockMode.get(),minExpandedContentHeight:minExpandedContentHeight.get(),windowWidth:windowDimensions.get().width,windowHeight:windowDimensions.get().height,safeArea:safeArea.get(),youBarHorizontalMargin:youBarHorizontalMargin};})" };
+let closure_20 = { code: "(function QuestDockHooksTsx2(props,previous){let[cheapWorkletShallowEqual,QUEST_DOCK_MODE_RESET_TO_PREVIOUS,scheduleOnRN,setRestingQuestDockMode,QUEST_DOCK_MODE_COLLAPSED,questDockWrapperSpecs,getQuestDockCollapsedWidth,youBarHorizontalMargin,QUEST_DOCK_COLLAPSED_HEIGHT,activeQuestDockMode,QUEST_DOCK_MODE_CLOSED,QUEST_DOCK_MODE_SOFT_DISMISSED,getQuestDockClosedWidth,QUEST_DOCK_CLOSED_HEIGHT,QUEST_DOCK_MODE_EXPANDED,getQuestDockExpandedHeightLimits,youBarHeight,QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED,getQuestDockExpandedWidth]=this.__closure;var _previous$restingQues;if(cheapWorkletShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const{restingQuestDockMode:restingQuestDockMode,minExpandedContentHeight:minExpandedContentHeight,windowWidth:windowWidth,windowHeight:windowHeight,safeArea:safeArea}=props;switch(restingQuestDockMode){case QUEST_DOCK_MODE_RESET_TO_PREVIOUS:if((previous===null||previous===void 0?void 0:previous.restingQuestDockMode)===QUEST_DOCK_MODE_RESET_TO_PREVIOUS)return;scheduleOnRN(setRestingQuestDockMode,(_previous$restingQues=previous===null||previous===void 0?void 0:previous.restingQuestDockMode)!==null&&_previous$restingQues!==void 0?_previous$restingQues:QUEST_DOCK_MODE_COLLAPSED);return;case QUEST_DOCK_MODE_COLLAPSED:questDockWrapperSpecs.set({...questDockWrapperSpecs.get(),x:0,y:0,width:getQuestDockCollapsedWidth(windowWidth,safeArea.left,safeArea.right,youBarHorizontalMargin),height:QUEST_DOCK_COLLAPSED_HEIGHT});activeQuestDockMode.set(QUEST_DOCK_MODE_COLLAPSED);break;case QUEST_DOCK_MODE_CLOSED:case QUEST_DOCK_MODE_SOFT_DISMISSED:questDockWrapperSpecs.set({...questDockWrapperSpecs.get(),x:0,y:0,width:getQuestDockClosedWidth(windowWidth,safeArea.left,safeArea.right,youBarHorizontalMargin),height:QUEST_DOCK_CLOSED_HEIGHT});activeQuestDockMode.set(restingQuestDockMode);break;case QUEST_DOCK_MODE_EXPANDED:const minContentHeight=minExpandedContentHeight;const{minHeight:minHeight,maxHeight:maxHeight}=getQuestDockExpandedHeightLimits(windowHeight,safeArea.top,minContentHeight);const heightMidpoint=(maxHeight+minHeight)/2;let height;if(questDockWrapperSpecs.get().height<=QUEST_DOCK_COLLAPSED_HEIGHT){height=maxHeight;}else if(previous!=null&&questDockWrapperSpecs.get().height===getQuestDockExpandedHeightLimits(previous.windowHeight,previous.safeArea.top,minContentHeight).maxHeight){height=maxHeight;}else if(questDockWrapperSpecs.get().height>=heightMidpoint){height=maxHeight;}else{height=maxHeight;}questDockWrapperSpecs.set({...questDockWrapperSpecs.get(),x:0,y:youBarHeight>0?youBarHeight:QUEST_DOCK_VERTICAL_EDGE_GUTTER_EXPANDED,width:getQuestDockExpandedWidth(windowWidth,safeArea.left,safeArea.right),height:height});activeQuestDockMode.set(QUEST_DOCK_MODE_EXPANDED);break;}})" };
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockHooks.tsx");
 
@@ -121,6 +127,10 @@ export function useQuestDockModeAnimatedReaction() {
   let tmp28;
   let tmp29;
   let tmp30;
+  let tmp31;
+  let tmp32;
+  let tmp33;
+  let tmp34;
   let tmp9;
   let windowDimensions;
   let tmp = require;
@@ -134,14 +144,14 @@ export function useQuestDockModeAnimatedReaction() {
   youBarHorizontalMargin = obj.useYouBarHorizontalMargin();
   let obj2 = useYouBarTotalHeight;
   const youBarTotalHeight = obj2.useYouBarTotalHeight();
-  const items = [closure_14, restingQuestDockMode, minExpandedContentHeight, windowDimensions, tmp5, youBarHorizontalMargin];
+  const items = [closure_19, restingQuestDockMode, minExpandedContentHeight, windowDimensions, tmp5, youBarHorizontalMargin];
   let c0;
   let c1;
   let c2;
   let c3;
   let c4;
   [tmp9, tmp10, tmp11, tmp12, tmp13, tmp14] = items;
-  const tmp8 = _mod1661;
+  const tmp8 = _mod1662;
   class QuestDockHooksTsx1 {
     constructor() {
       obj = { restingQuestDockMode: closure_0.get(), minExpandedContentHeight: closure_1.get(), windowWidth: closure_2.get().width, windowHeight: closure_2.get().height, safeArea: closure_3.get(), youBarHorizontalMargin: closure_4 };
@@ -152,23 +162,27 @@ export function useQuestDockModeAnimatedReaction() {
   QuestDockHooksTsx1.__closure = items1;
   QuestDockHooksTsx1.__workletHash = 11315308449480;
   QuestDockHooksTsx1.__initData = tmp9;
-  const items2 = [closure_15, , , , , , , , , , , , , , , ];
+  const items2 = [closure_20, , , , , , , , , , , , , , , , , , , ];
   const useAnimatedReaction = tmp8.useAnimatedReaction;
   items2[1] = cheapWorkletShallowEqual.cheapWorkletShallowEqual;
-  items2[2] = metroImportDefault;
-  items2[3] = _mod1714.scheduleOnRN;
+  items2[2] = authStore4;
+  items2[3] = _mod1715.scheduleOnRN;
   items2[4] = setRestingQuestDockMode;
-  items2[5] = questDockWrapperSpecs;
-  items2[6] = QuestDockUtils.getQuestDockCollapsedWidth;
-  items2[7] = youBarHorizontalMargin;
-  items2[8] = React4;
-  items2[9] = activeQuestDockMode;
-  items2[10] = QuestDockUtils.getQuestDockClosedWidth;
-  items2[11] = metroImportAll;
-  items2[12] = QuestDockUtils.getQuestDockExpandedHeightLimits;
-  items2[13] = youBarTotalHeight;
-  items2[14] = map1;
-  items2[15] = QuestDockUtils.getQuestDockExpandedWidth;
+  items2[5] = closure_15;
+  items2[6] = questDockWrapperSpecs;
+  items2[7] = QuestDockUtils.getQuestDockCollapsedWidth;
+  items2[8] = youBarHorizontalMargin;
+  items2[9] = React4;
+  items2[10] = activeQuestDockMode;
+  items2[11] = gesture;
+  items2[12] = closure_18;
+  items2[13] = QuestDockUtils.getQuestDockClosedWidth;
+  items2[14] = metroImportAll;
+  items2[15] = authStore3;
+  items2[16] = QuestDockUtils.getQuestDockExpandedHeightLimits;
+  items2[17] = youBarTotalHeight;
+  items2[18] = map1;
+  items2[19] = QuestDockUtils.getQuestDockExpandedWidth;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -184,20 +198,23 @@ export function useQuestDockModeAnimatedReaction() {
   let c12;
   let c13;
   let c14;
-  [tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30] = items2;
+  let c15;
+  let c16;
+  let c17;
+  let c18;
+  [tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34] = items2;
   class QuestDockHooksTsx2 {
     constructor(arg0, arg1) {
       tmp2 = arg1;
       tmp = closure_0;
       if (!tmp(arg0, tmp2)) {
         ({ restingQuestDockMode, minExpandedContentHeight, windowWidth, safeArea } = arg0);
-        tmp4 = closure_1;
-        if (closure_1.RESET_TO_PREVIOUS === restingQuestDockMode) {
+        if (closure_1 === restingQuestDockMode) {
           restingQuestDockMode1 = undefined;
           if (arg1 != null) {
             restingQuestDockMode1 = arg1.restingQuestDockMode;
           }
-          if (restingQuestDockMode1 === tmp4.RESET_TO_PREVIOUS) {
+          if (restingQuestDockMode1 === tmp4) {
             return;
           } else {
             restingQuestDockMode2 = undefined;
@@ -207,44 +224,46 @@ export function useQuestDockModeAnimatedReaction() {
               restingQuestDockMode2 = arg1.restingQuestDockMode;
             }
             if (restingQuestDockMode2 == null) {
-              restingQuestDockMode2 = tmp4.COLLAPSED;
+              restingQuestDockMode2 = closure_4;
             }
             tmp35Result = tmp35(tmp36, restingQuestDockMode2);
             return;
           }
-        } else if (tmp4.COLLAPSED === restingQuestDockMode) {
-          tmp24 = closure_4;
+        } else if (closure_4 === restingQuestDockMode) {
+          tmp24 = closure_5;
           obj1 = {};
-          set3 = closure_4.set;
+          set3 = closure_5.set;
           tmp25 = obj1;
-          merged = Object.assign(closure_4.get());
+          merged = Object.assign(closure_5.get());
           num3 = 0;
           obj1.x = 0;
           obj1.y = 0;
-          tmp27 = closure_5;
-          tmp28 = closure_6;
+          tmp27 = closure_6;
+          tmp28 = closure_7;
           tmp29 = windowWidth;
-          obj1.width = closure_5(windowWidth, safeArea.left, safeArea.right, closure_6);
-          tmp30 = closure_7;
-          obj1.height = closure_7;
+          obj1.width = closure_6(windowWidth, safeArea.left, safeArea.right, closure_7);
+          tmp30 = closure_8;
+          obj1.height = closure_8;
           set3Result = set3(obj1);
-          tmp32 = closure_8;
-          result = closure_8.set(tmp4.COLLAPSED);
+          tmp32 = closure_9;
+          result = closure_9.set(tmp39);
         } else {
-          if (tmp4.CLOSED !== restingQuestDockMode) {
-            if (tmp4.SOFT_DISMISSED !== restingQuestDockMode) {
-              if (tmp4.EXPANDED === restingQuestDockMode) {
-                tmp39 = closure_11;
-                tmp40 = closure_11(tmp3, safeArea.top, minExpandedContentHeight);
-                minHeight = tmp40.minHeight;
-                obj4 = closure_4;
-                maxHeight = tmp40.maxHeight;
-                tmp41 = closure_7;
-                tmp6 = closure_4.get().height <= closure_7;
+          tmp40 = closure_10;
+          if (closure_10 !== restingQuestDockMode) {
+            tmp41 = closure_11;
+            if (closure_11 !== restingQuestDockMode) {
+              if (closure_14 === restingQuestDockMode) {
+                tmp43 = closure_15;
+                tmp44 = closure_15(tmp3, safeArea.top, minExpandedContentHeight);
+                minHeight = tmp44.minHeight;
+                obj4 = closure_5;
+                maxHeight = tmp44.maxHeight;
+                tmp45 = closure_8;
+                tmp6 = closure_5.get().height <= closure_8;
                 if (!tmp6) {
                   tmp5 = null != arg1;
                   if (tmp5) {
-                    tmp5 = obj4.get().height === tmp39(arg1.windowHeight, arg1.safeArea.top, minExpandedContentHeight).maxHeight;
+                    tmp5 = obj4.get().height === tmp43(arg1.windowHeight, arg1.safeArea.top, minExpandedContentHeight).maxHeight;
                   }
                   tmp6 = tmp5;
                 }
@@ -257,45 +276,45 @@ export function useQuestDockModeAnimatedReaction() {
                 merged1 = Object.assign(obj4.get());
                 num = 0;
                 obj.x = 0;
-                tmp9 = closure_12;
-                if (closure_12 <= 0) {
-                  tmp9 = closure_13;
+                tmp9 = closure_16;
+                if (closure_16 <= 0) {
+                  tmp9 = closure_17;
                 }
                 obj.y = tmp9;
-                tmp10 = closure_14;
-                obj.width = closure_14(windowWidth, safeArea.left, safeArea.right);
+                tmp10 = closure_18;
+                obj.width = closure_18(windowWidth, safeArea.left, safeArea.right);
                 obj.height = maxHeight;
                 result1 = set(obj);
-                tmp12 = closure_8;
-                result2 = closure_8.set(tmp4.EXPANDED);
+                tmp12 = closure_9;
+                result2 = closure_9.set(tmp42);
               }
             }
           }
-          tmp14 = closure_4;
+          tmp14 = closure_5;
           obj5 = {};
-          set2 = closure_4.set;
+          set2 = closure_5.set;
           tmp15 = obj5;
-          merged2 = Object.assign(closure_4.get());
+          merged2 = Object.assign(closure_5.get());
           num2 = 0;
           obj5.x = 0;
           obj5.y = 0;
-          tmp17 = closure_9;
-          tmp18 = closure_6;
+          tmp17 = closure_12;
+          tmp18 = closure_7;
           tmp19 = windowWidth;
-          obj5.width = closure_9(windowWidth, safeArea.left, safeArea.right, closure_6);
-          tmp20 = closure_10;
-          obj5.height = closure_10;
+          obj5.width = closure_12(windowWidth, safeArea.left, safeArea.right, closure_7);
+          tmp20 = closure_13;
+          obj5.height = closure_13;
           set2Result = set2(obj5);
-          tmp22 = closure_8;
-          result3 = closure_8.set(restingQuestDockMode);
+          tmp22 = closure_9;
+          result3 = closure_9.set(restingQuestDockMode);
         }
       }
       return;
     }
   }
-  const items3 = [tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30];
+  const items3 = [tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34];
   QuestDockHooksTsx2.__closure = items3;
-  QuestDockHooksTsx2.__workletHash = 14570820956228;
+  QuestDockHooksTsx2.__workletHash = 3169369818757;
   QuestDockHooksTsx2.__initData = tmp15;
   const animatedReaction = useAnimatedReaction(QuestDockHooksTsx1, QuestDockHooksTsx2);
 }
@@ -314,17 +333,17 @@ export function useQuestDockExternalOffset() {
   return react.useMemo(() => {
     const tmp = closure_1;
     if (tmp) {
-      if (metroImportDefault.COLLAPSED === first) {
+      if (QuestDockMode.COLLAPSED === first) {
         return unpackModuleId;
-      } else if (metroImportDefault.EXPANDED === first) {
+      } else if (QuestDockMode.EXPANDED === first) {
         return authStore2;
       } else {
-        if (metroImportDefault.CLOSED !== first) {
-          if (metroImportDefault.SOFT_DISMISSED !== first) {
+        if (QuestDockMode.CLOSED !== first) {
+          if (QuestDockMode.SOFT_DISMISSED !== first) {
             return 0;
           }
         }
-        return c10;
+        return authStore;
       }
     } else {
       return 0;

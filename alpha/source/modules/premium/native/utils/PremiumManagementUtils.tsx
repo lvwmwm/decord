@@ -1,17 +1,17 @@
-// Module ID: 10435
-// Function ID: 10436
+// Module ID: 10549
+// Function ID: 10550
 // Name: PremiumManagementUtils
-// Dependencies: [1071, 1082, 21, 3, 5735, 1114, 1382, 1633, 10436, 10438, 2]
+// Dependencies: [1071, 1082, 21, 3, 5831, 1114, 1383, 1634, 10550, 10552, 2]
 // Exports: getExternalManagementMessage, getPremiumManagementMethod
 
-// Module 10435 (PremiumManagementUtils)
+// Module 10549 (PremiumManagementUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import intl7 from "intl" /* 1114 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5735 */;
-import BillingStandaloneNativeUtils from "BillingStandaloneNativeUtils" /* 10436 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5831 */;
+import BillingStandaloneNativeUtils from "BillingStandaloneNativeUtils" /* 10550 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -126,7 +126,7 @@ export function getExternalManagementMessage(subscription, arg1) {
             }
             const tmp10 = status === SubscriptionStatusTypes.CANCELED || status === SubscriptionStatusTypes.PAUSE_PENDING || status === SubscriptionStatusTypes.PAST_DUE;
             if (tmp.returnCtaAsComponent) {
-              const LinkButton = tmp15(10438).LinkButton;
+              const LinkButton = tmp15(10552).LinkButton;
               const intl5 = tmp15(1114).intl;
               const string2 = intl5.string;
               const t2 = tmp15(1114).t;

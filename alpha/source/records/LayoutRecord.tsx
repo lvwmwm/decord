@@ -1,10 +1,10 @@
-// Module ID: 15961
-// Function ID: 15962
+// Module ID: 16078
+// Function ID: 16079
 // Name: LayoutRecord
-// Dependencies: [1411, 2]
+// Dependencies: [1412, 2]
 
-// Module 15961 (LayoutRecord)
-import Record from "Record" /* 1411 */;
+// Module 16078 (LayoutRecord)
+import Record from "Record" /* 1412 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("records/LayoutRecord.tsx");

@@ -1,11 +1,11 @@
-// Module ID: 9321
-// Function ID: 9322
-// Dependencies: [1071, 5332, 2]
+// Module ID: 9435
+// Function ID: 9436
+// Dependencies: [1071, 5429, 2]
 // Exports: getIllustrationSource, useIllustrationSource
 
-// Module 9321
+// Module 9435
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 5332 */;
+import native from "native" /* 5429 */;
 import size from "module_2" /* 2 */;
 
 const ThemeTypes = Constants.ThemeTypes;

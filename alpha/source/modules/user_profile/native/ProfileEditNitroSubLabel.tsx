@@ -1,17 +1,17 @@
-// Module ID: 16890
-// Function ID: 16891
+// Module ID: 17005
+// Function ID: 17006
 // Name: ProfileEditNitroSubLabel
-// Dependencies: [19, 17, 21, 5299, 575, 8837, 5827, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 8914, 5923, 2]
 // Exports: default
 
-// Module 16890 (ProfileEditNitroSubLabel)
+// Module 17005 (ProfileEditNitroSubLabel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import NitroWheelIcon2 from "NitroWheelIcon" /* 8837 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import NitroWheelIcon2 from "NitroWheelIcon" /* 8914 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

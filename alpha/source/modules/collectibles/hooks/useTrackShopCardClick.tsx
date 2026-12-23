@@ -1,15 +1,15 @@
-// Module ID: 9615
-// Function ID: 9616
+// Module ID: 9729
+// Function ID: 9730
 // Name: useTrackShopCardClick
-// Dependencies: [19, 9616, 1071, 8823, 8807, 8434, 8433, 1259, 2]
+// Dependencies: [19, 9730, 1071, 8938, 8922, 8532, 8531, 1259, 2]
 // Exports: useTrackShopCardClick
 
-// Module 9615 (useTrackShopCardClick)
+// Module 9729 (useTrackShopCardClick)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8433 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8434 */;
-import CollectiblesShopVariantsUIStore from "CollectiblesShopVariantsUIStore" /* 9616 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8531 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8532 */;
+import CollectiblesShopVariantsUIStore from "CollectiblesShopVariantsUIStore" /* 9730 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

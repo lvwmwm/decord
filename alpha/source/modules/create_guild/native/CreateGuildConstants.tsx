@@ -1,9 +1,9 @@
-// Module ID: 7419
-// Function ID: 7420
+// Module ID: 7515
+// Function ID: 7516
 // Name: CreateGuildConstants
 // Dependencies: [2]
 
-// Module 7419 (CreateGuildConstants)
+// Module 7515 (CreateGuildConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/create_guild/native/CreateGuildConstants.tsx");

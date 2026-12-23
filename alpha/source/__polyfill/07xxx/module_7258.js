@@ -1,106 +1,42 @@
 // Module ID: 7258
 // Function ID: 7259
-// Dependencies: [19, 17, 21, 7259, 7068, 7064]
+// Dependencies: [7259, 7261, 7260, 7248, 7247, 7257]
 
 // Module 7258
-import Fragment from "Fragment" /* 21 */;
-import GESTURE_SOURCE from "GESTURE_SOURCE" /* 7064 */;
-import _mod7068 from "module_7068" /* 7068 */;
-import react_native from "react-native" /* 7259 */;
-import react_mod from "react" /* 19 */;
-import react_native2 from "react-native" /* 17 */;
+import reanimatedUtils from "reanimatedUtils" /* 7247 */;
+import allowedNativeProps from "allowedNativeProps" /* 7248 */;
+import _mod7257 from "module_7257" /* 7257 */;
+import prepareConfigForNativeSide from "prepareConfigForNativeSide" /* 7259 */;
+import eventUtils from "eventUtils" /* 7260 */;
+import _mod7261 from "module_7261" /* 7261 */;
 
-let c2;
-let c3;
-let closure_4;
-let hasOwnProperty;
-let react = react_mod;
-({ useMemo: c2, useRef: c3 } = react);
-const memo = react.memo;
-react = react_mod;
-({ StatusBar: closure_4, View: hasOwnProperty } = react_native2);
-const jsx = Fragment.jsx;
-const memoResult = memo(function BottomSheetHostingContainerComponent(bottomInset) {
-  let stableCallback;
-  let topInset;
-  let value;
-  ({ containerHeight: require, containerOffset: dependencyMap, topInset } = bottomInset);
-  if (topInset === undefined) {
-    topInset = 0;
-  }
-  let num = bottomInset.bottomInset;
-  if (num === undefined) {
-    num = 0;
-  }
-  let flag = bottomInset.shouldCalculateHeight;
-  if (flag === undefined) {
-    flag = true;
-  }
-  const detached = bottomInset.detached;
-  const style = bottomInset.style;
-  const children = bottomInset.children;
-  const tmp = num(null);
-  const ref = tmp;
-  let items = [style, detached, topInset, num];
-  const obj2 = {
-    ref: tmp,
-    pointerEvents: "box-none",
-    onLayout: stableCallback,
-    style: topInset(() => {
-      let str;
-      const items = [style, react_native.styles.container, ];
-      const rect = { top: topInset, bottom: num, overflow: str };
-      str = "hidden";
-      if (detached) {
-        str = "visible";
-      }
-      items[2] = rect;
-      return items;
-    }, items),
-    collapsable: true,
-    children
-  };
-  stableCallback = undefined;
-  const obj = _mod7068;
-  const tmp3 = ref;
-  const tmp4 = style;
-  if (flag) {
-    stableCallback = obj.useStableCallback(function handleLayoutEvent(nativeEvent) {
-      const height = nativeEvent.nativeEvent.layout.height;
-      height.value = height;
-      const current = ref.current;
-      if (current != null) {
-        current.measure((arg0, arg1, arg2, arg3, arg4, arg5) => {
-          let WINDOW_HEIGHT;
-          let max;
-          let num3;
-          let sum;
-          if (dependencyMap.value) {
-            num = arg5;
-            let num2 = arg5;
-            if (arg5 == null) {
-              num2 = 0;
-            }
-            const rect = { top: num2, left: 0, right: 0, bottom: max(0, WINDOW_HEIGHT - (sum + num3)) };
-            const _Math = Math;
-            max = Math.max;
-            WINDOW_HEIGHT = GESTURE_SOURCE.WINDOW_HEIGHT;
-            if (num == null) {
-              num = 0;
-            }
-            num3 = currentHeight.currentHeight;
-            sum = num + height;
-            if (num3 == null) {
-              num3 = 0;
-            }
-            tmp.value = rect;
-          }
-        });
-      }
-    });
-  }
-  return tmp3(tmp4, obj2);
-});
-memoResult.displayName = "BottomSheetHostingContainer";
+const prepareConfigForNativeSide_export = prepareConfigForNativeSide.prepareConfigForNativeSide;
+const allowedNativeProps_export = allowedNativeProps.allowedNativeProps;
 
-export const BottomSheetHostingContainer = memoResult;
+export const isGestureEnabled = prepareConfigForNativeSide.isGestureEnabled;
+export { prepareConfigForNativeSide_export as prepareConfigForNativeSide };
+export const useClonedAndRemappedConfig = prepareConfigForNativeSide.useClonedAndRemappedConfig;
+export const runCallback = _mod7261.runCallback;
+export const touchEventTypeToCallbackType = _mod7261.touchEventTypeToCallbackType;
+export const useMemoizedGestureCallbacks = _mod7261.useMemoizedGestureCallbacks;
+export const checkMappingForChangeProperties = eventUtils.checkMappingForChangeProperties;
+export const flattenAndFilterEvent = eventUtils.flattenAndFilterEvent;
+export const getChangeEventCalculator = eventUtils.getChangeEventCalculator;
+export const isEventForHandlerWithTag = eventUtils.isEventForHandlerWithTag;
+export const isNativeAnimatedEvent = eventUtils.isNativeAnimatedEvent;
+export const maybeExtractNativeEvent = eventUtils.maybeExtractNativeEvent;
+export const shouldHandleTouchEvents = eventUtils.shouldHandleTouchEvents;
+export { allowedNativeProps_export as allowedNativeProps };
+export const EMPTY_WHITE_LIST = allowedNativeProps.EMPTY_WHITE_LIST;
+export const HandlerCallbacks = allowedNativeProps.HandlerCallbacks;
+export const NativeWrapperProps = allowedNativeProps.NativeWrapperProps;
+export const PropsToFilter = allowedNativeProps.PropsToFilter;
+export const PropsWhiteLists = allowedNativeProps.PropsWhiteLists;
+export const bindSharedValues = reanimatedUtils.bindSharedValues;
+export const hasWorkletEventHandlers = reanimatedUtils.hasWorkletEventHandlers;
+export const maybeUnpackValue = reanimatedUtils.maybeUnpackValue;
+export const splitSingleOffset = reanimatedUtils.splitSingleOffset;
+export const unbindSharedValues = reanimatedUtils.unbindSharedValues;
+export const containsDuplicates = _mod7257.containsDuplicates;
+export const isComposedGesture = _mod7257.isComposedGesture;
+export const prepareRelations = _mod7257.prepareRelations;

@@ -1,41 +1,29 @@
 // Module ID: 1550
 // Function ID: 1551
-// Dependencies: [19, 1551]
-// Exports: useIsFocused
+// Dependencies: [19, 21, 1551, 1553]
+// Exports: NavigationProvider
 
 // Module 1550
+import Fragment from "Fragment" /* 21 */;
 import _mod1551 from "module_1551" /* 1551 */;
 import react from "react" /* 19 */;
 
-let navigation;
-
+const jsx = Fragment.jsx;
 let context = react.createContext(undefined);
-const context1 = react.createContext(undefined);
 
-export const FocusedRouteKeyContext = context;
-export const IsFocusedContext = context1;
-export function useIsFocused() {
-  let context = react.useContext(context1);
-  const obj = _mod1551;
-  navigation = obj.useNavigation();
-  let closure_1 = tmp3;
-  const items = [tmp3, navigation];
-  if (context == null) {
-    context = react.useSyncExternalStore(react.useCallback((arg0) => {
-      const tmp = closure_1;
-      if (tmp) {
-        return () => {
-
-        };
-      } else {
-        let closure_0 = navigation.addListener("focus", arg0);
-        closure_1 = navigation.addListener("blur", arg0);
-        return () => {
-          closure_0();
-          closure_1();
-        };
-      }
-    }, items), navigation.isFocused, navigation.isFocused);
+export const NavigationRouteContext = context;
+export const NamedRouteContextListContext = react.createContext(undefined);
+export function NavigationProvider(route) {
+  let children;
+  route = route.route;
+  ({ navigation, children } = route);
+  context = react.useContext(_mod1551.IsFocusedContext);
+  let tmp5 = null != context;
+  const context1 = react.useContext(_mod1551.FocusedRouteKeyContext);
+  if (tmp5) {
+    tmp5 = !context;
   }
-  return context;
+  const Provider = context.Provider;
+  const Provider2 = tmp(1553).NavigationContext.Provider;
+  return <Provider value={route}>{null}</Provider>;
 }

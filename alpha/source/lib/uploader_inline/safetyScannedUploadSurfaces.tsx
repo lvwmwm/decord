@@ -1,11 +1,11 @@
-// Module ID: 7424
-// Function ID: 7425
+// Module ID: 7520
+// Function ID: 7521
 // Name: safetyScannedUploadSurfaces
-// Dependencies: [7425, 2]
+// Dependencies: [7521, 2]
 // Exports: getSafetyScannedUploadSurfaceForProfileCustomization
 
-// Module 7424 (safetyScannedUploadSurfaces)
-import ImageCroppingConstants from "ImageCroppingConstants" /* 7425 */;
+// Module 7520 (safetyScannedUploadSurfaces)
+import ImageCroppingConstants from "ImageCroppingConstants" /* 7521 */;
 import size from "module_2" /* 2 */;
 
 const UploadTypes = ImageCroppingConstants.UploadTypes;

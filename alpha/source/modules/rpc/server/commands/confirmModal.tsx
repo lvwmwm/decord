@@ -1,13 +1,13 @@
-// Module ID: 16746
-// Function ID: 16747
+// Module ID: 16869
+// Function ID: 16870
 // Name: commands/confirmModal
-// Dependencies: [5985, 1071, 16747, 16730, 16721, 16748, 16749, 2]
+// Dependencies: [6081, 1071, 16870, 16853, 16844, 16871, 16872, 2]
 
-// Module 16746 (commands/confirmModal)
+// Module 16869 (commands/confirmModal)
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 5985 */;
-import _asyncToGeneratorDefault from "_asyncToGenerator" /* 16747 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16730 */;
+import Constants2 from "Constants" /* 6081 */;
+import _asyncToGeneratorDefault from "_asyncToGenerator" /* 16870 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16853 */;
 import size from "module_2" /* 2 */;
 
 let c1, dependencyMap;
@@ -36,10 +36,10 @@ let obj2 = {
     ({ title: dependencyMap, body: closure_2, confirm_text: closure_3, cancel_text: closure_4 } = args);
     c5 = undefined;
     let c6;
-    let obj = type(16721);
+    let obj = type(16844);
     const result = obj.validateEmbeddedAppFeedbackFrame(socket);
     ({ iframeId: c5, frame } = result);
-    let obj2 = type(16748);
+    let obj2 = type(16871);
     if (obj2.isEmbeddedAppFrameVisible(frame)) {
       let promise;
       let tmp2 = body;

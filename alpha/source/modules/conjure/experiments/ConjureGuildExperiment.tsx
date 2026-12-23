@@ -1,14 +1,14 @@
-// Module ID: 5692
-// Function ID: 5693
+// Module ID: 5788
+// Function ID: 5789
 // Name: ConjureGuildExperiment
-// Dependencies: [5163, 1071, 1455, 5693, 504, 2]
+// Dependencies: [5260, 1071, 1456, 5789, 504, 2]
 // Exports: hasConjureExperimentGuild, useHasConjureGuild, useIsConjureGuildEnabled
 
-// Module 5692 (ConjureGuildExperiment)
+// Module 5788 (ConjureGuildExperiment)
 import Constants from "Constants" /* 1071 */;
-import ConjureUserExperiment from "ConjureUserExperiment" /* 5693 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+import ConjureUserExperiment from "ConjureUserExperiment" /* 5789 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

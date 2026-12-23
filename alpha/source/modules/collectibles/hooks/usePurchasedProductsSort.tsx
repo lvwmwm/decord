@@ -1,18 +1,18 @@
-// Module ID: 17491
-// Function ID: 17492
+// Module ID: 17606
+// Function ID: 17607
 // Name: usePurchasedProductsSort
-// Dependencies: [19, 8438, 2120, 8433, 563, 2]
+// Dependencies: [19, 8536, 2121, 8531, 563, 2]
 // Exports: usePurchasedProductsSort, usePurchasedSkuIdsSort
 
-// Module 17491 (usePurchasedProductsSort)
+// Module 17606 (usePurchasedProductsSort)
 import react from "react" /* 19 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8438 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8536 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap;
 
-const f115409 = () => purchases.purchases;
+const f115956 = () => purchases.purchases;
 let useMemo = react.useMemo;
 let closure_4 = { NOT_PURCHASED: 0, [0]: "NOT_PURCHASED", PARTIAL_OWNED_BUNDLE: 1, [1]: "PARTIAL_OWNED_BUNDLE", PURCHASED: 2, [2]: "PURCHASED" };
 const result = size.fileFinishedImporting("modules/collectibles/hooks/usePurchasedProductsSort.tsx");
@@ -23,7 +23,7 @@ export function usePurchasedProductsSort(memo) {
   _require = memo;
   const obj = require("useStateFromStores");
   let items = [CollectiblesPurchaseStore];
-  const stateFromStores = obj.useStateFromStores(items, f115409);
+  const stateFromStores = obj.useStateFromStores(items, f115956);
   const items1 = [stateFromStores];
   const tmp2 = useMemo(() => {
     const items = [...stateFromStores];
@@ -97,7 +97,7 @@ export function usePurchasedSkuIdsSort(arg0, arg1) {
   dependencyMap = arg1;
   let obj = require("useStateFromStores");
   let items = [CollectiblesPurchaseStore];
-  const stateFromStores = obj.useStateFromStores(items, f115409);
+  const stateFromStores = obj.useStateFromStores(items, f115956);
   const items1 = [stateFromStores];
   const tmp2 = useMemo(() => {
     const items = [...stateFromStores];

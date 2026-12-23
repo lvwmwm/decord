@@ -1,9 +1,9 @@
-// Module ID: 5305
-// Function ID: 5306
+// Module ID: 5402
+// Function ID: 5403
 // Name: CrossPlatformNativeUtils
 // Dependencies: [2]
 
-// Module 5305 (CrossPlatformNativeUtils)
+// Module 5402 (CrossPlatformNativeUtils)
 import size from "module_2" /* 2 */;
 
 const obj = {

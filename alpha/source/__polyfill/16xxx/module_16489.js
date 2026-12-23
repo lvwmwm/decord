@@ -1,756 +1,386 @@
 // Module ID: 16489
 // Function ID: 16490
-// Dependencies: [1161, 16490, 16491, 16555, 16562, 16567, 16582, 16583]
+// Dependencies: [32, 16487, 16488]
 
 // Module 16489
-import getInternalSlots2 from "getInternalSlots" /* 16490 */;
-import _mod16491 from "module_16491" /* 16491 */;
-import _mod16555 from "module_16555" /* 16555 */;
-import module_1161 from "module_1161" /* 1161 */;
+import _mod16487 from "module_16487" /* 16487 */;
+import _mod16488 from "module_16488" /* 16488 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
 
-let collation, found, num, obj1, supportedValuesOfResult;
+let items;
+let items1;
+let items2;
+let obj2;
+const f113878 = (items2) => {
+  let tmp6;
+  let tmp7;
+  let str = items2;
+  const tmp2 = items3[Symbol.iterator]();
+  while (tmp2 !== undefined) {
+    let tmp5 = _slicedToArray(tmp3, 2);
+    [tmp6, tmp7] = tmp5;
+    let _HermesInternal = HermesInternal;
+    let parts = str.split("" + tmp6 + "*");
+    let _HermesInternal2 = HermesInternal;
+    let str2 = "";
+    let str3 = "{0,";
+    let str4 = "}";
+    let str5 = parts.join("" + tmp6 + "{0," + tmp7 + "}");
+    let _HermesInternal3 = HermesInternal;
+    let parts1 = str5.split("" + tmp6 + "+");
+    let _HermesInternal4 = HermesInternal;
+    let str6 = "";
+    let str7 = "{1,";
+    str = parts1.join("" + tmp6 + "{1," + tmp7 + "}");
+    continue;
+  }
+  return str;
+};
+const obj = { re: items, safeRe: items1, src: items2, t: obj2, tildeTrimReplace: "$1~", caretTrimReplace: "$1^", comparatorTrimReplace: "$1$2$3" };
+items = [];
+items1 = [];
+items2 = [];
+obj2 = { NUMERICIDENTIFIER: 0, NUMERICIDENTIFIERLOOSE: 1, NONNUMERICIDENTIFIER: 2, MAINVERSION: 3, MAINVERSIONLOOSE: 4, PRERELEASEIDENTIFIER: 5, PRERELEASEIDENTIFIERLOOSE: 6, PRERELEASE: 7, PRERELEASELOOSE: 8, BUILDIDENTIFIER: 9, BUILD: 10, FULLPLAIN: 11, FULL: 12, LOOSEPLAIN: 13, LOOSE: 14, GTLT: 15, XRANGEIDENTIFIERLOOSE: 16, XRANGEIDENTIFIER: 17, XRANGEPLAIN: 18, XRANGEPLAINLOOSE: 19, XRANGE: 20, XRANGELOOSE: 21, COERCEPLAIN: 22, COERCE: 23, COERCEFULL: 24, COERCERTL: 25, COERCERTLFULL: 26, LONETILDE: 27, TILDETRIM: 28, TILDE: 29, TILDELOOSE: 30, LONECARET: 31, CARETTRIM: 32, CARET: 33, CARETLOOSE: 34, COMPARATORLOOSE: 35, COMPARATOR: 36, COMPARATORTRIM: 37, HYPHENRANGE: 38, HYPHENRANGELOOSE: 39, STAR: 40, GTE0: 41, GTE0PRE: 42 };
+const items3 = [["\\s", 1], , ];
+const items4 = ["\\d", _mod16487.MAX_LENGTH];
+items3[1] = items4;
+const items5 = ["[a-zA-Z0-9-]", _mod16487.MAX_SAFE_BUILD_LENGTH];
+items3[2] = items5;
+const tmp = f113878("0|[1-9]\\d*");
+let tmp2 = _mod16488("NUMERICIDENTIFIER", 0, "0|[1-9]\\d*");
+items2[0] = "0|[1-9]\\d*";
+const regExp = new RegExp("0|[1-9]\\d*", undefined);
+items[0] = regExp;
+const regExp1 = new RegExp(tmp, undefined);
+items1[0] = regExp1;
+let tmp5 = f113878("\\d+");
+const tmp6 = _mod16488("NUMERICIDENTIFIERLOOSE", 1, "\\d+");
+items2[1] = "\\d+";
+const regExp2 = new RegExp("\\d+", undefined);
+items[1] = regExp2;
+const regExp3 = new RegExp(tmp5, undefined);
+items1[1] = regExp3;
+const combined = "\\d*[a-zA-Z-]" + "[a-zA-Z0-9-]" + "*";
+let tmp10 = f113878(combined);
+let tmp11 = _mod16488("NONNUMERICIDENTIFIER", 2, combined);
+items2[2] = combined;
+const regExp4 = new RegExp(combined, undefined);
+items[2] = regExp4;
+const regExp5 = new RegExp(tmp10, undefined);
+items1[2] = regExp5;
+const combined1 = "(" + items2[obj2.NUMERICIDENTIFIER] + ")\\.(" + items2[obj2.NUMERICIDENTIFIER] + ")\\.(" + items2[obj2.NUMERICIDENTIFIER] + ")";
+const tmp15 = f113878(combined1);
+_mod16488("MAINVERSION", 3, combined1);
+items2[3] = combined1;
+const regExp6 = new RegExp(combined1, undefined);
+items[3] = regExp6;
+const regExp7 = new RegExp(tmp15, undefined);
+items1[3] = regExp7;
+const combined2 = "(" + items2[obj2.NUMERICIDENTIFIERLOOSE] + ")\\.(" + items2[obj2.NUMERICIDENTIFIERLOOSE] + ")\\.(" + items2[obj2.NUMERICIDENTIFIERLOOSE] + ")";
+const tmp20 = f113878(combined2);
+_mod16488("MAINVERSIONLOOSE", 4, combined2);
+items2[4] = combined2;
+const regExp8 = new RegExp(combined2, undefined);
+items[4] = regExp8;
+const regExp9 = new RegExp(tmp20, undefined);
+items1[4] = regExp9;
+const combined3 = "(?:" + items2[obj2.NUMERICIDENTIFIER] + "|" + items2[obj2.NONNUMERICIDENTIFIER] + ")";
+const tmp25 = f113878(combined3);
+_mod16488("PRERELEASEIDENTIFIER", 5, combined3);
+items2[5] = combined3;
+const regExp10 = new RegExp(combined3, undefined);
+items[5] = regExp10;
+const regExp11 = new RegExp(tmp25, undefined);
+items1[5] = regExp11;
+const combined4 = "(?:" + items2[obj2.NUMERICIDENTIFIERLOOSE] + "|" + items2[obj2.NONNUMERICIDENTIFIER] + ")";
+const tmp30 = f113878(combined4);
+_mod16488("PRERELEASEIDENTIFIERLOOSE", 6, combined4);
+items2[6] = combined4;
+const regExp12 = new RegExp(combined4, undefined);
+items[6] = regExp12;
+const regExp13 = new RegExp(tmp30, undefined);
+items1[6] = regExp13;
+const combined5 = "(?:-(" + items2[obj2.PRERELEASEIDENTIFIER] + "(?:\\." + items2[obj2.PRERELEASEIDENTIFIER] + ")*))";
+const tmp35 = f113878(combined5);
+_mod16488("PRERELEASE", 7, combined5);
+items2[7] = combined5;
+const regExp14 = new RegExp(combined5, undefined);
+items[7] = regExp14;
+const regExp15 = new RegExp(tmp35, undefined);
+items1[7] = regExp15;
+const combined6 = "(?:-?(" + items2[obj2.PRERELEASEIDENTIFIERLOOSE] + "(?:\\." + items2[obj2.PRERELEASEIDENTIFIERLOOSE] + ")*))";
+const tmp40 = f113878(combined6);
+_mod16488("PRERELEASELOOSE", 8, combined6);
+items2[8] = combined6;
+const regExp16 = new RegExp(combined6, undefined);
+items[8] = regExp16;
+const regExp17 = new RegExp(tmp40, undefined);
+items1[8] = regExp17;
+const combined7 = "" + "[a-zA-Z0-9-]" + "+";
+const tmp45 = f113878(combined7);
+_mod16488("BUILDIDENTIFIER", 9, combined7);
+items2[9] = combined7;
+const regExp18 = new RegExp(combined7, undefined);
+items[9] = regExp18;
+const regExp19 = new RegExp(tmp45, undefined);
+items1[9] = regExp19;
+const combined8 = "(?:\\+(" + items2[obj2.BUILDIDENTIFIER] + "(?:\\." + items2[obj2.BUILDIDENTIFIER] + ")*))";
+const tmp50 = f113878(combined8);
+_mod16488("BUILD", 10, combined8);
+items2[10] = combined8;
+const regExp20 = new RegExp(combined8, undefined);
+items[10] = regExp20;
+const regExp21 = new RegExp(tmp50, undefined);
+items1[10] = regExp21;
+const combined9 = "v?" + items2[obj2.MAINVERSION] + items2[obj2.PRERELEASE] + "?" + items2[obj2.BUILD] + "?";
+const tmp55 = f113878(combined9);
+_mod16488("FULLPLAIN", 11, combined9);
+items2[11] = combined9;
+const regExp22 = new RegExp(combined9, undefined);
+items[11] = regExp22;
+const regExp23 = new RegExp(tmp55, undefined);
+items1[11] = regExp23;
+const combined10 = "^" + items2[obj2.FULLPLAIN] + "$";
+const tmp60 = f113878(combined10);
+_mod16488("FULL", 12, combined10);
+items2[12] = combined10;
+const regExp24 = new RegExp(combined10, undefined);
+items[12] = regExp24;
+const regExp25 = new RegExp(tmp60, undefined);
+items1[12] = regExp25;
+const combined11 = "[v=\\s]*" + items2[obj2.MAINVERSIONLOOSE] + items2[obj2.PRERELEASELOOSE] + "?" + items2[obj2.BUILD] + "?";
+const tmp65 = f113878(combined11);
+_mod16488("LOOSEPLAIN", 13, combined11);
+items2[13] = combined11;
+const regExp26 = new RegExp(combined11, undefined);
+items[13] = regExp26;
+const regExp27 = new RegExp(tmp65, undefined);
+items1[13] = regExp27;
+const combined12 = "^" + items2[obj2.LOOSEPLAIN] + "$";
+const tmp70 = f113878(combined12);
+_mod16488("LOOSE", 14, combined12);
+items2[14] = combined12;
+const regExp28 = new RegExp(combined12, undefined);
+items[14] = regExp28;
+const regExp29 = new RegExp(tmp70, undefined);
+items1[14] = regExp29;
+const tmp74 = f113878("((?:<|>)?=?)");
+_mod16488("GTLT", 15, "((?:<|>)?=?)");
+items2[15] = "((?:<|>)?=?)";
+const regExp30 = new RegExp("((?:<|>)?=?)", undefined);
+items[15] = regExp30;
+const regExp31 = new RegExp(tmp74, undefined);
+items1[15] = regExp31;
+const combined13 = "" + items2[obj2.NUMERICIDENTIFIERLOOSE] + "|x|X|\\*";
+const tmp79 = f113878(combined13);
+_mod16488("XRANGEIDENTIFIERLOOSE", 16, combined13);
+items2[16] = combined13;
+const regExp32 = new RegExp(combined13, undefined);
+items[16] = regExp32;
+const regExp33 = new RegExp(tmp79, undefined);
+items1[16] = regExp33;
+const combined14 = "" + items2[obj2.NUMERICIDENTIFIER] + "|x|X|\\*";
+const tmp84 = f113878(combined14);
+_mod16488("XRANGEIDENTIFIER", 17, combined14);
+items2[17] = combined14;
+const regExp34 = new RegExp(combined14, undefined);
+items[17] = regExp34;
+const regExp35 = new RegExp(tmp84, undefined);
+items1[17] = regExp35;
+const combined15 = "[v=\\s]*(" + items2[obj2.XRANGEIDENTIFIER] + ")(?:\\.(" + items2[obj2.XRANGEIDENTIFIER] + ")(?:\\.(" + items2[obj2.XRANGEIDENTIFIER] + ")(?:" + items2[obj2.PRERELEASE] + ")?" + items2[obj2.BUILD] + "?)?)?";
+const tmp89 = f113878(combined15);
+_mod16488("XRANGEPLAIN", 18, combined15);
+items2[18] = combined15;
+const regExp36 = new RegExp(combined15, undefined);
+items[18] = regExp36;
+const regExp37 = new RegExp(tmp89, undefined);
+items1[18] = regExp37;
+const combined16 = "[v=\\s]*(" + items2[obj2.XRANGEIDENTIFIERLOOSE] + ")(?:\\.(" + items2[obj2.XRANGEIDENTIFIERLOOSE] + ")(?:\\.(" + items2[obj2.XRANGEIDENTIFIERLOOSE] + ")(?:" + items2[obj2.PRERELEASELOOSE] + ")?" + items2[obj2.BUILD] + "?)?)?";
+const tmp94 = f113878(combined16);
+_mod16488("XRANGEPLAINLOOSE", 19, combined16);
+items2[19] = combined16;
+const regExp38 = new RegExp(combined16, undefined);
+items[19] = regExp38;
+const regExp39 = new RegExp(tmp94, undefined);
+items1[19] = regExp39;
+const combined17 = "^" + items2[obj2.GTLT] + "\\s*" + items2[obj2.XRANGEPLAIN] + "$";
+const tmp99 = f113878(combined17);
+_mod16488("XRANGE", 20, combined17);
+items2[20] = combined17;
+const regExp40 = new RegExp(combined17, undefined);
+items[20] = regExp40;
+const regExp41 = new RegExp(tmp99, undefined);
+items1[20] = regExp41;
+const combined18 = "^" + items2[obj2.GTLT] + "\\s*" + items2[obj2.XRANGEPLAINLOOSE] + "$";
+const tmp104 = f113878(combined18);
+_mod16488("XRANGELOOSE", 21, combined18);
+items2[21] = combined18;
+const regExp42 = new RegExp(combined18, undefined);
+items[21] = regExp42;
+const regExp43 = new RegExp(tmp104, undefined);
+items1[21] = regExp43;
+const MAX_SAFE_COMPONENT_LENGTH = _mod16487.MAX_SAFE_COMPONENT_LENGTH;
+const combined19 = "(^|[^\\d])(\\d{1," + MAX_SAFE_COMPONENT_LENGTH + "})(?:\\.(\\d{1," + _mod16487.MAX_SAFE_COMPONENT_LENGTH + "}))?(?:\\.(\\d{1," + _mod16487.MAX_SAFE_COMPONENT_LENGTH + "}))?";
+const tmp109 = f113878(combined19);
+_mod16488("COERCEPLAIN", 22, combined19);
+items2[22] = combined19;
+const regExp44 = new RegExp(combined19, undefined);
+items[22] = regExp44;
+const regExp45 = new RegExp(tmp109, undefined);
+items1[22] = regExp45;
+const combined20 = "" + items2[obj2.COERCEPLAIN] + "(?:$|[^\\d])";
+const tmp114 = f113878(combined20);
+_mod16488("COERCE", 23, combined20);
+items2[23] = combined20;
+const regExp46 = new RegExp(combined20, undefined);
+items[23] = regExp46;
+const regExp47 = new RegExp(tmp114, undefined);
+items1[23] = regExp47;
+const sum = items2[obj2.COERCEPLAIN] + "(?:" + items2[obj2.PRERELEASE] + ")?";
+const sum1 = sum + "(?:" + items2[obj2.BUILD] + ")?(?:$|[^\\d])";
+const tmp120 = f113878(sum1);
+_mod16488("COERCEFULL", 24, sum1);
+items2[24] = sum1;
+const regExp48 = new RegExp(sum1, undefined);
+items[24] = regExp48;
+const regExp49 = new RegExp(tmp120, undefined);
+items1[24] = regExp49;
+const tmp125 = f113878(items2[obj2.COERCE]);
+_mod16488("COERCERTL", 25, items2[obj2.COERCE]);
+items2[25] = items2[obj2.COERCE];
+const regExp50 = new RegExp(tmp124, "g");
+items[25] = regExp50;
+const regExp51 = new RegExp(tmp125, "g");
+items1[25] = regExp51;
+const tmp130 = f113878(items2[obj2.COERCEFULL]);
+_mod16488("COERCERTLFULL", 26, items2[obj2.COERCEFULL]);
+items2[26] = items2[obj2.COERCEFULL];
+const regExp52 = new RegExp(tmp129, "g");
+items[26] = regExp52;
+const regExp53 = new RegExp(tmp130, "g");
+items1[26] = regExp53;
+const tmp134 = f113878("(?:~>?)");
+_mod16488("LONETILDE", 27, "(?:~>?)");
+items2[27] = "(?:~>?)";
+const regExp54 = new RegExp("(?:~>?)", undefined);
+items[27] = regExp54;
+const regExp55 = new RegExp(tmp134, undefined);
+items1[27] = regExp55;
+const combined21 = "(\\s*)" + items2[obj2.LONETILDE] + "\\s+";
+const tmp139 = f113878(combined21);
+_mod16488("TILDETRIM", 28, combined21);
+items2[28] = combined21;
+const regExp56 = new RegExp(combined21, "g");
+items[28] = regExp56;
+const regExp57 = new RegExp(tmp139, "g");
+items1[28] = regExp57;
+const combined22 = "^" + items2[obj2.LONETILDE] + items2[obj2.XRANGEPLAIN] + "$";
+const tmp144 = f113878(combined22);
+_mod16488("TILDE", 29, combined22);
+items2[29] = combined22;
+const regExp58 = new RegExp(combined22, undefined);
+items[29] = regExp58;
+const regExp59 = new RegExp(tmp144, undefined);
+items1[29] = regExp59;
+const combined23 = "^" + items2[obj2.LONETILDE] + items2[obj2.XRANGEPLAINLOOSE] + "$";
+const tmp149 = f113878(combined23);
+_mod16488("TILDELOOSE", 30, combined23);
+items2[30] = combined23;
+const regExp60 = new RegExp(combined23, undefined);
+items[30] = regExp60;
+const regExp61 = new RegExp(tmp149, undefined);
+items1[30] = regExp61;
+const tmp153 = f113878("(?:\\^)");
+_mod16488("LONECARET", 31, "(?:\\^)");
+items2[31] = "(?:\\^)";
+const regExp62 = new RegExp("(?:\\^)", undefined);
+items[31] = regExp62;
+const regExp63 = new RegExp(tmp153, undefined);
+items1[31] = regExp63;
+const combined24 = "(\\s*)" + items2[obj2.LONECARET] + "\\s+";
+const tmp158 = f113878(combined24);
+_mod16488("CARETTRIM", 32, combined24);
+items2[32] = combined24;
+const regExp64 = new RegExp(combined24, "g");
+items[32] = regExp64;
+const regExp65 = new RegExp(tmp158, "g");
+items1[32] = regExp65;
+const combined25 = "^" + items2[obj2.LONECARET] + items2[obj2.XRANGEPLAIN] + "$";
+const tmp163 = f113878(combined25);
+_mod16488("CARET", 33, combined25);
+items2[33] = combined25;
+const regExp66 = new RegExp(combined25, undefined);
+items[33] = regExp66;
+const regExp67 = new RegExp(tmp163, undefined);
+items1[33] = regExp67;
+const combined26 = "^" + items2[obj2.LONECARET] + items2[obj2.XRANGEPLAINLOOSE] + "$";
+const tmp168 = f113878(combined26);
+_mod16488("CARETLOOSE", 34, combined26);
+items2[34] = combined26;
+const regExp68 = new RegExp(combined26, undefined);
+items[34] = regExp68;
+const regExp69 = new RegExp(tmp168, undefined);
+items1[34] = regExp69;
+const combined27 = "^" + items2[obj2.GTLT] + "\\s*(" + items2[obj2.LOOSEPLAIN] + ")$|^$";
+const tmp173 = f113878(combined27);
+_mod16488("COMPARATORLOOSE", 35, combined27);
+items2[35] = combined27;
+const regExp70 = new RegExp(combined27, undefined);
+items[35] = regExp70;
+const regExp71 = new RegExp(tmp173, undefined);
+items1[35] = regExp71;
+const combined28 = "^" + items2[obj2.GTLT] + "\\s*(" + items2[obj2.FULLPLAIN] + ")$|^$";
+const tmp178 = f113878(combined28);
+_mod16488("COMPARATOR", 36, combined28);
+items2[36] = combined28;
+const regExp72 = new RegExp(combined28, undefined);
+items[36] = regExp72;
+const regExp73 = new RegExp(tmp178, undefined);
+items1[36] = regExp73;
+const combined29 = "(\\s*)" + items2[obj2.GTLT] + "\\s*(" + items2[obj2.LOOSEPLAIN] + "|" + items2[obj2.XRANGEPLAIN] + ")";
+const tmp183 = f113878(combined29);
+_mod16488("COMPARATORTRIM", 37, combined29);
+items2[37] = combined29;
+const regExp74 = new RegExp(combined29, "g");
+items[37] = regExp74;
+const regExp75 = new RegExp(tmp183, "g");
+items1[37] = regExp75;
+const combined30 = "^\\s*(" + items2[obj2.XRANGEPLAIN] + ")\\s+-\\s+(" + items2[obj2.XRANGEPLAIN] + ")\\s*$";
+const tmp188 = f113878(combined30);
+_mod16488("HYPHENRANGE", 38, combined30);
+items2[38] = combined30;
+const regExp76 = new RegExp(combined30, undefined);
+items[38] = regExp76;
+const regExp77 = new RegExp(tmp188, undefined);
+items1[38] = regExp77;
+const combined31 = "^\\s*(" + items2[obj2.XRANGEPLAINLOOSE] + ")\\s+-\\s+(" + items2[obj2.XRANGEPLAINLOOSE] + ")\\s*$";
+const tmp193 = f113878(combined31);
+_mod16488("HYPHENRANGELOOSE", 39, combined31);
+items2[39] = combined31;
+const regExp78 = new RegExp(combined31, undefined);
+items[39] = regExp78;
+const regExp79 = new RegExp(tmp193, undefined);
+items1[39] = regExp79;
+const tmp197 = f113878("(<|>)?=?\\s*\\*");
+_mod16488("STAR", 40, "(<|>)?=?\\s*\\*");
+items2[40] = "(<|>)?=?\\s*\\*";
+const regExp80 = new RegExp("(<|>)?=?\\s*\\*", undefined);
+items[40] = regExp80;
+const regExp81 = new RegExp(tmp197, undefined);
+items1[40] = regExp81;
+const tmp201 = f113878("^\\s*>=\\s*0\\.0\\.0\\s*$");
+_mod16488("GTE0", 41, "^\\s*>=\\s*0\\.0\\.0\\s*$");
+items2[41] = "^\\s*>=\\s*0\\.0\\.0\\s*$";
+const regExp82 = new RegExp("^\\s*>=\\s*0\\.0\\.0\\s*$", undefined);
+items[41] = regExp82;
+const regExp83 = new RegExp(tmp201, undefined);
+items1[41] = regExp83;
+const tmp205 = f113878("^\\s*>=\\s*0\\.0\\.0-0\\s*$");
+_mod16488("GTE0PRE", 42, "^\\s*>=\\s*0\\.0\\.0-0\\s*$");
+items2[42] = "^\\s*>=\\s*0\\.0\\.0-0\\s*$";
+const regExp84 = new RegExp("^\\s*>=\\s*0\\.0\\.0-0\\s*$", undefined);
+items[42] = regExp84;
+const regExp85 = new RegExp(tmp205, undefined);
+items1[42] = regExp85;
 
-function addLikelySubtags(locale) {
-  let __spreadArray2;
-  let __spreadArray3;
-  let __spreadArray4;
-  let lang;
-  let region;
-  let script;
-  let tmpResult10;
-  let tmpResult12;
-  let tmpResult8;
-  let variants;
-  const parseUnicodeLocaleIdResult = _mod16555.parseUnicodeLocaleId(locale);
-  ({ lang, script, region, variants } = parseUnicodeLocaleIdResult.lang);
-  if (script) {
-    if (region) {
-      const obj = { lang, script, region, variants: [] };
-      const tmp4 = _mod16555.likelySubtags[_mod16555.emitUnicodeLanguageId(undefined, obj)];
-      if (tmp4) {
-        let obj3;
-        const result = tmp(16555).parseUnicodeLanguageId(tmp4);
-        if (undefined === variants) {
-          variants = [];
-        }
-        if (result) {
-          ({ lang: obj14.lang, script: obj14.script, region: obj14.region } = result);
-          const obj2 = { lang: null, script: null, region: null, variants: __spreadArray4(tmpResult8.__spreadArray([], variants, true), result.variants, true) };
-          __spreadArray4 = module_1161.__spreadArray;
-          module_1161;
-          obj3 = obj2;
-          tmpResult8 = module_1161;
-        } else {
-          obj3 = { lang: "und", script: "t", region: "AnalyticEvents", variants };
-        }
-        parseUnicodeLocaleIdResult.lang = obj3;
-        return _mod16555.emitUnicodeLocaleId(parseUnicodeLocaleIdResult);
-      }
-    }
-  }
-  if (script) {
-    const obj4 = { lang, script, variants: [] };
-    const tmp5 = _mod16555.likelySubtags[_mod16555.emitUnicodeLanguageId(undefined, obj4)];
-    if (tmp5) {
-      let obj6;
-      const result1 = tmp(16555).parseUnicodeLanguageId(tmp5);
-      let items = variants;
-      if (undefined === variants) {
-        items = [];
-      }
-      if (result1) {
-        ({ lang: obj11.lang, script: obj11.script } = result1);
-        const obj5 = { lang: null, script: null, region, variants: __spreadArray3(tmpResult10.__spreadArray([], items, true), result1.variants, true) };
-        if (!region) {
-          region = result1.region;
-        }
-        __spreadArray3 = module_1161.__spreadArray;
-        module_1161;
-        obj6 = obj5;
-        tmpResult10 = module_1161;
-      } else {
-        obj6 = { lang: "und", script: "isArray", region, variants: items };
-      }
-      parseUnicodeLocaleIdResult.lang = obj6;
-      return _mod16555.emitUnicodeLocaleId(parseUnicodeLocaleIdResult);
-    }
-  }
-  if (region) {
-    const obj7 = { lang, region, variants: [] };
-    const tmp6 = _mod16555.likelySubtags[_mod16555.emitUnicodeLanguageId(undefined, obj7)];
-    if (tmp6) {
-      let obj9;
-      const result2 = tmp(16555).parseUnicodeLanguageId(tmp6);
-      let items1 = variants;
-      if (undefined === variants) {
-        items1 = [];
-      }
-      if (result2) {
-        const obj8 = { lang: result2.lang, script, region: result2.region, variants: __spreadArray2(tmpResult12.__spreadArray([], items1, true), result2.variants, true) };
-        if (!script) {
-          script = result2.script;
-        }
-        __spreadArray2 = module_1161.__spreadArray;
-        module_1161;
-        obj9 = obj8;
-        tmpResult12 = module_1161;
-      } else {
-        obj9 = { lang: "und", script, region: "t", variants: items1 };
-      }
-      parseUnicodeLocaleIdResult.lang = obj9;
-      return _mod16555.emitUnicodeLocaleId(parseUnicodeLocaleIdResult);
-    }
-  }
-  let tmp7 = tmp(16555).likelySubtags[lang];
-  if (!tmp7) {
-    const obj10 = { lang: "und", script, variants: [] };
-    tmp7 = tmp(16555).likelySubtags[tmp(undefined, 16555).emitUnicodeLanguageId(undefined, obj10)];
-  }
-  if (tmp7) {
-    let tmp12;
-    const result3 = tmp(16555).parseUnicodeLanguageId(tmp7);
-    let items2 = variants;
-    if (undefined === variants) {
-      items2 = [];
-    }
-    const obj12 = { lang: null, script: null, region: null, variants: null };
-    if (result3) {
-      obj12.lang = result3.lang;
-      obj12.script = script || result3.script;
-      obj12.region = region || result3.region;
-      const __spreadArray = module_1161.__spreadArray;
-      module_1161;
-      const tmpResult14 = module_1161;
-      obj12.variants = __spreadArray(tmpResult14.__spreadArray([], items2, true), result3.variants, true);
-      tmp12 = obj12;
-    } else {
-      obj12.lang = "und";
-      obj12.script = script;
-      obj12.region = region;
-      obj12.variants = items2;
-      tmp12 = obj12;
-    }
-    parseUnicodeLocaleIdResult.lang = tmp12;
-    return _mod16555.emitUnicodeLocaleId(parseUnicodeLocaleIdResult);
-  } else {
-    const _Error = Error;
-    const self = this;
-    const self2 = this;
-    const error = new Error("No match for addLikelySubtags");
-    throw error;
-  }
-}
-const getInternalSlots = module_1161.__importDefault(getInternalSlots2);
-const re3 = /^[a-z0-9]{3,8}$/i;
-const relevantExtensionKeys = ["ca", "co", "hc", "kf", "kn", "nu", "fw"];
-const re5 = /^[a-z0-9]{3,8}(-[a-z0-9]{3,8})*$/i;
-let closure_7 = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
-let tmp2 = (() => {
-  class Locale {
-    constructor(locale, arg1) {
-      let tmp118;
-      let tmp127;
-      let tmp128;
-      const self = this;
-      let constructor;
-      if (this) {
-        if (self instanceof Locale) {
-          constructor = self.constructor;
-        }
-      }
-      if (constructor) {
-        const prop = Locale.relevantExtensionKeys;
-        const items = ["initializedLocale", "locale", "calendar", "collation", "hourCycle", "numberingSystem"];
-        if (prop.indexOf("kf") > -1) {
-          items.push("caseFirst");
-        }
-        if (prop.indexOf("kn") > -1) {
-          items.push("numeric");
-        }
-        if (undefined === locale) {
-          const _TypeError3 = TypeError;
-          const self14 = this;
-          const self15 = this;
-          const typeError = new TypeError("First argument to Intl.Locale constructor can't be empty or missing");
-          throw typeError;
-        } else {
-          if (typeof locale !== "string") {
-            if (typeof locale !== "object") {
-              const _TypeError2 = TypeError;
-              const self12 = this;
-              const self13 = this;
-              const typeError1 = new TypeError("tag must be a string or object");
-              throw typeError1;
-            }
-          }
-          if (typeof locale === "object") {
-            const defaultResult = getInternalSlots.default(locale);
-            if (defaultResult) {
-              let num5;
-              if (_mod16491.HasOwnProperty(defaultResult, "initializedLocale")) {
-                locale = defaultResult.locale;
-              }
-              const defaultResult1 = getInternalSlots.default(self, items);
-              const result = _mod16491.CoerceOptionsToObject(arg1);
-              _mod16491.invariant(typeof locale === "string", "language tag must be a string");
-              const _RangeError = RangeError;
-              _mod16491.invariant(_mod16555.isStructurallyValidLanguageTag(locale), "malformed language tag", RangeError);
-              const GetOptionResult = _mod16491.GetOption(result, "language", "string", undefined, undefined);
-              if (undefined !== GetOptionResult) {
-                const _RangeError2 = RangeError;
-                _mod16491.invariant(_mod16555.isUnicodeLanguageSubtag(GetOptionResult), "Malformed unicode_language_subtag", RangeError);
-              }
-              const GetOptionResult1 = _mod16491.GetOption(result, "script", "string", undefined, undefined);
-              if (undefined !== GetOptionResult1) {
-                const _RangeError3 = RangeError;
-                _mod16491.invariant(_mod16555.isUnicodeScriptSubtag(GetOptionResult1), "Malformed unicode_script_subtag", RangeError);
-              }
-              const GetOptionResult2 = _mod16491.GetOption(result, "region", "string", undefined, undefined);
-              if (undefined !== GetOptionResult2) {
-                const _RangeError4 = RangeError;
-                _mod16491.invariant(_mod16555.isUnicodeRegionSubtag(GetOptionResult2), "Malformed unicode_region_subtag", RangeError);
-              }
-              const result1 = _mod16555.parseUnicodeLanguageId(locale);
-              if (undefined !== GetOptionResult) {
-                result1.lang = GetOptionResult;
-              }
-              if (undefined !== GetOptionResult1) {
-                result1.script = GetOptionResult1;
-              }
-              if (undefined !== GetOptionResult2) {
-                result1.region = GetOptionResult2;
-              }
-              const _Intl = Intl;
-              const emitUnicodeLocaleId = _mod16555.emitUnicodeLocaleId;
-              const __assign = module_1161.__assign;
-              module_1161;
-              const _Object = Object;
-              const obj2 = { lang: result1 };
-              const obj = module_1161;
-              const first = getCanonicalLocales(emitUnicodeLocaleId(__assign(obj.__assign({}, _mod16555.parseUnicodeLocaleId(locale)), obj2)))[0];
-              const obj3 = Object.create(null);
-              const GetOptionResult3 = _mod16491.GetOption(result, "calendar", "string", undefined, undefined);
-              if (undefined !== GetOptionResult3) {
-                if (!re5.test(GetOptionResult3)) {
-                  const _RangeError5 = RangeError;
-                  const self4 = this;
-                  const self5 = this;
-                  const rangeError = new RangeError("invalid calendar");
-                  throw rangeError;
-                }
-              }
-              obj3.ca = GetOptionResult3;
-              const GetOptionResult4 = _mod16491.GetOption(result, "collation", "string", undefined, undefined);
-              if (undefined !== GetOptionResult4) {
-                if (!re5.test(GetOptionResult4)) {
-                  const _RangeError6 = RangeError;
-                  const self6 = this;
-                  const self7 = this;
-                  const rangeError1 = new RangeError("invalid collation");
-                  throw rangeError1;
-                }
-              }
-              obj3.co = GetOptionResult4;
-              const GetOptionResult5 = _mod16491.GetOption(result, "firstDayOfWeek", "string", undefined, undefined);
-              let tmp91 = GetOptionResult5;
-              if (undefined !== GetOptionResult5) {
-                tmp91 = tmp93;
-                if (!re3.test(closure_7[+GetOptionResult5])) {
-                  const _RangeError7 = RangeError;
-                  const self8 = this;
-                  const self9 = this;
-                  const rangeError2 = new RangeError("Invalid firstDayOfWeek");
-                  throw rangeError2;
-                }
-              }
-              obj3.fw = tmp91;
-              obj3.hc = _mod16491.GetOption(result, "hourCycle", "string", ["h11", "h12", "h23", "h24"], undefined);
-              obj3.kf = _mod16491.GetOption(result, "caseFirst", "string", ["upper", "lower", "false"], undefined);
-              const GetOptionResult6 = _mod16491.GetOption(result, "numeric", "boolean", undefined, undefined);
-              let StringResult;
-              if (undefined !== GetOptionResult6) {
-                const _String = String;
-                StringResult = String(GetOptionResult6);
-              }
-              obj3.kn = StringResult;
-              const GetOptionResult7 = _mod16491.GetOption(result, "numberingSystem", "string", undefined, undefined);
-              if (undefined !== GetOptionResult7) {
-                if (!re5.test(GetOptionResult7)) {
-                  const _RangeError8 = RangeError;
-                  const self10 = this;
-                  const self11 = this;
-                  const rangeError3 = new RangeError("Invalid numberingSystem");
-                  throw rangeError3;
-                }
-              }
-              obj3.nu = GetOptionResult7;
-              let items1 = [];
-              const parseUnicodeLocaleIdResult = _mod16555.parseUnicodeLocaleId(first);
-              const extensions = parseUnicodeLocaleIdResult.extensions;
-              let num4 = 0;
-              let arr5 = items1;
-              let tmp119;
-              if (0 < extensions.length) {
-                do {
-                  let tmp120 = extensions[num4];
-                  let keywords = items1;
-                  let tmp122 = tmp118;
-                  let tmp123 = items1;
-                  if ("u" === tmp120.type) {
-                    let _Array = Array;
-                    if (Array.isArray(tmp120.keywords)) {
-                      keywords = tmp120.keywords;
-                    }
-                    tmp123 = keywords;
-                    tmp122 = tmp120;
-                  }
-                  num4 = num4 + 1;
-                  items1 = tmp123;
-                  tmp118 = tmp122;
-                  arr5 = tmp123;
-                  tmp119 = tmp122;
-                } while (num4 < extensions.length);
-              }
-              const _Object2 = Object;
-              const obj7 = Object.create(null);
-              for (let num5 = 0; num5 < prop.length; num5 = num5 + 1) {
-                let tmp129;
-                let tmp125 = prop[num5];
-                let num6 = 0;
-                let tmp130;
-                if (0 < arr5.length) {
-                  do {
-                    let tmp131 = arr5[num6];
-                    let tmp133 = tmp127;
-                    let tmp134 = tmp128;
-                    if (tmp131[0] === tmp125) {
-                      tmp134 = tmp131[1];
-                      tmp133 = tmp131;
-                    }
-                    num6 = num6 + 1;
-                    tmp127 = tmp133;
-                    tmp128 = tmp134;
-                    tmp129 = tmp133;
-                    tmp130 = tmp134;
-                  } while (num6 < arr5.length);
-                }
-                let concat = "".concat;
-                let tmp137 = tmp125 in obj3;
-                let invariantResult5 = _mod16491.invariant(tmp137, "".concat(tmp125, " must be in options"));
-                let tmp139 = obj3[tmp125];
-                if (undefined !== tmp139) {
-                  let concat2 = "Value for ".concat;
-                  let invariantResult6 = _mod16491.invariant(typeof tmp139 === "string", "Value for ".concat(tmp125, " must be a string"));
-                  if (tmp129) {
-                    tmp129[1] = tmp139;
-                    tmp130 = tmp139;
-                  } else {
-                    let items2 = [tmp125, tmp139];
-                    let arr3 = arr5.push(items2);
-                    tmp130 = tmp139;
-                  }
-                }
-                obj7[tmp125] = tmp130;
-              }
-              if (tmp119) {
-                tmp119.keywords = arr5;
-              } else if (arr5.length) {
-                const extensions1 = parseUnicodeLocaleIdResult.extensions;
-                const obj8 = { type: "u", keywords: arr5, attributes: [] };
-                extensions1.push(obj8);
-              }
-              const _Intl2 = Intl;
-              obj7.locale = Intl.getCanonicalLocales(_mod16555.emitUnicodeLocaleId(parseUnicodeLocaleIdResult))[0];
-              ({ locale: tmp14.locale, ca: tmp14.calendar, co: tmp14.collation, fw: tmp14.firstDayOfWeek, hc: tmp14.hourCycle } = obj7);
-              if (prop.indexOf("kf") > -1) {
-                defaultResult1.caseFirst = obj7.kf;
-              }
-              if (prop.indexOf("kn") > -1) {
-                defaultResult1.numeric = _mod16491.SameValue(obj7.kn, "true");
-              }
-              defaultResult1.numberingSystem = obj7.nu;
-            }
-          }
-          locale = locale.toString();
-        }
-      } else {
-        const _TypeError = TypeError;
-        const self2 = this;
-        const self3 = this;
-        const typeError2 = new TypeError("Intl.Locale must be called with 'new'");
-        throw typeError2;
-      }
-    }
-    maximize() {
-      const locale = getInternalSlots.default(this).locale;
-      try {
-        const tmp3 = addLikelySubtags(locale);
-        const obj = Object.create(Locale.prototype);
-        Locale(tmp3);
-        return obj;
-      } catch (err) {
-        const obj2 = Object.create(Locale.prototype);
-        Locale(locale);
-        return obj2;
-      }
-    }
-    minimize() {
-      locale = closure_2.default(this).locale;
-      try {
-        tmp = Locale;
-        num = 0;
-        tmp2 = (function removeLikelySubtags(locale) {
-          let lang;
-          let obj11;
-          let obj5;
-          let obj8;
-          let region;
-          let script;
-          let tmp11;
-          let tmp14;
-          let variants;
-          const tmp2 = closure_1_6(locale);
-          if (tmp2) {
-            let emitUnicodeLocaleId3Result;
-            const emitUnicodeLanguageId = Locale(closure_1_1[3]).emitUnicodeLanguageId;
-            const __assign = Locale(closure_1_1[0]).__assign;
-            Locale(closure_1_1[0]);
-            const obj2 = { variants: [] };
-            const obj = Locale(closure_1_1[0]);
-            const result = emitUnicodeLanguageId(__assign(obj.__assign({}, Locale(closure_1_1[3]).parseUnicodeLanguageId(tmp2)), obj2));
-            const parseUnicodeLocaleIdResult = Locale(closure_1_1[3]).parseUnicodeLocaleId(locale);
-            ({ lang, script, region, variants } = parseUnicodeLocaleIdResult.lang);
-            const obj3 = { lang, variants: [] };
-            if (closure_1_6(Locale(closure_1_1[3]).emitUnicodeLanguageId(obj3)) === result) {
-              const emitUnicodeLocaleId3 = tmp3(tmp4[3]).emitUnicodeLocaleId;
-              const __assign4 = Locale(closure_1_1[0]).__assign;
-              Locale(closure_1_1[0]);
-              const tmp3Result6 = Locale(closure_1_1[0]);
-              const __assignResult = tmp3Result6.__assign({}, parseUnicodeLocaleIdResult);
-              if (undefined === variants) {
-                variants = [];
-              }
-              if (!lang) {
-                lang = "und";
-              }
-              const obj4 = { lang: obj5 };
-              obj5 = { lang, script: "t", region: "AnalyticEvents", variants };
-              emitUnicodeLocaleId3Result = emitUnicodeLocaleId3(__assign4(__assignResult, obj4));
-            } else {
-              if (region) {
-                const obj6 = { lang, region, variants: [] };
-                if (closure_1_6(Locale(closure_1_1[3]).emitUnicodeLanguageId(obj6)) === result) {
-                  const emitUnicodeLocaleId2 = tmp3(tmp4[3]).emitUnicodeLocaleId;
-                  const __assign3 = Locale(closure_1_1[0]).__assign;
-                  Locale(closure_1_1[0]);
-                  let items = variants;
-                  const tmp3Result8 = Locale(closure_1_1[0]);
-                  const __assignResult1 = tmp3Result8.__assign({}, parseUnicodeLocaleIdResult);
-                  if (undefined === variants) {
-                    items = [];
-                  }
-                  const obj7 = { lang: obj8 };
-                  obj8 = { lang: tmp14, script: "isArray", region, variants: items };
-                  tmp14 = lang || "und";
-                  emitUnicodeLocaleId3Result = emitUnicodeLocaleId2(__assign3(__assignResult1, obj7));
-                }
-              }
-              emitUnicodeLocaleId3Result = locale;
-              if (script) {
-                emitUnicodeLocaleId3Result = locale;
-                const obj9 = { lang, script, variants: [] };
-                if (closure_1_6(Locale(closure_1_1[3]).emitUnicodeLanguageId(obj9)) === result) {
-                  const emitUnicodeLocaleId = tmp3(tmp4[3]).emitUnicodeLocaleId;
-                  const __assign2 = Locale(closure_1_1[0]).__assign;
-                  Locale(closure_1_1[0]);
-                  let items1 = variants;
-                  const tmp3Result10 = Locale(closure_1_1[0]);
-                  const __assignResult2 = tmp3Result10.__assign({}, parseUnicodeLocaleIdResult);
-                  if (undefined === variants) {
-                    items1 = [];
-                  }
-                  const obj10 = { lang: obj11 };
-                  obj11 = { lang: tmp11, script, region: "t", variants: items1 };
-                  tmp11 = lang || "und";
-                  emitUnicodeLocaleId3Result = emitUnicodeLocaleId(__assign2(__assignResult2, obj10));
-                }
-              }
-            }
-            return emitUnicodeLocaleId3Result;
-          } else {
-            return locale;
-          }
-        })(locale);
-        obj = Object.create(Locale.prototype);
-        tmp4 = Locale(tmp2);
-        return obj;
-      } catch (err) {
-        tmp5 = Locale;
-        obj1 = Object.create(Locale.prototype);
-        tmp7 = Locale(locale);
-        return obj1;
-      }
-      return;
-    }
-    toString() {
-      return getInternalSlots.default(this).locale;
-    }
-    getCalendars() {
-      const self = this;
-      const defaultResult = getInternalSlots.default(this);
-      const calendar = defaultResult.calendar;
-      let region;
-      if ("root" !== defaultResult.locale) {
-        region = self.maximize().region;
-      }
-      let calendarPreferenceDataForRegion = Locale(dependencyMap[4]).getCalendarPreferenceDataForRegion(region);
-      if (undefined !== calendar) {
-        const items = [calendar];
-        calendarPreferenceDataForRegion = items;
-      }
-      return Array.from(calendarPreferenceDataForRegion);
-    }
-    getCollations() {
-      defaultResult = closure_1_2.default(this);
-      collation = defaultResult.collation;
-      supportedValuesOfResult = Locale(closure_1_1[5]).supportedValuesOf("collation", defaultResult.locale);
-      found = supportedValuesOfResult.filter((item) => "standard" !== item && "search" !== item);
-      sorted = found.sort();
-      tmp3 = found;
-      if (undefined !== collation) {
-        items = [];
-        items[0] = collation;
-        tmp3 = items;
-      }
-      return Array.from(tmp3);
-    }
-    getHourCycles() {
-      let hourCycle;
-      let locale;
-      const self = this;
-      const defaultResult = getInternalSlots.default(this);
-      const tmp2 = Locale;
-      const tmp3 = dependencyMap;
-      if (Locale(dependencyMap[2]).HasOwnProperty(defaultResult, "initializedLocale")) {
-        ({ hourCycle, locale } = getInternalSlots.default(self));
-        let region;
-        getInternalSlots.default(self);
-        if ("root" !== locale) {
-          region = self.maximize().region;
-        }
-        let hourCyclesPreferenceDataForLocaleOrRegion = tmp2(tmp3[4]).getHourCyclesPreferenceDataForLocaleOrRegion(locale, region);
-        if (undefined !== hourCycle) {
-          const items = [hourCycle];
-          hourCyclesPreferenceDataForLocaleOrRegion = items;
-        }
-        const _Array = Array;
-        return Array.from(hourCyclesPreferenceDataForLocaleOrRegion);
-      } else {
-        const _TypeError = TypeError;
-        const self2 = this;
-        const self3 = this;
-        const typeError = new TypeError("Error uninitialized locale");
-        throw typeError;
-      }
-    }
-    getNumberingSystems() {
-      let __spreadArrayResult;
-      const defaultResult = getInternalSlots.default(this);
-      const numberingSystem = defaultResult.numberingSystem;
-      const language = this.language;
-      const tmp4 = Locale(dependencyMap[6]).numberingSystems[defaultResult.locale] ?? tmp2(tmp3[6]).numberingSystems[language];
-      const items = [];
-      if (tmp4) {
-        const tmp2Result = Locale(dependencyMap[0]);
-        __spreadArrayResult = tmp2Result.__spreadArray(items, tmp4, true);
-      } else {
-        __spreadArrayResult = items;
-      }
-      if (undefined !== numberingSystem) {
-        const items1 = [numberingSystem];
-        __spreadArrayResult = items1;
-      }
-      return Array.from(__spreadArrayResult);
-    }
-    getTimeZones() {
-      const region = Locale(dependencyMap[3]).parseUnicodeLanguageId(getInternalSlots.default(this).locale).region;
-      let arr;
-      const tmp = Locale;
-      const tmp2 = dependencyMap;
-      if (region) {
-        const timeZonePreferenceForRegion = tmp(tmp2[4]).getTimeZonePreferenceForRegion(region);
-        const sorted = timeZonePreferenceForRegion.sort();
-        const _Array = Array;
-        arr = Array.from(timeZonePreferenceForRegion);
-      }
-      return arr;
-    }
-    getTextInfo() {
-      const obj = Object.create(Object.prototype);
-      let str2 = "ltr";
-      const str = this.minimize();
-      const str1 = str.toString();
-      const tmp3 = Locale;
-      const tmp4 = dependencyMap;
-      if ("right-to-left" === Locale(dependencyMap[7]).characterOrders[str1]) {
-        str2 = "rtl";
-      }
-      const dataProperty = tmp3(tmp4[2]).createDataProperty(obj, "direction", str2);
-      return obj;
-    }
-    getWeekInfo() {
-      const self = this;
-      const obj2 = Object.create(Object.prototype);
-      const defaultResult = getInternalSlots.default(this);
-      const obj = getInternalSlots;
-      if (Locale(dependencyMap[2]).HasOwnProperty(defaultResult, "initializedLocale")) {
-        let region;
-        if ("root" !== obj.default(self).locale) {
-          region = self.maximize().region;
-        }
-        const weekDataForRegion = tmp3(tmp4[4]).getWeekDataForRegion(region);
-        const weekend = weekDataForRegion.weekend;
-        const dataProperty = tmp3(tmp4[2]).createDataProperty(obj2, "firstDay", weekDataForRegion.firstDay);
-        const dataProperty1 = tmp3(tmp4[2]).createDataProperty(obj2, "weekend", weekend);
-        const dataProperty2 = tmp3(tmp4[2]).createDataProperty(obj2, "minimalDays", weekDataForRegion.minimalDays);
-        const firstDayOfWeek = defaultResult.firstDayOfWeek;
-        if (undefined !== firstDayOfWeek) {
-          obj2.firstDay = firstDayOfWeek;
-        }
-        return obj2;
-      } else {
-        const _TypeError = TypeError;
-        const self2 = this;
-        const self3 = this;
-        const typeError = new TypeError("Error uninitialized locale");
-        throw typeError;
-      }
-    }
-  }
-  let obj = {
-    get() {
-      const locale = getInternalSlots.default(this).locale;
-      return Locale(dependencyMap[3]).emitUnicodeLanguageId(Locale(dependencyMap[3]).parseUnicodeLanguageId(locale));
-    },
-    enumerable: false,
-    configurable: true
-  };
-  Object.defineProperty(Locale.prototype, "baseName", obj);
-  let obj2 = {
-    get() {
-      return getInternalSlots.default(this).calendar;
-    },
-    enumerable: false,
-    configurable: true
-  };
-  Object.defineProperty(Locale.prototype, "calendar", obj2);
-  let obj3 = {
-    get() {
-      return getInternalSlots.default(this).collation;
-    },
-    enumerable: false,
-    configurable: true
-  };
-  Object.defineProperty(Locale.prototype, "collation", obj3);
-  let obj4 = {
-    get() {
-      return getInternalSlots.default(this).caseFirst;
-    },
-    enumerable: false,
-    configurable: true
-  };
-  Object.defineProperty(Locale.prototype, "caseFirst", obj4);
-  let obj5 = {
-    get() {
-      return getInternalSlots.default(this).numeric;
-    },
-    enumerable: false,
-    configurable: true
-  };
-  Object.defineProperty(Locale.prototype, "numeric", obj5);
-  let obj6 = {
-    get() {
-      return getInternalSlots.default(this).numberingSystem;
-    },
-    enumerable: false,
-    configurable: true
-  };
-  Object.defineProperty(Locale.prototype, "numberingSystem", obj6);
-  let obj7 = {
-    get() {
-      return Locale(dependencyMap[3]).parseUnicodeLanguageId(getInternalSlots.default(this).locale).lang;
-    },
-    enumerable: false,
-    configurable: true
-  };
-  Object.defineProperty(Locale.prototype, "language", obj7);
-  let obj8 = {
-    get() {
-      return Locale(dependencyMap[3]).parseUnicodeLanguageId(getInternalSlots.default(this).locale).script;
-    },
-    enumerable: false,
-    configurable: true
-  };
-  Object.defineProperty(Locale.prototype, "script", obj8);
-  let obj9 = {
-    get() {
-      return Locale(dependencyMap[3]).parseUnicodeLanguageId(getInternalSlots.default(this).locale).region;
-    },
-    enumerable: false,
-    configurable: true
-  };
-  Object.defineProperty(Locale.prototype, "region", obj9);
-  let obj10 = {
-    get() {
-      const defaultResult = getInternalSlots.default(this);
-      if (Locale(dependencyMap[2]).HasOwnProperty(defaultResult, "initializedLocale")) {
-        return defaultResult.firstDayOfWeek;
-      } else {
-        const _TypeError = TypeError;
-        const self = this;
-        const self2 = this;
-        const typeError = new TypeError("Error uninitialized locale");
-        throw typeError;
-      }
-    },
-    enumerable: false,
-    configurable: true
-  };
-  Object.defineProperty(Locale.prototype, "firstDayOfWeek", obj10);
-  let obj11 = {
-    get() {
-      const defaultResult = getInternalSlots.default(this);
-      if (Locale(dependencyMap[2]).HasOwnProperty(defaultResult, "initializedLocale")) {
-        return defaultResult.hourCycle;
-      } else {
-        const _TypeError = TypeError;
-        const self = this;
-        const self2 = this;
-        const typeError = new TypeError("Error uninitialized locale");
-        throw typeError;
-      }
-    },
-    enumerable: false,
-    configurable: true
-  };
-  Object.defineProperty(Locale.prototype, "hourCycle", obj11);
-  Locale.relevantExtensionKeys = relevantExtensionKeys;
-  Locale.polyfilled = true;
-  return Locale;
-})();
-try {
-  const _Symbol = Symbol;
-  if (typeof Symbol !== "undefined") {
-    let _Object2 = Object;
-    const _Symbol2 = Symbol;
-    Object.defineProperty(tmp2.prototype, Symbol.toStringTag, { value: "Intl.Locale", writable: false, enumerable: false, configurable: true });
-  }
-  let _Object = Object;
-  let str = "length";
-  Object.defineProperty(tmp2.prototype.constructor, "length", { value: 1, writable: false, enumerable: false, configurable: true });
-  exports.default = tmp2;
-} catch (err) {
-}
-const Locale_export = tmp2;
-
-export { Locale_export as Locale };
+export default obj;

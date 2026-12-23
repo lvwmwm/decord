@@ -1,10 +1,10 @@
-// Module ID: 8646
-// Function ID: 8647
+// Module ID: 8744
+// Function ID: 8745
 // Name: SyntaxHighlighter
 // Dependencies: [5, 2]
 // Exports: segment
 
-// Module 8646 (SyntaxHighlighter)
+// Module 8744 (SyntaxHighlighter)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

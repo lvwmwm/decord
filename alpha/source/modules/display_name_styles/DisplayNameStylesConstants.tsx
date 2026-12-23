@@ -1,12 +1,12 @@
-// Module ID: 1400
-// Function ID: 1401
+// Module ID: 1401
+// Function ID: 1402
 // Name: DisplayNameStylesConstants
-// Dependencies: [1401, 1402, 2]
+// Dependencies: [1402, 1403, 2]
 // Exports: getColorPresetsForEffect
 
-// Module 1400 (DisplayNameStylesConstants)
-import DisplayNameFont from "DisplayNameFont" /* 1401 */;
-import DisplayNameEffect from "DisplayNameEffect" /* 1402 */;
+// Module 1401 (DisplayNameStylesConstants)
+import DisplayNameFont from "DisplayNameFont" /* 1402 */;
+import DisplayNameEffect from "DisplayNameEffect" /* 1403 */;
 import size from "module_2" /* 2 */;
 
 let items = [DisplayNameFont.DisplayNameFont.PLAYPEN_SANS, DisplayNameFont.DisplayNameFont.ORBITRON, DisplayNameFont.DisplayNameFont.NEW_ROCKER, DisplayNameFont.DisplayNameFont.KALAM];

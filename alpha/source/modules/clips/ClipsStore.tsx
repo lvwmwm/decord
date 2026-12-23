@@ -1,24 +1,24 @@
-// Module ID: 2146
-// Function ID: 2147
+// Module ID: 2147
+// Function ID: 2148
 // Name: ClipsStore
-// Dependencies: [32, 5, 2147, 502, 6641, 1071, 5598, 16342, 5113, 16343, 1409, 16344, 16346, 16347, 504, 572, 2]
+// Dependencies: [32, 5, 2148, 502, 6737, 1071, 5695, 16465, 5210, 16466, 1410, 16467, 16469, 16470, 504, 572, 2]
 
-// Module 2146 (ClipsStore)
+// Module 2147 (ClipsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FlagUtils from "FlagUtils" /* 1409 */;
-import DiscordNativeDefault from "DiscordNative" /* 5113 */;
-import ClipsDefaultSettingsUtils from "ClipsDefaultSettingsUtils" /* 16342 */;
-import clipPOVOverlap from "clipPOVOverlap" /* 16344 */;
-import DistributedClipsExperimentDefault from "DistributedClipsExperiment" /* 16346 */;
-import AutoclippingDefaultOverrideExperiment2 from "AutoclippingDefaultOverrideExperiment" /* 16347 */;
+import FlagUtils from "FlagUtils" /* 1410 */;
+import DiscordNativeDefault from "DiscordNative" /* 5210 */;
+import ClipsDefaultSettingsUtils from "ClipsDefaultSettingsUtils" /* 16465 */;
+import clipPOVOverlap from "clipPOVOverlap" /* 16467 */;
+import DistributedClipsExperimentDefault from "DistributedClipsExperiment" /* 16469 */;
+import AutoclippingDefaultOverrideExperiment2 from "AutoclippingDefaultOverrideExperiment" /* 16470 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RunningGameStore from "RunningGameStore" /* 2147 */;
+import RunningGameStore from "RunningGameStore" /* 2148 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ClipsConstants from "ClipsConstants" /* 6641 */;
+import ClipsConstants from "ClipsConstants" /* 6737 */;
 import Constants from "Constants" /* 1071 */;
-import StreamSettingsConstants from "StreamSettingsConstants" /* 5598 */;
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5695 */;
 import size from "module_2" /* 2 */;
 
 let _null, c4, c5, closure_2, revision;

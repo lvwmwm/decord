@@ -1,15 +1,15 @@
-// Module ID: 18993
-// Function ID: 18994
+// Module ID: 19111
+// Function ID: 19112
 // Name: MentionSubtitle
-// Dependencies: [19, 17, 21, 18994, 6822, 6872, 5827, 1114, 2]
+// Dependencies: [19, 17, 21, 19112, 6918, 6968, 5923, 1114, 2]
 // Exports: default
 
-// Module 18993 (MentionSubtitle)
+// Module 19111 (MentionSubtitle)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6822 */;
-import useSubtitleStyles from "useSubtitleStyles" /* 18994 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6918 */;
+import useSubtitleStyles from "useSubtitleStyles" /* 19112 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -36,14 +36,14 @@ export default function MentionSubtitle(channel) {
     channelIconComponentWithGuild = tmpResult.getChannelIconComponentWithGuild(channel, guild);
   }
   if (channelIconComponentWithGuild == null) {
-    channelIconComponentWithGuild = tmp(6872).TextIcon;
+    channelIconComponentWithGuild = tmp(6968).TextIcon;
   }
   const obj2 = { style: subtitleStyles.subtitleRow, children: items };
   items = [, ];
   const obj3 = { size: "xxs", color: "icon-muted", style: subtitleStyles.channelIcon };
   items[0] = _false(channelIconComponentWithGuild, obj3);
   const obj4 = { variant: "body-xs/medium", color: "text-muted", lineClamp: 1, style: subtitleStyles.subtitleText, children: intl.format(intl2.t.L9YdGH, obj5) };
-  const Text = tmp(5827).Text;
+  const Text = tmp(5923).Text;
   intl = tmp(1114).intl;
   obj5 = {
     channelName,

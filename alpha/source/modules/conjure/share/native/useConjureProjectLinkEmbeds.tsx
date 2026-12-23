@@ -1,22 +1,23 @@
-// Module ID: 12237
-// Function ID: 12238
+// Module ID: 12351
+// Function ID: 12352
 // Name: useConjureProjectLinkEmbeds
-// Dependencies: [32, 19, 2173, 5151, 5212, 5163, 5231, 1391, 5453, 12238, 5929, 5950, 504, 5692, 1455, 12239, 12242, 12244, 12245, 2]
+// Dependencies: [32, 19, 5397, 2174, 5248, 5309, 5260, 5328, 1392, 5550, 12352, 6025, 6046, 504, 5788, 1456, 12353, 12356, 12358, 12359, 2]
 // Exports: default
 
-// Module 12237 (useConjureProjectLinkEmbeds)
-import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12239 */;
-import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12242 */;
+// Module 12351 (useConjureProjectLinkEmbeds)
+import conjureProjectLinkCard2 from "conjureProjectLinkCard" /* 12353 */;
+import loadConjureSharedProjectDefault from "loadConjureSharedProject" /* 12356 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2173 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import UserStore from "UserStore" /* 1391 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12238 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import UserStore from "UserStore" /* 1392 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12352 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -26,7 +27,7 @@ let result = size.fileFinishedImporting("modules/conjure/share/native/useConjure
 
 export default function useConjureProjectLinkEmbeds(channelId) {
   let conjureProjectLinkExpansionStore;
-  let memo2;
+  let hasConjureGuild;
   let stateFromStoresObject;
   _require = channelId;
   let items = [channelId];
@@ -42,8 +43,8 @@ export default function useConjureProjectLinkEmbeds(channelId) {
         ({ code, url, type } = nextResult);
         let tmp2 = channelId;
         let tmp3 = memo1;
-        if (type === channelId(memo1[10]).CodedLinkType.CONJURE_PROJECT) {
-          let tmp2Result = tmp2(tmp3[11]);
+        if (type === channelId(memo1[11]).CodedLinkType.CONJURE_PROJECT) {
+          let tmp2Result = tmp2(tmp3[12]);
           let result = tmp2Result.conjureProjectLinkTicket(url);
           let str = result;
           let tmp6 = result;
@@ -78,7 +79,7 @@ export default function useConjureProjectLinkEmbeds(channelId) {
   });
   channelId = channelId.channelId;
   let obj2 = require("get initialized");
-  const items3 = [memo2];
+  const items3 = [hasConjureGuild];
   const items4 = [channelId];
   const stateFromStores1 = obj2.useStateFromStores(items3, () => {
     const channel = ChannelStore.getChannel(channelId);
@@ -92,18 +93,18 @@ export default function useConjureProjectLinkEmbeds(channelId) {
     return guild_id;
   }, items4);
   const items5 = [stateFromStores1, channelId];
-  memo2 = channelId.useMemo(() => ({ guildId: stateFromStores1, channelId }), items5);
+  const memo2 = channelId.useMemo(() => ({ guildId: stateFromStores1, channelId }), items5);
   const obj3 = require("ConjureGuildExperiment");
   const obj4 = { autoTrackExposure: memo1.length > 0 };
-  const hasConjureGuild = obj3.useHasConjureGuild("useConjureProjectLinkEmbeds", obj4);
+  hasConjureGuild = obj3.useHasConjureGuild("useConjureProjectLinkEmbeds", obj4);
   let tmp6 = require("get initialized");
-  const items6 = [ConjureSharedProjectStore, stateFromStores1, ConjureProjectStore, UserStore, , , , , ];
+  const items6 = [stateFromStores1, ConjureSharedProjectStore, memo2, ConjureProjectStore, UserStore, , , , , ];
   const useStateFromStoresObject = tmp6.useStateFromStoresObject;
-  items6[4] = require("ApexExperiment").ApexExperimentStore;
-  items6[5] = memo2;
+  items6[5] = require("ApexExperiment").ApexExperimentStore;
   items6[6] = hasConjureGuild;
   items6[7] = stateFromStoresObject;
   items6[8] = conjureProjectLinkExpansionStore;
+  items6[9] = PermissionStore;
   const items7 = [memo1, memo2, hasConjureGuild];
   stateFromStoresObject = useStateFromStoresObject(items6, () => {
     const obj = {};
@@ -154,10 +155,10 @@ export default function useConjureProjectLinkEmbeds(channelId) {
           }
           let tmp14 = "ready" === type;
           if (tmp14) {
-            tmp14 = null == tmp12.creatorName;
+            tmp14 = null == tmp12.creator;
           }
           if (tmp14) {
-            let tmp9Result = tmp9(12244);
+            let tmp9Result = tmp9(12358);
             let messageAuthor = tmp9Result.requestMessageAuthor(tmp12.ownerId);
           }
           continue;

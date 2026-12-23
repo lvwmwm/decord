@@ -1,10 +1,10 @@
-// Module ID: 8011
-// Function ID: 8012
+// Module ID: 8109
+// Function ID: 8110
 // Name: TwoWayLinkDiscordConsent
-// Dependencies: [5, 32, 19, 17, 1071, 21, 3, 5299, 8002, 1509, 7757, 1259, 7973, 38, 6770, 7692, 5841, 1114, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 3, 5396, 8100, 1510, 7855, 1259, 8071, 38, 6866, 7788, 5937, 1114, 2]
 // Exports: TwoWayLinkDiscordConsent
 
-// Module 8011 (TwoWayLinkDiscordConsent)
+// Module 8109 (TwoWayLinkDiscordConsent)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let name, platform_type, str, v0;

@@ -1,22 +1,22 @@
-// Module ID: 14836
-// Function ID: 14837
+// Module ID: 14953
+// Function ID: 14954
 // Name: StageSectionHeader
-// Dependencies: [19, 17, 21, 5299, 575, 1661, 5853, 5827, 1189, 7730, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 1662, 5949, 5923, 1189, 7828, 2]
 // Exports: default
 
-// Module 14836 (StageSectionHeader)
+// Module 14953 (StageSectionHeader)
 import nativeDefault from "native" /* 575 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7730 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7828 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 let obj1, str;
 
 let c3;
@@ -57,8 +57,8 @@ export default function StageSectionHeader(children) {
   ({ label, count, collapsed, onToggleCollapse } = children);
   const tmp = closure_7();
   let items = [closure_8, , ];
-  const useAnimatedStyle = _mod1661.useAnimatedStyle;
-  _mod1661;
+  const useAnimatedStyle = _mod1662.useAnimatedStyle;
+  _mod1662;
   items[1] = timing_timing.withTiming;
   items[2] = collapsed;
   let c0;
@@ -99,7 +99,7 @@ export default function StageSectionHeader(children) {
   items3[1] = tmp9Result;
   const obj5 = { style: tmp.collapseButton, children: metroRequire(View, obj6) };
   obj6 = { style: animatedStyle, children: metroRequire(Icon, obj7) };
-  View = _modDef1661.View;
+  View = _modDef1662.View;
   obj7 = { source: AssetRegistryDefault, style: tmp.collapseIcon };
   Icon = tmp2(1189).Icon;
   items3[2] = metroRequire(React3, obj5);

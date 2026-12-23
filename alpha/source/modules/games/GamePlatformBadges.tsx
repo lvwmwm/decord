@@ -1,13 +1,13 @@
-// Module ID: 13685
-// Function ID: 13686
+// Module ID: 13802
+// Function ID: 13803
 // Name: GamePlatformBadges
-// Dependencies: [13684, 1114, 2, 13686]
+// Dependencies: [13801, 1114, 2, 13803]
 // Exports: getGamePlatformAvailabilityLabel
 
-// Module 13685 (GamePlatformBadges)
+// Module 13802 (GamePlatformBadges)
 import intl5 from "intl" /* 1114 */;
-import GamePlatformAvailability from "GamePlatformAvailability" /* 13684 */;
-import GamePlatformAvailabilityUtils from "GamePlatformAvailabilityUtils" /* 13686 */;
+import GamePlatformAvailability from "GamePlatformAvailability" /* 13801 */;
+import GamePlatformAvailabilityUtils from "GamePlatformAvailabilityUtils" /* 13803 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/games/GamePlatformBadges.tsx");

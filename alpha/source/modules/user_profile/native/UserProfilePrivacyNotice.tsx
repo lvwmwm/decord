@@ -1,27 +1,27 @@
-// Module ID: 16267
-// Function ID: 16268
+// Module ID: 16390
+// Function ID: 16391
 // Name: UserProfilePrivacyNotice
-// Dependencies: [32, 19, 17, 1071, 5146, 21, 5299, 575, 1198, 1114, 8414, 5127, 5135, 9797, 5827, 8341, 6040, 6933, 7008, 2]
+// Dependencies: [32, 19, 17, 1071, 5243, 21, 5396, 575, 1198, 1114, 8512, 5224, 5232, 9911, 5923, 8439, 6136, 7029, 7104, 2]
 // Exports: default, useIsPrivacyNoticeVisible
 
-// Module 16267 (UserProfilePrivacyNotice)
+// Module 16390 (UserProfilePrivacyNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import UserSettings from "UserSettings" /* 5127 */;
-import dismissible_content from "dismissible_content" /* 5135 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6040 */;
-import XSmallIcon from "XSmallIcon" /* 7008 */;
-import useUserIsTeen from "useUserIsTeen" /* 8414 */;
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9797 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import dismissible_content from "dismissible_content" /* 5232 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6136 */;
+import XSmallIcon from "XSmallIcon" /* 7104 */;
+import useUserIsTeen from "useUserIsTeen" /* 8512 */;
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9911 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -55,7 +55,7 @@ export default function UserProfilePrivacyNotice() {
     if (tmp) {
       const tmp3 = require;
       if (setting !== preloaded_user_settings.ProfileVisibility.FRIENDS_AND_ALL_GUILDS) {
-        const items = [tmp3(5135).DismissibleContent.PRIVATE_PROFILE_INLINE_NOTICE];
+        const items = [tmp3(5232).DismissibleContent.PRIVATE_PROFILE_INLINE_NOTICE];
       }
       return [];
     }
@@ -95,7 +95,7 @@ export default function UserProfilePrivacyNotice() {
     const obj4 = { style: tmp.icon, children: closure_7(CircleInformationIcon.CircleInformationIcon, { size: "xs", color: "icon-feedback-info" }) };
     items1 = [closure_7(View, obj4), , ];
     const obj5 = { style: tmp.text, variant: "body-sm/normal", color: "text-default", children: intl.format(dqQ7AN, obj6) };
-    const Text = tmp2(5827).Text;
+    const Text = tmp2(5923).Text;
     intl = tmp2(1114).intl;
     obj6 = { privacySettingsLink: callback };
     items1[1] = closure_7(Text, obj5);
@@ -108,7 +108,7 @@ export default function UserProfilePrivacyNotice() {
       style: tmp.closeButton,
       children: closure_7(XSmallIcon.XSmallIcon, { size: "xs", color: "icon-feedback-info" })
     };
-    const PressableOpacity = tmp2(6933).PressableOpacity;
+    const PressableOpacity = tmp2(7029).PressableOpacity;
     intl2 = tmp2(1114).intl;
     items1[2] = closure_7(PressableOpacity, obj7);
     return closure_8(View, obj3);
@@ -127,7 +127,7 @@ export function useIsPrivacyNoticeVisible() {
     if (tmp) {
       const tmp3 = require;
       if (setting !== preloaded_user_settings.ProfileVisibility.FRIENDS_AND_ALL_GUILDS) {
-        const items = [tmp3(5135).DismissibleContent.PRIVATE_PROFILE_INLINE_NOTICE];
+        const items = [tmp3(5232).DismissibleContent.PRIVATE_PROFILE_INLINE_NOTICE];
       }
       return [];
     }

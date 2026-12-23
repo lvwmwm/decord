@@ -1,17 +1,17 @@
-// Module ID: 16584
-// Function ID: 16585
+// Module ID: 16707
+// Function ID: 16708
 // Name: polyfillsNative
-// Dependencies: [3, 16585, 16655, 16673, 16676, 16679, 1270, 1251, 2]
+// Dependencies: [3, 16708, 16778, 16796, 16799, 16802, 1270, 1251, 2]
 
-// Module 16584 (polyfillsNative)
+// Module 16707 (polyfillsNative)
 import _mod1251 from "module_1251" /* 1251 */;
 import Buffer from "Buffer" /* 1270 */;
-import _mod16679 from "module_16679" /* 16679 */;
+import _mod16802 from "module_16802" /* 16802 */;
 import Logger from "Logger" /* 3 */;
-import module_16585 from "module_16585" /* 16585 */;
-import react_native from "react-native" /* 16655 */;
-import getPluralRules from "getPluralRules" /* 16673 */;
-import module_16676 from "module_16676" /* 16676 */;
+import module_16708 from "module_16708" /* 16708 */;
+import react_native from "react-native" /* 16778 */;
+import getPluralRules from "getPluralRules" /* 16796 */;
+import module_16799 from "module_16799" /* 16799 */;
 import size from "module_2" /* 2 */;
 
 if (typeof process === "undefined") {
@@ -26,7 +26,7 @@ if (!global.self) {
   global.self = global;
 }
 if (null == window.crypto) {
-  const _module5 = _mod16679;
+  const _module5 = _mod16802;
   const _window = window;
   window.crypto = global.crypto;
 }

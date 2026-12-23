@@ -1,11 +1,11 @@
-// Module ID: 11071
-// Function ID: 11072
+// Module ID: 11185
+// Function ID: 11186
 // Name: useConjureAttachmentImage
-// Dependencies: [32, 19, 11067, 2]
+// Dependencies: [32, 19, 11181, 2]
 // Exports: useConjureAttachmentImage
 
-// Module 11071 (useConjureAttachmentImage)
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11067 */;
+// Module 11185 (useConjureAttachmentImage)
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11181 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

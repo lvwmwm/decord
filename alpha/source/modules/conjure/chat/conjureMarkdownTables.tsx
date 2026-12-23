@@ -1,11 +1,11 @@
-// Module ID: 11170
-// Function ID: 11171
+// Module ID: 11284
+// Function ID: 11285
 // Name: conjureMarkdownTables
-// Dependencies: [2076, 2]
+// Dependencies: [2077, 2]
 // Exports: closesCodeFence, createConjureTableRule, estimateMarkdownTableColumnWidths, hasConjureMarkdownTable, openingCodeFence
 
-// Module 11170 (conjureMarkdownTables)
-import _modDef2076 from "module_2076" /* 2076 */;
+// Module 11284 (conjureMarkdownTables)
+import _modDef2077 from "module_2077" /* 2077 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -580,7 +580,7 @@ export function createConjureTableRule(arg0) {
   let regex;
   importDefault = arg0;
   let obj = {
-    order: _modDef2076.defaultRules.table.order,
+    order: _modDef2077.defaultRules.table.order,
     match(str, formatInline) {
       if (true !== formatInline.formatInline) {
         if (true !== formatInline.inTable) {

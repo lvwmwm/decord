@@ -1,10 +1,10 @@
-// Module ID: 8473
-// Function ID: 8474
+// Module ID: 8571
+// Function ID: 8572
 // Name: EntitlementActionCreators
-// Dependencies: [5, 1071, 572, 1288, 6057, 2]
+// Dependencies: [5, 1071, 572, 1289, 6153, 2]
 // Exports: fetchGiftableEntitlements, fetchUserEntitlements, fetchUserEntitlementsForApplication
 
-// Module 8473 (EntitlementActionCreators)
+// Module 8571 (EntitlementActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

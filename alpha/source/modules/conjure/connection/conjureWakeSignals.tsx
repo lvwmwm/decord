@@ -1,13 +1,13 @@
-// Module ID: 15435
-// Function ID: 15436
+// Module ID: 15551
+// Function ID: 15552
 // Name: conjureWakeSignals
-// Dependencies: [1382, 5113, 1484, 2]
+// Dependencies: [1383, 5210, 1485, 2]
 // Exports: listenForConjureWake
 
-// Module 15435 (conjureWakeSignals)
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import NetworkUtilsDefault from "NetworkUtils" /* 1484 */;
-import DiscordNativeDefault from "DiscordNative" /* 5113 */;
+// Module 15551 (conjureWakeSignals)
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import NetworkUtilsDefault from "NetworkUtils" /* 1485 */;
+import DiscordNativeDefault from "DiscordNative" /* 5210 */;
 import size from "module_2" /* 2 */;
 
 let c3 = false;

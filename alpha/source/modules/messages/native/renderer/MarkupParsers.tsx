@@ -1,22 +1,22 @@
-// Module ID: 8640
-// Function ID: 8641
+// Module ID: 8738
+// Function ID: 8739
 // Name: MarkupParsers
-// Dependencies: [1071, 1088, 1459, 6791, 6918, 8641, 8645, 8650, 8651, 8665, 8669, 1245, 2]
+// Dependencies: [1071, 1088, 1460, 6887, 7014, 8739, 8743, 8748, 8749, 8763, 8767, 1245, 2]
 // Exports: parseEmbedDescriptionMarkup, parseEmbedTitleMarkup, parseEmbedTitleMarkupWithoutLinks, parseMessageMarkup, parsePollMarkup
 
-// Module 8640 (MarkupParsers)
+// Module 8738 (MarkupParsers)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6791 */;
-import markup_MarkupParser from "markup/MarkupParser" /* 6918 */;
-import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8641 */;
-import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8645 */;
-import LinearSyntaxHighlightingExperiment2 from "LinearSyntaxHighlightingExperiment" /* 8650 */;
-import ChangeLogStandardTemplate from "ChangeLogStandardTemplate" /* 8651 */;
-import renderMessageMarkup from "renderMessageMarkup" /* 8665 */;
-import parseNativeMarkupDefault from "parseNativeMarkup" /* 8669 */;
-import LRUCache_mod from "LRUCache" /* 1459 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6887 */;
+import markup_MarkupParser from "markup/MarkupParser" /* 7014 */;
+import NativeMarkdownExperiment from "NativeMarkdownExperiment" /* 8739 */;
+import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8743 */;
+import LinearSyntaxHighlightingExperiment2 from "LinearSyntaxHighlightingExperiment" /* 8748 */;
+import ChangeLogStandardTemplate from "ChangeLogStandardTemplate" /* 8749 */;
+import renderMessageMarkup from "renderMessageMarkup" /* 8763 */;
+import parseNativeMarkupDefault from "parseNativeMarkup" /* 8767 */;
+import LRUCache_mod from "LRUCache" /* 1460 */;
 import size from "module_2" /* 2 */;
 
 let LRUCache;

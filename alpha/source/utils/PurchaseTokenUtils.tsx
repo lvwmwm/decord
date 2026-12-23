@@ -1,13 +1,13 @@
-// Module ID: 6077
-// Function ID: 6078
+// Module ID: 6173
+// Function ID: 6174
 // Name: PurchaseTokenUtils
-// Dependencies: [5, 1088, 510, 1272, 2]
+// Dependencies: [5, 1088, 510, 1273, 2]
 // Exports: getPurchaseTokenHash
 
-// Module 6077 (PurchaseTokenUtils)
+// Module 6173 (PurchaseTokenUtils)
 import Storage3 from "Storage" /* 510 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import v1 from "v1" /* 1272 */;
+import v1 from "v1" /* 1273 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

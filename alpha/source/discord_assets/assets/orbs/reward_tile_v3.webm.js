@@ -1,8 +1,8 @@
-// Module ID: 9941
-// Function ID: 9942
+// Module ID: 10055
+// Function ID: 10056
 // Dependencies: [2]
 
-// Module 9941
+// Module 10055
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/reward_tile_v3.webm.js");

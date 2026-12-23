@@ -1,9 +1,0 @@
-// Module ID: 16377
-// Function ID: 16378
-// Dependencies: [16376]
-
-// Module 16377
-import _mod16376 from "module_16376" /* 16376 */;
-
-
-export default (arg0, arg1, arg2) => _mod16376(arg1, arg0, arg2);

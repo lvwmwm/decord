@@ -1,16 +1,16 @@
-// Module ID: 18200
-// Function ID: 18201
+// Module ID: 18315
+// Function ID: 18316
 // Name: PasskeyUpsellPromoSheet
-// Dependencies: [19, 1071, 5146, 21, 6023, 18201, 10889, 1114, 1382, 18202, 6159, 5841, 18199, 7397, 8341, 2]
+// Dependencies: [19, 1071, 5243, 21, 6119, 18316, 11002, 1114, 1383, 18317, 6255, 5937, 18314, 7493, 8439, 2]
 // Exports: default
 
-// Module 18200 (PasskeyUpsellPromoSheet)
+// Module 18315 (PasskeyUpsellPromoSheet)
 import Constants from "Constants" /* 1071 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import NativeCeremoniesDefault from "NativeCeremonies" /* 7397 */;
-import PasskeyUpsellActionCreatorsDefault from "PasskeyUpsellActionCreators" /* 18199 */;
-import PasskeyUpsellManagerDefault from "PasskeyUpsellManager" /* 18202 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import NativeCeremoniesDefault from "NativeCeremonies" /* 7493 */;
+import PasskeyUpsellActionCreatorsDefault from "PasskeyUpsellActionCreators" /* 18314 */;
+import PasskeyUpsellManagerDefault from "PasskeyUpsellManager" /* 18317 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -63,7 +63,7 @@ export default function PasswordlessUpsellPromoSheet() {
     stringResult = string(t.d6uxJy);
   }
   obj4 = { children: items };
-  ButtonGroup = tmp4(6159).ButtonGroup;
+  ButtonGroup = tmp4(6255).ButtonGroup;
   const obj5 = {
     size: "lg",
     onPress: function registerPasskey() {
@@ -100,7 +100,7 @@ export default function PasswordlessUpsellPromoSheet() {
     },
     text: intl3.string(require("intl").t.NIFmCJ)
   };
-  const Button = tmp4(5841).Button;
+  const Button = tmp4(5937).Button;
   intl3 = tmp4(1114).intl;
   items = [tmp(Button, obj5), ];
   const obj6 = {
@@ -114,7 +114,7 @@ export default function PasswordlessUpsellPromoSheet() {
     },
     text: intl4.string(require("intl").t["7J6/nG"])
   };
-  const Button2 = tmp4(5841).Button;
+  const Button2 = tmp4(5937).Button;
   intl4 = tmp4(1114).intl;
   items[1] = tmp(Button2, obj6);
   return tmp(PromoSheet, obj2);

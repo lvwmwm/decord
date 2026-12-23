@@ -1,27 +1,27 @@
-// Module ID: 20886
-// Function ID: 20887
+// Module ID: 21006
+// Function ID: 21007
 // Name: SoundboardSoundCreationPreview
-// Dependencies: [32, 5, 19, 17, 5300, 6812, 5660, 21, 575, 5299, 5846, 20887, 5818, 1661, 9032, 7412, 11275, 1382, 20879, 504, 5853, 8967, 16841, 6017, 1114, 6933, 6769, 19483, 8040, 20888, 5827, 2]
+// Dependencies: [32, 5, 19, 17, 5397, 6908, 5756, 21, 575, 5396, 5942, 21007, 5914, 1662, 9146, 7508, 11389, 1383, 20999, 504, 5949, 9082, 16956, 6113, 1114, 7029, 6865, 19598, 8138, 21008, 5923, 2]
 // Exports: default
 
-// Module 20886 (SoundboardSoundCreationPreview)
+// Module 21006 (SoundboardSoundCreationPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import Constants from "Constants" /* 5660 */;
-import useToken from "useToken" /* 5818 */;
-import ButtonConstants from "ButtonConstants" /* 5846 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import SoundboardConstants from "SoundboardConstants" /* 6812 */;
-import TextTrackTypeDefault from "TextTrackType" /* 9032 */;
-import SoundboardWaveformTrimFrame from "SoundboardWaveformTrimFrame" /* 20887 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import Constants from "Constants" /* 5756 */;
+import useToken from "useToken" /* 5914 */;
+import ButtonConstants from "ButtonConstants" /* 5942 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import SoundboardConstants from "SoundboardConstants" /* 6908 */;
+import TextTrackTypeDefault from "TextTrackType" /* 9146 */;
+import SoundboardWaveformTrimFrame from "SoundboardWaveformTrimFrame" /* 21007 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5, dependencyMap, diff, height, set;
@@ -36,7 +36,7 @@ let size;
 let size1;
 let tmp3;
 let unpackModuleId;
-const _modDef1661 = tmp3(1661);
+const _modDef1662 = tmp3(1662);
 function PlayheadLine(arg0) {
   let items2;
   let progress;
@@ -54,7 +54,7 @@ function PlayheadLine(arg0) {
   let c1;
   let c2;
   [tmp5, tmp6, tmp7, tmp8] = items;
-  const obj2 = _mod1661;
+  const obj2 = _mod1662;
   class SoundboardSoundCreationPreviewTsx1 {
     constructor() {
       obj = { left: null, opacity: null };
@@ -75,7 +75,7 @@ function PlayheadLine(arg0) {
   const animatedStyle = obj2.useAnimatedStyle(SoundboardSoundCreationPreviewTsx1);
   const obj3 = { pointerEvents: "none", style: items2 };
   items2 = [tmp.playheadLine, animatedStyle, { backgroundColor: token }];
-  return authStore(_modDef1661.View, obj3);
+  return authStore(_modDef1662.View, obj3);
 }
 let react = react_mod;
 const View = react_native.View;
@@ -123,11 +123,11 @@ let closure_17 = PlatformUtils.isIOS() ? (function VideoPreviewPlayer(onLoad) {
   uri = uri.uri;
   let volume = uri.volume;
   ({ onLoad, onEnd, onError } = uri);
-  let tmp = volume(7412)(onLoad);
+  let tmp = volume(7508)(onLoad);
   dependencyMap = tmp;
-  const tmp2 = volume(7412)(onEnd);
+  const tmp2 = volume(7508)(onEnd);
   let closure_3 = tmp2;
-  const tmp3 = volume(7412)(onError);
+  const tmp3 = volume(7508)(onError);
   let closure_4 = tmp3;
   const items = [uri, volume, tmp, tmp2, tmp3];
   const effect = react.useEffect(() => {
@@ -452,7 +452,7 @@ export default function SoundboardSoundCreationPreview(source) {
     if (!tmp2) {
       const result = sharedValue.set(tmp.fromRatio);
       set = sharedValue.set;
-      const obj = { duration: first2.durationMs, easing: _mod1661.Easing.linear };
+      const obj = { duration: first2.durationMs, easing: _mod1662.Easing.linear };
       const withTiming = timing_timing.withTiming;
       const toRatio = tmp.toRatio;
       timing_timing;

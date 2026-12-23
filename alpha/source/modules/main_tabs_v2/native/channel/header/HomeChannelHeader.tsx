@@ -1,17 +1,17 @@
-// Module ID: 15017
-// Function ID: 15018
+// Module ID: 15134
+// Function ID: 15135
 // Name: HomeChannelHeader
-// Dependencies: [19, 17, 21, 5299, 575, 15018, 5827, 1114, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 15135, 5923, 1114, 2]
 
-// Module 15017 (HomeChannelHeader)
+// Module 15134 (HomeChannelHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import HomeIcon from "HomeIcon" /* 15018 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import HomeIcon from "HomeIcon" /* 15135 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c3;

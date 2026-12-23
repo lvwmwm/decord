@@ -1,11 +1,11 @@
-// Module ID: 19373
-// Function ID: 19374
+// Module ID: 19491
+// Function ID: 19492
 // Name: useAnimatedKeyboardHeight
-// Dependencies: [16873, 2]
+// Dependencies: [16988, 2]
 // Exports: default
 
-// Module 19373 (useAnimatedKeyboardHeight)
-import AnimatedKeyboardProviderDefault from "AnimatedKeyboardProvider" /* 16873 */;
+// Module 19491 (useAnimatedKeyboardHeight)
+import AnimatedKeyboardProviderDefault from "AnimatedKeyboardProvider" /* 16988 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/keyboard/native/useAnimatedKeyboardHeight.tsx");

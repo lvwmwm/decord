@@ -1,19 +1,19 @@
-// Module ID: 16819
-// Function ID: 16820
+// Module ID: 16934
+// Function ID: 16935
 // Name: getNativeDiscordCustomTheme
-// Dependencies: [5323, 16327, 1244, 5438, 5306, 5296, 2]
+// Dependencies: [5420, 16450, 1244, 5535, 5403, 5393, 2]
 // Exports: default
 
-// Module 16819 (getNativeDiscordCustomTheme)
-import MobileThemesUtils from "MobileThemesUtils" /* 16327 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5323 */;
+// Module 16934 (getNativeDiscordCustomTheme)
+import MobileThemesUtils from "MobileThemesUtils" /* 16450 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5420 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
 const ClientThemesTypes = tmp(1244);
-const ColorUtils = tmp(5296);
-const shared = tmp(5306);
-const client_themes_ClientThemesUtils = tmp(5438);
+const ColorUtils = tmp(5393);
+const shared = tmp(5403);
+const client_themes_ClientThemesUtils = tmp(5535);
 const result = size.fileFinishedImporting("modules/activities/native/getNativeDiscordCustomTheme.tsx");
 
 export default function getNativeDiscordCustomTheme() {

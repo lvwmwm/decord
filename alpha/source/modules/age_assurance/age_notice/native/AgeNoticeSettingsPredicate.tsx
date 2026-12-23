@@ -1,12 +1,12 @@
-// Module ID: 17062
-// Function ID: 17063
+// Module ID: 17177
+// Function ID: 17178
 // Name: AgeNoticeSettingsPredicate
-// Dependencies: [5973, 5974, 2]
+// Dependencies: [6069, 6070, 2]
 // Exports: useIsAgeNoticeSettingsEnabled
 
-// Module 17062 (AgeNoticeSettingsPredicate)
-import AgeNoticeConstants from "AgeNoticeConstants" /* 5973 */;
-import AgeNoticeExperiment from "AgeNoticeExperiment" /* 5974 */;
+// Module 17177 (AgeNoticeSettingsPredicate)
+import AgeNoticeConstants from "AgeNoticeConstants" /* 6069 */;
+import AgeNoticeExperiment from "AgeNoticeExperiment" /* 6070 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = AgeNoticeConstants.AGE_NOTICE_SETTINGS_LOCATION;

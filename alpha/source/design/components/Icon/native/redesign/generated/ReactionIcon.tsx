@@ -1,14 +1,14 @@
-// Module ID: 9605
-// Function ID: 9606
+// Module ID: 9719
+// Function ID: 9720
 // Name: ReactionIcon
-// Dependencies: [19, 21, 575, 6022, 9606, 2]
+// Dependencies: [19, 21, 575, 6118, 9720, 2]
 // Exports: ReactionIcon
 
-// Module 9605 (ReactionIcon)
+// Module 9719 (ReactionIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 9606 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 9720 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

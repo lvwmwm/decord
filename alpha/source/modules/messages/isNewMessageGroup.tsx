@@ -1,13 +1,13 @@
-// Module ID: 12386
-// Function ID: 12387
+// Module ID: 12500
+// Function ID: 12501
 // Name: isNewMessageGroup
-// Dependencies: [1071, 1088, 6694, 11, 5124, 2]
+// Dependencies: [1071, 1088, 6790, 11, 5221, 2]
 // Exports: isNewGroupItem
 
-// Module 12386 (isNewMessageGroup)
+// Module 12500 (isNewMessageGroup)
 import DurationsDefault from "Durations" /* 1088 */;
-import DateUtils from "DateUtils" /* 5124 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6694 */;
+import DateUtils from "DateUtils" /* 5221 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6790 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -58,7 +58,7 @@ function isNewMessageGroup(isForumPost, content, hasFlag) {
                   let tmp19 = !isSameDayResult;
                   const tmp17 = require;
                   if (isSameDayResult) {
-                    const tmp17Result = tmp17(5124);
+                    const tmp17Result = tmp17(5221);
                     const isWithinIntervalResult = tmp17Result.isWithinInterval(content.timestamp, hasFlag.timestamp, closure_7);
                     let tmp22 = !isWithinIntervalResult;
                     if (isWithinIntervalResult) {

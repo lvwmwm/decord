@@ -1,26 +1,26 @@
-// Module ID: 19328
-// Function ID: 19329
+// Module ID: 19446
+// Function ID: 19447
 // Name: GuildRoleSubscriptionPurchaseCard
-// Dependencies: [32, 19, 17, 21, 5299, 575, 1636, 17718, 19323, 7720, 5827, 1189, 19329, 7063, 1114, 17728, 2]
+// Dependencies: [32, 19, 17, 21, 5396, 575, 1637, 17833, 19441, 7816, 5923, 1189, 19447, 7159, 1114, 17843, 2]
 // Exports: default
 
-// Module 19328 (GuildRoleSubscriptionPurchaseCard)
+// Module 19446 (GuildRoleSubscriptionPurchaseCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import BottomSheetModal from "BottomSheetModal" /* 7063 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7720 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17718 */;
-import GuildRoleSubscriptionCard from "GuildRoleSubscriptionCard" /* 17728 */;
-import Elements from "Elements" /* 19323 */;
-import SubscribeButtonDefault from "SubscribeButton" /* 19329 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import BottomSheetModal from "BottomSheetModal" /* 7159 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17833 */;
+import GuildRoleSubscriptionCard from "GuildRoleSubscriptionCard" /* 17843 */;
+import Elements from "Elements" /* 19441 */;
+import SubscribeButtonDefault from "SubscribeButton" /* 19447 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;

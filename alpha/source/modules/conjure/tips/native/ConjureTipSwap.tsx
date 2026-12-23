@@ -1,17 +1,17 @@
-// Module ID: 19541
-// Function ID: 19542
+// Module ID: 19654
+// Function ID: 19655
 // Name: ConjureTipSwap
-// Dependencies: [19, 21, 1661, 5853, 2]
+// Dependencies: [19, 21, 1662, 5949, 2]
 // Exports: default
 
-// Module 19541 (ConjureTipSwap)
+// Module 19654 (ConjureTipSwap)
 import Fragment from "Fragment" /* 21 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5853 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import timing_timing from "timing/timing" /* 5949 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 let set;
 
 function TipFade(children) {
@@ -19,16 +19,16 @@ function TipFade(children) {
   let tmp5;
   let sharedValue;
   children = children.children;
-  let obj = sharedValue(1661);
+  let obj = sharedValue(1662);
   sharedValue = obj.useSharedValue(0);
   const items = [sharedValue];
   const effect = react.useEffect(() => {
     let Easing;
     set = sharedValue.set;
-    let obj = { duration: 260, easing: Easing.out(_mod1661.Easing.ease) };
+    let obj = { duration: 260, easing: Easing.out(_mod1662.Easing.ease) };
     const withTiming = timing_timing.withTiming;
     timing_timing;
-    Easing = _mod1661.Easing;
+    Easing = _mod1662.Easing;
     const result = set(withTiming(1, obj));
     return () => {
       const obj = sharedValue(dependencyMap[2]);
@@ -38,7 +38,7 @@ function TipFade(children) {
   const items1 = [closure_6, sharedValue];
   let c0;
   [tmp4, tmp5] = items1;
-  const obj2 = sharedValue(1661);
+  const obj2 = sharedValue(1662);
   class ConjureTipSwapTsx2 {
     constructor() {
       const obj = { opacity: _undefined.get() };
@@ -50,7 +50,7 @@ function TipFade(children) {
   ConjureTipSwapTsx2.__workletHash = 3658078359029;
   ConjureTipSwapTsx2.__initData = tmp4;
   const style = obj2.useAnimatedStyle(ConjureTipSwapTsx2);
-  return jsx(_modDef1661.View, { style, children });
+  return jsx(_modDef1662.View, { style, children });
 }
 const jsx = Fragment.jsx;
 let closure_5 = { code: "(function ConjureTipSwapTsx1(){let[offset]=this.__closure;return{transform:[{translateY:offset.get()}]};})" };
@@ -63,23 +63,23 @@ export default function ConjureTipSwap(presentation) {
   presentation = presentation.presentation;
   let sharedValue;
   const render = presentation.render;
-  let obj = sharedValue(1661);
+  let obj = sharedValue(1662);
   sharedValue = obj.useSharedValue(10);
   let items = [sharedValue];
   const effect = react.useEffect(() => {
     let Easing;
     set = sharedValue.set;
-    let obj = { duration: 240, easing: Easing.out(_mod1661.Easing.ease) };
+    let obj = { duration: 240, easing: Easing.out(_mod1662.Easing.ease) };
     const withTiming = timing_timing.withTiming;
     timing_timing;
-    Easing = _mod1661.Easing;
+    Easing = _mod1662.Easing;
     const result = set(withTiming(0, obj));
     return () => {
       const obj = sharedValue(dependencyMap[2]);
       return obj.cancelAnimation(closure_1_0);
     };
   }, items);
-  const obj2 = sharedValue(1661);
+  const obj2 = sharedValue(1662);
   const items1 = [closure_5, sharedValue];
   let c0;
   [tmp4, tmp5] = items1;
@@ -98,6 +98,6 @@ export default function ConjureTipSwap(presentation) {
   ConjureTipSwapTsx1.__initData = tmp4;
   const animatedStyle = obj2.useAnimatedStyle(ConjureTipSwapTsx1);
   ({ children: render(presentation) });
-  const View = _modDef1661.View;
+  const View = _modDef1662.View;
   return <View style={animatedStyle}>{null}</View>;
 };

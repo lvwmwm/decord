@@ -1,10 +1,10 @@
-// Module ID: 14879
-// Function ID: 14880
+// Module ID: 14996
+// Function ID: 14997
 // Name: AdRefreshImmediateOnFocusExperiment
-// Dependencies: [1455, 2]
+// Dependencies: [1456, 2]
 
-// Module 14879 (AdRefreshImmediateOnFocusExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 14996 (AdRefreshImmediateOnFocusExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-11-ad-refresh-immediate-on-focus", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: false }, 2: { enabled: true }, 3: { enabled: true }, 4: { enabled: true }, 5: { enabled: true }, 6: { enabled: true }, 7: { enabled: true }, 8: { enabled: true }, 9: { enabled: true } } };

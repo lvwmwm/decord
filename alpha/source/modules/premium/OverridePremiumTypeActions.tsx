@@ -1,13 +1,13 @@
-// Module ID: 18204
-// Function ID: 18205
+// Module ID: 18319
+// Function ID: 18320
 // Name: OverridePremiumTypeActions
-// Dependencies: [1391, 572, 11098, 2]
+// Dependencies: [1392, 572, 11212, 2]
 // Exports: updateClientCreatedAtOverride, updateClientPremiumTypeOverride
 
-// Module 18204 (OverridePremiumTypeActions)
+// Module 18319 (OverridePremiumTypeActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import createMessage from "createMessage" /* 11098 */;
-import UserStore from "UserStore" /* 1391 */;
+import createMessage from "createMessage" /* 11212 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/OverridePremiumTypeActions.tsx");

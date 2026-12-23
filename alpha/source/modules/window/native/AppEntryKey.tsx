@@ -1,9 +1,9 @@
-// Module ID: 1649
-// Function ID: 1650
+// Module ID: 1650
+// Function ID: 1651
 // Name: AppEntryKey
 // Dependencies: [2]
 
-// Module 1649 (AppEntryKey)
+// Module 1650 (AppEntryKey)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/window/native/AppEntryKey.tsx");

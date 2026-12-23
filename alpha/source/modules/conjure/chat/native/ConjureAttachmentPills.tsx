@@ -1,20 +1,20 @@
-// Module ID: 19556
-// Function ID: 19557
+// Module ID: 19669
+// Function ID: 19670
 // Name: ConjureAttachmentPills
-// Dependencies: [32, 19, 17, 21, 5299, 575, 11071, 1114, 4434, 6023, 11026, 11072, 11067, 6015, 6926, 5827, 2]
+// Dependencies: [32, 19, 17, 21, 5396, 575, 11185, 1114, 4497, 6119, 11140, 11186, 11181, 6111, 7022, 5923, 2]
 // Exports: default
 
-// Module 19556 (ConjureAttachmentPills)
+// Module 19669 (ConjureAttachmentPills)
 import nativeDefault from "native" /* 575 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11067 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11071 */;
-import openConjureNativeImages from "openConjureNativeImages" /* 11072 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11181 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11185 */;
+import openConjureNativeImages from "openConjureNativeImages" /* 11186 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -59,7 +59,7 @@ function InlineNativeImage(image) {
   }, items);
   let tmp7Result2 = null;
   if (!gone) {
-    const obj2 = { style: single ? tmp.singleImageWrap : tmp.gridImageWrap, onPress: onOpen, accessibilityRole: "imagebutton", accessibilityLabel: intl.formatToPlainString(_modDef4434.GtNukg, obj3), children: tmp7Result };
+    const obj2 = { style: single ? tmp.singleImageWrap : tmp.gridImageWrap, onPress: onOpen, accessibilityRole: "imagebutton", accessibilityLabel: intl.formatToPlainString(_modDef4497.GtNukg, obj3), children: tmp7Result };
     intl = intl3.intl;
     obj3 = { name: image.name };
     const tmp8 = metroRequire;
@@ -70,7 +70,7 @@ function InlineNativeImage(image) {
     } else {
       const obj5 = { source: obj6, style: tmp.image, resizeMode: "cover", onError: handleError };
       obj6 = { uri: src };
-      tmp7Result = tmp7(tmp9(6023), obj5);
+      tmp7Result = tmp7(tmp9(6119), obj5);
     }
     tmp7Result2 = tmp7(tmp8, obj2);
   }

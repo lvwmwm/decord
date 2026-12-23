@@ -1,27 +1,27 @@
-// Module ID: 13764
-// Function ID: 13765
+// Module ID: 13881
+// Function ID: 13882
 // Name: SpamMessageHamActionSheet
-// Dependencies: [32, 19, 17, 1391, 21, 5299, 575, 504, 13759, 6018, 1114, 5736, 7720, 7719, 7777, 8320, 5841, 2]
+// Dependencies: [32, 19, 17, 1392, 21, 5396, 575, 504, 13876, 6114, 1114, 5832, 7816, 7815, 7875, 8418, 5937, 2]
 // Exports: default
 
-// Module 13764 (SpamMessageHamActionSheet)
+// Module 13881 (SpamMessageHamActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import components_Button_Button from "components/Button/Button" /* 5841 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7719 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7720 */;
-import ActionSheetCloseButton from "ActionSheetCloseButton" /* 7777 */;
-import _mod8320 from "module_8320" /* 8320 */;
-import useMessageRequestActions from "useMessageRequestActions" /* 13759 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7815 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
+import ActionSheetCloseButton from "ActionSheetCloseButton" /* 7875 */;
+import _mod8418 from "module_8418" /* 8418 */;
+import useMessageRequestActions from "useMessageRequestActions" /* 13876 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -114,7 +114,7 @@ export default function SpamMessageRequestHamActionSheet(arg0) {
       return closure_4(arg0);
     }
   };
-  const FormSwitchRow = _mod8320.FormSwitchRow;
+  const FormSwitchRow = _mod8418.FormSwitchRow;
   intl2 = intl4.intl;
   items2 = [closure_7(FormSwitchRow, obj8), ];
   const obj9 = { style: tmp.buttonContainer, children: closure_7(Button, obj10) };

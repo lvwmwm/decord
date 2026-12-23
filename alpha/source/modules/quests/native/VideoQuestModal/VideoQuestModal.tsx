@@ -1,20 +1,20 @@
-// Module ID: 17588
-// Function ID: 17589
+// Module ID: 17703
+// Function ID: 17704
 // Name: VideoQuestModal
-// Dependencies: [32, 19, 17, 17550, 1071, 21, 5299, 575, 17589, 14894, 9818, 17551, 8995, 1661, 5838, 1636, 17590, 7692, 17593, 17620, 9809, 9812, 14887, 6176, 12507, 2]
+// Dependencies: [32, 19, 17, 17665, 1071, 21, 5396, 575, 17704, 15011, 9932, 17666, 9109, 1662, 5934, 1637, 17705, 7788, 17708, 17735, 9923, 9926, 15004, 6272, 12621, 2]
 
-// Module 17588 (VideoQuestModal)
+// Module 17703 (VideoQuestModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import QuestUtils from "QuestUtils" /* 9809 */;
-import AnalyticsActions from "AnalyticsActions" /* 9818 */;
-import applyOrientationLock2 from "applyOrientationLock" /* 14894 */;
-import QuestDockConstants from "QuestDockConstants" /* 17550 */;
+import QuestUtils from "QuestUtils" /* 9923 */;
+import AnalyticsActions from "AnalyticsActions" /* 9932 */;
+import applyOrientationLock2 from "applyOrientationLock" /* 15011 */;
+import QuestDockConstants from "QuestDockConstants" /* 17665 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let set;

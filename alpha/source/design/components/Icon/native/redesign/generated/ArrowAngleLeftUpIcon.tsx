@@ -1,14 +1,14 @@
-// Module ID: 12477
-// Function ID: 12478
+// Module ID: 12591
+// Function ID: 12592
 // Name: ArrowAngleLeftUpIcon
-// Dependencies: [19, 21, 575, 6022, 12478, 2]
+// Dependencies: [19, 21, 575, 6118, 12592, 2]
 // Exports: ArrowAngleLeftUpIcon
 
-// Module 12477 (ArrowAngleLeftUpIcon)
+// Module 12591 (ArrowAngleLeftUpIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 12478 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 12592 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

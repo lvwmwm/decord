@@ -1,23 +1,23 @@
-// Module ID: 17295
-// Function ID: 17296
+// Module ID: 17410
+// Function ID: 17411
 // Name: FamilyCenterActivityItemPreview
-// Dependencies: [19, 17, 8936, 21, 5299, 17294, 575, 6023, 8921, 8960, 8924, 13477, 10224, 8837, 2120, 2117, 2]
+// Dependencies: [19, 17, 9050, 21, 5396, 17409, 575, 6119, 9035, 9074, 9038, 13594, 10338, 8914, 2121, 2118, 2]
 // Exports: default
 
-// Module 17295 (FamilyCenterActivityItemPreview)
+// Module 17410 (FamilyCenterActivityItemPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import utils from "utils" /* 2117 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2120 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import NameplateUtils from "NameplateUtils" /* 8921 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8924 */;
-import ProfileFrameConstants from "ProfileFrameConstants" /* 8936 */;
-import useMaybeFetchProfileFrameDefault from "useMaybeFetchProfileFrame" /* 8960 */;
-import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 17294 */;
+import utils from "utils" /* 2118 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import NameplateUtils from "NameplateUtils" /* 9035 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 9038 */;
+import ProfileFrameConstants from "ProfileFrameConstants" /* 9050 */;
+import useMaybeFetchProfileFrameDefault from "useMaybeFetchProfileFrame" /* 9074 */;
+import FamilyCenterActivityPurchaseRowUtils from "FamilyCenterActivityPurchaseRowUtils" /* 17409 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let size;
@@ -85,9 +85,9 @@ function SubscriptionPreview(arg0) {
   } else {
     const obj4 = FamilyCenterActivityPurchaseRowUtils;
     if (obj4.isGuildBoostSubscription(subscriptionPlanId)) {
-      let NitroWheelIcon = tmp5(10224).BoostGemIcon;
+      let NitroWheelIcon = tmp5(10338).BoostGemIcon;
     } else {
-      NitroWheelIcon = tmp5(8837).NitroWheelIcon;
+      NitroWheelIcon = tmp5(8914).NitroWheelIcon;
     }
     return <tmp8 style={styles.purchasePlaceholder}>{null}</tmp8>;
   }

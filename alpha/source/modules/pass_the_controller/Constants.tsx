@@ -1,14 +1,14 @@
-// Module ID: 15879
-// Function ID: 15880
+// Module ID: 15996
+// Function ID: 15997
 // Name: Constants
-// Dependencies: [2147, 5884, 15439, 504, 5889, 2]
+// Dependencies: [2148, 5980, 15555, 504, 5985, 2]
 // Exports: isPassTheControllerBlocked, useIsPassTheControllerBlocked
 
-// Module 15879 (Constants)
-import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
-import SocialSdkGameResolver from "SocialSdkGameResolver" /* 15439 */;
-import RunningGameStore from "RunningGameStore" /* 2147 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5884 */;
+// Module 15996 (Constants)
+import StreamKeyUtils from "StreamKeyUtils" /* 5985 */;
+import SocialSdkGameResolver from "SocialSdkGameResolver" /* 15555 */;
+import RunningGameStore from "RunningGameStore" /* 2148 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5980 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -61,7 +61,7 @@ export function useIsPassTheControllerBlocked(arg0) {
             const gameForPID = obj.getGameForPID(streamPid);
             flag = false;
             if (null != gameForPID) {
-              const tmp2Result = tmp2(15439);
+              const tmp2Result = tmp2(15555);
               const id = tmp2Result.withProcessIdentity(gameForPID).id;
               const hasItem = null != id && set.has(id);
               flag = hasItem;

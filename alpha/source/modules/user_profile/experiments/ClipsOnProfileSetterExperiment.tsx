@@ -1,10 +1,10 @@
-// Module ID: 16222
-// Function ID: 16223
+// Module ID: 16346
+// Function ID: 16347
 // Name: ClipsOnProfileSetterExperiment
-// Dependencies: [1455, 2]
+// Dependencies: [1456, 2]
 
-// Module 16222 (ClipsOnProfileSetterExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 16346 (ClipsOnProfileSetterExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-07-clips-on-profile-setter", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

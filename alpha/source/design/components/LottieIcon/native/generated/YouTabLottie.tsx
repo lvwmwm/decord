@@ -1,13 +1,13 @@
-// Module ID: 15820
-// Function ID: 15821
+// Module ID: 15937
+// Function ID: 15938
 // Name: YouTabLottie
-// Dependencies: [19, 21, 10534, 15821, 2]
+// Dependencies: [19, 21, 10647, 15938, 2]
 // Exports: YouTabLottie
 
-// Module 15820 (YouTabLottie)
+// Module 15937 (YouTabLottie)
 import Fragment from "Fragment" /* 21 */;
-import LottieIcon2 from "LottieIcon" /* 10534 */;
-import AssetRegistry from "AssetRegistry" /* 15821 */;
+import LottieIcon2 from "LottieIcon" /* 10647 */;
+import AssetRegistry from "AssetRegistry" /* 15938 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

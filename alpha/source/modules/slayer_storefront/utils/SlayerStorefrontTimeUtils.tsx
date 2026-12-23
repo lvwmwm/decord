@@ -1,15 +1,15 @@
-// Module ID: 10591
-// Function ID: 10592
+// Module ID: 10704
+// Function ID: 10705
 // Name: SlayerStorefrontTimeUtils
-// Dependencies: [32, 19, 2177, 1088, 6118, 1114, 4304, 2]
+// Dependencies: [32, 19, 2178, 1088, 6214, 1114, 4367, 2]
 // Exports: useIsLimitedOfferExpired, useTickingFormattedLimitedOfferTimeLeft
 
-// Module 10591 (SlayerStorefrontTimeUtils)
+// Module 10704 (SlayerStorefrontTimeUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl4 from "intl" /* 1114 */;
-import _modDef2177 from "module_2177" /* 2177 */;
-import _modDef4304 from "module_4304" /* 4304 */;
-import useIntervalDefault from "useInterval" /* 6118 */;
+import _modDef2178 from "module_2178" /* 2178 */;
+import _modDef4367 from "module_4367" /* 4367 */;
+import useIntervalDefault from "useInterval" /* 6214 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -24,8 +24,8 @@ function getLimitedOfferTimeLeft(stateFromStores) {
   if (null == stateFromStores) {
     return null;
   } else {
-    const obj2 = _modDef2177(stateFromStores);
-    const diffResult = obj2.diff(_modDef2177(), "seconds");
+    const obj2 = _modDef2178(stateFromStores);
+    const diffResult = obj2.diff(_modDef2178(), "seconds");
     let tmp4 = null;
     if (diffResult > 0) {
       const time = { days: Math.floor(diffResult / DurationsDefault.Seconds.DAY), hours: floor(result / DurationsDefault.Seconds.HOUR), minutes: floor2(result1 / DurationsDefault.Seconds.MINUTE), seconds: diffResult % DurationsDefault.Seconds.MINUTE };
@@ -57,13 +57,13 @@ function formatLimitedOfferTimeLeft(stateFromStores) {
     } else if (hours > 0) {
       const intl2 = intl4.intl;
       const obj3 = { hours };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef4304.PPaJSw, obj3);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef4367.PPaJSw, obj3);
     } else {
       const intl = intl4.intl;
       const formatToPlainString = intl.formatToPlainString;
       const _Math = Math;
       const obj = { minutes: Math.max(tmp13, 1) };
-      const prop = _modDef4304["7Z+aIf"];
+      const prop = _modDef4367["7Z+aIf"];
       formatToPlainStringResult = formatToPlainString(prop, obj);
     }
     return formatToPlainStringResult;

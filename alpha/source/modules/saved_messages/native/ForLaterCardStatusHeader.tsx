@@ -1,15 +1,15 @@
-// Module ID: 10145
-// Function ID: 10146
+// Module ID: 10259
+// Function ID: 10260
 // Name: ForLaterCardStatusHeader
-// Dependencies: [17, 21, 5299, 575, 5827, 2]
+// Dependencies: [17, 21, 5396, 575, 5923, 2]
 // Exports: ForLaterCardStatusHeader
 
-// Module 10145 (ForLaterCardStatusHeader)
+// Module 10259 (ForLaterCardStatusHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5827 */;
+import Text_Text from "Text/Text" /* 5923 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

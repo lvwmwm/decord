@@ -1,28 +1,28 @@
-// Module ID: 16111
-// Function ID: 16112
+// Module ID: 16235
+// Function ID: 16236
 // Name: ShareUserProfileModal
-// Dependencies: [5, 32, 19, 17, 9103, 9104, 21, 5299, 575, 15054, 2127, 5749, 1114, 16110, 16112, 16113, 1258, 9127, 5867, 6018, 9162, 5738, 5739, 7768, 6017, 1502, 1382, 9165, 7993, 6032, 10701, 14167, 14177, 2]
+// Dependencies: [5, 32, 19, 17, 9217, 9218, 21, 5396, 575, 15171, 2128, 5845, 1114, 16234, 16236, 16237, 1258, 9241, 5963, 6114, 9276, 5834, 5835, 7866, 6113, 1503, 1383, 9279, 8091, 6128, 10814, 14284, 14294, 2]
 // Exports: default
 
-// Module 16111 (ShareUserProfileModal)
+// Module 16235 (ShareUserProfileModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import HapticUtils from "HapticUtils" /* 5738 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5739 */;
-import ToastUtils from "ToastUtils" /* 6017 */;
-import LinkIcon from "LinkIcon" /* 6032 */;
-import ClipboardUtils from "ClipboardUtils" /* 7768 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7993 */;
-import ForwardConstants from "ForwardConstants" /* 9103 */;
-import UserRowConstants from "UserRowConstants" /* 9104 */;
-import getUserProfileLinkDefault from "getUserProfileLink" /* 16112 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import HapticUtils from "HapticUtils" /* 5834 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5835 */;
+import ToastUtils from "ToastUtils" /* 6113 */;
+import LinkIcon from "LinkIcon" /* 6128 */;
+import ClipboardUtils from "ClipboardUtils" /* 7866 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 8091 */;
+import ForwardConstants from "ForwardConstants" /* 9217 */;
+import UserRowConstants from "UserRowConstants" /* 9218 */;
+import getUserProfileLinkDefault from "getUserProfileLink" /* 16236 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let _undefined, c3, dependencyMap;
@@ -210,7 +210,7 @@ export default function ShareUserProfileModal(userId) {
     const obj3 = ToastUtils;
     obj3.presentLinkCopied();
   }, items2);
-  height = memo(1502)({ ignoreKeyboard: true }).height;
+  height = memo(1503)({ ignoreKeyboard: true }).height;
   const items3 = [height];
   let obj = {
     style: height.useMemo(() => {
@@ -232,9 +232,9 @@ export default function ShareUserProfileModal(userId) {
       intl = intl5.intl;
       return React4(HeaderActionButton, obj);
     },
-    onClose: tmp16(16110).closeShareUserProfileModal
+    onClose: tmp16(16234).closeShareUserProfileModal
   };
-  const tmp15 = memo(9165);
+  const tmp15 = memo(9279);
   intl = userId(1114).intl;
   formatToPlainStringResult = undefined;
   const tmp7 = MAX_DESTINATION_COUNT;
@@ -245,12 +245,12 @@ export default function ShareUserProfileModal(userId) {
   }
   items4 = [tmp14(tmp15, obj2), ];
   let obj4 = { style: tmp.container, children: items5 };
-  items5 = [tmp14(tmp10(10701), { absolute: true }), , ];
+  items5 = [tmp14(tmp10(10814), { absolute: true }), , ];
   let obj5 = { disableGradient: true, disableStickySections: true, initialSelectedDestinations, insetEnd: 0, onSelectedDestinationChange: tmp6, rowMode: UserRowModes.TOGGLE, disableSelection: tmp8 };
-  items5[1] = closure_9(memo(14167), obj5);
+  items5[1] = closure_9(memo(14284), obj5);
   let obj6 = { disabled: tmp4, floatingBackgroundColor: tmp.container.backgroundColor, isVisible: length > 0, loading: tmp4, onPress: tmp18, text: stringResult };
   tmp18 = undefined;
-  const ModalFloatingAction = tmp16(14177).ModalFloatingAction;
+  const ModalFloatingAction = tmp16(14294).ModalFloatingAction;
   if (!tmp4) {
     tmp18 = callback;
   }

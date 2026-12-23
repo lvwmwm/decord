@@ -1,24 +1,24 @@
-// Module ID: 17460
-// Function ID: 17461
+// Module ID: 17575
+// Function ID: 17576
 // Name: BountiesModalTimer
-// Dependencies: [19, 17, 21, 5846, 1661, 8176, 5299, 575, 1382, 5853, 5827, 9379, 2]
+// Dependencies: [19, 17, 21, 5942, 1662, 8274, 5396, 575, 1383, 5949, 5923, 9493, 2]
 // Exports: default
 
-// Module 17460 (BountiesModalTimer)
+// Module 17575 (BountiesModalTimer)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import ButtonConstants from "ButtonConstants" /* 5846 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import inlineStyles from "inlineStyles" /* 8176 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import ButtonConstants from "ButtonConstants" /* 5942 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import inlineStyles from "inlineStyles" /* 8274 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-const module_1661 = _mod1661;
+const module_1662 = _mod1662;
 let _require, importDefault, set, set2;
 
 let hasOwnProperty;
@@ -36,13 +36,13 @@ let c7 = "#2ECC71";
 let result = (ButtonConstants.SMALL_BUTTON_HEIGHT - 4) / 2;
 const metroImportAll = result;
 let closure_9 = 2 * Math.PI * result;
-const Easing = _mod1661.Easing;
+const Easing = _mod1662.Easing;
 let closure_10 = Easing.bezier(0.15, 0.21, 0.58, 1);
-const Easing2 = _mod1661.Easing;
+const Easing2 = _mod1662.Easing;
 let closure_11 = Easing2.bezier(0.61, 0, 0.58, 1);
-const Easing3 = _mod1661.Easing;
+const Easing3 = _mod1662.Easing;
 let closure_12 = Easing3.bezier(0.42, 0, 0.58, 1);
-let closure_13 = module_1661.createAnimatedComponent(inlineStyles.Circle);
+let closure_13 = module_1662.createAnimatedComponent(inlineStyles.Circle);
 let createStyles = createStyles_mod;
 let obj = { progress: size, ring: obj2, trackPath: obj3, countdownText: obj4, checkmarkLayer: { position: "absolute", inset: 6, alignItems: "center", justifyContent: "center" }, checkmarkBackground: size1, checkmarkIcon: { width: 20, height: 20 } };
 size = { alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.CONTROL_OVERLAY_SECONDARY_BACKGROUND_DEFAULT, borderRadius: nativeDefault.radii.round, width: ButtonConstants.SMALL_BUTTON_HEIGHT, height: ButtonConstants.SMALL_BUTTON_HEIGHT };
@@ -114,11 +114,11 @@ export default function BountiesModalTimer(arg0) {
     }
   }
   let tmp5 = _require;
-  let obj = require("module_1661");
+  let obj = require("module_1662");
   sharedValue = obj.useSharedValue(num2);
-  let obj2 = require("module_1661");
+  let obj2 = require("module_1662");
   sharedValue1 = obj2.useSharedValue(0);
-  let obj3 = require("module_1661");
+  let obj3 = require("module_1662");
   sharedValue2 = obj3.useSharedValue(0);
   let items = [sharedValue, num2];
   const effect = sharedValue1.useEffect(() => {
@@ -134,8 +134,8 @@ export default function BountiesModalTimer(arg0) {
     ref.current = true;
     if (closure_0) {
       if (current) {
-        const withSequence = _mod1661.withSequence;
-        _mod1661;
+        const withSequence = _mod1662.withSequence;
+        _mod1662;
         const obj2 = { duration: 267, easing };
         const obj = timing_timing;
         const obj4 = { duration: 233, easing: easing2 };
@@ -143,10 +143,10 @@ export default function BountiesModalTimer(arg0) {
         const obj3 = timing_timing;
         const result = set(withSequence(withTimingResult, obj3.withTiming(1, obj4)));
         set2 = sharedValue2.set;
-        const withDelay = _mod1661.withDelay;
-        _mod1661;
-        const withSequence2 = _mod1661.withSequence;
-        _mod1661;
+        const withDelay = _mod1662.withDelay;
+        _mod1662;
+        const withSequence2 = _mod1662.withSequence;
+        _mod1662;
         const obj6 = { duration: 167, easing: easing3 };
         const obj5 = timing_timing;
         const obj8 = { duration: 333, easing: easing3 };
@@ -164,7 +164,7 @@ export default function BountiesModalTimer(arg0) {
     }
     return tmp5;
   }, items1);
-  let obj4 = require("module_1661");
+  let obj4 = require("module_1662");
   const items2 = [closure_15, closure_9, sharedValue];
   let c0;
   importDefault = undefined;

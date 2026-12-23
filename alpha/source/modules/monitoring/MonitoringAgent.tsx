@@ -1,15 +1,15 @@
-// Module ID: 6063
-// Function ID: 6064
+// Module ID: 6159
+// Function ID: 6160
 // Name: MonitoringAgent
-// Dependencies: [1071, 1382, 6064, 6065, 17, 6066, 6067, 1288, 2]
+// Dependencies: [1071, 1383, 6160, 6161, 17, 6162, 6163, 1289, 2]
 
-// Module 6063 (MonitoringAgent)
+// Module 6159 (MonitoringAgent)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import react_native2 from "react-native" /* 6066 */;
-import MonitoringAgentUtils from "MonitoringAgentUtils" /* 6067 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import react_native2 from "react-native" /* 6162 */;
+import MonitoringAgentUtils from "MonitoringAgentUtils" /* 6163 */;
 import size from "module_2" /* 2 */;
 
 let obj;
@@ -57,10 +57,10 @@ class MonitoringAgent {
       const _HermesInternal = HermesInternal;
       tags1.push("platform:" + str);
     }
-    const CurrentReleaseChannel = tmp(6064).CurrentReleaseChannel;
+    const CurrentReleaseChannel = tmp(6160).CurrentReleaseChannel;
     let tmp9 = null;
     if (null != CurrentReleaseChannel) {
-      const ALL = tmp(6065).ReleaseChannelsSets.ALL;
+      const ALL = tmp(6161).ReleaseChannelsSets.ALL;
       tmp9 = null;
       if (ALL.has(CurrentReleaseChannel)) {
         tmp9 = CurrentReleaseChannel;
@@ -113,7 +113,7 @@ class MonitoringAgent {
       HermesBuiltin.arraySpread(items, self._metrics, 0);
       const HTTP = HTTPUtils.HTTP;
       const request = { url: Endpoints.METRICS_V2, body, retries: 1, rejectWithError: true };
-      body = { metrics: items, client_info: { built_at: "1797834265572", build_number: "36021100000000" } };
+      body = { metrics: items, client_info: { built_at: "1797981273919", build_number: "36120200000000" } };
       const postResult = HTTP.post(request);
       postResult.catch(() => {
         if (self._metrics.length + items.length < 100) {

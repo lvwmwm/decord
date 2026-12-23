@@ -1,13 +1,13 @@
-// Module ID: 9496
-// Function ID: 9497
+// Module ID: 9610
+// Function ID: 9611
 // Name: useXboxGamePassStoreUrl
-// Dependencies: [1071, 2161, 9489, 2]
+// Dependencies: [1071, 2162, 9603, 2]
 // Exports: default
 
-// Module 9496 (useXboxGamePassStoreUrl)
+// Module 9610 (useXboxGamePassStoreUrl)
 import Constants from "Constants" /* 1071 */;
-import StringUtils from "StringUtils" /* 2161 */;
-import distributorStoreUrls from "distributorStoreUrls" /* 9489 */;
+import StringUtils from "StringUtils" /* 2162 */;
+import distributorStoreUrls from "distributorStoreUrls" /* 9603 */;
 import size from "module_2" /* 2 */;
 
 const Distributors = Constants.Distributors;

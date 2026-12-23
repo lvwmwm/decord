@@ -1,16 +1,16 @@
-// Module ID: 12986
-// Function ID: 12987
+// Module ID: 13103
+// Function ID: 13104
 // Name: CheckpointStore
-// Dependencies: [1391, 2116, 6286, 6285, 12987, 12988, 6610, 504, 572, 2]
+// Dependencies: [1392, 2117, 6382, 6381, 13104, 13105, 6706, 504, 572, 2]
 
-// Module 12986 (CheckpointStore)
+// Module 13103 (CheckpointStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2116 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6285 */;
-import CheckpointTrait from "CheckpointTrait" /* 6286 */;
-import CheckpointFlows from "CheckpointFlows" /* 12988 */;
-import UserStore from "UserStore" /* 1391 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6381 */;
+import CheckpointTrait from "CheckpointTrait" /* 6382 */;
+import CheckpointFlows from "CheckpointFlows" /* 13105 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -288,7 +288,7 @@ let obj4 = {
         if (progress != null) {
           stage1 = progress.stage;
         }
-        if (stage1 === tmp8(6610).CheckpointCharacterStage.SUMMARY) {
+        if (stage1 === tmp8(6706).CheckpointCharacterStage.SUMMARY) {
           return false;
         } else {
           let tmp3 = c13;

@@ -1,23 +1,23 @@
-// Module ID: 18005
-// Function ID: 18006
+// Module ID: 18120
+// Function ID: 18121
 // Name: AndroidMessageNotificationsSetting
-// Dependencies: [17986, 8558, 1382, 12191, 1114, 16709, 3330, 17992, 2]
+// Dependencies: [18101, 8656, 1383, 12305, 1114, 16832, 3393, 18107, 2]
 // Exports: useAndroidMessageNotificationsSettingValue, useHasAndroidMessageNotificationsSetting
 
-// Module 18005 (AndroidMessageNotificationsSetting)
+// Module 18120 (AndroidMessageNotificationsSetting)
 import intl2 from "intl" /* 1114 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import _modDef3330 from "module_3330" /* 3330 */;
-import SettingsConstants from "SettingsConstants" /* 8558 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17992 */;
-import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17986 */;
-import SettingBuilders_mod from "SettingBuilders" /* 12191 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import _modDef3393 from "module_3393" /* 3393 */;
+import SettingsConstants from "SettingsConstants" /* 8656 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 18107 */;
+import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 18101 */;
+import SettingBuilders_mod from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 let c3;
 let setAndroidMessageNotificationsEnabled;
 let tmp2;
-const notifications_NotificationSettingsUtils = tmp2(16709);
+const notifications_NotificationSettingsUtils = tmp2(16832);
 function useAndroidMessageNotificationsSettingValue() {
   let flag = _false();
   if (flag == null) {
@@ -57,11 +57,11 @@ const createToggle2 = SettingBuilders.createToggle;
 const obj3 = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3330.odJXYJ);
+    return intl.string(_modDef3393.odJXYJ);
   },
   useDescription() {
     const intl = intl2.intl;
-    return intl.string(_modDef3330.Pe0mBc);
+    return intl.string(_modDef3393.Pe0mBc);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {

@@ -1,12 +1,12 @@
-// Module ID: 7820
-// Function ID: 7821
+// Module ID: 7918
+// Function ID: 7919
 // Name: SocialLayerStorefrontStore
-// Dependencies: [2198, 502, 504, 572, 2]
+// Dependencies: [2199, 502, 504, 572, 2]
 
-// Module 7820 (SocialLayerStorefrontStore)
+// Module 7918 (SocialLayerStorefrontStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LocaleStore from "LocaleStore" /* 2198 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

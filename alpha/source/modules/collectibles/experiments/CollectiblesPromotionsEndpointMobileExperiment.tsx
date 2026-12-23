@@ -1,11 +1,11 @@
-// Module ID: 8809
-// Function ID: 8810
+// Module ID: 8924
+// Function ID: 8925
 // Name: CollectiblesPromotionsEndpointMobileExperiment
-// Dependencies: [1455, 2]
+// Dependencies: [1456, 2]
 // Exports: useCollectiblesPromotionEndpointReferenceMobile
 
-// Module 8809 (CollectiblesPromotionsEndpointMobileExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 8924 (CollectiblesPromotionsEndpointMobileExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-10-collectibles-promotion-endpoint-reference-mobile", kind: "user", defaultConfig: { useEndpoint: false }, variations: { 0: { useEndpoint: false }, 1: { useEndpoint: true } } };

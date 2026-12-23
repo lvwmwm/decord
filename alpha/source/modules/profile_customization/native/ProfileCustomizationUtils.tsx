@@ -1,13 +1,13 @@
-// Module ID: 8965
-// Function ID: 8966
+// Module ID: 9080
+// Function ID: 9081
 // Name: profile_customization/ProfileCustomizationUtils
-// Dependencies: [8966, 1089, 1418, 2]
+// Dependencies: [9081, 1089, 1419, 2]
 // Exports: getAvatarSource, getProfileAvatarURL, getUserProfileBannerColor, useUserProfileBannerColor
 
-// Module 8965 (profile_customization/ProfileCustomizationUtils)
+// Module 9080 (profile_customization/ProfileCustomizationUtils)
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import AvatarUtils from "AvatarUtils" /* 1418 */;
-import VideoBackground from "VideoBackground" /* 8966 */;
+import AvatarUtils from "AvatarUtils" /* 1419 */;
+import VideoBackground from "VideoBackground" /* 9081 */;
 import size from "module_2" /* 2 */;
 
 function useUserProfileBannerBackgroundColor(arg0) {
@@ -144,7 +144,7 @@ export function getAvatarSource(getAvatarURL, arg1, arg2, arg3) {
         avatarURL1 = getAvatarURL.getAvatarURL(undefined, 80, tmp4);
       } else {
         const obj = { avatar: null };
-        const getUserAvatarURL = tmp(1418).getUserAvatarURL;
+        const getUserAvatarURL = tmp(1419).getUserAvatarURL;
         AvatarUtils;
         const merged = Object.assign(getAvatarURL);
         avatarURL1 = getUserAvatarURL(obj);

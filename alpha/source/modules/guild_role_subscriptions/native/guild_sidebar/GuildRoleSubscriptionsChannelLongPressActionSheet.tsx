@@ -1,24 +1,24 @@
-// Module ID: 18818
-// Function ID: 18819
+// Module ID: 18933
+// Function ID: 18934
 // Name: GuildRoleSubscriptionsChannelLongPressActionSheet
-// Dependencies: [19, 17, 5157, 21, 5299, 575, 7776, 7719, 1189, 14149, 1114, 8320, 18717, 11222, 2]
+// Dependencies: [19, 17, 5254, 21, 5396, 575, 7874, 7815, 1189, 14266, 1114, 8418, 18832, 11336, 2]
 // Exports: default
 
-// Module 18818 (GuildRoleSubscriptionsChannelLongPressActionSheet)
+// Module 18933 (GuildRoleSubscriptionsChannelLongPressActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import ChannelConstants from "ChannelConstants" /* 5157 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7719 */;
-import ActionSheet2 from "ActionSheet" /* 7776 */;
-import _mod8320 from "module_8320" /* 8320 */;
-import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 11222 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14149 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18717 */;
+import ChannelConstants from "ChannelConstants" /* 5254 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7815 */;
+import ActionSheet2 from "ActionSheet" /* 7874 */;
+import _mod8418 from "module_8418" /* 8418 */;
+import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 11336 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14266 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18832 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -64,11 +64,11 @@ export default function GuildRoleSubscriptionsChannelLongPressActionSheet(arg0) 
       const result = obj.copyGuildChannelOrThreadLink(require, StaticChannelRoute.ROLE_SUBSCRIPTIONS);
     }
   };
-  const FormRow = _mod8320.FormRow;
+  const FormRow = _mod8418.FormRow;
   obj6 = { source: AssetRegistryDefault2 };
   Icon2 = native.Icon;
   obj7 = { text: intl2.string(intl3.t.WqhZss) };
-  FormLabel = _mod8320.FormLabel;
+  FormLabel = _mod8418.FormLabel;
   intl2 = intl3.intl;
   items[1] = closure_5(FormRow, obj5);
   return closure_6(ActionSheet, obj);

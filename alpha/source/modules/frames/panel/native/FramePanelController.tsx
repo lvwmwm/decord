@@ -1,19 +1,19 @@
-// Module ID: 20314
-// Function ID: 20315
+// Module ID: 20433
+// Function ID: 20434
 // Name: FramePanelController
-// Dependencies: [19, 2173, 5480, 5481, 5483, 21, 504, 16806, 9990, 20288, 20315, 2]
+// Dependencies: [19, 2174, 5577, 5578, 5580, 21, 504, 19899, 10104, 20407, 20434, 2]
 // Exports: default
 
-// Module 20314 (FramePanelController)
+// Module 20433 (FramePanelController)
 import Fragment from "Fragment" /* 21 */;
-import FramesConstants from "FramesConstants" /* 5481 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5483 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9990 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 16806 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 20315 */;
+import FramesConstants from "FramesConstants" /* 5578 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5580 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10104 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 19899 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 20434 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2173 */;
-import FramesStore from "FramesStore" /* 5480 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
+import FramesStore from "FramesStore" /* 5577 */;
 import size from "module_2" /* 2 */;
 
 const asLaunched = FramesConstants.asLaunched;
@@ -77,6 +77,6 @@ export default function FramePanelController(children) {
       }
     }
   }, items1);
-  const BaseActivityPanelController = mainFrameId(20288).BaseActivityPanelController;
+  const BaseActivityPanelController = mainFrameId(20407).BaseActivityPanelController;
   return <BaseActivityPanelController context={FramePanelStateContextDefault} orientationLockStateForApp={orientationLockStateForApp} mode={mode} hasConnectedActivity={null != mainFrameId} connectedActivityAppId={connectedActivityAppId} currentApp={currentApp} updateActivityPanelMode={callback}>{children}</BaseActivityPanelController>;
 };

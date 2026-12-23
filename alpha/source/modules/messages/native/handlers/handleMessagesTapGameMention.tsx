@@ -1,12 +1,12 @@
-// Module ID: 12589
-// Function ID: 12590
+// Module ID: 12704
+// Function ID: 12705
 // Name: handleMessagesTapGameMention
-// Dependencies: [9485, 9490, 2]
+// Dependencies: [9599, 9604, 2]
 // Exports: handleMessagesTapGameMention
 
-// Module 12589 (handleMessagesTapGameMention)
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9485 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9490 */;
+// Module 12704 (handleMessagesTapGameMention)
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9599 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9604 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/handlers/handleMessagesTapGameMention.tsx");

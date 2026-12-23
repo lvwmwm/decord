@@ -1,12 +1,12 @@
-// Module ID: 13410
-// Function ID: 13411
+// Module ID: 13527
+// Function ID: 13528
 // Name: ApplicationDirectorySimilarApplicationsStore
-// Dependencies: [1459, 504, 572, 2]
+// Dependencies: [1460, 504, 572, 2]
 
-// Module 13410 (ApplicationDirectorySimilarApplicationsStore)
+// Module 13527 (ApplicationDirectorySimilarApplicationsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LRUCacheDefault from "LRUCache" /* 1459 */;
+import LRUCacheDefault from "LRUCache" /* 1460 */;
 import size from "module_2" /* 2 */;
 
 let obj = { NOT_FETCHED: 0, [0]: "NOT_FETCHED", FETCHING: 1, [1]: "FETCHING", FETCHED: 2, [2]: "FETCHED", ERROR: 3, [3]: "ERROR" };

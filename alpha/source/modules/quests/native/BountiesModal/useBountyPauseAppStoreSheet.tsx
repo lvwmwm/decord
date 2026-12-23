@@ -1,18 +1,18 @@
-// Module ID: 17432
-// Function ID: 17433
+// Module ID: 17547
+// Function ID: 17548
 // Name: useBountyPauseAppStoreSheet
-// Dependencies: [19, 6173, 1071, 17430, 9953, 17429, 1109, 6178, 9829, 9955, 9818, 6180, 9978, 17426, 2]
+// Dependencies: [19, 6269, 1071, 17545, 10067, 17544, 1109, 6274, 9943, 10069, 9932, 6276, 10092, 17541, 2]
 // Exports: useBountyPauseAppStoreSheet
 
-// Module 17432 (useBountyPauseAppStoreSheet)
+// Module 17547 (useBountyPauseAppStoreSheet)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
-import QuestConstants from "QuestConstants" /* 6173 */;
-import AdCreativeType from "AdCreativeType" /* 6180 */;
-import AnalyticsActions from "AnalyticsActions" /* 9818 */;
-import trackAppStoreOverlaySurfaceClicked from "trackAppStoreOverlaySurfaceClicked" /* 9978 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17426 */;
-import QuestCustomAppStoreOverlayUtils from "QuestCustomAppStoreOverlayUtils" /* 17429 */;
+import QuestConstants from "QuestConstants" /* 6269 */;
+import AdCreativeType from "AdCreativeType" /* 6276 */;
+import AnalyticsActions from "AnalyticsActions" /* 9932 */;
+import trackAppStoreOverlaySurfaceClicked from "trackAppStoreOverlaySurfaceClicked" /* 10092 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17541 */;
+import QuestCustomAppStoreOverlayUtils from "QuestCustomAppStoreOverlayUtils" /* 17544 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -137,7 +137,7 @@ export function useBountyPauseAppStoreSheet(bounty) {
         const tmp3 = require;
         if (arg0 === AdsVideoTypes.PlaybackTriggerSource.USER_INTERACTION) {
           if (null != c5) {
-            if (tmp5 === tmp3(17430).BountiesMobileQuestBarCtrVariant.FIRST_TAP_APP_STORE_OVERLAY) {
+            if (tmp5 === tmp3(17545).BountiesMobileQuestBarCtrVariant.FIRST_TAP_APP_STORE_OVERLAY) {
               if (!ref.current) {
                 tmp9.current = true;
                 const promise = callback1();

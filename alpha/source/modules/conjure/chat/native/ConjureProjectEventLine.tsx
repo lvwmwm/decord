@@ -1,21 +1,21 @@
-// Module ID: 19558
-// Function ID: 19559
+// Module ID: 19671
+// Function ID: 19672
 // Name: ConjureProjectEventLine
-// Dependencies: [19, 17, 7945, 21, 5299, 575, 19551, 19547, 19559, 19528, 504, 19561, 5826, 5827, 19563, 2]
+// Dependencies: [19, 17, 8043, 21, 5396, 575, 19664, 19660, 19672, 19641, 504, 19674, 5922, 5923, 19676, 2]
 // Exports: default
 
-// Module 19558 (ConjureProjectEventLine)
+// Module 19671 (ConjureProjectEventLine)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import useConjureRemixSettingsRequestDefault from "useConjureRemixSettingsRequest" /* 19528 */;
-import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19547 */;
-import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19551 */;
-import useConjureProjectEventLineDefault from "useConjureProjectEventLine" /* 19559 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import useConjureRemixSettingsRequestDefault from "useConjureRemixSettingsRequest" /* 19641 */;
+import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19660 */;
+import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19664 */;
+import useConjureProjectEventLineDefault from "useConjureProjectEventLine" /* 19672 */;
 import react from "react" /* 19 */;
-import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 7945 */;
+import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8043 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -60,19 +60,19 @@ export default function ConjureProjectEventLine(projectId) {
   [][0] = projectId;
   if ("voice_channel_pin" === event.type) {
     let obj2 = { projectId };
-    tmp17Result2 = closure_5(tmp(19561), obj2);
+    tmp17Result2 = closure_5(tmp(19674), obj2);
   } else {
     let tmp17Result;
     let tmp10;
     const tmp18 = closure_7;
     if ("remixed" === event.type) {
-      const Stack = tmp5(5826).Stack;
+      const Stack = tmp5(5922).Stack;
       const obj3 = { variant: "body-md/normal", color: "text-default", children: tmp3 };
-      let items = [closure_5(projectId(5827).Text, obj3), ];
-      const Stack2 = tmp5(5826).Stack;
+      let items = [closure_5(projectId(5923).Text, obj3), ];
+      const Stack2 = tmp5(5922).Stack;
       let tmp13 = true === event.copy;
-      const getRemixedEventBullets = projectId(19559).getRemixedEventBullets;
-      projectId(19559);
+      const getRemixedEventBullets = projectId(19672).getRemixedEventBullets;
+      projectId(19672);
       if (!tmp13) {
         tmp13 = tmp7;
       }
@@ -94,14 +94,14 @@ export default function ConjureProjectEventLine(projectId) {
       tmp10 = tmp11;
     } else {
       let obj = { variant: "body-md/normal", color: "text-default", children: tmp3 };
-      tmp17Result = closure_5(tmp5(5827).Text, obj);
+      tmp17Result = closure_5(tmp5(5923).Text, obj);
       tmp10 = closure_5;
     }
     const items1 = [tmp17Result, ];
     let tmp10Result = null;
     if (null != tmp4) {
       const obj6 = { projectId, kind: "settings", request: tmp4.request, askId, onInputFocusChange };
-      tmp10Result = tmp10(tmp(19563), obj6);
+      tmp10Result = tmp10(tmp(19676), obj6);
     }
     const obj7 = { children: items1 };
     items1[1] = tmp10Result;

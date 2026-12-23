@@ -1,12 +1,12 @@
-// Module ID: 2197
-// Function ID: 2198
+// Module ID: 2198
+// Function ID: 2199
 // Name: HelpdeskUtils
-// Dependencies: [2198, 1071, 5114, 1382, 2]
+// Dependencies: [2199, 1071, 5211, 1383, 2]
 
-// Module 2197 (HelpdeskUtils)
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import getLocalizedLinkDefault from "getLocalizedLink" /* 5114 */;
-import LocaleStore from "LocaleStore" /* 2198 */;
+// Module 2198 (HelpdeskUtils)
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import getLocalizedLinkDefault from "getLocalizedLink" /* 5211 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

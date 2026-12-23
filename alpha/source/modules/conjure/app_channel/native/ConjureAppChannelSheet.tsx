@@ -1,31 +1,31 @@
-// Module ID: 15031
-// Function ID: 15032
+// Module ID: 15148
+// Function ID: 15149
 // Name: ConjureAppChannelSheet
-// Dependencies: [19, 17, 15027, 5151, 5231, 1071, 21, 5299, 575, 7015, 5827, 1114, 4434, 5499, 15032, 15029, 5879, 5924, 5826, 12127, 14998, 7805, 14190, 9807, 14185, 504, 5736, 10903, 11150, 8344, 10808, 6924, 6936, 12722, 14155, 11027, 6937, 10901, 6040, 10830, 11235, 11216, 6881, 11218, 11509, 7720, 7063, 7692, 2]
+// Dependencies: [19, 17, 15144, 5248, 5328, 1071, 21, 5396, 575, 7111, 5923, 1114, 4497, 5596, 15149, 15146, 5975, 6020, 5922, 12241, 15115, 7903, 14307, 9921, 14302, 504, 5832, 11016, 11264, 8442, 10921, 7020, 7032, 12837, 14272, 11141, 7033, 11014, 6136, 10943, 11349, 11330, 6977, 11332, 11623, 7816, 7159, 7788, 2]
 
-// Module 15031 (ConjureAppChannelSheet)
+// Module 15148 (ConjureAppChannelSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
-import Stack_Stack from "Stack/Stack" /* 5826 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
-import useChannelNameDefault from "useChannelName" /* 5924 */;
-import TableRowGroup from "TableRowGroup" /* 7015 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8344 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10808 */;
-import ConjureRemixSheet from "ConjureRemixSheet" /* 10903 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11150 */;
-import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 15029 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15032 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5832 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
+import useChannelNameDefault from "useChannelName" /* 6020 */;
+import TableRowGroup from "TableRowGroup" /* 7111 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8442 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10921 */;
+import ConjureRemixSheet from "ConjureRemixSheet" /* 11016 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11264 */;
+import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 15146 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15149 */;
 import react_mod from "react" /* 19 */;
-import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15027 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
+import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15144 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const ConjureRemixSheetDefault = ConjureRemixSheet;
@@ -52,16 +52,16 @@ function CreatorByline(creator) {
   creator = creator.creator;
   const tmp = closure_14();
   if (null == creator) {
-    let obj = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, style: tmp.text, children: intl.string(_modDef4434.BUJbp3) };
-    const Text = creator(5827).Text;
+    let obj = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, style: tmp.text, children: intl.string(_modDef4497.BUJbp3) };
+    const Text = creator(5923).Text;
     intl = creator(1114).intl;
     return closure_11(Text, obj);
   } else {
     const intl2 = creator(1114).intl;
     const formatToPlainString = intl2.formatToPlainString;
     let obj2 = { name: obj3.getName(creator) };
-    const ThorDA = _modDef4434.ThorDA;
-    obj3 = creator(5499);
+    const ThorDA = _modDef4497.ThorDA;
+    obj3 = creator(5596);
     const formatToPlainStringResult = formatToPlainString(ThorDA, obj2);
     const obj4 = {
       style: tmp.text,
@@ -74,7 +74,7 @@ function CreatorByline(creator) {
           const obj2 = { userId: creator.id };
           showUserProfileActionSheetDefault(obj2);
         },
-      children: closure_11(creator(5827).Text, obj5)
+      children: closure_11(creator(5923).Text, obj5)
     };
     obj5 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, children: formatToPlainStringResult };
     const tmp11 = AnimatedPressableOpacityDefault;
@@ -97,14 +97,14 @@ function ConjureAppChannelSheetHeader(application) {
   let tmp7 = null;
   if (null != application) {
     const obj2 = { application, variant: "sheet" };
-    tmp7 = unpackModuleId(tmp2(12127), obj2);
+    tmp7 = unpackModuleId(tmp2(12241), obj2);
   }
   items = [tmp7, ];
   const obj3 = { spacing: nativeDefault.space.PX_4, children: items1 };
-  const Stack2 = tmp6(5826).Stack;
+  const Stack2 = tmp6(5922).Stack;
   items1 = [unpackModuleId(Text_Text.Heading, { variant: "heading-lg/semibold", color: "text-default", lineClamp: 1, children: tmp4 }), ];
   const obj4 = { direction: "horizontal", align: "center", spacing: nativeDefault.space.PX_8, children: items3 };
-  const Stack3 = tmp6(5826).Stack;
+  const Stack3 = tmp6(5922).Stack;
   let tmp5Result = null;
   if (null != application) {
     const obj5 = { children: items2 };
@@ -155,7 +155,7 @@ function ConjureAppChannelSheetContent(channel) {
   let string;
   let t;
   let tmp26Result;
-  const f110616 = () => {
+  const f111136 = () => {
     let fn = null;
     if (null != report) {
       fn = () => {
@@ -215,19 +215,19 @@ function ConjureAppChannelSheetContent(channel) {
   }, items4);
   const reload = appChannelAppActions.reload;
   const items5 = [reload];
-  const memo = react.useMemo(f110616, items5);
+  const memo = react.useMemo(f111136, items5);
   const close = appChannelAppActions.close;
   const items6 = [close];
-  const memo1 = react.useMemo(f110616, items6);
+  const memo1 = react.useMemo(f111136, items6);
   const appInfo = appChannelAppActions.appInfo;
   const items7 = [appInfo];
-  const memo2 = react.useMemo(f110616, items7);
+  const memo2 = react.useMemo(f111136, items7);
   const devicePermissions = appChannelAppActions.devicePermissions;
   const items8 = [devicePermissions];
-  const memo3 = react.useMemo(f110616, items8);
+  const memo3 = react.useMemo(f111136, items8);
   const report = appChannelAppActions.report;
   const items9 = [report];
-  const memo4 = react.useMemo(f110616, items9);
+  const memo4 = react.useMemo(f111136, items9);
   const items10 = [guild_id, remixProject];
   const items11 = [tmp11];
   const callback = react.useCallback(() => {
@@ -452,13 +452,13 @@ const memoResult = react.memo(function ConjureAppChannelSheet(channelId) {
   let tmp6 = null;
   if (null != stateFromStores) {
     const obj2 = { startExpanded: true, scrollable: true, backgroundStyles: tmp.sheet, children: closure_11(BottomSheetScrollView, obj3) };
-    const BottomSheet = tmp2(7720).BottomSheet;
+    const BottomSheet = tmp2(7816).BottomSheet;
     obj3 = { children: closure_11(SafeAreaPaddingView, obj4) };
-    BottomSheetScrollView = tmp2(7063).BottomSheetScrollView;
+    BottomSheetScrollView = tmp2(7159).BottomSheetScrollView;
     obj4 = { bottom: true, style: tmp.content, children: closure_11(Stack, obj5) };
-    SafeAreaPaddingView = tmp2(7692).SafeAreaPaddingView;
+    SafeAreaPaddingView = tmp2(7788).SafeAreaPaddingView;
     obj5 = { spacing: stateFromStores(575).space.PX_24, children: closure_11(ConjureAppChannelSheetContent, obj6) };
-    Stack = tmp2(5826).Stack;
+    Stack = tmp2(5922).Stack;
     obj6 = { channel: stateFromStores };
     tmp6 = closure_11(BottomSheet, obj2);
   }

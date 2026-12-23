@@ -1,15 +1,15 @@
-// Module ID: 11105
-// Function ID: 11106
+// Module ID: 11219
+// Function ID: 11220
 // Name: getCachedOrFetchActivityApplicationForLaunch
-// Dependencies: [5, 2173, 2150, 5151, 10040, 11106, 11107, 2]
+// Dependencies: [5, 2174, 2151, 5248, 10154, 11220, 11221, 2]
 // Exports: default
 
-// Module 11105 (getCachedOrFetchActivityApplicationForLaunch)
-import fetchShelf from "fetchShelf" /* 10040 */;
+// Module 11219 (getCachedOrFetchActivityApplicationForLaunch)
+import fetchShelf from "fetchShelf" /* 10154 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2173 */;
-import ApplicationRecord from "ApplicationRecord" /* 2150 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
+import ApplicationRecord from "ApplicationRecord" /* 2151 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import size from "module_2" /* 2 */;
 
 let application, channel, closure_2, closure_3;

@@ -1,17 +1,17 @@
-// Module ID: 6047
-// Function ID: 6048
+// Module ID: 6143
+// Function ID: 6144
 // Name: BrowserManager
-// Dependencies: [5, 17, 1382, 6048, 6049, 560, 1091, 6015, 1258, 2]
+// Dependencies: [5, 17, 1383, 6144, 6145, 560, 1091, 6111, 1258, 2]
 // Exports: browserManagerClearWebsiteData, browserManagerCloseBrowser, browserManagerOpenUrl, browserManagerSelectBrowser, getBrowserManagerSelectedBrowser, getIsInAppBrowserOpen, openPlayStoreInlineInstall, subscribeToIsInAppBrowserOpen, useBrowserManagerSelectedBrowser, useBrowserManagerSupportsInAppBrowser, useIsInAppBrowserOpen
 
-// Module 6047 (BrowserManager)
+// Module 6143 (BrowserManager)
 import react_native from "react-native" /* 17 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import LinkingDefault from "Linking" /* 6015 */;
-import react_native2 from "react-native" /* 6048 */;
-import react_nativeDefault2 from "react-native" /* 6049 */;
+import LinkingDefault from "Linking" /* 6111 */;
+import react_native2 from "react-native" /* 6144 */;
+import react_nativeDefault2 from "react-native" /* 6145 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

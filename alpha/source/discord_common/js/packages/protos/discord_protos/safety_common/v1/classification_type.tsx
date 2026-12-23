@@ -1,9 +1,9 @@
-// Module ID: 1406
-// Function ID: 1407
+// Module ID: 1407
+// Function ID: 1408
 // Name: classification_type
 // Dependencies: [2]
 
-// Module 1406 (classification_type)
+// Module 1407 (classification_type)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/protos/discord_protos/safety_common/v1/classification_type.tsx");

@@ -1,12 +1,12 @@
-// Module ID: 15584
-// Function ID: 15585
+// Module ID: 15701
+// Function ID: 15702
 // Name: SteamFriendMatchingExperiment
-// Dependencies: [1455, 5954, 2]
+// Dependencies: [1456, 6050, 2]
 // Exports: isSteamFriendMatchingEnabled
 
-// Module 15584 (SteamFriendMatchingExperiment)
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5954 */;
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 15701 (SteamFriendMatchingExperiment)
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6050 */;
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-12-steam-friend-matching", kind: "user", defaultConfig: { enabled: false, selectionStyle: "individual" }, variations: { 0: { enabled: false, selectionStyle: "individual" }, 1: { enabled: true, selectionStyle: "individual" }, 2: { enabled: true, selectionStyle: "batch" } } };

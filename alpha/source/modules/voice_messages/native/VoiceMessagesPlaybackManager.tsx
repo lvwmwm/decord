@@ -1,30 +1,30 @@
-// Module ID: 16843
-// Function ID: 16844
+// Module ID: 16958
+// Function ID: 16959
 // Name: VoiceMessagesPlaybackManager
-// Dependencies: [17, 2199, 5300, 5323, 1249, 16844, 1194, 5203, 13330, 5828, 5299, 575, 12252, 2129, 572, 16845, 38, 12251, 1114, 5751, 1382, 2]
+// Dependencies: [17, 2200, 5397, 5420, 1249, 16959, 1194, 5300, 13447, 5924, 5396, 575, 12366, 2130, 572, 16960, 38, 12365, 1114, 5847, 1383, 2]
 // Exports: handleVoiceMessageDeleted, pauseCurrentAudioPlayer, playCurrentAudioPlayer
 
-// Module 16843 (VoiceMessagesPlaybackManager)
+// Module 16958 (VoiceMessagesPlaybackManager)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import IntlLoaderStore from "IntlLoaderStore" /* 2199 */;
-import react_nativeDefault from "react-native" /* 5751 */;
-import TextVariants from "TextVariants" /* 5828 */;
-import VoiceMessagePlaybackSpeed from "VoiceMessagePlaybackSpeed" /* 12251 */;
-import react_nativeDefault2 from "react-native" /* 12252 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 13330 */;
-import MediaPlaybackStore2 from "MediaPlaybackStore" /* 16844 */;
-import MediaPlaybackActionCreators from "MediaPlaybackActionCreators" /* 16845 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5323 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import IntlLoaderStore from "IntlLoaderStore" /* 2200 */;
+import react_nativeDefault from "react-native" /* 5847 */;
+import TextVariants from "TextVariants" /* 5924 */;
+import VoiceMessagePlaybackSpeed from "VoiceMessagePlaybackSpeed" /* 12365 */;
+import react_nativeDefault2 from "react-native" /* 12366 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 13447 */;
+import MediaPlaybackStore2 from "MediaPlaybackStore" /* 16959 */;
+import MediaPlaybackActionCreators from "MediaPlaybackActionCreators" /* 16960 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5420 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
-import createStyles from "createStyles" /* 5299 */;
-import LifecycleManager from "LifecycleManager" /* 2129 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import createStyles from "createStyles" /* 5396 */;
+import LifecycleManager from "LifecycleManager" /* 2130 */;
 import size from "module_2" /* 2 */;
 
 const MediaPlaybackStore = MediaPlaybackStore2;
@@ -85,7 +85,7 @@ class VoiceMessagesPlaybackManager extends LifecycleManager {
       const json = JSON.stringify(obj3);
       if (json !== require.playbackRateConfiguration) {
         require.playbackRateConfiguration = json;
-        const configurePlaybackRate = tmp(12252).configurePlaybackRate;
+        const configurePlaybackRate = tmp(12366).configurePlaybackRate;
         react_nativeDefault2;
         if (configurePlaybackRate != null) {
           const result = configurePlaybackRate(obj3);

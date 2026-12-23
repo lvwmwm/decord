@@ -1,18 +1,18 @@
-// Module ID: 15978
-// Function ID: 15979
+// Module ID: 16095
+// Function ID: 16096
 // Name: LabsFeedbackPrompts
-// Dependencies: [1114, 2241, 2]
+// Dependencies: [1114, 2274, 2]
 
-// Module 15978 (LabsFeedbackPrompts)
+// Module 16095 (LabsFeedbackPrompts)
 import intl2 from "intl" /* 1114 */;
-import _modDef2241 from "module_2241" /* 2241 */;
+import _modDef2274 from "module_2274" /* 2274 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
   value: "confusing",
   label() {
     const intl = intl2.intl;
-    return intl.string(_modDef2241.cQb7Tx);
+    return intl.string(_modDef2274.cQb7Tx);
   }
 };
 const items = [
@@ -21,39 +21,39 @@ const items = [
     value: "broken",
     label() {
       const intl = intl2.intl;
-      return intl.string(_modDef2241["W4X+SP"]);
+      return intl.string(_modDef2274["W4X+SP"]);
     }
   },
   {
     value: "not_useful",
     label() {
       const intl = intl2.intl;
-      return intl.string(_modDef2241["IM+dUv"]);
+      return intl.string(_modDef2274["IM+dUv"]);
     }
   },
   {
     value: "too_much_change",
     label() {
       const intl = intl2.intl;
-      return intl.string(_modDef2241.FAlAEW);
+      return intl.string(_modDef2274.FAlAEW);
     }
   },
   {
     value: "other",
     label() {
       const intl = intl2.intl;
-      return intl.string(_modDef2241.lrmdGY);
+      return intl.string(_modDef2274.lrmdGY);
     }
   }
 ];
 const obj2 = {
   question() {
     const intl = intl2.intl;
-    return intl.string(_modDef2241.SOcnt7);
+    return intl.string(_modDef2274.SOcnt7);
   },
   placeholder() {
     const intl = intl2.intl;
-    return intl.string(_modDef2241["e2/EOC"]);
+    return intl.string(_modDef2274["e2/EOC"]);
   },
   maxLength: 1000
 };
@@ -63,21 +63,21 @@ const obj3 = {
     question(labName) {
       const intl = intl2.intl;
       const obj = { labName };
-      return intl.formatToPlainString(_modDef2241["40Q5lb"], obj);
+      return intl.formatToPlainString(_modDef2274["40Q5lb"], obj);
     },
     lowLabel() {
       const intl = intl2.intl;
-      return intl.string(_modDef2241.KbWvPG);
+      return intl.string(_modDef2274.KbWvPG);
     },
     highLabel() {
       const intl = intl2.intl;
-      return intl.string(_modDef2241["/FWUxt"]);
+      return intl.string(_modDef2274["/FWUxt"]);
     }
   },
   choices: {
     question() {
       const intl = intl2.intl;
-      return intl.string(_modDef2241["5R786S"]);
+      return intl.string(_modDef2274["5R786S"]);
     },
     selectMode: "single",
     options: items

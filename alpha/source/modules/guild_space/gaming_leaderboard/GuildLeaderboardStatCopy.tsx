@@ -1,12 +1,12 @@
-// Module ID: 10745
-// Function ID: 10746
+// Module ID: 10858
+// Function ID: 10859
 // Name: GuildLeaderboardStatCopy
-// Dependencies: [5220, 1114, 2742, 2]
+// Dependencies: [5317, 1114, 2805, 2]
 // Exports: getStatName
 
-// Module 10745 (GuildLeaderboardStatCopy)
-import _modDef2742 from "module_2742" /* 2742 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5220 */;
+// Module 10858 (GuildLeaderboardStatCopy)
+import _modDef2805 from "module_2805" /* 2805 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5317 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_space/gaming_leaderboard/GuildLeaderboardStatCopy.tsx");
@@ -21,22 +21,22 @@ export function getStatName(currentLeaderStat) {
   let intl7;
   let intl8;
   if (GuildLeaderboardTypes.GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_HOURS_PLAYED === currentLeaderStat) {
-    const obj2 = { name: intl7.string(_modDef2742["8aHNu0"]), question: intl8.string(_modDef2742["A+HRrQ"]) };
+    const obj2 = { name: intl7.string(_modDef2805["8aHNu0"]), question: intl8.string(_modDef2805["A+HRrQ"]) };
     intl7 = tmp(1114).intl;
     intl8 = tmp(1114).intl;
     return obj2;
   } else if (GuildLeaderboardTypes.GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_DAYS_PLAYED === currentLeaderStat) {
-    const obj3 = { name: intl5.string(_modDef2742.ZwDYuP), question: intl6.string(_modDef2742["9FItmd"]) };
+    const obj3 = { name: intl5.string(_modDef2805.ZwDYuP), question: intl6.string(_modDef2805["9FItmd"]) };
     intl5 = tmp(1114).intl;
     intl6 = tmp(1114).intl;
     return obj3;
   } else if (GuildLeaderboardTypes.GamingLeaderboardStat.GAMING_LEADERBOARD_STAT_UNIQUE_GAMES_PLAYED === currentLeaderStat) {
-    const obj4 = { name: intl3.string(_modDef2742.JeFo7p), question: intl4.string(_modDef2742.GXDPol) };
+    const obj4 = { name: intl3.string(_modDef2805.JeFo7p), question: intl4.string(_modDef2805.GXDPol) };
     intl3 = tmp(1114).intl;
     intl4 = tmp(1114).intl;
     return obj4;
   } else {
-    const obj = { name: intl.string(_modDef2742.btBTIw), question: intl2.string(_modDef2742.H8RhX0) };
+    const obj = { name: intl.string(_modDef2805.btBTIw), question: intl2.string(_modDef2805.H8RhX0) };
     intl = tmp(1114).intl;
     intl2 = tmp(1114).intl;
     return obj;

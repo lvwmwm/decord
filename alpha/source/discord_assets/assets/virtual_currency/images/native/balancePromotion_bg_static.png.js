@@ -1,8 +1,8 @@
-// Module ID: 10543
-// Function ID: 10544
+// Module ID: 10656
+// Function ID: 10657
 // Dependencies: [2]
 
-// Module 10543
+// Module 10656
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/virtual_currency/images/native/balancePromotion_bg_static.png.js");

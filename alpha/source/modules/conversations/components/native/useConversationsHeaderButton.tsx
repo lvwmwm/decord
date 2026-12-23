@@ -1,17 +1,17 @@
-// Module ID: 14990
-// Function ID: 14991
+// Module ID: 15107
+// Function ID: 15108
 // Name: useConversationsHeaderButton
-// Dependencies: [5, 19, 12363, 5873, 12296, 1092, 12382, 12362, 504, 14991, 12365, 12367, 1114, 2]
+// Dependencies: [5, 19, 12477, 5969, 12410, 1092, 12496, 12476, 504, 15108, 12479, 12481, 1114, 2]
 // Exports: useConversationsHeaderButton
 
-// Module 14990 (useConversationsHeaderButton)
+// Module 15107 (useConversationsHeaderButton)
 import intl2 from "intl" /* 1114 */;
-import ConversationsActionCreators from "ConversationsActionCreators" /* 12362 */;
-import PaperIcon from "PaperIcon" /* 14991 */;
+import ConversationsActionCreators from "ConversationsActionCreators" /* 12476 */;
+import PaperIcon from "PaperIcon" /* 15108 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 12363 */;
-import ConversationConstants from "ConversationConstants" /* 5873 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 12477 */;
+import ConversationConstants from "ConversationConstants" /* 5969 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

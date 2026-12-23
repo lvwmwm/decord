@@ -1,33 +1,33 @@
-// Module ID: 20032
-// Function ID: 20033
+// Module ID: 20150
+// Function ID: 20151
 // Name: EasyChannelPermissionSettings
-// Dependencies: [32, 5, 19, 17, 20033, 5151, 5212, 5206, 5163, 5231, 5241, 1391, 8086, 1071, 21, 5299, 575, 1508, 12546, 504, 9282, 9283, 9284, 1114, 5924, 5734, 9311, 5236, 5826, 7015, 7779, 8170, 6924, 12310, 12544, 6958, 5687, 9363, 9364, 20034, 20036, 2]
+// Dependencies: [32, 5, 19, 17, 20151, 5248, 5309, 5303, 5260, 5328, 5338, 1392, 8184, 1071, 21, 5396, 575, 1509, 12660, 504, 9396, 9397, 9398, 1114, 6020, 5830, 9425, 5333, 5922, 7111, 7877, 8268, 7020, 12424, 12658, 7054, 5783, 9477, 9478, 20152, 20154, 2]
 // Exports: default
 
-// Module 20032 (EasyChannelPermissionSettings)
+// Module 20150 (EasyChannelPermissionSettings)
 import nativeDefault from "native" /* 575 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5687 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8086 */;
-import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9282 */;
-import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9283 */;
-import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9311 */;
-import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12544 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5783 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8184 */;
+import ChannelPermissionsUtilsAll from "ChannelPermissionsUtils" /* 9396 */;
+import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9397 */;
+import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9425 */;
+import channel_permissions_ChannelPermissionsUtils from "channel_permissions/ChannelPermissionsUtils" /* 12658 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 20033 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
+import ChannelSettingsPermissionsStore from "ChannelSettingsPermissionsStore" /* 20151 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

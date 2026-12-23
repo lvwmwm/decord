@@ -1,15 +1,15 @@
-// Module ID: 19776
-// Function ID: 19777
+// Module ID: 19891
+// Function ID: 19892
 // Name: ThreadCreationTitleInput
-// Dependencies: [19, 5151, 1071, 21, 19777, 8374, 9289, 1506, 1634, 504, 10062, 1114, 7037, 6777, 2]
+// Dependencies: [19, 5248, 1071, 21, 19892, 8472, 9403, 1507, 1635, 504, 10176, 1114, 7133, 6873, 2]
 
-// Module 19776 (ThreadCreationTitleInput)
+// Module 19891 (ThreadCreationTitleInput)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8374 */;
-import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9289 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8472 */;
+import sanitizeThreadNameDefault from "sanitizeThreadName" /* 9403 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import size from "module_2" /* 2 */;
 
 const MAX_CHANNEL_NAME_LENGTH = Constants.MAX_CHANNEL_NAME_LENGTH;
@@ -49,7 +49,7 @@ const memoResult = react.memo(function ThreadCreationTitleInput(chatInputRef) {
         const tmp2 = importDefault;
         if (tmp4 !== threadSettingsDraft.name) {
           const obj = { name: tmp4 };
-          const tmp2Result = tmp2(8374);
+          const tmp2Result = tmp2(8472);
           tmp2Result.changeThreadSettings(threadSettingsDraft.parentChannelId, obj);
         }
       }

@@ -1,13 +1,13 @@
-// Module ID: 8146
-// Function ID: 8147
+// Module ID: 8244
+// Function ID: 8245
 // Name: AppStoreAgeSignalSupport
-// Dependencies: [1633, 5256, 1382, 2]
+// Dependencies: [1634, 5353, 1383, 2]
 // Exports: isAppStoreAgeSignalSupported
 
-// Module 8146 (AppStoreAgeSignalSupport)
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
-import DeviceUtils from "DeviceUtils" /* 5256 */;
+// Module 8244 (AppStoreAgeSignalSupport)
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
+import DeviceUtils from "DeviceUtils" /* 5353 */;
 import size from "module_2" /* 2 */;
 
 let c2 = 26;

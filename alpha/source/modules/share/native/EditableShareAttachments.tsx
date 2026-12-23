@@ -1,18 +1,18 @@
-// Module ID: 15690
-// Function ID: 15691
+// Module ID: 15807
+// Function ID: 15808
 // Name: EditableShareAttachments
-// Dependencies: [5, 19, 21, 5299, 6636, 15691, 10067, 7761, 6648, 11795, 11800, 5736, 11793, 2]
+// Dependencies: [5, 19, 21, 5396, 6732, 15808, 10181, 7859, 6744, 11909, 11914, 5832, 11907, 2]
 // Exports: default
 
-// Module 15690 (EditableShareAttachments)
+// Module 15807 (EditableShareAttachments)
 import Fragment from "Fragment" /* 21 */;
-import UploadDefault from "Upload" /* 6636 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
-import MediaDraftAnalytics from "MediaDraftAnalytics" /* 10067 */;
-import ShareUtils from "ShareUtils" /* 15691 */;
+import UploadDefault from "Upload" /* 6732 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import MediaDraftAnalytics from "MediaDraftAnalytics" /* 10181 */;
+import ShareUtils from "ShareUtils" /* 15808 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -60,7 +60,7 @@ function EditableShareAttachmentTile(attachment) {
   items2[2] = onUpdate;
   const callback = appEntryKey.useCallback((uri) => {
     let name;
-    size = { uri: uri.uri, name, mimeType: null, width: null, height: null, originalSize: "round" };
+    size = { uri: uri.uri, name, mimeType: null, width: null, height: null, originalSize: "backgroundColor" };
     name = uri.filename;
     const id = attachment.id;
     const tmp = onUpdate;

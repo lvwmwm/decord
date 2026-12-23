@@ -1,11 +1,11 @@
-// Module ID: 10721
-// Function ID: 10722
+// Module ID: 10834
+// Function ID: 10835
 // Name: isGameActivity
-// Dependencies: [5689, 2]
+// Dependencies: [5785, 2]
 // Exports: default
 
-// Module 10721 (isGameActivity)
-import ActivityTypes from "ActivityTypes" /* 5689 */;
+// Module 10834 (isGameActivity)
+import ActivityTypes from "ActivityTypes" /* 5785 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/isGameActivity.tsx");

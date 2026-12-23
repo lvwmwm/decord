@@ -1,22 +1,22 @@
-// Module ID: 5680
-// Function ID: 5681
+// Module ID: 5776
+// Function ID: 5777
 // Name: applyBackgroundOption
-// Dependencies: [5, 1391, 5681, 5682, 1071, 5683, 5524, 5696, 1418, 5701, 5686, 5685, 5702, 2]
+// Dependencies: [5, 1392, 5777, 5778, 1071, 5779, 5621, 5792, 1419, 5797, 5782, 5781, 5798, 2]
 // Exports: applyBackgroundOptionPreview, applyInitialVideoBackgroundOption
 
-// Module 5680 (applyBackgroundOption)
+// Module 5776 (applyBackgroundOption)
 import Constants from "Constants" /* 1071 */;
-import AvatarUtils from "AvatarUtils" /* 1418 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5524 */;
-import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 5683 */;
-import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 5685 */;
-import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5696 */;
-import getFilterImageDefault from "getFilterImage" /* 5701 */;
-import isVideoBackgroundEnabledDefault from "isVideoBackgroundEnabled" /* 5702 */;
+import AvatarUtils from "AvatarUtils" /* 1419 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5621 */;
+import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 5779 */;
+import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 5781 */;
+import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5792 */;
+import getFilterImageDefault from "getFilterImage" /* 5797 */;
+import isVideoBackgroundEnabledDefault from "isVideoBackgroundEnabled" /* 5798 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1391 */;
-import VideoBackgroundStore from "VideoBackgroundStore" /* 5681 */;
-import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5682 */;
+import UserStore from "UserStore" /* 1392 */;
+import VideoBackgroundStore from "VideoBackgroundStore" /* 5777 */;
+import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5778 */;
 import size from "module_2" /* 2 */;
 
 let c8, c9;
@@ -222,11 +222,11 @@ obj = function _applyBackgroundOptionLive() {
       }
       await "JSON";
       flag = track.track;
-      const tmp22 = track;
+      const tmp14 = track;
       if (flag === undefined) {
         flag = true;
       }
-      location = tmp22.location;
+      location = tmp14.location;
       return "formatToPlainString";
     })();
     iter.next();

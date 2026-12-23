@@ -1,10 +1,10 @@
-// Module ID: 15390
-// Function ID: 15391
+// Module ID: 15506
+// Function ID: 15507
 // Name: getDescription
 // Dependencies: [2]
 // Exports: default
 
-// Module 15390 (getDescription)
+// Module 15506 (getDescription)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/dynamic-links/getDescription.tsx");

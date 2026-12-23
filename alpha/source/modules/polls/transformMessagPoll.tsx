@@ -1,17 +1,17 @@
-// Module ID: 6619
-// Function ID: 6620
+// Module ID: 6715
+// Function ID: 6716
 // Name: transformMessagPoll
-// Dependencies: [2177, 2]
+// Dependencies: [2178, 2]
 // Exports: default
 
-// Module 6619 (transformMessagPoll)
-import _modDef2177 from "module_2177" /* 2177 */;
+// Module 6715 (transformMessagPoll)
+import _modDef2178 from "module_2178" /* 2178 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/polls/transformMessagPoll.tsx");
 
 export default function transformMessagePoll(expiry) {
-  const obj = { expiry: _modDef2177(expiry.expiry) };
+  const obj = { expiry: _modDef2178(expiry.expiry) };
   const merged = Object.assign(expiry);
   return obj;
 };

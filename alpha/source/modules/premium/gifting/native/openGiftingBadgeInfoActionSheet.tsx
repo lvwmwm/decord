@@ -1,17 +1,17 @@
-// Module ID: 10583
-// Function ID: 10584
+// Module ID: 10696
+// Function ID: 10697
 // Name: openGiftingBadgeInfoActionSheet
-// Dependencies: [5736, 10584, 2127, 2]
+// Dependencies: [5832, 10697, 2128, 2]
 // Exports: default
 
-// Module 10583 (openGiftingBadgeInfoActionSheet)
-import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+// Module 10696 (openGiftingBadgeInfoActionSheet)
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/gifting/native/openGiftingBadgeInfoActionSheet.tsx");
 
 export default function openGiftingBadgeInfoActionSheet() {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(10584, dependencyMap.paths), "GiftingBadgeInfoActionSheet");
+  obj.openLazy(asyncRequire(10697, dependencyMap.paths), "GiftingBadgeInfoActionSheet");
 };

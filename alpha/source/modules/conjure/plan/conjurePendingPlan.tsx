@@ -1,11 +1,11 @@
-// Module ID: 19501
-// Function ID: 19502
+// Module ID: 19617
+// Function ID: 19618
 // Name: conjurePendingPlan
-// Dependencies: [7878, 2]
+// Dependencies: [7976, 2]
 // Exports: pendingPlanRenderId, planVersions, takeArrivedPlan
 
-// Module 19501 (conjurePendingPlan)
-import conjureChatTurns from "conjureChatTurns" /* 7878 */;
+// Module 19617 (conjurePendingPlan)
+import conjureChatTurns from "conjureChatTurns" /* 7976 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -42,14 +42,14 @@ export function pendingPlanRenderId(memo) {
     return null;
   }
 }
-export function takeArrivedPlan(current, projectId, stateFromStores1) {
-  if (0 === stateFromStores1.length) {
+export function takeArrivedPlan(current, projectId, stateFromStores2) {
+  if (0 === stateFromStores2.length) {
     return null;
   } else {
     let render_id = null;
-    if ("assistant" === stateFromStores1[stateFromStores1.length - 1].role) {
+    if ("assistant" === stateFromStores2[stateFromStores2.length - 1].role) {
       render_id = null;
-      if (null != stateFromStores1[stateFromStores1.length - 1].proposal) {
+      if (null != stateFromStores2[stateFromStores2.length - 1].proposal) {
         render_id = tmp7.render_id;
       }
     }

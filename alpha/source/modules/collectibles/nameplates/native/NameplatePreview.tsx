@@ -1,24 +1,24 @@
-// Module ID: 10549
-// Function ID: 10550
+// Module ID: 10662
+// Function ID: 10663
 // Name: NameplatePreview
-// Dependencies: [19, 17, 5300, 5212, 21, 5299, 575, 2117, 10016, 8788, 504, 5499, 6614, 1189, 8965, 8920, 10550, 10551, 5827, 2]
+// Dependencies: [19, 17, 5397, 5309, 21, 5396, 575, 2118, 10130, 10663, 504, 5596, 6710, 1189, 9080, 9034, 10664, 10665, 5923, 2]
 // Exports: NameplatePreview
 
-// Module 10549 (NameplatePreview)
+// Module 10662 (NameplatePreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
 let metroImportDefault;
 let tmp;
-const profile_customization_ProfileCustomizationUtils = tmp(8965);
+const profile_customization_ProfileCustomizationUtils = tmp(9080);
 let react = react_mod;
 const View = react_native.View;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);

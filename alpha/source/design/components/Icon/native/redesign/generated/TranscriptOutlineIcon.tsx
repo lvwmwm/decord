@@ -1,14 +1,14 @@
-// Module ID: 17447
-// Function ID: 17448
+// Module ID: 17562
+// Function ID: 17563
 // Name: TranscriptOutlineIcon
-// Dependencies: [19, 21, 575, 6022, 17448, 2]
+// Dependencies: [19, 21, 575, 6118, 17563, 2]
 // Exports: TranscriptOutlineIcon
 
-// Module 17447 (TranscriptOutlineIcon)
+// Module 17562 (TranscriptOutlineIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 17448 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 17563 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

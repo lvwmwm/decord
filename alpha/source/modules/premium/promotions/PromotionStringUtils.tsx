@@ -1,22 +1,22 @@
-// Module ID: 14311
-// Function ID: 14312
+// Module ID: 14428
+// Function ID: 14429
 // Name: PromotionStringUtils
-// Dependencies: [2186, 1393, 504, 2182, 6095, 1114, 2197, 2]
+// Dependencies: [2187, 1394, 504, 2183, 6191, 1114, 2198, 2]
 // Exports: getHelpArticleLinkProps, useFormatStringWithCommonPremiumParams
 
-// Module 14311 (PromotionStringUtils)
+// Module 14428 (PromotionStringUtils)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1114 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2186 */;
-import PremiumConstants from "PremiumConstants" /* 1393 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
+import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2187 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const PriceUtils = tmp(6095);
+const PriceUtils = tmp(6191);
 ({ PremiumSubscriptionSKUs: closure_4, SubscriptionPlans: hasOwnProperty } = PremiumConstants);
 const result = size.fileFinishedImporting("modules/premium/promotions/PromotionStringUtils.tsx");
 

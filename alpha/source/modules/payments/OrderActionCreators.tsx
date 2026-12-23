@@ -1,19 +1,19 @@
-// Module ID: 6103
-// Function ID: 6104
+// Module ID: 6199
+// Function ID: 6200
 // Name: payments/OrderActionCreators
-// Dependencies: [5, 6098, 1071, 3, 5982, 6104, 1114, 6100, 2504, 1288, 6060, 2]
+// Dependencies: [5, 6194, 1071, 3, 6078, 6200, 1114, 6196, 2567, 1289, 6156, 2]
 // Exports: fetchOrderEntitlementsWithRetry, getOrder, signOrder
 
-// Module 6103 (payments/OrderActionCreators)
+// Module 6199 (payments/OrderActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import _modDef2504 from "module_2504" /* 2504 */;
-import BillingError2 from "BillingError" /* 5982 */;
-import OrderSigningErrors from "OrderSigningErrors" /* 6104 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import _modDef2567 from "module_2567" /* 2567 */;
+import BillingError2 from "BillingError" /* 6078 */;
+import OrderSigningErrors from "OrderSigningErrors" /* 6200 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import OrderConstants from "OrderConstants" /* 6098 */;
+import OrderConstants from "OrderConstants" /* 6194 */;
 import size from "module_2" /* 2 */;
 
 const BillingError_mod = BillingError2;
@@ -21,7 +21,7 @@ let c11, c12, c7, closure_10, closure_4, error;
 
 let SPENDING_LIMIT_REACHED;
 let SPENDING_LIMIT_WILL_EXCEED;
-const f92543 = (reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED;
+const f93021 = (reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED;
 function getConflictingOrder(status) {
   let body1 = null;
   if (status instanceof HTTPUtils.HTTPResponseError) {
@@ -59,7 +59,7 @@ function getOrderSigningConstraintsError(status) {
                 if (prop == null) {
                   prop = [];
                 }
-                const someResult = prop.some(f92543);
+                const someResult = prop.some(f93021);
                 let orderSigningError = null;
                 if (someResult) {
                   obj = OrderSigningErrors;
@@ -654,7 +654,7 @@ class OrderSigningFailedWithConstraintsError extends BillingError {
     if (prop == null) {
       prop = [];
     }
-    const someResult = prop.some(f92543);
+    const someResult = prop.some(f93021);
     let orderSigningError = null;
     if (someResult) {
       let tmp3 = require;
@@ -707,29 +707,38 @@ class OrderSigningFailedWithConstraintsError extends BillingError {
       fallbackMessage = intl.string(blockingReasonCode(1114).t["5mlOCW"]);
     }
     const self = this;
-    const unsatisfiedConstraints = this.unsatisfiedConstraints;
-    if (unsatisfiedConstraints.some((reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED)) {
-      const intl2 = blockingReasonCode(1114).intl;
-      return intl2.string(blockingReasonCode(1114).t.ngZimk);
+    const prop = this.unsatisfiedConstraints;
+    const found = prop.find((reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED);
+    if (null != found) {
+      const obj3 = blockingReasonCode(6196);
+      if (null != obj3.getPurchaseRestrictionConsentErrorCode(found)) {
+        let message2;
+        if (null != found.message) {
+          message2 = found.message;
+        }
+        return message2;
+      }
+      const intl2 = tmp12(1114).intl;
+      message2 = intl2.string(tmp12(1114).t.ngZimk);
     } else if (null != blockingReasonCode) {
-      const prop = self.unsatisfiedConstraints;
-      const found = prop.find((reason_code) => reason_code.reason_code === blockingReasonCode);
-      const getOrderConstraintMessage = blockingReasonCode(6100).getOrderConstraintMessage;
-      blockingReasonCode(6100);
-      if (null != found) {
-        blockingReasonCode = found;
+      const prop1 = self.unsatisfiedConstraints;
+      const found1 = prop1.find((reason_code) => reason_code.reason_code === blockingReasonCode);
+      const getOrderConstraintMessage = blockingReasonCode(6196).getOrderConstraintMessage;
+      blockingReasonCode(6196);
+      if (null != found1) {
+        blockingReasonCode = found1;
       }
       return getOrderConstraintMessage(blockingReasonCode, fallbackMessage);
     } else {
       let message;
-      const prop1 = self.unsatisfiedConstraints;
-      const found1 = prop1.find((reason_code) => {
+      const prop2 = self.unsatisfiedConstraints;
+      const found2 = prop2.find((reason_code) => {
         obj = blockingReasonCode(dependencyMap[7]);
         return !obj.isOrderDriftReasonCode(reason_code.reason_code);
       });
-      if (null != found1) {
-        const obj2 = blockingReasonCode(6100);
-        message = obj2.getOrderConstraintMessage(found1, fallbackMessage);
+      if (null != found2) {
+        const obj2 = blockingReasonCode(6196);
+        message = obj2.getOrderConstraintMessage(found2, fallbackMessage);
       } else {
         message = fallbackMessage;
         if (null != self.order.error) {
@@ -757,9 +766,9 @@ class OrderSigningOrderChangedError extends OrderSigningFailedWithConstraintsErr
     const intl = intl3.intl;
     const string = intl.string;
     if (true === someResult) {
-      vfMgld = _modDef2504.vfMgld;
+      vfMgld = _modDef2567.vfMgld;
     } else {
-      vfMgld = _modDef2504["Wq++Jf"];
+      vfMgld = _modDef2567["Wq++Jf"];
     }
     tmp4.message = string(vfMgld);
     return tmp4;

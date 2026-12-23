@@ -1,20 +1,20 @@
-// Module ID: 18882
-// Function ID: 18883
+// Module ID: 19000
+// Function ID: 19001
 // Name: useGuildActionRows
-// Dependencies: [32, 7835, 9880, 1071, 13666, 7833, 7806, 7828, 7818, 7834, 563, 18883, 7837, 13614, 7839, 10740, 12324, 9175, 13828, 18836, 7843, 7842, 18884, 9797, 5135, 2]
+// Dependencies: [32, 7933, 9994, 1071, 13783, 7931, 7904, 7926, 7916, 7932, 563, 19001, 7935, 13731, 7937, 10853, 12438, 9289, 13945, 18954, 7941, 7940, 19002, 9911, 5232, 2]
 // Exports: default
 
-// Module 18882 (useGuildActionRows)
+// Module 19000 (useGuildActionRows)
 import Constants from "Constants" /* 1071 */;
-import useIsNewMemberDefault from "useIsNewMember" /* 7837 */;
-import GuildSidebarConstants from "GuildSidebarConstants" /* 9880 */;
-import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 12324 */;
-import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13666 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13828 */;
-import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 18836 */;
-import useShowConjureChannelDefault from "useShowConjureChannel" /* 18883 */;
+import useIsNewMemberDefault from "useIsNewMember" /* 7935 */;
+import GuildSidebarConstants from "GuildSidebarConstants" /* 9994 */;
+import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 12438 */;
+import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13783 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13945 */;
+import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 18954 */;
+import useShowConjureChannelDefault from "useShowConjureChannel" /* 19001 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7835 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7933 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -76,7 +76,7 @@ export default function useGuildActionRows(id) {
     if (isGameServerTabAlwaysOnEnabled) {
       let items2;
       if (!hasItem3) {
-        items2 = [tmp3(5135).DismissibleContent.EMPTY_GAME_SERVER_TAB];
+        items2 = [tmp3(5232).DismissibleContent.EMPTY_GAME_SERVER_TAB];
       }
       const items3 = [];
       const first = _slicedToArray(tmp27(items2, { bypassAutoDismiss: true }), 1)[0];

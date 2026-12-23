@@ -1,19 +1,19 @@
-// Module ID: 12669
-// Function ID: 12670
+// Module ID: 12784
+// Function ID: 12785
 // Name: AcceptStep
-// Dependencies: [5, 32, 19, 17, 11895, 12663, 21, 5299, 575, 12659, 12660, 12661, 1267, 1508, 6952, 12519, 12670, 12678, 6018, 1114, 8115, 8117, 5826, 12665, 5827, 2706, 12680, 2708, 12681, 12668, 6159, 5841, 2]
+// Dependencies: [5, 32, 19, 17, 12009, 12778, 21, 5396, 575, 12774, 12775, 12776, 1267, 1509, 7048, 12633, 12785, 12793, 6114, 1114, 8213, 8215, 5922, 12780, 5923, 2769, 12795, 2771, 12796, 12783, 6255, 5937, 2]
 // Exports: AcceptStep
 
-// Module 12669 (AcceptStep)
+// Module 12784 (AcceptStep)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import GameOrganizationJoinModalConstants from "GameOrganizationJoinModalConstants" /* 12663 */;
+import GameOrganizationJoinModalConstants from "GameOrganizationJoinModalConstants" /* 12778 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11895 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12009 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, navigation;

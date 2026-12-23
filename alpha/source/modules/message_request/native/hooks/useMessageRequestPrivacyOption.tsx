@@ -1,27 +1,27 @@
-// Module ID: 15704
-// Function ID: 15705
+// Module ID: 15821
+// Function ID: 15822
 // Name: useMessageRequestPrivacyOption
-// Dependencies: [19, 21, 5127, 7432, 7778, 1114, 13762, 2]
+// Dependencies: [19, 21, 5224, 7528, 7876, 1114, 13879, 2]
 // Exports: useMessageRequestPrivacyOption
 
-// Module 15704 (useMessageRequestPrivacyOption)
+// Module 15821 (useMessageRequestPrivacyOption)
 import Fragment from "Fragment" /* 21 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7432 */;
-import useIsStricterMessageRequestsDefault from "useIsStricterMessageRequests" /* 13762 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7528 */;
+import useIsStricterMessageRequestsDefault from "useIsStricterMessageRequests" /* 13879 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const UserSettings = tmp(5127);
+const UserSettings = tmp(5224);
 function MessageRequestRestrictedGuildPrivacyOption(guild) {
   let intl;
   let intl2;
   guild = guild.guild;
   const id = guild.id;
-  let MessageRequestRestrictedGuildIds = id(5127).MessageRequestRestrictedGuildIds;
+  let MessageRequestRestrictedGuildIds = id(5224).MessageRequestRestrictedGuildIds;
   const setting = MessageRequestRestrictedGuildIds.useSetting();
   const hasItem = setting.includes(id);
-  const RestrictedGuildIds = id(5127).RestrictedGuildIds;
+  const RestrictedGuildIds = id(5224).RestrictedGuildIds;
   const setting1 = RestrictedGuildIds.useSetting();
   const hasItem1 = setting1.includes(guild.id);
   const items = [id];
@@ -38,7 +38,7 @@ function MessageRequestRestrictedGuildPrivacyOption(guild) {
     MessageRequestRestrictedGuildIds.updateSetting(Array.from(sanitizedMessageRequestRestrictedGuilds));
   }, items);
   let obj = { label: intl.string(id(1114).t["7UgSGP"]), subLabel: intl2.string(id(1114).t.INRaYb), value: !hasItem1 && !hasItem, onValueChange: callback, disabled: hasItem1 };
-  const ActionSheetSwitchRow = id(7778).ActionSheetSwitchRow;
+  const ActionSheetSwitchRow = id(7876).ActionSheetSwitchRow;
   intl = id(1114).intl;
   intl2 = id(1114).intl;
   return jsx(ActionSheetSwitchRow, obj);

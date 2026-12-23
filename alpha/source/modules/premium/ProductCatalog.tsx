@@ -1,15 +1,15 @@
-// Module ID: 12527
-// Function ID: 12528
+// Module ID: 12641
+// Function ID: 12642
 // Name: ProductCatalog
-// Dependencies: [1392, 1393, 3, 1404, 1397, 2]
+// Dependencies: [1393, 1394, 3, 1405, 1398, 2]
 // Exports: canUserUse
 
-// Module 12527 (ProductCatalog)
+// Module 12641 (ProductCatalog)
 import LoggerDefault from "Logger" /* 3 */;
-import PremiumConstants from "PremiumConstants" /* 1393 */;
-import PerksStateUtils from "PerksStateUtils" /* 1397 */;
-import user from "user" /* 1404 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1392 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import PerksStateUtils from "PerksStateUtils" /* 1398 */;
+import user from "user" /* 1405 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1393 */;
 import size from "module_2" /* 2 */;
 
 const PremiumTypes = PremiumConstants.PremiumTypes;

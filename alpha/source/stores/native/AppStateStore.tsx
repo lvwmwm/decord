@@ -1,14 +1,14 @@
-// Module ID: 2126
-// Function ID: 2127
+// Module ID: 2127
+// Function ID: 2128
 // Name: AppStateStore
-// Dependencies: [17, 1071, 504, 1259, 2127, 572, 2]
+// Dependencies: [17, 1071, 504, 1259, 2128, 572, 2]
 
-// Module 2126 (AppStateStore)
+// Module 2127 (AppStateStore)
 import react_native from "react-native" /* 17 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import asyncRequire from "asyncRequire" /* 2127 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
 import size from "module_2" /* 2 */;
 
 const AppState = react_native.AppState;

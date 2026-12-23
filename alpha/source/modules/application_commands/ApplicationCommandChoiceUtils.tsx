@@ -1,12 +1,12 @@
-// Module ID: 11092
-// Function ID: 11093
+// Module ID: 11206
+// Function ID: 11207
 // Name: ApplicationCommandChoiceUtils
-// Dependencies: [8376, 6797, 2]
+// Dependencies: [8474, 6893, 2]
 // Exports: findAutocompleteChoiceNumberValue, findAutocompleteChoiceStringValue, findChoiceNumberValue, findChoiceStringValue, toChoiceBooleanValue
 
-// Module 11092 (ApplicationCommandChoiceUtils)
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8376 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6797 */;
+// Module 11206 (ApplicationCommandChoiceUtils)
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8474 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6893 */;
 import size from "module_2" /* 2 */;
 
 let c2;

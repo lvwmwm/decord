@@ -1,9 +1,9 @@
-// Module ID: 18764
-// Function ID: 18765
+// Module ID: 18879
+// Function ID: 18880
 // Name: SortableChannels
-// Dependencies: [19, 17, 21, 12, 1502, 2]
+// Dependencies: [19, 17, 21, 12, 1503, 2]
 
-// Module 18764 (SortableChannels)
+// Module 18879 (SortableChannels)
 import react2 from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -559,7 +559,7 @@ class SortableChannels extends Component3 {
     obj.dy = 0;
     obj.direction = "down";
     obj.scrollValue = 0;
-    const obj4 = obj(1502);
+    const obj4 = obj(1503);
     obj.scrollContainerHeight = 1.2 * obj4.getWindowDimensions().height;
     obj.state = { active: null, activeIndex: -1, hoveringIndex: -1, panResponder, pan: valueXY };
     obj.layoutMap = {};

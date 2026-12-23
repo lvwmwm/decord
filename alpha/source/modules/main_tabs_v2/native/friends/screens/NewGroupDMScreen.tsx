@@ -1,30 +1,30 @@
-// Module ID: 19954
-// Function ID: 19955
+// Module ID: 20076
+// Function ID: 20077
 // Name: NewGroupDMScreen
-// Dependencies: [32, 5, 19, 17, 5151, 16065, 5495, 1391, 9104, 1071, 21, 5299, 575, 8091, 9206, 8093, 11122, 5736, 504, 12524, 12528, 12523, 1259, 6018, 1114, 19953, 9166, 12529, 6017, 9183, 10832, 8062, 10807, 1189, 10691, 19886, 2]
+// Dependencies: [32, 5, 19, 17, 5248, 16183, 5592, 1392, 9218, 1071, 21, 5396, 575, 8189, 9320, 8191, 11236, 5832, 504, 12638, 12642, 12637, 1259, 6114, 1114, 20075, 9280, 12643, 6113, 9297, 10945, 8160, 10920, 1189, 10804, 20008, 2]
 // Exports: default
 
-// Module 19954 (NewGroupDMScreen)
+// Module 20076 (NewGroupDMScreen)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ToastUtils from "ToastUtils" /* 6017 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
-import UserRowConstants from "UserRowConstants" /* 9104 */;
-import HeaderShared from "HeaderShared" /* 9166 */;
-import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12529 */;
-import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 19953 */;
+import ToastUtils from "ToastUtils" /* 6113 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8189 */;
+import UserRowConstants from "UserRowConstants" /* 9218 */;
+import HeaderShared from "HeaderShared" /* 9280 */;
+import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12643 */;
+import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 20075 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import PrivateChannelRecipientsInviteStore from "PrivateChannelRecipientsInviteStore" /* 16065 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
-import UserStore from "UserStore" /* 1391 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import PrivateChannelRecipientsInviteStore from "PrivateChannelRecipientsInviteStore" /* 16183 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

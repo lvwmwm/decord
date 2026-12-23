@@ -1,12 +1,12 @@
-// Module ID: 7931
-// Function ID: 7932
+// Module ID: 8029
+// Function ID: 8030
 // Name: TieredTenureBadgeUtils
-// Dependencies: [1393, 2177, 2]
+// Dependencies: [1394, 2178, 2]
 // Exports: getEarnedOnDate, getEarnedTenureBadge, getTieredTenureBadge, getTieredTenureBadgeData
 
-// Module 7931 (TieredTenureBadgeUtils)
-import _modDef2177 from "module_2177" /* 2177 */;
-import PremiumConstants from "PremiumConstants" /* 1393 */;
+// Module 8029 (TieredTenureBadgeUtils)
+import _modDef2178 from "module_2178" /* 2178 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -30,7 +30,7 @@ export function getEarnedOnDate(earnedTenureBadge, premiumSince) {
   } else if (null == React2[earnedTenureBadge]) {
     return null;
   } else {
-    const obj = _modDef2177(premiumSince);
+    const obj = _modDef2178(premiumSince);
     obj.add(React2[earnedTenureBadge].tenureReqNumMonths, "months");
     obj.add(1, "days");
     return obj.toDate();
@@ -54,7 +54,7 @@ export function getEarnedTenureBadge(premiumSince) {
           let tmp6 = React2[tmp2];
           toDateResult = null;
           if (null != tmp6) {
-            let obj = _modDef2177(premiumSince);
+            let obj = _modDef2178(premiumSince);
             let addResult = obj.add(tmp6.tenureReqNumMonths, "months");
             let addResult1 = obj.add(1, "days");
             toDateResult = obj.toDate();

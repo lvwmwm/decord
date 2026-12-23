@@ -1,70 +1,102 @@
-// Module ID: 9290
-// Function ID: 9291
+// Module ID: 9404
+// Function ID: 9405
 // Name: AppChannelApplicationSelector
-// Dependencies: [19, 21, 9291, 1114, 7015, 6924, 9293, 5736, 9294, 2127, 9294, 2]
+// Dependencies: [19, 21, 5579, 1114, 9405, 4595, 7111, 7020, 9407, 5832, 9408, 2128, 9408, 2]
 // Exports: default
 
-// Module 9290 (AppChannelApplicationSelector)
+// Module 9404 (AppChannelApplicationSelector)
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import AppChannelApplicationActionSheet from "AppChannelApplicationActionSheet" /* 9294 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import AppChannelApplicationActionSheet from "AppChannelApplicationActionSheet" /* 9408 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/app_channels/native/AppChannelApplicationSelector.tsx");
 
-export default function AppChannelApplicationSelector(guildId) {
+export default function AppChannelApplicationSelector(surface) {
+  let TableRow;
+  let closure_5;
   let disabled;
+  let guildId;
   let handlePress;
   let hasNoApplications;
-  let intl3;
   let name;
+  let obj3;
   let onChange;
   let selectedApplication;
-  let tmp5Result;
-  guildId = guildId.guildId;
-  const channelId = guildId.channelId;
-  const selectedApplicationId = guildId.selectedApplicationId;
-  ({ onChange: jsx, disabled } = guildId);
-  const tmp = guildId;
-  let tmp2 = selectedApplicationId;
-  const description = guildId.description;
-  let obj = guildId(selectedApplicationId[2]);
-  const appChannelApplicationOptions = obj.useAppChannelApplicationOptions(guildId, channelId, selectedApplicationId, disabled);
+  let tmp12Result;
+  let tmp13;
+  let APP_CHANNEL = surface.surface;
+  if (APP_CHANNEL === undefined) {
+    let tmp2 = guildId;
+    APP_CHANNEL = APP_CHANNEL(guildId[2]).EmbeddedSurfaceType.APP_CHANNEL;
+  }
+  let label = surface.label;
+  if (label === undefined) {
+    let tmp3 = APP_CHANNEL;
+    const intl = APP_CHANNEL(guildId[3]).intl;
+    label = intl.string(APP_CHANNEL(guildId[3]).t.oYTLIL);
+  }
+  guildId = surface.guildId;
+  const channelId = surface.channelId;
+  const selectedApplicationId = surface.selectedApplicationId;
+  ({ onChange: closure_5, disabled } = surface);
+  const description = surface.description;
+  const tmp7 = APP_CHANNEL === APP_CHANNEL(guildId[2]).EmbeddedSurfaceType.VOICE_CHANNEL;
+  let closure_6 = tmp7;
+  let obj = APP_CHANNEL(guildId[4]);
+  const appChannelApplicationOptions = obj.useAppChannelApplicationOptions(guildId, channelId, selectedApplicationId, APP_CHANNEL, disabled);
   ({ selectedApplication, hasNoApplications } = appChannelApplicationOptions);
+  let tmp9 = true !== disabled;
+  if (tmp9) {
+    tmp9 = tmp7 || !hasNoApplications;
+  }
   if (null != selectedApplication) {
     name = selectedApplication.name;
   } else {
-    const intl = tmp(tmp2[3]).intl;
-    const string = intl.string;
-    const t = tmp(tmp2[3]).t;
-    if (hasNoApplications) {
-      name = string(t.MlQm3T);
+    const intl2 = tmp5(tmp6[3]).intl;
+    const string = intl2.string;
+    if (tmp7) {
+      name = string(label(tmp6[5]).KEB4Rm);
     } else {
-      name = string(t.F2FMFR);
+      const t = tmp5(tmp6[3]).t;
+      if (hasNoApplications) {
+        name = string(t.MlQm3T);
+      } else {
+        name = string(t.F2FMFR);
+      }
     }
   }
-  const TableRowGroup = tmp(tmp2[4]).TableRowGroup;
-  const intl2 = tmp(tmp2[3]).intl;
-  ({ label: name, accessibilityLabel: "" + intl3.string(tmp(tmp2[3]).t.oYTLIL) + " " + name, icon: tmp5Result, onPress: handlePress, arrow: true !== disabled && !hasNoApplications, disabled: !(true !== disabled && !hasNoApplications) });
-  const TableRow = tmp(tmp2[5]).TableRow;
-  intl3 = tmp(tmp2[3]).intl;
-  tmp5Result = null;
+  const obj2 = { title: label, description, hasIcons: tmp13, children: channelId(TableRow, obj3) };
+  tmp13 = !tmp7;
+  const TableRowGroup = tmp5(tmp6[6]).TableRowGroup;
+  if (tmp7) {
+    tmp13 = null != selectedApplication;
+  }
+  obj3 = { label: name, accessibilityLabel: "" + label + " " + name, icon: tmp12Result, onPress: handlePress, arrow: tmp9, disabled: !tmp9 };
+  TableRow = tmp5(tmp6[7]).TableRow;
+  tmp12Result = null;
   if (null != selectedApplication) {
     const obj4 = { application: selectedApplication };
-    tmp5Result = tmp5(channelId(tmp2[6]), obj4);
+    tmp12Result = tmp12(label(tmp6[8]), obj4);
   }
   handlePress = undefined;
-  if (true !== disabled && !hasNoApplications) {
+  if (tmp9) {
     handlePress = function handlePress() {
+      let tmp3;
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
-      const obj = { guildId, channelId, selectedApplicationId, onChange: jsx };
-      const tmp2 = asyncRequire(9294, dependencyMap.paths);
-      openLazy(tmp2, AppChannelApplicationActionSheet.APP_CHANNEL_APPLICATION_ACTION_SHEET_KEY, obj);
+      const obj = { surface: APP_CHANNEL, label: tmp3, guildId, channelId, selectedApplicationId, onChange };
+      tmp3 = undefined;
+      const tmp2 = asyncRequire(9408, dependencyMap.paths);
+      const APP_CHANNEL_APPLICATION_ACTION_SHEET_KEY = AppChannelApplicationActionSheet.APP_CHANNEL_APPLICATION_ACTION_SHEET_KEY;
+      if (closure_6) {
+        tmp3 = label;
+      }
+      openLazy(tmp2, APP_CHANNEL_APPLICATION_ACTION_SHEET_KEY, obj);
     };
   }
-  return <TableRowGroup title={intl2.string(tmp(tmp2[3]).t.oYTLIL)} description={description} hasIcons>{null}</TableRowGroup>;
+  return channelId(TableRowGroup, obj2);
 };

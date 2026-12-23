@@ -1,15 +1,15 @@
-// Module ID: 8895
-// Function ID: 8896
+// Module ID: 9009
+// Function ID: 9010
 // Name: WishlistShopUnpublishLabel
-// Dependencies: [17, 21, 5299, 575, 8894, 6940, 2]
+// Dependencies: [17, 21, 5396, 575, 9008, 7036, 2]
 // Exports: default
 
-// Module 8895 (WishlistShopUnpublishLabel)
+// Module 9009 (WishlistShopUnpublishLabel)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 8894 */;
-import createStyles from "createStyles" /* 5299 */;
+import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 9008 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let rect;

@@ -1,11 +1,11 @@
-// Module ID: 15800
-// Function ID: 15801
+// Module ID: 15917
+// Function ID: 15918
 // Name: Shadows
-// Dependencies: [1382, 2]
+// Dependencies: [1383, 2]
 // Exports: generateBoxShadowStyle
 
-// Module 15800 (Shadows)
-import PlatformUtils from "PlatformUtils" /* 1382 */;
+// Module 15917 (Shadows)
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size_mod from "module_2" /* 2 */;
 
 let size = size_mod;

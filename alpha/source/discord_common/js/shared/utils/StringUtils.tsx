@@ -1,12 +1,12 @@
-// Module ID: 2162
-// Function ID: 2163
+// Module ID: 2163
+// Function ID: 2164
 // Name: utils/StringUtils
-// Dependencies: [2163, 2, 2164]
+// Dependencies: [2164, 2, 2165]
 // Exports: getAcronym, truncateText, upperCaseFirstChar
 
-// Module 2162 (utils/StringUtils)
-import _mod2163 from "module_2163" /* 2163 */;
-import DOMUtils from "DOMUtils" /* 2164 */;
+// Module 2163 (utils/StringUtils)
+import _mod2164 from "module_2164" /* 2164 */;
+import DOMUtils from "DOMUtils" /* 2165 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, dependencyMap;
@@ -28,7 +28,7 @@ if (null == String.prototype.normalize) {
   fullNormalize = (arg0) => arg0;
 } else {
   fullNormalize = function fullNormalize(str) {
-    let closure_0 = _mod2163;
+    let closure_0 = _mod2164;
     dependencyMap = "";
     const items = [...str.normalize("NFD")];
     const item = items.forEach((item) => {

@@ -1,42 +1,76 @@
-// Module ID: 8993
-// Function ID: 8994
+// Module ID: 9107
+// Function ID: 9108
 // Name: MediaSourceUtil
-// Dependencies: [19, 5151, 1071, 5920, 1409, 8739, 8744, 1501, 8994, 5998, 1498, 8665, 6620, 8520, 6239, 2125, 8754, 8770, 6247, 1258, 8995, 1091, 6017, 8989, 5735, 1114, 1447, 8996, 1383, 2]
+// Dependencies: [19, 5248, 1071, 1383, 5224, 6016, 1410, 8843, 8848, 1502, 9108, 6094, 1499, 8763, 6716, 8618, 6335, 2126, 8858, 8874, 6343, 1258, 9109, 1091, 6113, 9103, 5831, 1114, 1448, 9110, 1384, 2]
 // Exports: downloadMediaAssetWithContentType, extractMediaFromMessageComponents, extractMediaSourcesFromComponent, extractMediaSourcesFromEmbed, extractMediaSourcesFromMessage, extractThumbnailMediaFromEmbed, flattenSource, getAttachmentUrl, getEmbedMedia, getEmbedUrl, getSelectedMediaSource, getVideoSourceType, getYoutubeClipVideoIdFromURI, getYoutubeVideoIdFromURI, isAnimatedImageSource, isGIFSource, isThumbnailAttachment, isValidImageEmbed, isValidVideoAttachment, isValidVideoEmbed, setMediaSourcePortal, supportOverlayVideoControls, useSelectedMediaSource
 
-// Module 8993 (MediaSourceUtil)
+// Module 9107 (MediaSourceUtil)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl3 from "intl" /* 1114 */;
-import URLUtilsDefault from "URLUtils" /* 1383 */;
-import FlagUtils from "FlagUtils" /* 1409 */;
-import react_nativeDefault from "react-native" /* 1447 */;
-import MediaAnimationUtils from "MediaAnimationUtils" /* 1498 */;
-import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1501 */;
-import Server from "Server" /* 2125 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5735 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5920 */;
-import SpoilerChannelUtils from "SpoilerChannelUtils" /* 5998 */;
-import ToastUtils from "ToastUtils" /* 6017 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6239 */;
-import MediaTypes from "MediaTypes" /* 6247 */;
-import EmbedUtils from "EmbedUtils" /* 6620 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8520 */;
-import renderMessageMarkupDefault from "renderMessageMarkup" /* 8665 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8739 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8744 */;
-import transformMessageComponents from "transformMessageComponents" /* 8754 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8770 */;
-import getDisplayFilenameDefault from "getDisplayFilename" /* 8994 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 8995 */;
-import MediaModalPortal from "MediaModalPortal" /* 8996 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import URLUtilsDefault from "URLUtils" /* 1384 */;
+import FlagUtils from "FlagUtils" /* 1410 */;
+import react_nativeDefault from "react-native" /* 1448 */;
+import MediaAnimationUtils from "MediaAnimationUtils" /* 1499 */;
+import utils_ImageUtilsDefault from "utils/ImageUtils" /* 1502 */;
+import Server from "Server" /* 2126 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5831 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6016 */;
+import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6094 */;
+import ToastUtils from "ToastUtils" /* 6113 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6335 */;
+import MediaTypes from "MediaTypes" /* 6343 */;
+import EmbedUtils from "EmbedUtils" /* 6716 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8618 */;
+import renderMessageMarkupDefault from "renderMessageMarkup" /* 8763 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8843 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8848 */;
+import transformMessageComponents from "transformMessageComponents" /* 8858 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8874 */;
+import getDisplayFilenameDefault from "getDisplayFilename" /* 9108 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9109 */;
+import MediaModalPortal from "MediaModalPortal" /* 9110 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, closure_2, dependencyMap, importDefault;
 
+function toPreviewAndFullSources(size, animatedMediaUrl) {
+  let tmp;
+  if (size.uri !== animatedMediaUrl) {
+    const items = [size, ];
+    const obj = { uri: animatedMediaUrl };
+    const merged = Object.assign(size);
+    items[1] = obj;
+    tmp = items;
+  } else {
+    tmp = size;
+    const obj4 = PlatformUtils;
+    if (obj4.isIOS()) {
+      const GifAutoPlay = tmp10(5224).GifAutoPlay;
+      tmp = size;
+      if (!GifAutoPlay.getSetting()) {
+        const tmp10Result = MediaFormatTesters;
+        let result = tmp10Result.urlMatchesFileExtension(size.sourceURI, tmp10(1091).GIF_RE_IOS);
+        if (!result) {
+          const obj2 = URLUtilsDefault;
+          const toURLSafeResult = obj2.toURLSafe(size.uri);
+          let value;
+          if (toURLSafeResult != null) {
+            const searchParams = toURLSafeResult.searchParams;
+            value = searchParams.get("animated");
+          }
+          result = "true" === value;
+        }
+        tmp = size;
+      }
+    }
+  }
+  return tmp;
+}
 function isValidImageAttachment(filename) {
   let height;
   let width;
@@ -62,7 +96,7 @@ function isValidImageAttachment(filename) {
       if (tmp2) {
         let hasFlagResult = null != filename.flags;
         if (hasFlagResult) {
-          const tmp5Result = tmp5(1409);
+          const tmp5Result = tmp5(1410);
           hasFlagResult = tmp5Result.hasFlag(filename.flags, MessageAttachmentFlags.IS_THUMBNAIL);
         }
         tmp2 = hasFlagResult;
@@ -81,14 +115,14 @@ function extractMediaFromAttachment(found, sourceMessage, mediaIndex, guildIdFro
     if (found.width > 0) {
       if (null != found.height) {
         if (found.height > 0) {
-          const obj8 = ObscuredMediaUtils;
-          const enabledHarmTypesForMessage = obj8.getEnabledHarmTypesForMessage(sourceMessage);
+          const obj7 = ObscuredMediaUtils;
+          const enabledHarmTypesForMessage = obj7.getEnabledHarmTypesForMessage(sourceMessage);
           const obj3 = { type: ExplicitMediaRedactionModels.ObscuredMediaTypes.Attachment, media: found };
           const isMediaObscuredForHarmTypes = ObscuredMediaUtils.isMediaObscuredForHarmTypes;
           ObscuredMediaUtils;
           const result = isMediaObscuredForHarmTypes(obj3, enabledHarmTypesForMessage);
-          const obj10 = MediaFormatTesters;
-          const isVideoFileResult = obj10.isVideoFile(found.filename);
+          const obj9 = MediaFormatTesters;
+          const isVideoFileResult = obj9.isVideoFile(found.filename);
           let num = found.flags;
           const hasFlag3 = FlagUtils.hasFlag;
           FlagUtils;
@@ -98,6 +132,7 @@ function extractMediaFromAttachment(found, sourceMessage, mediaIndex, guildIdFro
           const hasFlag3Result = hasFlag3(num, MessageAttachmentFlags.IS_ANIMATED);
           if (null != found.proxy_url) {
             let url;
+            let tmp15Result;
             if ("" !== found.proxy_url) {
               url = found.proxy_url;
             }
@@ -111,8 +146,8 @@ function extractMediaFromAttachment(found, sourceMessage, mediaIndex, guildIdFro
             const mobileOptimizedSrc = getMobileOptimizedSrc(url, width, height, str2, obj);
             if (isVideoFileResult) {
               size = { uri: mobileOptimizedSrc, messageId: sourceMessage.id, guildId: guildIdFromSearchContext, channelId: sourceMessage.channel_id, videoURI: url, filename: getDisplayFilenameDefault(found), size: found.size, mediaIndex, width: null, height: null, sourceURI: url, contentType: null, description: null, accessoryType: "attachment", spoiler: hasFlag2Result, flags: found.flags, obscure: result, placeholder: null, contentScanVersion: null, mediaViewIndex, attachmentId: found.id, shareURI: url };
-              ({ width: obj6.width, height: obj6.height } = found);
-              ({ content_type: obj6.contentType, description: obj6.description } = found);
+              ({ width: obj5.width, height: obj5.height } = found);
+              ({ content_type: obj5.contentType, description: obj5.description } = found);
               let num3 = found.flags;
               const hasFlag2 = FlagUtils.hasFlag;
               FlagUtils;
@@ -121,38 +156,32 @@ function extractMediaFromAttachment(found, sourceMessage, mediaIndex, guildIdFro
               }
               hasFlag2Result = hasFlag2(num3, tmp.IS_SPOILER);
               if (!hasFlag2Result) {
-                const tmp30Result5 = SpoilerChannelUtils;
-                hasFlag2Result = tmp30Result5.isChannelSpoilerGated(ChannelStore.getChannel(sourceMessage.channel_id));
+                const tmp27Result5 = SpoilerChannelUtils;
+                hasFlag2Result = tmp27Result5.isChannelSpoilerGated(ChannelStore.getChannel(sourceMessage.channel_id));
               }
-              ({ placeholder: obj6.placeholder, content_scan_version: obj6.contentScanVersion } = found);
-              return size;
+              ({ placeholder: obj5.placeholder, content_scan_version: obj5.contentScanVersion } = found);
+              tmp15Result = size;
             } else {
               const size1 = { uri: mobileOptimizedSrc, messageId: sourceMessage.id, guildId: guildIdFromSearchContext, channelId: sourceMessage.channel_id, filename: getDisplayFilenameDefault(found), size: found.size, mediaIndex, width: null, height: null, sourceURI: null, contentType: null, description: null, accessoryType: "attachment", spoiler: hasFlagResult, flags: found.flags, obscure: result, placeholder: null, contentScanVersion: null, mediaViewIndex, attachmentId: null, shareURI: null };
               ({ width: obj2.width, height: obj2.height, url: obj2.sourceURI, content_type: obj2.contentType, description: obj2.description } = found);
               let num2 = found.flags;
               const hasFlag = FlagUtils.hasFlag;
               FlagUtils;
+              const tmp15 = toPreviewAndFullSources;
               if (num2 == null) {
                 num2 = 0;
               }
               hasFlagResult = hasFlag(num2, tmp.IS_SPOILER);
               if (!hasFlagResult) {
-                const tmp30Result7 = SpoilerChannelUtils;
-                hasFlagResult = tmp30Result7.isChannelSpoilerGated(ChannelStore.getChannel(sourceMessage.channel_id));
+                const tmp27Result7 = SpoilerChannelUtils;
+                hasFlagResult = tmp27Result7.isChannelSpoilerGated(ChannelStore.getChannel(sourceMessage.channel_id));
               }
               ({ placeholder: obj2.placeholder, content_scan_version: obj2.contentScanVersion } = found);
               ({ id: obj2.attachmentId, url: obj2.shareURI } = found);
-              const tmp30Result8 = MediaAnimationUtils;
-              const animatedMediaUrl = tmp30Result8.getAnimatedMediaUrl(url, tmp3(8994)(found), hasFlag3Result, true);
-              const obj4 = { uri: animatedMediaUrl };
-              const merged = Object.assign(size1);
-              let tmp25 = obj4;
-              if (animatedMediaUrl !== mobileOptimizedSrc) {
-                const items = [size1, obj4];
-                tmp25 = items;
-              }
-              return tmp25;
+              const tmp27Result8 = MediaAnimationUtils;
+              tmp15Result = tmp15(size1, tmp27Result8.getAnimatedMediaUrl(url, tmp3(9108)(found), hasFlag3Result, true));
             }
+            return tmp15Result;
           }
           url = found.url;
         }
@@ -308,7 +337,7 @@ function extractMediaFromEmbed(image, id, contentMessage, mediaIndex, guildIdFro
       const size2 = { uri: tmp26Result.getMobileOptimizedSrc(animatedMediaUrl3, image.thumbnail.width, image.thumbnail.height), guildId: guildIdFromSearchContext, spoiler: hasSpoilerEmbeds, flags: image.flags, obscure: result, contentScanVersion: content_scan_version, contentType: contentType2, messageId: id.id, noCarousel: !isEmbedInlineResult, mediaIndex, accessoryType: "embed", channelId: id.channel_id, sourceURI: image.thumbnail.url, width: image.thumbnail.width, height: image.thumbnail.height, shareURI: image.thumbnail.url };
       const thumbnail2 = image.thumbnail;
       const push = items.push;
-      tmp26Result = tmp26(1501);
+      tmp26Result = tmp26(1502);
       if ("contentType" in thumbnail2) {
         contentType2 = thumbnail2.contentType;
       } else if ("content_type" in thumbnail2) {
@@ -368,6 +397,7 @@ function getEmbedImageMediaSources(arg0) {
   let media;
   let message;
   let noCarousel;
+  let obj2;
   let obscure;
   let proxyURL;
   let spoiler;
@@ -388,9 +418,10 @@ function getEmbedImageMediaSources(arg0) {
       animatedMediaUrl = getAnimatedMediaUrl(proxyURL, uRL.pathname, srcIsAnimated, true);
     }
   }
-  const obj = utils_ImageUtilsDefault;
-  const mobileOptimizedSrc = obj.getMobileOptimizedSrc(animatedMediaUrl, media.width, media.height);
-  size = { uri: mobileOptimizedSrc, messageId: message.id, guildId, channelId: message.channel_id, mediaIndex: embedIndex, width: media.width, height: media.height, sourceURI: media.url, accessoryType: "embed", noCarousel, spoiler, flags: embed.flags, obscure, contentScanVersion: content_scan_version, contentType, shareURI: media.url };
+  size = { uri: obj2.getMobileOptimizedSrc(animatedMediaUrl, media.width, media.height), messageId: message.id, guildId, channelId: message.channel_id, mediaIndex: embedIndex, width: null, height: null, sourceURI: null, accessoryType: "embed", noCarousel, spoiler, flags: embed.flags, obscure, contentScanVersion: content_scan_version, contentType, shareURI: media.url };
+  ({ width: obj.width, height: obj.height, url: obj.sourceURI } = media);
+  obj2 = utils_ImageUtilsDefault;
+  const tmp12 = toPreviewAndFullSources;
   if (null != embed.contentScanVersion) {
     content_scan_version = embed.contentScanVersion;
   } else if (null != embed.content_scan_version) {
@@ -402,14 +433,7 @@ function getEmbedImageMediaSources(arg0) {
     const content_type = media.content_type;
     contentType = content_type;
   }
-  const obj2 = { uri: animatedMediaUrl };
-  const merged = Object.assign(size);
-  let tmp14 = obj2;
-  if (animatedMediaUrl !== mobileOptimizedSrc) {
-    const items = [size, obj2];
-    tmp14 = items;
-  }
-  return tmp14;
+  return tmp12(size, animatedMediaUrl);
 }
 function toMediaSourceFromUnfurledMedia(id, guildId, media, description, spoiler) {
   let num2;
@@ -422,7 +446,8 @@ function toMediaSourceFromUnfurledMedia(id, guildId, media, description, spoiler
   if (unfurledMediaItemType === RowGeneratorTypes.MediaGalleryItemType.VISUAL_PLACEHOLDER) {
     return null;
   } else {
-    const VIDEO = tmp(8770).MediaGalleryItemType.VIDEO;
+    let tmp23;
+    const VIDEO = tmp(8874).MediaGalleryItemType.VIDEO;
     const tmpResult = FlagUtils;
     const hasFlagResult = tmpResult.hasFlag(media.flags, MediaTypes.UnfurledMediaItemFlags.IS_ANIMATED);
     ({ proxyUrl, width } = media);
@@ -438,10 +463,10 @@ function toMediaSourceFromUnfurledMedia(id, guildId, media, description, spoiler
     if (unfurledMediaItemType === VIDEO) {
       str = "png";
     }
-    const obj2 = { animated: unfurledMediaItemType !== VIDEO, srcIsAnimated: hasFlagResult };
-    const mobileOptimizedSrc = getMobileOptimizedSrc(proxyUrl, width, num, str, obj2);
     const contentScanMetadata = media.contentScanMetadata;
     let version;
+    const obj2 = { animated: unfurledMediaItemType !== VIDEO, srcIsAnimated: hasFlagResult };
+    const mobileOptimizedSrc = getMobileOptimizedSrc(proxyUrl, width, num, str, obj2);
     if (contentScanMetadata != null) {
       version = contentScanMetadata.version;
     }
@@ -463,21 +488,12 @@ function toMediaSourceFromUnfurledMedia(id, guildId, media, description, spoiler
     if (unfurledMediaItemType === VIDEO) {
       const obj4 = { videoURI: media.proxyUrl };
       const merged = Object.assign(size);
-      return obj4;
+      tmp23 = obj4;
     } else {
       const tmpResult6 = MediaAnimationUtils;
-      const animatedMediaUrl = tmpResult6.getAnimatedMediaUrl(media.proxyUrl, media.proxyUrl, hasFlagResult, false);
-      const obj6 = { uri: animatedMediaUrl };
-      const merged1 = Object.assign(size);
-      let tmp26 = obj6;
-      if (animatedMediaUrl !== mobileOptimizedSrc) {
-        const obj7 = {};
-        const merged2 = Object.assign(size);
-        const items = [obj7, obj6];
-        tmp26 = items;
-      }
-      return tmp26;
+      tmp23 = toPreviewAndFullSources(size, tmpResult6.getAnimatedMediaUrl(media.proxyUrl, media.proxyUrl, hasFlagResult, false));
     }
+    return tmp23;
   }
 }
 function handleDownloadError() {
@@ -626,7 +642,7 @@ export function extractMediaFromMessageComponents(getContentMessage, contentMess
           }
           continue;
         }
-      } else if (tmp7(2125).ComponentType.THUMBNAIL === type) {
+      } else if (tmp7(2126).ComponentType.THUMBNAIL === type) {
         let tmp36 = toMediaSourceFromUnfurledMedia(getContentMessage, getContentMessage, tmp5.media, tmp5.description, tmp5.spoiler);
         if (null != tmp36) {
           let obj3 = { sources: tmp37, unfurledMediaItem: tmp5.media };
@@ -647,7 +663,7 @@ export function extractMediaSourcesFromEmbed(sourceMessage, contentMessage, imag
   const hasSpoilerEmbeds = renderMessageMarkupDefault(sourceMessage, obj).hasSpoilerEmbeds;
   images = images.images;
   if (images == null) {
-    let items = [images.image];
+    const items = [images.image];
     images = items;
   }
   return images.map(function(width) {
@@ -679,10 +695,8 @@ export function extractMediaSourcesFromEmbed(sourceMessage, contentMessage, imag
     const enabledHarmTypesForMessage = obj2.getEnabledHarmTypesForMessage(sourceMessage);
     const obj3 = ObscuredMediaUtils;
     const obj4 = { type: ExplicitMediaRedactionModels.ObscuredMediaTypes.Embed, media: images };
-    const tmp16 = obj3.getMediaObscuredReasonFromBitmask(obj4, enabledHarmTypesForMessage).length > 0;
-    size = { uri: mobileOptimizedSrc, messageId: sourceMessage.id, guildId, channelId: sourceMessage.channel_id, mediaIndex, width: width.width, height: width.height, sourceURI: width.url, accessoryType: "embed", noCarousel: false, spoiler: hasSpoilerEmbeds, flags: tmp14.flags, obscure: tmp16, contentScanVersion: content_scan_version, contentType: width.contentType, shareURI: width.url };
-    const items = [size, { uri: animatedMediaUrl, messageId: sourceMessage.id, guildId, channelId: sourceMessage.channel_id, mediaIndex, width: width.width, height: width.height, sourceURI: width.url, accessoryType: "embed", noCarousel: false, spoiler: hasSpoilerEmbeds, contentType: width.contentType, flags: images.flags, obscure: tmp16, contentScanVersion: content_scan_version, shareURI: width.url }];
-    return items;
+    size = { uri: mobileOptimizedSrc, messageId: sourceMessage.id, guildId, channelId: sourceMessage.channel_id, mediaIndex, width: width.width, height: width.height, sourceURI: width.url, accessoryType: "embed", noCarousel: false, spoiler: hasSpoilerEmbeds, flags: tmp14.flags, obscure: obj3.getMediaObscuredReasonFromBitmask(obj4, enabledHarmTypesForMessage).length > 0, contentScanVersion: content_scan_version, contentType: width.contentType, shareURI: width.url };
+    return toPreviewAndFullSources(size, animatedMediaUrl);
   });
 }
 export function extractMediaSourcesFromComponent(sourceMessage, renderedComponents, guild_id, tmp6Result16, componentMediaIndex) {
@@ -697,7 +711,7 @@ export function extractMediaSourcesFromComponent(sourceMessage, renderedComponen
     return null;
   } else {
     const type = value.type;
-    if (tmp(2125).ComponentType.MEDIA_GALLERY === type) {
+    if (tmp(2126).ComponentType.MEDIA_GALLERY === type) {
       let num2 = 0;
       if (null != componentMediaIndex) {
         num2 = 0;
@@ -720,7 +734,7 @@ export function extractMediaSourcesFromComponent(sourceMessage, renderedComponen
       });
       const obj2 = { initialIndex: dependencyMap, sources: mapped.filter(tmp(1258).isNotNullish) };
       return obj2;
-    } else if (tmp(2125).ComponentType.THUMBNAIL === type) {
+    } else if (tmp(2126).ComponentType.THUMBNAIL === type) {
       const tmp7 = toMediaSourceFromUnfurledMedia(sourceMessage, guild_id, value.media, value.description, value.spoiler);
       let tmp8 = null;
       if (null != tmp7) {
@@ -874,7 +888,7 @@ export function downloadMediaAssetWithContentType(uri) {
       const tmpResult4 = ToastUtils;
       tmpResult4.presentVideoSaved();
     }
-    const MediaViewerAnalytics = tmp(8989).MediaViewerAnalytics;
+    const MediaViewerAnalytics = tmp(9103).MediaViewerAnalytics;
     const result = MediaViewerAnalytics.trackMediaViewerDownloadButtonTapped({ fileSize, mimeType: contentType });
   }, handleDownloadError);
 }

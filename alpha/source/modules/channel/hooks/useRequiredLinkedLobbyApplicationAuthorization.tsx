@@ -1,15 +1,15 @@
-// Module ID: 13754
-// Function ID: 13755
+// Module ID: 13871
+// Function ID: 13872
 // Name: useRequiredLinkedLobbyApplicationAuthorization
-// Dependencies: [19, 2173, 7676, 504, 7742, 7735, 2]
+// Dependencies: [19, 2174, 7772, 504, 7840, 7833, 2]
 // Exports: default
 
-// Module 13754 (useRequiredLinkedLobbyApplicationAuthorization)
+// Module 13871 (useRequiredLinkedLobbyApplicationAuthorization)
 import react from "react" /* 19 */;
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7676 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7735 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7742 */;
-import ApplicationStore from "ApplicationStore" /* 2173 */;
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7772 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7833 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7840 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
 import size from "module_2" /* 2 */;
 
 const AuthorizedAppsStore = AuthorizedAppsStore2;

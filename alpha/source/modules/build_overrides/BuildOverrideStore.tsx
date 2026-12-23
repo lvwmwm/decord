@@ -1,12 +1,12 @@
-// Module ID: 12147
-// Function ID: 12148
+// Module ID: 12261
+// Function ID: 12262
 // Name: BuildOverrideStore
-// Dependencies: [1379, 572, 504, 2]
+// Dependencies: [1380, 572, 504, 2]
 
-// Module 12147 (BuildOverrideStore)
+// Module 12261 (BuildOverrideStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import BuildOverrideUtils from "BuildOverrideUtils" /* 1379 */;
+import BuildOverrideUtils from "BuildOverrideUtils" /* 1380 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -46,7 +46,7 @@ class BuildOverrideStore extends Store {
         obj2[url] = { url, validatedURL: validateURLResult.url, payload: String(validateURLResult.payload), state: obj.Resolving };
         obj4 = obj2;
         const obj3 = { url, validatedURL: validateURLResult.url, payload: String(validateURLResult.payload), state: obj.Resolving };
-        const tmpResult = tmp(1379);
+        const tmpResult = tmp(1380);
         const buildOverrideMeta = tmpResult.getBuildOverrideMeta(validateURLResult.url);
         buildOverrideMeta.then((override) => {
           obj = DispatcherDefault;

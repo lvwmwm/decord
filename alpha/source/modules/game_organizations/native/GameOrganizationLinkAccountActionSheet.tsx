@@ -1,20 +1,20 @@
-// Module ID: 12701
-// Function ID: 12702
+// Module ID: 12816
+// Function ID: 12817
 // Name: GameOrganizationLinkAccountActionSheet
-// Dependencies: [1391, 21, 504, 10889, 7719, 12702, 7744, 2160, 1189, 1114, 2706, 5841, 9591, 575, 2]
+// Dependencies: [1392, 21, 504, 11002, 7815, 12817, 7842, 2161, 1189, 1114, 2769, 5937, 9705, 575, 2]
 // Exports: default
 
-// Module 12701 (GameOrganizationLinkAccountActionSheet)
+// Module 12816 (GameOrganizationLinkAccountActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import getGameMediaRefURL from "getGameMediaRefURL" /* 2160 */;
-import _modDef2706 from "module_2706" /* 2706 */;
-import GameIcon from "GameIcon" /* 7744 */;
-import PromoSheet2 from "PromoSheet" /* 10889 */;
-import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12702 */;
-import UserStore from "UserStore" /* 1391 */;
+import getGameMediaRefURL from "getGameMediaRefURL" /* 2161 */;
+import _modDef2769 from "module_2769" /* 2769 */;
+import GameIcon from "GameIcon" /* 7842 */;
+import PromoSheet2 from "PromoSheet" /* 11002 */;
+import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12817 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const GameIconDefault = GameIcon;
@@ -58,10 +58,10 @@ export default function GameOrganizationLinkAccountActionSheet(arg0) {
   ({ source: avatarSource, size: native.AvatarSizes.XXLARGE });
   const intl = tmp(1114).intl;
   const intl2 = tmp(1114).intl;
-  ({ text: intl3.string(_modDef2706.qD9GKX), icon: null, iconPosition: "start", size: "lg", onPress: onLinkAccount });
-  const Button = tmp(5841).Button;
+  ({ text: intl3.string(_modDef2769.qD9GKX), icon: null, iconPosition: "start", size: "lg", onPress: onLinkAccount });
+  const Button = tmp(5937).Button;
   intl3 = tmp(1114).intl;
   ({ size: "sm", color: nativeDefault.colors.WHITE });
-  const ExperimentalGameControllerLinkIcon = tmp(9591).ExperimentalGameControllerLinkIcon;
-  return <PromoSheet header={null} illustration={null} title={intl.formatToPlainString(_modDef2706.a1DdcF, { gameName, displayNoun })} description={intl2.formatToPlainString(_modDef2706["xd+PSv"], { displayNoun })} actions={null} />;
+  const ExperimentalGameControllerLinkIcon = tmp(9705).ExperimentalGameControllerLinkIcon;
+  return <PromoSheet header={null} illustration={null} title={intl.formatToPlainString(_modDef2769.a1DdcF, { gameName, displayNoun })} description={intl2.formatToPlainString(_modDef2769["xd+PSv"], { displayNoun })} actions={null} />;
 };

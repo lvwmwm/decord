@@ -1,23 +1,23 @@
-// Module ID: 5451
-// Function ID: 5452
+// Module ID: 5548
+// Function ID: 5549
 // Name: getGuildTransitionRoute
-// Dependencies: [5452, 5474, 5151, 5230, 5163, 5203, 5475, 1071, 5157, 5171, 7834, 10740, 7818, 7804, 2]
+// Dependencies: [5549, 5571, 5248, 5327, 5260, 5300, 5572, 1071, 5254, 5268, 7932, 10853, 7916, 7902, 2]
 // Exports: getGuildTransitionRoute
 
-// Module 5451 (getGuildTransitionRoute)
-import ChannelConstants from "ChannelConstants" /* 5157 */;
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5171 */;
-import ConjureUtils from "ConjureUtils" /* 7804 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7818 */;
-import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7834 */;
-import canUseGuildSpace from "canUseGuildSpace" /* 10740 */;
-import ConjureServerProjectRouteStore from "ConjureServerProjectRouteStore" /* 5452 */;
-import GuildOnboardingStore from "GuildOnboardingStore" /* 5474 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildChannelStore from "GuildChannelStore" /* 5230 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
-import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5475 */;
+// Module 5548 (getGuildTransitionRoute)
+import ChannelConstants from "ChannelConstants" /* 5254 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5268 */;
+import ConjureUtils from "ConjureUtils" /* 7902 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7916 */;
+import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7932 */;
+import canUseGuildSpace from "canUseGuildSpace" /* 10853 */;
+import ConjureServerProjectRouteStore from "ConjureServerProjectRouteStore" /* 5549 */;
+import GuildOnboardingStore from "GuildOnboardingStore" /* 5571 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildChannelStore from "GuildChannelStore" /* 5327 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5572 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

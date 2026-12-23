@@ -1,13 +1,13 @@
-// Module ID: 9468
-// Function ID: 9469
+// Module ID: 9582
+// Function ID: 9583
 // Name: GuildBadgeConstants
-// Dependencies: [9469, 1114, 9470, 2]
+// Dependencies: [9583, 1114, 9584, 2]
 // Exports: getBadgeTooltip
 
-// Module 9468 (GuildBadgeConstants)
+// Module 9582 (GuildBadgeConstants)
 import intl16 from "intl" /* 1114 */;
-import GuildTraits from "GuildTraits" /* 9469 */;
-import BadgeCategory from "BadgeCategory" /* 9470 */;
+import GuildTraits from "GuildTraits" /* 9583 */;
+import BadgeCategory from "BadgeCategory" /* 9584 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_badge/GuildBadgeConstants.tsx");

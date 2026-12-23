@@ -1,17 +1,17 @@
-// Module ID: 11101
-// Function ID: 11102
+// Module ID: 11215
+// Function ID: 11216
 // Name: ApplicationInstallUtils
-// Dependencies: [10048, 6797, 11102, 7970, 2]
+// Dependencies: [10162, 6893, 11216, 8068, 2]
 // Exports: canInstallApplication, hasInstallConfiguration, isAppUserInstallable, isKnownConjureApplication, shouldInstallApplicationOnDemand
 
-// Module 11101 (ApplicationInstallUtils)
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6797 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7970 */;
-import isConjureApplicationDefault from "isConjureApplication" /* 11102 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10048 */;
+// Module 11215 (ApplicationInstallUtils)
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6893 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8068 */;
+import isConjureApplicationDefault from "isConjureApplication" /* 11216 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10162 */;
 import size from "module_2" /* 2 */;
 
-const f102110 = (oauth2_install_params) => {
+const f102628 = (oauth2_install_params) => {
   let prop;
   if (oauth2_install_params != null) {
     prop = oauth2_install_params.oauth2_install_params;
@@ -37,7 +37,7 @@ export function hasInstallConfiguration(application) {
     if (someResult) {
       const _Object = Object;
       const values = Object.values(integrationTypesConfig);
-      someResult = values.some(f102110);
+      someResult = values.some(f102628);
     }
     tmp = someResult;
   }
@@ -60,7 +60,7 @@ export function canInstallApplication(integrationTypesConfig) {
     if (someResult) {
       const _Object = Object;
       const values = Object.values(integrationTypesConfig);
-      someResult = values.some(f102110);
+      someResult = values.some(f102628);
     }
     tmp = someResult;
   }
@@ -83,7 +83,7 @@ export function isAppUserInstallable(integrationTypesConfig) {
     if (someResult) {
       const _Object = Object;
       const values = Object.values(integrationTypesConfig);
-      someResult = values.some(f102110);
+      someResult = values.some(f102628);
     }
     tmp = someResult;
   }

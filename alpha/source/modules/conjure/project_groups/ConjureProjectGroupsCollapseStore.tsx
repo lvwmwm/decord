@@ -1,12 +1,12 @@
-// Module ID: 14924
-// Function ID: 14925
+// Module ID: 15041
+// Function ID: 15042
 // Name: ConjureProjectGroupsCollapseStore
-// Dependencies: [14925, 504, 572, 2]
+// Dependencies: [15042, 504, 572, 2]
 
-// Module 14924 (ConjureProjectGroupsCollapseStore)
+// Module 15041 (ConjureProjectGroupsCollapseStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureProjectGroupsTypes from "ConjureProjectGroupsTypes" /* 14925 */;
+import ConjureProjectGroupsTypes from "ConjureProjectGroupsTypes" /* 15042 */;
 import size from "module_2" /* 2 */;
 
 let obj = { collapsedByKey: {} };

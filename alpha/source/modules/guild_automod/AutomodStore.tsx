@@ -1,14 +1,14 @@
-// Module ID: 20780
-// Function ID: 20781
+// Module ID: 20900
+// Function ID: 20901
 // Name: AutomodStore
-// Dependencies: [32, 5, 19, 12905, 1071, 1261, 20781, 1266, 12910, 5980, 5215, 2]
-// Exports: getRuleCountByTriggerType, useAutomodRulesList, useSyncAutomodRules, useSyncAutomodRulesEffect
+// Dependencies: [32, 5, 19, 13020, 1071, 1261, 20901, 1266, 13025, 6076, 5312, 2]
+// Exports: getRuleCountByTriggerType, useAutomodRulesList, useAutomodRulesLoadFailed, useSyncAutomodRules, useSyncAutomodRulesEffect
 
-// Module 20780 (AutomodStore)
+// Module 20900 (AutomodStore)
 import Constants from "Constants" /* 1071 */;
-import _slicedToArray2 from "_slicedToArray" /* 5215 */;
-import Constants2 from "Constants" /* 12905 */;
-import SystemRulesUtils from "SystemRulesUtils" /* 20781 */;
+import _slicedToArray2 from "_slicedToArray" /* 5312 */;
+import Constants2 from "Constants" /* 13020 */;
+import SystemRulesUtils from "SystemRulesUtils" /* 20901 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, c0, c1, c6, c7, closure_5;
 
-const f124235 = (arg0) => {
+const f124785 = (arg0) => {
   const items = [, ];
   ({ syncRules: arr[0], fetching: arr[1] } = arg0);
   return items;
@@ -33,6 +33,7 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0, arg1) => {
     rules: {},
     fetching: false,
     error: null,
+    loadFailed: {},
     updateRule(guildId) {
       let mapped;
       let triggerType;
@@ -181,9 +182,14 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0, arg1) => {
           const self = this;
           const self2 = this;
           aPIError = new closure_0(convertToRulesByTriggerType[9]).APIError(closure_4);
-          const obj3 = closure_0(convertToRulesByTriggerType[7]);
+          delete c7[closure_0];
+          let obj3 = closure_0(convertToRulesByTriggerType[7]);
           obj3.batchUpdates(() => {
-            const obj = { error };
+            let obj2;
+            const obj = { error, loadFailed: obj2 };
+            obj2 = {};
+            const merged = Object.assign(convertToRulesByTriggerType().loadFailed);
+            obj2[closure_1_0] = true;
             closure_0(obj);
           });
         } else if (arg0 === 1) {
@@ -200,10 +206,14 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0, arg1) => {
           let obj = closure_0(convertToRulesByTriggerType[7]);
           obj.batchUpdates(() => {
             let obj2;
-            const obj = { rules: obj2, error: null };
+            let obj3;
+            const obj = { rules: obj2, error: null, loadFailed: obj3 };
             obj2 = {};
             const merged = Object.assign(closure_1_2);
-            obj2[closure_1_0] = convertToRulesByTriggerType;
+            obj2[closure_1_0] = closure_1_1;
+            obj3 = {};
+            const merged1 = Object.assign(convertToRulesByTriggerType().loadFailed);
+            obj3[closure_1_0] = false;
             closure_0(obj);
           });
           c4 = 0;
@@ -242,7 +252,7 @@ export function useSyncAutomodRules(arg0) {
   let first;
   let closure_0 = arg0;
   [first, closure_1] = react.useState(false);
-  const tmp3 = _slicedToArray(withEqualityFn(f124235, _slicedToArray2.shallow), 2);
+  const tmp3 = _slicedToArray(withEqualityFn(f124785, _slicedToArray2.shallow), 2);
   const first1 = tmp3[0];
   let closure_3 = tmp5;
   const items = [first, ];
@@ -327,7 +337,7 @@ export function useSyncAutomodRulesEffect(arg0) {
   let tmp8;
   _require = arg0;
   [first, closure_1] = react.useState(false);
-  [first1, tmp5] = withEqualityFn(f124235, require("_slicedToArray").shallow);
+  [first1, tmp5] = withEqualityFn(f124785, require("_slicedToArray").shallow);
   let closure_3 = tmp5;
   let items = [first, ];
   const items1 = [arg0, tmp5, first1];
@@ -454,6 +464,10 @@ export function useSyncAutomodRulesEffect(arg0) {
   }, items2);
   const items3 = [first2, tmp8];
   return items3;
+}
+export function useAutomodRulesLoadFailed(arg0) {
+  let closure_0 = arg0;
+  return withEqualityFn((arg0) => true === arg0.loadFailed[closure_0] && null == arg0.rules[tmp]);
 }
 export function useAutomodRulesList(arg0) {
   let closure_0;

@@ -1,27 +1,27 @@
-// Module ID: 16704
-// Function ID: 16705
+// Module ID: 16827
+// Function ID: 16828
 // Name: NotificationTokenManager
-// Dependencies: [17, 1249, 13717, 15689, 502, 16705, 1071, 2129, 1382, 16708, 572, 13710, 16711, 1245, 1114, 3330, 16712, 1259, 13716, 2]
+// Dependencies: [17, 1249, 13834, 15806, 502, 16828, 1071, 2130, 1383, 16831, 572, 13827, 16834, 1245, 1114, 3393, 16835, 1259, 13833, 2]
 
-// Module 16704 (NotificationTokenManager)
+// Module 16827 (NotificationTokenManager)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import intl32 from "intl" /* 1114 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import _modDef3330 from "module_3330" /* 3330 */;
-import PushNotificationDefault from "PushNotification" /* 13710 */;
-import PushNotificationActionCreatorsDefault from "PushNotificationActionCreators" /* 13716 */;
-import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16705 */;
-import NotifSettingsUtilsDefault from "NotifSettingsUtils" /* 16711 */;
-import react_nativeDefault from "react-native" /* 16712 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import _modDef3393 from "module_3393" /* 3393 */;
+import PushNotificationDefault from "PushNotification" /* 13827 */;
+import PushNotificationActionCreatorsDefault from "PushNotificationActionCreators" /* 13833 */;
+import NotificationSettingsConstants from "NotificationSettingsConstants" /* 16828 */;
+import NotifSettingsUtilsDefault from "NotifSettingsUtils" /* 16834 */;
+import react_nativeDefault from "react-native" /* 16835 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
-import MultiAccountStore from "MultiAccountStore" /* 13717 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15689 */;
+import MultiAccountStore from "MultiAccountStore" /* 13834 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15806 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import LifecycleManager from "LifecycleManager" /* 2129 */;
+import LifecycleManager from "LifecycleManager" /* 2130 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -108,10 +108,10 @@ class NotificationTokenManager extends LifecycleManager {
   }
   _initialize() {
     const self = this;
-    const obj = self(1382);
+    const obj = self(1383);
     const tmp = self;
     if (obj.isAndroid()) {
-      const tmpResult = tmp(16708);
+      const tmpResult = tmp(16831);
       self._denylistUnsubscribe = tmpResult.initializeClientNotifDenylist();
     }
     if (null != self.token) {
@@ -218,7 +218,7 @@ class NotificationTokenManager extends LifecycleManager {
     const registerNotificationCategories = NativeModules.DCDNotificationCategoryUtils.registerNotificationCategories;
     const registerNotificationCategoriesAndGroups = NativeModules.DCDNotificationCategoryUtils.registerNotificationCategoriesAndGroups;
     if (null != registerNotificationCategoriesAndGroups) {
-      const obj = { calls: intl.string(_modDef3330["IUH/Oe"]), mediaConnections: intl2.string(_modDef3330.VeBD1N), messages: intl3.string(_modDef3330["4qWUAO"]), directMessages: intl4.string(_modDef3330.NGdNZb), friendRequests: intl5.string(_modDef3330.NxgGZA), polls: intl6.string(_modDef3330.MOjygY), social: intl7.string(_modDef3330["UzRF+8"]), stageLive: intl8.string(_modDef3330["4n388K"]), guildEventLive: intl9.string(_modDef3330["40TIqW"]), guildHighlights: intl10.string(intl32.t.p5jg9S), forumThreadCreated: intl11.string(_modDef3330.HibKoy), systemMessages: intl12.string(_modDef3330.zJlwvV), other: intl13.string(_modDef3330.kIrLfg), default: intl14.string(_modDef3330["T+79Eo"]), reactions: intl15.string(intl32.t.gHp0C4) };
+      const obj = { calls: intl.string(_modDef3393["IUH/Oe"]), mediaConnections: intl2.string(_modDef3393.VeBD1N), messages: intl3.string(_modDef3393["4qWUAO"]), directMessages: intl4.string(_modDef3393.NGdNZb), friendRequests: intl5.string(_modDef3393.NxgGZA), polls: intl6.string(_modDef3393.MOjygY), social: intl7.string(_modDef3393["UzRF+8"]), stageLive: intl8.string(_modDef3393["4n388K"]), guildEventLive: intl9.string(_modDef3393["40TIqW"]), guildHighlights: intl10.string(intl32.t.p5jg9S), forumThreadCreated: intl11.string(_modDef3393.HibKoy), systemMessages: intl12.string(_modDef3393.zJlwvV), other: intl13.string(_modDef3393.kIrLfg), default: intl14.string(_modDef3393["T+79Eo"]), reactions: intl15.string(intl32.t.gHp0C4) };
       intl = intl32.intl;
       intl2 = intl32.intl;
       intl3 = intl32.intl;
@@ -234,7 +234,7 @@ class NotificationTokenManager extends LifecycleManager {
       intl13 = intl32.intl;
       intl14 = intl32.intl;
       intl15 = intl32.intl;
-      const obj2 = { realtime: intl16.string(_modDef3330.S5cB9e), social: intl17.string(_modDef3330["UzRF+8"]), server: intl18.string(_modDef3330.zRKbpz), other: intl19.string(_modDef3330.q5M7HV) };
+      const obj2 = { realtime: intl16.string(_modDef3393.S5cB9e), social: intl17.string(_modDef3393["UzRF+8"]), server: intl18.string(_modDef3393.zRKbpz), other: intl19.string(_modDef3393.q5M7HV) };
       intl16 = intl32.intl;
       intl17 = intl32.intl;
       intl18 = intl32.intl;

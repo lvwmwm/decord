@@ -1,22 +1,22 @@
-// Module ID: 14970
-// Function ID: 14971
+// Module ID: 15087
+// Function ID: 15088
 // Name: VoiceEmptyState
-// Dependencies: [19, 17, 1071, 21, 5299, 5912, 575, 1636, 1189, 1114, 14971, 14972, 2]
+// Dependencies: [19, 17, 1071, 21, 5396, 6008, 575, 1637, 1189, 1114, 15088, 15089, 2]
 // Exports: default
 
-// Module 14970 (VoiceEmptyState)
+// Module 15087 (VoiceEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14971 */;
-import JoinVoiceChannelButtonDefault from "JoinVoiceChannelButton" /* 14972 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15088 */;
+import JoinVoiceChannelButtonDefault from "JoinVoiceChannelButton" /* 15089 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
-import TextStyles_mod from "TextStyles" /* 5912 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import TextStyles_mod from "TextStyles" /* 6008 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

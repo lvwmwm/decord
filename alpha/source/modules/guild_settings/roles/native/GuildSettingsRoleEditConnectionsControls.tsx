@@ -1,32 +1,32 @@
-// Module ID: 20979
-// Function ID: 20980
+// Module ID: 21100
+// Function ID: 21101
 // Name: GuildSettingsRoleEditConnectionsControls
-// Dependencies: [19, 17, 7698, 20949, 1071, 7759, 21, 5299, 7758, 12, 8170, 1114, 5826, 5827, 6933, 2197, 7013, 7016, 575, 20980, 5841, 12310, 5736, 20982, 2127, 20983, 20985, 504, 8320, 20966, 2]
+// Dependencies: [19, 17, 7794, 21069, 1071, 7857, 21, 5396, 7856, 12, 8268, 1114, 5922, 5923, 7029, 2198, 7109, 7112, 575, 21101, 5937, 12424, 5832, 21103, 2128, 21104, 21106, 504, 8418, 21087, 2]
 // Exports: default
 
-// Module 20979 (GuildSettingsRoleEditConnectionsControls)
+// Module 21100 (GuildSettingsRoleEditConnectionsControls)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
-import asyncRequire from "asyncRequire" /* 2127 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import Stack_Stack from "Stack/Stack" /* 5826 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import components_Button_Button from "components/Button/Button" /* 5841 */;
-import ConnectionsUtils from "ConnectionsUtils" /* 7758 */;
-import InlineNotice2 from "InlineNotice" /* 8170 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 12310 */;
-import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 20966 */;
-import GuildSettingsRoleEditConnectionConfigurationDefault from "GuildSettingsRoleEditConnectionConfiguration" /* 20980 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import ConnectionsUtils from "ConnectionsUtils" /* 7856 */;
+import InlineNotice2 from "InlineNotice" /* 8268 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12424 */;
+import GuildSettingsRolesActionCreators from "GuildSettingsRolesActionCreators" /* 21087 */;
+import GuildSettingsRoleEditConnectionConfigurationDefault from "GuildSettingsRoleEditConnectionConfiguration" /* 21101 */;
 import react from "react" /* 19 */;
-import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7698 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20949 */;
-import Constants from "Constants" /* 7759 */;
+import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7794 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 21069 */;
+import Constants from "Constants" /* 7857 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,7 +37,7 @@ let c9;
 let closure_12;
 let metroImportAll;
 let unpackModuleId;
-const f124901 = (connectionType) => "" + connectionType.connectionType + ":" + connectionType.applicationId;
+const f125454 = (connectionType) => "" + connectionType.connectionType + ":" + connectionType.applicationId;
 function HeaderSection(arg0) {
   let Text2;
   let clearConnections;
@@ -75,9 +75,9 @@ function HeaderSection(arg0) {
   const tmp10 = View;
   if (hasConnections) {
     const obj4 = { hitSlop: 8, onPress: clearConnections, disabled: locked, children: authStore(Text2, obj5) };
-    const PressableOpacity = tmp8(6933).PressableOpacity;
+    const PressableOpacity = tmp8(7029).PressableOpacity;
     obj5 = { variant: "body-sm/medium", color: "text-feedback-critical", children: intl3.string(intl5.t.ntW1cc) };
-    Text2 = tmp8(5827).Text;
+    Text2 = tmp8(5923).Text;
     intl3 = tmp8(1114).intl;
     tmp11Result = tmp11(PressableOpacity, obj4);
   }
@@ -86,7 +86,7 @@ function HeaderSection(arg0) {
   items1[1] = tmp11Result;
   items2 = [unpackModuleId(tmp10, obj2), ];
   const obj8 = { variant: "body-sm/medium", children: format(q5f7tK, obj9) };
-  const Text3 = tmp8(5827).Text;
+  const Text3 = tmp8(5923).Text;
   const intl4 = tmp8(1114).intl;
   format = intl4.format;
   obj9 = { helpdeskArticleUrl: obj10.getArticleURL(HelpdeskArticles.CONNECTION_DETAILS_ADMIN) };
@@ -121,7 +121,7 @@ function AndOrRadios(setPendingRoleConfigurations) {
   } else {
     const _Object = Object;
     const obj = _modDef12;
-    values2 = values(obj.groupBy(roleConnectionConfigurations, f124901));
+    values2 = values(obj.groupBy(roleConnectionConfigurations, f125454));
   }
   const obj2 = {
     title: intl.string(intl5.t.Xs7PHX),
@@ -132,10 +132,10 @@ function AndOrRadios(setPendingRoleConfigurations) {
     hasIcons: false,
     children: items2
   };
-  const TableRadioGroup = tmp2(7013).TableRadioGroup;
+  const TableRadioGroup = tmp2(7109).TableRadioGroup;
   intl = tmp2(1114).intl;
   const obj3 = { value: ConnectionsUtils.ConnectionConfigurationRuleOperator.OR, label: intl2.string(intl5.t.W3iY58), disabled: tmp11 };
-  const TableRadioRow = tmp2(7016).TableRadioRow;
+  const TableRadioRow = tmp2(7112).TableRadioRow;
   intl2 = tmp2(1114).intl;
   tmp11 = locked;
   const tmp9 = unpackModuleId;
@@ -144,7 +144,7 @@ function AndOrRadios(setPendingRoleConfigurations) {
   }
   items2 = [authStore(TableRadioRow, obj3), ];
   const obj4 = { value: ConnectionsUtils.ConnectionConfigurationRuleOperator.AND, label: intl3.string(intl5.t.gHXS9A), disabled: locked };
-  const TableRadioRow2 = tmp2(7016).TableRadioRow;
+  const TableRadioRow2 = tmp2(7112).TableRadioRow;
   intl3 = tmp2(1114).intl;
   items2[1] = authStore(TableRadioRow2, obj4);
   return tmp9(TableRadioGroup, obj2);
@@ -271,7 +271,7 @@ function AddConnectionButton(locked) {
         }
       };
       tmp4 = GuildRoleMemberCountStore;
-      const tmp2 = asyncRequire(20982, dependencyMap.paths);
+      const tmp2 = asyncRequire(21103, dependencyMap.paths);
       const combined = "SelectConnectionActionSheet-" + react;
       if (GuildRoleMemberCountStore == null) {
         tmp4 = null;
@@ -411,7 +411,7 @@ export default function GuildSettingsRolesEditConnectionsControls(guild) {
           } else {
             const _Object = Object;
             const obj = _modDef12;
-            values2 = values(obj.groupBy(arg0, f124901));
+            values2 = values(obj.groupBy(arg0, f125454));
           }
           const result = updateRoleConnectionConfigurations(id, values2);
         }
@@ -440,7 +440,7 @@ export default function GuildSettingsRolesEditConnectionsControls(guild) {
       } else {
         const _Object = Object;
         const obj = _modDef12;
-        values2 = values(obj.groupBy(arg0, f124901));
+        values2 = values(obj.groupBy(arg0, f125454));
       }
       const result = updateRoleConnectionConfigurations(id, values2);
     }, locked, 0, integrations);
@@ -450,7 +450,7 @@ export default function GuildSettingsRolesEditConnectionsControls(guild) {
     handleConnectionTapped(connectionType, applicationId) {
       let values2;
       const items = [...memo];
-      const obj = { connectionType, connectionMetadataField: "t", applicationId, operator: "code", value: 726729006 };
+      const obj = { connectionType, connectionMetadataField: "t", applicationId, operator: "backgroundColor", value: "<string:2840723457>" };
       items.push(obj);
       const updateRoleConnectionConfigurations = GuildSettingsRolesActionCreators.updateRoleConnectionConfigurations;
       const id = role.id;
@@ -468,7 +468,7 @@ export default function GuildSettingsRolesEditConnectionsControls(guild) {
       } else {
         const _Object = Object;
         const obj2 = _modDef12;
-        values2 = values(obj2.groupBy(items, f124901));
+        values2 = values(obj2.groupBy(items, f125454));
       }
       const result = updateRoleConnectionConfigurations(id, values2);
     },

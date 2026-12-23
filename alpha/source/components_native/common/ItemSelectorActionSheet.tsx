@@ -1,12 +1,12 @@
-// Module ID: 9255
-// Function ID: 9256
+// Module ID: 9369
+// Function ID: 9370
 // Name: ItemSelectorActionSheet
-// Dependencies: [19, 21, 5818, 575, 1636, 7720, 7719, 7777, 7063, 7013, 7016, 2]
+// Dependencies: [19, 21, 5914, 575, 1637, 7816, 7815, 7875, 7159, 7109, 7112, 2]
 // Exports: default
 
-// Module 9255 (ItemSelectorActionSheet)
+// Module 9369 (ItemSelectorActionSheet)
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -31,25 +31,25 @@ export default function ItemSelectorActionSheet(arg0) {
   ({ title, items } = arg0);
   ({ selectedItem: importDefault, onItemSelect: dependencyMap, onClose } = arg0);
   ({ body, hasIcons } = arg0);
-  let obj = items(5818);
+  let obj = items(5914);
   const token = obj.useToken(nativeDefault.modules.mobile.TABLE_ROW_PADDING);
   const bottom = useSafeAreaInsetsDefault().bottom;
   const findIndexResult = items.findIndex((value) => value.value === importDefault);
-  const BottomSheet = items(7720).BottomSheet;
+  const BottomSheet = items(7816).BottomSheet;
   const obj2 = { title, trailing: tmp6Result };
   tmp6Result = null;
-  const BottomSheetTitleHeader = items(7719).BottomSheetTitleHeader;
+  const BottomSheetTitleHeader = items(7815).BottomSheetTitleHeader;
   if (null != onClose) {
     const obj3 = { onPress: onClose };
-    tmp6Result = tmp6(tmp(7777).ActionSheetCloseButton, obj3);
+    tmp6Result = tmp6(tmp(7875).ActionSheetCloseButton, obj3);
   }
   const obj4 = { scrollable: true, header: closure_3(BottomSheetTitleHeader, obj2), children: tmp8(BottomSheetScrollView, obj5) };
   obj5 = { contentContainerStyle: obj6, children: items1 };
   obj6 = { paddingHorizontal: token, paddingBottom: bottom + nativeDefault.space.PX_16 };
-  BottomSheetScrollView = tmp(7063).BottomSheetScrollView;
+  BottomSheetScrollView = tmp(7159).BottomSheetScrollView;
   items1 = [body, ];
   let num = -1;
-  const TableRadioGroup = tmp(7013).TableRadioGroup;
+  const TableRadioGroup = tmp(7109).TableRadioGroup;
   tmp8 = closure_4;
   if (findIndexResult >= 0) {
     num = findIndexResult;

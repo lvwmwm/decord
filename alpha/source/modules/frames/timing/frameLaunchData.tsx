@@ -1,20 +1,20 @@
-// Module ID: 7905
-// Function ID: 7906
+// Module ID: 8003
+// Function ID: 8004
 // Name: frameLaunchData
-// Dependencies: [5, 2173, 7906, 7915, 5488, 7916, 5391, 7735, 2]
+// Dependencies: [5, 2174, 8004, 8013, 5585, 8014, 5488, 7833, 2]
 // Exports: loadLaunchCSP, prefetchFrameLaunchData, prefetchLaunchTicket
 
-// Module 7905 (frameLaunchData)
-import loadEmbeddedAppCSPForLaunch from "loadEmbeddedAppCSPForLaunch" /* 7906 */;
-import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 7915 */;
+// Module 8003 (frameLaunchData)
+import loadEmbeddedAppCSPForLaunch from "loadEmbeddedAppCSPForLaunch" /* 8004 */;
+import FrameLaunchTimingTypes from "FrameLaunchTimingTypes" /* 8013 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2173 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, c1, c2, closure_0, closure_2, type;
 
-const f130366 = async (arg0) => {
+const f130936 = async (arg0) => {
   const status = arg0;
   let c3 = 0;
   let c4 = 0;
@@ -67,7 +67,7 @@ const f130366 = async (arg0) => {
     }
   })();
 };
-const f130367 = function() {
+const f130937 = function() {
   return closure_0(...arguments);
 };
 let obj = {};
@@ -84,8 +84,8 @@ export function loadLaunchCSP(span, c0, arg2) {
   span = span.span;
   _require = undefined;
   const CSP = require("FrameLaunchTimingTypes").LaunchStep.CSP;
-  _require = _asyncToGenerator(f130366);
-  return span(CSP, f130367);
+  _require = _asyncToGenerator(f130936);
+  return span(CSP, f130937);
 }
 export function prefetchLaunchTicket(NOOP_FRAME_LAUNCH_TIMING, applicationId, conjurePreviewSurface) {
   let closure_1 = conjurePreviewSurface;
@@ -160,10 +160,10 @@ export function prefetchFrameLaunchData(applicationId, NOOP_FRAME_LAUNCH_TIMING,
   const span = NOOP_FRAME_LAUNCH_TIMING.span;
   _require = undefined;
   const CSP = require("FrameLaunchTimingTypes").LaunchStep.CSP;
-  _asyncToGenerator(f130366);
+  _asyncToGenerator(f130936);
   const span2 = NOOP_FRAME_LAUNCH_TIMING.span;
   _require = undefined;
-  const spanResult = span(CSP, f130367);
+  const spanResult = span(CSP, f130937);
   const APPLICATION = require("FrameLaunchTimingTypes").LaunchStep.APPLICATION;
   _require = _asyncToGenerator(async (arg0, value) => {
     closure_0 = arg0;

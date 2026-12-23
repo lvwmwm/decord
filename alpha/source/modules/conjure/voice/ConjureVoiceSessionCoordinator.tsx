@@ -1,27 +1,27 @@
-// Module ID: 16720
-// Function ID: 16721
+// Module ID: 16843
+// Function ID: 16844
 // Name: ConjureVoiceSessionCoordinator
-// Dependencies: [5480, 502, 2139, 5495, 1391, 5491, 1071, 5656, 5503, 16721, 5488, 16723, 5657, 7861, 1272, 572, 16724, 12, 5654, 16725, 2]
+// Dependencies: [5577, 502, 2140, 5592, 1392, 5588, 1071, 5752, 5600, 16844, 5585, 16846, 5753, 7959, 1273, 572, 16847, 12, 5750, 16848, 2]
 
-// Module 16720 (ConjureVoiceSessionCoordinator)
+// Module 16843 (ConjureVoiceSessionCoordinator)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants2 from "Constants" /* 1071 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5488 */;
-import SpatialAudioConstants from "SpatialAudioConstants" /* 5656 */;
-import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5657 */;
-import RPCErrorDefault from "RPCError" /* 7861 */;
-import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 16721 */;
-import validateConjureAppFrame from "validateConjureAppFrame" /* 16723 */;
-import ConjureVoiceAcoustics from "ConjureVoiceAcoustics" /* 16724 */;
-import ConjureVoiceGeometry from "ConjureVoiceGeometry" /* 16725 */;
-import FramesStore from "FramesStore" /* 5480 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5585 */;
+import SpatialAudioConstants from "SpatialAudioConstants" /* 5752 */;
+import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5753 */;
+import RPCErrorDefault from "RPCError" /* 7959 */;
+import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 16844 */;
+import validateConjureAppFrame from "validateConjureAppFrame" /* 16846 */;
+import ConjureVoiceAcoustics from "ConjureVoiceAcoustics" /* 16847 */;
+import ConjureVoiceGeometry from "ConjureVoiceGeometry" /* 16848 */;
+import FramesStore from "FramesStore" /* 5577 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
-import UserStore from "UserStore" /* 1391 */;
-import VoiceStateStore from "VoiceStateStore" /* 5491 */;
-import Constants from "Constants" /* 5503 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import UserStore from "UserStore" /* 1392 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
+import Constants from "Constants" /* 5600 */;
 import size from "module_2" /* 2 */;
 
 const validateEmbeddedAppFrameDefault = validateEmbeddedAppFrame;
@@ -30,7 +30,7 @@ let dependencyMap, importDefault, set, user, user_id;
 let closure_12;
 let tmp7;
 let unpackModuleId;
-const AudioActionCreatorsDefault = tmp7(5654);
+const AudioActionCreatorsDefault = tmp7(5750);
 const RPCErrors = Constants2.RPCErrors;
 const authStore = SpatialAudioConstants.SpatialAudioOverrideSource;
 ({ Features: unpackModuleId, MediaEngineContextTypes: closure_12 } = Constants);
@@ -193,7 +193,7 @@ class ConjureVoiceSessionCoordinator {
           const _Set = Set;
           const self4 = this;
           const self5 = this;
-          obj5 = handleFrameLifecycleChange(1272);
+          obj5 = handleFrameLifecycleChange(1273);
           const obj6 = FramesStore;
           set = new Set();
           if (self.hasMediaEngineConnection(obj)) {
@@ -219,7 +219,7 @@ class ConjureVoiceSessionCoordinator {
           const obj7 = { errorCode: RPCErrors.UNAUTHORIZED_FOR_APPLICATION };
           let str = "Only an app running in your voice channel can start a voice session";
           const tmp5 = RPCErrorDefault;
-          const obj3 = handleFrameLifecycleChange(16723);
+          const obj3 = handleFrameLifecycleChange(16846);
           if (obj3.isConjureApplication(applicationId)) {
             str = "This app can only start a voice session in a voice channel in the server it is installed in";
           }
@@ -273,7 +273,7 @@ class ConjureVoiceSessionCoordinator {
         const tmp18 = new RPCErrorDefault(obj3, roomError);
         throw tmp18;
       } else {
-        const tmp9Result = tmp9(16724);
+        const tmp9Result = tmp9(16847);
         validateSessionResult.acoustics = tmp9Result.toSpatialAudioOverrides(acoustics);
         const result = self.syncSpatialAudioOverrides();
       }

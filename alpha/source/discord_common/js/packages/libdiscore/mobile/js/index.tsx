@@ -1,13 +1,13 @@
-// Module ID: 1369
-// Function ID: 1370
+// Module ID: 1370
+// Function ID: 1371
 // Name: ExperimentCacher
-// Dependencies: [17, 1370, 2, 1371]
+// Dependencies: [17, 1371, 2, 1372]
 // Exports: consumeLogs, crash, generateLaunchSignature, getFluxApi, getHttpClientAPI, registerDevLogListener, rustMultiply
 
-// Module 1369 (ExperimentCacher)
+// Module 1370 (ExperimentCacher)
 import react_native from "react-native" /* 17 */;
-import global_types from "global_types" /* 1370 */;
-import clock from "clock" /* 1371 */;
+import global_types from "global_types" /* 1371 */;
+import clock from "clock" /* 1372 */;
 import size from "module_2" /* 2 */;
 
 let ApexLaunchLatch;

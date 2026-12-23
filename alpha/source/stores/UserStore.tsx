@@ -1,24 +1,24 @@
-// Module ID: 1391
-// Function ID: 1392
+// Module ID: 1392
+// Function ID: 1393
 // Name: UserStore
-// Dependencies: [1392, 1410, 502, 1070, 1071, 1393, 1412, 1407, 2112, 2113, 1399, 1413, 1415, 1416, 1409, 12, 2124, 2125, 1258, 2]
+// Dependencies: [1393, 1411, 502, 1070, 1071, 1394, 1413, 1408, 2113, 2114, 1400, 1414, 1416, 1417, 1410, 12, 2125, 2126, 1258, 2]
 
-// Module 1391 (UserStore)
+// Module 1392 (UserStore)
 import _mod12 from "module_12" /* 12 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import PremiumConstants from "PremiumConstants" /* 1393 */;
-import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1399 */;
-import UserStoreUtils from "UserStoreUtils" /* 1407 */;
-import FlagUtilsAll from "FlagUtils" /* 1409 */;
-import PrimaryGuildUtils from "PrimaryGuildUtils" /* 1412 */;
-import CustomTypingIndicatorTypes from "CustomTypingIndicatorTypes" /* 1413 */;
-import PremiumStateUtils from "PremiumStateUtils" /* 1415 */;
-import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2112 */;
-import mappers from "mappers" /* 2113 */;
-import isActivityParticipantValidGuildMemberDefault from "isActivityParticipantValidGuildMember" /* 2124 */;
-import Server from "Server" /* 2125 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1392 */;
-import UserRecord from "UserRecord" /* 1410 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1400 */;
+import UserStoreUtils from "UserStoreUtils" /* 1408 */;
+import FlagUtilsAll from "FlagUtils" /* 1410 */;
+import PrimaryGuildUtils from "PrimaryGuildUtils" /* 1413 */;
+import CustomTypingIndicatorTypes from "CustomTypingIndicatorTypes" /* 1414 */;
+import PremiumStateUtils from "PremiumStateUtils" /* 1416 */;
+import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2113 */;
+import mappers from "mappers" /* 2114 */;
+import isActivityParticipantValidGuildMemberDefault from "isActivityParticipantValidGuildMember" /* 2125 */;
+import Server from "Server" /* 2126 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1393 */;
+import UserRecord from "UserRecord" /* 1411 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
 import Constants from "Constants" /* 1071 */;
@@ -56,7 +56,7 @@ function mergeUserPrimaryGuild(id, primary_guild) {
     if (tmp8) {
       let flag = null == tmp2.primaryGuild || null != primary_guild.primary_guild;
       if (flag) {
-        const tmp5Result = tmp5(1412);
+        const tmp5Result = tmp5(1413);
         obj[id].primaryGuild = tmp5Result.ensureUserPrimaryGuild(primary_guild.primary_guild);
         tmp[obj[id].id] = obj[id];
         closure_12 = closure_12 + 1;
@@ -150,7 +150,7 @@ function transformUser(mfa_enabled) {
   }
   const restricted_schedule = mfa_enabled.restricted_schedule;
   if (undefined !== restricted_schedule) {
-    const RestrictedScheduleRecord = tmp2(1416).RestrictedScheduleRecord;
+    const RestrictedScheduleRecord = tmp2(1417).RestrictedScheduleRecord;
     let fromServerResult = RestrictedScheduleRecord.fromServer(restricted_schedule);
     if (fromServerResult == null) {
       fromServerResult = null;
@@ -260,7 +260,7 @@ function mergeUser(user, arg1) {
           const obj5 = PrimaryGuildUtils;
           const tmp18 = require;
           if (obj5.isUserPrimaryGuildEqual(obj[user.id].primaryGuild, user.primary_guild) !== true) {
-            const tmp18Result = tmp18(1412);
+            const tmp18Result = tmp18(1413);
             user.primary_guild = tmp18Result.ensureUserPrimaryGuild(user.primary_guild);
           }
         }
@@ -761,7 +761,7 @@ function handleIncomingMessage(message) {
       if (flag) {
         id = obj2.getId();
         set = tmp6.set;
-        const tmp2Result = tmp2(1409);
+        const tmp2Result = tmp2(1410);
         tmp5[id] = set("flags", tmp2Result.setFlag(tmp6.flags, metroImportDefault.HAS_UNREAD_URGENT_MESSAGES, true));
         flag = true;
       }

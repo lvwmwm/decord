@@ -1,10 +1,10 @@
-// Module ID: 17403
-// Function ID: 17404
+// Module ID: 17518
+// Function ID: 17519
 // Name: OrbsHoldoutExperiment
-// Dependencies: [1455, 2]
+// Dependencies: [1456, 2]
 
-// Module 17403 (OrbsHoldoutExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 17518 (OrbsHoldoutExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-06-orbs-holdout", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

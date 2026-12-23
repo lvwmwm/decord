@@ -1,12 +1,12 @@
-// Module ID: 9861
-// Function ID: 9862
+// Module ID: 9975
+// Function ID: 9976
 // Name: SortUtils
-// Dependencies: [9860, 9859, 2]
+// Dependencies: [9974, 9973, 2]
 // Exports: getSortValueForMember
 
-// Module 9861 (SortUtils)
-import MemberSafetyElasticSearchQueryTypes from "MemberSafetyElasticSearchQueryTypes" /* 9859 */;
-import guild_mod_dash_member_safety_DateUtils from "guild_mod_dash_member_safety/DateUtils" /* 9860 */;
+// Module 9975 (SortUtils)
+import MemberSafetyElasticSearchQueryTypes from "MemberSafetyElasticSearchQueryTypes" /* 9973 */;
+import guild_mod_dash_member_safety_DateUtils from "guild_mod_dash_member_safety/DateUtils" /* 9974 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_mod_dash_member_safety/SortUtils.tsx");

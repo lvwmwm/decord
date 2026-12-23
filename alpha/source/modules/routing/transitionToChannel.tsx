@@ -1,16 +1,16 @@
-// Module ID: 5867
-// Function ID: 5868
+// Module ID: 5963
+// Function ID: 5964
 // Name: transitionToChannel
-// Dependencies: [5151, 1071, 5868, 5870, 1100, 5871, 38, 2]
+// Dependencies: [5248, 1071, 5964, 5966, 1100, 5967, 38, 2]
 // Exports: transitionToChannel, transitionToChannelFromDirectNavigation, transitionToMessage, transitionToMessageFromDirectNavigation, transitionToStaticChannelRoute, transitionToThread, transitionToThreadMessage, tryTransitionToThreadMessage
 
-// Module 5867 (transitionToChannel)
+// Module 5963 (transitionToChannel)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;
-import useGuildIdForChannelRoute from "useGuildIdForChannelRoute" /* 5868 */;
-import preloadChannelDefault from "preloadChannel" /* 5870 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
+import useGuildIdForChannelRoute from "useGuildIdForChannelRoute" /* 5964 */;
+import preloadChannelDefault from "preloadChannel" /* 5966 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;
@@ -37,7 +37,7 @@ export function transitionToChannel(id, openTextInVoiceIfVoiceChannel) {
       prop = channel.isGuildVocal();
     }
     if (prop) {
-      const tmp7Result = tmp7(5871);
+      const tmp7Result = tmp7(5967);
       tmp7Result.updateChatOpen(channel.id, true);
     }
   }
@@ -63,7 +63,7 @@ export function transitionToChannelFromDirectNavigation(id2, openTextInVoiceIfVo
       prop = channel.isGuildVocal();
     }
     if (prop) {
-      const tmp5Result = tmp5(5871);
+      const tmp5Result = tmp5(5967);
       tmp5Result.updateChatOpen(channel.id, true);
     }
     return guildIdForDirectNavigation;
@@ -125,7 +125,7 @@ export function tryTransitionToThreadMessage(parentChannelId, threadId, messageI
         prop = channel1.isGuildVocal();
       }
       if (prop) {
-        const tmp21Result = tmp21(5871);
+        const tmp21Result = tmp21(5967);
         tmp21Result.updateChatOpen(channel1.id, true);
       }
     }

@@ -1,18 +1,18 @@
-// Module ID: 8974
-// Function ID: 8975
+// Module ID: 9089
+// Function ID: 9090
 // Name: HeaderAvatar
-// Dependencies: [19, 17, 5300, 5212, 5688, 21, 5299, 575, 1189, 504, 5689, 8975, 8795, 8976, 8965, 6933, 2]
+// Dependencies: [19, 17, 5397, 5309, 5784, 21, 5396, 575, 1189, 504, 5785, 8903, 8905, 9090, 9080, 7029, 2]
 // Exports: default
 
-// Module 8974 (HeaderAvatar)
+// Module 9089 (HeaderAvatar)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import PresenceStore from "PresenceStore" /* 5688 */;
-import createStyles from "createStyles" /* 5299 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import PresenceStore from "PresenceStore" /* 5784 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;
@@ -84,9 +84,9 @@ export default function HeaderAvatar(animate) {
   });
   const obj4 = { pendingValue: pendingAvatarDecoration, userValue: avatarDecoration, guildValue: avatarDecoration1, guildId };
   avatarDecoration = undefined;
-  const tmp11 = id(8975);
-  const getProfilePreviewValue = guildId(8795).getProfilePreviewValue;
-  guildId(8795);
+  const tmp11 = id(8903);
+  const getProfilePreviewValue = guildId(8905).getProfilePreviewValue;
+  guildId(8905);
   const tmp10 = id;
   if (user != null) {
     avatarDecoration = user.avatarDecoration;
@@ -95,7 +95,7 @@ export default function HeaderAvatar(animate) {
   if (stateFromStores1 != null) {
     avatarDecoration1 = stateFromStores1.avatarDecoration;
   }
-  const obj5 = { isMobileOnline, isVROnline, size, status: tmp16, statusStyle: items4, streaming: tmp10(8976)(activities), animate: flag, avatarDecoration: tmp11Result };
+  const obj5 = { isMobileOnline, isVROnline, size, status: tmp16, statusStyle: items4, streaming: tmp10(9090)(activities), animate: flag, avatarDecoration: tmp11Result };
   tmp16 = null;
   tmp11Result = tmp11(getProfilePreviewValue(obj4));
   if (!disableStatus) {
@@ -107,12 +107,12 @@ export default function HeaderAvatar(animate) {
   }
   if (null != onPress) {
     const obj6 = { ref: animate.ref, onPress, onLongPress: onPress, style, activeOpacity: 0.8, accessibilityRole: "imagebutton", children: <Avatar {...obj8} /> };
-    const PressableOpacity = tmp5(6933).PressableOpacity;
+    const PressableOpacity = tmp5(7029).PressableOpacity;
     const merged1 = Object.assign(merged);
     const Avatar = tmp5(1189).Avatar;
     if (undefined !== pendingAvatarSrc) {
       const obj7 = { source: tmp5Result.getAvatarSource(user, guildId, pendingAvatarSrc, stateFromStores) };
-      tmp5Result = guildId(8965);
+      tmp5Result = guildId(9080);
       const merged2 = Object.assign(obj5);
       obj8 = obj7;
     } else {
@@ -127,7 +127,7 @@ export default function HeaderAvatar(animate) {
     const tmp45 = View;
     if (undefined !== pendingAvatarSrc) {
       const obj10 = { source: tmp5Result2.getAvatarSource(user, guildId, pendingAvatarSrc, stateFromStores) };
-      tmp5Result2 = guildId(8965);
+      tmp5Result2 = guildId(9080);
       const merged5 = Object.assign(obj5);
       obj11 = obj10;
     } else {

@@ -1,16 +1,16 @@
-// Module ID: 19967
-// Function ID: 19968
+// Module ID: 20089
+// Function ID: 20090
 // Name: UsernameSearchScreen
-// Dependencies: [19, 17, 1071, 21, 5299, 575, 1259, 7420, 5810, 9182, 1382, 6770, 10701, 15551, 1114, 2]
+// Dependencies: [19, 17, 1071, 21, 5396, 575, 1259, 7516, 5906, 9296, 1383, 6866, 10814, 15668, 1114, 2]
 // Exports: default
 
-// Module 19967 (UsernameSearchScreen)
+// Module 20089 (UsernameSearchScreen)
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -57,7 +57,7 @@ export default function UsernameSearchScreen(navigation) {
     const obj2 = { friend_add_type: constants2.FRIENDS_ADD_BY_USERNAME_MODAL };
     obj.track(constants.FRIEND_ADD_VIEWED, obj2);
   }, []);
-  const insets = ref(7420)().insets;
+  const insets = ref(7516)().insets;
   ref = react.useRef(null);
   const items = [navigation];
   const effect1 = react.useEffect(() => navigation.addListener("transitionEnd", (data) => {
@@ -73,9 +73,9 @@ export default function UsernameSearchScreen(navigation) {
       }
     }
   }), items);
-  let obj = navigation(9182);
+  let obj = navigation(9296);
   const clientThemesOverride = obj.useClientThemesOverride();
-  let obj2 = navigation(1382);
+  let obj2 = navigation(1383);
   let prop = null;
   if (obj2.isIOS()) {
     prop = null;
@@ -90,13 +90,13 @@ export default function UsernameSearchScreen(navigation) {
   obj4 = { style: items1, children: items2 };
   items1 = [tmp.content, clientThemesOverride];
   items2 = [, ];
-  tmp3Result = ref(6770);
-  items2[0] = closure_8(ref(10701), { absolute: true });
+  tmp3Result = ref(6866);
+  items2[0] = closure_8(ref(10814), { absolute: true });
   const obj5 = { alwaysBounceVertical: false, keyboardShouldPersistTaps: "handled", contentContainerStyle: items3, children: closure_8(tmp3Result2, obj7) };
   items3 = [tmp.container, prop, { paddingBottom: insets.bottom + tmp3(575).space.PX_16 }];
   obj7 = { style: tmp.inputContainer, autoFocusInput: false, headerText: intl.string(navigation(1114).t.YEOwDM), headerTextStyle: tmp.headerText, ref };
   ({ paddingBottom: insets.bottom + ref(575).space.PX_16 });
-  tmp3Result2 = ref(15551);
+  tmp3Result2 = ref(15668);
   intl = tmp7(1114).intl;
   items2[1] = closure_8(closure_4, obj5);
   return closure_8(closure_5, obj3);

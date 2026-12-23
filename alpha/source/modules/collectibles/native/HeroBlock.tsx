@@ -1,21 +1,21 @@
-// Module ID: 18391
-// Function ID: 18392
+// Module ID: 18506
+// Function ID: 18507
 // Name: HeroBlock
-// Dependencies: [19, 17, 8422, 1073, 21, 5299, 575, 9653, 9612, 17402, 18392, 18395, 18398, 504, 9804, 18399, 18400, 17488, 7734, 7761, 8823, 18401, 18403, 7728, 18404, 1114, 7694, 2]
+// Dependencies: [19, 17, 8520, 1073, 21, 5396, 575, 9767, 9726, 17517, 18507, 18510, 18513, 504, 9918, 18514, 18515, 17603, 7832, 7859, 8938, 18516, 18518, 7824, 18519, 1114, 7790, 2]
 // Exports: default
 
-// Module 18391 (HeroBlock)
+// Module 18506 (HeroBlock)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8823 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9612 */;
-import SkeletonCardDefault from "SkeletonCard" /* 9653 */;
-import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 17402 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8938 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9726 */;
+import SkeletonCardDefault from "SkeletonCard" /* 9767 */;
+import OrbsArcadeExperiment2 from "OrbsArcadeExperiment" /* 17517 */;
 import react_mod from "react" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8422 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8520 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -23,7 +23,7 @@ let metroImportAll;
 let metroImportDefault;
 let obj2;
 let tmp2;
-const FeaturedFirstCardCoachmarkAnchorDefault = tmp2(18401);
+const FeaturedFirstCardCoachmarkAnchorDefault = tmp2(18516);
 function SkeletonLoading(accessibilityLabel) {
   let arr;
   let obj = {
@@ -48,10 +48,10 @@ function OrbsExclusiveHeroHeader(heroBlock) {
   const OrbsArcadeExperiment = OrbsArcadeExperiment2.OrbsArcadeExperiment;
   if (OrbsArcadeExperiment.useConfig({ location: "HeroBlock" }).enabled) {
     const obj2 = { productsTitle: heroBlock.mobileProductsTitle };
-    tmp2Result = tmp2(tmp3(18395), obj2);
+    tmp2Result = tmp2(tmp3(18510), obj2);
   } else {
     const obj = { heroBlock, category };
-    tmp2Result = tmp2(tmp3(18392), obj);
+    tmp2Result = tmp2(tmp3(18507), obj);
   }
   return tmp2Result;
 }

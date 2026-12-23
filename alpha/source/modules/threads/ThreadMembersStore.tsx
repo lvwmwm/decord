@@ -1,14 +1,14 @@
-// Module ID: 8354
-// Function ID: 8355
+// Module ID: 8452
+// Function ID: 8453
 // Name: ThreadMembersStore
-// Dependencies: [5154, 5151, 12, 504, 572, 2]
+// Dependencies: [5251, 5248, 12, 504, 572, 2]
 
-// Module 8354 (ThreadMembersStore)
+// Module 8452 (ThreadMembersStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRecord from "ChannelRecord" /* 5154 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import size from "module_2" /* 2 */;
 
 let thread;

@@ -1,26 +1,26 @@
-// Module ID: 13555
-// Function ID: 13556
+// Module ID: 13672
+// Function ID: 13673
 // Name: PollAnswerInput
-// Dependencies: [32, 19, 17, 5151, 8349, 8531, 1394, 21, 5299, 575, 13556, 1114, 8527, 6933, 1189, 11859, 10065, 7057, 5736, 13557, 2127, 9606, 8320, 6044, 13561, 2]
+// Dependencies: [32, 19, 17, 5248, 8447, 8629, 1395, 21, 5396, 575, 13673, 1114, 8625, 7029, 1189, 11973, 10179, 7153, 5832, 13674, 2128, 9720, 8418, 6140, 13678, 2]
 // Exports: default
 
-// Module 13555 (PollAnswerInput)
+// Module 13672 (PollAnswerInput)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
-import EmojiConstants from "EmojiConstants" /* 1394 */;
-import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import DraftStore from "DraftStore" /* 8349 */;
-import PollsUtils from "PollsUtils" /* 8527 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10065 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11859 */;
+import EmojiConstants from "EmojiConstants" /* 1395 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import DraftStore from "DraftStore" /* 8447 */;
+import PollsUtils from "PollsUtils" /* 8625 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10179 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11973 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import PollsConstants from "PollsConstants" /* 8531 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import PollsConstants from "PollsConstants" /* 8629 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let maxLength;
@@ -211,7 +211,7 @@ export default function PollAnswerInput(answer) {
     openImageInputActionSheet() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { channelId, index, answer, onSaveAltText: handleSaveAltText, onRemoveAnswerImage, openExpressionPicker };
-      obj.openLazy(asyncRequire(13557, dependencyMap.paths), unpackModuleId, obj2);
+      obj.openLazy(asyncRequire(13674, dependencyMap.paths), unpackModuleId, obj2);
     },
     iconSrc: index(channelId[21]),
     containerStyle: tmp.defaultImageContainer,

@@ -1,18 +1,18 @@
-// Module ID: 8702
-// Function ID: 8703
+// Module ID: 8806
+// Function ID: 8807
 // Name: UserOfferActionCreators
-// Dependencies: [5, 8703, 6127, 6123, 1393, 1071, 1382, 572, 1259, 1288, 1245, 7830, 5135, 5132, 2]
+// Dependencies: [5, 8807, 6223, 6219, 1394, 1071, 1383, 572, 1259, 1289, 1245, 7928, 5232, 5229, 2]
 // Exports: acknowledgeUserOffer, fetchChurnDiscountOffer, fetchExistingChurnDiscountOffer, fetchUserOffer, triggerUserOffer
 
-// Module 8702 (UserOfferActionCreators)
+// Module 8806 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import PremiumConstants from "PremiumConstants" /* 1393 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8703 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6127 */;
-import UserOfferStore from "UserOfferStore" /* 6123 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8807 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6223 */;
+import UserOfferStore from "UserOfferStore" /* 6219 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -332,6 +332,7 @@ export function fetchChurnDiscountOffer() {
   return obj(...arguments);
 }
 export function acknowledgeUserOffer(hasAcknowledged, userDiscountOffer) {
+  let GOOGLE;
   let id;
   if (null != hasAcknowledged) {
     if (!hasAcknowledged.hasAcknowledged) {
@@ -345,8 +346,20 @@ export function acknowledgeUserOffer(hasAcknowledged, userDiscountOffer) {
     }
   }
   const HTTP = HTTPUtils.HTTP;
-  const request = { url: constants.USER_OFFER_ACKNOWLEDGED, body: { user_trial_offer_id: id, user_discount_offer_id: id1 }, oldFormErrors: true, rejectWithError: false };
-  const postResult = HTTP.post(request);
+  const request = { url: constants.USER_OFFER_ACKNOWLEDGED, body: obj, oldFormErrors: true, rejectWithError: false };
+  obj = { user_trial_offer_id: id, user_discount_offer_id: id1, payment_gateway: GOOGLE };
+  const post = HTTP.post;
+  const obj3 = PlatformUtils;
+  if (obj3.isAndroid()) {
+    GOOGLE = constants2.GOOGLE;
+  } else {
+    GOOGLE = null;
+    const tmp3Result = PlatformUtils;
+    if (tmp3Result.isIOS()) {
+      GOOGLE = constants2.APPLE_ADVANCED_COMMERCE;
+    }
+  }
+  const postResult = post(request);
   const nextPromise = postResult.then((body) => {
     let fromServer1;
     let fromServer2;
@@ -410,7 +423,7 @@ export function triggerUserOffer(triggerType, trigger_location_stack, fn) {
     }
     const _JSON = JSON;
     const obj5 = { payment_gateway: GOOGLE, trigger_type: triggerType, trigger_location_stack, trigger_metadata: JSON.stringify(tmp6), trigger_uptime_app: obj.getUptimeForTrigger() };
-    const HTTP = tmp7(1288).HTTP;
+    const HTTP = tmp7(1289).HTTP;
     const request = { url: constants.USER_OFFER_TRIGGER, body: obj5, rejectWithError: true };
     const postResult = HTTP.post(request);
     postResult.then((body) => {

@@ -1,26 +1,26 @@
-// Module ID: 11025
-// Function ID: 11026
+// Module ID: 11139
+// Function ID: 11140
 // Name: ConjureAppIdentity
-// Dependencies: [32, 5, 19, 17, 21, 5299, 575, 6638, 6650, 11026, 1114, 4434, 1499, 10949, 10220, 11027, 6043, 10131, 11029, 6926, 11030, 6023, 5827, 7037, 5454, 7522, 2]
+// Dependencies: [32, 5, 19, 17, 21, 5396, 575, 6734, 6746, 11140, 1114, 4497, 1500, 11063, 10334, 11141, 6139, 10245, 11143, 7022, 11144, 6119, 5923, 7133, 5551, 7618, 2]
 // Exports: ConjureAppIdentitySection, useConjureAppImagePicker
 
-// Module 11025 (ConjureAppIdentity)
+// Module 11139 (ConjureAppIdentity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import TrashIcon from "TrashIcon" /* 6043 */;
-import ImagePickerDefault from "ImagePicker" /* 6650 */;
-import Card_Card from "Card/Card" /* 6926 */;
-import UploadIcon from "UploadIcon" /* 10220 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5551 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import TrashIcon from "TrashIcon" /* 6139 */;
+import ImagePickerDefault from "ImagePicker" /* 6746 */;
+import Card_Card from "Card/Card" /* 7022 */;
+import UploadIcon from "UploadIcon" /* 10334 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4;
@@ -308,13 +308,13 @@ class ConjureAppIconTile {
         if (null != onRemove) {
           let tmp15 = memo;
           if (memo.length <= 0) {
-            const obj2 = { label: intl2.string(_modDef4434.iwCCor), IconComponent: UploadIcon.UploadIcon, action };
+            const obj2 = { label: intl2.string(_modDef4497.iwCCor), IconComponent: UploadIcon.UploadIcon, action };
             intl2 = intl6.intl;
             const items = [obj2];
             tmp15 = items;
           }
           items1 = [];
-          const obj = { label: intl.string(_modDef4434.gqtFOS), IconComponent: TrashIcon.TrashIcon, variant: "destructive", action: callback1 };
+          const obj = { label: intl.string(_modDef4497.gqtFOS), IconComponent: TrashIcon.TrashIcon, variant: "destructive", action: callback1 };
           const arraySpreadResult = HermesBuiltin.arraySpread(items1, tmp15, 0);
           intl = intl6.intl;
           items1[arraySpreadResult] = obj;
@@ -387,7 +387,7 @@ function IconTileCard(arg0) {
   t = tmp4(1114).t;
   if (null == iconURL) {
     const obj2 = { size: "md", color: nativeDefault.colors.ICON_MUTED };
-    const ImagePlusIcon = tmp4(11030).ImagePlusIcon;
+    const ImagePlusIcon = tmp4(11144).ImagePlusIcon;
     tmp3Result = tmp3(ImagePlusIcon, obj2);
   } else {
     const obj3 = { source: obj4, style: tmp.tileImage, resizeMode: "cover" };
@@ -555,7 +555,7 @@ function ConjureAppCoverTile(coverURL) {
           let stringResult;
           ({ onPress, accessibilityActions, onAccessibilityAction } = ref);
           const obj = { ref: ref.ref, children: metroImportDefault(Card, obj2) };
-          obj2 = { variant: "secondary", border: "subtle", padding: "none", radius: 16, style: coverTile.coverTile, accessibilityLabel: intl.string(_modDef4434.hWGi2y), accessibilityActions, onAccessibilityAction, accessibilityHint: stringResult, disabled, onPress, children: metroImportDefault(FastImageDefault, obj3) };
+          obj2 = { variant: "secondary", border: "subtle", padding: "none", radius: 16, style: coverTile.coverTile, accessibilityLabel: intl.string(_modDef4497.hWGi2y), accessibilityActions, onAccessibilityAction, accessibilityHint: stringResult, disabled, onPress, children: metroImportDefault(FastImageDefault, obj3) };
           Card = Card_Card.Card;
           intl = intl6.intl;
           stringResult = undefined;
@@ -740,7 +740,7 @@ export function ConjureAppIdentitySection(arg0) {
   const tmp = closure_10();
   [tmp3, tmp4] = react.useState(null);
   const obj = { style: tmp.mediaSection, children: items };
-  const obj2 = { variant: "body-sm/semibold", color: "text-subtle", children: intl.string(_modDef4434["6ZNmn9"]) };
+  const obj2 = { variant: "body-sm/semibold", color: "text-subtle", children: intl.string(_modDef4497["6ZNmn9"]) };
   _slicedToArray(react.useState(null), 2);
   const Text = Text_Text.Text;
   intl = intl6.intl;
@@ -751,7 +751,7 @@ export function ConjureAppIdentitySection(arg0) {
   items2 = [, ];
   const obj5 = { style: tmp.iconCutout, children: metroImportDefault(ConjureAppIconTile, { iconURL, size: 56, radius: 12, disabled, onChange: onIconChange, onRemove: onIconRemove, onError: tmp4 }) };
   items2[0] = metroImportDefault(View, obj5);
-  const obj6 = { style: tmp.coverHint, variant: "body-xs/medium", color: "text-muted", children: intl2.string(_modDef4434.mG9jDA) };
+  const obj6 = { style: tmp.coverHint, variant: "body-xs/medium", color: "text-muted", children: intl2.string(_modDef4497.mG9jDA) };
   const Text2 = Text_Text.Text;
   intl2 = intl6.intl;
   items2[1] = metroImportDefault(Text2, obj6);
@@ -766,13 +766,13 @@ export function ConjureAppIdentitySection(arg0) {
   }
   items[2] = tmp8Result;
   const items3 = [metroImportAll(View, obj), , ];
-  const obj9 = { label: intl3.string(_modDef4434.GWBCF9), value: name, onChange: onNameChange, maxLength: ConjureProjectTypes.MAX_PROJECT_NAME_LENGTH, disabled, errorMessage: nameError };
-  const TextInput = tmp9(7037).TextInput;
+  const obj9 = { label: intl3.string(_modDef4497.GWBCF9), value: name, onChange: onNameChange, maxLength: ConjureProjectTypes.MAX_PROJECT_NAME_LENGTH, disabled, errorMessage: nameError };
+  const TextInput = tmp9(7133).TextInput;
   intl3 = tmp9(1114).intl;
   const obj10 = { children: items3 };
   items3[1] = metroImportDefault(TextInput, obj9);
-  const obj11 = { label: intl4.string(_modDef4434.ynaGa1), placeholder: intl5.string(_modDef4434["I+3UTL"]), value: description, onChange: onDescriptionChange, maxLength: ConjureProjectTypes.MAX_APP_DESCRIPTION_LENGTH, disabled };
-  const TextArea = tmp9(7522).TextArea;
+  const obj11 = { label: intl4.string(_modDef4497.ynaGa1), placeholder: intl5.string(_modDef4497["I+3UTL"]), value: description, onChange: onDescriptionChange, maxLength: ConjureProjectTypes.MAX_APP_DESCRIPTION_LENGTH, disabled };
+  const TextArea = tmp9(7618).TextArea;
   intl4 = tmp9(1114).intl;
   intl5 = tmp9(1114).intl;
   items3[2] = metroImportDefault(TextArea, obj11);

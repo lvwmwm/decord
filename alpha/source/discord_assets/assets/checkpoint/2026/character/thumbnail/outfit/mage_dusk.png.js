@@ -1,8 +1,8 @@
-// Module ID: 6460
-// Function ID: 6461
+// Module ID: 6556
+// Function ID: 6557
 // Dependencies: [2]
 
-// Module 6460
+// Module 6556
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/outfit/mage_dusk.png.js");

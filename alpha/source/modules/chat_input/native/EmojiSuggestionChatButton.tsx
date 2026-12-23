@@ -1,24 +1,24 @@
-// Module ID: 13737
-// Function ID: 13738
+// Module ID: 13854
+// Function ID: 13855
 // Name: EmojiSuggestionChatButton
-// Dependencies: [32, 19, 17, 1194, 5146, 1230, 21, 5299, 575, 1382, 5818, 13730, 13738, 1661, 5838, 1714, 12027, 13739, 7091, 13520, 6933, 1114, 6023, 5306, 7701, 7702, 11456, 1189, 2]
+// Dependencies: [32, 19, 17, 1194, 5243, 1230, 21, 5396, 575, 1383, 5914, 13847, 13855, 1662, 5934, 1715, 12141, 13856, 7187, 13637, 7029, 1114, 6119, 5403, 7797, 7798, 11570, 1189, 2]
 // Exports: EmojiSuggestionChatButton
 
-// Module 13737 (EmojiSuggestionChatButton)
+// Module 13854 (EmojiSuggestionChatButton)
 import nativeDefault from "native" /* 575 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import _mod1714 from "module_1714" /* 1714 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
-import spring_spring from "spring/spring" /* 5838 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
-import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13730 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13847 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let gesture, set, set2, tmp;
@@ -143,7 +143,7 @@ export function EmojiSuggestionChatButton(arg0) {
       set2 = sharedValue.set;
       const withSpring = spring_spring.withSpring;
       const ITEM_ENTRANCE_SPRING_CONFIG = EmojiSuggestionBarUtils.ITEM_ENTRANCE_SPRING_CONFIG;
-      const items = [closure_13, _mod1714.scheduleOnRN, _undefined];
+      const items = [closure_13, _mod1715.scheduleOnRN, _undefined];
       let c0;
       let c1;
       [tmp2, tmp3, tmp4] = items;
@@ -238,7 +238,7 @@ export function EmojiSuggestionChatButton(arg0) {
     const items2 = [closure_16, , ];
     const onStart = failOffsetXResult.failOffsetY([-15, 15]).onStart;
     failOffsetXResult.failOffsetY([-15, 15]);
-    items2[1] = _mod1714.scheduleOnRN;
+    items2[1] = _mod1715.scheduleOnRN;
     items2[2] = callback1;
     let c0;
     let c1;

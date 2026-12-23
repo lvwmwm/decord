@@ -1,19 +1,19 @@
-// Module ID: 9235
-// Function ID: 9236
+// Module ID: 9349
+// Function ID: 9350
 // Name: GuildScheduledEventsActionCreators
-// Dependencies: [5, 502, 5938, 5156, 1071, 1288, 6141, 1100, 9236, 6057, 572, 9238, 9239, 5666, 5679, 9240, 11, 2]
+// Dependencies: [5, 502, 6034, 5253, 1071, 1289, 6237, 1100, 9350, 6153, 572, 9352, 9353, 5762, 5775, 9354, 11, 2]
 
-// Module 9235 (GuildScheduledEventsActionCreators)
+// Module 9349 (GuildScheduledEventsActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import router_utils from "router_utils" /* 1100 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6141 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9236 */;
-import guildEventEmbedFetchQueue from "guildEventEmbedFetchQueue" /* 9239 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6237 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9350 */;
+import guildEventEmbedFetchQueue from "guildEventEmbedFetchQueue" /* 9353 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5938 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5156 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6034 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5253 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

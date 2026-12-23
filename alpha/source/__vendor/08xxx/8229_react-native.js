@@ -1,14 +1,34 @@
 // Module ID: 8229
 // Function ID: 8230
 // Name: react-native
-// Dependencies: [17, 65]
+// Dependencies: [17]
 
 // Module 8229 (react-native)
 import react_native from "react-native" /* 17 */;
-import module_65 from "module_65" /* 65 */;
 
-const codegenNativeComponent = react_native.codegenNativeComponent;
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNSVGFeGaussianBlur", validAttributes: { x: true, y: true, width: true, height: true, result: true, in1: true, stdDeviationX: true, stdDeviationY: true, edgeMode: true } };
+const NativeModules = react_native.NativeModules;
+const nativeEventEmitter = new react_native.NativeEventEmitter(undefined);
+class WebViewProxy {
+  constructor(webViewKey) {
+    this.webViewKey = webViewKey;
+  }
+  injectJavaScript(arg0) {
+    const RNCWebView = NativeModules.RNCWebView;
+    return RNCWebView.injectJavaScriptWithWebViewKey(this.webViewKey, arg0);
+  }
+  addOnMessageListener(arg0) {
+    let closure_0 = arg0;
+    const self = this;
+    return nativeEventEmitter.addListener("ReactNativeWebViewOnMessageWithWebViewKey", (webViewKey) => {
+      if (webViewKey.webViewKey === self.webViewKey) {
+        closure_0(webViewKey);
+      }
+    });
+  }
+  releaseWebView() {
+    const RNCWebView = NativeModules.RNCWebView;
+    RNCWebView.releaseWebView(this.webViewKey);
+  }
+}
 
-export default module_65.get("RNSVGFeGaussianBlur", () => obj);
-export { __INTERNAL_VIEW_CONFIG };
+export default WebViewProxy;

@@ -1,13 +1,14 @@
-// Module ID: 6104
-// Function ID: 6105
+// Module ID: 6200
+// Function ID: 6201
 // Name: OrderSigningErrors
-// Dependencies: [6098, 6053, 5982, 2]
+// Dependencies: [6194, 6149, 6078, 6196, 2]
 // Exports: getOrderSigningError
 
-// Module 6104 (OrderSigningErrors)
-import BillingErrorDefault from "BillingError" /* 5982 */;
-import PaymentConstants from "PaymentConstants" /* 6053 */;
-import OrderConstants from "OrderConstants" /* 6098 */;
+// Module 6200 (OrderSigningErrors)
+import BillingErrorDefault from "BillingError" /* 6078 */;
+import PaymentConstants from "PaymentConstants" /* 6149 */;
+import OrderConstants from "OrderConstants" /* 6194 */;
+import OrderConstraintUtils from "OrderConstraintUtils" /* 6196 */;
 import size from "module_2" /* 2 */;
 
 const ConstraintReasonCode = OrderConstants.ConstraintReasonCode;
@@ -16,16 +17,26 @@ const result = size.fileFinishedImporting("modules/payments/OrderSigningErrors.t
 
 export function getOrderSigningError(body2) {
   let constants;
-  const unsatisfied_constraints = body2.unsatisfied_constraints;
-  let someResult;
-  if (unsatisfied_constraints != null) {
-    someResult = unsatisfied_constraints.some((reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED);
+  const prop = body2.unsatisfied_constraints;
+  let found;
+  if (prop != null) {
+    found = prop.find((reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED);
   }
-  if (someResult) {
+  if (null != found) {
+    let str = found.message;
+    const tmp6 = importDefault;
+    const tmp8 = BillingErrorDefault;
+    if (str == null) {
+      str = "";
+    }
+    const obj = OrderConstraintUtils;
+    let BILLING_PURCHASE_BLOCKED_BY_RESTRICTION = obj.getPurchaseRestrictionConsentErrorCode(found);
+    if (BILLING_PURCHASE_BLOCKED_BY_RESTRICTION == null) {
+      BILLING_PURCHASE_BLOCKED_BY_RESTRICTION = tmp6(6078).ErrorCodes.BILLING_PURCHASE_BLOCKED_BY_RESTRICTION;
+    }
     const self3 = this;
     const self4 = this;
-    const tmp8 = BillingErrorDefault;
-    const tmp82 = new tmp8("", BillingErrorDefault.ErrorCodes.BILLING_PURCHASE_BLOCKED_BY_RESTRICTION);
+    const tmp82 = new tmp8(str, BILLING_PURCHASE_BLOCKED_BY_RESTRICTION);
     return tmp82;
   } else {
     const error = body2.error;

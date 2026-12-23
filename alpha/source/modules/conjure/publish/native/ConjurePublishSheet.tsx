@@ -1,26 +1,26 @@
-// Module ID: 19428
-// Function ID: 19429
+// Module ID: 19543
+// Function ID: 19544
 // Name: ConjurePublishSheet
-// Dependencies: [19, 17, 2173, 7925, 5453, 21, 5299, 575, 5736, 19427, 10955, 504, 8950, 7924, 7723, 19429, 12731, 5821, 1114, 4434, 7776, 5827, 7692, 5841, 19436, 6775, 1189, 2]
+// Dependencies: [19, 17, 2174, 8023, 5550, 21, 5396, 575, 5832, 19542, 11069, 504, 9064, 8022, 7819, 19544, 12846, 5917, 1114, 4497, 7874, 5923, 7788, 5937, 19551, 6871, 1189, 2]
 // Exports: default
 
-// Module 19428 (ConjurePublishSheet)
+// Module 19543 (ConjurePublishSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import GuildIcon from "GuildIcon" /* 6775 */;
-import conjureAppInServer from "conjureAppInServer" /* 7924 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10955 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 19427 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import GuildIcon from "GuildIcon" /* 6871 */;
+import conjureAppInServer from "conjureAppInServer" /* 8022 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 11069 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19542 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2173 */;
-import UserProfileStore from "UserProfileStore" /* 7925 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
+import UserProfileStore from "UserProfileStore" /* 8023 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -51,7 +51,7 @@ function PublishSheetBody(project) {
   project = project.project;
   const publish = project.publish;
   const entryPoint = project.entryPoint;
-  const tmp3 = publish(8950)();
+  const tmp3 = publish(9064)();
   const height = tmp3.height;
   let num = 0;
   ({ ref, onLayout } = tmp3);
@@ -67,53 +67,53 @@ function PublishSheetBody(project) {
     const obj = conjureAppInServer;
     return obj.readConjureBotInGuild(project, publish.guildId);
   }, items1);
-  const context = react.useContext(tmp(7723));
+  const context = react.useContext(tmp(7819));
   let transitionState;
   if (context != null) {
     transitionState = context.transitionState;
   }
   let tmp11 = null == transitionState;
-  const tmpResult = publish(19429);
+  const tmpResult = publish(19544);
   if (!tmp11) {
     tmp11 = "visible" === transitionState;
   }
   const obj2 = { open: tmp11, close: hidePublishSheet, placesViewsAsFirstPublish: tmp6Result.conjurePlacesViewsAsFirstPublish(project.install_scope, publish.status, stateFromStores) };
-  tmp6Result = project(12731);
+  tmp6Result = project(12846);
   ({ review, saveError, disabled, handlePublish, onConjureIcon } = tmpResult(project, publish, entryPoint, obj2));
   tmpResult(project, publish, entryPoint, obj2);
   if (saveError == null) {
     saveError = publish.failure;
   }
-  publish(5821)(() => true, review.saving);
+  publish(5917)(() => true, review.saving);
   const reason = review.reason;
   const intl = tmp6(1114).intl;
   const string = intl.string;
   if ("adds_surfaces" === reason) {
-    NEPcoi = tmp(4434).wnZ4yU;
+    NEPcoi = tmp(4497).wnZ4yU;
   } else {
-    NEPcoi = tmp(4434).NEPcoi;
+    NEPcoi = tmp(4497).NEPcoi;
   }
   const obj3 = { startExpanded: review.editable, keyboardShouldPersistTaps: "handled", dismissAccessibilityLabel: string(NEPcoi), footer: closure_9(View, obj4), children: closure_8(View, obj9) };
   let tmp15Result = null;
   obj4 = { style: tmp4Result.footer, ref, onLayout, children: items2 };
-  const ActionSheet = tmp6(7776).ActionSheet;
+  const ActionSheet = tmp6(7874).ActionSheet;
   if (null != saveError) {
     const obj5 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", style: tmp4Result.footerError, children: saveError };
-    tmp15Result = tmp15(tmp6(5827).Text, obj5);
+    tmp15Result = tmp15(tmp6(5923).Text, obj5);
   }
   items2 = [tmp15Result, ];
   let tmp15Result2 = null;
   const obj6 = { bottom: true, style: tmp4Result.footerBody, children: items3 };
-  const SafeAreaPaddingView = tmp6(7692).SafeAreaPaddingView;
+  const SafeAreaPaddingView = tmp6(7788).SafeAreaPaddingView;
   if (null != review.destination) {
     const obj7 = { destination: review.destination };
     tmp15Result2 = tmp15(PublishDestination, obj7);
   }
   items3 = [tmp15Result2, ];
   const obj8 = { variant: "primary", size: "md", text: publish.label, disabled, loading: review.saving, onPress: handlePublish };
-  items3[1] = closure_8(project(5841).Button, obj8);
+  items3[1] = closure_8(project(5937).Button, obj8);
   items2[1] = closure_9(SafeAreaPaddingView, obj6);
-  obj9 = { style: tmp4Result.content, children: closure_8(publish(19436), { review, onConjureIcon }) };
+  obj9 = { style: tmp4Result.content, children: closure_8(publish(19551), { review, onConjureIcon }) };
   return closure_8(ActionSheet, obj3);
 }
 function PublishDestination(destination) {
@@ -130,7 +130,7 @@ function PublishDestination(destination) {
     name = destination.guild.name;
   } else {
     const intl = intl3.intl;
-    name = intl.string(_modDef4434["11Xr/r"]);
+    name = intl.string(_modDef4497["11Xr/r"]);
   }
   const obj = { style: tmp.destination, accessible: true, children: items };
   if ("server" === destination.type) {
@@ -148,10 +148,10 @@ function PublishDestination(destination) {
   }
   items = [tmp11, ];
   const obj4 = { style: tmp.destinationText, children: items1 };
-  const obj5 = { variant: "body-xs/normal", color: "text-subtle", children: intl2.string(_modDef4434.XHjO6t) };
-  const Text = tmp8(5827).Text;
+  const obj5 = { variant: "body-xs/normal", color: "text-subtle", children: intl2.string(_modDef4497.XHjO6t) };
+  const Text = tmp8(5923).Text;
   intl2 = tmp8(1114).intl;
-  items1 = [tmp10(Text, obj5), tmp10(tmp8(5827).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
+  items1 = [tmp10(Text, obj5), tmp10(tmp8(5923).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
   items[1] = React4(View, obj4);
   return React4(View, obj);
 }

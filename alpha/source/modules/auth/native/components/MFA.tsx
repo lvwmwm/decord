@@ -1,13 +1,13 @@
-// Module ID: 18584
-// Function ID: 18585
+// Module ID: 18699
+// Function ID: 18700
 // Name: components/MFA
-// Dependencies: [19, 502, 21, 12, 1508, 7392, 504, 5976, 18185, 1362, 575, 2]
+// Dependencies: [19, 502, 21, 12, 1509, 7488, 504, 6072, 18300, 1363, 575, 2]
 // Exports: default
 
-// Module 18584 (components/MFA)
+// Module 18699 (components/MFA)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5976 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6072 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
@@ -34,10 +34,10 @@ export default function ConnectedMFA() {
     obj = {};
   }
   ({ inContainer, isMultiAccount } = obj);
-  let obj2 = isMultiAccount(1508);
+  let obj2 = isMultiAccount(1509);
   navigation = obj2.useNavigation();
   if (inContainer) {
-    inContainer = navigation(7392)();
+    inContainer = navigation(7488)();
   }
   const items = [AuthenticationStore];
   const items1 = [isMultiAccount];
@@ -61,7 +61,7 @@ export default function ConnectedMFA() {
   }, items2);
   const obj3 = { mfaChallenge: stateFromStores, finish: callback, handleOnClose: callback1, ignoreKeyboard: inContainer, containerStyle: tmp9, headerStatusBarHeight: num, headerLeftContainerStyle: tmp10, headerRightContainerStyle: tmp12 };
   tmp9 = undefined;
-  const MFAModal = tmp(18185).MFAModal;
+  const MFAModal = tmp(18300).MFAModal;
   const tmp8 = jsx;
   if (inContainer) {
     tmp9 = closure_7;
@@ -72,7 +72,7 @@ export default function ConnectedMFA() {
   }
   tmp10 = undefined;
   if (inContainer) {
-    const tmpResult2 = isMultiAccount(1362);
+    const tmpResult2 = isMultiAccount(1363);
     const isAndroidResult = tmpResult2.isAndroid();
     const space = tmp4(575).space;
     tmp10 = { paddingLeft: isAndroidResult ? space.PX_8 : space.PX_16, paddingTop: navigation(575).space.PX_12 };

@@ -1,10 +1,10 @@
-// Module ID: 8295
-// Function ID: 8296
+// Module ID: 8393
+// Function ID: 8394
 // Name: AppStoreAgeAssurance
-// Dependencies: [5, 8296, 2]
+// Dependencies: [5, 8394, 2]
 
-// Module 8295 (AppStoreAgeAssurance)
-import PlayAgeSignals from "PlayAgeSignals" /* 8296 */;
+// Module 8393 (AppStoreAgeAssurance)
+import PlayAgeSignals from "PlayAgeSignals" /* 8394 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -12,7 +12,6 @@ let c1, c2;
 
 let closure_3 = { [PlayAgeSignals.AgeSignalsStatus.SHARED]: "SHARED", [PlayAgeSignals.AgeSignalsStatus.NOT_SHARED]: "NOT_SHARED", [PlayAgeSignals.AgeSignalsStatus.VERIFICATION_REQUIRED]: "VERIFICATION_REQUIRED" };
 let closure_4 = { [PlayAgeSignals.AgeRangeSource.TIER_A]: "TIER_A", [PlayAgeSignals.AgeRangeSource.TIER_B]: "TIER_B", [PlayAgeSignals.AgeRangeSource.TIER_C]: "TIER_C", [PlayAgeSignals.AgeRangeSource.TIER_D]: "TIER_D" };
-let closure_5 = { [PlayAgeSignals.SignificantChangeStatus.APPROVED]: "APPROVED", [PlayAgeSignals.SignificantChangeStatus.PENDING]: "PENDING", [PlayAgeSignals.SignificantChangeStatus.DECLINED]: "DECLINED" };
 let obj = {
   getAgeSignals() {
     return (async (arg0, value) => {
@@ -49,9 +48,8 @@ let obj = {
                 let tmp;
                 let tmp2;
                 let tmp3;
-                let tmp4;
                 const ageSignalsStatus = ageLower.ageSignalsStatus;
-                const obj = { platform: "android", ageLower: ageLower.ageLower, ageUpper: ageLower.ageUpper, googleAgeSignalsStatus: tmp, googleAgeRangeSource: tmp2, googleSignificantChangeStatus: tmp3, googleInstallId: tmp4 };
+                const obj = { platform: "android", ageLower: ageLower.ageLower, ageUpper: ageLower.ageUpper, googleAgeSignalsStatus: tmp, googleAgeRangeSource: tmp2, googleInstallId: tmp3 };
                 tmp = undefined;
                 if (null != ageSignalsStatus) {
                   tmp = closure_1_3[ageSignalsStatus];
@@ -61,16 +59,11 @@ let obj = {
                 if (null != ageRangeSource) {
                   tmp2 = closure_1_4[ageRangeSource];
                 }
-                const significantChangeStatus = ageLower.significantChangeStatus;
-                tmp3 = undefined;
-                if (null != significantChangeStatus) {
-                  tmp3 = closure_1_5[significantChangeStatus];
-                }
                 const installId = ageLower.installId;
-                tmp4 = undefined;
+                tmp3 = undefined;
                 if (null != installId) {
                   if ("" !== installId) {
-                    tmp4 = installId;
+                    tmp3 = installId;
                   }
                 }
                 return obj;
@@ -89,7 +82,6 @@ let obj = {
             const obj6 = { value, done: true };
             return obj6;
           } else {
-            let tmp4 = toAppStoreAgeCheck;
             c2 = 3;
             let obj = { value: toAppStoreAgeCheck(value), done: true };
             return obj;

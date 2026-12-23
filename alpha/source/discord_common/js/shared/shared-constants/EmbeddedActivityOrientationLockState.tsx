@@ -1,9 +1,9 @@
-// Module ID: 2153
-// Function ID: 2154
+// Module ID: 2154
+// Function ID: 2155
 // Name: EmbeddedActivityOrientationLockState
 // Dependencies: [2]
 
-// Module 2153 (EmbeddedActivityOrientationLockState)
+// Module 2154 (EmbeddedActivityOrientationLockState)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/EmbeddedActivityOrientationLockState.tsx");

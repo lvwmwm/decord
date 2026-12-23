@@ -1,21 +1,21 @@
-// Module ID: 18928
-// Function ID: 18929
+// Module ID: 19046
+// Function ID: 19047
 // Name: WaterwheelsDiscoverHeader
-// Dependencies: [19, 17, 9072, 21, 575, 5299, 5738, 18929, 5438, 504, 15275, 8173, 1114, 2710, 7998, 6023, 5827, 2]
+// Dependencies: [19, 17, 9186, 21, 575, 5396, 5834, 19047, 5535, 504, 15391, 8271, 1114, 2773, 8096, 6119, 5923, 2]
 // Exports: default
 
-// Module 18928 (WaterwheelsDiscoverHeader)
+// Module 19046 (WaterwheelsDiscoverHeader)
 import nativeDefault from "native" /* 575 */;
-import HapticUtils from "HapticUtils" /* 5738 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import GameControllerIcon2 from "GameControllerIcon" /* 7998 */;
-import useGameRecordsDefault from "useGameRecords" /* 15275 */;
-import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 18929 */;
+import HapticUtils from "HapticUtils" /* 5834 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import GameControllerIcon2 from "GameControllerIcon" /* 8096 */;
+import useGameRecordsDefault from "useGameRecords" /* 15391 */;
+import openWaterwheelsInterestPickerDefault from "openWaterwheelsInterestPicker" /* 19047 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9072 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9186 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -27,7 +27,7 @@ let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let tmp5;
-const _modDef2710 = tmp5(2710);
+const _modDef2773 = tmp5(2773);
 function openPicker() {
   const obj = HapticUtils;
   const result = obj.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.IMPACT_LIGHT);
@@ -114,19 +114,19 @@ export default function WaterwheelsDiscoverHeader(status) {
     tmp14Result = closure_7(closure_5, obj3);
     tmp9 = closure_7;
   } else if (0 === stateFromStoresArray.length) {
-    let obj4 = { variant: "secondary", size: "sm", accessibilityLabel: intl2.string(_modDef2710.SCFT8N), icon: closure_7(tmp2(7998).GameControllerIcon, { size: "sm" }), onPress: openPicker };
-    const IconButton = tmp2(8173).IconButton;
+    let obj4 = { variant: "secondary", size: "sm", accessibilityLabel: intl2.string(_modDef2773.SCFT8N), icon: closure_7(tmp2(8096).GameControllerIcon, { size: "sm" }), onPress: openPicker };
+    const IconButton = tmp2(8271).IconButton;
     intl2 = tmp2(1114).intl;
     tmp14Result = closure_7(IconButton, obj4);
     tmp9 = closure_7;
   } else {
     let tmp14 = closure_7;
-    let obj5 = { style: tmp4.picks, accessibilityRole: "button", accessibilityLabel: intl4.string(_modDef2710["788GGP"]), accessibilityValue: obj6, onPress: openPicker, children: closure_8(closure_5, obj8) };
+    let obj5 = { style: tmp4.picks, accessibilityRole: "button", accessibilityLabel: intl4.string(_modDef2773["788GGP"]), accessibilityValue: obj6, onPress: openPicker, children: closure_8(closure_5, obj8) };
     intl4 = tmp2(1114).intl;
     obj6 = { text: items1.join(", ") };
     const intl5 = tmp2(1114).intl;
     const obj7 = { count: stateFromStoresArray.length };
-    items1 = [intl5.formatToPlainString(_modDef2710.tQPcpe, obj7)];
+    items1 = [intl5.formatToPlainString(_modDef2773.tQPcpe, obj7)];
     HermesBuiltin.arraySpread(items1, substr.flatMap((item) => {
       let closure_0 = item;
       const found = closure_1.find((id) => id.id === closure_0);
@@ -212,8 +212,8 @@ export default function WaterwheelsDiscoverHeader(status) {
       items6[1] = tmp14(closure_5, obj13);
       const obj14 = { style: tmp4.overflowFill };
       items6[2] = tmp14(closure_5, obj14);
-      const obj15 = { variant: "body-sm/semibold", color: "text-default", lineClamp: 1, children: intl.formatToPlainString(_modDef2710["OxfP+s"], obj16) };
-      const Text = tmp2(5827).Text;
+      const obj15 = { variant: "body-sm/semibold", color: "text-default", lineClamp: 1, children: intl.formatToPlainString(_modDef2773["OxfP+s"], obj16) };
+      const Text = tmp2(5923).Text;
       intl = tmp2(1114).intl;
       obj16 = { count: diff };
       items6[3] = tmp14(Text, obj15);
@@ -225,8 +225,8 @@ export default function WaterwheelsDiscoverHeader(status) {
     tmp9 = tmp14;
   }
   const obj17 = { style: tmp4.header, children: items7 };
-  const obj18 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp4.title, lineClamp: 1, maxFontSizeMultiplier: 2, children: intl3.string(_modDef2710.v010oN) };
-  const Heading = tmp2(5827).Heading;
+  const obj18 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp4.title, lineClamp: 1, maxFontSizeMultiplier: 2, children: intl3.string(_modDef2773.v010oN) };
+  const Heading = tmp2(5923).Heading;
   intl3 = tmp2(1114).intl;
   items7 = [tmp9(Heading, obj18), tmp14Result];
   return closure_8(closure_5, obj17);

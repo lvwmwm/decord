@@ -1,17 +1,17 @@
-// Module ID: 8795
-// Function ID: 8796
+// Module ID: 8905
+// Function ID: 8906
 // Name: ProfileCustomizationUtils
-// Dependencies: [19, 8789, 7925, 5212, 504, 5306, 1114, 2]
-// Exports: announcePendingAvatarChange, getProfilePreviewValue, resolveCollectiblesOverride, showRemoveAvatar, showRemoveBanner, useAvatarDecorationSettings, useAvatarsWithGuilds, useGuildMemberAndUserPendingNameplate, useGuildMemberOrUserPendingDisplayNameStyles, useProfileEffectSettings, useProfileFrameSettings, useUserAvatarDecoration, useUserProfileEffect, useUserProfileFrame
+// Dependencies: [19, 8897, 8023, 5309, 504, 5403, 1114, 2]
+// Exports: announceAvatarDecorationChange, announcePendingAvatarChange, getProfilePreviewValue, resolveCollectiblesOverride, showRemoveAvatar, showRemoveBanner, useAvatarDecorationSettings, useAvatarsWithGuilds, useGuildMemberAndUserPendingNameplate, useGuildMemberOrUserPendingDisplayNameStyles, useProfileEffectSettings, useProfileFrameSettings, useUserAvatarDecoration, useUserProfileEffect, useUserProfileFrame
 
-// Module 8795 (ProfileCustomizationUtils)
+// Module 8905 (ProfileCustomizationUtils)
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1114 */;
-import shared from "shared" /* 5306 */;
+import shared from "shared" /* 5403 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8789 */;
-import UserProfileStore from "UserProfileStore" /* 7925 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8897 */;
+import UserProfileStore from "UserProfileStore" /* 8023 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -316,4 +316,27 @@ export function announcePendingAvatarChange(remove) {
     const intl = intl4.intl;
     announce(intl.string(intl4.t["/b5nqj"]));
   }
+}
+export function announceAvatarDecorationChange(arg0, arg1) {
+  let stringResult;
+  let tmp7;
+  const intl = intl4.intl;
+  const string = intl.string;
+  const t = intl4.t;
+  const tmp3 = arg0;
+  if (tmp3) {
+    stringResult = string(t.ORd590);
+    tmp7 = tmp;
+  } else {
+    const tmp4 = arg1;
+    if (tmp4) {
+      stringResult = string(t.MmStmB);
+      tmp7 = tmp;
+    } else {
+      stringResult = string(t["85X13U"]);
+      tmp7 = tmp;
+    }
+  }
+  const AccessibilityAnnouncer = tmp7(5403).AccessibilityAnnouncer;
+  AccessibilityAnnouncer.announce(stringResult);
 }

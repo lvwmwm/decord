@@ -1,24 +1,24 @@
-// Module ID: 11061
-// Function ID: 11062
+// Module ID: 11175
+// Function ID: 11176
 // Name: useConjureDeepLinkAction
-// Dependencies: [19, 5151, 5163, 5231, 5453, 7897, 1071, 10955, 504, 10911, 7924, 11062, 1114, 4434, 11063, 558, 2]
+// Dependencies: [19, 5248, 5260, 5328, 5550, 7995, 1071, 11069, 504, 11024, 8022, 11176, 1114, 4497, 11177, 558, 2]
 // Exports: default
 
-// Module 11061 (useConjureDeepLinkAction)
+// Module 11175 (useConjureDeepLinkAction)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5453 */;
-import conjureAppInServer from "conjureAppInServer" /* 7924 */;
-import openConjureDestination from "openConjureDestination" /* 10911 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 10955 */;
-import conjurePinnableProject from "conjurePinnableProject" /* 11062 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5550 */;
+import conjureAppInServer from "conjureAppInServer" /* 8022 */;
+import openConjureDestination from "openConjureDestination" /* 11024 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 11069 */;
+import conjurePinnableProject from "conjurePinnableProject" /* 11176 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7995 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -373,7 +373,7 @@ export default function useConjureDeepLinkAction(projectId, arg1) {
       let obj = {
         status: "ready",
         muted: true,
-        labelOverride: intl.formatToPlainString(_modDef4434["35VEu5"], obj5),
+        labelOverride: intl.formatToPlainString(_modDef4497["35VEu5"], obj5),
         onPress() {
             const obj = projectId(guildId[14]);
             return obj.openConjureSentPatchNotes(stateFromStores.sent);

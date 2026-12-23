@@ -1,13 +1,13 @@
-// Module ID: 6818
-// Function ID: 6819
+// Module ID: 6914
+// Function ID: 6915
 // Name: MarkupHeadingRule
-// Dependencies: [2076, 2]
+// Dependencies: [2077, 2]
 
-// Module 6818 (MarkupHeadingRule)
-import _mod2076 from "module_2076" /* 2076 */;
+// Module 6914 (MarkupHeadingRule)
+import _mod2077 from "module_2077" /* 2077 */;
 import size from "module_2" /* 2 */;
 
-const _modDef2076 = _mod2076;
+const _modDef2077 = _mod2077;
 
 const re2 = /\n$/;
 let obj = {
@@ -20,13 +20,13 @@ let obj = {
           tmp = null;
         }
       }
-      const obj = _mod2076;
+      const obj = _mod2077;
       tmp = obj.anyScopeRegex(/^ *(#{1,3})(?:\s+)((?!\s*#{1,3}\s)[^\n]+?)#*\s*(?:\n|$)/)(arg0, allowHeading, str);
     }
     return tmp;
   }
 };
-const merged = Object.assign(_modDef2076.defaultRules.heading);
+const merged = Object.assign(_modDef2077.defaultRules.heading);
 const result = size.fileFinishedImporting("modules/markup/MarkupHeadingRule.tsx");
 
 export default obj;

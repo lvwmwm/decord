@@ -1,18 +1,18 @@
-// Module ID: 7839
-// Function ID: 7840
+// Module ID: 7937
+// Function ID: 7938
 // Name: MemberSafetyPermissionsUtils
-// Dependencies: [32, 5169, 5163, 5231, 1391, 5235, 1071, 1083, 5236, 504, 7840, 2]
+// Dependencies: [32, 5266, 5260, 5328, 1392, 5332, 1071, 1083, 5333, 504, 7938, 2]
 // Exports: canAccessMemberSafetyPage, canBulkBanUser, canPruneGuildMembers, getContextForPermission, hasBulkBanningPermissions, useCanAccessBulkActions, useCanAccessBulkBanningFeature, useCanAccessInviteCodeFeature, useCanAccessMemberSafetyPage, useCanBulkBanUser
 
-// Module 7839 (MemberSafetyPermissionsUtils)
+// Module 7937 (MemberSafetyPermissionsUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildRecord from "GuildRecord" /* 5169 */;
-import MemberSafetyConstants from "MemberSafetyConstants" /* 5235 */;
-import BulkRoleActionsExperimentDefault from "BulkRoleActionsExperiment" /* 7840 */;
+import GuildRecord from "GuildRecord" /* 5266 */;
+import MemberSafetyConstants from "MemberSafetyConstants" /* 5332 */;
+import BulkRoleActionsExperimentDefault from "BulkRoleActionsExperiment" /* 7938 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import UserStore from "UserStore" /* 1391 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ let _require;
 
 let c10;
 let unpackModuleId;
-const f94916 = () => {
+const f95413 = () => {
   let obj;
   let obj2;
   const items = [GuildStore, UserStore];
@@ -31,7 +31,7 @@ const f94916 = () => {
   const currentUser = obj2.getCurrentUser();
   return false;
 };
-const f94917 = () => {
+const f95414 = () => {
   let obj;
   let obj2;
   const items = [GuildStore, UserStore];
@@ -117,7 +117,7 @@ export function useCanAccessMemberSafetyPage(id) {
   const items = [GuildStore, UserStore];
   const items1 = [id];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f94916, items1);
+  return obj.useStateFromStores(items, f95413, items1);
 }
 export function useCanAccessBulkBanningFeature(arg0) {
   let closure_0;
@@ -125,12 +125,12 @@ export function useCanAccessBulkBanningFeature(arg0) {
   const items = [GuildStore, UserStore];
   const items1 = [arg0];
   const obj = require("get initialized");
-  let stateFromStores = obj.useStateFromStores(items, f94916, items1);
+  let stateFromStores = obj.useStateFromStores(items, f95413, items1);
   const items2 = [GuildStore, UserStore];
   const items3 = [arg0];
   const obj2 = require("get initialized");
   if (stateFromStores) {
-    stateFromStores = obj2.useStateFromStores(items2, f94917, items3);
+    stateFromStores = obj2.useStateFromStores(items2, f95414, items3);
   }
   return stateFromStores;
 }
@@ -170,11 +170,11 @@ export function useCanAccessBulkActions(guildId) {
   const obj = require("get initialized");
   let items = [GuildStore, UserStore];
   const items1 = [guildId];
-  const stateFromStores = obj.useStateFromStores(items, f94916, items1);
+  const stateFromStores = obj.useStateFromStores(items, f95413, items1);
   const obj2 = require("get initialized");
   const items2 = [GuildStore, UserStore];
   const items3 = [guildId];
-  const canAccessBulkBan = stateFromStores && obj2.useStateFromStores(items2, f94917, items3);
+  const canAccessBulkBan = stateFromStores && obj2.useStateFromStores(items2, f95414, items3);
   let obj3 = BulkRoleActionsExperimentDefault;
   let obj4 = { guildId, location: "Members page bulk actions" };
   let canAccessBulkTimeout = obj3.useConfig(obj4).enabled;
@@ -182,7 +182,7 @@ export function useCanAccessBulkActions(guildId) {
   const items4 = [GuildStore, UserStore];
   const items5 = [guildId];
   const tmpResult = tmp(504);
-  const stateFromStores1 = tmpResult.useStateFromStores(items4, f94916, items5);
+  const stateFromStores1 = tmpResult.useStateFromStores(items4, f95413, items5);
   const items6 = [GuildStore, PermissionStore, UserStore];
   const items7 = [guildId];
   const tmpResult2 = tmp(504);

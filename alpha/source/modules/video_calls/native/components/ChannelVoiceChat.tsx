@@ -1,16 +1,16 @@
-// Module ID: 11240
-// Function ID: 11241
+// Module ID: 11354
+// Function ID: 11355
 // Name: ChannelVoiceChat
-// Dependencies: [19, 17, 10002, 21, 5299, 575, 9127, 1636, 11241, 12, 10006, 6116, 10701, 11242, 10017, 5306, 11985, 6933, 1114, 1189, 12356, 14144, 2]
+// Dependencies: [19, 17, 10116, 21, 5396, 575, 9241, 1637, 11355, 12, 10120, 6212, 10814, 11356, 10131, 5403, 12099, 7029, 1114, 1189, 12470, 14261, 2]
 
-// Module 11240 (ChannelVoiceChat)
+// Module 11354 (ChannelVoiceChat)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import MessageManagerDefault from "MessageManager" /* 9127 */;
-import ChannelCallStore from "ChannelCallStore" /* 10002 */;
+import MessageManagerDefault from "MessageManager" /* 9241 */;
+import ChannelCallStore from "ChannelCallStore" /* 10116 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -60,10 +60,10 @@ const memoResult = react.memo(function ChannelVoice(channel) {
     const obj2 = { guildId: guild_id, channelId: id };
     const messages = obj.fetchMessages(obj2);
   }, items);
-  const tmp6 = guild_id(1636)();
+  const tmp6 = guild_id(1637)();
   const top = tmp6.top;
   ({ left, right } = tmp6);
-  let obj2 = id(11241);
+  let obj2 = id(11355);
   const voiceChatNavigationContext = obj2.useVoiceChatNavigationContext();
   let openVoice;
   if (voiceChatNavigationContext != null) {
@@ -72,11 +72,11 @@ const memoResult = react.memo(function ChannelVoice(channel) {
   if (openVoice == null) {
     openVoice = tmp4(12).noop;
   }
-  const tmp7Result = id(10006);
+  const tmp7Result = id(10120);
   const isConnectedToVoiceChannel = tmp7Result.useIsConnectedToVoiceChannel(channel2);
   let str = "no-hide-descendants";
   const ref = obj.useRef(null);
-  guild_id(6116)();
+  guild_id(6212)();
   if (tmp2) {
     str = "yes";
   }
@@ -88,19 +88,19 @@ const memoResult = react.memo(function ChannelVoice(channel) {
     const obj4 = { paddingLeft: left, paddingRight: right };
   }
   items1[1] = tmp15;
-  items2 = [closure_6(guild_id(10701), { absolute: true, tall: true }), ];
+  items2 = [closure_6(guild_id(10814), { absolute: true, tall: true }), ];
   let tmp16Result = null;
   const obj5 = { guildId: guild_id, channelId: id, children: items3 };
-  const ChannelContainer = tmp7(11242).ChannelContainer;
+  const ChannelContainer = tmp7(11356).ChannelContainer;
   if (!flag) {
     const tmp19 = !tmp2;
     const obj6 = { hidden: tmp19, animated: true, barStyle: str2 };
-    const tmp4Result = guild_id(10017);
+    const tmp4Result = guild_id(10131);
     if (isConnectedToVoiceChannel) {
       str2 = "light-content";
     } else {
       str2 = "dark-content";
-      id(5306);
+      id(5403);
     }
     tmp16Result = tmp16(tmp4Result, obj6);
   }
@@ -120,7 +120,7 @@ const memoResult = react.memo(function ChannelVoice(channel) {
   }
   items5[1] = { display: str4 };
   items3[2] = closure_6(View, { style: items5 });
-  items3[3] = closure_6(guild_id(11985), { guildId: guild_id, channelId: id, chatInputRef: ref, screenIndex: "voice-panel" });
+  items3[3] = closure_6(guild_id(12099), { guildId: guild_id, channelId: id, chatInputRef: ref, screenIndex: "voice-panel" });
   const items6 = [tmp.chatHeader, ];
   const obj8 = { top, display: str5 };
   str5 = undefined;
@@ -130,12 +130,12 @@ const memoResult = react.memo(function ChannelVoice(channel) {
   const obj9 = { style: items6, children: items7 };
   items6[1] = obj8;
   const obj10 = { accessibilityRole: "button", onPress: openVoice, accessibilityLabel: intl.string(id(1114).t["13/7kX"]), style: tmp.chatHeaderBackIconContainer, children: closure_6(Icon, obj11) };
-  const PressableOpacity = tmp7(6933).PressableOpacity;
+  const PressableOpacity = tmp7(7029).PressableOpacity;
   intl = tmp7(1114).intl;
-  obj11 = { source: guild_id(12356), size: id(1189).Icon.Sizes.MEDIUM };
+  obj11 = { source: guild_id(12470), size: id(1189).Icon.Sizes.MEDIUM };
   Icon = tmp7(1189).Icon;
   items7 = [closure_6(PressableOpacity, obj10), ];
-  const obj12 = { style: tmp.chatHeaderTitleContainer, children: closure_6(id(14144).ChannelTitle, { guildId: guild_id, channelId: id }) };
+  const obj12 = { style: tmp.chatHeaderTitleContainer, children: closure_6(id(14261).ChannelTitle, { guildId: guild_id, channelId: id }) };
   items7[1] = closure_6(View, obj12);
   items3[4] = closure_7(View, obj9);
   items2[1] = closure_7(ChannelContainer, obj5);

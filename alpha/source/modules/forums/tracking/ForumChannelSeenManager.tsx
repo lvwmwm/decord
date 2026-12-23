@@ -1,12 +1,12 @@
-// Module ID: 9202
-// Function ID: 9203
+// Module ID: 9316
+// Function ID: 9317
 // Name: ForumChannelSeenManager
-// Dependencies: [9203, 9201, 8348, 8353, 2]
+// Dependencies: [9317, 9315, 8446, 8451, 2]
 // Exports: getForumPostSeenManagerId, markForumPostItemAsSeen, markForumPostItemAsUnseen
 
-// Module 9202 (ForumChannelSeenManager)
-import AnalyticsFeedItemSeenActionCreators from "AnalyticsFeedItemSeenActionCreators" /* 9201 */;
-import AnalyticsFeedItemSeenManager2 from "AnalyticsFeedItemSeenManager" /* 9203 */;
+// Module 9316 (ForumChannelSeenManager)
+import AnalyticsFeedItemSeenActionCreators from "AnalyticsFeedItemSeenActionCreators" /* 9315 */;
+import AnalyticsFeedItemSeenManager2 from "AnalyticsFeedItemSeenManager" /* 9317 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// Module ID: 12229
-// Function ID: 12230
+// Module ID: 12343
+// Function ID: 12344
 // Name: useFoldSeam
 // Dependencies: [2]
 // Exports: default
 
-// Module 12229 (useFoldSeam)
+// Module 12343 (useFoldSeam)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/screen/native/useFoldSeam.tsx");

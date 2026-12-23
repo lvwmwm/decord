@@ -1,29 +1,29 @@
-// Module ID: 15026
-// Function ID: 15027
+// Module ID: 15143
+// Function ID: 15144
 // Name: GuildChannelHeader
-// Dependencies: [32, 19, 17, 15027, 5882, 5154, 7871, 5151, 5668, 5163, 5241, 1391, 1071, 5146, 21, 5818, 575, 504, 12124, 7056, 11441, 1114, 5924, 15022, 12106, 7805, 15028, 5827, 9797, 5135, 2197, 6822, 11865, 11384, 7804, 15029, 15015, 2]
+// Dependencies: [32, 19, 17, 15144, 5978, 5251, 7969, 5248, 5764, 5260, 5338, 1392, 1071, 5243, 21, 5914, 575, 504, 12238, 7152, 11555, 1114, 6020, 15139, 12220, 7903, 15145, 5923, 9911, 5232, 2198, 6918, 11979, 11498, 7902, 15146, 15132, 2]
 
-// Module 15026 (GuildChannelHeader)
+// Module 15143 (GuildChannelHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
-import ChannelRecord from "ChannelRecord" /* 5154 */;
-import useChannelName from "useChannelName" /* 5924 */;
-import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 11441 */;
-import ChannelHeader from "ChannelHeader" /* 15015 */;
-import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 15029 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
+import useChannelName from "useChannelName" /* 6020 */;
+import age_gate_AgeGateUtils from "age_gate/AgeGateUtils" /* 11555 */;
+import ChannelHeader from "ChannelHeader" /* 15132 */;
+import openConjureAppChannelSheetDefault from "openConjureAppChannelSheet" /* 15146 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15027 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5882 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7871 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5668 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
+import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15144 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5978 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7969 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5764 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -37,7 +37,7 @@ let closure_19;
 let closure_20;
 let closure_21;
 let tmp;
-const utils_ChannelUtils = tmp(6822);
+const utils_ChannelUtils = tmp(6918);
 function GuildChannelMemberCount(channel) {
   let online;
   let total;
@@ -48,7 +48,7 @@ function GuildChannelMemberCount(channel) {
   }
   let tmp = channel;
   let tmp2 = dependencyMap;
-  let obj = channel(5818);
+  let obj = channel(5914);
   const token = obj.useToken(nativeDefault.modules.mobile.CHANNEL_HEADER_ICON_SIZE);
   const items = [ChannelMemberStore, ChannelMemberCountStore];
   const obj2 = channel(504);
@@ -98,12 +98,12 @@ function GuildChannelMemberCount(channel) {
     if (null != online) {
       let num2 = 500;
     }
-    const tmpResult = tmp(12124);
+    const tmpResult = tmp(12238);
     let tmp6 = tmpResult;
     let tmp7 = online;
     let tmp8 = total;
     let tmp9 = flag;
-    return tmpResult.renderMemberCountText(online, total, flag, tmp(7056).ICON_SIZE[token]);
+    return tmpResult.renderMemberCountText(online, total, flag, tmp(7152).ICON_SIZE[token]);
   } else {
     let num = 500;
   }
@@ -146,13 +146,13 @@ function ChannelLinkedLobbyCoachmark(guild) {
   const channel = guild.channel;
   _slicedToArray = undefined;
   const iconRef = guild.iconRef;
-  let tmp = guild(9797);
+  let tmp = guild(9911);
   const useSelectedDismissibleContent = tmp.useSelectedDismissibleContent;
-  const items = [guild(5135).DismissibleContent.CHANNEL_LINKED_LOBBY_EDUCATION_TOOLTIP];
+  const items = [guild(5232).DismissibleContent.CHANNEL_LINKED_LOBBY_EDUCATION_TOOLTIP];
   const tmp2 = _slicedToArray(useSelectedDismissibleContent(items, { bypassAutoDismiss: true }), 2);
   const tmp3 = tmp2[1];
   dependencyMap = tmp3;
-  const tmp4 = tmp2[0] === guild(5135).DismissibleContent.CHANNEL_LINKED_LOBBY_EDUCATION_TOOLTIP;
+  const tmp4 = tmp2[0] === guild(5232).DismissibleContent.CHANNEL_LINKED_LOBBY_EDUCATION_TOOLTIP;
   _slicedToArray = tmp4;
   const items1 = [channel, guild, tmp3, tmp4];
   const memo = react.useMemo(() => {
@@ -191,7 +191,7 @@ function ChannelLinkedLobbyCoachmark(guild) {
     }
     return obj;
   }, items1);
-  let obj = guild(11865);
+  let obj = guild(11979);
   const coachmark = obj.useCoachmark(iconRef, memo);
   return null;
 }

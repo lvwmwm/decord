@@ -1,14 +1,14 @@
-// Module ID: 11286
-// Function ID: 11287
+// Module ID: 11400
+// Function ID: 11401
 // Name: StickerIcon
-// Dependencies: [19, 21, 575, 6022, 11287, 2]
+// Dependencies: [19, 21, 575, 6118, 11401, 2]
 // Exports: StickerIcon
 
-// Module 11286 (StickerIcon)
+// Module 11400 (StickerIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 11287 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 11401 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

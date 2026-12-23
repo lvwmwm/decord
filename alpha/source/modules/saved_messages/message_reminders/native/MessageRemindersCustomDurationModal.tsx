@@ -1,22 +1,22 @@
-// Module ID: 10162
-// Function ID: 10163
+// Module ID: 10276
+// Function ID: 10277
 // Name: MessageRemindersCustomDurationModal
-// Dependencies: [32, 19, 17, 21, 5299, 575, 1636, 5308, 2026, 5736, 9262, 2127, 1114, 6959, 9166, 1382, 6952, 7993, 7015, 6924, 5827, 2]
+// Dependencies: [32, 19, 17, 21, 5396, 575, 1637, 5405, 2027, 5832, 9376, 2128, 1114, 7055, 9280, 1383, 7048, 8091, 7111, 7020, 5923, 2]
 
-// Module 10162 (MessageRemindersCustomDurationModal)
+// Module 10276 (MessageRemindersCustomDurationModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
-import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2026 */;
-import asyncRequire from "asyncRequire" /* 2127 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7993 */;
-import HeaderShared from "HeaderShared" /* 9166 */;
+import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5405 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 8091 */;
+import HeaderShared from "HeaderShared" /* 9280 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -77,7 +77,7 @@ const memoResult = react.memo(function MessageRemindersCustomDurationScreen(onCl
     const result = obj.dismissGlobalKeyboard();
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     ActionSheetActionCreatorsDefault;
-    const tmp4 = asyncRequire(9262, dependencyMap.paths);
+    const tmp4 = asyncRequire(9376, dependencyMap.paths);
     const intl = intl5.intl;
     const string = intl.string;
     const t = intl5.t;
@@ -103,7 +103,7 @@ const memoResult = react.memo(function MessageRemindersCustomDurationScreen(onCl
   const tmp = handleSubmitDueDate();
   let tmp2 = createReminder;
   let obj = getError;
-  const top = createReminder(1636)().top;
+  const top = createReminder(1637)().top;
   [first, closure_7] = getError.useState(defaultValue);
   let error;
   if (getError != null) {
@@ -139,18 +139,18 @@ const memoResult = react.memo(function MessageRemindersCustomDurationScreen(onCl
       return metroImportDefault(HeaderActionButton, obj);
     }
   };
-  const Header = onClose(6959).Header;
+  const Header = onClose(7055).Header;
   num = 0;
-  const obj5 = onClose(1382);
+  const obj5 = onClose(1383);
   if (!obj5.isIOS()) {
     num = top;
   }
   ({ headerLeftContainer: obj4.headerLeftContainerStyle, headerRightContainer: obj4.headerRightContainerStyle } = tmp);
-  tmp11Result = onClose(6952);
+  tmp11Result = onClose(7048);
   items1 = [closure_7(Header, obj3), ];
   const obj6 = { style: tmp.container, children: items2 };
   const obj7 = { title: intl.string(onClose(1114).t.pSZKvM), hasIcons: false, children: closure_7(TableRow, obj8) };
-  const TableRowGroup = tmp11(7015).TableRowGroup;
+  const TableRowGroup = tmp11(7111).TableRowGroup;
   intl = tmp11(1114).intl;
   obj8 = {
     label: formatResult,
@@ -160,11 +160,11 @@ const memoResult = react.memo(function MessageRemindersCustomDurationScreen(onCl
       handleOpenDatePicker("date");
     }
   };
-  TableRow = tmp11(6924).TableRow;
+  TableRow = tmp11(7020).TableRow;
   intl2 = tmp11(1114).intl;
   items2 = [closure_7(TableRowGroup, obj7), ];
   const obj9 = { title: intl3.string(onClose(1114).t.GOmEb8), hasIcons: false, children: closure_7(TableRow2, obj10) };
-  const TableRowGroup2 = tmp11(7015).TableRowGroup;
+  const TableRowGroup2 = tmp11(7111).TableRowGroup;
   intl3 = tmp11(1114).intl;
   obj10 = {
     label: formatResult1,
@@ -174,13 +174,13 @@ const memoResult = react.memo(function MessageRemindersCustomDurationScreen(onCl
       handleOpenDatePicker("time");
     }
   };
-  TableRow2 = tmp11(6924).TableRow;
+  TableRow2 = tmp11(7020).TableRow;
   intl4 = tmp11(1114).intl;
   const items3 = [closure_7(TableRowGroup2, obj9), ];
   let tmp10Result = null != error;
   if (tmp10Result) {
     const obj11 = { style: tmp.error, variant: "body-sm/medium", color: "text-feedback-critical", accessibilityRole: "alert", children: error };
-    tmp10Result = tmp10(tmp11(5827).Text, obj11);
+    tmp10Result = tmp10(tmp11(5923).Text, obj11);
   }
   items3[1] = tmp10Result;
   items2[1] = error(first, { children: items3 });

@@ -1,24 +1,24 @@
-// Module ID: 7532
-// Function ID: 7533
+// Module ID: 7628
+// Function ID: 7629
 // Name: doGuildOnboarding
-// Dependencies: [32, 5, 17, 5669, 5474, 7533, 1071, 1118, 7534, 5736, 5875, 6702, 7535, 1418, 2030, 2031, 7539, 7540, 7541, 7690, 2127, 1100, 2]
+// Dependencies: [32, 5, 17, 5765, 5571, 7629, 1071, 1118, 7630, 5832, 5971, 6798, 7631, 1419, 2031, 2032, 7635, 7636, 7637, 7786, 2128, 1100, 2]
 // Exports: default, discardOnboardingPromise, isOnboardingActiveForGuild
 
-// Module 7532 (doGuildOnboarding)
+// Module 7628 (doGuildOnboarding)
 import react_native from "react-native" /* 17 */;
 import AssetJsonUtils from "AssetJsonUtils" /* 1118 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
-import react_nativeDefault from "react-native" /* 2030 */;
-import react_nativeDefault2 from "react-native" /* 2031 */;
-import asyncRequire from "asyncRequire" /* 2127 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
-import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7533 */;
-import AssetRegistry from "AssetRegistry" /* 7534 */;
-import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7541 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import react_nativeDefault from "react-native" /* 2031 */;
+import react_nativeDefault2 from "react-native" /* 2032 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import GuildOnboardingConstants from "GuildOnboardingConstants" /* 7629 */;
+import AssetRegistry from "AssetRegistry" /* 7630 */;
+import GuildOnboardingActionCreatorsDefault from "GuildOnboardingActionCreators" /* 7637 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
-import GuildOnboardingStore from "GuildOnboardingStore" /* 5474 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import GuildOnboardingStore from "GuildOnboardingStore" /* 5571 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -304,7 +304,7 @@ function openAndWaitForOnboarding(guildId) {
       landingAnimation: closure_13[guildId],
       isFirstOpen: true
     };
-    const pushLazyResult = obj.pushLazy(asyncRequire(7690, dependencyMap.paths), obj2, closure_8);
+    const pushLazyResult = obj.pushLazy(asyncRequire(7786, dependencyMap.paths), obj2, closure_8);
     pushLazyResult.then(() => {
       if (guildId.getGuildId() !== closure_1_0) {
         obj = closure_0(dependencyMap[21]);

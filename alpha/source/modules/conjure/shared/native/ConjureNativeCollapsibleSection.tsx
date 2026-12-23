@@ -1,19 +1,19 @@
-// Module ID: 19624
-// Function ID: 19625
+// Module ID: 19737
+// Function ID: 19738
 // Name: ConjureNativeCollapsibleSection
-// Dependencies: [32, 19, 17, 21, 575, 5844, 5299, 5827, 1661, 5838, 1714, 7787, 9245, 2]
+// Dependencies: [32, 19, 17, 21, 575, 5940, 5396, 5923, 1662, 5934, 1715, 7885, 9359, 2]
 // Exports: ConjureNativeCollapsibleMeta, default
 
-// Module 19624 (ConjureNativeCollapsibleSection)
+// Module 19737 (ConjureNativeCollapsibleSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import spring_spring from "spring/spring" /* 5838 */;
-import springPresets from "springPresets" /* 5844 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import springPresets from "springPresets" /* 5940 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let set, set2, tmp6, tmp7;
@@ -64,7 +64,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
   let tmp26;
   let tmp27;
   let tmp28;
-  const f120893 = () => onToggleExpanded;
+  const f121436 = () => onToggleExpanded;
   let flag = showHeader.showHeader;
   ({ title, meta } = showHeader);
   if (flag === undefined) {
@@ -113,8 +113,8 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
       closure_5(false);
     }
   }, []);
-  const first1 = sharedValue1(react.useState(f120893), 2)[0];
-  const tmp12 = sharedValue1(react.useState(f120893), 2);
+  const first1 = sharedValue1(react.useState(f121436), 2)[0];
+  const tmp12 = sharedValue1(react.useState(f121436), 2);
   if (first1 !== onToggleExpanded) {
     tmp14(() => onToggleExpanded);
     tmp10(false);
@@ -147,7 +147,7 @@ export default function ConjureNativeCollapsibleSection(showHeader) {
       if (flag3) {
         num2 = 1;
       }
-      const items = [closure_13, sharedValue1, flag3, tmp8(1714).scheduleOnRN, callback, sum];
+      const items = [closure_13, sharedValue1, flag3, tmp8(1715).scheduleOnRN, callback, sum];
       let c0;
       let c1;
       let c2;

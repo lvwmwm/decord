@@ -1,17 +1,17 @@
-// Module ID: 12814
-// Function ID: 12815
+// Module ID: 12929
+// Function ID: 12930
 // Name: ForumChannelStore
-// Dependencies: [5151, 5160, 5159, 5161, 8358, 1266, 38, 8359, 560, 8360, 504, 2]
+// Dependencies: [5248, 5257, 5256, 5258, 8456, 1266, 38, 8457, 560, 8458, 504, 2]
 // Exports: useForumChannelStore, useForumChannelStoreApi
 
-// Module 12814 (ForumChannelStore)
+// Module 12929 (ForumChannelStore)
 import _modDef38 from "module_38" /* 38 */;
-import ThreadSortOrder from "ThreadSortOrder" /* 5159 */;
-import ForumLayout from "ForumLayout" /* 5160 */;
-import ThreadSearchTagSetting from "ThreadSearchTagSetting" /* 5161 */;
-import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8358 */;
-import getForumChannelLayoutDefault from "getForumChannelLayout" /* 8359 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
+import ThreadSortOrder from "ThreadSortOrder" /* 5256 */;
+import ForumLayout from "ForumLayout" /* 5257 */;
+import ThreadSearchTagSetting from "ThreadSearchTagSetting" /* 5258 */;
+import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8456 */;
+import getForumChannelLayoutDefault from "getForumChannelLayout" /* 8457 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -141,7 +141,7 @@ export function useForumChannelStore(parent_id) {
     if (stateFromStores.isGameInvitesChannel()) {
       tmp5 = channelState;
       if (!gameInvitesListViewEnabled) {
-        const obj4 = { layoutType: tmp(5160).ForumLayout.GRID };
+        const obj4 = { layoutType: tmp(5257).ForumLayout.GRID };
         const merged = Object.assign(channelState);
         tmp5 = obj4;
       }

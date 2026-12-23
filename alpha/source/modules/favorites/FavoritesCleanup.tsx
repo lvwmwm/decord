@@ -1,23 +1,23 @@
-// Module ID: 10897
-// Function ID: 10898
+// Module ID: 11010
+// Function ID: 11011
 // Name: FavoritesCleanup
-// Dependencies: [5, 5154, 5151, 5163, 5231, 5478, 5497, 5498, 1082, 1198, 10898, 1088, 6233, 2]
+// Dependencies: [5, 5251, 5248, 5260, 5328, 5575, 5594, 5595, 1082, 1198, 11011, 1088, 6329, 2]
 // Exports: getAutoAddedThreadsCategoryIds, getFavoritesCleanupCandidates, loadFavoriteThreadsForCleanup
 
-// Module 10897 (FavoritesCleanup)
+// Module 11010 (FavoritesCleanup)
 import Constants from "Constants" /* 1082 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import ChannelRecord from "ChannelRecord" /* 5154 */;
-import getThreadAutoArchiveTimeOnce from "getThreadAutoArchiveTimeOnce" /* 6233 */;
-import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 10898 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
+import getThreadAutoArchiveTimeOnce from "getThreadAutoArchiveTimeOnce" /* 6329 */;
+import LazyLoadedThreadManagerDefault from "LazyLoadedThreadManager" /* 11011 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import ReadStateStore from "ReadStateStore" /* 5478 */;
-import FavoriteStore from "FavoriteStore" /* 5497 */;
-import FavoritesConstants from "FavoritesConstants" /* 5498 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import ReadStateStore from "ReadStateStore" /* 5575 */;
+import FavoriteStore from "FavoriteStore" /* 5594 */;
+import FavoritesConstants from "FavoritesConstants" /* 5595 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, set;

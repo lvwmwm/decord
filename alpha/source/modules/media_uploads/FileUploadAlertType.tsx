@@ -1,9 +1,9 @@
-// Module ID: 10073
-// Function ID: 10074
+// Module ID: 10187
+// Function ID: 10188
 // Name: FileUploadAlertType
 // Dependencies: [2]
 
-// Module 10073 (FileUploadAlertType)
+// Module 10187 (FileUploadAlertType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_uploads/FileUploadAlertType.tsx");

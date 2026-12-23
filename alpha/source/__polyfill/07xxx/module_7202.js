@@ -1,102 +1,17 @@
 // Module ID: 7202
 // Function ID: 7203
-// Dependencies: [5, 32, 19, 17]
-// Exports: useIsScreenReaderEnabled
+// Dependencies: [17, 106, 65]
 
 // Module 7202
 import react_native from "react-native" /* 17 */;
-import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
-import react from "react" /* 19 */;
+import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;
+import module_65 from "module_65" /* 65 */;
 
-let c4, c5;
+let obj2;
+const codegenNativeComponent = react_native.codegenNativeComponent;
+const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "RNGestureHandlerDetector", directEventTypes: { topGestureHandlerEvent: { registrationName: "onGestureHandlerEvent" }, topGestureHandlerStateChange: { registrationName: "onGestureHandlerStateChange" }, topGestureHandlerTouchEvent: { registrationName: "onGestureHandlerTouchEvent" }, topGestureHandlerReanimatedEvent: { registrationName: "onGestureHandlerReanimatedEvent" }, topGestureHandlerReanimatedStateChange: { registrationName: "onGestureHandlerReanimatedStateChange" }, topGestureHandlerReanimatedTouchEvent: { registrationName: "onGestureHandlerReanimatedTouchEvent" }, topGestureHandlerAnimatedEvent: { registrationName: "onGestureHandlerAnimatedEvent" } }, validAttributes: obj2 };
+obj2 = { handlerTags: true, moduleId: true, virtualChildren: true, pointerEvents: true };
+const merged = Object.assign(DynamicallyInjectedByGestureHandler.ConditionallyIgnoredEventHandlers({ onGestureHandlerEvent: true, onGestureHandlerStateChange: true, onGestureHandlerTouchEvent: true, onGestureHandlerReanimatedEvent: true, onGestureHandlerReanimatedStateChange: true, onGestureHandlerReanimatedTouchEvent: true, onGestureHandlerAnimatedEvent: true }));
 
-let c2;
-let c3;
-({ useEffect: c2, useState: c3 } = react);
-const AccessibilityInfo = react_native.AccessibilityInfo;
-
-export function useIsScreenReaderEnabled() {
-  let closure_0;
-  let first;
-  [first, closure_0] = closure_3(false);
-  const tmp3 = closure_2(() => {
-    function checkStatus() {
-      return closure_0(...arguments);
-    }
-    closure_0(function*(arg0, value) {
-      if (c5 === 2) {
-        c5 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          const obj2 = { value, done: true };
-          return obj2;
-        } else {
-          return { value: "JSON", done: null };
-        }
-      } else {
-        let c3;
-        try {
-          c5 = 2;
-          if (0 === c4) {
-            if (arg0 === 1) {
-              c5 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c5 = 3;
-              const obj3 = { value, done: true };
-              return obj3;
-            } else {
-              let closure_1 = tmp;
-              closure_0 = undefined;
-              c3 = 1;
-              c4 = 2;
-              c5 = 1;
-              const obj4 = { value: screenReaderEnabled.isScreenReaderEnabled(), done: false };
-              return obj4;
-            }
-          } else {
-            if (1 === c4) {
-              c3 = 0;
-              const _console = console;
-              console.warn("Could not read accessibility info: defaulting to false");
-            } else if (arg0 === 1) {
-              c5 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c3 = 0;
-              c5 = 3;
-              const obj = { value, done: true };
-              return obj;
-            } else {
-              closure_0 = value;
-              closure_0(closure_0);
-              c3 = 0;
-            }
-            c5 = 3;
-            return { value: "JSON", done: null };
-          }
-        } catch (tmp13) {
-          let closure_2 = tmp13;
-          if (0 === c3) {
-            c5 = 3;
-            throw tmp13;
-          } else {
-            c4 = 1;
-          }
-        }
-      }
-    });
-    const tmp = checkStatus();
-    closure_0 = AccessibilityInfo.addEventListener("screenReaderChanged", (event) => {
-      closure_0(event);
-    });
-    return () => {
-      closure_0.remove();
-    };
-  }, []);
-  return first;
-}
+export default module_65.get("RNGestureHandlerDetector", () => obj);
+export { __INTERNAL_VIEW_CONFIG };

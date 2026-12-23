@@ -1,10 +1,10 @@
-// Module ID: 6677
-// Function ID: 6678
+// Module ID: 6773
+// Function ID: 6774
 // Name: AttachmentQualityMetricsExperiment
-// Dependencies: [1455, 2]
+// Dependencies: [1456, 2]
 
-// Module 6677 (AttachmentQualityMetricsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 6773 (AttachmentQualityMetricsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-04-attachment-quality-metrics", kind: "user", defaultConfig: { enableQualityMetrics: false, enableOriginDetection: false }, variations: { 0: { enableQualityMetrics: false, enableOriginDetection: false }, 1: { enableQualityMetrics: true, enableOriginDetection: true } } };

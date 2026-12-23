@@ -1,9 +1,9 @@
-// Module ID: 1361
-// Function ID: 1362
+// Module ID: 1362
+// Function ID: 1363
 // Name: DesignIds
 // Dependencies: [2]
 
-// Module 1361 (DesignIds)
+// Module 1362 (DesignIds)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/DesignIds.tsx");

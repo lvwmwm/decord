@@ -1,13 +1,13 @@
-// Module ID: 12786
-// Function ID: 12787
+// Module ID: 12901
+// Function ID: 12902
 // Name: useIsComponentTreeLoading
-// Dependencies: [19, 6239, 8756, 6248, 5968, 2]
+// Dependencies: [19, 6335, 8860, 6344, 6064, 2]
 // Exports: useIsComponentTreeLoading
 
-// Module 12786 (useIsComponentTreeLoading)
-import usePreviousDefault from "usePrevious" /* 5968 */;
-import InteractionComponentUtils from "InteractionComponentUtils" /* 6239 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6248 */;
+// Module 12901 (useIsComponentTreeLoading)
+import usePreviousDefault from "usePrevious" /* 6064 */;
+import InteractionComponentUtils from "InteractionComponentUtils" /* 6335 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6344 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

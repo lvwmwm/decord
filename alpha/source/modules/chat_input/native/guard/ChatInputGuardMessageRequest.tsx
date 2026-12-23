@@ -1,14 +1,14 @@
-// Module ID: 13757
-// Function ID: 13758
+// Module ID: 13874
+// Function ID: 13875
 // Name: ChatInputGuardMessageRequest
-// Dependencies: [5, 19, 1391, 21, 1508, 13758, 504, 13759, 6018, 1114, 5867, 13765, 2]
+// Dependencies: [5, 19, 1392, 21, 1509, 13875, 504, 13876, 6114, 1114, 5963, 13882, 2]
 
-// Module 13757 (ChatInputGuardMessageRequest)
+// Module 13874 (ChatInputGuardMessageRequest)
 import Fragment from "Fragment" /* 21 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13765 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13882 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let c1, closure_1, dependencyMap, id, importDefault;
@@ -143,14 +143,14 @@ const memoResult = react.memo(function ChatInputGuardMessageRequest(channel) {
   };
   const tmp = channel;
   const tmp2 = dependencyMap;
-  obj = channel(1508);
+  obj = channel(1509);
   importDefault = obj.useNavigation();
-  let obj2 = channel(13758);
+  let obj2 = channel(13875);
   const isMessageRequestRestrictedViewer = obj2.useIsMessageRequestRestrictedViewer();
   let obj3 = channel(504);
   const items = [obj];
   const stateFromStores = obj3.useStateFromStores(items, () => UserStore.getUser(channel.getRecipientId()));
-  let obj4 = channel(13759);
+  let obj4 = channel(13876);
   let obj5 = {
     user: stateFromStores,
     onError: function handleRequestError() {

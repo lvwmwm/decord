@@ -1,23 +1,23 @@
-// Module ID: 20490
-// Function ID: 20491
+// Module ID: 20609
+// Function ID: 20610
 // Name: StreamVolumeMovedNotice
-// Dependencies: [32, 19, 5888, 502, 16176, 11995, 5146, 21, 11996, 504, 9797, 5135, 5889, 7015, 1114, 6924, 2]
+// Dependencies: [32, 19, 5984, 502, 16300, 12109, 5243, 21, 12110, 504, 9911, 5232, 5985, 7111, 1114, 7020, 2]
 // Exports: default
 
-// Module 20490 (StreamVolumeMovedNotice)
+// Module 20609 (StreamVolumeMovedNotice)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1114 */;
-import dismissible_content from "dismissible_content" /* 5135 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5889 */;
-import useSelectedDismissibleContent2 from "useSelectedDismissibleContent" /* 9797 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11995 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11996 */;
-import StreamVolumeMovedStore from "StreamVolumeMovedStore" /* 16176 */;
+import dismissible_content from "dismissible_content" /* 5232 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5985 */;
+import useSelectedDismissibleContent2 from "useSelectedDismissibleContent" /* 9911 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12109 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12110 */;
+import StreamVolumeMovedStore from "StreamVolumeMovedStore" /* 16300 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5888 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5984 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -56,7 +56,7 @@ export default function StreamVolumeMovedNotice() {
   const useSelectedDismissibleContent = useSelectedDismissibleContent2.useSelectedDismissibleContent;
   useSelectedDismissibleContent2;
   if (null != stateFromStores) {
-    const items1 = [tmp3(5135).DismissibleContent.VOICE_PANEL_STREAM_VOLUME_MOVED_NOTICE];
+    const items1 = [tmp3(5232).DismissibleContent.VOICE_PANEL_STREAM_VOLUME_MOVED_NOTICE];
     items2 = items1;
   } else {
     items2 = [];
@@ -67,7 +67,7 @@ export default function StreamVolumeMovedNotice() {
     if (tmp7 === dismissible_content.DismissibleContent.VOICE_PANEL_STREAM_VOLUME_MOVED_NOTICE) {
       const tmp3Result = StreamKeyUtils;
       _slicedToArray = tmp3Result.encodeStreamKey(stateFromStores);
-      const TableRowGroup = tmp3(7015).TableRowGroup;
+      const TableRowGroup = tmp3(7111).TableRowGroup;
       const intl = tmp3(1114).intl;
       ({
         label: intl2.string(intl4.t["49qRvZ"]),
@@ -81,10 +81,10 @@ export default function StreamVolumeMovedNotice() {
               require(obj);
             }
       });
-      const TableRow = tmp3(6924).TableRow;
+      const TableRow = tmp3(7020).TableRow;
       intl2 = tmp3(1114).intl;
       ({ text: intl3.string(intl4.t.YuNoIm) });
-      const TrailingText = tmp3(6924).TableRow.TrailingText;
+      const TrailingText = tmp3(7020).TableRow.TrailingText;
       intl3 = tmp3(1114).intl;
       return <TableRowGroup title={intl.string(intl4.t.pEAl4b)} hasIcons={false}>{null}</TableRowGroup>;
     }

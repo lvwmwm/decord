@@ -1,9 +1,9 @@
-// Module ID: 1405
-// Function ID: 1406
+// Module ID: 1406
+// Function ID: 1407
 // Name: safety_state
-// Dependencies: [32, 1199, 1228, 1406, 1229, 2]
+// Dependencies: [32, 1199, 1228, 1407, 1229, 2]
 
-// Module 1405 (safety_state)
+// Module 1406 (safety_state)
 import _mod1199 from "module_1199" /* 1199 */;
 import timestamp from "timestamp" /* 1228 */;
 import wrappers from "wrappers" /* 1229 */;

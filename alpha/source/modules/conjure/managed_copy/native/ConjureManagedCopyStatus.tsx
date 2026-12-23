@@ -1,15 +1,15 @@
-// Module ID: 11023
-// Function ID: 11024
+// Module ID: 11137
+// Function ID: 11138
 // Name: ConjureManagedCopyStatus
-// Dependencies: [19, 21, 11018, 11024, 5826, 575, 5827, 1114, 4434, 2]
+// Dependencies: [19, 21, 11132, 11138, 5922, 575, 5923, 1114, 4497, 2]
 // Exports: default
 
-// Module 11023 (ConjureManagedCopyStatus)
+// Module 11137 (ConjureManagedCopyStatus)
 import nativeDefault from "native" /* 575 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import useConjureManagedCopy from "useConjureManagedCopy" /* 11018 */;
-import conjureManagedCopyStatusText from "conjureManagedCopyStatusText" /* 11024 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import useConjureManagedCopy from "useConjureManagedCopy" /* 11132 */;
+import conjureManagedCopyStatusText from "conjureManagedCopyStatusText" /* 11138 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -50,9 +50,9 @@ export default function ConjureManagedCopyStatus(projectId) {
       conjureCopySyncLineResult = null;
     }
     const obj2 = { spacing: nativeDefault.space.PX_4, children: items };
-    const Stack = tmp4(5826).Stack;
-    const obj3 = { variant: "body-md/medium", color: "text-default", children: intl.string(_modDef4434["+QBNDE"]) };
-    const Text = tmp4(5827).Text;
+    const Stack = tmp4(5922).Stack;
+    const obj3 = { variant: "body-md/medium", color: "text-default", children: intl.string(_modDef4497["+QBNDE"]) };
+    const Text = tmp4(5923).Text;
     intl = tmp4(1114).intl;
     items = [_false(Text, obj3), , ];
     const obj4 = { variant: "body-sm/normal", color: "text-subtle", children: result };
@@ -62,7 +62,7 @@ export default function ConjureManagedCopyStatus(projectId) {
     const tmp9 = React3;
     if (null != conjureCopySyncLineResult) {
       let str;
-      const Text2 = tmp4(5827).Text;
+      const Text2 = tmp4(5923).Text;
       if (updatesPaused) {
         str = "text-muted";
       } else {

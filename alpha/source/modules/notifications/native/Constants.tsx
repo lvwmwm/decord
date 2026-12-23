@@ -1,9 +1,9 @@
-// Module ID: 12406
-// Function ID: 12407
+// Module ID: 12520
+// Function ID: 12521
 // Name: Constants
 // Dependencies: [2]
 
-// Module 12406 (Constants)
+// Module 12520 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/notifications/native/Constants.tsx");

@@ -1,15 +1,15 @@
-// Module ID: 19603
-// Function ID: 19604
+// Module ID: 19716
+// Function ID: 19717
 // Name: DogIllocon
-// Dependencies: [19, 21, 19604, 19605, 19606, 7024, 6023, 2]
+// Dependencies: [19, 21, 19717, 19718, 19719, 7120, 6119, 2]
 
-// Module 19603 (DogIllocon)
+// Module 19716 (DogIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import react_native from "react-native" /* 7024 */;
-import _modDef19604 from "module_19604" /* 19604 */;
-import _modDef19605 from "module_19605" /* 19605 */;
-import _modDef19606 from "module_19606" /* 19606 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import react_native from "react-native" /* 7120 */;
+import _modDef19717 from "module_19717" /* 19717 */;
+import _modDef19718 from "module_19718" /* 19718 */;
+import _modDef19719 from "module_19719" /* 19719 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -32,19 +32,19 @@ class DogIllocon {
     }, items);
     obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
     FastImageDefault;
-    obj2 = num(7024);
+    obj2 = num(7120);
     return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
   }
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19604 };
+let obj2 = { uri: _modDef19717 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19605 };
-({ uri: _modDef19605 });
-obj[3] = { uri: _modDef19606 };
+obj[2] = { uri: _modDef19718 };
+({ uri: _modDef19718 });
+obj[3] = { uri: _modDef19719 };
 DogIllocon.asset = { kind: "illocon", width: 64, height: 64 };
-({ uri: _modDef19606 });
+({ uri: _modDef19719 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DogIllocon.native.tsx");
 

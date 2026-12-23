@@ -1,10 +1,10 @@
-// Module ID: 11998
-// Function ID: 11999
+// Module ID: 12112
+// Function ID: 12113
 // Name: MorphablePanelConstants
-// Dependencies: [1382, 2]
+// Dependencies: [1383, 2]
 
-// Module 11998 (MorphablePanelConstants)
-import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
+// Module 12112 (MorphablePanelConstants)
+import PlatformUtils_mod from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
 let PlatformUtils = PlatformUtils_mod;

@@ -1,9 +1,9 @@
-// Module ID: 11204
-// Function ID: 11205
+// Module ID: 11318
+// Function ID: 11319
 // Name: conjureUserMessageLimit
 // Dependencies: [2]
 
-// Module 11204 (conjureUserMessageLimit)
+// Module 11318 (conjureUserMessageLimit)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/chat/conjureUserMessageLimit.tsx");

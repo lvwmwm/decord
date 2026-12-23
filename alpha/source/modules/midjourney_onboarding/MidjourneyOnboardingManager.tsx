@@ -1,13 +1,13 @@
-// Module ID: 21242
-// Function ID: 21243
+// Module ID: 21363
+// Function ID: 21364
 // Name: MidjourneyOnboardingManager
-// Dependencies: [5, 15555, 1071, 7687, 15554, 7801, 2]
+// Dependencies: [5, 15672, 1071, 7783, 15671, 7899, 2]
 
-// Module 21242 (MidjourneyOnboardingManager)
+// Module 21363 (MidjourneyOnboardingManager)
 import Constants from "Constants" /* 1071 */;
-import MidjourneyOnboardingConstants from "MidjourneyOnboardingConstants" /* 15555 */;
+import MidjourneyOnboardingConstants from "MidjourneyOnboardingConstants" /* 15672 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;

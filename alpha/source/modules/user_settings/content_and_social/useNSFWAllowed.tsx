@@ -1,12 +1,12 @@
-// Module ID: 7799
-// Function ID: 7800
+// Module ID: 7897
+// Function ID: 7898
 // Name: useNSFWAllowed
-// Dependencies: [1391, 504, 2]
+// Dependencies: [1392, 504, 2]
 // Exports: useNSFWAllowed
 
-// Module 7799 (useNSFWAllowed)
+// Module 7897 (useNSFWAllowed)
 import get_initialized from "get initialized" /* 504 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;

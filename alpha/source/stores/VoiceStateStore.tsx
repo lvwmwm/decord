@@ -1,17 +1,17 @@
-// Module ID: 5491
-// Function ID: 5492
+// Module ID: 5588
+// Function ID: 5589
 // Name: VoiceStateStore
-// Dependencies: [32, 5492, 1071, 5493, 12, 504, 1633, 572, 2]
+// Dependencies: [32, 5589, 1071, 5590, 12, 504, 1634, 572, 2]
 
-// Module 5491 (VoiceStateStore)
+// Module 5588 (VoiceStateStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
-import CallConstants from "CallConstants" /* 5493 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
+import CallConstants from "CallConstants" /* 5590 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import VoiceStateRecord from "VoiceStateRecord" /* 5492 */;
+import VoiceStateRecord from "VoiceStateRecord" /* 5589 */;
 import size from "module_2" /* 2 */;
 
 let closure_14, closure_16, closure_9, sessionId, set2, set3;

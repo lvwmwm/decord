@@ -1,11 +1,11 @@
-// Module ID: 19571
-// Function ID: 19572
+// Module ID: 19684
+// Function ID: 19685
 // Name: chat/ConjureAwaitingUser
-// Dependencies: [7878, 2]
+// Dependencies: [7976, 2]
 // Exports: activeAwaitingUser
 
-// Module 19571 (chat/ConjureAwaitingUser)
-import conjureChatTurns from "conjureChatTurns" /* 7878 */;
+// Module 19684 (chat/ConjureAwaitingUser)
+import conjureChatTurns from "conjureChatTurns" /* 7976 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/chat/ConjureAwaitingUser.tsx");
@@ -24,9 +24,12 @@ export function activeAwaitingUser(message, isNewest) {
         awaitingUser = null;
         if (null != message.secretRequest) {
           awaitingUser = null;
-          const obj = conjureChatTurns;
-          if (obj.turnSettled(message)) {
-            awaitingUser = message.awaitingUser;
+          if (!message.setupRequestCanceled) {
+            awaitingUser = null;
+            const obj = conjureChatTurns;
+            if (obj.turnSettled(message)) {
+              awaitingUser = message.awaitingUser;
+            }
           }
         }
       }

@@ -1,15 +1,15 @@
-// Module ID: 11385
-// Function ID: 11386
+// Module ID: 11499
+// Function ID: 11500
 // Name: showForumComposerCloseAlert
-// Dependencies: [2026, 5736, 5749, 5753, 1114, 2]
+// Dependencies: [2027, 5832, 5845, 5849, 1114, 2]
 // Exports: default
 
-// Module 11385 (showForumComposerCloseAlert)
+// Module 11499 (showForumComposerCloseAlert)
 import intl5 from "intl" /* 1114 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import useAlertStore from "useAlertStore" /* 5749 */;
-import AlertModal from "AlertModal" /* 5753 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import useAlertStore from "useAlertStore" /* 5845 */;
+import AlertModal from "AlertModal" /* 5849 */;
 import size from "module_2" /* 2 */;
 
 let c3 = "forum-composer-close";

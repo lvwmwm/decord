@@ -1,18 +1,18 @@
-// Module ID: 13607
-// Function ID: 13608
+// Module ID: 13724
+// Function ID: 13725
 // Name: VoicePanelControlsDrawerTitle
-// Dependencies: [19, 17, 11995, 21, 5299, 575, 1661, 6778, 13608, 5827, 2]
+// Dependencies: [19, 17, 12109, 21, 5396, 575, 1662, 6874, 13725, 5923, 2]
 
-// Module 13607 (VoicePanelControlsDrawerTitle)
+// Module 13724 (VoicePanelControlsDrawerTitle)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import NativeViewDefault from "NativeView" /* 6778 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11995 */;
-import VoicePanelHeaderGlassBlurDefault from "VoicePanelHeaderGlassBlur" /* 13608 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import NativeViewDefault from "NativeView" /* 6874 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12109 */;
+import VoicePanelHeaderGlassBlurDefault from "VoicePanelHeaderGlassBlur" /* 13725 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let tmp3, value;
@@ -23,8 +23,8 @@ let obj2;
 let obj3;
 let tmp12;
 let tmp2;
-const _modDef1661 = tmp12(1661);
-const Text_Text = tmp2(5827);
+const _modDef1662 = tmp12(1662);
+const Text_Text = tmp2(5923);
 const StyleSheet = react_native.StyleSheet;
 const CONTROLS_DRAWER_HEADER_SIZE = VoicePanelControlsConstants.CONTROLS_DRAWER_HEADER_SIZE;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
@@ -55,7 +55,7 @@ const memoResult = react.memo(function VoicePanelControlsDrawerTitle(title) {
   }
   ({ style, blurStyle } = title);
   const tmp = closure_6();
-  let obj = _mod1661;
+  let obj = _mod1662;
   const sharedValue = obj.useSharedValue(true);
   let backgroundColor = tmp.titlePillBG.backgroundColor;
   const items = [closure_7, shown, sharedValue, disablePill, backgroundColor];
@@ -64,7 +64,7 @@ const memoResult = react.memo(function VoicePanelControlsDrawerTitle(title) {
   let c2;
   let c3;
   [tmp5, tmp6, tmp7, tmp8, tmp9] = items;
-  const obj2 = _mod1661;
+  const obj2 = _mod1662;
   class VoicePanelControlsDrawerTitleTsx1 {
     constructor() {
       obj = closure_0;
@@ -103,7 +103,7 @@ const memoResult = react.memo(function VoicePanelControlsDrawerTitle(title) {
   items3[0] = React3(tmp15, obj4);
   const obj5 = { style: items4, children: React3(Text_Text.Text, { variant: "heading-md/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: title }) };
   items4 = [tmp.titlePill, animatedStyle];
-  const View = _modDef1661.View;
+  const View = _modDef1662.View;
   items3[1] = React3(View, obj5);
   return tmp11(tmp13, obj3);
 });

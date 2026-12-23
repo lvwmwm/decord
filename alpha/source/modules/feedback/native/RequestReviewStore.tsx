@@ -1,25 +1,25 @@
-// Module ID: 15989
-// Function ID: 15990
+// Module ID: 16107
+// Function ID: 16108
 // Name: RequestReviewStore
-// Dependencies: [5725, 1249, 5203, 1071, 1633, 15990, 5507, 15991, 5445, 5444, 7061, 15993, 1091, 510, 1259, 504, 572, 2]
+// Dependencies: [5821, 1249, 5300, 1071, 1634, 16108, 5604, 16109, 5542, 5541, 7157, 16111, 1091, 510, 1259, 504, 572, 2]
 
-// Module 15989 (RequestReviewStore)
+// Module 16107 (RequestReviewStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5444 */;
-import RootNavigationRef from "RootNavigationRef" /* 5445 */;
-import TimeUtils from "TimeUtils" /* 5507 */;
-import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7061 */;
-import requestReviewModalDefault from "requestReviewModal" /* 15991 */;
-import InstallTime from "InstallTime" /* 15993 */;
-import ExperimentStore from "ExperimentStore" /* 5725 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5541 */;
+import RootNavigationRef from "RootNavigationRef" /* 5542 */;
+import TimeUtils from "TimeUtils" /* 5604 */;
+import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7157 */;
+import requestReviewModalDefault from "requestReviewModal" /* 16109 */;
+import InstallTime from "InstallTime" /* 16111 */;
+import ExperimentStore from "ExperimentStore" /* 5821 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
 import size from "module_2" /* 2 */;
 
 function delayShowReviewRequestModal() {
@@ -31,7 +31,7 @@ function delayShowReviewRequestModal() {
   }
   obj = MetaQuestUtils;
   if (!obj.isMetaQuest()) {
-    const RequestReviewNoTTIExperiment = tmp4(15990).RequestReviewNoTTIExperiment;
+    const RequestReviewNoTTIExperiment = tmp4(16108).RequestReviewNoTTIExperiment;
     let skipTTICheck = RequestReviewNoTTIExperiment.getConfig({ location: "RequestReviewStore" }).skipTTICheck;
     let tmp6 = closure_10;
     if (tmp6) {
@@ -43,7 +43,7 @@ function delayShowReviewRequestModal() {
     }
     if (tmp6) {
       const _setTimeout = setTimeout;
-      timeout = setTimeout(showReviewRequestModal, tmp4(5507).MS_PER_MINUTE);
+      timeout = setTimeout(showReviewRequestModal, tmp4(5604).MS_PER_MINUTE);
     }
   }
 }

@@ -1,13 +1,13 @@
-// Module ID: 12338
-// Function ID: 12339
+// Module ID: 12452
+// Function ID: 12453
 // Name: useGetOrFetchApplicationBatched
-// Dependencies: [19, 2173, 5147, 12, 7735, 504, 2]
+// Dependencies: [19, 2174, 5244, 12, 7833, 504, 2]
 // Exports: useGetOrFetchApplicationBatched, useRequestApplication
 
-// Module 12338 (useGetOrFetchApplicationBatched)
-import Timers from "Timers" /* 5147 */;
+// Module 12452 (useGetOrFetchApplicationBatched)
+import Timers from "Timers" /* 5244 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2173 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

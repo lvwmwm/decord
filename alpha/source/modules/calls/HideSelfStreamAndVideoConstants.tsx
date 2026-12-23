@@ -1,9 +1,9 @@
-// Module ID: 20481
-// Function ID: 20482
+// Module ID: 20600
+// Function ID: 20601
 // Name: HideSelfStreamAndVideoConstants
 // Dependencies: [2]
 
-// Module 20481 (HideSelfStreamAndVideoConstants)
+// Module 20600 (HideSelfStreamAndVideoConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/calls/HideSelfStreamAndVideoConstants.tsx");

@@ -1,21 +1,21 @@
-// Module ID: 5255
-// Function ID: 5256
+// Module ID: 5352
+// Function ID: 5353
 // Name: EmojiUtilsPlatformed
-// Dependencies: [32, 5, 17, 5246, 5256, 1382, 12, 1418, 2031, 5257, 1499, 5296, 5298, 16330, 2]
+// Dependencies: [32, 5, 17, 5343, 5353, 1383, 12, 1419, 2032, 5354, 1500, 5393, 5395, 16453, 2]
 
-// Module 5255 (EmojiUtilsPlatformed)
+// Module 5352 (EmojiUtilsPlatformed)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
-import react_nativeDefault from "react-native" /* 2031 */;
-import DeviceUtils from "DeviceUtils" /* 5256 */;
-import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5257 */;
-import BurstReactionFirstSendActionSheet from "BurstReactionFirstSendActionSheet" /* 5298 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import react_nativeDefault from "react-native" /* 2032 */;
+import DeviceUtils from "DeviceUtils" /* 5353 */;
+import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5354 */;
+import BurstReactionFirstSendActionSheet from "BurstReactionFirstSendActionSheet" /* 5395 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_5246 from "module_5246" /* 5246 */;
-import MemoizerUtils_mod from "MemoizerUtils" /* 16330 */;
+import module_5343 from "module_5343" /* 5343 */;
+import MemoizerUtils_mod from "MemoizerUtils" /* 16453 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, unicodeVersion;
@@ -24,7 +24,7 @@ let MemoizerUtils;
 function getURL(name) {
   let str;
   if (null == name) {
-    const convert = module_5246.convert;
+    const convert = module_5343.convert;
     const _HermesInternal = HermesInternal;
     str = "asset:/emoji-" + convert.toCodePoint(name) + ".png";
   } else {

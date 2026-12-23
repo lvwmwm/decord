@@ -1,14 +1,14 @@
-// Module ID: 17133
-// Function ID: 17134
+// Module ID: 17248
+// Function ID: 17249
 // Name: AccountConfirmPasswordSetting
-// Dependencies: [8558, 1071, 12191, 1114, 7430, 2]
+// Dependencies: [8656, 1071, 12305, 1114, 7526, 2]
 
-// Module 17133 (AccountConfirmPasswordSetting)
+// Module 17248 (AccountConfirmPasswordSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import UserSettingsConfirmPassword from "UserSettingsConfirmPassword" /* 7430 */;
-import SettingsConstants from "SettingsConstants" /* 8558 */;
-import SettingBuilders from "SettingBuilders" /* 12191 */;
+import UserSettingsConfirmPassword from "UserSettingsConfirmPassword" /* 7526 */;
+import SettingsConstants from "SettingsConstants" /* 8656 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

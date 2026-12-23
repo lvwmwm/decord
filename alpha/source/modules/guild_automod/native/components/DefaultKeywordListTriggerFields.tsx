@@ -1,11 +1,11 @@
-// Module ID: 20801
-// Function ID: 20802
+// Module ID: 20921
+// Function ID: 20922
 // Name: DefaultKeywordListTriggerFields
-// Dependencies: [19, 12905, 21, 7015, 1114, 20802, 6923, 20803, 2]
+// Dependencies: [19, 13020, 21, 7111, 1114, 20922, 7019, 20923, 2]
 // Exports: default
 
-// Module 20801 (DefaultKeywordListTriggerFields)
-import Constants from "Constants" /* 12905 */;
+// Module 20921 (DefaultKeywordListTriggerFields)
+import Constants from "Constants" /* 13020 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

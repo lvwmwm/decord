@@ -1,19 +1,19 @@
-// Module ID: 11950
-// Function ID: 11951
+// Module ID: 12064
+// Function ID: 12065
 // Name: RestrictedHoursWarningNotification
-// Dependencies: [19, 17, 11264, 1071, 21, 5299, 575, 11951, 5875, 11265, 8341, 11317, 5827, 2]
+// Dependencies: [19, 17, 11378, 1071, 21, 5396, 575, 12065, 5971, 11379, 8439, 11431, 5923, 2]
 
-// Module 11950 (RestrictedHoursWarningNotification)
+// Module 12064 (RestrictedHoursWarningNotification)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
-import openUserSettings from "openUserSettings" /* 8341 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 11264 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11265 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import openUserSettings from "openUserSettings" /* 8439 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 11378 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11379 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -30,7 +30,7 @@ const memoResult = react.memo(function RestrictedHoursWarningNotification(notifi
   notification = notification.notification;
   const type = notification.type;
   let obj2 = { size: "sm", color: type(575).colors.WHITE };
-  const ThemeDarkIcon = notification(11951).ThemeDarkIcon;
+  const ThemeDarkIcon = notification(12065).ThemeDarkIcon;
   const items = [notification.title];
   const items1 = [type];
   const tmp = <View style={closure_9().iconContainer}>{null}</View>;
@@ -46,7 +46,7 @@ const memoResult = react.memo(function RestrictedHoursWarningNotification(notifi
     const obj4 = { screen: metroImportDefault.FAMILY_CENTER };
     obj3.openUserSettings(obj4);
   }, items1);
-  const NotificationPressable = notification(11317).NotificationPressable;
+  const NotificationPressable = notification(11431).NotificationPressable;
   let obj4 = { variant: "heading-sm/medium", color: "text-subtle", lineClamp, children: notification.subtitle };
   return <NotificationPressable icon={tmp} header={memo} onPress={callback} notification={notification}>{null}</NotificationPressable>;
 });

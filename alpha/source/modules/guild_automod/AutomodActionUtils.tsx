@@ -1,13 +1,13 @@
-// Module ID: 20787
-// Function ID: 20788
+// Module ID: 20907
+// Function ID: 20908
 // Name: AutomodActionUtils
-// Dependencies: [12905, 20784, 1258, 2]
+// Dependencies: [13020, 20904, 1258, 2]
 // Exports: getDefaultActions, getRuleActionsInOrder, getRuleDefaultActionsFromConfig, isActionBlockMessage, isActionFlagToChannel, isActionQuarantineUser, isActionUserCommunicationDisabled, setRuleAction
 
-// Module 20787 (AutomodActionUtils)
+// Module 20907 (AutomodActionUtils)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import Constants from "Constants" /* 12905 */;
-import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20784 */;
+import Constants from "Constants" /* 13020 */;
+import AutomodTriggerConfigs from "AutomodTriggerConfigs" /* 20904 */;
 import size from "module_2" /* 2 */;
 
 const AutomodActionType = Constants.AutomodActionType;

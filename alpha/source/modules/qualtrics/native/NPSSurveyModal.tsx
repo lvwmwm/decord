@@ -1,23 +1,23 @@
-// Module ID: 19080
-// Function ID: 19081
+// Module ID: 19198
+// Function ID: 19199
 // Name: NPSSurveyModal
-// Dependencies: [32, 19, 17, 5667, 1071, 21, 5299, 19081, 1114, 2209, 5841, 19082, 7522, 504, 5875, 1259, 18240, 7436, 6952, 12507, 2]
+// Dependencies: [32, 19, 17, 5763, 1071, 21, 5396, 19199, 1114, 2242, 5937, 19200, 7618, 504, 5971, 1259, 18355, 7532, 7048, 12621, 2]
 // Exports: default
 
-// Module 19080 (NPSSurveyModal)
+// Module 19198 (NPSSurveyModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import _modDef2209 from "module_2209" /* 2209 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
-import NavigatorHeader from "NavigatorHeader" /* 6952 */;
-import SurveyModalScreenDefault from "SurveyModalScreen" /* 19081 */;
-import NumericRatingSelectorDefault from "NumericRatingSelector" /* 19082 */;
+import _modDef2242 from "module_2242" /* 2242 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import NavigatorHeader from "NavigatorHeader" /* 7048 */;
+import SurveyModalScreenDefault from "SurveyModalScreen" /* 19199 */;
+import NumericRatingSelectorDefault from "NumericRatingSelector" /* 19200 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import SurveyStore from "SurveyStore" /* 5667 */;
-import createStyles from "createStyles" /* 5299 */;
+import SurveyStore from "SurveyStore" /* 5763 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 function SurveyScreen(arg0) {
@@ -47,7 +47,7 @@ function SurveyScreen(arg0) {
     num = num2;
   }
   let intl = reason(1114).intl;
-  const Button = reason(5841).Button;
+  const Button = reason(5937).Button;
   const intl2 = reason(1114).intl;
   const string = intl2.string;
   const t = reason(1114).t;
@@ -59,12 +59,12 @@ function SurveyScreen(arg0) {
     const obj4 = {
       value: score,
       onChange: onScoreChange,
-      label: intl5.string(_modDef2209.hgrowF),
-      scaleDescription: intl6.string(_modDef2209["8h0pcW"]),
+      label: intl5.string(_modDef2242.hgrowF),
+      scaleDescription: intl6.string(_modDef2242["8h0pcW"]),
       getScoreLabel(score) {
           const intl = reason(dependencyMap[8]).intl;
           const obj = { score };
-          return intl.formatToPlainString(_modDef2209.BcGrrr, obj);
+          return intl.formatToPlainString(_modDef2242.BcGrrr, obj);
         }
     };
     const tmp3Result = NumericRatingSelectorDefault;
@@ -72,13 +72,13 @@ function SurveyScreen(arg0) {
     intl6 = tmp7(1114).intl;
     tmp2Result = tmp2(tmp3Result, obj4);
   } else {
-    const obj5 = { label: intl3.string(_modDef2209.nUuUpI), description: intl4.string(_modDef2209.oQE6BC), value: reason, onChange: onReasonChange, maxLength: 500, autoFocus: true };
-    const TextArea = tmp7(7522).TextArea;
+    const obj5 = { label: intl3.string(_modDef2242.nUuUpI), description: intl4.string(_modDef2242.oQE6BC), value: reason, onChange: onReasonChange, maxLength: 500, autoFocus: true };
+    const TextArea = tmp7(7618).TextArea;
     intl3 = tmp7(1114).intl;
     intl4 = tmp7(1114).intl;
     tmp2Result = tmp2(TextArea, obj5);
   }
-  return <tmp5 question={num} thanksBody={intl.string(_modDef2209["4xWajj"])} onClose={onClose} footer={null}>{tmp2Result}</tmp5>;
+  return <tmp5 question={num} thanksBody={intl.string(_modDef2242["4xWajj"])} onClose={onClose} footer={null}>{tmp2Result}</tmp5>;
 }
 let react = react_mod;
 const View = react_native.View;

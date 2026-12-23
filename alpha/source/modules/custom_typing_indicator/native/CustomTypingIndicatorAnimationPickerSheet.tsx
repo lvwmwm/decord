@@ -1,18 +1,18 @@
-// Module ID: 17864
-// Function ID: 17865
+// Module ID: 17979
+// Function ID: 17980
 // Name: CustomTypingIndicatorAnimationPickerSheet
-// Dependencies: [32, 19, 17, 21, 5299, 575, 6926, 5827, 1404, 1114, 4436, 7776, 13348, 5826, 2]
+// Dependencies: [32, 19, 17, 21, 5396, 575, 7022, 5923, 1405, 1114, 4499, 7874, 13465, 5922, 2]
 // Exports: default
 
-// Module 17864 (CustomTypingIndicatorAnimationPickerSheet)
+// Module 17979 (CustomTypingIndicatorAnimationPickerSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5826 */;
-import Card_Card from "Card/Card" /* 6926 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import Card_Card from "Card/Card" /* 7022 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -23,7 +23,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp3;
-const Text_Text = tmp3(5827);
+const Text_Text = tmp3(5923);
 function MotionOptionButton(isSelected) {
   let label;
   let onPress;
@@ -77,25 +77,25 @@ export default function CustomTypingIndicatorAnimationPickerSheet(onChange) {
   ({ emojis, initialAnimation } = onChange);
   const tmp = closure_8();
   [animation, dependencyMap] = react.useState(initialAnimation);
-  let obj = { value: onChange(1404).TypingIndicatorAnimation.UNSPECIFIED, label: intl.string(onChange(1114).t.PoWNfe) };
+  let obj = { value: onChange(1405).TypingIndicatorAnimation.UNSPECIFIED, label: intl.string(onChange(1114).t.PoWNfe) };
   intl = onChange(1114).intl;
   const items = [obj, , , ];
-  const obj2 = { value: onChange(1404).TypingIndicatorAnimation.PULSE, label: intl2.string(animation(4436)["gyL/ce"]) };
+  const obj2 = { value: onChange(1405).TypingIndicatorAnimation.PULSE, label: intl2.string(animation(4499)["gyL/ce"]) };
   intl2 = onChange(1114).intl;
   items[1] = obj2;
-  const obj3 = { value: onChange(1404).TypingIndicatorAnimation.RING, label: intl3.string(animation(4436).EgekTm) };
+  const obj3 = { value: onChange(1405).TypingIndicatorAnimation.RING, label: intl3.string(animation(4499).EgekTm) };
   intl3 = onChange(1114).intl;
   items[2] = obj3;
-  const obj4 = { value: onChange(1404).TypingIndicatorAnimation.WAVE, label: intl4.string(animation(4436)["8t5EiI"]) };
+  const obj4 = { value: onChange(1405).TypingIndicatorAnimation.WAVE, label: intl4.string(animation(4499)["8t5EiI"]) };
   intl4 = onChange(1114).intl;
   items[3] = obj4;
-  const obj5 = { contentStyles: tmp.content, dismissAccessibilityLabel: intl5.string(animation(4436)["q+qHax"]), children: items1 };
-  const ActionSheet = onChange(7776).ActionSheet;
+  const obj5 = { contentStyles: tmp.content, dismissAccessibilityLabel: intl5.string(animation(4499)["q+qHax"]), children: items1 };
+  const ActionSheet = onChange(7874).ActionSheet;
   intl5 = onChange(1114).intl;
   const obj6 = { style: tmp.previewRow, children: closure_6(tmp4, obj7) };
   obj7 = { config: obj8, size: 54 };
-  obj8 = { emojis, animation, typingSuggestion: onChange(1404).TypingSuggestion.UNSPECIFIED };
-  tmp4 = animation(13348);
+  obj8 = { emojis, animation, typingSuggestion: onChange(1405).TypingSuggestion.UNSPECIFIED };
+  tmp4 = animation(13465);
   items1 = [closure_6(View, obj6), ];
   const obj9 = {
     spacing: 8,
@@ -120,7 +120,7 @@ export default function CustomTypingIndicatorAnimationPickerSheet(onChange) {
       return metroRequire(Stack, obj, index);
     })
   };
-  let Stack = onChange(5826).Stack;
+  let Stack = onChange(5922).Stack;
   items2 = [items.slice(0, 2), items.slice(2, 4)];
   items1[1] = closure_6(Stack, obj9);
   return closure_7(ActionSheet, obj5);

@@ -1,37 +1,37 @@
-// Module ID: 19035
-// Function ID: 19036
+// Module ID: 19153
+// Function ID: 19154
 // Name: YouBar
-// Dependencies: [5, 19, 17, 5323, 19036, 5669, 1391, 17553, 1071, 5146, 21, 5299, 575, 17544, 12024, 12020, 12033, 12228, 17552, 17557, 1661, 5838, 9069, 9080, 9805, 19037, 17095, 504, 10735, 19046, 5445, 5738, 1258, 12, 18980, 7761, 19047, 2127, 5444, 12588, 9088, 5135, 1114, 8341, 12027, 7091, 1714, 1189, 19061, 19062, 19063, 19068, 19070, 19072, 13741, 5332, 19073, 19074, 2]
+// Dependencies: [5, 19, 17, 5420, 19154, 5765, 1392, 17668, 1071, 5243, 21, 5396, 575, 17659, 12138, 12134, 12147, 12342, 17667, 17672, 1662, 5934, 9183, 9194, 9919, 19155, 17210, 504, 10848, 19164, 5542, 5834, 1258, 12, 19098, 7859, 19165, 2128, 5541, 12703, 9202, 5232, 1114, 8439, 12141, 7187, 1715, 1189, 19179, 19180, 19181, 19186, 19188, 19190, 13858, 5429, 19191, 19192, 2]
 
-// Module 19035 (YouBar)
+// Module 19153 (YouBar)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import dismissible_content from "dismissible_content" /* 5135 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
-import native from "native" /* 5332 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5444 */;
-import HapticUtils from "HapticUtils" /* 5738 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
-import openUserSettings from "openUserSettings" /* 8341 */;
-import transitionToGuild from "transitionToGuild" /* 9088 */;
-import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12588 */;
-import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 18980 */;
-import SurveyInviteStore from "SurveyInviteStore" /* 19036 */;
-import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 19073 */;
-import ConnectionBannerDefault from "ConnectionBanner" /* 19074 */;
+import dismissible_content from "dismissible_content" /* 5232 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import native from "native" /* 5429 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5541 */;
+import HapticUtils from "HapticUtils" /* 5834 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import openUserSettings from "openUserSettings" /* 8439 */;
+import transitionToGuild from "transitionToGuild" /* 9202 */;
+import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12703 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19098 */;
+import SurveyInviteStore from "SurveyInviteStore" /* 19154 */;
+import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 19191 */;
+import ConnectionBannerDefault from "ConnectionBanner" /* 19192 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5323 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5669 */;
-import UserStore from "UserStore" /* 1391 */;
-import YouBarConstants from "YouBarConstants" /* 17553 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5420 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import UserStore from "UserStore" /* 1392 */;
+import YouBarConstants from "YouBarConstants" /* 17668 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -53,7 +53,7 @@ let rect;
 let rect1;
 let tmp;
 let unpackModuleId;
-const _mod1714 = tmp(1714);
+const _mod1715 = tmp(1715);
 ({ View: hasOwnProperty, Pressable: metroRequire } = react_native);
 const useIsSurveyInviteVisible = SurveyInviteStore.useIsSurveyInviteVisible;
 ({ YOU_BAR_HEIGHT: unpackModuleId, YOU_BAR_PADDING: closure_12, YOU_BAR_SPRING_CONFIG: map1, YOU_BAR_AVATAR_LARGE_SIZE: closure_14, YOU_BAR_AVATAR_SIZE: closure_15, YOU_BAR_BUTTON_HIT_SLOP: closure_16 } = YouBarConstants);
@@ -359,7 +359,7 @@ let closure_27 = react.memo(function YouBar() {
     const coerceGuildsRouteResult = obj.coerceGuildsRoute(getNavigatorCurrentRouteDefault());
     if (null != coerceGuildsRouteResult) {
       const tmpResult = HapticUtils;
-      const result = tmpResult.triggerHapticFeedback(tmp(5738).HapticFeedbackTypes.SOFT);
+      const result = tmpResult.triggerHapticFeedback(tmp(5834).HapticFeedbackTypes.SOFT);
       const params = coerceGuildsRouteResult.params;
       let guildId;
       if (params != null) {
@@ -462,7 +462,7 @@ let closure_27 = react.memo(function YouBar() {
     const items4 = [closure_26, , ];
     const onEnd = onBeginResult.onTouchesMove(YouBarTsx3).onEnd;
     onBeginResult.onTouchesMove(YouBarTsx3);
-    items4[1] = _mod1714.scheduleOnRN;
+    items4[1] = _mod1715.scheduleOnRN;
     items4[2] = callback5;
     c0 = undefined;
     c1 = undefined;

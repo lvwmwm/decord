@@ -1,13 +1,13 @@
-// Module ID: 18468
-// Function ID: 18469
+// Module ID: 18583
+// Function ID: 18584
 // Name: ContentAndSocialSetting
-// Dependencies: [1071, 12191, 1114, 6021, 18469, 2]
+// Dependencies: [1071, 12305, 1114, 6117, 18584, 2]
 
-// Module 18468 (ContentAndSocialSetting)
+// Module 18583 (ContentAndSocialSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import FriendsIcon from "FriendsIcon" /* 6021 */;
-import SettingBuilders from "SettingBuilders" /* 12191 */;
+import FriendsIcon from "FriendsIcon" /* 6117 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

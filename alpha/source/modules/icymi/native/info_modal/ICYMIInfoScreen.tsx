@@ -1,19 +1,19 @@
-// Module ID: 19242
-// Function ID: 19243
+// Module ID: 19360
+// Function ID: 19361
 // Name: ICYMIInfoScreen
-// Dependencies: [32, 5, 19, 17, 1082, 21, 5299, 575, 7010, 1636, 6116, 1508, 16691, 19243, 5875, 9166, 9181, 1114, 6023, 19245, 19246, 19247, 19248, 5827, 10880, 16141, 7750, 5736, 19249, 2127, 5841, 2]
+// Dependencies: [32, 5, 19, 17, 1082, 21, 5396, 575, 7106, 1637, 6212, 1509, 16814, 19361, 5971, 9280, 9295, 1114, 6119, 19363, 19364, 19365, 19366, 5923, 10993, 16265, 7848, 5832, 19367, 2128, 5937, 2]
 // Exports: default
 
-// Module 19242 (ICYMIInfoScreen)
+// Module 19360 (ICYMIInfoScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import NavigatorConstants from "NavigatorConstants" /* 7010 */;
+import NavigatorConstants from "NavigatorConstants" /* 7106 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2, dependencyMap, navigation;
@@ -84,10 +84,10 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   dependencyMap = undefined;
   const tmp = closure_12();
   const tmp3 = dependencyMap;
-  ({ top, bottom } = navigation(1636)());
-  const tmp4 = navigation(1636)();
-  const tmp5 = navigation(6116)();
-  let obj = extendedOnboarding(1508);
+  ({ top, bottom } = navigation(1637)());
+  const tmp4 = navigation(1637)();
+  const tmp5 = navigation(6212)();
+  let obj = extendedOnboarding(1509);
   navigation = obj.useNavigation();
   const items = [extendedOnboarding, navigation];
   const items1 = [navigation];
@@ -167,7 +167,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   let obj2 = { style: items2, children: closure_9(HeaderIconButton, obj3) };
   items2 = [{ marginTop: top }, tmp.closeIcon];
   obj3 = {
-    source: navigation(9181),
+    source: navigation(9295),
     onPress() {
       const arr = navigation(closure_2[14]);
       return arr.pop();
@@ -175,14 +175,14 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
     accessibilityLabel: intl.string(extendedOnboarding(1114).t.cpT0Cq),
     color: tmp.closeIconColor.backgroundColor
   };
-  HeaderIconButton = extendedOnboarding(9166).HeaderIconButton;
+  HeaderIconButton = extendedOnboarding(9280).HeaderIconButton;
   intl = extendedOnboarding(1114).intl;
   const items3 = [closure_9(closure_6, obj2), , ];
   let obj4 = { style: items4, children: items5 };
   items4 = [tmp.container, { marginBottom: bottom }];
   let obj5 = { source: obj6, style: tmp.bgImage };
-  obj6 = { uri: navigation(19245) };
-  const tmp17 = navigation(6023);
+  obj6 = { uri: navigation(19363) };
+  const tmp17 = navigation(6119);
   items5 = [closure_9(tmp17, obj5), ];
   const obj7 = { style: items6, children: items8 };
   items6 = [tmp.subContainer, { marginTop: top + navigation(575).space.PX_12 }];
@@ -190,24 +190,24 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   ({ marginTop: top + navigation(575).space.PX_12 });
   const tmp13 = closure_11;
   const tmp16 = closure_7;
-  const tmp18 = navigation(6023);
+  const tmp18 = navigation(6119);
   if (tmp5 === ThemeTypes.LIGHT) {
-    tmp2Result = tmp2(19246);
+    tmp2Result = tmp2(19364);
   } else {
-    tmp2Result = tmp2(19247);
+    tmp2Result = tmp2(19365);
   }
   items7 = [, , , ];
   const obj10 = { source: { uri: tmp2Result }, style: tmp.headerImg };
   items7[0] = closure_9(tmp18, obj10);
-  const obj11 = { source: navigation(19248), style: tmp.flashIcon };
-  const tmp2Result2 = navigation(6023);
+  const obj11 = { source: navigation(19366), style: tmp.flashIcon };
+  const tmp2Result2 = navigation(6119);
   items7[1] = closure_9(tmp2Result2, obj11);
   const obj12 = { variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl2.string(extendedOnboarding(1114).t["jnXV/V"]) };
-  const Text = tmp6(5827).Text;
+  const Text = tmp6(5923).Text;
   intl2 = tmp6(1114).intl;
   items7[2] = closure_9(Text, obj12);
   const obj13 = { variant: "body-md/normal", color: "text-default", style: tmp.headerText, children: intl3.string(extendedOnboarding(1114).t["9SjvoK"]) };
-  const Text2 = tmp6(5827).Text;
+  const Text2 = tmp6(5923).Text;
   intl3 = tmp6(1114).intl;
   items7[3] = closure_9(Text2, obj13);
   items8 = [tmp12(tmp15, obj9), ];
@@ -215,10 +215,10 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   items9 = [, ];
   const obj14 = { children: items13 };
   const obj15 = { style: tmp.body, children: items10 };
-  const obj17 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(10880).ServerIcon, { size: "sm", color: "interactive-text-active" }) };
+  const obj17 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(10993).ServerIcon, { size: "sm", color: "interactive-text-active" }) };
   items9[0] = closure_9(closure_6, obj17);
   const obj18 = { variant: "body-md/medium", color: "mobile-text-heading-primary", style: tmp.infoText, children: intl4.string(extendedOnboarding(1114).t.knxfqR) };
-  const Text3 = tmp6(5827).Text;
+  const Text3 = tmp6(5923).Text;
   intl4 = tmp6(1114).intl;
   items9[1] = closure_9(Text3, obj18);
   items10 = [tmp12(tmp15, obj16), , , , ];
@@ -226,10 +226,10 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   items10[1] = closure_9(closure_6, obj19);
   const obj20 = { style: tmp.infoRow, children: items11 };
   items11 = [, ];
-  const obj21 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(16141).NewUserIcon, { size: "sm", color: "interactive-text-active" }) };
+  const obj21 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(16265).NewUserIcon, { size: "sm", color: "interactive-text-active" }) };
   items11[0] = closure_9(closure_6, obj21);
   const obj22 = { variant: "body-md/medium", color: "mobile-text-heading-primary", style: tmp.infoText, children: intl5.string(extendedOnboarding(1114).t.BnUXZi) };
-  const Text4 = tmp6(5827).Text;
+  const Text4 = tmp6(5923).Text;
   intl5 = tmp6(1114).intl;
   items11[1] = closure_9(Text4, obj22);
   items10[2] = closure_10(closure_6, obj20);
@@ -237,16 +237,16 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   items10[3] = closure_9(closure_6, obj23);
   const obj24 = { style: tmp.infoRow, children: items12 };
   items12 = [, ];
-  const obj25 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(7750).CircleCheckIcon, { size: "sm", color: "interactive-text-active" }) };
+  const obj25 = { style: tmp.infoIcon, children: closure_9(extendedOnboarding(7848).CircleCheckIcon, { size: "sm", color: "interactive-text-active" }) };
   items12[0] = closure_9(closure_6, obj25);
   const obj26 = { variant: "body-md/medium", color: "mobile-text-heading-primary", style: tmp.infoText, children: intl6.string(extendedOnboarding(1114).t.itb1rh) };
-  const Text5 = tmp6(5827).Text;
+  const Text5 = tmp6(5923).Text;
   intl6 = tmp6(1114).intl;
   items12[1] = closure_9(Text5, obj26);
   items10[4] = closure_10(closure_6, obj24);
   items13 = [tmp12(tmp15, obj15), ];
   const obj27 = { variant: "body-xs/medium", color: "text-muted", style: tmp.hint, children: intl7.format(extendedOnboarding(1114).t["jVS/hc"], obj28) };
-  const Text6 = tmp6(5827).Text;
+  const Text6 = tmp6(5923).Text;
   intl7 = tmp6(1114).intl;
   obj28 = {
     feedbackHook(children, arg1) {
@@ -269,7 +269,7 @@ export default function ICYMIInfoScreen(extendedOnboarding) {
   const obj29 = { style: items14, children: closure_9(Button, obj30) };
   items14 = [{ marginBottom: bottom }, tmp.footer];
   obj30 = { size: "lg", loading: first, text: stringResult, onPress: callback };
-  Button = tmp6(5841).Button;
+  Button = tmp6(5937).Button;
   const intl8 = tmp6(1114).intl;
   const string = intl8.string;
   const t = tmp6(1114).t;

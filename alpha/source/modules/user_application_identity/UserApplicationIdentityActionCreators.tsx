@@ -1,11 +1,11 @@
-// Module ID: 7918
-// Function ID: 7919
+// Module ID: 8016
+// Function ID: 8017
 // Name: UserApplicationIdentityActionCreators
-// Dependencies: [5, 7919, 1071, 572, 1288, 504, 2]
+// Dependencies: [5, 8017, 1071, 572, 1289, 504, 2]
 
-// Module 7918 (UserApplicationIdentityActionCreators)
+// Module 8016 (UserApplicationIdentityActionCreators)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserApplicationIdentityStore from "UserApplicationIdentityStore" /* 7919 */;
+import UserApplicationIdentityStore from "UserApplicationIdentityStore" /* 8017 */;
 import Constants from "Constants" /* 1071 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;

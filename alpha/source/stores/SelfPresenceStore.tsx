@@ -1,26 +1,26 @@
-// Module ID: 7872
-// Function ID: 7873
+// Module ID: 7970
+// Function ID: 7971
 // Name: SelfPresenceStore
-// Dependencies: [5150, 7848, 1234, 5151, 2167, 6140, 2171, 7873, 5688, 5490, 1071, 5689, 5690, 8471, 5127, 15441, 10727, 1347, 12, 504, 572, 2]
+// Dependencies: [5247, 7946, 1234, 5248, 2168, 6236, 2172, 7971, 5784, 5587, 1071, 5785, 5786, 8569, 5224, 15557, 10840, 1348, 12, 504, 572, 2]
 
-// Module 7872 (SelfPresenceStore)
+// Module 7970 (SelfPresenceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef1347 from "module_1347" /* 1347 */;
-import UserSettings from "UserSettings" /* 5127 */;
-import PresenceStore2 from "PresenceStore" /* 5688 */;
-import ActivityTypes from "ActivityTypes" /* 5689 */;
-import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8471 */;
-import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 15441 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
-import SpotifyStore from "SpotifyStore" /* 7848 */;
+import _modDef1348 from "module_1348" /* 1348 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import PresenceStore2 from "PresenceStore" /* 5784 */;
+import ActivityTypes from "ActivityTypes" /* 5785 */;
+import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8569 */;
+import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 15557 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
+import SpotifyStore from "SpotifyStore" /* 7946 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import DetectableGameStore from "DetectableGameStore" /* 2167 */;
-import IdleStore from "IdleStore" /* 6140 */;
-import LibraryApplicationStore from "LibraryApplicationStore" /* 2171 */;
-import LocalActivityStore from "LocalActivityStore" /* 7873 */;
-import SessionsStore from "SessionsStore" /* 5490 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import DetectableGameStore from "DetectableGameStore" /* 2168 */;
+import IdleStore from "IdleStore" /* 6236 */;
+import LibraryApplicationStore from "LibraryApplicationStore" /* 2172 */;
+import LocalActivityStore from "LocalActivityStore" /* 7971 */;
+import SessionsStore from "SessionsStore" /* 5587 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ const PresenceStore = PresenceStore2;
 let IDLE;
 let closure_18;
 let tmp;
-const isListeningOnSpotifyDefault = tmp(10727);
+const isListeningOnSpotifyDefault = tmp(10840);
 function filterPlayingActivities(arg0) {
   if (0 === arg0.length) {
     return arg0;
@@ -42,7 +42,7 @@ function filterPlayingActivities(arg0) {
       let tmp5 = nextResult;
       let tmp6 = require;
       if (nextResult.type === ActivityTypes.ActivityTypes.PLAYING) {
-        let tmp6Result = tmp6(5690);
+        let tmp6Result = tmp6(5786);
         if (!tmp6Result.isConjurePresenceActivity(tmp5)) {
           let arr = items1.push(tmp5);
         }
@@ -94,14 +94,14 @@ function shouldShowActivity(type) {
           const tmp3Result5 = LibraryApplicationUtils;
           result = tmp3Result5.shouldShareApplicationActivity(first, LibraryApplicationStore);
         } else {
-          const ShowCurrentGame = tmp3(5127).ShowCurrentGame;
+          const ShowCurrentGame = tmp3(5224).ShowCurrentGame;
           result = ShowCurrentGame.getSetting();
         }
       }
       return result;
     } else {
       if (ActivityTypes.ActivityTypes.STREAMING !== type) {
-        const WATCHING = tmp3(5689).ActivityTypes.WATCHING;
+        const WATCHING = tmp3(5785).ActivityTypes.WATCHING;
       }
       let result1 = null == type.application_id;
       if (!result1) {
@@ -152,7 +152,7 @@ function handleUpdate() {
     }
     let flag = false;
     const tmp15 = importDefault;
-    if (!_modDef1347(found, found)) {
+    if (!_modDef1348(found, found)) {
       let closure_21 = filterPlayingActivities(found);
       flag = true;
     }

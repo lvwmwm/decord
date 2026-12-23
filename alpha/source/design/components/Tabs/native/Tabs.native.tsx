@@ -1,18 +1,18 @@
-// Module ID: 11154
-// Function ID: 11155
+// Module ID: 11268
+// Function ID: 11269
 // Name: Tabs
-// Dependencies: [19, 17, 2198, 21, 1661, 5299, 575, 5838, 10031, 1714, 11155, 7091, 1382, 2]
+// Dependencies: [19, 17, 2199, 21, 1662, 5396, 575, 5934, 10145, 1715, 11269, 7187, 1383, 2]
 // Exports: Tabs
 
-// Module 11154 (Tabs)
+// Module 11268 (Tabs)
 import nativeDefault from "native" /* 575 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import LocaleStore from "LocaleStore" /* 2198 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1661 from "module_1661" /* 1661 */;
-import createStyles from "createStyles" /* 5299 */;
+import module_1662 from "module_1662" /* 1662 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let count;
@@ -26,7 +26,7 @@ function defaultCountFormatter(toLocaleString) {
 }
 ({ View: closure_4, ScrollView } = react_native);
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
-let closure_8 = module_1661.createAnimatedComponent(ScrollView);
+let closure_8 = module_1662.createAnimatedComponent(ScrollView);
 let closure_9 = { mass: 0.3, damping: 13, stiffness: 100, overshootClamping: true };
 let closure_10 = createStyles.createStyles((gap, arg1) => {
   let TEXT_BRAND;

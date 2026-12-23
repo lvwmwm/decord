@@ -1,17 +1,17 @@
-// Module ID: 1288
-// Function ID: 1289
+// Module ID: 1289
+// Function ID: 1290
 // Name: HTTPUtils
-// Dependencies: [4, 1289, 559, 1341, 1342, 2, 1343, 1344]
+// Dependencies: [4, 1290, 559, 1342, 1343, 2, 1344, 1345]
 // Exports: getAPIBaseURL, getRateLimitFloorMs, isRateLimitedStatus, makeRateLimitedResponse, parseRetryAfter, rejectWithMigratedError, setAwaitOnline, setRejectWithMigratedError, setRequestPatch
 
-// Module 1288 (HTTPUtils)
+// Module 1289 (HTTPUtils)
 import logger_Logger from "logger/Logger" /* 4 */;
 import BackoffDefault from "Backoff" /* 559 */;
-import RequestDefault from "Request" /* 1289 */;
-import V8APIError from "V8APIError" /* 1341 */;
-import convertSkemaError from "convertSkemaError" /* 1342 */;
-import stringifyErrors from "stringifyErrors" /* 1343 */;
-import discord_common_V6OrEarlierAPIError from "discord_common/V6OrEarlierAPIError" /* 1344 */;
+import RequestDefault from "Request" /* 1290 */;
+import V8APIError from "V8APIError" /* 1342 */;
+import convertSkemaError from "convertSkemaError" /* 1343 */;
+import stringifyErrors from "stringifyErrors" /* 1344 */;
+import discord_common_V6OrEarlierAPIError from "discord_common/V6OrEarlierAPIError" /* 1345 */;
 import size from "module_2" /* 2 */;
 
 let c0, dependencyMap, errors, importDefault;
@@ -19,7 +19,7 @@ let c0, dependencyMap, errors, importDefault;
 function sendRequest(method, signal, arg2, fn, fn2, cause) {
   let _undefined;
   let closure_2;
-  const f127144 = () => {
+  const f127701 = () => {
     promise = awaitOnline(url.url);
     return promise.then(() => obj7(closure_1_0, url, closure_1_2, closure_1_3, closure_1_4, closure_1_5));
   };
@@ -192,7 +192,7 @@ function sendRequest(method, signal, arg2, fn, fn2, cause) {
               }
               tmp.retried = num5 + 1;
               const backoff2 = tmp.backoff;
-              backoff2.fail(f127144);
+              backoff2.fail(f127701);
             } else {
               throw new TypeError("Trying to call a non-function");
             }
@@ -329,7 +329,7 @@ function sendRequest(method, signal, arg2, fn, fn2, cause) {
               }
               signal.retried = num2 + 1;
               const backoff2 = tmp.backoff;
-              backoff2.fail(f127144);
+              backoff2.fail(f127701);
             } else {
               throw new TypeError("Trying to call a non-function");
             }

@@ -1,26 +1,26 @@
-// Module ID: 11409
-// Function ID: 11410
+// Module ID: 11523
+// Function ID: 11524
 // Name: autocompleter/AutocompleteUtils
-// Dependencies: [19, 17, 5154, 5230, 5241, 1391, 1071, 11410, 6798, 21, 5299, 575, 5924, 6817, 6171, 5499, 8326, 2]
+// Dependencies: [19, 17, 5251, 5327, 5338, 1392, 1071, 11524, 6894, 21, 5396, 575, 6020, 6913, 6267, 5596, 8424, 2]
 // Exports: findAutoInsertOnSpaceToken, findWordStart, getAutocompleteResultText, getItemLayout, getItemSeparator, getMentionTextWithUser, getPrefix, getQuery, isSingleLineRun, isSpaceJustTypedAtCaret, isUnbrokenRun, isWhitespaceSeparatingBoundary
 
-// Module 11409 (autocompleter/AutocompleteUtils)
+// Module 11523 (autocompleter/AutocompleteUtils)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import ChannelRecord from "ChannelRecord" /* 5154 */;
-import useChannelName from "useChannelName" /* 5924 */;
-import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6171 */;
-import TimestampUtils from "TimestampUtils" /* 6817 */;
-import FormDividerDefault from "FormDivider" /* 8326 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
+import useChannelName from "useChannelName" /* 6020 */;
+import AutocompleteUtilsDefault from "AutocompleteUtils" /* 6267 */;
+import TimestampUtils from "TimestampUtils" /* 6913 */;
+import FormDividerDefault from "FormDivider" /* 8424 */;
 import react from "react" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5230 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
+import GuildChannelStore from "GuildChannelStore" /* 5327 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
-import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 11410 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6798 */;
-import createStyles from "createStyles" /* 5299 */;
+import ApplicationCommandsConstants from "ApplicationCommandsConstants" /* 11524 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6894 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -33,7 +33,7 @@ let metroImportDefault;
 let obj2;
 let tmp;
 let unpackModuleId;
-const UserUtilsDefault = tmp(5499);
+const UserUtilsDefault = tmp(5596);
 function AutocompleteFormDivider() {
   return jsx(FormDividerDefault, { style: closure_17().itemDivider });
 }
@@ -80,7 +80,7 @@ export function getAutocompleteResultText(type, channel, set) {
       combined = "" + tmp37 + user.tag;
     } else {
       const _HermesInternal8 = HermesInternal;
-      const tmp35Result = tmp35(5499);
+      const tmp35Result = tmp35(5596);
       combined = "" + tmp37 + tmp35Result.getUserTag(user);
     }
     return combined;

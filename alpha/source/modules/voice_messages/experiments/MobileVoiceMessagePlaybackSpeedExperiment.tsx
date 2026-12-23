@@ -1,10 +1,10 @@
-// Module ID: 12253
-// Function ID: 12254
+// Module ID: 12367
+// Function ID: 12368
 // Name: MobileVoiceMessagePlaybackSpeedExperiment
-// Dependencies: [1455, 2]
+// Dependencies: [1456, 2]
 
-// Module 12253 (MobileVoiceMessagePlaybackSpeedExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 12367 (MobileVoiceMessagePlaybackSpeedExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-11-mobile-voice-message-playback-speed", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

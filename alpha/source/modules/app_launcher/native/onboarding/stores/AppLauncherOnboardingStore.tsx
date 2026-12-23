@@ -1,14 +1,14 @@
-// Module ID: 13379
-// Function ID: 13380
+// Module ID: 13496
+// Function ID: 13497
 // Name: AppLauncherOnboardingStore
-// Dependencies: [1391, 11, 13377, 8385, 504, 572, 2]
+// Dependencies: [1392, 11, 13494, 8483, 504, 572, 2]
 
-// Module 13379 (AppLauncherOnboardingStore)
+// Module 13496 (AppLauncherOnboardingStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8385 */;
-import UserStore from "UserStore" /* 1391 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8483 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const Store = get_initializedDefault.Store;

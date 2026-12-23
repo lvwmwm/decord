@@ -1,11 +1,11 @@
-// Module ID: 9747
-// Function ID: 9748
+// Module ID: 9861
+// Function ID: 9862
 // Name: premium_home_perk_card
-// Dependencies: [32, 1199, 9722, 2]
+// Dependencies: [32, 1199, 9836, 2]
 
-// Module 9747 (premium_home_perk_card)
+// Module 9861 (premium_home_perk_card)
 import _mod1199 from "module_1199" /* 1199 */;
-import theme_aware_asset from "theme_aware_asset" /* 9722 */;
+import theme_aware_asset from "theme_aware_asset" /* 9836 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

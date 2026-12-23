@@ -1,10 +1,10 @@
-// Module ID: 1387
-// Function ID: 1388
+// Module ID: 1388
+// Function ID: 1389
 // Name: AdsManagerBuildOverrideUtils
 // Dependencies: [2]
 // Exports: adsManagerOverrideLinkMeta
 
-// Module 1387 (AdsManagerBuildOverrideUtils)
+// Module 1388 (AdsManagerBuildOverrideUtils)
 import size from "module_2" /* 2 */;
 
 function isAdsManagerBuildOverrideLink(url) {

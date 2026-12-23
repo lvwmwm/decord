@@ -1,25 +1,25 @@
-// Module ID: 8091
-// Function ID: 8092
+// Module ID: 8189
+// Function ID: 8190
 // Name: ChannelActionCreators
-// Dependencies: [32, 5, 8092, 5154, 5151, 5478, 1071, 8093, 1288, 5666, 5679, 6704, 5445, 5867, 6141, 572, 8058, 1259, 1100, 5306, 1114, 8103, 5870, 6057, 2]
+// Dependencies: [32, 5, 8190, 5251, 5248, 5575, 1071, 8191, 1289, 5762, 5775, 6800, 5542, 5963, 6237, 572, 8156, 1259, 1100, 5403, 1114, 8201, 5966, 6153, 2]
 
-// Module 8091 (ChannelActionCreators)
+// Module 8189 (ChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import ChannelRecord from "ChannelRecord" /* 5154 */;
-import shared from "shared" /* 5306 */;
-import RootNavigationRef from "RootNavigationRef" /* 5445 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 5666 */;
-import preloadChannelDefault from "preloadChannel" /* 5870 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6141 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 8058 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
+import shared from "shared" /* 5403 */;
+import RootNavigationRef from "RootNavigationRef" /* 5542 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 5762 */;
+import preloadChannelDefault from "preloadChannel" /* 5966 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6237 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 8156 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChangelogStore from "ChangelogStore" /* 8092 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import ReadStateStore from "ReadStateStore" /* 5478 */;
+import ChangelogStore from "ChangelogStore" /* 8190 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import ReadStateStore from "ReadStateStore" /* 5575 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -32,8 +32,8 @@ let map1;
 let tmp;
 let tmp5;
 let unpackModuleId;
-const SurveyActionTypes = tmp(5679);
-const transitionToChannel = tmp5(5867);
+const SurveyActionTypes = tmp(5775);
+const transitionToChannel = tmp5(5963);
 let closure_6 = ChannelRecord.createChannelRecordFromServer;
 ({ AnalyticEvents: c9, AbortCodes: c10, Endpoints: unpackModuleId, Routes: closure_12, ChannelTypes: map1 } = Constants);
 let obj = {
@@ -316,7 +316,7 @@ let obj = {
         const tmp6 = require;
         if (null != obj2.getRootNavigationRef()) {
           const obj4 = { navigationReplace: flag2 };
-          const tmp6Result = tmp6(5867);
+          const tmp6Result = tmp6(5963);
           tmp6Result.transitionToChannel(channel.id, obj4);
           tmp3 = channel;
         } else {
@@ -492,17 +492,17 @@ let obj = {
     if (flag3 == null) {
       flag3 = false;
     }
-    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "AnalyticEvents" }, silent: flag2 };
+    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "defineProperty" }, silent: flag2 };
     const tmpResult2 = DispatcherDefault;
     tmpResult2.dispatch(obj2);
     if (flag) {
       const obj5 = flag3(1100);
       obj5.transitionTo(constants2.FRIENDS);
     }
-    const HTTP = flag3(1288).HTTP;
+    const HTTP = flag3(1289).HTTP;
     const request = { url: closure_11.CHANNEL(id), query: { silent: flag2 }, oldFormErrors: true, rejectWithError: obj7.rejectWithMigratedError() };
     const del = HTTP.del;
-    obj7 = flag3(1288);
+    obj7 = flag3(1289);
     const delResult = del(request);
     const nextPromise = delResult.then(() => {
       const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;

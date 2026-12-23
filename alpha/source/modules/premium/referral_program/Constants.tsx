@@ -1,9 +1,9 @@
-// Module ID: 14345
-// Function ID: 14346
+// Module ID: 14462
+// Function ID: 14463
 // Name: Constants
 // Dependencies: [2]
 
-// Module 14345 (Constants)
+// Module 14462 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/referral_program/Constants.tsx");

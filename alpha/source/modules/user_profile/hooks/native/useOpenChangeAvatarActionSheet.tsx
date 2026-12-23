@@ -1,18 +1,18 @@
-// Module ID: 16935
-// Function ID: 16936
+// Module ID: 17050
+// Function ID: 17051
 // Name: useOpenChangeAvatarActionSheet
-// Dependencies: [19, 5212, 2182, 8788, 504, 16900, 5736, 16901, 2127, 16893, 16893, 8786, 8795, 2]
+// Dependencies: [19, 5309, 2183, 10663, 504, 17015, 5832, 17016, 2128, 17008, 17008, 8890, 8905, 2]
 // Exports: default
 
-// Module 16935 (useOpenChangeAvatarActionSheet)
-import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
+// Module 17050 (useOpenChangeAvatarActionSheet)
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
-const ProfileCustomizationUtils = tmp3(8795);
+const ProfileCustomizationUtils = tmp3(8905);
 let result = size.fileFinishedImporting("modules/user_profile/hooks/native/useOpenChangeAvatarActionSheet.tsx");
 
 export default function useOpenChangeAvatarActionSheet(user) {
@@ -22,6 +22,10 @@ export default function useOpenChangeAvatarActionSheet(user) {
   const guildId = user.guildId;
   const analyticsLocations = user.analyticsLocations;
   const isTryItOut = user.isTryItOut;
+  let flag = user.isUserProfileEditingRefresh;
+  if (flag === undefined) {
+    flag = false;
+  }
   setPendingAvatar = undefined;
   let avatar;
   let avatarDecoration;
@@ -36,7 +40,7 @@ export default function useOpenChangeAvatarActionSheet(user) {
   const pendingAvatar = tmp5.pendingAvatar;
   ({ pendingAvatarDecoration, setPendingAvatar } = tmp5);
   let obj2 = user(tmp2[4]);
-  const items = [showAnimatedAvatarUpsell];
+  const items = [flag];
   const items1 = [guildId, user.id];
   const stateFromStores = obj2.useStateFromStores(items, () => {
     let member = null;
@@ -68,10 +72,11 @@ export default function useOpenChangeAvatarActionSheet(user) {
   }
   const tmp9 = tmp(tmp2[5])({ isTryItOut, analyticsLocations, guildId });
   handleUploadAvatarSelect = tmp9;
-  const items2 = [user, guildId, analyticsLocations, pendingAvatar, avatar, setPendingAvatar, tmp9, tmp4, avatarDecoration, isTryItOut];
+  const items2 = [user, guildId, analyticsLocations, pendingAvatar, avatar, setPendingAvatar, tmp9, tmp4, avatarDecoration, isTryItOut, flag];
   return isTryItOut.useCallback(() => {
     let currentAvatarDecoration;
     let editAvatarDecoration;
+    let isUserProfileEditingRefresh;
     let tmp3Result;
     const tmp2 = ActionSheetActionCreatorsDefault;
     let openLazy = tmp2.openLazy;
@@ -101,11 +106,11 @@ export default function useOpenChangeAvatarActionSheet(user) {
       analyticsLocations
     };
     editAvatarDecoration = undefined;
-    const tmp4 = asyncRequire(16901, dependencyMap.paths);
+    const tmp4 = asyncRequire(17016, dependencyMap.paths);
     if (!isTryItOut) {
       editAvatarDecoration = function editAvatarDecoration() {
         const obj = user(analyticsLocations[11]);
-        const obj2 = { user, guildId, currentAvatarDecoration, analyticsLocations };
+        const obj2 = { user, guildId, currentAvatarDecoration, analyticsLocations, isUserProfileEditingRefresh };
         const result = obj.openAvatarDecorationActionSheet(obj2);
       };
     }

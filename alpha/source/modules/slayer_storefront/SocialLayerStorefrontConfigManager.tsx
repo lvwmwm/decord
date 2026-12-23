@@ -1,11 +1,11 @@
-// Module ID: 16045
-// Function ID: 16046
+// Module ID: 16163
+// Function ID: 16164
 // Name: SocialLayerStorefrontConfigManager
-// Dependencies: [7687, 10507, 2]
+// Dependencies: [7783, 10621, 2]
 
-// Module 16045 (SocialLayerStorefrontConfigManager)
-import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10507 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
+// Module 16163 (SocialLayerStorefrontConfigManager)
+import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10621 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 import size from "module_2" /* 2 */;
 
 class SocialLayerStorefrontConfigManager extends AutomaticLifecycleManager {

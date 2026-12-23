@@ -1,13 +1,13 @@
-// Module ID: 7410
-// Function ID: 7411
+// Module ID: 7506
+// Function ID: 7507
 // Name: PhoneOrEmailInput
-// Dependencies: [32, 19, 21, 7411, 7412, 1114, 7037, 2]
+// Dependencies: [32, 19, 21, 7507, 7508, 1114, 7133, 2]
 // Exports: default
 
-// Module 7410 (PhoneOrEmailInput)
+// Module 7506 (PhoneOrEmailInput)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7411 */;
+import PhoneOrEmailUtils from "PhoneOrEmailUtils" /* 7507 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

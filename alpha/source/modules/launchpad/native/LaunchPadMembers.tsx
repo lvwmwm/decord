@@ -1,17 +1,17 @@
-// Module ID: 20253
-// Function ID: 20254
+// Module ID: 20372
+// Function ID: 20373
 // Name: LaunchPadMembers
-// Dependencies: [19, 17, 5151, 5203, 21, 5299, 563, 13532, 19884, 12509, 5827, 1114, 2]
+// Dependencies: [19, 17, 5248, 5300, 21, 5396, 563, 13649, 20006, 12623, 5923, 1114, 2]
 
-// Module 20253 (LaunchPadMembers)
+// Module 20372 (LaunchPadMembers)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import intl2 from "intl" /* 1114 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
-import createStyles from "createStyles" /* 5299 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let channel, currentlySelectedChannelId;
@@ -57,7 +57,7 @@ const memoResult = react.memo(function LaunchPadMembers() {
     tmp8 = <View style={tmp.wrapper}>{null}</View>;
   } else {
     ({ style: tmp.emptyText, variant: "body-md/semibold", children: intl.string(intl2.t["+7wtJq"]) });
-    const Text = tmp2(5827).Text;
+    const Text = tmp2(5923).Text;
     intl = tmp2(1114).intl;
     tmp8 = <View style={tmp.emptyWrapper}>{null}</View>;
   }

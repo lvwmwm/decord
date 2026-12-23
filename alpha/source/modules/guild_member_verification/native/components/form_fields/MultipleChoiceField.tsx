@@ -1,17 +1,17 @@
-// Module ID: 7525
-// Function ID: 7526
+// Module ID: 7621
+// Function ID: 7622
 // Name: MultipleChoiceField
-// Dependencies: [19, 17, 1082, 21, 5299, 5912, 575, 5827, 7013, 7016, 2]
+// Dependencies: [19, 17, 1082, 21, 5396, 6008, 575, 5923, 7109, 7112, 2]
 // Exports: default
 
-// Module 7525 (MultipleChoiceField)
+// Module 7621 (MultipleChoiceField)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
-import TextStyles from "TextStyles" /* 5912 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import TextStyles from "TextStyles" /* 6008 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

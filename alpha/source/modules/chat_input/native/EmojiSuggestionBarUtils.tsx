@@ -1,28 +1,28 @@
-// Module ID: 13730
-// Function ID: 13731
+// Module ID: 13847
+// Function ID: 13848
 // Name: EmojiSuggestionBarUtils
-// Dependencies: [32, 19, 5300, 1071, 21, 1189, 1661, 5838, 5332, 5853, 1714, 504, 7734, 7761, 13690, 13731, 13733, 11447, 10074, 2]
+// Dependencies: [32, 19, 5397, 1071, 21, 1189, 1662, 5934, 5429, 5949, 1715, 504, 7832, 7859, 13807, 13848, 13850, 11561, 10188, 2]
 // Exports: EmojiEntranceAnimation, getEmojiEntranceKey, getEmojiIdentity, sortEmojisForDisplay, useEmojiSuggestionBarState, useSuggestionBarHeight
 
-// Module 13730 (EmojiSuggestionBarUtils)
+// Module 13847 (EmojiSuggestionBarUtils)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import native2 from "native" /* 5332 */;
-import spring_spring from "spring/spring" /* 5838 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10074 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import native2 from "native" /* 5429 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10188 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap, set, set2, tmp2;
 
 let tmp;
-const _mod1714 = tmp(1714);
-const timing_timing = tmp(5853);
+const _mod1715 = tmp(1715);
+const timing_timing = tmp(5949);
 const UpsellTypes = Constants.UpsellTypes;
 const jsx = Fragment.jsx;
 let closure_8 = { focused: false, text: "", selectionStart: 0, selectionEnd: 0 };
@@ -102,8 +102,8 @@ export function EmojiEntranceAnimation(index) {
       num = 20 * index;
     }
     set = sharedValue.set;
-    const withDelay = _mod1661.withDelay;
-    _mod1661;
+    const withDelay = _mod1662.withDelay;
+    _mod1662;
     const obj = spring_spring;
     const result = set(withDelay(num, obj.withSpring(1, obj2)));
   }, items);
@@ -133,7 +133,7 @@ export function useSuggestionBarHeight(transitionState, cleanUp, arg2, onOccupie
   let closure_1 = cleanUp;
   dependencyMap = arg2;
   let closure_3 = onOccupiedHeightChange;
-  const obj = require("module_1661");
+  const obj = require("module_1662");
   const sharedValue = obj.useSharedValue(0);
   let items = [transitionState, sharedValue, cleanUp, arg2, onOccupiedHeightChange];
   const effect = sharedValue.useEffect(() => {
@@ -149,7 +149,7 @@ export function useSuggestionBarHeight(transitionState, cleanUp, arg2, onOccupie
       const items = [closure_12, , ];
       const withTiming = timing_timing.withTiming;
       const tmpResult = timing_timing;
-      items[1] = _mod1714.scheduleOnRN;
+      items[1] = _mod1715.scheduleOnRN;
       items[2] = cleanUp;
       let c0;
       let c1;
@@ -208,15 +208,15 @@ export function useEmojiSuggestionBarState(merged, MAX_SUGGESTIONS_LARGE, minUnl
   obj2 = chatInputRef(504);
   const items = [setDataImmediate];
   const stateFromStores = obj2.useStateFromStores(items, () => setDataImmediate.useReducedMotion);
-  let tmp5 = chatInputStateRef(7734);
-  analyticsLocations = tmp5(chatInputStateRef(7761).EMOJI_SUGGESTIONS).analyticsLocations;
-  const tmp6 = chatInputStateRef(13690)(tmp3, 16);
+  let tmp5 = chatInputStateRef(7832);
+  analyticsLocations = tmp5(chatInputStateRef(7859).EMOJI_SUGGESTIONS).analyticsLocations;
+  const tmp6 = chatInputStateRef(13807)(tmp3, 16);
   setData = tmp6.setData;
   setDataImmediate = tmp6.setDataImmediate;
   const items1 = [setData];
   const imperativeHandle = setData.useImperativeHandle(ref, () => ({ setData }), items1);
   let obj3 = { channel, text, selectionStart, selectionEnd, enabled: focused, maxCount: MAX_SUGGESTIONS_LARGE, minUnlockedEmojis };
-  const tmp8 = chatInputStateRef(13731);
+  const tmp8 = chatInputStateRef(13848);
   if (focused) {
     focused = !suppressed;
   }

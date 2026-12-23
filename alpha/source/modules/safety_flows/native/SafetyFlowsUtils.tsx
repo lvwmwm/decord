@@ -1,20 +1,20 @@
-// Module ID: 21304
-// Function ID: 21305
+// Module ID: 21425
+// Function ID: 21426
 // Name: SafetyFlowsUtils
-// Dependencies: [5, 19, 1391, 21299, 21300, 5875, 20746, 6018, 1114, 3298, 1508, 21303, 2]
+// Dependencies: [5, 19, 1392, 21420, 21421, 5971, 20866, 6114, 1114, 3361, 1509, 21424, 2]
 // Exports: getScreensForTaskType, useOnTaskComplete
 
-// Module 21304 (SafetyFlowsUtils)
+// Module 21425 (SafetyFlowsUtils)
 import intl2 from "intl" /* 1114 */;
-import _modDef3298 from "module_3298" /* 3298 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
-import constants from "constants" /* 20746 */;
-import types from "types" /* 21299 */;
-import SafetyFlowsActionCreators from "SafetyFlowsActionCreators" /* 21300 */;
+import _modDef3361 from "module_3361" /* 3361 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import constants from "constants" /* 20866 */;
+import types from "types" /* 21420 */;
+import SafetyFlowsActionCreators from "SafetyFlowsActionCreators" /* 21421 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let c2, closure_1, closure_2, data, navigation;
@@ -85,7 +85,7 @@ function navigateToScreenForTask(arr, task_type) {
   if (null == task_type) {
     obj = ModalActionCreatorsDefault;
     obj.popWithKey(constants.SAFETY_FLOWS_MODAL_KEY);
-    const obj2 = { text: intl.string(_modDef3298["/fHz9S"]), variant: "success" };
+    const obj2 = { text: intl.string(_modDef3361["/fHz9S"]), variant: "success" };
     const open = ToastActionCreatorsDefault.open;
     ToastActionCreatorsDefault;
     intl = intl2.intl;

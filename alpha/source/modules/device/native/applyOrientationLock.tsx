@@ -1,12 +1,12 @@
-// Module ID: 14894
-// Function ID: 14895
+// Module ID: 15011
+// Function ID: 15012
 // Name: applyOrientationLock
-// Dependencies: [10007, 9056, 2]
+// Dependencies: [10121, 9170, 2]
 // Exports: applyOrientationLock, releaseOrientationLock, restoreDefaultOrientationLock
 
-// Module 14894 (applyOrientationLock)
-import DeviceOrientation from "DeviceOrientation" /* 9056 */;
-import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 10007 */;
+// Module 15011 (applyOrientationLock)
+import DeviceOrientation from "DeviceOrientation" /* 9170 */;
+import isOrientationLockSupportedDefault from "isOrientationLockSupported" /* 10121 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/device/native/applyOrientationLock.tsx");

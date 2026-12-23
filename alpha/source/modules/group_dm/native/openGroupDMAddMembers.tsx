@@ -1,17 +1,17 @@
-// Module ID: 12522
-// Function ID: 12523
+// Module ID: 12636
+// Function ID: 12637
 // Name: openGroupDMAddMembers
-// Dependencies: [5151, 1391, 12523, 12524, 12528, 12529, 6017, 5444, 2]
+// Dependencies: [5248, 1392, 12637, 12638, 12642, 12643, 6113, 5541, 2]
 // Exports: default, showGroupDMAddMembersRoadblock
 
-// Module 12522 (openGroupDMAddMembers)
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5444 */;
-import ToastUtils from "ToastUtils" /* 6017 */;
-import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12523 */;
-import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12524 */;
-import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12529 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import UserStore from "UserStore" /* 1391 */;
+// Module 12636 (openGroupDMAddMembers)
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5541 */;
+import ToastUtils from "ToastUtils" /* 6113 */;
+import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12637 */;
+import getGroupDMRecipientLimitDefault from "getGroupDMRecipientLimit" /* 12638 */;
+import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12643 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 function getGroupDMAddMembersAction(id, CHANNEL_TEXT_AREA) {
@@ -36,7 +36,7 @@ function getGroupDMAddMembersAction(id, CHANNEL_TEXT_AREA) {
       }
       const obj = { memberCount: num + 1, recipientLimit: getGroupDMRecipientLimitDefault(), audience: getGroupDMNitroAudience(premiumType, flag), showUpsell: tmp5Result.getConfig(obj2).enabled };
       premiumType = undefined;
-      getGroupDMNitroAudience = tmp2(12523).getGroupDMNitroAudience;
+      getGroupDMNitroAudience = tmp2(12637).getGroupDMNitroAudience;
       GroupDMNitroUpsellModel;
       const tmp5 = importDefault;
       if (currentUser != null) {
@@ -50,7 +50,7 @@ function getGroupDMAddMembersAction(id, CHANNEL_TEXT_AREA) {
         flag = false;
       }
       obj2 = { location: CHANNEL_TEXT_AREA };
-      tmp5Result = tmp5(12528);
+      tmp5Result = tmp5(12642);
       return getGroupDMAddMembersEntryAction(obj);
     }
   }

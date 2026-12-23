@@ -1,14 +1,14 @@
-// Module ID: 18923
-// Function ID: 18924
+// Module ID: 19041
+// Function ID: 19042
 // Name: useWaterwheelsDiscoverGameMetadata
-// Dependencies: [5, 32, 19, 2148, 9457, 2]
+// Dependencies: [5, 32, 19, 2149, 9571, 2]
 // Exports: default
 
-// Module 18923 (useWaterwheelsDiscoverGameMetadata)
+// Module 19041 (useWaterwheelsDiscoverGameMetadata)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GameStore from "GameStore" /* 2148 */;
+import GameStore from "GameStore" /* 2149 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, set;

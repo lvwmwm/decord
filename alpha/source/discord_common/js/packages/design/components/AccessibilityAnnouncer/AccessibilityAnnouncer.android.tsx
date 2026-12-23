@@ -1,11 +1,11 @@
-// Module ID: 5308
-// Function ID: 5309
+// Module ID: 5405
+// Function ID: 5406
 // Name: AccessibilityAnnouncer
-// Dependencies: [17, 5309, 2]
+// Dependencies: [17, 5406, 2]
 
-// Module 5308 (AccessibilityAnnouncer)
+// Module 5405 (AccessibilityAnnouncer)
 import react_native from "react-native" /* 17 */;
-import AccessibilityAnnouncerLiveRegion from "AccessibilityAnnouncerLiveRegion" /* 5309 */;
+import AccessibilityAnnouncerLiveRegion from "AccessibilityAnnouncerLiveRegion" /* 5406 */;
 import size from "module_2" /* 2 */;
 
 const AccessibilityInfo = react_native.AccessibilityInfo;

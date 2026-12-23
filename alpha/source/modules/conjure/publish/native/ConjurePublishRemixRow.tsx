@@ -1,15 +1,15 @@
-// Module ID: 19439
-// Function ID: 19440
+// Module ID: 19554
+// Function ID: 19555
 // Name: ConjurePublishRemixRow
-// Dependencies: [19, 21, 7015, 7779, 1114, 4434, 2]
+// Dependencies: [19, 21, 7111, 7877, 1114, 4497, 2]
 // Exports: default
 
-// Module 19439 (ConjurePublishRemixRow)
+// Module 19554 (ConjurePublishRemixRow)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import TableRowGroup2 from "TableRowGroup" /* 7015 */;
-import TableSwitchRow2 from "TableSwitchRow" /* 7779 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import TableRowGroup2 from "TableRowGroup" /* 7111 */;
+import TableSwitchRow2 from "TableSwitchRow" /* 7877 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -36,7 +36,7 @@ export default function ConjurePublishRemixRow(arg0) {
     const TableSwitchRow = TableSwitchRow2.TableSwitchRow;
     const intl = intl3.intl;
     const string = intl.string;
-    const tmp7 = _modDef4434;
+    const tmp7 = _modDef4497;
     const tmp4 = require;
     if (addingToServer) {
       ZwhEmP = tmp7.ZcoUCJ;
@@ -62,7 +62,7 @@ export default function ConjurePublishRemixRow(arg0) {
     stringResult = undefined;
     if (!addingToServer) {
       const intl2 = tmp4(1114).intl;
-      stringResult = intl2.string(tmp8(4434).llZUpk);
+      stringResult = intl2.string(tmp8(4497).llZUpk);
     }
     let str = "public";
     tmp10 = !canChange;

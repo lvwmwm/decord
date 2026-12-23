@@ -1,17 +1,17 @@
-// Module ID: 14881
-// Function ID: 14882
+// Module ID: 14998
+// Function ID: 14999
 // Name: QuestDockRewardTile
-// Dependencies: [32, 19, 17, 5300, 21, 5299, 575, 1382, 504, 9928, 9026, 6023, 2]
+// Dependencies: [32, 19, 17, 5397, 21, 5396, 575, 1383, 504, 10042, 9140, 6119, 2]
 
-// Module 14881 (QuestDockRewardTile)
+// Module 14998 (QuestDockRewardTile)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AssetUtils from "AssetUtils" /* 9928 */;
+import AssetUtils from "AssetUtils" /* 10042 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
-import createStyles from "createStyles" /* 5299 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;

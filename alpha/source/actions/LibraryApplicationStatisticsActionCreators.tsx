@@ -1,15 +1,15 @@
-// Module ID: 16237
-// Function ID: 16238
+// Module ID: 16361
+// Function ID: 16362
 // Name: LibraryApplicationStatisticsActionCreators
-// Dependencies: [5, 16236, 1071, 1088, 1288, 572, 2]
+// Dependencies: [5, 16360, 1071, 1088, 1289, 572, 2]
 // Exports: fetchActivityStatistics
 
-// Module 16237 (LibraryApplicationStatisticsActionCreators)
+// Module 16361 (LibraryApplicationStatisticsActionCreators)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import LibraryApplicationStatisticsStore from "LibraryApplicationStatisticsStore" /* 16236 */;
+import LibraryApplicationStatisticsStore from "LibraryApplicationStatisticsStore" /* 16360 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2, lastFetched;

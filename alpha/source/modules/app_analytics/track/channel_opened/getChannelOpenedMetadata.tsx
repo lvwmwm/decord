@@ -1,21 +1,21 @@
-// Module ID: 8365
-// Function ID: 8366
+// Module ID: 8463
+// Function ID: 8464
 // Name: getChannelOpenedMetadata
-// Dependencies: [5151, 5163, 5231, 5478, 6167, 1391, 1071, 5157, 5687, 1088, 8366, 8367, 2]
+// Dependencies: [5248, 5260, 5328, 5575, 6263, 1392, 1071, 5254, 5783, 1088, 8464, 8465, 2]
 // Exports: getChannelOpenedMetadata
 
-// Module 8365 (getChannelOpenedMetadata)
+// Module 8463 (getChannelOpenedMetadata)
 import DurationsDefault from "Durations" /* 1088 */;
-import ChannelConstants from "ChannelConstants" /* 5157 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5687 */;
-import notificationSettingsPresetUtils from "notificationSettingsPresetUtils" /* 8366 */;
-import hasPendingMemberAction from "hasPendingMemberAction" /* 8367 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import ReadStateStore from "ReadStateStore" /* 5478 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
-import UserStore from "UserStore" /* 1391 */;
+import ChannelConstants from "ChannelConstants" /* 5254 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5783 */;
+import notificationSettingsPresetUtils from "notificationSettingsPresetUtils" /* 8464 */;
+import hasPendingMemberAction from "hasPendingMemberAction" /* 8465 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import ReadStateStore from "ReadStateStore" /* 5575 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

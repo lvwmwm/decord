@@ -1,38 +1,38 @@
-// Module ID: 15215
-// Function ID: 15216
+// Module ID: 15331
+// Function ID: 15332
 // Name: GuildScheduledEventEmbed
-// Dependencies: [5, 32, 17, 5938, 5169, 5151, 5163, 5241, 1391, 13307, 5156, 5939, 6791, 8518, 8520, 9342, 9226, 9223, 9352, 1114, 8523, 10834, 8492, 575, 15216, 9237, 5924, 9338, 9351, 15217, 9235, 5172, 9238, 9239, 2]
+// Dependencies: [5, 32, 17, 6034, 5266, 5248, 5260, 5338, 1392, 13424, 5253, 6035, 6887, 8616, 8618, 9456, 9340, 9337, 9466, 1114, 8621, 10947, 8590, 575, 15332, 9351, 6020, 9452, 9465, 15333, 9349, 5269, 9352, 9353, 2]
 // Exports: createGuildScheduledEventInviteEmbed, createGuildScheduledEventLinkEmbed
 
-// Module 15215 (GuildScheduledEventEmbed)
+// Module 15331 (GuildScheduledEventEmbed)
 import react_native from "react-native" /* 17 */;
 import intl5 from "intl" /* 1114 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5156 */;
-import GuildRecord from "GuildRecord" /* 5169 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5172 */;
-import useChannelName from "useChannelName" /* 5924 */;
-import Constants from "Constants" /* 5939 */;
-import react_native2 from "react-native" /* 8492 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8518 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8520 */;
-import ScheduleUtils from "ScheduleUtils" /* 9223 */;
-import useEventSchedule from "useEventSchedule" /* 9226 */;
-import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9235 */;
-import EntityUtils from "EntityUtils" /* 9237 */;
-import GuildEventUtils from "GuildEventUtils" /* 9338 */;
-import useCanInviteForGuildEvent from "useCanInviteForGuildEvent" /* 9342 */;
-import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9351 */;
-import GuildScheduledEventHeaderUtils from "GuildScheduledEventHeaderUtils" /* 9352 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 13307 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15217 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5253 */;
+import GuildRecord from "GuildRecord" /* 5266 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5269 */;
+import useChannelName from "useChannelName" /* 6020 */;
+import Constants from "Constants" /* 6035 */;
+import react_native2 from "react-native" /* 8590 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8616 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8618 */;
+import ScheduleUtils from "ScheduleUtils" /* 9337 */;
+import useEventSchedule from "useEventSchedule" /* 9340 */;
+import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9349 */;
+import EntityUtils from "EntityUtils" /* 9351 */;
+import GuildEventUtils from "GuildEventUtils" /* 9452 */;
+import useCanInviteForGuildEvent from "useCanInviteForGuildEvent" /* 9456 */;
+import GuildScheduledEventManagerDefault from "GuildScheduledEventManager" /* 9465 */;
+import GuildScheduledEventHeaderUtils from "GuildScheduledEventHeaderUtils" /* 9466 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 13424 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15333 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 5938 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
-import MarkupUtils from "MarkupUtils" /* 6791 */;
+import GuildScheduledEventStore_mod from "GuildScheduledEventStore" /* 6034 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
+import MarkupUtils from "MarkupUtils" /* 6887 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, closure_1, importDefault;
@@ -113,9 +113,9 @@ function createGuildScheduledEventEmbed(type) {
   const intl = tmp7(1114).intl;
   const stringResult = intl.string(intl5.t.DlcqlU);
   const tmp7Result12 = renderer_EmbedUtils;
-  const assetUriForEmbed1 = tmp7Result12.getAssetUriForEmbed(tmp(8523));
+  const assetUriForEmbed1 = tmp7Result12.getAssetUriForEmbed(tmp(8621));
   const tmp7Result13 = renderer_EmbedUtils;
-  const assetUriForEmbed2 = tmp7Result13.getAssetUriForEmbed(tmp(10834));
+  const assetUriForEmbed2 = tmp7Result13.getAssetUriForEmbed(tmp(10947));
   if (null != guild) {
     if (tmp9) {
       let stringResult1;
@@ -135,7 +135,7 @@ function createGuildScheduledEventEmbed(type) {
     } else if (result1) {
       acceptLabelActiveBackgroundColor = colors.backgroundColor;
       const tmp7Result14 = renderer_EmbedUtils;
-      assetUriForEmbed3 = tmp7Result14.getAssetUriForEmbed(tmp(15216));
+      assetUriForEmbed3 = tmp7Result14.getAssetUriForEmbed(tmp(15332));
       acceptLabelGreenColor = colors.acceptLabelDisabledTextColor;
       tmp22 = assetUriForEmbed2;
       stringResult2 = stringResult;
@@ -314,7 +314,7 @@ export function createGuildScheduledEventLinkEmbed(code, theme) {
   let obj = GuildScheduledEventStore;
   const guildScheduledEvent = GuildScheduledEventStore.getGuildScheduledEvent(tmp3);
   if (nextRecurrenceIdInEvent == null) {
-    let obj2 = first(9223);
+    let obj2 = first(9337);
     nextRecurrenceIdInEvent = obj2.getNextRecurrenceIdInEvent(guildScheduledEvent);
   }
   if (null != guildScheduledEvent) {
@@ -341,7 +341,7 @@ export function createGuildScheduledEventLinkEmbed(code, theme) {
       return tmp13(obj3);
     }
   }
-  let obj4 = first(9238);
+  let obj4 = first(9352);
   const guardGuildEventFetchResult = obj4.guardGuildEventFetch(first, tmp3, _asyncToGenerator(async function(arg0, value) {
     if (c3 === 2) {
       c3 = 3;

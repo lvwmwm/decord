@@ -1,25 +1,25 @@
-// Module ID: 9817
-// Function ID: 9818
+// Module ID: 9931
+// Function ID: 9932
 // Name: captureAdUserAction
-// Dependencies: [5, 9779, 1071, 6180, 9818, 9823, 9829, 9917, 1259, 1272, 1382, 9835, 9918, 9830, 9787, 9919, 2]
+// Dependencies: [5, 9893, 1071, 6276, 9932, 9937, 9943, 10031, 1259, 1273, 1383, 9949, 10032, 9944, 9901, 10033, 2]
 // Exports: captureAdUserAction
 
-// Module 9817 (captureAdUserAction)
+// Module 9931 (captureAdUserAction)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import AdCreativeType from "AdCreativeType" /* 6180 */;
-import getQuestLogger from "getQuestLogger" /* 9787 */;
-import AnalyticsActions from "AnalyticsActions" /* 9818 */;
-import QuestDataUtils from "QuestDataUtils" /* 9823 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9829 */;
-import AdDataUtils from "AdDataUtils" /* 9830 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9835 */;
-import QuestHomeSearchSession from "QuestHomeSearchSession" /* 9917 */;
-import BrandSafetyContext from "BrandSafetyContext" /* 9918 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9919 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import AdCreativeType from "AdCreativeType" /* 6276 */;
+import getQuestLogger from "getQuestLogger" /* 9901 */;
+import AnalyticsActions from "AnalyticsActions" /* 9932 */;
+import QuestDataUtils from "QuestDataUtils" /* 9937 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9943 */;
+import AdDataUtils from "AdDataUtils" /* 9944 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9949 */;
+import QuestHomeSearchSession from "QuestHomeSearchSession" /* 10031 */;
+import BrandSafetyContext from "BrandSafetyContext" /* 10032 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10033 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import QuestStore from "QuestStore" /* 9779 */;
+import QuestStore from "QuestStore" /* 9893 */;
 import size from "module_2" /* 2 */;
 
 let c2, c5, c7, c8, click_id;

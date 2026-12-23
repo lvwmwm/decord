@@ -1,21 +1,21 @@
-// Module ID: 19173
-// Function ID: 19174
+// Module ID: 19291
+// Function ID: 19292
 // Name: VoicePanelDockPTTFloatingContent
-// Dependencies: [19, 17, 12021, 21, 575, 5299, 16170, 6116, 1661, 5813, 5306, 13011, 2]
+// Dependencies: [19, 17, 12135, 21, 575, 5396, 16294, 6212, 1662, 5909, 5403, 13128, 2]
 // Exports: default
 
-// Module 19173 (VoicePanelDockPTTFloatingContent)
+// Module 19291 (VoicePanelDockPTTFloatingContent)
 import native from "native" /* 575 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import shared from "shared" /* 5306 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5813 */;
-import useThemeDefault from "useTheme" /* 6116 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12021 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 16170 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import shared from "shared" /* 5403 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5909 */;
+import useThemeDefault from "useTheme" /* 6212 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12135 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 16294 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const nativeDefault = native;
@@ -81,9 +81,9 @@ export default function VoicePanelDockPTTFloatingContent(arg0) {
   const tmp4Result = tmp4(native.Shadow.SHADOW_HIGH);
   const tmp7 = useThemeDefault();
   let items = [closure_10, anchor, progress, 76, , , , , ];
-  const useAnimatedStyle = _mod1661.useAnimatedStyle;
-  items[4] = _mod1661.interpolate;
-  items[5] = _mod1661.Extrapolation;
+  const useAnimatedStyle = _mod1662.useAnimatedStyle;
+  items[4] = _mod1662.interpolate;
+  items[5] = _mod1662.Extrapolation;
   items[6] = dragX;
   items[7] = dragY;
   items[8] = 0.5;
@@ -143,10 +143,10 @@ export default function VoicePanelDockPTTFloatingContent(arg0) {
   VoicePanelDockPTTFloatingContentTsx1.__initData = tmp9;
   const animatedStyle = useAnimatedStyle(VoicePanelDockPTTFloatingContentTsx1);
   let items2 = [closure_11, anchor, progress, 56, , , , , , ];
-  const useAnimatedStyle2 = tmp5(1661).useAnimatedStyle;
-  _mod1661;
-  items2[4] = _mod1661.interpolate;
-  items2[5] = _mod1661.Extrapolation;
+  const useAnimatedStyle2 = tmp5(1662).useAnimatedStyle;
+  _mod1662;
+  items2[4] = _mod1662.interpolate;
+  items2[5] = _mod1662.Extrapolation;
   items2[6] = dragX;
   items2[7] = closure_7;
   items2[8] = dragY;
@@ -216,7 +216,7 @@ export default function VoicePanelDockPTTFloatingContent(arg0) {
   const animatedStyle2 = useAnimatedStyle2(VoicePanelDockPTTFloatingContentTsx2);
   let obj2 = { style: items4, children: items5 };
   items4 = [tmp.indicator, animatedStyle];
-  View = tmp2(1661).View;
+  View = tmp2(1662).View;
   let str = "light";
   const tmp2Result = VisualEffectViewDefault;
   const tmp5Result2 = shared;
@@ -230,9 +230,9 @@ export default function VoicePanelDockPTTFloatingContent(arg0) {
   items6 = [metroRequire(View, obj2), ];
   const obj5 = { style: items7, children: hasOwnProperty(MicrophoneIcon, obj6) };
   items7 = [tmp.tile, { boxShadow: tmp4Result }, animatedStyle2];
-  const View2 = tmp2(1661).View;
+  const View2 = tmp2(1662).View;
   obj6 = { size: "md", color: nativeDefault.colors.CONTROL_OVERLAY_PRIMARY_TEXT_DEFAULT };
-  MicrophoneIcon = tmp5(13011).MicrophoneIcon;
+  MicrophoneIcon = tmp5(13128).MicrophoneIcon;
   items6[1] = hasOwnProperty(View2, obj5);
   return metroRequire(View, obj);
 };

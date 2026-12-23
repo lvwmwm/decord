@@ -1,22 +1,22 @@
-// Module ID: 12741
-// Function ID: 12742
+// Module ID: 12856
+// Function ID: 12857
 // Name: ConjureShareAccess
-// Dependencies: [19, 17, 21, 5299, 575, 12742, 5736, 11019, 2127, 11019, 1114, 4434, 7015, 6924, 12747, 5826, 5827, 5841, 7768, 6017, 9090, 6936, 6032, 12751, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 12857, 5832, 11133, 2128, 11133, 1114, 4497, 7111, 7020, 12862, 5922, 5923, 5937, 7866, 6113, 9204, 7032, 6128, 12866, 2]
 // Exports: default
 
-// Module 12741 (ConjureShareAccess)
+// Module 12856 (ConjureShareAccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2127 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import ToastUtils from "ToastUtils" /* 6017 */;
-import ClipboardUtils from "ClipboardUtils" /* 7768 */;
-import showShareActionSheet from "showShareActionSheet" /* 9090 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 11019 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ToastUtils from "ToastUtils" /* 6113 */;
+import ClipboardUtils from "ClipboardUtils" /* 7866 */;
+import showShareActionSheet from "showShareActionSheet" /* 9204 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 11133 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -47,19 +47,19 @@ function PublicLinkRows(link) {
     const obj2 = { url: link };
     obj.showShareActionSheet(obj2, "ConjureShareAccess");
   }, items1);
-  let obj = { description: intl.string(_modDef4434.KLSEDd), hasIcons: true, children: items2 };
-  const TableRowGroup = link(7015).TableRowGroup;
+  let obj = { description: intl.string(_modDef4497.KLSEDd), hasIcons: true, children: items2 };
+  const TableRowGroup = link(7111).TableRowGroup;
   intl = link(1114).intl;
   let obj2 = { icon: closure_5(TableRowIcon, obj3), label: intl2.string(link(1114).t.WqhZss), subLabel: link, subLabelLineClamp: 1, disabled, onPress: callback };
-  const TableRow = link(6924).TableRow;
-  obj3 = { IconComponent: link(6032).LinkIcon };
-  TableRowIcon = link(6936).TableRowIcon;
+  const TableRow = link(7020).TableRow;
+  obj3 = { IconComponent: link(6128).LinkIcon };
+  TableRowIcon = link(7032).TableRowIcon;
   intl2 = link(1114).intl;
   items2 = [closure_5(TableRow, obj2), ];
   const obj4 = { icon: closure_5(TableRowIcon2, obj5), label: intl3.string(link(1114).t.RDE0Sc), disabled, onPress: callback1 };
-  const TableRow2 = link(6924).TableRow;
-  obj5 = { IconComponent: link(12751).ShareIcon };
-  TableRowIcon2 = link(6936).TableRowIcon;
+  const TableRow2 = link(7020).TableRow;
+  obj5 = { IconComponent: link(12866).ShareIcon };
+  TableRowIcon2 = link(7032).TableRowIcon;
   intl3 = link(1114).intl;
   items2[1] = closure_5(TableRow2, obj4);
   return closure_6(TableRowGroup, obj);
@@ -127,7 +127,7 @@ export default function ConjureShareAccess(sharing) {
         return ref.current(AUTO_DISMISS);
       }
     };
-    const tmp2 = asyncRequire(11019, dependencyMap.paths);
+    const tmp2 = asyncRequire(11133, dependencyMap.paths);
     openLazy(tmp2, ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, obj, "stack");
   }, items1);
   if (canChange) {

@@ -1,11 +1,11 @@
-// Module ID: 8648
-// Function ID: 8649
+// Module ID: 8746
+// Function ID: 8747
 // Name: CodeBlockLanguageUtils
-// Dependencies: [8649, 2]
+// Dependencies: [8747, 2]
 // Exports: resolveLanguage
 
-// Module 8648 (CodeBlockLanguageUtils)
-import CodeBlockLanguages from "CodeBlockLanguages" /* 8649 */;
+// Module 8746 (CodeBlockLanguageUtils)
+import CodeBlockLanguages from "CodeBlockLanguages" /* 8747 */;
 import size from "module_2" /* 2 */;
 
 let keys;
@@ -28,7 +28,7 @@ export function resolveLanguage(lang) {
         const tmp5 = CodeBlockLanguages.CODE_BLOCK_LANGUAGE_ALIASES[formatted];
         let tmp6;
         if (null != tmp5) {
-          const CODE_BLOCK_LANGUAGES2 = tmp3(8649).CODE_BLOCK_LANGUAGES;
+          const CODE_BLOCK_LANGUAGES2 = tmp3(8747).CODE_BLOCK_LANGUAGES;
           if (CODE_BLOCK_LANGUAGES2.has(tmp5)) {
             tmp6 = tmp5;
           }

@@ -1,24 +1,24 @@
-// Module ID: 17099
-// Function ID: 17100
+// Module ID: 17214
+// Function ID: 17215
 // Name: AgeNoticePromoSheet
-// Dependencies: [19, 5973, 1071, 5146, 21, 5299, 575, 5954, 17100, 5736, 17098, 8107, 5964, 2197, 8341, 1114, 3686, 10889, 6023, 17101, 6159, 5841, 2]
+// Dependencies: [19, 6069, 1071, 5243, 21, 5396, 575, 6050, 17215, 5832, 17213, 8205, 6060, 2198, 8439, 1114, 3749, 11002, 6119, 17216, 6255, 5937, 2]
 // Exports: default
 
-// Module 17099 (AgeNoticePromoSheet)
+// Module 17214 (AgeNoticePromoSheet)
 import nativeDefault from "native" /* 575 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import _modDef3686 from "module_3686" /* 3686 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5964 */;
-import AgeNoticeConstants from "AgeNoticeConstants" /* 5973 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8107 */;
-import openUserSettings from "openUserSettings" /* 8341 */;
-import openAgeNoticePromoSheet from "openAgeNoticePromoSheet" /* 17098 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
+import _modDef3749 from "module_3749" /* 3749 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6060 */;
+import AgeNoticeConstants from "AgeNoticeConstants" /* 6069 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8205 */;
+import openUserSettings from "openUserSettings" /* 8439 */;
+import openAgeNoticePromoSheet from "openAgeNoticePromoSheet" /* 17213 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;
@@ -50,9 +50,9 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   let dismissOnce;
   markAsDismissed = markAsDismissed.markAsDismissed;
   const tmp = closure_10();
-  let obj = dismissOnce(5954);
+  let obj = dismissOnce(6050);
   const isVerifiedTeen = obj.useIsVerifiedTeen();
-  let obj2 = dismissOnce(17100);
+  let obj2 = dismissOnce(17215);
   dismissOnce = obj2.useDismissOnce(markAsDismissed);
   const items = [dismissOnce];
   const items1 = [dismissOnce];
@@ -99,7 +99,7 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
   }, items4);
   const intl = dismissOnce(1114).intl;
   const string = intl.string;
-  const tmp13 = _modDef3686;
+  const tmp13 = _modDef3749;
   if (isVerifiedTeen) {
     obj3.text = string(tmp13["+7NlgO"]);
     obj3.onPress = callback3;
@@ -111,14 +111,14 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
     tmp14 = tmp12;
     tmp15 = obj3;
   }
-  const obj4 = { illustration: closure_8(tmp14Result, obj5), title: intl2.string(tmp14(3686).GdTVPF), description: formatResult, onDismiss: callback, actions: closure_9(ButtonGroup, obj8) };
-  const PromoSheet = tmp2(10889).PromoSheet;
-  obj5 = { source: tmp14(17101), style: tmp.illustration, resizeMode: "contain" };
-  tmp14Result = tmp14(6023);
+  const obj4 = { illustration: closure_8(tmp14Result, obj5), title: intl2.string(tmp14(3749).GdTVPF), description: formatResult, onDismiss: callback, actions: closure_9(ButtonGroup, obj8) };
+  const PromoSheet = tmp2(11002).PromoSheet;
+  obj5 = { source: tmp14(17216), style: tmp.illustration, resizeMode: "contain" };
+  tmp14Result = tmp14(6119);
   intl2 = tmp2(1114).intl;
   const intl3 = tmp2(1114).intl;
   const format = intl3.format;
-  const tmp14Result2 = tmp14(3686);
+  const tmp14Result2 = tmp14(3749);
   if (isVerifiedTeen) {
     const obj6 = { handleOnConfirmAgeHook: callback2 };
     formatResult = format(tmp14Result2["Ga2z/E"], obj6);
@@ -127,12 +127,12 @@ export default function AgeNoticePromoSheet(markAsDismissed) {
     formatResult = format(tmp14Result2.xuvWqy, obj7);
   }
   obj8 = { size: "lg", style: tmp.actions, children: items5 };
-  ButtonGroup = tmp2(6159).ButtonGroup;
+  ButtonGroup = tmp2(6255).ButtonGroup;
   items5 = [, ];
   const obj9 = { size: "lg", text: tmp15.text, onPress: tmp15.onPress };
-  items5[0] = closure_8(dismissOnce(5841).Button, obj9);
+  items5[0] = closure_8(dismissOnce(5937).Button, obj9);
   const obj10 = { size: "lg", variant: "secondary", text: intl4.string(dismissOnce(1114).t["NX+WJN"]), onPress: callback1 };
-  const Button = tmp2(5841).Button;
+  const Button = tmp2(5937).Button;
   intl4 = tmp2(1114).intl;
   items5[1] = closure_8(Button, obj10);
   return closure_8(PromoSheet, obj4);

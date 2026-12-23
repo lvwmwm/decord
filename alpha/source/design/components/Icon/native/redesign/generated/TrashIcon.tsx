@@ -1,14 +1,14 @@
-// Module ID: 6043
-// Function ID: 6044
+// Module ID: 6139
+// Function ID: 6140
 // Name: TrashIcon
-// Dependencies: [19, 21, 575, 6022, 6044, 2]
+// Dependencies: [19, 21, 575, 6118, 6140, 2]
 // Exports: TrashIcon
 
-// Module 6043 (TrashIcon)
+// Module 6139 (TrashIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 6044 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 6140 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

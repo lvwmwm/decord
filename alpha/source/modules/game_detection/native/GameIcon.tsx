@@ -1,20 +1,20 @@
-// Module ID: 7744
-// Function ID: 7745
+// Module ID: 7842
+// Function ID: 7843
 // Name: GameIcon
-// Dependencies: [19, 17, 1393, 21, 5299, 575, 7745, 7746, 7747, 2160, 7748, 6023, 2]
+// Dependencies: [19, 17, 1394, 21, 5396, 575, 7843, 7844, 7845, 2161, 7846, 6119, 2]
 
-// Module 7744 (GameIcon)
+// Module 7842 (GameIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import PremiumConstants from "PremiumConstants" /* 1393 */;
-import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2160 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7745 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 7746 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 7747 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 7748 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2161 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7843 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 7844 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 7845 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 7846 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj;

@@ -1,23 +1,23 @@
-// Module ID: 13365
-// Function ID: 13366
+// Module ID: 13482
+// Function ID: 13483
 // Name: useChatInputMaxHeight
-// Dependencies: [32, 19, 1504, 13331, 1634, 1661, 2029, 6771, 5895, 1502, 13366, 13367, 13368, 5853, 6763, 2]
+// Dependencies: [32, 19, 1505, 13448, 1635, 1662, 2030, 6867, 5991, 1503, 13483, 13484, 13485, 5949, 6859, 2]
 // Exports: default, getChatInputHeightAnimationTiming, getChatInputHeightAnimationTimingWorklet, getChatInputMaxHeightWorklet, getChatInputMinHeight
 
-// Module 13365 (useChatInputMaxHeight)
-import KeyboardTypes from "KeyboardTypes" /* 1634 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import useSystemKeyboardHeight from "useSystemKeyboardHeight" /* 2029 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import useKeyboardType from "useKeyboardType" /* 5895 */;
-import timingPresets from "timingPresets" /* 6763 */;
-import useCustomKeyboardHeight from "useCustomKeyboardHeight" /* 6771 */;
-import ChatInputConstants from "ChatInputConstants" /* 13331 */;
-import useKeyboardStateSharedValue from "useKeyboardStateSharedValue" /* 13366 */;
-import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 13367 */;
+// Module 13482 (useChatInputMaxHeight)
+import KeyboardTypes from "KeyboardTypes" /* 1635 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import useSystemKeyboardHeight from "useSystemKeyboardHeight" /* 2030 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import useKeyboardType from "useKeyboardType" /* 5991 */;
+import timingPresets from "timingPresets" /* 6859 */;
+import useCustomKeyboardHeight from "useCustomKeyboardHeight" /* 6867 */;
+import ChatInputConstants from "ChatInputConstants" /* 13448 */;
+import useKeyboardStateSharedValue from "useKeyboardStateSharedValue" /* 13483 */;
+import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 13484 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1504 */;
+import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1505 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
@@ -32,7 +32,7 @@ let tmp6;
 let tmp7;
 let tmp8;
 let tmp9;
-const useWindowDimensions = tmp(1502);
+const useWindowDimensions = tmp(1503);
 function getChatInputMaxHeight() {
   const obj = useSystemKeyboardHeight;
   let systemKeyboardHeight = obj.getSystemKeyboardHeight();
@@ -48,7 +48,7 @@ function getChatInputMaxHeight() {
 }
 const CHAT_INPUT_PILL_CONTENT_SIZE = ChatInputConstants.CHAT_INPUT_PILL_CONTENT_SIZE;
 const SYSTEM = KeyboardTypes.KeyboardTypes.SYSTEM;
-const linear = _mod1661.Easing.linear;
+const linear = _mod1662.Easing.linear;
 let items = [{ code: "(function getChatInputMaxHeightWorklet_useChatInputMaxHeightTsx1(){let[getKeyboardStateWorklet,KEYBOARD_TYPE_SYSTEM,getWindowDimensionsWorklet,MAX_HEIGHT,MIN_HEIGHT]=this.__closure;const{keyboardHeight:keyboardHeightSystem,customKeyboardHeight:customKeyboardHeight,keyboardType:keyboardType}=getKeyboardStateWorklet();const keyboardHeight=keyboardType!==KEYBOARD_TYPE_SYSTEM?customKeyboardHeight:keyboardHeightSystem;const window=getWindowDimensionsWorklet({ignoreKeyboard:true});const windowHeightNoKeyboard=window.height-keyboardHeight;return Math.min(MAX_HEIGHT,Math.max(MIN_HEIGHT*2,windowHeightNoKeyboard-MAX_HEIGHT));})" }, useKeyboardStateSharedValue.getKeyboardStateWorklet, SYSTEM, useWindowDimensionsSharedValue.getWindowDimensionsWorklet, 200, CHAT_INPUT_PILL_CONTENT_SIZE];
 let c4;
 [tmp2, tmp3, tmp4, tmp5, tmp6, tmp7] = items;

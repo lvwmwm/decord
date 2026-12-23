@@ -1,16 +1,16 @@
-// Module ID: 10708
-// Function ID: 10709
+// Module ID: 10821
+// Function ID: 10822
 // Name: AcceptFriendRequestModalActionCreators
-// Dependencies: [10709, 1071, 21, 1259, 5735, 10710, 2127, 2]
+// Dependencies: [10822, 1071, 21, 1259, 5831, 10823, 2128, 2]
 // Exports: openAcceptFriendRequestConfirmModal
 
-// Module 10708 (AcceptFriendRequestModalActionCreators)
+// Module 10821 (AcceptFriendRequestModalActionCreators)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import asyncRequire from "asyncRequire" /* 2127 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5735 */;
-import Constants2 from "Constants" /* 10709 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5831 */;
+import Constants2 from "Constants" /* 10822 */;
 import size from "module_2" /* 2 */;
 
 const type = Constants2.ACCEPT_FRIEND_REQUEST_CONFIRMATION_MODAL_ID;
@@ -27,7 +27,7 @@ export function openAcceptFriendRequestConfirmModal(arg0) {
   const obj4 = {
     importer() {
       let onConfirm;
-      const promise = asyncRequire(10710, dependencyMap.paths);
+      const promise = asyncRequire(10823, dependencyMap.paths);
       return promise.then((result) => {
         let closure_0 = result.default;
         return (arg0) => {

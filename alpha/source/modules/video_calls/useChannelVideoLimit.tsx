@@ -1,13 +1,13 @@
-// Module ID: 9385
-// Function ID: 9386
+// Module ID: 9499
+// Function ID: 9500
 // Name: useChannelVideoLimit
-// Dependencies: [5163, 5496, 1071, 504, 2]
+// Dependencies: [5260, 5593, 1071, 504, 2]
 // Exports: default, getChannelVideoLimit
 
-// Module 9385 (useChannelVideoLimit)
+// Module 9499 (useChannelVideoLimit)
 import Constants from "Constants" /* 1071 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5496 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5593 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// Module ID: 21335
-// Function ID: 21336
+// Module ID: 21456
+// Function ID: 21457
 // Name: ManagerRegistryShared
 // Dependencies: [572, 2]
 // Exports: initialize
 
-// Module 21335 (ManagerRegistryShared)
+// Module 21456 (ManagerRegistryShared)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

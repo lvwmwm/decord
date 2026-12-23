@@ -1,11 +1,11 @@
-// Module ID: 20331
-// Function ID: 20332
+// Module ID: 20450
+// Function ID: 20451
 // Name: PanelSizeUtils
-// Dependencies: [11997, 2]
+// Dependencies: [12111, 2]
 // Exports: getMaxPanelWidth, getPanelX
 
-// Module 20331 (PanelSizeUtils)
-import VoicePanelConstants from "VoicePanelConstants" /* 11997 */;
+// Module 20450 (PanelSizeUtils)
+import VoicePanelConstants from "VoicePanelConstants" /* 12111 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;

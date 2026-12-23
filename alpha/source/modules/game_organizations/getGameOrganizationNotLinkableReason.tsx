@@ -1,11 +1,11 @@
-// Module ID: 21001
-// Function ID: 21002
+// Module ID: 21122
+// Function ID: 21123
 // Name: getGameOrganizationNotLinkableReason
-// Dependencies: [2708, 2]
+// Dependencies: [2771, 2]
 // Exports: default
 
-// Module 21001 (getGameOrganizationNotLinkableReason)
-import _modDef2708 from "module_2708" /* 2708 */;
+// Module 21122 (getGameOrganizationNotLinkableReason)
+import _modDef2771 from "module_2771" /* 2771 */;
 import size from "module_2" /* 2 */;
 
 let canLink, set;
@@ -14,9 +14,9 @@ const result = size.fileFinishedImporting("modules/game_organizations/getGameOrg
 
 export default function getGameOrganizationNotLinkableReason(guildId) {
   if (null != guildId.guildId) {
-    return _modDef2708.fxZSL6;
+    return _modDef2771.fxZSL6;
   } else if (guildId.userIsBlockedFromLink) {
-    return _modDef2708["0kSKEH"];
+    return _modDef2771["0kSKEH"];
   } else {
     const _Set = Set;
     const self = this;
@@ -28,7 +28,7 @@ export default function getGameOrganizationNotLinkableReason(guildId) {
       canLink = canLink.canLink && set.has(canLink.id);
       return canLink;
     })) {
-      kIqT8Y = _modDef2708.kIqT8Y;
+      kIqT8Y = _modDef2771.kIqT8Y;
     }
     return kIqT8Y;
   }

@@ -1,12 +1,12 @@
-// Module ID: 11089
-// Function ID: 11090
+// Module ID: 11203
+// Function ID: 11204
 // Name: SendMessageOptionsStore
-// Dependencies: [5304, 504, 572, 2]
+// Dependencies: [5401, 504, 572, 2]
 
-// Module 11089 (SendMessageOptionsStore)
+// Module 11203 (SendMessageOptionsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MessageConstants from "MessageConstants" /* 5304 */;
+import MessageConstants from "MessageConstants" /* 5401 */;
 import size from "module_2" /* 2 */;
 
 const MessageSendLocation = MessageConstants.MessageSendLocation;

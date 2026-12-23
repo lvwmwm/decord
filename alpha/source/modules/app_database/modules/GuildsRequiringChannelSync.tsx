@@ -1,24 +1,24 @@
-// Module ID: 9893
-// Function ID: 9894
+// Module ID: 10007
+// Function ID: 10008
 // Name: GuildsRequiringChannelSync
-// Dependencies: [5154, 502, 5151, 5212, 5206, 5163, 5231, 1071, 5157, 1082, 1083, 3, 5178, 5222, 1272, 1259, 1409, 2]
+// Dependencies: [5251, 502, 5248, 5309, 5303, 5260, 5328, 1071, 5254, 1082, 1083, 3, 5275, 5319, 1273, 1259, 1410, 2]
 
-// Module 9893 (GuildsRequiringChannelSync)
+// Module 10007 (GuildsRequiringChannelSync)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants2 from "Constants" /* 1082 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import v1 from "v1" /* 1272 */;
-import FlagUtils from "FlagUtils" /* 1409 */;
-import ChannelConstants from "ChannelConstants" /* 5157 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5178 */;
-import PremiumRoleUtils from "PremiumRoleUtils" /* 5222 */;
-import ChannelRecord from "ChannelRecord" /* 5154 */;
+import v1 from "v1" /* 1273 */;
+import FlagUtils from "FlagUtils" /* 1410 */;
+import ChannelConstants from "ChannelConstants" /* 5254 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5275 */;
+import PremiumRoleUtils from "PremiumRoleUtils" /* 5319 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
@@ -120,7 +120,7 @@ class GuildsRequiringChannelSync {
       let obj3 = PremiumRoleUtils;
       let isSubscriptionRoleResult1 = obj3.isSubscriptionRole(tmp17);
       if (isSubscriptionRoleResult1) {
-        let tmp6Result = tmp6(5222);
+        let tmp6Result = tmp6(5319);
         isSubscriptionRoleResult1 = tmp6Result.isSubscriptionRoleAvailableForPurchase(tmp17);
       }
       if (!isSubscriptionRoleResult) {

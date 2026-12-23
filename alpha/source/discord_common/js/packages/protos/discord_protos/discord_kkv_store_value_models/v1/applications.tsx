@@ -1,9 +1,9 @@
-// Module ID: 7977
-// Function ID: 7978
+// Module ID: 8075
+// Function ID: 8076
 // Name: applications
 // Dependencies: [32, 1199, 1228, 2]
 
-// Module 7977 (applications)
+// Module 8075 (applications)
 import _mod1199 from "module_1199" /* 1199 */;
 import timestamp from "timestamp" /* 1228 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

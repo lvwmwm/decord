@@ -1,15 +1,15 @@
-// Module ID: 13548
-// Function ID: 13549
+// Module ID: 13665
+// Function ID: 13666
 // Name: PollUploadAttachmentActionCreators
-// Dependencies: [5, 8349, 8531, 13549, 8929, 6648, 6636, 6637, 10065, 2]
+// Dependencies: [5, 8447, 8629, 13666, 9043, 6744, 6732, 6733, 10179, 2]
 // Exports: handlePollGifAttachmentAdd, handlePollMediaAttachmentAdd, removeAllPollUploadAttachments, removePollUploadAttachment
 
-// Module 13548 (PollUploadAttachmentActionCreators)
-import DraftStore from "DraftStore" /* 8349 */;
-import PollsConstants from "PollsConstants" /* 8531 */;
-import FileManagerUtils from "FileManagerUtils" /* 8929 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10065 */;
-import PollAttachmentUtils from "PollAttachmentUtils" /* 13549 */;
+// Module 13665 (PollUploadAttachmentActionCreators)
+import DraftStore from "DraftStore" /* 8447 */;
+import PollsConstants from "PollsConstants" /* 8629 */;
+import FileManagerUtils from "FileManagerUtils" /* 9043 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10179 */;
+import PollAttachmentUtils from "PollAttachmentUtils" /* 13666 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

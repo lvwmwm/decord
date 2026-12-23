@@ -1,20 +1,20 @@
-// Module ID: 16297
-// Function ID: 16298
+// Module ID: 16420
+// Function ID: 16421
 // Name: UserProfilePrivateBanner
-// Dependencies: [19, 17, 7786, 21, 5299, 575, 1089, 6887, 5827, 1114, 2]
+// Dependencies: [19, 17, 7884, 21, 5396, 575, 1089, 6983, 5923, 1114, 2]
 // Exports: default
 
-// Module 16297 (UserProfilePrivateBanner)
+// Module 16420 (UserProfilePrivateBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import LockIcon2 from "LockIcon" /* 6887 */;
-import Constants from "Constants" /* 7786 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import LockIcon2 from "LockIcon" /* 6983 */;
+import Constants from "Constants" /* 7884 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

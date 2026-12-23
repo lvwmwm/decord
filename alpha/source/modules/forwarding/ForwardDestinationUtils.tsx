@@ -1,22 +1,22 @@
-// Module ID: 9122
-// Function ID: 9123
+// Module ID: 9236
+// Function ID: 9237
 // Name: ForwardDestinationUtils
-// Dependencies: [19, 6226, 5154, 5151, 5231, 5241, 1391, 1071, 9105, 1258, 504, 1092, 6622, 2125, 5970, 5954, 5967, 5966, 9123, 1114, 6620, 9124, 5499, 5924, 2]
+// Dependencies: [19, 6322, 5251, 5248, 5328, 5338, 1392, 1071, 9219, 1258, 504, 1092, 6718, 2126, 6066, 6050, 6063, 6062, 9237, 1114, 6716, 9238, 5596, 6020, 2]
 // Exports: getDestinationIsUnavailable, isRatelimitedInChannel, useDestinationNamesWithSlowmode, useSelectedDestinationChannel, useSelectedDestinationNames
 
-// Module 9122 (ForwardDestinationUtils)
+// Module 9236 (ForwardDestinationUtils)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import StickersUtils from "StickersUtils" /* 6622 */;
-import ForwardAgeRestrictedDestinationsExperimentDefault from "ForwardAgeRestrictedDestinationsExperiment" /* 9123 */;
-import SlowmodeUtils from "SlowmodeUtils" /* 9124 */;
+import StickersUtils from "StickersUtils" /* 6718 */;
+import ForwardAgeRestrictedDestinationsExperimentDefault from "ForwardAgeRestrictedDestinationsExperiment" /* 9237 */;
+import SlowmodeUtils from "SlowmodeUtils" /* 9238 */;
 import react from "react" /* 19 */;
-import StickersStore from "StickersStore" /* 6226 */;
-import ChannelRecord from "ChannelRecord" /* 5154 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
+import StickersStore from "StickersStore" /* 6322 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ const result = size.fileFinishedImporting("modules/forwarding/ForwardDestination
 
 export function useSelectedDestinationChannel(selectedDestinations) {
   let found;
-  const mapped = selectedDestinations.map(found(9105).getChannelIdFromDestinationId);
+  const mapped = selectedDestinations.map(found(9219).getChannelIdFromDestinationId);
   found = mapped.find(found(1258).isNotNullish);
   let obj = found(504);
   const items = [ChannelStore];
@@ -101,7 +101,7 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
           let needsAgeVerificationResult = tmp13Result9.needsAgeVerification();
           if (needsAgeVerificationResult) {
             const tmp13Result10 = require("RegionalFeatureConfigUtils");
-            needsAgeVerificationResult = tmp13Result10.isFeatureAgeGated(tmp13(5966).AgeGatedFeature.AGE_GATED_SPACES);
+            needsAgeVerificationResult = tmp13Result10.isFeatureAgeGated(tmp13(6062).AgeGatedFeature.AGE_GATED_SPACES);
           }
           let disableAgeRestrictedDestinations = !(false !== nsfwAllowed && !needsAgeVerificationResult);
           if (disableAgeRestrictedDestinations) {

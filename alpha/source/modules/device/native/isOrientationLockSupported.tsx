@@ -1,12 +1,12 @@
-// Module ID: 10007
-// Function ID: 10008
+// Module ID: 10121
+// Function ID: 10122
 // Name: isOrientationLockSupported
-// Dependencies: [5256, 1633, 2]
+// Dependencies: [5353, 1634, 2]
 // Exports: default
 
-// Module 10007 (isOrientationLockSupported)
-import MetaQuestUtils from "MetaQuestUtils" /* 1633 */;
-import DeviceUtils from "DeviceUtils" /* 5256 */;
+// Module 10121 (isOrientationLockSupported)
+import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
+import DeviceUtils from "DeviceUtils" /* 5353 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/device/native/isOrientationLockSupported.tsx");

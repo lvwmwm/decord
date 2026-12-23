@@ -1,23 +1,23 @@
-// Module ID: 17053
-// Function ID: 17054
+// Module ID: 17168
+// Function ID: 17169
 // Name: GuildSelectComponentActionSheet
-// Dependencies: [32, 19, 17, 5163, 6164, 21, 5299, 6248, 1114, 5736, 11135, 6775, 5923, 1189, 5827, 6171, 2]
+// Dependencies: [32, 19, 17, 5260, 6260, 21, 5396, 6344, 1114, 5832, 11249, 6871, 6019, 1189, 5923, 6267, 2]
 // Exports: default
 
-// Module 17053 (GuildSelectComponentActionSheet)
+// Module 17168 (GuildSelectComponentActionSheet)
 import react_native from "react-native" /* 17 */;
 import native from "native" /* 1189 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5923 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6248 */;
-import SelectComponentActionSheetDefault from "SelectComponentActionSheet" /* 11135 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6019 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6344 */;
+import SelectComponentActionSheetDefault from "SelectComponentActionSheet" /* 11249 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import SortedGuildStore from "SortedGuildStore" /* 6164 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import SortedGuildStore from "SortedGuildStore" /* 6260 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

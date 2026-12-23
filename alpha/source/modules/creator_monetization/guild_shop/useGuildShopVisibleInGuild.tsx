@@ -1,15 +1,15 @@
-// Module ID: 7828
-// Function ID: 7829
+// Module ID: 7926
+// Function ID: 7927
 // Name: useGuildShopVisibleInGuild
-// Dependencies: [1071, 7814, 7806, 7829, 7809, 2]
+// Dependencies: [1071, 7912, 7904, 7927, 7907, 2]
 // Exports: isGuildShopVisibleInGuild, useGuildShopVisibleInGuild
 
-// Module 7828 (useGuildShopVisibleInGuild)
+// Module 7926 (useGuildShopVisibleInGuild)
 import Constants from "Constants" /* 1071 */;
-import useRoleSubscriptionsVisibleInGuild2 from "useRoleSubscriptionsVisibleInGuild" /* 7806 */;
-import CreatorMonetizationRestrictionsHooks from "CreatorMonetizationRestrictionsHooks" /* 7809 */;
-import GuildProductsEligibility from "GuildProductsEligibility" /* 7814 */;
-import useGuildShopPreviewVisible from "useGuildShopPreviewVisible" /* 7829 */;
+import useRoleSubscriptionsVisibleInGuild2 from "useRoleSubscriptionsVisibleInGuild" /* 7904 */;
+import CreatorMonetizationRestrictionsHooks from "CreatorMonetizationRestrictionsHooks" /* 7907 */;
+import GuildProductsEligibility from "GuildProductsEligibility" /* 7912 */;
+import useGuildShopPreviewVisible from "useGuildShopPreviewVisible" /* 7927 */;
 import size from "module_2" /* 2 */;
 
 const GuildFeatures = Constants.GuildFeatures;
@@ -50,7 +50,7 @@ export function isGuildShopVisibleInGuild(id, arg1) {
   }
   const result = isGuildEligibleForGuildProducts(id);
   let id1;
-  const areRoleSubscriptionsVisibleInGuild = tmp(7806).areRoleSubscriptionsVisibleInGuild;
+  const areRoleSubscriptionsVisibleInGuild = tmp(7904).areRoleSubscriptionsVisibleInGuild;
   useRoleSubscriptionsVisibleInGuild2;
   if (id != null) {
     id1 = id.id;

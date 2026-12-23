@@ -1,25 +1,25 @@
-// Module ID: 10024
-// Function ID: 10025
+// Module ID: 10138
+// Function ID: 10139
 // Name: PictureInPicture
-// Dependencies: [32, 19, 17, 10002, 1071, 21, 5299, 1189, 10025, 1502, 7420, 10028, 1661, 5838, 10029, 10030, 7091, 1382, 2]
+// Dependencies: [32, 19, 17, 10116, 1071, 21, 5396, 1189, 10139, 1503, 7516, 10142, 1662, 5934, 10143, 10144, 7187, 1383, 2]
 
-// Module 10024 (PictureInPicture)
+// Module 10138 (PictureInPicture)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import spring_spring from "spring/spring" /* 5838 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7420 */;
-import ChannelCallStore from "ChannelCallStore" /* 10002 */;
-import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 10025 */;
-import usePipDimensionsDefault from "usePipDimensions" /* 10028 */;
-import useIsViewingActivity from "useIsViewingActivity" /* 10029 */;
-import useDraggablePip2 from "useDraggablePip" /* 10030 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7516 */;
+import ChannelCallStore from "ChannelCallStore" /* 10116 */;
+import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 10139 */;
+import usePipDimensionsDefault from "usePipDimensions" /* 10142 */;
+import useIsViewingActivity from "useIsViewingActivity" /* 10143 */;
+import useDraggablePip2 from "useDraggablePip" /* 10144 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import native_mod from "native" /* 1189 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -85,8 +85,8 @@ const memoResult = react.memo(function PictureInPicture(preferredPosition) {
   ({ bottom, top } = insets);
   _slicedToArray(react.useState({ x: 0, y: 0, width, height, pageX: 0, pageY: 0 }), 2);
   const items = [closure_11, top, , , ];
-  const useAnimatedStyle = _mod1661.useAnimatedStyle;
-  _mod1661;
+  const useAnimatedStyle = _mod1662.useAnimatedStyle;
+  _mod1662;
   items[2] = spring_spring.withSpring;
   items[3] = bottom;
   items[4] = getSpringAnimationConfig;
@@ -121,10 +121,10 @@ const memoResult = react.memo(function PictureInPicture(preferredPosition) {
   ({ gesture, draggableGridItemStyles } = draggablePip);
   ref = obj3.useRef(null);
   const items2 = [tmp2.pipOuterContainer, animatedStyle, style];
-  const View = tmp6(1661).View;
-  const GestureDetector = tmp3(7091).GestureDetector;
+  const View = tmp6(1662).View;
+  const GestureDetector = tmp3(7187).GestureDetector;
   const items3 = [draggableGridItemStyles, ];
-  const View2 = tmp6(1661).View;
+  const View2 = tmp6(1662).View;
   let elevationShadow;
   const tmp3Result4 = PlatformUtils;
   if (tmp3Result4.isIOS()) {

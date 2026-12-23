@@ -1,20 +1,20 @@
-// Module ID: 8162
-// Function ID: 8163
+// Module ID: 8260
+// Function ID: 8261
 // Name: useInitiateAgeVerification
-// Dependencies: [5, 32, 19, 1391, 1071, 8084, 8089, 8163, 504, 572, 8107, 8164, 8111, 2]
+// Dependencies: [5, 32, 19, 1392, 1071, 8182, 8187, 8261, 504, 572, 8205, 8262, 8209, 2]
 // Exports: useInitiateAgeVerification, useInitiateAgeVerificationV2
 
-// Module 8162 (useInitiateAgeVerification)
+// Module 8260 (useInitiateAgeVerification)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 8084 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8089 */;
-import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 8111 */;
-import AgeVerificationRateLimit from "AgeVerificationRateLimit" /* 8163 */;
+import Constants2 from "Constants" /* 8182 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8187 */;
+import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 8209 */;
+import AgeVerificationRateLimit from "AgeVerificationRateLimit" /* 8261 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let v2;

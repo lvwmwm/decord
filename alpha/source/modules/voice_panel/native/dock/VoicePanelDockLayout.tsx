@@ -1,28 +1,28 @@
-// Module ID: 12020
-// Function ID: 12021
+// Module ID: 12134
+// Function ID: 12135
 // Name: VoicePanelDockLayout
-// Dependencies: [19, 5495, 8079, 12021, 504, 12023, 1636, 12027, 2]
+// Dependencies: [19, 5592, 8177, 12135, 504, 12137, 1637, 12141, 2]
 // Exports: useChannelDockHeight, useVoicePanelDockHeight
 
-// Module 12020 (VoicePanelDockLayout)
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12021 */;
+// Module 12134 (VoicePanelDockLayout)
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12135 */;
 import react from "react" /* 19 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
-import VoicePanelStore from "VoicePanelStore" /* 8079 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import VoicePanelStore from "VoicePanelStore" /* 8177 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, importDefault;
 
 let tmp6;
-const MainTabsNavigatorPanelContextDefault = tmp6(12027);
-const f104365 = (voicePanelsWithDock) => voicePanelsWithDock.voicePanelsWithDock.size > 0;
-const f104366 = () => {
+const MainTabsNavigatorPanelContextDefault = tmp6(12141);
+const f104883 = (voicePanelsWithDock) => voicePanelsWithDock.voicePanelsWithDock.size > 0;
+const f104884 = () => {
   const tmp = closure_0 && null != RTCConnectionStore.getChannelId();
   return tmp;
 };
-const f104367 = () => {
+const f104885 = () => {
   const obj = closure_0(dependencyMap[5]);
   const dockedCall = obj.getDockedCall();
   let channelId;
@@ -34,7 +34,7 @@ const f104367 = () => {
   }
   return channelId;
 };
-const f104369 = (voicePanelsWithDock) => {
+const f104887 = (voicePanelsWithDock) => {
   const arr = Array.from(voicePanelsWithDock.voicePanelsWithDock);
   return arr.some((item) => {
     const voicePanelsPIP = voicePanelsWithDock.voicePanelsPIP;
@@ -44,14 +44,14 @@ const f104369 = (voicePanelsWithDock) => {
 function useChatDockHeight() {
   let closure_0;
   let closure_1;
-  let tmp = VoicePanelStore(f104365);
+  let tmp = VoicePanelStore(f104883);
   _require = tmp;
   let obj = require("get initialized");
   const items = [RTCConnectionStore];
   const items1 = [tmp];
-  const stateFromStores = obj.useStateFromStores(items, f104366, items1);
+  const stateFromStores = obj.useStateFromStores(items, f104884, items1);
   const obj2 = require("get initialized");
-  importDefault = obj2.useStateFromStores(require("CallTransferDockedCall").DOCK_STORES, f104367);
+  importDefault = obj2.useStateFromStores(require("CallTransferDockedCall").DOCK_STORES, f104885);
   const tmp4 = VoicePanelStore((voicePanelsWithDock) => {
     let hasItem = null != closure_1;
     if (hasItem) {
@@ -60,7 +60,7 @@ function useChatDockHeight() {
     }
     return hasItem;
   });
-  VoicePanelStore(f104369);
+  VoicePanelStore(f104887);
   const bottom = useSafeAreaInsetsDefault().bottom;
   if (!stateFromStores) {
     let num;
@@ -81,14 +81,14 @@ const result = size.fileFinishedImporting("modules/voice_panel/native/dock/Voice
 export function useVoicePanelDockHeight() {
   let closure_0;
   let closure_1;
-  const tmp = VoicePanelStore(f104365);
+  const tmp = VoicePanelStore(f104883);
   _require = tmp;
   const items = [RTCConnectionStore];
   const items1 = [tmp];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f104366, items1);
+  const stateFromStores = obj.useStateFromStores(items, f104884, items1);
   const obj2 = require("get initialized");
-  importDefault = obj2.useStateFromStores(require("CallTransferDockedCall").DOCK_STORES, f104367);
+  importDefault = obj2.useStateFromStores(require("CallTransferDockedCall").DOCK_STORES, f104885);
   const tmp3 = VoicePanelStore((voicePanelsWithDock) => {
     let hasItem = null != closure_1;
     if (hasItem) {
@@ -97,7 +97,7 @@ export function useVoicePanelDockHeight() {
     }
     return hasItem;
   });
-  VoicePanelStore(f104369);
+  VoicePanelStore(f104887);
   const bottom = useSafeAreaInsetsDefault().bottom;
   if (!stateFromStores) {
     let num;

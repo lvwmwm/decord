@@ -1,10 +1,10 @@
-// Module ID: 13857
-// Function ID: 13858
+// Module ID: 13974
+// Function ID: 13975
 // Name: useGuildBoostPurchaseHandler
-// Dependencies: [5, 19, 1071, 3, 6083, 10372, 10436, 1259, 5735, 1114, 6160, 2]
+// Dependencies: [5, 19, 1071, 3, 6179, 10487, 10550, 1259, 5831, 1114, 6256, 2]
 // Exports: default
 
-// Module 13857 (useGuildBoostPurchaseHandler)
+// Module 13974 (useGuildBoostPurchaseHandler)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

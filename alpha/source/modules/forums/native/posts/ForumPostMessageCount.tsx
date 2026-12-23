@@ -1,19 +1,19 @@
-// Module ID: 12833
-// Function ID: 12834
+// Module ID: 12948
+// Function ID: 12949
 // Name: ForumPostMessageCount
-// Dependencies: [19, 17, 21, 5299, 575, 1382, 9197, 1114, 6863, 5827, 11911, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 1383, 9311, 1114, 6959, 5923, 12025, 2]
 // Exports: default
 
-// Module 12833 (ForumPostMessageCount)
+// Module 12948 (ForumPostMessageCount)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import ForumHooks from "ForumHooks" /* 9197 */;
-import AnimatedCounterDefault from "AnimatedCounter" /* 11911 */;
+import ForumHooks from "ForumHooks" /* 9311 */;
+import AnimatedCounterDefault from "AnimatedCounter" /* 12025 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
-import PlatformUtils_mod from "PlatformUtils" /* 1382 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -70,7 +70,7 @@ export default function ForumPostMessageCount(hasUnreads) {
   intl = tmp2(1114).intl;
   const obj3 = { size: "xs", style: hasUnreads ? tmp.iconUnread : tmp.iconRead, color: str2 };
   str2 = "icon-muted";
-  const ChatIcon = tmp2(6863).ChatIcon;
+  const ChatIcon = tmp2(6959).ChatIcon;
   const tmp6 = View;
   if (hasUnreads) {
     str2 = "interactive-text-default";
@@ -78,7 +78,7 @@ export default function ForumPostMessageCount(hasUnreads) {
   items1 = [React3(ChatIcon, obj3), , ];
   if (isMaxMessageCount) {
     const obj4 = { variant: "body-sm/semibold", color: str, children: messageCountText };
-    tmp7Result = tmp7(tmp2(5827).Text, obj4);
+    tmp7Result = tmp7(tmp2(5923).Text, obj4);
   } else {
     const obj5 = { count: messageCount, textVariant: "body-sm/semibold", textColor: str, animate: false };
     tmp7Result = tmp7(AnimatedCounterDefault, obj5);
@@ -87,7 +87,7 @@ export default function ForumPostMessageCount(hasUnreads) {
   let tmp5Result = null != unreadCount;
   if (tmp5Result) {
     const obj6 = { variant: "body-sm/semibold", color: "text-brand", style: tmp.messageUnreadCount, children: items2 };
-    const Text = tmp2(5827).Text;
+    const Text = tmp2(5923).Text;
     const intl2 = tmp2(1114).intl;
     const obj7 = { count: unreadCount };
     items2 = ["(", intl2.format(intl3.t.z3PEth, obj7), ")"];

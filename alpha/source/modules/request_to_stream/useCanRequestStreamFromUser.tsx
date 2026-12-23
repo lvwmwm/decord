@@ -1,17 +1,17 @@
-// Module ID: 16156
-// Function ID: 16157
+// Module ID: 16280
+// Function ID: 16281
 // Name: useCanRequestStreamFromUser
-// Dependencies: [5151, 5212, 5206, 5231, 1071, 504, 12, 5236, 2]
+// Dependencies: [5248, 5309, 5303, 5328, 1071, 504, 12, 5333, 2]
 // Exports: default
 
-// Module 16156 (useCanRequestStreamFromUser)
+// Module 16280 (useCanRequestStreamFromUser)
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5236 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5333 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

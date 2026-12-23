@@ -1,13 +1,13 @@
-// Module ID: 15902
-// Function ID: 15903
+// Module ID: 16019
+// Function ID: 16020
 // Name: BasicWorkScheduler
-// Dependencies: [15900, 3, 15903, 38, 2]
+// Dependencies: [16017, 3, 16020, 38, 2]
 
-// Module 15902 (BasicWorkScheduler)
+// Module 16019 (BasicWorkScheduler)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
-import WorkSchedulerTelemetry from "WorkSchedulerTelemetry" /* 15903 */;
-import DispatcherWorkConstants from "DispatcherWorkConstants" /* 15900 */;
+import WorkSchedulerTelemetry from "WorkSchedulerTelemetry" /* 16020 */;
+import DispatcherWorkConstants from "DispatcherWorkConstants" /* 16017 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -122,11 +122,11 @@ class BasicWorkScheduler {
     self._workCallbackFn = flush;
     if (!self.hasWorkScheduled) {
       let telemetry = self.telemetry;
-      telemetry.time(self(15903).WorkSchedulerTelemetryTiming.TIME_TO_QUEUE_EMPTY);
+      telemetry.time(self(16020).WorkSchedulerTelemetryTiming.TIME_TO_QUEUE_EMPTY);
       const tmp = self;
       if (self._nextDispatchTimeout === closure_6) {
         const telemetry2 = self.telemetry;
-        telemetry2.track(tmp(15903).WorkSchedulerTelemetryEvent.LONGER_DISPATCH);
+        telemetry2.track(tmp(16020).WorkSchedulerTelemetryEvent.LONGER_DISPATCH);
       }
       if (flag) {
         self._queueIdleCallback();

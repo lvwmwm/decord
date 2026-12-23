@@ -1,14 +1,14 @@
-// Module ID: 6034
-// Function ID: 6035
+// Module ID: 6130
+// Function ID: 6131
 // Name: SendMessageIcon
-// Dependencies: [19, 21, 575, 6022, 6035, 2]
+// Dependencies: [19, 21, 575, 6118, 6131, 2]
 // Exports: SendMessageIcon
 
-// Module 6034 (SendMessageIcon)
+// Module 6130 (SendMessageIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 6035 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 6131 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

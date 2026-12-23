@@ -1,11 +1,11 @@
-// Module ID: 13324
-// Function ID: 13325
+// Module ID: 13441
+// Function ID: 13442
 // Name: NavigationTTIDefinition
-// Dependencies: [1267, 1351, 2]
+// Dependencies: [1267, 1352, 2]
 
-// Module 13324 (NavigationTTIDefinition)
+// Module 13441 (NavigationTTIDefinition)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import AnalyticsSchema from "AnalyticsSchema" /* 1351 */;
+import AnalyticsSchema from "AnalyticsSchema" /* 1352 */;
 import size from "module_2" /* 2 */;
 
 const obj = { rootEventName: discord_common_AnalyticsUtils.SpanTtiNames.CHANNEL, componentEventName: AnalyticsSchema.SpanComponentNames.CHANNEL };

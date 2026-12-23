@@ -1,16 +1,16 @@
-// Module ID: 15333
-// Function ID: 15334
+// Module ID: 15449
+// Function ID: 15450
 // Name: UserProfileApplicationWidgetTopConjureHeroLayout
-// Dependencies: [19, 17, 21, 5299, 575, 15327, 10970, 15329, 6023, 15328, 5827, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 15443, 11084, 15445, 6119, 15444, 5923, 2]
 // Exports: default
 
-// Module 15333 (UserProfileApplicationWidgetTopConjureHeroLayout)
+// Module 15449 (UserProfileApplicationWidgetTopConjureHeroLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod10970 from "module_10970" /* 10970 */;
+import _mod11084 from "module_11084" /* 11084 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -127,7 +127,7 @@ export default function UserProfileApplicationWidgetTopConjureHeroLayout(resolve
     if (null == caption) {
       return { kind: "none" };
     } else {
-      const items = [_mod10970.ResolvedValueType.STRING, _mod10970.ResolvedValueType.NUMBER];
+      const items = [_mod11084.ResolvedValueType.STRING, _mod11084.ResolvedValueType.NUMBER];
       const iter = resolveFieldValue(caption, items);
       const tmp10 = require;
       if (null == iter) {
@@ -140,7 +140,7 @@ export default function UserProfileApplicationWidgetTopConjureHeroLayout(resolve
         } else {
           formatResult = iter.value;
         }
-        const tmp10Result = tmp10(15329);
+        const tmp10Result = tmp10(15445);
         if (disableInteraction) {
           let str2;
           const result = tmp10Result.parseApplicationWidgetTextToAST(formatResult);

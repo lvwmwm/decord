@@ -1,9 +1,9 @@
-// Module ID: 5878
-// Function ID: 5879
+// Module ID: 5974
+// Function ID: 5975
 // Name: ModalDispatchQueue
 // Dependencies: [2]
 
-// Module 5878 (ModalDispatchQueue)
+// Module 5974 (ModalDispatchQueue)
 import size from "module_2" /* 2 */;
 
 class ModalDispatchQueue {

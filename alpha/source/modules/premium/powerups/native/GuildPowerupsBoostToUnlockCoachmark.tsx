@@ -1,11 +1,11 @@
-// Module ID: 18781
-// Function ID: 18782
+// Module ID: 18896
+// Function ID: 18897
 // Name: GuildPowerupsBoostToUnlockCoachmark
-// Dependencies: [19, 13816, 18782, 2]
+// Dependencies: [19, 13933, 18897, 2]
 // Exports: default
 
-// Module 18781 (GuildPowerupsBoostToUnlockCoachmark)
-import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13816 */;
+// Module 18896 (GuildPowerupsBoostToUnlockCoachmark)
+import GuildPowerupsNotification from "GuildPowerupsNotification" /* 13933 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -22,6 +22,6 @@ export default function GuildPowerupsBoostToUnlockCoachmark(powerup) {
     const obj = { type: GuildPowerupsNotification.GuildPowerupNotificationPopoutType.BOOST_TO_UNLOCK, powerup, markAsDismissed };
     return obj;
   }, items);
-  markAsDismissed(18782)(targetRef, guildId, memo);
+  markAsDismissed(18897)(targetRef, guildId, memo);
   return null;
 };

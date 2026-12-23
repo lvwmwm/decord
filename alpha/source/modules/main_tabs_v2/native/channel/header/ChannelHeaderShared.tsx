@@ -1,31 +1,31 @@
-// Module ID: 12124
-// Function ID: 12125
+// Module ID: 12238
+// Function ID: 12239
 // Name: ChannelHeaderShared
-// Dependencies: [32, 19, 17, 5241, 1391, 21, 5299, 575, 5827, 6933, 1382, 1189, 12125, 10550, 10137, 5818, 6822, 12126, 1114, 5924, 12127, 2]
+// Dependencies: [32, 19, 17, 5338, 1392, 21, 5396, 575, 5923, 7029, 1383, 1189, 12239, 10664, 10251, 5914, 6918, 12240, 1114, 6020, 12241, 2]
 // Exports: AppChannelTitle, renderChannelIcon, renderChannelIconRaw, renderChannelTitle, renderEmptyIcon, renderGroupDMIcon, renderMemberCountText, renderParentChannelSubTitle, renderTitleWrapper, renderUserAvatar
 
-// Module 12124 (ChannelHeaderShared)
+// Module 12238 (ChannelHeaderShared)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import useToken from "useToken" /* 5818 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import useChannelName from "useChannelName" /* 5924 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6822 */;
-import Pressables from "Pressables" /* 6933 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10137 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10550 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12125 */;
-import GuildActionSheetMemberCount from "GuildActionSheetMemberCount" /* 12126 */;
-import AppChannelIconDefault from "AppChannelIcon" /* 12127 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import useToken from "useToken" /* 5914 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import useChannelName from "useChannelName" /* 6020 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6918 */;
+import Pressables from "Pressables" /* 7029 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10251 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10664 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12239 */;
+import GuildActionSheetMemberCount from "GuildActionSheetMemberCount" /* 12240 */;
+import AppChannelIconDefault from "AppChannelIcon" /* 12241 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const GuildActionSheetMemberCountDefault = GuildActionSheetMemberCount;
@@ -334,7 +334,7 @@ export function AppChannelTitle(arg0) {
     const obj8 = { variant: "body-xs/normal", color: "text-subtle", lineClamp: 1, maxFontSizeMultiplier: 2, style: items3, children: subtitle };
     items3 = [memberCountTextStyle, , ];
     ({ channelNameContainer: arr4[1], appSubtitle: arr4[2] } = tmp);
-    tmp10Result2 = tmp10(tmp2(5827).Text, obj8);
+    tmp10Result2 = tmp10(tmp2(5923).Text, obj8);
   }
   items2[1] = metroImportAll(hasOwnProperty, obj7);
   items[1] = React4(hasOwnProperty, obj4);

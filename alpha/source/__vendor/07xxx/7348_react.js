@@ -1,24 +1,53 @@
 // Module ID: 7348
 // Function ID: 7349
 // Name: react
-// Dependencies: [19]
-// Exports: useUnmountFlag
+// Dependencies: [19, 1662]
+// Exports: useReactiveSharedValue
 
 // Module 7348 (react)
 import react from "react" /* 19 */;
 
-let _window;
-let map;
-({ useRef: _window, useLayoutEffect: map } = react);
+const require = globalThis.__r;
+let _require;
 
-export const useUnmountFlag = () => {
-  const tmp = React(false);
-  const _window = tmp;
-  map(() => {
-    closure_0.current = false;
+let c2;
+let c3;
+({ useEffect: c2, useRef: c3 } = react);
+
+export const useReactiveSharedValue = (current) => {
+  let closure_0;
+  const tmp = closure_3(null);
+  const tmp2 = closure_3(null);
+  _require = tmp2;
+  const tmp3 = current && typeof current === "object" && "value" in current;
+  if (!tmp3) {
+    if (null === tmp2.current) {
+      let mutable;
+      tmp.current = current;
+      if (typeof current === "object") {
+        let obj = {};
+        const makeMutable = require("module_1662").makeMutable;
+        require("module_1662");
+        const merged = Object.assign(current);
+        mutable = makeMutable(obj);
+      } else {
+        const obj2 = require("module_1662");
+        mutable = obj2.makeMutable(current);
+      }
+      tmp2.current = mutable;
+    } else if (tmp.current !== current) {
+      tmp2.current.value = current;
+    }
+  }
+  closure_2(() => {
+    let ref;
     return () => {
-      closure_1_0.current = true;
+      if (ref.current) {
+        const obj = ref(dependencyMap[1]);
+        obj.cancelAnimation(tmp.current);
+      }
     };
   }, []);
-  return tmp;
+  current = tmp2.current;
+  return current;
 };

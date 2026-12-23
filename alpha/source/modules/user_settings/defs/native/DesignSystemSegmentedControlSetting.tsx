@@ -1,12 +1,12 @@
-// Module ID: 18312
-// Function ID: 18313
+// Module ID: 18427
+// Function ID: 18428
 // Name: DesignSystemSegmentedControlSetting
-// Dependencies: [8558, 1071, 12191, 18313, 2]
+// Dependencies: [8656, 1071, 12305, 18428, 2]
 
-// Module 18312 (DesignSystemSegmentedControlSetting)
+// Module 18427 (DesignSystemSegmentedControlSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8558 */;
-import SettingBuilders from "SettingBuilders" /* 12191 */;
+import SettingsConstants from "SettingsConstants" /* 8656 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,25 +1,25 @@
-// Module ID: 12681
-// Function ID: 12682
+// Module ID: 12796
+// Function ID: 12797
 // Name: GameOrganizationBenefitsCarousel
-// Dependencies: [32, 19, 17, 21, 575, 5299, 6926, 5826, 5827, 5818, 671, 10206, 12682, 1114, 12683, 5854, 1091, 1189, 1502, 2]
+// Dependencies: [32, 19, 17, 21, 575, 5396, 7022, 5922, 5923, 5914, 671, 10320, 12797, 1114, 12798, 5950, 1091, 1189, 1503, 2]
 // Exports: default
 
-// Module 12681 (GameOrganizationBenefitsCarousel)
+// Module 12796 (GameOrganizationBenefitsCarousel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import intl2 from "intl" /* 1114 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import LinearGradientDefault from "LinearGradient" /* 5854 */;
-import Card_Card from "Card/Card" /* 6926 */;
-import CarouselDefault from "Carousel" /* 10206 */;
-import GameOrganizationBenefits from "GameOrganizationBenefits" /* 12682 */;
-import GameOrganizationBenefitIllustrations from "GameOrganizationBenefitIllustrations" /* 12683 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import LinearGradientDefault from "LinearGradient" /* 5950 */;
+import Card_Card from "Card/Card" /* 7022 */;
+import CarouselDefault from "Carousel" /* 10320 */;
+import GameOrganizationBenefits from "GameOrganizationBenefits" /* 12797 */;
+import GameOrganizationBenefitIllustrations from "GameOrganizationBenefitIllustrations" /* 12798 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -44,7 +44,7 @@ function BenefitCard(isLast) {
   items[1] = cardSpacing;
   const obj = { border: "none", radius: 12, style: items, children: metroImportDefault(Stack, obj2) };
   obj2 = { spacing: nativeDefault.space.PX_24, children: items1 };
-  Stack = tmp3(5826).Stack;
+  Stack = tmp3(5922).Stack;
   items1 = [metroRequire(Illustration, { width: "100%", accessible: false }), metroRequire(Text_Text.Text, { variant: "body-sm/medium", color: "text-subtle", children: text })];
   return metroRequire(Card, obj);
 }
@@ -90,7 +90,7 @@ function BenefitsCarousel(cardWidth) {
   [tmp8, c4] = _slicedToArray(react.useState(false), 2);
   const tmp7 = _slicedToArray(react.useState(false), 2);
   [first1, closure_5] = react.useState(false);
-  let obj = cardWidth(5818);
+  let obj = cardWidth(5914);
   const token = obj.useToken(backgroundColor);
   let obj2 = _modDef671(token);
   const alphaResult = obj2.alpha(0);
@@ -148,7 +148,7 @@ function BenefitsCarousel(cardWidth) {
   };
   _slicedToArray(react.useState(0), 2);
   const tmp23 = CarouselDefault;
-  prop = cardWidth(12682).GAME_ORGANIZATION_BENEFITS;
+  prop = cardWidth(12797).GAME_ORGANIZATION_BENEFITS;
   items = [c6(tmp23, obj5), , ];
   if (tmp22Result) {
     const obj6 = { colors: items1, start: cardWidth(1091).HorizontalGradient.START, end: cardWidth(1091).HorizontalGradient.END, style: items2, pointerEvents: "none" };
@@ -171,12 +171,12 @@ function BenefitsCarousel(cardWidth) {
   items[2] = tmp22Result3;
   items5 = [c7(closure_5, obj4), ];
   let tmp22Result4 = null;
-  if (cardWidth(12682).GAME_ORGANIZATION_BENEFITS.length > 1) {
+  if (cardWidth(12797).GAME_ORGANIZATION_BENEFITS.length > 1) {
     tmp22Result4 = null;
     if (tmp17 > 0) {
       tmp22Result4 = null;
       if (tmp19 > tmp17) {
-        const obj8 = { containerStyle: tmp4.pagination, numberOfItems: cardWidth(12682).GAME_ORGANIZATION_BENEFITS.length, currentIndex: first };
+        const obj8 = { containerStyle: tmp4.pagination, numberOfItems: cardWidth(12797).GAME_ORGANIZATION_BENEFITS.length, currentIndex: first };
         const CarouselPagination = tmp11(1189).CarouselPagination;
         tmp22Result4 = tmp22(CarouselPagination, obj8);
       }

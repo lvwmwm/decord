@@ -1,13 +1,13 @@
-// Module ID: 6166
-// Function ID: 6167
+// Module ID: 6262
+// Function ID: 6263
 // Name: GuildAvailabilityStore
-// Dependencies: [5163, 3, 504, 572, 2]
+// Dependencies: [5260, 3, 504, 572, 2]
 
-// Module 6166 (GuildAvailabilityStore)
+// Module 6262 (GuildAvailabilityStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildStore from "GuildStore" /* 5163 */;
+import GuildStore from "GuildStore" /* 5260 */;
 import size from "module_2" /* 2 */;
 
 function handleConnectionOpen(unavailableGuilds) {

@@ -1,26 +1,26 @@
-// Module ID: 10942
-// Function ID: 10943
+// Module ID: 11056
+// Function ID: 11057
 // Name: ConjureSettingsSheet
-// Dependencies: [5, 32, 19, 17, 7936, 7946, 5453, 21, 4434, 5299, 575, 5736, 8950, 504, 10943, 10944, 11044, 11144, 11146, 11147, 11149, 11150, 11151, 2127, 11151, 5841, 1114, 7776, 7719, 11049, 7777, 5827, 7692, 5826, 11177, 11182, 11190, 11192, 11193, 6769, 9363, 11154, 9364, 2]
+// Dependencies: [5, 32, 19, 17, 8034, 8044, 5550, 21, 4497, 5396, 575, 5832, 9064, 504, 11057, 11058, 11158, 11258, 11260, 11261, 11263, 11264, 11265, 2128, 11265, 5937, 1114, 7874, 7815, 11163, 7875, 5923, 7788, 5922, 11291, 11296, 11304, 11306, 11307, 6865, 9477, 11268, 9478, 2]
 // Exports: openConjureProjectSettings
 
-// Module 10942 (ConjureSettingsSheet)
+// Module 11056 (ConjureSettingsSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2127 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
-import askConjureToConnectAppDefault from "askConjureToConnectApp" /* 11147 */;
-import openConjureProject from "openConjureProject" /* 11149 */;
-import ConjureHistorySheet from "ConjureHistorySheet" /* 11151 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5832 */;
+import askConjureToConnectAppDefault from "askConjureToConnectApp" /* 11261 */;
+import openConjureProject from "openConjureProject" /* 11263 */;
+import ConjureHistorySheet from "ConjureHistorySheet" /* 11265 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7936 */;
-import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 7946 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 5453 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8034 */;
+import ConjureModelSettingsStore from "ConjureModelSettingsStore" /* 8044 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 5550 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -32,7 +32,7 @@ let c9;
 let closure_12;
 let map1;
 let tmp;
-const openConjureHomeScreenDefault = tmp(11150);
+const openConjureHomeScreenDefault = tmp(11264);
 function openLinkedAppSettings(projectId) {
   let obj3;
   obj = ActionSheetActionCreatorsDefault;
@@ -229,7 +229,7 @@ class ConjureSettingsSheet {
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
       const obj2 = { projectId, initialTab: "database" };
-      const tmp3 = asyncRequire(11151, dependencyMap.paths);
+      const tmp3 = asyncRequire(11265, dependencyMap.paths);
       openLazy(tmp3, ConjureHistorySheet.CONJURE_HISTORY_SHEET_KEY, obj2);
     }, items8);
     const tmp30 = stateFromStores1(obj.useState(null), 2);
@@ -641,7 +641,7 @@ let ConjureProjectStore = ConjureProjectStore_mod;
 ConjureProjectStore = ConjureProjectStore_mod;
 ({ jsx: closure_12, jsxs: map1 } = Fragment);
 const ConjureSettingsSheet_str = "ConjureSettingsSheet";
-let obj = { project: _modDef4434.W0eQfN, app: _modDef4434.lFaJYF, secrets: _modDef4434.vDpCPU, permissions: _modDef4434.mfJiDj, model: _modDef4434.Rs3qc9, linked: _modDef4434.fBEHdq, database: _modDef4434["8sBs86"], experimental: _modDef4434["0Pe9uw"] };
+let obj = { project: _modDef4497.W0eQfN, app: _modDef4497.lFaJYF, secrets: _modDef4497.vDpCPU, permissions: _modDef4497.mfJiDj, model: _modDef4497.Rs3qc9, linked: _modDef4497.fBEHdq, database: _modDef4497["8sBs86"], experimental: _modDef4497["0Pe9uw"] };
 let closure_16 = createStyles.createStyles((paddingBottom) => {
   obj = { container: { gap: nativeDefault.space.PX_16, paddingBottom }, footer: { backgroundColor: nativeDefault.colors.BACKGROUND_SURFACE_HIGHEST, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, gap: nativeDefault.space.PX_8 } };
   ({ gap: nativeDefault.space.PX_16, paddingBottom });

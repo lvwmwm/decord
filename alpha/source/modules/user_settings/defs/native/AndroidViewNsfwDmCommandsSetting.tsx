@@ -1,19 +1,19 @@
-// Module ID: 17229
-// Function ID: 17230
+// Module ID: 17344
+// Function ID: 17345
 // Name: AndroidViewNsfwDmCommandsSetting
-// Dependencies: [8558, 7798, 5970, 7799, 5954, 1382, 8107, 5964, 5127, 12191, 1114, 2]
+// Dependencies: [8656, 7896, 6066, 7897, 6050, 1383, 8205, 6060, 5224, 12305, 1114, 2]
 
-// Module 17229 (AndroidViewNsfwDmCommandsSetting)
+// Module 17344 (AndroidViewNsfwDmCommandsSetting)
 import intl2 from "intl" /* 1114 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5954 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5964 */;
-import AgeGateUtils from "AgeGateUtils" /* 5970 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7798 */;
-import useNSFWAllowed from "useNSFWAllowed" /* 7799 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8107 */;
-import SettingsConstants from "SettingsConstants" /* 8558 */;
-import SettingBuilders from "SettingBuilders" /* 12191 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6050 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6060 */;
+import AgeGateUtils from "AgeGateUtils" /* 6066 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7896 */;
+import useNSFWAllowed from "useNSFWAllowed" /* 7897 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8205 */;
+import SettingsConstants from "SettingsConstants" /* 8656 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
@@ -41,7 +41,7 @@ let obj = {
         const result = showAgeVerificationGetStartedModal(obj2);
       }
     }
-    const ViewNsfwCommands = tmp(5127).ViewNsfwCommands;
+    const ViewNsfwCommands = tmp(5224).ViewNsfwCommands;
     ViewNsfwCommands.updateSetting(arg0);
   },
   usePredicate() {

@@ -1,13 +1,13 @@
-// Module ID: 12917
-// Function ID: 12918
+// Module ID: 13032
+// Function ID: 13033
 // Name: MediaChannelActionCreators
-// Dependencies: [5, 1071, 572, 1288, 5980, 2]
+// Dependencies: [5, 1071, 572, 1289, 6076, 2]
 // Exports: dismissMediaPostSharePrompt, fetchMediaPostEmbed, unfurlEmbedUrl
 
-// Module 12917 (MediaChannelActionCreators)
+// Module 13032 (MediaChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -154,11 +154,11 @@ obj = function _unfurlEmbedUrl() {
             c6 = 3;
             return { value: value.body, done: true };
           }
-        } catch (tmp18) {
-          closure_3 = tmp18;
+        } catch (tmp14) {
+          closure_3 = tmp14;
           if (0 === c4) {
             c6 = 3;
-            throw tmp18;
+            throw tmp14;
           } else {
             c5 = 1;
           }

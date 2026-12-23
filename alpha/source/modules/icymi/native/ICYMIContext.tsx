@@ -1,13 +1,13 @@
-// Module ID: 19227
-// Function ID: 19228
+// Module ID: 19345
+// Function ID: 19346
 // Name: ICYMIContext
-// Dependencies: [19, 21, 1502, 575, 2]
+// Dependencies: [19, 21, 1503, 575, 2]
 // Exports: ICYMIContextProvider, useICYMIContextConstructor
 
-// Module 19227 (ICYMIContext)
+// Module 19345 (ICYMIContext)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

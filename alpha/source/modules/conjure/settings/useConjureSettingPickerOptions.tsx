@@ -1,27 +1,27 @@
-// Module ID: 11045
-// Function ID: 11046
+// Module ID: 11159
+// Function ID: 11160
 // Name: useConjureSettingPickerOptions
-// Dependencies: [19, 2173, 5151, 5230, 5212, 5206, 5163, 5231, 5241, 5500, 1391, 5453, 1071, 1083, 504, 7804, 5236, 1114, 4434, 6702, 11021, 5924, 5923, 2]
+// Dependencies: [19, 2174, 5248, 5327, 5309, 5303, 5260, 5328, 5338, 5597, 1392, 5550, 1071, 1083, 504, 7902, 5333, 1114, 4497, 6798, 11135, 6020, 6019, 2]
 // Exports: conjureChannelBotAccessWarningText, conjureSettingPickedIds, default, useConjureChannelBotAccessWarning, useConjureSettingsGuildId, withPickCap, withSavedPicks
 
-// Module 11045 (useConjureSettingPickerOptions)
+// Module 11159 (useConjureSettingPickerOptions)
 import intl3 from "intl" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5236 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
-import ConjureUtils from "ConjureUtils" /* 7804 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5333 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6798 */;
+import ConjureUtils from "ConjureUtils" /* 7902 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2173 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildChannelStore from "GuildChannelStore" /* 5230 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import StreamerModeStore from "StreamerModeStore" /* 5500 */;
-import UserStore from "UserStore" /* 1391 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildChannelStore from "GuildChannelStore" /* 5327 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import StreamerModeStore from "StreamerModeStore" /* 5597 */;
+import UserStore from "UserStore" /* 1392 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
@@ -255,12 +255,12 @@ export function conjureChannelBotAccessWarningText(str) {
     if ("" !== trimmed) {
       const intl2 = intl3.intl;
       const obj = { botName: trimmed };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef4434["6u+3yl"], obj);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef4497["6u+3yl"], obj);
     }
     return formatToPlainStringResult;
   }
   const intl = intl3.intl;
-  formatToPlainStringResult = intl.string(_modDef4434.BudgU2);
+  formatToPlainStringResult = intl.string(_modDef4497.BudgU2);
 }
 export function useConjureChannelBotAccessWarning(projectId, guildId, isPreview, memo) {
   let member;
@@ -410,13 +410,13 @@ export function useConjureChannelBotAccessWarning(projectId, guildId, isPreview,
       if ("" !== trimmed) {
         const intl2 = tmp(1114).intl;
         const obj4 = { botName: trimmed };
-        formatToPlainStringResult = intl2.formatToPlainString(_modDef4434["6u+3yl"], obj4);
+        formatToPlainStringResult = intl2.formatToPlainString(_modDef4497["6u+3yl"], obj4);
       }
       tmp7 = formatToPlainStringResult;
     }
     const intl = tmp(1114).intl;
     const tmp10 = importDefault;
-    formatToPlainStringResult = intl.string(_modDef4434.BudgU2);
+    formatToPlainStringResult = intl.string(_modDef4497.BudgU2);
   }
   return tmp7;
 }

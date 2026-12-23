@@ -1,12 +1,12 @@
-// Module ID: 11898
-// Function ID: 11899
+// Module ID: 12012
+// Function ID: 12013
 // Name: GameOrganizationApplicationConfigStore
-// Dependencies: [11895, 504, 572, 2]
+// Dependencies: [12009, 504, 572, 2]
 
-// Module 11898 (GameOrganizationApplicationConfigStore)
+// Module 12012 (GameOrganizationApplicationConfigStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11895 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12009 */;
 import size from "module_2" /* 2 */;
 
 function storeConfig(id, application_config) {

@@ -1,10 +1,10 @@
-// Module ID: 8481
-// Function ID: 8482
+// Module ID: 8579
+// Function ID: 8580
 // Name: SubscriptionParentalConsentExperiment
-// Dependencies: [1455, 2]
+// Dependencies: [1456, 2]
 
-// Module 8481 (SubscriptionParentalConsentExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 8579 (SubscriptionParentalConsentExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { kind: "user", name: "2026-12-family-center-subscription-parental-consent", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

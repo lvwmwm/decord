@@ -1,13 +1,13 @@
-// Module ID: 15504
-// Function ID: 15505
+// Module ID: 15620
+// Function ID: 15621
 // Name: SequencedLottieAnimationView
-// Dependencies: [109, 19, 17, 21, 1118, 6711, 2]
+// Dependencies: [109, 19, 17, 21, 1118, 6807, 2]
 
-// Module 15504 (SequencedLottieAnimationView)
+// Module 15620 (SequencedLottieAnimationView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AssetJsonUtils from "AssetJsonUtils" /* 1118 */;
-import LottieViewDefault from "LottieView" /* 6711 */;
+import LottieViewDefault from "LottieView" /* 6807 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

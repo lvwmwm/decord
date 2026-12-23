@@ -1,16 +1,16 @@
-// Module ID: 17998
-// Function ID: 17999
+// Module ID: 18113
+// Function ID: 18114
 // Name: EmailNotificationsSetting
-// Dependencies: [8558, 1071, 1114, 17999, 12191, 16709, 3330, 17992, 2]
+// Dependencies: [8656, 1071, 1114, 18114, 12305, 16832, 3393, 18107, 2]
 
-// Module 17998 (EmailNotificationsSetting)
+// Module 18113 (EmailNotificationsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef3330 from "module_3330" /* 3330 */;
-import SettingsConstants from "SettingsConstants" /* 8558 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16709 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17992 */;
-import SettingBuilders_mod from "SettingBuilders" /* 12191 */;
+import _modDef3393 from "module_3393" /* 3393 */;
+import SettingsConstants from "SettingsConstants" /* 8656 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16832 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 18107 */;
+import SettingBuilders_mod from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -50,7 +50,7 @@ const createRoute2 = SettingBuilders.createRoute;
 const obj4 = {
   useDescription() {
     const intl = intl2.intl;
-    return intl.string(_modDef3330.k3h440);
+    return intl.string(_modDef3393.k3h440);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {

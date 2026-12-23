@@ -1,18 +1,17 @@
-// Module ID: 12705
-// Function ID: 12706
+// Module ID: 12820
+// Function ID: 12821
 // Name: handleTapConjureProjectEmbed
-// Dependencies: [5, 2173, 5453, 12238, 12245, 12706, 2127, 12709, 9807, 12753, 12752, 2]
+// Dependencies: [5, 2174, 5550, 12352, 12359, 12821, 2128, 12824, 9921, 12867, 2]
 // Exports: default
 
-// Module 12705 (handleTapConjureProjectEmbed)
-import asyncRequire from "asyncRequire" /* 2127 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5453 */;
-import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9807 */;
-import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12245 */;
-import openConjureMakeYourOwnDefault from "openConjureMakeYourOwn" /* 12753 */;
+// Module 12820 (handleTapConjureProjectEmbed)
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5550 */;
+import ConjureMobileExperiment from "ConjureMobileExperiment" /* 9921 */;
+import conjureProjectLinkExpansion from "conjureProjectLinkExpansion" /* 12359 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2173 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12238 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12352 */;
 import size from "module_2" /* 2 */;
 
 let application, c7, c8, project, status;
@@ -53,7 +52,7 @@ let obj = function _handleTapConjureProjectEmbed() {
             project = undefined;
             application = undefined;
             if ("description" !== closure_4) {
-              status = status.getStatus(tmp52, tmp53);
+              status = status.getStatus(tmp49, tmp50);
               let type;
               if (status != null) {
                 type = status.type;
@@ -63,27 +62,23 @@ let obj = function _handleTapConjureProjectEmbed() {
                 project = project.getProject(status.projectId);
               }
               if (null != project) {
-                if ("preview" !== closure_4) {
+                if ("preview" !== tmp53) {
                   const obj5 = ConjureMobileExperiment;
                   const tmp38 = require;
                   if (obj5.isConjureMobileEnabled("handleTapConjureProjectEmbed")) {
-                    if ("make_your_own" !== closure_4) {
-                      let type1;
-                      if (status != null) {
-                        type1 = status.type;
-                      }
-                      c7 = 1;
-                      c8 = 1;
-                      const obj6 = { value: tmp38(dependencyMap[6])(dependencyMap[10], dependencyMap.paths), done: false };
-                      return obj6;
-                    } else {
-                      openConjureMakeYourOwnDefault(tmp54.guildId);
+                    let type1;
+                    if (status != null) {
+                      type1 = status.type;
                     }
+                    c7 = 1;
+                    c8 = 1;
+                    const obj6 = { value: tmp38(dependencyMap[6])(dependencyMap[9], dependencyMap.paths), done: false };
+                    return obj6;
                   }
                 } else {
                   if ("guild" === project.install_scope) {
                     if (null != project.guild_id) {
-                      application = application.getApplication(tmp52);
+                      application = application.getApplication(tmp49);
                       if (null != application) {
                         c7 = 2;
                         c8 = 1;
@@ -97,7 +92,7 @@ let obj = function _handleTapConjureProjectEmbed() {
               }
             } else {
               const obj3 = conjureProjectLinkExpansion;
-              const result = obj3.toggleConjureProjectLinkDescription(tmp55, tmp52);
+              const result = obj3.toggleConjureProjectLinkDescription(tmp52, tmp49);
             }
           }
         } else if (1 === c7) {
@@ -124,9 +119,9 @@ let obj = function _handleTapConjureProjectEmbed() {
         }
         c8 = 3;
         return { value: "JSON", done: null };
-      } catch (tmp48) {
+      } catch (tmp45) {
         c8 = 3;
-        throw tmp48;
+        throw tmp45;
       }
     }
   });

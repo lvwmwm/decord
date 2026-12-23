@@ -1,29 +1,29 @@
-// Module ID: 12177
-// Function ID: 12178
+// Module ID: 12291
+// Function ID: 12292
 // Name: GiftBoxAnimation
-// Dependencies: [19, 5300, 1393, 21, 504, 6080, 12178, 12179, 12180, 10665, 10674, 10671, 10668, 10677, 10680, 10683, 10686, 6710, 2]
+// Dependencies: [19, 5397, 1394, 21, 504, 6176, 12292, 12293, 12294, 10778, 10787, 10784, 10781, 10790, 10793, 10796, 10799, 6806, 2]
 // Exports: default
 
-// Module 12177 (GiftBoxAnimation)
+// Module 12291 (GiftBoxAnimation)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import PremiumConstants from "PremiumConstants" /* 1393 */;
-import LottieAnimationViewDefault from "LottieAnimationView" /* 6710 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import LottieAnimationViewDefault from "LottieAnimationView" /* 6806 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 
 let tmp;
-const merged5 = tmp(6080);
+const merged5 = tmp(6176);
 const PremiumGiftStyles = PremiumConstants.PremiumGiftStyles;
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/premium/native/gift_code_modal/GiftBoxAnimation.tsx");
 
 export default function GiftBoxAnimation(giftStyle) {
   let useReducedMotion;
-  const f104732 = () => require("AssetRegistry");
+  const f105250 = () => require("AssetRegistry");
   giftStyle = giftStyle.giftStyle;
   get_initialized;
   [][0] = AccessibilityStore;
@@ -43,7 +43,7 @@ export default function GiftBoxAnimation(giftStyle) {
     const withResult8 = withResult7.with(PremiumGiftStyles.SEASONAL_CAKE, () => require("AssetRegistry"));
     const withResult9 = withResult8.with(PremiumGiftStyles.SEASONAL_CHEST, () => require("AssetRegistry"));
     const withResult10 = withResult9.with(PremiumGiftStyles.SEASONAL_COFFEE, () => require("AssetRegistry"));
-    withResult10.otherwise(f104732);
-    return jsx(LottieAnimationViewDefault, { source: withResult10.otherwise(f104732), autoPlay: !tmp4, style: { width: 320, height: 212 } });
+    withResult10.otherwise(f105250);
+    return jsx(LottieAnimationViewDefault, { source: withResult10.otherwise(f105250), autoPlay: !tmp4, style: { width: 320, height: 212 } });
   }
 };

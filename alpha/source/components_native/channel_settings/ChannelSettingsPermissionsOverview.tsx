@@ -1,34 +1,34 @@
-// Module ID: 20036
-// Function ID: 20037
+// Module ID: 20154
+// Function ID: 20155
 // Name: ChannelSettingsPermissionsOverview
-// Dependencies: [32, 5, 19, 17, 5207, 5151, 5206, 5163, 5241, 1391, 1071, 21, 5299, 575, 5734, 1114, 5924, 5236, 12546, 9284, 8344, 12, 7015, 6924, 12722, 1508, 14123, 11417, 17812, 504, 2125, 10803, 20037, 14081, 9166, 8091, 1661, 2]
+// Dependencies: [32, 5, 19, 17, 5304, 5248, 5303, 5260, 5338, 1392, 1071, 21, 5396, 575, 5830, 1114, 6020, 5333, 12660, 9398, 8442, 12, 7111, 7020, 12837, 1509, 14240, 11531, 17927, 504, 2126, 10916, 20155, 14198, 9280, 8189, 1662, 2]
 // Exports: default
 
-// Module 20036 (ChannelSettingsPermissionsOverview)
+// Module 20154 (ChannelSettingsPermissionsOverview)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
-import Server from "Server" /* 2125 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5207 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5236 */;
-import TableRow3 from "TableRow" /* 6924 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
-import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10803 */;
-import RoleLabel from "RoleLabel" /* 11417 */;
-import CircleMinusIcon2 from "CircleMinusIcon" /* 17812 */;
-import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 20037 */;
+import Server from "Server" /* 2126 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5304 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5333 */;
+import TableRow3 from "TableRow" /* 7020 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8189 */;
+import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10916 */;
+import RoleLabel from "RoleLabel" /* 11531 */;
+import CircleMinusIcon2 from "CircleMinusIcon" /* 17927 */;
+import useGetOrFetchChannelOverwriteUsersDefault from "useGetOrFetchChannelOverwriteUsers" /* 20155 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -149,10 +149,10 @@ function ChannelPermissionSyncModule(channel) {
     });
     show(obj);
   }, items);
-  let obj = channel(5924);
+  let obj = channel(6020);
   const channelName = obj.computeChannelName(category, UserStore, RelationshipStore);
   let obj2 = { style: tmp.tableRowGroupContainer, children: tmp6(TableRowGroup, obj5) };
-  TableRowGroup = channel(7015).TableRowGroup;
+  TableRowGroup = channel(7111).TableRowGroup;
   let intl = channel(1114).intl;
   const formatToPlainString = intl.formatToPlainString;
   const t = channel(1114).t;
@@ -165,8 +165,8 @@ function ChannelPermissionSyncModule(channel) {
     formatToPlainStringResult = formatToPlainString(t.OIhm0M, obj4);
   }
   obj5 = { title: formatToPlainStringResult, hasIcons: true, children: tmp6(TableRow, obj6) };
-  obj6 = { icon: tmp6(tmp3(12722).RefreshIcon, {}), label: intl2.string(tmp3(1114).t.NVwuHq), onPress: callback };
-  TableRow = tmp3(6924).TableRow;
+  obj6 = { icon: tmp6(tmp3(12837).RefreshIcon, {}), label: intl2.string(tmp3(1114).t.NVwuHq), onPress: callback };
+  TableRow = tmp3(7020).TableRow;
   intl2 = tmp3(1114).intl;
   return closure_16(tmp7, obj2);
 }
@@ -232,7 +232,7 @@ function RoleRow(onDelete) {
     tmp2Result = null;
     if (!tmp) {
       const obj3 = { color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL, accessibilityLabel: intl.string(intl5.t.N86XcP) };
-      const CircleMinusIcon = tmp3(17812).CircleMinusIcon;
+      const CircleMinusIcon = tmp3(17927).CircleMinusIcon;
       intl = tmp3(1114).intl;
       tmp2Result = tmp2(CircleMinusIcon, obj3);
     }
@@ -290,7 +290,7 @@ function RoleOverwrites(guild) {
       return closure_1_16(RoleRow, obj, role.id);
     })
   };
-  TableRowGroup = tmp2(7015).TableRowGroup;
+  TableRowGroup = tmp2(7111).TableRowGroup;
   intl = tmp2(1114).intl;
   return closure_16(View, obj4);
 }
@@ -357,7 +357,7 @@ function MemberOverwrites(channel) {
           return closure_1_16(MemberRow, obj, user.id);
         })
     };
-    TableRowGroup = guild_id(7015).TableRowGroup;
+    TableRowGroup = guild_id(7111).TableRowGroup;
     intl = guild_id(1114).intl;
     tmp4 = closure_16(View, obj2);
   }

@@ -1,15 +1,15 @@
-// Module ID: 1456
-// Function ID: 1457
+// Module ID: 1457
+// Function ID: 1458
 // Name: apex/ApexExperiment
-// Dependencies: [32, 502, 1249, 1457, 1256, 504, 1257, 1258, 2]
+// Dependencies: [32, 502, 1249, 1458, 1256, 504, 1257, 1258, 2]
 // Exports: default
 
-// Module 1456 (apex/ApexExperiment)
+// Module 1457 (apex/ApexExperiment)
 import get_initialized from "get initialized" /* 504 */;
 import ApexUnitUtils from "ApexUnitUtils" /* 1256 */;
 import FingerprintUtils from "FingerprintUtils" /* 1257 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import discord_common_apex_ApexExperiment from "discord_common/apex/ApexExperiment" /* 1457 */;
+import discord_common_apex_ApexExperiment from "discord_common/apex/ApexExperiment" /* 1458 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;

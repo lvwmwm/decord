@@ -1,26 +1,26 @@
-// Module ID: 10903
-// Function ID: 10904
+// Module ID: 11016
+// Function ID: 11017
 // Name: ConjureRemixSheet
-// Dependencies: [5, 32, 19, 17, 21, 5299, 575, 10904, 10908, 10909, 1661, 8950, 10905, 5736, 10911, 11201, 1114, 4434, 11202, 11212, 5853, 11213, 6936, 6898, 7776, 11214, 7692, 5841, 7719, 5827, 11215, 7037, 5454, 7015, 6924, 6775, 7013, 7016, 6036, 11027, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5396, 575, 11017, 11021, 11022, 1662, 9064, 11018, 5832, 11024, 11315, 1114, 4497, 11316, 11326, 5949, 11327, 7032, 6994, 7874, 11328, 7788, 5937, 7815, 5923, 11329, 7133, 5551, 7111, 7020, 6871, 7109, 7112, 6132, 11141, 2]
 // Exports: default
 
-// Module 10903 (ConjureRemixSheet)
+// Module 11016 (ConjureRemixSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import AppsIcon from "AppsIcon" /* 6898 */;
-import TableRowIcon4 from "TableRowIcon" /* 6936 */;
-import ConjureRemix from "ConjureRemix" /* 10905 */;
-import conjureCopyDefaultNameDefault from "conjureCopyDefaultName" /* 10908 */;
-import openConjureDestination from "openConjureDestination" /* 10911 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11213 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5832 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import AppsIcon from "AppsIcon" /* 6994 */;
+import TableRowIcon4 from "TableRowIcon" /* 7032 */;
+import ConjureRemix from "ConjureRemix" /* 11018 */;
+import conjureCopyDefaultNameDefault from "conjureCopyDefaultName" /* 11021 */;
+import openConjureDestination from "openConjureDestination" /* 11024 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11327 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -253,8 +253,8 @@ export default function ConjureRemixSheet(project) {
       num = 32;
     }
     set = sharedValue.set;
-    const withSequence = _mod1661.withSequence;
-    _mod1661;
+    const withSequence = _mod1662.withSequence;
+    _mod1662;
     const obj = timing_timing;
     const withTimingResult = obj.withTiming(num, { duration: 0 });
     const obj2 = timing_timing;

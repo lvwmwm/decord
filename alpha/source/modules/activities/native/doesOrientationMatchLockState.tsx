@@ -1,11 +1,11 @@
-// Module ID: 14610
-// Function ID: 14611
+// Module ID: 14727
+// Function ID: 14728
 // Name: doesOrientationMatchLockState
-// Dependencies: [2153, 2]
+// Dependencies: [2154, 2]
 // Exports: default
 
-// Module 14610 (doesOrientationMatchLockState)
-import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2153 */;
+// Module 14727 (doesOrientationMatchLockState)
+import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2154 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/native/doesOrientationMatchLockState.tsx");

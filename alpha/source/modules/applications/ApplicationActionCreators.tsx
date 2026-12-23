@@ -1,14 +1,14 @@
-// Module ID: 7735
-// Function ID: 7736
+// Module ID: 7833
+// Function ID: 7834
 // Name: ApplicationActionCreators
-// Dependencies: [5, 7736, 2150, 2173, 1071, 572, 1288, 504, 2]
+// Dependencies: [5, 7834, 2151, 2174, 1071, 572, 1289, 504, 2]
 // Exports: useApplication, useApplicationWithLoggedOutContext
 
-// Module 7735 (ApplicationActionCreators)
+// Module 7833 (ApplicationActionCreators)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7736 */;
-import ApplicationRecord from "ApplicationRecord" /* 2150 */;
-import ApplicationStore from "ApplicationStore" /* 2173 */;
+import ApplicationDirectoryApplicationsStore from "ApplicationDirectoryApplicationsStore" /* 7834 */;
+import ApplicationRecord from "ApplicationRecord" /* 2151 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
 import Constants from "Constants" /* 1071 */;
 import get_initialized_mod from "get initialized" /* 504 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
@@ -20,7 +20,7 @@ let _require, c0, c1, c4, c5, c9, closure_3, constants;
 let QueryIds;
 let metroImportAll;
 let metroImportDefault;
-const f130129 = async function(arg0, value) {
+const f130699 = async function(arg0, value) {
   let closure_0;
   let closure_5;
   let obj5;
@@ -836,7 +836,7 @@ class OpportunisticApplicationQueue {
     obj.isDispatchingOwnFetch = false;
     obj.sessionGeneration = 0;
     new Set();
-    obj.sendBatch = _asyncToGenerator(f130129);
+    obj.sendBatch = _asyncToGenerator(f130699);
     return obj;
   }
   isNotFound(application_id) {
@@ -1048,7 +1048,7 @@ const set1 = new Set();
 obj3.otherFetchIds = set1;
 obj3.isDispatchingOwnFetch = false;
 obj3.sessionGeneration = 0;
-obj3.sendBatch = _asyncToGenerator(f130129);
+obj3.sendBatch = _asyncToGenerator(f130699);
 let Dispatcher = Dispatcher_mod;
 const subscription = Dispatcher.subscribe("APPLICATION_FETCH", (applicationId) => {
   const items = [applicationId.applicationId];

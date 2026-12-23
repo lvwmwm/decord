@@ -1,18 +1,18 @@
-// Module ID: 19132
-// Function ID: 19133
+// Module ID: 19250
+// Function ID: 19251
 // Name: CallTransferActionCreators
-// Dependencies: [502, 2139, 5503, 572, 15957, 12026, 504, 5654, 2]
+// Dependencies: [502, 2140, 5600, 572, 16074, 12140, 504, 5750, 2]
 // Exports: carryOverOtherDeviceCallState, disconnectRemoteCall, queryRemoteDeviceInfo, sendRemoteDeviceInfo, sendRemoteWatchedStream, setRemoteVoiceState
 
-// Module 19132 (CallTransferActionCreators)
+// Module 19250 (CallTransferActionCreators)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import Constants from "Constants" /* 5503 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5654 */;
-import CallTransferSession from "CallTransferSession" /* 12026 */;
-import CallTransferTypes from "CallTransferTypes" /* 15957 */;
+import Constants from "Constants" /* 5600 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5750 */;
+import CallTransferSession from "CallTransferSession" /* 12140 */;
+import CallTransferTypes from "CallTransferTypes" /* 16074 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2139 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import size from "module_2" /* 2 */;
 
 const MediaEngineContextTypes = Constants.MediaEngineContextTypes;

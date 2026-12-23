@@ -1,12 +1,20 @@
-// Module ID: 7722
-// Function ID: 7723
+// Module ID: 7818
+// Function ID: 7819
 // Name: BottomSheetSnapPoints
 // Dependencies: [2]
-// Exports: getContentSizeSnapPoints, getRotationResyncIndex, resolveDroppedStartHeight
+// Exports: getContentSizeSnapPoints, getRotationResyncIndex, getScrollableSnapPoints, getStartHeightContentMaxHeight, isRotationResyncEnabled, resolveDroppedStartHeight, shouldRecordRotationRestingIndex
 
-// Module 7722 (BottomSheetSnapPoints)
+// Module 7818 (BottomSheetSnapPoints)
 import size from "module_2" /* 2 */;
 
+let tmp2;
+let items = [{ code: "(function shouldRecordRotationRestingIndex_BottomSheetSnapPointsTsx1({snapPointCount:snapPointCount,hasRestingIndex:hasRestingIndex}){return snapPointCount>1||!hasRestingIndex;})" }];
+[tmp2] = items;
+function shouldRecordRotationRestingIndex(snapPointCount) {
+  return snapPointCount.snapPointCount > 1 || !snapPointCount.hasRestingIndex;
+}
+shouldRecordRotationRestingIndex.__workletHash = 8419350611645;
+shouldRecordRotationRestingIndex.__initData = tmp2;
 const result = size.fileFinishedImporting("design/components/Sheet/native/BottomSheetSnapPoints.tsx");
 
 export function resolveDroppedStartHeight(droppedStartHeight) {
@@ -35,6 +43,24 @@ export function getContentSizeSnapPoints(startHeight) {
   }
   items = [];
 }
+export function getScrollableSnapPoints(isScreenReaderEnabled) {
+  let maxHeight;
+  let startHeight;
+  ({ startHeight, maxHeight } = isScreenReaderEnabled);
+  if (!isScreenReaderEnabled.isScreenReaderEnabled) {
+    if (!isScreenReaderEnabled.startExpanded) {
+      if (!isScreenReaderEnabled.hasEverExpanded) {
+        let items;
+        if (startHeight < maxHeight) {
+          items = [startHeight, maxHeight];
+        }
+        return items;
+      }
+    }
+  }
+  const items1 = [maxHeight];
+  items = items1;
+}
 export function getRotationResyncIndex(arg0) {
   let settledIndex;
   let snapPointCount;
@@ -51,4 +77,34 @@ export function getRotationResyncIndex(arg0) {
     }
   }
   return null;
+}
+export function isRotationResyncEnabled(isAndroid) {
+  let keepsStartHeightAfterExpanding;
+  let resyncOnRotation;
+  ({ resyncOnRotation, keepsStartHeightAfterExpanding } = isAndroid);
+  if (resyncOnRotation) {
+    resyncOnRotation = isAndroid.isAndroid;
+  }
+  if (!resyncOnRotation) {
+    resyncOnRotation = keepsStartHeightAfterExpanding;
+  }
+  return resyncOnRotation;
+}
+export { shouldRecordRotationRestingIndex };
+export const START_SNAP_POINT_INDEX_THRESHOLD = 0.01;
+export function getStartHeightContentMaxHeight(fullHeight) {
+  fullHeight = fullHeight.fullHeight;
+  if (fullHeight.hasStartSnapPoint) {
+    if (fullHeight.isAtStartSnapPoint) {
+      const _Math = Math;
+      const bound = Math.max(tmp - tmp2, 0);
+      let bound1 = bound;
+      if (null != fullHeight) {
+        const _Math2 = Math;
+        bound1 = Math.min(bound, fullHeight);
+      }
+      return bound1;
+    }
+  }
+  return fullHeight;
 }

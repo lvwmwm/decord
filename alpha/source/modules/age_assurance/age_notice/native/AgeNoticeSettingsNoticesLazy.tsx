@@ -1,10 +1,10 @@
-// Module ID: 17202
-// Function ID: 17203
+// Module ID: 17317
+// Function ID: 17318
 // Name: AgeNoticeSettingsNoticesLazy
-// Dependencies: [2, 17203]
+// Dependencies: [2, 17318]
 
-// Module 17202 (AgeNoticeSettingsNoticesLazy)
-import AgeNoticeSettingsNotices from "AgeNoticeSettingsNotices" /* 17203 */;
+// Module 17317 (AgeNoticeSettingsNoticesLazy)
+import AgeNoticeSettingsNotices from "AgeNoticeSettingsNotices" /* 17318 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/age_assurance/age_notice/native/AgeNoticeSettingsNoticesLazy.tsx");

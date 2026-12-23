@@ -1,12 +1,12 @@
-// Module ID: 6061
-// Function ID: 6062
+// Module ID: 6157
+// Function ID: 6158
 // Name: SharedCaptchaUtils
-// Dependencies: [6062, 6069, 2]
+// Dependencies: [6158, 6165, 2]
 // Exports: emitCaptchaDistributionMetric, extractCaptchaPropsFromResponse
 
-// Module 6061 (SharedCaptchaUtils)
-import CaptchaConstants from "CaptchaConstants" /* 6069 */;
-import CaptchaStore from "CaptchaStore" /* 6062 */;
+// Module 6157 (SharedCaptchaUtils)
+import CaptchaConstants from "CaptchaConstants" /* 6165 */;
+import CaptchaStore from "CaptchaStore" /* 6158 */;
 import size from "module_2" /* 2 */;
 
 let _window;

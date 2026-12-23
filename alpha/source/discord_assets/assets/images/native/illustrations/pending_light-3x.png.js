@@ -1,8 +1,8 @@
-// Module ID: 20106
-// Function ID: 20107
+// Module ID: 20225
+// Function ID: 20226
 // Dependencies: [2]
 
-// Module 20106
+// Module 20225
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/illustrations/pending_light-3x.png.js");

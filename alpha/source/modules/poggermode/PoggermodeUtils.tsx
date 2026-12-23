@@ -1,12 +1,12 @@
-// Module ID: 15533
-// Function ID: 15534
+// Module ID: 15649
+// Function ID: 15650
 // Name: PoggermodeUtils
-// Dependencies: [15521, 574, 2]
+// Dependencies: [15637, 574, 2]
 // Exports: getComboPercentage, getComboScore, getComboShakeIntensity, getComboStyles
 
-// Module 15533 (PoggermodeUtils)
+// Module 15649 (PoggermodeUtils)
 import shims from "shims" /* 574 */;
-import PoggermodeConstants from "PoggermodeConstants" /* 15521 */;
+import PoggermodeConstants from "PoggermodeConstants" /* 15637 */;
 import size from "module_2" /* 2 */;
 
 let LEVEL_3;

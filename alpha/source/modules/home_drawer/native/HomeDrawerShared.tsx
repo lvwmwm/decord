@@ -1,14 +1,14 @@
-// Module ID: 18977
-// Function ID: 18978
+// Module ID: 19095
+// Function ID: 19096
 // Name: HomeDrawerShared
-// Dependencies: [19, 17, 21, 5299, 2]
+// Dependencies: [19, 17, 21, 5396, 2]
 // Exports: HomeDrawerSharedItem
 
-// Module 18977 (HomeDrawerShared)
+// Module 19095 (HomeDrawerShared)
 import react_native from "react-native" /* 17 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c2;

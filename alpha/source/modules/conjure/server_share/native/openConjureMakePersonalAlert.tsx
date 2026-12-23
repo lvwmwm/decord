@@ -1,11 +1,11 @@
-// Module ID: 19680
-// Function ID: 19681
+// Module ID: 19793
+// Function ID: 19794
 // Name: openConjureMakePersonalAlert
-// Dependencies: [5, 19, 21, 19681, 5736, 6018, 5753, 1114, 4434, 5826, 19682, 5827, 5749, 2]
+// Dependencies: [5, 19, 21, 19794, 5832, 6114, 5849, 1114, 4497, 5922, 19795, 5923, 5845, 2]
 // Exports: default
 
-// Module 19680 (openConjureMakePersonalAlert)
-import useAlertStore from "useAlertStore" /* 5749 */;
+// Module 19793 (openConjureMakePersonalAlert)
+import useAlertStore from "useAlertStore" /* 5845 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -100,30 +100,30 @@ function ConjureMakePersonalAlert(project) {
     return obj(...arguments);
   };
   const tmp = obj;
-  const tmp3 = obj(19681)(project.project);
+  const tmp3 = obj(19794)(project.project);
   _require = tmp3;
   ({ keptChannels, error } = tmp3);
   const tmp4 = closure_4;
   ({ appName, rows, destructive } = tmp3);
-  obj = { title: intl.formatToPlainString(obj(4434).cAxBIL, { app: appName }), extraContent: tmp6(Stack, { spacing: 12, children: items }), actions: tmp6(tmp9, obj4) };
+  obj = { title: intl.formatToPlainString(obj(4497).cAxBIL, { app: appName }), extraContent: tmp6(Stack, { spacing: 12, children: items }), actions: tmp6(tmp9, obj4) };
   const AlertModal = require("AlertModal").AlertModal;
   intl = require("intl").intl;
   Stack = require("Stack/Stack").Stack;
-  items = [closure_4(obj(19682), { rows }), , ];
+  items = [closure_4(obj(19795), { rows }), , ];
   let tmp4Result = null;
   if (null != keptChannels) {
     let obj2 = { variant: "body-sm/normal", color: "text-muted", children: keptChannels };
-    tmp4Result = tmp4(tmp5(5827).Text, obj2);
+    tmp4Result = tmp4(tmp5(5923).Text, obj2);
   }
   items[1] = tmp4Result;
   let tmp4Result2 = null;
   if (null != error) {
     let obj3 = { variant: "body-sm/medium", color: "text-feedback-critical", accessibilityRole: "alert", children: error };
-    tmp4Result2 = tmp4(tmp5(5827).Text, obj3);
+    tmp4Result2 = tmp4(tmp5(5923).Text, obj3);
   }
   items[2] = tmp4Result2;
   let str = "primary";
-  const AlertActionButton = tmp5(5753).AlertActionButton;
+  const AlertActionButton = tmp5(5849).AlertActionButton;
   tmp9 = closure_6;
   if (destructive) {
     str = "destructive";
@@ -131,7 +131,7 @@ function ConjureMakePersonalAlert(project) {
   obj4 = { children: items1 };
   let obj5 = {
     variant: str,
-    text: intl2.string(tmp(4434).ErhKil),
+    text: intl2.string(tmp(4497).ErhKil),
     onPress: function submit() {
       return obj(...arguments);
     }
@@ -139,7 +139,7 @@ function ConjureMakePersonalAlert(project) {
   intl2 = tmp5(1114).intl;
   items1 = [tmp4(AlertActionButton, obj5), ];
   let obj6 = { variant: "secondary", text: intl3.string(tmp5(1114).t["ETE/oC"]) };
-  const AlertActionButton2 = tmp5(5753).AlertActionButton;
+  const AlertActionButton2 = tmp5(5849).AlertActionButton;
   intl3 = tmp5(1114).intl;
   items1[1] = tmp4(AlertActionButton2, obj6);
   return tmp4(AlertModal, obj);

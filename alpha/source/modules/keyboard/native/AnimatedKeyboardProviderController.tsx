@@ -1,13 +1,13 @@
-// Module ID: 16874
-// Function ID: 16875
+// Module ID: 16989
+// Function ID: 16990
 // Name: AnimatedKeyboardProviderController
-// Dependencies: [19, 21, 1661, 1650, 2]
+// Dependencies: [19, 21, 1662, 1651, 2]
 
-// Module 16874 (AnimatedKeyboardProviderController)
-import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1650 */;
+// Module 16989 (AnimatedKeyboardProviderController)
+import KeyboardChatScrollView from "KeyboardChatScrollView" /* 1651 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1661_mod from "module_1661" /* 1661 */;
+import module_1662_mod from "module_1662" /* 1662 */;
 import size from "module_2" /* 2 */;
 
 let result1;
@@ -15,10 +15,10 @@ let result1;
 let c2;
 let c3;
 ({ jsx: c2, jsxs: c3 } = Fragment);
-let module_1661 = module_1661_mod;
-const mutable = module_1661.makeMutable(0);
-module_1661 = module_1661_mod;
-const mutable1 = module_1661.makeMutable(module_1661.KeyboardState.UNKNOWN);
+let module_1662 = module_1662_mod;
+const mutable = module_1662.makeMutable(0);
+module_1662 = module_1662_mod;
+const mutable1 = module_1662.makeMutable(module_1662.KeyboardState.UNKNOWN);
 let closure_6 = { code: "(function AnimatedKeyboardProviderControllerTsx1(e){let[animatedKeyboardState,workletKeyboardStateClosed,workletKeyboardStateOpen]=this.__closure;animatedKeyboardState.set(e.height===0?workletKeyboardStateClosed:workletKeyboardStateOpen);})" };
 let closure_7 = { code: "(function AnimatedKeyboardProviderControllerTsx2(e){let[animatedKeyboardHeight]=this.__closure;animatedKeyboardHeight.set(e.height);})" };
 let closure_8 = { code: "(function AnimatedKeyboardProviderControllerTsx3(e){let[animatedKeyboardState,workletKeyboardStateClosed,workletKeyboardStateOpen,animatedKeyboardHeight]=this.__closure;animatedKeyboardState.set(e.height===0?workletKeyboardStateClosed:workletKeyboardStateOpen);animatedKeyboardHeight.set(e.height);})" };
@@ -34,8 +34,8 @@ let closure_9 = react.memo(function ComponentInner() {
   let tmp7;
   let tmp8;
   let tmp9;
-  const CLOSED = module_1661.KeyboardState.CLOSED;
-  const OPEN = module_1661.KeyboardState.OPEN;
+  const CLOSED = module_1662.KeyboardState.CLOSED;
+  const OPEN = module_1662.KeyboardState.OPEN;
   const items = [closure_6, mutable1, CLOSED, OPEN];
   let c0;
   let c1;

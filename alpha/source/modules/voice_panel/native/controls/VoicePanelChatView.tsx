@@ -1,23 +1,23 @@
-// Module ID: 13605
-// Function ID: 13606
+// Module ID: 13722
+// Function ID: 13723
 // Name: VoicePanelChatView
-// Dependencies: [19, 17, 11995, 1071, 21, 5299, 5871, 1109, 13603, 1114, 10734, 11996, 1661, 10701, 9182, 1502, 1636, 13606, 8091, 5440, 12227, 5332, 5807, 13607, 11985, 2]
+// Dependencies: [19, 17, 12109, 1071, 21, 5396, 5967, 1109, 13720, 1114, 10847, 12110, 1662, 10814, 9296, 1503, 1637, 13723, 8189, 5537, 12341, 5429, 5903, 13724, 12099, 2]
 
-// Module 13605 (VoicePanelChatView)
+// Module 13722 (VoicePanelChatView)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1114 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5871 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8091 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10701 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10734 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11995 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11996 */;
-import ChatFloatingNavButtonDefault from "ChatFloatingNavButton" /* 13603 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5967 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8189 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10814 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10847 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12109 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12110 */;
+import ChatFloatingNavButtonDefault from "ChatFloatingNavButton" /* 13720 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -54,7 +54,7 @@ let closure_10 = react.memo(function GradientHack() {
   let c0;
   [tmp4, tmp5] = items;
   const tmp3 = closure_8();
-  const obj = _mod1661;
+  const obj = _mod1662;
   class VoicePanelChatViewTsx1 {
     constructor() {
       size = { width: closure_0.get().width, height: closure_0.get().height };
@@ -68,7 +68,7 @@ let closure_10 = react.memo(function GradientHack() {
   const animatedStyle = obj.useAnimatedStyle(VoicePanelChatViewTsx1);
   const obj2 = { style: items2, children: metroRequire(ThemedGradientDefault, { absolute: true }) };
   items2 = [tmp3.gradientWrapper, animatedStyle];
-  const View = tmp(1661).View;
+  const View = tmp(1662).View;
   return metroRequire(View, obj2);
 });
 const memoResult1 = react.memo(function VoicePanelChatView(shown) {

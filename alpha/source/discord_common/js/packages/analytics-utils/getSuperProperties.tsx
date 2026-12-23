@@ -1,21 +1,21 @@
-// Module ID: 1352
-// Function ID: 1353
+// Module ID: 1353
+// Function ID: 1354
 // Name: getSuperProperties
-// Dependencies: [1353, 1354, 1355, 1356, 1357, 1358, 1359, 1360, 1361, 1362, 510, 1363, 1350, 2]
+// Dependencies: [1354, 1355, 1356, 1357, 1358, 1359, 1360, 1361, 1362, 1363, 510, 1364, 1351, 2]
 // Exports: extendSuperProperties, getCampaignParams, getSuperProperties, getSuperPropertiesBase64
 
-// Module 1352 (getSuperProperties)
+// Module 1353 (getSuperProperties)
 import Storage7 from "Storage" /* 510 */;
-import encodeProperties from "encodeProperties" /* 1350 */;
-import react_native from "react-native" /* 1353 */;
-import react_native2 from "react-native" /* 1354 */;
-import getOSVersionProperties from "getOSVersionProperties" /* 1355 */;
-import ClientModDetectionUtils from "ClientModDetectionUtils" /* 1356 */;
-import clientLaunchId from "clientLaunchId" /* 1357 */;
-import _modDef1358 from "module_1358" /* 1358 */;
-import react_native3 from "react-native" /* 1359 */;
-import DesignIds from "DesignIds" /* 1361 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
+import encodeProperties from "encodeProperties" /* 1351 */;
+import react_native from "react-native" /* 1354 */;
+import react_native2 from "react-native" /* 1355 */;
+import getOSVersionProperties from "getOSVersionProperties" /* 1356 */;
+import ClientModDetectionUtils from "ClientModDetectionUtils" /* 1357 */;
+import clientLaunchId from "clientLaunchId" /* 1358 */;
+import _modDef1359 from "module_1359" /* 1359 */;
+import react_native3 from "react-native" /* 1360 */;
+import DesignIds from "DesignIds" /* 1362 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import size from "module_2" /* 2 */;
 
 let closure_5;
@@ -51,7 +51,7 @@ function getCachedSuperProperties() {
     const result2 = Storage6.set(tmp13, obj);
     value3 = obj;
   }
-  const SessionStorage = tmp(1363).SessionStorage;
+  const SessionStorage = tmp(1364).SessionStorage;
   let value4 = SessionStorage.get(tmp13);
   if (null == value4) {
     const obj2 = {};
@@ -62,14 +62,14 @@ function getCachedSuperProperties() {
       obj3["" + item + "_current"] = obj2[item];
       return obj2[item];
     });
-    const SessionStorage2 = tmp(1363).SessionStorage;
+    const SessionStorage2 = tmp(1364).SessionStorage;
     const result3 = SessionStorage2.set(tmp13, obj3);
     value4 = obj3;
   }
   const obj4 = {};
   const merged = Object.assign(tmp7);
-  const obj5 = { browser_user_agent: window.navigator.userAgent || "", browser_version: _modDef1358.version || "" };
-  _modDef1358.version || "";
+  const obj5 = { browser_user_agent: window.navigator.userAgent || "", browser_version: _modDef1359.version || "" };
+  _modDef1359.version || "";
   if (null == constants) {
     const _default = react_native2.default;
     constants = _default.getConstants();
@@ -77,7 +77,7 @@ function getCachedSuperProperties() {
   if (null != constants) {
     const obj6 = {};
     const merged1 = Object.assign(obj5);
-    const getNativeOSVersionProperties = tmp(1355).getNativeOSVersionProperties;
+    const getNativeOSVersionProperties = tmp(1356).getNativeOSVersionProperties;
     getOSVersionProperties;
     const tmpResult2 = utils_PlatformUtils;
     const merged2 = Object.assign(getNativeOSVersionProperties(tmp24, tmpResult2.isIOS()));
@@ -85,7 +85,7 @@ function getCachedSuperProperties() {
   } else {
     obj7 = { os_version: str };
     const merged3 = Object.assign(obj5);
-    const tmp22Result = _modDef1358;
+    const tmp22Result = _modDef1359;
     str = undefined;
     if (tmp22Result != null) {
       const os = tmp22Result.os;
@@ -105,7 +105,7 @@ function getCachedSuperProperties() {
 function getContextualSuperProperties() {
   let constants;
   let obj2;
-  obj = { client_build_number: parseInt("36021100000000", 10), client_event_source: null, has_client_mods: obj2.usesClientMods(), client_launch_id: clientLaunchId.clientLaunchId };
+  obj = { client_build_number: parseInt("36120200000000", 10), client_event_source: null, has_client_mods: obj2.usesClientMods(), client_launch_id: clientLaunchId.clientLaunchId };
   let buildNumber;
   if (DiscordNative != null) {
     const app = DiscordNative.app;
@@ -212,7 +212,7 @@ function getDeviceProperties() {
   tmp = getOS();
   obj2 = ClientModDetectionUtils;
   try {
-    let _default = tmp2(1360).default;
+    let _default = tmp2(1361).default;
     const constants = _default.getConstants();
     let str = "";
     ({ Version, ReleaseChannel, DeviceVendorID } = constants);
@@ -260,7 +260,7 @@ if (null != DiscordNative) {
   const tmp2 = obj;
   let merged = Object.assign(_module.getDesktopOSVersionProperties(platform, release, DiscordNative.os.systemVersion));
   _module1 = ClientModDetectionUtils;
-  const name = _modDef1358.name;
+  const name = _modDef1359.name;
   let toLocaleLowerCaseResult;
   if (name != null) {
     toLocaleLowerCaseResult = name.toLocaleLowerCase();
@@ -268,11 +268,11 @@ if (null != DiscordNative) {
   let str5 = "electron";
   if ("electron" === toLocaleLowerCaseResult) {
     let tmp5 = obj;
-    tmp5.browser_user_agent = _modDef1358.ua || "";
+    tmp5.browser_user_agent = _modDef1359.ua || "";
     let tmp7 = obj;
-    const tmp6 = _modDef1358.ua || "";
-    tmp7.browser_version = _modDef1358.version || "";
-    const tmp8 = _modDef1358.version || "";
+    const tmp6 = _modDef1359.ua || "";
+    tmp7.browser_version = _modDef1359.version || "";
+    const tmp8 = _modDef1359.version || "";
   }
   if ("linux" === platform) {
     const crashReporter = DiscordNative.crashReporter;

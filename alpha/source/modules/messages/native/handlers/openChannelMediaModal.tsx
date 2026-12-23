@@ -1,18 +1,18 @@
-// Module ID: 12267
-// Function ID: 12268
+// Module ID: 12381
+// Function ID: 12382
 // Name: openChannelMediaModal
-// Dependencies: [8379, 6235, 5241, 1071, 9188, 12268, 12269, 12313, 8988, 8987, 11, 12314, 2]
+// Dependencies: [8477, 6331, 5338, 1071, 9302, 12382, 12383, 12427, 9102, 9101, 11, 12428, 2]
 // Exports: openChannelMediaModal
 
-// Module 12267 (openChannelMediaModal)
-import useMediaViewerSources from "useMediaViewerSources" /* 8988 */;
-import SearchActionCreatorsDefault from "SearchActionCreators" /* 12313 */;
-import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12314 */;
-import SearchMessageStore from "SearchMessageStore" /* 8379 */;
-import MessageStore_mod from "MessageStore" /* 6235 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
+// Module 12381 (openChannelMediaModal)
+import useMediaViewerSources from "useMediaViewerSources" /* 9102 */;
+import SearchActionCreatorsDefault from "SearchActionCreators" /* 12427 */;
+import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12428 */;
+import SearchMessageStore from "SearchMessageStore" /* 8477 */;
+import MessageStore_mod from "MessageStore" /* 6331 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
 import Constants from "Constants" /* 1071 */;
-import SearchConstants from "SearchConstants" /* 9188 */;
+import SearchConstants from "SearchConstants" /* 9302 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -117,18 +117,18 @@ export function openChannelMediaModal(initialIndex, message, messageChannel) {
     items = [];
   } else {
     let substr = reversed.slice(0, findIndexResult);
-    let getMediaViewerSources = tmp(12269).getMediaViewerSources;
-    tmp(12269);
-    const tmpResult5 = tmp(12269);
+    let getMediaViewerSources = tmp(12383).getMediaViewerSources;
+    tmp(12383);
+    const tmpResult5 = tmp(12383);
     items = getMediaViewerSources(tmpResult5.getMedia(channelDetailsSearchContext, substr));
   }
   if (hasMoreAfter) {
     items1 = [];
   } else {
     const substr1 = reversed.slice(findIndexResult + 1);
-    const getMediaViewerSources2 = tmp(12269).getMediaViewerSources;
-    tmp(12269);
-    const tmpResult7 = tmp(12269);
+    const getMediaViewerSources2 = tmp(12383).getMediaViewerSources;
+    tmp(12383);
+    const tmpResult7 = tmp(12383);
     items1 = getMediaViewerSources2(tmpResult7.getMedia(channelDetailsSearchContext, substr1));
   }
   const items2 = [...items1];
@@ -192,8 +192,8 @@ export function openChannelMediaModal(initialIndex, message, messageChannel) {
       }
     }
   };
-  const openMediaModal = tmp(8987).openMediaModal;
-  tmp(8987);
+  const openMediaModal = tmp(9101).openMediaModal;
+  tmp(9101);
   let merged = Object.assign(initialIndex);
   loadNewer = undefined;
   if (hasMoreAfter) {

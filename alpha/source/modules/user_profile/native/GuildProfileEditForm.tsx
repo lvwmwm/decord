@@ -1,35 +1,35 @@
-// Module ID: 17054
-// Function ID: 17055
+// Module ID: 17169
+// Function ID: 17170
 // Name: GuildProfileEditForm
-// Dependencies: [109, 19, 17, 8979, 5212, 7925, 1071, 1393, 21, 2182, 7734, 7761, 16894, 5736, 16887, 2127, 8795, 8793, 16893, 16893, 10074, 1114, 15540, 16896, 7420, 16997, 16962, 575, 5827, 8958, 8791, 7061, 11837, 16914, 504, 8882, 8959, 8963, 8984, 8798, 15760, 17055, 8956, 8867, 5332, 17056, 15096, 15098, 15111, 16952, 5499, 17018, 17034, 17036, 17037, 17038, 17042, 10332, 10208, 2]
+// Dependencies: [109, 19, 17, 9093, 5309, 8023, 1071, 1394, 21, 2183, 7832, 7859, 17009, 5832, 17002, 2128, 8905, 8900, 17008, 17008, 10188, 1114, 15657, 17011, 7516, 17112, 17077, 575, 5923, 9072, 8899, 7157, 11951, 17029, 504, 8996, 9073, 9078, 9098, 9077, 15877, 17170, 9070, 8981, 5429, 17171, 15213, 15215, 15228, 17067, 5596, 17133, 17149, 17151, 17152, 17153, 17157, 10446, 10322, 2]
 // Exports: default
 
-// Module 17054 (GuildProfileEditForm)
+// Module 17169 (GuildProfileEditForm)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
-import PremiumConstants from "PremiumConstants" /* 1393 */;
-import asyncRequire from "asyncRequire" /* 2127 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7734 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8793 */;
-import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8795 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8984 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10074 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10208 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10332 */;
-import UserProfilePremiumTryItOutMobileRefreshExperiment from "UserProfilePremiumTryItOutMobileRefreshExperiment" /* 15540 */;
-import UserProfileEditBannerButtonDefault from "UserProfileEditBannerButton" /* 16894 */;
-import UserProfileEditFormSharedStylesDefault from "UserProfileEditFormSharedStyles" /* 16896 */;
-import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 16962 */;
-import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 16997 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7832 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8900 */;
+import ProfileCustomizationUtils from "ProfileCustomizationUtils" /* 8905 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9098 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10188 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10322 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10446 */;
+import UserProfilePremiumTryItOutMobileRefreshExperiment from "UserProfilePremiumTryItOutMobileRefreshExperiment" /* 15657 */;
+import UserProfileEditBannerButtonDefault from "UserProfileEditBannerButton" /* 17009 */;
+import UserProfileEditFormSharedStylesDefault from "UserProfileEditFormSharedStyles" /* 17011 */;
+import UserProfileUpsellCardDefault from "UserProfileUpsellCard" /* 17077 */;
+import UserProfileFloatingUpsellDefault from "UserProfileFloatingUpsell" /* 17112 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8979 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import UserProfileStore from "UserProfileStore" /* 7925 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9093 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import UserProfileStore from "UserProfileStore" /* 8023 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -64,7 +64,7 @@ function EditGuildProfileBanner(user) {
   let tmp3 = useAnalyticsLocationsDefault;
   const analyticsLocations = tmp3(AnalyticsLocationDefault.EDIT_BANNER).analyticsLocations;
   let obj2 = { value: analyticsLocations, children: tmp4(tmp6, obj3) };
-  const AnalyticsLocationProvider = user(7734).AnalyticsLocationProvider;
+  const AnalyticsLocationProvider = user(7832).AnalyticsLocationProvider;
   obj3 = {
     user,
     displayProfile,
@@ -103,7 +103,7 @@ function EditGuildProfileBanner(user) {
         };
         ActionSheetActionCreatorsDefault;
         banner = undefined;
-        const tmp14 = asyncRequire(16887, dependencyMap.paths);
+        const tmp14 = asyncRequire(17002, dependencyMap.paths);
         showRemoveBanner = ProfileCustomizationUtils.showRemoveBanner;
         ProfileCustomizationUtils;
         tmp20 = pendingBanner;
@@ -158,7 +158,7 @@ function GuildProfileTryItOutUpsellExperimentWrapper(onButtonPress) {
     const tmp3Result2 = UserProfileUpsellCardDefault;
     intl = tmp(1114).intl;
     obj5 = { variant: "body-sm/normal", children: intl2.string(intl7.t.YIZS5B) };
-    Text = tmp(5827).Text;
+    Text = tmp(5923).Text;
     intl2 = tmp(1114).intl;
     tmp6Result = tmp6(tmp3Result2, obj3);
   }

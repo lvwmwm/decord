@@ -1,11 +1,11 @@
-// Module ID: 18591
-// Function ID: 18592
+// Module ID: 18706
+// Function ID: 18707
 // Name: isDateValidDateOfBirth
-// Dependencies: [2177, 2]
+// Dependencies: [2178, 2]
 // Exports: default
 
-// Module 18591 (isDateValidDateOfBirth)
-import _modDef2177 from "module_2177" /* 2177 */;
+// Module 18706 (isDateValidDateOfBirth)
+import _modDef2178 from "module_2178" /* 2178 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/auth/native/experiment/isDateValidDateOfBirth.tsx");
@@ -13,7 +13,7 @@ const result = size.fileFinishedImporting("modules/auth/native/experiment/isDate
 export default function isDateValidDateOfBirth(arg0) {
   let tmp = null != arg0;
   if (tmp) {
-    const obj = _modDef2177();
+    const obj = _modDef2178();
     tmp = obj.diff(arg0, "days") >= 1;
   }
   return tmp;

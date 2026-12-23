@@ -1,13 +1,13 @@
-// Module ID: 20133
-// Function ID: 20134
+// Module ID: 20252
+// Function ID: 20253
 // Name: PlayableFrameImpressionTracker
-// Dependencies: [19, 17545, 21, 504, 14887, 6180, 6176, 2]
+// Dependencies: [19, 17660, 21, 504, 15004, 6276, 6272, 2]
 // Exports: default
 
-// Module 20133 (PlayableFrameImpressionTracker)
+// Module 20252 (PlayableFrameImpressionTracker)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import PlayableStore from "PlayableStore" /* 17545 */;
+import PlayableStore from "PlayableStore" /* 17660 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -26,8 +26,8 @@ export default function PlayableFrameImpressionTracker(frameId) {
   const stateFromStores = obj.useStateFromStores(items, () => PlayableStore.getPlayableForFrame(frameId), items1);
   let tmp4 = null;
   if (null != stateFromStores) {
-    const QuestContentImpressionTrackerNative = tmp(14887).QuestContentImpressionTrackerNative;
-    tmp4 = <QuestContentImpressionTrackerNative adContentId={stateFromStores.id} adCreativeType={frameId(6180).AdCreativeType.PLAYABLE} questContent={frameId(6176).QuestContent.PLAYABLE_SHEET_MOBILE} sourceQuestContent={frameId(6176).QuestContent.QUEST_BAR_MOBILE} overrideVisibility={visible}>{function children() {
+    const QuestContentImpressionTrackerNative = tmp(15004).QuestContentImpressionTrackerNative;
+    tmp4 = <QuestContentImpressionTrackerNative adContentId={stateFromStores.id} adCreativeType={frameId(6276).AdCreativeType.PLAYABLE} questContent={frameId(6272).QuestContent.PLAYABLE_SHEET_MOBILE} sourceQuestContent={frameId(6272).QuestContent.QUEST_BAR_MOBILE} overrideVisibility={visible}>{function children() {
       return dependencyMap;
     }}</QuestContentImpressionTrackerNative>;
   }

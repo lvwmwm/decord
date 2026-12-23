@@ -1,11 +1,11 @@
-// Module ID: 21299
-// Function ID: 21300
+// Module ID: 21420
+// Function ID: 21421
 // Name: types
-// Dependencies: [1114, 3298, 2]
+// Dependencies: [1114, 3361, 2]
 
-// Module 21299 (types)
+// Module 21420 (types)
 import intl5 from "intl" /* 1114 */;
-import _modDef3298 from "module_3298" /* 3298 */;
+import _modDef3361 from "module_3361" /* 3361 */;
 import size from "module_2" /* 2 */;
 
 const obj = { REFRESH_APP: -1, [-1]: "REFRESH_APP", EMAIL_VERIFICATION: 3, [3]: "EMAIL_VERIFICATION", AGE_VERIFICATION: 9, [9]: "AGE_VERIFICATION", PARENTAL_CONSENT_CONNECTION: 10, [10]: "PARENTAL_CONSENT_CONNECTION", APP_STORE_PARENTAL_REVOCATION: 11, [11]: "APP_STORE_PARENTAL_REVOCATION" };
@@ -23,16 +23,16 @@ const EMAIL_VERIFICATION = obj.EMAIL_VERIFICATION;
 const set1 = new Set(items);
 const set2 = new Set(items1);
 const intl = intl5.intl;
-obj4[EMAIL_VERIFICATION] = intl.string(_modDef3298["Qm6K/s"]);
+obj4[EMAIL_VERIFICATION] = intl.string(_modDef3361["Qm6K/s"]);
 const AGE_VERIFICATION = obj.AGE_VERIFICATION;
 const intl2 = intl5.intl;
-obj4[AGE_VERIFICATION] = intl2.string(_modDef3298["dSkE/A"]);
+obj4[AGE_VERIFICATION] = intl2.string(_modDef3361["dSkE/A"]);
 const PARENTAL_CONSENT_CONNECTION = obj.PARENTAL_CONSENT_CONNECTION;
 const intl3 = intl5.intl;
-obj4[PARENTAL_CONSENT_CONNECTION] = intl3.string(_modDef3298.dMMSA0);
+obj4[PARENTAL_CONSENT_CONNECTION] = intl3.string(_modDef3361.dMMSA0);
 const APP_STORE_PARENTAL_REVOCATION = obj.APP_STORE_PARENTAL_REVOCATION;
 const intl4 = intl5.intl;
-obj4[APP_STORE_PARENTAL_REVOCATION] = intl4.string(_modDef3298.Z87TFb);
+obj4[APP_STORE_PARENTAL_REVOCATION] = intl4.string(_modDef3361.Z87TFb);
 const result = size.fileFinishedImporting("modules/safety_flows/types.tsx");
 
 export const TaskType = obj;

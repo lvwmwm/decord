@@ -1,15 +1,15 @@
-// Module ID: 13815
-// Function ID: 13816
+// Module ID: 13932
+// Function ID: 13933
 // Name: GuildDismissibleContentUtils
-// Dependencies: [1234, 1071, 5146, 1081, 5134, 504, 5132, 1259, 5135, 2]
+// Dependencies: [1234, 1071, 5243, 1081, 5231, 504, 5229, 1259, 5232, 2]
 // Exports: isContentDismissed, markContentAsDismissed, unmarkContentAsDismissed, useIsContentDismissed
 
-// Module 13815 (GuildDismissibleContentUtils)
+// Module 13932 (GuildDismissibleContentUtils)
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5134 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
+import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5231 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import size from "module_2" /* 2 */;
 
@@ -21,12 +21,12 @@ const ContentDismissActionType = DismissibleContentConstants.ContentDismissActio
 const UserSettingsDelay = UserSettingsConstants.UserSettingsDelay;
 let result = size.fileFinishedImporting("modules/guild_dismissible_content/GuildDismissibleContentUtils.tsx");
 
-export function isContentDismissed(GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK, c0) {
-  const dismissedGuildContent = UserSettingsProtoStore.getDismissedGuildContent(c0);
+export function isContentDismissed(GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK, arg1) {
+  const dismissedGuildContent = UserSettingsProtoStore.getDismissedGuildContent(arg1);
   let hasBitResult = null != dismissedGuildContent;
   if (hasBitResult) {
     const obj = Uint8ArrayUtils;
-    hasBitResult = obj.hasBit(dismissedGuildContent, GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK);
+    hasBitResult = obj.hasBit(dismissedGuildContent, GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK);
   }
   return hasBitResult;
 }
@@ -47,10 +47,10 @@ export function useIsContentDismissed(arg0, arg1) {
     return hasBitResult;
   });
 }
-export function markContentAsDismissed(GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK, guildId, arg2, AUTO_DISMISS) {
+export function markContentAsDismissed(GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK, guildId, arg2, AUTO_DISMISS) {
   let c0;
   _require = true;
-  importDefault = GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK;
+  importDefault = GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK;
   dependencyMap = guildId;
   const obj = require("UserSettingsProtoActionCreators");
   const result = obj.updateUserGuildSettings(guildId, (dismissedGuildContent) => {
@@ -70,7 +70,7 @@ export function markContentAsDismissed(GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHM
   const tmp4 = arg2;
   if (tmp4) {
     let UNKNOWN = AUTO_DISMISS;
-    const obj2 = { type: tmp(5135).DismissibleGuildContent[GAME_SERVER_HOSTING_GUILD_ELIGIBLE_COACHMARK], guild_id: guildId, action: UNKNOWN };
+    const obj2 = { type: tmp(5232).DismissibleGuildContent[GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK], guild_id: guildId, action: UNKNOWN };
     const track = AnalyticsUtilsDefault.track;
     const DISMISSIBLE_CONTENT_DISMISSED = AnalyticEvents.DISMISSIBLE_CONTENT_DISMISSED;
     AnalyticsUtilsDefault;

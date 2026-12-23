@@ -1,16 +1,16 @@
-// Module ID: 10945
-// Function ID: 10946
+// Module ID: 11059
+// Function ID: 11060
 // Name: useConjureProjectSettingsDraft
-// Dependencies: [5, 32, 19, 5453, 504, 10946, 10948, 7960, 10950, 5454, 7804, 10951, 10953, 10954, 7887, 7924, 10955, 1114, 4434, 11016, 7884, 10937, 11017, 2]
+// Dependencies: [5, 32, 19, 5550, 504, 11060, 11062, 8058, 11064, 5551, 7902, 11065, 11067, 11068, 7985, 8022, 11069, 1114, 4497, 11130, 7982, 11052, 11131, 2]
 // Exports: default
 
-// Module 10945 (useConjureProjectSettingsDraft)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5454 */;
-import useConjureSharingMode from "useConjureSharingMode" /* 10953 */;
+// Module 11059 (useConjureProjectSettingsDraft)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5551 */;
+import useConjureSharingMode from "useConjureSharingMode" /* 11067 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

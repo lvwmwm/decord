@@ -1,17 +1,17 @@
-// Module ID: 12978
-// Function ID: 12979
+// Module ID: 13095
+// Function ID: 13096
 // Name: SoundmojiActionSheet
-// Dependencies: [19, 17, 21, 5299, 575, 1382, 6809, 7720, 7700, 12979, 5827, 1114, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 1383, 6905, 7816, 7796, 13096, 5923, 1114, 2]
 // Exports: default
 
-// Module 12978 (SoundmojiActionSheet)
+// Module 13095 (SoundmojiActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import getSoundmojiASTFromString from "getSoundmojiASTFromString" /* 6809 */;
+import getSoundmojiASTFromString from "getSoundmojiASTFromString" /* 6905 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;

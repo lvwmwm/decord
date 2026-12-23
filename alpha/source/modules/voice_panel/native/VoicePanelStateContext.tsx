@@ -1,18 +1,18 @@
-// Module ID: 11996
-// Function ID: 11997
+// Module ID: 12110
+// Function ID: 12111
 // Name: VoicePanelStateContext
-// Dependencies: [19, 11997, 11995, 11998, 7511, 11999, 1638, 12005, 2]
+// Dependencies: [19, 12111, 12109, 12112, 7607, 12113, 1639, 12119, 2]
 
-// Module 11996 (VoicePanelStateContext)
-import SafeAreaConstants from "SafeAreaConstants" /* 1638 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11997 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11998 */;
-import VoicePanelCardLayoutManagerDefault from "VoicePanelCardLayoutManager" /* 11999 */;
-import VoicePanelPIPHandoffDefault from "VoicePanelPIPHandoff" /* 12005 */;
+// Module 12110 (VoicePanelStateContext)
+import SafeAreaConstants from "SafeAreaConstants" /* 1639 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12111 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12112 */;
+import VoicePanelCardLayoutManagerDefault from "VoicePanelCardLayoutManager" /* 12113 */;
+import VoicePanelPIPHandoffDefault from "VoicePanelPIPHandoff" /* 12119 */;
 import react from "react" /* 19 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11995 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12109 */;
 import "ReanimatedHelperTypes";
-import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7511 */;
+import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7607 */;
 import size from "module_2" /* 2 */;
 
 let CONTROLS_HEIGHT;
@@ -25,7 +25,7 @@ const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 ({ CONTROLS_HEIGHT, VoicePanelControlsModes } = VoicePanelControlsConstants);
 const obj = {
   channelId: "context-not-initialized",
-  channelType: "getGuild",
+  channelType: "getId",
   connected: ReanimatedHelperTypes.createFakeSharedValue(false),
   contentDimensions: ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0 }),
   controlsSpecs: ReanimatedHelperTypes.createFakeSharedValue(obj2),

@@ -1,13 +1,13 @@
-// Module ID: 14184
-// Function ID: 14185
+// Module ID: 14301
+// Function ID: 14302
 // Name: ChannelSortingUtils
-// Dependencies: [5154, 1071, 13720, 7681, 2]
+// Dependencies: [5251, 1071, 13837, 7777, 2]
 // Exports: areTypesInSameSection, getChannelMovePosition, getChannelPlacementUpdates, getChannelStepUpdates, getDropData, getReorderSiblings, getSectionSiblings
 
-// Module 14184 (ChannelSortingUtils)
-import getFlattedChannelListDefault from "getFlattedChannelList" /* 7681 */;
-import DragAndDropUtilsDefault from "DragAndDropUtils" /* 13720 */;
-import ChannelRecord from "ChannelRecord" /* 5154 */;
+// Module 14301 (ChannelSortingUtils)
+import getFlattedChannelListDefault from "getFlattedChannelList" /* 7777 */;
+import DragAndDropUtilsDefault from "DragAndDropUtils" /* 13837 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -18,7 +18,7 @@ let c3;
 let closure_4;
 let hasOwnProperty;
 let metroRequire;
-const f109052 = (channel) => channel.channel.id !== closure_1_6;
+const f109572 = (channel) => channel.channel.id !== closure_1_6;
 function getFirstChannelOfType(arg0, arg1, arg2, arr) {
   let closure_0 = arg1;
   let c1 = -1;
@@ -1005,7 +1005,7 @@ export function getReorderSiblings(listChannel, categories) {
   let found;
   if (listChannel.isCategory()) {
     const _categories = categories._categories;
-    found = _categories.filter(f109052);
+    found = _categories.filter(f109572);
   } else {
     let closure_0 = listChannel;
     const parent_id = listChannel.parent_id ?? closure_6;
@@ -1040,7 +1040,7 @@ export function getChannelStepUpdates(localChannel, channels, arg2) {
   let closure_0 = localChannel;
   if (localChannel.isCategory()) {
     const _categories = channels._categories;
-    found = _categories.filter(f109052);
+    found = _categories.filter(f109572);
   } else {
     closure_0 = localChannel;
     const parent_id = localChannel.parent_id ?? closure_6;
@@ -1084,7 +1084,7 @@ export function getChannelMovePosition(localChannel, channels) {
   let parent_id1;
   if (localChannel.isCategory()) {
     const _categories = channels._categories;
-    found = _categories.filter(f109052);
+    found = _categories.filter(f109572);
   } else {
     let parent_id = localChannel.parent_id;
     let tmp = null;

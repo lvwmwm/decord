@@ -1,10 +1,10 @@
-// Module ID: 20222
-// Function ID: 20223
+// Module ID: 20341
+// Function ID: 20342
 // Name: useNativeThemeUpdater
-// Dependencies: [19, 1194, 20223, 20224, 2]
+// Dependencies: [19, 1194, 20342, 20343, 2]
 // Exports: default
 
-// Module 20222 (useNativeThemeUpdater)
+// Module 20341 (useNativeThemeUpdater)
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import size from "module_2" /* 2 */;

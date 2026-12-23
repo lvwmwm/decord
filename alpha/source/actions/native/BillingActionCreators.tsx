@@ -1,10 +1,10 @@
-// Module ID: 10340
-// Function ID: 10341
+// Module ID: 10455
+// Function ID: 10456
 // Name: BillingActionCreators
-// Dependencies: [109, 5, 19, 9657, 10341, 6088, 1391, 2187, 6106, 1071, 1082, 21, 3, 1254, 510, 1259, 1288, 5115, 10342, 8693, 10344, 8808, 572, 6058, 1382, 7813, 12, 10338, 10367, 1114, 10372, 5735, 10373, 2127, 5875, 10333, 10228, 2194, 10380, 6103, 5980, 10382, 10383, 5982, 5674, 1267, 10384, 10385, 5162, 10386, 10387, 10389, 1272, 2]
+// Dependencies: [109, 5, 19, 9771, 10456, 6184, 1392, 2188, 6202, 1071, 1082, 21, 3, 1254, 510, 1259, 1289, 5212, 10457, 8791, 10459, 8923, 572, 6154, 1383, 7911, 12, 10453, 10482, 1114, 10487, 5831, 10488, 2128, 5971, 10447, 10342, 2195, 10495, 6199, 6076, 10497, 10498, 6078, 5770, 1267, 10499, 10500, 5259, 10501, 10502, 10504, 1273, 2]
 // Exports: applyTransactionFromListener, cancelGenericSubscription, createGenericSubscription, migrateToACOM, mobilePurchaseSKU, modifyGenericSubscription, resubscribeGenericSubscription
 
-// Module 10340 (BillingActionCreators)
+// Module 10455 (BillingActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import Storage2 from "Storage" /* 510 */;
@@ -13,32 +13,32 @@ import Constants2 from "Constants" /* 1082 */;
 import intl10 from "intl" /* 1114 */;
 import _modDef1254 from "module_1254" /* 1254 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import BillingUtils from "BillingUtils" /* 5115 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5674 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5735 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5980 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6058 */;
-import payments_OrderActionCreators from "payments/OrderActionCreators" /* 6103 */;
-import ProductIds from "ProductIds" /* 8693 */;
-import ACOMExperiments from "ACOMExperiments" /* 8808 */;
-import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10338 */;
-import IAPUtils from "IAPUtils" /* 10342 */;
-import _mod10344 from "module_10344" /* 10344 */;
-import openBlockedPaymentsCountryActionSheetDefault from "openBlockedPaymentsCountryActionSheet" /* 10367 */;
-import showSpendingLimitReachedAlert from "showSpendingLimitReachedAlert" /* 10380 */;
-import ErrorUtilsAll from "ErrorUtils" /* 10382 */;
-import purchaseExceptionAlerts from "purchaseExceptionAlerts" /* 10383 */;
-import APBRequestOperations from "APBRequestOperations" /* 10384 */;
-import ACRequestOperations from "ACRequestOperations" /* 10385 */;
+import BillingUtils from "BillingUtils" /* 5212 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5770 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5831 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6076 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6154 */;
+import payments_OrderActionCreators from "payments/OrderActionCreators" /* 6199 */;
+import ProductIds from "ProductIds" /* 8791 */;
+import ACOMExperiments from "ACOMExperiments" /* 8923 */;
+import BlockedPaymentsCountryExperiment from "BlockedPaymentsCountryExperiment" /* 10453 */;
+import IAPUtils from "IAPUtils" /* 10457 */;
+import _mod10459 from "module_10459" /* 10459 */;
+import openBlockedPaymentsCountryActionSheetDefault from "openBlockedPaymentsCountryActionSheet" /* 10482 */;
+import showSpendingLimitReachedAlert from "showSpendingLimitReachedAlert" /* 10495 */;
+import ErrorUtilsAll from "ErrorUtils" /* 10497 */;
+import purchaseExceptionAlerts from "purchaseExceptionAlerts" /* 10498 */;
+import APBRequestOperations from "APBRequestOperations" /* 10499 */;
+import ACRequestOperations from "ACRequestOperations" /* 10500 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GenericIAPStore from "GenericIAPStore" /* 9657 */;
-import GiftPromotionStore from "GiftPromotionStore" /* 10341 */;
-import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 6088 */;
-import UserStore from "UserStore" /* 1391 */;
-import SubscriptionStore from "SubscriptionStore" /* 2187 */;
-import IAPStore from "IAPStore" /* 6106 */;
+import GenericIAPStore from "GenericIAPStore" /* 9771 */;
+import GiftPromotionStore from "GiftPromotionStore" /* 10456 */;
+import PremiumPlanPurchasedStore from "PremiumPlanPurchasedStore" /* 6184 */;
+import UserStore from "UserStore" /* 1392 */;
+import SubscriptionStore from "SubscriptionStore" /* 2188 */;
+import IAPStore from "IAPStore" /* 6202 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -55,7 +55,7 @@ let tmp2;
 let tmp5;
 let unpackModuleId;
 const AnalyticsUtilsDefault = tmp2(1259);
-const HTTPUtils = tmp5(1288);
+const HTTPUtils = tmp5(1289);
 function applyAppleReceipt(arg0) {
   let appStoreRegion;
   let encodedReceipt;
@@ -195,7 +195,7 @@ let obj = function _applyTransactionFromListener() {
                         let tmp55 = "autoRenewable" === tmp84.productType;
                         const GENERIC_CONSUMABLE = ProductIds.ProductIds.GENERIC_CONSUMABLE;
                         if (tmp55) {
-                          const tmp52 = transactionReason === _mod10344.TransactionReason.PURCHASE || transactionReason === _mod10344.TransactionReason.RENEWAL;
+                          const tmp52 = transactionReason === _mod10459.TransactionReason.PURCHASE || transactionReason === _mod10459.TransactionReason.RENEWAL;
                           tmp55 = tmp52;
                         }
                         closure_1 = tmp55;
@@ -398,14 +398,14 @@ function handlePurchaseException(code, purchase_type, arg2, orderId) {
       if (!(code instanceof V6OrEarlierAPIError.BillingError)) {
         const self = this;
         const self2 = this;
-        billingError = new tmp(5980).BillingError(code);
+        billingError = new tmp(6076).BillingError(code);
       }
       orderSigningConstraintsError = billingError;
     }
     if (isSpendingLimitError(orderSigningConstraintsError)) {
       const tmpResult = showSpendingLimitReachedAlert;
       const result = tmpResult.showSpendingLimitReachedAlert();
-    } else if (code.code !== _mod10344.ErrorCode.E_DEFERRED_PAYMENT) {
+    } else if (code.code !== _mod10459.ErrorCode.E_DEFERRED_PAYMENT) {
       const message = code.message;
       const _JSON = JSON;
       const obj3 = { name, message: message1, stack };
@@ -500,9 +500,9 @@ function handlePurchaseException(code, purchase_type, arg2, orderId) {
         if (!(code instanceof V6OrEarlierAPIError.BillingError)) {
           const self3 = this;
           const self4 = this;
-          billingError1 = new tmp(5980).BillingError(code);
+          billingError1 = new tmp(6076).BillingError(code);
         }
-        const tmp34 = message4 === stringResult && flag && billingError1.code !== tmp(5982).ErrorCodes.UNKNOWN && -1 !== billingError1.code && null != billingError1.message;
+        const tmp34 = message4 === stringResult && flag && billingError1.code !== tmp(6078).ErrorCodes.UNKNOWN && -1 !== billingError1.code && null != billingError1.message;
         if (tmp34) {
           message4 = billingError1.message;
         }
@@ -621,7 +621,7 @@ obj = function _clearAndMakeIAPRequest() {
             c7 = 1;
             c8 = 1;
             const obj5 = { value: obj3.clearTransactionIOS(), done: false };
-            obj3 = _mod10344;
+            obj3 = _mod10459;
             return obj5;
           }
         } else if (arg0 === 1) {
@@ -2790,7 +2790,7 @@ obj = {
               c4 = 2;
               c5 = 1;
               const obj4 = { value: obj7.initConnection(), done: false };
-              obj7 = _mod10344;
+              obj7 = _mod10459;
               return obj4;
             }
           } else if (1 === c4) {
@@ -3825,9 +3825,9 @@ obj = {
     })();
   }
 };
-let items = [_mod10344.ErrorCode.E_USER_CANCELLED, StoreKitErrors.PAYMENT_CANCELED];
+let items = [_mod10459.ErrorCode.E_USER_CANCELLED, StoreKitErrors.PAYMENT_CANCELED];
 const set = new Set(items);
-const items1 = [_mod10344.ErrorCode.E_UNKNOWN, _mod10344.ErrorCode.E_DEFERRED_PAYMENT];
+const items1 = [_mod10459.ErrorCode.E_UNKNOWN, _mod10459.ErrorCode.E_DEFERRED_PAYMENT];
 const set1 = new Set(items1);
 let obj2 = { NONE: "none", CANNOT_MAKE_REQUEST: "cannot_make_request", INVALID_CURRENCY: "invalid_currency", PURCHASE_INCOMPLETE: "purchase_incomplete", USER_CANCELLED: "user_cancelled", POST_PURCHASE_FAILED: "post_purchase_failed" };
 let result = size.fileFinishedImporting("actions/native/BillingActionCreators.tsx");

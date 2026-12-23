@@ -1,12 +1,12 @@
-// Module ID: 7933
-// Function ID: 7934
+// Module ID: 8031
+// Function ID: 8032
 // Name: ProfileReadStateUtils
-// Dependencies: [7934, 11, 2]
+// Dependencies: [8032, 11, 2]
 // Exports: getNewWidgets, getWishlistUpdatedAtTimestamp, hasWishlistBeenUpdatedSinceAcked, isWishlistItemNew, mergeProfileReadState, parseProfileReadState, parseWidgetUpdatedAt, shouldAckWidgets, shouldAckWishlist
 
-// Module 7933 (ProfileReadStateUtils)
+// Module 8031 (ProfileReadStateUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import ProfileReadStateSection from "ProfileReadStateSection" /* 7934 */;
+import ProfileReadStateSection from "ProfileReadStateSection" /* 8032 */;
 import size from "module_2" /* 2 */;
 
 let id;

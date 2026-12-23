@@ -1,22 +1,22 @@
-// Module ID: 5847
-// Function ID: 5848
+// Module ID: 5943
+// Function ID: 5944
 // Name: ButtonHooks
-// Dependencies: [19, 5299, 5332, 575, 5306, 5818, 1661, 5838, 5844, 5846, 5848, 5843, 5827, 1382, 2]
+// Dependencies: [19, 5396, 5429, 575, 5403, 5914, 1662, 5934, 5940, 5942, 5944, 5939, 5923, 1383, 2]
 // Exports: useButtonPillStyles, useButtonPressAnimationProps, useButtonTextColorStyles, useForegroundColor, useGradientPillStyles, useIconSizeStyles, useIconTintStyles, useProfileThemedButtonStyles
 
-// Module 5847 (ButtonHooks)
+// Module 5943 (ButtonHooks)
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import shared from "shared" /* 5306 */;
-import native from "native" /* 5332 */;
-import useToken from "useToken" /* 5818 */;
-import spring_spring from "spring/spring" /* 5838 */;
-import Icon from "Icon" /* 5843 */;
-import springPresets from "springPresets" /* 5844 */;
-import ButtonConstants from "ButtonConstants" /* 5846 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import shared from "shared" /* 5403 */;
+import native from "native" /* 5429 */;
+import useToken from "useToken" /* 5914 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import Icon from "Icon" /* 5939 */;
+import springPresets from "springPresets" /* 5940 */;
+import ButtonConstants from "ButtonConstants" /* 5942 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -183,9 +183,9 @@ function useButtonScaleStyles(sharedValue, sharedValue1, scaleAmountInPx) {
   let tmp7;
   let tmp8;
   let items = [closure_11, sharedValue1, scaleAmountInPx, , , , ];
-  const useAnimatedStyle = _mod1661.useAnimatedStyle;
+  const useAnimatedStyle = _mod1662.useAnimatedStyle;
   items[3] = spring_spring.withSpring;
-  items[4] = _mod1661.interpolate;
+  items[4] = _mod1662.interpolate;
   items[5] = sharedValue;
   items[6] = springPresets.ON_PRESS_SPRING;
   let c0;
@@ -285,7 +285,7 @@ export function useProfileThemedButtonStyles(arg0) {
       } else {
         setColorOpacity3Result = setColorOpacity3("white", 0.34);
       }
-      const obj8 = { backgroundColor: items2, borderColor: items3, color: "backgroundColor" };
+      const obj8 = { backgroundColor: items2, borderColor: items3, color: "t" };
       items2[1] = setColorOpacity3Result;
       items3 = [c4, c4];
       return obj8;
@@ -311,7 +311,7 @@ export function useProfileThemedButtonStyles(arg0) {
       } else {
         darkenColorResult1 = obj3.setColorOpacity("white", 0.2);
       }
-      const obj10 = { backgroundColor: items4, borderColor: items5, color: "backgroundColor" };
+      const obj10 = { backgroundColor: items4, borderColor: items5, color: "t" };
       items4[1] = darkenColorResult1;
       items5 = [c4, c4];
       return obj10;
@@ -375,7 +375,7 @@ export function useButtonTextColorStyles(primary) {
       } else {
         setColorOpacity3Result = setColorOpacity3("white", 0.34);
       }
-      const obj8 = { backgroundColor: items2, borderColor: items3, color: "backgroundColor" };
+      const obj8 = { backgroundColor: items2, borderColor: items3, color: "t" };
       items2[1] = setColorOpacity3Result;
       items3 = [c4, c4];
       return obj8;
@@ -401,7 +401,7 @@ export function useButtonTextColorStyles(primary) {
       } else {
         darkenColorResult1 = obj3.setColorOpacity("white", 0.2);
       }
-      const obj10 = { backgroundColor: items4, borderColor: items5, color: "backgroundColor" };
+      const obj10 = { backgroundColor: items4, borderColor: items5, color: "t" };
       items4[1] = darkenColorResult1;
       items5 = [c4, c4];
       return obj10;
@@ -475,7 +475,7 @@ export function useIconTintStyles(variant, sharedValue) {
       } else {
         setColorOpacity3Result = setColorOpacity3("white", 0.34);
       }
-      const obj8 = { backgroundColor: items2, borderColor: items3, color: "backgroundColor" };
+      const obj8 = { backgroundColor: items2, borderColor: items3, color: "t" };
       items2[1] = setColorOpacity3Result;
       items3 = [c4, c4];
       return obj8;
@@ -501,7 +501,7 @@ export function useIconTintStyles(variant, sharedValue) {
       } else {
         darkenColorResult1 = obj3.setColorOpacity("white", 0.2);
       }
-      const obj10 = { backgroundColor: items4, borderColor: items5, color: "backgroundColor" };
+      const obj10 = { backgroundColor: items4, borderColor: items5, color: "t" };
       items4[1] = darkenColorResult1;
       items5 = [c4, c4];
       return obj10;
@@ -522,9 +522,9 @@ export function useIconTintStyles(variant, sharedValue) {
   const tmpResult = require("useToken");
   const token1 = tmpResult.useToken(tmp5(variant).foregroundPressed);
   const items1 = [closure_9, , , , ];
-  const useAnimatedStyle = require("module_1661").useAnimatedStyle;
-  require("module_1661");
-  items1[1] = require("module_1661").interpolateColor;
+  const useAnimatedStyle = require("module_1662").useAnimatedStyle;
+  require("module_1662");
+  items1[1] = require("module_1662").interpolateColor;
   items1[2] = sharedValue;
   items1[3] = color;
   items1[4] = token1;
@@ -613,7 +613,7 @@ export function useButtonPillStyles(secondary, pressed) {
       } else {
         setColorOpacity3Result = setColorOpacity3("white", 0.34);
       }
-      const obj8 = { backgroundColor: items2, borderColor: items3, color: "backgroundColor" };
+      const obj8 = { backgroundColor: items2, borderColor: items3, color: "t" };
       items2[1] = setColorOpacity3Result;
       items3 = [c4, c4];
       return obj8;
@@ -639,7 +639,7 @@ export function useButtonPillStyles(secondary, pressed) {
       } else {
         darkenColorResult1 = obj3.setColorOpacity("white", 0.2);
       }
-      const obj10 = { backgroundColor: items4, borderColor: items5, color: "backgroundColor" };
+      const obj10 = { backgroundColor: items4, borderColor: items5, color: "t" };
       items4[1] = darkenColorResult1;
       items5 = [c4, c4];
       return obj10;
@@ -711,9 +711,9 @@ export function useButtonPressAnimationProps(sharedValue, scaleAmountInPx, onLay
   let closure_1 = onPressIn;
   let closure_2 = onPressOut;
   const tmp2 = dependencyMap;
-  const obj = _mod1661;
+  const obj = _mod1662;
   sharedValue = obj.useSharedValue(0);
-  const tmpResult = _mod1661;
+  const tmpResult = _mod1662;
   const sharedValue1 = tmpResult.useSharedValue(0);
   const obj2 = {
     onPressIn: react.useCallback((arg0) => {
@@ -761,19 +761,19 @@ export const useIconSizeStyles = (arg0) => {
     Icon;
     if ("sm" === closure_0) {
       const tmpResult = Icon;
-      iconSize = tmpResult.getIconSize(tmp(5846).SMALL_BUTTON_ICON_SIZE);
+      iconSize = tmpResult.getIconSize(tmp(5942).SMALL_BUTTON_ICON_SIZE);
     } else {
       iconSize = tmp4;
       if ("lg" === closure_0) {
         const tmpResult4 = Icon;
-        iconSize = tmpResult4.getIconSize(tmp(5846).LARGE_BUTTON_ICON_SIZE);
+        iconSize = tmpResult4.getIconSize(tmp(5942).LARGE_BUTTON_ICON_SIZE);
       }
     }
     let width = iconSize;
     if (flag) {
       width = iconSize;
       if (fontScale > 1) {
-        const TextStyleSheet = tmp(5827).TextStyleSheet;
+        const TextStyleSheet = tmp(5923).TextStyleSheet;
         const tmpResult5 = ButtonConstants;
         const tmp13 = TextStyleSheet[tmpResult5.getButtonDefaultTextVariant(tmpResult5, closure_0)];
         const tmpResult6 = PlatformUtils;

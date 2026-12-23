@@ -1,14 +1,14 @@
-// Module ID: 18032
-// Function ID: 18033
+// Module ID: 18147
+// Function ID: 18148
 // Name: UpcomingServerEventNotificationUtils
-// Dependencies: [5244, 1071, 5127, 1259, 2]
+// Dependencies: [5341, 1071, 5224, 1259, 2]
 // Exports: onUpcomingServerEventNotificationSettingsChanged
 
-// Module 18032 (UpcomingServerEventNotificationUtils)
+// Module 18147 (UpcomingServerEventNotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import UserSettings from "UserSettings" /* 5127 */;
-import NotificationConstants from "NotificationConstants" /* 5244 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import NotificationConstants from "NotificationConstants" /* 5341 */;
 import size from "module_2" /* 2 */;
 
 const constants = NotificationConstants.NotificationSettingsUpdateType;

@@ -43,12 +43,12 @@ const cloneElement = react2.cloneElement;
 class ScrollView {
   constructor(arg0) {
     let constructResult;
-    const f81965 = (arg0) => {
+    const f82299 = (arg0) => {
       let closure_0 = arg0;
       return (nativeInstance) => {
         let tmp = null;
         if (null != nativeInstance) {
-          tmp = f126353(nativeInstance);
+          tmp = f126906(nativeInstance);
         }
         obj3.nativeInstance = nativeInstance;
         obj3.publicInstance = tmp;
@@ -249,15 +249,15 @@ class ScrollView {
         props.onContentSizeChange(tmp, tmp2);
       }
     };
-    const f126352 = (arg0) => arg0;
+    const f126905 = (arg0) => arg0;
     new Map();
-    let obj2 = { getForwardingRef: memoizeOneDefault(f81965), nativeInstance: null, publicInstance: null };
+    let obj2 = { getForwardingRef: memoizeOneDefault(f82299), nativeInstance: null, publicInstance: null };
     tmp3Result._innerView = obj2;
-    const f126353 = (arg0) => {
-      const obj = { getScrollResponder: f126353.getScrollResponder, getScrollableNode: f126353.getScrollableNode, getInnerViewNode: f126353.getInnerViewNode, getInnerViewRef: f126353.getInnerViewRef, getNativeScrollRef: f126353.getNativeScrollRef, scrollTo: f126353.scrollTo, scrollToEnd: f126353.scrollToEnd, flashScrollIndicators: f126353.flashScrollIndicators, scrollResponderZoomTo: f126353.scrollResponderZoomTo, scrollResponderScrollNativeHandleToKeyboard: f126353.scrollResponderScrollNativeHandleToKeyboard };
+    const f126906 = (arg0) => {
+      const obj = { getScrollResponder: f126906.getScrollResponder, getScrollableNode: f126906.getScrollableNode, getInnerViewNode: f126906.getInnerViewNode, getInnerViewRef: f126906.getInnerViewRef, getNativeScrollRef: f126906.getNativeScrollRef, scrollTo: f126906.scrollTo, scrollToEnd: f126906.scrollToEnd, flashScrollIndicators: f126906.flashScrollIndicators, scrollResponderZoomTo: f126906.scrollResponderZoomTo, scrollResponderScrollNativeHandleToKeyboard: f126906.scrollResponderScrollNativeHandleToKeyboard };
       return Object.assign(arg0, obj);
     };
-    let obj3 = { getForwardingRef: memoizeOneDefault(f81965), nativeInstance: null, publicInstance: null };
+    let obj3 = { getForwardingRef: memoizeOneDefault(f82299), nativeInstance: null, publicInstance: null };
     tmp3Result._scrollView = obj3;
     tmp3Result.scrollResponderKeyboardWillShow = (endCoordinates) => {
       closure_0._keyboardMetrics = endCoordinates.endCoordinates;

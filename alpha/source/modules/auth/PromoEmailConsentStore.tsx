@@ -1,10 +1,10 @@
-// Module ID: 5977
-// Function ID: 5978
+// Module ID: 6073
+// Function ID: 6074
 // Name: PromoEmailConsentStore
 // Dependencies: [560, 1266, 2]
 // Exports: setPromoEmailConsentChecked, setPromoEmailConsentState
 
-// Module 5977 (PromoEmailConsentStore)
+// Module 6073 (PromoEmailConsentStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

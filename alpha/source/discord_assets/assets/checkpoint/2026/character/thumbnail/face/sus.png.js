@@ -1,8 +1,8 @@
-// Module ID: 6509
-// Function ID: 6510
+// Module ID: 6605
+// Function ID: 6606
 // Dependencies: [2]
 
-// Module 6509
+// Module 6605
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/face/sus.png.js");

@@ -1,28 +1,28 @@
-// Module ID: 18070
-// Function ID: 18071
+// Module ID: 18185
+// Function ID: 18186
 // Name: CopyClientInfoSetting
-// Dependencies: [12147, 21, 1381, 5736, 12646, 7768, 6017, 1114, 9914, 7778, 7776, 7719, 1382, 6036, 5256, 12191, 6719, 5127, 2]
+// Dependencies: [12261, 21, 1382, 5832, 12761, 7866, 6113, 1114, 10028, 7876, 7874, 7815, 1383, 6132, 5353, 12305, 6815, 5224, 2]
 // Exports: getClientInfoString
 
-// Module 18070 (CopyClientInfoSetting)
+// Module 18185 (CopyClientInfoSetting)
 import intl8 from "intl" /* 1114 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import UserSettings from "UserSettings" /* 5127 */;
-import DeviceUtils from "DeviceUtils" /* 5256 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import ToastUtils from "ToastUtils" /* 6017 */;
-import CopyIcon from "CopyIcon" /* 6036 */;
-import ClipboardListIcon from "ClipboardListIcon" /* 6719 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7719 */;
-import ClipboardUtils from "ClipboardUtils" /* 7768 */;
-import ActionSheet2 from "ActionSheet" /* 7776 */;
-import ActionSheetRow7 from "ActionSheetRow" /* 7778 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9914 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12646 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 12147 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import DeviceUtils from "DeviceUtils" /* 5353 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ToastUtils from "ToastUtils" /* 6113 */;
+import CopyIcon from "CopyIcon" /* 6132 */;
+import ClipboardListIcon from "ClipboardListIcon" /* 6815 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7815 */;
+import ClipboardUtils from "ClipboardUtils" /* 7866 */;
+import ActionSheet2 from "ActionSheet" /* 7874 */;
+import ActionSheetRow7 from "ActionSheetRow" /* 7876 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 10028 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12761 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 12261 */;
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 1381 */;
-import SettingBuilders from "SettingBuilders" /* 12191 */;
+import react_native from "react-native" /* 1382 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -96,7 +96,7 @@ function IOSAnchoredChatScrollerRow() {
       const result = obj2.presentCopiedToClipboard();
     }
   };
-  const ActionSheetRow = tmp(7778).ActionSheetRow;
+  const ActionSheetRow = tmp(7876).ActionSheetRow;
   intl2 = tmp(1114).intl;
   return closure_4(ActionSheetRow, obj2);
 }
@@ -198,7 +198,7 @@ function ClientClientInfoActionSheet() {
   items[5] = tmp4Result;
   items1 = [tmp(Group, { hasIcons: false, children: items }), ];
   const obj9 = { hasIcons: true, children: React3(ActionSheetRow6, obj10) };
-  const Group2 = tmp2(7778).ActionSheetRow.Group;
+  const Group2 = tmp2(7876).ActionSheetRow.Group;
   obj10 = {
     icon: React3(CopyIcon.CopyIcon, {}),
     label: intl7.string(intl8.t["7dqZ6H"]),
@@ -221,7 +221,7 @@ function ClientClientInfoActionSheet() {
       const result = obj4.presentCopiedToClipboard();
     }
   };
-  ActionSheetRow6 = tmp2(7778).ActionSheetRow;
+  ActionSheetRow6 = tmp2(7876).ActionSheetRow;
   intl7 = tmp2(1114).intl;
   items1[1] = React3(Group2, obj9);
   return tmp(ActionSheet, obj);

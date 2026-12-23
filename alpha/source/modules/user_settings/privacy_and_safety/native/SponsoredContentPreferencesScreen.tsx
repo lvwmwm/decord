@@ -1,16 +1,16 @@
-// Module ID: 18462
-// Function ID: 18463
+// Module ID: 18577
+// Function ID: 18578
 // Name: SponsoredContentPreferencesScreen
-// Dependencies: [19, 8558, 1071, 21, 1114, 2197, 12191, 17066, 2]
+// Dependencies: [19, 8656, 1071, 21, 1114, 2198, 12305, 17181, 2]
 // Exports: default
 
-// Module 18462 (SponsoredContentPreferencesScreen)
+// Module 18577 (SponsoredContentPreferencesScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import SettingsConstants from "SettingsConstants" /* 8558 */;
-import SettingBuilders from "SettingBuilders" /* 12191 */;
-import SettingLayoutDefault from "SettingLayout" /* 17066 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
+import SettingsConstants from "SettingsConstants" /* 8656 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
+import SettingLayoutDefault from "SettingLayout" /* 17181 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

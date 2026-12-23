@@ -1,14 +1,14 @@
-// Module ID: 8118
-// Function ID: 8119
+// Module ID: 8216
+// Function ID: 8217
 // Name: ShieldSpotIllustration
-// Dependencies: [19, 21, 8119, 8120, 8121, 7024, 6023, 2]
+// Dependencies: [19, 21, 8217, 8218, 8219, 7120, 6119, 2]
 
-// Module 8118 (ShieldSpotIllustration)
+// Module 8216 (ShieldSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7024 */;
-import _modDef8119 from "module_8119" /* 8119 */;
-import _modDef8120 from "module_8120" /* 8120 */;
-import _modDef8121 from "module_8121" /* 8121 */;
+import react_native from "react-native" /* 7120 */;
+import _modDef8217 from "module_8217" /* 8217 */;
+import _modDef8218 from "module_8218" /* 8218 */;
+import _modDef8219 from "module_8219" /* 8219 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class ShieldSpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef8119 };
+let obj2 = { uri: _modDef8217 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef8120 };
+let obj3 = { uri: _modDef8218 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef8121 };
+obj[3] = { uri: _modDef8219 };
 ShieldSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
-({ uri: _modDef8121 });
+({ uri: _modDef8219 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ShieldSpotIllustration.native.tsx");
 

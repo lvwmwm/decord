@@ -1,22 +1,22 @@
-// Module ID: 15808
-// Function ID: 15809
+// Module ID: 15925
+// Function ID: 15926
 // Name: AIGlyphText
-// Dependencies: [19, 17, 21, 1661, 5299, 15809, 5818, 2]
+// Dependencies: [19, 17, 21, 1662, 5396, 15926, 5914, 2]
 // Exports: AIGlyphText
 
-// Module 15808 (AIGlyphText)
+// Module 15925 (AIGlyphText)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import useToken2 from "useToken" /* 5818 */;
-import AIGlyphFont from "AIGlyphFont" /* 15809 */;
+import useToken2 from "useToken" /* 5914 */;
+import AIGlyphFont from "AIGlyphFont" /* 15926 */;
 import react from "react" /* 19 */;
-import module_1661 from "module_1661" /* 1661 */;
-import createStyles from "createStyles" /* 5299 */;
+import module_1662 from "module_1662" /* 1662 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const Text = react_native.Text;
 const jsx = Fragment.jsx;
-let closure_4 = module_1661.createAnimatedComponent(Text);
+let closure_4 = module_1662.createAnimatedComponent(Text);
 let closure_5 = createStyles.createStyles((fontSize, color) => {
   const obj = { glyph: { color, fontFamily: AIGlyphFont.AI_GLYPH_FONT_FAMILY_NATIVE, fontSize, lineHeight: fontSize, textAlign: "center", includeFontPadding: false } };
   ({ color, fontFamily: AIGlyphFont.AI_GLYPH_FONT_FAMILY_NATIVE, fontSize, lineHeight: fontSize, textAlign: "center", includeFontPadding: false });

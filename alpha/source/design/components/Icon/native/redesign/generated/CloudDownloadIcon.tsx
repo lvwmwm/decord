@@ -1,14 +1,14 @@
-// Module ID: 19772
-// Function ID: 19773
+// Module ID: 19887
+// Function ID: 19888
 // Name: CloudDownloadIcon
-// Dependencies: [19, 21, 575, 6022, 19773, 2]
+// Dependencies: [19, 21, 575, 6118, 19888, 2]
 // Exports: CloudDownloadIcon
 
-// Module 19772 (CloudDownloadIcon)
+// Module 19887 (CloudDownloadIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 19773 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 19888 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

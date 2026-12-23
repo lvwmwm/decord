@@ -1,21 +1,21 @@
-// Module ID: 8733
-// Function ID: 8734
+// Module ID: 8837
+// Function ID: 8838
 // Name: GuildSpaceLeaderboardSystemMessage
-// Dependencies: [5151, 1391, 5299, 575, 5220, 8536, 5923, 8544, 1114, 8546, 8520, 8734, 8548, 2]
+// Dependencies: [5248, 1392, 5396, 575, 5317, 8634, 6019, 8642, 1114, 8644, 8618, 8838, 8646, 2]
 // Exports: createGuildSpaceLeaderboardSystemMessage
 
-// Module 8733 (GuildSpaceLeaderboardSystemMessage)
+// Module 8837 (GuildSpaceLeaderboardSystemMessage)
 import nativeDefault from "native" /* 575 */;
-import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5220 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5923 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8520 */;
-import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8536 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8544 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8546 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8734 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import UserStore from "UserStore" /* 1391 */;
-import createStyles from "createStyles" /* 5299 */;
+import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5317 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6019 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8618 */;
+import GuildLeaderboardSystemMessageCopy from "GuildLeaderboardSystemMessageCopy" /* 8634 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8642 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8644 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8838 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import UserStore from "UserStore" /* 1392 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let obj = { iconTintColor: nativeDefault.colors.ICON_MUTED };
@@ -123,7 +123,7 @@ export function createGuildSpaceLeaderboardSystemMessage(theme) {
           }
           const obj5 = { content: formatToParts(message2, obj2), iconUrl: tmpResult10.getAssetUriForEmbed(AssetRegistryDefault), iconTintColor: tmp16.iconTintColor };
           tmpResult10 = renderer_EmbedUtils;
-          const merged1 = Object.assign(tmp26(8548)(theme));
+          const merged1 = Object.assign(tmp26(8646)(theme));
           return obj5;
         }
       }

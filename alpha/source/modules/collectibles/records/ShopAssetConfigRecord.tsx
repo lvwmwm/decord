@@ -1,9 +1,9 @@
-// Module ID: 8435
-// Function ID: 8436
+// Module ID: 8533
+// Function ID: 8534
 // Name: ShopAssetConfigRecord
 // Dependencies: [2]
 
-// Module 8435 (ShopAssetConfigRecord)
+// Module 8533 (ShopAssetConfigRecord)
 import size from "module_2" /* 2 */;
 
 class AssetDisplayConfigRecord {

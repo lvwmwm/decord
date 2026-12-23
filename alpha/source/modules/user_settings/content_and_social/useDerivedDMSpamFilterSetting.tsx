@@ -1,17 +1,17 @@
-// Module ID: 17228
-// Function ID: 17229
+// Module ID: 17343
+// Function ID: 17344
 // Name: useDerivedDMSpamFilterSetting
-// Dependencies: [1391, 5129, 5127, 504, 5967, 8410, 1198, 2]
+// Dependencies: [1392, 5226, 5224, 504, 6063, 8508, 1198, 2]
 // Exports: useDerivedDmSpamFilterSettingValue
 
-// Module 17228 (useDerivedDMSpamFilterSetting)
+// Module 17343 (useDerivedDMSpamFilterSetting)
 import get_initialized from "get initialized" /* 504 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import UserSettings from "UserSettings" /* 5127 */;
-import DMSafetyConstants from "DMSafetyConstants" /* 5129 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5967 */;
-import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8410 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import DMSafetyConstants from "DMSafetyConstants" /* 5226 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6063 */;
+import SettingsDefaultFeature from "SettingsDefaultFeature" /* 8508 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = DMSafetyConstants.ExplicitContentFilterToDmSpamFilterV2;

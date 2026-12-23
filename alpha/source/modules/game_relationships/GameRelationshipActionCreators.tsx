@@ -1,13 +1,13 @@
-// Module ID: 10707
-// Function ID: 10708
+// Module ID: 10820
+// Function ID: 10821
 // Name: GameRelationshipActionCreators
-// Dependencies: [5, 1071, 5980, 5734, 1114, 1288, 5306, 2]
+// Dependencies: [5, 1071, 6076, 5830, 1114, 1289, 5403, 2]
 
-// Module 10707 (GameRelationshipActionCreators)
+// Module 10820 (GameRelationshipActionCreators)
 import intl3 from "intl" /* 1114 */;
-import shared from "shared" /* 5306 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5980 */;
+import shared from "shared" /* 5403 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6076 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -136,7 +136,7 @@ obj = {
     }
     ({ userId, applicationId } = arg0);
     const FRIEND = constants.FRIEND;
-    const HTTP = onSuccess(1288).HTTP;
+    const HTTP = onSuccess(1289).HTTP;
     const request = { url: closure_4.USER_GAME_RELATIONSHIP(userId, applicationId), body: { type: FRIEND }, oldFormErrors: true, rejectWithError: false };
     const putResult = HTTP.put(request);
     const nextPromise = putResult.then(() => {

@@ -1,13 +1,13 @@
-// Module ID: 16302
-// Function ID: 16303
+// Module ID: 16425
+// Function ID: 16426
 // Name: HideFriendRequestNotesUtils
-// Dependencies: [5241, 5127, 8414, 504, 2]
+// Dependencies: [5338, 5224, 8512, 504, 2]
 // Exports: useFriendRequestNote, useHideFriendRequestNotes
 
-// Module 16302 (HideFriendRequestNotesUtils)
-import UserSettings from "UserSettings" /* 5127 */;
-import useUserIsTeen from "useUserIsTeen" /* 8414 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
+// Module 16425 (HideFriendRequestNotesUtils)
+import UserSettings from "UserSettings" /* 5224 */;
+import useUserIsTeen from "useUserIsTeen" /* 8512 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

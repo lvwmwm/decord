@@ -1,21 +1,21 @@
-// Module ID: 18982
-// Function ID: 18983
+// Module ID: 19100
+// Function ID: 19101
 // Name: GuildsBarFavorites
-// Dependencies: [19, 5497, 1071, 21, 18965, 10884, 504, 18983, 18968, 15586, 18750, 1114, 18984, 9968, 575, 2]
+// Dependencies: [19, 5594, 1071, 21, 19083, 10997, 504, 19101, 19086, 15703, 18865, 1114, 19102, 10082, 575, 2]
 
-// Module 18982 (GuildsBarFavorites)
+// Module 19100 (GuildsBarFavorites)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import StarIcon2 from "StarIcon" /* 9968 */;
-import FavoritesHooks from "FavoritesHooks" /* 10884 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18965 */;
-import useGuildsBarBottomRightBadgeDefault from "useGuildsBarBottomRightBadge" /* 18968 */;
-import useFavoritesGuildUnreadsDefault from "useFavoritesGuildUnreads" /* 18983 */;
+import StarIcon2 from "StarIcon" /* 10082 */;
+import FavoritesHooks from "FavoritesHooks" /* 10997 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19083 */;
+import useGuildsBarBottomRightBadgeDefault from "useGuildsBarBottomRightBadge" /* 19086 */;
+import useFavoritesGuildUnreadsDefault from "useFavoritesGuildUnreads" /* 19101 */;
 import react from "react" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 5497 */;
+import FavoriteStore from "FavoriteStore" /* 5594 */;
 import size from "module_2" /* 2 */;
 
 const GuildsBarAnimatedItemWrapperDefault = GuildsBarAnimatedItemWrapper;
@@ -72,7 +72,7 @@ const memoResult = react.memo(function GuildsBarFavorites() {
   let intl = intl2.intl;
   const StarIcon = StarIcon2.StarIcon;
   const colors = nativeDefault.colors;
-  return <tmp9 selected={isFavoritesGuildSelected} circle={false} unread={unread} styles={guildsBarAnimatedWrapperStyles} cutouts={cutouts} overState="DARK" config={memo} accessibilityActions={accessibilityActions} onAccessibilityAction={onAccessibilityAction} label={intl.string(intl2.t.wMWyci)} externalChildren={badge2} expandedChildren="center">{null}</tmp9>;
+  return <tmp9 selected={isFavoritesGuildSelected} circle={false} unread={unread} styles={guildsBarAnimatedWrapperStyles} cutouts={cutouts} overState="DARK" config={memo} accessibilityActions={accessibilityActions} onAccessibilityAction={onAccessibilityAction} label={intl.string(intl2.t.wMWyci)} externalChildren={badge2} expandedChildren={24}>{24}</tmp9>;
 });
 const result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarFavorites.tsx");
 

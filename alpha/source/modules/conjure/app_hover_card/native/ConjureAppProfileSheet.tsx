@@ -1,24 +1,24 @@
-// Module ID: 12710
-// Function ID: 12711
+// Module ID: 12825
+// Function ID: 12826
 // Name: ConjureAppProfileSheet
-// Dependencies: [19, 17, 5203, 21, 5299, 575, 5736, 12709, 12711, 12241, 12712, 6769, 5826, 6887, 5827, 1114, 4434, 12713, 7776, 12706, 12717, 12737, 12755, 12756, 2]
+// Dependencies: [19, 17, 5300, 21, 5396, 575, 5832, 12824, 12826, 12355, 12827, 6865, 5922, 6983, 5923, 1114, 4497, 12828, 7874, 12821, 12832, 12852, 12870, 12871, 2]
 // Exports: default
 
-// Module 12710 (ConjureAppProfileSheet)
+// Module 12825 (ConjureAppProfileSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12241 */;
-import useConjureSharedProjectFrameDefault from "useConjureSharedProjectFrame" /* 12706 */;
-import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 12709 */;
-import ConjureAppProfileDefault from "ConjureAppProfile" /* 12713 */;
-import ConjureAppProfileActionsDefault from "ConjureAppProfileActions" /* 12737 */;
-import useConjureProjectPeople from "useConjureProjectPeople" /* 12755 */;
-import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator" /* 12756 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12355 */;
+import useConjureSharedProjectFrameDefault from "useConjureSharedProjectFrame" /* 12821 */;
+import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 12824 */;
+import ConjureAppProfileDefault from "ConjureAppProfile" /* 12828 */;
+import ConjureAppProfileActionsDefault from "ConjureAppProfileActions" /* 12852 */;
+import useConjureProjectPeople from "useConjureProjectPeople" /* 12870 */;
+import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator" /* 12871 */;
 import react from "react" /* 19 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -80,7 +80,7 @@ function ReadyProfileSheetContent(arg0) {
   } else {
     const obj2 = { accessibilityViewIsModal: true, onAccessibilityEscape: hideSheet, children: items1 };
     const obj3 = { shared, guildId, channelId, ticket, onClose: hideSheet };
-    items1 = [closure_6(tmp3(12717), obj3), ];
+    items1 = [closure_6(tmp3(12832), obj3), ];
     const obj4 = { application: shared.application, coverURL: null, onCoverError, onClose: hideSheet, types: [], hasFullDescription: true, actions: closure_7(Stack, obj5), footer: closure_6(Creator, obj8) };
     obj5 = { spacing: nativeDefault.space.PX_16, children: items2 };
     const tmp3Result = ConjureAppProfileDefault;

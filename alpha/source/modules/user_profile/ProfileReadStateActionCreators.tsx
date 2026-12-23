@@ -1,19 +1,18 @@
-// Module ID: 16286
-// Function ID: 16287
+// Module ID: 16409
+// Function ID: 16410
 // Name: ProfileReadStateActionCreators
-// Dependencies: [5, 8870, 1391, 7925, 3, 7934, 16256, 16257, 7933, 1288, 16287, 572, 2]
+// Dependencies: [5, 8984, 1392, 8023, 3, 8032, 16380, 8031, 1289, 16410, 572, 2]
 // Exports: ackProfileWidgets, ackProfileWishlist, canAckProfileWishlist
 
-// Module 16286 (ProfileReadStateActionCreators)
+// Module 16409 (ProfileReadStateActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
-import ProfileReadStateUtils from "ProfileReadStateUtils" /* 7933 */;
-import ProfileReadStateSection from "ProfileReadStateSection" /* 7934 */;
-import ProfileReadStateExperiment from "ProfileReadStateExperiment" /* 16256 */;
-import ProfileWidgetReadStateExperiment from "ProfileWidgetReadStateExperiment" /* 16257 */;
+import ProfileReadStateUtils from "ProfileReadStateUtils" /* 8031 */;
+import ProfileReadStateSection from "ProfileReadStateSection" /* 8032 */;
+import ProfileWidgetReadStateExperiment from "ProfileWidgetReadStateExperiment" /* 16380 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import WishlistStore from "WishlistStore" /* 8870 */;
-import UserStore from "UserStore" /* 1391 */;
-import UserProfileStore from "UserProfileStore" /* 7925 */;
+import WishlistStore from "WishlistStore" /* 8984 */;
+import UserStore from "UserStore" /* 1392 */;
+import UserProfileStore from "UserProfileStore" /* 8023 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -27,15 +26,14 @@ function canTrackProfile(arg0, arg1) {
   }
   let tmp3 = arg0 !== id;
   if (tmp3) {
-    let tmp7;
-    if (ProfileReadStateSection.ProfileReadStateSection.WISHLIST === arg1) {
-      const tmp5Result = ProfileReadStateExperiment;
-      tmp7 = null != tmp5Result.getProfileReadStateConfigPeek();
-    } else if (ProfileReadStateSection.ProfileReadStateSection.WIDGETS === arg1) {
-      const tmp5Result2 = ProfileWidgetReadStateExperiment;
-      tmp7 = null != tmp5Result2.getProfileWidgetReadStateConfigPeek();
+    let flag = true;
+    if (ProfileReadStateSection.ProfileReadStateSection.WISHLIST !== arg1) {
+      if (ProfileReadStateSection.ProfileReadStateSection.WIDGETS === arg1) {
+        const tmp5Result = ProfileWidgetReadStateExperiment;
+        flag = null != tmp5Result.getProfileWidgetReadStateConfigPeek();
+      }
     }
-    tmp3 = tmp7;
+    tmp3 = flag;
   }
   return tmp3;
 }
@@ -213,9 +211,9 @@ obj = function _sendAck() {
                   return { value: "JSON", done: null };
                 } else {
                   const obj7 = { type: "PROFILE_READ_STATE_ACK", ownerId, ackedAt };
-                  const dispatch = closure_133_1(closure_133_2[11]).dispatch;
-                  closure_133_1(closure_133_2[11]);
-                  const obj8 = closure_133_0(closure_133_2[8]);
+                  const dispatch = closure_133_1(closure_133_2[10]).dispatch;
+                  closure_133_1(closure_133_2[10]);
+                  const obj8 = closure_133_0(closure_133_2[7]);
                   const result = obj8.parseProfileReadState(ackedAt.body);
                   ackedAt = result;
                   if (result == null) {

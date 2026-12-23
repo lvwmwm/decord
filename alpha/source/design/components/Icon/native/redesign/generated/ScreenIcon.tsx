@@ -1,14 +1,14 @@
-// Module ID: 9667
-// Function ID: 9668
+// Module ID: 9781
+// Function ID: 9782
 // Name: ScreenIcon
-// Dependencies: [19, 21, 575, 6022, 9668, 2]
+// Dependencies: [19, 21, 575, 6118, 9782, 2]
 // Exports: ScreenIcon
 
-// Module 9667 (ScreenIcon)
+// Module 9781 (ScreenIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 9668 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 9782 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

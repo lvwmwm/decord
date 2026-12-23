@@ -1,20 +1,20 @@
-// Module ID: 11214
-// Function ID: 11215
+// Module ID: 11328
+// Function ID: 11329
 // Name: ConjureProgressCard
-// Dependencies: [19, 17, 21, 5299, 575, 7723, 11184, 5827, 7777, 7750, 7047, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 7819, 11298, 5923, 7875, 7848, 7143, 2]
 // Exports: default
 
-// Module 11214 (ConjureProgressCard)
+// Module 11328 (ConjureProgressCard)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import CircleXIcon2 from "CircleXIcon" /* 7047 */;
-import reactDefault from "react" /* 7723 */;
-import CircleCheckIcon2 from "CircleCheckIcon" /* 7750 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11184 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import CircleXIcon2 from "CircleXIcon" /* 7143 */;
+import reactDefault from "react" /* 7819 */;
+import CircleCheckIcon2 from "CircleCheckIcon" /* 7848 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11298 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -73,7 +73,7 @@ export default function ConjureProgressCard(arg0) {
   let tmp6Result = null;
   if (null != context) {
     let obj4 = { onPress: context.close };
-    tmp6Result = tmp6(tmp7(7777).ActionSheetCloseButton, obj4);
+    tmp6Result = tmp6(tmp7(7875).ActionSheetCloseButton, obj4);
   }
   items[2] = tmp6Result;
   items2 = [tmp4(closure_5, obj2), , ];
@@ -131,7 +131,7 @@ export default function ConjureProgressCard(arg0) {
   let tmp6Result2 = null;
   if (null != error) {
     let obj6 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: error };
-    tmp6Result2 = tmp6(tmp7(5827).Text, obj6);
+    tmp6Result2 = tmp6(tmp7(5923).Text, obj6);
   }
   items2[2] = tmp6Result2;
   return tmp4(closure_5, obj);

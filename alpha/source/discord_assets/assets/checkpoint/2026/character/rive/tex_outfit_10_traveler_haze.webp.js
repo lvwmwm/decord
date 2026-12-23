@@ -1,8 +1,8 @@
-// Module ID: 13153
-// Function ID: 13154
+// Module ID: 13270
+// Function ID: 13271
 // Dependencies: [2]
 
-// Module 13153
+// Module 13270
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_10_traveler_haze.webp.js");

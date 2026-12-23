@@ -1,28 +1,28 @@
-// Module ID: 9372
-// Function ID: 9373
+// Module ID: 9486
+// Function ID: 9487
 // Name: EventDetailRsvpSheet
-// Dependencies: [19, 17, 5688, 1391, 1082, 21, 5299, 575, 5912, 9373, 9376, 5827, 1114, 8320, 6023, 7734, 504, 1189, 9377, 5499, 5879, 9380, 7063, 6769, 7694, 2]
+// Dependencies: [19, 17, 5784, 1392, 1082, 21, 5396, 575, 6008, 9487, 9490, 5923, 1114, 8418, 6119, 7832, 504, 1189, 9491, 5596, 5975, 9494, 7159, 6865, 7790, 2]
 // Exports: default
 
-// Module 9372 (EventDetailRsvpSheet)
+// Module 9486 (EventDetailRsvpSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import BottomSheetModal from "BottomSheetModal" /* 7063 */;
-import _mod8320 from "module_8320" /* 8320 */;
-import StageSparkleDefault from "StageSparkle" /* 9373 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9376 */;
-import EventDetailTypes from "EventDetailTypes" /* 9380 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import BottomSheetModal from "BottomSheetModal" /* 7159 */;
+import _mod8418 from "module_8418" /* 8418 */;
+import StageSparkleDefault from "StageSparkle" /* 9487 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9490 */;
+import EventDetailTypes from "EventDetailTypes" /* 9494 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5688 */;
-import UserStore from "UserStore" /* 1391 */;
+import PresenceStore from "PresenceStore" /* 5784 */;
+import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
-import TextStyles from "TextStyles" /* 5912 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import TextStyles from "TextStyles" /* 6008 */;
 import size_mod from "module_2" /* 2 */;
 
 let item;
@@ -76,7 +76,7 @@ function RemainingUsersRow(remainingUsersGroup) {
   const tmp = closure_9();
   const obj = { DEPRECATED_style: tmp.userListRow, leading: metroImportDefault(View, obj2), label: intl.formatToPlainString(intl2.t.BdQTfR, obj4) };
   obj2 = { style: tmp.remainingUsersIconContainer, children: metroImportDefault(tmp2, obj3) };
-  const FormRow = _mod8320.FormRow;
+  const FormRow = _mod8418.FormRow;
   obj3 = { source: AssetRegistryDefault, style: tmp.remainingUsersIcon };
   tmp2 = FastImageDefault;
   intl = intl2.intl;
@@ -119,7 +119,7 @@ const memoResult = react.memo(function UserRow(eventUser) {
   let analyticsLocations;
   const guildId = eventUser.guildId;
   const tmp = closure_9();
-  analyticsLocations = analyticsLocations(7734)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7832)().analyticsLocations;
   let obj = eventUser(504);
   const items = [UserStore];
   const stateFromStores = obj.useStateFromStores(items, () => UserStore.getUser(eventUser.user_id));
@@ -141,7 +141,7 @@ const memoResult = react.memo(function UserRow(eventUser) {
     }
   };
   tmp7Result = null;
-  const FormRow = eventUser(8320).FormRow;
+  const FormRow = eventUser(8418).FormRow;
   if (null != stateFromStores) {
     const obj4 = { user: stateFromStores, guildId, isMobileOnline, isVROnline, status, size: eventUser(1189).AvatarSizes.REFRESH_MEDIUM_32, autoStatusCutout: true };
     const Avatar = tmp4(1189).Avatar;
@@ -150,12 +150,12 @@ const memoResult = react.memo(function UserRow(eventUser) {
   const member = eventUser.member;
   obj6 = { user: stateFromStores, nick, usernameStyle: null, nicknameStyle: null };
   nick = undefined;
-  tmp2Result = analyticsLocations(9377);
+  tmp2Result = analyticsLocations(9491);
   if (member != null) {
     nick = member.nick;
   }
   if (nick == null) {
-    const tmp2Result2 = analyticsLocations(5499);
+    const tmp2Result2 = analyticsLocations(5596);
     nick = tmp2Result2.getName(eventUser.user);
   }
   ({ userName: obj5.usernameStyle, userName: obj5.nicknameStyle } = tmp);
@@ -214,7 +214,7 @@ export default function EventDetailRsvpSheet(arg0) {
   }, items);
   if (loading) {
     if (0 === userListItems.length) {
-      let obj2 = { children: closure_7(guildId(6769).ActivityIndicator, obj3) };
+      let obj2 = { children: closure_7(guildId(6865).ActivityIndicator, obj3) };
       obj3 = { style: items1 };
       items1 = [, ];
       class StaticMessageContainer {
@@ -278,7 +278,7 @@ export default function EventDetailRsvpSheet(arg0) {
     }
     tmp8 = closure_7(StaticMessageContainer, obj6);
   } else {
-    let obj = { contentContainerStyle: items4, data: userListItems, renderItem: callback, ItemSeparatorComponent: guildId(8320).FormDivider, keyExtractor };
+    let obj = { contentContainerStyle: items4, data: userListItems, renderItem: callback, ItemSeparatorComponent: guildId(8418).FormDivider, keyExtractor };
     items4 = [tmp.userList, ];
     class StaticMessageContainer {
       constructor(children) {
@@ -297,7 +297,7 @@ export default function EventDetailRsvpSheet(arg0) {
     }
     tmp6[0] = safeBottomPadding;
     items4[1] = tmp6;
-    const BottomSheetFlashList = guildId(7694).BottomSheetFlashList;
+    const BottomSheetFlashList = guildId(7790).BottomSheetFlashList;
     tmp8 = closure_7(BottomSheetFlashList, obj);
   }
 };

@@ -1,25 +1,25 @@
-// Module ID: 19095
-// Function ID: 19096
+// Module ID: 19213
+// Function ID: 19214
 // Name: useVoicePanelVideoToggle
-// Dependencies: [19, 10022, 5151, 5163, 2139, 5231, 5503, 21, 504, 5913, 15011, 5749, 15014, 1114, 19096, 9382, 10045, 2]
+// Dependencies: [19, 10136, 5248, 5260, 2140, 5328, 5600, 21, 504, 6009, 15128, 5845, 15131, 1114, 19214, 9496, 10159, 2]
 // Exports: default
 
-// Module 19095 (useVoicePanelVideoToggle)
+// Module 19213 (useVoicePanelVideoToggle)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import Constants from "Constants" /* 5503 */;
-import useAlertStore from "useAlertStore" /* 5749 */;
-import StreamPermissionUtils from "StreamPermissionUtils" /* 5913 */;
-import CallsUtils from "CallsUtils" /* 9382 */;
-import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 10045 */;
-import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 15014 */;
-import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 19096 */;
+import Constants from "Constants" /* 5600 */;
+import useAlertStore from "useAlertStore" /* 5845 */;
+import StreamPermissionUtils from "StreamPermissionUtils" /* 6009 */;
+import CallsUtils from "CallsUtils" /* 9496 */;
+import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 10159 */;
+import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 15131 */;
+import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 19214 */;
 import react from "react" /* 19 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10022 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10136 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

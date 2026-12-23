@@ -1,18 +1,18 @@
-// Module ID: 19739
-// Function ID: 19740
+// Module ID: 19854
+// Function ID: 19855
 // Name: ConjureAddToServerScene
-// Dependencies: [19, 17, 5453, 21, 5299, 575, 19384, 2029, 1189, 1508, 504, 10955, 19385, 1509, 19429, 6958, 1636, 8950, 5818, 19436, 8173, 6956, 1114, 5827, 4434, 1382, 1650, 5854, 671, 5841, 2]
+// Dependencies: [19, 17, 5550, 21, 5396, 575, 19502, 2030, 1189, 1509, 504, 11069, 19503, 1510, 19544, 7054, 1637, 9064, 5914, 19551, 8271, 7052, 1114, 5923, 4497, 1383, 1651, 5950, 671, 5937, 2]
 // Exports: default
 
-// Module 19739 (ConjureAddToServerScene)
+// Module 19854 (ConjureAddToServerScene)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import ConjureChatHeader from "ConjureChatHeader" /* 19384 */;
+import ConjureChatHeader from "ConjureChatHeader" /* 19502 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5453 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -291,14 +291,14 @@ export default function ConjureAddToServerScene(projectId) {
   let guildId;
   projectId = projectId.projectId;
   ({ guildId, entryPoint } = projectId);
-  const obj = projectId(1508);
+  const obj = projectId(1509);
   navigation = obj.useNavigation();
   const items = [ConjureProjectStore];
   const items1 = [projectId];
   const obj2 = projectId(504);
   const stateFromStores = obj2.useStateFromStores(items, () => ConjureProjectStore.getProject(projectId), items1);
-  const obj3 = { guildId, platform: projectId(19385).CONJURE_NATIVE_PUBLISH_PLATFORM };
-  const tmp3 = navigation(10955);
+  const obj3 = { guildId, platform: projectId(19503).CONJURE_NATIVE_PUBLISH_PLATFORM };
+  const tmp3 = navigation(11069);
   const tmp3Result = tmp3(projectId, obj3);
   dependencyMap = tmp5;
   const items2 = [navigation, null == stateFromStores || null == tmp3Result];

@@ -1,9 +1,9 @@
-// Module ID: 7494
-// Function ID: 7495
+// Module ID: 7590
+// Function ID: 7591
 // Name: FastestListNativeComponent
 // Dependencies: [17, 106, 65, 114, 2]
 
-// Module 7494 (FastestListNativeComponent)
+// Module 7590 (FastestListNativeComponent)
 import renderElement from "renderElement" /* 114 */;
 import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;

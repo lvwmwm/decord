@@ -1,15 +1,15 @@
-// Module ID: 19607
-// Function ID: 19608
+// Module ID: 19720
+// Function ID: 19721
 // Name: SpiderIllocon
-// Dependencies: [19, 21, 19608, 19609, 19610, 7024, 6023, 2]
+// Dependencies: [19, 21, 19721, 19722, 19723, 7120, 6119, 2]
 
-// Module 19607 (SpiderIllocon)
+// Module 19720 (SpiderIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import react_native from "react-native" /* 7024 */;
-import _modDef19608 from "module_19608" /* 19608 */;
-import _modDef19609 from "module_19609" /* 19609 */;
-import _modDef19610 from "module_19610" /* 19610 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import react_native from "react-native" /* 7120 */;
+import _modDef19721 from "module_19721" /* 19721 */;
+import _modDef19722 from "module_19722" /* 19722 */;
+import _modDef19723 from "module_19723" /* 19723 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -32,19 +32,19 @@ class SpiderIllocon {
     }, items);
     obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
     FastImageDefault;
-    obj2 = num(7024);
+    obj2 = num(7120);
     return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
   }
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19608 };
+let obj2 = { uri: _modDef19721 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19609 };
-({ uri: _modDef19609 });
-obj[3] = { uri: _modDef19610 };
+obj[2] = { uri: _modDef19722 };
+({ uri: _modDef19722 });
+obj[3] = { uri: _modDef19723 };
 SpiderIllocon.asset = { kind: "illocon", width: 64, height: 64 };
-({ uri: _modDef19610 });
+({ uri: _modDef19723 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/SpiderIllocon.native.tsx");
 

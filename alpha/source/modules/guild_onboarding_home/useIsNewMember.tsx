@@ -1,15 +1,15 @@
-// Module ID: 7837
-// Function ID: 7838
+// Module ID: 7935
+// Function ID: 7936
 // Name: useIsNewMember
-// Dependencies: [5205, 5212, 5218, 1409, 1088, 504, 2]
+// Dependencies: [5302, 5309, 5315, 1410, 1088, 504, 2]
 // Exports: default, getIsNewMember
 
-// Module 7837 (useIsNewMember)
+// Module 7935 (useIsNewMember)
 import DurationsDefault from "Durations" /* 1088 */;
-import FlagUtils from "FlagUtils" /* 1409 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5218 */;
-import ImpersonateStore from "ImpersonateStore" /* 5205 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
+import FlagUtils from "FlagUtils" /* 1410 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5315 */;
+import ImpersonateStore from "ImpersonateStore" /* 5302 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

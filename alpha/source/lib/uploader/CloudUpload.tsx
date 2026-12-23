@@ -1,24 +1,24 @@
-// Module ID: 6635
-// Function ID: 6636
+// Module ID: 6731
+// Function ID: 6732
 // Name: CloudUpload
-// Dependencies: [109, 5, 32, 5830, 1196, 5640, 1071, 3, 1288, 6636, 6637, 6646, 1088, 559, 6681, 12, 1484, 6648, 6683, 6668, 6684, 6685, 6689, 1245, 6647, 6638, 6690, 6691, 2127, 1259, 2]
+// Dependencies: [109, 5, 32, 5926, 1196, 5737, 1071, 3, 1289, 6732, 6733, 6742, 1088, 559, 6777, 12, 1485, 6744, 6779, 6764, 6780, 6781, 6785, 1245, 6743, 6734, 6786, 6787, 2128, 1259, 2]
 
-// Module 6635 (CloudUpload)
+// Module 6731 (CloudUpload)
 import LoggerDefault from "Logger" /* 3 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import UploadPlatform from "UploadPlatform" /* 6637 */;
-import InlineUploaderDefault from "InlineUploader" /* 6681 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import UploadPlatform from "UploadPlatform" /* 6733 */;
+import InlineUploaderDefault from "InlineUploader" /* 6777 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import DevSettingsStore from "DevSettingsStore" /* 5830 */;
+import DevSettingsStore from "DevSettingsStore" /* 5926 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
-import NetworkStore from "NetworkStore" /* 5640 */;
+import NetworkStore from "NetworkStore" /* 5737 */;
 import Constants from "Constants" /* 1071 */;
-import Upload from "Upload" /* 6636 */;
+import Upload from "Upload" /* 6732 */;
 import size_mod from "module_2" /* 2 */;
 
 let c0, c5, c8, c9, createAttachmentURL;
@@ -233,13 +233,13 @@ class CloudUpload extends Upload {
         if (typeof obj.origin === "string") {
           origin = obj.origin;
         } else {
-          origin = tmp11(6636).UploadOrigin[obj.origin];
+          origin = tmp11(6732).UploadOrigin[obj.origin];
         }
         uploadAnalytics.origin = origin;
       }
       const self3 = this;
       const self4 = this;
-      const defaultHttpClient = new tmp11(6646).DefaultHttpClient();
+      const defaultHttpClient = new tmp11(6742).DefaultHttpClient();
       obj._uploadHttpClient = defaultHttpClient;
       obj._libdiscoreEnabled = false;
       return obj;

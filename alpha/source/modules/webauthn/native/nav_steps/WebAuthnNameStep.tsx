@@ -1,19 +1,19 @@
-// Module ID: 17175
-// Function ID: 17176
+// Module ID: 17290
+// Function ID: 17291
 // Name: WebAuthnNameStep
-// Dependencies: [5, 32, 19, 17, 1071, 21, 5299, 7431, 1508, 5990, 6018, 1114, 8320, 1189, 5841, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 5396, 7527, 1509, 6086, 6114, 1114, 8418, 1189, 5937, 2]
 // Exports: default
 
-// Module 17175 (WebAuthnNameStep)
+// Module 17290 (WebAuthnNameStep)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import useNavigation from "useNavigation" /* 1508 */;
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7431 */;
+import useNavigation from "useNavigation" /* 1509 */;
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7527 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c1, c4, dependencyMap;
@@ -23,8 +23,8 @@ let metroImportAll;
 let tmp;
 const intl4 = tmp(1114);
 const native = tmp(1189);
-const components_Button_Button = tmp(5841);
-const _mod8320 = tmp(8320);
+const components_Button_Button = tmp(5937);
+const _mod8418 = tmp(8418);
 const View = react_native.View;
 const UserSettingsSections = Constants.UserSettingsSections;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);
@@ -149,12 +149,12 @@ export default function WebAuthnNameStep() {
   first1 = tmp5Result[0];
   let obj3 = { children: items };
   const tmp12 = tmp5Result[1];
-  const Form = _mod8320.Form;
+  const Form = _mod8418.Form;
   let obj4 = { showTopContainer: false, value: first1, onChange: tmp12, style: tmp3.margin, error: tmp9, title: intl.string(intl4.t["Jzd+z/"]), placeholder: intl2.string(intl4.t["I/sJtJ"]), disabled: first, clearButtonVisibility: native.ClearButtonVisibility.WITH_CONTENT, autoFocus: true, showBorder: true, required: true, large: true };
-  const FormInput = _mod8320.FormInput;
+  const FormInput = _mod8418.FormInput;
   intl = intl4.intl;
   intl2 = intl4.intl;
-  items = [closure_8(FormInput, obj4), closure_8(_mod8320.FormDivider, {}), ];
+  items = [closure_8(FormInput, obj4), closure_8(_mod8418.FormDivider, {}), ];
   let obj5 = { style: tmp3.margin, children: closure_8(Button, obj6) };
   obj6 = {
     onPress() {

@@ -1,19 +1,19 @@
-// Module ID: 13518
-// Function ID: 13519
+// Module ID: 13635
+// Function ID: 13636
 // Name: AppLauncherTextInputOption
-// Dependencies: [32, 19, 17, 1394, 21, 5299, 7057, 12585, 2125, 11425, 13515, 11086, 1189, 13519, 1382, 13520, 2026, 11859, 2]
+// Dependencies: [32, 19, 17, 1395, 21, 5396, 7153, 12700, 2126, 11539, 13632, 11200, 1189, 13636, 1383, 13637, 2027, 11973, 2]
 // Exports: default
 
-// Module 13518 (AppLauncherTextInputOption)
+// Module 13635 (AppLauncherTextInputOption)
 import react_native from "react-native" /* 17 */;
-import EmojiConstants from "EmojiConstants" /* 1394 */;
-import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2026 */;
-import TopEmojisUtils from "TopEmojisUtils" /* 11425 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11859 */;
+import EmojiConstants from "EmojiConstants" /* 1395 */;
+import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
+import TopEmojisUtils from "TopEmojisUtils" /* 11539 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11973 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,12 +37,12 @@ export default function AppLauncherTextInputOption(initialValue) {
   let items3;
   let items4;
   let items5;
-  let maxLength;
   let obj5;
   let onChangeText;
   let onEndEditing;
   let onPressIn;
   let option;
+  let result;
   let tmp16;
   let tmp17;
   let tmp6;
@@ -157,7 +157,7 @@ export default function AppLauncherTextInputOption(initialValue) {
     value,
     style: items4,
     selectionColor: "t",
-    maxLength,
+    maxLength: result,
     autoComplete: null,
     onChangeText,
     onSelectionChange(nativeEvent) {
@@ -180,11 +180,13 @@ export default function AppLauncherTextInputOption(initialValue) {
     onPressIn
   };
   items4 = [inputStyles.text, tmp.stringOptionInput];
-  maxLength = undefined;
+  result = undefined;
   tmp16 = ref;
   tmp17 = value;
   if (option.type === tmp2(guildId[8]).ApplicationCommandOptionType.STRING) {
-    maxLength = option.maxLength;
+    if (null != option.maxLength) {
+      result = 2 * option.maxLength;
+    }
   }
   if (option.type === tmp2(guildId[8]).ApplicationCommandOptionType.INTEGER) {
     let str3 = "numbers-and-punctuation";

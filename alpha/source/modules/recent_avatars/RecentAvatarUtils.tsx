@@ -1,17 +1,17 @@
-// Module ID: 8798
-// Function ID: 8799
+// Module ID: 9077
+// Function ID: 9078
 // Name: RecentAvatarUtils
-// Dependencies: [1071, 1418, 1452, 1495, 1114, 7427, 1258, 2]
+// Dependencies: [1071, 1419, 1453, 1496, 1114, 7523, 1258, 2]
 // Exports: generateAvatarDescription, generateRecentAvatarFileDetails, getImageFormat, getPendingAvatarSrc
 
-// Module 8798 (RecentAvatarUtils)
+// Module 9077 (RecentAvatarUtils)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import AvatarUtils from "AvatarUtils" /* 1418 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1452 */;
-import _modDef1495 from "module_1495" /* 1495 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7427 */;
+import AvatarUtils from "AvatarUtils" /* 1419 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1453 */;
+import _modDef1496 from "module_1496" /* 1496 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7523 */;
 import size_mod from "module_2" /* 2 */;
 
 function getArchivedAvatarURL(allowWebp) {
@@ -54,7 +54,7 @@ function getArchivedAvatarURL(allowWebp) {
       let str6 = "gif";
       if (flag) {
         str6 = "gif";
-        if (tmp2(1418).SUPPORTS_WEBP) {
+        if (tmp2(1419).SUPPORTS_WEBP) {
           str6 = "webp";
         }
       }
@@ -67,7 +67,7 @@ function getArchivedAvatarURL(allowWebp) {
     obj3 = ImageLoaderUtils;
     const tmp6 = require;
     if (isAnimatedIconHashResult) {
-      const tmp6Result = tmp6(1418);
+      const tmp6Result = tmp6(1419);
       isAnimatedIconHashResult = tmp6Result.isAnimatedIconHash(storageHash);
     }
     if (isAnimatedIconHashResult) {
@@ -75,7 +75,7 @@ function getArchivedAvatarURL(allowWebp) {
     }
     const _HermesInternal2 = HermesInternal;
     const ARCHIVED_AVATARResult = Endpoints.ARCHIVED_AVATAR(userId, avatarId, storageHash, str2);
-    const obj5 = _modDef1495;
+    const obj5 = _modDef1496;
     return "" + combined + ARCHIVED_AVATARResult + "?" + obj5.stringify(obj2);
   }
   str2 = "jpg";
@@ -112,7 +112,7 @@ export function getImageFormat(canAnimate) {
       let str5 = "gif";
       if (flag2) {
         str5 = "gif";
-        if (tmp(1418).SUPPORTS_WEBP) {
+        if (tmp(1419).SUPPORTS_WEBP) {
           str5 = "webp";
         }
       }

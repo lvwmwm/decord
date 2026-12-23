@@ -1,17 +1,17 @@
-// Module ID: 16889
-// Function ID: 16890
+// Module ID: 17004
+// Function ID: 17005
 // Name: UserProfileUpsellButton
-// Dependencies: [19, 1071, 1393, 21, 5299, 7734, 6119, 1259, 5841, 10074, 1114, 8837, 2]
+// Dependencies: [19, 1071, 1394, 21, 5396, 7832, 6215, 1259, 5937, 10188, 1114, 8914, 2]
 // Exports: default
 
-// Module 16889 (UserProfileUpsellButton)
+// Module 17004 (UserProfileUpsellButton)
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import PremiumConstants from "PremiumConstants" /* 1393 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10074 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10188 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -29,8 +29,8 @@ export default function UserProfileUpsellButton(analyticsObject) {
   let analyticsLocations;
   const label = analyticsObject.label;
   const tmp = closure_10();
-  analyticsLocations = analyticsLocations(7734)().analyticsLocations;
-  let obj = analyticsObject(6119);
+  analyticsLocations = analyticsLocations(7832)().analyticsLocations;
+  let obj = analyticsObject(6215);
   let nitroTrialCtaOverride = obj.useNitroTrialCtaOverride();
   const items = [analyticsLocations, analyticsObject];
   const effect = react.useEffect(() => {
@@ -40,7 +40,7 @@ export default function UserProfileUpsellButton(analyticsObject) {
     const obj = AnalyticsUtilsDefault;
     obj.track(metroImportDefault.PREMIUM_UPSELL_VIEWED, obj2);
   }, items);
-  const Button = analyticsObject(5841).Button;
+  const Button = analyticsObject(5937).Button;
   if (nitroTrialCtaOverride == null) {
     nitroTrialCtaOverride = label;
   }

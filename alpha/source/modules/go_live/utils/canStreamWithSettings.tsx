@@ -1,13 +1,13 @@
-// Module ID: 12620
-// Function ID: 12621
+// Module ID: 12735
+// Function ID: 12736
 // Name: canStreamWithSettings
-// Dependencies: [5598, 12621, 12622, 2]
+// Dependencies: [5695, 12736, 12737, 2]
 // Exports: default
 
-// Module 12620 (canStreamWithSettings)
-import GoLiveAutoQualityExperiment from "GoLiveAutoQualityExperiment" /* 12621 */;
-import canUseStreamSettingDefault from "canUseStreamSetting" /* 12622 */;
-import StreamSettingsConstants from "StreamSettingsConstants" /* 5598 */;
+// Module 12735 (canStreamWithSettings)
+import GoLiveAutoQualityExperiment from "GoLiveAutoQualityExperiment" /* 12736 */;
+import canUseStreamSettingDefault from "canUseStreamSetting" /* 12737 */;
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5695 */;
 import size from "module_2" /* 2 */;
 
 let c3;

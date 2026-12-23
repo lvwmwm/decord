@@ -1,18 +1,18 @@
-// Module ID: 14150
-// Function ID: 14151
+// Module ID: 14267
+// Function ID: 14268
 // Name: ActivitiesPrivateChannelCallTooltip
-// Dependencies: [19, 17, 5300, 2152, 21, 5299, 504, 1661, 5853, 1189, 1114, 5841, 2]
+// Dependencies: [19, 17, 5397, 2153, 21, 5396, 504, 1662, 5949, 1189, 1114, 5937, 2]
 // Exports: default
 
-// Module 14150 (ActivitiesPrivateChannelCallTooltip)
+// Module 14267 (ActivitiesPrivateChannelCallTooltip)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import _modDef1661 from "module_1661" /* 1661 */;
-import Constants from "Constants" /* 2152 */;
+import _modDef1662 from "module_1662" /* 1662 */;
+import Constants from "Constants" /* 2153 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
-import createStyles from "createStyles" /* 5299 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let items;
@@ -20,9 +20,9 @@ let obj2;
 let tmp2;
 const intl4 = tmp2(1114);
 const native = tmp2(1189);
-const _mod1661 = tmp2(1661);
-const components_Button_Button = tmp2(5841);
-const timing_timing = tmp2(5853);
+const _mod1662 = tmp2(1662);
+const components_Button_Button = tmp2(5937);
+const timing_timing = tmp2(5949);
 let View = react_native.View;
 const helpdeskUrl = Constants.EMBEDDED_ACTIVITIES_BLOG_POST_URL;
 const jsx = Fragment.jsx;
@@ -57,10 +57,10 @@ export default function ActivitiesPrivateChannelCallTooltip(onClosePress) {
     num = 0;
   }
   const items1 = [closure_9, , , , , , ];
-  const useAnimatedStyle = _mod1661.useAnimatedStyle;
-  _mod1661;
-  items1[1] = _mod1661.withRepeat;
-  items1[2] = _mod1661.withSequence;
+  const useAnimatedStyle = _mod1662.useAnimatedStyle;
+  _mod1662;
+  items1[1] = _mod1662.withRepeat;
+  items1[2] = _mod1662.withSequence;
   items1[3] = timing_timing.withTiming;
   items1[4] = 40;
   items1[5] = num;
@@ -91,7 +91,7 @@ export default function ActivitiesPrivateChannelCallTooltip(onClosePress) {
   ActivitiesPrivateChannelCallTooltipTsx1.__initData = tmp5;
   const animatedStyle = useAnimatedStyle(ActivitiesPrivateChannelCallTooltipTsx1);
   const items3 = [tmp.tooltipContainer, animatedStyle];
-  View = _modDef1661.View;
+  View = _modDef1662.View;
   ({ containerStyle: tmp.tooltip, labelStyle: tmp.tooltipText, arrowStyle: tmp.arrow, label: intl.format(intl4.t.xAW71b, obj4), title: intl2.string(intl4.t.HOPqzR), children: null });
   const Tooltip = native.Tooltip;
   intl = intl4.intl;

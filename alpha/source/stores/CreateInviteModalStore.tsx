@@ -1,18 +1,18 @@
-// Module ID: 10809
-// Function ID: 10810
+// Module ID: 10922
+// Function ID: 10923
 // Name: CreateInviteModalStore
-// Dependencies: [5151, 5163, 8063, 1071, 10810, 10812, 38, 504, 572, 2]
+// Dependencies: [5248, 5260, 8161, 1071, 10923, 10925, 38, 504, 572, 2]
 
-// Module 10809 (CreateInviteModalStore)
+// Module 10922 (CreateInviteModalStore)
 import _modDef38 from "module_38" /* 38 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10810 */;
-import DefaultInviteExpirationExperiments from "DefaultInviteExpirationExperiments" /* 10812 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import InstantInviteStore from "InstantInviteStore" /* 8063 */;
+import InstantInviteUtilsDefault from "InstantInviteUtils" /* 10923 */;
+import DefaultInviteExpirationExperiments from "DefaultInviteExpirationExperiments" /* 10925 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import InstantInviteStore from "InstantInviteStore" /* 8161 */;
 import size from "module_2" /* 2 */;
 
 let c8, closure_6, closure_7, invite;

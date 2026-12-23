@@ -1,14 +1,14 @@
-// Module ID: 18212
-// Function ID: 18213
+// Module ID: 18327
+// Function ID: 18328
 // Name: NitroWumpusFlightRight3dIllustration
-// Dependencies: [19, 21, 18213, 18214, 18215, 7024, 6023, 2]
+// Dependencies: [19, 21, 18328, 18329, 18330, 7120, 6119, 2]
 
-// Module 18212 (NitroWumpusFlightRight3dIllustration)
+// Module 18327 (NitroWumpusFlightRight3dIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7024 */;
-import _modDef18213 from "module_18213" /* 18213 */;
-import _modDef18214 from "module_18214" /* 18214 */;
-import _modDef18215 from "module_18215" /* 18215 */;
+import react_native from "react-native" /* 7120 */;
+import _modDef18328 from "module_18328" /* 18328 */;
+import _modDef18329 from "module_18329" /* 18329 */;
+import _modDef18330 from "module_18330" /* 18330 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class NitroWumpusFlightRight3dIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef18213 };
+let obj2 = { uri: _modDef18328 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef18214 };
+let obj3 = { uri: _modDef18329 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef18215 };
+obj[3] = { uri: _modDef18330 };
 NitroWumpusFlightRight3dIllustration.asset = { kind: "illustration", width: 288, height: 192 };
-({ uri: _modDef18215 });
+({ uri: _modDef18330 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/NitroWumpusFlightRight3dIllustration.native.tsx");
 

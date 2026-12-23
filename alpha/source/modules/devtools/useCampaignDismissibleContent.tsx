@@ -1,25 +1,23 @@
-// Module ID: 18235
-// Function ID: 18236
+// Module ID: 18350
+// Function ID: 18351
 // Name: useCampaignDismissibleContent
-// Dependencies: [32, 5, 19, 1234, 1391, 5142, 5132, 10899, 504, 9762, 2]
+// Dependencies: [32, 5, 19, 1234, 5229, 11012, 504, 9876, 2]
 // Exports: default
 
-// Module 18235 (useCampaignDismissibleContent)
-import DismissibleContentTypes from "DismissibleContentTypes" /* 5142 */;
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9762 */;
+// Module 18350 (useCampaignDismissibleContent)
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9876 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import UserSettingsProtoStore_mod from "UserSettingsProtoStore" /* 1234 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c1, c11, c12, c2, closure_10, closure_2, currentUser, dependencyMap;
+let _require, c1, c11, c12, c2, closure_10, closure_2, dependencyMap;
 
 let obj = function _resetCampaignDismissibleContent() {
-  obj = _asyncToGenerator(async function(arg0, value) {
-    let obj4;
+  obj = _asyncToGenerator(async (arg0, value) => {
+    let obj3;
     let closure_0 = arg0;
     if (c3 === 2) {
       c3 = 3;
@@ -42,54 +40,38 @@ let obj = function _resetCampaignDismissibleContent() {
             throw value;
           } else if (arg0 === 2) {
             c3 = 3;
-            const obj5 = { value, done: true };
-            return obj5;
+            const obj4 = { value, done: true };
+            return obj4;
           } else {
             let closure_1 = tmp3;
-            currentUser = currentUser.getCurrentUser();
-            let isStaffResult;
-            if (currentUser != null) {
-              isStaffResult = currentUser.isStaff();
-            }
-            if (isStaffResult) {
-              const obj3 = require("DismissibleContentTypes");
-              if (obj3.isSnowflakeBoundDismissibleContent(closure_0)) {
-                c2 = 1;
-                c3 = 1;
-                const obj6 = { value: obj4.removeDismissedRecurringContent(closure_0), done: false };
-                obj4 = require("UserSettingsProtoActionCreators");
-                return obj6;
-              }
-            }
-            const _Error = Error;
-            const self = this;
-            const self2 = this;
-            const error = new Error("Staff access is required to reset campaign dismissals.");
-            throw error;
+            c2 = 1;
+            c3 = 1;
+            const obj5 = { value: obj3.removeDismissedRecurringContent(closure_0), done: false };
+            obj3 = require("UserSettingsProtoActionCreators");
+            return obj5;
           }
         } else if (arg0 === 1) {
           c3 = 3;
           throw value;
         } else if (arg0 === 2) {
           c3 = 3;
-          const obj7 = { value, done: true };
-          return obj7;
+          const obj6 = { value, done: true };
+          return obj6;
         } else {
-          obj = closure_129_0(closure_129_1[7]);
+          obj = closure_129_0(closure_129_1[5]);
           const result = obj.overrideDCFLastDCDismissed(null);
           c3 = 3;
           return { value: "JSON", done: null };
         }
-      } catch (tmp17) {
+      } catch (tmp12) {
         c3 = 3;
-        throw tmp17;
+        throw tmp12;
       }
     }
   });
   return obj(...arguments);
 };
 let react = react_mod;
-let UserSettingsProtoStore = UserSettingsProtoStore_mod;
 let result = size.fileFinishedImporting("modules/devtools/useCampaignDismissibleContent.tsx");
 
 export default function useCampaignDismissibleContent(arg0, arg1) {
@@ -97,6 +79,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
   let closure_4;
   let first;
   let first1;
+  let items2;
   _require = arg0;
   function reset() {
     return obj(...arguments);
@@ -147,7 +130,7 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
               c9 = 2;
               function* _loop(c3, value) {
                 function resetCampaignDismissibleContent() {
-                  return closure_1_7(...arguments);
+                  return closure_1_6(...arguments);
                 }
                 if (c1 === 2) {
                   c1 = 3;
@@ -349,9 +332,11 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
     });
     return obj(...arguments);
   };
+  const tmp = _require;
+  let tmp2 = dependencyMap;
   obj = require("get initialized");
-  let items = [UserSettingsProtoStore];
-  dependencyMap = obj.useStateFromStores(items, () => UserSettingsProtoStore.settings.userContent);
+  let items = [items2];
+  dependencyMap = obj.useStateFromStores(items, () => items2.settings.userContent);
   [first, _slicedToArray] = react.useState(false);
   [first1, closure_3] = react.useState(null);
   react = react.useRef(0);
@@ -364,30 +349,29 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
       ref.current = ref.current + 1;
     };
   }, items1);
-  let obj2 = require("CampaignDevToolsUtils");
-  const result = obj2.campaignDismissibleContents(arg1);
-  const flatMapResult = result.flatMap((content) => {
-    let campaignPromotionDismissalStatus;
-    let tmp7;
-    content = content.content;
-    if (null != closure_0) {
-      obj = DismissibleContentTypes;
-      if (obj.isSnowflakeBoundDismissibleContent(content)) {
-        const obj2 = { content, label: tmp, status: campaignPromotionDismissalStatus(tmp2, tmp7) };
-        tmp7 = undefined;
-        campaignPromotionDismissalStatus = tmp3(9762).campaignPromotionDismissalStatus;
-        CampaignDevToolsUtils;
-        if (closure_1 != null) {
-          tmp7 = closure_1.recurringDismissibleContentStates[content];
-        }
-        const items = [obj2];
+  if (null == arg0) {
+    items2 = [];
+  } else {
+    const tmpResult = tmp(9876);
+    const result = tmpResult.campaignDismissibleContents(arg1);
+    items2 = result.map((content) => {
+      let campaignPromotionDismissalStatus;
+      let tmp2;
+      let tmp3;
+      content = content.content;
+      obj = { content, label: content.label, status: campaignPromotionDismissalStatus(tmp2, tmp3) };
+      tmp3 = undefined;
+      campaignPromotionDismissalStatus = CampaignDevToolsUtils.campaignPromotionDismissalStatus;
+      CampaignDevToolsUtils;
+      tmp2 = closure_0;
+      if (closure_1 != null) {
+        tmp3 = closure_1.recurringDismissibleContentStates[content];
       }
-      return [];
-    }
-  });
-  UserSettingsProtoStore = flatMapResult;
-  let obj3 = {
-    contents: flatMapResult,
+      return obj;
+    });
+  }
+  let obj2 = {
+    contents: items2,
     resetting: first,
     error: first1,
     resetOne(content) {
@@ -395,8 +379,8 @@ export default function useCampaignDismissibleContent(arg0, arg1) {
       return reset(items);
     },
     resetAll() {
-      return reset(UserSettingsProtoStore.map((content) => content.content));
+      return reset(items2.map((content) => content.content));
     }
   };
-  return obj3;
+  return obj2;
 };

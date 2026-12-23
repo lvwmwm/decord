@@ -1,24 +1,24 @@
-// Module ID: 18952
-// Function ID: 18953
+// Module ID: 19070
+// Function ID: 19071
 // Name: HomePanelContent
-// Dependencies: [19, 17, 18633, 1071, 18953, 21, 5299, 18639, 18954, 1502, 1661, 13420, 10701, 18642, 9184, 5818, 575, 1362, 5820, 19033, 2]
+// Dependencies: [19, 17, 18748, 1071, 19071, 21, 5396, 18754, 19072, 1503, 1662, 13537, 10814, 18757, 9298, 5914, 575, 1363, 5916, 19151, 2]
 
-// Module 18952 (HomePanelContent)
+// Module 19070 (HomePanelContent)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10701 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13420 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18639 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18953 */;
-import GuildsBarDefault from "GuildsBar" /* 18954 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10814 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13537 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18754 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 19071 */;
+import GuildsBarDefault from "GuildsBar" /* 19072 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import HomeDrawerStore from "HomeDrawerStore" /* 18633 */;
+import HomeDrawerStore from "HomeDrawerStore" /* 18748 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, obj1;
@@ -28,7 +28,7 @@ let c9;
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const react_native = tmp(5820);
+const react_native = tmp(5916);
 function ContentMaskGradient(offsetX) {
   let items2;
   let obj3;
@@ -42,8 +42,8 @@ function ContentMaskGradient(offsetX) {
   const guildsBarPullX = obj.useHomeDrawerState().guildsBarPullX;
   const height = useWindowDimensionsDefault({ ignoreKeyboard: true }).height;
   let items = [closure_12, , , ];
-  const useAnimatedStyle = _mod1661.useAnimatedStyle;
-  _mod1661;
+  const useAnimatedStyle = _mod1662.useAnimatedStyle;
+  _mod1662;
   items[1] = roundToNearestPixelDefault;
   items[2] = offsetX;
   items[3] = guildsBarPullX;
@@ -70,7 +70,7 @@ function ContentMaskGradient(offsetX) {
   const animatedStyle = useAnimatedStyle(HomePanelContentTsx1);
   let obj2 = { pointerEvents: "none", style: items2, children: React4(ThemedGradientDefault, obj3) };
   items2 = [absoluteFill.absoluteFill, animatedStyle];
-  const View = tmp2(1661).View;
+  const View = tmp2(1662).View;
   obj3 = { absolute: true, tall: true, wide: true, mix: true, componentStyles: { height } };
   return React4(View, obj2);
 }
@@ -104,27 +104,27 @@ function HomeDrawerPanelContent() {
   let tmp = GUILD_LIST_WIDTH;
   let tmp2 = closure_11();
   const tmp3 = ref;
-  let obj = ref(18642);
+  let obj = ref(18757);
   const drawerOpen = obj.useDrawerOpen();
-  let obj2 = ref(18639);
+  let obj2 = ref(18754);
   let obj3 = react;
   const doesLandOnHomeDrawer = obj2.useDoesLandOnHomeDrawer();
   ref = react.useRef(null);
-  const obj4 = ref(18639);
+  const obj4 = ref(18754);
   const homeDrawerState = obj4.useHomeDrawerState();
   const panelTranslateX = homeDrawerState.panelTranslateX;
   const guildsBarDrawerStyle = homeDrawerState.guildsBarDrawerStyle;
   const tmp9 = HomeDrawerStore((maxX) => maxX.maxX);
-  const obj5 = ref(9184);
+  const obj5 = ref(9298);
   const isClientThemeOrCustomThemeActive = obj5.useIsClientThemeOrCustomThemeActive();
-  const obj6 = ref(5818);
+  const obj6 = ref(5914);
   const token = obj6.useToken(nativeDefault.colors.BACKGROUND_BASE_LOWEST);
-  const obj7 = ref(5818);
+  const obj7 = ref(5914);
   const token1 = obj7.useToken(nativeDefault.colors.PANEL_BG);
   let items = [closure_14, isClientThemeOrCustomThemeActive, tmp9, , , , ];
-  const useAnimatedStyle = ref(1661).useAnimatedStyle;
-  ref(1661);
-  items[3] = ref(1661).interpolateColor;
+  const useAnimatedStyle = ref(1662).useAnimatedStyle;
+  ref(1662);
+  items[3] = ref(1662).interpolateColor;
   items[4] = panelTranslateX;
   items[5] = token;
   items[6] = token1;
@@ -171,16 +171,16 @@ function HomeDrawerPanelContent() {
       }
     }
   }, items2);
-  const CLAMP = tmp3(1661).Extrapolation.CLAMP;
+  const CLAMP = tmp3(1662).Extrapolation.CLAMP;
   const items3 = [closure_15, , , , , , , , , ];
-  const useAnimatedStyle2 = tmp3(1661).useAnimatedStyle;
-  tmp3(1661);
-  items3[1] = tmp3(1661).interpolate;
+  const useAnimatedStyle2 = tmp3(1662).useAnimatedStyle;
+  tmp3(1662);
+  items3[1] = tmp3(1662).interpolate;
   items3[2] = panelTranslateX;
-  items3[3] = tmp3(18639).INITIAL_OPEN_WIDTH;
+  items3[3] = tmp3(18754).INITIAL_OPEN_WIDTH;
   items3[4] = CLAMP;
   items3[5] = isClientThemeOrCustomThemeActive;
-  items3[6] = tmp3(1661).interpolateColor;
+  items3[6] = tmp3(1662).interpolateColor;
   items3[7] = tmp9;
   items3[8] = token;
   items3[9] = token1;
@@ -221,15 +221,15 @@ function HomeDrawerPanelContent() {
   const animatedStyle2 = useAnimatedStyle2(HomePanelContentTsx3);
   const obj8 = { style: items5, children: tmp37(View2, obj9) };
   items5 = [tmp2.container, animatedStyle];
-  const View = tmp11(1661).View;
+  const View = tmp11(1662).View;
   obj9 = { ref, style: items6, children: items7 };
   items6 = [drawerOpen ? tmp2.guildsListContainerGestured : tmp2.guildLisetContainerDefault, guildsBarDrawerStyle];
-  View2 = tmp11(1661).View;
+  View2 = tmp11(1662).View;
   items7 = [closure_9(GuildsBarDefault, { enableHome: true }), , ];
   const obj10 = { style: items8, pointerEvents: "none", collapsable: false, children: tmp36Result };
   items8 = [tmp2.contentMask, { left: tmp }, animatedStyle2];
   tmp36Result = null;
-  const View3 = tmp11(1661).View;
+  const View3 = tmp11(1662).View;
   tmp37 = closure_10;
   if (isClientThemeOrCustomThemeActive) {
     const obj11 = { offsetX: tmp };
@@ -238,7 +238,7 @@ function HomeDrawerPanelContent() {
   items7[1] = closure_9(View3, obj10);
   let tmp36Result2 = null;
   if (doesLandOnHomeDrawer) {
-    tmp36Result2 = tmp36(tmp11(19033), {});
+    tmp36Result2 = tmp36(tmp11(19151), {});
   }
   items7[2] = tmp36Result2;
   return closure_9(View, obj8);

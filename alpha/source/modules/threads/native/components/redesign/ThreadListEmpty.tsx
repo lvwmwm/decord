@@ -1,18 +1,18 @@
-// Module ID: 19905
-// Function ID: 19906
+// Module ID: 20027
+// Function ID: 20028
 // Name: ThreadListEmpty
-// Dependencies: [19, 17, 21, 5299, 575, 1189, 13569, 5827, 1114, 5841, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 1189, 13686, 5923, 1114, 5937, 2]
 
-// Module 19905 (ThreadListEmpty)
+// Module 20027 (ThreadListEmpty)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13569 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13686 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -51,7 +51,7 @@ const memoResult = react.memo(function ThreadListEmpty(onCreateThreadPress) {
   const tmp4 = React3;
   if (tmp4Result) {
     const obj6 = { onPress: onCreateThreadPress, text: intl3.string(intl4.t.rBIGBL) };
-    const Button = tmp5(5841).Button;
+    const Button = tmp5(5937).Button;
     intl3 = tmp5(1114).intl;
     tmp4Result = tmp4(Button, obj6);
   }

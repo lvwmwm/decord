@@ -1,13 +1,13 @@
-// Module ID: 10953
-// Function ID: 10954
+// Module ID: 11067
+// Function ID: 11068
 // Name: useConjureSharingMode
-// Dependencies: [5, 32, 19, 5453, 1114, 4434, 504, 10950, 10951, 7884, 5454, 2]
+// Dependencies: [5, 32, 19, 5550, 1114, 4497, 504, 11064, 11065, 7982, 5551, 2]
 // Exports: default
 
-// Module 10953 (useConjureSharingMode)
+// Module 11067 (useConjureSharingMode)
 import intl7 from "intl" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5453 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5550 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -28,7 +28,7 @@ function conjureSharingOptions(install_scope) {
   let tmp6Result;
   const intl = intl7.intl;
   const string = intl.string;
-  const tmp5 = _modDef4434;
+  const tmp5 = _modDef4497;
   if ("user" === install_scope) {
     GLdC7b = tmp5.umob1Q;
     tmp6 = tmp4;
@@ -39,13 +39,13 @@ function conjureSharingOptions(install_scope) {
   const obj = { value: "collaborators", label: string(GLdC7b), description: string2("user" === install_scope ? tmp6Result.mU6fzr : tmp6Result.Nvva0C) };
   const intl2 = tmp2(1114).intl;
   string2 = intl2.string;
-  tmp6Result = tmp6(4434);
+  tmp6Result = tmp6(4497);
   const items = [obj, , ];
-  const obj2 = { value: "link", label: intl3.string(tmp6(4434)["ezD+PA"]), description: intl4.string(tmp6(4434).EcB0kq) };
+  const obj2 = { value: "link", label: intl3.string(tmp6(4497)["ezD+PA"]), description: intl4.string(tmp6(4497).EcB0kq) };
   intl3 = tmp2(1114).intl;
   intl4 = tmp2(1114).intl;
   items[1] = obj2;
-  const obj3 = { value: "public", label: intl5.string(tmp6(4434).f9AcX6), description: intl6.string(tmp6(4434).vA37l0) };
+  const obj3 = { value: "public", label: intl5.string(tmp6(4497).f9AcX6), description: intl6.string(tmp6(4497).vA37l0) };
   intl5 = tmp2(1114).intl;
   intl6 = tmp2(1114).intl;
   items[2] = obj3;

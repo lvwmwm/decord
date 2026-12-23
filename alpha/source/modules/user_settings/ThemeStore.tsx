@@ -1,7 +1,7 @@
 // Module ID: 1194
 // Function ID: 1195
 // Name: ThemeStore
-// Dependencies: [1195, 1196, 1234, 1197, 1081, 1071, 582, 1233, 1240, 16429, 504, 5132, 572, 2]
+// Dependencies: [1195, 1196, 1234, 1197, 1081, 1071, 582, 1233, 1240, 16552, 504, 5229, 572, 2]
 
 // Module 1194 (ThemeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -11,7 +11,7 @@ import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import getSystemThemeDefault from "getSystemTheme" /* 1233 */;
 import resolveThemeDefault from "resolveTheme" /* 1240 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5132 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5229 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
@@ -24,7 +24,7 @@ let THEME_PREFERENCES_MOBILE;
 let THEME_PREFERENCES_WEB_REFRESH;
 let metroRequire;
 let tmp;
-const updateBackgroundColorDefault = tmp(16429);
+const updateBackgroundColorDefault = tmp(16552);
 function handleThemeChange() {
   const tmp3 = resolveThemeDefault(systemTheme, obj2, c17);
   DARK = ThemeTypes.DARK;
@@ -252,7 +252,7 @@ const obj3 = {
       }
       let flag = DARK !== DARK;
       if (flag) {
-        tmp2(16429)(DARK);
+        tmp2(16552)(DARK);
         flag = true;
       }
       tmp = flag;

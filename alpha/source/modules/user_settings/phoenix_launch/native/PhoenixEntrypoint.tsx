@@ -1,15 +1,15 @@
-// Module ID: 14304
-// Function ID: 14305
+// Module ID: 14421
+// Function ID: 14422
 // Name: PhoenixEntrypoint
-// Dependencies: [5, 9820, 14305, 14306, 14310, 2]
+// Dependencies: [5, 9934, 14422, 14423, 14427, 2]
 // Exports: getIsPhoenixEntrypointVisible, useIsPhoenixEntrypointVisible
 
-// Module 14304 (PhoenixEntrypoint)
-import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14305 */;
-import PhoenixLaunchState from "PhoenixLaunchState" /* 14306 */;
-import PhoenixSwitchEntrypointExperimentDefault from "PhoenixSwitchEntrypointExperiment" /* 14310 */;
+// Module 14421 (PhoenixEntrypoint)
+import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14422 */;
+import PhoenixLaunchState from "PhoenixLaunchState" /* 14423 */;
+import PhoenixSwitchEntrypointExperimentDefault from "PhoenixSwitchEntrypointExperiment" /* 14427 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9820 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9934 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, closure_4, obj6;

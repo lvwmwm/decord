@@ -1,11 +1,11 @@
-// Module ID: 9944
-// Function ID: 9945
+// Module ID: 10058
+// Function ID: 10059
 // Name: DiscordAppState
-// Dependencies: [2126, 504, 2]
+// Dependencies: [2127, 504, 2]
 
-// Module 9944 (DiscordAppState)
+// Module 10058 (DiscordAppState)
 import get_initialized from "get initialized" /* 504 */;
-import AppStateStore from "AppStateStore" /* 2126 */;
+import AppStateStore from "AppStateStore" /* 2127 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

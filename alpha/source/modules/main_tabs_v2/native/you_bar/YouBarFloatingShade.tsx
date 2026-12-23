@@ -1,24 +1,24 @@
-// Module ID: 19073
-// Function ID: 19074
+// Module ID: 19191
+// Function ID: 19192
 // Name: YouBarFloatingShade
-// Dependencies: [19, 17, 5323, 17553, 18953, 21, 5299, 504, 5818, 575, 17556, 1502, 5448, 18636, 5438, 1089, 5854, 2]
+// Dependencies: [19, 17, 5420, 17668, 19071, 21, 5396, 504, 5914, 575, 17671, 1503, 5545, 18751, 5535, 1089, 5950, 2]
 
-// Module 19073 (YouBarFloatingShade)
+// Module 19191 (YouBarFloatingShade)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1502 */;
-import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5438 */;
-import useChatLayoutDefault from "useChatLayout" /* 5448 */;
-import useToken2 from "useToken" /* 5818 */;
-import LinearGradientDefault from "LinearGradient" /* 5854 */;
-import YouBarConstants from "YouBarConstants" /* 17553 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17556 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18953 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
+import client_themes_ClientThemesUtils from "client_themes/ClientThemesUtils" /* 5535 */;
+import useChatLayoutDefault from "useChatLayout" /* 5545 */;
+import useToken2 from "useToken" /* 5914 */;
+import LinearGradientDefault from "LinearGradient" /* 5950 */;
+import YouBarConstants from "YouBarConstants" /* 17668 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17671 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 19071 */;
 import react from "react" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5323 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5420 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;
@@ -45,7 +45,7 @@ const memoResult = react.memo(function YouBarFloatingShade() {
     width = tmp7 + GUILD_LIST_WIDTH;
   }
   const tmp2Result = client_themes_ClientThemesUtils;
-  const gradientValue = tmp2Result.useGradientValue(tmp2(5438).GradientPercentage.END);
+  const gradientValue = tmp2Result.useGradientValue(tmp2(5535).GradientPercentage.END);
   const tmp2Result6 = useToken2;
   const token = tmp2Result6.useToken(tmp6(575).colors.BACKGROUND_BASE_LOWER);
   const items = [ClientThemesBackgroundStore];

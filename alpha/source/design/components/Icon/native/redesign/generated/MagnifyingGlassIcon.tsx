@@ -1,14 +1,14 @@
-// Module ID: 7489
-// Function ID: 7490
+// Module ID: 7585
+// Function ID: 7586
 // Name: MagnifyingGlassIcon
-// Dependencies: [19, 21, 575, 6022, 7490, 2]
+// Dependencies: [19, 21, 575, 6118, 7586, 2]
 // Exports: MagnifyingGlassIcon
 
-// Module 7489 (MagnifyingGlassIcon)
+// Module 7585 (MagnifyingGlassIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 7490 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 7586 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

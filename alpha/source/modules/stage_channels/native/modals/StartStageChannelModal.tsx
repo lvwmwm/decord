@@ -1,33 +1,33 @@
-// Module ID: 14963
-// Function ID: 14964
+// Module ID: 15080
+// Function ID: 15081
 // Name: StartStageChannelModal
-// Dependencies: [5, 32, 19, 17, 5155, 6144, 1071, 5156, 21, 5299, 575, 5875, 6933, 1114, 1189, 7526, 9373, 6775, 504, 7791, 8320, 5827, 12922, 14964, 14965, 5836, 1259, 2026, 8083, 7794, 5980, 13560, 14966, 8106, 5841, 7692, 6770, 2]
+// Dependencies: [5, 32, 19, 17, 5252, 6240, 1071, 5253, 21, 5396, 575, 5971, 7029, 1114, 1189, 7622, 9487, 6871, 504, 7889, 8418, 5923, 13037, 15081, 15082, 5932, 1259, 2027, 8181, 7892, 6076, 13677, 15083, 8204, 5937, 7788, 6866, 2]
 // Exports: default
 
-// Module 14963 (StartStageChannelModal)
+// Module 15080 (StartStageChannelModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl9 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2026 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5156 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
-import GuildIcon from "GuildIcon" /* 6775 */;
-import Pressables from "Pressables" /* 6933 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7526 */;
-import HotspotStore2 from "HotspotStore" /* 7791 */;
-import _mod8320 from "module_8320" /* 8320 */;
-import StageSparkleDefault from "StageSparkle" /* 9373 */;
+import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5253 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import GuildIcon from "GuildIcon" /* 6871 */;
+import Pressables from "Pressables" /* 7029 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7622 */;
+import HotspotStore2 from "HotspotStore" /* 7889 */;
+import _mod8418 from "module_8418" /* 8418 */;
+import StageSparkleDefault from "StageSparkle" /* 9487 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import StageInstanceStore from "StageInstanceStore" /* 5155 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6144 */;
+import StageInstanceStore from "StageInstanceStore" /* 5252 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6240 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -108,9 +108,9 @@ class NotificationToggle {
     });
     const obj = { DEPRECATED_style: tmp.notificationToggle, label: tmp7(metroImportDefault, obj2), onPress: onToggle, trailing: gesture(native.Checkbox, { selected: sendStartNotification }) };
     obj2 = { style: tmp.label, children: items1 };
-    const FormRow = _mod8320.FormRow;
+    const FormRow = _mod8418.FormRow;
     const obj3 = { text: intl.string(intl9.t.BYJgew) };
-    const FormLabel = _mod8320.FormLabel;
+    const FormLabel = _mod8418.FormLabel;
     intl = intl9.intl;
     items1 = [gesture(FormLabel, obj3), ];
     let tmp6Result = null;
@@ -118,7 +118,7 @@ class NotificationToggle {
     if (stateFromStores) {
       const obj4 = { style: tmp.pill, children: gesture(Text, obj5) };
       obj5 = { style: tmp.pillLabel, variant: "footnote/semibold", color: "text-overlay-light", children: intl2.string(intl9.t.y2b7CA) };
-      Text = tmp2(5827).Text;
+      Text = tmp2(5923).Text;
       intl2 = tmp2(1114).intl;
       tmp6Result = tmp6(tmp8, obj4);
     }

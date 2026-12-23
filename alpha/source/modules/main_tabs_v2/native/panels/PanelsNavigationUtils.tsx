@@ -1,13 +1,13 @@
-// Module ID: 18613
-// Function ID: 18614
+// Module ID: 18728
+// Function ID: 18729
 // Name: PanelsNavigationUtils
-// Dependencies: [5445, 5444, 1513, 1272, 2]
+// Dependencies: [5542, 5541, 1514, 1273, 2]
 // Exports: convertLandscapeToPortraitScreens, convertPortraitToLandscapeScreens
 
-// Module 18613 (PanelsNavigationUtils)
-import v1 from "v1" /* 1272 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5444 */;
-import RootNavigationRef from "RootNavigationRef" /* 5445 */;
+// Module 18728 (PanelsNavigationUtils)
+import v1 from "v1" /* 1273 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5541 */;
+import RootNavigationRef from "RootNavigationRef" /* 5542 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/panels/PanelsNavigationUtils.tsx");
@@ -58,7 +58,7 @@ export function convertPortraitToLandscapeScreens() {
                     const items1 = [obj3];
                     HermesBuiltin.arraySpread(items1, substr, 1);
                     const dispatch = store.dispatch;
-                    const CommonActions = tmp2(1513).CommonActions;
+                    const CommonActions = tmp2(1514).CommonActions;
                     const reset = CommonActions.reset;
                     const obj4 = { routes: items1, index: items1.length - 1 };
                     const merged2 = Object.assign(state1);
@@ -138,7 +138,7 @@ export function convertLandscapeToPortraitScreens() {
               const items1 = [obj5];
               HermesBuiltin.arraySpread(items1, substr, 1);
               const dispatch = store.dispatch;
-              const CommonActions = tmp2(1513).CommonActions;
+              const CommonActions = tmp2(1514).CommonActions;
               const reset = CommonActions.reset;
               const obj6 = { routes: items1, index: items1.length - 1 };
               const merged2 = Object.assign(state1);

@@ -1,11 +1,11 @@
-// Module ID: 7842
-// Function ID: 7843
+// Module ID: 7940
+// Function ID: 7941
 // Name: GameServerExperiment
-// Dependencies: [5723, 2]
+// Dependencies: [5819, 2]
 // Exports: getGameServerEnabled, useGameServerEnabled
 
-// Module 7842 (GameServerExperiment)
-import createExperiment from "module_5723" /* 5723 */;
+// Module 7940 (GameServerExperiment)
+import createExperiment from "module_5819" /* 5819 */;
 import size from "module_2" /* 2 */;
 
 let items;
@@ -15,8 +15,8 @@ const experiment = createExperiment.createExperiment(obj);
 const result = size.fileFinishedImporting("modules/game_server/GameServerExperiment.tsx");
 
 export const GameServerExperiment = experiment;
-export function getGameServerEnabled(c0, maybeGetGameServerHostingGuildEligiblePopoutDCF) {
-  const obj = { guildId: c0, location: maybeGetGameServerHostingGuildEligiblePopoutDCF };
+export function getGameServerEnabled(c0, GuildPowerupsBoostCount) {
+  const obj = { guildId: c0, location: GuildPowerupsBoostCount };
   return experiment.getCurrentConfig(obj, { autoTrackExposure: false }).enabled;
 }
 export function useGameServerEnabled(guildId, GuildPowerupsBoostCount) {

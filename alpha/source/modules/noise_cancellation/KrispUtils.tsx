@@ -1,10 +1,10 @@
-// Module ID: 5630
-// Function ID: 5631
+// Module ID: 5727
+// Function ID: 5728
 // Name: KrispUtils
-// Dependencies: [2, 5631]
+// Dependencies: [2, 5728]
 
-// Module 5630 (KrispUtils)
-import noise_cancellation_KrispUtils from "noise_cancellation/KrispUtils" /* 5631 */;
+// Module 5727 (KrispUtils)
+import noise_cancellation_KrispUtils from "noise_cancellation/KrispUtils" /* 5728 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/noise_cancellation/KrispUtils.tsx");

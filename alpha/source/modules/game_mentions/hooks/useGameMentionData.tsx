@@ -1,15 +1,15 @@
-// Module ID: 6899
-// Function ID: 6900
+// Module ID: 6995
+// Function ID: 6996
 // Name: useGameMentionData
-// Dependencies: [2148, 6900, 1391, 6903, 504, 558, 2]
+// Dependencies: [2149, 6996, 1392, 6999, 504, 558, 2]
 // Exports: getGameMentionData, useGameMentionData
 
-// Module 6899 (useGameMentionData)
+// Module 6995 (useGameMentionData)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
-import useGameProfileObscured from "useGameProfileObscured" /* 6903 */;
-import GameStore from "GameStore" /* 2148 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6900 */;
-import UserStore from "UserStore" /* 1391 */;
+import useGameProfileObscured from "useGameProfileObscured" /* 6999 */;
+import GameStore from "GameStore" /* 2149 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6996 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

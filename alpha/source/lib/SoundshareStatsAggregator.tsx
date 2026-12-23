@@ -1,9 +1,9 @@
-// Module ID: 6002
-// Function ID: 6003
+// Module ID: 6098
+// Function ID: 6099
 // Name: SoundshareStatsAggregator
 // Dependencies: [2]
 
-// Module 6002 (SoundshareStatsAggregator)
+// Module 6098 (SoundshareStatsAggregator)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/SoundshareStatsAggregator.tsx");

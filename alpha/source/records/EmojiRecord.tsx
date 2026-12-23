@@ -1,11 +1,11 @@
-// Module ID: 20851
-// Function ID: 20852
+// Module ID: 20971
+// Function ID: 20972
 // Name: EmojiRecord
-// Dependencies: [1411, 1410, 2]
+// Dependencies: [1412, 1411, 2]
 
-// Module 20851 (EmojiRecord)
-import Record from "Record" /* 1411 */;
-import UserRecord from "UserRecord" /* 1410 */;
+// Module 20971 (EmojiRecord)
+import Record from "Record" /* 1412 */;
+import UserRecord from "UserRecord" /* 1411 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("records/EmojiRecord.tsx");

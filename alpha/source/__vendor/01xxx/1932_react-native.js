@@ -1,14 +1,10 @@
 // Module ID: 1932
 // Function ID: 1933
 // Name: react-native
-// Dependencies: [17, 65]
+// Dependencies: [1933]
 
 // Module 1932 (react-native)
-import react_native from "react-native" /* 17 */;
-import module_65 from "module_65" /* 65 */;
+import react_nativeDefault from "react-native" /* 1933 */;
 
-const codegenNativeComponent = react_native.codegenNativeComponent;
-const __INTERNAL_VIEW_CONFIG = { uiViewClassName: "REASharedTransitionBoundary", validAttributes: { isActive: true } };
 
-export default module_65.get("REASharedTransitionBoundary", () => obj);
-export { __INTERNAL_VIEW_CONFIG };
+export default react_nativeDefault;

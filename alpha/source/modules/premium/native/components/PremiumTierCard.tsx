@@ -1,22 +1,22 @@
-// Module ID: 14531
-// Function ID: 14532
+// Module ID: 14648
+// Function ID: 14649
 // Name: PremiumTierCard
-// Dependencies: [19, 17, 1393, 6109, 21, 5299, 575, 5854, 1091, 6023, 2182, 14532, 14533, 8706, 10237, 10236, 6926, 2]
+// Dependencies: [19, 17, 1394, 6205, 21, 5396, 575, 5950, 1091, 6119, 2183, 14649, 14650, 8810, 10351, 10350, 7022, 2]
 // Exports: default
 
-// Module 14531 (PremiumTierCard)
+// Module 14648 (PremiumTierCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import PremiumConstants from "PremiumConstants" /* 1393 */;
-import PremiumUtils from "PremiumUtils" /* 2182 */;
-import LinearGradientDefault from "LinearGradient" /* 5854 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import ColorConstants from "ColorConstants" /* 6109 */;
-import Card_Card from "Card/Card" /* 6926 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import PremiumUtils from "PremiumUtils" /* 2183 */;
+import LinearGradientDefault from "LinearGradient" /* 5950 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import ColorConstants from "ColorConstants" /* 6205 */;
+import Card_Card from "Card/Card" /* 7022 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -60,15 +60,15 @@ export default function _default(premiumType) {
     textLogoTier2 = tmp.textLogoTier2;
   }
   if (PremiumTypes.TIER_0 === premiumType) {
-    tmp5Result = tmp5(14532);
+    tmp5Result = tmp5(14649);
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tmp5Result = tmp5(14533);
+    tmp5Result = tmp5(14650);
   } else if (PremiumTypes.TIER_2 === premiumType) {
-    tmp5Result = tmp5(8706);
+    tmp5Result = tmp5(8810);
   }
   const items = [metroRequire(tmp7, obj), , ];
   const items1 = [tmp.wumpusLogo, ];
-  const PremiumImage = tmp8(10237).PremiumImage;
+  const PremiumImage = tmp8(10351).PremiumImage;
   if (PremiumTypes.TIER_0 === premiumType) {
     wumpusLogoTier2 = tmp.wumpusLogoTier0;
   } else if (PremiumTypes.TIER_1 === premiumType) {
@@ -79,11 +79,11 @@ export default function _default(premiumType) {
   const obj4 = { accessible: false, importantForAccessibility: "no", style: items1, image: tier2Wumpus };
   items1[1] = wumpusLogoTier2;
   if (PremiumTypes.TIER_0 === premiumType) {
-    tier2Wumpus = tmp8(10236).PremiumImages.tier0Wumpus;
+    tier2Wumpus = tmp8(10350).PremiumImages.tier0Wumpus;
   } else if (PremiumTypes.TIER_1 === premiumType) {
-    tier2Wumpus = tmp8(10236).PremiumImages.tier1Wumpus;
+    tier2Wumpus = tmp8(10350).PremiumImages.tier1Wumpus;
   } else if (PremiumTypes.TIER_2 === premiumType) {
-    tier2Wumpus = tmp8(10236).PremiumImages.tier2Wumpus;
+    tier2Wumpus = tmp8(10350).PremiumImages.tier2Wumpus;
   }
   const obj5 = { children: items };
   items[1] = metroRequire(PremiumImage, obj4);

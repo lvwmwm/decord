@@ -1,11 +1,11 @@
-// Module ID: 2131
-// Function ID: 2132
+// Module ID: 2132
+// Function ID: 2133
 // Name: ZoomedInAnalyticsExperiment
-// Dependencies: [1455, 2]
+// Dependencies: [1456, 2]
 // Exports: isZoomedExperimentEnabled
 
-// Module 2131 (ZoomedInAnalyticsExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 2132 (ZoomedInAnalyticsExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

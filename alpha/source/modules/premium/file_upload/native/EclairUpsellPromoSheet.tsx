@@ -1,19 +1,19 @@
-// Module ID: 20190
-// Function ID: 20191
+// Module ID: 20309
+// Function ID: 20310
 // Name: EclairUpsellPromoSheet
-// Dependencies: [19, 17, 1071, 5146, 21, 5299, 575, 7734, 7761, 20188, 5836, 8341, 10155, 20189, 10889, 20182, 6940, 5841, 1114, 2]
+// Dependencies: [19, 17, 1071, 5243, 21, 5396, 575, 7832, 7859, 20307, 5932, 8439, 10269, 20308, 11002, 20301, 7036, 5937, 1114, 2]
 // Exports: default
 
-// Module 20190 (EclairUpsellPromoSheet)
+// Module 20309 (EclairUpsellPromoSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
-import openUserSettings from "openUserSettings" /* 8341 */;
-import EclairAnnouncementUtils from "EclairAnnouncementUtils" /* 20188 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import openUserSettings from "openUserSettings" /* 8439 */;
+import EclairAnnouncementUtils from "EclairAnnouncementUtils" /* 20307 */;
 import react_mod from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -51,8 +51,8 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
   react = undefined;
   onPress = undefined;
   const tmp = closure_10();
-  const tmp2 = analyticsLocations(7734);
-  analyticsLocations = tmp2(analyticsLocations(7761).ECLAIR_UPSELL).analyticsLocations;
+  const tmp2 = analyticsLocations(7832);
+  analyticsLocations = tmp2(analyticsLocations(7859).ECLAIR_UPSELL).analyticsLocations;
   dependencyMap = react.useRef(ContentDismissActionType.AUTO_DISMISS);
   react = react.useRef(false);
   const items = [markAsDismissed];
@@ -67,7 +67,7 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
       markAsDismissed(arg0);
     }
   }, items);
-  let obj = markAsDismissed(5836);
+  let obj = markAsDismissed(5932);
   const unmountEffect = obj.useUnmountEffect(() => {
     callback(ref.current);
   });
@@ -80,9 +80,9 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
     const obj = openUserSettings;
     obj.openUserSettings(obj2);
   }, items1);
-  const tmp6 = analyticsLocations(10155);
+  const tmp6 = analyticsLocations(10269);
   const PREMIUM_UPSELL_FILE_UPLOAD = onPress.PREMIUM_UPSELL_FILE_UPLOAD;
-  const items2 = [analyticsLocations(7761).ECLAIR_UPSELL];
+  const items2 = [analyticsLocations(7859).ECLAIR_UPSELL];
   ({ loading, onPress } = tmp6(true, callback1, PREMIUM_UPSELL_FILE_UPLOAD, undefined, items2));
   const items3 = [onPress];
   const items4 = [callback];
@@ -94,15 +94,15 @@ export default function EclairUpsellPromoSheet(markAsDismissed) {
   const callback3 = react.useCallback(() => {
     callback(ContentDismissActionType.USER_DISMISS);
   }, items4);
-  let obj2 = markAsDismissed(20188);
-  const eclairAnnouncementCopy = obj2.getEclairAnnouncementCopy(markAsDismissed(20189).EclairAnnouncementVariant.UPSELL);
+  let obj2 = markAsDismissed(20307);
+  const eclairAnnouncementCopy = obj2.getEclairAnnouncementCopy(markAsDismissed(20308).EclairAnnouncementVariant.UPSELL);
   ({ title, body } = eclairAnnouncementCopy);
   let obj3 = { illustration: closure_9(callback, obj4), title, description: body, onDismiss: callback3, actions: closure_8(Button, obj5) };
   obj4 = { style: tmp.illustration, children: items5 };
-  const PromoSheet = markAsDismissed(10889).PromoSheet;
-  items5 = [closure_8(markAsDismissed(20182).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }), closure_8(markAsDismissed(6940).Badge, { type: "beta", variant: "primary" })];
+  const PromoSheet = markAsDismissed(11002).PromoSheet;
+  items5 = [closure_8(markAsDismissed(20301).FileUploadSpotIllustration, { accessible: false, resizeMode: "contain" }), closure_8(markAsDismissed(7036).Badge, { type: "beta", variant: "primary" })];
   obj5 = { grow: true, size: "lg", variant: "primary", loading, text: intl.string(markAsDismissed(1114).t["9CM5v9"]), onPress: tmp12 };
-  Button = markAsDismissed(5841).Button;
+  Button = markAsDismissed(5937).Button;
   intl = markAsDismissed(1114).intl;
   tmp12 = null;
   if (!loading) {

@@ -1,18 +1,18 @@
-// Module ID: 19697
-// Function ID: 19698
+// Module ID: 19810
+// Function ID: 19811
 // Name: ConjureCopyBar
-// Dependencies: [19, 17, 21, 5299, 575, 12722, 1114, 8170, 11042, 5827, 5841, 8173, 7008, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 12837, 1114, 8268, 11156, 5923, 5937, 8271, 7104, 2]
 // Exports: default
 
-// Module 19697 (ConjureCopyBar)
+// Module 19810 (ConjureCopyBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import XSmallIcon from "XSmallIcon" /* 7008 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11042 */;
+import XSmallIcon from "XSmallIcon" /* 7104 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11156 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -66,21 +66,21 @@ export default function ConjureCopyBar(arg0) {
       const obj2 = { style: tmp.icon, children: tmp10Result };
       if ("positive" === tone) {
         const obj3 = { size: "md", color: nativeDefault.colors.ICON_FEEDBACK_POSITIVE };
-        const RefreshIcon3 = tmp2(12722).RefreshIcon;
+        const RefreshIcon3 = tmp2(12837).RefreshIcon;
         tmp10Result = tmp10(RefreshIcon3, obj3);
       } else if ("info" === tone) {
         const obj4 = { size: "md", color: nativeDefault.colors.ICON_FEEDBACK_INFO };
-        const RefreshIcon2 = tmp2(12722).RefreshIcon;
+        const RefreshIcon2 = tmp2(12837).RefreshIcon;
         tmp10Result = tmp10(RefreshIcon2, obj4);
       } else {
         const obj5 = { size: "md", color: nativeDefault.colors.ICON_SUBTLE };
-        const RefreshIcon = tmp2(12722).RefreshIcon;
+        const RefreshIcon = tmp2(12837).RefreshIcon;
         tmp10Result = tmp10(RefreshIcon, obj5);
       }
       items1 = [React3(View, obj2), , ];
       let str2 = "text-default";
       const obj6 = { style: tmp.label, children: items2 };
-      const Text = tmp2(5827).Text;
+      const Text = tmp2(5923).Text;
       if ("positive" === bar.tone) {
         str2 = "text-feedback-positive";
       }
@@ -89,7 +89,7 @@ export default function ConjureCopyBar(arg0) {
       let tmp10Result4 = null;
       if (null != bar.subtitle) {
         const obj8 = { variant: "body-sm/normal", color: "text-muted", children: bar.subtitle };
-        tmp10Result4 = tmp10(tmp2(5827).Text, obj8);
+        tmp10Result4 = tmp10(tmp2(5923).Text, obj8);
       }
       items2[1] = tmp10Result4;
       items1[1] = hasOwnProperty(View, obj6);
@@ -108,13 +108,13 @@ export default function ConjureCopyBar(arg0) {
                     }
           };
           ({ emphasis: obj10.variant, label: obj10.text } = action);
-          tmp10Result5 = tmp10(tmp2(5841).Button, obj11);
+          tmp10Result5 = tmp10(tmp2(5937).Button, obj11);
         }
         items3 = [tmp10Result5, ];
         let tmp10Result6 = null;
         if (null != bar.onDismiss) {
           const obj12 = { accessibilityLabel: tmp4, icon: React3(XSmallIcon.XSmallIcon, { size: "sm" }), variant: "tertiary", size: "sm", onPress: bar.onDismiss };
-          const IconButton = tmp2(8173).IconButton;
+          const IconButton = tmp2(8271).IconButton;
           tmp10Result6 = tmp10(IconButton, obj12);
         }
         items3[1] = tmp10Result6;
@@ -126,7 +126,7 @@ export default function ConjureCopyBar(arg0) {
   }
   const obj13 = { type: bar.tone, role: str3, message: bar.title, action: tmp18 };
   str3 = "status";
-  const InlineNotice = tmp2(8170).InlineNotice;
+  const InlineNotice = tmp2(8268).InlineNotice;
   const tmp17 = React3;
   if ("critical" === bar.tone) {
     str3 = "alert";

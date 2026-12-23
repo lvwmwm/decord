@@ -1,25 +1,25 @@
-// Module ID: 18998
-// Function ID: 18999
+// Module ID: 19116
+// Function ID: 19117
 // Name: useGuildsBarBadges
-// Dependencies: [109, 19, 11245, 5670, 5212, 5163, 5231, 1391, 1071, 21, 5299, 504, 5671, 18999, 5818, 575, 1189, 19000, 18969, 18968, 2]
+// Dependencies: [109, 19, 11359, 5766, 5309, 5260, 5328, 1392, 1071, 21, 5396, 504, 5767, 19117, 5914, 575, 1189, 19118, 19087, 19086, 2]
 // Exports: default
 
-// Module 18998 (useGuildsBarBadges)
+// Module 19116 (useGuildsBarBadges)
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 1189 */;
-import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5671 */;
-import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 18969 */;
-import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 19000 */;
+import GuildJoinRequestUtils from "GuildJoinRequestUtils" /* 5767 */;
+import computeGuildsBarCutoutDefault from "computeGuildsBarCutout" /* 19087 */;
+import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 19118 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import GuildIncidentsStore from "GuildIncidentsStore" /* 11245 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5670 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import UserStore from "UserStore" /* 1391 */;
+import GuildIncidentsStore from "GuildIncidentsStore" /* 11359 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5766 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

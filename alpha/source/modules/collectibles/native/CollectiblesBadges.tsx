@@ -1,19 +1,19 @@
-// Module ID: 8836
-// Function ID: 8837
+// Module ID: 8951
+// Function ID: 8952
 // Name: CollectiblesBadges
-// Dependencies: [19, 17, 21, 5299, 575, 5827, 1114, 6887, 8837, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 5923, 1114, 6983, 8914, 2]
 // Exports: IconBadgePill, IconTextBadge, LimitedTimeBadge, LockBadge, NewBadge, PremiumBadge
 
-// Module 8836 (CollectiblesBadges)
+// Module 8951 (CollectiblesBadges)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import LockIcon2 from "LockIcon" /* 6887 */;
-import NitroWheelIcon2 from "NitroWheelIcon" /* 8837 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import LockIcon2 from "LockIcon" /* 6983 */;
+import NitroWheelIcon2 from "NitroWheelIcon" /* 8914 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

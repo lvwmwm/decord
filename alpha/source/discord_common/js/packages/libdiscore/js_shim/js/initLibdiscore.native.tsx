@@ -1,13 +1,13 @@
-// Module ID: 1372
-// Function ID: 1373
+// Module ID: 1373
+// Function ID: 1374
 // Name: initLibdiscore
-// Dependencies: [5, 17, 1373, 2]
+// Dependencies: [5, 17, 1374, 2]
 // Exports: initLibdiscore, isLibdiscoreInitialized
 
-// Module 1372 (initLibdiscore)
+// Module 1373 (initLibdiscore)
 import react_native from "react-native" /* 17 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import timers_mod from "timers" /* 1373 */;
+import timers_mod from "timers" /* 1374 */;
 import size from "module_2" /* 2 */;
 
 let c0;

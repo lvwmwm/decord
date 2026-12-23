@@ -1,12 +1,12 @@
-// Module ID: 18953
-// Function ID: 18954
+// Module ID: 19071
+// Function ID: 19072
 // Name: GuildsBarConstants
-// Dependencies: [5818, 575, 2]
+// Dependencies: [5914, 575, 2]
 // Exports: useGuildWrapperSize
 
-// Module 18953 (GuildsBarConstants)
+// Module 19071 (GuildsBarConstants)
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5818 */;
+import useToken from "useToken" /* 5914 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarConstants.tsx");

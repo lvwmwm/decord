@@ -1,17 +1,17 @@
-// Module ID: 15848
-// Function ID: 15849
+// Module ID: 15965
+// Function ID: 15966
 // Name: ToggleIconButton
-// Dependencies: [19, 21, 15847, 6929, 2]
+// Dependencies: [19, 21, 15964, 7025, 2]
 // Exports: ToggleIconButton
 
-// Module 15848 (ToggleIconButton)
+// Module 15965 (ToggleIconButton)
 import Fragment from "Fragment" /* 21 */;
-import useToggleButtonProps from "useToggleButtonProps" /* 15847 */;
+import useToggleButtonProps from "useToggleButtonProps" /* 15964 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
-const BaseIconButton2 = tmp2(6929);
+const BaseIconButton2 = tmp2(7025);
 const jsx = Fragment.jsx;
 let closure_3 = { default: { off: "toggle-icon-default-off", on: "toggle-icon-default-on" }, critical: { off: "toggle-icon-critical-off", on: "toggle-icon-critical-on" }, "icon-only": { off: "toggle-icon-only-off", on: "toggle-icon-only-on" } };
 const result = size.fileFinishedImporting("design/components/Button/native/ToggleIconButton.native.tsx");

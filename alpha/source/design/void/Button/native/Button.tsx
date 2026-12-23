@@ -1,23 +1,23 @@
 // Module ID: 1192
 // Function ID: 1193
 // Name: Button/Button
-// Dependencies: [19, 17, 1071, 1193, 21, 5299, 575, 5296, 6170, 1382, 16430, 8337, 5306, 7014, 5841, 2]
+// Dependencies: [19, 17, 1071, 1193, 21, 5396, 575, 5393, 6266, 1383, 16553, 8435, 5403, 7110, 5937, 2]
 // Exports: getRedesignSize, getRedesignVariant
 
 // Module 1192 (Button/Button)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import FormConstants from "FormConstants" /* 1193 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import shared from "shared" /* 5306 */;
-import LegacyTokens from "LegacyTokens" /* 6170 */;
-import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8337 */;
-import StylesheetUtils from "StylesheetUtils" /* 16430 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import shared from "shared" /* 5403 */;
+import LegacyTokens from "LegacyTokens" /* 6266 */;
+import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8435 */;
+import StylesheetUtils from "StylesheetUtils" /* 16553 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
-import ColorUtils_mod from "ColorUtils" /* 5296 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import ColorUtils_mod from "ColorUtils" /* 5393 */;
 import size from "module_2" /* 2 */;
 
 let ColorUtils;

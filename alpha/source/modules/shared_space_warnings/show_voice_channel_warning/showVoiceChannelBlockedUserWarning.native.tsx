@@ -1,17 +1,17 @@
-// Module ID: 16042
-// Function ID: 16043
+// Module ID: 16160
+// Function ID: 16161
 // Name: showVoiceChannelBlockedUserWarning
-// Dependencies: [2126, 16041, 16043, 1091, 5736, 16044, 2127, 1267, 2]
+// Dependencies: [2127, 16159, 16161, 1091, 5832, 16162, 2128, 1267, 2]
 // Exports: showVoiceChannelBlockedUserWarning
 
-// Module 16042 (showVoiceChannelBlockedUserWarning)
+// Module 16160 (showVoiceChannelBlockedUserWarning)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import asyncRequire from "asyncRequire" /* 2127 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 16043 */;
-import AppStateStore from "AppStateStore" /* 2126 */;
-import SharedSpacesWarningStore from "SharedSpacesWarningStore" /* 16041 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 16161 */;
+import AppStateStore from "AppStateStore" /* 2127 */;
+import SharedSpacesWarningStore from "SharedSpacesWarningStore" /* 16159 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -32,7 +32,7 @@ export function showVoiceChannelBlockedUserWarning(channelId, items1) {
     ActionSheetActionCreatorsDefault;
     obj2 = { channel_id: channelId, blocked_user_ids: items, warning_surface: constants.POST_JOIN_SHEET };
     items = [items1];
-    const tmp12 = asyncRequire(16044, tmp3.paths);
+    const tmp12 = asyncRequire(16162, tmp3.paths);
     openLazy(tmp12, "gdm_blocked_user_action_sheet", obj);
   } else {
     React3();

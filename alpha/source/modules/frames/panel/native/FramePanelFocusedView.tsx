@@ -1,19 +1,19 @@
-// Module ID: 20318
-// Function ID: 20319
+// Module ID: 20437
+// Function ID: 20438
 // Name: FramePanelFocusedView
-// Dependencies: [19, 5480, 5481, 5483, 21, 504, 20315, 1502, 1636, 20299, 9990, 20319, 19784, 12724, 12728, 2]
+// Dependencies: [19, 5577, 5578, 5580, 21, 504, 20434, 1503, 1637, 20418, 10104, 20438, 19906, 12839, 12843, 2]
 
-// Module 20318 (FramePanelFocusedView)
+// Module 20437 (FramePanelFocusedView)
 import Fragment from "Fragment" /* 21 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9990 */;
-import FrameRenderTargetDefault from "FrameRenderTarget" /* 12724 */;
-import ConjureFrameUpdateBarDefault from "ConjureFrameUpdateBar" /* 19784 */;
-import ActivityPanelFocusedView from "ActivityPanelFocusedView" /* 20299 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 20315 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10104 */;
+import FrameRenderTargetDefault from "FrameRenderTarget" /* 12839 */;
+import ConjureFrameUpdateBarDefault from "ConjureFrameUpdateBar" /* 19906 */;
+import ActivityPanelFocusedView from "ActivityPanelFocusedView" /* 20418 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 20434 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5480 */;
-import FramesConstants from "FramesConstants" /* 5481 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5483 */;
+import FramesStore from "FramesStore" /* 5577 */;
+import FramesConstants from "FramesConstants" /* 5578 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5580 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;
@@ -22,7 +22,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp2;
-const FrameStackLevel = tmp2(12728);
+const FrameStackLevel = tmp2(12843);
 ({ asLaunched: hasOwnProperty, FrameLayoutModes: metroRequire } = FramesConstants);
 ({ ACTIVITY_PANEL_PORTRAIT_HEADER_HEIGHT: metroImportDefault, ActivityPanelModes: metroImportAll, LANDSCAPE_IFRAME_HORIZONTAL_MARGIN: c9 } = ActivityPanelConstants);
 const jsx = Fragment.jsx;

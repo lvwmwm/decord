@@ -1,14 +1,14 @@
-// Module ID: 18956
-// Function ID: 18957
+// Module ID: 19074
+// Function ID: 19075
 // Name: GuildsBarDnDStore
-// Dependencies: [6164, 1261, 1661, 1266, 1245, 5215, 2]
+// Dependencies: [6260, 1261, 1662, 1266, 1245, 5312, 2]
 // Exports: useFolderBGHeightOffset, useItemDragState
 
-// Module 18956 (GuildsBarDnDStore)
+// Module 19074 (GuildsBarDnDStore)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import react_native from "react-native" /* 1266 */;
-import _slicedToArray from "_slicedToArray" /* 5215 */;
-import SortedGuildStore from "SortedGuildStore" /* 6164 */;
+import _slicedToArray from "_slicedToArray" /* 5312 */;
+import SortedGuildStore from "SortedGuildStore" /* 6260 */;
 import module_1261 from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;
 
@@ -37,7 +37,7 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0, arg1) => {
     dragDropInProgress: obj4.makeMutable(false),
     listInsets: obj5.makeMutable({ start: 0, end: 0 }),
     scrollPosition: obj6.makeMutable(0),
-    windowSize: "CARD_SECONDARY_BACKGROUND_DEFAULT",
+    windowSize: -1132199935,
     setStateShallow(obj) {
       closure_0 = obj;
       const tmp = closure_1();
@@ -77,7 +77,7 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0, arg1) => {
       } else {
         const obj4 = dropSpecs(tmp2[3]);
         obj4.batchUpdates(() => {
-          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "AnalyticEvents" };
+          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "defineProperty" };
           return dropSpecs(obj);
         });
         const _clearTimeout = clearTimeout;
@@ -124,11 +124,11 @@ const withEqualityFn = module_1261.createWithEqualityFn((arg0, arg1) => {
       }
     }
   };
-  obj2 = require("module_1661");
-  obj3 = require("module_1661");
-  obj4 = require("module_1661");
-  obj5 = require("module_1661");
-  obj6 = require("module_1661");
+  obj2 = require("module_1662");
+  obj3 = require("module_1662");
+  obj4 = require("module_1662");
+  obj5 = require("module_1662");
+  obj6 = require("module_1662");
   return obj;
 });
 let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarDnDStore.tsx");

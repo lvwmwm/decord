@@ -1,9 +1,9 @@
-// Module ID: 12906
-// Function ID: 12907
+// Module ID: 13021
+// Function ID: 13022
 // Name: AutomodTriggerType
 // Dependencies: [2]
 
-// Module 12906 (AutomodTriggerType)
+// Module 13021 (AutomodTriggerType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AutomodTriggerType.tsx");

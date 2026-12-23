@@ -1,17 +1,17 @@
-// Module ID: 9482
-// Function ID: 9483
+// Module ID: 9596
+// Function ID: 9597
 // Name: useShouldOpenGameProfileModal
-// Dependencies: [19, 2148, 1071, 1259, 1409, 9483, 6904, 9484, 38, 2]
+// Dependencies: [19, 2149, 1071, 1259, 1410, 9597, 7000, 9598, 38, 2]
 // Exports: default, gameIdIsAcceptable, gameIsAcceptable, isGameDisabled, trackEntryPoint
 
-// Module 9482 (useShouldOpenGameProfileModal)
+// Module 9596 (useShouldOpenGameProfileModal)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import FlagUtilsAll from "FlagUtils" /* 1409 */;
-import GameFlags from "GameFlags" /* 9483 */;
+import FlagUtilsAll from "FlagUtils" /* 1410 */;
+import GameFlags from "GameFlags" /* 9597 */;
 import react from "react" /* 19 */;
-import GameStore from "GameStore" /* 2148 */;
+import GameStore from "GameStore" /* 2149 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -81,7 +81,7 @@ export default function useShouldOpenGameProfileModal(applicationId) {
           items1.push(obj.Disabled);
         }
         tmp14 = items1;
-        const tmp21Result = tmp21(6904);
+        const tmp21Result = tmp21(7000);
         if (tmp21Result.isAgeRestrictedContentClassification(gameRecord.contentClassification)) {
           items1.push(obj.NSFW);
           tmp14 = items1;
@@ -121,7 +121,7 @@ export function gameIsAcceptable(gameFlags) {
       items1.push(obj.Disabled);
     }
     arr = items1;
-    const tmp8Result = tmp8(6904);
+    const tmp8Result = tmp8(7000);
     if (tmp8Result.isAgeRestrictedContentClassification(gameFlags.contentClassification)) {
       items1.push(obj.NSFW);
       arr = items1;
@@ -143,7 +143,7 @@ export function gameIdIsAcceptable(arg0) {
       items1.push(obj.Disabled);
     }
     arr = items1;
-    const tmp9Result = tmp9(6904);
+    const tmp9Result = tmp9(7000);
     if (tmp9Result.isAgeRestrictedContentClassification(game.contentClassification)) {
       items1.push(obj.NSFW);
       arr = items1;

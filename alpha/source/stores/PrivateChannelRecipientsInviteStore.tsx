@@ -1,24 +1,24 @@
-// Module ID: 16065
-// Function ID: 16066
+// Module ID: 16183
+// Function ID: 16184
 // Name: PrivateChannelRecipientsInviteStore
-// Dependencies: [5725, 8710, 5154, 5151, 5978, 6234, 5212, 5163, 5241, 1391, 1071, 2161, 5499, 9110, 504, 572, 2]
+// Dependencies: [5821, 8814, 5251, 5248, 6074, 6330, 5309, 5260, 5338, 1392, 1071, 2162, 5596, 9224, 504, 572, 2]
 
-// Module 16065 (PrivateChannelRecipientsInviteStore)
+// Module 16183 (PrivateChannelRecipientsInviteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import StringUtils from "StringUtils" /* 2161 */;
-import ChannelRecord from "ChannelRecord" /* 5154 */;
-import UserUtilsDefault from "UserUtils" /* 5499 */;
-import UserSearchManagerDefault from "UserSearchManager" /* 9110 */;
-import ExperimentStore from "ExperimentStore" /* 5725 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8710 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import ConsentStore from "ConsentStore" /* 5978 */;
-import FrecencyStore from "FrecencyStore" /* 6234 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
+import StringUtils from "StringUtils" /* 2162 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
+import UserUtilsDefault from "UserUtils" /* 5596 */;
+import UserSearchManagerDefault from "UserSearchManager" /* 9224 */;
+import ExperimentStore from "ExperimentStore" /* 5821 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8814 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import ConsentStore from "ConsentStore" /* 6074 */;
+import FrecencyStore from "FrecencyStore" /* 6330 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -31,6 +31,7 @@ function performQuery() {
   let obj3;
   const tmp2 = c15;
   if (tmp2) {
+    let c21;
     const channel = ChannelStore.getChannel(channelId);
     let num = 0;
     if (0 === query.trim().length) {
@@ -39,16 +40,15 @@ function performQuery() {
       }
       const currentUser = UserStore.getCurrentUser();
       const items = [];
-      let num2 = 0;
       HermesBuiltin.arraySpread(items, RelationshipStore.getFriendIDs(), 0);
       let isStaffResult;
-      const arr = UserStore;
+      const arr4 = UserStore;
       if (currentUser != null) {
         isStaffResult = currentUser.isStaff();
       }
       let fromResult = items;
       if (isStaffResult) {
-        const found = arr.filter((isStaff) => {
+        const found = arr4.filter((isStaff) => {
           const isStaffResult = isStaff.isStaff() && isStaff.id !== currentUser.id;
           return isStaffResult;
         }, false);
@@ -95,6 +95,7 @@ function performQuery() {
         return arr;
       }, []);
       let closure_18 = reduced.sort(sortUserList);
+      c21 = false;
       if (c20 !== false) {
         c20 = false;
       }
@@ -119,6 +120,7 @@ function performQuery() {
         });
         const _Math = Math;
         const items2 = [];
+        let num2 = 0;
         HermesBuiltin.arraySpread(items2, found2.map((id) => scoreWithoutFetchingLatest.getScoreWithoutFetchingLatest(id.id)), 0);
         const _Math2 = Math;
         let closure_0 = HermesBuiltin.apply(max, items2, Math);
@@ -137,8 +139,11 @@ function performQuery() {
           obj3[recipientId] = 1 + scoreWithoutFetchingLatest / closure_0 + num + num2;
         });
         setQuery(obj);
+        c21 = true;
+        return !c21;
+      } else {
+        return false;
       }
-      return false;
     }
   } else {
     return false;
@@ -171,8 +176,8 @@ function parseUserResults(results) {
   let comparator;
   let id;
   results = results.results;
-  const tmp = c15;
-  if (tmp) {
+  const tmp2 = c15;
+  if (tmp2) {
     if ("" !== c16) {
       const currentUser = UserStore.getCurrentUser();
       const items = [];
@@ -200,6 +205,16 @@ function parseUserResults(results) {
         continue;
       }
       let closure_18 = items;
+      let tmp19 = tmp !== c16;
+      if (!tmp19) {
+        let hasQueuedQueryResult;
+        const obj3 = closure_3;
+        if (closure_3 != null) {
+          hasQueuedQueryResult = obj3.hasQueuedQuery();
+        }
+        tmp19 = true === hasQueuedQueryResult;
+      }
+      let c21 = tmp19;
       privateChannelRecipientsInviteStoreClass.emitChange();
     }
   }
@@ -241,6 +256,7 @@ function handleActionSheetDismiss(key) {
     c15 = false;
     channelId = null;
     let c20 = false;
+    let c21 = false;
   }
 }
 function performQueryOnAffinityChange() {
@@ -254,6 +270,7 @@ let row = 0;
 let results = [];
 const hasFriends = false;
 let c20 = false;
+let c21 = false;
 let set = new Set();
 let channelId = null;
 const Store = get_initializedDefault.Store;
@@ -280,7 +297,7 @@ class PrivateChannelRecipientsInviteStoreClass extends Store {
     return c16;
   }
   getState() {
-    return { query, selectedRow: row, selectedUsers: set, results, hasFriends, isLoading };
+    return { query, selectedRow: row, selectedUsers: set, results, hasFriends, isLoading, isUserSearchPending };
   }
 }
 const prototype = PrivateChannelRecipientsInviteStoreClass.prototype;
@@ -294,6 +311,7 @@ let obj = {
     c15 = false;
     channelId = null;
     let c20 = false;
+    let c21 = false;
   },
   GUILD_MEMBERS_CHUNK_BATCH: function handleGuildMembersChunkBatch() {
     return false;
@@ -313,6 +331,7 @@ let obj = {
       const self2 = this;
       new Set();
       let c20 = false;
+      let c21 = false;
       channelId = tmp;
       return performQuery();
     }
@@ -348,6 +367,7 @@ let obj = {
     c15 = false;
     channelId = null;
     let c20 = false;
+    let c21 = false;
   },
   PRIVATE_CHANNEL_RECIPIENTS_INVITE_QUERY: function handleQuery(arg0) {
     let c16;

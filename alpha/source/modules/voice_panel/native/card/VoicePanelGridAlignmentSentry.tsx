@@ -1,18 +1,18 @@
-// Module ID: 20383
-// Function ID: 20384
+// Module ID: 20502
+// Function ID: 20503
 // Name: VoicePanelGridAlignmentSentry
-// Dependencies: [717, 5, 32, 19, 5479, 5495, 11997, 5493, 11996, 11999, 1661, 1714, 12002, 1245, 2]
+// Dependencies: [717, 5, 32, 19, 5576, 5592, 12111, 5590, 12110, 12113, 1662, 1715, 12116, 1245, 2]
 // Exports: useVoicePanelGridAlignmentCardRef, useVoicePanelGridAlignmentSentry
 
-// Module 20383 (VoicePanelGridAlignmentSentry)
-import CallConstants from "CallConstants" /* 5493 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11997 */;
+// Module 20502 (VoicePanelGridAlignmentSentry)
+import CallConstants from "CallConstants" /* 5590 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12111 */;
 import _toArray from "_toArray" /* 717 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5479 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5495 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_1, participants;

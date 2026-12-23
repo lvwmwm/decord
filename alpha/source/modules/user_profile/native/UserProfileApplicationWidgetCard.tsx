@@ -1,22 +1,22 @@
-// Module ID: 15325
-// Function ID: 15326
+// Module ID: 15441
+// Function ID: 15442
 // Name: UserProfileApplicationWidgetCard
-// Dependencies: [19, 17, 2198, 502, 21, 5299, 575, 10973, 15326, 15332, 15333, 15334, 15335, 15336, 15337, 5848, 504, 10970, 7740, 9456, 9481, 9490, 15338, 7737, 7734, 7761, 8977, 13918, 15342, 10969, 15346, 5944, 7788, 15282, 5827, 7785, 1114, 5841, 15347, 6933, 11325, 2]
+// Dependencies: [19, 17, 2199, 502, 21, 5396, 575, 11087, 15442, 15448, 15449, 15450, 15451, 15452, 15453, 5944, 504, 11084, 7838, 9570, 9595, 9604, 15454, 7835, 7832, 7859, 9091, 14035, 15458, 11083, 15462, 6040, 7886, 15398, 5923, 7883, 1114, 5937, 15463, 7029, 11439, 2]
 // Exports: default
 
-// Module 15325 (UserProfileApplicationWidgetCard)
+// Module 15441 (UserProfileApplicationWidgetCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod10970 from "module_10970" /* 10970 */;
-import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 10973 */;
-import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15326 */;
-import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15332 */;
-import UserProfileApplicationWidgetTopConjureHeroLayoutDefault from "UserProfileApplicationWidgetTopConjureHeroLayout" /* 15333 */;
+import _mod11084 from "module_11084" /* 11084 */;
+import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 11087 */;
+import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15442 */;
+import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15448 */;
+import UserProfileApplicationWidgetTopConjureHeroLayoutDefault from "UserProfileApplicationWidgetTopConjureHeroLayout" /* 15449 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2198 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -125,7 +125,7 @@ export default function UserProfileApplicationWidgetCard(userId) {
   stateFromStores = obj2.useStateFromStores(items, () => token.locale);
   const items1 = [stateFromStores];
   const memo = hasAlreadyLinked.useMemo(() => {
-    const obj = _mod10970;
+    const obj = _mod11084;
     return obj.createCompactNumberFormat(stateFromStores);
   }, items1);
   const items2 = [analyticsLocations];

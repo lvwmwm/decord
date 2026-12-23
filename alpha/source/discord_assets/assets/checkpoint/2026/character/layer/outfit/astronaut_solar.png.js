@@ -1,8 +1,8 @@
-// Module ID: 6437
-// Function ID: 6438
+// Module ID: 6533
+// Function ID: 6534
 // Dependencies: [2]
 
-// Module 6437
+// Module 6533
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/astronaut_solar.png.js");

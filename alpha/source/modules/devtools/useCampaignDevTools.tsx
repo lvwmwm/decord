@@ -1,24 +1,24 @@
-// Module ID: 18234
-// Function ID: 18235
+// Module ID: 18349
+// Function ID: 18350
 // Name: useCampaignDevTools
-// Dependencies: [32, 5, 19, 1392, 9711, 2198, 1391, 1393, 560, 1288, 504, 18235, 9762, 572, 18204, 2]
+// Dependencies: [32, 5, 19, 1393, 9825, 2199, 1392, 1394, 560, 1289, 504, 18350, 9876, 572, 18319, 2]
 // Exports: default
 
-// Module 18234 (useCampaignDevTools)
-import PremiumConstants from "PremiumConstants" /* 1393 */;
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9762 */;
-import OverridePremiumTypeActions from "OverridePremiumTypeActions" /* 18204 */;
+// Module 18349 (useCampaignDevTools)
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9876 */;
+import OverridePremiumTypeActions from "OverridePremiumTypeActions" /* 18319 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1392 */;
-import PromotionsStore from "PromotionsStore" /* 9711 */;
-import LocaleStore from "LocaleStore" /* 2198 */;
-import UserStore from "UserStore" /* 1391 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1393 */;
+import PromotionsStore from "PromotionsStore" /* 9825 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
+import UserStore from "UserStore" /* 1392 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
-let c4, closure_2, closure_3, closure_4, closure_7, endDate;
+let c4, closure_2, closure_4, closure_7, endDate, setStateResult6;
 
 function setCampaignNitro(value) {
   let closure_0 = value;
@@ -105,7 +105,7 @@ let closure_13 = module_560.create((arg0) => {
             tmp8 = sum;
             if (sum === sum) {
               tmp8 = closure_129_0;
-              closure_129_0({ error: "Could not load campaigns. Staff access is required." });
+              closure_129_0({ error: "Could not load campaigns. Try again." });
             }
           } else if (arg0 === 1) {
             c5 = 3;
@@ -171,7 +171,6 @@ export default function useCampaignDevTools() {
       let c7 = 0;
       let c5 = 0;
       return (async (arg0, value) => {
-        let flag;
         if (c7 === 2) {
           c7 = 3;
           throw new TypeError("Generator functions may not be called on executing generators");
@@ -185,6 +184,7 @@ export default function useCampaignDevTools() {
           }
         } else {
           try {
+            let id;
             c7 = 2;
             if (0 === c6) {
               if (arg0 === 1) {
@@ -194,47 +194,50 @@ export default function useCampaignDevTools() {
                 c7 = 3;
                 return { value, done: true };
               } else {
-                closure_3 = tmp;
                 body = undefined;
                 sum = sum + 1;
+                const currentUser = authStore.getCurrentUser();
+                id = undefined;
+                if (currentUser != null) {
+                  id = currentUser.id;
+                }
                 closure_2_2(null);
-                const tmp67 = promotionId;
                 if (null == promotionId) {
                   closure_1_13.setState({ componentsLoading: false });
                   const obj4 = { type: "CAMPAIGN_OVERRIDE_SET", promotionId: null, endDate: null, components: [] };
-                  const obj6 = endDate(flag[13]);
+                  const obj6 = endDate(setStateResult6[13]);
                   obj6.dispatch(obj4);
                   c7 = 3;
                   return { value: true, done: true };
                 } else {
                   closure_1_13.setState({ componentsLoading: true });
                   c5 = 2;
-                  const HTTP = promotionId(flag[9]).HTTP;
+                  const HTTP = promotionId(setStateResult6[9]).HTTP;
                   const _HermesInternal = HermesInternal;
                   const get = HTTP.get;
-                  const obj5 = { url: "/premium-marketing/promotions/" + tmp67 + "/components", rejectWithError: true };
-                  flag = get(obj5);
+                  const obj5 = { url: "/premium-marketing/promotions/" + promotionId + "/components", rejectWithError: true };
+                  setStateResult6 = get(obj5);
                   c6 = 3;
                   c7 = 1;
-                  return { value: flag, done: false };
+                  return { value: setStateResult6, done: false };
                 }
               }
             } else if (1 === c6) {
-              flag = closure_3;
+              setStateResult6 = body;
               c5 = 0;
-              const tmp41 = closure_4;
+              const tmp48 = closure_4;
               if (sum === sum) {
-                flag = closure_1_13.setState({ componentsLoading: false });
+                setStateResult6 = closure_1_13.setState({ componentsLoading: false });
               }
-              throw tmp41;
+              throw tmp48;
             } else if (2 === c6) {
               c5 = 1;
-              flag = sum;
+              setStateResult6 = sum;
               if (sum === sum) {
                 closure_131_2("Could not enable campaign. Try again.");
               }
               c5 = 0;
-              flag = sum;
+              setStateResult6 = sum;
               if (sum === sum) {
                 closure_1_13.setState({ componentsLoading: false });
               }
@@ -245,7 +248,7 @@ export default function useCampaignDevTools() {
               throw value;
             } else if (arg0 === 2) {
               c5 = 0;
-              flag = sum;
+              setStateResult6 = sum;
               if (sum === sum) {
                 closure_1_13.setState({ componentsLoading: false });
               }
@@ -253,37 +256,46 @@ export default function useCampaignDevTools() {
               return { value, done: true };
             } else {
               body = value;
-              flag = sum === sum;
-              if (flag) {
-                obj = { type: "CAMPAIGN_OVERRIDE_SET", promotionId, endDate, components: body.body };
-                const dispatch = endDate(flag[13]).dispatch;
-                endDate(flag[13]);
-                const found = closure_131_0.find((id) => id.id === promotionId);
-                end_date = undefined;
-                if (found != null) {
-                  end_date = found.end_date;
+              setStateResult6 = sum === sum;
+              if (setStateResult6) {
+                const currentUser1 = authStore.getCurrentUser();
+                let id1;
+                if (currentUser1 != null) {
+                  id1 = currentUser1.id;
                 }
-                endDate = end_date;
-                if (end_date == null) {
-                  endDate = null;
+                let flag = id1 === id;
+                if (flag) {
+                  obj = { type: "CAMPAIGN_OVERRIDE_SET", promotionId, endDate, components: body.body };
+                  const dispatch = endDate(setStateResult6[13]).dispatch;
+                  endDate(setStateResult6[13]);
+                  const found = closure_131_0.find((id) => id.id === promotionId);
+                  end_date = undefined;
+                  if (found != null) {
+                    end_date = found.end_date;
+                  }
+                  endDate = end_date;
+                  if (end_date == null) {
+                    endDate = null;
+                  }
+                  dispatch(obj);
+                  closure_1_13.setState({ error: null });
+                  flag = true;
                 }
-                dispatch(obj);
-                closure_1_13.setState({ error: null });
-                flag = true;
+                setStateResult6 = flag;
               }
               c5 = 0;
               if (sum === sum) {
                 closure_1_13.setState({ componentsLoading: false });
               }
               c7 = 3;
-              return { value: flag, done: true };
+              return { value: setStateResult6, done: true };
             }
-          } catch (tmp55) {
-            closure_4 = tmp55;
+          } catch (tmp65) {
+            closure_4 = tmp65;
             if (0 === c5) {
               c7 = 3;
-              throw tmp55;
-            } else if (1 === tmp57) {
+              throw tmp65;
+            } else if (1 === tmp67) {
               c6 = 1;
             } else {
               c6 = 2;
@@ -308,7 +320,7 @@ export default function useCampaignDevTools() {
   const obj3 = campaigns(504);
   const items1 = [closure_7];
   const stateFromStoresArray = obj3.useStateFromStoresArray(items1, () => closure_7.campaignOverrideRows);
-  const tmp9 = reload(18235)(stateFromStores, stateFromStoresArray);
+  const tmp9 = reload(18350)(stateFromStores, stateFromStoresArray);
   let obj4 = campaigns(504);
   const items2 = [obj];
   stateFromStores1 = obj4.useStateFromStores(items2, () => obj.locale);
@@ -323,7 +335,7 @@ export default function useCampaignDevTools() {
   if (componentsLoading) {
     items4 = [];
   } else {
-    const tmp4Result = campaigns(9762);
+    const tmp4Result = campaigns(9876);
     items4 = tmp4Result.campaignPreviewActions(tmp12, stateFromStoresArray, found);
   }
   const items5 = [end_date];
@@ -364,7 +376,7 @@ export default function useCampaignDevTools() {
   }
   if (!componentsLoading) {
     if (null != found) {
-      const tmp4Result4 = campaigns(9762);
+      const tmp4Result4 = campaigns(9876);
       tmp4Result4.campaignDetails(found, stateFromStoresArray);
     }
     obj5.details = [];

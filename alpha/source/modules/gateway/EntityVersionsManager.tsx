@@ -1,21 +1,21 @@
-// Module ID: 20600
-// Function ID: 20601
+// Module ID: 20719
+// Function ID: 20720
 // Name: EntityVersionsManager
-// Dependencies: [6185, 6226, 5151, 5206, 5163, 5882, 3, 7687, 572, 504, 9892, 1254, 11, 2]
+// Dependencies: [6281, 6322, 5248, 5303, 5260, 5978, 3, 7783, 572, 504, 10006, 1254, 11, 2]
 
-// Module 20600 (EntityVersionsManager)
+// Module 20719 (EntityVersionsManager)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildsRequiringDeletedIdsSyncDefault from "GuildsRequiringDeletedIdsSync" /* 9892 */;
-import EmojiStore from "EmojiStore" /* 6185 */;
-import StickersStore from "StickersStore" /* 6226 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5882 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7687 */;
+import GuildsRequiringDeletedIdsSyncDefault from "GuildsRequiringDeletedIdsSync" /* 10006 */;
+import EmojiStore from "EmojiStore" /* 6281 */;
+import StickersStore from "StickersStore" /* 6322 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5978 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, set, set2, set3, socket, sortedRoles;
@@ -44,7 +44,7 @@ function handleDeletedEntityIds(guild_id) {
         let obj3;
         if (!set.has(id)) {
           const obj2 = { type: "CHANNEL_DELETE", channel: obj3 };
-          obj3 = { guild_id: guild_id2, id, parent_id: "backgroundColor" };
+          obj3 = { guild_id: guild_id2, id, parent_id: "t" };
           const obj = guild_id(closure_2_1[8]);
           obj.dispatch(obj2);
         }

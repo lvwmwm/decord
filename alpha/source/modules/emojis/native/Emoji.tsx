@@ -1,16 +1,16 @@
-// Module ID: 7700
-// Function ID: 7701
+// Module ID: 7796
+// Function ID: 7797
 // Name: Emoji
-// Dependencies: [19, 17, 1194, 21, 1382, 5249, 1189, 6023, 5306, 7701, 7702, 2]
+// Dependencies: [19, 17, 1194, 21, 1383, 5346, 1189, 6119, 5403, 7797, 7798, 2]
 // Exports: default
 
-// Module 7700 (Emoji)
+// Module 7796 (Emoji)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import EmojiUtilsDefault from "EmojiUtils" /* 5249 */;
-import shared from "shared" /* 5306 */;
-import FastImageDefault from "FastImage" /* 6023 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import EmojiUtilsDefault from "EmojiUtils" /* 5346 */;
+import shared from "shared" /* 5403 */;
+import FastImageDefault from "FastImage" /* 6119 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import size from "module_2" /* 2 */;
@@ -50,9 +50,9 @@ export default function Emoji(arg0) {
         const tmp10 = FastImageDefault;
         const tmpResult = shared;
         if (tmpResult.isThemeDark(ThemeStore.theme)) {
-          tmp9Result = tmp9(7701);
+          tmp9Result = tmp9(7797);
         } else {
-          tmp9Result = tmp9(7702);
+          tmp9Result = tmp9(7798);
         }
         obj5 = { uri: uRL };
         tmp6Result = tmp6(tmp10, obj4);

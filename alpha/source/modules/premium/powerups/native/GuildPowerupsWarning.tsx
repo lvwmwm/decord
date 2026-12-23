@@ -1,17 +1,17 @@
-// Module ID: 13880
-// Function ID: 13881
+// Module ID: 13997
+// Function ID: 13998
 // Name: GuildPowerupsWarning
-// Dependencies: [19, 17, 21, 5299, 575, 13881, 7041, 5827, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 13998, 7137, 5923, 2]
 // Exports: default
 
-// Module 13880 (GuildPowerupsWarning)
+// Module 13997 (GuildPowerupsWarning)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import useGuildPowerupsWarningConfigDefault from "useGuildPowerupsWarningConfig" /* 13881 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import useGuildPowerupsWarningConfigDefault from "useGuildPowerupsWarningConfig" /* 13998 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,15 +1,15 @@
-// Module ID: 19591
-// Function ID: 19592
+// Module ID: 19704
+// Function ID: 19705
 // Name: CatIllocon
-// Dependencies: [19, 21, 19592, 19593, 19594, 7024, 6023, 2]
+// Dependencies: [19, 21, 19705, 19706, 19707, 7120, 6119, 2]
 
-// Module 19591 (CatIllocon)
+// Module 19704 (CatIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import react_native from "react-native" /* 7024 */;
-import _modDef19592 from "module_19592" /* 19592 */;
-import _modDef19593 from "module_19593" /* 19593 */;
-import _modDef19594 from "module_19594" /* 19594 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import react_native from "react-native" /* 7120 */;
+import _modDef19705 from "module_19705" /* 19705 */;
+import _modDef19706 from "module_19706" /* 19706 */;
+import _modDef19707 from "module_19707" /* 19707 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -32,19 +32,19 @@ class CatIllocon {
     }, items);
     obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
     FastImageDefault;
-    obj2 = num(7024);
+    obj2 = num(7120);
     return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
   }
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19592 };
+let obj2 = { uri: _modDef19705 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19593 };
-({ uri: _modDef19593 });
-obj[3] = { uri: _modDef19594 };
+obj[2] = { uri: _modDef19706 };
+({ uri: _modDef19706 });
+obj[3] = { uri: _modDef19707 };
 CatIllocon.asset = { kind: "illocon", width: 64, height: 64 };
-({ uri: _modDef19594 });
+({ uri: _modDef19707 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CatIllocon.native.tsx");
 

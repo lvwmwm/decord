@@ -1,30 +1,30 @@
-// Module ID: 14344
-// Function ID: 14345
+// Module ID: 14461
+// Function ID: 14462
 // Name: ReferralProgramPerkCard
-// Dependencies: [19, 17, 6125, 14345, 1071, 1073, 21, 5299, 575, 1189, 5827, 14346, 14347, 1114, 2197, 14348, 14349, 6126, 504, 7734, 7761, 14350, 1259, 5736, 14351, 2127, 8421, 14362, 14363, 14366, 5841, 2]
+// Dependencies: [19, 17, 6221, 14462, 1071, 1073, 21, 5396, 575, 1189, 5923, 14463, 14464, 1114, 2198, 14465, 14466, 6222, 504, 7832, 7859, 14467, 1259, 5832, 14468, 2128, 8519, 14479, 14480, 14483, 5937, 2]
 // Exports: ReferralProgramPerkCard
 
-// Module 14344 (ReferralProgramPerkCard)
+// Module 14461 (ReferralProgramPerkCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import asyncRequire from "asyncRequire" /* 2127 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2197 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7734 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8421 */;
-import useReferralProgramBannerDetails from "useReferralProgramBannerDetails" /* 14346 */;
-import ProgressWheelDefault from "ProgressWheel" /* 14363 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7832 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8519 */;
+import useReferralProgramBannerDetails from "useReferralProgramBannerDetails" /* 14463 */;
+import ProgressWheelDefault from "ProgressWheel" /* 14480 */;
 import react from "react" /* 19 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6125 */;
-import Constants_mod from "Constants" /* 14345 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6221 */;
+import Constants_mod from "Constants" /* 14462 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let _require, closure_0, closure_1, dependencyMap, importDefault;
@@ -109,7 +109,7 @@ export function ReferralProgramPerkCard() {
   let useAltReferralCardArt;
   const tmp = closure_13();
   const tmp2 = analyticsLocations;
-  let obj = analyticsLocations(14346);
+  let obj = analyticsLocations(14463);
   const referralSentUsers = obj.useReferralProgramBannerDetails().referralSentUsers;
   let obj2 = analyticsLocations(504);
   const items = [ReferralTrialStore];
@@ -119,7 +119,7 @@ export function ReferralProgramPerkCard() {
   const stateFromStores1 = obj3.useStateFromStores(items1, () => ReferralTrialStore.getHasEligibleFriends());
   const tmp6 = useAnalyticsLocationsDefault;
   analyticsLocations = tmp6(AnalyticsLocationDefault.PREMIUM_MARKETING_REFERALL_PROGRAM_PROGRESS_BAR).analyticsLocations;
-  const obj4 = analyticsLocations(14350);
+  const obj4 = analyticsLocations(14467);
   const referralIncentiveEligibility = obj4.useReferralIncentiveEligibility({ location: "PremiumNitroHomeReferralProgramPerkCard" });
   let isEligibleForIncentive = referralIncentiveEligibility.isEligibleForIncentive;
   const items2 = [analyticsLocations];
@@ -129,7 +129,7 @@ export function ReferralProgramPerkCard() {
     const obj2 = { location_stack: analyticsLocations };
     obj.track(metroImportAll.REFERRAL_PROGRAM_SHARE_MODAL_CTA_CLICKED, obj2);
     const obj3 = ActionSheetActionCreatorsDefault;
-    obj3.openLazy(asyncRequire(14351, dependencyMap.paths), "referral-program-share-action-sheet");
+    obj3.openLazy(asyncRequire(14468, dependencyMap.paths), "referral-program-share-action-sheet");
   }, items2);
   const items3 = [analyticsLocations];
   _require = 0;
@@ -157,7 +157,7 @@ export function ReferralProgramPerkCard() {
   if (isEligibleForIncentive) {
     tmp11 = referralRewardType;
   }
-  const tmp2Result = tmp2(14362);
+  const tmp2Result = tmp2(14479);
   const shouldShowSpendOrbsCta = tmp2Result.getShouldShowSpendOrbsCta(obj5, tmp11);
   let tmp15 = isEligibleForIncentive;
   const obj6 = { style: tmp.container, children: items4 };
@@ -173,10 +173,10 @@ export function ReferralProgramPerkCard() {
   const tmp5Result = ProgressWheelDefault;
   if (useAltReferralCardArt) {
     let tmp5Result3;
-    if (tmp11 === tmp2(14347).ReferralRewardType.ORBS) {
-      tmp5Result3 = tmp5(14348);
-    } else if (tmp11 === tmp2(14347).ReferralRewardType.DISCOUNT) {
-      tmp5Result3 = tmp5(14349);
+    if (tmp11 === tmp2(14464).ReferralRewardType.ORBS) {
+      tmp5Result3 = tmp5(14465);
+    } else if (tmp11 === tmp2(14464).ReferralRewardType.DISCOUNT) {
+      tmp5Result3 = tmp5(14466);
     }
     tmp19 = tmp5Result3;
   }
@@ -184,11 +184,11 @@ export function ReferralProgramPerkCard() {
   items4[2] = closure_11(ProgressIndicator, { referralSentUsers });
   const obj10 = { variant: "heading-lg/semibold", color: "text-strong", style: tmp.heading, children: stringResult };
   const obj9 = { style: tmp.contentContainer, children: items5 };
-  const Text = tmp2(5827).Text;
-  if (tmp11 === tmp2(14347).ReferralRewardType.ORBS) {
+  const Text = tmp2(5923).Text;
+  if (tmp11 === tmp2(14464).ReferralRewardType.ORBS) {
     const intl4 = tmp2(1114).intl;
     stringResult = intl4.string(tmp2(1114).t.tAlkl4);
-  } else if (tmp11 === tmp2(14347).ReferralRewardType.DISCOUNT) {
+  } else if (tmp11 === tmp2(14464).ReferralRewardType.DISCOUNT) {
     const intl3 = tmp2(1114).intl;
     const obj11 = { discountPercent };
     stringResult = intl3.formatToPlainString(tmp2(1114).t["/JJ9I5"], obj11);
@@ -198,7 +198,7 @@ export function ReferralProgramPerkCard() {
   }
   items5 = [closure_11(Text, obj10), , ];
   let str = "body-md/medium";
-  const Text2 = tmp2(5827).Text;
+  const Text2 = tmp2(5923).Text;
   if (isEligibleForIncentive) {
     str = "body-sm/medium";
   }
@@ -208,9 +208,9 @@ export function ReferralProgramPerkCard() {
   const articleURL = tmp5Result4.getArticleURL(constants2.REFERRAL_PROGRAM);
   if (null != tmp11) {
     let formatResult3;
-    if (obj5.numRewardGranted === tmp2(14346).MAX_REFERRALS_SENT) {
+    if (obj5.numRewardGranted === tmp2(14463).MAX_REFERRALS_SENT) {
       let formatResult;
-      if (tmp11 === tmp2(14347).ReferralRewardType.ORBS) {
+      if (tmp11 === tmp2(14464).ReferralRewardType.ORBS) {
         const intl15 = tmp2(1114).intl;
         const obj13 = { helpdeskArticle: articleURL };
         formatResult = intl15.format(tmp2(1114).t.OluhLp, obj13);
@@ -220,9 +220,9 @@ export function ReferralProgramPerkCard() {
         formatResult = intl14.format(tmp2(1114).t["8BYihN"], obj14);
       }
       formatResult3 = formatResult;
-    } else if (obj5.numSent === tmp2(14346).MAX_REFERRALS_SENT) {
+    } else if (obj5.numSent === tmp2(14463).MAX_REFERRALS_SENT) {
       let formatResult1;
-      if (tmp11 === tmp2(14347).ReferralRewardType.ORBS) {
+      if (tmp11 === tmp2(14464).ReferralRewardType.ORBS) {
         const intl13 = tmp2(1114).intl;
         const obj15 = { helpdeskArticle: articleURL };
         formatResult1 = intl13.format(tmp2(1114).t["1aV1j9"], obj15);
@@ -234,7 +234,7 @@ export function ReferralProgramPerkCard() {
       formatResult3 = formatResult1;
     } else if (tmp23) {
       let formatResult2;
-      if (tmp11 === tmp2(14347).ReferralRewardType.ORBS) {
+      if (tmp11 === tmp2(14464).ReferralRewardType.ORBS) {
         const intl11 = tmp2(1114).intl;
         const obj17 = { numOrbs, helpdeskArticle: articleURL };
         formatResult2 = intl11.format(tmp2(1114).t.cfE0uG, obj17);
@@ -252,9 +252,9 @@ export function ReferralProgramPerkCard() {
     formatResult6 = formatResult3;
   } else if (tmp23) {
     let formatResult5;
-    if (obj5.numSent === tmp2(14346).MAX_REFERRALS_SENT) {
+    if (obj5.numSent === tmp2(14463).MAX_REFERRALS_SENT) {
       let formatResult4;
-      if (obj5.numRedeemed === tmp2(14346).MAX_REFERRALS_SENT) {
+      if (obj5.numRedeemed === tmp2(14463).MAX_REFERRALS_SENT) {
         const intl8 = tmp2(1114).intl;
         const obj20 = { helpdeskArticle: articleURL };
         formatResult4 = intl8.format(tmp2(1114).t["1aEjsH"], obj20);
@@ -278,16 +278,16 @@ export function ReferralProgramPerkCard() {
   items5[1] = closure_11(Text2, obj12);
   if (isEligibleForIncentive) {
     const obj24 = { nRewardsGranted: obj5.numRewardGranted, referralRewardType: tmp11 };
-    isEligibleForIncentive = tmp17(tmp5(14366), obj24);
+    isEligibleForIncentive = tmp17(tmp5(14483), obj24);
   }
   items5[2] = isEligibleForIncentive;
   items4[3] = closure_12(View, obj9);
   let tmp33 = shouldShowSpendOrbsCta;
   const obj25 = { style: tmp.buttonContainer, children: closure_11(Button, obj26) };
-  Button = tmp2(5841).Button;
+  Button = tmp2(5937).Button;
   if (!shouldShowSpendOrbsCta) {
     if (tmp23) {
-      tmp23 = obj5.numSent !== tmp2(14346).MAX_REFERRALS_SENT;
+      tmp23 = obj5.numSent !== tmp2(14463).MAX_REFERRALS_SENT;
     }
     tmp33 = tmp23;
   }

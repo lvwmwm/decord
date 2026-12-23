@@ -1,12 +1,12 @@
-// Module ID: 11097
-// Function ID: 11098
+// Module ID: 11211
+// Function ID: 11212
 // Name: isApplicationAgeRestricted
-// Dependencies: [2173, 6904, 2]
+// Dependencies: [2174, 7000, 2]
 // Exports: default
 
-// Module 11097 (isApplicationAgeRestricted)
-import utils from "utils" /* 6904 */;
-import ApplicationStore from "ApplicationStore" /* 2173 */;
+// Module 11211 (isApplicationAgeRestricted)
+import utils from "utils" /* 7000 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/applications/utils/isApplicationAgeRestricted.tsx");

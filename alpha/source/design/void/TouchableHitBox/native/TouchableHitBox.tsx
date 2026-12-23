@@ -1,17 +1,17 @@
-// Module ID: 12922
-// Function ID: 12923
+// Module ID: 13037
+// Function ID: 13038
 // Name: TouchableHitBox
-// Dependencies: [19, 17, 21, 5299, 575, 5332, 1189, 6933, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 5429, 1189, 7029, 2]
 
-// Module 12922 (TouchableHitBox)
+// Module 13037 (TouchableHitBox)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import native2 from "native" /* 5332 */;
-import Pressables from "Pressables" /* 6933 */;
+import native2 from "native" /* 5429 */;
+import Pressables from "Pressables" /* 7029 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

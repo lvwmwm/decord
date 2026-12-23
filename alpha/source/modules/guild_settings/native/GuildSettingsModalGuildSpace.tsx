@@ -1,21 +1,21 @@
-// Module ID: 21225
-// Function ID: 21226
+// Module ID: 21346
+// Function ID: 21347
 // Name: GuildSettingsModalGuildSpace
-// Dependencies: [19, 5231, 9329, 1071, 21, 5299, 575, 1409, 9328, 20770, 7779, 504, 8320, 5826, 7015, 1114, 2742, 7477, 2]
+// Dependencies: [19, 5328, 9443, 1071, 21, 5396, 575, 1410, 9442, 20890, 7877, 504, 8418, 5922, 7111, 1114, 2805, 7573, 2]
 // Exports: default
 
-// Module 21225 (GuildSettingsModalGuildSpace)
+// Module 21346 (GuildSettingsModalGuildSpace)
 import nativeDefault from "native" /* 575 */;
-import FlagUtils from "FlagUtils" /* 1409 */;
-import _modDef2742 from "module_2742" /* 2742 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9328 */;
-import ServerHubAnalytics from "ServerHubAnalytics" /* 20770 */;
+import FlagUtils from "FlagUtils" /* 1410 */;
+import _modDef2805 from "module_2805" /* 2805 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9442 */;
+import ServerHubAnalytics from "ServerHubAnalytics" /* 20890 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9329 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9443 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -89,25 +89,25 @@ export default function GuildSettingsModalGuildSpace(contentContainerStyle) {
     const obj3 = { children: items5 };
     const obj4 = { style: tmp.container, contentContainerStyle: items3, children: closure_8(Stack, obj5) };
     items3 = [tmp.content, contentContainerStyle];
-    const Form = tmp2(8320).Form;
+    const Form = tmp2(8418).Form;
     obj5 = { style: tmp.stackPadding, spacing: nativeDefault.space.PX_24, children: closure_9(TableRowGroup, obj6) };
-    Stack = tmp2(5826).Stack;
+    Stack = tmp2(5922).Stack;
     obj6 = { title: intl.string(stateFromStores(1114).t["0JLdD3"]), description: intl2.string(stateFromStores(1114).t.Xa1KEN), hasIcons: false, children: items4 };
-    TableRowGroup = tmp2(7015).TableRowGroup;
+    TableRowGroup = tmp2(7111).TableRowGroup;
     intl = tmp2(1114).intl;
     intl2 = tmp2(1114).intl;
-    const obj7 = { guild: stateFromStores, flag: constants2.SUPPRESS_GAMING_LEADERBOARD_NOTIFICATIONS, settingType: stateFromStores(20770).ServerHubSettingType.LEADERBOARD_SYSTEM_MESSAGES, label: intl3.string(_modDef2742.btBTIw), subLabel: intl4.string(stateFromStores(1114).t.n3aRYQ), disabled: !stateFromStores1 };
+    const obj7 = { guild: stateFromStores, flag: constants2.SUPPRESS_GAMING_LEADERBOARD_NOTIFICATIONS, settingType: stateFromStores(20890).ServerHubSettingType.LEADERBOARD_SYSTEM_MESSAGES, label: intl3.string(_modDef2805.btBTIw), subLabel: intl4.string(stateFromStores(1114).t.n3aRYQ), disabled: !stateFromStores1 };
     intl3 = tmp2(1114).intl;
     intl4 = tmp2(1114).intl;
     items4 = [closure_8(GuildSpaceSystemMessageSwitch, obj7), , ];
-    const obj8 = { guild: stateFromStores, flag: constants2.SUPPRESS_GUILD_SPACE_WHITEBOARD_NOTIFICATIONS, settingType: stateFromStores(20770).ServerHubSettingType.WHITEBOARD_SYSTEM_MESSAGES, label: intl5.string(stateFromStores(1114).t["9tlK5J"]), disabled: !stateFromStores1 };
+    const obj8 = { guild: stateFromStores, flag: constants2.SUPPRESS_GUILD_SPACE_WHITEBOARD_NOTIFICATIONS, settingType: stateFromStores(20890).ServerHubSettingType.WHITEBOARD_SYSTEM_MESSAGES, label: intl5.string(stateFromStores(1114).t["9tlK5J"]), disabled: !stateFromStores1 };
     intl5 = tmp2(1114).intl;
     items4[1] = closure_8(GuildSpaceSystemMessageSwitch, obj8);
-    const obj9 = { guild: stateFromStores, flag: constants2.SUPPRESS_GUILD_SPACE_MUSIC_NOTIFICATIONS, settingType: stateFromStores(20770).ServerHubSettingType.MUSIC_SYSTEM_MESSAGES, label: intl6.string(_modDef2742["5xxUI2"]), subLabel: intl7.string(_modDef2742.FMGoDB), disabled: !stateFromStores1 };
+    const obj9 = { guild: stateFromStores, flag: constants2.SUPPRESS_GUILD_SPACE_MUSIC_NOTIFICATIONS, settingType: stateFromStores(20890).ServerHubSettingType.MUSIC_SYSTEM_MESSAGES, label: intl6.string(_modDef2805["5xxUI2"]), subLabel: intl7.string(_modDef2805.FMGoDB), disabled: !stateFromStores1 };
     intl6 = tmp2(1114).intl;
     intl7 = tmp2(1114).intl;
     items4[2] = closure_8(GuildSpaceSystemMessageSwitch, obj9);
-    items5 = [closure_8(Form, obj4), closure_8(stateFromStores(7477).NavScrim, {})];
+    items5 = [closure_8(Form, obj4), closure_8(stateFromStores(7573).NavScrim, {})];
     tmp6 = closure_9(closure_10, obj3);
   }
   return tmp6;

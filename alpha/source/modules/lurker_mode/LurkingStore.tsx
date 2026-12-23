@@ -1,15 +1,15 @@
-// Module ID: 5232
-// Function ID: 5233
+// Module ID: 5329
+// Function ID: 5330
 // Name: LurkingStore
-// Dependencies: [5169, 5212, 5163, 1391, 1071, 504, 572, 2]
+// Dependencies: [5266, 5309, 5260, 1392, 1071, 504, 572, 2]
 
-// Module 5232 (LurkingStore)
+// Module 5329 (LurkingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildRecord from "GuildRecord" /* 5169 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import UserStore from "UserStore" /* 1391 */;
+import GuildRecord from "GuildRecord" /* 5266 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,18 +1,18 @@
-// Module ID: 5683
-// Function ID: 5684
+// Module ID: 5779
+// Function ID: 5780
 // Name: VideoBackgroundActionCreators
-// Dependencies: [5, 2139, 1391, 1071, 1288, 572, 5684, 5685, 5686, 5695, 2]
+// Dependencies: [5, 2140, 1392, 1071, 1289, 572, 5780, 5781, 5782, 5791, 2]
 // Exports: applyMediaFilterSettings, deleteVideoFilterAsset, errorApplyingMediaFilterSettings, fetchVideoFilterAssets, startApplyMediaFilterSettings, uploadVideoFilterAsset
 
-// Module 5683 (VideoBackgroundActionCreators)
+// Module 5779 (VideoBackgroundActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import VideoBackgroundUtils from "VideoBackgroundUtils" /* 5686 */;
-import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5695 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import VideoBackgroundUtils from "VideoBackgroundUtils" /* 5782 */;
+import UserSettingsActionCreatorsDefault from "UserSettingsActionCreators" /* 5791 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MediaEngineStore from "MediaEngineStore" /* 2139 */;
-import UserStore from "UserStore" /* 1391 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let asset, c5, closure_1, closure_3, closure_4, closure_5, id, videoBackground;

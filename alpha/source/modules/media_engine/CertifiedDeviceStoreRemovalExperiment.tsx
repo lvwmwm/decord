@@ -1,11 +1,11 @@
-// Module ID: 5659
-// Function ID: 5660
+// Module ID: 5755
+// Function ID: 5756
 // Name: CertifiedDeviceStoreRemovalExperiment
-// Dependencies: [1455, 2]
+// Dependencies: [1456, 2]
 // Exports: getIsCertifiedDeviceStoreRemovalEnabled
 
-// Module 5659 (CertifiedDeviceStoreRemovalExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 5755 (CertifiedDeviceStoreRemovalExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-11-certified-device-store-removal", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

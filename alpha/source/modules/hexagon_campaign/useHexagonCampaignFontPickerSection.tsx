@@ -1,13 +1,13 @@
-// Module ID: 17839
-// Function ID: 17840
+// Module ID: 17954
+// Function ID: 17955
 // Name: useHexagonCampaignFontPickerSection
-// Dependencies: [19, 5324, 1400, 17836, 5328, 16911, 6176, 2]
+// Dependencies: [19, 5421, 1401, 17951, 5425, 17026, 6272, 2]
 // Exports: useHexagonCampaignFontPickerSection
 
-// Module 17839 (useHexagonCampaignFontPickerSection)
-import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1400 */;
+// Module 17954 (useHexagonCampaignFontPickerSection)
+import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1401 */;
 import react from "react" /* 19 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5324 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5421 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -27,9 +27,9 @@ export function useHexagonCampaignFontPickerSection(DisplayNameStylesFontPickerS
     flag = false;
   }
   let visibleFontOrder;
-  const obj2 = visibleFontOrder(17836);
+  const obj2 = visibleFontOrder(17951);
   visibleFontOrder = obj2.useVisibleFontOrder({ includeCampaignFonts: true });
-  const obj4 = visibleFontOrder(5328);
+  const obj4 = visibleFontOrder(5425);
   const hexagonCampaignPerkAvailability = obj4.useHexagonCampaignPerkAvailability(constants.DISPLAY_NAME_STYLE, DisplayNameStylesFontPickerSheet);
   let hasItem = hexagonCampaignPerkAvailability === constants2.SELECTABLE;
   if (!hasItem) {
@@ -44,11 +44,11 @@ export function useHexagonCampaignFontPickerSection(DisplayNameStylesFontPickerS
   if (hasItem) {
     hasItem = visibleFontOrder.includes(closure_3);
   }
-  const useTrackHexagonCampaignContentViewed = visibleFontOrder(16911).useTrackHexagonCampaignContentViewed;
-  visibleFontOrder(16911);
-  const DISPLAY_NAME_STYLES_SETTINGS = tmp(6176).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
+  const useTrackHexagonCampaignContentViewed = visibleFontOrder(17026).useTrackHexagonCampaignContentViewed;
+  visibleFontOrder(17026);
+  const DISPLAY_NAME_STYLES_SETTINGS = tmp(6272).QuestContent.DISPLAY_NAME_STYLES_SETTINGS;
   let tmp8 = hasItem;
-  const FONT_PICKER = tmp(16911).HexagonCampaignContentSurface.FONT_PICKER;
+  const FONT_PICKER = tmp(17026).HexagonCampaignContentSurface.FONT_PICKER;
   if (hasItem) {
     tmp8 = !isTryItOut;
   }

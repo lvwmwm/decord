@@ -1,21 +1,21 @@
-// Module ID: 12164
-// Function ID: 12165
+// Module ID: 12278
+// Function ID: 12279
 // Name: SubscriptionUtils
-// Dependencies: [32, 19, 2186, 1071, 1393, 38, 12165, 2182, 7813, 504, 12167, 2177, 2]
+// Dependencies: [32, 19, 2187, 1071, 1394, 38, 12279, 2183, 7911, 504, 12281, 2178, 2]
 // Exports: didBeginPurchaseFlowOnFractionalPremium, getOrFetchSubscriptionPlan, getSubscriptionPauseDurations, getSubscriptionPlans, getSubscriptionSKUs, subscriptionCanDowngrade, subscriptionCanSwitchImmediately, useGetOrFetchSubscriptionPlan
 
-// Module 12164 (SubscriptionUtils)
+// Module 12278 (SubscriptionUtils)
 import _modDef38 from "module_38" /* 38 */;
-import _modDef2177 from "module_2177" /* 2177 */;
-import PremiumUtils from "PremiumUtils" /* 2182 */;
-import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7813 */;
-import CheckoutError from "CheckoutError" /* 12165 */;
-import PauseDuration from "PauseDuration" /* 12167 */;
+import _modDef2178 from "module_2178" /* 2178 */;
+import PremiumUtils from "PremiumUtils" /* 2183 */;
+import SubscriptionPlanActionCreators from "SubscriptionPlanActionCreators" /* 7911 */;
+import CheckoutError from "CheckoutError" /* 12279 */;
+import PauseDuration from "PauseDuration" /* 12281 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2186 */;
+import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2187 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1393 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -25,7 +25,7 @@ let c9;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f104695 = (planId) => {
+const f105213 = (planId) => {
   const value = SubscriptionPlanStore.get(planId.planId);
   _modDef38(null != value, "Unable to fetch plan");
   return value;
@@ -37,11 +37,11 @@ let result = size.fileFinishedImporting("utils/SubscriptionUtils.tsx");
 
 export function getSubscriptionPlans(items) {
   items = items.items;
-  return items.map(f104695);
+  return items.map(f105213);
 }
 export function getSubscriptionSKUs(items) {
   items = items.items;
-  const mapped = items.map(f104695);
+  const mapped = items.map(f105213);
   return mapped.map((skuId) => skuId.skuId);
 }
 export function subscriptionCanSwitchImmediately(getCurrentSubscriptionPlanIdForGroup, newPlanId, arr) {
@@ -113,7 +113,7 @@ export function getOrFetchSubscriptionPlan(subscriptionPlanId, arg1) {
     const result = obj3.castPremiumSubscriptionAsSkuId(tmp5.skuId);
     const tmp12 = require;
     if (!obj.isFetchingForSKU(result)) {
-      const tmp12Result = tmp12(7813);
+      const tmp12Result = tmp12(7911);
       const subscriptionPlansForSKU = tmp12Result.fetchSubscriptionPlansForSKU(result, arg1);
     }
   }
@@ -165,8 +165,8 @@ export function getSubscriptionPauseDurations(status) {
     return { durations: found, currentDaysPaused: 0 };
   } else if (null != status.pauseEndsAt) {
     const _Math = Math;
-    const tmp6 = _modDef2177(status.currentPeriodStart);
-    const obj2 = _modDef2177(status.pauseEndsAt);
+    const tmp6 = _modDef2178(status.currentPeriodStart);
+    const obj2 = _modDef2178(status.pauseEndsAt);
     const rounded = Math.round(obj2.diff(tmp6, "days", true));
     const items = [];
     for (const item10042 of found) {
@@ -184,11 +184,11 @@ export function getSubscriptionPauseDurations(status) {
 export function didBeginPurchaseFlowOnFractionalPremium(isSameOrAfter) {
   let isMomentResult = null != isSameOrAfter;
   if (isMomentResult) {
-    const obj = _modDef2177;
+    const obj = _modDef2178;
     isMomentResult = obj.isMoment(isSameOrAfter);
   }
   if (isMomentResult) {
-    isMomentResult = isSameOrAfter.isSameOrAfter(_modDef2177());
+    isMomentResult = isSameOrAfter.isSameOrAfter(_modDef2178());
   }
   return isMomentResult;
 }

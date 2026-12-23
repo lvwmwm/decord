@@ -1,31 +1,31 @@
-// Module ID: 19496
-// Function ID: 19497
+// Module ID: 19612
+// Function ID: 19613
 // Name: conjureSetupAsk
-// Dependencies: [32, 19, 7950, 19497, 11046, 7878, 19495, 504, 2]
+// Dependencies: [5, 19, 8048, 19613, 11160, 7976, 19611, 504, 11165, 572, 8066, 1114, 4497, 2]
 // Exports: useConjureSetupAskBar
 
-// Module 19496 (conjureSetupAsk)
-import conjureChatTurns from "conjureChatTurns" /* 7878 */;
-import conjureSettingsRequest from "conjureSettingsRequest" /* 11046 */;
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19497 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
+// Module 19612 (conjureSetupAsk)
+import conjureChatTurns from "conjureChatTurns" /* 7976 */;
+import conjureSettingsRequest from "conjureSettingsRequest" /* 11160 */;
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19613 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7950 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 8048 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, closure_4, dependencyMap;
+let _require, c3, c4;
 
 function conjureSetupAskState(ask, settings) {
   let askId;
   let num;
+  let num2;
   let request;
   let request2;
   let saved;
   let status;
   let superseded;
   let tmp5Result;
-  let tmp5Result2;
   if ("keys" === ask.kind) {
     ({ request, status } = ask);
     let secrets;
@@ -41,39 +41,49 @@ function conjureSetupAskState(ask, settings) {
     const self2 = this;
     const _Set1 = new _Set(found.map((name) => name.name));
     const fields = request.fields;
-    let str3 = "saved";
+    let str5 = "saved";
     const length = fields.filter((name) => !_Set1.has(name.name)).length;
     if ("received" !== status) {
-      str3 = status;
+      str5 = status;
     }
-    const obj2 = { status: str3, presentation: "button", needed: num, form: obj3 };
-    num = 0;
+    const obj2 = { status: str5, presentation: "button", needed: num2, form: obj3 };
+    num2 = 0;
     if ("open" === status) {
-      num = length;
+      num2 = length;
     }
     return obj2;
   } else {
     ({ request: request2, saved } = ask);
     ({ askId, superseded } = ask);
-    let str2 = "saved";
-    const obj7 = conjureSettingsAsks;
-    if (!obj7.conjureSettingsRequestDone(request2, settings, saved)) {
-      let str = "open";
-      if (superseded) {
-        str = "superseded";
+    conjureSettingsAsks;
+    let str3 = "canceled";
+    if (!ask.canceled) {
+      let str = "saved";
+      if (!tmp8) {
+        let str2 = "open";
+        if (superseded) {
+          str2 = "superseded";
+        }
+        str = str2;
       }
-      str2 = str;
+      str3 = str;
     }
-    const obj = { status: str2, presentation: tmp5Result.conjureSettingsRequestPresentation(request2, settings), needed: tmp5Result2.conjureSettingsRequestNeeded(request2, settings, saved), form: obj4 };
+    const obj = { status: str3, presentation: tmp5Result.conjureSettingsRequestPresentation(request2, settings), needed: num, form: obj4 };
+    num = 0;
     tmp5Result = conjureSettingsRequest;
-    tmp5Result2 = conjureSettingsRequest;
+    if ("open" === str3) {
+      const tmp5Result2 = conjureSettingsRequest;
+      num = tmp5Result2.conjureSettingsRequestNeeded(request2, settings, saved);
+    }
     return obj;
   }
 }
 function newestOpenSetupAsk(message, stateFromStores, savedSettingsRequests) {
   let result2;
   let str;
-  let tmp14Result5;
+  let tmp16;
+  let tmp16Result10;
+  let tmp16Result7;
   let tmp3;
   let tmp7;
   let tmp = savedSettingsRequests;
@@ -86,18 +96,18 @@ function newestOpenSetupAsk(message, stateFromStores, savedSettingsRequests) {
       tmp3 = message[diff];
       if (null != tmp3) {
         if ("assistant" === tmp3.role) {
-          let tmp14 = require;
-          let obj9 = conjureChatTurns;
+          tmp16 = require;
+          let obj11 = conjureChatTurns;
           let secretRequest;
-          if (obj9.turnSettled(tmp3)) {
+          if (obj11.turnSettled(tmp3)) {
             secretRequest = tmp3.secretRequest;
           }
           if (null != secretRequest) {
             if (secretRequest.fields.length > 0) {
               let obj = { kind: "keys", request: secretRequest, status: str };
-              let tmp14Result = tmp14(19495);
+              let tmp16Result = tmp16(19611);
               let secrets;
-              let secretRequestStatuses = tmp14Result.secretRequestStatuses;
+              let secretRequestStatuses = tmp16Result.secretRequestStatuses;
               if (stateFromStores != null) {
                 secrets = stateFromStores.secrets;
               }
@@ -112,28 +122,43 @@ function newestOpenSetupAsk(message, stateFromStores, savedSettingsRequests) {
               }
             }
           }
-          let tmp14Result4 = tmp14(19497);
-          let result1 = tmp14Result4.messageSettingsRequest(tmp3);
+          let tmp16Result6 = tmp16(19613);
+          let result1 = tmp16Result6.messageSettingsRequest(tmp3);
           tmp7 = null;
           if (null != result1) {
-            let obj2 = { kind: "settings", request: result1, askId: tmp3.id, saved: tmp14Result5.conjureSettingsRequestSaved(tmp3.id, message, tmp), superseded: result2.has(tmp3.id) };
-            tmp14Result5 = tmp14(19497);
-            let tmp14Result6 = tmp14(19497);
-            result2 = tmp14Result6.supersededSettingsRequests(message);
-            tmp7 = obj2;
+            let obj3 = { kind: "settings", request: result1, askId: null, canceled: null, saved: tmp16Result7.conjureSettingsRequestSaved(tmp3.id, message, tmp), superseded: result2.has(tmp3.id) };
+            ({ id: obj2.askId, setupRequestCanceled: obj2.canceled } = tmp3);
+            tmp16Result7 = tmp16(19613);
+            let tmp16Result8 = tmp16(19613);
+            result2 = tmp16Result8.supersededSettingsRequests(message);
+            tmp7 = obj3;
           }
         }
       }
       diff = diff - 1;
     }
+    if (null != tmp3.turn_id) {
+      if (null == tmp3.settled_at) {
+        const tmp16Result9 = tmp16(7976);
+        const tmp10 = message[tmp16Result9.findTurnSegment(tmp16Result9, message, tmp3.turn_id)];
+        let finished;
+        if (tmp10 != null) {
+          finished = tmp10.finished;
+        }
+        if (!finished) {
+          return null;
+        }
+      }
+    }
     const needed = conjureSetupAskState(tmp7, stateFromStores).needed;
-    let tmp13 = null;
+    let tmp15 = null;
     conjureSetupAskState(tmp7, stateFromStores);
     if (needed > 0) {
-      tmp13 = { id: tmp3.id, needed, form: tmp12 };
-      const obj3 = { id: tmp3.id, needed, form: tmp12 };
+      const obj4 = { id: tmp16Result10.setupRequestId(tmp3), needed, form: tmp14 };
+      tmp15 = obj4;
+      tmp16Result10 = tmp16(7976);
     }
-    return tmp13;
+    return tmp15;
   }
   return null;
 }
@@ -143,36 +168,119 @@ let result = size.fileFinishedImporting("modules/conjure/setup_asks/conjureSetup
 export { conjureSetupAskState };
 export { newestOpenSetupAsk };
 export function useConjureSetupAskBar(projectId, memo) {
-  _require = projectId;
-  dependencyMap = memo;
-  const items = [closure_4];
-  const items1 = [projectId];
-  const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, () => ConjureSettingsStore.getSettings(projectId), items1);
-  const obj2 = require("conjureSettingsAsks");
-  const savedSettingsRequests = obj2.useSavedSettingsRequests();
-  const items2 = [memo, stateFromStores, savedSettingsRequests];
-  memo = savedSettingsRequests.useMemo(() => newestOpenSetupAsk(memo, stateFromStores, savedSettingsRequests), items2);
-  const tmp4 = stateFromStores(savedSettingsRequests.useState(null), 2);
-  closure_4 = tmp4[1];
   let id;
-  const first = tmp4[0];
-  const obj3 = savedSettingsRequests;
+  let items3;
+  let stateFromStores;
+  _require = projectId;
+  let closure_1 = memo;
+  let obj = require("get initialized");
+  const items = [ConjureSettingsStore];
+  const items1 = [projectId];
+  stateFromStores = obj.useStateFromStores(items, () => ConjureSettingsStore.getSettings(projectId), items1);
+  let obj2 = require("conjureSettingsAsks");
+  const savedSettingsRequests = obj2.useSavedSettingsRequests();
+  let obj3 = id;
+  const items2 = [memo, stateFromStores, savedSettingsRequests];
+  memo = id.useMemo(() => newestOpenSetupAsk(memo, stateFromStores, savedSettingsRequests), items2);
+  id = undefined;
   if (memo != null) {
     id = memo.id;
   }
-  const items3 = [id];
-  let ask = null;
-  const dismiss = obj3.useCallback(() => {
-    if (null != id) {
-      closure_4(tmp);
-    }
-  }, items3);
-  if (null != memo) {
-    ask = null;
-    if (memo.id !== first) {
-      ask = memo;
-    }
-  }
-  return { ask, dismiss };
+  let obj4 = {
+    ask: memo,
+    dismiss: obj3.useCallback(savedSettingsRequests(function*(arg0, value) {
+      let c2;
+      let closure_0;
+      let closure_1;
+      let intl;
+      let intl2;
+      let obj5;
+      let obj6;
+      if (c4 === 2) {
+        c4 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          const obj2 = { value, done: true };
+          return obj2;
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          c4 = 2;
+          if (0 === c3) {
+            if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              const obj3 = { value, done: true };
+              return obj3;
+            } else {
+              projectId = undefined;
+              if (null != id) {
+                stateFromStores = 1;
+                const obj4 = { method: "POST", query: obj5 };
+                obj5 = { id };
+                c3 = 2;
+                c4 = 1;
+                const obj7 = { value: obj6.fetchConjureWorker(projectId, "/agent/cancel-setup-request", obj4), done: false };
+                obj6 = projectId(stateFromStores[8]);
+                return obj7;
+              }
+            }
+          } else if (1 === c3) {
+            stateFromStores = 0;
+            const obj8 = { text: intl2.string(tmp(stateFromStores[12]).FFdCVj), variant: "critical" };
+            const showToast2 = tmp(stateFromStores[10]).showToast;
+            const tmp26 = tmp(stateFromStores[10]);
+            intl2 = projectId(stateFromStores[11]).intl;
+            showToast2(obj8);
+          } else if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            stateFromStores = 0;
+            c4 = 3;
+            const obj9 = { value, done: true };
+            return obj9;
+          } else {
+            projectId = value;
+            if (projectId.ok) {
+              const obj10 = { type: "CONJURE_CHAT_SETUP_REQUEST_CANCELED", projectId: closure_129_0, id: closure_129_4 };
+              const obj = tmp(stateFromStores[9]);
+              obj.dispatch(obj10);
+              const obj11 = { text: intl.string(tmp(stateFromStores[12])["XXvWV+"]), variant: "success" };
+              const showToast = tmp(stateFromStores[10]).showToast;
+              const tmp17 = tmp(stateFromStores[10]);
+              intl = projectId(stateFromStores[11]).intl;
+              showToast(obj11);
+              stateFromStores = 0;
+            } else {
+              const _Error = Error;
+              const _HermesInternal = HermesInternal;
+              const self = this;
+              const self2 = this;
+              const error = new Error("Cancel setup request failed (" + projectId.status + ")");
+              throw error;
+            }
+          }
+          c4 = 3;
+          return { value: "JSON", done: null };
+        } catch (tmp36) {
+          if (0 === stateFromStores) {
+            c4 = 3;
+            throw tmp36;
+          } else {
+            c3 = 1;
+          }
+        }
+      }
+    }), items3)
+  };
+  items3 = [id, projectId];
+  return obj4;
 }

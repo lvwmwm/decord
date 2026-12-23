@@ -1,38 +1,38 @@
-// Module ID: 16281
-// Function ID: 16282
+// Module ID: 16404
+// Function ID: 16405
 // Name: UserProfileWishlistGrid
-// Dependencies: [5, 32, 19, 17, 8422, 14235, 8870, 8873, 8871, 1391, 6696, 7925, 8863, 1071, 1073, 1393, 21, 3, 5299, 575, 5332, 5306, 5827, 1114, 16108, 8977, 7734, 10576, 10211, 504, 16259, 8803, 16192, 8894, 16282, 16283, 16284, 16285, 16288, 5445, 6018, 5736, 12531, 2182, 8693, 5735, 10558, 7761, 1362, 10507, 7823, 10635, 5879, 2195, 8421, 14207, 9689, 5115, 8805, 16289, 2127, 6040, 5841, 14123, 8173, 10130, 14233, 7933, 2]
+// Dependencies: [5, 32, 19, 17, 8520, 14352, 8984, 8987, 8985, 1392, 6792, 8023, 8977, 1071, 1073, 1394, 21, 3, 5396, 575, 5429, 5403, 5923, 1114, 16232, 9091, 7832, 10690, 10325, 504, 16382, 8918, 16316, 9008, 16405, 16406, 16407, 16408, 16411, 5542, 6114, 5832, 12645, 2183, 8791, 5831, 10672, 7859, 1363, 10621, 7921, 10748, 5975, 2196, 8519, 14324, 9803, 5212, 8920, 16412, 2128, 6136, 5937, 14240, 8271, 10244, 14350, 8031, 2]
 // Exports: default
 
-// Module 16281 (UserProfileWishlistGrid)
+// Module 16404 (UserProfileWishlistGrid)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl5 from "intl" /* 1114 */;
-import asyncRequire from "asyncRequire" /* 2127 */;
-import shared from "shared" /* 5306 */;
-import native from "native" /* 5332 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8421 */;
-import WishlistRecord from "WishlistRecord" /* 8871 */;
-import CollectiblesWishlistItemRecord from "CollectiblesWishlistItemRecord" /* 8873 */;
-import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 8894 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import shared from "shared" /* 5403 */;
+import native from "native" /* 5429 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8519 */;
+import WishlistRecord from "WishlistRecord" /* 8985 */;
+import CollectiblesWishlistItemRecord from "CollectiblesWishlistItemRecord" /* 8987 */;
+import WishlistShopUnpublishUtils from "WishlistShopUnpublishUtils" /* 9008 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8422 */;
-import SentGiftsStore from "SentGiftsStore" /* 14235 */;
-import WishlistStore from "WishlistStore" /* 8870 */;
-import UserStore from "UserStore" /* 1391 */;
-import SKUStore from "SKUStore" /* 6696 */;
-import UserProfileStore from "UserProfileStore" /* 7925 */;
-import Constants_mod from "Constants" /* 8863 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8520 */;
+import SentGiftsStore from "SentGiftsStore" /* 14352 */;
+import WishlistStore from "WishlistStore" /* 8984 */;
+import UserStore from "UserStore" /* 1392 */;
+import SKUStore from "SKUStore" /* 6792 */;
+import UserProfileStore from "UserProfileStore" /* 8023 */;
+import Constants_mod from "Constants" /* 8977 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1393 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -69,11 +69,11 @@ class WishlistEmptyState {
     }
     const obj3 = { style: tmp.emptyState, children: items };
     const obj4 = { variant: "body-md/medium", color: str, accessibilityRole: "header", children: intl.string(intl5.t.HGnLLT) };
-    const Text = tmp2(5827).Text;
+    const Text = tmp2(5923).Text;
     intl = tmp2(1114).intl;
     items = [sidebars(Text, obj4), ];
     const obj5 = { variant: "body-sm/normal", color: "mobile-text-heading-primary", style: tmp.emptyStateText, children: intl2.string(intl5.t["/X1ny6"]) };
-    const Text2 = tmp2(5827).Text;
+    const Text2 = tmp2(5923).Text;
     intl2 = tmp2(1114).intl;
     items[1] = sidebars(Text2, obj5);
     return closure_24(View, obj3);
@@ -131,7 +131,7 @@ export default function UserProfileWishlistGrid(wishlistId) {
   let stringResult;
   let tmp38;
   let tmp5;
-  const f113222 = () => {
+  const f113772 = () => {
     set = new Set();
     return set;
   };
@@ -317,10 +317,10 @@ export default function UserProfileWishlistGrid(wishlistId) {
     userId1 = stateFromStores.userId;
   }
   closure_16 = tmp2Result7({ ownerId: userId1, wishlistId, isVisible });
-  [c17, c18] = analyticsLocations(obj12.useState(f113222), 2);
+  [c17, c18] = analyticsLocations(obj12.useState(f113772), 2);
   let obj4 = { wishlistId, onAction: trackUserProfileWishlistAction, productLines: tmp38, isVisible };
   tmp38 = null;
-  analyticsLocations(obj12.useState(f113222), 2);
+  analyticsLocations(obj12.useState(f113772), 2);
   const tmp2Result8 = tmp2(tmp3[38]);
   if (null != stateFromStores) {
     tmp38 = memo(stateFromStores);
@@ -679,7 +679,7 @@ export default function UserProfileWishlistGrid(wishlistId) {
     tmp(obj);
     const obj2 = ActionSheetActionCreatorsDefault;
     const obj3 = { wishlistId: tmp2, analyticsContext: context, analyticsLocations };
-    obj2.openLazy(asyncRequire(16289, dependencyMap.paths), "EditWishlistActionSheet", obj3, "stack");
+    obj2.openLazy(asyncRequire(16412, dependencyMap.paths), "EditWishlistActionSheet", obj3, "stack");
   }, items15);
   const callback1 = obj12.useCallback(() => {
     let items;

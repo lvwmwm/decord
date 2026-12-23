@@ -1,19 +1,19 @@
-// Module ID: 10967
-// Function ID: 10968
+// Module ID: 11081
+// Function ID: 11082
 // Name: ConjurePreviewMode
-// Dependencies: [5482, 4434, 1114, 2]
+// Dependencies: [5579, 4497, 1114, 2]
 // Exports: getPreviewFrameSurfaceLabel
 
-// Module 10967 (ConjurePreviewMode)
+// Module 11081 (ConjurePreviewMode)
 import intl2 from "intl" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
 import size from "module_2" /* 2 */;
 
 const obj = {};
-obj[EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL] = _modDef4434.xI4N6Q;
-obj[EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL] = _modDef4434.oWMDh6;
-obj[EmbeddedSurfaceType.EmbeddedSurfaceType.MAIN] = _modDef4434["0ICBnS"];
+obj[EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL] = _modDef4497.xI4N6Q;
+obj[EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL] = _modDef4497.oWMDh6;
+obj[EmbeddedSurfaceType.EmbeddedSurfaceType.MAIN] = _modDef4497["0ICBnS"];
 const result = size.fileFinishedImporting("modules/conjure/preview/ConjurePreviewMode.tsx");
 
 export const CONJURE_PREVIEW_MODE_ORDER = ["frame", "widget", "overlay", "bot"];

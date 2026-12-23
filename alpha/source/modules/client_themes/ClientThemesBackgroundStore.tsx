@@ -1,22 +1,22 @@
-// Module ID: 5323
-// Function ID: 5324
+// Module ID: 5420
+// Function ID: 5421
 // Name: ClientThemesBackgroundStore
-// Dependencies: [1195, 1194, 1196, 1234, 1391, 1243, 5324, 1197, 5327, 5328, 5127, 2182, 5330, 5331, 504, 1242, 572, 2]
+// Dependencies: [1195, 1194, 1196, 1234, 1392, 1243, 5421, 1197, 5424, 5425, 5224, 2183, 5427, 5428, 504, 1242, 572, 2]
 
-// Module 5323 (ClientThemesBackgroundStore)
+// Module 5420 (ClientThemesBackgroundStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ThemeConstants from "ThemeConstants" /* 1197 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1242 */;
 import ClientThemesConstants from "ClientThemesConstants" /* 1243 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5324 */;
-import ThemeActionCreators from "ThemeActionCreators" /* 5331 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5421 */;
+import ThemeActionCreators from "ThemeActionCreators" /* 5428 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -72,7 +72,7 @@ function handleUserStoreChange() {
         tmp6 = null == UserStore.getCurrentUser();
       }
       if (!tmp6) {
-        const tmp3Result = tmp3(5328);
+        const tmp3Result = tmp3(5425);
         tmp6 = !tmp3Result.isHexagonCampaignPerkExpiredForCurrentUser(HexagonCampaignPerk.CLIENT_THEME);
       }
       if (!tmp6) {
@@ -227,7 +227,7 @@ class ClientThemesBackgroundStore extends PersistedStore {
             tmp7 = null == UserStore.getCurrentUser();
           }
           if (!tmp7) {
-            const tmp4Result = tmp4(5328);
+            const tmp4Result = tmp4(5425);
             tmp7 = !tmp4Result.isHexagonCampaignPerkExpiredForCurrentUser(HexagonCampaignPerk.CLIENT_THEME);
           }
           if (tmp7) {
@@ -391,7 +391,7 @@ let obj = {
       let result = obj.isHexagonCampaignClientThemePreset(presetId);
       const tmp3 = require;
       if (result) {
-        const tmp3Result = tmp3(5328);
+        const tmp3Result = tmp3(5425);
         result = !tmp3Result.isHexagonCampaignPerkExpiredForCurrentUser(HexagonCampaignPerk.CLIENT_THEME);
       }
       tmp = !result;

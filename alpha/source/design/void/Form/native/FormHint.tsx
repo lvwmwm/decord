@@ -1,16 +1,16 @@
-// Module ID: 8327
-// Function ID: 8328
+// Module ID: 8425
+// Function ID: 8426
 // Name: FormHint
-// Dependencies: [19, 17, 21, 5299, 575, 7014, 5827, 1189, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 7110, 5923, 1189, 2]
 // Exports: default
 
-// Module 8327 (FormHint)
+// Module 8425 (FormHint)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import RedesignCompat from "RedesignCompat" /* 7014 */;
+import RedesignCompat from "RedesignCompat" /* 7110 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -34,7 +34,7 @@ export default function FormHint(inset) {
   const tmp = closure_4();
   if (react.useContext(RedesignCompat.RedesignCompatContext)) {
     let redesignHorizontalPadding = !flag;
-    const Text = tmp2(5827).Text;
+    const Text = tmp2(5923).Text;
     if (!flag) {
       redesignHorizontalPadding = tmp.redesignHorizontalPadding;
     }

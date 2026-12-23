@@ -1,17 +1,17 @@
-// Module ID: 16756
-// Function ID: 16757
+// Module ID: 16879
+// Function ID: 16880
 // Name: invites
-// Dependencies: [5, 5150, 5151, 5985, 1071, 1082, 16730, 5944, 7862, 11109, 16757, 1092, 10047, 2]
+// Dependencies: [5, 5247, 5248, 6081, 1071, 1082, 16853, 6040, 7960, 11223, 16880, 1092, 10161, 2]
 
-// Module 16756 (invites)
+// Module 16879 (invites)
 import Constants2 from "Constants" /* 1071 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5944 */;
-import Constants3 from "Constants" /* 5985 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 6040 */;
+import Constants3 from "Constants" /* 6081 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import Constants from "Constants" /* 1082 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16730 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16853 */;
 import size from "module_2" /* 2 */;
 
 let connectedActivityLocation, userId;

@@ -1,19 +1,19 @@
-// Module ID: 17341
-// Function ID: 17342
+// Module ID: 17456
+// Function ID: 17457
 // Name: OneWayToTwoWayLinkUpsell
-// Dependencies: [19, 17, 1071, 5146, 21, 5299, 575, 5912, 1189, 11787, 5827, 5841, 1114, 2]
+// Dependencies: [19, 17, 1071, 5243, 21, 5396, 575, 6008, 1189, 11901, 5923, 5937, 1114, 2]
 // Exports: OneWayToTwoWayLinkUpsell
 
-// Module 17341 (OneWayToTwoWayLinkUpsell)
+// Module 17456 (OneWayToTwoWayLinkUpsell)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11787 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11901 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
-import TextStyles_mod from "TextStyles" /* 5912 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import TextStyles_mod from "TextStyles" /* 6008 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -78,14 +78,14 @@ export function OneWayToTwoWayLinkUpsell(newIndicatorDismissibleContent) {
   const obj3 = { style: tmp.titleContainer, children: items1 };
   items1 = [closure_6(SelectedDismissibleContentDefault, obj4), ];
   const obj5 = { style: tmp.title, variant: "body-md/semibold", children: title };
-  items1[1] = closure_6(newIndicatorDismissibleContent(5827).Text, obj5);
+  items1[1] = closure_6(newIndicatorDismissibleContent(5923).Text, obj5);
   items2 = [closure_7(View, obj3), img];
   items3 = [closure_7(View, obj2), , ];
   const obj6 = { style: tmp.body, variant: "body-sm/medium", children: body };
-  items3[1] = closure_6(newIndicatorDismissibleContent(5827).Text, obj6);
+  items3[1] = closure_6(newIndicatorDismissibleContent(5923).Text, obj6);
   const obj7 = { style: tmp.reconnectButton, children: closure_6(Button, obj8) };
   obj8 = { text: intl.string(newIndicatorDismissibleContent(1114).t.vD60Pv), onPress };
-  Button = newIndicatorDismissibleContent(5841).Button;
+  Button = newIndicatorDismissibleContent(5937).Button;
   intl = newIndicatorDismissibleContent(1114).intl;
   items3[2] = closure_6(View, obj7);
   return closure_7(View, obj);

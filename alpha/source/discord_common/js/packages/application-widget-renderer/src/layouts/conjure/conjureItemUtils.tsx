@@ -1,12 +1,12 @@
-// Module ID: 10972
-// Function ID: 10973
+// Module ID: 11086
+// Function ID: 11087
 // Name: conjureItemUtils
-// Dependencies: [10973, 10969, 2]
+// Dependencies: [11087, 11083, 2]
 // Exports: conjureItemSlots, hasConjureLayout, isConjureBottomLayout, isConjureLayout, isConjureTopLayout, isSafeConjureItemUrl, orderedConjureItems
 
-// Module 10972 (conjureItemUtils)
-import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 10969 */;
-import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 10973 */;
+// Module 11086 (conjureItemUtils)
+import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 11083 */;
+import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 11087 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -34,7 +34,7 @@ export function hasConjureLayout(surfaceConfigs) {
   if (tmp3 != null) {
     layout = tmp3.layout;
   }
-  let tmp5 = layout === tmp(10973).ApplicationWidgetLayoutName.WIDGET_TOP_CONJURE_HERO;
+  let tmp5 = layout === tmp(11087).ApplicationWidgetLayoutName.WIDGET_TOP_CONJURE_HERO;
   if (!tmp5) {
     const tmp6 = surfaceConfigs[ApplicationWidgetConfigSurface.ApplicationWidgetConfigSurface.WIDGET_BOTTOM];
     let layout1;

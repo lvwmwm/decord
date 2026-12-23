@@ -1,13 +1,13 @@
-// Module ID: 5987
-// Function ID: 5988
+// Module ID: 6083
+// Function ID: 6084
 // Name: AppliedGuildBoostError
-// Dependencies: [5123, 5124, 1088, 1114, 2]
+// Dependencies: [5220, 5221, 1088, 1114, 2]
 
-// Module 5987 (AppliedGuildBoostError)
+// Module 6083 (AppliedGuildBoostError)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl from "intl" /* 1114 */;
-import DateUtils from "DateUtils" /* 5124 */;
-import V6OrEarlierAPIError from "errors/V6OrEarlierAPIError" /* 5123 */;
+import DateUtils from "DateUtils" /* 5221 */;
+import V6OrEarlierAPIError from "errors/V6OrEarlierAPIError" /* 5220 */;
 import size from "module_2" /* 2 */;
 
 class AppliedGuildBoostError extends V6OrEarlierAPIError {

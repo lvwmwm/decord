@@ -1,22 +1,22 @@
-// Module ID: 19212
-// Function ID: 19213
+// Module ID: 19330
+// Function ID: 19331
 // Name: ActionStatusSubLabel
-// Dependencies: [19, 21, 5299, 5308, 1661, 5827, 5848, 5853, 1714, 2]
+// Dependencies: [19, 21, 5396, 5405, 1662, 5923, 5944, 5949, 1715, 2]
 // Exports: ActionStatusSubLabel
 
-// Module 19212 (ActionStatusSubLabel)
-import _mod1661 from "module_1661" /* 1661 */;
-import _mod1714 from "module_1714" /* 1714 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5308 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import useFontScale from "useFontScale" /* 5848 */;
-import timing_timing from "timing/timing" /* 5853 */;
+// Module 19330 (ActionStatusSubLabel)
+import _mod1662 from "module_1662" /* 1662 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5405 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import useFontScale from "useFontScale" /* 5944 */;
+import timing_timing from "timing/timing" /* 5949 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
-const module_1661 = _mod1661;
+const module_1662 = _mod1662;
 let flag, num2, num3, num4, obj1, result1, result2, tmp2, tmp3, tmp4, tmp4Result, tmp5Result, tmp6Result;
 
 let c3;
@@ -27,7 +27,7 @@ function announceActioned(intl) {
 }
 ({ jsx: c3, jsxs: closure_4 } = Fragment);
 let closure_5 = createStyles.createStyles(() => ({ container: { overflow: "hidden" }, actionStatus: { position: "absolute" } }));
-let closure_7 = module_1661.createAnimatedComponent(Text_Text.Text);
+let closure_7 = module_1662.createAnimatedComponent(Text_Text.Text);
 let closure_8 = { code: "(function ActionStatusSubLabelTsx1(){let[hasSecondLine,actioned,lineHeight,fontScale,animate,withTiming,interpolate]=this.__closure;const currentlyHasSecondLine=hasSecondLine&&!actioned.get();const lineHeightValue=lineHeight*fontScale;const currentLineHeightValue=currentlyHasSecondLine?lineHeightValue*2:lineHeightValue;return{height:!animate||!actioned.get()?currentLineHeightValue:withTiming(interpolate(actioned.get()?1:0,[0,1],[currentlyHasSecondLine?lineHeightValue*2:lineHeightValue,lineHeightValue]))};})" };
 let closure_9 = { code: "(function ActionStatusSubLabelTsx2(){let[actioned,lineHeight,fontScale,animate,withTiming,interpolate]=this.__closure;const translateYValue=actioned.get()?lineHeight*fontScale:0;return{transform:[{translateY:!animate?translateYValue:withTiming(interpolate(actioned.get()?1:0,[0,1],[0,translateYValue]))}]};})" };
 let closure_10 = { code: "(function ActionStatusSubLabelTsx3(){let[actioned,lineHeight,fontScale,animate,withTiming,interpolate]=this.__closure;const translateYValue=actioned.get()?0:-lineHeight*fontScale;return{transform:[{translateY:!animate?translateYValue:withTiming(interpolate(actioned.get()?1:0,[0,1],[translateYValue,0]))}],opacity:!animate?actioned.get()?1:0:withTiming(actioned.get()?1:0)};})" };
@@ -89,11 +89,11 @@ export function ActionStatusSubLabel(lineHeight) {
   let obj = useFontScale;
   const fontScale = obj.useFontScale();
   let tmp5 = closure_5();
-  let tmp6 = _mod1661;
+  let tmp6 = _mod1662;
   let items = [closure_8, tmp, actioned, num, fontScale, animate, , ];
   const useAnimatedStyle = tmp6.useAnimatedStyle;
   items[6] = timing_timing.withTiming;
-  items[7] = _mod1661.interpolate;
+  items[7] = _mod1662.interpolate;
   let c0;
   let c1;
   let c2;
@@ -146,10 +146,10 @@ export function ActionStatusSubLabel(lineHeight) {
   ActionStatusSubLabelTsx1.__initData = tmp7;
   const animatedStyle = useAnimatedStyle(ActionStatusSubLabelTsx1);
   const items2 = [closure_9, actioned, num, fontScale, animate, , ];
-  const useAnimatedStyle2 = tmp2(1661).useAnimatedStyle;
-  _mod1661;
+  const useAnimatedStyle2 = tmp2(1662).useAnimatedStyle;
+  _mod1662;
   items2[5] = timing_timing.withTiming;
-  items2[6] = _mod1661.interpolate;
+  items2[6] = _mod1662.interpolate;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -191,10 +191,10 @@ export function ActionStatusSubLabel(lineHeight) {
   ActionStatusSubLabelTsx2.__initData = tmp17;
   const animatedStyle2 = useAnimatedStyle2(ActionStatusSubLabelTsx2);
   const items4 = [closure_10, actioned, num, fontScale, animate, , ];
-  const useAnimatedStyle3 = tmp2(1661).useAnimatedStyle;
-  _mod1661;
+  const useAnimatedStyle3 = tmp2(1662).useAnimatedStyle;
+  _mod1662;
   items4[5] = timing_timing.withTiming;
-  items4[6] = _mod1661.interpolate;
+  items4[6] = _mod1662.interpolate;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -254,7 +254,7 @@ export function ActionStatusSubLabel(lineHeight) {
   const items6 = [closure_11, actioned];
   c0 = undefined;
   [tmp35, tmp36] = items6;
-  const tmp2Result4 = _mod1661;
+  const tmp2Result4 = _mod1662;
   class ActionStatusSubLabelTsx4 {
     constructor() {
       return closure_0.get();
@@ -266,7 +266,7 @@ export function ActionStatusSubLabel(lineHeight) {
   ActionStatusSubLabelTsx4.__initData = tmp35;
   const items8 = [closure_12, actionStatusAccessibilityLabel, , ];
   const useAnimatedReaction = tmp2Result4.useAnimatedReaction;
-  items8[2] = _mod1714.scheduleOnRN;
+  items8[2] = _mod1715.scheduleOnRN;
   items8[3] = announceActioned;
   c0 = undefined;
   c1 = undefined;
@@ -301,7 +301,7 @@ export function ActionStatusSubLabel(lineHeight) {
   const animatedReaction = useAnimatedReaction(ActionStatusSubLabelTsx4, ActionStatusSubLabelTsx5);
   let obj2 = { style: items10, children: items11 };
   items10 = [tmp5.container, animatedStyle];
-  const View = module_1661.View;
+  const View = module_1662.View;
   items11 = [_false(closure_7, { variant: str, maxFontSizeMultiplier, color: "text-default", style: animatedStyle2, lineClamp: 1, children: label }), , ];
   const tmp42 = React3;
   if (tmp) {

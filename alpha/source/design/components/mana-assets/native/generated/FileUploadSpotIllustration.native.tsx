@@ -1,14 +1,14 @@
-// Module ID: 20182
-// Function ID: 20183
+// Module ID: 20301
+// Function ID: 20302
 // Name: FileUploadSpotIllustration
-// Dependencies: [19, 21, 20183, 20184, 20185, 7024, 6023, 2]
+// Dependencies: [19, 21, 20302, 20303, 20304, 7120, 6119, 2]
 
-// Module 20182 (FileUploadSpotIllustration)
+// Module 20301 (FileUploadSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7024 */;
-import _modDef20183 from "module_20183" /* 20183 */;
-import _modDef20184 from "module_20184" /* 20184 */;
-import _modDef20185 from "module_20185" /* 20185 */;
+import react_native from "react-native" /* 7120 */;
+import _modDef20302 from "module_20302" /* 20302 */;
+import _modDef20303 from "module_20303" /* 20303 */;
+import _modDef20304 from "module_20304" /* 20304 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class FileUploadSpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20183 };
+let obj2 = { uri: _modDef20302 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20184 };
+let obj3 = { uri: _modDef20303 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20185 };
+obj[3] = { uri: _modDef20304 };
 FileUploadSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
-({ uri: _modDef20185 });
+({ uri: _modDef20304 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FileUploadSpotIllustration.native.tsx");
 

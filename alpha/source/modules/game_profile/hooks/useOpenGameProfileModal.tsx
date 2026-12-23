@@ -1,11 +1,11 @@
-// Module ID: 9481
-// Function ID: 9482
+// Module ID: 9595
+// Function ID: 9596
 // Name: useOpenGameProfileModal
-// Dependencies: [9482, 9485, 2]
+// Dependencies: [9596, 9599, 2]
 // Exports: default
 
-// Module 9481 (useOpenGameProfileModal)
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9485 */;
+// Module 9595 (useOpenGameProfileModal)
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9599 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

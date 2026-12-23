@@ -1,17 +1,17 @@
-// Module ID: 12707
-// Function ID: 12708
+// Module ID: 12822
+// Function ID: 12823
 // Name: getSharedFrameDestination
-// Dependencies: [5169, 5163, 7897, 10939, 11083, 5454, 5482, 12708, 2]
+// Dependencies: [5266, 5260, 7995, 11044, 11197, 5551, 5579, 12823, 2]
 // Exports: default
 
-// Module 12707 (getSharedFrameDestination)
-import GuildRecord from "GuildRecord" /* 5169 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10939 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 11083 */;
-import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 12708 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7897 */;
+// Module 12822 (getSharedFrameDestination)
+import GuildRecord from "GuildRecord" /* 5266 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11044 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 11197 */;
+import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 12823 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7995 */;
 import size from "module_2" /* 2 */;
 
 const isGuildLurker = GuildRecord.isGuildLurker;
@@ -57,7 +57,7 @@ export default function getSharedFrameDestination(install_scope, id, channelId) 
             const supported_surfaces = install_scope.supported_surfaces;
             let hasItem;
             if (supported_surfaces != null) {
-              hasItem = supported_surfaces.includes(tmp7(5454).ConjureSupportedSurface.APP_CHANNEL);
+              hasItem = supported_surfaces.includes(tmp7(5551).ConjureSupportedSurface.APP_CHANNEL);
             }
             if (hasItem) {
               if (frameSurfaces.has(EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL)) {
@@ -77,7 +77,7 @@ export default function getSharedFrameDestination(install_scope, id, channelId) 
             const supported_surfaces2 = install_scope.supported_surfaces;
             let hasItem1;
             if (supported_surfaces2 != null) {
-              hasItem1 = supported_surfaces2.includes(tmp7(5454).ConjureSupportedSurface.ACTIVITY);
+              hasItem1 = supported_surfaces2.includes(tmp7(5551).ConjureSupportedSurface.ACTIVITY);
             }
             let tmp15 = null;
             if (hasItem1) {

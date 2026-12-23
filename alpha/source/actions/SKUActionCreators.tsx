@@ -1,20 +1,20 @@
-// Module ID: 10389
-// Function ID: 10390
+// Module ID: 10504
+// Function ID: 10505
 // Name: SKUActionCreators
-// Dependencies: [5, 8812, 6696, 1071, 572, 6057, 1288, 5123, 10390, 8468, 5980, 5982, 5115, 6058, 6077, 1258, 2]
+// Dependencies: [5, 8927, 6792, 1071, 572, 6153, 1289, 5220, 10505, 8566, 6076, 6078, 5212, 6154, 6173, 1258, 2]
 // Exports: clearPurchaseError, fetchPublicSKU, fetchPublishedSKU, fetchSKU, fetchTestSKUsForApplication, grantChannelBranchEntitlement, orderSKU, previewPurchaseSku, purchaseSKU, resendPaymentVerificationEmail, showPurchaseConfirmationStep, updateSKUPaymentIsGift
 
-// Module 10389 (SKUActionCreators)
+// Module 10504 (SKUActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import BillingUtils from "BillingUtils" /* 5115 */;
-import StoreUtils from "StoreUtils" /* 6057 */;
-import PurchaseTokenUtils from "PurchaseTokenUtils" /* 6077 */;
-import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8468 */;
-import TestModeUtils from "TestModeUtils" /* 10390 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import BillingUtils from "BillingUtils" /* 5212 */;
+import StoreUtils from "StoreUtils" /* 6153 */;
+import PurchaseTokenUtils from "PurchaseTokenUtils" /* 6173 */;
+import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8566 */;
+import TestModeUtils from "TestModeUtils" /* 10505 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8812 */;
-import SKUStore from "SKUStore" /* 6696 */;
+import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8927 */;
+import SKUStore from "SKUStore" /* 6792 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

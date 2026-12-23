@@ -1,11 +1,11 @@
-// Module ID: 11430
-// Function ID: 11431
+// Module ID: 11544
+// Function ID: 11545
 // Name: useEmojiHotrail
-// Dependencies: [19, 6188, 2]
+// Dependencies: [19, 6284, 2]
 // Exports: default, getEmojiHotrail
 
-// Module 11430 (useEmojiHotrail)
-import EmojiPickerConstants from "EmojiPickerConstants" /* 6188 */;
+// Module 11544 (useEmojiHotrail)
+import EmojiPickerConstants from "EmojiPickerConstants" /* 6284 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

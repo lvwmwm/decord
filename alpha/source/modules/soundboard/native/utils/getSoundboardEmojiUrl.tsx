@@ -1,11 +1,11 @@
-// Module ID: 12979
-// Function ID: 12980
+// Module ID: 13096
+// Function ID: 13097
 // Name: getSoundboardEmojiUrl
-// Dependencies: [1418, 2]
+// Dependencies: [1419, 2]
 // Exports: default
 
-// Module 12979 (getSoundboardEmojiUrl)
-import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
+// Module 13096 (getSoundboardEmojiUrl)
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/soundboard/native/utils/getSoundboardEmojiUrl.tsx");

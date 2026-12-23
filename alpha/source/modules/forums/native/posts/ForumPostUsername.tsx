@@ -1,22 +1,22 @@
-// Module ID: 12818
-// Function ID: 12819
+// Module ID: 12933
+// Function ID: 12934
 // Name: ForumPostUsername
-// Dependencies: [19, 17, 5300, 12814, 21, 5299, 9197, 5160, 12226, 12819, 504, 8545, 1189, 5827, 2]
+// Dependencies: [19, 17, 5397, 12929, 21, 5396, 9311, 5257, 12340, 12934, 504, 8643, 1189, 5923, 2]
 // Exports: ForumPostAuthor, ForumPostMessageAuthor
 
-// Module 12818 (ForumPostUsername)
+// Module 12933 (ForumPostUsername)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import native from "native" /* 1189 */;
-import ForumLayout from "ForumLayout" /* 5160 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8545 */;
-import ForumHooks from "ForumHooks" /* 9197 */;
-import useChatWidthDefault from "useChatWidth" /* 12226 */;
-import ForumChannelStore from "ForumChannelStore" /* 12814 */;
+import ForumLayout from "ForumLayout" /* 5257 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8643 */;
+import ForumHooks from "ForumHooks" /* 9311 */;
+import useChatWidthDefault from "useChatWidth" /* 12340 */;
+import ForumChannelStore from "ForumChannelStore" /* 12929 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -47,7 +47,7 @@ function ForumPostUsername(arg0) {
     num = 72;
   }
   const tmp4 = useChatWidthDefault();
-  const diff = tmp4 - tmp2(12819).GRID_HORIZONTAL_PADDING - num;
+  const diff = tmp4 - tmp2(12934).GRID_HORIZONTAL_PADDING - num;
   const items = [AccessibilityStore];
   const tmp2Result = get_initialized;
   const stateFromStores = tmp2Result.useStateFromStores(items, () => roleStyle.roleStyle);
@@ -73,7 +73,7 @@ function ForumPostUsername(arg0) {
       }
       items3 = [tmp24, ];
       let tmp26;
-      const Text = tmp2(5827).Text;
+      const Text = tmp2(5923).Text;
       if (tmp18) {
         tmp26 = processColorStringsArray;
       }

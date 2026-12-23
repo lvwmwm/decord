@@ -1,18 +1,18 @@
-// Module ID: 15637
-// Function ID: 15638
+// Module ID: 15754
+// Function ID: 15755
 // Name: InterestReviewGamesSheet
-// Dependencies: [32, 19, 17, 21, 5299, 575, 7776, 1114, 2710, 5827, 9536, 15638, 8173, 7008, 2]
+// Dependencies: [32, 19, 17, 21, 5396, 575, 7874, 1114, 2773, 5923, 9650, 15755, 8271, 7104, 2]
 // Exports: default
 
-// Module 15637 (InterestReviewGamesSheet)
+// Module 15754 (InterestReviewGamesSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef2710 from "module_2710" /* 2710 */;
-import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 9536 */;
+import _modDef2773 from "module_2773" /* 2773 */;
+import GameProfileHorizontalScrollViewDefault from "GameProfileHorizontalScrollView" /* 9650 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -60,17 +60,17 @@ export default function InterestReviewGamesSheet(onRemove) {
   importDefault = tmp;
   [arr, c2] = _slicedToArray(react.useState(initialGames), 2);
   const tmp2 = _slicedToArray(react.useState(initialGames), 2);
-  let obj = { startExpanded: true, onDismiss, dismissAccessibilityLabel: intl.string(_modDef2710.e2w2u2), children: closure_7(View, obj2) };
-  const ActionSheet = onRemove(7776).ActionSheet;
+  let obj = { startExpanded: true, onDismiss, dismissAccessibilityLabel: intl.string(_modDef2773.e2w2u2), children: closure_7(View, obj2) };
+  const ActionSheet = onRemove(7874).ActionSheet;
   intl = onRemove(1114).intl;
   obj2 = { style: tmp.content, children: items1 };
   let obj3 = { style: tmp.header, children: items };
-  let obj4 = { variant: "heading-md/semibold", color: "text-strong", children: intl2.string(_modDef2710.FMkmoG) };
-  const Heading = onRemove(5827).Heading;
+  let obj4 = { variant: "heading-md/semibold", color: "text-strong", children: intl2.string(_modDef2773.FMkmoG) };
+  const Heading = onRemove(5923).Heading;
   intl2 = onRemove(1114).intl;
   items = [closure_6(Heading, obj4), ];
   let obj5 = { variant: "body-sm/normal", color: "text-muted", children: intl3.format(onRemove(1114).t.DbUmqv, obj6) };
-  const Text = onRemove(5827).Text;
+  const Text = onRemove(5923).Text;
   intl3 = onRemove(1114).intl;
   obj6 = { num: arr.length };
   items[1] = closure_6(Text, obj5);

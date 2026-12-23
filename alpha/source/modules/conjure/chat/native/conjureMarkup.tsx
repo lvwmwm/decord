@@ -1,16 +1,16 @@
-// Module ID: 11056
-// Function ID: 11057
+// Module ID: 11170
+// Function ID: 11171
 // Name: conjureMarkup
-// Dependencies: [19, 21, 12, 6791, 11057, 11059, 11060, 11064, 2]
+// Dependencies: [19, 21, 12, 6887, 11171, 11173, 11174, 11178, 2]
 // Exports: parseConjureMarkup
 
-// Module 11056 (conjureMarkup)
+// Module 11170 (conjureMarkup)
 import Fragment from "Fragment" /* 21 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6791 */;
-import conjureDeepLinks from "conjureDeepLinks" /* 11057 */;
-import ConjureDeepLinkDefault from "ConjureDeepLink" /* 11059 */;
-import conjureFileMentions from "conjureFileMentions" /* 11060 */;
-import ConjureFileMentionDefault from "ConjureFileMention" /* 11064 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6887 */;
+import conjureDeepLinks from "conjureDeepLinks" /* 11171 */;
+import ConjureDeepLinkDefault from "ConjureDeepLink" /* 11173 */;
+import conjureFileMentions from "conjureFileMentions" /* 11174 */;
+import ConjureFileMentionDefault from "ConjureFileMention" /* 11178 */;
 import react from "react" /* 19 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;

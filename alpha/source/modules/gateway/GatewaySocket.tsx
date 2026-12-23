@@ -1,10 +1,10 @@
-// Module ID: 15894
-// Function ID: 15895
+// Module ID: 16011
+// Function ID: 16012
 // Name: GatewaySocket
-// Dependencies: [5, 109, 1364, 1071, 3, 15895, 15897, 1088, 15898, 559, 15899, 15905, 15907, 15926, 10, 9, 5305, 15904, 1382, 1288, 1259, 38, 504, 15927, 500, 15928, 15910, 1356, 6063, 6068, 1245, 572, 2]
+// Dependencies: [5, 109, 1365, 1071, 3, 16012, 16014, 1088, 16015, 559, 16016, 16022, 16024, 16043, 10, 9, 5402, 16021, 1383, 1289, 1259, 38, 504, 16044, 500, 16045, 16027, 1357, 6159, 6164, 1245, 572, 2]
 // Exports: setAccountSwitchUserId
 
-// Module 15894 (GatewaySocket)
+// Module 16011 (GatewaySocket)
 import LoggerDefault from "Logger" /* 3 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import _modDef38 from "module_38" /* 38 */;
@@ -14,20 +14,20 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ClientModDetectionUtils from "ClientModDetectionUtils" /* 1356 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5305 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 6063 */;
-import MetricEvents from "MetricEvents" /* 6068 */;
-import GatewayEncodingDefault from "GatewayEncoding" /* 15895 */;
-import GatewaySocketOpCodes2 from "GatewaySocketOpCodes" /* 15898 */;
-import GatewaySocketDispatcherDefault from "GatewaySocketDispatcher" /* 15899 */;
-import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 15904 */;
-import ConnectionStateDefault from "ConnectionState" /* 15905 */;
-import GatewayCompressionHandler from "GatewayCompressionHandler" /* 15907 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 15926 */;
+import ClientModDetectionUtils from "ClientModDetectionUtils" /* 1357 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5402 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6159 */;
+import MetricEvents from "MetricEvents" /* 6164 */;
+import GatewayEncodingDefault from "GatewayEncoding" /* 16012 */;
+import GatewaySocketOpCodes2 from "GatewaySocketOpCodes" /* 16015 */;
+import GatewaySocketDispatcherDefault from "GatewaySocketDispatcher" /* 16016 */;
+import GatewaySocketAnalytics from "GatewaySocketAnalytics" /* 16021 */;
+import ConnectionStateDefault from "ConnectionState" /* 16022 */;
+import GatewayCompressionHandler from "GatewayCompressionHandler" /* 16024 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 16043 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1364 */;
+import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1365 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -300,7 +300,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
         closure_10.info("Skipping _connect because socket is paused");
       } else {
         let tmp5 = self;
-        self.connectionState = self(15905).CONNECTING;
+        self.connectionState = self(16022).CONNECTING;
         let flag = false;
         self.nextReconnectIsImmediate = false;
         let compressionHandler = self.compressionHandler;
@@ -397,7 +397,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
         };
         ({ compressionHandler: compressionHandler2, _handleClose } = self);
         let closure_1 = _handleClose.bind(self);
-        const f112101 = (byteLength, compressed_byte_size) => {
+        const f112629 = (byteLength, compressed_byte_size) => {
           let compressionHandler;
           let d;
           let num3;
@@ -472,7 +472,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
         let closure_3 = 0;
         compressionHandler2.dataReady((arg0) => {
           try {
-            f112101(arg0, closure_3);
+            f112629(arg0, closure_3);
             closure_3 = 0;
           } catch (tmp5) {
             closure_3 = 0;
@@ -668,7 +668,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
     if (isIOSResult) {
       self.iosGoingAwayEventCount = self.iosGoingAwayEventCount + 1;
       if (3 === self.iosGoingAwayEventCount) {
-        const HTTP = tmp(1288).HTTP;
+        const HTTP = tmp(1289).HTTP;
         const obj2 = { url: constants2.ME, headers: obj3, rejectWithError: false };
         obj3 = { authorization: self.token };
         const value = HTTP.get(obj2);
@@ -1010,7 +1010,7 @@ class GatewaySocket extends GatewaySocketOpCodes {
   }
   isConnected() {
     const self = this;
-    const tmp3 = this.connectionState === ConnectionStateDefault.IDENTIFYING || self.connectionState === tmp(15905).RESUMING || self.connectionState === tmp(15905).SESSION_ESTABLISHED;
+    const tmp3 = this.connectionState === ConnectionStateDefault.IDENTIFYING || self.connectionState === tmp(16022).RESUMING || self.connectionState === tmp(16022).SESSION_ESTABLISHED;
     return tmp3;
   }
   connect() {

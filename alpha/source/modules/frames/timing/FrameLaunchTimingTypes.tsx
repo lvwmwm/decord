@@ -1,9 +1,9 @@
-// Module ID: 7915
-// Function ID: 7916
+// Module ID: 8013
+// Function ID: 8014
 // Name: FrameLaunchTimingTypes
 // Dependencies: [2]
 
-// Module 7915 (FrameLaunchTimingTypes)
+// Module 8013 (FrameLaunchTimingTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/timing/FrameLaunchTimingTypes.tsx");

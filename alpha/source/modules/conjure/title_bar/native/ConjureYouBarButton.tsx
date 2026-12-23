@@ -1,25 +1,25 @@
-// Module ID: 19068
-// Function ID: 19069
+// Module ID: 19186
+// Function ID: 19187
 // Name: ConjureYouBarButton
-// Dependencies: [19, 17553, 21, 5299, 575, 14902, 1509, 18980, 7761, 14913, 14918, 19069, 14911, 11027, 2]
+// Dependencies: [19, 17668, 21, 5396, 575, 15019, 1510, 19098, 7859, 15030, 15035, 19187, 15028, 11141, 2]
 
-// Module 19068 (ConjureYouBarButton)
+// Module 19186 (ConjureYouBarButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
-import useConjureWandStatusDefault from "useConjureWandStatus" /* 14902 */;
-import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 14913 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14918 */;
-import YouBarConstants from "YouBarConstants" /* 17553 */;
-import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 18980 */;
-import YouBarButtonDefault from "YouBarButton" /* 19069 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import useConjureWandStatusDefault from "useConjureWandStatus" /* 15019 */;
+import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 15030 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 15035 */;
+import YouBarConstants from "YouBarConstants" /* 17668 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19098 */;
+import YouBarButtonDefault from "YouBarButton" /* 19187 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
 let tmp2;
-const ConjureWorkingWandDefault = tmp2(14911);
+const ConjureWorkingWandDefault = tmp2(15028);
 const YOU_BAR_BUTTON_ICON_SIZE = YouBarConstants.YOU_BAR_BUTTON_ICON_SIZE;
 const jsx = Fragment.jsx;
 let obj = { icon: { width: YOU_BAR_BUTTON_ICON_SIZE, height: YOU_BAR_BUTTON_ICON_SIZE }, badge: obj2 };
@@ -36,7 +36,7 @@ const memoResult = react.memo(function ConjureYouBarButton(hasNameplate) {
   const tmp4 = useConjureWandStatusDefault();
   const hasBadge = tmp4.hasBadge;
   ({ working, accessibilityLabel } = tmp4);
-  let obj = hasBadge(1509);
+  let obj = hasBadge(1510);
   const items = [hasBadge];
   const isFocused = obj.useIsFocused();
   const items1 = [hasBadge];
@@ -60,7 +60,7 @@ const memoResult = react.memo(function ConjureYouBarButton(hasNameplate) {
   } else {
     const obj4 = { size: "custom", style: tmp.icon, color: str };
     str = undefined;
-    const MagicWandIcon = tmp5(11027).MagicWandIcon;
+    const MagicWandIcon = tmp5(11141).MagicWandIcon;
     if (hasNameplate) {
       str = "white";
     }

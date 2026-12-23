@@ -1,19 +1,19 @@
-// Module ID: 12293
-// Function ID: 12294
+// Module ID: 12407
+// Function ID: 12408
 // Name: AbstractSearchSessionAnalyticsManager
-// Dependencies: [1272, 12294, 12277, 12276, 12295, 2]
+// Dependencies: [1273, 12408, 12391, 12390, 12409, 2]
 
-// Module 12293 (AbstractSearchSessionAnalyticsManager)
-import isSupportedSearchContext from "isSupportedSearchContext" /* 12276 */;
-import SearchUtils from "SearchUtils" /* 12277 */;
-import SearchMessageResultsAnalyticsManagerDefault from "SearchMessageResultsAnalyticsManager" /* 12294 */;
-import SmartSearchExperiments from "SmartSearchExperiments" /* 12295 */;
+// Module 12407 (AbstractSearchSessionAnalyticsManager)
+import isSupportedSearchContext from "isSupportedSearchContext" /* 12390 */;
+import SearchUtils from "SearchUtils" /* 12391 */;
+import SearchMessageResultsAnalyticsManagerDefault from "SearchMessageResultsAnalyticsManager" /* 12408 */;
+import SmartSearchExperiments from "SmartSearchExperiments" /* 12409 */;
 import size from "module_2" /* 2 */;
 
 let set;
 
 let tmp;
-const v1 = tmp(1272);
+const v1 = tmp(1273);
 let result = size.fileFinishedImporting("modules/search/managers/AbstractSearchSessionAnalyticsManager.tsx");
 class AbstractSearchSessionAnalyticsManager {
   constructor() {
@@ -116,12 +116,12 @@ class AbstractSearchSessionAnalyticsManager {
       enabled = tmp2Result.guildIsDiscoverable(guildId.guildId);
     }
     if (enabled) {
-      const NlpSearchGuildExperiment = tmp2(12295).NlpSearchGuildExperiment;
+      const NlpSearchGuildExperiment = tmp2(12409).NlpSearchGuildExperiment;
       const obj2 = { guildId: guildId.guildId, location: "guild_search_opened" };
       enabled = NlpSearchGuildExperiment.getConfig(obj2, { autoTrackExposure: false }).enabled;
     }
     if (enabled) {
-      const NlpSearchUserExperiment = tmp2(12295).NlpSearchUserExperiment;
+      const NlpSearchUserExperiment = tmp2(12409).NlpSearchUserExperiment;
       const config = NlpSearchUserExperiment.getConfig({ location: "guild_search_opened" });
     }
     const messageResults = this.messageResults;

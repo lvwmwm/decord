@@ -1,23 +1,23 @@
-// Module ID: 15314
-// Function ID: 15315
+// Module ID: 15430
+// Function ID: 15431
 // Name: UserProfileWidgetGameCoverGridReorderActionSheet
-// Dependencies: [19, 17, 2148, 502, 21, 5299, 575, 15287, 15289, 7091, 6928, 504, 15273, 7927, 10914, 1114, 15279, 1661, 15303, 15315, 15267, 2]
+// Dependencies: [19, 17, 2149, 502, 21, 5396, 575, 15403, 15405, 7187, 7024, 504, 15389, 8025, 11027, 1114, 15395, 1662, 15419, 15431, 15383, 2]
 // Exports: default
 
-// Module 15314 (UserProfileWidgetGameCoverGridReorderActionSheet)
+// Module 15430 (UserProfileWidgetGameCoverGridReorderActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import DragHandle from "DragHandle" /* 6928 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
-import WidgetUtils from "WidgetUtils" /* 10914 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15287 */;
-import GameCoverImageDefault from "GameCoverImage" /* 15289 */;
+import DragHandle from "DragHandle" /* 7024 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import WidgetUtils from "WidgetUtils" /* 11027 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15403 */;
+import GameCoverImageDefault from "GameCoverImage" /* 15405 */;
 import react from "react" /* 19 */;
-import GameStore from "GameStore" /* 2148 */;
+import GameStore from "GameStore" /* 2149 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

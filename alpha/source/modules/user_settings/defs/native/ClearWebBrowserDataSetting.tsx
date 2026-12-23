@@ -1,16 +1,16 @@
-// Module ID: 17983
-// Function ID: 17984
+// Module ID: 18098
+// Function ID: 18099
 // Name: ClearWebBrowserDataSetting
-// Dependencies: [5, 8558, 5753, 1114, 6047, 6018, 12191, 1382, 1091, 2]
+// Dependencies: [5, 8656, 5849, 1114, 6143, 6114, 12305, 1383, 1091, 2]
 
-// Module 17983 (ClearWebBrowserDataSetting)
+// Module 18098 (ClearWebBrowserDataSetting)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl4 from "intl" /* 1114 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import BrowserManager from "BrowserManager" /* 6047 */;
-import SettingsConstants from "SettingsConstants" /* 8558 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import BrowserManager from "BrowserManager" /* 6143 */;
+import SettingsConstants from "SettingsConstants" /* 8656 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SettingBuilders from "SettingBuilders" /* 12191 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

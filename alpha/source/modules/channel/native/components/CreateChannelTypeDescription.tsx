@@ -1,16 +1,16 @@
-// Module ID: 9297
-// Function ID: 9298
+// Module ID: 9411
+// Function ID: 9412
 // Name: CreateChannelTypeDescription
-// Dependencies: [19, 17, 9298, 1071, 21, 9299, 6731, 5827, 1114, 2]
+// Dependencies: [19, 17, 9412, 1071, 21, 9413, 6827, 5923, 1114, 2]
 // Exports: default
 
-// Module 9297 (CreateChannelTypeDescription)
+// Module 9411 (CreateChannelTypeDescription)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import GuildProfileStore from "GuildProfileStore" /* 9298 */;
-import useGuildProfile from "useGuildProfile" /* 9299 */;
+import GuildProfileStore from "GuildProfileStore" /* 9412 */;
+import useGuildProfile from "useGuildProfile" /* 9413 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ export default function CreateChannelTypeDescription(guildId) {
   const fetchStatus = guildProfile1.fetchStatus;
   const FETCHED = GuildProfileFetchStatus.FETCHED;
   if (hasItem) {
-    const VISIBLE = tmp(6731).GuildProfileVisibilitySets.VISIBLE;
+    const VISIBLE = tmp(6827).GuildProfileVisibilitySets.VISIBLE;
     hasItem = VISIBLE.has(guildProfile.visibility);
   }
   let tmp6 = fetchStatus === FETCHED && !hasItem;
@@ -48,7 +48,7 @@ export default function CreateChannelTypeDescription(guildId) {
   let tmp9 = null;
   if (tmp6) {
     ({ variant: "body-sm/normal", color: "text-subtle", children: intl.string(intl2.t["2Ab4Id"]) });
-    const Text = tmp(5827).Text;
+    const Text = tmp(5923).Text;
     intl = tmp(1114).intl;
     tmp9 = <View>{null}</View>;
   }

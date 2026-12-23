@@ -1,19 +1,19 @@
-// Module ID: 13883
-// Function ID: 13884
+// Module ID: 14000
+// Function ID: 14001
 // Name: GuildPowerupsLevelsSection
-// Dependencies: [19, 17, 21, 575, 1362, 5299, 13872, 1114, 2902, 13884, 13885, 2]
+// Dependencies: [19, 17, 21, 575, 1363, 5396, 13989, 1114, 2965, 14001, 14002, 2]
 // Exports: default
 
-// Module 13883 (GuildPowerupsLevelsSection)
+// Module 14000 (GuildPowerupsLevelsSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import MarketingCardsScroller2 from "MarketingCardsScroller" /* 13884 */;
-import GuildPowerupsLevelCardDefault from "GuildPowerupsLevelCard" /* 13885 */;
+import MarketingCardsScroller2 from "MarketingCardsScroller" /* 14001 */;
+import GuildPowerupsLevelCardDefault from "GuildPowerupsLevelCard" /* 14002 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import PlatformUtils from "utils/PlatformUtils" /* 1362 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import PlatformUtils from "utils/PlatformUtils" /* 1363 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -59,8 +59,8 @@ export default function GuildPowerupsLevelsSection(arg0) {
   const callback = memo.useCallback((current) => {
     isScrollingRef.current = current;
   }, []);
-  let obj2 = { title: intl.string(listings(2902)["TXY/b0"]), description: intl2.string(listings(2902).aJv4PB) };
-  const tmp3 = listings(13872);
+  let obj2 = { title: intl.string(listings(2965)["TXY/b0"]), description: intl2.string(listings(2965).aJv4PB) };
+  const tmp3 = listings(13989);
   intl = intl3.intl;
   intl2 = intl3.intl;
   items1 = [closure_5(tmp3, obj2), ];

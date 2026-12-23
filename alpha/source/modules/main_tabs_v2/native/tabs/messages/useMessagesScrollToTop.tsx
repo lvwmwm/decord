@@ -1,12 +1,12 @@
-// Module ID: 18664
-// Function ID: 18665
+// Module ID: 18779
+// Function ID: 18780
 // Name: useMessagesScrollToTop
-// Dependencies: [19, 5300, 5444, 12588, 1509, 2]
+// Dependencies: [19, 5397, 5541, 12703, 1510, 2]
 // Exports: default
 
-// Module 18664 (useMessagesScrollToTop)
+// Module 18779 (useMessagesScrollToTop)
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/tabs/messages/useMessagesScrollToTop.tsx");
@@ -49,6 +49,6 @@ export default function useMessagesScrollToTop(listRef) {
     };
     return obj;
   }, items));
-  let obj = listRef(1509);
+  let obj = listRef(1510);
   const scrollToTop = obj.useScrollToTop(ref);
 };

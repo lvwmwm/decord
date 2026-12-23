@@ -1,8 +1,8 @@
-// Module ID: 6554
-// Function ID: 6555
+// Module ID: 6650
+// Function ID: 6651
 // Dependencies: [2]
 
-// Module 6554
+// Module 6650
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/wearable/tote.png.js");

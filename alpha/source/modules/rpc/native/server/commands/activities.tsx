@@ -1,18 +1,18 @@
-// Module ID: 16796
-// Function ID: 16797
+// Module ID: 16919
+// Function ID: 16920
 // Name: commands/activities
-// Dependencies: [5, 5985, 1071, 6649, 16730, 5944, 16757, 7861, 10808, 16748, 7855, 5488, 7900, 6650, 6656, 10047, 5981, 2]
+// Dependencies: [5, 6081, 1071, 6745, 16853, 6040, 16880, 7959, 10921, 16871, 7953, 5585, 7998, 6746, 6752, 10161, 6077, 2]
 
-// Module 16796 (commands/activities)
-import OAuth2Scopes from "OAuth2Scopes" /* 5944 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6649 */;
-import RPCErrorDefault from "RPCError" /* 7861 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10808 */;
-import validateOpenInviteDialog from "validateOpenInviteDialog" /* 16757 */;
+// Module 16919 (commands/activities)
+import OAuth2Scopes from "OAuth2Scopes" /* 6040 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6745 */;
+import RPCErrorDefault from "RPCError" /* 7959 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10921 */;
+import validateOpenInviteDialog from "validateOpenInviteDialog" /* 16880 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import Constants_mod from "Constants" /* 5985 */;
+import Constants_mod from "Constants" /* 6081 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16730 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16853 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, c4;
@@ -49,7 +49,7 @@ let obj2 = {
     } else {
       const obj3 = { source: constants.ACTIVITY_INVITE, targetApplicationId: id };
       id = socket.application.id;
-      const showInstantInviteActionSheet = tmp(10808).showInstantInviteActionSheet;
+      const showInstantInviteActionSheet = tmp(10921).showInstantInviteActionSheet;
       instant_invite_InstantInviteUtils;
       const result1 = showInstantInviteActionSheet(tmp4, obj3);
     }

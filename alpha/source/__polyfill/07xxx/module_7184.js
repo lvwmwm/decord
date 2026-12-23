@@ -1,32 +1,54 @@
 // Module ID: 7184
 // Function ID: 7185
-// Dependencies: [7135]
-// Exports: createLastUpdateEventMap
+// Dependencies: [19, 7167, 7176]
+// Exports: useScrollableSetter
 
 // Module 7184
-import reanimatedWrapper from "reanimatedWrapper" /* 7135 */;
+import _mod7176 from "module_7176" /* 7176 */;
+import react from "react" /* 19 */;
 
-let map;
+const require = globalThis.__r;
+let _require, dependencyMap;
 
+let c2;
+let c3;
+({ useCallback: c2, useEffect: c3 } = react);
 
-export function createLastUpdateEventMap() {
-  const Worklets = reanimatedWrapper.Worklets;
-  let createShareable1;
-  if (Worklets != null) {
-    createShareable1 = Worklets.createShareable;
+export const useScrollableSetter = (arg0, value, arg2, value3) => {
+  let ref;
+  _require = arg0;
+  dependencyMap = value;
+  const value2 = arg2;
+  let tmp = arg4;
+  if (arg4 === undefined) {
+    tmp = value3;
   }
-  if (undefined !== createShareable1) {
-    if (undefined !== reanimatedWrapper.Worklets.UIRuntimeId) {
-      if (undefined !== reanimatedWrapper.Reanimated) {
-        const Worklets2 = tmp(7135).Worklets;
-        const createShareable = Worklets2.createShareable;
-        const _Map = Map;
-        const self = this;
-        const self2 = this;
-        const UIRuntimeId = tmp(7135).Worklets.UIRuntimeId;
-        map = new Map();
-        return createShareable(UIRuntimeId, map);
-      }
+  let obj = require("react");
+  const bottomSheetInternal = obj.useBottomSheetInternal();
+  const animatedScrollableType = bottomSheetInternal.animatedScrollableType;
+  const animatedScrollableContentOffsetY = bottomSheetInternal.animatedScrollableContentOffsetY;
+  const isContentHeightFixed = bottomSheetInternal.isContentHeightFixed;
+  const isScrollableRefreshable = bottomSheetInternal.isScrollableRefreshable;
+  const setScrollableRef = bottomSheetInternal.setScrollableRef;
+  const removeScrollableRef = bottomSheetInternal.removeScrollableRef;
+  const items = [arg0, value, value3, animatedScrollableType, animatedScrollableContentOffsetY, arg2, isScrollableRefreshable, isContentHeightFixed, setScrollableRef, removeScrollableRef];
+  tmp(value2(() => {
+    animatedScrollableContentOffsetY.value = value2.value;
+    animatedScrollableType.value = value;
+    isScrollableRefreshable.value = value3;
+    isContentHeightFixed.value = false;
+    const obj = _mod7176;
+    const findNodeHandleResult = obj.findNodeHandle(ref.current);
+    const tmp = ref;
+    if (findNodeHandleResult) {
+      const obj2 = { id: findNodeHandleResult, node: tmp };
+      setScrollableRef(obj2);
+    } else {
+      const _console = console;
+      console.warn("Couldn't find the scrollable node handle id!");
     }
-  }
-}
+    return () => {
+      removeScrollableRef(ref);
+    };
+  }, items));
+};

@@ -1,30 +1,30 @@
-// Module ID: 17499
-// Function ID: 17500
+// Module ID: 17614
+// Function ID: 17615
 // Name: QuestHomeOrbShopRewardCardAssetTile
-// Dependencies: [32, 19, 17, 1073, 21, 9612, 575, 5299, 8800, 2120, 8900, 6023, 9618, 1074, 9619, 8912, 8902, 8924, 8940, 9613, 8433, 5296, 5818, 2]
+// Dependencies: [32, 19, 17, 1073, 21, 9726, 575, 5396, 8904, 2121, 9014, 6119, 9732, 1074, 9733, 9026, 9016, 9038, 9054, 9727, 8531, 5393, 5914, 2]
 
-// Module 17499 (QuestHomeOrbShopRewardCardAssetTile)
+// Module 17614 (QuestHomeOrbShopRewardCardAssetTile)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2120 */;
-import ColorUtils from "ColorUtils" /* 5296 */;
-import useToken from "useToken" /* 5818 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8433 */;
-import useShopProductItems from "useShopProductItems" /* 8800 */;
-import BundleSampleV2Default from "BundleSampleV2" /* 8900 */;
-import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 8912 */;
-import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 8924 */;
-import NameplateCardPreviewDefault from "NameplateCardPreview" /* 8940 */;
-import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9612 */;
-import useDefaultVariantIndex from "useDefaultVariantIndex" /* 9613 */;
-import _modDef9618 from "module_9618" /* 9618 */;
-import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 9619 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
+import ColorUtils from "ColorUtils" /* 5393 */;
+import useToken from "useToken" /* 5914 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8531 */;
+import useShopProductItems from "useShopProductItems" /* 8904 */;
+import BundleSampleV2Default from "BundleSampleV2" /* 9014 */;
+import AvatarDecorationSampleV2Default from "AvatarDecorationSampleV2" /* 9026 */;
+import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 9038 */;
+import NameplateCardPreviewDefault from "NameplateCardPreview" /* 9054 */;
+import CollectiblesShopCardV2 from "CollectiblesShopCardV2" /* 9726 */;
+import useDefaultVariantIndex from "useDefaultVariantIndex" /* 9727 */;
+import _modDef9732 from "module_9732" /* 9732 */;
+import FractionalNitroCoinIllustration2 from "FractionalNitroCoinIllustration" /* 9733 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -52,13 +52,13 @@ function ProductPreviewInner(cardHeight) {
   if (product.type === CollectiblesItemType.CollectiblesItemType.BUNDLE) {
     return jsx(BundleSampleV2Default, { deco: firstAvatarDecoration, pfx: firstProfileEffect, nameplate: firstNameplate, size: "small", previewAssets: product.previewAssets, disableStaticBackground: true, targetSize: memo });
   } else if (product.skuId === EXTERNAL_PRODUCT_SKU_IDS.ORB_PROFILE_BADGE) {
-    const obj4 = { uri: _modDef9618 };
+    const obj4 = { uri: _modDef9732 };
     FastImageDefault;
     return <tmp26 source={obj4} style={tmp.externalProductImage} />;
   } else {
     const ALL = tmp2(1074).FractionalPremiumSKUsSets.ALL;
     if (ALL.has(product.skuId)) {
-      const FractionalNitroCoinIllustration = tmp2(9619).FractionalNitroCoinIllustration;
+      const FractionalNitroCoinIllustration = tmp2(9733).FractionalNitroCoinIllustration;
       return <FractionalNitroCoinIllustration skuId={product.skuId} width={FractionalNitroCoinIllustration2.FRACTIONAL_NITRO_COIN_SIZE.CARD} height={FractionalNitroCoinIllustration2.FRACTIONAL_NITRO_COIN_SIZE.CARD} />;
     } else {
       const first = _slicedToArray(product.items, 1)[0];

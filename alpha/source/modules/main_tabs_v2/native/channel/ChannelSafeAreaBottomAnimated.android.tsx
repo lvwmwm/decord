@@ -1,20 +1,20 @@
-// Module ID: 13971
-// Function ID: 13972
+// Module ID: 14088
+// Function ID: 14089
 // Name: ChannelSafeAreaBottomAnimated
-// Dependencies: [19, 17, 21, 12019, 1661, 12034, 12032, 12024, 2]
+// Dependencies: [19, 17, 21, 12133, 1662, 12148, 12146, 12138, 2]
 
-// Module 13971 (ChannelSafeAreaBottomAnimated)
+// Module 14088 (ChannelSafeAreaBottomAnimated)
 import Fragment from "Fragment" /* 21 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import useChannelSafeAreaHeightSharedValue from "useChannelSafeAreaHeightSharedValue" /* 12019 */;
-import MobileRTCV2Experiment from "MobileRTCV2Experiment" /* 12024 */;
-import useIsChannelFullyOpenDefault from "useIsChannelFullyOpen" /* 12032 */;
-import useChannelSafeAreaBottomStylesDefault from "useChannelSafeAreaBottomStyles" /* 12034 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import useChannelSafeAreaHeightSharedValue from "useChannelSafeAreaHeightSharedValue" /* 12133 */;
+import MobileRTCV2Experiment from "MobileRTCV2Experiment" /* 12138 */;
+import useIsChannelFullyOpenDefault from "useIsChannelFullyOpen" /* 12146 */;
+import useChannelSafeAreaBottomStylesDefault from "useChannelSafeAreaBottomStyles" /* 12148 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1661 = _mod1661;
+const _modDef1662 = _mod1662;
 const useChannelSafeAreaHeightSharedValueDefault = useChannelSafeAreaHeightSharedValue;
 
 let c3;
@@ -23,7 +23,7 @@ function useChannelSafeAreaAnimatedStyles() {
   let tmp2;
   let tmp3;
   const tmp = useChannelSafeAreaHeightSharedValueDefault();
-  let obj = _mod1661;
+  let obj = _mod1662;
   const items = [closure_6, tmp];
   let c0;
   [tmp2, tmp3] = items;
@@ -42,7 +42,7 @@ function useChannelSafeAreaAnimatedStyles() {
 function KeyboardAwareChannelSafeAreaBottom(channelId) {
   const items = [_false.absoluteFill, useChannelSafeAreaBottomStylesDefault(channelId.channelId)];
   const tmp = useChannelSafeAreaBottomStylesDefault(channelId.channelId);
-  const View = _modDef1661.View;
+  const View = _modDef1662.View;
   return <View style={useChannelSafeAreaAnimatedStyles()}>{null}</View>;
 }
 function DockAwareChannelSafeAreaBottom(channelId) {
@@ -55,7 +55,7 @@ function DockAwareChannelSafeAreaBottom(channelId) {
   if (useIsChannelFullyOpenDefault()) {
     const items = [_false.absoluteFill, tmp3];
     const obj2 = { style: tmp4, children: null };
-    const View = _modDef1661.View;
+    const View = _modDef1662.View;
     tmp6Result = tmp6(View, obj2);
   } else {
     const obj4 = { style: obj5, children: null };

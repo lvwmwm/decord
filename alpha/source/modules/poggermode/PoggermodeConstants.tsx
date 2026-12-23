@@ -1,9 +1,9 @@
-// Module ID: 15521
-// Function ID: 15522
+// Module ID: 15637
+// Function ID: 15638
 // Name: PoggermodeConstants
 // Dependencies: [2]
 
-// Module 15521 (PoggermodeConstants)
+// Module 15637 (PoggermodeConstants)
 import size from "module_2" /* 2 */;
 
 let items;

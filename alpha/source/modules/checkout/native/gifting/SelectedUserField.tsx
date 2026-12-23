@@ -1,21 +1,21 @@
-// Module ID: 10688
-// Function ID: 10689
+// Module ID: 10801
+// Function ID: 10802
 // Name: SelectedUserField
-// Dependencies: [19, 17, 21, 5299, 575, 7057, 1114, 5499, 7489, 1189, 5827, 7047, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 7153, 1114, 5596, 7585, 1189, 5923, 7143, 2]
 // Exports: default
 
-// Module 10688 (SelectedUserField)
+// Module 10801 (SelectedUserField)
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import UserUtilsDefault from "UserUtils" /* 5499 */;
-import CircleXIcon from "CircleXIcon" /* 7047 */;
-import InputFieldContainer2 from "InputFieldContainer" /* 7057 */;
-import MagnifyingGlassIcon from "MagnifyingGlassIcon" /* 7489 */;
+import UserUtilsDefault from "UserUtils" /* 5596 */;
+import CircleXIcon from "CircleXIcon" /* 7143 */;
+import InputFieldContainer2 from "InputFieldContainer" /* 7153 */;
+import MagnifyingGlassIcon from "MagnifyingGlassIcon" /* 7585 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -91,13 +91,13 @@ export default function SelectedUserField(onPress) {
     const Avatar = tmp4(1189).Avatar;
     items2 = [hasOwnProperty(Avatar, obj7), ];
     const obj8 = { variant: "body-md/medium", style: tmp.userPillText, children: obj10.getName(selectedUser) };
-    const Text2 = tmp4(5827).Text;
+    const Text2 = tmp4(5923).Text;
     obj10 = UserUtilsDefault;
     items2[1] = hasOwnProperty(Text2, obj8);
     tmp2Result1 = tmp6(tmp3, obj6);
   } else {
     const obj9 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.userPillText, children: intl4.string(intl6.t.R0vK0N) };
-    const Text = tmp4(5827).Text;
+    const Text = tmp4(5923).Text;
     intl4 = tmp4(1114).intl;
     tmp2Result1 = tmp2(Text, obj9);
   }

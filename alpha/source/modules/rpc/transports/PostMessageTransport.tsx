@@ -1,22 +1,22 @@
-// Module ID: 14623
-// Function ID: 14624
+// Module ID: 14740
+// Function ID: 14741
 // Name: PostMessageTransport
-// Dependencies: [32, 5, 5150, 5480, 5985, 1071, 5481, 1088, 14624, 568, 1109, 1259, 5221, 7861, 5482, 572, 7904, 7915, 5487, 14625, 7916, 5488, 7857, 2127, 14627, 14628, 2]
+// Dependencies: [32, 5, 5247, 5577, 6081, 1071, 5578, 1088, 14741, 568, 1109, 1259, 5318, 7959, 5579, 572, 8002, 8013, 5584, 14742, 8014, 5585, 7955, 2128, 14744, 14745, 2]
 
-// Module 14623 (PostMessageTransport)
+// Module 14740 (PostMessageTransport)
 import _mod568 from "module_568" /* 568 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import FramesConstants from "FramesConstants" /* 5481 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5482 */;
-import RPCErrorDefault from "RPCError" /* 7861 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 7904 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 14624 */;
+import FramesConstants from "FramesConstants" /* 5578 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
+import RPCErrorDefault from "RPCError" /* 7959 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 8002 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14741 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
-import FramesStore from "FramesStore" /* 5480 */;
-import Constants_mod from "Constants" /* 5985 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
+import FramesStore from "FramesStore" /* 5577 */;
+import Constants_mod from "Constants" /* 6081 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -737,7 +737,7 @@ class PostMessageTransport extends EventEmitter {
         const tmp41 = require;
         if (frameLaunchTimingForIframe != null) {
           const event = frameLaunchTimingForIframe.event;
-          const obj3 = { step: tmp41(7915).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
+          const obj3 = { step: tmp41(8013).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
           event(obj3);
         }
         return self.handleHandshake(iframeId, arr, postMessageToWebView);

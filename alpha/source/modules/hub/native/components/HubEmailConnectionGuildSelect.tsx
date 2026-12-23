@@ -1,25 +1,25 @@
-// Module ID: 14107
-// Function ID: 14108
+// Module ID: 14224
+// Function ID: 14225
 // Name: HubEmailConnectionGuildSelect
-// Dependencies: [5, 32, 19, 17, 14083, 21, 5299, 575, 8320, 6775, 5172, 5827, 1114, 1636, 5841, 1189, 1508, 7993, 7489, 14099, 5980, 14093, 7694, 2]
+// Dependencies: [5, 32, 19, 17, 14200, 21, 5396, 575, 8418, 6871, 5269, 5923, 1114, 1637, 5937, 1189, 1509, 8091, 7585, 14216, 6076, 14210, 7790, 2]
 // Exports: default
 
-// Module 14107 (HubEmailConnectionGuildSelect)
+// Module 14224 (HubEmailConnectionGuildSelect)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5172 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import components_Button_Button from "components/Button/Button" /* 5841 */;
-import GuildIconDefault from "GuildIcon" /* 6775 */;
-import _mod8320 from "module_8320" /* 8320 */;
-import HubConstants from "HubConstants" /* 14083 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5269 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import GuildIconDefault from "GuildIcon" /* 6871 */;
+import _mod8418 from "module_8418" /* 8418 */;
+import HubConstants from "HubConstants" /* 14200 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2, navigation;
@@ -43,8 +43,8 @@ class HubEmailConnectionGuildSelectRow {
     guildInfo = guildInfo.guildInfo;
     ({ signup, loading } = guildInfo);
     const tmp = closure_10();
-    const obj = { onPress: signup, disabled: loading, DEPRECATED_style: tmp.rowContainer, label: guildInfo.name, leading: metroImportAll(tmp2, obj2), trailing: metroImportAll(_mod8320.FormRow.Arrow, {}) };
-    const FormRow = _mod8320.FormRow;
+    const obj = { onPress: signup, disabled: loading, DEPRECATED_style: tmp.rowContainer, label: guildInfo.name, leading: metroImportAll(tmp2, obj2), trailing: metroImportAll(_mod8418.FormRow.Arrow, {}) };
+    const FormRow = _mod8418.FormRow;
     obj2 = { style: tmp.guildIcon, guild: fromGuildBasic(obj3) };
     obj3 = { features: [] };
     tmp2 = GuildIconDefault;

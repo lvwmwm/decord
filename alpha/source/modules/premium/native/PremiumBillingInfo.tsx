@@ -1,26 +1,26 @@
-// Module ID: 10433
-// Function ID: 10434
+// Module ID: 10547
+// Function ID: 10548
 // Name: PremiumBillingInfo
-// Dependencies: [32, 19, 17, 1071, 21, 5299, 575, 2195, 5827, 1114, 2182, 10428, 7734, 7761, 10434, 10435, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5396, 575, 2196, 5923, 1114, 2183, 10542, 7832, 7859, 10548, 10549, 2]
 // Exports: default
 
-// Module 10433 (PremiumBillingInfo)
+// Module 10547 (PremiumBillingInfo)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import PremiumUtils from "PremiumUtils" /* 2182 */;
-import BillingPlatformUtils from "BillingPlatformUtils" /* 2195 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7734 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
-import PremiumSubscriptionInvoice from "PremiumSubscriptionInvoice" /* 10428 */;
-import BillingInformation from "BillingInformation" /* 10434 */;
-import PremiumManagementUtils from "PremiumManagementUtils" /* 10435 */;
+import PremiumUtils from "PremiumUtils" /* 2183 */;
+import BillingPlatformUtils from "BillingPlatformUtils" /* 2196 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7832 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import PremiumSubscriptionInvoice from "PremiumSubscriptionInvoice" /* 10542 */;
+import BillingInformation from "BillingInformation" /* 10548 */;
+import PremiumManagementUtils from "PremiumManagementUtils" /* 10549 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let USER_SETTINGS_CONTAINER_HORIZONTAL_PADDING;
@@ -42,7 +42,7 @@ class GoogleManagementLink {
       tmp3 = null;
       if (subscription.isPurchasedViaGoogle) {
         const obj2 = { style, variant: "body-sm/medium", color: "text-link", children: format(prop, obj3) };
-        const Text = tmp(5827).Text;
+        const Text = tmp(5923).Text;
         const intl = tmp(1114).intl;
         format = intl.format;
         obj3 = { onClick: tmpResult.getExternalSubscriptionMethodUrl(subscription.paymentGateway, "SUBSCRIPTION_MANAGEMENT") };
@@ -84,12 +84,12 @@ export default function PremiumBillingInfo(subscription) {
     const externalManagementMessage = tmp2Result.getExternalManagementMessage(subscription, { shouldAllowExternalManagement: true });
     const obj5 = { style, children: items };
     const obj6 = { style: tmp.title, accessibilityRole: "header", variant: "body-sm/medium", color: "text-default", children: intl.string(intl3.t.Sb6wI1) };
-    const Text = tmp2(5827).Text;
+    const Text = tmp2(5923).Text;
     intl = tmp2(1114).intl;
     items = [metroRequire(Text, obj6), , ];
     const obj7 = { style: tmp.billingContainer, children: items1 };
     const obj8 = { variant: "body-md/semibold", children: intl2.string(intl3.t.KXQjfc) };
-    const Text2 = tmp2(5827).Text;
+    const Text2 = tmp2(5923).Text;
     intl2 = tmp2(1114).intl;
     items1 = [metroRequire(Text2, obj8), , ];
     const obj9 = { style: tmp.billingRenewalInfo, variant: "body-sm/medium", children: tmp7 };
@@ -103,7 +103,7 @@ export default function PremiumBillingInfo(subscription) {
     const tmp12 = metroRequire;
     if (null != externalManagementMessage) {
       const obj11 = { style: tmp.externalSubtext, variant: "body-sm/medium", children: externalManagementMessage };
-      tmp12Result = tmp12(tmp2(5827).Text, obj11);
+      tmp12Result = tmp12(tmp2(5923).Text, obj11);
     }
     items[2] = tmp12Result;
     return tmp10(tmp11, obj5);

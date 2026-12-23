@@ -1,10 +1,10 @@
-// Module ID: 6697
-// Function ID: 6698
+// Module ID: 6793
+// Function ID: 6794
 // Name: autocompleter/AutocompleterConstants
 // Dependencies: [2]
 // Exports: HeaderRecord
 
-// Module 6697 (autocompleter/AutocompleterConstants)
+// Module 6793 (autocompleter/AutocompleterConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/autocompleter/AutocompleterConstants.tsx");

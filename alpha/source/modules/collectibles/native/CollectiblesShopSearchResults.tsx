@@ -1,26 +1,26 @@
-// Module ID: 18428
-// Function ID: 18429
+// Module ID: 18543
+// Function ID: 18544
 // Name: CollectiblesShopSearchResults
-// Dependencies: [32, 19, 17, 21, 575, 12, 18426, 5299, 1636, 6023, 5827, 5841, 1114, 6769, 18429, 9653, 18422, 18430, 18432, 18433, 7694, 2]
+// Dependencies: [32, 19, 17, 21, 575, 12, 18541, 5396, 1637, 6119, 5923, 5937, 1114, 6865, 18544, 9767, 18537, 18545, 18547, 18548, 7790, 2]
 // Exports: default
 
-// Module 18428 (CollectiblesShopSearchResults)
+// Module 18543 (CollectiblesShopSearchResults)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import components_Button_Button from "components/Button/Button" /* 5841 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6769 */;
-import SkeletonCardDefault from "SkeletonCard" /* 9653 */;
-import useCollectiblesShopSearchRequests from "useCollectiblesShopSearchRequests" /* 18426 */;
-import CollectiblesShopSearchResultTileDefault from "CollectiblesShopSearchResultTile" /* 18429 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6865 */;
+import SkeletonCardDefault from "SkeletonCard" /* 9767 */;
+import useCollectiblesShopSearchRequests from "useCollectiblesShopSearchRequests" /* 18541 */;
+import CollectiblesShopSearchResultTileDefault from "CollectiblesShopSearchResultTile" /* 18544 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import module_12_mod from "module_12" /* 12 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -78,7 +78,7 @@ function StatusMessage(onRetry) {
   const tmp5 = metroRequire;
   if (null != onRetry) {
     const obj5 = { variant: "secondary", size: "sm", text: intl.string(intl7.t["7NqTJn"]), onPress: onRetry };
-    const Button = tmp6(5841).Button;
+    const Button = tmp6(5937).Button;
     intl = tmp6(1114).intl;
     tmp5Result = tmp5(Button, obj5);
   }

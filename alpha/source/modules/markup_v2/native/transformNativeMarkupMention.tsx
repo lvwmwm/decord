@@ -1,15 +1,15 @@
-// Module ID: 8677
-// Function ID: 8678
+// Module ID: 8775
+// Function ID: 8776
 // Name: transformNativeMarkupMention
-// Dependencies: [6821, 6796, 5861, 6804, 8678, 2]
+// Dependencies: [6917, 6892, 5957, 6900, 8776, 2]
 // Exports: applyChannelMentionIcons, transformNativeMention
 
-// Module 8677 (transformNativeMarkupMention)
-import MarkupTypes from "MarkupTypes" /* 5861 */;
-import MarkupRules from "MarkupRules" /* 6796 */;
-import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6804 */;
-import PlatformMarkupRules from "PlatformMarkupRules" /* 6821 */;
-import StaticMentionRoutes from "StaticMentionRoutes" /* 8678 */;
+// Module 8775 (transformNativeMarkupMention)
+import MarkupTypes from "MarkupTypes" /* 5957 */;
+import MarkupRules from "MarkupRules" /* 6892 */;
+import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6900 */;
+import PlatformMarkupRules from "PlatformMarkupRules" /* 6917 */;
+import StaticMentionRoutes from "StaticMentionRoutes" /* 8776 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/markup_v2/native/transformNativeMarkupMention.tsx");
@@ -31,16 +31,16 @@ export function transformNativeMention(value, allowGameMentions) {
     const str9 = value.value;
     const str1 = str9.toString();
     const _HermesInternal2 = HermesInternal;
-    const obj5 = { fullMatch: "<@" + str1 + ">", id: str1, everyoneOrHere: "backgroundColor" };
+    const obj5 = { fullMatch: "<@" + str1 + ">", id: str1, everyoneOrHere: "t" };
     const hydrateUserMention = MarkupRules.hydrateUserMention;
     MarkupRules;
     return hydrateUserMention(obj5, allowGameMentions);
   } else if ("everyone" === type) {
     const obj15 = MarkupRules;
-    return obj15.hydrateUserMention({ fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: true }, allowGameMentions);
+    return obj15.hydrateUserMention({ fullMatch: "@everyone", id: "backgroundColor", everyoneOrHere: "<string:1090519492>" }, allowGameMentions);
   } else if ("here" === type) {
     const obj14 = MarkupRules;
-    return obj14.hydrateUserMention({ fullMatch: "@here", id: "backgroundColor", everyoneOrHere: true }, allowGameMentions);
+    return obj14.hydrateUserMention({ fullMatch: "@here", id: "backgroundColor", everyoneOrHere: "<string:1090519492>" }, allowGameMentions);
   } else if ("role" === type) {
     const obj13 = MarkupRules;
     const str8 = value.value;

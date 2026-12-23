@@ -1,18 +1,18 @@
-// Module ID: 5669
-// Function ID: 5670
+// Module ID: 5765
+// Function ID: 5766
 // Name: SelectedGuildStore
-// Dependencies: [5670, 502, 5447, 5163, 1071, 5171, 1100, 504, 5458, 5471, 572, 2]
+// Dependencies: [5766, 502, 5544, 5260, 1071, 5268, 1100, 504, 5555, 5568, 572, 2]
 
-// Module 5669 (SelectedGuildStore)
+// Module 5765 (SelectedGuildStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5171 */;
-import matchPathCompat from "matchPathCompat" /* 5458 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5670 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5268 */;
+import matchPathCompat from "matchPathCompat" /* 5555 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5766 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5447 */;
-import GuildStore from "GuildStore" /* 5163 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5544 */;
+import GuildStore from "GuildStore" /* 5260 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -109,7 +109,7 @@ class SelectedGuildStore extends PersistedStore {
     const matchPath = matchPathCompat.matchPath;
     CHANNEL = metroImportAll.CHANNEL;
     matchPathCompat;
-    RouteParam = tmp6(5471).RouteParam;
+    RouteParam = tmp6(5568).RouteParam;
     const matchPathResult = matchPath(lastNonVoiceRoute, obj);
     let guildId;
     if (matchPathResult != null) {

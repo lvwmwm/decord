@@ -1,11 +1,11 @@
-// Module ID: 18430
-// Function ID: 18431
+// Module ID: 18545
+// Function ID: 18546
 // Name: useCollectiblesShopSearchPaging
-// Dependencies: [5, 32, 19, 18421, 18426, 18422, 18431, 17486, 2]
+// Dependencies: [5, 32, 19, 18536, 18541, 18537, 18546, 17601, 2]
 // Exports: useCollectiblesShopSearchPaging
 
-// Module 18430 (useCollectiblesShopSearchPaging)
-import appendSearchPageSkus from "appendSearchPageSkus" /* 18431 */;
+// Module 18545 (useCollectiblesShopSearchPaging)
+import appendSearchPageSkus from "appendSearchPageSkus" /* 18546 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

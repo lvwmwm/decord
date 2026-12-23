@@ -1,14 +1,14 @@
-// Module ID: 11077
-// Function ID: 11078
+// Module ID: 11191
+// Function ID: 11192
 // Name: GamesActionCreators
-// Dependencies: [5, 1071, 11078, 11079, 9452, 6015, 572, 1288, 11080, 11082, 11103, 2]
+// Dependencies: [5, 1071, 11192, 11193, 9566, 6111, 572, 1289, 11194, 11196, 11217, 2]
 
-// Module 11077 (GamesActionCreators)
+// Module 11191 (GamesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LinkingDefault from "Linking" /* 6015 */;
-import Constants2 from "Constants" /* 11078 */;
-import getOrFetchApplicationDefault from "getOrFetchApplication" /* 11079 */;
-import fetchDetectableGamesDefault from "fetchDetectableGames" /* 11080 */;
+import LinkingDefault from "Linking" /* 6111 */;
+import Constants2 from "Constants" /* 11192 */;
+import getOrFetchApplicationDefault from "getOrFetchApplication" /* 11193 */;
+import fetchDetectableGamesDefault from "fetchDetectableGames" /* 11194 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

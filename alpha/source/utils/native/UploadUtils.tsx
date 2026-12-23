@@ -1,30 +1,30 @@
-// Module ID: 6648
-// Function ID: 6649
+// Module ID: 6744
+// Function ID: 6745
 // Name: utils/UploadUtils
-// Dependencies: [109, 5, 17, 1196, 5640, 1391, 1071, 6649, 3, 6650, 6656, 6638, 6667, 1382, 6017, 1114, 1447, 2182, 6637, 1150, 6670, 6672, 6673, 6644, 5256, 38, 6674, 6675, 6676, 1258, 6677, 6678, 6679, 6247, 6680, 2]
+// Dependencies: [109, 5, 17, 1196, 5737, 1392, 1071, 6745, 3, 6746, 6752, 6734, 6763, 1383, 6113, 1114, 1448, 2183, 6733, 1150, 6766, 6768, 6769, 6740, 5353, 38, 6770, 6771, 6772, 1258, 6773, 6774, 6775, 6343, 6776, 2]
 // Exports: cancelGetFileInfo, getAppDir, getCaptionLabel, getFileFromUploadItem, getFileInfo, getFileSize, getImageCompressionQuality, getImageDimensionsIfMissing, getType, openImagePicker, resolveModeToVideoQualityForFreeUser, resolveModeToVideoQualityForUserWithFeature, shouldResolveToMediaFilePath
 
-// Module 6648 (utils/UploadUtils)
+// Module 6744 (utils/UploadUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import react_nativeDefault from "react-native" /* 1150 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import react_nativeDefault2 from "react-native" /* 1447 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2182 */;
-import UploadPlatform from "UploadPlatform" /* 6637 */;
-import FileUtils from "FileUtils" /* 6644 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6649 */;
-import ImagePickerDefault from "ImagePicker" /* 6650 */;
-import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6656 */;
-import ImageConversionDecision from "ImageConversionDecision" /* 6670 */;
-import VideoUploadUtils from "VideoUploadUtils" /* 6672 */;
-import UploadLimits from "UploadLimits" /* 6673 */;
-import utils_TimeUtils from "utils/TimeUtils" /* 6680 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import react_nativeDefault2 from "react-native" /* 1448 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
+import UploadPlatform from "UploadPlatform" /* 6733 */;
+import FileUtils from "FileUtils" /* 6740 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6745 */;
+import ImagePickerDefault from "ImagePicker" /* 6746 */;
+import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6752 */;
+import ImageConversionDecision from "ImageConversionDecision" /* 6766 */;
+import VideoUploadUtils from "VideoUploadUtils" /* 6768 */;
+import UploadLimits from "UploadLimits" /* 6769 */;
+import utils_TimeUtils from "utils/TimeUtils" /* 6776 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UnsyncedUserSettingsStore_mod from "UnsyncedUserSettingsStore" /* 1196 */;
-import NetworkStore from "NetworkStore" /* 5640 */;
-import UserStore from "UserStore" /* 1391 */;
+import NetworkStore from "NetworkStore" /* 5737 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,8 +41,8 @@ let closure_17;
 let metroImportAll;
 let metroImportDefault;
 let tmp;
-const DeviceUtils = tmp(5256);
-const UploadUtils = tmp(6638);
+const DeviceUtils = tmp(5353);
+const UploadUtils = tmp(6734);
 function openImagePickerUnhandled() {
   return obj(...arguments);
 }
@@ -448,14 +448,14 @@ obj = function _openImagePicker() {
                   obj7 = { errorStr: closure_130_23 };
                   const obj6 = { errorStr: closure_130_23 };
                 } else if ("E_CROPPER_IMAGE_NOT_FOUND" === closure_1.code) {
-                  const presentFailedToast2 = closure_130_0(closure_130_2[14]).presentFailedToast;
+                  const presentFailedToast = closure_130_0(closure_130_2[14]).presentFailedToast;
                   closure_130_0(closure_130_2[14]);
-                  const intl2 = closure_130_0(closure_130_2[15]).intl;
-                  presentFailedToast2(intl2.string(closure_130_0(closure_130_2[15]).t.TTzyzW));
+                  const intl = closure_130_0(closure_130_2[15]).intl;
+                  presentFailedToast(intl.string(closure_130_0(closure_130_2[15]).t.TTzyzW));
                   obj7 = { errorStr: "No select photo access" };
                 } else {
-                  const obj4 = closure_130_0(closure_130_2[14]);
-                  obj4.presentFailedToast(closure_1.message);
+                  const obj3 = closure_130_0(closure_130_2[14]);
+                  obj3.presentFailedToast(closure_1.message);
                   obj7 = { errorStr: closure_1.message };
                 }
               }
@@ -473,21 +473,21 @@ obj = function _openImagePicker() {
             return { value, done: true };
           } else {
             if (null != value.errorStr) {
-              const presentFailedToast = closure_130_0(closure_130_2[14]).presentFailedToast;
+              const presentFailedToast2 = closure_130_0(closure_130_2[14]).presentFailedToast;
               closure_130_0(closure_130_2[14]);
-              const intl = closure_130_0(closure_130_2[15]).intl;
-              obj = { reason: value.errorStr };
-              presentFailedToast(intl.formatToPlainString(closure_130_0(closure_130_2[15]).t.Ex162J, obj));
+              const intl2 = closure_130_0(closure_130_2[15]).intl;
+              const obj11 = { reason: value.errorStr };
+              presentFailedToast2(intl2.formatToPlainString(closure_130_0(closure_130_2[15]).t.Ex162J, obj11));
             }
             c4 = 0;
             c6 = 3;
             return { value, done: true };
           }
-        } catch (tmp43) {
-          closure_3 = tmp43;
+        } catch (tmp32) {
+          closure_3 = tmp32;
           if (0 === c4) {
             c6 = 3;
-            throw tmp43;
+            throw tmp32;
           } else {
             c5 = 1;
           }

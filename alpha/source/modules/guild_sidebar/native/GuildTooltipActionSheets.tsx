@@ -1,52 +1,52 @@
-// Module ID: 18860
-// Function ID: 18861
+// Module ID: 18978
+// Function ID: 18979
 // Name: GuildTooltipActionSheets
-// Dependencies: [32, 19, 5146, 21, 18861, 2127, 18865, 18868, 18870, 18871, 5135, 18872, 6223, 18873, 11787, 11788, 1714, 2]
+// Dependencies: [32, 19, 5243, 21, 18979, 2128, 18983, 18986, 18988, 18989, 5232, 18990, 6319, 18991, 11901, 11902, 1715, 2]
 // Exports: default
 
-// Module 18860 (GuildTooltipActionSheets)
+// Module 18978 (GuildTooltipActionSheets)
 import Fragment from "Fragment" /* 21 */;
-import _mod1714 from "module_1714" /* 1714 */;
-import asyncRequire from "asyncRequire" /* 2127 */;
-import dismissible_content from "dismissible_content" /* 5135 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5146 */;
-import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11787 */;
-import DismissibleActionSheet from "DismissibleActionSheet" /* 11788 */;
-import useIsGuildEligibleForRoleSubscriptionsUpsellDefault from "useIsGuildEligibleForRoleSubscriptionsUpsell" /* 18872 */;
-import useIsEligibleForTierTemplateUpsellDefault from "useIsEligibleForTierTemplateUpsell" /* 18873 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import dismissible_content from "dismissible_content" /* 5232 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import SelectedDismissibleContentDefault from "SelectedDismissibleContent" /* 11901 */;
+import DismissibleActionSheet from "DismissibleActionSheet" /* 11902 */;
+import useIsGuildEligibleForRoleSubscriptionsUpsellDefault from "useIsGuildEligibleForRoleSubscriptionsUpsell" /* 18990 */;
+import useIsEligibleForTierTemplateUpsellDefault from "useIsEligibleForTierTemplateUpsell" /* 18991 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 function GuildRoleSubscriptionsUpsellActionSheetImporter() {
-  return asyncRequire(18861, dependencyMap.paths);
+  return asyncRequire(18979, dependencyMap.paths);
 }
 function GuildRoleSubscriptionsIAPUpsellActionSheetImporter() {
-  return asyncRequire(18865, dependencyMap.paths);
+  return asyncRequire(18983, dependencyMap.paths);
 }
 function CreatorMonetizationOnboardingV2UpsellActionSheetImporter() {
-  return asyncRequire(18868, dependencyMap.paths);
+  return asyncRequire(18986, dependencyMap.paths);
 }
 function TierTemplatesUpsellActionSheetImporter() {
-  return asyncRequire(18870, dependencyMap.paths);
+  return asyncRequire(18988, dependencyMap.paths);
 }
 class GuildTooltipActionSheets {
   constructor(guild) {
     const id = guild.guild.id;
     const items = [];
-    const obj = id(18871);
+    const obj = id(18989);
     if (obj.useCanSeeCreatorMonetizationOnboardingV2Upsell(id)) {
-      items.push(id(5135).DismissibleContent.CREATOR_MONETIZATION_ONBOARDING_V2_UPSELL);
+      items.push(id(5232).DismissibleContent.CREATOR_MONETIZATION_ONBOARDING_V2_UPSELL);
     }
     if (useIsGuildEligibleForRoleSubscriptionsUpsellDefault(id)) {
-      items.push(id(5135).DismissibleContent.GUILD_HEADER_ROLE_SUBSCRIPTION_UPSELL);
+      items.push(id(5232).DismissibleContent.GUILD_HEADER_ROLE_SUBSCRIPTION_UPSELL);
     }
-    const tmpResult = id(6223);
+    const tmpResult = id(6319);
     if (tmpResult.useCanUseRoleSubscriptionIAP(id)) {
-      items.push(id(5135).DismissibleContent.GUILD_ROLE_SUBSCRIPTION_IAP_UPSELL);
+      items.push(id(5232).DismissibleContent.GUILD_ROLE_SUBSCRIPTION_IAP_UPSELL);
     }
     if (useIsEligibleForTierTemplateUpsellDefault(id)) {
-      items.push(id(5135).DismissibleContent.SERVER_SUBSCRIPTION_TIER_TEMPLATE_UPSELL);
+      items.push(id(5232).DismissibleContent.SERVER_SUBSCRIPTION_TIER_TEMPLATE_UPSELL);
     }
     return jsx(SelectedDismissibleContentDefault, {
       contentTypes: items,
@@ -85,9 +85,9 @@ export default function GuildTooltipActionSheetsGuard(arg0) {
     let tmp3;
     let tmp4;
     const items = [closure_13, , ];
-    const scheduleOnUI = _mod1714.scheduleOnUI;
-    _mod1714;
-    items[1] = _mod1714.scheduleOnRN;
+    const scheduleOnUI = _mod1715.scheduleOnUI;
+    _mod1715;
+    items[1] = _mod1715.scheduleOnRN;
     items[2] = require;
     let c0;
     let c1;

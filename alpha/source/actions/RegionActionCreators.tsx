@@ -1,12 +1,12 @@
-// Module ID: 20014
-// Function ID: 20015
+// Module ID: 20136
+// Function ID: 20137
 // Name: RegionActionCreators
-// Dependencies: [1071, 1288, 572, 2]
+// Dependencies: [1071, 1289, 572, 2]
 
-// Module 20014 (RegionActionCreators)
+// Module 20136 (RegionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

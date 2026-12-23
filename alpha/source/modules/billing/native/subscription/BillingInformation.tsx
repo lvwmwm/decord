@@ -1,10 +1,10 @@
-// Module ID: 10434
-// Function ID: 10435
+// Module ID: 10548
+// Function ID: 10549
 // Name: BillingInformation
-// Dependencies: [5, 1071, 10425, 2182, 1362, 1114, 10342, 2]
+// Dependencies: [5, 1071, 10539, 2183, 1363, 1114, 10457, 2]
 // Exports: useBillingInformationNative
 
-// Module 10434 (BillingInformation)
+// Module 10548 (BillingInformation)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -36,10 +36,10 @@ export function useBillingInformationNative(subscription, subscriptionPeriodStar
   if (null == subscriptionPeriodStart) {
     return null;
   } else {
-    const tmp2Result = tmp2(2182);
+    const tmp2Result = tmp2(2183);
     const billingInformationString = tmp2Result.getBillingInformationString(subscription, subscriptionPeriodStart, tmp, flag, fractionalPremiumInfo);
     let formatResult = billingInformationString;
-    const tmp2Result2 = tmp2(1362);
+    const tmp2Result2 = tmp2(1363);
     if (tmp2Result2.isIOS()) {
       formatResult = billingInformationString;
       if (subscription.isPurchasedViaApple) {

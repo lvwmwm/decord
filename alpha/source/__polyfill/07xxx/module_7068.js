@@ -1,47 +1,63 @@
 // Module ID: 7068
 // Function ID: 7069
-// Dependencies: [7069, 7071, 7073, 7078, 7079, 7088, 7089, 7243, 7244, 7247, 7248, 7249, 7250, 7251, 7252, 7253, 7254]
+// Dependencies: [7066]
 
 // Module 7068
-import react from "react" /* 7069 */;
-import react2 from "react" /* 7071 */;
-import react3 from "react" /* 7073 */;
-import react4 from "react" /* 7078 */;
-import _mod7079 from "module_7079" /* 7079 */;
-import _mod7088 from "module_7088" /* 7088 */;
-import useScrollHandler from "useScrollHandler" /* 7089 */;
-import useGestureHandler from "useGestureHandler" /* 7243 */;
-import useGestureEventsHandlersDefault from "useGestureEventsHandlersDefault" /* 7244 */;
-import react5 from "react" /* 7247 */;
-import useKeyboard from "useKeyboard" /* 7248 */;
-import react6 from "react" /* 7249 */;
-import _mod7250 from "module_7250" /* 7250 */;
-import useAnimatedSnapPoints from "useAnimatedSnapPoints" /* 7251 */;
-import react7 from "react" /* 7252 */;
-import react8 from "react" /* 7253 */;
-import useBottomSheetContentContainerStyle from "useBottomSheetContentContainerStyle" /* 7254 */;
+import _mod7066 from "module_7066" /* 7066 */;
 
-const useScrollHandler_export = useScrollHandler.useScrollHandler;
-const useGestureHandler_export = useGestureHandler.useGestureHandler;
-const useGestureEventsHandlersDefault_export = useGestureEventsHandlersDefault.useGestureEventsHandlersDefault;
-const useKeyboard_export = useKeyboard.useKeyboard;
-const useAnimatedSnapPoints_export = useAnimatedSnapPoints.useAnimatedSnapPoints;
-const useBottomSheetContentContainerStyle_export = useBottomSheetContentContainerStyle.useBottomSheetContentContainerStyle;
 
-export const useBottomSheet = react.useBottomSheet;
-export const useBottomSheetInternal = react2.useBottomSheetInternal;
-export const useBottomSheetModal = react3.useBottomSheetModal;
-export const useBottomSheetModalInternal = react4.useBottomSheetModalInternal;
-export const useScrollable = _mod7079.useScrollable;
-export const useScrollableSetter = _mod7088.useScrollableSetter;
-export { useScrollHandler_export as useScrollHandler };
-export { useGestureHandler_export as useGestureHandler };
-export { useGestureEventsHandlersDefault_export as useGestureEventsHandlersDefault };
-export const useBottomSheetGestureHandlers = react5.useBottomSheetGestureHandlers;
-export { useKeyboard_export as useKeyboard };
-export const useStableCallback = react6.useStableCallback;
-export const usePropsValidator = _mod7250.usePropsValidator;
-export { useAnimatedSnapPoints_export as useAnimatedSnapPoints };
-export const useReactiveSharedValue = react7.useReactiveSharedValue;
-export const useBoundingClientRect = react8.useBoundingClientRect;
-export { useBottomSheetContentContainerStyle_export as useBottomSheetContentContainerStyle };
+export default (arg0) => {
+  let num;
+  let num3;
+  let parent2;
+  const obj = {};
+  const keys = Object.keys(_mod7066);
+  const length = keys.length;
+  for (let num = 0; num < length; num = num + 1) {
+    obj[keys[num]] = { distance: -1, parent: null };
+  }
+  const items = [arg0];
+  obj[arg0].distance = 0;
+  while (items.length) {
+    let num2;
+    let arr = items.pop();
+    let _Object = Object;
+    let keys1 = Object.keys(_mod7066[arr]);
+    let length2 = keys1.length;
+    for (let num2 = 0; num2 < length2; num2 = num2 + 1) {
+      let tmp4 = keys1[num2];
+      let tmp5 = obj[tmp4];
+      if (-1 === tmp5.distance) {
+        tmp5.distance = obj[arr].distance + 1;
+        tmp5.parent = arr;
+        let arr2 = items.unshift(tmp4);
+      }
+    }
+  }
+  const obj2 = {};
+  const keys2 = Object.keys(obj);
+  const length3 = keys2.length;
+  for (let num3 = 0; num3 < length3; num3 = num3 + 1) {
+    let tmp8 = keys2[num3];
+    if (null !== obj[tmp8].parent) {
+      let items1 = [obj[tmp8].parent, tmp8];
+      let fn = _mod7066[obj[tmp8].parent][tmp8];
+      let parent3 = obj[tmp8].parent;
+      let tmp13 = fn;
+      if (obj[parent3].parent) {
+        do {
+          let arr3 = items1.unshift(obj[parent3].parent);
+          let closure_0 = _mod7066[obj[parent3].parent][parent3];
+          fn = (arg0) => fn(closure_0(arg0));
+          let parent = obj[parent3].parent;
+          parent3 = parent;
+          tmp13 = fn;
+          parent2 = obj[parent].parent;
+        } while (parent2);
+      }
+      tmp13.conversion = items1;
+      obj2[tmp8] = tmp13;
+    }
+  }
+  return obj2;
+};

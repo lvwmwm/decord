@@ -1,13 +1,13 @@
-// Module ID: 19865
-// Function ID: 19866
+// Module ID: 19987
+// Function ID: 19988
 // Name: SmartSearchCitation
-// Dependencies: [5, 19, 9188, 21, 19813, 12299, 12292, 19866, 19847, 2]
+// Dependencies: [5, 19, 9302, 21, 19935, 12413, 12406, 19988, 19969, 2]
 // Exports: SmartSearchCitation
 
-// Module 19865 (SmartSearchCitation)
+// Module 19987 (SmartSearchCitation)
 import Fragment from "Fragment" /* 21 */;
-import SearchConstants from "SearchConstants" /* 9188 */;
-import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 19866 */;
+import SearchConstants from "SearchConstants" /* 9302 */;
+import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 19988 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

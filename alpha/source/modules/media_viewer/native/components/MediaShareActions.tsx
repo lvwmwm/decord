@@ -1,39 +1,39 @@
-// Module ID: 9058
-// Function ID: 9059
+// Module ID: 9172
+// Function ID: 9173
 // Name: MediaShareActions
-// Dependencies: [19, 9059, 5151, 6235, 9089, 1071, 6630, 21, 563, 8745, 8769, 5736, 8993, 5920, 9090, 8989, 7768, 6017, 8054, 6015, 9099, 5867, 5448, 12451, 2127, 12436, 9094, 6038, 1114, 9162, 12751, 6032, 15035, 11935, 6873, 7776, 7778, 2]
+// Dependencies: [19, 9173, 5248, 6331, 9203, 1071, 6726, 21, 563, 8849, 8873, 5832, 9107, 6016, 9204, 9103, 7866, 6113, 8152, 6111, 9213, 5963, 5545, 12565, 2128, 12550, 9208, 6134, 1114, 9276, 12866, 6128, 15152, 12049, 6969, 7874, 7876, 2]
 // Exports: default
 
-// Module 9058 (MediaShareActions)
+// Module 9172 (MediaShareActions)
 import Fragment from "Fragment" /* 21 */;
 import intl8 from "intl" /* 1114 */;
-import asyncRequire from "asyncRequire" /* 2127 */;
-import useChatLayout from "useChatLayout" /* 5448 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5736 */;
-import transitionToChannel from "transitionToChannel" /* 5867 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5920 */;
-import ToastUtils from "ToastUtils" /* 6017 */;
-import LinkIcon from "LinkIcon" /* 6032 */;
-import DownloadIcon from "DownloadIcon" /* 6038 */;
-import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 6630 */;
-import ImageWarningIcon from "ImageWarningIcon" /* 6873 */;
-import ClipboardUtils from "ClipboardUtils" /* 7768 */;
-import ActionSheet2 from "ActionSheet" /* 7776 */;
-import ActionSheetRow2 from "ActionSheetRow" /* 7778 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8054 */;
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 8989 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 8993 */;
-import showShareActionSheet from "showShareActionSheet" /* 9090 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 9099 */;
-import ForwardingIconDefault from "ForwardingIcon" /* 9162 */;
-import ChatArrowRightIcon from "ChatArrowRightIcon" /* 11935 */;
-import ShareIcon from "ShareIcon" /* 12751 */;
-import WindowLaunchIcon from "WindowLaunchIcon" /* 15035 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import useChatLayout from "useChatLayout" /* 5545 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import transitionToChannel from "transitionToChannel" /* 5963 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6016 */;
+import ToastUtils from "ToastUtils" /* 6113 */;
+import LinkIcon from "LinkIcon" /* 6128 */;
+import DownloadIcon from "DownloadIcon" /* 6134 */;
+import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 6726 */;
+import ImageWarningIcon from "ImageWarningIcon" /* 6969 */;
+import ClipboardUtils from "ClipboardUtils" /* 7866 */;
+import ActionSheet2 from "ActionSheet" /* 7874 */;
+import ActionSheetRow2 from "ActionSheetRow" /* 7876 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8152 */;
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 9103 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 9107 */;
+import showShareActionSheet from "showShareActionSheet" /* 9204 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 9213 */;
+import ForwardingIconDefault from "ForwardingIcon" /* 9276 */;
+import ChatArrowRightIcon from "ChatArrowRightIcon" /* 12049 */;
+import ShareIcon from "ShareIcon" /* 12866 */;
+import WindowLaunchIcon from "WindowLaunchIcon" /* 15152 */;
 import react from "react" /* 19 */;
-import ICYMIStore from "ICYMIStore" /* 9059 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import MessageStore from "MessageStore" /* 6235 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 9089 */;
+import ICYMIStore from "ICYMIStore" /* 9173 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import MessageStore from "MessageStore" /* 6331 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 9203 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -204,7 +204,7 @@ function useMediaShareActions(source) {
       const obj2 = { messageId: null, channelId: null, attachmentId };
       ({ messageId: obj3.messageId, channelId: obj3.channelId } = source);
       const tmpResult = ActionSheetActionCreatorsDefault;
-      tmpResult.openLazy(asyncRequire(12451, tmp2.paths), closure_11, obj2);
+      tmpResult.openLazy(asyncRequire(12565, tmp2.paths), closure_11, obj2);
     }
   }, items8);
   let tmpResult = tmp(tmp2[25]);

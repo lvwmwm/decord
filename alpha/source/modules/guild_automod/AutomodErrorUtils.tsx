@@ -1,14 +1,14 @@
-// Module ID: 8495
-// Function ID: 8496
+// Module ID: 8593
+// Function ID: 8594
 // Name: AutomodErrorUtils
-// Dependencies: [5151, 1071, 1114, 6632, 2]
+// Dependencies: [5248, 1071, 1114, 6728, 2]
 // Exports: getAutomodErrorMessage
 
-// Module 8495 (AutomodErrorUtils)
+// Module 8593 (AutomodErrorUtils)
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
-import MessageQueue from "MessageQueue" /* 6632 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
+import MessageQueue from "MessageQueue" /* 6728 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import size from "module_2" /* 2 */;
 
 function getAutomodErrorMessageFromErrorResponse(errorResponseBody, id) {

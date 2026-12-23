@@ -1,29 +1,29 @@
-// Module ID: 11571
-// Function ID: 11572
+// Module ID: 11685
+// Function ID: 11686
 // Name: StickerPickerList
-// Dependencies: [32, 19, 17, 6226, 11546, 11420, 1071, 21, 5299, 575, 1189, 11572, 5827, 1114, 11452, 6228, 1661, 11468, 11438, 504, 11573, 11451, 11574, 11558, 12, 7500, 11575, 7493, 6771, 11460, 11473, 10113, 2]
+// Dependencies: [32, 19, 17, 6322, 11660, 11534, 1071, 21, 5396, 575, 1189, 11686, 5923, 1114, 11566, 6324, 1662, 11582, 11552, 504, 11687, 11565, 11688, 11672, 12, 7596, 11689, 7589, 6867, 11574, 11587, 10227, 2]
 
-// Module 11571 (StickerPickerList)
+// Module 11685 (StickerPickerList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7500 */;
-import PremiumUpsellSectionDividerDefault from "PremiumUpsellSectionDivider" /* 11451 */;
-import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 11452 */;
-import StickerPickerStore from "StickerPickerStore" /* 11546 */;
-import StickerPickerListRowDefault from "StickerPickerListRow" /* 11558 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11572 */;
-import useStickerPickerListData from "useStickerPickerListData" /* 11573 */;
-import StickerPickerPremiumSearchUpsellDefault from "StickerPickerPremiumSearchUpsell" /* 11574 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import FastestListPropsPlaceholder from "FastestListPropsPlaceholder" /* 7596 */;
+import PremiumUpsellSectionDividerDefault from "PremiumUpsellSectionDivider" /* 11565 */;
+import PremiumUpsellGradientBackground from "PremiumUpsellGradientBackground" /* 11566 */;
+import StickerPickerStore from "StickerPickerStore" /* 11660 */;
+import StickerPickerListRowDefault from "StickerPickerListRow" /* 11672 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11686 */;
+import useStickerPickerListData from "useStickerPickerListData" /* 11687 */;
+import StickerPickerPremiumSearchUpsellDefault from "StickerPickerPremiumSearchUpsell" /* 11688 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import StickersStore from "StickersStore" /* 6226 */;
-import StickerPickerConstants from "StickerPickerConstants" /* 11420 */;
+import StickersStore from "StickersStore" /* 6322 */;
+import StickerPickerConstants from "StickerPickerConstants" /* 11534 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let constants;

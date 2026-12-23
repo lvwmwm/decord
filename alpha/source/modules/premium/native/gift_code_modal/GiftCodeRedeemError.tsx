@@ -1,21 +1,21 @@
-// Module ID: 12182
-// Function ID: 12183
+// Module ID: 12296
+// Function ID: 12297
 // Name: GiftCodeRedeemError
-// Dependencies: [19, 17, 21, 5299, 575, 1509, 7692, 6023, 12183, 12184, 5827, 1114, 5841, 5875, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 1510, 7788, 6119, 12297, 12298, 5923, 1114, 5937, 5971, 2]
 // Exports: default
 
-// Module 12182 (GiftCodeRedeemError)
+// Module 12296 (GiftCodeRedeemError)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import Link from "Link" /* 1509 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5875 */;
-import FastImageDefault from "FastImage" /* 6023 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7692 */;
+import Link from "Link" /* 1510 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7788 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -48,13 +48,13 @@ export default function GiftCodeRedeemError(message) {
   const tmp6 = React3;
   const tmp9 = FastImageDefault;
   if (theme.dark) {
-    tmp8Result = tmp8(12183);
+    tmp8Result = tmp8(12297);
   } else {
-    tmp8Result = tmp8(12184);
+    tmp8Result = tmp8(12298);
   }
   items = [hasOwnProperty(tmp9, { source: tmp8Result }), , ];
   const obj4 = { variant: "heading-xl/semibold", style: tmp.header, children: intl.formatToMarkdownString(intl3.t.JUvC0s, {}) };
-  const Text = tmp2(5827).Text;
+  const Text = tmp2(5923).Text;
   intl = tmp2(1114).intl;
   items[1] = hasOwnProperty(Text, obj4);
   const obj5 = { variant: "body-lg/medium", style: tmp.message, children: message };
@@ -69,7 +69,7 @@ export default function GiftCodeRedeemError(message) {
       return arr.pop();
     }
   };
-  Button = tmp2(5841).Button;
+  Button = tmp2(5937).Button;
   intl2 = tmp2(1114).intl;
   items1[1] = hasOwnProperty(_false, obj6);
   return metroRequire(SafeAreaPaddingView, obj2);

@@ -1,11 +1,11 @@
-// Module ID: 16408
-// Function ID: 16409
+// Module ID: 16531
+// Function ID: 16532
 // Name: WindowsMediaFoundationCpuEncodeIntel
-// Dependencies: [1455, 2]
+// Dependencies: [1456, 2]
 // Exports: getWmfCpuEncodeIntel
 
-// Module 16408 (WindowsMediaFoundationCpuEncodeIntel)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 16531 (WindowsMediaFoundationCpuEncodeIntel)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

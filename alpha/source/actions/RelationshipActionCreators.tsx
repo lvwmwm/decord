@@ -1,33 +1,33 @@
-// Module ID: 8094
-// Function ID: 8095
+// Module ID: 8192
+// Function ID: 8193
 // Name: RelationshipActionCreators
-// Dependencies: [32, 5, 7543, 5241, 1391, 1071, 8095, 8084, 6733, 5734, 6704, 1114, 8096, 8097, 8098, 8099, 5666, 5679, 1288, 8100, 5499, 5306, 8090, 572, 8089, 2]
+// Dependencies: [32, 5, 7639, 5338, 1392, 1071, 8193, 8182, 6829, 5830, 6800, 1114, 8194, 8195, 8196, 8197, 5762, 5775, 1289, 8198, 5596, 5403, 8188, 8187, 572, 2]
 
-// Module 8094 (RelationshipActionCreators)
+// Module 8192 (RelationshipActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl14 from "intl" /* 1114 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import shared from "shared" /* 5306 */;
-import UserUtilsDefault from "UserUtils" /* 5499 */;
-import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 5666 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 5679 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
-import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6704 */;
-import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6733 */;
-import Constants2 from "Constants" /* 8084 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8089 */;
-import SafetyToastsUtils from "SafetyToastsUtils" /* 8090 */;
-import RelationshipConstants from "RelationshipConstants" /* 8095 */;
-import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 8096 */;
-import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 8097 */;
-import FriendsUtils from "FriendsUtils" /* 8098 */;
-import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8099 */;
-import getSteamFriendRequestNoteDefault from "getSteamFriendRequestNote" /* 8100 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import shared from "shared" /* 5403 */;
+import UserUtilsDefault from "UserUtils" /* 5596 */;
+import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 5762 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 5775 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
+import openQuarantineModeInfoModalDefault from "openQuarantineModeInfoModal" /* 6800 */;
+import ContextMenuActionCreators from "ContextMenuActionCreators" /* 6829 */;
+import Constants2 from "Constants" /* 8182 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8187 */;
+import SafetyToastsUtils from "SafetyToastsUtils" /* 8188 */;
+import RelationshipConstants from "RelationshipConstants" /* 8193 */;
+import ClaimAccountModalActionCreatorsAll from "ClaimAccountModalActionCreators" /* 8194 */;
+import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 8195 */;
+import FriendsUtils from "FriendsUtils" /* 8196 */;
+import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8197 */;
+import getSteamFriendRequestNoteDefault from "getSteamFriendRequestNote" /* 8198 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7543 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
-import UserStore from "UserStore" /* 1391 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7639 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -70,7 +70,7 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
         tmp25 = tmp35;
         tmp26 = obj2;
       }
-      const tmp25Result = tmp25(6733);
+      const tmp25Result = tmp25(6829);
       tmp25Result.closeContextMenu();
       const obj9 = AlertActionCreatorsDefault;
       obj9.show(tmp26);
@@ -147,7 +147,7 @@ function handleRelationshipAddError(error, SHOW_ALWAYS, userTag, type) {
             intl5 = tmp30(1114).intl;
             const tmp30Result2 = ContextMenuActionCreators;
             tmp30Result2.closeContextMenu();
-            const tmp8Result = tmp8(5734);
+            const tmp8Result = tmp8(5830);
             tmp8Result.show(obj);
           }
         }
@@ -303,7 +303,7 @@ let obj2 = {
     }
     obj = { location: _location, steamAccountId, relationshipType, type, accounts: ConnectedAccountsStore.getAccounts() };
     const tmp4Result = tmp4(obj);
-    const HTTP = type(1288).HTTP;
+    const HTTP = type(1289).HTTP;
     const request = { url: closure_9.USER_RELATIONSHIP(userId), body: obj2, context, oldFormErrors: true, rejectWithError: tmp7Result.rejectWithMigratedError() };
     const put = HTTP.put;
     obj2 = { type, from_friend_suggestion: fromFriendSuggestion, confirm_stranger_request: confirmStrangerRequest };
@@ -315,7 +315,7 @@ let obj2 = {
     }
     const merged = Object.assign(obj3);
     const merged1 = Object.assign(captchaPayload);
-    tmp7Result = tmp7(1288);
+    tmp7Result = tmp7(1289);
     const putResult = put(request);
     const nextPromise = putResult.then(() => {
       if (type === unpackModuleId.BLOCKED) {
@@ -406,8 +406,8 @@ let obj2 = {
     _require = arg2;
     let closure_1 = arg3;
     const HTTP = require("HTTPUtils").HTTP;
-    const del = HTTP.del;
     obj = { url: closure_9.USER_RELATIONSHIP(userId), context, oldFormErrors: true, rejectWithError: obj2.rejectWithMigratedError() };
+    const del = HTTP.del;
     obj2 = require("HTTPUtils");
     const delResult = del(obj);
     const nextPromise = delResult.then(() => {
@@ -420,8 +420,11 @@ let obj2 = {
       const announce = AccessibilityAnnouncer.announce;
       const intl = intl14.intl;
       announce(intl.string(intl14.t.n6Jo3E));
-      if (closure_1 != null) {
+      if (null != closure_1) {
         closure_1();
+      } else {
+        obj = SafetyToastsActionCreatorsDefault;
+        obj.showFailedToast();
       }
     });
   },
@@ -513,7 +516,7 @@ let obj2 = {
       announce(obj4.getSafetyToastTypeContent(SafetyToastType.IGNORE_SUCCESS, userId, channelId));
     });
     return nextPromise.catch(() => {
-      obj = channelId(dependencyMap[24]);
+      obj = channelId(dependencyMap[23]);
       obj.showFailedToast();
       const AccessibilityAnnouncer = userId(dependencyMap[21]).AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
@@ -543,7 +546,7 @@ let obj2 = {
       announce(obj4.getSafetyToastTypeContent(SafetyToastType.UNIGNORE_SUCCESS, userId, channelId));
     });
     return nextPromise.catch(() => {
-      obj = channelId(dependencyMap[24]);
+      obj = channelId(dependencyMap[23]);
       obj.showFailedToast();
       const AccessibilityAnnouncer = userId(dependencyMap[21]).AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;

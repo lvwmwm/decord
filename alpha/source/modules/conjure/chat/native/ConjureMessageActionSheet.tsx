@@ -1,17 +1,17 @@
-// Module ID: 19547
-// Function ID: 19548
+// Module ID: 19660
+// Function ID: 19661
 // Name: ConjureMessageActionSheet
-// Dependencies: [19, 21, 5879, 5736, 7768, 11057, 6018, 1114, 6036, 7776, 7778, 4434, 19548, 7008, 12477, 11142, 17565, 18276, 2]
+// Dependencies: [19, 21, 5975, 5832, 7866, 11171, 6114, 1114, 6132, 7874, 7876, 4497, 19661, 7104, 12591, 11256, 17680, 18391, 2]
 // Exports: openMessageAuthorProfile, showConjureMessageActions
 
-// Module 19547 (ConjureMessageActionSheet)
+// Module 19660 (ConjureMessageActionSheet)
 import intl7 from "intl" /* 1114 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6018 */;
-import CopyIcon from "CopyIcon" /* 6036 */;
-import ClipboardUtils from "ClipboardUtils" /* 7768 */;
-import conjureDeepLinks from "conjureDeepLinks" /* 11057 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5832 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import CopyIcon from "CopyIcon" /* 6132 */;
+import ClipboardUtils from "ClipboardUtils" /* 7866 */;
+import conjureDeepLinks from "conjureDeepLinks" /* 11171 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

@@ -1,20 +1,20 @@
-// Module ID: 19976
-// Function ID: 19977
+// Module ID: 20098
+// Function ID: 20099
 // Name: YouScreenContainer
-// Dependencies: [19, 17, 10520, 21, 5299, 575, 1636, 18630, 1502, 5448, 5256, 12368, 19977, 1362, 2]
+// Dependencies: [19, 17, 10631, 21, 5396, 575, 1637, 18745, 1503, 5545, 5353, 12482, 20099, 1363, 2]
 
-// Module 19976 (YouScreenContainer)
+// Module 20098 (YouScreenContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1636 */;
-import DeviceUtils from "DeviceUtils" /* 5256 */;
-import MainTabsConstants from "MainTabsConstants" /* 10520 */;
-import AppFrameContainerDefault from "AppFrameContainer" /* 12368 */;
-import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18630 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import DeviceUtils from "DeviceUtils" /* 5353 */;
+import MainTabsConstants from "MainTabsConstants" /* 10631 */;
+import AppFrameContainerDefault from "AppFrameContainer" /* 12482 */;
+import TabsPerformanceTracker from "TabsPerformanceTracker" /* 18745 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -40,8 +40,8 @@ const memoResult = react.memo(function YouScreenContainer(route) {
       initialTab = params.initialTab;
     }
   }
-  const width = tmp2(1502)().width;
-  const isChatBesideChannelList = tmp2(5448)().isChatBesideChannelList;
+  const width = tmp2(1503)().width;
+  const isChatBesideChannelList = tmp2(5545)().isChatBesideChannelList;
   const tmp4Result = DeviceUtils;
   if (tmp4Result.isDuo()) {
     const obj2 = { children: null };
@@ -67,12 +67,12 @@ const memoResult = react.memo(function YouScreenContainer(route) {
       tmp6Result2 = tmp6(tmp8, obj6);
     } else {
       const obj9 = { initialTab };
-      tmp6Result2 = tmp6(tmp2(19977), obj9);
+      tmp6Result2 = tmp6(tmp2(20099), obj9);
     }
     tmp6Result = tmp6(tmp8, obj5);
   } else {
     const obj10 = { initialTab };
-    tmp6Result = tmp6(tmp2(19977), obj10);
+    tmp6Result = tmp6(tmp2(20099), obj10);
   }
   return tmp6Result;
 });

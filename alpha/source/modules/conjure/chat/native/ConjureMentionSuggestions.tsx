@@ -1,17 +1,17 @@
-// Module ID: 19702
-// Function ID: 19703
+// Module ID: 19815
+// Function ID: 19816
 // Name: ConjureMentionSuggestions
-// Dependencies: [19, 21, 5299, 575, 7015, 1114, 4434, 6924, 1189, 5499, 11068, 2]
+// Dependencies: [19, 21, 5396, 575, 7111, 1114, 4497, 7020, 1189, 5596, 11182, 2]
 // Exports: default
 
-// Module 19702 (ConjureMentionSuggestions)
+// Module 19815 (ConjureMentionSuggestions)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import TableRowGroup3 from "TableRowGroup" /* 7015 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import TableRowGroup3 from "TableRowGroup" /* 7111 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -44,7 +44,7 @@ export default function ConjureMentionSuggestions(arg0) {
     const tmp13 = closure_4;
     if (found.length > 0) {
       let obj = {
-        title: intl.string(_modDef4434.Vb3sUg),
+        title: intl.string(_modDef4497.Vb3sUg),
         hasIcons: true,
         children: found.map((user) => {
               let Avatar;
@@ -60,7 +60,7 @@ export default function ConjureMentionSuggestions(arg0) {
                 }
               };
               const TableRow = require("TableRow").TableRow;
-              obj2 = { user: user.user, size: require("native").AvatarSizes.XSMALL, guildId: "backgroundColor" };
+              obj2 = { user: user.user, size: require("native").AvatarSizes.XSMALL, guildId: "t" };
               Avatar = require("native").Avatar;
               obj3 = require("UserUtils");
               return closure_1_3(TableRow, obj, user.user.id);
@@ -74,7 +74,7 @@ export default function ConjureMentionSuggestions(arg0) {
     let tmp7 = null;
     if (found1.length > 0) {
       let obj2 = {
-        title: intl2.string(_modDef4434.zA5KLM),
+        title: intl2.string(_modDef4497.zA5KLM),
         hasIcons: true,
         children: found1.map((file) => {
               let obj2;

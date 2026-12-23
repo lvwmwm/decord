@@ -1,30 +1,30 @@
-// Module ID: 13391
-// Function ID: 13392
+// Module ID: 13508
+// Function ID: 13509
 // Name: useActivityShelfItem
-// Dependencies: [5, 5150, 2152, 1071, 11087, 1382, 13392, 13393, 13394, 2125, 7980, 13395, 13396, 7740, 5221, 7734, 11077, 11103, 9994, 2]
+// Dependencies: [5, 5247, 2153, 1071, 11201, 1383, 13509, 13510, 13511, 2126, 8078, 13512, 13513, 7838, 5318, 7832, 11191, 11217, 10108, 2]
 // Exports: default, getStaffReleasePhase
 
-// Module 13391 (useActivityShelfItem)
+// Module 13508 (useActivityShelfItem)
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import Constants2 from "Constants" /* 2152 */;
-import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5221 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7734 */;
-import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7740 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7980 */;
-import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 9994 */;
-import getPlatformDefault from "getPlatform" /* 11087 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13392 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13394 */;
-import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 13395 */;
-import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 13396 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import Constants2 from "Constants" /* 2153 */;
+import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5318 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7832 */;
+import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7838 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 8078 */;
+import leaveEmbeddedActivity from "leaveEmbeddedActivity" /* 10108 */;
+import getPlatformDefault from "getPlatform" /* 11201 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13509 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13511 */;
+import useCurrentEmbeddedActivityDefault from "useCurrentEmbeddedActivity" /* 13512 */;
+import useCurrentEmbeddedApplicationDefault from "useCurrentEmbeddedApplication" /* 13513 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5150 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
 import size from "module_2" /* 2 */;
 
 let c2;
 
-const f107111 = (str) => str.toUpperCase();
+const f107636 = (str) => str.toUpperCase();
 function useActivityAction(applicationId) {
   let context;
   let fetchesApplication;
@@ -49,7 +49,7 @@ function useActivityAction(applicationId) {
     return START;
   } else {
     let JOIN;
-    const getEmbeddedActivityLocationChannelId = tmp6(5221).getEmbeddedActivityLocationChannelId;
+    const getEmbeddedActivityLocationChannelId = tmp6(5318).getEmbeddedActivityLocationChannelId;
     embeddedActivityLocationUtils;
     if (tmp4 != null) {
       const _location = tmp4.location;
@@ -316,7 +316,7 @@ export default function useActivityShelfItem(backgroundResolution) {
   const obj2 = { applicationId: application.id, size: num, names: assetNames, format: "webp" };
   const tmp8 = useEmbeddedActivityBackgroundDefault(obj2);
   if (null != activity.activity_preview_video_asset_id) {
-    tmp9 = tmp(13393)(application.id, activity.activity_preview_video_asset_id);
+    tmp9 = tmp(13510)(application.id, activity.activity_preview_video_asset_id);
   }
   let channel;
   const tmpResult = useEmbeddedAppsForChannelDefault;
@@ -339,7 +339,7 @@ export default function useActivityShelfItem(backgroundResolution) {
     let replaced;
     if (STAFF_RELEASE_PHASES.includes(str)) {
       const str4 = str.replace("_", " ");
-      replaced = str4.replace(/(^\w|\s\w)/g, f107111);
+      replaced = str4.replace(/(^\w|\s\w)/g, f107636);
     }
     tmp16 = replaced;
   } else {
@@ -349,7 +349,7 @@ export default function useActivityShelfItem(backgroundResolution) {
   if (tmp7) {
     NONE = tmp5.label_type;
   } else {
-    NONE = tmp4(2125).EmbeddedActivityLabelTypes.NONE;
+    NONE = tmp4(2126).EmbeddedActivityLabelTypes.NONE;
   }
   return obj5;
 };
@@ -366,7 +366,7 @@ export function getStaffReleasePhase(application, client_platform_config) {
   let replaced;
   if (STAFF_RELEASE_PHASES.includes(str)) {
     const str4 = str.replace("_", " ");
-    replaced = str4.replace(/(^\w|\s\w)/g, f107111);
+    replaced = str4.replace(/(^\w|\s\w)/g, f107636);
   }
   return replaced;
 }

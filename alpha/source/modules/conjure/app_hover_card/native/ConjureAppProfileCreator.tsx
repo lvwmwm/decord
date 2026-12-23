@@ -1,70 +1,164 @@
-// Module ID: 12756
-// Function ID: 12757
+// Module ID: 12871
+// Function ID: 12872
 // Name: ConjureAppProfileCreator
-// Dependencies: [19, 17, 21, 5299, 575, 5499, 1114, 4434, 5879, 1189, 5827, 2]
+// Dependencies: [19, 17, 5397, 5309, 21, 5396, 575, 504, 6710, 9562, 8643, 5596, 1114, 4497, 5975, 1189, 5923, 2]
 // Exports: default
 
-// Module 12756 (ConjureAppProfileCreator)
+// Module 12871 (ConjureAppProfileCreator)
 import nativeDefault from "native" /* 575 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5879 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import Fragment_mod from "Fragment" /* 21 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
-let c3;
+let c9;
 let closure_4;
 let hasOwnProperty;
-let metroRequire;
+let metroImportAll;
 let obj2;
 let obj3;
-({ Pressable: c3, View: closure_4 } = react_native);
-({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
+({ Pressable: closure_4, View: hasOwnProperty } = react_native);
+let Fragment = Fragment_mod;
+({ jsx: metroImportAll, jsxs: c9 } = Fragment);
 let createStyles = createStyles_mod;
 let obj = { footer: obj2, creator: obj3, text: { flexShrink: 1 } };
 obj2 = { marginTop: nativeDefault.space.PX_16, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE };
 createStyles = createStyles.createStyles;
 obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_12 };
-let closure_7 = createStyles(obj);
+let closure_10 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/native/ConjureAppProfileCreator.tsx");
 
 export default function ConjureAppProfileCreator(creator) {
   let ThorDA;
   let format;
-  let guildId;
   let intl;
-  let items;
-  let obj3;
-  let obj6;
+  let items3;
+  let obj12;
+  let obj13;
+  let obj5;
+  let roleStyle;
+  let showDivider;
+  let tmp18;
+  let tmp19;
+  let tmp23;
   creator = creator.creator;
-  ({ guildId, onClose: importDefault } = creator);
-  const tmp = closure_7();
-  let obj = creator(5499);
-  const name = obj.getName(creator);
-  const obj2 = { style: tmp.footer, children: closure_6(closure_3, obj3) };
-  obj3 = {
-    style: tmp.creator,
+  const guildId = creator.guildId;
+  ({ onClose: dependencyMap, showDivider } = creator);
+  if (showDivider === undefined) {
+    showDivider = true;
+  }
+  const tmp = creator;
+  let obj = creator(504);
+  const items = [AccessibilityStore];
+  const stateFromStores = obj.useStateFromStores(items, () => roleStyle.roleStyle);
+  const items1 = [GuildMemberStore];
+  const items2 = [guildId, creator.id];
+  const obj2 = creator(504);
+  const stateFromStores1 = obj2.useStateFromStores(items1, () => {
+    let member = null;
+    if (null != guildId) {
+      member = GuildMemberStore.getMember(tmp, creator.id);
+    }
+    return member;
+  }, items2);
+  let colorString;
+  if (stateFromStores1 != null) {
+    colorString = stateFromStores1.colorString;
+  }
+  if (colorString == null) {
+    colorString = null;
+  }
+  let colorStrings;
+  if (stateFromStores1 != null) {
+    colorStrings = stateFromStores1.colorStrings;
+  }
+  if (colorStrings == null) {
+    colorStrings = null;
+  }
+  const obj3 = { userId: creator.id, guildId };
+  const tmp8 = guildId(6710)(obj3);
+  const tmpResult = tmp(9562);
+  const displayNameStylesFont = tmpResult.useDisplayNameStylesFont({ displayNameStyles: tmp8 });
+  const tmpResult4 = tmp(8643);
+  const processColorStringsArray = tmpResult4.useProcessColorStringsArray(colorStrings);
+  const tmpResult5 = tmp(8643);
+  const isRoleStyleAndRoleColorsEligibleForERC = tmpResult5.useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
+  const tmp12 = closure_10();
+  let nick;
+  if (stateFromStores1 != null) {
+    nick = stateFromStores1.nick;
+  }
+  if (nick == null) {
+    const tmpResult6 = tmp(5596);
+    nick = tmpResult6.getName(creator);
+  }
+  let footer;
+  const tmp15 = closure_5;
+  if (showDivider) {
+    footer = tmp12.footer;
+  }
+  const obj4 = { style: footer, children: closure_9(tmp18, obj5) };
+  obj5 = {
+    style: tmp12.creator,
     accessibilityRole: "button",
-    accessibilityLabel: intl.formatToPlainString(_modDef4434.ThorDA, { name }),
+    accessibilityLabel: intl.formatToPlainString(guildId(4497).ThorDA, { name: nick }),
     onPress() {
-      importDefault();
+      dependencyMap();
       const obj = { userId: creator.id };
       showUserProfileActionSheetDefault(obj);
     },
-    children: items
+    children: items3
   };
-  intl = creator(1114).intl;
-  const obj4 = { user: creator, guildId, size: creator(1189).AvatarSizes.XSMALL, accessible: false };
-  const Avatar = creator(1189).Avatar;
-  items = [closure_5(Avatar, obj4), ];
-  const obj5 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, style: tmp.text, children: format(ThorDA, obj6) };
-  const Text = tmp2(5827).Text;
-  const intl2 = tmp2(1114).intl;
+  intl = tmp(1114).intl;
+  const obj6 = { user: creator, guildId: tmp19, size: tmp(1189).AvatarSizes.XSMALL, accessible: false };
+  const Avatar = tmp(1189).Avatar;
+  items3 = [closure_8(Avatar, obj6), ];
+  const obj7 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, style: tmp12.text, children: format(ThorDA, obj12) };
+  const Text = tmp(5923).Text;
+  const intl2 = tmp(1114).intl;
   format = intl2.format;
-  obj6 = { name: closure_5(creator(5827).Text, { variant: "body-sm/normal", color: "text-strong", children: name }, "name") };
-  ThorDA = _modDef4434.ThorDA;
-  items[1] = closure_5(Text, obj5);
-  return closure_5(closure_4, obj2);
+  let tmp14Result = "dot" === stateFromStores;
+  ThorDA = tmp7(4497).ThorDA;
+  const Fragment = react.Fragment;
+  tmp18 = closure_4;
+  tmp19 = guildId;
+  if (tmp14Result) {
+    tmp14Result = null != colorString;
+  }
+  if (tmp14Result) {
+    const obj8 = { color: colorString, colors: colorStrings, guildId, size: "small" };
+    const RoleDot = tmp(1189).RoleDot;
+    tmp14Result = tmp14(RoleDot, obj8);
+  }
+  const items4 = [tmp14Result, ];
+  let tmp21 = "username" === stateFromStores;
+  const Text2 = tmp(5923).Text;
+  if (tmp21) {
+    tmp21 = null != colorString;
+  }
+  if (tmp21) {
+    tmp21 = { color: colorString };
+    const obj9 = { color: colorString };
+  }
+  const items5 = [tmp21, ];
+  let tmp22 = null != displayNameStylesFont;
+  if (tmp22) {
+    tmp22 = { fontFamily: displayNameStylesFont };
+    const obj10 = { fontFamily: displayNameStylesFont };
+  }
+  const obj11 = { variant: "body-sm/normal", color: "text-strong", style: items5, gradientColors: tmp23, children: nick };
+  items5[1] = tmp22;
+  tmp23 = undefined;
+  if (isRoleStyleAndRoleColorsEligibleForERC) {
+    tmp23 = processColorStringsArray;
+  }
+  obj12 = { name: closure_9(Fragment, obj13, "name") };
+  obj13 = { children: items4 };
+  items4[1] = closure_8(Text2, obj11);
+  items3[1] = closure_8(Text, obj7);
+  return closure_8(tmp15, obj4);
 };

@@ -1,16 +1,19 @@
-// Module ID: 6100
-// Function ID: 6101
+// Module ID: 6196
+// Function ID: 6197
 // Name: OrderConstraintUtils
-// Dependencies: [6098, 6053, 1114, 3846, 2]
-// Exports: getBlockingConstraint, getOrderConstraintMessage
+// Dependencies: [6194, 6149, 6078, 1114, 3909, 2]
+// Exports: getBlockingConstraint, getOrderConstraintMessage, getPurchaseRestrictionConsentErrorCode, hasSubscriptionLineItem
 
-// Module 6100 (OrderConstraintUtils)
+// Module 6196 (OrderConstraintUtils)
 import intl10 from "intl" /* 1114 */;
-import _modDef3846 from "module_3846" /* 3846 */;
-import PaymentConstants from "PaymentConstants" /* 6053 */;
-import OrderConstants from "OrderConstants" /* 6098 */;
+import _modDef3909 from "module_3909" /* 3909 */;
+import BillingError from "BillingError" /* 6078 */;
+import OrderConstants from "OrderConstants" /* 6194 */;
+import PaymentConstants from "PaymentConstants" /* 6149 */;
 import size from "module_2" /* 2 */;
 
+let OrderStatus;
+let closure_4;
 function isSpendingLimitReasonCode(reason_code) {
   return set.has(reason_code);
 }
@@ -18,21 +21,43 @@ function isOrderDriftReasonCode(reason_code) {
   return reason_code === ConstraintReasonCode.ORDER_HYDRATION_DRIFT;
 }
 const ConstraintReasonCode = OrderConstants.ConstraintReasonCode;
-const OrderStatus = PaymentConstants.OrderStatus;
+({ ItemPurchaseType: closure_4, OrderStatus } = PaymentConstants);
 const items = [, ];
 ({ SPENDING_LIMIT_REACHED: arr[0], SPENDING_LIMIT_WILL_EXCEED: arr[1] } = ConstraintReasonCode);
 const set = new Set(items);
 const items1 = [ConstraintReasonCode.INSUFFICIENT_ORB_BALANCE];
 const set1 = new Set(items1);
-const items2 = [, ];
-({ DRAFT: arr3[0], SIGNING_FAILED: arr3[1] } = OrderStatus);
+const items2 = [BillingError.ErrorCodes.BILLING_PURCHASE_BLOCKED_LINK_FAMILY_CENTER, BillingError.ErrorCodes.BILLING_PURCHASE_BLOCKED_PARENT_CONSENT_REQUIRED, BillingError.ErrorCodes.BILLING_PURCHASE_BLOCKED_PARENT_CONSENT_REQUIRED_REGULATED, BillingError.ErrorCodes.BILLING_PURCHASE_BLOCKED_VERIFY_AGE, BillingError.ErrorCodes.BILLING_PURCHASE_BLOCKED_FAMILY_CENTER_UNAVAILABLE];
 const set2 = new Set(items2);
+const items3 = [, ];
+({ DRAFT: arr4[0], SIGNING_FAILED: arr4[1] } = OrderStatus);
+const set3 = new Set(items3);
 const result = size.fileFinishedImporting("modules/payments/OrderConstraintUtils.tsx");
 
 export { isSpendingLimitReasonCode };
 export { isOrderDriftReasonCode };
+export function hasSubscriptionLineItem(arr) {
+  let constants;
+  return arr.some((purchase_type) => purchase_type.purchase_type === constants.SUBSCRIPTION);
+}
+export function getPurchaseRestrictionConsentErrorCode(found) {
+  let billing_error_code = null;
+  if (null != found) {
+    billing_error_code = null;
+    if (found.reason_code === ConstraintReasonCode.PURCHASE_RESTRICTED) {
+      billing_error_code = null;
+      if (null != found.billing_error_code) {
+        billing_error_code = null;
+        if (set2.has(found.billing_error_code)) {
+          billing_error_code = found.billing_error_code;
+        }
+      }
+    }
+  }
+  return billing_error_code;
+}
 export function getBlockingConstraint(arg0, arg1) {
-  if (set2.has(arg0)) {
+  if (set3.has(arg0)) {
     let tmp2 = null;
     const iter = arg1[Symbol.iterator]();
     const nextResult = iter.next();
@@ -93,8 +118,8 @@ export function getOrderConstraintMessage(blockingConstraint, fallbackMessage) {
       } else if (ConstraintReasonCode.FRACTIONAL_PREMIUM_SUBSCRIPTION_GROUP_MEMBER === reason_code) {
         const intl3 = intl10.intl;
         const formatToPlainString = intl3.formatToPlainString;
-        const obj = { premiumGroupProductName: intl4.string(_modDef3846.aFBQ3d) };
-        const Mssjzg = _modDef3846.Mssjzg;
+        const obj = { premiumGroupProductName: intl4.string(_modDef3909.aFBQ3d) };
+        const Mssjzg = _modDef3909.Mssjzg;
         intl4 = intl10.intl;
         return formatToPlainString(Mssjzg, obj);
       } else if (ConstraintReasonCode.EMAIL_VERIFICATION_REQUIRED === reason_code) {

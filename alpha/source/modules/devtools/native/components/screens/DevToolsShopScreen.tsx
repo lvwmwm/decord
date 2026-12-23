@@ -1,26 +1,26 @@
-// Module ID: 18244
-// Function ID: 18245
+// Module ID: 18359
+// Function ID: 18360
 // Name: DevToolsShopScreen
-// Dependencies: [19, 17, 5830, 21, 5299, 575, 7420, 504, 18131, 5135, 5826, 7015, 6924, 7780, 18217, 7779, 2]
+// Dependencies: [19, 17, 5926, 21, 5396, 575, 7516, 504, 18246, 5232, 5922, 7111, 7020, 7878, 18332, 7877, 2]
 // Exports: default
 
-// Module 18244 (DevToolsShopScreen)
+// Module 18359 (DevToolsShopScreen)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import dismissible_content from "dismissible_content" /* 5135 */;
-import Stack_Stack from "Stack/Stack" /* 5826 */;
-import TableRow5 from "TableRow" /* 6924 */;
-import TableRowGroup2 from "TableRowGroup" /* 7015 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7420 */;
-import TableSwitchRow from "TableSwitchRow" /* 7779 */;
-import FormSwitch from "FormSwitch" /* 7780 */;
-import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 18131 */;
-import DevSettingsActions from "DevSettingsActions" /* 18217 */;
+import dismissible_content from "dismissible_content" /* 5232 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import TableRow5 from "TableRow" /* 7020 */;
+import TableRowGroup2 from "TableRowGroup" /* 7111 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7516 */;
+import TableSwitchRow from "TableSwitchRow" /* 7877 */;
+import FormSwitch from "FormSwitch" /* 7878 */;
+import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 18246 */;
+import DevSettingsActions from "DevSettingsActions" /* 18332 */;
 import react from "react" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5830 */;
+import DevSettingsStore from "DevSettingsStore" /* 5926 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

@@ -1,19 +1,19 @@
-// Module ID: 13445
-// Function ID: 13446
+// Module ID: 13562
+// Function ID: 13563
 // Name: ExpandableList
-// Dependencies: [32, 19, 17, 21, 5299, 5968, 1661, 5853, 6763, 6924, 1114, 5827, 2]
+// Dependencies: [32, 19, 17, 21, 5396, 6064, 1662, 5949, 6859, 7020, 1114, 5923, 2]
 // Exports: default
 
-// Module 13445 (ExpandableList)
+// Module 13562 (ExpandableList)
 import react_native from "react-native" /* 17 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import usePreviousDefault from "usePrevious" /* 5968 */;
-import timingPresets from "timingPresets" /* 6763 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import usePreviousDefault from "usePrevious" /* 6064 */;
+import timingPresets from "timingPresets" /* 6859 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -22,7 +22,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp4;
-const _modDef1661 = tmp4(1661);
+const _modDef1662 = tmp4(1662);
 let View = react_native.View;
 ({ jsx: metroRequire, jsxs: metroImportDefault, Fragment: metroImportAll } = Fragment);
 let closure_9 = createStyles.createStyles({ animatedListContainer: { overflow: "hidden" }, expandCTALabelContainer: { alignItems: "center" } });
@@ -51,7 +51,7 @@ export default function ExpandableList(onExpand) {
   let tmp21;
   let tmp22;
   let tmp23;
-  const f134480 = (fn, index) => {
+  const f135054 = (fn, index) => {
     const isLastRow = closure_1 && index === memo1.length - 1;
     return fn({ isLastRow });
   };
@@ -97,16 +97,16 @@ export default function ExpandableList(onExpand) {
   if (null == showsExpandCTAOverride) {
     showsExpandCTAOverride = items.length > bound;
   }
-  let obj2 = _mod1661;
+  let obj2 = _mod1662;
   sharedValue = obj2.useSharedValue(0);
-  const obj3 = _mod1661;
+  const obj3 = _mod1662;
   sharedValue1 = obj3.useSharedValue(0);
   const items3 = [closure_10, first, sharedValue, sharedValue1];
   let c0;
   let c1;
   let c2;
   [tmp13, tmp14, tmp15, tmp16] = items3;
-  const obj4 = _mod1661;
+  const obj4 = _mod1662;
   class ExpandableListTsx1 {
     constructor() {
       const tmp = c0;
@@ -135,8 +135,8 @@ export default function ExpandableList(onExpand) {
   const items6 = [items, bound];
   const memo1 = obj.useMemo(() => items.slice(bound, items.length), items6);
   const items7 = [closure_11, sharedValue, , , ];
-  const useAnimatedStyle = _mod1661.useAnimatedStyle;
-  _mod1661;
+  const useAnimatedStyle = _mod1662.useAnimatedStyle;
+  _mod1662;
   items7[2] = timing_timing.withTiming;
   items7[3] = derivedValue;
   items7[4] = timingPresets.timingStandard;
@@ -169,9 +169,9 @@ export default function ExpandableList(onExpand) {
     onLayout: function handleCollapsedListLayout(nativeEvent) {
       const result = sharedValue.set(nativeEvent.nativeEvent.layout.height);
     },
-    children: memo.map(f134480)
+    children: memo.map(f135054)
   };
-  View = _modDef1661.View;
+  View = _modDef1662.View;
   const tmp26 = metroImportAll;
   if (!showsExpandCTAOverride) {
     tmp29 = !first;
@@ -187,7 +187,7 @@ export default function ExpandableList(onExpand) {
         },
       accessibilityElementsHidden: !first,
       importantForAccessibility: "no-hide-descendants",
-      children: memo1.map(f134480)
+      children: memo1.map(f135054)
     };
     tmp27Result = tmp27(tmp28, obj7);
   }
@@ -196,7 +196,7 @@ export default function ExpandableList(onExpand) {
   if (showsExpandCTAOverride) {
     let stringResult;
     let stringResult1;
-    const TableRow = tmp10(6924).TableRow;
+    const TableRow = tmp10(7020).TableRow;
     if (first) {
       const intl2 = tmp10(1114).intl;
       stringResult = intl2.string(tmp10(1114).t.nPGLFQ);
@@ -218,7 +218,7 @@ export default function ExpandableList(onExpand) {
       end: true
     };
     obj10 = { style: tmp.expandCTALabelContainer, children: metroRequire(Text, obj12) };
-    Text = tmp10(5827).Text;
+    Text = tmp10(5923).Text;
     const intl3 = tmp10(1114).intl;
     if (first) {
       stringResult1 = intl3.string(tmp10(1114).t.nPGLFQ);

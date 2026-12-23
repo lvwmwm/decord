@@ -1,15 +1,15 @@
-// Module ID: 14177
-// Function ID: 14178
+// Module ID: 14294
+// Function ID: 14295
 // Name: ModalFloatingAction
-// Dependencies: [19, 17, 21, 5299, 1661, 5313, 1636, 5838, 5844, 5854, 671, 14178, 2]
+// Dependencies: [19, 17, 21, 5396, 1662, 5410, 1637, 5934, 5940, 5950, 671, 14295, 2]
 // Exports: ModalFloatingAction, ModalFloatingActionSpacer
 
-// Module 14177 (ModalFloatingAction)
-import spring_spring from "spring/spring" /* 5838 */;
+// Module 14294 (ModalFloatingAction)
+import spring_spring from "spring/spring" /* 5934 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -19,7 +19,7 @@ let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let tmp2;
-const springPresets = tmp2(5844);
+const springPresets = tmp2(5940);
 ({ StyleSheet: closure_4, View: hasOwnProperty } = react_native);
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 let closure_8 = createStyles.createStyles({ floating: { position: "absolute", bottom: 0, width: "100%", paddingHorizontal: 16 }, spacer: { height: 96 } });
@@ -42,15 +42,15 @@ export function ModalFloatingAction(isVisible) {
   let sharedValue;
   let tmp2 = closure_8();
   let num = 0;
-  const useSharedValue = isVisible(1661).useSharedValue;
-  isVisible(1661);
+  const useSharedValue = isVisible(1662).useSharedValue;
+  isVisible(1662);
   if (isVisible) {
     num = 1;
   }
   sharedValue = useSharedValue(num);
-  const enabled = react.useContext(tmp3(5313).AccessibilityPreferencesContext).reducedMotion.enabled;
+  const enabled = react.useContext(tmp3(5410).AccessibilityPreferencesContext).reducedMotion.enabled;
   let items = [isVisible, sharedValue];
-  const tmp8 = sharedValue(1636)();
+  const tmp8 = sharedValue(1637)();
   const effect = react.useEffect(() => {
     let num = 0;
     set = sharedValue.set;
@@ -62,9 +62,9 @@ export function ModalFloatingAction(isVisible) {
     const result = set(withSpring(num, springPresets.SUBTLE_SPRING, "animate-always"));
   }, items);
   let items1 = [closure_9, , , , ];
-  const useAnimatedStyle = tmp3(1661).useAnimatedStyle;
-  isVisible(1661);
-  items1[1] = isVisible(1661).interpolate;
+  const useAnimatedStyle = tmp3(1662).useAnimatedStyle;
+  isVisible(1662);
+  items1[1] = isVisible(1662).interpolate;
   items1[2] = sharedValue;
   items1[3] = floatingBackgroundColor;
   items1[4] = enabled;
@@ -98,13 +98,13 @@ export function ModalFloatingAction(isVisible) {
   let obj = { style: items3, pointerEvents: str, children: items5 };
   items3 = [animatedStyle, tmp2.floating, { paddingBottom: tmp8.bottom }];
   str = "none";
-  const View = tmp7(1661).View;
+  const View = tmp7(1662).View;
   const tmp17 = closure_7;
   if (isVisible) {
     str = "auto";
   }
   let obj2 = { colors: items4, locations: [0, 0.5], style: absoluteFill.absoluteFill };
-  const tmp7Result = sharedValue(5854);
+  const tmp7Result = sharedValue(5950);
   items4 = [, ];
   const obj3 = sharedValue(671)(floatingBackgroundColor);
   const alphaResult = obj3.alpha(0);
@@ -112,7 +112,7 @@ export function ModalFloatingAction(isVisible) {
   items4[1] = floatingBackgroundColor;
   items5 = [closure_6(tmp7Result, obj2), ];
   const obj4 = { variant: "primary" };
-  const ModalActionButton = tmp3(14178).ModalActionButton;
+  const ModalActionButton = tmp3(14295).ModalActionButton;
   const merged1 = Object.assign(merged);
   items5[1] = closure_6(ModalActionButton, obj4);
   return tmp17(View, obj);

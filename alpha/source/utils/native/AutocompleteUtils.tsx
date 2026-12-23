@@ -1,9 +1,9 @@
-// Module ID: 6698
-// Function ID: 6699
+// Module ID: 6794
+// Function ID: 6795
 // Name: utils/AutocompleteUtils
 // Dependencies: [1071, 1114, 2]
 
-// Module 6698 (utils/AutocompleteUtils)
+// Module 6794 (utils/AutocompleteUtils)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
@@ -14,13 +14,13 @@ const map = new Map(items);
 let obj = {
   MENTION_EVERYONE() {
     let intl;
-    const obj = { type: AutoCompleteResultTypes.GLOBAL, test: "everyone", text: "@everyone", description: intl.string(intl2.t["5atMLZ"]) };
+    const obj = { type: AutoCompleteResultTypes.GLOBAL, test: "everyone", text: "@everyone", notifiesChannel: true, description: intl.string(intl2.t["5atMLZ"]) };
     intl = intl2.intl;
     return obj;
   },
   MENTION_HERE() {
     let intl;
-    const obj = { type: AutoCompleteResultTypes.GLOBAL, test: "here", text: "@here", description: intl.string(intl2.t.iX9SFD) };
+    const obj = { type: AutoCompleteResultTypes.GLOBAL, test: "here", text: "@here", notifiesChannel: true, description: intl.string(intl2.t.iX9SFD) };
     intl = intl2.intl;
     return obj;
   },

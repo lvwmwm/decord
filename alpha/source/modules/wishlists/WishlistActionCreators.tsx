@@ -1,18 +1,18 @@
-// Module ID: 8877
-// Function ID: 8878
+// Module ID: 8991
+// Function ID: 8992
 // Name: WishlistActionCreators
-// Dependencies: [5, 7925, 1391, 2183, 7819, 8871, 1071, 1362, 1258, 572, 7823, 1288, 8876, 1245, 5980, 1259, 7935, 2]
+// Dependencies: [5, 8023, 1392, 2184, 7917, 8985, 1071, 1363, 1258, 572, 7921, 1289, 8990, 1245, 6076, 1259, 8033, 2]
 
-// Module 8877 (WishlistActionCreators)
+// Module 8991 (WishlistActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import utils_PlatformUtils from "utils/PlatformUtils" /* 1362 */;
-import WishlistRecord2 from "WishlistRecord" /* 8871 */;
+import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
+import WishlistRecord2 from "WishlistRecord" /* 8985 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import UserProfileStore from "UserProfileStore" /* 7925 */;
-import UserStore from "UserStore" /* 1391 */;
-import BillingInfoStore from "BillingInfoStore" /* 2183 */;
-import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7819 */;
+import UserProfileStore from "UserProfileStore" /* 8023 */;
+import UserStore from "UserStore" /* 1392 */;
+import BillingInfoStore from "BillingInfoStore" /* 2184 */;
+import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7917 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -23,8 +23,8 @@ let c10;
 let closure_12;
 let tmp;
 let unpackModuleId;
-const StorefrontUtils = tmp(7823);
-const f97027 = (id) => id.id;
+const StorefrontUtils = tmp(7921);
+const f97554 = (id) => id.id;
 function extraWishlistParams() {
   const obj = {};
   if (null != BillingInfoStore.ipCountryCode) {
@@ -52,7 +52,7 @@ function maybeDispatchAdditionalActions(wishlist_items) {
   const storefront_pricing = wishlist_items.storefront_pricing;
   if (null != storefront_pricing) {
     const obj2 = { type: "SKUS_PRICING_FETCH_SUCCESS", priceId: obj3, data: tmpResult.transformStorefrontPricesServer(storefront_pricing) };
-    obj3 = { type: "skus", skuIds: found.map(f97027) };
+    obj3 = { type: "skus", skuIds: found.map(f97554) };
     const dispatch = tmp3(572).dispatch;
     DispatcherDefault;
     tmpResult = StorefrontUtils;
@@ -679,7 +679,7 @@ let obj = {
         ({ storefront_pricing, skus: skus2 } = body);
         if (null != storefront_pricing) {
           const obj2 = { type: "SKUS_PRICING_FETCH_SUCCESS", priceId: obj3, data: obj4.transformStorefrontPricesServer(storefront_pricing) };
-          obj3 = { type: "skus", skuIds: skus2.map(f97027) };
+          obj3 = { type: "skus", skuIds: skus2.map(f97554) };
           const dispatch = tmp(closure_1_2[9]).dispatch;
           closure_1_1(closure_1_2[9]);
           obj4 = closure_1_0(closure_1_2[10]);

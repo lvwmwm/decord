@@ -1,18 +1,18 @@
-// Module ID: 12910
-// Function ID: 12911
+// Module ID: 13025
+// Function ID: 13026
 // Name: GuildAutomodActionCreators
-// Dependencies: [5, 5206, 5163, 5231, 1071, 12911, 1258, 11, 1288, 5687, 8506, 12904, 572, 2]
+// Dependencies: [5, 5303, 5260, 5328, 1071, 13026, 1258, 11, 1289, 5783, 8604, 13019, 572, 2]
 // Exports: clearMentionRaidDetected, createAutomodRule, deleteAutomodRule, executeAlertAction, fetchAutomodRules, removeMentionRaidRestrictionWithFeedback, updateAutomodRule, validateAutomodRule
 
-// Module 12910 (GuildAutomodActionCreators)
+// Module 13025 (GuildAutomodActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import DataUtils from "DataUtils" /* 12911 */;
+import DataUtils from "DataUtils" /* 13026 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildRoleStore from "GuildRoleStore" /* 5206 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import PermissionStore from "PermissionStore" /* 5231 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,11 +1,11 @@
-// Module ID: 8081
-// Function ID: 8082
+// Module ID: 8179
+// Function ID: 8180
 // Name: useStateChannelIsLive
-// Dependencies: [5155, 504, 2]
+// Dependencies: [5252, 504, 2]
 // Exports: default
 
-// Module 8081 (useStateChannelIsLive)
-import StageInstanceStore from "StageInstanceStore" /* 5155 */;
+// Module 8179 (useStateChannelIsLive)
+import StageInstanceStore from "StageInstanceStore" /* 5252 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

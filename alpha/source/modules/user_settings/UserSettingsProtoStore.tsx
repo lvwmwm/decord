@@ -21,7 +21,7 @@ let ProtoClass;
 
 let FrecencyUserSettings;
 let PreloadedUserSettings;
-const f84330 = (editInfo) => {
+const f84664 = (editInfo) => {
   if (null != editInfo.editInfo.timeout) {
     const _clearTimeout = clearTimeout;
     clearTimeout(editInfo.editInfo.timeout);
@@ -43,7 +43,7 @@ const f84330 = (editInfo) => {
 };
 function handleConnectionClosedOrResumed() {
   const values = Object.values(closure_7);
-  const item = values.forEach(f84330);
+  const item = values.forEach(f84664);
 }
 function handleUserSettingsProtoUpdate(settings) {
   settings = settings.settings;
@@ -207,16 +207,16 @@ class UserSettingsProtoStore extends PersistedStore {
       return num;
     }
   }
-  getDismissedGuildContent(c0) {
+  getDismissedGuildContent(arg0) {
     let tmp = null;
-    if (null != c0) {
+    if (null != arg0) {
       const self = this;
       const guilds = this.settings.guilds;
       let prop;
       if (guilds != null) {
         const guilds2 = guilds.guilds;
         if (guilds2 != null) {
-          if (guilds2[c0] != null) {
+          if (guilds2[arg0] != null) {
             prop = tmp3.dismissedGuildContent;
           }
         }
@@ -401,7 +401,7 @@ const obj3 = {
       }
     });
     const values2 = Object.values(closure_7);
-    const item1 = values2.forEach(f84330);
+    const item1 = values2.forEach(f84664);
   },
   CONNECTION_CLOSED: handleConnectionClosedOrResumed,
   CONNECTION_RESUMED: handleConnectionClosedOrResumed,
@@ -413,7 +413,7 @@ const obj3 = {
   },
   LOGOUT: function handleLogout() {
     const values = Object.values(closure_7);
-    const item = values.forEach(f84330);
+    const item = values.forEach(f84664);
     const values2 = Object.values(closure_7);
     const item1 = values2.forEach((ProtoClass) => {
       ProtoClass = ProtoClass.ProtoClass;

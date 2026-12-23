@@ -1,19 +1,19 @@
-// Module ID: 2150
-// Function ID: 2151
+// Module ID: 2151
+// Function ID: 2152
 // Name: ApplicationRecord
-// Dependencies: [1411, 2151, 1410, 2152, 1367, 1083, 2157, 1418, 2158, 11, 2159, 2]
+// Dependencies: [1412, 2152, 1411, 2153, 1368, 1083, 2158, 1419, 2159, 11, 2160, 2]
 // Exports: createExecutable
 
-// Module 2150 (ApplicationRecord)
+// Module 2151 (ApplicationRecord)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ApplicationConstants from "ApplicationConstants" /* 1367 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1418 */;
-import ApplicationOverlayMethodFlags from "ApplicationOverlayMethodFlags" /* 2158 */;
-import Record from "Record" /* 1411 */;
-import CompanyRecord from "CompanyRecord" /* 2151 */;
-import UserRecord from "UserRecord" /* 1410 */;
-import Constants from "Constants" /* 2152 */;
+import ApplicationConstants from "ApplicationConstants" /* 1368 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import ApplicationOverlayMethodFlags from "ApplicationOverlayMethodFlags" /* 2159 */;
+import Record from "Record" /* 1412 */;
+import CompanyRecord from "CompanyRecord" /* 2152 */;
+import UserRecord from "UserRecord" /* 1411 */;
+import Constants from "Constants" /* 2153 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

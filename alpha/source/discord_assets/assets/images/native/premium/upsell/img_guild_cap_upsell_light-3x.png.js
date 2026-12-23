@@ -1,8 +1,8 @@
-// Module ID: 10093
-// Function ID: 10094
+// Module ID: 10207
+// Function ID: 10208
 // Dependencies: [2]
 
-// Module 10093
+// Module 10207
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/upsell/img_guild_cap_upsell_light-3x.png.js");

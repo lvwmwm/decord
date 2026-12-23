@@ -1,34 +1,34 @@
-// Module ID: 16289
-// Function ID: 16290
+// Module ID: 16412
+// Function ID: 16413
 // Name: EditWishlistActionSheet
-// Dependencies: [5, 32, 19, 17, 5300, 8870, 8871, 1391, 7925, 8863, 7721, 21, 5299, 575, 1661, 5853, 1114, 504, 1636, 7734, 7761, 16108, 16259, 16192, 8877, 8978, 5308, 6018, 14233, 7091, 6928, 8173, 8859, 5827, 15315, 13929, 7063, 7015, 7779, 6043, 2]
+// Dependencies: [5, 32, 19, 17, 5397, 8984, 8985, 1392, 8023, 8977, 7817, 21, 5396, 575, 1662, 5949, 1114, 504, 1637, 7832, 7859, 16232, 16382, 16316, 8991, 9092, 5405, 6114, 14350, 7187, 7024, 8271, 8973, 5923, 15431, 14046, 7159, 7111, 7877, 6139, 2]
 // Exports: default
 
-// Module 16289 (EditWishlistActionSheet)
+// Module 16412 (EditWishlistActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
-import _mod1661 from "module_1661" /* 1661 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import DragHandle from "DragHandle" /* 6928 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7721 */;
-import Constants from "Constants" /* 8863 */;
-import WishlistRecord from "WishlistRecord" /* 8871 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8877 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8978 */;
-import WishlistItemCardDefault from "WishlistItemCard" /* 14233 */;
-import WishlistUtils from "WishlistUtils" /* 16192 */;
-import WishlistVisibility2 from "WishlistVisibility" /* 16259 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import DragHandle from "DragHandle" /* 7024 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7817 */;
+import Constants from "Constants" /* 8977 */;
+import WishlistRecord from "WishlistRecord" /* 8985 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8991 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9092 */;
+import WishlistItemCardDefault from "WishlistItemCard" /* 14350 */;
+import WishlistUtils from "WishlistUtils" /* 16316 */;
+import WishlistVisibility2 from "WishlistVisibility" /* 16382 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
-import WishlistStore from "WishlistStore" /* 8870 */;
-import UserStore from "UserStore" /* 1391 */;
-import UserProfileStore from "UserProfileStore" /* 7925 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import WishlistStore from "WishlistStore" /* 8984 */;
+import UserStore from "UserStore" /* 1392 */;
+import UserProfileStore from "UserProfileStore" /* 8023 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c2, c4, map;
@@ -71,7 +71,7 @@ obj6 = { position: "absolute", top: nativeDefault.space.PX_8, start: 0 };
 obj7 = { position: "absolute", top: nativeDefault.space.PX_8, end: nativeDefault.space.PX_8 };
 rect = { position: "absolute", top: nativeDefault.space.PX_8, right: nativeDefault.space.PX_8, zIndex: 1 };
 let closure_19 = createStyles(obj);
-const LinearTransition = _mod1661.LinearTransition;
+const LinearTransition = _mod1662.LinearTransition;
 const springifyResult = LinearTransition.springify();
 const massResult = springifyResult.mass(0.8);
 const dampingResult = massResult.damping(100);

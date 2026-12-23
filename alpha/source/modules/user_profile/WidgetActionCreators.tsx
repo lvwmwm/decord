@@ -1,14 +1,14 @@
-// Module ID: 10917
-// Function ID: 10918
+// Module ID: 11030
+// Function ID: 11031
 // Name: WidgetActionCreators
-// Dependencies: [5, 1391, 1071, 572, 1288, 7930, 1245, 2]
+// Dependencies: [5, 1392, 1071, 572, 1289, 8028, 1245, 2]
 
-// Module 10917 (WidgetActionCreators)
+// Module 11030 (WidgetActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let c6, c7, closure_4, currentUser;

@@ -1,32 +1,32 @@
-// Module ID: 9329
-// Function ID: 9330
+// Module ID: 9443
+// Function ID: 9444
 // Name: GuildSettingsStore
-// Dependencies: [5164, 9298, 5154, 5169, 8064, 1410, 5163, 1391, 1071, 9330, 8632, 11, 9331, 1288, 572, 9332, 5172, 9333, 2177, 9334, 504, 12, 510, 2]
+// Dependencies: [5261, 9412, 5251, 5266, 8162, 1411, 5260, 1392, 1071, 9444, 8730, 11, 9445, 1289, 572, 9446, 5269, 9447, 2178, 9448, 504, 12, 510, 2]
 
-// Module 9329 (GuildSettingsStore)
+// Module 9443 (GuildSettingsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import _modDef2177 from "module_2177" /* 2177 */;
-import ChannelRecord from "ChannelRecord" /* 5154 */;
-import PlainRecord from "PlainRecord" /* 5164 */;
-import GuildRecord from "GuildRecord" /* 5169 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5172 */;
-import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9330 */;
-import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9331 */;
-import GuildSettingsVanityURLActionCreators from "GuildSettingsVanityURLActionCreators" /* 9332 */;
-import getDefaultGuildSettingsSection from "getDefaultGuildSettingsSection" /* 9333 */;
-import GuildSettingsFetchActionCreators from "GuildSettingsFetchActionCreators" /* 9334 */;
-import GuildProfileStore from "GuildProfileStore" /* 9298 */;
-import InviteRecord from "InviteRecord" /* 8064 */;
-import UserRecord from "UserRecord" /* 1410 */;
-import GuildStore from "GuildStore" /* 5163 */;
-import UserStore from "UserStore" /* 1391 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import _modDef2178 from "module_2178" /* 2178 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
+import PlainRecord from "PlainRecord" /* 5261 */;
+import GuildRecord from "GuildRecord" /* 5266 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5269 */;
+import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9444 */;
+import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9445 */;
+import GuildSettingsVanityURLActionCreators from "GuildSettingsVanityURLActionCreators" /* 9446 */;
+import getDefaultGuildSettingsSection from "getDefaultGuildSettingsSection" /* 9447 */;
+import GuildSettingsFetchActionCreators from "GuildSettingsFetchActionCreators" /* 9448 */;
+import GuildProfileStore from "GuildProfileStore" /* 9412 */;
+import InviteRecord from "InviteRecord" /* 8162 */;
+import UserRecord from "UserRecord" /* 1411 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
-import PublicGuildsConstants from "PublicGuildsConstants" /* 8632 */;
+import PublicGuildsConstants from "PublicGuildsConstants" /* 8730 */;
 import size from "module_2" /* 2 */;
 
 let c11, c12, closure_56, closure_9, defaultGuildSettingsSection, map;
@@ -126,7 +126,7 @@ function _createInvite(code) {
   ({ uses: obj.uses, max_uses: obj.maxUses, max_age: obj.maxAge } = code);
   created_at = code.created_at;
   ({ flags: obj.flags, roles: obj.roles } = code);
-  tmp7 = _modDef2177;
+  tmp7 = _modDef2178;
   const tmp4 = new tmp(obj);
   return tmp4;
 }

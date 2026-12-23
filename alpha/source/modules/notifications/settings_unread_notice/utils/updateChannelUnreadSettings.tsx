@@ -1,17 +1,17 @@
-// Module ID: 12140
-// Function ID: 12141
+// Module ID: 12254
+// Function ID: 12255
 // Name: updateChannelUnreadSettings
-// Dependencies: [6167, 1071, 6168, 1081, 7688, 11310, 7683, 2]
+// Dependencies: [6263, 1071, 6264, 1081, 7784, 11424, 7779, 2]
 // Exports: default
 
-// Module 12140 (updateChannelUnreadSettings)
+// Module 12254 (updateChannelUnreadSettings)
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import ReadStateConstants from "ReadStateConstants" /* 6168 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7683 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7688 */;
-import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 11310 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6167 */;
+import ReadStateConstants from "ReadStateConstants" /* 6264 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7779 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7784 */;
+import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 11424 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticsObjects = Constants.AnalyticsObjects;

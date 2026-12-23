@@ -1,16 +1,16 @@
-// Module ID: 13276
-// Function ID: 13277
+// Module ID: 13393
+// Function ID: 13394
 // Name: useCanDM
-// Dependencies: [9899, 5232, 502, 5212, 5241, 5127, 504, 2]
+// Dependencies: [10013, 5329, 502, 5309, 5338, 5224, 504, 2]
 // Exports: canDm, default
 
-// Module 13276 (useCanDM)
-import UserSettings from "UserSettings" /* 5127 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9899 */;
-import LurkingStore from "LurkingStore" /* 5232 */;
+// Module 13393 (useCanDM)
+import UserSettings from "UserSettings" /* 5224 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 10013 */;
+import LurkingStore from "LurkingStore" /* 5329 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5212 */;
-import RelationshipStore from "RelationshipStore" /* 5241 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

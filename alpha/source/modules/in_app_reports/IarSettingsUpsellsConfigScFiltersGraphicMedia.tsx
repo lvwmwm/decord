@@ -1,13 +1,13 @@
-// Module ID: 8412
-// Function ID: 8413
+// Module ID: 8510
+// Function ID: 8511
 // Name: IarSettingsUpsellsConfigScFiltersGraphicMedia
-// Dependencies: [8413, 1198, 1114, 8394, 2]
+// Dependencies: [8511, 1198, 1114, 8492, 2]
 
-// Module 8412 (IarSettingsUpsellsConfigScFiltersGraphicMedia)
+// Module 8510 (IarSettingsUpsellsConfigScFiltersGraphicMedia)
 import intl2 from "intl" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import MenuTypes from "MenuTypes" /* 8394 */;
-import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8413 */;
+import MenuTypes from "MenuTypes" /* 8492 */;
+import SensitiveMediaGoreRedactionSettingsUtils from "SensitiveMediaGoreRedactionSettingsUtils" /* 8511 */;
 import size from "module_2" /* 2 */;
 
 let items;

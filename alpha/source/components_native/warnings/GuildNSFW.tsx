@@ -1,17 +1,17 @@
-// Module ID: 11992
-// Function ID: 11993
+// Module ID: 12106
+// Function ID: 12107
 // Name: GuildNSFW
-// Dependencies: [109, 19, 5163, 21, 504, 5970, 6702, 8107, 5964, 1114, 11993, 2]
+// Dependencies: [109, 19, 5260, 21, 504, 6066, 6798, 8205, 6060, 1114, 12107, 2]
 // Exports: default
 
-// Module 11992 (GuildNSFW)
+// Module 12106 (GuildNSFW)
 import Fragment from "Fragment" /* 21 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6702 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8107 */;
-import GatedContentDefault from "GatedContent" /* 11993 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6798 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8205 */;
+import GatedContentDefault from "GatedContent" /* 12107 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5163 */;
+import GuildStore from "GuildStore" /* 5260 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

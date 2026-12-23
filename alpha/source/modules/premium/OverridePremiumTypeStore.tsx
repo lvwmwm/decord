@@ -1,15 +1,15 @@
-// Module ID: 1392
-// Function ID: 1393
+// Module ID: 1393
+// Function ID: 1394
 // Name: OverridePremiumTypeStore
-// Dependencies: [502, 1393, 1397, 1407, 504, 572, 2]
+// Dependencies: [502, 1394, 1398, 1408, 504, 572, 2]
 
-// Module 1392 (OverridePremiumTypeStore)
+// Module 1393 (OverridePremiumTypeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PerksStateUtils from "PerksStateUtils" /* 1397 */;
-import UserStoreUtils from "UserStoreUtils" /* 1407 */;
+import PerksStateUtils from "PerksStateUtils" /* 1398 */;
+import UserStoreUtils from "UserStoreUtils" /* 1408 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PremiumConstants from "PremiumConstants" /* 1393 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 
 function setActualFromUser(user) {

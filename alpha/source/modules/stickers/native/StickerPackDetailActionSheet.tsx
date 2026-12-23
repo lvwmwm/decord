@@ -1,18 +1,18 @@
-// Module ID: 11552
-// Function ID: 11553
+// Module ID: 11666
+// Function ID: 11667
 // Name: StickerPackDetailActionSheet
-// Dependencies: [32, 19, 11420, 1071, 7721, 21, 5299, 1502, 1636, 12, 1259, 7720, 11553, 11557, 7725, 7063, 11558, 6933, 11323, 2]
+// Dependencies: [32, 19, 11534, 1071, 7817, 21, 5396, 1503, 1637, 12, 1259, 7816, 11667, 11671, 7821, 7159, 11672, 7029, 11437, 2]
 
-// Module 11552 (StickerPackDetailActionSheet)
+// Module 11666 (StickerPackDetailActionSheet)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7721 */;
-import StickerPickerListRowDefault from "StickerPickerListRow" /* 11558 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7817 */;
+import StickerPickerListRowDefault from "StickerPickerListRow" /* 11672 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import StickerPickerConstants from "StickerPickerConstants" /* 11420 */;
+import StickerPickerConstants from "StickerPickerConstants" /* 11534 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c10;

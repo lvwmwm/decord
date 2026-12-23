@@ -1,18 +1,18 @@
-// Module ID: 14997
-// Function ID: 14998
+// Module ID: 15114
+// Function ID: 15115
 // Name: IconActionButton
-// Dependencies: [19, 21, 5299, 575, 1382, 1189, 5848, 6933, 5827, 9179, 2]
+// Dependencies: [19, 21, 5396, 575, 1383, 1189, 5944, 7029, 5923, 9293, 2]
 // Exports: default
 
-// Module 14997 (IconActionButton)
+// Module 15114 (IconActionButton)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import useFontScale from "useFontScale" /* 5848 */;
-import shared_components_Badge from "shared_components/Badge" /* 9179 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import useFontScale from "useFontScale" /* 5944 */;
+import shared_components_Badge from "shared_components/Badge" /* 9293 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const shared_components_BadgeDefault = shared_components_Badge;
@@ -114,7 +114,7 @@ export default function IconActionButton(variant) {
   const obj = { ref, hitSlop, onPress, onLongPress, disabled, accessibilityRole: "button", accessibilityLabel, accessibilityActions, onAccessibilityAction, style: items, children: items1 };
   items = [tmp.actionIconButtonPressable, "outlined" === str ? tmp.outlined : tmp.filled, , , ];
   let roundButton;
-  const PressableOpacity = tmp2(6933).PressableOpacity;
+  const PressableOpacity = tmp2(7029).PressableOpacity;
   const tmp7 = hasOwnProperty;
   if (!tmp10Result) {
     roundButton = tmp.roundButton;
@@ -129,7 +129,7 @@ export default function IconActionButton(variant) {
   items1 = [React3(closure_7, { IconComponent, iconSize, color, source }), , , ];
   if (tmp10Result) {
     const obj2 = { variant: "body-sm/semibold", color: buttonTextColor, style: tmp.actionText, children: buttonText };
-    tmp10Result = tmp10(tmp2(5827).Text, obj2);
+    tmp10Result = tmp10(tmp2(5923).Text, obj2);
   }
   items1[1] = tmp10Result;
   let tmp10Result2 = null;

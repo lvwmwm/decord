@@ -1,13 +1,13 @@
-// Module ID: 13985
-// Function ID: 13986
+// Module ID: 14102
+// Function ID: 14103
 // Name: WelcomeScreenActionCreators
-// Dependencies: [5, 1071, 572, 1288, 2]
+// Dependencies: [5, 1071, 572, 1289, 2]
 // Exports: clearWelcomeScreenSettings, fetchWelcomeScreen, resetWelcomeScreen, saveWelcomeScreen, updateSettings, welcomeScreenViewed
 
-// Module 13985 (WelcomeScreenActionCreators)
+// Module 14102 (WelcomeScreenActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

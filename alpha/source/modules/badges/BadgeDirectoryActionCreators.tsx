@@ -1,13 +1,13 @@
-// Module ID: 8984
-// Function ID: 8985
+// Module ID: 9098
+// Function ID: 9099
 // Name: BadgeDirectoryActionCreators
-// Dependencies: [5, 1391, 1071, 572, 1288, 6063, 6068, 559, 1088, 1245, 2]
+// Dependencies: [5, 1392, 1071, 572, 1289, 6159, 6164, 559, 1088, 1245, 2]
 // Exports: ackBadge, fetchBadgeDirectory, fetchBadgeSummary, markBadgeDirectoryBadgeIndicatorSeen
 
-// Module 8984 (BadgeDirectoryActionCreators)
-import HTTPUtils from "HTTPUtils" /* 1288 */;
+// Module 9098 (BadgeDirectoryActionCreators)
+import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

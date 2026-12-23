@@ -1,15 +1,15 @@
-// Module ID: 18461
-// Function ID: 18462
+// Module ID: 18576
+// Function ID: 18577
 // Name: SponsoredContentPreferencesSetting
-// Dependencies: [1071, 12191, 1114, 2341, 14928, 18457, 18462, 2]
+// Dependencies: [1071, 12305, 1114, 2404, 15045, 18572, 18577, 2]
 
-// Module 18461 (SponsoredContentPreferencesSetting)
+// Module 18576 (SponsoredContentPreferencesSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef2341 from "module_2341" /* 2341 */;
-import QuestsIcon from "QuestsIcon" /* 14928 */;
-import AdTopicOptOutClientExperiment from "AdTopicOptOutClientExperiment" /* 18457 */;
-import SettingBuilders from "SettingBuilders" /* 12191 */;
+import _modDef2404 from "module_2404" /* 2404 */;
+import QuestsIcon from "QuestsIcon" /* 15045 */;
+import AdTopicOptOutClientExperiment from "AdTopicOptOutClientExperiment" /* 18572 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ const UserSettingsSections = Constants.UserSettingsSections;
 const obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef2341.XUj46U);
+    return intl.string(_modDef2404.XUj46U);
   },
   parent: null,
   IconComponent: QuestsIcon.QuestsIcon,

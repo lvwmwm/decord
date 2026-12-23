@@ -1,14 +1,14 @@
-// Module ID: 15076
-// Function ID: 15077
+// Module ID: 15193
+// Function ID: 15194
 // Name: MediaModalWebEmbed
-// Dependencies: [32, 19, 21, 15077, 15080, 9024, 1383, 2]
+// Dependencies: [32, 19, 21, 15194, 15197, 9138, 1384, 2]
 
-// Module 15076 (MediaModalWebEmbed)
+// Module 15193 (MediaModalWebEmbed)
 import Fragment from "Fragment" /* 21 */;
-import URLUtilsDefault from "URLUtils" /* 1383 */;
-import MediaModalWebViewBase from "MediaModalWebViewBase" /* 9024 */;
-import escapeDefault from "escape" /* 15077 */;
-import EmbedIFrameConfig from "EmbedIFrameConfig" /* 15080 */;
+import URLUtilsDefault from "URLUtils" /* 1384 */;
+import MediaModalWebViewBase from "MediaModalWebViewBase" /* 9138 */;
+import escapeDefault from "escape" /* 15194 */;
+import EmbedIFrameConfig from "EmbedIFrameConfig" /* 15197 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -28,7 +28,7 @@ function WebEmbed(onLoad) {
   onLoad = onLoad.onLoad;
   importDefault = undefined;
   ({ src, style, onError, onLoadStart, onToggleOverlay } = onLoad);
-  [first, importDefault] = react.useState(onLoad(9024).PlayerState.UNREADY);
+  [first, importDefault] = react.useState(onLoad(9138).PlayerState.UNREADY);
   const items = [onLoad];
   const callback = react.useCallback(() => {
     closure_1(MediaModalWebViewBase.PlayerState.PLAYING);
@@ -39,7 +39,7 @@ function WebEmbed(onLoad) {
   const callback1 = react.useCallback(() => {
 
   }, []);
-  const obj2 = { html: "\n<html>\n  <head>\n    <meta name=\"viewport\" content=\"initial-scale=1\">\n    <style>\n      * {\n        margin: 0;\n        padding: 0;\n        background-color: #000;\n      }\n      iframe {\n        width: 100%;\n        height: 100%;\n        border: 0;\n      }\n    </style>\n  </head>\n  <body>\n    <iframe src=\"" + tmp6 + "\" allow=\"autoplay\" sandbox=\"" + onLoad(15080).EMBED_IFRAME_SANDBOX + "\" scrolling=\"no\"></iframe>\n  </body>\n</html>\n", baseUrl: baseURL };
+  const obj2 = { html: "\n<html>\n  <head>\n    <meta name=\"viewport\" content=\"initial-scale=1\">\n    <style>\n      * {\n        margin: 0;\n        padding: 0;\n        background-color: #000;\n      }\n      iframe {\n        width: 100%;\n        height: 100%;\n        border: 0;\n      }\n    </style>\n  </head>\n  <body>\n    <iframe src=\"" + tmp6 + "\" allow=\"autoplay\" sandbox=\"" + onLoad(15197).EMBED_IFRAME_SANDBOX + "\" scrolling=\"no\"></iframe>\n  </body>\n</html>\n", baseUrl: baseURL };
   MediaModalWebViewBaseDefault;
   tmp6 = escapeDefault(src);
   return <tmp5 style={style} source={obj2} baseURL={baseURL} playerState={first} onDataReceived={callback1} onToggleOverlay={onToggleOverlay} onError={onError} onLoad={callback} onLoadStart={onLoadStart} />;

@@ -1,25 +1,25 @@
-// Module ID: 10643
-// Function ID: 10644
+// Module ID: 10756
+// Function ID: 10757
 // Name: NativeCheckoutStoreProvider
-// Dependencies: [5, 32, 19, 17, 6091, 1071, 6053, 1082, 21, 5299, 6786, 10211, 572, 6102, 6105, 6769, 1272, 1245, 5836, 10387, 1259, 10644, 2]
+// Dependencies: [5, 32, 19, 17, 6187, 1071, 6149, 1082, 21, 5396, 6882, 10325, 572, 6198, 6201, 6865, 1273, 1245, 5932, 10502, 1259, 10757, 2]
 // Exports: default
 
-// Module 10643 (NativeCheckoutStoreProvider)
+// Module 10756 (NativeCheckoutStoreProvider)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import v1 from "v1" /* 1272 */;
-import PaymentConstants from "PaymentConstants" /* 6053 */;
-import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10387 */;
-import OrderUtils from "OrderUtils" /* 10644 */;
+import v1 from "v1" /* 1273 */;
+import PaymentConstants from "PaymentConstants" /* 6149 */;
+import PaymentFlowStartedTriggerPoint from "PaymentFlowStartedTriggerPoint" /* 10502 */;
+import OrderUtils from "OrderUtils" /* 10757 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import NativeCheckoutStore from "NativeCheckoutStore" /* 6091 */;
-import createStyles from "createStyles" /* 5299 */;
+import NativeCheckoutStore from "NativeCheckoutStore" /* 6187 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c5, redux;
@@ -39,7 +39,7 @@ function NativeCheckoutStoreProvider(children) {
   ({ checkoutInitParameters: require, order } = children);
   ({ paymentGateway: dependencyMap, orderRequired: _asyncToGenerator, onOrderRetryCancellation: _slicedToArray, initialSubscriptionFacet: react, checkoutAnalyticsFields: View, analyticsInitialStep: closure_7 } = children);
   children = children.children;
-  const contextMetadata = order(6786)(() => {
+  const contextMetadata = order(6882)(() => {
     let id;
     if (order != null) {
       id = order.id;
@@ -54,7 +54,7 @@ function NativeCheckoutStoreProvider(children) {
     const obj4 = { loadId: id, startTime: Date.now() };
     return obj4;
   });
-  redux = order(6786)(() => {
+  redux = order(6882)(() => {
     const obj = { load_id: contextMetadata.loadId, payment_gateway };
     const merged = Object.assign(View);
     return obj;
@@ -63,7 +63,7 @@ function NativeCheckoutStoreProvider(children) {
     const obj = { order, checkoutInitParameters: require, contextMetadata, analyticsFields, paymentGateway, orderRequired: _asyncToGenerator, onOrderRetryCancellation: _slicedToArray, initialSubscriptionFacet: react };
     return metroImportDefault(obj);
   }), 1)[0];
-  const tmp2 = order(5836)(() => {
+  const tmp2 = order(5932)(() => {
     if (null != View) {
       let obj = PaymentFlowStartedTriggerPoint;
       const result = obj.trackPaymentFlowStartedAnalyticsAndCTP(analyticsFields);

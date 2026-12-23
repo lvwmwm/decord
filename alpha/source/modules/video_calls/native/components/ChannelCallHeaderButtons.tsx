@@ -1,22 +1,22 @@
-// Module ID: 14819
-// Function ID: 14820
+// Module ID: 14936
+// Function ID: 14937
 // Name: ChannelCallHeaderButtons
-// Dependencies: [19, 2139, 21, 504, 14710, 1114, 14820, 5654, 10004, 10005, 14821, 5871, 2]
+// Dependencies: [19, 2140, 21, 504, 14827, 1114, 14937, 5750, 10118, 10119, 14938, 5967, 2]
 // Exports: CameraButton, GridButton
 
-// Module 14819 (ChannelCallHeaderButtons)
+// Module 14936 (ChannelCallHeaderButtons)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1114 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5654 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5871 */;
-import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 10004 */;
-import useSelectedParticipantDefault from "useSelectedParticipant" /* 10005 */;
-import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 14710 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14820 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14821 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5750 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5967 */;
+import useIsPrivateAudioOnlyCallDefault from "useIsPrivateAudioOnlyCall" /* 10118 */;
+import useSelectedParticipantDefault from "useSelectedParticipant" /* 10119 */;
+import ChannelCallNavigatorIconDefault from "ChannelCallNavigatorIcon" /* 14827 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14937 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14938 */;
 import react from "react" /* 19 */;
-import MediaEngineStore from "MediaEngineStore" /* 2139 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

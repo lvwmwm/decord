@@ -1,10 +1,10 @@
-// Module ID: 21255
-// Function ID: 21256
+// Module ID: 21376
+// Function ID: 21377
 // Name: NotificationLoadMessagesExperiment
-// Dependencies: [1455, 2]
+// Dependencies: [1456, 2]
 
-// Module 21255 (NotificationLoadMessagesExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 21376 (NotificationLoadMessagesExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

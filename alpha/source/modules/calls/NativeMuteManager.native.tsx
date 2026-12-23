@@ -1,15 +1,15 @@
-// Module ID: 5653
-// Function ID: 5654
+// Module ID: 5749
+// Function ID: 5750
 // Name: NativeMuteManager
-// Dependencies: [5519, 2139, 3, 5147, 572, 5654, 2141, 2]
+// Dependencies: [5616, 2140, 3, 5244, 572, 5750, 2142, 2]
 
-// Module 5653 (NativeMuteManager)
+// Module 5749 (NativeMuteManager)
 import LoggerDefault from "Logger" /* 3 */;
-import inject from "inject" /* 2141 */;
-import Timers from "Timers" /* 5147 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5654 */;
-import AudioRouteStore from "AudioRouteStore" /* 5519 */;
-import MediaEngineStore from "MediaEngineStore" /* 2139 */;
+import inject from "inject" /* 2142 */;
+import Timers from "Timers" /* 5244 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5750 */;
+import AudioRouteStore from "AudioRouteStore" /* 5616 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

@@ -1,15 +1,15 @@
-// Module ID: 20382
-// Function ID: 20383
+// Module ID: 20501
+// Function ID: 20502
 // Name: useTapGestures
-// Dependencies: [19, 11996, 5738, 7091, 1714, 5853, 5838, 2]
+// Dependencies: [19, 12110, 5834, 7187, 1715, 5949, 5934, 2]
 // Exports: default
 
-// Module 20382 (useTapGestures)
-import _mod1714 from "module_1714" /* 1714 */;
-import HapticUtils from "HapticUtils" /* 5738 */;
-import spring_spring from "spring/spring" /* 5838 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7091 */;
+// Module 20501 (useTapGestures)
+import _mod1715 from "module_1715" /* 1715 */;
+import HapticUtils from "HapticUtils" /* 5834 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ export default function useTapGestures(onSingleTap) {
   let closure_3;
   let isFocusedVideoZoomed;
   let current = onSingleTap;
-  isFocusedVideoZoomed = react.useContext(isFocusedVideoZoomed(11996)).isFocusedVideoZoomed;
+  isFocusedVideoZoomed = react.useContext(isFocusedVideoZoomed(12110)).isFocusedVideoZoomed;
   dependencyMap = react.useRef(onSingleTap);
   const tmp = null != onSingleTap.onSingleTap;
   react = tmp;
@@ -113,7 +113,7 @@ export default function useTapGestures(onSingleTap) {
     const items2 = [closure_5, , ];
     const onStart = numberOfTapsResult.onTouchesDown(useTapGesturesTsx1).onStart;
     numberOfTapsResult.onTouchesDown(useTapGesturesTsx1);
-    items2[1] = _mod1714.scheduleOnRN;
+    items2[1] = _mod1715.scheduleOnRN;
     items2[2] = handleEvent;
     let c0;
     let c1;
@@ -126,7 +126,7 @@ export default function useTapGestures(onSingleTap) {
     useTapGesturesTsx2.__workletHash = 11156632838205;
     useTapGesturesTsx2.__initData = tmp9;
     const onStartResult = onStart(useTapGesturesTsx2);
-    const Gesture3 = tmp(7091).Gesture;
+    const Gesture3 = tmp(7187).Gesture;
     let tmp14 = tmp4;
     const enabled2 = Gesture3.Tap().enabled;
     Gesture3.Tap();
@@ -137,7 +137,7 @@ export default function useTapGestures(onSingleTap) {
     const items4 = [closure_6, , ];
     const onStart2 = enabled2Result.maxDistance(30).onStart;
     enabled2Result.maxDistance(30);
-    items4[1] = _mod1714.scheduleOnRN;
+    items4[1] = _mod1715.scheduleOnRN;
     items4[2] = handleEvent;
     c0 = undefined;
     c1 = undefined;
@@ -150,7 +150,7 @@ export default function useTapGestures(onSingleTap) {
     useTapGesturesTsx3.__workletHash = 9691651382035;
     useTapGesturesTsx3.__initData = tmp16;
     const onStart2Result = onStart2(useTapGesturesTsx3);
-    const Gesture4 = tmp(7091).Gesture;
+    const Gesture4 = tmp(7187).Gesture;
     const enabled3 = Gesture4.LongPress().enabled;
     Gesture4.LongPress();
     if (tmp4) {
@@ -192,7 +192,7 @@ export default function useTapGestures(onSingleTap) {
     const items10 = [closure_9, , , , ];
     const onStart3 = onFinalize(useTapGesturesTsx5).onStart;
     onFinalize(useTapGesturesTsx5);
-    items10[1] = _mod1714.scheduleOnRN;
+    items10[1] = _mod1715.scheduleOnRN;
     items10[2] = HapticUtils.triggerHapticFeedback;
     items10[3] = IMPACT_MEDIUM;
     items10[4] = handleEvent;

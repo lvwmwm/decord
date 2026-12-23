@@ -1,15 +1,15 @@
-// Module ID: 2152
-// Function ID: 2153
+// Module ID: 2153
+// Function ID: 2154
 // Name: Constants
-// Dependencies: [1071, 2125, 2153, 2154, 2155, 2, 2156]
+// Dependencies: [1071, 2126, 2154, 2155, 2156, 2, 2157]
 
-// Module 2152 (Constants)
+// Module 2153 (Constants)
 import Constants from "Constants" /* 1071 */;
-import Server from "Server" /* 2125 */;
-import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2153 */;
-import EmbeddedActivitySupportedPlatforms from "EmbeddedActivitySupportedPlatforms" /* 2154 */;
-import EmbeddedActivityFocusedLayout from "EmbeddedActivityFocusedLayout" /* 2155 */;
-import ActivityApplications from "ActivityApplications" /* 2156 */;
+import Server from "Server" /* 2126 */;
+import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2154 */;
+import EmbeddedActivitySupportedPlatforms from "EmbeddedActivitySupportedPlatforms" /* 2155 */;
+import EmbeddedActivityFocusedLayout from "EmbeddedActivityFocusedLayout" /* 2156 */;
+import ActivityApplications from "ActivityApplications" /* 2157 */;
 import size from "module_2" /* 2 */;
 
 let items3;

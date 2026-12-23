@@ -1,77 +1,73 @@
 // Module ID: 7447
 // Function ID: 7448
-// Dependencies: [19, 21, 1639, 7448, 1509, 7449, 6959, 7450]
+// Dependencies: [7400, 19, 7445]
+// Exports: useOnListLoad
 
 // Module 7447
-import Fragment from "Fragment" /* 21 */;
-import Link from "Link" /* 1509 */;
+import _slicedToArray2 from "_slicedToArray" /* 7445 */;
+import _slicedToArray from "_slicedToArray" /* 7400 */;
 import react from "react" /* 19 */;
 
-const jsx = Fragment.jsx;
+let isFirstLayoutComplete;
 
-export const Header = react.memo(function Header(navigation) {
-  let back;
-  let headerBackTitle;
-  let href;
-  let layout;
-  let num;
-  let options;
-  let progress;
-  let route;
-  let styleInterpolator;
-  let tmp9;
-  let tmpResult2;
-  ({ back, options, route } = navigation);
-  navigation = navigation.navigation;
-  let tmp = route;
-  ({ layout, progress, styleInterpolator } = navigation);
-  const obj = route(navigation[2]);
-  const safeAreaInsets = obj.useSafeAreaInsets();
-  if (undefined !== options.headerBackTitle) {
-    headerBackTitle = options.headerBackTitle;
-  } else if (back) {
-    headerBackTitle = back.title;
-  }
-  const items = [navigation, route.key];
-  const useCallback = react.useCallback;
-  const tmpResult = tmp(navigation[3]);
-  const callback = useCallback(tmpResult.throttle(() => {
-    const tmp = navigation.isFocused() && navigation.canGoBack();
-    if (tmp) {
-      const dispatch = obj.dispatch;
-      const obj2 = { source: route.key };
-      const StackActions = Link.StackActions;
-      const merged = Object.assign(StackActions.pop());
-      dispatch(obj2);
+let c3;
+let closure_4;
+let hasOwnProperty;
+let metroRequire;
+({ useEffect: c3, useMemo: closure_4, useRef: hasOwnProperty, useState: metroRequire } = react);
+function useOnLoad(arg0, arg1) {
+  let closure_0 = arg0;
+  let closure_1 = arg1;
+  let closure_2 = hasOwnProperty(false);
+  _false(() => {
+    isFirstLayoutComplete = isFirstLayoutComplete.getIsFirstLayoutComplete() && !ref.current;
+    if (isFirstLayoutComplete) {
+      ref.current = true;
+      f94626();
     }
-  }, 50), items);
-  const context = react.useContext(tmp(tmp2[5]).ModalPresentationContext);
-  if (undefined !== options.headerStatusBarHeight) {
-    num = options.headerStatusBarHeight;
-  } else {
-    num = 0;
-    if (!context) {
-      num = 0;
-      if (!tmp6) {
-        num = safeAreaInsets.top;
+  });
+}
+
+export const useOnListLoad = (getDataLength, arg1) => {
+  let closure_129_3;
+  let tmp3;
+  let closure_0 = getDataLength;
+  let closure_1 = arg1;
+  let tmp = hasOwnProperty;
+  let closure_2 = hasOwnProperty(Date.now());
+  [tmp3, closure_129_3] = _slicedToArray(metroRequire(false), 2);
+  const tmp2 = _slicedToArray(metroRequire(false), 2);
+  const dataLength = getDataLength.getDataLength();
+  let obj = _slicedToArray2;
+  const requestAnimationFrame = obj.useUnmountAwareAnimationFrame().requestAnimationFrame;
+  const items = [dataLength];
+  React3(() => {
+    closure_2.current = Date.now();
+  }, items);
+  if (typeof useOnLoad === "function") {
+    closure_0 = getDataLength;
+    const f94626 = () => {
+      const elapsedTimeInMs = Date.now() - ref.current;
+      const tmp = closure_4(() => {
+        elapsedTimeInMs.isFirstPaintOnUiComplete = true;
+        if (f94626 != null) {
+          const obj = { elapsedTimeInMs };
+          tmp(obj);
+        }
+        closure_2_3(true);
+      });
+    };
+    closure_2 = tmp(false);
+    _false(() => {
+      isFirstLayoutComplete = isFirstLayoutComplete.getIsFirstLayoutComplete() && !ref.current;
+      if (isFirstLayoutComplete) {
+        ref.current = true;
+        f94626();
       }
-    }
+    });
+    return { isLoaded: tmp3 };
+  } else {
+    throw new TypeError("Trying to call a non-function");
   }
-  let obj2 = { title: tmpResult2.getHeaderTitle(options, route.name), progress, layout, modal: context, headerBackTitle, headerStatusBarHeight: num, onGoBack: tmp9, backHref: href, styleInterpolator };
-  const HeaderSegment = tmp(tmp2[7]).HeaderSegment;
-  let merged = Object.assign(options);
-  const tmp7 = jsx;
-  tmpResult2 = tmp(navigation[6]);
-  if (undefined !== options.headerBackTitle) {
-    headerBackTitle = options.headerBackTitle;
-  }
-  tmp9 = undefined;
-  if (back) {
-    tmp9 = callback;
-  }
-  href = undefined;
-  if (back) {
-    href = back.href;
-  }
-  return tmp7(HeaderSegment, obj2);
-});
+};
+export { useOnLoad };

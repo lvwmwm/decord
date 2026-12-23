@@ -1,11 +1,11 @@
-// Module ID: 5501
-// Function ID: 5502
+// Module ID: 5598
+// Function ID: 5599
 // Name: OverlayV3Experiment
-// Dependencies: [1455, 2]
+// Dependencies: [1456, 2]
 // Exports: getOverlayChatConfig, getOverlayDefaultKeybind, getOverlayNativeWindowRenderingConfig, getOverlayStreamerModeConfig, trackOverlayInitializedExperiments, useOverlayChat, useOverlayStreamerMode
 
-// Module 5501 (OverlayV3Experiment)
-import ApexExperiment_mod from "ApexExperiment" /* 1455 */;
+// Module 5598 (OverlayV3Experiment)
+import ApexExperiment_mod from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

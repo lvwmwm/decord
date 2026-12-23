@@ -1,13 +1,13 @@
-// Module ID: 10978
-// Function ID: 10979
+// Module ID: 11092
+// Function ID: 11093
 // Name: schemas
-// Dependencies: [10979, 10977, 10976, 10969, 2]
+// Dependencies: [11093, 11091, 11090, 11083, 2]
 
-// Module 10978 (schemas)
-import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 10969 */;
-import ApplicationWidgetFieldPresentationType from "ApplicationWidgetFieldPresentationType" /* 10976 */;
-import ApplicationWidgetFieldValueType from "ApplicationWidgetFieldValueType" /* 10977 */;
-import z18 from "z" /* 10979 */;
+// Module 11092 (schemas)
+import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 11083 */;
+import ApplicationWidgetFieldPresentationType from "ApplicationWidgetFieldPresentationType" /* 11090 */;
+import ApplicationWidgetFieldValueType from "ApplicationWidgetFieldValueType" /* 11091 */;
+import z18 from "z" /* 11093 */;
 import size from "module_2" /* 2 */;
 
 let partialRecord;

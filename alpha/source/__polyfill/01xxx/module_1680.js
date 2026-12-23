@@ -1,25 +1,31 @@
 // Module ID: 1680
 // Function ID: 1681
-// Dependencies: [1681, 1675]
+// Dependencies: [1681, 1682, 1693, 1701, 1703, 1702]
 
 // Module 1680
-import FONT_WEIGHT_MAPPINGS from "FONT_WEIGHT_MAPPINGS" /* 1675 */;
 import _mod1681 from "module_1681" /* 1681 */;
+import _mod1682 from "module_1682" /* 1682 */;
+import processStyleValue from "processStyleValue" /* 1693 */;
+import registerComponentPropsBuilder from "registerComponentPropsBuilder" /* 1701 */;
+import propsBuilder from "propsBuilder" /* 1702 */;
+import createPropsBuilderDefault from "createPropsBuilder" /* 1703 */;
 
-const obj = { process: _mod1681.processColor };
-const size = { flex: true, flexBasis: true, flexDirection: true, justifyContent: true, alignItems: true, alignSelf: true, alignContent: true, flexGrow: true, flexShrink: true, flexWrap: true, gap: { process: _mod1681.processGap }, rowGap: true, columnGap: true, start: true, end: true, direction: true, height: true, width: true, maxHeight: true, maxWidth: true, minHeight: true, minWidth: true, margin: true, marginTop: true, marginRight: true, marginBottom: true, marginLeft: true, marginStart: true, marginEnd: true, marginBlock: { as: "marginVertical" }, marginBlockEnd: { as: "marginBottom" }, marginBlockStart: { as: "marginTop" }, marginInline: { as: "marginHorizontal" }, marginInlineEnd: { as: "marginRight" }, marginInlineStart: { as: "marginLeft" }, marginHorizontal: true, marginVertical: true, padding: true, paddingTop: true, paddingRight: true, paddingBottom: true, paddingLeft: true, paddingStart: true, paddingEnd: true, paddingBlock: { as: "paddingVertical" }, paddingBlockEnd: { as: "paddingBottom" }, paddingBlockStart: { as: "paddingTop" }, paddingInline: { as: "paddingHorizontal" }, paddingInlineEnd: { as: "paddingRight" }, paddingInlineStart: { as: "paddingLeft" }, paddingHorizontal: true, paddingVertical: true, top: true, left: true, bottom: true, right: true, inset: { process: _mod1681.processInset }, insetBlock: { process: _mod1681.processInsetBlock }, insetInline: { process: _mod1681.processInsetInline }, insetBlockStart: { as: "top" }, insetBlockEnd: { as: "bottom" }, insetInlineStart: { as: "left" }, insetInlineEnd: { as: "right" }, position: true, display: true, overflow: true, zIndex: true, aspectRatio: { process: _mod1681.processAspectRatio }, boxSizing: false, backgroundColor: obj, color: obj, textDecorationColor: obj, textShadowColor: obj, borderColor: obj, borderTopColor: obj, borderBlockStartColor: obj, borderRightColor: obj, borderEndColor: obj, borderBottomColor: obj, borderBlockEndColor: obj, borderLeftColor: obj, borderStartColor: obj, borderBlockColor: obj, outlineColor: obj, shadowColor: obj, overlayColor: FONT_WEIGHT_MAPPINGS.IS_ANDROID && obj, tintColor: obj, shadowOffset: !FONT_WEIGHT_MAPPINGS.IS_ANDROID, shadowOpacity: !FONT_WEIGHT_MAPPINGS.IS_ANDROID, shadowRadius: !FONT_WEIGHT_MAPPINGS.IS_ANDROID, elevation: FONT_WEIGHT_MAPPINGS.IS_ANDROID, textShadowOffset: true, textShadowRadius: true, boxShadow: { process: _mod1681.processBoxShadow }, borderRadius: true, borderTopLeftRadius: true, borderTopStartRadius: true, borderStartStartRadius: true, borderTopRightRadius: true, borderTopEndRadius: true, borderStartEndRadius: true, borderBottomLeftRadius: true, borderBottomStartRadius: true, borderEndStartRadius: true, borderBottomRightRadius: true, borderBottomEndRadius: true, borderEndEndRadius: true, borderWidth: true, borderTopWidth: true, borderStartWidth: true, borderBottomWidth: true, borderEndWidth: true, borderLeftWidth: true, borderRightWidth: true, borderCurve: false, borderStyle: true, outlineOffset: true, outlineStyle: true, outlineWidth: true, transformOrigin: { process: _mod1681.processTransformOrigin }, transform: { process: _mod1681.processTransform }, backfaceVisibility: true, opacity: true, mixBlendMode: true, backgroundImage: { process: _mod1681.processBackgroundImage }, experimental_backgroundImage: { process: _mod1681.processBackgroundImage }, experimental_backgroundPosition: false, backgroundPosition: false, experimental_backgroundSize: false, backgroundSize: false, experimental_backgroundRepeat: false, backgroundRepeat: false, fontFamily: true, fontSize: true, fontStyle: true, fontVariant: true, fontVariationSettings: false, fontWeight: { process: _mod1681.processFontWeight }, textAlign: true, textAlignVertical: true, verticalAlign: false, letterSpacing: true, lineHeight: true, textTransform: true, textDecorationLine: true, textDecorationStyle: true, userSelect: true, writingDirection: false, experimental_textWidthMode: false, includeFontPadding: true, resizeMode: true, objectFit: false, cursor: true, pointerEvents: true, filter: { process: _mod1681.processFilter }, isolation: true };
-({ process: _mod1681.processGap });
-({ process: _mod1681.processInset });
-({ process: _mod1681.processInsetBlock });
-({ process: _mod1681.processInsetInline });
-({ process: _mod1681.processAspectRatio });
-FONT_WEIGHT_MAPPINGS.IS_ANDROID && obj;
-({ process: _mod1681.processBoxShadow });
-({ process: _mod1681.processTransformOrigin });
-({ process: _mod1681.processTransform });
-({ process: _mod1681.processBackgroundImage });
-({ process: _mod1681.processBackgroundImage });
-({ process: _mod1681.processFontWeight });
-({ process: _mod1681.processFilter });
+for (const key10013 in _mod1681) {
+  exports[key10013] = _mod1681[key10013];
+  continue;
+}
+for (const key10017 in _mod1682) {
+  exports[key10017] = _mod1682[key10017];
+  continue;
+}
+for (const key10021 in processStyleValue) {
+  exports[key10021] = processStyleValue[key10021];
+  continue;
+}
+for (const key10025 in registerComponentPropsBuilder) {
+  exports[key10025] = registerComponentPropsBuilder[key10025];
+  continue;
+}
 
-export const STYLE_PROPERTIES_CONFIG = size;
+export const createPropsBuilder = createPropsBuilderDefault;
+export const stylePropsBuilder = propsBuilder.stylePropsBuilder;

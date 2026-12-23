@@ -1,18 +1,19 @@
-// Module ID: 21021
-// Function ID: 21022
+// Module ID: 21142
+// Function ID: 21143
 // Name: GameOrganizationChannelLinks
-// Dependencies: [19, 21, 5299, 5826, 575, 6926, 6871, 5827, 1114, 2708, 2]
+// Dependencies: [19, 21, 5396, 5922, 575, 7022, 6967, 5923, 1114, 2]
 // Exports: default
 
-// Module 21021 (GameOrganizationChannelLinks)
+// Module 21142 (GameOrganizationChannelLinks)
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5826 */;
-import Text_Text from "Text/Text" /* 5827 */;
-import TextControllerIcon2 from "TextControllerIcon" /* 6871 */;
-import Card_Card from "Card/Card" /* 6926 */;
+import intl2 from "intl" /* 1114 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import TextControllerIcon2 from "TextControllerIcon" /* 6967 */;
+import Card_Card from "Card/Card" /* 7022 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -20,10 +21,6 @@ let _require, id;
 
 let c3;
 let closure_4;
-let tmp2;
-let tmp5;
-const intl2 = tmp2(1114);
-const _modDef2708 = tmp5(2708);
 ({ jsx: c3, jsxs: closure_4 } = Fragment);
 let closure_5 = createStyles.createStyles({ linkText: { flex: 1 } });
 const result = size.fileFinishedImporting("modules/game_organizations/native/GameOrganizationChannelLinks.tsx");
@@ -52,8 +49,8 @@ export default function GameOrganizationChannelLinks(links) {
       const Text = Text_Text.Text;
       const tmp4 = React3;
       if (null != chatName) {
-        const obj3 = { variant: "body-sm/normal", color: "text-subtle", style: closure_0.linkText, children: intl.format(_modDef2708["zw+ian"], obj4) };
-        intl = intl2.intl;
+        const obj3 = { variant: "body-sm/normal", color: "text-subtle", style: closure_0.linkText, children: intl.format(intl2.t.enMskr, obj4) };
+        intl = tmp2(1114).intl;
         obj5 = obj3;
         obj4 = {
           channelName,

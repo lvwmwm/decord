@@ -1,17 +1,17 @@
-// Module ID: 16937
-// Function ID: 16938
+// Module ID: 17052
+// Function ID: 17053
 // Name: UserProfileEditableTileAvatarDecorationButton
-// Dependencies: [19, 17, 21, 1189, 575, 5299, 7734, 8795, 8975, 12168, 8786, 16931, 1114, 16932, 9644, 8913, 2]
+// Dependencies: [19, 17, 21, 1189, 575, 5396, 7832, 8905, 8903, 12282, 8890, 17046, 1114, 17047, 9758, 9027, 2]
 // Exports: default
 
-// Module 16937 (UserProfileEditableTileAvatarDecorationButton)
+// Module 17052 (UserProfileEditableTileAvatarDecorationButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8786 */;
+import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8890 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -59,7 +59,7 @@ export default function UserProfileEditableTileAvatarDecorationButton(user) {
   const product = useFetchCollectiblesProduct(skuId).product;
   const callback = userAvatarDecoration1.useCallback(() => {
     const obj = avatar_decorations_AvatarDecorationUtils;
-    const obj2 = { user, guildId, currentAvatarDecoration: closure_5 ? pendingAvatarDecoration : userAvatarDecoration1, analyticsLocations };
+    const obj2 = { user, guildId, currentAvatarDecoration: closure_5 ? pendingAvatarDecoration : userAvatarDecoration1, analyticsLocations, isUserProfileEditingRefresh: true };
     const result = obj.openAvatarDecorationActionSheet(obj2);
   }, items);
   const obj5 = { onPress: callback, disabled, accessibilityLabel: intl.string(user(analyticsLocations[12]).t["7v0T9P"]), accessibilityValue: getAvatarDecorationAccessibleValue(obj6), children: items1 };

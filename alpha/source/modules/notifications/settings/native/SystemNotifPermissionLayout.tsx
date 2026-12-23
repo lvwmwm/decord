@@ -1,24 +1,24 @@
-// Module ID: 18527
-// Function ID: 18528
+// Module ID: 18642
+// Function ID: 18643
 // Name: SystemNotifPermissionLayout
-// Dependencies: [5, 32, 19, 13709, 18528, 1071, 6649, 13714, 21, 3330, 5299, 575, 13723, 17987, 504, 1382, 1259, 13715, 13713, 5826, 6926, 11233, 5827, 1114, 5841, 18531, 6663, 13716, 18532, 2]
+// Dependencies: [5, 32, 19, 13826, 18643, 1071, 6745, 13831, 21, 3393, 5396, 575, 13840, 18102, 504, 1383, 1259, 13832, 13830, 5922, 7022, 11347, 5923, 1114, 5937, 18646, 6759, 13833, 18647, 2]
 // Exports: default
 
-// Module 18527 (SystemNotifPermissionLayout)
+// Module 18642 (SystemNotifPermissionLayout)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import _modDef3330 from "module_3330" /* 3330 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6649 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13715 */;
+import _modDef3393 from "module_3393" /* 3393 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6745 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13832 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13709 */;
-import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 18528 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13826 */;
+import DeclarativeSystemNotifPermissionStore from "DeclarativeSystemNotifPermissionStore" /* 18643 */;
 import Constants from "Constants" /* 1071 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13714 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13831 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,7 +37,7 @@ let obj6;
 let size;
 let tmp;
 let unpackModuleId;
-const react_nativeDefault = tmp(13713);
+const react_nativeDefault = tmp(13830);
 function SystemNotifPermissionHeader() {
   let BellSlashIcon;
   let Button;
@@ -162,8 +162,8 @@ function SystemNotifPermissionHeader() {
 let closure_10 = NativePermissionConstants.NotificationAuthorizationStatus;
 ({ EventActionLocation: unpackModuleId, EventActionType: closure_12, NotificationNudgeAnalyticsAction: map1, NotificationNudgeSurface: closure_14 } = NotificationPermissionConstants);
 ({ jsx: closure_15, jsxs: closure_16 } = Fragment);
-let obj = { "111_realtime": _modDef3330.dF4FmA, "222_social": _modDef3330.tgF0IR, "333_server": _modDef3330.rwJXCw, "444_other": _modDef3330["8gfmjs"] };
-let obj2 = { "111_realtime": _modDef3330.CPpRtR, "222_social": _modDef3330.UbGSlJ, "333_server": _modDef3330.Jweb0a, "444_other": _modDef3330.XJ1gEw };
+let obj = { "111_realtime": _modDef3393.dF4FmA, "222_social": _modDef3393.tgF0IR, "333_server": _modDef3393.rwJXCw, "444_other": _modDef3393["8gfmjs"] };
+let obj2 = { "111_realtime": _modDef3393.CPpRtR, "222_social": _modDef3393.UbGSlJ, "333_server": _modDef3393.Jweb0a, "444_other": _modDef3393.XJ1gEw };
 const redux = react.createContext(undefined);
 let createStyles = createStyles_mod;
 let obj3 = { container: obj4, card: obj5, iconCircle: size, centeredText: { textAlign: "center" }, button: obj6 };

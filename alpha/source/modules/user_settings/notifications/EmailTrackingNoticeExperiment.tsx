@@ -1,10 +1,10 @@
-// Module ID: 18000
-// Function ID: 18001
+// Module ID: 18115
+// Function ID: 18116
 // Name: EmailTrackingNoticeExperiment
-// Dependencies: [1455, 2]
+// Dependencies: [1456, 2]
 
-// Module 18000 (EmailTrackingNoticeExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 18115 (EmailTrackingNoticeExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

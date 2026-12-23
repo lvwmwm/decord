@@ -1,12 +1,12 @@
-// Module ID: 10021
-// Function ID: 10022
+// Module ID: 10135
+// Function ID: 10136
 // Name: useChatBottomManagerUIStore
-// Dependencies: [510, 560, 5893, 2]
+// Dependencies: [510, 560, 5989, 2]
 // Exports: updateChatInputContainerHeight, updateIsAtBottom, updateShouldShowJumpToPresentButton, updateShowingAutoComplete, updateSmallSuggestionBarHeight, useBestActiveChatInputContainerHeight, useChatInputContainerHeight, useChatIsAtBottom, useChatShowingAutoComplete, useSmallSuggestionBarHeight
 
-// Module 10021 (useChatBottomManagerUIStore)
+// Module 10135 (useChatBottomManagerUIStore)
 import Storage3 from "Storage" /* 510 */;
-import ChatInputUtils from "ChatInputUtils" /* 5893 */;
+import ChatInputUtils from "ChatInputUtils" /* 5989 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

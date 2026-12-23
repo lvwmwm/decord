@@ -1,11 +1,11 @@
-// Module ID: 19398
-// Function ID: 19399
+// Module ID: 19516
+// Function ID: 19517
 // Name: conjureExternalConnectionRequests
-// Dependencies: [5, 11051, 19397, 2]
+// Dependencies: [5, 11165, 19515, 2]
 // Exports: requestExternalAuthorizeUrl
 
-// Module 19398 (conjureExternalConnectionRequests)
-import conjureWorkerFetch from "conjureWorkerFetch" /* 11051 */;
+// Module 19516 (conjureExternalConnectionRequests)
+import conjureWorkerFetch from "conjureWorkerFetch" /* 11165 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -18,7 +18,7 @@ let value = function _requestExternalAuthorizeUrl() {
     let c8 = 0;
     let c6 = 0;
     return (async (arg0, value) => {
-      let obj14;
+      let obj17;
       let obj5;
       let obj8;
       if (c8 === 2) {
@@ -55,8 +55,8 @@ let value = function _requestExternalAuthorizeUrl() {
               c7 = 2;
               c8 = 1;
               obj5 = { connection_type };
-              const obj6 = { value: obj14.fetchConjureWorker(closure_0, "/agent/external-auth/authorize-url", obj4), done: false };
-              obj14 = conjureWorkerFetch;
+              const obj6 = { value: obj17.fetchConjureWorker(closure_0, "/agent/external-auth/authorize-url", obj4), done: false };
+              obj17 = conjureWorkerFetch;
               return obj6;
             }
           } else if (1 === c7) {
@@ -131,7 +131,7 @@ let value = function _requestExternalAuthorizeUrl() {
               if (typeof url === "string") {
                 if (url.startsWith("https://")) {
                   value = { type: "url", url };
-                  const obj16 = { type: "url", url };
+                  const obj15 = { type: "url", url };
                 }
                 c8 = 3;
                 return { value, done: true };
@@ -143,10 +143,10 @@ let value = function _requestExternalAuthorizeUrl() {
             obj8 = closure_133_0(closure_133_1[2]);
             return { value: obj18, done: true };
           }
-        } catch (tmp30) {
+        } catch (tmp26) {
           if (0 === c6) {
             c8 = 3;
-            throw tmp30;
+            throw tmp26;
           } else if (1 === c6) {
             c7 = 1;
           } else if (2 === c6) {

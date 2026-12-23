@@ -1,21 +1,21 @@
-// Module ID: 16146
-// Function ID: 16147
+// Module ID: 16270
+// Function ID: 16271
 // Name: getActivityHeader
-// Dependencies: [1071, 16147, 16148, 5689, 1114, 16150, 16151, 10728, 2]
+// Dependencies: [1071, 16271, 16272, 5785, 1114, 16274, 16275, 10841, 2]
 // Exports: default
 
-// Module 16146 (getActivityHeader)
+// Module 16270 (getActivityHeader)
 import Constants from "Constants" /* 1071 */;
-import ActivityTypes from "ActivityTypes" /* 5689 */;
-import parseProviderRouteHeadlessSessionIdDefault from "parseProviderRouteHeadlessSessionId" /* 16147 */;
-import getActivityPlatformDefault from "getActivityPlatform" /* 16148 */;
-import isOnMetaHorizonDefault from "isOnMetaHorizon" /* 16150 */;
-import getActivityPlatformDisplayNameDefault from "getActivityPlatformDisplayName" /* 16151 */;
+import ActivityTypes from "ActivityTypes" /* 5785 */;
+import parseProviderRouteHeadlessSessionIdDefault from "parseProviderRouteHeadlessSessionId" /* 16271 */;
+import getActivityPlatformDefault from "getActivityPlatform" /* 16272 */;
+import isOnMetaHorizonDefault from "isOnMetaHorizon" /* 16274 */;
+import getActivityPlatformDisplayNameDefault from "getActivityPlatformDisplayName" /* 16275 */;
 import size from "module_2" /* 2 */;
 
 let tmp5;
 const intl23 = tmp5(1114);
-const StageChannelRichPresenceUtils = tmp5(10728);
+const StageChannelRichPresenceUtils = tmp5(10841);
 const PlatformTypes = Constants.PlatformTypes;
 const result = size.fileFinishedImporting("modules/user_profile/utils/getActivityHeader.tsx");
 

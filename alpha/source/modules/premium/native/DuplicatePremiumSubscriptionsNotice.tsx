@@ -1,16 +1,16 @@
-// Module ID: 14437
-// Function ID: 14438
+// Module ID: 14554
+// Function ID: 14555
 // Name: DuplicatePremiumSubscriptionsNotice
-// Dependencies: [5, 19, 10426, 1071, 21, 10342, 6015, 2182, 7734, 7761, 14438, 14439, 504, 10425, 14440, 8170, 1114, 2197, 1362, 2]
+// Dependencies: [5, 19, 10540, 1071, 21, 10457, 6111, 2183, 7832, 7859, 14555, 14556, 504, 10539, 14557, 8268, 1114, 2198, 1363, 2]
 // Exports: default
 
-// Module 14437 (DuplicatePremiumSubscriptionsNotice)
+// Module 14554 (DuplicatePremiumSubscriptionsNotice)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import DuplicatePremiumSubscriptionsUtils from "DuplicatePremiumSubscriptionsUtils" /* 14439 */;
+import DuplicatePremiumSubscriptionsUtils from "DuplicatePremiumSubscriptionsUtils" /* 14556 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ApplePurchasesStore from "ApplePurchasesStore" /* 10426 */;
+import ApplePurchasesStore from "ApplePurchasesStore" /* 10540 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

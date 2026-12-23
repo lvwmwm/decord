@@ -1,10 +1,10 @@
-// Module ID: 15686
-// Function ID: 15687
+// Module ID: 15803
+// Function ID: 15804
 // Name: MobileShareSheetAttachmentEditingExperiment
-// Dependencies: [1455, 2]
+// Dependencies: [1456, 2]
 
-// Module 15686 (MobileShareSheetAttachmentEditingExperiment)
-import ApexExperiment from "ApexExperiment" /* 1455 */;
+// Module 15803 (MobileShareSheetAttachmentEditingExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-12-mobile-share-sheet-attachment-editing", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

@@ -1,19 +1,19 @@
-// Module ID: 8093
-// Function ID: 8094
+// Module ID: 8191
+// Function ID: 8192
 // Name: CallActionCreators
-// Dependencies: [5151, 5241, 1391, 1071, 6141, 1288, 1259, 5734, 1114, 8094, 8101, 572, 2]
+// Dependencies: [5248, 5338, 1392, 1071, 6237, 1289, 1259, 5830, 1114, 8192, 8199, 572, 2]
 
-// Module 8093 (CallActionCreators)
+// Module 8191 (CallActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl5 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import HTTPUtils from "HTTPUtils" /* 1288 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5734 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6141 */;
-import useCanRing from "useCanRing" /* 8101 */;
-import ChannelStore from "ChannelStore" /* 5151 */;
-import RelationshipStore_mod from "RelationshipStore" /* 5241 */;
-import UserStore_mod from "UserStore" /* 1391 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6237 */;
+import useCanRing from "useCanRing" /* 8199 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import RelationshipStore_mod from "RelationshipStore" /* 5338 */;
+import UserStore_mod from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -109,7 +109,7 @@ let obj = {
       const result = obj5.canRingUsersInChannel(channel);
       const tmp8 = require;
       if (result) {
-        const HTTP = tmp8(1288).HTTP;
+        const HTTP = tmp8(1289).HTTP;
         const request = { url: metroRequire.CALL_RING(channelId), body: obj2, oldFormErrors: true, rejectWithError: true };
         const post = HTTP.post;
         obj2 = { recipients: items, analytics_location: gdm_invite };

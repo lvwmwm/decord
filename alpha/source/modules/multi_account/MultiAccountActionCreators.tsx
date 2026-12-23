@@ -1,18 +1,18 @@
-// Module ID: 13721
-// Function ID: 13722
+// Module ID: 13838
+// Function ID: 13839
 // Name: MultiAccountActionCreators
-// Dependencies: [5, 502, 5203, 13717, 1071, 3, 1098, 572, 1288, 1259, 5976, 2]
+// Dependencies: [5, 502, 5300, 13834, 1071, 3, 1098, 572, 1289, 1259, 6072, 2]
 // Exports: invalidatePushSyncTokens, moveAccount, removeAccount, reportAccountSwitchTimeout, switchAccount, updatePushSyncToken, validateMultiAccountTokens
 
-// Module 13721 (MultiAccountActionCreators)
+// Module 13838 (MultiAccountActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import TokenManagerAll from "TokenManager" /* 1098 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5203 */;
-import MultiAccountStore from "MultiAccountStore" /* 13717 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import MultiAccountStore from "MultiAccountStore" /* 13834 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -167,7 +167,7 @@ export function switchAccount(id, switchSynchronously, CHOOSE_ACCOUNT) {
       tmp4 = null;
     }
     dispatch(obj5);
-    const tmp5Result = tmp5(5976);
+    const tmp5Result = tmp5(6072);
     resolved = tmp5Result.switchAccountToken(token, switchSynchronously);
   }
   return resolved;

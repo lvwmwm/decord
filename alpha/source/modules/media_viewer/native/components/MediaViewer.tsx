@@ -1,26 +1,26 @@
-// Module ID: 15086
-// Function ID: 15087
+// Module ID: 15203
+// Function ID: 15204
 // Name: MediaViewer
-// Dependencies: [32, 19, 17, 21, 1382, 8990, 7734, 7761, 9021, 15087, 1661, 15071, 9056, 15089, 5821, 5853, 1714, 10017, 15090, 10019, 2]
+// Dependencies: [32, 19, 17, 21, 1383, 9104, 7832, 7859, 9135, 15204, 1662, 15188, 9170, 15206, 5917, 5949, 1715, 10131, 15207, 10133, 2]
 
-// Module 15086 (MediaViewer)
-import _mod1661 from "module_1661" /* 1661 */;
-import _mod1714 from "module_1714" /* 1714 */;
-import useBackPressHandlerDefault from "useBackPressHandler" /* 5821 */;
-import timing_timing from "timing/timing" /* 5853 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7734 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
-import useVideoControls from "useVideoControls" /* 8990 */;
-import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 9021 */;
-import DeviceOrientation from "DeviceOrientation" /* 9056 */;
-import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 15071 */;
-import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 15087 */;
-import useMediaViewerPanGesture from "useMediaViewerPanGesture" /* 15089 */;
+// Module 15203 (MediaViewer)
+import _mod1662 from "module_1662" /* 1662 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import useBackPressHandlerDefault from "useBackPressHandler" /* 5917 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7832 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import useVideoControls from "useVideoControls" /* 9104 */;
+import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 9135 */;
+import DeviceOrientation from "DeviceOrientation" /* 9170 */;
+import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 15188 */;
+import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 15204 */;
+import useMediaViewerPanGesture from "useMediaViewerPanGesture" /* 15206 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size_mod from "module_2" /* 2 */;
 
 const useAnalyticsLocationsDefault = useAnalyticsLocations;
@@ -32,10 +32,10 @@ let metroImportDefault;
 let obj2;
 let obj3;
 let tmp;
-const _modDef1661 = tmp(1661);
-const StatusBarDefault = tmp(10017);
-const HomeIndicatorDefault = tmp(10019);
-const MediaViewerPagerDefault = tmp(15090);
+const _modDef1662 = tmp(1662);
+const StatusBarDefault = tmp(10131);
+const HomeIndicatorDefault = tmp(10133);
+const MediaViewerPagerDefault = tmp(15207);
 function handleOrientationChange() {
   const tmp = closure_9;
   if (tmp) {
@@ -105,7 +105,7 @@ function MediaViewer(arg0) {
   ({ width, height } = mediaViewerDimensions);
   ({ index, getSource } = syncer);
   const tmp11 = useMediaViewerClosePositionDefault({ index, onClose, getSource, windowHeight: height, windowWidth: width });
-  let obj2 = _mod1661;
+  let obj2 = _mod1662;
   const sharedValue = obj2.useSharedValue(0);
   const obj3 = MediaViewerEntranceJankExperiment;
   const isMediaViewerEntranceJankFixEnabled = obj3.useIsMediaViewerEntranceJankFixEnabled();
@@ -125,9 +125,9 @@ function MediaViewer(arg0) {
     return true;
   }, items1));
   const items2 = [closure_12, isMediaViewerEntranceJankFixEnabled, closure_10, sharedValue, , , ];
-  const useAnimatedStyle = _mod1661.useAnimatedStyle;
-  _mod1661;
-  items2[4] = _mod1661.interpolate;
+  const useAnimatedStyle = _mod1662.useAnimatedStyle;
+  _mod1662;
+  items2[4] = _mod1662.interpolate;
   items2[5] = translatePos;
   items2[6] = tmp11;
   let c0;
@@ -164,14 +164,14 @@ function MediaViewer(arg0) {
   const useState = tmp4.useState;
   let merged = Object.assign(StyleSheet.absoluteFillObject);
   const first = tmp5(useState(obj6), 1)[0];
-  const linear = tmp9(1661).Easing.linear;
+  const linear = tmp9(1662).Easing.linear;
   const items4 = [closure_14, isClosing, overlayEnabled, isInteracting, , , , , ];
-  const useAnimatedStyle2 = tmp9(1661).useAnimatedStyle;
-  _mod1661;
+  const useAnimatedStyle2 = tmp9(1662).useAnimatedStyle;
+  _mod1662;
   items4[4] = timing_timing.withTiming;
   items4[5] = linear;
   items4[6] = closure_13;
-  items4[7] = _mod1714.scheduleOnRN;
+  items4[7] = _mod1715.scheduleOnRN;
   items4[8] = tmp8;
   c0 = undefined;
   c1 = undefined;
@@ -222,9 +222,9 @@ function MediaViewer(arg0) {
   MediaViewerTsx3.__initData = tmp32;
   const animatedStyle2 = useAnimatedStyle2(MediaViewerTsx3);
   const items6 = [closure_15, overlayEnabled, isInteracting, , ];
-  const useDerivedValue = tmp9(1661).useDerivedValue;
-  _mod1661;
-  items6[3] = _mod1714.scheduleOnRN;
+  const useDerivedValue = tmp9(1662).useDerivedValue;
+  _mod1662;
+  items6[3] = _mod1715.scheduleOnRN;
   items6[4] = tmp8;
   c0 = undefined;
   c1 = undefined;
@@ -249,7 +249,7 @@ function MediaViewer(arg0) {
   c1 = undefined;
   c2 = undefined;
   [tmp49, tmp50, tmp51, tmp52] = items8;
-  const tmp9Result4 = _mod1661;
+  const tmp9Result4 = _mod1662;
   class MediaViewerTsx5 {
     constructor() {
       let items;
@@ -275,15 +275,15 @@ function MediaViewer(arg0) {
   items10[0] = metroImportDefault(StatusBarDefault, obj8);
   const obj9 = { style: items11 };
   items11 = [closure_10.backdrop, animatedStyle];
-  items10[1] = metroImportDefault(_modDef1661.View, obj9);
+  items10[1] = metroImportDefault(_modDef1662.View, obj9);
   const obj10 = { style: items12, children: metroImportDefault(MediaViewerPagerDefault, { entranceAnimationDriver: sharedValue, onLongPress, originLayout, panGestureConfig: mediaViewerPanGestureConfig, renderMedia, syncer }) };
   items12 = [closure_10.pan, animatedStyle1];
-  const View = _modDef1661.View;
+  const View = _modDef1662.View;
   items10[2] = metroImportDefault(View, obj10);
   const obj11 = { style: items13, pointerEvents: str, children: renderOverlay(dismiss, overlayEnabled, sharedValue) };
   items13 = [first, animatedStyle2];
   str = "none";
-  const View2 = _modDef1661.View;
+  const View2 = _modDef1662.View;
   const tmp54 = metroImportAll;
   const tmp55 = hasOwnProperty;
   if (tmp7) {

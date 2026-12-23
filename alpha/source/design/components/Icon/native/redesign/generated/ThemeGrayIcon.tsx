@@ -1,14 +1,14 @@
-// Module ID: 19050
-// Function ID: 19051
+// Module ID: 19168
+// Function ID: 19169
 // Name: ThemeGrayIcon
-// Dependencies: [19, 21, 575, 6022, 19051, 2]
+// Dependencies: [19, 21, 575, 6118, 19169, 2]
 // Exports: ThemeGrayIcon
 
-// Module 19050 (ThemeGrayIcon)
+// Module 19168 (ThemeGrayIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6022 */;
-import AssetRegistry from "AssetRegistry" /* 19051 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 19169 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

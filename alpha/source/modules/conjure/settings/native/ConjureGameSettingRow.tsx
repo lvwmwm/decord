@@ -1,18 +1,18 @@
-// Module ID: 11075
-// Function ID: 11076
+// Module ID: 11189
+// Function ID: 11190
 // Name: ConjureGameSettingRow
-// Dependencies: [19, 17, 21, 5299, 575, 11076, 11133, 5827, 1114, 4434, 7015, 6924, 5736, 11134, 6923, 11055, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 11190, 11247, 5923, 1114, 4497, 7111, 7020, 5832, 11248, 7019, 11169, 2]
 // Exports: default
 
-// Module 11075 (ConjureGameSettingRow)
+// Module 11189 (ConjureGameSettingRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5736 */;
-import ConjureGamePickerSheetDefault from "ConjureGamePickerSheet" /* 11134 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5832 */;
+import ConjureGamePickerSheetDefault from "ConjureGamePickerSheet" /* 11248 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -44,14 +44,14 @@ export default function ConjureGameSettingRow(def) {
   }
   ({ value, pickingEmpty, disabled, onChange: importDefault, onPickingEmptyChange: dependencyMap } = def);
   let tmp = closure_6();
-  let obj = def(11076);
+  let obj = def(11190);
   let closure_3 = obj.useConjureGameNameLookup();
   let items = value;
   if (!Array.isArray(value)) {
     items = [];
   }
   const isArray = Array.isArray(value) && 0 === value.length && !pickingEmpty;
-  const tmp5 = def.key === def(11133).CONJURE_OVERLAY_GAMES_SETTING_KEY;
+  const tmp5 = def.key === def(11247).CONJURE_OVERLAY_GAMES_SETTING_KEY;
   const mapped = items.map((item) => {
     let tmp = closure_3(item);
     if (tmp == null) {
@@ -64,13 +64,13 @@ export default function ConjureGameSettingRow(def) {
   let tmp9 = null;
   const tmp8 = closure_3;
   if (tmp5) {
-    const obj3 = { variant: "body-sm/normal", color: "text-default", children: intl.string(_modDef4434.cqWCNY) };
-    const Text = tmp2(5827).Text;
+    const obj3 = { variant: "body-sm/normal", color: "text-default", children: intl.string(_modDef4497.cqWCNY) };
+    const Text = tmp2(5923).Text;
     intl = tmp2(1114).intl;
     tmp9 = items(Text, obj3);
   }
   items1 = [tmp9, , , ];
-  const TableRowGroup = tmp2(7015).TableRowGroup;
+  const TableRowGroup = tmp2(7111).TableRowGroup;
   const obj4 = {
     label: def.label,
     subLabel: joined,
@@ -96,16 +96,16 @@ export default function ConjureGameSettingRow(def) {
       showActionSheet(obj);
     }
   };
-  const TableRow = tmp2(6924).TableRow;
+  const TableRow = tmp2(7020).TableRow;
   if ("" === joined) {
     const intl2 = tmp2(1114).intl;
-    joined = intl2.string(_modDef4434["74Afoq"]);
+    joined = intl2.string(_modDef4497["74Afoq"]);
   }
   const items2 = [items(TableRow, obj4), ];
-  const TableCheckboxRow = tmp2(6923).TableCheckboxRow;
+  const TableCheckboxRow = tmp2(7019).TableCheckboxRow;
   const intl3 = tmp2(1114).intl;
   const string = intl3.string;
-  const tmp15 = _modDef4434;
+  const tmp15 = _modDef4497;
   if (tmp5) {
     dbuk9m = tmp15.dbuk9m;
     tmp17 = tmp14;
@@ -127,7 +127,7 @@ export default function ConjureGameSettingRow(def) {
   if (!tmp5) {
     const intl4 = tmp2(1114).intl;
     const obj6 = { label: def.label };
-    formatToPlainStringResult = intl4.formatToPlainString(tmp17(4434).W1dflN, obj6);
+    formatToPlainStringResult = intl4.formatToPlainString(tmp17(4497).W1dflN, obj6);
   }
   const obj7 = { hasIcons: false, children: items2 };
   items2[1] = items(TableCheckboxRow, obj5);
@@ -137,14 +137,14 @@ export default function ConjureGameSettingRow(def) {
     tmp12Result = null;
     if (null != hint) {
       const obj8 = { text: hint, variant: "body-xs/normal", color: "text-muted", shortLinks };
-      tmp12Result = tmp12(tmp17(11055), obj8);
+      tmp12Result = tmp12(tmp17(11169), obj8);
     }
   }
   items1[2] = tmp12Result;
   let tmp12Result2 = null;
   if (pickingEmpty) {
-    const obj9 = { variant: "body-xs/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: intl5.string(tmp17(4434)["/++Pf+"]) };
-    const Text2 = tmp2(5827).Text;
+    const obj9 = { variant: "body-xs/normal", color: "text-feedback-critical", accessibilityRole: "alert", children: intl5.string(tmp17(4497)["/++Pf+"]) };
+    const Text2 = tmp2(5923).Text;
     intl5 = tmp2(1114).intl;
     tmp12Result2 = tmp12(Text2, obj9);
   }

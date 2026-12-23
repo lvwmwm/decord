@@ -1,21 +1,21 @@
-// Module ID: 15692
-// Function ID: 15693
+// Module ID: 15809
+// Function ID: 15810
 // Name: ShareAttachments
-// Dependencies: [19, 17, 21, 1661, 5854, 1189, 5299, 575, 5853, 5296, 1114, 11355, 6648, 2]
+// Dependencies: [19, 17, 21, 1662, 5950, 1189, 5396, 575, 5949, 5393, 1114, 11469, 6744, 2]
 // Exports: default
 
-// Module 15692 (ShareAttachments)
+// Module 15809 (ShareAttachments)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import ColorUtils from "ColorUtils" /* 5296 */;
-import LinearGradientDefault from "LinearGradient" /* 5854 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6648 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11355 */;
+import ColorUtils from "ColorUtils" /* 5393 */;
+import LinearGradientDefault from "LinearGradient" /* 5950 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6744 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11469 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1661 from "module_1661" /* 1661 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import module_1662 from "module_1662" /* 1662 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,7 +30,7 @@ let obj6;
 let obj7;
 const View = react_native.View;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
-const LinearGradient = module_1661.createAnimatedComponent(LinearGradientDefault);
+const LinearGradient = module_1662.createAnimatedComponent(LinearGradientDefault);
 let obj = { duration: 300, easing: native.STANDARD_EASING };
 let createStyles = createStyles_mod;
 let obj2 = { containerRevamp: obj3, attachmentPreviewContentContainer: obj4, attachmentPreviewContentContainerRevamp: obj5, attachmentPreview: obj6, leftGradient: { width: 50, position: "absolute", left: 0, top: 0, bottom: 0, zIndex: 100 }, rightGradient: { width: 50, position: "absolute", right: 0, top: 0, bottom: 0, zIndex: 100 }, gradient: obj7 };
@@ -78,15 +78,15 @@ export default function ShareAttachments(arg0) {
   let sharedValue2;
   let tmp = closure_9();
   _require = tmp;
-  obj = require("module_1661");
+  obj = require("module_1662");
   const sharedValue = obj.useSharedValue(0);
-  const obj2 = require("module_1661");
+  const obj2 = require("module_1662");
   const sharedValue1 = obj2.useSharedValue(0);
-  let obj3 = require("module_1661");
+  let obj3 = require("module_1662");
   sharedValue2 = obj3.useSharedValue(0);
   const items = [closure_10, , , ];
-  const useAnimatedStyle = require("module_1661").useAnimatedStyle;
-  require("module_1661");
+  const useAnimatedStyle = require("module_1662").useAnimatedStyle;
+  require("module_1662");
   items[1] = require("timing/timing").withTiming;
   items[2] = sharedValue;
   items[3] = obj;
@@ -111,8 +111,8 @@ export default function ShareAttachments(arg0) {
   ShareAttachmentsTsx1.__initData = tmp9;
   const animatedStyle = useAnimatedStyle(ShareAttachmentsTsx1);
   const items2 = [closure_11, , , , , ];
-  const useAnimatedStyle2 = require("module_1661").useAnimatedStyle;
-  require("module_1661");
+  const useAnimatedStyle2 = require("module_1662").useAnimatedStyle;
+  require("module_1662");
   items2[1] = require("timing/timing").withTiming;
   items2[2] = sharedValue;
   items2[3] = sharedValue2;
@@ -147,7 +147,7 @@ export default function ShareAttachments(arg0) {
   c1 = undefined;
   c2 = undefined;
   [tmp22, tmp23, tmp24, tmp25] = items4;
-  const tmp2Result2 = require("module_1661");
+  const tmp2Result2 = require("module_1662");
   class ShareAttachmentsTsx3 {
     constructor(contentOffset) {
       const result = _undefined.set(contentOffset.contentOffset.x);

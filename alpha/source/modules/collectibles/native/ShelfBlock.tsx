@@ -1,23 +1,23 @@
-// Module ID: 18415
-// Function ID: 18416
+// Module ID: 18530
+// Function ID: 18531
 // Name: ShelfBlock
-// Dependencies: [19, 17, 8422, 1073, 1071, 21, 5299, 575, 1508, 9645, 8823, 18398, 7734, 7761, 504, 18400, 17488, 1259, 8421, 9612, 6023, 5827, 5841, 1114, 7728, 7694, 2]
+// Dependencies: [19, 17, 8520, 1073, 1071, 21, 5396, 575, 1509, 9759, 8938, 18513, 7832, 7859, 504, 18515, 17603, 1259, 8519, 9726, 6119, 5923, 5937, 1114, 7824, 7790, 2]
 // Exports: default
 
-// Module 18415 (ShelfBlock)
+// Module 18530 (ShelfBlock)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7761 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8421 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8823 */;
-import CollectiblesShopCardV2Default from "CollectiblesShopCardV2" /* 9612 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8519 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8938 */;
+import CollectiblesShopCardV2Default from "CollectiblesShopCardV2" /* 9726 */;
 import react from "react" /* 19 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8422 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8520 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5299 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let navigation;

@@ -1,14 +1,14 @@
-// Module ID: 11166
-// Function ID: 11167
+// Module ID: 11280
+// Function ID: 11281
 // Name: useConjurePublishHistory
-// Dependencies: [32, 19, 1114, 4434, 2177, 11167, 11157, 2]
+// Dependencies: [32, 19, 1114, 4497, 2178, 11281, 11271, 2]
 // Exports: publishHistoryTitle, useConjurePublishHistory, useConjurePublishHistoryNotes
 
-// Module 11166 (useConjurePublishHistory)
+// Module 11280 (useConjurePublishHistory)
 import intl2 from "intl" /* 1114 */;
-import _modDef2177 from "module_2177" /* 2177 */;
-import _modDef4434 from "module_4434" /* 4434 */;
-import conjurePublishHistoryRequests from "conjurePublishHistoryRequests" /* 11167 */;
+import _modDef2178 from "module_2178" /* 2178 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import conjurePublishHistoryRequests from "conjurePublishHistoryRequests" /* 11281 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -23,8 +23,8 @@ export function publishHistoryTitle(publishedAt) {
   const intl = intl2.intl;
   const formatToPlainString = intl.formatToPlainString;
   const obj = { date: obj2.format("LLL") };
-  const prop = _modDef4434["/spQzC"];
-  obj2 = _modDef2177(publishedAt);
+  const prop = _modDef4497["/spQzC"];
+  obj2 = _modDef2178(publishedAt);
   return formatToPlainString(prop, obj);
 }
 export function useConjurePublishHistory(projectId) {

@@ -1,19 +1,19 @@
-// Module ID: 8306
-// Function ID: 8307
+// Module ID: 8404
+// Function ID: 8405
 // Name: AppStoreAgeSignalAttestation
-// Dependencies: [5, 1391, 1071, 8307, 510, 8308, 1382, 8309, 5507, 2]
+// Dependencies: [5, 1392, 1071, 8405, 510, 8406, 1383, 8407, 5604, 2]
 // Exports: buildIOSClientDataPayload, getAgeSignalIntegrityToken, getAppStoreAgeSignalAssertion, getAppStoreConsentReinstatementProof, warmAgeSignalAttestation
 
-// Module 8306 (AppStoreAgeSignalAttestation)
+// Module 8404 (AppStoreAgeSignalAttestation)
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1382 */;
-import TimeUtils from "TimeUtils" /* 5507 */;
-import AppStoreAgeSignalActionCreators from "AppStoreAgeSignalActionCreators" /* 8307 */;
-import react_nativeDefault from "react-native" /* 8308 */;
-import react_nativeDefault2 from "react-native" /* 8309 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import TimeUtils from "TimeUtils" /* 5604 */;
+import AppStoreAgeSignalActionCreators from "AppStoreAgeSignalActionCreators" /* 8405 */;
+import react_nativeDefault from "react-native" /* 8406 */;
+import react_nativeDefault2 from "react-native" /* 8407 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1391 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let c0, c4, c8;
@@ -51,11 +51,7 @@ function buildRequestHashPayload(arg0, platform) {
     str4 = "";
   }
   items[5] = str4;
-  let str5 = platform.googleSignificantChangeStatus;
-  if (str5 == null) {
-    str5 = "";
-  }
-  items[6] = str5;
+  items[6] = "";
   const tmp3 = null != platform.googleInstallId && "" !== platform.googleInstallId;
   if (tmp3) {
     items.push(platform.googleInstallId);
@@ -454,36 +450,30 @@ obj = function _getAppAttestAssertion() {
   return obj(...arguments);
 };
 obj = function _getAppStoreAgeSignalAssertion() {
-  obj = _asyncToGenerator(async (arg0, arg1) => {
+  obj = _asyncToGenerator(async (arg0) => {
+    let c1;
     let c2;
-    let c3;
     let closure_0;
-    let closure_1 = arg1;
     await getAppAttestAssertion((arg0) => {
       const items = [arg0, closure_0.platform, , , , ];
       let str = "";
-      let str2 = "";
       if (null != closure_0.ageLower) {
         const _String = String;
-        str2 = String(tmp.ageLower);
+        str = String(tmp.ageLower);
       }
-      items[2] = str2;
-      let StringResult = str;
+      items[2] = str;
+      let str2 = "";
       if (null != closure_0.ageUpper) {
         const _String2 = String;
-        StringResult = String(tmp.ageUpper);
+        str2 = String(tmp.ageUpper);
       }
-      items[3] = StringResult;
-      let appleVerifiedMethod = tmp.appleVerifiedMethod;
-      if (appleVerifiedMethod == null) {
-        appleVerifiedMethod = str;
+      items[3] = str2;
+      let str3 = tmp.appleVerifiedMethod;
+      if (str3 == null) {
+        str3 = "";
       }
-      items[4] = appleVerifiedMethod;
-      if (null != closure_1) {
-        const _String3 = String;
-        str = String(tmp2);
-      }
-      items[5] = str;
+      items[4] = str3;
+      items[5] = "";
       return items.join("|");
     });
     return arg1;
@@ -783,31 +773,26 @@ let result = size.fileFinishedImporting("modules/age_assurance/native/AppStoreAg
 export const PLAY_INTEGRITY_CLOUD_PROJECT_NUMBER_PROD = 179099419678;
 export const PLAY_INTEGRITY_CLOUD_PROJECT_NUMBER_STAGE = 976935287357;
 export { buildRequestHashPayload };
-export function buildIOSClientDataPayload(arg0, platform, arg2) {
+export function buildIOSClientDataPayload(arg0, platform) {
   const items = [arg0, platform.platform, , , , ];
   let str = "";
-  let str2 = "";
   if (null != platform.ageLower) {
     const _String = String;
-    str2 = String(platform.ageLower);
+    str = String(platform.ageLower);
   }
-  items[2] = str2;
-  let StringResult = str;
+  items[2] = str;
+  let str2 = "";
   if (null != platform.ageUpper) {
     const _String2 = String;
-    StringResult = String(platform.ageUpper);
+    str2 = String(platform.ageUpper);
   }
-  items[3] = StringResult;
-  let appleVerifiedMethod = platform.appleVerifiedMethod;
-  if (appleVerifiedMethod == null) {
-    appleVerifiedMethod = str;
+  items[3] = str2;
+  let str3 = platform.appleVerifiedMethod;
+  if (str3 == null) {
+    str3 = "";
   }
-  items[4] = appleVerifiedMethod;
-  if (null != arg2) {
-    const _String3 = String;
-    str = String(arg2);
-  }
-  items[5] = str;
+  items[4] = str3;
+  items[5] = "";
   return items.join("|");
 }
 export { buildConsentReinstatementPayload };

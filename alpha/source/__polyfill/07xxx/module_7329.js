@@ -1,168 +1,142 @@
 // Module ID: 7329
 // Function ID: 7330
-// Dependencies: [7313, 7314, 7330]
+// Dependencies: [109, 41, 42, 93, 95, 98, 19, 17, 21, 7330]
 
 // Module 7329
-import _createClassDefault from "_createClass" /* 7314 */;
-import _classCallCheck from "_classCallCheck" /* 7313 */;
+import react_native from "react-native" /* 17 */;
+import react2 from "react" /* 19 */;
+import Fragment from "Fragment" /* 21 */;
+import TOUCHABLE_STATEDefault from "TOUCHABLE_STATE" /* 7330 */;
+import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
+import _classCallCheck from "_classCallCheck" /* 41 */;
+import _createClass from "_createClass" /* 42 */;
+import metroRequire from "_possibleConstructorReturn" /* 93 */;
+import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
+import _inherits from "_inherits" /* 98 */;
 
-let updateViewableItems;
+const react = react2;
 
-class ViewabilityManager {
-  constructor(rvManager) {
-    const self = this;
-    let closure_0 = rvManager;
-    let tmp = _classCallCheck(this, ViewabilityManager);
-    this.viewabilityHelpers = [];
-    this.hasInteracted = false;
-    this.dispose = () => {
-      const viewabilityHelpers = self.viewabilityHelpers;
-      const item = viewabilityHelpers.forEach((dispose) => dispose.dispose());
+function _isNativeReflectConstruct() {
+  try {
+    const _Boolean = Boolean;
+    const _Reflect = Reflect;
+    const _Boolean2 = Boolean;
+    let closure_0 = !valueOf.call(Reflect.construct(Boolean, [], () => {
+
+    }));
+    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
+      return closure_0;
     };
-    this.onVisibleIndicesChanged = (arg0) => {
-      self.updateViewableItems(arg0);
-    };
-    this.recordInteraction = () => {
-      if (!self.hasInteracted) {
-        self.hasInteracted = true;
-        const viewabilityHelpers = obj.viewabilityHelpers;
-        const item = viewabilityHelpers.forEach((item) => {
-          item.hasInteracted = true;
-        });
-        self.updateViewableItems();
-      }
-    };
-    this.updateViewableItems = (arg0) => {
-      let windowSize;
-      closure_0 = arg0;
-      let rvManager = windowSize.rvManager;
-      windowSize = rvManager.getWindowSize();
-      if (undefined !== windowSize) {
-        if (windowSize.shouldListenToVisibleIndices) {
-          const rvManager2 = tmp.rvManager;
-          let num = rvManager2.getAbsoluteLastScrollOffset();
-          if (num == null) {
-            num = 0;
-          }
-          let closure_2 = num - tmp.rvManager.firstItemOffset;
-          const bottomViewabilityInsetRef = tmp.rvManager.props.bottomViewabilityInsetRef;
-          let num2;
-          if (bottomViewabilityInsetRef != null) {
-            num2 = bottomViewabilityInsetRef.current;
-          }
-          if (num2 == null) {
-            num2 = 0;
-          }
-          const viewabilityHelpers = tmp.viewabilityHelpers;
-          const item = viewabilityHelpers.forEach((updateViewableItems) => {
-            let flag = self.rvManager.props.horizontal;
-            updateViewableItems = updateViewableItems.updateViewableItems;
-            if (flag == null) {
-              flag = false;
-            }
-            updateViewableItems(flag, closure_2, num2, windowSize, (arg0) => {
-              rvManager = rvManager.rvManager;
-              return rvManager.getLayout(arg0);
-            }, closure_0);
-          });
-        }
-      }
-    };
-    this.clearLastReportedViewableIndices = () => {
-      const viewabilityHelpers = self.viewabilityHelpers;
-      const item = viewabilityHelpers.forEach((clearLastReportedViewableIndices) => clearLastReportedViewableIndices.clearLastReportedViewableIndices());
-    };
-    this.createViewabilityHelper = (arg0, arg1) => {
-      closure_0 = arg1;
-      const tmp = new closure_0(self[2])(arg0, (arr, arr2, arr3) => {
-        let items;
-        if (closure_0 != null) {
-          let obj = {
-            viewableItems: arr.map((item) => {
-                if (undefined !== closure_1_1.rvManager.props.data[item]) {
-                  let keyExtractorResult;
-                  if (undefined !== closure_1_1.rvManager.props.keyExtractor) {
-                    const props = tmp.rvManager.props;
-                    keyExtractorResult = props.keyExtractor(tmp2, item);
-                  }
-                  const _Date = Date;
-                  const obj = { index: item, isViewable: true, item: closure_1_1.rvManager.props.data[item], key: keyExtractorResult, timestamp: Date.now() };
-                  return obj;
-                }
-                keyExtractorResult = item.toString();
-              }),
-            changed: items
-          };
-          items = [];
-          const arraySpreadResult = HermesBuiltin.arraySpread(items, arr2.map((item) => {
-            if (undefined !== closure_1_1.rvManager.props.data[item]) {
-              let keyExtractorResult;
-              if (undefined !== closure_1_1.rvManager.props.keyExtractor) {
-                const props = tmp.rvManager.props;
-                keyExtractorResult = props.keyExtractor(tmp2, item);
-              }
-              const _Date = Date;
-              const obj = { index: item, isViewable: true, item: closure_1_1.rvManager.props.data[item], key: keyExtractorResult, timestamp: Date.now() };
-              return obj;
-            }
-            keyExtractorResult = item.toString();
-          }), 0);
-          HermesBuiltin.arraySpread(items, arr3.map((item) => {
-            if (undefined !== closure_1_1.rvManager.props.data[item]) {
-              let keyExtractorResult;
-              if (undefined !== closure_1_1.rvManager.props.keyExtractor) {
-                const props = tmp.rvManager.props;
-                keyExtractorResult = props.keyExtractor(tmp2, item);
-              }
-              const _Date = Date;
-              const obj = { index: item, isViewable: false, item: closure_1_1.rvManager.props.data[item], key: keyExtractorResult, timestamp: Date.now() };
-              return obj;
-            }
-            keyExtractorResult = item.toString();
-          }), arraySpreadResult);
-          tmp2(obj);
-        }
-      });
-      return tmp;
-    };
-    this.rvManager = rvManager;
-    const tmp2 = null !== rvManager.props.onViewableItemsChanged && undefined !== rvManager.props.onViewableItemsChanged;
-    if (tmp2) {
-      let viewabilityHelpers = self.viewabilityHelpers;
-      viewabilityHelpers.push(self.createViewabilityHelper(rvManager.props.viewabilityConfig, (arg0) => {
-        const props = closure_0.props;
-        const onViewableItemsChanged = props.onViewableItemsChanged;
-        if (onViewableItemsChanged != null) {
-          const result = onViewableItemsChanged(arg0);
-        }
-      }));
-    }
-    let prop = rvManager.props.viewabilityConfigCallbackPairs;
-    if (prop == null) {
-      prop = [];
-    }
-    let item = prop.forEach((viewabilityConfig, index) => {
-      const viewabilityHelpers = self.viewabilityHelpers;
-      viewabilityHelpers.push(self.createViewabilityHelper(viewabilityConfig.viewabilityConfig, (arg0) => {
-        let prop;
-        if (index.props.viewabilityConfigCallbackPairs != null) {
-          if (index.props.viewabilityConfigCallbackPairs[index] != null) {
-            prop = tmp3.onViewableItemsChanged;
-          }
-        }
-        if (prop != null) {
-          prop(arg0);
-        }
-      }));
-    });
+    return _isNativeReflectConstruct();
+  } catch (err) {
   }
 }
-let obj = {
-  key: "shouldListenToVisibleIndices",
-  get() {
-    return this.viewabilityHelpers.length > 0;
+let closure_3 = ["style"];
+const Component = react2.Component;
+const View = react_native.View;
+const jsx = Fragment.jsx;
+class TouchableHighlight {
+  constructor(arg0) {
+    let constructResult;
+    const self = this;
+    _classCallCheck(this, TouchableHighlight);
+    const items = [arg0];
+    const obj = _getPrototypeOf(TouchableHighlight);
+    let tmp3 = metroRequire;
+    const tmp2 = _getPrototypeOf;
+    if (_isNativeReflectConstruct()) {
+      const _Reflect = Reflect;
+      constructResult = Reflect.construct(obj, items, tmp2(self).constructor);
+    } else {
+      constructResult = obj.apply(self, items);
+    }
+    const tmp3Result = tmp3(self, constructResult);
+    let closure_0 = tmp3Result;
+    tmp3Result.showUnderlay = () => {
+      let obj3;
+      let obj4;
+      if (closure_0.hasPressHandler()) {
+        const obj2 = { extraChildStyle: obj3, extraUnderlayStyle: obj4 };
+        obj3 = { opacity: closure_0.props.activeOpacity };
+        obj4 = { backgroundColor: closure_0.props.underlayColor };
+        closure_0.setState(obj2);
+        const props = obj.props;
+        const onShowUnderlay = props.onShowUnderlay;
+        if (onShowUnderlay != null) {
+          onShowUnderlay();
+        }
+      }
+    };
+    tmp3Result.hasPressHandler = () => closure_0.props.onPress || closure_0.props.onPressIn || closure_0.props.onPressOut || closure_0.props.onLongPress;
+    tmp3Result.hideUnderlay = () => {
+      closure_0.setState({ extraChildStyle: null, extraUnderlayStyle: null });
+      const props = closure_0.props;
+      const onHideUnderlay = props.onHideUnderlay;
+      if (onHideUnderlay != null) {
+        onHideUnderlay();
+      }
+    };
+    tmp3Result.onStateChange = (arg0, arg1) => {
+      if (arg1 === TouchableHighlight(closure_2_2[9]).TOUCHABLE_STATE.BEGAN) {
+        closure_0.showUnderlay();
+      } else {
+        const tmp3 = arg1 !== TouchableHighlight(closure_2_2[9]).TOUCHABLE_STATE.UNDETERMINED && arg1 !== TouchableHighlight(closure_2_2[9]).TOUCHABLE_STATE.MOVED_OUTSIDE;
+        if (!tmp3) {
+          closure_0.hideUnderlay();
+        }
+      }
+    };
+    tmp3Result.state = { extraChildStyle: null, extraUnderlayStyle: null };
+    return tmp3Result;
+  }
+}
+_inherits(TouchableHighlight, Component);
+const entry = {
+  key: "renderChildren",
+  value: function renderChildren() {
+    const self = this;
+    if (this.props.children) {
+      let tmp5;
+      const Children = react.Children;
+      const onlyResult = Children.only(self.props.children);
+      const style = onlyResult.props.style;
+      const cloneElement = react.cloneElement;
+      if (self.state.extraChildStyle) {
+        const items = [style, self.state.extraChildStyle];
+        tmp5 = items;
+      } else {
+        tmp5 = style;
+      }
+      const obj = { style: tmp5 };
+      return cloneElement(onlyResult, obj);
+    } else {
+      return <View />;
+    }
   }
 };
-let items = [obj];
+let items = [
+  entry,
+  {
+    key: "render",
+    value: function render() {
+      const self = this;
+      const props = this.props;
+      let style = props.style;
+      if (undefined === style) {
+        style = {};
+      }
+      const extraUnderlayStyle = self.state.extraUnderlayStyle;
+      const tmp = _objectWithoutProperties(props, closure_3);
+      TOUCHABLE_STATEDefault;
+      const merged = Object.assign(tmp);
+      const items = [style, extraUnderlayStyle];
+      return <tmp2 style={items} onStateChange={self.onStateChange}>{self.renderChildren()}</tmp2>;
+    }
+  }
+];
+const importDefaultResultResult = _createClass(TouchableHighlight, items);
+let obj = { activeOpacity: 0.85, delayPressOut: 100, underlayColor: "black" };
+let merged = Object.assign(TOUCHABLE_STATEDefault.defaultProps);
+importDefaultResultResult.defaultProps = obj;
 
-export default _createClassDefault(ViewabilityManager, items);
+export default importDefaultResultResult;

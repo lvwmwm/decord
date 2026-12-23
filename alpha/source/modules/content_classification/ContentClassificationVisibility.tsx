@@ -1,14 +1,14 @@
-// Module ID: 13308
-// Function ID: 13309
+// Module ID: 13425
+// Function ID: 13426
 // Name: ContentClassificationVisibility
-// Dependencies: [1391, 6905, 6907, 504, 2]
+// Dependencies: [1392, 7001, 7003, 504, 2]
 // Exports: getContentClassificationVisibility, useContentClassificationVisibility
 
-// Module 13308 (ContentClassificationVisibility)
+// Module 13425 (ContentClassificationVisibility)
 import get_initialized from "get initialized" /* 504 */;
-import ContentClassificationToAgeRestriction from "ContentClassificationToAgeRestriction" /* 6905 */;
-import AgeRestrictionStatus from "AgeRestrictionStatus" /* 6907 */;
-import UserStore from "UserStore" /* 1391 */;
+import ContentClassificationToAgeRestriction from "ContentClassificationToAgeRestriction" /* 7001 */;
+import AgeRestrictionStatus from "AgeRestrictionStatus" /* 7003 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const ContentClassificationVisibility = { DISPLAY: "display", BLOCK_UNDERAGE: "block_underage", BLOCK_CHANNEL_RESTRICTION: "block_channel_restriction" };

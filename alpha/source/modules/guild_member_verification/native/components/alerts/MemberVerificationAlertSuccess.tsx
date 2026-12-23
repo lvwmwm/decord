@@ -1,16 +1,16 @@
-// Module ID: 6709
-// Function ID: 6710
+// Module ID: 6805
+// Function ID: 6806
 // Name: MemberVerificationAlertSuccess
-// Dependencies: [19, 17, 5300, 5163, 21, 5299, 504, 5859, 1114, 6710, 6716, 5827, 2]
+// Dependencies: [19, 17, 5397, 5260, 21, 5396, 504, 5955, 1114, 6806, 6812, 5923, 2]
 // Exports: default
 
-// Module 6709 (MemberVerificationAlertSuccess)
+// Module 6805 (MemberVerificationAlertSuccess)
 import react_native from "react-native" /* 17 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5300 */;
-import GuildStore from "GuildStore" /* 5163 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import GuildStore from "GuildStore" /* 5260 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

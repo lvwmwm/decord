@@ -1,17 +1,17 @@
-// Module ID: 18702
-// Function ID: 18703
+// Module ID: 18817
+// Function ID: 18818
 // Name: typing_indicators/TypingIndicator
-// Dependencies: [19, 17, 21, 5299, 575, 6116, 5306, 1189, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 6212, 5403, 1189, 2]
 // Exports: TypingIndicator
 
-// Module 18702 (typing_indicators/TypingIndicator)
+// Module 18817 (typing_indicators/TypingIndicator)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import shared from "shared" /* 5306 */;
-import useThemeDefault from "useTheme" /* 6116 */;
+import shared from "shared" /* 5403 */;
+import useThemeDefault from "useTheme" /* 6212 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5299 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
