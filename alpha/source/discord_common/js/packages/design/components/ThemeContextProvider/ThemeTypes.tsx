@@ -1,9 +1,9 @@
-// Module ID: 5415
-// Function ID: 5416
+// Module ID: 5417
+// Function ID: 5418
 // Name: ThemeContextProvider/ThemeTypes
 // Dependencies: [2]
 
-// Module 5415 (ThemeContextProvider/ThemeTypes)
+// Module 5417 (ThemeContextProvider/ThemeTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/ThemeContextProvider/ThemeTypes.tsx");

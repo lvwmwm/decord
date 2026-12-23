@@ -1,18 +1,18 @@
-// Module ID: 20210
-// Function ID: 20211
+// Module ID: 20212
+// Function ID: 20213
 // Name: MessageRequestPreview
-// Dependencies: [19, 17, 5338, 1071, 21, 5396, 6008, 575, 14036, 504, 1259, 1114, 8763, 6718, 1189, 2]
+// Dependencies: [19, 17, 5340, 1071, 21, 5398, 6010, 575, 14038, 504, 1259, 1114, 8765, 6720, 1189, 2]
 
-// Module 20210 (MessageRequestPreview)
+// Module 20212 (MessageRequestPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 5396 */;
-import TextStyles_mod from "TextStyles" /* 6008 */;
+import createStyles_mod from "createStyles" /* 5398 */;
+import TextStyles_mod from "TextStyles" /* 6010 */;
 import size from "module_2" /* 2 */;
 
 let Fonts;
@@ -41,7 +41,7 @@ const memoResult = react.memo(function MessageRequestPreview(channel) {
   channel = channel.channel;
   const style = channel.style;
   const tmp = closure_9();
-  let obj = channel(14036);
+  let obj = channel(14038);
   const messageRequestPreview = obj.useMessageRequestPreview(channel);
   const message = messageRequestPreview.message;
   ({ loaded, error } = messageRequestPreview);
@@ -91,7 +91,7 @@ const memoResult = react.memo(function MessageRequestPreview(channel) {
       }
       if (null != content) {
         if ("" !== message.content) {
-          const content1 = message(8763)(message, { noStyleAndInteraction: true, allowGameMentions: true }).content;
+          const content1 = message(8765)(message, { noStyleAndInteraction: true, allowGameMentions: true }).content;
           const _Array = Array;
           if (!Array.isArray(content1)) {
             flag = true;
@@ -102,7 +102,7 @@ const memoResult = react.memo(function MessageRequestPreview(channel) {
         }
       }
       if (null != message) {
-        const tmp2Result = channel(6718);
+        const tmp2Result = channel(6720);
         if (tmp2Result.getMessageStickers(message).length > 0) {
           const intl5 = tmp2(1114).intl;
           let stringResult1 = intl5.string(tmp2(1114).t["zuI+by"]);

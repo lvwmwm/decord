@@ -1,20 +1,20 @@
-// Module ID: 19876
-// Function ID: 19877
+// Module ID: 19878
+// Function ID: 19879
 // Name: ConjureDebugPrimitives
-// Dependencies: [19, 17, 21, 5396, 575, 5923, 1114, 4497, 19874, 5937, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5925, 1114, 4499, 19876, 5939, 2]
 // Exports: DebugMeter, DebugNote, DebugSection, DebugSnapshotToolbar, DebugStatRow, DebugTab
 
-// Module 19876 (ConjureDebugPrimitives)
+// Module 19878 (ConjureDebugPrimitives)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import components_Button_Button from "components/Button/Button" /* 5937 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 19874 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import components_Button_Button from "components/Button/Button" /* 5939 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19876 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -64,7 +64,7 @@ export function DebugSnapshotToolbar(onRefresh) {
   if ("loading" === fetchState) {
     tmp4Result = tmp4(_false, { size: "small" });
   } else if ("failed" === fetchState) {
-    const obj3 = { variant: "body-xs/normal", color: "text-feedback-critical", children: intl2.string(_modDef4497.ZVByPX) };
+    const obj3 = { variant: "body-xs/normal", color: "text-feedback-critical", children: intl2.string(_modDef4499.ZVByPX) };
     const Text2 = Text_Text.Text;
     intl2 = intl4.intl;
     tmp4Result = tmp4(Text2, obj3);
@@ -76,13 +76,13 @@ export function DebugSnapshotToolbar(onRefresh) {
       const intl = intl4.intl;
       formatToPlainString = intl.formatToPlainString;
       obj6 = { time: obj5.formatObservedAt(generatedAt) };
-      INVO50 = _modDef4497.INVO50;
+      INVO50 = _modDef4499.INVO50;
       obj5 = ConjureDebugFormat;
       tmp4Result = tmp4(Text, obj4);
     }
   }
   items = [hasOwnProperty(React3, obj2), ];
-  const obj7 = { variant: "secondary", size: "sm", text: intl3.string(_modDef4497.oKEgiu), onPress: onRefresh };
+  const obj7 = { variant: "secondary", size: "sm", text: intl3.string(_modDef4499.oKEgiu), onPress: onRefresh };
   const Button = components_Button_Button.Button;
   intl3 = intl4.intl;
   items[1] = hasOwnProperty(Button, obj7);

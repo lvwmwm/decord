@@ -93,6 +93,7 @@ class EntryExitTransition {
       function pnpm_EntryExitTransitionTs1(targetOriginX) {
         let closure_1;
         let combined;
+        let logger;
         let obj3;
         let obj5;
         let obj6;

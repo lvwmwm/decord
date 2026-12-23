@@ -1,16 +1,16 @@
-// Module ID: 11507
-// Function ID: 11508
+// Module ID: 11509
+// Function ID: 11510
 // Name: CloudUploader
-// Dependencies: [5, 1071, 5401, 3, 11508, 11509, 1114, 11514, 11515, 10189, 6781, 11516, 11213, 6731, 6733, 1448, 12, 2]
+// Dependencies: [5, 1071, 5403, 3, 11510, 11511, 1114, 11516, 11517, 10191, 6783, 11518, 11215, 6733, 6735, 1448, 12, 2]
 
-// Module 11507 (CloudUploader)
+// Module 11509 (CloudUploader)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
-import MessageConstants from "MessageConstants" /* 5401 */;
-import UploadPlatform from "UploadPlatform" /* 6733 */;
+import MessageConstants from "MessageConstants" /* 5403 */;
+import UploadPlatform from "UploadPlatform" /* 6735 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
-import UploaderBase from "UploaderBase" /* 11508 */;
+import UploaderBase from "UploaderBase" /* 11510 */;
 import size from "module_2" /* 2 */;
 
 let _self, c2, c4, closure_0, logger, preCompressionSize, set, uri;

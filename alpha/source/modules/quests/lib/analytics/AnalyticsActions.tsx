@@ -1,29 +1,29 @@
-// Module ID: 9932
-// Function ID: 9933
+// Module ID: 9934
+// Function ID: 9935
 // Name: AnalyticsActions
-// Dependencies: [5, 9933, 1365, 9893, 1071, 6235, 9935, 9937, 9938, 9940, 9943, 6276, 5783, 1259, 9944, 9949, 1383, 1273, 10031, 6272, 2]
+// Dependencies: [5, 9935, 1365, 9895, 1071, 6237, 9937, 9939, 9940, 9942, 9945, 6278, 5785, 1259, 9946, 9951, 1383, 1273, 10033, 6274, 2]
 // Exports: createAppStoreOverlayCarouselScrollTracker, getAdSessionProperties, getAppStoreOverlayStoreAppIds, trackAdContentAppStoreOverlayEvent, trackAdContentClicked, trackAdContentQuestBarOrDockModeChange, trackAdContentRenderingFailure, trackAppStoreOverlayCarouselScroll, trackAppStoreOverlayEvent, trackBountyCarouselEmptyStateViewed, trackBountyVerticalScroll, trackQuestContentClicked, trackQuestContentQuestBarOrDockModeChange, trackQuestContentRenderingFailure, trackQuestEmbedFallbackViewed, trackQuestHomeCarouselScroll, trackQuestHomeOrbShopCarouselScroll, trackQuestHomeOrbShopCarouselViewed, trackQuestHomeSearchClosed, trackQuestHomeSearchEntered, trackQuestHomeSearchQuerySubmitted
 
-// Module 9932 (AnalyticsActions)
+// Module 9934 (AnalyticsActions)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5783 */;
-import QuestTypes from "QuestTypes" /* 6272 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9935 */;
-import QuestDataUtils from "QuestDataUtils" /* 9937 */;
-import utils_QuestUtils from "utils/QuestUtils" /* 9938 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9940 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9943 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
+import QuestTypes from "QuestTypes" /* 6274 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9937 */;
+import QuestDataUtils from "QuestDataUtils" /* 9939 */;
+import utils_QuestUtils from "utils/QuestUtils" /* 9940 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9942 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9945 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9933 */;
+import DevToolsSettingsStore from "DevToolsSettingsStore" /* 9935 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1365 */;
-import QuestStore from "QuestStore" /* 9893 */;
+import QuestStore from "QuestStore" /* 9895 */;
 import size from "module_2" /* 2 */;
 
 let _null, _null2, _null3;
 
 let tmp;
-const SessionHeartbeatScheduler = tmp(6235);
+const SessionHeartbeatScheduler = tmp(6237);
 function getCommonProperties(adContentId, sourceQuestContent, QUEST, shouldExtendSession) {
   let creative_type;
   obj = SessionAdGenerator;
@@ -85,7 +85,7 @@ function trackQuestEvent(sourceQuestContent) {
     obj = {};
     const id = value.id;
     tmp21Result = AnalyticsTypes;
-    const merged = Object.assign(getCommonProperties(id, sourceQuestContent, tmp21(6276).AdCreativeType.QUEST, shouldExtendSession));
+    const merged = Object.assign(getCommonProperties(id, sourceQuestContent, tmp21(6278).AdCreativeType.QUEST, shouldExtendSession));
     const merged1 = Object.assign(obj2);
     const merged2 = Object.assign(properties);
     const preview = value.preview;

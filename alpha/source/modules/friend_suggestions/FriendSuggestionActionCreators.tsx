@@ -1,9 +1,9 @@
-// Module ID: 10016
-// Function ID: 10017
+// Module ID: 10018
+// Function ID: 10019
 // Name: FriendSuggestionActionCreators
 // Dependencies: [5, 1392, 1071, 572, 1289, 2]
 
-// Module 10016 (FriendSuggestionActionCreators)
+// Module 10018 (FriendSuggestionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;

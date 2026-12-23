@@ -1,16 +1,16 @@
-// Module ID: 19096
-// Function ID: 19097
+// Module ID: 19098
+// Function ID: 19099
 // Name: GuildsBarPendingGuildFolder
-// Dependencies: [19, 5765, 1071, 21, 19083, 12819, 504, 19076, 1662, 5834, 6798, 1114, 19082, 15463, 2]
+// Dependencies: [19, 5767, 1071, 21, 19085, 12821, 504, 19078, 1662, 5836, 6800, 1114, 19084, 15465, 2]
 
-// Module 19096 (GuildsBarPendingGuildFolder)
+// Module 19098 (GuildsBarPendingGuildFolder)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import usePendingFolderGuildIdsDefault from "usePendingFolderGuildIds" /* 12819 */;
-import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 19076 */;
-import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 19083 */;
+import usePendingFolderGuildIdsDefault from "usePendingFolderGuildIds" /* 12821 */;
+import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 19078 */;
+import GuildsBarAnimatedItemWrapperDefault from "GuildsBarAnimatedItemWrapper" /* 19085 */;
 import react from "react" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 import size from "module_2" /* 2 */;
 
 let importDefault, includes;
@@ -24,7 +24,7 @@ const memoResult = react.memo(function GuildsBarPendingGuildFolder(id) {
   let onAccessibilityAction;
   id = id.id;
   ({ expanded, childNodes } = id);
-  let obj = id(19083);
+  let obj = id(19085);
   const guildsBarAnimatedWrapperStyles = obj.useGuildsBarAnimatedWrapperStyles({ disableSelectedColor: true, disableBGColor: false });
   importDefault = usePendingFolderGuildIdsDefault();
   let obj2 = id(504);
@@ -77,7 +77,7 @@ const memoResult = react.memo(function GuildsBarPendingGuildFolder(id) {
   const tmp = id;
   if (expanded) {
     const obj5 = { folderId: id, totalItems: childNodes.length };
-    tmp8Result = tmp8(tmp(19082).GuildsBarGuildFolderBG, obj5);
+    tmp8Result = tmp8(tmp(19084).GuildsBarGuildFolderBG, obj5);
   }
   return <tmp9 id={"" + id} accessibilityActions={accessibilityActions} onAccessibilityAction={onAccessibilityAction} selected={stateFromStores} unread={false} circle={false} styles={guildsBarAnimatedWrapperStyles} label={intl.string(id(1114).t["scsU+l"])} sharedId={sharedValue} cutouts="JSON" overState="Array" preventClipping="Take Screenshot" config={memo1} externalChildren={tmp8Result}>{"CIColorMonochrome"}</tmp9>;
 });

@@ -1,30 +1,30 @@
-// Module ID: 20402
-// Function ID: 20403
+// Module ID: 20405
+// Function ID: 20406
 // Name: ConjureAppPictureInPicture
-// Dependencies: [19, 17, 5577, 5260, 1071, 20256, 5578, 12112, 21, 5353, 575, 5396, 7963, 504, 6871, 5923, 9433, 1662, 5949, 6859, 7187, 15112, 14271, 1114, 12259, 7838, 14305, 20403, 20400, 19899, 14274, 1715, 5834, 5934, 5429, 4497, 12839, 12843, 2]
+// Dependencies: [19, 17, 5579, 5262, 1071, 20259, 5580, 12114, 21, 5355, 575, 5398, 7965, 504, 6873, 5925, 9435, 1662, 5951, 6861, 7189, 15114, 14273, 1114, 12261, 7840, 14307, 20406, 20403, 19901, 14276, 1715, 5836, 5936, 5431, 4499, 12841, 12845, 2]
 
-// Module 20402 (ConjureAppPictureInPicture)
+// Module 20405 (ConjureAppPictureInPicture)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
-import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7963 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 12112 */;
-import XSmallBoldIcon2 from "XSmallBoldIcon" /* 12259 */;
-import conjureFrameSound from "conjureFrameSound" /* 15112 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 19899 */;
-import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 20256 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20400 */;
-import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20403 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import getGuildIdForEmbeddedSurfaceDefault from "getGuildIdForEmbeddedSurface" /* 7965 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12114 */;
+import XSmallBoldIcon2 from "XSmallBoldIcon" /* 12261 */;
+import conjureFrameSound from "conjureFrameSound" /* 15114 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 19901 */;
+import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 20259 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20403 */;
+import conjureAppPictureInPictureActions2 from "conjureAppPictureInPictureActions" /* 20406 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5577 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import FramesConstants from "FramesConstants" /* 5578 */;
+import FramesStore from "FramesStore" /* 5579 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import FramesConstants from "FramesConstants" /* 5580 */;
 import Fragment from "Fragment" /* 21 */;
-import DeviceUtils_mod from "DeviceUtils" /* 5353 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import DeviceUtils_mod from "DeviceUtils" /* 5355 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -44,8 +44,8 @@ let tmp;
 let tmp2;
 let unpackModuleId;
 const _mod1715 = tmp(1715);
-const GuildIconDefault = tmp2(6871);
-const getConjureAppSoundButton = tmp2(14271);
+const GuildIconDefault = tmp2(6873);
+const getConjureAppSoundButton = tmp2(14273);
 function StaticCard(arg0) {
   let appName;
   let closure_0;
@@ -88,16 +88,16 @@ function BadgeButton(arg0) {
   let tmp2 = dependencyMap;
   ({ style, children } = arg0);
   let tmp = sharedValue;
-  const tmp3 = sharedValue(9433)(onPress, accessibilityLabel);
+  const tmp3 = sharedValue(9435)(onPress, accessibilityLabel);
   const tmp4 = onPress;
   obj = onPress(1662);
   sharedValue = obj.useSharedValue(false);
   const tmp6 = onPress(1662);
   let items = [closure_19, , , ];
   const useAnimatedStyle = tmp6.useAnimatedStyle;
-  items[1] = onPress(5949).withTiming;
+  items[1] = onPress(5951).withTiming;
   items[2] = sharedValue;
-  items[3] = onPress(6859).timingFast;
+  items[3] = onPress(6861).timingFast;
   let c0;
   let c1;
   let c2;
@@ -166,7 +166,7 @@ function BadgeButton(arg0) {
     return onBeginResult.onFinalize(ConjureAppPictureInPictureTsx3);
   }, items2);
   const obj2 = { gesture: memo, children: closure_10(View, obj3) };
-  const GestureDetector = tmp4(7187).GestureDetector;
+  const GestureDetector = tmp4(7189).GestureDetector;
   obj3 = { style: items3, accessible: true, accessibilityRole: "button", accessibilityLabel, children };
   items3 = [style, animatedStyle];
   View = tmp(1662).View;

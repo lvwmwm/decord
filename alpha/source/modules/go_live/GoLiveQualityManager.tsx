@@ -1,15 +1,13 @@
-// Module ID: 5713
-// Function ID: 5714
+// Module ID: 5715
+// Function ID: 5716
 // Name: GoLiveQualityManager
-// Dependencies: [5624, 3, 5244, 2]
+// Dependencies: [5626, 3, 5246, 2]
 
-// Module 5713 (GoLiveQualityManager)
+// Module 5715 (GoLiveQualityManager)
 import LoggerDefault from "Logger" /* 3 */;
-import Timers from "Timers" /* 5244 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5624 */;
+import Timers from "Timers" /* 5246 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5626 */;
 import size from "module_2" /* 2 */;
-
-let logger;
 
 const GoLiveQualityManagerEvent = { RequestedSSRCsUpdate: "requested-ssrcs-update", RequestedStreamsUpdate: "requested-streams-update" };
 class GoLiveQualityManager extends TypedEventEmitter {
@@ -27,7 +25,7 @@ class GoLiveQualityManager extends TypedEventEmitter {
       delayedCall.delay();
     };
     tmp6.logger = new LoggerDefault("GoLiveQualityManager");
-    logger = tmp6.logger;
+    const logger = tmp6.logger;
     new LoggerDefault("GoLiveQualityManager");
     logger.enableNativeLogger(true);
     let delayedCall = new Timers.DelayedCall(500, () => {
@@ -50,7 +48,7 @@ class GoLiveQualityManager extends TypedEventEmitter {
   onIncomingVideoEnabled(incomingVideoEnabled) {
     const self = this;
     if (this.incomingVideoEnabled !== incomingVideoEnabled) {
-      logger = self.logger;
+      const logger = self.logger;
       logger.info("onIncomingVideoEnabled", incomingVideoEnabled);
       self.incomingVideoEnabled = incomingVideoEnabled;
       self.update();

@@ -1,13 +1,13 @@
-// Module ID: 20675
-// Function ID: 20676
+// Module ID: 20678
+// Function ID: 20679
 // Name: BackgroundSyncManager
-// Dependencies: [502, 1392, 7783, 20676, 2]
+// Dependencies: [502, 1392, 7785, 20679, 2]
 
-// Module 20675 (BackgroundSyncManager)
-import background_sync_BackgroundSync from "background_sync/BackgroundSync" /* 20676 */;
+// Module 20678 (BackgroundSyncManager)
+import background_sync_BackgroundSync from "background_sync/BackgroundSync" /* 20679 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1392 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;
 
 class BackgroundSyncManager extends AutomaticLifecycleManager {

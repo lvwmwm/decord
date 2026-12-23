@@ -1,12 +1,12 @@
-// Module ID: 16897
-// Function ID: 16898
+// Module ID: 16899
+// Function ID: 16900
 // Name: ApplicationSubscriptionsActionCreators
-// Dependencies: [5, 1071, 572, 11221, 7911, 2]
+// Dependencies: [5, 1071, 572, 11223, 7913, 2]
 // Exports: dismissApplicationSubscriptionExpirationNotice, fetchAllSubscriptionListingsDataForApplication, fetchEntitlementsForGuild
 
-// Module 16897 (ApplicationSubscriptionsActionCreators)
+// Module 16899 (ApplicationSubscriptionsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ApplicationSubscriptionsHttpApiAll from "ApplicationSubscriptionsHttpApi" /* 11221 */;
+import ApplicationSubscriptionsHttpApiAll from "ApplicationSubscriptionsHttpApi" /* 11223 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

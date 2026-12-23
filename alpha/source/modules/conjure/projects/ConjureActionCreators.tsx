@@ -1,30 +1,30 @@
-// Module ID: 7982
-// Function ID: 7983
+// Module ID: 7984
+// Function ID: 7985
 // Name: ConjureActionCreators
-// Dependencies: [109, 5, 7983, 5260, 5575, 1392, 7984, 7987, 5550, 1071, 6264, 4, 572, 1289, 7988, 5604, 7990, 559, 7991, 7992, 7994, 5551, 7833, 8015, 8016, 8018, 5488, 8019, 8022, 1083, 8033, 2]
+// Dependencies: [109, 5, 7985, 5262, 5577, 1392, 7986, 7989, 5552, 1071, 6266, 4, 572, 1289, 7990, 5606, 7992, 559, 7993, 7994, 7996, 5553, 7835, 8017, 8018, 8020, 5490, 8021, 8024, 1083, 8035, 2]
 // Exports: applyPublishedPreview, applyRemixPreview, approveConjureBotPermissions, clearGlobalChatProject, createProject, createRemix, deleteProjectInBackground, fetchApplicationChannels, fetchMissingConjureProjectNow, fetchProjectLimit, grantConjureDiscordAccess, installConjureProjectForCollaborator, isConjureProjectReadDone, isConjureProjectUnavailable, listGuildProjects, loadMissingConjureProjects, makeConjureProjectPersonal, prefetchProject, refetchProjectsAfterReconnect, refreshPreviewApplication, selectGlobalChatProject, setConjureProjectServer, setSelectedProjectForGuild, takePrefetchedRead
 
-// Module 7982 (ConjureActionCreators)
+// Module 7984 (ConjureActionCreators)
 import logger_Logger from "logger/Logger" /* 4 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ReadStateConstants from "ReadStateConstants" /* 6264 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7991 */;
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7992 */;
-import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7994 */;
-import releaseConjurePreviewFrameDefault from "releaseConjurePreviewFrame" /* 8019 */;
-import conjureAppInServer from "conjureAppInServer" /* 8022 */;
+import ReadStateConstants from "ReadStateConstants" /* 6266 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7993 */;
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7994 */;
+import prefetchConjurePreviewFrame from "prefetchConjurePreviewFrame" /* 7996 */;
+import releaseConjurePreviewFrameDefault from "releaseConjurePreviewFrame" /* 8021 */;
+import conjureAppInServer from "conjureAppInServer" /* 8024 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7983 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import ReadStateStore from "ReadStateStore" /* 5575 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7985 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import ReadStateStore from "ReadStateStore" /* 5577 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureTurnedOffBotPermissionsStore from "ConjureTurnedOffBotPermissionsStore" /* 7984 */;
-import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7987 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import ConjureTurnedOffBotPermissionsStore from "ConjureTurnedOffBotPermissionsStore" /* 7986 */;
+import ConjureLastIntegrationStatusStore from "ConjureLastIntegrationStatusStore" /* 7989 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -876,7 +876,7 @@ function applyProjectRead(projectId, project, applied, arg3) {
       obj = { bot_permissions_changed: null, integration_installed: null, preview_ready: null, has_activity: null, owner_authorization_revoked: null, test_app_authorization_missing: true === project.test_app_authorization_missing, preview_app_channels: null, approvable_bot_permissions: null, pending_bot_permissions: null, approved_bot_permissions: null, removed_bot_permissions: null, cover_image: null, preview_cover_image: null };
       ({ bot_permissions_changed: obj.bot_permissions_changed, integration_installed: obj.integration_installed, preview_ready: obj.preview_ready, has_activity: obj.has_activity, owner_authorization_revoked: obj.owner_authorization_revoked } = project);
       ({ preview_app_channels: obj.preview_app_channels, approvable_bot_permissions: obj.approvable_bot_permissions, pending_bot_permissions: obj.pending_bot_permissions, approved_bot_permissions: obj.approved_bot_permissions, removed_bot_permissions: obj.removed_bot_permissions, cover_image: obj.cover_image, preview_cover_image: obj.preview_cover_image } = project);
-      const obj3 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj, staleBotPermissions: "code" };
+      const obj3 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId, integrationStatus: obj, staleBotPermissions: "clearTimeout" };
       const tmp9Result = DispatcherDefault;
       tmp9Result.dispatch(obj3);
     }
@@ -2051,7 +2051,7 @@ export function applyRemixPreview(id, remix_preview) {
   obj.dispatch(obj2);
   const obj3 = { preview_ready: true, has_activity: remix_preview.has_activity, preview_app_channels: remix_preview.preview_app_channels, integration_installed: false, bot_permissions_changed: false, owner_authorization_revoked: false };
   const obj4 = DispatcherDefault;
-  const obj5 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId: id, integrationStatus: obj3, staleBotPermissions: "code" };
+  const obj5 = { type: "CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE", projectId: id, integrationStatus: obj3, staleBotPermissions: "clearTimeout" };
   obj4.dispatch(obj5);
   const obj6 = { type: "CONJURE_PROJECT_PUBLISH_STATUS_UPDATE", projectId: id, publishState: "not_live", surface: str, previewAppChannels: remix_preview.preview_app_channels };
   str = null;

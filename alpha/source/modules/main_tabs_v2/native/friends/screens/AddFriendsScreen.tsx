@@ -1,30 +1,30 @@
-// Module ID: 20078
-// Function ID: 20079
+// Module ID: 20080
+// Function ID: 20081
 // Name: AddFriendsScreen
-// Dependencies: [32, 5, 19, 17, 10013, 5338, 1392, 14140, 1071, 14118, 21, 5396, 575, 14116, 8160, 6113, 1114, 10920, 14120, 1383, 7832, 7859, 7583, 20079, 5932, 1259, 5975, 563, 12, 5596, 18777, 7838, 10814, 10945, 6865, 10811, 7020, 6117, 6978, 20080, 20081, 20083, 20084, 2]
+// Dependencies: [32, 5, 19, 17, 10015, 5340, 1392, 14142, 1071, 14120, 21, 5398, 575, 14118, 8162, 6115, 1114, 10922, 14122, 1383, 7834, 7861, 7585, 20081, 5934, 1259, 5977, 563, 12, 5598, 18779, 7840, 10816, 10947, 6867, 10813, 7022, 6119, 6980, 20082, 20083, 20085, 20086, 2]
 // Exports: default
 
-// Module 20078 (AddFriendsScreen)
+// Module 20080 (AddFriendsScreen)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8160 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14116 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 14118 */;
-import FriendsScreenConstants from "FriendsScreenConstants" /* 14140 */;
-import IncomingRequestRow from "IncomingRequestRow" /* 20081 */;
-import ContactSuggestionRow2 from "ContactSuggestionRow" /* 20083 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8162 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14118 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 14120 */;
+import FriendsScreenConstants from "FriendsScreenConstants" /* 14142 */;
+import IncomingRequestRow from "IncomingRequestRow" /* 20083 */;
+import ContactSuggestionRow2 from "ContactSuggestionRow" /* 20085 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 10013 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 10015 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let c5, constants;
@@ -134,12 +134,12 @@ let props = function _handleShare() {
   return obj(...arguments);
 };
 function areHydratedGameFriendRequestRowStatesEqual(arr, arg1) {
-  const f122469 = (user, index) => user.user === closure_0[index].user && user.applicationId === closure_0[index].applicationId;
+  const f122499 = (user, index) => user.user === closure_0[index].user && user.applicationId === closure_0[index].applicationId;
   let closure_0 = arg1;
   let tmp = arr === arg1;
   if (!tmp) {
-    tmp = arr.length === arg1.length && arr.every(f122469);
-    const tmp2 = arr.length === arg1.length && arr.every(f122469);
+    tmp = arr.length === arg1.length && arr.every(f122499);
+    const tmp2 = arr.length === arg1.length && arr.every(f122499);
   }
   return tmp;
 }

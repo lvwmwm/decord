@@ -1,15 +1,15 @@
-// Module ID: 13932
-// Function ID: 13933
+// Module ID: 13934
+// Function ID: 13935
 // Name: GuildDismissibleContentUtils
-// Dependencies: [1234, 1071, 5243, 1081, 5231, 504, 5229, 1259, 5232, 2]
+// Dependencies: [1234, 1071, 5245, 1081, 5233, 504, 5231, 1259, 5234, 2]
 // Exports: isContentDismissed, markContentAsDismissed, unmarkContentAsDismissed, useIsContentDismissed
 
-// Module 13932 (GuildDismissibleContentUtils)
+// Module 13934 (GuildDismissibleContentUtils)
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5231 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5233 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import size from "module_2" /* 2 */;
 
@@ -70,7 +70,7 @@ export function markContentAsDismissed(GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMA
   const tmp4 = arg2;
   if (tmp4) {
     let UNKNOWN = AUTO_DISMISS;
-    const obj2 = { type: tmp(5232).DismissibleGuildContent[GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK], guild_id: guildId, action: UNKNOWN };
+    const obj2 = { type: tmp(5234).DismissibleGuildContent[GUILD_POWERUP_CHOICE_SKU_PURCHASE_COACHMARK], guild_id: guildId, action: UNKNOWN };
     const track = AnalyticsUtilsDefault.track;
     const DISMISSIBLE_CONTENT_DISMISSED = AnalyticEvents.DISMISSIBLE_CONTENT_DISMISSED;
     AnalyticsUtilsDefault;

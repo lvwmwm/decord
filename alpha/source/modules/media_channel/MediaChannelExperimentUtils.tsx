@@ -1,10 +1,10 @@
-// Module ID: 9392
-// Function ID: 9393
+// Module ID: 9394
+// Function ID: 9395
 // Name: MediaChannelExperimentUtils
 // Dependencies: [1071, 2]
 // Exports: useGuildEligibleForMediaChannels
 
-// Module 9392 (MediaChannelExperimentUtils)
+// Module 9394 (MediaChannelExperimentUtils)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

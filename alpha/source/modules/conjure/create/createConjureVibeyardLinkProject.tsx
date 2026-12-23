@@ -1,14 +1,14 @@
-// Module ID: 19851
-// Function ID: 19852
+// Module ID: 19853
+// Function ID: 19854
 // Name: createConjureVibeyardLinkProject
-// Dependencies: [5, 8034, 7995, 1114, 4497, 11051, 11069, 572, 7982, 7990, 11039, 11045, 11071, 2]
+// Dependencies: [5, 8036, 7997, 1114, 4499, 11053, 11071, 572, 7984, 7992, 11041, 11047, 11073, 2]
 // Exports: default
 
-// Module 19851 (createConjureVibeyardLinkProject)
-import ConjureConnectionStore2 from "ConjureConnectionStore" /* 8034 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11051 */;
+// Module 19853 (createConjureVibeyardLinkProject)
+import ConjureConnectionStore2 from "ConjureConnectionStore" /* 8036 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11053 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7995 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7997 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, closure_4, closure_5, connState, dispatch, externalAppName, guild_id, message, name, opened, projectId, v0;

@@ -1,21 +1,21 @@
-// Module ID: 20314
-// Function ID: 20315
+// Module ID: 20317
+// Function ID: 20318
 // Name: IncentivizedAccountLinkConfirmationBottomSheet
-// Dependencies: [19, 1071, 21, 20315, 1114, 3975, 5937, 15152, 575, 5832, 6111, 2198, 2]
+// Dependencies: [19, 1071, 21, 20318, 1114, 3977, 5939, 15154, 575, 5834, 6113, 2198, 2]
 // Exports: default
 
-// Module 20314 (IncentivizedAccountLinkConfirmationBottomSheet)
+// Module 20317 (IncentivizedAccountLinkConfirmationBottomSheet)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
-import _modDef3975 from "module_3975" /* 3975 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import components_Button_Button from "components/Button/Button" /* 5937 */;
-import LinkingDefault from "Linking" /* 6111 */;
-import WindowLaunchIcon2 from "WindowLaunchIcon" /* 15152 */;
-import IncentivizedAccountLinkConfirmationPromoSheetDefault from "IncentivizedAccountLinkConfirmationPromoSheet" /* 20315 */;
+import _modDef3977 from "module_3977" /* 3977 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import components_Button_Button from "components/Button/Button" /* 5939 */;
+import LinkingDefault from "Linking" /* 6113 */;
+import WindowLaunchIcon2 from "WindowLaunchIcon" /* 15154 */;
+import IncentivizedAccountLinkConfirmationPromoSheetDefault from "IncentivizedAccountLinkConfirmationPromoSheet" /* 20318 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -48,5 +48,5 @@ export default function IncentivizedAccountLinkConfirmationBottomSheet(orbCount)
   intl3 = intl4.intl;
   ({ size: "sm", color: nativeDefault.colors.WHITE });
   const WindowLaunchIcon = WindowLaunchIcon2.WindowLaunchIcon;
-  return <tmp title={intl.formatToPlainString(_modDef3975.g56Cg0, { orbCount })} description={intl2.string(_modDef3975["Mh/Ooc"])} actions={null} />;
+  return <tmp title={intl.formatToPlainString(_modDef3977.g56Cg0, { orbCount })} description={intl2.string(_modDef3977["Mh/Ooc"])} actions={null} />;
 };

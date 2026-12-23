@@ -1,12 +1,12 @@
-// Module ID: 16935
-// Function ID: 16936
+// Module ID: 16937
+// Function ID: 16938
 // Name: screenCaptureEvents
-// Dependencies: [6081, 1071, 16846, 2]
+// Dependencies: [6083, 1071, 16848, 2]
 
-// Module 16935 (screenCaptureEvents)
+// Module 16937 (screenCaptureEvents)
 import Constants2 from "Constants" /* 1071 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16846 */;
-import Constants from "Constants" /* 6081 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16848 */;
+import Constants from "Constants" /* 6083 */;
 import size from "module_2" /* 2 */;
 
 let RPC_AUTHENTICATED_SCOPE;

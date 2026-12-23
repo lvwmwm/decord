@@ -1,11 +1,11 @@
-// Module ID: 8020
-// Function ID: 8021
+// Module ID: 8022
+// Function ID: 8023
 // Name: frameRunsInBackground
-// Dependencies: [5578, 2]
+// Dependencies: [5580, 2]
 // Exports: default
 
-// Module 8020 (frameRunsInBackground)
-import FramesConstants from "FramesConstants" /* 5578 */;
+// Module 8022 (frameRunsInBackground)
+import FramesConstants from "FramesConstants" /* 5580 */;
 import size from "module_2" /* 2 */;
 
 const isLaunched = FramesConstants.isLaunched;

@@ -1,7 +1,9 @@
 // Module ID: 5560
 // Function ID: 5561
-// Dependencies: []
+// Dependencies: [5561]
 
 // Module 5560
+import _mod5561 from "module_5561" /* 5561 */;
 
-export default "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED";
+
+export default _mod5561();

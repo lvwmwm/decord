@@ -1,19 +1,19 @@
-// Module ID: 14866
-// Function ID: 14867
+// Module ID: 14868
+// Function ID: 14869
 // Name: UserSettingsSoundboardVolume
-// Dependencies: [19, 17, 1071, 21, 5396, 14867, 7832, 14853, 1114, 7020, 14862, 12284, 5923, 2198, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 14869, 7834, 14855, 1114, 7022, 14864, 12286, 5925, 2198, 2]
 // Exports: default
 
-// Module 14866 (UserSettingsSoundboardVolume)
+// Module 14868 (UserSettingsSoundboardVolume)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7832 */;
-import SoundboardActionCreators from "SoundboardActionCreators" /* 12284 */;
-import VolumeSliderDefault from "VolumeSlider" /* 14862 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
+import SoundboardActionCreators from "SoundboardActionCreators" /* 12286 */;
+import VolumeSliderDefault from "VolumeSlider" /* 14864 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -41,14 +41,14 @@ export default function SoundboardVolume() {
   let obj9;
   let tmp3;
   const tmp = closure_8();
-  let obj = analyticsLocations(14867);
+  let obj = analyticsLocations(14869);
   const amplitudinalSoundboardVolume = obj.getAmplitudinalSoundboardVolume();
   analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   const obj2 = { title: intl.string(analyticsLocations(1114).t.xbMc8r), hasIcons: false, children: closure_5(TableRow, obj3) };
-  const UserSettingsTableRowGroup = analyticsLocations(14853).UserSettingsTableRowGroup;
+  const UserSettingsTableRowGroup = analyticsLocations(14855).UserSettingsTableRowGroup;
   intl = analyticsLocations(1114).intl;
   obj3 = { label: intl2.string(analyticsLocations(1114).t.wQKOBb), subLabel: closure_7(closure_6, obj4) };
-  TableRow = analyticsLocations(7020).TableRow;
+  TableRow = analyticsLocations(7022).TableRow;
   intl2 = analyticsLocations(1114).intl;
   obj4 = { children: items };
   const obj5 = { style: tmp.slider, children: closure_5(tmp3, obj6) };
@@ -65,7 +65,7 @@ export default function SoundboardVolume() {
   intl3 = analyticsLocations(1114).intl;
   items = [closure_5(View, obj5), ];
   const obj7 = { style: tmp.text, variant: "body-sm/medium", children: format(BPbGq7, obj8) };
-  const Text = analyticsLocations(5923).Text;
+  const Text = analyticsLocations(5925).Text;
   const intl4 = analyticsLocations(1114).intl;
   format = intl4.format;
   obj8 = { helpCenterArticle: obj9.getArticleURL(HelpdeskArticles.SOUNDBOARD) };

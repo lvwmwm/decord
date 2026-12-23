@@ -1,10 +1,10 @@
-// Module ID: 5401
-// Function ID: 5402
+// Module ID: 5403
+// Function ID: 5404
 // Name: MessageConstants
 // Dependencies: [1071, 1088, 559, 2]
 // Exports: isChannelStreamMessage
 
-// Module 5401 (MessageConstants)
+// Module 5403 (MessageConstants)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import Backoff_mod from "Backoff" /* 559 */;

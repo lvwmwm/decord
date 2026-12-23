@@ -1,13 +1,13 @@
-// Module ID: 19611
-// Function ID: 19612
+// Module ID: 19613
+// Function ID: 19614
 // Name: ConjureSecretRequestState
-// Dependencies: [32, 19, 1114, 4497, 7976, 2]
+// Dependencies: [32, 19, 1114, 4499, 7978, 2]
 // Exports: secretRequestStatuses, useSecretRequestStatusChanged
 
-// Module 19611 (ConjureSecretRequestState)
+// Module 19613 (ConjureSecretRequestState)
 import intl3 from "intl" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import conjureChatTurns from "conjureChatTurns" /* 7976 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import conjureChatTurns from "conjureChatTurns" /* 7978 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -18,10 +18,10 @@ function isSecretsSavedMessage(content) {
   const str = content.content;
   const trimmed = str.trim();
   const intl = intl3.intl;
-  let tmp5 = trimmed === intl.string(_modDef4497.UGqnoV);
+  let tmp5 = trimmed === intl.string(_modDef4499.UGqnoV);
   if (!tmp5) {
     const intl2 = intl3.intl;
-    tmp5 = trimmed === intl2.string(_modDef4497.sMQt5O);
+    tmp5 = trimmed === intl2.string(_modDef4499.sMQt5O);
   }
   return tmp5;
 }

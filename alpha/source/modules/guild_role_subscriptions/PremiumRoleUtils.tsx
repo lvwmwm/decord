@@ -1,10 +1,10 @@
-// Module ID: 5319
-// Function ID: 5320
+// Module ID: 5321
+// Function ID: 5322
 // Name: PremiumRoleUtils
 // Dependencies: [2]
 // Exports: isSubscriptionRole, isSubscriptionRoleAvailableForPurchase
 
-// Module 5319 (PremiumRoleUtils)
+// Module 5321 (PremiumRoleUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_role_subscriptions/PremiumRoleUtils.tsx");

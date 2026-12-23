@@ -1,14 +1,14 @@
-// Module ID: 17446
-// Function ID: 17447
+// Module ID: 17448
+// Function ID: 17449
 // Name: FamilyCenterScheduleDowntimeSetting
-// Dependencies: [8656, 1071, 12305, 1114, 2933, 17447, 2]
+// Dependencies: [8658, 1071, 12307, 1114, 2935, 17449, 2]
 
-// Module 17446 (FamilyCenterScheduleDowntimeSetting)
+// Module 17448 (FamilyCenterScheduleDowntimeSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef2933 from "module_2933" /* 2933 */;
-import SettingsConstants from "SettingsConstants" /* 8656 */;
-import SettingBuilders from "SettingBuilders" /* 12305 */;
+import _modDef2935 from "module_2935" /* 2935 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import SettingBuilders from "SettingBuilders" /* 12307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ const UserSettingsSections = Constants.UserSettingsSections;
 const obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef2933["w/ISB8"]);
+    return intl.string(_modDef2935["w/ISB8"]);
   },
   parent: MobileUserSettings.FAMILY_CENTER_PARENTAL_CONTROLS_SETTINGS,
   unsearchable: true,

@@ -1,9 +1,9 @@
-// Module ID: 6914
-// Function ID: 6915
+// Module ID: 6916
+// Function ID: 6917
 // Name: MarkupHeadingRule
 // Dependencies: [2077, 2]
 
-// Module 6914 (MarkupHeadingRule)
+// Module 6916 (MarkupHeadingRule)
 import _mod2077 from "module_2077" /* 2077 */;
 import size from "module_2" /* 2 */;
 

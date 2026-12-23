@@ -1,10 +1,10 @@
-// Module ID: 19861
-// Function ID: 19862
+// Module ID: 19863
+// Function ID: 19864
 // Name: ConjureTimeFormat
 // Dependencies: [2]
 // Exports: formatClockTime
 
-// Module 19861 (ConjureTimeFormat)
+// Module 19863 (ConjureTimeFormat)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/debug/ConjureTimeFormat.tsx");

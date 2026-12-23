@@ -1,15 +1,15 @@
-// Module ID: 15436
-// Function ID: 15437
+// Module ID: 15438
+// Function ID: 15439
 // Name: UserProfileGameCoverGrid
-// Dependencies: [19, 17, 21, 5396, 15383, 15435, 2]
+// Dependencies: [19, 17, 21, 5398, 15385, 15437, 2]
 // Exports: default
 
-// Module 15436 (UserProfileGameCoverGrid)
+// Module 15438 (UserProfileGameCoverGrid)
 import react_native from "react-native" /* 17 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15383 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15385 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -37,7 +37,7 @@ export default function UserProfileGameCoverGrid(coverWidth) {
   ({ games, columns } = coverWidth);
   const tmp = closure_7();
   react = tmp;
-  let obj = coverWidth(15435);
+  let obj = coverWidth(15437);
   const expandableItems = obj.useExpandableItems(games, 2 * columns);
   const visibleItems = expandableItems.visibleItems;
   let items = [tmp.cover, coverWidth];
@@ -64,7 +64,7 @@ export default function UserProfileGameCoverGrid(coverWidth) {
   const tmp7 = closure_4;
   if (tmp7Result) {
     const obj3 = { expanded, hiddenCount, onPress: toggleExpanded };
-    tmp7Result = tmp7(tmp2(15435).WidgetViewMoreButton, obj3);
+    tmp7Result = tmp7(tmp2(15437).WidgetViewMoreButton, obj3);
   }
   children[1] = tmp7Result;
   return tmp5(tmp6, { children });

@@ -1,10 +1,10 @@
-// Module ID: 18669
-// Function ID: 18670
+// Module ID: 18671
+// Function ID: 18672
 // Name: RegistrationHandoff
 // Dependencies: [2]
 // Exports: clearRegistrationHandoff, hasRegistrationHandoff, setRegistrationHandoff
 
-// Module 18669 (RegistrationHandoff)
+// Module 18671 (RegistrationHandoff)
 import size from "module_2" /* 2 */;
 
 let c0 = false;

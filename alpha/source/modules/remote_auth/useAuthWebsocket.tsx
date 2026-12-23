@@ -1,13 +1,13 @@
-// Module ID: 18714
-// Function ID: 18715
+// Module ID: 18716
+// Function ID: 18717
 // Name: useAuthWebsocket
-// Dependencies: [5, 32, 19, 1071, 3, 18713, 559, 7508, 16014, 18715, 1109, 1289, 6072, 18717, 2]
+// Dependencies: [5, 32, 19, 1071, 3, 18715, 559, 7510, 16016, 18717, 1109, 1289, 6074, 18719, 2]
 // Exports: useAuthWebsocket
 
-// Module 18714 (useAuthWebsocket)
+// Module 18716 (useAuthWebsocket)
 import LoggerDefault from "Logger" /* 3 */;
-import typing from "typing" /* 18713 */;
-import RemoteAuthCryptoDefault from "RemoteAuthCrypto" /* 18715 */;
+import typing from "typing" /* 18715 */;
+import RemoteAuthCryptoDefault from "RemoteAuthCrypto" /* 18717 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -15,7 +15,7 @@ import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c2, closure_1, closure_2, fingerprint, importDefault, logger, nonce, user;
+let _require, c2, closure_1, closure_2, fingerprint, importDefault, nonce, user;
 
 let metroImportDefault;
 let metroRequire;
@@ -46,7 +46,7 @@ export function useAuthWebsocket(callback, arg1) {
   const tmp6 = first1(react.useState(obj), 2);
   const state = tmp6[0];
   let closure_7 = tmp6[1];
-  logger = react.useRef(null);
+  const logger = react.useRef(null);
   const memo = react.useMemo(() => {
     const tmp = new closure_1(flag[6])(1500, 30000);
     return tmp;

@@ -1,7 +1,7 @@
 // Module ID: 2151
 // Function ID: 2152
 // Name: ApplicationRecord
-// Dependencies: [1412, 2152, 1411, 2153, 1368, 1083, 2158, 1419, 2159, 11, 2160, 2]
+// Dependencies: [1412, 2152, 1411, 2153, 1368, 1083, 2158, 1419, 2159, 11, 2126, 2160, 2]
 // Exports: createExecutable
 
 // Module 2151 (ApplicationRecord)
@@ -9,6 +9,7 @@ import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import ApplicationConstants from "ApplicationConstants" /* 1368 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import Server from "Server" /* 2126 */;
 import ApplicationOverlayMethodFlags from "ApplicationOverlayMethodFlags" /* 2159 */;
 import Record from "Record" /* 1412 */;
 import CompanyRecord from "CompanyRecord" /* 2152 */;
@@ -680,6 +681,20 @@ class ApplicationRecord extends BasicApplicationRecord {
   }
 }
 const prototype = ApplicationRecord.prototype;
+Object.defineProperty(prototype, "hasOfficialGameLink", {
+  get: function hasOfficialGameLink() {
+    const linkedGames = this.linkedGames;
+    let flag;
+    if (linkedGames != null) {
+      flag = linkedGames.some((type) => type.type === Server.GameLinkTypes.OFFICIAL);
+    }
+    if (flag == null) {
+      flag = false;
+    }
+    return flag;
+  },
+  set: undefined
+});
 Object.defineProperty(prototype, "isEmbedded", {
   get: function isEmbedded() {
     const obj = require("EmbeddedSurfaceUtils");

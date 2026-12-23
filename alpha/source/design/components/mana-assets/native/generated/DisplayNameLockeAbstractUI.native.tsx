@@ -1,14 +1,14 @@
-// Module ID: 20115
-// Function ID: 20116
+// Module ID: 20117
+// Function ID: 20118
 // Name: DisplayNameLockeAbstractUI
-// Dependencies: [19, 21, 20116, 20117, 20118, 7120, 6119, 2]
+// Dependencies: [19, 21, 20118, 20119, 20120, 7122, 6121, 2]
 
-// Module 20115 (DisplayNameLockeAbstractUI)
+// Module 20117 (DisplayNameLockeAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7120 */;
-import _modDef20116 from "module_20116" /* 20116 */;
-import _modDef20117 from "module_20117" /* 20117 */;
+import react_native from "react-native" /* 7122 */;
 import _modDef20118 from "module_20118" /* 20118 */;
+import _modDef20119 from "module_20119" /* 20119 */;
+import _modDef20120 from "module_20120" /* 20120 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class DisplayNameLockeAbstractUI {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20116 };
+let obj2 = { uri: _modDef20118 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20117 };
+let obj3 = { uri: _modDef20119 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20118 };
+obj[3] = { uri: _modDef20120 };
 DisplayNameLockeAbstractUI.asset = { kind: "illustration", width: 288, height: 123 };
-({ uri: _modDef20118 });
+({ uri: _modDef20120 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DisplayNameLockeAbstractUI.native.tsx");
 

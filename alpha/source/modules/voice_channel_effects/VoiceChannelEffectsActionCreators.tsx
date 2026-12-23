@@ -1,18 +1,18 @@
-// Module ID: 14868
-// Function ID: 14869
+// Module ID: 14870
+// Function ID: 14871
 // Name: VoiceChannelEffectsActionCreators
-// Dependencies: [6281, 5300, 5588, 14869, 14692, 1071, 6908, 12, 14691, 1289, 14870, 7859, 6910, 5762, 5775, 2]
+// Dependencies: [6283, 5302, 5590, 14871, 14694, 1071, 6910, 12, 14693, 1289, 14872, 7861, 6912, 5764, 5777, 2]
 // Exports: sendVoiceChannelCustomCallSoundEffect, sendVoiceChannelSoundboardEcho, sendVoiceChannelSoundboardEffect
 
-// Module 14868 (VoiceChannelEffectsActionCreators)
-import QualtricsActionCreators from "QualtricsActionCreators" /* 5762 */;
-import SurveyActionTypes from "SurveyActionTypes" /* 5775 */;
-import SoundboardConstants from "SoundboardConstants" /* 6908 */;
-import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 14692 */;
-import EmojiStore from "EmojiStore" /* 6281 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
-import VoiceStateStore from "VoiceStateStore" /* 5588 */;
-import VoiceChannelEffectsPersistedStore from "VoiceChannelEffectsPersistedStore" /* 14869 */;
+// Module 14870 (VoiceChannelEffectsActionCreators)
+import QualtricsActionCreators from "QualtricsActionCreators" /* 5764 */;
+import SurveyActionTypes from "SurveyActionTypes" /* 5777 */;
+import SoundboardConstants from "SoundboardConstants" /* 6910 */;
+import VoiceChannelEffectsConstants from "VoiceChannelEffectsConstants" /* 14694 */;
+import EmojiStore from "EmojiStore" /* 6283 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
+import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import VoiceChannelEffectsPersistedStore from "VoiceChannelEffectsPersistedStore" /* 14871 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -51,8 +51,8 @@ export function sendVoiceChannelCustomCallSoundEffect(id, soundById, arg2) {
 
   });
   const items = [];
-  const tmp7 = abortController(14870);
-  items[0] = abortController(7859).CHANNEL_CALL;
+  const tmp7 = abortController(14872);
+  items[0] = abortController(7861).CHANNEL_CALL;
   tmp7(items, arg2, soundById, require("SoundboardTypes").AnalyticsSoundType.ENTRY);
 }
 export function sendVoiceChannelSoundboardEffect(arg0, emojiId, arg2, arg3, arg4) {
@@ -96,7 +96,7 @@ export function sendVoiceChannelSoundboardEffect(arg0, emojiId, arg2, arg3, arg4
   }, () => {
 
   });
-  const tmp9 = abortController(14870);
+  const tmp9 = abortController(14872);
   if (arg3 == null) {
     items = [];
   }
@@ -122,9 +122,9 @@ export function sendVoiceChannelSoundboardEcho(arg0, soundId, arg2, arg3) {
   postResult.then(closure_9, () => {
 
   });
-  const tmp6 = abortController(14870);
+  const tmp6 = abortController(14872);
   if (arg3 == null) {
     items = [];
   }
-  tmp6(items, arg2, soundId, tmp2(6910).AnalyticsSoundType.ECHO);
+  tmp6(items, arg2, soundId, tmp2(6912).AnalyticsSoundType.ECHO);
 }

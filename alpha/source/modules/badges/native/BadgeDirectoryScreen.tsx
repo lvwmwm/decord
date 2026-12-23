@@ -1,18 +1,18 @@
-// Module ID: 14386
-// Function ID: 14387
+// Module ID: 14388
+// Function ID: 14389
 // Name: BadgeDirectoryScreen
-// Dependencies: [19, 1392, 21, 5396, 7106, 575, 504, 1114, 7048, 14385, 14387, 7532, 12621, 2]
+// Dependencies: [19, 1392, 21, 5398, 7108, 575, 504, 1114, 7050, 14387, 14389, 7534, 12623, 2]
 // Exports: default
 
-// Module 14386 (BadgeDirectoryScreen)
+// Module 14388 (BadgeDirectoryScreen)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 7048 */;
-import NavigatorConstants from "NavigatorConstants" /* 7106 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14385 */;
+import NavigatorHeader from "NavigatorHeader" /* 7050 */;
+import NavigatorConstants from "NavigatorConstants" /* 7108 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14387 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let currentUser, dependencyMap;
@@ -89,14 +89,14 @@ export default function BadgeDirectoryScreen(targetUserId) {
         obj3 = NavigatorHeader;
         return obj;
       }, items2);
-      const tmp2Result = targetUserId(14385);
+      const tmp2Result = targetUserId(14387);
       if (tmp2Result.isBadgeDirectoryIOSPageSheet()) {
         const obj4 = { screens: memo, initialRouteName, headerStatusBarHeight: 0, headerStyle: null, viewStyle: null };
         ({ sheetHeader: obj6.headerStyle, view: obj6.viewStyle } = tmp);
-        tmp9Result = tmp9(tmp2(7532).Navigator, obj4);
+        tmp9Result = tmp9(tmp2(7534).Navigator, obj4);
       } else {
         const obj5 = { screens: memo, initialRouteName, viewStyle: tmp.view };
-        tmp9Result = tmp9(tmp2(12621).Modal, obj5);
+        tmp9Result = tmp9(tmp2(12623).Modal, obj5);
       }
       return tmp9Result;
     }

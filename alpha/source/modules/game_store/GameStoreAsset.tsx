@@ -1,10 +1,10 @@
-// Module ID: 16902
-// Function ID: 16903
+// Module ID: 16904
+// Function ID: 16905
 // Name: GameStoreAsset
 // Dependencies: [2]
 // Exports: transformStoreAssetFromServer
 
-// Module 16902 (GameStoreAsset)
+// Module 16904 (GameStoreAsset)
 import size_mod from "module_2" /* 2 */;
 
 let size = size_mod;

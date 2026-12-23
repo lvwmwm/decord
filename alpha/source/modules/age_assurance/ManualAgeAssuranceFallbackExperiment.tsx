@@ -1,12 +1,12 @@
-// Module ID: 8236
-// Function ID: 8237
+// Module ID: 8238
+// Function ID: 8239
 // Name: ManualAgeAssuranceFallbackExperiment
-// Dependencies: [8237, 1456, 8210, 2]
+// Dependencies: [8239, 1456, 8212, 2]
 // Exports: isManualAgeAssuranceFallbackEnabled
 
-// Module 8236 (ManualAgeAssuranceFallbackExperiment)
-import SafetyHubUtils from "SafetyHubUtils" /* 8210 */;
-import SafetyHubStore from "SafetyHubStore" /* 8237 */;
+// Module 8238 (ManualAgeAssuranceFallbackExperiment)
+import SafetyHubUtils from "SafetyHubUtils" /* 8212 */;
+import SafetyHubStore from "SafetyHubStore" /* 8239 */;
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

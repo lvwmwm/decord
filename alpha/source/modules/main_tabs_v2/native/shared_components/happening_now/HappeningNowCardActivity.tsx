@@ -1,9 +1,9 @@
-// Module ID: 18807
-// Function ID: 18808
+// Module ID: 18809
+// Function ID: 18810
 // Name: HappeningNowCardActivity
-// Dependencies: [19, 17, 5252, 1392, 17910, 1071, 1082, 21, 18808, 18809, 5396, 575, 7832, 504, 7838, 5785, 1259, 11236, 2128, 5975, 18803, 6019, 18810, 17911, 18804, 1189, 18813, 10840, 18814, 10836, 16180, 9626, 6985, 8096, 1114, 5393, 1383, 14962, 6119, 14958, 18805, 18816, 14965, 7967, 18818, 9081, 2]
+// Dependencies: [19, 17, 5254, 1392, 17912, 1071, 1082, 21, 18810, 18811, 5398, 575, 7834, 504, 7840, 5787, 1259, 11238, 2128, 5977, 18805, 6021, 18812, 17913, 18806, 1189, 18815, 10842, 18816, 10838, 16182, 9628, 6987, 8098, 1114, 5395, 1383, 14964, 6121, 14960, 18807, 18818, 14967, 7969, 18820, 9083, 2]
 
-// Module 18807 (HappeningNowCardActivity)
+// Module 18809 (HappeningNowCardActivity)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
@@ -11,24 +11,24 @@ import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActivityTypes from "ActivityTypes" /* 5785 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10840 */;
-import ExperimentalJoinStreamAbstractUI from "ExperimentalJoinStreamAbstractUI" /* 14958 */;
-import StreamPreviewDefault from "StreamPreview" /* 14962 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14965 */;
-import isOnXboxDefault from "isOnXbox" /* 16180 */;
-import useLiveStageData from "useLiveStageData" /* 18805 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18808 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18809 */;
-import HappeningNowAvatarStack2 from "HappeningNowAvatarStack" /* 18816 */;
+import ActivityTypes from "ActivityTypes" /* 5787 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10842 */;
+import ExperimentalJoinStreamAbstractUI from "ExperimentalJoinStreamAbstractUI" /* 14960 */;
+import StreamPreviewDefault from "StreamPreview" /* 14964 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14967 */;
+import isOnXboxDefault from "isOnXbox" /* 16182 */;
+import useLiveStageData from "useLiveStageData" /* 18807 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18810 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 18811 */;
+import HappeningNowAvatarStack2 from "HappeningNowAvatarStack" /* 18818 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import StageInstanceStore from "StageInstanceStore" /* 5252 */;
+import StageInstanceStore from "StageInstanceStore" /* 5254 */;
 import UserStore from "UserStore" /* 1392 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17910 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17912 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -50,7 +50,7 @@ let obj5;
 let size;
 let tmp;
 let unpackModuleId;
-const ColorUtils = tmp(5393);
+const ColorUtils = tmp(5395);
 function IconOrPreview(arg0) {
   let activity;
   let b;
@@ -159,7 +159,7 @@ function IconOrPreview(arg0) {
       const substr = userId.slice(-1);
       tmp2Result = items[substr.charCodeAt(substr, 0) % items.length];
     } else {
-      tmp2Result = tmp2(18818);
+      tmp2Result = tmp2(18820);
     }
     assetImage = tmp2Result;
   }
@@ -379,10 +379,10 @@ const memoResult = react.memo(function ActivityCard(userId) {
     }
     track(ACTIVITY_CARD_CLICKED, obj);
     if (null != stream) {
-      const promise2 = asyncRequire(11236, dependencyMap.paths);
+      const promise2 = asyncRequire(11238, dependencyMap.paths);
       promise2.then((result) => result.default(channelId.channelId, true));
     } else {
-      const promise = asyncRequire(5975, dependencyMap.paths);
+      const promise = asyncRequire(5977, dependencyMap.paths);
       promise.then((result) => {
         const obj = { userId, localUser, sourceAnalyticsLocations };
         return result.default(obj);

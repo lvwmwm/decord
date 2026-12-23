@@ -1,18 +1,18 @@
-// Module ID: 10164
-// Function ID: 10165
+// Module ID: 10166
+// Function ID: 10167
 // Name: ApplicationCommandFrecencyStore
-// Dependencies: [1234, 6893, 1368, 1081, 5612, 12, 504, 572, 2]
+// Dependencies: [1234, 6895, 1368, 1081, 5614, 12, 504, 572, 2]
 // Exports: getFilteredTopCommands, getTopRealCommands
 
-// Module 10164 (ApplicationCommandFrecencyStore)
+// Module 10166 (ApplicationCommandFrecencyStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import ApplicationConstants from "ApplicationConstants" /* 1368 */;
-import FrecencyDefault from "Frecency" /* 5612 */;
+import FrecencyDefault from "Frecency" /* 5614 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6893 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6895 */;
 import size from "module_2" /* 2 */;
 
 let closure_6, recentUses, set;

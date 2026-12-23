@@ -1,14 +1,12 @@
-// Module ID: 6729
-// Function ID: 6730
+// Module ID: 6731
+// Function ID: 6732
 // Name: Queue
 // Dependencies: [3, 8, 2]
 
-// Module 6729 (Queue)
+// Module 6731 (Queue)
 import LoggerDefault from "Logger" /* 3 */;
 import DequeDefault from "Deque" /* 8 */;
 import size from "module_2" /* 2 */;
-
-let logger;
 
 const tmp2 = new LoggerDefault("Queue");
 let closure_2 = tmp2;
@@ -46,12 +44,12 @@ class Queue {
           let queue = self.queue;
           const pendingRetryItem = queue.shift();
           ({ success: closure_2, logId } = pendingRetryItem);
-          logger = self.logger;
+          let logger = self.logger;
           let _HermesInternal = HermesInternal;
           const message = pendingRetryItem.message;
           logger.log("Draining message from queue LogId:" + logId + " QueueLength: " + self.queue.length);
           self.drain(message, (retryAfter, arg1) => {
-            logger = self.logger;
+            const logger = self.logger;
             logger.log("Finished draining message from queue LogId:" + logId + " QueueLength: " + self.queue.length);
             self.draining = false;
             if (null == retryAfter) {

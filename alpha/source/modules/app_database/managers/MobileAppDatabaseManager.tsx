@@ -1,10 +1,10 @@
-// Module ID: 9999
-// Function ID: 10000
+// Module ID: 10001
+// Function ID: 10002
 // Name: MobileAppDatabaseManager
-// Dependencies: [10000, 10002, 10003, 6285, 10005, 10006, 10007, 6326, 10008, 10009, 9952, 10010, 10011, 9966, 9965, 9967, 10012, 2]
+// Dependencies: [10002, 10004, 10005, 6287, 10007, 10008, 10009, 6328, 10010, 10011, 9954, 10012, 10013, 9968, 9967, 9969, 10014, 2]
 
-// Module 9999 (MobileAppDatabaseManager)
-import AppDatabaseManager from "AppDatabaseManager" /* 10000 */;
+// Module 10001 (MobileAppDatabaseManager)
+import AppDatabaseManager from "AppDatabaseManager" /* 10002 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

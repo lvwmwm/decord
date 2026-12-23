@@ -1,8 +1,8 @@
-// Module ID: 13173
-// Function ID: 13174
+// Module ID: 13175
+// Function ID: 13176
 // Dependencies: [2]
 
-// Module 13173
+// Module 13175
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_aura_14_witchy.webp.js");

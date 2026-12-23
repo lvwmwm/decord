@@ -1,20 +1,20 @@
-// Module ID: 7941
-// Function ID: 7942
+// Module ID: 7943
+// Function ID: 7944
 // Name: GuildOfficialMessageUtils
-// Dependencies: [5260, 5328, 5401, 1071, 1089, 671, 5393, 5403, 7942, 504, 7943, 6790, 2]
+// Dependencies: [5262, 5330, 5403, 1071, 1089, 671, 5395, 5405, 7944, 504, 7945, 6792, 2]
 // Exports: canManageGuildOfficialMessages, canSendGuildOfficialMessages, getAccessibleGuildOfficialTextColor, isGuildOfficialMessagesEnabled, showGuildOfficialMessageGradient, showGuildOfficialMessageTextColor, useCanToggleGuildOfficialMessages, useIsGuildOfficialMessagesEnabled
 
-// Module 7941 (GuildOfficialMessageUtils)
+// Module 7943 (GuildOfficialMessageUtils)
 import _modDef671 from "module_671" /* 671 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import ColorUtils from "ColorUtils" /* 5393 */;
-import MessageConstants from "MessageConstants" /* 5401 */;
-import shared from "shared" /* 5403 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6790 */;
-import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperiment" /* 7942 */;
-import ThreadHooks from "ThreadHooks" /* 7943 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
+import ColorUtils from "ColorUtils" /* 5395 */;
+import MessageConstants from "MessageConstants" /* 5403 */;
+import shared from "shared" /* 5405 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6792 */;
+import GuildOfficialMessagesExperimentDefault from "GuildOfficialMessagesExperiment" /* 7944 */;
+import ThreadHooks from "ThreadHooks" /* 7945 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

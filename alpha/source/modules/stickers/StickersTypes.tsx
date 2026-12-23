@@ -1,12 +1,12 @@
-// Module ID: 6324
-// Function ID: 6325
+// Module ID: 6326
+// Function ID: 6327
 // Name: StickersTypes
-// Dependencies: [5262, 5403, 2]
+// Dependencies: [5264, 5405, 2]
 // Exports: isAnimatedSticker, isCustomSticker
 
-// Module 6324 (StickersTypes)
-import js_shim_PlainRecord from "js_shim/PlainRecord" /* 5262 */;
-import shared from "shared" /* 5403 */;
+// Module 6326 (StickersTypes)
+import js_shim_PlainRecord from "js_shim/PlainRecord" /* 5264 */;
+import shared from "shared" /* 5405 */;
 import size from "module_2" /* 2 */;
 
 const TypeTag = js_shim_PlainRecord.TypeTag;

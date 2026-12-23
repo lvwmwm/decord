@@ -1,20 +1,20 @@
-// Module ID: 21095
-// Function ID: 21096
+// Module ID: 21098
+// Function ID: 21099
 // Name: InRolePromptNotice
-// Dependencies: [19, 17, 1071, 21, 5396, 575, 1410, 21096, 1189, 12981, 5923, 1114, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 1410, 21099, 1189, 12983, 5925, 1114, 2]
 // Exports: default
 
-// Module 21095 (InRolePromptNotice)
+// Module 21098 (InRolePromptNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12981 */;
-import GuildSettingsUtils from "GuildSettingsUtils" /* 21096 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12983 */;
+import GuildSettingsUtils from "GuildSettingsUtils" /* 21099 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -49,7 +49,7 @@ export default function InRolePromptNotice(role) {
       const obj3 = { style: tmp.icon, source: AssetRegistryDefault, color: nativeDefault.unsafe_rawColors.YELLOW_300 };
       const items = [hasOwnProperty(Icon, obj3), ];
       const obj4 = { style: tmp.promptText, variant: "body-sm/medium", children: intl2.string(intl3.t.YRbgXz) };
-      const Text2 = tmp2(5923).Text;
+      const Text2 = tmp2(5925).Text;
       intl2 = tmp2(1114).intl;
       items[1] = hasOwnProperty(Text2, obj4);
       obj2.children = items;
@@ -58,7 +58,7 @@ export default function InRolePromptNotice(role) {
       const obj5 = { style: tmp.icon, source: AssetRegistryDefault };
       const items1 = [hasOwnProperty(Icon, obj5), ];
       const obj6 = { style: tmp.promptText, variant: "body-sm/medium", children: intl.string(intl3.t.mqeO2v) };
-      const Text = tmp2(5923).Text;
+      const Text = tmp2(5925).Text;
       intl = tmp2(1114).intl;
       items1[1] = hasOwnProperty(Text, obj6);
       obj2.children = items1;

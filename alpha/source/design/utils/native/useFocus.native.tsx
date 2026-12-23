@@ -1,10 +1,10 @@
-// Module ID: 5533
-// Function ID: 5534
+// Module ID: 5535
+// Function ID: 5536
 // Name: useFocus
 // Dependencies: [32, 19, 2]
 // Exports: useFocus
 
-// Module 5533 (useFocus)
+// Module 5535 (useFocus)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

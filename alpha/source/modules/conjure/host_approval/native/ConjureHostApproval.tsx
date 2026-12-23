@@ -1,21 +1,21 @@
-// Module ID: 11155
-// Function ID: 11156
+// Module ID: 11157
+// Function ID: 11158
 // Name: host_approval/ConjureHostApproval
-// Dependencies: [19, 17, 21, 5396, 575, 11156, 11157, 5923, 1114, 4497, 5922, 5937, 8058, 7111, 7020, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 11158, 11159, 5925, 1114, 4499, 5924, 5939, 8060, 7113, 7022, 2]
 // Exports: ConjureAllowedHostsSetting, ConjureHostApprovalCards
 
-// Module 11155 (host_approval/ConjureHostApproval)
+// Module 11157 (host_approval/ConjureHostApproval)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import ConjureHostApproval from "ConjureHostApproval" /* 8058 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11156 */;
-import ConjureAwaitingUser from "ConjureAwaitingUser" /* 11157 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import ConjureHostApproval from "ConjureHostApproval" /* 8060 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11158 */;
+import ConjureAwaitingUser from "ConjureAwaitingUser" /* 11159 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -46,25 +46,25 @@ function ConjureHostApprovalCard(arg0) {
   items = [, , , , ];
   const tmp5 = ConjureNativeCardSurfaceDefault;
   items[0] = closure_4(ConjureAwaitingUser.ConjureAwaitingPulseRing, {});
-  const obj2 = { variant: "body-xs/semibold", color: "text-brand", children: intl.string(_modDef4497.W4DsVo) };
+  const obj2 = { variant: "body-xs/semibold", color: "text-brand", children: intl.string(_modDef4499.W4DsVo) };
   const Text = Text_Text.Text;
   intl = intl7.intl;
   items[1] = closure_4(Text, obj2);
-  const obj3 = { variant: "body-sm/normal", color: "text-default", children: intl2.format(_modDef4497.E4Gc7e, { host }) };
+  const obj3 = { variant: "body-sm/normal", color: "text-default", children: intl2.format(_modDef4499.E4Gc7e, { host }) };
   const Text2 = Text_Text.Text;
   intl2 = intl7.intl;
   items[2] = closure_4(Text2, obj3);
   let tmp6Result = null;
   if ("" !== reason) {
-    const obj4 = { variant: "body-sm/normal", color: "text-muted", children: intl3.format(_modDef4497["5poqiN"], obj5) };
-    const Text3 = tmp7(5923).Text;
+    const obj4 = { variant: "body-sm/normal", color: "text-muted", children: intl3.format(_modDef4499["5poqiN"], obj5) };
+    const Text3 = tmp7(5925).Text;
     intl3 = tmp7(1114).intl;
     obj5 = { reason };
     tmp6Result = tmp6(Text3, obj4);
   }
   items[3] = tmp6Result;
   const obj6 = { direction: "horizontal", spacing: nativeDefault.space.PX_8, children: items1 };
-  const Stack = tmp7(5922).Stack;
+  const Stack = tmp7(5924).Stack;
   const obj7 = {
     variant: "primary",
     size: "sm",
@@ -72,9 +72,9 @@ function ConjureHostApprovalCard(arg0) {
       const obj = ConjureHostApproval;
       return obj.answerHostApproval(require, c1, "once");
     },
-    text: intl4.string(_modDef4497.B05C3K)
+    text: intl4.string(_modDef4499.B05C3K)
   };
-  const Button = tmp7(5937).Button;
+  const Button = tmp7(5939).Button;
   intl4 = tmp7(1114).intl;
   items1 = [closure_4(Button, obj7), , ];
   const obj8 = {
@@ -84,9 +84,9 @@ function ConjureHostApprovalCard(arg0) {
       const obj = ConjureHostApproval;
       return obj.answerHostApproval(require, c1, "always");
     },
-    text: intl5.string(_modDef4497["rGv+om"])
+    text: intl5.string(_modDef4499["rGv+om"])
   };
-  const Button2 = tmp7(5937).Button;
+  const Button2 = tmp7(5939).Button;
   intl5 = tmp7(1114).intl;
   items1[1] = closure_4(Button2, obj8);
   const obj9 = {
@@ -96,9 +96,9 @@ function ConjureHostApprovalCard(arg0) {
       const obj = ConjureHostApproval;
       return obj.answerHostApproval(require, c1, "deny");
     },
-    text: intl6.string(_modDef4497.vWkaSE)
+    text: intl6.string(_modDef4499.vWkaSE)
   };
-  const Button3 = tmp7(5937).Button;
+  const Button3 = tmp7(5939).Button;
   intl6 = tmp7(1114).intl;
   items1[2] = closure_4(Button3, obj9);
   items[4] = closure_5(Stack, obj6);
@@ -117,7 +117,7 @@ const result = size.fileFinishedImporting("modules/conjure/host_approval/native/
 export function ConjureHostApprovalCards(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_6();
-  let obj = projectId(8058);
+  let obj = projectId(8060);
   const conjureHostApprovals = obj.useConjureHostApprovals(projectId);
   let tmp2 = null;
   if (0 !== conjureHostApprovals.length) {
@@ -138,18 +138,18 @@ export function ConjureAllowedHostsSetting(projectId) {
   let intl3;
   let mapped;
   projectId = projectId.projectId;
-  let obj = projectId(8058);
+  let obj = projectId(8060);
   const conjureAllowedHosts = obj.useConjureAllowedHosts(projectId);
   let tmp4Result2 = null;
   if (null != conjureAllowedHosts) {
-    let obj2 = { title: intl.string(_modDef4497.Ufr2wk), description: intl2.string(_modDef4497.wremls), hasIcons: false, children: mapped };
-    const TableRowGroup = tmp(7111).TableRowGroup;
+    let obj2 = { title: intl.string(_modDef4499.Ufr2wk), description: intl2.string(_modDef4499.wremls), hasIcons: false, children: mapped };
+    const TableRowGroup = tmp(7113).TableRowGroup;
     intl = tmp(1114).intl;
     intl2 = tmp(1114).intl;
     const tmp5 = importDefault;
     if (0 === conjureAllowedHosts.length) {
-      let obj3 = { label: intl3.string(tmp5(4497).AweHIi) };
-      let TableRow = tmp(7020).TableRow;
+      let obj3 = { label: intl3.string(tmp5(4499).AweHIi) };
+      let TableRow = tmp(7022).TableRow;
       intl3 = tmp(1114).intl;
       mapped = tmp4(TableRow, obj3);
     } else {
@@ -165,8 +165,8 @@ export function ConjureAllowedHostsSetting(projectId) {
         obj2 = {
           variant: "secondary",
           size: "sm",
-          text: intl.string(_modDef4497["4r+tVj"]),
-          accessibilityLabel: intl2.formatToPlainString(_modDef4497.mocW6h, obj3),
+          text: intl.string(_modDef4499["4r+tVj"]),
+          accessibilityLabel: intl2.formatToPlainString(_modDef4499.mocW6h, obj3),
           onPress() {
             const obj = ConjureHostApproval;
             return obj.removeAllowedHost(projectId, label);

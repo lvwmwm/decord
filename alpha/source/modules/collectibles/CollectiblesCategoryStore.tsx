@@ -1,23 +1,23 @@
-// Module ID: 8520
-// Function ID: 8521
+// Module ID: 8522
+// Function ID: 8523
 // Name: CollectiblesCategoryStore
-// Dependencies: [2199, 8521, 1088, 559, 572, 12, 8532, 504, 2]
+// Dependencies: [2199, 8523, 1088, 559, 572, 12, 8534, 504, 2]
 
-// Module 8520 (CollectiblesCategoryStore)
+// Module 8522 (CollectiblesCategoryStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8532 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8534 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8521 */;
+import CollectiblesCategoryRecord from "CollectiblesCategoryRecord" /* 8523 */;
 import size from "module_2" /* 2 */;
 
 let closure_12, closure_13, closure_14, closure_9;
 
 function updateCategoriesAndProducts(map) {
-  const f96883 = (storeListingId) => {
+  const f96904 = (storeListingId) => {
     const items = [storeListingId.storeListingId, storeListingId];
     return items;
   };
@@ -42,8 +42,8 @@ function updateCategoriesAndProducts(map) {
   closure_9 = map1;
   const obj2 = CollectiblesUtils;
   const productsFromCategories1 = obj2.getProductsFromCategories(closure_14, false);
-  closure_11 = [...new Map(productsFromCategories1.map(f96883)).values()];
-  map2 = new Map(productsFromCategories1.map(f96883));
+  closure_11 = [...new Map(productsFromCategories1.map(f96904)).values()];
+  map2 = new Map(productsFromCategories1.map(f96904));
 }
 function reset() {
   closure_14 = map;

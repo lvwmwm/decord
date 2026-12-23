@@ -1,10 +1,10 @@
-// Module ID: 12586
-// Function ID: 12587
+// Module ID: 12588
+// Function ID: 12589
 // Name: EmojiRowUtils
 // Dependencies: [1071, 1410, 2]
 // Exports: shouldShowEmojiRow
 
-// Module 12586 (EmojiRowUtils)
+// Module 12588 (EmojiRowUtils)
 import FlagUtils from "FlagUtils" /* 1410 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

@@ -1,9 +1,9 @@
-// Module ID: 6220
-// Function ID: 6221
+// Module ID: 6222
+// Function ID: 6223
 // Name: DiscountRecord
 // Dependencies: [1412, 1394, 2]
 
-// Module 6220 (DiscountRecord)
+// Module 6222 (DiscountRecord)
 import Record from "Record" /* 1412 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;

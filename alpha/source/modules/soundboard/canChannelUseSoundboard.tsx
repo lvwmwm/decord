@@ -1,13 +1,13 @@
-// Module ID: 14874
-// Function ID: 14875
+// Module ID: 14876
+// Function ID: 14877
 // Name: canChannelUseSoundboard
-// Dependencies: [5248, 5328, 5300, 1071, 504, 2]
+// Dependencies: [5250, 5330, 5302, 1071, 504, 2]
 // Exports: canSelectedVoiceChannelUseSoundboard, default, useCanChannelUseSoundboard
 
-// Module 14874 (canChannelUseSoundboard)
-import ChannelStore from "ChannelStore" /* 5248 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+// Module 14876 (canChannelUseSoundboard)
+import ChannelStore from "ChannelStore" /* 5250 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

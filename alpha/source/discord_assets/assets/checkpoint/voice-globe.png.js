@@ -1,8 +1,8 @@
-// Module ID: 13341
-// Function ID: 13342
+// Module ID: 13343
+// Function ID: 13344
 // Dependencies: [2]
 
-// Module 13341
+// Module 13343
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/voice-globe.png.js");

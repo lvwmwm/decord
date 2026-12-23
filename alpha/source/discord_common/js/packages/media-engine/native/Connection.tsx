@@ -1,27 +1,27 @@
-// Module ID: 5633
-// Function ID: 5634
+// Module ID: 5635
+// Function ID: 5636
 // Name: Connection
-// Dependencies: [32, 5, 5600, 5623, 5634, 2142, 4, 5638, 5682, 5683, 5684, 5632, 1415, 5635, 5686, 5639, 5687, 5690, 2146, 2]
+// Dependencies: [32, 5, 5602, 5625, 5636, 2142, 4, 5640, 5684, 5685, 5686, 5634, 1415, 5637, 5688, 5641, 5689, 5692, 2146, 2]
 
-// Module 5633 (Connection)
+// Module 5635 (Connection)
 import isEqualDefault from "isEqual" /* 1415 */;
 import inject from "inject" /* 2142 */;
 import RosterUpdate from "RosterUpdate" /* 2146 */;
-import VideoQualityManager from "VideoQualityManager" /* 5635 */;
-import discord_common_BaseConnectionEvent from "discord_common/BaseConnectionEvent" /* 5638 */;
-import cloneDeepDefault from "cloneDeep" /* 5639 */;
-import VideoCodecUtils from "VideoCodecUtils" /* 5682 */;
-import discord_common_VoiceEngine from "discord_common/VoiceEngine" /* 5686 */;
-import reduceDefault from "reduce" /* 5687 */;
+import VideoQualityManager from "VideoQualityManager" /* 5637 */;
+import discord_common_BaseConnectionEvent from "discord_common/BaseConnectionEvent" /* 5640 */;
+import cloneDeepDefault from "cloneDeep" /* 5641 */;
+import VideoCodecUtils from "VideoCodecUtils" /* 5684 */;
+import discord_common_VoiceEngine from "discord_common/VoiceEngine" /* 5688 */;
+import reduceDefault from "reduce" /* 5689 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import Constants_mod from "Constants" /* 5600 */;
-import Constants_mod2 from "Constants" /* 5623 */;
-import BaseConnection from "BaseConnection" /* 5634 */;
+import Constants_mod from "Constants" /* 5602 */;
+import Constants_mod2 from "Constants" /* 5625 */;
+import BaseConnection from "BaseConnection" /* 5636 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, _self, c4, c5, closure_2, dependencyMap, logger, lost, map, set, set2;
+let _require, _self, c4, c5, closure_2, dependencyMap, lost, map, set, set2;
 
 let c10;
 let c9;
@@ -153,7 +153,7 @@ class Connection extends BaseConnection {
           tmp11 = false === obj.soundshareSentSpeakingEvent;
         }
         if (tmp11) {
-          closure_0.emit(tmp3(5638).BaseConnectionEvent.SoundshareSpeaking);
+          closure_0.emit(tmp3(5640).BaseConnectionEvent.SoundshareSpeaking);
           closure_0.soundshareSentSpeakingEvent = true;
         }
       }
@@ -193,7 +193,7 @@ class Connection extends BaseConnection {
             logger2.info("Suppressing encoder fallback for " + arg0 + " (override codec reset in progress)");
           }
         }
-        logger = obj.logger;
+        const logger = obj.logger;
         let tmp2 = globalThis;
         const _HermesInternal = HermesInternal;
         logger.info("Falling back from current video encoder: " + arg0);
@@ -220,7 +220,7 @@ class Connection extends BaseConnection {
       if (!videoDecoderFallbackSent.has(arg0)) {
         const videoDecoderFallbackSent2 = obj.videoDecoderFallbackSent;
         videoDecoderFallbackSent2.add(arg0);
-        logger = obj.logger;
+        const logger = obj.logger;
         let tmp2 = globalThis;
         const _HermesInternal = HermesInternal;
         logger.info("Falling back from current video decoder: " + arg0);
@@ -406,7 +406,7 @@ class Connection extends BaseConnection {
               if (diff1 >= 0) {
                 let num = 1;
                 let num2 = 100;
-                const tmp6 = tmp24(5690)(diff1 / (diff + diff1), 0, 1);
+                const tmp6 = tmp24(5692)(diff1 / (diff + diff1), 0, 1);
                 closure_0.emit(discord_common_BaseConnectionEvent.BaseConnectionEvent.OutboundLossRate, 100 * tmp6);
               }
             }
@@ -476,7 +476,7 @@ class Connection extends BaseConnection {
     tmp8.videoSupported = videoSupported;
     const logger1 = new tmp11(4).Logger("Connection(" + arg0 + ")");
     tmp8.logger = logger1;
-    logger = tmp8.logger;
+    let logger = tmp8.logger;
     logger.enableNativeLogger(true);
     return tmp8;
   }
@@ -538,7 +538,7 @@ class Connection extends BaseConnection {
     let fn;
     let self = this;
     let closure_1 = address;
-    logger = this.logger;
+    let logger = this.logger;
     let infoResult = logger.info("Creating connection to " + address.address + ":" + address.port + " with audio ssrc: " + address.ssrc);
     this.beginInitializeAt = performance.now();
     ({ ssrc: this.audioSSRC, streamUserId: this.streamUserId } = address);
@@ -600,7 +600,7 @@ class Connection extends BaseConnection {
           const protocol = transportInfo.protocol;
           address = transportInfo.address;
           const port = transportInfo.port;
-          logger = obj.logger;
+          let logger = obj.logger;
           const _HermesInternal = HermesInternal;
           const infoResult = logger.info("Connected with local address " + address + ":" + port + " and protocol: " + protocol);
           const _performance = performance;
@@ -612,7 +612,7 @@ class Connection extends BaseConnection {
             let logger4;
             let mapped;
             self.onVideoCodecsCallbackAt = performance.now();
-            logger = self.logger;
+            let logger = self.logger;
             logger.info("Available engine codecs: " + JSON.stringify(arg0));
             let obj = createVoiceConnection(dependencyMap[8]);
             const experimentCodecs = obj.getExperimentCodecs(self.experimentFlags);
@@ -667,7 +667,7 @@ class Connection extends BaseConnection {
             info2("Video codecs: " + found1.map((name) => name.name + "[encode: " + name.encode + ", decode: " + name.decode + "]"));
             const encryptionModes = port.getEncryptionModes((arg0) => {
               self.onEncryptionModesCallbackAt = performance.now();
-              logger = self.logger;
+              let logger = self.logger;
               logger.info("Encryption modes: " + arg0);
               port.setTransportOptions(self.getConnectionTransportOptions());
               let selfMute = self.selfMute;
@@ -784,7 +784,7 @@ class Connection extends BaseConnection {
     }
     if (fnResult.setSecureFramesStateUpdateCallback != null) {
       let result2 = setSecureFramesStateUpdateCallback((arg0) => {
-        logger = self.logger;
+        const logger = self.logger;
         logger.info("DAVE protocol state update: " + JSON.stringify(arg0));
         self.emit(discord_common_BaseConnectionEvent.BaseConnectionEvent.SecureFramesUpdate, arg0);
       });
@@ -968,7 +968,7 @@ class Connection extends BaseConnection {
     const self = this;
     if (null != this.remoteAudioSSRCs[id]) {
       if (0 === ssrc) {
-        logger = self.logger;
+        const logger = self.logger;
         const _HermesInternal = HermesInternal;
         logger.info("Ignoring attempt to recreate user " + id + " with 0 audio SSRC");
       }
@@ -1203,7 +1203,7 @@ class Connection extends BaseConnection {
       const conn = self.conn;
       conn.setLocalVolume(arg0, self.getLocalVolume(arg0));
     } catch (err) {
-      logger = self.logger;
+      const logger = self.logger;
       const _HermesInternal = HermesInternal;
       logger.warn("Failed to set volume for user: " + arg0 + ": " + arg1);
     }
@@ -1386,7 +1386,7 @@ class Connection extends BaseConnection {
   }
   setEncryption(mode, secretKey) {
     let obj2;
-    logger = this.logger;
+    const logger = this.logger;
     logger.info("Selected encryption mode: " + mode);
     const conn = this.conn;
     const obj = { encryptionSettings: obj2 };
@@ -1602,7 +1602,7 @@ class Connection extends BaseConnection {
             const _HermesInternal2 = HermesInternal;
             info("capturing desktop (type: " + tmp8 + ", handle: " + tmp9 + ", use-video-hook: " + str1 + ", use-graphics-capture: " + str13 + ", use-graphics-capture-api-level: " + str14 + ", use-capture-device-for-encode: " + str15 + ").");
           } else {
-            logger = self.logger;
+            const logger = self.logger;
             logger.info("capturing desktop (type: <stop>).");
           }
           if (null != self.conn.setDesktopSourceWithOptions) {
@@ -1718,7 +1718,7 @@ class Connection extends BaseConnection {
           FIXED = constants7.FIXED;
         }
         const emit = self.emit;
-        const Video = tmp8(5638).BaseConnectionEvent.Video;
+        const Video = tmp8(5640).BaseConnectionEvent.Video;
         ({ userId, audioSSRC } = self);
         const ssrc = self.videoStreamParameters[num5].ssrc;
         const ssrc2 = self.videoStreamParameters[num5].ssrc;
@@ -2194,7 +2194,7 @@ class Connection extends BaseConnection {
             const _HermesInternal = HermesInternal;
             let str = "]";
             const combined = "Skipping invalid transition " + lastExecutedTransitionId + " outside of range (" + self.lastExecutedTransitionId + "-" + self.lastPreparedTransitionId + "]";
-            logger = self.logger;
+            const logger = self.logger;
             logger.warn(combined);
             const _Error = Error;
             const self2 = this;

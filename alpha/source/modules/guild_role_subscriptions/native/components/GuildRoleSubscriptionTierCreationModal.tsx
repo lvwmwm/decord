@@ -1,18 +1,18 @@
-// Module ID: 21298
-// Function ID: 21299
+// Module ID: 21301
+// Function ID: 21302
 // Name: GuildRoleSubscriptionTierCreationModal
-// Dependencies: [5, 32, 19, 21288, 17812, 21, 17833, 6113, 1114, 21299, 21284, 21300, 2]
+// Dependencies: [5, 32, 19, 21291, 17814, 21, 17835, 6115, 1114, 21302, 21287, 21303, 2]
 // Exports: default
 
-// Module 21298 (GuildRoleSubscriptionTierCreationModal)
+// Module 21301 (GuildRoleSubscriptionTierCreationModal)
 import Fragment from "Fragment" /* 21 */;
-import ToastUtils from "ToastUtils" /* 6113 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17833 */;
+import ToastUtils from "ToastUtils" /* 6115 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17835 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 21288 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17812 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 21291 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17814 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -125,9 +125,9 @@ export default function GuildRoleSubscriptionTierCreationModal(guildId) {
     ({ DETAILS: arr[0], CHANNEL_BENEFITS: arr[1], INTANGIBLE_BENEFITS: arr[2], DESIGN: arr[3], CONFIRMATION: arr[4] } = obj);
     return items;
   }, []);
-  const EditStateContextProvider = guildId(21299).EditStateContextProvider;
+  const EditStateContextProvider = guildId(21302).EditStateContextProvider;
   let obj3 = { guildId, children: null };
-  const RoleSubscriptionSettingsDisabledContextProvider = guildId(21284).RoleSubscriptionSettingsDisabledContextProvider;
+  const RoleSubscriptionSettingsDisabledContextProvider = guildId(21287).RoleSubscriptionSettingsDisabledContextProvider;
   let obj4 = {
     guildId,
     modalKey,

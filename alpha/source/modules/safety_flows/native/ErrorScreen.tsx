@@ -1,17 +1,17 @@
-// Module ID: 21442
-// Function ID: 21443
+// Module ID: 21445
+// Function ID: 21446
 // Name: ErrorScreen
-// Dependencies: [5, 32, 19, 17, 21, 5396, 575, 1509, 21421, 21425, 5923, 1114, 5922, 5937, 6072, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 1509, 21424, 21428, 5925, 1114, 5924, 5939, 6074, 2]
 // Exports: default
 
-// Module 21442 (ErrorScreen)
+// Module 21445 (ErrorScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// Module ID: 21213
-// Function ID: 21214
+// Module ID: 21216
+// Function ID: 21217
 // Name: useGuildApplication
-// Dependencies: [5, 32, 19, 2174, 504, 7833, 6076, 2]
+// Dependencies: [5, 32, 19, 2174, 504, 7835, 6078, 2]
 // Exports: default
 
-// Module 21213 (useGuildApplication)
+// Module 21216 (useGuildApplication)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

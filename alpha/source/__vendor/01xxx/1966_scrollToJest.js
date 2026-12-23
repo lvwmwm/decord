@@ -8,8 +8,6 @@
 import _mod1675 from "module_1675" /* 1675 */;
 import dispatchCommandJest from "dispatchCommandJest" /* 1963 */;
 
-let logger;
-
 let tmp2;
 let tmp3;
 let items = [{ code: "(function scrollToNative_Pnpm_scrollToNativeTs1(animatedRef,x,y,animated){let[dispatchCommand]=this.__closure;dispatchCommand(animatedRef,'scrollTo',[x,y,animated]);})" }, dispatchCommandJest.dispatchCommand];
@@ -25,7 +23,7 @@ scrollToJest.__workletHash = 10260957486676;
 scrollToJest.__initData = tmp2;
 if (_mod1675.IS_JEST) {
   scrollToJest = function scrollToJest() {
-    logger = _mod1675.logger;
+    const logger = _mod1675.logger;
     logger.warn("scrollTo() is not supported with Jest.");
   };
 }

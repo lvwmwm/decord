@@ -1,10 +1,10 @@
-// Module ID: 13557
-// Function ID: 13558
+// Module ID: 13559
+// Function ID: 13560
 // Name: useAnimatedScrollLock
 // Dependencies: [19, 1383, 1662, 1715, 2]
 // Exports: useAnimatedScrollLock
 
-// Module 13557 (useAnimatedScrollLock)
+// Module 13559 (useAnimatedScrollLock)
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import react from "react" /* 19 */;

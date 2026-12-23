@@ -1,21 +1,21 @@
-// Module ID: 7826
-// Function ID: 7827
+// Module ID: 7828
+// Function ID: 7829
 // Name: Sheet/BottomSheetScrollView
-// Dependencies: [32, 19, 21, 7159, 7827, 1662, 1715, 7818, 2]
+// Dependencies: [32, 19, 21, 7161, 7829, 1662, 1715, 7820, 2]
 // Exports: BottomSheetScrollView
 
-// Module 7826 (Sheet/BottomSheetScrollView)
+// Module 7828 (Sheet/BottomSheetScrollView)
 import Fragment from "Fragment" /* 21 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import BottomSheetModal from "BottomSheetModal" /* 7159 */;
-import BottomSheetScrollRestoration from "BottomSheetScrollRestoration" /* 7827 */;
+import BottomSheetModal from "BottomSheetModal" /* 7161 */;
+import BottomSheetScrollRestoration from "BottomSheetScrollRestoration" /* 7829 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
 const _mod1715 = tmp2(1715);
-const BottomSheetSnapPoints = tmp2(7818);
+const BottomSheetSnapPoints = tmp2(7820);
 function PositionRestoringScrollView(ref) {
   let tmp12;
   let tmp13;

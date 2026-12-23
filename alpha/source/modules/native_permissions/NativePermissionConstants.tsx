@@ -1,9 +1,9 @@
-// Module ID: 6745
-// Function ID: 6746
+// Module ID: 6747
+// Function ID: 6748
 // Name: NativePermissionConstants
 // Dependencies: [2]
 
-// Module 6745 (NativePermissionConstants)
+// Module 6747 (NativePermissionConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/native_permissions/NativePermissionConstants.tsx");

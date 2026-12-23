@@ -1,10 +1,10 @@
-// Module ID: 15253
-// Function ID: 15254
+// Module ID: 15255
+// Function ID: 15256
 // Name: InlinePriceTag
-// Dependencies: [19, 17, 6202, 1071, 21, 5396, 5923, 2121, 8531, 8532, 8955, 1114, 8922, 2183, 9764, 9743, 9746, 504, 9757, 1383, 9061, 8914, 15254, 575, 2]
+// Dependencies: [19, 17, 6204, 1071, 21, 5398, 5925, 2121, 8533, 8534, 8957, 1114, 8924, 2183, 9766, 9745, 9748, 504, 9759, 1383, 9063, 8916, 15256, 575, 2]
 // Exports: default
 
-// Module 15253 (InlinePriceTag)
+// Module 15255 (InlinePriceTag)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,26 +13,26 @@ import intl3 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8531 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8532 */;
-import useCurrentUser from "useCurrentUser" /* 8922 */;
-import OrbsIcon from "OrbsIcon" /* 8955 */;
-import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9743 */;
-import useVirtualCurrencyData from "useVirtualCurrencyData" /* 9746 */;
-import CollectiblesShopPricePlaceholder from "CollectiblesShopPricePlaceholder" /* 9757 */;
-import useProductDisableState from "useProductDisableState" /* 9764 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8533 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8534 */;
+import useCurrentUser from "useCurrentUser" /* 8924 */;
+import OrbsIcon from "OrbsIcon" /* 8957 */;
+import collectibles_CollectiblesUtils from "collectibles/CollectiblesUtils" /* 9745 */;
+import useVirtualCurrencyData from "useVirtualCurrencyData" /* 9748 */;
+import CollectiblesShopPricePlaceholder from "CollectiblesShopPricePlaceholder" /* 9759 */;
+import useProductDisableState from "useProductDisableState" /* 9766 */;
 import react from "react" /* 19 */;
-import IAPStore from "IAPStore" /* 6202 */;
+import IAPStore from "IAPStore" /* 6204 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp6;
-const ExpressiveNitroUpsellDefault = tmp6(15254);
+const ExpressiveNitroUpsellDefault = tmp6(15256);
 function PriceTag(color) {
   let icon;
   let items;
@@ -90,7 +90,7 @@ function OrbsPriceTag(arg0) {
     const productDiscount = tmp17Result2.getProductDiscount(product, eligibleForShopDiscount, CurrencyCodes.DISCORD_ORB);
     ({ original, discountPercentage } = productDiscount);
     if (result) {
-      result = discountPercentage >= tmp17(8532).DISCOUNT_DISPLAY_MINIMUM_THRESHOLD;
+      result = discountPercentage >= tmp17(8534).DISCOUNT_DISPLAY_MINIMUM_THRESHOLD;
     }
     const items = [tmp.priceTagRow, ];
     const canAfford = vcData.canAfford;
@@ -122,7 +122,7 @@ function OrbsPriceTag(arg0) {
     const tmp11 = PriceTag;
     if (!result) {
       const obj6 = { color: "interactive-text-active", size: "sm", style: tmp.orbsIcon };
-      tmp10Result = tmp10(tmp17(8955).OrbsIcon, obj6);
+      tmp10Result = tmp10(tmp17(8957).OrbsIcon, obj6);
     }
     const intl2 = tmp17(1114).intl;
     const formatToPlainString2 = intl2.formatToPlainString;
@@ -259,10 +259,10 @@ export default function InlinePriceTag(product) {
       }
       if (shopDiscountSource === CollectiblesUtils.ShopDiscountSource.THIRDPARTY) {
         const obj17 = { color: "interactive-text-active", style: tmp.nitroIcon };
-        tmp26Result5 = tmp26(tmp2(9061).TagIcon, obj17);
+        tmp26Result5 = tmp26(tmp2(9063).TagIcon, obj17);
       } else {
         const obj18 = { color: "interactive-text-active", style: tmp.nitroIcon };
-        tmp26Result5 = tmp26(tmp2(8914).NitroWheelIcon, obj18);
+        tmp26Result5 = tmp26(tmp2(8916).NitroWheelIcon, obj18);
       }
       tmp26Result6 = tmp26(tmp27, obj15);
     }

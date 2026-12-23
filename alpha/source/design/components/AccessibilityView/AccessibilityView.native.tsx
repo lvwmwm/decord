@@ -1,12 +1,12 @@
-// Module ID: 5903
-// Function ID: 5904
+// Module ID: 5905
+// Function ID: 5906
 // Name: AccessibilityView
-// Dependencies: [19, 17, 21, 5904, 1662, 2]
+// Dependencies: [19, 17, 21, 5906, 1662, 2]
 
-// Module 5903 (AccessibilityView)
+// Module 5905 (AccessibilityView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import useAccessibilityViewIsModalToggleDefault from "useAccessibilityViewIsModalToggle" /* 5904 */;
+import useAccessibilityViewIsModalToggleDefault from "useAccessibilityViewIsModalToggle" /* 5906 */;
 import react from "react" /* 19 */;
 import module_1662 from "module_1662" /* 1662 */;
 import size from "module_2" /* 2 */;

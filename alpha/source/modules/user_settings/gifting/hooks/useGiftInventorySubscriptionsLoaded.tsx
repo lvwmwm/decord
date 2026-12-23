@@ -1,10 +1,10 @@
-// Module ID: 14624
-// Function ID: 14625
+// Module ID: 14626
+// Function ID: 14627
 // Name: useGiftInventorySubscriptionsLoaded
-// Dependencies: [5, 32, 19, 6154, 2]
+// Dependencies: [5, 32, 19, 6156, 2]
 // Exports: default
 
-// Module 14624 (useGiftInventorySubscriptionsLoaded)
+// Module 14626 (useGiftInventorySubscriptionsLoaded)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

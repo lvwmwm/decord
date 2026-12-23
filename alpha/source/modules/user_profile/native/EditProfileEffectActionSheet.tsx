@@ -1,26 +1,26 @@
-// Module ID: 17060
-// Function ID: 17061
+// Module ID: 17062
+// Function ID: 17063
 // Name: EditProfileEffectActionSheet
-// Dependencies: [32, 19, 17, 8536, 8526, 1071, 21, 5396, 575, 8996, 8907, 7832, 7859, 1259, 8904, 10635, 8900, 7816, 7815, 1114, 8916, 8908, 504, 17061, 15286, 8905, 8993, 17062, 15291, 15292, 8917, 9068, 5950, 2]
+// Dependencies: [32, 19, 17, 8538, 8528, 1071, 21, 5398, 575, 8998, 8909, 7834, 7861, 1259, 8906, 10637, 8902, 7818, 7817, 1114, 8918, 8910, 504, 17063, 15288, 8907, 8995, 17064, 15293, 15294, 8919, 9070, 5952, 2]
 // Exports: default
 
-// Module 17060 (EditProfileEffectActionSheet)
+// Module 17062 (EditProfileEffectActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8526 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8900 */;
-import useShopProductItems from "useShopProductItems" /* 8904 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8993 */;
-import UserProfileActionCreators from "UserProfileActionCreators" /* 10635 */;
-import EditProfileEffectSection from "EditProfileEffectSection" /* 17062 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8528 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8902 */;
+import useShopProductItems from "useShopProductItems" /* 8906 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
+import UserProfileActionCreators from "UserProfileActionCreators" /* 10637 */;
+import EditProfileEffectSection from "EditProfileEffectSection" /* 17064 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8536 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8538 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -139,7 +139,7 @@ function ProfileEffectSectionPreview(arg0) {
   let purchase;
   ({ previewSkuId, user, guildId } = arg0);
   const tmp = closure_12();
-  const tmp2 = purchase(8917)(previewSkuId);
+  const tmp2 = purchase(8919)(previewSkuId);
   const product = tmp2.product;
   let c0 = product;
   purchase = tmp2.purchase;
@@ -163,10 +163,10 @@ function ProfileEffectSectionPreview(arg0) {
     }
     return tmp3;
   }, items);
-  items1 = [closure_9(purchase(9068), { user, guildId, profileEffect: memo, maxWidth: 250 }), ];
+  items1 = [closure_9(purchase(9070), { user, guildId, profileEffect: memo, maxWidth: 250 }), ];
   const obj2 = { style: tmp.previewGradient, start: { x: 0, y: 0.6 }, end: { x: 0, y: 1 }, colors: items2 };
   items2 = [, ];
-  const tmp4 = purchase(5950);
+  const tmp4 = purchase(5952);
   items2[0] = "" + tmp.previewGradient.color + "00";
   items2[1] = tmp.previewGradient.color;
   items1[1] = closure_9(tmp4, obj2);
@@ -205,7 +205,7 @@ export default function EditProfileEffectActionSheet(isTryItOut) {
   let memo;
   let tmp = closure_12();
   let str = user.id;
-  let tmp4 = isTryItOut(8996);
+  let tmp4 = isTryItOut(8998);
   if (str == null) {
     str = "";
   }
@@ -214,10 +214,10 @@ export default function EditProfileEffectActionSheet(isTryItOut) {
   const tmp6 = selectedProfileEffect(memo.useState(currentProfileEffect), 2);
   selectedProfileEffect = tmp6[0];
   const tmp8 = tmp6[1];
-  let obj = guildId(8907);
+  let obj = guildId(8909);
   const bottomSheetRef = obj.useBottomSheetRef().bottomSheetRef;
-  const tmp2Result = isTryItOut(7832);
-  const analyticsLocations = tmp2Result(tmp2(7859).EDIT_PROFILE_EFFECT_SHEET).analyticsLocations;
+  const tmp2Result = isTryItOut(7834);
+  const analyticsLocations = tmp2Result(tmp2(7861).EDIT_PROFILE_EFFECT_SHEET).analyticsLocations;
   const items = [guildId, tmp4Result];
   memo = memo.useMemo(() => {
     let tmp;
@@ -262,19 +262,19 @@ export default function EditProfileEffectActionSheet(isTryItOut) {
     }
   }, items2);
   let obj2 = { value: analyticsLocations, children: tmp14(BottomSheet, obj3) };
-  const AnalyticsLocationProvider = guildId(7832).AnalyticsLocationProvider;
+  const AnalyticsLocationProvider = guildId(7834).AnalyticsLocationProvider;
   obj3 = { scrollable: true, ref: bottomSheetRef, onExpand: callback, startExpanded: true, header: closure_9(BottomSheetTitleHeader, obj4), children: items3 };
-  BottomSheet = guildId(7816).BottomSheet;
+  BottomSheet = guildId(7818).BottomSheet;
   obj4 = { title: intl.string(guildId(1114).t["/6nv6N"]) };
-  BottomSheetTitleHeader = guildId(7815).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = guildId(7817).BottomSheetTitleHeader;
   intl = guildId(1114).intl;
   items3 = [, ];
   const obj5 = { style: tmp.container, children: closure_9(EditProfileEffectInner, { user, selectedProfileEffect, setSelectedProfileEffect: tmp8, guildId, isTryItOut }) };
   items3[0] = closure_9(closure_5, obj5);
-  const obj6 = { user, currentSkuId: skuId, selectedSkuId: skuId1, isTryItOut, onApply: callback1, analyticsLocations, analyticsSource: isTryItOut(7859).EDIT_PROFILE_EFFECT_SHEET };
+  const obj6 = { user, currentSkuId: skuId, selectedSkuId: skuId1, isTryItOut, onApply: callback1, analyticsLocations, analyticsSource: isTryItOut(7861).EDIT_PROFILE_EFFECT_SHEET };
   skuId = undefined;
   tmp14 = closure_10;
-  const tmp2Result2 = isTryItOut(8916);
+  const tmp2Result2 = isTryItOut(8918);
   if (currentProfileEffect != null) {
     skuId = currentProfileEffect.skuId;
   }

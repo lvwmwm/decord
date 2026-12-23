@@ -1,28 +1,28 @@
-// Module ID: 20245
-// Function ID: 20246
+// Module ID: 20247
+// Function ID: 20248
 // Name: PlayableGameScreen
-// Dependencies: [32, 19, 17, 5577, 17660, 1071, 5578, 21, 5396, 575, 1637, 17574, 20246, 20248, 1510, 20249, 504, 5845, 8021, 5849, 1114, 10131, 14091, 12839, 12843, 20250, 20252, 20253, 5429, 2]
+// Dependencies: [32, 19, 17, 5579, 17662, 1071, 5580, 21, 5398, 575, 1637, 17576, 20248, 20250, 1510, 20251, 504, 5847, 20252, 8023, 5851, 1114, 10133, 14093, 7189, 12841, 12845, 20253, 20255, 20256, 5431, 2]
 // Exports: default
 
-// Module 20245 (PlayableGameScreen)
+// Module 20247 (PlayableGameScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
 import Link from "Link" /* 1510 */;
-import native from "native" /* 5429 */;
-import useAlertStore from "useAlertStore" /* 5845 */;
-import AlertModal from "AlertModal" /* 5849 */;
-import PlayableGameHeader from "PlayableGameHeader" /* 20246 */;
-import PlayableFrameBanner from "PlayableFrameBanner" /* 20248 */;
-import waitForPlayableOpenTransitionDefault from "waitForPlayableOpenTransition" /* 20249 */;
+import native from "native" /* 5431 */;
+import useAlertStore from "useAlertStore" /* 5847 */;
+import AlertModal from "AlertModal" /* 5851 */;
+import PlayableGameHeader from "PlayableGameHeader" /* 20248 */;
+import PlayableFrameBanner from "PlayableFrameBanner" /* 20250 */;
+import waitForPlayableOpenTransitionDefault from "waitForPlayableOpenTransition" /* 20251 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5577 */;
-import PlayableStore from "PlayableStore" /* 17660 */;
-import FramesConstants from "FramesConstants" /* 5578 */;
+import FramesStore from "FramesStore" /* 5579 */;
+import PlayableStore from "PlayableStore" /* 17662 */;
+import FramesConstants from "FramesConstants" /* 5580 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -32,18 +32,23 @@ let unpackModuleId;
 function PlayableGameScreenBody(navigation) {
   let _undefined;
   let c6;
-  let items11;
   let items12;
+  let items13;
+  let obj10;
+  let obj11;
   let str;
   let tmp12;
   let tmp13;
   let tmp15;
-  let tmp37Result5;
-  let tmp37Result6;
+  let tmp41Result5;
+  let tmp41Result6;
+  let tmpResult4;
   navigation = navigation.navigation;
   const route = navigation.route;
   c6 = undefined;
   let ref2;
+  let callback;
+  let callback1;
   const params = route.params;
   const frameId = params.frameId;
   const playableId = params.playableId;
@@ -84,17 +89,29 @@ function PlayableGameScreenBody(navigation) {
   const items5 = [frameId];
   const obj4 = navigation(frameId[16]);
   const stateFromStores1 = obj4.useStateFromStores(items4, () => PlayableStore.getLaunchedPlayableForFrame(frameId), items5);
-  const obj5 = navigation(frameId[17]);
-  const alertStore = obj5.useAlertStore((alerts) => alerts.alerts.length > 0);
-  const tmp22 = playableId(rect.useState(false), 2);
-  const first2 = tmp22[0];
-  let closure_11 = tmp22[1];
+  const items6 = [closure_7];
+  const obj5 = navigation(frameId[16]);
+  const stateFromStores2 = obj5.useStateFromStores(items6, () => PlayableStore.isAwaitingEngagement(frameId));
+  const obj6 = navigation(frameId[17]);
+  const alertStore = obj6.useAlertStore((alerts) => alerts.alerts.length > 0);
+  const tmp23 = playableId(rect.useState(false), 2);
+  const first2 = tmp23[0];
+  let closure_11 = tmp23[1];
   const ref = rect.useRef(false);
   const key = rect.useRef(false);
   ref2 = rect.useRef(false);
-  let tmp24 = isFocused && !alertStore && !first2 && null != stateFromStores;
-  const items6 = [frameId];
-  const callback = obj.useCallback(() => {
+  let tmp25 = isFocused && !alertStore && !first2 && null != stateFromStores;
+  let tmp27 = tmp25;
+  const tmpResult = tmp(tmp2[18]);
+  if (tmp25) {
+    tmp27 = !tmp12;
+  }
+  if (tmp27) {
+    tmp27 = stateFromStores2;
+  }
+  const items7 = [frameId];
+  const tmpResultResult = tmpResult(frameId, tmp27);
+  callback = obj.useCallback(() => {
     if (!ref.current) {
       tmp.current = true;
       const obj = useAlertStore;
@@ -102,17 +119,17 @@ function PlayableGameScreenBody(navigation) {
       const tmp2 = require;
       const tmp7 = frameId;
       if (null != FramesStore.getFrame(frameId)) {
-        const tmp2Result = tmp2(8021);
+        const tmp2Result = tmp2(8023);
         tmp2Result.leaveFrame(tmp7);
       }
     }
-  }, items6);
-  const items7 = [callback];
-  const callback1 = obj.useCallback(() => {
+  }, items7);
+  const items8 = [callback];
+  callback1 = obj.useCallback(() => {
     closure_11(true);
     callback();
-  }, items7);
-  const items8 = [frameId, playableId, callback1];
+  }, items8);
+  const items9 = [frameId, playableId, callback1];
   const callback2 = obj.useCallback(() => {
     let intl;
     let intl2;
@@ -144,18 +161,18 @@ function PlayableGameScreenBody(navigation) {
         callback1();
       }
     }
-  }, items8);
-  let tmp29 = null != stateFromStores;
+  }, items9);
+  let tmp33 = null != stateFromStores;
   const usePreventRemove = tmp4(tmp2[14]).usePreventRemove;
   tmp4(tmp2[14]);
-  if (tmp29) {
-    tmp29 = null != stateFromStores1;
+  if (tmp33) {
+    tmp33 = null != stateFromStores1;
   }
-  if (tmp29) {
-    tmp29 = !first2;
+  if (tmp33) {
+    tmp33 = !first2;
   }
-  const preventRemove = usePreventRemove(tmp29, callback2);
-  const items9 = [stateFromStores, stateFromStores1, first2, callback, navigation, route.key];
+  const preventRemove = usePreventRemove(tmp33, callback2);
+  const items10 = [stateFromStores, stateFromStores1, first2, callback, navigation, route.key];
   const effect1 = obj.useEffect(() => {
     let current = ref2.current;
     const tmp = ref2;
@@ -172,37 +189,40 @@ function PlayableGameScreenBody(navigation) {
       const merged = Object.assign(CommonActions.goBack());
       dispatch(obj);
     }
-  }, items9);
-  const items10 = [callback];
-  const effect2 = obj.useEffect(() => callback, items10);
-  let tmp35 = null;
-  const obj6 = { style: tmp3.container, children: items11 };
+  }, items10);
+  const items11 = [callback];
+  const effect2 = obj.useEffect(() => callback, items11);
+  let tmp39 = null;
+  const obj7 = { style: tmp3.container, children: items12 };
   if (isFocused) {
-    tmp35 = closure_11(tmp(tmp2[21]), { barStyle: "light-content" });
+    tmp39 = closure_11(tmp(tmp2[22]), { barStyle: "light-content" });
   }
-  items11 = [tmp35, closure_11(tmp(tmp2[22]), { wakeLockKey: "PlayableGame" }), , ];
-  const obj7 = { style: tmp3.game, importantForAccessibility: str, accessibilityElementsHidden: tmp12, children: items12 };
+  items12 = [tmp39, closure_11(tmp(tmp2[23]), { wakeLockKey: "PlayableGame" }), , ];
+  const obj8 = { style: tmp3.game, importantForAccessibility: str, accessibilityElementsHidden: tmp12, children: items13 };
   str = "auto";
   if (tmp12) {
     str = "no-hide-descendants";
   }
-  let tmp37Result = null;
+  let tmp41Result = null;
   if (first2(stateFromStores)) {
-    const obj8 = { frameId, level: tmp4(tmp2[24]).FrameStackLevel.AboveAppContent, presentation: memo };
-    const tmpResult = tmp(tmp2[23]);
-    tmp37Result = tmp37(tmpResult, obj8);
+    const obj9 = { gesture: tmpResultResult, children: closure_11(first, obj10) };
+    obj10 = { style: tmp3.frame, collapsable: false, children: closure_11(tmpResult4, obj11) };
+    const GestureDetector = tmp4(tmp2[24]).GestureDetector;
+    obj11 = { frameId, level: tmp4(tmp2[26]).FrameStackLevel.AboveAppContent, presentation: memo };
+    tmpResult4 = tmp(tmp2[25]);
+    tmp41Result = tmp41(GestureDetector, obj9);
   }
-  items12 = [tmp37Result, , , ];
-  let tmp37Result4 = null;
+  items13 = [tmp41Result, , , ];
+  let tmp41Result4 = null;
   if (null != stateFromStores1) {
-    const obj9 = { playable: stateFromStores1 };
-    tmp37Result4 = tmp37(tmp(tmp2[25]), obj9);
+    const obj12 = { playable: stateFromStores1 };
+    tmp41Result4 = tmp41(tmp(tmp2[27]), obj12);
   }
-  items12[1] = tmp37Result4;
-  const obj10 = { style: tmp3.header, pointerEvents: "box-none", children: tmp37Result5 };
-  tmp37Result5 = null;
+  items13[1] = tmp41Result4;
+  const obj13 = { style: tmp3.header, pointerEvents: "box-none", children: tmp41Result5 };
+  tmp41Result5 = null;
   if (null != stateFromStores1) {
-    const obj11 = {
+    const obj14 = {
       playable: stateFromStores1,
       onClose: callback2,
       timerRef: ref,
@@ -210,28 +230,28 @@ function PlayableGameScreenBody(navigation) {
           return _undefined(true);
         }
     };
-    tmp37Result5 = tmp37(tmp(tmp2[12]), obj11);
+    tmp41Result5 = tmp41(tmp(tmp2[12]), obj14);
   }
-  items12[2] = closure_11(first, obj10);
-  const obj12 = { frameId, visible: tmp24, children: tmp37Result6 };
-  tmp37Result6 = null;
-  const tmpResult3 = tmp(tmp2[26]);
-  if (tmp24) {
-    const obj13 = { frameId, onHeightChange: tmp7 };
-    tmp37Result6 = tmp37(tmp(tmp2[13]), obj13);
+  items13[2] = closure_11(first, obj13);
+  const obj15 = { frameId, visible: tmp25, children: tmp41Result6 };
+  tmp41Result6 = null;
+  const tmpResult5 = tmp(tmp2[28]);
+  if (tmp25) {
+    const obj16 = { frameId, onHeightChange: tmp7 };
+    tmp41Result6 = tmp41(tmp(tmp2[13]), obj16);
   }
-  items12[3] = closure_11(tmpResult3, obj12);
-  items11[2] = ref(first, obj7);
-  const obj14 = { frameId, anchorRef: ref, onPresentationChange: tmp13, ready: tmp24 };
-  const tmpResult4 = tmp(tmp2[27]);
-  if (tmp24) {
-    tmp24 = tmp15;
+  items13[3] = closure_11(tmpResult5, obj15);
+  items12[2] = ref(first, obj8);
+  const obj17 = { frameId, anchorRef: ref, onPresentationChange: tmp13, ready: tmp25 };
+  const tmpResult6 = tmp(tmp2[29]);
+  if (tmp25) {
+    tmp25 = tmp15;
   }
-  if (tmp24) {
-    tmp24 = first1;
+  if (tmp25) {
+    tmp25 = first1;
   }
-  items11[3] = closure_11(tmpResult4, obj14);
-  return ref(first, obj6);
+  items12[3] = closure_11(tmpResult6, obj17);
+  return ref(first, obj7);
 }
 const View = react_native.View;
 const ThemeTypes = Constants.ThemeTypes;
@@ -239,7 +259,7 @@ const ThemeTypes = Constants.ThemeTypes;
 ({ jsx: unpackModuleId, jsxs: closure_12 } = Fragment);
 let c13 = "playable-leave-game-confirm";
 let closure_14 = createStyles.createStyles((paddingTop) => {
-  const obj = { container: { flex: 1, paddingTop, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, game: { flex: 1, overflow: "hidden", borderTopStartRadius: nativeDefault.radii.xl, borderTopEndRadius: nativeDefault.radii.xl }, header: { position: "absolute", top: 0, left: 0, right: 0, zIndex: 2 } };
+  const obj = { container: { flex: 1, paddingTop, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST }, game: { flex: 1, overflow: "hidden", borderTopStartRadius: nativeDefault.radii.xl, borderTopEndRadius: nativeDefault.radii.xl }, header: { position: "absolute", top: 0, left: 0, right: 0, zIndex: 2 }, frame: { flex: 1 } };
   ({ flex: 1, paddingTop, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST });
   ({ flex: 1, overflow: "hidden", borderTopStartRadius: nativeDefault.radii.xl, borderTopEndRadius: nativeDefault.radii.xl });
   return obj;

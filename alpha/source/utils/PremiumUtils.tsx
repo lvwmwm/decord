@@ -1,7 +1,7 @@
 // Module ID: 2183
 // Function ID: 2184
 // Name: PremiumUtils
-// Dependencies: [32, 19, 2180, 1392, 2184, 2185, 2187, 2188, 1071, 1394, 2197, 1082, 3, 5212, 2195, 2117, 38, 1114, 2997, 3909, 2178, 5221, 6107, 6191, 2196, 14500, 1088, 504, 12279, 10189, 12640, 2]
+// Dependencies: [32, 19, 2180, 1392, 2184, 2185, 2187, 2188, 1071, 1394, 2197, 1082, 3, 5214, 2195, 2117, 38, 1114, 2999, 3911, 2178, 5223, 6109, 6193, 2196, 14502, 1088, 504, 12281, 10191, 12642, 2]
 // Exports: calculateYearlyPlanDollarSavingsAmount, calculateYearlyPlanMonthlyRateAmount, castPremiumSubscriptionAsSkuId, coerceExistingItemsToNewItemInterval, experimentalGetPrice, extendDateWithUnconsumedFractionalPremium, formatInterval, formatIntervalDuration, formatPriceString, formatSubscriptionPlanRate, formatTrialCtaIntervalDurationFromTrialOffer, formatTrialOfferIntervalDuration, getBillingInformationString, getBillingReviewSubheader, getCountryPrices, getDaysRemainingUntilSubscriptionCurrentPeriodEnds, getDaysSincePremium, getDiscountIntervalString, getDisplayNameFromSku, getExternalPlanDisplayName, getExternalSubscriptionMethodUrl, getFormattedPlanPriceFromInvoice, getFormattedRateForPlan, getFractionalPremiumUnitsHours, getFractionalPremiumUnitsHoursFromSkuIds, getGuildBoostPlanItem, getInterval, getIntervalForInvoice, getIntervalString, getIntervalStringAsNoun, getItemsFromNewAdditionalPlans, getItemsWithUpsertedPremiumGuildPlan, getItemsWithUpsertedPremiumPlanId, getItemsWithoutPremiumPlanItem, getOfferNoticeThreshold, getPlanDescriptionFromInvoice, getPlanIdForPremiumType, getPlanIdFromInvoice, getPremiumBranding, getPremiumGuildHeaderDescription, getPremiumPlanItem, getPremiumPlanOptions, getPremiumSkuIdForSubscription, getPremiumType, getPremiumTypeDisplayName, getPremiumTypeFromPlanId, getPremiumTypeFromSubscription, getSavingsPercent, getStatusFromInvoice, getSubscriptionWithNewPlansTotalServerPrice, getSwitchingPlansDisabledMessage, getTierDisplayNameByPlanId, getUnactivatedFractionalPremiumDurationString, hasPremiumSubscriptionToDisplay, isBaseSubscriptionCanceled, isBoostOnlySubscription, isDiscountOffer, isNewUser, isNitroLockedState, isPremiumBaseSubscriptionPlan, isPremiumEligible, isPremiumGroupSubscriptionPlan, isPremiumGuildSubscriptionPlan, isPremiumSubscriptionPlan, isPrepaidPaymentSource, isSubscriptionPrepaidPaymentSource, isSubscriptionStatusFailedPayment, isSwitchingPlansDisabled, isTrialOffer, subscriptionHasPremiumGuildPlan, useHasPremiumSubscriptionToDisplay, useHasTier2Premium, usePlanSelectPriceState, withContextPlanPrices
 
 // Module 2183 (PremiumUtils)
@@ -15,15 +15,15 @@ import _modDef2178 from "module_2178" /* 2178 */;
 import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2180 */;
 import PremiumSubscription from "PremiumSubscription" /* 2195 */;
 import PremiumGroupConstants from "PremiumGroupConstants" /* 2197 */;
-import _modDef2997 from "module_2997" /* 2997 */;
-import _modDef3909 from "module_3909" /* 3909 */;
-import BillingUtils from "BillingUtils" /* 5212 */;
-import openURLDefault from "openURL" /* 6107 */;
-import PriceUtils from "PriceUtils" /* 6191 */;
-import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10189 */;
-import CheckoutError from "CheckoutError" /* 12279 */;
-import PremiumPerkGates from "PremiumPerkGates" /* 12640 */;
-import useFPDurationLeft from "useFPDurationLeft" /* 14500 */;
+import _modDef2999 from "module_2999" /* 2999 */;
+import _modDef3911 from "module_3911" /* 3911 */;
+import BillingUtils from "BillingUtils" /* 5214 */;
+import openURLDefault from "openURL" /* 6109 */;
+import PriceUtils from "PriceUtils" /* 6193 */;
+import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10191 */;
+import CheckoutError from "CheckoutError" /* 12281 */;
+import PremiumPerkGates from "PremiumPerkGates" /* 12642 */;
+import useFPDurationLeft from "useFPDurationLeft" /* 14502 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -77,13 +77,13 @@ let closure_49;
 let map1;
 let tmp5;
 let unpackModuleId;
-const DateUtils = tmp5(5221);
-const f87225 = (planId) => set.has(planId.planId);
-const f87238 = (planId) => set.has(planId.planId);
-const f87240 = (planId) => !set.has(planId.planId);
-const f87244 = (planId) => set.has(planId.planId);
-const f87245 = (skuId) => skuId.skuId;
-const f87246 = (acc, item) => {
+const DateUtils = tmp5(5223);
+const f87245 = (planId) => set.has(planId.planId);
+const f87258 = (planId) => set.has(planId.planId);
+const f87260 = (planId) => !set.has(planId.planId);
+const f87264 = (planId) => set.has(planId.planId);
+const f87265 = (skuId) => skuId.skuId;
+const f87266 = (acc, item) => {
   let first;
   let tmp3;
   [first, tmp3] = closure_1_23[item];
@@ -98,7 +98,7 @@ const f87246 = (acc, item) => {
 };
 function getPremiumPlanItem(subscription) {
   const items = subscription.items;
-  return items.find(f87225);
+  return items.find(f87245);
 }
 function getDefaultPrice(PREMIUM_MONTH_TIER_2, arg1, flag, currency, flag2) {
   flag = arg1;
@@ -334,9 +334,9 @@ function getItemPlansTotalServerPrice(items, currency, id) {
     premiumType = closure_41[baseSubscriptionItemForSubscriptionItems.planId].premiumType;
   }
   const tmpResult = PremiumTypeUtils;
-  const isPremiumAtLeastResult = tmpResult.isPremiumAtLeast(premiumType, closure_39.TIER_0);
+  const isPremiumAtLeastResult = tmpResult.isPremiumAtLeast(premiumType, customGuildScores.TIER_0);
   const tmpResult2 = PremiumTypeUtils;
-  const isPremiumAtLeastResult1 = tmpResult2.isPremiumAtLeast(premiumType, closure_39.TIER_2);
+  const isPremiumAtLeastResult1 = tmpResult2.isPremiumAtLeast(premiumType, customGuildScores.TIER_2);
   const iter = items[Symbol.iterator]();
   const nextResult = iter.next();
   while (iter !== undefined) {
@@ -393,7 +393,7 @@ function getIntervalString(interval, arg1, arg2) {
   }
   let TIER_2 = arg5;
   if (arg5 === undefined) {
-    TIER_2 = closure_39.TIER_2;
+    TIER_2 = customGuildScores.TIER_2;
   }
   const tmp2 = arg1;
   if (!tmp2) {
@@ -430,7 +430,7 @@ function getIntervalString(interval, arg1, arg2) {
       const tmp24 = require;
       if (flag) {
         const obj2 = { intervalCount: num };
-        formatToPlainString2Result = formatToPlainString2(_modDef2997.G1Q40N, obj2);
+        formatToPlainString2Result = formatToPlainString2(_modDef2999.G1Q40N, obj2);
       } else {
         const obj3 = { intervalCount: num };
         formatToPlainString2Result = formatToPlainString2(tmp24(1114).t["0UlZnH"], obj3);
@@ -440,7 +440,7 @@ function getIntervalString(interval, arg1, arg2) {
       let poEovT2;
       const intl10 = intl30.intl;
       const formatToPlainString3 = intl10.formatToPlainString;
-      if (TIER_2 === closure_39.TIER_0) {
+      if (TIER_2 === customGuildScores.TIER_0) {
         poEovT2 = tmp28(1114).t.NPKsLz;
       } else {
         poEovT2 = tmp28(1114).t.poEovT;
@@ -458,7 +458,7 @@ function getIntervalString(interval, arg1, arg2) {
     let poEovT;
     const intl4 = intl30.intl;
     const formatToPlainString = intl4.formatToPlainString;
-    if (TIER_2 === closure_39.TIER_0) {
+    if (TIER_2 === customGuildScores.TIER_0) {
       poEovT = tmp19(1114).t.NPKsLz;
     } else {
       poEovT = tmp19(1114).t.poEovT;
@@ -599,7 +599,7 @@ function getDisplayName(planId, arg1, arg2, duration) {
     } else {
       const formatToPlainString = intl10.formatToPlainString;
       const obj5 = { premiumGroupProductName: closure_46() };
-      const v8bPDtb = _modDef3909["8bPDtb"];
+      const v8bPDtb = _modDef3911["8bPDtb"];
       stringResult = formatToPlainString(v8bPDtb, obj5);
     }
     return stringResult;
@@ -679,7 +679,7 @@ function getTierDisplayNameByPlanId(PREMIUM_MONTH_TIER_0) {
   }
   let tmp3 = null;
   if (null != premiumType) {
-    tmp3 = errors[premiumType];
+    tmp3 = closure_37[premiumType];
   }
   if (null != tmp3) {
     const intl = intl30.intl;
@@ -815,7 +815,7 @@ function getPlanDescription(arg0) {
   const tmp27 = results;
   if (includePremiumGuilds) {
     const additionalPlans = subscription.additionalPlans;
-    const items = [voiceParticipantsHidden.GUILD];
+    const items = [set.GUILD];
     const planIdsForSkus = SubscriptionPlanStore.getPlanIdsForSkus(items);
     _modDef38(null != planIdsForSkus, "Missing guildSubscriptionPlanIds");
     const found = additionalPlans.find((planId) => planIdsForSkus.includes(planId.planId));
@@ -1229,14 +1229,14 @@ function getPremiumPlanOptions(isPremium) {
           tmp = defaultPlanId;
         }
       }
-      if (voiceParticipantsHidden.TIER_0 === skuId) {
+      if (set.TIER_0 === skuId) {
         const items = [, ];
         ({ PREMIUM_YEAR_TIER_0: arr4[0], PREMIUM_MONTH_TIER_0: arr4[1] } = SubscriptionPlans);
         items3 = items;
-      } else if (voiceParticipantsHidden.TIER_1 === skuId) {
+      } else if (set.TIER_1 === skuId) {
         const items1 = [SubscriptionPlans.PREMIUM_MONTH_TIER_1];
         items3 = items1;
-      } else if (voiceParticipantsHidden.TIER_2 === skuId) {
+      } else if (set.TIER_2 === skuId) {
         const PREMIUM_YEAR_TIER_2 = SubscriptionPlans.PREMIUM_YEAR_TIER_2;
         if (isThreeMonthGiftingEnabled) {
           const items2 = [PREMIUM_YEAR_TIER_2, , ];
@@ -1245,7 +1245,7 @@ function getPremiumPlanOptions(isPremium) {
         } else {
           items3 = [PREMIUM_YEAR_TIER_2, SubscriptionPlans.PREMIUM_MONTH_TIER_2];
         }
-      } else if (voiceParticipantsHidden.GUILD === skuId) {
+      } else if (set.GUILD === skuId) {
         return [];
       } else {
         const _Error = Error;
@@ -1268,7 +1268,7 @@ function getPremiumPlanOptions(isPremium) {
   return [];
 }
 function getNumPremiumGuildSubscriptions(additionalPlans) {
-  const items = [voiceParticipantsHidden.GUILD];
+  const items = [set.GUILD];
   const planIdsForSkus = SubscriptionPlanStore.getPlanIdsForSkus(items);
   _modDef38(null != planIdsForSkus, "Missing guildSubscriptionPlanIds");
   const found = additionalPlans.find((planId) => planIdsForSkus.includes(planId.planId));
@@ -1359,8 +1359,8 @@ function getExpectedRenewalDate(premiumSubscription, fractionalPremiumInfo) {
     obj = _modDef2178(date);
     let addResult = obj;
     if (unactivatedUnits.length > 0) {
-      const mapped = unactivatedUnits.map(f87245);
-      addResult = obj.add(mapped.reduce(f87246, 0), "hours");
+      const mapped = unactivatedUnits.map(f87265);
+      addResult = obj.add(mapped.reduce(f87266, 0), "hours");
     }
     toDateResult = addResult.toDate();
   }
@@ -1588,8 +1588,8 @@ function getBillingInformationString(status, subscriptionPeriodStart, first1, fl
             const obj3 = _modDef2178(date);
             let addResult = obj3;
             if (unactivatedUnits.length > 0) {
-              const mapped1 = unactivatedUnits.map(f87245);
-              addResult = obj3.add(mapped1.reduce(f87246, 0), "hours");
+              const mapped1 = unactivatedUnits.map(f87265);
+              addResult = obj3.add(mapped1.reduce(f87266, 0), "hours");
             }
             toDateResult = addResult.toDate();
           }
@@ -1664,8 +1664,8 @@ function extendDateWithUnconsumedFractionalPremium(date, unactivatedFractionalPr
   const tmp3Result = tmp3(tmp4);
   let addResult = tmp3Result;
   if (unactivatedFractionalPremiumUnits.length > 0) {
-    const mapped = unactivatedFractionalPremiumUnits.map(f87245);
-    addResult = tmp3Result.add(mapped.reduce(f87246, 0), "hours");
+    const mapped = unactivatedFractionalPremiumUnits.map(f87265);
+    addResult = tmp3Result.add(mapped.reduce(f87266, 0), "hours");
   }
   let addResult1 = addResult;
   if (!excludeReverseTrialFromCountdown) {
@@ -1682,8 +1682,8 @@ function extendDateWithUnconsumedFractionalPremium(date, unactivatedFractionalPr
 }
 function getUnactivatedFractionalPremiumDurationString(unactivatedUnits) {
   unactivatedUnits = unactivatedUnits.unactivatedUnits;
-  const mapped = unactivatedUnits.map(f87245);
-  const reduced = mapped.reduce(f87246, 0);
+  const mapped = unactivatedUnits.map(f87265);
+  const reduced = mapped.reduce(f87266, 0);
   if (reduced > 0) {
     if (unactivatedUnits.fractionalState === constants6.NONE) {
       const time = { days: intl30.t.fYmirx, hours: intl30.t["C3RO+g"], minutes: intl30.t.r77oHc };
@@ -1724,13 +1724,13 @@ function getCoercedPremiumGuildSubscriptionStatus(subscription) {
   let renewalMutations;
   let status;
   ({ renewalMutations, additionalPlans, status } = subscription);
-  const items = [voiceParticipantsHidden.GUILD];
+  const items = [set.GUILD];
   const planIdsForSkus = SubscriptionPlanStore.getPlanIdsForSkus(items);
   _modDef38(null != planIdsForSkus, "Missing guildSubscriptionPlanIds");
   const found = additionalPlans.find((planId) => planIdsForSkus.includes(planId.planId));
   let num = 0;
   obj = SubscriptionPlanStore;
-  const tmp = voiceParticipantsHidden;
+  const tmp = set;
   if (null != found) {
     num = found.quantity;
   }
@@ -1865,7 +1865,7 @@ function getPremiumGuildIntervalPrice(planId, paymentSourceId, currency, user) {
     const result = obj8.captureBillingException(error, obj6);
     throw error;
   } else {
-    const forSkuAndInterval = obj3.getForSkuAndInterval(voiceParticipantsHidden.GUILD, value.interval, value.intervalCount);
+    const forSkuAndInterval = obj3.getForSkuAndInterval(set.GUILD, value.interval, value.intervalCount);
     if (null == forSkuAndInterval) {
       const _Error = Error;
       const self = this;
@@ -1971,7 +1971,7 @@ function getBillingReviewSubheader(arg0, id, arg2) {
     const intl4 = intl30.intl;
     const formatToPlainString = intl4.formatToPlainString;
     const obj2 = { premiumGroupProductName: closure_46() };
-    const LwdrNi = _modDef3909.LwdrNi;
+    const LwdrNi = _modDef3911.LwdrNi;
     return formatToPlainString(LwdrNi, obj2);
   } else if (SubscriptionPlans.PREMIUM_YEAR_TIER_2 === id) {
     let stringResult;
@@ -2125,7 +2125,7 @@ function getGuildBoostPlanItem(items) {
   let found = null;
   if (null != items) {
     items = items.items;
-    found = items.find(f87244);
+    found = items.find(f87264);
   }
   return found;
 }
@@ -2133,13 +2133,13 @@ function isBoostOnlySubscription(subscription) {
   let tmp = null != subscription;
   if (tmp) {
     const items = subscription.items;
-    tmp = null == items.find(f87225);
+    tmp = null == items.find(f87245);
   }
   if (tmp) {
     let found = null;
     if (null != subscription) {
       const items1 = subscription.items;
-      found = items1.find(f87244);
+      found = items1.find(f87264);
     }
     tmp = null != found;
   }
@@ -2150,7 +2150,7 @@ function getPremiumSkuIdForSubscription(items) {
   let found = null;
   if (null != items) {
     items = items.items;
-    found = items.find(f87225);
+    found = items.find(f87245);
   }
   let skuId = null;
   if (null != found) {
@@ -2175,7 +2175,7 @@ function getPremiumTypeFromSubscription(subscription) {
   let obj3;
   if (null != subscription) {
     const items = subscription.items;
-    const found = items.find(f87225);
+    const found = items.find(f87245);
     if (null != found) {
       const planId = found.planId;
       if (null != closure_41[planId]) {
@@ -2246,8 +2246,8 @@ function isPremiumEligible(isProvisional) {
   return null != isProvisional && !isProvisional.isProvisional && !isProvisional.bot;
 }
 function getFractionalPremiumUnitsHours(arr) {
-  const mapped = arr.map(f87245);
-  return mapped.reduce(f87246, 0);
+  const mapped = arr.map(f87265);
+  return mapped.reduce(f87266, 0);
 }
 function getMonthlyPrice(isGift) {
   let flag = isGift.isGift;
@@ -2440,7 +2440,7 @@ let obj2 = {
   formatInterval,
   getPlanDescription,
   isPremiumSku(skuId) {
-    return skuId === voiceParticipantsHidden.TIER_0 || skuId === voiceParticipantsHidden.TIER_1 || skuId === voiceParticipantsHidden.TIER_2;
+    return skuId === set.TIER_0 || skuId === set.TIER_1 || skuId === set.TIER_2;
   },
   getIntervalMonths,
   getUserMaxFileSize: PremiumFeatureUtils.getUserMaxFileSize,
@@ -2461,19 +2461,19 @@ let obj2 = {
     }
   },
   getSkuIdForPremiumType(premiumType) {
-    if (closure_39.TIER_0 === premiumType) {
-      return voiceParticipantsHidden.TIER_0;
-    } else if (closure_39.TIER_1 === premiumType) {
-      return voiceParticipantsHidden.TIER_1;
-    } else if (closure_39.TIER_2 === premiumType) {
-      return voiceParticipantsHidden.TIER_2;
+    if (customGuildScores.TIER_0 === premiumType) {
+      return set.TIER_0;
+    } else if (customGuildScores.TIER_1 === premiumType) {
+      return set.TIER_1;
+    } else if (customGuildScores.TIER_2 === premiumType) {
+      return set.TIER_2;
     }
   },
   getNumIncludedPremiumGuildSubscriptionSlots(planId) {
     let obj3;
     if (null != closure_41[planId]) {
       let num = 0;
-      if (closure_41[planId].premiumType === closure_39.TIER_2) {
+      if (closure_41[planId].premiumType === customGuildScores.TIER_2) {
         num = results;
       }
       return num;
@@ -2597,7 +2597,7 @@ export function getPremiumBranding(renewalMutations) {
   const planId = renewalMutations.planId;
   if (set2.has(planId)) {
     const additionalPlans = renewalMutations.additionalPlans;
-    const items = [voiceParticipantsHidden.GUILD];
+    const items = [set.GUILD];
     const planIdsForSkus = SubscriptionPlanStore.getPlanIdsForSkus(items);
     _modDef38(null != planIdsForSkus, "Missing guildSubscriptionPlanIds");
     const found = additionalPlans.find((planId) => planIdsForSkus.includes(planId.planId));
@@ -2749,7 +2749,7 @@ export function getSubscriptionWithNewPlansTotalServerPrice(renewalMutations, ar
       items1 = renewalMutations.items;
     }
     const items2 = [];
-    const found = items1.find(f87238);
+    const found = items1.find(f87258);
     if (null != found) {
       items2.push(found);
     }
@@ -2771,7 +2771,7 @@ export function getSubscriptionWithNewPlansTotalServerPrice(renewalMutations, ar
       return planId;
     });
   } else {
-    mapped = items.filter(f87240);
+    mapped = items.filter(f87260);
   }
   return tmp5(mapped, arg2, arg3);
 }
@@ -2800,13 +2800,13 @@ export { getPremiumType };
 export { getDisplayName };
 export function getDisplayNameFromSku(skuId1) {
   let obj3;
-  if (voiceParticipantsHidden.TIER_0 === skuId1) {
+  if (set.TIER_0 === skuId1) {
     const intl3 = intl30.intl;
     return intl3.string(intl30.t["t9uG/o"]);
-  } else if (voiceParticipantsHidden.TIER_1 === skuId1) {
+  } else if (set.TIER_1 === skuId1) {
     const intl2 = intl30.intl;
     return intl2.string(intl30.t.FSOz78);
-  } else if (voiceParticipantsHidden.TIER_2 === skuId1) {
+  } else if (set.TIER_2 === skuId1) {
     const intl = intl30.intl;
     return intl.string(intl30.t.lG6a5x);
   } else {
@@ -2827,21 +2827,21 @@ export function getPremiumTypeDisplayName(TIER_0, arg1) {
   if (arg1 === undefined) {
     flag = false;
   }
-  if (closure_39.TIER_0 === TIER_0) {
+  if (customGuildScores.TIER_0 === TIER_0) {
     let str2 = "Basic";
     if (!flag) {
       const intl3 = intl30.intl;
       str2 = intl3.string(intl30.t["t9uG/o"]);
     }
     return str2;
-  } else if (closure_39.TIER_1 === TIER_0) {
+  } else if (customGuildScores.TIER_1 === TIER_0) {
     let str = "Classic";
     if (!flag) {
       const intl2 = intl30.intl;
       str = intl2.string(intl30.t.FSOz78);
     }
     return str;
-  } else if (closure_39.TIER_2 === TIER_0) {
+  } else if (customGuildScores.TIER_2 === TIER_0) {
     const intl = intl30.intl;
     return intl.string(intl30.t.lG6a5x);
   }
@@ -2953,7 +2953,7 @@ export function getPlanIdForPremiumType(premiumType, planInterval) {
   ({ MONTH: arr[0], YEAR: arr[1] } = constants7);
   set = new Set(items);
   if (set.has(planInterval)) {
-    if (closure_39.TIER_0 === premiumType) {
+    if (customGuildScores.TIER_0 === premiumType) {
       let PREMIUM_YEAR_TIER_0;
       if (planInterval === constants7.MONTH) {
         PREMIUM_YEAR_TIER_0 = SubscriptionPlans.PREMIUM_MONTH_TIER_0;
@@ -2961,7 +2961,7 @@ export function getPlanIdForPremiumType(premiumType, planInterval) {
         PREMIUM_YEAR_TIER_0 = SubscriptionPlans.PREMIUM_YEAR_TIER_0;
       }
       return PREMIUM_YEAR_TIER_0;
-    } else if (closure_39.TIER_1 === premiumType) {
+    } else if (customGuildScores.TIER_1 === premiumType) {
       let PREMIUM_YEAR_TIER_1;
       if (planInterval === constants7.MONTH) {
         PREMIUM_YEAR_TIER_1 = SubscriptionPlans.PREMIUM_MONTH_TIER_1;
@@ -2969,7 +2969,7 @@ export function getPlanIdForPremiumType(premiumType, planInterval) {
         PREMIUM_YEAR_TIER_1 = SubscriptionPlans.PREMIUM_YEAR_TIER_1;
       }
       return PREMIUM_YEAR_TIER_1;
-    } else if (closure_39.TIER_2 === premiumType) {
+    } else if (customGuildScores.TIER_2 === premiumType) {
       let PREMIUM_YEAR_TIER_2;
       if (planInterval === constants7.MONTH) {
         PREMIUM_YEAR_TIER_2 = SubscriptionPlans.PREMIUM_MONTH_TIER_2;
@@ -2997,7 +2997,7 @@ export function getPlanIdForPremiumType(premiumType, planInterval) {
 export { getNumPremiumGuildSubscriptions };
 export function subscriptionHasPremiumGuildPlan(subscription) {
   const additionalPlans = subscription.additionalPlans;
-  const items = [voiceParticipantsHidden.GUILD];
+  const items = [set.GUILD];
   const planIdsForSkus = SubscriptionPlanStore.getPlanIdsForSkus(items);
   _modDef38(null != planIdsForSkus, "Missing guildSubscriptionPlanIds");
   const found = additionalPlans.find((planId) => planIdsForSkus.includes(planId.planId));
@@ -3495,7 +3495,7 @@ export function getItemsFromNewAdditionalPlans(renewalMutations, arg1) {
     items = renewalMutations.items;
   }
   const items1 = [];
-  const found = items.find(f87238);
+  const found = items.find(f87258);
   if (null != found) {
     items1.push(found);
   }
@@ -3516,7 +3516,7 @@ export function getItemsFromNewAdditionalPlans(renewalMutations, arg1) {
   });
 }
 export function getItemsWithoutPremiumPlanItem(arr) {
-  return arr.filter(f87240);
+  return arr.filter(f87260);
 }
 export { getItemsWithUpsertedPlanIdForGroup };
 export function getItemsWithUpsertedPremiumPlanId(renewalMutations, basePlanId) {
@@ -3575,14 +3575,14 @@ export function formatSubscriptionPlanRate(interval_count) {
 export { castPremiumSubscriptionAsSkuId };
 export function getPremiumTypeFromPlanId(arg0) {
   if (SubscriptionPlans.PREMIUM_MONTH_TIER_0 === arg0) {
-    return { premiumType: closure_39.TIER_0, planInterval: constants7.MONTH };
+    return { premiumType: customGuildScores.TIER_0, planInterval: constants7.MONTH };
   } else if (SubscriptionPlans.PREMIUM_YEAR_TIER_0 === arg0) {
-    return { premiumType: closure_39.TIER_0, planInterval: constants7.YEAR };
+    return { premiumType: customGuildScores.TIER_0, planInterval: constants7.YEAR };
   } else {
     if (SubscriptionPlans.PREMIUM_MONTH_TIER_2 !== arg0) {
       if (SubscriptionPlans.PREMIUM_GROUP_MONTH !== arg0) {
         if (SubscriptionPlans.PREMIUM_YEAR_TIER_2 === arg0) {
-          return { premiumType: closure_39.TIER_2, planInterval: constants7.YEAR };
+          return { premiumType: customGuildScores.TIER_2, planInterval: constants7.YEAR };
         } else {
           const _Error = Error;
           const _HermesInternal = HermesInternal;
@@ -3593,7 +3593,7 @@ export function getPremiumTypeFromPlanId(arg0) {
         }
       }
     }
-    return { premiumType: closure_39.TIER_2, planInterval: constants7.MONTH };
+    return { premiumType: customGuildScores.TIER_2, planInterval: constants7.MONTH };
   }
 }
 export function isNitroLockedState(arg0) {
@@ -3611,7 +3611,7 @@ export function useHasTier2Premium() {
   obj = get_initialized;
   const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
   const obj2 = PremiumTypeUtils;
-  return obj2.isPremiumExactly(stateFromStores, closure_39.TIER_2);
+  return obj2.isPremiumExactly(stateFromStores, customGuildScores.TIER_2);
 }
 export function getOfferNoticeThreshold(trialId) {
   const tmp2 = null != trialId && "trialId" in trialId;
@@ -3638,7 +3638,7 @@ export { formatInterval };
 export { isPremiumEligible };
 export { getFractionalPremiumUnitsHours };
 export function getFractionalPremiumUnitsHoursFromSkuIds(flatMapResult) {
-  return flatMapResult.reduce(f87246, 0);
+  return flatMapResult.reduce(f87266, 0);
 }
 export { getMonthlyPrice };
 export function getSavingsPercent(subscriptionPlan) {

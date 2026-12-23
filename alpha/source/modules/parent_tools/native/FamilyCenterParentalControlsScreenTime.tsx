@@ -1,16 +1,16 @@
-// Module ID: 17445
-// Function ID: 17446
+// Module ID: 17447
+// Function ID: 17448
 // Name: FamilyCenterParentalControlsScreenTime
-// Dependencies: [17, 1071, 21, 5396, 575, 11362, 7020, 5923, 1114, 2933, 17400, 1509, 7111, 2]
+// Dependencies: [17, 1071, 21, 5398, 575, 11364, 7022, 5925, 1114, 2935, 17402, 1509, 7113, 2]
 // Exports: default
 
-// Module 17445 (FamilyCenterParentalControlsScreenTime)
+// Module 17447 (FamilyCenterParentalControlsScreenTime)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import _modDef2933 from "module_2933" /* 2933 */;
+import _modDef2935 from "module_2935" /* 2935 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,16 +31,16 @@ function ScheduleRuleRow(rule) {
   if (readOnly === undefined) {
     readOnly = false;
   }
-  let obj = rule(11362);
+  let obj = rule(11364);
   const scheduleRuleDateRange = obj.getScheduleRuleDateRange(rule);
-  let obj2 = rule(11362);
+  let obj2 = rule(11364);
   const obj3 = { label: scheduleRuleDateRange, subLabel: obj2.formatDays(rule.days), trailing: closure_5(Text, { variant: "body-sm/medium", color: "text-subtle", children: stringResult }), arrow: !readOnly, onPress: fn };
-  const TableRow = rule(7020).TableRow;
-  Text = rule(5923).Text;
+  const TableRow = rule(7022).TableRow;
+  Text = rule(5925).Text;
   const enabled = rule.enabled;
   const intl = rule(1114).intl;
   const string = intl.string;
-  const tmp4 = _modDef2933;
+  const tmp4 = _modDef2935;
   if (enabled) {
     stringResult = string(tmp4["8vDHRq"]);
   } else {
@@ -103,7 +103,7 @@ export default function FamilyCenterParentalControlsScreenTime(readOnly) {
   const sortRulesByStartTimeResult = tmp2Result.sortRulesByStartTime(rules);
   if (null != id) {
     const obj3 = { style: tmp.container, children: items };
-    const obj4 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.header, children: intl.string(require("module_2933")["72CmJd"]) };
+    const obj4 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.header, children: intl.string(require("module_2935")["72CmJd"]) };
     const Text = tmp2(tmp3[7]).Text;
     intl = tmp2(tmp3[8]).intl;
     items = [closure_5(Text, obj4), ];

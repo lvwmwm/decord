@@ -1,19 +1,19 @@
-// Module ID: 13546
-// Function ID: 13547
+// Module ID: 13548
+// Function ID: 13549
 // Name: RecommendationsBanner
-// Dependencies: [19, 17, 1411, 1071, 21, 5396, 12700, 13538, 13509, 6119, 8996, 9079, 1419, 8879, 2]
+// Dependencies: [19, 17, 1411, 1071, 21, 5398, 12702, 13540, 13511, 6121, 8998, 9081, 1419, 8881, 2]
 
-// Module 13546 (RecommendationsBanner)
+// Module 13548 (RecommendationsBanner)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import useAvatarColorDefault from "useAvatarColor" /* 8879 */;
-import useDisplayProfileDefault from "useDisplayProfile" /* 8996 */;
-import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13509 */;
+import useAvatarColorDefault from "useAvatarColor" /* 8881 */;
+import useDisplayProfileDefault from "useDisplayProfile" /* 8998 */;
+import useEmbeddedActivityBackgroundDefault from "useEmbeddedActivityBackground" /* 13511 */;
 import react from "react" /* 19 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let importDefault;
@@ -22,8 +22,8 @@ let metroImportDefault;
 let metroRequire;
 let tmp;
 let tmp3;
-const FastImageDefault = tmp3(6119);
-const UserProfileBannerDefault = tmp(9079);
+const FastImageDefault = tmp3(6121);
+const UserProfileBannerDefault = tmp(9081);
 const View = react_native.View;
 ({ BANNER_HEIGHT: metroRequire, EMPTY_STRING_SNOWFLAKE_ID: metroImportDefault } = Constants);
 const jsx = Fragment.jsx;
@@ -37,9 +37,9 @@ let closure_10 = react.memo(function RecommendationBannerEmbedded(applicationId)
   importDefault = undefined;
   applicationId = applicationId.applicationId;
   const tmp = dependencyMap;
-  let obj = heroMediaDimensions(12700);
+  let obj = heroMediaDimensions(12702);
   const width = obj.useRequiredAppLauncherContext().width;
-  let obj2 = heroMediaDimensions(13538);
+  let obj2 = heroMediaDimensions(13540);
   heroMediaDimensions = obj2.useHeroMediaDimensions({ width });
   let obj3 = { applicationId, size: heroMediaDimensions.width, names: ["embedded_cover"] };
   const tmp4 = useEmbeddedActivityBackgroundDefault(obj3);

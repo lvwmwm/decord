@@ -1,12 +1,12 @@
-// Module ID: 8040
-// Function ID: 8041
+// Module ID: 8042
+// Function ID: 8043
 // Name: ConjureDebugLogStore
-// Dependencies: [504, 8041, 572, 2]
+// Dependencies: [504, 8043, 572, 2]
 
-// Module 8040 (ConjureDebugLogStore)
+// Module 8042 (ConjureDebugLogStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureSequencedBuffer from "ConjureSequencedBuffer" /* 8041 */;
+import ConjureSequencedBuffer from "ConjureSequencedBuffer" /* 8043 */;
 import size from "module_2" /* 2 */;
 
 function logSeq(log) {

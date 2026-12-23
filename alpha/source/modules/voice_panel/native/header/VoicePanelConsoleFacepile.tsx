@@ -1,21 +1,21 @@
-// Module ID: 20486
-// Function ID: 20487
+// Module ID: 20489
+// Function ID: 20490
 // Name: VoicePanelConsoleFacepile
-// Dependencies: [19, 1071, 21, 5396, 575, 15071, 1114, 14896, 1258, 6874, 1189, 2]
+// Dependencies: [19, 1071, 21, 5398, 575, 15073, 1114, 14898, 1258, 6876, 1189, 2]
 // Exports: default
 
-// Module 20486 (VoicePanelConsoleFacepile)
+// Module 20489 (VoicePanelConsoleFacepile)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import NativeViewDefault from "NativeView" /* 6874 */;
-import useGameConsoleAccountsDefault from "useGameConsoleAccounts" /* 14896 */;
-import getConsoleIconDefault from "getConsoleIcon" /* 15071 */;
+import NativeViewDefault from "NativeView" /* 6876 */;
+import useGameConsoleAccountsDefault from "useGameConsoleAccounts" /* 14898 */;
+import getConsoleIconDefault from "getConsoleIcon" /* 15073 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,20 +1,20 @@
-// Module ID: 16293
-// Function ID: 16294
+// Module ID: 16295
+// Function ID: 16296
 // Name: GroupAvatar
-// Dependencies: [19, 17, 5397, 21, 5396, 575, 5923, 5529, 671, 5403, 16294, 6873, 563, 1662, 5949, 5934, 5944, 6119, 2]
+// Dependencies: [19, 17, 5399, 21, 5398, 575, 5925, 5531, 671, 5405, 16296, 6875, 563, 1662, 5951, 5936, 5946, 6121, 2]
 // Exports: default, getTileCountTextStyle
 
-// Module 16293 (GroupAvatar)
+// Module 16295 (GroupAvatar)
 import react_native from "react-native" /* 17 */;
 import react2 from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import shared from "shared" /* 5403 */;
-import SemanticColorContext from "SemanticColorContext" /* 5529 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import shared from "shared" /* 5405 */;
+import SemanticColorContext from "SemanticColorContext" /* 5531 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

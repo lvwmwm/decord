@@ -1,15 +1,15 @@
-// Module ID: 11079
-// Function ID: 11080
+// Module ID: 11081
+// Function ID: 11082
 // Name: conjurePublishAction
-// Dependencies: [11044, 1114, 4497, 7985, 11080, 2]
+// Dependencies: [11046, 1114, 4499, 7987, 11082, 2]
 // Exports: conjurePublishActionLabel, conjurePublishButtonState
 
-// Module 11079 (conjurePublishAction)
+// Module 11081 (conjurePublishAction)
 import intl4 from "intl" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7985 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11044 */;
-import conjurePreviewModes from "conjurePreviewModes" /* 11080 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7987 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11046 */;
+import conjurePreviewModes from "conjurePreviewModes" /* 11082 */;
 import size from "module_2" /* 2 */;
 
 function resolveConjurePublishAction(input) {
@@ -72,7 +72,7 @@ function resolveConjurePublishAction(input) {
     if (false === tmp12) {
       const intl = intl4.intl;
       const format = intl.format;
-      const N4NkyR = _modDef4497.N4NkyR;
+      const N4NkyR = _modDef4499.N4NkyR;
       if (str3 == null) {
         str3 = "";
       }
@@ -113,16 +113,16 @@ function resolveConjurePublishAction(input) {
   const intl2 = tmp17(1114).intl;
   const string = intl2.string;
   if (tmp27) {
-    stringResult = string(_modDef4497["120EFN"]);
+    stringResult = string(_modDef4499["120EFN"]);
     tmp28 = importDefault;
   } else {
     let HC4Z7C;
     if ("guild" === installScope) {
-      HC4Z7C = _modDef4497.eayJhs;
+      HC4Z7C = _modDef4499.eayJhs;
       tmp28 = importDefault;
     } else {
       tmp28 = importDefault;
-      HC4Z7C = _modDef4497.HC4Z7C;
+      HC4Z7C = _modDef4499.HC4Z7C;
     }
     stringResult = string(HC4Z7C);
   }
@@ -150,7 +150,7 @@ function resolveConjurePublishAction(input) {
         if (false === tmp35) {
           const intl3 = tmp17(1114).intl;
           const format2 = intl3.format;
-          const eHYXFg = tmp28(4497).eHYXFg;
+          const eHYXFg = tmp28(4499).eHYXFg;
           if (str7 == null) {
             str7 = "";
           }
@@ -186,13 +186,13 @@ export function conjurePublishActionLabel(arg0, arg1) {
   const string = intl.string;
   const tmp2 = arg1;
   if (tmp2) {
-    stringResult = string(_modDef4497["120EFN"]);
+    stringResult = string(_modDef4499["120EFN"]);
   } else {
     let HC4Z7C;
     if ("guild" === arg0) {
-      HC4Z7C = _modDef4497.eayJhs;
+      HC4Z7C = _modDef4499.eayJhs;
     } else {
-      HC4Z7C = _modDef4497.HC4Z7C;
+      HC4Z7C = _modDef4499.HC4Z7C;
     }
     stringResult = string(HC4Z7C);
   }

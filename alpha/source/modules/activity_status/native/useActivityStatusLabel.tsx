@@ -1,21 +1,21 @@
-// Module ID: 15138
-// Function ID: 15139
+// Module ID: 15140
+// Function ID: 15141
 // Name: useActivityStatusLabel
-// Dependencies: [5984, 5248, 5328, 5784, 5338, 5588, 504, 5785, 10828, 10826, 10827, 10834, 1114, 10837, 10842, 2]
+// Dependencies: [5986, 5250, 5330, 5786, 5340, 5590, 504, 5787, 10830, 10828, 10829, 10836, 1114, 10839, 10844, 2]
 // Exports: default
 
-// Module 15138 (useActivityStatusLabel)
-import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10826 */;
-import useUserVoiceActivity from "useUserVoiceActivity" /* 10827 */;
-import isGameActivityDefault from "isGameActivity" /* 10834 */;
-import getActivityStatusTextDefault from "getActivityStatusText" /* 10837 */;
-import VoiceActivityStatus from "VoiceActivityStatus" /* 10842 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5984 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
-import PresenceStore from "PresenceStore" /* 5784 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
-import VoiceStateStore from "VoiceStateStore" /* 5588 */;
+// Module 15140 (useActivityStatusLabel)
+import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10828 */;
+import useUserVoiceActivity from "useUserVoiceActivity" /* 10829 */;
+import isGameActivityDefault from "isGameActivity" /* 10836 */;
+import getActivityStatusTextDefault from "getActivityStatusText" /* 10839 */;
+import VoiceActivityStatus from "VoiceActivityStatus" /* 10844 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import PresenceStore from "PresenceStore" /* 5786 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
+import VoiceStateStore from "VoiceStateStore" /* 5590 */;
 import size from "module_2" /* 2 */;
 
 let type;

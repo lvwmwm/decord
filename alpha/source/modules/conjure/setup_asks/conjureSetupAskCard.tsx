@@ -1,13 +1,13 @@
-// Module ID: 19677
-// Function ID: 19678
+// Module ID: 19679
+// Function ID: 19680
 // Name: conjureSetupAskCard
-// Dependencies: [19, 8048, 1114, 4497, 19615, 504, 19613, 19612, 19611, 11247, 2]
+// Dependencies: [19, 8050, 1114, 4499, 19617, 504, 19615, 19614, 19613, 11249, 2]
 // Exports: useConjureSetupAskCard
 
-// Module 19677 (conjureSetupAskCard)
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19613 */;
+// Module 19679 (conjureSetupAskCard)
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19615 */;
 import react from "react" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 8048 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 8050 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -69,7 +69,7 @@ export function useConjureSetupAskCard(projectId, merged) {
   const conjureSettingsAskSource = useConjureSettingsAskSource(projectId, request1, askId);
   if ("keys" === merged.kind) {
     const request = merged.request;
-    const obj3 = { ask: obj4, body: intl.string(askId1(4497).MPGSHL), keys: fields.map((name) => name.name), tags: fields1.map((id) => ({ id: id.name, label: id.label })), summary: tmp2Result.conjureSavedKeysSummary(fields2.map((label) => label.label)), awaiting: null != awaiting, transitionId: cardId };
+    const obj3 = { ask: obj4, body: intl.string(askId1(4499).MPGSHL), keys: fields.map((name) => name.name), tags: fields1.map((id) => ({ id: id.name, label: id.label })), summary: tmp2Result.conjureSavedKeysSummary(fields2.map((label) => label.label)), awaiting: null != awaiting, transitionId: cardId };
     obj4 = { kind: "keys", request, status: merged.status };
     ({ cardId, awaiting } = merged);
     intl = tmp2(1114).intl;
@@ -82,7 +82,7 @@ export function useConjureSetupAskCard(projectId, merged) {
   } else {
     const request2 = merged.request;
     const summary = conjureSettingsAskSource.summary;
-    obj5 = { ask: obj6, body: intl7.string(askId1(4497).XuOf5s), keys: request2.keys, tags: [], summary: summary.join(" \u00B7 "), awaiting: false, transitionId: null };
+    obj5 = { ask: obj6, body: intl7.string(askId1(4499).XuOf5s), keys: request2.keys, tags: [], summary: summary.join(" \u00B7 "), awaiting: false, transitionId: null };
     obj6 = { kind: "settings", request: request2, askId: merged.askId, saved: null, canceled: null, superseded: null };
     ({ saved: obj11.saved, canceled: obj11.canceled, superseded: obj11.superseded } = conjureSettingsAskSource);
     intl7 = tmp2(1114).intl;
@@ -91,7 +91,7 @@ export function useConjureSetupAskCard(projectId, merged) {
   const tmp2Result3 = require("conjureSetupAsk");
   const conjureSetupAskStateResult = tmp2Result3.conjureSetupAskState(obj5.ask, stateFromStores);
   let str = obj5.transitionId;
-  const useSecretRequestStatusChanged = tmp2(19611).useSecretRequestStatusChanged;
+  const useSecretRequestStatusChanged = tmp2(19613).useSecretRequestStatusChanged;
   require("ConjureSecretRequestState");
   if (str == null) {
     str = "";
@@ -128,10 +128,10 @@ export function useConjureSetupAskCard(projectId, merged) {
     flag = 1 === length;
   }
   if (flag) {
-    flag = keys[0] === tmp2(11247).CONJURE_OVERLAY_GAMES_SETTING_KEY;
+    flag = keys[0] === tmp2(11249).CONJURE_OVERLAY_GAMES_SETTING_KEY;
   }
   const obj7 = { state: conjureSetupAskStateResult, copy: obj9, awaiting: obj5.awaiting, note, tags: null, summary: null, editForm: obj10, entering: secretRequestStatusChanged, transitionId: obj5.transitionId, markSaved: callback };
-  obj9 = { title: intl2.string(tmp10(4497)["jZjP+I"]), open: intl3.string(tmp10(4497).d49riY), saved: intl4.string(tmp10(4497).AxBLLy), canceled: intl5.string(tmp10(4497)["XXvWV+"]), superseded: intl6.string(tmp10(4497)["+uXDk+"]) };
+  obj9 = { title: intl2.string(tmp10(4499)["jZjP+I"]), open: intl3.string(tmp10(4499).d49riY), saved: intl4.string(tmp10(4499).AxBLLy), canceled: intl5.string(tmp10(4499)["XXvWV+"]), superseded: intl6.string(tmp10(4499)["+uXDk+"]) };
   intl2 = tmp2(1114).intl;
   intl3 = tmp2(1114).intl;
   intl4 = tmp2(1114).intl;

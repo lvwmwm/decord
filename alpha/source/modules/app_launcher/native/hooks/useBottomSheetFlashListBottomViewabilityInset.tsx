@@ -1,10 +1,10 @@
-// Module ID: 13552
-// Function ID: 13553
+// Module ID: 13554
+// Function ID: 13555
 // Name: useBottomSheetFlashListBottomViewabilityInset
-// Dependencies: [19, 1503, 12700, 12145, 12, 1662, 1715, 2]
+// Dependencies: [19, 1503, 12702, 12147, 12, 1662, 1715, 2]
 // Exports: useBottomSheetFlashListBottomViewabilityInset
 
-// Module 13552 (useBottomSheetFlashListBottomViewabilityInset)
+// Module 13554 (useBottomSheetFlashListBottomViewabilityInset)
 import _modDef12 from "module_12" /* 12 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -24,13 +24,13 @@ export function useBottomSheetFlashListBottomViewabilityInset() {
   let tmp17;
   let obj = react;
   const tmp3 = bottomVisibilityInsetRef(1503)();
-  const context = react.useContext(flashListRef(12700).AppLauncherContext);
+  const context = react.useContext(flashListRef(12702).AppLauncherContext);
   let bottomSheetPosition;
   const tmp = bottomVisibilityInsetRef;
   if (context != null) {
     bottomSheetPosition = context.bottomSheetPosition;
   }
-  const maximum = tmp(12145)().maximum;
+  const maximum = tmp(12147)().maximum;
   flashListRef = obj.useRef(null);
   const diff = tmp3.height - maximum;
   bottomVisibilityInsetRef = obj.useRef(9999);

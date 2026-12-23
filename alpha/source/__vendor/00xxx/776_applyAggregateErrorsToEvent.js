@@ -8,7 +8,7 @@
 import _mod691 from "module_691" /* 691 */;
 
 const require = globalThis.__r;
-let _require, dependencyMap, errors;
+let _require, dependencyMap;
 
 function aggregateExceptionsFromError(fn, stackParser, arg2, originalException, source, items, mechanism, length) {
   let closure_2;
@@ -45,7 +45,7 @@ function aggregateExceptionsFromError(fn, stackParser, arg2, originalException, 
     }
     const _Array2 = Array;
     if (Array.isArray(originalException.errors)) {
-      errors = originalException.errors;
+      const errors = originalException.errors;
       const item = errors.forEach((item, index) => {
         let combined;
         const obj = _mod691;

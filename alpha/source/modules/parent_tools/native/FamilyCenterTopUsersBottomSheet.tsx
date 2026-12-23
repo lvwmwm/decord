@@ -1,23 +1,23 @@
-// Module ID: 17404
-// Function ID: 17405
+// Module ID: 17406
+// Function ID: 17407
 // Name: FamilyCenterTopUsersBottomSheet
-// Dependencies: [19, 1392, 21, 5396, 8581, 7020, 5596, 1189, 7874, 5923, 1114, 2933, 7111, 2]
+// Dependencies: [19, 1392, 21, 5398, 8583, 7022, 5598, 1189, 7876, 5925, 1114, 2935, 7113, 2]
 // Exports: default
 
-// Module 17404 (FamilyCenterTopUsersBottomSheet)
+// Module 17406 (FamilyCenterTopUsersBottomSheet)
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import _modDef2933 from "module_2933" /* 2933 */;
-import UserUtilsDefault from "UserUtils" /* 5596 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import TableRow2 from "TableRow" /* 7020 */;
-import TableRowGroup2 from "TableRowGroup" /* 7111 */;
-import ActionSheet2 from "ActionSheet" /* 7874 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8581 */;
+import _modDef2935 from "module_2935" /* 2935 */;
+import UserUtilsDefault from "UserUtils" /* 5598 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import TableRow2 from "TableRow" /* 7022 */;
+import TableRowGroup2 from "TableRowGroup" /* 7113 */;
+import ActionSheet2 from "ActionSheet" /* 7876 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8583 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -52,7 +52,7 @@ export default function FamilyCenterTopUsersBottomSheet(topUserActivities) {
   let obj = { children: items };
   const tmp = closure_6();
   const ActionSheet = ActionSheet2.ActionSheet;
-  const obj2 = { variant: "body-md/semibold", style: tmp.header, children: intl.string(_modDef2933.BxbvS7) };
+  const obj2 = { variant: "body-md/semibold", style: tmp.header, children: intl.string(_modDef2935.BxbvS7) };
   const Text = Text_Text.Text;
   intl = intl2.intl;
   items = [React3(Text, obj2), ];

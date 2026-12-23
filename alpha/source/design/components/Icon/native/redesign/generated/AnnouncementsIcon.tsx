@@ -1,14 +1,14 @@
-// Module ID: 6982
-// Function ID: 6983
+// Module ID: 6984
+// Function ID: 6985
 // Name: AnnouncementsIcon
-// Dependencies: [19, 21, 575, 6118, 6926, 2]
+// Dependencies: [19, 21, 575, 6120, 6928, 2]
 // Exports: AnnouncementsIcon
 
-// Module 6982 (AnnouncementsIcon)
+// Module 6984 (AnnouncementsIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6118 */;
-import AssetRegistry from "AssetRegistry" /* 6926 */;
+import BaseIconImage2 from "BaseIconImage" /* 6120 */;
+import AssetRegistry from "AssetRegistry" /* 6928 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

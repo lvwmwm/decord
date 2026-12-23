@@ -1,12 +1,12 @@
-// Module ID: 9847
-// Function ID: 9848
+// Module ID: 9849
+// Function ID: 9850
 // Name: gift_reminder_nagbar
-// Dependencies: [32, 1199, 9832, 9833, 2]
+// Dependencies: [32, 1199, 9834, 9835, 2]
 
-// Module 9847 (gift_reminder_nagbar)
+// Module 9849 (gift_reminder_nagbar)
 import _mod1199 from "module_1199" /* 1199 */;
-import localized_string from "localized_string" /* 9832 */;
-import help_article from "help_article" /* 9833 */;
+import localized_string from "localized_string" /* 9834 */;
+import help_article from "help_article" /* 9835 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

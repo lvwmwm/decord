@@ -1,18 +1,18 @@
-// Module ID: 17402
-// Function ID: 17403
+// Module ID: 17404
+// Function ID: 17405
 // Name: FamilyCenterActivityTotal
-// Dependencies: [19, 17, 21, 5396, 575, 17401, 8581, 5923, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 17403, 8583, 5925, 2]
 // Exports: default
 
-// Module 17402 (FamilyCenterActivityTotal)
+// Module 17404 (FamilyCenterActivityTotal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8581 */;
-import useFamilyCenterActivities from "useFamilyCenterActivities" /* 17401 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8583 */;
+import useFamilyCenterActivities from "useFamilyCenterActivities" /* 17403 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -49,7 +49,7 @@ export default function FamilyCenterActivityTotal(displayType) {
   }
   const obj3 = { style: tmp.container, children: items };
   const obj4 = { variant: "heading-xxl/medium", color: str, children: num };
-  const Text = tmp2(5923).Text;
+  const Text = tmp2(5925).Text;
   const tmp6 = React3;
   const tmp7 = View;
   if (num == null) {

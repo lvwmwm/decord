@@ -1,10 +1,10 @@
-// Module ID: 19369
-// Function ID: 19370
+// Module ID: 19371
+// Function ID: 19372
 // Name: GuildSettingsDiscoveryConstants
 // Dependencies: [1114, 2]
 // Exports: calculateLocaleOptions
 
-// Module 19369 (GuildSettingsDiscoveryConstants)
+// Module 19371 (GuildSettingsDiscoveryConstants)
 import intl2 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 
@@ -628,11 +628,11 @@ export function calculateLocaleOptions() {
     let obj;
     value = value.value;
     if ("en-US" === value) {
-      const obj2 = { id: value, value, label: intl.string(intl2.t.WKEPHR), image: "Array" };
+      const obj2 = { id: value, value, label: intl.string(intl2.t.WKEPHR), image: "t" };
       intl = intl2.intl;
       obj = obj2;
     } else {
-      obj = { id: value, value, label: tmp, image: "Array" };
+      obj = { id: value, value, label: tmp, image: "t" };
     }
     return obj;
   });

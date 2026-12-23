@@ -1,10 +1,10 @@
-// Module ID: 8693
-// Function ID: 8694
+// Module ID: 8695
+// Function ID: 8696
 // Name: getPowerupEntitlementPrice
 // Dependencies: [2]
 // Exports: default
 
-// Module 8693 (getPowerupEntitlementPrice)
+// Module 8695 (getPowerupEntitlementPrice)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/powerups/utils/getPowerupEntitlementPrice.tsx");

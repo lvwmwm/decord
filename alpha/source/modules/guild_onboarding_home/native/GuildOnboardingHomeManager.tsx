@@ -1,25 +1,25 @@
-// Module ID: 20747
-// Function ID: 20748
+// Module ID: 20750
+// Function ID: 20751
 // Name: GuildOnboardingHomeManager
-// Dependencies: [32, 5, 5302, 502, 5248, 5309, 5260, 5765, 7933, 8466, 5315, 7783, 1410, 5971, 20748, 2128, 7934, 1091, 13728, 7932, 7935, 2]
+// Dependencies: [32, 5, 5304, 502, 5250, 5311, 5262, 5767, 7935, 8468, 5317, 7785, 1410, 5973, 20751, 2128, 7936, 1091, 13730, 7934, 7937, 2]
 
-// Module 20747 (GuildOnboardingHomeManager)
+// Module 20750 (GuildOnboardingHomeManager)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5315 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5317 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ImpersonateStore from "ImpersonateStore" /* 5302 */;
+import ImpersonateStore from "ImpersonateStore" /* 5304 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7933 */;
-import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8466 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7935 */;
+import GuildOnboardingMemberActionStore from "GuildOnboardingMemberActionStore" /* 8468 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, c5;
@@ -105,9 +105,9 @@ class GuildOnboardingHomeManager extends AutomaticLifecycleManager {
             if (0 !== num) {
               const pushLazy = ModalActionCreatorsDefault.pushLazy;
               const obj = { initialPercent: (num - 1) / num, numActions: num };
-              const tmp11 = asyncRequire(20748, tmp2.paths);
+              const tmp11 = asyncRequire(20751, tmp2.paths);
               const obj2 = { animation: ConstantsIOS.ModalAnimation.FADE };
-              const NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY = tmp(7934).NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY;
+              const NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY = tmp(7936).NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY;
               pushLazy(tmp11, obj, NEW_MEMBER_ACTION_COMPLETE_MODAL_KEY, obj2);
             }
           }

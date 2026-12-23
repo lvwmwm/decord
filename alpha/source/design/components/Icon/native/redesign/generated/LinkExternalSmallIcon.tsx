@@ -1,14 +1,14 @@
-// Module ID: 12968
-// Function ID: 12969
+// Module ID: 12970
+// Function ID: 12971
 // Name: LinkExternalSmallIcon
-// Dependencies: [19, 21, 575, 6118, 12969, 2]
+// Dependencies: [19, 21, 575, 6120, 12971, 2]
 // Exports: LinkExternalSmallIcon
 
-// Module 12968 (LinkExternalSmallIcon)
+// Module 12970 (LinkExternalSmallIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6118 */;
-import AssetRegistry from "AssetRegistry" /* 12969 */;
+import BaseIconImage2 from "BaseIconImage" /* 6120 */;
+import AssetRegistry from "AssetRegistry" /* 12971 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

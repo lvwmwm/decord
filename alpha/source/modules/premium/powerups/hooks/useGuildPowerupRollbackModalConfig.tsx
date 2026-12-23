@@ -1,17 +1,17 @@
-// Module ID: 13944
-// Function ID: 13945
+// Module ID: 13946
+// Function ID: 13947
 // Name: useGuildPowerupRollbackModalConfig
-// Dependencies: [19, 5260, 8695, 13935, 5232, 1114, 2965, 504, 13945, 8615, 13936, 2]
+// Dependencies: [19, 5262, 8697, 13937, 5234, 1114, 2967, 504, 13947, 8617, 13938, 2]
 // Exports: default
 
-// Module 13944 (useGuildPowerupRollbackModalConfig)
+// Module 13946 (useGuildPowerupRollbackModalConfig)
 import intl3 from "intl" /* 1114 */;
-import _modDef2965 from "module_2965" /* 2965 */;
-import dismissible_content from "dismissible_content" /* 5232 */;
-import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13935 */;
+import _modDef2967 from "module_2967" /* 2967 */;
+import dismissible_content from "dismissible_content" /* 5234 */;
+import getGuildPowerupFormattedDateStringDefault from "getGuildPowerupFormattedDateString" /* 13937 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8695 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8697 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -28,7 +28,7 @@ function getGuildThemeRollbackModalConfig(storeRemovalDate) {
   if (null != storeRemovalDate) {
     if (null != storeRemovalDate) {
       const tmp3 = getGuildPowerupFormattedDateStringDefault(storeRemovalDate);
-      const obj = { dismissibleContent: dismissible_content.DismissibleContent.GUILD_THEME_POWERUP_ROLLBACK_MODAL, header: "" + title + " " + intl.formatToPlainString(_modDef2965["6e2ry1"], obj2), bodies: items, hasCancelButton: false };
+      const obj = { dismissibleContent: dismissible_content.DismissibleContent.GUILD_THEME_POWERUP_ROLLBACK_MODAL, header: "" + title + " " + intl.formatToPlainString(_modDef2967["6e2ry1"], obj2), bodies: items, hasCancelButton: false };
       title = storeRemovalDate.title;
       intl = intl3.intl;
       const _HermesInternal = HermesInternal;
@@ -36,7 +36,7 @@ function getGuildThemeRollbackModalConfig(storeRemovalDate) {
       const intl2 = intl3.intl;
       const obj5 = { startDate: tmp3, endDate: tmp3, perkName: null, boostCount: null };
       ({ title: obj3.perkName, cost: obj3.boostCount } = storeRemovalDate);
-      items = [intl2.formatToPlainString(_modDef2965.jd8fki, obj5)];
+      items = [intl2.formatToPlainString(_modDef2967.jd8fki, obj5)];
       return obj;
     }
   }

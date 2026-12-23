@@ -1,21 +1,21 @@
-// Module ID: 9079
-// Function ID: 9080
+// Module ID: 9081
+// Function ID: 9082
 // Name: UserProfileBanner
-// Dependencies: [32, 19, 17, 1071, 21, 5396, 5224, 9080, 1419, 9087, 7029, 1114, 8756, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 5226, 9082, 1419, 9089, 7031, 1114, 8758, 2]
 // Exports: default
 
-// Module 9079 (UserProfileBanner)
+// Module 9081 (UserProfileBanner)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
-import UserSettings from "UserSettings" /* 5224 */;
-import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9080 */;
-import BannerDefault from "Banner" /* 9087 */;
+import UserSettings from "UserSettings" /* 5226 */;
+import profile_customization_ProfileCustomizationUtils from "profile_customization/ProfileCustomizationUtils" /* 9082 */;
+import BannerDefault from "Banner" /* 9089 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -90,7 +90,7 @@ export default function UserProfileBanner(user) {
           accessibilityLabel: intl.string(intl2.t["3fzj/l"]),
           children: items
         };
-        const PressableOpacity = tmp2(7029).PressableOpacity;
+        const PressableOpacity = tmp2(7031).PressableOpacity;
         intl = tmp2(1114).intl;
         let banner;
         const obj4 = { style, bannerSource: source, backgroundColor: userProfileBannerColor, bannerSafeArea, bannerHeight };
@@ -104,7 +104,7 @@ export default function UserProfileBanner(user) {
         let tmp14Result = null;
         if (!(setting || first)) {
           const obj5 = { style: tmp.gifTag };
-          tmp14Result = tmp14(tmp17(8756), obj5);
+          tmp14Result = tmp14(tmp17(8758), obj5);
         }
         items[1] = tmp14Result;
         tmp14Result1 = tmp16(PressableOpacity, obj3);

@@ -1,25 +1,25 @@
-// Module ID: 5619
-// Function ID: 5620
+// Module ID: 5621
+// Function ID: 5622
 // Name: RTCDebugStore
-// Dependencies: [32, 2140, 1392, 1071, 5600, 5620, 5621, 572, 504, 2]
+// Dependencies: [32, 2140, 1392, 1071, 5602, 5622, 5623, 572, 504, 2]
 // Exports: getLastGraphValue, keySection, parseSection
 
-// Module 5619 (RTCDebugStore)
+// Module 5621 (RTCDebugStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants2 from "Constants" /* 1071 */;
-import RTCDebugActionCreatorsAll from "RTCDebugActionCreators" /* 5620 */;
+import RTCDebugActionCreatorsAll from "RTCDebugActionCreators" /* 5622 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import UserStore from "UserStore" /* 1392 */;
-import Constants from "Constants" /* 5600 */;
+import Constants from "Constants" /* 5602 */;
 import size from "module_2" /* 2 */;
 
 let _null, closure_11, obj, stats;
 
 let c9;
 let metroImportAll;
-const f91750 = (item) => {
+const f91771 = (item) => {
   closure_1_12[item] = {};
 };
 function updateStats(arr, arg1, timestamp) {
@@ -163,7 +163,7 @@ let c16 = false;
 let c17 = null;
 const map1 = new Map();
 let values = Object.values(MediaEngineContextTypes);
-let item = values.forEach(f91750);
+let item = values.forEach(f91771);
 const Store = get_initializedDefault.Store;
 class RTCDebugStore extends Store {
   initialize() {
@@ -330,7 +330,7 @@ let obj2 = {
       if (0 !== path.length) {
         replayConnection = mediaEngine.createReplayConnection(MediaEngineContextTypes.DEFAULT, path);
         if (null != replayConnection) {
-          replayConnection.on(replayConnection(5621).BaseConnectionEvent.Video, (userId, arg1, arg2, arg3) => {
+          replayConnection.on(replayConnection(5623).BaseConnectionEvent.Video, (userId, arg1, arg2, arg3) => {
             let str;
             let num = arg3;
             obj = { type: "RTC_DEBUG_MODAL_UPDATE_VIDEO_OUTPUT", mediaEngineConnectionId: replayConnection.mediaEngineConnectionId, userId, videoSsrc: num, streamId: str };
@@ -364,7 +364,7 @@ let obj2 = {
     if (null != channelId.channelId) {
       const _Object = Object;
       const values = Object.values(MediaEngineContextTypes);
-      const item = values.forEach(f91750);
+      const item = values.forEach(f91771);
       map.clear();
       map1.clear();
     }

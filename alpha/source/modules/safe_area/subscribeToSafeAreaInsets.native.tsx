@@ -1,10 +1,10 @@
-// Module ID: 12143
-// Function ID: 12144
+// Module ID: 12145
+// Function ID: 12146
 // Name: subscribeToSafeAreaInsets
 // Dependencies: [1506, 1638, 2]
 // Exports: default
 
-// Module 12143 (subscribeToSafeAreaInsets)
+// Module 12145 (subscribeToSafeAreaInsets)
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1506 */;
 import SafeAreaStoreDefault from "SafeAreaStore" /* 1638 */;
 import size from "module_2" /* 2 */;

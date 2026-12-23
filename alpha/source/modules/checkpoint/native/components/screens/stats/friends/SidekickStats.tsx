@@ -1,21 +1,21 @@
-// Module ID: 13396
-// Function ID: 13397
+// Module ID: 13398
+// Function ID: 13399
 // Name: SidekickStats
-// Dependencies: [17, 6336, 21, 5396, 575, 13367, 1114, 3713, 6959, 13337, 13128, 2]
+// Dependencies: [17, 6338, 21, 5398, 575, 13369, 1114, 3715, 6961, 13339, 13130, 2]
 // Exports: default
 
-// Module 13396 (SidekickStats)
+// Module 13398 (SidekickStats)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import _modDef3713 from "module_3713" /* 3713 */;
-import CheckpointConstants from "CheckpointConstants" /* 6336 */;
-import ChatIcon from "ChatIcon" /* 6959 */;
-import MicrophoneIcon from "MicrophoneIcon" /* 13128 */;
-import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13337 */;
-import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13367 */;
+import _modDef3715 from "module_3715" /* 3715 */;
+import CheckpointConstants from "CheckpointConstants" /* 6338 */;
+import ChatIcon from "ChatIcon" /* 6961 */;
+import MicrophoneIcon from "MicrophoneIcon" /* 13130 */;
+import CheckpointStatNumberDefault from "CheckpointStatNumber" /* 13339 */;
+import CheckpointNumberUtils from "CheckpointNumberUtils" /* 13369 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -49,8 +49,8 @@ export default function SidekickStats(sidekick) {
   const result1 = obj2.formatCheckpointStatNumber(rounded1);
   const intl = intl3.intl;
   const formatToPlainString = intl.formatToPlainString;
-  const obj3 = { duration: intl2.formatToPlainString(_modDef3713.x7PkHm, { minutes: rounded1 }) };
-  const lw35aH = _modDef3713.lw35aH;
+  const obj3 = { duration: intl2.formatToPlainString(_modDef3715.x7PkHm, { minutes: rounded1 }) };
+  const lw35aH = _modDef3715.lw35aH;
   intl2 = intl3.intl;
   const obj4 = { style: tmp.stats, children: items1 };
   const obj5 = { accessible: true, accessibilityLabel: obj6.formatCheckpointStatAccessibilityLabel("messages", rounded), style: tmp.stat, children: items };

@@ -1,11 +1,11 @@
-// Module ID: 14091
-// Function ID: 14092
+// Module ID: 14093
+// Function ID: 14094
 // Name: WakeLock
-// Dependencies: [19, 14092, 2]
+// Dependencies: [19, 14094, 2]
 // Exports: default, useWakeLock
 
-// Module 14091 (WakeLock)
-import react_nativeDefault from "react-native" /* 14092 */;
+// Module 14093 (WakeLock)
+import react_nativeDefault from "react-native" /* 14094 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

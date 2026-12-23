@@ -1,28 +1,29 @@
-// Module ID: 10743
-// Function ID: 10744
+// Module ID: 10745
+// Function ID: 10746
 // Name: useWishlistRecommendations
-// Dependencies: [32, 19, 8023, 502, 10744, 7917, 1088, 504, 8983, 1258, 8991, 8990, 12, 8992, 8993, 10745, 10746, 2]
+// Dependencies: [32, 19, 8025, 502, 10746, 7919, 1088, 504, 8985, 1258, 8993, 8992, 12, 8994, 8995, 10747, 10748, 2]
 // Exports: useRecommendationsForApplicationIds, useRecommendationsForSingleUser, useWishlistRecommendationsForSingleUser
 
-// Module 10743 (useWishlistRecommendations)
+// Module 10745 (useWishlistRecommendations)
 import _mod12 from "module_12" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import WishlistRecommendationRecord2 from "WishlistRecommendationRecord" /* 7917 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8993 */;
+import WishlistRecommendationRecord2 from "WishlistRecommendationRecord" /* 7919 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 8023 */;
+import UserProfileStore from "UserProfileStore" /* 8025 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import WishlistRecommendationsStore from "WishlistRecommendationsStore" /* 10744 */;
+import WishlistRecommendationsStore from "WishlistRecommendationsStore" /* 10746 */;
 import size from "module_2" /* 2 */;
 
 const WishlistRecommendationRecord = WishlistRecommendationRecord2;
-let errors, firstWishlistId;
+let firstWishlistId;
 
 let obj2;
 function useWishlistRecommendationsWithWishlists(userIdsAndWishlistIds) {
   let applicationIds;
+  let errors;
   let isFetching;
   let memo3;
   let numItems;
@@ -266,7 +267,7 @@ export function useWishlistRecommendationsForSingleUser(arg0) {
   let wishlistAndRecommendations;
   ({ userId, numItems, source } = arg0);
   if (source === undefined) {
-    source = userId(8990).WishlistFetchSource.USER_PROFILE;
+    source = userId(8992).WishlistFetchSource.USER_PROFILE;
   }
   const items = [userId];
   const effect = react.useEffect(() => {
@@ -290,10 +291,10 @@ export function useWishlistRecommendationsForSingleUser(arg0) {
     numItems,
     source
   };
-  obj3 = userId(10745);
+  obj3 = userId(10747);
   ({ skusToUserAndReason, wishlistAndRecommendations, status } = useWishlistRecommendationsWithWishlists(obj2));
   useWishlistRecommendationsWithWishlists(obj2);
-  const obj4 = userId(10746);
+  const obj4 = userId(10748);
   const wishlistSkuFilter = obj4.useWishlistSkuFilter({ wishlistAndRecommendations, skusToUserAndReason, userId, numItems });
   return { wishlistAndRecommendations: wishlistSkuFilter.slicedWishlistAndRecommendations, skusToUserAndReason, status, defaultWishlistId, totalUnownedWishlistItemCount: wishlistSkuFilter.totalUnownedWishlistItemCount };
 }
@@ -355,7 +356,7 @@ export function useRecommendationsForSingleUser(source) {
   ({ userId, numItems } = source);
   let USER_PROFILE = source.source;
   if (USER_PROFILE === undefined) {
-    USER_PROFILE = userId(8990).WishlistFetchSource.USER_PROFILE;
+    USER_PROFILE = userId(8992).WishlistFetchSource.USER_PROFILE;
   }
   let obj = {
     userIdsAndWishlistIds: react.useMemo(() => {
@@ -379,7 +380,7 @@ export function useRecommendationsForSingleUser(source) {
     return obj;
   }).defaultWishlistId;
   items2 = [userId, defaultWishlistId];
-  obj3 = userId(10745);
+  obj3 = userId(10747);
   const tmp4 = useWishlistRecommendationsWithWishlists(obj);
   const recommendations = tmp4.recommendations;
   const obj4 = { recommendations: react.useMemo(() => recommendations.slice(0, numItems), items3), skusToUserAndReason, status };

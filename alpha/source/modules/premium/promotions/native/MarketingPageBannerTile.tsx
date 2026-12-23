@@ -1,19 +1,19 @@
-// Module ID: 10618
-// Function ID: 10619
+// Module ID: 10620
+// Function ID: 10621
 // Name: MarketingPageBannerTile
-// Dependencies: [19, 17, 21, 5396, 575, 7832, 10619, 5930, 1267, 14428, 6119, 5923, 6111, 10272, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 7834, 10621, 5932, 1267, 14430, 6121, 5925, 6113, 10274, 2]
 // Exports: default
 
-// Module 10618 (MarketingPageBannerTile)
+// Module 10620 (MarketingPageBannerTile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5930 */;
-import LinkingDefault from "Linking" /* 6111 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7832 */;
-import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10272 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5932 */;
+import LinkingDefault from "Linking" /* 6113 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
+import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10274 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -61,7 +61,7 @@ export default function MarketingPageBannerTile(bannerFields) {
   const analyticsLocations = useAnalyticsLocationsDefault().analyticsLocations;
   const button = bannerFields.button;
   let buttonAction;
-  const getButtonActionHandler = helpArticleLinkProps(10619).getButtonActionHandler;
+  const getButtonActionHandler = helpArticleLinkProps(10621).getButtonActionHandler;
   if (button != null) {
     buttonAction = button.buttonAction;
   }
@@ -89,9 +89,9 @@ export default function MarketingPageBannerTile(bannerFields) {
   const buttonActionHandler = getButtonActionHandler(obj);
   const tmp2Result = useTrackImpressionDefault;
   tmp2Result(obj2);
-  const tmp4Result = helpArticleLinkProps(14428);
+  const tmp4Result = helpArticleLinkProps(14430);
   const formatStringWithCommonPremiumParams = tmp4Result.useFormatStringWithCommonPremiumParams(bannerFields.body);
-  const tmp4Result2 = helpArticleLinkProps(14428);
+  const tmp4Result2 = helpArticleLinkProps(14430);
   helpArticleLinkProps = tmp4Result2.getHelpArticleLinkProps(bannerFields.helpArticle, bannerFields.helpArticleId);
   const obj3 = { style: items, children: closure_5(View, obj4) };
   items = [tmp.container, style];
@@ -101,15 +101,15 @@ export default function MarketingPageBannerTile(bannerFields) {
   if (tmp15Result) {
     const obj5 = { source: obj6, style: tmp.image, resizeMode: "contain" };
     obj6 = { uri: bannerFields.assetUrl };
-    tmp15Result = tmp15(tmp2(6119), obj5);
+    tmp15Result = tmp15(tmp2(6121), obj5);
   }
   items2 = [tmp15Result, , , ];
   const obj7 = { color: "mobile-text-heading-primary", variant: "body-lg/semibold", children: bannerFields.header };
-  items2[1] = closure_4(helpArticleLinkProps(5923).Text, obj7);
+  items2[1] = closure_4(helpArticleLinkProps(5925).Text, obj7);
   const obj8 = { color: "mobile-text-heading-primary", variant: "body-sm/medium", style: tmp.bodyText, children: items3 };
   items3 = [formatStringWithCommonPremiumParams, " ", ];
   let tmp15Result3 = null != helpArticleLinkProps;
-  const Text = tmp4(5923).Text;
+  const Text = tmp4(5925).Text;
   if (tmp15Result3) {
     const obj9 = {
       color: "text-link",
@@ -121,7 +121,7 @@ export default function MarketingPageBannerTile(bannerFields) {
         },
       children: helpArticleLinkProps.linkText
     };
-    tmp15Result3 = tmp15(tmp4(5923).Text, obj9);
+    tmp15Result3 = tmp15(tmp4(5925).Text, obj9);
   }
   items3[2] = tmp15Result3;
   items2[2] = closure_5(Text, obj8);

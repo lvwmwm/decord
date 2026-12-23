@@ -1,24 +1,24 @@
-// Module ID: 12934
-// Function ID: 12935
+// Module ID: 12936
+// Function ID: 12937
 // Name: ForumPostGridBody
-// Dependencies: [32, 19, 17, 21, 5396, 575, 1189, 12935, 12936, 11953, 5923, 12340, 1258, 12937, 11501, 9197, 12941, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 1189, 12937, 12938, 11955, 5925, 12342, 1258, 12939, 11503, 9199, 12943, 2]
 // Exports: default
 
-// Module 12934 (ForumPostGridBody)
+// Module 12936 (ForumPostGridBody)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import ForumPostMediaUtils from "ForumPostMediaUtils" /* 9197 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11953 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 12935 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 12936 */;
-import ForumPostMedia from "ForumPostMedia" /* 12937 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import ForumPostMediaUtils from "ForumPostMediaUtils" /* 9199 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11955 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12937 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 12938 */;
+import ForumPostMedia from "ForumPostMedia" /* 12939 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, length;
@@ -111,14 +111,14 @@ export default function ForumPostGridBody(thread) {
   const hasUnreads = thread.hasUnreads;
   let tmp = closure_8();
   let tmp2 = thread;
-  let obj = thread(11501);
+  let obj = thread(11503);
   [first, tmp5] = obj.useSomeAppliedTags(thread, 2);
   let tmp16Result = first.length > 0;
   items = [media];
   const memo = react.useMemo(() => media.slice(0, 4), items);
   const bound = Math.max(0, media.length - 4);
   const isMediaPostResult = thread.isMediaPost();
-  const tmp10 = media(12340)();
+  const tmp10 = media(12342)();
   dependencyMap = tmp10;
   const items1 = [memo];
   const memo1 = react.useMemo(() => {
@@ -186,7 +186,7 @@ export default function ForumPostGridBody(thread) {
   items5[1] = tmp17;
   items6 = [closure_6(View, obj3), , , ];
   if (tmp16Result) {
-    const obj4 = { style: tmp.footerLeftContainer, children: closure_6(tmp2(12941).ForumPostAppliedTagPills, obj5) };
+    const obj4 = { style: tmp.footerLeftContainer, children: closure_6(tmp2(12943).ForumPostAppliedTagPills, obj5) };
     obj5 = { appliedTags: first, additionalTagsCount: tmp5, hasUnreads };
     tmp16Result = tmp16(tmp14, obj4);
   }

@@ -1,20 +1,20 @@
-// Module ID: 12930
-// Function ID: 12931
+// Module ID: 12932
+// Function ID: 12933
 // Name: ForumPostGridHeader
-// Dependencies: [19, 17, 8461, 5254, 21, 5396, 12931, 12933, 12942, 12943, 12944, 2]
+// Dependencies: [19, 17, 8463, 5256, 21, 5398, 12933, 12935, 12944, 12945, 12946, 2]
 // Exports: default
 
-// Module 12930 (ForumPostGridHeader)
+// Module 12932 (ForumPostGridHeader)
 import react_native from "react-native" /* 17 */;
-import ChannelConstants from "ChannelConstants" /* 5254 */;
-import ForumConstants from "ForumConstants" /* 8461 */;
-import ForumPostPinIconDefault from "ForumPostPinIcon" /* 12931 */;
-import ForumPostUsername from "ForumPostUsername" /* 12933 */;
-import ForumPostTimestampDefault from "ForumPostTimestamp" /* 12942 */;
-import ForumPostTitleDefault from "ForumPostTitle" /* 12944 */;
+import ChannelConstants from "ChannelConstants" /* 5256 */;
+import ForumConstants from "ForumConstants" /* 8463 */;
+import ForumPostPinIconDefault from "ForumPostPinIcon" /* 12933 */;
+import ForumPostUsername from "ForumPostUsername" /* 12935 */;
+import ForumPostTimestampDefault from "ForumPostTimestamp" /* 12944 */;
+import ForumPostTitleDefault from "ForumPostTitle" /* 12946 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -45,7 +45,7 @@ export default function ForumPostGridHeader(arg0) {
   const obj4 = { thread, hasUnreads, format: ForumTimestampFormats.POSTED_DURATION_AGO, textStyle: tmp.timestampText };
   items[2] = metroRequire(ForumPostTimestampDefault, obj4);
   if (isNew) {
-    isNew = tmp8(tmp10(12943), {});
+    isNew = tmp8(tmp10(12945), {});
   }
   items[3] = isNew;
   items1 = [metroImportDefault(View, obj2), ];

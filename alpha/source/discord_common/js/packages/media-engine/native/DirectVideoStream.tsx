@@ -1,10 +1,10 @@
-// Module ID: 5627
-// Function ID: 5628
+// Module ID: 5629
+// Function ID: 5630
 // Name: DirectVideoStream
 // Dependencies: [2142, 2]
 // Exports: acquireDirectVideoStream, getDirectVideoStreamConsumerCount, supportsDirectVideoStreams
 
-// Module 5627 (DirectVideoStream)
+// Module 5629 (DirectVideoStream)
 import inject from "inject" /* 2142 */;
 import size from "module_2" /* 2 */;
 

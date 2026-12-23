@@ -1,9 +1,9 @@
-// Module ID: 9875
-// Function ID: 9876
+// Module ID: 9877
+// Function ID: 9878
 // Name: promotions/constants
 // Dependencies: [2]
 
-// Module 9875 (promotions/constants)
+// Module 9877 (promotions/constants)
 import size from "module_2" /* 2 */;
 
 const items = ["logitech", "youtube", "best_buy", "call_of_duty"];

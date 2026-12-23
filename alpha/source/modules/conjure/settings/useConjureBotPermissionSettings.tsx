@@ -1,21 +1,21 @@
-// Module ID: 11260
-// Function ID: 11261
+// Module ID: 11262
+// Function ID: 11263
 // Name: useConjureBotPermissionSettings
-// Dependencies: [32, 5, 19, 5266, 5303, 5260, 5328, 5550, 1071, 504, 8022, 7982, 1083, 7985, 2]
+// Dependencies: [32, 5, 19, 5268, 5305, 5262, 5330, 5552, 1071, 504, 8024, 7984, 1083, 7987, 2]
 // Exports: default
 
-// Module 11260 (useConjureBotPermissionSettings)
+// Module 11262 (useConjureBotPermissionSettings)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import GuildRecord from "GuildRecord" /* 5266 */;
-import conjureAppInServer from "conjureAppInServer" /* 8022 */;
+import GuildRecord from "GuildRecord" /* 5268 */;
+import conjureAppInServer from "conjureAppInServer" /* 8024 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5303 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import GuildRoleStore from "GuildRoleStore" /* 5305 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

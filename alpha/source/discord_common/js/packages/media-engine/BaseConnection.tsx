@@ -1,19 +1,19 @@
-// Module ID: 5634
-// Function ID: 5635
+// Module ID: 5636
+// Function ID: 5637
 // Name: BaseConnection
-// Dependencies: [5, 5600, 5624, 5635, 5637, 5638, 5639, 5668, 2]
+// Dependencies: [5, 5602, 5626, 5637, 5639, 5640, 5641, 5670, 2]
 
-// Module 5634 (BaseConnection)
-import VideoQualityManager from "VideoQualityManager" /* 5635 */;
-import ConnectionEventFramerateReducer from "ConnectionEventFramerateReducer" /* 5637 */;
-import discord_common_BaseConnectionEvent from "discord_common/BaseConnectionEvent" /* 5638 */;
-import cloneDeepDefault from "cloneDeep" /* 5639 */;
+// Module 5636 (BaseConnection)
+import VideoQualityManager from "VideoQualityManager" /* 5637 */;
+import ConnectionEventFramerateReducer from "ConnectionEventFramerateReducer" /* 5639 */;
+import discord_common_BaseConnectionEvent from "discord_common/BaseConnectionEvent" /* 5640 */;
+import cloneDeepDefault from "cloneDeep" /* 5641 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import Constants from "Constants" /* 5600 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5624 */;
+import Constants from "Constants" /* 5602 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5626 */;
 import size_mod from "module_2" /* 2 */;
 
-let logger, set;
+let set;
 
 let c10;
 let c9;
@@ -23,7 +23,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp13;
-const flatRestDefault = tmp13(5668);
+const flatRestDefault = tmp13(5670);
 ({ ConnectionStates: closure_4, DEFAULT_VOICE_BITRATE: hasOwnProperty, MediaTypes: metroRequire, ResolutionTypes: metroImportDefault, MediaEngineContextTypes: metroImportAll, VIDEO_QUALITY_FRAMERATE: c9, SIMULCAST_HQ_QUALITY: c10 } = Constants);
 let closure_11 = 0;
 class BaseConnection extends TypedEventEmitter {
@@ -158,7 +158,7 @@ class BaseConnection extends TypedEventEmitter {
     }
   }
   setConnectionState(DISCONNECTED) {
-    logger = this.logger;
+    const logger = this.logger;
     logger.info("Connection state change: " + this.connectionState + " => " + DISCONNECTED);
     this.connectionState = DISCONNECTED;
     this.emit(discord_common_BaseConnectionEvent.BaseConnectionEvent.ConnectionStateChange, this.connectionState);
@@ -249,7 +249,7 @@ class BaseConnection extends TypedEventEmitter {
       obj = {};
       const merged = Object.assign(tmp6);
     }
-    logger = self.logger;
+    const logger = self.logger;
     logger.verbose("updateVideoQuality: " + JSON.stringify(obj));
     const result2 = self.updateVideoQualityCore(obj, tmp7);
   }

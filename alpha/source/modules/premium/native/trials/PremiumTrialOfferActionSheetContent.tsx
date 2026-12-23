@@ -1,24 +1,24 @@
-// Module ID: 18326
-// Function ID: 18327
+// Module ID: 18328
+// Function ID: 18329
 // Name: PremiumTrialOfferActionSheetContent
-// Dependencies: [19, 17, 1394, 21, 5396, 11256, 1114, 15522, 6962, 6735, 2183, 18327, 5923, 18331, 5937, 8914, 575, 2]
+// Dependencies: [19, 17, 1394, 21, 5398, 11258, 1114, 15524, 6964, 6737, 2183, 18329, 5925, 18333, 5939, 8916, 575, 2]
 
-// Module 18326 (PremiumTrialOfferActionSheetContent)
+// Module 18328 (PremiumTrialOfferActionSheetContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6735 */;
-import FolderIcon from "FolderIcon" /* 6962 */;
-import UserIcon from "UserIcon" /* 11256 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 15522 */;
-import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 18327 */;
-import PremiumPerksListDefault from "PremiumPerksList" /* 18331 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6737 */;
+import FolderIcon from "FolderIcon" /* 6964 */;
+import UserIcon from "UserIcon" /* 11258 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 15524 */;
+import NitroWumpusFlightRight3dIllustration from "NitroWumpusFlightRight3dIllustration" /* 18329 */;
+import PremiumPerksListDefault from "PremiumPerksList" /* 18333 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -106,10 +106,10 @@ const memoResult = react.memo(function PremiumTrialOfferActionSheetContent(onCon
   items1[2] = hasOwnProperty(PremiumPerksListDefault, { perks: items });
   const obj10 = { style: tmp.buttonContainer, children: hasOwnProperty(Button, obj11) };
   obj11 = { size: "lg", text: intl9.formatToPlainString(intl10.t.xASjq5, { duration: intervalDuration }), onPress: onConfirm, grow: true, icon: hasOwnProperty(NitroWheelIcon, obj12) };
-  Button = tmp3(5937).Button;
+  Button = tmp3(5939).Button;
   intl9 = tmp3(1114).intl;
   obj12 = { size: "md", color: nativeDefault.unsafe_rawColors.WHITE };
-  NitroWheelIcon = tmp3(8914).NitroWheelIcon;
+  NitroWheelIcon = tmp3(8916).NitroWheelIcon;
   items1[3] = hasOwnProperty(View, obj10);
   return tmp6(View, obj7);
 });

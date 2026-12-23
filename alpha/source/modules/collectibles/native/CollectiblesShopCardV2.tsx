@@ -1,23 +1,23 @@
-// Module ID: 9726
-// Function ID: 9727
+// Module ID: 9728
+// Function ID: 9729
 // Name: CollectiblesShopCardV2
-// Dependencies: [19, 17, 1194, 8520, 1073, 21, 5396, 575, 9727, 8531, 9728, 8922, 9060, 8975, 1114, 6114, 7832, 9729, 9057, 504, 5403, 7029, 8532, 5923, 8951, 8952, 8954, 8914, 8955, 8970, 9731, 9742, 8938, 5832, 8920, 2183, 9058, 9764, 9765, 1273, 2]
+// Dependencies: [19, 17, 1194, 8522, 1073, 21, 5398, 575, 9729, 8533, 9730, 8924, 9062, 8977, 1114, 6116, 7834, 9731, 9059, 504, 5405, 7031, 8534, 5925, 8953, 8954, 8956, 8916, 8957, 8972, 9733, 9744, 8940, 5834, 8922, 2183, 9060, 9766, 9767, 1273, 2]
 
-// Module 9726 (CollectiblesShopCardV2)
+// Module 9728 (CollectiblesShopCardV2)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import v1 from "v1" /* 1273 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
-import openProductDetailsActionSheet2 from "openProductDetailsActionSheet" /* 8920 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8938 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
+import openProductDetailsActionSheet2 from "openProductDetailsActionSheet" /* 8922 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8940 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8520 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8522 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let PixelRatio;

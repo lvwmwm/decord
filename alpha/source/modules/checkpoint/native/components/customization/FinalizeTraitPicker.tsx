@@ -1,27 +1,27 @@
-// Module ID: 13404
-// Function ID: 13405
+// Module ID: 13406
+// Function ID: 13407
 // Name: FinalizeTraitPicker
-// Dependencies: [19, 17, 21, 5396, 13405, 575, 6704, 13407, 5923, 1114, 3713, 13406, 13414, 13415, 13410, 13416, 6381, 6382, 2]
+// Dependencies: [19, 17, 21, 5398, 13407, 575, 6706, 13409, 5925, 1114, 3715, 13408, 13416, 13417, 13412, 13418, 6383, 6384, 2]
 // Exports: default
 
-// Module 13404 (FinalizeTraitPicker)
+// Module 13406 (FinalizeTraitPicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import _modDef3713 from "module_3713" /* 3713 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6381 */;
-import CheckpointTrait from "CheckpointTrait" /* 6382 */;
-import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6704 */;
-import TraitOptionList from "TraitOptionList" /* 13405 */;
-import TraitOptionItem from "TraitOptionItem" /* 13406 */;
-import TraitPicker from "TraitPicker" /* 13407 */;
-import useTraitPicker from "useTraitPicker" /* 13410 */;
-import useLastColorwayIdByOutfitIdDefault from "useLastColorwayIdByOutfitId" /* 13414 */;
-import useLastMoreTabOptionDefault from "useLastMoreTabOption" /* 13415 */;
-import FinalizeTraitTabs from "FinalizeTraitTabs" /* 13416 */;
+import _modDef3715 from "module_3715" /* 3715 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6383 */;
+import CheckpointTrait from "CheckpointTrait" /* 6384 */;
+import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6706 */;
+import TraitOptionList from "TraitOptionList" /* 13407 */;
+import TraitOptionItem from "TraitOptionItem" /* 13408 */;
+import TraitPicker from "TraitPicker" /* 13409 */;
+import useTraitPicker from "useTraitPicker" /* 13412 */;
+import useLastColorwayIdByOutfitIdDefault from "useLastColorwayIdByOutfitId" /* 13416 */;
+import useLastMoreTabOptionDefault from "useLastMoreTabOption" /* 13417 */;
+import FinalizeTraitTabs from "FinalizeTraitTabs" /* 13418 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -30,7 +30,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp6;
-const Text_Text = tmp6(5923);
+const Text_Text = tmp6(5925);
 function ColorwayDetails(option) {
   let combined;
   let items;
@@ -80,11 +80,11 @@ function NoOutfitColorways(minHeight) {
   }
   const obj2 = { style: items, children: items1 };
   items[1] = tmp4;
-  const obj3 = { variant: "body-lg/medium", color: "text-default", children: intl.string(_modDef3713.zsYYN1) };
+  const obj3 = { variant: "body-lg/medium", color: "text-default", children: intl.string(_modDef3715.zsYYN1) };
   const Text = Text_Text.Text;
   intl = intl3.intl;
   items1 = [React3(Text, obj3), ];
-  const obj4 = { variant: "body-md/medium", color: "text-subtle", style: tmp.description, children: intl2.string(_modDef3713.BkuqWx) };
+  const obj4 = { variant: "body-md/medium", color: "text-subtle", style: tmp.description, children: intl2.string(_modDef3715.BkuqWx) };
   const Text2 = Text_Text.Text;
   intl2 = intl3.intl;
   items1[1] = React3(Text2, obj4);

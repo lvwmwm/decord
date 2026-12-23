@@ -1,13 +1,13 @@
-// Module ID: 9413
-// Function ID: 9414
+// Module ID: 9415
+// Function ID: 9416
 // Name: useGuildProfile
-// Dependencies: [5, 19, 9412, 504, 9414, 2]
+// Dependencies: [5, 19, 9414, 504, 9416, 2]
 // Exports: useGuildProfile
 
-// Module 9413 (useGuildProfile)
+// Module 9415 (useGuildProfile)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildProfileStore from "GuildProfileStore" /* 9412 */;
+import GuildProfileStore from "GuildProfileStore" /* 9414 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

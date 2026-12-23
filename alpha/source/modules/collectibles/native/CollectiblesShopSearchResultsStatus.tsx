@@ -1,10 +1,10 @@
-// Module ID: 18548
-// Function ID: 18549
+// Module ID: 18550
+// Function ID: 18551
 // Name: CollectiblesShopSearchResultsStatus
 // Dependencies: [2]
 // Exports: getCollectiblesShopSearchResultsStatus
 
-// Module 18548 (CollectiblesShopSearchResultsStatus)
+// Module 18550 (CollectiblesShopSearchResultsStatus)
 import size from "module_2" /* 2 */;
 
 const CollectiblesShopSearchResultsStatus = { LOADING: "loading", RESULTS: "results", NO_RESULTS: "no_results", ERROR: "error" };

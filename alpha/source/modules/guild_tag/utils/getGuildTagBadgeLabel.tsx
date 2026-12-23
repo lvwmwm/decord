@@ -1,13 +1,13 @@
-// Module ID: 21019
-// Function ID: 21020
+// Module ID: 21022
+// Function ID: 21023
 // Name: getGuildTagBadgeLabel
-// Dependencies: [8614, 1114, 1258, 2]
+// Dependencies: [8616, 1114, 1258, 2]
 // Exports: default
 
-// Module 21019 (getGuildTagBadgeLabel)
+// Module 21022 (getGuildTagBadgeLabel)
 import intl42 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import GuildTagConstants from "GuildTagConstants" /* 8614 */;
+import GuildTagConstants from "GuildTagConstants" /* 8616 */;
 import size from "module_2" /* 2 */;
 
 const GuildTagBadgeKind = GuildTagConstants.GuildTagBadgeKind;

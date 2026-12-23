@@ -1,17 +1,17 @@
-// Module ID: 15431
-// Function ID: 15432
+// Module ID: 15433
+// Function ID: 15434
 // Name: UserProfileReorderGrid
-// Dependencies: [19, 17, 21, 5396, 1662, 15421, 5949, 6859, 1114, 7187, 7508, 1715, 15422, 2]
+// Dependencies: [19, 17, 21, 5398, 1662, 15423, 5951, 6861, 1114, 7189, 7510, 1715, 15424, 2]
 // Exports: default
 
-// Module 15431 (UserProfileReorderGrid)
+// Module 15433 (UserProfileReorderGrid)
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5949 */;
-import timingPresets from "timingPresets" /* 6859 */;
+import timing_timing from "timing/timing" /* 5951 */;
+import timingPresets from "timingPresets" /* 6861 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -364,7 +364,7 @@ let closure_15 = react.memo(function ReorderableTileInner(id) {
     items12[3] = animatedStyle;
     const obj5 = { gesture: holdGesture, children: metroRequire(hasOwnProperty, obj6) };
     obj6 = { "aria-hidden": true, children: renderItem(id, handleGesture) };
-    const GestureDetector = tmp12(7187).GestureDetector;
+    const GestureDetector = tmp12(7189).GestureDetector;
     items13 = [metroRequire(GestureDetector, obj5), ];
     let tmp65Result = null;
     const tmp65 = metroRequire;
@@ -416,7 +416,7 @@ export default function UserProfileReorderGrid(ids) {
   const sharedValue1 = obj2.useSharedValue(false);
   const ref = itemHeight.useRef(ids);
   const ref2 = itemHeight.useRef(false);
-  const onCommitOrder = columns(7508)((arg0, arg1) => {
+  const onCommitOrder = columns(7510)((arg0, arg1) => {
     ref2.current = false;
     const tmp = false !== closure_7(arg0, arg1);
     if (!tmp) {
@@ -424,8 +424,8 @@ export default function UserProfileReorderGrid(ids) {
     }
     return tmp;
   });
-  getMovedAnnouncement = columns(7508)(getMovedAnnouncement);
-  const onExtraAccessibilityAction = columns(7508)((arg0, arg1) => {
+  getMovedAnnouncement = columns(7510)(getMovedAnnouncement);
+  const onExtraAccessibilityAction = columns(7510)((arg0, arg1) => {
     let tmpResult;
     if (closure_11 != null) {
       tmpResult = tmp(arg0, arg1);
@@ -488,8 +488,8 @@ export default function UserProfileReorderGrid(ids) {
   UserProfileReorderGridTsx8.__workletHash = 1897461921958;
   UserProfileReorderGridTsx8.__initData = tmp12;
   const animatedReaction = useAnimatedReaction(UserProfileReorderGridTsx7, UserProfileReorderGridTsx8);
-  ({ scrollOffset: c19, autoScrollSpeed: c20 } = columns(15422)(scrollRef));
-  columns(15422)(scrollRef);
+  ({ scrollOffset: c19, autoScrollSpeed: c20 } = columns(15424)(scrollRef));
+  columns(15424)(scrollRef);
   const rounded = Math.ceil(ids.length / columns);
   let num = 0;
   if (rounded > 0) {

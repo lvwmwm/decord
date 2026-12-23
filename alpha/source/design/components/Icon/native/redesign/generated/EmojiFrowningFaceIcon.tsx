@@ -1,14 +1,14 @@
-// Module ID: 13381
-// Function ID: 13382
+// Module ID: 13383
+// Function ID: 13384
 // Name: EmojiFrowningFaceIcon
-// Dependencies: [19, 21, 575, 6118, 13382, 2]
+// Dependencies: [19, 21, 575, 6120, 13384, 2]
 // Exports: EmojiFrowningFaceIcon
 
-// Module 13381 (EmojiFrowningFaceIcon)
+// Module 13383 (EmojiFrowningFaceIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6118 */;
-import AssetRegistry from "AssetRegistry" /* 13382 */;
+import BaseIconImage2 from "BaseIconImage" /* 6120 */;
+import AssetRegistry from "AssetRegistry" /* 13384 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

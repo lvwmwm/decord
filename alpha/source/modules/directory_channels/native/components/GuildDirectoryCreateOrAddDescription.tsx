@@ -1,16 +1,16 @@
-// Module ID: 13761
-// Function ID: 13762
+// Module ID: 13763
+// Function ID: 13764
 // Name: GuildDirectoryCreateOrAddDescription
-// Dependencies: [5, 19, 17, 21, 5396, 13762, 5269, 13763, 13750, 13751, 5923, 1114, 13759, 2]
+// Dependencies: [5, 19, 17, 21, 5398, 13764, 5271, 13765, 13752, 13753, 5925, 1114, 13761, 2]
 // Exports: default
 
-// Module 13761 (GuildDirectoryCreateOrAddDescription)
-import GuildDirectoryEditDescriptionTemplateDefault from "GuildDirectoryEditDescriptionTemplate" /* 13759 */;
+// Module 13763 (GuildDirectoryCreateOrAddDescription)
+import GuildDirectoryEditDescriptionTemplateDefault from "GuildDirectoryEditDescriptionTemplate" /* 13761 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, guild;
@@ -120,13 +120,13 @@ export default function GuildDirectoryCreateOrAddDescription(directoryChannelId)
   obj = { children: closure_7(closure_5, obj2) };
   obj2 = { style: tmp.container, keyboardShouldPersistTaps: "handled", children: items1 };
   const obj3 = { style: tmp.header, children: items };
-  const GuildDirectoryAddModalScreen = directoryChannelId(13751).GuildDirectoryAddModalScreen;
+  const GuildDirectoryAddModalScreen = directoryChannelId(13753).GuildDirectoryAddModalScreen;
   const obj4 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(directoryChannelId(1114).t["5bQcoa"]) };
-  const Text = directoryChannelId(5923).Text;
+  const Text = directoryChannelId(5925).Text;
   intl = directoryChannelId(1114).intl;
   items = [closure_6(Text, obj4), ];
   let obj5 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: intl2.string(directoryChannelId(1114).t.Ie60Wc) };
-  const Text2 = directoryChannelId(5923).Text;
+  const Text2 = directoryChannelId(5925).Text;
   intl2 = directoryChannelId(1114).intl;
   items[1] = closure_6(Text2, obj5);
   items1 = [closure_7(obj, obj3), ];

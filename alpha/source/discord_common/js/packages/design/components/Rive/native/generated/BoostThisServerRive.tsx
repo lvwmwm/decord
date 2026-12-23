@@ -1,13 +1,13 @@
-// Module ID: 5493
-// Function ID: 5494
+// Module ID: 5495
+// Function ID: 5496
 // Name: BoostThisServerRive
-// Dependencies: [109, 19, 21, 5437, 5494, 5490, 2]
+// Dependencies: [109, 19, 21, 5439, 5496, 5492, 2]
 // Exports: BoostThisServerRive
 
-// Module 5493 (BoostThisServerRive)
+// Module 5495 (BoostThisServerRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 5437 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5490 */;
+import BaseRive2 from "BaseRive" /* 5439 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5492 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

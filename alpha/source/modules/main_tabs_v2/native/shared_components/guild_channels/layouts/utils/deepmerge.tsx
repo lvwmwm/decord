@@ -1,9 +1,9 @@
-// Module ID: 11404
-// Function ID: 11405
+// Module ID: 11406
+// Function ID: 11407
 // Name: deepmerge
 // Dependencies: [2]
 
-// Module 11404 (deepmerge)
+// Module 11406 (deepmerge)
 import size from "module_2" /* 2 */;
 
 let set;

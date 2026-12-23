@@ -1,25 +1,25 @@
-// Module ID: 16594
-// Function ID: 16595
+// Module ID: 16596
+// Function ID: 16597
 // Name: InputView
-// Dependencies: [109, 19, 17, 1071, 21, 5396, 575, 6266, 5429, 1189, 5923, 1114, 7143, 5403, 13636, 1383, 2]
+// Dependencies: [109, 19, 17, 1071, 21, 5398, 575, 6268, 5431, 1189, 5925, 1114, 7145, 5405, 13638, 1383, 2]
 
-// Module 16594 (InputView)
+// Module 16596 (InputView)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import shared from "shared" /* 5403 */;
-import native2 from "native" /* 5429 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import LegacyTokens from "LegacyTokens" /* 6266 */;
-import CircleXIcon from "CircleXIcon" /* 7143 */;
-import components_BottomSheetTextInputDefault from "components/BottomSheetTextInput" /* 13636 */;
+import shared from "shared" /* 5405 */;
+import native2 from "native" /* 5431 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import LegacyTokens from "LegacyTokens" /* 6268 */;
+import CircleXIcon from "CircleXIcon" /* 7145 */;
+import components_BottomSheetTextInputDefault from "components/BottomSheetTextInput" /* 13638 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let Platform;

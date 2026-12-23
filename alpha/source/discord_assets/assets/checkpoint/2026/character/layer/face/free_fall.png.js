@@ -1,8 +1,8 @@
-// Module ID: 6610
-// Function ID: 6611
+// Module ID: 6612
+// Function ID: 6613
 // Dependencies: [2]
 
-// Module 6610
+// Module 6612
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/face/free_fall.png.js");

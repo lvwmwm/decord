@@ -1,11 +1,11 @@
-// Module ID: 7603
-// Function ID: 7604
+// Module ID: 7605
+// Function ID: 7606
 // Name: getFastestListVisibleItemsWithErrorChecking
-// Dependencies: [7593, 2]
+// Dependencies: [7595, 2]
 // Exports: default
 
-// Module 7603 (getFastestListVisibleItemsWithErrorChecking)
-import FastestListLogger from "FastestListLogger" /* 7593 */;
+// Module 7605 (getFastestListVisibleItemsWithErrorChecking)
+import FastestListLogger from "FastestListLogger" /* 7595 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/fastest_list/utils/getFastestListVisibleItemsWithErrorChecking.native.tsx");

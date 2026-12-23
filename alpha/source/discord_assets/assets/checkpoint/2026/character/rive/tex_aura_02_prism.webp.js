@@ -1,8 +1,8 @@
-// Module ID: 13161
-// Function ID: 13162
+// Module ID: 13163
+// Function ID: 13164
 // Dependencies: [2]
 
-// Module 13161
+// Module 13163
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_aura_02_prism.webp.js");

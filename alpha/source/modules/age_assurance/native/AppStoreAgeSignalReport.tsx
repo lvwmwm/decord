@@ -1,14 +1,14 @@
-// Module ID: 8392
-// Function ID: 8393
+// Module ID: 8394
+// Function ID: 8395
 // Name: AppStoreAgeSignalReport
-// Dependencies: [5, 1392, 2127, 1071, 8393, 8244, 1245, 8397, 8398, 8404, 8405, 8408, 6063, 1383, 2]
+// Dependencies: [5, 1392, 2127, 1071, 8395, 8246, 1245, 8399, 8400, 8406, 8407, 8410, 6065, 1383, 2]
 // Exports: beginAppStoreAgeSignalReport, isAppStoreAgeSignalColdLaunch, isAppStoreAgeSignalLaunchPending, queueAppStoreAgeSignalSubmit, resumeAppStoreAgeSignalReport, startPendingAppStoreAgeSignalReport
 
-// Module 8392 (AppStoreAgeSignalReport)
+// Module 8394 (AppStoreAgeSignalReport)
 import Constants from "Constants" /* 1071 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8244 */;
-import AppStoreAgeAssurance from "AppStoreAgeAssurance" /* 8393 */;
+import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8246 */;
+import AppStoreAgeAssurance from "AppStoreAgeAssurance" /* 8395 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
 import AppStateStore from "AppStateStore" /* 2127 */;

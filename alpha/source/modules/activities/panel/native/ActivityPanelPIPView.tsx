@@ -1,29 +1,29 @@
-// Module ID: 20413
-// Function ID: 20414
+// Module ID: 20416
+// Function ID: 20417
 // Name: ActivityPanelPIPView
-// Dependencies: [19, 17, 5397, 14778, 5248, 5247, 5580, 20256, 1071, 12112, 11192, 21, 1189, 5396, 575, 1637, 504, 1503, 20409, 12115, 5429, 1662, 20414, 1715, 5949, 5934, 20415, 20416, 1114, 7187, 5318, 20411, 14726, 2]
+// Dependencies: [19, 17, 5399, 14780, 5250, 5249, 5582, 20259, 1071, 12114, 11194, 21, 1189, 5398, 575, 1637, 504, 1503, 20412, 12117, 5431, 1662, 20417, 1715, 5951, 5936, 20418, 20419, 1114, 7189, 5320, 20414, 14728, 2]
 // Exports: useBaseActivityPanelPIPView
 
-// Module 20413 (ActivityPanelPIPView)
+// Module 20416 (ActivityPanelPIPView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import Constants2 from "Constants" /* 11192 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 12112 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12115 */;
-import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 20256 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20411 */;
+import Constants2 from "Constants" /* 11194 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12114 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12117 */;
+import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 20259 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20414 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14778 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5580 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14780 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
 import native from "native" /* 1189 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -34,7 +34,7 @@ let map1;
 let obj2;
 let obj3;
 let unpackModuleId;
-const f123465 = () => {
+const f123498 = () => {
   let num;
   const _Math = Math;
   if (right != null) {
@@ -379,7 +379,7 @@ const memoResult = react.memo(function ActivityPanelPIPView(transitionState) {
   const tmp8 = transitionCleanUp(1637)();
   let closure_0 = tmp8;
   const items3 = [tmp8.right];
-  memo = activity.useMemo(f123465, items3);
+  memo = activity.useMemo(f123498, items3);
   const items4 = [activity, stateFromStores1, memo, stateFromStores, transitionCleanUp, transitionState];
   return activity.useMemo(() => <BaseActivityPanelPIPView transitionState={transitionState} transitionCleanUp={transitionCleanUp} pipOrientationLockState={stateFromStores} hasActivity={null != activity} context={ActivityPanelStateContextDefault}>{null}</BaseActivityPanelPIPView>, items4);
 });
@@ -391,7 +391,7 @@ export function useBaseActivityPanelPIPView() {
   let items;
   const tmp = useSafeAreaInsetsDefault();
   let closure_0 = tmp;
-  const obj = { landscapeSafeAreasConfig: react.useMemo(f123465, items) };
+  const obj = { landscapeSafeAreasConfig: react.useMemo(f123498, items) };
   items = [tmp.right];
   return obj;
 }

@@ -1,18 +1,16 @@
-// Module ID: 5813
-// Function ID: 5814
+// Module ID: 5815
+// Function ID: 5816
 // Name: VideoHealthManager
-// Dependencies: [1071, 3, 5814, 5815, 5604, 1088, 2]
+// Dependencies: [1071, 3, 5816, 5817, 5606, 1088, 2]
 
-// Module 5813 (VideoHealthManager)
+// Module 5815 (VideoHealthManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import TimeUtils from "TimeUtils" /* 5604 */;
-import shared_PlatformUtils from "shared/PlatformUtils" /* 5814 */;
-import dispatchAutoDisableVideoDefault from "dispatchAutoDisableVideo" /* 5815 */;
+import TimeUtils from "TimeUtils" /* 5606 */;
+import shared_PlatformUtils from "shared/PlatformUtils" /* 5816 */;
+import dispatchAutoDisableVideoDefault from "dispatchAutoDisableVideo" /* 5817 */;
 import size from "module_2" /* 2 */;
-
-let logger;
 
 const VideoToggleState = Constants.VideoToggleState;
 class VideoHealthManager {
@@ -33,7 +31,7 @@ class VideoHealthManager {
     new Set();
     merged.fpsWindowBorderlineCount = Math.ceil(windowLength * allowedPoorFpsRatio);
     merged.backoffTimeSec = backoffTimeSec;
-    logger = merged.logger;
+    const logger = merged.logger;
     logger.enableNativeLogger(true);
     const logger2 = merged.logger;
     logger2.info("constructor with windowLength = " + merged.windowLength + ",\n      fpsWindowBorderlineCount = " + merged.fpsWindowBorderlineCount + ",\n      fpsThreshold = " + merged.fpsThreshold + ",\n      backoffTimeSec = " + backoffTimeSec);
@@ -79,7 +77,7 @@ class VideoHealthManager {
               }
               const arr3 = self.perUserFpsWindow[arg0];
               if (arr3.filter((item) => item < self.fpsThreshold).length >= self.fpsWindowBorderlineCount) {
-                logger = self.logger;
+                const logger = self.logger;
                 const _HermesInternal = HermesInternal;
                 logger.info("" + arg0 + ": detected poor network quality, turning off video");
                 const streamDisabledUsers2 = self.streamDisabledUsers;
@@ -111,7 +109,7 @@ class VideoHealthManager {
     const self = this;
     let closure_0 = arg0;
     if (!this.disabled) {
-      logger = self.logger;
+      const logger = self.logger;
       const _HermesInternal = HermesInternal;
       logger.info("startReenableBackoffTimer for user " + arg0);
       ({ lastBackoffTime, expBackoffFactor } = self.retryBackoffCache[arg0]);
@@ -171,7 +169,7 @@ class VideoHealthManager {
     const self = this;
     let flag = arr in this.perUserFpsWindow;
     if (flag) {
-      logger = self.logger;
+      const logger = self.logger;
       const info = logger.info;
       const _HermesInternal = HermesInternal;
       const obj = TimeUtils;
@@ -188,7 +186,7 @@ class VideoHealthManager {
     return (arg0 - lastBackoffTime) / 1000;
   }
   stateCleanupBeforeEnable(arr) {
-    logger = this.logger;
+    const logger = this.logger;
     logger.info("VideoHealthManager::stateCleanupBeforeEnable");
     this.perUserFpsWindow[arr] = [];
     this.prevFramesCodec[arr] = -1;
@@ -200,7 +198,7 @@ class VideoHealthManager {
   }
   createUser(arg0) {
     const self = this;
-    logger = this.logger;
+    const logger = this.logger;
     logger.info("VideoHealthManager::createUser " + arg0);
     if (!(arg0 in this.perUserFpsWindow)) {
       self.perUserFpsWindow[arg0] = [];
@@ -211,7 +209,7 @@ class VideoHealthManager {
   }
   deleteUser(key10004) {
     const self = this;
-    logger = this.logger;
+    const logger = this.logger;
     logger.info("VideoHealthManager::deleteUser " + key10004);
     delete this.perUserFpsWindow[key10004];
     delete this.prevFramesCodec[key10004];

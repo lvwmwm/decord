@@ -1,25 +1,25 @@
-// Module ID: 20369
-// Function ID: 20370
+// Module ID: 20372
+// Function ID: 20373
 // Name: VoiceOrStageChannel
-// Dependencies: [5, 19, 17, 6243, 5252, 2199, 6263, 5593, 1071, 1193, 5254, 21, 1114, 9320, 2128, 6901, 6947, 6848, 1100, 9202, 14269, 10875, 5396, 6212, 9297, 5403, 19958, 10120, 19129, 504, 6253, 6247, 13511, 19957, 6020, 20364, 5944, 11407, 20360, 7029, 20366, 20362, 18967, 13734, 20370, 18974, 2]
+// Dependencies: [5, 19, 17, 6245, 5254, 2199, 6265, 5595, 1071, 1193, 5256, 21, 1114, 9322, 2128, 6903, 6949, 6850, 1100, 9204, 14271, 10877, 5398, 6214, 9299, 5405, 19960, 10122, 19131, 504, 6255, 6249, 13513, 19959, 6022, 20367, 5946, 11409, 20363, 7031, 20369, 20365, 18969, 13736, 20373, 18976, 2]
 
-// Module 20369 (VoiceOrStageChannel)
+// Module 20372 (VoiceOrStageChannel)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import FormConstants from "FormConstants" /* 1193 */;
-import ChannelConstants from "ChannelConstants" /* 5254 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6247 */;
-import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11407 */;
-import useStageChannelSpeakerVoiceStates from "useStageChannelSpeakerVoiceStates" /* 18974 */;
+import ChannelConstants from "ChannelConstants" /* 5256 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6249 */;
+import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11409 */;
+import useStageChannelSpeakerVoiceStates from "useStageChannelSpeakerVoiceStates" /* 18976 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6243 */;
-import StageInstanceStore from "StageInstanceStore" /* 5252 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6245 */;
+import StageInstanceStore from "StageInstanceStore" /* 5254 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5593 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5595 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -120,21 +120,21 @@ let closure_20 = react.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
   const tmp = subtitle;
   let tmp2 = dependencyMap;
   ({ id, guild_id } = channel);
-  const tmp3 = subtitle(6212)();
-  const tmp4 = subtitle(9297)();
-  obj = channel(5403);
+  const tmp3 = subtitle(6214)();
+  const tmp4 = subtitle(9299)();
+  obj = channel(5405);
   const tmp6 = closure_18(tmp4, obj.isThemeLight(tmp3));
-  const tmp7 = subtitle(19958)();
-  const obj2 = channel(10120);
+  const tmp7 = subtitle(19960)();
+  const obj2 = channel(10122);
   const isConnectedToVoiceChannel = obj2.useIsConnectedToVoiceChannel(channel);
-  const obj3 = channel(19129);
+  const obj3 = channel(19131);
   const baseChannelUnreadBadgeState = obj3.useBaseChannelUnreadBadgeState(channel, !isConnectedToVoiceChannel);
   ({ unread, mentionCount } = baseChannelUnreadBadgeState);
   let obj4 = channel(504);
   const items = [UserGuildSettingsStore];
   const stateFromStores = obj4.useStateFromStores(items, () => UserGuildSettingsStore.resolveUnreadSetting(channel));
-  const obj5 = channel(6253);
-  const stageParticipantsCount = obj5.useStageParticipantsCount(channel.id, channel(6247).StageChannelParticipantNamedIndex.AUDIENCE);
+  const obj5 = channel(6255);
+  const stageParticipantsCount = obj5.useStageParticipantsCount(channel.id, channel(6249).StageChannelParticipantNamedIndex.AUDIENCE);
   const sum = stageParticipantsCount + voiceStates.length;
   const useCallback = react.useCallback;
   let closure_0 = _asyncToGenerator(async (arg0) => {
@@ -226,8 +226,8 @@ let closure_20 = react.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
   };
   items1 = [channel, callback];
   items2 = [channel.id];
-  const arr5 = subtitle(13511)(channel);
-  let obj8 = channel(19957);
+  const arr5 = subtitle(13513)(channel);
+  let obj8 = channel(19959);
   const obj9 = { channel, unread, mentionCount, voiceStates, embeddedActivitiesCount: arr5.length };
   let channelAccessibilityProps = obj8.getChannelAccessibilityProps(obj9);
   const items3 = [StageInstanceStore];
@@ -239,21 +239,21 @@ let closure_20 = react.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
   if (stateFromStores1 != null) {
     topic = stateFromStores1.topic;
   }
-  const tmp17 = tmp(6020)(channel, false);
+  const tmp17 = tmp(6022)(channel, false);
   let arr8 = voiceStates;
   if (channel.isGuildStageVoice()) {
     arr8 = speakerVoiceStates;
   }
   const mapped = arr8.map((user) => user.user);
-  const tmp19 = tmp(20364)();
-  const tmp5Result = channel(5944);
+  const tmp19 = tmp(20367)();
+  const tmp5Result = channel(5946);
   const fontScale = tmp5Result.useFontScale();
   const items5 = [LocaleStore];
   const tmp5Result3 = channel(504);
   const stateFromStores2 = tmp5Result3.useStateFromStores(items5, () => locale.locale);
   const items6 = [isConnectedToVoiceChannel, subtitle];
-  ({ isSubscriptionGated, needSubscriptionToAccess } = tmp(6901)(channel.id));
-  tmp(6901)(channel.id);
+  ({ isSubscriptionGated, needSubscriptionToAccess } = tmp(6903)(channel.id));
+  tmp(6903)(channel.id);
   const effect = obj6.useEffect(() => {
     const tmp2 = null != subtitle && typeof tmp !== "string" && "voice" === tmp.type;
     if (tmp2) {
@@ -263,8 +263,8 @@ let closure_20 = react.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
   }, items6);
   const items7 = [tmp6.pressable, ];
   let num = 0;
-  const tmpResult = tmp(20360);
-  const PressableHighlight = tmp5(7029).PressableHighlight;
+  const tmpResult = tmp(20363);
+  const PressableHighlight = tmp5(7031).PressableHighlight;
   const tmp25 = closure_15;
   if (voiceStates.length > 0) {
     num = 6;
@@ -295,10 +295,10 @@ let closure_20 = react.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
     }
   }
   const merged1 = Object.assign(channelAccessibilityProps);
-  const obj16 = { channel, subtitle: renderChannelSubtitle({ subtitle: topic, channelId: id, guildId: guild_id, connected: isConnectedToVoiceChannel }), unread, resolvedUnreadSetting: stateFromStores, mentionCount, mentionBadge: tmp(20362)({ mentionCount, locale: stateFromStores2 }), live: null != stateFromStores1, end: tmp33, connected: isConnectedToVoiceChannel, fontScale, isSubscriptionGated, needSubscriptionToAccess, showGuildBadgeIcon: true };
-  const tmpResult2 = tmp(19957);
-  renderChannelSubtitle = tmp5(20366).renderChannelSubtitle;
-  channel(20366);
+  const obj16 = { channel, subtitle: renderChannelSubtitle({ subtitle: topic, channelId: id, guildId: guild_id, connected: isConnectedToVoiceChannel }), unread, resolvedUnreadSetting: stateFromStores, mentionCount, mentionBadge: tmp(20365)({ mentionCount, locale: stateFromStores2 }), live: null != stateFromStores1, end: tmp33, connected: isConnectedToVoiceChannel, fontScale, isSubscriptionGated, needSubscriptionToAccess, showGuildBadgeIcon: true };
+  const tmpResult2 = tmp(19959);
+  renderChannelSubtitle = tmp5(20369).renderChannelSubtitle;
+  channel(20369);
   if (topic == null) {
     topic = subtitle;
   }
@@ -307,17 +307,17 @@ let closure_20 = react.memo(function UnmemoedVoiceOrStageChannelBase(channel) {
   }
   if (arr5.length > 0) {
     const obj17 = { embeddedApps: arr5, size: tmp7.joinVoiceButton.icon.gameSize };
-    tmp33 = closure_14(tmp(18967), obj17);
+    tmp33 = closure_14(tmp(18969), obj17);
     tmp32 = closure_14;
   } else {
     tmp32 = closure_14;
     const obj18 = { channel, voiceStates };
-    tmp33 = closure_14(tmp5(13734).VocalChannelJoinButton, obj18);
+    tmp33 = closure_14(tmp5(13736).VocalChannelJoinButton, obj18);
   }
   items8 = [tmpResult2(obj16), ];
   let tmp32Result = null;
   if (voiceStates.length > 0) {
-    const obj19 = { style: items9, children: tmp32(tmp(20370), obj20) };
+    const obj19 = { style: items9, children: tmp32(tmp(20373), obj20) };
     items9 = [tmp6.voiceUsers, tmp7.voiceUsers.margin];
     obj20 = { users: mapped, max: 5, guildId: channel.guild_id, audienceCount: stageParticipantsCount };
     tmp32Result = tmp32(View, obj19);

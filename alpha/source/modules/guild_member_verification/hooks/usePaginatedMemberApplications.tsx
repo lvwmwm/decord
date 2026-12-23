@@ -1,11 +1,11 @@
-// Module ID: 19486
-// Function ID: 19487
+// Module ID: 19488
+// Function ID: 19489
 // Name: usePaginatedMemberApplications
-// Dependencies: [5, 32, 19, 5768, 11, 6818, 6076, 2]
+// Dependencies: [5, 32, 19, 5770, 11, 6820, 6078, 2]
 // Exports: usePaginatedMemberApplications
 
-// Module 19486 (usePaginatedMemberApplications)
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5768 */;
+// Module 19488 (usePaginatedMemberApplications)
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5770 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

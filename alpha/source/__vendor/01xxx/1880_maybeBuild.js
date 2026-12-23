@@ -7,8 +7,6 @@
 // Module 1880 (maybeBuild)
 import _mod1675 from "module_1675" /* 1675 */;
 
-let logger;
-
 let closure_2 = { targetOriginX: 0, targetOriginY: 0, targetWidth: 0, targetHeight: 0, targetGlobalOriginX: 0, targetGlobalOriginY: 0, targetBorderRadius: 0, windowWidth: 0, windowHeight: 0, currentOriginX: 0, currentOriginY: 0, currentWidth: 0, currentHeight: 0, currentGlobalOriginX: 0, currentGlobalOriginY: 0, currentBorderRadius: 0 };
 
 export function checkStyleOverwriting(build, arr, arg2, fn) {
@@ -37,7 +35,7 @@ export function checkStyleOverwriting(build, arr, arg2, fn) {
     const keys = Object.keys(animations);
     const found1 = keys.filter((item) => closure_0.includes(item));
     if (found1.length > 0) {
-      logger = _mod1675.logger;
+      const logger = _mod1675.logger;
       let str = "Properties";
       const warn = logger.warn;
       if (1 === found1.length) {

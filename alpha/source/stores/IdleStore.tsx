@@ -1,19 +1,19 @@
-// Module ID: 6236
-// Function ID: 6237
+// Module ID: 6238
+// Function ID: 6239
 // Name: IdleStore
-// Dependencies: [502, 1071, 5600, 1383, 5224, 1088, 572, 5210, 6237, 551, 504, 2]
+// Dependencies: [502, 1071, 5602, 1383, 5226, 1088, 572, 5212, 6239, 551, 504, 2]
 
-// Module 6236 (IdleStore)
+// Module 6238 (IdleStore)
 import _mod2 from "module_2" /* 2 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import debounceDefault from "debounce" /* 551 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import DiscordNativeDefault from "DiscordNative" /* 5210 */;
-import UserSettings from "UserSettings" /* 5224 */;
-import Constants2 from "Constants" /* 5600 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6237 */;
+import DiscordNativeDefault from "DiscordNative" /* 5212 */;
+import UserSettings from "UserSettings" /* 5226 */;
+import Constants2 from "Constants" /* 5602 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 
@@ -103,7 +103,7 @@ if (PlatformUtils.isPlatformEmbedded) {
         }
       }
       if (null != getSystemIdleTimeMs) {
-        const powerMonitor2 = tmp(5210).powerMonitor;
+        const powerMonitor2 = tmp(5212).powerMonitor;
         const systemIdleTimeMs = powerMonitor2.getSystemIdleTimeMs();
         if (systemIdleTimeMs instanceof Promise) {
           systemIdleTimeMs.then(function handleIdleTime(result) {

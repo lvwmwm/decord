@@ -1,11 +1,11 @@
-// Module ID: 8027
-// Function ID: 8028
+// Module ID: 8029
+// Function ID: 8030
 // Name: UserProfileApplicationWidgetTypes
-// Dependencies: [8024, 2]
+// Dependencies: [8026, 2]
 // Exports: isApplicationWidgetWithId
 
-// Module 8027 (UserProfileApplicationWidgetTypes)
-import WidgetType from "WidgetType" /* 8024 */;
+// Module 8029 (UserProfileApplicationWidgetTypes)
+import WidgetType from "WidgetType" /* 8026 */;
 import size from "module_2" /* 2 */;
 
 class ApplicationWidget {

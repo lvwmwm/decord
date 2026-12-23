@@ -1,20 +1,20 @@
-// Module ID: 16005
-// Function ID: 16006
+// Module ID: 16007
+// Function ID: 16008
 // Name: InputHost
-// Dependencies: [5, 1071, 16006, 3, 16004, 16007, 5602, 16008, 1259, 2]
+// Dependencies: [5, 1071, 16008, 3, 16006, 16009, 5604, 16010, 1259, 2]
 
-// Module 16005 (InputHost)
+// Module 16007 (InputHost)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import RTCConnection from "RTCConnection" /* 5602 */;
-import InputEvent from "InputEvent" /* 16004 */;
-import PtcAnalytics from "PtcAnalytics" /* 16006 */;
-import PassTheControllerExperimentDefault from "PassTheControllerExperiment" /* 16008 */;
+import RTCConnection from "RTCConnection" /* 5604 */;
+import InputEvent from "InputEvent" /* 16006 */;
+import PtcAnalytics from "PtcAnalytics" /* 16008 */;
+import PassTheControllerExperimentDefault from "PassTheControllerExperiment" /* 16010 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
-let c1, c2, logger;
+let c1, c2;
 
 const AnalyticEvents = Constants.AnalyticEvents;
 const result = size.fileFinishedImporting("modules/pass_the_controller/InputHost.tsx");
@@ -209,7 +209,7 @@ class InputHost {
   }
   _handleDrop(arg0) {
     const self = this;
-    logger = this.logger;
+    const logger = this.logger;
     logger.log("Received drop for session " + arg0);
     if (arg0 === this.holderSessionId) {
       self.endControl("guest_drop");

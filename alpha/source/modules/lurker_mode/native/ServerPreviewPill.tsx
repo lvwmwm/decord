@@ -1,17 +1,17 @@
-// Module ID: 18905
-// Function ID: 18906
+// Module ID: 18907
+// Function ID: 18908
 // Name: ServerPreviewPill
-// Dependencies: [19, 17, 21, 5396, 575, 5923, 1114, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5925, 1114, 2]
 // Exports: default
 
-// Module 18905 (ServerPreviewPill)
+// Module 18907 (ServerPreviewPill)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5923 */;
+import Text_Text from "Text/Text" /* 5925 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

@@ -1,12 +1,12 @@
-// Module ID: 12216
-// Function ID: 12217
+// Module ID: 12218
+// Function ID: 12219
 // Name: ShowSafetyToast
-// Dependencies: [6114, 11330, 2]
+// Dependencies: [6116, 11332, 2]
 // Exports: showSafetyToast
 
-// Module 12216 (ShowSafetyToast)
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
-import ShieldIcon from "ShieldIcon" /* 11330 */;
+// Module 12218 (ShowSafetyToast)
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
+import ShieldIcon from "ShieldIcon" /* 11332 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/self_mod/shared/ShowSafetyToast.native.tsx");

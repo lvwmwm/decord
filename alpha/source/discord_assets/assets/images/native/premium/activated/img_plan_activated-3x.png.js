@@ -1,8 +1,8 @@
-// Module ID: 10369
-// Function ID: 10370
+// Module ID: 10371
+// Function ID: 10372
 // Dependencies: [2]
 
-// Module 10369
+// Module 10371
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/activated/img_plan_activated-3x.png.js");

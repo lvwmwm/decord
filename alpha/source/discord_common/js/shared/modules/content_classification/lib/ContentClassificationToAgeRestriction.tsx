@@ -1,21 +1,21 @@
-// Module ID: 7001
-// Function ID: 7002
+// Module ID: 7003
+// Function ID: 7004
 // Name: ContentClassificationToAgeRestriction
-// Dependencies: [7002, 7003, 1083, 7004, 7005, 7006, 7007, 7008, 7009, 7010, 7011, 2]
+// Dependencies: [7004, 7005, 1083, 7006, 7007, 7008, 7009, 7010, 7011, 7012, 7013, 2]
 // Exports: contentClassificationToAgeRestriction
 
-// Module 7001 (ContentClassificationToAgeRestriction)
+// Module 7003 (ContentClassificationToAgeRestriction)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import AgeRestrictionSource from "AgeRestrictionSource" /* 7002 */;
-import AgeRestrictionStatus11 from "AgeRestrictionStatus" /* 7003 */;
-import DiscordContentClassificationFlags from "DiscordContentClassificationFlags" /* 7004 */;
-import ContentRatingESRBRating from "ContentRatingESRBRating" /* 7005 */;
-import ContentRatingPEGIRating from "ContentRatingPEGIRating" /* 7006 */;
-import ContentRatingGOPClassification from "ContentRatingGOPClassification" /* 7007 */;
-import ContentRatingIGDBTheme from "ContentRatingIGDBTheme" /* 7008 */;
-import ContentRatingAppleRating from "ContentRatingAppleRating" /* 7009 */;
-import ContentRatingRobloxRating from "ContentRatingRobloxRating" /* 7010 */;
-import AgeRestrictionUtilsAll from "AgeRestrictionUtils" /* 7011 */;
+import AgeRestrictionSource from "AgeRestrictionSource" /* 7004 */;
+import AgeRestrictionStatus11 from "AgeRestrictionStatus" /* 7005 */;
+import DiscordContentClassificationFlags from "DiscordContentClassificationFlags" /* 7006 */;
+import ContentRatingESRBRating from "ContentRatingESRBRating" /* 7007 */;
+import ContentRatingPEGIRating from "ContentRatingPEGIRating" /* 7008 */;
+import ContentRatingGOPClassification from "ContentRatingGOPClassification" /* 7009 */;
+import ContentRatingIGDBTheme from "ContentRatingIGDBTheme" /* 7010 */;
+import ContentRatingAppleRating from "ContentRatingAppleRating" /* 7011 */;
+import ContentRatingRobloxRating from "ContentRatingRobloxRating" /* 7012 */;
+import AgeRestrictionUtilsAll from "AgeRestrictionUtils" /* 7013 */;
 import size from "module_2" /* 2 */;
 
 function contentClassificationToAgeRestrictionConclusion(arg0) {
@@ -69,7 +69,7 @@ function contentClassificationToAgeRestrictionConclusion(arg0) {
         } else {
           const tmp54Result = tmp54(1083);
           const hasAnyResult = tmp54Result.hasAny(deserializeResult, DiscordContentClassificationFlags.DiscordContentClassificationFlagMasks.RESTRICTED_TO_ADULT);
-          const AgeRestrictionStatus3 = tmp52(7003).AgeRestrictionStatus;
+          const AgeRestrictionStatus3 = tmp52(7005).AgeRestrictionStatus;
           obj.status = hasAnyResult ? AgeRestrictionStatus3.ADULT : AgeRestrictionStatus3.EVERYONE;
           tmp12 = obj;
         }
@@ -88,12 +88,12 @@ function contentClassificationToAgeRestrictionConclusion(arg0) {
       obj2 = BigFlagUtilsAll;
       obj3 = { source: MANUAL_CLASSIFICATION, status: null };
       if (obj2.has(deserializeResult1, DiscordContentClassificationFlags.DiscordContentClassificationFlags.EMERGENCY_ONLY_USE_IF_YOU_HAVE_TO_FORCE_MARK_AGE_RESTRICTED)) {
-        obj3.status = tmp4(7003).AgeRestrictionStatus.ADULT;
+        obj3.status = tmp4(7005).AgeRestrictionStatus.ADULT;
         tmp9 = obj3;
       } else {
         const tmp6Result = tmp6(1083);
-        const hasAnyResult1 = tmp6Result.hasAny(deserializeResult1, tmp4(7004).DiscordContentClassificationFlagMasks.RESTRICTED_TO_ADULT);
-        const AgeRestrictionStatus2 = tmp4(7003).AgeRestrictionStatus;
+        const hasAnyResult1 = tmp6Result.hasAny(deserializeResult1, tmp4(7006).DiscordContentClassificationFlagMasks.RESTRICTED_TO_ADULT);
+        const AgeRestrictionStatus2 = tmp4(7005).AgeRestrictionStatus;
         obj3.status = hasAnyResult1 ? AgeRestrictionStatus2.ADULT : AgeRestrictionStatus2.EVERYONE;
         tmp9 = obj3;
       }
@@ -114,7 +114,7 @@ function contentClassificationToAgeRestrictionConclusion(arg0) {
       } else {
         const tmp50Result = tmp50(1083);
         const hasAnyResult2 = tmp50Result.hasAny(deserializeResult2, DiscordContentClassificationFlags.DiscordContentClassificationFlagMasks.RESTRICTED_TO_ADULT);
-        const AgeRestrictionStatus = tmp48(7003).AgeRestrictionStatus;
+        const AgeRestrictionStatus = tmp48(7005).AgeRestrictionStatus;
         obj4.status = hasAnyResult2 ? AgeRestrictionStatus.ADULT : AgeRestrictionStatus.EVERYONE;
         tmp2 = obj4;
       }
@@ -171,7 +171,7 @@ function contentClassificationToAgeRestrictionConclusion(arg0) {
           EVERYONE = AgeRestrictionStatus4.EVERYONE;
           tmp24 = tmp21;
         }
-        const obj8 = { source: tmp24(7002).AgeRestrictionSource.AGENCY_CLASSIFICATION_IGDB, status: EVERYONE };
+        const obj8 = { source: tmp24(7004).AgeRestrictionSource.AGENCY_CLASSIFICATION_IGDB, status: EVERYONE };
         push9(obj8);
       }
       if (null != data.agency_ratings.apple) {
@@ -209,7 +209,7 @@ function contentClassificationToAgeRestrictionConclusion(arg0) {
           EVERYONE2 = AgeRestrictionStatus5.EVERYONE;
           tmp35 = tmp32;
         }
-        const obj11 = { source: tmp35(7002).AgeRestrictionSource.AGENCY_CLASSIFICATION_IGDB_CSR, status: EVERYONE2 };
+        const obj11 = { source: tmp35(7004).AgeRestrictionSource.AGENCY_CLASSIFICATION_IGDB_CSR, status: EVERYONE2 };
         push2(obj11);
       }
     }
@@ -247,7 +247,7 @@ function contentClassificationToAgeRestrictionConclusion(arg0) {
           EVERYONE3 = AgeRestrictionStatus11.AgeRestrictionStatus.EVERYONE;
           tmp39 = require;
         }
-        const obj13 = { source: tmp39(7002).AgeRestrictionSource.DEVELOPER_SELF_LABEL, status: EVERYONE3 };
+        const obj13 = { source: tmp39(7004).AgeRestrictionSource.DEVELOPER_SELF_LABEL, status: EVERYONE3 };
         push12(obj13);
       }
     }

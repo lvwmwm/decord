@@ -1,8 +1,8 @@
-// Module ID: 13203
-// Function ID: 13204
+// Module ID: 13205
+// Function ID: 13206
 // Dependencies: [2]
 
-// Module 13203
+// Module 13205
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_face_11_spellbound_textureAtlas.webp.js");

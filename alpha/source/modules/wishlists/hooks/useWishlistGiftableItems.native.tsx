@@ -1,10 +1,10 @@
-// Module ID: 9007
-// Function ID: 9008
+// Module ID: 9009
+// Function ID: 9010
 // Name: useWishlistGiftableItems
 // Dependencies: [19, 1071, 2]
 // Exports: useWishlistGiftableItems
 
-// Module 9007 (useWishlistGiftableItems)
+// Module 9009 (useWishlistGiftableItems)
 import Constants from "Constants" /* 1071 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

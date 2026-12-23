@@ -1,17 +1,17 @@
-// Module ID: 6885
-// Function ID: 6886
+// Module ID: 6887
+// Function ID: 6888
 // Name: TermsField
-// Dependencies: [19, 17, 21, 5396, 6886, 7019, 1114, 2]
+// Dependencies: [19, 17, 21, 5398, 6888, 7021, 1114, 2]
 // Exports: default
 
-// Module 6885 (TermsField)
+// Module 6887 (TermsField)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1114 */;
-import TermsFieldListDefault from "TermsFieldList" /* 6886 */;
-import TableCheckboxRow2 from "TableCheckboxRow" /* 7019 */;
+import TermsFieldListDefault from "TermsFieldList" /* 6888 */;
+import TableCheckboxRow2 from "TableCheckboxRow" /* 7021 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

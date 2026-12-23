@@ -1,26 +1,26 @@
-// Module ID: 20418
-// Function ID: 20419
+// Module ID: 20421
+// Function ID: 20422
 // Name: ActivityPanelFocusedView
-// Dependencies: [19, 17, 5397, 5248, 5247, 5580, 20256, 1071, 12111, 11192, 21, 5396, 575, 1637, 504, 1503, 20409, 19491, 5429, 1662, 1715, 5949, 5934, 5903, 5318, 20411, 20419, 10161, 14726, 2]
+// Dependencies: [19, 17, 5399, 5250, 5249, 5582, 20259, 1071, 12113, 11194, 21, 5398, 575, 1637, 504, 1503, 20412, 19493, 5431, 1662, 1715, 5951, 5936, 5905, 5320, 20414, 20422, 10163, 14728, 2]
 // Exports: useBaseActivityPanelFocusedView
 
-// Module 20418 (ActivityPanelFocusedView)
+// Module 20421 (ActivityPanelFocusedView)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import Constants2 from "Constants" /* 11192 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12111 */;
-import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14726 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20411 */;
+import Constants2 from "Constants" /* 11194 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12113 */;
+import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14728 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20414 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5580 */;
-import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 20256 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
+import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 20259 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,14 +1,14 @@
-// Module ID: 12707
-// Function ID: 12708
+// Module ID: 12709
+// Function ID: 12710
 // Name: trackRepliedMessageClicked
-// Dependencies: [8609, 1071, 9714, 5783, 2]
+// Dependencies: [8611, 1071, 9716, 5785, 2]
 // Exports: default
 
-// Module 12707 (trackRepliedMessageClicked)
+// Module 12709 (trackRepliedMessageClicked)
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5783 */;
-import ReferencedMessageStore from "ReferencedMessageStore" /* 8609 */;
-import maybeCreateMessageRecordFromSnapshotDefault from "maybeCreateMessageRecordFromSnapshot" /* 9714 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
+import ReferencedMessageStore from "ReferencedMessageStore" /* 8611 */;
+import maybeCreateMessageRecordFromSnapshotDefault from "maybeCreateMessageRecordFromSnapshot" /* 9716 */;
 import size from "module_2" /* 2 */;
 
 const ReferencedMessageState = ReferencedMessageStore.ReferencedMessageState;

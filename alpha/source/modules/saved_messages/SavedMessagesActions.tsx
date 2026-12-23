@@ -1,14 +1,14 @@
-// Module ID: 12036
-// Function ID: 12037
+// Module ID: 12038
+// Function ID: 12039
 // Name: SavedMessagesActions
-// Dependencies: [5, 12033, 1071, 1289, 12029, 572, 2]
+// Dependencies: [5, 12035, 1071, 1289, 12031, 572, 2]
 // Exports: deleteSavedMessage, fetchAndUpdateSavedMessages, fetchBookmarks, upsertSavedMessage
 
-// Module 12036 (SavedMessagesActions)
+// Module 12038 (SavedMessagesActions)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 12033 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 12035 */;
 import size from "module_2" /* 2 */;
 
 let bookmarksFetchState, c3, c4, c8, results;

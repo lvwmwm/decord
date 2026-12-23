@@ -1,10 +1,10 @@
-// Module ID: 5229
-// Function ID: 5230
+// Module ID: 5231
+// Function ID: 5232
 // Name: UserSettingsProtoActionCreators
-// Dependencies: [5, 19, 1234, 1081, 1071, 572, 3, 5230, 38, 1088, 1236, 1289, 510, 1238, 1198, 1235, 5231, 1259, 5232, 5233, 2128, 5239, 2]
+// Dependencies: [5, 19, 1234, 1081, 1071, 572, 3, 5232, 38, 1088, 1236, 1289, 510, 1238, 1198, 1235, 5233, 1259, 5234, 5235, 2128, 5241, 2]
 // Exports: addDismissedContent, checkAllDismissedContents, clearDismissedContents, clearGuildDismissedContents, clearGuildThemeSourcePreferenceOverride, markUserSettingsLoadOkayForDevelopment, removeDismissedContent, removeDismissedRecurringContent, setDefaultGuildThemePreference, setGuildThemeSourcePreferenceOverride, updateGuildDismissedContent, updateUserAllGuildSettings, updateUserChannelSettings
 
-// Module 5229 (UserSettingsProtoActionCreators)
+// Module 5231 (UserSettingsProtoActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import Storage3 from "Storage" /* 510 */;
@@ -12,7 +12,7 @@ import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import frecency_user_settings from "frecency_user_settings" /* 1235 */;
 import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1236 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5231 */;
+import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5233 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
@@ -22,12 +22,12 @@ import Dispatcher_mod from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c5, guildDismissibleContentStates, logger, recurringDismissibleContentStates;
+let _require, c5, guildDismissibleContentStates, recurringDismissibleContentStates;
 
 let c9;
 let metroImportAll;
 let metroImportDefault;
-const f129118 = async (arg0, value) => {
+const f129151 = async (arg0, value) => {
   let closure_1;
   let obj11;
   let obj5;
@@ -149,7 +149,7 @@ const f129118 = async (arg0, value) => {
       } else {
         body2 = value.body;
         if (body2.out_of_date) {
-          logger = closure_129_0.logger;
+          const logger = closure_129_0.logger;
           logger.log("Proto was out of date, discarding changes");
         }
         const cleanupFuncs = closure_129_0.getEditInfo().editInfo.cleanupFuncs;
@@ -186,7 +186,7 @@ function updateUserGuildSettings(guildId, arg1, INFREQUENT_USER_ACTION) {
   let closure_1 = arg1;
   return obj.updateAsync("guilds", async (guilds) => {
     obj = closure_0(dependencyMap[10]);
-    return obj.mutateUserGuildSettingsInternal(guilds, closure_0, f90905);
+    return obj.mutateUserGuildSettingsInternal(guilds, closure_0, f90926);
   }, INFREQUENT_USER_ACTION);
 }
 function updateRecurringDismissibleContentState() {
@@ -285,7 +285,7 @@ class UserSettingsProtoActionCreators {
     obj = Object.create(new.target.prototype);
     obj.beforeSendCallbacks = [];
     obj.lastSendTime = 0;
-    obj.persistChanges = _asyncToGenerator(f129118);
+    obj.persistChanges = _asyncToGenerator(f129151);
     obj.ProtoClass = ProtoClass;
     obj.type = type;
     obj.logger = new LoggerDefault(obj.ProtoClass.typeName);
@@ -356,7 +356,7 @@ class UserSettingsProtoActionCreators {
             const obj6 = tmp(INFREQUENT_USER_ACTION[7]);
             closure_2 = obj6.createModifiedProto(closure_1, closure_129_1, tmp, closure_129_4.ProtoClass, closure_129_0);
             if (null != closure_2) {
-              logger = closure_129_4.logger;
+              const logger = closure_129_4.logger;
               const _String = String;
               const _HermesInternal = HermesInternal;
               logger.log("Updating " + String(closure_129_0) + " with delay " + closure_129_2);
@@ -412,7 +412,7 @@ class UserSettingsProtoActionCreators {
           const random = Math.random();
           sum = result + floor(random * Math.min(result, 30 * tmp2(1088).Millis.SECOND));
         }
-        logger = self.logger;
+        const logger = self.logger;
         logger.log("Scheduling save from markDirty");
         const _setTimeout = setTimeout;
         obj.timeout = setTimeout(self.persistChanges, sum);
@@ -523,7 +523,7 @@ class UserSettingsProtoActionCreators {
                 c5 = 3;
                 return { value: "JSON", done: null };
               }
-              logger = self.logger;
+              const logger = self.logger;
               logger.log("Loading proto");
               self.dispatchChanges({ loading: true });
               c3 = 1;
@@ -612,7 +612,7 @@ class UserSettingsProtoActionCreators {
   }
   markDirtyFromMigration(proto, cleanupFuncs) {
     _modDef38(true, "this cannot run in the overlay");
-    logger = this.logger;
+    const logger = this.logger;
     logger.log("Marking dirty due to migrates");
     const tmp3 = _modDef38;
     tmp3(null == this.getEditInfo().editInfo.offlineEditDataVersion, "offline changes are not supported with migrations");
@@ -632,7 +632,7 @@ class UserSettingsProtoActionCreators {
   }
   scheduleSaveFromOfflineEdit() {
     _modDef38(true, "this cannot run in the overlay");
-    logger = this.logger;
+    const logger = this.logger;
     logger.log("Scheduling save from offline edit");
     const editInfo = this.getEditInfo().editInfo;
     _modDef38(null != editInfo.protoToSave, "protoToSave cannot be null");
@@ -646,16 +646,16 @@ class UserSettingsProtoActionCreators {
 const prototype = UserSettingsProtoActionCreators.prototype;
 function updateUserAllGuildSettings(arg0, INFREQUENT_USER_ACTION) {
   let closure_0 = arg0;
-  return obj.updateAsync("guilds", async (arg0) => f90908(arg0), INFREQUENT_USER_ACTION);
+  return obj.updateAsync("guilds", async (arg0) => f90929(arg0), INFREQUENT_USER_ACTION);
 }
 function setGuildThemeSourcePreferenceOverride(id, arg1) {
   let closure_0 = id;
-  const f90897 = (arg0) => {
+  const f90918 = (arg0) => {
     arg0.guildThemeSourcePreference = UNSPECIFIED;
   };
   return obj.updateAsync("guilds", async (guilds) => {
     obj = closure_0(dependencyMap[10]);
-    return obj.mutateUserGuildSettingsInternal(guilds, closure_0, f90905);
+    return obj.mutateUserGuildSettingsInternal(guilds, closure_0, f90926);
   }, UserSettingsDelay.INFREQUENT_USER_ACTION);
 }
 const PreloadedUserSettings = preloaded_user_settings.PreloadedUserSettings;
@@ -663,7 +663,7 @@ const PRELOADED_USER_SETTINGS = UserSettingsTypes.PRELOADED_USER_SETTINGS;
 obj = Object.create(UserSettingsProtoActionCreators.prototype);
 obj.beforeSendCallbacks = [];
 obj.lastSendTime = 0;
-obj.persistChanges = _asyncToGenerator(f129118);
+obj.persistChanges = _asyncToGenerator(f129151);
 obj.ProtoClass = PreloadedUserSettings;
 obj.type = PRELOADED_USER_SETTINGS;
 let tmp10 = new LoggerDefault(obj.ProtoClass.typeName);
@@ -673,7 +673,7 @@ const FRECENCY_AND_FAVORITES_SETTINGS = UserSettingsTypes.FRECENCY_AND_FAVORITES
 let obj2 = Object.create(UserSettingsProtoActionCreators.prototype);
 obj2.beforeSendCallbacks = [];
 obj2.lastSendTime = 0;
-obj2.persistChanges = _asyncToGenerator(f129118);
+obj2.persistChanges = _asyncToGenerator(f129151);
 obj2.ProtoClass = FrecencyUserSettings;
 obj2.type = FRECENCY_AND_FAVORITES_SETTINGS;
 let tmp12 = new LoggerDefault(obj2.ProtoClass.typeName);
@@ -709,24 +709,24 @@ export function clearGuildThemeSourcePreferenceOverride(arg0) {
   let closure_0;
   const UNSPECIFIED = require("preloaded_user_settings").GuildThemeSourcePreference.UNSPECIFIED;
   _require = arg0;
-  const f90897 = (arg0) => {
+  const f90918 = (arg0) => {
     arg0.guildThemeSourcePreference = UNSPECIFIED;
   };
   return obj.updateAsync("guilds", async (guilds) => {
     obj = closure_0(dependencyMap[10]);
-    return obj.mutateUserGuildSettingsInternal(guilds, closure_0, f90905);
+    return obj.mutateUserGuildSettingsInternal(guilds, closure_0, f90926);
   }, UserSettingsDelay.INFREQUENT_USER_ACTION);
 }
 export function updateUserChannelSettings(arg0, arg1, arg2, INFREQUENT_USER_ACTION) {
   let closure_1 = arg2;
   let closure_0 = arg0;
-  const f90905 = (channels) => {
+  const f90926 = (channels) => {
     obj = closure_0(dependencyMap[10]);
-    return obj.mutateUserChannelSettingsInternal(channels, closure_0, f90905);
+    return obj.mutateUserChannelSettingsInternal(channels, closure_0, f90926);
   };
   return obj.updateAsync("guilds", async (guilds) => {
     obj = closure_0(dependencyMap[10]);
-    return obj.mutateUserGuildSettingsInternal(guilds, closure_0, f90905);
+    return obj.mutateUserGuildSettingsInternal(guilds, closure_0, f90926);
   }, INFREQUENT_USER_ACTION);
 }
 export function addDismissedContent(CUSTOM_TYPING_INDICATOR_MOBILE_NEW_BADGE_PROFILE_PAGE) {
@@ -783,7 +783,7 @@ export function removeDismissedRecurringContent(GUILD_POWERUP_NOTIFICATION) {
   return updateRecurringDismissibleContentState(GUILD_POWERUP_NOTIFICATION, { lastDismissedVersion: 0, lastDismissedAtMs: "0", lastDismissedObjectId: "0", numTimesDismissed: 0 });
 }
 export function clearGuildDismissedContents() {
-  const f90908 = function(guilds) {
+  const f90929 = function(guilds) {
     if (null != guilds.guilds) {
       const _Object = Object;
       const values = Object.values(guilds.guilds);
@@ -801,7 +801,7 @@ export function clearGuildDismissedContents() {
       }
     }
   };
-  return obj.updateAsync("guilds", async (arg0) => f90908(arg0), UserSettingsDelay.INFREQUENT_USER_ACTION);
+  return obj.updateAsync("guilds", async (arg0) => f90929(arg0), UserSettingsDelay.INFREQUENT_USER_ACTION);
 }
 export function clearDismissedContents() {
   return obj.updateAsync("userContent", async (arg0) => {

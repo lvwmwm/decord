@@ -1,15 +1,15 @@
-// Module ID: 10953
-// Function ID: 10954
+// Module ID: 10955
+// Function ID: 10956
 // Name: StackOrSideBySide
-// Dependencies: [19, 17, 21, 5396, 5546, 2]
+// Dependencies: [19, 17, 21, 5398, 5548, 2]
 // Exports: default
 
-// Module 10953 (StackOrSideBySide)
+// Module 10955 (StackOrSideBySide)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5546 */;
+import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5548 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

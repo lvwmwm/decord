@@ -1,15 +1,15 @@
-// Module ID: 12957
-// Function ID: 12958
+// Module ID: 12959
+// Function ID: 12960
 // Name: useNativeForumPostContent
-// Dependencies: [1071, 5396, 1114, 6790, 6718, 2]
+// Dependencies: [1071, 5398, 1114, 6792, 6720, 2]
 // Exports: default
 
-// Module 12957 (useNativeForumPostContent)
+// Module 12959 (useNativeForumPostContent)
 import Constants from "Constants" /* 1071 */;
 import intl10 from "intl" /* 1114 */;
-import StickersUtils from "StickersUtils" /* 6718 */;
-import isSystemMessageDefault from "isSystemMessage" /* 6790 */;
-import createStyles from "createStyles" /* 5396 */;
+import StickersUtils from "StickersUtils" /* 6720 */;
+import isSystemMessageDefault from "isSystemMessage" /* 6792 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const MessageFlags = Constants.MessageFlags;

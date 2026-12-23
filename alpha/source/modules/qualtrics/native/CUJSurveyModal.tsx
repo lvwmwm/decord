@@ -1,19 +1,19 @@
-// Module ID: 19203
-// Function ID: 19204
+// Module ID: 19205
+// Function ID: 19206
 // Name: CUJSurveyModal
-// Dependencies: [19, 17, 5763, 21, 5396, 19201, 19199, 1114, 2438, 5937, 7618, 19200, 5971, 504, 18355, 7532, 7048, 12621, 2]
+// Dependencies: [19, 17, 5765, 21, 5398, 19203, 19201, 1114, 2438, 5939, 7620, 19202, 5973, 504, 18357, 7534, 7050, 12623, 2]
 // Exports: default
 
-// Module 19203 (CUJSurveyModal)
+// Module 19205 (CUJSurveyModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl5 from "intl" /* 1114 */;
 import _modDef2438 from "module_2438" /* 2438 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
-import NavigatorHeader from "NavigatorHeader" /* 7048 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import NavigatorHeader from "NavigatorHeader" /* 7050 */;
 import react from "react" /* 19 */;
-import SurveyStore from "SurveyStore" /* 5763 */;
-import createStyles from "createStyles" /* 5396 */;
+import SurveyStore from "SurveyStore" /* 5765 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 function CUJSurveyScreen(saveRatingOnCloseRef) {

@@ -1,15 +1,15 @@
-// Module ID: 5305
-// Function ID: 5306
+// Module ID: 5307
+// Function ID: 5308
 // Name: GuildRoleRecordUtils
-// Dependencies: [5261, 5304, 1083, 1089, 5306, 2]
+// Dependencies: [5263, 5306, 1083, 1089, 5308, 2]
 // Exports: constructGuildRoleInPlace, fromSerializedPartition, fromSyncOperation, isGuildRoleRecord, toSerializedPartition
 
-// Module 5305 (GuildRoleRecordUtils)
+// Module 5307 (GuildRoleRecordUtils)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import GuildRoleRecord from "GuildRoleRecord" /* 5304 */;
-import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5306 */;
-import PlainRecord from "PlainRecord" /* 5261 */;
+import GuildRoleRecord from "GuildRoleRecord" /* 5306 */;
+import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5308 */;
+import PlainRecord from "PlainRecord" /* 5263 */;
 import size from "module_2" /* 2 */;
 
 let c3;

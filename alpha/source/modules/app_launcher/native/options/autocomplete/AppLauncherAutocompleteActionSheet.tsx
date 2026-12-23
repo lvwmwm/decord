@@ -1,30 +1,30 @@
-// Module ID: 13634
-// Function ID: 13635
+// Module ID: 13636
+// Function ID: 13637
 // Name: AppLauncherAutocompleteActionSheet
-// Dependencies: [32, 19, 17, 8474, 5260, 1071, 6893, 21, 12, 11202, 5396, 575, 563, 5832, 13629, 13630, 1114, 38, 7020, 6176, 5923, 1189, 13631, 2]
+// Dependencies: [32, 19, 17, 8476, 5262, 1071, 6895, 21, 12, 11204, 5398, 575, 563, 5834, 13631, 13632, 1114, 38, 7022, 6178, 5925, 1189, 13633, 2]
 // Exports: default
 
-// Module 13634 (AppLauncherAutocompleteActionSheet)
+// Module 13636 (AppLauncherAutocompleteActionSheet)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import merged5 from "merged5" /* 6176 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6893 */;
-import TableRow from "TableRow" /* 7020 */;
-import executeCommandDefault from "executeCommand" /* 11202 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13631 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import merged5 from "merged5" /* 6178 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6895 */;
+import TableRow from "TableRow" /* 7022 */;
+import executeCommandDefault from "executeCommand" /* 11204 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13633 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8474 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8476 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import Fragment from "Fragment" /* 21 */;
 import module_12 from "module_12" /* 12 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let c10;

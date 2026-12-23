@@ -1,10 +1,10 @@
-// Module ID: 18731
-// Function ID: 18732
+// Module ID: 18733
+// Function ID: 18734
 // Name: PanelsConfig
 // Dependencies: [1189, 2]
 // Exports: isTimingConfig
 
-// Module 18731 (PanelsConfig)
+// Module 18733 (PanelsConfig)
 import native from "native" /* 1189 */;
 import size from "module_2" /* 2 */;
 

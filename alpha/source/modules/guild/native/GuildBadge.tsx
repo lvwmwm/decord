@@ -1,17 +1,17 @@
-// Module ID: 6875
-// Function ID: 6876
+// Module ID: 6877
+// Function ID: 6878
 // Name: GuildBadge
-// Dependencies: [19, 1071, 21, 6876, 6877, 6878, 6879, 5269, 1189, 2]
+// Dependencies: [19, 1071, 21, 6878, 6879, 6880, 6881, 5271, 1189, 2]
 
-// Module 6875 (GuildBadge)
+// Module 6877 (GuildBadge)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5269 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6876 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 6877 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 6878 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 6879 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6878 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 6879 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 6880 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 6881 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

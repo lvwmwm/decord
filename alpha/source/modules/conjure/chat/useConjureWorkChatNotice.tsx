@@ -1,16 +1,16 @@
-// Module ID: 19602
-// Function ID: 19603
+// Module ID: 19604
+// Function ID: 19605
 // Name: useConjureWorkChatNotice
-// Dependencies: [32, 19, 5260, 5550, 504, 18945, 1114, 4497, 2]
+// Dependencies: [32, 19, 5262, 5552, 504, 18947, 1114, 4499, 2]
 // Exports: default
 
-// Module 19602 (useConjureWorkChatNotice)
-import _modDef4497 from "module_4497" /* 4497 */;
-import useConjureProjectServerChange from "useConjureProjectServerChange" /* 18945 */;
+// Module 19604 (useConjureWorkChatNotice)
+import _modDef4499 from "module_4499" /* 4499 */;
+import useConjureProjectServerChange from "useConjureProjectServerChange" /* 18947 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -57,7 +57,7 @@ export default function useConjureWorkChatNotice(arg0) {
   if (stateFromStores) {
     tmp8 = null;
     if (!first) {
-      const obj2 = { message: intl.string(_modDef4497.A1sdmJ), onDismiss: tmp7 };
+      const obj2 = { message: intl.string(_modDef4499.A1sdmJ), onDismiss: tmp7 };
       intl = tmp(1114).intl;
       tmp8 = obj2;
     }

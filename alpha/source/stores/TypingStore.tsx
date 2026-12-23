@@ -1,17 +1,17 @@
-// Module ID: 12947
-// Function ID: 12948
+// Module ID: 12949
+// Function ID: 12950
 // Name: TypingStore
-// Dependencies: [502, 5248, 10177, 1071, 1088, 8630, 1289, 572, 504, 2]
+// Dependencies: [502, 5250, 10179, 1071, 1088, 8632, 1289, 572, 504, 2]
 
-// Module 12947 (TypingStore)
+// Module 12949 (TypingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import SlowmodeStore from "SlowmodeStore" /* 10177 */;
+import SlowmodeStore from "SlowmodeStore" /* 10179 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 
 let _null, closure_10, closure_11, closure_12;
@@ -176,7 +176,7 @@ let obj = {
     const id = AuthenticationStore.getId();
     if (null == id) {
       return false;
-    } else if (channelId === channelId(8630).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID) {
+    } else if (channelId === channelId(8632).FAKE_PLACEHOLDER_PRIVATE_CHANNEL_ID) {
       return false;
     } else {
       let num3;

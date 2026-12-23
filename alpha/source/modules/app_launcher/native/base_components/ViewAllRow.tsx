@@ -1,16 +1,16 @@
-// Module ID: 13548
-// Function ID: 13549
+// Module ID: 13550
+// Function ID: 13551
 // Name: ViewAllRow
-// Dependencies: [19, 17, 21, 5396, 7020, 1114, 5923, 2]
+// Dependencies: [19, 17, 21, 5398, 7022, 1114, 5925, 2]
 // Exports: default
 
-// Module 13548 (ViewAllRow)
+// Module 13550 (ViewAllRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
-import TableRow2 from "TableRow" /* 7020 */;
+import TableRow2 from "TableRow" /* 7022 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -31,7 +31,7 @@ export default function ViewAllRow(title) {
     formatToPlainStringResult = intl.formatToPlainString(tmp3(1114).t["bj/2kV"], obj);
   }
   ({ color: "text-brand", variant: "body-md/semibold", children: intl2.format(intl3.t.gVw57p, {}) });
-  const Text = tmp3(5923).Text;
+  const Text = tmp3(5925).Text;
   intl2 = tmp3(1114).intl;
   return <TableRow accessibilityLabel={formatToPlainStringResult} label={null} onPress={onPress} end />;
 };

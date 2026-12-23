@@ -1,9 +1,9 @@
-// Module ID: 13475
-// Function ID: 13476
+// Module ID: 13477
+// Function ID: 13478
 // Name: ChatInputNativeComponent
 // Dependencies: [17, 26, 106, 65, 114, 2]
 
-// Module 13475 (ChatInputNativeComponent)
+// Module 13477 (ChatInputNativeComponent)
 import _mod26 from "module_26" /* 26 */;
 import renderElement from "renderElement" /* 114 */;
 import react_native from "react-native" /* 17 */;

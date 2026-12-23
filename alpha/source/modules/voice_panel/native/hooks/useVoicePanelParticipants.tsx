@@ -1,25 +1,25 @@
-// Module ID: 20455
-// Function ID: 20456
+// Module ID: 20458
+// Function ID: 20459
 // Name: useVoicePanelParticipants
-// Dependencies: [32, 19, 5576, 6245, 502, 5248, 5592, 5588, 5593, 12111, 1071, 12071, 19289, 504, 18970, 12110, 12113, 2]
+// Dependencies: [32, 19, 5578, 6247, 502, 5250, 5594, 5590, 5595, 12113, 1071, 12073, 19291, 504, 18972, 12112, 12115, 2]
 // Exports: default, useChunkedParticipants
 
-// Module 20455 (useVoicePanelParticipants)
+// Module 20458 (useVoicePanelParticipants)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6245 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6247 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
-import VoiceStateStore from "VoiceStateStore" /* 5588 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5593 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12111 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5595 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12113 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, importDefault, map, set, voiceParticipantsHidden;
+let _require, importDefault, map, set;
 
 let closure_12;
 let map1;
@@ -79,7 +79,7 @@ export default function useVoicePanelCards(arg0, arg1) {
       if (tmp3) {
         let stageSpeakerParticipants;
         let obj = ChannelRTCStore;
-        voiceParticipantsHidden = ChannelRTCStore.getVoiceParticipantsHidden(closure_0);
+        let voiceParticipantsHidden = ChannelRTCStore.getVoiceParticipantsHidden(closure_0);
         const tmp11 = isStageUnifiedCall;
         if (tmp11) {
           stageSpeakerParticipants = obj.getStageSpeakerParticipants(tmp9);

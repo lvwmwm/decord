@@ -1,16 +1,16 @@
-// Module ID: 14083
-// Function ID: 14084
+// Module ID: 14085
+// Function ID: 14086
 // Name: useChatPlaceholderAnimatedStyles
-// Dependencies: [5397, 1189, 504, 1662, 5949, 6859, 2]
+// Dependencies: [5399, 1189, 504, 1662, 5951, 6861, 2]
 // Exports: default
 
-// Module 14083 (useChatPlaceholderAnimatedStyles)
+// Module 14085 (useChatPlaceholderAnimatedStyles)
 import get_initialized from "get initialized" /* 504 */;
 import native from "native" /* 1189 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5949 */;
-import timingPresets from "timingPresets" /* 6859 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import timing_timing from "timing/timing" /* 5951 */;
+import timingPresets from "timingPresets" /* 6861 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import size from "module_2" /* 2 */;
 
 let obj = { duration: 1300, easing: native.STANDARD_EASING };

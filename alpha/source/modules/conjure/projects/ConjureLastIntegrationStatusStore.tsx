@@ -1,9 +1,9 @@
-// Module ID: 7987
-// Function ID: 7988
+// Module ID: 7989
+// Function ID: 7990
 // Name: ConjureLastIntegrationStatusStore
 // Dependencies: [504, 572, 2]
 
-// Module 7987 (ConjureLastIntegrationStatusStore)
+// Module 7989 (ConjureLastIntegrationStatusStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

@@ -1,9 +1,9 @@
-// Module ID: 15288
-// Function ID: 15289
+// Module ID: 15290
+// Function ID: 15291
 // Name: useCollectibleListLayout
 // Dependencies: [2]
 
-// Module 15288 (useCollectibleListLayout)
+// Module 15290 (useCollectibleListLayout)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/native/useCollectibleListLayout.tsx");

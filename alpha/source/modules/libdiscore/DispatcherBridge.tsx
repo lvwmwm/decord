@@ -1,20 +1,20 @@
-// Module ID: 21487
-// Function ID: 21488
+// Module ID: 21490
+// Function ID: 21491
 // Name: DispatcherBridge
-// Dependencies: [5926, 6282, 6323, 16164, 502, 5303, 5260, 1071, 3, 5274, 5272, 1259, 572, 2127, 1245, 2]
+// Dependencies: [5928, 6284, 6325, 16166, 502, 5305, 5262, 1071, 3, 5276, 5274, 1259, 572, 2127, 1245, 2]
 
-// Module 21487 (DispatcherBridge)
+// Module 21490 (DispatcherBridge)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 5272 */;
-import DevSettingsStore from "DevSettingsStore" /* 5926 */;
-import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6282 */;
-import GuildStickersStore from "GuildStickersStore" /* 6323 */;
-import NoteStore from "NoteStore" /* 16164 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 5274 */;
+import DevSettingsStore from "DevSettingsStore" /* 5928 */;
+import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6284 */;
+import GuildStickersStore from "GuildStickersStore" /* 6325 */;
+import NoteStore from "NoteStore" /* 16166 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildRoleStore from "GuildRoleStore" /* 5303 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import GuildRoleStore from "GuildRoleStore" /* 5305 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import size from "module_2" /* 2 */;
 
 let _instance_members_initializer_DispatcherBridge_, recordType;

@@ -1,10 +1,10 @@
-// Module ID: 5553
-// Function ID: 5554
+// Module ID: 5555
+// Function ID: 5556
 // Name: ConjureActivity
 // Dependencies: [2]
 // Exports: conjureActivity, conjureProjectGuildId, sortConjureProjects
 
-// Module 5553 (ConjureActivity)
+// Module 5555 (ConjureActivity)
 import size from "module_2" /* 2 */;
 
 let closure_0 = { building: 0, done: 1, idle: 2 };

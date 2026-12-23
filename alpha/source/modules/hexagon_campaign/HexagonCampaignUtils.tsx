@@ -1,17 +1,17 @@
-// Module ID: 5424
-// Function ID: 5425
+// Module ID: 5426
+// Function ID: 5427
 // Name: HexagonCampaignUtils
-// Dependencies: [5421, 1088, 2117, 5422, 1403, 1402, 1398, 1405, 2]
+// Dependencies: [5423, 1088, 2117, 5424, 1403, 1402, 1398, 1405, 2]
 // Exports: getHexagonCampaignPerkAvailability, getHexagonCampaignPerkCutoffMs, getHexagonCampaignRestoredDisplayNameStyles, hasHexagonCampaignDisplayNameFont, isEnrolledInHexagonCampaign, isHexagonCampaignAppIcon, isHexagonCampaignClientThemePreset, isHexagonCampaignDisplayNameStyle, isHexagonCampaignOver, isHexagonCampaignPerkExpired, isHexagonCampaignPerkPremiumOnly, isWithinHexagonCampaignExpiringSoonWindow
 
-// Module 5424 (HexagonCampaignUtils)
+// Module 5426 (HexagonCampaignUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import PerksStateUtils from "PerksStateUtils" /* 1398 */;
 import DisplayNameFont from "DisplayNameFont" /* 1402 */;
 import DisplayNameEffect from "DisplayNameEffect" /* 1403 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
-import AppIconTypes from "AppIconTypes" /* 5422 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5421 */;
+import AppIconTypes from "AppIconTypes" /* 5424 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5423 */;
 import size from "module_2" /* 2 */;
 
 let c2;

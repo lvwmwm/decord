@@ -1,19 +1,17 @@
-// Module ID: 8897
-// Function ID: 8898
+// Module ID: 8899
+// Function ID: 8900
 // Name: UserProfileSettingsStore
-// Dependencies: [1071, 5595, 8898, 1072, 504, 8899, 572, 2]
+// Dependencies: [1071, 5597, 8900, 1072, 504, 8901, 572, 2]
 
-// Module 8897 (UserProfileSettingsStore)
+// Module 8899 (UserProfileSettingsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import RouteConstants from "RouteConstants" /* 1072 */;
-import FavoritesConstants from "FavoritesConstants" /* 5595 */;
-import NotificationsInboxConstants from "NotificationsInboxConstants" /* 8898 */;
-import BioMaxLengthExperiment from "BioMaxLengthExperiment" /* 8899 */;
+import FavoritesConstants from "FavoritesConstants" /* 5597 */;
+import NotificationsInboxConstants from "NotificationsInboxConstants" /* 8900 */;
+import BioMaxLengthExperiment from "BioMaxLengthExperiment" /* 8901 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
-
-let errors;
 
 let c3;
 let closure_4;
@@ -176,6 +174,7 @@ let obj2 = {
     }
   },
   USER_PROFILE_SETTINGS_SUBMIT_FAILURE: function handleFormSubmitFailure(arg0) {
+    let errors;
     ({ guildId, errors } = arg0);
     if (CLOSED !== FormStates.SUBMITTING) {
       return false;
@@ -351,6 +350,7 @@ let obj2 = {
     }
   },
   USER_PROFILE_UPDATE_FAILURE: function handleProfileUpdateFailure(arg0) {
+    let errors;
     ({ guildId, errors } = arg0);
     CLOSED = FormStates.OPEN;
     const tmp = closure_14;

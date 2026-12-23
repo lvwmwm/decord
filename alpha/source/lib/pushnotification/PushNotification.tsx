@@ -1,14 +1,14 @@
-// Module ID: 13827
-// Function ID: 13828
+// Module ID: 13829
+// Function ID: 13830
 // Name: PushNotification
-// Dependencies: [17, 1383, 13828, 10029, 11450, 13829, 13830, 2]
+// Dependencies: [17, 1383, 13830, 10031, 11452, 13831, 13832, 2]
 
-// Module 13827 (PushNotification)
+// Module 13829 (PushNotification)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import react_nativeDefault from "react-native" /* 10029 */;
-import _modDef13828 from "module_13828" /* 13828 */;
-import react_nativeDefault2 from "react-native" /* 13829 */;
-import react_nativeDefault3 from "react-native" /* 13830 */;
+import react_nativeDefault from "react-native" /* 10031 */;
+import _modDef13830 from "module_13830" /* 13830 */;
+import react_nativeDefault2 from "react-native" /* 13831 */;
+import react_nativeDefault3 from "react-native" /* 13832 */;
 import react_native2 from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
 
@@ -16,7 +16,7 @@ const require = globalThis.__r;
 let _require, lightsEnabled, soundsEnabled, vibrationsEnabled;
 
 let tmp;
-const react_native = tmp(11450);
+const react_native = tmp(11452);
 function getData() {
   let parsed;
   const obj = { message: parsed };
@@ -90,7 +90,7 @@ let obj = {
       });
     } else {
       let tmp2 = importDefault;
-      const obj2 = _modDef13828;
+      const obj2 = _modDef13830;
       initialNotification = obj2.getInitialNotification();
     }
     return initialNotification;
@@ -129,7 +129,7 @@ let obj = {
   setApplicationIconBadgeNumber(arg0) {
     const obj = PlatformUtils;
     if (!obj.isAndroid()) {
-      const obj2 = _modDef13828;
+      const obj2 = _modDef13830;
       const result = obj2.setApplicationIconBadgeNumber(arg0);
     }
   },
@@ -138,7 +138,7 @@ let obj = {
     if (obj.isAndroid()) {
       const result = PushNotificationAndroid.clearAllNotifications();
     } else {
-      const obj2 = _modDef13828;
+      const obj2 = _modDef13830;
       const result1 = obj2.setApplicationIconBadgeNumber(0);
     }
   },
@@ -147,7 +147,7 @@ let obj = {
     if (obj.isAndroid()) {
       const result = PushNotificationAndroid.presentLocalNotification(arg0);
     } else {
-      const obj2 = _modDef13828;
+      const obj2 = _modDef13830;
       const result1 = obj2.presentLocalNotification(arg0);
     }
   },
@@ -160,7 +160,7 @@ let obj = {
       const self = this;
       const self2 = this;
       resolveResult = new _Promise((arg0) => {
-        const obj = _modDef13828;
+        const obj = _modDef13830;
         const deliveredNotifications = obj.getDeliveredNotifications(arg0);
       });
     }
@@ -169,14 +169,14 @@ let obj = {
   removeDeliveredNotifications(arg0) {
     const obj = PlatformUtils;
     if (!obj.isAndroid()) {
-      const obj2 = _modDef13828;
+      const obj2 = _modDef13830;
       const result = obj2.removeDeliveredNotifications(arg0);
     }
   },
   scheduleLocalNotification(arg0) {
     const obj = PlatformUtils;
     if (!obj.isAndroid()) {
-      const obj2 = _modDef13828;
+      const obj2 = _modDef13830;
       const result = obj2.scheduleLocalNotification(arg0);
     }
   },
@@ -197,7 +197,7 @@ let obj = {
   cancelAllLocalNotifications() {
     const obj = PlatformUtils;
     if (!obj.isAndroid()) {
-      const obj2 = _modDef13828;
+      const obj2 = _modDef13830;
       const result = obj2.cancelAllLocalNotifications();
     }
   },
@@ -206,7 +206,7 @@ let obj = {
     if (obj.isAndroid()) {
       fn({});
     } else {
-      const obj2 = _modDef13828;
+      const obj2 = _modDef13830;
       obj2.checkPermissions(fn);
     }
   },
@@ -218,7 +218,7 @@ let obj = {
       const self2 = this;
       permissions = new Promise((fn) => fn({}));
     } else {
-      const obj2 = _modDef13828;
+      const obj2 = _modDef13830;
       permissions = obj2.requestPermissions(arg0);
     }
     return permissions;
@@ -259,7 +259,7 @@ let obj = {
       }
       const result = PushNotificationAndroid.registerEventListener(localNotification);
     } else {
-      const obj2 = _modDef13828;
+      const obj2 = _modDef13830;
       const listener = obj2.addEventListener(localNotification, handleLocalNotification);
     }
   },
@@ -272,7 +272,7 @@ let obj = {
       });
       const result = PushNotificationAndroid.registerEventListener("register");
     } else {
-      const obj2 = _modDef13828;
+      const obj2 = _modDef13830;
       const listener = obj2.addEventListener("register", handleToken);
     }
   },

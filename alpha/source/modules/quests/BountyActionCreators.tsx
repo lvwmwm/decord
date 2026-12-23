@@ -1,24 +1,24 @@
-// Module ID: 14994
-// Function ID: 14995
+// Module ID: 14996
+// Function ID: 14997
 // Name: BountyActionCreators
-// Dependencies: [5, 9927, 5737, 9928, 9893, 6269, 1071, 1088, 3, 572, 6276, 10040, 9910, 6077, 6235, 9935, 1289, 6272, 10038, 10039, 9937, 10035, 2]
+// Dependencies: [5, 9929, 5739, 9930, 9895, 6271, 1071, 1088, 3, 572, 6278, 10042, 9912, 6079, 6237, 9937, 1289, 6274, 10040, 10041, 9939, 10037, 2]
 // Exports: claimBountyReward, dismissAdContent, fetchBountyPreview, fetchQuestBarCreativePreview, fetchQuestHomeBounties, resetCreativePreviewDeliveryState, resetPreviewDeliveryStateLookback, setBountyVideoProgress
 
-// Module 14994 (BountyActionCreators)
+// Module 14996 (BountyActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6235 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9935 */;
-import QuestDataUtils from "QuestDataUtils" /* 9937 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6237 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9937 */;
+import QuestDataUtils from "QuestDataUtils" /* 9939 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9927 */;
-import NetworkStore from "NetworkStore" /* 5737 */;
-import BountyStore from "BountyStore" /* 9928 */;
-import QuestStore from "QuestStore" /* 9893 */;
-import QuestConstants from "QuestConstants" /* 6269 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9929 */;
+import NetworkStore from "NetworkStore" /* 5739 */;
+import BountyStore from "BountyStore" /* 9930 */;
+import QuestStore from "QuestStore" /* 9895 */;
+import QuestConstants from "QuestConstants" /* 6271 */;
 import size from "module_2" /* 2 */;
 
 let bounties, closure_6, content_id, creative, creative_type, error, fetchedAt, fetchingAdToDeliverByPlacement, length, map, uuid2;

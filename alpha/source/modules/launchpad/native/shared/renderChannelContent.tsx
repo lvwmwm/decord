@@ -1,21 +1,21 @@
-// Module ID: 19961
-// Function ID: 19962
+// Module ID: 19963
+// Function ID: 19964
 // Name: renderChannelContent
-// Dependencies: [19, 17, 5960, 6264, 21, 5396, 1383, 19958, 6950, 19962, 5923, 6983, 8269, 18850, 2]
+// Dependencies: [19, 17, 5962, 6266, 21, 5398, 1383, 19960, 6952, 19964, 5925, 6985, 8271, 18852, 2]
 // Exports: default
 
-// Module 19961 (renderChannelContent)
+// Module 19963 (renderChannelContent)
 import react_native from "react-native" /* 17 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5960 */;
-import ReadStateConstants from "ReadStateConstants" /* 6264 */;
-import LockIcon from "LockIcon" /* 6983 */;
-import WarningIcon from "WarningIcon" /* 8269 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19958 */;
-import ChannelTitleDefault from "ChannelTitle" /* 19962 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5962 */;
+import ReadStateConstants from "ReadStateConstants" /* 6266 */;
+import LockIcon from "LockIcon" /* 6985 */;
+import WarningIcon from "WarningIcon" /* 8271 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19960 */;
+import ChannelTitleDefault from "ChannelTitle" /* 19964 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
@@ -53,7 +53,7 @@ function ChannelContent(arg0) {
   const tmp4 = getLayoutStylesDefault();
   if (tmp9Result5) {
     if (!locked) {
-      locked = tmp2(6950)(channel);
+      locked = tmp2(6952)(channel);
     }
     tmp9Result5 = locked;
   }
@@ -115,7 +115,7 @@ function ChannelContent(arg0) {
     items3[1] = isNSFWResult;
     if (isSubscriptionGated) {
       const obj12 = { locked: needSubscriptionToAccess, isInMainTabsExperiment: true };
-      isSubscriptionGated = tmp9(tmp2(18850), obj12);
+      isSubscriptionGated = tmp9(tmp2(18852), obj12);
     }
     items3[2] = isSubscriptionGated;
     tmp11Result = tmp11(tmp10, obj8);

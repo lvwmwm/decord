@@ -1,10 +1,10 @@
-// Module ID: 8043
-// Function ID: 8044
+// Module ID: 8045
+// Function ID: 8046
 // Name: ConjureManagedCopyStore
 // Dependencies: [504, 572, 2]
 // Exports: dismissConjureUpstreamUpdate
 
-// Module 8043 (ConjureManagedCopyStore)
+// Module 8045 (ConjureManagedCopyStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

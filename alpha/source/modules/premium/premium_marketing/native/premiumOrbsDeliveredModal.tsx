@@ -1,16 +1,16 @@
-// Module ID: 15659
-// Function ID: 15660
+// Module ID: 15661
+// Function ID: 15662
 // Name: premiumOrbsDeliveredModal
-// Dependencies: [19, 8568, 15660, 21, 5831, 15661, 2182, 11, 15663, 2]
+// Dependencies: [19, 8570, 15662, 21, 5833, 15663, 2182, 11, 15665, 2]
 // Exports: anchorOrbsPurchaseStart, openOrbsModalIfDelivered
 
-// Module 15659 (premiumOrbsDeliveredModal)
+// Module 15661 (premiumOrbsDeliveredModal)
 import Fragment from "Fragment" /* 21 */;
-import VirtualCurrencyConstants from "VirtualCurrencyConstants" /* 15660 */;
-import NitroOrbsDeliveredModalDefault from "NitroOrbsDeliveredModal" /* 15661 */;
-import PremiumOrbsDeliveredModalExperimentDefault from "PremiumOrbsDeliveredModalExperiment" /* 15663 */;
+import VirtualCurrencyConstants from "VirtualCurrencyConstants" /* 15662 */;
+import NitroOrbsDeliveredModalDefault from "NitroOrbsDeliveredModal" /* 15663 */;
+import PremiumOrbsDeliveredModalExperimentDefault from "PremiumOrbsDeliveredModalExperiment" /* 15665 */;
 import react from "react" /* 19 */;
-import EntitlementStore from "EntitlementStore" /* 8568 */;
+import EntitlementStore from "EntitlementStore" /* 8570 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -83,7 +83,7 @@ export function openOrbsModalIfDelivered() {
                 },
           isDismissable: false
         };
-        const tmp2Result = tmp2(5831);
+        const tmp2Result = tmp2(5833);
         tmp2Result.openLazy(obj2);
       }
     }

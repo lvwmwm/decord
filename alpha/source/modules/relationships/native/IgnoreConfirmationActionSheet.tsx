@@ -1,9 +1,9 @@
-// Module ID: 12188
-// Function ID: 12189
+// Module ID: 12190
+// Function ID: 12191
 // Name: IgnoreConfirmationActionSheet
-// Dependencies: [32, 19, 17, 5248, 1392, 8193, 12184, 1071, 21, 5396, 575, 12186, 1114, 6138, 7111, 7020, 1189, 1637, 7832, 7859, 504, 1259, 8033, 7816, 7159, 7148, 5923, 6019, 12187, 5832, 12185, 2128, 1267, 5937, 8192, 2198, 6111, 2]
+// Dependencies: [32, 19, 17, 5250, 1392, 8195, 12186, 1071, 21, 5398, 575, 12188, 1114, 6140, 7113, 7022, 1189, 1637, 7834, 7861, 504, 1259, 8035, 7818, 7161, 7150, 5925, 6021, 12189, 5834, 12187, 2128, 1267, 5939, 8194, 2198, 6113, 2]
 
-// Module 12188 (IgnoreConfirmationActionSheet)
+// Module 12190 (IgnoreConfirmationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1114 */;
@@ -11,23 +11,23 @@ import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6138 */;
-import TableRow2 from "TableRow" /* 7020 */;
-import TableRowGroup2 from "TableRowGroup" /* 7111 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
-import UserActionCreators from "UserActionCreators" /* 8033 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8192 */;
-import RelationshipConstants from "RelationshipConstants" /* 8193 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 12186 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6140 */;
+import TableRow2 from "TableRow" /* 7022 */;
+import TableRowGroup2 from "TableRowGroup" /* 7113 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import UserActionCreators from "UserActionCreators" /* 8035 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8194 */;
+import RelationshipConstants from "RelationshipConstants" /* 8195 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12188 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12184 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12186 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -177,8 +177,8 @@ const memoResult = react.memo(function IgnoreConfirmationActionSheet(userId) {
   [tmp3, c5] = tmp2;
   const bottom = channelId(1637)().bottom;
   items = [];
-  const tmp6 = channelId(7832);
-  items[0] = channelId(7859).IGNORE_CONFIRMATION_ACTION_SHEET;
+  const tmp6 = channelId(7834);
+  items[0] = channelId(7861).IGNORE_CONFIRMATION_ACTION_SHEET;
   const analyticsLocations = tmp6(items).analyticsLocations;
   let obj = userId(504);
   const items1 = [UserStore];
@@ -210,35 +210,35 @@ const memoResult = react.memo(function IgnoreConfirmationActionSheet(userId) {
       obj.track(constants2.USER_REMEDIATION_ACTION, obj2);
     }
     let obj3 = { value: analyticsLocations, children: closure_13(BottomSheet, obj4) };
-    const AnalyticsLocationProvider = tmp7(7832).AnalyticsLocationProvider;
+    const AnalyticsLocationProvider = tmp7(7834).AnalyticsLocationProvider;
     obj4 = { onDismiss: handleClose, scrollable: true, startHeight: sum1 + channelId(575).space.PX_24, bodyStyles: obj5, children: closure_14(BottomSheetScrollView, obj8) };
-    BottomSheet = tmp7(7816).BottomSheet;
+    BottomSheet = tmp7(7818).BottomSheet;
     const sum = closure_10 + bottom;
     sum1 = sum + tmp4(575).space.PX_24;
     obj5 = { paddingBottom: channelId(575).space.PX_16 + bottom };
     const merged = Object.assign(tmp.container);
     const obj6 = { style: tmp.header, children: items7 };
     const obj7 = { style: tmp.avatarContainer, children: items6 };
-    BottomSheetScrollView = tmp7(7159).BottomSheetScrollView;
+    BottomSheetScrollView = tmp7(7161).BottomSheetScrollView;
     const Avatar = tmp7(1189).Avatar;
     obj8 = { children: items8 };
     const obj9 = { guildId: stateFromStores1, user: stateFromStores, animate: false, size: userId(1189).AvatarSizes.XLARGE, style: tmp.avatar };
     items6 = [closure_13(Avatar, obj9), ];
     const obj10 = { style: tmp.avatarIconContainer, children: closure_13(Icon, obj11) };
-    obj11 = { size: userId(1189).Icon.Sizes.MEDIUM, source: channelId(7148) };
+    obj11 = { size: userId(1189).Icon.Sizes.MEDIUM, source: channelId(7150) };
     Icon = tmp7(1189).Icon;
     items6[1] = closure_13(c5, obj10);
     items7 = [closure_14(c5, obj7), , ];
     const obj12 = { style: tmp.title, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: format(prop, obj13) };
-    const Text = tmp7(5923).Text;
+    const Text = tmp7(5925).Text;
     const intl = tmp7(1114).intl;
     format = intl.format;
     obj13 = { username: tmp4Result.getName(stateFromStores1, channelId, stateFromStores) };
     prop = tmp7(1114).t["WrQD/Y"];
-    tmp4Result = channelId(6019);
+    tmp4Result = channelId(6021);
     items7[1] = closure_13(Text, obj12);
     const obj14 = { style: tmp.subTitle, variant: "heading-sm/medium", color: "text-default", accessibilityRole: "header", children: intl2.string(userId(1114).t.JKL1u1) };
-    const Text2 = tmp7(5923).Text;
+    const Text2 = tmp7(5925).Text;
     intl2 = tmp7(1114).intl;
     items7[2] = closure_13(Text2, obj14);
     items8 = [closure_14(c5, obj6), , , ];
@@ -246,7 +246,7 @@ const memoResult = react.memo(function IgnoreConfirmationActionSheet(userId) {
     items8[1] = closure_13(c5, obj15);
     const obj16 = { style: tmp.otherOptions, children: closure_13(TableRowGroup, obj17) };
     obj17 = { title: intl3.string(userId(1114).t["1v01gh"]), hasIcons: true, children: closure_13(TableRow, obj18) };
-    TableRowGroup = tmp7(7111).TableRowGroup;
+    TableRowGroup = tmp7(7113).TableRowGroup;
     intl3 = tmp7(1114).intl;
     obj18 = {
       icon: closure_13(Icon2, obj19),
@@ -260,18 +260,18 @@ const memoResult = react.memo(function IgnoreConfirmationActionSheet(userId) {
           obj.track(unpackModuleId.USER_REMEDIATION_ACTION, obj2);
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           ActionSheetActionCreatorsDefault;
-          const tmp3 = asyncRequire(12185, dependencyMap.paths);
+          const tmp3 = asyncRequire(12187, dependencyMap.paths);
           const obj3 = { userId, channelId, onBlock: dependencyMap, onIgnore: _slicedToArray, onSuccess: react, impressionName: discord_common_AnalyticsUtils.ImpressionNames.BLOCK_USER_CONFIRMATION };
           openLazy(tmp3, React4, obj3, "replaceTopSheet");
         },
       arrow: true
     };
-    TableRow = tmp7(7020).TableRow;
-    obj19 = { size: userId(1189).Icon.Sizes.MEDIUM, source: channelId(12187), color: tmp.destructiveIcon.color };
+    TableRow = tmp7(7022).TableRow;
+    obj19 = { size: userId(1189).Icon.Sizes.MEDIUM, source: channelId(12189), color: tmp.destructiveIcon.color };
     Icon2 = tmp7(1189).Icon;
     intl4 = tmp7(1114).intl;
     obj20 = { variant: "body-xs/medium", color: "text-feedback-critical", children: intl5.string(userId(1114).t.NTnf1T) };
-    Text3 = tmp7(5923).Text;
+    Text3 = tmp7(5925).Text;
     intl5 = tmp7(1114).intl;
     intl6 = tmp7(1114).intl;
     items8[2] = closure_13(c5, obj16);
@@ -299,12 +299,12 @@ const memoResult = react.memo(function IgnoreConfirmationActionSheet(userId) {
       disabled: tmp3,
       loading: tmp3
     };
-    const Button = tmp7(5937).Button;
+    const Button = tmp7(5939).Button;
     intl7 = tmp7(1114).intl;
     items9 = [closure_13(Button, obj22), ];
     const obj23 = { onPress: handleClose, style: obj24, variant: "body-sm/normal", color: "text-default", children: intl8.format(userId(1114).t.iX9qtL, obj25) };
     obj24 = { textAlign: "center", marginTop: channelId(575).space.PX_12, paddingBottom: channelId(575).space.PX_4 };
-    const Text4 = tmp7(5923).Text;
+    const Text4 = tmp7(5925).Text;
     intl8 = tmp7(1114).intl;
     obj25 = {
       articleLink: function handleHelpCenter() {

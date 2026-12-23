@@ -1,9 +1,9 @@
-// Module ID: 8105
-// Function ID: 8106
+// Module ID: 8107
+// Function ID: 8108
 // Name: TwoWayLinkType
 // Dependencies: [2]
 
-// Module 8105 (TwoWayLinkType)
+// Module 8107 (TwoWayLinkType)
 import size from "module_2" /* 2 */;
 
 const obj = { ALL: new Set(["desktop", "device_code", "mobile", "web"]) };

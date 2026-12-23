@@ -1,25 +1,25 @@
-// Module ID: 17161
-// Function ID: 17162
+// Module ID: 17163
+// Function ID: 17164
 // Name: UserProfileEditFormTabs
-// Dependencies: [32, 19, 17, 10640, 8977, 7884, 21, 5396, 575, 17160, 9072, 15389, 8025, 15393, 1662, 1114, 17081, 17083, 15382, 16354, 17085, 2]
+// Dependencies: [32, 19, 17, 10642, 8979, 7886, 21, 5398, 575, 17162, 9074, 15391, 8027, 15395, 1662, 1114, 17083, 17085, 15384, 16356, 17087, 2]
 
-// Module 17161 (UserProfileEditFormTabs)
+// Module 17163 (UserProfileEditFormTabs)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import Constants from "Constants" /* 7884 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8025 */;
-import Constants2 from "Constants" /* 8977 */;
-import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 15382 */;
-import UserProfileWidgetsEmptyStateDefault from "UserProfileWidgetsEmptyState" /* 16354 */;
-import UserProfileWidgetEditingHeaderDefault from "UserProfileWidgetEditingHeader" /* 17081 */;
-import UserProfileClipsWidgetNoticeDefault from "UserProfileClipsWidgetNotice" /* 17083 */;
-import reactDefault from "react" /* 17160 */;
+import Constants from "Constants" /* 7886 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8027 */;
+import Constants2 from "Constants" /* 8979 */;
+import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 15384 */;
+import UserProfileWidgetsEmptyStateDefault from "UserProfileWidgetsEmptyState" /* 16356 */;
+import UserProfileWidgetEditingHeaderDefault from "UserProfileWidgetEditingHeader" /* 17083 */;
+import UserProfileClipsWidgetNoticeDefault from "UserProfileClipsWidgetNotice" /* 17085 */;
+import reactDefault from "react" /* 17162 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10640 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10642 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -29,7 +29,7 @@ let c9;
 let metroImportAll;
 let obj2;
 let tmp;
-const UserProfileClipsWidgetNotice = tmp(17083);
+const UserProfileClipsWidgetNotice = tmp(17085);
 function MainPage() {
   const tmp = closure_11();
   const obj = { style: tmp.page, children: react.useContext(reactDefault) };
@@ -71,7 +71,7 @@ const memoResult = react.memo(function UserProfileEditFormTabs(userId) {
   let tmp = closure_11();
   dependencyMap = tmp;
   const tmp3 = dependencyMap;
-  let tmp4 = containerBackground(9072)();
+  let tmp4 = containerBackground(9074)();
   _slicedToArray = tmp4;
   let num = 0;
   if (initialTab === UserProfileSections.WIDGETS) {
@@ -79,11 +79,11 @@ const memoResult = react.memo(function UserProfileEditFormTabs(userId) {
   }
   let obj = first;
   [first, tmp7] = first.useState(num);
-  arr = tmp2(15389)(userId);
+  arr = tmp2(15391)(userId);
   closure_6 = tmp8;
   let items = [arr];
   const memo = first.useMemo(() => arr.filter(UserProfileGameWidgetTypes.isGameWidget), items);
-  let obj2 = userId(15393);
+  let obj2 = userId(15395);
   const fetchSuggestedGames = obj2.useFetchSuggestedGames(true, memo);
   let items1 = [first];
   const layoutEffect = first.useLayoutEffect(() => {
@@ -161,7 +161,7 @@ const memoResult = react.memo(function UserProfileEditFormTabs(userId) {
     return items;
   }, items7);
   let obj5 = { style: tmp.tabbedContainer, items: memo1, initialIndex: num, onPageChange: tmp7, hasCustomProfileTheme, scrollPosition, scrollViewRef, stickyTranslateY, onStickyTabsLayout, visiblePageRange: sharedValue };
-  return closure_8(containerBackground(17085), obj5);
+  return closure_8(containerBackground(17087), obj5);
 });
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileEditFormTabs.tsx");
 

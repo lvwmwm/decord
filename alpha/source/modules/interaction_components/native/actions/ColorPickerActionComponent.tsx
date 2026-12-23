@@ -1,19 +1,19 @@
-// Module ID: 12970
-// Function ID: 12971
+// Module ID: 12972
+// Function ID: 12973
 // Name: ColorPickerActionComponent
-// Dependencies: [19, 17, 21, 575, 1662, 5396, 8860, 38, 2126, 1089, 1114, 5949, 2027, 12971, 5923, 8271, 7104, 7033, 2]
+// Dependencies: [19, 17, 21, 575, 1662, 5398, 8862, 38, 2126, 1089, 1114, 5951, 2027, 12973, 5925, 8273, 7106, 7035, 2]
 
-// Module 12970 (ColorPickerActionComponent)
+// Module 12972 (ColorPickerActionComponent)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
-import timing_timing from "timing/timing" /* 5949 */;
-import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12971 */;
+import timing_timing from "timing/timing" /* 5951 */;
+import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12973 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -65,7 +65,7 @@ const memoResult = react.memo(function ColorPickerActionComponent(type) {
   const required = type.required;
   const iter = closure_9();
   let tmp2 = dependencyMap;
-  obj = type(8860);
+  obj = type(8862);
   const componentStateContext = obj.useComponentStateContext();
   _modDef38(null != componentStateContext, "ColorPickerActionComponent must be rendered inside a ComponentStateContext");
   let tmp5;
@@ -76,7 +76,7 @@ const memoResult = react.memo(function ColorPickerActionComponent(type) {
   }
   const componentState = useComponentState(type, tmp5);
   ({ state, executeStateUpdate: importDefault } = componentState);
-  const tmpResult = type(8860);
+  const tmpResult = type(8862);
   const tmp7 = null != tmpResult.useComponentError(type);
   const parents = componentStateContext.getParents(type);
   let first;
@@ -191,7 +191,7 @@ const memoResult = react.memo(function ColorPickerActionComponent(type) {
   }
   items4 = [closure_5(closure_4, obj7), ];
   let str2 = "text-subtle";
-  const Text = tmp(5923).Text;
+  const Text = tmp(5925).Text;
   if (null != formatted) {
     str2 = "text-default";
   }
@@ -205,14 +205,14 @@ const memoResult = react.memo(function ColorPickerActionComponent(type) {
       const obj10 = {
         size: "sm",
         variant: "tertiary",
-        icon: closure_5(type(7104).XSmallIcon, { size: "sm" }),
+        icon: closure_5(type(7106).XSmallIcon, { size: "sm" }),
         accessibilityLabel: formatToPlainStringResult1,
         onPress() {
               obj = { type, value: null };
               return importDefault(obj);
             }
       };
-      const IconButton = tmp(8271).IconButton;
+      const IconButton = tmp(8273).IconButton;
       if (null != tmp11) {
         const intl4 = tmp(1114).intl;
         const obj11 = { label: tmp11.label };
@@ -225,7 +225,7 @@ const memoResult = react.memo(function ColorPickerActionComponent(type) {
     }
   }
   items5[1] = tmp24Result2;
-  const obj12 = { accessible: false, importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, onPress: handlePress, onPressIn: handlePressIn, onPressOut: handlePressOut, children: closure_5(type(7033).TableRowArrow, {}) };
+  const obj12 = { accessible: false, importantForAccessibility: "no-hide-descendants", accessibilityElementsHidden: true, onPress: handlePress, onPressIn: handlePressIn, onPressOut: handlePressOut, children: closure_5(type(7035).TableRowArrow, {}) };
   items5[2] = closure_5(sharedValue, obj12);
   return closure_6(View, obj3);
 });

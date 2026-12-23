@@ -1,13 +1,13 @@
-// Module ID: 14871
-// Function ID: 14872
+// Module ID: 14873
+// Function ID: 14874
 // Name: isKnownNitroPremiumSound
-// Dependencies: [5591, 6908, 6911, 2]
+// Dependencies: [5593, 6910, 6913, 2]
 // Exports: default
 
-// Module 14871 (isKnownNitroPremiumSound)
-import SoundboardConstants from "SoundboardConstants" /* 6908 */;
-import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6911 */;
-import SoundboardStore from "SoundboardStore" /* 5591 */;
+// Module 14873 (isKnownNitroPremiumSound)
+import SoundboardConstants from "SoundboardConstants" /* 6910 */;
+import NitroPremiumSoundUtils from "NitroPremiumSoundUtils" /* 6913 */;
+import SoundboardStore from "SoundboardStore" /* 5593 */;
 import size from "module_2" /* 2 */;
 
 const DEFAULT_SOUND_GUILD_ID = SoundboardConstants.DEFAULT_SOUND_GUILD_ID;

@@ -1,15 +1,15 @@
-// Module ID: 11156
-// Function ID: 11157
+// Module ID: 11158
+// Function ID: 11159
 // Name: ConjureNativeCardSurface
-// Dependencies: [19, 21, 5396, 575, 7022, 2]
+// Dependencies: [19, 21, 5398, 575, 7024, 2]
 // Exports: default
 
-// Module 11156 (ConjureNativeCardSurface)
+// Module 11158 (ConjureNativeCardSurface)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Card_Card from "Card/Card" /* 7022 */;
+import Card_Card from "Card/Card" /* 7024 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

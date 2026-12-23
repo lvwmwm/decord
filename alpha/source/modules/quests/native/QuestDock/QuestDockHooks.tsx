@@ -1,35 +1,35 @@
-// Module ID: 17662
-// Function ID: 17663
+// Module ID: 17664
+// Function ID: 17665
 // Name: QuestDockHooks
-// Dependencies: [32, 19, 17663, 6269, 17665, 504, 17666, 17669, 12142, 17667, 17671, 1662, 10145, 1715, 17664, 1088, 6272, 10067, 9931, 10033, 17673, 9943, 5832, 17674, 2128, 5916, 1503, 10042, 9296, 5914, 575, 2]
+// Dependencies: [32, 19, 17665, 6271, 17667, 504, 17668, 17671, 12144, 17669, 17673, 1662, 10147, 1715, 17666, 1088, 6274, 10069, 9933, 10035, 17675, 9945, 5834, 17676, 2128, 5918, 1503, 10044, 9298, 5916, 575, 2]
 // Exports: useActionSheetPressHandlerWithFocus, useBountyPreviewImageUrl, useIsQuestDockExpanded, useQuestDockAppThemedBackgroundColor, useQuestDockDismissalReset, useQuestDockExpandHandler, useQuestDockExternalOffset, useQuestDockModeAnimatedReaction
 
-// Module 17662 (QuestDockHooks)
+// Module 17664 (QuestDockHooks)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import useToken from "useToken" /* 5914 */;
-import react_native from "react-native" /* 5916 */;
-import QuestTypes from "QuestTypes" /* 6272 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9296 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9931 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9943 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10033 */;
-import AssetUtils from "AssetUtils" /* 10042 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 12142 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17666 */;
-import useYouBarMargins from "useYouBarMargins" /* 17667 */;
-import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 17669 */;
-import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17671 */;
-import AdCreativeUtils from "AdCreativeUtils" /* 17673 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import useToken from "useToken" /* 5916 */;
+import react_native from "react-native" /* 5918 */;
+import QuestTypes from "QuestTypes" /* 6274 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9298 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9933 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9945 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10035 */;
+import AssetUtils from "AssetUtils" /* 10044 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 12144 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17668 */;
+import useYouBarMargins from "useYouBarMargins" /* 17669 */;
+import QuestDockExternalCoordinationContext from "QuestDockExternalCoordinationContext" /* 17671 */;
+import useYouBarTotalHeight from "useYouBarTotalHeight" /* 17673 */;
+import AdCreativeUtils from "AdCreativeUtils" /* 17675 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17663 */;
-import QuestConstants from "QuestConstants" /* 6269 */;
-import QuestDockConstants from "QuestDockConstants" /* 17665 */;
+import QuestDockStore from "QuestDockStore" /* 17665 */;
+import QuestConstants from "QuestConstants" /* 6271 */;
+import QuestDockConstants from "QuestDockConstants" /* 17667 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -50,8 +50,8 @@ let metroRequire;
 let tmp;
 let unpackModuleId;
 const _mod1715 = tmp(1715);
-const cheapWorkletShallowEqual = tmp(10145);
-const QuestDockUtils = tmp(17664);
+const cheapWorkletShallowEqual = tmp(10147);
+const QuestDockUtils = tmp(17666);
 function useActionSheetPressHandler(bountyCreative, stack, arg2) {
   let creative;
   _require = bountyCreative;
@@ -83,7 +83,7 @@ function useActionSheetPressHandler(bountyCreative, stack, arg2) {
     captureAdUserAction(obj);
     const obj3 = ActionSheetActionCreatorsDefault;
     const obj4 = { creative, impressionId: questImpressionId, onClose, onNavigateAway };
-    obj3.openLazy(asyncRequire(17674, dependencyMap.paths), "QuestDockContextMenuActionSheet", obj4, stack);
+    obj3.openLazy(asyncRequire(17676, dependencyMap.paths), "QuestDockContextMenuActionSheet", obj4, stack);
   }, items);
 }
 ({ DEFAULT_PORTRAIT_ASPECT_RATIO: metroRequire, QuestDockMode } = QuestConstants);

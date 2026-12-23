@@ -1,16 +1,16 @@
-// Module ID: 8912
-// Function ID: 8913
+// Module ID: 8914
+// Function ID: 8915
 // Name: CollectiblesNoneOptionTile
-// Dependencies: [19, 21, 5396, 575, 1114, 8913, 1189, 8915, 5923, 2]
+// Dependencies: [19, 21, 5398, 575, 1114, 8915, 1189, 8917, 5925, 2]
 // Exports: CollectiblesNoneOptionTile
 
-// Module 8912 (CollectiblesNoneOptionTile)
+// Module 8914 (CollectiblesNoneOptionTile)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8915 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8917 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -45,11 +45,11 @@ export function CollectiblesNoneOptionTile(isGuildProfile) {
     tmp6 = tmp2;
   }
   const obj = { size, isSelected, onSelect, name: stringResult, children: items };
-  const CollectiblesOptionTile = tmp6(8913).CollectiblesOptionTile;
+  const CollectiblesOptionTile = tmp6(8915).CollectiblesOptionTile;
   const obj2 = { source: AssetRegistryDefault, size: tmp6(1189).IconSizes.LARGE, style: tmp.icon, resizeMode: "contain" };
   const Icon = tmp6(1189).Icon;
   items = [_false(Icon, obj2), ];
   const obj3 = { variant: "body-sm/medium", color: "mobile-text-heading-primary", style: tmp.label, maxFontSizeMultiplier: 2, children: stringResult };
-  items[1] = _false(tmp6(5923).Text, obj3);
+  items[1] = _false(tmp6(5925).Text, obj3);
   return React3(CollectiblesOptionTile, obj);
 }

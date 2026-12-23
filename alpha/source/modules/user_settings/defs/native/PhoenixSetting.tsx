@@ -1,19 +1,19 @@
-// Module ID: 18383
-// Function ID: 18384
+// Module ID: 18385
+// Function ID: 18386
 // Name: PhoenixSetting
-// Dependencies: [1071, 21, 14427, 7036, 8914, 14421, 12305, 1114, 4977, 15053, 18384, 2]
+// Dependencies: [1071, 21, 14429, 7038, 8916, 14423, 12307, 1114, 4979, 15055, 18386, 2]
 
-// Module 18383 (PhoenixSetting)
+// Module 18385 (PhoenixSetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef4977 from "module_4977" /* 4977 */;
-import Badge_Badge from "Badge/Badge" /* 7036 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8914 */;
-import PhoenixEntrypoint from "PhoenixEntrypoint" /* 14421 */;
-import PhoenixSwitchEntrypointExperimentDefault from "PhoenixSwitchEntrypointExperiment" /* 14427 */;
-import FireIcon from "FireIcon" /* 15053 */;
-import SettingBuilders from "SettingBuilders" /* 12305 */;
+import _modDef4979 from "module_4979" /* 4979 */;
+import Badge_Badge from "Badge/Badge" /* 7038 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8916 */;
+import PhoenixEntrypoint from "PhoenixEntrypoint" /* 14423 */;
+import PhoenixSwitchEntrypointExperimentDefault from "PhoenixSwitchEntrypointExperiment" /* 14429 */;
+import FireIcon from "FireIcon" /* 15055 */;
+import SettingBuilders from "SettingBuilders" /* 12307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -23,7 +23,7 @@ const jsx = Fragment.jsx;
 let obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef4977["3uRAgZ"]);
+    return intl.string(_modDef4979["3uRAgZ"]);
   },
   useSearchTerms() {
     const intl = intl2.intl;

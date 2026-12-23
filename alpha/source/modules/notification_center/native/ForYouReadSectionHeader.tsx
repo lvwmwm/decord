@@ -1,17 +1,17 @@
-// Module ID: 19323
-// Function ID: 19324
+// Module ID: 19325
+// Function ID: 19326
 // Name: ForYouReadSectionHeader
-// Dependencies: [19, 17, 21, 5396, 575, 5923, 1114, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5925, 1114, 2]
 // Exports: ForYouReadSectionHeader
 
-// Module 19323 (ForYouReadSectionHeader)
+// Module 19325 (ForYouReadSectionHeader)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5923 */;
+import Text_Text from "Text/Text" /* 5925 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;

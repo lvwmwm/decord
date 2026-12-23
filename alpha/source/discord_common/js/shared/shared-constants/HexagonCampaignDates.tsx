@@ -1,9 +1,9 @@
-// Module ID: 5423
-// Function ID: 5424
+// Module ID: 5425
+// Function ID: 5426
 // Name: HexagonCampaignDates
 // Dependencies: [2]
 
-// Module 5423 (HexagonCampaignDates)
+// Module 5425 (HexagonCampaignDates)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/HexagonCampaignDates.tsx");

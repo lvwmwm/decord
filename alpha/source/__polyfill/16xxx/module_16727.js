@@ -1,24 +1,37 @@
 // Module ID: 16727
 // Function ID: 16728
-// Dependencies: [16711, 16712, 16728]
+// Dependencies: [16728, 16731, 16713, 16735, 16736, 16732]
 
 // Module 16727
-import _mod16711 from "module_16711" /* 16711 */;
-import _mod16712 from "module_16712" /* 16712 */;
+import _mod16713 from "module_16713" /* 16713 */;
 import _mod16728 from "module_16728" /* 16728 */;
+import _mod16732 from "module_16732" /* 16732 */;
+import _mod16735 from "module_16735" /* 16735 */;
+import _mod16736 from "module_16736" /* 16736 */;
+import prop from "module_16731" /* 16731 */;
 
-const prop = _mod16711["__core-js_shared__"] || _mod16712("__core-js_shared__", {});
-let versions = prop.versions;
-if (!versions) {
-  const items = [];
-  prop.versions = items;
-  versions = items;
+let tmp2;
+let closure_2 = _mod16728("wks");
+const _Symbol = _mod16713.Symbol;
+if (prop) {
+  tmp2 = _Symbol.for || _mod16713.Symbol;
+  const tmp3 = _Symbol.for || _mod16713.Symbol;
+} else {
+  tmp2 = _Symbol && _mod16713.Symbol.withoutSetter || _mod16735;
 }
-const push = versions.push;
-let str2 = "global";
-if (_mod16728) {
-  str2 = "pure";
-}
-push({ version: "3.41.0", mode: str2, copyright: "\u00A9 2014-2025 Denis Pushkarev (zloirock.ru)", license: "https://github.com/zloirock/core-js/blob/v3.41.0/LICENSE", source: "https://github.com/zloirock/core-js" });
+let closure_3 = tmp2;
 
-export default prop;
+export default (arg0) => {
+  if (!_mod16736(closure_2, arg0)) {
+    if (_mod16732) {
+      let tmp6;
+      const tmpResult = _mod16736;
+      if (tmpResult(_mod16713.Symbol, arg0)) {
+        tmp6 = tmp(16713).Symbol[arg0];
+      }
+      closure_2[arg0] = tmp6;
+    }
+    tmp6 = closure_3(`Symbol.${arg0}`);
+  }
+  return closure_2[arg0];
+};

@@ -1,11 +1,11 @@
-// Module ID: 11193
-// Function ID: 11194
+// Module ID: 11195
+// Function ID: 11196
 // Name: getOrFetchApplication
-// Dependencies: [5, 2174, 7833, 2]
+// Dependencies: [5, 2174, 7835, 2]
 // Exports: default
 
-// Module 11193 (getOrFetchApplication)
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7833 */;
+// Module 11195 (getOrFetchApplication)
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7835 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import size from "module_2" /* 2 */;

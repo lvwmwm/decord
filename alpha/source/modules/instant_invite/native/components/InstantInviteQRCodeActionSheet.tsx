@@ -1,23 +1,23 @@
-// Module ID: 10952
-// Function ID: 10953
+// Module ID: 10954
+// Function ID: 10955
 // Name: InstantInviteQRCodeActionSheet
-// Dependencies: [19, 17, 5260, 1392, 1071, 21, 575, 5396, 6871, 504, 1114, 572, 9064, 12, 6113, 7874, 7815, 10953, 10954, 5923, 2]
+// Dependencies: [19, 17, 5262, 1392, 1071, 21, 575, 5398, 6873, 504, 1114, 572, 9066, 12, 6115, 7876, 7817, 10955, 10956, 5925, 2]
 // Exports: default
 
-// Module 10952 (InstantInviteQRCodeActionSheet)
+// Module 10954 (InstantInviteQRCodeActionSheet)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
-import GuildIconDefault from "GuildIcon" /* 6871 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9064 */;
-import StackOrSideBySideDefault from "StackOrSideBySide" /* 10953 */;
-import components_native_QRCodeDefault from "components_native/QRCode" /* 10954 */;
+import GuildIconDefault from "GuildIcon" /* 6873 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9066 */;
+import StackOrSideBySideDefault from "StackOrSideBySide" /* 10955 */;
+import components_native_QRCodeDefault from "components_native/QRCode" /* 10956 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -95,7 +95,7 @@ export default function InstantInviteQRCodeActionSheet(link) {
       tmp13 = null;
       const obj8 = GuildStore;
       if (null != GuildStore.getGuild(channel2.guild_id)) {
-        const obj4 = { guild: obj8.getGuild(channel2.guild_id), size: tmp6(6871).GuildIconSizes.LARGE };
+        const obj4 = { guild: obj8.getGuild(channel2.guild_id), size: tmp6(6873).GuildIconSizes.LARGE };
         const tmp16 = GuildIconDefault;
         tmp13 = closure_9(tmp16, obj4);
       }
@@ -108,7 +108,7 @@ export default function InstantInviteQRCodeActionSheet(link) {
       const tmp6Result2 = tmp6(12);
       num2 = tmp6Result2.clamp(width - 2 * PX_8, 0, 240);
     }
-    presentFriendRequestAcceptedToast = tmp6(6113).presentFriendRequestAcceptedToast;
+    presentFriendRequestAcceptedToast = tmp6(6115).presentFriendRequestAcceptedToast;
     const items1 = [presentFriendRequestAcceptedToast];
     const effect = react.useEffect(() => {
       function handleRelationshipAdd(relationship) {
@@ -124,8 +124,8 @@ export default function InstantInviteQRCodeActionSheet(link) {
         obj.unsubscribe("RELATIONSHIP_ADD", handleRelationshipAdd);
       };
     }, items1);
-    const obj5 = { header: closure_9(tmp6(7815).BottomSheetTitleHeader, obj6), children: closure_10(tmp17Result, obj7) };
-    const ActionSheet = tmp6(7874).ActionSheet;
+    const obj5 = { header: closure_9(tmp6(7817).BottomSheetTitleHeader, obj6), children: closure_10(tmp17Result, obj7) };
+    const ActionSheet = tmp6(7876).ActionSheet;
     obj6 = { title: stringResult };
     obj7 = { style: tmp.container, children: items3 };
     const obj10 = { text: link, size: num2, style: tmp.code, accessibilityLabel: plainText };
@@ -149,7 +149,7 @@ export default function InstantInviteQRCodeActionSheet(link) {
     let tmp22Result2 = null != tmp12;
     if (tmp22Result2) {
       const obj14 = { variant: "body-md/normal", style: tmp.description, children: tmp12.visible };
-      tmp22Result2 = tmp22(tmp6(5923).Text, obj14);
+      tmp22Result2 = tmp22(tmp6(5925).Text, obj14);
     }
     items3[1] = tmp22Result2;
     return closure_9(ActionSheet, obj5);

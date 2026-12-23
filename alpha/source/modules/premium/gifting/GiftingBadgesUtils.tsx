@@ -1,15 +1,15 @@
-// Module ID: 10698
-// Function ID: 10699
+// Module ID: 10700
+// Function ID: 10701
 // Name: GiftingBadgesUtils
-// Dependencies: [19, 9093, 1392, 1114, 3029, 504, 7928, 5232, 8978, 9098, 2]
+// Dependencies: [19, 9095, 1392, 1114, 3031, 504, 7930, 5234, 8980, 9100, 2]
 // Exports: getGiftingBadgeAccessibilityLabel, getGiftingBadgeProgressPercent, getGiftingBadgeTierIconUrl, useIsEligibleToShowGiftingBadgeCoachmark
 
-// Module 10698 (GiftingBadgesUtils)
+// Module 10700 (GiftingBadgesUtils)
 import intl2 from "intl" /* 1114 */;
-import _modDef3029 from "module_3029" /* 3029 */;
-import BadgeId from "BadgeId" /* 8978 */;
-import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 9093 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9098 */;
+import _modDef3031 from "module_3031" /* 3031 */;
+import BadgeId from "BadgeId" /* 8980 */;
+import BadgeDirectoryStore2 from "BadgeDirectoryStore" /* 9095 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9100 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
@@ -30,7 +30,7 @@ export function getGiftingBadgeAccessibilityLabel(name) {
     str = "";
   }
   const intl = intl2.intl;
-  return "" + str + ", " + intl.formatToPlainString(_modDef3029.qvx9E4, { count });
+  return "" + str + ", " + intl.formatToPlainString(_modDef3031.qvx9E4, { count });
 }
 export function getGiftingBadgeProgressPercent(badgeProgress, currentTier, nextTier) {
   let num3;
@@ -89,8 +89,8 @@ export function useIsEligibleToShowGiftingBadgeCoachmark() {
     }
     return flag;
   });
-  const obj3 = stateFromStores(7928);
-  const result = obj3.useIsDismissibleContentDismissed_UNSAFE(stateFromStores(5232).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK);
+  const obj3 = stateFromStores(7930);
+  const result = obj3.useIsDismissibleContentDismissed_UNSAFE(stateFromStores(5234).DismissibleContent.NEW_GIFTING_BADGES_COACHMARK);
   const items1 = [BadgeDirectoryStore];
   let tmp4 = !result;
   const obj4 = stateFromStores(504);

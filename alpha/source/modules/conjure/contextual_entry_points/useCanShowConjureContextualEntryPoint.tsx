@@ -1,11 +1,11 @@
-// Module ID: 16201
-// Function ID: 16202
+// Module ID: 16203
+// Function ID: 16204
 // Name: useCanShowConjureContextualEntryPoint
-// Dependencies: [5788, 2]
+// Dependencies: [5790, 2]
 // Exports: default
 
-// Module 16201 (useCanShowConjureContextualEntryPoint)
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5788 */;
+// Module 16203 (useCanShowConjureContextualEntryPoint)
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5790 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/contextual_entry_points/useCanShowConjureContextualEntryPoint.tsx");

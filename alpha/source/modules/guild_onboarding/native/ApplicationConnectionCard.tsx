@@ -1,15 +1,15 @@
-// Module ID: 7831
-// Function ID: 7832
+// Module ID: 7833
+// Function ID: 7834
 // Name: ApplicationConnectionCard
-// Dependencies: [19, 2174, 1071, 21, 504, 7832, 7833, 1114, 7835, 7842, 1259, 5783, 7847, 2]
+// Dependencies: [19, 2174, 1071, 21, 504, 7834, 7835, 1114, 7837, 7844, 1259, 5785, 7849, 2]
 // Exports: default
 
-// Module 7831 (ApplicationConnectionCard)
+// Module 7833 (ApplicationConnectionCard)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5783 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7833 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7835 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import size from "module_2" /* 2 */;

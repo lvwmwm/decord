@@ -8,7 +8,7 @@
 import _mod1675 from "module_1675" /* 1675 */;
 import _mod1941 from "module_1941" /* 1941 */;
 
-let logger, property;
+let property;
 
 let obj = { fps: 60 };
 function getStylesFromObject(jestInlineStyle) {
@@ -391,7 +391,7 @@ if (!_mod1675.IS_JEST) {
 }
 
 export const withReanimatedTimer = (fn) => {
-  logger = _mod1675.logger;
+  const logger = _mod1675.logger;
   logger.warn("This method is deprecated, you should define your own before and after test hooks to enable jest.useFakeTimers(). Check out the documentation for details on testing");
   const fakeTimers = globalThis.jest.useFakeTimers();
   fn();
@@ -403,13 +403,13 @@ export const advanceAnimationByTime = () => {
   if (arg0 === undefined) {
     tmp = closure_8;
   }
-  logger = _mod1675.logger;
+  const logger = _mod1675.logger;
   logger.warn("This method is deprecated, use jest.advanceTimersByTime directly");
   globalThis.jest.advanceTimersByTime(tmp);
   globalThis.jest.runOnlyPendingTimers();
 };
 export const advanceAnimationByFrame = (arg0) => {
-  logger = _mod1675.logger;
+  const logger = _mod1675.logger;
   logger.warn("This method is deprecated, use jest.advanceTimersByTime directly");
   globalThis.jest.advanceTimersByTime(arg0 * closure_8);
   globalThis.jest.runOnlyPendingTimers();

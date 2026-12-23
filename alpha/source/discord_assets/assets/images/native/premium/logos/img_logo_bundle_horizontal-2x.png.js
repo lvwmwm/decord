@@ -1,8 +1,8 @@
-// Module ID: 10380
-// Function ID: 10381
+// Module ID: 10382
+// Function ID: 10383
 // Dependencies: [2]
 
-// Module 10380
+// Module 10382
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/logos/img_logo_bundle_horizontal-2x.png.js");

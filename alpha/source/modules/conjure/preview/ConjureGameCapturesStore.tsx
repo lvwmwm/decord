@@ -1,9 +1,9 @@
-// Module ID: 15540
-// Function ID: 15541
+// Module ID: 15542
+// Function ID: 15543
 // Name: ConjureGameCapturesStore
 // Dependencies: [504, 572, 2]
 
-// Module 15540 (ConjureGameCapturesStore)
+// Module 15542 (ConjureGameCapturesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

@@ -1,9 +1,9 @@
-// Module ID: 9443
-// Function ID: 9444
+// Module ID: 9445
+// Function ID: 9446
 // Name: GuildSettingsStore
-// Dependencies: [5261, 9412, 5251, 5266, 8162, 1411, 5260, 1392, 1071, 9444, 8730, 11, 9445, 1289, 572, 9446, 5269, 9447, 2178, 9448, 504, 12, 510, 2]
+// Dependencies: [5263, 9414, 5253, 5268, 8164, 1411, 5262, 1392, 1071, 9446, 8732, 11, 9447, 1289, 572, 9448, 5271, 9449, 2178, 9450, 504, 12, 510, 2]
 
-// Module 9443 (GuildSettingsStore)
+// Module 9445 (GuildSettingsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -11,25 +11,25 @@ import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _modDef2178 from "module_2178" /* 2178 */;
-import ChannelRecord from "ChannelRecord" /* 5251 */;
-import PlainRecord from "PlainRecord" /* 5261 */;
-import GuildRecord from "GuildRecord" /* 5266 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5269 */;
-import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9444 */;
-import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9445 */;
-import GuildSettingsVanityURLActionCreators from "GuildSettingsVanityURLActionCreators" /* 9446 */;
-import getDefaultGuildSettingsSection from "getDefaultGuildSettingsSection" /* 9447 */;
-import GuildSettingsFetchActionCreators from "GuildSettingsFetchActionCreators" /* 9448 */;
-import GuildProfileStore from "GuildProfileStore" /* 9412 */;
-import InviteRecord from "InviteRecord" /* 8162 */;
+import ChannelRecord from "ChannelRecord" /* 5253 */;
+import PlainRecord from "PlainRecord" /* 5263 */;
+import GuildRecord from "GuildRecord" /* 5268 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
+import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9446 */;
+import GuildSettingsServerTagUtils from "GuildSettingsServerTagUtils" /* 9447 */;
+import GuildSettingsVanityURLActionCreators from "GuildSettingsVanityURLActionCreators" /* 9448 */;
+import getDefaultGuildSettingsSection from "getDefaultGuildSettingsSection" /* 9449 */;
+import GuildSettingsFetchActionCreators from "GuildSettingsFetchActionCreators" /* 9450 */;
+import GuildProfileStore from "GuildProfileStore" /* 9414 */;
+import InviteRecord from "InviteRecord" /* 8164 */;
 import UserRecord from "UserRecord" /* 1411 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
-import PublicGuildsConstants from "PublicGuildsConstants" /* 8730 */;
+import PublicGuildsConstants from "PublicGuildsConstants" /* 8732 */;
 import size from "module_2" /* 2 */;
 
-let c11, c12, closure_56, closure_9, defaultGuildSettingsSection, map;
+let c11, c12, c53, closure_57, closure_9, defaultGuildSettingsSection, map;
 
 let closure_23;
 let closure_24;
@@ -46,23 +46,24 @@ function handleFormInit(sectionParams) {
   }
   guild = GuildStore.getGuild(guildId);
   if (null == guild) {
-    c35 = false;
+    c36 = false;
     CLOSED = FormStates.CLOSED;
     guild = null;
-    let c39 = false;
+    let c40 = false;
     enabled = false;
     channelId = null;
     settings = null;
     code = null;
-    let c48 = 0;
-    let c55 = null;
+    let c49 = 0;
+    let c56 = null;
     obj = null;
-    let c59 = null;
+    let c60 = null;
     defaultGuildSettingsSection = null;
     let c4 = null;
+    c35 = null;
     let c5 = null;
     NONE = MFALevels.NONE;
-    closure_46 = {};
+    closure_47 = {};
     c11 = undefined;
   } else {
     profile = GuildProfileStore.getProfile(guildId);
@@ -70,13 +71,14 @@ function handleFormInit(sectionParams) {
     settings = guildSpaceSettings;
     CLOSED = FormStates.OPEN;
     errors = {};
-    c38 = null;
+    c39 = null;
     const obj6 = SnowflakeUtilsDefault;
     roleId = obj6.castGuildIdAsEveryoneGuildRoleId(guildId);
     NONE = guild.mfaLevel;
     obj = obj2;
     c12 = null;
-    closure_46 = {};
+    closure_47 = {};
+    c35 = null;
     if (section === constants.TAG) {
       obj = GuildSettingsServerTagUtils;
       if (!obj.canUseMobileServerTagSettings(guildId)) {
@@ -144,7 +146,7 @@ function handleIntegrationsUpdate(type) {
 function handleProfileUpdateStart(arg0) {
   if (null != guild) {
     if (guild.id === tmp) {
-      c38 = null;
+      c39 = null;
     }
   }
   return false;
@@ -152,7 +154,7 @@ function handleProfileUpdateStart(arg0) {
 function handleProfileApiUpdateFailure(arg0) {
   if (null != guild) {
     if (guild.id === tmp) {
-      c38 = tmp2;
+      c39 = tmp2;
     }
   }
   return false;
@@ -169,21 +171,22 @@ let closure_31 = ["name", "description", "icon", "splash", "banner", "homeHeader
 let closure_32 = ["brandColorPrimary", "description", "icon", "name", "traits", "visibility", "gameApplicationIds", "customBanner", "tag", "badge", "badgeColorPrimary", "badgeColorSecondary"];
 let set = new Set(["icon", "splash", "banner", "discoverySplash", "homeHeader"]);
 let closure_34 = { icon: "iconOriginalMd5", banner: "bannerOriginalMd5", splash: "splashOriginalMd5", discoverySplash: "discoverySplashOriginalMd5" };
-let c35 = false;
+let c35 = null;
+let c36 = false;
 let CLOSED = FormStates.CLOSED;
 let errors = {};
-let c38 = null;
-let c39 = false;
+let c39 = null;
+let c40 = false;
 let enabled = false;
 let channelId = null;
 let settings = null;
-let closure_46 = {};
+let closure_47 = {};
 let code = null;
-let c48 = 0;
+const vanityURLUses = 0;
 let NONE = MFALevels.NONE;
 let _location = null;
 let obj = { primaryCategoryId: DEFAULT_DISCOVERY_CATEGORY_ID, secondaryCategoryIds: [], keywords: [], emojiDiscoverabilityEnabled: true, partnerActionedTimestamp: null, partnerApplicationTimestamp: null, isPublished: false, automaticPages: false, reasonsToJoin: [], socialLinks: [], about: "" };
-let c52 = false;
+const isGuildMetadataLoaded = false;
 let obj2 = obj;
 let bans = null;
 const bansVersion = 0;
@@ -199,7 +202,7 @@ class GuildSettingsStore extends Store {
     return obj;
   }
   widgetHasChanges() {
-    let tmp = false !== c39;
+    let tmp = false !== c40;
     if (tmp) {
       tmp = enabled !== enabled || channelId !== channelId;
       const tmp4 = enabled !== enabled || channelId !== channelId;
@@ -239,10 +242,13 @@ class GuildSettingsStore extends Store {
     return widgetHasChangesResult;
   }
   isOpen() {
-    return c35;
+    return c36;
   }
   getSavedRouteState() {
     return c11;
+  }
+  getReturnToOptions() {
+    return c35;
   }
   getSection() {
     return defaultGuildSettingsSection;
@@ -265,7 +271,7 @@ class GuildSettingsStore extends Store {
     return guild;
   }
   getPendingOriginalMd5s() {
-    return closure_46;
+    return closure_47;
   }
   getGuildProfile() {
     return obj;
@@ -280,7 +286,7 @@ class GuildSettingsStore extends Store {
     return CLOSED === FormStates.SUBMITTING;
   }
   isGuildMetadataLoaded() {
-    return c52;
+    return c53;
   }
   getErrors() {
     return errors;
@@ -293,7 +299,7 @@ class GuildSettingsStore extends Store {
     return tmp;
   }
   getProfileError() {
-    return c38;
+    return c39;
   }
   getSelectedRoleId() {
     return roleId;
@@ -302,7 +308,7 @@ class GuildSettingsStore extends Store {
     return c12;
   }
   getBans() {
-    const items = [c55, bansVersion];
+    const items = [c56, bansVersion];
     return items;
   }
   getProps() {
@@ -315,27 +321,28 @@ GuildSettingsStore.displayName = "GuildSettingsStore";
 obj2 = {
   GUILD_SETTINGS_INIT: handleFormInit,
   GUILD_SETTINGS_OPEN: function handleFormOpen(arg0) {
-    c35 = true;
+    c36 = true;
     handleFormInit(arg0);
   },
   GUILD_SETTINGS_CLOSE: function handleFormClose() {
-    c35 = false;
+    c36 = false;
     CLOSED = FormStates.CLOSED;
     let closure_7 = null;
     guild = null;
-    let c39 = false;
+    let c40 = false;
     enabled = false;
     channelId = null;
     settings = null;
     code = null;
-    let c48 = 0;
-    let c55 = null;
-    let c59 = null;
+    let c49 = 0;
+    let c56 = null;
+    let c60 = null;
     defaultGuildSettingsSection = null;
     let c4 = null;
+    c35 = null;
     let c5 = null;
     NONE = MFALevels.NONE;
-    closure_46 = {};
+    closure_47 = {};
     c11 = undefined;
   },
   GUILD_SETTINGS_UPDATE: function handleUpdate(arg0) {
@@ -372,9 +379,9 @@ obj2 = {
           let tmp4 = item10007;
           let tmp5 = arg0[closure_34[tmp2]];
           if (null != tmp5) {
-            closure_46[tmp2] = tmp6;
+            closure_47[tmp2] = tmp6;
           } else {
-            delete closure_46[item10007];
+            delete closure_47[item10007];
           }
         }
         continue;
@@ -405,7 +412,7 @@ obj2 = {
   },
   GUILD_SETTINGS_CANCEL_CHANGES: function handleCancelChanges(guildId) {
     errors = {};
-    closure_46 = {};
+    closure_47 = {};
     guild = GuildStore.getGuild(guildId.guildId);
     if (null != guild) {
       let closure_7 = guild;
@@ -421,7 +428,7 @@ obj2 = {
   },
   GUILD_SETTINGS_SUBMIT_SUCCESS: function handleSubmitSuccess(guild) {
     CLOSED = FormStates.OPEN;
-    closure_46 = {};
+    closure_47 = {};
     const tmp = null != guild.guild && null != guild && guild.id === guild.guild.id;
     if (tmp) {
       obj = GuildRecordUtils;
@@ -443,10 +450,16 @@ obj2 = {
   },
   GUILD_SETTINGS_SET_SECTION: function handleSetSection(section) {
     let c4;
+    let options;
     if (null == guild) {
       return false;
     } else {
-      ({ section: defaultGuildSettingsSection, subsection: c4 } = section);
+      ({ section: defaultGuildSettingsSection, subsection: c4, options } = section);
+      const tmp27 = defaultGuildSettingsSection;
+      if (options == null) {
+        options = null;
+      }
+      c35 = options;
       if (defaultGuildSettingsSection !== constants.INSTANT_INVITES) {
         if (defaultGuildSettingsSection !== constants.INVITES) {
           if (defaultGuildSettingsSection !== constants.INTEGRATIONS) {
@@ -473,16 +486,16 @@ obj2 = {
             }
           }
           roleId = null;
-          if (tmp25 !== section.section) {
-            let tmp12 = null != guild && CLOSED === FormStates.OPEN;
-            if (tmp12) {
+          if (tmp27 !== section.section) {
+            let tmp14 = null != guild && CLOSED === FormStates.OPEN;
+            if (tmp14) {
               if ("GUILD_INTEGRATIONS_UPDATE" !== section.type || section.guildId === guild.id) {
                 const obj3 = GuildSettingsFetchActionCreators;
                 const guildIntegrationsApplications = obj3.fetchGuildIntegrationsApplications(guild.id);
               }
-              tmp12 = tmp13;
+              tmp14 = tmp15;
             }
-            return tmp12;
+            return tmp14;
           }
         }
       }
@@ -497,6 +510,13 @@ obj2 = {
       });
     }
   },
+  GUILD_SETTINGS_CLEAR_RETURN_TO: function handleClearReturnTo() {
+    if (null == c35) {
+      return false;
+    } else {
+      c35 = null;
+    }
+  },
   GUILD_SETTINGS_SET_SEARCH_QUERY: function handleSetSearchQuery(searchQuery) {
     searchQuery = searchQuery.searchQuery;
   },
@@ -504,33 +524,33 @@ obj2 = {
     bans = bans.bans;
     const reduce = bans.reduce;
     map = new Map();
-    let c55 = reduce((set, user) => {
+    let c56 = reduce((set, user) => {
       const tmp = null != user.user && null != user.user.id;
       if (tmp) {
         const result = set.set(user.user.id, user);
       }
       return set;
     }, map);
-    closure_56 = closure_56 + 1;
+    closure_57 = closure_57 + 1;
   },
   GUILD_SETTINGS_LOADED_BANS_BATCH: function handleLoadedBansBatch(arg0) {
     ({ bans, guildId } = arg0);
-    let tmp = guildId === guildId && null != c55;
+    let tmp = guildId === guildId && null != c56;
     if (!tmp) {
       const _Map = Map;
       const self = this;
       const self2 = this;
-      c55 = new Map();
+      c56 = new Map();
       map = new Map();
     }
-    c55 = bans.reduce((set, user) => {
+    c56 = bans.reduce((set, user) => {
       const tmp = null != user.user && null != user.user.id;
       if (tmp) {
         const result = set.set(user.user.id, user);
       }
       return set;
-    }, c55);
-    closure_56 = closure_56 + 1;
+    }, c56);
+    closure_57 = closure_57 + 1;
   },
   GUILD_SETTINGS_LOADED_INVITES: function handleLoadedInvites(invites) {
     invites = invites.invites;
@@ -540,7 +560,7 @@ obj2 = {
     }, {});
   },
   GUILD_SETTINGS_SET_WIDGET: function handleSetEmbed(enabled) {
-    let c39 = true;
+    let c40 = true;
     enabled = enabled.enabled;
     channelId = enabled.channelId;
   },
@@ -598,7 +618,7 @@ obj2 = {
       if (null != guild && guild.id === tmp) {
         obj = { user, reason: null };
         const result = bans.set(user.id, obj);
-        closure_56 = +closure_56 + 1;
+        closure_57 = +closure_57 + 1;
       }
       tmp2 = tmp4;
     }
@@ -609,7 +629,7 @@ obj2 = {
     if (tmp3) {
       if (null != guild && guild.id === tmp2) {
         bans.delete(tmp.id);
-        closure_56 = +closure_56 + 1;
+        closure_57 = +closure_57 + 1;
       }
       tmp3 = tmp5;
     }
@@ -749,22 +769,23 @@ obj2 = {
   GUILD_DELETE: function handleGuildDelete(guild) {
     if (null != guild) {
       if (guild.id === guild.guild.id) {
-        c35 = false;
+        c36 = false;
         CLOSED = FormStates.CLOSED;
         guild = null;
-        let c39 = false;
+        let c40 = false;
         enabled = false;
         channelId = null;
         settings = null;
         code = null;
-        let c48 = 0;
-        let c55 = null;
-        let c59 = null;
+        let c49 = 0;
+        let c56 = null;
+        let c60 = null;
         defaultGuildSettingsSection = null;
         let c4 = null;
+        c35 = null;
         let c5 = null;
         NONE = MFALevels.NONE;
-        closure_46 = {};
+        closure_47 = {};
         c11 = undefined;
       }
     }
@@ -824,7 +845,7 @@ obj2 = {
           id3 = guild.id;
         }
         if (id2 === id3) {
-          c38 = null;
+          c39 = null;
         }
       }
       tmp2 = tmp11;
@@ -868,7 +889,7 @@ obj2 = {
         }
         if (guildId === id2) {
           profile = GuildProfileStore.getProfile(guildId);
-          c38 = null;
+          c39 = null;
         }
       }
       tmp2 = tmp11;
@@ -892,8 +913,8 @@ obj2 = {
     metadata = metadata.metadata;
     const tmp2 = null != guild && tmp === guild.id;
     if (tmp2) {
-      if (false === c52) {
-        c52 = true;
+      if (false === c53) {
+        c53 = true;
       }
       let primaryCategoryId = metadata.primaryCategoryId;
       if (primaryCategoryId == null) {

@@ -1,22 +1,22 @@
-// Module ID: 9442
-// Function ID: 9443
+// Module ID: 9444
+// Function ID: 9445
 // Name: GuildSettingsActionCreators
-// Dependencies: [5, 5302, 5329, 502, 5309, 5260, 9443, 1071, 3, 572, 1289, 8201, 9449, 6777, 7520, 5770, 1267, 5404, 1114, 1100, 6828, 2]
+// Dependencies: [5, 5304, 5331, 502, 5311, 5262, 9445, 1071, 3, 572, 1289, 8203, 9451, 6779, 7522, 5772, 1267, 5406, 1114, 1100, 6830, 2]
 
-// Module 9442 (GuildSettingsActionCreators)
+// Module 9444 (GuildSettingsActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5770 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8201 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5772 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8203 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import ImpersonateStore from "ImpersonateStore" /* 5302 */;
-import LurkingStore from "LurkingStore" /* 5329 */;
+import ImpersonateStore from "ImpersonateStore" /* 5304 */;
+import LurkingStore from "LurkingStore" /* 5331 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9443 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9445 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -112,7 +112,7 @@ let obj = {
     const obj2 = { type: "GUILD_SETTINGS_SAVE_ROUTE_STACK", state };
     obj.dispatch(obj2);
   },
-  setSection(arg0, arg1) {
+  setSection(arg0, arg1, options) {
     const guildId = GuildSettingsStore.getGuildId();
     if (null != guildId) {
       const guild = GuildStore.getGuild(guildId);
@@ -137,10 +137,14 @@ let obj = {
         tmp5 = SAFETY_DM_AND_SPAM_PROTECTION;
         tmp6 = SAFETY;
       }
-      const obj2 = { type: "GUILD_SETTINGS_SET_SECTION", section: tmp6, subsection: tmp5 };
+      const obj2 = { type: "GUILD_SETTINGS_SET_SECTION", section: tmp6, subsection: tmp5, options };
       obj = DispatcherDefault;
       obj.dispatch(obj2);
     }
+  },
+  clearReturnTo() {
+    obj = DispatcherDefault;
+    obj.dispatch({ type: "GUILD_SETTINGS_CLEAR_RETURN_TO" });
   },
   setSearchQuery(searchQuery) {
     obj = DispatcherDefault;
@@ -251,6 +255,7 @@ let obj = {
     let features;
     let homeHeader;
     let icon;
+    let logger;
     let moderatorReportingEnabled;
     let name;
     let obj9;
@@ -290,7 +295,7 @@ let obj = {
     const obj5 = obj(572);
     obj5.dispatch({ type: "GUILD_SETTINGS_SUBMIT" });
     const pendingOriginalMd5s = GuildSettingsStore.getPendingOriginalMd5s();
-    const obj6 = obj(6777);
+    const obj6 = obj(6779);
     const obj7 = { [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_ICON]: pendingOriginalMd5s.icon, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_BANNER]: pendingOriginalMd5s.banner, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_INVITE_SPLASH]: pendingOriginalMd5s.splash, [closure_0(closure_2[14]).SafetyScannedUploadSurface.GUILD_DISCOVERY_SPLASH]: pendingOriginalMd5s.discoverySplash };
     const headersForMd5 = obj6.buildHeadersForMd5(obj7);
     const HTTP = require("HTTPUtils").HTTP;

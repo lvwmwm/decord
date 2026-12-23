@@ -1,23 +1,23 @@
-// Module ID: 11285
-// Function ID: 11286
+// Module ID: 11287
+// Function ID: 11288
 // Name: ConjureNativeMarkdownTable
-// Dependencies: [32, 19, 17, 21, 5396, 575, 11284, 5923, 11170, 7874, 7815, 1114, 4497, 5832, 8271, 11286, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 11286, 5925, 11172, 7876, 7817, 1114, 4499, 5834, 8273, 11288, 2]
 // Exports: default
 
-// Module 11285 (ConjureNativeMarkdownTable)
+// Module 11287 (ConjureNativeMarkdownTable)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5832 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7815 */;
-import ActionSheet2 from "ActionSheet" /* 7874 */;
-import conjureMarkdownTables from "conjureMarkdownTables" /* 11284 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7817 */;
+import ActionSheet2 from "ActionSheet" /* 7876 */;
+import conjureMarkdownTables from "conjureMarkdownTables" /* 11286 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -32,7 +32,7 @@ let obj4;
 let obj5;
 let rect;
 let tmp5;
-const conjureMarkup = tmp5(11170);
+const conjureMarkup = tmp5(11172);
 function NativeTableGrid(table) {
   let headers;
   let items1;
@@ -142,7 +142,7 @@ function ExpandedTableSheet(table) {
   const tmp = closure_10();
   const obj = { header: metroImportDefault(BottomSheetTitleHeader, obj2), children: metroImportDefault(metroRequire, obj3) };
   const ActionSheet = ActionSheet2.ActionSheet;
-  obj2 = { title: intl.string(_modDef4497.l4EE7R) };
+  obj2 = { title: intl.string(_modDef4499.l4EE7R) };
   BottomSheetTitleHeader = BottomSheetTitleHeader2.BottomSheetTitleHeader;
   intl = intl2.intl;
   obj3 = { style: tmp.sheetContent, children: metroImportDefault(metroRequire, obj4) };
@@ -209,8 +209,8 @@ export default function ConjureNativeMarkdownTable(table) {
     tmp11Result = null;
     if (tmp5 > tmp3 + 2) {
       const obj3 = { style: tmp.expandAction, children: closure_7(IconButton, obj4) };
-      obj4 = { icon: closure_7(table(11286).MaximizeIcon, { size: "xs" }), size: "sm", variant: "secondary-overlay", onPress: callback2, accessibilityLabel: intl.string(_modDef4497.y0gNwM) };
-      IconButton = table(8271).IconButton;
+      obj4 = { icon: closure_7(table(11288).MaximizeIcon, { size: "xs" }), size: "sm", variant: "secondary-overlay", onPress: callback2, accessibilityLabel: intl.string(_modDef4499.y0gNwM) };
+      IconButton = table(8273).IconButton;
       intl = table(1114).intl;
       tmp11Result = tmp11(tmp10, obj3);
     }

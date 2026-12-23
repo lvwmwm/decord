@@ -1,12 +1,12 @@
-// Module ID: 13100
-// Function ID: 13101
+// Module ID: 13102
+// Function ID: 13103
 // Name: onTapCheckpointCard
-// Dependencies: [5, 5248, 6708, 13101, 13108, 2]
+// Dependencies: [5, 5250, 6710, 13103, 13110, 2]
 // Exports: onTapCheckpointCard
 
-// Module 13100 (onTapCheckpointCard)
+// Module 13102 (onTapCheckpointCard)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 
 let obj = function _onTapCheckpointCard() {

@@ -1,18 +1,18 @@
-// Module ID: 18104
-// Function ID: 18105
+// Module ID: 18106
+// Function ID: 18107
 // Name: NotificationPermissionSettingsHeader
-// Dependencies: [19, 17, 1071, 13831, 21, 5396, 575, 13832, 1259, 7022, 11347, 5923, 1114, 5937, 2]
+// Dependencies: [19, 17, 1071, 13833, 21, 5398, 575, 13834, 1259, 7024, 11349, 5925, 1114, 5939, 2]
 // Exports: default
 
-// Module 18104 (NotificationPermissionSettingsHeader)
+// Module 18106 (NotificationPermissionSettingsHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13831 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13833 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -56,7 +56,7 @@ export default function NotificationPermissionSettingsHeader() {
   let obj4;
   let obj6;
   let tmp = closure_13();
-  let obj = canSeePushNotificationNudge(13832);
+  let obj = canSeePushNotificationNudge(13834);
   canSeePushNotificationNudge = obj.useCanSeePushNotificationNudge();
   const items = [canSeePushNotificationNudge];
   const effect = react.useEffect(() => {
@@ -73,21 +73,21 @@ export default function NotificationPermissionSettingsHeader() {
     obj3 = { border: "none", shadow: "none", children: closure_12(View, obj4) };
     obj4 = { style: tmp.cardContent, children: items1 };
     const obj5 = { style: tmp.iconCircle, children: closure_11(BellSlashIcon, obj6) };
-    Card = tmp2(7022).Card;
+    Card = tmp2(7024).Card;
     obj6 = { size: "md", color: nativeDefault.colors.ICON_STRONG };
-    BellSlashIcon = tmp2(11347).BellSlashIcon;
+    BellSlashIcon = tmp2(11349).BellSlashIcon;
     items1 = [closure_11(View, obj5), , , ];
     const obj7 = { variant: "heading-lg/semibold", color: "text-default", children: intl.string(canSeePushNotificationNudge(1114).t.MUwOvc) };
-    const Text = tmp2(5923).Text;
+    const Text = tmp2(5925).Text;
     intl = tmp2(1114).intl;
     items1[1] = closure_11(Text, obj7);
     const obj8 = { variant: "body-sm/medium", style: tmp.body, color: "text-muted", children: intl2.string(canSeePushNotificationNudge(1114).t.G4uKoe) };
-    const Text2 = tmp2(5923).Text;
+    const Text2 = tmp2(5925).Text;
     intl2 = tmp2(1114).intl;
     items1[2] = closure_11(Text2, obj8);
     const obj9 = { style: { alignSelf: "stretch" }, children: closure_11(Button, obj10) };
     obj10 = { variant: "primary", text: intl3.string(canSeePushNotificationNudge(1114).t["5xWOXv"]), onPress: tmp6 };
-    Button = tmp2(5937).Button;
+    Button = tmp2(5939).Button;
     intl3 = tmp2(1114).intl;
     items1[3] = closure_11(View, obj9);
     tmp7 = closure_11(View, obj2);

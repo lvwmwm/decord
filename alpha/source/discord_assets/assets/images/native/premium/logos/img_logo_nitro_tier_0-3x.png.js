@@ -1,8 +1,8 @@
-// Module ID: 10402
-// Function ID: 10403
+// Module ID: 10404
+// Function ID: 10405
 // Dependencies: [2]
 
-// Module 10402
+// Module 10404
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/logos/img_logo_nitro_tier_0-3x.png.js");

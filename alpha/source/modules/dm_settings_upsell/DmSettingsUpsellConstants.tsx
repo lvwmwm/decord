@@ -1,9 +1,9 @@
-// Module ID: 20707
-// Function ID: 20708
+// Module ID: 20710
+// Function ID: 20711
 // Name: DmSettingsUpsellConstants
 // Dependencies: [2]
 
-// Module 20707 (DmSettingsUpsellConstants)
+// Module 20710 (DmSettingsUpsellConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/dm_settings_upsell/DmSettingsUpsellConstants.tsx");

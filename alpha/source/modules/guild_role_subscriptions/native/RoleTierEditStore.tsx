@@ -1,14 +1,14 @@
-// Module ID: 21288
-// Function ID: 21289
+// Module ID: 21291
+// Function ID: 21292
 // Name: RoleTierEditStore
-// Dependencies: [32, 5, 1266, 1261, 7910, 5312, 5932, 17819, 2]
+// Dependencies: [32, 5, 1266, 1261, 7912, 5314, 5934, 17821, 2]
 // Exports: resetImperatively, useCurrentTierEditScene, useGroupCoverState, useGroupDescriptionState, useGroupIsFullGateState, usePriceTiersAvailableInGuild, useResetTierEditState
 
-// Module 21288 (RoleTierEditStore)
+// Module 21291 (RoleTierEditStore)
 import react_native from "react-native" /* 1266 */;
-import _slicedToArray2 from "_slicedToArray" /* 5312 */;
-import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7910 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17819 */;
+import _slicedToArray2 from "_slicedToArray" /* 5314 */;
+import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7912 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17821 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_1261 from "module_1261" /* 1261 */;
@@ -28,7 +28,7 @@ function usePriceTiers(guildId) {
     return items;
   }, require("_slicedToArray").shallow);
   let closure_2 = tmp3;
-  tiers(5932)(() => {
+  tiers(5934)(() => {
     let tmp2 = null == first;
     const tmp = guildId;
     if (tmp2) {

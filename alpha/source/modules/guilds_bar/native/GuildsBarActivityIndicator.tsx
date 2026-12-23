@@ -1,29 +1,29 @@
-// Module ID: 19118
-// Function ID: 19119
+// Module ID: 19120
+// Function ID: 19121
 // Name: GuildsBarActivityIndicator
-// Dependencies: [19, 21, 5396, 575, 5914, 6874, 1189, 9469, 9467, 6985, 8437, 9781, 19119, 11398, 19120, 6989, 19121, 6994, 6923, 19117, 2]
+// Dependencies: [19, 21, 5398, 575, 5916, 6876, 1189, 9471, 9469, 6987, 8439, 9783, 19121, 11400, 19122, 6991, 19123, 6996, 6925, 19119, 2]
 // Exports: useActivityIndicatorState
 
-// Module 19118 (GuildsBarActivityIndicator)
+// Module 19120 (GuildsBarActivityIndicator)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useToken from "useToken" /* 5914 */;
-import NativeViewDefault from "NativeView" /* 6874 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6923 */;
-import StageIcon from "StageIcon" /* 6985 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 6989 */;
-import AppsIcon from "AppsIcon" /* 6994 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8437 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 9467 */;
-import CalendarIcon from "CalendarIcon" /* 9469 */;
-import ScreenIcon from "ScreenIcon" /* 9781 */;
-import VideoIcon from "VideoIcon" /* 11398 */;
-import useGuildsBarGuildMediaStateDefault from "useGuildsBarGuildMediaState" /* 19117 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 19119 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 19120 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 19121 */;
+import useToken from "useToken" /* 5916 */;
+import NativeViewDefault from "NativeView" /* 6876 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6925 */;
+import StageIcon from "StageIcon" /* 6987 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6991 */;
+import AppsIcon from "AppsIcon" /* 6996 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8439 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 9469 */;
+import CalendarIcon from "CalendarIcon" /* 9471 */;
+import ScreenIcon from "ScreenIcon" /* 9783 */;
+import VideoIcon from "VideoIcon" /* 11400 */;
+import useGuildsBarGuildMediaStateDefault from "useGuildsBarGuildMediaState" /* 19119 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 19121 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 19122 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 19123 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;

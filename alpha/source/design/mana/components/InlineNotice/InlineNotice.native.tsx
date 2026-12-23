@@ -1,23 +1,23 @@
-// Module ID: 8268
-// Function ID: 8269
+// Module ID: 8270
+// Function ID: 8271
 // Name: InlineNotice
-// Dependencies: [19, 17, 21, 7137, 575, 2340, 8269, 6136, 7848, 5924, 5396, 5923, 5944, 1114, 5432, 1363, 5405, 5937, 8271, 7104, 2]
+// Dependencies: [19, 17, 21, 7139, 575, 2340, 8271, 6138, 7850, 5926, 5398, 5925, 5946, 1114, 5434, 1363, 5407, 5939, 8273, 7106, 2]
 // Exports: InlineNotice
 
-// Module 8268 (InlineNotice)
+// Module 8270 (InlineNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import _modDef2340 from "module_2340" /* 2340 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import TextVariants from "TextVariants" /* 5924 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6136 */;
-import CircleErrorIcon from "CircleErrorIcon" /* 7137 */;
-import CircleCheckIcon from "CircleCheckIcon" /* 7848 */;
-import WarningIcon from "WarningIcon" /* 8269 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import TextVariants from "TextVariants" /* 5926 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
+import CircleErrorIcon from "CircleErrorIcon" /* 7139 */;
+import CircleCheckIcon from "CircleCheckIcon" /* 7850 */;
+import WarningIcon from "WarningIcon" /* 8271 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -31,7 +31,7 @@ let obj5;
 let obj7;
 let obj8;
 let tmp;
-const AccessibilityAnnouncer2 = tmp(5405);
+const AccessibilityAnnouncer2 = tmp(5407);
 function NoticeMessageList(color) {
   let closure_2;
   let items;
@@ -43,7 +43,7 @@ function NoticeMessageList(color) {
   const tmp = closure_10();
   dependencyMap = tmp;
   obj = { style: tmp.stack, children: items1 };
-  items1 = [closure_5(variant(5923).Text, { variant, color, children: intro }), ];
+  items1 = [closure_5(variant(5925).Text, { variant, color, children: intro }), ];
   let obj2 = {
     accessibilityRole: "list",
     style: tmp.stack,

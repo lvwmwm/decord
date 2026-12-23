@@ -1,26 +1,26 @@
-// Module ID: 19029
-// Function ID: 19030
+// Module ID: 19031
+// Function ID: 19032
 // Name: DiscoverConnectionCard
-// Dependencies: [19, 17, 21, 5396, 575, 1383, 7641, 5914, 19030, 6128, 1114, 2773, 5950, 671, 6119, 1419, 19031, 5923, 5937, 9705, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 1383, 7643, 5916, 19032, 6130, 1114, 2773, 5952, 671, 6121, 1419, 19033, 5925, 5939, 9707, 2]
 // Exports: default
 
-// Module 19029 (DiscoverConnectionCard)
+// Module 19031 (DiscoverConnectionCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import intl5 from "intl" /* 1114 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import _modDef2773 from "module_2773" /* 2773 */;
-import useToken from "useToken" /* 5914 */;
-import LinearGradientDefault from "LinearGradient" /* 5950 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import LinkIcon2 from "LinkIcon" /* 6128 */;
-import PlatformsDefault from "Platforms" /* 7641 */;
-import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 19030 */;
-import AssetRegistry from "AssetRegistry" /* 19031 */;
+import useToken from "useToken" /* 5916 */;
+import LinearGradientDefault from "LinearGradient" /* 5952 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import LinkIcon2 from "LinkIcon" /* 6130 */;
+import PlatformsDefault from "Platforms" /* 7643 */;
+import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 19032 */;
+import AssetRegistry from "AssetRegistry" /* 19033 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -166,19 +166,19 @@ export default function DiscoverConnectionCard(onPress) {
   const obj21 = { style: tmp.content, children: items9 };
   const obj22 = { style: tmp.copy, children: items8 };
   const obj23 = { variant: "body-md/medium", color: "text-default", children: intl2.string(_modDef2773["8mRFUA"]) };
-  const Text = tmp6(5923).Text;
+  const Text = tmp6(5925).Text;
   intl2 = tmp6(1114).intl;
   items8 = [React3(Text, obj23), ];
   const obj24 = { variant: "body-sm/normal", color: "text-subtle", children: intl3.string(_modDef2773["Y3JHC/"]) };
-  const Text2 = tmp6(5923).Text;
+  const Text2 = tmp6(5925).Text;
   intl3 = tmp6(1114).intl;
   items8[1] = React3(Text2, obj24);
   items9 = [hasOwnProperty(_false, obj22), ];
   const obj25 = { size: "sm", variant: "secondary", grow: true, text: intl4.string(_modDef2773.sbvN6F), icon: React3(ExperimentalGameControllerLinkIcon, obj26), onPress };
-  const Button = tmp6(5937).Button;
+  const Button = tmp6(5939).Button;
   intl4 = tmp6(1114).intl;
   obj26 = { size: "sm", color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT };
-  ExperimentalGameControllerLinkIcon = tmp6(9705).ExperimentalGameControllerLinkIcon;
+  ExperimentalGameControllerLinkIcon = tmp6(9707).ExperimentalGameControllerLinkIcon;
   items9[1] = React3(Button, obj25);
   items7[1] = hasOwnProperty(_false, obj21);
   items[1] = React3(_false, obj9);

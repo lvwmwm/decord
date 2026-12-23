@@ -1,14 +1,14 @@
-// Module ID: 6843
-// Function ID: 6844
+// Module ID: 6845
+// Function ID: 6846
 // Name: WindowStore
-// Dependencies: [38, 504, 6844, 572, 1259, 2128, 2]
+// Dependencies: [38, 504, 6846, 572, 1259, 2128, 2]
 
-// Module 6843 (WindowStore)
+// Module 6845 (WindowStore)
 import _modDef38 from "module_38" /* 38 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import WindowIdUtils from "WindowIdUtils" /* 6844 */;
+import WindowIdUtils from "WindowIdUtils" /* 6846 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3 = null;

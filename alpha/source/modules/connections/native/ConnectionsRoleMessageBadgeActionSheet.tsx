@@ -1,40 +1,40 @@
-// Module ID: 12892
-// Function ID: 12893
+// Module ID: 12894
+// Function ID: 12895
 // Name: ConnectionsRoleMessageBadgeActionSheet
-// Dependencies: [32, 19, 17, 1411, 502, 5309, 5303, 5260, 12893, 7857, 1071, 21, 5396, 575, 1114, 7856, 7043, 5923, 6212, 12, 5914, 7641, 12455, 9492, 1189, 1419, 5403, 38, 7832, 7859, 504, 1259, 5783, 6798, 7816, 7880, 5937, 5832, 12459, 5975, 2]
+// Dependencies: [32, 19, 17, 1411, 502, 5311, 5305, 5262, 12895, 7859, 1071, 21, 5398, 575, 1114, 7858, 7045, 5925, 6214, 12, 5916, 7643, 12457, 9494, 1189, 1419, 5405, 38, 7834, 7861, 504, 1259, 5785, 6800, 7818, 7882, 5939, 5834, 12461, 5977, 2]
 // Exports: default
 
-// Module 12892 (ConnectionsRoleMessageBadgeActionSheet)
+// Module 12894 (ConnectionsRoleMessageBadgeActionSheet)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
-import shared from "shared" /* 5403 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5783 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
-import useThemeDefault from "useTheme" /* 6212 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6798 */;
-import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 7043 */;
-import PlatformsDefault from "Platforms" /* 7641 */;
-import ConnectionsUtils from "ConnectionsUtils" /* 7856 */;
-import Constants2 from "Constants" /* 7857 */;
-import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12459 */;
+import shared from "shared" /* 5405 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
+import useThemeDefault from "useTheme" /* 6214 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
+import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 7045 */;
+import PlatformsDefault from "Platforms" /* 7643 */;
+import ConnectionsUtils from "ConnectionsUtils" /* 7858 */;
+import Constants2 from "Constants" /* 7859 */;
+import GuildRoleConnectionsModalActionCreators from "GuildRoleConnectionsModalActionCreators" /* 12461 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import GuildRoleStore from "GuildRoleStore" /* 5303 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import GuildRoleConnectionEligibilityStore from "GuildRoleConnectionEligibilityStore" /* 12893 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import GuildRoleStore from "GuildRoleStore" /* 5305 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import GuildRoleConnectionEligibilityStore from "GuildRoleConnectionEligibilityStore" /* 12895 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -119,7 +119,7 @@ class PopoutChecks {
     let c3 = groupByResult;
     const keys = Object.keys(groupByResult);
     let closure_4 = keys.length - 1;
-    let obj2 = guildId(5914);
+    let obj2 = guildId(5916);
     const roleColor = obj2.useToken(nativeDefault.unsafe_rawColors.GREEN_330);
     let obj3 = {
       children: keys.map(function(item, index) {
@@ -158,10 +158,10 @@ class PopoutChecks {
         }
         if (includes(str)) {
           const obj2 = { style: closure_1.botTag, guildId, roleColor, size: 16 };
-          tmp10 = authStore3(tmp2(12455), obj2);
+          tmp10 = authStore3(tmp2(12457), obj2);
         } else if (null != tmp7) {
           const obj3 = { style: closure_1.botTag, verified: false };
-          tmp10 = authStore3(tmp2(9492), obj3);
+          tmp10 = authStore3(tmp2(9494), obj3);
         }
         const items = [closure_1.popoutChecksGroup, ];
         let prop = null;
@@ -184,13 +184,13 @@ class PopoutChecks {
         items1 = [tmp22Result, , , ];
         let tmp25 = null;
         if (null != tmp7) {
-          const obj7 = { style: closure_1.popoutCheckGroupPlatformIcon, user: tmp7, size: native.AvatarSizes.XSMALL, guildId: "Array" };
+          const obj7 = { style: closure_1.popoutCheckGroupPlatformIcon, user: tmp7, size: native.AvatarSizes.XSMALL, guildId: "t" };
           const Avatar = tmp9(1189).Avatar;
           tmp25 = authStore3(Avatar, obj7);
         }
         items1[1] = tmp25;
         let name;
-        const Text = tmp9(5923).Text;
+        const Text = tmp9(5925).Text;
         const tmp27 = authStore3;
         if (value != null) {
           name = value.name;

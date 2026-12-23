@@ -1,11 +1,11 @@
-// Module ID: 11305
-// Function ID: 11306
+// Module ID: 11307
+// Function ID: 11308
 // Name: useConjureDatabaseLastBackups
-// Dependencies: [32, 5, 19, 11266, 11272, 2]
+// Dependencies: [32, 5, 19, 11268, 11274, 2]
 // Exports: default
 
-// Module 11305 (useConjureDatabaseLastBackups)
-import conjureHistoryRequests from "conjureHistoryRequests" /* 11272 */;
+// Module 11307 (useConjureDatabaseLastBackups)
+import conjureHistoryRequests from "conjureHistoryRequests" /* 11274 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;

@@ -1,22 +1,22 @@
-// Module ID: 20686
-// Function ID: 20687
+// Module ID: 20689
+// Function ID: 20690
 // Name: ChannelResyncManager
-// Dependencies: [5, 502, 5248, 6262, 5260, 5978, 1071, 5254, 3, 1088, 7783, 1259, 572, 10007, 1410, 2]
+// Dependencies: [5, 502, 5250, 6264, 5262, 5980, 1071, 5256, 3, 1088, 7785, 1259, 572, 10009, 1410, 2]
 
-// Module 20686 (ChannelResyncManager)
+// Module 20689 (ChannelResyncManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import ChannelConstants from "ChannelConstants" /* 5254 */;
-import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 10007 */;
+import ChannelConstants from "ChannelConstants" /* 5256 */;
+import GuildsRequiringChannelSyncDefault from "GuildsRequiringChannelSync" /* 10009 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6262 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5978 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6264 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c3, c4, closure_18, mutableGuildChannelsForGuild, set, socket;
@@ -205,6 +205,7 @@ let obj = function _scheduleGuildResyncs() {
                 const _Math2 = Math;
                 let _setTimeout = setTimeout;
                 closure_2_15[id] = setTimeout(() => {
+                  let logger;
                   delete closure_2_15[id];
                   let str;
                   if (closure_2_14[id] != null) {

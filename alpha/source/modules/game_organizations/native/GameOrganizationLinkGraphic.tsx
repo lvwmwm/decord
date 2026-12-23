@@ -1,16 +1,16 @@
-// Module ID: 12817
-// Function ID: 12818
+// Module ID: 12819
+// Function ID: 12820
 // Name: GameOrganizationLinkGraphic
-// Dependencies: [19, 17, 21, 5396, 575, 5922, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5924, 2]
 // Exports: default
 
-// Module 12817 (GameOrganizationLinkGraphic)
+// Module 12819 (GameOrganizationLinkGraphic)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5922 */;
+import Stack_Stack from "Stack/Stack" /* 5924 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;

@@ -1,10 +1,10 @@
-// Module ID: 5147
-// Function ID: 5148
-// Dependencies: [1118, 5148, 1154, 2]
+// Module ID: 5149
+// Function ID: 5150
+// Dependencies: [1118, 5150, 1154, 2]
 
-// Module 5147
+// Module 5149
 import AssetJsonUtils from "AssetJsonUtils" /* 1118 */;
-import AssetRegistry from "AssetRegistry" /* 5148 */;
+import AssetRegistry from "AssetRegistry" /* 5150 */;
 import module_1154_mod from "module_1154" /* 1154 */;
 import size from "module_2" /* 2 */;
 

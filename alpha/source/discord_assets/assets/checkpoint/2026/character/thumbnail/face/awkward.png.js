@@ -1,8 +1,8 @@
-// Module ID: 6615
-// Function ID: 6616
+// Module ID: 6617
+// Function ID: 6618
 // Dependencies: [2]
 
-// Module 6615
+// Module 6617
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/thumbnail/face/awkward.png.js");

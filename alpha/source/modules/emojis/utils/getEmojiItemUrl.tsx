@@ -1,10 +1,10 @@
-// Module ID: 11570
-// Function ID: 11571
+// Module ID: 11572
+// Function ID: 11573
 // Name: getEmojiItemUrl
 // Dependencies: [1419, 2]
 // Exports: default
 
-// Module 11570 (getEmojiItemUrl)
+// Module 11572 (getEmojiItemUrl)
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import size from "module_2" /* 2 */;
 

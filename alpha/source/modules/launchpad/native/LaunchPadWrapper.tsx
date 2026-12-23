@@ -1,21 +1,21 @@
-// Module ID: 20346
-// Function ID: 20347
+// Module ID: 20349
+// Function ID: 20350
 // Name: LaunchPadWrapper
-// Dependencies: [32, 19, 17, 12301, 1071, 21, 5396, 575, 14986, 1109, 5541, 20347, 9109, 1259, 20348, 5834, 5917, 6873, 1662, 20349, 5903, 1114, 5874, 20351, 2]
+// Dependencies: [32, 19, 17, 12303, 1071, 21, 5398, 575, 14988, 1109, 5543, 20350, 9111, 1259, 20351, 5836, 5919, 6875, 1662, 20352, 5905, 1114, 5876, 20354, 2]
 // Exports: default
 
-// Module 20346 (LaunchPadWrapper)
+// Module 20349 (LaunchPadWrapper)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import HapticUtils from "HapticUtils" /* 5834 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 12301 */;
-import LaunchPadPullTabCache from "LaunchPadPullTabCache" /* 20348 */;
+import HapticUtils from "HapticUtils" /* 5836 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 12303 */;
+import LaunchPadPullTabCache from "LaunchPadPullTabCache" /* 20351 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -110,7 +110,7 @@ export default function LaunchPadWrapper(launchPadType) {
         const tmp5 = closure_3;
         if (tmp5) {
           const tmp2Result = HapticUtils;
-          const result1 = tmp2Result.triggerHapticFeedback(tmp2(5834).HapticFeedbackTypes.IMPACT_LIGHT);
+          const result1 = tmp2Result.triggerHapticFeedback(tmp2(5836).HapticFeedbackTypes.IMPACT_LIGHT);
         }
       }
     }

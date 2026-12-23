@@ -1,9 +1,9 @@
-// Module ID: 6722
-// Function ID: 6723
+// Module ID: 6724
+// Function ID: 6725
 // Name: flow/Client
 // Dependencies: [2, 1198]
 
-// Module 6722 (flow/Client)
+// Module 6724 (flow/Client)
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import size from "module_2" /* 2 */;
 

@@ -24,7 +24,7 @@ import _classCallCheck from "_classCallCheck" /* 41 */;
 import _createClass from "_createClass" /* 42 */;
 
 const require = globalThis.__r;
-let _numProcessing, _require, closure_3, closure_4, dependencyMap, errors, set;
+let _numProcessing, _require, closure_3, closure_4, dependencyMap, set;
 
 let tmp2;
 const CONSOLE_LEVELS = tmp2(688);
@@ -32,7 +32,7 @@ const _mod739 = tmp2(739);
 const DEFAULT_TRANSPORT_BUFFER_SIZE = tmp2(742);
 const _INTERNAL_captureLog = tmp2(744);
 const _INTERNAL_captureMetric = tmp2(749);
-const f83226 = (item) => {
+const f83245 = (item) => {
   if (Array.isArray(item)) {
     let num4;
     const first = item[0];
@@ -91,7 +91,7 @@ function estimateMetricSizeInBytes(name) {
     c0 = 0;
     const _Object = Object;
     const values = Object.values(attributes);
-    const item = values.forEach(f83226);
+    const item = values.forEach(f83245);
     num3 = c0;
   }
   return num + 8 + num3;
@@ -109,7 +109,7 @@ function estimateLogSizeInBytes(message) {
     closure_0 = 0;
     const _Object = Object;
     const values = Object.values(attributes);
-    const item = values.forEach(f83226);
+    const item = values.forEach(f83245);
     num3 = closure_0;
   }
   return num + num3;
@@ -126,12 +126,12 @@ class Client {
   constructor(_options) {
     let envelopeEndpointWithUrlEncodedAuth;
     let recordDroppedEvent;
-    const f83223 = () => {
+    const f83242 = () => {
       sum = 0;
       clearTimeout(closure_3);
       c5 = false;
     };
-    const f83224 = (arg0) => {
+    const f83243 = (arg0) => {
       sum = sum + closure_1(arg0);
       if (sum >= 800000) {
         closure_2(self);
@@ -146,7 +146,7 @@ class Client {
         }
       }
     };
-    const f83225 = () => {
+    const f83244 = () => {
       closure_2(self);
     };
     const self = this;
@@ -208,9 +208,9 @@ class Client {
       let c3;
       c4 = 0;
       c5 = false;
-      self.on("flushLogs", f83223);
-      self.on("afterCaptureLog", f83224);
-      self.on("flush", f83225);
+      self.on("flushLogs", f83242);
+      self.on("afterCaptureLog", f83243);
+      self.on("flush", f83244);
     }
     let flag2 = self._options.enableMetrics;
     if (flag2 == null) {
@@ -230,9 +230,9 @@ class Client {
       closure_3 = undefined;
       let sum = 0;
       c5 = false;
-      self.on("flushMetrics", f83223);
-      self.on("afterCaptureMetric", f83224);
-      self.on("flush", f83225);
+      self.on("flushMetrics", f83242);
+      self.on("afterCaptureMetric", f83243);
+      self.on("flush", f83244);
     }
   }
 }
@@ -729,6 +729,7 @@ items[21] = {
 items[22] = {
   key: "_updateSessionFromEvent",
   value: function _updateSessionFromEvent(session, level) {
+    let errors;
     let flag = "fatal" === level.level;
     const exception = level.exception;
     let values;

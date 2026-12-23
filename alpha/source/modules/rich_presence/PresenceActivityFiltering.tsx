@@ -1,10 +1,10 @@
-// Module ID: 15556
-// Function ID: 15557
+// Module ID: 15558
+// Function ID: 15559
 // Name: PresenceActivityFiltering
 // Dependencies: [2174, 2126, 2]
 // Exports: doesGameHaveRichPresence
 
-// Module 15556 (PresenceActivityFiltering)
+// Module 15558 (PresenceActivityFiltering)
 import Server from "Server" /* 2126 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import size from "module_2" /* 2 */;

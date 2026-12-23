@@ -1,15 +1,15 @@
-// Module ID: 7838
-// Function ID: 7839
+// Module ID: 7840
+// Function ID: 7841
 // Name: useGetOrFetchApplications
-// Dependencies: [19, 2174, 1071, 558, 7833, 12, 1258, 504, 2]
+// Dependencies: [19, 2174, 1071, 558, 7835, 12, 1258, 504, 2]
 // Exports: default, useGetOrFetchApplication
 
-// Module 7838 (useGetOrFetchApplications)
+// Module 7840 (useGetOrFetchApplications)
 import _modDef12 from "module_12" /* 12 */;
 import shallowEqual from "shallowEqual" /* 558 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7833 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7835 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import size from "module_2" /* 2 */;

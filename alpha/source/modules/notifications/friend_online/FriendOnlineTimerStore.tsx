@@ -1,9 +1,9 @@
-// Module ID: 21366
-// Function ID: 21367
+// Module ID: 21369
+// Function ID: 21370
 // Name: FriendOnlineTimerStore
 // Dependencies: [1088, 504, 572, 2]
 
-// Module 21366 (FriendOnlineTimerStore)
+// Module 21369 (FriendOnlineTimerStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;

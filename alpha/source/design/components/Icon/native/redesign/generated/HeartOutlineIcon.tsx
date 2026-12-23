@@ -1,14 +1,14 @@
-// Module ID: 8971
-// Function ID: 8972
+// Module ID: 8973
+// Function ID: 8974
 // Name: HeartOutlineIcon
-// Dependencies: [19, 21, 575, 6118, 8972, 2]
+// Dependencies: [19, 21, 575, 6120, 8974, 2]
 // Exports: HeartOutlineIcon
 
-// Module 8971 (HeartOutlineIcon)
+// Module 8973 (HeartOutlineIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6118 */;
-import AssetRegistry from "AssetRegistry" /* 8972 */;
+import BaseIconImage2 from "BaseIconImage" /* 6120 */;
+import AssetRegistry from "AssetRegistry" /* 8974 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 9845
-// Function ID: 9846
+// Module ID: 9847
+// Function ID: 9848
 // Name: gift_customization_banner
-// Dependencies: [32, 1199, 9842, 9836, 9832, 2]
+// Dependencies: [32, 1199, 9844, 9838, 9834, 2]
 
-// Module 9845 (gift_customization_banner)
+// Module 9847 (gift_customization_banner)
 import _mod1199 from "module_1199" /* 1199 */;
-import localized_string from "localized_string" /* 9832 */;
-import theme_aware_asset from "theme_aware_asset" /* 9836 */;
-import gradient2 from "gradient" /* 9842 */;
+import localized_string from "localized_string" /* 9834 */;
+import theme_aware_asset from "theme_aware_asset" /* 9838 */;
+import gradient2 from "gradient" /* 9844 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

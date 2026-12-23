@@ -1,17 +1,17 @@
-// Module ID: 15292
-// Function ID: 15293
+// Module ID: 15294
+// Function ID: 15295
 // Name: EditCollectiblesPickerList
-// Dependencies: [32, 19, 17, 21, 5396, 15288, 5923, 12, 7790, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 15290, 5925, 12, 7792, 2]
 // Exports: EditCollectiblesPickerList
 
-// Module 15292 (EditCollectiblesPickerList)
-import Text_Text from "Text/Text" /* 5923 */;
-import useCollectibleListLayout from "useCollectibleListLayout" /* 15288 */;
+// Module 15294 (EditCollectiblesPickerList)
+import Text_Text from "Text/Text" /* 5925 */;
+import useCollectibleListLayout from "useCollectibleListLayout" /* 15290 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

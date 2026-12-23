@@ -1,31 +1,31 @@
-// Module ID: 15741
-// Function ID: 15742
+// Module ID: 15743
+// Function ID: 15744
 // Name: InterestGuildRecommendations
-// Dependencies: [32, 19, 17, 5250, 1071, 21, 7048, 5396, 575, 5923, 1114, 15742, 5914, 1419, 7029, 2773, 5832, 15743, 9029, 6871, 5922, 9585, 5269, 7885, 15746, 504, 15748, 15749, 1259, 7054, 7788, 9280, 15747, 1662, 15750, 5937, 2]
+// Dependencies: [32, 19, 17, 5252, 1071, 21, 7050, 5398, 575, 5925, 1114, 15744, 5916, 1419, 7031, 2773, 5834, 15745, 9031, 6873, 5924, 9587, 5271, 7887, 15748, 504, 15750, 15751, 1259, 7056, 7790, 9282, 15749, 1662, 15752, 5939, 2]
 // Exports: default
 
-// Module 15741 (InterestGuildRecommendations)
+// Module 15743 (InterestGuildRecommendations)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import _modDef2773 from "module_2773" /* 2773 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import GuildIconDefault from "GuildIcon" /* 6871 */;
-import ClipViewDefault from "ClipView" /* 9029 */;
-import GuildBadgeV2Default from "GuildBadgeV2" /* 9585 */;
-import InterestGhostDefault from "InterestGhost" /* 15742 */;
-import InterestGuildProfileSheetDefault from "InterestGuildProfileSheet" /* 15743 */;
-import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 15746 */;
-import InterestGuildActions from "InterestGuildActions" /* 15747 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import GuildIconDefault from "GuildIcon" /* 6873 */;
+import ClipViewDefault from "ClipView" /* 9031 */;
+import GuildBadgeV2Default from "GuildBadgeV2" /* 9587 */;
+import InterestGhostDefault from "InterestGhost" /* 15744 */;
+import InterestGuildProfileSheetDefault from "InterestGuildProfileSheet" /* 15745 */;
+import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 15748 */;
+import InterestGuildActions from "InterestGuildActions" /* 15749 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildMembershipStore from "GuildMembershipStore" /* 5250 */;
+import GuildMembershipStore from "GuildMembershipStore" /* 5252 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import NavigatorHeader from "NavigatorHeader" /* 7048 */;
-import createStyles from "createStyles" /* 5396 */;
+import NavigatorHeader from "NavigatorHeader" /* 7050 */;
+import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -193,9 +193,9 @@ let closure_15 = react.memo(function InterestGuildRow(guild) {
   ({ rowPosition: importDefault, onRowLayout: dependencyMap, onJoinTapped: _slicedToArray, onProfileOpened: react, onJoinResult: View } = guild);
   const tmp = closure_13();
   let tmp2 = guild;
-  let obj = guild(5914);
+  let obj = guild(5916);
   const token = obj.useToken(nativeDefault.modules.mobile.GUILD_ITEM_SELECTED_BORDER_RADIUS);
-  let obj2 = guild(5914);
+  let obj2 = guild(5916);
   const token1 = obj2.useToken(nativeDefault.modules.mobile.GUILD_BAR_ITEM_SIZE);
   const obj5 = {
     onLayout(arg0) {
@@ -231,7 +231,7 @@ let closure_15 = react.memo(function InterestGuildRow(guild) {
     style: tmp.row,
     children: items6
   };
-  const PressableHighlight = guild(7029).PressableHighlight;
+  const PressableHighlight = guild(7031).PressableHighlight;
   intl = guild(1114).intl;
   const obj7 = { style: tmp.rowHeader, children: items5 };
   const obj8 = { style: tmp.profile, children: items1 };
@@ -240,15 +240,15 @@ let closure_15 = react.memo(function InterestGuildRow(guild) {
   const obj10 = { borderRadius: token * nativeDefault.space.PX_40 / token1 };
   items[1] = obj10;
   const tmp11 = ClipViewDefault;
-  obj11 = { icon: guildIconURL, value: guild.name, size: guild(6871).GuildIconSizes.NORMAL, selected: false, style: tmp.guildIconImage };
+  obj11 = { icon: guildIconURL, value: guild.name, size: guild(6873).GuildIconSizes.NORMAL, selected: false, style: tmp.guildIconImage };
   tmp12 = GuildIconDefault;
   items1 = [closure_9(tmp11, obj9), ];
   const obj12 = { style: tmp.details, spacing: nativeDefault.space.PX_0, children: items3 };
-  const Stack = guild(5922).Stack;
+  const Stack = guild(5924).Stack;
   const obj13 = { style: tmp.name, children: items2 };
   items2 = [, , ];
   const obj14 = { style: tmp.nameText, variant: "body-md/semibold", color: "text-strong", lineClamp: 1, children: guild.name };
-  items2[0] = closure_9(guild(5923).Text, obj14);
+  items2[0] = closure_9(guild(5925).Text, obj14);
   const features = guild.features;
   let hasItem = features.includes(constants2.VERIFIED);
   const tmp13 = constants2;
@@ -264,20 +264,20 @@ let closure_15 = react.memo(function InterestGuildRow(guild) {
     const self = this;
     const self2 = this;
     const tmp4Result = GuildBadgeV2Default;
-    constructFromPartialGuildRecord = tmp2(5269).constructFromPartialGuildRecord;
-    tmp2(5269);
+    constructFromPartialGuildRecord = tmp2(5271).constructFromPartialGuildRecord;
+    tmp2(5271);
     set = new Set(guild.features);
     hasItem = tmp10(tmp4Result, obj15);
   }
   items2[1] = hasItem;
-  items2[2] = closure_9(tmp2(7885).ChevronSmallRightIcon, { size: "xxs", accessible: false });
+  items2[2] = closure_9(tmp2(7887).ChevronSmallRightIcon, { size: "xxs", accessible: false });
   items3 = [closure_10(View, obj13), ];
   const obj18 = { style: tmp.online, children: items4 };
   items4 = [, ];
   const obj19 = { style: tmp.dot };
   items4[0] = closure_9(View, obj19);
   const obj20 = { variant: "body-xs/medium", color: "text-muted", children: intl2.format(tmp2(1114).t["LC+S+m"], obj21) };
-  const Text = tmp2(5923).Text;
+  const Text = tmp2(5925).Text;
   intl2 = tmp2(1114).intl;
   obj21 = { membersOnline: guild.approximate_presence_count };
   items4[1] = closure_9(Text, obj20);
@@ -290,7 +290,7 @@ let closure_15 = react.memo(function InterestGuildRow(guild) {
   let tmp10Result = null != guild.description && "" !== guild.description;
   if (tmp10Result) {
     const obj23 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 2, children: guild.description };
-    tmp10Result = tmp10(tmp2(5923).Text, obj23);
+    tmp10Result = tmp10(tmp2(5925).Text, obj23);
   }
   items6[1] = tmp10Result;
   items7 = [closure_10(PressableHighlight, obj6), ];

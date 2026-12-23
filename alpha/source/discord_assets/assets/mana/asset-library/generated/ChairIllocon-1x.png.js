@@ -1,8 +1,8 @@
-// Module ID: 14182
-// Function ID: 14183
+// Module ID: 14184
+// Function ID: 14185
 // Dependencies: [2]
 
-// Module 14182
+// Module 14184
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/ChairIllocon-1x.png.js");

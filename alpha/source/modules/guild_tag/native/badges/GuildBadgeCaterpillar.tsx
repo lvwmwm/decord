@@ -1,12 +1,12 @@
-// Module ID: 15872
-// Function ID: 15873
+// Module ID: 15874
+// Function ID: 15875
 // Name: GuildBadgeCaterpillar
-// Dependencies: [19, 21, 15833, 8274, 2]
+// Dependencies: [19, 21, 15835, 8276, 2]
 // Exports: GuildBadgeCaterpillar
 
-// Module 15872 (GuildBadgeCaterpillar)
-import inlineStyles from "inlineStyles" /* 8274 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15833 */;
+// Module 15874 (GuildBadgeCaterpillar)
+import inlineStyles from "inlineStyles" /* 8276 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15835 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

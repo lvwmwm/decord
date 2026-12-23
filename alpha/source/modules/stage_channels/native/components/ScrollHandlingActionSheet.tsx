@@ -1,12 +1,12 @@
-// Module ID: 15072
-// Function ID: 15073
+// Module ID: 15074
+// Function ID: 15075
 // Name: ScrollHandlingActionSheet
-// Dependencies: [19, 21, 7816, 2]
+// Dependencies: [19, 21, 7818, 2]
 // Exports: default
 
-// Module 15072 (ScrollHandlingActionSheet)
+// Module 15074 (ScrollHandlingActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

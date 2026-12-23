@@ -1,10 +1,10 @@
-// Module ID: 15728
-// Function ID: 15729
+// Module ID: 15730
+// Function ID: 15731
 // Name: SteamContactSyncStep
-// Dependencies: [32, 19, 17, 5338, 1071, 6035, 21, 575, 5396, 5429, 5418, 7674, 7675, 15729, 15730, 5914, 15731, 1114, 2240, 504, 6119, 7673, 5923, 1419, 10762, 7019, 7020, 10987, 5937, 15701, 1637, 15732, 5906, 14137, 7585, 6983, 6141, 9612, 12837, 7143, 1510, 5916, 1383, 5405, 7111, 2]
+// Dependencies: [32, 19, 17, 5340, 1071, 6037, 21, 575, 5398, 5431, 5420, 7676, 7677, 15731, 15732, 5916, 15733, 1114, 2240, 504, 6121, 7675, 5925, 1419, 10764, 7021, 7022, 10989, 5939, 15703, 1637, 15734, 5908, 14139, 7587, 6985, 6143, 9614, 12839, 7145, 1510, 5918, 1383, 5407, 7113, 2]
 // Exports: default
 
-// Module 15728 (SteamContactSyncStep)
+// Module 15730 (SteamContactSyncStep)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,24 +12,24 @@ import intl19 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5405 */;
-import themes from "themes" /* 5418 */;
-import native from "native" /* 5429 */;
-import useToken from "useToken" /* 5914 */;
-import Constants2 from "Constants" /* 6035 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import AssetRegistry from "AssetRegistry" /* 7673 */;
-import SteamFriendMatchingExperimentDefault from "SteamFriendMatchingExperiment" /* 15701 */;
-import LocalSvgDefault from "LocalSvg" /* 15729 */;
-import AssetRegistry2 from "AssetRegistry" /* 15730 */;
-import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15731 */;
-import useSteamContactSyncDefault from "useSteamContactSync" /* 15732 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
+import themes from "themes" /* 5420 */;
+import native from "native" /* 5431 */;
+import useToken from "useToken" /* 5916 */;
+import Constants2 from "Constants" /* 6037 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import AssetRegistry from "AssetRegistry" /* 7675 */;
+import SteamFriendMatchingExperimentDefault from "SteamFriendMatchingExperiment" /* 15703 */;
+import LocalSvgDefault from "LocalSvg" /* 15731 */;
+import AssetRegistry2 from "AssetRegistry" /* 15732 */;
+import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15733 */;
+import useSteamContactSyncDefault from "useSteamContactSync" /* 15734 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -50,9 +50,9 @@ function SteamHeroMark() {
   const theme = obj.useThemeContext().theme;
   const obj2 = themes;
   if (obj2.isThemeLight(theme)) {
-    tmp2Result = tmp2(7674);
+    tmp2Result = tmp2(7676);
   } else {
-    tmp2Result = tmp2(7675);
+    tmp2Result = tmp2(7677);
   }
   const obj3 = { style: tmp.steamMark, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: authStore(LocalSvgDefault, size) };
   size = { asset: tmp2Result, width: result, height: result };
@@ -264,7 +264,7 @@ let closure_18 = react.memo(function MatchRow(arg0) {
         importantForAccessibility: "no-hide-descendants"
       };
       obj14 = { uri: steamMatchIdentity.avatarURL };
-      tmp28 = closure_10(tmp4(6119), obj13);
+      tmp28 = closure_10(tmp4(6121), obj13);
       tmp27 = closure_10;
     } else {
       const obj15 = { style: items2, children: closure_10(tmp4Result, obj16) };
@@ -289,13 +289,13 @@ let closure_18 = react.memo(function MatchRow(arg0) {
     const obj19 = { style: tmp.discordText, children: items5 };
     if (null != username) {
       const obj20 = { variant: token, color: token1, lineClamp: 1, includeFontPadding: true, children: username };
-      tmp27Result3 = tmp27(tmp2(5923).Text, obj20);
+      tmp27Result3 = tmp27(tmp2(5925).Text, obj20);
     }
     items5 = [tmp27Result3, ];
     let tmp27Result4 = null;
     if (null != username2) {
       const obj21 = { variant: "body-sm/normal", color: "text-muted", lineClamp: 1, children: username2 };
-      tmp27Result4 = tmp27(tmp2(5923).Text, obj21);
+      tmp27Result4 = tmp27(tmp2(5925).Text, obj21);
     }
     items5[1] = tmp27Result4;
     items4[1] = closure_11(closure_6, obj19);
@@ -310,20 +310,20 @@ let closure_18 = react.memo(function MatchRow(arg0) {
   items7 = [closure_10(tmp4Result5, obj24), ];
   const obj25 = { style: tmp.platformBadge, children: closure_10(ClydeIcon, obj26) };
   obj26 = { size: "xxs", color: nativeDefault.colors.TEXT_MUTED, accessible: false };
-  ClydeIcon = tmp2(10762).ClydeIcon;
+  ClydeIcon = tmp2(10764).ClydeIcon;
   items7[1] = closure_10(closure_6, obj25);
   items8 = [closure_11(closure_6, obj23), ];
   let tmp34Result = null;
   const obj27 = { style: tmp.discordText, children: items9 };
   if (null != name) {
     const obj28 = { variant: token, color: token1, lineClamp: 1, includeFontPadding: true, children: name };
-    tmp34Result = tmp34(tmp2(5923).Text, obj28);
+    tmp34Result = tmp34(tmp2(5925).Text, obj28);
   }
   items9 = [tmp34Result, ];
   let tmp34Result4 = null;
   if (null != formatToPlainStringResult1) {
     const obj29 = { variant: "body-sm/normal", color: "text-muted", lineClamp: 1, children: formatToPlainStringResult1 };
-    tmp34Result4 = tmp34(tmp2(5923).Text, obj29);
+    tmp34Result4 = tmp34(tmp2(5925).Text, obj29);
   }
   items9[1] = tmp34Result4;
   items8[1] = closure_11(closure_6, obj27);
@@ -337,7 +337,7 @@ let closure_18 = react.memo(function MatchRow(arg0) {
               return importDefault(suggested_user.id, arg0);
             }
       };
-      const TableCheckboxRow = tmp2(7019).TableCheckboxRow;
+      const TableCheckboxRow = tmp2(7021).TableCheckboxRow;
       const merged = Object.assign(obj9);
       if (checked) {
         checked = stateFromStores === RelationshipTypes.NONE;
@@ -352,7 +352,7 @@ let closure_18 = react.memo(function MatchRow(arg0) {
       return require(suggested_user.id);
     }
   };
-  const TableRow = tmp2(7020).TableRow;
+  const TableRow = tmp2(7022).TableRow;
   const merged1 = Object.assign(obj9);
   if (sent) {
     const obj32 = {
@@ -361,7 +361,7 @@ let closure_18 = react.memo(function MatchRow(arg0) {
           return require(suggested_user.id);
         }
     };
-    tmp34Result6 = tmp34(tmp4(10987), obj32);
+    tmp34Result6 = tmp34(tmp4(10989), obj32);
   } else {
     const obj33 = {
       accessibilityRole: "none",
@@ -373,7 +373,7 @@ let closure_18 = react.memo(function MatchRow(arg0) {
           return require(suggested_user.id);
         }
     };
-    tmp34Result6 = tmp34(tmp2(5937).Button, obj33);
+    tmp34Result6 = tmp34(tmp2(5939).Button, obj33);
   }
   tmp34Result5 = tmp34(TableRow, obj31);
 });
@@ -463,7 +463,7 @@ export default function SteamContactSyncStep(navigation) {
   const ref1 = react.useRef(null);
   const tmp7 = ref2;
   ref2 = react.useRef(null);
-  const obj4 = navigation(5906);
+  const obj4 = navigation(5908);
   const isScreenReaderEnabled = obj4.useIsScreenReaderEnabled();
   let friend_suggestions;
   if (result != null) {
@@ -486,7 +486,7 @@ export default function SteamContactSyncStep(navigation) {
   const items4 = ["ok", "sending", "send_failed"];
   const tmp15 = items4.includes(status) && friend_suggestions.length > 0;
   closure_11 = tmp15;
-  const tmp6Result3 = tmp6(15731);
+  const tmp6Result3 = tmp6(15733);
   result1 = tmp6Result3.shouldShowSteamContactSyncHeaderSkip(status, tmp15);
   let num = 0;
   const tmp17 = disabled;
@@ -592,18 +592,18 @@ export default function SteamContactSyncStep(navigation) {
       let MagnifyingGlassIcon;
       if ("sending" !== status) {
         if ("private" === status) {
-          MagnifyingGlassIcon = tmp6(6983).LockIcon;
+          MagnifyingGlassIcon = tmp6(6985).LockIcon;
         } else if ("rate_limited" === status) {
-          MagnifyingGlassIcon = tmp6(6141).ClockIcon;
+          MagnifyingGlassIcon = tmp6(6143).ClockIcon;
         } else if ("ok" === status) {
-          MagnifyingGlassIcon = tmp6(9612).SteamNeutralIcon;
+          MagnifyingGlassIcon = tmp6(9614).SteamNeutralIcon;
         } else {
           if ("synced" !== status) {
             if ("saving_settings" !== status) {
-              MagnifyingGlassIcon = tmp6(7143).CircleXIcon;
+              MagnifyingGlassIcon = tmp6(7145).CircleXIcon;
             }
           }
-          MagnifyingGlassIcon = tmp6(12837).RefreshIcon;
+          MagnifyingGlassIcon = tmp6(12839).RefreshIcon;
         }
       }
       const items19 = [isScreenReaderEnabled];
@@ -639,7 +639,7 @@ export default function SteamContactSyncStep(navigation) {
               }, 400);
               return () => clearTimeout(closure_1);
             } else {
-              const AccessibilityAnnouncer = tmp2(5405).AccessibilityAnnouncer;
+              const AccessibilityAnnouncer = tmp2(5407).AccessibilityAnnouncer;
               AccessibilityAnnouncer.announce(stringResult1, "polite");
             }
           }
@@ -742,14 +742,14 @@ export default function SteamContactSyncStep(navigation) {
             }
             items23 = [tmp47Result, , , ];
             const obj17 = { ref, variant: "heading-xxl/semibold", color: "text-strong", style: tmp17Result.centered, children: stringResult };
-            items23[1] = closure_10(tmp6(5923).Heading, obj17);
+            items23[1] = closure_10(tmp6(5925).Heading, obj17);
             const obj18 = { ref: ref1, variant: "body-md/normal", color: "text-subtle", style: tmp17Result.centered, children: string2Result };
-            items23[2] = closure_10(tmp6(5923).Text, obj18);
+            items23[2] = closure_10(tmp6(5925).Text, obj18);
             let tmp47Result7 = null;
             if ("private" === status) {
               const obj19 = { style: tmp17Result.stateSteps, children: closure_10(Text, obj20) };
               obj20 = { variant: "body-sm/normal", color: "text-subtle", children: intl12.string(_modDef2240.ruXIIJ) };
-              Text = tmp6(5923).Text;
+              Text = tmp6(5925).Text;
               intl12 = tmp6(1114).intl;
               tmp47Result7 = tmp47(tmp46, obj19);
             }
@@ -762,7 +762,7 @@ export default function SteamContactSyncStep(navigation) {
           const obj22 = { variant: "primary", size: "lg", text: null, onPress: null, disabled: tmp68, loading: "sending" === status || "linking" === status };
           ({ text: obj41.text, onPress: obj41.onPress } = obj11);
           tmp68 = tmp67;
-          const Button2 = tmp6(5937).Button;
+          const Button2 = tmp6(5939).Button;
           if ("sending" !== status) {
             tmp68 = tmp23;
           }
@@ -780,7 +780,7 @@ export default function SteamContactSyncStep(navigation) {
                           return continueOnboarding(obj.getSteamContactSyncSecondaryCompletionReason(status, closure_2.sent.size));
                         }
             };
-            tmp47Result8 = tmp47(tmp6(5937).Button, obj23);
+            tmp47Result8 = tmp47(tmp6(5939).Button, obj23);
           }
           items25[1] = tmp47Result8;
           items24[1] = closure_11(ref1, obj21);
@@ -799,9 +799,9 @@ export default function SteamContactSyncStep(navigation) {
         let tmp45Result4 = null;
         if (tmp15) {
           const obj25 = { style: tmp17Result.connected, children: items28 };
-          items28 = [closure_10(tmp6(9612).SteamNeutralIcon, { size: "sm", accessible: false }), ];
+          items28 = [closure_10(tmp6(9614).SteamNeutralIcon, { size: "sm", accessible: false }), ];
           const obj26 = { variant: "body-sm/medium", color: "text-muted", children: intl13.string(_modDef2240.zRaFky) };
-          const Text2 = tmp6(5923).Text;
+          const Text2 = tmp6(5925).Text;
           intl13 = tmp6(1114).intl;
           items28[1] = closure_10(Text2, obj26);
           tmp45Result4 = tmp45(tmp46, obj25);
@@ -809,14 +809,14 @@ export default function SteamContactSyncStep(navigation) {
         items29 = [tmp45Result4, , , , ];
         const obj27 = { ref, variant: "heading-xxl/semibold", color: "text-strong", style: centered, children: stringResult };
         centered = undefined;
-        const Heading = tmp6(5923).Heading;
+        const Heading = tmp6(5925).Heading;
         if ("intro" === status) {
           centered = tmp17Result.centered;
         }
         items29[1] = closure_10(Heading, obj27);
         const obj28 = { ref: ref1, variant: "body-md/normal", color: "text-subtle", style: centered1, children: string2Result };
         centered1 = undefined;
-        const Text3 = tmp6(5923).Text;
+        const Text3 = tmp6(5925).Text;
         if ("intro" === status) {
           centered1 = tmp17Result.centered;
         }
@@ -824,7 +824,7 @@ export default function SteamContactSyncStep(navigation) {
         let tmp47Result10 = null;
         if ("not_connected" === status) {
           const obj29 = { ref: ref2, variant: "body-sm/normal", color: "text-feedback-critical", children: intl14.string(_modDef2240["3ZLAT/"]) };
-          const Text4 = tmp6(5923).Text;
+          const Text4 = tmp6(5925).Text;
           intl14 = tmp6(1114).intl;
           tmp47Result10 = tmp47(Text4, obj29);
         }
@@ -832,7 +832,7 @@ export default function SteamContactSyncStep(navigation) {
         let tmp47Result11 = null;
         if ("send_failed" === status) {
           const obj30 = { ref: ref2, variant: "body-sm/normal", color: "text-feedback-critical", children: intl15.string(_modDef2240.wz4TgF) };
-          const Text5 = tmp6(5923).Text;
+          const Text5 = tmp6(5925).Text;
           intl15 = tmp6(1114).intl;
           tmp47Result11 = tmp47(Text5, obj30);
         }
@@ -852,11 +852,11 @@ export default function SteamContactSyncStep(navigation) {
           if (tmp3) {
             const obj31 = { style: tmp17Result.selection, children: items30 };
             const obj32 = { variant: "body-sm/normal", color: "text-muted", children: intl16.formatToPlainString(_modDef2240.MKzgz6, obj33) };
-            const Text6 = tmp6(5923).Text;
+            const Text6 = tmp6(5925).Text;
             intl16 = tmp6(1114).intl;
             obj33 = { count: stateFromStores };
             items30 = [closure_10(Text6, obj32), ];
-            const Button = tmp6(5937).Button;
+            const Button = tmp6(5939).Button;
             const intl17 = tmp6(1114).intl;
             const string4 = intl17.string;
             const tmpResult4 = _modDef2240;
@@ -912,10 +912,10 @@ export default function SteamContactSyncStep(navigation) {
                       return tmp(tmp2, obj, suggestion.suggested_user.id);
                     })
           };
-          const TableRowGroup = tmp6(7111).TableRowGroup;
+          const TableRowGroup = tmp6(7113).TableRowGroup;
           items31[1] = closure_10(TableRowGroup, obj36);
           const obj37 = { variant: "body-xs/normal", color: "text-muted", children: intl18.string(_modDef2240["e1L+ui"]) };
-          const Text7 = tmp6(5923).Text;
+          const Text7 = tmp6(5925).Text;
           intl18 = tmp6(1114).intl;
           items31[2] = closure_10(Text7, obj37);
           tmp45Result6 = tmp45(tmp53, obj35);
@@ -929,5 +929,5 @@ export default function SteamContactSyncStep(navigation) {
       obj11 = obj39;
     }
   }
-  MagnifyingGlassIcon = tmp6(7585).MagnifyingGlassIcon;
+  MagnifyingGlassIcon = tmp6(7587).MagnifyingGlassIcon;
 };

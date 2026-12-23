@@ -8,7 +8,7 @@ import get_BatchedBridge from "get BatchedBridge" /* 272 */;
 import _mod287 from "module_287" /* 287 */;
 import setUpDefaltReactNativeEnvironment from "setUpDefaltReactNativeEnvironment" /* 118 */;
 
-let _null, _null2, _null3, _null5, _require, closure_139, closure_304, context, context2, dependencyMap, isArray, items11, map1, set2, set3, set4, str5;
+let _null, _null2, _null3, _null5, _require, closure_139, closure_304, context, context2, dependencyMap, isArray, items11, map1, set2, set3, set4, set5, str5;
 
 let tmp;
 let tmp12;
@@ -12064,7 +12064,7 @@ function throwAndUnwindWorkLoop(current, memoizedState, value, c281) {
                   const _Set9 = Set;
                   const self23 = this;
                   const self24 = this;
-                  const set5 = new Set();
+                  set5 = new Set();
                   const result2 = obj16.set(cache, set5);
                   value5 = set5;
                 } else {

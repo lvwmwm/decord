@@ -1,32 +1,32 @@
-// Module ID: 20676
-// Function ID: 20677
+// Module ID: 20679
+// Function ID: 20680
 // Name: background_sync/BackgroundSync
-// Dependencies: [32, 5, 5251, 5248, 5575, 2127, 9954, 1071, 6322, 6281, 5260, 3, 1088, 510, 11509, 1383, 572, 1245, 1259, 5275, 1289, 5276, 11, 12, 10008, 10011, 10009, 18202, 9952, 1258, 9962, 2]
+// Dependencies: [32, 5, 5253, 5250, 5577, 2127, 9956, 1071, 6324, 6283, 5262, 3, 1088, 510, 11511, 1383, 572, 1245, 1259, 5277, 1289, 5278, 11, 12, 10010, 10013, 10011, 18204, 9954, 1258, 9964, 2]
 // Exports: backgroundSync
 
-// Module 20676 (background_sync/BackgroundSync)
+// Module 20679 (background_sync/BackgroundSync)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import Storage4 from "Storage" /* 510 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5275 */;
-import modules_Messages from "modules/Messages" /* 9952 */;
-import GuildVersionsDefault from "GuildVersions" /* 10008 */;
-import KvCacheVersionDefault from "KvCacheVersion" /* 10009 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 10011 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5277 */;
+import modules_Messages from "modules/Messages" /* 9954 */;
+import GuildVersionsDefault from "GuildVersions" /* 10010 */;
+import KvCacheVersionDefault from "KvCacheVersion" /* 10011 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 10013 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelRecord from "ChannelRecord" /* 5251 */;
+import ChannelRecord from "ChannelRecord" /* 5253 */;
 import "ChannelStore";
-import ReadStateStore from "ReadStateStore" /* 5575 */;
+import ReadStateStore from "ReadStateStore" /* 5577 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
-import FileSystemStore from "FileSystemStore" /* 9954 */;
+import FileSystemStore from "FileSystemStore" /* 9956 */;
 import Constants from "Constants" /* 1071 */;
-import StickersStore from "StickersStore" /* 6322 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import EmojiStore from "EmojiStore" /* 6281 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import StickersStore from "StickersStore" /* 6324 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import EmojiStore from "EmojiStore" /* 6283 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import size from "module_2" /* 2 */;
 
 let c1, c11, c12, c21, c22, closure_13, config, readStatesByChannel;
@@ -207,6 +207,7 @@ function backgroundSyncPrivateChannels() {
 }
 obj = function _backgroundSyncPrivateChannels() {
   let constants;
+  let logger;
   let per_channel_limit;
   obj = _asyncToGenerator(async (arg0, value, arg2) => {
     let Storage2;

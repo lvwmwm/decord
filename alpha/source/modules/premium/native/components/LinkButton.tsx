@@ -1,20 +1,20 @@
-// Module ID: 10552
-// Function ID: 10553
+// Module ID: 10554
+// Function ID: 10555
 // Name: LinkButton
-// Dependencies: [19, 21, 5396, 7029, 5923, 2]
+// Dependencies: [19, 21, 5398, 7031, 5925, 2]
 // Exports: LinkButton
 
-// Module 10552 (LinkButton)
-import Pressables from "Pressables" /* 7029 */;
+// Module 10554 (LinkButton)
+import Pressables from "Pressables" /* 7031 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let c2;
 let c3;
 let tmp3;
-const Text_Text = tmp3(5923);
+const Text_Text = tmp3(5925);
 ({ jsx: c2, jsxs: c3 } = Fragment);
 let closure_4 = createStyles.createStyles({ defaultContainerStyle: { display: "flex", flexDirection: "row", alignItems: "center", justifyContent: "center" }, disabledContainerStyle: { opacity: 0.5 } });
 const result = size.fileFinishedImporting("modules/premium/native/components/LinkButton.tsx");

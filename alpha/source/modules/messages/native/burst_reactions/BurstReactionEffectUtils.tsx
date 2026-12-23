@@ -1,13 +1,13 @@
-// Module ID: 5354
-// Function ID: 5355
+// Module ID: 5356
+// Function ID: 5357
 // Name: burst_reactions/BurstReactionEffectUtils
-// Dependencies: [5, 32, 19, 17, 5346, 5355, 2032, 1383, 5392, 1118, 2]
+// Dependencies: [5, 32, 19, 17, 5348, 5357, 2032, 1383, 5394, 1118, 2]
 // Exports: useBurstReactionAnimationSource, useSuperReactionAnimationSourceFromLocalImage
 
-// Module 5354 (burst_reactions/BurstReactionEffectUtils)
+// Module 5356 (burst_reactions/BurstReactionEffectUtils)
 import react_native from "react-native" /* 17 */;
-import EmojiUtils from "EmojiUtils" /* 5346 */;
-import getBurstAnimation from "getBurstAnimation" /* 5355 */;
+import EmojiUtils from "EmojiUtils" /* 5348 */;
+import getBurstAnimation from "getBurstAnimation" /* 5357 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

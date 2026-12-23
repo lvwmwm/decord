@@ -1,29 +1,29 @@
-// Module ID: 9424
-// Function ID: 9425
+// Module ID: 9426
+// Function ID: 9427
 // Name: AddMembersActionSheet
-// Dependencies: [5, 109, 32, 19, 17, 5309, 5303, 5260, 1392, 8184, 1082, 21, 5396, 575, 5333, 7516, 5970, 504, 9396, 5405, 1114, 1189, 5923, 9425, 7159, 7790, 9429, 6797, 8268, 9434, 6020, 6011, 9397, 6113, 5832, 7816, 7815, 5937, 2]
+// Dependencies: [5, 109, 32, 19, 17, 5311, 5305, 5262, 1392, 8186, 1082, 21, 5398, 575, 5335, 7518, 5972, 504, 9398, 5407, 1114, 1189, 5925, 9427, 7161, 7792, 9431, 6799, 8270, 9436, 6022, 6013, 9399, 6115, 5834, 7818, 7817, 5939, 2]
 // Exports: default
 
-// Module 9424 (AddMembersActionSheet)
+// Module 9426 (AddMembersActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl9 from "intl" /* 1114 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5333 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5405 */;
-import RegexUtilsDefault from "RegexUtils" /* 5970 */;
-import GuildUtilsDefault from "GuildUtils" /* 6797 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
+import RegexUtilsDefault from "RegexUtils" /* 5972 */;
+import GuildUtilsDefault from "GuildUtils" /* 6799 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import GuildRoleStore from "GuildRoleStore" /* 5303 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import GuildRoleStore from "GuildRoleStore" /* 5305 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8184 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8186 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let c4, c5, closure_1, dependencyMap, row, user;
@@ -41,7 +41,7 @@ let obj4;
 let obj5;
 let size;
 let tmp10;
-const ChannelPermissionsUtilsAll = tmp10(9396);
+const ChannelPermissionsUtilsAll = tmp10(9398);
 function _toPropertyKey(obj) {
   let StringResult = obj;
   if (typeof obj === "object") {
@@ -134,7 +134,7 @@ class AddMembersBody {
     const tmp8 = pendingAdditions;
     let obj2 = { isKeyboardAwareOnAndroid: !emptyStateInActionSheet };
     let tmp10 = importAll;
-    const insets = pendingAdditions(7516)(obj2).insets;
+    const insets = pendingAdditions(7518)(obj2).insets;
     let obj3 = PermissionUtilsAll;
     let canEveryoneRoleResult = obj3.canEveryoneRole(Permissions.ADMINISTRATOR, guild);
     const tmp12 = guild;
@@ -216,11 +216,11 @@ class AddMembersBody {
       return obj;
     });
     if (emptyStateInActionSheet) {
-      BottomSheetScrollView = tmp12(7159).BottomSheetScrollView;
+      BottomSheetScrollView = tmp12(7161).BottomSheetScrollView;
     } else {
       BottomSheetScrollView = num3;
     }
-    const tmp12Result = tmp12(7790);
+    const tmp12Result = tmp12(7792);
     const obj9 = { style: tmp4.inputContainer, children: closure_17(tmp8Result, obj10) };
     obj10 = {
       accessibilityLabel: intl5.string(tmp12(1114).t["5h0QOP"]),
@@ -249,7 +249,7 @@ class AddMembersBody {
       }
     };
     const tmp31 = emptyStateInActionSheet ? tmp12Result.BottomSheetFlashList : tmp12Result.FlashList;
-    tmp8Result = tmp8(9429);
+    tmp8Result = tmp8(9431);
     intl5 = tmp12(1114).intl;
     intl6 = tmp12(1114).intl;
     const items10 = [closure_17(c8, obj9), , ];
@@ -259,7 +259,7 @@ class AddMembersBody {
     if (canEveryoneRoleResult) {
       const obj11 = { style: tmp4.adminWarning, children: closure_17(InlineNotice, obj12) };
       obj12 = { type: "warning", message: intl7.string(tmp12(1114).t["5f3HIC"]), role: "status" };
-      InlineNotice = tmp12(8268).InlineNotice;
+      InlineNotice = tmp12(8270).InlineNotice;
       intl7 = tmp12(1114).intl;
       canEveryoneRoleResult = tmp34(tmp35, obj11);
     }
@@ -270,7 +270,7 @@ class AddMembersBody {
         if (0 === membersRows.length) {
           const obj13 = { children: closure_17(EmptyState, obj14) };
           const merged1 = Object.assign(merged);
-          obj14 = { Illustration: tmp12(9434).NoResultsAlt, style: items11, bodyStyle: tmp4.emptyStateText, body: intl8.format(tmp12(1114).t.ErpIY3, obj15) };
+          obj14 = { Illustration: tmp12(9436).NoResultsAlt, style: items11, bodyStyle: tmp4.emptyStateText, body: intl8.format(tmp12(1114).t.ErpIY3, obj15) };
           EmptyState = tmp12(1189).EmptyState;
           items11 = [tmp4.emptyState, ];
           if (emptyStateInActionSheet) {
@@ -515,7 +515,7 @@ export default function AddMembersActionSheet(channel) {
     }
     return getGuild(guildId);
   });
-  let str = pendingAdditions(6020)(channel, true);
+  let str = pendingAdditions(6022)(channel, true);
   if (str == null) {
     str = "";
   }
@@ -527,9 +527,9 @@ export default function AddMembersActionSheet(channel) {
     let num = 0;
     const tmp11 = 0 === Object.keys(pendingAdditions).length;
     let tmp12 = closure_17;
-    const BottomSheet = tmp5(7816).BottomSheet;
+    const BottomSheet = tmp5(7818).BottomSheet;
     let obj2 = { title: intl3.string(tmp5(1114).t.dMJ3Y6), subtitle: str, trailing: null };
-    const BottomSheetTitleHeader = tmp5(7815).BottomSheetTitleHeader;
+    const BottomSheetTitleHeader = tmp5(7817).BottomSheetTitleHeader;
     intl3 = tmp5(1114).intl;
     if (canSkip) {
       let obj7;

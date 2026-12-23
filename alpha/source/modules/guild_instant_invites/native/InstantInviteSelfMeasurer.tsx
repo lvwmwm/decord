@@ -1,14 +1,14 @@
-// Module ID: 20149
-// Function ID: 20150
+// Module ID: 20151
+// Function ID: 20152
 // Name: InstantInviteSelfMeasurer
-// Dependencies: [19, 17, 21, 5396, 10904, 2]
+// Dependencies: [19, 17, 21, 5398, 10906, 2]
 
-// Module 20149 (InstantInviteSelfMeasurer)
+// Module 20151 (InstantInviteSelfMeasurer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import InstantInvite from "InstantInvite" /* 10904 */;
+import InstantInvite from "InstantInvite" /* 10906 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const InstantInviteDefault = InstantInvite;

@@ -1,14 +1,14 @@
-// Module ID: 5330
-// Function ID: 5331
+// Module ID: 5332
+// Function ID: 5333
 // Name: JoinedThreadsStore
-// Dependencies: [5251, 502, 5331, 12, 504, 572, 2]
+// Dependencies: [5253, 502, 5333, 12, 504, 572, 2]
 
-// Module 5330 (JoinedThreadsStore)
+// Module 5332 (JoinedThreadsStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRecord from "ChannelRecord" /* 5251 */;
-import MuteTimersDefault from "MuteTimers" /* 5331 */;
+import ChannelRecord from "ChannelRecord" /* 5253 */;
+import MuteTimersDefault from "MuteTimers" /* 5333 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

@@ -1,25 +1,25 @@
-// Module ID: 8860
-// Function ID: 8861
+// Module ID: 8862
+// Function ID: 8863
 // Name: ComponentStateContext
-// Dependencies: [32, 19, 8606, 5329, 5248, 5309, 6239, 1392, 8861, 21, 2126, 6344, 6341, 6340, 504, 8658, 7943, 8863, 8866, 572, 5932, 6335, 2]
+// Dependencies: [32, 19, 8608, 5331, 5250, 5311, 6241, 1392, 8863, 21, 2126, 6346, 6343, 6342, 504, 8660, 7945, 8865, 8868, 572, 5934, 6337, 2]
 // Exports: ComponentStateContextProvider, useComponentContainerId, useComponentError, useComponentState, useComponentStateContext, useExecuteComponentInteraction, useGetActionComponentState
 
-// Module 8860 (ComponentStateContext)
+// Module 8862 (ComponentStateContext)
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Server from "Server" /* 2126 */;
-import useMountEffectDefault from "useMountEffect" /* 5932 */;
-import InteractionTypes from "InteractionTypes" /* 6340 */;
-import InteractionComponentTypes from "InteractionComponentTypes" /* 6344 */;
+import useMountEffectDefault from "useMountEffect" /* 5934 */;
+import InteractionTypes from "InteractionTypes" /* 6342 */;
+import InteractionComponentTypes from "InteractionComponentTypes" /* 6346 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import InteractionStore from "InteractionStore" /* 8606 */;
-import LurkingStore from "LurkingStore" /* 5329 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import GuildVerificationStore from "GuildVerificationStore" /* 6239 */;
+import InteractionStore from "InteractionStore" /* 8608 */;
+import LurkingStore from "LurkingStore" /* 5331 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import GuildVerificationStore from "GuildVerificationStore" /* 6241 */;
 import UserStore from "UserStore" /* 1392 */;
-import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8861 */;
+import LocalInteractionComponentStateStore from "LocalInteractionComponentStateStore" /* 8863 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -64,23 +64,23 @@ function getActionComponentState(interaction, id, shouldDisableInteractiveCompon
   }
   let DISABLED = InteractionComponentTypes.ActionComponentState.NORMAL;
   let DISABLED2 = DISABLED;
-  const tmp3 = null != interaction && interaction.state !== tmp(6341).InteractionState.FAILED;
+  const tmp3 = null != interaction && interaction.state !== tmp(6343).InteractionState.FAILED;
   if (tmp3) {
     if (interaction.data.interactionType === InteractionTypes.InteractionTypes.MESSAGE_COMPONENT) {
       if (interaction.data.componentId === id.id) {
-        DISABLED = tmp(6344).ActionComponentState.LOADING;
+        DISABLED = tmp(6346).ActionComponentState.LOADING;
       }
       DISABLED2 = DISABLED;
     }
     if (isInteractionComponent(id)) {
-      DISABLED = tmp(6344).ActionComponentState.DISABLED;
+      DISABLED = tmp(6346).ActionComponentState.DISABLED;
     }
   }
   if (flag) {
     flag = isInteractionComponent(id);
   }
   if (flag) {
-    DISABLED2 = tmp(6344).ActionComponentState.DISABLED;
+    DISABLED2 = tmp(6346).ActionComponentState.DISABLED;
   }
   return DISABLED2;
 }
@@ -141,16 +141,16 @@ function useShouldDisableInteractiveComponents(channel_id) {
     return flag;
   });
   let guild_id;
-  const useCurrentUserCommunicationDisabled = channel(8658).useCurrentUserCommunicationDisabled;
-  channel(8658);
+  const useCurrentUserCommunicationDisabled = channel(8660).useCurrentUserCommunicationDisabled;
+  channel(8660);
   if (channel != null) {
     guild_id = channel.guild_id;
   }
   const tmp8 = _slicedToArray(useCurrentUserCommunicationDisabled(guild_id), 2)[1];
-  const tmpResult = tmp(7943);
+  const tmpResult = tmp(7945);
   const isThreadModerator = tmpResult.useIsThreadModerator(channel);
   let tmp11 = !stateFromStores;
-  const tmpResult2 = tmp(7943);
+  const tmpResult2 = tmp(7945);
   const canUnarchiveThread = tmpResult2.useCanUnarchiveThread(channel);
   if (stateFromStores) {
     tmp11 = stateFromStores1;
@@ -387,7 +387,7 @@ function useComponentStateForModal(customId, id, arg2) {
   if (stateFromStores == null) {
     stateFromStores = null;
   }
-  const obj3 = { state: stateFromStores, executeStateUpdate: callback1, isDisabled: false, visualState: tmp(6344).ActionComponentState.NORMAL, error: tmp8 };
+  const obj3 = { state: stateFromStores, executeStateUpdate: callback1, isDisabled: false, visualState: tmp(6346).ActionComponentState.NORMAL, error: tmp8 };
   return obj3;
 }
 const jsx = Fragment.jsx;

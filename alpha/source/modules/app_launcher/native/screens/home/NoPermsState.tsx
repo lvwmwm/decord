@@ -1,25 +1,25 @@
-// Module ID: 13566
-// Function ID: 13567
+// Module ID: 13568
+// Function ID: 13569
 // Name: NoPermsState
-// Dependencies: [19, 17, 21, 7120, 13567, 13568, 13569, 13570, 5396, 575, 5403, 6212, 13502, 11200, 6119, 5923, 1114, 2]
+// Dependencies: [19, 17, 21, 7122, 13569, 13570, 13571, 13572, 5398, 575, 5405, 6214, 13504, 11202, 6121, 5925, 1114, 2]
 // Exports: default
 
-// Module 13566 (NoPermsState)
+// Module 13568 (NoPermsState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import shared from "shared" /* 5403 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import useThemeDefault from "useTheme" /* 6212 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13502 */;
+import shared from "shared" /* 5405 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import useThemeDefault from "useTheme" /* 6214 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13504 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import "module_13567";
-import metadata_mod from "module_13568" /* 13568 */;
-import react_native2_mod from "react-native" /* 7120 */;
 import "module_13569";
-import metadata_mod2 from "module_13570" /* 13570 */;
-import createStyles from "createStyles" /* 5396 */;
+import metadata_mod from "module_13570" /* 13570 */;
+import react_native2_mod from "react-native" /* 7122 */;
+import "module_13571";
+import metadata_mod2 from "module_13572" /* 13572 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -49,13 +49,13 @@ export default function EmptyState() {
   const obj = shared;
   const tmp5 = obj.isThemeLight(useThemeDefault()) ? closure_7 : closure_6;
   const tmp2Result = AppLauncherNativeUtils;
-  const logAppLauncherEmptyStateView = tmp2Result.useLogAppLauncherEmptyStateView(tmp2(11200).AppLauncherEmptyStateType.HOME_NO_PERMISSIONS);
+  const logAppLauncherEmptyStateView = tmp2Result.useLogAppLauncherEmptyStateView(tmp2(11202).AppLauncherEmptyStateType.HOME_NO_PERMISSIONS);
   const obj2 = { style: tmp.container, children: items };
   items = [, ];
   const obj3 = { style: tmp.image, resizeMode: "contain", source: tmp5 };
   items[0] = React3(FastImageDefault, obj3);
   const obj4 = { style: tmp.textContainer, variant: "body-sm/medium", color: "text-muted", children: intl.string(intl2.t.uDnXXj) };
-  const Text = tmp2(5923).Text;
+  const Text = tmp2(5925).Text;
   intl = tmp2(1114).intl;
   items[1] = React3(Text, obj4);
   return hasOwnProperty(View, obj2);

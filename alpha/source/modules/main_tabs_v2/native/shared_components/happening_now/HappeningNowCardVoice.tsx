@@ -1,23 +1,23 @@
-// Module ID: 18820
-// Function ID: 18821
+// Module ID: 18822
+// Function ID: 18823
 // Name: HappeningNowCardVoice
-// Dependencies: [19, 17, 8814, 1392, 5588, 17910, 1071, 21, 5396, 1259, 11236, 2128, 18803, 17911, 6989, 16293, 18813, 8817, 504, 12, 1258, 6019, 1114, 2]
+// Dependencies: [19, 17, 8816, 1392, 5590, 17912, 1071, 21, 5398, 1259, 11238, 2128, 18805, 17913, 6991, 16295, 18815, 8819, 504, 12, 1258, 6021, 1114, 2]
 // Exports: useVoiceChannelUsers
 
-// Module 18820 (HappeningNowCardVoice)
+// Module 18822 (HappeningNowCardVoice)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6019 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17910 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17912 */;
 import react from "react" /* 19 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8814 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8816 */;
 import UserStore from "UserStore" /* 1392 */;
-import VoiceStateStore from "VoiceStateStore" /* 5588 */;
+import VoiceStateStore from "VoiceStateStore" /* 5590 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

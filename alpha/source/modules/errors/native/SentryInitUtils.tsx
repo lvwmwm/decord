@@ -1,7 +1,7 @@
 // Module ID: 1246
 // Function ID: 1247
 // Name: SentryInitUtils
-// Dependencies: [5, 17, 1071, 1082, 674, 3, 1247, 1100, 1259, 16549, 6159, 6164, 1376, 1245, 1258, 1382, 6160, 1383, 5353, 1634, 1377, 1362, 16550, 2]
+// Dependencies: [5, 17, 1071, 1082, 674, 3, 1247, 1100, 1259, 16551, 6161, 6166, 1376, 1245, 1258, 1382, 6162, 1383, 5355, 1634, 1377, 1362, 16552, 2]
 // Exports: initSentry
 
 // Module 1246 (SentryInitUtils)
@@ -14,7 +14,7 @@ import TelemetryRingLifecycle from "TelemetryRingLifecycle" /* 1247 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import react_nativeAll from "react-native" /* 1382 */;
-import MetricEvents from "MetricEvents" /* 6164 */;
+import MetricEvents from "MetricEvents" /* 6166 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import registerSpanErrorInstrumentation_mod from "module_674" /* 674 */;
@@ -34,7 +34,7 @@ let obj = function _maybeBackfillMissingBreadcrumbsFromTelemetryRing() {
     let c3 = 0;
     return (async function(arg0, value) {
       let raceResult;
-      const f142449 = (arg0, arg1) => {
+      const f142485 = (arg0, arg1) => {
         let closure_0 = arg1;
         return setTimeout(() => {
           const error = new Error("TelemetryRing breadcrumb timeout");
@@ -71,10 +71,10 @@ let obj = function _maybeBackfillMissingBreadcrumbsFromTelemetryRing() {
               items = [SentryTelemetry.snapshotForBreadcrumbs(), ];
               const self = this;
               const self2 = this;
-              items[1] = new Promise(f142449);
+              items[1] = new Promise(f142485);
               c2 = 1;
               c3 = 1;
-              const promise = new Promise(f142449);
+              const promise = new Promise(f142485);
               const obj4 = { value: raceResult.catch(() => null), done: false };
               raceResult = race(items);
               return obj4;
@@ -569,9 +569,9 @@ function trackCrash(event, hint, arg2) {
     const tmp26Result = tmp26(1245);
     tmp26Result.markCrashHandled(event_id2);
   }
-  const AppCrashedReasons = tmp12(16549).AppCrashedReasons;
+  const AppCrashedReasons = tmp12(16551).AppCrashedReasons;
   const tmp42 = tmp4 ? AppCrashedReasons.UNHANDLED_NATIVE_ERROR : AppCrashedReasons.UNHANDLED_JS_ERROR;
-  const tmp27Result = tmp27(6159);
+  const tmp27Result = tmp27(6161);
   const increment = tmp27Result.increment;
   const obj6 = { name: MetricEvents.MetricEvents.APP_CRASHED, tags: items };
   items = ["reason:" + tmp42, ];
@@ -670,13 +670,13 @@ export function initSentry() {
               tunnel: `/error-reporting-proxy/${str2}`,
               autoInitializeNativeSdk: false,
               beforeSend,
-              dist: "36120200000000",
+              dist: "36120300000000",
               dsn: SentryStaffDsn,
               environment: ReleaseChannel,
               tracesSampleRate: 0,
               sampleRate: 1,
               ignoreErrors,
-              release: "discord_android@361.2.0-2+361202",
+              release: "discord_android@361.3.0-2+361203",
               tracePropagationTargets: items,
               integrations: items1,
               beforeBreadcrumb(data) {
@@ -712,7 +712,7 @@ export function initSentry() {
             items1[2] = tmp17Result16.reactNativeTracingIntegration(obj5);
             init(obj3);
             const tmp17Result17 = require("module_674");
-            tmp17Result17.setTag("buildNumber", "36120200000000");
+            tmp17Result17.setTag("buildNumber", "36120300000000");
             const tmp17Result18 = require("module_674");
             tmp17Result18.setTag("appVersion", constants.Version);
             const _HermesInternal = HermesInternal;

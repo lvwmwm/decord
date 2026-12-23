@@ -1,8 +1,8 @@
-// Module ID: 5489
-// Function ID: 5490
+// Module ID: 5491
+// Function ID: 5492
 // Dependencies: [2]
 
-// Module 5489
+// Module 5491
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/rive/native/BadgesCoachmark.riv.js");

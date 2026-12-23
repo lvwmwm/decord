@@ -1,13 +1,13 @@
-// Module ID: 20190
-// Function ID: 20191
+// Module ID: 20192
+// Function ID: 20193
 // Name: ChannelDetailsScreen
-// Dependencies: [19, 21, 1510, 5547, 19915, 2]
+// Dependencies: [19, 21, 1510, 5549, 19917, 2]
 
-// Module 20190 (ChannelDetailsScreen)
+// Module 20192 (ChannelDetailsScreen)
 import Fragment from "Fragment" /* 21 */;
 import Link from "Link" /* 1510 */;
-import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5547 */;
-import ChannelDetailsDefault from "ChannelDetails" /* 19915 */;
+import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5549 */;
+import ChannelDetailsDefault from "ChannelDetails" /* 19917 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,18 +1,16 @@
-// Module ID: 6108
-// Function ID: 6109
+// Module ID: 6110
+// Function ID: 6111
 // Name: handleURL
-// Dependencies: [5, 17, 5833, 1071, 3, 6109, 6110, 6111, 6112, 2077, 6113, 1114, 6143, 1383, 5832, 6146, 1386, 6147, 6182, 6183, 2]
+// Dependencies: [5, 17, 5835, 1071, 3, 6111, 6112, 6113, 6114, 2077, 6115, 1114, 6145, 1383, 5834, 6148, 1386, 6149, 6184, 6185, 2]
 // Exports: default
 
-// Module 6108 (handleURL)
+// Module 6110 (handleURL)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ActionSheetStore from "ActionSheetStore" /* 5833 */;
+import ActionSheetStore from "ActionSheetStore" /* 5835 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
-
-let logger;
 
 let metroImportDefault;
 let metroRequire;
@@ -228,7 +226,7 @@ let obj = function _handleURL() {
           return { value, done: true };
         } else {
           let tmp10 = tryHandleUniversalLink;
-          logger = value;
+          const logger = value;
           tryHandleUniversalLink = logger;
           if (!tryHandleUniversalLink) {
             let tmp11 = tryHandleUniversalLink;

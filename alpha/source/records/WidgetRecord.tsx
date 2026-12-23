@@ -1,9 +1,9 @@
-// Module ID: 16079
-// Function ID: 16080
+// Module ID: 16081
+// Function ID: 16082
 // Name: WidgetRecord
 // Dependencies: [1412, 2]
 
-// Module 16079 (WidgetRecord)
+// Module 16081 (WidgetRecord)
 import Record from "Record" /* 1412 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -74,7 +74,7 @@ class WidgetRecord extends Record {
     const size1 = { width: 0, height: 0 };
     const merged = Object.assign(id.size);
     tmp7.size = size1;
-    const size2 = { width: "t", height: "formatToPlainString" };
+    const size2 = { width: "includes", height: "clearTimeout" };
     const merged1 = Object.assign(id.minSize);
     tmp7.minSize = size2;
     tmp7.pinned = id.pinned;

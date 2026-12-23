@@ -1,16 +1,16 @@
-// Module ID: 15897
-// Function ID: 15898
+// Module ID: 15899
+// Function ID: 15900
 // Name: GuildHeaderCountsStore
-// Dependencies: [7969, 5248, 5764, 1392, 5588, 504, 572, 2]
+// Dependencies: [7971, 5250, 5766, 1392, 5590, 504, 572, 2]
 
-// Module 15897 (GuildHeaderCountsStore)
+// Module 15899 (GuildHeaderCountsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7969 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5764 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7971 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5766 */;
 import UserStore from "UserStore" /* 1392 */;
-import VoiceStateStore from "VoiceStateStore" /* 5588 */;
+import VoiceStateStore from "VoiceStateStore" /* 5590 */;
 import size from "module_2" /* 2 */;
 
 let closure_6;
@@ -63,7 +63,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "AnalyticEvents", onlineCount: "code", memberCount: "flexDirection" };
+      closure_6[guildId] = { activeChannelsCount: "floor", onlineCount: "match", memberCount: "AnalyticEvents" };
     }
     closure_6[guildId].memberCount = count;
   },
@@ -71,7 +71,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "AnalyticEvents", onlineCount: "code", memberCount: "flexDirection" };
+      closure_6[guildId] = { activeChannelsCount: "floor", onlineCount: "match", memberCount: "AnalyticEvents" };
     }
     closure_6[guildId].onlineCount = count;
   },
@@ -79,7 +79,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "AnalyticEvents", onlineCount: "code", memberCount: "flexDirection" };
+      closure_6[guildId] = { activeChannelsCount: "floor", onlineCount: "match", memberCount: "AnalyticEvents" };
     }
     closure_6[guildId].activeChannelsCount = count;
   }

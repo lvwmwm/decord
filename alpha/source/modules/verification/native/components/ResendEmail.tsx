@@ -1,22 +1,22 @@
-// Module ID: 7121
-// Function ID: 7122
+// Module ID: 7123
+// Function ID: 7124
 // Name: ResendEmail
-// Dependencies: [32, 19, 17, 5242, 1392, 1071, 21, 5396, 1509, 504, 38, 7122, 7045, 7123, 5923, 1114, 5937, 6072, 6114, 2]
+// Dependencies: [32, 19, 17, 5244, 1392, 1071, 21, 5398, 1509, 504, 38, 7124, 7047, 7125, 5925, 1114, 5939, 6074, 6116, 2]
 // Exports: default
 
-// Module 7121 (ResendEmail)
+// Module 7123 (ResendEmail)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6072 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
-import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 7045 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6074 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
+import EmailVerificationModalActionCreatorsDefault from "EmailVerificationModalActionCreators" /* 7047 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5242 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5244 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let currentUser, navigation;
@@ -58,7 +58,7 @@ export default function ResendEmail() {
   const items1 = [UserRequiredActionStore];
   const obj3 = navigation(504);
   const stateFromStores1 = obj3.useStateFromStores(items1, () => action.getAction());
-  const obj4 = verified(7122);
+  const obj4 = verified(7124);
   const result = obj4.isEmailReverification(stateFromStores1);
   let tmp16Result = !result;
   [tmp10, dependencyMap] = react.useState(false);
@@ -80,13 +80,13 @@ export default function ResendEmail() {
   const callback = react.useCallback(() => {
     navigation.push(VerificationModalScenes.ENTER_EMAIL);
   }, items3);
-  items4 = [closure_9(navigation(7123).EnvelopeOpenSpotIllustration, { scale: 0.75 }), , , , ];
+  items4 = [closure_9(navigation(7125).EnvelopeOpenSpotIllustration, { scale: 0.75 }), , , , ];
   const obj6 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(navigation(1114).t.fUtddV) };
-  const Text = navigation(5923).Text;
+  const Text = navigation(5925).Text;
   intl = navigation(1114).intl;
   items4[1] = closure_9(Text, obj6);
   const obj7 = { style: tmp.body, variant: "body-sm/medium", color: "text-default", children: formatResult };
-  const Text2 = navigation(5923).Text;
+  const Text2 = navigation(5925).Text;
   const intl2 = navigation(1114).intl;
   const tmp14 = closure_10;
   if (tmp10) {
@@ -113,13 +113,13 @@ export default function ResendEmail() {
     },
     grow: true
   };
-  Button = tmp2(5937).Button;
+  Button = tmp2(5939).Button;
   intl3 = tmp2(1114).intl;
   items4[3] = closure_9(View, obj9);
   if (!result) {
     const obj11 = { style: tmp.change, children: closure_9(Button2, obj12) };
     obj12 = { text: intl4.string(navigation(1114).t.Vm8akB), variant: "secondary", onPress: callback, grow: true };
-    Button2 = tmp2(5937).Button;
+    Button2 = tmp2(5939).Button;
     intl4 = tmp2(1114).intl;
     tmp16Result = tmp16(tmp15, obj11);
   }

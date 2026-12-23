@@ -1,10 +1,10 @@
-// Module ID: 21091
-// Function ID: 21092
+// Module ID: 21094
+// Function ID: 21095
 // Name: RoleIconUploadUtils
 // Dependencies: [5, 1071, 1395, 1419, 1500, 2]
 // Exports: fetchCustomEmojiAsPngDataUri
 
-// Module 21091 (RoleIconUploadUtils)
+// Module 21094 (RoleIconUploadUtils)
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;

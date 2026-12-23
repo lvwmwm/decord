@@ -1,13 +1,13 @@
-// Module ID: 19288
-// Function ID: 19289
+// Module ID: 19290
+// Function ID: 19291
 // Name: useAccessiblePTT
-// Dependencies: [32, 19, 5906, 19289, 7508, 2]
+// Dependencies: [32, 19, 5908, 19291, 7510, 2]
 // Exports: default
 
-// Module 19288 (useAccessiblePTT)
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5906 */;
-import useStableCallbackDefault from "useStableCallback" /* 7508 */;
-import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 19289 */;
+// Module 19290 (useAccessiblePTT)
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5908 */;
+import useStableCallbackDefault from "useStableCallback" /* 7510 */;
+import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 19291 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

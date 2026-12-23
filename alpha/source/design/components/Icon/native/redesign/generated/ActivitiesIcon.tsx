@@ -1,14 +1,14 @@
-// Module ID: 12848
-// Function ID: 12849
+// Module ID: 12850
+// Function ID: 12851
 // Name: ActivitiesIcon
-// Dependencies: [19, 21, 575, 6118, 12849, 2]
+// Dependencies: [19, 21, 575, 6120, 12851, 2]
 // Exports: ActivitiesIcon
 
-// Module 12848 (ActivitiesIcon)
+// Module 12850 (ActivitiesIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6118 */;
-import AssetRegistry from "AssetRegistry" /* 12849 */;
+import BaseIconImage2 from "BaseIconImage" /* 6120 */;
+import AssetRegistry from "AssetRegistry" /* 12851 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

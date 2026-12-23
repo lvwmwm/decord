@@ -1,17 +1,17 @@
-// Module ID: 14965
-// Function ID: 14966
+// Module ID: 14967
+// Function ID: 14968
 // Name: useFetchStreamPreview
-// Dependencies: [19, 12511, 5248, 5328, 5300, 1082, 504, 12509, 2]
+// Dependencies: [19, 12513, 5250, 5330, 5302, 1082, 504, 12511, 2]
 // Exports: default
 
-// Module 14965 (useFetchStreamPreview)
+// Module 14967 (useFetchStreamPreview)
 import Constants from "Constants" /* 1082 */;
-import StreamActionCreators from "StreamActionCreators" /* 12509 */;
+import StreamActionCreators from "StreamActionCreators" /* 12511 */;
 import react_mod from "react" /* 19 */;
-import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12511 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12513 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,24 +1,24 @@
-// Module ID: 11058
-// Function ID: 11059
+// Module ID: 11060
+// Function ID: 11061
 // Name: useConjureProjectSettingsForm
-// Dependencies: [5, 19, 17, 5303, 1071, 21, 5396, 575, 11059, 11132, 504, 1114, 4497, 5832, 11133, 2128, 11133, 11134, 5923, 11137, 11139, 7111, 7020, 11146, 7019, 5551, 11147, 11152, 11155, 2]
+// Dependencies: [5, 19, 17, 5305, 1071, 21, 5398, 575, 11061, 11134, 504, 1114, 4499, 5834, 11135, 2128, 11135, 11136, 5925, 11139, 11141, 7113, 7022, 11148, 7021, 5553, 11149, 11154, 11157, 2]
 // Exports: default
 
-// Module 11058 (useConjureProjectSettingsForm)
+// Module 11060 (useConjureProjectSettingsForm)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl11 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5551 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 11133 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 11135 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5303 */;
+import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -147,7 +147,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
     let mapped;
     const tmp = showsManageServerDefault;
     if (tmp) {
-      let obj = { id: "anyone_with_manage_server", label: intl.string(_modDef4497.Ukbq9W) };
+      let obj = { id: "anyone_with_manage_server", label: intl.string(_modDef4499.Ukbq9W) };
       intl = intl11.intl;
       const items = [obj];
       mapped = items;
@@ -183,7 +183,7 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         return handleSharingModeChange(arg0);
       }
     };
-    const tmp2 = asyncRequire(11133, dependencyMap.paths);
+    const tmp2 = asyncRequire(11135, dependencyMap.paths);
     openLazy(tmp2, ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, obj, "stack");
   }, items3);
   const items4 = [ensureAppInGuild, arg1, handleRoleSelectionChange, selectedRoleIds];

@@ -1,14 +1,14 @@
-// Module ID: 9408
-// Function ID: 9409
+// Module ID: 9410
+// Function ID: 9411
 // Name: AppChannelApplicationActionSheet
-// Dependencies: [19, 21, 5579, 1114, 9405, 5832, 7112, 9409, 9407, 4595, 7874, 7815, 7109, 2]
+// Dependencies: [19, 21, 5581, 1114, 9407, 5834, 7114, 9411, 9409, 4597, 7876, 7817, 7111, 2]
 // Exports: default
 
-// Module 9408 (AppChannelApplicationActionSheet)
+// Module 9410 (AppChannelApplicationActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import TableRadioRow2 from "TableRadioRow" /* 7112 */;
-import getAppChannelApplicationUnsupportedTextDefault from "getAppChannelApplicationUnsupportedText" /* 9409 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import TableRadioRow2 from "TableRadioRow" /* 7114 */;
+import getAppChannelApplicationUnsupportedTextDefault from "getAppChannelApplicationUnsupportedText" /* 9411 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -23,7 +23,7 @@ export default function AppChannelApplicationActionSheet(surface) {
   if (APP_CHANNEL === undefined) {
     let tmp = APP_CHANNEL;
     let tmp2 = dependencyMap;
-    APP_CHANNEL = APP_CHANNEL(5579).EmbeddedSurfaceType.APP_CHANNEL;
+    APP_CHANNEL = APP_CHANNEL(5581).EmbeddedSurfaceType.APP_CHANNEL;
   }
   let label = surface.label;
   if (label === undefined) {
@@ -32,8 +32,8 @@ export default function AppChannelApplicationActionSheet(surface) {
   }
   ({ guildId, selectedApplicationId, onChange } = surface);
   const channelId = surface.channelId;
-  const VOICE_CHANNEL = APP_CHANNEL(5579).EmbeddedSurfaceType.VOICE_CHANNEL;
-  let obj = APP_CHANNEL(9405);
+  const VOICE_CHANNEL = APP_CHANNEL(5581).EmbeddedSurfaceType.VOICE_CHANNEL;
+  let obj = APP_CHANNEL(9407);
   const options = obj.useAppChannelApplicationOptions(guildId, channelId, selectedApplicationId, APP_CHANNEL).options;
   const items = [onChange];
   const callback = react.useCallback((arg0) => {
@@ -55,12 +55,12 @@ export default function AppChannelApplicationActionSheet(surface) {
   });
   if (APP_CHANNEL === VOICE_CHANNEL) {
     const push = mapped.push;
-    let TableRadioRow = tmp5(7112).TableRadioRow;
+    let TableRadioRow = tmp5(7114).TableRadioRow;
     const intl2 = tmp5(1114).intl;
-    push(<TableRadioRow key="none" value="" label={intl2.string(onChange(4595).KEB4Rm)} />);
+    push(<TableRadioRow key="none" value="" label={intl2.string(onChange(4597).KEB4Rm)} />);
   }
-  const ActionSheet = tmp5(7874).ActionSheet;
-  const TableRadioGroup = tmp5(7109).TableRadioGroup;
+  const ActionSheet = tmp5(7876).ActionSheet;
+  const TableRadioGroup = tmp5(7111).TableRadioGroup;
   if (selectedApplicationId == null) {
     selectedApplicationId = "";
   }

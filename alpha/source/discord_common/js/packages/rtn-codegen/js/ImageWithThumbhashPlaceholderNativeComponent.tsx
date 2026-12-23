@@ -1,9 +1,9 @@
-// Module ID: 9717
-// Function ID: 9718
+// Module ID: 9719
+// Function ID: 9720
 // Name: ImageWithThumbhashPlaceholderNativeComponent
 // Dependencies: [17, 65, 2]
 
-// Module 9717 (ImageWithThumbhashPlaceholderNativeComponent)
+// Module 9719 (ImageWithThumbhashPlaceholderNativeComponent)
 import react_native from "react-native" /* 17 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

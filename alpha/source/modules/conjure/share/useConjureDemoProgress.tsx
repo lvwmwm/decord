@@ -1,12 +1,12 @@
-// Module ID: 12834
-// Function ID: 12835
+// Module ID: 12836
+// Function ID: 12837
 // Name: useConjureDemoProgress
-// Dependencies: [32, 19, 1114, 4497, 2]
+// Dependencies: [32, 19, 1114, 4499, 2]
 // Exports: default
 
-// Module 12834 (useConjureDemoProgress)
+// Module 12836 (useConjureDemoProgress)
 import intl2 from "intl" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
+import _modDef4499 from "module_4499" /* 4499 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -50,7 +50,7 @@ export default function useConjureDemoProgress(active) {
       return () => clearInterval(closure_1);
     }
   }, items);
-  const obj4 = { progress: Math.round(8 + 86 * (1 - Math.exp(-tmp5 / 18000))), label: intl.string(_modDef4497.n5k0XM), showSlowHint: tmp5 >= 6000 };
+  const obj4 = { progress: Math.round(8 + 86 * (1 - Math.exp(-tmp5 / 18000))), label: intl.string(_modDef4499.n5k0XM), showSlowHint: tmp5 >= 6000 };
   intl = intl2.intl;
   return obj4;
 };

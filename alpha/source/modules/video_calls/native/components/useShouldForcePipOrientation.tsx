@@ -1,16 +1,16 @@
-// Module ID: 10139
-// Function ID: 10140
+// Module ID: 10141
+// Function ID: 10142
 // Name: useShouldForcePipOrientation
-// Dependencies: [5247, 5576, 502, 5590, 10140, 504, 10126, 2154, 9170, 2]
+// Dependencies: [5249, 5578, 502, 5592, 10142, 504, 10128, 2154, 9172, 2]
 // Exports: useShouldForcePipOrientation
 
-// Module 10139 (useShouldForcePipOrientation)
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10126 */;
-import usePipVideoOrStreamDefault from "usePipVideoOrStream" /* 10140 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
+// Module 10141 (useShouldForcePipOrientation)
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10128 */;
+import usePipVideoOrStreamDefault from "usePipVideoOrStream" /* 10142 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallConstants from "CallConstants" /* 5590 */;
+import CallConstants from "CallConstants" /* 5592 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -89,17 +89,17 @@ export function useShouldForcePipOrientation(channel) {
     if (closure_6(focusedEmbeddedActivityParticipant)) {
       let LANDSCAPE;
       if (null == stateFromStores) {
-        LANDSCAPE = tmp3(9170).OrientationType.LANDSCAPE;
+        LANDSCAPE = tmp3(9172).OrientationType.LANDSCAPE;
       }
       return LANDSCAPE;
     }
   }
   if (activityLockOrientation === channel(2154).EmbeddedActivityOrientationLockState.LANDSCAPE) {
-    LANDSCAPE1 = tmp3(9170).OrientationType.LANDSCAPE;
+    LANDSCAPE1 = tmp3(9172).OrientationType.LANDSCAPE;
   } else {
     LANDSCAPE1 = null;
     if (activityLockOrientation === channel(2154).EmbeddedActivityOrientationLockState.PORTRAIT) {
-      LANDSCAPE1 = tmp3(9170).OrientationType.PORTRAIT;
+      LANDSCAPE1 = tmp3(9172).OrientationType.PORTRAIT;
     }
   }
   LANDSCAPE = LANDSCAPE1;

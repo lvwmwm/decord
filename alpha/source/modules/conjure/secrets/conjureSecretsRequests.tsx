@@ -1,13 +1,13 @@
-// Module ID: 19680
-// Function ID: 19681
+// Module ID: 19682
+// Function ID: 19683
 // Name: conjureSecretsRequests
-// Dependencies: [5, 1114, 4497, 11165, 2]
+// Dependencies: [5, 1114, 4499, 11167, 2]
 // Exports: conjureSecretsSaveErrorMessage, submitProjectSecrets
 
-// Module 19680 (conjureSecretsRequests)
+// Module 19682 (conjureSecretsRequests)
 import intl2 from "intl" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 11165 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 11167 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -145,7 +145,7 @@ export function conjureSecretsSaveErrorMessage(detail, fields) {
     }
   }
   const intl = intl2.intl;
-  return intl.string(_modDef4497.IrMuew);
+  return intl.string(_modDef4499.IrMuew);
 }
 export function submitProjectSecrets() {
   return obj(...arguments);

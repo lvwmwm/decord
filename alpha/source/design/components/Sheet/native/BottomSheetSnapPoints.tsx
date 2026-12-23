@@ -1,10 +1,10 @@
-// Module ID: 7818
-// Function ID: 7819
+// Module ID: 7820
+// Function ID: 7821
 // Name: BottomSheetSnapPoints
 // Dependencies: [2]
 // Exports: getContentSizeSnapPoints, getRotationResyncIndex, getScrollableSnapPoints, getStartHeightContentMaxHeight, isRotationResyncEnabled, resolveDroppedStartHeight, shouldRecordRotationRestingIndex
 
-// Module 7818 (BottomSheetSnapPoints)
+// Module 7820 (BottomSheetSnapPoints)
 import size from "module_2" /* 2 */;
 
 let tmp2;

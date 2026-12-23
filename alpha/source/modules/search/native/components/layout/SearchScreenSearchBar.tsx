@@ -1,18 +1,18 @@
-// Module ID: 19918
-// Function ID: 19919
+// Module ID: 19920
+// Function ID: 19921
 // Name: SearchScreenSearchBar
-// Dependencies: [19, 17, 21, 5396, 5532, 7157, 2027, 19919, 19921, 19926, 2]
+// Dependencies: [19, 17, 21, 5398, 5534, 7159, 2027, 19921, 19923, 19928, 2]
 
-// Module 19918 (SearchScreenSearchBar)
+// Module 19920 (SearchScreenSearchBar)
 import react_native from "react-native" /* 17 */;
 import KeyboardManagerUtils from "KeyboardManagerUtils" /* 2027 */;
-import mergeProps from "mergeProps" /* 5532 */;
-import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7157 */;
-import SearchBarDefault from "SearchBar" /* 19919 */;
-import SearchFilterSuggestionsDefault from "SearchFilterSuggestions" /* 19921 */;
+import mergeProps from "mergeProps" /* 5534 */;
+import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7159 */;
+import SearchBarDefault from "SearchBar" /* 19921 */;
+import SearchFilterSuggestionsDefault from "SearchFilterSuggestions" /* 19923 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -20,7 +20,7 @@ let dependencyMap, importDefault;
 let hasOwnProperty;
 let metroRequire;
 let tmp8;
-const SearchFilterButtonDefault = tmp8(19926);
+const SearchFilterButtonDefault = tmp8(19928);
 const View = react_native.View;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let closure_7 = createStyles.createStyles({ header: { flexDirection: "row", alignItems: "center", paddingLeft: 16, zIndex: 10 }, headerWithBackButton: { paddingLeft: 0 }, headerSearch: { flex: 1, flexGrow: 1 }, headerControlsRight: { paddingRight: 16, paddingLeft: 12 }, suggestionsAnchor: { height: 0 }, suggestions: { position: "absolute", left: 0, right: -50, top: 8 }, suggestionsWithBackButton: { left: -28 } });

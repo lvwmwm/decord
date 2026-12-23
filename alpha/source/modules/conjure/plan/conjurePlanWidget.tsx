@@ -1,17 +1,17 @@
-// Module ID: 19750
-// Function ID: 19751
+// Module ID: 19752
+// Function ID: 19753
 // Name: conjurePlanWidget
-// Dependencies: [32, 19, 2199, 5550, 11084, 19751, 19752, 11082, 11181, 504, 2]
+// Dependencies: [32, 19, 2199, 5552, 11086, 19753, 19754, 11084, 11183, 504, 2]
 // Exports: useConjurePlanWidget
 
-// Module 19750 (conjurePlanWidget)
-import _mod11084 from "module_11084" /* 11084 */;
-import ApplicationAssetType from "ApplicationAssetType" /* 19751 */;
-import ApplicationAssetVisibility from "ApplicationAssetVisibility" /* 19752 */;
+// Module 19752 (conjurePlanWidget)
+import _mod11086 from "module_11086" /* 11086 */;
+import ApplicationAssetType from "ApplicationAssetType" /* 19753 */;
+import ApplicationAssetVisibility from "ApplicationAssetVisibility" /* 19754 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import ConjureProjectStore_mod from "ConjureProjectStore" /* 5550 */;
+import ConjureProjectStore_mod from "ConjureProjectStore" /* 5552 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -119,19 +119,19 @@ function sampleValues(surfaces, sample_data, arg2) {
       let _String = String;
       let tmp13 = arg2[String(undefined, tmp8)];
       if (null != tmp13) {
-        let obj3 = { type: _mod11084.ResolvedValueType.MEDIA, media: size };
+        let obj3 = { type: _mod11086.ResolvedValueType.MEDIA, media: size };
         size = { url: tmp14, width: v256, height: v256 };
         obj2[tmp7] = obj3;
       }
     } else {
       let obj5;
       if (typeof tmp8 === "number") {
-        let obj4 = { type: _mod11084.ResolvedValueType.NUMBER, value: tmp8 };
+        let obj4 = { type: _mod11086.ResolvedValueType.NUMBER, value: tmp8 };
         let tmp10 = dependencyMap;
         let tmp11 = tmp8;
         obj5 = obj4;
       } else {
-        obj5 = { type: _mod11084.ResolvedValueType.STRING, value: tmp8 };
+        obj5 = { type: _mod11086.ResolvedValueType.STRING, value: tmp8 };
       }
       obj2[tmp7] = obj5;
     }
@@ -186,7 +186,7 @@ export function useConjurePlanWidget(projectId, proposal) {
     }
     return prop;
   });
-  const images = widget_preview.images;
+  let images = widget_preview.images;
   _require = projectId;
   c2 = undefined;
   let tmp3 = widget_preview(stateFromStores.useState(closure_7), 2);
@@ -231,8 +231,9 @@ export function useConjurePlanWidget(projectId, proposal) {
   const memo = stateFromStores.useMemo(() => {
     let localizedStrings;
     function buildConjurePlanWidgetRendererProps(widget_config, widget_preview, arg2, stateFromStores) {
-      let keys;
+      let keys1;
       let obj3;
+      let someResult;
       let tmp6;
       let tmp7;
       let closure_0 = arg2;
@@ -253,14 +254,30 @@ export function useConjurePlanWidget(projectId, proposal) {
       const tmp13 = widget_config;
       if (safeParseResult.success) {
         const data = safeParseResult.data;
-        let tmp15 = null;
         const tmp12Result = tmp12(tmp13[7]);
         if (tmp12Result.hasApplicationWidgetCard(data)) {
-          const obj2 = { locale: stateFromStores, surfaceConfigs: data, isLoading: false, hasIdentity: true, resolutionContext: obj3 };
+          let sample_data = widget_preview.sample_data;
           const _Object = Object;
+          if (sample_data == null) {
+            sample_data = {};
+          }
+          const tmp16 = keys(sample_data).length > 0;
+          let images = widget_preview.images;
+          const _Object2 = Object;
+          const keys2 = Object.keys;
+          if (images == null) {
+            images = {};
+          }
+          const obj2 = { locale: stateFromStores, surfaceConfigs: data, isLoading: false, hasIdentity: true, showPlaceholders: someResult, resolutionContext: obj3 };
+          someResult = !tmp16;
+          const keys2Result = keys2(images);
+          if (tmp16) {
+            someResult = keys2Result.some((item) => null == closure_0[item]);
+          }
+          const _Object3 = Object;
           obj3 = {
             data: closure_1_12(widget_config, widget_preview, arg2),
-            applicationAssets: keys.map(closure_1_13),
+            applicationAssets: keys1.map(closure_1_13),
             getApplicationAssetUrl(arg0) {
                   let str = closure_0[arg0.key];
                   if (str == null) {
@@ -270,10 +287,11 @@ export function useConjurePlanWidget(projectId, proposal) {
                 },
             localizedStrings
           };
-          keys = Object.keys(arg2);
-          tmp15 = obj2;
+          keys1 = Object.keys(arg2);
+          return obj2;
+        } else {
+          return null;
         }
-        return tmp15;
       } else {
         return null;
       }

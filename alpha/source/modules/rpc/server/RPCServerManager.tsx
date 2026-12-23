@@ -1,38 +1,38 @@
-// Module ID: 16842
-// Function ID: 16843
+// Module ID: 16844
+// Function ID: 16845
 // Name: RPCServerManager
-// Dependencies: [32, 9893, 5248, 5309, 5260, 2140, 5784, 5592, 5338, 5300, 1392, 5588, 6081, 1071, 5578, 11192, 5600, 1383, 572, 1259, 16843, 504, 1258, 14748, 16849, 14749, 7952, 6182, 16850, 16852, 7957, 14747, 9940, 2]
+// Dependencies: [32, 9895, 5250, 5311, 5262, 2140, 5786, 5594, 5340, 5302, 1392, 5590, 6083, 1071, 5580, 11194, 5602, 1383, 572, 1259, 16845, 504, 1258, 14750, 16851, 14751, 7954, 6184, 16852, 16854, 7959, 14749, 9942, 2]
 
-// Module 16842 (RPCServerManager)
+// Module 16844 (RPCServerManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import FramesConstants from "FramesConstants" /* 5578 */;
-import Constants2 from "Constants" /* 5600 */;
-import Constants3 from "Constants" /* 6081 */;
-import frameDeepLinks from "frameDeepLinks" /* 6182 */;
-import transformUserDefault from "transformUser" /* 7957 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9940 */;
-import Constants4 from "Constants" /* 11192 */;
-import RPCHelpers from "RPCHelpers" /* 14747 */;
-import transformMessage from "transformMessage" /* 14748 */;
-import getRemoteIconURLDefault from "getRemoteIconURL" /* 14749 */;
-import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16843 */;
-import useThermalState from "useThermalState" /* 16850 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16852 */;
+import FramesConstants from "FramesConstants" /* 5580 */;
+import Constants2 from "Constants" /* 5602 */;
+import Constants3 from "Constants" /* 6083 */;
+import frameDeepLinks from "frameDeepLinks" /* 6184 */;
+import transformUserDefault from "transformUser" /* 7959 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9942 */;
+import Constants4 from "Constants" /* 11194 */;
+import RPCHelpers from "RPCHelpers" /* 14749 */;
+import transformMessage from "transformMessage" /* 14750 */;
+import getRemoteIconURLDefault from "getRemoteIconURL" /* 14751 */;
+import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16845 */;
+import useThermalState from "useThermalState" /* 16852 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16854 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import QuestStore from "QuestStore" /* 9893 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import QuestStore from "QuestStore" /* 9895 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import PresenceStore from "PresenceStore" /* 5784 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import PresenceStore from "PresenceStore" /* 5786 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import UserStore from "UserStore" /* 1392 */;
-import VoiceStateStore from "VoiceStateStore" /* 5588 */;
+import VoiceStateStore from "VoiceStateStore" /* 5590 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 11217
-// Function ID: 11218
+// Module ID: 11219
+// Function ID: 11220
 // Name: handleJoinEmbeddedActivity
-// Dependencies: [5, 2174, 5248, 5300, 1392, 5247, 2153, 11218, 5318, 10115, 11219, 11222, 11229, 11230, 11231, 11232, 10161, 2]
+// Dependencies: [5, 2174, 5250, 5302, 1392, 5249, 2153, 11220, 5320, 10117, 11221, 11224, 11231, 11232, 11233, 11234, 10163, 2]
 // Exports: default
 
-// Module 11217 (handleJoinEmbeddedActivity)
+// Module 11219 (handleJoinEmbeddedActivity)
 import Constants from "Constants" /* 2153 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import UserStore from "UserStore" /* 1392 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

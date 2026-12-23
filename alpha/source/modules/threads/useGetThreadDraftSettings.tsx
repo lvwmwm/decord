@@ -1,12 +1,12 @@
-// Module ID: 11498
-// Function ID: 11499
+// Module ID: 11500
+// Function ID: 11501
 // Name: useGetThreadDraftSettings
-// Dependencies: [8447, 504, 11, 2]
+// Dependencies: [8449, 504, 11, 2]
 // Exports: default, useHasThreadDraft
 
-// Module 11498 (useGetThreadDraftSettings)
+// Module 11500 (useGetThreadDraftSettings)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import DraftStore from "DraftStore" /* 8447 */;
+import DraftStore from "DraftStore" /* 8449 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

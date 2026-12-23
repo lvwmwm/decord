@@ -1,19 +1,19 @@
-// Module ID: 19432
-// Function ID: 19433
+// Module ID: 19434
+// Function ID: 19435
 // Name: NavigationTTIRegionDebugOverlay
-// Dependencies: [32, 19, 17, 21, 5396, 575, 12688, 12689, 19430, 12691, 5923, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 12690, 12691, 19432, 12693, 5925, 2]
 // Exports: NavigationTTIRegionDebugOverlay
 
-// Module 19432 (NavigationTTIRegionDebugOverlay)
+// Module 19434 (NavigationTTIRegionDebugOverlay)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12689 */;
-import NavigationTTIDebugFreeze from "NavigationTTIDebugFreeze" /* 12691 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12691 */;
+import NavigationTTIDebugFreeze from "NavigationTTIDebugFreeze" /* 12693 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -110,10 +110,10 @@ function NavigationTTIMilestoneReadout(surface) {
   }
   const obj2 = { style: tmp.milestoneReadout, pointerEvents: "none", accessible: false, children: closure_7(Text, obj3) };
   obj3 = { variant: "body-xs/normal", color: "text-default", style: tmp.badgeText, lineClamp: 1, accessible: false, children: items2 };
-  Text = surface(5923).Text;
+  Text = surface(5925).Text;
   const obj4 = { variant: "body-xs/semibold", color: "none", children: items1 };
   items1 = ["FP ", str5];
-  items2 = [closure_7(surface(5923).Text, obj4), " \u00B7 FCP ", str4];
+  items2 = [closure_7(surface(5925).Text, obj4), " \u00B7 FCP ", str4];
   return closure_8(closure_6, obj2);
 }
 function NavigationTTIDebugFreezeControl(arg0) {
@@ -274,14 +274,14 @@ export function NavigationTTIRegionDebugOverlay(name) {
   let tmp = closure_11();
   let tmp3 = dependencyMap;
   let tmp2 = name;
-  let obj = name(12688);
+  let obj = name(12690);
   const navTTISurface = obj.useNavTTISurface();
   [tmp6, c2] = _slicedToArray(react.useState(false), 2);
   const useSyncExternalStore = react.useSyncExternalStore;
   const tmp5 = _slicedToArray(react.useState(false), 2);
-  const subscribeNavigationTTIDebugFreezeTarget = name(12691).subscribeNavigationTTIDebugFreezeTarget;
-  const syncExternalStore = useSyncExternalStore(subscribeNavigationTTIDebugFreezeTarget, name(12691).getNavigationTTIDebugFreezeTarget, name(12691).getNavigationTTIDebugFreezeTarget);
-  let obj2 = name(12688);
+  const subscribeNavigationTTIDebugFreezeTarget = name(12693).subscribeNavigationTTIDebugFreezeTarget;
+  const syncExternalStore = useSyncExternalStore(subscribeNavigationTTIDebugFreezeTarget, name(12693).getNavigationTTIDebugFreezeTarget, name(12693).getNavigationTTIDebugFreezeTarget);
+  let obj2 = name(12690);
   const navTTISurface1 = obj2.useNavTTISurface();
   const items = [name, regionId, navTTISurface1, tracking];
   const callback = react.useCallback((arg0) => {
@@ -545,7 +545,7 @@ export function NavigationTTIRegionDebugOverlay(name) {
     }
     obj6 = { variant: "body-xs/semibold", color: str26, style: tmp.badgeText, lineClamp: num2, accessible: false, children: combined1 };
     num2 = 1;
-    Text = tmp2(5923).Text;
+    Text = tmp2(5925).Text;
     if (tmp6) {
       num2 = 3;
     }

@@ -1,18 +1,18 @@
-// Module ID: 8175
-// Function ID: 8176
+// Module ID: 8177
+// Function ID: 8178
 // Name: StageChannelModalActionCreators
-// Dependencies: [5, 5984, 5248, 5260, 5328, 5300, 5255, 8176, 15493, 6798, 15494, 6237, 5985, 12509, 15495, 2]
+// Dependencies: [5, 5986, 5250, 5262, 5330, 5302, 5257, 8178, 15495, 6800, 15496, 6239, 5987, 12511, 15497, 2]
 // Exports: connectOrLurkStage, navigateToStage, showUserProfile
 
-// Module 8175 (StageChannelModalActionCreators)
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6237 */;
-import StageChannelActionCreatorExtrasAll from "StageChannelActionCreatorExtras" /* 8176 */;
+// Module 8177 (StageChannelModalActionCreators)
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
+import StageChannelActionCreatorExtrasAll from "StageChannelActionCreatorExtras" /* 8178 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5984 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -170,7 +170,7 @@ function connectToStage(channel, flag) {
       let num = obj2.shouldShowBlockedUsers(channel.id) && tmp !== channel.id;
       const tmp7 = importAll;
       if (num) {
-        const tmp7Result = tmp7(8176);
+        const tmp7Result = tmp7(8178);
         const result = tmp7Result.openStageBlockedUsersSheet(channel, () => {
           connectAndOpen(channel, true);
         });
@@ -219,14 +219,14 @@ function connectAndOpen(channel, flag, flag2, arg3) {
     result = obj.shouldShowVoiceChannelChangeConfirmation(channel);
   }
   if (result) {
-    const obj2 = flag2(8176);
+    const obj2 = flag2(8178);
     result = obj2.showChannelChangeConfirmationAlert(channel, () => {
       connectAndOpen(channel, flag, flag2, true);
     });
   }
   if (!result) {
     if (connectToStage(channel, flag)) {
-      const obj3 = flag2(8176);
+      const obj3 = flag2(8178);
       obj3.navigateToStage(channel, voiceChannelId);
     }
   }

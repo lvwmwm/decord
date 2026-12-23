@@ -1,11 +1,11 @@
-// Module ID: 11283
-// Function ID: 11284
+// Module ID: 11285
+// Function ID: 11286
 // Name: ConjureMarkdownBlocks
-// Dependencies: [11284, 2]
+// Dependencies: [11286, 2]
 // Exports: splitMarkdownBlocks
 
-// Module 11283 (ConjureMarkdownBlocks)
-import conjureMarkdownTables from "conjureMarkdownTables" /* 11284 */;
+// Module 11285 (ConjureMarkdownBlocks)
+import conjureMarkdownTables from "conjureMarkdownTables" /* 11286 */;
 import size from "module_2" /* 2 */;
 
 const re2 = /^( *)([-*]|\d+\.) +(.*)$/;
@@ -36,7 +36,7 @@ export function splitMarkdownBlocks(source) {
         let obj3 = conjureMarkdownTables;
         let openingCodeFenceResult = obj3.openingCodeFence(str);
         if (null == openingCodeFenceResult) {
-          let tmp15Result = tmp15(11284);
+          let tmp15Result = tmp15(11286);
           let parseMarkdownTableAtResult = tmp15Result.parseMarkdownTableAt(parts, num);
           if (null == parseMarkdownTableAtResult) {
             let match = re2.exec(str);

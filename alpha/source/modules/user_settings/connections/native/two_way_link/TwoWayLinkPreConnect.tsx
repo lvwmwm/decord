@@ -1,21 +1,21 @@
-// Module ID: 8104
-// Function ID: 8105
+// Module ID: 8106
+// Function ID: 8107
 // Name: TwoWayLinkPreConnect
-// Dependencies: [32, 5, 19, 17, 1071, 21, 3, 5396, 7855, 8105, 8100, 1510, 1259, 6111, 1383, 7856, 38, 5933, 572, 6119, 5923, 1114, 7788, 5937, 2]
+// Dependencies: [32, 5, 19, 17, 1071, 21, 3, 5398, 7857, 8107, 8102, 1510, 1259, 6113, 1383, 7858, 38, 5935, 572, 6121, 5925, 1114, 7790, 5939, 2]
 // Exports: TwoWayLinkPreConnect
 
-// Module 8104 (TwoWayLinkPreConnect)
+// Module 8106 (TwoWayLinkPreConnect)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7855 */;
-import TwoWayLinkType from "TwoWayLinkType" /* 8105 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7857 */;
+import TwoWayLinkType from "TwoWayLinkType" /* 8107 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let _undefined, c5, callbackState;
@@ -57,6 +57,7 @@ export function TwoWayLinkPreConnect(platformType) {
   let items3;
   let items4;
   let items5;
+  let logger;
   let obj11;
   let obj12;
   let obj9;

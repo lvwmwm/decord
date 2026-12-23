@@ -1,22 +1,22 @@
-// Module ID: 5327
-// Function ID: 5328
+// Module ID: 5329
+// Function ID: 5330
 // Name: GuildChannelStore
-// Dependencies: [5301, 5251, 502, 5248, 5309, 5260, 5328, 5338, 1392, 1071, 5268, 12, 6020, 1083, 5333, 504, 572, 2]
+// Dependencies: [5303, 5253, 502, 5250, 5311, 5262, 5330, 5340, 1392, 1071, 5270, 12, 6022, 1083, 5335, 504, 572, 2]
 
-// Module 5327 (GuildChannelStore)
+// Module 5329 (GuildChannelStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5268 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5333 */;
-import GatedChannelStore from "GatedChannelStore" /* 5301 */;
-import ChannelRecord from "ChannelRecord" /* 5251 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
+import GatedChannelStore from "GatedChannelStore" /* 5303 */;
+import ChannelRecord from "ChannelRecord" /* 5253 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -99,7 +99,7 @@ function rebuildGuildChannels(guildId) {
   closure_25[guildId] = [];
   const id = obj.id;
   const tmp2 = guildId;
-  let obj2 = obj(5268);
+  let obj2 = obj(5270);
   const reservedPseudoGuild = obj2.getReservedPseudoGuild(id);
   if (null != reservedPseudoGuild) {
     tmp7 = getChannelsForPseudoGuild(reservedPseudoGuild);

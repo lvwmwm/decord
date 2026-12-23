@@ -1,15 +1,15 @@
-// Module ID: 10008
-// Function ID: 10009
+// Module ID: 10010
+// Function ID: 10011
 // Name: GuildVersions
-// Dependencies: [32, 5, 5260, 3, 5275, 1258, 2]
+// Dependencies: [32, 5, 5262, 3, 5277, 1258, 2]
 
-// Module 10008 (GuildVersions)
+// Module 10010 (GuildVersions)
 import LoggerDefault from "Logger" /* 3 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5275 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5277 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3;

@@ -1,14 +1,14 @@
-// Module ID: 12041
-// Function ID: 12042
+// Module ID: 12043
+// Function ID: 12044
 // Name: BookmarkIcon
-// Dependencies: [19, 21, 575, 6118, 12042, 2]
+// Dependencies: [19, 21, 575, 6120, 12044, 2]
 // Exports: BookmarkIcon
 
-// Module 12041 (BookmarkIcon)
+// Module 12043 (BookmarkIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6118 */;
-import AssetRegistry from "AssetRegistry" /* 12042 */;
+import BaseIconImage2 from "BaseIconImage" /* 6120 */;
+import AssetRegistry from "AssetRegistry" /* 12044 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

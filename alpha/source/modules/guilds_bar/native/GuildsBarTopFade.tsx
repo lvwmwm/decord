@@ -1,16 +1,16 @@
-// Module ID: 19142
-// Function ID: 19143
+// Module ID: 19144
+// Function ID: 19145
 // Name: GuildsBarTopFade
-// Dependencies: [19, 21, 575, 5396, 5914, 5535, 1089, 1662, 5950, 12483, 2]
+// Dependencies: [19, 21, 575, 5398, 5916, 5537, 1089, 1662, 5952, 12485, 2]
 // Exports: default
 
-// Module 19142 (GuildsBarTopFade)
+// Module 19144 (GuildsBarTopFade)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import useAppFrameDefault from "useAppFrame" /* 12483 */;
+import useAppFrameDefault from "useAppFrame" /* 12485 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 function TopFade(scrollPosition) {
@@ -23,10 +23,10 @@ function TopFade(scrollPosition) {
   scrollPosition = scrollPosition.scrollPosition;
   let tmp = closure_8();
   let tmp3 = dependencyMap;
-  let obj = gradientValue(5914);
+  let obj = gradientValue(5916);
   const token = obj.useToken(nativeDefault.colors.BACKGROUND_BASE_LOWEST);
-  const obj2 = gradientValue(5535);
-  gradientValue = obj2.useGradientValue(gradientValue(5535).GradientPercentage.START);
+  const obj2 = gradientValue(5537);
+  gradientValue = obj2.useGradientValue(gradientValue(5537).GradientPercentage.START);
   if (gradientValue == null) {
     gradientValue = token;
   }

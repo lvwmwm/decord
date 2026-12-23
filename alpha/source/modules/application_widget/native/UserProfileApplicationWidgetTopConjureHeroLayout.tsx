@@ -1,16 +1,16 @@
-// Module ID: 15449
-// Function ID: 15450
+// Module ID: 15451
+// Function ID: 15452
 // Name: UserProfileApplicationWidgetTopConjureHeroLayout
-// Dependencies: [19, 17, 21, 5396, 575, 15443, 11084, 15445, 6119, 15444, 5923, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 15445, 11086, 15447, 6121, 15446, 5925, 2]
 // Exports: default
 
-// Module 15449 (UserProfileApplicationWidgetTopConjureHeroLayout)
+// Module 15451 (UserProfileApplicationWidgetTopConjureHeroLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod11084 from "module_11084" /* 11084 */;
+import _mod11086 from "module_11086" /* 11086 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -71,14 +71,18 @@ export default function UserProfileApplicationWidgetTopConjureHeroLayout(resolve
   let items3;
   let obj6;
   let thumbnailBanner;
-  let tmp14;
-  let tmp15Result;
+  let tmp16;
+  let tmp18Result;
   let topConfig;
   resolveFieldValue = resolveFieldValue.resolveFieldValue;
   ({ numberFormat: importDefault, disableInteraction } = resolveFieldValue);
   ({ header, topConfig } = resolveFieldValue);
   if (disableInteraction === undefined) {
     disableInteraction = false;
+  }
+  let flag = resolveFieldValue.showSkeletons;
+  if (flag === undefined) {
+    flag = false;
   }
   const widgetName = resolveFieldValue.widgetName;
   const tmp = closure_6();
@@ -116,8 +120,13 @@ export default function UserProfileApplicationWidgetTopConjureHeroLayout(resolve
   }
   let fieldValue = null;
   if (null != thumbnail) {
-    let items = [tmp2(tmp3[6]).ResolvedValueType.MEDIA];
+    const items = [tmp2(tmp3[6]).ResolvedValueType.MEDIA];
     fieldValue = resolveFieldValue(thumbnail, items);
+  }
+  let tmp9 = null != thumbnail;
+  if (tmp9) {
+    let tmp10 = null != fieldValue || flag;
+    tmp9 = tmp10;
   }
   let title;
   if (fields != null) {
@@ -127,11 +136,11 @@ export default function UserProfileApplicationWidgetTopConjureHeroLayout(resolve
     if (null == caption) {
       return { kind: "none" };
     } else {
-      const items = [_mod11084.ResolvedValueType.STRING, _mod11084.ResolvedValueType.NUMBER];
-      const iter = resolveFieldValue(caption, items);
+      const obj6 = _mod11086;
+      const iter = obj6.resolveConjureTextField(caption, resolveFieldValue);
       const tmp10 = require;
       if (null == iter) {
-        return { kind: "skeleton" };
+        return flag ? { kind: "skeleton" } : { kind: "none" };
       } else {
         let formatResult;
         let result1;
@@ -140,7 +149,7 @@ export default function UserProfileApplicationWidgetTopConjureHeroLayout(resolve
         } else {
           formatResult = iter.value;
         }
-        const tmp10Result = tmp10(15445);
+        const tmp10Result = tmp10(15447);
         if (disableInteraction) {
           let str2;
           const result = tmp10Result.parseApplicationWidgetTextToAST(formatResult);
@@ -206,8 +215,15 @@ export default function UserProfileApplicationWidgetTopConjureHeroLayout(resolve
   }
   if ("none" === renderFieldTextResult.kind) {
     if ("none" === renderFieldTextResult1.kind) {
-      tmp14 = widgetName;
+      tmp16 = widgetName;
     }
+  }
+  if (!tmp9) {
+    let tmp18Result2;
+    if ("none" === renderFieldTextResult.kind) {
+      tmp18Result2 = null;
+    }
+    return tmp18Result2;
   }
   const obj3 = { style: tmp.root, children: items1 };
   items1 = [header, ];
@@ -217,50 +233,49 @@ export default function UserProfileApplicationWidgetTopConjureHeroLayout(resolve
     heroBanner = [tmp.heroRow, ];
     heroBanner[1] = "right" === str2 && tmp.heroRowReverse;
   }
-  let tmp17 = null != thumbnail;
   const obj4 = { style: heroBanner, children: items2 };
-  if (tmp17) {
-    let tmp19;
+  if (tmp9) {
+    let tmp21;
     if (null != fieldValue) {
-      const obj5 = { source: obj6, style: thumbnailBanner, resizeMode: "cover", accessibilityLabel: tmp14 };
+      const obj5 = { source: obj6, style: thumbnailBanner, resizeMode: "cover", accessibilityLabel: tmp16 };
       obj6 = { uri: fieldValue.media.url };
-      tmp19 = closure_4(require("FastImage"), obj5);
+      tmp21 = closure_4(require("FastImage"), obj5);
     } else {
       const obj7 = { style: thumbnailBanner };
-      tmp19 = closure_4(tmp2(tmp3[9]).ImageSkeleton, obj7);
+      tmp21 = closure_4(tmp2(tmp3[9]).ImageSkeleton, obj7);
     }
-    tmp17 = tmp19;
+    tmp9 = tmp21;
   }
-  items2 = [tmp17, ];
+  items2 = [tmp9, ];
   if ("none" !== renderFieldTextResult.kind) {
-    let tmp23;
-    let tmp26;
+    let tmp25;
+    let tmp28;
     const obj8 = { style: tmp.heroText, children: items3 };
     if ("text" === renderFieldTextResult.kind) {
       const obj9 = { variant: "heading-lg/medium", color: "text-default", lineClamp: 2, style: emojiOverflowStyle, children: renderFieldTextResult.content };
-      tmp23 = closure_4(tmp2(tmp3[10]).Heading, obj9);
+      tmp25 = closure_4(tmp2(tmp3[10]).Heading, obj9);
     } else {
-      tmp23 = null;
+      tmp25 = null;
       if ("skeleton" === renderFieldTextResult.kind) {
-        tmp23 = closure_4(tmp2(tmp3[9]).TextSkeleton, { variant: "heading-lg/medium" });
+        tmp25 = closure_4(tmp2(tmp3[9]).TextSkeleton, { variant: "heading-lg/medium" });
       }
     }
-    items3 = [tmp23, ];
+    items3 = [tmp25, ];
     if ("text" === renderFieldTextResult1.kind) {
       const obj10 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 2, style: emojiOverflowStyle1, children: renderFieldTextResult1.content };
-      tmp26 = closure_4(tmp2(tmp3[10]).Text, obj10);
+      tmp28 = closure_4(tmp2(tmp3[10]).Text, obj10);
     } else {
-      tmp26 = null;
+      tmp28 = null;
       if ("skeleton" === renderFieldTextResult1.kind) {
-        tmp26 = closure_4(tmp2(tmp3[9]).TextSkeleton, { variant: "body-sm/normal" });
+        tmp28 = closure_4(tmp2(tmp3[9]).TextSkeleton, { variant: "body-sm/normal" });
       }
     }
-    items3[1] = tmp26;
-    tmp15Result = tmp15(tmp16, obj8);
+    items3[1] = tmp28;
+    tmp18Result = tmp18(tmp19, obj8);
   } else {
-    tmp15Result = null;
+    tmp18Result = null;
   }
-  items2[1] = tmp15Result;
-  items1[1] = closure_5(View, obj4);
-  return closure_5(View, obj3);
+  items2[1] = tmp18Result;
+  items1[1] = closure_5(flag, obj4);
+  tmp18Result2 = tmp18(tmp19, obj3);
 };

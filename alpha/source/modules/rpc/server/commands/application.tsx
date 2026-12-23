@@ -1,19 +1,19 @@
-// Module ID: 16861
-// Function ID: 16862
+// Module ID: 16863
+// Function ID: 16864
 // Name: application
-// Dependencies: [2174, 6081, 1071, 14744, 14747, 16862, 8078, 7959, 16863, 1259, 1289, 10505, 2]
+// Dependencies: [2174, 6083, 1071, 14746, 14749, 16864, 8080, 7961, 16865, 1259, 1289, 10507, 2]
 
-// Module 16861 (application)
+// Module 16863 (application)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import Constants2 from "Constants" /* 6081 */;
-import RPCErrorDefault from "RPCError" /* 7959 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 8078 */;
-import TestModeUtils from "TestModeUtils" /* 10505 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14744 */;
-import RPCHelpers from "RPCHelpers" /* 14747 */;
-import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 16862 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16863 */;
+import Constants2 from "Constants" /* 6083 */;
+import RPCErrorDefault from "RPCError" /* 7961 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 8080 */;
+import TestModeUtils from "TestModeUtils" /* 10507 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14746 */;
+import RPCHelpers from "RPCHelpers" /* 14749 */;
+import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 16864 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16865 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -87,20 +87,20 @@ let obj2 = {
   scope: RPC_LOCAL_SCOPE,
   handler(socket) {
     let obj2;
-    let obj4;
+    let obj3;
     const id = socket.socket.application.id;
     if (null == id) {
       const self = this;
       const self2 = this;
       const obj = { errorCode: metroRequire.INVALID_COMMAND };
-      const tmp5 = new RPCErrorDefault(obj, "No application.");
-      throw tmp5;
+      const tmp8 = new RPCErrorDefault(obj, "No application.");
+      throw tmp8;
     } else {
       const HTTP = HTTPUtils.HTTP;
       const request = { url: hasOwnProperty.APPLICATION_TICKET(id), body: obj2, retries: 3, oldFormErrors: true, rejectWithError: false };
       const post = HTTP.post;
-      obj2 = { test_mode: obj4.isTestModeForApplication(id) };
-      obj4 = TestModeUtils;
+      obj2 = { test_mode: obj3.isTestModeForApplication(id) };
+      obj3 = TestModeUtils;
       const postResult = post(request);
       return postResult.then((body) => body.body);
     }

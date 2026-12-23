@@ -1,17 +1,17 @@
-// Module ID: 13746
-// Function ID: 13747
+// Module ID: 13748
+// Function ID: 13749
 // Name: GuildDirectoryUtils
-// Dependencies: [13747, 38, 12, 2]
+// Dependencies: [13749, 38, 12, 2]
 // Exports: guildDirectoryEntryFromServer, orderByDateAdded, orderByTotalMemberCount, rankByDateAdded, rankGuildEntries
 
-// Module 13746 (GuildDirectoryUtils)
+// Module 13748 (GuildDirectoryUtils)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
-import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13747 */;
+import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13749 */;
 import size from "module_2" /* 2 */;
 
-const f108236 = (approximateMemberCount) => approximateMemberCount.approximateMemberCount;
-const f108237 = (createdAt) => createdAt.createdAt;
+const f108260 = (approximateMemberCount) => approximateMemberCount.approximateMemberCount;
+const f108261 = (createdAt) => createdAt.createdAt;
 const DirectoryEntryTypes = GuildDirectoryConstants.DirectoryEntryTypes;
 const result = size.fileFinishedImporting("modules/directory_channels/GuildDirectoryUtils.tsx");
 
@@ -73,24 +73,24 @@ export function guildDirectoryEntryFromServer(entry) {
 }
 export const MAX_CATEGORY_SERVERS = 5;
 export function orderByTotalMemberCount(found) {
-  const items = [f108236];
+  const items = [f108260];
   const obj = _modDef12;
   return obj.orderBy(found, items, ["desc"]);
 }
 export function orderByDateAdded(reactions) {
-  const items = [f108237];
+  const items = [f108261];
   const obj = _modDef12;
   return obj.orderBy(reactions, items, ["desc"]);
 }
 export function rankByDateAdded(arr) {
   const found = arr.filter((featurableInDirectory) => featurableInDirectory.featurableInDirectory);
-  const items = [f108237];
+  const items = [f108261];
   const obj = _modDef12;
   const orderByResult = obj.orderBy(found, items, ["desc"]);
   return orderByResult.slice(0, 5);
 }
 export function rankGuildEntries(arr) {
-  const items = [f108236];
+  const items = [f108260];
   const obj = _modDef12;
   return obj.orderBy(arr, items, ["desc"]);
 }

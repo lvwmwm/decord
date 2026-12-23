@@ -1,10 +1,10 @@
-// Module ID: 7816
-// Function ID: 7817
+// Module ID: 7818
+// Function ID: 7819
 // Name: Sheet/BottomSheet
-// Dependencies: [32, 19, 17, 7817, 21, 5396, 575, 1383, 7159, 1662, 7818, 1715, 7187, 1637, 5906, 7106, 5950, 1091, 1503, 7819, 5546, 5410, 7820, 5932, 7821, 7822, 7573, 5537, 7823, 7824, 7826, 5429, 2]
+// Dependencies: [32, 19, 17, 7819, 21, 5398, 575, 1383, 7161, 1662, 7820, 1715, 7189, 1637, 5908, 7108, 5952, 1091, 1503, 7821, 5548, 5412, 7822, 5934, 7823, 7824, 7575, 5539, 7825, 7826, 7828, 5431, 2]
 // Exports: BottomSheet, useBottomSheetBottomInset, useBottomSheetContainerStyle, useBottomSheetWidth
 
-// Module 7816 (Sheet/BottomSheet)
+// Module 7818 (Sheet/BottomSheet)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -12,18 +12,18 @@ import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import LinearGradientDefault from "LinearGradient" /* 5950 */;
-import BottomSheetModal from "BottomSheetModal" /* 7159 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
-import BottomSheetSnapPoints from "BottomSheetSnapPoints" /* 7818 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7821 */;
-import Sheet_BottomSheetBackdrop from "Sheet/BottomSheetBackdrop" /* 7822 */;
+import LinearGradientDefault from "LinearGradient" /* 5952 */;
+import BottomSheetModal from "BottomSheetModal" /* 7161 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import BottomSheetSnapPoints from "BottomSheetSnapPoints" /* 7820 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7823 */;
+import Sheet_BottomSheetBackdrop from "Sheet/BottomSheetBackdrop" /* 7824 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7817 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7819 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
@@ -42,7 +42,7 @@ let metroImportDefault;
 let metroRequire;
 let tmp2;
 let unpackModuleId;
-const NavScrim = tmp2(7573);
+const NavScrim = tmp2(7575);
 function useStartHeightContentMaxHeight(arg0) {
   let animatedHandleHeight;
   let animatedIndex;

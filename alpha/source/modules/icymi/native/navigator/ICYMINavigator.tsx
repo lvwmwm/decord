@@ -1,12 +1,12 @@
-// Module ID: 19341
-// Function ID: 19342
+// Module ID: 19343
+// Function ID: 19344
 // Name: ICYMINavigator
-// Dependencies: [21, 10887, 7532, 19342, 19293, 2]
+// Dependencies: [21, 10889, 7534, 19344, 19295, 2]
 // Exports: default
 
-// Module 19341 (ICYMINavigator)
+// Module 19343 (ICYMINavigator)
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10887 */;
+import NativeStackView from "NativeStackView" /* 10889 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

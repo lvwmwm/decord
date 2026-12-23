@@ -1,9 +1,9 @@
-// Module ID: 8916
-// Function ID: 8917
+// Module ID: 8918
+// Function ID: 8919
 // Name: EditCollectiblesCTAButton
-// Dependencies: [19, 17, 5397, 1073, 1633, 21, 5396, 575, 8917, 2183, 8532, 8918, 1114, 5834, 8919, 8920, 8519, 5832, 1637, 504, 1662, 5934, 5937, 2]
+// Dependencies: [19, 17, 5399, 1073, 1633, 21, 5398, 575, 8919, 2183, 8534, 8920, 1114, 5836, 8921, 8922, 8521, 5834, 1637, 504, 1662, 5936, 5939, 2]
 
-// Module 8916 (EditCollectiblesCTAButton)
+// Module 8918 (EditCollectiblesCTAButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,15 +12,15 @@ import intl4 from "intl" /* 1114 */;
 import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1633 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import HapticUtils from "HapticUtils" /* 5834 */;
-import components_Button_Button from "components/Button/Button" /* 5937 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8519 */;
-import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 8919 */;
-import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8920 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import HapticUtils from "HapticUtils" /* 5836 */;
+import components_Button_Button from "components/Button/Button" /* 5939 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8521 */;
+import EditCollectiblesActionCreators from "EditCollectiblesActionCreators" /* 8921 */;
+import openProductDetailsActionSheet from "openProductDetailsActionSheet" /* 8922 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -329,7 +329,7 @@ const memoResult = react.memo(function EditCollectiblesCTAButton(onLayout) {
   const items9 = [tmp.buttonRowContainer, animatedStyle, { marginBottom: bottom }];
   const View2 = tmp2(1662).View;
   let str2 = "primary";
-  const Button = tmp4(5937).Button;
+  const Button = tmp4(5939).Button;
   if (needsNitro) {
     str2 = "active";
   }

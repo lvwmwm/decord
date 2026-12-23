@@ -1,11 +1,11 @@
-// Module ID: 16845
-// Function ID: 16846
+// Module ID: 16847
+// Function ID: 16848
 // Name: isShareSurface
-// Dependencies: [5579, 2]
+// Dependencies: [5581, 2]
 // Exports: default
 
-// Module 16845 (isShareSurface)
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
+// Module 16847 (isShareSurface)
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/utils/isShareSurface.tsx");

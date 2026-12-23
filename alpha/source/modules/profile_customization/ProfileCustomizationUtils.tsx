@@ -1,17 +1,17 @@
-// Module ID: 8905
-// Function ID: 8906
+// Module ID: 8907
+// Function ID: 8908
 // Name: ProfileCustomizationUtils
-// Dependencies: [19, 8897, 8023, 5309, 504, 5403, 1114, 2]
+// Dependencies: [19, 8899, 8025, 5311, 504, 5405, 1114, 2]
 // Exports: announceAvatarDecorationChange, announcePendingAvatarChange, getProfilePreviewValue, resolveCollectiblesOverride, showRemoveAvatar, showRemoveBanner, useAvatarDecorationSettings, useAvatarsWithGuilds, useGuildMemberAndUserPendingNameplate, useGuildMemberOrUserPendingDisplayNameStyles, useProfileEffectSettings, useProfileFrameSettings, useUserAvatarDecoration, useUserProfileEffect, useUserProfileFrame
 
-// Module 8905 (ProfileCustomizationUtils)
+// Module 8907 (ProfileCustomizationUtils)
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1114 */;
-import shared from "shared" /* 5403 */;
+import shared from "shared" /* 5405 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8897 */;
-import UserProfileStore from "UserProfileStore" /* 8023 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
+import UserProfileStore from "UserProfileStore" /* 8025 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -337,6 +337,6 @@ export function announceAvatarDecorationChange(arg0, arg1) {
       tmp7 = tmp;
     }
   }
-  const AccessibilityAnnouncer = tmp7(5403).AccessibilityAnnouncer;
+  const AccessibilityAnnouncer = tmp7(5405).AccessibilityAnnouncer;
   AccessibilityAnnouncer.announce(stringResult);
 }

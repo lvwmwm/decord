@@ -1,10 +1,10 @@
-// Module ID: 8033
-// Function ID: 8034
+// Module ID: 8035
+// Function ID: 8036
 // Name: UserActionCreators
-// Dependencies: [5, 1411, 1392, 1071, 1072, 3, 1289, 572, 5770, 1352, 38, 6076, 2]
+// Dependencies: [5, 1411, 1392, 1071, 1072, 3, 1289, 572, 5772, 1352, 38, 6078, 2]
 // Exports: acceptAgreements, fetchCurrentUser, fetchMutualFriends, fetchProfile, getUser, insertStaticUser, setFlag
 
-// Module 8033 (UserActionCreators)
+// Module 8035 (UserActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -12,7 +12,7 @@ import Constants from "Constants" /* 1071 */;
 import RouteConstants from "RouteConstants" /* 1072 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import AnalyticsSchema from "AnalyticsSchema" /* 1352 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5770 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5772 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import UserStore from "UserStore" /* 1392 */;

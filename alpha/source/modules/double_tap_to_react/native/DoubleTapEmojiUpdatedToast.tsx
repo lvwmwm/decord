@@ -1,16 +1,16 @@
-// Module ID: 11976
-// Function ID: 11977
+// Module ID: 11978
+// Function ID: 11979
 // Name: DoubleTapEmojiUpdatedToast
-// Dependencies: [5397, 1395, 1419, 5906, 5405, 1114, 6114, 2]
+// Dependencies: [5399, 1395, 1419, 5908, 5407, 1114, 6116, 2]
 // Exports: getToastEmojiEntity, showDoubleTapEmojiUpdatedToast
 
-// Module 11976 (DoubleTapEmojiUpdatedToast)
+// Module 11978 (DoubleTapEmojiUpdatedToast)
 import intl3 from "intl" /* 1114 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5906 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5908 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import size from "module_2" /* 2 */;
 
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;
@@ -49,7 +49,7 @@ export function showDoubleTapEmojiUpdatedToast(emoji) {
   emoji = emoji.emoji;
   const obj = useIsScreenReaderEnabled;
   if (obj.getIsScreenReaderEnabled()) {
-    const AccessibilityAnnouncer = tmp(5405).AccessibilityAnnouncer;
+    const AccessibilityAnnouncer = tmp(5407).AccessibilityAnnouncer;
     const announce = AccessibilityAnnouncer.announce;
     const intl2 = tmp(1114).intl;
     const obj2 = { emojiName: emoji.name };

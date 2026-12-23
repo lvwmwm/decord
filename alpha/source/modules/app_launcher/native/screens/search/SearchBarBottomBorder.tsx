@@ -1,17 +1,17 @@
-// Module ID: 13551
-// Function ID: 13552
+// Module ID: 13553
+// Function ID: 13554
 // Name: SearchBarBottomBorder
-// Dependencies: [19, 21, 5396, 575, 1662, 5934, 5940, 2]
+// Dependencies: [19, 21, 5398, 575, 1662, 5936, 5942, 2]
 // Exports: usePinnedSearchBarBottomBorder
 
-// Module 13551 (SearchBarBottomBorder)
+// Module 13553 (SearchBarBottomBorder)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import spring_spring from "spring/spring" /* 5934 */;
-import springPresets from "springPresets" /* 5940 */;
+import spring_spring from "spring/spring" /* 5936 */;
+import springPresets from "springPresets" /* 5942 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

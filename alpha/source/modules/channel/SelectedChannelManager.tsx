@@ -1,18 +1,18 @@
-// Module ID: 20837
-// Function ID: 20838
+// Module ID: 20840
+// Function ID: 20841
 // Name: SelectedChannelManager
-// Dependencies: [2140, 5300, 5765, 1071, 7783, 9202, 6237, 1100, 572, 2]
+// Dependencies: [2140, 5302, 5767, 1071, 7785, 9204, 6239, 1100, 572, 2]
 
-// Module 20837 (SelectedChannelManager)
+// Module 20840 (SelectedChannelManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
-import SelectedChannelStore2 from "SelectedChannelStore" /* 5300 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6237 */;
-import transitionToGuild from "transitionToGuild" /* 9202 */;
+import SelectedChannelStore2 from "SelectedChannelStore" /* 5302 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
+import transitionToGuild from "transitionToGuild" /* 9204 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;
 
 const SelectedChannelStore = SelectedChannelStore2;

@@ -1,20 +1,20 @@
-// Module ID: 14252
-// Function ID: 14253
+// Module ID: 14254
+// Function ID: 14255
 // Name: ForumTagFilterActionSheet
-// Dependencies: [32, 19, 6281, 12929, 1071, 21, 5396, 8446, 5932, 7874, 7815, 1114, 9377, 7159, 7111, 7019, 504, 7796, 1419, 2]
+// Dependencies: [32, 19, 6283, 12931, 1071, 21, 5398, 8448, 5934, 7876, 7817, 1114, 9379, 7161, 7113, 7021, 504, 7798, 1419, 2]
 // Exports: default
 
-// Module 14252 (ForumTagFilterActionSheet)
+// Module 14254 (ForumTagFilterActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import EmojiDefault from "Emoji" /* 7796 */;
-import Tracking from "Tracking" /* 8446 */;
+import EmojiDefault from "Emoji" /* 7798 */;
+import Tracking from "Tracking" /* 8448 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6281 */;
-import ForumChannelStore from "ForumChannelStore" /* 12929 */;
+import EmojiStore from "EmojiStore" /* 6283 */;
+import ForumChannelStore from "ForumChannelStore" /* 12931 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let set;

@@ -1,13 +1,13 @@
-// Module ID: 6223
-// Function ID: 6224
+// Module ID: 6225
+// Function ID: 6226
 // Name: UserTrialOfferRecord
-// Dependencies: [1412, 6224, 1394, 6225, 2]
+// Dependencies: [1412, 6226, 1394, 6227, 2]
 
-// Module 6223 (UserTrialOfferRecord)
+// Module 6225 (UserTrialOfferRecord)
 import PremiumConstants from "PremiumConstants" /* 1394 */;
-import OfferDateUtils from "OfferDateUtils" /* 6225 */;
+import OfferDateUtils from "OfferDateUtils" /* 6227 */;
 import Record from "Record" /* 1412 */;
-import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6224 */;
+import SubscriptionTrialRecord from "SubscriptionTrialRecord" /* 6226 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = PremiumConstants.PREMIUM_TIER_2_REFERRAL_TRIAL_ID;

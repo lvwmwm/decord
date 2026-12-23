@@ -1,25 +1,25 @@
-// Module ID: 14618
-// Function ID: 14619
+// Module ID: 14620
+// Function ID: 14621
 // Name: PremiumPlanSelectYearlyUpsellModal
-// Dependencies: [32, 19, 17, 2199, 6202, 14604, 1394, 1082, 21, 5396, 6008, 6266, 10342, 504, 2034, 5955, 6119, 14619, 1189, 1114, 2183, 5937, 2]
+// Dependencies: [32, 19, 17, 2199, 6204, 14606, 1394, 1082, 21, 5398, 6010, 6268, 10344, 504, 2034, 5957, 6121, 14621, 1189, 1114, 2183, 5939, 2]
 // Exports: default
 
-// Module 14618 (PremiumPlanSelectYearlyUpsellModal)
+// Module 14620 (PremiumPlanSelectYearlyUpsellModal)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1082 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
-import AlertDefault from "Alert" /* 5955 */;
-import TextStylesDefault from "TextStyles" /* 6008 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import LegacyTokens from "LegacyTokens" /* 6266 */;
-import PremiumPlanSelectStore from "PremiumPlanSelectStore" /* 14604 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14619 */;
+import AlertDefault from "Alert" /* 5957 */;
+import TextStylesDefault from "TextStyles" /* 6010 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import LegacyTokens from "LegacyTokens" /* 6268 */;
+import PremiumPlanSelectStore from "PremiumPlanSelectStore" /* 14606 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14621 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import IAPStore from "IAPStore" /* 6202 */;
+import IAPStore from "IAPStore" /* 6204 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -77,7 +77,7 @@ export default function PremiumPlanSelectYearlyUpsellModal(arg0) {
   const tmp2 = usePremiumPlanSelectStore((isPurchasing) => isPurchasing.isPurchasing);
   [tmp4, c3] = _slicedToArray(react.useState(null), 2);
   const tmp3 = _slicedToArray(react.useState(null), 2);
-  const obj2 = productId(10342);
+  const obj2 = productId(10344);
   const premiumBundledItemsFromProductId = obj2.getPremiumBundledItemsFromProductId(productId);
   let items = [LocaleStore];
   const obj3 = productId(504);
@@ -140,7 +140,7 @@ export default function PremiumPlanSelectYearlyUpsellModal(arg0) {
       disabled: tmp2 || tmp9[1],
       loading: "upsell" === tmp4 && tmp2
     };
-    Button = tmp5(5937).Button;
+    Button = tmp5(5939).Button;
     intl3 = tmp5(1114).intl;
     obj14 = { price: orderPriceString };
     items2[3] = closure_10(View, obj12);
@@ -155,12 +155,12 @@ export default function PremiumPlanSelectYearlyUpsellModal(arg0) {
       disabled: tmp2 || tmp9[1],
       loading: "default" === tmp4 && tmp2
     };
-    Button2 = tmp5(5937).Button;
+    Button2 = tmp5(5939).Button;
     intl4 = tmp5(1114).intl;
     items2[4] = closure_10(View, obj15);
     const obj17 = { style: tmp.cancelButton, children: closure_10(Button3, obj18) };
     obj18 = { variant: "tertiary", text: intl5.string(productId(1114).t.cpT0Cq), onPress: onClose };
-    Button3 = tmp5(5937).Button;
+    Button3 = tmp5(5939).Button;
     intl5 = tmp5(1114).intl;
     items2[5] = closure_10(View, obj17);
     return closure_10(tmp19, obj5);

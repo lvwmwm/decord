@@ -1,15 +1,15 @@
-// Module ID: 14168
-// Function ID: 14169
+// Module ID: 14170
+// Function ID: 14171
 // Name: BookIllocon
-// Dependencies: [19, 21, 14169, 14170, 14171, 7120, 6119, 2]
+// Dependencies: [19, 21, 14171, 14172, 14173, 7122, 6121, 2]
 
-// Module 14168 (BookIllocon)
+// Module 14170 (BookIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import react_native from "react-native" /* 7120 */;
-import _modDef14169 from "module_14169" /* 14169 */;
-import _modDef14170 from "module_14170" /* 14170 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import react_native from "react-native" /* 7122 */;
 import _modDef14171 from "module_14171" /* 14171 */;
+import _modDef14172 from "module_14172" /* 14172 */;
+import _modDef14173 from "module_14173" /* 14173 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -32,19 +32,19 @@ class BookIllocon {
     }, items);
     obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
     FastImageDefault;
-    obj2 = num(7120);
+    obj2 = num(7122);
     return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
   }
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef14169 };
+let obj2 = { uri: _modDef14171 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef14170 };
-({ uri: _modDef14170 });
-obj[3] = { uri: _modDef14171 };
+obj[2] = { uri: _modDef14172 };
+({ uri: _modDef14172 });
+obj[3] = { uri: _modDef14173 };
 BookIllocon.asset = { kind: "illocon", width: 64, height: 64 };
-({ uri: _modDef14171 });
+({ uri: _modDef14173 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BookIllocon.native.tsx");
 

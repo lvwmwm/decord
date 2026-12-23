@@ -1,15 +1,15 @@
-// Module ID: 7888
-// Function ID: 7889
+// Module ID: 7890
+// Function ID: 7891
 // Name: GuildCapUpsellHooks
-// Dependencies: [5260, 1392, 1071, 504, 7889, 2183, 2]
+// Dependencies: [5262, 1392, 1071, 504, 7891, 2183, 2]
 // Exports: hasIncreasedGuildCap, hideInlineGuildCapUpsell, isAtGuildCapAndNonPremium, useShouldShowInlineGuildCapUpsell
 
-// Module 7888 (GuildCapUpsellHooks)
+// Module 7890 (GuildCapUpsellHooks)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import HotspotStore2 from "HotspotStore" /* 7889 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import HotspotStore2 from "HotspotStore" /* 7891 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 

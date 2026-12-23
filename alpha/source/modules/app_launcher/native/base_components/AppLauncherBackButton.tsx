@@ -1,13 +1,13 @@
-// Module ID: 13586
-// Function ID: 13587
+// Module ID: 13588
+// Function ID: 13589
 // Name: AppLauncherBackButton
-// Dependencies: [19, 21, 1510, 8271, 7053, 7105, 1114, 2]
+// Dependencies: [19, 21, 1510, 8273, 7055, 7107, 1114, 2]
 // Exports: default
 
-// Module 13586 (AppLauncherBackButton)
+// Module 13588 (AppLauncherBackButton)
 import Fragment from "Fragment" /* 21 */;
 import Link from "Link" /* 1510 */;
-import IconButton2 from "IconButton" /* 8271 */;
+import IconButton2 from "IconButton" /* 8273 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -25,6 +25,6 @@ export default function AppLauncherBackButton(onPress) {
   const intl = tmp(1114).intl;
   const string = intl.string;
   const t = tmp(1114).t;
-  return <IconButton size="sm" variant="secondary-overlay" icon={importDefault(canGoBackResult ? 7053 : 7105)} onPress={onPress} accessibilityLabel={string(canGoBackResult ? t["13/7kX"] : t.cpT0Cq)} maxFontSizeMultiplier={1.5} />;
+  return <IconButton size="sm" variant="secondary-overlay" icon={importDefault(canGoBackResult ? 7055 : 7107)} onPress={onPress} accessibilityLabel={string(canGoBackResult ? t["13/7kX"] : t.cpT0Cq)} maxFontSizeMultiplier={1.5} />;
 };
 export const BACK_BUTTON_SIZE = 32;

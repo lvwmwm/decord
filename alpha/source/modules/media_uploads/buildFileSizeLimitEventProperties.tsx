@@ -1,10 +1,10 @@
-// Module ID: 10185
-// Function ID: 10186
+// Module ID: 10187
+// Function ID: 10188
 // Name: buildFileSizeLimitEventProperties
 // Dependencies: [2]
 // Exports: buildFileSizeLimitEventProperties
 
-// Module 10185 (buildFileSizeLimitEventProperties)
+// Module 10187 (buildFileSizeLimitEventProperties)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/media_uploads/buildFileSizeLimitEventProperties.tsx");

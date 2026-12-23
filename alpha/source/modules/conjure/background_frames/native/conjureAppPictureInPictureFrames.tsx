@@ -1,40 +1,40 @@
-// Module ID: 19904
-// Function ID: 19905
+// Module ID: 19906
+// Function ID: 19907
 // Name: conjureAppPictureInPictureFrames
-// Dependencies: [2174, 5577, 1196, 15539, 5550, 5578, 19903, 7998, 19900, 19905, 8020, 504, 14274, 6114, 1114, 4497, 10104, 2]
+// Dependencies: [2174, 5579, 1196, 15541, 5552, 5580, 19905, 8000, 19902, 19907, 8022, 504, 14276, 6116, 1114, 4499, 10106, 2]
 // Exports: enterConjureAppPictureInPicture, exitConjureAppPictureInPicture, getFloatableFrames, getStrandedFloatingFrames, useConjureAppPictureInPictureFrameIds
 
-// Module 19904 (conjureAppPictureInPictureFrames)
+// Module 19906 (conjureAppPictureInPictureFrames)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7998 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10104 */;
-import closeFrameDefault from "closeFrame" /* 14274 */;
-import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 19900 */;
-import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 19903 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
+import conjurePreviewSurface from "conjurePreviewSurface" /* 8000 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10106 */;
+import closeFrameDefault from "closeFrame" /* 14276 */;
+import conjureBackgroundFrameRules from "conjureBackgroundFrameRules" /* 19902 */;
+import isConjureAppChannelFrameDefault from "isConjureAppChannelFrame" /* 19905 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import FramesStore from "FramesStore" /* 5577 */;
+import FramesStore from "FramesStore" /* 5579 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
-import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15539 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
-import FramesConstants from "FramesConstants" /* 5578 */;
+import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15541 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
+import FramesConstants from "FramesConstants" /* 5580 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
 let metroRequire;
-const f121933 = (id) => id.id;
+const f121963 = (id) => id.id;
 function canFloat(id) {
   let tmp3;
   if (isConjureAppChannelFrameDefault(id)) {
     const obj = conjureBackgroundFrameRules;
     tmp3 = !obj.isBuilderPreviewFrame(id);
   } else {
-    tmp3 = tmp(19905)(id);
+    tmp3 = tmp(19907)(id);
   }
   if (tmp3) {
-    tmp3 = tmp(8020)(id, UnsyncedUserSettingsStore);
+    tmp3 = tmp(8022)(id, UnsyncedUserSettingsStore);
   }
   if (tmp3) {
     const mainFrame = FramesStore.getMainFrame();
@@ -52,10 +52,10 @@ function isConjureAppPictureInPictureFrame(frame) {
     const obj = conjureBackgroundFrameRules;
     tmp3 = !obj.isBuilderPreviewFrame(frame);
   } else {
-    tmp3 = tmp(19905)(frame);
+    tmp3 = tmp(19907)(frame);
   }
   if (tmp3) {
-    tmp3 = tmp(8020)(frame, UnsyncedUserSettingsStore);
+    tmp3 = tmp(8022)(frame, UnsyncedUserSettingsStore);
   }
   if (tmp3) {
     const mainFrame = FramesStore.getMainFrame();
@@ -78,7 +78,7 @@ function isConjureAppPictureInPictureFrame(frame) {
 function getConjureAppPictureInPictureFrameIds() {
   const allFrames = FramesStore.getAllFrames();
   const found = allFrames.filter(isConjureAppPictureInPictureFrame);
-  return found.map(f121933);
+  return found.map(f121963);
 }
 function closeToMakeRoom(arg0) {
   let intl;
@@ -99,7 +99,7 @@ function closeToMakeRoom(arg0) {
   }
   closeFrameDefault(arg0);
   if (null != tmp3) {
-    const obj = { text: intl.formatToPlainString(_modDef4497.jmMirO, obj2) };
+    const obj = { text: intl.formatToPlainString(_modDef4499.jmMirO, obj2) };
     const open = ToastActionCreatorsDefault.open;
     ToastActionCreatorsDefault;
     intl = intl2.intl;
@@ -170,10 +170,10 @@ export function enterConjureAppPictureInPicture(id) {
       const obj2 = conjureBackgroundFrameRules;
       tmp2 = !obj2.isBuilderPreviewFrame(frame);
     } else {
-      tmp2 = tmp13(19905)(frame);
+      tmp2 = tmp13(19907)(frame);
     }
     if (tmp2) {
-      tmp2 = tmp13(8020)(frame, UnsyncedUserSettingsStore);
+      tmp2 = tmp13(8022)(frame, UnsyncedUserSettingsStore);
     }
     if (tmp2) {
       const mainFrame = obj.getMainFrame();
@@ -188,7 +188,7 @@ export function enterConjureAppPictureInPicture(id) {
       if (!isConjureAppPictureInPictureFrame(frame)) {
         const allFrames = obj.getAllFrames();
         const found = allFrames.filter(tmp7);
-        const mapped = found.map(f121933);
+        const mapped = found.map(f121963);
         const _Math = Math;
         const substr = mapped.slice(0, Math.max(0, mapped.length - 2 + 1));
         const item = substr.forEach(closeToMakeRoom);

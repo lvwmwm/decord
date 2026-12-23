@@ -1,11 +1,11 @@
-// Module ID: 14677
-// Function ID: 14678
+// Module ID: 14679
+// Function ID: 14680
 // Name: useVideoSpinnerTimer
-// Dependencies: [32, 19, 14678, 2]
+// Dependencies: [32, 19, 14680, 2]
 // Exports: default
 
-// Module 14677 (useVideoSpinnerTimer)
-import VideoSpinnerTimer from "VideoSpinnerTimer" /* 14678 */;
+// Module 14679 (useVideoSpinnerTimer)
+import VideoSpinnerTimer from "VideoSpinnerTimer" /* 14680 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

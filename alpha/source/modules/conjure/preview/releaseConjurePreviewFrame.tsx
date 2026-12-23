@@ -1,13 +1,13 @@
-// Module ID: 8019
-// Function ID: 8020
+// Module ID: 8021
+// Function ID: 8022
 // Name: releaseConjurePreviewFrame
-// Dependencies: [1196, 7998, 8020, 8021, 2]
+// Dependencies: [1196, 8000, 8022, 8023, 2]
 // Exports: default
 
-// Module 8019 (releaseConjurePreviewFrame)
-import conjurePreviewSurface from "conjurePreviewSurface" /* 7998 */;
-import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 8020 */;
-import leaveFrame from "leaveFrame" /* 8021 */;
+// Module 8021 (releaseConjurePreviewFrame)
+import conjurePreviewSurface from "conjurePreviewSurface" /* 8000 */;
+import frameRunsInBackgroundDefault from "frameRunsInBackground" /* 8022 */;
+import leaveFrame from "leaveFrame" /* 8023 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 8521
-// Function ID: 8522
+// Module ID: 8523
+// Function ID: 8524
 // Name: CollectiblesCategoryRecord
-// Dependencies: [8522, 8529, 2121, 8531, 8532, 2]
+// Dependencies: [8524, 8531, 2121, 8533, 8534, 2]
 
-// Module 8521 (CollectiblesCategoryRecord)
+// Module 8523 (CollectiblesCategoryRecord)
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8531 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8532 */;
-import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8522 */;
-import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8529 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8533 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8534 */;
+import CollectiblesProductRecord from "CollectiblesProductRecord" /* 8524 */;
+import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8531 */;
 import size from "module_2" /* 2 */;
 
 class CollectiblesCategoryRecord extends CollectiblesStoreListingRecord {

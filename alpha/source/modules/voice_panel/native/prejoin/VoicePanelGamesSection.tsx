@@ -1,21 +1,21 @@
-// Module ID: 20527
-// Function ID: 20528
+// Module ID: 20530
+// Function ID: 20531
 // Name: VoicePanelGamesSection
-// Dependencies: [19, 21, 9570, 9595, 9604, 1114, 9572, 7020, 20528, 9507, 2]
+// Dependencies: [19, 21, 9572, 9597, 9606, 1114, 9574, 7022, 20531, 9509, 2]
 
-// Module 20527 (VoicePanelGamesSection)
+// Module 20530 (VoicePanelGamesSection)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
-import FormComponents from "FormComponents" /* 9507 */;
-import useGame from "useGame" /* 9570 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9595 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9604 */;
-import useVoiceChannelGamesDefault from "useVoiceChannelGames" /* 20528 */;
+import FormComponents from "FormComponents" /* 9509 */;
+import useGame from "useGame" /* 9572 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9597 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9606 */;
+import useVoiceChannelGamesDefault from "useVoiceChannelGames" /* 20531 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
-const GameActivityIconDefault = tmp3(9572);
+const GameActivityIconDefault = tmp3(9574);
 function GameRow(gameId) {
   let intl2;
   let obj6;
@@ -38,7 +38,7 @@ function GameRow(gameId) {
       name = intl.string(tmp(1114).t.GIWFlF);
     }
     const tmp7 = jsx(GameActivityIconDefault, { game: data, size: 32, fallback: "placeholder" });
-    const TableRow = tmp(7020).TableRow;
+    const TableRow = tmp(7022).TableRow;
     const tmp6 = jsx;
     if (null == tmp4Result) {
       obj5 = { icon: tmp7, label: name, disabled: true };

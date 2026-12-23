@@ -1,15 +1,15 @@
-// Module ID: 11024
-// Function ID: 11025
+// Module ID: 11026
+// Function ID: 11027
 // Name: openConjureDestination
-// Dependencies: [502, 8977, 5975, 11025, 5832, 11036, 2128, 11056, 2]
+// Dependencies: [502, 8979, 5977, 11027, 5834, 11038, 2128, 11058, 2]
 // Exports: canOpenConjureOverlay, canPinConjureAppToRail, openConjureAppSettings, openConjureDestination, openConjurePatchNotesEditor, openOwnProfileWidgets
 
-// Module 11024 (openConjureDestination)
+// Module 11026 (openConjureDestination)
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
-import Constants from "Constants" /* 8977 */;
-import openConjureDestinationShared from "openConjureDestinationShared" /* 11025 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
+import Constants from "Constants" /* 8979 */;
+import openConjureDestinationShared from "openConjureDestinationShared" /* 11027 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -40,10 +40,10 @@ export function openConjureDestination(destination, transitionToGuildFirst) {
 }
 export function openConjurePatchNotesEditor(editorProps) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(11036, dependencyMap.paths), "ConjurePublishNotesSheet", editorProps);
+  obj.openLazy(asyncRequire(11038, dependencyMap.paths), "ConjurePublishNotesSheet", editorProps);
 }
 export function openConjureAppSettings(projectId, guildId) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { projectId, guildId, initialTab: "app", isPreview: true };
-  obj.openLazy(asyncRequire(11056, dependencyMap.paths), "ConjureSettingsSheet", obj2);
+  obj.openLazy(asyncRequire(11058, dependencyMap.paths), "ConjureSettingsSheet", obj2);
 }

@@ -1,19 +1,19 @@
-// Module ID: 6030
-// Function ID: 6031
+// Module ID: 6032
+// Function ID: 6033
 // Name: experiment
-// Dependencies: [32, 1199, 1228, 1229, 6031, 6032, 2]
+// Dependencies: [32, 1199, 1228, 1229, 6033, 6034, 2]
 
-// Module 6030 (experiment)
+// Module 6032 (experiment)
 import _mod1199 from "module_1199" /* 1199 */;
 import timestamp from "timestamp" /* 1228 */;
 import wrappers from "wrappers" /* 1229 */;
-import rules from "rules" /* 6031 */;
-import duration from "duration" /* 6032 */;
+import rules from "rules" /* 6033 */;
+import duration from "duration" /* 6034 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7;
+let internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7, internalBinaryWrite8;
 
 let tmp;
 let tmp2;
@@ -546,7 +546,7 @@ class Experiment$Type extends MessageType {
     }
     if (id.experimentSizeLimitOverride) {
       const Int32Value2 = wrappers.Int32Value;
-      const internalBinaryWrite8 = Int32Value2.internalBinaryWrite;
+      internalBinaryWrite8 = Int32Value2.internalBinaryWrite;
       const experimentSizeLimitOverride = id.experimentSizeLimitOverride;
       const tagResult24 = tag.tag(53, _mod1199.WireType.LengthDelimited);
       const internalBinaryWrite8Result = internalBinaryWrite8(experimentSizeLimitOverride, tagResult24.fork(), writeUnknownFields);

@@ -1,20 +1,20 @@
-// Module ID: 19573
-// Function ID: 19574
+// Module ID: 19575
+// Function ID: 19576
 // Name: AppLauncherActionSheet
-// Dependencies: [32, 19, 1508, 21, 1662, 12700, 11200, 12701, 7816, 13535, 13657, 7819, 2]
+// Dependencies: [32, 19, 1508, 21, 1662, 12702, 11202, 12703, 7818, 13537, 13659, 7821, 2]
 // Exports: useAppLauncherActionSheet
 
-// Module 19573 (AppLauncherActionSheet)
+// Module 19575 (AppLauncherActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1508 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
-import reactDefault from "react" /* 7819 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11200 */;
-import AppLauncherContext from "AppLauncherContext" /* 12700 */;
-import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12701 */;
-import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 13535 */;
-import getAppDMApplication from "getAppDMApplication" /* 13657 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
+import reactDefault from "react" /* 7821 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11202 */;
+import AppLauncherContext from "AppLauncherContext" /* 12702 */;
+import useDefaultAppLauncherWidth from "useDefaultAppLauncherWidth" /* 12703 */;
+import AppLauncherNavigatorDefault from "AppLauncherNavigator" /* 13537 */;
+import getAppDMApplication from "getAppDMApplication" /* 13659 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

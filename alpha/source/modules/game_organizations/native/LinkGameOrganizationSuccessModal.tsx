@@ -1,25 +1,25 @@
-// Module ID: 21135
-// Function ID: 21136
+// Module ID: 21138
+// Function ID: 21139
 // Name: LinkGameOrganizationSuccessModal
-// Dependencies: [19, 5260, 21112, 21, 5971, 504, 8213, 8215, 5922, 575, 12817, 7842, 6871, 21117, 1114, 2771, 12783, 5937, 7532, 7048, 12621, 2]
+// Dependencies: [19, 5262, 21115, 21, 5973, 504, 8215, 8217, 5924, 575, 12819, 7844, 6873, 21120, 1114, 2771, 12785, 5939, 7534, 7050, 12623, 2]
 // Exports: default
 
-// Module 21135 (LinkGameOrganizationSuccessModal)
+// Module 21138 (LinkGameOrganizationSuccessModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2771 from "module_2771" /* 2771 */;
-import Stack_Stack from "Stack/Stack" /* 5922 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
-import GuildIcon from "GuildIcon" /* 6871 */;
-import NavigatorHeader from "NavigatorHeader" /* 7048 */;
-import GameIcon from "GameIcon" /* 7842 */;
-import ModalScreen2 from "ModalScreen" /* 8213 */;
-import ModalContent2 from "ModalContent" /* 8215 */;
-import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12817 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21112 */;
-import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 21117 */;
+import Stack_Stack from "Stack/Stack" /* 5924 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import GuildIcon from "GuildIcon" /* 6873 */;
+import NavigatorHeader from "NavigatorHeader" /* 7050 */;
+import GameIcon from "GameIcon" /* 7844 */;
+import ModalScreen2 from "ModalScreen" /* 8215 */;
+import ModalContent2 from "ModalContent" /* 8217 */;
+import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12819 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21115 */;
+import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 21120 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -81,9 +81,9 @@ function LinkGameOrganizationSuccessScreen(arg0) {
   items1[1] = closure_5(tmp6Result6, obj8);
   items2 = [closure_5(ModalContent, obj7), ];
   const obj10 = { children: closure_5(Button, obj11) };
-  const ModalFooter = tmp(12783).ModalFooter;
+  const ModalFooter = tmp(12785).ModalFooter;
   obj11 = { text: intl3.string(_modDef2771.jlrwIu), size: "lg", onPress: closeLinkGameOrganizationSuccessModal };
-  Button = tmp(5937).Button;
+  Button = tmp(5939).Button;
   intl3 = tmp(1114).intl;
   items2[1] = closure_5(ModalFooter, obj10);
   return closure_6(ModalScreen, obj6);

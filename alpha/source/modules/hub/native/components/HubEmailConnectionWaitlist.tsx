@@ -1,16 +1,16 @@
-// Module ID: 14221
-// Function ID: 14222
+// Module ID: 14223
+// Function ID: 14224
 // Name: HubEmailConnectionWaitlist
-// Dependencies: [19, 17, 1071, 21, 5396, 575, 1509, 5906, 1114, 8091, 5916, 6119, 14222, 1189, 5923, 5937, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 1509, 5908, 1114, 8093, 5918, 6121, 14224, 1189, 5925, 5939, 2]
 // Exports: default
 
-// Module 14221 (HubEmailConnectionWaitlist)
+// Module 14223 (HubEmailConnectionWaitlist)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -68,7 +68,7 @@ export default function HubEmailConnectionWaitlist(arg0) {
     let closure_1;
     let closure_2;
     let timeout;
-    const f145450 = () => {
+    const f145486 = () => {
       const obj = closure_0(closure_2[10]);
       const obj2 = { ref };
       return obj.setAccessibilityFocus(obj2);
@@ -79,7 +79,7 @@ export default function HubEmailConnectionWaitlist(arg0) {
         let timeout;
         if (null == timeout) {
           const _setTimeout = setTimeout;
-          timeout = setTimeout(f145450, 300);
+          timeout = setTimeout(f145486, 300);
         }
       }
       navigation = navigation.addListener("transitionEnd", (data) => {
@@ -87,7 +87,7 @@ export default function HubEmailConnectionWaitlist(arg0) {
         if (!data.data.closing) {
           if (null == timeout) {
             const _setTimeout = setTimeout;
-            timeout = setTimeout(f145450, 300);
+            timeout = setTimeout(f145486, 300);
           }
         }
       });

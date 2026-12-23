@@ -1,17 +1,17 @@
-// Module ID: 11151
-// Function ID: 11152
+// Module ID: 11153
+// Function ID: 11154
 // Name: TagGraphic
-// Dependencies: [19, 17, 21, 5396, 575, 11148, 6119, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 11150, 6121, 2]
 // Exports: TagGraphic
 
-// Module 11151 (TagGraphic)
+// Module 11153 (TagGraphic)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import TagGroupTypes from "TagGroupTypes" /* 11148 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import TagGroupTypes from "TagGroupTypes" /* 11150 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 const View = react_native.View;

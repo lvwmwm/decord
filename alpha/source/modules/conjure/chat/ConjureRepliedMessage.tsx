@@ -1,17 +1,17 @@
-// Module ID: 19630
-// Function ID: 19631
+// Module ID: 19632
+// Function ID: 19633
 // Name: ConjureRepliedMessage
-// Dependencies: [7978, 7976, 2]
+// Dependencies: [7980, 7978, 2]
 // Exports: canReplyToConjureMessage, conjureMessageReplyId, conjureReplyPreviewFallback, repliedMessagesById
 
-// Module 19630 (ConjureRepliedMessage)
-import conjureChatTurns from "conjureChatTurns" /* 7976 */;
-import conjureChatHistory from "conjureChatHistory" /* 7978 */;
+// Module 19632 (ConjureRepliedMessage)
+import conjureChatTurns from "conjureChatTurns" /* 7978 */;
+import conjureChatHistory from "conjureChatHistory" /* 7980 */;
 import size from "module_2" /* 2 */;
 
 let map;
 
-const f121271 = (name) => name.name;
+const f121301 = (name) => name.name;
 function hasDurableReplyId(id) {
   const isMatch = re2.test(id);
   const tmp2 = !isMatch && !id.startsWith("optimistic:");
@@ -41,7 +41,7 @@ function repliedMessageFromChatMessage(content, arg1) {
     if (null != content.attachments) {
       if (content.attachments.length > 0) {
         const attachments = content.attachments;
-        const mapped = attachments.map(f121271);
+        const mapped = attachments.map(f121301);
         trimmed = mapped.join(", ");
       }
     }
@@ -54,7 +54,7 @@ function repliedMessageFromChatMessage(content, arg1) {
         const tmp4 = require;
         if (!id.startsWith(conjureChatHistory.TURN_ENTRY_PREFIX)) {
           const _HermesInternal = HermesInternal;
-          id2 = "" + tmp4(7978).TURN_ENTRY_PREFIX + content.turn_id;
+          id2 = "" + tmp4(7980).TURN_ENTRY_PREFIX + content.turn_id;
         }
         const obj = { id: id2, role: content.role, content: str };
         if ("user" === content.role) {
@@ -93,7 +93,7 @@ export function conjureMessageReplyId(role) {
         const tmp2 = require;
         if (!id.startsWith(conjureChatHistory.TURN_ENTRY_PREFIX)) {
           const _HermesInternal = HermesInternal;
-          id2 = "" + tmp2(7978).TURN_ENTRY_PREFIX + role.turn_id;
+          id2 = "" + tmp2(7980).TURN_ENTRY_PREFIX + role.turn_id;
         }
         return id2;
       }
@@ -119,7 +119,7 @@ export function conjureReplyPreviewFallback(proposal) {
   if (null != proposal.attachments) {
     if (proposal.attachments.length > 0) {
       const attachments = proposal.attachments;
-      const mapped = attachments.map(f121271);
+      const mapped = attachments.map(f121301);
       trimmed = mapped.join(", ");
     }
   }
@@ -135,7 +135,7 @@ export function canReplyToConjureMessage(message, arg1) {
           const tmp3 = require;
           if (!id.startsWith(conjureChatHistory.TURN_ENTRY_PREFIX)) {
             const _HermesInternal = HermesInternal;
-            id2 = "" + tmp3(7978).TURN_ENTRY_PREFIX + message.turn_id;
+            id2 = "" + tmp3(7980).TURN_ENTRY_PREFIX + message.turn_id;
           }
           const isMatch = re2.test(id2);
           const tmp8 = !isMatch && !id2.startsWith("optimistic:");

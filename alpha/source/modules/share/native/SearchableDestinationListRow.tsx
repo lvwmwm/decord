@@ -1,15 +1,15 @@
-// Module ID: 18930
-// Function ID: 18931
+// Module ID: 18932
+// Function ID: 18933
 // Name: SearchableDestinationListRow
-// Dependencies: [19, 21, 9221, 9219, 10817, 10014, 10872, 10874, 1258, 2]
+// Dependencies: [19, 21, 9223, 9221, 10819, 10016, 10874, 10876, 1258, 2]
 // Exports: default
 
-// Module 18930 (SearchableDestinationListRow)
+// Module 18932 (SearchableDestinationListRow)
 import Fragment from "Fragment" /* 21 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import formatResults from "formatResults" /* 9219 */;
-import _mod9221 from "module_9221" /* 9221 */;
-import UserSearchUtils from "UserSearchUtils" /* 10014 */;
+import formatResults from "formatResults" /* 9221 */;
+import _mod9223 from "module_9223" /* 9223 */;
+import UserSearchUtils from "UserSearchUtils" /* 10016 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -24,7 +24,7 @@ export default function SearchableDestinationListRow(result) {
   const onPressDestination = result.onPressDestination;
   const merged = Object.assign(result, Object.assign({ result: 0, onPressDestination: 0 }));
   ({ type, record } = result);
-  if (type === _mod9221.AutocompleterResultTypes.HEADER) {
+  if (type === _mod9223.AutocompleterResultTypes.HEADER) {
     return null;
   } else {
     let fn;
@@ -34,23 +34,23 @@ export default function SearchableDestinationListRow(result) {
         return onPressDestination(obj.getDestinationIdFromResult(require));
       };
     }
-    if (_mod9221.AutocompleterResultTypes.USER === type) {
-      onPressDestination(10817);
+    if (_mod9223.AutocompleterResultTypes.USER === type) {
+      onPressDestination(10819);
       const merged1 = Object.assign(merged);
       const tmp2Result = UserSearchUtils;
       return <tmp18 user={record} type={tmp2Result.getRelationshipType(record.id)} onPress={fn} />;
-    } else if (_mod9221.AutocompleterResultTypes.GROUP_DM === type) {
-      onPressDestination(10872);
+    } else if (_mod9223.AutocompleterResultTypes.GROUP_DM === type) {
+      onPressDestination(10874);
       const merged2 = Object.assign(merged);
       return <tmp12 channel={record} onPress={fn} />;
     } else {
-      if (_mod9221.AutocompleterResultTypes.TEXT_CHANNEL !== type) {
-        if (_mod9221.AutocompleterResultTypes.VOICE_CHANNEL !== type) {
+      if (_mod9223.AutocompleterResultTypes.TEXT_CHANNEL !== type) {
+        if (_mod9223.AutocompleterResultTypes.VOICE_CHANNEL !== type) {
           const tmp2Result2 = GlobalUtils;
           return tmp2Result2.assertNever(type);
         }
       }
-      onPressDestination(10874);
+      onPressDestination(10876);
       const merged3 = Object.assign(merged);
       return <tmp6 channel={record} onPress={fn} />;
     }

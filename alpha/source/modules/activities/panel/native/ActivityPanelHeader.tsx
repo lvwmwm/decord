@@ -1,28 +1,28 @@
-// Module ID: 20419
-// Function ID: 20420
+// Module ID: 20422
+// Function ID: 20423
 // Name: ActivityPanelHeader
-// Dependencies: [32, 19, 17, 5247, 5580, 1082, 21, 5396, 575, 1637, 1715, 20416, 5429, 7187, 20420, 504, 7838, 20421, 20425, 20426, 20258, 20411, 2]
+// Dependencies: [32, 19, 17, 5249, 5582, 1082, 21, 5398, 575, 1637, 1715, 20419, 5431, 7189, 20423, 504, 7840, 20424, 20428, 20429, 20261, 20414, 2]
 // Exports: useBaseActivityPanelHeader
 
-// Module 20419 (ActivityPanelHeader)
+// Module 20422 (ActivityPanelHeader)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import native from "native" /* 5429 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7838 */;
-import LeaveActivityButtonDefault from "LeaveActivityButton" /* 20258 */;
-import BlurVisualEffectViewDefault from "BlurVisualEffectView" /* 20420 */;
-import InviteActivityButtonDefault from "InviteActivityButton" /* 20421 */;
-import MinimizeActivityButtonDefault from "MinimizeActivityButton" /* 20425 */;
+import native from "native" /* 5431 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7840 */;
+import LeaveActivityButtonDefault from "LeaveActivityButton" /* 20261 */;
+import BlurVisualEffectViewDefault from "BlurVisualEffectView" /* 20423 */;
+import InviteActivityButtonDefault from "InviteActivityButton" /* 20424 */;
+import MinimizeActivityButtonDefault from "MinimizeActivityButton" /* 20428 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5580 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -38,7 +38,7 @@ let obj2;
 let obj4;
 let size;
 let tmp2;
-const useMorphablePanelGestureDefault = tmp2(20416);
+const useMorphablePanelGestureDefault = tmp2(20419);
 function useBaseActivityPanelHeaderContent(landscape) {
   let closure_1;
   let closure_2;
@@ -121,7 +121,7 @@ function useBaseActivityPanelHeaderContent(landscape) {
   const items4 = [setMode, PIP];
   let obj = { gesture: tmp2Result(obj2), headerWrapperStyles: memo, headerStyles: memo1, styles: tmp };
   const callback = useCallback(ActivityPanelHeaderTsx1, items4);
-  obj2 = { mode: tmp8(20416).MorphablePanelModes.PANEL, panGestureEnabled: true, pipState, swipeRequiresPop: true, wrapperOffset, onPanMinimizeGestureEnd: callback, disableHorizontalSafeAreas: true };
+  obj2 = { mode: tmp8(20419).MorphablePanelModes.PANEL, panGestureEnabled: true, pipState, swipeRequiresPop: true, wrapperOffset, onPanMinimizeGestureEnd: callback, disableHorizontalSafeAreas: true };
   tmp2Result = useMorphablePanelGestureDefault;
   return obj;
 }
@@ -226,7 +226,7 @@ let closure_19 = react.memo(function ActivityPanelHeaderContentInner(wrapperOffs
   let tmp8Result2 = null != applicationId;
   if (tmp8Result2) {
     const obj5 = { applicationId };
-    tmp8Result2 = tmp8(tmp5(20426), obj5);
+    tmp8Result2 = tmp8(tmp5(20429), obj5);
   }
   items3[1] = tmp8Result2;
   let tmp20 = null;
@@ -250,7 +250,7 @@ const memoResult = react.memo(function ActivityPanelHeader() {
   let setMode;
   let wrapperOffset;
   let wrapperDimensions;
-  let tmp = wrapperDimensions(20411);
+  let tmp = wrapperDimensions(20414);
   const tmp2 = closure_14();
   const headerContainer = tmp2;
   const context = react.useContext(tmp);

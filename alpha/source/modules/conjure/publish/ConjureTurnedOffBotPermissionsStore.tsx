@@ -1,14 +1,14 @@
-// Module ID: 7984
-// Function ID: 7985
+// Module ID: 7986
+// Function ID: 7987
 // Name: ConjureTurnedOffBotPermissionsStore
-// Dependencies: [109, 504, 572, 1083, 7985, 2]
+// Dependencies: [109, 504, 572, 1083, 7987, 2]
 // Exports: clearConjureTurnedOffBotPermissions, recordConjureBotPermissionsChange
 
-// Module 7984 (ConjureTurnedOffBotPermissionsStore)
+// Module 7986 (ConjureTurnedOffBotPermissionsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7985 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7987 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import size from "module_2" /* 2 */;
 
@@ -164,7 +164,7 @@ let obj2 = {
           let result1 = null;
           const tmp10 = require;
           if (null != result) {
-            const tmp10Result = tmp10(7985);
+            const tmp10Result = tmp10(7987);
             result1 = tmp10Result.conjureBotPermissionsWithin(result, tmp9);
           }
           let tmp5 = closure_7.turnedOffByProjectId[projectId];

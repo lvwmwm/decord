@@ -1,14 +1,14 @@
-// Module ID: 19563
-// Function ID: 19564
+// Module ID: 19565
+// Function ID: 19566
 // Name: useConjureControlBar
-// Dependencies: [32, 19, 7975, 8034, 504, 2]
+// Dependencies: [32, 19, 7977, 8036, 504, 2]
 // Exports: useConjureControlPhase, useConjureControlStop
 
-// Module 19563 (useConjureControlBar)
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8034 */;
+// Module 19565 (useConjureControlBar)
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8036 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7975 */;
+import ConjureChatStore from "ConjureChatStore" /* 7977 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

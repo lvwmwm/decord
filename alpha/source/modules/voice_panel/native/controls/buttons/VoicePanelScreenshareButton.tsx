@@ -1,22 +1,22 @@
-// Module ID: 20585
-// Function ID: 20586
+// Module ID: 20588
+// Function ID: 20589
 // Name: VoicePanelScreenshareButton
-// Dependencies: [19, 5248, 21, 1634, 13966, 19218, 5396, 20570, 19212, 20586, 20571, 1114, 6874, 12110, 504, 2]
+// Dependencies: [19, 5250, 21, 1634, 13968, 19220, 5398, 20573, 19214, 20589, 20574, 1114, 6876, 12112, 504, 2]
 // Exports: default
 
-// Module 20585 (VoicePanelScreenshareButton)
+// Module 20588 (VoicePanelScreenshareButton)
 import Fragment from "Fragment" /* 21 */;
-import NativeViewDefault from "NativeView" /* 6874 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12110 */;
-import ScreenArrowIcon from "ScreenArrowIcon" /* 13966 */;
-import useVoicePanelScreenshareToggleDefault from "useVoicePanelScreenshareToggle" /* 19212 */;
-import MobilePhoneShareIcon2 from "MobilePhoneShareIcon" /* 19218 */;
-import VoicePanelStyles from "VoicePanelStyles" /* 20570 */;
-import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20571 */;
+import NativeViewDefault from "NativeView" /* 6876 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12112 */;
+import ScreenArrowIcon from "ScreenArrowIcon" /* 13968 */;
+import useVoicePanelScreenshareToggleDefault from "useVoicePanelScreenshareToggle" /* 19214 */;
+import MobilePhoneShareIcon2 from "MobilePhoneShareIcon" /* 19220 */;
+import VoicePanelStyles from "VoicePanelStyles" /* 20573 */;
+import VoicePanelAnimatedButtonWrapperDefault from "VoicePanelAnimatedButtonWrapper" /* 20574 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 function ScreenshareButtonInner(arg0) {
@@ -46,7 +46,7 @@ function ScreenshareButtonInner(arg0) {
     color = voicePanelButtonStyles.iconFillSelected.color;
   }
   if (videoBlocked) {
-    let MobilePhoneDenyIcon = tmp2(20586).MobilePhoneDenyIcon;
+    let MobilePhoneDenyIcon = tmp2(20589).MobilePhoneDenyIcon;
   } else {
     MobilePhoneDenyIcon = MobilePhoneShareIcon;
   }

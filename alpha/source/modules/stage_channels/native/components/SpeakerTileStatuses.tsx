@@ -1,21 +1,21 @@
-// Module ID: 14950
-// Function ID: 14951
+// Module ID: 14952
+// Function ID: 14953
 // Name: SpeakerTileStatuses
-// Dependencies: [19, 17, 2140, 5588, 6245, 21, 5396, 575, 504, 9509, 14894, 14716, 14717, 1189, 14951, 14952, 7148, 2]
+// Dependencies: [19, 17, 2140, 5590, 6247, 21, 5398, 575, 504, 9511, 14896, 14718, 14719, 1189, 14953, 14954, 7150, 2]
 // Exports: BlockedStatus, IgnoredStatus
 
-// Module 14950 (SpeakerTileStatuses)
+// Module 14952 (SpeakerTileStatuses)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7148 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14952 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7150 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14954 */;
 import react from "react" /* 19 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import VoiceStateStore from "VoiceStateStore" /* 5588 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6245 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6247 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;
@@ -41,13 +41,13 @@ const memoResult = react.memo(function VoiceStatus(userId) {
   const tmp = closure_8();
   const obj = userId(504);
   const stateFromStores = obj.useStateFromStores(items, () => MediaEngineStore.isLocalMute(userId), items1);
-  const withLocalSelfMuteDeaf = userId(9509).withLocalSelfMuteDeaf;
-  userId(9509);
+  const withLocalSelfMuteDeaf = userId(9511).withLocalSelfMuteDeaf;
+  userId(9511);
   const items2 = [VoiceStateStore];
   const items3 = [channelId, userId];
   const obj2 = userId(504);
   const stateFromStores1 = obj2.useStateFromStores(items2, () => VoiceStateStore.getVoiceStateForChannel(channelId, userId), items3);
-  const obj3 = userId(9509);
+  const obj3 = userId(9511);
   const result = withLocalSelfMuteDeaf(stateFromStores1, obj3.useLocalSelfMuteDeaf());
   let flag;
   if (result != null) {
@@ -64,15 +64,15 @@ const memoResult = react.memo(function VoiceStatus(userId) {
     flag2 = false;
   }
   if (stateFromStores) {
-    tmp7 = channelId(14894);
+    tmp7 = channelId(14896);
     flag3 = true;
   } else if (flag2) {
-    tmp7 = channelId(14716);
+    tmp7 = channelId(14718);
     flag3 = false;
   } else {
     flag3 = false;
     if (flag) {
-      tmp7 = channelId(14717);
+      tmp7 = channelId(14719);
       flag3 = false;
     }
   }
@@ -95,7 +95,7 @@ const memoResult1 = react.memo(function ModeratorStatus(userId) {
   const tmp = closure_8();
   const obj = userId(504);
   if (obj.useStateFromStores(items, () => StageChannelRoleStore.isModerator(userId, channelId), items1)) {
-    tmp4 = channelId(14951);
+    tmp4 = channelId(14953);
   }
   let tmp6 = null;
   if (null != tmp4) {

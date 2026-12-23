@@ -1,21 +1,21 @@
-// Module ID: 19300
-// Function ID: 19301
+// Module ID: 19302
+// Function ID: 19303
 // Name: NotificationCenterPermissionNudge
-// Dependencies: [32, 19, 17, 1071, 5243, 13831, 21, 5396, 575, 1259, 11347, 5923, 1114, 5937, 13832, 7029, 7104, 18102, 9911, 5232, 2]
+// Dependencies: [32, 19, 17, 1071, 5245, 13833, 21, 5398, 575, 1259, 11349, 5925, 1114, 5939, 13834, 7031, 7106, 18104, 9913, 5234, 2]
 // Exports: default
 
-// Module 19300 (NotificationCenterPermissionNudge)
+// Module 19302 (NotificationCenterPermissionNudge)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
-import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 18102 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
+import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 18104 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13831 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13833 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -58,16 +58,16 @@ function NotificationCenterBannerImpl(onDismiss) {
   let obj = { style: tmp.container, children: items };
   let obj2 = { style: tmp.iconContainer, children: closure_14(BellSlashIcon, obj3) };
   obj3 = { size: "md", color: nativeDefault.colors.ICON_STRONG };
-  BellSlashIcon = onDismiss(11347).BellSlashIcon;
+  BellSlashIcon = onDismiss(11349).BellSlashIcon;
   items = [closure_14(View, obj2), , ];
   const obj4 = { style: tmp.contentContainer, children: items1 };
   const obj5 = { variant: "body-md/semibold", color: "text-default", children: intl.string(onDismiss(1114).t.G6YBna) };
-  const Text = onDismiss(5923).Text;
+  const Text = onDismiss(5925).Text;
   intl = onDismiss(1114).intl;
   items1 = [closure_14(Text, obj5), , ];
   const obj6 = { variant: "body-md/medium", color: "text-muted", style: obj7, children: intl2.string(onDismiss(1114).t["9CoPDE"]) };
   obj7 = { marginTop: nativeDefault.space.PX_4 };
-  const Text2 = onDismiss(5923).Text;
+  const Text2 = onDismiss(5925).Text;
   intl2 = onDismiss(1114).intl;
   items1[1] = closure_14(Text2, obj6);
   const obj8 = { style: tmp.ctaButton, children: closure_14(Button, obj9) };
@@ -83,7 +83,7 @@ function NotificationCenterBannerImpl(onDismiss) {
       obj2.track(constants.CONTEXTUAL_REMINDER_ACTION, obj3);
     }
   };
-  Button = onDismiss(5937).Button;
+  Button = onDismiss(5939).Button;
   intl3 = onDismiss(1114).intl;
   items1[2] = closure_14(View, obj8);
   items[1] = closure_15(View, obj4);
@@ -97,9 +97,9 @@ function NotificationCenterBannerImpl(onDismiss) {
     hitSlop: 8,
     accessibilityRole: "button",
     accessibilityLabel: intl4.string(onDismiss(1114).t.WAI6xu),
-    children: closure_14(onDismiss(7104).XSmallIcon, { size: "sm", color: "icon-strong" })
+    children: closure_14(onDismiss(7106).XSmallIcon, { size: "sm", color: "icon-strong" })
   };
-  const PressableHighlight = onDismiss(7029).PressableHighlight;
+  const PressableHighlight = onDismiss(7031).PressableHighlight;
   intl4 = onDismiss(1114).intl;
   items[2] = closure_14(PressableHighlight, obj10);
   return closure_15(View, obj);
@@ -132,7 +132,7 @@ export default function NotificationCenterPermissionNudge() {
   if (!inHoldout) {
     prop = null;
     if (canSeePushNotificationNudge) {
-      prop = tmp2(5232).DismissibleContent.NOTIFICATION_NUDGE_NOTIFICATION_CENTER_BANNER;
+      prop = tmp2(5234).DismissibleContent.NOTIFICATION_NUDGE_NOTIFICATION_CENTER_BANNER;
     }
   }
   const tmp6 = _slicedToArray(useSelectedTimeRecurringDismissibleContent(prop, { cooldownDurationMs: 604800000 }), 2);

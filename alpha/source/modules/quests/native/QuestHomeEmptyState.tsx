@@ -1,23 +1,23 @@
-// Module ID: 17589
-// Function ID: 17590
+// Module ID: 17591
+// Function ID: 17592
 // Name: QuestHomeEmptyState
-// Dependencies: [19, 17, 1071, 21, 5396, 575, 1114, 5914, 5545, 7788, 1383, 17590, 5950, 5923, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 1114, 5916, 5547, 7790, 1383, 17592, 5952, 5925, 2]
 // Exports: default
 
-// Module 17589 (QuestHomeEmptyState)
+// Module 17591 (QuestHomeEmptyState)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import useChatLayoutDefault from "useChatLayout" /* 5545 */;
-import useToken from "useToken" /* 5914 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7788 */;
-import QuestHomeEmptyStateImage from "QuestHomeEmptyStateImage" /* 17590 */;
+import useChatLayoutDefault from "useChatLayout" /* 5547 */;
+import useToken from "useToken" /* 5916 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
+import QuestHomeEmptyStateImage from "QuestHomeEmptyStateImage" /* 17592 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -28,7 +28,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp8;
-const LinearGradientDefault = tmp8(5950);
+const LinearGradientDefault = tmp8(5952);
 ({ View: c3, StyleSheet } = react_native);
 const VerticalGradient = Constants.VerticalGradient;
 ({ jsx: hasOwnProperty, Fragment: metroRequire, jsxs: metroImportDefault } = Fragment);

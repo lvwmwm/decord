@@ -1,12 +1,12 @@
-// Module ID: 8457
-// Function ID: 8458
+// Module ID: 8459
+// Function ID: 8460
 // Name: getForumChannelLayout
-// Dependencies: [8458, 5257, 2]
+// Dependencies: [8460, 5259, 2]
 // Exports: default
 
-// Module 8457 (getForumChannelLayout)
-import ForumLayout from "ForumLayout" /* 5257 */;
-import GameInvitesListViewExperiment from "GameInvitesListViewExperiment" /* 8458 */;
+// Module 8459 (getForumChannelLayout)
+import ForumLayout from "ForumLayout" /* 5259 */;
+import GameInvitesListViewExperiment from "GameInvitesListViewExperiment" /* 8460 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/forums/getForumChannelLayout.tsx");
@@ -21,15 +21,15 @@ export default function getForumChannelLayout(isGameInvitesChannel, arg1) {
       if (tmp == null) {
         let GRID2;
         if (isGameInvitesChannel.defaultForumLayout === ForumLayout.ForumLayout.LIST) {
-          GRID2 = tmp4(5257).ForumLayout.LIST;
+          GRID2 = tmp4(5259).ForumLayout.LIST;
         } else {
-          GRID2 = tmp4(5257).ForumLayout.GRID;
+          GRID2 = tmp4(5259).ForumLayout.GRID;
         }
         tmp = GRID2;
       }
       GRID = tmp;
     } else {
-      GRID = tmp4(5257).ForumLayout.GRID;
+      GRID = tmp4(5259).ForumLayout.GRID;
     }
     defaultLayout = GRID;
   } else {

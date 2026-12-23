@@ -1,10 +1,10 @@
-// Module ID: 8554
-// Function ID: 8555
+// Module ID: 8556
+// Function ID: 8557
 // Name: FeaturedCategorySubblockRecord
-// Dependencies: [8555, 2]
+// Dependencies: [8557, 2]
 
-// Module 8554 (FeaturedCategorySubblockRecord)
-import FeaturedSubblockType from "FeaturedSubblockType" /* 8555 */;
+// Module 8556 (FeaturedCategorySubblockRecord)
+import FeaturedSubblockType from "FeaturedSubblockType" /* 8557 */;
 import size from "module_2" /* 2 */;
 
 class FeaturedCategorySubblockRecord {

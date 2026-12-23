@@ -1,27 +1,27 @@
-// Module ID: 9346
-// Function ID: 9347
+// Module ID: 9348
+// Function ID: 9349
 // Name: EditGuildEventRecurrenceModal
-// Dependencies: [5, 32, 19, 17, 21, 5396, 575, 1637, 9341, 9337, 9347, 2027, 9348, 5937, 1114, 9355, 9350, 9356, 9357, 5923, 7532, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 1637, 9343, 9339, 9349, 2027, 9350, 5939, 1114, 9357, 9352, 9358, 9359, 5925, 7534, 2]
 // Exports: default
 
-// Module 9346 (EditGuildEventRecurrenceModal)
+// Module 9348 (EditGuildEventRecurrenceModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import useEventExceptionDefault from "useEventException" /* 9341 */;
-import LazyAPIPromiseDefault from "LazyAPIPromise" /* 9347 */;
-import saveGuildEventRecurrenceDefault from "saveGuildEventRecurrence" /* 9348 */;
-import EditGuildEventUtils from "EditGuildEventUtils" /* 9350 */;
-import EditGuildEventModalNavbarDefault from "EditGuildEventModalNavbar" /* 9355 */;
-import EditGuildEventStepContainerDefault from "EditGuildEventStepContainer" /* 9356 */;
-import GuildEventScheduleDefault from "GuildEventSchedule" /* 9357 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import useEventExceptionDefault from "useEventException" /* 9343 */;
+import LazyAPIPromiseDefault from "LazyAPIPromise" /* 9349 */;
+import saveGuildEventRecurrenceDefault from "saveGuildEventRecurrence" /* 9350 */;
+import EditGuildEventUtils from "EditGuildEventUtils" /* 9352 */;
+import EditGuildEventModalNavbarDefault from "EditGuildEventModalNavbar" /* 9357 */;
+import EditGuildEventStepContainerDefault from "EditGuildEventStepContainer" /* 9358 */;
+import GuildEventScheduleDefault from "GuildEventSchedule" /* 9359 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, dependencyMap;
@@ -140,9 +140,9 @@ export default function EditGuildEventRecurrenceModal(guildEvent) {
   ({ left, right } = tmp2);
   let tmp3 = useEventExceptionDefault(recurrenceId, guildEvent.id);
   dependencyMap = tmp3;
-  obj = guildEvent(9337);
+  obj = guildEvent(9339);
   const baseScheduleForRecurrence = obj.getBaseScheduleForRecurrence(recurrenceId, guildEvent);
-  let obj2 = guildEvent(9337);
+  let obj2 = guildEvent(9339);
   const scheduleForRecurrenceWithException = obj2.getScheduleForRecurrenceWithException(baseScheduleForRecurrence, tmp3);
   [c5, c6] = _slicedToArray(react.useState(scheduleForRecurrenceWithException), 2);
   const tmp6 = _slicedToArray(react.useState(scheduleForRecurrenceWithException), 2);
@@ -175,7 +175,7 @@ export default function EditGuildEventRecurrenceModal(guildEvent) {
     },
     disabled: null != first
   };
-  const Button = guildEvent(5937).Button;
+  const Button = guildEvent(5939).Button;
   intl = guildEvent(1114).intl;
   const action = closure_8(Button, obj3);
   let obj4 = {
@@ -207,7 +207,7 @@ export default function EditGuildEventRecurrenceModal(guildEvent) {
     },
     fullscreen: true
   };
-  let obj5 = { style: items1, children: closure_8(guildEvent(7532).Navigator, obj6) };
+  let obj5 = { style: items1, children: closure_8(guildEvent(7534).Navigator, obj6) };
   items1 = [tmp.container, { paddingLeft: left, paddingRight: right }];
   obj6 = { screens: { [closure_11.TIME]: obj4 }, initialRouteName: obj.TIME, cardShadowEnabled: false, cardOverlayEnabled: false, cardStyle: tmp.cardStyle };
   return closure_8(first, obj5);

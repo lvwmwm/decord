@@ -1,21 +1,21 @@
-// Module ID: 14141
-// Function ID: 14142
+// Module ID: 14143
+// Function ID: 14144
 // Name: ContactSyncInviteFriends
-// Dependencies: [19, 17, 1392, 1071, 21, 5396, 575, 504, 6119, 14142, 5923, 1114, 5937, 1259, 5596, 9204, 2]
+// Dependencies: [19, 17, 1392, 1071, 21, 5398, 575, 504, 6121, 14144, 5925, 1114, 5939, 1259, 5598, 9206, 2]
 // Exports: default
 
-// Module 14141 (ContactSyncInviteFriends)
+// Module 14143 (ContactSyncInviteFriends)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14142 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14144 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -29,8 +29,8 @@ let metroRequire;
 let obj2;
 let tmp;
 let tmp5;
-const UserUtilsDefault = tmp(5596);
-const showShareActionSheet = tmp5(9204);
+const UserUtilsDefault = tmp(5598);
+const showShareActionSheet = tmp5(9206);
 const View = react_native.View;
 ({ AnalyticEvents: hasOwnProperty, AnalyticsSections: metroRequire } = Constants);
 ({ jsx: metroImportDefault, jsxs: metroImportAll, Fragment: c9 } = Fragment);

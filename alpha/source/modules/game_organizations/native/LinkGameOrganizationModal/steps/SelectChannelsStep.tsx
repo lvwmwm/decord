@@ -1,21 +1,21 @@
-// Module ID: 21125
-// Function ID: 21126
+// Module ID: 21128
+// Function ID: 21129
 // Name: SelectChannelsStep
-// Dependencies: [19, 5327, 21112, 21115, 1071, 21, 6968, 5923, 6020, 1114, 2771, 5922, 575, 17071, 21126, 21129, 21128, 7133, 1509, 12775, 504, 8213, 8215, 21117, 21130, 12783, 6255, 5937, 21131, 2]
+// Dependencies: [19, 5329, 21115, 21118, 1071, 21, 6970, 5925, 6022, 1114, 2771, 5924, 575, 17073, 21129, 21132, 21131, 7135, 1509, 12777, 504, 8215, 8217, 21120, 21133, 12785, 6257, 5939, 21134, 2]
 // Exports: SelectChannelsStep
 
-// Module 21125 (SelectChannelsStep)
+// Module 21128 (SelectChannelsStep)
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import TextIcon from "TextIcon" /* 6968 */;
-import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 21115 */;
-import openLinkGameOrganizationChannelActionSheetDefault from "openLinkGameOrganizationChannelActionSheet" /* 21126 */;
-import channelLinkChoiceOptions from "channelLinkChoiceOptions" /* 21128 */;
-import getSelectableChannelsForLobbyDefault from "getSelectableChannelsForLobby" /* 21129 */;
-import canCreateNewChannelForLobbyDefault from "canCreateNewChannelForLobby" /* 21130 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import TextIcon from "TextIcon" /* 6970 */;
+import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 21118 */;
+import openLinkGameOrganizationChannelActionSheetDefault from "openLinkGameOrganizationChannelActionSheet" /* 21129 */;
+import channelLinkChoiceOptions from "channelLinkChoiceOptions" /* 21131 */;
+import getSelectableChannelsForLobbyDefault from "getSelectableChannelsForLobby" /* 21132 */;
+import canCreateNewChannelForLobbyDefault from "canCreateNewChannelForLobby" /* 21133 */;
 import react from "react" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5327 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21112 */;
+import GuildChannelStore from "GuildChannelStore" /* 5329 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21115 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -63,7 +63,7 @@ function ChannelLinkChoiceField(linkableChannels) {
   if (type === constants.EXISTING) {
     found = linkableChannels.find((id) => id.id === choice.existing_channel_id);
   }
-  let str = linkableChannels(6020)(found);
+  let str = linkableChannels(6022)(found);
   let type1;
   if (choice != null) {
     type1 = choice.type;
@@ -93,7 +93,7 @@ function ChannelLinkChoiceField(linkableChannels) {
     }
     const stringResult = string(QhvmZM);
     let str2 = "text-muted";
-    const Text = tmp19(5923).Text;
+    const Text = tmp19(5925).Text;
     if (null != new_channel_name) {
       str2 = "text-strong";
     }
@@ -103,7 +103,7 @@ function ChannelLinkChoiceField(linkableChannels) {
     tmp12 = tmp9;
   }
   const obj3 = { spacing: linkableChannels(575).space.PX_8, children: items };
-  const Stack = choice(5922).Stack;
+  const Stack = choice(5924).Stack;
   items = [, ];
   const obj4 = {
     label: name,
@@ -126,14 +126,14 @@ function ChannelLinkChoiceField(linkableChannels) {
     accessibilityValueText: tmp11,
     children: tmp9Result
   };
-  items[0] = tmp12(linkableChannels(17071), obj4);
+  items[0] = tmp12(linkableChannels(17073), obj4);
   let tmp12Result = null;
   const tmp15 = closure_10;
   if (null != new_channel_name) {
     const obj5 = {
       accessibilityLabel: intl.formatToPlainString(linkableChannels(2771).phi7L5, obj6),
       placeholder: intl2.string(linkableChannels(2771).mWRWZh),
-      leadingIcon: choice(6968).TextIcon,
+      leadingIcon: choice(6970).TextIcon,
       value: new_channel_name,
       onChange(arg0) {
           const obj = channelLinkChoiceOptions;
@@ -142,7 +142,7 @@ function ChannelLinkChoiceField(linkableChannels) {
       maxLength: MAX_CHANNEL_NAME_LENGTH,
       autoFocus: true
     };
-    const TextInput = tmp16(7133).TextInput;
+    const TextInput = tmp16(7135).TextInput;
     intl = tmp16(1114).intl;
     obj6 = { chatName: name };
     intl2 = tmp16(1114).intl;

@@ -1,13 +1,13 @@
-// Module ID: 20103
-// Function ID: 20104
+// Module ID: 20105
+// Function ID: 20106
 // Name: ConsoleConnectionCoachmarkExperiment
-// Dependencies: [7639, 6074, 1071, 1456, 504, 2]
+// Dependencies: [7641, 6076, 1071, 1456, 504, 2]
 // Exports: useIsConsoleConnectionCoachmarkEligible
 
-// Module 20103 (ConsoleConnectionCoachmarkExperiment)
+// Module 20105 (ConsoleConnectionCoachmarkExperiment)
 import get_initialized from "get initialized" /* 504 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7639 */;
-import ConsentStore from "ConsentStore" /* 6074 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
+import ConsentStore from "ConsentStore" /* 6076 */;
 import Constants from "Constants" /* 1071 */;
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;

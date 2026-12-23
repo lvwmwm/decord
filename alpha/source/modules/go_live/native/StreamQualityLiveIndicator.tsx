@@ -1,21 +1,21 @@
-// Module ID: 14686
-// Function ID: 14687
+// Module ID: 14688
+// Function ID: 14689
 // Name: StreamQualityLiveIndicator
-// Dependencies: [19, 17, 1071, 1394, 5600, 21, 5396, 575, 10124, 11590, 7832, 1662, 5949, 1189, 5801, 14687, 1259, 10446, 10322, 2183, 7029, 6119, 10321, 2]
+// Dependencies: [19, 17, 1071, 1394, 5602, 21, 5398, 575, 10126, 11592, 7834, 1662, 5951, 1189, 5803, 14689, 1259, 10448, 10324, 2183, 7031, 6121, 10323, 2]
 // Exports: default
 
-// Module 14686 (StreamQualityLiveIndicator)
+// Module 14688 (StreamQualityLiveIndicator)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Constants2 from "Constants" /* 5600 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10322 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10446 */;
+import Constants2 from "Constants" /* 5602 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10324 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10448 */;
 import react from "react" /* 19 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

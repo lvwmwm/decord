@@ -1,11 +1,11 @@
-// Module ID: 19743
-// Function ID: 19744
+// Module ID: 19745
+// Function ID: 19746
 // Name: conjureOverlayPreview
-// Dependencies: [5551, 2]
+// Dependencies: [5553, 2]
 // Exports: overlayWidgetPlacement, overlayWidgetPreviewScale, overlayWidgetPreviewSize, previewOverlayWidgetSize, previewSupportsOverlay
 
-// Module 19743 (conjureOverlayPreview)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5551 */;
+// Module 19745 (conjureOverlayPreview)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import size_mod from "module_2" /* 2 */;
 
 let size = { width: 320, height: 240 };

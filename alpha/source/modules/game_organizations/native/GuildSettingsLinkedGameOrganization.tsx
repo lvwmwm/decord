@@ -1,29 +1,29 @@
-// Module ID: 21111
-// Function ID: 21112
+// Module ID: 21114
+// Function ID: 21115
 // Name: GuildSettingsLinkedGameOrganization
-// Dependencies: [5, 32, 19, 17, 2149, 9443, 1392, 21112, 21, 5396, 575, 9570, 7838, 7835, 12767, 12775, 15880, 21113, 21136, 7022, 5922, 7842, 5923, 5937, 1114, 2771, 21143, 5832, 7859, 21144, 12796, 504, 15878, 6865, 21145, 2]
+// Dependencies: [5, 32, 19, 17, 2149, 9445, 1392, 21115, 21, 5398, 575, 9572, 7840, 7837, 12769, 12777, 15882, 21116, 21139, 7024, 5924, 7844, 5925, 5939, 1114, 2771, 21146, 5834, 7861, 21147, 12798, 504, 15880, 6867, 21148, 2]
 // Exports: default
 
-// Module 21111 (GuildSettingsLinkedGameOrganization)
+// Module 21114 (GuildSettingsLinkedGameOrganization)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef2771 from "module_2771" /* 2771 */;
-import Stack_Stack from "Stack/Stack" /* 5922 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12775 */;
-import GameOrganizationBenefitsCarouselDefault from "GameOrganizationBenefitsCarousel" /* 12796 */;
-import openGameOrganizationLinkAccountActionSheetDefault from "openGameOrganizationLinkAccountActionSheet" /* 21143 */;
-import openGameOrganizationLinkUnavailableActionSheetDefault from "openGameOrganizationLinkUnavailableActionSheet" /* 21144 */;
+import Stack_Stack from "Stack/Stack" /* 5924 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12777 */;
+import GameOrganizationBenefitsCarouselDefault from "GameOrganizationBenefitsCarousel" /* 12798 */;
+import openGameOrganizationLinkAccountActionSheetDefault from "openGameOrganizationLinkAccountActionSheet" /* 21146 */;
+import openGameOrganizationLinkUnavailableActionSheetDefault from "openGameOrganizationLinkUnavailableActionSheet" /* 21147 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import GameStore from "GameStore" /* 2149 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9443 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9445 */;
 import UserStore from "UserStore" /* 1392 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21112 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21115 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -40,7 +40,7 @@ let obj2;
 let obj3;
 let tmp19;
 let unpackModuleId;
-const LinkedGameOrganizationManagementDefault = tmp19(21145);
+const LinkedGameOrganizationManagementDefault = tmp19(21148);
 function LinkableGameCard(guildId) {
   let _undefined;
   let c6;
@@ -363,9 +363,9 @@ export default function GuildSettingsLinkedGameOrganization(contentContainerStyl
   const obj3 = { contentContainerStyle: items4, children: null };
   items4 = [tmp2.content, contentContainerStyle];
   const obj4 = { spacing: nativeDefault.space.PX_24, children: null };
-  const Stack = tmp3(5922).Stack;
+  const Stack = tmp3(5924).Stack;
   const obj5 = { variant: "body-md/normal", color: "text-subtle", children: intl.formatToPlainString(_modDef2771.gR14cL, { displayNoun }) };
-  const Text = tmp3(5923).Text;
+  const Text = tmp3(5925).Text;
   intl = tmp3(1114).intl;
   const items5 = [closure_14(Text, obj5), ];
   const tmp21 = closure_6;
@@ -391,7 +391,7 @@ export default function GuildSettingsLinkedGameOrganization(contentContainerStyl
     return closure_14(tmp21, obj3);
   }
   const obj8 = { accessibilityLabel: intl2.string(require("intl").t.ZTNur7) };
-  const ActivityIndicator = tmp3(6865).ActivityIndicator;
+  const ActivityIndicator = tmp3(6867).ActivityIndicator;
   intl2 = tmp3(1114).intl;
   tmp20Result = tmp20(ActivityIndicator, obj8);
 };

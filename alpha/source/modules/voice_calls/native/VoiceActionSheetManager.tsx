@@ -1,12 +1,12 @@
-// Module ID: 9322
-// Function ID: 9323
+// Module ID: 9324
+// Function ID: 9325
 // Name: VoiceActionSheetManager
-// Dependencies: [2140, 5588, 2130, 572, 9320, 2]
+// Dependencies: [2140, 5590, 2130, 572, 9322, 2]
 
-// Module 9322 (VoiceActionSheetManager)
+// Module 9324 (VoiceActionSheetManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import VoiceStateStore from "VoiceStateStore" /* 5588 */;
+import VoiceStateStore from "VoiceStateStore" /* 5590 */;
 import LifecycleManager from "LifecycleManager" /* 2130 */;
 import size from "module_2" /* 2 */;
 

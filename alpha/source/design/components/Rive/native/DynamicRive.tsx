@@ -1,13 +1,13 @@
-// Module ID: 13700
-// Function ID: 13701
+// Module ID: 13702
+// Function ID: 13703
 // Name: DynamicRive
-// Dependencies: [19, 21, 5490, 5437, 2]
+// Dependencies: [19, 21, 5492, 5439, 2]
 // Exports: DynamicRive
 
-// Module 13700 (DynamicRive)
+// Module 13702 (DynamicRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 5437 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5490 */;
+import BaseRive2 from "BaseRive" /* 5439 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5492 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,12 +1,12 @@
-// Module ID: 11046
-// Function ID: 11047
+// Module ID: 11048
+// Function ID: 11049
 // Name: conjurePublishBlockedReason
-// Dependencies: [1114, 4497, 2]
+// Dependencies: [1114, 4499, 2]
 // Exports: getConjurePublishBlockedCopy
 
-// Module 11046 (conjurePublishBlockedReason)
+// Module 11048 (conjurePublishBlockedReason)
 import intl24 from "intl" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
+import _modDef4499 from "module_4499" /* 4499 */;
 import size from "module_2" /* 2 */;
 
 const ConjurePublishBlockedReason = { PUBLISH_APPROVAL_REQUIRED: "publish-approval-required", PUBLISH_ENROLL_APPROVAL_REQUIRED: "publish-enroll-approval-required", PUBLISH_LINK_APPROVAL_REQUIRED: "publish-link-approval-required", NO_PREVIEW: "no-preview", MISSING_MANAGE_SERVER: "missing-manage-server", MISSING_MANAGE_CHANNELS: "missing-manage-channels", PUBLISH_FAILED: "publish-failed" };
@@ -45,16 +45,16 @@ export function getConjurePublishBlockedCopy(reason, override) {
     }
     if (title == null) {
       const intl20 = intl24.intl;
-      title = intl20.string(_modDef4497["5qiUbF"]);
+      title = intl20.string(_modDef4499["5qiUbF"]);
     }
-    const obj2 = { title, body, action: intl22.string(_modDef4497.z25acw), cancel: intl23.string(intl24.t["ETE/oC"]) };
+    const obj2 = { title, body, action: intl22.string(_modDef4499.z25acw), cancel: intl23.string(intl24.t["ETE/oC"]) };
     body = undefined;
     if (override != null) {
       body = override.body;
     }
     if (body == null) {
       const intl21 = intl24.intl;
-      body = intl21.string(_modDef4497["8kdvyn"]);
+      body = intl21.string(_modDef4499["8kdvyn"]);
     }
     intl22 = intl24.intl;
     intl23 = intl24.intl;
@@ -66,16 +66,16 @@ export function getConjurePublishBlockedCopy(reason, override) {
     }
     if (title1 == null) {
       const intl16 = intl24.intl;
-      title1 = intl16.string(_modDef4497.UO6m21);
+      title1 = intl16.string(_modDef4499.UO6m21);
     }
-    const obj3 = { title: title1, body: body1, action: intl18.string(_modDef4497.z25acw), cancel: intl19.string(intl24.t["ETE/oC"]) };
+    const obj3 = { title: title1, body: body1, action: intl18.string(_modDef4499.z25acw), cancel: intl19.string(intl24.t["ETE/oC"]) };
     body1 = undefined;
     if (override != null) {
       body1 = override.body;
     }
     if (body1 == null) {
       const intl17 = intl24.intl;
-      body1 = intl17.string(_modDef4497.THVBXs);
+      body1 = intl17.string(_modDef4499.THVBXs);
     }
     intl18 = intl24.intl;
     intl19 = intl24.intl;
@@ -87,28 +87,28 @@ export function getConjurePublishBlockedCopy(reason, override) {
     }
     if (title2 == null) {
       const intl12 = intl24.intl;
-      title2 = intl12.string(_modDef4497["6yJrna"]);
+      title2 = intl12.string(_modDef4499["6yJrna"]);
     }
-    const obj4 = { title: title2, body: body2, action: intl14.string(_modDef4497.z25acw), cancel: intl15.string(intl24.t["ETE/oC"]) };
+    const obj4 = { title: title2, body: body2, action: intl14.string(_modDef4499.z25acw), cancel: intl15.string(intl24.t["ETE/oC"]) };
     body2 = undefined;
     if (override != null) {
       body2 = override.body;
     }
     if (body2 == null) {
       const intl13 = intl24.intl;
-      body2 = intl13.string(_modDef4497.XFjPBA);
+      body2 = intl13.string(_modDef4499.XFjPBA);
     }
     intl14 = intl24.intl;
     intl15 = intl24.intl;
     return obj4;
   } else if (obj.NO_PREVIEW === reason) {
-    const obj5 = { title: intl9.string(_modDef4497.ZNGLFE), body: intl10.string(_modDef4497.ffxKGK), action: intl11.string(_modDef4497["/omTNx"]) };
+    const obj5 = { title: intl9.string(_modDef4499.ZNGLFE), body: intl10.string(_modDef4499.ffxKGK), action: intl11.string(_modDef4499["/omTNx"]) };
     intl9 = intl24.intl;
     intl10 = intl24.intl;
     intl11 = intl24.intl;
     return obj5;
   } else if (obj.MISSING_MANAGE_SERVER === reason) {
-    const obj6 = { title: intl7.string(_modDef4497.qpffbI), body: str2, action: intl8.string(intl24.t.BddRzS) };
+    const obj6 = { title: intl7.string(_modDef4499.qpffbI), body: str2, action: intl8.string(intl24.t.BddRzS) };
     intl7 = intl24.intl;
     str2 = undefined;
     if (override != null) {
@@ -120,7 +120,7 @@ export function getConjurePublishBlockedCopy(reason, override) {
     intl8 = tmp11(1114).intl;
     return obj6;
   } else if (obj.MISSING_MANAGE_CHANNELS === reason) {
-    const obj7 = { title: intl4.string(_modDef4497.qpffbI), body: str, action: intl5.string(tmp9(4497).dVtQRH), cancel: intl6.string(intl24.t["ETE/oC"]) };
+    const obj7 = { title: intl4.string(_modDef4499.qpffbI), body: str, action: intl5.string(tmp9(4499).dVtQRH), cancel: intl6.string(intl24.t["ETE/oC"]) };
     intl4 = intl24.intl;
     str = undefined;
     tmp9 = importDefault;
@@ -134,7 +134,7 @@ export function getConjurePublishBlockedCopy(reason, override) {
     intl6 = tmp7(1114).intl;
     return obj7;
   } else if (obj.PUBLISH_FAILED === reason) {
-    obj = { title: intl.string(_modDef4497["9fmb/7"]), body: body3, action: intl3.string(intl24.t.BddRzS) };
+    obj = { title: intl.string(_modDef4499["9fmb/7"]), body: body3, action: intl3.string(intl24.t.BddRzS) };
     intl = intl24.intl;
     body3 = undefined;
     const tmp4 = importDefault;
@@ -143,7 +143,7 @@ export function getConjurePublishBlockedCopy(reason, override) {
     }
     if (body3 == null) {
       const intl2 = tmp2(1114).intl;
-      body3 = intl2.string(tmp4(4497).gMWZeG);
+      body3 = intl2.string(tmp4(4499).gMWZeG);
     }
     intl3 = tmp2(1114).intl;
     return obj;

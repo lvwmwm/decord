@@ -1,13 +1,13 @@
-// Module ID: 17497
-// Function ID: 17498
+// Module ID: 17499
+// Function ID: 17500
 // Name: PremiumPlanSelectSetting
-// Dependencies: [8656, 1071, 12305, 1114, 17498, 2]
+// Dependencies: [8658, 1071, 12307, 1114, 17500, 2]
 
-// Module 17497 (PremiumPlanSelectSetting)
+// Module 17499 (PremiumPlanSelectSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import SettingsConstants from "SettingsConstants" /* 8656 */;
-import SettingBuilders from "SettingBuilders" /* 12305 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import SettingBuilders from "SettingBuilders" /* 12307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

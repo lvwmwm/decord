@@ -1,8 +1,8 @@
-// Module ID: 6670
-// Function ID: 6671
+// Module ID: 6672
+// Function ID: 6673
 // Dependencies: [2]
 
-// Module 6670
+// Module 6672
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/wearable/cat_backpack.png.js");

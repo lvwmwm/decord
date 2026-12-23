@@ -1,11 +1,11 @@
-// Module ID: 19547
-// Function ID: 19548
+// Module ID: 19549
+// Function ID: 19550
 // Name: useConjurePublishRemix
-// Dependencies: [32, 19, 11067, 2]
+// Dependencies: [32, 19, 11069, 2]
 // Exports: default
 
-// Module 19547 (useConjurePublishRemix)
-import useConjureSharingModeDefault from "useConjureSharingMode" /* 11067 */;
+// Module 19549 (useConjurePublishRemix)
+import useConjureSharingModeDefault from "useConjureSharingMode" /* 11069 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

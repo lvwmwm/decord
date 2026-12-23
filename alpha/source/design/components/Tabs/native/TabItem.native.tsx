@@ -1,18 +1,18 @@
-// Module ID: 11269
-// Function ID: 11270
+// Module ID: 11271
+// Function ID: 11272
 // Name: TabItem
-// Dependencies: [19, 17, 21, 1662, 5396, 575, 5934, 5923, 1715, 11270, 1383, 1114, 9012, 2]
+// Dependencies: [19, 17, 21, 1662, 5398, 575, 5936, 5925, 1715, 11272, 1383, 1114, 9014, 2]
 // Exports: TabItem
 
-// Module 11269 (TabItem)
+// Module 11271 (TabItem)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import spring_spring from "spring/spring" /* 5934 */;
+import spring_spring from "spring/spring" /* 5936 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const module_1662 = _mod1662;
@@ -25,7 +25,7 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp2;
-const Text_Text = tmp2(5923);
+const Text_Text = tmp2(5925);
 function useAnimatedTextStyle(arg0) {
   let active;
   let activeIndex;
@@ -231,14 +231,14 @@ export function TabItem(arg0) {
   items2[1] = { flexGrow: num };
   const merged1 = Object.assign(merged);
   formatToPlainStringResult = undefined;
-  tmp3Result = index(11270);
+  tmp3Result = index(11272);
   const tmp3Result2 = index(1383);
   if (tmp3Result2.isAndroid()) {
     const intl = tmp3(1114).intl;
     const obj3 = { position: index + 1, tabCount: itemCount };
     formatToPlainStringResult = intl.formatToPlainString(tmp3(1114).t["4EsQA1"], obj3);
   }
-  items3 = [closure_5(index(5923).Text, { animated: true, variant: "body-sm/semibold", style: tmp9, lineClamp: 1, children: label }), , ];
+  items3 = [closure_5(index(5925).Text, { animated: true, variant: "body-sm/semibold", style: tmp9, lineClamp: 1, children: label }), , ];
   let tmp14Result = null;
   if (null != count) {
     const obj4 = { count, index, activeIndex, pressed, variant };
@@ -249,7 +249,7 @@ export function TabItem(arg0) {
   if (null != indicatorDot) {
     let str = "primary";
     const obj5 = { style: tmp2.indicatorDot, children: closure_5(IndicatorDot, obj6) };
-    IndicatorDot = tmp3(9012).IndicatorDot;
+    IndicatorDot = tmp3(9014).IndicatorDot;
     const tmp18 = closure_4;
     if ("overlay" === variant) {
       str = "neutral";

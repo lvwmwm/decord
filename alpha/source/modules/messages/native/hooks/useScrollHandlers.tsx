@@ -1,19 +1,19 @@
-// Module ID: 12372
-// Function ID: 12373
+// Module ID: 12374
+// Function ID: 12375
 // Name: useScrollHandlers
-// Dependencies: [19, 10135, 3, 5906, 12339, 1266, 12003, 10028, 12005, 6272, 2]
+// Dependencies: [19, 10137, 3, 5908, 12341, 1266, 12005, 10030, 12007, 6274, 2]
 // Exports: default
 
-// Module 12372 (useScrollHandlers)
+// Module 12374 (useScrollHandlers)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 1266 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5906 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 10028 */;
-import NativeChatUtilsDefault from "NativeChatUtils" /* 12003 */;
-import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 12005 */;
-import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 12339 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5908 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 10030 */;
+import NativeChatUtilsDefault from "NativeChatUtils" /* 12005 */;
+import ChatChangesetUpdateTracker from "ChatChangesetUpdateTracker" /* 12007 */;
+import DimensionActionCreatorsDefault from "DimensionActionCreators" /* 12341 */;
 import react from "react" /* 19 */;
-import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10135 */;
+import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10137 */;
 import size from "module_2" /* 2 */;
 
 let hasMoreAfter, importDefault;
@@ -21,7 +21,7 @@ let hasMoreAfter, importDefault;
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const QuestTypes = tmp(6272);
+const QuestTypes = tmp(6274);
 ({ updateIsAtBottom: closure_4, updateShouldShowJumpToPresentButton: hasOwnProperty } = useChatBottomManagerUIStore);
 const tmp3 = new LoggerDefault("useScrollHandlers");
 let closure_6 = tmp3;
@@ -40,6 +40,7 @@ export default function useScrollHandlers(arg0) {
   let closure_7;
   let closure_8;
   let closure_9;
+  let logger;
   let previousRows;
   ({ chatRef: require, chatManager: importDefault, chatUpdatesQueue: dependencyMap, pendingUpdatesQueueRef: react, animatedRef: closure_4, fetchMoreBefore: closure_5, fetchMoreAfter: closure_6, handleVisibleMessagesChange: closure_7, applyNativeRowsUpdate: closure_8, messages: closure_9, channel: closure_10, channelId: closure_11, screenIndex: closure_12, onScroll: closure_13, useReducedMotion: closure_14, isStaff: closure_15, visibleMessagesWindowHandler: closure_16 } = arg0);
   function handleScrollCallbacks(isNearTop) {

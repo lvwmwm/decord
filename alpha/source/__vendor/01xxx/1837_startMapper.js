@@ -13,11 +13,9 @@ import mutablesNative from "mutablesNative" /* 1841 */;
 import mappersNative from "mappersNative" /* 1844 */;
 import react_native from "react-native" /* 1838 */;
 
-let logger;
-
 let closure_2 = react_native.isEdgeToEdge();
 function isReanimated3() {
-  logger = _mod1675.logger;
+  const logger = _mod1675.logger;
   logger.warn("The `isReanimated3` function is deprecated. Please use the exported variable `reanimatedVersion` instead.");
   return false;
 }
@@ -196,7 +194,7 @@ export function unregisterSensor(arg0) {
   return __sensorContainer.unregisterSensor(arg0);
 }
 export function enableLayoutAnimations(arg0) {
-  logger = _mod1675.logger;
+  const logger = _mod1675.logger;
   logger.warn("`enableLayoutAnimations` is deprecated and will be removed in the future.");
 }
 export function configureLayoutAnimationBatch(arg0) {

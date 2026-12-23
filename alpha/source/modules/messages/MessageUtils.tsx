@@ -1,12 +1,12 @@
-// Module ID: 11363
-// Function ID: 11364
+// Module ID: 11365
+// Function ID: 11366
 // Name: MessageUtils
-// Dependencies: [5248, 1392, 6066, 2]
+// Dependencies: [5250, 1392, 6068, 2]
 // Exports: canViewPotentiallyNSFWChannel, getGuildIdFromMessage
 
-// Module 11363 (MessageUtils)
-import AgeGateUtils from "AgeGateUtils" /* 6066 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
+// Module 11365 (MessageUtils)
+import AgeGateUtils from "AgeGateUtils" /* 6068 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 

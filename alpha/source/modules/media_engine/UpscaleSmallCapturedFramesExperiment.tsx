@@ -1,9 +1,9 @@
-// Module ID: 16479
-// Function ID: 16480
+// Module ID: 16481
+// Function ID: 16482
 // Name: UpscaleSmallCapturedFramesExperiment
 // Dependencies: [1456, 2]
 
-// Module 16479 (UpscaleSmallCapturedFramesExperiment)
+// Module 16481 (UpscaleSmallCapturedFramesExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

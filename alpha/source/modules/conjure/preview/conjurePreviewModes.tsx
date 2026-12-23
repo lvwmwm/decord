@@ -1,13 +1,13 @@
-// Module ID: 11080
-// Function ID: 11081
+// Module ID: 11082
+// Function ID: 11083
 // Name: conjurePreviewModes
-// Dependencies: [7999, 5551, 11081, 11082, 11083, 2]
+// Dependencies: [8001, 5553, 11083, 11084, 11085, 2]
 // Exports: previewBotInstallBlocksMode, previewCapabilitiesFromSurfaces, previewModeAvailability, profileSurfaceAvailability, profileWidgetState, requiresPermissionReview, resolvePreviewMode, showsFramePreview
 
-// Module 11080 (conjurePreviewModes)
-import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 7999 */;
-import applicationWidgetSurfaces from "applicationWidgetSurfaces" /* 11082 */;
-import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 11083 */;
+// Module 11082 (conjurePreviewModes)
+import conjurePreviewFrameSurfaces from "conjurePreviewFrameSurfaces" /* 8001 */;
+import applicationWidgetSurfaces from "applicationWidgetSurfaces" /* 11084 */;
+import ApplicationWidgetConfigSurface from "ApplicationWidgetConfigSurface" /* 11085 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -42,10 +42,10 @@ export function previewCapabilitiesFromSurfaces(previewSupportedSurfaces, arg1) 
       obj = { hasFrame: obj2.declaresPreviewFrame(previewSupportedSurfaces), hasProfileWidget: widgetResolvable, hasBotDm: botDmResolvable };
       obj2 = conjurePreviewFrameSurfaces;
       if (widgetResolvable) {
-        widgetResolvable = previewSupportedSurfaces.includes(tmp3(5551).ConjureSupportedSurface.PROFILE_WIDGET);
+        widgetResolvable = previewSupportedSurfaces.includes(tmp3(5553).ConjureSupportedSurface.PROFILE_WIDGET);
       }
       if (botDmResolvable) {
-        const hasItem = previewSupportedSurfaces.includes(tmp3(5551).ConjureSupportedSurface.BOT) || previewSupportedSurfaces.includes(tmp3(5551).ConjureSupportedSurface.APPLICATION_COMMANDS);
+        const hasItem = previewSupportedSurfaces.includes(tmp3(5553).ConjureSupportedSurface.BOT) || previewSupportedSurfaces.includes(tmp3(5553).ConjureSupportedSurface.APPLICATION_COMMANDS);
         botDmResolvable = hasItem;
       }
       tmp = obj;

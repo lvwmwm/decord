@@ -1,14 +1,14 @@
-// Module ID: 8000
-// Function ID: 8001
+// Module ID: 8002
+// Function ID: 8003
 // Name: frameLaunchSteps
-// Dependencies: [5577, 5578, 8001, 8002, 8003, 2]
+// Dependencies: [5579, 5580, 8003, 8004, 8005, 2]
 // Exports: prefetchFrameLaunch
 
-// Module 8000 (frameLaunchSteps)
-import FramesConstants from "FramesConstants" /* 5578 */;
-import noopFrameLaunchTiming from "noopFrameLaunchTiming" /* 8001 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 8002 */;
-import FramesStore from "FramesStore" /* 5577 */;
+// Module 8002 (frameLaunchSteps)
+import FramesConstants from "FramesConstants" /* 5580 */;
+import noopFrameLaunchTiming from "noopFrameLaunchTiming" /* 8003 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 8004 */;
+import FramesStore from "FramesStore" /* 5579 */;
 import size from "module_2" /* 2 */;
 
 const makeFrameId = FramesConstants.makeFrameId;
@@ -26,8 +26,8 @@ export function prefetchFrameLaunch(CONJURE_PREVIEW_PREFETCH, applicationId, con
     const obj = FrameLaunchTimingManager;
     NOOP_FRAME_LAUNCH_TIMING = obj.startLaunchTiming(CONJURE_PREVIEW_PREFETCH, tmp, applicationId, conjurePreviewSurface);
   }
-  const tmp3Result = tmp3(8003);
+  const tmp3Result = tmp3(8005);
   tmp3Result.prefetchLaunchTicket(NOOP_FRAME_LAUNCH_TIMING, applicationId, conjurePreviewSurface);
-  const tmp3Result2 = tmp3(8003);
+  const tmp3Result2 = tmp3(8005);
   const result = tmp3Result2.prefetchFrameLaunchData(applicationId, NOOP_FRAME_LAUNCH_TIMING, { autoTrackExposure: true });
 }

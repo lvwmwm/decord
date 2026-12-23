@@ -1,16 +1,16 @@
-// Module ID: 12783
-// Function ID: 12784
+// Module ID: 12785
+// Function ID: 12786
 // Name: ModalFooter
-// Dependencies: [19, 17, 21, 5396, 575, 7516, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 7518, 2]
 // Exports: ModalFooter
 
-// Module 12783 (ModalFooter)
+// Module 12785 (ModalFooter)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7516 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7518 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

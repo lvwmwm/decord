@@ -1,19 +1,19 @@
-// Module ID: 13800
-// Function ID: 13801
+// Module ID: 13802
+// Function ID: 13803
 // Name: GamePlatformBadgeRow
-// Dependencies: [19, 21, 13801, 9781, 7504, 8096, 9616, 5396, 13802, 5922, 575, 2]
+// Dependencies: [19, 21, 13803, 9783, 7506, 8098, 9618, 5398, 13804, 5924, 575, 2]
 
-// Module 13800 (GamePlatformBadgeRow)
+// Module 13802 (GamePlatformBadgeRow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import MobilePhoneIcon from "MobilePhoneIcon" /* 7504 */;
-import GameControllerIcon from "GameControllerIcon" /* 8096 */;
-import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9616 */;
-import ScreenIcon from "ScreenIcon" /* 9781 */;
-import GamePlatformAvailability from "GamePlatformAvailability" /* 13801 */;
-import GamePlatformBadges from "GamePlatformBadges" /* 13802 */;
+import MobilePhoneIcon from "MobilePhoneIcon" /* 7506 */;
+import GameControllerIcon from "GameControllerIcon" /* 8098 */;
+import RobloxNeutralIcon from "RobloxNeutralIcon" /* 9618 */;
+import ScreenIcon from "ScreenIcon" /* 9783 */;
+import GamePlatformAvailability from "GamePlatformAvailability" /* 13803 */;
+import GamePlatformBadges from "GamePlatformBadges" /* 13804 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -31,7 +31,7 @@ const memoResult = react.memo(function GamePlatformBadgeRow(platforms) {
     obj = GamePlatformBadges;
     return obj.sortGamePlatformAvailability(platforms);
   }, items);
-  const Stack = platforms(5922).Stack;
+  const Stack = platforms(5924).Stack;
   return <Stack direction="horizontal" align="center" spacing={nativeDefault.space.PX_4} style={tmp.row}>{memo.map((item) => {
     const obj2 = platforms(dependencyMap[8]);
     return <tmp key={arg0} size="xs" color="icon-muted" accessibilityLabel={obj2.getGamePlatformAvailabilityLabel(arg0)} />;

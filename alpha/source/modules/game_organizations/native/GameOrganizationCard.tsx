@@ -1,18 +1,18 @@
-// Module ID: 21139
-// Function ID: 21140
+// Module ID: 21142
+// Function ID: 21143
 // Name: GameOrganizationCard
-// Dependencies: [19, 21, 575, 5396, 12667, 7022, 5922, 12670, 5923, 6119, 7846, 6977, 1114, 2769, 2]
+// Dependencies: [19, 21, 575, 5398, 12669, 7024, 5924, 12672, 5925, 6121, 7848, 6979, 1114, 2769, 2]
 // Exports: default
 
-// Module 21139 (GameOrganizationCard)
+// Module 21142 (GameOrganizationCard)
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12667 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12670 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12669 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12672 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;
@@ -61,14 +61,14 @@ export default function GameOrganizationCard(trailing) {
     iconURL = null;
   }
   const gameOrganizationGameIconURL = getGameOrganizationGameIconURL({ iconUrl: iconURL }, game, PX_16);
-  const Card = tmp4(7022).Card;
+  const Card = tmp4(7024).Card;
   const obj = { direction: "horizontal", align: "center", spacing: nativeDefault.space.PX_16, children: items };
-  const Stack = tmp4(5922).Stack;
+  const Stack = tmp4(5924).Stack;
   const obj2 = { iconUrl: gameOrganization.iconUrl, size: 64, borderRadius: nativeDefault.radii.md, fallback: "guild" };
   const tmp13 = GameOrganizationIconDefault;
   items = [_false(tmp13, obj2), , ];
   const obj3 = { spacing: nativeDefault.space.PX_4, style: tmp.details, children: items1 };
-  const Stack2 = tmp4(5922).Stack;
+  const Stack2 = tmp4(5924).Stack;
   items1 = [, , ];
   const obj4 = { variant: "body-md/semibold", color: "text-strong", children: gameOrganization.name };
   items1[0] = _false(Text_Text.Text, obj4);
@@ -76,13 +76,13 @@ export default function GameOrganizationCard(trailing) {
   if (null != name) {
     let tmp12Result2;
     const obj5 = { direction: "horizontal", align: "center", spacing: nativeDefault.space.PX_4, children: items2 };
-    const Stack3 = tmp4(5922).Stack;
+    const Stack3 = tmp4(5924).Stack;
     const tmp12Result = FastImageDefault;
     if (null != gameOrganizationGameIconURL) {
       tmp12Result2 = { uri: gameOrganizationGameIconURL };
       const obj6 = { uri: gameOrganizationGameIconURL };
     } else {
-      tmp12Result2 = tmp12(7846);
+      tmp12Result2 = tmp12(7848);
     }
     const obj7 = { source: tmp12Result2, style: tmp.gameIcon };
     items2 = [_false(tmp12Result, obj7), ];
@@ -94,12 +94,12 @@ export default function GameOrganizationCard(trailing) {
   let tmp11Result2 = null;
   if (null != memberCount) {
     const obj9 = { direction: "horizontal", align: "center", spacing: nativeDefault.space.PX_4, children: items3 };
-    const Stack4 = tmp4(5922).Stack;
+    const Stack4 = tmp4(5924).Stack;
     const obj10 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-    const GroupIcon = tmp4(6977).GroupIcon;
+    const GroupIcon = tmp4(6979).GroupIcon;
     items3 = [_false(GroupIcon, obj10), ];
     let formatToPlainStringResult = memberCount;
-    const Text = tmp4(5923).Text;
+    const Text = tmp4(5925).Text;
     if (null != maxMembers) {
       const intl = tmp4(1114).intl;
       const obj11 = { count: memberCount, max: maxMembers };

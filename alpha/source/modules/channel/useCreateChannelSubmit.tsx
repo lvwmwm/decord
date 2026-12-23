@@ -1,17 +1,17 @@
-// Module ID: 9394
-// Function ID: 9395
+// Module ID: 9396
+// Function ID: 9397
 // Name: useCreateChannelSubmit
-// Dependencies: [5, 32, 19, 1071, 2126, 1083, 9395, 5403, 1114, 2]
+// Dependencies: [5, 32, 19, 1071, 2126, 1083, 9397, 5405, 1114, 2]
 // Exports: default
 
-// Module 9394 (useCreateChannelSubmit)
+// Module 9396 (useCreateChannelSubmit)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
-let applicationId, bitrate, body, body2, closure_3, closure_4, closure_5, errors, flags, name, permissionOverwrites, type, userLimit;
+let applicationId, bitrate, body, body2, closure_3, closure_4, closure_5, flags, name, permissionOverwrites, type, userLimit;
 
 let metroImportAll;
 let metroImportDefault;
@@ -127,7 +127,7 @@ export default function useCreateChannelSubmit(arg0) {
               const intl = permissionOverwrites(closure_2_3[8]).intl;
               announce(intl.string(permissionOverwrites(closure_2_3[8]).t["0SbUzm"]));
               body = body2.body;
-              errors = undefined;
+              let errors;
               const tmp28 = closure_2;
               if (body != null) {
                 errors = body.errors;

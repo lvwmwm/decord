@@ -1,30 +1,30 @@
-// Module ID: 10188
-// Function ID: 10189
+// Module ID: 10190
+// Function ID: 10191
 // Name: PremiumUpsellUtils
-// Dependencies: [19, 1392, 1071, 1394, 21, 6769, 10189, 6082, 2183, 2117, 10190, 1114, 3069, 10191, 10192, 10220, 10221, 10222, 10223, 5831, 10292, 2128, 6216, 10322, 5989, 1259, 5832, 10446, 2]
+// Dependencies: [19, 1392, 1071, 1394, 21, 6771, 10191, 6084, 2183, 2117, 10192, 1114, 3071, 10193, 10194, 10222, 10223, 10224, 10225, 5833, 10294, 2128, 6218, 10324, 5991, 1259, 5834, 10448, 2]
 // Exports: getUpsellItems, usePremiumUpsellConfig
 
-// Module 10188 (PremiumUpsellUtils)
+// Module 10190 (PremiumUpsellUtils)
 import Fragment from "Fragment" /* 21 */;
 import intl18 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import _modDef3069 from "module_3069" /* 3069 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import ChatInputUtils from "ChatInputUtils" /* 5989 */;
-import FileSizeUtils from "FileSizeUtils" /* 6082 */;
-import UploadLimits from "UploadLimits" /* 6769 */;
-import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10189 */;
-import EclairExperiment from "EclairExperiment" /* 10190 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10191 */;
-import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 10192 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10220 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 10221 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 10222 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10322 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10446 */;
+import _modDef3071 from "module_3071" /* 3071 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ChatInputUtils from "ChatInputUtils" /* 5991 */;
+import FileSizeUtils from "FileSizeUtils" /* 6084 */;
+import UploadLimits from "UploadLimits" /* 6771 */;
+import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10191 */;
+import EclairExperiment from "EclairExperiment" /* 10192 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10193 */;
+import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 10194 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10222 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10223 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10224 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10324 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10448 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
@@ -56,7 +56,7 @@ function getUploadUpsellDescription(stateFromStores) {
     const tmpResult = EclairExperiment;
     if (tmpResult.getIsEclairEnabled("PremiumUpsellUploadDescription")) {
       const intl2 = tmp(1114).intl;
-      formatResult = intl2.format(_modDef3069.zrDnxE, obj2);
+      formatResult = intl2.format(_modDef3071.zrDnxE, obj2);
     }
     return formatResult;
   }
@@ -265,7 +265,7 @@ let obj = {
           importer() {
                 let imageSource;
                 let largestFileSize;
-                const promise = asyncRequire(10292, dependencyMap.paths);
+                const promise = asyncRequire(10294, dependencyMap.paths);
                 return promise.then((result) => {
                   let closure_0 = result.default;
                   return (arg0) => {

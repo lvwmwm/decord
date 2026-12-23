@@ -1,17 +1,17 @@
-// Module ID: 21127
-// Function ID: 21128
+// Module ID: 21130
+// Function ID: 21131
 // Name: LinkGameOrganizationChannelActionSheet
-// Dependencies: [19, 5338, 1392, 21112, 21, 1637, 504, 6020, 7874, 7815, 7159, 7109, 5832, 7112, 21128, 1114, 2771, 7032, 6968, 2]
+// Dependencies: [19, 5340, 1392, 21115, 21, 1637, 504, 6022, 7876, 7817, 7161, 7111, 5834, 7114, 21131, 1114, 2771, 7034, 6970, 2]
 // Exports: default
 
-// Module 21127 (LinkGameOrganizationChannelActionSheet)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import TextIcon from "TextIcon" /* 6968 */;
-import TableRowIcon2 from "TableRowIcon" /* 7032 */;
-import TableRadioRow2 from "TableRadioRow" /* 7112 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21112 */;
+// Module 21130 (LinkGameOrganizationChannelActionSheet)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import TextIcon from "TextIcon" /* 6970 */;
+import TableRowIcon2 from "TableRowIcon" /* 7034 */;
+import TableRadioRow2 from "TableRadioRow" /* 7114 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21115 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -48,10 +48,10 @@ export default function LinkGameOrganizationChannelActionSheet(selectedValue) {
     items[1] = obj.computeChannelName(id, closure_1_4, closure_1_3);
     return items;
   })), items1);
-  let obj2 = { scrollable: true, header: closure_6(channels(7815).BottomSheetTitleHeader, { title: lobbyName }), children: closure_6(BottomSheetScrollView, obj3) };
-  const ActionSheet = channels(7874).ActionSheet;
+  let obj2 = { scrollable: true, header: closure_6(channels(7817).BottomSheetTitleHeader, { title: lobbyName }), children: closure_6(BottomSheetScrollView, obj3) };
+  const ActionSheet = channels(7876).ActionSheet;
   obj3 = { contentContainerStyle: { paddingBottom: bottom }, children: tmp5(TableRadioGroup, obj4) };
-  BottomSheetScrollView = channels(7159).BottomSheetScrollView;
+  BottomSheetScrollView = channels(7161).BottomSheetScrollView;
   obj4 = {
     defaultValue: selectedValue,
     accessibilityLabel: lobbyName,
@@ -65,9 +65,9 @@ export default function LinkGameOrganizationChannelActionSheet(selectedValue) {
     hasIcons: true,
     children: items2
   };
-  TableRadioGroup = channels(7109).TableRadioGroup;
-  const obj5 = { value: channels(21128).NEW_CHANNEL_OPTION_VALUE, label: intl.string(selectedValue(2771)["1GilEt"]), subLabel: stringResult, disabled: !canCreateNewChannel };
-  let TableRadioRow = channels(7112).TableRadioRow;
+  TableRadioGroup = channels(7111).TableRadioGroup;
+  const obj5 = { value: channels(21131).NEW_CHANNEL_OPTION_VALUE, label: intl.string(selectedValue(2771)["1GilEt"]), subLabel: stringResult, disabled: !canCreateNewChannel };
+  let TableRadioRow = channels(7114).TableRadioRow;
   intl = channels(1114).intl;
   stringResult = undefined;
   const tmp = selectedValue;

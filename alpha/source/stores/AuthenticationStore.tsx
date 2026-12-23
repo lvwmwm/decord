@@ -1,7 +1,7 @@
 // Module ID: 502
 // Function ID: 503
 // Name: AuthenticationStore
-// Dependencies: [5, 503, 1070, 1071, 1096, 1097, 3, 1098, 510, 1099, 1100, 1259, 16604, 572, 16605, 12334, 2128, 7492, 6077, 1257, 1245, 13836, 504, 16606, 9964, 2126, 2]
+// Dependencies: [5, 503, 1070, 1071, 1096, 1097, 3, 1098, 510, 1099, 1100, 1259, 16606, 572, 16607, 12336, 2128, 7494, 6079, 1257, 1245, 13838, 504, 16608, 9966, 2126, 2]
 
 // Module 502 (AuthenticationStore)
 import LoggerDefault from "Logger" /* 3 */;
@@ -15,10 +15,10 @@ import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import FingerprintUtils from "FingerprintUtils" /* 1257 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import Server from "Server" /* 2126 */;
-import APIErrorDefault from "APIError" /* 6077 */;
-import getAuthenticationErrorsFromAPIError from "getAuthenticationErrorsFromAPIError" /* 7492 */;
-import AuthenticationUtils from "AuthenticationUtils" /* 9964 */;
-import isStaffFromRawUserDefault from "isStaffFromRawUser" /* 13836 */;
+import APIErrorDefault from "APIError" /* 6079 */;
+import getAuthenticationErrorsFromAPIError from "getAuthenticationErrorsFromAPIError" /* 7494 */;
+import AuthenticationUtils from "AuthenticationUtils" /* 9966 */;
+import isStaffFromRawUserDefault from "isStaffFromRawUser" /* 13838 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import BrowserHandoffStore from "BrowserHandoffStore" /* 503 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
@@ -37,7 +37,7 @@ let c9;
 let closure_12;
 let map1;
 let unpackModuleId;
-const f82781 = () => {
+const f82800 = () => {
   obj = require("router_utils");
   obj.transitionTo(constants.REGISTER);
 };
@@ -792,7 +792,7 @@ obj = {
         c28 = true;
         handleLogout();
         const obj4 = Dispatcher;
-        obj4.wait(f82781);
+        obj4.wait(f82800);
       } else {
         const obj3 = { user_id: Storage2.get(user_id_cache) };
         const track = AnalyticsUtilsDefault.track;
@@ -1187,7 +1187,7 @@ obj = {
     c28 = true;
     handleLogout();
     obj = Dispatcher;
-    obj.wait(f82781);
+    obj.wait(f82800);
   },
   CLOSE_SUSPENDED_USER: function handleSuspendedUserClosed() {
     c36 = null;

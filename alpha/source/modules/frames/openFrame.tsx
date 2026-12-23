@@ -1,16 +1,16 @@
-// Module ID: 11035
-// Function ID: 11036
+// Module ID: 11037
+// Function ID: 11038
 // Name: openFrame
-// Dependencies: [5577, 5578, 1071, 10104, 5579, 1100, 2]
+// Dependencies: [5579, 5580, 1071, 10106, 5581, 1100, 2]
 // Exports: default, shouldOpenAppChannel
 
-// Module 11035 (openFrame)
+// Module 11037 (openFrame)
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10104 */;
-import FramesStore from "FramesStore" /* 5577 */;
-import FramesConstants from "FramesConstants" /* 5578 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10106 */;
+import FramesStore from "FramesStore" /* 5579 */;
+import FramesConstants from "FramesConstants" /* 5580 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

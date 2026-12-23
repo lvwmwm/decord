@@ -1,13 +1,13 @@
-// Module ID: 19485
-// Function ID: 19486
+// Module ID: 19487
+// Function ID: 19488
 // Name: useSortedMemberApplications
-// Dependencies: [19, 6228, 504, 5768, 2]
+// Dependencies: [19, 6230, 504, 5770, 2]
 // Exports: useSortedMemberApplications
 
-// Module 19485 (useSortedMemberApplications)
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5768 */;
+// Module 19487 (useSortedMemberApplications)
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5770 */;
 import react from "react" /* 19 */;
-import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6228 */;
+import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6230 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_member_verification/hooks/useSortedMemberApplications.tsx");

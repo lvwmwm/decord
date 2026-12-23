@@ -1,16 +1,16 @@
-// Module ID: 7572
-// Function ID: 7573
+// Module ID: 7574
+// Function ID: 7575
 // Name: SceneLoadingIndicator
-// Dependencies: [19, 17, 21, 5396, 6865, 7573, 2]
+// Dependencies: [19, 17, 21, 5398, 6867, 7575, 2]
 // Exports: SceneLoadingIndicator
 
-// Module 7572 (SceneLoadingIndicator)
+// Module 7574 (SceneLoadingIndicator)
 import react_native from "react-native" /* 17 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6865 */;
-import NavScrim from "NavScrim" /* 7573 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6867 */;
+import NavScrim from "NavScrim" /* 7575 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let c3;

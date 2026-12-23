@@ -1,22 +1,22 @@
-// Module ID: 14485
-// Function ID: 14486
+// Module ID: 14487
+// Function ID: 14488
 // Name: AppIconUtils
-// Dependencies: [32, 5, 19, 10293, 1071, 1394, 3, 14486, 5422, 5932, 572, 1259, 6114, 1114, 1634, 2]
+// Dependencies: [32, 5, 19, 10295, 1071, 1394, 3, 14488, 5424, 5934, 572, 1259, 6116, 1114, 1634, 2]
 // Exports: isAppIconsSupported, setAppIcon, useAppIcons, useCurrentAppIcon
 
-// Module 14485 (AppIconUtils)
+// Module 14487 (AppIconUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
-import AppIconTypes from "AppIconTypes" /* 5422 */;
-import useMountEffectDefault from "useMountEffect" /* 5932 */;
-import react_nativeDefault from "react-native" /* 14486 */;
+import AppIconTypes from "AppIconTypes" /* 5424 */;
+import useMountEffectDefault from "useMountEffect" /* 5934 */;
+import react_nativeDefault from "react-native" /* 14488 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import AppIconConstants from "AppIconConstants" /* 10293 */;
+import AppIconConstants from "AppIconConstants" /* 10295 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,25 +1,25 @@
-// Module ID: 15765
-// Function ID: 15766
+// Module ID: 15767
+// Function ID: 15768
 // Name: InterestGameTray
-// Dependencies: [32, 19, 17, 15739, 21, 575, 5396, 1662, 5949, 15755, 1503, 1637, 1114, 2773, 7187, 1715, 5923, 2]
+// Dependencies: [32, 19, 17, 15741, 21, 575, 5398, 1662, 5951, 15757, 1503, 1637, 1114, 2773, 7189, 1715, 5925, 2]
 // Exports: default
 
-// Module 15765 (InterestGameTray)
+// Module 15767 (InterestGameTray)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import timing_timing from "timing/timing" /* 5949 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import timing_timing from "timing/timing" /* 5951 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import InterestGamePickerConstants from "InterestGamePickerConstants" /* 15739 */;
+import InterestGamePickerConstants from "InterestGamePickerConstants" /* 15741 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let set, set2, set3, set4;
+let set, set2, set3, set4, set5;
 
 let INTEREST_GAME_TRAY_HEIGHT;
 let c10;
@@ -277,7 +277,7 @@ function TrayCover(game) {
               withDelayResult1 = obj5.withDelay(num4, withTimingResult2);
             }
             set4(withDelayResult1);
-            const set5 = sharedValue21.set;
+            set5 = sharedValue21.set;
             const obj6 = game(reduceMotion[8]);
             set5(obj6.withTiming(1, { duration: 160 }));
           }

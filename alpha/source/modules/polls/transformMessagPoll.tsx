@@ -1,10 +1,10 @@
-// Module ID: 6715
-// Function ID: 6716
+// Module ID: 6717
+// Function ID: 6718
 // Name: transformMessagPoll
 // Dependencies: [2178, 2]
 // Exports: default
 
-// Module 6715 (transformMessagPoll)
+// Module 6717 (transformMessagPoll)
 import _modDef2178 from "module_2178" /* 2178 */;
 import size from "module_2" /* 2 */;
 

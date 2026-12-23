@@ -1,14 +1,14 @@
-// Module ID: 8676
-// Function ID: 8677
+// Module ID: 8678
+// Function ID: 8679
 // Name: useIsStickerReplyEnabled
-// Dependencies: [5309, 5328, 1392, 1071, 7943, 2]
+// Dependencies: [5311, 5330, 1392, 1071, 7945, 2]
 // Exports: computeIsStickerReplyEnabled
 
-// Module 8676 (useIsStickerReplyEnabled)
+// Module 8678 (useIsStickerReplyEnabled)
 import Constants from "Constants" /* 1071 */;
-import ThreadHooks from "ThreadHooks" /* 7943 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
+import ThreadHooks from "ThreadHooks" /* 7945 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 

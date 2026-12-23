@@ -1,17 +1,16 @@
 // Module ID: 7302
 // Function ID: 7303
-// Dependencies: [7303, 7249]
-// Exports: useCompetingGestures
+// Dependencies: [7303, 7275]
 
 // Module 7302
-import ComposedGestureName from "ComposedGestureName" /* 7249 */;
+import _mod7275 from "module_7275" /* 7275 */;
 import _mod7303 from "module_7303" /* 7303 */;
 
-
-export function useCompetingGestures() {
-  const items = [...arguments];
-  const useComposedGesture = _mod7303.useComposedGesture;
-  _mod7303;
-  const items1 = [ComposedGestureName.ComposedGestureName.Race, ...items];
-  return useComposedGesture.apply(items1);
+for (const key10013 in _mod7303) {
+  exports[key10013] = _mod7303[key10013];
+  continue;
+}
+for (const key10017 in _mod7275) {
+  exports[key10017] = _mod7275[key10017];
+  continue;
 }

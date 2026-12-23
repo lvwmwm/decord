@@ -1,11 +1,11 @@
-// Module ID: 20839
-// Function ID: 20840
+// Module ID: 20842
+// Function ID: 20843
 // Name: SettingTreeCacheLifecycleManager
-// Dependencies: [7783, 17186, 2]
+// Dependencies: [7785, 17188, 2]
 
-// Module 20839 (SettingTreeCacheLifecycleManager)
-import SettingTreeManagerDefault from "SettingTreeManager" /* 17186 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
+// Module 20842 (SettingTreeCacheLifecycleManager)
+import SettingTreeManagerDefault from "SettingTreeManager" /* 17188 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;

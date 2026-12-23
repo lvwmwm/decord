@@ -1,18 +1,18 @@
-// Module ID: 15283
-// Function ID: 15284
+// Module ID: 15285
+// Function ID: 15286
 // Name: CollectiblesSelectionGrid
-// Dependencies: [32, 19, 17, 21, 575, 5396, 5923, 7790, 12, 2]
+// Dependencies: [32, 19, 17, 21, 575, 5398, 5925, 7792, 12, 2]
 // Exports: CollectiblesSelectionGrid
 
-// Module 15283 (CollectiblesSelectionGrid)
+// Module 15285 (CollectiblesSelectionGrid)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import defaultMVCPConfig from "defaultMVCPConfig" /* 7790 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import defaultMVCPConfig from "defaultMVCPConfig" /* 7792 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

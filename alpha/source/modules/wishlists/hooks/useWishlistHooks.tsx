@@ -1,25 +1,25 @@
-// Module ID: 8983
-// Function ID: 8984
+// Module ID: 8985
+// Function ID: 8986
 // Name: useWishlistHooks
-// Dependencies: [32, 19, 8023, 502, 1392, 8984, 8985, 8990, 504, 8991, 12, 8992, 8993, 8995, 9007, 2]
+// Dependencies: [32, 19, 8025, 502, 1392, 8986, 8987, 8992, 504, 8993, 12, 8994, 8995, 8997, 9009, 2]
 // Exports: useCurrentUserWishlist, useFetchWishlistAndProfileInfoForUser, useFetchWishlists, useIsSkuInWishlist, useShouldShowWishlistInDMGifting
 
-// Module 8983 (useWishlistHooks)
+// Module 8985 (useWishlistHooks)
 import _mod12 from "module_12" /* 12 */;
 import react2 from "react" /* 19 */;
-import WishlistRecord from "WishlistRecord" /* 8985 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8991 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8993 */;
+import WishlistRecord from "WishlistRecord" /* 8987 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8993 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import UserProfileStore from "UserProfileStore" /* 8023 */;
+import UserProfileStore from "UserProfileStore" /* 8025 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1392 */;
-import WishlistStore from "WishlistStore" /* 8984 */;
+import WishlistStore from "WishlistStore" /* 8986 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 const react_mod = react2;
-let _require, error, errors;
+let _require, error;
 
 function getUserWishlistKey(userId, arg1) {
   let combined;
@@ -151,7 +151,7 @@ export function useFetchWishlists(wishlistIdsAndUsers) {
   const items4 = [WishlistStore];
   const items5 = [wishlistIdsAndUsers];
   const obj3 = wishlistIdsAndUsers(stateFromStoresArray2[8]);
-  errors = obj3.useStateFromStoresArray(items4, () => wishlistIdsAndUsers.map((wishlistId) => {
+  const errors = obj3.useStateFromStoresArray(items4, () => wishlistIdsAndUsers.map((wishlistId) => {
     wishlistId = wishlistId.wishlistId;
     error = undefined;
     if (null != wishlistId) {

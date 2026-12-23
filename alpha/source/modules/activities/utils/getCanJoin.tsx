@@ -1,18 +1,18 @@
-// Module ID: 12715
-// Function ID: 12716
+// Module ID: 12717
+// Function ID: 12718
 // Name: getCanJoin
-// Dependencies: [1071, 12716, 12718, 12719, 12720, 12721, 12722, 12723, 9566, 1383, 2]
+// Dependencies: [1071, 12718, 12720, 12721, 12722, 12723, 12724, 12725, 9568, 1383, 2]
 // Exports: getCanJoin, getCanSync
 
-// Module 12715 (getCanJoin)
+// Module 12717 (getCanJoin)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import isInviteActiveDefault from "isInviteActive" /* 12716 */;
-import _slicedToArray from "_slicedToArray" /* 12718 */;
-import hasPartySize from "hasPartySize" /* 12719 */;
-import isPartyFull from "isPartyFull" /* 12720 */;
-import getIsInParty from "getIsInParty" /* 12721 */;
-import getIsAskToJoin from "getIsAskToJoin" /* 12722 */;
-import getRemoteJoinableActivityPlatform from "getRemoteJoinableActivityPlatform" /* 12723 */;
+import isInviteActiveDefault from "isInviteActive" /* 12718 */;
+import _slicedToArray from "_slicedToArray" /* 12720 */;
+import hasPartySize from "hasPartySize" /* 12721 */;
+import isPartyFull from "isPartyFull" /* 12722 */;
+import getIsInParty from "getIsInParty" /* 12723 */;
+import getIsAskToJoin from "getIsAskToJoin" /* 12724 */;
+import getRemoteJoinableActivityPlatform from "getRemoteJoinableActivityPlatform" /* 12725 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -60,7 +60,7 @@ export function getCanJoin(currentUserId) {
                   const remoteJoinableActivityPlatform = tmp6Result7.getRemoteJoinableActivityPlatform(presenceActivity);
                   if (null != remoteJoinableActivityPlatform) {
                     return { canJoin: true, remoteJoinPlatform: remoteJoinableActivityPlatform };
-                  } else if (tmp13(9566)(presenceActivity, constants2.SUPPORTS_JOIN_URL)) {
+                  } else if (tmp13(9568)(presenceActivity, constants2.SUPPORTS_JOIN_URL)) {
                     return { canJoin: true, remoteJoinPlatform: null };
                   }
                 }
@@ -90,12 +90,12 @@ export function getCanSync(activity, tmp7Result, arg2, id) {
     let tmp6 = isInviteActiveDefault(activity, arg2, id.id);
     const tmp4 = importDefault;
     if (tmp6) {
-      let tmp8 = tmp4(9566)(activity, constants2.SYNC);
+      let tmp8 = tmp4(9568)(activity, constants2.SYNC);
       if (tmp8) {
         let isPlatformEmbedded = PlatformUtils.isPlatformEmbedded;
         const tmp9 = require;
         if (isPlatformEmbedded) {
-          const tmp9Result = tmp9(12721);
+          const tmp9Result = tmp9(12723);
           isPlatformEmbedded = !tmp9Result.getIsInParty(tmp7Result, activity);
         }
         tmp8 = isPlatformEmbedded;

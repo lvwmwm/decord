@@ -1,14 +1,15 @@
 // Module ID: 16734
 // Function ID: 16735
-// Dependencies: [16718, 16735]
+// Dependencies: [16713]
 
 // Module 16734
-import _mod16718 from "module_16718" /* 16718 */;
-import _mod16735 from "module_16735" /* 16735 */;
+import _mod16713 from "module_16713" /* 16713 */;
 
-let closure_2 = _mod16718({}.hasOwnProperty);
-const tmp = Object.hasOwn || (function hasOwn(arg0, arg1) {
-  return closure_2(_mod16735(arg0), arg1);
-});
+const tmp = _mod16713.navigator && _mod16713.navigator.userAgent;
+let str = "";
+if (tmp) {
+  const _String = String;
+  str = String(tmp);
+}
 
-export default tmp;
+export default str;

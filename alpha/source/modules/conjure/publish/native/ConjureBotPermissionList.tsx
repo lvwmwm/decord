@@ -1,18 +1,18 @@
-// Module ID: 11329
-// Function ID: 11330
+// Module ID: 11331
+// Function ID: 11332
 // Name: ConjureBotPermissionList
-// Dependencies: [19, 17, 21, 5396, 575, 5922, 11330, 5923, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5924, 11332, 5925, 2]
 // Exports: default
 
-// Module 11329 (ConjureBotPermissionList)
+// Module 11331 (ConjureBotPermissionList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Stack_Stack from "Stack/Stack" /* 5922 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import ShieldIcon from "ShieldIcon" /* 11330 */;
+import Stack_Stack from "Stack/Stack" /* 5924 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import ShieldIcon from "ShieldIcon" /* 11332 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let c3;

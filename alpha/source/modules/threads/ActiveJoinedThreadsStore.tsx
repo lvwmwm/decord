@@ -1,30 +1,30 @@
-// Module ID: 6327
-// Function ID: 6328
+// Module ID: 6329
+// Function ID: 6330
 // Name: ActiveJoinedThreadsStore
-// Dependencies: [5251, 5248, 5260, 5575, 5300, 6328, 5330, 5254, 11, 6066, 6329, 572, 12, 504, 2]
+// Dependencies: [5253, 5250, 5262, 5577, 5302, 6330, 5332, 5256, 11, 6068, 6331, 572, 12, 504, 2]
 
-// Module 6327 (ActiveJoinedThreadsStore)
+// Module 6329 (ActiveJoinedThreadsStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelConstants from "ChannelConstants" /* 5254 */;
-import AgeGateUtils from "AgeGateUtils" /* 6066 */;
-import getThreadAutoArchiveTimeOnceDefault from "getThreadAutoArchiveTimeOnce" /* 6329 */;
-import ChannelRecord from "ChannelRecord" /* 5251 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import ReadStateStore from "ReadStateStore" /* 5575 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6328 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5330 */;
+import ChannelConstants from "ChannelConstants" /* 5256 */;
+import AgeGateUtils from "AgeGateUtils" /* 6068 */;
+import getThreadAutoArchiveTimeOnceDefault from "getThreadAutoArchiveTimeOnce" /* 6331 */;
+import ChannelRecord from "ChannelRecord" /* 5253 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import ReadStateStore from "ReadStateStore" /* 5577 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6330 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_12, closure_13, closure_14, closure_16, closure_17;
 
 let c3;
 let closure_4;
-const f129880 = () => {
+const f129913 = () => {
   channel = ChannelStore.getChannel(channel.id);
   if (null != channel) {
     const obj2 = { type: "THREAD_UPDATE", channel };
@@ -119,7 +119,7 @@ function rebuildGuild_(guildId) {
               let id2 = channel.id;
               let _Date = Date;
               let tmp46 = getThreadAutoArchiveTimeOnceDefault(channel);
-              closure_19[id2] = setTimeout(f129880, tmp46 - Date.now() + 1);
+              closure_19[id2] = setTimeout(f129913, tmp46 - Date.now() + 1);
               continue;
             }
             continue;
@@ -250,7 +250,7 @@ function updateThread(guild_id, parent_id, id) {
             const id3 = channel.id;
             const _Date = Date;
             const tmp97 = getThreadAutoArchiveTimeOnceDefault(channel);
-            closure_19[id3] = setTimeout(f129880, tmp97 - Date.now() + 1);
+            closure_19[id3] = setTimeout(f129913, tmp97 - Date.now() + 1);
           }
         } else {
           const isForumPostUnreadResult = ReadStateStore.isForumPostUnread(channel.id);
@@ -459,7 +459,7 @@ function handleReadStateChannelAction(channelId) {
             const id3 = channel.id;
             const _Date = Date;
             const tmp30 = getThreadAutoArchiveTimeOnceDefault(channel);
-            closure_19[id3] = setTimeout(f129880, tmp30 - Date.now() + 1);
+            closure_19[id3] = setTimeout(f129913, tmp30 - Date.now() + 1);
           }
           ({ guild_id: guild_id2, parent_id: parent_id2 } = channel);
           let tmp32 = guild_id2 in closure_13;
@@ -576,7 +576,7 @@ function rebuildReadStates() {
               let id2 = channel.id;
               let _Date = Date;
               let tmp19 = getThreadAutoArchiveTimeOnceDefault(channel);
-              closure_19[id2] = setTimeout(f129880, tmp19 - Date.now() + 1);
+              closure_19[id2] = setTimeout(f129913, tmp19 - Date.now() + 1);
               continue;
             }
             continue;

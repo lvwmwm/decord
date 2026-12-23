@@ -1,8 +1,8 @@
-// Module ID: 13089
-// Function ID: 13090
+// Module ID: 13091
+// Function ID: 13092
 // Dependencies: [2]
 
-// Module 13089
+// Module 13091
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/FamilyShieldSpotIllustration-2x.png.js");

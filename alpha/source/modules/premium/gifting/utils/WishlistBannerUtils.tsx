@@ -1,14 +1,14 @@
-// Module ID: 10747
-// Function ID: 10748
+// Module ID: 10749
+// Function ID: 10750
 // Name: WishlistBannerUtils
-// Dependencies: [19, 1114, 6846, 5105, 8983, 7916, 2]
+// Dependencies: [19, 1114, 6848, 5107, 8985, 7918, 2]
 // Exports: getBannerMode, useWishlistBannerConfig
 
-// Module 10747 (WishlistBannerUtils)
+// Module 10749 (WishlistBannerUtils)
 import react from "react" /* 19 */;
 import intl5 from "intl" /* 1114 */;
-import _modDef5105 from "module_5105" /* 5105 */;
-import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6846 */;
+import _modDef5107 from "module_5107" /* 5107 */;
+import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6848 */;
 import size from "module_2" /* 2 */;
 
 let intl;
@@ -40,7 +40,7 @@ obj4 = {
     const pickCopyRefreshV3Split = CopyRefreshV3Split.pickCopyRefreshV3Split;
     const obj = { username };
     CopyRefreshV3Split;
-    return formatToPlainString(pickCopyRefreshV3Split(intl5.t.dIDKgi, _modDef5105.uzcwjM), obj);
+    return formatToPlainString(pickCopyRefreshV3Split(intl5.t.dIDKgi, _modDef5107.uzcwjM), obj);
   },
   showIcons: true
 };

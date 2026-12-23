@@ -1,21 +1,21 @@
-// Module ID: 7639
-// Function ID: 7640
+// Module ID: 7641
+// Function ID: 7642
 // Name: ConnectedAccountsStore
-// Dependencies: [7640, 1071, 7641, 5269, 7770, 7771, 504, 572, 2]
+// Dependencies: [7642, 1071, 7643, 5271, 7772, 7773, 504, 572, 2]
 
-// Module 7639 (ConnectedAccountsStore)
+// Module 7641 (ConnectedAccountsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformsDefault from "Platforms" /* 7641 */;
-import fetchConnectedAccounts from "fetchConnectedAccounts" /* 7770 */;
-import postConnectionCallback from "postConnectionCallback" /* 7771 */;
-import ConnectedAccountRecord from "ConnectedAccountRecord" /* 7640 */;
+import PlatformsDefault from "Platforms" /* 7643 */;
+import fetchConnectedAccounts from "fetchConnectedAccounts" /* 7772 */;
+import postConnectionCallback from "postConnectionCallback" /* 7773 */;
+import ConnectedAccountRecord from "ConnectedAccountRecord" /* 7642 */;
 import size from "module_2" /* 2 */;
 
 let closure_6, closure_7, integrations;
 
-const f94981 = (type) => {
+const f95002 = (type) => {
   const hasItem = set.has(type.type);
   let isSupportedResult = !hasItem;
   if (isSupportedResult) {
@@ -24,7 +24,7 @@ const f94981 = (type) => {
   }
   return isSupportedResult;
 };
-const f94982 = (type) => set.has(type.type);
+const f95003 = (type) => set.has(type.type);
 const items = [Constants.PlatformTypes.CONTACTS];
 const set = new Set(items);
 let c5 = true;
@@ -82,8 +82,8 @@ let obj = {
       const tmp = new ConnectedAccountRecord(item);
       return tmp;
     });
-    closure_6 = mapped.filter(f94981);
-    closure_7 = mapped.filter(f94982);
+    closure_6 = mapped.filter(f95002);
+    closure_7 = mapped.filter(f95003);
     c5 = false;
   },
   USER_CONNECTIONS_UPDATE: function handleConnectionsUpdate(local) {
@@ -109,8 +109,8 @@ let obj = {
           const tmp2 = new ConnectedAccountRecord(obj);
           return tmp2;
         });
-        closure_6 = mapped.filter(f94981);
-        closure_7 = mapped.filter(f94982);
+        closure_6 = mapped.filter(f95002);
+        closure_7 = mapped.filter(f95003);
         c5 = false;
       }
     }

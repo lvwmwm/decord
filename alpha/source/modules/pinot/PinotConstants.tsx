@@ -1,9 +1,9 @@
-// Module ID: 9401
-// Function ID: 9402
+// Module ID: 9403
+// Function ID: 9404
 // Name: PinotConstants
 // Dependencies: [2]
 
-// Module 9401 (PinotConstants)
+// Module 9403 (PinotConstants)
 import size from "module_2" /* 2 */;
 
 const frozen = Object.freeze({ SWP_CHANNEL_SUMMARIES_DISABLED: "SWP_CHANNEL_SUMMARIES_DISABLED", SWP_CHANNEL_MESSAGES_DISABLED: "SWP_CHANNEL_MESSAGES_DISABLED" });

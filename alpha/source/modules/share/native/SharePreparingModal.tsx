@@ -1,22 +1,22 @@
-// Module ID: 9210
-// Function ID: 9211
+// Module ID: 9212
+// Function ID: 9213
 // Name: SharePreparingModal
-// Dependencies: [19, 17, 21, 5396, 575, 5907, 9211, 9212, 1114, 7104, 6865, 5923, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5909, 9213, 9214, 1114, 7106, 6867, 5925, 2]
 // Exports: default
 
-// Module 9210 (SharePreparingModal)
+// Module 9212 (SharePreparingModal)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import Backdrop from "Backdrop" /* 5907 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6865 */;
-import XSmallIcon from "XSmallIcon" /* 7104 */;
-import MediaModalOverlayHeaderWrapper2 from "MediaModalOverlayHeaderWrapper" /* 9211 */;
-import MediaViewerOverlayButtonDefault from "MediaViewerOverlayButton" /* 9212 */;
+import Backdrop from "Backdrop" /* 5909 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6867 */;
+import XSmallIcon from "XSmallIcon" /* 7106 */;
+import MediaModalOverlayHeaderWrapper2 from "MediaModalOverlayHeaderWrapper" /* 9213 */;
+import MediaViewerOverlayButtonDefault from "MediaViewerOverlayButton" /* 9214 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;

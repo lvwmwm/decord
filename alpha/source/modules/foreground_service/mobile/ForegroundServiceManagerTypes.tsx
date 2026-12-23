@@ -1,9 +1,9 @@
-// Module ID: 11513
-// Function ID: 11514
+// Module ID: 11515
+// Function ID: 11516
 // Name: ForegroundServiceManagerTypes
 // Dependencies: [2]
 
-// Module 11513 (ForegroundServiceManagerTypes)
+// Module 11515 (ForegroundServiceManagerTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/foreground_service/mobile/ForegroundServiceManagerTypes.tsx");

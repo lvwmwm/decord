@@ -19,6 +19,7 @@ const result = size.fileFinishedImporting("modules/window/native/AppEntryKeyCont
 export const DEFAULT_APP_ENTRY_KEY = "main";
 export const AppEntryKeyContext = context;
 export function useAppEntryKey() {
+  let logger;
   context = context.useContext(context);
   const items = [context];
   const effect = context.useEffect(() => {

@@ -1,10 +1,10 @@
-// Module ID: 8397
-// Function ID: 8398
+// Module ID: 8399
+// Function ID: 8400
 // Name: AppStoreAgeSignalLocalSkipExperiment
 // Dependencies: [1456, 2]
 // Exports: isAppStoreAgeSignalLocalSkipEnabled
 
-// Module 8397 (AppStoreAgeSignalLocalSkipExperiment)
+// Module 8399 (AppStoreAgeSignalLocalSkipExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

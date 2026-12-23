@@ -1,13 +1,13 @@
-// Module ID: 19527
-// Function ID: 19528
+// Module ID: 19529
+// Function ID: 19530
 // Name: conjureArchiveRequests
-// Dependencies: [5, 11165, 11317, 1114, 4497, 2]
+// Dependencies: [5, 11167, 11319, 1114, 4499, 2]
 // Exports: describeImportFailure, exportProjectArchive, importProjectArchive
 
-// Module 19527 (conjureArchiveRequests)
+// Module 19529 (conjureArchiveRequests)
 import intl4 from "intl" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 11165 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 11167 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -20,7 +20,7 @@ let obj = function _exportProjectArchive() {
     let c5 = 0;
     return (async function(arg0, value) {
       let obj5;
-      let obj8;
+      let obj6;
       if (c5 === 2) {
         c5 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -46,13 +46,13 @@ let obj = function _exportProjectArchive() {
               closure_3 = tmp4;
               closure_2 = tmp;
               closure_0 = undefined;
-              const obj4 = { query: obj5 };
+              const obj4 = { query: obj6 };
               c4 = 1;
               c5 = 1;
-              obj5 = { name };
-              const obj6 = { value: obj8.fetchConjureWorker(closure_0, "/agent/export", obj4), done: false };
-              obj8 = conjureWorkerFetch;
-              return obj6;
+              obj6 = { name };
+              const obj7 = { value: obj5.fetchConjureWorker(closure_0, "/agent/export", obj4), done: false };
+              obj5 = conjureWorkerFetch;
+              return obj7;
             }
           } else if (1 === c4) {
             if (arg0 === 1) {
@@ -83,9 +83,9 @@ let obj = function _exportProjectArchive() {
             c5 = 3;
             return { value, done: true };
           }
-        } catch (tmp12) {
+        } catch (tmp16) {
           c5 = 3;
-          throw tmp12;
+          throw tmp16;
         }
       }
     })();
@@ -209,13 +209,13 @@ export function describeImportFailure(importError) {
   }
   if (409 === status) {
     const intl3 = intl4.intl;
-    stringResult = intl3.string(_modDef4497.I94Q7H);
+    stringResult = intl3.string(_modDef4499.I94Q7H);
   } else if (400 === status) {
     const intl2 = intl4.intl;
-    stringResult = intl2.string(_modDef4497.ZXWxwN);
+    stringResult = intl2.string(_modDef4499.ZXWxwN);
   } else {
     const intl = intl4.intl;
-    stringResult = intl.string(_modDef4497["Q+l4Hv"]);
+    stringResult = intl.string(_modDef4499["Q+l4Hv"]);
   }
   return stringResult;
 }

@@ -1,10 +1,10 @@
-// Module ID: 5539
-// Function ID: 5540
+// Module ID: 5541
+// Function ID: 5542
 // Name: CustomThemesRandomUtils
 // Dependencies: [671, 2]
 // Exports: generateRandomColorOptions
 
-// Module 5539 (CustomThemesRandomUtils)
+// Module 5541 (CustomThemesRandomUtils)
 import _modDef671 from "module_671" /* 671 */;
 import size from "module_2" /* 2 */;
 

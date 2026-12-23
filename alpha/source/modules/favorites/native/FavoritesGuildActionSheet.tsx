@@ -1,18 +1,18 @@
-// Module ID: 18866
-// Function ID: 18867
+// Module ID: 18868
+// Function ID: 18869
 // Name: FavoritesGuildActionSheet
-// Dependencies: [19, 5594, 21, 18867, 18868, 504, 7874, 7815, 1114, 7876, 4075, 6961, 5971, 18869, 2128, 13610, 18871, 7147, 6139, 2]
+// Dependencies: [19, 5596, 21, 18869, 18870, 504, 7876, 7817, 1114, 7878, 4077, 6963, 5973, 18871, 2128, 13612, 18873, 7149, 6141, 2]
 // Exports: default
 
-// Module 18866 (FavoritesGuildActionSheet)
+// Module 18868 (FavoritesGuildActionSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
-import _modDef4075 from "module_4075" /* 4075 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
-import useFavoritesGuildHideActionDefault from "useFavoritesGuildHideAction" /* 18867 */;
-import useFavoritesGuildResetActionDefault from "useFavoritesGuildResetAction" /* 18868 */;
-import openFavoritesGuildChannelSortModalDefault from "openFavoritesGuildChannelSortModal" /* 18871 */;
+import _modDef4077 from "module_4077" /* 4077 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import useFavoritesGuildHideActionDefault from "useFavoritesGuildHideAction" /* 18869 */;
+import useFavoritesGuildResetActionDefault from "useFavoritesGuildResetAction" /* 18870 */;
+import openFavoritesGuildChannelSortModalDefault from "openFavoritesGuildChannelSortModal" /* 18873 */;
 import react from "react" /* 19 */;
-import FavoriteStore from "FavoriteStore" /* 5594 */;
+import FavoriteStore from "FavoriteStore" /* 5596 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -53,30 +53,30 @@ export default function FavoritesGuildActionSheet(onClose) {
   const items = [FavoriteStore];
   const stateFromStores = obj.useStateFromStores(items, () => FavoriteStore.hasStoredFavorites());
   const obj2 = { header: closure_4(BottomSheetTitleHeader, obj3), children: items1 };
-  const ActionSheet = onClose(7874).ActionSheet;
+  const ActionSheet = onClose(7876).ActionSheet;
   obj3 = { title: intl.string(onClose(1114).t.wMWyci) };
-  BottomSheetTitleHeader = onClose(7815).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = onClose(7817).BottomSheetTitleHeader;
   intl = onClose(1114).intl;
   const obj4 = { hasIcons: true, children: closure_4(ActionSheetRow, obj5) };
-  const Group = onClose(7876).ActionSheetRow.Group;
+  const Group = onClose(7878).ActionSheetRow.Group;
   obj5 = {
-    label: intl2.string(_modDef4075.hklnjs),
+    label: intl2.string(_modDef4077.hklnjs),
     icon: closure_4(Icon, obj6),
     onPress() {
       onClose();
       const obj = ModalActionCreatorsDefault;
-      obj.pushLazy(asyncRequire(18869, dependencyMap.paths), undefined, "FavoritesGuildCleanupModal");
+      obj.pushLazy(asyncRequire(18871, dependencyMap.paths), undefined, "FavoritesGuildCleanupModal");
     }
   };
-  ActionSheetRow = onClose(7876).ActionSheetRow;
+  ActionSheetRow = onClose(7878).ActionSheetRow;
   intl2 = onClose(1114).intl;
-  obj6 = { IconComponent: onClose(6961).ThreadIcon };
-  Icon = onClose(7876).ActionSheetRow.Icon;
+  obj6 = { IconComponent: onClose(6963).ThreadIcon };
+  Icon = onClose(7878).ActionSheetRow.Icon;
   items1 = [closure_4(Group, obj4), , ];
   let tmp7Result = null;
   if (stateFromStores) {
     const obj7 = { hasIcons: true, children: closure_4(ActionSheetRow2, obj8) };
-    const Group2 = tmp4(7876).ActionSheetRow.Group;
+    const Group2 = tmp4(7878).ActionSheetRow.Group;
     obj8 = {
       label: intl3.string(onClose(1114).t["0dOFq+"]),
       icon: closure_4(Icon2, obj9),
@@ -85,14 +85,14 @@ export default function FavoritesGuildActionSheet(onClose) {
           openFavoritesGuildChannelSortModalDefault();
         }
     };
-    ActionSheetRow2 = tmp4(7876).ActionSheetRow;
+    ActionSheetRow2 = tmp4(7878).ActionSheetRow;
     intl3 = tmp4(1114).intl;
-    obj9 = { IconComponent: onClose(13610).ArrowsUpDownIcon };
-    Icon2 = tmp4(7876).ActionSheetRow.Icon;
+    obj9 = { IconComponent: onClose(13612).ArrowsUpDownIcon };
+    Icon2 = tmp4(7878).ActionSheetRow.Icon;
     tmp7Result = tmp7(Group2, obj7);
   }
   items1[1] = tmp7Result;
-  const Group3 = tmp4(7876).ActionSheetRow.Group;
+  const Group3 = tmp4(7878).ActionSheetRow.Group;
   const obj10 = {
     label: tmp2.label,
     subLabel: tmp2.subLabel,
@@ -103,9 +103,9 @@ export default function FavoritesGuildActionSheet(onClose) {
       closure_1.perform();
     }
   };
-  const ActionSheetRow3 = tmp4(7876).ActionSheetRow;
-  obj11 = { IconComponent: onClose(7147).EyeSlashIcon };
-  Icon3 = tmp4(7876).ActionSheetRow.Icon;
+  const ActionSheetRow3 = tmp4(7878).ActionSheetRow;
+  obj11 = { IconComponent: onClose(7149).EyeSlashIcon };
+  Icon3 = tmp4(7878).ActionSheetRow.Icon;
   const items2 = [closure_4(ActionSheetRow3, obj10), ];
   let tmp7Result2 = null;
   if (tmp3.isAvailable) {
@@ -120,9 +120,9 @@ export default function FavoritesGuildActionSheet(onClose) {
           closure_2.perform();
         }
     };
-    const ActionSheetRow4 = tmp4(7876).ActionSheetRow;
-    obj25 = { IconComponent: onClose(6139).TrashIcon };
-    Icon4 = tmp4(7876).ActionSheetRow.Icon;
+    const ActionSheetRow4 = tmp4(7878).ActionSheetRow;
+    obj25 = { IconComponent: onClose(6141).TrashIcon };
+    Icon4 = tmp4(7878).ActionSheetRow.Icon;
     tmp7Result2 = tmp7(ActionSheetRow4, obj13);
   }
   items2[1] = tmp7Result2;

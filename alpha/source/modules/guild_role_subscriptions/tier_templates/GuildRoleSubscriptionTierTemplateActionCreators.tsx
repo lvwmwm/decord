@@ -1,10 +1,10 @@
-// Module ID: 21344
-// Function ID: 21345
+// Module ID: 21347
+// Function ID: 21348
 // Name: GuildRoleSubscriptionTierTemplateActionCreators
 // Dependencies: [5, 1071, 572, 1289, 2]
 // Exports: getTemplates, stashTemplateChannels
 
-// Module 21344 (GuildRoleSubscriptionTierTemplateActionCreators)
+// Module 21347 (GuildRoleSubscriptionTierTemplateActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;

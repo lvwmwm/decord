@@ -1,18 +1,18 @@
-// Module ID: 19348
-// Function ID: 19349
+// Module ID: 19350
+// Function ID: 19351
 // Name: ICYMICustomScoresOverviewScreen
-// Dependencies: [19, 17, 5260, 6260, 9173, 21, 5396, 575, 504, 1637, 7111, 7020, 6871, 9184, 1114, 2]
+// Dependencies: [19, 17, 5262, 6262, 9175, 21, 5398, 575, 504, 1637, 7113, 7022, 6873, 9186, 1114, 2]
 // Exports: default
 
-// Module 19348 (ICYMICustomScoresOverviewScreen)
+// Module 19350 (ICYMICustomScoresOverviewScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import SortedGuildStore from "SortedGuildStore" /* 6260 */;
-import ICYMIStore from "ICYMIStore" /* 9173 */;
-import createStyles from "createStyles" /* 5396 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import SortedGuildStore from "SortedGuildStore" /* 6262 */;
+import ICYMIStore from "ICYMIStore" /* 9175 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -26,7 +26,6 @@ const result = size.fileFinishedImporting("modules/icymi/native/custom_scores/IC
 
 export default function ICYMICustomScoresOverviewScreen(navigation) {
   let closure_3;
-  let customGuildScores;
   let flattenedGuildIds;
   let guilds;
   navigation = navigation.navigation;

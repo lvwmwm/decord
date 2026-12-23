@@ -1,10 +1,10 @@
-// Module ID: 5230
-// Function ID: 5231
+// Module ID: 5232
+// Function ID: 5233
 // Name: UserSettingsProtoUtils
 // Dependencies: [1237, 2]
 // Exports: createModifiedProto, getProtoFieldClass
 
-// Module 5230 (UserSettingsProtoUtils)
+// Module 5232 (UserSettingsProtoUtils)
 import ProtoUtils from "ProtoUtils" /* 1237 */;
 import size from "module_2" /* 2 */;
 

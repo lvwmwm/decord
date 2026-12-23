@@ -1,23 +1,23 @@
-// Module ID: 18969
-// Function ID: 18970
+// Module ID: 18971
+// Function ID: 18972
 // Name: VoiceChannel
-// Dependencies: [5, 19, 17, 9987, 5328, 5575, 6263, 5593, 5960, 1071, 21, 575, 6947, 6848, 2128, 9320, 9334, 18968, 18970, 10120, 504, 18961, 10828, 18972, 6887, 8623, 9453, 1259, 18962, 18848, 10875, 1114, 6011, 18859, 18853, 13511, 2]
+// Dependencies: [5, 19, 17, 9989, 5330, 5577, 6265, 5595, 5962, 1071, 21, 575, 6949, 6850, 2128, 9322, 9336, 18970, 18972, 10122, 504, 18963, 10830, 18974, 6889, 8625, 9455, 1259, 18964, 18850, 10877, 1114, 6013, 18861, 18855, 13513, 2]
 
-// Module 18969 (VoiceChannel)
+// Module 18971 (VoiceChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import SortedVoiceStateStore2 from "SortedVoiceStateStore" /* 5593 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9453 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10875 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13511 */;
+import SortedVoiceStateStore2 from "SortedVoiceStateStore" /* 5595 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9455 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10877 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13513 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9987 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
-import ReadStateStore from "ReadStateStore" /* 5575 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5960 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9989 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import ReadStateStore from "ReadStateStore" /* 5577 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5962 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

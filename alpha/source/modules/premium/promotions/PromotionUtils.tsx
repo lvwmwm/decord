@@ -1,22 +1,22 @@
-// Module ID: 9888
-// Function ID: 9889
+// Module ID: 9890
+// Function ID: 9891
 // Name: PromotionUtils
-// Dependencies: [5, 1234, 9826, 9825, 1394, 1071, 5403, 1289, 1383, 1259, 1410, 5232, 11, 5233, 9875, 2]
+// Dependencies: [5, 1234, 9828, 9827, 1394, 1071, 5405, 1289, 1383, 1259, 1410, 5234, 11, 5235, 9877, 2]
 // Exports: claimOutboundPromotion, getClaimedEndedOutboundPromotions, getClaimedOutboundPromotionCodeMap, getNextUnseenOutboundPromotionId, getOutboundPromotionRedemptionUrl, getPromotionImageURL, isDedicatedSurfacePromotion, isRecurringPromotion, shouldShowOutboundPromotionNotice, shouldShowOutboundPromotionOnPlatform
 
-// Module 9888 (PromotionUtils)
+// Module 9890 (PromotionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
-import dismissible_content from "dismissible_content" /* 5232 */;
-import DismissibleContentUtils from "DismissibleContentUtils" /* 5233 */;
-import shared from "shared" /* 5403 */;
-import promotions_constants from "promotions/constants" /* 9875 */;
+import dismissible_content from "dismissible_content" /* 5234 */;
+import DismissibleContentUtils from "DismissibleContentUtils" /* 5235 */;
+import shared from "shared" /* 5405 */;
+import promotions_constants from "promotions/constants" /* 9877 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import PromotionRecord from "PromotionRecord" /* 9826 */;
-import PromotionsStore from "PromotionsStore" /* 9825 */;
+import PromotionRecord from "PromotionRecord" /* 9828 */;
+import PromotionsStore from "PromotionsStore" /* 9827 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let closure_4, location_stack, name, partner, promotion_id, set;
 let c10;
 let c9;
 let metroImportAll;
-const f99904 = (startDate, startDate2) => {
+const f99925 = (startDate, startDate2) => {
   let num = 1;
   const date = new Date(startDate.startDate);
   const date1 = new Date(startDate2.startDate);
@@ -221,7 +221,7 @@ export function getNextUnseenOutboundPromotionId() {
   }
   let id = null;
   if (0 !== found1.length) {
-    id = found1.sort(f99904)[0].id;
+    id = found1.sort(f99925)[0].id;
   }
   return id;
 }
@@ -262,7 +262,7 @@ export function shouldShowOutboundPromotionNotice() {
   }
   let id = null;
   if (0 !== found1.length) {
-    id = found1.sort(f99904)[0].id;
+    id = found1.sort(f99925)[0].id;
   }
   let tmp6 = null != id;
   if (tmp6) {

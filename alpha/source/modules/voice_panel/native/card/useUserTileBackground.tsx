@@ -1,12 +1,12 @@
-// Module ID: 20391
-// Function ID: 20392
+// Module ID: 20394
+// Function ID: 20395
 // Name: useUserTileBackground
-// Dependencies: [9056, 9084, 2]
+// Dependencies: [9058, 9086, 2]
 // Exports: default
 
-// Module 20391 (useUserTileBackground)
-import DominantColorUtils from "DominantColorUtils" /* 9056 */;
-import useProfileTileGradientDefault from "useProfileTileGradient" /* 9084 */;
+// Module 20394 (useUserTileBackground)
+import DominantColorUtils from "DominantColorUtils" /* 9058 */;
+import useProfileTileGradientDefault from "useProfileTileGradient" /* 9086 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_panel/native/card/useUserTileBackground.tsx");

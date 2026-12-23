@@ -1,30 +1,30 @@
-// Module ID: 21152
-// Function ID: 21153
+// Module ID: 21155
+// Function ID: 21156
 // Name: GuildSettingsModalTemplate
-// Dependencies: [5, 32, 19, 17, 21, 5396, 575, 21153, 8418, 5923, 1114, 7572, 1509, 5849, 12747, 6076, 7048, 8091, 5922, 7133, 7618, 5937, 7573, 7022, 7848, 7143, 21154, 7866, 6113, 7134, 9359, 6132, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 21156, 8420, 5925, 1114, 7574, 1509, 5851, 12749, 6078, 7050, 8093, 5924, 7135, 7620, 5939, 7575, 7024, 7850, 7145, 21157, 7868, 6115, 7136, 9361, 6134, 2]
 // Exports: default
 
-// Module 21152 (GuildSettingsModalTemplate)
+// Module 21155 (GuildSettingsModalTemplate)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1114 */;
-import AlertModal from "AlertModal" /* 5849 */;
-import Stack_Stack from "Stack/Stack" /* 5922 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import ToastUtils from "ToastUtils" /* 6113 */;
-import CopyIcon2 from "CopyIcon" /* 6132 */;
-import Card_Card from "Card/Card" /* 7022 */;
-import Input2 from "Input" /* 7134 */;
-import ClipboardUtils from "ClipboardUtils" /* 7866 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 8091 */;
-import native from "native" /* 9359 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12747 */;
-import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 21153 */;
+import AlertModal from "AlertModal" /* 5851 */;
+import Stack_Stack from "Stack/Stack" /* 5924 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import ToastUtils from "ToastUtils" /* 6115 */;
+import CopyIcon2 from "CopyIcon" /* 6134 */;
+import Card_Card from "Card/Card" /* 7024 */;
+import Input2 from "Input" /* 7136 */;
+import ClipboardUtils from "ClipboardUtils" /* 7868 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 8093 */;
+import native from "native" /* 9361 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12749 */;
+import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 21156 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2, navigation;
@@ -458,10 +458,10 @@ function CopyRow(copies) {
   const label = copies.label;
   const tmp = closure_10();
   if (copies) {
-    CircleXIcon = tmp2(7848).CircleCheckIcon;
+    CircleXIcon = tmp2(7850).CircleCheckIcon;
     tmp4 = tmp2;
   } else {
-    CircleXIcon = tmp2(7143).CircleXIcon;
+    CircleXIcon = tmp2(7145).CircleXIcon;
     tmp4 = tmp2;
   }
   const obj = { style: tmp.copyRow, children: items };
@@ -478,7 +478,7 @@ function CopyRow(copies) {
   items = [, ];
   const obj2 = { size: "sm", color: ICON_FEEDBACK_CRITICAL, secondaryColor: tmp10(575).colors.WHITE };
   items[0] = metroImportDefault(CircleXIcon, obj2);
-  items[1] = metroImportDefault(tmp4(5923).Text, { variant: "body-sm/normal", children: label });
+  items[1] = metroImportDefault(tmp4(5925).Text, { variant: "body-sm/normal", children: label });
   return tmp6(tmp7, obj);
 }
 let _slicedToArray = _slicedToArray_mod;
@@ -725,7 +725,7 @@ let closure_14 = react.memo(function TemplateControls(arg0) {
   };
   [first, _slicedToArray] = react.useState(false);
   const tmp3 = dependencyMap;
-  const tmp4 = guildTemplate(21154)(guildTemplate.code);
+  const tmp4 = guildTemplate(21157)(guildTemplate.code);
   react = tmp4;
   obj = { spacing: guildTemplate(575).space.PX_12, children: items };
   const Stack = Stack_Stack.Stack;
@@ -754,7 +754,7 @@ let closure_14 = react.memo(function TemplateControls(arg0) {
   if (isDirty) {
     let obj4 = { children: items1 };
     let obj5 = { variant: "body-sm/normal", color: "text-feedback-warning", children: intl4.string(tmp6(1114).t.aWsjtD) };
-    const Text = tmp6(5923).Text;
+    const Text = tmp6(5925).Text;
     intl4 = tmp6(1114).intl;
     items1 = [tmp7(Text, obj5), ];
     const obj6 = {
@@ -765,7 +765,7 @@ let closure_14 = react.memo(function TemplateControls(arg0) {
           return obj(...arguments);
         }
     };
-    const Button = tmp6(5937).Button;
+    const Button = tmp6(5939).Button;
     intl5 = tmp6(1114).intl;
     items1[1] = handleDelete(Button, obj6);
     isDirty = tmp5(closure_9, obj4);
@@ -787,7 +787,7 @@ let closure_14 = react.memo(function TemplateControls(arg0) {
       showConfirmModal(obj);
     }
   };
-  const Button2 = tmp6(5937).Button;
+  const Button2 = tmp6(5939).Button;
   intl6 = tmp6(1114).intl;
   items[2] = handleDelete(Button2, obj7);
   const obj8 = {
@@ -798,13 +798,13 @@ let closure_14 = react.memo(function TemplateControls(arg0) {
       return obj.showModal(guildTemplate.code, false);
     }
   };
-  const Button3 = tmp6(5937).Button;
+  const Button3 = tmp6(5939).Button;
   intl7 = tmp6(1114).intl;
   items[3] = handleDelete(Button3, obj8);
   let isDirty2 = guildTemplate.isDirty;
   if (isDirty2) {
     const obj9 = { variant: "body-sm/normal", color: "text-muted", children: format(v0AVum, obj10) };
-    const Text2 = tmp6(5923).Text;
+    const Text2 = tmp6(5925).Text;
     const intl8 = tmp6(1114).intl;
     format = intl8.format;
     const _Date = Date;
@@ -847,11 +847,11 @@ export default function GuildSettingsModalTemplate(arg0) {
     if (null != loadError) {
       const obj2 = { style: tmp.container, contentContainerStyle: items, children: metroImportDefault(Text_Text.Text, obj3) };
       items = [tmp.containerContent, contentContainerStyle];
-      const Form2 = tmp2(8418).Form;
+      const Form2 = tmp2(8420).Form;
       obj3 = { variant: "body-sm/normal", color: "text-feedback-critical", children: loadError.message };
       tmp12Result = metroImportDefault(Form2, obj2);
     } else if (tmp8) {
-      tmp12Result = tmp12(tmp2(7572).SceneLoadingIndicator, {});
+      tmp12Result = tmp12(tmp2(7574).SceneLoadingIndicator, {});
     } else {
       const obj4 = { guildId, guildTemplate: tmp9, contentContainerStyle };
       tmp12Result = tmp12(TemplateForm, obj4);
@@ -860,9 +860,9 @@ export default function GuildSettingsModalTemplate(arg0) {
   } else {
     const obj5 = { style: tmp.container, contentContainerStyle: items1, children: metroImportDefault(Text, obj6) };
     items1 = [tmp.containerContent, contentContainerStyle];
-    const Form = tmp2(8418).Form;
+    const Form = tmp2(8420).Form;
     obj6 = { variant: "body-sm/normal", color: "text-muted", children: intl.string(intl9.t.f0IPAG) };
-    Text = tmp2(5923).Text;
+    Text = tmp2(5925).Text;
     intl = tmp2(1114).intl;
     tmp11 = metroImportDefault(Form, obj5);
   }

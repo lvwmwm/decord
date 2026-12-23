@@ -1,18 +1,18 @@
-// Module ID: 11279
-// Function ID: 11280
+// Module ID: 11281
+// Function ID: 11282
 // Name: ConjurePublishHistoryPanel
-// Dependencies: [32, 19, 17, 21, 11280, 5922, 5923, 1114, 4497, 5937, 11282, 2]
+// Dependencies: [32, 19, 17, 21, 11282, 5924, 5925, 1114, 4499, 5939, 11284, 2]
 // Exports: default
 
-// Module 11279 (ConjurePublishHistoryPanel)
+// Module 11281 (ConjurePublishHistoryPanel)
 import react_native from "react-native" /* 17 */;
 import intl9 from "intl" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import Stack_Stack from "Stack/Stack" /* 5922 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import components_Button_Button from "components/Button/Button" /* 5937 */;
-import useConjurePublishHistory from "useConjurePublishHistory" /* 11280 */;
-import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 11282 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import Stack_Stack from "Stack/Stack" /* 5924 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import components_Button_Button from "components/Button/Button" /* 5939 */;
+import useConjurePublishHistory from "useConjurePublishHistory" /* 11282 */;
+import ConjureNativeMarkdownDefault from "ConjureNativeMarkdown" /* 11284 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -34,13 +34,13 @@ function ReleaseNotes(arg0) {
   const state = conjurePublishHistoryNotes.state;
   if ("failed" === state.status) {
     const obj2 = { spacing: 8, children: items };
-    const Stack = tmp(5922).Stack;
-    const obj3 = { variant: "body-sm/normal", color: "text-muted", children: intl4.string(_modDef4497.cBIaeW) };
-    const Text2 = tmp(5923).Text;
+    const Stack = tmp(5924).Stack;
+    const obj3 = { variant: "body-sm/normal", color: "text-muted", children: intl4.string(_modDef4499.cBIaeW) };
+    const Text2 = tmp(5925).Text;
     intl4 = tmp(1114).intl;
     items = [metroRequire(Text2, obj3), ];
-    const obj4 = { variant: "secondary", size: "sm", text: intl5.string(_modDef4497.HOuQ9H), onPress: tmp4 };
-    const Button = tmp(5937).Button;
+    const obj4 = { variant: "secondary", size: "sm", text: intl5.string(_modDef4499.HOuQ9H), onPress: tmp4 };
+    const Button = tmp(5939).Button;
     intl5 = tmp(1114).intl;
     items[1] = metroRequire(Button, obj4);
     return metroImportDefault(Stack, obj2);
@@ -58,17 +58,17 @@ function ReleaseNotes(arg0) {
       }
       return tmp6Result;
     }
-    const Text = tmp(5923).Text;
+    const Text = tmp(5925).Text;
     const tmp7 = View;
     if ("loading" === state.status) {
       const intl3 = tmp(1114).intl;
-      stringResult = intl3.string(_modDef4497["LmWLc+"]);
+      stringResult = intl3.string(_modDef4499["LmWLc+"]);
     } else if (null == data) {
       const intl2 = tmp(1114).intl;
-      stringResult = intl2.string(_modDef4497.hcrQOo);
+      stringResult = intl2.string(_modDef4499.hcrQOo);
     } else {
       const intl = tmp(1114).intl;
-      stringResult = intl.string(_modDef4497["0bDcBs"]);
+      stringResult = intl.string(_modDef4499["0bDcBs"]);
     }
     const obj6 = { accessibilityLiveRegion: "polite", children: metroRequire(Text, obj7) };
     obj7 = { variant: "body-sm/normal", children: stringResult };
@@ -97,7 +97,7 @@ let closure_9 = react.memo(function PublishRow(entry) {
   const Button = components_Button_Button.Button;
   const intl = intl9.intl;
   const string = intl.string;
-  const tmp9 = _modDef4497;
+  const tmp9 = _modDef4499;
   const tmp6 = metroImportDefault;
   if (tmp2) {
     ufHcsq = tmp9["Qro2x/"];
@@ -110,7 +110,7 @@ let closure_9 = react.memo(function PublishRow(entry) {
     variant: "secondary",
     size: "sm",
     text: string(ufHcsq),
-    accessibilityLabel: intl2.formatToPlainString(tmp10(4497)["M9L+3I"], { title: publishHistoryTitleResult }),
+    accessibilityLabel: intl2.formatToPlainString(tmp10(4499)["M9L+3I"], { title: publishHistoryTitleResult }),
     accessibilityState: { expanded: tmp2 },
     onPress() {
       return _undefined((arg0) => !arg0);
@@ -143,36 +143,36 @@ export default function ConjurePublishHistoryPanel(projectId) {
   let obj12;
   let tmp5;
   projectId = projectId.projectId;
-  let obj = projectId(11280);
+  let obj = projectId(11282);
   const iter = obj.useConjurePublishHistory(projectId);
   const state = iter.state;
   if ("loading" === state.status) {
-    const obj2 = { variant: "body-sm/normal", children: intl4.string(iter(4497)["d/Wf8N"]) };
-    const Text3 = tmp(5923).Text;
+    const obj2 = { variant: "body-sm/normal", children: intl4.string(iter(4499)["d/Wf8N"]) };
+    const Text3 = tmp(5925).Text;
     intl4 = tmp(1114).intl;
     tmp5 = closure_6(Text3, obj2);
   } else if ("failed" === state.status) {
     const obj3 = { spacing: 12, children: items };
-    const Stack = tmp(5922).Stack;
-    const obj4 = { variant: "body-sm/normal", children: intl2.string(iter(4497).TzCJWI) };
-    const Text2 = tmp(5923).Text;
+    const Stack = tmp(5924).Stack;
+    const obj4 = { variant: "body-sm/normal", children: intl2.string(iter(4499).TzCJWI) };
+    const Text2 = tmp(5925).Text;
     intl2 = tmp(1114).intl;
     items = [closure_6(Text2, obj4), ];
-    const obj5 = { variant: "secondary", text: intl3.string(iter(4497).HOuQ9H), onPress: iter.retry };
-    const Button = tmp(5937).Button;
+    const obj5 = { variant: "secondary", text: intl3.string(iter(4499).HOuQ9H), onPress: iter.retry };
+    const Button = tmp(5939).Button;
     intl3 = tmp(1114).intl;
     items[1] = closure_6(Button, obj5);
     tmp5 = closure_7(Stack, obj3);
   } else if (0 === state.data.entries.length) {
-    const obj6 = { variant: "body-sm/normal", color: "text-muted", children: intl.string(iter(4497)["19L92G"]) };
-    const Text = tmp(5923).Text;
+    const obj6 = { variant: "body-sm/normal", color: "text-muted", children: intl.string(iter(4499)["19L92G"]) };
+    const Text = tmp(5925).Text;
     intl = tmp(1114).intl;
     tmp5 = closure_6(Text, obj6);
   } else {
     const obj7 = { spacing: 24, children: items1 };
-    const Stack2 = tmp(5922).Stack;
-    const obj8 = { variant: "body-sm/normal", color: "text-muted", children: intl5.string(iter(4497).Kzt1rI) };
-    const Text4 = tmp(5923).Text;
+    const Stack2 = tmp(5924).Stack;
+    const obj8 = { variant: "body-sm/normal", color: "text-muted", children: intl5.string(iter(4499).Kzt1rI) };
+    const Text4 = tmp(5925).Text;
     intl5 = tmp(1114).intl;
     items1 = [closure_6(Text4, obj8), , ];
     const entries = state.data.entries;
@@ -181,18 +181,18 @@ export default function ConjurePublishHistoryPanel(projectId) {
       return metroRequire(closure_9, obj, entry.id);
     });
     const obj9 = { direction: "horizontal", spacing: 8, align: "center", justify: "space-between", children: items2 };
-    const Stack3 = tmp(5922).Stack;
-    const obj10 = { variant: "secondary", size: "sm", shrink: true, text: intl6.string(iter(4497)["4un98A"]), disabled: !iter.hasPrevious, onPress: iter.previous };
-    const Button2 = tmp(5937).Button;
+    const Stack3 = tmp(5924).Stack;
+    const obj10 = { variant: "secondary", size: "sm", shrink: true, text: intl6.string(iter(4499)["4un98A"]), disabled: !iter.hasPrevious, onPress: iter.previous };
+    const Button2 = tmp(5939).Button;
     intl6 = tmp(1114).intl;
     items2 = [closure_6(Button2, obj10), , ];
-    const obj11 = { variant: "body-sm/normal", children: intl7.formatToPlainString(iter(4497)["54samz"], obj12) };
-    const Text5 = tmp(5923).Text;
+    const obj11 = { variant: "body-sm/normal", children: intl7.formatToPlainString(iter(4499)["54samz"], obj12) };
+    const Text5 = tmp(5925).Text;
     intl7 = tmp(1114).intl;
     obj12 = { page: iter.page };
     items2[1] = closure_6(Text5, obj11);
-    const obj13 = { variant: "secondary", size: "sm", shrink: true, text: intl8.string(iter(4497).HqheLL), disabled: !iter.hasNext, onPress: iter.next };
-    const Button3 = tmp(5937).Button;
+    const obj13 = { variant: "secondary", size: "sm", shrink: true, text: intl8.string(iter(4499).HqheLL), disabled: !iter.hasNext, onPress: iter.next };
+    const Button3 = tmp(5939).Button;
     intl8 = tmp(1114).intl;
     items2[2] = closure_6(Button3, obj13);
     items1[2] = closure_7(Stack3, obj9);

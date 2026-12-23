@@ -1,10 +1,10 @@
-// Module ID: 19519
-// Function ID: 19520
+// Module ID: 19521
+// Function ID: 19522
 // Name: conjureDesignFeedbackStore
 // Dependencies: [19, 2]
 // Exports: enterConjureDesignFeedback, exitConjureDesignFeedback, getConjureDesignFeedback, useConjureDesignFeedback
 
-// Module 19519 (conjureDesignFeedbackStore)
+// Module 19521 (conjureDesignFeedbackStore)
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

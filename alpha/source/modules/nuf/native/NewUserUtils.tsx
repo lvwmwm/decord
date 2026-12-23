@@ -1,34 +1,34 @@
-// Module ID: 15696
-// Function ID: 15697
+// Module ID: 15698
+// Function ID: 15699
 // Name: NewUserUtils
-// Dependencies: [5, 15697, 7639, 1392, 5977, 14146, 13831, 1071, 14118, 6745, 15698, 14120, 1383, 6759, 15699, 13832, 1245, 15700, 9183, 15701, 10921, 572, 1510, 14123, 5971, 15695, 15702, 1100, 14233, 2]
+// Dependencies: [5, 15699, 7641, 1392, 5979, 14148, 13833, 1071, 14120, 6747, 15700, 14122, 1383, 6761, 15701, 13834, 1245, 15702, 9185, 15703, 10923, 572, 1510, 14125, 5973, 15697, 15704, 1100, 14235, 2]
 // Exports: continueToNextStep, getKeyForOnboardingStep
 
-// Module 15696 (NewUserUtils)
+// Module 15698 (NewUserUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import Link from "Link" /* 1510 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6745 */;
-import react_nativeDefault from "react-native" /* 6759 */;
-import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9183 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10921 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 14118 */;
-import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 14123 */;
-import NUFConstants from "NUFConstants" /* 14146 */;
-import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14233 */;
-import NewUserModalTypes from "NewUserModalTypes" /* 15695 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 15698 */;
-import InterestPickerExperiment from "InterestPickerExperiment" /* 15700 */;
-import SteamFriendMatchingExperiment from "SteamFriendMatchingExperiment" /* 15701 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15702 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6747 */;
+import react_nativeDefault from "react-native" /* 6761 */;
+import WaterwheelsDiscoverExperiment from "WaterwheelsDiscoverExperiment" /* 9185 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10923 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 14120 */;
+import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 14125 */;
+import NUFConstants from "NUFConstants" /* 14148 */;
+import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14235 */;
+import NewUserModalTypes from "NewUserModalTypes" /* 15697 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 15700 */;
+import InterestPickerExperiment from "InterestPickerExperiment" /* 15702 */;
+import SteamFriendMatchingExperiment from "SteamFriendMatchingExperiment" /* 15703 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15704 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 15697 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7639 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 15699 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
 import UserStore from "UserStore" /* 1392 */;
-import NewUserStore from "NewUserStore" /* 5977 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13831 */;
+import NewUserStore from "NewUserStore" /* 5979 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13833 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -520,7 +520,7 @@ let obj4 = {
       let result = obj.isInterestPickerExperimentEnabled("nuf_interest_picker_step");
       const tmp3 = require;
       if (!result) {
-        const tmp3Result = tmp3(9183);
+        const tmp3Result = tmp3(9185);
         result = tmp3Result.getWaterwheelsDiscoverEnabled("nuf_interest_picker_step", false);
       }
       tmp2 = result;

@@ -1,11 +1,11 @@
-// Module ID: 8456
-// Function ID: 8457
+// Module ID: 8458
+// Function ID: 8459
 // Name: ForumChannelAnalyticsManager
-// Dependencies: [5248, 8457, 2]
+// Dependencies: [5250, 8459, 2]
 
-// Module 8456 (ForumChannelAnalyticsManager)
-import getForumChannelLayoutDefault from "getForumChannelLayout" /* 8457 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
+// Module 8458 (ForumChannelAnalyticsManager)
+import getForumChannelLayoutDefault from "getForumChannelLayout" /* 8459 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 
 let obj = Object.create((function ForumChannelAnalyticsManager() {

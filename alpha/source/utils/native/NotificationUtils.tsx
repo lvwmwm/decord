@@ -1,14 +1,14 @@
-// Module ID: 13839
-// Function ID: 13840
+// Module ID: 13841
+// Function ID: 13842
 // Name: NotificationUtils
-// Dependencies: [5, 13826, 1071, 13833, 1259, 13827, 6759, 11385, 2]
+// Dependencies: [5, 13828, 1071, 13835, 1259, 13829, 6761, 11387, 2]
 
-// Module 13839 (NotificationUtils)
+// Module 13841 (NotificationUtils)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import SoundUtils from "SoundUtils" /* 11385 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13826 */;
-import PushNotificationDefault from "PushNotification" /* 13827 */;
+import SoundUtils from "SoundUtils" /* 11387 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13828 */;
+import PushNotificationDefault from "PushNotification" /* 13829 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -16,7 +16,7 @@ const require = globalThis.__r;
 let _require, c0;
 
 let tmp;
-const react_nativeDefault = tmp(6759);
+const react_nativeDefault = tmp(6761);
 const PermissionStateType = PushNotificationPermissionStore.PermissionStateType;
 const AnalyticEvents = Constants.AnalyticEvents;
 let obj = {

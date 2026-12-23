@@ -1,19 +1,19 @@
-// Module ID: 15065
-// Function ID: 15066
+// Module ID: 15067
+// Function ID: 15068
 // Name: GuildTagCreateGuildListBottomSheet
-// Dependencies: [19, 5764, 21, 504, 7020, 1114, 6871, 5832, 13917, 8615, 7874, 7815, 7111, 2]
+// Dependencies: [19, 5766, 21, 504, 7022, 1114, 6873, 5834, 13919, 8617, 7876, 7817, 7113, 2]
 // Exports: default
 
-// Module 15065 (GuildTagCreateGuildListBottomSheet)
+// Module 15067 (GuildTagCreateGuildListBottomSheet)
 import intl3 from "intl" /* 1114 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import TableRowGroup2 from "TableRowGroup" /* 7111 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7815 */;
-import ActionSheet2 from "ActionSheet" /* 7874 */;
-import Powerups from "Powerups" /* 8615 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13917 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import TableRowGroup2 from "TableRowGroup" /* 7113 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7817 */;
+import ActionSheet2 from "ActionSheet" /* 7876 */;
+import Powerups from "Powerups" /* 8617 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13919 */;
 import react from "react" /* 19 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5764 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5766 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -43,14 +43,14 @@ function GuildRow(guild) {
     }
   };
   formatToPlainStringResult = null;
-  const TableRow = guild(7020).TableRow;
+  const TableRow = guild(7022).TableRow;
   if (null != stateFromStores) {
     const intl = tmp(1114).intl;
     const obj3 = { count: stateFromStores };
     formatToPlainStringResult = intl.formatToPlainString(tmp(1114).t.zRl6XR, obj3);
   }
-  obj4 = { guild, size: guild(6871).GuildIconSizes.SMALL_32 };
-  tmp6 = analyticsLocation(6871);
+  obj4 = { guild, size: guild(6873).GuildIconSizes.SMALL_32 };
+  tmp6 = analyticsLocation(6873);
   return closure_4(TableRow, obj2);
 }
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);

@@ -1,11 +1,11 @@
-// Module ID: 15777
-// Function ID: 15778
+// Module ID: 15779
+// Function ID: 15780
 // Name: ActivateDeviceModalActionCreators
-// Dependencies: [5971, 15778, 2128, 2]
+// Dependencies: [5973, 15780, 2128, 2]
 
-// Module 15777 (ActivateDeviceModalActionCreators)
+// Module 15779 (ActivateDeviceModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import size from "module_2" /* 2 */;
 
 const ACTIVATE_DEVICE_MODAL_KEY = "ACTIVATE_DEVICE_MODAL_KEY";
@@ -13,7 +13,7 @@ let obj = {
   showModal(userCode) {
     const obj = ModalActionCreatorsDefault;
     const obj2 = { userCode };
-    obj.pushLazy(asyncRequire(15778, dependencyMap.paths), obj2, ACTIVATE_DEVICE_MODAL_KEY);
+    obj.pushLazy(asyncRequire(15780, dependencyMap.paths), obj2, ACTIVATE_DEVICE_MODAL_KEY);
   },
   hideModal() {
     const obj = ModalActionCreatorsDefault;

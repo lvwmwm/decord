@@ -1,15 +1,15 @@
-// Module ID: 6218
-// Function ID: 6219
+// Module ID: 6220
+// Function ID: 6221
 // Name: useTrialOffer
-// Dependencies: [32, 19, 1392, 6219, 1071, 504, 2183, 5244, 2]
+// Dependencies: [32, 19, 1392, 6221, 1071, 504, 2183, 5246, 2]
 // Exports: useTrialOffer
 
-// Module 6218 (useTrialOffer)
+// Module 6220 (useTrialOffer)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import UserOfferStore from "UserOfferStore" /* 6219 */;
+import UserOfferStore from "UserOfferStore" /* 6221 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -56,7 +56,7 @@ export function useTrialOffer(stateFromStores) {
   }
   const items2 = [null != stateFromStores && tmp6[0] === stateFromStores, stateFromStores];
   const effect = obj3.useEffect(function() {
-    const f143324 = () => {
+    const f143360 = () => {
       if (stateFromStores.hasExpired) {
         closure_2(stateFromStores.trialId);
       } else if (null != stateFromStores) {
@@ -70,7 +70,7 @@ export function useTrialOffer(stateFromStores) {
         const obj = timeout;
         if (timeout != null) {
           const _Math = Math;
-          obj.start(Math.min(num, MAX_TIMEOUT_MS), f143324);
+          obj.start(Math.min(num, MAX_TIMEOUT_MS), f143360);
         }
       }
     };
@@ -90,7 +90,7 @@ export function useTrialOffer(stateFromStores) {
               num = time - Date.now();
             }
             let _Math = Math;
-            timeout.start(Math.min(num, MAX_TIMEOUT_MS), f143324);
+            timeout.start(Math.min(num, MAX_TIMEOUT_MS), f143360);
           }
           return () => timeout.stop();
         }

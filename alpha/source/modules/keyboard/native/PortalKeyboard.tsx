@@ -1,14 +1,14 @@
-// Module ID: 5995
-// Function ID: 5996
+// Module ID: 5997
+// Function ID: 5998
 // Name: PortalKeyboard
-// Dependencies: [19, 21, 5541, 1383, 5996, 2]
+// Dependencies: [19, 21, 5543, 1383, 5998, 2]
 // Exports: PortalKeyboard, PortalKeyboardHost
 
-// Module 5995 (PortalKeyboard)
+// Module 5997 (PortalKeyboard)
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5541 */;
-import Portal from "Portal" /* 5996 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
+import Portal from "Portal" /* 5998 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

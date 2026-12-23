@@ -1,16 +1,16 @@
-// Module ID: 20432
-// Function ID: 20433
+// Module ID: 20435
+// Function ID: 20436
 // Name: FramePanelContainer
-// Dependencies: [19, 5577, 5578, 21, 504, 14091, 20433, 20435, 2]
+// Dependencies: [19, 5579, 5580, 21, 504, 14093, 20436, 20438, 2]
 
-// Module 20432 (FramePanelContainer)
+// Module 20435 (FramePanelContainer)
 import get_initialized from "get initialized" /* 504 */;
-import FramesConstants from "FramesConstants" /* 5578 */;
-import WakeLockDefault from "WakeLock" /* 14091 */;
-import FramePanelControllerDefault from "FramePanelController" /* 20433 */;
-import FramePanelUIDefault from "FramePanelUI" /* 20435 */;
+import FramesConstants from "FramesConstants" /* 5580 */;
+import WakeLockDefault from "WakeLock" /* 14093 */;
+import FramePanelControllerDefault from "FramePanelController" /* 20436 */;
+import FramePanelUIDefault from "FramePanelUI" /* 20438 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5577 */;
+import FramesStore from "FramesStore" /* 5579 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

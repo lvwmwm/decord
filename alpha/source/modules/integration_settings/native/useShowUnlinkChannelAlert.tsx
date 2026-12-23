@@ -1,13 +1,13 @@
-// Module ID: 10906
-// Function ID: 10907
+// Module ID: 10908
+// Function ID: 10909
 // Name: useShowUnlinkChannelAlert
-// Dependencies: [5, 19, 8442, 5831, 1114, 5955, 2]
+// Dependencies: [5, 19, 8444, 5833, 1114, 5957, 2]
 // Exports: default
 
-// Module 10906 (useShowUnlinkChannelAlert)
+// Module 10908 (useShowUnlinkChannelAlert)
 import intl5 from "intl" /* 1114 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5831 */;
-import AlertDefault from "Alert" /* 5955 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
+import AlertDefault from "Alert" /* 5957 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

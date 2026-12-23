@@ -1,29 +1,29 @@
-// Module ID: 20547
-// Function ID: 20548
+// Module ID: 20550
+// Function ID: 20551
 // Name: VoicePanelPIP
-// Dependencies: [19, 17, 5247, 5577, 8177, 12111, 12109, 20395, 5580, 5578, 21, 5396, 12110, 12121, 12119, 20458, 1662, 20394, 12115, 5934, 5949, 1189, 7187, 1715, 20466, 5708, 504, 5318, 10104, 10161, 9109, 1114, 20548, 6874, 20552, 20553, 5429, 2]
+// Dependencies: [19, 17, 5249, 5579, 8179, 12113, 12111, 20398, 5582, 5580, 21, 5398, 12112, 12123, 12121, 20461, 1662, 20397, 12117, 5936, 5951, 1189, 7189, 1715, 20469, 5710, 504, 5320, 10106, 10163, 9111, 1114, 20551, 6876, 20555, 20556, 5431, 2]
 // Exports: usePIPTileHandoff
 
-// Module 20547 (VoicePanelPIP)
+// Module 20550 (VoicePanelPIP)
 import intl2 from "intl" /* 1114 */;
-import native from "native" /* 5429 */;
-import FramesConstants from "FramesConstants" /* 5578 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5580 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10104 */;
-import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 10161 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12109 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12110 */;
-import VoicePanelPIPHandoff from "VoicePanelPIPHandoff" /* 12119 */;
-import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 12121 */;
+import native from "native" /* 5431 */;
+import FramesConstants from "FramesConstants" /* 5580 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10106 */;
+import EmbeddedActivitiesActionCreatorsAll from "EmbeddedActivitiesActionCreators" /* 10163 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12111 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12112 */;
+import VoicePanelPIPHandoff from "VoicePanelPIPHandoff" /* 12121 */;
+import VoicePanelPIPStateContext from "VoicePanelPIPStateContext" /* 12123 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
-import FramesStore from "FramesStore" /* 5577 */;
-import VoicePanelStore from "VoicePanelStore" /* 8177 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12111 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20395 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
+import FramesStore from "FramesStore" /* 5579 */;
+import VoicePanelStore from "VoicePanelStore" /* 8179 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12113 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20398 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let GestureDetector, GestureDetector2, GestureDetector3, HIDDEN, IN_APP, PANEL, View, View2, View3, View4, View5, View6, View7, _Math2, _Math3, activateResult, allTouches, animatedReaction, animatedStyle, animatedStyle1, animatedStyle2, animatedStyle3, animatedStyle4, c14, callback, callback1, callback2, callback21, channelId, closure_1, closure_10, closure_11, closure_13, closure_14, closure_15, closure_2, closure_3, closure_4, closure_5, closure_6, closure_7, closure_8, closure_9, containerHeight, context, context1, controlsSpecs2, currentEmbeddedActivity, flag, flag2, flag3, flag4, found, height2, items10, items11, items12, items15, items16, items17, items18, items19, items20, items21, items22, items23, items25, items26, items27, items28, items29, items30, items31, items32, items33, items34, items35, items36, items37, items38, items39, items40, items41, layoutEffect, mainTileAccessibilityProps, memo, memo1, memo2, memo3, memo4, mode2, obj1, obj10, obj27, obj28, obj29, obj30, obj31, obj32, obj33, obj34, obj35, obj36, obj37, obj38, obj39, obj6, obj8, obj9, onMainTileTap2, opacity2, pushToTalk, result1, result2, result3, scale2, set, setMode2, sharedValue, sharedValue1, showPushToTalk, showSecondaryPIP, size2, stateFromStores, stateFromStores1, stateFromStores2, sum, sum1, tmp106, tmp106Result, tmp107, tmp107Result, tmp107Result1, tmp107Result2, tmp107Result3, tmp109, tmp110, tmp115, tmp116, tmp119, tmp25, tmp5Result, tmp5Result1, tmp5Result10, tmp5Result11, tmp5Result2, tmp5Result3, tmp5Result4, tmp5Result5, tmp5Result6, tmp5Result7, tmp5Result8, tmp5Result9, tmp6, tmp73, tmp7Result, tmp8, tmp95, tmp96, useAnimatedReaction, useAnimatedStyle, useAnimatedStyle2, useAnimatedStyle3, useAnimatedStyle4, useCallback, useCallback2, value1, width2;
@@ -592,7 +592,7 @@ class VoicePanelPIPTiles {
         constructor(arg0) {
           closure_0 = arg0;
           allTouches = arg0.allTouches;
-          found = allTouches.filter(function() { /* body not rendered: F149477 */ });
+          found = allTouches.filter(function() { /* body not rendered: F149515 */ });
           if (0 !== found.length) {
             tmp4 = closure_2;
             tmp5 = closure_2(found);
@@ -1458,12 +1458,12 @@ function usePIPTileHandoff() {
 let closure_41 = react.memo(function PIPWrapper(transitionState) {
   transitionState = transitionState.transitionState;
   const transitionCleanUp = transitionState.transitionCleanUp;
-  const pipHandoff = react.useContext(transitionCleanUp(12110)).pipHandoff;
-  const obj = transitionState(12121);
+  const pipHandoff = react.useContext(transitionCleanUp(12112)).pipHandoff;
+  const obj = transitionState(12123);
   const mode = obj.usePIPState().mode;
-  const obj2 = transitionState(12119);
+  const obj2 = transitionState(12121);
   const pIPCardsSettled = obj2.usePIPCardsSettled(pipHandoff);
-  const obj3 = transitionState(12119);
+  const obj3 = transitionState(12121);
   const pIPPanelLayoutCommitted = obj3.usePIPPanelLayoutCommitted(pipHandoff);
   const items = [transitionState, pIPPanelLayoutCommitted, transitionCleanUp];
   const effect = react.useEffect(() => {

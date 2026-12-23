@@ -9,7 +9,7 @@ import user_settings_shared from "user_settings_shared" /* 1227 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size_mod from "module_2" /* 2 */;
 
-let internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4, internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7;
+let internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4, internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7, internalBinaryWrite8;
 
 let tmp;
 let tmp2;
@@ -238,7 +238,7 @@ class FrecencyUserSettings$Type extends MessageType {
       const joined6 = internalBinaryWrite7Result.join();
     }
     if (versions.favoriteSoundboardSounds) {
-      const internalBinaryWrite8 = object21.internalBinaryWrite;
+      internalBinaryWrite8 = object21.internalBinaryWrite;
       const favoriteSoundboardSounds = versions.favoriteSoundboardSounds;
       const tagResult7 = tag.tag(8, _mod1199.WireType.LengthDelimited);
       const internalBinaryWrite8Result = internalBinaryWrite8(favoriteSoundboardSounds, tagResult7.fork(), writeUnknownFields);

@@ -1,27 +1,27 @@
-// Module ID: 17850
-// Function ID: 17851
+// Module ID: 17852
+// Function ID: 17853
 // Name: GuildRoleSubscriptionBenefitRow
-// Dependencies: [19, 17, 5248, 21, 5396, 575, 17848, 1189, 5923, 504, 6020, 1114, 17851, 2]
+// Dependencies: [19, 17, 5250, 21, 5398, 575, 17850, 1189, 5925, 504, 6022, 1114, 17853, 2]
 // Exports: ChannelBenefitRow, IntangibleBenefitRow
 
-// Module 17850 (GuildRoleSubscriptionBenefitRow)
+// Module 17852 (GuildRoleSubscriptionBenefitRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import useChannelNameDefault from "useChannelName" /* 6020 */;
-import EmojiIconDefault from "EmojiIcon" /* 17848 */;
-import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 17851 */;
+import useChannelNameDefault from "useChannelName" /* 6022 */;
+import EmojiIconDefault from "EmojiIcon" /* 17850 */;
+import GuildRoleSubscriptionBenefitUtils from "GuildRoleSubscriptionBenefitUtils" /* 17853 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
 let metroRequire;
 let obj2;
 let tmp6;
-const Text_Text = tmp6(5923);
+const Text_Text = tmp6(5925);
 function BenefitRow(description) {
   let emojiId;
   let guildId;
@@ -65,21 +65,21 @@ export function ChannelBenefitRow(benefit) {
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(benefit.ref_id), items1);
   const obj2 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: "[" + intl.string(benefit(1114).t.bz1PZX) + "]" };
   const tmp5 = useChannelNameDefault(stateFromStores);
-  const Text = benefit(5923).Text;
+  const Text = benefit(5925).Text;
   intl = benefit(1114).intl;
   let tmp7 = closure_5(Text, obj2);
   if (null != stateFromStores) {
     const obj3 = { style: tmp.channelTitle, children: items2 };
     items2 = [, ];
     const obj4 = { style: tmp.channelIcon, size: "xs", color: "interactive-text-default" };
-    const tmp2Result = benefit(17851);
+    const tmp2Result = benefit(17853);
     items2[0] = tmp2Result.renderChannelIcon(stateFromStores, obj4);
     const obj5 = { variant: "body-md/medium", color: "mobile-text-heading-primary", children: tmp5 };
-    items2[1] = closure_5(benefit(5923).Text, obj5);
+    items2[1] = closure_5(benefit(5925).Text, obj5);
     tmp7 = closure_6(View, obj3);
   }
   const obj6 = { emojiId: tmp2Result2.getBenefitEmojiId(benefit), guildId, title: tmp7, description: benefit.description };
-  tmp2Result2 = benefit(17851);
+  tmp2Result2 = benefit(17853);
   return closure_5(BenefitRow, obj6);
 }
 export function IntangibleBenefitRow(benefit) {

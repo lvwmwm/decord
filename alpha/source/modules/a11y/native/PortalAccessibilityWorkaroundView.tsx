@@ -1,13 +1,13 @@
-// Module ID: 14079
-// Function ID: 14080
+// Module ID: 14081
+// Function ID: 14082
 // Name: PortalAccessibilityWorkaroundView
-// Dependencies: [19, 17, 21, 1383, 14080, 2]
+// Dependencies: [19, 17, 21, 1383, 14082, 2]
 // Exports: default
 
-// Module 14079 (PortalAccessibilityWorkaroundView)
+// Module 14081 (PortalAccessibilityWorkaroundView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import NonRecycledViewNativeComponent from "NonRecycledViewNativeComponent" /* 14080 */;
+import NonRecycledViewNativeComponent from "NonRecycledViewNativeComponent" /* 14082 */;
 import react from "react" /* 19 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;

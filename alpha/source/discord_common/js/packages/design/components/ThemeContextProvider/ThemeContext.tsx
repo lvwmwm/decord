@@ -1,10 +1,10 @@
-// Module ID: 5413
-// Function ID: 5414
+// Module ID: 5415
+// Function ID: 5416
 // Name: ThemeContext
 // Dependencies: [19, 21, 1084, 2]
 // Exports: UseThemeContext, createThemedContext, useThemeContext
 
-// Module 5413 (ThemeContext)
+// Module 5415 (ThemeContext)
 import generated_ThemeTypes from "generated/ThemeTypes" /* 1084 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

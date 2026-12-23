@@ -1,12 +1,12 @@
-// Module ID: 11034
-// Function ID: 11035
+// Module ID: 11036
+// Function ID: 11037
 // Name: conjureCopyWidgetOffer
-// Dependencies: [5551, 572, 2]
+// Dependencies: [5553, 572, 2]
 // Exports: hasProfileWidget, setConjureCopyWidgetOffered
 
-// Module 11034 (conjureCopyWidgetOffer)
+// Module 11036 (conjureCopyWidgetOffer)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5551 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/remix/conjureCopyWidgetOffer.tsx");

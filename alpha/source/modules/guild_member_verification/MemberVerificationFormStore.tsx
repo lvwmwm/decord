@@ -1,13 +1,13 @@
-// Module ID: 6852
-// Function ID: 6853
+// Module ID: 6854
+// Function ID: 6855
 // Name: MemberVerificationFormStore
-// Dependencies: [504, 12, 5768, 572, 2]
+// Dependencies: [504, 12, 5770, 572, 2]
 
-// Module 6852 (MemberVerificationFormStore)
+// Module 6854 (MemberVerificationFormStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5768 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5770 */;
 import size from "module_2" /* 2 */;
 
 const NO_MEMBER_VERIFICATION_FORM = { version: "", description: "", formFields: [] };

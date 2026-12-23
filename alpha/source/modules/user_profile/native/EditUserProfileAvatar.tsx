@@ -1,24 +1,24 @@
-// Module ID: 17014
-// Function ID: 17015
+// Module ID: 17016
+// Function ID: 17017
 // Name: EditUserProfileAvatar
-// Dependencies: [19, 17, 5397, 5309, 21, 5396, 7832, 7859, 2183, 10663, 9077, 504, 17015, 5832, 17016, 2128, 17008, 17008, 8890, 8905, 5224, 9089, 17017, 17010, 1114, 7029, 11143, 1189, 2]
+// Dependencies: [19, 17, 5399, 5311, 21, 5398, 7834, 7861, 2183, 10665, 9079, 504, 17017, 5834, 17018, 2128, 17010, 17010, 8892, 8907, 5226, 9091, 17019, 17012, 1114, 7031, 11145, 1189, 2]
 // Exports: default
 
-// Module 17014 (EditUserProfileAvatar)
+// Module 17016 (EditUserProfileAvatar)
 import react_native from "react-native" /* 17 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
 let metroImportDefault;
 let tmp3;
-const ProfileCustomizationUtils = tmp3(8905);
+const ProfileCustomizationUtils = tmp3(8907);
 const View = react_native.View;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let closure_9 = createStyles.createStyles({ editIcon: { position: "absolute", right: -3 }, editButton: { position: "absolute", top: -8, right: -8 } });
@@ -155,7 +155,7 @@ export default function EditUserProfileAvatar(user) {
       guildId: tmp8,
       analyticsLocations
     };
-    const tmp4 = asyncRequire(17016, dependencyMap.paths);
+    const tmp4 = asyncRequire(17018, dependencyMap.paths);
     if (!flag) {
       editAvatarDecoration = function editAvatarDecoration() {
         const obj = user(flag[18]);

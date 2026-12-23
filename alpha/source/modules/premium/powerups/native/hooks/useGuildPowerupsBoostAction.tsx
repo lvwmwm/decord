@@ -1,16 +1,16 @@
-// Module ID: 18898
-// Function ID: 18899
+// Module ID: 18900
+// Function ID: 18901
 // Name: useGuildPowerupsBoostAction
-// Dependencies: [5, 19, 8686, 8696, 1071, 13974, 7832, 10455, 8688, 8685, 6256, 13975, 2]
+// Dependencies: [5, 19, 8688, 8698, 1071, 13976, 7834, 10457, 8690, 8687, 6258, 13977, 2]
 // Exports: default
 
-// Module 18898 (useGuildPowerupsBoostAction)
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7832 */;
-import useGuildBoostPurchaseHandlerDefault from "useGuildBoostPurchaseHandler" /* 13974 */;
+// Module 18900 (useGuildPowerupsBoostAction)
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
+import useGuildBoostPurchaseHandlerDefault from "useGuildBoostPurchaseHandler" /* 13976 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8686 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8696 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8688 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8698 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

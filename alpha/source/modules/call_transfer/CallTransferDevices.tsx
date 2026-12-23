@@ -1,15 +1,15 @@
-// Module ID: 19244
-// Function ID: 19245
+// Module ID: 19246
+// Function ID: 19247
 // Name: CallTransferDevices
-// Dependencies: [5, 5587, 16073, 19245, 19246, 3649, 504, 1114, 2]
+// Dependencies: [5, 5589, 16075, 19247, 19248, 3651, 504, 1114, 2]
 // Exports: getLocalTransferDeviceInfo, useTransferDevice
 
-// Module 19244 (CallTransferDevices)
-import _modDef3649 from "module_3649" /* 3649 */;
-import DeviceType from "DeviceType" /* 19245 */;
+// Module 19246 (CallTransferDevices)
+import _modDef3651 from "module_3651" /* 3651 */;
+import DeviceType from "DeviceType" /* 19247 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SessionsStore from "SessionsStore" /* 5587 */;
-import CallTransferStore from "CallTransferStore" /* 16073 */;
+import SessionsStore from "SessionsStore" /* 5589 */;
+import CallTransferStore from "CallTransferStore" /* 16075 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -133,7 +133,7 @@ let obj = function _getLocalTransferDeviceInfo() {
 };
 const re5 = /^(DESKTOP|LAPTOP)-[A-Z0-9]{7}$/i;
 let closure_6 = { ios: "ios", android: "android", macos: "mac", windows: "windows", linux: "linux" };
-obj = { iphone: _modDef3649.IOfV3x, ipad: _modDef3649.iDW5G5, android_phone: _modDef3649.zKgXUd, android_tablet: _modDef3649.SdgFJP, mac: _modDef3649.PLgAGy, macbook: _modDef3649.bhO39t, windows_desktop: _modDef3649.lkFZEk, windows_laptop: _modDef3649.BqYryl, linux_desktop: _modDef3649.RwbjOr, linux_laptop: _modDef3649["Vg/Uvb"], laptop: _modDef3649.Wm4OMS, desktop: _modDef3649.oRVh5u, browser: _modDef3649["s4p+ge"] };
+obj = { iphone: _modDef3651.IOfV3x, ipad: _modDef3651.iDW5G5, android_phone: _modDef3651.zKgXUd, android_tablet: _modDef3651.SdgFJP, mac: _modDef3651.PLgAGy, macbook: _modDef3651.bhO39t, windows_desktop: _modDef3651.lkFZEk, windows_laptop: _modDef3651.BqYryl, linux_desktop: _modDef3651.RwbjOr, linux_laptop: _modDef3651["Vg/Uvb"], laptop: _modDef3651.Wm4OMS, desktop: _modDef3651.oRVh5u, browser: _modDef3651["s4p+ge"] };
 let items = [SessionsStore, CallTransferStore];
 const result = size.fileFinishedImporting("modules/call_transfer/CallTransferDevices.tsx");
 

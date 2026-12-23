@@ -1,16 +1,16 @@
-// Module ID: 19586
-// Function ID: 19587
+// Module ID: 19588
+// Function ID: 19589
 // Name: ConjureInviteButton
-// Dependencies: [19, 21, 19587, 8271, 6122, 575, 5832, 19588, 2128, 1114, 4497, 2]
+// Dependencies: [19, 21, 19589, 8273, 6124, 575, 5834, 19590, 2128, 1114, 4499, 2]
 // Exports: default
 
-// Module 19586 (ConjureInviteButton)
+// Module 19588 (ConjureInviteButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import useConjureInviteGuildIdDefault from "useConjureInviteGuildId" /* 19587 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import useConjureInviteGuildIdDefault from "useConjureInviteGuildId" /* 19589 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -26,15 +26,15 @@ export default function ConjureInviteButton(projectId) {
   importDefault = tmp3;
   let tmp4 = null;
   if (null != tmp3) {
-    const IconButton = projectId(8271).IconButton;
+    const IconButton = projectId(8273).IconButton;
     let obj2 = { color: nativeDefault.colors.CONTROL_ICON_ONLY_ICON_DEFAULT };
-    const UserPlusIcon = projectId(6122).UserPlusIcon;
+    const UserPlusIcon = projectId(6124).UserPlusIcon;
     const intl = projectId(1114).intl;
     tmp4 = <IconButton variant="icon-only" icon={null} onPress={function onPress() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { projectId, guildId };
-      return obj.openLazy(asyncRequire(19588, dependencyMap.paths), "ConjureInviteSheet", obj2);
-    }} accessibilityLabel={intl.string(_modDef4497["08CnFY"])} />;
+      return obj.openLazy(asyncRequire(19590, dependencyMap.paths), "ConjureInviteSheet", obj2);
+    }} accessibilityLabel={intl.string(_modDef4499["08CnFY"])} />;
   }
   return tmp4;
 };

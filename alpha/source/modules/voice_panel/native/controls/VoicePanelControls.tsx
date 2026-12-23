@@ -1,39 +1,39 @@
-// Module ID: 20556
-// Function ID: 20557
+// Module ID: 20559
+// Function ID: 20560
 // Name: VoicePanelControls
-// Dependencies: [32, 19, 17, 5576, 12111, 12114, 12109, 1071, 21, 5396, 575, 1634, 20557, 9359, 12110, 1662, 20465, 5914, 5834, 7187, 19215, 1715, 12117, 13723, 5906, 13484, 10145, 20558, 20446, 20559, 5429, 20563, 20565, 6873, 20568, 5934, 19289, 20593, 19271, 1266, 20594, 20595, 1109, 1637, 1503, 13537, 12147, 20564, 13557, 20596, 20534, 20567, 20597, 2]
+// Dependencies: [32, 19, 17, 5578, 12113, 12116, 12111, 1071, 21, 5398, 575, 1634, 20560, 9361, 12112, 1662, 20468, 5916, 5836, 7189, 19217, 1715, 12119, 13725, 5908, 13486, 10147, 20561, 20449, 20562, 5431, 20566, 20568, 6875, 20571, 5936, 19291, 20596, 19273, 1266, 20597, 20598, 1109, 1637, 1503, 13539, 12149, 20567, 13559, 20599, 20537, 20570, 20600, 2]
 
-// Module 20556 (VoicePanelControls)
+// Module 20559 (VoicePanelControls)
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import native from "native" /* 5429 */;
-import spring_spring from "spring/spring" /* 5934 */;
-import useRefValueDefault from "useRefValue" /* 6873 */;
-import native2 from "native" /* 9359 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12110 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 19215 */;
-import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20446 */;
-import useControlsLockDefault from "useControlsLock" /* 20465 */;
-import useDrawerToggleDefault from "useDrawerToggle" /* 20557 */;
-import useConsoleConnectingInfoDefault from "useConsoleConnectingInfo" /* 20559 */;
-import VoicePanelFloatingCTAContainer from "VoicePanelFloatingCTAContainer" /* 20563 */;
-import VoicePanelConsoleStatus from "VoicePanelConsoleStatus" /* 20565 */;
-import useControlsButtonsDefault from "useControlsButtons" /* 20568 */;
+import native from "native" /* 5431 */;
+import spring_spring from "spring/spring" /* 5936 */;
+import useRefValueDefault from "useRefValue" /* 6875 */;
+import native2 from "native" /* 9361 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12112 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 19217 */;
+import VoicePanelFloatingCTAUtils from "VoicePanelFloatingCTAUtils" /* 20449 */;
+import useControlsLockDefault from "useControlsLock" /* 20468 */;
+import useDrawerToggleDefault from "useDrawerToggle" /* 20560 */;
+import useConsoleConnectingInfoDefault from "useConsoleConnectingInfo" /* 20562 */;
+import VoicePanelFloatingCTAContainer from "VoicePanelFloatingCTAContainer" /* 20566 */;
+import VoicePanelConsoleStatus from "VoicePanelConsoleStatus" /* 20568 */;
+import useControlsButtonsDefault from "useControlsButtons" /* 20571 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12111 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 12114 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12109 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12113 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 12116 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12111 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
 import size_mod from "module_2" /* 2 */;
 
-let _Math2, absolute, activateResult, closure_0, controlsProps, diff, diff1, failResult, failResult1, flag, flag2, flag3, flag4, height2, merged3, num3, obj1, result1, result2, set, set2, set2Result, set3, set3Result, set4, set4Result, str, str2, tmp21, value1, velocityY, width, width2;
+let _Math2, absolute, activateResult, closure_0, controlsProps, diff, diff1, failResult, failResult1, flag, flag2, flag3, flag4, height2, merged3, num3, obj1, result1, result2, set, set2, set2Result, set3, set3Result, set4, set4Result, set5, str, str2, tmp21, value1, velocityY, width, width2;
 
 let StyleSheet;
 let c10;
@@ -134,7 +134,7 @@ let closure_37 = react.memo(function FloatingBars(controlsSpecs) {
   const obj2 = { item: tmp11, renderItem: VoicePanelFloatingCTAContainer.renderVoicePanelFloatingCTA };
   items2[0] = closure_18(TransitionItem, obj2);
   let tmp12;
-  const TransitionItem2 = tmp(5429).TransitionItem;
+  const TransitionItem2 = tmp(5431).TransitionItem;
   if (isConnectingOrConnectedToConsole) {
     tmp12 = memo;
   }
@@ -1403,7 +1403,7 @@ const memoResult = react.memo(function VoicePanelControls(gestureState) {
         }
         if (!_undefined.get().hidden) {
           const obj5 = { hidden: true };
-          const set5 = _undefined.set;
+          set5 = _undefined.set;
           const merged2 = Object.assign(obj7.get());
           set5(obj5);
         }

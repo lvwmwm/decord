@@ -1,10 +1,10 @@
-// Module ID: 10178
-// Function ID: 10179
+// Module ID: 10180
+// Function ID: 10181
 // Name: ThreadAutoArchive
 // Dependencies: [1113, 1088, 1114, 594, 2178, 2]
 // Exports: getAutoArchiveDuration, getAutoArchiveDurationText
 
-// Module 10178 (ThreadAutoArchive)
+// Module 10180 (ThreadAutoArchive)
 import memoizeDefault from "memoize" /* 594 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;

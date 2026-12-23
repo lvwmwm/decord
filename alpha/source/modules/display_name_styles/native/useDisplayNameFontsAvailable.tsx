@@ -1,10 +1,10 @@
-// Module ID: 9563
-// Function ID: 9564
+// Module ID: 9565
+// Function ID: 9566
 // Name: useDisplayNameFontsAvailable
 // Dependencies: [5, 19, 17, 1151, 2]
 // Exports: useDisplayNameFontsAvailable
 
-// Module 9563 (useDisplayNameFontsAvailable)
+// Module 9565 (useDisplayNameFontsAvailable)
 import react_native from "react-native" /* 17 */;
 import react from "react" /* 19 */;
 import react_nativeDefault from "react-native" /* 1151 */;

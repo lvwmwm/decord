@@ -1,12 +1,12 @@
-// Module ID: 20440
-// Function ID: 20441
+// Module ID: 20443
+// Function ID: 20444
 // Name: FramePanelSystemUIManager
-// Dependencies: [19, 21, 20434, 20431, 2]
+// Dependencies: [19, 21, 20437, 20434, 2]
 
-// Module 20440 (FramePanelSystemUIManager)
+// Module 20443 (FramePanelSystemUIManager)
 import Fragment from "Fragment" /* 21 */;
-import ActivityPanelSystemUIManager from "ActivityPanelSystemUIManager" /* 20431 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 20434 */;
+import ActivityPanelSystemUIManager from "ActivityPanelSystemUIManager" /* 20434 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 20437 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

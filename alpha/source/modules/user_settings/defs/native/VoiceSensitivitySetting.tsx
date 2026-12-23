@@ -1,17 +1,17 @@
-// Module ID: 17859
-// Function ID: 17860
+// Module ID: 17861
+// Function ID: 17862
 // Name: VoiceSensitivitySetting
-// Dependencies: [17, 2140, 8656, 21, 5396, 504, 14860, 5750, 12305, 1114, 2]
+// Dependencies: [17, 2140, 8658, 21, 5398, 504, 14862, 5752, 12307, 1114, 2]
 
-// Module 17859 (VoiceSensitivitySetting)
+// Module 17861 (VoiceSensitivitySetting)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5750 */;
-import SettingsConstants from "SettingsConstants" /* 8656 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5752 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import createStyles from "createStyles" /* 5396 */;
-import SettingBuilders from "SettingBuilders" /* 12305 */;
+import createStyles from "createStyles" /* 5398 */;
+import SettingBuilders from "SettingBuilders" /* 12307 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;

@@ -1,13 +1,13 @@
-// Module ID: 20133
-// Function ID: 20134
+// Module ID: 20135
+// Function ID: 20136
 // Name: RegionStore
-// Dependencies: [5260, 12, 504, 572, 2]
+// Dependencies: [5262, 12, 504, 572, 2]
 
-// Module 20133 (RegionStore)
+// Module 20135 (RegionStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import size from "module_2" /* 2 */;
 
 let c3 = null;

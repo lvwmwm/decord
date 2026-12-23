@@ -1,14 +1,14 @@
-// Module ID: 13125
-// Function ID: 13126
+// Module ID: 13127
+// Function ID: 13128
 // Name: CheckpointShareCardYear
-// Dependencies: [19, 17, 21, 13126, 8274, 2]
+// Dependencies: [19, 17, 21, 13128, 8276, 2]
 // Exports: default
 
-// Module 13125 (CheckpointShareCardYear)
+// Module 13127 (CheckpointShareCardYear)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import inlineStyles from "inlineStyles" /* 8274 */;
-import CheckpointShareCardContext from "CheckpointShareCardContext" /* 13126 */;
+import inlineStyles from "inlineStyles" /* 8276 */;
+import CheckpointShareCardContext from "CheckpointShareCardContext" /* 13128 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

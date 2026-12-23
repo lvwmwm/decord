@@ -1,18 +1,18 @@
-// Module ID: 6322
-// Function ID: 6323
+// Module ID: 6324
+// Function ID: 6325
 // Name: StickersStore
-// Dependencies: [5, 5250, 5260, 6323, 6325, 5275, 5295, 10, 6326, 572, 504, 2]
+// Dependencies: [5, 5252, 5262, 6325, 6327, 5277, 5297, 10, 6328, 572, 504, 2]
 
-// Module 6322 (StickersStore)
+// Module 6324 (StickersStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5275 */;
-import TryLoad from "TryLoad" /* 5295 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5277 */;
+import TryLoad from "TryLoad" /* 5297 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildMembershipStore from "GuildMembershipStore" /* 5250 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import GuildStickersStore from "GuildStickersStore" /* 6323 */;
-import StickersPackStore from "StickersPackStore" /* 6325 */;
+import GuildMembershipStore from "GuildMembershipStore" /* 5252 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import GuildStickersStore from "GuildStickersStore" /* 6325 */;
+import StickersPackStore from "StickersPackStore" /* 6327 */;
 import size from "module_2" /* 2 */;
 
 let Loaded, c2, c3;

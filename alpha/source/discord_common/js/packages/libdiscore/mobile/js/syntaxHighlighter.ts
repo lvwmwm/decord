@@ -1,10 +1,10 @@
-// Module ID: 8745
-// Function ID: 8746
+// Module ID: 8747
+// Function ID: 8748
 // Name: syntaxHighlighter
 // Dependencies: [1371, 2]
 // Exports: hasCodeHighlighter, highlightCode, highlightCodeAsync, loadGrammarPack, needsGrammarPack
 
-// Module 8745 (syntaxHighlighter)
+// Module 8747 (syntaxHighlighter)
 import global_types from "global_types" /* 1371 */;
 import size from "module_2" /* 2 */;
 

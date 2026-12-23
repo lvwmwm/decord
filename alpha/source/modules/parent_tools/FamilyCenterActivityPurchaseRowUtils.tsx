@@ -1,16 +1,16 @@
-// Module ID: 17409
-// Function ID: 17410
+// Module ID: 17411
+// Function ID: 17412
 // Name: FamilyCenterActivityPurchaseRowUtils
-// Dependencies: [8525, 8526, 1394, 2121, 1114, 2933, 1419, 2183, 2]
+// Dependencies: [8527, 8528, 1394, 2121, 1114, 2935, 1419, 2183, 2]
 // Exports: getAvatarDecorationPreviewUrl, getProfileEffectPreviewUrl, getPurchaseDisplayInfo, isGuildBoostSubscription
 
-// Module 17409 (FamilyCenterActivityPurchaseRowUtils)
+// Module 17411 (FamilyCenterActivityPurchaseRowUtils)
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import _modDef2933 from "module_2933" /* 2933 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8525 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8526 */;
+import _modDef2935 from "module_2935" /* 2935 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8527 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8528 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 
@@ -21,19 +21,19 @@ let metroRequire;
 function getCollectibleTypeName(type) {
   if (CollectiblesItemType.CollectiblesItemType.AVATAR_DECORATION === type) {
     const intl5 = tmp(1114).intl;
-    return intl5.string(_modDef2933.obi47v);
+    return intl5.string(_modDef2935.obi47v);
   } else if (CollectiblesItemType.CollectiblesItemType.PROFILE_EFFECT === type) {
     const intl4 = tmp(1114).intl;
-    return intl4.string(_modDef2933.RX8BMR);
+    return intl4.string(_modDef2935.RX8BMR);
   } else if (CollectiblesItemType.CollectiblesItemType.NAMEPLATE === type) {
     const intl3 = tmp(1114).intl;
-    return intl3.string(_modDef2933.nNGEHk);
+    return intl3.string(_modDef2935.nNGEHk);
   } else if (CollectiblesItemType.CollectiblesItemType.BUNDLE === type) {
     const intl2 = tmp(1114).intl;
-    return intl2.string(_modDef2933.VS1fKo);
+    return intl2.string(_modDef2935.VS1fKo);
   } else if (CollectiblesItemType.CollectiblesItemType.PROFILE_FRAME === type) {
     const intl = tmp(1114).intl;
-    return intl.string(_modDef2933.JiIY1l);
+    return intl.string(_modDef2935.JiIY1l);
   } else {
     return "";
   }

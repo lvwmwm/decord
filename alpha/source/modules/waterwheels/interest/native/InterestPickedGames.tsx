@@ -1,18 +1,18 @@
-// Module ID: 15750
-// Function ID: 15751
+// Module ID: 15752
+// Function ID: 15753
 // Name: InterestPickedGames
-// Dependencies: [19, 17, 21, 575, 5396, 15391, 14059, 1114, 2773, 9029, 6119, 5923, 2]
+// Dependencies: [19, 17, 21, 575, 5398, 15393, 14061, 1114, 2773, 9031, 6121, 5925, 2]
 // Exports: default
 
-// Module 15750 (InterestPickedGames)
+// Module 15752 (InterestPickedGames)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import useGameRecordsDefault from "useGameRecords" /* 15391 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import useGameRecordsDefault from "useGameRecords" /* 15393 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

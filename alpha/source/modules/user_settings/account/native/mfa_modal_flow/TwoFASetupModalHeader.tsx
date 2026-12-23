@@ -1,14 +1,14 @@
-// Module ID: 17253
-// Function ID: 17254
+// Module ID: 17255
+// Function ID: 17256
 // Name: TwoFASetupModalHeader
-// Dependencies: [19, 17, 21, 5396, 575, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 2]
 
-// Module 17253 (TwoFASetupModalHeader)
+// Module 17255 (TwoFASetupModalHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2;

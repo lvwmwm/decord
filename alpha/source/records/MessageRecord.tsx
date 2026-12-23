@@ -1,15 +1,15 @@
-// Module ID: 5339
-// Function ID: 5340
+// Module ID: 5341
+// Function ID: 5342
 // Name: MessageRecord
-// Dependencies: [1412, 1071, 1410, 5340, 6791, 8628, 8068, 2]
+// Dependencies: [1412, 1071, 1410, 5342, 6793, 8630, 8070, 2]
 // Exports: ModeratorReport, isMessageComponentsV2
 
-// Module 5339 (MessageRecord)
+// Module 5341 (MessageRecord)
 import FlagUtils from "FlagUtils" /* 1410 */;
-import ReactionUtils from "ReactionUtils" /* 5340 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6791 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8068 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8628 */;
+import ReactionUtils from "ReactionUtils" /* 5342 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6793 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8070 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8630 */;
 import Record from "Record" /* 1412 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

@@ -1,15 +1,15 @@
-// Module ID: 12107
-// Function ID: 12108
+// Module ID: 12109
+// Function ID: 12110
 // Name: GatedContent
-// Dependencies: [19, 21, 5396, 575, 6060, 5937, 5922, 5923, 6255, 2]
+// Dependencies: [19, 21, 5398, 575, 6062, 5939, 5924, 5925, 6257, 2]
 // Exports: default
 
-// Module 12107 (GatedContent)
+// Module 12109 (GatedContent)
 import nativeDefault from "native" /* 575 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6060 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6062 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let c3;

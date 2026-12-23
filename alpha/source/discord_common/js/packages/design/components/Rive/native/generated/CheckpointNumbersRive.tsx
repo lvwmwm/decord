@@ -1,13 +1,13 @@
-// Module ID: 5511
-// Function ID: 5512
+// Module ID: 5513
+// Function ID: 5514
 // Name: CheckpointNumbersRive
-// Dependencies: [109, 19, 21, 5437, 5512, 5490, 2]
+// Dependencies: [109, 19, 21, 5439, 5514, 5492, 2]
 // Exports: CheckpointNumbersRive
 
-// Module 5511 (CheckpointNumbersRive)
+// Module 5513 (CheckpointNumbersRive)
 import Fragment from "Fragment" /* 21 */;
-import BaseRive2 from "BaseRive" /* 5437 */;
-import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5490 */;
+import BaseRive2 from "BaseRive" /* 5439 */;
+import RiveErrorBoundary2 from "RiveErrorBoundary" /* 5492 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

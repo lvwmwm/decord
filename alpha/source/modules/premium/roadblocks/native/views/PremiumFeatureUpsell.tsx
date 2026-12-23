@@ -1,27 +1,27 @@
-// Module ID: 11588
-// Function ID: 11589
+// Module ID: 11590
+// Function ID: 11591
 // Name: PremiumFeatureUpsell
-// Dependencies: [19, 17, 5592, 1394, 1071, 6205, 21, 10227, 2183, 1114, 5396, 575, 10188, 10288, 10333, 1259, 10224, 10269, 1189, 11589, 10271, 5923, 8914, 5950, 1091, 5934, 5940, 7832, 11590, 9109, 1662, 8949, 2]
+// Dependencies: [19, 17, 5594, 1394, 1071, 6207, 21, 10229, 2183, 1114, 5398, 575, 10190, 10290, 10335, 1259, 10226, 10271, 1189, 11591, 10273, 5925, 8916, 5952, 1091, 5936, 5942, 7834, 11592, 9111, 1662, 8951, 2]
 // Exports: default
 
-// Module 11588 (PremiumFeatureUpsell)
+// Module 11590 (PremiumFeatureUpsell)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import spring_spring from "spring/spring" /* 5934 */;
-import springPresets from "springPresets" /* 5940 */;
-import LinearGradientDefault from "LinearGradient" /* 5950 */;
-import ColorConstants from "ColorConstants" /* 6205 */;
-import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10224 */;
-import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10227 */;
+import spring_spring from "spring/spring" /* 5936 */;
+import springPresets from "springPresets" /* 5942 */;
+import LinearGradientDefault from "LinearGradient" /* 5952 */;
+import ColorConstants from "ColorConstants" /* 6207 */;
+import openPremiumUpsellActionSheetDefault from "openPremiumUpsellActionSheet" /* 10226 */;
+import EntitlementFeatureNames from "EntitlementFeatureNames" /* 10229 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -148,7 +148,7 @@ function PremiumFeatureUpsellPill(featureName) {
       let tmpResult;
       if (c4) {
         const obj2 = { size: "xxs", color: nativeDefault.colors.WHITE, style: items };
-        const NitroWheelIcon = tmp2(8914).NitroWheelIcon;
+        const NitroWheelIcon = tmp2(8916).NitroWheelIcon;
         items = [closure_3.nitroWheelIcon, loading && closure_3.nitroWheelDisabled];
         tmpResult = tmp(NitroWheelIcon, obj2);
       } else {

@@ -1,22 +1,22 @@
-// Module ID: 17423
-// Function ID: 17424
+// Module ID: 17425
+// Function ID: 17426
 // Name: FamilyCenterLinkingBanner
-// Dependencies: [19, 17, 21, 5396, 575, 13077, 13076, 1114, 2933, 17424, 5923, 17388, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 13079, 13078, 1114, 2935, 17426, 5925, 17390, 2]
 // Exports: default
 
-// Module 17423 (FamilyCenterLinkingBanner)
+// Module 17425 (FamilyCenterLinkingBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
-import _modDef2933 from "module_2933" /* 2933 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import useAgeSpecificText3 from "useAgeSpecificText" /* 13076 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 13077 */;
-import FamilyCenterBannerButton from "FamilyCenterBannerButton" /* 17388 */;
-import WizardHatAndBookSpotIllustration from "WizardHatAndBookSpotIllustration" /* 17424 */;
+import _modDef2935 from "module_2935" /* 2935 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import useAgeSpecificText3 from "useAgeSpecificText" /* 13078 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 13079 */;
+import FamilyCenterBannerButton from "FamilyCenterBannerButton" /* 17390 */;
+import WizardHatAndBookSpotIllustration from "WizardHatAndBookSpotIllustration" /* 17426 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -34,15 +34,15 @@ function FamilyCenterLinkingBannerParentContent() {
   let intl6;
   let items;
   const obj = { style: closure_7().container, children: items };
-  const obj2 = { index: 1, header: intl.string(_modDef2933["7xxAni"]), description: intl2.string(_modDef2933["1M9So2"]) };
+  const obj2 = { index: 1, header: intl.string(_modDef2935["7xxAni"]), description: intl2.string(_modDef2935["1M9So2"]) };
   intl = intl7.intl;
   intl2 = intl7.intl;
   items = [React3(FamilyCenterLinkingInstructionsRow, obj2), , , ];
-  const obj3 = { index: 2, header: intl3.string(_modDef2933["AXgx+a"]), description: intl4.string(_modDef2933.GzMFnb) };
+  const obj3 = { index: 2, header: intl3.string(_modDef2935["AXgx+a"]), description: intl4.string(_modDef2935.GzMFnb) };
   intl3 = intl7.intl;
   intl4 = intl7.intl;
   items[1] = React3(FamilyCenterLinkingInstructionsRow, obj3);
-  const obj4 = { index: 3, header: intl5.string(_modDef2933.MZn1tG), description: intl6.string(_modDef2933["8rLBxD"]), isLast: true };
+  const obj4 = { index: 3, header: intl5.string(_modDef2935.MZn1tG), description: intl6.string(_modDef2935["8rLBxD"]), isLast: true };
   intl5 = intl7.intl;
   intl6 = intl7.intl;
   items[2] = React3(FamilyCenterLinkingInstructionsRow, obj4);
@@ -110,17 +110,17 @@ export default function FamilyCenterLinkingBanner() {
   const useAgeSpecificText = useAgeSpecificText3.useAgeSpecificText;
   useAgeSpecificText3;
   const intl = intl7.intl;
-  const stringResult = intl.string(_modDef2933.zUCWEL);
+  const stringResult = intl.string(_modDef2935.zUCWEL);
   const intl2 = intl7.intl;
-  const ageSpecificText = useAgeSpecificText(stringResult, intl2.string(_modDef2933.B0NPbp));
+  const ageSpecificText = useAgeSpecificText(stringResult, intl2.string(_modDef2935.B0NPbp));
   const useAgeSpecificText2 = useAgeSpecificText3.useAgeSpecificText;
   useAgeSpecificText3;
   const intl3 = intl7.intl;
-  const formatResult = intl3.format(_modDef2933.yMnoDl, { link: "https://support.discord.com/hc/articles/14155060633623" });
+  const formatResult = intl3.format(_modDef2935.yMnoDl, { link: "https://support.discord.com/hc/articles/14155060633623" });
   const intl4 = intl7.intl;
   const obj = { style: tmp.container, children: items };
   const obj2 = { style: tmp.art, children: React3(WizardHatAndBookSpotIllustration.WizardHatAndBookSpotIllustration, { accessible: false }) };
-  const ageSpecificText2 = useAgeSpecificText2(formatResult, intl4.string(_modDef2933.JsAEDi));
+  const ageSpecificText2 = useAgeSpecificText2(formatResult, intl4.string(_modDef2935.JsAEDi));
   items = [React3(View, obj2), , ];
   const obj3 = { style: tmp.content, children: items1 };
   items1 = [, ];

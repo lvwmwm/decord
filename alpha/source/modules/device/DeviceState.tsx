@@ -1,15 +1,13 @@
-// Module ID: 5739
-// Function ID: 5740
+// Module ID: 5741
+// Function ID: 5742
 // Name: DeviceState
-// Dependencies: [5740, 2, 5741]
+// Dependencies: [5742, 2, 5743]
 // Exports: logDeviceState
 
-// Module 5739 (DeviceState)
-import device_DeviceState from "device/DeviceState" /* 5740 */;
-import constants_DeviceState from "constants/DeviceState" /* 5741 */;
+// Module 5741 (DeviceState)
+import device_DeviceState from "device/DeviceState" /* 5742 */;
+import constants_DeviceState from "constants/DeviceState" /* 5743 */;
 import size from "module_2" /* 2 */;
-
-let logger;
 
 const result = size.fileFinishedImporting("modules/device/DeviceState.tsx");
 
@@ -34,7 +32,7 @@ export function logDeviceState(thermalState) {
     }
     info(`- Low Power Mode: ${str6}`);
   } else {
-    logger = device_DeviceState.logger;
+    const logger = device_DeviceState.logger;
     logger.info("Device state not available");
   }
 }

@@ -1,17 +1,17 @@
-// Module ID: 16535
-// Function ID: 16536
+// Module ID: 16537
+// Function ID: 16538
 // Name: KeyboardLayoutMapUtils
-// Dependencies: [32, 5, 1365, 9979, 3, 1383, 16534, 510, 2]
+// Dependencies: [32, 5, 1365, 9981, 3, 1383, 16536, 510, 2]
 // Exports: __DEV_overrideLayoutMapKey, getKeyboardEventShapeFromAny, getKeyboardEventShapeFromKey, getKeyboardEventShapeFromKeycode, getLayoutMap, initializeKeyboardMapper, resetKeyboardMapper
 
-// Module 16535 (KeyboardLayoutMapUtils)
+// Module 16537 (KeyboardLayoutMapUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage2 from "Storage" /* 510 */;
-import keyCodeDefault from "keyCode" /* 16534 */;
+import keyCodeDefault from "keyCode" /* 16536 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1365 */;
-import KeyboardConstants from "KeyboardConstants" /* 9979 */;
+import KeyboardConstants from "KeyboardConstants" /* 9981 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
@@ -23,7 +23,7 @@ let WindowsKeyToCode;
 function createKeyboardMapper() {
   return obj(...arguments);
 }
-const f113920 = (item) => {
+const f113950 = (item) => {
   let tmp;
   [tmp, obj] = item;
   const items = [tmp, ];
@@ -389,8 +389,8 @@ class DiscordKeyboardLayoutMap {
     }
     obj = Object.create(new.target.prototype);
     const entries = Object.entries(tmp);
-    obj.map = new Map(entries.map(f113920));
-    new Map(entries.map(f113920));
+    obj.map = new Map(entries.map(f113950));
+    new Map(entries.map(f113950));
     return obj;
   }
   get(arg0) {
@@ -430,7 +430,7 @@ Object.defineProperty(DiscordKeyboardLayoutMap.prototype, "size", {
 });
 obj = Object.create(DiscordKeyboardLayoutMap.prototype);
 let entries = Object.entries(frozen);
-let map = new Map(entries.map(f113920));
+let map = new Map(entries.map(f113950));
 obj.map = map;
 let c15 = "keyboard-layout-map";
 class BaseKeyboardMapper {

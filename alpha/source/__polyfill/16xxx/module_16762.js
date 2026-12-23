@@ -1,18 +1,18 @@
 // Module ID: 16762
 // Function ID: 16763
-// Dependencies: [16760]
+// Dependencies: [16763]
 
 // Module 16762
-import _mod16760 from "module_16760" /* 16760 */;
+import _mod16763 from "module_16763" /* 16763 */;
 
 
-export default (arg0, arg1) => {
-  let tmp3;
-  const tmp = _mod16760(arg0);
-  if (tmp < 0) {
-    tmp3 = max(tmp + arg1, 0);
-  } else {
-    tmp3 = min(tmp, arg1);
+export default (arg0) => {
+  let num = 0;
+  {
+    num = 0;
+    if (0 !== +arg0) {
+      num = _mod16763(tmp);
+    }
   }
-  return tmp3;
+  return num;
 };

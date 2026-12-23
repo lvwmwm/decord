@@ -1,12 +1,12 @@
-// Module ID: 9180
-// Function ID: 9181
+// Module ID: 9182
+// Function ID: 9183
 // Name: isItemUnreadInChannel
-// Dependencies: [5575, 11, 2]
+// Dependencies: [5577, 11, 2]
 // Exports: isItemUnreadInChannel
 
-// Module 9180 (isItemUnreadInChannel)
+// Module 9182 (isItemUnreadInChannel)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import ReadStateStore from "ReadStateStore" /* 5575 */;
+import ReadStateStore from "ReadStateStore" /* 5577 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/icymi/isItemUnreadInChannel.tsx");

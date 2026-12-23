@@ -1,17 +1,17 @@
-// Module ID: 17634
-// Function ID: 17635
+// Module ID: 17636
+// Function ID: 17637
 // Name: OrbsArcadeRewardStatusLabel
-// Dependencies: [19, 17, 21, 5396, 17618, 1114, 5923, 6983, 575, 2]
+// Dependencies: [19, 17, 21, 5398, 17620, 1114, 5925, 6985, 575, 2]
 // Exports: default
 
-// Module 17634 (OrbsArcadeRewardStatusLabel)
+// Module 17636 (OrbsArcadeRewardStatusLabel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17618 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17620 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -53,7 +53,7 @@ export default function OrbsArcadeRewardStatusLabel(status) {
   let tmp3Result = null;
   if (status === OrbsArcadeTypes.OrbsArcadeRewardStatus.LOCKED) {
     const obj3 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-    const LockIcon = tmp4(6983).LockIcon;
+    const LockIcon = tmp4(6985).LockIcon;
     tmp3Result = tmp3(LockIcon, obj3);
   }
   items[1] = tmp3Result;

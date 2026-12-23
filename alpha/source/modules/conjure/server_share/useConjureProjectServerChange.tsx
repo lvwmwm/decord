@@ -1,18 +1,18 @@
-// Module ID: 18945
-// Function ID: 18946
+// Module ID: 18947
+// Function ID: 18948
 // Name: useConjureProjectServerChange
-// Dependencies: [5, 32, 19, 5260, 5550, 1071, 18946, 504, 5552, 7982, 11154, 18947, 11321, 1114, 4497, 11317, 2]
+// Dependencies: [5, 32, 19, 5262, 5552, 1071, 18948, 504, 5554, 7984, 11156, 18949, 11323, 1114, 4499, 11319, 2]
 // Exports: default, isConjureStaffOnlyServer, useConjureProjectServerCandidates
 
-// Module 18945 (useConjureProjectServerChange)
+// Module 18947 (useConjureProjectServerChange)
 import Constants from "Constants" /* 1071 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7982 */;
-import conjureChangeRows from "conjureChangeRows" /* 18947 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7984 */;
+import conjureChangeRows from "conjureChangeRows" /* 18949 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore_mod from "GuildStore" /* 5260 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import GuildStore_mod from "GuildStore" /* 5262 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

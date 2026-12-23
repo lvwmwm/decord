@@ -1,13 +1,13 @@
-// Module ID: 19507
-// Function ID: 19508
+// Module ID: 19509
+// Function ID: 19510
 // Name: conjureExternalAppName
-// Dependencies: [5551, 1114, 4497, 2]
+// Dependencies: [5553, 1114, 4499, 2]
 // Exports: conjureVibeyardLinkErrorMessage, parseConjureVibeyardLinkInput
 
-// Module 19507 (conjureExternalAppName)
+// Module 19509 (conjureExternalAppName)
 import intl5 from "intl" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5551 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import size from "module_2" /* 2 */;
 
 const re3 = /^[a-z0-9](?:[a-z0-9-]{0,62}[a-z0-9])?$/;
@@ -81,9 +81,9 @@ export function parseConjureVibeyardLinkInput(str) {
           const str10 = mapped.join(" ");
           const trimmed1 = str10.trim();
           if (trimmed1.length >= ConjureProjectTypes.MIN_PROJECT_NAME_LENGTH) {
-            substr1 = trimmed1.slice(0, tmp10(5551).MAX_PROJECT_NAME_LENGTH);
+            substr1 = trimmed1.slice(0, tmp10(5553).MAX_PROJECT_NAME_LENGTH);
           } else {
-            substr1 = arr3.slice(0, tmp10(5551).MAX_PROJECT_NAME_LENGTH);
+            substr1 = arr3.slice(0, tmp10(5553).MAX_PROJECT_NAME_LENGTH);
           }
         }
       }
@@ -98,15 +98,15 @@ export function parseConjureVibeyardLinkInput(str) {
 export function conjureVibeyardLinkErrorMessage(reason) {
   if ("invalid_url" === reason) {
     const intl4 = intl5.intl;
-    return intl4.string(_modDef4497["8ANI4O"]);
+    return intl4.string(_modDef4499["8ANI4O"]);
   } else if ("invalid_app_name" === reason) {
     const intl3 = intl5.intl;
-    return intl3.string(_modDef4497.bEbFoO);
+    return intl3.string(_modDef4499.bEbFoO);
   } else if ("conjuring_app" === reason) {
     const intl2 = intl5.intl;
-    return intl2.string(_modDef4497["+QrtrK"]);
+    return intl2.string(_modDef4499["+QrtrK"]);
   } else if ("invalid_path" === reason) {
     const intl = intl5.intl;
-    return intl.string(_modDef4497["74yo/H"]);
+    return intl.string(_modDef4499["74yo/H"]);
   }
 }

@@ -1,10 +1,10 @@
-// Module ID: 10815
-// Function ID: 10816
+// Module ID: 10817
+// Function ID: 10818
 // Name: useCustomThemeDisplaySettings
 // Dependencies: [32, 1241, 504, 1242, 2]
 // Exports: useCustomThemeDisplaySettings
 
-// Module 10815 (useCustomThemeDisplaySettings)
+// Module 10817 (useCustomThemeDisplaySettings)
 import get_initialized from "get initialized" /* 504 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1241 */;
@@ -19,14 +19,14 @@ export function useCustomThemeDisplaySettings(stateFromStores) {
   let tmp5;
   let tmp6;
   let tmpResult;
-  const f101442 = () => {
+  const f101463 = () => {
     const items = [CustomThemeMobileStore.getCustomTheme(), CustomThemeMobileStore.getBaseTheme(), CustomThemeMobileStore.getPreviewTheme()];
     return items;
   };
   let items = [CustomThemeMobileStore];
   const obj = get_initialized;
-  [tmp4, tmp5, tmp6] = obj.useStateFromStoresArray(items, f101442);
-  _slicedToArray(obj.useStateFromStoresArray(items, f101442), 3);
+  [tmp4, tmp5, tmp6] = obj.useStateFromStoresArray(items, f101463);
+  _slicedToArray(obj.useStateFromStoresArray(items, f101463), 3);
   if (undefined !== tmp6) {
     return tmp6;
   } else {

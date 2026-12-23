@@ -1,10 +1,10 @@
-// Module ID: 13476
-// Function ID: 13477
+// Module ID: 13478
+// Function ID: 13479
 // Name: CharacterLimitOverflowExperiment
 // Dependencies: [1456, 2]
 // Exports: useIsCharacterLimitOverflowEnabled
 
-// Module 13476 (CharacterLimitOverflowExperiment)
+// Module 13478 (CharacterLimitOverflowExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

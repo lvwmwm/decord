@@ -1,22 +1,22 @@
-// Module ID: 5776
-// Function ID: 5777
+// Module ID: 5778
+// Function ID: 5779
 // Name: applyBackgroundOption
-// Dependencies: [5, 1392, 5777, 5778, 1071, 5779, 5621, 5792, 1419, 5797, 5782, 5781, 5798, 2]
+// Dependencies: [5, 1392, 5779, 5780, 1071, 5781, 5623, 5794, 1419, 5799, 5784, 5783, 5800, 2]
 // Exports: applyBackgroundOptionPreview, applyInitialVideoBackgroundOption
 
-// Module 5776 (applyBackgroundOption)
+// Module 5778 (applyBackgroundOption)
 import Constants from "Constants" /* 1071 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5621 */;
-import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 5779 */;
-import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 5781 */;
-import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5792 */;
-import getFilterImageDefault from "getFilterImage" /* 5797 */;
-import isVideoBackgroundEnabledDefault from "isVideoBackgroundEnabled" /* 5798 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5623 */;
+import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 5781 */;
+import LastUsedVideoBackgroundOption from "LastUsedVideoBackgroundOption" /* 5783 */;
+import getDefaultBackgroundDataDefault from "getDefaultBackgroundData" /* 5794 */;
+import getFilterImageDefault from "getFilterImage" /* 5799 */;
+import isVideoBackgroundEnabledDefault from "isVideoBackgroundEnabled" /* 5800 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
-import VideoBackgroundStore from "VideoBackgroundStore" /* 5777 */;
-import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5778 */;
+import VideoBackgroundStore from "VideoBackgroundStore" /* 5779 */;
+import VideoBackgroundConstants from "VideoBackgroundConstants" /* 5780 */;
 import size from "module_2" /* 2 */;
 
 let c8, c9;
@@ -222,11 +222,11 @@ obj = function _applyBackgroundOptionLive() {
       }
       await "JSON";
       flag = track.track;
-      const tmp14 = track;
+      const tmp22 = track;
       if (flag === undefined) {
         flag = true;
       }
-      location = tmp14.location;
+      location = tmp22.location;
       return "formatToPlainString";
     })();
     iter.next();

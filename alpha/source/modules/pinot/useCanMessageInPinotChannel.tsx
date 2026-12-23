@@ -1,12 +1,12 @@
-// Module ID: 12225
-// Function ID: 12226
+// Module ID: 12227
+// Function ID: 12228
 // Name: useCanMessageInPinotChannel
-// Dependencies: [5328, 1071, 504, 2]
+// Dependencies: [5330, 1071, 504, 2]
 // Exports: useCanMessageInPinotChannel
 
-// Module 12225 (useCanMessageInPinotChannel)
+// Module 12227 (useCanMessageInPinotChannel)
 import Constants from "Constants" /* 1071 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

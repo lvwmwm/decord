@@ -1,17 +1,17 @@
-// Module ID: 9055
-// Function ID: 9056
+// Module ID: 9057
+// Function ID: 9058
 // Name: SlayerStorefrontItemCard
-// Dependencies: [19, 17, 21, 5396, 575, 7916, 9056, 8530, 6119, 5950, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 7918, 9058, 8532, 6121, 5952, 2]
 // Exports: default
 
-// Module 9055 (SlayerStorefrontItemCard)
+// Module 9057 (SlayerStorefrontItemCard)
 import nativeDefault from "native" /* 575 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7916 */;
-import _modDef8530 from "module_8530" /* 8530 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7918 */;
+import _modDef8532 from "module_8532" /* 8532 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;

@@ -1,10 +1,10 @@
-// Module ID: 14417
-// Function ID: 14418
+// Module ID: 14419
+// Function ID: 14420
 // Name: BadgeSocialComparisonMobileExperiment
 // Dependencies: [1456, 2]
 // Exports: useBadgeSocialComparisonMobileEnabled
 
-// Module 14417 (BadgeSocialComparisonMobileExperiment)
+// Module 14419 (BadgeSocialComparisonMobileExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

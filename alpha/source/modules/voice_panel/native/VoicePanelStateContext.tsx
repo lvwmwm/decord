@@ -1,18 +1,18 @@
-// Module ID: 12110
-// Function ID: 12111
+// Module ID: 12112
+// Function ID: 12113
 // Name: VoicePanelStateContext
-// Dependencies: [19, 12111, 12109, 12112, 7607, 12113, 1639, 12119, 2]
+// Dependencies: [19, 12113, 12111, 12114, 7609, 12115, 1639, 12121, 2]
 
-// Module 12110 (VoicePanelStateContext)
+// Module 12112 (VoicePanelStateContext)
 import SafeAreaConstants from "SafeAreaConstants" /* 1639 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12111 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 12112 */;
-import VoicePanelCardLayoutManagerDefault from "VoicePanelCardLayoutManager" /* 12113 */;
-import VoicePanelPIPHandoffDefault from "VoicePanelPIPHandoff" /* 12119 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12113 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12114 */;
+import VoicePanelCardLayoutManagerDefault from "VoicePanelCardLayoutManager" /* 12115 */;
+import VoicePanelPIPHandoffDefault from "VoicePanelPIPHandoff" /* 12121 */;
 import react from "react" /* 19 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12109 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12111 */;
 import "ReanimatedHelperTypes";
-import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7607 */;
+import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7609 */;
 import size from "module_2" /* 2 */;
 
 let CONTROLS_HEIGHT;

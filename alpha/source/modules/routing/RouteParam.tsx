@@ -1,13 +1,13 @@
-// Module ID: 5569
-// Function ID: 5570
+// Module ID: 5571
+// Function ID: 5572
 // Name: RouteParam
-// Dependencies: [1072, 5254, 1080, 5570, 2]
+// Dependencies: [1072, 5256, 1080, 5572, 2]
 
-// Module 5569 (RouteParam)
+// Module 5571 (RouteParam)
 import RouteConstants from "RouteConstants" /* 1072 */;
 import utils_PathUtils from "utils/PathUtils" /* 1080 */;
-import ChannelConstants from "ChannelConstants" /* 5254 */;
-import escapeRegExpDefault from "escapeRegExp" /* 5570 */;
+import ChannelConstants from "ChannelConstants" /* 5256 */;
+import escapeRegExpDefault from "escapeRegExp" /* 5572 */;
 import size from "module_2" /* 2 */;
 
 const PSEUDO_GUILD_IDS = RouteConstants.PSEUDO_GUILD_IDS;

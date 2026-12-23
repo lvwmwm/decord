@@ -1,12 +1,12 @@
-// Module ID: 14066
-// Function ID: 14067
+// Module ID: 14068
+// Function ID: 14069
 // Name: UserProfileConfirmVideoUnstableConnection
-// Dependencies: [19, 21, 5849, 1114, 5849, 2]
+// Dependencies: [19, 21, 5851, 1114, 5851, 2]
 // Exports: default
 
-// Module 14066 (UserProfileConfirmVideoUnstableConnection)
+// Module 14068 (UserProfileConfirmVideoUnstableConnection)
 import intl5 from "intl" /* 1114 */;
-import AlertModal2 from "AlertModal" /* 5849 */;
+import AlertModal2 from "AlertModal" /* 5851 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

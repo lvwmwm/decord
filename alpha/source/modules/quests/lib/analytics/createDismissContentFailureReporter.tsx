@@ -1,17 +1,17 @@
-// Module ID: 10035
-// Function ID: 10036
+// Module ID: 10037
+// Function ID: 10038
 // Name: createDismissContentFailureReporter
-// Dependencies: [1071, 3, 6276, 9943, 9937, 9935, 1259, 9949, 6235, 2]
+// Dependencies: [1071, 3, 6278, 9945, 9939, 9937, 1259, 9951, 6237, 2]
 // Exports: createDismissContentFailureReporter
 
-// Module 10035 (createDismissContentFailureReporter)
+// Module 10037 (createDismissContentFailureReporter)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6235 */;
-import SessionAdGenerator from "SessionAdGenerator" /* 9935 */;
-import QuestDataUtils from "QuestDataUtils" /* 9937 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9949 */;
+import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6237 */;
+import SessionAdGenerator from "SessionAdGenerator" /* 9937 */;
+import QuestDataUtils from "QuestDataUtils" /* 9939 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9951 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -73,6 +73,7 @@ const result = size.fileFinishedImporting("modules/quests/lib/analytics/createDi
 export function createDismissContentFailureReporter(adCreativeId, QUEST, content_id, arg3) {
   let creative_type;
   let decisionData;
+  let logger;
   let metadata_sealed;
   let questPlacementFromQuestContent;
   let tmp2Result;
@@ -92,8 +93,8 @@ export function createDismissContentFailureReporter(adCreativeId, QUEST, content
   if (QUEST === require("AdCreativeType").AdCreativeType.QUEST) {
     tmp4 = adCreativeId;
   }
-  tmp2Result = tmp2(9943);
-  const tmp2Result2 = tmp2(9937);
+  tmp2Result = tmp2(9945);
+  const tmp2Result2 = tmp2(9939);
   questPlacementFromQuestContent = tmp2Result2.getQuestPlacementFromQuestContent(content_id);
   if (questPlacementFromQuestContent == null) {
     questPlacementFromQuestContent = null;

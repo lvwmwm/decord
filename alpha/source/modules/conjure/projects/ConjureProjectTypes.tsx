@@ -1,10 +1,10 @@
-// Module ID: 5551
-// Function ID: 5552
+// Module ID: 5553
+// Function ID: 5554
 // Name: ConjureProjectTypes
 // Dependencies: [2]
 // Exports: isExternalAppProject, isFullConjureProjectRecord, isProjectGuildCollaborationEnabled, isProjectPublic, projectUsesAppChannels, usesPreviewApp
 
-// Module 5551 (ConjureProjectTypes)
+// Module 5553 (ConjureProjectTypes)
 import size from "module_2" /* 2 */;
 
 const frozen = Object.freeze({ APP_CHANNEL: 1, VOICE_CHANNEL: 2, PROFILE_WIDGET: 3, AUTOMOD: 4, BOT: 5, APPLICATION_COMMANDS: 6, OVERLAY: 7, ACTIVITY: 8 });

@@ -1,9 +1,9 @@
-// Module ID: 5335
-// Function ID: 5336
+// Module ID: 5337
+// Function ID: 5338
 // Name: AppChannelPermissions
 // Dependencies: [1071, 1083, 2]
 
-// Module 5335 (AppChannelPermissions)
+// Module 5337 (AppChannelPermissions)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils_mod from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;

@@ -1,12 +1,12 @@
-// Module ID: 21382
-// Function ID: 21383
+// Module ID: 21385
+// Function ID: 21386
 // Name: WebAuthnSignalManager
-// Dependencies: [5, 502, 7783, 6088, 2]
+// Dependencies: [5, 502, 7785, 6090, 2]
 
-// Module 21382 (WebAuthnSignalManager)
+// Module 21385 (WebAuthnSignalManager)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;
 
 let c1;

@@ -1,22 +1,22 @@
-// Module ID: 20278
-// Function ID: 20279
+// Module ID: 20281
+// Function ID: 20282
 // Name: MainViewTooltipActionSheetsV2
-// Dependencies: [5, 32, 19, 5833, 1234, 1071, 5243, 21, 20279, 2128, 20280, 20281, 18353, 20283, 18325, 20285, 20291, 20293, 20300, 20305, 20306, 20309, 13455, 20310, 20317, 20323, 20331, 5232, 5239, 1259, 5236, 11902, 7928, 5233, 20332, 5541, 504, 11901, 2]
+// Dependencies: [5, 32, 19, 5835, 1234, 1071, 5245, 21, 20282, 2128, 20283, 20284, 18355, 20286, 18327, 20288, 20294, 20296, 20303, 20308, 20309, 20312, 13457, 20313, 20320, 20326, 20334, 5234, 5241, 1259, 5238, 11904, 7930, 5235, 20335, 5543, 504, 11903, 2]
 // Exports: default
 
-// Module 20278 (MainViewTooltipActionSheetsV2)
+// Module 20281 (MainViewTooltipActionSheetsV2)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import dismissible_content from "dismissible_content" /* 5232 */;
-import DismissibleContentTypes from "DismissibleContentTypes" /* 5239 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import dismissible_content from "dismissible_content" /* 5234 */;
+import DismissibleContentTypes from "DismissibleContentTypes" /* 5241 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import "react";
 import react_mod from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5833 */;
+import ActionSheetStore from "ActionSheetStore" /* 5835 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import size from "module_2" /* 2 */;
 
@@ -27,45 +27,45 @@ let metroImportDefault;
 let metroRequire;
 let tmp3;
 function GiftingBadgesCoachmarkImporter() {
-  return asyncRequire(20291, dependencyMap.paths);
+  return asyncRequire(20294, dependencyMap.paths);
 }
 function RobloxConnectionCoachmarkImporter() {
-  return asyncRequire(20280, dependencyMap.paths);
+  return asyncRequire(20283, dependencyMap.paths);
 }
 function DisplayNameStylesFlywheelMobileActionSheetImporter() {
-  return asyncRequire(20285, dependencyMap.paths);
+  return asyncRequire(20288, dependencyMap.paths);
 }
 function CollectiblesMobileAnnouncementActionSheetImporter() {
-  return asyncRequire(20293, dependencyMap.paths);
+  return asyncRequire(20296, dependencyMap.paths);
 }
 function NitroFileUploadAnnouncementPromoSheetImporter() {
-  return asyncRequire(20300, dependencyMap.paths);
+  return asyncRequire(20303, dependencyMap.paths);
 }
 function NitroFileUploadUpsellPromoSheetImporter() {
-  return asyncRequire(20305, dependencyMap.paths);
+  return asyncRequire(20308, dependencyMap.paths);
 }
 function EclairAnnouncementPromoSheetImporter() {
-  return asyncRequire(20306, dependencyMap.paths);
-}
-function EclairUpsellPromoSheetImporter() {
   return asyncRequire(20309, dependencyMap.paths);
 }
+function EclairUpsellPromoSheetImporter() {
+  return asyncRequire(20312, dependencyMap.paths);
+}
 function BloonsTDBattlesAccountLinkUpsellImporter() {
-  return asyncRequire(20317, dependencyMap.paths);
+  return asyncRequire(20320, dependencyMap.paths);
 }
 class GiftingPromotionCoachmarkImporter {
   constructor() {
-    return asyncRequire(20279, dependencyMap.paths);
+    return asyncRequire(20282, dependencyMap.paths);
   }
 }
 class PremiumMarketingMomentActionSheetImporter {
   constructor() {
-    return asyncRequire(18353, dependencyMap.paths);
+    return asyncRequire(18355, dependencyMap.paths);
   }
 }
 class CustomTypingIndicatorAnnounceActionSheetImporter {
   constructor() {
-    return asyncRequire(13455, dependencyMap.paths);
+    return asyncRequire(13457, dependencyMap.paths);
   }
 }
 function trackActionSheetImpression(actionSheetConfig) {
@@ -92,7 +92,7 @@ function trackActionSheetImpression(actionSheetConfig) {
     }
     str = str2;
   }
-  CONTENT_TYPES_WITH_BYPASS_FATIGUE = tmp4(5236).CONTENT_TYPES_WITH_BYPASS_FATIGUE;
+  CONTENT_TYPES_WITH_BYPASS_FATIGUE = tmp4(5238).CONTENT_TYPES_WITH_BYPASS_FATIGUE;
   track(MAIN_VIEW_ACTION_SHEET_SELECTED, obj);
 }
 function TrackedDismissibleActionSheet(actionSheetConfig) {
@@ -106,7 +106,7 @@ function TrackedDismissibleActionSheet(actionSheetConfig) {
       trackActionSheetImpression(actionSheetConfig);
     }
   }, items);
-  const DismissibleActionSheet = actionSheetConfig(11902).DismissibleActionSheet;
+  const DismissibleActionSheet = actionSheetConfig(11904).DismissibleActionSheet;
   const merged1 = Object.assign(merged);
   return <DismissibleActionSheet />;
 }
@@ -120,28 +120,28 @@ const MainViewTooltipActionSheets = "MainViewTooltipActionSheets";
 let obj = {
   id: dismissible_content.DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRED_PROMO_SHEET,
   importer: function HexagonCampaignExpiredPromoSheetImporter() {
-    return asyncRequire(20323, dependencyMap.paths);
+    return asyncRequire(20326, dependencyMap.paths);
   }
 };
 let items = [obj, , , ];
 let obj2 = {
   id: dismissible_content.DismissibleContent.GOOGLE_PLAY_PRICE_CHANGE_ACTION_SHEET,
   importer: function GooglePlayPriceChangeActionSheetImporter() {
-    return asyncRequire(20281, dependencyMap.paths);
+    return asyncRequire(20284, dependencyMap.paths);
   }
 };
 items[1] = obj2;
 let obj3 = {
   id: dismissible_content.DismissibleContent.DISCOUNT_OFFER_ACTION_SHEET,
   importer: function PremiumDiscountOfferActionSheetImporter() {
-    return asyncRequire(20283, dependencyMap.paths);
+    return asyncRequire(20286, dependencyMap.paths);
   }
 };
 items[2] = obj3;
 let obj4 = {
   id: dismissible_content.DismissibleContent.MOBILE_PREMIUM_TRIAL_OFFER_ACTION_SHEET,
   importer: function PremiumTrialOfferActionSheetImporter() {
-    return asyncRequire(18325, dependencyMap.paths);
+    return asyncRequire(18327, dependencyMap.paths);
   }
 };
 items[3] = obj4;
@@ -149,7 +149,7 @@ let items1 = [...items];
 let obj5 = {
   id: dismissible_content.DismissibleContent.HEXAGON_CAMPAIGN_PERKS_EXPIRING_PROMO_SHEET,
   importer: function HexagonCampaignExpiringPromoSheetImporter() {
-    return asyncRequire(20331, dependencyMap.paths);
+    return asyncRequire(20334, dependencyMap.paths);
   }
 };
 items1[tmp3] = obj5;
@@ -163,7 +163,7 @@ const sum2 = sum1 + 1;
 let obj8 = {
   id: dismissible_content.DismissibleContent.LAUNCH_ACCOUNT_LINKING_CAMPAIGN_ACTION_SHEET,
   importer: function LaunchAccountLinkingCampaignActionSheetImporter() {
-    return asyncRequire(20310, dependencyMap.paths);
+    return asyncRequire(20313, dependencyMap.paths);
   }
 };
 items1[sum2] = obj8;

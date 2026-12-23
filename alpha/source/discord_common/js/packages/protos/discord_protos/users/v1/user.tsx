@@ -12,7 +12,7 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4, internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7, obj;
+let internalBinaryWrite2, internalBinaryWrite3, internalBinaryWrite4, internalBinaryWrite5, internalBinaryWrite6, internalBinaryWrite7, internalBinaryWrite8, obj;
 
 let obj40;
 let tmp;
@@ -436,7 +436,7 @@ class User$Type extends MessageType2 {
       const joined6 = internalBinaryWrite7Result.join();
     }
     if (id.vadColors) {
-      const internalBinaryWrite8 = userCountryDataType.internalBinaryWrite;
+      internalBinaryWrite8 = userCountryDataType.internalBinaryWrite;
       const vadColors = id.vadColors;
       const tagResult12 = tag.tag(14, _mod1199.WireType.LengthDelimited);
       const internalBinaryWrite8Result = internalBinaryWrite8(vadColors, tagResult12.fork(), writeUnknownFields);
@@ -2847,7 +2847,7 @@ class UserData$Type extends MessageType19 {
       const joined12 = internalBinaryWrite7Result.join();
     }
     if (linkedUsers.storeCountry) {
-      const internalBinaryWrite8 = guildShardingConfigType2.internalBinaryWrite;
+      internalBinaryWrite8 = guildShardingConfigType2.internalBinaryWrite;
       const storeCountry = linkedUsers.storeCountry;
       const tagResult16 = tag.tag(11, _mod1199.WireType.LengthDelimited);
       const internalBinaryWrite8Result = internalBinaryWrite8(storeCountry, tagResult16.fork(), writeUnknownFields);

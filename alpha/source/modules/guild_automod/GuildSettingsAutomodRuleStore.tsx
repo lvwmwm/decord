@@ -1,18 +1,18 @@
-// Module ID: 20902
-// Function ID: 20903
+// Module ID: 20905
+// Function ID: 20906
 // Name: GuildSettingsAutomodRuleStore
-// Dependencies: [5, 1071, 1114, 1261, 12, 1258, 1266, 20903, 20908, 20904, 8593, 20901, 13025, 6076, 5312, 2]
+// Dependencies: [5, 1071, 1114, 1261, 12, 1258, 1266, 20906, 20911, 20907, 8595, 20904, 13027, 6078, 5314, 2]
 // Exports: useAutomodEditingRuleActions, useAutomodEditingRuleState
 
-// Module 20902 (GuildSettingsAutomodRuleStore)
+// Module 20905 (GuildSettingsAutomodRuleStore)
 import Constants from "Constants" /* 1071 */;
 import react_native from "react-native" /* 1266 */;
-import _slicedToArray from "_slicedToArray" /* 5312 */;
+import _slicedToArray from "_slicedToArray" /* 5314 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_1261 from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;
 
-let c10, c9, closure_7, errors;
+let c10, c9, closure_7;
 
 const AbortCodes = Constants.AbortCodes;
 let closure_5 = Object.freeze({ editingRule: null, hasChanges: false, isLoading: false, errorMessage: null });
@@ -235,7 +235,7 @@ let closure_6 = module_1261.createWithEqualityFn((arg0, arg1) => {
           obj5.batchUpdates(() => {
             if (code.code === constants.INVALID_FORM_BODY) {
               let stringResult;
-              errors = obj.errors;
+              const errors = obj.errors;
               let regex_patterns;
               if (errors != null) {
                 const trigger_metadata = errors.trigger_metadata;

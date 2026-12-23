@@ -1,17 +1,17 @@
-// Module ID: 13621
-// Function ID: 13622
+// Module ID: 13623
+// Function ID: 13624
 // Name: ApplicationCommandValidators
-// Dependencies: [2199, 8454, 2126, 11206, 38, 1114, 11204, 8481, 11207, 2]
+// Dependencies: [2199, 8456, 2126, 11208, 38, 1114, 11206, 8483, 11209, 2]
 
-// Module 13621 (ApplicationCommandValidators)
+// Module 13623 (ApplicationCommandValidators)
 import _modDef38 from "module_38" /* 38 */;
 import intl5 from "intl" /* 1114 */;
 import Server from "Server" /* 2126 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8481 */;
-import ApplicationCommandOptionUtilsAll from "ApplicationCommandOptionUtils" /* 11204 */;
-import ApplicationCommandChoiceUtils from "ApplicationCommandChoiceUtils" /* 11206 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8483 */;
+import ApplicationCommandOptionUtilsAll from "ApplicationCommandOptionUtils" /* 11206 */;
+import ApplicationCommandChoiceUtils from "ApplicationCommandChoiceUtils" /* 11208 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8454 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8456 */;
 import size from "module_2" /* 2 */;
 
 function validateNumericOptionRange(NumberResult, minValue, v8Y5zsp, CyRLmH, VD3Q_S) {
@@ -267,7 +267,7 @@ let obj = {
       if (obj2.isSnowflake(type.text)) {
         return { success: true };
       } else {
-        const tmpResult = tmp(11207);
+        const tmpResult = tmp(11209);
         const applicationCommandOption = tmpResult.resolveApplicationCommandOption(type.text, id5, id, { allowRoles: false });
         type = undefined;
         if (applicationCommandOption != null) {
@@ -286,7 +286,7 @@ let obj = {
       if (obj2.isSnowflake(type.text)) {
         return { success: true };
       } else {
-        const tmpResult = tmp(11207);
+        const tmpResult = tmp(11209);
         const applicationCommandOption = tmpResult.resolveApplicationCommandOption(type.text, id5, id);
         type = undefined;
         if (applicationCommandOption != null) {
@@ -305,7 +305,7 @@ let obj = {
       if (obj2.isSnowflake(type.text)) {
         return { success: true };
       } else {
-        const tmp3Result = tmp3(11207);
+        const tmp3Result = tmp3(11209);
         const applicationCommandOption = tmp3Result.resolveApplicationCommandOption(type.text, id5, id, { allowUsers: false });
         type = undefined;
         if (applicationCommandOption != null) {
@@ -329,7 +329,7 @@ let obj = {
       if (obj2.isSnowflake(type.text)) {
         return { success: true };
       } else {
-        const tmp4Result = tmp4(11207);
+        const tmp4Result = tmp4(11209);
         const applicationCommandOption = tmp4Result.resolveApplicationCommandOption(type.text, id5, id);
         let tmp10 = null != applicationCommandOption;
         if (tmp10) {

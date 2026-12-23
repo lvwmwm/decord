@@ -14,7 +14,7 @@ import size from "module_2" /* 2 */;
 
 let closure_3 = ["_state", "_version"];
 const Store = Store2.Store;
-let closure_6 = { _state: "t", _version: "formatToPlainString" };
+let closure_6 = { _state: "includes", _version: "clearTimeout" };
 let c7 = null;
 const logger = new logger_Logger.Logger("PersistedStore");
 let c9 = false;

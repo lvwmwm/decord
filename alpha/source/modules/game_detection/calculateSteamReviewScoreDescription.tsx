@@ -1,10 +1,10 @@
-// Module ID: 9655
-// Function ID: 9656
+// Module ID: 9657
+// Function ID: 9658
 // Name: calculateSteamReviewScoreDescription
 // Dependencies: [2171, 2]
 // Exports: calculateSteamReviewScoreDescription
 
-// Module 9655 (calculateSteamReviewScoreDescription)
+// Module 9657 (calculateSteamReviewScoreDescription)
 import GameDetectionTypes from "GameDetectionTypes" /* 2171 */;
 import size from "module_2" /* 2 */;
 

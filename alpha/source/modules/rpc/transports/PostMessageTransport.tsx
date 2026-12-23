@@ -1,22 +1,22 @@
-// Module ID: 14740
-// Function ID: 14741
+// Module ID: 14742
+// Function ID: 14743
 // Name: PostMessageTransport
-// Dependencies: [32, 5, 5247, 5577, 6081, 1071, 5578, 1088, 14741, 568, 1109, 1259, 5318, 7959, 5579, 572, 8002, 8013, 5584, 14742, 8014, 5585, 7955, 2128, 14744, 14745, 2]
+// Dependencies: [32, 5, 5249, 5579, 6083, 1071, 5580, 1088, 14743, 568, 1109, 1259, 5320, 7961, 5581, 572, 8004, 8015, 5586, 14744, 8016, 5587, 7957, 2128, 14746, 14747, 2]
 
-// Module 14740 (PostMessageTransport)
+// Module 14742 (PostMessageTransport)
 import _mod568 from "module_568" /* 568 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import FramesConstants from "FramesConstants" /* 5578 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
-import RPCErrorDefault from "RPCError" /* 7959 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 8002 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 14741 */;
+import FramesConstants from "FramesConstants" /* 5580 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
+import RPCErrorDefault from "RPCError" /* 7961 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 8004 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14743 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
-import FramesStore from "FramesStore" /* 5577 */;
-import Constants_mod from "Constants" /* 6081 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
+import FramesStore from "FramesStore" /* 5579 */;
+import Constants_mod from "Constants" /* 6083 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -129,7 +129,7 @@ class PostMessageTransport extends EventEmitter {
       }
     };
     tmp4.rejectOversizedMessage = function rejectOversizedMessage(iframeId, postMessageToWebView) {
-      logger = closure_0.logger;
+      const logger = closure_0.logger;
       logger.warn("Closing iframe " + iframeId.iframeId + ": message over " + metroImportDefault + " characters");
       const obj2 = { code: unpackModuleId.CLOSE_UNSUPPORTED, message: "Payload too large" };
       map1.delete(iframeId.iframeId);
@@ -432,7 +432,7 @@ class PostMessageTransport extends EventEmitter {
                       const obj18 = { step: source(send[17]).LaunchStep.SDK_READY };
                       event(obj18);
                     }
-                    logger = closure_133_1.logger;
+                    const logger = closure_133_1.logger;
                     id = user.id;
                     const _HermesInternal = HermesInternal;
                     logger.info("Socket Validated: " + id);
@@ -737,7 +737,7 @@ class PostMessageTransport extends EventEmitter {
         const tmp41 = require;
         if (frameLaunchTimingForIframe != null) {
           const event = frameLaunchTimingForIframe.event;
-          const obj3 = { step: tmp41(8013).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
+          const obj3 = { step: tmp41(8015).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
           event(obj3);
         }
         return self.handleHandshake(iframeId, arr, postMessageToWebView);
@@ -777,7 +777,7 @@ class PostMessageTransport extends EventEmitter {
         throw tmp20;
       }
     } else {
-      logger = self.logger;
+      const logger = self.logger;
       logger.warn("Protocol error: event data should be an Array!");
     }
   }

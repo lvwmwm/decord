@@ -1,17 +1,17 @@
-// Module ID: 17052
-// Function ID: 17053
+// Module ID: 17054
+// Function ID: 17055
 // Name: UserProfileEditableTileAvatarDecorationButton
-// Dependencies: [19, 17, 21, 1189, 575, 5396, 7832, 8905, 8903, 12282, 8890, 17046, 1114, 17047, 9758, 9027, 2]
+// Dependencies: [19, 17, 21, 1189, 575, 5398, 7834, 8907, 8905, 12284, 8892, 17048, 1114, 17049, 9760, 9029, 2]
 // Exports: default
 
-// Module 17052 (UserProfileEditableTileAvatarDecorationButton)
+// Module 17054 (UserProfileEditableTileAvatarDecorationButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
-import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8890 */;
+import avatar_decorations_AvatarDecorationUtils from "avatar_decorations/AvatarDecorationUtils" /* 8892 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;

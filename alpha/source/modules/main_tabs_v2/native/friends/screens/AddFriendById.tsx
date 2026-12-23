@@ -1,25 +1,25 @@
-// Module ID: 15668
-// Function ID: 15669
+// Module ID: 15670
+// Function ID: 15671
 // Name: AddFriendById
-// Dependencies: [32, 19, 17, 1071, 21, 5396, 575, 1114, 5923, 7140, 8196, 8192, 6113, 8197, 1259, 5405, 7618, 5937, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 1114, 5925, 7142, 8198, 8194, 6115, 8199, 1259, 5407, 7620, 5939, 2]
 // Exports: default
 
-// Module 15668 (AddFriendById)
+// Module 15670 (AddFriendById)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5405 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import ToastUtils from "ToastUtils" /* 6113 */;
-import TextField2 from "TextField" /* 7140 */;
-import FriendsUtils from "FriendsUtils" /* 8196 */;
-import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8197 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import ToastUtils from "ToastUtils" /* 6115 */;
+import TextField2 from "TextField" /* 7142 */;
+import FriendsUtils from "FriendsUtils" /* 8198 */;
+import getRequestFailureMessageDefault from "getRequestFailureMessage" /* 8199 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -378,12 +378,12 @@ export default function _default(arg0) {
   items6 = [, , ];
   ({ messageLabel: arr7[0], inputHeaderText: arr7[1] } = tmp);
   items6[2] = headerTextStyle;
-  const Text = sourcePage(5923).Text;
+  const Text = sourcePage(5925).Text;
   intl = sourcePage(1114).intl;
   const items7 = [closure_9(Text, obj5), , ];
   const obj6 = { returnKeyType: "done", submitBehavior: "submit", value: first2, maxLength: 120, onSubmitEditing: handleSubmitEditing, onChange: callback1, status: str2 };
   str2 = undefined;
-  const TextArea = sourcePage(7618).TextArea;
+  const TextArea = sourcePage(7620).TextArea;
   const tmp19 = constants3;
   if (first1.field === constants3.MESSAGE) {
     if (first1.status === tmp4.ERROR) {
@@ -406,13 +406,13 @@ export default function _default(arg0) {
     const obj9 = { style: tmp.redesignGrow };
     items8[1] = tmp16(tmp15, obj9);
     const obj10 = { size: "lg", text: intl3.string(tmp17(1114).t["PMsq/b"]), disabled: length <= 0, onPress: handleSubmitEditing, loading: first1.status === tmp4.LOADING, grow: false };
-    const Button = tmp17(5937).Button;
+    const Button = tmp17(5939).Button;
     intl3 = tmp17(1114).intl;
     items8[2] = tmp16(Button, obj10);
     return tmp13(tmp14, obj8);
   }
   const obj11 = { style: tmp.messageFooterText, variant: "body-xs/medium", color: "text-muted", children: intl2.string(tmp17(1114).t.UtfQNw) };
-  const Text2 = tmp17(5923).Text;
+  const Text2 = tmp17(5925).Text;
   intl2 = tmp17(1114).intl;
   tmp16Result = tmp16(Text2, obj11);
 };

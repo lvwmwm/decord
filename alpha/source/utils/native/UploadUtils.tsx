@@ -1,29 +1,29 @@
-// Module ID: 6744
-// Function ID: 6745
+// Module ID: 6746
+// Function ID: 6747
 // Name: utils/UploadUtils
-// Dependencies: [109, 5, 17, 1196, 5737, 1392, 1071, 6745, 3, 6746, 6752, 6734, 6763, 1383, 6113, 1114, 1448, 2183, 6733, 1150, 6766, 6768, 6769, 6740, 5353, 38, 6770, 6771, 6772, 1258, 6773, 6774, 6775, 6343, 6776, 2]
+// Dependencies: [109, 5, 17, 1196, 5739, 1392, 1071, 6747, 3, 6748, 6754, 6736, 6765, 1383, 6115, 1114, 1448, 2183, 6735, 1150, 6768, 6770, 6771, 6742, 5355, 38, 6772, 6773, 6774, 1258, 6775, 6776, 6777, 6345, 6778, 2]
 // Exports: cancelGetFileInfo, getAppDir, getCaptionLabel, getFileFromUploadItem, getFileInfo, getFileSize, getImageCompressionQuality, getImageDimensionsIfMissing, getType, openImagePicker, resolveModeToVideoQualityForFreeUser, resolveModeToVideoQualityForUserWithFeature, shouldResolveToMediaFilePath
 
-// Module 6744 (utils/UploadUtils)
+// Module 6746 (utils/UploadUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import react_nativeDefault from "react-native" /* 1150 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import react_nativeDefault2 from "react-native" /* 1448 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import UploadPlatform from "UploadPlatform" /* 6733 */;
-import FileUtils from "FileUtils" /* 6740 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6745 */;
-import ImagePickerDefault from "ImagePicker" /* 6746 */;
-import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6752 */;
-import ImageConversionDecision from "ImageConversionDecision" /* 6766 */;
-import VideoUploadUtils from "VideoUploadUtils" /* 6768 */;
-import UploadLimits from "UploadLimits" /* 6769 */;
-import utils_TimeUtils from "utils/TimeUtils" /* 6776 */;
+import UploadPlatform from "UploadPlatform" /* 6735 */;
+import FileUtils from "FileUtils" /* 6742 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6747 */;
+import ImagePickerDefault from "ImagePicker" /* 6748 */;
+import NativePermissionUtilsDefault from "NativePermissionUtils" /* 6754 */;
+import ImageConversionDecision from "ImageConversionDecision" /* 6768 */;
+import VideoUploadUtils from "VideoUploadUtils" /* 6770 */;
+import UploadLimits from "UploadLimits" /* 6771 */;
+import utils_TimeUtils from "utils/TimeUtils" /* 6778 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UnsyncedUserSettingsStore_mod from "UnsyncedUserSettingsStore" /* 1196 */;
-import NetworkStore from "NetworkStore" /* 5737 */;
+import NetworkStore from "NetworkStore" /* 5739 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
@@ -41,8 +41,8 @@ let closure_17;
 let metroImportAll;
 let metroImportDefault;
 let tmp;
-const DeviceUtils = tmp(5353);
-const UploadUtils = tmp(6734);
+const DeviceUtils = tmp(5355);
+const UploadUtils = tmp(6736);
 function openImagePickerUnhandled() {
   return obj(...arguments);
 }
@@ -55,6 +55,7 @@ let obj = function _openImagePickerUnhandled() {
     let c12 = 0;
     let c9 = 0;
     return (async function(arg0, value) {
+      let logger;
       let obj22;
       if (c12 === 2) {
         c12 = 3;
@@ -448,14 +449,14 @@ obj = function _openImagePicker() {
                   obj7 = { errorStr: closure_130_23 };
                   const obj6 = { errorStr: closure_130_23 };
                 } else if ("E_CROPPER_IMAGE_NOT_FOUND" === closure_1.code) {
-                  const presentFailedToast = closure_130_0(closure_130_2[14]).presentFailedToast;
+                  const presentFailedToast2 = closure_130_0(closure_130_2[14]).presentFailedToast;
                   closure_130_0(closure_130_2[14]);
-                  const intl = closure_130_0(closure_130_2[15]).intl;
-                  presentFailedToast(intl.string(closure_130_0(closure_130_2[15]).t.TTzyzW));
+                  const intl2 = closure_130_0(closure_130_2[15]).intl;
+                  presentFailedToast2(intl2.string(closure_130_0(closure_130_2[15]).t.TTzyzW));
                   obj7 = { errorStr: "No select photo access" };
                 } else {
-                  const obj3 = closure_130_0(closure_130_2[14]);
-                  obj3.presentFailedToast(closure_1.message);
+                  const obj4 = closure_130_0(closure_130_2[14]);
+                  obj4.presentFailedToast(closure_1.message);
                   obj7 = { errorStr: closure_1.message };
                 }
               }
@@ -473,21 +474,21 @@ obj = function _openImagePicker() {
             return { value, done: true };
           } else {
             if (null != value.errorStr) {
-              const presentFailedToast2 = closure_130_0(closure_130_2[14]).presentFailedToast;
+              const presentFailedToast = closure_130_0(closure_130_2[14]).presentFailedToast;
               closure_130_0(closure_130_2[14]);
-              const intl2 = closure_130_0(closure_130_2[15]).intl;
-              const obj11 = { reason: value.errorStr };
-              presentFailedToast2(intl2.formatToPlainString(closure_130_0(closure_130_2[15]).t.Ex162J, obj11));
+              const intl = closure_130_0(closure_130_2[15]).intl;
+              obj = { reason: value.errorStr };
+              presentFailedToast(intl.formatToPlainString(closure_130_0(closure_130_2[15]).t.Ex162J, obj));
             }
             c4 = 0;
             c6 = 3;
             return { value, done: true };
           }
-        } catch (tmp32) {
-          closure_3 = tmp32;
+        } catch (tmp43) {
+          closure_3 = tmp43;
           if (0 === c4) {
             c6 = 3;
-            throw tmp32;
+            throw tmp43;
           } else {
             c5 = 1;
           }
@@ -924,6 +925,7 @@ function convertVideo(videoMetadata) {
     let self2 = this;
     let promise = new Promise((arg0, arg1) => {
       let attempts;
+      let logger;
       function findCompatibleConfig() {
         return obj(...arguments);
       }
@@ -1322,7 +1324,7 @@ function convertVideo(videoMetadata) {
               } else {
                 isVideo = null != str3.match(/^assets-library:\/\/.+&ext=(mov|qt)$/i);
                 if (isVideo) {
-                  const obj4 = { uri: require, overrideType: "isArray" };
+                  const obj4 = { uri: require, overrideType: "t" };
                   const tmp12Result8 = UploadUtils;
                   isVideo = tmp12Result8.getFile(obj4).isVideo;
                 }
@@ -1348,7 +1350,7 @@ function convertVideo(videoMetadata) {
                 } else {
                   isVideo2 = null != str3.match(/^assets-library:\/\/.+&ext=mp4$/i);
                   if (isVideo2) {
-                    obj6 = { uri: require, overrideType: "isArray" };
+                    obj6 = { uri: require, overrideType: "t" };
                     const tmp12Result11 = UploadUtils;
                     isVideo2 = tmp12Result11.getFile(obj6).isVideo;
                   }

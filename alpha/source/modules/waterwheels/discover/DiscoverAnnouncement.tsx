@@ -1,15 +1,15 @@
-// Module ID: 9192
-// Function ID: 9193
+// Module ID: 9194
+// Function ID: 9195
 // Name: DiscoverAnnouncement
-// Dependencies: [9188, 9187, 9189, 2178, 1088, 2]
+// Dependencies: [9190, 9189, 9191, 2178, 1088, 2]
 // Exports: parseDiscoverAnnouncement
 
-// Module 9192 (DiscoverAnnouncement)
+// Module 9194 (DiscoverAnnouncement)
 import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2178 from "module_2178" /* 2178 */;
-import WaterwheelsDiscoverContentTypesExperiment from "WaterwheelsDiscoverContentTypesExperiment" /* 9187 */;
-import parseWaterwheelsCard from "parseWaterwheelsCard" /* 9188 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9189 */;
+import WaterwheelsDiscoverContentTypesExperiment from "WaterwheelsDiscoverContentTypesExperiment" /* 9189 */;
+import parseWaterwheelsCard from "parseWaterwheelsCard" /* 9190 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9191 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/waterwheels/discover/DiscoverAnnouncement.tsx");

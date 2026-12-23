@@ -1,10 +1,10 @@
-// Module ID: 21219
-// Function ID: 21220
+// Module ID: 21222
+// Function ID: 21223
 // Name: CreatorMonetizationEligibilityActionCreators
-// Dependencies: [5, 1071, 1368, 1289, 572, 7833, 2]
+// Dependencies: [5, 1071, 1368, 1289, 572, 7835, 2]
 // Exports: acceptCreatorMonetizationTerms, acceptCreatorMonetizationTermsV2, acceptNewTerms, acceptNewTermsDemonetized, createCreatorMonetizationEnableRequest, getCreatorMonetizationEligibility, getCreatorMonetizationOnboardingMarketing, ownershipTransferOnboard, removeMonetization
 
-// Module 21219 (CreatorMonetizationEligibilityActionCreators)
+// Module 21222 (CreatorMonetizationEligibilityActionCreators)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import ApplicationConstants from "ApplicationConstants" /* 1368 */;

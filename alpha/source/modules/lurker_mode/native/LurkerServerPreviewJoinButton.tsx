@@ -1,16 +1,16 @@
-// Module ID: 18885
-// Function ID: 18886
+// Module ID: 18887
+// Function ID: 18888
 // Name: LurkerServerPreviewJoinButton
-// Dependencies: [5, 32, 19, 5248, 5329, 1071, 21, 10931, 1198, 6798, 6802, 5937, 1114, 2]
+// Dependencies: [5, 32, 19, 5250, 5331, 1071, 21, 10933, 1198, 6800, 6804, 5939, 1114, 2]
 
-// Module 18885 (LurkerServerPreviewJoinButton)
+// Module 18887 (LurkerServerPreviewJoinButton)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import LurkingStore from "LurkingStore" /* 5329 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import LurkingStore from "LurkingStore" /* 5331 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;

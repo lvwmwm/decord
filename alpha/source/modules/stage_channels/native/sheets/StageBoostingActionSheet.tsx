@@ -1,19 +1,19 @@
-// Module ID: 6252
-// Function ID: 6253
+// Module ID: 6254
+// Function ID: 6255
 // Name: StageBoostingActionSheet
-// Dependencies: [19, 5397, 5260, 5328, 6240, 1071, 1394, 21, 504, 5255, 1114, 5832, 1259, 6253, 6247, 5932, 6255, 5937, 6256, 11002, 15624, 6119, 15628, 2]
+// Dependencies: [19, 5399, 5262, 5330, 6242, 1071, 1394, 21, 504, 5257, 1114, 5834, 1259, 6255, 6249, 5934, 6257, 5939, 6258, 11004, 15626, 6121, 15630, 2]
 // Exports: default
 
-// Module 6252 (StageBoostingActionSheet)
+// Module 6254 (StageBoostingActionSheet)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 5255 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import StageChannelsConstants from "StageChannelsConstants" /* 6240 */;
-import BoostingActionCreators from "BoostingActionCreators" /* 6256 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5257 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import StageChannelsConstants from "StageChannelsConstants" /* 6242 */;
+import BoostingActionCreators from "BoostingActionCreators" /* 6258 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import Fragment from "Fragment" /* 21 */;
@@ -123,18 +123,18 @@ export default function StageBoostingActionSheet(channel) {
       const obj3 = { guild_id: channel.guild_id, type: map1.VIDEO_STAGE_LIMIT, is_moderator: stateFromStores2, action: constants.DISMISS };
       obj2.track(metroImportDefault.BOOSTING_UPSELL_CLICKED, obj3);
     }
-    const tmpResult3 = channel(6253);
+    const tmpResult3 = channel(6255);
     dependencyMap = tmpResult3.useActualStageSpeakerCount(channel.id);
-    const tmpResult4 = channel(6253);
-    useReducedMotion = tmpResult4.useStageParticipantsCount(channel.id, tmp(6247).StageChannelParticipantNamedIndex.AUDIENCE);
-    stateFromStores2(5932)(() => {
+    const tmpResult4 = channel(6255);
+    useReducedMotion = tmpResult4.useStageParticipantsCount(channel.id, tmp(6249).StageChannelParticipantNamedIndex.AUDIENCE);
+    stateFromStores2(5934)(() => {
       const obj = AnalyticsUtilsDefault;
       const obj2 = { guild_id: channel.guild_id, type: map1.VIDEO_STAGE_LIMIT, is_moderator: stateFromStores2, listener_count: closure_2 + useReducedMotion };
       obj.track(metroImportDefault.BOOSTING_UPSELL_VIEWED, obj2);
     });
     if (tmp9) {
       let obj3 = { size: "lg", children: items5 };
-      const ButtonGroup = tmp(6255).ButtonGroup;
+      const ButtonGroup = tmp(6257).ButtonGroup;
       let obj4 = {
         variant: "experimental_premium-primary",
         size: "lg",
@@ -153,11 +153,11 @@ export default function StageBoostingActionSheet(channel) {
               obj5.track(metroImportDefault.BOOSTING_UPSELL_CLICKED, obj6);
             }
       };
-      const Button2 = tmp(5937).Button;
+      const Button2 = tmp(5939).Button;
       intl6 = tmp(1114).intl;
       items5 = [closure_14(Button2, obj4), ];
       let obj5 = { variant: "secondary", size: "lg", text: intl7.string(channel(1114).t.f3Pet9), onPress: handleClose };
-      const Button3 = tmp(5937).Button;
+      const Button3 = tmp(5939).Button;
       intl7 = tmp(1114).intl;
       items5[1] = closure_14(Button3, obj5);
       tmp21Result = closure_15(ButtonGroup, obj3);
@@ -165,7 +165,7 @@ export default function StageBoostingActionSheet(channel) {
     } else {
       let obj7;
       tmp21 = closure_14;
-      const Button = tmp(5937).Button;
+      const Button = tmp(5939).Button;
       if (stateFromStores2) {
         let obj6 = { variant: "secondary", size: "lg", text: intl5.string(channel(1114).t.WAI6xu), onPress: handleClose };
         intl5 = tmp(1114).intl;
@@ -177,12 +177,12 @@ export default function StageBoostingActionSheet(channel) {
       tmp21Result = tmp21(Button, obj7);
     }
     const obj8 = { title: string3Result1, description: stringResult, illustration: tmp21Result2, actions: tmp21Result };
-    const PromoSheet = tmp(11002).PromoSheet;
+    const PromoSheet = tmp(11004).PromoSheet;
     if (tmp9) {
-      tmp21Result2 = tmp21(tmp(15624).HoldingGemSpotIllustration, { accessible: false });
+      tmp21Result2 = tmp21(tmp(15626).HoldingGemSpotIllustration, { accessible: false });
     } else {
-      const obj9 = { source: stateFromStores2(15628) };
-      const tmp19Result = stateFromStores2(6119);
+      const obj9 = { source: stateFromStores2(15630) };
+      const tmp19Result = stateFromStores2(6121);
       tmp21Result2 = tmp21(tmp19Result, obj9);
     }
     return tmp21(PromoSheet, obj8);

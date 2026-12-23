@@ -1,14 +1,14 @@
-// Module ID: 9812
-// Function ID: 9813
+// Module ID: 9814
+// Function ID: 9815
 // Name: useGameProfileCommunities
-// Dependencies: [5, 2149, 9813, 504, 9814, 1088, 2]
+// Dependencies: [5, 2149, 9815, 504, 9816, 1088, 2]
 
-// Module 9812 (useGameProfileCommunities)
+// Module 9814 (useGameProfileCommunities)
 import DurationsDefault from "Durations" /* 1088 */;
-import DiscoverableGuildsActionCreators from "DiscoverableGuildsActionCreators" /* 9814 */;
+import DiscoverableGuildsActionCreators from "DiscoverableGuildsActionCreators" /* 9816 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GameStore from "GameStore" /* 2149 */;
-import DiscoverableGuildsStore from "DiscoverableGuildsStore" /* 9813 */;
+import DiscoverableGuildsStore from "DiscoverableGuildsStore" /* 9815 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 

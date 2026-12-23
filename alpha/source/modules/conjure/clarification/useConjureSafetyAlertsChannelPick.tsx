@@ -1,17 +1,17 @@
-// Module ID: 19778
-// Function ID: 19779
+// Module ID: 19780
+// Function ID: 19781
 // Name: useConjureSafetyAlertsChannelPick
-// Dependencies: [19, 5327, 5309, 5260, 5550, 1071, 1083, 504, 8022, 6798, 7902, 5333, 19608, 2]
+// Dependencies: [19, 5329, 5311, 5262, 5552, 1071, 1083, 504, 8024, 6800, 7904, 5335, 19610, 2]
 // Exports: default
 
-// Module 19778 (useConjureSafetyAlertsChannelPick)
+// Module 19780 (useConjureSafetyAlertsChannelPick)
 import Constants from "Constants" /* 1071 */;
-import ConjureClarification from "ConjureClarification" /* 19608 */;
+import ConjureClarification from "ConjureClarification" /* 19610 */;
 import react from "react" /* 19 */;
-import GuildChannelStore from "GuildChannelStore" /* 5327 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import GuildChannelStore from "GuildChannelStore" /* 5329 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
 

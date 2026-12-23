@@ -1,23 +1,23 @@
-// Module ID: 13029
-// Function ID: 13030
+// Module ID: 13031
+// Function ID: 13032
 // Name: AutomodQuarantineUtils
-// Dependencies: [19, 10640, 502, 5309, 5260, 5328, 5765, 1071, 5315, 1081, 563, 5334, 1114, 10641, 8439, 2]
+// Dependencies: [19, 10642, 502, 5311, 5262, 5330, 5767, 1071, 5317, 1081, 563, 5336, 1114, 10643, 8441, 2]
 // Exports: useCurrentUserHasAutomodQuarantinedProfile, useGuildAutomodProfileQuarantineErrors, useOpenFixQuarantinedProfileModal
 
-// Module 13029 (AutomodQuarantineUtils)
+// Module 13031 (AutomodQuarantineUtils)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import intl4 from "intl" /* 1114 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5315 */;
-import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5334 */;
-import openUserSettings2 from "openUserSettings" /* 8439 */;
-import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10641 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5317 */;
+import AutomodPermissionUtils from "AutomodPermissionUtils" /* 5336 */;
+import openUserSettings2 from "openUserSettings" /* 8441 */;
+import GuildIdentityActionCreators from "GuildIdentityActionCreators" /* 10643 */;
 import react from "react" /* 19 */;
-import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10640 */;
+import ProfileCustomizationNavigationStore from "ProfileCustomizationNavigationStore" /* 10642 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -58,7 +58,7 @@ export function useGuildAutomodProfileQuarantineErrors(id) {
     if (id == null) {
       guildId = SelectedGuildStore.getGuildId();
     }
-    const obj = { nick: "t", bio: "formatToPlainString" };
+    const obj = { nick: "includes", bio: "clearTimeout" };
     const guild = GuildStore.getGuild(guildId);
     if (null != guild) {
       if (null != guildId) {

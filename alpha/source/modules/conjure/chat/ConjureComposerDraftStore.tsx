@@ -1,9 +1,9 @@
-// Module ID: 19621
-// Function ID: 19622
+// Module ID: 19623
+// Function ID: 19624
 // Name: ConjureComposerDraftStore
 // Dependencies: [32, 510, 12, 504, 572, 2]
 
-// Module 19621 (ConjureComposerDraftStore)
+// Module 19623 (ConjureComposerDraftStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

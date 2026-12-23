@@ -1,9 +1,9 @@
-// Module ID: 9659
-// Function ID: 9660
+// Module ID: 9661
+// Function ID: 9662
 // Name: OpenCriticTier
 // Dependencies: [2]
 
-// Module 9659 (OpenCriticTier)
+// Module 9661 (OpenCriticTier)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/OpenCriticTier.tsx");

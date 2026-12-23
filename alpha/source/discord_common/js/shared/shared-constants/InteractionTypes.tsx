@@ -1,9 +1,9 @@
-// Module ID: 6340
-// Function ID: 6341
+// Module ID: 6342
+// Function ID: 6343
 // Name: InteractionTypes
 // Dependencies: [2]
 
-// Module 6340 (InteractionTypes)
+// Module 6342 (InteractionTypes)
 import size from "module_2" /* 2 */;
 
 const obj = { USER_SENDABLE: new Set([2, 3, 4, 5]), FOLLOWUP: new Set([2, 3, 5]), SILENT: new Set([8, 9, 10, 11, 12]) };

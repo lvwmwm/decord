@@ -1,12 +1,12 @@
-// Module ID: 10159
-// Function ID: 10160
+// Module ID: 10161
+// Function ID: 10162
 // Name: openIgnoreThermalStateAlert
-// Dependencies: [5, 19, 21, 5831, 10160, 2128, 2]
+// Dependencies: [5, 19, 21, 5833, 10162, 2128, 2]
 // Exports: openIgnoreThermalStateAlert
 
-// Module 10159 (openIgnoreThermalStateAlert)
+// Module 10161 (openIgnoreThermalStateAlert)
 import Fragment from "Fragment" /* 21 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5831 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

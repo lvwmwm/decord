@@ -1,14 +1,14 @@
-// Module ID: 10232
-// Function ID: 10233
+// Module ID: 10234
+// Function ID: 10235
 // Name: StickersSpotIllustration
-// Dependencies: [19, 21, 10233, 10234, 10235, 7120, 6119, 2]
+// Dependencies: [19, 21, 10235, 10236, 10237, 7122, 6121, 2]
 
-// Module 10232 (StickersSpotIllustration)
+// Module 10234 (StickersSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7120 */;
-import _modDef10233 from "module_10233" /* 10233 */;
-import _modDef10234 from "module_10234" /* 10234 */;
+import react_native from "react-native" /* 7122 */;
 import _modDef10235 from "module_10235" /* 10235 */;
+import _modDef10236 from "module_10236" /* 10236 */;
+import _modDef10237 from "module_10237" /* 10237 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class StickersSpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef10233 };
+let obj2 = { uri: _modDef10235 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef10234 };
+let obj3 = { uri: _modDef10236 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef10235 };
+obj[3] = { uri: _modDef10237 };
 StickersSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
-({ uri: _modDef10235 });
+({ uri: _modDef10237 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/StickersSpotIllustration.native.tsx");
 

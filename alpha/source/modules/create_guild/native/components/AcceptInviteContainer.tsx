@@ -1,22 +1,22 @@
-// Module ID: 14195
-// Function ID: 14196
+// Module ID: 14197
+// Function ID: 14198
 // Name: AcceptInviteContainer
-// Dependencies: [5, 19, 5309, 5260, 6022, 1071, 5315, 21, 3, 5396, 575, 1509, 504, 7048, 1410, 7628, 2128, 6033, 9344, 14196, 8160, 5220, 12504, 14197, 7788, 5429, 2]
+// Dependencies: [5, 19, 5311, 5262, 6024, 1071, 5317, 21, 3, 5398, 575, 1509, 504, 7050, 1410, 7630, 2128, 6035, 9346, 14198, 8162, 5222, 12506, 14199, 7790, 5431, 2]
 // Exports: default
 
-// Module 14195 (AcceptInviteContainer)
+// Module 14197 (AcceptInviteContainer)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import GuildMemberConstants from "GuildMemberConstants" /* 5315 */;
-import NavigatorHeader from "NavigatorHeader" /* 7048 */;
+import GuildMemberConstants from "GuildMemberConstants" /* 5317 */;
+import NavigatorHeader from "NavigatorHeader" /* 7050 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import InviteStore from "InviteStore" /* 6022 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import InviteStore from "InviteStore" /* 6024 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let c1, closure_2, closure_3, navigation;
@@ -341,6 +341,7 @@ export default function AcceptInviteContainer(code) {
               return obj(...arguments);
             }
             obj = function _join() {
+              let logger;
               obj = isRegistration(function*(arg0, value) {
                 let obj7;
                 if (c5 === 2) {

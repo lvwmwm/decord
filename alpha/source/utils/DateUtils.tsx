@@ -1,18 +1,18 @@
-// Module ID: 5221
-// Function ID: 5222
+// Module ID: 5223
+// Function ID: 5224
 // Name: DateUtils
-// Dependencies: [2199, 3, 5222, 5224, 1198, 16459, 1114, 572, 2178, 16461, 2]
+// Dependencies: [2199, 3, 5224, 5226, 1198, 16461, 1114, 572, 2178, 16463, 2]
 // Exports: accessibilityLabelCalendarFormat, calendarFormat, calendarFormatCompact, dateStringToMoment, diffAsUnits, differenceInDays, formatDateForDatetimeLocal, getDaysRemainingInMonth, getESTDate, getMonthlyProgressPercentage, isSameDay, isSameHourMoment, isWithinInterval, unitsAsStrings, uses12HourClock
 
-// Module 5221 (DateUtils)
+// Module 5223 (DateUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import intl4 from "intl" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import _modDef2178 from "module_2178" /* 2178 */;
-import react_nativeDefault from "react-native" /* 5222 */;
-import UserSettings from "UserSettings" /* 5224 */;
-import SystemDateFormatter from "SystemDateFormatter" /* 16459 */;
-import makeDateFormatterDefault from "makeDateFormatter" /* 16461 */;
+import react_nativeDefault from "react-native" /* 5224 */;
+import UserSettings from "UserSettings" /* 5226 */;
+import SystemDateFormatter from "SystemDateFormatter" /* 16461 */;
+import makeDateFormatterDefault from "makeDateFormatter" /* 16463 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -162,7 +162,7 @@ export function isWithinInterval(timestamp, timestamp2, arg2) {
 export function uses12HourClock() {
   const obj = SystemDateFormatter;
   if (obj.supportsSystemDateFormatter()) {
-    const TimestampHourCycle = tmp(5224).TimestampHourCycle;
+    const TimestampHourCycle = tmp(5226).TimestampHourCycle;
     const setting = TimestampHourCycle.getSetting();
     let tmp5 = setting === tmp(1198).TimestampHourCycle.H12;
     if (!tmp5) {

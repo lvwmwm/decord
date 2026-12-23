@@ -1,10 +1,10 @@
-// Module ID: 6008
-// Function ID: 6009
+// Module ID: 6010
+// Function ID: 6011
 // Name: TextStyles
 // Dependencies: [1071, 2]
 // Exports: default
 
-// Module 6008 (TextStyles)
+// Module 6010 (TextStyles)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,7 +1,7 @@
 // Module ID: 2139
 // Function ID: 2140
 // Name: RTCControlSocket
-// Dependencies: [1365, 2140, 5600, 1088, 5624, 559, 3, 5604, 16546, 5829, 1383, 38, 2]
+// Dependencies: [1365, 2140, 5602, 1088, 5626, 559, 3, 5606, 16548, 5831, 1383, 38, 2]
 
 // Module 2139 (RTCControlSocket)
 import LoggerDefault from "Logger" /* 3 */;
@@ -9,22 +9,20 @@ import _modDef38 from "module_38" /* 38 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import TimeUtils from "TimeUtils" /* 5604 */;
-import DaveMessageValidator from "DaveMessageValidator" /* 5829 */;
+import TimeUtils from "TimeUtils" /* 5606 */;
+import DaveMessageValidator from "DaveMessageValidator" /* 5831 */;
 import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1365 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import Constants from "Constants" /* 5600 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5624 */;
+import Constants from "Constants" /* 5602 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5626 */;
 import size_mod from "module_2" /* 2 */;
-
-let logger;
 
 let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-const f86749 = (name) => ({ name: name.name, type: name.type, priority: 1000 * name.priority, payload_type: name.payloadType, rtx_payload_type: name.rtxPayloadType, encode: name.encode, decode: name.decode });
-const f86750 = (type) => {
+const f86768 = (name) => ({ name: name.name, type: name.type, priority: 1000 * name.priority, payload_type: name.payloadType, rtx_payload_type: name.rtxPayloadType, encode: name.encode, decode: name.decode });
+const f86769 = (type) => {
   let tmp;
   const obj = { type: type.type, rid: type.rid, ssrc: type.ssrc, active: type.active, quality: type.quality, rtx_ssrc: type.rtxSsrc, max_bitrate: type.maxBitrate, max_framerate: type.maxFrameRate, max_resolution: tmp };
   tmp = undefined;
@@ -34,7 +32,7 @@ const f86750 = (type) => {
   }
   return obj;
 };
-const f86751 = (rid) => {
+const f86770 = (rid) => {
   let VIDEO;
   let tmp5;
   const type = rid.type;
@@ -61,7 +59,7 @@ function noop() {
 function convertStreamParametersFromWire(streams) {
   let mapped;
   if (streams != null) {
-    mapped = streams.map(f86751);
+    mapped = streams.map(f86770);
   }
   if (mapped == null) {
     mapped = [];
@@ -88,7 +86,7 @@ class RTCControlSocket extends TypedEventEmitter {
     new BackoffDefault(1000, 5000);
     const tmp8 = LoggerDefault;
     tmp6.logger = new tmp8("RTCControlSocket(" + DEFAULT + ")");
-    logger = tmp6.logger;
+    const logger = tmp6.logger;
     new tmp8("RTCControlSocket(" + DEFAULT + ")");
     logger.enableNativeLogger(true);
     tmp6.webSocket = null;
@@ -111,7 +109,7 @@ class RTCControlSocket extends TypedEventEmitter {
   }
   createWebSocket() {
     const self = this;
-    logger = this.logger;
+    let logger = this.logger;
     logger.info("[CONNECT] " + this.url);
     if (null !== this.webSocket) {
       let logger2 = self.logger;
@@ -119,13 +117,13 @@ class RTCControlSocket extends TypedEventEmitter {
       logger2.error("Connect called with already existing websocket");
       self.cleanupWebSocket((close) => close.close(4000));
     }
-    let obj = self(5604);
+    let obj = self(5606);
     self.connectionStartTime = obj.now();
     self.helloTimeout = setTimeout(() => {
       const obj = TimeUtils;
       self.handleClose(false, 0, "The connection timed out after " + obj.now() - self.connectionStartTime + " ms - did not receive OP_HELLO in time.");
     }, closure_13);
-    obj2 = self(16546);
+    obj2 = self(16548);
     obj3 = { location: "RTCControlSocket", supportsSfuUpdate: MediaEngineStore.supports(constants.UDP_ENDPOINT_UPDATE) };
     const webSocket = new WebSocket("" + self.url + "?v=" + obj2.getVoiceGatewayProtocolVersion(obj3));
     self.webSocket = webSocket;
@@ -139,7 +137,7 @@ class RTCControlSocket extends TypedEventEmitter {
       self.connectionState = constants.CONNECTED;
       obj2 = TimeUtils;
       const diff = obj2.now() - obj.connectionStartTime;
-      logger = obj.logger;
+      const logger = obj.logger;
       logger.info("[CONNECTED] " + self.url + " in " + diff + " ms");
       self.emit(obj3.Ping, Math.round(diff / 2));
     };
@@ -178,7 +176,7 @@ class RTCControlSocket extends TypedEventEmitter {
           const _HermesInternal2 = HermesInternal;
           logger2.info("~> " + op + ": 0x" + mapped.join(""));
         } else {
-          logger = obj2.logger;
+          const logger = obj2.logger;
           const _JSON2 = JSON;
           const _HermesInternal = HermesInternal;
           let str = ": ";
@@ -362,7 +360,7 @@ class RTCControlSocket extends TypedEventEmitter {
         const obj = { op, d: tmp };
         const json = JSON.stringify(obj);
         if (DeveloperOptionsStore.isLoggingGatewayEvents) {
-          logger = self.logger;
+          const logger = self.logger;
           const _HermesInternal = HermesInternal;
           logger.info("<~ " + json);
         }
@@ -411,6 +409,7 @@ class RTCControlSocket extends TypedEventEmitter {
     self.disconnect(false, obj2.UNRESUMABLE, "Cannot resume connection.");
   }
   doResume() {
+    let logger;
     let serverId;
     const self = this;
     let num = this.lastRecvSeqNum;
@@ -438,6 +437,7 @@ class RTCControlSocket extends TypedEventEmitter {
   }
   handleHello(d) {
     let heartbeatInterval;
+    let logger;
     let tmp4;
     let num = d.v;
     if (num == null) {
@@ -468,7 +468,7 @@ class RTCControlSocket extends TypedEventEmitter {
         tmp4 = tmp;
       }
     }
-    const tmp4Result = tmp4(5604);
+    const tmp4Result = tmp4(5606);
     const diff = tmp4Result.now() - self.connectionStartTime;
     ({ logger, heartbeatInterval } = self);
     const info = logger.info;
@@ -488,7 +488,7 @@ class RTCControlSocket extends TypedEventEmitter {
     const backoff = this.backoff;
     backoff.succeed();
     let obj = TimeUtils;
-    logger = this.logger;
+    const logger = this.logger;
     logger.info("[READY] took " + obj.now() - this.connectionStartTime + " ms");
     if (this.serverVersion >= 6) {
       self.send(obj.VOICE_BACKEND_VERSION, {});
@@ -498,7 +498,7 @@ class RTCControlSocket extends TypedEventEmitter {
     let mapped;
     const emit = self.emit;
     if (streams != null) {
-      mapped = streams.map(f86751);
+      mapped = streams.map(f86770);
     }
     if (mapped == null) {
       mapped = [];
@@ -529,7 +529,7 @@ class RTCControlSocket extends TypedEventEmitter {
         if (arg1 !== obj2.SERVER_NOT_FOUND) {
           if (arg1 !== obj2.INVALID_SESSION) {
             if (self.backoff.fails > 3) {
-              logger = self.logger;
+              const logger = self.logger;
               logger.warn("[WS CLOSED] Backoff exceed. Resetting.");
               self.disconnect(flag, arg1, arg2);
             } else {
@@ -548,7 +548,7 @@ class RTCControlSocket extends TypedEventEmitter {
     return self.disconnect(flag, arg1, arg2);
   }
   disconnect(arg0, arg1, arg2) {
-    logger = this.logger;
+    const logger = this.logger;
     logger.warn("[DISCONNECT] (" + arg0.toString() + ", " + arg1 + ", " + arg2 + ")");
     this.cleanupWebSocket();
     this.cleanupState();
@@ -556,7 +556,7 @@ class RTCControlSocket extends TypedEventEmitter {
     this.emit(obj3.Disconnect, arg0, arg1, arg2);
   }
   reconnect(arg0, arg1, arg2) {
-    logger = this.logger;
+    const logger = this.logger;
     logger.info("[RECONNECT] wasClean=" + arg0.toString() + " code=" + arg1 + " reason=" + arg2);
     this.cleanupWebSocket((close) => close.close(4000));
     this.connectionState = constants3.RECONNECTING;
@@ -601,7 +601,7 @@ class RTCControlSocket extends TypedEventEmitter {
     return tmp4;
   }
   disconnectForInvalidDaveMessage(arg0) {
-    logger = this.logger;
+    const logger = this.logger;
     logger.error("[DAVE] Invalid message: " + arg0 + ".");
     this.cleanupWebSocket((close) => close.close(constants.DAVE_INVALID_MESSAGE));
     this.disconnect(false, obj2.DAVE_INVALID_MESSAGE, "Invalid DAVE message.");
@@ -616,7 +616,7 @@ class RTCControlSocket extends TypedEventEmitter {
   }
   handleHeartbeatAck(d) {
     const self = this;
-    logger = this.logger;
+    const logger = this.logger;
     logger.info("Heartbeat ACK received");
     let t = d;
     if (this.serverVersion >= 8) {
@@ -639,6 +639,7 @@ class RTCControlSocket extends TypedEventEmitter {
   }
   handleHeartbeatTimeout() {
     let backoff;
+    let logger;
     const self = this;
     this.cleanupWebSocket((close) => close.close(4000));
     ({ backoff, logger } = this);
@@ -648,7 +649,7 @@ class RTCControlSocket extends TypedEventEmitter {
   startHeartbeater() {
     const self = this;
     _modDef38(null != this.heartbeatInterval, "RTCControlSocket: Heartbeat interval should never null here.");
-    logger = this.logger;
+    const logger = this.logger;
     logger.info("Starting heartbeat with interval: " + this.heartbeatInterval);
     if (null !== this.heartbeater) {
       const _clearInterval = clearInterval;
@@ -681,7 +682,7 @@ class RTCControlSocket extends TypedEventEmitter {
       obj3 = TimeUtils;
       send2(HEARTBEAT2, obj2);
     } else {
-      logger = self.logger;
+      const logger = self.logger;
       logger.info("Sending heartbeat");
       const send = self.send;
       const HEARTBEAT = obj.HEARTBEAT;
@@ -706,7 +707,7 @@ class RTCControlSocket extends TypedEventEmitter {
     let flag;
     const self = this;
     if (this.connectionState !== constants3.DISCONNECTED) {
-      logger = self.logger;
+      const logger = self.logger;
       logger.error("Cannot start a new connection, connection state is not disconnected");
       flag = false;
     } else {
@@ -742,7 +743,7 @@ class RTCControlSocket extends TypedEventEmitter {
     const send = this.send;
     const IDENTIFY = obj.IDENTIFY;
     if (streamParameters != null) {
-      mapped = streamParameters.map(f86750);
+      mapped = streamParameters.map(f86769);
     }
     send(IDENTIFY, obj);
   }
@@ -781,7 +782,7 @@ class RTCControlSocket extends TypedEventEmitter {
     } else if (flag) {
       return self.resetBackoff(str);
     } else {
-      logger = self.logger;
+      const logger = self.logger;
       let str2 = "";
       const info = logger.info;
       if ("" !== str) {
@@ -799,7 +800,7 @@ class RTCControlSocket extends TypedEventEmitter {
     const self = this;
     let flag = this.backoff.fails > 0 && null == self.webSocket;
     if (flag) {
-      logger = self.logger;
+      const logger = self.logger;
       let str2 = "";
       const info = logger.info;
       if ("" !== str) {
@@ -814,7 +815,7 @@ class RTCControlSocket extends TypedEventEmitter {
     return flag;
   }
   close() {
-    logger = this.logger;
+    const logger = this.logger;
     logger.info("CLOSE");
     this.cleanupWebSocket((close) => close.close(4000));
     this.cleanupState();
@@ -835,7 +836,7 @@ class RTCControlSocket extends TypedEventEmitter {
         if (null != sdp.sdp) {
           if ("" !== sdp.sdp) {
             sdp = sdp.sdp;
-            obj3 = { codecs: codecs.map(f86749), rtc_connection_id: rTCConnectionId };
+            obj3 = { codecs: codecs.map(f86768), rtc_connection_id: rTCConnectionId };
             const merged = Object.assign(sdp);
             codecs = sdp.codecs;
             tmp = obj3;
@@ -857,7 +858,7 @@ class RTCControlSocket extends TypedEventEmitter {
       if (BooleanResult) {
         const obj4 = { address: null, port: null, mode: null };
         ({ address: obj2.address, port: obj2.port, mode: obj2.mode } = sdp);
-        const obj5 = { codecs: codecs1.map(f86749), rtc_connection_id: rTCConnectionId, experiments: _selectedExperiments };
+        const obj5 = { codecs: codecs1.map(f86768), rtc_connection_id: rTCConnectionId, experiments: _selectedExperiments };
         const merged1 = Object.assign(sdp);
         codecs1 = sdp.codecs;
         tmp = obj5;
@@ -871,7 +872,7 @@ class RTCControlSocket extends TypedEventEmitter {
     send(SELECT_PROTOCOL, obj9);
   }
   updateSession(codecs) {
-    const obj = { codecs: codecs.map(f86749) };
+    const obj = { codecs: codecs.map(f86768) };
     codecs = codecs.codecs;
     const send = this.send;
     const SESSION_UPDATE = obj.SESSION_UPDATE;
@@ -902,7 +903,7 @@ class RTCControlSocket extends TypedEventEmitter {
     const send = this.send;
     const VIDEO = obj.VIDEO;
     if (arr != null) {
-      mapped = arr.map(f86750);
+      mapped = arr.map(f86769);
     }
     send(VIDEO, obj);
   }
@@ -917,7 +918,7 @@ class RTCControlSocket extends TypedEventEmitter {
     this.send(obj.DAVE_PROTOCOL_READY_FOR_TRANSITION, obj);
   }
   sendMLSKeyPackage(arg0) {
-    logger = this.logger;
+    const logger = this.logger;
     logger.info("Sending MLS key package");
     const sendBinary = this.sendBinary;
     const MLS_KEY_PACKAGE = obj.MLS_KEY_PACKAGE;
@@ -925,7 +926,7 @@ class RTCControlSocket extends TypedEventEmitter {
     sendBinary(MLS_KEY_PACKAGE, uint8Array);
   }
   sendMLSCommitWelcome(byteLength) {
-    logger = this.logger;
+    const logger = this.logger;
     logger.info("Sending MLS commit + welcome message");
     const sendBinary = this.sendBinary;
     const MLS_COMMIT_WELCOME = obj.MLS_COMMIT_WELCOME;
@@ -937,13 +938,13 @@ class RTCControlSocket extends TypedEventEmitter {
     this.send(obj.MLS_INVALID_COMMIT_WELCOME, obj);
   }
   disconnectForRepeatedMLSInvalidMessages(arg0) {
-    logger = this.logger;
+    const logger = this.logger;
     logger.warn("[MLS] " + arg0 + " consecutive invalid commit/welcome messages.");
     this.cleanupWebSocket((close) => close.close(constants.REPEATED_MLS_INVALID_MESSAGES));
     this.disconnect(false, obj2.REPEATED_MLS_INVALID_MESSAGES, "Repeated invalid MLS commit/welcome messages.");
   }
   disconnectForRefusedDaveDowngrade(EPOCH) {
-    logger = this.logger;
+    const logger = this.logger;
     logger.warn("[DAVE] Refused protocol downgrade to version 0 at " + EPOCH + ".");
     this.cleanupWebSocket((close) => close.close(constants.DAVE_DOWNGRADE_REFUSED));
     this.disconnect(false, obj2.DAVE_DOWNGRADE_REFUSED, "Refused DAVE protocol downgrade.");

@@ -1,29 +1,29 @@
-// Module ID: 19551
-// Function ID: 19552
+// Module ID: 19553
+// Function ID: 19554
 // Name: ConjurePublishReviewDetails
-// Dependencies: [19, 17, 21, 9781, 6989, 5396, 575, 6114, 11137, 19552, 19553, 1114, 4497, 11330, 12846, 19554, 6993, 12847, 19555, 12966, 11139, 7133, 5551, 7618, 6119, 5923, 19556, 7036, 2]
+// Dependencies: [19, 17, 21, 9783, 6991, 5398, 575, 6116, 11139, 19554, 19555, 1114, 4499, 11332, 12848, 19556, 6995, 12849, 19557, 12968, 11141, 7135, 5553, 7620, 6121, 5925, 19558, 7038, 2]
 // Exports: default
 
-// Module 19551 (ConjurePublishReviewDetails)
+// Module 19553 (ConjurePublishReviewDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import VoiceNormalIcon from "VoiceNormalIcon" /* 6989 */;
-import AppsLockIcon2 from "AppsLockIcon" /* 6993 */;
-import ScreenIcon from "ScreenIcon" /* 9781 */;
-import ConjureManagedCopyStatusDefault from "ConjureManagedCopyStatus" /* 11137 */;
-import ShieldIcon from "ShieldIcon" /* 11330 */;
-import conjurePublishReview from "conjurePublishReview" /* 12846 */;
-import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12847 */;
-import ConjureAddToServerProfileDefault from "ConjureAddToServerProfile" /* 19552 */;
-import ConjureAddToServerIncludesDefault from "ConjureAddToServerIncludes" /* 19553 */;
-import ConjurePublishRemixRowDefault from "ConjurePublishRemixRow" /* 19554 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19555 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import VoiceNormalIcon from "VoiceNormalIcon" /* 6991 */;
+import AppsLockIcon2 from "AppsLockIcon" /* 6995 */;
+import ScreenIcon from "ScreenIcon" /* 9783 */;
+import ConjureManagedCopyStatusDefault from "ConjureManagedCopyStatus" /* 11139 */;
+import ShieldIcon from "ShieldIcon" /* 11332 */;
+import conjurePublishReview from "conjurePublishReview" /* 12848 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12849 */;
+import ConjureAddToServerProfileDefault from "ConjureAddToServerProfile" /* 19554 */;
+import ConjureAddToServerIncludesDefault from "ConjureAddToServerIncludes" /* 19555 */;
+import ConjurePublishRemixRowDefault from "ConjurePublishRemixRow" /* 19556 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19557 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -34,7 +34,7 @@ let obj4;
 let obj5;
 let size;
 let tmp7;
-const Badge_Badge = tmp7(7036);
+const Badge_Badge = tmp7(7038);
 function PublishFields(review) {
   let appChannelsPrivate;
   let identity;
@@ -277,7 +277,7 @@ export default function ConjurePublishReviewDetails(onDescriptionSelectionChange
   const obj6 = { children: items };
   items[1] = tmp8Result;
   const obj7 = {
-    title: intl.string(_modDef4497.BQlj3j),
+    title: intl.string(_modDef4499.BQlj3j),
     rows: botPermissions.map((label) => {
       obj = { icon: ShieldIcon.ShieldIcon, label };
       return closure_1_4(ContentRow, obj, label);
@@ -287,7 +287,7 @@ export default function ConjurePublishReviewDetails(onDescriptionSelectionChange
   botPermissions = review.botPermissions;
   items[2] = tmp11(RowSection, obj7);
   const obj8 = {
-    title: intl2.string(_modDef4497.LnqeFd),
+    title: intl2.string(_modDef4499.LnqeFd),
     rows: devicePermissions.map((item) => {
       let intl;
       obj = { icon: closure_1_7[item], label: intl.string(conjurePublishReview.CONJURE_REVIEW_PERMISSION_LABELS[item]) };

@@ -1,20 +1,20 @@
-// Module ID: 19579
-// Function ID: 19580
+// Module ID: 19581
+// Function ID: 19582
 // Name: ConjureEditorReplyPreview
-// Dependencies: [32, 19, 7975, 21, 5396, 575, 19580, 5403, 1662, 7022, 1114, 4497, 5923, 504, 2]
+// Dependencies: [32, 19, 7977, 21, 5398, 575, 19582, 5405, 1662, 7024, 1114, 4499, 5925, 504, 2]
 // Exports: default
 
-// Module 19579 (ConjureEditorReplyPreview)
+// Module 19581 (ConjureEditorReplyPreview)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import shared from "shared" /* 5403 */;
-import conjureMentions from "conjureMentions" /* 19580 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import shared from "shared" /* 5405 */;
+import conjureMentions from "conjureMentions" /* 19582 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7975 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import ConjureChatStore from "ConjureChatStore" /* 7977 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -26,7 +26,7 @@ function ReplyBubble(summary) {
   summary = summary.summary;
   const onOpenChat = summary.onOpenChat;
   const tmp = closure_7();
-  let obj = summary(19580);
+  let obj = summary(19582);
   const items = [summary.text];
   const conjureMentionNames = obj.useConjureMentionNames(summary.text);
   const effect = react.useEffect(() => {
@@ -36,8 +36,8 @@ function ReplyBubble(summary) {
     announce(obj.withConjureMentionNames(summary.text), "polite");
   }, items);
   const View = _modDef1662.View;
-  ({ variant: "surface-highest", border: "subtle", radius: 12, padding: "none", style: tmp.card, onPress: onOpenChat, accessibilityHint: intl.string(_modDef4497.Xgqbtc), children: null });
-  const Card = summary(7022).Card;
+  ({ variant: "surface-highest", border: "subtle", radius: 12, padding: "none", style: tmp.card, onPress: onOpenChat, accessibilityHint: intl.string(_modDef4499.Xgqbtc), children: null });
+  const Card = summary(7024).Card;
   intl = summary(1114).intl;
   return <View entering={summary(1662).FadeIn} exiting={summary(1662).FadeOut} style={tmp.bubble}>{null}</View>;
 }

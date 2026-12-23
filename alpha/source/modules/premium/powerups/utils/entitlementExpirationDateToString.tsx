@@ -1,10 +1,10 @@
-// Module ID: 13959
-// Function ID: 13960
+// Module ID: 13961
+// Function ID: 13962
 // Name: entitlementExpirationDateToString
 // Dependencies: [2199, 2]
 // Exports: default
 
-// Module 13959 (entitlementExpirationDateToString)
+// Module 13961 (entitlementExpirationDateToString)
 import LocaleStore from "LocaleStore" /* 2199 */;
 import size from "module_2" /* 2 */;
 

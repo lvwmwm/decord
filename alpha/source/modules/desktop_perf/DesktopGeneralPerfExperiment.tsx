@@ -1,10 +1,10 @@
-// Module ID: 5717
-// Function ID: 5718
+// Module ID: 5719
+// Function ID: 5720
 // Name: DesktopGeneralPerfExperiment
 // Dependencies: [1456, 1383, 2]
 // Exports: getDesktopGeneralPerfExperimentConfig, getIsQuestRingVisibleStepsEnabled
 
-// Module 5717 (DesktopGeneralPerfExperiment)
+// Module 5719 (DesktopGeneralPerfExperiment)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;

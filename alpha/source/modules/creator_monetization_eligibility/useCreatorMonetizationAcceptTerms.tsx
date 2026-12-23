@@ -1,15 +1,15 @@
-// Module ID: 21218
-// Function ID: 21219
+// Module ID: 21221
+// Function ID: 21222
 // Name: useCreatorMonetizationAcceptTerms
-// Dependencies: [5, 32, 19, 5266, 5260, 1392, 504, 7915, 21219, 6077, 2]
+// Dependencies: [5, 32, 19, 5268, 5262, 1392, 504, 7917, 21222, 6079, 2]
 // Exports: default
 
-// Module 21218 (useCreatorMonetizationAcceptTerms)
-import GuildRecord from "GuildRecord" /* 5266 */;
+// Module 21221 (useCreatorMonetizationAcceptTerms)
+import GuildRecord from "GuildRecord" /* 5268 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 

@@ -1,14 +1,14 @@
-// Module ID: 13083
-// Function ID: 13084
+// Module ID: 13085
+// Function ID: 13086
 // Name: EnvelopeSpotIllustration
-// Dependencies: [19, 21, 13084, 13085, 13086, 7120, 6119, 2]
+// Dependencies: [19, 21, 13086, 13087, 13088, 7122, 6121, 2]
 
-// Module 13083 (EnvelopeSpotIllustration)
+// Module 13085 (EnvelopeSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7120 */;
-import _modDef13084 from "module_13084" /* 13084 */;
-import _modDef13085 from "module_13085" /* 13085 */;
+import react_native from "react-native" /* 7122 */;
 import _modDef13086 from "module_13086" /* 13086 */;
+import _modDef13087 from "module_13087" /* 13087 */;
+import _modDef13088 from "module_13088" /* 13088 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class EnvelopeSpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef13084 };
+let obj2 = { uri: _modDef13086 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef13085 };
+let obj3 = { uri: _modDef13087 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef13086 };
+obj[3] = { uri: _modDef13088 };
 EnvelopeSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
-({ uri: _modDef13086 });
+({ uri: _modDef13088 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/EnvelopeSpotIllustration.native.tsx");
 

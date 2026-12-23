@@ -1,13 +1,13 @@
-// Module ID: 12553
-// Function ID: 12554
+// Module ID: 12555
+// Function ID: 12556
 // Name: isMessagePinnable
-// Dependencies: [5328, 1071, 6790, 7943, 2]
+// Dependencies: [5330, 1071, 6792, 7945, 2]
 // Exports: default
 
-// Module 12553 (isMessagePinnable)
-import isSystemMessageDefault from "isSystemMessage" /* 6790 */;
-import ThreadHooks from "ThreadHooks" /* 7943 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
+// Module 12555 (isMessagePinnable)
+import isSystemMessageDefault from "isSystemMessage" /* 6792 */;
+import ThreadHooks from "ThreadHooks" /* 7945 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 17478
-// Function ID: 17479
+// Module ID: 17480
+// Function ID: 17481
 // Name: ClipsSetting
-// Dependencies: [1071, 12305, 1114, 17479, 17481, 2]
+// Dependencies: [1071, 12307, 1114, 17481, 17483, 2]
 
-// Module 17478 (ClipsSetting)
+// Module 17480 (ClipsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import ClipsIcon from "ClipsIcon" /* 17479 */;
-import SettingBuilders from "SettingBuilders" /* 12305 */;
+import ClipsIcon from "ClipsIcon" /* 17481 */;
+import SettingBuilders from "SettingBuilders" /* 12307 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

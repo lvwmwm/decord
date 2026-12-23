@@ -1,24 +1,24 @@
-// Module ID: 15521
-// Function ID: 15522
+// Module ID: 15523
+// Function ID: 15524
 // Name: ApplicationEducation
-// Dependencies: [19, 17, 1071, 21, 5396, 575, 8077, 6040, 1114, 6117, 15522, 8096, 10943, 5923, 15524, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 8079, 6042, 1114, 6119, 15524, 8098, 10945, 5925, 15526, 2]
 // Exports: default
 
-// Module 15521 (ApplicationEducation)
+// Module 15523 (ApplicationEducation)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 6040 */;
-import FriendsIcon from "FriendsIcon" /* 6117 */;
-import useIsSocialLayerParentApplicationDefault from "useIsSocialLayerParentApplication" /* 8077 */;
-import GameControllerIcon from "GameControllerIcon" /* 8096 */;
-import SettingsIcon from "SettingsIcon" /* 10943 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 15522 */;
-import AuthorizeFormSeparator from "AuthorizeFormSeparator" /* 15524 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 6042 */;
+import FriendsIcon from "FriendsIcon" /* 6119 */;
+import useIsSocialLayerParentApplicationDefault from "useIsSocialLayerParentApplication" /* 8079 */;
+import GameControllerIcon from "GameControllerIcon" /* 8098 */;
+import SettingsIcon from "SettingsIcon" /* 10945 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 15524 */;
+import AuthorizeFormSeparator from "AuthorizeFormSeparator" /* 15526 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -171,7 +171,7 @@ export default function ApplicationEducation(arg0) {
       tmp26 = null;
       if (arr2.length > 0) {
         const obj15 = { variant: "body-sm/normal", color: "text-default", children: arr2 };
-        tmp26 = hasOwnProperty(tmp4(5923).Text, obj15);
+        tmp26 = hasOwnProperty(tmp4(5925).Text, obj15);
       }
     }
     const obj16 = { children: items2 };

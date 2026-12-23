@@ -1,0 +1,10 @@
+// Module ID: 18810
+// Function ID: 18811
+// Name: AssetRegistry
+// Dependencies: [1120]
+
+// Module 18810 (AssetRegistry)
+import AssetRegistry from "AssetRegistry" /* 1120 */;
+
+
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/main_tabs_v2/native/images", width: 64, height: 64, scales: [1], hash: "952b2e08f295fc136349f90aab3a31be", name: "game-empty-state", type: "png" });

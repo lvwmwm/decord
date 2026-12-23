@@ -1,10 +1,10 @@
-// Module ID: 5237
-// Function ID: 5238
+// Module ID: 5239
+// Function ID: 5240
 // Name: ShopMarketingFatigueExperiment
 // Dependencies: [1456, 2]
 // Exports: getShopMarketingEnforcesFatigue
 
-// Module 5237 (ShopMarketingFatigueExperiment)
+// Module 5239 (ShopMarketingFatigueExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

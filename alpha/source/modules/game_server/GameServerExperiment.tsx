@@ -1,11 +1,11 @@
-// Module ID: 7940
-// Function ID: 7941
+// Module ID: 7942
+// Function ID: 7943
 // Name: GameServerExperiment
-// Dependencies: [5819, 2]
+// Dependencies: [5821, 2]
 // Exports: getGameServerEnabled, useGameServerEnabled
 
-// Module 7940 (GameServerExperiment)
-import createExperiment from "module_5819" /* 5819 */;
+// Module 7942 (GameServerExperiment)
+import createExperiment from "module_5821" /* 5821 */;
 import size from "module_2" /* 2 */;
 
 let items;

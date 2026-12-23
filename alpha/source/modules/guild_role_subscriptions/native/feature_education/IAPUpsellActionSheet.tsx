@@ -1,16 +1,16 @@
-// Module ID: 18983
-// Function ID: 18984
+// Module ID: 18985
+// Function ID: 18986
 // Name: IAPUpsellActionSheet
-// Dependencies: [19, 1071, 5254, 5243, 21, 18984, 18985, 1114, 1100, 2]
+// Dependencies: [19, 1071, 5256, 5245, 21, 18986, 18987, 1114, 1100, 2]
 // Exports: default
 
-// Module 18983 (IAPUpsellActionSheet)
+// Module 18985 (IAPUpsellActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import router_utils from "router_utils" /* 1100 */;
 import intl4 from "intl" /* 1114 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
-import ChannelConstants from "ChannelConstants" /* 5254 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
+import ChannelConstants from "ChannelConstants" /* 5256 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -23,11 +23,11 @@ const result = size.fileFinishedImporting("modules/guild_role_subscriptions/nati
 export default function IAPUpsellActionSheet(arg0) {
   let markAsDismissed;
   ({ guildId: require, markAsDismissed } = arg0);
-  markAsDismissed(18984);
+  markAsDismissed(18986);
   const intl = intl4.intl;
   const intl2 = intl4.intl;
   const intl3 = intl4.intl;
-  return <tmp imageSource={markAsDismissed(18985)} header={intl.string(intl4.t.rBw4cE)} body={intl2.string(intl4.t.mKHibc)} cta={intl3.string(intl4.t.RzWDqY)} onCTAPress={function handleCTAPress() {
+  return <tmp imageSource={markAsDismissed(18987)} header={intl.string(intl4.t.rBw4cE)} body={intl2.string(intl4.t.mKHibc)} cta={intl3.string(intl4.t.RzWDqY)} onCTAPress={function handleCTAPress() {
     const obj = router_utils;
     obj.transitionTo(Routes.CHANNEL(require, StaticChannelRoute.ROLE_SUBSCRIPTIONS));
     markAsDismissed(ContentDismissActionType.UNKNOWN);

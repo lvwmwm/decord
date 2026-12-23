@@ -1,12 +1,12 @@
-// Module ID: 8801
-// Function ID: 8802
+// Module ID: 8803
+// Function ID: 8804
 // Name: usePlayStoreOfferIds
-// Dependencies: [6202, 563, 2]
+// Dependencies: [6204, 563, 2]
 // Exports: usePlayStoreOfferIds
 
-// Module 8801 (usePlayStoreOfferIds)
+// Module 8803 (usePlayStoreOfferIds)
 import useStateFromStores from "useStateFromStores" /* 563 */;
-import IAPStore from "IAPStore" /* 6202 */;
+import IAPStore from "IAPStore" /* 6204 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/native/hooks/usePlayStoreOfferIds.android.tsx");

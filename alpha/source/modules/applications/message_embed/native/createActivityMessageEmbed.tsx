@@ -1,15 +1,15 @@
-// Module ID: 15318
-// Function ID: 15319
+// Module ID: 15320
+// Function ID: 15321
 // Name: createActivityMessageEmbed
-// Dependencies: [13423, 15319, 2]
+// Dependencies: [13425, 15321, 2]
 // Exports: createActivityMessageEmbed
 
-// Module 15318 (createActivityMessageEmbed)
-import createAppMessageEmbed from "createAppMessageEmbed" /* 13423 */;
+// Module 15320 (createActivityMessageEmbed)
+import createAppMessageEmbed from "createAppMessageEmbed" /* 13425 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const CustomActivityLinkUtils = tmp(15319);
+const CustomActivityLinkUtils = tmp(15321);
 const result = size.fileFinishedImporting("modules/applications/message_embed/native/createActivityMessageEmbed.tsx");
 
 export function createActivityMessageEmbed(app) {

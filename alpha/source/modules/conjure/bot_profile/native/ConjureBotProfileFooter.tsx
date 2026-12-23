@@ -1,20 +1,20 @@
-// Module ID: 16199
-// Function ID: 16200
+// Module ID: 16201
+// Function ID: 16202
 // Name: ConjureBotProfileFooter
-// Dependencies: [32, 19, 17, 21, 5396, 575, 5961, 5832, 1637, 5429, 8981, 15214, 5944, 16200, 5937, 1114, 11322, 4497, 12867, 16202, 12871, 9359, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 5963, 5834, 1637, 5431, 8983, 15216, 5946, 16202, 5939, 1114, 11324, 4499, 12869, 16204, 12873, 9361, 2]
 // Exports: default
 
-// Module 16199 (ConjureBotProfileFooter)
+// Module 16201 (ConjureBotProfileFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5961 */;
-import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11322 */;
-import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12867 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5963 */;
+import openConjureProjectInBuilderDefault from "openConjureProjectInBuilder" /* 11324 */;
+import openConjureSharedProjectRemixSheetDefault from "openConjureSharedProjectRemixSheet" /* 12869 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

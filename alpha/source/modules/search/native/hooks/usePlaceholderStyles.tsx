@@ -1,17 +1,17 @@
-// Module ID: 19941
-// Function ID: 19942
+// Module ID: 19943
+// Function ID: 19944
 // Name: usePlaceholderStyles
-// Dependencies: [5397, 9302, 1503, 504, 1662, 5949, 1189, 2]
+// Dependencies: [5399, 9304, 1503, 504, 1662, 5951, 1189, 2]
 // Exports: useFullscreenPlaceholderCount, usePlaceholderAnimatedStyle
 
-// Module 19941 (usePlaceholderStyles)
+// Module 19943 (usePlaceholderStyles)
 import get_initialized from "get initialized" /* 504 */;
 import native from "native" /* 1189 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5949 */;
-import SearchConstants from "SearchConstants" /* 9302 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import timing_timing from "timing/timing" /* 5951 */;
+import SearchConstants from "SearchConstants" /* 9304 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import size from "module_2" /* 2 */;
 
 let closure_4 = SearchConstants.FADE_LAYOUT_ANIMATION_DURATION;

@@ -1,14 +1,14 @@
-// Module ID: 14896
-// Function ID: 14897
+// Module ID: 14898
+// Function ID: 14899
 // Name: useGameConsoleAccounts
-// Dependencies: [7639, 1071, 504, 1258, 2]
+// Dependencies: [7641, 1071, 504, 1258, 2]
 // Exports: default
 
-// Module 14896 (useGameConsoleAccounts)
+// Module 14898 (useGameConsoleAccounts)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7639 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
 import size from "module_2" /* 2 */;
 
 const PlatformTypes = Constants.PlatformTypes;

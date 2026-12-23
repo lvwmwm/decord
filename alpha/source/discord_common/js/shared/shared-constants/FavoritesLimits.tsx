@@ -1,9 +1,9 @@
-// Module ID: 10998
-// Function ID: 10999
+// Module ID: 11000
+// Function ID: 11001
 // Name: FavoritesLimits
 // Dependencies: [2]
 
-// Module 10998 (FavoritesLimits)
+// Module 11000 (FavoritesLimits)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/FavoritesLimits.tsx");

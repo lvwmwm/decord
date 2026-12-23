@@ -1,9 +1,9 @@
-// Module ID: 5232
-// Function ID: 5233
+// Module ID: 5234
+// Function ID: 5235
 // Name: dismissible_content
 // Dependencies: [2]
 
-// Module 5232 (dismissible_content)
+// Module 5234 (dismissible_content)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/protos/discord_protos/discord_users/v1/dismissible_content.tsx");

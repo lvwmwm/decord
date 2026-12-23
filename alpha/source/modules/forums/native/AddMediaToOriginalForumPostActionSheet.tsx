@@ -1,26 +1,26 @@
-// Module ID: 12926
-// Function ID: 12927
+// Module ID: 12928
+// Function ID: 12929
 // Name: AddMediaToOriginalForumPostActionSheet
-// Dependencies: [32, 5, 19, 17, 5248, 8447, 5260, 6331, 1071, 21, 5396, 575, 11507, 6740, 6769, 5832, 10183, 10179, 11, 6734, 10182, 8444, 1289, 12927, 6226, 8849, 5831, 1114, 504, 7832, 8446, 6744, 7816, 12928, 5923, 5938, 2]
+// Dependencies: [32, 5, 19, 17, 5250, 8449, 5262, 6333, 1071, 21, 5398, 575, 11509, 6742, 6771, 5834, 10185, 10181, 11, 6736, 10184, 8446, 1289, 12929, 6228, 8851, 5833, 1114, 504, 7834, 8448, 6746, 7818, 12930, 5925, 5940, 2]
 // Exports: default
 
-// Module 12926 (AddMediaToOriginalForumPostActionSheet)
+// Module 12928 (AddMediaToOriginalForumPostActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6744 */;
-import Tracking from "Tracking" /* 8446 */;
-import DraftStore from "DraftStore" /* 8447 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6746 */;
+import Tracking from "Tracking" /* 8448 */;
+import DraftStore from "DraftStore" /* 8449 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import MessageStore from "MessageStore" /* 6331 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import MessageStore from "MessageStore" /* 6333 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9, closure_6;

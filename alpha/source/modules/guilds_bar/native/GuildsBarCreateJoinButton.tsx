@@ -1,22 +1,22 @@
-// Module ID: 19140
-// Function ID: 19141
+// Module ID: 19142
+// Function ID: 19143
 // Name: GuildsBarCreateJoinButton
-// Dependencies: [5, 19, 17, 5765, 1071, 1394, 21, 5396, 11641, 2128, 14149, 7888, 10188, 7859, 19083, 504, 19098, 15703, 1114, 19141, 12424, 575, 2]
+// Dependencies: [5, 19, 17, 5767, 1071, 1394, 21, 5398, 11643, 2128, 14151, 7890, 10190, 7861, 19085, 504, 19100, 15705, 1114, 19143, 12426, 575, 2]
 
-// Module 19140 (GuildsBarCreateJoinButton)
+// Module 19142 (GuildsBarCreateJoinButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
-import CirclePlusIcon2 from "CirclePlusIcon" /* 12424 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19083 */;
+import CirclePlusIcon2 from "CirclePlusIcon" /* 12426 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19085 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

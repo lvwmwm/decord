@@ -1,15 +1,15 @@
-// Module ID: 7907
-// Function ID: 7908
+// Module ID: 7909
+// Function ID: 7910
 // Name: CreatorMonetizationRestrictionsHooks
-// Dependencies: [19, 5322, 5260, 1071, 7908, 7909, 504, 5321, 2]
+// Dependencies: [19, 5324, 5262, 1071, 7910, 7911, 504, 5323, 2]
 // Exports: useIsMonetizationReapplicationDisabled, useShouldHideGuildPurchaseEntryPoints, useShouldRestrictUpdatingCreatorMonetizationSettings
 
-// Module 7907 (CreatorMonetizationRestrictionsHooks)
-import GuildRoleSubscriptionsStore2 from "GuildRoleSubscriptionsStore" /* 5322 */;
-import useUnmountAbortSignalDefault from "useUnmountAbortSignal" /* 7908 */;
-import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7909 */;
+// Module 7909 (CreatorMonetizationRestrictionsHooks)
+import GuildRoleSubscriptionsStore2 from "GuildRoleSubscriptionsStore" /* 5324 */;
+import useUnmountAbortSignalDefault from "useUnmountAbortSignal" /* 7910 */;
+import GuildRoleSubscriptionsActionCreatorsAll from "GuildRoleSubscriptionsActionCreators" /* 7911 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -242,6 +242,6 @@ export function useIsMonetizationReapplicationDisabled(id2) {
     }
     return getMonetizationRestrictionsFetchState(tmp2) === constants.FETCHING;
   });
-  tmpResult4 = tmp(5321);
+  tmpResult4 = tmp(5323);
   return obj2;
 }

@@ -1,17 +1,17 @@
-// Module ID: 17001
-// Function ID: 17002
+// Module ID: 17003
+// Function ID: 17004
 // Name: useOpenChangeBannerActionSheet
-// Dependencies: [19, 5832, 17002, 2128, 10635, 8900, 17008, 17008, 2]
+// Dependencies: [19, 5834, 17004, 2128, 10637, 8902, 17010, 17010, 2]
 // Exports: default
 
-// Module 17001 (useOpenChangeBannerActionSheet)
+// Module 17003 (useOpenChangeBannerActionSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
-const UserProfileActionCreators = tmp3(10635);
+const UserProfileActionCreators = tmp3(10637);
 const result = size.fileFinishedImporting("modules/user_profile/hooks/native/useOpenChangeBannerActionSheet.tsx");
 
 export default function useOpenChangeBannerActionSheet(user) {
@@ -53,7 +53,7 @@ export default function useOpenChangeBannerActionSheet(user) {
       }
     };
     items = analyticsLocations;
-    const tmp4 = asyncRequire(17002, dependencyMap.paths);
+    const tmp4 = asyncRequire(17004, dependencyMap.paths);
     if (analyticsLocations == null) {
       items = [];
     }

@@ -1,19 +1,19 @@
-// Module ID: 7877
-// Function ID: 7878
+// Module ID: 7879
+// Function ID: 7880
 // Name: TableSwitchRow
-// Dependencies: [32, 19, 17, 21, 5396, 1383, 7020, 5923, 7038, 7878, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 1383, 7022, 5925, 7040, 7880, 2]
 // Exports: TableSwitchRow
 
-// Module 7877 (TableSwitchRow)
+// Module 7879 (TableSwitchRow)
 import react_native from "react-native" /* 17 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import TableRow2 from "TableRow" /* 7020 */;
-import TableRowBadge from "TableRowBadge" /* 7038 */;
-import FormSwitch from "FormSwitch" /* 7878 */;
+import TableRow2 from "TableRow" /* 7022 */;
+import TableRowBadge from "TableRowBadge" /* 7040 */;
+import FormSwitch from "FormSwitch" /* 7880 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -88,7 +88,7 @@ export function TableSwitchRow(value) {
     const tmp15 = View;
     if (!obj2.isValidElement(label)) {
       let str = "mobile-text-heading-primary";
-      const Text = tmp3(5923).Text;
+      const Text = tmp3(5925).Text;
       if ("danger" === variant) {
         str = "text-feedback-critical";
       }

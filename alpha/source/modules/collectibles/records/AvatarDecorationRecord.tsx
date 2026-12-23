@@ -1,10 +1,10 @@
-// Module ID: 8525
-// Function ID: 8526
+// Module ID: 8527
+// Function ID: 8528
 // Name: AvatarDecorationRecord
 // Dependencies: [2120, 2121, 2]
 // Exports: isAvatarDecorationRecord
 
-// Module 8525 (AvatarDecorationRecord)
+// Module 8527 (AvatarDecorationRecord)
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import BaseCollectiblesItemRecord from "BaseCollectiblesItemRecord" /* 2120 */;
 import size from "module_2" /* 2 */;

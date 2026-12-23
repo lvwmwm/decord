@@ -1,11 +1,11 @@
-// Module ID: 15516
-// Function ID: 15517
+// Module ID: 15518
+// Function ID: 15519
 // Name: isTrustedConjureProjectLink
-// Dependencies: [6046, 2]
+// Dependencies: [6048, 2]
 // Exports: default
 
-// Module 15516 (isTrustedConjureProjectLink)
-import conjureProjectLink from "conjureProjectLink" /* 6046 */;
+// Module 15518 (isTrustedConjureProjectLink)
+import conjureProjectLink from "conjureProjectLink" /* 6048 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/masked_link/isTrustedConjureProjectLink.tsx");

@@ -1,12 +1,12 @@
-// Module ID: 8919
-// Function ID: 8920
+// Module ID: 8921
+// Function ID: 8922
 // Name: EditCollectiblesActionCreators
-// Dependencies: [1071, 8439, 2]
+// Dependencies: [1071, 8441, 2]
 // Exports: navigateToNitroManagement
 
-// Module 8919 (EditCollectiblesActionCreators)
+// Module 8921 (EditCollectiblesActionCreators)
 import Constants from "Constants" /* 1071 */;
-import openUserSettings from "openUserSettings" /* 8439 */;
+import openUserSettings from "openUserSettings" /* 8441 */;
 import size from "module_2" /* 2 */;
 
 const UserSettingsSections = Constants.UserSettingsSections;

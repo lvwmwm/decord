@@ -1,14 +1,14 @@
-// Module ID: 17476
-// Function ID: 17477
+// Module ID: 17478
+// Function ID: 17479
 // Name: VrHeadsetIcon
-// Dependencies: [19, 21, 575, 6118, 14969, 2]
+// Dependencies: [19, 21, 575, 6120, 14971, 2]
 // Exports: VrHeadsetIcon
 
-// Module 17476 (VrHeadsetIcon)
+// Module 17478 (VrHeadsetIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6118 */;
-import AssetRegistry from "AssetRegistry" /* 14969 */;
+import BaseIconImage2 from "BaseIconImage" /* 6120 */;
+import AssetRegistry from "AssetRegistry" /* 14971 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

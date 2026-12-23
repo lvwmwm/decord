@@ -1,14 +1,14 @@
-// Module ID: 20144
-// Function ID: 20145
+// Module ID: 20146
+// Function ID: 20147
 // Name: GridSquareIcon
-// Dependencies: [19, 21, 575, 6118, 18433, 2]
+// Dependencies: [19, 21, 575, 6120, 18435, 2]
 // Exports: GridSquareIcon
 
-// Module 20144 (GridSquareIcon)
+// Module 20146 (GridSquareIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6118 */;
-import AssetRegistry from "AssetRegistry" /* 18433 */;
+import BaseIconImage2 from "BaseIconImage" /* 6120 */;
+import AssetRegistry from "AssetRegistry" /* 18435 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

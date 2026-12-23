@@ -1,10 +1,10 @@
-// Module ID: 9273
-// Function ID: 9274
+// Module ID: 9275
+// Function ID: 9276
 // Name: RestoreFirstUnreadRecoveryExperiment
 // Dependencies: [1456, 2]
 // Exports: isRestoreFirstUnreadRecoveryEnabled
 
-// Module 9273 (RestoreFirstUnreadRecoveryExperiment)
+// Module 9275 (RestoreFirstUnreadRecoveryExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

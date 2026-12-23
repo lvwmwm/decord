@@ -1,14 +1,14 @@
-// Module ID: 16181
-// Function ID: 16182
+// Module ID: 16183
+// Function ID: 16184
 // Name: PermissionSpeakStore
-// Dependencies: [5248, 5260, 510, 504, 572, 2]
+// Dependencies: [5250, 5262, 510, 504, 572, 2]
 
-// Module 16181 (PermissionSpeakStore)
+// Module 16183 (PermissionSpeakStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, channelId, suppress;

@@ -1,20 +1,20 @@
-// Module ID: 14332
-// Function ID: 14333
+// Module ID: 14334
+// Function ID: 14335
 // Name: UnifiedGiftModalSuccessScreen
-// Dependencies: [32, 19, 17, 1071, 21, 5396, 575, 14333, 5971, 14344, 2128, 8439, 5955, 6119, 5923, 1114, 5938, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 14335, 5973, 14346, 2128, 8441, 5957, 6121, 5925, 1114, 5940, 2]
 // Exports: default
 
-// Module 14332 (UnifiedGiftModalSuccessScreen)
+// Module 14334 (UnifiedGiftModalSuccessScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
-import openUserSettings from "openUserSettings" /* 8439 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import openUserSettings from "openUserSettings" /* 8441 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -59,14 +59,14 @@ export default function UnifiedGiftModalSuccessScreen(giftBadgeProgress) {
   const tmp = closure_9();
   const tmp2 = _slicedToArray(react.useState(false), 2);
   [tmp3, c2] = tmp2;
-  const tmp6 = giftBadgeProgress(14333).GIFT_STYLE_IMG[giftStyle];
+  const tmp6 = giftBadgeProgress(14335).GIFT_STYLE_IMG[giftStyle];
   const items = [giftBadgeProgress, onClose];
   const callback = react.useCallback(() => {
     onClose();
     if (null != giftBadgeProgress) {
       const obj2 = { giftBadgeProgress: tmp2 };
       const obj = ModalActionCreatorsDefault;
-      obj.pushLazy(asyncRequire(14344, dependencyMap.paths), obj2, "collectibles_shop_gift_badge_modal");
+      obj.pushLazy(asyncRequire(14346, dependencyMap.paths), obj2, "collectibles_shop_gift_badge_modal");
     }
   }, items);
   const items1 = [onClose];
@@ -79,7 +79,7 @@ export default function UnifiedGiftModalSuccessScreen(giftBadgeProgress) {
   let obj = { onClose: callback, noDefaultButtons: true, style: tmp.alertContainer, children: items4 };
   let tmp13Result = null != tmp6;
   const tmp10 = onClose;
-  const tmp11 = onClose(5955);
+  const tmp11 = onClose(5957);
   const tmp9 = closure_8;
   if (tmp13Result) {
     const items2 = [tmp.image, ];
@@ -100,7 +100,7 @@ export default function UnifiedGiftModalSuccessScreen(giftBadgeProgress) {
     };
     items3 = [tmp.art, ];
     let artLoading = !tmp3;
-    tmp10Result = tmp10(6119);
+    tmp10Result = tmp10(6121);
     if (!tmp3) {
       artLoading = tmp.artLoading;
     }
@@ -109,15 +109,15 @@ export default function UnifiedGiftModalSuccessScreen(giftBadgeProgress) {
   }
   items4 = [tmp13Result, , , ];
   const obj4 = { variant: "heading-lg/semibold", style: tmp.title, children: intl.string(giftBadgeProgress(1114).t.MqZXbv) };
-  const Text = tmp4(5923).Text;
+  const Text = tmp4(5925).Text;
   intl = tmp4(1114).intl;
   items4[1] = closure_7(Text, obj4);
   const obj5 = { variant: "body-md/medium", style: tmp.description, children: intl2.format(giftBadgeProgress(1114).t.YS2J4S, { onClick: callback1 }) };
-  const Text2 = tmp4(5923).Text;
+  const Text2 = tmp4(5925).Text;
   intl2 = tmp4(1114).intl;
   items4[2] = closure_7(Text2, obj5);
   const obj6 = { onPress: callback, text: string(cpT0Cq), textVariant: "body-md/semibold", grow: true };
-  const BaseTextButton = tmp4(5938).BaseTextButton;
+  const BaseTextButton = tmp4(5940).BaseTextButton;
   const intl3 = tmp4(1114).intl;
   string = intl3.string;
   const tmp16 = closure_7;

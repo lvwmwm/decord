@@ -1,15 +1,15 @@
-// Module ID: 11447
-// Function ID: 11448
+// Module ID: 11449
+// Function ID: 11450
 // Name: DebugUploadManager
-// Dependencies: [5, 5248, 3, 17, 6076, 5809, 11448, 7, 11449, 11451, 1369, 10023, 11452, 11453, 11454, 11455, 2]
+// Dependencies: [5, 5250, 3, 17, 6078, 5811, 11450, 7, 11451, 11453, 1369, 10025, 11454, 11455, 11456, 11457, 2]
 // Exports: uploadDebugLogFiles
 
-// Module 11447 (DebugUploadManager)
+// Module 11449 (DebugUploadManager)
 import LoggerDefault from "Logger" /* 3 */;
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import react_native from "react-native" /* 17 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 
 let appFirstVisibleTimestamp, body, message;

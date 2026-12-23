@@ -1,25 +1,25 @@
-// Module ID: 12821
-// Function ID: 12822
+// Module ID: 12823
+// Function ID: 12824
 // Name: useConjureSharedProjectFrame
-// Dependencies: [5248, 5260, 5328, 5338, 1392, 7995, 12822, 11035, 5488, 504, 6020, 1114, 4497, 2]
+// Dependencies: [5250, 5262, 5330, 5340, 1392, 7997, 12824, 11037, 5490, 504, 6022, 1114, 4499, 2]
 // Exports: default, openConjureSharedProjectFrame, useSharedFrameDestination, useSharedFrameDestinationLabel
 
-// Module 12821 (useConjureSharedProjectFrame)
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5488 */;
-import getSharedFrameDestinationDefault from "getSharedFrameDestination" /* 12822 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+// Module 12823 (useConjureSharedProjectFrame)
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
+import getSharedFrameDestinationDefault from "getSharedFrameDestination" /* 12824 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7995 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7997 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, importDefault;
 
 let tmp;
-const openFrameDefault = tmp(11035);
+const openFrameDefault = tmp(11037);
 function areDestinationsEqual(guildId, guildId2) {
   guildId = undefined;
   if (guildId != null) {
@@ -171,14 +171,14 @@ export function useSharedFrameDestinationLabel(project, application, guildId) {
           }
           const intl2 = tmp(tmp2[11]).intl;
           const obj2 = { channel: combined };
-          return intl2.formatToPlainString(require("module_4497").nGJWhR, obj2);
+          return intl2.formatToPlainString(require("module_4499").nGJWhR, obj2);
         }
       }
     }
     let stringResult = null;
     if (null == stateFromStores.channelId) {
       const intl = tmp(tmp2[11]).intl;
-      stringResult = intl.string(require("module_4497")["M+VBRg"]);
+      stringResult = intl.string(require("module_4499")["M+VBRg"]);
     }
     return stringResult;
   }

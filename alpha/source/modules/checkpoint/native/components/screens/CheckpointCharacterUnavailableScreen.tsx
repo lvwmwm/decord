@@ -1,15 +1,15 @@
-// Module ID: 13359
-// Function ID: 13360
+// Module ID: 13361
+// Function ID: 13362
 // Name: CheckpointCharacterUnavailableScreen
-// Dependencies: [21, 13335, 13360, 13338, 1114, 3713, 2]
+// Dependencies: [21, 13337, 13362, 13340, 1114, 3715, 2]
 // Exports: default
 
-// Module 13359 (CheckpointCharacterUnavailableScreen)
+// Module 13361 (CheckpointCharacterUnavailableScreen)
 import intl3 from "intl" /* 1114 */;
-import _modDef3713 from "module_3713" /* 3713 */;
-import useCheckpointHasUserStatsDefault from "useCheckpointHasUserStats" /* 13335 */;
-import CheckpointTextDefault from "CheckpointText" /* 13338 */;
-import CheckpointUnavailableScreenDefault from "CheckpointUnavailableScreen" /* 13360 */;
+import _modDef3715 from "module_3715" /* 3715 */;
+import useCheckpointHasUserStatsDefault from "useCheckpointHasUserStats" /* 13337 */;
+import CheckpointTextDefault from "CheckpointText" /* 13340 */;
+import CheckpointUnavailableScreenDefault from "CheckpointUnavailableScreen" /* 13362 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -25,14 +25,14 @@ export default function CheckpointCharacterUnavailableScreen() {
   const tmp7 = CheckpointTextDefault;
   const intl = intl3.intl;
   const string = intl.string;
-  const tmp9 = _modDef3713;
+  const tmp9 = _modDef3715;
   const children = [, ];
   const obj = { isStepHeading: true, variant: "heading-lg/medium", children: string(tmp3 ? tmp9.vcRnnQ : tmp9.crKDpM) };
   children[0] = _false(tmp7, obj);
   let tmp6Result = !tmp3;
   const tmp4 = React3;
   if (tmp6Result) {
-    const obj2 = { variant: "heading-lg/medium", children: intl2.string(_modDef3713["2GRr6H"]) };
+    const obj2 = { variant: "heading-lg/medium", children: intl2.string(_modDef3715["2GRr6H"]) };
     const tmpResult = CheckpointTextDefault;
     intl2 = intl3.intl;
     tmp6Result = tmp6(tmpResult, obj2);

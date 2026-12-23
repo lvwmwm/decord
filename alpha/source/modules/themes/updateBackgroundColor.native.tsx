@@ -1,10 +1,10 @@
-// Module ID: 16552
-// Function ID: 16553
+// Module ID: 16554
+// Function ID: 16555
 // Name: updateBackgroundColor
 // Dependencies: [2]
 // Exports: default
 
-// Module 16552 (updateBackgroundColor)
+// Module 16554 (updateBackgroundColor)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/themes/updateBackgroundColor.native.tsx");

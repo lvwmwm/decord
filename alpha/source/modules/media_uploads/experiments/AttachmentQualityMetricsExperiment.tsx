@@ -1,9 +1,9 @@
-// Module ID: 6773
-// Function ID: 6774
+// Module ID: 6775
+// Function ID: 6776
 // Name: AttachmentQualityMetricsExperiment
 // Dependencies: [1456, 2]
 
-// Module 6773 (AttachmentQualityMetricsExperiment)
+// Module 6775 (AttachmentQualityMetricsExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

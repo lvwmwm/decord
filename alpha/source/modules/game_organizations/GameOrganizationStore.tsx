@@ -1,12 +1,12 @@
-// Module ID: 15879
-// Function ID: 15880
+// Module ID: 15881
+// Function ID: 15882
 // Name: GameOrganizationStore
-// Dependencies: [12010, 504, 572, 2]
+// Dependencies: [12012, 504, 572, 2]
 
-// Module 15879 (GameOrganizationStore)
+// Module 15881 (GameOrganizationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GameOrganizationModels from "GameOrganizationModels" /* 12010 */;
+import GameOrganizationModels from "GameOrganizationModels" /* 12012 */;
 import size from "module_2" /* 2 */;
 
 function handleGameOrganizationFetchSuccess(gameOrganization) {

@@ -1,24 +1,24 @@
-// Module ID: 20056
-// Function ID: 20057
+// Module ID: 20058
+// Function ID: 20059
 // Name: MainTabsEmptyChatPanel
-// Dependencies: [19, 17, 21, 5396, 575, 12342, 1637, 10997, 20057, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 12344, 1637, 10999, 20059, 2]
 // Exports: default
 
-// Module 20056 (MainTabsEmptyChatPanel)
+// Module 20058 (MainTabsEmptyChatPanel)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import FavoritesHooks from "FavoritesHooks" /* 10997 */;
-import useDrawerWidth from "useDrawerWidth" /* 12342 */;
+import FavoritesHooks from "FavoritesHooks" /* 10999 */;
+import useDrawerWidth from "useDrawerWidth" /* 12344 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let c3;
 let closure_4;
 let tmp3;
-const FavoritesEmptyStateDefault = tmp3(20057);
+const FavoritesEmptyStateDefault = tmp3(20059);
 ({ StyleSheet: c3, View: closure_4 } = react_native);
 const jsx = Fragment.jsx;
 let closure_6 = createStyles.createStyles((left, marginTop) => {

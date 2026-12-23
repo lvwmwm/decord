@@ -1,17 +1,17 @@
-// Module ID: 12505
-// Function ID: 12506
+// Module ID: 12507
+// Function ID: 12508
 // Name: NsfwGateGuildAlert
-// Dependencies: [19, 5309, 1392, 7895, 1071, 21, 1259, 7896, 5849, 1114, 6111, 2198, 5845, 2]
+// Dependencies: [19, 5311, 1392, 7897, 1071, 21, 1259, 7898, 5851, 1114, 6113, 2198, 5847, 2]
 // Exports: showNsfwGateGuildAlert
 
-// Module 12505 (NsfwGateGuildAlert)
+// Module 12507 (NsfwGateGuildAlert)
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import useAlertStore from "useAlertStore" /* 5845 */;
-import Constants2 from "Constants" /* 7895 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7896 */;
+import useAlertStore from "useAlertStore" /* 5847 */;
+import Constants2 from "Constants" /* 7897 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7898 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -53,10 +53,10 @@ class NsfwGateGuildAlert {
       }
       track(GUILD_NSFW_GATE_VIEWED, obj);
     }, items);
-    const AlertModal = guildId(5849).AlertModal;
+    const AlertModal = guildId(5851).AlertModal;
     const intl = guildId(1114).intl;
     const intl2 = guildId(1114).intl;
-    const AlertActionButton = guildId(5849).AlertActionButton;
+    const AlertActionButton = guildId(5851).AlertActionButton;
     const intl3 = guildId(1114).intl;
     const items1 = [
       <AlertActionButton key="help-center" text={intl3.string(guildId(1114).t.wi6hPV)} onPress={function onPress() {
@@ -67,7 +67,7 @@ class NsfwGateGuildAlert {
       }} />,
 
     ];
-    const AlertActionButton2 = guildId(5849).AlertActionButton;
+    const AlertActionButton2 = guildId(5851).AlertActionButton;
     const intl4 = guildId(1114).intl;
     items1[1] = <AlertActionButton2 key="dismiss" variant="secondary" text={intl4.string(guildId(1114).t.WAI6xu)} />;
     return <AlertModal title={intl.string(guildId(1114).t.JqfHGt)} content={intl2.string(guildId(1114).t["24d90k"])} actions={items1} />;

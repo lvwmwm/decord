@@ -1,9 +1,9 @@
-// Module ID: 16609
-// Function ID: 16610
+// Module ID: 16611
+// Function ID: 16612
 // Name: qos_token
 // Dependencies: [32, 1199, 2]
 
-// Module 16609 (qos_token)
+// Module 16611 (qos_token)
 import _mod1199 from "module_1199" /* 1199 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;

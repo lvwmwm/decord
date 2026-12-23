@@ -1,16 +1,16 @@
-// Module ID: 8524
-// Function ID: 8525
+// Module ID: 8526
+// Function ID: 8527
 // Name: CollectiblesItemRecord
-// Dependencies: [8525, 2119, 8526, 8527, 8528, 1071, 2121, 2]
+// Dependencies: [8527, 2119, 8528, 8529, 8530, 1071, 2121, 2]
 // Exports: createCollectiblesItemsFromServerResponse, transformProductToCollectiblesItem
 
-// Module 8524 (CollectiblesItemRecord)
+// Module 8526 (CollectiblesItemRecord)
 import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8525 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8527 */;
 import NameplateRecord from "NameplateRecord" /* 2119 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8526 */;
-import ProfileFrameRecord from "ProfileFrameRecord" /* 8527 */;
-import UnknownCollectiblesItemRecord from "UnknownCollectiblesItemRecord" /* 8528 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8528 */;
+import ProfileFrameRecord from "ProfileFrameRecord" /* 8529 */;
+import UnknownCollectiblesItemRecord from "UnknownCollectiblesItemRecord" /* 8530 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

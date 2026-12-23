@@ -10,8 +10,6 @@ import LayoutAnimationType from "LayoutAnimationType" /* 1707 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 
-let logger;
-
 let tmp;
 const DefaultStaticFeatureFlags = tmp(1708);
 class JSReanimated {
@@ -139,7 +137,7 @@ let items = [
           self.nextSensorId = +self.nextSensorId + 1;
           return +self.nextSensorId;
         } else {
-          logger = tmp(1675).logger;
+          const logger = tmp(1675).logger;
           const warn = logger.warn;
           let str = "";
           let str2 = "";
@@ -184,7 +182,7 @@ let items = [
         logger2.warn("useAnimatedKeyboard is not available on web yet.");
       } else {
         const IS_JEST = tmp3.IS_JEST;
-        logger = _mod1675.logger;
+        const logger = _mod1675.logger;
         const warn = logger.warn;
         if (IS_JEST) {
           warn("useAnimatedKeyboard is not available when using Jest.");

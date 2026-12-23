@@ -1,18 +1,16 @@
 // Module ID: 16721
 // Function ID: 16722
-// Dependencies: [16722]
+// Dependencies: [16717]
 
 // Module 16721
-import _mod16722 from "module_16722" /* 16722 */;
+import _mod16717 from "module_16717" /* 16717 */;
 
 
-export default function(arg0) {
-  if (_mod16722(arg0)) {
-    const self = this;
-    const self2 = this;
-    const tmp2 = new TypeError("Can't call method on " + arg0);
-    throw tmp2;
-  } else {
-    return arg0;
-  }
-};
+export default !_mod16717(() => {
+  const fn = () => {
+
+  };
+  const bindResult = fn.bind();
+  const hasOwnPropertyResult = typeof bindResult !== "function" || bindResult.hasOwnProperty("prototype");
+  return hasOwnPropertyResult;
+});

@@ -1,15 +1,15 @@
-// Module ID: 7788
-// Function ID: 7789
+// Module ID: 7790
+// Function ID: 7791
 // Name: common/SafeAreaView
-// Dependencies: [19, 17, 21, 1637, 6873, 1348, 2]
+// Dependencies: [19, 17, 21, 1637, 6875, 1348, 2]
 // Exports: SafeAreaPaddingView
 
-// Module 7788 (common/SafeAreaView)
+// Module 7790 (common/SafeAreaView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _modDef1348 from "module_1348" /* 1348 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import useRefValueDefault from "useRefValue" /* 6873 */;
+import useRefValueDefault from "useRefValue" /* 6875 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

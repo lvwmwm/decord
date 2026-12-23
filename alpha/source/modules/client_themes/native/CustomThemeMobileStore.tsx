@@ -1,7 +1,7 @@
 // Module ID: 1241
 // Function ID: 1242
 // Name: CustomThemeMobileStore
-// Dependencies: [1195, 1194, 1196, 1234, 1081, 1242, 5427, 1198, 572, 504, 2]
+// Dependencies: [1195, 1194, 1196, 1234, 1081, 1242, 5429, 1198, 572, 504, 2]
 
 // Module 1241 (CustomThemeMobileStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -9,7 +9,7 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1242 */;
-import isPerModeThemingActive from "isPerModeThemingActive" /* 5427 */;
+import isPerModeThemingActive from "isPerModeThemingActive" /* 5429 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
@@ -98,7 +98,7 @@ class CustomThemeMobileStore extends PersistedStore {
       obj = { theme, customTheme: prop };
       const obj2 = { theme, customTheme: prop };
     } else {
-      obj = { theme: "t", customTheme: "formatToPlainString" };
+      obj = { theme: "includes", customTheme: "clearTimeout" };
     }
     return obj;
   }

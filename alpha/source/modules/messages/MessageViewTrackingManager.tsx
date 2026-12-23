@@ -1,16 +1,16 @@
-// Module ID: 12014
-// Function ID: 12015
+// Module ID: 12016
+// Function ID: 12017
 // Name: MessageViewTrackingManager
-// Dependencies: [1071, 1267, 7859, 1258, 7783, 1460, 1259, 2]
+// Dependencies: [1071, 1267, 7861, 1258, 7785, 1460, 1259, 2]
 
-// Module 12014 (MessageViewTrackingManager)
+// Module 12016 (MessageViewTrackingManager)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import LRUCacheDefault from "LRUCache" /* 1460 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;
 
 let set;

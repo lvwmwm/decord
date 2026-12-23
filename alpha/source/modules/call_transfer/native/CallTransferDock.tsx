@@ -1,28 +1,28 @@
-// Module ID: 19235
-// Function ID: 19236
+// Module ID: 19237
+// Function ID: 19238
 // Name: CallTransferDock
-// Dependencies: [32, 19, 17, 8177, 5592, 21, 19236, 19238, 19240, 19242, 5396, 575, 504, 12137, 12139, 19244, 1114, 3649, 5405, 16294, 19248, 8271, 19243, 5834, 2]
+// Dependencies: [32, 19, 17, 8179, 5594, 21, 19238, 19240, 19242, 19244, 5398, 575, 504, 12139, 12141, 19246, 1114, 3651, 5407, 16296, 19250, 8273, 19245, 5836, 2]
 // Exports: CallTransferAnnouncer, CallTransferButton, TransferMomentIcon, useCallTransferPanel
 
-// Module 19235 (CallTransferDock)
+// Module 19237 (CallTransferDock)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef3649 from "module_3649" /* 3649 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5405 */;
-import HapticUtils from "HapticUtils" /* 5834 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 16294 */;
-import ExperimentalBrowserTransferIcon from "ExperimentalBrowserTransferIcon" /* 19236 */;
-import ExperimentalScreenTransferIcon from "ExperimentalScreenTransferIcon" /* 19238 */;
-import ExperimentalLaptopTransferIcon from "ExperimentalLaptopTransferIcon" /* 19240 */;
-import ExperimentalMobilePhoneTransferIcon from "ExperimentalMobilePhoneTransferIcon" /* 19242 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19243 */;
-import useGuardedVoiceJoinDefault from "useGuardedVoiceJoin" /* 19248 */;
+import _modDef3651 from "module_3651" /* 3651 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
+import HapticUtils from "HapticUtils" /* 5836 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 16296 */;
+import ExperimentalBrowserTransferIcon from "ExperimentalBrowserTransferIcon" /* 19238 */;
+import ExperimentalScreenTransferIcon from "ExperimentalScreenTransferIcon" /* 19240 */;
+import ExperimentalLaptopTransferIcon from "ExperimentalLaptopTransferIcon" /* 19242 */;
+import ExperimentalMobilePhoneTransferIcon from "ExperimentalMobilePhoneTransferIcon" /* 19244 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19245 */;
+import useGuardedVoiceJoinDefault from "useGuardedVoiceJoin" /* 19250 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import VoicePanelStore from "VoicePanelStore" /* 8177 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
-import createStyles from "createStyles" /* 5396 */;
+import VoicePanelStore from "VoicePanelStore" /* 8179 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -73,7 +73,7 @@ function useCallTransferStatus(channelId) {
     }
     if (stateFromStores) {
       if (null != first.remoteSessionId) {
-        const obj6 = { text: intl3.string(first1(3649).tiCyVr), announcement: intl4.string(first1(3649).G9jQWL), glyph: "phone" };
+        const obj6 = { text: intl3.string(first1(3651).tiCyVr), announcement: intl4.string(first1(3651).G9jQWL), glyph: "phone" };
         intl3 = tmp(1114).intl;
         intl4 = tmp(1114).intl;
         tmp11[1](obj6);
@@ -87,7 +87,7 @@ function useCallTransferStatus(channelId) {
         tmp11[1](null);
       }
     } else {
-      const obj7 = { text: intl.formatToPlainString(first1(3649).dEp6yI, obj8), announcement: intl2.formatToPlainString(first1(3649).xLiOC0, obj9), glyph };
+      const obj7 = { text: intl.formatToPlainString(first1(3651).dEp6yI, obj8), announcement: intl2.formatToPlainString(first1(3651).xLiOC0, obj9), glyph };
       intl = tmp(1114).intl;
       obj8 = { deviceName: name };
       intl2 = tmp(1114).intl;
@@ -120,7 +120,7 @@ function useCallTransferStatus(channelId) {
   } else {
     tmp26 = null;
     if (null != dockedSessionId) {
-      const obj11 = { text: intl5.formatToPlainString(first1(3649).TeD6sn, obj12), glyph, moment: false };
+      const obj11 = { text: intl5.formatToPlainString(first1(3651).TeD6sn, obj12), glyph, moment: false };
       intl5 = tmp(1114).intl;
       tmp26 = obj11;
       obj12 = { deviceName: name };
@@ -252,8 +252,8 @@ export function CallTransferButton(arg0) {
     variant: "active",
     size: "sm",
     icon: AssetRegistryDefault,
-    accessibilityLabel: intl.string(_modDef3649["4nIedb"]),
-    accessibilityHint: intl2.formatToPlainString(_modDef3649.tz2XvI, { deviceName: name }),
+    accessibilityLabel: intl.string(_modDef3651["4nIedb"]),
+    accessibilityHint: intl2.formatToPlainString(_modDef3651.tz2XvI, { deviceName: name }),
     onPress: function handlePress() {
       obj = HapticUtils;
       const result = obj.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.IMPACT_MEDIUM);

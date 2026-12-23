@@ -1,19 +1,19 @@
-// Module ID: 12816
-// Function ID: 12817
+// Module ID: 12818
+// Function ID: 12819
 // Name: GameOrganizationLinkAccountActionSheet
-// Dependencies: [1392, 21, 504, 11002, 7815, 12817, 7842, 2161, 1189, 1114, 2769, 5937, 9705, 575, 2]
+// Dependencies: [1392, 21, 504, 11004, 7817, 12819, 7844, 2161, 1189, 1114, 2769, 5939, 9707, 575, 2]
 // Exports: default
 
-// Module 12816 (GameOrganizationLinkAccountActionSheet)
+// Module 12818 (GameOrganizationLinkAccountActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import getGameMediaRefURL from "getGameMediaRefURL" /* 2161 */;
 import _modDef2769 from "module_2769" /* 2769 */;
-import GameIcon from "GameIcon" /* 7842 */;
-import PromoSheet2 from "PromoSheet" /* 11002 */;
-import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12817 */;
+import GameIcon from "GameIcon" /* 7844 */;
+import PromoSheet2 from "PromoSheet" /* 11004 */;
+import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12819 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
@@ -59,9 +59,9 @@ export default function GameOrganizationLinkAccountActionSheet(arg0) {
   const intl = tmp(1114).intl;
   const intl2 = tmp(1114).intl;
   ({ text: intl3.string(_modDef2769.qD9GKX), icon: null, iconPosition: "start", size: "lg", onPress: onLinkAccount });
-  const Button = tmp(5937).Button;
+  const Button = tmp(5939).Button;
   intl3 = tmp(1114).intl;
   ({ size: "sm", color: nativeDefault.colors.WHITE });
-  const ExperimentalGameControllerLinkIcon = tmp(9705).ExperimentalGameControllerLinkIcon;
+  const ExperimentalGameControllerLinkIcon = tmp(9707).ExperimentalGameControllerLinkIcon;
   return <PromoSheet header={null} illustration={null} title={intl.formatToPlainString(_modDef2769.a1DdcF, { gameName, displayNoun })} description={intl2.formatToPlainString(_modDef2769["xd+PSv"], { displayNoun })} actions={null} />;
 };

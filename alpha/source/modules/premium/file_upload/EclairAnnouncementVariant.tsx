@@ -1,10 +1,10 @@
-// Module ID: 20308
-// Function ID: 20309
+// Module ID: 20311
+// Function ID: 20312
 // Name: EclairAnnouncementVariant
 // Dependencies: [1394, 2]
 // Exports: getEclairAnnouncementVariant
 
-// Module 20308 (EclairAnnouncementVariant)
+// Module 20311 (EclairAnnouncementVariant)
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 

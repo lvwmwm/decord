@@ -1,12 +1,12 @@
-// Module ID: 16921
-// Function ID: 16922
+// Module ID: 16923
+// Function ID: 16924
 // Name: auth
-// Dependencies: [2174, 1071, 7959, 2160, 1109, 16922, 2]
+// Dependencies: [2174, 1071, 7961, 2160, 1109, 16924, 2]
 
-// Module 16921 (auth)
+// Module 16923 (auth)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2160 */;
-import AuthCommandsFactoryDefault from "AuthCommandsFactory" /* 16922 */;
+import AuthCommandsFactoryDefault from "AuthCommandsFactory" /* 16924 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

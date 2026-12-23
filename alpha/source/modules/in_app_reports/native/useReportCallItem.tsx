@@ -1,12 +1,12 @@
-// Module ID: 14313
-// Function ID: 14314
+// Module ID: 14315
+// Function ID: 14316
 // Name: useReportCallItem
-// Dependencies: [14314, 1114, 11623, 8490, 2]
+// Dependencies: [14316, 1114, 11625, 8492, 2]
 // Exports: default
 
-// Module 14313 (useReportCallItem)
-import ReportModals from "ReportModals" /* 8490 */;
-import useCanReportCallDefault from "useCanReportCall" /* 14314 */;
+// Module 14315 (useReportCallItem)
+import ReportModals from "ReportModals" /* 8492 */;
+import useCanReportCallDefault from "useCanReportCall" /* 14316 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

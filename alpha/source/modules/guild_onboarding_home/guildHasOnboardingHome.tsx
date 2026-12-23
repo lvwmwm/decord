@@ -1,11 +1,11 @@
-// Module ID: 7936
-// Function ID: 7937
+// Module ID: 7938
+// Function ID: 7939
 // Name: guildHasOnboardingHome
-// Dependencies: [1071, 5268, 2]
+// Dependencies: [1071, 5270, 2]
 // Exports: default
 
-// Module 7936 (guildHasOnboardingHome)
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5268 */;
+// Module 7938 (guildHasOnboardingHome)
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

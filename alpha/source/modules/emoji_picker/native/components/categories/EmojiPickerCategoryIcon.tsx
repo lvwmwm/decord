@@ -1,24 +1,24 @@
-// Module ID: 11612
-// Function ID: 11613
+// Module ID: 11614
+// Function ID: 11615
 // Name: EmojiPickerCategoryIcon
-// Dependencies: [19, 6284, 21, 9642, 10082, 6141, 11613, 9719, 11615, 11617, 8096, 11619, 11621, 8973, 11623, 8914, 2]
+// Dependencies: [19, 6286, 21, 9644, 10084, 6143, 11615, 9721, 11617, 11619, 8098, 11621, 11623, 8975, 11625, 8916, 2]
 
-// Module 11612 (EmojiPickerCategoryIcon)
+// Module 11614 (EmojiPickerCategoryIcon)
 import Fragment from "Fragment" /* 21 */;
-import ClockIcon from "ClockIcon" /* 6141 */;
-import EmojiPickerConstants from "EmojiPickerConstants" /* 6284 */;
-import GameControllerIcon from "GameControllerIcon" /* 8096 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8914 */;
-import HeartIcon from "HeartIcon" /* 8973 */;
-import TrophyIcon from "TrophyIcon" /* 9642 */;
-import ReactionIcon from "ReactionIcon" /* 9719 */;
-import StarIcon from "StarIcon" /* 10082 */;
-import LightbulbIcon from "LightbulbIcon" /* 11613 */;
-import NatureIcon from "NatureIcon" /* 11615 */;
-import FoodIcon from "FoodIcon" /* 11617 */;
-import BicycleIcon from "BicycleIcon" /* 11619 */;
-import ObjectIcon from "ObjectIcon" /* 11621 */;
-import FlagIcon from "FlagIcon" /* 11623 */;
+import ClockIcon from "ClockIcon" /* 6143 */;
+import EmojiPickerConstants from "EmojiPickerConstants" /* 6286 */;
+import GameControllerIcon from "GameControllerIcon" /* 8098 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8916 */;
+import HeartIcon from "HeartIcon" /* 8975 */;
+import TrophyIcon from "TrophyIcon" /* 9644 */;
+import ReactionIcon from "ReactionIcon" /* 9721 */;
+import StarIcon from "StarIcon" /* 10084 */;
+import LightbulbIcon from "LightbulbIcon" /* 11615 */;
+import NatureIcon from "NatureIcon" /* 11617 */;
+import FoodIcon from "FoodIcon" /* 11619 */;
+import BicycleIcon from "BicycleIcon" /* 11621 */;
+import ObjectIcon from "ObjectIcon" /* 11623 */;
+import FlagIcon from "FlagIcon" /* 11625 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

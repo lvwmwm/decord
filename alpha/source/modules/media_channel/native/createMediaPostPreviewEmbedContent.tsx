@@ -1,27 +1,27 @@
-// Module ID: 15371
-// Function ID: 15372
+// Module ID: 15373
+// Function ID: 15374
 // Name: createMediaPostPreviewEmbedContent
-// Dependencies: [17, 5926, 5248, 5260, 5765, 1392, 12264, 6014, 5968, 1114, 8642, 8644, 575, 6016, 6018, 15372, 8849, 6050, 6015, 2]
+// Dependencies: [17, 5928, 5250, 5262, 5767, 1392, 12266, 6016, 5970, 1114, 8644, 8646, 575, 6018, 6020, 15374, 8851, 6052, 6017, 2]
 // Exports: default
 
-// Module 15371 (createMediaPostPreviewEmbedContent)
+// Module 15373 (createMediaPostPreviewEmbedContent)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
-import LinkUtils from "LinkUtils" /* 5968 */;
-import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 6014 */;
-import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 6015 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 6016 */;
-import MediaFormatParamUtils from "MediaFormatParamUtils" /* 6018 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 6050 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8642 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8644 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8849 */;
-import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 12264 */;
+import LinkUtils from "LinkUtils" /* 5970 */;
+import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 6016 */;
+import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 6017 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6018 */;
+import MediaFormatParamUtils from "MediaFormatParamUtils" /* 6020 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6052 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8644 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8646 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8851 */;
+import MediaPostEmbedStore2 from "MediaPostEmbedStore" /* 12266 */;
 import react_native from "react-native" /* 17 */;
-import DevSettingsStore from "DevSettingsStore" /* 5926 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import DevSettingsStore from "DevSettingsStore" /* 5928 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
@@ -110,7 +110,7 @@ export default function createMediaPostPreviewEmbedContent(message, roleStyle, u
                 mediaPostEmbedCommonData.coverImage = tmpResult12.withMediaFormat(mediaPostEmbedCommonData.coverImage, "webp");
               }
               if (mediaPostEmbedCommonData.shouldShowBlurredThumbnailImage) {
-                const obj5 = { blurredCoverImage: _false.resolveAssetSource(tmp10(15372)).uri, footer: formatToPartsResult, ctaButtonColor: tmp11 };
+                const obj5 = { blurredCoverImage: _false.resolveAssetSource(tmp10(15374)).uri, footer: formatToPartsResult, ctaButtonColor: tmp11 };
                 const merged = Object.assign(mediaPostEmbedCommonData);
                 return obj5;
               } else {

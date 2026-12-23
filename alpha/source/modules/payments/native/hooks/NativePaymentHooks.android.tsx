@@ -1,16 +1,16 @@
-// Module ID: 10325
-// Function ID: 10326
+// Module ID: 10327
+// Function ID: 10328
 // Name: NativePaymentHooks
-// Dependencies: [5, 32, 19, 502, 6202, 3, 504, 12, 10326, 2196, 2]
+// Dependencies: [5, 32, 19, 502, 6204, 3, 504, 12, 10328, 2196, 2]
 // Exports: useCancelSubscription, useCreateSubscription, useGoogleSkuIds, useLoadedGoogleSkuIds, useMobileStoreFront, useNativeIAPPayments, useResubscribeSubscription
 
-// Module 10325 (NativePaymentHooks)
+// Module 10327 (NativePaymentHooks)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import IAPStore from "IAPStore" /* 6202 */;
+import IAPStore from "IAPStore" /* 6204 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -53,6 +53,7 @@ function useGoogleSkuIds(memo2, arg1, arg2) {
       return obj(...arguments);
     }
     let obj = function _fetch() {
+      let logger;
       obj = _asyncToGenerator(async (arg0, value) => {
         let obj4;
         let v3;

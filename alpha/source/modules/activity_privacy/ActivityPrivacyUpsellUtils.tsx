@@ -1,18 +1,18 @@
-// Module ID: 17354
-// Function ID: 17355
+// Module ID: 17356
+// Function ID: 17357
 // Name: ActivityPrivacyUpsellUtils
-// Dependencies: [6330, 5764, 5260, 6260, 1198, 7528, 1114, 5224, 2]
+// Dependencies: [6332, 5766, 5262, 6262, 1198, 7530, 1114, 5226, 2]
 // Exports: applyBulkGuildRestrictionChange, computeProfileToActivityUpsell, getActivityRestrictionSettingName, getPermissiveness, getProfileToActivityUpsellStrings, getUpsellStrings, profileVisibilityToActivityRestriction, sortGuildIdsByFrecency
 
-// Module 17354 (ActivityPrivacyUpsellUtils)
+// Module 17356 (ActivityPrivacyUpsellUtils)
 import intl5 from "intl" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import UserSettings from "UserSettings" /* 5224 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7528 */;
-import FrecencyStore from "FrecencyStore" /* 6330 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5764 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import SortedGuildStore from "SortedGuildStore" /* 6260 */;
+import UserSettings from "UserSettings" /* 5226 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;
+import FrecencyStore from "FrecencyStore" /* 6332 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5766 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import SortedGuildStore from "SortedGuildStore" /* 6262 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -55,7 +55,7 @@ function computeAffectedGuilds(setting, ACTIVITY_STATUS_OFF) {
           const tmp = obj;
           EXPANDING = obj.EXPANDING;
         }
-        const tmp8Result = tmp8(7528);
+        const tmp8Result = tmp8(7530);
         dependencyMap = tmp8Result.getSanitizedActivityRestrictedGuilds();
         const flattenedGuildIds = SortedGuildStore.getFlattenedGuildIds();
         if (setting !== tmp8(1198).GuildActivityStatusRestrictionDefaultV2.ACTIVITY_STATUS_OFF) {
@@ -356,7 +356,7 @@ export function applyBulkGuildRestrictionChange(direction, affectedGuildIds) {
     const self2 = this;
     const self3 = this;
     const set1 = new Set(items);
-    const ActivityRestrictedGuilds2 = tmp(5224).ActivityRestrictedGuilds;
+    const ActivityRestrictedGuilds2 = tmp(5226).ActivityRestrictedGuilds;
     const items1 = [];
     const updateSetting = ActivityRestrictedGuilds2.updateSetting;
     HermesBuiltin.arraySpread(items1, set1, 0);
@@ -365,7 +365,7 @@ export function applyBulkGuildRestrictionChange(direction, affectedGuildIds) {
     const items2 = [];
     HermesBuiltin.arraySpread(items2, sanitizedActivityRestrictedGuilds, 0);
     const found = items2.filter((item) => !set.has(item));
-    const ActivityRestrictedGuilds = tmp(5224).ActivityRestrictedGuilds;
+    const ActivityRestrictedGuilds = tmp(5226).ActivityRestrictedGuilds;
     ActivityRestrictedGuilds.updateSetting(found);
   }
 }

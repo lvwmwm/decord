@@ -1,9 +1,9 @@
-// Module ID: 12389
-// Function ID: 12390
+// Module ID: 12391
+// Function ID: 12392
 // Name: QueryTokenizer
 // Dependencies: [2]
 
-// Module 12389 (QueryTokenizer)
+// Module 12391 (QueryTokenizer)
 import size from "module_2" /* 2 */;
 
 let map;

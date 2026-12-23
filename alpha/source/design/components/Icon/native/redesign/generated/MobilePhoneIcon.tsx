@@ -1,14 +1,14 @@
-// Module ID: 7504
-// Function ID: 7505
+// Module ID: 7506
+// Function ID: 7507
 // Name: MobilePhoneIcon
-// Dependencies: [19, 21, 575, 6118, 7505, 2]
+// Dependencies: [19, 21, 575, 6120, 7507, 2]
 // Exports: MobilePhoneIcon
 
-// Module 7504 (MobilePhoneIcon)
+// Module 7506 (MobilePhoneIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6118 */;
-import AssetRegistry from "AssetRegistry" /* 7505 */;
+import BaseIconImage2 from "BaseIconImage" /* 6120 */;
+import AssetRegistry from "AssetRegistry" /* 7507 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

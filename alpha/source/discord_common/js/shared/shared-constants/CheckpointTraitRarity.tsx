@@ -1,9 +1,9 @@
-// Module ID: 6337
-// Function ID: 6338
+// Module ID: 6339
+// Function ID: 6340
 // Name: CheckpointTraitRarity
 // Dependencies: [2]
 
-// Module 6337 (CheckpointTraitRarity)
+// Module 6339 (CheckpointTraitRarity)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CheckpointTraitRarity.tsx");

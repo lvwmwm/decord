@@ -1,15 +1,15 @@
-// Module ID: 20383
-// Function ID: 20384
+// Module ID: 20386
+// Function ID: 20387
 // Name: getFrameIFrameQueryParams
-// Dependencies: [14728, 20384, 20385, 20380, 8010, 2]
+// Dependencies: [14730, 20387, 20388, 20383, 8012, 2]
 // Exports: default, useFrameIFrameQueryParams
 
-// Module 20383 (getFrameIFrameQueryParams)
-import frameLaunchTracing from "frameLaunchTracing" /* 8010 */;
-import DiscordEnvironment from "DiscordEnvironment" /* 14728 */;
-import react from "react" /* 20380 */;
-import getFrameLaunchContextQueryParamsDefault from "getFrameLaunchContextQueryParams" /* 20384 */;
-import getFrameSurfaceQueryParamsDefault from "getFrameSurfaceQueryParams" /* 20385 */;
+// Module 20386 (getFrameIFrameQueryParams)
+import frameLaunchTracing from "frameLaunchTracing" /* 8012 */;
+import DiscordEnvironment from "DiscordEnvironment" /* 14730 */;
+import react from "react" /* 20383 */;
+import getFrameLaunchContextQueryParamsDefault from "getFrameLaunchContextQueryParams" /* 20387 */;
+import getFrameSurfaceQueryParamsDefault from "getFrameSurfaceQueryParams" /* 20388 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/getFrameIFrameQueryParams.tsx");

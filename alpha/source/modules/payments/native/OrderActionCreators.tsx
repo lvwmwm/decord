@@ -1,14 +1,14 @@
-// Module ID: 6198
-// Function ID: 6199
+// Module ID: 6200
+// Function ID: 6201
 // Name: OrderActionCreators
-// Dependencies: [5, 6149, 1071, 3, 1289, 5212, 572, 6199, 2]
+// Dependencies: [5, 6151, 1071, 3, 1289, 5214, 572, 6201, 2]
 // Exports: cancelOrderSigning, discardOrder, getOrCreateOrder, markOrderAsSigningInProgress, patchOrder, patchOrderLineItem, updateOrder
 
-// Module 6198 (OrderActionCreators)
+// Module 6200 (OrderActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import PaymentConstants from "PaymentConstants" /* 6149 */;
+import PaymentConstants from "PaymentConstants" /* 6151 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -1269,6 +1269,7 @@ obj = function _markOrderAsSigningInProgress() {
   return obj(...arguments);
 };
 obj = function _cancelOrderSigning() {
+  let logger;
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_0 = arg0;
     if (c1 === 2) {
@@ -1497,8 +1498,9 @@ let closure_6 = tmp2;
 let c11 = null;
 const map = new Map();
 let result = size.fileFinishedImporting("modules/payments/native/OrderActionCreators.tsx");
+const logger_export = tmp2;
 
-export const logger = tmp2;
+export { logger_export as logger };
 export const DRAFT_ORDER_LOOKBACK_DAYS = 3;
 export { getOrders };
 export { createOrder };

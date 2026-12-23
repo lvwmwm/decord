@@ -1,12 +1,12 @@
-// Module ID: 12427
-// Function ID: 12428
+// Module ID: 12429
+// Function ID: 12430
 // Name: SearchActionCreators
-// Dependencies: [12391, 12428, 572, 12, 8487, 12431, 5229, 2]
+// Dependencies: [12393, 12430, 572, 12, 8489, 12433, 5231, 2]
 
-// Module 12427 (SearchActionCreators)
+// Module 12429 (SearchActionCreators)
 import _modDef12 from "module_12" /* 12 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5229 */;
-import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12428 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5231 */;
+import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12430 */;
 import size from "module_2" /* 2 */;
 
 let body;
@@ -36,31 +36,31 @@ let obj = {
     let mapped;
     const tmp = searchContext;
     const tmp2 = dependencyMap;
-    let obj = searchContext(12391);
+    let obj = searchContext(12393);
     const tokenizeQueryResult = obj.tokenizeQuery(searchQueryString);
-    let obj2 = searchContext(12391);
+    let obj2 = searchContext(12393);
     const searchQueryFromTokens = obj2.getSearchQueryFromTokens(tokenizeQueryResult);
     if (Array.isArray(searchQueryFromTokens.pinned)) {
       const pinned = searchQueryFromTokens.pinned;
       searchQueryFromTokens.pinned = pinned.some((item) => true === item);
     }
-    const tmpResult = tmp(12391);
+    const tmpResult = tmp(12393);
     const result = tmpResult.searchModeToSearchQueryParams(searchMode);
     let obj3 = {};
     const merged = Object.assign(searchQueryFromTokens);
     const merged1 = Object.assign(result);
     const merged2 = Object.assign(searchAnalyticsIds);
     const merged3 = Object.assign(searchQueryOverrides);
-    const tmpResult4 = tmp(12391);
+    const tmpResult4 = tmp(12393);
     guildIdFromSearchContext = tmpResult4.getGuildIdFromSearchContext(searchContext);
     if (null != guildIdFromSearchContext) {
-      const tmpResult5 = tmp(12391);
+      const tmpResult5 = tmp(12393);
       tmpResult5.setIncludeNSFW(obj3, guildIdFromSearchContext);
     }
     const create = SearchTabsFetchManagerDefault.create;
     SearchTabsFetchManagerDefault;
     if (fetcherId == null) {
-      const tmpResult6 = tmp(12391);
+      const tmpResult6 = tmp(12393);
       fetcherId = tmpResult6.getSearchContextId(searchContext);
     }
     const obj4 = create({ id: fetcherId, searchContext, searchQuery: obj3, searchTabs, getLimit, pagination, trackExactTotalHits });
@@ -142,27 +142,27 @@ let obj = {
     let searchContextId;
     const tmp = guildIdFromSearchContext;
     ({ pagination, searchMode, searchEverywhere } = arg0);
-    let obj = guildIdFromSearchContext(12391);
+    let obj = guildIdFromSearchContext(12393);
     let obj2 = { offset: pagination.offset };
     const tokenizeQueryResult = obj.tokenizeQuery(searchQueryString);
-    const obj3 = guildIdFromSearchContext(12391);
+    const obj3 = guildIdFromSearchContext(12393);
     const merged = Object.assign(obj3.getSearchQueryFromTokens(tokenizeQueryResult));
-    const obj4 = guildIdFromSearchContext(12391);
+    const obj4 = guildIdFromSearchContext(12393);
     const merged1 = Object.assign(obj4.searchModeToSearchQueryParams(searchMode));
     const merged2 = Object.assign(searchAnalyticsIds);
-    const obj5 = guildIdFromSearchContext(12391);
+    const obj5 = guildIdFromSearchContext(12393);
     guildIdFromSearchContext = obj5.getGuildIdFromSearchContext(searchContext);
     if (null != guildIdFromSearchContext) {
-      const tmpResult = tmp(12391);
+      const tmpResult = tmp(12393);
       tmpResult.setIncludeNSFW(obj2, guildIdFromSearchContext);
     }
     if (searchEverywhere) {
       obj2.search_everywhere = true;
     }
-    const tmpResult2 = tmp(12391);
+    const tmpResult2 = tmp(12393);
     searchContextId = tmpResult2.getSearchContextId(searchContext);
     const obj6 = { id: searchContextId, searchType: searchContext.type, searchQuery: obj2 };
-    const obj8 = searchContextId(12431);
+    const obj8 = searchContextId(12433);
     const obj7 = obj8.create(obj6);
     const tmp10 = searchContextId;
     if (onFetchStart != null) {

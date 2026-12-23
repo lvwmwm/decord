@@ -1,10 +1,10 @@
-// Module ID: 8918
-// Function ID: 8919
+// Module ID: 8920
+// Function ID: 8921
 // Name: ShopStandalonePdpMobileExperiment
 // Dependencies: [1456, 2]
 // Exports: useIsShopStandalonePdpMobileEnabled
 
-// Module 8918 (ShopStandalonePdpMobileExperiment)
+// Module 8920 (ShopStandalonePdpMobileExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

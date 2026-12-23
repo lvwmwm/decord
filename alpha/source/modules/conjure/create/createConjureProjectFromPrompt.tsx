@@ -1,14 +1,14 @@
-// Module ID: 19836
-// Function ID: 19837
+// Module ID: 19838
+// Function ID: 19839
 // Name: createConjureProjectFromPrompt
-// Dependencies: [5, 8034, 19837, 7982, 1114, 4497, 7990, 2]
+// Dependencies: [5, 8036, 19839, 7984, 1114, 4499, 7992, 2]
 // Exports: default, describeConjurePromptCreateFailure
 
-// Module 19836 (createConjureProjectFromPrompt)
-import _modDef4497 from "module_4497" /* 4497 */;
-import ConjureCreateErrors from "ConjureCreateErrors" /* 7990 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8034 */;
-import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19837 */;
+// Module 19838 (createConjureProjectFromPrompt)
+import _modDef4499 from "module_4499" /* 4499 */;
+import ConjureCreateErrors from "ConjureCreateErrors" /* 7992 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8036 */;
+import createConjureProjectAndOpenDefault from "createConjureProjectAndOpen" /* 19839 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -128,7 +128,7 @@ export function describeConjurePromptCreateFailure(reason) {
   let stringResult;
   if (reason instanceof ConjurePromptUploadError) {
     const intl = tmp(1114).intl;
-    stringResult = intl.string(_modDef4497["903H7m"]);
+    stringResult = intl.string(_modDef4499["903H7m"]);
   } else {
     const tmpResult = ConjureCreateErrors;
     stringResult = tmpResult.getConjureCreateErrorMessage(reason);

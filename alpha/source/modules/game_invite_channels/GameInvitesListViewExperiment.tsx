@@ -1,10 +1,10 @@
-// Module ID: 8458
-// Function ID: 8459
+// Module ID: 8460
+// Function ID: 8461
 // Name: GameInvitesListViewExperiment
 // Dependencies: [1456, 2]
 // Exports: getGameInvitesListViewEnabled, useGameInvitesListViewEnabled
 
-// Module 8458 (GameInvitesListViewExperiment)
+// Module 8460 (GameInvitesListViewExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

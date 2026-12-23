@@ -1,19 +1,19 @@
-// Module ID: 8701
-// Function ID: 8702
+// Module ID: 8703
+// Function ID: 8704
 // Name: GuildStreamSystemMessage
-// Dependencies: [5981, 8663, 8642, 8644, 1114, 8646, 2]
+// Dependencies: [5983, 8665, 8644, 8646, 1114, 8648, 2]
 // Exports: createGuildStreamSystemMessage
 
-// Module 8701 (GuildStreamSystemMessage)
+// Module 8703 (GuildStreamSystemMessage)
 import intl2 from "intl" /* 1114 */;
-import Constants from "Constants" /* 5981 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8642 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8644 */;
-import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8663 */;
+import Constants from "Constants" /* 5983 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8644 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8646 */;
+import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8665 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const createCommonMessageDefault = tmp(8646);
+const createCommonMessageDefault = tmp(8648);
 const StreamTypes = Constants.StreamTypes;
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/GuildStreamSystemMessage.tsx");
 

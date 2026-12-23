@@ -1,13 +1,13 @@
-// Module ID: 21393
-// Function ID: 21394
+// Module ID: 21396
+// Function ID: 21397
 // Name: AVErrorUtils
-// Dependencies: [5613, 1088, 5707, 2]
+// Dependencies: [5615, 1088, 5709, 2]
 // Exports: getAccumulatedStatsWithMinDatapoints, getReportInboundErrors, getWarningFrameRate
 
-// Module 21393 (AVErrorUtils)
+// Module 21396 (AVErrorUtils)
 import DurationsDefault from "Durations" /* 1088 */;
-import WindowVisibilityVideoManager3 from "WindowVisibilityVideoManager" /* 5707 */;
-import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5613 */;
+import WindowVisibilityVideoManager3 from "WindowVisibilityVideoManager" /* 5709 */;
+import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5615 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = 10 * DurationsDefault.Millis.SECOND;

@@ -1,17 +1,17 @@
-// Module ID: 10012
-// Function ID: 10013
+// Module ID: 10014
+// Function ID: 10015
 // Name: UserSearchItems
-// Dependencies: [5, 10013, 8814, 5338, 1392, 1071, 3, 5275, 10014, 2]
+// Dependencies: [5, 10015, 8816, 5340, 1392, 1071, 3, 5277, 10016, 2]
 
-// Module 10012 (UserSearchItems)
+// Module 10014 (UserSearchItems)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
-import DatabaseDaosDefault from "DatabaseDaos" /* 5275 */;
-import UserSearchUtils from "UserSearchUtils" /* 10014 */;
+import DatabaseDaosDefault from "DatabaseDaos" /* 5277 */;
+import UserSearchUtils from "UserSearchUtils" /* 10016 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 10013 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8814 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 10015 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8816 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 

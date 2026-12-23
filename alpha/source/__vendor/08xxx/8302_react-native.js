@@ -1,14 +1,11 @@
 // Module ID: 8302
 // Function ID: 8303
 // Name: react-native
-// Dependencies: [8303]
-// Exports: playTouchSound
+// Dependencies: [17]
 
 // Module 8302 (react-native)
-import react_native from "react-native" /* 8303 */;
+import react_native from "react-native" /* 17 */;
 
+const TurboModuleRegistry = react_native.TurboModuleRegistry;
 
-export function playTouchSound() {
-  const _default = react_native.default;
-  _default.playTouchSound();
-}
+export default TurboModuleRegistry.getEnforcing("RNSVGRenderableModule");

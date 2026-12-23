@@ -1,11 +1,11 @@
-// Module ID: 21138
-// Function ID: 21139
+// Module ID: 21141
+// Function ID: 21142
 // Name: getGameOrganizationServerErrorMessage
-// Dependencies: [6076, 2]
+// Dependencies: [6078, 2]
 // Exports: default
 
-// Module 21138 (getGameOrganizationServerErrorMessage)
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6076 */;
+// Module 21141 (getGameOrganizationServerErrorMessage)
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6078 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organizations/getGameOrganizationServerErrorMessage.tsx");

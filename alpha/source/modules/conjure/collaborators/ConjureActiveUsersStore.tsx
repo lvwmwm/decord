@@ -1,9 +1,9 @@
-// Module ID: 8039
-// Function ID: 8040
+// Module ID: 8041
+// Function ID: 8042
 // Name: ConjureActiveUsersStore
 // Dependencies: [504, 572, 2]
 
-// Module 8039 (ConjureActiveUsersStore)
+// Module 8041 (ConjureActiveUsersStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

@@ -1,17 +1,17 @@
-// Module ID: 19917
-// Function ID: 19918
+// Module ID: 19919
+// Function ID: 19920
 // Name: ChannelDetailsSearchBar
-// Dependencies: [19, 12398, 9300, 10878, 21, 5396, 13781, 12382, 12405, 12414, 19918, 7029, 1114, 11644, 2]
+// Dependencies: [19, 12400, 9302, 10880, 21, 5398, 13783, 12384, 12407, 12416, 19920, 7031, 1114, 11646, 2]
 
-// Module 19917 (ChannelDetailsSearchBar)
+// Module 19919 (ChannelDetailsSearchBar)
 import Fragment from "Fragment" /* 21 */;
-import ChannelDetailsStore from "ChannelDetailsStore" /* 9300 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10878 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12414 */;
-import SearchButton from "SearchButton" /* 13781 */;
+import ChannelDetailsStore from "ChannelDetailsStore" /* 9302 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10880 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12416 */;
+import SearchButton from "SearchButton" /* 13783 */;
 import react from "react" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 12398 */;
-import createStyles from "createStyles" /* 5396 */;
+import SearchQueryStore from "SearchQueryStore" /* 12400 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

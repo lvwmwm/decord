@@ -1,15 +1,15 @@
-// Module ID: 15808
-// Function ID: 15809
+// Module ID: 15810
+// Function ID: 15811
 // Name: ShareUtils
-// Dependencies: [5, 8447, 5401, 6733, 6114, 6136, 10179, 8472, 6731, 8826, 10165, 6226, 2]
+// Dependencies: [5, 8449, 5403, 6735, 6116, 6138, 10181, 8474, 6733, 8828, 10167, 6228, 2]
 // Exports: getSharedAttachmentUploadItem, sendShareMessage, showInformationToast
 
-// Module 15808 (ShareUtils)
-import MessageConstants from "MessageConstants" /* 5401 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 6136 */;
-import UploadPlatform from "UploadPlatform" /* 6733 */;
-import DraftStore from "DraftStore" /* 8447 */;
+// Module 15810 (ShareUtils)
+import MessageConstants from "MessageConstants" /* 5403 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
+import UploadPlatform from "UploadPlatform" /* 6735 */;
+import DraftStore from "DraftStore" /* 8449 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size_mod from "module_2" /* 2 */;
 

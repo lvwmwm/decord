@@ -1,10 +1,10 @@
-// Module ID: 5625
-// Function ID: 5626
+// Module ID: 5627
+// Function ID: 5628
 // Name: Video
-// Dependencies: [5626, 2]
+// Dependencies: [5628, 2]
 
-// Module 5625 (Video)
-import DirectVideoDefault from "DirectVideo" /* 5626 */;
+// Module 5627 (Video)
+import DirectVideoDefault from "DirectVideo" /* 5628 */;
 import size from "module_2" /* 2 */;
 
 class Video {

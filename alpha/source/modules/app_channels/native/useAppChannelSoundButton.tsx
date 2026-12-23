@@ -1,15 +1,15 @@
-// Module ID: 15110
-// Function ID: 15111
+// Module ID: 15112
+// Function ID: 15113
 // Name: useAppChannelSoundButton
-// Dependencies: [19, 5577, 5578, 5579, 15111, 504, 15112, 14271, 2]
+// Dependencies: [19, 5579, 5580, 5581, 15113, 504, 15114, 14273, 2]
 // Exports: default
 
-// Module 15110 (useAppChannelSoundButton)
-import FramesConstants from "FramesConstants" /* 5578 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
-import useFrameBySurfaceDefault from "useFrameBySurface" /* 15111 */;
+// Module 15112 (useAppChannelSoundButton)
+import FramesConstants from "FramesConstants" /* 5580 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
+import useFrameBySurfaceDefault from "useFrameBySurface" /* 15113 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5577 */;
+import FramesStore from "FramesStore" /* 5579 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

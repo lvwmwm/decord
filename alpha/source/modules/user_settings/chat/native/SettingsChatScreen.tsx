@@ -1,24 +1,24 @@
-// Module ID: 18077
-// Function ID: 18078
+// Module ID: 18079
+// Function ID: 18080
 // Name: SettingsChatScreen
-// Dependencies: [19, 17, 1392, 2188, 8656, 1071, 21, 5396, 575, 1509, 563, 2183, 5923, 1114, 7022, 1189, 11669, 7524, 12305, 17181, 2]
+// Dependencies: [19, 17, 1392, 2188, 8658, 1071, 21, 5398, 575, 1509, 563, 2183, 5925, 1114, 7024, 1189, 11671, 7526, 12307, 17183, 2]
 // Exports: default
 
-// Module 18077 (SettingsChatScreen)
+// Module 18079 (SettingsChatScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl14 from "intl" /* 1114 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7524 */;
-import SettingsConstants from "SettingsConstants" /* 8656 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11669 */;
-import SettingBuilders from "SettingBuilders" /* 12305 */;
-import SettingLayoutDefault from "SettingLayout" /* 17181 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7526 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11671 */;
+import SettingBuilders from "SettingBuilders" /* 12307 */;
+import SettingLayoutDefault from "SettingLayout" /* 17183 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -56,12 +56,12 @@ function VideoUploadQualityNitroUpsell() {
     const obj4 = { style: tmp3.card, children: closure_9(Card, obj5) };
     obj5 = { border: "none", shadow: "none", children: closure_10(View, obj6) };
     obj6 = { style: tmp3.cardContent, children: items2 };
-    Card = tmp(7022).Card;
+    Card = tmp(7024).Card;
     const obj7 = { style: tmp3.cardIcon, source: AssetRegistryDefault, size: require("native").Icon.Sizes.SMALL, color: nativeDefault.unsafe_rawColors.PRIMARY_400 };
     const Icon = tmp(1189).Icon;
     items2 = [closure_9(Icon, obj7), ];
     const obj8 = { variant: "body-sm/medium", color: "text-muted", children: intl2.format(require("intl").t.uW1zul, obj9) };
-    const Text2 = tmp(5923).Text;
+    const Text2 = tmp(5925).Text;
     intl2 = tmp(1114).intl;
     obj9 = {
       onClick() {

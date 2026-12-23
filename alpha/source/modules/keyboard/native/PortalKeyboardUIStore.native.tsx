@@ -1,13 +1,13 @@
-// Module ID: 5992
-// Function ID: 5993
+// Module ID: 5994
+// Function ID: 5995
 // Name: PortalKeyboardUIStore
-// Dependencies: [5993, 5995, 1273, 2]
+// Dependencies: [5995, 5997, 1273, 2]
 // Exports: closePortalKeyboard, closePortalKeyboardIfUnhandled, closePortalKeyboardRequest, handlePortalKeyboardOpen, isPortalKeyboardOpenForChannel, openPortalKeyboard, registerPortalKeyboardRenderer
 
-// Module 5992 (PortalKeyboardUIStore)
+// Module 5994 (PortalKeyboardUIStore)
 import v1 from "v1" /* 1273 */;
-import ZustandStore from "ZustandStore" /* 5993 */;
-import PortalKeyboard from "PortalKeyboard" /* 5995 */;
+import ZustandStore from "ZustandStore" /* 5995 */;
+import PortalKeyboard from "PortalKeyboard" /* 5997 */;
 import size from "module_2" /* 2 */;
 
 let renderers;

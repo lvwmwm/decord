@@ -1,18 +1,18 @@
-// Module ID: 11949
-// Function ID: 11950
+// Module ID: 11951
+// Function ID: 11952
 // Name: ImageDescriptionEditor
-// Dependencies: [32, 19, 17, 11950, 21, 5396, 575, 1503, 1509, 7516, 11951, 9280, 1114, 7618, 10886, 2]
+// Dependencies: [32, 19, 17, 11952, 21, 5398, 575, 1503, 1509, 7518, 11953, 9282, 1114, 7620, 10888, 2]
 // Exports: ImageDescriptionModal
 
-// Module 11949 (ImageDescriptionEditor)
+// Module 11951 (ImageDescriptionEditor)
 import nativeDefault from "native" /* 575 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10886 */;
-import AttachmentConstants from "AttachmentConstants" /* 11950 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10888 */;
+import AttachmentConstants from "AttachmentConstants" /* 11952 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -76,10 +76,10 @@ class ImageDescriptionEditor {
     const ref1 = obj.useRef(null);
     const obj2 = onSave(1509);
     navigation = obj2.useNavigation();
-    const insets = tmp2(7516)({ includeKeyboardHeight: true }).insets;
+    const insets = tmp2(7518)({ includeKeyboardHeight: true }).insets;
     const obj3 = { insets, inputs: items, scrollViewRef: ref1 };
     items = [{ ref, offset: { type: "toBottom" } }];
-    value(11951)(obj3);
+    value(11953)(obj3);
     const items1 = [value];
     const effect = obj.useEffect(() => {
       closure_2.current = current;
@@ -109,7 +109,7 @@ class ImageDescriptionEditor {
     items4 = [closure_9(closure_5, obj6), ];
     const obj8 = { ref, containerStyle: obj9, label: intl.string(onSave(1114).t.eOB2eR), placeholder: intl2.string(onSave(1114).t.RNH1jn), value, onChange: tmp7, placeholderTextColor: tmp.placeholderText.color, maxLength, autoFocus: true };
     obj9 = { paddingTop: value(575).space.PX_16 };
-    const TextArea = onSave(7618).TextArea;
+    const TextArea = onSave(7620).TextArea;
     intl = onSave(1114).intl;
     intl2 = onSave(1114).intl;
     items4[1] = closure_9(TextArea, obj8);

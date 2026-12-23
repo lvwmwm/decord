@@ -1,13 +1,13 @@
-// Module ID: 12845
-// Function ID: 12846
+// Module ID: 12847
+// Function ID: 12848
 // Name: conjureShareIncludes
-// Dependencies: [5551, 1114, 4497, 12846, 2]
+// Dependencies: [5553, 1114, 4499, 12848, 2]
 // Exports: default
 
-// Module 12845 (conjureShareIncludes)
-import _modDef4497 from "module_4497" /* 4497 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5551 */;
-import conjurePublishReview from "conjurePublishReview" /* 12846 */;
+// Module 12847 (conjureShareIncludes)
+import _modDef4499 from "module_4499" /* 4499 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
+import conjurePublishReview from "conjurePublishReview" /* 12848 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/conjure/share/conjureShareIncludes.tsx");
@@ -21,7 +21,7 @@ export default function conjureShareIncludes(supported_surfaces, label) {
   const items = [];
   if (supported_surfaces.includes(ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL)) {
     const push = items.push;
-    const obj = { icon: "app_channel", label, hint: intl.string(_modDef4497.xI4N6Q) };
+    const obj = { icon: "app_channel", label, hint: intl.string(_modDef4499.xI4N6Q) };
     intl = tmp(1114).intl;
     push(obj);
   }

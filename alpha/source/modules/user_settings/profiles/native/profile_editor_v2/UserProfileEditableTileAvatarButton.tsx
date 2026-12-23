@@ -1,14 +1,14 @@
-// Module ID: 17049
-// Function ID: 17050
+// Module ID: 17051
+// Function ID: 17052
 // Name: UserProfileEditableTileAvatarButton
-// Dependencies: [19, 8897, 5309, 21, 504, 17047, 7832, 7859, 17050, 17051, 2]
+// Dependencies: [19, 8899, 5311, 21, 504, 17049, 7834, 7861, 17052, 17053, 2]
 // Exports: default
 
-// Module 17049 (UserProfileEditableTileAvatarButton)
+// Module 17051 (UserProfileEditableTileAvatarButton)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8897 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -21,8 +21,8 @@ export default function UserProfileEditableTileAvatarButton(disabled) {
   let user;
   ({ user, guildId } = disabled);
   disabled = disabled.disabled;
-  let tmp = guildId(7832);
-  const analyticsLocations = tmp(guildId(7859).EDIT_AVATAR).analyticsLocations;
+  let tmp = guildId(7834);
+  const analyticsLocations = tmp(guildId(7861).EDIT_AVATAR).analyticsLocations;
   let obj = user(504);
   const items = [UserProfileSettingsStore, GuildMemberStore];
   const items1 = [guildId, user];
@@ -43,8 +43,8 @@ export default function UserProfileEditableTileAvatarButton(disabled) {
     return obj;
   }, items1);
   ({ pendingAvatar, currentProfileAvatarHash } = stateFromStoresObject);
-  const obj2 = user(17047);
+  const obj2 = user(17049);
   const accessibilityValue = obj2.getAvatarAccessibleValue(avatarChange, currentProfileAvatarHash);
-  const onPress = guildId(17050)({ user, guildId, analyticsLocations, isTryItOut: false, isUserProfileEditingRefresh: true });
-  return jsx(guildId(17051), { user, guildId, avatarChange, accessibilityValue, onPress, disabled });
+  const onPress = guildId(17052)({ user, guildId, analyticsLocations, isTryItOut: false, isUserProfileEditingRefresh: true });
+  return jsx(guildId(17053), { user, guildId, avatarChange, accessibilityValue, onPress, disabled });
 };

@@ -1,27 +1,27 @@
-// Module ID: 10170
-// Function ID: 10171
+// Module ID: 10172
+// Function ID: 10173
 // Name: ApplicationCommandBuiltIns
-// Dependencies: [5, 5248, 5328, 1392, 6893, 1071, 10171, 5311, 5401, 8483, 1114, 10172, 2126, 5224, 10174, 10175, 7943, 10176, 1092, 10178, 6226, 8826, 6798, 5596, 1088, 12987, 2178, 8189, 38, 7900, 14658, 2]
+// Dependencies: [5, 5250, 5330, 1392, 6895, 1071, 10173, 5313, 5403, 8485, 1114, 10174, 2126, 5226, 10176, 10177, 7945, 10178, 1092, 10180, 6228, 8828, 6800, 5598, 1088, 12989, 2178, 8191, 38, 7902, 14660, 2]
 // Exports: getBuiltInCommands
 
-// Module 10170 (ApplicationCommandBuiltIns)
+// Module 10172 (ApplicationCommandBuiltIns)
 import Server from "Server" /* 2126 */;
-import UserSettings from "UserSettings" /* 5224 */;
-import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5311 */;
-import MessageConstants from "MessageConstants" /* 5401 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6226 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6893 */;
-import DiceRollActionCreators from "DiceRollActionCreators" /* 7900 */;
-import ThreadHooks from "ThreadHooks" /* 7943 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8483 */;
-import application_commands_ApplicationCommandBuiltIns from "application_commands/ApplicationCommandBuiltIns" /* 10172 */;
-import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10174 */;
+import UserSettings from "UserSettings" /* 5226 */;
+import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5313 */;
+import MessageConstants from "MessageConstants" /* 5403 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6895 */;
+import DiceRollActionCreators from "DiceRollActionCreators" /* 7902 */;
+import ThreadHooks from "ThreadHooks" /* 7945 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
+import application_commands_ApplicationCommandBuiltIns from "application_commands/ApplicationCommandBuiltIns" /* 10174 */;
+import ChangeNicknameActionCreatorsDefault from "ChangeNicknameActionCreators" /* 10176 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
-import DiceRollConstants from "DiceRollConstants" /* 10171 */;
+import DiceRollConstants from "DiceRollConstants" /* 10173 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,11 +1,11 @@
-// Module ID: 14875
-// Function ID: 14876
+// Module ID: 14877
+// Function ID: 14878
 // Name: getSoundboardSectionKind
-// Dependencies: [6910, 2]
+// Dependencies: [6912, 2]
 // Exports: default
 
-// Module 14875 (getSoundboardSectionKind)
-import SoundboardTypes from "SoundboardTypes" /* 6910 */;
+// Module 14877 (getSoundboardSectionKind)
+import SoundboardTypes from "SoundboardTypes" /* 6912 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/soundboard/getSoundboardSectionKind.tsx");

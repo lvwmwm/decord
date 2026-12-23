@@ -1,24 +1,24 @@
-// Module ID: 11691
-// Function ID: 11692
+// Module ID: 11693
+// Function ID: 11694
 // Name: StickerPickerCategories
-// Dependencies: [32, 19, 17, 5260, 11660, 1071, 1230, 21, 5396, 575, 5224, 6718, 6324, 1259, 7029, 1189, 1419, 6871, 11437, 6983, 5834, 5835, 11625, 11626, 7589, 1114, 11692, 2]
+// Dependencies: [32, 19, 17, 5262, 11662, 1071, 1230, 21, 5398, 575, 5226, 6720, 6326, 1259, 7031, 1189, 1419, 6873, 11439, 6985, 5836, 5837, 11627, 11628, 7591, 1114, 11694, 2]
 // Exports: default
 
-// Module 11691 (StickerPickerCategories)
+// Module 11693 (StickerPickerCategories)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import HapticUtils from "HapticUtils" /* 5834 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5835 */;
-import StickersTypes from "StickersTypes" /* 6324 */;
-import StickerPickerStore from "StickerPickerStore" /* 11660 */;
+import HapticUtils from "HapticUtils" /* 5836 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;
+import StickersTypes from "StickersTypes" /* 6326 */;
+import StickerPickerStore from "StickerPickerStore" /* 11662 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -251,20 +251,20 @@ export default function _default(categories) {
   }, items8);
   let obj = { portalHostName: "expression-footer", style, children: items9 };
   items9 = [, ];
-  const obj2 = { estimatedListSize: "windowSize", horizontal: true, itemSize: EXPRESSION_FOOTER_HEIGHT, keyboardShouldPersistTaps: "always", listId: ExpressionPickerViewType.STICKER, onLayout: callback4, onScroll: callback1, placeholderConfig: categoryIndex(11625)(), ref, scrollReporting: "callbacks", sections: memo, renderItem: callback5, showsHorizontalScrollIndicator: false, style: tmp.list };
-  const tmp21 = categoryIndex(11626);
-  items9[0] = closure_14(categoryIndex(7589), obj2);
+  const obj2 = { estimatedListSize: "windowSize", horizontal: true, itemSize: EXPRESSION_FOOTER_HEIGHT, keyboardShouldPersistTaps: "always", listId: ExpressionPickerViewType.STICKER, onLayout: callback4, onScroll: callback1, placeholderConfig: categoryIndex(11627)(), ref, scrollReporting: "callbacks", sections: memo, renderItem: callback5, showsHorizontalScrollIndicator: false, style: tmp.list };
+  const tmp21 = categoryIndex(11628);
+  items9[0] = closure_14(categoryIndex(7591), obj2);
   let tmp22Result = null != first && first1;
   const tmp17 = categoryIndex;
   const tmp20 = closure_15;
   if (tmp22Result) {
     const obj3 = { onPress: callback3, accessibilityRole: "button", accessibilityLabel: intl.string(categories(1114).t.rzCcjK), children: closure_14(closure_5, obj4) };
-    const PressableOpacity = categories(7029).PressableOpacity;
+    const PressableOpacity = categories(7031).PressableOpacity;
     intl = categories(1114).intl;
     obj4 = { style: items10, children: closure_14(Icon, obj5) };
     items10 = [, ];
     ({ item: arr11[0], fadedItem: arr11[1] } = tmp);
-    obj5 = { style: tmp.guildIcon, source: tmp17(11692) };
+    obj5 = { style: tmp.guildIcon, source: tmp17(11694) };
     Icon = categories(1189).Icon;
     tmp22Result = tmp22(PressableOpacity, obj3);
   }

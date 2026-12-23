@@ -1,23 +1,23 @@
-// Module ID: 21320
-// Function ID: 21321
+// Module ID: 21323
+// Function ID: 21324
 // Name: GuildRoleSubscriptionTierConfirmationModal
-// Dependencies: [5, 32, 19, 17, 21288, 21, 5396, 575, 21289, 21299, 21291, 1114, 7111, 6119, 5923, 21321, 2]
+// Dependencies: [5, 32, 19, 17, 21291, 21, 5398, 575, 21292, 21302, 21294, 1114, 7113, 6121, 5925, 21324, 2]
 // Exports: default
 
-// Module 21320 (GuildRoleSubscriptionTierConfirmationModal)
+// Module 21323 (GuildRoleSubscriptionTierConfirmationModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import FormStylesDefault from "FormStyles" /* 21289 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 21291 */;
-import EditStateContextProvider from "EditStateContextProvider" /* 21299 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import FormStylesDefault from "FormStyles" /* 21292 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 21294 */;
+import EditStateContextProvider from "EditStateContextProvider" /* 21302 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 21288 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 21291 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let _undefined, c4, closure_2;
@@ -26,7 +26,7 @@ let c9;
 let metroImportAll;
 let size;
 let tmp3;
-const FastImageDefault = tmp3(6119);
+const FastImageDefault = tmp3(6121);
 const View = react_native.View;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);
 let obj = { coverPhoto: size };
@@ -144,7 +144,7 @@ export default function GuildRoleSubscriptionTierConfirmationModal(onDone) {
       let obj4 = { children: items1 };
       const tmp19 = metroImportAll;
       const obj5 = { title: intl3.string(intl5.t["3S8gA7"]) };
-      const TableRowGroupTitle = tmp6(7111).TableRowGroupTitle;
+      const TableRowGroupTitle = tmp6(7113).TableRowGroupTitle;
       intl3 = tmp6(1114).intl;
       items1 = [metroImportAll(TableRowGroupTitle, obj5), ];
       const obj6 = { style: tmp2.coverPhoto, resizeMode: "cover", source: first };
@@ -154,7 +154,7 @@ export default function GuildRoleSubscriptionTierConfirmationModal(onDone) {
     items2 = [tmp14Result, ];
     const obj7 = { children: items3 };
     const obj8 = { title: intl4.string(intl5.t["74JctW"]) };
-    const TableRowGroupTitle2 = tmp6(7111).TableRowGroupTitle;
+    const TableRowGroupTitle2 = tmp6(7113).TableRowGroupTitle;
     intl4 = tmp6(1114).intl;
     items3 = [metroImportAll(TableRowGroupTitle2, obj8), ];
     const obj9 = { variant: "body-md/medium", color: "interactive-text-active", children: first1 };
@@ -162,6 +162,6 @@ export default function GuildRoleSubscriptionTierConfirmationModal(onDone) {
     items2[1] = React4(View, obj7);
     flag = tmp14(tmp17, obj3);
   }
-  items4 = [flag, metroImportAll(tmp6(21321).GuildRoleSubscriptionListingPreview, { guildId, listingId: editStateId })];
+  items4 = [flag, metroImportAll(tmp6(21324).GuildRoleSubscriptionListingPreview, { guildId, listingId: editStateId })];
   return React4(tmp15, obj2);
 };

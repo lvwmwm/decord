@@ -1,14 +1,14 @@
-// Module ID: 9226
-// Function ID: 9227
+// Module ID: 9228
+// Function ID: 9229
 // Name: queryGamesAutocomplete
-// Dependencies: [6996, 551, 9227, 9229, 6997, 2]
+// Dependencies: [6998, 551, 9229, 9231, 6999, 2]
 // Exports: queryGamesAutocomplete
 
-// Module 9226 (queryGamesAutocomplete)
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6997 */;
-import useGameAutocomplete2 from "useGameAutocomplete" /* 9227 */;
-import GameSearchSession from "GameSearchSession" /* 9229 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6996 */;
+// Module 9228 (queryGamesAutocomplete)
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6999 */;
+import useGameAutocomplete2 from "useGameAutocomplete" /* 9229 */;
+import GameSearchSession from "GameSearchSession" /* 9231 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6998 */;
 import debounce from "debounce" /* 551 */;
 import size from "module_2" /* 2 */;
 

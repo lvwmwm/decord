@@ -1,9 +1,9 @@
-// Module ID: 6847
-// Function ID: 6848
+// Module ID: 6849
+// Function ID: 6850
 // Name: CopyRefreshV2Locale
 // Dependencies: [2]
 
-// Module 6847 (CopyRefreshV2Locale)
+// Module 6849 (CopyRefreshV2Locale)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/copy_experiments/copy_refresh_v2/CopyRefreshV2Locale.tsx");

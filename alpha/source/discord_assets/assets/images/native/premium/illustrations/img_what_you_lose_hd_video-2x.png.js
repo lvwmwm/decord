@@ -1,8 +1,8 @@
-// Module ID: 10282
-// Function ID: 10283
+// Module ID: 10284
+// Function ID: 10285
 // Dependencies: [2]
 
-// Module 10282
+// Module 10284
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_what_you_lose_hd_video-2x.png.js");

@@ -1,23 +1,23 @@
-// Module ID: 9065
-// Function ID: 9066
+// Module ID: 9067
+// Function ID: 9068
 // Name: BundleProductDetailsActionSheetPreview
-// Dependencies: [32, 19, 17, 1073, 21, 5396, 575, 9066, 7187, 1114, 8904, 8532, 9067, 5923, 2]
+// Dependencies: [32, 19, 17, 1073, 21, 5398, 575, 9068, 7189, 1114, 8906, 8534, 9069, 5925, 2]
 // Exports: default
 
-// Module 9065 (BundleProductDetailsActionSheetPreview)
+// Module 9067 (BundleProductDetailsActionSheetPreview)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8532 */;
-import useShopProductItems from "useShopProductItems" /* 8904 */;
-import IndividualProductPreview from "IndividualProductPreview" /* 9067 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8534 */;
+import useShopProductItems from "useShopProductItems" /* 8906 */;
+import IndividualProductPreview from "IndividualProductPreview" /* 9069 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -208,7 +208,7 @@ export default function BundleProductDetailsActionSheetPreview(arg0) {
   const obj5 = { variant: "heading-xl/semibold", children: product.name };
   items4[0] = authStore2(Text_Text.Text, obj5);
   const obj6 = { variant: "body-sm/medium", color: "text-default", children: intl.formatToPlainString(intl2.t["/0Yndu"], obj7) };
-  const Text = tmp7(5923).Text;
+  const Text = tmp7(5925).Text;
   intl = tmp7(1114).intl;
   obj7 = { num: items.length };
   items4[1] = authStore2(Text, obj6);
@@ -217,12 +217,12 @@ export default function BundleProductDetailsActionSheetPreview(arg0) {
   items6 = [authStore2(closure_16, { items, bundledProducts, activeIndex: num, onSelect: tmp3, onTrackPress }), ];
   const items7 = [name, ];
   let tmp20Result = null != collectibleTypeLabel;
-  const Text2 = tmp7(5923).Text;
+  const Text2 = tmp7(5925).Text;
   const tmp20 = authStore2;
   if (tmp20Result) {
     const _HermesInternal = HermesInternal;
     const obj9 = { variant: "body-sm/medium", color: "text-muted", children: " - " + collectibleTypeLabel };
-    const Text3 = tmp7(5923).Text;
+    const Text3 = tmp7(5925).Text;
     tmp20Result = tmp20(Text3, obj9);
   }
   items7[1] = tmp20Result;

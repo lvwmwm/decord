@@ -1,19 +1,19 @@
-// Module ID: 6014
-// Function ID: 6015
+// Module ID: 6016
+// Function ID: 6017
 // Name: MediaPostEmbedUtils
-// Dependencies: [5260, 5338, 1392, 1071, 6015, 1114, 6019, 1419, 1410, 6020, 6021, 5968, 2]
+// Dependencies: [5262, 5340, 1392, 1071, 6017, 1114, 6021, 1419, 1410, 6022, 6023, 5970, 2]
 // Exports: canUseMediaPostEmbed, getMediaPostEmbedChannelId, getMediaPostEmbedChannelPath, getMediaPostEmbedCommonData
 
-// Module 6014 (MediaPostEmbedUtils)
+// Module 6016 (MediaPostEmbedUtils)
 import FlagUtils from "FlagUtils" /* 1410 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
-import LinkUtils from "LinkUtils" /* 5968 */;
-import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 6015 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6019 */;
-import useChannelName from "useChannelName" /* 6020 */;
-import findCodedLinks from "findCodedLinks" /* 6021 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import LinkUtils from "LinkUtils" /* 5970 */;
+import MediaPostThumbnailUtils from "MediaPostThumbnailUtils" /* 6017 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
+import useChannelName from "useChannelName" /* 6022 */;
+import findCodedLinks from "findCodedLinks" /* 6023 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

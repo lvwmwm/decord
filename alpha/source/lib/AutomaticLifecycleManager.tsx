@@ -1,9 +1,9 @@
-// Module ID: 7783
-// Function ID: 7784
+// Module ID: 7785
+// Function ID: 7786
 // Name: AutomaticLifecycleManager
 // Dependencies: [572, 2]
 
-// Module 7783 (AutomaticLifecycleManager)
+// Module 7785 (AutomaticLifecycleManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

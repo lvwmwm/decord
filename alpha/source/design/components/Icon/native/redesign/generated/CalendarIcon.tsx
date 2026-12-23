@@ -1,14 +1,14 @@
-// Module ID: 9469
-// Function ID: 9470
+// Module ID: 9471
+// Function ID: 9472
 // Name: CalendarIcon
-// Dependencies: [19, 21, 575, 6118, 9470, 2]
+// Dependencies: [19, 21, 575, 6120, 9472, 2]
 // Exports: CalendarIcon
 
-// Module 9469 (CalendarIcon)
+// Module 9471 (CalendarIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6118 */;
-import AssetRegistry from "AssetRegistry" /* 9470 */;
+import BaseIconImage2 from "BaseIconImage" /* 6120 */;
+import AssetRegistry from "AssetRegistry" /* 9472 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

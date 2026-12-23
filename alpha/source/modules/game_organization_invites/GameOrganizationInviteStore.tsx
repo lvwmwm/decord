@@ -1,14 +1,14 @@
-// Module ID: 12008
-// Function ID: 12009
+// Module ID: 12010
+// Function ID: 12011
 // Name: GameOrganizationInviteStore
-// Dependencies: [12009, 12010, 12011, 504, 572, 2]
+// Dependencies: [12011, 12012, 12013, 504, 572, 2]
 
-// Module 12008 (GameOrganizationInviteStore)
+// Module 12010 (GameOrganizationInviteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12009 */;
-import GameOrganizationModels from "GameOrganizationModels" /* 12010 */;
-import fromServerGameOrganization from "fromServerGameOrganization" /* 12011 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12011 */;
+import GameOrganizationModels from "GameOrganizationModels" /* 12012 */;
+import fromServerGameOrganization from "fromServerGameOrganization" /* 12013 */;
 import size from "module_2" /* 2 */;
 
 const constants = GameOrganizationInviteConstants.GameOrganizationInviteStates;

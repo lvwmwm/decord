@@ -1,16 +1,16 @@
-// Module ID: 20690
-// Function ID: 20691
+// Module ID: 20693
+// Function ID: 20694
 // Name: VoiceCallTriggerPoint
-// Dependencies: [5822, 10503, 20691, 19760, 20692, 20693, 15301, 2]
+// Dependencies: [5824, 10505, 20694, 19762, 20695, 20696, 15303, 2]
 
-// Module 20690 (VoiceCallTriggerPoint)
-import ExperimentConstants from "ExperimentConstants" /* 5822 */;
-import Helpers from "Helpers" /* 10503 */;
-import VoiceChannelBadgeExperiment from "VoiceChannelBadgeExperiment" /* 15301 */;
-import HangoutWindowExperiment from "HangoutWindowExperiment" /* 19760 */;
-import VoiceChannelHoistingExperiment from "VoiceChannelHoistingExperiment" /* 20691 */;
-import PastVcActivityMessagesExperimentDefault from "PastVcActivityMessagesExperiment" /* 20692 */;
-import VoiceCallTriggerPointExperimentDefault from "VoiceCallTriggerPointExperiment" /* 20693 */;
+// Module 20693 (VoiceCallTriggerPoint)
+import ExperimentConstants from "ExperimentConstants" /* 5824 */;
+import Helpers from "Helpers" /* 10505 */;
+import VoiceChannelBadgeExperiment from "VoiceChannelBadgeExperiment" /* 15303 */;
+import HangoutWindowExperiment from "HangoutWindowExperiment" /* 19762 */;
+import VoiceChannelHoistingExperiment from "VoiceChannelHoistingExperiment" /* 20694 */;
+import PastVcActivityMessagesExperimentDefault from "PastVcActivityMessagesExperiment" /* 20695 */;
+import VoiceCallTriggerPointExperimentDefault from "VoiceCallTriggerPointExperiment" /* 20696 */;
 import size from "module_2" /* 2 */;
 
 const CommonTriggerPoints = ExperimentConstants.CommonTriggerPoints;

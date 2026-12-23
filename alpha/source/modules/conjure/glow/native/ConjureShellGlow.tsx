@@ -1,25 +1,25 @@
-// Module ID: 16202
-// Function ID: 16203
+// Module ID: 16204
+// Function ID: 16205
 // Name: ConjureShellGlow
-// Dependencies: [32, 19, 17, 5397, 1194, 21, 1383, 575, 671, 16203, 504, 5404, 8274, 5396, 1662, 5949, 5950, 16204, 7088, 2]
+// Dependencies: [32, 19, 17, 5399, 1194, 21, 1383, 575, 671, 16205, 504, 5406, 8276, 5398, 1662, 5951, 5952, 16206, 7090, 2]
 // Exports: ConjureProfileGlow, default
 
-// Module 16202 (ConjureShellGlow)
+// Module 16204 (ConjureShellGlow)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import timing_timing from "timing/timing" /* 5949 */;
-import inlineStyles from "inlineStyles" /* 8274 */;
-import _mod16203 from "module_16203" /* 16203 */;
+import timing_timing from "timing/timing" /* 5951 */;
+import inlineStyles from "inlineStyles" /* 8276 */;
+import _mod16205 from "module_16205" /* 16205 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import Fragment from "Fragment" /* 21 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -77,15 +77,15 @@ const start = { x: 0.5, y: 0 };
 const end = { x: 0.5, y: 1 };
 const start2 = { x: 0, y: 0.5 };
 const end2 = { x: 1, y: 0.5 };
-let closure_22 = _mod16203.CELL - 2 * _mod16203.CORNER;
-const first = _mod16203.TILES[0];
-const combined = first.concat(_mod16203.TILES[1]);
+let closure_22 = _mod16205.CELL - 2 * _mod16205.CORNER;
+const first = _mod16205.TILES[0];
+const combined = first.concat(_mod16205.TILES[1]);
 const mapped = combined.map((item) => {
   let x;
   let y;
   ({ x, y } = item);
-  const sum = x + _mod16203.CORNER;
-  return "M" + sum + " " + y + _mod16203.CORNER + "h" + closure_22 + "v" + closure_22 + "h-" + closure_22 + "Z";
+  const sum = x + _mod16205.CORNER;
+  return "M" + sum + " " + y + _mod16205.CORNER + "h" + closure_22 + "v" + closure_22 + "h-" + closure_22 + "Z";
 });
 const d = mapped.join("");
 let closure_24 = createStyles.createStyles((height) => ({ root: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, overflow: "hidden", zIndex: 0 }, band: { position: "absolute", left: 0, right: 0, bottom: 0, height }, sweep: { position: "absolute", top: 0, bottom: 0, left: 0, width: "200%" }, fill: { flex: 1 }, ditherClip: { position: "absolute", left: 0, right: 0, bottom: 0, overflow: "hidden" }, ditherField: { position: "absolute", left: 0, right: 0, bottom: 0, height } }));
@@ -562,16 +562,16 @@ export function ConjureProfileGlow(backgroundColor) {
   [tmp9, tmp10, tmp11] = _slicedToArray(obj4.chroma, 3);
   _slicedToArray(obj4.chroma, 3);
   tmp6Result2 = inlineStylesDefault;
-  const Defs = tmp(8274).Defs;
+  const Defs = tmp(8276).Defs;
   const obj6 = { id: "glow", children: items6 };
-  const LinearGradient = tmp(8274).LinearGradient;
+  const LinearGradient = tmp(8276).LinearGradient;
   items6 = [React4(inlineStyles.Stop, { offset: 0, stopColor: tmp9 }), React4(inlineStyles.Stop, { offset: 0.5, stopColor: tmp10 }), React4(inlineStyles.Stop, { offset: 1, stopColor: tmp11 })];
   const items7 = [authStore(LinearGradient, obj6), , ];
-  size = { id: "pixels", patternUnits: "userSpaceOnUse", width: _mod16203.TILE, height: _mod16203.TILE, children: React4(Path, obj7) };
-  const Pattern = tmp(8274).Pattern;
-  obj7 = { d, fill: "none", stroke: stateFromStores1 ? c13 : c14, strokeOpacity: num4, strokeWidth: 2 * _mod16203.CORNER, strokeLinejoin: "round" };
+  size = { id: "pixels", patternUnits: "userSpaceOnUse", width: _mod16205.TILE, height: _mod16205.TILE, children: React4(Path, obj7) };
+  const Pattern = tmp(8276).Pattern;
+  obj7 = { d, fill: "none", stroke: stateFromStores1 ? c13 : c14, strokeOpacity: num4, strokeWidth: 2 * _mod16205.CORNER, strokeLinejoin: "round" };
   num4 = 0.16;
-  Path = tmp(8274).Path;
+  Path = tmp(8276).Path;
   const tmp13 = metroRequire;
   if (stateFromStores1) {
     num4 = 0.18;
@@ -579,19 +579,19 @@ export function ConjureProfileGlow(backgroundColor) {
   const obj8 = { children: items7 };
   items7[1] = React4(Pattern, size);
   const obj9 = { id: "profileFade", x2: "0%", y2: "100%", children: items8 };
-  const LinearGradient2 = tmp(8274).LinearGradient;
+  const LinearGradient2 = tmp(8276).LinearGradient;
   items8 = [React4(inlineStyles.Stop, { offset: 0, stopColor: backgroundColor }), React4(inlineStyles.Stop, { offset: 0.16, stopColor: backgroundColor, stopOpacity: 0.65 }), React4(inlineStyles.Stop, { offset: 1, stopColor: backgroundColor, stopOpacity: 0 })];
   items7[2] = authStore(LinearGradient2, obj9);
   const items9 = [authStore(Defs, obj8), , , ];
   let num5 = 0.2;
-  const Rect = tmp(8274).Rect;
+  const Rect = tmp(8276).Rect;
   if (stateFromStores1) {
     num5 = 0.3;
   }
   items9[1] = React4(Rect, { width: "100%", height: "100%", fill: "url(#glow)", fillOpacity: num5 });
   let tmp12Result = null;
   if (!stateFromStores) {
-    tmp12Result = tmp12(tmp(8274).Rect, { width: "100%", height: "100%", fill: "url(#pixels)" });
+    tmp12Result = tmp12(tmp(8276).Rect, { width: "100%", height: "100%", fill: "url(#pixels)" });
   }
   size1 = { width: "100%", height: "100%", children: items9 };
   items9[2] = tmp12Result;

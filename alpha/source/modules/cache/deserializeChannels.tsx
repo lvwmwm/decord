@@ -1,10 +1,10 @@
-// Module ID: 5297
-// Function ID: 5298
+// Module ID: 5299
+// Function ID: 5300
 // Name: deserializeChannels
 // Dependencies: [32, 1083, 2]
 // Exports: deserializeChannel, deserializeChannelEntries
 
-// Module 5297 (deserializeChannels)
+// Module 5299 (deserializeChannels)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;

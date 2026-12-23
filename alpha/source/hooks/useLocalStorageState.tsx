@@ -1,12 +1,12 @@
-// Module ID: 14834
-// Function ID: 14835
+// Module ID: 14836
+// Function ID: 14837
 // Name: useLocalStorageState
-// Dependencies: [32, 19, 510, 5932, 2]
+// Dependencies: [32, 19, 510, 5934, 2]
 // Exports: useLocalStorageState
 
-// Module 14834 (useLocalStorageState)
+// Module 14836 (useLocalStorageState)
 import Storage3 from "Storage" /* 510 */;
-import useMountEffectDefault from "useMountEffect" /* 5932 */;
+import useMountEffectDefault from "useMountEffect" /* 5934 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

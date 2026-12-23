@@ -1,23 +1,23 @@
-// Module ID: 6881
-// Function ID: 6882
+// Module ID: 6883
+// Function ID: 6884
 // Name: MemberVerificationForm
-// Dependencies: [5, 32, 19, 17, 6852, 1071, 21, 5396, 6114, 1114, 6854, 6882, 5768, 504, 6883, 6823, 6884, 7485, 5937, 2]
+// Dependencies: [5, 32, 19, 17, 6854, 1071, 21, 5398, 6116, 1114, 6856, 6884, 5770, 504, 6885, 6825, 6886, 7487, 5939, 2]
 // Exports: default
 
-// Module 6881 (MemberVerificationForm)
+// Module 6883 (MemberVerificationForm)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5768 */;
-import MemberVerificationFormStore2 from "MemberVerificationFormStore" /* 6852 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5770 */;
+import MemberVerificationFormStore2 from "MemberVerificationFormStore" /* 6854 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let c5, c6, errors, phone;
+let c5, c6, phone;
 
 let c10;
 let unpackModuleId;
@@ -127,7 +127,7 @@ export default function MemberVerificationForm(guild) {
             let version;
             const tmp19 = closure_130_9;
             if (body != null) {
-              errors = body.errors;
+              const errors = body.errors;
               if (errors != null) {
                 version = errors.version;
               }

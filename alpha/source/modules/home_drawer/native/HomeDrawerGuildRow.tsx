@@ -1,33 +1,33 @@
-// Module ID: 19104
-// Function ID: 19105
+// Module ID: 19106
+// Function ID: 19107
 // Name: HomeDrawerGuildRow
-// Dependencies: [19, 17, 5330, 5251, 5248, 5327, 9283, 5260, 5575, 5338, 6263, 1392, 1071, 6264, 21, 5396, 504, 16449, 5545, 12051, 11347, 5923, 19105, 19106, 6020, 11, 19107, 19108, 12950, 19109, 19110, 19111, 19113, 19114, 19095, 2]
+// Dependencies: [19, 17, 5332, 5253, 5250, 5329, 9285, 5262, 5577, 5340, 6265, 1392, 1071, 6266, 21, 5398, 504, 16451, 5547, 12053, 11349, 5925, 19107, 19108, 6022, 11, 19109, 19110, 12952, 19111, 19112, 19113, 19115, 19116, 19097, 2]
 // Exports: default
 
-// Module 19104 (HomeDrawerGuildRow)
+// Module 19106 (HomeDrawerGuildRow)
 import react_native from "react-native" /* 17 */;
-import ChannelRecord from "ChannelRecord" /* 5251 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import useChannelName from "useChannelName" /* 6020 */;
-import ReadStateConstants from "ReadStateConstants" /* 6264 */;
-import StreamingSubtitleDefault from "StreamingSubtitle" /* 19109 */;
-import VoiceSubtitleDefault from "VoiceSubtitle" /* 19110 */;
-import MentionSubtitleDefault from "MentionSubtitle" /* 19111 */;
-import TypingSubtitleDefault from "TypingSubtitle" /* 19113 */;
-import UnreadSubtitleDefault from "UnreadSubtitle" /* 19114 */;
+import ChannelRecord from "ChannelRecord" /* 5253 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import useChannelName from "useChannelName" /* 6022 */;
+import ReadStateConstants from "ReadStateConstants" /* 6266 */;
+import StreamingSubtitleDefault from "StreamingSubtitle" /* 19111 */;
+import VoiceSubtitleDefault from "VoiceSubtitle" /* 19112 */;
+import MentionSubtitleDefault from "MentionSubtitle" /* 19113 */;
+import TypingSubtitleDefault from "TypingSubtitle" /* 19115 */;
+import UnreadSubtitleDefault from "UnreadSubtitle" /* 19116 */;
 import react_mod from "react" /* 19 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5330 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildChannelStore from "GuildChannelStore" /* 5327 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9283 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import ReadStateStore from "ReadStateStore" /* 5575 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildChannelStore from "GuildChannelStore" /* 5329 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9285 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import ReadStateStore from "ReadStateStore" /* 5577 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let closure_15;
@@ -90,9 +90,9 @@ function GuildRowWrapper(guild) {
     if (memo.isMuted) {
       let BellSlashIcon;
       if (memo.isTemporary) {
-        BellSlashIcon = tmp3(12051).BellZIcon;
+        BellSlashIcon = tmp3(12053).BellZIcon;
       } else {
-        BellSlashIcon = tmp3(11347).BellSlashIcon;
+        BellSlashIcon = tmp3(11349).BellSlashIcon;
       }
       tmp2 = BellSlashIcon;
     } else {
@@ -348,7 +348,7 @@ export default function HomeDrawerGuildRow(guildId) {
   const items = [GuildStore];
   const obj = guildId(504);
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(guildId));
-  const MobileHomeDrawerExperiment = guildId(16449).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = guildId(16451).MobileHomeDrawerExperiment;
   const enableHome = MobileHomeDrawerExperiment.useConfig({ location: "guild-row" }).enableHome;
   let tmp3 = null;
   if (null != stateFromStores) {

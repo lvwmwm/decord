@@ -1,14 +1,14 @@
-// Module ID: 6968
-// Function ID: 6969
+// Module ID: 6970
+// Function ID: 6971
 // Name: TextIcon
-// Dependencies: [19, 21, 575, 6118, 6922, 2]
+// Dependencies: [19, 21, 575, 6120, 6924, 2]
 // Exports: TextIcon
 
-// Module 6968 (TextIcon)
+// Module 6970 (TextIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 6118 */;
-import AssetRegistry from "AssetRegistry" /* 6922 */;
+import BaseIconImage2 from "BaseIconImage" /* 6120 */;
+import AssetRegistry from "AssetRegistry" /* 6924 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

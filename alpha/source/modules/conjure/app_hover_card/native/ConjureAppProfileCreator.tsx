@@ -1,18 +1,18 @@
-// Module ID: 12871
-// Function ID: 12872
+// Module ID: 12873
+// Function ID: 12874
 // Name: ConjureAppProfileCreator
-// Dependencies: [19, 17, 5397, 5309, 21, 5396, 575, 504, 6710, 9562, 8643, 5596, 1114, 4497, 5975, 1189, 5923, 2]
+// Dependencies: [19, 17, 5399, 5311, 21, 5398, 575, 504, 6712, 9564, 8645, 5598, 1114, 4499, 5977, 1189, 5925, 2]
 // Exports: default
 
-// Module 12871 (ConjureAppProfileCreator)
+// Module 12873 (ConjureAppProfileCreator)
 import nativeDefault from "native" /* 575 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -80,12 +80,12 @@ export default function ConjureAppProfileCreator(creator) {
     colorStrings = null;
   }
   const obj3 = { userId: creator.id, guildId };
-  const tmp8 = guildId(6710)(obj3);
-  const tmpResult = tmp(9562);
+  const tmp8 = guildId(6712)(obj3);
+  const tmpResult = tmp(9564);
   const displayNameStylesFont = tmpResult.useDisplayNameStylesFont({ displayNameStyles: tmp8 });
-  const tmpResult4 = tmp(8643);
+  const tmpResult4 = tmp(8645);
   const processColorStringsArray = tmpResult4.useProcessColorStringsArray(colorStrings);
-  const tmpResult5 = tmp(8643);
+  const tmpResult5 = tmp(8645);
   const isRoleStyleAndRoleColorsEligibleForERC = tmpResult5.useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
   const tmp12 = closure_10();
   let nick;
@@ -93,7 +93,7 @@ export default function ConjureAppProfileCreator(creator) {
     nick = stateFromStores1.nick;
   }
   if (nick == null) {
-    const tmpResult6 = tmp(5596);
+    const tmpResult6 = tmp(5598);
     nick = tmpResult6.getName(creator);
   }
   let footer;
@@ -105,7 +105,7 @@ export default function ConjureAppProfileCreator(creator) {
   obj5 = {
     style: tmp12.creator,
     accessibilityRole: "button",
-    accessibilityLabel: intl.formatToPlainString(guildId(4497).ThorDA, { name: nick }),
+    accessibilityLabel: intl.formatToPlainString(guildId(4499).ThorDA, { name: nick }),
     onPress() {
       dependencyMap();
       const obj = { userId: creator.id };
@@ -118,11 +118,11 @@ export default function ConjureAppProfileCreator(creator) {
   const Avatar = tmp(1189).Avatar;
   items3 = [closure_8(Avatar, obj6), ];
   const obj7 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, style: tmp12.text, children: format(ThorDA, obj12) };
-  const Text = tmp(5923).Text;
+  const Text = tmp(5925).Text;
   const intl2 = tmp(1114).intl;
   format = intl2.format;
   let tmp14Result = "dot" === stateFromStores;
-  ThorDA = tmp7(4497).ThorDA;
+  ThorDA = tmp7(4499).ThorDA;
   const Fragment = react.Fragment;
   tmp18 = closure_4;
   tmp19 = guildId;
@@ -136,7 +136,7 @@ export default function ConjureAppProfileCreator(creator) {
   }
   const items4 = [tmp14Result, ];
   let tmp21 = "username" === stateFromStores;
-  const Text2 = tmp(5923).Text;
+  const Text2 = tmp(5925).Text;
   if (tmp21) {
     tmp21 = null != colorString;
   }

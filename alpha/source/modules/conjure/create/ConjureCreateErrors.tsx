@@ -1,13 +1,13 @@
-// Module ID: 7990
-// Function ID: 7991
+// Module ID: 7992
+// Function ID: 7993
 // Name: ConjureCreateErrors
-// Dependencies: [1071, 1114, 4497, 2]
+// Dependencies: [1071, 1114, 4499, 2]
 // Exports: classifyCreateFailure, createFailureStatus, getConjureCreateErrorMessage
 
-// Module 7990 (ConjureCreateErrors)
+// Module 7992 (ConjureCreateErrors)
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
+import _modDef4499 from "module_4499" /* 4499 */;
 import size from "module_2" /* 2 */;
 
 const AbortCodes = Constants.AbortCodes;
@@ -69,12 +69,12 @@ export function getConjureCreateErrorMessage(reason) {
   }
   if ("project_limit" === str) {
     const intl3 = intl4.intl;
-    return intl3.string(_modDef4497["lh+h/p"]);
+    return intl3.string(_modDef4499["lh+h/p"]);
   } else if ("rate_limited" === str) {
     const intl2 = intl4.intl;
-    return intl2.string(_modDef4497.zBENJU);
+    return intl2.string(_modDef4499.zBENJU);
   } else {
     const intl = intl4.intl;
-    return intl.string(_modDef4497["9m86fn"]);
+    return intl.string(_modDef4499["9m86fn"]);
   }
 }

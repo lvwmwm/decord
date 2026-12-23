@@ -1,20 +1,20 @@
-// Module ID: 17616
-// Function ID: 17617
+// Module ID: 17618
+// Function ID: 17619
 // Name: OrbsArcadeStore
-// Dependencies: [32, 9749, 502, 17617, 17618, 17619, 504, 572, 2]
+// Dependencies: [32, 9751, 502, 17619, 17620, 17621, 504, 572, 2]
 
-// Module 17616 (OrbsArcadeStore)
+// Module 17618 (OrbsArcadeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17617 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17618 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17619 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17620 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9749 */;
+import VirtualCurrencyStore from "VirtualCurrencyStore" /* 9751 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const orbs_arcade_game_state = tmp(17619);
+const orbs_arcade_game_state = tmp(17621);
 function handleBalanceChange(balance) {
   let tmp8;
   let tmp9;

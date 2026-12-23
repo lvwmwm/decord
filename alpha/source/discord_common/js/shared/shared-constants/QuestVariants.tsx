@@ -1,9 +1,9 @@
-// Module ID: 6270
-// Function ID: 6271
+// Module ID: 6272
+// Function ID: 6273
 // Name: QuestVariants
 // Dependencies: [2]
 
-// Module 6270 (QuestVariants)
+// Module 6272 (QuestVariants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestVariants.tsx");

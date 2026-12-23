@@ -1,16 +1,16 @@
-// Module ID: 6822
-// Function ID: 6823
+// Module ID: 6824
+// Function ID: 6825
 // Name: useCanReapplyToRejectedMemberVerificationApplication
-// Dependencies: [5, 32, 19, 6022, 5766, 1071, 504, 6823, 2]
+// Dependencies: [5, 32, 19, 6024, 5768, 1071, 504, 6825, 2]
 // Exports: useCanReapplyToRejectedMemberVerificationApplication
 
-// Module 6822 (useCanReapplyToRejectedMemberVerificationApplication)
+// Module 6824 (useCanReapplyToRejectedMemberVerificationApplication)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import InviteStore from "InviteStore" /* 6022 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5766 */;
+import InviteStore from "InviteStore" /* 6024 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5768 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

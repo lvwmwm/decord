@@ -1,22 +1,22 @@
-// Module ID: 16922
-// Function ID: 16923
+// Module ID: 16924
+// Function ID: 16925
 // Name: AuthCommandsFactory
-// Dependencies: [32, 5, 2174, 2151, 1392, 6081, 1071, 14750, 1088, 510, 7959, 2160, 8068, 11221, 8079, 8074, 8081, 5333, 1083, 1289, 572, 16853, 6040, 1496, 16871, 2]
+// Dependencies: [32, 5, 2174, 2151, 1392, 6083, 1071, 14752, 1088, 510, 7961, 2160, 8070, 11223, 8081, 8076, 8083, 5335, 1083, 1289, 572, 16855, 6042, 1496, 16873, 2]
 // Exports: default
 
-// Module 16922 (AuthCommandsFactory)
+// Module 16924 (AuthCommandsFactory)
 import Storage3 from "Storage" /* 510 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import RPCErrorDefault from "RPCError" /* 7959 */;
-import socketFrameVisibility from "socketFrameVisibility" /* 16871 */;
+import RPCErrorDefault from "RPCError" /* 7961 */;
+import socketFrameVisibility from "socketFrameVisibility" /* 16873 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
 import UserStore from "UserStore" /* 1392 */;
-import Constants_mod from "Constants" /* 6081 */;
+import Constants_mod from "Constants" /* 6083 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import LeakyBucket_mod from "LeakyBucket" /* 14750 */;
+import LeakyBucket_mod from "LeakyBucket" /* 14752 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -612,7 +612,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
   let obj2 = require("CONTEXT_MENU_ICON_NAMES");
   let obj3 = {
     handler(socket) {
-      const f145934 = function(result) {
+      const f145970 = function(result) {
         let access_token;
         let expires_in;
         let scope;
@@ -718,7 +718,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
                   let obj3 = { client_id: tmp, scope: IDENTIFY, response_type: "token", signal, isSocketRpcPrivateScope: false };
                   let tmp8 = signal;
                   const promise = authorizeWithPrompt(obj3, closure_0, closure_1);
-                  return promise.then(f145934);
+                  return promise.then(f145970);
                 } else {
                   let str = "Trying to call a non-function";
                   throw new TypeError("Trying to call a non-function");
@@ -727,7 +727,7 @@ export default function createAuthCommandHandlers(arg0, arg1) {
             } else {
               let obj3 = { client_id: id, scope: IDENTIFY, response_type: "token", signal, isSocketRpcPrivateScope: false };
               let promise = authorizeWithPrompt(obj3, socket, signal);
-              catchPromise = promise.then(f145934);
+              catchPromise = promise.then(f145970);
             }
             return catchPromise;
           }

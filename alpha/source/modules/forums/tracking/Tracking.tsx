@@ -1,21 +1,21 @@
-// Module ID: 8446
-// Function ID: 8447
+// Module ID: 8448
+// Function ID: 8449
 // Name: Tracking
-// Dependencies: [5248, 8447, 8449, 8450, 1071, 5783, 8451, 1259, 8462, 8463, 1383, 8467, 2]
+// Dependencies: [5250, 8449, 8451, 8452, 1071, 5785, 8453, 1259, 8464, 8465, 1383, 8469, 2]
 // Exports: maybeTrackForumNewPostDraftCreated, trackForumAddMediaToOriginalPostClicked, trackForumChannelMediaUploaderClicked, trackForumChannelSeenBatch, trackForumCreateNewPostClick, trackForumCreateNewPostKeybindUsed, trackForumCreateNewPostStarted, trackForumEnableAutomodClicked, trackForumLayoutUpdated, trackForumMorePostsLoaded, trackForumNewPostCleared, trackForumOnboardingClicked, trackForumPostClicked, trackForumPostCreated, trackForumPostLinkCopied, trackForumPostSidebarViewed, trackForumPreviewPostClicked, trackForumScrolled, trackForumSearchCleared, trackForumSearched, trackForumSortOrderUpdated, trackForumTagFilterClicked, trackForumUpsellModalClicked, trackForumUpsellModalViewed, trackMobileForumComposerDismissed, trackMobileForumComposerOpened
 
-// Module 8446 (Tracking)
+// Module 8448 (Tracking)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5783 */;
-import DraftStore2 from "DraftStore" /* 8447 */;
-import TrackingUtils from "TrackingUtils" /* 8451 */;
-import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8462 */;
-import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8463 */;
-import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8467 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8449 */;
-import ForumSearchStore from "ForumSearchStore" /* 8450 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
+import DraftStore2 from "DraftStore" /* 8449 */;
+import TrackingUtils from "TrackingUtils" /* 8453 */;
+import ThreadAnalyticsUtils from "ThreadAnalyticsUtils" /* 8464 */;
+import getChannelOpenedMetadata from "getChannelOpenedMetadata" /* 8465 */;
+import trackChannelOpenedClickstreamDefault from "trackChannelOpenedClickstream" /* 8469 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8451 */;
+import ForumSearchStore from "ForumSearchStore" /* 8452 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 

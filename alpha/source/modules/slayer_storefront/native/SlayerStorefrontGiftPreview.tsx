@@ -1,18 +1,18 @@
-// Module ID: 12289
-// Function ID: 12290
+// Module ID: 12291
+// Function ID: 12292
 // Name: SlayerStorefrontGiftPreview
-// Dependencies: [19, 17, 21, 5396, 9055, 5923, 1114, 12290, 4367, 2]
+// Dependencies: [19, 17, 21, 5398, 9057, 5925, 1114, 12292, 4369, 2]
 // Exports: default
 
-// Module 12289 (SlayerStorefrontGiftPreview)
+// Module 12291 (SlayerStorefrontGiftPreview)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 9055 */;
-import InfoBox from "InfoBox" /* 12290 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 9057 */;
+import InfoBox from "InfoBox" /* 12292 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const InfoBoxDefault = InfoBox;
@@ -38,7 +38,7 @@ function WarningBox(application) {
     if (mobileAccountLinkingDisabled) {
       const formatToPlainString2 = intl.formatToPlainString;
       let name;
-      const BMMo2K = tmp4(4367).BMMo2K;
+      const BMMo2K = tmp4(4369).BMMo2K;
       if (application != null) {
         name = application.name;
       }

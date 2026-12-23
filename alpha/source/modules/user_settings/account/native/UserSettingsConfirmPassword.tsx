@@ -1,24 +1,24 @@
-// Module ID: 7526
-// Function ID: 7527
+// Module ID: 7528
+// Function ID: 7529
 // Name: UserSettingsConfirmPassword
-// Dependencies: [5, 32, 19, 17, 1392, 1071, 21, 5396, 575, 7527, 504, 7528, 6076, 1245, 1114, 7530, 5923, 7133, 7485, 5937, 2]
+// Dependencies: [5, 32, 19, 17, 1392, 1071, 21, 5398, 575, 7529, 504, 7530, 6078, 1245, 1114, 7532, 5925, 7135, 7487, 5939, 2]
 // Exports: UserSettingsConfirmPasswordWrapped
 
-// Module 7526 (UserSettingsConfirmPassword)
+// Module 7528 (UserSettingsConfirmPassword)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import FreeFormErrorLabelDefault from "FreeFormErrorLabel" /* 7485 */;
-import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7527 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7528 */;
-import UserSettingsAccountUnverifiedHeaderDefault from "UserSettingsAccountUnverifiedHeader" /* 7530 */;
+import FreeFormErrorLabelDefault from "FreeFormErrorLabel" /* 7487 */;
+import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7529 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;
+import UserSettingsAccountUnverifiedHeaderDefault from "UserSettingsAccountUnverifiedHeader" /* 7532 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -32,9 +32,9 @@ let obj3;
 let tmp3;
 let unpackModuleId;
 const intl5 = tmp3(1114);
-const Text_Text = tmp3(5923);
-const components_Button_Button = tmp3(5937);
-const TextInput_TextInput = tmp3(7133);
+const Text_Text = tmp3(5925);
+const components_Button_Button = tmp3(5939);
+const TextInput_TextInput = tmp3(7135);
 let _slicedToArray = _slicedToArray_mod;
 ({ View: metroRequire, ScrollView: metroImportDefault } = react_native);
 const UserSettingsSections = Constants.UserSettingsSections;

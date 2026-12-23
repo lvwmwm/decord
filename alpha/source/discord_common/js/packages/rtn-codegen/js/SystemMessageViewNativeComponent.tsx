@@ -1,9 +1,9 @@
-// Module ID: 10256
-// Function ID: 10257
+// Module ID: 10258
+// Function ID: 10259
 // Name: SystemMessageViewNativeComponent
 // Dependencies: [17, 65, 2]
 
-// Module 10256 (SystemMessageViewNativeComponent)
+// Module 10258 (SystemMessageViewNativeComponent)
 import react_native from "react-native" /* 17 */;
 import module_65 from "module_65" /* 65 */;
 import size from "module_2" /* 2 */;

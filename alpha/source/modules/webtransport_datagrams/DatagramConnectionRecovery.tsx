@@ -1,11 +1,11 @@
-// Module ID: 16002
-// Function ID: 16003
+// Module ID: 16004
+// Function ID: 16005
 // Name: DatagramConnectionRecovery
-// Dependencies: [16003, 16000, 2]
+// Dependencies: [16005, 16002, 2]
 
-// Module 16002 (DatagramConnectionRecovery)
-import DatagramEvent from "DatagramEvent" /* 16000 */;
-import DatagramRecoveryDefault from "DatagramRecovery" /* 16003 */;
+// Module 16004 (DatagramConnectionRecovery)
+import DatagramEvent from "DatagramEvent" /* 16002 */;
+import DatagramRecoveryDefault from "DatagramRecovery" /* 16005 */;
 import size from "module_2" /* 2 */;
 
 let c1;

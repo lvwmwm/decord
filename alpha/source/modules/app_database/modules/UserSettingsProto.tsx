@@ -1,9 +1,9 @@
-// Module ID: 9965
-// Function ID: 9966
+// Module ID: 9967
+// Function ID: 9968
 // Name: UserSettingsProto
-// Dependencies: [5, 1234, 502, 3, 5275, 5292, 12, 2]
+// Dependencies: [5, 1234, 502, 3, 5277, 5294, 12, 2]
 
-// Module 9965 (UserSettingsProto)
+// Module 9967 (UserSettingsProto)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;

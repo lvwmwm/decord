@@ -1,13 +1,13 @@
-// Module ID: 8021
-// Function ID: 8022
+// Module ID: 8023
+// Function ID: 8024
 // Name: leaveFrame
-// Dependencies: [5577, 1258, 572, 2]
+// Dependencies: [5579, 1258, 572, 2]
 // Exports: leaveFrame
 
-// Module 8021 (leaveFrame)
+// Module 8023 (leaveFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
-import FramesStore from "FramesStore" /* 5577 */;
+import FramesStore from "FramesStore" /* 5579 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/frames/leaveFrame.tsx");

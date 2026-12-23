@@ -1,16 +1,16 @@
-// Module ID: 7781
-// Function ID: 7782
+// Module ID: 7783
+// Function ID: 7784
 // Name: UserGuildSettingsManager
-// Dependencies: [5, 7782, 5248, 1071, 1088, 1289, 7783, 2]
+// Dependencies: [5, 7784, 5250, 1071, 1088, 1289, 7785, 2]
 
-// Module 7781 (UserGuildSettingsManager)
+// Module 7783 (UserGuildSettingsManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7782 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7784 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;
 
 let body, c3, c4, c6, c7, channel, collapsedCategories, guilds;

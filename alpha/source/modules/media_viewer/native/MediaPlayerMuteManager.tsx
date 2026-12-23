@@ -1,9 +1,9 @@
-// Module ID: 9105
-// Function ID: 9106
+// Module ID: 9107
+// Function ID: 9108
 // Name: MediaPlayerMuteManager
 // Dependencies: [17, 560, 1266, 2]
 
-// Module 9105 (MediaPlayerMuteManager)
+// Module 9107 (MediaPlayerMuteManager)
 import react_native from "react-native" /* 17 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;

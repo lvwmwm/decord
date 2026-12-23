@@ -1,10 +1,10 @@
-// Module ID: 5426
-// Function ID: 5427
+// Module ID: 5428
+// Function ID: 5429
 // Name: HexagonCampaignExperiment
 // Dependencies: [1456, 2]
 // Exports: getIsHexagonCampaignEnabled, useIsHexagonCampaignEnabled
 
-// Module 5426 (HexagonCampaignExperiment)
+// Module 5428 (HexagonCampaignExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

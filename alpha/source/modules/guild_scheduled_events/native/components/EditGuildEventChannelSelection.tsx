@@ -1,24 +1,24 @@
-// Module ID: 9387
-// Function ID: 9388
+// Module ID: 9389
+// Function ID: 9390
 // Name: EditGuildEventChannelSelection
-// Dependencies: [19, 17, 5328, 5338, 1392, 6034, 1071, 21, 5396, 9385, 9371, 6020, 504, 6918, 9373, 9374, 1114, 5923, 7020, 2027, 9388, 9344, 5832, 9369, 2128, 1189, 9370, 2]
+// Dependencies: [19, 17, 5330, 5340, 1392, 6036, 1071, 21, 5398, 9387, 9373, 6022, 504, 6920, 9375, 9376, 1114, 5925, 7022, 2027, 9390, 9346, 5834, 9371, 2128, 1189, 9372, 2]
 // Exports: default
 
-// Module 9387 (EditGuildEventChannelSelection)
+// Module 9389 (EditGuildEventChannelSelection)
 import react_native from "react-native" /* 17 */;
 import intl3 from "intl" /* 1114 */;
 import KeyboardManagerUtilsAll from "KeyboardManagerUtils" /* 2027 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import StageChannelUpsellDefault from "StageChannelUpsell" /* 9388 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import StageChannelUpsellDefault from "StageChannelUpsell" /* 9390 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6034 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let constants;
@@ -58,11 +58,11 @@ export default function EditGuildEventChannelSelection(guild) {
   let closure_5 = tmp2;
   let tmp3 = guild;
   let tmp4 = dependencyMap;
-  let obj = guild(9385);
+  let obj = guild(9387);
   let closure_6 = obj.useGetEventChannelsByType(guild.id, channelType);
-  let obj2 = guild(9371);
+  let obj2 = guild(9373);
   const length = obj2.useChannelsUserCanStartStageIn(guild);
-  const tmp6 = channel(6020)(channel);
+  const tmp6 = channel(6022)(channel);
   let obj3 = guild(504);
   const items = [closure_5];
   let closure_8 = obj3.useStateFromStores(items, () => PermissionStore.can(constants.MANAGE_CHANNELS, guild));
@@ -71,16 +71,16 @@ export default function EditGuildEventChannelSelection(guild) {
   const obj4 = guild(504);
   constants = obj4.useStateFromStores(items1, () => GuildScheduledEventStore.getGuildScheduledEvent(guildEventId), items2);
   if (null != channel) {
-    const tmp3Result = tmp3(6918);
+    const tmp3Result = tmp3(6920);
     channelIcon = tmp3Result.getChannelIcon(channel);
   } else {
-    channelIcon = tmp5(9373);
+    channelIcon = tmp5(9375);
   }
   if (null != channel) {
-    const tmp3Result2 = tmp3(6918);
+    const tmp3Result2 = tmp3(6920);
     LocationIcon = tmp3Result2.getChannelIconComponent(channel);
   } else {
-    LocationIcon = tmp3(9374).LocationIcon;
+    LocationIcon = tmp3(9376).LocationIcon;
   }
   let intl = tmp3(1114).intl;
   let string = intl.string;
@@ -96,7 +96,7 @@ export default function EditGuildEventChannelSelection(guild) {
   let tmp10 = View;
   items4 = [, ];
   const obj6 = { style: tmp.channelTypeText, variant: "body-sm/semibold", color: "text-subtle", children: stringResult };
-  items4[0] = closure_11(tmp3(5923).Heading, obj6);
+  items4[0] = closure_11(tmp3(5925).Heading, obj6);
   const obj7 = {
     start: true,
     end: true,
@@ -137,7 +137,7 @@ export default function EditGuildEventChannelSelection(guild) {
       }
       const openLazy = ActionSheetActionCreatorsDefault.openLazy;
       ActionSheetActionCreatorsDefault;
-      const tmp10 = asyncRequire(9369, tmp.paths);
+      const tmp10 = asyncRequire(9371, tmp.paths);
       const intl = intl3.intl;
       const string = intl.string;
       const t = intl3.t;
@@ -169,11 +169,11 @@ export default function EditGuildEventChannelSelection(guild) {
       openLazy(tmp10, "SelectUpdatesChannel", obj3);
     },
     icon: tmp11Result,
-    label: closure_11(tmp3(5923).Text, { variant: "body-md/medium", color: "interactive-text-active", children: tmp6 }),
+    label: closure_11(tmp3(5925).Text, { variant: "body-md/medium", color: "interactive-text-active", children: tmp6 }),
     trailing: closure_11(Icon, obj9),
     arrow: false
   };
-  const TableRow = tmp3(7020).TableRow;
+  const TableRow = tmp3(7022).TableRow;
   intl2 = tmp3(1114).intl;
   tmp12 = tmp6;
   if (null != LocationIcon) {
@@ -182,7 +182,7 @@ export default function EditGuildEventChannelSelection(guild) {
     const obj8 = { source: channelIcon };
     tmp11Result = tmp11(tmp3(1189).Icon, obj8);
   }
-  obj9 = { source: channel(9370) };
+  obj9 = { source: channel(9372) };
   Icon = tmp3(1189).Icon;
   items4[1] = closure_11(TableRow, obj7);
   return tmp9(tmp10, obj5);

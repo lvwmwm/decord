@@ -1,17 +1,17 @@
-// Module ID: 12205
-// Function ID: 12206
+// Module ID: 12207
+// Function ID: 12208
 // Name: SafetyToolsActionSheetHeader
-// Dependencies: [19, 17, 21, 5396, 575, 12196, 7048, 5923, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 12198, 7050, 5925, 2]
 // Exports: default
 
-// Module 12205 (SafetyToolsActionSheetHeader)
+// Module 12207 (SafetyToolsActionSheetHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 7048 */;
-import SafetyToolsActionCreators from "SafetyToolsActionCreators" /* 12196 */;
+import NavigatorHeader from "NavigatorHeader" /* 7050 */;
+import SafetyToolsActionCreators from "SafetyToolsActionCreators" /* 12198 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

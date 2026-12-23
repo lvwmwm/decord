@@ -1,19 +1,19 @@
-// Module ID: 17696
-// Function ID: 17697
+// Module ID: 17698
+// Function ID: 17699
 // Name: QuestJoinServerSheet
-// Dependencies: [19, 21, 5396, 575, 8907, 7816, 7821, 1114, 17697, 2]
+// Dependencies: [19, 21, 5398, 575, 8909, 7818, 7823, 1114, 17699, 2]
 // Exports: default
 
-// Module 17696 (QuestJoinServerSheet)
+// Module 17698 (QuestJoinServerSheet)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
-import ActionSheetHeaderBar2 from "ActionSheetHeaderBar" /* 7821 */;
-import react2 from "react" /* 8907 */;
-import QuestJoinServerContentDefault from "QuestJoinServerContent" /* 17697 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
+import ActionSheetHeaderBar2 from "ActionSheetHeaderBar" /* 7823 */;
+import react2 from "react" /* 8909 */;
+import QuestJoinServerContentDefault from "QuestJoinServerContent" /* 17699 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let c3;

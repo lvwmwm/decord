@@ -1,21 +1,21 @@
-// Module ID: 15203
-// Function ID: 15204
+// Module ID: 15205
+// Function ID: 15206
 // Name: MediaViewer
-// Dependencies: [32, 19, 17, 21, 1383, 9104, 7832, 7859, 9135, 15204, 1662, 15188, 9170, 15206, 5917, 5949, 1715, 10131, 15207, 10133, 2]
+// Dependencies: [32, 19, 17, 21, 1383, 9106, 7834, 7861, 9137, 15206, 1662, 15190, 9172, 15208, 5919, 5951, 1715, 10133, 15209, 10135, 2]
 
-// Module 15203 (MediaViewer)
+// Module 15205 (MediaViewer)
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import useBackPressHandlerDefault from "useBackPressHandler" /* 5917 */;
-import timing_timing from "timing/timing" /* 5949 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7832 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
-import useVideoControls from "useVideoControls" /* 9104 */;
-import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 9135 */;
-import DeviceOrientation from "DeviceOrientation" /* 9170 */;
-import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 15188 */;
-import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 15204 */;
-import useMediaViewerPanGesture from "useMediaViewerPanGesture" /* 15206 */;
+import useBackPressHandlerDefault from "useBackPressHandler" /* 5919 */;
+import timing_timing from "timing/timing" /* 5951 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7834 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import useVideoControls from "useVideoControls" /* 9106 */;
+import MediaViewerDimensionsContext from "MediaViewerDimensionsContext" /* 9137 */;
+import DeviceOrientation from "DeviceOrientation" /* 9172 */;
+import MediaViewerEntranceJankExperiment from "MediaViewerEntranceJankExperiment" /* 15190 */;
+import useMediaViewerClosePositionDefault from "useMediaViewerClosePosition" /* 15206 */;
+import useMediaViewerPanGesture from "useMediaViewerPanGesture" /* 15208 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -33,9 +33,9 @@ let obj2;
 let obj3;
 let tmp;
 const _modDef1662 = tmp(1662);
-const StatusBarDefault = tmp(10131);
-const HomeIndicatorDefault = tmp(10133);
-const MediaViewerPagerDefault = tmp(15207);
+const StatusBarDefault = tmp(10133);
+const HomeIndicatorDefault = tmp(10135);
+const MediaViewerPagerDefault = tmp(15209);
 function handleOrientationChange() {
   const tmp = closure_9;
   if (tmp) {

@@ -1,17 +1,17 @@
-// Module ID: 19534
-// Function ID: 19535
+// Module ID: 19536
+// Function ID: 19537
 // Name: conjurePreviewOpenDestination
-// Dependencies: [19, 5248, 5328, 5338, 1392, 7995, 1071, 6020, 15145, 11057, 5552, 5579, 504, 2]
+// Dependencies: [19, 5250, 5330, 5340, 1392, 7997, 1071, 6022, 15147, 11059, 5554, 5581, 504, 2]
 // Exports: useConjurePreviewOpenDestination
 
-// Module 19534 (conjurePreviewOpenDestination)
-import conjureAppChannelNameDefault from "conjureAppChannelName" /* 15145 */;
+// Module 19536 (conjurePreviewOpenDestination)
+import conjureAppChannelNameDefault from "conjureAppChannelName" /* 15147 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7995 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7997 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

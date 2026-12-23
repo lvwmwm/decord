@@ -1,8 +1,9 @@
 // Module ID: 7380
 // Function ID: 7381
-// Dependencies: []
-// Exports: useBottomSheetSpringConfigs
+// Dependencies: [7381]
 
 // Module 7380
+import _modDef7381 from "module_7381" /* 7381 */;
 
-export const useBottomSheetSpringConfigs = (arg0) => arg0;
+
+export default _modDef7381;

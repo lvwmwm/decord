@@ -1,37 +1,37 @@
-// Module ID: 14747
-// Function ID: 14748
+// Module ID: 14749
+// Function ID: 14750
 // Name: RPCHelpers
-// Dependencies: [5, 2174, 2151, 5251, 5260, 2140, 6331, 5784, 1392, 5588, 6081, 1071, 1384, 5970, 1088, 12, 7958, 6226, 14748, 6019, 7957, 1386, 6040, 1289, 7959, 5581, 14750, 2]
+// Dependencies: [5, 2174, 2151, 5253, 5262, 2140, 6333, 5786, 1392, 5590, 6083, 1071, 1384, 5972, 1088, 12, 7960, 6228, 14750, 6021, 7959, 1386, 6042, 1289, 7961, 5583, 14752, 2]
 // Exports: containsSameValues, getDeprecatedVoiceSettingsWithShortcut, getVoiceConnectionState, getVoiceSettingsWithShortcut, hasMessageReadPermission, isMatchingOrigin, processSocketThrottlers, transformApplicationRelationship, transformBaseRelationship, transformBigFlag, transformChannel, transformGuildMember, transformRole, transformVoiceState, validateActivityInvite, validateApplication, validateOriginAndUpdateSocket, validatePostMessageTransport, validateSocketApplication
 
-// Module 14747 (RPCHelpers)
+// Module 14749 (RPCHelpers)
 import _modDef12 from "module_12" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import urlParseDefault from "urlParse" /* 1386 */;
-import ChannelRecord from "ChannelRecord" /* 5251 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5581 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6019 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 6040 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6226 */;
-import transformUserDefault from "transformUser" /* 7957 */;
-import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 7958 */;
-import RPCErrorDefault from "RPCError" /* 7959 */;
-import transformMessage from "transformMessage" /* 14748 */;
-import LeakyBucketDefault from "LeakyBucket" /* 14750 */;
+import ChannelRecord from "ChannelRecord" /* 5253 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5583 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 6042 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
+import transformUserDefault from "transformUser" /* 7959 */;
+import transformAvatarDecorationDefault from "transformAvatarDecoration" /* 7960 */;
+import RPCErrorDefault from "RPCError" /* 7961 */;
+import transformMessage from "transformMessage" /* 14750 */;
+import LeakyBucketDefault from "LeakyBucket" /* 14752 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import MessageStore from "MessageStore" /* 6331 */;
-import PresenceStore from "PresenceStore" /* 5784 */;
+import MessageStore from "MessageStore" /* 6333 */;
+import PresenceStore from "PresenceStore" /* 5786 */;
 import UserStore from "UserStore" /* 1392 */;
-import VoiceStateStore from "VoiceStateStore" /* 5588 */;
-import Constants_mod from "Constants" /* 6081 */;
+import VoiceStateStore from "VoiceStateStore" /* 5590 */;
+import Constants_mod from "Constants" /* 6083 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import URLUtils from "URLUtils" /* 1384 */;
-import RegexUtils_mod from "RegexUtils" /* 5970 */;
+import RegexUtils_mod from "RegexUtils" /* 5972 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -617,18 +617,18 @@ export function getDeprecatedVoiceSettingsWithShortcut(fn) {
   let sorted;
   let sorted1;
   let tmp2;
-  const f136078 = (index, index2) => index.index - index2.index;
-  const f136079 = (id) => ({ id: id.id, name: id.name });
+  const f136111 = (index, index2) => index.index - index2.index;
+  const f136112 = (id) => ({ id: id.id, name: id.name });
   const settings = MediaEngineStore.getSettings();
   obj = { input: obj3, output: obj5, mode: { type: settings.mode, auto_threshold: settings.modeOptions.autoThreshold, threshold: settings.modeOptions.threshold, shortcut: tmp2, delay: settings.modeOptions.delay }, automatic_gain_control: null, echo_cancellation: null, noise_suppression: null, qos: null, silence_warning: null, deaf: null, mute: null };
-  obj3 = { available_devices: sorted.map(f136079), device_id: null, volume: null };
+  obj3 = { available_devices: sorted.map(f136112), device_id: null, volume: null };
   tmp2 = fn(settings);
   const values = Object.values(MediaEngineStore.getInputDevices());
-  sorted = values.sort(f136078);
+  sorted = values.sort(f136111);
   ({ inputDeviceId: obj2.device_id, inputVolume: obj2.volume } = settings);
-  obj5 = { available_devices: sorted1.map(f136079), device_id: null, volume: null };
+  obj5 = { available_devices: sorted1.map(f136112), device_id: null, volume: null };
   const values2 = Object.values(MediaEngineStore.getOutputDevices());
-  sorted1 = values2.sort(f136078);
+  sorted1 = values2.sort(f136111);
   ({ outputDeviceId: obj4.device_id, outputVolume: obj4.volume } = settings);
   ({ automaticGainControl: obj.automatic_gain_control, echoCancellation: obj.echo_cancellation, noiseSuppression: obj.noise_suppression, qos: obj.qos, silenceWarning: obj.silence_warning, deaf: obj.deaf, mute: obj.mute } = settings);
   return obj;

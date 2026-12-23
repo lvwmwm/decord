@@ -1,16 +1,16 @@
-// Module ID: 19608
-// Function ID: 19609
+// Module ID: 19610
+// Function ID: 19611
 // Name: ConjureClarification
-// Dependencies: [5248, 5338, 1392, 1071, 7976, 1114, 4497, 6020, 19609, 2]
+// Dependencies: [5250, 5340, 1392, 1071, 7978, 1114, 4499, 6022, 19611, 2]
 // Exports: clarificationAnswerAttachments, clarificationAnswersPayload, clarificationChannelEntities, clarificationChannelType, clarificationDraftAnswer, clarificationDraftPlaceholder, clarificationEntities, clarificationPickerPlaceholder, clarificationShowsOtherAnswer, entityAnswer, followingClarificationStep, formatClarificationAnswers, isClarificationComplete, isTypedClarificationQuestion, liveClarification, nextClarificationStep, skippedClarificationAnswers, submitClarificationAnswers, toggleClarificationOption, uploadNoteAnswer
 
-// Module 19608 (ConjureClarification)
+// Module 19610 (ConjureClarification)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import conjureChatTurns from "conjureChatTurns" /* 7976 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import conjureChatTurns from "conjureChatTurns" /* 7978 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
@@ -22,7 +22,7 @@ let items1;
 let items2;
 let items3;
 let items4;
-const f121188 = (answer) => {
+const f121218 = (answer) => {
   let tmp = null != answer.answer;
   if (tmp) {
     const str = answer.answer.text;
@@ -30,7 +30,7 @@ const f121188 = (answer) => {
   }
   return tmp;
 };
-const f121189 = (answer) => {
+const f121219 = (answer) => {
   const sum = answer.index + 1;
   const str = answer.answer.text;
   return "" + sum + ". " + answer.question.question + " \u2192 " + str.trim();
@@ -77,11 +77,11 @@ const ChannelTypes = Constants.ChannelTypes;
 let closure_7 = { [ChannelTypes.GUILD_TEXT]: "text", [ChannelTypes.GUILD_VOICE]: "voice", [ChannelTypes.GUILD_CATEGORY]: "category", [ChannelTypes.GUILD_ANNOUNCEMENT]: "announcement", [ChannelTypes.GUILD_STAGE_VOICE]: "stage", [ChannelTypes.GUILD_FORUM]: "forum", [ChannelTypes.GUILD_MEDIA]: "media" };
 let closure_8 = { channel: "#", role: "@", user: "@", project: "", server: "" };
 let obj = { channel: items, role: items1, user: items2, project: items3, server: items4 };
-items = [_modDef4497["9+dfPT"], _modDef4497.pGSJqE];
-items1 = [_modDef4497["2VkCoD"], _modDef4497.c8YlX8];
-items2 = [_modDef4497.GZIAxl, _modDef4497["4bptbQ"]];
-items3 = [_modDef4497.twlOb6, _modDef4497.twlOb6];
-items4 = [_modDef4497.ZWXDeI, _modDef4497.ZWXDeI];
+items = [_modDef4499["9+dfPT"], _modDef4499.pGSJqE];
+items1 = [_modDef4499["2VkCoD"], _modDef4499.c8YlX8];
+items2 = [_modDef4499.GZIAxl, _modDef4499["4bptbQ"]];
+items3 = [_modDef4499.twlOb6, _modDef4499.twlOb6];
+items4 = [_modDef4499.ZWXDeI, _modDef4499.ZWXDeI];
 let result = size.fileFinishedImporting("modules/conjure/clarification/ConjureClarification.tsx");
 
 export function liveClarification(memo) {
@@ -117,7 +117,7 @@ export function liveClarification(memo) {
           obj = conjureChatTurns;
           if (!obj.isOutsideTurn(tmp5)) {
             if (null == tmp5.in_reply_to) {
-              let tmp7Result = tmp7(7976);
+              let tmp7Result = tmp7(7978);
               return null;
             }
           }
@@ -143,7 +143,7 @@ export function clarificationDraftPlaceholder(options) {
   if (tmp2) {
     tmp2 = null == options.input;
   }
-  const tmp4 = _modDef4497;
+  const tmp4 = _modDef4499;
   return string(tmp2 ? tmp4.yLN1x6 : tmp4["tOC+tn"]);
 }
 export function isClarificationComplete(questions, arg1) {
@@ -284,8 +284,8 @@ export function skippedClarificationAnswers(clarification, arg1, bound) {
     } else {
       const questions1 = clarification.questions;
       const mapped = questions1.map((question, index) => ({ question, index, answer: closure_0[question.id] }));
-      const found = mapped.filter(f121188);
-      const mapped1 = found.map(f121189);
+      const found = mapped.filter(f121218);
+      const mapped1 = found.map(f121219);
       tmp10 = null;
     }
     return tmp10;
@@ -295,8 +295,8 @@ export function formatClarificationAnswers(questions, arg1) {
   let closure_0 = arg1;
   questions = questions.questions;
   const mapped = questions.map((question, index) => ({ question, index, answer: closure_0[question.id] }));
-  const found = mapped.filter(f121188);
-  const mapped1 = found.map(f121189);
+  const found = mapped.filter(f121218);
+  const mapped1 = found.map(f121219);
   return mapped1.join("\n");
 }
 export function toggleClarificationOption(options, arr, id) {
@@ -329,7 +329,7 @@ export function uploadNoteAnswer(upload, kind, str) {
             tmp = null;
             if ("multi" === kind.kind) {
               if (null != kind.attachment) {
-                const obj2 = { kind: "image", attachment: kind.attachment, text: intl.string(_modDef4497.wTsP5l) };
+                const obj2 = { kind: "image", attachment: kind.attachment, text: intl.string(_modDef4499.wTsP5l) };
                 intl = intl3.intl;
                 tmp = obj2;
               } else {
@@ -393,7 +393,7 @@ export function clarificationEntities(project, items, arg2, arg3) {
     let tmp;
     let closure_0 = id;
     obj = { id, name: tmp };
-    tmp = f121200(id);
+    tmp = f121230(id);
     if (tmp == null) {
       const found = closure_2.find((id) => id.id === closure_0);
       let name;
@@ -450,7 +450,7 @@ export function clarificationChannelEntities(stateFromStores1, arg1) {
   let closure_0 = stateFromStores1;
   const items = [stateFromStores1.id];
   let channel = "channel";
-  const f121200 = () => {
+  const f121230 = () => {
     obj = channel(dependencyMap[7]);
     return obj.computeChannelName(channel, user, RelationshipStore);
   };
@@ -461,7 +461,7 @@ export function clarificationChannelEntities(stateFromStores1, arg1) {
     let tmp;
     let closure_0 = id;
     obj = { id, name: tmp };
-    tmp = f121200(id);
+    tmp = f121230(id);
     if (tmp == null) {
       const found = closure_2.find((id) => id.id === closure_0);
       let name;
@@ -569,7 +569,7 @@ export function clarificationPickerPlaceholder(input, arg1, channel_filter) {
     if ("category" === channel_filter) {
       const intl2 = intl3.intl;
       const string2 = intl2.string;
-      const tmp7 = _modDef4497;
+      const tmp7 = _modDef4499;
       string2Result = string2(arg1 ? tmp7.PGwenO : tmp7["8sgO6Y"]);
     }
     return string2Result;
@@ -686,8 +686,8 @@ export function submitClarificationAnswers(projectId, clarification, arg2, build
   _require = arg2;
   let questions = clarification.questions;
   const mapped = questions.map((question, index) => ({ question, index, answer: closure_0[question.id] }));
-  const found = mapped.filter(f121188);
-  const mapped1 = found.map(f121189);
+  const found = mapped.filter(f121218);
+  const mapped1 = found.map(f121219);
   const joined = mapped1.join("\n");
   if ("" !== joined) {
     let tmp2 = projectId;

@@ -1,21 +1,21 @@
-// Module ID: 19266
-// Function ID: 19267
+// Module ID: 19268
+// Function ID: 19269
 // Name: TopSoundboardSoundsActionCreators
-// Dependencies: [1392, 5591, 16443, 1071, 5568, 572, 1289, 2]
+// Dependencies: [1392, 5593, 16445, 1071, 5570, 572, 1289, 2]
 // Exports: fetchTopSoundboardSounds, maybeFetchTopSoundboardSoundsByGuild
 
-// Module 19266 (TopSoundboardSoundsActionCreators)
+// Module 19268 (TopSoundboardSoundsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import UserStore from "UserStore" /* 1392 */;
-import SoundboardStore from "SoundboardStore" /* 5591 */;
-import TopSoundboardSoundStore from "TopSoundboardSoundStore" /* 16443 */;
+import SoundboardStore from "SoundboardStore" /* 5593 */;
+import TopSoundboardSoundStore from "TopSoundboardSoundStore" /* 16445 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f119920 = (body) => {
+const f119950 = (body) => {
   let mapped;
   const items = body.body.items;
   const obj = { type: "TOP_SOUNDBOARD_SOUNDS_FETCH_SUCCESS", guildId, topSoundsMetadata: mapped.sort((rank, rank2) => rank.rank - rank2.rank) };
@@ -24,7 +24,7 @@ const f119920 = (body) => {
   mapped = items.map((soundId) => ({ soundId: soundId.sound_id, rank: soundId.sound_rank }));
   return dispatch(obj);
 };
-const f119921 = () => {
+const f119951 = () => {
   const obj = DispatcherDefault;
   const obj2 = { type: "TOP_SOUNDBOARD_SOUNDS_FETCH_FAILURE", guildId };
   return obj.dispatch(obj2);
@@ -55,7 +55,7 @@ export function maybeFetchTopSoundboardSoundsByGuild(id) {
           const get = HTTP.get;
           const obj4 = { url: Endpoints.TOP_SOUNDBOARD_SOUNDS_FOR_GUILD(id), oldFormErrors: true, rejectWithError: true };
           const value = get(obj4);
-          value.then(f119920, f119921);
+          value.then(f119950, f119951);
         }
       }
     }
@@ -73,6 +73,6 @@ export function fetchTopSoundboardSounds(guildId) {
     const get = HTTP.get;
     const obj4 = { url: Endpoints.TOP_SOUNDBOARD_SOUNDS_FOR_GUILD(guildId), oldFormErrors: true, rejectWithError: true };
     const value = get(obj4);
-    value.then(f119920, f119921);
+    value.then(f119950, f119951);
   }
 }

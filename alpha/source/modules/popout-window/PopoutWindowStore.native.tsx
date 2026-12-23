@@ -1,9 +1,9 @@
-// Module ID: 12510
-// Function ID: 12511
+// Module ID: 12512
+// Function ID: 12513
 // Name: PopoutWindowStore
 // Dependencies: [504, 572, 2]
 
-// Module 12510 (PopoutWindowStore)
+// Module 12512 (PopoutWindowStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

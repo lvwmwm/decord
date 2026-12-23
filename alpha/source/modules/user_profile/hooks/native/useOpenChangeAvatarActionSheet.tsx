@@ -1,18 +1,18 @@
-// Module ID: 17050
-// Function ID: 17051
+// Module ID: 17052
+// Function ID: 17053
 // Name: useOpenChangeAvatarActionSheet
-// Dependencies: [19, 5309, 2183, 10663, 504, 17015, 5832, 17016, 2128, 17008, 17008, 8890, 8905, 2]
+// Dependencies: [19, 5311, 2183, 10665, 504, 17017, 5834, 17018, 2128, 17010, 17010, 8892, 8907, 2]
 // Exports: default
 
-// Module 17050 (useOpenChangeAvatarActionSheet)
+// Module 17052 (useOpenChangeAvatarActionSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
-const ProfileCustomizationUtils = tmp3(8905);
+const ProfileCustomizationUtils = tmp3(8907);
 let result = size.fileFinishedImporting("modules/user_profile/hooks/native/useOpenChangeAvatarActionSheet.tsx");
 
 export default function useOpenChangeAvatarActionSheet(user) {
@@ -106,7 +106,7 @@ export default function useOpenChangeAvatarActionSheet(user) {
       analyticsLocations
     };
     editAvatarDecoration = undefined;
-    const tmp4 = asyncRequire(17016, dependencyMap.paths);
+    const tmp4 = asyncRequire(17018, dependencyMap.paths);
     if (!isTryItOut) {
       editAvatarDecoration = function editAvatarDecoration() {
         const obj = user(analyticsLocations[11]);

@@ -1,22 +1,22 @@
-// Module ID: 15441
-// Function ID: 15442
+// Module ID: 15443
+// Function ID: 15444
 // Name: UserProfileApplicationWidgetCard
-// Dependencies: [19, 17, 2199, 502, 21, 5396, 575, 11087, 15442, 15448, 15449, 15450, 15451, 15452, 15453, 5944, 504, 11084, 7838, 9570, 9595, 9604, 15454, 7835, 7832, 7859, 9091, 14035, 15458, 11083, 15462, 6040, 7886, 15398, 5923, 7883, 1114, 5937, 15463, 7029, 11439, 2]
+// Dependencies: [19, 17, 2199, 502, 21, 5398, 575, 11092, 15444, 15450, 15451, 15452, 15453, 15454, 15455, 5946, 504, 11086, 7840, 9572, 9597, 9606, 15456, 7837, 7834, 7861, 9093, 14037, 15460, 11085, 15464, 6042, 7888, 15400, 5925, 7885, 1114, 5939, 15465, 7031, 11441, 2]
 // Exports: default
 
-// Module 15441 (UserProfileApplicationWidgetCard)
+// Module 15443 (UserProfileApplicationWidgetCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod11084 from "module_11084" /* 11084 */;
-import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 11087 */;
-import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15442 */;
-import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15448 */;
-import UserProfileApplicationWidgetTopConjureHeroLayoutDefault from "UserProfileApplicationWidgetTopConjureHeroLayout" /* 15449 */;
+import _mod11086 from "module_11086" /* 11086 */;
+import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 11092 */;
+import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15444 */;
+import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15450 */;
+import UserProfileApplicationWidgetTopConjureHeroLayoutDefault from "UserProfileApplicationWidgetTopConjureHeroLayout" /* 15451 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -29,8 +29,10 @@ function renderTopLayout(arg0) {
   let layoutName;
   let numberFormat;
   let resolveFieldValue;
+  let showSkeletons;
   let topConfig;
-  ({ layoutName, header, topConfig, resolveFieldValue, numberFormat, compact, disableInteraction } = arg0);
+  ({ layoutName, header, topConfig, resolveFieldValue, numberFormat, compact, disableInteraction, showSkeletons } = arg0);
+  const tmp = undefined !== showSkeletons && showSkeletons;
   if (null == topConfig) {
     return null;
   } else if (ApplicationWidgetLayoutName.ApplicationWidgetLayoutName.WIDGET_TOP_HERO === layoutName) {
@@ -40,12 +42,12 @@ function renderTopLayout(arg0) {
     const obj3 = { header, topConfig, resolveFieldValue, numberFormat, compact, disableInteraction };
     return metroImportDefault(UserProfileApplicationWidgetTopContainedLayoutDefault, obj3);
   } else if (ApplicationWidgetLayoutName.ApplicationWidgetLayoutName.WIDGET_TOP_CONJURE_HERO === layoutName) {
-    let tmp2 = null;
+    let tmp3 = null;
     if (!compact) {
-      const obj = { header, topConfig, resolveFieldValue, numberFormat, disableInteraction, widgetName: tmp };
-      tmp2 = metroImportDefault(UserProfileApplicationWidgetTopConjureHeroLayoutDefault, obj);
+      const obj = { header, topConfig, resolveFieldValue, numberFormat, disableInteraction, showSkeletons: tmp, widgetName: tmp2 };
+      tmp3 = metroImportDefault(UserProfileApplicationWidgetTopConjureHeroLayoutDefault, obj);
     }
-    return tmp2;
+    return tmp3;
   } else {
     return null;
   }
@@ -96,10 +98,11 @@ export default function UserProfileApplicationWidgetCard(userId) {
   let refresh;
   let rendererProps;
   let resolutionContext;
+  let showPlaceholders;
   let string;
   let surfaceConfigs;
-  let tmp34;
   let tmp38;
+  let tmp43;
   let token;
   let z5K4Uv;
   userId = userId.userId;
@@ -125,7 +128,7 @@ export default function UserProfileApplicationWidgetCard(userId) {
   stateFromStores = obj2.useStateFromStores(items, () => token.locale);
   const items1 = [stateFromStores];
   const memo = hasAlreadyLinked.useMemo(() => {
-    const obj = _mod11084;
+    const obj = _mod11086;
     return obj.createCompactNumberFormat(stateFromStores);
   }, items1);
   const items2 = [analyticsLocations];
@@ -157,19 +160,19 @@ export default function UserProfileApplicationWidgetCard(userId) {
   if (rendererProps == null) {
     tmp12 = tmp8(tmp2[22])(userId, widget.applicationId);
   }
-  ({ surfaceConfigs, isLoading, hasIdentity, resolutionContext } = tmp12);
+  ({ surfaceConfigs, isLoading, hasIdentity, resolutionContext, showPlaceholders } = tmp12);
   const tmp13 = widget(tmp2[23])(getOrFetchApplication);
   ({ fetched, canStartAuthorization, hasAlreadyLinked } = tmp13);
   ({ startAuthorization: c4, token } = tmp13);
   const tmp8Result = widget(tmp2[24]);
   analyticsLocations = tmp8Result(tmp8(tmp2[25]).USER_PROFILE_APPLICATION_WIDGET).analyticsLocations;
-  const tmpResult4 = tmp(tmp2[26]);
-  trackUserProfileAction = tmpResult4.useUserProfileAnalyticsContext().trackUserProfileAction;
+  const tmpResult7 = tmp(tmp2[26]);
+  trackUserProfileAction = tmpResult7.useUserProfileAnalyticsContext().trackUserProfileAction;
   const tmp15 = widget(tmp2[27])(widget.applicationId, stateFromStores1);
   ({ pending, refresh } = widget(tmp2[28])(widget.applicationId));
   widget(tmp2[28])(widget.applicationId);
-  const tmp17 = surfaceConfigs[tmp(undefined, tmp2[29]).ApplicationWidgetConfigSurface.WIDGET_TOP];
-  const tmp18 = surfaceConfigs[tmp(undefined, tmp2[29]).ApplicationWidgetConfigSurface.WIDGET_BOTTOM];
+  surfaceConfigs[tmp(undefined, tmp2[29]).ApplicationWidgetConfigSurface.WIDGET_TOP];
+  surfaceConfigs[tmp(undefined, tmp2[29]).ApplicationWidgetConfigSurface.WIDGET_BOTTOM];
   let tmp21 = null != token;
   const tmp20 = trackUserProfileAction(widget(tmp2[30]), { application: getOrFetchApplication });
   if (tmp21) {
@@ -206,8 +209,8 @@ export default function UserProfileApplicationWidgetCard(userId) {
       }
     }
   }
-  const tmpResult5 = tmp(tmp2[17]);
-  const result = tmpResult5.bindResolveFieldValue(resolutionContext);
+  const tmpResult8 = tmp(tmp2[17]);
+  const result = tmpResult8.bindResolveFieldValue(resolutionContext);
   const tmp19Result = trackUserProfileAction(widget(tmp2[32]), { title: str, leadingIcon: tmp20, onPress: tmp9Result });
   let tmp27 = tmp19Result;
   if (isEditing) {
@@ -217,32 +220,48 @@ export default function UserProfileApplicationWidgetCard(userId) {
     items3[1] = trackUserProfileAction(widget(tmp2[33]), obj7);
     tmp27 = closure_8(c4, obj6);
   }
-  const tmpResult6 = tmp(tmp2[17]);
-  const hasConjureLayoutResult = tmpResult6.hasConjureLayout(surfaceConfigs);
+  const tmpResult9 = tmp(tmp2[17]);
+  const hasConjureLayoutResult = tmpResult9.hasConjureLayout(surfaceConfigs);
+  let tmp32 = hasConjureLayoutResult;
+  if (tmp32) {
+    let result1 = true === showPlaceholders;
+    if (!result1) {
+      const tmpResult10 = tmp(tmp2[17]);
+      result1 = tmpResult10.shouldShowConjureSkeletons(surfaceConfigs, result, hasIdentity);
+    }
+    tmp32 = result1;
+  }
+  if (hasConjureLayoutResult) {
+    tmp(tmp2[17]);
+  }
+  if (hasConjureLayoutResult) {
+    tmp(tmp2[17]);
+  }
   let layout1;
-  const tmp32 = renderTopLayout;
-  if (tmp17 != null) {
-    layout1 = tmp17.layout;
+  const tmp36 = renderTopLayout;
+  if (tmp34 != null) {
+    layout1 = tmp34.layout;
   }
-  const obj8 = { layoutName: layout1, header: tmp34, topConfig: tmp17, resolveFieldValue: result, numberFormat: memo, disableInteraction: null != previewHeader, widgetName: str };
-  tmp34 = null;
+  const obj8 = { layoutName: layout1, header: tmp38, topConfig: tmp34, resolveFieldValue: result, numberFormat: memo, disableInteraction: null != previewHeader, showSkeletons: tmp32, widgetName: str };
+  tmp38 = null;
   if (!hasConjureLayoutResult) {
-    tmp34 = tmp27;
+    tmp38 = tmp27;
   }
-  const tmp32Result = tmp32(obj8);
-  if (tmp18 != null) {
-    layout = tmp18.layout;
+  const tmp36Result = tmp36(obj8);
+  if (tmp35 != null) {
+    layout = tmp35.layout;
   }
   let tmp19Result5 = null;
-  if (null != tmp18) {
+  const tmp40 = undefined !== tmp32 && tmp32;
+  if (null != tmp35) {
     if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_BOTTOM_STATS === layout) {
-      const obj9 = { bottomConfig: tmp18, resolveFieldValue: result, numberFormat: memo };
+      const obj9 = { bottomConfig: tmp35, resolveFieldValue: result, numberFormat: memo };
       tmp19Result5 = tmp19(tmp8(tmp2[11]), obj9);
     } else if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_BOTTOM_PROGRESS === layout) {
-      const obj10 = { bottomConfig: tmp18, resolveFieldValue: result };
+      const obj10 = { bottomConfig: tmp35, resolveFieldValue: result };
       tmp19Result5 = tmp19(tmp8(tmp2[12]), obj10);
     } else if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_BOTTOM_COLLECTION === layout) {
-      const obj11 = { bottomConfig: tmp18, resolveFieldValue: result };
+      const obj11 = { bottomConfig: tmp35, resolveFieldValue: result };
       tmp19Result5 = tmp19(tmp8(tmp2[13]), obj11);
     } else {
       if (tmp(tmp2[7]).ApplicationWidgetLayoutName.WIDGET_BOTTOM_CONJURE_GRID !== layout) {
@@ -250,32 +269,32 @@ export default function UserProfileApplicationWidgetCard(userId) {
           tmp19Result5 = null;
         }
       }
-      const obj12 = { bottomConfig: tmp18, resolveFieldValue: result, numberFormat: memo, disableInteraction: null != previewHeader, widgetName: str };
+      const obj12 = { bottomConfig: tmp35, resolveFieldValue: result, numberFormat: memo, disableInteraction: null != previewHeader, showSkeletons: tmp40, widgetName: str };
       tmp19Result5 = tmp19(tmp8(tmp2[14]), obj12);
     }
   }
-  let tmp37 = null == tmp32Result;
+  let tmp42 = null == tmp36Result;
   if (hasConjureLayoutResult) {
-    if (tmp37) {
-      tmp37 = null == tmp19Result5;
+    if (tmp42) {
+      tmp42 = null == tmp19Result5;
     }
-    tmp38 = tmp37;
+    tmp43 = tmp42;
   } else {
-    tmp38 = tmp37 || null == tmp19Result5;
+    tmp43 = tmp42 || null == tmp19Result5;
   }
-  if (tmp38) {
+  if (tmp43) {
     return null;
   } else {
-    let tmp39Result = null;
-    const tmp40 = closure_9;
+    let tmp44Result = null;
+    const tmp45 = closure_9;
     if (hasConjureLayoutResult) {
-      tmp39Result = null;
+      tmp44Result = null;
       if ("" !== str) {
         const obj13 = { style: tmp3.conjureHeader, children: items4 };
         const obj14 = { variant: "body-sm/medium", color: "text-subtle", lineClamp: 1, style: tmp3.conjureHeaderTitle, children: str };
         items4 = [trackUserProfileAction(tmp(tmp2[34]).Text, obj14), ];
         let tmp19Result6 = null;
-        const tmp55 = c4;
+        const tmp60 = c4;
         if (null == previewHeader) {
           tmp19Result6 = null;
           if (isEditing) {
@@ -284,12 +303,12 @@ export default function UserProfileApplicationWidgetCard(userId) {
           }
         }
         items4[1] = tmp19Result6;
-        tmp39Result = tmp39(tmp55, obj13);
+        tmp44Result = tmp44(tmp60, obj13);
       }
     }
-    const items5 = [tmp39Result, tmp32Result, , ];
+    const items5 = [tmp44Result, tmp36Result, , ];
     let tmp19Result7 = null;
-    if (null != tmp32Result) {
+    if (null != tmp36Result) {
       tmp19Result7 = null;
       if (null != tmp19Result5) {
         const obj16 = { style: hasConjureLayoutResult ? tmp3.conjureDivider : tmp3.divider };
@@ -299,26 +318,26 @@ export default function UserProfileApplicationWidgetCard(userId) {
     const obj17 = { children: items5 };
     items5[2] = tmp19Result7;
     items5[3] = tmp19Result5;
-    const tmp39Result4 = closure_8(tmp40, obj17);
-    let tmp46 = cardStyle;
+    const tmp44Result4 = closure_8(tmp45, obj17);
+    let tmp51 = cardStyle;
     const tmp8Result2 = widget(tmp2[35]);
     if (null != previewHeader) {
       const items6 = [cardStyle, tmp3.previewCard];
-      tmp46 = items6;
+      tmp51 = items6;
     }
-    const obj18 = { style: tmp46, children: items7 };
+    const obj18 = { style: tmp51, children: items7 };
     items7 = [previewHeader, , , , ];
-    let tmp19Result8 = tmp39Result4;
+    let tmp19Result8 = tmp44Result4;
     if (null != previewHeader) {
-      const obj19 = { style: tmp3.previewBody, pointerEvents: "none", children: tmp39Result4 };
+      const obj19 = { style: tmp3.previewBody, pointerEvents: "none", children: tmp44Result4 };
       tmp19Result8 = tmp19(c4, obj19);
     }
     items7[1] = tmp19Result8;
-    let tmp49 = null;
+    let tmp54 = null;
     if (stateFromStores1) {
-      tmp49 = null;
+      tmp54 = null;
       if (null == rendererProps) {
-        let tmp39Result5;
+        let tmp44Result5;
         if (isEditing) {
           if (false === tmp15) {
             if (fetched) {
@@ -358,14 +377,14 @@ export default function UserProfileApplicationWidgetCard(userId) {
                             }
               };
               items9[1] = trackUserProfileAction(c4, obj24);
-              tmp39Result5 = tmp39(tmp53, obj20);
-              tmp49 = tmp39Result5;
+              tmp44Result5 = tmp44(tmp58, obj20);
+              tmp54 = tmp44Result5;
             }
           }
         }
-        tmp39Result5 = null;
+        tmp44Result5 = null;
         if (!isLoading) {
-          tmp39Result5 = null;
+          tmp44Result5 = null;
           if (!hasIdentity) {
             const obj26 = { style: items10, children: items11 };
             items10 = [, ];
@@ -377,22 +396,22 @@ export default function UserProfileApplicationWidgetCard(userId) {
             const Text = tmp(tmp2[34]).Text;
             const intl = tmp(tmp2[36]).intl;
             string = intl.string;
-            const tmp51 = c4;
+            const tmp56 = c4;
             if (null != canonicalGameId) {
               z5K4Uv = tmp(tmp2[36]).t.z5K4Uv;
             } else {
               z5K4Uv = tmp(tmp2[36]).t["dHt+Mt"];
             }
             items11[1] = trackUserProfileAction(Text, obj28);
-            tmp39Result5 = tmp39(tmp51, obj26);
+            tmp44Result5 = tmp44(tmp56, obj26);
           }
         }
       }
     }
-    items7[2] = tmp49;
-    let tmp39Result6 = null;
+    items7[2] = tmp54;
+    let tmp44Result6 = null;
     if (true === tmp15) {
-      tmp39Result6 = null;
+      tmp44Result6 = null;
       if (null == rendererProps) {
         const obj29 = { accessibilityRole: "button", accessibilityLabel: intl5.string(tmp(tmp2[36]).t.wzzjk9), hitSlop: 8, disabled: pending, onPress: refresh, style: tmp3.refresh, children: items12 };
         const PressableOpacity = tmp(tmp2[39]).PressableOpacity;
@@ -404,10 +423,10 @@ export default function UserProfileApplicationWidgetCard(userId) {
         const Text4 = tmp(tmp2[34]).Text;
         intl6 = tmp(tmp2[36]).intl;
         items12[1] = trackUserProfileAction(Text4, obj31);
-        tmp39Result6 = tmp39(PressableOpacity, obj29);
+        tmp44Result6 = tmp44(PressableOpacity, obj29);
       }
     }
-    items7[3] = tmp39Result6;
+    items7[3] = tmp44Result6;
     items7[4] = footer;
     return closure_8(tmp8Result2, obj18);
   }

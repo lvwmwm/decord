@@ -1,14 +1,14 @@
-// Module ID: 14026
-// Function ID: 14027
+// Module ID: 14028
+// Function ID: 14029
 // Name: useFetchGuildBoostSlots
-// Dependencies: [5, 32, 19, 8686, 2127, 504, 1091, 10455, 8688, 2]
+// Dependencies: [5, 32, 19, 8688, 2127, 504, 1091, 10457, 8690, 2]
 // Exports: default
 
-// Module 14026 (useFetchGuildBoostSlots)
+// Module 14028 (useFetchGuildBoostSlots)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8686 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8688 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 import size from "module_2" /* 2 */;
 

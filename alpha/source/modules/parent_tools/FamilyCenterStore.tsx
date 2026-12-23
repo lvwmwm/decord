@@ -1,28 +1,28 @@
-// Module ID: 8514
-// Function ID: 8515
+// Module ID: 8516
+// Function ID: 8517
 // Name: FamilyCenterStore
-// Dependencies: [32, 6052, 1070, 1392, 8515, 5269, 8516, 11, 8517, 2]
+// Dependencies: [32, 6054, 1070, 1392, 8517, 5271, 8518, 11, 8519, 2]
 
-// Module 8514 (FamilyCenterStore)
+// Module 8516 (FamilyCenterStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5269 */;
-import CountryCodeUtils from "CountryCodeUtils" /* 6052 */;
-import FamilyCenterInvoiceUtils from "FamilyCenterInvoiceUtils" /* 8516 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8517 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
+import CountryCodeUtils from "CountryCodeUtils" /* 6054 */;
+import FamilyCenterInvoiceUtils from "FamilyCenterInvoiceUtils" /* 8518 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8519 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
 import UserStore from "UserStore" /* 1392 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8515 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8517 */;
 import size from "module_2" /* 2 */;
 
-let closure_16, closure_32, closure_35, map, map1, set, set2, set3, set4;
+let closure_16, closure_32, closure_35, map, map1, set, set2, set3, set4, set5;
 
 let FAMILY_CENTER_SUB_ROUTES;
 let REQUESTS;
 let metroRequire;
 let tmp;
 let tmp2;
-const f96841 = (acc, id) => {
+const f96862 = (acc, id) => {
   let num;
   const obj = {};
   const merged = Object.assign(acc);
@@ -37,7 +37,7 @@ const f96841 = (acc, id) => {
   obj[id] = obj2;
   return obj;
 };
-const f96842 = (acc, invoice_items) => {
+const f96863 = (acc, invoice_items) => {
   let sku_id;
   let subscription_plan_id;
   const obj = FamilyCenterInvoiceUtils;
@@ -53,7 +53,7 @@ const f96842 = (acc, invoice_items) => {
   }
   return acc;
 };
-const f96843 = (acc, entitlement_id) => {
+const f96864 = (acc, entitlement_id) => {
   acc[entitlement_id.entitlement_id] = entitlement_id;
   return acc;
 };
@@ -76,7 +76,7 @@ function freshTeenActivityWithMap() {
   const map4 = new Map();
   set4(GUILD_INTERACTION, map4);
   const USER_CALLED = TeenActionDisplayType.USER_CALLED;
-  const set5 = map.set;
+  set5 = map.set;
   const map5 = new Map();
   set5(USER_CALLED, map5);
   const TOTAL_VOICE_MINUTES = TeenActionDisplayType.TOTAL_VOICE_MINUTES;
@@ -186,13 +186,13 @@ function handleInitialLoad(linkedUsers) {
   if (undefined !== totals) {
     closure_16 = totals;
   }
-  closure_35 = guilds.reduce(f96841, closure_35);
+  closure_35 = guilds.reduce(f96862, closure_35);
   processLinkedUsers(linkedUsers);
   if (null != invoices) {
-    closure_32 = invoices.reduce(f96842, {});
+    closure_32 = invoices.reduce(f96863, {});
   }
   if (null != gifts) {
-    closure_33 = gifts.reduce(f96843, {});
+    closure_33 = gifts.reduce(f96864, {});
   }
   if (spendingLimit == null) {
     spendingLimit = null;
@@ -243,13 +243,13 @@ function handleTeenActivityFetch(familyCenterTeenActivity) {
     if (undefined !== totals) {
       closure_16 = totals;
     }
-    closure_35 = guilds.reduce(f96841, closure_35);
+    closure_35 = guilds.reduce(f96862, closure_35);
     let tmp2 = null;
     if (null != invoices) {
-      closure_32 = invoices.reduce(f96842, {});
+      closure_32 = invoices.reduce(f96863, {});
     }
     if (null != gifts) {
-      closure_33 = gifts.reduce(f96843, {});
+      closure_33 = gifts.reduce(f96864, {});
     }
     c21 = false;
     let obj = SnowflakeUtilsDefault;
@@ -278,7 +278,7 @@ function handleTeenActivityMoreFetch(familyCenterTeenActivity) {
       const result = value.set(display_type.event_id, display_type);
     }
   });
-  closure_35 = guilds.reduce(f96841, closure_35);
+  closure_35 = guilds.reduce(f96862, closure_35);
 }
 function handleUserLinkStatusUpdate(linkedUsers) {
   processLinkedUsers(linkedUsers.linkedUsers);
@@ -479,7 +479,7 @@ class FamilyCenterStore extends MobileCacheSnapshotStore {
       let tmp3 = processLinkedUsers(snapshot.linkedUsers);
       const guilds = snapshot.guilds;
       let tmp4 = closure_35;
-      closure_35 = guilds.reduce(f96841, closure_35);
+      closure_35 = guilds.reduce(f96862, closure_35);
       const teenActivity = snapshot.teenActivity;
       const tmp6 = freshTeenActivityWithMap();
       let closure_0 = tmp6;

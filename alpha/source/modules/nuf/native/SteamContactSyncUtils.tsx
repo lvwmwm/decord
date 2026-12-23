@@ -1,10 +1,10 @@
-// Module ID: 15731
-// Function ID: 15732
+// Module ID: 15733
+// Function ID: 15734
 // Name: SteamContactSyncUtils
 // Dependencies: [1071, 2178, 2]
 // Exports: countSteamContactSyncAddableFriends, findSteamMatch, getDiscordMatchIdentity, getSteamContactSyncFocusRef, getSteamContactSyncSecondaryCompletionReason, getSteamMatchIdentity, shouldAnnounceSteamContactSyncStatus, shouldShowSteamContactSyncHeaderSkip
 
-// Module 15731 (SteamContactSyncUtils)
+// Module 15733 (SteamContactSyncUtils)
 import Constants from "Constants" /* 1071 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import size from "module_2" /* 2 */;

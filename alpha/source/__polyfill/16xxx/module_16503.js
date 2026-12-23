@@ -1,12 +1,9 @@
 // Module ID: 16503
 // Function ID: 16504
-// Dependencies: [16502]
+// Dependencies: [16501]
 
 // Module 16503
-import _mod16502 from "module_16502" /* 16502 */;
+import _mod16501 from "module_16501" /* 16501 */;
 
 
-export default (arr, arg1) => {
-  let closure_0 = arg1;
-  return arr.sort((arg0, arg1) => _mod16502(arg0, arg1, closure_0));
-};
+export default (arg0, arg1) => _mod16501(arg0, arg1, true);

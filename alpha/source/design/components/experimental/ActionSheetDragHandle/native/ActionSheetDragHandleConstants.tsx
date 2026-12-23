@@ -1,9 +1,9 @@
-// Module ID: 9360
-// Function ID: 9361
+// Module ID: 9362
+// Function ID: 9363
 // Name: ActionSheetDragHandleConstants
 // Dependencies: [575, 2]
 
-// Module 9360 (ActionSheetDragHandleConstants)
+// Module 9362 (ActionSheetDragHandleConstants)
 import nativeDefault from "native" /* 575 */;
 import size from "module_2" /* 2 */;
 

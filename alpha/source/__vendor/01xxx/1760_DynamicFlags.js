@@ -8,8 +8,6 @@
 import WorkletsModule2 from "WorkletsModule" /* 1719 */;
 import logger2 from "logger" /* 1730 */;
 
-let logger;
-
 const DynamicFlags = {
   EXAMPLE_DYNAMIC_FLAG: true,
   init() {
@@ -28,7 +26,7 @@ const DynamicFlags = {
       const WorkletsModule = WorkletsModule2.WorkletsModule;
       const result = WorkletsModule.setDynamicFeatureFlag(arg0, arg1);
     } else {
-      logger = logger2.logger;
+      const logger = logger2.logger;
       const _HermesInternal = HermesInternal;
       logger.warn("The feature flag: '" + arg0 + "' no longer exists, you can safely remove invocation of `setDynamicFeatureFlag('" + arg0 + "')` from your code.");
     }
@@ -38,7 +36,7 @@ const DynamicFlags = {
     if (arg0 in obj) {
       flag = obj[arg0];
     } else {
-      logger = logger2.logger;
+      const logger = logger2.logger;
       const _HermesInternal = HermesInternal;
       logger.warn("The feature flag: '" + arg0 + "' no longer exists, you can safely remove invocation of `getDynamicFeatureFlag('" + arg0 + "')` from your code.");
       flag = false;

@@ -1,10 +1,10 @@
-// Module ID: 20099
-// Function ID: 20100
+// Module ID: 20101
+// Function ID: 20102
 // Name: YouScreen
-// Dependencies: [32, 19, 17, 8023, 2199, 17183, 9283, 1392, 19166, 1071, 1073, 5243, 7884, 21, 1662, 10970, 5396, 1363, 575, 671, 5542, 563, 1114, 7029, 17035, 16224, 16216, 9064, 16207, 5930, 1267, 8996, 1637, 9070, 6212, 16213, 5545, 1503, 5224, 1510, 20100, 1419, 9080, 7489, 9823, 9091, 10157, 9074, 16205, 7859, 9039, 5353, 5232, 9911, 6119, 20101, 7824, 20109, 20110, 5429, 20111, 9040, 9045, 16210, 1089, 11931, 9018, 20113, 12694, 8993, 8983, 8439, 8519, 15216, 9950, 2]
+// Dependencies: [32, 19, 17, 8025, 2199, 17185, 9285, 1392, 19168, 1071, 1073, 5245, 7886, 21, 1662, 10972, 5398, 1363, 575, 671, 5544, 563, 1114, 7031, 17037, 16226, 16218, 9066, 16209, 5932, 1267, 8998, 1637, 9072, 6214, 16215, 5547, 1503, 5226, 1510, 20102, 1419, 9082, 7491, 9825, 9093, 10159, 9076, 16207, 7861, 9041, 5355, 5234, 9913, 6121, 20103, 7826, 20111, 20112, 5431, 20113, 9042, 9047, 16212, 1089, 11933, 9020, 20115, 12696, 8995, 8985, 8441, 8521, 15218, 9952, 2]
 // Exports: default
 
-// Module 20099 (YouScreen)
+// Module 20101 (YouScreen)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -12,27 +12,27 @@ import Constants2 from "Constants" /* 1071 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import intl4 from "intl" /* 1114 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
-import RootNavigationRef from "RootNavigationRef" /* 5542 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8993 */;
-import YouBannerDecorations from "YouBannerDecorations" /* 9823 */;
-import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10970 */;
-import UserProfileOverflowMenuDefault from "UserProfileOverflowMenu" /* 16216 */;
-import ProfileEmbedShareButtonMobileExperiment from "ProfileEmbedShareButtonMobileExperiment" /* 16224 */;
-import BackIconWithBadge from "BackIconWithBadge" /* 17035 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
+import RootNavigationRef from "RootNavigationRef" /* 5544 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
+import YouBannerDecorations from "YouBannerDecorations" /* 9825 */;
+import VisualEffectViewThemedDefault from "VisualEffectViewThemed" /* 10972 */;
+import UserProfileOverflowMenuDefault from "UserProfileOverflowMenu" /* 16218 */;
+import ProfileEmbedShareButtonMobileExperiment from "ProfileEmbedShareButtonMobileExperiment" /* 16226 */;
+import BackIconWithBadge from "BackIconWithBadge" /* 17037 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileStore from "UserProfileStore" /* 8023 */;
+import UserProfileStore from "UserProfileStore" /* 8025 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 17183 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9283 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17185 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9285 */;
 import UserStore from "UserStore" /* 1392 */;
-import YouConstants from "YouConstants" /* 19166 */;
-import Constants from "Constants" /* 7884 */;
+import YouConstants from "YouConstants" /* 19168 */;
+import Constants from "Constants" /* 7886 */;
 import Fragment from "Fragment" /* 21 */;
 import module_1662_mod from "module_1662" /* 1662 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let navigation;
@@ -79,7 +79,7 @@ function BackButton(paddingTop) {
   }
   const obj3 = { style: items1, accessibilityRole: "button", accessibilityLabel: formatToPlainStringResult, onPress: handleBackButtonPress, children: closure_21(BackIconWithBadge.CloseIconWithBadgeOnSide, { count: stateFromStores }) };
   items1 = [tmp.backButton, { top: paddingTop }];
-  const PressableOpacity = tmp2(7029).PressableOpacity;
+  const PressableOpacity = tmp2(7031).PressableOpacity;
   return closure_21(PressableOpacity, obj3);
 }
 function OverflowMenuButton(user) {

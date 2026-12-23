@@ -1,19 +1,19 @@
-// Module ID: 12231
-// Function ID: 12232
+// Module ID: 12233
+// Function ID: 12234
 // Name: PinotChannelLabel
-// Dependencies: [19, 17, 21, 5396, 1114, 3781, 12232, 12233, 12238, 2]
+// Dependencies: [19, 17, 21, 5398, 1114, 3783, 12234, 12235, 12240, 2]
 // Exports: PinotChannelLabel, getPinotChannelLabelText
 
-// Module 12231 (PinotChannelLabel)
+// Module 12233 (PinotChannelLabel)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef3781 from "module_3781" /* 3781 */;
-import PinotChannelLabelAnchor from "PinotChannelLabelAnchor" /* 12232 */;
-import useAttachPinotMemberCoachmark from "useAttachPinotMemberCoachmark" /* 12233 */;
-import ChannelHeaderShared from "ChannelHeaderShared" /* 12238 */;
+import _modDef3783 from "module_3783" /* 3783 */;
+import PinotChannelLabelAnchor from "PinotChannelLabelAnchor" /* 12234 */;
+import useAttachPinotMemberCoachmark from "useAttachPinotMemberCoachmark" /* 12235 */;
+import ChannelHeaderShared from "ChannelHeaderShared" /* 12240 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -26,7 +26,7 @@ const result = size.fileFinishedImporting("modules/pinot/native/PinotChannelLabe
 
 export function getPinotChannelLabelText() {
   const intl = intl2.intl;
-  return intl.string(_modDef3781.uneDIi);
+  return intl.string(_modDef3783.uneDIi);
 }
 export function PinotChannelLabel(arg0) {
   let channel;
@@ -45,7 +45,7 @@ export function PinotChannelLabel(arg0) {
   const obj2 = useAttachPinotMemberCoachmark;
   const attachPinotMemberCoachmark = obj2.useAttachPinotMemberCoachmark(ref1, channel, "bottom");
   const items = [ref];
-  ({ children: intl.string(_modDef3781.uneDIi) });
+  ({ children: intl.string(_modDef3783.uneDIi) });
   const SubtitleText = ChannelHeaderShared.SubtitleText;
   intl = intl2.intl;
   return <View ref={react.useCallback((current) => {

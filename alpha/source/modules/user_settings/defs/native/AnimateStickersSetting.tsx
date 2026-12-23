@@ -1,15 +1,15 @@
-// Module ID: 18039
-// Function ID: 18040
+// Module ID: 18041
+// Function ID: 18042
 // Name: AnimateStickersSetting
-// Dependencies: [19, 8656, 5227, 5224, 1114, 12305, 2]
+// Dependencies: [19, 8658, 5229, 5226, 1114, 12307, 2]
 
-// Module 18039 (AnimateStickersSetting)
+// Module 18041 (AnimateStickersSetting)
 import intl4 from "intl" /* 1114 */;
-import UserSettings from "UserSettings" /* 5224 */;
-import StickersConstants from "StickersConstants" /* 5227 */;
-import SettingsConstants from "SettingsConstants" /* 8656 */;
+import UserSettings from "UserSettings" /* 5226 */;
+import StickersConstants from "StickersConstants" /* 5229 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 12305 */;
+import SettingBuilders from "SettingBuilders" /* 12307 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

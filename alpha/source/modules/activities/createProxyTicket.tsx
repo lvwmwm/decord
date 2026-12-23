@@ -1,15 +1,15 @@
-// Module ID: 8014
-// Function ID: 8015
+// Module ID: 8016
+// Function ID: 8017
 // Name: createProxyTicket
-// Dependencies: [5, 502, 1071, 8009, 5579, 1289, 8010, 5581, 5488, 8008, 2]
+// Dependencies: [5, 502, 1071, 8011, 5581, 1289, 8012, 5583, 5490, 8010, 2]
 // Exports: createProxyTicket, getProxyTicketURL, prefetchProxyTicket
 
-// Module 8014 (createProxyTicket)
+// Module 8016 (createProxyTicket)
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
-import getURLForApplicationDefault from "getURLForApplication" /* 5581 */;
-import FrameTraceGrantConstants from "FrameTraceGrantConstants" /* 8009 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
+import getURLForApplicationDefault from "getURLForApplication" /* 5583 */;
+import FrameTraceGrantConstants from "FrameTraceGrantConstants" /* 8011 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;

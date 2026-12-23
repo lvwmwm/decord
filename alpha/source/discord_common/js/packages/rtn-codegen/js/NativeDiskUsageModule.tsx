@@ -1,9 +1,9 @@
-// Module ID: 18200
-// Function ID: 18201
+// Module ID: 18202
+// Function ID: 18203
 // Name: react-native
 // Dependencies: [17, 2]
 
-// Module 18200 (react-native)
+// Module 18202 (react-native)
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// Module ID: 19281
-// Function ID: 19282
+// Module ID: 19283
+// Function ID: 19284
 // Name: useSoundboardConfig
-// Dependencies: [19, 5248, 2140, 5243, 504, 19282, 19259, 7928, 5232, 14874, 1114, 2]
+// Dependencies: [19, 5250, 2140, 5245, 504, 19284, 19261, 7930, 5234, 14876, 1114, 2]
 // Exports: default
 
-// Module 19281 (useSoundboardConfig)
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7928 */;
-import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 14874 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 19259 */;
+// Module 19283 (useSoundboardConfig)
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7930 */;
+import canChannelUseSoundboardDefault from "canChannelUseSoundboard" /* 14876 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 19261 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import size from "module_2" /* 2 */;
 
@@ -64,7 +64,7 @@ export default function useSoundboardConfig(arg0, analyticsSource) {
         if (tmp3) {
           const obj2 = { dismissAction: ContentDismissActionType.INDIRECT_ACTION };
           const tmp6Result = DismissibleContentUnsafeUtils;
-          const result1 = tmp6Result.UNSAFE_markDismissibleContentAsDismissed(tmp6(5232).DismissibleContent.SOUNDBOARD_MOBILE_COACHMARK_NUX, obj2);
+          const result1 = tmp6Result.UNSAFE_markDismissibleContentAsDismissed(tmp6(5234).DismissibleContent.SOUNDBOARD_MOBILE_COACHMARK_NUX, obj2);
         }
       }
     }, items1);

@@ -1,10 +1,10 @@
-// Module ID: 10884
-// Function ID: 10885
+// Module ID: 10886
+// Function ID: 10887
 // Name: useNavigatorBackHandler
 // Dependencies: [19, 1509, 1383, 2]
 // Exports: default
 
-// Module 10884 (useNavigatorBackHandler)
+// Module 10886 (useNavigatorBackHandler)
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,17 +1,17 @@
-// Module ID: 15421
-// Function ID: 15422
+// Module ID: 15423
+// Function ID: 15424
 // Name: useReorderableItem
-// Dependencies: [19, 1662, 15418, 1715, 5834, 5949, 6859, 15422, 7187, 1114, 5405, 2]
+// Dependencies: [19, 1662, 15420, 1715, 5836, 5951, 6861, 15424, 7189, 1114, 5407, 2]
 // Exports: default
 
-// Module 15421 (useReorderableItem)
+// Module 15423 (useReorderableItem)
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import HapticUtils from "HapticUtils" /* 5834 */;
-import timing_timing from "timing/timing" /* 5949 */;
-import timingPresets from "timingPresets" /* 6859 */;
-import ReorderUtils from "ReorderUtils" /* 15418 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 15422 */;
+import HapticUtils from "HapticUtils" /* 5836 */;
+import timing_timing from "timing/timing" /* 5951 */;
+import timingPresets from "timingPresets" /* 6861 */;
+import ReorderUtils from "ReorderUtils" /* 15420 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 15424 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -349,7 +349,7 @@ export default function useReorderableItem(id) {
     handleChange.__closure = items3;
     handleChange.__workletHash = 13368674456596;
     handleChange.__initData = tmp36;
-    const items4 = [closure_11, tmp3, tmp35, tmp11, sharedValue4, tmp5, id, tmp9(15418).moveItem, getOffsetForSlot, sharedValue1, tmp34, tmp7, tmp9(5949).withTiming, tmp9(6859).timingStandard, tmp8, liftScale, sharedValue8, tmp2, tmp, tmp9(1715).scheduleOnRN, tmp9(5834).triggerHapticFeedback, tmp9(5834).HapticFeedbackTypes, onCommitOrder, onMove];
+    const items4 = [closure_11, tmp3, tmp35, tmp11, sharedValue4, tmp5, id, tmp9(15420).moveItem, getOffsetForSlot, sharedValue1, tmp34, tmp7, tmp9(5951).withTiming, tmp9(6861).timingStandard, tmp8, liftScale, sharedValue8, tmp2, tmp, tmp9(1715).scheduleOnRN, tmp9(5836).triggerHapticFeedback, tmp9(5836).HapticFeedbackTypes, onCommitOrder, onMove];
     let c1;
     let c2;
     let c3;
@@ -435,7 +435,7 @@ export default function useReorderableItem(id) {
     handleFinalize.__closure = items5;
     handleFinalize.__workletHash = 12769904275426;
     handleFinalize.__initData = tmp45;
-    const Gesture = tmp9(7187).Gesture;
+    const Gesture = tmp9(7189).Gesture;
     const PanResult = Gesture.Pan();
     const items6 = [closure_12];
     [tmp70] = items6;
@@ -477,7 +477,7 @@ export default function useReorderableItem(id) {
     const onStartResult = onTouchesDownResult.onStart(useReorderableItemTsx10);
     const onChangeResult = onStartResult.onChange(useReorderableItemTsx11);
     const onFinalizeResult = onChangeResult.onFinalize(useReorderableItemTsx12);
-    const Gesture2 = tmp9(7187).Gesture;
+    const Gesture2 = tmp9(7189).Gesture;
     const PanResult1 = Gesture2.Pan();
     let result = PanResult1.activateAfterLongPress(100);
     let result1 = result.requireExternalGestureToFail(closure_14);
@@ -561,7 +561,7 @@ export default function useReorderableItem(id) {
                 onMove(index, clampResult);
               }
             }
-            const AccessibilityAnnouncer = tmp4(5405).AccessibilityAnnouncer;
+            const AccessibilityAnnouncer = tmp4(5407).AccessibilityAnnouncer;
             AccessibilityAnnouncer.announce(closure_8(index + 1, clampResult + 1));
           }
         }

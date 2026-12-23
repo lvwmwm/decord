@@ -1,16 +1,16 @@
-// Module ID: 19414
-// Function ID: 19415
+// Module ID: 19416
+// Function ID: 19417
 // Name: useNotificationPermissionPrompt
-// Dependencies: [19, 5241, 5978, 5242, 13826, 504, 5245, 13839, 19415, 19417, 2]
+// Dependencies: [19, 5243, 5980, 5244, 13828, 504, 5247, 13841, 19417, 19419, 2]
 // Exports: default
 
-// Module 19414 (useNotificationPermissionPrompt)
-import NotificationUtilsDefault from "NotificationUtils" /* 13839 */;
+// Module 19416 (useNotificationPermissionPrompt)
+import NotificationUtilsDefault from "NotificationUtils" /* 13841 */;
 import react from "react" /* 19 */;
-import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5241 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5978 */;
-import UserRequiredActionStore from "UserRequiredActionStore" /* 5242 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13826 */;
+import LoginRequiredActionStore from "LoginRequiredActionStore" /* 5243 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
+import UserRequiredActionStore from "UserRequiredActionStore" /* 5244 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13828 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/nuf/native/useNotificationPermissionPrompt.tsx");
@@ -39,8 +39,8 @@ export default function useNotificationPermissionPrompt() {
       }
     }
   }, items2);
-  const obj3 = stateFromStores(19415);
+  const obj3 = stateFromStores(19417);
   const guildOpenNudge = obj3.useGuildOpenNudge();
-  const obj4 = stateFromStores(19417);
+  const obj4 = stateFromStores(19419);
   const postCallDisconnectNudge = obj4.usePostCallDisconnectNudge();
 };

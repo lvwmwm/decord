@@ -1,13 +1,13 @@
-// Module ID: 18723
-// Function ID: 18724
+// Module ID: 18725
+// Function ID: 18726
 // Name: showPushNotificationPromptModal
-// Dependencies: [13826, 14146, 5971, 15708, 2128, 13833, 2]
+// Dependencies: [13828, 14148, 5973, 15710, 2128, 13835, 2]
 // Exports: showPushNotificationPromptModal
 
-// Module 18723 (showPushNotificationPromptModal)
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13826 */;
-import NUFConstants from "NUFConstants" /* 14146 */;
+// Module 18725 (showPushNotificationPromptModal)
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13828 */;
+import NUFConstants from "NUFConstants" /* 14148 */;
 import size from "module_2" /* 2 */;
 
 const PermissionStateType = PushNotificationPermissionStore.PermissionStateType;
@@ -24,7 +24,7 @@ export function showPushNotificationPromptModal(onComplete) {
       onComplete();
     }
   };
-  obj.pushLazy(onComplete(2128)(15708, dependencyMap.paths), obj2, closure_4);
-  const obj3 = onComplete(13833);
+  obj.pushLazy(onComplete(2128)(15710, dependencyMap.paths), obj2, closure_4);
+  const obj3 = onComplete(13835);
   const result = obj3.setPushPermissionState(PermissionStateType.PROMPT_SEEN);
 }

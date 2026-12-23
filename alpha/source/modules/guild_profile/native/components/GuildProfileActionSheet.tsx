@@ -1,31 +1,31 @@
-// Module ID: 9574
-// Function ID: 9575
+// Module ID: 9576
+// Function ID: 9577
 // Name: GuildProfileActionSheet
-// Dependencies: [19, 17, 1071, 21, 5396, 575, 6212, 5914, 8907, 671, 9575, 15066, 15059, 7816, 5950, 7159, 7821, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 6214, 5916, 8909, 671, 9577, 15068, 15061, 7818, 5952, 7161, 7823, 2]
 // Exports: default
 
-// Module 9574 (GuildProfileActionSheet)
+// Module 9576 (GuildProfileActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
-import LinearGradientDefault from "LinearGradient" /* 5950 */;
-import useThemeDefault from "useTheme" /* 6212 */;
-import BottomSheetModal from "BottomSheetModal" /* 7159 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
-import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7821 */;
-import GuildProfileSheetBodyDefault from "GuildProfileSheetBody" /* 9575 */;
-import GuildProfileCTADefault from "GuildProfileCTA" /* 15066 */;
+import LinearGradientDefault from "LinearGradient" /* 5952 */;
+import useThemeDefault from "useTheme" /* 6214 */;
+import BottomSheetModal from "BottomSheetModal" /* 7161 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
+import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7823 */;
+import GuildProfileSheetBodyDefault from "GuildProfileSheetBody" /* 9577 */;
+import GuildProfileCTADefault from "GuildProfileCTA" /* 15068 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp4;
-const GuildProfileCreateTagUpsellDefault = tmp4(15059);
+const GuildProfileCreateTagUpsellDefault = tmp4(15061);
 let react = react_mod;
 const View = react_native.View;
 const VerticalGradient = Constants.VerticalGradient;
@@ -49,12 +49,12 @@ export default function GuildProfileActionSheet(guildId) {
   let colors;
   react = colors();
   let tmp = useThemeDefault();
-  let obj = guildId(5914);
+  let obj = guildId(5916);
   const backgroundColor = obj.useToken(nativeDefault.colors.INTERACTIVE_TEXT_HOVER, tmp);
-  let obj2 = guildId(8907);
+  let obj2 = guildId(8909);
   const bottomSheetRef = obj2.useBottomSheetRef();
   ({ bottomSheetRef: c5, bottomSheetClose } = bottomSheetRef);
-  let obj3 = guildId(5914);
+  let obj3 = guildId(5916);
   const token = obj3.useToken(nativeDefault.colors.BACKGROUND_BASE_LOW);
   let items = [token];
   colors = react.useMemo(() => {

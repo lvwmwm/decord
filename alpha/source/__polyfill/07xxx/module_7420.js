@@ -1,43 +1,41 @@
 // Module ID: 7420
 // Function ID: 7421
-// Dependencies: [7400, 19, 7421, 7441]
-// Exports: useRecyclerViewManager
+// Dependencies: [7402, 19, 7421]
+// Exports: useLayoutState
 
 // Module 7420
-import RecyclerViewManager from "RecyclerViewManager" /* 7421 */;
-import _slicedToArray from "_slicedToArray" /* 7400 */;
+import react2 from "react" /* 7421 */;
+import _slicedToArray from "_slicedToArray" /* 7402 */;
 import react from "react" /* 19 */;
 
 let c3;
 let closure_4;
-let hasOwnProperty;
-({ useEffect: c3, useMemo: closure_4, useState: hasOwnProperty } = react);
+({ useState: c3, useCallback: closure_4 } = react);
 
-export const useRecyclerViewManager = (data) => {
-  let velocityTracker;
-  let recyclerViewManager = velocityTracker(closure_5(() => {
-    recyclerViewManager = new RecyclerViewManager.RecyclerViewManager(data);
-    return recyclerViewManager;
-  }), 1)[0];
-  velocityTracker = velocityTracker(closure_5(() => {
-    velocityTracker = new data(recyclerViewManager[3]).VelocityTracker();
-    return velocityTracker;
-  }), 1)[0];
-  const items = [data];
-  data = data.data;
-  closure_4(() => {
-    recyclerViewManager.updateProps(data);
-  }, items);
-  const items1 = [data];
-  closure_4(() => {
-    recyclerViewManager.processDataUpdate();
+export function useLayoutState(arg0) {
+  let closure_0;
+  let first;
+  [first, closure_0] = _false(arg0);
+  let obj = react2;
+  const recyclerViewContext = obj.useRecyclerViewContext();
+  const items = [first, ];
+  const items1 = [recyclerViewContext];
+  items[1] = React3((arg0, arg1) => {
+    closure_0 = arg0;
+    const tmp = closure_0((arg0) => {
+      let tmpResult = closure_0;
+      if (typeof closure_0 === "function") {
+        tmpResult = tmp(arg0);
+      }
+      return tmpResult;
+    });
+    const tmp2 = arg1;
+    if (!tmp2) {
+      const obj = recyclerViewContext;
+      if (recyclerViewContext != null) {
+        obj.layout();
+      }
+    }
   }, items1);
-  closure_3(() => {
-    recyclerViewManager.restoreIfNeeded();
-    return () => {
-      recyclerViewManager.dispose();
-      velocityTracker.cleanUp();
-    };
-  }, []);
-  return { recyclerViewManager, velocityTracker };
-};
+  return items;
+}

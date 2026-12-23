@@ -1,39 +1,39 @@
-// Module ID: 5938
-// Function ID: 5939
+// Module ID: 5940
+// Function ID: 5941
 // Name: BaseTextButton
-// Dependencies: [32, 19, 17, 21, 5396, 575, 1662, 5939, 5934, 5940, 5942, 1383, 5943, 5923, 5410, 5834, 5945, 5530, 5947, 38, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 1662, 5941, 5936, 5942, 5944, 1383, 5945, 5925, 5412, 5836, 5947, 5532, 5949, 38, 2]
 
-// Module 5938 (BaseTextButton)
+// Module 5940 (BaseTextButton)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import HapticUtils from "HapticUtils" /* 5834 */;
-import spring_spring from "spring/spring" /* 5934 */;
-import IconDefault from "Icon" /* 5939 */;
-import springPresets from "springPresets" /* 5940 */;
-import ButtonConstants from "ButtonConstants" /* 5942 */;
-import ButtonHooks from "ButtonHooks" /* 5943 */;
+import HapticUtils from "HapticUtils" /* 5836 */;
+import spring_spring from "spring/spring" /* 5936 */;
+import IconDefault from "Icon" /* 5941 */;
+import springPresets from "springPresets" /* 5942 */;
+import ButtonConstants from "ButtonConstants" /* 5944 */;
+import ButtonHooks from "ButtonHooks" /* 5945 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 const module_1662 = _mod1662;
 let nativeEvent, num2, obj1;
 
-let bound;
-let bound1;
-let bound2;
 let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let obj2;
+let rect;
+let rect1;
+let rect2;
 let tmp4;
-const Text_Text = tmp4(5923);
+const Text_Text = tmp4(5925);
 function CollapsingText(collapseText) {
   let items7;
   let tmp10;
@@ -454,12 +454,15 @@ let closure_18 = createStyles.createStyles((arg0, marginLeft) => {
     return { offset: {} };
   }
 });
-let obj3 = { sm: { top: bound, left: "t", right: "defineProperty", bottom: bound }, md: { top: bound1, left: "t", right: "defineProperty", bottom: bound1 }, lg: { top: bound2, left: "t", right: "defineProperty", bottom: bound2 } };
+let obj3 = { sm: rect, md: rect1, lg: rect2 };
 const LARGE_BUTTON_HEIGHT = ButtonConstants.LARGE_BUTTON_HEIGHT;
-bound = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.SMALL_BUTTON_HEIGHT) / 2, 0);
+const bound = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.SMALL_BUTTON_HEIGHT) / 2, 0);
+rect = { top: bound, left: "t", right: "JSON", bottom: bound };
 const LARGE_BUTTON_HEIGHT2 = ButtonConstants.LARGE_BUTTON_HEIGHT;
-bound1 = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.MEDIUM_BUTTON_HEIGHT) / 2, 0);
-bound2 = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.LARGE_BUTTON_HEIGHT) / 2, 0);
+const bound1 = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.MEDIUM_BUTTON_HEIGHT) / 2, 0);
+rect1 = { top: bound1, left: "t", right: "JSON", bottom: bound1 };
+const bound2 = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.LARGE_BUTTON_HEIGHT) / 2, 0);
+rect2 = { top: bound2, left: "t", right: "JSON", bottom: bound2 };
 function getTextPlatformLineHeight(arg0, arg1) {
 
 }

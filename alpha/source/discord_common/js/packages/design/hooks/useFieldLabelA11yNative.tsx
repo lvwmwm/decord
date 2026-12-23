@@ -1,12 +1,12 @@
-// Module ID: 5431
-// Function ID: 5432
+// Module ID: 5433
+// Function ID: 5434
 // Name: useFieldLabelA11yNative
-// Dependencies: [19, 17, 5432, 2]
+// Dependencies: [19, 17, 5434, 2]
 // Exports: useFieldLabelA11yNative
 
-// Module 5431 (useFieldLabelA11yNative)
+// Module 5433 (useFieldLabelA11yNative)
 import react_native from "react-native" /* 17 */;
-import react2 from "react" /* 5432 */;
+import react2 from "react" /* 5434 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

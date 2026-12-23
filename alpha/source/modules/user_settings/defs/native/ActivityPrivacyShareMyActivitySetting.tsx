@@ -1,25 +1,25 @@
-// Module ID: 18624
-// Function ID: 18625
+// Module ID: 18626
+// Function ID: 18627
 // Name: ActivityPrivacyShareMyActivitySetting
-// Dependencies: [8656, 12305, 1114, 3233, 5224, 2]
+// Dependencies: [8658, 12307, 1114, 3235, 5226, 2]
 
-// Module 18624 (ActivityPrivacyShareMyActivitySetting)
+// Module 18626 (ActivityPrivacyShareMyActivitySetting)
 import intl2 from "intl" /* 1114 */;
-import _modDef3233 from "module_3233" /* 3233 */;
-import UserSettings from "UserSettings" /* 5224 */;
-import SettingsConstants from "SettingsConstants" /* 8656 */;
-import SettingBuilders from "SettingBuilders" /* 12305 */;
+import _modDef3235 from "module_3235" /* 3235 */;
+import UserSettings from "UserSettings" /* 5226 */;
+import SettingsConstants from "SettingsConstants" /* 8658 */;
+import SettingBuilders from "SettingBuilders" /* 12307 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
 const obj = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3233.WhdCGP);
+    return intl.string(_modDef3235.WhdCGP);
   },
   useDescription() {
     const intl = intl2.intl;
-    return intl.string(_modDef3233.UQ9RHJ);
+    return intl.string(_modDef3235.UQ9RHJ);
   },
   parent: MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useValue: UserSettings.ShowCurrentGame.useSetting,

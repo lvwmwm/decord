@@ -1,28 +1,28 @@
-// Module ID: 19139
-// Function ID: 19140
+// Module ID: 19141
+// Function ID: 19142
 // Name: GuildsBarWaterwheelsButton
-// Dependencies: [19, 17, 5765, 1071, 21, 5396, 19095, 5923, 1114, 2773, 19098, 7859, 15702, 5914, 575, 19083, 504, 19132, 18223, 2]
+// Dependencies: [19, 17, 5767, 1071, 21, 5398, 19097, 5925, 1114, 2773, 19100, 7861, 15704, 5916, 575, 19085, 504, 19134, 18225, 2]
 
-// Module 19139 (GuildsBarWaterwheelsButton)
+// Module 19141 (GuildsBarWaterwheelsButton)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef2773 from "module_2773" /* 2773 */;
-import useToken from "useToken" /* 5914 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15702 */;
-import CompassIcon2 from "CompassIcon" /* 18223 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19083 */;
-import HomeDrawerShared from "HomeDrawerShared" /* 19095 */;
-import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19098 */;
-import GuildsBarSeparatorDefault from "GuildsBarSeparator" /* 19132 */;
+import useToken from "useToken" /* 5916 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15704 */;
+import CompassIcon2 from "CompassIcon" /* 18225 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19085 */;
+import HomeDrawerShared from "HomeDrawerShared" /* 19097 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19100 */;
+import GuildsBarSeparatorDefault from "GuildsBarSeparator" /* 19134 */;
 import react from "react" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const GuildsBarAnimatedItemWrapperDefault = GuildsBarAnimatedItemWrapper;

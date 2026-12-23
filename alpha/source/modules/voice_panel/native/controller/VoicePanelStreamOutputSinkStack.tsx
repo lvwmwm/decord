@@ -1,10 +1,10 @@
-// Module ID: 20454
-// Function ID: 20455
+// Module ID: 20457
+// Function ID: 20458
 // Name: VoicePanelStreamOutputSinkStack
 // Dependencies: [32, 19, 2]
 // Exports: useSetHasActiveVideoOutputSink
 
-// Module 20454 (VoicePanelStreamOutputSinkStack)
+// Module 20457 (VoicePanelStreamOutputSinkStack)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

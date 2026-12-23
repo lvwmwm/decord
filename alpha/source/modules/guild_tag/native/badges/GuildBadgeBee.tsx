@@ -1,12 +1,12 @@
-// Module ID: 15874
-// Function ID: 15875
+// Module ID: 15876
+// Function ID: 15877
 // Name: GuildBadgeBee
-// Dependencies: [19, 21, 15833, 8274, 2]
+// Dependencies: [19, 21, 15835, 8276, 2]
 // Exports: GuildBadgeBee
 
-// Module 15874 (GuildBadgeBee)
-import inlineStyles from "inlineStyles" /* 8274 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15833 */;
+// Module 15876 (GuildBadgeBee)
+import inlineStyles from "inlineStyles" /* 8276 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15835 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

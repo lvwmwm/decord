@@ -1,27 +1,27 @@
-// Module ID: 5622
-// Function ID: 5623
+// Module ID: 5624
+// Function ID: 5625
 // Name: MediaEngineNative
-// Dependencies: [109, 32, 5, 5600, 5623, 5624, 5625, 5629, 4, 2142, 5630, 5631, 1359, 1363, 5633, 5638, 5692, 2]
+// Dependencies: [109, 32, 5, 5602, 5625, 5626, 5627, 5631, 4, 2142, 5632, 5633, 1359, 1363, 5635, 5640, 5694, 2]
 
-// Module 5622 (MediaEngineNative)
+// Module 5624 (MediaEngineNative)
 import _modDef1359 from "module_1359" /* 1359 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
 import inject from "inject" /* 2142 */;
-import VideoDefault from "Video" /* 5625 */;
-import CameraDefault from "Camera" /* 5629 */;
-import MediaEngineEvent from "MediaEngineEvent" /* 5630 */;
-import ConnectionDefault from "Connection" /* 5633 */;
-import Devices from "Devices" /* 5692 */;
+import VideoDefault from "Video" /* 5627 */;
+import CameraDefault from "Camera" /* 5631 */;
+import MediaEngineEvent from "MediaEngineEvent" /* 5632 */;
+import ConnectionDefault from "Connection" /* 5635 */;
+import Devices from "Devices" /* 5694 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import Constants_mod from "Constants" /* 5600 */;
-import Constants_mod2 from "Constants" /* 5623 */;
-import TypedEventEmitter from "TypedEventEmitter" /* 5624 */;
+import Constants_mod from "Constants" /* 5602 */;
+import Constants_mod2 from "Constants" /* 5625 */;
+import TypedEventEmitter from "TypedEventEmitter" /* 5626 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c0, c3, c4, closure_6, closure_7, logger, signalSnapshotProcessed;
+let _require, c0, c3, c4, closure_6, closure_7, signalSnapshotProcessed;
 
 let c10;
 let c9;
@@ -38,7 +38,7 @@ let metroImportAll;
 let metroImportDefault;
 let tmp10;
 let unpackModuleId;
-const pollConnectionStatsDefault = tmp10(5631);
+const pollConnectionStatsDefault = tmp10(5633);
 let closure_3 = ["id", "useGraphicsCapture", "useGraphicsCaptureApiLevel"];
 let Constants = Constants_mod2;
 ({ QUEUE_METRICS_INTERVAL_MS: metroImportDefault, SIDECHAIN_COMPRESSION_MAX_RATIO: metroImportAll, SIDECHAIN_COMPRESSION_MAX_THRESHOLD: c9, SIDECHAIN_COMPRESSION_MIN_RATIO: c10, SIDECHAIN_COMPRESSION_MIN_THRESHOLD: unpackModuleId, ProcessPriority: closure_12 } = Constants);
@@ -195,7 +195,7 @@ class MediaEngineNative extends TypedEventEmitter {
     obj.handleDeviceHardwareMutedChange = function handleDeviceHardwareMutedChange(arg0, arg1) {
       obj.emit(obj(dependencyMap[10]).MediaEngineEvent.DeviceHardwareMutedChange, arg0, arg1);
     };
-    logger = obj.logger;
+    const logger = obj.logger;
     logger.enableNativeLogger(true);
     let obj2 = obj(2142);
     let voiceEngine = obj2.getVoiceEngine();
@@ -341,7 +341,7 @@ class MediaEngineNative extends TypedEventEmitter {
       return obj(...arguments);
     };
     let c1 = false;
-    obj.on(obj(5630).MediaEngineEvent.Destroy, () => {
+    obj.on(obj(5632).MediaEngineEvent.Destroy, () => {
       c1 = true;
       return true;
     });
@@ -585,8 +585,8 @@ class MediaEngineNative extends TypedEventEmitter {
       videoSupported.experiments = undefined;
     }
     let flag = videoSupported.videoSupported;
-    const create = self(5633).create;
-    const tmp3 = self(5633);
+    const create = self(5635).create;
+    const tmp3 = self(5635);
     if (flag == null) {
       flag = true;
     }
@@ -594,7 +594,7 @@ class MediaEngineNative extends TypedEventEmitter {
       flag = self.supports(constants3.VIDEO);
     }
     obj2 = create(arg0, arg1, videoSupported, flag);
-    obj2.on(obj2(5638).BaseConnectionEvent.Destroy, (arg0) => {
+    obj2.on(obj2(5640).BaseConnectionEvent.Destroy, (arg0) => {
       const connections = self.connections;
       connections.delete(arg0);
       if (self.connectionsEmpty()) {
@@ -608,10 +608,10 @@ class MediaEngineNative extends TypedEventEmitter {
         }
       }
     });
-    obj2.on(obj2(5638).BaseConnectionEvent.Connected, () => {
+    obj2.on(obj2(5640).BaseConnectionEvent.Connected, () => {
       obj2.setVideoBroadcast(self.shouldConnectionBroadcastVideo(obj2));
     });
-    obj2.on(obj2(5638).BaseConnectionEvent.Silence, (arg0) => {
+    obj2.on(obj2(5640).BaseConnectionEvent.Silence, (arg0) => {
       self.emit(MediaEngineEvent.MediaEngineEvent.Silence, arg0);
     });
     let connections = self.connections;
@@ -631,7 +631,7 @@ class MediaEngineNative extends TypedEventEmitter {
         let result = setNativeThreadsPriority(videoSupported.threadPriorityConfiguration);
       }
     }
-    self.emit(tmp(5630).MediaEngineEvent.Connection, obj2);
+    self.emit(tmp(5632).MediaEngineEvent.Connection, obj2);
     return obj2;
   }
   shouldConnectionBroadcastVideo(context) {
@@ -1238,7 +1238,7 @@ class MediaEngineNative extends TypedEventEmitter {
                 if (2 === c9) {
                   c8 = 1;
                   let closure_5 = closure_7;
-                  logger = image.logger;
+                  const logger = image.logger;
                   logger.error("Snapshot consumer failed:", closure_5);
                 } else if (3 === c9) {
                   if (arg0 === 1) {
@@ -1333,7 +1333,7 @@ class MediaEngineNative extends TypedEventEmitter {
           setSnapshotSource(obj2);
         } else {
           const self = this;
-          logger = this.logger;
+          const logger = this.logger;
           const _HermesInternal = HermesInternal;
           logger.warn("setSnapshotSource: rejected " + id + "; only game windows can be snapshotted");
           voiceEngine.setSnapshotSource({ id: "" });
@@ -1471,7 +1471,7 @@ class MediaEngineNative extends TypedEventEmitter {
         let soundshareId;
         const clipsRecordingEventContext = self.clipsRecordingEventContext;
         ({ id, soundshareId } = clipsRecordingEventContext);
-        logger = self.logger;
+        const logger = self.logger;
         const applicationName = clipsRecordingEventContext.applicationName;
         logger.info("Clips recording event: " + map1[arg0] + " received for stream " + id + " and sound " + soundshareId + ".");
         if (arg0 === map1.GoLiveEnded) {
@@ -1931,7 +1931,7 @@ class MediaEngineNative extends TypedEventEmitter {
       const voiceEngine1 = tmp2Result5.getVoiceEngine();
       const setEmitVADLevel2 = voiceEngine1.setEmitVADLevel2;
       if (!tmp) {
-        tmp = self.listenerCount(tmp2(5630).MediaEngineEvent.VoiceActivity) > 0;
+        tmp = self.listenerCount(tmp2(5632).MediaEngineEvent.VoiceActivity) > 0;
       }
       setEmitVADLevel2(tmp);
     } else {
@@ -1940,7 +1940,7 @@ class MediaEngineNative extends TypedEventEmitter {
       let tmp7 = tmp;
       const setEmitVADLevel = voiceEngine2.setEmitVADLevel;
       if (!tmp) {
-        tmp7 = self.listenerCount(tmp2(5630).MediaEngineEvent.VoiceActivity) > 0;
+        tmp7 = self.listenerCount(tmp2(5632).MediaEngineEvent.VoiceActivity) > 0;
       }
       const obj4 = { echoCancellation: null, noiseSuppression: null, automaticGainControl: enabled1, noiseCancellation: null, noiseCancellationDuringProcessing: null };
       ({ echoCancellation: obj5.echoCancellation, noiseSuppression: obj5.noiseSuppression, automaticGainControlConfig: automaticGainControlConfig2 } = arg1);
@@ -2070,7 +2070,7 @@ class MediaEngineNative extends TypedEventEmitter {
     const replay = obj.createReplay(arg0, arg1);
     let tmp2 = null;
     if (null != replay) {
-      replay.on(self(5638).BaseConnectionEvent.Destroy, (arg0) => {
+      replay.on(self(5640).BaseConnectionEvent.Destroy, (arg0) => {
         const connections = self.connections;
         connections.delete(arg0);
         if (self.connectionsEmpty()) {
@@ -2082,7 +2082,7 @@ class MediaEngineNative extends TypedEventEmitter {
       connections.add(replay);
       const obj3 = self(2142);
       obj3.setProcessPriority(constants.HIGH);
-      self.emit(self(5630).MediaEngineEvent.Connection, replay);
+      self.emit(self(5632).MediaEngineEvent.Connection, replay);
       tmp2 = replay;
     }
     return tmp2;
@@ -2160,7 +2160,7 @@ class MediaEngineNative extends TypedEventEmitter {
         closure_0(arg0, arg1);
       });
     }
-    let tmp5 = this.listenerCount(tmp(5630).MediaEngineEvent.VoiceActivity) > 0;
+    let tmp5 = this.listenerCount(tmp(5632).MediaEngineEvent.VoiceActivity) > 0;
     if (tmp5) {
       const tmpResult = inject;
       tmp5 = null != tmpResult.getVoiceEngine().setEmitVADLevel2;

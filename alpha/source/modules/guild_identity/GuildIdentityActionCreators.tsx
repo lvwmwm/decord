@@ -1,10 +1,10 @@
-// Module ID: 10641
-// Function ID: 10642
+// Module ID: 10643
+// Function ID: 10644
 // Name: GuildIdentityActionCreators
-// Dependencies: [5, 1071, 572, 1289, 6777, 7520, 2]
+// Dependencies: [5, 1071, 572, 1289, 6779, 7522, 2]
 // Exports: clearErrors, initGuildIdentitySettings, resetAllPending, resetPendingMemberChanges, resetPendingProfileChanges, saveGuildIdentityChanges, setCurrentGuild
 
-// Module 10641 (GuildIdentityActionCreators)
+// Module 10643 (GuildIdentityActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

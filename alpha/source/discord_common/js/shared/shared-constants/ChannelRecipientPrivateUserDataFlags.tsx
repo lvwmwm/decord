@@ -1,9 +1,9 @@
-// Module ID: 13438
-// Function ID: 13439
+// Module ID: 13440
+// Function ID: 13441
 // Name: ChannelRecipientPrivateUserDataFlags
 // Dependencies: [2]
 
-// Module 13438 (ChannelRecipientPrivateUserDataFlags)
+// Module 13440 (ChannelRecipientPrivateUserDataFlags)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ChannelRecipientPrivateUserDataFlags.tsx");

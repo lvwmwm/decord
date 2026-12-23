@@ -1,10 +1,10 @@
-// Module ID: 16014
-// Function ID: 16015
+// Module ID: 16016
+// Function ID: 16017
 // Name: createWebSocket
 // Dependencies: [2]
 // Exports: default
 
-// Module 16014 (createWebSocket)
+// Module 16016 (createWebSocket)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/gateway/createWebSocket.android.tsx");

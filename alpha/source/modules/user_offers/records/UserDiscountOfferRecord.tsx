@@ -1,12 +1,12 @@
-// Module ID: 8807
-// Function ID: 8808
+// Module ID: 8809
+// Function ID: 8810
 // Name: UserDiscountOfferRecord
-// Dependencies: [1412, 6220, 6225, 2]
+// Dependencies: [1412, 6222, 6227, 2]
 
-// Module 8807 (UserDiscountOfferRecord)
-import OfferDateUtils from "OfferDateUtils" /* 6225 */;
+// Module 8809 (UserDiscountOfferRecord)
+import OfferDateUtils from "OfferDateUtils" /* 6227 */;
 import Record from "Record" /* 1412 */;
-import DiscountRecord from "DiscountRecord" /* 6220 */;
+import DiscountRecord from "DiscountRecord" /* 6222 */;
 import size from "module_2" /* 2 */;
 
 class UserDiscountOfferRecord extends Record {

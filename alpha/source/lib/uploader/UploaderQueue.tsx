@@ -1,14 +1,14 @@
-// Module ID: 11516
-// Function ID: 11517
+// Module ID: 11518
+// Function ID: 11519
 // Name: UploaderQueue
 // Dependencies: [5, 3, 2]
 
-// Module 11516 (UploaderQueue)
+// Module 11518 (UploaderQueue)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
-let c4, c5, closure_2, log, logger;
+let c4, c5, closure_2, log;
 
 new LoggerDefault("UploaderQueue.tsx");
 class UploaderQueue {
@@ -50,6 +50,7 @@ class UploaderQueue {
       } else {
         let c3;
         try {
+          let logger;
           let id;
           c5 = 2;
           if (0 === c4) {

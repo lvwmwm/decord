@@ -1,27 +1,27 @@
-// Module ID: 10183
-// Function ID: 10184
+// Module ID: 10185
+// Function ID: 10186
 // Name: showUploadFileSizeError
-// Dependencies: [1196, 1392, 1071, 5401, 1394, 2117, 10184, 5783, 10185, 10186, 6735, 10187, 6744, 10188, 1091, 7859, 1114, 10189, 3069, 6082, 6734, 5830, 2]
+// Dependencies: [1196, 1392, 1071, 5403, 1394, 2117, 10186, 5785, 10187, 10188, 6737, 10189, 6746, 10190, 1091, 7861, 1114, 10191, 3071, 6084, 6736, 5832, 2]
 // Exports: default
 
-// Module 10183 (showUploadFileSizeError)
+// Module 10185 (showUploadFileSizeError)
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl5 from "intl" /* 1114 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
-import _modDef3069 from "module_3069" /* 3069 */;
-import MessageConstants from "MessageConstants" /* 5401 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5783 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
-import FileSizeUtils from "FileSizeUtils" /* 6082 */;
-import UploadUtils from "UploadUtils" /* 6734 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6735 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6744 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
-import logMessageSendFailure from "logMessageSendFailure" /* 10184 */;
-import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 10185 */;
-import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 10186 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10188 */;
-import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10189 */;
+import _modDef3071 from "module_3071" /* 3071 */;
+import MessageConstants from "MessageConstants" /* 5403 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
+import FileSizeUtils from "FileSizeUtils" /* 6084 */;
+import UploadUtils from "UploadUtils" /* 6736 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6737 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6746 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
+import logMessageSendFailure from "logMessageSendFailure" /* 10186 */;
+import buildFileSizeLimitEventProperties2 from "buildFileSizeLimitEventProperties" /* 10187 */;
+import getUploaderFileSizeMetrics from "getUploaderFileSizeMetrics" /* 10188 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10190 */;
+import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10191 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
@@ -125,7 +125,7 @@ export default function showUploadFileSizeError(arg0) {
   const trackWithMetadata2 = AppAnalyticsUtils.trackWithMetadata;
   const FILE_UPLOAD_ALERT_VIEWED = tmp8.FILE_UPLOAD_ALERT_VIEWED;
   AppAnalyticsUtils;
-  const FileUploadAlertType = tmp3(10187).FileUploadAlertType;
+  const FileUploadAlertType = tmp3(10189).FileUploadAlertType;
   const obj3 = { alert_type: tmp23 ? FileUploadAlertType.OVER_MAX_SIZE : FileUploadAlertType.NITRO_UPSELL, num_attachments: file.attachmentsCount, total_attachment_size: file.currentSize, has_image: file.hasImage, has_video: file.hasVideo, is_premium: isPremiumExactlyResult, image_compression_quality: tmp3Result15.getImageCompressionQuality(), image_compression_setting_enabled: UnsyncedUserSettingsStore.dataSavingMode };
   tmp3Result15 = utils_UploadUtils;
   trackWithMetadata2(FILE_UPLOAD_ALERT_VIEWED, obj3);
@@ -143,7 +143,7 @@ export default function showUploadFileSizeError(arg0) {
       const stringResult2 = intl4.string(intl5.t["/tGlcj"]);
       const tmp3Result16 = PremiumFeatureUtils;
       if (tmp3Result16.hasEclairUploadLimit(currentUser, "native.showUploadFileSizeError")) {
-        fxEKdS = _modDef3069["pWVgH/"];
+        fxEKdS = _modDef3071["pWVgH/"];
       } else {
         fxEKdS = tmp3(1114).t.fxEKdS;
       }

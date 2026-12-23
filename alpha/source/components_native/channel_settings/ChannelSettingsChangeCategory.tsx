@@ -1,34 +1,34 @@
-// Module ID: 20184
-// Function ID: 20185
+// Module ID: 20186
+// Function ID: 20187
 // Name: ChannelSettingsChangeCategory
-// Dependencies: [32, 717, 19, 5248, 7776, 5260, 5328, 5338, 1392, 1071, 21, 5396, 575, 5429, 7777, 13837, 5333, 6798, 5830, 1114, 6020, 7020, 7111, 8418, 5922, 5923, 504, 1509, 12660, 38, 2]
+// Dependencies: [32, 717, 19, 5250, 7778, 5262, 5330, 5340, 1392, 1071, 21, 5398, 575, 5431, 7779, 13839, 5335, 6800, 5832, 1114, 6022, 7022, 7113, 8420, 5924, 5925, 504, 1509, 12662, 38, 2]
 // Exports: default
 
-// Module 20184 (ChannelSettingsChangeCategory)
+// Module 20186 (ChannelSettingsChangeCategory)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
-import native from "native" /* 5429 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
-import Stack_Stack from "Stack/Stack" /* 5922 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import useChannelName from "useChannelName" /* 6020 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6798 */;
-import TableRow from "TableRow" /* 7020 */;
-import TableRowGroup2 from "TableRowGroup" /* 7111 */;
-import _mod8418 from "module_8418" /* 8418 */;
+import native from "native" /* 5431 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
+import Stack_Stack from "Stack/Stack" /* 5924 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import useChannelName from "useChannelName" /* 6022 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
+import TableRow from "TableRow" /* 7022 */;
+import TableRowGroup2 from "TableRowGroup" /* 7113 */;
+import _mod8420 from "module_8420" /* 8420 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _toArray from "_toArray" /* 717 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildCategoryStore_mod from "GuildCategoryStore" /* 7776 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
-import RelationshipStore from "RelationshipStore" /* 5338 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildCategoryStore_mod from "GuildCategoryStore" /* 7778 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -79,7 +79,7 @@ class ChannelSettingsChangeCategory extends Component {
   handleSetCategory(id) {
     let obj7;
     let parent_id;
-    const f140491 = () => closure_1_2.pop();
+    const f140527 = () => closure_1_2.pop();
     let self = this;
     _require = id;
     function saveUpdates() {
@@ -92,7 +92,7 @@ class ChannelSettingsChangeCategory extends Component {
       } else {
         const obj = GuildActionCreatorsDefault;
         const batchChannelUpdateResult = obj.batchChannelUpdate(tmp, GuildCategoryStore);
-        return batchChannelUpdateResult.then(f140491);
+        return batchChannelUpdateResult.then(f140527);
       }
     }
     const props = this.props;
@@ -209,7 +209,7 @@ class ChannelSettingsChangeCategory extends Component {
                           } else {
                             const obj = channel(channel1[17]);
                             const batchChannelUpdateResult = obj.batchChannelUpdate(tmp, closure_1_7);
-                            batchChannelUpdateResult.then(f140491);
+                            batchChannelUpdateResult.then(f140527);
                           }
                         },
                   onCancel: saveUpdates,
@@ -239,7 +239,7 @@ class ChannelSettingsChangeCategory extends Component {
           } else {
             const obj5 = GuildActionCreatorsDefault;
             let batchChannelUpdateResult = obj5.batchChannelUpdate(tmp26, GuildCategoryStore);
-            batchChannelUpdateResult.then(f140491);
+            batchChannelUpdateResult.then(f140527);
           }
         });
       }
@@ -288,7 +288,7 @@ class ChannelSettingsChangeCategory extends Component {
     const first = _slicedToArray(this.state.categories, 1)[0];
     const tmp2 = closure_15(this.context);
     const obj = { style: tmp2.screenContainer, children: tmp6(Stack, obj2) };
-    const Form = _mod8418.Form;
+    const Form = _mod8420.Form;
     obj2 = { style: tmp2.stackPadding, spacing: nativeDefault.space.PX_24, children: items };
     Stack = Stack_Stack.Stack;
     const Text = Text_Text.Text;
@@ -312,7 +312,7 @@ class ChannelSettingsChangeCategory extends Component {
         tmp3Result = null;
         if (null != category) {
           const obj4 = { hasIcons: false, children: map1(TableRow.TableRow, obj5, first.id) };
-          const TableRowGroup = tmp4(7111).TableRowGroup;
+          const TableRowGroup = tmp4(7113).TableRowGroup;
           obj5 = {
             label: first.name,
             onPress() {
@@ -339,7 +339,7 @@ export default function ConnectedChannelSettingsChangeCategory(channelId) {
   const channel = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   const obj2 = channelId(1509);
   navigation = obj2.useNavigation();
-  const obj3 = channelId(12660);
+  const obj3 = channelId(12662);
   const appChannelBotUserId = obj3.useAppChannelBotUserId(channel);
   _modDef38(null != channel, "ConnectedChannelSettingsChangeCategory: channel cannot be undefined");
   return closure_13(ChannelSettingsChangeCategory, { channel, navigation, appChannelBotUserId });

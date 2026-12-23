@@ -1,11 +1,11 @@
-// Module ID: 7927
-// Function ID: 7928
+// Module ID: 7929
+// Function ID: 7930
 // Name: useGuildShopPreviewVisible
-// Dependencies: [5328, 1071, 7928, 5232, 563, 7912, 2]
+// Dependencies: [5330, 1071, 7930, 5234, 563, 7914, 2]
 // Exports: useGuildShopPreviewVisible
 
-// Module 7927 (useGuildShopPreviewVisible)
-import PermissionStore from "PermissionStore" /* 5328 */;
+// Module 7929 (useGuildShopPreviewVisible)
+import PermissionStore from "PermissionStore" /* 5330 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -37,8 +37,8 @@ export function useGuildShopPreviewVisible(features) {
     flag = false;
   }
   let id;
-  const useGuildEligibleForGuildProducts = tmp(7912).useGuildEligibleForGuildProducts;
-  tmp(7912);
+  const useGuildEligibleForGuildProducts = tmp(7914).useGuildEligibleForGuildProducts;
+  tmp(7914);
   if (features != null) {
     id = features.id;
   }

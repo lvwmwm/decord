@@ -1,16 +1,16 @@
-// Module ID: 5594
-// Function ID: 5595
+// Module ID: 5596
+// Function ID: 5597
 // Name: FavoriteStore
-// Dependencies: [1234, 5251, 5595, 1071, 1198, 12, 504, 572, 2]
+// Dependencies: [1234, 5253, 5597, 1071, 1198, 12, 504, 572, 2]
 
-// Module 5594 (FavoriteStore)
+// Module 5596 (FavoriteStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import ChannelRecord from "ChannelRecord" /* 5251 */;
+import ChannelRecord from "ChannelRecord" /* 5253 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
-import FavoritesConstants from "FavoritesConstants" /* 5595 */;
+import FavoritesConstants from "FavoritesConstants" /* 5597 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

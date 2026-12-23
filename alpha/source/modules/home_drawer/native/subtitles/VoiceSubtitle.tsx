@@ -1,14 +1,14 @@
-// Module ID: 19110
-// Function ID: 19111
+// Module ID: 19112
+// Function ID: 19113
 // Name: VoiceSubtitle
-// Dependencies: [19, 21, 5923, 1114, 6019, 2]
+// Dependencies: [19, 21, 5925, 1114, 6021, 2]
 // Exports: default
 
-// Module 19110 (VoiceSubtitle)
+// Module 19112 (VoiceSubtitle)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 6019 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

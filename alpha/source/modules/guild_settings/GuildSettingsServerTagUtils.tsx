@@ -1,14 +1,14 @@
-// Module ID: 9445
-// Function ID: 9446
+// Module ID: 9447
+// Function ID: 9448
 // Name: GuildSettingsServerTagUtils
-// Dependencies: [5260, 5328, 1071, 8901, 2]
+// Dependencies: [5262, 5330, 1071, 8903, 2]
 // Exports: canUseMobileServerTagSettings, canViewMobileServerTag, isServerTagDraftDirty
 
-// Module 9445 (GuildSettingsServerTagUtils)
+// Module 9447 (GuildSettingsServerTagUtils)
 import Constants from "Constants" /* 1071 */;
-import GuildTagUtils from "GuildTagUtils" /* 8901 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
+import GuildTagUtils from "GuildTagUtils" /* 8903 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
 import size from "module_2" /* 2 */;
 
 const Permissions = Constants.Permissions;

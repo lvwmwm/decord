@@ -1,10 +1,10 @@
-// Module ID: 6045
-// Function ID: 6046
+// Module ID: 6047
+// Function ID: 6048
 // Name: storefrontCodedLink
 // Dependencies: [32, 2]
 // Exports: makeStorefrontCodedLink, parseStorefrontCodedLink
 
-// Module 6045 (storefrontCodedLink)
+// Module 6047 (storefrontCodedLink)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

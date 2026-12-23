@@ -1,10 +1,10 @@
-// Module ID: 15675
-// Function ID: 15676
+// Module ID: 15677
+// Function ID: 15678
 // Name: RemoteAuthModal
-// Dependencies: [32, 19, 17, 1071, 21, 5396, 575, 1637, 14198, 6857, 6119, 15674, 1662, 1289, 12, 15676, 5923, 1114, 1189, 6255, 5937, 5971, 15680, 6865, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 1637, 14200, 6859, 6121, 15676, 1662, 1289, 12, 15678, 5925, 1114, 1189, 6257, 5939, 5973, 15682, 6867, 2]
 // Exports: default
 
-// Module 15675 (RemoteAuthModal)
+// Module 15677 (RemoteAuthModal)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,21 +14,21 @@ import native from "native" /* 1189 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import components_Button_Button from "components/Button/Button" /* 5937 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
-import FastImageDefault from "FastImage" /* 6119 */;
-import ButtonGroup2 from "ButtonGroup" /* 6255 */;
-import AuthBackgroundArtDefault from "AuthBackgroundArt" /* 6857 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6865 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 14198 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15674 */;
-import QrLoginSpotIllustration from "QrLoginSpotIllustration" /* 15676 */;
-import QrSuccessSpotIllustration from "QrSuccessSpotIllustration" /* 15680 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import components_Button_Button from "components/Button/Button" /* 5939 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
+import FastImageDefault from "FastImage" /* 6121 */;
+import ButtonGroup2 from "ButtonGroup" /* 6257 */;
+import AuthBackgroundArtDefault from "AuthBackgroundArt" /* 6859 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6867 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 14200 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15676 */;
+import QrLoginSpotIllustration from "QrLoginSpotIllustration" /* 15678 */;
+import QrSuccessSpotIllustration from "QrSuccessSpotIllustration" /* 15682 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;

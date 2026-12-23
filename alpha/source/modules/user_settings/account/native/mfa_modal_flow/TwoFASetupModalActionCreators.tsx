@@ -1,11 +1,11 @@
-// Module ID: 17250
-// Function ID: 17251
+// Module ID: 17252
+// Function ID: 17253
 // Name: TwoFASetupModalActionCreators
-// Dependencies: [5971, 17251, 2128, 2]
+// Dependencies: [5973, 17253, 2128, 2]
 
-// Module 17250 (TwoFASetupModalActionCreators)
+// Module 17252 (TwoFASetupModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import size from "module_2" /* 2 */;
 
 const TWO_FA_SETUP_MODAL_KEY = "TWO_FA_SETUP_MODAL_KEY";
@@ -13,7 +13,7 @@ let obj = {
   open(initialRouteName) {
     const obj = ModalActionCreatorsDefault;
     const obj2 = { initialRouteName };
-    obj.pushLazy(asyncRequire(17251, dependencyMap.paths), obj2, TWO_FA_SETUP_MODAL_KEY);
+    obj.pushLazy(asyncRequire(17253, dependencyMap.paths), obj2, TWO_FA_SETUP_MODAL_KEY);
   },
   close() {
     const obj = ModalActionCreatorsDefault;

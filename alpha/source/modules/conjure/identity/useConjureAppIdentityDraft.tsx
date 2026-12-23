@@ -1,11 +1,11 @@
-// Module ID: 11062
-// Function ID: 11063
+// Module ID: 11064
+// Function ID: 11065
 // Name: useConjureAppIdentityDraft
-// Dependencies: [32, 19, 11063, 7982, 2]
+// Dependencies: [32, 19, 11065, 7984, 2]
 // Exports: default
 
-// Module 11062 (useConjureAppIdentityDraft)
-import ConjureActionCreators from "ConjureActionCreators" /* 7982 */;
+// Module 11064 (useConjureAppIdentityDraft)
+import ConjureActionCreators from "ConjureActionCreators" /* 7984 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

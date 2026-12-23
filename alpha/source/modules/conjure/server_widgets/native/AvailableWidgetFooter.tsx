@@ -1,27 +1,27 @@
-// Module ID: 16352
-// Function ID: 16353
+// Module ID: 16354
+// Function ID: 16355
 // Name: AvailableWidgetFooter
-// Dependencies: [19, 17, 5397, 5327, 5309, 7884, 21, 5396, 575, 504, 8643, 5923, 5975, 1114, 4497, 5596, 6119, 1419, 9202, 5832, 5937, 9762, 2]
+// Dependencies: [19, 17, 5399, 5329, 5311, 7886, 21, 5398, 575, 504, 8645, 5925, 5977, 1114, 4499, 5598, 6121, 1419, 9204, 5834, 5939, 9764, 2]
 // Exports: ServerWidgetAttribution, default
 
-// Module 16352 (AvailableWidgetFooter)
+// Module 16354 (AvailableWidgetFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import components_Button_Button from "components/Button/Button" /* 5937 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
-import Constants from "Constants" /* 7884 */;
-import transitionToGuild from "transitionToGuild" /* 9202 */;
-import PlusSmallIcon from "PlusSmallIcon" /* 9762 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import components_Button_Button from "components/Button/Button" /* 5939 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
+import Constants from "Constants" /* 7886 */;
+import transitionToGuild from "transitionToGuild" /* 9204 */;
+import PlusSmallIcon from "PlusSmallIcon" /* 9764 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
-import GuildChannelStore from "GuildChannelStore" /* 5327 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
+import GuildChannelStore from "GuildChannelStore" /* 5329 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -63,13 +63,13 @@ function CreatorLine(creator) {
   }
   dependencyMap = tmp4(tmp5);
   let colorStrings;
-  const useProcessColorStringsArray = tmp(8643).useProcessColorStringsArray;
-  const tmpResult = tmp(8643);
+  const useProcessColorStringsArray = tmp(8645).useProcessColorStringsArray;
+  const tmpResult = tmp(8645);
   if (member != null) {
     colorStrings = member.colorStrings;
   }
   processColorStringsArray = useProcessColorStringsArray(colorStrings);
-  const tmpResult3 = tmp(8643);
+  const tmpResult3 = tmp(8645);
   roleStyle = tmpResult3.useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
   const obj2 = {
     variant: "body-sm/normal",
@@ -90,17 +90,17 @@ function CreatorLine(creator) {
     },
     children: format(v9Gdk53, obj3)
   };
-  let Text = tmp(5923).Text;
+  let Text = tmp(5925).Text;
   const intl = tmp(1114).intl;
   format = intl.format;
   let nick;
-  v9Gdk53 = guildId(4497)["9Gdk53"];
+  v9Gdk53 = guildId(4499)["9Gdk53"];
   const tmp10 = closure_7;
   if (member != null) {
     nick = member.nick;
   }
   if (nick == null) {
-    const tmpResult4 = tmp(5596);
+    const tmpResult4 = tmp(5598);
     nick = tmpResult4.getName(creator);
   }
   obj3 = {
@@ -158,7 +158,7 @@ export default function AvailableWidgetFooter(arg0) {
   items1 = [, ];
   const obj2 = { style: tmp.lines, children };
   items1[0] = metroImportDefault(View, obj2);
-  const obj3 = { variant: "primary", size: "sm", icon: metroImportDefault(PlusSmallIcon.PlusSmallIcon, { size: "xs" }), text: intl.string(_modDef4497.j6ztO0), loading: adding, disabled, onPress: onAdd };
+  const obj3 = { variant: "primary", size: "sm", icon: metroImportDefault(PlusSmallIcon.PlusSmallIcon, { size: "xs" }), text: intl.string(_modDef4499.j6ztO0), loading: adding, disabled, onPress: onAdd };
   const Button = components_Button_Button.Button;
   intl = intl2.intl;
   items1[1] = metroImportDefault(Button, obj3);
@@ -191,7 +191,7 @@ export function ServerWidgetAttribution(guild) {
   if (tmp9Result) {
     let guildMemberAvatarSource;
     let avatar;
-    const tmp11 = id(6119);
+    const tmp11 = id(6121);
     const tmp9 = closure_7;
     if (stateFromStores != null) {
       avatar = stateFromStores.avatar;
@@ -225,9 +225,9 @@ export function ServerWidgetAttribution(guild) {
       const obj2 = ActionSheetActionCreatorsDefault;
       obj2.hideAllActionSheets();
     },
-    children: intl.formatToPlainString(id(4497).CbSGXO, obj7)
+    children: intl.formatToPlainString(id(4499).CbSGXO, obj7)
   };
-  const Text = tmp3(5923).Text;
+  const Text = tmp3(5925).Text;
   intl = tmp3(1114).intl;
   obj7 = {
     guildName: guild.name,

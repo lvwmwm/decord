@@ -1,19 +1,19 @@
-// Module ID: 6704
-// Function ID: 6705
+// Module ID: 6706
+// Function ID: 6707
 // Name: CheckpointCustomizationUtils
-// Dependencies: [6336, 3713, 1114, 6381, 6705, 6382, 6706, 6337, 6383, 6380, 2]
+// Dependencies: [6338, 3715, 1114, 6383, 6707, 6384, 6708, 6339, 6385, 6382, 2]
 // Exports: getAssetAccessibilityLabel, getChamferedRectPoints, getCheckpointRouteBlockedTrait, getCustomizationOptionForCharacterStage, getCustomizationOptionName, getIsTraitRarityVisible, getNitroLockedMessage, getOutfitName, getTraitOptionShapePoints, isNoneOption, makeTraitRaritySorter, withLastColorwayThumbnails
 
-// Module 6704 (CheckpointCustomizationUtils)
+// Module 6706 (CheckpointCustomizationUtils)
 import intl7 from "intl" /* 1114 */;
-import _modDef3713 from "module_3713" /* 3713 */;
-import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6337 */;
-import CheckpointTraitConfig from "CheckpointTraitConfig" /* 6380 */;
-import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6381 */;
-import CheckpointTrait from "CheckpointTrait" /* 6382 */;
-import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6383 */;
-import CheckpointNavigation from "CheckpointNavigation" /* 6706 */;
-import CheckpointConstants from "CheckpointConstants" /* 6336 */;
+import _modDef3715 from "module_3715" /* 3715 */;
+import CheckpointTraitRarity from "CheckpointTraitRarity" /* 6339 */;
+import CheckpointTraitConfig from "CheckpointTraitConfig" /* 6382 */;
+import CheckpointCharacterTraits from "CheckpointCharacterTraits" /* 6383 */;
+import CheckpointTrait from "CheckpointTrait" /* 6384 */;
+import CheckpointCharacterAssets from "CheckpointCharacterAssets" /* 6385 */;
+import CheckpointNavigation from "CheckpointNavigation" /* 6708 */;
+import CheckpointConstants from "CheckpointConstants" /* 6338 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -37,7 +37,7 @@ let WEARABLE;
 let WEARABLE2;
 let c3;
 let closure_4;
-const f93408 = (item) => {
+const f93429 = (item) => {
   let tmp;
   let tmp2;
   [tmp, tmp2] = item;
@@ -64,15 +64,15 @@ function getPlaintextAssetDescription(option) {
     return stringResult;
   } else if (rarity === CheckpointTraitRarity.CheckpointTraitRarity.DEFAULT) {
     const intl5 = tmp13(1114).intl;
-    return intl5.string(_modDef3713["4aaADG"]);
+    return intl5.string(_modDef3715["4aaADG"]);
   } else if (rarity === CheckpointTraitRarity.CheckpointTraitRarity.NITRO) {
     let stringResult1;
     if (option.status === CheckpointCharacterAssets.CheckpointTraitOptionStatus.NITRO_LOCKED) {
       const intl4 = tmp13(1114).intl;
-      stringResult1 = intl4.string(_modDef3713.vic5bB);
+      stringResult1 = intl4.string(_modDef3715.vic5bB);
     } else {
       const intl3 = tmp13(1114).intl;
-      stringResult1 = intl3.string(_modDef3713.sQ1bDT);
+      stringResult1 = intl3.string(_modDef3715.sQ1bDT);
     }
     return stringResult1;
   } else if (trait !== CheckpointTrait.CheckpointTrait.BASE) {
@@ -100,7 +100,7 @@ function getPlaintextAssetDescription(option) {
 }
 ({ CHECKPOINT_RARITY_TO_LABEL_MESSAGE: c3, TRAIT_OPTION_WIDTH: closure_4 } = CheckpointConstants);
 const CheckpointCustomizationOption = { FACE: "face", OUTFIT: "outfit", OUTFIT_COLOR: "outfit_color", HAT: "hat", WEARABLE: "wearable", AURA: "aura", SHOES: "shoes", BASE: "base" };
-let obj2 = { [FACE]: _modDef3713.QQsnUi, [OUTFIT]: _modDef3713.R4kQz6, [OUTFIT_COLOR]: _modDef3713.Yzaoit, [HAT]: _modDef3713.ZUGgI7, [WEARABLE]: _modDef3713["KrhX/b"], [AURA]: _modDef3713["35nXwl"], [SHOES]: _modDef3713["Yt3O/L"], [BASE]: _modDef3713.bbQzr1 };
+let obj2 = { [FACE]: _modDef3715.QQsnUi, [OUTFIT]: _modDef3715.R4kQz6, [OUTFIT_COLOR]: _modDef3715.Yzaoit, [HAT]: _modDef3715.ZUGgI7, [WEARABLE]: _modDef3715["KrhX/b"], [AURA]: _modDef3715["35nXwl"], [SHOES]: _modDef3715["Yt3O/L"], [BASE]: _modDef3715.bbQzr1 };
 ({ FACE, OUTFIT, OUTFIT_COLOR, HAT, WEARABLE, AURA, SHOES, BASE } = CheckpointCustomizationOption);
 let items = [, , ];
 ({ BASE: arr[0], OUTFIT_COLOR: arr[1], OUTFIT: arr[2] } = CheckpointCustomizationOption);
@@ -110,37 +110,37 @@ const obj3 = { [FACE2]: CheckpointTrait.CheckpointTrait.FACE, [OUTFIT2]: Checkpo
 ({ FACE: FACE2, OUTFIT: OUTFIT2, OUTFIT_COLOR: OUTFIT_COLOR2, HAT: HAT2, WEARABLE: WEARABLE2, AURA: AURA2, SHOES: SHOES2, BASE: BASE2 } = CheckpointCustomizationOption);
 const obj4 = { [CheckpointNavigation.CheckpointCharacterStage.FACE]: CheckpointCustomizationOption.FACE, [CheckpointNavigation.CheckpointCharacterStage.OUTFIT]: CheckpointCustomizationOption.OUTFIT, [CheckpointNavigation.CheckpointCharacterStage.HEADWEAR]: CheckpointCustomizationOption.HAT, [CheckpointNavigation.CheckpointCharacterStage.SHOES]: CheckpointCustomizationOption.SHOES, [CheckpointNavigation.CheckpointCharacterStage.WEARABLE]: CheckpointCustomizationOption.WEARABLE, [CheckpointNavigation.CheckpointCharacterStage.AURA]: CheckpointCustomizationOption.AURA };
 const obj5 = {};
-obj5[CheckpointTrait.CheckpointTrait.OUTFIT] = _modDef3713.kcAWvo;
-obj5[CheckpointTrait.CheckpointTrait.HAT] = _modDef3713.RYvRmE;
-obj5[CheckpointTrait.CheckpointTrait.WEARABLE] = _modDef3713.lbzScK;
-obj5[CheckpointTrait.CheckpointTrait.AURA] = _modDef3713.mRPtBV;
-obj5[CheckpointTrait.CheckpointTrait.SHOES] = _modDef3713.KHsJlD;
+obj5[CheckpointTrait.CheckpointTrait.OUTFIT] = _modDef3715.kcAWvo;
+obj5[CheckpointTrait.CheckpointTrait.HAT] = _modDef3715.RYvRmE;
+obj5[CheckpointTrait.CheckpointTrait.WEARABLE] = _modDef3715.lbzScK;
+obj5[CheckpointTrait.CheckpointTrait.AURA] = _modDef3715.mRPtBV;
+obj5[CheckpointTrait.CheckpointTrait.SHOES] = _modDef3715.KHsJlD;
 const obj6 = {};
-const obj7 = { commonMessage: _modDef3713.mmlFSp, topMessage: _modDef3713.PNMVaH, lockedCommonMessage: _modDef3713.Yi9yiQ, lockedTopMessage: _modDef3713.ZHmprE };
+const obj7 = { commonMessage: _modDef3715.mmlFSp, topMessage: _modDef3715.PNMVaH, lockedCommonMessage: _modDef3715.Yi9yiQ, lockedTopMessage: _modDef3715.ZHmprE };
 const FACE3 = CheckpointTrait.CheckpointTrait.FACE;
 obj6[FACE3] = obj7;
-const obj8 = { commonMessage: _modDef3713["7ycqkx"], topMessage: _modDef3713["stpl+C"], lockedCommonMessage: _modDef3713.Wpd6ol, lockedTopMessage: _modDef3713.tU2fxW };
+const obj8 = { commonMessage: _modDef3715["7ycqkx"], topMessage: _modDef3715["stpl+C"], lockedCommonMessage: _modDef3715.Wpd6ol, lockedTopMessage: _modDef3715.tU2fxW };
 const OUTFIT3 = CheckpointTrait.CheckpointTrait.OUTFIT;
 obj6[OUTFIT3] = obj8;
-const obj9 = { commonMessage: _modDef3713.TTkbUY, topMessage: _modDef3713["2UDofx"], lockedCommonMessage: _modDef3713["5+8d3J"], lockedTopMessage: _modDef3713.X9NBcv };
+const obj9 = { commonMessage: _modDef3715.TTkbUY, topMessage: _modDef3715["2UDofx"], lockedCommonMessage: _modDef3715["5+8d3J"], lockedTopMessage: _modDef3715.X9NBcv };
 const HAT3 = CheckpointTrait.CheckpointTrait.HAT;
 obj6[HAT3] = obj9;
-const obj10 = { commonMessage: _modDef3713.vX6Vdt, topMessage: _modDef3713.cbssIC, lockedCommonMessage: _modDef3713.cyJktg, lockedTopMessage: _modDef3713["Yjz+5u"] };
+const obj10 = { commonMessage: _modDef3715.vX6Vdt, topMessage: _modDef3715.cbssIC, lockedCommonMessage: _modDef3715.cyJktg, lockedTopMessage: _modDef3715["Yjz+5u"] };
 const SHOES3 = CheckpointTrait.CheckpointTrait.SHOES;
 obj6[SHOES3] = obj10;
-const obj11 = { commonMessage: _modDef3713.ZHs2bR, topMessage: _modDef3713.yoZxcn, lockedCommonMessage: _modDef3713["2tBPVn"], lockedTopMessage: _modDef3713.HPCBcH };
+const obj11 = { commonMessage: _modDef3715.ZHs2bR, topMessage: _modDef3715.yoZxcn, lockedCommonMessage: _modDef3715["2tBPVn"], lockedTopMessage: _modDef3715.HPCBcH };
 const WEARABLE3 = CheckpointTrait.CheckpointTrait.WEARABLE;
 obj6[WEARABLE3] = obj11;
-const obj12 = { commonMessage: _modDef3713.m9gYwn, topMessage: _modDef3713.mCmdPk, lockedCommonMessage: _modDef3713.uT5tyB, lockedTopMessage: _modDef3713["5Mc39J"] };
+const obj12 = { commonMessage: _modDef3715.m9gYwn, topMessage: _modDef3715.mCmdPk, lockedCommonMessage: _modDef3715.uT5tyB, lockedTopMessage: _modDef3715["5Mc39J"] };
 const AURA3 = CheckpointTrait.CheckpointTrait.AURA;
 obj6[AURA3] = obj12;
 const obj13 = {};
-obj13[CheckpointTrait.CheckpointTrait.FACE] = _modDef3713["4IdR/H"];
-obj13[CheckpointTrait.CheckpointTrait.OUTFIT] = _modDef3713.NuujPd;
-obj13[CheckpointTrait.CheckpointTrait.HAT] = _modDef3713.o1Zign;
-obj13[CheckpointTrait.CheckpointTrait.WEARABLE] = _modDef3713.C0CzoH;
-obj13[CheckpointTrait.CheckpointTrait.AURA] = _modDef3713["+9TbTS"];
-obj13[CheckpointTrait.CheckpointTrait.SHOES] = _modDef3713.sTG4TS;
+obj13[CheckpointTrait.CheckpointTrait.FACE] = _modDef3715["4IdR/H"];
+obj13[CheckpointTrait.CheckpointTrait.OUTFIT] = _modDef3715.NuujPd;
+obj13[CheckpointTrait.CheckpointTrait.HAT] = _modDef3715.o1Zign;
+obj13[CheckpointTrait.CheckpointTrait.WEARABLE] = _modDef3715.C0CzoH;
+obj13[CheckpointTrait.CheckpointTrait.AURA] = _modDef3715["+9TbTS"];
+obj13[CheckpointTrait.CheckpointTrait.SHOES] = _modDef3715.sTG4TS;
 let result = size.fileFinishedImporting("modules/checkpoint/CheckpointCustomizationUtils.tsx");
 
 export { CheckpointCustomizationOption };
@@ -155,7 +155,7 @@ export function getOutfitName(optionId) {
   const outfitDefaultOptionId = obj.getOutfitDefaultOptionId(optionId);
   let tmp4;
   if (null != outfitDefaultOptionId) {
-    tmp4 = tmp(6705).CHECKPOINT_TRAIT_TO_OPTION_NAMES[tmp(undefined, 6382).CheckpointTrait.OUTFIT][outfitDefaultOptionId];
+    tmp4 = tmp(6707).CHECKPOINT_TRAIT_TO_OPTION_NAMES[tmp(undefined, 6384).CheckpointTrait.OUTFIT][outfitDefaultOptionId];
   }
   let stringResult;
   if (null != tmp4) {
@@ -242,11 +242,11 @@ export function getAssetAccessibilityLabel(getName, arg1) {
   if (getName.status === CheckpointCharacterAssets.CheckpointTraitOptionStatus.LOCKED) {
     const push2 = items.push;
     const intl2 = tmp(1114).intl;
-    push2(intl2.string(_modDef3713.AEDeza));
+    push2(intl2.string(_modDef3715.AEDeza));
   } else if (getName.status === CheckpointCharacterAssets.CheckpointTraitOptionStatus.NITRO_LOCKED) {
     const push = items.push;
     const intl = tmp(1114).intl;
-    push(intl.string(_modDef3713.F52sSw));
+    push(intl.string(_modDef3715.F52sSw));
   }
   if (!flag) {
     if (null != getName.rarity) {
@@ -302,7 +302,7 @@ export function getChamferedRectPoints(width, height, arg2) {
   items1[3] = items4;
   const items5 = [num, height - num];
   items1[4] = items5;
-  const mapped = items1.map(f93408);
+  const mapped = items1.map(f93429);
   return mapped.join(" ");
 }
 export const TRAIT_OPTION_STROKE_WIDTH = 2;
@@ -318,6 +318,6 @@ export function getTraitOptionShapePoints(width, height) {
   items1[3] = items4;
   const items5 = [1, height - 1];
   items1[4] = items5;
-  const mapped = items1.map(f93408);
+  const mapped = items1.map(f93429);
   return mapped.join(" ");
 }

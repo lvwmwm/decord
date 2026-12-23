@@ -1,9 +1,9 @@
-// Module ID: 6035
-// Function ID: 6036
+// Module ID: 6037
+// Function ID: 6038
 // Name: Constants
 // Dependencies: [2]
 
-// Module 6035 (Constants)
+// Module 6037 (Constants)
 import size from "module_2" /* 2 */;
 
 const obj = { GUILD: 0, [0]: "GUILD", GROUP_DM: 1, [1]: "GROUP_DM", FRIEND: 2, [2]: "FRIEND" };

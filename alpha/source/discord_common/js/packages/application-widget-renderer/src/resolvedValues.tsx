@@ -1,11 +1,11 @@
-// Module ID: 11089
-// Function ID: 11090
+// Module ID: 11090
+// Function ID: 11091
 // Name: resolvedValues
-// Dependencies: [11090, 11091, 2]
+// Dependencies: [11089, 11091, 2]
 // Exports: bindResolveFieldValue
 
-// Module 11089 (resolvedValues)
-import ApplicationWidgetFieldPresentationType from "ApplicationWidgetFieldPresentationType" /* 11090 */;
+// Module 11090 (resolvedValues)
+import ApplicationWidgetFieldPresentationType from "ApplicationWidgetFieldPresentationType" /* 11089 */;
 import ApplicationWidgetFieldValueType from "ApplicationWidgetFieldValueType" /* 11091 */;
 import size_mod from "module_2" /* 2 */;
 

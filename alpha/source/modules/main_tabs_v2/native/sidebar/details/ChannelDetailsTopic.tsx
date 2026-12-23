@@ -1,21 +1,21 @@
-// Module ID: 20053
-// Function ID: 20054
+// Module ID: 20055
+// Function ID: 20056
 // Name: ChannelDetailsTopic
-// Dependencies: [32, 19, 17, 1392, 10878, 1071, 21, 5396, 1383, 20054, 1662, 5934, 6887, 7016, 7029, 5923, 1114, 5950, 504, 5596, 6011, 2]
+// Dependencies: [32, 19, 17, 1392, 10880, 1071, 21, 5398, 1383, 20056, 1662, 5936, 6889, 7018, 7031, 5925, 1114, 5952, 504, 5598, 6013, 2]
 
-// Module 20053 (ChannelDetailsTopic)
+// Module 20055 (ChannelDetailsTopic)
 import Constants from "Constants" /* 1071 */;
-import UserUtilsDefault from "UserUtils" /* 5596 */;
-import ChannelUtils from "ChannelUtils" /* 6011 */;
-import MarkupUtilsDefault from "MarkupUtils" /* 6887 */;
-import MentionPillOffset from "MentionPillOffset" /* 7016 */;
+import UserUtilsDefault from "UserUtils" /* 5598 */;
+import ChannelUtils from "ChannelUtils" /* 6013 */;
+import MarkupUtilsDefault from "MarkupUtils" /* 6889 */;
+import MentionPillOffset from "MentionPillOffset" /* 7018 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1392 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10878 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10880 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
@@ -312,7 +312,7 @@ function PrivateChannelDetailsTopic(channel) {
   if (null != stateFromStores) {
     const obj2 = { variant: "heading-xs/medium", color: "interactive-text-default", style: obj3, children: stateFromStores };
     obj3 = { textAlign };
-    tmp4 = closure_11(tmp(5923).Text, obj2);
+    tmp4 = closure_11(tmp(5925).Text, obj2);
   }
   return tmp4;
 }
@@ -331,7 +331,7 @@ function GroupDMChannelDetailsTopic(channel) {
   if (null != stateFromStores) {
     const obj2 = { variant: "heading-xs/medium", color: "interactive-text-default", style: obj3, children: stateFromStores };
     obj3 = { textAlign };
-    tmp4 = closure_11(tmp(5923).Text, obj2);
+    tmp4 = closure_11(tmp(5925).Text, obj2);
   }
   return tmp4;
 }

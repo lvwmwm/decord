@@ -1,21 +1,21 @@
-// Module ID: 15282
-// Function ID: 15283
+// Module ID: 15284
+// Function ID: 15285
 // Name: CollectiblesSelectionBottomSheet
-// Dependencies: [19, 17, 21, 575, 5396, 1503, 5923, 8271, 13594, 1114, 7816, 2]
+// Dependencies: [19, 17, 21, 575, 5398, 1503, 5925, 8273, 13596, 1114, 7818, 2]
 // Exports: CollectiblesSelectionBottomSheet
 
-// Module 15282 (CollectiblesSelectionBottomSheet)
+// Module 15284 (CollectiblesSelectionBottomSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
-import IconButton2 from "IconButton" /* 8271 */;
-import ShopIcon2 from "ShopIcon" /* 13594 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
+import IconButton2 from "IconButton" /* 8273 */;
+import ShopIcon2 from "ShopIcon" /* 13596 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

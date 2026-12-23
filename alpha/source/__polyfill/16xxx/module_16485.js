@@ -1,412 +1,50 @@
 // Module ID: 16485
 // Function ID: 16486
-// Dependencies: [41, 42, 16486, 16487, 16488, 16489, 16490]
+// Dependencies: [16486, 16493, 16494, 16495, 16496, 16497, 16498, 16499, 16500, 16501, 16502, 16503, 16504, 16505, 16506, 16507, 16508, 16509, 16510, 16511, 16512, 16513, 16514, 16515, 16516, 16518, 16519, 16520, 16521, 16522, 16523, 16524, 16525, 16526, 16527, 16528, 16529, 16487, 16491, 16489, 16492]
 
 // Module 16485
-import _createClass from "_createClass" /* 42 */;
 import _mod16486 from "module_16486" /* 16486 */;
 import _mod16487 from "module_16487" /* 16487 */;
-import _mod16488 from "module_16488" /* 16488 */;
-import _mod16490 from "module_16490" /* 16490 */;
-import _classCallCheck from "_classCallCheck" /* 41 */;
+import _mod16489 from "module_16489" /* 16489 */;
+import _mod16491 from "module_16491" /* 16491 */;
+import _mod16492 from "module_16492" /* 16492 */;
+import _mod16493 from "module_16493" /* 16493 */;
+import _mod16494 from "module_16494" /* 16494 */;
+import _mod16495 from "module_16495" /* 16495 */;
+import _mod16496 from "module_16496" /* 16496 */;
+import _mod16497 from "module_16497" /* 16497 */;
+import _mod16498 from "module_16498" /* 16498 */;
+import _mod16499 from "module_16499" /* 16499 */;
+import _mod16500 from "module_16500" /* 16500 */;
+import _mod16501 from "module_16501" /* 16501 */;
+import _mod16502 from "module_16502" /* 16502 */;
+import _mod16503 from "module_16503" /* 16503 */;
+import _mod16504 from "module_16504" /* 16504 */;
+import _mod16505 from "module_16505" /* 16505 */;
+import _mod16506 from "module_16506" /* 16506 */;
+import _mod16507 from "module_16507" /* 16507 */;
+import _mod16508 from "module_16508" /* 16508 */;
+import _mod16509 from "module_16509" /* 16509 */;
+import _mod16510 from "module_16510" /* 16510 */;
+import _mod16511 from "module_16511" /* 16511 */;
+import _mod16512 from "module_16512" /* 16512 */;
+import _mod16513 from "module_16513" /* 16513 */;
+import _mod16514 from "module_16514" /* 16514 */;
+import _mod16515 from "module_16515" /* 16515 */;
+import _mod16516 from "module_16516" /* 16516 */;
+import _mod16518 from "module_16518" /* 16518 */;
+import _mod16519 from "module_16519" /* 16519 */;
+import _mod16520 from "module_16520" /* 16520 */;
+import _mod16521 from "module_16521" /* 16521 */;
+import _mod16522 from "module_16522" /* 16522 */;
+import _mod16523 from "module_16523" /* 16523 */;
+import _mod16524 from "module_16524" /* 16524 */;
+import _mod16525 from "module_16525" /* 16525 */;
+import _mod16526 from "module_16526" /* 16526 */;
+import _mod16527 from "module_16527" /* 16527 */;
+import _mod16528 from "module_16528" /* 16528 */;
+import _mod16529 from "module_16529" /* 16529 */;
 
-class SemVer {
-  constructor(loose, arg1) {
-    let version;
-    const self = this;
-    _classCallCheck(this, SemVer);
-    const tmp4 = _mod16486(arg1);
-    if (loose instanceof SemVer) {
-      if (loose.loose === tmp4.loose) {
-        if (loose.includePrerelease === tmp4.includePrerelease) {
-          return loose;
-        }
-      }
-      version = loose.version;
-    } else {
-      version = loose;
-      if (typeof loose !== "string") {
-        const _TypeError6 = TypeError;
-        const _HermesInternal3 = HermesInternal;
-        const self12 = this;
-        const self13 = this;
-        const typeError = new TypeError("Invalid version. Must be a string. Got type \"" + typeof loose + "\".");
-        throw typeError;
-      }
-    }
-    if (version.length > _mod16487.MAX_LENGTH) {
-      const _TypeError5 = TypeError;
-      const _HermesInternal2 = HermesInternal;
-      const self10 = this;
-      const self11 = this;
-      const typeError1 = new TypeError("version is longer than " + tmp2(16487).MAX_LENGTH + " characters");
-      throw typeError1;
-    } else {
-      let tmp5;
-      _mod16488("SemVer", version, tmp4);
-      self.options = tmp4;
-      self.loose = tmp4.loose;
-      self.includePrerelease = tmp4.includePrerelease;
-      const match = version.trim().match;
-      loose = tmp4.loose;
-      version.trim();
-      const safeRe = tmp2(16489).safeRe;
-      const t = tmp2(16489).t;
-      if (loose) {
-        tmp5 = safeRe[t.LOOSE];
-      } else {
-        tmp5 = safeRe[t.FULL];
-      }
-      const match1 = match(tmp5);
-      if (match1) {
-        self.raw = version;
-        self.major = +match1[1];
-        self.minor = +match1[2];
-        self.patch = +match1[3];
-        if (self.major <= _mod16487.MAX_SAFE_INTEGER) {
-          if (self.major >= 0) {
-            if (self.minor <= _mod16487.MAX_SAFE_INTEGER) {
-              if (self.minor >= 0) {
-                if (self.patch <= _mod16487.MAX_SAFE_INTEGER) {
-                  if (self.patch >= 0) {
-                    let parts1;
-                    if (match1[4]) {
-                      const str2 = match1[4];
-                      const parts = str2.split(".");
-                      self.prerelease = parts.map((item) => {
-                        const obj = /^[0-9]+$/;
-                        if (obj.test(item)) {
-                          if (0 <= +item) {
-                            if (+item < SemVer(closure_1_1[3]).MAX_SAFE_INTEGER) {
-                              return +item;
-                            }
-                          }
-                        }
-                        return item;
-                      });
-                    } else {
-                      self.prerelease = [];
-                    }
-                    if (match1[5]) {
-                      const str4 = match1[5];
-                      parts1 = str4.split(".");
-                    } else {
-                      parts1 = [];
-                    }
-                    self.build = parts1;
-                    self.format();
-                  }
-                }
-                const _TypeError2 = TypeError;
-                const self4 = this;
-                const self5 = this;
-                const typeError2 = new TypeError("Invalid patch version");
-                throw typeError2;
-              }
-            }
-            const _TypeError3 = TypeError;
-            const self6 = this;
-            const self7 = this;
-            const typeError3 = new TypeError("Invalid minor version");
-            throw typeError3;
-          }
-        }
-        const _TypeError4 = TypeError;
-        const self8 = this;
-        const self9 = this;
-        const typeError4 = new TypeError("Invalid major version");
-        throw typeError4;
-      } else {
-        const _TypeError = TypeError;
-        const _HermesInternal = HermesInternal;
-        const self2 = this;
-        const self3 = this;
-        const typeError5 = new TypeError("Invalid Version: " + version);
-        throw typeError5;
-      }
-    }
-  }
-}
-const entry = {
-  key: "format",
-  value: function format() {
-    let prerelease;
-    let version;
-    const self = this;
-    this.version = "" + this.major + "." + this.minor + "." + this.patch;
-    if (this.prerelease.length) {
-      ({ prerelease, version } = self);
-      const _HermesInternal = HermesInternal;
-      self.version = version + "-" + prerelease.join(".");
-    }
-    return self.version;
-  }
-};
-let items = [
-  entry,
-  {
-    key: "toString",
-    value: function toString() {
-      return this.version;
-    }
-  },
-  {
-    key: "compare",
-    value: function compare(tmp2Result) {
-      const self = this;
-      _mod16488("SemVer.compare", this.version, this.options, tmp2Result);
-      const tmp2 = SemVer;
-      if (!(tmp2Result instanceof SemVer)) {
-        if (typeof tmp2Result === "string") {
-          if (tmp2Result === self.version) {
-            return 0;
-          }
-        }
-        tmp2Result = tmp2(tmp2Result, self.options);
-      }
-      let num2 = 0;
-      if (tmp2Result.version !== self.version) {
-        num2 = self.compareMain(tmp2Result) || self.comparePre(tmp2Result);
-        self.compareMain(tmp2Result) || self.comparePre(tmp2Result);
-      }
-      return num2;
-    }
-  },
-  {
-    key: "compareMain",
-    value: function compareMain(tmp2Result) {
-      const self = this;
-      let tmpResult = tmp2Result;
-      const tmp = SemVer;
-      if (!(tmp2Result instanceof SemVer)) {
-        tmpResult = tmp(tmp2Result, self.options);
-      }
-      const obj = _mod16490;
-      let compareIdentifiersResult = obj.compareIdentifiers(self.major, tmpResult.major);
-      if (!compareIdentifiersResult) {
-        const tmp3Result = _mod16490;
-        compareIdentifiersResult = tmp3Result.compareIdentifiers(self.minor, tmpResult.minor);
-      }
-      if (!compareIdentifiersResult) {
-        const tmp3Result2 = _mod16490;
-        compareIdentifiersResult = tmp3Result2.compareIdentifiers(self.patch, tmpResult.patch);
-      }
-      return compareIdentifiersResult;
-    }
-  },
-  {
-    key: "comparePre",
-    value: function comparePre(tmp2Result) {
-      const self = this;
-      let tmpResult = tmp2Result;
-      const tmp = SemVer;
-      if (!(tmp2Result instanceof SemVer)) {
-        tmpResult = tmp(tmp2Result, self.options);
-      }
-      if (self.prerelease.length) {
-        if (!tmpResult.prerelease.length) {
-          return -1;
-        }
-      }
-      if (!self.prerelease.length) {
-        if (tmpResult.prerelease.length) {
-          return 1;
-        }
-      }
-      let num3 = 0;
-      if (!self.prerelease.length) {
-        num3 = 0;
-        if (!tmpResult.prerelease.length) {
-          return 0;
-        }
-      }
-      while (true) {
-        let tmp3 = self.prerelease[num3];
-        let tmp4 = tmpResult.prerelease[num3];
-        let tmp5 = require;
-        let str = "prerelease compare";
-        let tmp10 = _mod16488("prerelease compare", num3, tmp3, tmp4);
-        let tmp11 = undefined === tmp3;
-        if (tmp11) {
-          if (undefined === tmp4) {
-            break;
-          }
-        }
-        if (undefined === tmp4) {
-          return 1;
-        } else if (tmp11) {
-          return -1;
-        } else if (tmp3 !== tmp4) {
-          let tmp5Result = tmp5(16490);
-          return tmp5Result.compareIdentifiers(tmp3, tmp4);
-        } else {
-          num3 = num3 + 1;
-        }
-      }
-      return 0;
-    }
-  },
-  {
-    key: "compareBuild",
-    value: function compareBuild(arg0) {
-      const self = this;
-      let tmpResult = arg0;
-      const tmp = SemVer;
-      if (!(arg0 instanceof SemVer)) {
-        tmpResult = tmp(arg0, self.options);
-      }
-      let num = 0;
-      while (true) {
-        let tmp3 = self.build[num];
-        let tmp4 = tmpResult.build[num];
-        let tmp5 = require;
-        let str = "build compare";
-        let tmp10 = _mod16488("build compare", num, tmp3, tmp4);
-        let tmp11 = undefined === tmp3;
-        if (tmp11) {
-          if (undefined === tmp4) {
-            break;
-          }
-        }
-        if (undefined === tmp4) {
-          return 1;
-        } else if (tmp11) {
-          return -1;
-        } else if (tmp3 !== tmp4) {
-          let tmp5Result = tmp5(16490);
-          return tmp5Result.compareIdentifiers(tmp3, tmp4);
-        } else {
-          num = num + 1;
-        }
-      }
-      return 0;
-    }
-  },
-  {
-    key: "inc",
-    value: function inc(pre, major2, arg2) {
-      const self = this;
-      if ("premajor" === pre) {
-        self.prerelease.length = 0;
-        self.patch = 0;
-        self.minor = 0;
-        self.major = self.major + 1;
-        self.inc("pre", major2, arg2);
-      } else if ("preminor" === pre) {
-        self.prerelease.length = 0;
-        self.patch = 0;
-        self.minor = self.minor + 1;
-        self.inc("pre", major2, arg2);
-      } else if ("prepatch" === pre) {
-        self.prerelease.length = 0;
-        self.inc("patch", major2, arg2);
-        self.inc("pre", major2, arg2);
-      } else if ("prerelease" === pre) {
-        if (0 === self.prerelease.length) {
-          self.inc("patch", major2, arg2);
-        }
-        self.inc("pre", major2, arg2);
-      } else if ("major" === pre) {
-        const tmp16 = 0 === self.minor && 0 === self.patch && 0 !== self.prerelease.length;
-        if (!tmp16) {
-          self.major = self.major + 1;
-        }
-        self.minor = 0;
-        self.patch = 0;
-        self.prerelease = [];
-      } else if ("minor" === pre) {
-        const tmp15 = 0 === self.patch && 0 !== self.prerelease.length;
-        if (!tmp15) {
-          self.minor = self.minor + 1;
-        }
-        self.patch = 0;
-        self.prerelease = [];
-      } else if ("patch" === pre) {
-        if (0 === self.prerelease.length) {
-          self.patch = self.patch + 1;
-        }
-        self.prerelease = [];
-      } else if ("pre" === pre) {
-        const _Number = Number;
-        let num2 = 0;
-        if (Number(arg2)) {
-          num2 = 1;
-        }
-        if (!major2) {
-          if (false === arg2) {
-            const _Error2 = Error;
-            const self4 = this;
-            const self5 = this;
-            const error = new Error("invalid increment argument: identifier is empty");
-            throw error;
-          }
-        }
-        if (0 === self.prerelease.length) {
-          const items = [num2];
-          self.prerelease = items;
-        } else {
-          let diff = self.prerelease.length - 1;
-          let tmp9 = diff;
-          if (diff >= 0) {
-            do {
-              let num3 = diff;
-              if (typeof self.prerelease[diff] === "number") {
-                let prerelease2 = self.prerelease;
-                prerelease2[diff] = prerelease2[diff] + 1;
-                num3 = -2;
-              }
-              diff = num3 - 1;
-              tmp9 = diff;
-            } while (diff >= 0);
-          }
-          if (-1 === tmp9) {
-            const prerelease = self.prerelease;
-            if (major2 === prerelease.join(".")) {
-              if (false === arg2) {
-                const _Error3 = Error;
-                const self6 = this;
-                const self7 = this;
-                const error1 = new Error("invalid increment argument: identifier already exists");
-                throw error1;
-              }
-            }
-            const prerelease1 = self.prerelease;
-            prerelease1.push(num2);
-          }
-        }
-        if (major2) {
-          let items1 = [major2, num2];
-          if (false === arg2) {
-            const items2 = [major2];
-            items1 = items2;
-          }
-          const obj = _mod16490;
-          if (0 === obj.compareIdentifiers(self.prerelease[0], major2)) {
-            const _isNaN = isNaN;
-            if (isNaN(self.prerelease[1])) {
-              self.prerelease = items1;
-            }
-          } else {
-            self.prerelease = items1;
-          }
-        }
-      } else {
-        const _Error = Error;
-        const _HermesInternal = HermesInternal;
-        const self2 = this;
-        const self3 = this;
-        const error2 = new Error("invalid increment argument: " + pre);
-        throw error2;
-      }
-      self.raw = self.format();
-      if (self.build.length) {
-        const build = self.build;
-        const _HermesInternal2 = HermesInternal;
-        self.raw = self.raw + "+" + build.join(".");
-      }
-      return self;
-    }
-  }
-];
+({ parse: _mod16486, valid: _mod16493, clean: _mod16494, inc: _mod16495, diff: _mod16496, major: _mod16497, minor: _mod16498, patch: _mod16499, prerelease: _mod16500, compare: _mod16501, rcompare: _mod16502, compareLoose: _mod16503, compareBuild: _mod16504, sort: _mod16505, rsort: _mod16506, gt: _mod16507, lt: _mod16508, eq: _mod16509, neq: _mod16510, gte: _mod16511, lte: _mod16512, cmp: _mod16513, coerce: _mod16514, Comparator: _mod16515, Range: _mod16516, satisfies: _mod16518, toComparators: _mod16519, maxSatisfying: _mod16520, minSatisfying: _mod16521, minVersion: _mod16522, validRange: _mod16523, outside: _mod16524, gtr: _mod16525, ltr: _mod16526, intersects: _mod16527, simplifyRange: _mod16528, subset: _mod16529, SemVer: _mod16487, re: _mod16491.re, src: _mod16491.src, tokens: _mod16491.t, SEMVER_SPEC_VERSION: _mod16489.SEMVER_SPEC_VERSION, RELEASE_TYPES: _mod16489.RELEASE_TYPES, compareIdentifiers: _mod16492.compareIdentifiers, rcompareIdentifiers: _mod16492.rcompareIdentifiers });
 
-export default _createClass(SemVer, items);
+export default { parse: _mod16486, valid: _mod16493, clean: _mod16494, inc: _mod16495, diff: _mod16496, major: _mod16497, minor: _mod16498, patch: _mod16499, prerelease: _mod16500, compare: _mod16501, rcompare: _mod16502, compareLoose: _mod16503, compareBuild: _mod16504, sort: _mod16505, rsort: _mod16506, gt: _mod16507, lt: _mod16508, eq: _mod16509, neq: _mod16510, gte: _mod16511, lte: _mod16512, cmp: _mod16513, coerce: _mod16514, Comparator: _mod16515, Range: _mod16516, satisfies: _mod16518, toComparators: _mod16519, maxSatisfying: _mod16520, minSatisfying: _mod16521, minVersion: _mod16522, validRange: _mod16523, outside: _mod16524, gtr: _mod16525, ltr: _mod16526, intersects: _mod16527, simplifyRange: _mod16528, subset: _mod16529, SemVer: _mod16487, re: _mod16491.re, src: _mod16491.src, tokens: _mod16491.t, SEMVER_SPEC_VERSION: _mod16489.SEMVER_SPEC_VERSION, RELEASE_TYPES: _mod16489.RELEASE_TYPES, compareIdentifiers: _mod16492.compareIdentifiers, rcompareIdentifiers: _mod16492.rcompareIdentifiers };

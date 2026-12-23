@@ -1,21 +1,21 @@
-// Module ID: 13786
-// Function ID: 13787
+// Module ID: 13788
+// Function ID: 13789
 // Name: UpcomingEventsLongPressActionSheet
-// Dependencies: [19, 17, 5260, 6263, 6264, 21, 5396, 504, 7874, 7815, 6871, 1114, 8418, 1189, 13787, 7775, 5832, 13788, 13789, 7784, 7779, 2]
+// Dependencies: [19, 17, 5262, 6265, 6266, 21, 5398, 504, 7876, 7817, 6873, 1114, 8420, 1189, 13789, 7777, 5834, 13790, 13791, 7786, 7781, 2]
 // Exports: default
 
-// Module 13786 (UpcomingEventsLongPressActionSheet)
+// Module 13788 (UpcomingEventsLongPressActionSheet)
 import react_native from "react-native" /* 17 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
-import ReadStateConstants from "ReadStateConstants" /* 6264 */;
-import ReadStateActionCreators from "ReadStateActionCreators" /* 7775 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7779 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7784 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
+import ReadStateConstants from "ReadStateConstants" /* 6266 */;
+import ReadStateActionCreators from "ReadStateActionCreators" /* 7777 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7781 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7786 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -48,12 +48,12 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
   let obj2 = guildId(504);
   const items1 = [UserGuildSettingsStore];
   const stateFromStores1 = obj2.useStateFromStores(items1, () => UserGuildSettingsStore.isMuteScheduledEventsEnabled(guildId));
-  const ActionSheet = guildId(7874).ActionSheet;
+  const ActionSheet = guildId(7876).ActionSheet;
   const obj3 = { leading: closure_7(View, obj4), title: intl.string(guildId(1114).t.tlopTM) };
   obj4 = { style: tmp.headerIcon, children: closure_7(tmp9, obj5) };
-  const BottomSheetTitleHeader = guildId(7815).BottomSheetTitleHeader;
-  obj5 = { guild: stateFromStores, size: guildId(6871).GuildIconSizes.LARGE };
-  tmp9 = stateFromStores1(6871);
+  const BottomSheetTitleHeader = guildId(7817).BottomSheetTitleHeader;
+  obj5 = { guild: stateFromStores, size: guildId(6873).GuildIconSizes.LARGE };
+  tmp9 = stateFromStores1(6873);
   intl = guildId(1114).intl;
   const items2 = [closure_7(BottomSheetTitleHeader, obj3), , ];
   const obj6 = {
@@ -66,14 +66,14 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
       obj2.hideActionSheet();
     }
   };
-  const FormRow = guildId(8418).FormRow;
-  obj7 = { source: stateFromStores1(13787) };
+  const FormRow = guildId(8420).FormRow;
+  obj7 = { source: stateFromStores1(13789) };
   Icon = guildId(1189).Icon;
   obj8 = { text: intl2.string(guildId(1114).t.e6RscS) };
-  FormLabel = guildId(8418).FormLabel;
+  FormLabel = guildId(8420).FormLabel;
   intl2 = guildId(1114).intl;
   items2[1] = closure_7(FormRow, obj6);
-  const FormRow2 = guildId(8418).FormRow;
+  const FormRow2 = guildId(8420).FormRow;
   const obj9 = {
     leading: closure_7(Icon2, obj10),
     label: closure_7(FormLabel2, { text: stringResult }),
@@ -85,9 +85,9 @@ export default function UpcomingEventsLongPressActionSheet(guildId) {
       const result = updateGuildNotificationSettings(guildId, obj, NotificationLabel.mutedEvents(!stateFromStores1));
     }
   };
-  obj10 = { source: stateFromStores1(stateFromStores1 ? 13788 : 13789) };
+  obj10 = { source: stateFromStores1(stateFromStores1 ? 13790 : 13791) };
   Icon2 = guildId(1189).Icon;
-  FormLabel2 = tmp2(8418).FormLabel;
+  FormLabel2 = tmp2(8420).FormLabel;
   const intl3 = tmp2(1114).intl;
   const string = intl3.string;
   const t = tmp2(1114).t;

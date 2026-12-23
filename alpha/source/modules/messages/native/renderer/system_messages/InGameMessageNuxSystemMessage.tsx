@@ -1,16 +1,16 @@
-// Module ID: 8781
-// Function ID: 8782
+// Module ID: 8783
+// Function ID: 8784
 // Name: InGameMessageNuxSystemMessage
-// Dependencies: [2174, 1071, 8635, 8642, 8644, 2198, 1114, 8646, 2]
+// Dependencies: [2174, 1071, 8637, 8644, 8646, 2198, 1114, 8648, 2]
 // Exports: createInGameMessageNuxSystemMessage
 
-// Module 8781 (InGameMessageNuxSystemMessage)
+// Module 8783 (InGameMessageNuxSystemMessage)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
-import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8635 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8642 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8644 */;
+import resolveMessageContentColorsDefault from "resolveMessageContentColors" /* 8637 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8644 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8646 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import size from "module_2" /* 2 */;
 
@@ -44,7 +44,7 @@ export function createInGameMessageNuxSystemMessage(message) {
     tmpResult = HelpdeskUtilsDefault;
     const obj5 = { content: intl.formatToParts(intl2.t["92erOB"], obj2) };
     intl = intl2.intl;
-    const merged = Object.assign(tmp(8646)(message));
+    const merged = Object.assign(tmp(8648)(message));
     return obj5;
   }
 }

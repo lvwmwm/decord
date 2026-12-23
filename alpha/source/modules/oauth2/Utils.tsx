@@ -1,13 +1,13 @@
-// Module ID: 8076
-// Function ID: 8077
+// Module ID: 8078
+// Function ID: 8079
 // Name: Utils
-// Dependencies: [1071, 8077, 1114, 7000, 2]
+// Dependencies: [1071, 8079, 1114, 7002, 2]
 // Exports: getApplicationDetailsText, isContentClassificationRestricted
 
-// Module 8076 (Utils)
+// Module 8078 (Utils)
 import Constants from "Constants" /* 1071 */;
-import utils from "utils" /* 7000 */;
-import useIsSocialLayerParentApplication from "useIsSocialLayerParentApplication" /* 8077 */;
+import utils from "utils" /* 7002 */;
+import useIsSocialLayerParentApplication from "useIsSocialLayerParentApplication" /* 8079 */;
 import size from "module_2" /* 2 */;
 
 const MarketingURLs = Constants.MarketingURLs;

@@ -1,15 +1,15 @@
-// Module ID: 15428
-// Function ID: 15429
+// Module ID: 15430
+// Function ID: 15431
 // Name: SortableDragPreview
-// Dependencies: [19, 21, 15417, 1662, 5934, 1715, 2]
+// Dependencies: [19, 21, 15419, 1662, 5936, 1715, 2]
 // Exports: SortableDragPreview
 
-// Module 15428 (SortableDragPreview)
+// Module 15430 (SortableDragPreview)
 import Fragment from "Fragment" /* 21 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import spring_spring from "spring/spring" /* 5934 */;
-import SortableListContext from "SortableListContext" /* 15417 */;
+import spring_spring from "spring/spring" /* 5936 */;
+import SortableListContext from "SortableListContext" /* 15419 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 

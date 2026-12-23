@@ -1,13 +1,13 @@
-// Module ID: 11045
-// Function ID: 11046
+// Module ID: 11047
+// Function ID: 11048
 // Name: conjurePublishFailure
-// Dependencies: [1114, 4497, 11046, 2]
+// Dependencies: [1114, 4499, 11048, 2]
 // Exports: showConjurePublishFailure
 
-// Module 11045 (conjurePublishFailure)
+// Module 11047 (conjurePublishFailure)
 import intl2 from "intl" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import conjurePublishBlockedReason from "conjurePublishBlockedReason" /* 11046 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import conjurePublishBlockedReason from "conjurePublishBlockedReason" /* 11048 */;
 import size from "module_2" /* 2 */;
 
 class ConjurePublishWorkerError extends Error {
@@ -20,7 +20,7 @@ export function showConjurePublishFailure(c5, message) {
     message = message.message;
   } else {
     const intl = intl2.intl;
-    message = intl.string(_modDef4497.gMWZeG);
+    message = intl.string(_modDef4499.gMWZeG);
   }
   if (message instanceof ConjurePublishWorkerError) {
     if (message.length > 60) {

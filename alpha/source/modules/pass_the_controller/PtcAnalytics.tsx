@@ -1,15 +1,15 @@
-// Module ID: 16006
-// Function ID: 16007
+// Module ID: 16008
+// Function ID: 16009
 // Name: PtcAnalytics
-// Dependencies: [502, 5980, 1071, 5985, 1259, 2]
+// Dependencies: [502, 5982, 1071, 5987, 1259, 2]
 // Exports: ptcContext, trackPtcAction
 
-// Module 16006 (PtcAnalytics)
+// Module 16008 (PtcAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5985 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5980 */;
+import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5982 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

@@ -1,17 +1,17 @@
-// Module ID: 5260
-// Function ID: 5261
+// Module ID: 5262
+// Function ID: 5263
 // Name: GuildStore
-// Dependencies: [5261, 5264, 5266, 502, 5263, 5268, 11, 5269, 5272, 2]
+// Dependencies: [5263, 5266, 5268, 502, 5265, 5270, 11, 5271, 5274, 2]
 
-// Module 5260 (GuildStore)
+// Module 5262 (GuildStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import SetUtils from "SetUtils" /* 5263 */;
-import LibdiscoreStore2 from "LibdiscoreStore" /* 5264 */;
-import PseudoGuildLookup from "PseudoGuildLookup" /* 5268 */;
-import GuildRecordUtilsAll from "GuildRecordUtils" /* 5269 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 5272 */;
-import PlainRecord from "PlainRecord" /* 5261 */;
-import GuildRecord from "GuildRecord" /* 5266 */;
+import SetUtils from "SetUtils" /* 5265 */;
+import LibdiscoreStore2 from "LibdiscoreStore" /* 5266 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
+import GuildRecordUtilsAll from "GuildRecordUtils" /* 5271 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 5274 */;
+import PlainRecord from "PlainRecord" /* 5263 */;
+import GuildRecord from "GuildRecord" /* 5268 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -61,7 +61,7 @@ class GuildStore extends LibdiscoreStore {
         const obj = PseudoGuildLookup;
         const tmp = require;
         if (obj.isPseudoGuildViewId(guildId)) {
-          const tmpResult = tmp(5268);
+          const tmpResult = tmp(5270);
           const pseudoGuild = tmpResult.getPseudoGuild(guildId);
           let guildRecord;
           if (pseudoGuild != null) {

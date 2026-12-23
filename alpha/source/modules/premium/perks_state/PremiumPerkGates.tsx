@@ -1,16 +1,16 @@
-// Module ID: 12640
-// Function ID: 12641
+// Module ID: 12642
+// Function ID: 12643
 // Name: PremiumPerkGates
-// Dependencies: [1394, 6735, 6082, 12641, 1405, 2117, 1398, 2]
+// Dependencies: [1394, 6737, 6084, 12643, 1405, 2117, 1398, 2]
 // Exports: canEditDiscriminator, canInstallPremiumApplications, canRedeemPremiumPerks, canStreamQuality, canUploadLargeFiles, canUseAnimatedAvatar, canUseAnimatedEmojis, canUseBadges, canUseClientThemes, canUseCollectibles, canUseCustomBackgrounds, canUseCustomCallSounds, canUseCustomStickersEverywhere, canUseCustomTypingIndicator, canUseEmojisEverywhere, canUseHighVideoUploadQuality, canUseIncreasedGroupDMSizeLimit, canUseIncreasedGuildCap, canUseIncreasedMessageLength, canUseMonthlyOrbs, canUseMoreQuestOrbs, canUsePremiumAppIcons, canUsePremiumGuildMemberProfile, canUsePremiumProfileCustomization, canUseQuestOrbMultiplier, canUseShopDiscounts, canUseSoundboardEverywhere, canUseTenureBadge, getMaxFileSizeForPremiumType, hasBoostDiscount, hasFreeBoosts
 
-// Module 12640 (PremiumPerkGates)
+// Module 12642 (PremiumPerkGates)
 import PerksStateUtils from "PerksStateUtils" /* 1398 */;
 import user2 from "user" /* 1405 */;
 import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
-import FileSizeUtils from "FileSizeUtils" /* 6082 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6735 */;
-import ProductCatalog from "ProductCatalog" /* 12641 */;
+import FileSizeUtils from "FileSizeUtils" /* 6084 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6737 */;
+import ProductCatalog from "ProductCatalog" /* 12643 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 

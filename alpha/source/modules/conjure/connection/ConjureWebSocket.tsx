@@ -1,10 +1,10 @@
-// Module ID: 11320
-// Function ID: 11321
+// Module ID: 11322
+// Function ID: 11323
 // Name: ConjureWebSocket
-// Dependencies: [1194, 5403, 2]
+// Dependencies: [1194, 5405, 2]
 
-// Module 11320 (ConjureWebSocket)
-import shared from "shared" /* 5403 */;
+// Module 11322 (ConjureWebSocket)
+import shared from "shared" /* 5405 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import size from "module_2" /* 2 */;
 

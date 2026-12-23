@@ -1,9 +1,9 @@
-// Module ID: 7891
-// Function ID: 7892
+// Module ID: 7893
+// Function ID: 7894
 // Name: Constants
 // Dependencies: [2]
 
-// Module 7891 (Constants)
+// Module 7893 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/hotspot/Constants.tsx");

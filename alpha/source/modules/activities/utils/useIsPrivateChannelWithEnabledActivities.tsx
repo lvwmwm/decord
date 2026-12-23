@@ -1,11 +1,11 @@
-// Module ID: 10153
-// Function ID: 10154
+// Module ID: 10155
+// Function ID: 10156
 // Name: useIsPrivateChannelWithEnabledActivities
-// Dependencies: [5248, 563, 2]
+// Dependencies: [5250, 563, 2]
 // Exports: default, isPrivateChannelWithEnabledActivities
 
-// Module 10153 (useIsPrivateChannelWithEnabledActivities)
-import ChannelStore from "ChannelStore" /* 5248 */;
+// Module 10155 (useIsPrivateChannelWithEnabledActivities)
+import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

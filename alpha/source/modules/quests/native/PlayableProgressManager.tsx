@@ -1,14 +1,14 @@
-// Module ID: 21447
-// Function ID: 21448
+// Module ID: 21450
+// Function ID: 21451
 // Name: PlayableProgressManager
-// Dependencies: [5, 17660, 3, 7783, 17807, 6272, 6114, 17549, 572, 2]
+// Dependencies: [5, 17662, 3, 7785, 17809, 6274, 6116, 17551, 572, 2]
 
-// Module 21447 (PlayableProgressManager)
+// Module 21450 (PlayableProgressManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import PlayableStore from "PlayableStore" /* 17660 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
+import PlayableStore from "PlayableStore" /* 17662 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3, playingPlayableId;
@@ -99,6 +99,7 @@ class PlayableProgressManager extends AutomaticLifecycleManager {
       return closure_0(...arguments);
     };
     applyArgumentsResult.handlePlayableStoreChange = function handlePlayableStoreChange() {
+      let logger;
       let obj = playingPlayableId;
       playingPlayableId = playingPlayableId.getPlayingPlayableId();
       let timerState = null;

@@ -1,14 +1,14 @@
-// Module ID: 10277
-// Function ID: 10278
+// Module ID: 10279
+// Function ID: 10280
 // Name: NitroScheduleMessageSpotIllustration
-// Dependencies: [19, 21, 10278, 10279, 10280, 7120, 6119, 2]
+// Dependencies: [19, 21, 10280, 10281, 10282, 7122, 6121, 2]
 
-// Module 10277 (NitroScheduleMessageSpotIllustration)
+// Module 10279 (NitroScheduleMessageSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 7120 */;
-import _modDef10278 from "module_10278" /* 10278 */;
-import _modDef10279 from "module_10279" /* 10279 */;
+import react_native from "react-native" /* 7122 */;
 import _modDef10280 from "module_10280" /* 10280 */;
+import _modDef10281 from "module_10281" /* 10281 */;
+import _modDef10282 from "module_10282" /* 10282 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class NitroScheduleMessageSpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef10278 };
+let obj2 = { uri: _modDef10280 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef10279 };
+let obj3 = { uri: _modDef10281 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef10280 };
+obj[3] = { uri: _modDef10282 };
 NitroScheduleMessageSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
-({ uri: _modDef10280 });
+({ uri: _modDef10282 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/NitroScheduleMessageSpotIllustration.native.tsx");
 

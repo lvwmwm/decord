@@ -1,24 +1,24 @@
-// Module ID: 15816
-// Function ID: 15817
+// Module ID: 15818
+// Function ID: 15819
 // Name: AccountSwitcherListItem
-// Dependencies: [19, 17, 1411, 5597, 1392, 13834, 21, 5396, 504, 7848, 575, 6136, 5923, 1114, 7029, 5430, 1189, 5596, 2]
+// Dependencies: [19, 17, 1411, 5599, 1392, 13836, 21, 5398, 504, 7850, 575, 6138, 5925, 1114, 7031, 5432, 1189, 5598, 2]
 // Exports: default
 
-// Module 15816 (AccountSwitcherListItem)
+// Module 15818 (AccountSwitcherListItem)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
-import react_native from "react-native" /* 5430 */;
-import UserUtilsDefault from "UserUtils" /* 5596 */;
-import MultiAccountStore from "MultiAccountStore" /* 13834 */;
+import react_native from "react-native" /* 5432 */;
+import UserUtilsDefault from "UserUtils" /* 5598 */;
+import MultiAccountStore from "MultiAccountStore" /* 13836 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import UserRecord from "UserRecord" /* 1411 */;
-import StreamerModeStore from "StreamerModeStore" /* 5597 */;
+import StreamerModeStore from "StreamerModeStore" /* 5599 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -40,13 +40,13 @@ class AccountStatusIcon {
     }
     if (id === id1) {
       const obj2 = { color: nativeDefault.colors.TEXT_BRAND };
-      const CircleCheckIcon = tmp(7848).CircleCheckIcon;
+      const CircleCheckIcon = tmp(7850).CircleCheckIcon;
       tmp6 = React4(CircleCheckIcon, obj2);
     } else {
       tmp6 = null;
       if (user.tokenStatus === MultiAccountTokenStatus.INVALID) {
         const obj3 = { color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL };
-        const CircleInformationIcon = tmp(6136).CircleInformationIcon;
+        const CircleInformationIcon = tmp(6138).CircleInformationIcon;
         tmp6 = React4(CircleInformationIcon, obj3);
       }
     }
@@ -101,14 +101,14 @@ export default function AccountSwitcherListItem(arg0) {
     let PressableOpacity;
     if (showActiveAccountLabel) {
       const obj4 = { variant: "body-sm/semibold", color: "text-brand", children: intl.string(intl4.t.seV8yt) };
-      const Text = tmp2(5923).Text;
+      const Text = tmp2(5925).Text;
       intl = tmp2(1114).intl;
       tmp8 = React4(Text, obj4);
     }
     if (null == onPressUser) {
       PressableOpacity = _false;
     } else {
-      PressableOpacity = tmp2(7029).PressableOpacity;
+      PressableOpacity = tmp2(7031).PressableOpacity;
     }
     const obj5 = { selected: id === id1 };
     const tmp2Result = react_native;
@@ -123,12 +123,12 @@ export default function AccountSwitcherListItem(arg0) {
     const merged = Object.assign(sortHandlers);
     items2 = [leading, , ];
     const obj8 = { style: tmp.accountInfo, children: items3 };
-    const obj9 = { user: obj3, guildId: "isArray" };
+    const obj9 = { user: obj3, guildId: "t" };
     items3 = [React4(native.Avatar, obj9), ];
     const obj10 = { style: tmp.accountListTag, children: items5 };
     const obj11 = { style: tmp.tagContainer, children: items4 };
     const obj12 = { variant: "body-md/semibold", color: "text-default", style: tmp.username, lineClamp: 1, children: getUserTag(obj3, obj13) };
-    const Text2 = tmp2(5923).Text;
+    const Text2 = tmp2(5925).Text;
     let str = "always";
     getUserTag = UserUtilsDefault.getUserTag;
     UserUtilsDefault;
@@ -141,7 +141,7 @@ export default function AccountSwitcherListItem(arg0) {
     if (tmp18Result) {
       const _HermesInternal = HermesInternal;
       const obj14 = { variant: "body-md/normal", color: "text-muted", children: "#" + obj3.discriminator };
-      const Text3 = tmp2(5923).Text;
+      const Text3 = tmp2(5925).Text;
       tmp18Result = tmp18(Text3, obj14);
     }
     items4[1] = tmp18Result;
@@ -158,7 +158,7 @@ export default function AccountSwitcherListItem(arg0) {
   tmp8 = null;
   if (user.tokenStatus === MultiAccountTokenStatus.INVALID) {
     const obj16 = { variant: "body-sm/semibold", color: "text-feedback-critical", children: intl3.string(intl4.t.tYX2ps) };
-    const Text4 = tmp2(5923).Text;
+    const Text4 = tmp2(5925).Text;
     intl3 = tmp2(1114).intl;
     tmp8 = React4(Text4, obj16);
   }

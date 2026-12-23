@@ -1,18 +1,18 @@
-// Module ID: 19532
-// Function ID: 19533
+// Module ID: 19534
+// Function ID: 19535
 // Name: useConjureMoveProgress
-// Dependencies: [5, 32, 19, 5397, 5260, 1114, 4497, 19530, 11323, 2]
+// Dependencies: [5, 32, 19, 5399, 5262, 1114, 4499, 19532, 11325, 2]
 // Exports: default
 
-// Module 19532 (useConjureMoveProgress)
+// Module 19534 (useConjureMoveProgress)
 import intl11 from "intl" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import ConjureProgressSteps from "ConjureProgressSteps" /* 11323 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import ConjureProgressSteps from "ConjureProgressSteps" /* 11325 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5397 */;
-import GuildStore from "GuildStore" /* 5260 */;
+import AccessibilityStore from "AccessibilityStore" /* 5399 */;
+import GuildStore from "GuildStore" /* 5262 */;
 import size from "module_2" /* 2 */;
 
 let c4, c8, closure_4, guild;
@@ -50,7 +50,7 @@ function moveCopy(name, name2, to) {
   let formatToPlainStringResult;
   let intl;
   let obj2;
-  const obj = { title: intl.formatToPlainString(_modDef4497.bdJUQg, obj2), subtitle: null, labels: null };
+  const obj = { title: intl.formatToPlainString(_modDef4499.bdJUQg, obj2), subtitle: null, labels: null };
   intl = intl11.intl;
   obj2 = { projectName: name };
   if (null != name2) {
@@ -59,27 +59,27 @@ function moveCopy(name, name2, to) {
     if (null != to) {
       const intl5 = tmp(1114).intl;
       const obj3 = { from: name2, to };
-      formatToPlainStringResult = intl5.formatToPlainString(tmp3(4497).YMqOtm, obj3);
+      formatToPlainStringResult = intl5.formatToPlainString(tmp3(4499).YMqOtm, obj3);
     }
     obj.subtitle = formatToPlainStringResult;
     const intl6 = tmp(1114).intl;
-    const items = [intl6.string(_modDef4497.gYsog5), , ];
+    const items = [intl6.string(_modDef4499.gYsog5), , ];
     if (null != name2) {
       const intl8 = tmp(1114).intl;
       const obj4 = { from: name2 };
-      formatToPlainStringResult1 = intl8.formatToPlainString(tmp3(4497)["68xwBV"], obj4);
+      formatToPlainStringResult1 = intl8.formatToPlainString(tmp3(4499)["68xwBV"], obj4);
     } else {
       const intl7 = tmp(1114).intl;
-      formatToPlainStringResult1 = intl7.string(tmp3(4497).b17WhD);
+      formatToPlainStringResult1 = intl7.string(tmp3(4499).b17WhD);
     }
     items[1] = formatToPlainStringResult1;
     if (null != to) {
       const intl10 = tmp(1114).intl;
       const obj5 = { to };
-      formatToPlainStringResult2 = intl10.formatToPlainString(tmp3(4497).GaxR37, obj5);
+      formatToPlainStringResult2 = intl10.formatToPlainString(tmp3(4499).GaxR37, obj5);
     } else {
       const intl9 = tmp(1114).intl;
-      formatToPlainStringResult2 = intl9.string(tmp3(4497).HmKH0M);
+      formatToPlainStringResult2 = intl9.string(tmp3(4499).HmKH0M);
     }
     items[2] = formatToPlainStringResult2;
     obj.labels = items;
@@ -88,14 +88,14 @@ function moveCopy(name, name2, to) {
   if (null != name2) {
     const intl4 = tmp(1114).intl;
     const obj6 = { from: name2 };
-    formatToPlainStringResult = intl4.formatToPlainString(tmp3(4497).QJoTEL, obj6);
+    formatToPlainStringResult = intl4.formatToPlainString(tmp3(4499).QJoTEL, obj6);
   } else if (null != to) {
     const intl3 = tmp(1114).intl;
     const obj7 = { to };
-    formatToPlainStringResult = intl3.formatToPlainString(tmp3(4497).phqFMV, obj7);
+    formatToPlainStringResult = intl3.formatToPlainString(tmp3(4499).phqFMV, obj7);
   } else {
     const intl2 = tmp(1114).intl;
-    formatToPlainStringResult = intl2.string(tmp3(4497)["+1Em5x"]);
+    formatToPlainStringResult = intl2.string(tmp3(4499)["+1Em5x"]);
   }
 }
 let react = react_mod;

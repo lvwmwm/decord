@@ -1,19 +1,19 @@
-// Module ID: 12730
-// Function ID: 12731
+// Module ID: 12732
+// Function ID: 12733
 // Name: useCanFulfillStreamRequest
-// Dependencies: [2148, 5984, 502, 5248, 5260, 5328, 5784, 5592, 12731, 8108, 1383, 12717, 5785, 504, 2]
+// Dependencies: [2148, 5986, 502, 5250, 5262, 5330, 5786, 5594, 12733, 8110, 1383, 12719, 5787, 504, 2]
 // Exports: default
 
-// Module 12730 (useCanFulfillStreamRequest)
-import ActivityTypes from "ActivityTypes" /* 5785 */;
+// Module 12732 (useCanFulfillStreamRequest)
+import ActivityTypes from "ActivityTypes" /* 5787 */;
 import RunningGameStore from "RunningGameStore" /* 2148 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5984 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5248 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
-import PresenceStore from "PresenceStore" /* 5784 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import ChannelStore from "ChannelStore" /* 5250 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
+import PresenceStore from "PresenceStore" /* 5786 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -53,19 +53,19 @@ function canFulfillStreamRequest(channel_id, flag, ApplicationStreamingStore, Ch
     const application = channel_id.application;
     id = undefined;
     const tmp16 = null != obj.getCurrentUserActiveStream();
-    const obj8 = flag(12731);
+    const obj8 = flag(12733);
     const videoPermission = obj8.getVideoPermission(channel);
     if (application != null) {
       id = application.id;
     }
-    tmp17(8108).ActivityGamePlatforms.DESKTOP;
+    tmp17(8110).ActivityGamePlatforms.DESKTOP;
     const tmp17Result = flag(1383);
     const isAndroidResult = tmp17Result.isAndroid();
-    const ActivityGamePlatforms = tmp17(8108).ActivityGamePlatforms;
+    const ActivityGamePlatforms = tmp17(8110).ActivityGamePlatforms;
     dependencyMap = isAndroidResult ? ActivityGamePlatforms.ANDROID : ActivityGamePlatforms.IOS;
     let tmp4 = id;
     const obj5 = { guildId: channel.guild_id, location: "canFulfillStreamRequest" };
-    const obj6 = id(12717);
+    const obj6 = id(12719);
     const tmp5 = obj6.getConfig(obj5).enabled && null == id;
     if (null == id) {
       if (!tmp5) {

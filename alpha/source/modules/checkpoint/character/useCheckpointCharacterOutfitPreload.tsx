@@ -1,10 +1,10 @@
-// Module ID: 13331
-// Function ID: 13332
+// Module ID: 13333
+// Function ID: 13334
 // Name: useCheckpointCharacterOutfitPreload
-// Dependencies: [32, 19, 13324, 2]
+// Dependencies: [32, 19, 13326, 2]
 // Exports: useCheckpointCharacterOutfitPreload
 
-// Module 13331 (useCheckpointCharacterOutfitPreload)
+// Module 13333 (useCheckpointCharacterOutfitPreload)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

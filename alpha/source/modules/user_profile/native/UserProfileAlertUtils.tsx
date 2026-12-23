@@ -1,19 +1,19 @@
-// Module ID: 14062
-// Function ID: 14063
+// Module ID: 14064
+// Function ID: 14065
 // Name: UserProfileAlertUtils
-// Dependencies: [19, 21, 5845, 14063, 14064, 14065, 14066, 14067, 14068, 14069, 2]
+// Dependencies: [19, 21, 5847, 14065, 14066, 14067, 14068, 14069, 14070, 14071, 2]
 // Exports: alertUserReported, confirmCancelFriendRequest, confirmRemoveFriend, confirmRemoveGameFriend, confirmRemoveWidget, confirmThreadRemove, confirmVideoUnstableConnection
 
-// Module 14062 (UserProfileAlertUtils)
+// Module 14064 (UserProfileAlertUtils)
 import Fragment from "Fragment" /* 21 */;
-import useAlertStore from "useAlertStore" /* 5845 */;
-import UserProfileConfirmCancelFriendRequestDefault from "UserProfileConfirmCancelFriendRequest" /* 14063 */;
-import UserProfileConfirmRemoveFriendDefault from "UserProfileConfirmRemoveFriend" /* 14064 */;
-import UserProfileConfirmRemoveGameFriendDefault from "UserProfileConfirmRemoveGameFriend" /* 14065 */;
-import UserProfileConfirmVideoUnstableConnectionDefault from "UserProfileConfirmVideoUnstableConnection" /* 14066 */;
-import UserProfileAlertUserReportedDefault from "UserProfileAlertUserReported" /* 14067 */;
-import UserProfileConfirmThreadRemoveDefault from "UserProfileConfirmThreadRemove" /* 14068 */;
-import UserProfileConfirmRemoveWidgetDefault from "UserProfileConfirmRemoveWidget" /* 14069 */;
+import useAlertStore from "useAlertStore" /* 5847 */;
+import UserProfileConfirmCancelFriendRequestDefault from "UserProfileConfirmCancelFriendRequest" /* 14065 */;
+import UserProfileConfirmRemoveFriendDefault from "UserProfileConfirmRemoveFriend" /* 14066 */;
+import UserProfileConfirmRemoveGameFriendDefault from "UserProfileConfirmRemoveGameFriend" /* 14067 */;
+import UserProfileConfirmVideoUnstableConnectionDefault from "UserProfileConfirmVideoUnstableConnection" /* 14068 */;
+import UserProfileAlertUserReportedDefault from "UserProfileAlertUserReported" /* 14069 */;
+import UserProfileConfirmThreadRemoveDefault from "UserProfileConfirmThreadRemove" /* 14070 */;
+import UserProfileConfirmRemoveWidgetDefault from "UserProfileConfirmRemoveWidget" /* 14071 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

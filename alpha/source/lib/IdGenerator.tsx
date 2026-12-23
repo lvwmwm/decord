@@ -1,9 +1,9 @@
-// Module ID: 20625
-// Function ID: 20626
+// Module ID: 20628
+// Function ID: 20629
 // Name: IdGenerator
 // Dependencies: [2, 1269]
 
-// Module 20625 (IdGenerator)
+// Module 20628 (IdGenerator)
 import discord_common_IdGenerator from "discord_common/IdGenerator" /* 1269 */;
 import size from "module_2" /* 2 */;
 

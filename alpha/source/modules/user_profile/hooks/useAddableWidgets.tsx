@@ -1,23 +1,23 @@
-// Module ID: 16345
-// Function ID: 16346
+// Module ID: 16347
+// Function ID: 16348
 // Name: useAddableWidgets
-// Dependencies: [19, 7983, 1392, 8026, 11082, 11083, 5224, 563, 15389, 15993, 16346, 7859, 8015, 8027, 16347, 8024, 1258, 8028, 8025, 2]
+// Dependencies: [19, 7985, 1392, 8028, 11084, 11085, 5226, 563, 15391, 15995, 16348, 7861, 8017, 8029, 16349, 8026, 1258, 8030, 8027, 2]
 // Exports: default
 
-// Module 16345 (useAddableWidgets)
-import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 8015 */;
-import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 8026 */;
-import applicationWidgetSurfaces from "applicationWidgetSurfaces" /* 11082 */;
+// Module 16347 (useAddableWidgets)
+import ApplicationWidgetConfigActions from "ApplicationWidgetConfigActions" /* 8017 */;
+import UserProfileWidgetConstants from "UserProfileWidgetConstants" /* 8028 */;
+import applicationWidgetSurfaces from "applicationWidgetSurfaces" /* 11084 */;
 import react from "react" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7983 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7985 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let importDefault, set;
+let _require, importDefault, set;
 
 let tmp;
-const ApplicationWidgetConfigSurface = tmp(11083);
+const ApplicationWidgetConfigSurface = tmp(11085);
 function hasAddableApplicationWidgetSurfaces(found) {
   const obj = applicationWidgetSurfaces;
   let result = obj.hasApplicationWidgetCard(found.surfaces);
@@ -30,18 +30,30 @@ const WIDGET_SORT_ORDER = UserProfileWidgetConstants.WIDGET_SORT_ORDER;
 let result = size.fileFinishedImporting("modules/user_profile/hooks/useAddableWidgets.tsx");
 
 export default function useAddableWidgets() {
+  let closure_0;
   let closure_1;
-  let currentUser;
-  let setting;
+  let obj = arg0;
+  if (arg0 === undefined) {
+    obj = {};
+  }
+  let flag = obj.includeDeveloperApps;
+  if (flag === undefined) {
+    flag = false;
+  }
+  _require = undefined;
+  importDefault = undefined;
   let stateFromStores1;
+  let stateFromStores2;
   let stateFromStores3;
-  let tmp = setting;
+  let currentUser;
+  let tmp = _require;
   const tmp2 = stateFromStores1;
-  const DeveloperMode = setting(stateFromStores1[6]).DeveloperMode;
-  setting = DeveloperMode.useSetting();
-  let obj = setting(stateFromStores1[7]);
+  const DeveloperMode = require("UserSettings").DeveloperMode;
+  const tmp3 = DeveloperMode.useSetting() || flag;
+  _require = tmp3;
+  let tmpResult = tmp(tmp2[7]);
   let items = [currentUser];
-  const stateFromStores = obj.useStateFromStores(items, () => currentUser.getCurrentUser());
+  const stateFromStores = tmpResult.useStateFromStores(items, () => currentUser.getCurrentUser());
   let id;
   const tmp6 = require("useUserProfileWidgets");
   if (stateFromStores != null) {
@@ -49,29 +61,29 @@ export default function useAddableWidgets() {
   }
   const tmp6Result = tmp6(id);
   importDefault = tmp6Result;
-  let tmpResult = tmp(tmp2[7]);
   let items1 = [stateFromStores3];
-  stateFromStores1 = tmpResult.useStateFromStores(items1, () => stateFromStores3.getAllConfigsByApplication());
-  const items2 = [stateFromStores3];
-  const tmpResult4 = tmp(tmp2[7]);
-  const stateFromStores2 = tmpResult4.useStateFromStores(items2, () => stateFromStores3.getFeaturedApplicationIds());
-  const items3 = [stateFromStores3];
   const tmpResult5 = tmp(tmp2[7]);
-  stateFromStores3 = tmpResult5.useStateFromStores(items3, () => stateFromStores3.getDeveloperApplicationIds());
-  const tmpResult6 = tmp(tmp2[9]);
-  const isClipsAvailable = tmpResult6.useIsClipsAvailable();
+  stateFromStores1 = tmpResult5.useStateFromStores(items1, () => stateFromStores3.getAllConfigsByApplication());
+  const items2 = [stateFromStores3];
+  const tmpResult6 = tmp(tmp2[7]);
+  stateFromStores2 = tmpResult6.useStateFromStores(items2, () => stateFromStores3.getFeaturedApplicationIds());
+  const items3 = [stateFromStores3];
+  const tmpResult7 = tmp(tmp2[7]);
+  stateFromStores3 = tmpResult7.useStateFromStores(items3, () => stateFromStores3.getDeveloperApplicationIds());
+  const tmpResult8 = tmp(tmp2[9]);
+  const isClipsAvailable = tmpResult8.useIsClipsAvailable();
   const tmp5Result = require("ClipsOnProfileSetterExperiment");
   let obj2 = { location: tmp5(tmp2[11]).USER_PROFILE_MODAL_V2 };
   const tmp13 = tmp5Result.useConfig(obj2).enabled && isClipsAvailable;
   currentUser = tmp13;
-  const items4 = [setting];
+  const items4 = [tmp3];
   const effect = stateFromStores2.useEffect(() => {
     const obj = ApplicationWidgetConfigActions;
     const featuredWidgetConfigs = obj.fetchFeaturedWidgetConfigs();
     featuredWidgetConfigs.catch(() => {
 
     });
-    const tmp4 = setting;
+    const tmp4 = closure_0;
     if (tmp4) {
       const tmpResult = ApplicationWidgetConfigActions;
       const developerWidgetConfigs = tmpResult.fetchDeveloperWidgetConfigs();
@@ -80,7 +92,7 @@ export default function useAddableWidgets() {
       });
     }
   }, items4);
-  const items5 = [setting, stateFromStores1, stateFromStores2, stateFromStores3, tmp6Result, tmp13];
+  const items5 = [tmp3, stateFromStores1, stateFromStores2, stateFromStores3, tmp6Result, tmp13];
   return stateFromStores2.useMemo(() => {
     let set1;
     let found = set1.filter((item) => item instanceof set(stateFromStores1[13]).ApplicationWidget);
@@ -91,7 +103,7 @@ export default function useAddableWidgets() {
       return ADDABLE_WIDGET_TYPES.has(item);
     });
     return found1.flatMap(function(type) {
-      if (setting(stateFromStores1[15]).WidgetType.APPLICATION === type) {
+      if (set(stateFromStores1[15]).WidgetType.APPLICATION === type) {
         const items = [];
         const _Set = Set;
         const arraySpreadResult = HermesBuiltin.arraySpread(items, stateFromStores2, 0);
@@ -112,7 +124,7 @@ export default function useAddableWidgets() {
           const applicationWidget = new _Set1(closure_1_2[13]).ApplicationWidget(obj);
           return applicationWidget;
         });
-      } else if (setting(stateFromStores1[15]).WidgetType.CLIPS_GALLERY === type) {
+      } else if (set(stateFromStores1[15]).WidgetType.CLIPS_GALLERY === type) {
         const tmp7 = currentUser;
         if (tmp7) {
           let clipsGalleryWidget;
@@ -127,7 +139,7 @@ export default function useAddableWidgets() {
         clipsGalleryWidget = [];
       } else {
         let assertNeverResult;
-        const tmp2Result = setting(stateFromStores1[18]);
+        const tmp2Result = set(stateFromStores1[18]);
         if (tmp2Result.isGameWidgetType(type)) {
           let items1;
           if (set1.has(type)) {
@@ -140,7 +152,7 @@ export default function useAddableWidgets() {
           }
           assertNeverResult = items1;
         } else {
-          const tmp2Result2 = setting(stateFromStores1[16]);
+          const tmp2Result2 = set(stateFromStores1[16]);
           assertNeverResult = tmp2Result2.assertNever(type);
         }
         return assertNeverResult;

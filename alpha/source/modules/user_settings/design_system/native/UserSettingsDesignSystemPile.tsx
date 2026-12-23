@@ -1,23 +1,23 @@
-// Module ID: 18455
-// Function ID: 18456
+// Module ID: 18457
+// Function ID: 18458
 // Name: UserSettingsDesignSystemPile
-// Dependencies: [19, 17, 21, 5396, 1189, 6871, 5922, 7022, 5923, 15983, 1421, 15987, 14058, 14059, 14061, 9029, 2]
+// Dependencies: [19, 17, 21, 5398, 1189, 6873, 5924, 7024, 5925, 15985, 1421, 15989, 14060, 14061, 14063, 9031, 2]
 // Exports: default
 
-// Module 18455 (UserSettingsDesignSystemPile)
+// Module 18457 (UserSettingsDesignSystemPile)
 import native from "native" /* 1189 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1421 */;
-import Stack_Stack from "Stack/Stack" /* 5922 */;
-import Text_Text from "Text/Text" /* 5923 */;
-import GuildIcon from "GuildIcon" /* 6871 */;
-import Card_Card from "Card/Card" /* 7022 */;
-import ClipView from "ClipView" /* 9029 */;
-import ListUtils from "ListUtils" /* 14061 */;
-import AvatarDuoPile2 from "AvatarDuoPile" /* 15987 */;
+import Stack_Stack from "Stack/Stack" /* 5924 */;
+import Text_Text from "Text/Text" /* 5925 */;
+import GuildIcon from "GuildIcon" /* 6873 */;
+import Card_Card from "Card/Card" /* 7024 */;
+import ClipView from "ClipView" /* 9031 */;
+import ListUtils from "ListUtils" /* 14063 */;
+import AvatarDuoPile2 from "AvatarDuoPile" /* 15989 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;

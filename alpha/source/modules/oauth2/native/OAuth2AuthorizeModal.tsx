@@ -1,16 +1,16 @@
-// Module ID: 8070
-// Function ID: 8071
+// Module ID: 8072
+// Function ID: 8073
 // Name: OAuth2AuthorizeModal
-// Dependencies: [19, 17, 21, 5396, 575, 8071, 1637, 1662, 5934, 7029, 1114, 13353, 7104, 5923, 7788, 15533, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 8073, 1637, 1662, 5936, 7031, 1114, 13355, 7106, 5925, 7790, 15535, 2]
 // Exports: default
 
-// Module 8070 (OAuth2AuthorizeModal)
+// Module 8072 (OAuth2AuthorizeModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import spring_spring from "spring/spring" /* 5934 */;
+import spring_spring from "spring/spring" /* 5936 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5396 */;
+import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -51,7 +51,7 @@ export default function OAuth2AuthorizeModal(arg0) {
   let tmp8;
   const tmp = closure_8();
   const tmp2 = sharedValue;
-  const tmp4 = sharedValue(8071)(arg0);
+  const tmp4 = sharedValue(8073)(arg0);
   _require = tmp4;
   const top = sharedValue(1637)().top;
   const obj = require("module_1662");
@@ -90,7 +90,7 @@ export default function OAuth2AuthorizeModal(arg0) {
     }
     const result = set(withSpring(num, closure_7));
   }, items2);
-  const PressableOpacity = tmp5(7029).PressableOpacity;
+  const PressableOpacity = tmp5(7031).PressableOpacity;
   if (null != tmp4.backStep) {
     const intl2 = tmp5(1114).intl;
     stringResult = intl2.string(tmp5(1114).t["13/7kX"]);
@@ -113,17 +113,17 @@ export default function OAuth2AuthorizeModal(arg0) {
   };
   if (null != tmp4.backStep) {
     const obj7 = { color: tmp2(575).colors.INTERACTIVE_TEXT_DEFAULT };
-    const ArrowSmallLeftIcon = tmp5(13353).ArrowSmallLeftIcon;
+    const ArrowSmallLeftIcon = tmp5(13355).ArrowSmallLeftIcon;
     tmp13Result = tmp13(ArrowSmallLeftIcon, obj7);
   } else {
     const obj8 = { color: tmp2(575).colors.INTERACTIVE_TEXT_DEFAULT };
-    const XSmallIcon = tmp5(7104).XSmallIcon;
+    const XSmallIcon = tmp5(7106).XSmallIcon;
     tmp13Result = tmp13(XSmallIcon, obj8);
   }
   items4 = [closure_5(PressableOpacity, obj6), , ];
   const obj9 = { style: tmp.title, children: closure_5(Text, obj10) };
   obj10 = { variant: "heading-md/semibold", accessibilityRole: "header", children: intl3.string(require("intl").t["y+/PE9"]) };
-  Text = tmp5(5923).Text;
+  Text = tmp5(5925).Text;
   intl3 = tmp5(1114).intl;
   items4[1] = closure_5(View, obj9);
   const obj11 = { style: items5 };
@@ -131,9 +131,9 @@ export default function OAuth2AuthorizeModal(arg0) {
   items4[2] = closure_5(tmp2(1662).View, obj11);
   items6 = [closure_6(View, obj4), ];
   const obj12 = { bottom: true, style: tmp.contentContainer, children: closure_5(tmp2Result, obj13) };
-  const SafeAreaPaddingView = tmp5(7788).SafeAreaPaddingView;
+  const SafeAreaPaddingView = tmp5(7790).SafeAreaPaddingView;
   obj13 = { onScroll: callback, centerContent: true };
-  tmp2Result = tmp2(15533);
+  tmp2Result = tmp2(15535);
   const merged = Object.assign(tmp4);
   items6[1] = closure_5(SafeAreaPaddingView, obj12);
   return closure_6(View, obj3);

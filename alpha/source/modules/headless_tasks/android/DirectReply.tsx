@@ -1,12 +1,12 @@
-// Module ID: 21503
-// Function ID: 21504
+// Module ID: 21506
+// Function ID: 21507
 // Name: DirectReply
-// Dependencies: [5, 17, 5401, 3, 21497, 6226, 2]
+// Dependencies: [5, 17, 5403, 3, 21500, 6228, 2]
 
-// Module 21503 (DirectReply)
+// Module 21506 (DirectReply)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
-import MessageConstants from "MessageConstants" /* 5401 */;
+import MessageConstants from "MessageConstants" /* 5403 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -19,6 +19,7 @@ let closure_5 = tmp;
 let result = size.fileFinishedImporting("modules/headless_tasks/android/DirectReply.tsx");
 
 export default (arg0) => {
+  let logger;
   let closure_0 = arg0;
   const promise = new Promise((arg0) => {
     closure_0 = arg0;

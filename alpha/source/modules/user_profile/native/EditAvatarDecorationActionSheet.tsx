@@ -1,21 +1,21 @@
-// Module ID: 15285
-// Function ID: 15286
+// Module ID: 15287
+// Function ID: 15288
 // Name: EditAvatarDecorationActionSheet
-// Dependencies: [32, 19, 17, 8536, 8525, 5309, 1071, 21, 5396, 10663, 9077, 8907, 7832, 7859, 1259, 8904, 5429, 7816, 7815, 1114, 8916, 8908, 504, 8892, 15286, 8905, 15287, 15291, 15292, 8917, 9089, 1189, 15293, 2]
+// Dependencies: [32, 19, 17, 8538, 8527, 5311, 1071, 21, 5398, 10665, 9079, 8909, 7834, 7861, 1259, 8906, 5431, 7818, 7817, 1114, 8918, 8910, 504, 8894, 15288, 8907, 15289, 15293, 15294, 8919, 9091, 1189, 15295, 2]
 // Exports: default
 
-// Module 15285 (EditAvatarDecorationActionSheet)
+// Module 15287 (EditAvatarDecorationActionSheet)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8525 */;
-import useShopProductItems from "useShopProductItems" /* 8904 */;
-import EditAvatarDecorationSection from "EditAvatarDecorationSection" /* 15287 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8527 */;
+import useShopProductItems from "useShopProductItems" /* 8906 */;
+import EditAvatarDecorationSection from "EditAvatarDecorationSection" /* 15289 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8536 */;
-import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8538 */;
+import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -131,7 +131,7 @@ function AvatarDecorationSectionPreview(previewSkuId) {
   previewSkuId = previewSkuId.previewSkuId;
   let tmp3 = dependencyMap;
   const tmp = closure_13();
-  const tmp4 = purchase(8917)(previewSkuId);
+  const tmp4 = purchase(8919)(previewSkuId);
   const product = tmp4.product;
   _require = product;
   purchase = tmp4.purchase;
@@ -168,8 +168,8 @@ function AvatarDecorationSectionPreview(previewSkuId) {
     tmp10 = _require;
   }
   const obj3 = { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo, size: tmp10(1189).AvatarSizes.EDIT_AVATAR_DECORATION };
-  const tmp2Result = purchase(9089);
-  items1 = [closure_10(tmp2Result, obj3), closure_10(purchase(15293), { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo })];
+  const tmp2Result = purchase(9091);
+  items1 = [closure_10(tmp2Result, obj3), closure_10(purchase(15295), { user, guildId, pendingAvatarSrc, pendingAvatarDecoration: memo })];
   return tmp6(tmp7, obj);
 }
 const View = react_native.View;
@@ -200,20 +200,20 @@ export default function EditAvatarDecorationActionSheet(arg0) {
   ({ user, guildId, currentAvatarDecoration, isTryItOut, analyticsLocations } = arg0);
   selectedAvatarDecoration = undefined;
   let tmp = closure_13();
-  const tmp4 = selectedAvatarDecoration(10663)({ analyticsLocations, isTryItOut, guildId });
+  const tmp4 = selectedAvatarDecoration(10665)({ analyticsLocations, isTryItOut, guildId });
   const setPendingAvatarDecoration = tmp4.setPendingAvatarDecoration;
   const pendingAvatar = tmp4.pendingAvatar;
-  let obj = setPendingAvatarDecoration(9077);
+  let obj = setPendingAvatarDecoration(9079);
   let obj2 = { userId: user.id, image: pendingAvatar };
   const pendingAvatarSrc = obj.getPendingAvatarSrc(obj2);
   [selectedAvatarDecoration, tmp9] = react.useState(currentAvatarDecoration);
-  const obj4 = setPendingAvatarDecoration(8907);
+  const obj4 = setPendingAvatarDecoration(8909);
   const bottomSheetRef = obj4.useBottomSheetRef().bottomSheetRef;
-  const tmp10 = selectedAvatarDecoration(7832);
+  const tmp10 = selectedAvatarDecoration(7834);
   if (analyticsLocations == null) {
     analyticsLocations = [];
   }
-  const analyticsLocations2 = tmp10(analyticsLocations, tmp2(7859).EDIT_AVATAR_DECORATION_SHEET).analyticsLocations;
+  const analyticsLocations2 = tmp10(analyticsLocations, tmp2(7861).EDIT_AVATAR_DECORATION_SHEET).analyticsLocations;
   const items = [selectedAvatarDecoration, setPendingAvatarDecoration];
   const callback = obj3.useCallback(() => {
     const obj = first(dependencyMap[14]);
@@ -232,21 +232,21 @@ export default function EditAvatarDecorationActionSheet(arg0) {
     }
     tmp(purchasedItem);
   }, items);
-  const ThemeContextProvider = tmp5(5429).ThemeContextProvider;
+  const ThemeContextProvider = tmp5(5431).ThemeContextProvider;
   const obj5 = { value: analyticsLocations2, children: tmp14(BottomSheet, obj6) };
-  const AnalyticsLocationProvider = tmp5(7832).AnalyticsLocationProvider;
+  const AnalyticsLocationProvider = tmp5(7834).AnalyticsLocationProvider;
   obj6 = { scrollable: true, ref: bottomSheetRef, onExpand: callback, startExpanded: true, header: closure_10(BottomSheetTitleHeader, obj7), children: items1 };
-  BottomSheet = tmp5(7816).BottomSheet;
+  BottomSheet = tmp5(7818).BottomSheet;
   obj7 = { title: intl.string(setPendingAvatarDecoration(1114).t.HykynS) };
-  BottomSheetTitleHeader = tmp5(7815).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = tmp5(7817).BottomSheetTitleHeader;
   intl = tmp5(1114).intl;
   items1 = [, ];
   const obj8 = { style: tmp.container, children: closure_10(EditAvatarDecorationInner, { user, guildId, pendingAvatarSrc, selectedAvatarDecoration, setSelectedAvatarDecoration: tmp9, isTryItOut }) };
   items1[0] = closure_10(View, obj8);
-  const obj9 = { user, currentSkuId: skuId, selectedSkuId: skuId1, isTryItOut, onApply: callback1, analyticsLocations: analyticsLocations2, analyticsSource: selectedAvatarDecoration(7859).EDIT_AVATAR_DECORATION_SHEET };
+  const obj9 = { user, currentSkuId: skuId, selectedSkuId: skuId1, isTryItOut, onApply: callback1, analyticsLocations: analyticsLocations2, analyticsSource: selectedAvatarDecoration(7861).EDIT_AVATAR_DECORATION_SHEET };
   skuId = undefined;
   tmp14 = closure_11;
-  const tmp2Result = selectedAvatarDecoration(8916);
+  const tmp2Result = selectedAvatarDecoration(8918);
   if (currentAvatarDecoration != null) {
     skuId = currentAvatarDecoration.skuId;
   }

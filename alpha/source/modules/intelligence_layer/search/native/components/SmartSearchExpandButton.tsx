@@ -1,16 +1,16 @@
-// Module ID: 19999
-// Function ID: 20000
+// Module ID: 20001
+// Function ID: 20002
 // Name: SmartSearchExpandButton
-// Dependencies: [19, 17, 21, 575, 5396, 19998, 13418, 14370, 5834, 1114, 4721, 2]
+// Dependencies: [19, 17, 21, 575, 5398, 20000, 13420, 14372, 5836, 1114, 4723, 2]
 
-// Module 19999 (SmartSearchExpandButton)
+// Module 20001 (SmartSearchExpandButton)
 import nativeDefault from "native" /* 575 */;
-import _modDef4721 from "module_4721" /* 4721 */;
-import HapticUtils from "HapticUtils" /* 5834 */;
+import _modDef4723 from "module_4723" /* 4723 */;
+import HapticUtils from "HapticUtils" /* 5836 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -42,12 +42,12 @@ const memoResult = react.memo(function SmartSearchExpandButton(arg0) {
   let tmp7;
   let tmp8;
   ({ isCollapsed, onPress } = arg0);
-  let obj = onPress(19998);
+  let obj = onPress(20000);
   const tmp3 = closure_10(obj.useSearchHostSurfaceColor());
   if (isCollapsed) {
-    ChevronSmallUpIcon = tmp(13418).ChevronSmallDownIcon;
+    ChevronSmallUpIcon = tmp(13420).ChevronSmallDownIcon;
   } else {
-    ChevronSmallUpIcon = tmp(14370).ChevronSmallUpIcon;
+    ChevronSmallUpIcon = tmp(14372).ChevronSmallUpIcon;
   }
   const items = [onPress];
   const obj2 = { style: tmp3.block, hitSlop: rect, children: tmp7(tmp8, obj3) };
@@ -59,7 +59,7 @@ const memoResult = react.memo(function SmartSearchExpandButton(arg0) {
   }, items);
   const intl = tmp(1114).intl;
   string = intl.string;
-  const tmp10 = _modDef4721;
+  const tmp10 = _modDef4723;
   tmp7 = closure_8;
   tmp8 = closure_4;
   if (isCollapsed) {

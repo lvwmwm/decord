@@ -1,15 +1,15 @@
-// Module ID: 20987
-// Function ID: 20988
+// Module ID: 20990
+// Function ID: 20991
 // Name: useLoadGuildStickerWithCreator
-// Dependencies: [5, 32, 19, 1392, 6323, 504, 11657, 2]
+// Dependencies: [5, 32, 19, 1392, 6325, 504, 11659, 2]
 // Exports: default
 
-// Module 20987 (useLoadGuildStickerWithCreator)
+// Module 20990 (useLoadGuildStickerWithCreator)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import GuildStickersStore from "GuildStickersStore" /* 6323 */;
+import GuildStickersStore from "GuildStickersStore" /* 6325 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

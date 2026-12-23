@@ -1,10 +1,10 @@
 // Module ID: 7083
 // Function ID: 7084
 // Name: react
-// Dependencies: [7080]
+// Dependencies: [7084]
 
 // Module 7083 (react)
-import react from "react" /* 7080 */;
+import react from "react" /* 7084 */;
 
 
-export const HeaderShownContext = react.getNamedContext("HeaderShownContext", false);
+export default react;

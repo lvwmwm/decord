@@ -1,16 +1,16 @@
-// Module ID: 7956
-// Function ID: 7957
+// Module ID: 7958
+// Function ID: 7959
 // Name: RPCServer
-// Dependencies: [5, 6081, 1071, 12, 7957, 7959, 7961, 1259, 38, 7962, 7964, 5244, 1088, 2]
+// Dependencies: [5, 6083, 1071, 12, 7959, 7961, 7963, 1259, 38, 7964, 7966, 5246, 1088, 2]
 
-// Module 7956 (RPCServer)
+// Module 7958 (RPCServer)
 import _modDef12 from "module_12" /* 12 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import Constants2 from "Constants" /* 6081 */;
-import transformUserDefault from "transformUser" /* 7957 */;
-import RPCErrorDefault from "RPCError" /* 7959 */;
-import validateScopeDefault from "validateScope" /* 7961 */;
-import RpcCommandInterception from "RpcCommandInterception" /* 7964 */;
+import Constants2 from "Constants" /* 6083 */;
+import transformUserDefault from "transformUser" /* 7959 */;
+import RPCErrorDefault from "RPCError" /* 7961 */;
+import validateScopeDefault from "validateScope" /* 7963 */;
+import RpcCommandInterception from "RpcCommandInterception" /* 7966 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -87,7 +87,7 @@ class RPCServer {
     this.onDisconnect(abortController, arg1);
   }
   handleRequest(socket, arg1) {
-    const f130879 = function() {
+    const f130912 = function() {
       return closure_0(...arguments);
     };
     let closure_2 = arg1;
@@ -221,8 +221,8 @@ class RPCServer {
         }
       })();
     });
-    const then2 = then(f130879).then;
-    then(f130879);
+    const then2 = then(f130912).then;
+    then(f130912);
     let closure_0 = self((command) => {
       let closure_1;
       let c3 = 0;

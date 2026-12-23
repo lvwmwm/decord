@@ -1,14 +1,14 @@
-// Module ID: 9409
-// Function ID: 9410
+// Module ID: 9411
+// Function ID: 9412
 // Name: getAppChannelApplicationUnsupportedText
-// Dependencies: [9410, 1114, 5579, 4595, 2]
+// Dependencies: [9412, 1114, 5581, 4597, 2]
 // Exports: default
 
-// Module 9409 (getAppChannelApplicationUnsupportedText)
+// Module 9411 (getAppChannelApplicationUnsupportedText)
 import intl4 from "intl" /* 1114 */;
-import _modDef4595 from "module_4595" /* 4595 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
-import GuildEmbeddedApplicationUnsupportedReason from "GuildEmbeddedApplicationUnsupportedReason" /* 9410 */;
+import _modDef4597 from "module_4597" /* 4597 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
+import GuildEmbeddedApplicationUnsupportedReason from "GuildEmbeddedApplicationUnsupportedReason" /* 9412 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_channels/getAppChannelApplicationUnsupportedText.tsx");
@@ -24,7 +24,7 @@ export default function getAppChannelApplicationUnsupportedText(supported, arg1)
       const intl2 = tmp(1114).intl;
       const string = intl2.string;
       if (arg1 === EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL) {
-        v13FYwI = _modDef4595["13FYwI"];
+        v13FYwI = _modDef4597["13FYwI"];
       } else {
         v13FYwI = tmp(1114).t["iUWcU/"];
       }

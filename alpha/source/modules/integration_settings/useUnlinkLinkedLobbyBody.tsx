@@ -1,15 +1,15 @@
-// Module ID: 20183
-// Function ID: 20184
+// Module ID: 20185
+// Function ID: 20186
 // Name: useUnlinkLinkedLobbyBody
-// Dependencies: [5260, 5328, 1071, 504, 15878, 15881, 1114, 2771, 2]
+// Dependencies: [5262, 5330, 1071, 504, 15880, 15883, 1114, 2771, 2]
 // Exports: default
 
-// Module 20183 (useUnlinkLinkedLobbyBody)
+// Module 20185 (useUnlinkLinkedLobbyBody)
 import Constants from "Constants" /* 1071 */;
 import _modDef2771 from "module_2771" /* 2771 */;
-import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 15881 */;
-import GuildStore from "GuildStore" /* 5260 */;
-import PermissionStore from "PermissionStore" /* 5328 */;
+import useLinkedGameOrganizationDisplayNounDefault from "useLinkedGameOrganizationDisplayNoun" /* 15883 */;
+import GuildStore from "GuildStore" /* 5262 */;
+import PermissionStore from "PermissionStore" /* 5330 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

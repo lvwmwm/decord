@@ -1,12 +1,12 @@
-// Module ID: 12643
-// Function ID: 12644
+// Module ID: 12645
+// Function ID: 12646
 // Name: openGroupDMNitroCapLimitSheet
-// Dependencies: [5832, 12644, 2128, 2]
+// Dependencies: [5834, 12646, 2128, 2]
 // Exports: default
 
-// Module 12643 (openGroupDMNitroCapLimitSheet)
+// Module 12645 (openGroupDMNitroCapLimitSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/group_dm/native/openGroupDMNitroCapLimitSheet.tsx");
@@ -14,5 +14,5 @@ const result = size.fileFinishedImporting("modules/group_dm/native/openGroupDMNi
 export default function openGroupDMNitroCapLimitSheet(location) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { location };
-  obj.openLazy(asyncRequire(12644, dependencyMap.paths), "GroupDMNitroCapLimitSheet", obj2);
+  obj.openLazy(asyncRequire(12646, dependencyMap.paths), "GroupDMNitroCapLimitSheet", obj2);
 };

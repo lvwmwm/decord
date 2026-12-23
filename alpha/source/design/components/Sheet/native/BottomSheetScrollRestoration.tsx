@@ -1,10 +1,10 @@
-// Module ID: 7827
-// Function ID: 7828
+// Module ID: 7829
+// Function ID: 7830
 // Name: BottomSheetScrollRestoration
 // Dependencies: [2]
 // Exports: createBottomSheetScrollRestoration, getScrollOffsetAfterShrinking
 
-// Module 7827 (BottomSheetScrollRestoration)
+// Module 7829 (BottomSheetScrollRestoration)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/Sheet/native/BottomSheetScrollRestoration.tsx");

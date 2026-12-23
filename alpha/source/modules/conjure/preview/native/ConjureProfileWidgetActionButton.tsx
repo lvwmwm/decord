@@ -1,24 +1,24 @@
-// Module ID: 19568
-// Function ID: 19569
+// Module ID: 19570
+// Function ID: 19571
 // Name: ConjureProfileWidgetActionButton
-// Dependencies: [19, 17, 5550, 1071, 21, 5396, 575, 19569, 16349, 11024, 16353, 1114, 4497, 5937, 5923, 504, 2]
+// Dependencies: [19, 17, 5552, 1071, 21, 5398, 575, 19571, 16351, 11026, 16355, 1114, 4499, 5939, 5925, 504, 2]
 // Exports: default
 
-// Module 19568 (ConjureProfileWidgetActionButton)
+// Module 19570 (ConjureProfileWidgetActionButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
-import _modDef4497 from "module_4497" /* 4497 */;
-import components_Button_Button from "components/Button/Button" /* 5937 */;
-import openConjureDestination from "openConjureDestination" /* 11024 */;
-import useConjureAddWidgetToProfileDefault from "useConjureAddWidgetToProfile" /* 16349 */;
-import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16353 */;
-import useConjureProfileWidgetActionDefault from "useConjureProfileWidgetAction" /* 19569 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import components_Button_Button from "components/Button/Button" /* 5939 */;
+import openConjureDestination from "openConjureDestination" /* 11026 */;
+import useConjureAddWidgetToProfileDefault from "useConjureAddWidgetToProfile" /* 16351 */;
+import turnOnConjureServerWidgetDefault from "turnOnConjureServerWidget" /* 16355 */;
+import useConjureProfileWidgetActionDefault from "useConjureProfileWidgetAction" /* 19571 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5396 */;
+import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -37,13 +37,13 @@ function ProfileWidgetAction(project) {
   const tmp5 = useConjureAddWidgetToProfileDefault;
   const tmp5Result = tmp5(project, openConjureDestination.openOwnProfileWidgets, turnOnConjureServerWidgetDefault);
   const intl = intl4.intl;
-  const stringResult = intl.string(_modDef4497.B6hJQC);
+  const stringResult = intl.string(_modDef4499.B6hJQC);
   if ("publish_first" === tmp4) {
     const obj2 = { style: tmp.container, children: items };
     const obj3 = { variant: "primary", size: "sm", text: stringResult, disabled: true, onPress: NOOP };
     items = [metroRequire(components_Button_Button.Button, obj3), ];
-    const obj5 = { variant: "body-sm/normal", color: "text-subtle", style: tmp.hint, children: intl3.string(_modDef4497.kDnsfQ) };
-    const Text = tmp6(5923).Text;
+    const obj5 = { variant: "body-sm/normal", color: "text-subtle", style: tmp.hint, children: intl3.string(_modDef4499.kDnsfQ) };
+    const Text = tmp6(5925).Text;
     intl3 = tmp6(1114).intl;
     items[1] = metroRequire(Text, obj5);
     return metroImportDefault(View, obj2);
@@ -57,13 +57,13 @@ function ProfileWidgetAction(project) {
     obj13 = {
       variant: "secondary",
       size: "sm",
-      text: intl2.string(_modDef4497["+W6q0F"]),
+      text: intl2.string(_modDef4499["+W6q0F"]),
       onPress() {
           const obj = openConjureDestination;
           return obj.openOwnProfileWidgets();
         }
     };
-    Button = tmp6(5937).Button;
+    Button = tmp6(5939).Button;
     intl2 = tmp6(1114).intl;
     return metroRequire(View, obj);
   } else {
