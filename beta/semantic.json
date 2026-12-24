@@ -13079,6 +13079,66 @@
             }
         ]
     },
+    "TOGGLEBUTTON_BORDER_DEFAULT": {
+        "ash": [
+            "#97979f0a",
+            {
+                "raw": "OPACITY_4",
+                "opacity": 0.0392156862745098
+            }
+        ],
+        "light": [
+            "#97979f33",
+            {
+                "raw": "OPACITY_20",
+                "opacity": 0.2
+            }
+        ],
+        "onyx": [
+            "#97979f29",
+            {
+                "raw": "OPACITY_16",
+                "opacity": 0.1607843137254902
+            }
+        ],
+        "dark": [
+            "#97979f0a",
+            {
+                "raw": "OPACITY_4",
+                "opacity": 0.0392156862745098
+            }
+        ]
+    },
+    "TOGGLEBUTTON_BORDER_HOVER": {
+        "ash": [
+            "#97979f0a",
+            {
+                "raw": "OPACITY_4",
+                "opacity": 0.0392156862745098
+            }
+        ],
+        "light": [
+            "#97979f33",
+            {
+                "raw": "OPACITY_20",
+                "opacity": 0.2
+            }
+        ],
+        "onyx": [
+            "#97979f29",
+            {
+                "raw": "OPACITY_16",
+                "opacity": 0.1607843137254902
+            }
+        ],
+        "dark": [
+            "#97979f0a",
+            {
+                "raw": "OPACITY_4",
+                "opacity": 0.0392156862745098
+            }
+        ]
+    },
     "TOGGLEBUTTON_BORDER_SELECTED": {
         "ash": [
             "#5865f2",
@@ -13106,6 +13166,126 @@
             {
                 "raw": "BLURPLE_50",
                 "opacity": 1
+            }
+        ]
+    },
+    "TOGGLEBUTTON_BRAND_BORDER_SELECTED": {
+        "ash": [
+            "#5865f2",
+            {
+                "raw": "BLURPLE_50",
+                "opacity": 1
+            }
+        ],
+        "light": [
+            "#5865f2",
+            {
+                "raw": "BLURPLE_50",
+                "opacity": 1
+            }
+        ],
+        "onyx": [
+            "#5865f2",
+            {
+                "raw": "BLURPLE_50",
+                "opacity": 1
+            }
+        ],
+        "dark": [
+            "#5865f2",
+            {
+                "raw": "BLURPLE_50",
+                "opacity": 1
+            }
+        ]
+    },
+    "TOGGLEBUTTON_BRAND_BORDER_SELECTED_HOVER": {
+        "ash": [
+            "#5865f2",
+            {
+                "raw": "BLURPLE_50",
+                "opacity": 1
+            }
+        ],
+        "light": [
+            "#5865f2",
+            {
+                "raw": "BLURPLE_50",
+                "opacity": 1
+            }
+        ],
+        "onyx": [
+            "#5865f2",
+            {
+                "raw": "BLURPLE_50",
+                "opacity": 1
+            }
+        ],
+        "dark": [
+            "#5865f2",
+            {
+                "raw": "BLURPLE_50",
+                "opacity": 1
+            }
+        ]
+    },
+    "TOGGLEBUTTON_BRAND_OVERLAY_BACKGROUND_SELECTED": {
+        "ash": [
+            "#5865f2cc",
+            {
+                "raw": "OPACITY_BLURPLE_80",
+                "opacity": 0.8
+            }
+        ],
+        "light": [
+            "#5865f2cc",
+            {
+                "raw": "OPACITY_BLURPLE_80",
+                "opacity": 0.8
+            }
+        ],
+        "onyx": [
+            "#5865f2cc",
+            {
+                "raw": "OPACITY_BLURPLE_80",
+                "opacity": 0.8
+            }
+        ],
+        "dark": [
+            "#5865f2cc",
+            {
+                "raw": "OPACITY_BLURPLE_80",
+                "opacity": 0.8
+            }
+        ]
+    },
+    "TOGGLEBUTTON_BRAND_OVERLAY_BACKGROUND_SELECTED_HOVER": {
+        "ash": [
+            "#5865f2eb",
+            {
+                "raw": "OPACITY_BLURPLE_92",
+                "opacity": 0.9215686274509803
+            }
+        ],
+        "light": [
+            "#5865f2eb",
+            {
+                "raw": "OPACITY_BLURPLE_92",
+                "opacity": 0.9215686274509803
+            }
+        ],
+        "onyx": [
+            "#5865f2eb",
+            {
+                "raw": "OPACITY_BLURPLE_92",
+                "opacity": 0.9215686274509803
+            }
+        ],
+        "dark": [
+            "#5865f2eb",
+            {
+                "raw": "OPACITY_BLURPLE_92",
+                "opacity": 0.9215686274509803
             }
         ]
     },
@@ -13645,6 +13825,186 @@
             "#fbfbfb",
             {
                 "raw": "NEUTRAL_2",
+                "opacity": 1
+            }
+        ]
+    },
+    "TOGGLEBUTTON_OVERLAY_BACKGROUND_ACTIVE": {
+        "ash": [
+            "#0000007a",
+            {
+                "raw": "OPACITY_BLACK_48",
+                "opacity": 0.47843137254901963
+            }
+        ],
+        "light": [
+            "#0000007a",
+            {
+                "raw": "OPACITY_BLACK_48",
+                "opacity": 0.47843137254901963
+            }
+        ],
+        "onyx": [
+            "#0000007a",
+            {
+                "raw": "OPACITY_BLACK_48",
+                "opacity": 0.47843137254901963
+            }
+        ],
+        "dark": [
+            "#0000007a",
+            {
+                "raw": "OPACITY_BLACK_48",
+                "opacity": 0.47843137254901963
+            }
+        ]
+    },
+    "TOGGLEBUTTON_OVERLAY_BACKGROUND_DEFAULT": {
+        "ash": [
+            "#00000085",
+            {
+                "raw": "OPACITY_BLACK_52",
+                "opacity": 0.5215686274509804
+            }
+        ],
+        "light": [
+            "#00000085",
+            {
+                "raw": "OPACITY_BLACK_52",
+                "opacity": 0.5215686274509804
+            }
+        ],
+        "onyx": [
+            "#00000085",
+            {
+                "raw": "OPACITY_BLACK_52",
+                "opacity": 0.5215686274509804
+            }
+        ],
+        "dark": [
+            "#00000085",
+            {
+                "raw": "OPACITY_BLACK_52",
+                "opacity": 0.5215686274509804
+            }
+        ]
+    },
+    "TOGGLEBUTTON_OVERLAY_BACKGROUND_HOVER": {
+        "ash": [
+            "#000000a3",
+            {
+                "raw": "OPACITY_BLACK_64",
+                "opacity": 0.6392156862745098
+            }
+        ],
+        "light": [
+            "#000000a3",
+            {
+                "raw": "OPACITY_BLACK_64",
+                "opacity": 0.6392156862745098
+            }
+        ],
+        "onyx": [
+            "#000000a3",
+            {
+                "raw": "OPACITY_BLACK_64",
+                "opacity": 0.6392156862745098
+            }
+        ],
+        "dark": [
+            "#000000a3",
+            {
+                "raw": "OPACITY_BLACK_64",
+                "opacity": 0.6392156862745098
+            }
+        ]
+    },
+    "TOGGLEBUTTON_OVERLAY_ICON_ACTIVE": {
+        "ash": [
+            "#ffffff",
+            {
+                "raw": "NEUTRAL_1",
+                "opacity": 1
+            }
+        ],
+        "light": [
+            "#ffffff",
+            {
+                "raw": "NEUTRAL_1",
+                "opacity": 1
+            }
+        ],
+        "onyx": [
+            "#ffffff",
+            {
+                "raw": "NEUTRAL_1",
+                "opacity": 1
+            }
+        ],
+        "dark": [
+            "#ffffff",
+            {
+                "raw": "NEUTRAL_1",
+                "opacity": 1
+            }
+        ]
+    },
+    "TOGGLEBUTTON_OVERLAY_ICON_DEFAULT": {
+        "ash": [
+            "#ffffff",
+            {
+                "raw": "NEUTRAL_1",
+                "opacity": 1
+            }
+        ],
+        "light": [
+            "#ffffff",
+            {
+                "raw": "NEUTRAL_1",
+                "opacity": 1
+            }
+        ],
+        "onyx": [
+            "#ffffff",
+            {
+                "raw": "NEUTRAL_1",
+                "opacity": 1
+            }
+        ],
+        "dark": [
+            "#ffffff",
+            {
+                "raw": "NEUTRAL_1",
+                "opacity": 1
+            }
+        ]
+    },
+    "TOGGLEBUTTON_OVERLAY_ICON_HOVER": {
+        "ash": [
+            "#ffffff",
+            {
+                "raw": "NEUTRAL_1",
+                "opacity": 1
+            }
+        ],
+        "light": [
+            "#ffffff",
+            {
+                "raw": "NEUTRAL_1",
+                "opacity": 1
+            }
+        ],
+        "onyx": [
+            "#ffffff",
+            {
+                "raw": "NEUTRAL_1",
+                "opacity": 1
+            }
+        ],
+        "dark": [
+            "#ffffff",
+            {
+                "raw": "NEUTRAL_1",
                 "opacity": 1
             }
         ]

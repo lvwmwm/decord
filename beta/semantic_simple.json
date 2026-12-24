@@ -2615,11 +2615,47 @@
         "onyx": "#5865f2d6",
         "dark": "#5865f2d6"
     },
+    "TOGGLEBUTTON_BORDER_DEFAULT": {
+        "ash": "#97979f0a",
+        "light": "#97979f33",
+        "onyx": "#97979f29",
+        "dark": "#97979f0a"
+    },
+    "TOGGLEBUTTON_BORDER_HOVER": {
+        "ash": "#97979f0a",
+        "light": "#97979f33",
+        "onyx": "#97979f29",
+        "dark": "#97979f0a"
+    },
     "TOGGLEBUTTON_BORDER_SELECTED": {
         "ash": "#5865f2",
         "light": "#5865f2",
         "onyx": "#5865f2",
         "dark": "#5865f2"
+    },
+    "TOGGLEBUTTON_BRAND_BORDER_SELECTED": {
+        "ash": "#5865f2",
+        "light": "#5865f2",
+        "onyx": "#5865f2",
+        "dark": "#5865f2"
+    },
+    "TOGGLEBUTTON_BRAND_BORDER_SELECTED_HOVER": {
+        "ash": "#5865f2",
+        "light": "#5865f2",
+        "onyx": "#5865f2",
+        "dark": "#5865f2"
+    },
+    "TOGGLEBUTTON_BRAND_OVERLAY_BACKGROUND_SELECTED": {
+        "ash": "#5865f2cc",
+        "light": "#5865f2cc",
+        "onyx": "#5865f2cc",
+        "dark": "#5865f2cc"
+    },
+    "TOGGLEBUTTON_BRAND_OVERLAY_BACKGROUND_SELECTED_HOVER": {
+        "ash": "#5865f2eb",
+        "light": "#5865f2eb",
+        "onyx": "#5865f2eb",
+        "dark": "#5865f2eb"
     },
     "TOGGLEBUTTON_CRITICAL_BACKGROUND_SELECTED": {
         "ash": "#d22d391f",
@@ -2728,6 +2764,42 @@
         "light": "#28282d",
         "onyx": "#dcdcdf",
         "dark": "#fbfbfb"
+    },
+    "TOGGLEBUTTON_OVERLAY_BACKGROUND_ACTIVE": {
+        "ash": "#0000007a",
+        "light": "#0000007a",
+        "onyx": "#0000007a",
+        "dark": "#0000007a"
+    },
+    "TOGGLEBUTTON_OVERLAY_BACKGROUND_DEFAULT": {
+        "ash": "#00000085",
+        "light": "#00000085",
+        "onyx": "#00000085",
+        "dark": "#00000085"
+    },
+    "TOGGLEBUTTON_OVERLAY_BACKGROUND_HOVER": {
+        "ash": "#000000a3",
+        "light": "#000000a3",
+        "onyx": "#000000a3",
+        "dark": "#000000a3"
+    },
+    "TOGGLEBUTTON_OVERLAY_ICON_ACTIVE": {
+        "ash": "#ffffff",
+        "light": "#ffffff",
+        "onyx": "#ffffff",
+        "dark": "#ffffff"
+    },
+    "TOGGLEBUTTON_OVERLAY_ICON_DEFAULT": {
+        "ash": "#ffffff",
+        "light": "#ffffff",
+        "onyx": "#ffffff",
+        "dark": "#ffffff"
+    },
+    "TOGGLEBUTTON_OVERLAY_ICON_HOVER": {
+        "ash": "#ffffff",
+        "light": "#ffffff",
+        "onyx": "#ffffff",
+        "dark": "#ffffff"
     },
     "USER_PROFILE_ABOUT_ME_HEADING_TEXT": {
         "ash": "#ffffff",
