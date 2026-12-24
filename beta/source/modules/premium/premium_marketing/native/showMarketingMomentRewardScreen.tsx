@@ -1,13 +1,13 @@
-// Module ID: 10429
-// Function ID: 10430
+// Module ID: 10623
+// Function ID: 10624
 // Name: showMarketingMomentRewardScreen
-// Dependencies: [5, 8352, 8351, 10430, 2]
+// Dependencies: [5, 8520, 8519, 10624, 2]
 // Exports: showMarketingMomentRewardScreen
 
-// Module 10429 (showMarketingMomentRewardScreen)
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
+// Module 10623 (showMarketingMomentRewardScreen)
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8519 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8352 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8520 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4;
@@ -26,7 +26,7 @@ let obj = function _showMarketingMomentRewardScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -64,7 +64,7 @@ let obj = function _showMarketingMomentRewardScreen() {
             obj.open(obj7);
           }
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp20) {
         c4 = 3;

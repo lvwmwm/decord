@@ -1,31 +1,20 @@
-// Module ID: 19213
-// Function ID: 19214
+// Module ID: 11310
+// Function ID: 11311
 // Name: ConjureEffortTiers
-// Dependencies: [109, 19214, 1113, 4381, 19215, 2]
-// Exports: conjureCanPickModel, conjureCeilingSupportsFast, conjureNormalizeFast, conjurePickTierModel, conjureTierAvailable, conjureTierDescription, conjureTierLabel, conjureTierModel, conjureTierStopLabel, conjureWithTier
+// Dependencies: [109, 11311, 1114, 4497, 2]
+// Exports: conjureCanPickModel, conjureCeilingSupportsFast, conjureNormalizeFast, conjurePickTierModel, conjureTierDescription, conjureTierLabel, conjureTierModel, conjureWithTier
 
-// Module 19213 (ConjureEffortTiers)
-import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureModelLabels from "ConjureModelLabels" /* 19214 */;
-import ConjureModelSettingsTypes from "ConjureModelSettingsTypes" /* 19215 */;
+// Module 11310 (ConjureEffortTiers)
+import _modDef4497 from "module_4497" /* 4497 */;
+import ConjureModelLabels from "ConjureModelLabels" /* 11311 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
-const intl3 = tmp2(1113);
-let closure_3 = ["thinking"];
-let closure_4 = ["fast"];
-let obj = { simple: _modDef4381.Mqb8mc, balanced: _modDef4381.zCZfA6, complex: _modDef4381["8l2atm"] };
-const CONJURE_MODEL_TIERS = ConjureModelSettingsTypes.CONJURE_MODEL_TIERS;
-const flatMapResult = CONJURE_MODEL_TIERS.flatMap((item, index) => {
-  let items;
-  if ("complex" !== item) {
-    items = [];
-  } else {
-    items = [index];
-  }
-  return items;
-});
+const intl2 = tmp2(1114);
+let closure_2 = ["thinking"];
+let closure_3 = ["fast"];
+let obj = { simple: _modDef4497.Mqb8mc, balanced: _modDef4497.zCZfA6, complex: _modDef4497["8l2atm"] };
 const result = size.fileFinishedImporting("modules/conjure/model_settings/ConjureEffortTiers.tsx");
 
 export function conjureTierLabel(value) {
@@ -33,13 +22,13 @@ export function conjureTierLabel(value) {
   obj = ConjureModelLabels;
   const modelTierMessageResult = obj.modelTierMessage(value);
   if (null != modelTierMessageResult) {
-    const intl = intl3.intl;
+    const intl = intl2.intl;
     stringResult = intl.string(modelTierMessageResult);
   }
   return stringResult;
 }
 export function conjureTierDescription(value) {
-  const intl = intl3.intl;
+  const intl = intl2.intl;
   return intl.string(obj[value]);
 }
 export function conjureTierModel(settings, tiers, tier) {
@@ -56,12 +45,12 @@ export function conjureTierModel(settings, tiers, tier) {
   }
   return model;
 }
-export function conjureWithTier(settings, tier2) {
-  let tmp = settings;
-  if (tier2 !== settings.tier) {
-    const thinking = settings.thinking;
+export function conjureWithTier(tier, tier2) {
+  let tmp = tier;
+  if (tier2 !== tier.tier) {
+    const thinking = tier.thinking;
     obj = { tier: tier2 };
-    const merged = Object.assign(_objectWithoutProperties(settings, closure_3));
+    const merged = Object.assign(_objectWithoutProperties(tier, closure_2));
     tmp = obj;
   }
   return tmp;
@@ -102,7 +91,7 @@ export function conjureCeilingSupportsFast(settings, tiers, main) {
 }
 export function conjureNormalizeFast(conjurePickTierModelResult) {
   const fast = conjurePickTierModelResult.fast;
-  const tmp = _objectWithoutProperties(conjurePickTierModelResult, closure_4);
+  const tmp = _objectWithoutProperties(conjurePickTierModelResult, closure_3);
   let tmp2 = tmp;
   if (true === fast) {
     obj = { fast: true };
@@ -113,24 +102,4 @@ export function conjureNormalizeFast(conjurePickTierModelResult) {
 }
 export function conjureCanPickModel(choices) {
   return choices.main.length > 0;
-}
-export function conjureTierAvailable(value) {
-  return "complex" !== value;
-}
-export const CONJURE_UNAVAILABLE_TIER_STOPS = flatMapResult;
-export function conjureTierStopLabel(value) {
-  obj = ConjureModelLabels;
-  const modelTierMessageResult = obj.modelTierMessage(value);
-  let stringResult = value;
-  if (null != modelTierMessageResult) {
-    const intl = tmp(1113).intl;
-    stringResult = intl.string(modelTierMessageResult);
-  }
-  let combined = stringResult;
-  if ("complex" === value) {
-    const intl2 = tmp(1113).intl;
-    const _HermesInternal = HermesInternal;
-    combined = "" + stringResult + ", " + intl2.string(_modDef4381["17yEQw"]);
-  }
-  return combined;
 }

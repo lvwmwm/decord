@@ -1,16 +1,16 @@
-// Module ID: 8706
-// Function ID: 8707
+// Module ID: 8882
+// Function ID: 8883
 // Name: utils
-// Dependencies: [1088, 11, 1113, 2175, 8707, 8702, 2]
+// Dependencies: [1088, 11, 1114, 2178, 8883, 8878, 2]
 // Exports: calculateActiveTimestampDurations, formatActiveA11yTimestamp, formatEntryTimestamp, getAggregateRange, getEntryDuration, getEpisodeBadgeA11yText, getEpisodeBadgeText, getFullResurrectedBadgeText, getMarathonDescription, getResurrectedEntryLastPlayTime, getRichGameStateBadgeText, getStreakCount, getTrait, getTrendingType, isEntryActive, isEntryExpired, isEntryLive, isEntryMarathon, isEntryNew, isEntryRecent, isEntryTopGame, isValidStreak
 
-// Module 8706 (utils)
+// Module 8882 (utils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import intl4 from "intl" /* 1113 */;
-import _modDef2175 from "module_2175" /* 2175 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8702 */;
-import ContentInventoryTraitType from "ContentInventoryTraitType" /* 8707 */;
+import intl4 from "intl" /* 1114 */;
+import _modDef2178 from "module_2178" /* 2178 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8878 */;
+import ContentInventoryTraitType from "ContentInventoryTraitType" /* 8883 */;
 import size_mod from "module_2" /* 2 */;
 
 function calculateTimestampDurations(end, now) {
@@ -106,8 +106,8 @@ function formatEndedTimestamp(entry, arg1, timestamp, arg3) {
   if (formatSet === undefined) {
     formatSet = closure_6;
   }
-  const obj2 = _modDef2175(timestamp);
-  const tmp3 = _modDef2175;
+  const obj2 = _modDef2178(timestamp);
+  const tmp3 = _modDef2178;
   const obj3 = SnowflakeUtilsDefault;
   const diffResult = obj2.diff(tmp3(obj3.extractTimestamp(entry.id)), "s");
   const absolute = Math.abs(diffResult);
@@ -424,7 +424,7 @@ export function getResurrectedEntryLastPlayTime(entry) {
 }
 export function getFullResurrectedBadgeText(arg0) {
   let num;
-  const obj = _modDef2175();
+  const obj = _modDef2178();
   const diffResult = obj.diff(arg0, "months");
   const intl = intl4.intl;
   const formatToPlainString = intl.formatToPlainString;
@@ -568,11 +568,11 @@ export function getMarathonDescription(entry) {
       obj = { text: null, tooltipText: null, a11yText: null };
     } else {
       obj = { text: intl.formatToPlainString(intl4.t.vZaMem, obj2), tooltipText: intl2.formatToPlainString(intl4.t.S5F485, obj3), a11yText: intl3.formatToPlainString(intl4.t["RZY+tX"], obj4) };
-      intl = tmp(1113).intl;
+      intl = tmp(1114).intl;
       obj2 = { hours: rounded };
-      intl2 = tmp(1113).intl;
+      intl2 = tmp(1114).intl;
       obj3 = { hours: rounded };
-      intl3 = tmp(1113).intl;
+      intl3 = tmp(1114).intl;
       obj4 = { hours: rounded };
     }
     return obj;

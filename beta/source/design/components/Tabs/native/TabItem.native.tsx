@@ -1,22 +1,22 @@
-// Module ID: 13654
-// Function ID: 13655
+// Module ID: 11269
+// Function ID: 11270
 // Name: TabItem
-// Dependencies: [19, 17, 21, 1659, 5244, 575, 5773, 5762, 1712, 13655, 1381, 1113, 8826, 2]
+// Dependencies: [19, 17, 21, 1662, 5396, 575, 5934, 5923, 1715, 11270, 1383, 1114, 9012, 2]
 // Exports: TabItem
 
-// Module 13654 (TabItem)
+// Module 11269 (TabItem)
 import nativeDefault from "native" /* 575 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import spring_spring from "spring/spring" /* 5773 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import spring_spring from "spring/spring" /* 5934 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
-const module_1659 = _mod1659;
-let active, value;
+const module_1662 = _mod1662;
+let value;
 
 let Pressable;
 let closure_4;
@@ -25,11 +25,16 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp2;
-const Text_Text = tmp2(5762);
+const Text_Text = tmp2(5923);
 function useAnimatedTextStyle(arg0) {
+  let active;
   let activeIndex;
+  let inactive;
   let index;
   let pressed;
+  let pressed2;
+  let tmp10;
+  let tmp11;
   let tmp3;
   let tmp4;
   let tmp5;
@@ -43,39 +48,45 @@ function useAnimatedTextStyle(arg0) {
   if ("overlay" === variant) {
     tmp = closure_12();
   }
-  let tmp2 = _mod1659;
-  const items = [closure_13, tmp, pressed, index, activeIndex, , ];
+  ({ active, inactive, pressed: pressed2 } = tmp);
+  let tmp2 = _mod1662;
+  const items = [closure_13, inactive, pressed, index, activeIndex, pressed2, active, , ];
   const useAnimatedStyle = tmp2.useAnimatedStyle;
-  items[5] = spring_spring.withSpring;
-  items[6] = closure_8;
+  items[7] = spring_spring.withSpring;
+  items[8] = closure_8;
   let c0;
   let c1;
   let c2;
   let c3;
   let c4;
   let c5;
-  [tmp3, tmp4, tmp5, tmp6, tmp7, tmp8, tmp9] = items;
+  let c6;
+  let c7;
+  [tmp3, tmp4, tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11] = items;
   class TabItemNativeTsx1 {
     constructor() {
       tmp = closure_0;
-      active = closure_0.inactive;
       tmp2 = closure_1.get() >= 0;
       value = closure_1.get();
       tmp4 = closure_2;
       if (value === closure_2) {
-        active = tmp.pressed;
-      } else if (tmp2) {
-        active = tmp.inactive;
-      } else if (tmp5 === tmp4) {
-        active = tmp.active;
+        tmp6 = closure_4;
+      } else {
+        tmp6 = tmp;
+        if (!tmp2) {
+          tmp6 = tmp;
+          if (tmp5 === tmp4) {
+            tmp6 = closure_5;
+          }
+        }
       }
-      obj = { color: closure_4(active, closure_5, "animate-always") };
+      obj = { color: closure_6(tmp6, closure_7, "animate-always") };
       return obj;
     }
   }
-  const items1 = [tmp4, tmp5, tmp6, tmp7, tmp8, tmp9];
+  const items1 = [tmp4, tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11];
   TabItemNativeTsx1.__closure = items1;
-  TabItemNativeTsx1.__workletHash = 3107632073840;
+  TabItemNativeTsx1.__workletHash = 4398087828781;
   TabItemNativeTsx1.__initData = tmp3;
   return useAnimatedStyle(TabItemNativeTsx1);
 }
@@ -94,19 +105,19 @@ function TabItemCount(arg0) {
   let variant;
   ({ count, index, activeIndex, pressed, variant } = arg0);
   const tmp = closure_10();
-  let obj = _mod1659;
+  let obj = _mod1662;
   const sharedValue = obj.useSharedValue(0);
   let items = [sharedValue];
   const layoutEffect = react.useLayoutEffect(() => {
     const result = sharedValue.set(1);
   }, items);
   const items1 = [closure_15, , , , ];
-  const useAnimatedStyle = _mod1659.useAnimatedStyle;
-  _mod1659;
+  const useAnimatedStyle = _mod1662.useAnimatedStyle;
+  _mod1662;
   items1[1] = spring_spring.withSpring;
   items1[2] = sharedValue;
   items1[3] = closure_9;
-  items1[4] = _mod1659.interpolate;
+  items1[4] = _mod1662.interpolate;
   let c0;
   let c1;
   let c2;
@@ -129,12 +140,12 @@ function TabItemCount(arg0) {
   const obj2 = { style: items3, children: hasOwnProperty(Text_Text.Text, { animated: true, variant: "body-sm/medium", style: tmp13, lineClamp: 1, children: count }) };
   items3 = [tmp.count, animatedStyle];
   tmp13 = useAnimatedTextStyle({ index, activeIndex, pressed, variant });
-  const View = module_1659.View;
+  const View = module_1662.View;
   return hasOwnProperty(View, obj2);
 }
 ({ View: closure_4, Pressable } = react_native);
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
-let closure_7 = module_1659.createAnimatedComponent(Pressable);
+let closure_7 = module_1662.createAnimatedComponent(Pressable);
 let closure_8 = { mass: 0.3, damping: 13, stiffness: 250, overshootClamping: true };
 let closure_9 = { mass: 2, damping: 30, stiffness: 300, overshootClamping: true };
 let createStyles = createStyles_mod;
@@ -149,7 +160,7 @@ let closure_11 = createStyles.createStyleProperties(obj4);
 createStyles = createStyles_mod;
 let obj5 = { inactive: nativeDefault.colors.TEXT_MUTED, active: nativeDefault.colors.TEXT_STRONG, pressed: nativeDefault.colors.TEXT_STRONG };
 let closure_12 = createStyles.createStyleProperties(obj5);
-let closure_13 = { code: "(function TabItemNativeTsx1(){let[colors,pressed,index,activeIndex,withSpring,TEXT_SPRING_CONFIG]=this.__closure;let color=colors.inactive;const isPressActive=pressed.get()>=0;const isPressed=pressed.get()===index;const isActive=Math.round(activeIndex.get())===index;if(isPressed){color=colors.pressed;}else if(isPressActive){color=colors.inactive;}else if(isActive){color=colors.active;}return{color:withSpring(color,TEXT_SPRING_CONFIG,'animate-always')};})" };
+let closure_13 = { code: "(function TabItemNativeTsx1(){let[workletColorsInactive,pressed,index,activeIndex,workletColorsPressed,workletColorsActive,withSpring,TEXT_SPRING_CONFIG]=this.__closure;let color=workletColorsInactive;const isPressActive=pressed.get()>=0;const isPressed=pressed.get()===index;const isActive=Math.round(activeIndex.get())===index;if(isPressed){color=workletColorsPressed;}else if(isPressActive){color=workletColorsInactive;}else if(isActive){color=workletColorsActive;}return{color:withSpring(color,TEXT_SPRING_CONFIG,'animate-always')};})" };
 let closure_15 = { code: "(function TabItemNativeTsx2(){let[withSpring,countAnimationState,COUNT_SPRING_CONFIG,interpolate]=this.__closure;return{opacity:withSpring(countAnimationState.get(),COUNT_SPRING_CONFIG),transform:[{translateX:withSpring(interpolate(countAnimationState.get(),[0,1],[-10,0]),COUNT_SPRING_CONFIG)}]};})" };
 let closure_17 = { code: "(function TabItemNativeTsx3(){let[activeIndex,index]=this.__closure;return{accessibilityState:{selected:activeIndex.get()===index}};})" };
 let result = size.fileFinishedImporting("design/components/Tabs/native/TabItem.native.tsx");
@@ -180,7 +191,7 @@ export function TabItem(arg0) {
   const merged = Object.assign(arg0, Object.assign({ label: 0, count: 0, indicatorDot: 0, index: 0, itemCount: 0, state: 0, pressed: 0, grow: 0, variant: 0 }));
   ({ activeIndex, setItemDimensions: c1 } = state);
   const tmp2 = closure_10();
-  let obj = index(1659);
+  let obj = index(1662);
   const items = [closure_17, activeIndex, index];
   let c0;
   c1 = undefined;
@@ -208,7 +219,7 @@ export function TabItem(arg0) {
   const obj2 = {
     style: items2,
     onLayout: function handleLayout(nativeEvent) {
-      const obj = _mod1712;
+      const obj = _mod1715;
       obj.scheduleOnUI(c1, index, nativeEvent.nativeEvent.layout);
     },
     accessibilityRole: "tab",
@@ -220,14 +231,14 @@ export function TabItem(arg0) {
   items2[1] = { flexGrow: num };
   const merged1 = Object.assign(merged);
   formatToPlainStringResult = undefined;
-  tmp3Result = index(13655);
-  const tmp3Result2 = index(1381);
+  tmp3Result = index(11270);
+  const tmp3Result2 = index(1383);
   if (tmp3Result2.isAndroid()) {
-    const intl = tmp3(1113).intl;
+    const intl = tmp3(1114).intl;
     const obj3 = { position: index + 1, tabCount: itemCount };
-    formatToPlainStringResult = intl.formatToPlainString(tmp3(1113).t["4EsQA1"], obj3);
+    formatToPlainStringResult = intl.formatToPlainString(tmp3(1114).t["4EsQA1"], obj3);
   }
-  items3 = [closure_5(index(5762).Text, { animated: true, variant: "body-sm/semibold", style: tmp9, lineClamp: 1, children: label }), , ];
+  items3 = [closure_5(index(5923).Text, { animated: true, variant: "body-sm/semibold", style: tmp9, lineClamp: 1, children: label }), , ];
   let tmp14Result = null;
   if (null != count) {
     const obj4 = { count, index, activeIndex, pressed, variant };
@@ -238,7 +249,7 @@ export function TabItem(arg0) {
   if (null != indicatorDot) {
     let str = "primary";
     const obj5 = { style: tmp2.indicatorDot, children: closure_5(IndicatorDot, obj6) };
-    IndicatorDot = tmp3(8826).IndicatorDot;
+    IndicatorDot = tmp3(9012).IndicatorDot;
     const tmp18 = closure_4;
     if ("overlay" === variant) {
       str = "neutral";

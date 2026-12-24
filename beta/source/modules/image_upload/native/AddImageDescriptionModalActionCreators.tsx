@@ -1,12 +1,12 @@
-// Module ID: 11528
-// Function ID: 11529
+// Module ID: 11948
+// Function ID: 11949
 // Name: AddImageDescriptionModalActionCreators
-// Dependencies: [5, 5809, 5671, 11529, 2125, 2]
+// Dependencies: [5, 5971, 5832, 11949, 2128, 2]
 // Exports: openImageDescriptionModal
 
-// Module 11528 (AddImageDescriptionModalActionCreators)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+// Module 11948 (AddImageDescriptionModalActionCreators)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

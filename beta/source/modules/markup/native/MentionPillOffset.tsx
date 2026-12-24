@@ -1,10 +1,10 @@
-// Module ID: 6853
-// Function ID: 6854
+// Module ID: 7016
+// Function ID: 7017
 // Name: MentionPillOffset
-// Dependencies: [1381, 2]
+// Dependencies: [1383, 2]
 
-// Module 6853 (MentionPillOffset)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+// Module 7016 (MentionPillOffset)
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
 let num = 2;

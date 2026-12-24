@@ -1,13 +1,13 @@
-// Module ID: 19697
-// Function ID: 19698
+// Module ID: 20028
+// Function ID: 20029
 // Name: ThreadListLoadingIndicator
-// Dependencies: [19, 21, 5244, 14298, 2]
+// Dependencies: [19, 21, 5396, 14681, 2]
 
-// Module 19697 (ThreadListLoadingIndicator)
+// Module 20028 (ThreadListLoadingIndicator)
 import Fragment from "Fragment" /* 21 */;
-import MessageLoadingSpinnerDefault from "MessageLoadingSpinner" /* 14298 */;
+import MessageLoadingSpinnerDefault from "MessageLoadingSpinner" /* 14681 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

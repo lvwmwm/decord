@@ -1,18 +1,18 @@
-// Module ID: 10058
-// Function ID: 10059
+// Module ID: 10251
+// Function ID: 10252
 // Name: GroupDMAvatar
-// Dependencies: [19, 17, 1389, 21, 1188, 5244, 8843, 504, 1257, 2]
+// Dependencies: [19, 17, 1392, 21, 1189, 5396, 9029, 504, 1258, 2]
 // Exports: default
 
-// Module 10058 (GroupDMAvatar)
+// Module 10251 (GroupDMAvatar)
 import react_native from "react-native" /* 17 */;
-import native from "native" /* 1188 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import ClipView from "ClipView" /* 8843 */;
+import native from "native" /* 1189 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import ClipView from "ClipView" /* 9029 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -72,7 +72,7 @@ class FacepileGroupDMAvatar {
       return obj;
     }, items1);
     const obj3 = { style: tmp.firstFace, size: pileSizeOverride, guildId: "isArray", cutout: memo1, animate };
-    const Avatar = tmp2(1188).Avatar;
+    const Avatar = tmp2(1189).Avatar;
     const tmp10 = View;
     const tmp9 = closure_6;
     if (null == users) {
@@ -84,7 +84,7 @@ class FacepileGroupDMAvatar {
     const merged = Object.assign(obj5);
     items3 = [closure_5(Avatar, obj3), ];
     const obj6 = { status, statusSizeOverride: require("native").StatusSizes.REFRESH_MEDIUM_10, autoStatusCutout: true, style: tmp.secondFace, size: pileSizeOverride, guildId: "t", animate };
-    const Avatar2 = tmp2(1188).Avatar;
+    const Avatar2 = tmp2(1189).Avatar;
     if (null == users) {
       obj8 = { source: sources[1] };
       const obj7 = { source: sources[1] };
@@ -138,6 +138,6 @@ export default function GroupDMAvatar(pileSizeOverride) {
     }
     return tmp5;
   }
-  tmp5 = closure_5(tmp(1188).Avatar, { autoStatusCutout: true, status, style, size, channel, animate, accessible, accessibilityLabel });
+  tmp5 = closure_5(tmp(1189).Avatar, { autoStatusCutout: true, status, style, size, channel, animate, accessible, accessibilityLabel });
 };
 export { FacepileGroupDMAvatar };

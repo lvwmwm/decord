@@ -1,16 +1,16 @@
-// Module ID: 18571
-// Function ID: 18572
+// Module ID: 19004
+// Function ID: 19005
 // Name: useDefaultAuthorizationNotifiers
-// Dependencies: [19, 2124, 1071, 504, 5982, 5902, 5953, 1113, 3829, 2]
+// Dependencies: [19, 2127, 1071, 504, 6143, 6064, 6114, 1114, 3943, 2]
 // Exports: useDefaultAuthorizationNotifiers
 
-// Module 18571 (useDefaultAuthorizationNotifiers)
+// Module 19004 (useDefaultAuthorizationNotifiers)
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1113 */;
-import _modDef3829 from "module_3829" /* 3829 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
+import intl2 from "intl" /* 1114 */;
+import _modDef3943 from "module_3943" /* 3943 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
 import react_mod from "react" /* 19 */;
-import AppStateStore from "AppStateStore" /* 2124 */;
+import AppStateStore from "AppStateStore" /* 2127 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -61,11 +61,11 @@ export function useDefaultAuthorizationNotifiers(startAuthorization, hasAlreadyL
     if (ref.current) {
       if (false === previousWhen) {
         if (true === hasAlreadyLinked) {
-          const tmp3 = stateFromStores;
-          if (tmp3) {
+          const tmp10 = stateFromStores;
+          if (tmp10) {
             tmp.current = false;
             if (false) {
-              const obj = { text: intl.string(_modDef3829.uG6teD) };
+              const obj = { text: intl.string(_modDef3943.uG6teD) };
               const open = ToastActionCreatorsDefault.open;
               ToastActionCreatorsDefault;
               intl = intl2.intl;

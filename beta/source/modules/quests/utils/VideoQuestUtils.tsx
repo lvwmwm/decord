@@ -1,24 +1,24 @@
-// Module ID: 9906
-// Function ID: 9907
+// Module ID: 10097
+// Function ID: 10098
 // Name: VideoQuestUtils
-// Dependencies: [5588, 9702, 9704, 1071, 9709, 9738, 9749, 1113, 9741, 5415, 2, 9907]
+// Dependencies: [5737, 9893, 9895, 1071, 9900, 9929, 9940, 1114, 9932, 5541, 2, 10098]
 // Exports: computeMaxSeekableTime, formatVideoProgressRatio, getVideoOrientation, getVideoQuestModalKey, getVideoQuestProgressRemainingAccessibilityLabel, handleVideoQuestModalClose, isValidDuration, isVideoQuestProgressing, sendVideoProgress
 
-// Module 9906 (VideoQuestUtils)
+// Module 10097 (VideoQuestUtils)
 import Constants from "Constants" /* 1071 */;
-import intl6 from "intl" /* 1113 */;
-import QuestExpirationUtils from "QuestExpirationUtils" /* 9709 */;
-import AnalyticsActions from "AnalyticsActions" /* 9741 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9749 */;
-import MobileQuestVideoWatchCtaCopy from "MobileQuestVideoWatchCtaCopy" /* 9907 */;
-import NetworkStore from "NetworkStore" /* 5588 */;
-import QuestStore from "QuestStore" /* 9702 */;
-import VideoQuestUIStore from "VideoQuestUIStore" /* 9704 */;
+import intl6 from "intl" /* 1114 */;
+import QuestExpirationUtils from "QuestExpirationUtils" /* 9900 */;
+import AnalyticsActions from "AnalyticsActions" /* 9932 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9940 */;
+import MobileQuestVideoWatchCtaCopy from "MobileQuestVideoWatchCtaCopy" /* 10098 */;
+import NetworkStore from "NetworkStore" /* 5737 */;
+import QuestStore from "QuestStore" /* 9893 */;
+import VideoQuestUIStore from "VideoQuestUIStore" /* 9895 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const NavigationRouteUtils = tmp(5415);
-const QuestActionCreators = tmp(9738);
+const NavigationRouteUtils = tmp(5541);
+const QuestActionCreators = tmp(9929);
 const AnalyticEvents = Constants.AnalyticEvents;
 const portrait = "portrait";
 const result = size.fileFinishedImporting("modules/quests/utils/VideoQuestUtils.tsx");
@@ -69,7 +69,7 @@ export function getVideoQuestProgressRemainingAccessibilityLabel(questTaskDetail
   let seconds;
   const tmp3 = arg1;
   if (tmp3) {
-    const intl5 = tmp(1113).intl;
+    const intl5 = tmp(1114).intl;
     return intl5.string(intl6.t["ij5E/5"]);
   } else {
     let formatToPlainStringResult;
@@ -78,22 +78,22 @@ export function getVideoQuestProgressRemainingAccessibilityLabel(questTaskDetail
     ({ minutes, seconds } = remainingTaskTime);
     if (minutes > 0) {
       if (seconds > 0) {
-        const intl3 = tmp(1113).intl;
+        const intl3 = tmp(1114).intl;
         const time = { minutes, seconds };
-        formatToPlainStringResult = intl3.formatToPlainString(tmp(1113).t["lW/66D"], time);
+        formatToPlainStringResult = intl3.formatToPlainString(tmp(1114).t["lW/66D"], time);
       }
-      const intl4 = tmp(1113).intl;
+      const intl4 = tmp(1114).intl;
       const obj = { remainingTime: formatToPlainStringResult };
       return intl4.formatToPlainString(intl6.t.nzYZrt, obj);
     }
     if (minutes > 0) {
-      const intl2 = tmp(1113).intl;
+      const intl2 = tmp(1114).intl;
       const obj2 = { count: minutes };
-      formatToPlainStringResult = intl2.formatToPlainString(tmp(1113).t["SxnF/O"], obj2);
+      formatToPlainStringResult = intl2.formatToPlainString(tmp(1114).t["SxnF/O"], obj2);
     } else {
-      const intl = tmp(1113).intl;
+      const intl = tmp(1114).intl;
       const obj3 = { count: seconds };
-      formatToPlainStringResult = intl.formatToPlainString(tmp(1113).t["0BZpdi"], obj3);
+      formatToPlainStringResult = intl.formatToPlainString(tmp(1114).t["0BZpdi"], obj3);
     }
   }
 }
@@ -169,7 +169,7 @@ export function handleVideoQuestModalClose(arg0) {
         isQuestExpiredResult = null != completedAt1;
       }
       if (!isQuestExpiredResult) {
-        const tmp5Result = tmp5(9738);
+        const tmp5Result = tmp5(9929);
         tmp5Result.updateVideoProgress(quest.id, maxTimestampSec);
       }
     }

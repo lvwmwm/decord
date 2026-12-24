@@ -1,51 +1,54 @@
-// Module ID: 12624
-// Function ID: 12625
+// Module ID: 13087
+// Function ID: 13088
 // Name: FamilyShieldSpotIllustration
-// Dependencies: [19, 21, 12625, 12626, 12627, 6957, 5958, 2]
-// Exports: FamilyShieldSpotIllustration
+// Dependencies: [19, 21, 13088, 13089, 13090, 7120, 6119, 2]
 
-// Module 12624 (FamilyShieldSpotIllustration)
+// Module 13087 (FamilyShieldSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6957 */;
-import _modDef12625 from "module_12625" /* 12625 */;
-import _modDef12626 from "module_12626" /* 12626 */;
-import _modDef12627 from "module_12627" /* 12627 */;
+import react_native from "react-native" /* 7120 */;
+import _modDef13088 from "module_13088" /* 13088 */;
+import _modDef13089 from "module_13089" /* 13089 */;
+import _modDef13090 from "module_13090" /* 13090 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class FamilyShieldSpotIllustration {
+  constructor(width) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let obj3;
+    let resizeMode;
+    width = width.width;
+    const height = width.height;
+    let num = width.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = width);
+    if (num === undefined) {
+      num = 1;
+    }
+    const items = [width, height, num];
+    const memo = react.useMemo(() => {
+      size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 162 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
+    height(num[6]);
+    obj2 = width(num[5]);
+    obj3 = width(num[5]);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef12625 };
+let obj2 = { uri: _modDef13088 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef12626 };
+let obj3 = { uri: _modDef13089 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef12627 };
-({ uri: _modDef12627 });
+obj[3] = { uri: _modDef13090 };
+FamilyShieldSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
+({ uri: _modDef13090 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FamilyShieldSpotIllustration.native.tsx");
 
-export function FamilyShieldSpotIllustration(width) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let obj3;
-  let resizeMode;
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  const items = [width, height, num];
-  const memo = react.useMemo(() => {
-    size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 162 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
-  height(num[6]);
-  obj2 = width(num[5]);
-  obj3 = width(num[5]);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
-}
+export { FamilyShieldSpotIllustration };

@@ -1,15 +1,17 @@
-// Module ID: 1368
-// Function ID: 1369
+// Module ID: 1370
+// Function ID: 1371
 // Name: ExperimentCacher
-// Dependencies: [17, 1369, 2, 1370]
+// Dependencies: [17, 1371, 2, 1372]
 // Exports: consumeLogs, crash, generateLaunchSignature, getFluxApi, getHttpClientAPI, registerDevLogListener, rustMultiply
 
-// Module 1368 (ExperimentCacher)
+// Module 1370 (ExperimentCacher)
 import react_native from "react-native" /* 17 */;
-import global_types from "global_types" /* 1369 */;
-import clock from "clock" /* 1370 */;
+import global_types from "global_types" /* 1371 */;
+import clock from "clock" /* 1372 */;
 import size from "module_2" /* 2 */;
 
+let ApexLaunchLatch;
+let ExperimentCacher;
 let LibDiscoreModule;
 const NativeModules = react_native.NativeModules;
 if (NativeModules.LibDiscoreModule) {
@@ -28,7 +30,7 @@ if (NativeModules.LibDiscoreModule) {
 }
 LibDiscoreModule.bridgeJSIFunctions();
 const LIBDISCORE_JSI = global_types.typedGlobal.LIBDISCORE_JSI;
-const ExperimentCacher = LIBDISCORE_JSI.ExperimentCacher;
+({ ExperimentCacher, ApexLaunchLatch } = LIBDISCORE_JSI);
 let result = size.fileFinishedImporting("../discord_common/js/packages/libdiscore/mobile/js/index.tsx");
 class BlockedDomainsStore {
   static isBlockedDomain(arg0) {
@@ -40,6 +42,7 @@ class BlockedDomainsStore {
 }
 
 export { ExperimentCacher };
+export { ApexLaunchLatch };
 export function rustMultiply(arg0, arg1) {
   return LIBDISCORE_JSI.rustMultiply(arg0, arg1);
 }

@@ -1,10 +1,10 @@
-// Module ID: 5179
-// Function ID: 5180
+// Module ID: 5331
+// Function ID: 5332
 // Name: MuteTimers
 // Dependencies: [2]
 // Exports: computeIsMuted, isTemporarilyMuted
 
-// Module 5179 (MuteTimers)
+// Module 5331 (MuteTimers)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/MuteTimers.tsx");

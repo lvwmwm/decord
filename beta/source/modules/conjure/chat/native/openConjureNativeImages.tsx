@@ -1,10 +1,10 @@
-// Module ID: 19169
-// Function ID: 19170
+// Module ID: 11186
+// Function ID: 11187
 // Name: openConjureNativeImages
-// Dependencies: [5, 17, 19166, 8915, 2]
+// Dependencies: [5, 17, 11181, 9101, 2]
 // Exports: openConjureNativeImages
 
-// Module 19169 (openConjureNativeImages)
+// Module 11186 (openConjureNativeImages)
 import react_native from "react-native" /* 17 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size_mod from "module_2" /* 2 */;
@@ -47,7 +47,7 @@ let obj = function _openConjureNativeImages() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -88,7 +88,7 @@ let obj = function _openConjureNativeImages() {
                                 } else if (arg0 === 2) {
                                   return { value, done: true };
                                 } else {
-                                  return { value: "JSON", done: "+95" };
+                                  return { value: "JSON", done: null };
                                 }
                               } else {
                                 try {
@@ -109,7 +109,7 @@ let obj = function _openConjureNativeImages() {
                                       uri = undefined;
                                       c5 = 1;
                                       c6 = 1;
-                                      return { value: "formatToPlainString", done: true };
+                                      return { value: "formatToPlainString", done: null };
                                     }
                                   } else if (1 === c5) {
                                     if (arg0 === 1) {
@@ -152,7 +152,7 @@ let obj = function _openConjureNativeImages() {
                                       const merged = Object.assign(value);
                                       obj8.accessoryType = "embed";
                                       obj8.description = description;
-                                      obj8.disableDownload = true;
+                                      obj8.disableDownload = false;
                                       c6 = 3;
                                       return { value: obj8, done: true };
                                     }
@@ -177,7 +177,7 @@ let obj = function _openConjureNativeImages() {
           } else if (1 === tmp4) {
             c5 = 0;
             c7 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           } else if (arg0 === 1) {
             c7 = 3;
             throw value;
@@ -189,13 +189,13 @@ let obj = function _openConjureNativeImages() {
           } else {
             initialSources = value;
             c5 = 0;
-            obj = { initialSources, initialIndex: Math.max(0, closure_1), analyticsSource: "ConjureChat", shareable: false, disableDownload: true, disableMediaOverlayButton: true, disableMediaOverlayFooter: true };
+            obj = { initialSources, initialIndex: Math.max(0, closure_1), analyticsSource: "ConjureChat", shareable: true, disableDownload: false, disableMediaOverlayButton: true, disableMediaOverlayFooter: true };
             const _Math = Math;
             const openMediaModal = closure_132_0(closure_132_1[3]).openMediaModal;
             closure_132_0(closure_132_1[3]);
             openMediaModal(obj);
             c7 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp16) {
           if (0 === c5) {

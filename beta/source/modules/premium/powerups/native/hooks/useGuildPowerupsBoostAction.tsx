@@ -1,16 +1,16 @@
-// Module ID: 18470
-// Function ID: 18471
+// Module ID: 18898
+// Function ID: 18899
 // Name: useGuildPowerupsBoostAction
-// Dependencies: [5, 19, 8516, 8526, 1071, 13571, 7667, 10260, 8518, 8515, 6093, 13572, 2]
+// Dependencies: [5, 19, 8686, 8696, 1071, 13974, 7832, 10455, 8688, 8685, 6256, 13975, 2]
 // Exports: default
 
-// Module 18470 (useGuildPowerupsBoostAction)
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
-import useGuildBoostPurchaseHandlerDefault from "useGuildBoostPurchaseHandler" /* 13571 */;
+// Module 18898 (useGuildPowerupsBoostAction)
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7832 */;
+import useGuildBoostPurchaseHandlerDefault from "useGuildBoostPurchaseHandler" /* 13974 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8516 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8526 */;
+import GuildBoostSlotStore from "GuildBoostSlotStore" /* 8686 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8696 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -50,7 +50,7 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -84,7 +84,7 @@ export default function useGuildPowerupsBoostAction(arg0, arg1, arg2, arg3, arg4
               }
             }
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else if (arg0 === 1) {
           c3 = 3;

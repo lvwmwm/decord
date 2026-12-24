@@ -1,17 +1,17 @@
-// Module ID: 6008
-// Function ID: 6009
+// Module ID: 6169
+// Function ID: 6170
 // Name: StripeUtils
-// Dependencies: [5, 32, 2196, 1071, 3, 6009, 1244, 6010, 1287, 504, 2]
+// Dependencies: [5, 32, 2199, 1071, 3, 6170, 1245, 6171, 1289, 504, 2]
 // Exports: authenticatePaymentIntentForPaymentId, getStripeClientMode, getStripeElementLocale, parseBillingAddressInfoToStripeBillingDetails, parseStripePaymentMethod, useStripeLocale, validateExpiry
 
-// Module 6008 (StripeUtils)
+// Module 6169 (StripeUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initialized from "get initialized" /* 504 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import StripePaymentSettings from "StripePaymentSettings" /* 6009 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import StripePaymentSettings from "StripePaymentSettings" /* 6170 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -68,7 +68,7 @@ function getStripe(payment_gateway_merchant_account_id) {
   } else {
     const tmp3 = _require;
     const tmp4 = dependencyMap;
-    let obj2 = require("module_6010");
+    let obj2 = require("module_6171");
     let closure_1 = obj2.loadStripe(tmp);
     const tmp6 = (async (arg0, value) => {
       if (c5 === 2) {
@@ -81,7 +81,7 @@ function getStripe(payment_gateway_merchant_account_id) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -175,7 +175,7 @@ obj = function _authenticatePaymentIntentForPaymentId() {
     let c6 = 0;
     let c4 = 0;
     return (async (arg0, value) => {
-      let obj19;
+      let obj21;
       if (c6 === 2) {
         c6 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -185,7 +185,7 @@ obj = function _authenticatePaymentIntentForPaymentId() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -195,7 +195,8 @@ obj = function _authenticatePaymentIntentForPaymentId() {
           let closure_5;
           let paymentIntent;
           let closure_8;
-          let obj20;
+          let obj22;
+          let last_payment_error;
           c6 = 2;
           if (0 === c5) {
             if (arg0 === 1) {
@@ -213,8 +214,9 @@ obj = function _authenticatePaymentIntentForPaymentId() {
               closure_5 = undefined;
               paymentIntent = undefined;
               closure_8 = undefined;
-              obj20 = undefined;
+              obj22 = undefined;
               error = undefined;
+              last_payment_error = undefined;
               c4 = 1;
               c5 = 2;
               c6 = 1;
@@ -240,8 +242,8 @@ obj = function _authenticatePaymentIntentForPaymentId() {
               if (closure_130_16.isStripeInstanceLockedByAnotherPayment(paymentId)) {
                 c5 = 4;
                 c6 = 1;
-                const obj8 = { value: obj19.loadStripe(closure_130_11(merchantAccountId)), done: false };
-                obj19 = closure_130_0(closure_130_2[7]);
+                const obj8 = { value: obj21.loadStripe(closure_130_11(merchantAccountId)), done: false };
+                obj21 = closure_130_0(closure_130_2[7]);
                 return obj8;
               } else {
                 c5 = 3;
@@ -301,12 +303,25 @@ obj = function _authenticatePaymentIntentForPaymentId() {
                       if (closure_130_12.REQUIRES_ACTION !== status) {
                         if (closure_130_12.SUCCEEDED !== status) {
                           if (closure_130_12.PROCESSING !== status) {
-                            const CANCELED = closure_130_12.CANCELED;
-                            const _HermesInternal = HermesInternal;
-                            c4 = 0;
-                            c6 = 3;
-                            const obj17 = { value: { error: "Invalid Payment Intent status: " + paymentIntent.status }, done: true };
-                            return obj17;
+                            if (closure_130_12.CANCELED === status) {
+                              let combined;
+                              last_payment_error = paymentIntent.last_payment_error;
+                              if (null != last_payment_error) {
+                                combined = last_payment_error;
+                              } else {
+                                const _HermesInternal2 = HermesInternal;
+                                combined = "Invalid Payment Intent status: " + paymentIntent.status;
+                              }
+                              c4 = 0;
+                              c6 = 3;
+                              return { value: { error: combined }, done: true };
+                            } else {
+                              const _HermesInternal = HermesInternal;
+                              c4 = 0;
+                              c6 = 3;
+                              const obj19 = { value: { error: "Invalid Payment Intent status: " + paymentIntent.status }, done: true };
+                              return obj19;
+                            }
                           }
                         }
                         c4 = 0;
@@ -315,22 +330,22 @@ obj = function _authenticatePaymentIntentForPaymentId() {
                       }
                     }
                   }
-                  obj20 = { paymentId, startedAt: Date.now() };
+                  obj22 = { paymentId, startedAt: Date.now() };
                   const _Date = Date;
                   if (null == closure_130_16.getPendingPaymentChallenge()) {
-                    const result = closure_130_16.setPendingPaymentChallenge(obj20);
+                    const result = closure_130_16.setPendingPaymentChallenge(obj22);
                   }
                   c4 = 2;
                   c5 = 7;
                   c6 = 1;
-                  const obj21 = { value: closure_4.confirmCardPayment(clientSecret, closure_8), done: false };
-                  return obj21;
+                  const obj23 = { value: closure_4.confirmCardPayment(clientSecret, closure_8), done: false };
+                  return obj23;
                 }
               }
             } else if (6 === c5) {
               c4 = 1;
               const tmp23 = error;
-              if (closure_130_16.getPendingPaymentChallenge() === obj20) {
+              if (closure_130_16.getPendingPaymentChallenge() === obj22) {
                 const result1 = closure_130_16.setPendingPaymentChallenge(null);
               }
               throw tmp23;
@@ -339,7 +354,7 @@ obj = function _authenticatePaymentIntentForPaymentId() {
               throw value;
             } else if (arg0 === 2) {
               c4 = 1;
-              if (closure_130_16.getPendingPaymentChallenge() === obj20) {
+              if (closure_130_16.getPendingPaymentChallenge() === obj22) {
                 const result2 = closure_130_16.setPendingPaymentChallenge(null);
               }
               c4 = 0;
@@ -349,12 +364,12 @@ obj = function _authenticatePaymentIntentForPaymentId() {
               error = value.error;
               if (null != error) {
                 obj = { error };
-                const obj23 = { error };
+                const obj25 = { error };
               } else {
                 obj = {};
               }
               c4 = 1;
-              if (closure_130_16.getPendingPaymentChallenge() === obj20) {
+              if (closure_130_16.getPendingPaymentChallenge() === obj22) {
                 const result3 = closure_130_16.setPendingPaymentChallenge(null);
               }
               c4 = 0;
@@ -369,16 +384,16 @@ obj = function _authenticatePaymentIntentForPaymentId() {
             } else {
               c5 = 5;
               c6 = 1;
-              const obj26 = { value: closure_4.retrievePaymentIntent(clientSecret), done: false };
-              return obj26;
+              const obj28 = { value: closure_4.retrievePaymentIntent(clientSecret), done: false };
+              return obj28;
             }
           }
-        } catch (tmp78) {
-          error = tmp78;
+        } catch (tmp81) {
+          error = tmp81;
           if (0 === c4) {
             c6 = 3;
-            throw tmp78;
-          } else if (1 === tmp80) {
+            throw tmp81;
+          } else if (1 === tmp83) {
             c5 = 1;
           } else {
             c5 = 6;

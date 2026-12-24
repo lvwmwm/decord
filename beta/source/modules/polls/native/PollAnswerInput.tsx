@@ -1,26 +1,26 @@
-// Module ID: 13219
-// Function ID: 13220
+// Module ID: 13672
+// Function ID: 13673
 // Name: PollAnswerInput
-// Dependencies: [32, 19, 17, 5093, 8282, 8459, 1392, 21, 5244, 575, 13220, 1113, 8455, 6866, 1188, 11553, 9988, 6990, 5671, 13221, 2125, 9529, 8253, 5979, 13225, 2]
+// Dependencies: [32, 19, 17, 5248, 8447, 8629, 1395, 21, 5396, 575, 13673, 1114, 8625, 7029, 1189, 11973, 10179, 7153, 5832, 13674, 2128, 9720, 8418, 6140, 13678, 2]
 // Exports: default
 
-// Module 13219 (PollAnswerInput)
+// Module 13672 (PollAnswerInput)
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1113 */;
-import EmojiConstants from "EmojiConstants" /* 1392 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import DraftStore from "DraftStore" /* 8282 */;
-import PollsUtils from "PollsUtils" /* 8455 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9988 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11553 */;
+import intl5 from "intl" /* 1114 */;
+import EmojiConstants from "EmojiConstants" /* 1395 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import DraftStore from "DraftStore" /* 8447 */;
+import PollsUtils from "PollsUtils" /* 8625 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10179 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11973 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import PollsConstants from "PollsConstants" /* 8459 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import PollsConstants from "PollsConstants" /* 8629 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let maxLength;
@@ -211,7 +211,7 @@ export default function PollAnswerInput(answer) {
     openImageInputActionSheet() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { channelId, index, answer, onSaveAltText: handleSaveAltText, onRemoveAnswerImage, openExpressionPicker };
-      obj.openLazy(asyncRequire(13221, dependencyMap.paths), unpackModuleId, obj2);
+      obj.openLazy(asyncRequire(13674, dependencyMap.paths), unpackModuleId, obj2);
     },
     iconSrc: index(channelId[21]),
     containerStyle: tmp.defaultImageContainer,
@@ -239,13 +239,13 @@ export default function PollAnswerInput(answer) {
     submitBehavior: "submit",
     style: tmp.pollAnswerTextInput,
     selectionColor: "code",
-    textContentType: 16192375614643217000000000000000000000000000000000000000000000000000000000000000000,
+    textContentType: true,
     accessibilityLabel: intl2.formatToPlainString(answer(channelId[11]).t["3+V8G9"], obj6),
     accessibilityHint: formatToPlainStringResult,
     maxLength,
-    returnKeyType: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001112536929397915,
-    required: 0.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000003337610788019835,
-    autoCorrect: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000019656828894342456,
+    returnKeyType: false,
+    required: false,
+    autoCorrect: null,
     "aria-invalid": error
   };
   const FormInput = tmp9(tmp10[22]).FormInput;

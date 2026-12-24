@@ -1,23 +1,23 @@
-// Module ID: 19366
-// Function ID: 19367
+// Module ID: 19687
+// Function ID: 19688
 // Name: ConjureSubagentMark
-// Dependencies: [32, 19367, 575, 19371, 19375, 19379, 19383, 19387, 19391, 19395, 19399, 19403, 19407, 19411, 2]
+// Dependencies: [32, 19688, 575, 19692, 19696, 19700, 19704, 19708, 19712, 19716, 19720, 19724, 19728, 19732, 2]
 // Exports: familiarMark, subagentIllocons
 
-// Module 19366 (ConjureSubagentMark)
+// Module 19687 (ConjureSubagentMark)
 import nativeDefault from "native" /* 575 */;
-import SnailIllocon from "SnailIllocon" /* 19367 */;
-import GoatIllocon from "GoatIllocon" /* 19371 */;
-import FrogIllocon from "FrogIllocon" /* 19375 */;
-import BunnyIllocon from "BunnyIllocon" /* 19379 */;
-import CatIllocon from "CatIllocon" /* 19383 */;
-import CaterpillarIllocon from "CaterpillarIllocon" /* 19387 */;
-import ButterflyIllocon from "ButterflyIllocon" /* 19391 */;
-import DogIllocon from "DogIllocon" /* 19395 */;
-import SpiderIllocon from "SpiderIllocon" /* 19399 */;
-import BeeIllocon from "BeeIllocon" /* 19403 */;
-import BotIllocon from "BotIllocon" /* 19407 */;
-import ConjureSubagentMarks from "ConjureSubagentMarks" /* 19411 */;
+import SnailIllocon from "SnailIllocon" /* 19688 */;
+import GoatIllocon from "GoatIllocon" /* 19692 */;
+import FrogIllocon from "FrogIllocon" /* 19696 */;
+import BunnyIllocon from "BunnyIllocon" /* 19700 */;
+import CatIllocon from "CatIllocon" /* 19704 */;
+import CaterpillarIllocon from "CaterpillarIllocon" /* 19708 */;
+import ButterflyIllocon from "ButterflyIllocon" /* 19712 */;
+import DogIllocon from "DogIllocon" /* 19716 */;
+import SpiderIllocon from "SpiderIllocon" /* 19720 */;
+import BeeIllocon from "BeeIllocon" /* 19724 */;
+import BotIllocon from "BotIllocon" /* 19728 */;
+import ConjureSubagentMarks from "ConjureSubagentMarks" /* 19732 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

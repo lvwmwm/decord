@@ -1,10 +1,10 @@
 // Module ID: 12298
 // Function ID: 12299
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 12298 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/activities/images", width: 445, height: 482, scales: [1], hash: "233c3445fe2c4836b8b040d9a3922f60", name: "announcement_birb", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images/native", width: 200, height: 104, scales: [2, 3], hash: "67a0718f5c7ba83bb89f243626204a66", name: "img_invalid_link_light", type: "png" });

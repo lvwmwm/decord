@@ -1,33 +1,33 @@
-// Module ID: 12026
-// Function ID: 12027
+// Module ID: 12509
+// Function ID: 12510
 // Name: StreamActionCreators
-// Dependencies: [5, 5443, 12027, 12028, 5641, 5822, 502, 5093, 5115, 5147, 5445, 1071, 5819, 572, 5823, 38, 5849, 12029, 5805, 12055, 1287, 1088, 5914, 1266, 5640, 6074, 8017, 8019, 2]
+// Dependencies: [5, 5586, 12510, 12511, 5802, 5984, 502, 5248, 5260, 5300, 5588, 1071, 5981, 572, 5985, 38, 6011, 5967, 12512, 1289, 1088, 5770, 1267, 5801, 6237, 8189, 8191, 2]
 // Exports: changeStreamRegion, closeStream, fetchStreamPreview, joinPrivateChannelAndWatchStream, notifyStreamStart, setLayout, setStreamPaused, startStream, stopOwnStream, stopStream, toggleSelfStreamHidden, updateStreamSettings, watchStreamAndTransitionToStream
 
-// Module 12026 (StreamActionCreators)
+// Module 12509 (StreamActionCreators)
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import StreamQualityUtils from "StreamQualityUtils" /* 5640 */;
-import Constants2 from "Constants" /* 5819 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
-import ChannelUtils from "ChannelUtils" /* 5849 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 8019 */;
-import transitionToStreamDefault from "transitionToStream" /* 12055 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5770 */;
+import StreamQualityUtils from "StreamQualityUtils" /* 5801 */;
+import Constants2 from "Constants" /* 5981 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5985 */;
+import ChannelUtils from "ChannelUtils" /* 6011 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6237 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8189 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 8191 */;
+import transitionToStreamDefault from "transitionToStream" /* 12512 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GameConsoleStore from "GameConsoleStore" /* 5443 */;
-import PopoutWindowStore from "PopoutWindowStore" /* 12027 */;
-import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12028 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5641 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
+import GameConsoleStore from "GameConsoleStore" /* 5586 */;
+import PopoutWindowStore from "PopoutWindowStore" /* 12510 */;
+import ApplicationStreamPreviewStore from "ApplicationStreamPreviewStore" /* 12511 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5802 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5984 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -39,16 +39,13 @@ let closure_15;
 let closure_16;
 function watchStream(streamForUser, forceMultiple) {
   let analyticsLocations;
-  let channelId;
-  let guildId;
   let id;
   if (null == GameConsoleStore.getRemoteSessionId()) {
-    ({ guildId, channelId } = streamForUser);
-    if (null == guildId) {
+    const channelId = streamForUser.channelId;
+    if (null == streamForUser.guildId) {
       const obj2 = StreamKeyUtils;
       const encodeStreamKeyResult = obj2.encodeStreamKey(streamForUser);
       forceMultiple = undefined;
-      const tmp12 = require;
       if (forceMultiple != null) {
         forceMultiple = forceMultiple.forceMultiple;
       }
@@ -65,16 +62,12 @@ function watchStream(streamForUser, forceMultiple) {
         analyticsLocations = forceMultiple.analyticsLocations;
       }
       dispatch(obj3);
-      if (null != guildId) {
-        const tmp12Result = tmp12(12029);
-        const result = tmp12Result.maybeSetGuildRoomVideoOverlay(true, guildId, channelId);
-      }
       let forceFocus;
       if (forceMultiple != null) {
         forceFocus = forceMultiple.forceFocus;
       }
-      let tmp24 = true !== forceFocus;
-      if (tmp24) {
+      let tmp23 = true !== forceFocus;
+      if (tmp23) {
         if (!forceMultiple) {
           let noFocus;
           if (forceMultiple != null) {
@@ -82,10 +75,10 @@ function watchStream(streamForUser, forceMultiple) {
           }
           forceMultiple = noFocus;
         }
-        tmp24 = forceMultiple;
+        tmp23 = forceMultiple;
       }
-      if (!tmp24) {
-        const tmp18Result = tmp18(5805);
+      if (!tmp23) {
+        const tmp18Result = tmp18(5967);
         const participant = tmp18Result.selectParticipant(streamForUser.channelId, encodeStreamKeyResult);
       }
     } else {
@@ -120,7 +113,7 @@ let obj = function _fetchStreamPreview() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -157,7 +150,7 @@ let obj = function _fetchStreamPreview() {
                 const obj7 = DispatcherDefault;
                 obj7.dispatch(obj6);
                 c6 = 1;
-                const HTTP = tmp28(dependencyMap[20]).HTTP;
+                const HTTP = tmp28(dependencyMap[19]).HTTP;
                 const request = { url: closure_2_14.STREAM_PREVIEW(encodeStreamKeyResult), query: obj8, oldFormErrors: true, rejectWithError: tmp28Result.rejectWithMigratedError() };
                 const get = HTTP.get;
                 const _Date = Date;
@@ -173,7 +166,7 @@ let obj = function _fetchStreamPreview() {
             c6 = 0;
             closure_3 = closure_5;
             if (429 === closure_3.status) {
-              retryAfter = closure_3.body.retry_after * closure_132_1(closure_132_2[21]).Millis.SECOND;
+              retryAfter = closure_3.body.retry_after * closure_132_1(closure_132_2[20]).Millis.SECOND;
             }
             const obj10 = { type: "STREAM_PREVIEW_FETCH_FAIL", streamKey, retryAfter };
             const obj4 = closure_132_1(closure_132_2[13]);
@@ -193,7 +186,7 @@ let obj = function _fetchStreamPreview() {
             c6 = 0;
           }
           c8 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp40) {
           closure_5 = tmp40;
           if (0 === c6) {
@@ -222,7 +215,7 @@ obj = function _notifyStreamStart() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -261,7 +254,7 @@ obj = function _notifyStreamStart() {
             c4 = 0;
           }
           c1 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp5) {
         let closure_3 = tmp5;
@@ -452,7 +445,7 @@ export function joinPrivateChannelAndWatchStream(arg0, streamKey) {
         watchStream(closure_1_1, undefined);
         windowOpen = windowOpen.getWindowOpen(constants.CHANNEL_CALL_POPOUT) && voiceChannelId.getVoiceChannelId() === channelId;
         if (!windowOpen) {
-          closure_1(dependencyMap[19])(closure_1_1);
+          closure_1(dependencyMap[18])(closure_1_1);
         }
       } else {
         channel = channel.getChannel(channelId);

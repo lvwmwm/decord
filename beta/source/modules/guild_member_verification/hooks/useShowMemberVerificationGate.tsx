@@ -1,14 +1,14 @@
-// Module ID: 6784
-// Function ID: 6785
+// Module ID: 6947
+// Function ID: 6948
 // Name: useShowMemberVerificationGate
-// Dependencies: [5156, 5115, 1389, 6720, 504, 2]
+// Dependencies: [5309, 5260, 1392, 6883, 504, 2]
 // Exports: useShowMemberVerificationGate
 
-// Module 6784 (useShowMemberVerificationGate)
-import MemberVerificationUtils from "MemberVerificationUtils" /* 6720 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import UserStore from "UserStore" /* 1389 */;
+// Module 6947 (useShowMemberVerificationGate)
+import MemberVerificationUtils from "MemberVerificationUtils" /* 6883 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

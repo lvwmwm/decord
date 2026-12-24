@@ -1,10 +1,10 @@
-// Module ID: 16531
-// Function ID: 16532
+// Module ID: 16960
+// Function ID: 16961
 // Name: MediaPlaybackActionCreators
 // Dependencies: [572, 2]
 // Exports: setMediaPlaybackPosition, setMediaPlaybackRate
 
-// Module 16531 (MediaPlaybackActionCreators)
+// Module 16960 (MediaPlaybackActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

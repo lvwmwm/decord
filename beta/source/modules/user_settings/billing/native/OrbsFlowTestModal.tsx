@@ -1,26 +1,26 @@
-// Module ID: 17910
-// Function ID: 17911
+// Module ID: 18336
+// Function ID: 18337
 // Name: OrbsFlowTestModal
-// Dependencies: [32, 19, 17, 21, 10694, 7369, 9089, 10704, 5244, 575, 5761, 5762, 17911, 5671, 10461, 2125, 1113, 6970, 5776, 10450, 10460, 7353, 7661, 17914, 2]
+// Dependencies: [32, 19, 17, 21, 10887, 7532, 9280, 10897, 5396, 575, 5922, 5923, 18337, 5832, 10654, 2128, 1114, 7133, 5937, 10643, 10653, 7516, 7824, 18340, 2]
 
-// Module 17910 (OrbsFlowTestModal)
+// Module 18336 (OrbsFlowTestModal)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
-import LayerScope2 from "LayerScope" /* 7661 */;
-import HeaderShared from "HeaderShared" /* 9089 */;
-import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10704 */;
-import BalanceWidgetMenuDefault from "BalanceWidgetMenu" /* 17911 */;
-import OrbCheckoutMenuDefault from "OrbCheckoutMenu" /* 17914 */;
+import intl3 from "intl" /* 1114 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7516 */;
+import LayerScope2 from "LayerScope" /* 7824 */;
+import HeaderShared from "HeaderShared" /* 9280 */;
+import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10897 */;
+import BalanceWidgetMenuDefault from "BalanceWidgetMenu" /* 18337 */;
+import OrbCheckoutMenuDefault from "OrbCheckoutMenu" /* 18340 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10694 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import NativeStackView from "NativeStackView" /* 10887 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

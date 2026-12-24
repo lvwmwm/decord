@@ -1,21 +1,22 @@
-// Module ID: 5417
-// Function ID: 5418
+// Module ID: 5543
+// Function ID: 5544
 // Name: getInitialNavigationState
-// Dependencies: [32, 502, 5280, 5147, 1071, 3, 5418, 5421, 6074, 1099, 5281, 5294, 16008, 2]
+// Dependencies: [32, 502, 5544, 5300, 1071, 5254, 3, 5545, 5548, 6237, 1100, 5555, 5568, 16449, 2]
 // Exports: computeInitialNavigationState, default, getInitialAuthState, selectInitialPrivateChannel, wrapRouteForRootNavigator
 
-// Module 5417 (getInitialNavigationState)
+// Module 5543 (getInitialNavigationState)
 import LoggerDefault from "Logger" /* 3 */;
-import router_utils from "router_utils" /* 1099 */;
-import matchPathCompat from "matchPathCompat" /* 5281 */;
-import RouteUtils from "RouteUtils" /* 5294 */;
-import useChatLayout from "useChatLayout" /* 5418 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
-import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16008 */;
+import router_utils from "router_utils" /* 1100 */;
+import ChannelConstants from "ChannelConstants" /* 5254 */;
+import useChatLayout from "useChatLayout" /* 5545 */;
+import matchPathCompat from "matchPathCompat" /* 5555 */;
+import RouteUtils from "RouteUtils" /* 5568 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6237 */;
+import HomeDrawerExperiment from "HomeDrawerExperiment" /* 16449 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5280 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5544 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -24,7 +25,7 @@ let routes;
 let metroImportAll;
 let metroImportDefault;
 let tmp2;
-const getGuildTransitionRoute = tmp2(5421);
+const getGuildTransitionRoute = tmp2(5548);
 function getInitialGuildState(guildId, channelId, flag, flag2) {
   let items1;
   let items3;
@@ -33,9 +34,8 @@ function getInitialGuildState(guildId, channelId, flag, flag2) {
   let obj10;
   let obj13;
   let obj16;
-  let obj4;
-  let obj6;
-  let obj8;
+  let obj5;
+  let obj7;
   flag = flag2;
   if (flag2 === undefined) {
     flag = false;
@@ -62,31 +62,33 @@ function getInitialGuildState(guildId, channelId, flag, flag2) {
   if (tmp10) {
     if (null != channelId) {
       if (!isChatLockedOpen) {
-        let items;
         if (!flag) {
-          items = [true, ];
-          const obj3 = { name: "tabs", state: obj4 };
-          const obj5 = { name: "guilds", params: obj6 };
-          obj4 = { routes: items1, index: 0 };
-          items1 = [obj5];
-          const items2 = [obj3, ];
-          const obj7 = { name: "channel", params: obj8 };
-          const obj2 = { index: 0, routes: items3 };
-          obj6 = { guildId, channelId };
-          obj8 = { guildId, channelId };
-          items2[1] = obj7;
+          const obj2 = { guildId, channelId };
+          if (channelId === StaticChannelRoute.CONJURE_PROJECT) {
+            obj2.conjureListFromChannels = true;
+          }
+          const items = [true, ];
+          const obj4 = { name: "tabs", state: obj5 };
+          const obj6 = { name: "guilds", params: obj7 };
+          obj5 = { routes: items1, index: 0 };
+          items1 = [obj6];
+          const items2 = [obj4, ];
+          const obj3 = { index: 0, routes: items3 };
+          obj7 = { guildId, channelId };
+          const obj8 = { name: "channel", params: obj2 };
+          items2[1] = obj8;
           const obj9 = { name: "main", state: obj10 };
           items3 = [obj9];
           obj10 = { routes: items2, index: items2.length - 1 };
-          items[1] = obj2;
+          items[1] = obj3;
+          return items;
         }
-        return items;
       }
     }
   }
   const items4 = [, ];
-  const tmp11 = isChatLockedOpen && null != channelId;
-  items4[0] = tmp11;
+  const tmp12 = isChatLockedOpen && null != channelId;
+  items4[0] = tmp12;
   const obj12 = { name: "tabs", state: obj13 };
   obj13 = { routes: items5, index: 0 };
   items5 = [];
@@ -98,7 +100,7 @@ function getInitialGuildState(guildId, channelId, flag, flag2) {
   items7 = [obj15];
   obj16 = { routes: items6, index: items6.length - 1 };
   items4[1] = obj11;
-  items = items4;
+  return items4;
 }
 function computeInitialNavigationStateWithoutLogging() {
   let CHANNEL;
@@ -133,9 +135,9 @@ function computeInitialNavigationStateWithoutLogging() {
       const lastNonVoiceRoute = DefaultRouteStore.lastNonVoiceRoute;
       CHANNEL2 = tmp4.CHANNEL;
       matchPathCompat;
-      const RouteParam3 = tmp(5294).RouteParam;
+      const RouteParam3 = tmp(5568).RouteParam;
       guildIdResult1 = RouteParam3.guildId();
-      RouteParam4 = tmp(5294).RouteParam;
+      RouteParam4 = tmp(5568).RouteParam;
       matchPath2Result = matchPath2(lastNonVoiceRoute, obj4);
       flag = false;
     } else {
@@ -194,6 +196,7 @@ function computeInitialNavigationStateWithoutLogging() {
   }
 }
 ({ ME: metroImportDefault, Routes: metroImportAll } = Constants);
+const StaticChannelRoute = ChannelConstants.StaticChannelRoute;
 const tmp3 = new LoggerDefault("getInitialNavigationState");
 const logger = tmp3;
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/getInitialNavigationState.tsx");

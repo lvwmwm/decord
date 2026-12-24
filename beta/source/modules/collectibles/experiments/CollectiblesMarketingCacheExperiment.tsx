@@ -1,11 +1,11 @@
-// Module ID: 16535
-// Function ID: 16536
+// Module ID: 16964
+// Function ID: 16965
 // Name: CollectiblesMarketingCacheExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1456, 2]
 // Exports: getCollectiblesMarketingCacheTTL
 
-// Module 16535 (CollectiblesMarketingCacheExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 16964 (CollectiblesMarketingCacheExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-10-collectibles-marketing-client-cache", kind: "user", defaultConfig: { ttlMs: null }, variations: { 0: { ttlMs: null }, 1: { ttlMs: 3600000 }, 2: { ttlMs: 10800000 }, 3: { ttlMs: 21600000 }, 4: { ttlMs: 86400000 } } };

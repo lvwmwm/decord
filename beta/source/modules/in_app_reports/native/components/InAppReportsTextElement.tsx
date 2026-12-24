@@ -1,16 +1,16 @@
-// Module ID: 8414
-// Function ID: 8415
+// Module ID: 8584
+// Function ID: 8585
 // Name: InAppReportsTextElement
-// Dependencies: [19, 17, 21, 5244, 5795, 5762, 2]
+// Dependencies: [19, 17, 21, 5396, 5956, 5923, 2]
 // Exports: default
 
-// Module 8414 (InAppReportsTextElement)
+// Module 8584 (InAppReportsTextElement)
 import react_native from "react-native" /* 17 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import CustomMarkupAll from "CustomMarkup" /* 5795 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import CustomMarkupAll from "CustomMarkup" /* 5956 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

@@ -1,19 +1,19 @@
-// Module ID: 6718
-// Function ID: 6719
+// Module ID: 6881
+// Function ID: 6882
 // Name: MemberVerificationForm
-// Dependencies: [5, 32, 19, 17, 6689, 1071, 21, 5244, 5953, 1113, 6691, 6719, 5279, 504, 6720, 6660, 6721, 7322, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 6852, 1071, 21, 5396, 6114, 1114, 6854, 6882, 5768, 504, 6883, 6823, 6884, 7485, 5937, 2]
 // Exports: default
 
-// Module 6718 (MemberVerificationForm)
+// Module 6881 (MemberVerificationForm)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5279 */;
-import MemberVerificationFormStore2 from "MemberVerificationFormStore" /* 6689 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5768 */;
+import MemberVerificationFormStore2 from "MemberVerificationFormStore" /* 6852 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -72,7 +72,7 @@ export default function MemberVerificationForm(guild) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c4;
@@ -98,7 +98,7 @@ export default function MemberVerificationForm(guild) {
                 if (tmp33) {
                   showIncompleteToast();
                   c6 = 3;
-                  return { value: "JSON", done: "+95" };
+                  return { value: "JSON", done: null };
                 } else {
                   _undefined2(null);
                   _undefined(true);
@@ -171,7 +171,7 @@ export default function MemberVerificationForm(guild) {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp49) {
           body = tmp49;
           if (0 === c4) {

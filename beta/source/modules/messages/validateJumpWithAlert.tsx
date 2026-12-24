@@ -1,17 +1,17 @@
-// Module ID: 11624
-// Function ID: 11625
+// Module ID: 12044
+// Function ID: 12045
 // Name: validateJumpWithAlert
-// Dependencies: [5093, 5176, 5186, 1071, 5669, 1113, 9790, 2]
+// Dependencies: [5248, 5328, 5338, 1071, 5830, 1114, 9982, 2]
 // Exports: default
 
-// Module 11624 (validateJumpWithAlert)
+// Module 12044 (validateJumpWithAlert)
 import Constants from "Constants" /* 1071 */;
-import intl14 from "intl" /* 1113 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import isSpam from "isSpam" /* 9790 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import intl14 from "intl" /* 1114 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
+import isSpam from "isSpam" /* 9982 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
 import size from "module_2" /* 2 */;
 
 const Permissions = Constants.Permissions;
@@ -69,10 +69,10 @@ export default function validateJumpWithAlert(author, onConfirm) {
           const obj7 = { title: intl.string(intl14.t["6vJKFk"]), body: intl2.formatToPlainString(intl14.t.zKNgPF, obj8), confirmText: intl3.string(intl14.t.BddRzS) };
           const show = AlertActionCreatorsDefault.show;
           AlertActionCreatorsDefault;
-          intl = tmp(1113).intl;
-          intl2 = tmp(1113).intl;
+          intl = tmp(1114).intl;
+          intl2 = tmp(1114).intl;
           obj8 = { name: author.author.username };
-          intl3 = tmp(1113).intl;
+          intl3 = tmp(1114).intl;
           show(obj7);
         }
         return false;
@@ -80,11 +80,11 @@ export default function validateJumpWithAlert(author, onConfirm) {
       const obj9 = { title: intl4.string(intl14.t["cZcG+P"]), body: intl5.formatToPlainString(intl14.t["1YTWty"], obj10), confirmText: intl6.string(intl14.t["+TSRGD"]), cancelText: intl7.string(intl14.t["ETE/oC"]), onConfirm };
       const show2 = AlertActionCreatorsDefault.show;
       AlertActionCreatorsDefault;
-      intl4 = tmp(1113).intl;
-      intl5 = tmp(1113).intl;
+      intl4 = tmp(1114).intl;
+      intl5 = tmp(1114).intl;
       obj10 = { name: author.author.username };
-      intl6 = tmp(1113).intl;
-      intl7 = tmp(1113).intl;
+      intl6 = tmp(1114).intl;
+      intl7 = tmp(1114).intl;
       show2(obj9);
     } else {
       return true;

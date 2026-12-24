@@ -1,14 +1,14 @@
-// Module ID: 20089
-// Function ID: 20090
+// Module ID: 20416
+// Function ID: 20417
 // Name: useMorphablePanelGesture
-// Dependencies: [19, 11692, 1500, 1634, 1659, 7024, 11695, 20087, 1712, 20090, 5673, 2]
+// Dependencies: [19, 12112, 1503, 1637, 1662, 7187, 5834, 12115, 20414, 1715, 20417, 2]
 // Exports: default
 
-// Module 20089 (useMorphablePanelGesture)
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11695 */;
+// Module 20416 (useMorphablePanelGesture)
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12115 */;
 import react from "react" /* 19 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11692 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12112 */;
 import size from "module_2" /* 2 */;
 
 let set, set2;
@@ -21,18 +21,18 @@ let metroImportAll;
 let metroImportDefault;
 let tmp;
 let tmp7;
-const _mod1712 = tmp(1712);
-const HapticUtils = tmp(5673);
-const MorphablePanelUtils = tmp(20087);
-const triggerIOSHapticDefault = tmp7(20090);
+const _mod1715 = tmp(1715);
+const HapticUtils = tmp(5834);
+const MorphablePanelUtils = tmp(20414);
+const triggerIOSHapticDefault = tmp7(20417);
 ({ IS_IOS: closure_4, MIN_PAN_GESTURE_MOVE: hasOwnProperty, MorphablePanelModes } = MorphablePanelConstants);
 ({ PANEL_TAP_GESTURE_MAX_DISTANCE: metroImportDefault, PIP_POP_HEIGHT: metroImportAll, POP_RESISTANCE: c9 } = MorphablePanelConstants);
 let closure_10 = { code: "(function useMorphablePanelGestureTsx1(){let[onTapGestureStart]=this.__closure;var _onTapGestureStart;(_onTapGestureStart=onTapGestureStart)===null||_onTapGestureStart===void 0||_onTapGestureStart();})" };
-let closure_11 = { code: "(function useMorphablePanelGestureTsx2(event){let[updateSharedValueIfChanged,wrapperOffset,initialGestureOffset,windowDimensions,safeArea,swipeRequiresPop]=this.__closure;updateSharedValueIfChanged(wrapperOffset,{x:0,y:0});initialGestureOffset.set({absoluteXStart:event.absoluteX,absoluteYStart:event.absoluteY,active:false,cancel:event.absoluteY>windowDimensions.height-safeArea.bottom*2,gestureInBottomSafeArea:event.absoluteY>windowDimensions.height-safeArea.bottom,requiresPop:swipeRequiresPop});})" };
-let closure_12 = { code: "(function useMorphablePanelGestureTsx3(event,manager){let[IS_IOS,initialGestureOffset,State,calculateXYDiff,mode,MorphablePanelModes,MIN_PAN_GESTURE_MOVE,scheduleOnRN,triggerIOSHaptic,updateSharedValueIfChanged,wrapperOffset]=this.__closure;if(IS_IOS&&initialGestureOffset.get().gestureInBottomSafeArea){manager.activate();return;}if(initialGestureOffset.get().cancel){manager.fail();return;}if(event.state!==State.BEGAN||initialGestureOffset.get().active){return;}const{absoluteX:absoluteX,absoluteY:absoluteY,absoluteMovement:absoluteMovement,isNotPullDownGesture:isNotPullDownGesture,yDiff:yDiff}=calculateXYDiff(event,initialGestureOffset);let startGesture=false;if(mode===MorphablePanelModes.PANEL){if(yDiff<0){startGesture=true;}else if(isNotPullDownGesture){manager.fail();}}else if(mode===MorphablePanelModes.PIP&&absoluteMovement>MIN_PAN_GESTURE_MOVE){startGesture=true;scheduleOnRN(triggerIOSHaptic);}if(startGesture){updateSharedValueIfChanged(wrapperOffset,{x:0,y:0,gestureActive:true});initialGestureOffset.set({absoluteXStart:absoluteX,absoluteYStart:absoluteY,active:true,cancel:false,gestureInBottomSafeArea:false,requiresPop:initialGestureOffset.get().requiresPop});manager.activate();}})" };
-let closure_13 = { code: "(function useMorphablePanelGestureTsx4(event){let[mode,MorphablePanelModes,safeArea,initialGestureOffset,POP_RESISTANCE,PIP_POP_HEIGHT,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes,updateSharedValueIfChanged,wrapperOffset]=this.__closure;if(mode!==MorphablePanelModes.PIP){const minYOffset=safeArea.top;let newYOffset=(initialGestureOffset.get().absoluteYStart-event.absoluteY)*-1;if(!initialGestureOffset.get().requiresPop&&newYOffset<=minYOffset){initialGestureOffset.set({...initialGestureOffset.get(),requiresPop:true});}if(initialGestureOffset.get().requiresPop){const distance=Math.max(newYOffset,0);const resistance=distance*POP_RESISTANCE;if(distance<=PIP_POP_HEIGHT){newYOffset=distance-resistance;}else{initialGestureOffset.set({...initialGestureOffset.get(),requiresPop:false});scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.IMPACT_MEDIUM);}}updateSharedValueIfChanged(wrapperOffset,{y:newYOffset,x:0});}else{updateSharedValueIfChanged(wrapperOffset,{x:(initialGestureOffset.get().absoluteXStart-event.absoluteX)*-1,y:(initialGestureOffset.get().absoluteYStart-event.absoluteY)*-1});}})" };
+let closure_11 = { code: "(function useMorphablePanelGestureTsx2(event){let[updateSharedValueIfChanged,wrapperOffset,initialGestureOffset,workletWindowDimensionsHeight,workletSafeAreaBottom,swipeRequiresPop]=this.__closure;updateSharedValueIfChanged(wrapperOffset,{x:0,y:0});initialGestureOffset.set({absoluteXStart:event.absoluteX,absoluteYStart:event.absoluteY,active:false,cancel:event.absoluteY>workletWindowDimensionsHeight-workletSafeAreaBottom*2,gestureInBottomSafeArea:event.absoluteY>workletWindowDimensionsHeight-workletSafeAreaBottom,requiresPop:swipeRequiresPop});})" };
+let closure_12 = { code: "(function useMorphablePanelGestureTsx3(event,manager){let[IS_IOS,initialGestureOffset,workletStateBegan,calculateXYDiff,mode,workletMorphablePanelModesPanel,workletMorphablePanelModesPip,MIN_PAN_GESTURE_MOVE,scheduleOnRN,triggerIOSHaptic,updateSharedValueIfChanged,wrapperOffset]=this.__closure;if(IS_IOS&&initialGestureOffset.get().gestureInBottomSafeArea){manager.activate();return;}if(initialGestureOffset.get().cancel){manager.fail();return;}if(event.state!==workletStateBegan||initialGestureOffset.get().active){return;}const{absoluteX:absoluteX,absoluteY:absoluteY,absoluteMovement:absoluteMovement,isNotPullDownGesture:isNotPullDownGesture,yDiff:yDiff}=calculateXYDiff(event,initialGestureOffset);let startGesture=false;if(mode===workletMorphablePanelModesPanel){if(yDiff<0){startGesture=true;}else if(isNotPullDownGesture){manager.fail();}}else if(mode===workletMorphablePanelModesPip&&absoluteMovement>MIN_PAN_GESTURE_MOVE){startGesture=true;scheduleOnRN(triggerIOSHaptic);}if(startGesture){updateSharedValueIfChanged(wrapperOffset,{x:0,y:0,gestureActive:true});initialGestureOffset.set({absoluteXStart:absoluteX,absoluteYStart:absoluteY,active:true,cancel:false,gestureInBottomSafeArea:false,requiresPop:initialGestureOffset.get().requiresPop});manager.activate();}})" };
+let closure_13 = { code: "(function useMorphablePanelGestureTsx4(event){let[mode,workletMorphablePanelModesPip,workletSafeAreaTop,initialGestureOffset,POP_RESISTANCE,PIP_POP_HEIGHT,scheduleOnRN,triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium,updateSharedValueIfChanged,wrapperOffset]=this.__closure;if(mode!==workletMorphablePanelModesPip){const minYOffset=workletSafeAreaTop;let newYOffset=(initialGestureOffset.get().absoluteYStart-event.absoluteY)*-1;if(!initialGestureOffset.get().requiresPop&&newYOffset<=minYOffset){initialGestureOffset.set({...initialGestureOffset.get(),requiresPop:true});}if(initialGestureOffset.get().requiresPop){const distance=Math.max(newYOffset,0);const resistance=distance*POP_RESISTANCE;if(distance<=PIP_POP_HEIGHT){newYOffset=distance-resistance;}else{initialGestureOffset.set({...initialGestureOffset.get(),requiresPop:false});scheduleOnRN(triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium);}}updateSharedValueIfChanged(wrapperOffset,{y:newYOffset,x:0});}else{updateSharedValueIfChanged(wrapperOffset,{x:(initialGestureOffset.get().absoluteXStart-event.absoluteX)*-1,y:(initialGestureOffset.get().absoluteYStart-event.absoluteY)*-1});}})" };
 let closure_14 = { code: "(function useMorphablePanelGestureTsx5(_e){let[updateSharedValueIfChanged,initialGestureOffset,wrapperOffset]=this.__closure;updateSharedValueIfChanged(initialGestureOffset,{active:false});updateSharedValueIfChanged(wrapperOffset,{gestureActive:false});})" };
-let closure_15 = { code: "(function useMorphablePanelGestureTsx6(event){let[initialGestureOffset,mode,MorphablePanelModes,calculatePIPPositionFromVelocity,windowDimensions,safeArea,disableHorizontalSafeAreas,updateSharedValueIfChanged,wrapperOffset,pipState,onPanMinimizeGestureEnd]=this.__closure;if(initialGestureOffset.get().cancel){return;}const{velocityX:velocityX,velocityY:velocityY,absoluteX:absoluteX,absoluteY:absoluteY}=event;if(mode===MorphablePanelModes.PIP){const{pipX:pipX,pipY:pipY}=calculatePIPPositionFromVelocity({velocityX:velocityX,velocityY:velocityY,absoluteX:absoluteX,absoluteY:absoluteY,windowDimensions:windowDimensions,safeArea:safeArea,disableHorizontalSafeAreas:disableHorizontalSafeAreas});updateSharedValueIfChanged(wrapperOffset,{gestureActive:false});updateSharedValueIfChanged(pipState,{x:pipX,y:pipY});}else if(mode===MorphablePanelModes.PANEL){if(velocityY>0){if(!initialGestureOffset.get().requiresPop){var _onPanMinimizeGesture;updateSharedValueIfChanged(wrapperOffset,{x:0,y:windowDimensions.height});(_onPanMinimizeGesture=onPanMinimizeGestureEnd)===null||_onPanMinimizeGesture===void 0||_onPanMinimizeGesture();return;}}}updateSharedValueIfChanged(wrapperOffset,{x:0,y:0,gestureActive:false});})" };
+let closure_15 = { code: "(function useMorphablePanelGestureTsx6(event){let[initialGestureOffset,mode,workletMorphablePanelModesPip,calculatePIPPositionFromVelocity,windowDimensions,safeArea,disableHorizontalSafeAreas,updateSharedValueIfChanged,wrapperOffset,pipState,workletMorphablePanelModesPanel,onPanMinimizeGestureEnd]=this.__closure;if(initialGestureOffset.get().cancel){return;}const{velocityX:velocityX,velocityY:velocityY,absoluteX:absoluteX,absoluteY:absoluteY}=event;if(mode===workletMorphablePanelModesPip){const{pipX:pipX,pipY:pipY}=calculatePIPPositionFromVelocity({velocityX:velocityX,velocityY:velocityY,absoluteX:absoluteX,absoluteY:absoluteY,windowDimensions:windowDimensions,safeArea:safeArea,disableHorizontalSafeAreas:disableHorizontalSafeAreas});updateSharedValueIfChanged(wrapperOffset,{gestureActive:false});updateSharedValueIfChanged(pipState,{x:pipX,y:pipY});}else if(mode===workletMorphablePanelModesPanel){if(velocityY>0){if(!initialGestureOffset.get().requiresPop){var _onPanMinimizeGesture;updateSharedValueIfChanged(wrapperOffset,{x:0,y:windowDimensions.height});(_onPanMinimizeGesture=onPanMinimizeGestureEnd)===null||_onPanMinimizeGesture===void 0||_onPanMinimizeGesture();return;}}}updateSharedValueIfChanged(wrapperOffset,{x:0,y:0,gestureActive:false});})" };
 let closure_16 = { code: "(function useMorphablePanelGestureTsx7(){let[updateSharedValueIfChanged,initialGestureOffset]=this.__closure;updateSharedValueIfChanged(initialGestureOffset,{active:false,cancel:false});})" };
 let result = size.fileFinishedImporting("modules/panels/morphable/native/useMorphablePanelGesture.tsx");
 
@@ -56,19 +56,26 @@ export default function useMorphablePanelGesture(mode) {
   }
   let tmp = onPanMinimizeGestureEnd(onTapGestureStart[2])();
   let closure_8 = tmp;
-  let tmp2 = onPanMinimizeGestureEnd(onTapGestureStart[3])();
-  let closure_9 = tmp2;
+  const rect = onPanMinimizeGestureEnd(onTapGestureStart[3])();
   let obj = mode(onTapGestureStart[4]);
   const sharedValue = obj.useSharedValue({ absoluteXStart: 0, absoluteYStart: 0, active: false, gestureInBottomSafeArea: false, cancel: false, requiresPop: false });
-  let items = [sharedValue, mode, flag2, onPanMinimizeGestureEnd, onTapGestureStart, flag, tmp2, tmp, pipState, wrapperOffset, flag3];
+  const height = tmp.height;
+  const bottom = rect.bottom;
+  const BEGAN = mode(onTapGestureStart[5]).State.BEGAN;
+  const PANEL = wrapperOffset.PANEL;
+  const PIP = wrapperOffset.PIP;
+  const top = rect.top;
+  const IMPACT_MEDIUM = mode(onTapGestureStart[6]).HapticFeedbackTypes.IMPACT_MEDIUM;
+  let items = [sharedValue, mode, flag2, onPanMinimizeGestureEnd, onTapGestureStart, flag, rect, tmp, pipState, wrapperOffset, flag3, height, bottom, BEGAN, PANEL, PIP, top, IMPACT_MEDIUM];
   return flag.useMemo(() => {
+    let tmp10;
+    let tmp11;
     let tmp12;
     let tmp13;
     let tmp14;
     let tmp15;
     let tmp16;
-    let tmp17;
-    let tmp18;
+    let tmp21;
     let tmp22;
     let tmp23;
     let tmp24;
@@ -111,9 +118,10 @@ export default function useMorphablePanelGesture(mode) {
     let tmp62;
     let tmp63;
     let tmp64;
-    let tmp66;
+    let tmp65;
     let tmp67;
     let tmp68;
+    let tmp69;
     let tmp = require;
     const tmp2 = dependencyMap;
     const Gesture = LegacyBaseButton.Gesture;
@@ -141,41 +149,40 @@ export default function useMorphablePanelGesture(mode) {
     const maxPointersResult = manualActivationResult.maxPointers(1);
     let result = maxPointersResult.shouldCancelWhenOutside(false);
     const items2 = [closure_11, , , , , , ];
-    let tmp7 = importDefault;
+    const tmp7 = importDefault;
     const onBegin = result.onBegin;
     items2[1] = updateSharedValueIfChangedDefault;
     const tmp8 = wrapperOffset;
     items2[2] = wrapperOffset;
     const tmp9 = sharedValue;
     items2[3] = sharedValue;
-    items2[4] = metroImportAll;
-    const tmp11 = closure_9;
-    items2[5] = closure_9;
+    items2[4] = height;
+    items2[5] = bottom;
     items2[6] = flag2;
-    [tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18] = items2;
+    [tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16] = items2;
     function useMorphablePanelGestureTsx2(absoluteX) {
       _undefined(c1, { x: 0, y: 0 });
-      const obj = { absoluteXStart: absoluteX.absoluteX, absoluteYStart: absoluteX.absoluteY, active: false, cancel: absoluteX.absoluteY > _undefined3.height - 2 * _undefined4.bottom, gestureInBottomSafeArea: absoluteX.absoluteY > _undefined3.height - _undefined4.bottom, requiresPop };
+      const obj = { absoluteXStart: absoluteX.absoluteX, absoluteYStart: absoluteX.absoluteY, active: false, cancel: absoluteX.absoluteY > c3 - 2 * c4, gestureInBottomSafeArea: absoluteX.absoluteY > c3 - c4, requiresPop };
       const result = _undefined2.set(obj);
     }
-    const items3 = [tmp13, tmp14, tmp15, tmp16, tmp17, tmp18];
+    const items3 = [tmp11, tmp12, tmp13, tmp14, tmp15, tmp16];
     useMorphablePanelGestureTsx2.__closure = items3;
-    useMorphablePanelGestureTsx2.__workletHash = 17191883845;
-    useMorphablePanelGestureTsx2.__initData = tmp12;
-    const tmp10 = metroImportAll;
-    const items4 = [closure_12, React3, tmp9, , , , , , , , , ];
+    useMorphablePanelGestureTsx2.__workletHash = 14379709923637;
+    useMorphablePanelGestureTsx2.__initData = tmp10;
+    const items4 = [closure_12, React3, tmp9, BEGAN, , , , , , , , , ];
     const onTouchesMove = onBegin(useMorphablePanelGestureTsx2).onTouchesMove;
     onBegin(useMorphablePanelGestureTsx2);
-    items4[3] = LegacyBaseButton.State;
     items4[4] = MorphablePanelUtils.calculateXYDiff;
+    const tmp18 = mode;
     items4[5] = mode;
-    items4[6] = MorphablePanelModes;
-    items4[7] = hasOwnProperty;
-    items4[8] = _mod1712.scheduleOnRN;
-    items4[9] = triggerIOSHapticDefault;
-    items4[10] = updateSharedValueIfChangedDefault;
-    items4[11] = tmp8;
-    [tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33] = items4;
+    items4[6] = PANEL;
+    items4[7] = PIP;
+    items4[8] = hasOwnProperty;
+    items4[9] = _mod1715.scheduleOnRN;
+    items4[10] = triggerIOSHapticDefault;
+    items4[11] = updateSharedValueIfChangedDefault;
+    items4[12] = tmp8;
+    [tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33] = items4;
     function useMorphablePanelGestureTsx3(state, activate) {
       let absoluteX;
       let absoluteY;
@@ -187,11 +194,11 @@ export default function useMorphablePanelGesture(mode) {
       }
       if (_undefined.get().cancel) {
         activate.fail();
-      } else if (state.state === _undefined2.BEGAN) {
+      } else if (state.state === c2) {
         if (!_undefined.get().active) {
-          ({ absoluteX, absoluteY } = _undefined3(state, _undefined));
-          _undefined3(state, _undefined);
-          if (c4 === _undefined4.PANEL) {
+          ({ absoluteX, absoluteY } = _undefined2(state, _undefined));
+          _undefined2(state, _undefined);
+          if (c4 === c5) {
             flag = true;
             if (tmp9 >= 0) {
               flag = false;
@@ -202,14 +209,14 @@ export default function useMorphablePanelGesture(mode) {
             }
           } else {
             flag = false;
-            const tmp12 = tmp10 === tmp11.PIP && tmp7 > c6;
-            if (tmp12) {
-              _undefined5(c8);
+            const tmp13 = tmp10 === c6 && tmp7 > c7;
+            if (tmp13) {
+              _undefined3(c9);
               flag = true;
             }
           }
           if (flag) {
-            _undefined6(c10, { x: 0, y: 0, gestureActive: true });
+            _undefined4(c11, { x: 0, y: 0, gestureActive: true });
             const obj2 = { absoluteXStart: absoluteX, absoluteYStart: absoluteY, active: true, cancel: false, gestureInBottomSafeArea: false, requiresPop: _undefined.get().requiresPop };
             set = _undefined.set;
             const result = set(obj2);
@@ -218,55 +225,54 @@ export default function useMorphablePanelGesture(mode) {
         }
       }
     }
-    const items5 = [tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33];
+    const items5 = [tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33];
     useMorphablePanelGestureTsx3.__closure = items5;
-    useMorphablePanelGestureTsx3.__workletHash = 362604412627;
-    useMorphablePanelGestureTsx3.__initData = tmp22;
-    const items6 = [closure_13, tmp20, tmp21, tmp11, tmp9, React4, metroImportAll, , , , , ];
+    useMorphablePanelGestureTsx3.__workletHash = 10047646379909;
+    useMorphablePanelGestureTsx3.__initData = tmp21;
+    const items6 = [closure_13, tmp18, tmp20, top, tmp9, React4, metroImportAll, , , , , ];
     const onChange = onTouchesMove(useMorphablePanelGestureTsx3).onChange;
     onTouchesMove(useMorphablePanelGestureTsx3);
-    items6[7] = _mod1712.scheduleOnRN;
+    items6[7] = _mod1715.scheduleOnRN;
     items6[8] = HapticUtils.triggerHapticFeedback;
-    items6[9] = HapticUtils.HapticFeedbackTypes;
+    items6[9] = IMPACT_MEDIUM;
     items6[10] = updateSharedValueIfChangedDefault;
     items6[11] = tmp8;
     [tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46] = items6;
     function useMorphablePanelGestureTsx4(absoluteY) {
-      if (c0 !== _undefined.PIP) {
-        const top = _undefined2.top;
-        const result = -1 * (_undefined3.get().absoluteYStart - absoluteY.absoluteY);
-        const tmp7 = !_undefined3.get().requiresPop && result <= top;
-        if (tmp7) {
+      if (c0 !== c1) {
+        const result = -1 * (_undefined.get().absoluteYStart - absoluteY.absoluteY);
+        const tmp6 = !_undefined.get().requiresPop && result <= c2;
+        if (tmp6) {
           const obj = { requiresPop: true };
-          set = _undefined3.set;
+          set = _undefined.set;
           const merged = Object.assign(obj2.get());
           const result1 = set(obj);
         }
         let diff = result;
-        if (_undefined3.get().requiresPop) {
+        if (_undefined.get().requiresPop) {
           const _Math = Math;
           const bound = Math.max(result, 0);
           if (bound <= c5) {
             diff = bound - bound * c4;
           } else {
             const obj3 = { requiresPop: false };
-            set2 = _undefined3.set;
+            set2 = _undefined.set;
             const merged1 = Object.assign(obj2.get());
             set2(obj3);
-            _undefined4(c7, _undefined5.IMPACT_MEDIUM);
+            _undefined2(c7, c8);
             diff = result;
           }
         }
         const point = { y: diff, x: 0 };
-        _undefined6(c10, point);
+        _undefined3(c10, point);
       } else {
-        const point1 = { x: -1 * (_undefined3.get().absoluteXStart - absoluteY.absoluteX), y: -1 * (_undefined3.get().absoluteYStart - absoluteY.absoluteY) };
-        _undefined6(c10, point1);
+        const point1 = { x: -1 * (_undefined.get().absoluteXStart - absoluteY.absoluteX), y: -1 * (_undefined.get().absoluteYStart - absoluteY.absoluteY) };
+        _undefined3(c10, point1);
       }
     }
     const items7 = [tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46];
     useMorphablePanelGestureTsx4.__closure = items7;
-    useMorphablePanelGestureTsx4.__workletHash = 6798218307000;
+    useMorphablePanelGestureTsx4.__workletHash = 8542245838228;
     useMorphablePanelGestureTsx4.__initData = tmp35;
     const items8 = [closure_14, , , ];
     const onTouchesCancelled = onChange(useMorphablePanelGestureTsx4).onTouchesCancelled;
@@ -283,17 +289,18 @@ export default function useMorphablePanelGesture(mode) {
     useMorphablePanelGestureTsx5.__closure = items9;
     useMorphablePanelGestureTsx5.__workletHash = 1347432191838;
     useMorphablePanelGestureTsx5.__initData = tmp48;
-    const items10 = [closure_15, tmp9, tmp20, tmp21, , , , , , , , ];
+    const items10 = [closure_15, tmp9, tmp18, tmp20, , , , , , , , , ];
     const onEnd = onTouchesCancelled(useMorphablePanelGestureTsx5).onEnd;
     onTouchesCancelled(useMorphablePanelGestureTsx5);
     items10[4] = MorphablePanelUtils.calculatePIPPositionFromVelocity;
-    items10[5] = tmp10;
-    items10[6] = tmp11;
+    items10[5] = metroImportAll;
+    items10[6] = rect;
     items10[7] = flag3;
     items10[8] = updateSharedValueIfChangedDefault;
     items10[9] = tmp8;
     items10[10] = pipState;
-    items10[11] = onPanMinimizeGestureEnd;
+    items10[11] = PANEL;
+    items10[12] = onPanMinimizeGestureEnd;
     let c2;
     let c3;
     let c4;
@@ -303,37 +310,38 @@ export default function useMorphablePanelGesture(mode) {
     let c8;
     let c9;
     let c10;
-    [tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62, tmp63, tmp64] = items10;
+    let c11;
+    [tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62, tmp63, tmp64, tmp65] = items10;
     function useMorphablePanelGestureTsx6(velocityY) {
       let pipX;
       let pipY;
       const obj = _undefined;
       if (!_undefined.get().cancel) {
         velocityY = velocityY.velocityY;
-        if (c1 === _undefined2.PIP) {
+        if (c1 === c2) {
           const obj2 = { velocityX: tmp2, velocityY, absoluteX: tmp3, absoluteY: tmp4, windowDimensions, safeArea, disableHorizontalSafeAreas };
-          ({ pipX, pipY } = _undefined3(obj2));
-          _undefined3(obj2);
-          _undefined4(c8, { gestureActive: false });
+          ({ pipX, pipY } = _undefined2(obj2));
+          _undefined2(obj2);
+          _undefined3(c8, { gestureActive: false });
           const point = { x: pipX, y: pipY };
-          _undefined4(c9, point);
-        } else if (tmp5 === tmp6.PANEL) {
+          _undefined3(c9, point);
+        } else if (tmp5 === c10) {
           if (velocityY > 0) {
             if (!obj.get().requiresPop) {
               const point1 = { x: 0, y: windowDimensions.height };
-              _undefined4(c8, point1);
-              if (_undefined5 != null) {
-                _undefined5();
+              _undefined3(c8, point1);
+              if (_undefined4 != null) {
+                _undefined4();
               }
             }
           }
         }
-        _undefined4(c8, { x: 0, y: 0, gestureActive: false });
+        _undefined3(c8, { x: 0, y: 0, gestureActive: false });
       }
     }
-    const items11 = [tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62, tmp63, tmp64];
+    const items11 = [tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62, tmp63, tmp64, tmp65];
     useMorphablePanelGestureTsx6.__closure = items11;
-    useMorphablePanelGestureTsx6.__workletHash = 3887269879503;
+    useMorphablePanelGestureTsx6.__workletHash = 3978187683608;
     useMorphablePanelGestureTsx6.__initData = tmp53;
     const items12 = [closure_16, , ];
     const onFinalize = onEnd(useMorphablePanelGestureTsx6).onFinalize;
@@ -342,14 +350,14 @@ export default function useMorphablePanelGesture(mode) {
     items12[2] = tmp9;
     let c0;
     let c1;
-    [tmp66, tmp67, tmp68] = items12;
+    [tmp67, tmp68, tmp69] = items12;
     function useMorphablePanelGestureTsx7() {
       _undefined(c1, { active: false, cancel: false });
     }
-    const items13 = [tmp67, tmp68];
+    const items13 = [tmp68, tmp69];
     useMorphablePanelGestureTsx7.__closure = items13;
     useMorphablePanelGestureTsx7.__workletHash = 4993346673509;
-    useMorphablePanelGestureTsx7.__initData = tmp66;
+    useMorphablePanelGestureTsx7.__initData = tmp67;
     return Race(onStartResult, onFinalize(useMorphablePanelGestureTsx7));
   }, items);
 };

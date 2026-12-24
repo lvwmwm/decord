@@ -1,16 +1,16 @@
-// Module ID: 10477
-// Function ID: 10478
-// Dependencies: [10476, 2]
+// Module ID: 10671
+// Function ID: 10672
+// Dependencies: [10670, 2]
 // Exports: splitGraphemes
 
-// Module 10477
-import _modDef10476 from "module_10476" /* 10476 */;
+// Module 10671
+import _modDef10670 from "module_10670" /* 10670 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/native/StringUtils.tsx");
 
 export function splitGraphemes(memo) {
-  const obj = _modDef10476();
+  const obj = _modDef10670();
   const items = [];
   let match = obj.exec(memo);
   let num = 0;

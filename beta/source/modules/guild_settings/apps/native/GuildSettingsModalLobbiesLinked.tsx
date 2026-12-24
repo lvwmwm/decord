@@ -1,14 +1,14 @@
-// Module ID: 20766
-// Function ID: 20767
+// Module ID: 21060
+// Function ID: 21061
 // Name: GuildSettingsModalLobbiesLinked
-// Dependencies: [19, 5186, 1389, 1071, 21, 1506, 7673, 6948, 6857, 5858, 6755, 5753, 575, 20594, 12, 8253, 5761, 7410, 2]
+// Dependencies: [19, 5338, 1392, 1071, 21, 1509, 7838, 7111, 7020, 6020, 1114, 6918, 5914, 575, 20885, 12, 8418, 5922, 7573, 2]
 // Exports: default
 
-// Module 20766 (GuildSettingsModalLobbiesLinked)
+// Module 21060 (GuildSettingsModalLobbiesLinked)
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import UserStore from "UserStore" /* 1389 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -22,16 +22,18 @@ function SyncingToGamesItem(channels) {
   let closure_2;
   channels = channels.channels;
   const isOnlySection = channels.isOnlySection;
+  dependencyMap = undefined;
   const applicationId = channels.applicationId;
-  let obj = channels(1506);
+  const tmp2 = dependencyMap;
+  let obj = channels(1509);
   dependencyMap = obj.useNavigation();
-  let obj2 = channels(7673);
+  let obj2 = channels(7838);
   const getOrFetchApplication = obj2.useGetOrFetchApplication(applicationId);
   let tmp5Result = null;
   const tmp = channels;
   if (0 !== channels.length) {
     let name;
-    const TableRowGroup = tmp(6948).TableRowGroup;
+    const TableRowGroup = tmp(7111).TableRowGroup;
     const tmp5 = closure_6;
     if (getOrFetchApplication != null) {
       name = getOrFetchApplication.name;
@@ -39,15 +41,22 @@ function SyncingToGamesItem(channels) {
     let obj3 = {
       title: name,
       hasIcons: true,
-      children: channels.map((id) => {
+      children: channels.map((linkedLobby) => {
           let Icon;
+          let formatToPlainStringResult;
           let obj2;
-          let obj3;
           let obj4;
-          const channel = id;
+          let tmp3Result;
+          const channel = linkedLobby;
+          linkedLobby = linkedLobby.linkedLobby;
+          let lobby_name;
+          if (linkedLobby != null) {
+            lobby_name = linkedLobby.lobby_name;
+          }
           let obj = {
-            label: obj2.computeChannelName(id, UserStore, RelationshipStore),
-            icon: closure_1_6(Icon, obj3),
+            label: obj2.computeChannelName(linkedLobby, UserStore, RelationshipStore),
+            subLabel: formatToPlainStringResult,
+            icon: tmp2(Icon, obj4),
             arrow: true,
             onPress() {
               let num;
@@ -65,11 +74,17 @@ function SyncingToGamesItem(channels) {
             }
           };
           const TableRow = channels(navigation[8]).TableRow;
+          formatToPlainStringResult = undefined;
           obj2 = channels(navigation[9]);
-          obj3 = { IconComponent: obj4.getChannelIconComponent(id) };
-          Icon = channels(navigation[8]).TableRow.Icon;
-          obj4 = channels(navigation[10]);
-          return closure_1_6(TableRow, obj, id.id);
+          if (null != lobby_name) {
+            const intl = tmp3(tmp4[10]).intl;
+            const obj3 = { chatName: lobby_name };
+            formatToPlainStringResult = intl.formatToPlainString(tmp3(tmp4[10]).t.I73pIg, obj3);
+          }
+          obj4 = { IconComponent: tmp3Result.getChannelIconComponent(linkedLobby) };
+          Icon = tmp3(tmp4[8]).TableRow.Icon;
+          tmp3Result = channels(navigation[11]);
+          return closure_1_6(TableRow, obj, linkedLobby.id);
         })
     };
     tmp5Result = tmp5(TableRowGroup, obj3);
@@ -109,7 +124,7 @@ export default function GuildSettingsModalLobbiesLinked(arg0) {
   const obj4 = { children: items1 };
   const obj5 = { contentContainerStyle: items, children: closure_6(Stack, obj7) };
   const obj6 = { paddingTop: keys(575).space.PX_16 };
-  const Form = require("module_8253").Form;
+  const Form = require("module_8418").Form;
   items = [obj6, contentContainerStyle];
   obj7 = {
     style: { paddingHorizontal: token },

@@ -1,14 +1,19 @@
 // Module ID: 1602
 // Function ID: 1603
 // Name: react
-// Dependencies: [19, 1574]
-// Exports: useStateForPath
+// Dependencies: [19, 1535]
+// Exports: useNavigationContainerRef
 
 // Module 1602 (react)
-import react2 from "react" /* 1574 */;
+import NOT_INITIALIZED_ERROR from "NOT_INITIALIZED_ERROR" /* 1535 */;
 import react from "react" /* 19 */;
 
 
-export function useStateForPath() {
-  return react.useContext(react2.NavigationFocusedRouteStateContext);
+export function useNavigationContainerRef() {
+  const ref = react.useRef(null);
+  if (null == ref.current) {
+    const obj = NOT_INITIALIZED_ERROR;
+    ref.current = obj.createNavigationContainerRef();
+  }
+  return ref.current;
 }

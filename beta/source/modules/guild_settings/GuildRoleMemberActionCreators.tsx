@@ -1,16 +1,16 @@
-// Module ID: 7632
-// Function ID: 7633
+// Module ID: 7795
+// Function ID: 7796
 // Name: GuildRoleMemberActionCreators
-// Dependencies: [5, 7631, 1071, 572, 1287, 1457, 6635, 2]
+// Dependencies: [5, 7794, 1071, 572, 1289, 1460, 6798, 2]
 // Exports: fetchMemberCounts, requestMembersForRole
 
-// Module 7632 (GuildRoleMemberActionCreators)
+// Module 7795 (GuildRoleMemberActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import LRUCacheDefault from "LRUCache" /* 1457 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
+import LRUCacheDefault from "LRUCache" /* 1460 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6798 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7631 */;
+import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7794 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,7 +31,7 @@ let obj = function _fetchMemberCountsFromBackend() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -81,7 +81,7 @@ let obj = function _fetchMemberCountsFromBackend() {
               c4 = 0;
             }
             c6 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp19) {
           closure_3 = tmp19;
@@ -113,7 +113,7 @@ obj = function _fetchMemberCounts() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -144,7 +144,7 @@ obj = function _fetchMemberCounts() {
           return obj;
         }
         c1 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp6) {
         c1 = 3;
         throw tmp6;

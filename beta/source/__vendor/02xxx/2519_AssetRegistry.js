@@ -1,0 +1,10 @@
+// Module ID: 2519
+// Function ID: 2520
+// Name: AssetRegistry
+// Dependencies: [1120]
+
+// Module 2519 (AssetRegistry)
+import AssetRegistry from "AssetRegistry" /* 1120 */;
+
+
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy92aXJ0dWFsX2N1cnJlbmN5L21lc3NhZ2Vz", scales: [1], hash: "1e498791f14c630692b2a9b58122287e", name: "ko.messages.1e498791f14c630692b2a9b58122287e.compiled.messages", type: "jsona" });

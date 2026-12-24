@@ -1,12 +1,12 @@
-// Module ID: 7990
-// Function ID: 7991
+// Module ID: 8162
+// Function ID: 8163
 // Name: InviteRecord
-// Dependencies: [1409, 1408, 2175, 2]
+// Dependencies: [1412, 1411, 2178, 2]
 
-// Module 7990 (InviteRecord)
-import _modDef2175 from "module_2175" /* 2175 */;
-import Record from "Record" /* 1409 */;
-import UserRecord from "UserRecord" /* 1408 */;
+// Module 8162 (InviteRecord)
+import _modDef2178 from "module_2178" /* 2178 */;
+import Record from "Record" /* 1412 */;
+import UserRecord from "UserRecord" /* 1411 */;
 import size from "module_2" /* 2 */;
 
 let created_at;
@@ -57,14 +57,14 @@ class InviteRecord extends Record {
     ({ max_uses: obj.maxUses, max_age: obj.maxAge } = created_at);
     created_at = created_at.created_at;
     ({ target_type: obj.targetType, target_user: obj.targetUser, target_application: obj.targetApplication } = created_at);
-    tmp3 = _modDef2175;
+    tmp3 = _modDef2178;
     return new InviteRecord(obj);
   }
   isExpired() {
     const maxAge = this.maxAge;
     if (maxAge > 0) {
       const _Date = Date;
-      const obj = _modDef2175(tmp.createdAt);
+      const obj = _modDef2178(tmp.createdAt);
       const addResult = obj.add(maxAge, "seconds");
       if (addResult.isBefore(Date.now())) {
         return true;
@@ -76,7 +76,7 @@ class InviteRecord extends Record {
     const self = this;
     let num = Infinity;
     if (this.maxAge > 0) {
-      const obj = _modDef2175(self.createdAt);
+      const obj = _modDef2178(self.createdAt);
       const addResult = obj.add(self.maxAge, "seconds");
       num = addResult.toDate();
     }

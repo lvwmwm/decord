@@ -1,18 +1,18 @@
-// Module ID: 9554
-// Function ID: 9555
+// Module ID: 9745
+// Function ID: 9746
 // Name: useTargetedOfferPromotion
-// Dependencies: [1071, 8772, 7758, 8781, 8773, 2]
+// Dependencies: [1071, 8958, 7923, 8967, 8959, 2]
 // Exports: useEligibleCollectiblesTargetedOfferPromotion, useIsFiatExclusiveTargetedOfferPromotion, useTargetedOfferPromotionForCollectiblesProduct
 
-// Module 9554 (useTargetedOfferPromotion)
+// Module 9745 (useTargetedOfferPromotion)
 import Constants from "Constants" /* 1071 */;
-import StorefrontTypes from "StorefrontTypes" /* 7758 */;
-import usePromotionForApplicationDefault from "usePromotionForApplication" /* 8772 */;
-import CollectiblesPricingPromotionUtils from "CollectiblesPricingPromotionUtils" /* 8773 */;
+import StorefrontTypes from "StorefrontTypes" /* 7923 */;
+import usePromotionForApplicationDefault from "usePromotionForApplication" /* 8958 */;
+import CollectiblesPricingPromotionUtils from "CollectiblesPricingPromotionUtils" /* 8959 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
-const CollectiblesTargetedOfferPromotionUtils = tmp4(8781);
+const CollectiblesTargetedOfferPromotionUtils = tmp4(8967);
 let closure_3 = Constants.COLLECTIBLES_APPLICATION_ID;
 const result = size.fileFinishedImporting("modules/collectibles/hooks/useTargetedOfferPromotion.tsx");
 
@@ -32,7 +32,7 @@ export function useEligibleCollectiblesTargetedOfferPromotion() {
   }
   return tmp5;
 }
-export function useTargetedOfferPromotionForCollectiblesProduct(isFirstParty) {
+export function useTargetedOfferPromotionForCollectiblesProduct(skuId) {
   const tmp2 = usePromotionForApplicationDefault(closure_3);
   let rewardStatus;
   if (tmp2 != null) {
@@ -47,9 +47,9 @@ export function useTargetedOfferPromotionForCollectiblesProduct(isFirstParty) {
     }
   }
   const tmp4Result3 = CollectiblesPricingPromotionUtils;
-  const collectiblesPricingPromotionForProduct = tmp4Result3.useCollectiblesPricingPromotionForProduct(isFirstParty);
+  const collectiblesPricingPromotionForProduct = tmp4Result3.useCollectiblesPricingPromotionForProduct(skuId);
   const tmp4Result4 = CollectiblesTargetedOfferPromotionUtils;
-  return tmp4Result4.getTargetedOfferPromotionForCollectiblesProduct(isFirstParty, tmp5, collectiblesPricingPromotionForProduct);
+  return tmp4Result4.getTargetedOfferPromotionForCollectiblesProduct(skuId, tmp5, collectiblesPricingPromotionForProduct);
 }
 export function useIsFiatExclusiveTargetedOfferPromotion(product) {
   const tmp2 = usePromotionForApplicationDefault(closure_3);

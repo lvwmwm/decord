@@ -1,22 +1,22 @@
-// Module ID: 14786
-// Function ID: 14787
+// Module ID: 15177
+// Function ID: 15178
 // Name: MediaViewerThumbnails
-// Dependencies: [32, 19, 17, 8947, 21, 14787, 5753, 575, 1659, 5748, 1381, 5244, 1113, 5958, 8921, 7443, 2]
+// Dependencies: [32, 19, 17, 9133, 21, 15178, 5914, 575, 1662, 5909, 1383, 5396, 1114, 6119, 9107, 7606, 2]
 // Exports: default
 
-// Module 14786 (MediaViewerThumbnails)
-import intl3 from "intl" /* 1113 */;
-import _modDef1659 from "module_1659" /* 1659 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5748 */;
-import useToken from "useToken" /* 5753 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 14787 */;
+// Module 15177 (MediaViewerThumbnails)
+import intl3 from "intl" /* 1114 */;
+import _modDef1662 from "module_1662" /* 1662 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5909 */;
+import useToken from "useToken" /* 5914 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import useMediaItemSpoilerState from "useMediaItemSpoilerState" /* 15178 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import Constants from "Constants" /* 8947 */;
+import Constants from "Constants" /* 9133 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let THUMBNAIL_HEIGHT;
@@ -27,7 +27,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const PlatformUtils = tmp(1381);
+const PlatformUtils = tmp(1383);
 function ObscuredView(source) {
   let items;
   let obj3;
@@ -45,7 +45,7 @@ function ObscuredView(source) {
     if (source.spoiler) {
       const obj2 = { style: items, children: metroImportAll(tmp7Result, obj3) };
       items = [metroRequire.absoluteFill, tmp5];
-      const View = tmp7(1659).View;
+      const View = tmp7(1662).View;
       let str = "light";
       tmp7Result = VisualEffectViewDefault;
       const tmp11 = metroRequire;
@@ -67,6 +67,7 @@ function ObscuredView(source) {
 let obj = { containerPortrait: { height: 60 }, thumbnailButtonPortrait: { overflow: "hidden", marginHorizontal: THUMBNAIL_MARGIN, borderRadius: 2 }, thumbnailImagePortrait: { height: THUMBNAIL_HEIGHT, width: "100%" } };
 let closure_11 = createStyles.createStyles(obj);
 let closure_12 = react.memo(function MediaThumbnail(source) {
+  let firstIndex;
   let intl;
   let intl2;
   let items2;
@@ -79,7 +80,7 @@ let closure_12 = react.memo(function MediaThumbnail(source) {
   source = source.source;
   const index = source.index;
   const onSelect = source.onSelect;
-  ({ numSources, selectedIndex, useThumbnailStyle } = source);
+  ({ numSources, selectedIndex, firstIndex, useThumbnailStyle } = source);
   const tmp = closure_11();
   let first = source;
   if (Array.isArray(source)) {
@@ -99,11 +100,11 @@ let closure_12 = react.memo(function MediaThumbnail(source) {
   const obj = { style: items2, children: React4(hasOwnProperty, obj2) };
   items2 = [tmp.thumbnailButtonPortrait, thumbnailStyle];
   obj2 = { needsOffscreenAlphaCompositing: true, renderToHardwareTextureAndroid: true, accessibilityRole: "imagebutton", accessibilityLabel: intl.string(intl3.t.lS0xTe), accessibilityHint: intl2.formatToPlainString(intl3.t["9FoDB/"], obj3), accessibilityState: { selected: selectedIndex === index }, onPress: callback, children: items3 };
-  const View = _modDef1659.View;
+  const View = _modDef1662.View;
   intl = intl3.intl;
   intl2 = intl3.intl;
   items3 = [, ];
-  obj3 = { index: index + 1, total: numSources };
+  obj3 = { index: index - firstIndex + 1, total: numSources };
   const obj4 = { style: tmp.thumbnailImagePortrait, source: memo, enableAnimation: false };
   items3[0] = metroImportAll(FastImageDefault, obj4);
   items3[1] = metroImportAll(ObscuredView, { source: first, index });
@@ -120,73 +121,81 @@ export default function MediaViewerThumbnails(syncer) {
   let screenWidth;
   let scrollEnabled;
   let tmp10;
-  let tmp9;
+  let tmp11;
+  let useThumbnailsProps;
   syncer = syncer.syncer;
-  const sources = syncer.sources;
-  ({ onEndReached, onEndReachedThreshold } = syncer);
+  let selectedIndex;
+  let start;
+  let count;
+  const getSource = syncer.getSource;
+  ({ useThumbnailsProps, onEndReached, onEndReachedThreshold } = syncer);
   const tmp = closure_11();
-  const thumbnailsProps = syncer.useThumbnailsProps();
+  let obj = syncer(selectedIndex[14]);
+  const tmp3 = selectedIndex;
+  selectedIndex = start(obj.useSelectedMediaSource(syncer), 1)[0];
+  let obj2 = count;
+  let items = [syncer, selectedIndex];
+  const memo = count.useMemo(() => syncer.getThumbnailRange(first), items);
+  start = memo.start;
+  count = memo.count;
+  const thumbnailsProps = useThumbnailsProps(memo);
   const headerBufferSize = thumbnailsProps.headerBufferSize;
   const bufferStyle = thumbnailsProps.bufferStyle;
   const footerBufferSize = thumbnailsProps.footerBufferSize;
   const onSelect = thumbnailsProps.onSelect;
   const useThumbnailStyle = thumbnailsProps.useThumbnailStyle;
-  let obj = onSelect;
-  let items = [sources.length];
+  const items1 = [count];
   ({ ref, scrollEnabled, onScroll, screenWidth } = thumbnailsProps);
-  const memo = onSelect.useMemo(() => {
-    const obj = { length: sources.length };
-    return Array.from(obj, (arg0, arg1) => arg1 * closure_1_7);
-  }, items);
-  let obj2 = sources(bufferStyle[14]);
-  const selectedIndex = footerBufferSize(obj2.useSelectedMediaSource(syncer), 1)[0];
-  const items1 = [sources, selectedIndex, onSelect, useThumbnailStyle];
-  const items2 = [sources.length];
-  const callback = onSelect.useCallback((arg0, index) => {
-    const obj = { index, source: sources[index], numSources: sources.length, selectedIndex, onSelect, useThumbnailStyle };
-    return metroImportAll(closure_12, obj);
+  const memo1 = count.useMemo(() => {
+    const obj = { length: count };
+    return Array.from(obj, (arg0, arg1) => arg1 * footerBufferSize);
   }, items1);
-  const memo1 = onSelect.useMemo(() => {
-    const items = [sources.length];
-    return items;
+  const items2 = [getSource, start, count, selectedIndex, onSelect, useThumbnailStyle];
+  const items3 = [count];
+  const callback = count.useCallback((arg0, arg1) => {
+    const obj = { index: start + arg1, firstIndex: start, source: getSource(start + arg1), numSources: count, selectedIndex, onSelect, useThumbnailStyle };
+    return metroImportAll(closure_12, obj);
   }, items2);
-  const items3 = [closure_13, scrollEnabled];
+  const memo2 = count.useMemo(() => {
+    const items = [count];
+    return items;
+  }, items3);
+  const items4 = [closure_13, scrollEnabled];
   let c0;
-  [tmp9, tmp10] = items3;
-  const obj3 = sources(bufferStyle[8]);
-  const tmp4 = sources;
-  const tmp5 = bufferStyle;
+  [tmp10, tmp11] = items4;
+  const obj3 = syncer(selectedIndex[8]);
+  const tmp2 = syncer;
   class MediaViewerThumbnailsTsx1 {
     constructor() {
       const obj = { scrollEnabled: _undefined.get() };
       return obj;
     }
   }
-  const items4 = [tmp10];
-  MediaViewerThumbnailsTsx1.__closure = items4;
+  const items5 = [tmp11];
+  MediaViewerThumbnailsTsx1.__closure = items5;
   MediaViewerThumbnailsTsx1.__workletHash = 12189184507540;
-  MediaViewerThumbnailsTsx1.__initData = tmp9;
-  const items5 = [headerBufferSize, bufferStyle];
+  MediaViewerThumbnailsTsx1.__initData = tmp10;
+  const items6 = [headerBufferSize, bufferStyle];
   const animatedProps = obj3.useAnimatedProps(MediaViewerThumbnailsTsx1);
-  const items6 = [footerBufferSize, bufferStyle];
-  const callback1 = obj.useCallback(() => {
+  const items7 = [footerBufferSize, bufferStyle];
+  const callback1 = obj2.useCallback(() => {
     let items;
     const obj = { style: items };
     items = [, ];
     const obj2 = { width: headerBufferSize };
     items[0] = obj2;
     items[1] = bufferStyle;
-    return metroImportAll(_modDef1659.View, obj);
-  }, items5);
-  const callback2 = obj.useCallback(() => {
+    return metroImportAll(_modDef1662.View, obj);
+  }, items6);
+  const callback2 = obj2.useCallback(() => {
     let items;
     const obj = { style: items };
     items = [, ];
     const obj2 = { width: footerBufferSize };
     items[0] = obj2;
     items[1] = bufferStyle;
-    return metroImportAll(_modDef1659.View, obj);
-  }, items6);
-  const obj4 = { ref, style: tmp.containerPortrait, sections: memo1, stickyHeaderFooter: true, disableContentWrappers: true, automaticallyAdjustContentInsets: false, showsVerticalScrollIndicator: false, showsHorizontalScrollIndicator: false, initialScrollStart: memo[selectedIndex], itemSize, renderItem: callback, onScroll, horizontal: true, headerSize: headerBufferSize, footerSize: footerBufferSize, renderHeader: callback1, renderFooter: callback2, onEndReached, endReachedThreshold: onEndReachedThreshold, chunkBase: screenWidth, snapToOffsets: memo, animatedProps };
-  return closure_8(tmp4(tmp5[15]).AnimatedFastList, obj4);
+    return metroImportAll(_modDef1662.View, obj);
+  }, items7);
+  const obj4 = { ref, style: tmp.containerPortrait, sections: memo2, stickyHeaderFooter: true, disableContentWrappers: true, automaticallyAdjustContentInsets: false, showsVerticalScrollIndicator: false, showsHorizontalScrollIndicator: false, initialScrollStart: memo1[selectedIndex - start], itemSize: footerBufferSize, renderItem: callback, onScroll, horizontal: true, headerSize: headerBufferSize, footerSize: footerBufferSize, renderHeader: callback1, renderFooter: callback2, onEndReached, endReachedThreshold: onEndReachedThreshold, chunkBase: screenWidth, snapToOffsets: memo1, animatedProps };
+  return onSelect(tmp2(tmp3[15]).AnimatedFastList, obj4, start);
 };

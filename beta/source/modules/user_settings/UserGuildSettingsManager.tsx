@@ -1,16 +1,16 @@
-// Module ID: 7618
-// Function ID: 7619
+// Module ID: 7781
+// Function ID: 7782
 // Name: UserGuildSettingsManager
-// Dependencies: [5, 7619, 5093, 1071, 1088, 1287, 7620, 2]
+// Dependencies: [5, 7782, 5248, 1071, 1088, 1289, 7783, 2]
 
-// Module 7618 (UserGuildSettingsManager)
+// Module 7781 (UserGuildSettingsManager)
 import DurationsDefault from "Durations" /* 1088 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7619 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7782 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 import size from "module_2" /* 2 */;
 
 let body, c3, c4, c6, c7, channel, collapsedCategories, guilds;
@@ -45,7 +45,7 @@ let obj = function _saveUserGuildSettings() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -107,7 +107,7 @@ let obj = function _saveUserGuildSettings() {
             return obj;
           }
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp11) {
         c3 = 3;
@@ -161,7 +161,7 @@ obj = function _saveUserGuildSettingsBulk() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

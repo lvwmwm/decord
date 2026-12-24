@@ -1,14 +1,15 @@
-// Module ID: 15055
-// Function ID: 15056
-// Dependencies: [2, 15056, 15057, 15058, 15061, 15095, 15096]
+// Module ID: 11084
+// Function ID: 11085
+// Dependencies: [2, 11085, 11086, 11088, 11089, 11092, 11125, 11126]
 
-// Module 15055
-import createCompactNumberFormat from "createCompactNumberFormat" /* 15056 */;
-import resolvedDisplayField from "resolvedDisplayField" /* 15057 */;
-import resolvedValues from "resolvedValues" /* 15058 */;
-import schemas from "schemas" /* 15061 */;
-import types from "types" /* 15095 */;
-import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 15096 */;
+// Module 11084
+import createCompactNumberFormat from "createCompactNumberFormat" /* 11085 */;
+import conjureItemUtils from "conjureItemUtils" /* 11086 */;
+import resolvedDisplayField from "resolvedDisplayField" /* 11088 */;
+import resolvedValues from "resolvedValues" /* 11089 */;
+import schemas from "schemas" /* 11092 */;
+import types from "types" /* 11125 */;
+import resolvedValuesFromUserApplicationIdentityProfile from "resolvedValuesFromUserApplicationIdentityProfile" /* 11126 */;
 import size from "module_2" /* 2 */;
 
 const resolvedValuesFromUserApplicationIdentityProfileDefault = resolvedValuesFromUserApplicationIdentityProfile;
@@ -18,20 +19,24 @@ for (const key10018 in createCompactNumberFormat) {
   exports[key10018] = createCompactNumberFormat[key10018];
   continue;
 }
-for (const key10022 in resolvedDisplayField) {
-  exports[key10022] = resolvedDisplayField[key10022];
+for (const key10022 in conjureItemUtils) {
+  exports[key10022] = conjureItemUtils[key10022];
   continue;
 }
-for (const key10026 in resolvedValues) {
-  exports[key10026] = resolvedValues[key10026];
+for (const key10026 in resolvedDisplayField) {
+  exports[key10026] = resolvedDisplayField[key10026];
   continue;
 }
-for (const key10030 in schemas) {
-  exports[key10030] = schemas[key10030];
+for (const key10030 in resolvedValues) {
+  exports[key10030] = resolvedValues[key10030];
   continue;
 }
-for (const key10034 in types) {
-  exports[key10034] = types[key10034];
+for (const key10034 in schemas) {
+  exports[key10034] = schemas[key10034];
+  continue;
+}
+for (const key10038 in types) {
+  exports[key10038] = types[key10038];
   continue;
 }
 const resolvedValuesFromUserApplicationIdentityProfile_export = resolvedValuesFromUserApplicationIdentityProfileDefault;

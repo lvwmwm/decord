@@ -1,14 +1,14 @@
-// Module ID: 11107
-// Function ID: 11108
+// Module ID: 11539
+// Function ID: 11540
 // Name: TopEmojisUtils
-// Dependencies: [1389, 6118, 6120, 11108, 2]
+// Dependencies: [1392, 6281, 6283, 11540, 2]
 // Exports: maybeFetchTopEmojisByGuild
 
-// Module 11107 (TopEmojisUtils)
-import TopEmojisActionCreators from "TopEmojisActionCreators" /* 11108 */;
-import UserStore from "UserStore" /* 1389 */;
-import EmojiStore from "EmojiStore" /* 6118 */;
-import TopEmojiStore from "TopEmojiStore" /* 6120 */;
+// Module 11539 (TopEmojisUtils)
+import TopEmojisActionCreators from "TopEmojisActionCreators" /* 11540 */;
+import UserStore from "UserStore" /* 1392 */;
+import EmojiStore from "EmojiStore" /* 6281 */;
+import TopEmojiStore from "TopEmojiStore" /* 6283 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/emojis/top_emojis/TopEmojisUtils.tsx");

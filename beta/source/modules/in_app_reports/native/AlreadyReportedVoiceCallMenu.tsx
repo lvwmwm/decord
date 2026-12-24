@@ -1,11 +1,11 @@
-// Module ID: 8327
-// Function ID: 8328
+// Module ID: 8494
+// Function ID: 8495
 // Name: AlreadyReportedVoiceCallMenu
-// Dependencies: [1113, 2]
+// Dependencies: [1114, 2]
 // Exports: getAlreadyReportedVoiceCallMenu
 
-// Module 8327 (AlreadyReportedVoiceCallMenu)
-import intl4 from "intl" /* 1113 */;
+// Module 8494 (AlreadyReportedVoiceCallMenu)
+import intl4 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/in_app_reports/native/AlreadyReportedVoiceCallMenu.tsx");

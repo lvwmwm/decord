@@ -1,17 +1,17 @@
-// Module ID: 16896
-// Function ID: 16897
+// Module ID: 17327
+// Function ID: 17328
 // Name: SensitiveContentFiltersNotices
-// Dependencies: [19, 8010, 21, 16886, 8344, 16749, 1113, 5950, 2195, 8040, 5898, 2]
+// Dependencies: [19, 8182, 21, 17317, 8511, 17179, 1114, 6111, 2198, 8205, 6060, 2]
 // Exports: SensitiveContentFiltersAgeVerificationNotice, SensitiveContentFiltersTeenNotice
 
-// Module 16896 (SensitiveContentFiltersNotices)
+// Module 17327 (SensitiveContentFiltersNotices)
 import Fragment from "Fragment" /* 21 */;
-import intl from "intl" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import LinkingDefault from "Linking" /* 5950 */;
-import Constants from "Constants" /* 8010 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8040 */;
-import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 16749 */;
+import intl from "intl" /* 1114 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
+import LinkingDefault from "Linking" /* 6111 */;
+import Constants from "Constants" /* 8182 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8205 */;
+import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 17179 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -31,10 +31,10 @@ export function SensitiveContentFiltersTeenNotice() {
   const obj2 = require("SensitiveMediaGoreRedactionSettingsUtils");
   _require = obj2.useSensitiveContentFilterHelpArticle();
   if (isAgeNoticeSettingsNoticeEnabled) {
-    tmp4Result = tmp4(tmp(16886).ContentFiltersTeenNotice, {});
+    tmp4Result = tmp4(tmp(17317).ContentFiltersTeenNotice, {});
   } else {
     const obj3 = {
-      label: tmp(1113).t.EUo0yj,
+      label: tmp(1114).t.EUo0yj,
       labelHook: function handleOpenHelpCenterArticle() {
           const openURL = LinkingDefault.openURL;
           LinkingDefault;

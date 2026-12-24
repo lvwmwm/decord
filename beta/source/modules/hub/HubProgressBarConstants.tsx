@@ -1,10 +1,10 @@
-// Module ID: 10739
-// Function ID: 10740
+// Module ID: 10932
+// Function ID: 10933
 // Name: HubProgressBarConstants
-// Dependencies: [1197, 2]
+// Dependencies: [1198, 2]
 
-// Module 10739 (HubProgressBarConstants)
-import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
+// Module 10932 (HubProgressBarConstants)
+import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import size from "module_2" /* 2 */;
 
 const items = [preloaded_user_settings.HubProgressStep.JOIN_GUILD, preloaded_user_settings.HubProgressStep.INVITE_USER, preloaded_user_settings.HubProgressStep.CONTACT_SYNC];

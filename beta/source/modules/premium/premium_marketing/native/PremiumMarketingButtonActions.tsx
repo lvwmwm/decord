@@ -1,23 +1,24 @@
-// Module ID: 10425
-// Function ID: 10426
+// Module ID: 10619
+// Function ID: 10620
 // Name: PremiumMarketingButtonActions
-// Dependencies: [9634, 1391, 1071, 9643, 10426, 6024, 8621, 10429, 10478, 7694, 8351, 8274, 14012, 10446, 2]
+// Dependencies: [9825, 1394, 1071, 9834, 10620, 6185, 8791, 10623, 10672, 7859, 8519, 8439, 14385, 10639, 14420, 2]
 // Exports: getButtonActionHandler
 
-// Module 10425 (PremiumMarketingButtonActions)
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6024 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import openUserSettings from "openUserSettings" /* 8274 */;
-import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8351 */;
-import ProductIds from "ProductIds" /* 8621 */;
-import cta_button from "cta_button" /* 9643 */;
-import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefront" /* 10426 */;
-import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 10429 */;
-import openProfileSettings from "openProfileSettings" /* 10446 */;
-import utils_openGiftModal from "utils/openGiftModal" /* 10478 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14012 */;
-import PromotionsStore from "PromotionsStore" /* 9634 */;
+// Module 10619 (PremiumMarketingButtonActions)
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6185 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import openUserSettings from "openUserSettings" /* 8439 */;
+import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8519 */;
+import ProductIds from "ProductIds" /* 8791 */;
+import cta_button from "cta_button" /* 9834 */;
+import navigateToSocialLayerStorefrontDefault from "navigateToSocialLayerStorefront" /* 10620 */;
+import showMarketingMomentRewardScreen from "showMarketingMomentRewardScreen" /* 10623 */;
+import openProfileSettings from "openProfileSettings" /* 10639 */;
+import utils_openGiftModal from "utils/openGiftModal" /* 10672 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14385 */;
+import openPhoenixSettings from "openPhoenixSettings" /* 14420 */;
+import PromotionsStore from "PromotionsStore" /* 9825 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -109,8 +110,8 @@ export function getButtonActionHandler(giftModalDestination) {
           };
         } else if (cta_button.ButtonAction.OPEN_SETTINGS_PHOENIX === buttonAction) {
           return () => {
-            const obj = openUserSettings;
-            return obj.openUserSettings();
+            const obj = openPhoenixSettings;
+            return obj.openPhoenixSettings();
           };
         } else {
           const OPEN_MARKETING_PAGE = cta_button.ButtonAction.OPEN_MARKETING_PAGE;

@@ -1,36 +1,76 @@
-// Module ID: 7777
-// Function ID: 7778
+// Module ID: 7945
+// Function ID: 7946
 // Name: GuildSubscriptionsStore
-// Dependencies: [32, 5660, 5177, 7778, 502, 7801, 8309, 5093, 6099, 5156, 5115, 5449, 5186, 5147, 5276, 1071, 15219, 572, 12, 5118, 504, 2]
+// Dependencies: [32, 5821, 5329, 7946, 502, 7969, 8476, 5248, 6262, 5309, 5260, 5592, 5338, 5300, 5765, 1071, 15558, 572, 5268, 12, 504, 2]
 
-// Module 7777 (GuildSubscriptionsStore)
+// Module 7945 (GuildSubscriptionsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FavoritesUtils from "FavoritesUtils" /* 5118 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7801 */;
-import GuildSubscriptionsDefault from "GuildSubscriptions" /* 15219 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5268 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7969 */;
+import GuildSubscriptionsDefault from "GuildSubscriptions" /* 15558 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ExperimentStore from "ExperimentStore" /* 5660 */;
-import LurkingStore from "LurkingStore" /* 5177 */;
-import SpotifyStore from "SpotifyStore" /* 7778 */;
+import ExperimentStore from "ExperimentStore" /* 5821 */;
+import LurkingStore from "LurkingStore" /* 5329 */;
+import SpotifyStore from "SpotifyStore" /* 7946 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8309 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8476 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6262 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let dependencyMap, importDefault, set;
+let _require, dependencyMap, importDefault, set;
 
 let ChannelSections;
 let closure_19;
+function getAdditionalGuildSubscriptions(guildId) {
+  obj = PseudoGuildLookup;
+  const pseudoGuild = obj.getPseudoGuild(guildId);
+  let extraGuildIds;
+  if (pseudoGuild != null) {
+    const subscriptions = pseudoGuild.subscriptions;
+    if (subscriptions != null) {
+      extraGuildIds = subscriptions.getExtraGuildIds();
+    }
+  }
+  if (extraGuildIds == null) {
+    extraGuildIds = [];
+  }
+  return extraGuildIds;
+}
+function subscribe(id, arg1) {
+  const tmp = getAdditionalGuildSubscriptions(id);
+  for (const item10008 of tmp) {
+    let subscribeToGuildResult = closure_20.subscribeToGuild(item10008);
+    continue;
+  }
+  let tmp4 = id;
+  obj = PseudoGuildLookup;
+  if (obj.isPseudoGuildViewId(id)) {
+    tmp4 = id;
+    if (null != arg1) {
+      const channel = ChannelStore.getChannel(arg1);
+      let guildId;
+      if (channel != null) {
+        guildId = channel.getGuildId();
+      }
+      if (guildId == null) {
+        guildId = id;
+      }
+      tmp4 = guildId;
+    }
+  }
+  closure_20.subscribeToGuild(tmp4);
+  return false;
+}
 function handleConnectionOpenOrResumed(type) {
   let closure_2;
   let obj4;
@@ -39,58 +79,54 @@ function handleConnectionOpenOrResumed(type) {
   if ("CONNECTION_OPEN" === type.type) {
     let c0 = true;
     let c1 = false;
-    subscriptions = {};
+    const obj2 = {};
+    const guildId = SelectedGuildStore.getGuildId();
+    const obj9 = obj4(5268);
+    const pseudoGuild = obj9.getPseudoGuild(guildId);
+    let extraGuildIds;
+    if (pseudoGuild != null) {
+      const subscriptions = pseudoGuild.subscriptions;
+      if (subscriptions != null) {
+        extraGuildIds = subscriptions.getExtraGuildIds();
+      }
+    }
+    if (extraGuildIds == null) {
+      extraGuildIds = [];
+    }
     const item = closure_20.forEach((item) => {
-      let tmp = item === SelectedGuildStore.getGuildId() || item === RTCConnectionStore.getGuildId();
-      if (!tmp) {
+      let hasItem = extraGuildIds.includes(item) || item === SelectedGuildStore.getGuildId() || item === RTCConnectionStore.getGuildId();
+      if (!hasItem) {
         const channel = ChannelStore.getChannel(SelectedChannelStore.getChannelId());
         let guildId;
         if (channel != null) {
           guildId = channel.getGuildId();
         }
-        tmp = item === guildId;
+        hasItem = item === guildId;
       }
-      if (!tmp) {
-        tmp = null != obj && obj.guildId === item;
-        const tmp9 = null != obj && obj.guildId === item;
+      if (!hasItem) {
+        hasItem = null != obj && obj.guildId === item;
+        const tmp10 = null != obj && obj.guildId === item;
       }
-      if (!tmp) {
+      if (!hasItem) {
         closure_20.clearWithoutFlushing(item, c0);
         const obj2 = closure_20;
-        const tmp13 = c1;
-        if (tmp13) {
+        const tmp14 = c1;
+        if (tmp14) {
           obj[item] = obj2.get(item);
         }
       }
     });
-    const obj2 = set(12);
+    obj = set(12);
     const tmp3 = set;
-    if (!obj2.isEmpty(subscriptions)) {
-      const obj3 = { type: "GUILD_SUBSCRIPTIONS_FLUSH", subscriptions };
+    if (!obj.isEmpty(obj2)) {
+      const obj3 = { type: "GUILD_SUBSCRIPTIONS_FLUSH", subscriptions: obj2 };
       const tmp3Result = tmp3(572);
       tmp3Result.dispatch(obj3);
     }
   }
-  const guildId = SelectedGuildStore.getGuildId();
-  if (null != guildId) {
-    const channelId = SelectedChannelStore.getChannelId(guildId);
-    let tmp11 = guildId;
-    const obj5 = obj4(5118);
-    if (obj5.isFavoritesGuildId(guildId)) {
-      tmp11 = guildId;
-      if (null != channelId) {
-        const channel = ChannelStore.getChannel(channelId);
-        let guildId1;
-        if (channel != null) {
-          guildId1 = channel.getGuildId();
-        }
-        if (guildId1 == null) {
-          guildId1 = guildId;
-        }
-        tmp11 = guildId1;
-      }
-    }
-    closure_20.subscribeToGuild(tmp11);
+  const guildId1 = SelectedGuildStore.getGuildId();
+  if (null != guildId1) {
+    subscribe(guildId1, SelectedChannelStore.getChannelId(guildId1));
   }
   obj4 = {};
   set = new Set(LurkingStore.lurkingGuildIds());
@@ -105,66 +141,47 @@ function handleConnectionOpenOrResumed(type) {
       }
     }
   });
-  const obj8 = set(12);
-  const tmp18 = set;
-  if (!obj8.isEmpty(obj4)) {
+  const obj5 = set(12);
+  const tmp11 = set;
+  if (!obj5.isEmpty(obj4)) {
     const obj6 = { type: "GUILD_SUBSCRIPTIONS_FLUSH", subscriptions: obj4 };
-    const tmp18Result = tmp18(572);
-    tmp18Result.dispatch(obj6);
+    const tmp11Result = tmp11(572);
+    tmp11Result.dispatch(obj6);
   }
 }
-function handleChannelSelect(arg0) {
-  let channelId;
-  let guildId;
-  ({ guildId, channelId } = arg0);
+function handleChannelSelect(guildId) {
+  guildId = guildId.guildId;
+  const channelId = guildId.channelId;
   let flag = !GuildAvailabilityStore.isUnavailable(guildId);
   GuildAvailabilityStore.isUnavailable(guildId);
   if (flag) {
-    let tmp4 = guildId;
-    const obj = FavoritesUtils;
-    if (obj.isFavoritesGuildId(guildId)) {
-      tmp4 = guildId;
-      if (null != channelId) {
-        const channel = ChannelStore.getChannel(channelId);
-        let guildId1;
-        if (channel != null) {
-          guildId1 = channel.getGuildId();
-        }
-        if (guildId1 == null) {
-          guildId1 = guildId;
-        }
-        tmp4 = guildId1;
-      }
-    }
-    closure_20.subscribeToGuild(tmp4);
+    subscribe(guildId, channelId);
     flag = false;
   }
   return flag;
 }
 function resubscribe() {
   const guildId = SelectedGuildStore.getGuildId();
-  const channelId = SelectedChannelStore.getChannelId();
-  let tmp3 = guildId;
-  const obj = FavoritesUtils;
-  if (obj.isFavoritesGuildId(guildId)) {
-    tmp3 = guildId;
-    if (null != channelId) {
-      const channel = ChannelStore.getChannel(channelId);
-      let guildId1;
-      if (channel != null) {
-        guildId1 = channel.getGuildId();
-      }
-      if (guildId1 == null) {
-        guildId1 = guildId;
-      }
-      tmp3 = guildId1;
-    }
-  }
-  closure_20.subscribeToGuild(tmp3);
+  subscribe(guildId, SelectedChannelStore.getChannelId());
   return false;
 }
+function handlePseudoGuildsUpdate() {
+  obj = PseudoGuildLookup;
+  const reservedPseudoGuild = obj.getReservedPseudoGuild(SelectedGuildStore.getGuildId());
+  let subscriptions;
+  const obj2 = SelectedGuildStore;
+  if (reservedPseudoGuild != null) {
+    subscriptions = reservedPseudoGuild.subscriptions;
+  }
+  let flag = null != subscriptions;
+  if (flag) {
+    const guildId = obj2.getGuildId();
+    subscribe(guildId, SelectedChannelStore.getChannelId());
+    flag = false;
+  }
+  return flag;
+}
 function handleSpotifyUpdate() {
-  let obj;
   const syncingWith = SpotifyStore.getSyncingWith();
   if (null == syncingWith) {
     if (null != obj) {
@@ -210,7 +227,7 @@ let tmp3 = new GuildSubscriptionsDefault((subscriptions) => {
     }
     continue;
   }
-  const obj = DispatcherDefault;
+  obj = DispatcherDefault;
   const obj2 = { type: "GUILD_SUBSCRIPTIONS_FLUSH", subscriptions };
   obj.dispatch(obj2);
 });
@@ -223,6 +240,9 @@ class GuildSubscriptionsStore extends Store {
     this.syncWith(items, handleSpotifyUpdate);
     const items1 = [ChannelSectionStore];
     this.syncWith(items1, resubscribe);
+    const syncWith = this.syncWith;
+    obj = PseudoGuildLookup;
+    syncWith(obj.getPseudoGuildStores(), handlePseudoGuildsUpdate);
   }
   getSubscribedThreadIds() {
     return closure_20.getSubscribedThreadIds();
@@ -248,83 +268,108 @@ class GuildSubscriptionsStore extends Store {
 }
 const prototype = GuildSubscriptionsStore.prototype;
 GuildSubscriptionsStore.displayName = "GuildSubscriptionsStore";
-let subscriptions = {
+let obj = {
   CONNECTION_OPEN: handleConnectionOpenOrResumed,
   CONNECTION_RESUMED: handleConnectionOpenOrResumed,
   CONNECTION_CLOSED: function handleConnectionClosed() {
+    let c0;
     let c1;
-    let c0 = false;
+    _require = false;
     importDefault = false;
-    subscriptions = {};
+    let subscriptions = {};
+    const guildId = SelectedGuildStore.getGuildId();
+    const obj2 = require("PseudoGuildLookup");
+    const pseudoGuild = obj2.getPseudoGuild(guildId);
+    let extraGuildIds;
+    if (pseudoGuild != null) {
+      subscriptions = pseudoGuild.subscriptions;
+      if (subscriptions != null) {
+        extraGuildIds = subscriptions.getExtraGuildIds();
+      }
+    }
+    if (extraGuildIds == null) {
+      extraGuildIds = [];
+    }
     const item = closure_20.forEach((item) => {
-      let tmp = item === SelectedGuildStore.getGuildId() || item === RTCConnectionStore.getGuildId();
-      if (!tmp) {
+      let hasItem = extraGuildIds.includes(item) || item === SelectedGuildStore.getGuildId() || item === RTCConnectionStore.getGuildId();
+      if (!hasItem) {
         const channel = ChannelStore.getChannel(SelectedChannelStore.getChannelId());
         let guildId;
         if (channel != null) {
           guildId = channel.getGuildId();
         }
-        tmp = item === guildId;
+        hasItem = item === guildId;
       }
-      if (!tmp) {
-        tmp = null != obj && obj.guildId === item;
-        const tmp9 = null != obj && obj.guildId === item;
+      if (!hasItem) {
+        hasItem = null != obj && obj.guildId === item;
+        const tmp10 = null != obj && obj.guildId === item;
       }
-      if (!tmp) {
+      if (!hasItem) {
         closure_20.clearWithoutFlushing(item, c0);
         const obj2 = closure_20;
-        const tmp13 = c1;
-        if (tmp13) {
+        const tmp14 = c1;
+        if (tmp14) {
           obj[item] = obj2.get(item);
         }
       }
     });
-    const obj2 = require("module_12");
-    const tmp2 = importDefault;
-    const tmp3 = subscriptions;
-    if (!obj2.isEmpty(subscriptions)) {
-      const obj3 = { type: "GUILD_SUBSCRIPTIONS_FLUSH", subscriptions };
-      const tmp2Result = tmp2(tmp3[17]);
-      tmp2Result.dispatch(obj3);
+    const obj3 = require("module_12");
+    const tmp5 = importDefault;
+    if (!obj3.isEmpty(subscriptions)) {
+      const obj4 = { type: "GUILD_SUBSCRIPTIONS_FLUSH", subscriptions };
+      const tmp5Result = tmp5(subscriptions[17]);
+      tmp5Result.dispatch(obj4);
     }
   },
   IDLE: function handleIdle(idle) {
+    let c0;
     let c1;
     if (idle.idle) {
-      let c0 = false;
+      _require = false;
       importDefault = true;
-      subscriptions = {};
-      let tmp = closure_20;
+      let subscriptions = {};
+      let guildId = SelectedGuildStore.getGuildId();
+      let obj2 = require("PseudoGuildLookup");
+      const pseudoGuild = obj2.getPseudoGuild(guildId);
+      let extraGuildIds;
+      if (pseudoGuild != null) {
+        subscriptions = pseudoGuild.subscriptions;
+        if (subscriptions != null) {
+          extraGuildIds = subscriptions.getExtraGuildIds();
+        }
+      }
+      if (extraGuildIds == null) {
+        extraGuildIds = [];
+      }
       const item = closure_20.forEach((item) => {
-        let tmp = item === SelectedGuildStore.getGuildId() || item === RTCConnectionStore.getGuildId();
-        if (!tmp) {
+        let hasItem = extraGuildIds.includes(item) || item === SelectedGuildStore.getGuildId() || item === RTCConnectionStore.getGuildId();
+        if (!hasItem) {
           const channel = ChannelStore.getChannel(SelectedChannelStore.getChannelId());
           let guildId;
           if (channel != null) {
             guildId = channel.getGuildId();
           }
-          tmp = item === guildId;
+          hasItem = item === guildId;
         }
-        if (!tmp) {
-          tmp = null != obj && obj.guildId === item;
-          const tmp9 = null != obj && obj.guildId === item;
+        if (!hasItem) {
+          hasItem = null != obj && obj.guildId === item;
+          const tmp10 = null != obj && obj.guildId === item;
         }
-        if (!tmp) {
+        if (!hasItem) {
           closure_20.clearWithoutFlushing(item, c0);
           const obj2 = closure_20;
-          const tmp13 = c1;
-          if (tmp13) {
+          const tmp14 = c1;
+          if (tmp14) {
             obj[item] = obj2.get(item);
           }
         }
       });
-      let obj2 = require("module_12");
-      const tmp3 = importDefault;
-      const tmp4 = subscriptions;
-      if (!obj2.isEmpty(subscriptions)) {
-        const obj3 = { type: "GUILD_SUBSCRIPTIONS_FLUSH", subscriptions };
-        const tmp3Result = tmp3(tmp4[17]);
-        tmp3Result.dispatch(obj3);
+      const obj3 = require("module_12");
+      const tmp9 = importDefault;
+      if (!obj3.isEmpty(subscriptions)) {
+        const obj4 = { type: "GUILD_SUBSCRIPTIONS_FLUSH", subscriptions };
+        const tmp9Result = tmp9(subscriptions[17]);
+        tmp9Result.dispatch(obj4);
       }
     } else {
       return false;
@@ -336,47 +381,32 @@ let subscriptions = {
   VOICE_CHANNEL_SELECT: handleChannelSelect,
   CHANNEL_SELECT: handleChannelSelect,
   GUILD_CREATE: function handleGuildCreate(guild) {
-    const obj = SelectedGuildStore;
+    obj = SelectedGuildStore;
     if (guild.guild.id === SelectedGuildStore.getGuildId()) {
       const guildId = obj.getGuildId();
-      const channelId = SelectedChannelStore.getChannelId();
-      let tmp2 = guildId;
-      const obj3 = FavoritesUtils;
-      if (obj3.isFavoritesGuildId(guildId)) {
-        tmp2 = guildId;
-        if (null != channelId) {
-          const channel = ChannelStore.getChannel(channelId);
-          let guildId1;
-          if (channel != null) {
-            guildId1 = channel.getGuildId();
-          }
-          if (guildId1 == null) {
-            guildId1 = guildId;
-          }
-          tmp2 = guildId1;
-        }
-      }
-      closure_20.subscribeToGuild(tmp2);
+      subscribe(guildId, SelectedChannelStore.getChannelId());
     }
   },
   GUILD_DELETE: function handleGuildDelete(guild) {
     closure_20.clearWithoutFlushing(guild.guild.id, true);
   },
   GUILD_SUBSCRIPTIONS_MEMBERS_ADD: function handleMembersAdd(arg0) {
+    let require;
     let userIds;
     ({ guildId: require, userIds } = arg0);
     const item = userIds.forEach((item) => {
       if (item !== AuthenticationStore.getId()) {
-        closure_20.subscribeUser(require, item);
+        closure_20.subscribeUser(_require, item);
       }
     });
     return false;
   },
   GUILD_SUBSCRIPTIONS_MEMBERS_REMOVE: function handleMembersRemove(arg0) {
+    let require;
     let userIds;
     ({ guildId: require, userIds } = arg0);
     const item = userIds.forEach((item) => {
-      closure_20.unsubscribeUser(require, item);
+      closure_20.unsubscribeUser(_require, item);
     });
     return false;
   },
@@ -400,12 +430,12 @@ let subscriptions = {
       if (null != channel) {
         let subscribeChannelResult1;
         const guildId1 = channel.getGuildId();
-        let isFavoritesGuildIdResult = guildId1 !== guildId;
-        if (isFavoritesGuildIdResult) {
-          const obj = FavoritesUtils;
-          isFavoritesGuildIdResult = obj.isFavoritesGuildId(guildId);
+        let isPseudoGuildViewIdResult = guildId1 !== guildId;
+        if (isPseudoGuildViewIdResult) {
+          obj = PseudoGuildLookup;
+          isPseudoGuildViewIdResult = obj.isPseudoGuildViewId(guildId);
         }
-        if (isFavoritesGuildIdResult) {
+        if (isPseudoGuildViewIdResult) {
           closure_20.subscribeToGuild(guildId1);
         }
         let isThreadResult;
@@ -431,50 +461,12 @@ let subscriptions = {
   GUILD_SUBSCRIPTIONS: function handleGuild(guildId) {
     return closure_20.subscribeToGuild(guildId.guildId);
   },
-  CHANNEL_PRELOAD: function handleChannelPreload(arg0) {
-    let channelId;
-    let guildId;
-    ({ guildId, channelId } = arg0);
-    let tmp = guildId;
-    const obj = FavoritesUtils;
-    if (obj.isFavoritesGuildId(guildId)) {
-      tmp = guildId;
-      if (null != channelId) {
-        const channel = ChannelStore.getChannel(channelId);
-        let guildId1;
-        if (channel != null) {
-          guildId1 = channel.getGuildId();
-        }
-        if (guildId1 == null) {
-          guildId1 = guildId;
-        }
-        tmp = guildId1;
-      }
-    }
-    closure_20.subscribeToGuild(tmp);
+  CHANNEL_PRELOAD: function handleChannelPreload(guildId) {
+    subscribe(guildId.guildId, guildId.channelId);
     return false;
   },
-  OVERLAY_TEXT_CHAT_SELECT_CHANNEL: function handleOverlayTextChatSelectChannel(arg0) {
-    let channelId;
-    let guildId;
-    ({ guildId, channelId } = arg0);
-    let tmp = guildId;
-    const obj = FavoritesUtils;
-    if (obj.isFavoritesGuildId(guildId)) {
-      tmp = guildId;
-      if (null != channelId) {
-        const channel = ChannelStore.getChannel(channelId);
-        let guildId1;
-        if (channel != null) {
-          guildId1 = channel.getGuildId();
-        }
-        if (guildId1 == null) {
-          guildId1 = guildId;
-        }
-        tmp = guildId1;
-      }
-    }
-    closure_20.subscribeToGuild(tmp);
+  OVERLAY_TEXT_CHAT_SELECT_CHANNEL: function handleOverlayTextChatSelectChannel(guildId) {
+    subscribe(guildId.guildId, guildId.channelId);
     return false;
   },
   INBOX_OPEN: function handleInboxOpen(arg0) {
@@ -515,7 +507,7 @@ let subscriptions = {
   },
   THREAD_LIST_SYNC: resubscribe
 };
-const guildSubscriptionsStore = new GuildSubscriptionsStore(DispatcherDefault, subscriptions);
+const guildSubscriptionsStore = new GuildSubscriptionsStore(DispatcherDefault, obj);
 let result = size.fileFinishedImporting("stores/GuildSubscriptionsStore.tsx");
 
 export default guildSubscriptionsStore;

@@ -1,21 +1,21 @@
-// Module ID: 5200
-// Function ID: 5201
+// Module ID: 5352
+// Function ID: 5353
 // Name: EmojiUtilsPlatformed
-// Dependencies: [32, 5, 17, 5191, 5201, 1381, 12, 1416, 2029, 5202, 1497, 5241, 5243, 16012, 2]
+// Dependencies: [32, 5, 17, 5343, 5353, 1383, 12, 1419, 2032, 5354, 1500, 5393, 5395, 16453, 2]
 
-// Module 5200 (EmojiUtilsPlatformed)
+// Module 5352 (EmojiUtilsPlatformed)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import react_nativeDefault from "react-native" /* 2029 */;
-import DeviceUtils from "DeviceUtils" /* 5201 */;
-import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5202 */;
-import BurstReactionFirstSendActionSheet from "BurstReactionFirstSendActionSheet" /* 5243 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import react_nativeDefault from "react-native" /* 2032 */;
+import DeviceUtils from "DeviceUtils" /* 5353 */;
+import burst_reactions_BurstReactionEffectUtils from "burst_reactions/BurstReactionEffectUtils" /* 5354 */;
+import BurstReactionFirstSendActionSheet from "BurstReactionFirstSendActionSheet" /* 5395 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_5191 from "module_5191" /* 5191 */;
-import MemoizerUtils_mod from "MemoizerUtils" /* 16012 */;
+import module_5343 from "module_5343" /* 5343 */;
+import MemoizerUtils_mod from "MemoizerUtils" /* 16453 */;
 import size from "module_2" /* 2 */;
 
 let closure_1, closure_2, unicodeVersion;
@@ -24,7 +24,7 @@ let MemoizerUtils;
 function getURL(name) {
   let str;
   if (null == name) {
-    const convert = module_5191.convert;
+    const convert = module_5343.convert;
     const _HermesInternal = HermesInternal;
     str = "asset:/emoji-" + convert.toCodePoint(name) + ".png";
   } else {
@@ -50,7 +50,7 @@ let LIGHT = function _getEmojiColors() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

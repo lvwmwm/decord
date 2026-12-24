@@ -1,9 +1,9 @@
-// Module ID: 2152
-// Function ID: 2153
+// Module ID: 2155
+// Function ID: 2156
 // Name: EmbeddedActivitySupportedPlatforms
 // Dependencies: [2]
 
-// Module 2152 (EmbeddedActivitySupportedPlatforms)
+// Module 2155 (EmbeddedActivitySupportedPlatforms)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/EmbeddedActivitySupportedPlatforms.tsx");

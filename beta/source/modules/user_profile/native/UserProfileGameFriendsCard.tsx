@@ -1,21 +1,21 @@
-// Module ID: 15950
-// Function ID: 15951
+// Module ID: 16392
+// Function ID: 16393
 // Name: UserProfileGameFriendsCard
-// Dependencies: [19, 21, 5244, 7673, 1113, 13671, 7718, 5762, 2]
+// Dependencies: [19, 21, 5396, 7838, 1114, 14071, 7883, 5923, 2]
 // Exports: default
 
-// Module 15950 (UserProfileGameFriendsCard)
+// Module 16392 (UserProfileGameFriendsCard)
 import Fragment from "Fragment" /* 21 */;
-import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7673 */;
-import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 13671 */;
+import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7838 */;
+import ApplicationIconAndNameDefault from "ApplicationIconAndName" /* 14071 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
 
 let tmp2;
-const UserProfileCardDefault = tmp2(7718);
+const UserProfileCardDefault = tmp2(7883);
 let jsx = Fragment.jsx;
 let closure_4 = createStyles.createStyles({ card: { flexDirection: "column" } });
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileGameFriendsCard.tsx");
@@ -39,16 +39,16 @@ export default function UserProfileGameFriendsCard(arg0) {
     let tmp6;
     importDefault = "body-md/normal";
     if (1 === found.length) {
-      const intl2 = found(1113).intl;
+      const intl2 = found(1114).intl;
       const obj2 = {
         applicationName() {
               return jsx(ApplicationIconAndNameDefault, { application: found[0], textVariant, iconSize: 16 }, found[0].id);
             }
       };
-      let formatResult = intl2.format(found(1113).t.wQ6urw, obj2);
+      let formatResult = intl2.format(found(1114).t.wQ6urw, obj2);
       tmp6 = found;
     } else if (2 === found.length) {
-      const intl = found(1113).intl;
+      const intl = found(1114).intl;
       let obj = {
         applicationName() {
               return jsx(ApplicationIconAndNameDefault, { application: found[0], textVariant, iconSize: 16 }, found[0].id);
@@ -57,12 +57,12 @@ export default function UserProfileGameFriendsCard(arg0) {
               return jsx(ApplicationIconAndNameDefault, { application: found[1], textVariant, iconSize: 16 }, found[1].id);
             }
       };
-      formatResult = intl.format(found(1113).t.C98CSN, obj);
+      formatResult = intl.format(found(1114).t.C98CSN, obj);
       tmp6 = found;
     } else {
       dependencyMap = found[found.length - 1];
       jsx = found.slice(0, -1);
-      const intl4 = found(1113).intl;
+      const intl4 = found(1114).intl;
       const obj3 = {
         applications() {
               return closure_3.map((application) => {
@@ -74,12 +74,12 @@ export default function UserProfileGameFriendsCard(arg0) {
               return jsx(ApplicationIconAndNameDefault, { application, textVariant, iconSize: 16 });
             }
       };
-      formatResult = intl4.format(found(1113).t.UxpwAh, obj3);
+      formatResult = intl4.format(found(1114).t.UxpwAh, obj3);
       tmp6 = found;
     }
     const items = [tmp.card, style];
     UserProfileCardDefault;
-    const intl3 = tmp6(1113).intl;
-    return <tmp2Result style={items} title={intl3.string(tmp6(1113).t["Uv/eTx"])}>{null}</tmp2Result>;
+    const intl3 = tmp6(1114).intl;
+    return <tmp2Result style={items} title={intl3.string(tmp6(1114).t["Uv/eTx"])}>{null}</tmp2Result>;
   }
 };

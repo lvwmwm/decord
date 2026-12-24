@@ -1,11 +1,11 @@
-// Module ID: 9018
-// Function ID: 9019
+// Module ID: 9208
+// Function ID: 9209
 // Name: MobileMediaViewerShareExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1456, 2]
 // Exports: getMobileMediaViewerShareExperimentEnabled, useMobileMediaViewerShareExperimentEnabled
 
-// Module 9018 (MobileMediaViewerShareExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 9208 (MobileMediaViewerShareExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

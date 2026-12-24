@@ -1,19 +1,19 @@
-// Module ID: 18374
-// Function ID: 18375
+// Module ID: 18803
+// Function ID: 18804
 // Name: HappeningNowCardPlaceholder
-// Dependencies: [19, 17, 17484, 21, 5244, 575, 1659, 1712, 5788, 17485, 2]
+// Dependencies: [19, 17, 17910, 21, 5396, 575, 1662, 1715, 5949, 17911, 2]
 // Exports: HappeningNowCardPlaceholder
 
-// Module 18374 (HappeningNowCardPlaceholder)
+// Module 18803 (HappeningNowCardPlaceholder)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17484 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17910 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -32,7 +32,7 @@ size = { height: HAPPENING_NOW_CONTENT_HEIGHT, width: HAPPENING_NOW_CONTENT_HEIG
 createStyles = createStyles.createStyles;
 obj2 = { height: 12, borderRadius: 5, backgroundColor: nativeDefault.colors.BORDER_SUBTLE };
 let closure_7 = createStyles(obj);
-let closure_8 = { code: "(function HappeningNowCardPlaceholderTsx1(){let[opacity,withRepeat,withTiming,endOpacity,duration,Easing]=this.__closure;opacity.set(withRepeat(withTiming(endOpacity,{duration:duration,easing:Easing.ease}),-1,true));})" };
+let closure_8 = { code: "(function HappeningNowCardPlaceholderTsx1(){let[opacity,withRepeat,withTiming,endOpacity,duration,workletEasingEase]=this.__closure;opacity.set(withRepeat(withTiming(endOpacity,{duration:duration,easing:workletEasingEase}),-1,true));})" };
 let closure_9 = { code: "(function HappeningNowCardPlaceholderTsx2(){let[opacity]=this.__closure;return{opacity:opacity.get()};})" };
 size = size_mod;
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/happening_now/HappeningNowCardPlaceholder.tsx");
@@ -59,7 +59,7 @@ export function HappeningNowCardPlaceholder(panelVariant) {
   importDefault = 0.6;
   let sharedValue;
   const tmp2 = sharedValue;
-  let obj = require("module_1659");
+  let obj = require("module_1662");
   sharedValue = obj.useSharedValue(0.3);
   let items = [sharedValue, 1000, 0.6];
   const effect = react.useEffect(() => {
@@ -70,14 +70,15 @@ export function HappeningNowCardPlaceholder(panelVariant) {
     let tmp6;
     let tmp7;
     let tmp8;
+    const ease = _mod1662.Easing.ease;
     const items = [closure_8, sharedValue, , , , , ];
-    const scheduleOnUI = _mod1712.scheduleOnUI;
-    _mod1712;
-    items[2] = _mod1659.withRepeat;
+    const scheduleOnUI = _mod1715.scheduleOnUI;
+    _mod1715;
+    items[2] = _mod1662.withRepeat;
     items[3] = timing_timing.withTiming;
     items[4] = c1;
     items[5] = c0;
-    items[6] = _mod1659.Easing;
+    items[6] = ease;
     c0 = undefined;
     c1 = undefined;
     let c2;
@@ -87,19 +88,19 @@ export function HappeningNowCardPlaceholder(panelVariant) {
     [tmp2, tmp3, tmp4, tmp5, tmp6, tmp7, tmp8] = items;
     class HappeningNowCardPlaceholderTsx1 {
       constructor() {
-        obj = { duration: closure_4, easing: closure_5.ease };
+        obj = { duration: closure_4, easing: closure_5 };
         result = closure_0.set(closure_1(closure_2(closure_3, obj), -1, true));
         return;
       }
     }
     const items1 = [tmp3, tmp4, tmp5, tmp6, tmp7, tmp8];
     HappeningNowCardPlaceholderTsx1.__closure = items1;
-    HappeningNowCardPlaceholderTsx1.__workletHash = 2445184542345;
+    HappeningNowCardPlaceholderTsx1.__workletHash = 3625189600981;
     HappeningNowCardPlaceholderTsx1.__initData = tmp2;
     scheduleOnUI(HappeningNowCardPlaceholderTsx1);
   }, items);
   let items1 = [closure_9, sharedValue];
-  const obj2 = require("module_1659");
+  const obj2 = require("module_1662");
   _require = undefined;
   [tmp5, tmp6] = items1;
   class HappeningNowCardPlaceholderTsx2 {
@@ -112,7 +113,7 @@ export function HappeningNowCardPlaceholder(panelVariant) {
   HappeningNowCardPlaceholderTsx2.__closure = items2;
   HappeningNowCardPlaceholderTsx2.__workletHash = 8479372261668;
   HappeningNowCardPlaceholderTsx2.__initData = tmp5;
-  const tmp8 = ease;
+  const tmp8 = easing;
   const animatedStyle = obj2.useAnimatedStyle(HappeningNowCardPlaceholderTsx2);
   let str = "medium";
   const tmp10 = require("HappeningNowCard");

@@ -1,13 +1,13 @@
-// Module ID: 12861
-// Function ID: 12862
+// Module ID: 13324
+// Function ID: 13325
 // Name: CheckpointCharacterDataBinding
-// Dependencies: [6543, 6218, 12862, 12695, 2]
+// Dependencies: [6706, 6381, 13325, 13158, 2]
 // Exports: getCheckpointCharacterDataBinding, getCheckpointCharacterOutfitImageProperty
 
-// Module 12861 (CheckpointCharacterDataBinding)
-import CheckpointNavigation from "CheckpointNavigation" /* 6543 */;
-import CheckpointCharacterTextureUtils from "CheckpointCharacterTextureUtils" /* 12695 */;
-import CheckpointCharacterRiveTraits from "CheckpointCharacterRiveTraits" /* 12862 */;
+// Module 13324 (CheckpointCharacterDataBinding)
+import CheckpointNavigation from "CheckpointNavigation" /* 6706 */;
+import CheckpointCharacterTextureUtils from "CheckpointCharacterTextureUtils" /* 13158 */;
+import CheckpointCharacterRiveTraits from "CheckpointCharacterRiveTraits" /* 13325 */;
 import size from "module_2" /* 2 */;
 
 let items = ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14"];

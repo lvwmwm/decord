@@ -1,9 +1,9 @@
-// Module ID: 2120
-// Function ID: 2121
+// Module ID: 2123
+// Function ID: 2124
 // Name: types
 // Dependencies: [2]
 
-// Module 2120 (types)
+// Module 2123 (types)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/nameplates/types.tsx");

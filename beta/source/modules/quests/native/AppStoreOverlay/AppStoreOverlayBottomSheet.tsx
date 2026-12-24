@@ -1,18 +1,18 @@
-// Module ID: 9884
-// Function ID: 9885
+// Module ID: 10075
+// Function ID: 10076
 // Name: AppStoreOverlayBottomSheet
-// Dependencies: [32, 19, 21, 5244, 1500, 8727, 5771, 9741, 5946, 9880, 9885, 7653, 7658, 6996, 2]
+// Dependencies: [32, 19, 21, 5396, 1503, 8907, 5932, 9932, 6107, 10071, 10076, 7816, 7821, 7159, 2]
 // Exports: default
 
-// Module 9884 (AppStoreOverlayBottomSheet)
-import openURLDefault from "openURL" /* 5946 */;
-import AnalyticsActions from "AnalyticsActions" /* 9741 */;
-import AppStoreOverlayContent from "AppStoreOverlayContent" /* 9880 */;
-import AppStoreOverlayBody from "AppStoreOverlayBody" /* 9885 */;
+// Module 10075 (AppStoreOverlayBottomSheet)
+import openURLDefault from "openURL" /* 6107 */;
+import AnalyticsActions from "AnalyticsActions" /* 9932 */;
+import AppStoreOverlayContent from "AppStoreOverlayContent" /* 10071 */;
+import AppStoreOverlayBody from "AppStoreOverlayBody" /* 10076 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;

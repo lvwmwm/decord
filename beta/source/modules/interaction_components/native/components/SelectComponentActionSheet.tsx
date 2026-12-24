@@ -1,21 +1,21 @@
-// Module ID: 12430
-// Function ID: 12431
+// Module ID: 11249
+// Function ID: 11250
 // Name: SelectComponentActionSheet
-// Dependencies: [19, 17, 5093, 5147, 7654, 21, 5244, 575, 7652, 1113, 5776, 9238, 5305, 6857, 6876, 9302, 7353, 5253, 1634, 1500, 6943, 504, 5671, 7653, 7627, 2]
+// Dependencies: [19, 17, 5248, 5300, 7817, 21, 5396, 575, 7815, 1114, 5937, 9429, 5430, 7020, 7039, 9493, 7516, 5405, 1637, 1503, 7106, 504, 5832, 7816, 7790, 2]
 // Exports: default
 
-// Module 12430 (SelectComponentActionSheet)
+// Module 11249 (SelectComponentActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1113 */;
-import react_native2 from "react-native" /* 5305 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
+import intl4 from "intl" /* 1114 */;
+import react_native2 from "react-native" /* 5430 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7817 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -64,7 +64,7 @@ function SelectionHeader(renderIcon) {
     return mapped;
   }, items);
   let label;
-  const BottomSheetTitleHeader = renderIcon(7652).BottomSheetTitleHeader;
+  const BottomSheetTitleHeader = renderIcon(7815).BottomSheetTitleHeader;
   const tmp3 = closure_10;
   const tmp4 = closure_9;
   if (labelComponent != null) {
@@ -74,27 +74,27 @@ function SelectionHeader(renderIcon) {
     label = selectionActionComponent.placeholder;
   }
   if (label == null) {
-    const intl = tmp6(1113).intl;
-    label = intl.string(tmp6(1113).t.Otr6W2);
+    const intl = tmp6(1114).intl;
+    label = intl.string(tmp6(1114).t.Otr6W2);
   }
   let obj = { title: label, subtitle: formatToPlainStringResult, trailing: tmp5Result };
   formatToPlainStringResult = undefined;
   if (tmp2) {
     if (selectionActionComponent.minValues > 0) {
-      const intl2 = tmp6(1113).intl;
+      const intl2 = tmp6(1114).intl;
       let obj2 = { count: selectionActionComponent.minValues };
-      formatToPlainStringResult = intl2.formatToPlainString(tmp6(1113).t.Jmwzdx, obj2);
+      formatToPlainStringResult = intl2.formatToPlainString(tmp6(1114).t.Jmwzdx, obj2);
     }
   }
   tmp5Result = undefined;
   if (tmp2) {
     let str = "primary";
-    const Button = tmp6(5776).Button;
+    const Button = tmp6(5937).Button;
     if (selectButtonDisabled) {
       str = "secondary";
     }
-    let obj3 = { size: "sm", variant: str, disabled: selectButtonDisabled, onPress: submitSelection, text: intl3.string(renderIcon(1113).t.XqMe3N) };
-    intl3 = tmp6(1113).intl;
+    let obj3 = { size: "sm", variant: str, disabled: selectButtonDisabled, onPress: submitSelection, text: intl3.string(renderIcon(1114).t.XqMe3N) };
+    intl3 = tmp6(1114).intl;
     tmp5Result = tmp5(Button, obj3);
   }
   const children = [closure_8(BottomSheetTitleHeader, obj), ];
@@ -129,7 +129,7 @@ function SelectionHeader(renderIcon) {
             }
       };
       tmp5Result3 = undefined;
-      const tmp13 = selectedOptions(9238);
+      const tmp13 = selectedOptions(9429);
       if (tmp2) {
         if (0 !== memo.length) {
           tmp5Result3 = tmp5(onQueryChange, {});
@@ -209,11 +209,11 @@ function SelectionOptionItem(item) {
     trailing: tmp13(tmp14, obj4)
   };
   result = undefined;
-  const TableRow = tmp2(6857).TableRow;
+  const TableRow = tmp2(7020).TableRow;
   if (itemAccessibilityLabel != null) {
     result = itemAccessibilityLabel(item);
   }
-  intl = tmp2(1113).intl;
+  intl = tmp2(1114).intl;
   tmp8Result = null;
   obj2 = { index: index + 1, total };
   if (!skipIcon) {
@@ -234,7 +234,7 @@ function SelectionOptionItem(item) {
   }
   items1 = [renderOptionSuffixResult, ];
   if (clearable) {
-    const FormCheckbox = tmp2(6876).FormCheckbox;
+    const FormCheckbox = tmp2(7039).FormCheckbox;
     if (!selected) {
       selected = false;
     }
@@ -243,7 +243,7 @@ function SelectionOptionItem(item) {
   } else {
     tmp8Result2 = null;
     if (true === selected) {
-      tmp8Result2 = tmp8(tmp2(9302).CheckmarkSmallBoldIcon, { color: "text-brand" });
+      tmp8Result2 = tmp8(tmp2(9493).CheckmarkSmallBoldIcon, { color: "text-brand" });
     }
   }
   items1[1] = tmp8Result2;

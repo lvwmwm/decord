@@ -1,35 +1,35 @@
-// Module ID: 18677
-// Function ID: 18678
+// Module ID: 19082
+// Function ID: 19083
 // Name: GuildsBarGuildFolder
-// Dependencies: [19, 5245, 9092, 5115, 5276, 6097, 18669, 18674, 18666, 21, 5244, 575, 5753, 504, 6708, 5773, 5241, 1089, 1659, 5304, 1712, 5958, 6758, 18678, 18681, 13661, 18688, 1113, 5673, 6635, 6711, 18671, 18689, 2]
+// Dependencies: [19, 5397, 9283, 5260, 5765, 6260, 19074, 19079, 19071, 21, 5396, 575, 5914, 504, 6871, 5934, 5393, 1089, 1662, 5429, 1715, 6119, 6921, 19083, 19086, 14061, 19093, 1114, 5834, 6798, 6874, 19076, 19094, 2]
 
-// Module 18677 (GuildsBarGuildFolder)
+// Module 19082 (GuildsBarGuildFolder)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import intl3 from "intl" /* 1113 */;
-import native from "native" /* 5304 */;
-import useToken from "useToken" /* 5753 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import SortedGuildStore2 from "SortedGuildStore" /* 6097 */;
-import NativeViewDefault from "NativeView" /* 6711 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6758 */;
-import ListUtils from "ListUtils" /* 13661 */;
-import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 18671 */;
+import intl3 from "intl" /* 1114 */;
+import native from "native" /* 5429 */;
+import useToken from "useToken" /* 5914 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import SortedGuildStore2 from "SortedGuildStore" /* 6260 */;
+import NativeViewDefault from "NativeView" /* 6874 */;
+import AssetRegistryDefault from "AssetRegistry" /* 6921 */;
+import ListUtils from "ListUtils" /* 14061 */;
+import GuildsBarFolderMenuItems from "GuildsBarFolderMenuItems" /* 19076 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9092 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18669 */;
-import GuildsBarConstants_mod from "guilds_bar/GuildsBarConstants" /* 18674 */;
-import GuildsBarConstants_mod2 from "GuildsBarConstants" /* 18666 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9283 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 19074 */;
+import GuildsBarConstants_mod from "guilds_bar/GuildsBarConstants" /* 19079 */;
+import GuildsBarConstants_mod2 from "GuildsBarConstants" /* 19071 */;
 import Fragment_mod from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const SortedGuildStore = SortedGuildStore2;
-let set;
+let _undefined, set;
 
 let c10;
 let closure_12;
@@ -42,9 +42,9 @@ let map1;
 let tmp;
 let tmp3;
 let unpackModuleId;
-const ColorUtils = tmp(5241);
-const GuildIcon = tmp(6708);
-const GuildIconDefault = tmp3(6708);
+const ColorUtils = tmp(5393);
+const GuildIcon = tmp(6871);
+const GuildIconDefault = tmp3(6871);
 function MiniGuildIcon(arg0) {
   let guildPreview3;
   let position;
@@ -117,6 +117,7 @@ function TransitionWrapper(fromTop) {
     num = 0;
   }
   sharedValue = useSharedValue(num);
+  const YEETED = tmp(tmp2[19]).TransitionStates.YEETED;
   let items1 = [closure_25, , , , , , , , , , ];
   const useAnimatedStyle = tmp(tmp2[18]).useAnimatedStyle;
   tmp(stateFromStores[18]);
@@ -125,7 +126,7 @@ function TransitionWrapper(fromTop) {
   items1[3] = closure_16;
   items1[4] = closure_24;
   items1[5] = state;
-  items1[6] = tmp(stateFromStores[19]).TransitionStates;
+  items1[6] = YEETED;
   items1[7] = tmp(stateFromStores[20]).scheduleOnRN;
   items1[8] = cleanUp;
   items1[9] = flag;
@@ -143,7 +144,6 @@ function TransitionWrapper(fromTop) {
   [tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20] = items1;
   class GuildsBarGuildFolderTsx4 {
     constructor() {
-      let _undefined;
       let items2;
       let tmp4;
       let tmp5;
@@ -165,7 +165,7 @@ function TransitionWrapper(fromTop) {
           if (tmp) {
             tmp2 = closure_0;
             tmp3 = closure_1;
-            tmp = closure_0 === closure_1.YEETED;
+            tmp = closure_0 === closure_1;
           }
           if (tmp) {
             tmp4 = closure_2;
@@ -177,7 +177,7 @@ function TransitionWrapper(fromTop) {
       }
       const items1 = [tmp5, tmp6, tmp7, tmp8];
       GuildsBarGuildFolderTsx3.__closure = items1;
-      GuildsBarGuildFolderTsx3.__workletHash = 6023937526744;
+      GuildsBarGuildFolderTsx3.__workletHash = 10076097834330;
       GuildsBarGuildFolderTsx3.__initData = tmp4;
       let num = 1;
       let num2 = 0;
@@ -200,7 +200,7 @@ function TransitionWrapper(fromTop) {
   }
   let items2 = [tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20];
   GuildsBarGuildFolderTsx4.__closure = items2;
-  GuildsBarGuildFolderTsx4.__workletHash = 7096753639625;
+  GuildsBarGuildFolderTsx4.__workletHash = 16617748327750;
   GuildsBarGuildFolderTsx4.__initData = tmp10;
   const items3 = [state, sharedValue, stateFromStores, cleanUp];
   const animatedStyle = useAnimatedStyle(GuildsBarGuildFolderTsx4);
@@ -301,8 +301,8 @@ let closure_19 = createStyles.createStyles(() => {
 });
 let closure_21 = { code: "(function GuildsBarGuildFolderTsx1(values){let[withSpring,TRANSITION_PHYSICS]=this.__closure;return{animations:{height:withSpring(values.targetHeight,TRANSITION_PHYSICS,'animate-always')},initialValues:{height:values.currentHeight}};})" };
 let closure_22 = { code: "(function GuildsBarGuildFolderTsx2(){let[backgroundColor]=this.__closure;return{backgroundColor:backgroundColor};})" };
-let closure_24 = { code: "(function GuildsBarGuildFolderTsx3(finished){let[state,TransitionStates,scheduleOnRN,cleanUp]=this.__closure;if(finished&&state===TransitionStates.YEETED)scheduleOnRN(cleanUp);})" };
-let closure_25 = { code: "(function GuildsBarGuildFolderTsx4(){let[withSpring,visible,FOLDER_SPRING_PHYSICS,_worklet_6023937526744_init_data,state,TransitionStates,scheduleOnRN,cleanUp,fromTop,guildItemSize]=this.__closure;return{opacity:withSpring(visible.get(),FOLDER_SPRING_PHYSICS,undefined,function GuildsBarGuildFolderTsx3Factory([_worklet_6023937526744_init_data,state,TransitionStates,scheduleOnRN,cleanUp]){const GuildsBarGuildFolderTsx3=function(finished){if(finished&&state===TransitionStates.YEETED)scheduleOnRN(cleanUp);};GuildsBarGuildFolderTsx3.__closure=[state,TransitionStates,scheduleOnRN,cleanUp];GuildsBarGuildFolderTsx3.__workletHash=6023937526744;GuildsBarGuildFolderTsx3.__initData=_worklet_6023937526744_init_data;return GuildsBarGuildFolderTsx3;}([_worklet_6023937526744_init_data,state,TransitionStates,scheduleOnRN,cleanUp])),transform:[{translateY:withSpring(visible.get()===1?0:fromTop?-guildItemSize:guildItemSize,FOLDER_SPRING_PHYSICS)},{scale:withSpring(visible.get()===1?1:fromTop?0.3:1.3,FOLDER_SPRING_PHYSICS)}]};})" };
+let closure_24 = { code: "(function GuildsBarGuildFolderTsx3(finished){let[state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]=this.__closure;if(finished&&state===workletTransitionStatesYeeted)scheduleOnRN(cleanUp);})" };
+let closure_25 = { code: "(function GuildsBarGuildFolderTsx4(){let[withSpring,visible,FOLDER_SPRING_PHYSICS,_worklet_10076097834330_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp,fromTop,guildItemSize]=this.__closure;return{opacity:withSpring(visible.get(),FOLDER_SPRING_PHYSICS,undefined,function GuildsBarGuildFolderTsx3Factory([_worklet_10076097834330_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]){const GuildsBarGuildFolderTsx3=function(finished){if(finished&&state===workletTransitionStatesYeeted)scheduleOnRN(cleanUp);};GuildsBarGuildFolderTsx3.__closure=[state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp];GuildsBarGuildFolderTsx3.__workletHash=10076097834330;GuildsBarGuildFolderTsx3.__initData=_worklet_10076097834330_init_data;return GuildsBarGuildFolderTsx3;}([_worklet_10076097834330_init_data,state,workletTransitionStatesYeeted,scheduleOnRN,cleanUp])),transform:[{translateY:withSpring(visible.get()===1?0:fromTop?-guildItemSize:guildItemSize,FOLDER_SPRING_PHYSICS)},{scale:withSpring(visible.get()===1?1:fromTop?0.3:1.3,FOLDER_SPRING_PHYSICS)}]};})" };
 let closure_30 = { code: "(function GuildsBarGuildFolderTsx5(values){let[dragDropInProgress,sharedId,id,isDragTarget,withSpring,TRANSITION_PHYSICS]=this.__closure;var _id;const shouldAnimate=dragDropInProgress.get()&&sharedId.get()===\"\"+id&&!isDragTarget;sharedId.set(\"\"+((_id=id)!==null&&_id!==void 0?_id:null));return{animations:{originY:shouldAnimate?withSpring(values.targetOriginY,TRANSITION_PHYSICS,'animate-always'):values.targetOriginY,height:shouldAnimate?withSpring(values.targetHeight,TRANSITION_PHYSICS,'animate-always'):values.targetHeight},initialValues:{originY:values.currentOriginY,height:values.currentHeight}};})" };
 const memoResult = react.memo(function FolderBGInner(color) {
   let folderId;

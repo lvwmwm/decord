@@ -1,13 +1,13 @@
-// Module ID: 5741
-// Function ID: 5742
+// Module ID: 5902
+// Function ID: 5903
 // Name: Dialog
-// Dependencies: [19, 17, 21, 5742, 2]
+// Dependencies: [19, 17, 21, 5903, 2]
 // Exports: Dialog
 
-// Module 5741 (Dialog)
+// Module 5902 (Dialog)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import AccessibilityView2 from "AccessibilityView" /* 5742 */;
+import AccessibilityView2 from "AccessibilityView" /* 5903 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

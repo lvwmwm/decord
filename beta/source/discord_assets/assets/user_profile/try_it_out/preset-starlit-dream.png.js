@@ -1,8 +1,8 @@
-// Module ID: 16674
-// Function ID: 16675
+// Module ID: 17104
+// Function ID: 17105
 // Dependencies: [2]
 
-// Module 16674
+// Module 17104
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/user_profile/try_it_out/preset-starlit-dream.png.js");

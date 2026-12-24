@@ -1,31 +1,31 @@
-// Module ID: 19714
-// Function ID: 19715
+// Module ID: 20045
+// Function ID: 20046
 // Name: AutocompleteScreenUtils
-// Dependencies: [5156, 5186, 1389, 13344, 9111, 1071, 1113, 9085, 5967, 15185, 11498, 10064, 10963, 6812, 13559, 10965, 12436, 12144, 19715, 13337, 5299, 2]
+// Dependencies: [5309, 5338, 1392, 12398, 9302, 1071, 1114, 9276, 6128, 15530, 11918, 10257, 11398, 6975, 13962, 11400, 11256, 12601, 20046, 12391, 5596, 2]
 // Exports: getSearchFilterAuthorTypeIcon, getSearchFilterHasIcon, getSearchQueryChannelIds, getSearchQueryUserIds, toSearchListChannelItem, toSearchListUserItem
 
-// Module 19714 (AutocompleteScreenUtils)
+// Module 20045 (AutocompleteScreenUtils)
 import Constants from "Constants" /* 1071 */;
-import intl10 from "intl" /* 1113 */;
-import UserUtilsDefault from "UserUtils" /* 5299 */;
-import LinkIcon from "LinkIcon" /* 5967 */;
-import ImageIcon from "ImageIcon" /* 6812 */;
-import ForwardingIconDefault from "ForwardingIcon" /* 9085 */;
-import SearchConstants from "SearchConstants" /* 9111 */;
-import AttachmentIcon from "AttachmentIcon" /* 10064 */;
-import VideoIcon from "VideoIcon" /* 10963 */;
-import StickerIcon from "StickerIcon" /* 10965 */;
-import PollsIcon from "PollsIcon" /* 11498 */;
-import RobotIcon from "RobotIcon" /* 12144 */;
-import UserIcon from "UserIcon" /* 12436 */;
-import SearchUtils from "SearchUtils" /* 13337 */;
-import SoundboardIcon from "SoundboardIcon" /* 13559 */;
-import EmbedIcon from "EmbedIcon" /* 15185 */;
-import WebhookIcon from "WebhookIcon" /* 19715 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import UserStore from "UserStore" /* 1389 */;
-import SearchQueryStore from "SearchQueryStore" /* 13344 */;
+import intl10 from "intl" /* 1114 */;
+import UserUtilsDefault from "UserUtils" /* 5596 */;
+import LinkIcon from "LinkIcon" /* 6128 */;
+import ImageIcon from "ImageIcon" /* 6975 */;
+import ForwardingIconDefault from "ForwardingIcon" /* 9276 */;
+import SearchConstants from "SearchConstants" /* 9302 */;
+import AttachmentIcon from "AttachmentIcon" /* 10257 */;
+import UserIcon from "UserIcon" /* 11256 */;
+import VideoIcon from "VideoIcon" /* 11398 */;
+import StickerIcon from "StickerIcon" /* 11400 */;
+import PollsIcon from "PollsIcon" /* 11918 */;
+import SearchUtils from "SearchUtils" /* 12391 */;
+import RobotIcon from "RobotIcon" /* 12601 */;
+import SoundboardIcon from "SoundboardIcon" /* 13962 */;
+import EmbedIcon from "EmbedIcon" /* 15530 */;
+import WebhookIcon from "WebhookIcon" /* 20046 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
+import SearchQueryStore from "SearchQueryStore" /* 12398 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -60,35 +60,35 @@ export function getSearchFilterHasIcon(text) {
   if (intl.string(intl10.t.nrpA5E) === text) {
     return ForwardingIconDefault;
   } else {
-    const intl3 = tmp(1113).intl;
+    const intl3 = tmp(1114).intl;
     if (intl3.string(intl10.t.ZNR2fi) === text) {
       return LinkIcon.LinkIcon;
     } else {
-      const intl4 = tmp(1113).intl;
+      const intl4 = tmp(1114).intl;
       if (intl4.string(intl10.t["20uQR3"]) === text) {
         return EmbedIcon.EmbedIcon;
       } else {
-        const intl5 = tmp(1113).intl;
+        const intl5 = tmp(1114).intl;
         if (intl5.string(intl10.t.L4lxyE) === text) {
           return PollsIcon.PollsIcon;
         } else {
-          const intl6 = tmp(1113).intl;
+          const intl6 = tmp(1114).intl;
           if (intl6.string(intl10.t["AV/v6i"]) === text) {
             return AttachmentIcon.AttachmentIcon;
           } else {
-            const intl7 = tmp(1113).intl;
+            const intl7 = tmp(1114).intl;
             if (intl7.string(intl10.t.XM9XGP) === text) {
               return VideoIcon.VideoIcon;
             } else {
-              const intl8 = tmp(1113).intl;
+              const intl8 = tmp(1114).intl;
               if (intl8.string(intl10.t.TNLcpx) === text) {
                 return ImageIcon.ImageIcon;
               } else {
-                const intl9 = tmp(1113).intl;
+                const intl9 = tmp(1114).intl;
                 if (intl9.string(intl10.t.F8Wf0e) === text) {
                   return SoundboardIcon.SoundboardIcon;
                 } else {
-                  const intl2 = tmp(1113).intl;
+                  const intl2 = tmp(1114).intl;
                   if (intl2.string(intl10.t.PJgX2h) === text) {
                     return StickerIcon.StickerIcon;
                   }
@@ -106,11 +106,11 @@ export function getSearchFilterAuthorTypeIcon(text) {
   if (intl.string(intl10.t.tPZo4p) === text) {
     return UserIcon.UserIcon;
   } else {
-    const intl3 = tmp(1113).intl;
+    const intl3 = tmp(1114).intl;
     if (intl3.string(intl10.t.JL7sRS) === text) {
       return RobotIcon.RobotIcon;
     } else {
-      const intl2 = tmp(1113).intl;
+      const intl2 = tmp(1114).intl;
       if (intl2.string(intl10.t.WjkIKU) === text) {
         return WebhookIcon.WebhookIcon;
       }

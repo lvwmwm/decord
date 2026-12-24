@@ -1,16 +1,16 @@
-// Module ID: 16779
-// Function ID: 16780
+// Module ID: 17209
+// Function ID: 17210
 // Name: useAgeGroupPresentation
-// Dependencies: [1071, 8040, 2195, 5898, 5931, 1113, 2]
+// Dependencies: [1071, 8205, 2198, 6060, 6092, 1114, 2]
 // Exports: handleOpenAgeGatedContentArticle, handleShowAgeVerification, useAgeGroupValueLabel
 
-// Module 16779 (useAgeGroupPresentation)
+// Module 17209 (useAgeGroupPresentation)
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
-import AgeGroup from "AgeGroup" /* 5931 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8040 */;
+import intl4 from "intl" /* 1114 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6060 */;
+import AgeGroup from "AgeGroup" /* 6092 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8205 */;
 import size from "module_2" /* 2 */;
 
 const HelpdeskArticles = Constants.HelpdeskArticles;
@@ -31,13 +31,13 @@ export function useAgeGroupValueLabel() {
   const obj = AgeGroup;
   const ageGroup = obj.useAgeGroup();
   if (AgeGroup.AgeGroup.ADULT === ageGroup) {
-    const intl3 = tmp(1113).intl;
+    const intl3 = tmp(1114).intl;
     return intl3.string(intl4.t.XxRj7f);
   } else if (AgeGroup.AgeGroup.TEEN === ageGroup) {
-    const intl2 = tmp(1113).intl;
+    const intl2 = tmp(1114).intl;
     return intl2.string(intl4.t.sK0dmH);
   } else if (AgeGroup.AgeGroup.UNVERIFIED === ageGroup) {
-    const intl = tmp(1113).intl;
+    const intl = tmp(1114).intl;
     return intl.string(intl4.t.lKDPGA);
   }
 }

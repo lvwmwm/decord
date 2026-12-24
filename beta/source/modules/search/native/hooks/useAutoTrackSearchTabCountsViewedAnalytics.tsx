@@ -1,12 +1,12 @@
-// Module ID: 19711
-// Function ID: 19712
+// Module ID: 20042
+// Function ID: 20043
 // Name: useAutoTrackSearchTabCountsViewedAnalytics
-// Dependencies: [19, 9111, 13351, 2]
+// Dependencies: [19, 9302, 12405, 2]
 // Exports: useAutoTrackSearchTabCountsViewedAnalytics
 
-// Module 19711 (useAutoTrackSearchTabCountsViewedAnalytics)
-import SearchConstants from "SearchConstants" /* 9111 */;
-import TrackingDefault from "Tracking" /* 13351 */;
+// Module 20042 (useAutoTrackSearchTabCountsViewedAnalytics)
+import SearchConstants from "SearchConstants" /* 9302 */;
+import TrackingDefault from "Tracking" /* 12405 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -15,15 +15,16 @@ let result = size.fileFinishedImporting("modules/search/native/hooks/useAutoTrac
 
 export function useAutoTrackSearchTabCountsViewedAnalytics(searchContext) {
   searchContext = searchContext.searchContext;
+  const contextualProperties = searchContext.contextualProperties;
   const visibleTabCounts = searchContext.visibleTabCounts;
   const visibleTabs = searchContext.visibleTabs;
-  let closure_3 = visibleTabs.useRef(visibleTabs);
+  let closure_4 = visibleTabCounts.useRef(visibleTabs);
   const items = [visibleTabs];
-  const effect = visibleTabs.useEffect(() => {
-    closure_3.current = visibleTabs;
+  const effect = visibleTabCounts.useEffect(() => {
+    closure_4.current = visibleTabs;
   }, items);
-  const items1 = [searchContext, visibleTabCounts];
-  const effect1 = visibleTabs.useEffect(() => {
+  const items1 = [searchContext, contextualProperties, visibleTabCounts];
+  const effect1 = visibleTabCounts.useEffect(() => {
     let tmp11;
     let tmp14;
     let tmp17;
@@ -53,7 +54,7 @@ export function useAutoTrackSearchTabCountsViewedAnalytics(searchContext) {
       }, 0);
       if (reduced > 0) {
         const MEMBERS = SearchTabs.MEMBERS;
-        const obj = { searchContext, searchResultTotalCount: reduced, numMemberTabReturnedResults: tmp4, numChannelTabReturnedResults: tmp5, numPeopleTabReturnedResults: tmp8, numMessageTabReturnedResults: tmp11, numMediaTabReturnedResults: tmp14, numFileTabReturnedResults: tmp17, numLinkTabReturnedResults: tmp20 };
+        const obj = { searchContext, contextualProperties, searchResultTotalCount: reduced, numMemberTabReturnedResults: tmp4, numChannelTabReturnedResults: tmp5, numPeopleTabReturnedResults: tmp8, numMessageTabReturnedResults: tmp11, numMediaTabReturnedResults: tmp14, numFileTabReturnedResults: tmp17, numLinkTabReturnedResults: tmp20 };
         tmp4 = null;
         const trackSearchResultReturned = TrackingDefault.trackSearchResultReturned;
         if (null != tmp) {
@@ -64,7 +65,7 @@ export function useAutoTrackSearchTabCountsViewedAnalytics(searchContext) {
           }
           tmp4 = tmp3;
         }
-        const GUILD_CHANNELS = tmp30.GUILD_CHANNELS;
+        const GUILD_CHANNELS = tmp31.GUILD_CHANNELS;
         tmp5 = null;
         if (null != tmp) {
           const current2 = ref.current;
@@ -74,7 +75,7 @@ export function useAutoTrackSearchTabCountsViewedAnalytics(searchContext) {
           }
           tmp5 = tmp7;
         }
-        const PEOPLE = tmp30.PEOPLE;
+        const PEOPLE = tmp31.PEOPLE;
         tmp8 = null;
         if (null != tmp) {
           const current3 = ref.current;
@@ -84,7 +85,7 @@ export function useAutoTrackSearchTabCountsViewedAnalytics(searchContext) {
           }
           tmp8 = tmp10;
         }
-        const MESSAGES = tmp30.MESSAGES;
+        const MESSAGES = tmp31.MESSAGES;
         tmp11 = null;
         if (null != tmp) {
           const current4 = ref.current;
@@ -94,7 +95,7 @@ export function useAutoTrackSearchTabCountsViewedAnalytics(searchContext) {
           }
           tmp11 = tmp13;
         }
-        const MEDIA = tmp30.MEDIA;
+        const MEDIA = tmp31.MEDIA;
         tmp14 = null;
         if (null != tmp) {
           const current5 = ref.current;
@@ -104,7 +105,7 @@ export function useAutoTrackSearchTabCountsViewedAnalytics(searchContext) {
           }
           tmp14 = tmp16;
         }
-        const FILES = tmp30.FILES;
+        const FILES = tmp31.FILES;
         tmp17 = null;
         if (null != tmp) {
           const current6 = ref.current;
@@ -114,7 +115,7 @@ export function useAutoTrackSearchTabCountsViewedAnalytics(searchContext) {
           }
           tmp17 = tmp19;
         }
-        const LINKS = tmp30.LINKS;
+        const LINKS = tmp31.LINKS;
         tmp20 = null;
         if (null != tmp) {
           const current7 = ref.current;

@@ -1,12 +1,12 @@
-// Module ID: 10878
-// Function ID: 10879
+// Module ID: 11078
+// Function ID: 11079
 // Name: conjurePublishEvalConnection
-// Dependencies: [572, 1271, 7823, 2]
+// Dependencies: [572, 1273, 7991, 2]
 // Exports: releasePublishEvalOnTicketRefused, sendConjurePublishEval
 
-// Module 10878 (conjurePublishEvalConnection)
+// Module 11078 (conjurePublishEvalConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import v1 from "v1" /* 1271 */;
+import v1 from "v1" /* 1273 */;
 import size from "module_2" /* 2 */;
 
 function rejectPendingPublishEval(projectId) {
@@ -98,7 +98,7 @@ export function sendConjurePublishEval(projectId, arg1) {
       const result = obj.set(tmp, obj3);
       const tmp3 = require;
       try {
-        const tmp3Result = tmp3(7823);
+        const tmp3Result = tmp3(7991);
         const conjureSocket = tmp3Result.getConjureSocket(tmp);
         const tmp9 = conjureSocket;
         if (null == conjureSocket) {

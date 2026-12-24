@@ -1,12 +1,12 @@
-// Module ID: 1631
-// Function ID: 1632
+// Module ID: 1634
+// Function ID: 1635
 // Name: MetaQuestUtils
-// Dependencies: [1358, 1380, 2]
+// Dependencies: [1360, 1382, 2]
 // Exports: isMetaQuest, isQuestRelease
 
-// Module 1631 (MetaQuestUtils)
-import react_nativeAll from "react-native" /* 1380 */;
-import react_native_mod from "react-native" /* 1358 */;
+// Module 1634 (MetaQuestUtils)
+import react_nativeAll from "react-native" /* 1382 */;
+import react_native_mod from "react-native" /* 1360 */;
 import size from "module_2" /* 2 */;
 
 let react_native = react_native_mod;

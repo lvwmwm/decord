@@ -1,12 +1,12 @@
-// Module ID: 17036
-// Function ID: 17037
+// Module ID: 17461
+// Function ID: 17462
 // Name: ConnectionsTracking
-// Dependencies: [1071, 1258, 2]
+// Dependencies: [1071, 1259, 2]
 // Exports: trackEmptyStateCardClicked
 
-// Module 17036 (ConnectionsTracking)
+// Module 17461 (ConnectionsTracking)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

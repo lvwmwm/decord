@@ -1,12 +1,12 @@
-// Module ID: 19470
-// Function ID: 19471
+// Module ID: 19790
+// Function ID: 19791
 // Name: useConjurePublishScheduleProposal
-// Dependencies: [5, 32, 19, 5423, 504, 15202, 15203, 1113, 4381, 19205, 2]
+// Dependencies: [5, 32, 19, 5550, 504, 11293, 11294, 1114, 4497, 11295, 2]
 // Exports: default
 
-// Module 19470 (useConjurePublishScheduleProposal)
-import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5423 */;
+// Module 19790 (useConjurePublishScheduleProposal)
+import _modDef4497 from "module_4497" /* 4497 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5550 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -56,7 +56,7 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -108,7 +108,7 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp35) {
         dependencyMap = tmp35;
@@ -123,16 +123,16 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
   }), items2);
   let formatToPlainStringResult = null;
   if (trigger.next_run_at > _slicedToArray(react.useState(() => Date.now()), 1)[0]) {
-    let intl = tmp(1113).intl;
+    let intl = tmp(1114).intl;
     const formatToPlainString = intl.formatToPlainString;
     let obj2 = { time: tmpResult.formatPublishScheduleTime(trigger.next_run_at) };
-    const orZDqY = _modDef4381.orZDqY;
-    tmpResult = tmp(19205);
+    const orZDqY = _modDef4497.orZDqY;
+    tmpResult = tmp(11295);
     formatToPlainStringResult = formatToPlainString(orZDqY, obj2);
   }
   let obj3 = { summary: tmpResult2.publishScheduleSummary(trigger.trigger), firstPublish: formatToPlainStringResult, status: tmp5, error: first, onTurnOn: tmp11 };
   tmp11 = undefined;
-  tmpResult2 = tmp(19205);
+  tmpResult2 = tmp(11295);
   if (stateFromStores) {
     let tmp12 = arg2;
     if (tmp12) {

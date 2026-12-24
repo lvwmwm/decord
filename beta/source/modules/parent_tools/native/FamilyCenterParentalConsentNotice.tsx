@@ -1,16 +1,16 @@
-// Module ID: 16950
-// Function ID: 16951
+// Module ID: 17380
+// Function ID: 17381
 // Name: FamilyCenterParentalConsentNotice
-// Dependencies: [19, 21, 5244, 575, 16938, 16939, 5950, 5762, 16951, 1113, 2881, 2]
+// Dependencies: [19, 21, 5396, 575, 17368, 17369, 6111, 5923, 17381, 1114, 2933, 2]
 // Exports: default
 
-// Module 16950 (FamilyCenterParentalConsentNotice)
+// Module 17380 (FamilyCenterParentalConsentNotice)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import FamilyCenterInlineWarningNoticeDefault from "FamilyCenterInlineWarningNotice" /* 16951 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import FamilyCenterInlineWarningNoticeDefault from "FamilyCenterInlineWarningNotice" /* 17381 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -54,13 +54,13 @@ export default function FamilyCenterParentalConsentNotice() {
         const tmp10 = FamilyCenterInlineWarningNoticeDefault;
         const tmp8 = jsx;
         if (0 === daysRemaining) {
-          const intl2 = tmp2(1113).intl;
+          const intl2 = tmp2(1114).intl;
           const obj4 = { learnMoreHook };
-          formatResult = intl2.format(tmp9(2881).S5kmfO, obj4);
+          formatResult = intl2.format(tmp9(2933).S5kmfO, obj4);
         } else {
-          const intl = tmp2(1113).intl;
+          const intl = tmp2(1114).intl;
           const obj5 = { count: daysRemaining, learnMoreHook };
-          formatResult = intl.format(tmp9(2881)["5jm+T3"], obj5);
+          formatResult = intl.format(tmp9(2933)["5jm+T3"], obj5);
         }
         return tmp8(tmp10, obj3);
       }

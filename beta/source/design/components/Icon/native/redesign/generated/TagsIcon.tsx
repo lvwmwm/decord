@@ -1,14 +1,14 @@
-// Module ID: 11538
-// Function ID: 11539
+// Module ID: 11958
+// Function ID: 11959
 // Name: TagsIcon
-// Dependencies: [19, 21, 575, 5957, 11539, 2]
+// Dependencies: [19, 21, 575, 6118, 11959, 2]
 // Exports: TagsIcon
 
-// Module 11538 (TagsIcon)
+// Module 11958 (TagsIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 11539 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 11959 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

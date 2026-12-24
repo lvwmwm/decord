@@ -1,19 +1,19 @@
-// Module ID: 2148
-// Function ID: 2149
+// Module ID: 2151
+// Function ID: 2152
 // Name: ApplicationRecord
-// Dependencies: [1409, 2149, 1408, 2150, 1366, 1083, 2155, 1416, 2156, 11, 2157, 2]
+// Dependencies: [1412, 2152, 1411, 2153, 1368, 1083, 2158, 1419, 2159, 11, 2160, 2]
 // Exports: createExecutable
 
-// Module 2148 (ApplicationRecord)
+// Module 2151 (ApplicationRecord)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import ApplicationConstants from "ApplicationConstants" /* 1366 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import ApplicationOverlayMethodFlags from "ApplicationOverlayMethodFlags" /* 2156 */;
-import Record from "Record" /* 1409 */;
-import CompanyRecord from "CompanyRecord" /* 2149 */;
-import UserRecord from "UserRecord" /* 1408 */;
-import Constants from "Constants" /* 2150 */;
+import ApplicationConstants from "ApplicationConstants" /* 1368 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import ApplicationOverlayMethodFlags from "ApplicationOverlayMethodFlags" /* 2159 */;
+import Record from "Record" /* 1412 */;
+import CompanyRecord from "CompanyRecord" /* 2152 */;
+import UserRecord from "UserRecord" /* 1411 */;
+import Constants from "Constants" /* 2153 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -406,7 +406,6 @@ class ApplicationRecord extends BasicApplicationRecord {
     let guildId;
     let hashes;
     let hook;
-    let icon;
     let installParams;
     let integrationTypesConfig;
     let isDiscoverable;
@@ -438,14 +437,10 @@ class ApplicationRecord extends BasicApplicationRecord {
     if (id == null) {
       id = self.id;
     }
-    let obj = { id, name, icon, splash, overlay, overlayWarn, overlayCompatibilityHook, overlayMethods, hook, aliases, publishers, developers, primarySkuId, storeListingSkuId, guildId, guild, hashes, description, eulaId, slug, coverImage, bot, flags, maxParticipants, tags, embeddedActivityConfig, embeddedSurfaces, type, team, roleConnectionsVerificationUrl, _connectionEntrypointUrl, integrationTypesConfig, isMonetized, storefront_available, termsOfServiceUrl, privacyPolicyUrl, isVerified, customInstallUrl, installParams, isDiscoverable, directoryEntry, categories, linkedGames: tmp5, deepLinkUri, applicationAccountLinkBenefitConfig, conjureProjectId, contentClassification, parentId };
+    let obj = { id, name, icon: undefined !== id.icon ? id.icon : self.icon, splash, overlay, overlayWarn, overlayCompatibilityHook, overlayMethods, hook, aliases, publishers, developers, primarySkuId, storeListingSkuId, guildId, guild, hashes, description, eulaId, slug, coverImage, bot, flags, maxParticipants, tags, embeddedActivityConfig, embeddedSurfaces, type, team, roleConnectionsVerificationUrl, _connectionEntrypointUrl, integrationTypesConfig, isMonetized, storefront_available, termsOfServiceUrl, privacyPolicyUrl, isVerified, customInstallUrl, installParams, isDiscoverable, directoryEntry, categories, linkedGames: tmp5, deepLinkUri, applicationAccountLinkBenefitConfig, conjureProjectId, contentClassification, parentId };
     name = id.name;
     if (name == null) {
       name = self.name;
-    }
-    icon = id.icon;
-    if (icon == null) {
-      icon = self.icon;
     }
     splash = id.splash;
     if (splash == null) {

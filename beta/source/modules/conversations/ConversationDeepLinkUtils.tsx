@@ -1,15 +1,15 @@
-// Module ID: 11991
-// Function ID: 11992
+// Module ID: 12475
+// Function ID: 12476
 // Name: ConversationDeepLinkUtils
-// Dependencies: [5, 5814, 8440, 5807, 5849, 11992, 5806, 11, 11997, 2]
+// Dependencies: [5, 5976, 8610, 5969, 6011, 12476, 5968, 11, 12480, 2]
 // Exports: consumeConversationFocusParam, getConversationPermalink
 
-// Module 11991 (ConversationDeepLinkUtils)
-import ConversationConstants from "ConversationConstants" /* 5807 */;
-import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5814 */;
-import ChannelUtils from "ChannelUtils" /* 5849 */;
+// Module 12475 (ConversationDeepLinkUtils)
+import ConversationConstants from "ConversationConstants" /* 5969 */;
+import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5976 */;
+import ChannelUtils from "ChannelUtils" /* 6011 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import ConversationStore from "ConversationStore" /* 8440 */;
+import ConversationStore from "ConversationStore" /* 8610 */;
 import size from "module_2" /* 2 */;
 
 let c3, c4;
@@ -34,7 +34,7 @@ let obj = function _resolveConversationFocusLink() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -58,7 +58,7 @@ let obj = function _resolveConversationFocusLink() {
             conversation = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === c3) {
           if (arg0 === 1) {
@@ -177,7 +177,7 @@ export function consumeConversationFocusParam(state) {
                   const obj2 = { value, done: true };
                   return obj2;
                 } else {
-                  return { value: "JSON", done: "+95" };
+                  return { value: "JSON", done: null };
                 }
               } else {
                 try {
@@ -225,7 +225,7 @@ export function consumeConversationFocusParam(state) {
                       const conversationFocus = obj.requestConversationFocus();
                     }
                     guildId = 3;
-                    return { value: "JSON", done: "+95" };
+                    return { value: "JSON", done: null };
                   }
                 } catch (tmp16) {
                   guildId = 3;

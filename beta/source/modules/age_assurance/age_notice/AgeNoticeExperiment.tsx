@@ -1,11 +1,11 @@
-// Module ID: 5908
-// Function ID: 5909
+// Module ID: 6070
+// Function ID: 6071
 // Name: AgeNoticeExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1456, 2]
 // Exports: isAgeNoticeEnabled, useIsAgeNoticeEnabled
 
-// Module 5908 (AgeNoticeExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 6070 (AgeNoticeExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-08-tiny-bronco", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

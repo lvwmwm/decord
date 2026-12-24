@@ -1,10 +1,10 @@
-// Module ID: 20432
-// Function ID: 20433
+// Module ID: 20759
+// Function ID: 20760
 // Name: react-native
 // Dependencies: [17, 2]
 // Exports: setIncomingRingtone
 
-// Module 20432 (react-native)
+// Module 20759 (react-native)
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
 

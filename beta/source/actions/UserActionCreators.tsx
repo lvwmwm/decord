@@ -1,21 +1,21 @@
-// Module ID: 7862
-// Function ID: 7863
+// Module ID: 8033
+// Function ID: 8034
 // Name: UserActionCreators
-// Dependencies: [5, 1408, 1389, 1071, 1072, 3, 1287, 572, 5914, 1350, 38, 5915, 2]
+// Dependencies: [5, 1411, 1392, 1071, 1072, 3, 1289, 572, 5770, 1352, 38, 6076, 2]
 // Exports: acceptAgreements, fetchCurrentUser, fetchMutualFriends, fetchProfile, getUser, insertStaticUser, setFlag
 
-// Module 7862 (UserActionCreators)
+// Module 8033 (UserActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import RouteConstants from "RouteConstants" /* 1072 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import AnalyticsSchema from "AnalyticsSchema" /* 1350 */;
-import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5914 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import AnalyticsSchema from "AnalyticsSchema" /* 1352 */;
+import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5770 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserRecord from "UserRecord" /* 1408 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserRecord from "UserRecord" /* 1411 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -47,7 +47,7 @@ let obj = function _fetchProfile() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -83,7 +83,7 @@ let obj = function _fetchProfile() {
               closure_12 = undefined;
               join_request_id = 1;
               signal = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === join_request_id) {
             if (arg0 === 1) {
@@ -169,7 +169,7 @@ let obj = function _fetchProfile() {
             }
             connections_role_id = 0;
             signal = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp87) {
           closure_5 = tmp87;
@@ -203,7 +203,7 @@ obj = function _fetchMutualFriends() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -261,7 +261,7 @@ obj = function _fetchMutualFriends() {
             obj.dispatch(obj11);
             c5 = 0;
             c7 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp29) {
           closure_4 = tmp29;

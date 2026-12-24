@@ -1,24 +1,24 @@
-// Module ID: 11260
-// Function ID: 11261
+// Module ID: 11691
+// Function ID: 11692
 // Name: StickerPickerCategories
-// Dependencies: [32, 19, 17, 5115, 11229, 1071, 1229, 21, 5244, 575, 5068, 6555, 6161, 1258, 6866, 1188, 1416, 6708, 11004, 6820, 5673, 5674, 11194, 11195, 7426, 1113, 11261, 2]
+// Dependencies: [32, 19, 17, 5260, 11660, 1071, 1230, 21, 5396, 575, 5224, 6718, 6324, 1259, 7029, 1189, 1419, 6871, 11437, 6983, 5834, 5835, 11625, 11626, 7589, 1114, 11692, 2]
 // Exports: default
 
-// Module 11260 (StickerPickerCategories)
+// Module 11691 (StickerPickerCategories)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
-import StickersTypes from "StickersTypes" /* 6161 */;
-import StickerPickerStore from "StickerPickerStore" /* 11229 */;
+import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import HapticUtils from "HapticUtils" /* 5834 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5835 */;
+import StickersTypes from "StickersTypes" /* 6324 */;
+import StickerPickerStore from "StickerPickerStore" /* 11660 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildStore from "GuildStore" /* 5260 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -251,21 +251,21 @@ export default function _default(categories) {
   }, items8);
   let obj = { portalHostName: "expression-footer", style, children: items9 };
   items9 = [, ];
-  const obj2 = { estimatedListSize: "windowSize", horizontal: true, itemSize: EXPRESSION_FOOTER_HEIGHT, keyboardShouldPersistTaps: "always", listId: ExpressionPickerViewType.STICKER, onLayout: callback4, onScroll: callback1, placeholderConfig: categoryIndex(11194)(), ref, scrollReporting: "callbacks", sections: memo, renderItem: callback5, showsHorizontalScrollIndicator: false, style: tmp.list };
-  const tmp21 = categoryIndex(11195);
-  items9[0] = closure_14(categoryIndex(7426), obj2);
+  const obj2 = { estimatedListSize: "windowSize", horizontal: true, itemSize: EXPRESSION_FOOTER_HEIGHT, keyboardShouldPersistTaps: "always", listId: ExpressionPickerViewType.STICKER, onLayout: callback4, onScroll: callback1, placeholderConfig: categoryIndex(11625)(), ref, scrollReporting: "callbacks", sections: memo, renderItem: callback5, showsHorizontalScrollIndicator: false, style: tmp.list };
+  const tmp21 = categoryIndex(11626);
+  items9[0] = closure_14(categoryIndex(7589), obj2);
   let tmp22Result = null != first && first1;
   const tmp17 = categoryIndex;
   const tmp20 = closure_15;
   if (tmp22Result) {
-    const obj3 = { onPress: callback3, accessibilityRole: "button", accessibilityLabel: intl.string(categories(1113).t.rzCcjK), children: closure_14(closure_5, obj4) };
-    const PressableOpacity = categories(6866).PressableOpacity;
-    intl = categories(1113).intl;
+    const obj3 = { onPress: callback3, accessibilityRole: "button", accessibilityLabel: intl.string(categories(1114).t.rzCcjK), children: closure_14(closure_5, obj4) };
+    const PressableOpacity = categories(7029).PressableOpacity;
+    intl = categories(1114).intl;
     obj4 = { style: items10, children: closure_14(Icon, obj5) };
     items10 = [, ];
     ({ item: arr11[0], fadedItem: arr11[1] } = tmp);
-    obj5 = { style: tmp.guildIcon, source: tmp17(11261) };
-    Icon = categories(1188).Icon;
+    obj5 = { style: tmp.guildIcon, source: tmp17(11692) };
+    Icon = categories(1189).Icon;
     tmp22Result = tmp22(PressableOpacity, obj3);
   }
   items9[1] = tmp22Result;

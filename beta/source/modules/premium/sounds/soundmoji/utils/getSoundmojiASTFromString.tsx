@@ -1,17 +1,17 @@
-// Module ID: 6742
-// Function ID: 6743
+// Module ID: 6905
+// Function ID: 6906
 // Name: getSoundmojiASTFromString
-// Dependencies: [5448, 6168, 1071, 6743, 6744, 6746, 6749, 1416, 2]
+// Dependencies: [5591, 6331, 1071, 6906, 6907, 6909, 6912, 1419, 2]
 // Exports: default, getSoundmojiFromMessage
 
-// Module 6742 (getSoundmojiASTFromString)
+// Module 6905 (getSoundmojiASTFromString)
 import Constants from "Constants" /* 1071 */;
-import AvatarUtils from "AvatarUtils" /* 1416 */;
-import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 6743 */;
-import isSoundValidDefault from "isSoundValid" /* 6744 */;
-import getSoundStringDefault from "getSoundString" /* 6749 */;
-import SoundboardStore from "SoundboardStore" /* 5448 */;
-import MessageStore from "MessageStore" /* 6168 */;
+import AvatarUtils from "AvatarUtils" /* 1419 */;
+import SoundmojiRenderingExperiment from "SoundmojiRenderingExperiment" /* 6906 */;
+import isSoundValidDefault from "isSoundValid" /* 6907 */;
+import getSoundStringDefault from "getSoundString" /* 6912 */;
+import SoundboardStore from "SoundboardStore" /* 5591 */;
+import MessageStore from "MessageStore" /* 6331 */;
 import size from "module_2" /* 2 */;
 
 const MessageStates = Constants.MessageStates;
@@ -34,7 +34,7 @@ export default function getSoundmojiASTFromString(soundId, guildId) {
     const tmp8 = importDefault;
     if (null != messageId) {
       if (null != channelId) {
-        const tmp16 = tmp8(6746)(channelId, messageId, soundId[2], soundboardSounds);
+        const tmp16 = tmp8(6909)(channelId, messageId, soundId[2], soundboardSounds);
         tmp5 = tmp16;
         if (tmp9) {
           tmp5 = tmp16;
@@ -88,7 +88,7 @@ export default function getSoundmojiASTFromString(soundId, guildId) {
     emojiURL = undefined;
     if (null != emojiId1) {
       let emojiId2;
-      const getEmojiURL = tmp3(1416).getEmojiURL;
+      const getEmojiURL = tmp3(1419).getEmojiURL;
       AvatarUtils;
       if (tmp5 != null) {
         emojiId2 = tmp5.emojiId;
@@ -108,7 +108,7 @@ export function getSoundmojiFromMessage(guildId, channelId, messageId, soundId, 
     const tmp8 = importDefault;
     if (null != messageId) {
       if (null != channelId) {
-        const tmp16 = tmp8(6746)(channelId, messageId, soundId, arg4);
+        const tmp16 = tmp8(6909)(channelId, messageId, soundId, arg4);
         if (tmp9) {
           if (null == tmp16) {
             const message = MessageStore.getMessage(channelId, messageId);

@@ -1,46 +1,47 @@
-// Module ID: 16645
-// Function ID: 16646
+// Module ID: 17075
+// Function ID: 17076
 // Name: CustomizeBadgesSheet
-// Dependencies: [19, 17, 8717, 1389, 8907, 1071, 7654, 1391, 21, 5244, 575, 5673, 10053, 16646, 10052, 1113, 6986, 6984, 5975, 6859, 14015, 5762, 14017, 9168, 7345, 1659, 5788, 6696, 15943, 1712, 10054, 7024, 5253, 1634, 504, 2180, 7667, 7694, 7656, 10252, 10129, 8906, 1258, 8912, 5953, 7653, 13081, 16647, 6702, 7652, 6996, 2]
+// Dependencies: [19, 17, 8897, 1392, 9093, 1071, 7817, 1394, 21, 5396, 575, 5834, 10246, 17076, 10245, 1114, 7149, 7147, 6136, 7022, 14388, 5923, 14390, 9359, 7508, 1662, 5949, 6859, 16385, 1715, 10247, 15422, 7187, 5405, 1637, 504, 2183, 7832, 7859, 7819, 10446, 10322, 9092, 1259, 9098, 6114, 7816, 17077, 6865, 7815, 7159, 2]
 // Exports: default
 
-// Module 16645 (CustomizeBadgesSheet)
+// Module 17075 (CustomizeBadgesSheet)
 import nativeDefault from "native" /* 575 */;
-import intl7 from "intl" /* 1113 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import CircleInformationIcon2 from "CircleInformationIcon" /* 5975 */;
-import timingPresets from "timingPresets" /* 6696 */;
-import Card_Card from "Card/Card" /* 6859 */;
-import EyeSlashIcon2 from "EyeSlashIcon" /* 6984 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8906 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 8912 */;
-import native from "native" /* 9168 */;
-import ContextMenu2 from "ContextMenu" /* 10052 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 10053 */;
-import ContextMenuState from "ContextMenuState" /* 10054 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10129 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10252 */;
-import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14015 */;
-import BadgeUtils from "BadgeUtils" /* 14017 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 15943 */;
-import BadgeGrid from "BadgeGrid" /* 16646 */;
+import intl7 from "intl" /* 1114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5405 */;
+import HapticUtils from "HapticUtils" /* 5834 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import CircleInformationIcon2 from "CircleInformationIcon" /* 6136 */;
+import timingPresets from "timingPresets" /* 6859 */;
+import Card_Card from "Card/Card" /* 7022 */;
+import EyeSlashIcon2 from "EyeSlashIcon" /* 7147 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7817 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9092 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9098 */;
+import native from "native" /* 9359 */;
+import ContextMenu2 from "ContextMenu" /* 10245 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 10246 */;
+import ContextMenuState from "ContextMenuState" /* 10247 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10322 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10446 */;
+import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14388 */;
+import BadgeUtils from "BadgeUtils" /* 14390 */;
+import useReorderAutoScroll from "useReorderAutoScroll" /* 15422 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 16385 */;
+import BadgeGrid from "BadgeGrid" /* 17076 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
-import UserStore from "UserStore" /* 1389 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8897 */;
+import UserStore from "UserStore" /* 1392 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9093 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let gesture, set, set2;
@@ -92,13 +93,13 @@ function BadgeVisibilityMenu(badge) {
   };
   const tmp = gesture;
   if (flag) {
-    EyeSlashIcon = tmp2(6986).EyeIcon;
+    EyeSlashIcon = tmp2(7149).EyeIcon;
   } else {
-    EyeSlashIcon = tmp2(6984).EyeSlashIcon;
+    EyeSlashIcon = tmp2(7147).EyeSlashIcon;
   }
   const obj2 = { items, align: str, disableGesture: true, triggerOnLongPress: true, children };
   items = [obj];
-  const result = index % tmp2(16646).BADGE_GRID_COLUMNS;
+  const result = index % tmp2(17076).BADGE_GRID_COLUMNS;
   str = "right";
   if (0 !== result) {
     let str2 = "above";
@@ -156,7 +157,7 @@ function BadgeTileContent(badge) {
 }
 ({ Platform, View: closure_4 } = react_native);
 ({ AnalyticEvents: metroImportAll, AnalyticsObjects: c9, AnalyticsPages: c10, AnalyticsSections: unpackModuleId } = Constants);
-const constants3 = ActionSheetConstants.ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
+let closure_12 = ActionSheetConstants.ACTION_SHEET_MINIMUM_BOTTOM_PADDING;
 const PremiumUpsellTypes = PremiumConstants.PremiumUpsellTypes;
 ({ jsx: closure_14, jsxs: closure_15 } = Fragment);
 let createStyles = createStyles_mod;
@@ -215,14 +216,14 @@ let closure_21 = react.memo(function FixedBadgeTile(badge) {
         ref = ref.ref;
       }
       let obj = { ref, accessibilityLabel: formatToPlainString(hidden ? t["dXg/Dl"] : t["21W3EN"], obj2), accessibilityActions, onAccessibilityAction: prop, onPress, onLongPress: fn, delayLongPress: ContextMenuConstants.CONTEXT_MENU_LONG_PRESS_DURATION_MS, style: items1, children: tmp(BadgeTileContent, { badge, alwaysVisible }) };
-      const intl = tmp2(1113).intl;
+      const intl = tmp2(1114).intl;
       formatToPlainString = intl.formatToPlainString;
       hidden = badge.hidden;
-      t = tmp2(1113).t;
+      t = tmp2(1114).t;
       let stringResult;
       obj2 = { badgeName: badge.name, position: index + 1 };
       if (alwaysVisible) {
-        const intl2 = tmp2(1113).intl;
+        const intl2 = tmp2(1114).intl;
         const string = intl2.string;
         const tmp2Result = BadgeUtils;
         stringResult = string(tmp2Result.getAlwaysVisibleCopy(tmp8));
@@ -282,12 +283,12 @@ let closure_21 = react.memo(function FixedBadgeTile(badge) {
 });
 let closure_22 = { code: "(function CustomizeBadgesSheetTsx2(){let[orderShared,badgeId,getSlotOffset,slotOffset,tileSize]=this.__closure;const slot=orderShared.get().indexOf(badgeId);return slot<0?null:getSlotOffset(slot+slotOffset,tileSize);})" };
 let closure_23 = { code: "(function CustomizeBadgesSheetTsx3(target,previousTarget){let[isThisTileDragging,positionX,withTiming,timingStandard,positionY]=this.__closure;if(target==null||isThisTileDragging.get()){return;}if(target.x!==(previousTarget===null||previousTarget===void 0?void 0:previousTarget.x)){positionX.set(withTiming(target.x,timingStandard));}if(target.y!==(previousTarget===null||previousTarget===void 0?void 0:previousTarget.y)){positionY.set(withTiming(target.y,timingStandard));}})" };
-let closure_24 = { code: "(function CustomizeBadgesSheetTsx4(){let[orderShared,tileSize,BADGE_GRID_GAP,clamp,positionX,BADGE_GRID_COLUMNS,positionY,slotOffset,moveBadgeInDisplayOrder,badgeId,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes]=this.__closure;const order=orderShared.get();const step=tileSize+BADGE_GRID_GAP;const column=clamp(Math.floor((positionX.get()+tileSize/2)/step),0,BADGE_GRID_COLUMNS-1);const row=Math.max(Math.floor((positionY.get()+tileSize/2)/step),0);const to=clamp(row*BADGE_GRID_COLUMNS+column-slotOffset,0,order.length-1);const next=moveBadgeInDisplayOrder(order,order.indexOf(badgeId),to);if(next!==order){orderShared.set(next);scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.DRAG_AND_DROP_MOVE);}})" };
+let closure_24 = { code: "(function CustomizeBadgesSheetTsx4(){let[orderShared,tileSize,BADGE_GRID_GAP,clamp,positionX,BADGE_GRID_COLUMNS,positionY,slotOffset,moveBadgeInDisplayOrder,badgeId,scheduleOnRN,triggerHapticFeedback,workletHapticFeedbackTypesDragAndDropMove]=this.__closure;const order=orderShared.get();const step=tileSize+BADGE_GRID_GAP;const column=clamp(Math.floor((positionX.get()+tileSize/2)/step),0,BADGE_GRID_COLUMNS-1);const row=Math.max(Math.floor((positionY.get()+tileSize/2)/step),0);const to=clamp(row*BADGE_GRID_COLUMNS+column-slotOffset,0,order.length-1);const next=moveBadgeInDisplayOrder(order,order.indexOf(badgeId),to);if(next!==order){orderShared.set(next);scheduleOnRN(triggerHapticFeedback,workletHapticFeedbackTypesDragAndDropMove);}})" };
 let closure_25 = { code: "(function CustomizeBadgesSheetTsx5(){let[scrollOffset]=this.__closure;return scrollOffset.get();})" };
 let closure_26 = { code: "(function CustomizeBadgesSheetTsx6(offset,previousOffset){let[isThisTileDragging,positionY,reslot]=this.__closure;if(previousOffset==null||!isThisTileDragging.get()){return;}positionY.set(positionY.get()+(offset-previousOffset));reslot();})" };
-let closure_27 = { code: "(function handleStart_CustomizeBadgesSheetTsx7(){let[isAnyDragActive,isThisTileDragging,scheduleOnRN,hideContextMenu,dragOrigin,positionX,positionY,measure,scrollRef,dragViewport,scale,withTiming,DRAG_SCALE,timingStandard,triggerHapticFeedback,HapticFeedbackTypes]=this.__closure;if(isAnyDragActive.get()&&!isThisTileDragging.get()){return;}scheduleOnRN(hideContextMenu);isAnyDragActive.set(true);isThisTileDragging.set(true);dragOrigin.set({x:positionX.get(),y:positionY.get()});const viewport=measure(scrollRef);dragViewport.set(viewport==null?null:{pageY:viewport.pageY,height:viewport.height});scale.set(withTiming(DRAG_SCALE,timingStandard));scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.DRAG_AND_DROP_START);})" };
-let closure_28 = { code: "(function handleChange_CustomizeBadgesSheetTsx8(event){let[isThisTileDragging,positionX,positionY,reslot,dragViewport,AUTO_SCROLL_EDGE_SIZE,autoScrollSpeed,clamp]=this.__closure;if(!isThisTileDragging.get()){return;}positionX.set(positionX.get()+event.changeX);positionY.set(positionY.get()+event.changeY);reslot();const viewport=dragViewport.get();if(viewport==null){return;}const fromTop=event.absoluteY-viewport.pageY;const fromBottom=viewport.pageY+viewport.height-event.absoluteY;if(fromTop<AUTO_SCROLL_EDGE_SIZE){autoScrollSpeed.set(-1+clamp(fromTop,0,AUTO_SCROLL_EDGE_SIZE)/AUTO_SCROLL_EDGE_SIZE);}else if(fromBottom<AUTO_SCROLL_EDGE_SIZE){autoScrollSpeed.set(1-clamp(fromBottom,0,AUTO_SCROLL_EDGE_SIZE)/AUTO_SCROLL_EDGE_SIZE);}else{autoScrollSpeed.set(0);}})" };
-let closure_29 = { code: "(function handleFinalize_CustomizeBadgesSheetTsx9(){let[isThisTileDragging,autoScrollSpeed,dragViewport,orderShared,badgeId,getSlotOffset,slotOffset,tileSize,positionX,withTiming,timingStandard,positionY,scale,isAnyDragActive,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes,onCommitOrder]=this.__closure;if(!isThisTileDragging.get()){return;}autoScrollSpeed.set(0);dragViewport.set(null);const order=orderShared.get();const slot=order.indexOf(badgeId);if(slot>=0){const target=getSlotOffset(slot+slotOffset,tileSize);positionX.set(withTiming(target.x,timingStandard));positionY.set(withTiming(target.y,timingStandard));}scale.set(withTiming(1,timingStandard));isThisTileDragging.set(false);isAnyDragActive.set(false);scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.DRAG_AND_DROP_END);scheduleOnRN(onCommitOrder,order);})" };
+let closure_27 = { code: "(function handleStart_CustomizeBadgesSheetTsx7(){let[isAnyDragActive,isThisTileDragging,scheduleOnRN,hideContextMenu,dragOrigin,positionX,positionY,measure,scrollRef,dragViewport,scale,withTiming,DRAG_SCALE,timingStandard,triggerHapticFeedback,workletHapticFeedbackTypesDragAndDropStart]=this.__closure;if(isAnyDragActive.get()&&!isThisTileDragging.get()){return;}scheduleOnRN(hideContextMenu);isAnyDragActive.set(true);isThisTileDragging.set(true);dragOrigin.set({x:positionX.get(),y:positionY.get()});const viewport=measure(scrollRef);dragViewport.set(viewport==null?null:{pageY:viewport.pageY,height:viewport.height});scale.set(withTiming(DRAG_SCALE,timingStandard));scheduleOnRN(triggerHapticFeedback,workletHapticFeedbackTypesDragAndDropStart);})" };
+let closure_28 = { code: "(function handleChange_CustomizeBadgesSheetTsx8(event){let[isThisTileDragging,positionX,positionY,reslot,autoScrollSpeed,getAutoScrollSpeed,dragViewport]=this.__closure;if(!isThisTileDragging.get()){return;}positionX.set(positionX.get()+event.changeX);positionY.set(positionY.get()+event.changeY);reslot();autoScrollSpeed.set(getAutoScrollSpeed(event.absoluteY,dragViewport.get()));})" };
+let closure_29 = { code: "(function handleFinalize_CustomizeBadgesSheetTsx9(){let[isThisTileDragging,autoScrollSpeed,dragViewport,orderShared,badgeId,getSlotOffset,slotOffset,tileSize,positionX,withTiming,timingStandard,positionY,scale,isAnyDragActive,scheduleOnRN,triggerHapticFeedback,workletHapticFeedbackTypesDragAndDropEnd,onCommitOrder]=this.__closure;if(!isThisTileDragging.get()){return;}autoScrollSpeed.set(0);dragViewport.set(null);const order=orderShared.get();const slot=order.indexOf(badgeId);if(slot>=0){const target=getSlotOffset(slot+slotOffset,tileSize);positionX.set(withTiming(target.x,timingStandard));positionY.set(withTiming(target.y,timingStandard));}scale.set(withTiming(1,timingStandard));isThisTileDragging.set(false);isAnyDragActive.set(false);scheduleOnRN(triggerHapticFeedback,workletHapticFeedbackTypesDragAndDropEnd);scheduleOnRN(onCommitOrder,order);})" };
 let closure_30 = { code: "(function CustomizeBadgesSheetTsx10(){let[handleStart]=this.__closure;handleStart();})" };
 let closure_31 = { code: "(function CustomizeBadgesSheetTsx11(event){let[handleChange]=this.__closure;handleChange(event);})" };
 let closure_32 = { code: "(function CustomizeBadgesSheetTsx12(){let[handleFinalize]=this.__closure;handleFinalize();})" };
@@ -452,6 +453,7 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
     CustomizeBadgesSheetTsx3.__workletHash = 7747025592280;
     CustomizeBadgesSheetTsx3.__initData = tmp24;
     const animatedReaction = useAnimatedReaction(CustomizeBadgesSheetTsx2, CustomizeBadgesSheetTsx3);
+    const DRAG_AND_DROP_MOVE = tmp2(tmp[11]).HapticFeedbackTypes.DRAG_AND_DROP_MOVE;
     const tmp31 = items15;
     let items4 = [items15, orderShared, tileSize, , , , , , , , , , , ];
     const useCallback = slotOffset.useCallback;
@@ -465,7 +467,7 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
     items4[10] = badge_id;
     items4[11] = tmp2(tmp[29]).scheduleOnRN;
     items4[12] = tmp2(tmp[11]).triggerHapticFeedback;
-    items4[13] = tmp2(tmp[11]).HapticFeedbackTypes;
+    items4[13] = DRAG_AND_DROP_MOVE;
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -491,15 +493,15 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
         const obj = _undefined;
         if (tmp4 !== value) {
           const result = obj.set(tmp4);
-          _undefined6(c11, _undefined7.DRAG_AND_DROP_MOVE);
+          _undefined6(c11, c12);
         }
       }
     }
     let items5 = [tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46];
     CustomizeBadgesSheetTsx4.__closure = items5;
-    CustomizeBadgesSheetTsx4.__workletHash = 12359820987198;
+    CustomizeBadgesSheetTsx4.__workletHash = 13780211653388;
     CustomizeBadgesSheetTsx4.__initData = tmp33;
-    let items6 = [badge_id, orderShared, slotOffset, tileSize, sharedValue2, sharedValue3];
+    let items6 = [badge_id, orderShared, slotOffset, tileSize, sharedValue2, sharedValue3, DRAG_AND_DROP_MOVE];
     callback = useCallback(CustomizeBadgesSheetTsx4, items6);
     const tmp48 = closure_25;
     let items7 = [closure_25, scrollOffset];
@@ -588,17 +590,17 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
       let tmp57;
       let tmp58;
       let tmp59;
-      let tmp60;
       let tmp9;
+      let tmp2 = dependencyMap;
       const items = [closure_27, isDragActive, , , , , , , , , , , , , , , ];
-      let tmp2 = sharedValue;
       items[2] = sharedValue;
-      items[3] = _mod1712.scheduleOnRN;
+      const DRAG_AND_DROP_START = HapticUtils.HapticFeedbackTypes.DRAG_AND_DROP_START;
+      items[3] = _mod1715.scheduleOnRN;
       items[4] = ContextMenuState.hideContextMenu;
       items[5] = sharedValue4;
       items[6] = sharedValue2;
       items[7] = sharedValue3;
-      items[8] = _mod1659.measure;
+      items[8] = _mod1662.measure;
       items[9] = scrollRef;
       items[10] = sharedValue1;
       items[11] = sharedValue5;
@@ -606,7 +608,7 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
       items[13] = 1.05;
       items[14] = timingPresets.timingStandard;
       items[15] = HapticUtils.triggerHapticFeedback;
-      items[16] = HapticUtils.HapticFeedbackTypes;
+      items[16] = DRAG_AND_DROP_START;
       [tmp9, tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25] = items;
       function handleStart() {
         const obj = _undefined;
@@ -628,40 +630,40 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
           }
           set2(tmp16);
           const result3 = _undefined9.set(_undefined10(c12, c13));
-          tmp2(c14, _undefined11.DRAG_AND_DROP_START);
+          tmp2(c14, c15);
         }
       }
       const items1 = [tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25];
       handleStart.__closure = items1;
-      handleStart.__workletHash = 76261641207;
+      handleStart.__workletHash = 13831002190516;
       handleStart.__initData = tmp9;
-      const items2 = [closure_28, tmp2, sharedValue2, tmp6, callback, tmp7, 80, autoScrollSpeed, ];
-      items2[8] = _mod1659.clamp;
-      [tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35] = items2;
+      const items2 = [closure_28, tmp4, sharedValue2, tmp6, callback, autoScrollSpeed, , ];
+      items2[6] = useReorderAutoScroll.getAutoScrollSpeed;
+      items2[7] = sharedValue1;
+      [tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34] = items2;
       function handleChange(changeX) {
         if (_undefined.get()) {
           const result = _undefined2.set(_undefined2.get() + changeX.changeX);
           const result1 = _undefined3.set(_undefined3.get() + changeX.changeY);
           _undefined4();
-          const value = _undefined5.get();
-          if (null != value) {
-            const diff = changeX.absoluteY - value.pageY;
-            const diff1 = value.pageY + value.height - changeX.absoluteY;
-            if (diff < c5) {
-              const result2 = _undefined6.set(_undefined7(diff, 0, tmp21) / tmp21 - 1);
-            } else if (diff1 < c5) {
-              const result3 = _undefined6.set(1 - _undefined7(diff1, 0, tmp21) / tmp21);
-            } else {
-              const result4 = _undefined6.set(0);
-            }
-          }
+          const result2 = _undefined5.set(_undefined6(changeX.absoluteY, _undefined7.get()));
         }
       }
-      const items3 = [tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35];
+      const items3 = [tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34];
       handleChange.__closure = items3;
-      handleChange.__workletHash = 3274388629829;
+      handleChange.__workletHash = 11604279231606;
       handleChange.__initData = tmp27;
-      const items4 = [closure_29, tmp2, autoScrollSpeed, tmp7, orderShared, badge_id, getSlotOffset, slotOffset, tileSize, sharedValue2, tmp3(5788).withTiming, tmp3(6696).timingStandard, tmp6, sharedValue5, isDragActive, tmp3(1712).scheduleOnRN, tmp3(5673).triggerHapticFeedback, tmp3(5673).HapticFeedbackTypes, onCommitOrder];
+      const items4 = [closure_29, tmp4, autoScrollSpeed, tmp7, orderShared, badge_id, getSlotOffset, slotOffset, tileSize, sharedValue2, , , , , , , , , ];
+      const DRAG_AND_DROP_END = tmp(5834).HapticFeedbackTypes.DRAG_AND_DROP_END;
+      items4[10] = timing_timing.withTiming;
+      items4[11] = timingPresets.timingStandard;
+      items4[12] = sharedValue3;
+      items4[13] = sharedValue5;
+      items4[14] = isDragActive;
+      items4[15] = _mod1715.scheduleOnRN;
+      items4[16] = HapticUtils.triggerHapticFeedback;
+      items4[17] = DRAG_AND_DROP_END;
+      items4[18] = onCommitOrder;
       let c1;
       let c2;
       let c3;
@@ -679,7 +681,7 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
       let c15;
       let c16;
       let c17;
-      [tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54] = items4;
+      [tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53] = items4;
       function handleFinalize() {
         const obj = _undefined;
         if (_undefined.get()) {
@@ -695,18 +697,18 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
           const result4 = _undefined9.set(_undefined7(1, c10));
           const result5 = obj.set(false);
           const result6 = _undefined10.set(false);
-          _undefined11(c15, _undefined12.DRAG_AND_DROP_END);
+          _undefined11(c15, c16);
           _undefined11(c17, value);
         }
       }
-      const items5 = [tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54];
+      const items5 = [tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53];
       handleFinalize.__closure = items5;
-      handleFinalize.__workletHash = 3320936971344;
-      handleFinalize.__initData = tmp36;
-      const Gesture = tmp3(7024).Gesture;
+      handleFinalize.__workletHash = 1234007653244;
+      handleFinalize.__initData = tmp35;
+      const Gesture = tmp(7187).Gesture;
       const items6 = [closure_30, handleStart];
       let c0;
-      [tmp55, tmp56] = items6;
+      [tmp54, tmp55] = items6;
       const PanResult = Gesture.Pan();
       const minDistanceResult = PanResult.minDistance(8);
       class CustomizeBadgesSheetTsx10 {
@@ -714,36 +716,36 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
           _undefined();
         }
       }
-      const items7 = [tmp56];
+      const items7 = [tmp55];
       CustomizeBadgesSheetTsx10.__closure = items7;
       CustomizeBadgesSheetTsx10.__workletHash = 13419120968383;
-      CustomizeBadgesSheetTsx10.__initData = tmp55;
+      CustomizeBadgesSheetTsx10.__initData = tmp54;
       const items8 = [closure_31, handleChange];
       c0 = undefined;
-      [tmp57, tmp58] = items8;
+      [tmp56, tmp57] = items8;
       const onStartResult = minDistanceResult.onStart(CustomizeBadgesSheetTsx10);
       class CustomizeBadgesSheetTsx11 {
         constructor(arg0) {
           _undefined(arg0);
         }
       }
-      const items9 = [tmp58];
+      const items9 = [tmp57];
       CustomizeBadgesSheetTsx11.__closure = items9;
       CustomizeBadgesSheetTsx11.__workletHash = 13081817689214;
-      CustomizeBadgesSheetTsx11.__initData = tmp57;
+      CustomizeBadgesSheetTsx11.__initData = tmp56;
       const items10 = [closure_32, handleFinalize];
       c0 = undefined;
-      [tmp59, tmp60] = items10;
+      [tmp58, tmp59] = items10;
       const onChangeResult = onStartResult.onChange(CustomizeBadgesSheetTsx11);
       class CustomizeBadgesSheetTsx12 {
         constructor() {
           _undefined();
         }
       }
-      const items11 = [tmp60];
+      const items11 = [tmp59];
       CustomizeBadgesSheetTsx12.__closure = items11;
       CustomizeBadgesSheetTsx12.__workletHash = 2105939311037;
-      CustomizeBadgesSheetTsx12.__initData = tmp59;
+      CustomizeBadgesSheetTsx12.__initData = tmp58;
       return onChangeResult.onFinalize(CustomizeBadgesSheetTsx12);
     }, items11);
     const tmp59 = closure_33;
@@ -753,7 +755,6 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
     c2 = undefined;
     c3 = undefined;
     c4 = undefined;
-    const tmp60 = items12;
     [tmp61, tmp62, tmp63, tmp64, tmp65, tmp66] = items12;
     const tmp2Result12 = tmp2(tmp[25]);
     class CustomizeBadgesSheetTsx13 {
@@ -805,8 +806,8 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
         const value = orderShared.get();
         index = value.indexOf(badge_id);
         let num2 = 1;
-        const clamp = _mod1659.clamp;
-        _mod1659;
+        const clamp = _mod1662.clamp;
+        _mod1662;
         const obj = orderShared;
         if ("moveup" === actionName) {
           num2 = -1;
@@ -817,9 +818,9 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
         if (result !== value) {
           const result1 = obj.set(result);
           onCommitOrder(result);
-          const AccessibilityAnnouncer = tmp4(5253).AccessibilityAnnouncer;
+          const AccessibilityAnnouncer = tmp4(5405).AccessibilityAnnouncer;
           const announce = AccessibilityAnnouncer.announce;
-          const intl = tmp4(1113).intl;
+          const intl = tmp4(1114).intl;
           const obj2 = { from: index + slotOffset + 1, to: clampResult + slotOffset + 1 };
           announce(intl.formatToPlainString(intl7.t.qPHr0x, obj2));
         }
@@ -853,7 +854,7 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
       badge = ref;
       const tmp = sharedValue;
       let obj = { gesture, children: tmp(View, obj2) };
-      const GestureDetector = badge(tileSize[31]).GestureDetector;
+      const GestureDetector = badge(tileSize[32]).GestureDetector;
       obj2 = { style: items, children: tmp(PressableScale, obj3) };
       items = [position.position, , ];
       size = { width: tileSize, height: tileSize };
@@ -942,9 +943,6 @@ let closure_34 = react.memo(function DraggableBadgeTile(badge) {
     throw new TypeError("Trying to call a non-function");
   }
 });
-let closure_35 = { code: "(function CustomizeBadgesSheetTsx14({timeSincePreviousFrame:timeSincePreviousFrame}){let[autoScrollSpeed,autoScrollElapsed,MS_PER_FRAME_60FPS,AUTO_SCROLL_PIXELS_PER_SECOND,scrollTo,scrollRef,roundToNearestPixel,scrollOffset]=this.__closure;const speed=autoScrollSpeed.get();if(speed===0||timeSincePreviousFrame==null||timeSincePreviousFrame<=0){return;}autoScrollElapsed.set(autoScrollElapsed.get()+timeSincePreviousFrame);const elapsed=autoScrollElapsed.get();if(elapsed<MS_PER_FRAME_60FPS){return;}autoScrollElapsed.set(0);const delta=speed*AUTO_SCROLL_PIXELS_PER_SECOND*elapsed/1000;scrollTo(scrollRef,0,Math.max(roundToNearestPixel(scrollOffset.get()+delta),0),false);})" };
-let closure_36 = { code: "(function CustomizeBadgesSheetTsx15(){let[autoScrollSpeed]=this.__closure;return autoScrollSpeed.get()!==0;})" };
-let closure_37 = { code: "(function CustomizeBadgesSheetTsx16(isScrolling,wasScrolling){let[autoScrollElapsed,scheduleOnRN,setAutoScrollerActive]=this.__closure;if(wasScrolling==null||isScrolling===wasScrolling){return;}autoScrollElapsed.set(0);scheduleOnRN(setAutoScrollerActive,isScrolling);})" };
 size = size_mod;
 let result = size.fileFinishedImporting("modules/badges/native/CustomizeBadgesSheet.tsx");
 
@@ -952,36 +950,25 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
   let BottomSheetTitleHeader;
   let Text;
   let Text2;
+  let autoScrollSpeed;
+  let c22;
+  let c23;
   let intl;
   let intl2;
   let intl3;
   let intl4;
   let intl5;
-  let items21;
-  let items22;
-  let items23;
-  let obj10;
+  let items14;
+  let items15;
+  let items16;
+  let obj12;
   let obj13;
-  let obj14;
-  let obj6;
+  let obj5;
+  let obj9;
+  let scrollOffset;
   let string;
   let t;
-  let tmp34;
-  let tmp35;
-  let tmp36;
-  let tmp37;
-  let tmp38;
-  let tmp39;
-  let tmp40;
-  let tmp41;
-  let tmp42;
-  let tmp46;
-  let tmp47;
-  let tmp48;
-  let tmp49;
-  let tmp50;
-  let tmp51;
-  let tmp53Result;
+  let tmp31Result;
   let analyticsLocations1 = analyticsLocations.analyticsLocations;
   let stateFromStores;
   let stateFromStores1;
@@ -1005,13 +992,12 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
   let onSetHidden;
   let badgeTileSize;
   let animatedRef;
-  let scrollOffset;
-  let sharedValue2;
-  let frameCallback;
+  c22 = undefined;
+  c23 = undefined;
   let tmp = closure_16();
   let tmp2 = stateFromStores1;
-  const sum = Math.max(stateFromStores1(analyticsLocations[33])().bottom, memo2) + 4;
-  let obj = stateFromStores(analyticsLocations[34]);
+  const sum = Math.max(stateFromStores1(analyticsLocations[34])().bottom, memo2) + 4;
+  let obj = stateFromStores(analyticsLocations[35]);
   const items = [pendingBadgeDisplayOrder];
   stateFromStores = obj.useStateFromStores(items, () => {
     const currentUser = pendingBadgeDisplayOrder.getCurrentUser();
@@ -1021,19 +1007,18 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
     }
     return id;
   });
-  let obj2 = stateFromStores(analyticsLocations[34]);
+  let obj2 = stateFromStores(analyticsLocations[35]);
   const items1 = [pendingBadgeDisplayOrder];
   stateFromStores1 = obj2.useStateFromStores(items1, () => {
-    const obj = stateFromStores1(analyticsLocations[35]);
+    const obj = stateFromStores1(analyticsLocations[36]);
     return obj.canUsePremiumProfileCustomization(pendingBadgeDisplayOrder.getCurrentUser());
   });
-  const tmp8 = stateFromStores1(analyticsLocations[36]);
+  const tmp8 = stateFromStores1(analyticsLocations[37]);
   if (analyticsLocations1 == null) {
     analyticsLocations1 = [];
   }
-  analyticsLocations = tmp8(analyticsLocations1, tmp2(tmp3[37]).BADGES_REORDER_ACTION_SHEET).analyticsLocations;
-  let obj3 = context;
-  context = context.useContext(tmp2(tmp3[38]));
+  analyticsLocations = tmp8(analyticsLocations1, tmp2(tmp3[38]).BADGES_REORDER_ACTION_SHEET).analyticsLocations;
+  context = context.useContext(tmp2(tmp3[39]));
   const items2 = [context, analyticsLocations];
   const callback = context.useCallback(() => {
     let obj3;
@@ -1048,12 +1033,12 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
   }, items2);
   const items3 = [pendingBadgeHiddenBadges];
   const items4 = [stateFromStores];
-  const tmp5Result = stateFromStores(analyticsLocations[34]);
+  const tmp5Result = stateFromStores(analyticsLocations[35]);
   stateFromStoresArray = tmp5Result.useStateFromStoresArray(items3, () => BadgeDirectoryStore.getBadges(stateFromStores), items4);
   const items5 = [pendingBadgeHiddenBadges];
   const items6 = [stateFromStores];
-  const tmp5Result13 = stateFromStores(analyticsLocations[34]);
-  const stateFromStoresObject = tmp5Result13.useStateFromStoresObject(items5, () => {
+  const tmp5Result8 = stateFromStores(analyticsLocations[35]);
+  const stateFromStoresObject = tmp5Result8.useStateFromStoresObject(items5, () => {
     const hasCatalogForResult = null != stateFromStores && BadgeDirectoryStore.hasCatalogFor(tmp);
     const obj = { hasCatalog: hasCatalogForResult, hasCatalogError: BadgeDirectoryStore.hasCatalogFetchErrorFor(stateFromStores) };
     return obj;
@@ -1087,8 +1072,8 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
     }
   }, items8);
   const items9 = [hasCatalog];
-  const tmp5Result14 = stateFromStores(analyticsLocations[34]);
-  const stateFromStoresObject1 = tmp5Result14.useStateFromStoresObject(items9, () => {
+  const tmp5Result9 = stateFromStores(analyticsLocations[35]);
+  const stateFromStoresObject1 = tmp5Result9.useStateFromStoresObject(items9, () => {
     const pendingChanges = hasCatalog.getPendingChanges();
     return { pendingBadgeDisplayOrder: pendingChanges.pendingBadgeDisplayOrder, pendingBadgeHiddenBadges: pendingChanges.pendingBadgeHiddenBadges };
   }, []);
@@ -1110,14 +1095,14 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
   hiddenBadges = memo1.hiddenBadges;
   const items12 = [reorderableBadges];
   memo2 = context.useMemo(() => reorderableBadges.map((badge_id) => badge_id.badge_id), items12);
-  const tmp5Result15 = stateFromStores(analyticsLocations[25]);
-  sharedValue = tmp5Result15.useSharedValue(memo2);
+  const tmp5Result10 = stateFromStores(analyticsLocations[25]);
+  sharedValue = tmp5Result10.useSharedValue(memo2);
   onCommitOrder = tmp2(tmp3[24])((arr) => {
     const obj = stateFromStores(analyticsLocations[28]);
     const result = obj.setPendingBadgeDisplayOrder(arr);
   });
-  const tmp5Result16 = stateFromStores(analyticsLocations[25]);
-  sharedValue1 = tmp5Result16.useSharedValue(false);
+  const tmp5Result11 = stateFromStores(analyticsLocations[25]);
+  sharedValue1 = tmp5Result11.useSharedValue(false);
   const items13 = [memo2, sharedValue1, sharedValue];
   const effect3 = context.useEffect(() => {
     if (!sharedValue1.get()) {
@@ -1148,7 +1133,7 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
         const obj = { text: string(tmpResult.getAlwaysVisibleCopy(badge_id.badge_id)) };
         ToastActionCreatorsDefault;
         const combined = "BADGE_ALWAYS_VISIBLE-" + badge_id.badge_id;
-        const intl = tmp(1113).intl;
+        const intl = tmp(1114).intl;
         string = intl.string;
         tmpResult = BadgeUtils;
         open(combined, obj);
@@ -1172,10 +1157,10 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
       closure_16(arg0);
     }
   });
-  const tmp5Result17 = stateFromStores(analyticsLocations[45]);
-  const bottomSheetWidth = tmp5Result17.useBottomSheetWidth();
-  const tmp5Result18 = stateFromStores(analyticsLocations[13]);
-  badgeTileSize = tmp5Result18.getBadgeTileSize(bottomSheetWidth);
+  const tmp5Result12 = stateFromStores(analyticsLocations[46]);
+  const bottomSheetWidth = tmp5Result12.useBottomSheetWidth();
+  const tmp5Result13 = stateFromStores(analyticsLocations[13]);
+  badgeTileSize = tmp5Result13.getBadgeTileSize(bottomSheetWidth);
   const sum1 = fixedBadges.length + reorderableBadges.length + hiddenBadges.length;
   const rounded = Math.ceil(sum1 / tmp5(tmp3[13]).BADGE_GRID_COLUMNS);
   let num = 0;
@@ -1184,112 +1169,29 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
     const diff = rounded - 1;
     num = result + diff * tmp5(tmp3[13]).BADGE_GRID_GAP;
   }
-  const tmp5Result19 = stateFromStores(analyticsLocations[25]);
-  animatedRef = tmp5Result19.useAnimatedRef();
-  const tmp5Result20 = stateFromStores(analyticsLocations[25]);
-  scrollOffset = tmp5Result20.useScrollOffset(animatedRef);
-  const tmp5Result21 = stateFromStores(analyticsLocations[25]);
-  sharedValue2 = tmp5Result21.useSharedValue(0);
-  const tmp5Result22 = stateFromStores(analyticsLocations[25]);
-  const sharedValue3 = tmp5Result22.useSharedValue(0);
-  const items14 = [closure_35, sharedValue2, sharedValue3, 16.666666666666668, 700, , , , ];
-  const useFrameCallback = stateFromStores(analyticsLocations[25]).useFrameCallback;
-  items14[5] = stateFromStores(analyticsLocations[25]).scrollTo;
-  items14[6] = animatedRef;
-  items14[7] = tmp2(analyticsLocations[46]);
-  items14[8] = scrollOffset;
-  let c0;
-  let c1;
-  let c2;
-  let c3;
-  let c4;
-  let c5;
-  let c6;
-  let c7;
-  [tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42] = items14;
-  class CustomizeBadgesSheetTsx14 {
-    constructor(timeSincePreviousFrame) {
-      timeSincePreviousFrame = timeSincePreviousFrame.timeSincePreviousFrame;
-      const value = _undefined.get();
-      if (0 !== value) {
-        if (null != timeSincePreviousFrame) {
-          if (timeSincePreviousFrame > 0) {
-            const result = _undefined2.set(_undefined2.get() + timeSincePreviousFrame);
-            const value2 = _undefined2.get();
-            const obj = _undefined2;
-            if (value2 >= c2) {
-              const result1 = obj.set(0);
-              const _Math = Math;
-              _undefined3(c5, 0, Math.max(_undefined4(_undefined5.get() + value * c3 * value2 / 1000), 0), false);
-            }
-          }
-        }
-      }
-    }
-  }
-  const items15 = [tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42];
-  CustomizeBadgesSheetTsx14.__closure = items15;
-  CustomizeBadgesSheetTsx14.__workletHash = 4169091470516;
-  CustomizeBadgesSheetTsx14.__initData = tmp34;
-  frameCallback = useFrameCallback(CustomizeBadgesSheetTsx14, false);
-  const items16 = [frameCallback];
-  const callback1 = obj3.useCallback((arg0) => {
-    frameCallback.setActive(arg0);
-  }, items16);
-  const items17 = [closure_36, sharedValue2];
-  c0 = undefined;
-  [tmp46, tmp47] = items17;
-  const tmp5Result24 = stateFromStores(analyticsLocations[25]);
-  class CustomizeBadgesSheetTsx15 {
-    constructor() {
-      return 0 !== _undefined.get();
-    }
-  }
-  const items18 = [tmp47];
-  CustomizeBadgesSheetTsx15.__closure = items18;
-  CustomizeBadgesSheetTsx15.__workletHash = 17434103373145;
-  CustomizeBadgesSheetTsx15.__initData = tmp46;
-  const items19 = [closure_37, sharedValue3, , ];
-  const useAnimatedReaction = tmp5Result24.useAnimatedReaction;
-  items19[2] = stateFromStores(analyticsLocations[29]).scheduleOnRN;
-  items19[3] = callback1;
-  c0 = undefined;
-  c1 = undefined;
-  c2 = undefined;
-  [tmp48, tmp49, tmp50, tmp51] = items19;
-  class CustomizeBadgesSheetTsx16 {
-    constructor(arg0, arg1) {
-      const tmp = null != arg1 && arg0 !== arg1;
-      if (tmp) {
-        const result = _undefined.set(0);
-        _undefined2(c2, arg0);
-      }
-    }
-  }
-  const items20 = [tmp49, tmp50, tmp51];
-  CustomizeBadgesSheetTsx16.__closure = items20;
-  CustomizeBadgesSheetTsx16.__workletHash = 12780194212895;
-  CustomizeBadgesSheetTsx16.__initData = tmp48;
-  const animatedReaction = useAnimatedReaction(CustomizeBadgesSheetTsx15, CustomizeBadgesSheetTsx16);
+  const tmp5Result14 = stateFromStores(analyticsLocations[25]);
+  animatedRef = tmp5Result14.useAnimatedRef();
+  ({ scrollOffset: c22, autoScrollSpeed: c23 } = tmp2(analyticsLocations[31])(animatedRef));
+  tmp2(analyticsLocations[31])(animatedRef);
   if (hasCatalog) {
-    let tmp58 = !stateFromStores1;
-    const obj4 = { style: tmp.gridInset, children: items21 };
-    if (tmp58) {
-      const obj5 = { style: tmp.upsell, ctaText: intl2.string(stateFromStores(analyticsLocations[15]).t.pj0XBN), cardStyle: null, contentStyle: null, ctaStyle: null, showLinearGradient: true, onPress: callback, children: onCommitOrder(Text2, obj6) };
+    let obj3 = { style: tmp.gridInset, children: items14 };
+    let tmp36 = !stateFromStores1;
+    if (tmp36) {
+      const obj4 = { style: tmp.upsell, ctaText: intl2.string(stateFromStores(analyticsLocations[15]).t.pj0XBN), cardStyle: null, contentStyle: null, ctaStyle: null, showLinearGradient: true, onPress: callback, children: onCommitOrder(Text2, obj5) };
       const tmp2Result = tmp2(analyticsLocations[47]);
       intl2 = tmp5(tmp3[15]).intl;
-      ({ upsellCard: obj19.cardStyle, upsellContent: obj19.contentStyle, upsellCta: obj19.ctaStyle } = tmp);
-      obj6 = { variant: "body-sm/normal", style: tmp.upsellText, children: intl3.string(stateFromStores(analyticsLocations[15]).t.JrOki0) };
+      ({ upsellCard: obj15.cardStyle, upsellContent: obj15.contentStyle, upsellCta: obj15.ctaStyle } = tmp);
+      obj5 = { variant: "body-sm/normal", style: tmp.upsellText, children: intl3.string(stateFromStores(analyticsLocations[15]).t.JrOki0) };
       Text2 = tmp5(tmp3[21]).Text;
       intl3 = tmp5(tmp3[15]).intl;
-      tmp58 = onCommitOrder(tmp2Result, obj5);
+      tmp36 = onCommitOrder(tmp2Result, obj4);
     }
-    items21 = [tmp58, ];
-    const obj7 = { accessibilityRole: "list", style: items22, children: items23 };
-    items22 = [tmp.grid, ];
-    const obj8 = { height: num };
-    items22[1] = obj8;
-    items23 = [
+    items14 = [tmp36, ];
+    const obj6 = { accessibilityRole: "list", style: items15, children: items16 };
+    items15 = [tmp.grid, ];
+    const obj7 = { height: num };
+    items15[1] = obj7;
+    items16 = [
       fixedBadges.map((badge, index) => {
           let UNHIDEABLE_BADGE_IDS;
           const obj = { badge, index, tileSize: badgeTileSize, alwaysVisible: UNHIDEABLE_BADGE_IDS.has(badge.badge_id), onPress };
@@ -1301,7 +1203,7 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
           let UNHIDEABLE_BADGE_IDS2;
           let tmpResult;
           if (stateFromStores1) {
-            const obj2 = { badge, index: fixedBadges.length + index, tileSize: badgeTileSize, slotOffset: fixedBadges.length, isFirst: 0 === index, isLast: index === reorderableBadges.length - 1, alwaysVisible: UNHIDEABLE_BADGE_IDS2.has(badge.badge_id), orderShared: sharedValue, isDragActive: sharedValue1, scrollRef: animatedRef, scrollOffset, autoScrollSpeed: sharedValue2, onCommitOrder, onSetHidden, onPress };
+            const obj2 = { badge, index: fixedBadges.length + index, tileSize: badgeTileSize, slotOffset: fixedBadges.length, isFirst: 0 === index, isLast: index === reorderableBadges.length - 1, alwaysVisible: UNHIDEABLE_BADGE_IDS2.has(badge.badge_id), orderShared: sharedValue, isDragActive: sharedValue1, scrollRef: animatedRef, scrollOffset, autoScrollSpeed, onCommitOrder, onSetHidden, onPress };
             UNHIDEABLE_BADGE_IDS2 = BadgeUtils.UNHIDEABLE_BADGE_IDS;
             tmpResult = tmp(closure_34, obj2, badge.badge_id);
           } else {
@@ -1318,31 +1220,31 @@ export default function CustomizeBadgesSheet(analyticsLocations) {
           return gesture(closure_21, obj, badge.badge_id);
         })
     ];
-    items21[1] = sharedValue1(stateFromStoresArray, obj7);
-    tmp53Result = tmp56(tmp57, obj4);
+    items14[1] = sharedValue1(stateFromStoresArray, obj6);
+    tmp31Result = tmp34(tmp35, obj3);
   } else {
-    let obj11;
-    const tmp54 = stateFromStoresArray;
+    let obj10;
+    const tmp32 = stateFromStoresArray;
     if (hasCatalogError) {
-      const obj9 = { style: tmp.message, accessibilityRole: "alert", children: onCommitOrder(Text, obj10) };
-      obj10 = { variant: "body-md/normal", color: "text-muted", style: tmp.messageText, children: intl.string(stateFromStores(analyticsLocations[15]).t["rTU7/z"]) };
+      const obj8 = { style: tmp.message, accessibilityRole: "alert", children: onCommitOrder(Text, obj9) };
+      obj9 = { variant: "body-md/normal", color: "text-muted", style: tmp.messageText, children: intl.string(stateFromStores(analyticsLocations[15]).t["rTU7/z"]) };
       Text = tmp5(tmp3[21]).Text;
       intl = tmp5(tmp3[15]).intl;
-      obj11 = obj9;
+      obj10 = obj8;
     } else {
-      obj11 = { style: tmp.message, children: onCommitOrder(tmp5(tmp3[48]).ActivityIndicator, { animating: true, size: "large" }) };
+      obj10 = { style: tmp.message, children: onCommitOrder(tmp5(tmp3[48]).ActivityIndicator, { animating: true, size: "large" }) };
     }
-    tmp53Result = tmp53(tmp54, obj11);
+    tmp31Result = tmp31(tmp32, obj10);
   }
-  const obj12 = { startExpanded: true, scrollable: true, dismissAccessibilityLabel: intl4.string(stateFromStores(analyticsLocations[15]).t.x5SfWU), header: onCommitOrder(BottomSheetTitleHeader, obj13), children: onCommitOrder(stateFromStores(analyticsLocations[50]).BottomSheetScrollView, obj14) };
-  const BottomSheet = tmp5(tmp3[45]).BottomSheet;
+  const obj11 = { startExpanded: true, scrollable: true, dismissAccessibilityLabel: intl4.string(stateFromStores(analyticsLocations[15]).t.x5SfWU), header: onCommitOrder(BottomSheetTitleHeader, obj12), children: onCommitOrder(stateFromStores(analyticsLocations[50]).BottomSheetScrollView, obj13) };
+  const BottomSheet = tmp5(tmp3[46]).BottomSheet;
   intl4 = tmp5(tmp3[15]).intl;
-  obj13 = { title: intl5.string(stateFromStores(analyticsLocations[15]).t.x5SfWU), subtitle: string(stateFromStores1 ? t["Vzc4+8"] : t.ZuXSRp) };
+  obj12 = { title: intl5.string(stateFromStores(analyticsLocations[15]).t.x5SfWU), subtitle: string(stateFromStores1 ? t["Vzc4+8"] : t.ZuXSRp) };
   BottomSheetTitleHeader = tmp5(tmp3[49]).BottomSheetTitleHeader;
   intl5 = tmp5(tmp3[15]).intl;
   const intl6 = tmp5(tmp3[15]).intl;
   string = intl6.string;
   t = tmp5(tmp3[15]).t;
-  obj14 = { ref: animatedRef, contentContainerStyle: { paddingBottom: sum }, children: tmp53Result };
-  return onCommitOrder(BottomSheet, obj12);
+  obj13 = { ref: animatedRef, contentContainerStyle: { paddingBottom: sum }, children: tmp31Result };
+  return onCommitOrder(BottomSheet, obj11);
 };

@@ -1,14 +1,14 @@
-// Module ID: 18696
-// Function ID: 18697
+// Module ID: 19102
+// Function ID: 19103
 // Name: HomeDrawerFavoritesRow
-// Dependencies: [19, 21, 18690, 5762, 1113, 2]
+// Dependencies: [19, 21, 19095, 5923, 1114, 2]
 // Exports: HomeDrawerFavoritesRowExpandedChildren
 
-// Module 18696 (HomeDrawerFavoritesRow)
+// Module 19102 (HomeDrawerFavoritesRow)
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import HomeDrawerShared from "HomeDrawerShared" /* 18690 */;
+import intl2 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import HomeDrawerShared from "HomeDrawerShared" /* 19095 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

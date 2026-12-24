@@ -1,13 +1,13 @@
-// Module ID: 13719
-// Function ID: 13720
+// Module ID: 14119
+// Function ID: 14120
 // Name: ContactSyncPersistedStore
-// Dependencies: [510, 1265, 572, 560, 2]
+// Dependencies: [510, 1266, 572, 560, 2]
 // Exports: clearDismissState, deleteStoredContacts, dismissDMListCTA, dismissUpsellCTA, setDMListCTAFirstSeenDate, setStoredContacts
 
-// Module 13719 (ContactSyncPersistedStore)
+// Module 14119 (ContactSyncPersistedStore)
 import Storage4 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import react_native from "react-native" /* 1265 */;
+import react_native from "react-native" /* 1266 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -53,7 +53,7 @@ Storage2.asyncGet("ContactSyncDMListCTADismissed", async (arg0) => {
   if (Date.now() - timestamp > 5184000000) {
     _require = true;
   }
-  const tmpResult = tmp(1265);
+  const tmpResult = tmp(1266);
   tmpResult.batchUpdates(() => {
     const obj = { dmListCTADismissed };
     return obj.setState(obj);

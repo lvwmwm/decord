@@ -1,25 +1,25 @@
-// Module ID: 12557
-// Function ID: 12558
+// Module ID: 13018
+// Function ID: 13019
 // Name: GuildRaidResolveActionSheet
-// Dependencies: [5, 32, 19, 17, 1071, 8010, 21, 5244, 575, 1113, 8434, 5671, 5621, 12519, 8015, 7709, 6703, 5762, 8253, 1188, 5776, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 8182, 21, 5396, 575, 1114, 8604, 5832, 5783, 12982, 8187, 7874, 6866, 5923, 8418, 1189, 5937, 2]
 // Exports: default
 
-// Module 12557 (GuildRaidResolveActionSheet)
+// Module 13018 (GuildRaidResolveActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl9 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6703 */;
-import ActionSheet2 from "ActionSheet" /* 7709 */;
-import Constants2 from "Constants" /* 8010 */;
-import AutomodFeedback from "AutomodFeedback" /* 8434 */;
+import intl9 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import KeyboardAwareViewDefault from "KeyboardAwareView" /* 6866 */;
+import ActionSheet2 from "ActionSheet" /* 7874 */;
+import Constants2 from "Constants" /* 8182 */;
+import AutomodFeedback from "AutomodFeedback" /* 8604 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, dependencyMap, raid_alert_id;
@@ -93,7 +93,7 @@ export default function GuildRaidResolveActionSheet(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -152,7 +152,7 @@ export default function GuildRaidResolveActionSheet(arg0) {
             closure_128_8(false);
           }
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp41) {
           closure_2 = tmp41;
           if (0 === c3) {
@@ -223,7 +223,7 @@ export default function GuildRaidResolveActionSheet(arg0) {
       leading: handleTextInputChange(Checkbox, obj3),
       label: text
     };
-    const FormRow = require("module_8253").FormRow;
+    const FormRow = require("module_8418").FormRow;
     obj3 = { selected: _undefined.includes(value) };
     Checkbox = require("native").Checkbox;
     items = [handleTextInputChange(FormRow, obj2), ];

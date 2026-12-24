@@ -1,16 +1,16 @@
-// Module ID: 8697
-// Function ID: 8698
+// Module ID: 8873
+// Function ID: 8874
 // Name: ExplicitMediaUtils
-// Dependencies: [1071, 1407, 8667, 8672, 5888, 1113, 2]
+// Dependencies: [1071, 1410, 8843, 8848, 6050, 1114, 2]
 // Exports: getAttachmentObscurityDefaults, getAttachmentObscurityProps, getUnfurledMediaItemObscurityProps
 
-// Module 8697 (ExplicitMediaUtils)
+// Module 8873 (ExplicitMediaUtils)
 import Constants from "Constants" /* 1071 */;
-import intl6 from "intl" /* 1113 */;
-import FlagUtils from "FlagUtils" /* 1407 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5888 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8667 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8672 */;
+import intl6 from "intl" /* 1114 */;
+import FlagUtils from "FlagUtils" /* 1410 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6050 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8843 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8848 */;
 import size from "module_2" /* 2 */;
 
 const MessageAttachmentFlags = Constants.MessageAttachmentFlags;
@@ -63,14 +63,14 @@ export function getAttachmentObscurityProps(shouldAgeVerify) {
   if (shouldObscureSpoiler) {
     str2 = str;
     if (hasFlagResult) {
-      const intl = tmp(1113).intl;
+      const intl = tmp(1114).intl;
       const str3 = intl.string(intl6.t["F+x38C"]);
       str2 = str3.toUpperCase();
     }
   }
   if (mediaObscuredReasonFromBitmask.length > 0) {
-    const intl2 = tmp(1113).intl;
-    str = intl2.string(tmp(1113).t.SpxcUR);
+    const intl2 = tmp(1114).intl;
+    str = intl2.string(tmp(1114).t.SpxcUR);
   }
   return obj4;
 }
@@ -109,24 +109,24 @@ export function getUnfurledMediaItemObscurityProps(arg0) {
   if (isSpoilered) {
     let stringResult;
     if ("image" === type) {
-      const intl3 = tmp(1113).intl;
-      stringResult = intl3.string(tmp(1113).t.sb2W2J);
+      const intl3 = tmp(1114).intl;
+      stringResult = intl3.string(tmp(1114).t.sb2W2J);
     } else if ("video" === type) {
-      const intl2 = tmp(1113).intl;
-      stringResult = intl2.string(tmp(1113).t.ehBaMc);
+      const intl2 = tmp(1114).intl;
+      stringResult = intl2.string(tmp(1114).t.ehBaMc);
     } else if ("file" === type) {
-      const intl = tmp(1113).intl;
-      stringResult = intl.string(tmp(1113).t["3Gc2XP"]);
+      const intl = tmp(1114).intl;
+      stringResult = intl.string(tmp(1114).t["3Gc2XP"]);
     } else if ("generic" === type) {
-      const intl5 = tmp(1113).intl;
-      stringResult = intl5.string(tmp(1113).t.G71b77);
+      const intl5 = tmp(1114).intl;
+      stringResult = intl5.string(tmp(1114).t.G71b77);
     }
     tmp7 = stringResult;
   }
   stringResult1 = null;
   if (mediaObscuredReasonFromBitmask.length > 0) {
-    const intl4 = tmp(1113).intl;
-    stringResult1 = intl4.string(tmp(1113).t.SpxcUR);
+    const intl4 = tmp(1114).intl;
+    stringResult1 = intl4.string(tmp(1114).t.SpxcUR);
   }
   return obj4;
 }

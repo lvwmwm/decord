@@ -1,19 +1,19 @@
-// Module ID: 18444
-// Function ID: 18445
+// Module ID: 18872
+// Function ID: 18873
 // Name: FavoritesGuildChannelSortModal
-// Dependencies: [19, 18445, 5097, 1071, 21, 18446, 1634, 1113, 18447, 18443, 7369, 2]
+// Dependencies: [19, 18873, 5251, 1071, 21, 18874, 1637, 1114, 18875, 18871, 7532, 2]
 // Exports: default
 
-// Module 18444 (FavoritesGuildChannelSortModal)
+// Module 18872 (FavoritesGuildChannelSortModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1113 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18446 */;
-import GuildSettingsModalChannelsDefault from "GuildSettingsModalChannels" /* 18447 */;
+import intl2 from "intl" /* 1114 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18874 */;
+import GuildSettingsModalChannelsDefault from "GuildSettingsModalChannels" /* 18875 */;
 import react from "react" /* 19 */;
-import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18445 */;
+import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18873 */;
 import size from "module_2" /* 2 */;
 
 const ALL_CHANNEL_TYPES = ChannelRecord.ALL_CHANNEL_TYPES;
@@ -53,5 +53,5 @@ export default function FavoritesGuildChannelSortModal() {
     intl = intl2.intl;
     return obj;
   }, items);
-  return jsx(bottom(7369).Navigator, { screens, initialRouteName: "FAVORITES_GUILD_CHANNEL_SORT" });
+  return jsx(bottom(7532).Navigator, { screens, initialRouteName: "FAVORITES_GUILD_CHANNEL_SORT" });
 };

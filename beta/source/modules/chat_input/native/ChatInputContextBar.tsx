@@ -1,26 +1,26 @@
-// Module ID: 13437
-// Function ID: 13438
+// Module ID: 13842
+// Function ID: 13843
 // Name: ChatInputContextBar
-// Dependencies: [19, 17, 5245, 8282, 1389, 1071, 21, 1188, 5244, 575, 5753, 5762, 1113, 6866, 7321, 504, 5305, 6547, 9371, 8473, 13438, 5409, 1659, 5788, 1712, 12100, 1258, 12099, 1099, 6546, 13439, 8305, 10043, 10045, 2]
+// Dependencies: [19, 17, 5397, 8447, 1392, 1071, 21, 1189, 5396, 575, 5914, 5923, 1114, 7029, 7484, 504, 5430, 6710, 9562, 8643, 13843, 5535, 1662, 5949, 1715, 12557, 1259, 12556, 1100, 6709, 13844, 8472, 10236, 10238, 2]
 
-// Module 13437 (ChatInputContextBar)
+// Module 13842 (ChatInputContextBar)
 import nativeDefault from "native" /* 575 */;
-import intl9 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import useToken from "useToken" /* 5753 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import Pressables from "Pressables" /* 6866 */;
-import DraftStore2 from "DraftStore" /* 8282 */;
-import DraftActionCreatorsDefault from "DraftActionCreators" /* 8305 */;
-import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 10043 */;
-import ScheduledMessageTypes from "ScheduledMessageTypes" /* 10045 */;
+import intl9 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import useToken from "useToken" /* 5914 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import Pressables from "Pressables" /* 7029 */;
+import DraftStore2 from "DraftStore" /* 8447 */;
+import DraftActionCreatorsDefault from "DraftActionCreators" /* 8472 */;
+import ScheduledMessagesUtils from "ScheduledMessagesUtils" /* 10236 */;
+import ScheduledMessageTypes from "ScheduledMessageTypes" /* 10238 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import UserStore from "UserStore" /* 1389 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const DraftStore = DraftStore2;
@@ -34,7 +34,7 @@ let hasOwnProperty;
 let map1;
 let tmp4;
 let unpackModuleId;
-const AssetRegistryDefault = tmp4(7321);
+const AssetRegistryDefault = tmp4(7484);
 function ChatInputReplyBarNoAuthor(onCancelReplying) {
   let Icon;
   let PressableOpacity;
@@ -65,7 +65,7 @@ function ChatInputReplyBarNoAuthor(onCancelReplying) {
     tmp10 = bound;
   }
   obj7 = { source: AssetRegistryDefault, size: native.Icon.Sizes.CUSTOM, style: tmp.floatingCloseIcon };
-  Icon = tmp2(1188).Icon;
+  Icon = tmp2(1189).Icon;
   items[1] = authStore2(hasOwnProperty, obj5);
   return tmp7(hasOwnProperty, obj3);
 }
@@ -311,7 +311,7 @@ function ChatInputEditBar(onCancelEditing) {
     tmp9 = bound;
   }
   obj5 = { source: AssetRegistryDefault, size: native.Icon.Sizes.CUSTOM, style: tmp.floatingCloseIcon };
-  Icon = tmp2(1188).Icon;
+  Icon = tmp2(1189).Icon;
   const obj6 = { style: tmp.contextBarRow, children: map1(gesture, obj7) };
   obj7 = { children: items };
   items = [tmp8, ];
@@ -355,7 +355,7 @@ function ChatInputScheduledMessageBar(scheduledTimestamp) {
     tmp10 = bound;
   }
   obj6 = { source: AssetRegistryDefault, size: native.Icon.Sizes.CUSTOM, style: tmp.floatingCloseIcon };
-  Icon = tmp2(1188).Icon;
+  Icon = tmp2(1189).Icon;
   const obj7 = { style: tmp.contextBarRow, children: map1(gesture, obj8) };
   obj8 = { children: items };
   items = [tmp9, ];
@@ -376,16 +376,16 @@ function ContextBarItem(arg0) {
   dependencyMap = undefined;
   ({ children, ref } = arg0);
   let tmp = dependencyMap;
-  obj = sharedValue(5409);
-  backgroundColor = closure_16(obj.useGradientValue(sharedValue(5409).GradientPercentage.END)).contextBar.backgroundColor;
+  obj = sharedValue(5535);
+  backgroundColor = closure_16(obj.useGradientValue(sharedValue(5535).GradientPercentage.END)).contextBar.backgroundColor;
   let tmp2 = closure_17();
-  const obj2 = sharedValue(1659);
+  const obj2 = sharedValue(1662);
   sharedValue = obj2.useSharedValue(0);
   let items = [closure_22, backgroundColor, sharedValue];
   let c0;
   let c1;
   [tmp4, tmp5, tmp6] = items;
-  const obj3 = sharedValue(1659);
+  const obj3 = sharedValue(1662);
   class ChatInputContextBarTsx1 {
     constructor() {
       obj = { backgroundColor, maxHeight: _undefined.get() };
@@ -455,7 +455,7 @@ function ContextBarItem(arg0) {
   });
   const obj4 = { style: items3, children };
   items3 = [animatedStyle, tmp2.floatingContextBar];
-  return closure_12(ref1(1659).View, obj4);
+  return closure_12(ref1(1662).View, obj4);
 }
 ({ StyleSheet: closure_4, View: hasOwnProperty } = react_native);
 const DraftType = DraftStore2.DraftType;

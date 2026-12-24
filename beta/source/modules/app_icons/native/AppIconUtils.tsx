@@ -1,34 +1,31 @@
-// Module ID: 14107
-// Function ID: 14108
+// Module ID: 14485
+// Function ID: 14486
 // Name: AppIconUtils
-// Dependencies: [32, 5, 19, 10100, 1071, 1391, 3, 14108, 5270, 5771, 572, 1258, 5953, 1113, 8274, 1631, 2]
-// Exports: isAppIconsSupported, navigateToAppIconSettings, setAppIcon, useAppIcons, useCurrentAppIcon
+// Dependencies: [32, 5, 19, 10293, 1071, 1394, 3, 14486, 5422, 5932, 572, 1259, 6114, 1114, 1634, 2]
+// Exports: isAppIconsSupported, setAppIcon, useAppIcons, useCurrentAppIcon
 
-// Module 14107 (AppIconUtils)
+// Module 14485 (AppIconUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
-import AppIconTypes from "AppIconTypes" /* 5270 */;
-import useMountEffectDefault from "useMountEffect" /* 5771 */;
-import openUserSettings from "openUserSettings" /* 8274 */;
-import react_nativeDefault from "react-native" /* 14108 */;
+import Constants from "Constants" /* 1071 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
+import AppIconTypes from "AppIconTypes" /* 5422 */;
+import useMountEffectDefault from "useMountEffect" /* 5932 */;
+import react_nativeDefault from "react-native" /* 14486 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import AppIconConstants from "AppIconConstants" /* 10100 */;
-import Constants from "Constants" /* 1071 */;
+import AppIconConstants from "AppIconConstants" /* 10293 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let APP_ICON_UPDATED, c2, c5, closure_4, closure_5, dependencyMap, importDefault;
 
-let c10;
 let c9;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-let unpackModuleId;
 function fetchCurrentAppIcon() {
   return obj(...arguments);
 }
@@ -45,7 +42,7 @@ let obj = function _fetchCurrentAppIcon() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -74,7 +71,7 @@ let obj = function _fetchCurrentAppIcon() {
           c3 = 0;
           closure_0 = closure_2;
           const _HermesInternal = HermesInternal;
-          closure_129_13.warn("Error fetching current app icon: " + closure_0);
+          closure_129_12.warn("Error fetching current app icon: " + closure_0);
           c5 = 3;
           const obj6 = { value: closure_129_0(closure_129_2[8]).FreemiumAppIconIds.DEFAULT, done: true };
           return obj6;
@@ -123,7 +120,7 @@ obj = function _setAppIcon() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -146,7 +143,7 @@ obj = function _setAppIcon() {
               flag = obj5.showErrorToast ?? true;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {
@@ -175,7 +172,7 @@ obj = function _setAppIcon() {
               intl = closure_132_0(closure_132_2[13]).intl;
               APP_ICON_UPDATED("APP_ICON_LOGS_ERROR_MESSAGE_GENERIC", obj8);
             }
-            APP_ICON_UPDATED = closure_132_13.warn;
+            APP_ICON_UPDATED = closure_132_12.warn;
             const _HermesInternal = HermesInternal;
             APP_ICON_UPDATED("Error changing users app icon: " + closure_3);
             c8 = 3;
@@ -196,7 +193,7 @@ obj = function _setAppIcon() {
             TIER_2 = null;
             closure_132_1(closure_132_2[11]);
             if (closure_132_7(icon_id).isPremium) {
-              TIER_2 = closure_132_12.TIER_2;
+              TIER_2 = closure_132_11.TIER_2;
             }
             track(APP_ICON_UPDATED, obj10);
             c6 = 0;
@@ -220,10 +217,10 @@ obj = function _setAppIcon() {
   return obj(...arguments);
 };
 ({ getDefaultIcon: metroRequire, getIconById: metroImportDefault, getLimitedAlternateIcons: metroImportAll, getOfficialAlternateIcons: c9 } = AppIconConstants);
-({ AnalyticEvents: c10, UserSettingsSections: unpackModuleId } = Constants);
+const AnalyticEvents = Constants.AnalyticEvents;
 const PremiumTypes = PremiumConstants.PremiumTypes;
-let tmp4 = new LoggerDefault("AppIconUtils");
-let closure_13 = tmp4;
+let tmp3 = new LoggerDefault("AppIconUtils");
+let closure_12 = tmp3;
 const result = size.fileFinishedImporting("modules/app_icons/native/AppIconUtils.tsx");
 
 export { fetchCurrentAppIcon };
@@ -243,7 +240,7 @@ export function useCurrentAppIcon() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -261,7 +258,7 @@ export function useCurrentAppIcon() {
             closure_0 = undefined;
             c2 = 1;
             c3 = 1;
-            const obj4 = { value: closure_1_14(), done: false };
+            const obj4 = { value: closure_1_13(), done: false };
             return obj4;
           }
         } else if (arg0 === 1) {
@@ -275,7 +272,7 @@ export function useCurrentAppIcon() {
           closure_0 = value;
           closure_129_0(closure_0);
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp11) {
         c3 = 3;
@@ -315,7 +312,7 @@ export function useAppIcons() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -333,7 +330,7 @@ export function useAppIcons() {
             closure_0 = undefined;
             c2 = 1;
             c3 = 1;
-            const obj4 = { value: closure_1_14(), done: false };
+            const obj4 = { value: closure_1_13(), done: false };
             return obj4;
           }
         } else if (arg0 === 1) {
@@ -347,7 +344,7 @@ export function useAppIcons() {
           closure_0 = value;
           closure_129_0(closure_0);
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp11) {
         c3 = 3;
@@ -382,7 +379,7 @@ export function useAppIcons() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -442,7 +439,7 @@ export function useAppIcons() {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp22) {
         closure_3 = tmp22;
@@ -465,11 +462,6 @@ export function useAppIcons() {
     };
   });
   return { officialAppIcons, limitedTimeAppIcons, currentAppIcon };
-}
-export function navigateToAppIconSettings() {
-  obj = openUserSettings;
-  const obj2 = { screen: unpackModuleId.APP_ICONS };
-  obj.openUserSettings(obj2);
 }
 export function isAppIconsSupported() {
   obj = MetaQuestUtils;

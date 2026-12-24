@@ -1,15 +1,15 @@
-// Module ID: 19448
-// Function ID: 19449
+// Module ID: 19769
+// Function ID: 19770
 // Name: allowConjurePlanPermissions
-// Dependencies: [5, 5115, 5423, 1071, 4, 7817, 1083, 19427, 7851, 7814, 2]
+// Dependencies: [5, 5260, 5550, 1071, 4, 7985, 1083, 19748, 8022, 7982, 2]
 // Exports: default
 
-// Module 19448 (allowConjurePlanPermissions)
+// Module 19769 (allowConjurePlanPermissions)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 import size from "module_2" /* 2 */;
 
 let c6, c7, closure_1, closure_4, guild;
@@ -28,7 +28,7 @@ let obj = function _allowConjurePlanPermissions() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -53,10 +53,10 @@ let obj = function _allowConjurePlanPermissions() {
               c7 = 3;
               return { value: false, done: true };
             } else {
-              const tmp37 = _asyncToGenerator;
               const tmp38 = _asyncToGenerator(async (arg0, value) => {
                 let bot_permissions;
-                let obj6;
+                let obj3;
+                let obj5;
                 let project;
                 function conjurePlanAllowedPermissions(arg0, bot_permissions) {
                   bot_permissions = bot_permissions.bot_permissions;
@@ -138,8 +138,8 @@ let obj = function _allowConjurePlanPermissions() {
                   let str = "Generator functions may not be called on executing generators";
                   throw new TypeError("Generator functions may not be called on executing generators");
                 } else {
-                  let str2 = "Could not load project integration status before allowing plan permissions";
-                  let str3 = "Could not allow the plan permissions";
+                  let str2 = "user";
+                  let str3 = "Could not load project integration status before allowing plan permissions";
                   if (tmp3 === 3) {
                     if (arg0 === 1) {
                       throw value;
@@ -147,7 +147,7 @@ let obj = function _allowConjurePlanPermissions() {
                       let obj2 = { value, done: true };
                       return obj2;
                     } else {
-                      return { value: "JSON", done: "+95" };
+                      return { value: "JSON", done: null };
                     }
                   } else {
                     let c4;
@@ -160,8 +160,8 @@ let obj = function _allowConjurePlanPermissions() {
                           throw value;
                         } else if (arg0 === 2) {
                           c6 = 3;
-                          const obj5 = { value, done: true };
-                          return obj5;
+                          let obj4 = { value, done: true };
+                          return obj4;
                         } else {
                           closure_2 = tmp;
                           closure_1 = tmp4;
@@ -171,21 +171,21 @@ let obj = function _allowConjurePlanPermissions() {
                             closure_0 = [];
                           }
                           if (0 !== closure_0.length) {
-                            const obj3 = project;
                             project = project.getProject(closure_2_0);
                             if (null == project) {
-                              if (null == obj3.getIntegrationStatus(closure_2_0)) {
-                                c4 = 1;
-                                project = 2;
-                                c6 = 1;
-                                const obj7 = { value: obj6.getProject(closure_2_0), done: false };
-                                obj6 = closure_0(closure_2[9]);
-                                return obj7;
+                              if (null != project) {
+                                const obj10 = closure_0(closure_2[5]);
                               }
+                              c4 = 1;
+                              project = 2;
+                              c6 = 1;
+                              const obj6 = { value: obj5.getProject(closure_2_0), done: false };
+                              obj5 = closure_0(closure_2[9]);
+                              return obj6;
                             }
                           }
                           c6 = 3;
-                          return { value: "JSON", done: "+95" };
+                          return { value: "JSON", done: null };
                         }
                       } else if (1 === tmp4) {
                         let tmp12 = closure_1;
@@ -199,8 +199,8 @@ let obj = function _allowConjurePlanPermissions() {
                         } else if (arg0 === 2) {
                           c4 = 0;
                           c6 = 3;
-                          const obj8 = { value, done: true };
-                          return obj8;
+                          const obj7 = { value, done: true };
+                          return obj7;
                         } else {
                           c4 = 0;
                         }
@@ -223,18 +223,18 @@ let obj = function _allowConjurePlanPermissions() {
                       closure_0 = conjurePlanAllowedPermissions(closure_130_0, closure_130_1);
                       if (null != closure_0) {
                         c4 = 2;
-                        let obj4 = closure_0(closure_2[9]);
                         project = 4;
                         c6 = 1;
-                        const obj9 = { value: obj4.approveConjureBotPermissions(closure_130_0, closure_0), done: false };
-                        return obj9;
+                        const obj8 = { value: obj3.approveConjureBotPermissions(closure_130_0, closure_0), done: false };
+                        obj3 = closure_0(closure_2[9]);
+                        return obj8;
                       }
-                    } catch (tmp37) {
-                      closure_3 = tmp37;
+                    } catch (tmp34) {
+                      closure_3 = tmp34;
                       if (0 === c4) {
                         c6 = 3;
-                        throw tmp37;
-                      } else if (1 === tmp39) {
+                        throw tmp34;
+                      } else if (1 === tmp36) {
                         project = 1;
                       } else {
                         project = 3;
@@ -244,7 +244,6 @@ let obj = function _allowConjurePlanPermissions() {
                 }
               })();
               closure_2 = tmp38;
-              const tmp39 = map;
               let result = map.set(tmp47, tmp38);
               c5 = 1;
               c6 = 2;
@@ -257,6 +256,7 @@ let obj = function _allowConjurePlanPermissions() {
           c5 = 0;
           const tmp27 = closure_4;
           if (closure_131_8.get(closure_0) === closure_2) {
+            const tmp34 = closure_131_8;
             closure_131_8.delete(closure_0);
           }
           throw tmp27;

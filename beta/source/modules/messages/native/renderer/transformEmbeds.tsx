@@ -1,28 +1,28 @@
-// Module ID: 8675
-// Function ID: 8676
+// Module ID: 8851
+// Function ID: 8852
 // Name: transformEmbeds
-// Dependencies: [17, 1071, 8676, 8677, 6553, 8678, 8679, 1381, 8448, 5854, 1113, 1089, 8568, 5065, 8667, 8672, 5888, 8680, 2]
+// Dependencies: [17, 1071, 8852, 8853, 6716, 8854, 8855, 1383, 8618, 6016, 1114, 1089, 8738, 5221, 8843, 8848, 6050, 8856, 2]
 // Exports: default
 
-// Module 8675 (transformEmbeds)
+// Module 8851 (transformEmbeds)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import intl6 from "intl" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import DateUtils from "DateUtils" /* 5065 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5854 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5888 */;
-import EmbedUtils from "EmbedUtils" /* 6553 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8448 */;
-import MarkupParsers from "MarkupParsers" /* 8568 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8667 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8672 */;
-import sanitizeMediaDimension from "sanitizeMediaDimension" /* 8676 */;
-import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8677 */;
-import utils from "utils" /* 8678 */;
-import isConjureProjectLinkEmbedDefault from "isConjureProjectLinkEmbed" /* 8679 */;
-import NativeChatCapabilities from "NativeChatCapabilities" /* 8680 */;
+import intl6 from "intl" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import DateUtils from "DateUtils" /* 5221 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6016 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6050 */;
+import EmbedUtils from "EmbedUtils" /* 6716 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8618 */;
+import MarkupParsers from "MarkupParsers" /* 8738 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8843 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8848 */;
+import sanitizeMediaDimension from "sanitizeMediaDimension" /* 8852 */;
+import RowGeneratorUtilsDefault from "RowGeneratorUtils" /* 8853 */;
+import utils from "utils" /* 8854 */;
+import isConjureProjectLinkEmbedDefault from "isConjureProjectLinkEmbed" /* 8855 */;
+import NativeChatCapabilities from "NativeChatCapabilities" /* 8856 */;
 import size from "module_2" /* 2 */;
 
 let borderLeftColor, type;
@@ -38,6 +38,7 @@ export default function transformEmbeds(arg0) {
   let closure_11;
   let closure_12;
   let closure_13;
+  let closure_14;
   let closure_5;
   let closure_6;
   let closure_7;
@@ -47,7 +48,7 @@ export default function transformEmbeds(arg0) {
   let ignoreCache;
   let showListsAndHeaders;
   let showMaskedLinks;
-  ({ embeds, channelId: require, gifAutoPlay: importDefault, hasSpoilerEmbeds: dependencyMap, ignoreEmbedDescriptionCache: processColor, shouldInlineEmbedMedia: MessageEmbedTypes, colors: closure_5, showListsAndHeaders: closure_6, showMaskedLinks: closure_7, themedBackgroundColor: closure_8, enabledContentHarmTypeFlags: closure_9, authorIsBot: closure_10, showContentInventoryEntryFallbackEmbed: closure_11, shouldAgeVerify: closure_12, transformComponents: closure_13 } = arg0);
+  ({ embeds, channelId: require, gifAutoPlay: importDefault, hasSpoilerEmbeds: dependencyMap, ignoreEmbedDescriptionCache: processColor, shouldInlineEmbedMedia: MessageEmbedTypes, colors: closure_5, showListsAndHeaders: closure_6, showMaskedLinks: closure_7, themedBackgroundColor: closure_8, enabledContentHarmTypeFlags: closure_9, authorIsBot: closure_10, showContentInventoryEntryFallbackEmbed: closure_11, shouldAgeVerify: closure_12, disableMediaInteractions: closure_13, transformComponents: closure_14 } = arg0);
   function renderEmbedMedia(image) {
     let getImageSrc;
     let height;
@@ -81,8 +82,6 @@ export default function transformEmbeds(arg0) {
     let getImageSrc;
     let height;
     let imageSrc;
-    let intl;
-    let intl2;
     let provider;
     let proxyURL;
     let proxyURL2;
@@ -197,7 +196,7 @@ export default function transformEmbeds(arg0) {
                               }
                               ({ proxyURL: proxyURL4, url: url4 } = type.video);
                               let tmp51 = url4;
-                              const isWebPlayerVideoUrl = tmp3(5854).isWebPlayerVideoUrl;
+                              const isWebPlayerVideoUrl = tmp3(6016).isWebPlayerVideoUrl;
                               MediaFormatTesters;
                               if (null != proxyURL4) {
                                 tmp51 = url4;
@@ -239,13 +238,24 @@ export default function transformEmbeds(arg0) {
                       let tmp56 = tmp33;
                       const tmp55 = null != tmp33 && type.type === MessageEmbedTypes.GIFV;
                       if (tmp55) {
-                        const obj7 = { role: intl.string(intl6.t.OBp3V3), hint: intl2.string(intl6.t.IPzNKE) };
+                        let tmp61;
+                        const obj7 = {};
                         const merged5 = Object.assign(tmp33);
-                        intl = tmp3(1113).intl;
-                        intl2 = tmp3(1113).intl;
-                        tmp56 = obj7;
+                        const intl = tmp3(1114).intl;
+                        const string = intl.string;
+                        const t = tmp3(1114).t;
+                        if (closure_13) {
+                          obj7.role = string(t.I5gL2H);
+                          tmp61 = obj7;
+                        } else {
+                          obj7.role = string(t.OBp3V3);
+                          const intl2 = tmp3(1114).intl;
+                          obj7.hint = intl2.string(intl6.t.IPzNKE);
+                          tmp61 = obj7;
+                        }
+                        tmp56 = tmp61;
                       }
-                      const tmp60 = borderLeftColor;
+                      const tmp62 = borderLeftColor;
                       borderLeftColor = borderLeftColor.embedBorderLeftColor;
                       if (null != type.color) {
                         const tmp3Result21 = utils_ColorUtils;
@@ -254,11 +264,11 @@ export default function transformEmbeds(arg0) {
                       if (null != type.url) {
                         let parseEmbedTitleMarkup;
                         if ("" !== type.url) {
-                          parseEmbedTitleMarkup = tmp3(8568).parseEmbedTitleMarkupWithoutLinks;
+                          parseEmbedTitleMarkup = tmp3(8738).parseEmbedTitleMarkupWithoutLinks;
                         }
                         if (type.type === MessageEmbedTypes.RICH) {
                           let rawTitle;
-                          let tmp70;
+                          let tmp72;
                           if (null != type.rawTitle) {
                             rawTitle = parseEmbedTitleMarkup(type.rawTitle, require);
                           }
@@ -318,19 +328,19 @@ export default function transformEmbeds(arg0) {
                               if ("" !== type.footer.iconProxyURL) {
                                 iconURL = type.footer.iconProxyURL;
                               }
-                              tmp70 = obj9;
+                              tmp72 = obj9;
                               if (null != iconURL) {
                                 const tmp6Result5 = RowGeneratorUtilsDefault;
                                 obj9.iconURL = tmp6Result5.getImageSrc(iconURL, 16, 16, !importDefault);
-                                tmp70 = obj9;
+                                tmp72 = obj9;
                               }
                             }
                             iconURL = type.footer.iconURL;
                           } else if (null != calendarFormatResult) {
-                            tmp70 = { content: calendarFormatResult, text: "" };
+                            tmp72 = { content: calendarFormatResult, text: "" };
                             const obj10 = { content: calendarFormatResult, text: "" };
                           }
-                          let tmp78;
+                          let tmp80;
                           if (null != type.author) {
                             if (null != type.author.iconProxyURL) {
                               let iconURL2;
@@ -346,11 +356,11 @@ export default function transformEmbeds(arg0) {
                               } else {
                                 author = type.author;
                               }
-                              tmp78 = author;
+                              tmp80 = author;
                             }
                             iconURL2 = type.author.iconURL;
                           }
-                          let tmp84;
+                          let tmp86;
                           if (type.type === MessageEmbedTypes.COMPONENTS) {
                             let mapped2;
                             const components = type.components;
@@ -363,68 +373,68 @@ export default function transformEmbeds(arg0) {
                             } else {
                               mapped2 = components;
                             }
-                            tmp84 = closure_13(mapped2);
+                            tmp86 = closure_14(mapped2);
                           }
                           const obj12 = { type: ExplicitMediaRedactionModels.ObscuredMediaTypes.Embed, media: type };
-                          const getMediaObscuredReasonFromBitmask = tmp3(8667).getMediaObscuredReasonFromBitmask;
+                          const getMediaObscuredReasonFromBitmask = tmp3(8843).getMediaObscuredReasonFromBitmask;
                           ObscuredMediaUtils;
                           let isMediaScanPendingResult = !closure_10;
                           const mediaObscuredReasonFromBitmask = getMediaObscuredReasonFromBitmask(obj12, closure_9);
-                          const tmp89 = closure_9;
+                          const tmp91 = closure_9;
                           if (!closure_10) {
                             const obj13 = { type: ExplicitMediaRedactionModels.ObscuredMediaTypes.Embed, media: type };
-                            const isMediaScanPending = tmp3(8667).isMediaScanPending;
+                            const isMediaScanPending = tmp3(8843).isMediaScanPending;
                             ObscuredMediaUtils;
-                            isMediaScanPendingResult = isMediaScanPending(obj13, tmp89);
+                            isMediaScanPendingResult = isMediaScanPending(obj13, tmp91);
                           }
-                          let isVerifiedTeenResult = tmp93;
+                          let isVerifiedTeenResult = tmp95;
                           if (isVerifiedTeenResult) {
                             const tmp3Result26 = AgeVerificationUtils;
                             isVerifiedTeenResult = tmp3Result26.isVerifiedTeen();
                           }
-                          let tmp95 = type.type === tmp.AUDIO;
-                          if (tmp95) {
+                          let tmp97 = type.type === tmp.AUDIO;
+                          if (tmp97) {
                             const tmp3Result27 = NativeChatCapabilities;
-                            tmp95 = !tmp3Result27.nativeChatSupportsAudioEmbeds();
+                            tmp97 = !tmp3Result27.nativeChatSupportsAudioEmbeds();
                           }
                           let str9 = type.id;
                           if (str9 == null) {
                             str9 = "";
                           }
-                          const obj14 = { id: str9, type: RICH, spoiler: str11, obscure: stringResult, obscureAwaitingScan: str10, verifyAge: mediaObscuredReasonFromBitmask.length > 0 && closure_12, obscureHideControls: isVerifiedTeenResult, obscureIsOpaque: mediaObscuredReasonFromBitmask.length > 0, provider, author: tmp78, rawTitle: type.rawTitle, title: rawTitle, url: url5, rawDescription: type.rawDescription, description: result, thumbnail: tmp56, image: tmp27, images: mapped, fields: mapped1, components: tmp84, footer: tmp70, video, audio, borderLeftColor, providerColor: null, headerTextColor: null, bodyTextColor: null, referenceId, backgroundColor };
-                          if (tmp95) {
+                          const obj14 = { id: str9, type: RICH, spoiler: str11, obscure: stringResult, obscureAwaitingScan: str10, verifyAge: mediaObscuredReasonFromBitmask.length > 0 && closure_12, obscureHideControls: isVerifiedTeenResult, obscureIsOpaque: mediaObscuredReasonFromBitmask.length > 0, provider, author: tmp80, rawTitle: type.rawTitle, title: rawTitle, url: url5, rawDescription: type.rawDescription, description: result, thumbnail: tmp56, image: tmp27, images: mapped, fields: mapped1, components: tmp86, footer: tmp72, video, audio, borderLeftColor, providerColor: null, headerTextColor: null, bodyTextColor: null, referenceId, backgroundColor, interactionDisabled: closure_13 && type.type === MessageEmbedTypes.GIFV || undefined };
+                          if (tmp97) {
                             RICH = tmp.RICH;
                           }
                           str10 = "";
                           str11 = "";
                           if (dependencyMap) {
-                            const intl3 = tmp3(1113).intl;
+                            const intl3 = tmp3(1114).intl;
                             const str12 = intl3.string(intl6.t["F+x38C"]);
                             str11 = str12.toUpperCase();
                           }
                           stringResult = str10;
                           if (mediaObscuredReasonFromBitmask.length > 0) {
-                            const intl4 = tmp3(1113).intl;
-                            stringResult = intl4.string(tmp3(1113).t.SpxcUR);
+                            const intl4 = tmp3(1114).intl;
+                            stringResult = intl4.string(tmp3(1114).t.SpxcUR);
                           }
                           if (isMediaScanPendingResult) {
-                            const intl5 = tmp3(1113).intl;
-                            str10 = intl5.string(tmp3(1113).t.MRdR7z);
+                            const intl5 = tmp3(1114).intl;
+                            str10 = intl5.string(tmp3(1114).t.MRdR7z);
                           }
                           provider = type.provider;
                           url5 = type.url;
                           video = type.video;
                           audio = undefined;
-                          if (!tmp95) {
+                          if (!tmp97) {
                             audio = type.audio;
                           }
-                          ({ embedProviderColor: obj28.providerColor, embedHeaderTextColor: obj28.headerTextColor, embedBodyTextColor: obj28.bodyTextColor } = tmp60);
+                          ({ embedProviderColor: obj28.providerColor, embedHeaderTextColor: obj28.headerTextColor, embedBodyTextColor: obj28.bodyTextColor } = tmp62);
                           referenceId = type.referenceId;
                           return obj14;
                         }
                         rawTitle = type.rawTitle;
                       }
-                      parseEmbedTitleMarkup = tmp3(8568).parseEmbedTitleMarkup;
+                      parseEmbedTitleMarkup = tmp3(8738).parseEmbedTitleMarkup;
                     }
                     let tmp29 = null == tmp27;
                     if (!tmp29) {

@@ -1,24 +1,24 @@
-// Module ID: 18384
-// Function ID: 18385
+// Module ID: 18813
+// Function ID: 18814
 // Name: HappeningNowCardActivitySubtitle
-// Dependencies: [19, 17, 5093, 21, 5244, 504, 5858, 17485, 9262, 5624, 1113, 8904, 10647, 2]
+// Dependencies: [19, 17, 5248, 21, 5396, 504, 6020, 17911, 9453, 5785, 1114, 9090, 10840, 2]
 // Exports: HappeningNowActivityCardSubtitle, HappeningNowVoiceCardSubtitle
 
-// Module 18384 (HappeningNowCardActivitySubtitle)
+// Module 18813 (HappeningNowCardActivitySubtitle)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1113 */;
-import ActivityTypes from "ActivityTypes" /* 5624 */;
-import useChannelNameDefault from "useChannelName" /* 5858 */;
-import isStreamingDefault from "isStreaming" /* 8904 */;
-import HappeningNowCard from "HappeningNowCard" /* 17485 */;
+import intl2 from "intl" /* 1114 */;
+import ActivityTypes from "ActivityTypes" /* 5785 */;
+import useChannelNameDefault from "useChannelName" /* 6020 */;
+import isStreamingDefault from "isStreaming" /* 9090 */;
+import HappeningNowCard from "HappeningNowCard" /* 17911 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import createStyles from "createStyles" /* 5244 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
-const getChannelA11yLabelDefault = tmp4(9262);
+const getChannelA11yLabelDefault = tmp4(9453);
 const View = react_native.View;
 const jsx = Fragment.jsx;
 let closure_6 = createStyles.createStyles({ cardDetails: { marginTop: 2, flexDirection: "row", alignItems: "center" } });
@@ -31,7 +31,7 @@ export function HappeningNowVoiceCardSubtitle(voiceState) {
   const obj = voiceState(504);
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(voiceState.channelId));
   useChannelNameDefault(stateFromStores);
-  const HappeningNowCardSubtitle = voiceState(17485).HappeningNowCardSubtitle;
+  const HappeningNowCardSubtitle = voiceState(17911).HappeningNowCardSubtitle;
   if (null != stateFromStores) {
     const obj3 = { channel: stateFromStores };
     getChannelA11yLabelDefault(obj3);
@@ -82,7 +82,7 @@ export function HappeningNowActivityCardSubtitle(activity) {
         }
         name2 = activity.name;
       } else {
-        if (tmp5(10647)(activity)) {
+        if (tmp5(10840)(activity)) {
           if (null != activity.details) {
             if (null != activity.state) {
               const _HermesInternal = HermesInternal;

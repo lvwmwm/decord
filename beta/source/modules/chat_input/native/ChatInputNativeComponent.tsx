@@ -1,22 +1,22 @@
-// Module ID: 13248
-// Function ID: 13249
+// Module ID: 13701
+// Function ID: 13702
 // Name: chat_input/ChatInputNativeComponent
-// Dependencies: [19, 5268, 21, 5244, 575, 1113, 6050, 5251, 5241, 1381, 13019, 13249, 13250, 13013, 2]
+// Dependencies: [19, 5420, 21, 5396, 575, 1114, 6212, 5403, 5393, 1383, 13482, 13702, 13703, 13475, 2]
 
-// Module 13248 (chat_input/ChatInputNativeComponent)
+// Module 13701 (chat_input/ChatInputNativeComponent)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import ColorUtils from "ColorUtils" /* 5241 */;
-import shared from "shared" /* 5251 */;
-import useTheme from "useTheme" /* 6050 */;
-import ChatInputNativeComponent2 from "ChatInputNativeComponent" /* 13013 */;
-import MobileMarkdownFormatMenuExperiment from "MobileMarkdownFormatMenuExperiment" /* 13249 */;
-import MobileMarkdownPreviewExperiment from "MobileMarkdownPreviewExperiment" /* 13250 */;
+import intl2 from "intl" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import ColorUtils from "ColorUtils" /* 5393 */;
+import shared from "shared" /* 5403 */;
+import useTheme from "useTheme" /* 6212 */;
+import ChatInputNativeComponent2 from "ChatInputNativeComponent" /* 13475 */;
+import MobileMarkdownFormatMenuExperiment from "MobileMarkdownFormatMenuExperiment" /* 13702 */;
+import MobileMarkdownPreviewExperiment from "MobileMarkdownPreviewExperiment" /* 13703 */;
 import react from "react" /* 19 */;
-import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5268 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5420 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -28,6 +28,7 @@ class ChatInputNativeComponent {
     let accessible;
     let customKeyboard;
     let editable;
+    let emojiPreviewEnabled;
     let onBeginFocus;
     let onChangeContentSize;
     let onEndBlur;
@@ -42,6 +43,7 @@ class ChatInputNativeComponent {
     let ref;
     let setNoExtractUI;
     let shouldShowCursor;
+    let stylingEnabled;
     let tmp10;
     let verticalInset;
     markAsSpoilerTitle = markAsSpoilerTitle.markAsSpoilerTitle;
@@ -90,12 +92,13 @@ class ChatInputNativeComponent {
     if (isThemeDarkResult) {
       num2 = 1;
     }
-    const tmp14 = tmp10(13019)(onMaxHeightChanged);
+    const tmp14 = tmp10(13482)(onMaxHeightChanged);
     const tmp4Result7 = MobileMarkdownFormatMenuExperiment;
     const isMobileMarkdownFormatMenuEnabled = tmp4Result7.useIsMobileMarkdownFormatMenuEnabled("ChatInputNativeComponent");
     const tmp4Result8 = MobileMarkdownPreviewExperiment;
-    const isMobileMarkdownPreviewEnabled = tmp4Result8.useIsMobileMarkdownPreviewEnabled("ChatInputNativeComponent");
-    const obj3 = { accessible, accessibilityLabel: tmp12, children: tmp13, editable, showFormatMenu: isMobileMarkdownFormatMenuEnabled, markdownPreviewEnabled: isMobileMarkdownPreviewEnabled, keyboardAppearance: num2, keyboardType: "default", markAsSpoilerTitle, maxHeight, onBeginFocus, onEndBlur, onChangeContentSize, onSelectionOrTextChange, onTextFlushed, onPasteImage, onPasteCommand, onTapAction, onRequestSend, placeholder, placeholderColor: color2, ref, selectionColor: hexWithOpacityResult, setNoExtractUI, shouldShowCursor, style, textColor: color, verticalInset };
+    const mobileMarkdownPreviewConfig = tmp4Result8.useMobileMarkdownPreviewConfig("ChatInputNativeComponent");
+    ({ stylingEnabled, emojiPreviewEnabled } = mobileMarkdownPreviewConfig);
+    const obj3 = { accessible, accessibilityLabel: tmp12, children: tmp13, editable, showFormatMenu: isMobileMarkdownFormatMenuEnabled, markdownPreviewEnabled: stylingEnabled, emojiPreviewEnabled, keyboardAppearance: num2, keyboardType: "default", markAsSpoilerTitle, maxHeight, onBeginFocus, onEndBlur, onChangeContentSize, onSelectionOrTextChange, onTextFlushed, onPasteImage, onPasteCommand, onTapAction, onRequestSend, placeholder, placeholderColor: color2, ref, selectionColor: hexWithOpacityResult, setNoExtractUI, shouldShowCursor, style, textColor: color, verticalInset };
     const _default = ChatInputNativeComponent2.default;
     const tmp17 = jsx;
     if (maxHeight == null) {

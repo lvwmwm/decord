@@ -1,9 +1,13 @@
 // Module ID: 1853
 // Function ID: 1854
 // Dependencies: [1854]
+// Exports: isReducedMotionEnabledInSystem
 
 // Module 1853
-import decay from "decay" /* 1854 */;
+import mutablesNative from "module_1854" /* 1854 */;
 
 
-export const withDecay = decay.withDecay;
+export function isReducedMotionEnabledInSystem() {
+  return global._REANIMATED_IS_REDUCED_MOTION;
+}
+export const ReducedMotionManager = mutablesNative.createReducedMotionManager(global._REANIMATED_IS_REDUCED_MOTION);

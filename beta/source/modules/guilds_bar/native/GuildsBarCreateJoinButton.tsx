@@ -1,22 +1,22 @@
-// Module ID: 18734
-// Function ID: 18735
+// Module ID: 19140
+// Function ID: 19141
 // Name: GuildsBarCreateJoinButton
-// Dependencies: [5, 19, 17, 5276, 1071, 1391, 21, 5244, 11210, 2125, 13749, 7723, 9995, 7694, 18678, 504, 18628, 1113, 18735, 13134, 575, 2]
+// Dependencies: [5, 19, 17, 5765, 1071, 1394, 21, 5396, 11641, 2128, 14149, 7888, 10188, 7859, 19083, 504, 19098, 15703, 1114, 19141, 12424, 575, 2]
 
-// Module 18734 (GuildsBarCreateJoinButton)
+// Module 19140 (GuildsBarCreateJoinButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import CirclePlusIcon2 from "CirclePlusIcon" /* 13134 */;
-import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 18678 */;
+import intl2 from "intl" /* 1114 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import CirclePlusIcon2 from "CirclePlusIcon" /* 12424 */;
+import GuildsBarAnimatedItemWrapper from "GuildsBarAnimatedItemWrapper" /* 19083 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -44,7 +44,7 @@ let obj = function _handleCreateJoinGuildPress() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -106,7 +106,7 @@ let obj = function _handleCreateJoinGuildPress() {
             closure_1.openCreateGuildModal();
           }
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp27) {
         c3 = 3;
@@ -130,9 +130,9 @@ const memoResult = react.memo(function GuildsBarCreateJoinButton() {
   let tmp7;
   let tmp = closure_13();
   obj = GuildsBarAnimatedItemWrapper;
-  const items = [SelectedGuildStore];
   const guildsBarAnimatedWrapperStyles = obj.useGuildsBarAnimatedWrapperStyles();
-  const obj2 = get_initialized;
+  let obj2 = get_initialized;
+  const items = [SelectedGuildStore];
   const stateFromStores = obj2.useStateFromStores(items, () => guildId.getGuildId() === closure_1_8);
   const obj3 = { style: tmp.stretch, children: jsx(tmp7, obj4) };
   const memo = react.useMemo(() => {
@@ -141,18 +141,22 @@ const memoResult = react.memo(function GuildsBarCreateJoinButton() {
         function handleCreateJoinGuildPress() {
           return closure_1_14(...arguments);
         }
-        obj = closure_1_0(closure_1_2[11]);
-        const tmp = closure_1_2;
-        if (obj.isAtGuildCapAndNonPremium()) {
+        obj = { location: closure_1_1(closure_1_2[13]).GUILDS_LIST, button: "add_server" };
+        const tmp3 = closure_1_1(closure_1_2[16]);
+        tmp3(obj);
+        const obj2 = closure_1_0(closure_1_2[11]);
+        const tmp = closure_1_1;
+        const tmp2 = closure_1_2;
+        if (obj2.isAtGuildCapAndNonPremium()) {
           handleCreateJoinGuildPress();
         } else {
-          closure_1_1(tmp[16])(closure_1_8);
+          tmp(tmp2[17])(closure_1_8);
         }
       }
     };
     return obj;
   }, []);
-  obj4 = { selected: stateFromStores, circle: false, unread: false, styles: guildsBarAnimatedWrapperStyles, overState: "y", config: memo, label: intl.string(intl2.t.l5WIbf), expandedChildren: "UserProfileActivityCard", children: jsx(CirclePlusIcon, obj5) };
+  obj4 = { selected: stateFromStores, circle: false, unread: false, styles: guildsBarAnimatedWrapperStyles, overState: "y", config: memo, label: intl.string(intl2.t.l5WIbf), expandedChildren: false, children: jsx(CirclePlusIcon, obj5) };
   tmp7 = GuildsBarAnimatedItemWrapperDefault;
   intl = intl2.intl;
   CirclePlusIcon = CirclePlusIcon2.CirclePlusIcon;

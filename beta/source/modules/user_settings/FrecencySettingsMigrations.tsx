@@ -1,15 +1,15 @@
-// Module ID: 16400
-// Function ID: 16401
+// Module ID: 16840
+// Function ID: 16841
 // Name: FrecencySettingsMigrations
-// Dependencies: [1081, 1071, 504, 1234, 12, 1235, 510, 11, 2]
+// Dependencies: [1081, 1071, 504, 1235, 12, 1236, 510, 11, 2]
 
-// Module 16400 (FrecencySettingsMigrations)
+// Module 16840 (FrecencySettingsMigrations)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage4 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import frecency_user_settings from "frecency_user_settings" /* 1234 */;
-import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1235 */;
+import frecency_user_settings from "frecency_user_settings" /* 1235 */;
+import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1236 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import size from "module_2" /* 2 */;
 
@@ -61,12 +61,12 @@ function readFavoriteGIFs(arg0) {
         const obj2 = FavoriteGIF.create();
         format = format.format;
         if (constants.IMAGE === format) {
-          NONE = tmp(1234).GIFType.IMAGE;
+          NONE = tmp(1235).GIFType.IMAGE;
         } else if (tmp4.VIDEO === format) {
-          NONE = tmp(1234).GIFType.VIDEO;
+          NONE = tmp(1235).GIFType.VIDEO;
         } else {
           const format2 = format.format;
-          NONE = tmp(1234).GIFType.NONE;
+          NONE = tmp(1235).GIFType.NONE;
         }
         obj2.format = NONE;
         ({ src: tmp3.src, width: tmp3.width, height: tmp3.height } = format);
@@ -404,7 +404,7 @@ let items = [
           EmojiFrecency2.mergePartial(obj, emojiFrecency.emojiFrecency);
           const tmp3 = require;
           if (null != emojiFrecency.emojiReactionFrecency) {
-            const EmojiFrecency3 = tmp3(1234).EmojiFrecency;
+            const EmojiFrecency3 = tmp3(1235).EmojiFrecency;
             EmojiFrecency3.mergePartial(obj, emojiFrecency.emojiReactionFrecency);
           }
           emojiFrecency.emojiReactionFrecency = obj;
@@ -447,7 +447,7 @@ let items = [
                   isMatch = obj.test(tmp9.src);
                 }
                 if (isMatch) {
-                  tmp9.format = tmp3(1234).GIFType.IMAGE;
+                  tmp9.format = tmp3(1235).GIFType.IMAGE;
                   flag = true;
                 }
                 flag3 = flag;

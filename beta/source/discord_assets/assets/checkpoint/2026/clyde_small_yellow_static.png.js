@@ -1,8 +1,8 @@
-// Module ID: 6216
-// Function ID: 6217
+// Module ID: 6379
+// Function ID: 6380
 // Dependencies: [2]
 
-// Module 6216
+// Module 6379
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/clyde_small_yellow_static.png.js");

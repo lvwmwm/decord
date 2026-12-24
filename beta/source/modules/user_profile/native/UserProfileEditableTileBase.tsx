@@ -1,17 +1,17 @@
-// Module ID: 16619
-// Function ID: 16620
+// Module ID: 17046
+// Function ID: 17047
 // Name: UserProfileEditableTileBase
-// Dependencies: [19, 17, 21, 5244, 575, 6866, 1113, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 7029, 1114, 2]
 // Exports: default
 
-// Module 16619 (UserProfileEditableTileBase)
+// Module 17046 (UserProfileEditableTileBase)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import Pressables from "Pressables" /* 6866 */;
+import intl2 from "intl" /* 1114 */;
+import Pressables from "Pressables" /* 7029 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -21,7 +21,7 @@ let rect;
 const View = react_native.View;
 ({ jsx: c3, jsxs: closure_4 } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { default: { height: 100 }, bar: { height: 48 }, tile: obj2, tileDisabled: { opacity: 0.5 }, borderOverlay: rect };
+let obj = { default: { height: 100 }, bar: { height: 48 }, growingBar: { minHeight: 48 }, tile: obj2, tileDisabled: { opacity: 0.5 }, borderOverlay: rect };
 obj2 = { alignItems: "center", justifyContent: "center", backgroundColor: nativeDefault.colors.BACKGROUND_MOD_SUBTLE, borderRadius: nativeDefault.radii.sm, overflow: "hidden" };
 createStyles = createStyles.createStyles;
 rect = { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED, borderRadius: nativeDefault.radii.sm };

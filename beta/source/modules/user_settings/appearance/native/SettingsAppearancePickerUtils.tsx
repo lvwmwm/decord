@@ -1,18 +1,18 @@
-// Module ID: 17489
-// Function ID: 17490
+// Module ID: 17915
+// Function ID: 17916
 // Name: SettingsAppearancePickerUtils
-// Dependencies: [19, 1082, 16009, 1243, 5242, 5241, 575, 1232, 5753, 1113, 2]
+// Dependencies: [19, 1082, 16450, 1244, 5394, 5393, 575, 1233, 5914, 1114, 2]
 // Exports: convertThemesToAnimatedThemes, useLaunchWelcomeSystemTheme
 
-// Module 17489 (SettingsAppearancePickerUtils)
+// Module 17915 (SettingsAppearancePickerUtils)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import intl2 from "intl" /* 1113 */;
-import getSystemThemeDefault from "getSystemTheme" /* 1232 */;
-import ClientThemesTypes from "ClientThemesTypes" /* 1243 */;
-import ColorUtils from "ColorUtils" /* 5241 */;
-import utils_ColorDefault from "utils/Color" /* 5242 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 16009 */;
+import intl2 from "intl" /* 1114 */;
+import getSystemThemeDefault from "getSystemTheme" /* 1233 */;
+import ClientThemesTypes from "ClientThemesTypes" /* 1244 */;
+import ColorUtils from "ColorUtils" /* 5393 */;
+import utils_ColorDefault from "utils/Color" /* 5394 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 16450 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -29,10 +29,10 @@ function getMaxColors() {
     if (ClientThemesTypes.ClientThemeType.STANDARD_BACKGROUND_THEME === type) {
       let _Math3 = Math;
       num = Math.max(1, num);
-    } else if (tmp5(1243).ClientThemeType.BACKGROUND_GRADIENT_PRESET === type) {
+    } else if (tmp5(1244).ClientThemeType.BACKGROUND_GRADIENT_PRESET === type) {
       let _Math2 = Math;
       num = Math.max(tmp3.colors.length, num);
-    } else if (tmp5(1243).ClientThemeType.CUSTOM_BACKGROUND_GRADIENT === type) {
+    } else if (tmp5(1244).ClientThemeType.CUSTOM_BACKGROUND_GRADIENT === type) {
       let _Math = Math;
       num = Math.max(tmp3.customThemeSettings.colors.length, num);
     }
@@ -79,7 +79,7 @@ function convertBackgroundGradientToAnimatedTheme(theme, prop, prop1) {
       num8 = 0.3;
     }
     const obj2 = { hex: mixColorsResult.toHexString(), stop: stop.stop };
-    const mixColors = tmp13(5241).mixColors;
+    const mixColors = tmp13(5393).mixColors;
     ColorUtils;
     const tmp16 = new utils_ColorDefault(r, g, b, num8);
     mixColorsResult = mixColors(tmp72, tmp16);
@@ -172,9 +172,9 @@ function convertCustomBackgroundGradientToAnimatedTheme(theme, prop, prop1) {
       num8 = 0.3;
     }
     const obj2 = { hex: mixColorsResult.toHexString(), stop: num9 };
-    const mixColors = tmp15(5241).mixColors;
+    const mixColors = tmp15(5393).mixColors;
     ColorUtils;
-    const tmp18 = new tmp11(5242)(r, g, b, num8);
+    const tmp18 = new tmp11(5394)(r, g, b, num8);
     num9 = 0;
     mixColorsResult = mixColors(tmp72, tmp18);
     if (theme.customThemeSettings.colors.length > 1) {
@@ -226,9 +226,9 @@ export function convertThemesToAnimatedThemes(themes, prop, prop1, memo, BACKGRO
     let tmp6 = require;
     if (ClientThemesTypes.ClientThemeType.STANDARD_BACKGROUND_THEME === type) {
       let arr = items1.push(convertStandardThemeToAnimatedTheme(tmp5, items, BACKGROUND_SURFACE_HIGH));
-    } else if (tmp6(1243).ClientThemeType.BACKGROUND_GRADIENT_PRESET === type) {
+    } else if (tmp6(1244).ClientThemeType.BACKGROUND_GRADIENT_PRESET === type) {
       let arr2 = items1.push(convertBackgroundGradientToAnimatedTheme(tmp5, num, num2));
-    } else if (tmp6(1243).ClientThemeType.CUSTOM_BACKGROUND_GRADIENT === type) {
+    } else if (tmp6(1244).ClientThemeType.CUSTOM_BACKGROUND_GRADIENT === type) {
       let arr5 = items1.push(convertCustomBackgroundGradientToAnimatedTheme(tmp5, num, num2));
     }
     continue;
@@ -239,7 +239,7 @@ export function useLaunchWelcomeSystemTheme() {
   let token;
   let tmp = importDefault;
   const tmp4 = getSystemThemeDefault() === ThemeTypes.LIGHT ? ThemeTypes.LIGHT : ThemeTypes.DARK;
-  let obj = token(5753);
+  let obj = token(5914);
   token = obj.useToken(nativeDefault.colors.BACKGROUND_BASE_LOW, tmp4);
   let items = [token];
   return react.useMemo(() => {

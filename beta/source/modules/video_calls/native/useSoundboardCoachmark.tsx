@@ -1,17 +1,17 @@
-// Module ID: 20251
-// Function ID: 20252
+// Module ID: 20579
+// Function ID: 20580
 // Name: useSoundboardCoachmark
-// Dependencies: [32, 19, 5093, 2137, 5449, 5450, 18877, 504, 14490, 20119, 8923, 5076, 9720, 20138, 2]
+// Dependencies: [32, 19, 5248, 2140, 5592, 5593, 19282, 504, 14874, 20446, 9109, 5232, 9911, 20465, 2]
 // Exports: default
 
-// Module 20251 (useSoundboardCoachmark)
-import useControlsLockDefault from "useControlsLock" /* 20138 */;
+// Module 20579 (useSoundboardCoachmark)
+import useControlsLockDefault from "useControlsLock" /* 20465 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5593 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -19,7 +19,7 @@ let _require;
 
 const result = size.fileFinishedImporting("modules/video_calls/native/useSoundboardCoachmark.tsx");
 
-export default function useSoundboardCoachmark(arg0, activeIndex) {
+export default function useSoundboardCoachmark(arg0, selectedIndex) {
   let channel;
   let channelId;
   let closure_0;
@@ -67,13 +67,13 @@ export default function useSoundboardCoachmark(arg0, activeIndex) {
   const items4 = [tmp5];
   const tmpResult = tmp(504);
   const stateFromStores4 = tmpResult.useStateFromStores(items4, () => ChannelStore.getChannel(closure_0));
-  const tmpResult5 = tmp(20119);
+  const tmpResult5 = tmp(20446);
   const stageCTAProps = tmpResult5.useStageCTAProps(stateFromStores4);
-  const tmpResult6 = tmp(20119);
+  const tmpResult6 = tmp(20446);
   const floatingCTAProps = tmpResult6.useFloatingCTAProps(stateFromStores4);
-  const tmpResult7 = tmp(8923);
+  const tmpResult7 = tmp(9109);
   if (enabled) {
-    enabled = tmpResult7.useDerivedStateFromSharedValue(activeIndex, (hidden) => !hidden.hidden && !hidden.drawerMode);
+    enabled = tmpResult7.useDerivedStateFromSharedValue(selectedIndex, (hidden) => !hidden.hidden && !hidden.drawerMode);
   }
   if (enabled) {
     enabled = !(null != stageCTAProps || null != floatingCTAProps);
@@ -90,10 +90,10 @@ export default function useSoundboardCoachmark(arg0, activeIndex) {
     }
     return items1;
   }, items5);
-  const tmpResult8 = tmp(9720);
+  const tmpResult8 = tmp(9911);
   [tmp16, tmp17] = tmpResult8.useSelectedDismissibleContent(memo, { bypassAutoDismiss: true, deduplicateImpressions: true });
   _slicedToArray(tmpResult8.useSelectedDismissibleContent(memo, { bypassAutoDismiss: true, deduplicateImpressions: true }), 2);
-  const tmp18 = tmp16 === tmp(5076).DismissibleContent.SOUNDBOARD_MOBILE_COACHMARK_NUX;
+  const tmp18 = tmp16 === tmp(5232).DismissibleContent.SOUNDBOARD_MOBILE_COACHMARK_NUX;
   let closure_1 = tmp18;
   const tmp19 = useControlsLockDefault();
   let closure_2 = tmp19;

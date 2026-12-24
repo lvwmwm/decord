@@ -1,18 +1,18 @@
-// Module ID: 5091
-// Function ID: 5092
+// Module ID: 5246
+// Function ID: 5247
 // Name: VersionedDismissibleContentUtils
-// Dependencies: [5092, 8367, 1391, 5076, 14660, 16015, 2123, 16016, 5105, 2]
+// Dependencies: [5247, 8535, 1394, 5232, 15049, 16456, 2126, 16457, 5259, 2]
 // Exports: getVersionedDismissibleContentCurrentVersion
 
-// Module 5091 (VersionedDismissibleContentUtils)
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import Server from "Server" /* 2123 */;
-import dismissible_content from "dismissible_content" /* 5076 */;
-import TypeUtils from "TypeUtils" /* 5105 */;
-import AppLauncherBadgeUtils from "AppLauncherBadgeUtils" /* 16015 */;
-import WideBannerDismissibleContentVersion from "WideBannerDismissibleContentVersion" /* 16016 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
-import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8367 */;
+// Module 5246 (VersionedDismissibleContentUtils)
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import Server from "Server" /* 2126 */;
+import dismissible_content from "dismissible_content" /* 5232 */;
+import TypeUtils from "TypeUtils" /* 5259 */;
+import AppLauncherBadgeUtils from "AppLauncherBadgeUtils" /* 16456 */;
+import WideBannerDismissibleContentVersion from "WideBannerDismissibleContentVersion" /* 16457 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
+import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8535 */;
 import size from "module_2" /* 2 */;
 
 let closure_4 = PremiumConstants.HIGH_INTENT_NUDGE_DISMISSIBLE_CONTENT_VERSION;
@@ -59,7 +59,7 @@ export function getVersionedDismissibleContentCurrentVersion(id) {
       }
     }
   }
-  const marketingBySurface = CollectiblesMarketingsStore.getMarketingBySurface(tmp(14660).CollectiblesMarketingSurface.MOBILE_SHOP_BUTTON);
+  const marketingBySurface = CollectiblesMarketingsStore.getMarketingBySurface(tmp(15049).CollectiblesMarketingSurface.MOBILE_SHOP_BUTTON);
   let num5;
   if (marketingBySurface != null) {
     num5 = marketingBySurface.version;

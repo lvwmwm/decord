@@ -1,21 +1,21 @@
-// Module ID: 19279
-// Function ID: 19280
+// Module ID: 19606
+// Function ID: 19607
 // Name: conjureQueuedMessage
-// Dependencies: [19, 7807, 7879, 504, 1113, 4381, 2]
+// Dependencies: [19, 7975, 8051, 504, 1114, 4497, 2]
 // Exports: queuedMessageActionHandler, queuedPreview, queuedUserMessages, useConjureQueuedMessages, useConjureQueuedSteerable
 
-// Module 19279 (conjureQueuedMessage)
-import intl2 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import conjureChatConnection from "conjureChatConnection" /* 7879 */;
+// Module 19606 (conjureQueuedMessage)
+import intl2 from "intl" /* 1114 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import conjureChatConnection from "conjureChatConnection" /* 8051 */;
 import react from "react" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7807 */;
+import ConjureChatStore from "ConjureChatStore" /* 7975 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f119277 = (role) => "user" === role.role && "queued" === role.disposition;
+const f121181 = (role) => "user" === role.role && "queued" === role.disposition;
 const result = size.fileFinishedImporting("modules/conjure/chat/conjureQueuedMessage.tsx");
 
 export function queuedMessageActionHandler(projectId, message, stateFromStores) {
@@ -38,7 +38,7 @@ export function queuedUserMessages(arr) {
   if (arg1 === undefined) {
     items = [];
   }
-  const found = arr.filter(f119277);
+  const found = arr.filter(f121181);
   let tmp3 = found;
   if (0 !== items.length) {
     const items1 = [];
@@ -65,7 +65,7 @@ export function useConjureQueuedMessages(projectId) {
     if (stateFromStores1 === undefined) {
       items = [];
     }
-    const found = arr.filter(f119277);
+    const found = arr.filter(f121181);
     let tmp3 = found;
     if (0 !== items.length) {
       const items1 = [];
@@ -82,14 +82,14 @@ export function useConjureQueuedSteerable(projectId) {
   const obj = require("get initialized");
   return obj.useStateFromStores(items, () => !ConjureChatStore.isSaving(projectId), items1);
 }
-export function queuedPreview(conjureQueuedMessages) {
-  if (null != conjureQueuedMessages[conjureQueuedMessages.length - 1]) {
+export function queuedPreview(arg0) {
+  if (null != arg0[arg0.length - 1]) {
     let content;
-    if ("" !== conjureQueuedMessages[conjureQueuedMessages.length - 1].content) {
+    if ("" !== arg0[arg0.length - 1].content) {
       content = tmp.content;
     } else {
       const intl = intl2.intl;
-      content = intl.string(_modDef4381["07XimM"]);
+      content = intl.string(_modDef4497["07XimM"]);
     }
     return content;
   }

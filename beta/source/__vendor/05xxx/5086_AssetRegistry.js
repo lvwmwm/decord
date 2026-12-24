@@ -1,0 +1,10 @@
+// Module ID: 5086
+// Function ID: 5087
+// Name: AssetRegistry
+// Dependencies: [1120]
+
+// Module 5086 (AssetRegistry)
+import AssetRegistry from "AssetRegistry" /* 1120 */;
+
+
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2Fubm91bmNlbWVudA==", scales: [1], hash: "30c9dac6e8902b0e34b36d8bfa2d8f54", name: "hu.messages.30c9dac6e8902b0e34b36d8bfa2d8f54.compiled.messages", type: "jsona" });

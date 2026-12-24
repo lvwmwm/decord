@@ -1,8 +1,8 @@
-// Module ID: 12811
-// Function ID: 12812
+// Module ID: 13274
+// Function ID: 13275
 // Dependencies: [2]
 
-// Module 12811
+// Module 13274
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_11_mage_dusk.webp.js");

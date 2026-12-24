@@ -1,10 +1,10 @@
 // Module ID: 3214
 // Function ID: 3215
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 3214 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/client_themes/intl", scales: [1], hash: "cbbf68658ecac2161fb250cd12740429", name: "ClientThemes.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9vdmVybGF5L3dlYi92Mw==", scales: [1], hash: "20a5188125035b0a99fd4afea067bea8", name: "hu.messages.20a5188125035b0a99fd4afea067bea8.compiled.messages", type: "jsona" });

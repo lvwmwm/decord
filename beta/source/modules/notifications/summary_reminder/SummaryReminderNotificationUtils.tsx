@@ -1,14 +1,14 @@
-// Module ID: 17724
-// Function ID: 17725
+// Module ID: 18150
+// Function ID: 18151
 // Name: SummaryReminderNotificationUtils
-// Dependencies: [5189, 1071, 5068, 1258, 2]
+// Dependencies: [5341, 1071, 5224, 1259, 2]
 // Exports: onSummaryReminderNotificationSettingsChanged
 
-// Module 17724 (SummaryReminderNotificationUtils)
+// Module 18150 (SummaryReminderNotificationUtils)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import NotificationConstants from "NotificationConstants" /* 5189 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import NotificationConstants from "NotificationConstants" /* 5341 */;
 import size from "module_2" /* 2 */;
 
 const constants = NotificationConstants.NotificationSettingsUpdateType;

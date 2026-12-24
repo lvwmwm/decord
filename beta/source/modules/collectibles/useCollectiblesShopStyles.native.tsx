@@ -1,19 +1,19 @@
-// Module ID: 10432
-// Function ID: 10433
+// Module ID: 10626
+// Function ID: 10627
 // Name: useCollectiblesShopStyles
-// Dependencies: [8362, 575, 10433, 2]
+// Dependencies: [8530, 575, 10627, 2]
 
-// Module 10432 (useCollectiblesShopStyles)
+// Module 10626 (useCollectiblesShopStyles)
 import nativeDefault from "native" /* 575 */;
-import createUseCollectiblesShopStylesDefault from "createUseCollectiblesShopStyles" /* 10433 */;
-import module_8362_mod from "module_8362" /* 8362 */;
+import createUseCollectiblesShopStylesDefault from "createUseCollectiblesShopStyles" /* 10627 */;
+import module_8530_mod from "module_8530" /* 8530 */;
 import size from "module_2" /* 2 */;
 
-let module_8362 = module_8362_mod;
-const importDefaultResultResult = module_8362(nativeDefault.unsafe_rawColors.WHITE);
+let module_8530 = module_8530_mod;
+const importDefaultResultResult = module_8530(nativeDefault.unsafe_rawColors.WHITE);
 const saturateResult = importDefaultResultResult.saturate(1);
-module_8362 = module_8362_mod;
-const importDefaultResult1Result = module_8362(nativeDefault.unsafe_rawColors.BLACK);
+module_8530 = module_8530_mod;
+const importDefaultResult1Result = module_8530(nativeDefault.unsafe_rawColors.BLACK);
 const saturateResult1 = importDefaultResult1Result.saturate(1);
 const tmp6 = createUseCollectiblesShopStylesDefault({ dark: saturateResult1, light: saturateResult });
 const result = size.fileFinishedImporting("modules/collectibles/useCollectiblesShopStyles.native.tsx");

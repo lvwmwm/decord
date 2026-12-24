@@ -1,10 +1,10 @@
-// Module ID: 5267
-// Function ID: 5268
+// Module ID: 5419
+// Function ID: 5420
 // Name: shared/Colors
 // Dependencies: [32, 671, 2]
 // Exports: brightenColor, darkenColor, getContrastingColor, setColorOpacity
 
-// Module 5267 (shared/Colors)
+// Module 5419 (shared/Colors)
 import _modDef671 from "module_671" /* 671 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
@@ -87,9 +87,9 @@ export function brightenColor(profilePrimaryColor, arg1) {
   const tmp = _slicedToArray(brightenResult.rgba(), 4);
   return "rgba(" + tmp[0] + ", " + tmp[1] + ", " + tmp[2] + ", " + tmp[3] + ")";
 }
-export function setColorOpacity(white, alphaResult) {
+export function setColorOpacity(white, ROLE_ICON_BACKGROUND_ALPHA) {
   const obj = _modDef671(white);
-  alphaResult = obj.alpha(alphaResult);
+  const alphaResult = obj.alpha(ROLE_ICON_BACKGROUND_ALPHA);
   const tmp = _slicedToArray(alphaResult.rgba(), 4);
   return "rgba(" + tmp[0] + ", " + tmp[1] + ", " + tmp[2] + ", " + tmp[3] + ")";
 }

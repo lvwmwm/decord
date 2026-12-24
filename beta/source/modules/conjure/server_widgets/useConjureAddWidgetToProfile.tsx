@@ -1,16 +1,16 @@
-// Module ID: 15906
-// Function ID: 15907
+// Module ID: 16349
+// Function ID: 16350
 // Name: useConjureAddWidgetToProfile
-// Dependencies: [5, 32, 19, 7852, 1389, 504, 15907, 5363, 10856, 2]
+// Dependencies: [5, 32, 19, 8023, 1392, 504, 16350, 5488, 11034, 2]
 // Exports: default
 
-// Module 15906 (useConjureAddWidgetToProfile)
-import utils_FunctionUtils from "utils/FunctionUtils" /* 5363 */;
+// Module 16349 (useConjureAddWidgetToProfile)
+import utils_FunctionUtils from "utils/FunctionUtils" /* 5488 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7852 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserProfileStore from "UserProfileStore" /* 8023 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,7 +34,7 @@ function useConjureWidgetAdd(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -84,7 +84,7 @@ function useConjureWidgetAdd(arg0) {
             closure_128_3(false);
           }
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp25) {
           closure_2 = tmp25;
           if (0 === c3) {
@@ -156,7 +156,7 @@ export default function useConjureAddWidgetToProfile(arg0, arg1, arg2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -174,18 +174,18 @@ export default function useConjureAddWidgetToProfile(arg0, arg1, arg2) {
             closure_1 = tmp4;
             application_id = tmp.application_id;
             const obj9 = tmp(closure_1[6]);
-            const tmp23 = tmp;
+            const tmp22 = tmp;
             if (!obj9.isTurningOnConjureServerWidget(application_id)) {
-              if ("guild" !== tmp23.install_scope) {
+              if ("guild" !== tmp22.install_scope) {
                 c2 = 2;
                 c3 = 1;
-                const obj4 = { value: obj5.addOwnConjureWidgetToProfile(application_id, showToast.showToast), done: false };
+                const obj4 = { value: obj5.addOwnConjureWidgetToProfile(application_id), done: false };
                 obj5 = tmp(closure_1[6]);
                 return obj4;
               } else {
                 const self = this;
                 const self2 = this;
-                const promise = new Promise((arg0) => showToast.turnOnServerWidget(closure_1_0, closure_2_1, id.id, arg0));
+                const promise = new Promise((arg0) => closure_2_2(closure_1_0, closure_2_1, id.id, arg0));
                 c2 = 1;
                 c3 = 1;
                 const obj6 = { value: promise, done: false };
@@ -215,10 +215,10 @@ export default function useConjureAddWidgetToProfile(arg0, arg1, arg2) {
           closure_129_1();
         }
         c3 = 3;
-        return { value: "JSON", done: "+95" };
-      } catch (tmp19) {
+        return { value: "JSON", done: null };
+      } catch (tmp18) {
         c3 = 3;
-        throw tmp19;
+        throw tmp18;
       }
     }
   }));

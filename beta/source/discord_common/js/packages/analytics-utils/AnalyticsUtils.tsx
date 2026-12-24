@@ -1,18 +1,18 @@
-// Module ID: 1266
-// Function ID: 1267
+// Module ID: 1267
+// Function ID: 1268
 // Name: discord_common/AnalyticsUtils
-// Dependencies: [1267, 1344, 1345, 1346, 38, 2, 1349, 1350, 1351]
+// Dependencies: [1268, 1346, 1347, 1348, 38, 2, 1351, 1352, 1353]
 // Exports: isThrottled, trackMaker
 
-// Module 1266 (discord_common/AnalyticsUtils)
+// Module 1267 (discord_common/AnalyticsUtils)
 import _modDef38 from "module_38" /* 38 */;
-import AnalyticsTrackingStore from "AnalyticsTrackingStore" /* 1267 */;
-import StandardAnalyticsConstants from "StandardAnalyticsConstants" /* 1344 */;
-import AnalyticsTrackingActionCreators from "AnalyticsTrackingActionCreators" /* 1345 */;
-import _modDef1346 from "module_1346" /* 1346 */;
-import encodeProperties from "encodeProperties" /* 1349 */;
-import AnalyticsSchema from "AnalyticsSchema" /* 1350 */;
-import getSuperProperties from "getSuperProperties" /* 1351 */;
+import AnalyticsTrackingStore from "AnalyticsTrackingStore" /* 1268 */;
+import StandardAnalyticsConstants from "StandardAnalyticsConstants" /* 1346 */;
+import AnalyticsTrackingActionCreators from "AnalyticsTrackingActionCreators" /* 1347 */;
+import _modDef1348 from "module_1348" /* 1348 */;
+import encodeProperties from "encodeProperties" /* 1351 */;
+import AnalyticsSchema from "AnalyticsSchema" /* 1352 */;
+import getSuperProperties from "getSuperProperties" /* 1353 */;
 import size from "module_2" /* 2 */;
 
 const analyticsTrackingStoreMaker = AnalyticsTrackingStore.analyticsTrackingStoreMaker;
@@ -99,7 +99,7 @@ export const trackMaker = (arg0) => {
           }
           if (obj3.deduplicate) {
             const tmp16 = closure_5;
-            if (_modDef1346(closure_5[joined], obj2)) {
+            if (_modDef1348(closure_5[joined], obj2)) {
               return Promise.resolve();
             } else {
               tmp16[joined] = obj2;

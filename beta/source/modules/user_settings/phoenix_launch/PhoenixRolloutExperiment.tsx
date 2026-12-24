@@ -1,13 +1,13 @@
-// Module ID: 20531
-// Function ID: 20532
+// Module ID: 20821
+// Function ID: 20822
 // Name: PhoenixRolloutExperiment
-// Dependencies: [32, 17962, 1453, 2]
+// Dependencies: [32, 14425, 1456, 2]
 // Exports: getPhoenixRolloutConfig, readRolloutConfig
 
-// Module 20531 (PhoenixRolloutExperiment)
-import LaunchClient from "LaunchClient" /* 17962 */;
+// Module 20821 (PhoenixRolloutExperiment)
+import LaunchClient from "LaunchClient" /* 14425 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 function parseRolloutVersion(config) {

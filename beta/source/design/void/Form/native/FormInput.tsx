@@ -1,19 +1,19 @@
-// Module ID: 8261
-// Function ID: 8262
+// Module ID: 8426
+// Function ID: 8427
 // Name: FormInput
-// Dependencies: [19, 1071, 21, 5244, 575, 1381, 5304, 5251, 6947, 7455, 6970, 1188, 2]
+// Dependencies: [19, 1071, 21, 5396, 575, 1383, 5429, 5403, 7110, 7618, 7133, 1189, 2]
 // Exports: default
 
-// Module 8261 (FormInput)
+// Module 8426 (FormInput)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import shared from "shared" /* 5251 */;
-import native from "native" /* 5304 */;
-import RedesignCompat from "RedesignCompat" /* 6947 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import shared from "shared" /* 5403 */;
+import native from "native" /* 5429 */;
+import RedesignCompat from "RedesignCompat" /* 7110 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -191,18 +191,18 @@ export default function FormInput(helpText) {
     if (flag3) {
       const obj2 = { ref: ref1, returnKeyType: "default", onChange, keyboardAppearance, keyboardType: str2, placeholderTextColor: tmp4.placeholderText.color, placeholder, secureTextEntry: tmp12, disabled: flag2, autoFocus: flag4, autoCapitalize, autoCorrect, maxLength: null, onEndEditing: null, value, errorMessage: error };
       ({ maxLength: obj8.maxLength, onEndEditing: obj8.onEndEditing } = merged);
-      const TextArea = tmp5(7455).TextArea;
+      const TextArea = tmp5(7618).TextArea;
       tmp16Result = tmp16(TextArea, obj2);
     } else {
       const obj4 = { ref: ref1, returnKeyType: "done", onChange, keyboardAppearance, keyboardType: str2, placeholderTextColor: tmp4.placeholderText.color, placeholder, secureTextEntry: tmp12, disabled: flag2, autoFocus: flag4, autoCapitalize, autoCorrect, onEndEditing: merged.onEndEditing, value: tmp21, errorMessage: error };
-      const TextInput = tmp5(6970).TextInput;
+      const TextInput = tmp5(7133).TextInput;
       tmp16Result = tmp16(TextInput, obj4);
       tmp21 = value;
     }
     tmp16Result2 = tmp16Result;
   } else {
     const obj5 = { ref: ref2, inputTextColor: tmp4.inputText.color, multiline: flag3, returnKeyType: str3, onChangeText: onChange, keyboardAppearance, keyboardType: str2, placeholderTextColor: tmp4.placeholderText.color, title, helpText: str, error: str4, placeholder, secureTextEntry: tmp12, disabled: flag2, autoFocus: flag4, numberOfLines: num, autoCapitalize, autoCorrect, showBorder, showCharactersRemaining: flag5, style: items, inputTextStyle, value: str5, clearButtonVisibility };
-    const InputView = tmp5(1188).InputView;
+    const InputView = tmp5(1189).InputView;
     if (null != merged.returnKeyType) {
       str3 = merged.returnKeyType;
     } else {
@@ -221,7 +221,7 @@ export default function FormInput(helpText) {
       str5 = "";
     }
     if (flag3) {
-      clearButtonVisibility = tmp5(1188).ClearButtonVisibility.NEVER;
+      clearButtonVisibility = tmp5(1189).ClearButtonVisibility.NEVER;
     }
     const merged1 = Object.assign(merged);
     tmp16Result2 = tmp16(InputView, obj5);

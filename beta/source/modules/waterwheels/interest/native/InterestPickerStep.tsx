@@ -1,12 +1,12 @@
-// Module ID: 20494
-// Function ID: 20495
+// Module ID: 15733
+// Function ID: 15734
 // Name: InterestPickerStep
-// Dependencies: [32, 19, 21, 8996, 18625, 20495, 20492, 1244, 20496, 2]
+// Dependencies: [32, 19, 21, 9183, 15700, 15734, 15706, 1245, 15736, 2]
 // Exports: default
 
-// Module 20494 (InterestPickerStep)
+// Module 15733 (InterestPickerStep)
 import Fragment from "Fragment" /* 21 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -28,11 +28,11 @@ export default function InterestPickerStep(navigation) {
     const obj = navigation(closure_2[3]);
     return obj.getWaterwheelsDiscoverEnabled("nuf_interest_picker_step", false);
   }), 1)[0];
-  let obj = navigation(18625);
+  let obj = navigation(15700);
   const interestPickerGameList = obj.useInterestPickerGameList("InterestPickerStep");
-  const tmp5 = onComplete(20495)("InterestPickerStep");
+  const tmp5 = onComplete(15734)("InterestPickerStep");
   dependencyMap = tmp5;
-  let obj2 = navigation(20492);
+  let obj2 = navigation(15706);
   setPicks = obj2.useInterestPickerPicks().setPicks;
   react = react.useRef(false);
   const items = [navigation, onComplete, setPicks];
@@ -62,7 +62,7 @@ export default function InterestPickerStep(navigation) {
     tmp8 = null;
     if (null != interestPickerGameList) {
       const obj3 = { arm: interestPickerGameList, catalog: tmp5, discoverEnabled: first, onComplete };
-      tmp8 = onComplete(tmp4(20496), obj3);
+      tmp8 = onComplete(tmp4(15736), obj3);
     }
   }
   return tmp8;

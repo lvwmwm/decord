@@ -1,19 +1,19 @@
-// Module ID: 19536
-// Function ID: 19537
+// Module ID: 19859
+// Function ID: 19860
 // Name: ConjurePerfTraceFormat
-// Dependencies: [32, 19537, 1113, 4381, 7884, 19538, 2]
+// Dependencies: [32, 19860, 1114, 4497, 8056, 19861, 2]
 // Exports: formatDuration, formatSpanCount, formatTokens, perfCategoryTotal, perfNodeSections, perfNodeTimeLabel, perfSmallerLabel, perfTickLabel, perfTraceDuration, perfTraceSummary
 
-// Module 19536 (ConjurePerfTraceFormat)
-import intl2 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 7884 */;
-import ConjurePerfTraceRounding from "ConjurePerfTraceRounding" /* 19537 */;
-import ConjureTimeFormat from "ConjureTimeFormat" /* 19538 */;
+// Module 19859 (ConjurePerfTraceFormat)
+import intl2 from "intl" /* 1114 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 8056 */;
+import ConjurePerfTraceRounding from "ConjurePerfTraceRounding" /* 19860 */;
+import ConjureTimeFormat from "ConjureTimeFormat" /* 19861 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
-let map, set;
+let map;
 
 function formatPerfMs(start) {
   let combined;
@@ -84,7 +84,8 @@ function formatUsd(toFixed) {
   }
   return "$" + toFixed(num);
 }
-let closure_6 = ["Arguments", "Result", "Usage", "Details"];
+let set = new Set(["queue_ms", "dns_ms", "connect_ms", "tls_ms", "request_ms", "download_ms"]);
+let closure_7 = ["Arguments", "Result", "Usage", "Details"];
 let result = size.fileFinishedImporting("modules/conjure/debug/perf_trace/ConjurePerfTraceFormat.tsx");
 
 export const PERF_STATUS_LABELS = { running: "Running", ok: "Done", error: "Failed" };
@@ -174,7 +175,7 @@ export function perfNodeTimeLabel(marker) {
 export function perfSmallerLabel(row) {
   const intl = intl2.intl;
   const obj = { count: row.count };
-  return intl.formatToPlainString(_modDef4381.nGUkob, obj);
+  return intl.formatToPlainString(_modDef4497.nGUkob, obj);
 }
 export function perfTickLabel(totalMs) {
   let str = "0";
@@ -195,8 +196,8 @@ export function perfTickLabel(totalMs) {
   return str;
 }
 export function perfNodeSections(node) {
-  let first;
-  let tmp26;
+  let str17;
+  let tmp27;
   let items = [detail("Start", "+" + formatPerfMs(node.start))];
   if (!node.marker) {
     items.push(detail("Duration", perfNodeDuration(node)));
@@ -208,28 +209,35 @@ export function perfNodeSections(node) {
     const tmp2Result2 = detail("Longest call", formatPerfMs(node.maxMs));
     push(tmp2Result, tmp2Result2, detail("Spread over", formatPerfMs(node.end - node.start)));
   } else if (node.children.length > 0) {
-    items.push(detail("Self time", formatPerfMs(node.selfMs)));
+    const tmp3Result = formatPerfMs(node.selfMs);
+    let combined = tmp3Result;
+    const push2 = items.push;
+    if (null != node.span.requestTiming) {
+      const _HermesInternal = HermesInternal;
+      combined = "" + tmp3Result + " outside visible child calls";
+    }
+    push2(detail("Self time", combined));
   }
   const waits_on = node.span.waits_on;
   if (null != waits_on) {
-    const _HermesInternal = HermesInternal;
+    const _HermesInternal2 = HermesInternal;
     items.push(detail("Waited on", "" + waits_on.span_name + " in " + waits_on.trace_name));
   }
-  let str8 = null;
+  let str11 = null;
   if (node.parallel) {
-    str8 = "ran in parallel with a sibling";
+    str11 = "ran in parallel with a sibling";
   }
-  const items1 = [str8, , ];
-  let str9 = null;
+  const items1 = [str11, , ];
+  let str12 = null;
   if (node.running) {
-    str9 = "still running";
+    str12 = "still running";
   }
-  items1[1] = str9;
-  let str10 = null;
+  items1[1] = str12;
+  let str13 = null;
   if (node.outlivedParent) {
-    str10 = "outlived its parent";
+    str13 = "outlived its parent";
   }
-  items1[2] = str10;
+  items1[2] = str13;
   const found = items1.filter((item) => null != item);
   if (found.length > 0) {
     items.push(detail("Notes", found.join(", ")));
@@ -246,34 +254,36 @@ export function perfNodeSections(node) {
   }
   const merged1 = Object.assign(details);
   const entries = Object.entries(obj);
-  const tmp21 = entries[Symbol.iterator]();
-  while (tmp21 !== undefined) {
-    let StringResult;
-    [first, tmp26] = tmp22;
-    let str14 = first;
-    let tmp28 = sectionFor(node, first);
-    if ("cost_usd" === first) {
-      let _Number = Number;
-      StringResult = formatUsd(Number(tmp26));
-    } else {
-      let _String2 = String;
-      StringResult = String(tmp26);
+  const tmp23 = entries[Symbol.iterator]();
+  while (tmp23 !== undefined) {
+    let tmp26 = _slicedToArray(tmp24, 2);
+    [str17, tmp27] = tmp26;
+    if (null == node.span.requestTiming) {
+      let StringResult;
+      let tmp32 = sectionFor(node, str17);
+      if ("cost_usd" === str17) {
+        let _Number = Number;
+        StringResult = formatUsd(Number(tmp27));
+      } else {
+        let _String2 = String;
+        StringResult = String(tmp27);
+      }
+      let tmp37 = StringResult;
+      set = map.set;
+      let items4 = map.get(tmp32);
+      if (items4 == null) {
+        items4 = [];
+      }
+      let items2 = [];
+      let arraySpreadResult = HermesBuiltin.arraySpread(items2, items4, 0);
+      items2[arraySpreadResult] = detail(str17.replace(/_/g, " "), tmp37);
+      let result = set(tmp32, items2);
     }
-    let tmp33 = StringResult;
-    set = map.set;
-    let items4 = map.get(tmp28);
-    if (items4 == null) {
-      items4 = [];
-    }
-    let items2 = [];
-    let arraySpreadResult = HermesBuiltin.arraySpread(items2, items4, 0);
-    items2[arraySpreadResult] = detail(str14.replace(/_/g, " "), tmp33);
-    let result = set(tmp28, items2);
     continue;
   }
   const items3 = [
     { title: null, rows: items },
-    ...closure_6.flatMap((title) => {
+    ...closure_7.flatMap((title) => {
       let items;
       const value = map.get(title);
       if (null == value) {
@@ -323,27 +333,42 @@ export function perfCategoryTotal(stats, id) {
 }
 export { formatUsd };
 export function perfTraceDuration(trace) {
-  let str;
-  const obj = ConjurePerfTraceLayout;
-  const perfTraceRootResult = obj.perfTraceRoot(trace);
-  let end;
-  if (perfTraceRootResult != null) {
-    end = perfTraceRootResult.end;
-  }
-  if (null != end) {
-    const result = end / 1000;
-    const _HermesInternal = HermesInternal;
-    str = "" + result.toFixed(2) + "s";
+  if (null != trace.headline) {
+    const label = trace.headline.label;
+    const result = trace.headline.ms / 1000;
+    const _HermesInternal2 = HermesInternal;
+    return "" + label + " " + result.toFixed(2) + "s";
   } else {
-    str = "still running";
-    const tmpResult = ConjurePerfTraceLayout;
-    if (tmpResult.perfTraceInterrupted(trace)) {
-      str = "interrupted";
+    let str;
+    const obj4 = ConjurePerfTraceLayout;
+    const perfTraceRootResult = obj4.perfTraceRoot(trace);
+    let end;
+    const tmp5 = require;
+    if (perfTraceRootResult != null) {
+      end = perfTraceRootResult.end;
     }
+    if (null != end) {
+      const result1 = end / 1000;
+      const _HermesInternal = HermesInternal;
+      str = "" + result1.toFixed(2) + "s";
+    } else {
+      str = "still running";
+      const tmp5Result = tmp5(8056);
+      if (tmp5Result.perfTraceInterrupted(trace)) {
+        str = "interrupted";
+      }
+    }
+    return str;
   }
-  return str;
 }
 export function perfTraceSummary(trace) {
+  let length;
+  if ("launch" === trace.category_set) {
+    const spans = trace.spans;
+    length = spans.filter((browserPhase) => !browserPhase.browserPhase).length;
+  } else {
+    length = trace.spans.length;
+  }
   const formatClockTime = ConjureTimeFormat.formatClockTime;
   ConjureTimeFormat;
   const date = new Date(trace.started_at);
@@ -353,10 +378,10 @@ export function perfTraceSummary(trace) {
   }
   const items = [str, , ];
   let str2 = "s";
-  if (1 === trace.spans.length) {
+  if (1 === length) {
     str2 = "";
   }
-  items[1] = "" + trace.spans.length + " " + "span" + str2;
+  items[1] = "" + length + " " + "span" + str2;
   const formatSpanAttrs = ConjurePerfTraceLayout.formatSpanAttrs;
   ConjurePerfTraceLayout;
   const tmpResult2 = ConjurePerfTraceLayout;

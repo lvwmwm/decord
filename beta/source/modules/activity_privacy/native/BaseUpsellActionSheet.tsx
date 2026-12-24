@@ -1,20 +1,20 @@
-// Module ID: 16926
-// Function ID: 16927
+// Module ID: 17356
+// Function ID: 17357
 // Name: BaseUpsellActionSheet
-// Dependencies: [19, 17, 5115, 21, 5244, 575, 504, 6708, 16924, 1113, 5762, 13658, 13367, 5671, 5953, 7653, 5776, 2]
+// Dependencies: [19, 17, 5260, 21, 5396, 575, 504, 6871, 17354, 1114, 5923, 14058, 12422, 5832, 6114, 7816, 5937, 2]
 // Exports: default
 
-// Module 16926 (BaseUpsellActionSheet)
+// Module 17356 (BaseUpsellActionSheet)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import GuildIconDefault from "GuildIcon" /* 6708 */;
-import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 16924 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import GuildIconDefault from "GuildIcon" /* 6871 */;
+import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 17354 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildStore from "GuildStore" /* 5260 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let guild;
@@ -36,7 +36,7 @@ function StoreGuildIcon(guildId) {
   const items = [GuildStore];
   const obj = guildId(504);
   const stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(guildId));
-  const obj2 = { guild: stateFromStores, size: guildId(6708).GuildIconSizes.XSMALL };
+  const obj2 = { guild: stateFromStores, size: guildId(6871).GuildIconSizes.XSMALL };
   const tmp2 = GuildIconDefault;
   return closure_7(tmp2, obj2);
 }
@@ -189,17 +189,17 @@ export default function BaseUpsellActionSheet(toastContent) {
   }, []);
   let obj = { startExpanded: true, children: closure_8(closure_5, obj2) };
   obj2 = { style: tmp.container, children: items1 };
-  const BottomSheet = toastContent(7653).BottomSheet;
+  const BottomSheet = toastContent(7816).BottomSheet;
   let obj3 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "text-strong", children: title };
-  items1 = [closure_7(toastContent(5762).Text, obj3), , , ];
+  items1 = [closure_7(toastContent(5923).Text, obj3), , , ];
   const obj4 = { style: tmp.description, variant: "body-md/medium", color: "text-default", children: subtitle };
-  items1[1] = closure_7(toastContent(5762).Text, obj4);
+  items1[1] = closure_7(toastContent(5923).Text, obj4);
   items1[2] = closure_7(GuildCard, { guildIds: affectedGuildIds, direction, onPress: onCardPress });
   const obj5 = { style: tmp.buttonsContainer, children: items2 };
-  items2 = [closure_7(toastContent(5776).Button, { variant: "primary", size: "md", text: confirmText, onPress: callback }), ];
-  const obj6 = { variant: "secondary", size: "md", text: intl.string(toastContent(1113).t.X1rGEm), onPress: callback1 };
-  const Button = toastContent(5776).Button;
-  intl = toastContent(1113).intl;
+  items2 = [closure_7(toastContent(5937).Button, { variant: "primary", size: "md", text: confirmText, onPress: callback }), ];
+  const obj6 = { variant: "secondary", size: "md", text: intl.string(toastContent(1114).t.X1rGEm), onPress: callback1 };
+  const Button = toastContent(5937).Button;
+  intl = toastContent(1114).intl;
   items2[1] = closure_7(Button, obj6);
   items1[3] = closure_8(closure_5, obj5);
   return closure_7(BottomSheet, obj);

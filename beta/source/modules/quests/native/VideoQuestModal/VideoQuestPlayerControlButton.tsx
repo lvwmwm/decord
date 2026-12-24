@@ -1,15 +1,15 @@
-// Module ID: 17140
-// Function ID: 17141
+// Module ID: 17564
+// Function ID: 17565
 // Name: VideoQuestPlayerControlButton
-// Dependencies: [19, 21, 5244, 575, 671, 6866, 5748, 2]
+// Dependencies: [19, 21, 5396, 575, 671, 7029, 5909, 2]
 
-// Module 17140 (VideoQuestPlayerControlButton)
+// Module 17564 (VideoQuestPlayerControlButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5748 */;
-import Pressables from "Pressables" /* 6866 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5909 */;
+import Pressables from "Pressables" /* 7029 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import module_671 from "module_671" /* 671 */;
 import size from "module_2" /* 2 */;
 

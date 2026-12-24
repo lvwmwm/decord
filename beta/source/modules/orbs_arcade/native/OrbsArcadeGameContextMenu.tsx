@@ -1,18 +1,18 @@
-// Module ID: 17233
-// Function ID: 17234
+// Module ID: 17657
+// Function ID: 17658
 // Name: OrbsArcadeGameContextMenu
-// Dependencies: [5, 19, 1389, 21, 17198, 5953, 1113, 504, 10465, 17201, 17202, 13933, 10052, 8106, 7914, 2]
+// Dependencies: [5, 19, 1392, 21, 17622, 6114, 1114, 504, 10658, 17625, 17626, 12837, 10245, 8271, 8086, 2]
 // Exports: default
 
-// Module 17233 (OrbsArcadeGameContextMenu)
+// Module 17657 (OrbsArcadeGameContextMenu)
 import Fragment from "Fragment" /* 21 */;
-import intl3 from "intl" /* 1113 */;
-import CircleQuestionIcon from "CircleQuestionIcon" /* 10465 */;
-import RefreshIcon from "RefreshIcon" /* 13933 */;
-import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17198 */;
+import intl3 from "intl" /* 1114 */;
+import CircleQuestionIcon from "CircleQuestionIcon" /* 10658 */;
+import RefreshIcon from "RefreshIcon" /* 12837 */;
+import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17622 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let c2, c4, currentUser;
@@ -32,7 +32,7 @@ let obj = function _handleResetGame() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -75,7 +75,7 @@ let obj = function _handleResetGame() {
             c3 = 0;
           }
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp17) {
         if (0 === c3) {
@@ -147,7 +147,7 @@ export default function OrbsArcadeGameContextMenu(game) {
     const items = [obj];
     return items;
   }, items2);
-  const ContextMenu = game(10052).ContextMenu;
+  const ContextMenu = game(10245).ContextMenu;
   const tmp4 = jsx;
   if (stateFromStores) {
     const items3 = [memo, memo1];

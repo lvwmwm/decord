@@ -1,11 +1,11 @@
-// Module ID: 17386
-// Function ID: 17387
+// Module ID: 17812
+// Function ID: 17813
 // Name: GuildRoleSubscriptionsConstants
-// Dependencies: [1391, 1082, 2]
+// Dependencies: [1394, 1082, 2]
 
-// Module 17386 (GuildRoleSubscriptionsConstants)
+// Module 17812 (GuildRoleSubscriptionsConstants)
 import Constants from "Constants" /* 1082 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 
 const SubscriptionIntervalTypes = PremiumConstants.SubscriptionIntervalTypes;

@@ -1,14 +1,14 @@
-// Module ID: 18857
-// Function ID: 18858
+// Module ID: 19261
+// Function ID: 19262
 // Name: ExpressionPickerStore
-// Dependencies: [1229, 5770, 1260, 5832, 1265, 11110, 2]
+// Dependencies: [1230, 5931, 1261, 5994, 1266, 11542, 2]
 // Exports: closeExpressionPicker, openExpressionPicker, setExpressionPickerView, setSearchQuery, setShowEmojiPacks, toggleExpressionPicker, toggleMultiExpressionPicker
 
-// Module 18857 (ExpressionPickerStore)
-import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
-import uniqueIdDefault from "uniqueId" /* 5770 */;
-import module_1260_mod from "module_1260" /* 1260 */;
-import combine from "combine" /* 5832 */;
+// Module 19261 (ExpressionPickerStore)
+import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
+import uniqueIdDefault from "uniqueId" /* 5931 */;
+import module_1261_mod from "module_1261" /* 1261 */;
+import combine from "combine" /* 5994 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -17,15 +17,15 @@ let _require, dependencyMap;
 const ExpressionPickerViewType = ExpressionPickerConstants.ExpressionPickerViewType;
 let obj = { activeView: null, lastActiveView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, searchQuery: "", isSearchSuggestion: false, pickerId: uniqueIdDefault("uid_"), isNitroLockedSectionVisible: false, areOnlyNitroLockedSectionsVisible: false };
 let closure_3 = Object.freeze(obj);
-let module_1260 = module_1260_mod;
-module_1260 = module_1260.createWithEqualityFn();
+let module_1261 = module_1261_mod;
+module_1261 = module_1261.createWithEqualityFn();
 let obj2 = {
   name: "expression-picker-last-active-view",
   partialize(lastActiveView) {
     return { lastActiveView: lastActiveView.lastActiveView };
   }
 };
-const withEqualityFnResult = module_1260(combine.persist(() => closure_3, obj2));
+const withEqualityFnResult = module_1261(combine.persist(() => closure_3, obj2));
 let result = size.fileFinishedImporting("modules/expression_picker/ExpressionPickerStore.tsx");
 
 export function openExpressionPicker(arg0, arg1, arg2, arg3) {
@@ -66,10 +66,10 @@ export function closeExpressionPicker(arg0, arg1, toggle) {
   if (!tmp2) {
     if (null !== state.activeView) {
       if (null != toggle) {
-        const obj = state(11110);
+        const obj = state(11542);
         const result = obj.setExpressionPickerCloseReason(toggle);
       }
-      const obj2 = state(1265);
+      const obj2 = state(1266);
       obj2.batchUpdates(() => {
         const obj = { activeView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, showSelectedEmojiPackId: "t", lastActiveView: state1.activeView };
         return state.setState(obj);
@@ -88,7 +88,7 @@ export function toggleMultiExpressionPicker(arg0, arg1) {
     }
     let closure_1 = arg0;
     let closure_2 = arg1;
-    const obj3 = state1(1265);
+    const obj3 = state1(1266);
     obj3.batchUpdates(() => {
       let flag;
       let obj;
@@ -114,7 +114,7 @@ export function toggleMultiExpressionPicker(arg0, arg1) {
       if (state.activeChannelId === arg1) {
         state1 = obj.getState();
         if (null !== state1.activeView) {
-          const obj4 = state1(1265);
+          const obj4 = state1(1266);
           obj4.batchUpdates(() => {
             const obj = { activeView: null, activeViewType: null, activeChannelId: null, showEmojiPacks: false, showSelectedEmojiPackId: "t", lastActiveView: state1.activeView };
             return state.setState(obj);
@@ -126,7 +126,7 @@ export function toggleMultiExpressionPicker(arg0, arg1) {
     closure_1 = arg0;
     closure_2 = arg1;
     let c3;
-    const obj2 = state1(1265);
+    const obj2 = state1(1266);
     obj2.batchUpdates(() => {
       let flag;
       let obj;
@@ -204,7 +204,7 @@ export function setShowEmojiPacks(showEmojiPacks) {
   _require = showEmojiPacks;
   let obj = require("react-native");
   obj.batchUpdates(() => {
-    const obj = { showEmojiPacks, showSelectedEmojiPackId: "t" };
+    const obj = { showEmojiPacks, showSelectedEmojiPackId: "isArray" };
     return withEqualityFnResult.setState(obj);
   });
 }

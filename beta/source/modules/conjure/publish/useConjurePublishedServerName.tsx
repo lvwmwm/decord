@@ -1,12 +1,12 @@
-// Module ID: 19359
-// Function ID: 19360
+// Module ID: 19682
+// Function ID: 19683
 // Name: useConjurePublishedServerName
-// Dependencies: [5115, 5423, 504, 2]
+// Dependencies: [5260, 5550, 504, 2]
 // Exports: default
 
-// Module 19359 (useConjurePublishedServerName)
-import GuildStore from "GuildStore" /* 5115 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+// Module 19682 (useConjurePublishedServerName)
+import GuildStore from "GuildStore" /* 5260 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

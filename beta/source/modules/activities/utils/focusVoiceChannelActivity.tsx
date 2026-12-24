@@ -1,13 +1,13 @@
-// Module ID: 12310
-// Function ID: 12311
+// Module ID: 11244
+// Function ID: 11245
 // Name: focusVoiceChannelActivity
-// Dependencies: [5433, 1071, 5805, 2]
+// Dependencies: [5576, 1071, 5967, 2]
 // Exports: default
 
-// Module 12310 (focusVoiceChannelActivity)
+// Module 11244 (focusVoiceChannelActivity)
 import Constants from "Constants" /* 1071 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5967 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
 import size from "module_2" /* 2 */;
 
 const ChannelLayouts = Constants.ChannelLayouts;

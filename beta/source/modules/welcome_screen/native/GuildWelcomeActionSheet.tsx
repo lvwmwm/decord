@@ -1,30 +1,30 @@
-// Module ID: 13703
-// Function ID: 13704
+// Module ID: 14103
+// Function ID: 14104
 // Name: GuildWelcomeActionSheet
-// Dependencies: [19, 17, 6118, 5093, 5115, 5176, 13700, 13704, 1071, 1392, 1082, 21, 5244, 575, 5846, 504, 5858, 1099, 5671, 5958, 1416, 5190, 5762, 1188, 12343, 8253, 13702, 1258, 7709, 13705, 1113, 2]
+// Dependencies: [19, 17, 6281, 5248, 5260, 5328, 14100, 14104, 1071, 1395, 1082, 21, 5396, 575, 6008, 504, 6020, 1100, 5832, 6119, 1419, 5342, 5923, 1189, 12759, 8418, 14102, 1259, 7874, 14105, 1114, 2]
 // Exports: default
 
-// Module 13703 (GuildWelcomeActionSheet)
+// Module 14103 (GuildWelcomeActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1082 */;
-import router_utils from "router_utils" /* 1099 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import EmojiConstants from "EmojiConstants" /* 1392 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import WelcomeScreenStore2 from "WelcomeScreenStore" /* 13700 */;
-import WelcomeScreenActionCreators from "WelcomeScreenActionCreators" /* 13702 */;
-import WelcomeScreenConstants from "WelcomeScreenConstants" /* 13704 */;
+import router_utils from "router_utils" /* 1100 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import EmojiConstants from "EmojiConstants" /* 1395 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import WelcomeScreenStore2 from "WelcomeScreenStore" /* 14100 */;
+import WelcomeScreenActionCreators from "WelcomeScreenActionCreators" /* 14102 */;
+import WelcomeScreenConstants from "WelcomeScreenConstants" /* 14104 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EmojiStore from "EmojiStore" /* 6118 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+import EmojiStore from "EmojiStore" /* 6281 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import TextStyles_mod from "TextStyles" /* 5846 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import TextStyles_mod from "TextStyles" /* 6008 */;
 import size_mod from "module_2" /* 2 */;
 
 const WelcomeScreenStore = WelcomeScreenStore2;
@@ -235,13 +235,13 @@ export default function GuildWelcomeActionSheet(guildId) {
     if (null != welcomeScreen) {
       const obj3 = { startExpanded: true, children: closure_18(hasError, obj4) };
       obj4 = { contentContainerStyle: tmp.container, children: items9 };
-      const ActionSheet = tmp2(7709).ActionSheet;
-      const obj5 = { style: tmp.guildIcon, guild: stateFromStores, size: onHide(13705).Sizes.MEDIUM, textScale: 2 };
-      const tmp17 = onHide(13705);
+      const ActionSheet = tmp2(7874).ActionSheet;
+      const obj5 = { style: tmp.guildIcon, guild: stateFromStores, size: onHide(14105).Sizes.MEDIUM, textScale: 2 };
+      const tmp17 = onHide(14105);
       items9 = [closure_17(tmp17, obj5), , , , ];
-      const obj6 = { style: tmp.header, variant: "heading-xl/semibold", color: "text-default", children: intl.format(guildId(1113).t["0aydCN"], obj7) };
-      const Text = tmp2(5762).Text;
-      intl = tmp2(1113).intl;
+      const obj6 = { style: tmp.header, variant: "heading-xl/semibold", color: "text-default", children: intl.format(guildId(1114).t["0aydCN"], obj7) };
+      const Text = tmp2(5923).Text;
+      intl = tmp2(1114).intl;
       obj7 = {
         guildName: stateFromStores.name,
         guildNameHook(children, arg1) {
@@ -251,11 +251,11 @@ export default function GuildWelcomeActionSheet(guildId) {
       };
       items9[1] = closure_17(Text, obj6);
       const obj8 = { style: tmp.guildDescription, variant: "body-sm/medium", color: "text-default", children: welcomeScreen.description };
-      items9[2] = closure_17(guildId(5762).Text, obj8);
+      items9[2] = closure_17(guildId(5923).Text, obj8);
       const obj9 = { style: tmp.channelsTitle, variant: "body-sm/medium", color: "text-default", children: str.toUpperCase() };
-      const Text2 = tmp2(5762).Text;
-      const intl2 = tmp2(1113).intl;
-      str = intl2.string(guildId(1113).t["haj5+i"]);
+      const Text2 = tmp2(5923).Text;
+      const intl2 = tmp2(1114).intl;
+      str = intl2.string(guildId(1114).t["haj5+i"]);
       items9[3] = closure_17(Text2, obj9);
       let welcome_channels = welcomeScreen.welcome_channels;
       items9[4] = welcome_channels.map((welcomeChannel, index) => {

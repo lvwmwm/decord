@@ -1,13 +1,13 @@
-// Module ID: 5887
-// Function ID: 5888
+// Module ID: 6049
+// Function ID: 6050
 // Name: shouldAgeVerifyForAgeGate
-// Dependencies: [5888, 5901, 5900, 2]
+// Dependencies: [6050, 6063, 6062, 2]
 // Exports: shouldAgeVerifyForAgeGate, useShouldAgeVerifyForAgeGate
 
-// Module 5887 (shouldAgeVerifyForAgeGate)
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5888 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 5900 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5901 */;
+// Module 6049 (shouldAgeVerifyForAgeGate)
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6050 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 6062 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6063 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/age_gate/shouldAgeVerifyForAgeGate.tsx");

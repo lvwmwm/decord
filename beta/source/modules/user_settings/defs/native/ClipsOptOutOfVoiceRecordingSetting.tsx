@@ -1,14 +1,14 @@
-// Module ID: 17057
-// Function ID: 17058
+// Module ID: 17482
+// Function ID: 17483
 // Name: ClipsOptOutOfVoiceRecordingSetting
-// Dependencies: [5, 8486, 5068, 572, 11884, 1113, 2]
+// Dependencies: [5, 8656, 5224, 572, 12305, 1114, 2]
 
-// Module 17057 (ClipsOptOutOfVoiceRecordingSetting)
-import intl2 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
+// Module 17482 (ClipsOptOutOfVoiceRecordingSetting)
+import intl2 from "intl" /* 1114 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import SettingsConstants from "SettingsConstants" /* 8656 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3;
@@ -26,7 +26,7 @@ let obj = function _updateClipsAllowVoiceRecording() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -58,7 +58,7 @@ let obj = function _updateClipsAllowVoiceRecording() {
           obj = closure_129_1(closure_129_2[3]);
           obj.dispatch({ type: "CLIPS_ALLOW_VOICE_RECORDING_UPDATE" });
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp11) {
         c3 = 3;

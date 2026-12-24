@@ -1,14 +1,14 @@
-// Module ID: 19317
-// Function ID: 19318
+// Module ID: 19641
+// Function ID: 19642
 // Name: useConjureRemixSettingsRequest
-// Dependencies: [19, 7876, 19288, 19287, 504, 19286, 2]
+// Dependencies: [19, 8048, 19614, 19613, 504, 19612, 2]
 // Exports: default
 
-// Module 19317 (useConjureRemixSettingsRequest)
-import conjureSetupAsk from "conjureSetupAsk" /* 19286 */;
-import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 19288 */;
+// Module 19641 (useConjureRemixSettingsRequest)
+import conjureSetupAsk from "conjureSetupAsk" /* 19612 */;
+import conjureRemixSettingsRequest from "conjureRemixSettingsRequest" /* 19614 */;
 import react_mod from "react" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 7876 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 8048 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -30,10 +30,11 @@ export default function useConjureRemixSettingsRequest(projectId, arg1, askId) {
   let obj = require("conjureSettingsAsks");
   const conjureSettingsAskSource = obj.useConjureSettingsAskSource(projectId, memo, askId);
   const saved = conjureSettingsAskSource.saved;
+  const canceled = conjureSettingsAskSource.canceled;
   const superseded = conjureSettingsAskSource.superseded;
   let obj2 = require("get initialized");
   const items1 = [memo];
-  const items2 = [memo, askId, projectId, saved, superseded];
+  const items2 = [memo, askId, projectId, saved, canceled, superseded];
   const stateFromStores = obj2.useStateFromStores(items1, () => {
     const settings = ConjureSettingsStore.getSettings(projectId);
     let status = null;
@@ -42,7 +43,7 @@ export default function useConjureRemixSettingsRequest(projectId, arg1, askId) {
       if (null != askId) {
         status = null;
         if (null != settings) {
-          const obj2 = { kind: "settings", request: tmp2, askId: tmp4, saved, superseded };
+          const obj2 = { kind: "settings", request: tmp2, askId: tmp4, saved, canceled, superseded };
           const obj = conjureSetupAsk;
           status = obj.conjureSetupAskState(obj2, settings).status;
         }

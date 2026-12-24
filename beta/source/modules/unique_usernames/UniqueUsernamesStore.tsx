@@ -1,13 +1,13 @@
-// Module ID: 16772
-// Function ID: 16773
+// Module ID: 17202
+// Function ID: 17203
 // Name: UniqueUsernamesStore
-// Dependencies: [1457, 1088, 504, 572, 2]
+// Dependencies: [1460, 1088, 504, 572, 2]
 
-// Module 16772 (UniqueUsernamesStore)
+// Module 17202 (UniqueUsernamesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import LRUCacheDefault from "LRUCache" /* 1457 */;
+import LRUCacheDefault from "LRUCache" /* 1460 */;
 import size from "module_2" /* 2 */;
 
 let set;

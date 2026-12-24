@@ -1,0 +1,10 @@
+// Module ID: 5022
+// Function ID: 5023
+// Name: AssetRegistry
+// Dependencies: [1120]
+
+// Module 5022 (AssetRegistry)
+import AssetRegistry from "AssetRegistry" /* 1120 */;
+
+
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy91c2VyX3NldHRpbmdzL3NlbmRfZmVlZGJhY2s=", scales: [1], hash: "e07aac1dc403489d346c2314e072e4e7", name: "hu.messages.e07aac1dc403489d346c2314e072e4e7.compiled.messages", type: "jsona" });

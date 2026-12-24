@@ -1,19 +1,19 @@
-// Module ID: 14514
-// Function ID: 14515
+// Module ID: 14899
+// Function ID: 14900
 // Name: GameConsoleActionCreators
-// Dependencies: [5, 5449, 5444, 5443, 1071, 1258, 572, 5669, 1113, 5610, 14515, 1287, 1244, 2]
+// Dependencies: [5, 5592, 5587, 5586, 1071, 1259, 572, 5830, 1114, 5758, 14900, 1289, 1245, 2]
 // Exports: connectToRemote, fetchDevices, getConnectNonce, persistSelectedDeviceId, remoteAudioSettingsUpdate, remoteDisconnect, remoteVoiceStateUpdate, waitForSession
 
-// Module 14514 (GameConsoleActionCreators)
+// Module 14899 (GameConsoleActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import AudioSettingsUtils from "AudioSettingsUtils" /* 5610 */;
-import ConsoleHandoffType from "ConsoleHandoffType" /* 14515 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import AudioSettingsUtils from "AudioSettingsUtils" /* 5758 */;
+import ConsoleHandoffType from "ConsoleHandoffType" /* 14900 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import SessionsStore from "SessionsStore" /* 5444 */;
-import GameConsoleStore from "GameConsoleStore" /* 5443 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import SessionsStore from "SessionsStore" /* 5587 */;
+import GameConsoleStore from "GameConsoleStore" /* 5586 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -39,7 +39,7 @@ let obj = function _disconnectRemote() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -122,7 +122,7 @@ let obj = function _disconnectRemote() {
             c3 = 0;
           }
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp30) {
         let closure_2 = tmp30;
@@ -200,7 +200,7 @@ obj = function _fetchDevices() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -284,7 +284,7 @@ obj = function _cancelCommand() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -331,7 +331,7 @@ obj = function _cancelCommand() {
             obj = closure_132_1(closure_132_2[6]);
             obj.dispatch(obj11);
             c8 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp25) {
           closure_5 = tmp25;

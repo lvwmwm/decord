@@ -1,16 +1,16 @@
-// Module ID: 11003
-// Function ID: 11004
+// Module ID: 11436
+// Function ID: 11437
 // Name: useContentHarmTypes
-// Dependencies: [19, 1233, 5093, 5186, 1389, 8667, 504, 8342, 8670, 2]
+// Dependencies: [19, 1234, 5248, 5338, 1392, 8843, 504, 8509, 8846, 2]
 // Exports: useEnabledHarmTypesBitmaskForMessage
 
-// Module 11003 (useContentHarmTypes)
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8667 */;
+// Module 11436 (useContentHarmTypes)
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8843 */;
 import react from "react" /* 19 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -79,9 +79,9 @@ function useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, authorId) {
     }
   }, items4);
   if (0 === memo.length) {
-    NONE = tmp(8670).ContentHarmTypeBitMask.NONE;
+    NONE = tmp(8846).ContentHarmTypeBitMask.NONE;
   } else {
-    const tmpResult = tmp(8667);
+    const tmpResult = tmp(8843);
     NONE = tmpResult.contentHarmTypesToFlags(memo);
   }
   return NONE;

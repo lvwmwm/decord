@@ -1,27 +1,27 @@
-// Module ID: 14150
-// Function ID: 14151
+// Module ID: 14530
+// Function ID: 14531
 // Name: PremiumFeaturesTable
-// Dependencies: [32, 19, 17, 1071, 1391, 21, 5244, 575, 6103, 6050, 5251, 1188, 14151, 14152, 5762, 1113, 5789, 10131, 10139, 2180, 14153, 14154, 5958, 14155, 14156, 14157, 14158, 5761, 10251, 14159, 2]
+// Dependencies: [32, 19, 17, 1071, 1394, 21, 5396, 575, 6266, 6212, 5403, 1189, 14531, 14532, 5923, 1114, 5950, 10324, 10333, 2183, 14533, 14534, 6119, 14535, 14536, 14537, 14538, 5922, 10445, 14539, 2]
 // Exports: default
 
-// Module 14150 (PremiumFeaturesTable)
+// Module 14530 (PremiumFeaturesTable)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl33 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import shared from "shared" /* 5251 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import useThemeDefault from "useTheme" /* 6050 */;
-import LegacyTokens from "LegacyTokens" /* 6103 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14151 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14152 */;
+import intl33 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import shared from "shared" /* 5403 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import LinearGradientDefault from "LinearGradient" /* 5950 */;
+import useThemeDefault from "useTheme" /* 6212 */;
+import LegacyTokens from "LegacyTokens" /* 6266 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14531 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14532 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let c10;
@@ -42,7 +42,7 @@ function CheckIcon() {
   const unsafe_rawColors = nativeDefault.unsafe_rawColors;
   const obj2 = { source: AssetRegistryDefault, color: tmp6, size: native.IconSizes.SMALL };
   tmp6 = isThemeDarkResult ? unsafe_rawColors.WHITE : unsafe_rawColors.PRIMARY_860;
-  const Icon = tmp4(1188).Icon;
+  const Icon = tmp4(1189).Icon;
   return unpackModuleId(Icon, obj2);
 }
 function CloseIcon() {
@@ -306,6 +306,7 @@ export default function PremiumFeaturesTable(highlightNitroBasic) {
     isPremiumGroup = false;
   }
   const premiumGroupRole = highlightNitroBasic.premiumGroupRole;
+  const onLayout = highlightNitroBasic.onLayout;
   const tmp = closure_14();
   let closure_3 = tmp;
   const tmp3 = isPremiumGroup;
@@ -445,7 +446,7 @@ export default function PremiumFeaturesTable(highlightNitroBasic) {
   items[9] = obj30;
   items[10] = { withBottomBorder: false, withBottomBorderRadius: true, disableAccessibility: true };
   const found = items.filter((hidden) => null != hidden && !hidden.hidden);
-  const obj32 = { style: items2, children: items3 };
+  const obj32 = { style: items2, onLayout, children: items3 };
   items2 = [tmp.container, style];
   const obj33 = { style: tmp.headerText, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", children: titleOverride };
   const Text = tmp9(tmp3[14]).Text;

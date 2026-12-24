@@ -1,13 +1,13 @@
-// Module ID: 9693
-// Function ID: 9694
+// Module ID: 9884
+// Function ID: 9885
 // Name: MarketingStringFormat
-// Dependencies: [3, 1115, 1113, 2]
+// Dependencies: [3, 1116, 1114, 2]
 // Exports: formatMarketingPlainString, formatMarketingString
 
-// Module 9693 (MarketingStringFormat)
+// Module 9884 (MarketingStringFormat)
 import LoggerDefault from "Logger" /* 3 */;
-import intl2 from "intl" /* 1113 */;
-import intl_util from "intl/util" /* 1115 */;
+import intl2 from "intl" /* 1114 */;
+import intl_util from "intl/util" /* 1116 */;
 import size from "module_2" /* 2 */;
 
 function formatWith(header, arg1, fn) {

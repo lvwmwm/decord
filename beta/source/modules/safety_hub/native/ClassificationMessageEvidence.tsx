@@ -1,22 +1,22 @@
-// Module ID: 12587
-// Function ID: 12588
+// Module ID: 13048
+// Function ID: 13049
 // Name: ClassificationMessageEvidence
-// Dependencies: [32, 19, 17, 1193, 1389, 8072, 8046, 1071, 21, 8416, 5244, 504, 5251, 12588, 12589, 8045, 5854, 8915, 8954, 12228, 10060, 6170, 11, 2]
+// Dependencies: [32, 19, 17, 1194, 1392, 8237, 8211, 1071, 21, 8586, 5396, 504, 5403, 13049, 13050, 8210, 6016, 9101, 9141, 12686, 10253, 6333, 11, 2]
 // Exports: default
 
-// Module 12587 (ClassificationMessageEvidence)
+// Module 13048 (ClassificationMessageEvidence)
 import Constants from "Constants" /* 1071 */;
-import RowGeneratorDefault from "RowGenerator" /* 8416 */;
-import openMediaModal from "openMediaModal" /* 8915 */;
+import RowGeneratorDefault from "RowGenerator" /* 8586 */;
+import openMediaModal from "openMediaModal" /* 9101 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ThemeStore from "ThemeStore" /* 1193 */;
-import UserStore from "UserStore" /* 1389 */;
-import SafetyHubStore from "SafetyHubStore" /* 8072 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8046 */;
+import ThemeStore from "ThemeStore" /* 1194 */;
+import UserStore from "UserStore" /* 1392 */;
+import SafetyHubStore from "SafetyHubStore" /* 8237 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8211 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, filename, width;
@@ -85,10 +85,10 @@ export default function ClassificationEvidence(flaggedContent) {
     const obj = ref(closure_2[12]);
     return obj.isThemeLight(id.theme);
   })) {
-    assetSource = resolveAssetSource(tmp12(12588));
+    assetSource = resolveAssetSource(tmp12(13049));
     tmp14 = tmp12;
   } else {
-    assetSource = resolveAssetSource(tmp12(12589));
+    assetSource = resolveAssetSource(tmp12(13050));
     tmp14 = tmp12;
   }
   const first2 = flaggedContent[0];
@@ -273,13 +273,13 @@ export default function ClassificationEvidence(flaggedContent) {
       obj10 = obj4;
     } else {
       const obj6 = { ref, onTapImage: callback, inverted: false };
-      const items9 = [closure_18(tmp14(12228), obj6), ];
+      const items9 = [closure_18(tmp14(12686), obj6), ];
       const obj7 = { rowGenerator, message: createMessageRecord(obj8), modifyRow: callback1, pointerEvents: "none" };
-      const tmp14Result = tmp14(10060);
+      const tmp14Result = tmp14(10253);
       const _Date = Date;
       obj8 = { id: first2.id, timestamp: date.toUTCString(), channel_id: "1", type: MessageTypes.DEFAULT, author: tmp27, content: first2.content, attachments: memo };
-      createMessageRecord = tmp2(6170).createMessageRecord;
-      tmp2(6170);
+      createMessageRecord = tmp2(6333).createMessageRecord;
+      tmp2(6333);
       const self = this;
       const self2 = this;
       const tmp14Result2 = tmp14(11);

@@ -1,18 +1,18 @@
-// Module ID: 18829
-// Function ID: 18830
+// Module ID: 19233
+// Function ID: 19234
 // Name: VoicePanelDockBadgedIcon
-// Dependencies: [19, 17, 11715, 21, 1188, 18712, 5244, 5304, 5788, 1712, 1659, 8843, 2]
+// Dependencies: [19, 17, 12135, 21, 1189, 19118, 5396, 5429, 5949, 1715, 1662, 9029, 2]
 // Exports: default
 
-// Module 18829 (VoicePanelDockBadgedIcon)
+// Module 19233 (VoicePanelDockBadgedIcon)
 import react_native from "react-native" /* 17 */;
-import native from "native" /* 1188 */;
-import native2 from "native" /* 5304 */;
+import native from "native" /* 1189 */;
+import native2 from "native" /* 5429 */;
 import react from "react" /* 19 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 11715 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12135 */;
 import Fragment from "Fragment" /* 21 */;
-import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18712 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 19118 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let set, set2, tmp2;
@@ -25,8 +25,8 @@ let metroRequire;
 let obj2;
 let size;
 let tmp;
-const _mod1712 = tmp(1712);
-const timing_timing = tmp(5788);
+const _mod1715 = tmp(1715);
+const timing_timing = tmp(5949);
 function StreamBadge(progress) {
   let items1;
   let tmp3Result;
@@ -46,7 +46,7 @@ function StreamBadge(progress) {
       const items = [closure_14, , ];
       const withTiming = timing_timing.withTiming;
       const tmpResult = timing_timing;
-      items[1] = _mod1712.scheduleOnRN;
+      items[1] = _mod1715.scheduleOnRN;
       items[2] = cleanUp;
       let c0;
       let c1;
@@ -134,19 +134,19 @@ export default function VoicePanelDockBadgedIcon(streaming) {
   const children = streaming.children;
   const tmp = closure_13();
   let num = 0;
-  const useSharedValue = sharedValue(1659).useSharedValue;
-  const tmp4 = sharedValue(1659);
+  const useSharedValue = sharedValue(1662).useSharedValue;
+  const tmp4 = sharedValue(1662);
   if (streaming) {
     num = 1;
   }
   sharedValue = useSharedValue(num);
   let items = [closure_16, , , , , ];
-  const useAnimatedStyle = tmp2(1659).useAnimatedStyle;
-  sharedValue(1659);
-  items[1] = sharedValue(1659).interpolate;
+  const useAnimatedStyle = tmp2(1662).useAnimatedStyle;
+  sharedValue(1662);
+  items[1] = sharedValue(1662).interpolate;
   items[2] = sharedValue;
   items[3] = 0.7;
-  items[4] = sharedValue(1659).Extrapolation;
+  items[4] = sharedValue(1662).Extrapolation;
   items[5] = 0.8;
   let c0;
   let c1;
@@ -173,14 +173,14 @@ export default function VoicePanelDockBadgedIcon(streaming) {
   VoicePanelDockBadgedIconTsx2.__initData = tmp7;
   animatedStyle = useAnimatedStyle(VoicePanelDockBadgedIconTsx2);
   const items2 = [closure_17, sharedValue, , , , , , , , , ];
-  const useAnimatedProps = tmp2(1659).useAnimatedProps;
-  sharedValue(1659);
-  items2[2] = sharedValue(1659).interpolate;
+  const useAnimatedProps = tmp2(1662).useAnimatedProps;
+  sharedValue(1662);
+  items2[2] = sharedValue(1662).interpolate;
   items2[3] = 0.7;
-  items2[4] = sharedValue(1659).Extrapolation;
+  items2[4] = sharedValue(1662).Extrapolation;
   items2[5] = 0.8;
   items2[6] = sum2;
-  items2[7] = sharedValue(8843).CutoutShape;
+  items2[7] = sharedValue(9029).CutoutShape;
   items2[8] = closure_10;
   items2[9] = closure_11;
   items2[10] = closure_9;
@@ -225,8 +225,8 @@ export default function VoicePanelDockBadgedIcon(streaming) {
     return hasOwnProperty(StreamBadge, obj, arg0);
   }, items4);
   let obj = { style: tmp.clip, animatedProps, children };
-  const items5 = [closure_5(tmp2(8843).ClipViewAnimated, obj), ];
-  const TransitionItem = tmp2(5304).TransitionItem;
+  const items5 = [closure_5(tmp2(9029).ClipViewAnimated, obj), ];
+  const TransitionItem = tmp2(5429).TransitionItem;
   let obj2 = { children: items5 };
   items5[1] = closure_5(TransitionItem, { item: streaming, renderItem: callback });
   return closure_7(RoundedRect, obj2);

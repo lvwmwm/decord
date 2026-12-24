@@ -1,16 +1,16 @@
-// Module ID: 11556
-// Function ID: 11557
+// Module ID: 11976
+// Function ID: 11977
 // Name: DoubleTapEmojiUpdatedToast
-// Dependencies: [5245, 1392, 1416, 5745, 5253, 1113, 5953, 2]
+// Dependencies: [5397, 1395, 1419, 5906, 5405, 1114, 6114, 2]
 // Exports: getToastEmojiEntity, showDoubleTapEmojiUpdatedToast
 
-// Module 11556 (DoubleTapEmojiUpdatedToast)
-import intl3 from "intl" /* 1113 */;
-import EmojiConstants from "EmojiConstants" /* 1392 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5745 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+// Module 11976 (DoubleTapEmojiUpdatedToast)
+import intl3 from "intl" /* 1114 */;
+import EmojiConstants from "EmojiConstants" /* 1395 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5906 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 import size from "module_2" /* 2 */;
 
 const EMOJI_URL_BASE_SIZE = EmojiConstants.EMOJI_URL_BASE_SIZE;
@@ -49,22 +49,22 @@ export function showDoubleTapEmojiUpdatedToast(emoji) {
   emoji = emoji.emoji;
   const obj = useIsScreenReaderEnabled;
   if (obj.getIsScreenReaderEnabled()) {
-    const AccessibilityAnnouncer = tmp(5253).AccessibilityAnnouncer;
+    const AccessibilityAnnouncer = tmp(5405).AccessibilityAnnouncer;
     const announce = AccessibilityAnnouncer.announce;
-    const intl2 = tmp(1113).intl;
+    const intl2 = tmp(1114).intl;
     const obj2 = { emojiName: emoji.name };
     announce(intl2.formatToPlainString(intl3.t.nKY0Fl, obj2));
   } else {
     const obj3 = { text: intl.formatToPlainString(intl3.t.nKY0Fl, obj4), icon: obj8 };
     const open = ToastActionCreatorsDefault.open;
     ToastActionCreatorsDefault;
-    intl = tmp(1113).intl;
+    intl = tmp(1114).intl;
     obj4 = { emojiName: emoji.name };
     if (null != emoji.id) {
       const useReducedMotion = AccessibilityStore.useReducedMotion;
       const obj5 = { id: emoji.id, animated, size: EMOJI_URL_BASE_SIZE };
       animated = !useReducedMotion;
-      const getEmojiURL = tmp3(1416).getEmojiURL;
+      const getEmojiURL = tmp3(1419).getEmojiURL;
       AvatarUtilsDefault;
       if (!useReducedMotion) {
         animated = emoji.animated;

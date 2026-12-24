@@ -1,25 +1,25 @@
-// Module ID: 20799
-// Function ID: 20800
+// Module ID: 21097
+// Function ID: 21098
 // Name: GuildSettingsRoleEditPermissions
-// Dependencies: [32, 19, 17, 5111, 5176, 1389, 1071, 21, 5244, 575, 5181, 38, 5762, 1113, 5671, 20800, 2125, 19437, 20797, 7421, 1258, 1083, 19441, 7712, 6948, 1188, 9243, 2]
+// Dependencies: [32, 19, 17, 5266, 5328, 1392, 1071, 21, 5396, 575, 5333, 38, 5923, 1114, 5832, 21098, 2128, 19758, 21095, 7584, 1259, 1083, 19762, 7877, 7111, 1189, 9434, 2]
 // Exports: default
 
-// Module 20799 (GuildSettingsRoleEditPermissions)
+// Module 21097 (GuildSettingsRoleEditPermissions)
 import nativeDefault from "native" /* 575 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import GuildRecord from "GuildRecord" /* 5111 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import GuildRecord from "GuildRecord" /* 5266 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5333 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import UserStore_mod from "UserStore" /* 1389 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import UserStore_mod from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let permissions;
@@ -108,9 +108,9 @@ export default function GuildSettingsRoleEditPermission(guild) {
     tmp19Result = tmp22;
   }
   if (tmp19Result) {
-    let obj3 = { variant: "body-sm/medium", color: "text-muted", children: intl.format(guild(1113).t.ZhSOBy, obj4) };
-    let Text = guild(5762).Text;
-    intl = guild(1113).intl;
+    let obj3 = { variant: "body-sm/medium", color: "text-muted", children: intl.format(guild(1114).t.ZhSOBy, obj4) };
+    let Text = guild(5923).Text;
+    intl = guild(1114).intl;
     obj4 = { onTemplateOpen: obj5 };
     obj5 = {
       onClick: function handleTemplateOpen() {
@@ -118,7 +118,7 @@ export default function GuildSettingsRoleEditPermission(guild) {
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           ActionSheetActionCreatorsDefault;
           const obj = { permissionsEdited, onPermissionsChanged: dependencyMap, guildId: guild.id };
-          const tmp3 = asyncRequire(20800, dependencyMap.paths);
+          const tmp3 = asyncRequire(21098, dependencyMap.paths);
           openLazy(tmp3, "role-permission-templates-" + guild.id + "-" + role.id, obj);
         },
       accessibilityRole: "button"
@@ -126,7 +126,7 @@ export default function GuildSettingsRoleEditPermission(guild) {
     tmp19Result = tmp19(Text, obj3);
   }
   const tmp19Result3 = closure_14(closure_6, { children: tmp19Result });
-  const tmp15Result = role(19437);
+  const tmp15Result = role(19758);
   const guildPermissionSpec = tmp15Result.generateGuildPermissionSpec(guild);
   const mapped = guildPermissionSpec.map((permissions) => {
     const obj = {
@@ -146,8 +146,8 @@ export default function GuildSettingsRoleEditPermission(guild) {
   const mapped1 = found.map((title) => ({ title: title.title, data: title.permissions }));
   const children = [, , , ];
   const tmp25 = mapped1.length > 0;
-  children[0] = closure_14(role(20797), { role });
-  let obj6 = { children: tmp19(guild(7421).SearchBar, obj7) };
+  children[0] = closure_14(role(21095), { role });
+  let obj6 = { children: tmp19(guild(7584).SearchBar, obj7) };
   obj7 = {
     size: "md",
     onChange: function handleSearchQuery(str) {
@@ -256,10 +256,10 @@ export default function GuildSettingsRoleEditPermission(guild) {
     };
     tmp19Result4 = tmp19(closure_8, obj8);
   } else {
-    const obj9 = { Illustration: guild(9243).NoResultsAlt, style: null, bodyStyle: null, body: intl2.format(guild(1113).t.Psh5OO, obj11) };
-    const EmptyState = tmp28(1188).EmptyState;
+    const obj9 = { Illustration: guild(9434).NoResultsAlt, style: null, bodyStyle: null, body: intl2.format(guild(1114).t.Psh5OO, obj11) };
+    const EmptyState = tmp28(1189).EmptyState;
     ({ emptyState: obj10.style, emptyStateText: obj10.bodyStyle } = tmp);
-    intl2 = tmp28(1113).intl;
+    intl2 = tmp28(1114).intl;
     obj11 = { query };
     tmp19Result4 = tmp19(EmptyState, obj9);
   }

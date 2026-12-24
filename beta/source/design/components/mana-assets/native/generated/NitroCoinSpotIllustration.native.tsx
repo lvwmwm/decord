@@ -1,51 +1,54 @@
-// Module ID: 9543
-// Function ID: 9544
+// Module ID: 9734
+// Function ID: 9735
 // Name: NitroCoinSpotIllustration
-// Dependencies: [19, 21, 9544, 9545, 9546, 6957, 5958, 2]
-// Exports: NitroCoinSpotIllustration
+// Dependencies: [19, 21, 9735, 9736, 9737, 7120, 6119, 2]
 
-// Module 9543 (NitroCoinSpotIllustration)
+// Module 9734 (NitroCoinSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6957 */;
-import _modDef9544 from "module_9544" /* 9544 */;
-import _modDef9545 from "module_9545" /* 9545 */;
-import _modDef9546 from "module_9546" /* 9546 */;
+import react_native from "react-native" /* 7120 */;
+import _modDef9735 from "module_9735" /* 9735 */;
+import _modDef9736 from "module_9736" /* 9736 */;
+import _modDef9737 from "module_9737" /* 9737 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class NitroCoinSpotIllustration {
+  constructor(width) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let obj3;
+    let resizeMode;
+    width = width.width;
+    const height = width.height;
+    let num = width.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = width);
+    if (num === undefined) {
+      num = 1;
+    }
+    const items = [width, height, num];
+    const memo = react.useMemo(() => {
+      size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 192 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
+    height(num[6]);
+    obj2 = width(num[5]);
+    obj3 = width(num[5]);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef9544 };
+let obj2 = { uri: _modDef9735 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef9545 };
+let obj3 = { uri: _modDef9736 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef9546 };
-({ uri: _modDef9546 });
+obj[3] = { uri: _modDef9737 };
+NitroCoinSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
+({ uri: _modDef9737 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/NitroCoinSpotIllustration.native.tsx");
 
-export function NitroCoinSpotIllustration(width) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let obj3;
-  let resizeMode;
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  const items = [width, height, num];
-  const memo = react.useMemo(() => {
-    size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 192 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
-  height(num[6]);
-  obj2 = width(num[5]);
-  obj3 = width(num[5]);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
-}
+export { NitroCoinSpotIllustration };

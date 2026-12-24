@@ -1,23 +1,23 @@
-// Module ID: 18689
-// Function ID: 18690
+// Module ID: 19094
+// Function ID: 19095
 // Name: HomeDrawerFolderRow
-// Dependencies: [19, 17, 9092, 5115, 6097, 6100, 5445, 1071, 21, 5244, 504, 10912, 5762, 1113, 18690, 16008, 5418, 2]
+// Dependencies: [19, 17, 9283, 5260, 6260, 6263, 5588, 1071, 21, 5396, 504, 11347, 5923, 1114, 19095, 16449, 5545, 2]
 // Exports: default
 
-// Module 18689 (HomeDrawerFolderRow)
+// Module 19094 (HomeDrawerFolderRow)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import intl5 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import BellSlashIcon2 from "BellSlashIcon" /* 10912 */;
+import intl5 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import BellSlashIcon2 from "BellSlashIcon" /* 11347 */;
 import react from "react" /* 19 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9092 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import SortedGuildStore from "SortedGuildStore" /* 6097 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9283 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import SortedGuildStore from "SortedGuildStore" /* 6260 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -258,7 +258,7 @@ export default function HomeDrawerFolderExpandedChildren(folderId) {
     }
     return guildFolderById;
   });
-  const MobileHomeDrawerExperiment = folderId(16008).MobileHomeDrawerExperiment;
+  const MobileHomeDrawerExperiment = folderId(16449).MobileHomeDrawerExperiment;
   const enableHome = MobileHomeDrawerExperiment.useConfig({ location: "folder-expanded-children" }).enableHome;
   let tmp3 = null;
   if (null != stateFromStores) {

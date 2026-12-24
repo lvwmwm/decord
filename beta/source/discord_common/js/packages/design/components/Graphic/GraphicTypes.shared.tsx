@@ -1,13 +1,22 @@
-// Module ID: 10810
-// Function ID: 10811
+// Module ID: 5528
+// Function ID: 5529
 // Dependencies: [2]
-// Exports: getAnimatedAssetAspectRatio
+// Exports: getAnimatedAssetAspectRatio, getIllustrationAspectRatio, isIlloconComponent
 
-// Module 10810
+// Module 5528
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/Graphic/GraphicTypes.shared.tsx");
 
 export function getAnimatedAssetAspectRatio(animation) {
   return animation.asset.width / animation.asset.height;
+}
+export const DEFAULT_ILLOCON_GRAPHIC_SIZE = 64;
+export function isIlloconComponent(illustration) {
+  return "illocon" === illustration.asset.kind;
+}
+export function getIllustrationAspectRatio(illustration) {
+  if ("illocon" !== illustration.asset.kind) {
+    return illustration.asset.width / illustration.asset.height;
+  }
 }

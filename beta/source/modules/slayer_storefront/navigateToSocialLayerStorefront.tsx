@@ -1,16 +1,16 @@
-// Module ID: 10426
-// Function ID: 10427
+// Module ID: 10620
+// Function ID: 10621
 // Name: navigateToSocialLayerStorefront
-// Dependencies: [5, 5115, 7753, 1071, 10427, 7751, 1099, 9011, 7988, 2]
+// Dependencies: [5, 5260, 7918, 1071, 10621, 7916, 1100, 9201, 8160, 2]
 // Exports: default, eagerNavigateToSocialLayerStorefront, eagerNavigateToSocialLayerStorefrontForApplication
 
-// Module 10426 (navigateToSocialLayerStorefront)
-import router_utils from "router_utils" /* 1099 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7751 */;
-import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10427 */;
+// Module 10620 (navigateToSocialLayerStorefront)
+import router_utils from "router_utils" /* 1100 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7916 */;
+import SocialLayerStorefrontActionCreators from "SocialLayerStorefrontActionCreators" /* 10621 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7753 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7918 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -40,7 +40,7 @@ let obj = function _navigateToSocialLayerStorefrontWithGuildPreview() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -65,7 +65,7 @@ let obj = function _navigateToSocialLayerStorefrontWithGuildPreview() {
             joinedAt = undefined;
             c3 = 1;
             c4 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else {
           if (1 === c3) {
@@ -121,7 +121,7 @@ let obj = function _navigateToSocialLayerStorefrontWithGuildPreview() {
                 }
               } else {
                 c4 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
             }
           } else if (2 === c3) {

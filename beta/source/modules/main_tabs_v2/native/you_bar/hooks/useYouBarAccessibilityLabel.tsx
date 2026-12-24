@@ -1,23 +1,23 @@
-// Module ID: 18757
-// Function ID: 18758
+// Module ID: 19164
+// Function ID: 19165
 // Name: useYouBarAccessibilityLabel
-// Dependencies: [5822, 5093, 5176, 5623, 5186, 7802, 5445, 1071, 5299, 5068, 10635, 8722, 504, 10633, 10634, 10641, 1113, 5624, 10644, 2]
+// Dependencies: [5984, 5248, 5328, 5784, 5338, 7970, 5588, 1071, 5596, 5224, 10828, 8901, 504, 10826, 10827, 10834, 1114, 5785, 10837, 2]
 // Exports: useYouBarAccessibilityLabel
 
-// Module 18757 (useYouBarAccessibilityLabel)
+// Module 19164 (useYouBarAccessibilityLabel)
 import Constants from "Constants" /* 1071 */;
-import UserUtils from "UserUtils" /* 5299 */;
-import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10633 */;
-import useUserVoiceActivity from "useUserVoiceActivity" /* 10634 */;
-import isGameActivityDefault from "isGameActivity" /* 10641 */;
-import getActivityStatusTextDefault from "getActivityStatusText" /* 10644 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7802 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import UserUtils from "UserUtils" /* 5596 */;
+import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10826 */;
+import useUserVoiceActivity from "useUserVoiceActivity" /* 10827 */;
+import isGameActivityDefault from "isGameActivity" /* 10834 */;
+import getActivityStatusTextDefault from "getActivityStatusText" /* 10837 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5984 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import PresenceStore from "PresenceStore" /* 5784 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7970 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,7 +31,7 @@ export function useYouBarAccessibilityLabel(stateFromStores) {
   let closure_2;
   let id;
   const tmp = dependencyMap;
-  let obj = id(5299);
+  let obj = id(5596);
   _require = obj.useName(stateFromStores);
   id = undefined;
   if (stateFromStores != null) {
@@ -45,15 +45,15 @@ export function useYouBarAccessibilityLabel(stateFromStores) {
     text = setting.text;
   }
   let tmp7 = null;
-  const useGameMentionsAsPlainText = tmp3(10635).useGameMentionsAsPlainText;
-  tmp3(10635);
+  const useGameMentionsAsPlainText = tmp3(10828).useGameMentionsAsPlainText;
+  tmp3(10828);
   if ("" !== text) {
     tmp7 = text;
   }
   dependencyMap = useGameMentionsAsPlainText(tmp7);
   let primaryGuild;
-  const getUserPrimaryGuild = tmp3(8722).getUserPrimaryGuild;
-  tmp3(8722);
+  const getUserPrimaryGuild = tmp3(8901).getUserPrimaryGuild;
+  tmp3(8901);
   if (stateFromStores != null) {
     primaryGuild = stateFromStores.primaryGuild;
   }
@@ -93,14 +93,14 @@ export function useYouBarAccessibilityLabel(stateFromStores) {
               if (null != name) {
                 let formatToPlainStringResult;
                 if ("" !== name) {
-                  const intl4 = tmp4(1113).intl;
+                  const intl4 = tmp4(1114).intl;
                   const obj5 = { name };
-                  formatToPlainStringResult = intl4.formatToPlainString(tmp4(1113).t["0wJXSh"], obj5);
+                  formatToPlainStringResult = intl4.formatToPlainString(tmp4(1114).t["0wJXSh"], obj5);
                 }
                 text = formatToPlainStringResult;
               }
-              const intl3 = tmp4(1113).intl;
-              formatToPlainStringResult = intl3.string(tmp4(1113).t.eXan7B);
+              const intl3 = tmp4(1114).intl;
+              formatToPlainStringResult = intl3.string(tmp4(1114).t.eXan7B);
             } else {
               let found1;
               if (activities != null) {
@@ -119,9 +119,9 @@ export function useYouBarAccessibilityLabel(stateFromStores) {
                     let stringResult;
                     if (!voiceChannel.isGroupDM()) {
                       const isGuildStageVoiceResult = voiceChannel.isGuildStageVoice();
-                      const intl = tmp4(1113).intl;
+                      const intl = tmp4(1114).intl;
                       const string = intl.string;
-                      const t = tmp4(1113).t;
+                      const t = tmp4(1114).t;
                       if (isGuildStageVoiceResult) {
                         stringResult = string(t.QygGCN);
                       } else {
@@ -130,8 +130,8 @@ export function useYouBarAccessibilityLabel(stateFromStores) {
                     }
                     text = stringResult;
                   }
-                  const intl2 = tmp4(1113).intl;
-                  stringResult = intl2.string(tmp4(1113).t["9FaEzi"]);
+                  const intl2 = tmp4(1114).intl;
+                  stringResult = intl2.string(tmp4(1114).t["9FaEzi"]);
                 }
               }
             }

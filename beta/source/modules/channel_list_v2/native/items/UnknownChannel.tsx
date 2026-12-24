@@ -1,21 +1,21 @@
-// Module ID: 18544
-// Function ID: 18545
+// Module ID: 18976
+// Function ID: 18977
 // Name: UnknownChannel
-// Dependencies: [19, 5799, 6101, 21, 5244, 575, 5953, 1113, 5975, 5858, 10682, 18419, 2]
+// Dependencies: [19, 5960, 6264, 21, 5396, 575, 6114, 1114, 6136, 6020, 10875, 18848, 2]
 
-// Module 18544 (UnknownChannel)
+// Module 18976 (UnknownChannel)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
-import useChannelNameDefault from "useChannelName" /* 5858 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
-import ReadStateConstants from "ReadStateConstants" /* 6101 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10682 */;
-import ChannelItemDefault from "ChannelItem" /* 18419 */;
+import intl2 from "intl" /* 1114 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5960 */;
+import useChannelNameDefault from "useChannelName" /* 6020 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6136 */;
+import ReadStateConstants from "ReadStateConstants" /* 6264 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10875 */;
+import ChannelItemDefault from "ChannelItem" /* 18848 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 function handlePress() {
@@ -43,8 +43,8 @@ const memoResult = react.memo(function UnknownChannel(channel) {
     const result = obj.openChannelLongPressActionSheet(channel.id);
   }, items);
   ChannelItemDefault;
-  const intl = channel(1113).intl;
-  return <tmp4 onPress={handlePress} onLongPress={callback} style={tmp.container} accessible accessibilityLabel={intl.formatToPlainString(channel(1113).t.yjQ9P8, { channelName: tmp2 })} accessibilityState={{ selected }} channel={channel} selected={selected} resolvedUnreadSetting={UnreadSetting.ONLY_MENTIONS} />;
+  const intl = channel(1114).intl;
+  return <tmp4 onPress={handlePress} onLongPress={callback} style={tmp.container} accessible accessibilityLabel={intl.formatToPlainString(channel(1114).t.yjQ9P8, { channelName: tmp2 })} accessibilityState={{ selected }} channel={channel} selected={selected} resolvedUnreadSetting={UnreadSetting.ONLY_MENTIONS} />;
 });
 let result = size.fileFinishedImporting("modules/channel_list_v2/native/items/UnknownChannel.tsx");
 

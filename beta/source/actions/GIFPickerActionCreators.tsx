@@ -1,24 +1,24 @@
-// Module ID: 11202
-// Function ID: 11203
+// Module ID: 11633
+// Function ID: 11634
 // Name: GIFPickerActionCreators
-// Dependencies: [2196, 11201, 1071, 1081, 5621, 11110, 11203, 11204, 1287, 572, 12, 1271, 1382, 9082, 5073, 1234, 11205, 5669, 1113, 1258, 2]
+// Dependencies: [2199, 11632, 1071, 1081, 5783, 11542, 11634, 11635, 1289, 572, 12, 1273, 1384, 9272, 5229, 1235, 11636, 5830, 1114, 1259, 2]
 // Exports: addFavoriteGIF, fetchSuggestions, fetchTrending, fetchTrendingGIFs, fetchTrendingSearchTerms, gifUrlKey, initializeSearch, removeFavoriteGIF, resetSearch, search, trackSearchOpened, trackSearchStart, trackSelectGIF
 
-// Module 11202 (GIFPickerActionCreators)
+// Module 11633 (GIFPickerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl3 from "intl" /* 1113 */;
-import frecency_user_settings from "frecency_user_settings" /* 1234 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import v1 from "v1" /* 1271 */;
-import URLUtilsDefault from "URLUtils" /* 1382 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9082 */;
-import ExpressionPickerSession from "ExpressionPickerSession" /* 11110 */;
-import GIFPickerUtils from "GIFPickerUtils" /* 11204 */;
-import FavoriteGIFCategoryUtils from "FavoriteGIFCategoryUtils" /* 11205 */;
-import LocaleStore_mod from "LocaleStore" /* 2196 */;
-import GIFPickerViewStore from "GIFPickerViewStore" /* 11201 */;
+import intl3 from "intl" /* 1114 */;
+import frecency_user_settings from "frecency_user_settings" /* 1235 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import v1 from "v1" /* 1273 */;
+import URLUtilsDefault from "URLUtils" /* 1384 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5783 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
+import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9272 */;
+import ExpressionPickerSession from "ExpressionPickerSession" /* 11542 */;
+import GIFPickerUtils from "GIFPickerUtils" /* 11635 */;
+import FavoriteGIFCategoryUtils from "FavoriteGIFCategoryUtils" /* 11636 */;
+import LocaleStore_mod from "LocaleStore" /* 2199 */;
+import GIFPickerViewStore from "GIFPickerViewStore" /* 11632 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import module_12 from "module_12" /* 12 */;
@@ -35,8 +35,8 @@ let metroRequire;
 let tmp;
 let tmp3;
 let unpackModuleId;
-const HTTPUtils = tmp(1287);
-const GifProvider = tmp3(11203);
+const HTTPUtils = tmp(1289);
+const GifProvider = tmp3(11634);
 function trackSearchResultViewed(totalResults, type) {
   let _location;
   let obj4;
@@ -109,7 +109,7 @@ function doSearchRequest(q, arg1, limit, location) {
   }
   const merged1 = Object.assign(obj6);
   trackWithMetadata(SEARCH_STARTED, obj3);
-  const HTTP = tmp3(1287).HTTP;
+  const HTTP = tmp3(1289).HTTP;
   const request = { url: constants2.GIFS_SEARCH, query: { q, media_format: obj5.getSelectedFormat(), locale: LocaleStore.locale, limit }, oldFormErrors: true, rejectWithError: true };
   ({ q, media_format: GIFPickerViewStore.getSelectedFormat(), locale: LocaleStore.locale, limit });
   const value = HTTP.get(request);
@@ -150,7 +150,7 @@ function addFavoriteGIFToSettings(gifs, src, arg2) {
           let result = obj6.isExternalProxiedAttachmentUrl(toURLSafeResult);
           const tmp10 = importAll;
           if (!result) {
-            const tmp10Result = tmp10(9082);
+            const tmp10Result = tmp10(9272);
             result = tmp10Result.isAttachmentPathUrl(toURLSafeResult);
           }
           tmp9 = result;
@@ -203,7 +203,7 @@ function addFavoriteGIFToSettings(gifs, src, arg2) {
           const obj11 = AttachmentUrlUtilsAll;
           const tmp24 = importAll;
           if (obj11.isAttachmentPathUrl(toURLSafeResult1)) {
-            const tmp24Result = tmp24(9082);
+            const tmp24Result = tmp24(9272);
             const str9 = tmp24Result.removeSignedUrlParameters(toURLSafeResult1);
             url = str9.toString();
           }
@@ -229,8 +229,8 @@ function addFavoriteGIFToSettings(gifs, src, arg2) {
           const obj4 = { title: intl.string(intl3.t["+XYXtZ"]), body: intl2.string(intl3.t.YSDH9n) };
           const show = AlertActionCreatorsDefault.show;
           AlertActionCreatorsDefault;
-          intl = tmp36(1113).intl;
-          intl2 = tmp36(1113).intl;
+          intl = tmp36(1114).intl;
+          intl2 = tmp36(1114).intl;
           show(obj4);
           return false;
         } else {
@@ -256,7 +256,7 @@ function addFavoriteGIFToSettings(gifs, src, arg2) {
     let result4 = obj3.isExternalProxiedAttachmentUrl(toURLSafeResult2);
     const tmp6 = importAll;
     if (!result4) {
-      const tmp6Result = tmp6(9082);
+      const tmp6Result = tmp6(9272);
       result4 = tmp6Result.isAttachmentPathUrl(toURLSafeResult2);
     }
     tmp5 = result4;
@@ -359,7 +359,7 @@ export function trackSelectGIF(arg0) {
   const SEARCH_RESULT_SELECTED = metroRequire.SEARCH_RESULT_SELECTED;
   AppAnalyticsUtilsDefault;
   const obj4 = ExpressionPickerSession;
-  const merged = Object.assign(obj4.getSearchSessionPayload());
+  const merged = Object.assign(obj4.getSearchResultSelectedPayload());
   const merged1 = Object.assign(result1);
   if (null == _location) {
     obj5 = {};
@@ -476,7 +476,7 @@ export function gifUrlKey(uri) {
     const obj2 = AttachmentUrlUtilsAll;
     const tmp5 = importAll;
     if (obj2.isAttachmentPathUrl(toURLSafeResult)) {
-      const tmp5Result = tmp5(9082);
+      const tmp5Result = tmp5(9272);
       const str = tmp5Result.removeSignedUrlParameters(toURLSafeResult);
       str1 = str.toString();
     }
@@ -508,7 +508,7 @@ export function removeFavoriteGIF(uri) {
         const obj2 = AttachmentUrlUtilsAll;
         const tmp7 = importAll;
         if (obj2.isAttachmentPathUrl(toURLSafeResult)) {
-          const tmp7Result = tmp7(9082);
+          const tmp7Result = tmp7(9272);
           const str = tmp7Result.removeSignedUrlParameters(toURLSafeResult);
           str1 = str.toString();
         }

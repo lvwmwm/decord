@@ -1,16 +1,16 @@
-// Module ID: 11052
-// Function ID: 11053
+// Module ID: 11485
+// Function ID: 11486
 // Name: BugReportManager
-// Dependencies: [5, 17, 1363, 1071, 6582, 1381, 10942, 10944, 1271, 7620, 6596, 11053, 2]
+// Dependencies: [5, 17, 1365, 1071, 6745, 1383, 11377, 11379, 1273, 7783, 6759, 11486, 2]
 
-// Module 11052 (BugReportManager)
+// Module 11485 (BugReportManager)
 import Constants from "Constants" /* 1071 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
-import react_nativeDefault from "react-native" /* 6596 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6745 */;
+import react_nativeDefault from "react-native" /* 6759 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
-import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1365 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, closure_3, duration;
@@ -29,7 +29,7 @@ function showNotification(uri) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -73,7 +73,7 @@ function showNotification(uri) {
               }
             }
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp13) {
           c3 = 3;
@@ -105,7 +105,7 @@ function showNotification(uri) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -161,7 +161,7 @@ function showNotification(uri) {
             obj8 = tmp(duration[8]);
             enqueueNotification(obj10);
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else if (arg0 === 1) {
           c3 = 3;
@@ -216,7 +216,7 @@ class BugReportManager extends AutomaticLifecycleManager {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -263,7 +263,7 @@ class BugReportManager extends AutomaticLifecycleManager {
               addScreenshotEvent();
             }
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp12) {
           c3 = 3;

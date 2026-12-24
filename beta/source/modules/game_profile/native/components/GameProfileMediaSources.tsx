@@ -1,13 +1,13 @@
-// Module ID: 9454
-// Function ID: 9455
+// Module ID: 9645
+// Function ID: 9646
 // Name: GameProfileMediaSources
-// Dependencies: [1450, 5992, 2163, 2]
+// Dependencies: [1453, 6153, 2166, 2]
 // Exports: buildMediaEntries, buildMediaViewerSources, getCarouselPreviewPixelSize
 
-// Module 9454 (GameProfileMediaSources)
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
-import ImageProxyUtils from "ImageProxyUtils" /* 2163 */;
-import StoreUtils from "StoreUtils" /* 5992 */;
+// Module 9645 (GameProfileMediaSources)
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1453 */;
+import ImageProxyUtils from "ImageProxyUtils" /* 2166 */;
+import StoreUtils from "StoreUtils" /* 6153 */;
 import size_mod from "module_2" /* 2 */;
 
 let map;

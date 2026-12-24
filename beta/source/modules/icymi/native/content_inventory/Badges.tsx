@@ -1,28 +1,28 @@
-// Module ID: 15821
-// Function ID: 15822
+// Module ID: 16264
+// Function ID: 16265
 // Name: Badges
-// Dependencies: [19, 17, 2196, 21, 575, 5244, 15819, 8706, 5762, 504, 7924, 12198, 15822, 1113, 15824, 15826, 14664, 11006, 9451, 1088, 2]
+// Dependencies: [19, 17, 2199, 21, 575, 5396, 16262, 8882, 5923, 504, 8096, 12655, 16265, 1114, 16267, 16269, 15053, 11439, 9642, 1088, 2]
 // Exports: BadgesContainer, CustomStatusTimestampBadge, GameTimestampBadge, MarathonBadge, NewGameBadge, ResurrectedBadge, StreakBadge, TopGameBadge, TrendingBadge
 
-// Module 15821 (Badges)
+// Module 16264 (Badges)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import utils from "utils" /* 8706 */;
-import TrophyIcon from "TrophyIcon" /* 9451 */;
-import RetryIcon from "RetryIcon" /* 11006 */;
-import TimerIcon2 from "TimerIcon" /* 12198 */;
-import FireIcon from "FireIcon" /* 14664 */;
-import NewUserIcon from "NewUserIcon" /* 15822 */;
-import FlashIcon from "FlashIcon" /* 15824 */;
-import TrendingType from "TrendingType" /* 15826 */;
+import intl3 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import utils from "utils" /* 8882 */;
+import TrophyIcon from "TrophyIcon" /* 9642 */;
+import RetryIcon from "RetryIcon" /* 11439 */;
+import TimerIcon2 from "TimerIcon" /* 12655 */;
+import FireIcon from "FireIcon" /* 15053 */;
+import NewUserIcon from "NewUserIcon" /* 16265 */;
+import FlashIcon from "FlashIcon" /* 16267 */;
+import TrendingType from "TrendingType" /* 16269 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -31,19 +31,19 @@ let metroRequire;
 let obj2;
 let obj3;
 let tmp3;
-const GameControllerIcon = tmp3(7924);
+const GameControllerIcon = tmp3(8096);
 class ActiveTimestamp {
   constructor(entry) {
     entry = entry.entry;
     const style = entry.style;
-    obj = entry(15819);
+    obj = entry(16262);
     const now = obj.useTimestampTickedNow().now;
     const items = [entry, now];
     const children = react.useMemo(() => {
       obj = utils;
       return obj.formatActiveTimestamp(entry, now);
     }, items);
-    return closure_6(entry(5762).Text, { style, variant: "body-sm/medium", tabularNumbers: true, color: "text-feedback-positive", children });
+    return closure_6(entry(5923).Text, { style, variant: "body-sm/medium", tabularNumbers: true, color: "text-feedback-positive", children });
   }
 }
 function ContentTimestamp(entry) {
@@ -61,7 +61,7 @@ function ContentTimestamp(entry) {
     tmp7Result = tmp7(ActiveTimestamp, obj2);
   } else {
     const obj3 = { variant: "body-sm/medium", color: tmp.text, children: tmp2Result.formatEndedTimestamp(entry, tmp6) };
-    const Text = tmp2(5762).Text;
+    const Text = tmp2(5923).Text;
     tmp2Result = utils;
     tmp7Result = tmp7(Text, obj3);
   }
@@ -163,7 +163,7 @@ export function NewGameBadge(entry) {
   obj = utils;
   if (obj.isEntryNew(entry)) {
     const obj2 = { Icon: NewUserIcon.NewUserIcon, text: intl.string(intl3.t.keY6mW), iconColor: nativeDefault.colors.STATUS_POSITIVE };
-    intl = tmp(1113).intl;
+    intl = tmp(1114).intl;
     tmp3 = metroRequire(BaseBadge, obj2);
   }
   return tmp3;
@@ -182,9 +182,9 @@ export function StreakBadge(entry) {
     tmp5 = null;
     if (streakCount >= 2) {
       const obj2 = { Icon: FlashIcon.FlashIcon, text: intl.formatToPlainString(intl3.t["Klie/P"], obj3), iconColor: tmp.icon, accessibilityLabel: intl2.formatToPlainString(intl3.t.nVLPBf, obj4) };
-      intl = tmp2(1113).intl;
+      intl = tmp2(1114).intl;
       obj3 = { days: streakCount };
-      intl2 = tmp2(1113).intl;
+      intl2 = tmp2(1114).intl;
       obj4 = { days: streakCount };
       tmp5 = metroRequire(BaseBadge, obj2);
     }
@@ -202,7 +202,7 @@ export function TrendingBadge(entry) {
     tmp5 = null;
     if (trendingType !== TrendingType.TrendingType.TRENDING_TYPE_UNSPECIFIED) {
       const obj2 = { Icon: FireIcon.FireIcon, text: intl.string(intl3.t.TsWCdW), iconColor: tmp.icon };
-      intl = tmp2(1113).intl;
+      intl = tmp2(1114).intl;
       tmp5 = metroRequire(BaseBadge, obj2);
     }
   }
@@ -216,7 +216,7 @@ export function ResurrectedBadge(entry) {
   let tmp4 = null;
   if (null != obj.getResurrectedEntryLastPlayTime(entry)) {
     const obj2 = { Icon: RetryIcon.RetryIcon, text: intl.string(intl3.t.adnLsB), iconColor: tmp.icon };
-    intl = tmp2(1113).intl;
+    intl = tmp2(1114).intl;
     tmp4 = metroRequire(BaseBadge, obj2);
   }
   return tmp4;
@@ -232,11 +232,11 @@ export function TopGameBadge(entry) {
     return null;
   } else {
     const obj2 = { Icon: TrophyIcon.TrophyIcon, text: metroImportDefault(metroImportAll, obj3), iconColor: tmp.icon };
-    const SDRHgr = tmp2(1113).t.SDRHgr;
+    const SDRHgr = tmp2(1114).t.SDRHgr;
     obj3 = { children: items };
-    const intl = tmp2(1113).intl;
+    const intl = tmp2(1114).intl;
     items = [intl.string(intl3.t["/50eHi"]), ": ", ];
-    const intl2 = tmp2(1113).intl;
+    const intl2 = tmp2(1114).intl;
     const _Math = Math;
     const format = intl2.format;
     const obj4 = { hours: Math.round(entryDuration / DurationsDefault.Seconds.HOUR) };

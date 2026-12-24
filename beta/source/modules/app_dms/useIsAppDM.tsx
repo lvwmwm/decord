@@ -1,11 +1,11 @@
-// Module ID: 13149
-// Function ID: 13150
+// Module ID: 13602
+// Function ID: 13603
 // Name: useIsAppDM
-// Dependencies: [1389, 563, 2]
+// Dependencies: [1392, 563, 2]
 // Exports: default
 
-// Module 13149 (useIsAppDM)
-import UserStore from "UserStore" /* 1389 */;
+// Module 13602 (useIsAppDM)
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

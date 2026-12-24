@@ -1,23 +1,23 @@
-// Module ID: 20028
-// Function ID: 20029
+// Module ID: 20355
+// Function ID: 20356
 // Name: SimpleGuildContainer
-// Dependencies: [19, 17, 21, 5244, 9101, 18712, 575, 20027, 5753, 20029, 1659, 5773, 2]
+// Dependencies: [19, 17, 21, 5396, 9292, 19118, 575, 20354, 5914, 20356, 1662, 5934, 2]
 // Exports: SimpleGuildContainer, SimpleGuildContainerAnimated
 
-// Module 20028 (SimpleGuildContainer)
-import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import MaskedBadgeDefault from "MaskedBadge" /* 9101 */;
-import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 18712 */;
-import useSimpleGuildDefaultColorsDefault from "useSimpleGuildDefaultColors" /* 20027 */;
-import CutoutImageDefault from "CutoutImage" /* 20029 */;
+// Module 20355 (SimpleGuildContainer)
+import _mod1662 from "module_1662" /* 1662 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import MaskedBadgeDefault from "MaskedBadge" /* 9292 */;
+import GuildsBarActivityIndicator from "GuildsBarActivityIndicator" /* 19118 */;
+import useSimpleGuildDefaultColorsDefault from "useSimpleGuildDefaultColors" /* 20354 */;
+import CutoutImageDefault from "CutoutImage" /* 20356 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1659 = _mod1659;
+const _modDef1662 = _mod1662;
 const GuildsBarActivityIndicatorDefault = GuildsBarActivityIndicator;
 
 let closure_4;
@@ -47,7 +47,6 @@ let closure_11 = react.memo(function SimpleGuildContainerBadge(backgroundColor) 
 });
 let closure_12 = react.memo(function SimpleGuildActivityIndicator(arg0) {
   let activityIndicatorState;
-  let backgroundColor;
   let guildId;
   let obj4;
   let obj7;
@@ -74,7 +73,7 @@ let closure_12 = react.memo(function SimpleGuildActivityIndicator(arg0) {
 });
 let closure_13 = { code: "(function SimpleGuildContainerTsx1(){let[targetRadius]=this.__closure;return targetRadius;})" };
 let closure_14 = { code: "(function SimpleGuildContainerTsx2(){let[selected]=this.__closure;return selected?1:0;})" };
-let closure_15 = { code: "(function SimpleGuildContainerTsx3(){let[withSpring,toRadius,springConfig,GUILD_SIZE,iconBackground]=this.__closure;return{borderRadius:withSpring(toRadius.get(),springConfig),width:GUILD_SIZE,height:GUILD_SIZE,overflow:'hidden',backgroundColor:iconBackground.color};})" };
+let closure_15 = { code: "(function SimpleGuildContainerTsx3(){let[withSpring,toRadius,springConfig,GUILD_SIZE,workletIconBackgroundColor]=this.__closure;return{borderRadius:withSpring(toRadius.get(),springConfig),width:GUILD_SIZE,height:GUILD_SIZE,overflow:'hidden',backgroundColor:workletIconBackgroundColor};})" };
 let closure_16 = { code: "(function SimpleGuildContainerTsx4(){let[withSpring,toRadius,springConfig,interpolate,toStrokeWidth,borderColor,GUILD_SIZE]=this.__closure;return{borderRadius:withSpring(toRadius.get()+2,springConfig),borderWidth:withSpring(interpolate(toStrokeWidth.get(),[0,1],[0,2]),springConfig),borderColor:borderColor,position:'absolute',top:-2,left:-2,width:GUILD_SIZE+4,height:GUILD_SIZE+4};})" };
 let closure_17 = { code: "(function SimpleGuildContainerTsx5(){let[withSpring,toRadius,springConfig,interpolate,toStrokeWidth,backgroundColor,GUILD_SIZE]=this.__closure;return{borderRadius:withSpring(toRadius.get(),springConfig),borderWidth:withSpring(interpolate(toStrokeWidth.get(),[0,1],[0,3]),springConfig),borderColor:backgroundColor,position:'absolute',top:0,left:0,width:GUILD_SIZE,height:GUILD_SIZE};})" };
 let size = size_mod;
@@ -110,7 +109,7 @@ export function SimpleGuildContainer(selected) {
   }
   const badge = selected.badge;
   const unread = selected.unread;
-  const backgroundColor = selected.backgroundColor;
+  backgroundColor = selected.backgroundColor;
   let flag = selected.folder;
   if (flag === undefined) {
     flag = false;
@@ -213,7 +212,6 @@ export function SimpleGuildContainer(selected) {
 export function SimpleGuildContainerAnimated(arg0) {
   let accessibilityLabel;
   let activityIndicatorState;
-  let backgroundColor;
   let badge;
   let borderRadius;
   let children;
@@ -268,7 +266,7 @@ export function SimpleGuildContainerAnimated(arg0) {
   const items = [closure_13, borderRadius];
   let c0;
   [tmp5, tmp6] = items;
-  const obj = _mod1659;
+  const obj = _mod1662;
   class SimpleGuildContainerTsx1 {
     constructor() {
       return closure_0;
@@ -282,7 +280,7 @@ export function SimpleGuildContainerAnimated(arg0) {
   const items2 = [closure_14, selected];
   c0 = undefined;
   [tmp8, tmp9] = items2;
-  const tmp4Result = _mod1659;
+  const tmp4Result = _mod1662;
   class SimpleGuildContainerTsx2 {
     constructor() {
       num = 0;
@@ -297,14 +295,15 @@ export function SimpleGuildContainerAnimated(arg0) {
   SimpleGuildContainerTsx2.__workletHash = 17443294777509;
   SimpleGuildContainerTsx2.__initData = tmp8;
   const derivedValue1 = tmp4Result.useDerivedValue(SimpleGuildContainerTsx2);
+  const color = iconBackground.color;
   const items4 = [closure_15, , , , , ];
-  const useAnimatedStyle = _mod1659.useAnimatedStyle;
-  _mod1659;
+  const useAnimatedStyle = _mod1662.useAnimatedStyle;
+  _mod1662;
   items4[1] = spring_spring.withSpring;
   items4[2] = derivedValue;
   items4[3] = closure_9;
   items4[4] = 48;
-  items4[5] = iconBackground;
+  items4[5] = color;
   c0 = undefined;
   let c1;
   let c2;
@@ -313,23 +312,23 @@ export function SimpleGuildContainerAnimated(arg0) {
   [tmp13, tmp14, tmp15, tmp16, tmp17, tmp18] = items4;
   class SimpleGuildContainerTsx3 {
     constructor() {
-      size = { borderRadius: closure_0(closure_1.get(), closure_2), width: closure_3, height: closure_3, overflow: "hidden", backgroundColor: closure_4.color };
+      size = { borderRadius: closure_0(closure_1.get(), closure_2), width: closure_3, height: closure_3, overflow: "hidden", backgroundColor: closure_4 };
       return size;
     }
   }
   const items5 = [tmp14, tmp15, tmp16, tmp17, tmp18];
   SimpleGuildContainerTsx3.__closure = items5;
-  SimpleGuildContainerTsx3.__workletHash = 1759111490266;
+  SimpleGuildContainerTsx3.__workletHash = 2775031729609;
   SimpleGuildContainerTsx3.__initData = tmp13;
   const animatedStyle = useAnimatedStyle(SimpleGuildContainerTsx3);
   const BRAND_500 = tmp(575).unsafe_rawColors.BRAND_500;
   const items6 = [closure_16, , , , , , , ];
-  const useAnimatedStyle2 = _mod1659.useAnimatedStyle;
-  _mod1659;
+  const useAnimatedStyle2 = _mod1662.useAnimatedStyle;
+  _mod1662;
   items6[1] = spring_spring.withSpring;
   items6[2] = derivedValue;
   items6[3] = closure_9;
-  items6[4] = _mod1659.interpolate;
+  items6[4] = _mod1662.interpolate;
   items6[5] = derivedValue1;
   items6[6] = BRAND_500;
   items6[7] = 48;
@@ -353,12 +352,12 @@ export function SimpleGuildContainerAnimated(arg0) {
   SimpleGuildContainerTsx4.__initData = tmp21;
   const animatedStyle2 = useAnimatedStyle2(SimpleGuildContainerTsx4);
   const items8 = [closure_17, , , , , , , ];
-  const useAnimatedStyle3 = _mod1659.useAnimatedStyle;
-  _mod1659;
+  const useAnimatedStyle3 = _mod1662.useAnimatedStyle;
+  _mod1662;
   items8[1] = spring_spring.withSpring;
   items8[2] = derivedValue;
   items8[3] = closure_9;
-  items8[4] = _mod1659.interpolate;
+  items8[4] = _mod1662.interpolate;
   items8[5] = derivedValue1;
   items8[6] = backgroundColor;
   items8[7] = 48;
@@ -382,12 +381,12 @@ export function SimpleGuildContainerAnimated(arg0) {
   SimpleGuildContainerTsx5.__initData = tmp31;
   const obj2 = { children: items10 };
   const animatedStyle3 = useAnimatedStyle3(SimpleGuildContainerTsx5);
-  items10 = [metroRequire(_modDef1659.View, { style: animatedStyle, children }), metroRequire(_modDef1659.View, { style: animatedStyle3 }), metroRequire(_modDef1659.View, { style: animatedStyle2 }), metroRequire(closure_12, { backgroundColor, guildId, activityIndicatorState }), metroRequire(closure_11, { backgroundColor, badge, unread })];
+  items10 = [metroRequire(_modDef1662.View, { style: animatedStyle, children }), metroRequire(_modDef1662.View, { style: animatedStyle3 }), metroRequire(_modDef1662.View, { style: animatedStyle2 }), metroRequire(closure_12, { backgroundColor, guildId, activityIndicatorState }), metroRequire(closure_11, { backgroundColor, badge, unread })];
   const tmp41 = metroImportAll(metroImportDefault, obj2);
   if (null != onPress) {
     const obj3 = { ref: guildIconRef, style, onPress, onLongPress, accessibilityRole: "button", accessible: true, accessibilityLabel, accessibilityState: obj4, onAccessibilityAction, onLayout, children: tmp41 };
     obj4 = { selected };
-    tmp40Result = tmp40(React3, obj3);
+    tmp40Result = tmp40(backgroundColor, obj3);
   } else {
     const obj5 = { style, children: tmp41 };
     tmp40Result = tmp40(hasOwnProperty, obj5);

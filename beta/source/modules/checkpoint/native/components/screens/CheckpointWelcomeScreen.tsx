@@ -1,27 +1,27 @@
-// Module ID: 12882
-// Function ID: 12883
+// Module ID: 13345
+// Function ID: 13346
 // Name: CheckpointWelcomeScreen
-// Dependencies: [17, 1389, 6173, 21, 575, 5244, 1500, 504, 5299, 1113, 3567, 12883, 12873, 12884, 12895, 3599, 12896, 2]
+// Dependencies: [17, 1392, 6336, 21, 575, 5396, 1503, 504, 5596, 1114, 3681, 13346, 13336, 13347, 13357, 3713, 13358, 2]
 // Exports: default
 
-// Module 12882 (CheckpointWelcomeScreen)
+// Module 13345 (CheckpointWelcomeScreen)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1113 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import _modDef3567 from "module_3567" /* 3567 */;
-import _modDef3599 from "module_3599" /* 3599 */;
-import UserUtils from "UserUtils" /* 5299 */;
-import CheckpointScreen from "CheckpointScreen" /* 12873 */;
-import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 12883 */;
-import CheckpointNavigationControls from "CheckpointNavigationControls" /* 12884 */;
-import TextWritingAnimation from "TextWritingAnimation" /* 12895 */;
-import CheckpointKnickKnacksDefault from "CheckpointKnickKnacks" /* 12896 */;
-import UserStore from "UserStore" /* 1389 */;
-import CheckpointConstants from "CheckpointConstants" /* 6173 */;
+import intl4 from "intl" /* 1114 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
+import _modDef3681 from "module_3681" /* 3681 */;
+import _modDef3713 from "module_3713" /* 3713 */;
+import UserUtils from "UserUtils" /* 5596 */;
+import CheckpointScreen from "CheckpointScreen" /* 13336 */;
+import useIsCheckpointWideDefault from "useIsCheckpointWide" /* 13346 */;
+import CheckpointNavigationControls from "CheckpointNavigationControls" /* 13347 */;
+import TextWritingAnimation from "TextWritingAnimation" /* 13357 */;
+import CheckpointKnickKnacksDefault from "CheckpointKnickKnacks" /* 13358 */;
+import UserStore from "UserStore" /* 1392 */;
+import CheckpointConstants from "CheckpointConstants" /* 6336 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const CheckpointScreenDefault = CheckpointScreen;
@@ -77,7 +77,7 @@ export default function CheckpointWelcomeScreen() {
   const obj2 = UserUtils;
   const name = obj2.useName(stateFromStores);
   const intl = intl4.intl;
-  const stringResult = intl.string(_modDef3567["CdU/PF"]);
+  const stringResult = intl.string(_modDef3681["CdU/PF"]);
   let str = "Check\u200Bpoint";
   if ("Checkpoint" !== stringResult) {
     str = stringResult;
@@ -99,9 +99,9 @@ export default function CheckpointWelcomeScreen() {
     ({ titleText: arr7[0], wideTitleText: arr7[1] } = tmp);
     items3 = [hasOwnProperty(TextWritingAnimationDefault, obj6), ];
     ({ wideSubtitle: obj19.style, wideSubtitleText: obj19.textStyle } = tmp);
-    const obj7 = { style: null, textStyle: null, text: intl3.formatToPlainString(_modDef3599.xhZ23b, obj8), delay: delay + TextWritingAnimation.DURATION, variant: "heading-xl/medium" };
+    const obj7 = { style: null, textStyle: null, text: intl3.formatToPlainString(_modDef3713.xhZ23b, obj8), delay: delay + TextWritingAnimation.DURATION, variant: "heading-xl/medium" };
     const tmp2Result4 = TextWritingAnimationDefault;
-    intl3 = tmp5(1113).intl;
+    intl3 = tmp5(1114).intl;
     obj8 = { username: name };
     items3[1] = hasOwnProperty(tmp2Result4, obj7);
     obj15 = obj3;
@@ -131,9 +131,9 @@ export default function CheckpointWelcomeScreen() {
     }
     obj15 = { children: hasOwnProperty(View, obj9) };
     items6 = [hasOwnProperty(tmp2Result5, obj14), , ];
-    const obj16 = { style: tmp.subtitle, text: intl2.formatToPlainString(_modDef3599.xhZ23b, obj17), delay: tmp17 + TextWritingAnimation.DURATION, variant: "heading-xl/medium" };
+    const obj16 = { style: tmp.subtitle, text: intl2.formatToPlainString(_modDef3713.xhZ23b, obj17), delay: tmp17 + TextWritingAnimation.DURATION, variant: "heading-xl/medium" };
     const tmp2Result6 = TextWritingAnimationDefault;
-    intl2 = tmp5(1113).intl;
+    intl2 = tmp5(1114).intl;
     obj17 = { username: name };
     items6[1] = hasOwnProperty(tmp2Result6, obj16);
     const obj18 = { style: tmp.knickKnacks };

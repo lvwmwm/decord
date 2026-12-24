@@ -1,10 +1,10 @@
-// Module ID: 9584
-// Function ID: 9585
+// Module ID: 9775
+// Function ID: 9776
 // Name: StorefrontCacheUtils
 // Dependencies: [1088, 2]
 // Exports: shouldRefetchEntry
 
-// Module 9584 (StorefrontCacheUtils)
+// Module 9775 (StorefrontCacheUtils)
 import DurationsDefault from "Durations" /* 1088 */;
 import size from "module_2" /* 2 */;
 

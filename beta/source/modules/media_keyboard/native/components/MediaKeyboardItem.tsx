@@ -1,31 +1,31 @@
-// Module ID: 11508
-// Function ID: 11509
+// Module ID: 11928
+// Function ID: 11929
 // Name: MediaKeyboardItem
-// Dependencies: [19, 17, 8289, 11509, 21, 1659, 5244, 575, 5241, 1188, 11237, 5762, 504, 6579, 11510, 1113, 6613, 6581, 11511, 11512, 5788, 1500, 11513, 6812, 10064, 2]
+// Dependencies: [19, 17, 8454, 11929, 21, 1662, 5396, 575, 5393, 1189, 11668, 5923, 504, 6742, 11930, 1114, 6776, 6744, 11931, 11932, 5949, 1503, 11933, 6975, 10257, 2]
 // Exports: isAttachFilesNode, isMediaCameraNode, isSpecialMediaGridNode, isViewAllPhotosNode
 
-// Module 11508 (MediaKeyboardItem)
+// Module 11928 (MediaKeyboardItem)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import ImageIcon from "ImageIcon" /* 6812 */;
-import AttachmentIcon from "AttachmentIcon" /* 10064 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11237 */;
-import CameraIcon from "CameraIcon" /* 11513 */;
+import intl3 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import ImageIcon from "ImageIcon" /* 6975 */;
+import AttachmentIcon from "AttachmentIcon" /* 10257 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11668 */;
+import CameraIcon from "CameraIcon" /* 11933 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8289 */;
-import DeviceConstants from "DeviceConstants" /* 11509 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8454 */;
+import DeviceConstants from "DeviceConstants" /* 11929 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import ColorUtils_mod from "ColorUtils" /* 5241 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import ColorUtils_mod from "ColorUtils" /* 5393 */;
 import size_mod from "module_2" /* 2 */;
 
-const module_1659 = _mod1659;
+const module_1662 = _mod1662;
 let constants;
 
 let ColorUtils;
@@ -296,19 +296,19 @@ function MediaKeyboardSpecialButton(arg0) {
   ({ size, disabled, index, totalNumItems, numItemsPerRow } = arg0);
   ({ onPress, accessibilityLabel, children } = arg0);
   let tmp = closure_12();
-  let obj = _mod1659;
+  let obj = _mod1662;
   const sharedValue = obj.useSharedValue(0);
   ({ backgroundColor, pressedBackgroundColor } = closure_16());
   const tmp3 = closure_16();
-  const tmp4 = _mod1659;
+  const tmp4 = _mod1662;
   let items = [closure_17, , , , , , ];
   const useAnimatedStyle = tmp4.useAnimatedStyle;
   items[1] = timing_timing.withTiming;
-  items[2] = _mod1659.interpolateColor;
+  items[2] = _mod1662.interpolateColor;
   items[3] = sharedValue;
   items[4] = backgroundColor;
   items[5] = pressedBackgroundColor;
-  items[6] = _mod1659.Easing;
+  items[6] = _mod1662.Easing;
   let c0;
   let c1;
   let c2;
@@ -409,7 +409,7 @@ function MediaKeyboardSpecialButton(arg0) {
 const StyleSheet = react_native.StyleSheet;
 ({ ALAssetsType: metroImportDefault, DeviceMediaType: metroImportAll } = DeviceConstants);
 ({ jsx: c9, jsxs: c10 } = Fragment);
-let closure_11 = module_1659.createAnimatedComponent(Pressable);
+let closure_11 = module_1662.createAnimatedComponent(Pressable);
 let createStyles = createStyles_mod;
 let obj = { container: { flexDirection: "row", paddingHorizontal: 12, alignItems: "center" }, image: obj2, imageContainer: obj3, labelContainer: rect, mediaKeyboardItemLabelContainer: { right: 10 }, icon: size, checkIcon: size1, checkIconContainer: size2, selectedOverlay: obj4, specialButton: { flexDirection: "column", justifyContent: "center", alignItems: "center", gap: 8 }, disabled: { opacity: 0.4 }, imageDisabled: { opacity: 0.2 } };
 obj2 = { backgroundColor: nativeDefault.colors.MOBILE_KEYBOARD_PANEL_BACKGROUND };

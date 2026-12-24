@@ -1,21 +1,21 @@
-// Module ID: 15054
-// Function ID: 15055
+// Module ID: 15442
+// Function ID: 15443
 // Name: UserProfileApplicationWidgetTopHeroLayout
-// Dependencies: [32, 19, 17, 7719, 21, 5244, 575, 15055, 8886, 15098, 15099, 15102, 2]
+// Dependencies: [32, 19, 17, 7884, 21, 5396, 575, 11084, 9072, 15443, 15444, 15447, 2]
 // Exports: default
 
-// Module 15054 (UserProfileApplicationWidgetTopHeroLayout)
+// Module 15442 (UserProfileApplicationWidgetTopHeroLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Constants from "Constants" /* 7719 */;
-import UserProfileSharedStyles from "UserProfileSharedStyles" /* 8886 */;
-import _mod15055 from "module_15055" /* 15055 */;
-import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15098 */;
-import UserProfileApplicationWidgetHeroImageDefault from "UserProfileApplicationWidgetHeroImage" /* 15102 */;
+import Constants from "Constants" /* 7884 */;
+import UserProfileSharedStyles from "UserProfileSharedStyles" /* 9072 */;
+import _mod11084 from "module_11084" /* 11084 */;
+import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15443 */;
+import UserProfileApplicationWidgetHeroImageDefault from "UserProfileApplicationWidgetHeroImage" /* 15447 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -36,10 +36,11 @@ let closure_8 = createStyles(obj);
 size = size_mod;
 const result = size.fileFinishedImporting("modules/application_widget/native/UserProfileApplicationWidgetTopHeroLayout.tsx");
 
-export default function UserProfileApplicationWidgetTopHeroLayout(header) {
+export default function UserProfileApplicationWidgetTopHeroLayout(disableInteraction) {
   let c0;
   let c1;
   let compact;
+  let header;
   let items1;
   let items3;
   let items4;
@@ -49,12 +50,11 @@ export default function UserProfileApplicationWidgetTopHeroLayout(header) {
   let tmp3;
   let tmp5;
   let topConfig;
-  ({ topConfig, resolveFieldValue, numberFormat, compact } = header);
-  header = header.header;
+  ({ header, topConfig, resolveFieldValue, numberFormat, compact } = disableInteraction);
   if (compact === undefined) {
     compact = false;
   }
-  let flag = header.disableInteraction;
+  let flag = disableInteraction.disableInteraction;
   if (flag === undefined) {
     flag = false;
   }
@@ -74,20 +74,20 @@ export default function UserProfileApplicationWidgetTopHeroLayout(header) {
   if (tmp19Result3) {
     tmp19Result3 = null != tmp5;
   }
-  const obj = _mod15055;
+  const obj = _mod11084;
   const textComponentValues = obj.resolveTextComponentValues(topConfig.components.title, resolveFieldValue, numberFormat, true);
-  const obj2 = _mod15055;
+  const obj2 = _mod11084;
   const textComponentValues1 = obj2.resolveTextComponentValues(topConfig.components.subtitle_1, resolveFieldValue, numberFormat);
-  const obj3 = _mod15055;
+  const obj3 = _mod11084;
   const textComponentValues2 = obj3.resolveTextComponentValues(topConfig.components.subtitle_2, resolveFieldValue, numberFormat);
   const hero_image = topConfig.components.hero_image;
   let image;
-  const obj4 = _mod15055;
+  const obj4 = _mod11084;
   const textComponentValues3 = obj4.resolveTextComponentValues(topConfig.components.subtitle_3, resolveFieldValue, numberFormat);
   if (hero_image != null) {
     image = hero_image.fields.image;
   }
-  const items = [_mod15055.ResolvedValueType.MEDIA];
+  const items = [_mod11084.ResolvedValueType.MEDIA];
   const fieldValue = resolveFieldValue(image, items);
   const obj5 = { style: tmp.root, children: items1 };
   items1 = [header, , ];
@@ -108,7 +108,7 @@ export default function UserProfileApplicationWidgetTopHeroLayout(header) {
   if (tmp19Result) {
     const items5 = [tmp.heroImageSkeleton, ];
     let compactHeroImageSkeleton = compact;
-    const ImageSkeleton = tmp8(15099).ImageSkeleton;
+    const ImageSkeleton = tmp8(15444).ImageSkeleton;
     if (compact) {
       compactHeroImageSkeleton = tmp.compactHeroImageSkeleton;
     }
@@ -124,15 +124,19 @@ export default function UserProfileApplicationWidgetTopHeroLayout(header) {
     if (compact) {
       compact = tmp.compactHeroImagePositioner;
     }
-    const obj10 = { style: items6, pointerEvents: "none", onLayout: callback, children: tmp19Result3 };
     items6[1] = compact;
-    const obj11 = { borderTopRightRadius: userProfileCardRadius };
-    items6[2] = obj11;
+    let tmp22 = null != header;
+    if (tmp22) {
+      tmp22 = { borderTopRightRadius: userProfileCardRadius };
+      const obj10 = { borderTopRightRadius: userProfileCardRadius };
+    }
+    const obj11 = { style: items6, pointerEvents: "none", onLayout: callback, children: tmp19Result3 };
+    items6[2] = tmp22;
     if (tmp19Result3) {
       size = { media: fieldValue.media, width: tmp3, height: tmp5 };
       tmp19Result3 = tmp19(UserProfileApplicationWidgetHeroImageDefault, size);
     }
-    tmp19Result4 = tmp19(tmp18, obj10);
+    tmp19Result4 = tmp19(tmp18, obj11);
   }
   items1[2] = tmp19Result4;
   return metroImportDefault(View, obj5);

@@ -1,12 +1,12 @@
-// Module ID: 19049
-// Function ID: 19050
+// Module ID: 19454
+// Function ID: 19455
 // Name: useGuildFeedBannerContentWidth
-// Dependencies: [19048, 11911, 2]
+// Dependencies: [19453, 12340, 2]
 // Exports: default
 
-// Module 19049 (useGuildFeedBannerContentWidth)
-import useChatWidthDefault from "useChatWidth" /* 11911 */;
-import GuildFeedConstants from "GuildFeedConstants" /* 19048 */;
+// Module 19454 (useGuildFeedBannerContentWidth)
+import useChatWidthDefault from "useChatWidth" /* 12340 */;
+import GuildFeedConstants from "GuildFeedConstants" /* 19453 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = GuildFeedConstants.GUILD_FEED_CARD_MARGIN_HORIZONTAL;

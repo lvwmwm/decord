@@ -1,16 +1,16 @@
-// Module ID: 10132
-// Function ID: 10133
+// Module ID: 10325
+// Function ID: 10326
 // Name: NativePaymentHooks
-// Dependencies: [5, 32, 19, 502, 6040, 3, 504, 12, 10133, 2193, 2]
+// Dependencies: [5, 32, 19, 502, 6202, 3, 504, 12, 10326, 2196, 2]
 // Exports: useCancelSubscription, useCreateSubscription, useGoogleSkuIds, useLoadedGoogleSkuIds, useMobileStoreFront, useNativeIAPPayments, useResubscribeSubscription
 
-// Module 10132 (NativePaymentHooks)
+// Module 10325 (NativePaymentHooks)
 import LoggerDefault from "Logger" /* 3 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import IAPStore from "IAPStore" /* 6040 */;
+import IAPStore from "IAPStore" /* 6202 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -66,7 +66,7 @@ function useGoogleSkuIds(memo2, arg1, arg2) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -126,7 +126,7 @@ function useGoogleSkuIds(memo2, arg1, arg2) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           } catch (tmp30) {
             closure_2 = tmp30;
             if (0 === c3) {

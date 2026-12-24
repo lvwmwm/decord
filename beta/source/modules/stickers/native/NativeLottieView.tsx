@@ -1,15 +1,15 @@
-// Module ID: 8508
-// Function ID: 8509
+// Module ID: 8678
+// Function ID: 8679
 // Name: NativeLottieView
-// Dependencies: [19, 17, 21, 1381, 8509, 2]
+// Dependencies: [19, 17, 21, 1383, 8679, 2]
 // Exports: default
 
-// Module 8508 (NativeLottieView)
+// Module 8678 (NativeLottieView)
 import Fragment from "Fragment" /* 21 */;
-import LottieNodeNativeComponentDefault from "LottieNodeNativeComponent" /* 8509 */;
+import LottieNodeNativeComponentDefault from "LottieNodeNativeComponent" /* 8679 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size_mod from "module_2" /* 2 */;
 
 let _window;

@@ -1,13 +1,13 @@
-// Module ID: 12283
-// Function ID: 12284
+// Module ID: 11193
+// Function ID: 11194
 // Name: getOrFetchApplication
-// Dependencies: [5, 2171, 7668, 2]
+// Dependencies: [5, 2174, 7833, 2]
 // Exports: default
 
-// Module 12283 (getOrFetchApplication)
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7668 */;
+// Module 11193 (getOrFetchApplication)
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7833 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;
@@ -27,7 +27,7 @@ let obj = function _getOrFetchApplication() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;

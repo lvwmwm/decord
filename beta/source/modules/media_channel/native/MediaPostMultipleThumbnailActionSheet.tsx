@@ -1,17 +1,17 @@
-// Module ID: 11094
-// Function ID: 11095
+// Module ID: 11526
+// Function ID: 11527
 // Name: MediaPostMultipleThumbnailActionSheet
-// Dependencies: [19, 17, 5090, 21, 5244, 575, 1634, 7653, 6996, 5762, 1113, 1188, 5776, 2]
+// Dependencies: [19, 17, 5243, 21, 5396, 575, 1637, 7816, 7159, 5923, 1114, 1189, 5937, 2]
 // Exports: default
 
-// Module 11094 (MediaPostMultipleThumbnailActionSheet)
+// Module 11526 (MediaPostMultipleThumbnailActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -54,36 +54,36 @@ export default function MediaPostThumbnailActionSheet(markAsDismissed) {
     children: closure_5(View, obj2)
   };
   obj2 = { style: tmp.container, children: closure_6(BottomSheetScrollView, obj3) };
-  const BottomSheet = markAsDismissed(7653).BottomSheet;
+  const BottomSheet = markAsDismissed(7816).BottomSheet;
   obj3 = { contentContainerStyle: items, children: items2 };
   items = [tmp.contentContainer, { paddingBottom: bottom }];
   const obj4 = { style: tmp.topContainer, children: closure_6(View, obj5) };
   obj5 = { style: tmp.setAsThumbnailContainer, children: items1 };
-  BottomSheetScrollView = markAsDismissed(6996).BottomSheetScrollView;
-  const obj6 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl.string(markAsDismissed(1113).t.ews2pj) };
-  const Text = markAsDismissed(5762).Text;
-  intl = markAsDismissed(1113).intl;
-  items1 = [closure_5(Text, obj6), closure_5(markAsDismissed(1188).Checkbox, { selected: true })];
+  BottomSheetScrollView = markAsDismissed(7159).BottomSheetScrollView;
+  const obj6 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl.string(markAsDismissed(1114).t.ews2pj) };
+  const Text = markAsDismissed(5923).Text;
+  intl = markAsDismissed(1114).intl;
+  items1 = [closure_5(Text, obj6), closure_5(markAsDismissed(1189).Checkbox, { selected: true })];
   items2 = [closure_5(View, obj4), , , , , ];
-  const obj7 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: intl2.string(markAsDismissed(1113).t.WJisip) };
-  const Text2 = markAsDismissed(5762).Text;
-  intl2 = markAsDismissed(1113).intl;
+  const obj7 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: intl2.string(markAsDismissed(1114).t.WJisip) };
+  const Text2 = markAsDismissed(5923).Text;
+  intl2 = markAsDismissed(1114).intl;
   items2[1] = closure_5(Text2, obj7);
-  items2[2] = closure_5(markAsDismissed(1188).Spacer, { size: 12 });
-  const obj8 = { variant: "body-md/normal", color: "text-default", style: tmp.description, children: intl3.string(markAsDismissed(1113).t.X6ZH6d) };
-  const Text3 = markAsDismissed(5762).Text;
-  intl3 = markAsDismissed(1113).intl;
+  items2[2] = closure_5(markAsDismissed(1189).Spacer, { size: 12 });
+  const obj8 = { variant: "body-md/normal", color: "text-default", style: tmp.description, children: intl3.string(markAsDismissed(1114).t.X6ZH6d) };
+  const Text3 = markAsDismissed(5923).Text;
+  intl3 = markAsDismissed(1114).intl;
   items2[3] = closure_5(Text3, obj8);
-  items2[4] = closure_5(markAsDismissed(1188).Spacer, { size: 48 });
+  items2[4] = closure_5(markAsDismissed(1189).Spacer, { size: 48 });
   const obj9 = {
-    text: intl4.string(markAsDismissed(1113).t["NX+WJN"]),
+    text: intl4.string(markAsDismissed(1114).t["NX+WJN"]),
     grow: true,
     onPress() {
       return markAsDismissed(ContentDismissActionType.UNKNOWN);
     }
   };
-  const Button = markAsDismissed(5776).Button;
-  intl4 = markAsDismissed(1113).intl;
+  const Button = markAsDismissed(5937).Button;
+  intl4 = markAsDismissed(1114).intl;
   items2[5] = closure_5(Button, obj9);
   return closure_5(BottomSheet, obj);
 };

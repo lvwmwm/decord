@@ -1,18 +1,19 @@
-// Module ID: 20446
-// Function ID: 20447
+// Module ID: 20774
+// Function ID: 20775
 // Name: JankSessionManager
-// Dependencies: [6071, 1071, 3, 7620, 18311, 1356, 18305, 20447, 18312, 20448, 9759, 2]
+// Dependencies: [6234, 1071, 3, 7783, 18740, 1358, 18734, 20775, 18741, 20776, 1272, 9950, 2]
 
-// Module 20446 (JankSessionManager)
+// Module 20774 (JankSessionManager)
 import LoggerDefault from "Logger" /* 3 */;
-import clientLaunchId from "clientLaunchId" /* 1356 */;
-import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 18305 */;
-import react_nativeDefault from "react-native" /* 18311 */;
-import JankNavigationReporterDefault from "JankNavigationReporter" /* 20447 */;
-import attachJankPanelReportersDefault from "attachJankPanelReporters" /* 20448 */;
-import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6071 */;
+import scienceBatches from "scienceBatches" /* 1272 */;
+import clientLaunchId from "clientLaunchId" /* 1358 */;
+import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 18734 */;
+import react_nativeDefault from "react-native" /* 18740 */;
+import JankNavigationReporterDefault from "JankNavigationReporter" /* 20775 */;
+import attachJankPanelReportersDefault from "attachJankPanelReporters" /* 20776 */;
+import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6234 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 import size from "module_2" /* 2 */;
 
 let screens;
@@ -20,7 +21,7 @@ let screens;
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const getJankSurfaceName = tmp(18312);
+const getJankSurfaceName = tmp(18741);
 ({ AnalyticEvents: closure_4, AppStates: hasOwnProperty } = Constants);
 let closure_6 = new LoggerDefault("JankSessionManager");
 const tmp3 = new LoggerDefault("JankSessionManager");
@@ -65,17 +66,19 @@ class JankSessionManager extends AutomaticLifecycleManager {
   deliverPendingSessions() {
     const self = this;
     if (!this._isDelivering) {
-      let obj = self(18311);
+      let obj = self(18740);
       tmp._isDelivering = true;
       const pendingReports = obj.getPendingReports();
-      const nextPromise = pendingReports.then((arr) => {
-        let closure_0 = arr;
-        if (0 !== arr.length) {
-          const result = AnalyticsTrackingStore.submitEventsImmediately(arr.flatMap((screens) => {
+      const nextPromise = pendingReports.then((result) => {
+        if (0 !== result.length) {
+          obj = scienceBatches;
+          return obj.submitScienceEventGroups(result, (screens) => {
             let obj4;
+            let closure_0 = screens;
             obj = { type: constants.ANDROID_JANK_SESSION, properties: obj4 };
             obj4 = {};
-            let obj3 = screens(closure_2[10]);
+            const submitEventsImmediately = closure_3.submitEventsImmediately;
+            let obj3 = closure_0(closure_2[11]);
             let merged = Object.assign(obj3.getDeviceMetadata());
             ({ schemaVersion: obj2.schema_version, sessionId: obj2.jank_session_id, appVersionCode: obj2.captured_app_version_code, releaseChannel: obj2.captured_release_channel, sessionStartMs: obj2.session_start_ms, totalFrameCount: obj2.total_frame_count, jankFrameCount: obj2.jank_frame_count, totalFrameTimeMs: obj2.total_frame_time_ms, jankFrameTimeMs: obj2.jank_frame_time_ms, screensOverCap: obj2.screens_over_cap } = screens);
             const items = [obj];
@@ -87,16 +90,16 @@ class JankSessionManager extends AutomaticLifecycleManager {
               let obj4;
               obj = { type: constants.ANDROID_JANK_SCREEN, properties: obj4 };
               obj4 = {};
-              const obj3 = screens(closure_2_2[10]);
+              const obj3 = closure_2_0(closure_2_2[11]);
               const merged = Object.assign(obj3.getDeviceMetadata());
               ({ schemaVersion: obj2.schema_version, sessionId: obj2.jank_session_id, appVersionCode: obj2.captured_app_version_code, sessionStartMs: obj2.session_start_ms } = screens);
               ({ screen: obj2.screen, transitionFrameCount: obj2.transition_frame_count, transitionJankFrameCount: obj2.transition_jank_frame_count, transitionJankFrameTimeMs: obj2.transition_jank_frame_time_ms, transitionTotalFrameTimeMs: obj2.transition_total_frame_time_ms, transitionTimeoutCount: obj2.transition_timeout_count, steadyFrameCount: obj2.steady_frame_count, steadyJankFrameCount: obj2.steady_jank_frame_count, steadyJankFrameTimeMs: obj2.steady_jank_frame_time_ms, steadyTotalFrameTimeMs: obj2.steady_total_frame_time_ms } = item);
               return obj;
             }), 1);
-            return items;
-          }));
-          return result.then(() => {
-            obj.ackReports(arr.map((sessionId) => sessionId.sessionId));
+            return submitEventsImmediately(items, undefined, { requireSingleRequest: true });
+          }, (sessionId) => {
+            const items = [sessionId.sessionId];
+            return obj.ackReports(items);
           });
         }
       });

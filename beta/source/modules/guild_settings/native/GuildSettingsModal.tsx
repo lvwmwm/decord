@@ -1,20 +1,21 @@
-// Module ID: 20586
-// Function ID: 20587
+// Module ID: 20876
+// Function ID: 20877
 // Name: GuildSettingsModal
-// Dependencies: [32, 19, 5115, 9252, 1071, 21, 18446, 9251, 1266, 1113, 6885, 20587, 20598, 20607, 20608, 20627, 20646, 20651, 20664, 20678, 20690, 20703, 20718, 20720, 19841, 19850, 20728, 20732, 20733, 20764, 20765, 20766, 19852, 18447, 20767, 20768, 20788, 20809, 20813, 20816, 20819, 12525, 12539, 12546, 20820, 20825, 20826, 20851, 20873, 20939, 20940, 20954, 20991, 20994, 20995, 20998, 21006, 21007, 1634, 6719, 504, 7369, 2]
+// Dependencies: [32, 19, 5260, 9443, 1071, 21, 18874, 9442, 1267, 1114, 7048, 20877, 20889, 20898, 20899, 20918, 20937, 20942, 20955, 20969, 20984, 20997, 21012, 21014, 20168, 20180, 21022, 21026, 21027, 21058, 21059, 21060, 20182, 18875, 21061, 21062, 21086, 21107, 2771, 21111, 21149, 21152, 21155, 12988, 13001, 13007, 21156, 21164, 21165, 21190, 21212, 21278, 21279, 21293, 21330, 21333, 21334, 21337, 21345, 21346, 1637, 6882, 504, 7532, 2]
 // Exports: default
 
-// Module 20586 (GuildSettingsModal)
+// Module 20876 (GuildSettingsModal)
 import Fragment from "Fragment" /* 21 */;
-import intl46 from "intl" /* 1113 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import NavigatorHeader from "NavigatorHeader" /* 6885 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18446 */;
+import intl47 from "intl" /* 1114 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
+import _modDef2771 from "module_2771" /* 2771 */;
+import NavigatorHeader from "NavigatorHeader" /* 7048 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9442 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18874 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9443 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -42,7 +43,7 @@ export default function GuildSettingsModal() {
   const bottom = require("useSafeAreaInsets")().bottom;
   let tmp2 = require("react")(() => GuildSettingsStore.getGuildId());
   importDefault = tmp2;
-  let obj = bottom(stateFromStores[60]);
+  let obj = bottom(stateFromStores[62]);
   const items = [GuildStore];
   stateFromStores = obj.useStateFromStores(items, () => GuildStore.getGuild(closure_1));
   const items1 = [bottom, tmp2];
@@ -88,6 +89,7 @@ export default function GuildSettingsModal() {
     let intl43;
     let intl44;
     let intl45;
+    let intl46;
     let intl5;
     let intl6;
     let intl7;
@@ -105,7 +107,7 @@ export default function GuildSettingsModal() {
       const LANDING = metroImportDefault.LANDING;
       const obj4 = {
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_LANDING,
-        title: intl.string(intl46.t["154/bL"]),
+        title: intl.string(intl47.t["154/bL"]),
         headerLeft: obj5.getHeaderCloseButton(close),
         render() {
             obj = { guildId };
@@ -114,13 +116,13 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl = intl46.intl;
+      intl = intl47.intl;
       obj3[LANDING] = obj4;
       obj5 = NavigatorHeader;
       const OVERVIEW = metroImportDefault.OVERVIEW;
       const obj6 = {
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_OVERVIEW,
-        title: intl2.string(intl46.t["/dp6yY"]),
+        title: intl2.string(intl47.t["/dp6yY"]),
         render() {
             obj = {};
             const tmp = closure_2_1(stateFromStores[12]);
@@ -128,12 +130,12 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl2 = intl46.intl;
+      intl2 = intl47.intl;
       obj3[OVERVIEW] = obj6;
       const MODERATION = metroImportDefault.MODERATION;
       const obj7 = {
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_MODERATION,
-        title: intl3.string(intl46.t["5tbTdV"]),
+        title: intl3.string(intl47.t["5tbTdV"]),
         render() {
             obj = {};
             const tmp = closure_2_1(stateFromStores[13]);
@@ -141,11 +143,11 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl3 = intl46.intl;
+      intl3 = intl47.intl;
       obj3[MODERATION] = obj7;
       const GUILD_AUTOMOD = metroImportDefault.GUILD_AUTOMOD;
       const obj8 = {
-        title: intl4.string(intl46.t.uRelgx),
+        title: intl4.string(intl47.t.uRelgx),
         postponeRender: true,
         render() {
             obj = { guildId };
@@ -154,11 +156,11 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl4 = intl46.intl;
+      intl4 = intl47.intl;
       obj3[GUILD_AUTOMOD] = obj8;
       const GUILD_AUTOMOD_RULE = metroImportDefault.GUILD_AUTOMOD_RULE;
       const obj9 = {
-        title: intl5.string(intl46.t.uRelgx),
+        title: intl5.string(intl47.t.uRelgx),
         render(arg0) {
             obj = { guildId };
             const tmp = closure_2_1(stateFromStores[15]);
@@ -167,12 +169,12 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl5 = intl46.intl;
+      intl5 = intl47.intl;
       obj3[GUILD_AUTOMOD_RULE] = obj9;
       const AUDIT_LOG = metroImportDefault.AUDIT_LOG;
       const obj10 = {
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_AUDIT_LOG,
-        title: intl6.string(intl46.t.SPWLyT),
+        title: intl6.string(intl47.t.SPWLyT),
         postponeRender: true,
         render() {
             obj = { guildId };
@@ -181,11 +183,11 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl6 = intl46.intl;
+      intl6 = intl47.intl;
       obj3[AUDIT_LOG] = obj10;
       const AUDIT_LOG_FILTER = metroImportDefault.AUDIT_LOG_FILTER;
       const obj11 = {
-        title: intl7.string(intl46.t.pEasFX),
+        title: intl7.string(intl47.t.pEasFX),
         render(arg0) {
             obj = { guildId };
             const tmp = closure_2_1(stateFromStores[17]);
@@ -194,12 +196,12 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl7 = intl46.intl;
+      intl7 = intl47.intl;
       obj3[AUDIT_LOG_FILTER] = obj11;
       const INTEGRATIONS = metroImportDefault.INTEGRATIONS;
       const obj12 = {
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_INTEGRATION,
-        title: intl8.string(intl46.t.CIsNZw),
+        title: intl8.string(intl47.t.CIsNZw),
         render() {
             obj = {};
             const tmp = closure_2_1(stateFromStores[18]);
@@ -207,12 +209,12 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl8 = intl46.intl;
+      intl8 = intl47.intl;
       obj3[INTEGRATIONS] = obj12;
       const EMOJI = metroImportDefault.EMOJI;
       const obj13 = {
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_EMOJI,
-        title: intl9.string(intl46.t.sMOuuS),
+        title: intl9.string(intl47.t.sMOuuS),
         postponeRender: true,
         render() {
             obj = { guildId };
@@ -221,12 +223,12 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl9 = intl46.intl;
+      intl9 = intl47.intl;
       obj3[EMOJI] = obj13;
       const STICKERS = metroImportDefault.STICKERS;
       const obj14 = {
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_STICKERS,
-        title: intl10.string(intl46.t.R5nQkS),
+        title: intl10.string(intl47.t.R5nQkS),
         postponeRender: true,
         render() {
             obj = { guildId };
@@ -235,12 +237,12 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl10 = intl46.intl;
+      intl10 = intl47.intl;
       obj3[STICKERS] = obj14;
       const SOUNDBOARD = metroImportDefault.SOUNDBOARD;
       const obj15 = {
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_SOUNDBOARD,
-        title: intl11.string(intl46.t.OWQNYr),
+        title: intl11.string(intl47.t.OWQNYr),
         postponeRender: true,
         render() {
             obj = { guildId };
@@ -249,12 +251,12 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl11 = intl46.intl;
+      intl11 = intl47.intl;
       obj3[SOUNDBOARD] = obj15;
       const TAG = metroImportDefault.TAG;
       const obj16 = {
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_TAG,
-        title: intl12.string(intl46.t["2QmKZ2"]),
+        title: intl12.string(intl47.t["2QmKZ2"]),
         render() {
             obj = { guildId };
             const tmp = closure_2_1(stateFromStores[22]);
@@ -262,11 +264,11 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl12 = intl46.intl;
+      intl12 = intl47.intl;
       obj3[TAG] = obj16;
       const TAG_CUSTOMIZE = metroImportDefault.TAG_CUSTOMIZE;
       const obj17 = {
-        title: intl13.string(intl46.t.r4R7mm),
+        title: intl13.string(intl47.t.r4R7mm),
         render() {
             obj = { guildId };
             const tmp = closure_2_1(stateFromStores[23]);
@@ -274,12 +276,12 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl13 = intl46.intl;
+      intl13 = intl47.intl;
       obj3[TAG_CUSTOMIZE] = obj17;
       const WEBHOOKS = metroImportDefault.WEBHOOKS;
       const obj18 = {
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_WEBHOOKS,
-        title: intl14.string(intl46.t.jp25Id),
+        title: intl14.string(intl47.t.jp25Id),
         render() {
             obj = { guildId, webhookType: constants.INCOMING };
             const tmp = closure_2_1(stateFromStores[24]);
@@ -287,11 +289,11 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl14 = intl46.intl;
+      intl14 = intl47.intl;
       obj3[WEBHOOKS] = obj18;
       const EDIT_WEBHOOK = metroImportDefault.EDIT_WEBHOOK;
       const obj19 = {
-        title: intl15.string(intl46.t["6SE3L3"]),
+        title: intl15.string(intl47.t["6SE3L3"]),
         render(arg0) {
             obj = {};
             const tmp = closure_2_1(stateFromStores[25]);
@@ -300,12 +302,12 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl15 = intl46.intl;
+      intl15 = intl47.intl;
       obj3[EDIT_WEBHOOK] = obj19;
       const CHANNELS_FOLLOWED = metroImportDefault.CHANNELS_FOLLOWED;
       const obj20 = {
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_WEBHOOKS,
-        title: intl16.string(intl46.t.OrV60r),
+        title: intl16.string(intl47.t.OrV60r),
         render() {
             obj = { guildId, webhookType: constants.CHANNEL_FOLLOWER };
             const tmp = closure_2_1(stateFromStores[24]);
@@ -313,12 +315,12 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl16 = intl46.intl;
+      intl16 = intl47.intl;
       obj3[CHANNELS_FOLLOWED] = obj20;
       const INTEGRATION_SETTINGS = metroImportDefault.INTEGRATION_SETTINGS;
       const obj21 = {
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_INTEGRATION,
-        title: intl17.string(intl46.t.sE5hSZ),
+        title: intl17.string(intl47.t.sE5hSZ),
         render(arg0) {
             obj = {};
             const tmp = closure_2_1(stateFromStores[26]);
@@ -327,11 +329,11 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl17 = intl46.intl;
+      intl17 = intl47.intl;
       obj3[INTEGRATION_SETTINGS] = obj21;
       const INTEGRATION_PLATFORM = metroImportDefault.INTEGRATION_PLATFORM;
       const obj22 = {
-        title: intl18.string(intl46.t.CIsNZw),
+        title: intl18.string(intl47.t.CIsNZw),
         render(arg0) {
             obj = { closeGuildSettings };
             const tmp = closure_2_1(stateFromStores[27]);
@@ -340,11 +342,11 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl18 = intl46.intl;
+      intl18 = intl47.intl;
       obj3[INTEGRATION_PLATFORM] = obj22;
       const INTEGRATION_APPLICATION = metroImportDefault.INTEGRATION_APPLICATION;
       const obj23 = {
-        title: intl19.string(intl46.t.CIsNZw),
+        title: intl19.string(intl47.t.CIsNZw),
         render(arg0) {
             obj = {};
             const tmp = closure_2_1(stateFromStores[28]);
@@ -353,11 +355,11 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl19 = intl46.intl;
+      intl19 = intl47.intl;
       obj3[INTEGRATION_APPLICATION] = obj23;
       const INTEGRATION_BOT_PERMISSIONS = metroImportDefault.INTEGRATION_BOT_PERMISSIONS;
       const obj24 = {
-        title: intl20.string(intl46.t.xrmhRX),
+        title: intl20.string(intl47.t.xrmhRX),
         render(arg0) {
             obj = {};
             const tmp = closure_2_1(stateFromStores[29]);
@@ -366,11 +368,11 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl20 = intl46.intl;
+      intl20 = intl47.intl;
       obj3[INTEGRATION_BOT_PERMISSIONS] = obj24;
       const INTEGRATION_COMMAND_PERMISSIONS = metroImportDefault.INTEGRATION_COMMAND_PERMISSIONS;
       const obj25 = {
-        title: intl21.string(intl46.t["N+InBa"]),
+        title: intl21.string(intl47.t["N+InBa"]),
         render(arg0) {
             obj = {};
             const tmp = closure_2_1(stateFromStores[30]);
@@ -379,11 +381,11 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl21 = intl46.intl;
+      intl21 = intl47.intl;
       obj3[INTEGRATION_COMMAND_PERMISSIONS] = obj25;
       const LOBBIES_LINKED = metroImportDefault.LOBBIES_LINKED;
       const obj26 = {
-        title: intl22.string(intl46.t.tqtDXC),
+        title: intl22.string(intl47.t.tqtDXC),
         render() {
             obj = { guildId };
             const tmp = closure_2_1(stateFromStores[31]);
@@ -391,11 +393,11 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl22 = intl46.intl;
+      intl22 = intl47.intl;
       obj3[LOBBIES_LINKED] = obj26;
       const EDIT_LINKED_LOBBY = metroImportDefault.EDIT_LINKED_LOBBY;
       const obj27 = {
-        title: intl23.string(intl46.t.OJknhi),
+        title: intl23.string(intl47.t["W+b0pu"]),
         render(arg0) {
             obj = {};
             const tmp = closure_2_1(stateFromStores[32]);
@@ -404,12 +406,12 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl23 = intl46.intl;
+      intl23 = intl47.intl;
       obj3[EDIT_LINKED_LOBBY] = obj27;
       const CHANNELS = metroImportDefault.CHANNELS;
       const obj28 = {
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_CHANNELS,
-        title: intl24.string(intl46.t.OGiMXJ),
+        title: intl24.string(intl47.t.OGiMXJ),
         postponeRender: true,
         render() {
             obj = { guildId, onDone: closure_2_1(stateFromStores[6]).stopReordering };
@@ -418,12 +420,12 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl24 = intl46.intl;
+      intl24 = intl47.intl;
       obj3[CHANNELS] = obj28;
       const SECURITY = metroImportDefault.SECURITY;
       const obj29 = {
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_SECURITY,
-        title: intl25.string(intl46.t.Am9YHi),
+        title: intl25.string(intl47.t.Am9YHi),
         render() {
             obj = { guildId };
             const tmp = closure_2_1(stateFromStores[34]);
@@ -431,12 +433,12 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl25 = intl46.intl;
+      intl25 = intl47.intl;
       obj3[SECURITY] = obj29;
       const ROLES = metroImportDefault.ROLES;
       const obj30 = {
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_ROLES,
-        title: intl26.string(intl46.t["LPJmL/"]),
+        title: intl26.string(intl47.t["LPJmL/"]),
         render() {
             obj = { guildId };
             const tmp = closure_2_1(stateFromStores[35]);
@@ -444,11 +446,11 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl26 = intl46.intl;
+      intl26 = intl47.intl;
       obj3[ROLES] = obj30;
       const ROLE_EDIT_REFRESH = metroImportDefault.ROLE_EDIT_REFRESH;
       const obj31 = {
-        title: intl27.string(intl46.t["LPJmL/"]),
+        title: intl27.string(intl47.t["LPJmL/"]),
         render(arg0) {
             obj = { guildId };
             const tmp = closure_2_1(stateFromStores[36]);
@@ -457,11 +459,11 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl27 = intl46.intl;
+      intl27 = intl47.intl;
       obj3[ROLE_EDIT_REFRESH] = obj31;
       const VANITY_URL = metroImportDefault.VANITY_URL;
       const obj32 = {
-        title: intl28.string(intl46.t["5XZKy/"]),
+        title: intl28.string(intl47.t["5XZKy/"]),
         render() {
             obj = { guildId };
             const tmp = closure_2_1(stateFromStores[37]);
@@ -469,40 +471,25 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl28 = intl46.intl;
+      intl28 = intl47.intl;
       obj3[VANITY_URL] = obj32;
-      const INSTANT_INVITES = metroImportDefault.INSTANT_INVITES;
+      const LINKED_GAME_ORGANIZATION = metroImportDefault.LINKED_GAME_ORGANIZATION;
       const obj33 = {
-        impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_INVITES,
-        title: intl29.string(intl46.t.ngRFjZ),
-        postponeRender: true,
+        impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_LINKED_GAME_ORGANIZATION,
+        title: intl29.string(_modDef2771.SwOlOR),
         render() {
-            obj = { guildId };
-            const tmp = closure_2_1(stateFromStores[38]);
-            const merged = Object.assign(obj);
-            return closure_2_9(tmp, obj);
-          }
-      };
-      intl29 = intl46.intl;
-      obj3[INSTANT_INVITES] = obj33;
-      const GUILD_TEMPLATES = metroImportDefault.GUILD_TEMPLATES;
-      const obj34 = {
-        impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_TEMPLATE,
-        title: intl30.string(intl46.t.KUw7Ss),
-        postponeRender: true,
-        render() {
-            obj = { guildId };
+            obj = {};
             const tmp = closure_2_1(stateFromStores[39]);
             const merged = Object.assign(obj);
             return closure_2_9(tmp, obj);
           }
       };
-      intl30 = intl46.intl;
-      obj3[GUILD_TEMPLATES] = obj34;
-      const MEMBERS = metroImportDefault.MEMBERS;
-      const obj35 = {
-        impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_MEMBERS,
-        title: intl31.string(intl46.t["9Oq93m"]),
+      intl29 = intl47.intl;
+      obj3[LINKED_GAME_ORGANIZATION] = obj33;
+      const INSTANT_INVITES = metroImportDefault.INSTANT_INVITES;
+      const obj34 = {
+        impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_INVITES,
+        title: intl30.string(intl47.t.ngRFjZ),
         postponeRender: true,
         render() {
             obj = { guildId };
@@ -511,206 +498,234 @@ export default function GuildSettingsModal() {
             return closure_2_9(tmp, obj);
           }
       };
-      intl31 = intl46.intl;
-      obj3[MEMBERS] = obj35;
+      intl30 = intl47.intl;
+      obj3[INSTANT_INVITES] = obj34;
+      const GUILD_TEMPLATES = metroImportDefault.GUILD_TEMPLATES;
+      const obj35 = {
+        impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_TEMPLATE,
+        title: intl31.string(intl47.t.KUw7Ss),
+        postponeRender: true,
+        render() {
+            obj = { guildId };
+            const tmp = closure_2_1(stateFromStores[41]);
+            const merged = Object.assign(obj);
+            return closure_2_9(tmp, obj);
+          }
+      };
+      intl31 = intl47.intl;
+      obj3[GUILD_TEMPLATES] = obj35;
+      const MEMBERS = metroImportDefault.MEMBERS;
       const obj36 = {
+        impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_MEMBERS,
+        title: intl32.string(intl47.t["9Oq93m"]),
+        postponeRender: true,
+        render() {
+            obj = { guildId };
+            const tmp = closure_2_1(stateFromStores[42]);
+            const merged = Object.assign(obj);
+            return closure_2_9(tmp, obj);
+          }
+      };
+      intl32 = intl47.intl;
+      obj3[MEMBERS] = obj36;
+      const obj37 = {
         render(arg0) {
             obj = { guildId };
-            const GuildSettingsModalMemberEditScene = bottom(stateFromStores[41]).GuildSettingsModalMemberEditScene;
+            const GuildSettingsModalMemberEditScene = bottom(stateFromStores[43]).GuildSettingsModalMemberEditScene;
             const merged = Object.assign(arg0);
             const merged1 = Object.assign(obj);
             return closure_2_9(GuildSettingsModalMemberEditScene, obj);
           }
       };
-      obj3[metroImportDefault.MEMBER_EDIT] = obj36;
-      const obj37 = {
-        headerTitle() {
-            return null;
-          },
-        render(arg0) {
-            obj = { guildId };
-            const tmp = closure_2_1(stateFromStores[42]);
-            const merged = Object.assign(arg0);
-            const merged1 = Object.assign(obj);
-            return closure_2_9(tmp, obj);
-          }
-      };
-      obj3[metroImportDefault.MEMBER_KICK] = obj37;
+      obj3[metroImportDefault.MEMBER_EDIT] = obj37;
       const obj38 = {
         headerTitle() {
             return null;
           },
         render(arg0) {
             obj = { guildId };
-            const tmp = closure_2_1(stateFromStores[43]);
+            const tmp = closure_2_1(stateFromStores[44]);
             const merged = Object.assign(arg0);
             const merged1 = Object.assign(obj);
             return closure_2_9(tmp, obj);
           }
       };
-      obj3[metroImportDefault.MEMBER_BAN] = obj38;
-      const BANS = metroImportDefault.BANS;
+      obj3[metroImportDefault.MEMBER_KICK] = obj38;
       const obj39 = {
-        impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_BANS,
-        title: intl32.string(intl46.t.ZbeITS),
-        postponeRender: true,
-        render() {
-            obj = { guildId };
-            const tmp = closure_2_1(stateFromStores[44]);
-            const merged = Object.assign(obj);
-            return closure_2_9(tmp, obj);
-          }
-      };
-      intl32 = intl46.intl;
-      obj3[BANS] = obj39;
-      const COMMUNITY = metroImportDefault.COMMUNITY;
-      const obj40 = {
-        impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_COMMUNITY_OVERVIEW,
-        title: intl33.string(intl46.t.nRtNqn),
-        postponeRender: true,
+        headerTitle() {
+            return null;
+          },
         render(arg0) {
             obj = { guildId };
             const tmp = closure_2_1(stateFromStores[45]);
             const merged = Object.assign(arg0);
+            const merged1 = Object.assign(obj);
             return closure_2_9(tmp, obj);
           }
       };
-      intl33 = intl46.intl;
-      obj3[COMMUNITY] = obj40;
-      const COMMUNITY_INTRO = metroImportDefault.COMMUNITY_INTRO;
-      const obj41 = {
-        impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_COMMUNITY_WELCOME,
-        title: intl34.string(intl46.t.ElKTeb),
-        render(arg0) {
+      obj3[metroImportDefault.MEMBER_BAN] = obj39;
+      const BANS = metroImportDefault.BANS;
+      const obj40 = {
+        impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_BANS,
+        title: intl33.string(intl47.t.ZbeITS),
+        postponeRender: true,
+        render() {
             obj = { guildId };
             const tmp = closure_2_1(stateFromStores[46]);
+            const merged = Object.assign(obj);
+            return closure_2_9(tmp, obj);
+          }
+      };
+      intl33 = intl47.intl;
+      obj3[BANS] = obj40;
+      const COMMUNITY = metroImportDefault.COMMUNITY;
+      const obj41 = {
+        impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_COMMUNITY_OVERVIEW,
+        title: intl34.string(intl47.t.nRtNqn),
+        postponeRender: true,
+        render(arg0) {
+            obj = { guildId };
+            const tmp = closure_2_1(stateFromStores[47]);
+            const merged = Object.assign(arg0);
+            return closure_2_9(tmp, obj);
+          }
+      };
+      intl34 = intl47.intl;
+      obj3[COMMUNITY] = obj41;
+      const COMMUNITY_INTRO = metroImportDefault.COMMUNITY_INTRO;
+      const obj42 = {
+        impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_COMMUNITY_WELCOME,
+        title: intl35.string(intl47.t.ElKTeb),
+        render(arg0) {
+            obj = { guildId };
+            const tmp = closure_2_1(stateFromStores[48]);
             const merged = Object.assign(arg0);
             const merged1 = Object.assign(obj);
             return closure_2_9(tmp, obj);
           }
       };
-      intl34 = intl46.intl;
-      obj3[COMMUNITY_INTRO] = obj41;
+      intl35 = intl47.intl;
+      obj3[COMMUNITY_INTRO] = obj42;
       const ANALYTICS = metroImportDefault.ANALYTICS;
-      const obj42 = {
+      const obj43 = {
         impressionName: discord_common_AnalyticsUtils.ImpressionNames.GUILD_SETTINGS_ANALYTICS,
-        title: intl35.string(intl46.t["0wWfUG"]),
+        title: intl36.string(intl47.t["0wWfUG"]),
         postponeRender: true,
         render() {
             obj = { guildId };
-            const tmp = closure_2_1(stateFromStores[47]);
+            const tmp = closure_2_1(stateFromStores[49]);
             const merged = Object.assign(obj);
             return closure_2_9(tmp, obj);
           }
       };
-      intl35 = intl46.intl;
-      obj3[ANALYTICS] = obj42;
+      intl36 = intl47.intl;
+      obj3[ANALYTICS] = obj43;
       const ROLE_SUBSCRIPTIONS = metroImportDefault.ROLE_SUBSCRIPTIONS;
-      const obj43 = {
-        title: intl36.string(intl46.t["KzCF/6"]),
-        render() {
-            obj = { guildId };
-            return closure_2_9(closure_2_1(stateFromStores[48]), obj);
-          }
-      };
-      intl36 = intl46.intl;
-      obj3[ROLE_SUBSCRIPTIONS] = obj43;
-      const ROLE_SUBSCRIPTIONS_ENABLE_MONETIZATION = metroImportDefault.ROLE_SUBSCRIPTIONS_ENABLE_MONETIZATION;
       const obj44 = {
-        title: intl37.string(intl46.t["KzCF/6"]),
-        render() {
-            obj = { guildId };
-            return closure_2_9(closure_2_1(stateFromStores[49]), obj);
-          }
-      };
-      intl37 = intl46.intl;
-      obj3[ROLE_SUBSCRIPTIONS_ENABLE_MONETIZATION] = obj44;
-      const ROLE_SUBSCRIPTIONS_BASIC = metroImportDefault.ROLE_SUBSCRIPTIONS_BASIC;
-      const obj45 = {
-        title: intl38.string(intl46.t["/CfKoD"]),
+        title: intl37.string(intl47.t["KzCF/6"]),
         render() {
             obj = { guildId };
             return closure_2_9(closure_2_1(stateFromStores[50]), obj);
           }
       };
-      intl38 = intl46.intl;
-      obj3[ROLE_SUBSCRIPTIONS_BASIC] = obj45;
-      const ROLE_SUBSCRIPTIONS_TIERS = metroImportDefault.ROLE_SUBSCRIPTIONS_TIERS;
-      const obj46 = {
-        title: intl39.string(intl46.t.pXbGYc),
+      intl37 = intl47.intl;
+      obj3[ROLE_SUBSCRIPTIONS] = obj44;
+      const ROLE_SUBSCRIPTIONS_ENABLE_MONETIZATION = metroImportDefault.ROLE_SUBSCRIPTIONS_ENABLE_MONETIZATION;
+      const obj45 = {
+        title: intl38.string(intl47.t["KzCF/6"]),
         render() {
             obj = { guildId };
             return closure_2_9(closure_2_1(stateFromStores[51]), obj);
           }
       };
-      intl39 = intl46.intl;
-      obj3[ROLE_SUBSCRIPTIONS_TIERS] = obj46;
-      const ROLE_SUBSCRIPTIONS_TIER_EDIT = metroImportDefault.ROLE_SUBSCRIPTIONS_TIER_EDIT;
-      const obj47 = {
-        title: intl40.string(intl46.t["KzCF/6"]),
-        render(arg0) {
+      intl38 = intl47.intl;
+      obj3[ROLE_SUBSCRIPTIONS_ENABLE_MONETIZATION] = obj45;
+      const ROLE_SUBSCRIPTIONS_BASIC = metroImportDefault.ROLE_SUBSCRIPTIONS_BASIC;
+      const obj46 = {
+        title: intl39.string(intl47.t["/CfKoD"]),
+        render() {
             obj = { guildId };
-            const tmp = closure_2_1(stateFromStores[52]);
-            const merged = Object.assign(arg0);
-            return closure_2_9(tmp, obj);
+            return closure_2_9(closure_2_1(stateFromStores[52]), obj);
           }
       };
-      intl40 = intl46.intl;
-      obj3[ROLE_SUBSCRIPTIONS_TIER_EDIT] = obj47;
-      const ROLE_SUBSCRIPTIONS_PAYMENTS = metroImportDefault.ROLE_SUBSCRIPTIONS_PAYMENTS;
-      const obj48 = {
-        title: intl41.string(intl46.t.p2Rsdl),
+      intl39 = intl47.intl;
+      obj3[ROLE_SUBSCRIPTIONS_BASIC] = obj46;
+      const ROLE_SUBSCRIPTIONS_TIERS = metroImportDefault.ROLE_SUBSCRIPTIONS_TIERS;
+      const obj47 = {
+        title: intl40.string(intl47.t.pXbGYc),
         render() {
             obj = { guildId };
             return closure_2_9(closure_2_1(stateFromStores[53]), obj);
           }
       };
-      intl41 = intl46.intl;
-      obj3[ROLE_SUBSCRIPTIONS_PAYMENTS] = obj48;
-      const ROLE_SUBSCRIPTIONS_EMOJIS = metroImportDefault.ROLE_SUBSCRIPTIONS_EMOJIS;
-      const obj49 = {
-        title: intl42.string(intl46.t.C5Dbwn),
-        render() {
-            obj = { guildId };
-            return closure_2_9(closure_2_1(stateFromStores[54]), obj);
-          }
-      };
-      intl42 = intl46.intl;
-      obj3[ROLE_SUBSCRIPTIONS_EMOJIS] = obj49;
-      const ROLE_SUBSCRIPTIONS_TIER_TEMPLATE_SELECTION = metroImportDefault.ROLE_SUBSCRIPTIONS_TIER_TEMPLATE_SELECTION;
-      const obj50 = {
-        title: intl43.string(intl46.t["KzCF/6"]),
+      intl40 = intl47.intl;
+      obj3[ROLE_SUBSCRIPTIONS_TIERS] = obj47;
+      const ROLE_SUBSCRIPTIONS_TIER_EDIT = metroImportDefault.ROLE_SUBSCRIPTIONS_TIER_EDIT;
+      const obj48 = {
+        title: intl41.string(intl47.t["KzCF/6"]),
         render(arg0) {
             obj = { guildId };
-            const tmp = closure_2_1(stateFromStores[55]);
+            const tmp = closure_2_1(stateFromStores[54]);
             const merged = Object.assign(arg0);
             return closure_2_9(tmp, obj);
           }
       };
-      intl43 = intl46.intl;
-      obj3[ROLE_SUBSCRIPTIONS_TIER_TEMPLATE_SELECTION] = obj50;
-      const OFFICIAL_MESSAGES = metroImportDefault.OFFICIAL_MESSAGES;
-      const obj51 = {
-        title: intl44.string(intl46.t.xHEzFh),
+      intl41 = intl47.intl;
+      obj3[ROLE_SUBSCRIPTIONS_TIER_EDIT] = obj48;
+      const ROLE_SUBSCRIPTIONS_PAYMENTS = metroImportDefault.ROLE_SUBSCRIPTIONS_PAYMENTS;
+      const obj49 = {
+        title: intl42.string(intl47.t.p2Rsdl),
+        render() {
+            obj = { guildId };
+            return closure_2_9(closure_2_1(stateFromStores[55]), obj);
+          }
+      };
+      intl42 = intl47.intl;
+      obj3[ROLE_SUBSCRIPTIONS_PAYMENTS] = obj49;
+      const ROLE_SUBSCRIPTIONS_EMOJIS = metroImportDefault.ROLE_SUBSCRIPTIONS_EMOJIS;
+      const obj50 = {
+        title: intl43.string(intl47.t.C5Dbwn),
         render() {
             obj = { guildId };
             return closure_2_9(closure_2_1(stateFromStores[56]), obj);
           }
       };
-      intl44 = intl46.intl;
-      obj3[OFFICIAL_MESSAGES] = obj51;
-      const GUILD_SPACE = metroImportDefault.GUILD_SPACE;
+      intl43 = intl47.intl;
+      obj3[ROLE_SUBSCRIPTIONS_EMOJIS] = obj50;
+      const ROLE_SUBSCRIPTIONS_TIER_TEMPLATE_SELECTION = metroImportDefault.ROLE_SUBSCRIPTIONS_TIER_TEMPLATE_SELECTION;
+      const obj51 = {
+        title: intl44.string(intl47.t["KzCF/6"]),
+        render(arg0) {
+            obj = { guildId };
+            const tmp = closure_2_1(stateFromStores[57]);
+            const merged = Object.assign(arg0);
+            return closure_2_9(tmp, obj);
+          }
+      };
+      intl44 = intl47.intl;
+      obj3[ROLE_SUBSCRIPTIONS_TIER_TEMPLATE_SELECTION] = obj51;
+      const OFFICIAL_MESSAGES = metroImportDefault.OFFICIAL_MESSAGES;
       const obj52 = {
-        title: intl45.string(intl46.t.OBskVU),
+        title: intl45.string(intl47.t.xHEzFh),
+        render() {
+            obj = { guildId };
+            return closure_2_9(closure_2_1(stateFromStores[58]), obj);
+          }
+      };
+      intl45 = intl47.intl;
+      obj3[OFFICIAL_MESSAGES] = obj52;
+      const GUILD_SPACE = metroImportDefault.GUILD_SPACE;
+      const obj53 = {
+        title: intl46.string(intl47.t.OBskVU),
         render() {
             obj = {};
-            const tmp = closure_2_1(stateFromStores[57]);
+            const tmp = closure_2_1(stateFromStores[59]);
             const merged = Object.assign(obj);
             return closure_2_9(tmp, obj);
           }
       };
-      intl45 = intl46.intl;
-      obj3[GUILD_SPACE] = obj52;
+      intl46 = intl47.intl;
+      obj3[GUILD_SPACE] = obj53;
       tmp2 = obj3;
     }
     return tmp2;
@@ -729,7 +744,7 @@ export default function GuildSettingsModal() {
   if (null != memo) {
     let obj2 = { onWillFocus: tmp8, initialRouteName: LANDING, initialRouteState: tmp13, screens: memo };
     LANDING = undefined;
-    const Navigator = tmp3(tmp[61]).Navigator;
+    const Navigator = tmp3(tmp[63]).Navigator;
     const tmp10 = jsx;
     if (null == first) {
       LANDING = constants.LANDING;

@@ -1,12 +1,12 @@
-// Module ID: 7808
-// Function ID: 7809
+// Module ID: 7976
+// Function ID: 7977
 // Name: conjureChatTurns
-// Dependencies: [7809, 7810, 2]
-// Exports: findTurnSegment, hasOpenTurn, hasShownMessages, isCopyMarker, isOutsideTurn, isSegmentOfTurn, isStrandedSegment, replaceAt, resolveTurnIndex, stoppable, turnSettled
+// Dependencies: [7977, 7978, 2]
+// Exports: findTurnSegment, hasOpenTurn, hasShownMessages, isCopyMarker, isOutsideTurn, isSegmentOfTurn, isStrandedSegment, replaceAt, resolveTurnIndex, setupRequestId, stoppable, turnSettled
 
-// Module 7808 (conjureChatTurns)
-import conjureStepTimeline from "conjureStepTimeline" /* 7809 */;
-import conjureChatHistory from "conjureChatHistory" /* 7810 */;
+// Module 7976 (conjureChatTurns)
+import conjureStepTimeline from "conjureStepTimeline" /* 7977 */;
+import conjureChatHistory from "conjureChatHistory" /* 7978 */;
 import size from "module_2" /* 2 */;
 
 function findOpenTurn(messages) {
@@ -118,6 +118,16 @@ export function isStrandedSegment(arr, diff) {
     }
   }
   return false;
+}
+export function setupRequestId(turn_id) {
+  let id;
+  if (null == turn_id.turn_id) {
+    id = turn_id.id;
+  } else {
+    const _HermesInternal = HermesInternal;
+    id = "" + conjureChatHistory.TURN_ENTRY_PREFIX + turn_id.turn_id;
+  }
+  return id;
 }
 export function isSegmentOfTurn(value, turnId) {
   let tmp = value.turn_id === turnId;

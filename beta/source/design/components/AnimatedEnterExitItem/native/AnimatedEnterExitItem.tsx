@@ -1,12 +1,12 @@
-// Module ID: 8762
-// Function ID: 8763
+// Module ID: 8949
+// Function ID: 8950
 // Name: AnimatedEnterExitItem
-// Dependencies: [19, 21, 1659, 5304, 1712, 2]
+// Dependencies: [19, 21, 1662, 5429, 1715, 2]
 // Exports: default
 
-// Module 8762 (AnimatedEnterExitItem)
+// Module 8949 (AnimatedEnterExitItem)
 import react2 from "react" /* 19 */;
-import native from "native" /* 5304 */;
+import native from "native" /* 5429 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -64,12 +64,10 @@ function AnimatedRenderItem(arg0) {
       const result1 = sharedValue.set(1);
     }
   }, items);
-  const items1 = [closure_6, useReducedMotion, shouldAnimate, state, , , , , , ];
+  const YEETED = tmp(tmp2[3]).TransitionStates.YEETED;
+  const items1 = [closure_6, useReducedMotion, shouldAnimate, state, YEETED, exiting, sharedValue, , , ];
   const useAnimatedStyle = tmp(tmp2[2]).useAnimatedStyle;
   tmp(tmp2[2]);
-  items1[4] = tmp(tmp2[3]).TransitionStates;
-  items1[5] = exiting;
-  items1[6] = sharedValue;
   items1[7] = tmp(tmp2[4]).scheduleOnRN;
   items1[8] = cleanUp;
   items1[9] = entering;
@@ -97,7 +95,7 @@ function AnimatedRenderItem(arg0) {
         if (false !== value) {
           tmp4 = closure_2;
           tmp5 = closure_3;
-          if (closure_2 === closure_3.YEETED) {
+          if (closure_2 === closure_3) {
             if (null != closure_4) {
               tmp9 = closure_5;
               tmp6Result = tmp6(closure_5.get(), (arg0) => {
@@ -122,25 +120,21 @@ function AnimatedRenderItem(arg0) {
   }
   const items2 = [tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16];
   AnimatedEnterExitItemTsx1.__closure = items2;
-  AnimatedEnterExitItemTsx1.__workletHash = 3749359338106;
+  AnimatedEnterExitItemTsx1.__workletHash = 14571247100504;
   AnimatedEnterExitItemTsx1.__initData = tmp7;
   const animatedStyle = useAnimatedStyle(AnimatedEnterExitItemTsx1);
-  const items3 = [closure_7, state, , , , ];
-  const useAnimatedReaction = tmp(tmp2[2]).useAnimatedReaction;
-  tmp(tmp2[2]);
-  items3[2] = tmp(tmp2[3]).TransitionStates;
-  items3[3] = sharedValue;
-  items3[4] = null != exiting;
-  items3[5] = useReducedMotion;
+  const YEETED2 = tmp(tmp2[3]).TransitionStates.YEETED;
+  const items3 = [closure_7, state, YEETED2, sharedValue, null != exiting, useReducedMotion];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
   c4 = undefined;
   [tmp19, tmp20, tmp21, tmp22, tmp23, tmp24] = items3;
+  const tmpResult2 = tmp(tmp2[2]);
   class AnimatedEnterExitItemTsx2 {
     constructor() {
-      let tmp = c0 === _undefined.YEETED && 0 === _undefined2.get();
+      let tmp = c0 === c1 && 0 === _undefined.get();
       if (tmp) {
         let tmp4 = !c3;
         if (c3) {
@@ -153,9 +147,12 @@ function AnimatedRenderItem(arg0) {
   }
   const items4 = [tmp20, tmp21, tmp22, tmp23, tmp24];
   AnimatedEnterExitItemTsx2.__closure = items4;
-  AnimatedEnterExitItemTsx2.__workletHash = 11178617332498;
+  AnimatedEnterExitItemTsx2.__workletHash = 16979503193968;
   AnimatedEnterExitItemTsx2.__initData = tmp19;
-  const items5 = [closure_8, tmp(tmp2[4]).scheduleOnRN, cleanUp];
+  const items5 = [closure_8, , ];
+  const useAnimatedReaction = tmpResult2.useAnimatedReaction;
+  items5[1] = tmp(tmp2[4]).scheduleOnRN;
+  items5[2] = cleanUp;
   c0 = undefined;
   c1 = undefined;
   [tmp25, tmp26, tmp27] = items5;
@@ -173,7 +170,7 @@ function AnimatedRenderItem(arg0) {
   AnimatedEnterExitItemTsx3.__initData = tmp25;
   const animatedReaction = useAnimatedReaction(AnimatedEnterExitItemTsx2, AnimatedEnterExitItemTsx3);
   let obj = { children: renderItem(item, animatedStyle) };
-  return closure_4(constants, obj);
+  return closure_4(closure_3, obj);
 }
 function renderAnimatedItem(key, arg1, state, cleanUp) {
   const merged = Object.assign(arg1);
@@ -181,8 +178,8 @@ function renderAnimatedItem(key, arg1, state, cleanUp) {
 }
 ({ Fragment: c3, jsx: closure_4 } = Fragment);
 const createElement = react2.createElement;
-let closure_6 = { code: "(function AnimatedEnterExitItemTsx1(){let[useReducedMotion,shouldAnimate,state,TransitionStates,exiting,visible,scheduleOnRN,cleanUp,entering]=this.__closure;var _shouldAnimate;if(useReducedMotion)return{};if(((_shouldAnimate=shouldAnimate)===null||_shouldAnimate===void 0?void 0:_shouldAnimate.get())===false)return{};if(state===TransitionStates.YEETED&&exiting!=null){return exiting(visible.get(),function(finished){if(finished){scheduleOnRN(cleanUp);}});}if(entering!=null){return entering(visible.get());}return{};})" };
-let closure_7 = { code: "(function AnimatedEnterExitItemTsx2(){let[state,TransitionStates,visible,hasExiting,useReducedMotion]=this.__closure;return state===TransitionStates.YEETED&&visible.get()===0&&(!hasExiting||useReducedMotion);})" };
+let closure_6 = { code: "(function AnimatedEnterExitItemTsx1(){let[useReducedMotion,shouldAnimate,state,workletTransitionStatesYeeted,exiting,visible,scheduleOnRN,cleanUp,entering]=this.__closure;var _shouldAnimate;if(useReducedMotion)return{};if(((_shouldAnimate=shouldAnimate)===null||_shouldAnimate===void 0?void 0:_shouldAnimate.get())===false)return{};if(state===workletTransitionStatesYeeted&&exiting!=null){return exiting(visible.get(),function(finished){if(finished){scheduleOnRN(cleanUp);}});}if(entering!=null){return entering(visible.get());}return{};})" };
+let closure_7 = { code: "(function AnimatedEnterExitItemTsx2(){let[state,workletTransitionStatesYeeted2,visible,hasExiting,useReducedMotion]=this.__closure;return state===workletTransitionStatesYeeted2&&visible.get()===0&&(!hasExiting||useReducedMotion);})" };
 let closure_8 = { code: "(function AnimatedEnterExitItemTsx3(hasExited,previous){let[scheduleOnRN,cleanUp]=this.__closure;if(!hasExited||hasExited===previous)return;scheduleOnRN(cleanUp);})" };
 let result = size.fileFinishedImporting("design/components/AnimatedEnterExitItem/native/AnimatedEnterExitItem.tsx");
 

@@ -1,24 +1,24 @@
-// Module ID: 20985
-// Function ID: 20986
+// Module ID: 21324
+// Function ID: 21325
 // Name: GuildRoleSubscriptionTierDesignModal
-// Dependencies: [32, 19, 17, 17386, 1071, 21, 5244, 575, 5753, 17419, 20950, 20960, 17407, 7700, 20945, 6948, 1113, 20951, 20986, 20952, 2]
+// Dependencies: [32, 19, 17, 17812, 1071, 21, 5396, 575, 5914, 17845, 21289, 21299, 17833, 7865, 21284, 7111, 1114, 21290, 21325, 21291, 2]
 // Exports: GuildRoleSubscriptionTierDesignTab, default
 
-// Module 20985 (GuildRoleSubscriptionTierDesignModal)
+// Module 21324 (GuildRoleSubscriptionTierDesignModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1113 */;
-import useToken5 from "useToken" /* 5753 */;
-import RoleIconUtils from "RoleIconUtils" /* 7700 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17386 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17407 */;
-import GuildRoleSubscriptionMemberPreview from "GuildRoleSubscriptionMemberPreview" /* 17419 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 20952 */;
+import intl4 from "intl" /* 1114 */;
+import useToken5 from "useToken" /* 5914 */;
+import RoleIconUtils from "RoleIconUtils" /* 7865 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17812 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17833 */;
+import GuildRoleSubscriptionMemberPreview from "GuildRoleSubscriptionMemberPreview" /* 17845 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 21291 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -72,7 +72,7 @@ function Content() {
   let role;
   let tmp7;
   let tmp8;
-  const tmp3 = role(20950)();
+  const tmp3 = role(21289)();
   let obj = require("EditStateContextProvider");
   const editStateContext = obj.useEditStateContext();
   ({ editStateId, guildId } = editStateContext);
@@ -105,8 +105,8 @@ function Content() {
   items2 = [closure_9(MemberPreviews, { role }), , ];
   const obj7 = { children: items3 };
   const obj8 = { title: intl.string(require("intl").t.sEr1zr) };
-  const TableRowGroupTitle = tmp4(6948).TableRowGroupTitle;
-  intl = tmp4(1113).intl;
+  const TableRowGroupTitle = tmp4(7111).TableRowGroupTitle;
+  intl = tmp4(1114).intl;
   items3 = [closure_9(TableRowGroupTitle, obj8), ];
   const obj9 = {
     description: intl2.string(require("intl").t.Glqj9m),
@@ -115,18 +115,18 @@ function Content() {
     previewShape: require("FormImagePicker").PreviewShape.SQUIRCLE,
     previewResizeMode: "cover",
     setImage(icon) {
-      const obj = { icon: icon.uri, unicodeEmoji: "t" };
+      const obj = { icon: icon.uri, unicodeEmoji: "isArray" };
       return closure_0(obj);
     },
     disabled: roleSubscriptionSettingsDisabled
   };
-  const tmpResult = role(20951);
-  intl2 = tmp4(1113).intl;
+  const tmpResult = role(21290);
+  intl2 = tmp4(1114).intl;
   items3[1] = closure_9(tmpResult, obj9);
   items2[1] = closure_10(View, obj7);
-  const obj10 = { title: intl3.string(require("intl").t["W7hH+z"]), hasIcons: true, children: closure_9(role(20986), { color: tmp7, onChange: tmp8, disabled: roleSubscriptionSettingsDisabled }) };
-  const TableRowGroup = tmp4(6948).TableRowGroup;
-  intl3 = tmp4(1113).intl;
+  const obj10 = { title: intl3.string(require("intl").t["W7hH+z"]), hasIcons: true, children: closure_9(role(21325), { color: tmp7, onChange: tmp8, disabled: roleSubscriptionSettingsDisabled }) };
+  const TableRowGroup = tmp4(7111).TableRowGroup;
+  intl3 = tmp4(1114).intl;
   items2[2] = closure_9(TableRowGroup, obj10);
   return closure_10(View, obj6);
 }

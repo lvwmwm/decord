@@ -1,26 +1,26 @@
-// Module ID: 10962
-// Function ID: 10963
+// Module ID: 11397
+// Function ID: 11398
 // Name: ChannelRowPreview
-// Dependencies: [19, 17, 5186, 21, 6812, 10963, 10643, 10064, 5967, 10965, 9115, 9117, 5783, 10941, 10967, 5800, 10972, 10980, 6050, 5244, 575, 5753, 5068, 8416, 10060, 8698, 8420, 504, 2]
+// Dependencies: [19, 17, 5338, 21, 6975, 11398, 10836, 10257, 6128, 11400, 9306, 9308, 5944, 11376, 11402, 5961, 11407, 11415, 6212, 5396, 575, 5914, 5224, 8586, 10253, 8874, 8590, 504, 2]
 
-// Module 10962 (ChannelRowPreview)
+// Module 11397 (ChannelRowPreview)
 import react_native from "react-native" /* 17 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import createStyles from "createStyles" /* 5244 */;
-import useToken from "useToken" /* 5753 */;
-import LinkIcon2 from "LinkIcon" /* 5967 */;
-import ImageIcon2 from "ImageIcon" /* 6812 */;
-import RowGeneratorDefault from "RowGenerator" /* 8416 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8698 */;
-import PhoneCallIcon2 from "PhoneCallIcon" /* 9115 */;
-import PhoneHangUpIcon2 from "PhoneHangUpIcon" /* 9117 */;
-import AttachmentIcon2 from "AttachmentIcon" /* 10064 */;
-import MusicIcon2 from "MusicIcon" /* 10643 */;
-import VideoIcon2 from "VideoIcon" /* 10963 */;
-import StickerIcon2 from "StickerIcon" /* 10965 */;
-import MessagePreviewMarkup from "MessagePreviewMarkup" /* 10972 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import createStyles from "createStyles" /* 5396 */;
+import useToken from "useToken" /* 5914 */;
+import LinkIcon2 from "LinkIcon" /* 6128 */;
+import ImageIcon2 from "ImageIcon" /* 6975 */;
+import RowGeneratorDefault from "RowGenerator" /* 8586 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8874 */;
+import PhoneCallIcon2 from "PhoneCallIcon" /* 9306 */;
+import PhoneHangUpIcon2 from "PhoneHangUpIcon" /* 9308 */;
+import AttachmentIcon2 from "AttachmentIcon" /* 10257 */;
+import MusicIcon2 from "MusicIcon" /* 10836 */;
+import VideoIcon2 from "VideoIcon" /* 11398 */;
+import StickerIcon2 from "StickerIcon" /* 11400 */;
+import MessagePreviewMarkup from "MessagePreviewMarkup" /* 11407 */;
 import react_mod from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let _require, dependencyMap;
 let metroImportDefault;
 let metroRequire;
 let tmp2;
-const react_native2 = tmp2(8420);
+const react_native2 = tmp2(8590);
 function PreviewIcon(icon) {
   icon = icon.icon;
   const merged = Object.assign(icon, Object.assign({ icon: 0 }));
@@ -195,7 +195,7 @@ class NativeChannelRowPreview {
       gifAutoPlay = false;
     }
     ({ textColor, gradientStyles, gradientColors } = arg0);
-    const tmp = gifAutoPlay(6050)();
+    const tmp = gifAutoPlay(6212)();
     let obj = createStyles;
     let obj2 = { seeMoreLabelColor: gifAutoPlay(575).colors.TEXT_DEFAULT };
     dependencyMap = obj.createNativeStyleProperties(obj2)(tmp);
@@ -245,7 +245,7 @@ class NativeChannelRowPreview {
       gradientStyles,
       gradientColors
     };
-    return setting2(gifAutoPlay(10060), obj4);
+    return setting2(gifAutoPlay(10253), obj4);
   }
 }
 let react = react_mod;

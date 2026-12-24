@@ -1,10 +1,10 @@
 // Module ID: 2230
 // Function ID: 2231
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 2230 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/qualtrics", scales: [1], hash: "dcffd9c87ae7ab3ce679217e163666fb", name: "SentimentSurveyCard.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9kaXNjb3JkX2xhYnMvd2Vi", scales: [1], hash: "791943798c1a739e061cb63b796cf6f3", name: "vi.messages.791943798c1a739e061cb63b796cf6f3.compiled.messages", type: "jsona" });

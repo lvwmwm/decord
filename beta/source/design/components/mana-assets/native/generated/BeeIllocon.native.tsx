@@ -1,48 +1,51 @@
-// Module ID: 19403
-// Function ID: 19404
+// Module ID: 19724
+// Function ID: 19725
 // Name: BeeIllocon
-// Dependencies: [19, 21, 19404, 19405, 19406, 6957, 5958, 2]
-// Exports: BeeIllocon
+// Dependencies: [19, 21, 19725, 19726, 19727, 7120, 6119, 2]
 
-// Module 19403 (BeeIllocon)
+// Module 19724 (BeeIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import react_native from "react-native" /* 6957 */;
-import _modDef19404 from "module_19404" /* 19404 */;
-import _modDef19405 from "module_19405" /* 19405 */;
-import _modDef19406 from "module_19406" /* 19406 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import react_native from "react-native" /* 7120 */;
+import _modDef19725 from "module_19725" /* 19725 */;
+import _modDef19726 from "module_19726" /* 19726 */;
+import _modDef19727 from "module_19727" /* 19727 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class BeeIllocon {
+  constructor(size) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let resizeMode;
+    let num = size.size;
+    ({ accessible, accessibilityLabel, resizeMode } = size);
+    if (num === undefined) {
+      num = 64;
+    }
+    const items = [num];
+    const memo = react.useMemo(() => {
+      size = { width: num, height: num, intrinsicWidth: 64, intrinsicHeight: 64 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
+    FastImageDefault;
+    obj2 = num(7120);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19404 };
+let obj2 = { uri: _modDef19725 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19405 };
-({ uri: _modDef19405 });
-obj[3] = { uri: _modDef19406 };
-({ uri: _modDef19406 });
+obj[2] = { uri: _modDef19726 };
+({ uri: _modDef19726 });
+obj[3] = { uri: _modDef19727 };
+BeeIllocon.asset = { kind: "illocon", width: 64, height: 64 };
+({ uri: _modDef19727 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BeeIllocon.native.tsx");
 
-export function BeeIllocon(size) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let resizeMode;
-  let num = size.size;
-  ({ accessible, accessibilityLabel, resizeMode } = size);
-  if (num === undefined) {
-    num = 64;
-  }
-  const items = [num];
-  const memo = react.useMemo(() => {
-    size = { width: num, height: num, intrinsicWidth: 64, intrinsicHeight: 64 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
-  FastImageDefault;
-  obj2 = num(6957);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
-}
+export { BeeIllocon };

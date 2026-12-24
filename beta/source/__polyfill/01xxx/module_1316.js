@@ -4,4 +4,4 @@
 
 // Module 1316
 
-export default EvalError;
+export default Function.prototype.apply;

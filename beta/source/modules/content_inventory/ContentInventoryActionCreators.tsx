@@ -1,20 +1,20 @@
-// Module ID: 12634
-// Function ID: 12635
+// Module ID: 13097
+// Function ID: 13098
 // Name: ContentInventoryActionCreators
-// Dependencies: [5093, 5147, 5276, 1389, 12635, 1071, 572, 1258, 12636, 7694, 2]
+// Dependencies: [5248, 5300, 5765, 1392, 13098, 1071, 572, 1259, 13099, 7859, 2]
 // Exports: clearDeleteHistoryError, onGameProfileOpen, onTapContentInventoryEntryEmbed, toggleMemberListContentFeedHidden
 
-// Module 12634 (ContentInventoryActionCreators)
+// Module 13097 (ContentInventoryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import ContentInventoryPlatformActionCreatorsAll from "ContentInventoryPlatformActionCreators" /* 12636 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import UserStore from "UserStore" /* 1389 */;
-import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 12635 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import ContentInventoryPlatformActionCreatorsAll from "ContentInventoryPlatformActionCreators" /* 13099 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import UserStore from "UserStore" /* 1392 */;
+import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 13098 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

@@ -1,13 +1,13 @@
-// Module ID: 20610
-// Function ID: 20611
+// Module ID: 20901
+// Function ID: 20902
 // Name: SystemRulesUtils
 // Dependencies: [2]
 // Exports: isDefaultRuleId
 
-// Module 20610 (SystemRulesUtils)
+// Module 20901 (SystemRulesUtils)
 import size from "module_2" /* 2 */;
 
-const set = new Set(["1030554520465440818"]);
+const set = new Set(["1030554520465440818", "1582570202103681206"]);
 const result = size.fileFinishedImporting("modules/guild_automod/SystemRulesUtils.tsx");
 
 export function isDefaultRuleId(id) {

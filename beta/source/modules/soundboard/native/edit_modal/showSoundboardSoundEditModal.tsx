@@ -1,13 +1,13 @@
-// Module ID: 20707
-// Function ID: 20708
+// Module ID: 21001
+// Function ID: 21002
 // Name: showSoundboardSoundEditModal
-// Dependencies: [5671, 5809, 20708, 2125, 2]
+// Dependencies: [5832, 5971, 21002, 2128, 2]
 // Exports: default
 
-// Module 20707 (showSoundboardSoundEditModal)
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+// Module 21001 (showSoundboardSoundEditModal)
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/soundboard/native/edit_modal/showSoundboardSoundEditModal.tsx");
@@ -16,5 +16,5 @@ export default function showSoundboardSoundEditModal(merged) {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet();
   const obj2 = ModalActionCreatorsDefault;
-  obj2.pushLazy(asyncRequire(20708, dependencyMap.paths), merged, "SoundboardSoundEditModal");
+  obj2.pushLazy(asyncRequire(21002, dependencyMap.paths), merged, "SoundboardSoundEditModal");
 };

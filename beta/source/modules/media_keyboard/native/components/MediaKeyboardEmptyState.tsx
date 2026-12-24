@@ -1,29 +1,29 @@
-// Module ID: 11518
-// Function ID: 11519
+// Module ID: 11938
+// Function ID: 11939
 // Name: MediaKeyboardEmptyState
-// Dependencies: [19, 17, 6582, 21, 5244, 575, 6996, 1659, 5958, 5762, 5776, 10750, 1113, 11519, 11513, 11520, 2]
+// Dependencies: [19, 17, 6745, 21, 5396, 575, 7159, 1662, 6119, 5923, 5937, 10943, 1114, 11939, 11933, 11940, 2]
 // Exports: getMediaEmptyStateComponentOrNull
 
-// Module 11518 (MediaKeyboardEmptyState)
+// Module 11938 (MediaKeyboardEmptyState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl7 from "intl" /* 1113 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
-import BottomSheetModal from "BottomSheetModal" /* 6996 */;
-import SettingsIcon from "SettingsIcon" /* 10750 */;
-import CameraIcon from "CameraIcon" /* 11513 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11519 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11520 */;
+import intl7 from "intl" /* 1114 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6745 */;
+import BottomSheetModal from "BottomSheetModal" /* 7159 */;
+import SettingsIcon from "SettingsIcon" /* 10943 */;
+import CameraIcon from "CameraIcon" /* 11933 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11939 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11940 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1659 = _mod1659;
+const _modDef1662 = _mod1662;
 
 let hasOwnProperty;
 let metroRequire;
@@ -51,7 +51,7 @@ class MediaKeyboardEmptyState {
     const obj = BottomSheetModal;
     const bottomSheetInternal = obj.useBottomSheetInternal();
     ({ animatedContainerHeight, animatedPosition } = bottomSheetInternal);
-    const obj2 = _mod1659;
+    const obj2 = _mod1662;
     const sharedValue = obj2.useSharedValue(0);
     const items = [closure_8, animatedContainerHeight, animatedPosition, sharedValue, 240];
     let c0;
@@ -59,7 +59,7 @@ class MediaKeyboardEmptyState {
     let c2;
     let c3;
     [tmp6, tmp7, tmp8, tmp9, tmp10] = items;
-    const obj3 = _mod1659;
+    const obj3 = _mod1662;
     class MediaKeyboardEmptyStateTsx1 {
       constructor() {
         const value = _undefined.get();
@@ -84,7 +84,7 @@ class MediaKeyboardEmptyState {
     ({ container: arr3[0], stack: arr3[1] } = tmp);
     const animatedStyle = obj3.useAnimatedStyle(MediaKeyboardEmptyStateTsx1);
     const obj5 = { style: animatedStyle, children: hasOwnProperty(FastImageDefault, { source: imageSource }) };
-    const View = _modDef1659.View;
+    const View = _modDef1662.View;
     items3 = [hasOwnProperty(View, obj5), ];
     const obj6 = {
       style: tmp.stack,

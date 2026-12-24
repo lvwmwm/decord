@@ -1,28 +1,28 @@
-// Module ID: 13707
-// Function ID: 13708
+// Module ID: 14107
+// Function ID: 14108
 // Name: GuildDirectoryNicknameUpsellModal
-// Dependencies: [5, 32, 19, 17, 5115, 13697, 21, 5244, 6943, 575, 504, 7353, 7622, 5915, 6708, 5762, 1113, 6969, 1188, 5776, 13698, 13706, 6885, 7369, 6719, 2]
+// Dependencies: [5, 32, 19, 17, 5260, 14097, 21, 5396, 7106, 575, 504, 7516, 7785, 6076, 6871, 5923, 1114, 7132, 1189, 5937, 14098, 14106, 7048, 7532, 6882, 2]
 // Exports: default
 
-// Module 13707 (GuildDirectoryNicknameUpsellModal)
+// Module 14107 (GuildDirectoryNicknameUpsellModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import intl6 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import GuildIcon from "GuildIcon" /* 6708 */;
-import reactDefault from "react" /* 6719 */;
-import NavigatorHeader from "NavigatorHeader" /* 6885 */;
-import NavigatorConstants from "NavigatorConstants" /* 6943 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
-import Constants from "Constants" /* 13697 */;
+import intl6 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import GuildIcon from "GuildIcon" /* 6871 */;
+import reactDefault from "react" /* 6882 */;
+import NavigatorHeader from "NavigatorHeader" /* 7048 */;
+import NavigatorConstants from "NavigatorConstants" /* 7106 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7516 */;
+import Constants from "Constants" /* 14097 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildStore from "GuildStore" /* 5260 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -38,7 +38,7 @@ let obj4;
 let obj5;
 let tmp5;
 let unpackModuleId;
-const FreeFormInputGroupDefault = tmp5(6969);
+const FreeFormInputGroupDefault = tmp5(7132);
 function GuildDirectoryNicknameUpsell(arg0) {
   let Button;
   let _undefined;
@@ -74,7 +74,7 @@ function GuildDirectoryNicknameUpsell(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -122,7 +122,7 @@ function GuildDirectoryNicknameUpsell(arg0) {
               c3 = 0;
             }
             c5 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp25) {
           closure_2 = tmp25;
@@ -169,8 +169,8 @@ function GuildDirectoryNicknameUpsell(arg0) {
   }
   items3 = [tmp13(Text, obj7), ];
   const obj8 = { style: tmp.description, variant: "body-sm/medium", color: "text-default", children: intl2.string(intl6.t.b3L8yx) };
-  const Text2 = tmp2(5762).Text;
-  intl2 = tmp2(1113).intl;
+  const Text2 = tmp2(5923).Text;
+  intl2 = tmp2(1114).intl;
   items3[1] = closure_10(Text2, obj8);
   items2[1] = closure_11(closure_6, obj6);
   const obj10 = {
@@ -200,8 +200,8 @@ function GuildDirectoryNicknameUpsell(arg0) {
     }
   };
   const tmp5Result = FreeFormInputGroupDefault;
-  intl3 = tmp2(1113).intl;
-  intl4 = tmp2(1113).intl;
+  intl3 = tmp2(1114).intl;
+  intl4 = tmp2(1114).intl;
   ({ input: obj9.style, redesignTextInput: obj9.textStyle } = tmp);
   firstFieldErrorMessage = undefined;
   if (obj2 != null) {
@@ -218,8 +218,8 @@ function GuildDirectoryNicknameUpsell(arg0) {
       return obj(...arguments);
     }
   };
-  Button = tmp2(5776).Button;
-  intl5 = tmp2(1113).intl;
+  Button = tmp2(5937).Button;
+  intl5 = tmp2(1114).intl;
   items2[4] = closure_10(closure_6, obj12);
   return closure_11(tmp12, obj3);
 }

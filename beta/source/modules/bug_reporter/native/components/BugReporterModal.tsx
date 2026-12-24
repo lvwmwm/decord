@@ -1,31 +1,31 @@
-// Module ID: 11011
-// Function ID: 11012
+// Module ID: 11444
+// Function ID: 11445
 // Name: BugReporterModal
-// Dependencies: [5, 32, 19, 17, 1389, 11010, 21, 5244, 575, 671, 1088, 5809, 1506, 504, 1113, 6885, 6570, 6569, 5953, 11012, 559, 11013, 7919, 11023, 6949, 5958, 1416, 1381, 6583, 11024, 1648, 7456, 5761, 8103, 5762, 6859, 11036, 6866, 1188, 7920, 5776, 6970, 6948, 6857, 5671, 11051, 2125, 6946, 7455, 1364, 11052, 11004, 7369, 2]
+// Dependencies: [5, 32, 19, 17, 1392, 11443, 21, 5396, 575, 671, 1088, 5971, 1509, 504, 1114, 7048, 6733, 6732, 6114, 11445, 559, 11446, 8091, 11456, 7112, 6119, 1419, 1383, 6746, 11457, 1651, 7619, 5922, 8268, 5923, 7022, 11469, 7029, 1189, 8092, 5937, 7133, 7111, 7020, 5832, 11484, 2128, 7109, 7618, 1366, 11485, 11437, 7532, 2]
 // Exports: default
 
-// Module 11011 (BugReporterModal)
+// Module 11444 (BugReporterModal)
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import intl15 from "intl" /* 1113 */;
-import AvatarUtils from "AvatarUtils" /* 1416 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import UploadDefault from "Upload" /* 6569 */;
-import UploadPlatform from "UploadPlatform" /* 6570 */;
-import NavigatorHeader from "NavigatorHeader" /* 6885 */;
-import TableRadioRow2 from "TableRadioRow" /* 6949 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7919 */;
+import intl15 from "intl" /* 1114 */;
+import AvatarUtils from "AvatarUtils" /* 1419 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import UploadDefault from "Upload" /* 6732 */;
+import UploadPlatform from "UploadPlatform" /* 6733 */;
+import NavigatorHeader from "NavigatorHeader" /* 7048 */;
+import TableRadioRow2 from "TableRadioRow" /* 7112 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 8091 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1389 */;
-import BugReportStore from "BugReportStore" /* 11010 */;
+import UserStore from "UserStore" /* 1392 */;
+import BugReportStore from "BugReportStore" /* 11443 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import module_671 from "module_671" /* 671 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -93,7 +93,7 @@ class BugCreateScreen {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -216,7 +216,7 @@ class BugCreateScreen {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -261,7 +261,7 @@ class BugCreateScreen {
                 });
               }
               c3 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp16) {
             c3 = 3;
@@ -309,7 +309,7 @@ class BugCreateScreen {
     const first8 = tmp23[0];
     const setFeature = tmp23[1];
     let tmp25 = screenshotUri;
-    obj = screenshotUri(1506);
+    obj = screenshotUri(1509);
     navigation = obj.useNavigation();
     num.useRef(null);
     const ref = num.useRef(0);
@@ -385,7 +385,7 @@ class BugCreateScreen {
                 let obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
             } else {
               try {
@@ -424,7 +424,7 @@ class BugCreateScreen {
                             const obj2 = { value, done: true };
                             return obj2;
                           } else {
-                            return { value: "JSON", done: "+95" };
+                            return { value: "JSON", done: null };
                           }
                         } else {
                           try {
@@ -617,7 +617,7 @@ class BugCreateScreen {
                   clearTimeout(timeout);
                 }
                 priority = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               } catch (tmp65) {
                 closure_2 = tmp65;
                 if (0 === name) {
@@ -639,12 +639,12 @@ class BugCreateScreen {
           const HeaderActionButton = HeaderActionButton2.HeaderActionButton;
           const tmp = authStore;
           if (first5) {
-            const intl2 = tmp2(1113).intl;
-            stringResult = intl2.string(tmp2(1113).t["tUu8V+"]);
+            const intl2 = tmp2(1114).intl;
+            stringResult = intl2.string(tmp2(1114).t["tUu8V+"]);
           } else {
-            const intl = tmp2(1113).intl;
+            const intl = tmp2(1114).intl;
             const string = intl.string;
-            const t = tmp2(1113).t;
+            const t = tmp2(1114).t;
             if (first4) {
               stringResult = string(t.ZiWcJ0);
             } else {
@@ -679,7 +679,7 @@ class BugCreateScreen {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } else {
             try {
@@ -713,7 +713,7 @@ class BugCreateScreen {
                 closure_0 = value;
                 closure_1_18(closure_0);
                 c3 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp12) {
               c3 = 3;
@@ -747,7 +747,7 @@ class BugCreateScreen {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } else {
             let c2;
@@ -792,7 +792,7 @@ class BugCreateScreen {
                   c2 = 0;
                 }
                 c4 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp13) {
               if (0 === c2) {
@@ -824,24 +824,24 @@ class BugCreateScreen {
     let tmp38 = closure_11;
     let tmp40 = first4;
     let tmp39 = callback;
-    let obj3 = { bottomOffset: screenshotUri(7456).TEXT_AREA_HEIGHT, children: tmp38(Stack, obj4) };
-    const KeyboardAwareScrollView = screenshotUri(1648).KeyboardAwareScrollView;
+    let obj3 = { bottomOffset: screenshotUri(7619).TEXT_AREA_HEIGHT, children: tmp38(Stack, obj4) };
+    const KeyboardAwareScrollView = screenshotUri(1651).KeyboardAwareScrollView;
     obj4 = { spacing: 24, style: tmp.container, children: items6 };
     let tmp40Result = null;
-    Stack = screenshotUri(5761).Stack;
+    Stack = screenshotUri(5922).Stack;
     if (tmp35) {
-      let obj5 = { type: "critical", title: intl.string(tmp25(1113).t.cTVCIK), message: intl2.string(tmp25(1113).t.x18RUs), role: "status" };
-      const InlineNotice = tmp25(8103).InlineNotice;
-      intl = tmp25(1113).intl;
-      intl2 = tmp25(1113).intl;
+      let obj5 = { type: "critical", title: intl.string(tmp25(1114).t.cTVCIK), message: intl2.string(tmp25(1114).t.x18RUs), role: "status" };
+      const InlineNotice = tmp25(8268).InlineNotice;
+      intl = tmp25(1114).intl;
+      intl2 = tmp25(1114).intl;
       tmp40Result = tmp40(InlineNotice, obj5);
     }
     items6 = [tmp40Result, , , , , , , ];
     let obj6 = { spacing: 8, children: items7 };
-    const Stack2 = tmp25(5761).Stack;
-    let obj7 = { variant: "body-sm/semibold", color: "text-subtle", children: intl3.string(tmp25(1113).t.tM969v) };
-    let Text = tmp25(5762).Text;
-    intl3 = tmp25(1113).intl;
+    const Stack2 = tmp25(5922).Stack;
+    let obj7 = { variant: "body-sm/semibold", color: "text-subtle", children: intl3.string(tmp25(1114).t.tM969v) };
+    let Text = tmp25(5923).Text;
+    intl3 = tmp25(1114).intl;
     items7 = [tmp40(Text, obj7), ];
     let obj8 = { children: items8 };
     let obj9 = {
@@ -878,50 +878,50 @@ class BugCreateScreen {
         return closure_11(first2, obj2, uri.id);
       })
     };
-    const Card = tmp25(6859).Card;
+    const Card = tmp25(7022).Card;
     items8 = [tmp40(first3, obj9), ];
     let obj10 = {
-      text: intl4.string(tmp25(1113).t.HVxmOD),
+      text: intl4.string(tmp25(1114).t.HVxmOD),
       onPress: function handleAttachmentSelect() {
         return obj(...arguments);
       }
     };
-    const Button = tmp25(5776).Button;
-    intl4 = tmp25(1113).intl;
+    const Button = tmp25(5937).Button;
+    intl4 = tmp25(1114).intl;
     items8[1] = tmp40(Button, obj10);
     items7[1] = tmp38(Card, obj8);
     items6[1] = tmp38(Stack2, obj6);
-    let obj11 = { label: intl5.string(tmp25(1113).t.OZRgjw), placeholder: intl6.string(tmp25(1113).t["6mpW05"]), onChange: tmp4, clearable: true, autoCapitalize: "sentences" };
-    const TextInput = tmp25(6970).TextInput;
-    intl5 = tmp25(1113).intl;
-    intl6 = tmp25(1113).intl;
+    let obj11 = { label: intl5.string(tmp25(1114).t.OZRgjw), placeholder: intl6.string(tmp25(1114).t["6mpW05"]), onChange: tmp4, clearable: true, autoCapitalize: "sentences" };
+    const TextInput = tmp25(7133).TextInput;
+    intl5 = tmp25(1114).intl;
+    intl6 = tmp25(1114).intl;
     items6[2] = tmp40(TextInput, obj11);
     if (stateFromStores) {
-      let obj12 = { title: intl7.string(tmp25(1113).t["77VVd8"]), hasIcons: false, children: tmp40(TableRow, obj13) };
-      const TableRowGroup = tmp25(6948).TableRowGroup;
-      intl7 = tmp25(1113).intl;
+      let obj12 = { title: intl7.string(tmp25(1114).t["77VVd8"]), hasIcons: false, children: tmp40(TableRow, obj13) };
+      const TableRowGroup = tmp25(7111).TableRowGroup;
+      intl7 = tmp25(1114).intl;
       obj13 = {
         disabled: null == first7,
         onPress() {
             obj = ActionSheetActionCreatorsDefault;
             const obj2 = { features: null != first7 ? first7.features : [], feature: first8, setFeature };
-            return obj.openLazy(asyncRequire(11051, dependencyMap.paths), "BugReporterFeatureActionSheet", obj2);
+            return obj.openLazy(asyncRequire(11484, dependencyMap.paths), "BugReporterFeatureActionSheet", obj2);
           },
         label: name,
         arrow: true
       };
-      TableRow = tmp25(6857).TableRow;
+      TableRow = tmp25(7020).TableRow;
       if (null != first8) {
         name = first8.name;
       } else {
-        const intl8 = tmp25(1113).intl;
-        name = intl8.string(tmp25(1113).t["77VVd8"]);
+        const intl8 = tmp25(1114).intl;
+        name = intl8.string(tmp25(1114).t["77VVd8"]);
       }
       stateFromStores = tmp40(TableRowGroup, obj12);
     }
     items6[3] = stateFromStores;
     let obj14 = {
-      title: intl9.string(tmp25(1113).t.xMXLda),
+      title: intl9.string(tmp25(1114).t.xMXLda),
       defaultValue: num,
       onChange: tmp9,
       hasIcons: true,
@@ -944,27 +944,27 @@ class BugCreateScreen {
         return authStore(TableRadioRow, obj, value);
       })
     };
-    const TableRadioGroup = tmp25(6946).TableRadioGroup;
-    intl9 = tmp25(1113).intl;
+    const TableRadioGroup = tmp25(7109).TableRadioGroup;
+    intl9 = tmp25(1114).intl;
     if (num == null) {
       num = -1;
     }
-    const tmp25Result = tmp25(11013);
+    const tmp25Result = tmp25(11446);
     priorities = tmp25Result.getPriorities();
     items6[4] = tmp40(TableRadioGroup, obj14);
-    const obj15 = { label: intl10.string(tmp25(1113).t["1SplH2"]), placeholder: intl11.string(tmp25(1113).t.CQmAZd), onChange: tmp7, autoCorrect: true, autoCapitalize: "sentences" };
-    const TextArea = tmp25(7455).TextArea;
-    intl10 = tmp25(1113).intl;
-    intl11 = tmp25(1113).intl;
+    const obj15 = { label: intl10.string(tmp25(1114).t["1SplH2"]), placeholder: intl11.string(tmp25(1114).t.CQmAZd), onChange: tmp7, autoCorrect: true, autoCapitalize: "sentences" };
+    const TextArea = tmp25(7618).TextArea;
+    intl10 = tmp25(1114).intl;
+    intl11 = tmp25(1114).intl;
     items6[5] = tmp40(TextArea, obj15);
-    const obj16 = { label: intl12.string(tmp25(1113).t["7p5pqh"]), placeholder: intl13.string(tmp25(1113).t.HewMzo), onChange: tmp12, clearable: true };
-    const TextInput2 = tmp25(6970).TextInput;
-    intl12 = tmp25(1113).intl;
-    intl13 = tmp25(1113).intl;
+    const obj16 = { label: intl12.string(tmp25(1114).t["7p5pqh"]), placeholder: intl13.string(tmp25(1114).t.HewMzo), onChange: tmp12, clearable: true };
+    const TextInput2 = tmp25(7133).TextInput;
+    intl12 = tmp25(1114).intl;
+    intl13 = tmp25(1114).intl;
     items6[6] = tmp40(TextInput2, obj16);
     const obj17 = { style: tmp.offButton, children: tmp40(Button2, obj18) };
     obj18 = {
-      text: intl14.string(tmp25(1113).t["636e+U"]),
+      text: intl14.string(tmp25(1114).t["636e+U"]),
       size: "sm",
       variant: "secondary",
       onPress() {
@@ -983,8 +983,8 @@ class BugCreateScreen {
         open("BUG_REPORT_HAS_BEEN_TURNED_OFF_TEXT", obj3);
       }
     };
-    Button2 = tmp25(5776).Button;
-    intl14 = tmp25(1113).intl;
+    Button2 = tmp25(5937).Button;
+    intl14 = tmp25(1114).intl;
     items6[7] = tmp40(first2, obj17);
     const children = [tmp40(KeyboardAwareScrollView, obj3), ];
     let tmp40Result2 = null;
@@ -1048,6 +1048,6 @@ export default function BugReportModal(screenshotUri) {
     intl = intl15.intl;
     return obj2;
   }, items);
-  return closure_10(screenshotUri(7369).Navigator, { screens, initialRouteName: "BUG_REPORT_CREATE" });
+  return closure_10(screenshotUri(7532).Navigator, { screens, initialRouteName: "BUG_REPORT_CREATE" });
 };
 export { BugCreateScreen };

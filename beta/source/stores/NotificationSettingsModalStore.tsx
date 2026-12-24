@@ -1,18 +1,18 @@
-// Module ID: 20575
-// Function ID: 20576
+// Module ID: 20865
+// Function ID: 20866
 // Name: NotificationSettingsModalStore
-// Dependencies: [5097, 7613, 5174, 5622, 5115, 6100, 1071, 504, 7614, 572, 2]
+// Dependencies: [5251, 7776, 5327, 5764, 5260, 6263, 1071, 504, 7777, 572, 2]
 
-// Module 20575 (NotificationSettingsModalStore)
+// Module 20865 (NotificationSettingsModalStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import getFlattedChannelListDefault from "getFlattedChannelList" /* 7614 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7613 */;
-import GuildChannelStore from "GuildChannelStore" /* 5174 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
+import getFlattedChannelListDefault from "getFlattedChannelList" /* 7777 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7776 */;
+import GuildChannelStore from "GuildChannelStore" /* 5327 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5764 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

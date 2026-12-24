@@ -1,14 +1,14 @@
-// Module ID: 9904
-// Function ID: 9905
+// Module ID: 10095
+// Function ID: 10096
 // Name: IosAttributionMetrics
-// Dependencies: [1071, 5998, 6003, 1258, 2]
+// Dependencies: [1071, 6159, 6164, 1259, 2]
 // Exports: trackIosAttributionClick, trackIosAttributionImpression
 
-// Module 9904 (IosAttributionMetrics)
+// Module 10095 (IosAttributionMetrics)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
-import MetricEvents from "MetricEvents" /* 6003 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6159 */;
+import MetricEvents from "MetricEvents" /* 6164 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -30,7 +30,7 @@ export function trackIosAttributionImpression(NO_FRAMEWORK, c2, c0) {
   items[1] = "framework:" + str2;
   increment(obj);
   const obj2 = { impression_id: c0, attribution_framework: str, attribution_result: NO_FRAMEWORK };
-  const track = tmp(1258).track;
+  const track = tmp(1259).track;
   const IOS_ATTRIBUTION_VIEW_RESOLVED = AnalyticEvents.IOS_ATTRIBUTION_VIEW_RESOLVED;
   AnalyticsUtilsDefault;
   if (str == null) {
@@ -52,7 +52,7 @@ export function trackIosAttributionClick(ATTRIBUTED, framework, impression_id) {
   items[1] = "framework:" + str2;
   increment(obj);
   const obj2 = { impression_id, attribution_framework: str, attribution_result: ATTRIBUTED };
-  const track = tmp(1258).track;
+  const track = tmp(1259).track;
   const IOS_ATTRIBUTION_CLICK_RESOLVED = AnalyticEvents.IOS_ATTRIBUTION_CLICK_RESOLVED;
   AnalyticsUtilsDefault;
   if (str == null) {

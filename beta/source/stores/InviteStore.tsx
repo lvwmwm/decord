@@ -1,13 +1,13 @@
-// Module ID: 5860
-// Function ID: 5861
+// Module ID: 6022
+// Function ID: 6023
 // Name: InviteStore
-// Dependencies: [1071, 5861, 504, 572, 2]
+// Dependencies: [1071, 6023, 504, 572, 2]
 
-// Module 5860 (InviteStore)
+// Module 6022 (InviteStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5861 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 6023 */;
 import size from "module_2" /* 2 */;
 
 function updateInvite(code, fn) {

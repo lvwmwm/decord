@@ -1,15 +1,15 @@
-// Module ID: 5415
-// Function ID: 5416
+// Module ID: 5541
+// Function ID: 5542
 // Name: NavigationRouteUtils
-// Dependencies: [32, 19, 5416, 1507, 1271, 5417, 9832, 5811, 5827, 2]
+// Dependencies: [32, 19, 5542, 1510, 1273, 5543, 10023, 5973, 5989, 2]
 // Exports: coerceChannelSecondaryViewChatRoute, coerceICYMIRoute, coerceModalRoute, coerceSidebarRoute, getCurrentNavigationRouteName, getCurrentRouteParents, getICYMIRouteIfActive, getOpenModalKey, getSelectedChannelFromRoute, getSelectedGuildFromRoute, getTabsRouteIfActive, isGuildsOnTopOfTabs, navigateToChannel, navigateToContextMenuCommands, navigateToCreateThread, navigateToNewGroupDM, navigateToRootTab, popAllModals, popModalsAboveKey, popScreens, pushModal, resetToAuthRoute, routesBelowFirstRemoved, setHomeDrawerState, useCurrentNavigationRouteName, useIsModalOpen, useOpenModalKey
 
-// Module 5415 (NavigationRouteUtils)
-import v1 from "v1" /* 1271 */;
-import Link from "Link" /* 1507 */;
-import RootNavigationRef from "RootNavigationRef" /* 5416 */;
-import ChatInputUtils from "ChatInputUtils" /* 5827 */;
-import react_nativeDefault from "react-native" /* 9832 */;
+// Module 5541 (NavigationRouteUtils)
+import v1 from "v1" /* 1273 */;
+import Link from "Link" /* 1510 */;
+import RootNavigationRef from "RootNavigationRef" /* 5542 */;
+import ChatInputUtils from "ChatInputUtils" /* 5989 */;
+import react_nativeDefault from "react-native" /* 10023 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -20,7 +20,7 @@ let _require;
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const Types = tmp(5811);
+const Types = tmp(5973);
 function modalRoutesAboveMain(routes) {
   const items = [];
   const substr = routes.slice(1);
@@ -51,10 +51,10 @@ function coerceChannelRoute(currentRoute) {
     }
   }
 }
-function coerceTabsRoute(item10080) {
-  if (null != item10080) {
-    if ("tabs" === item10080.name) {
-      return item10080;
+function coerceTabsRoute(item10086) {
+  if (null != item10086) {
+    if ("tabs" === item10086.name) {
+      return item10086;
     }
   }
 }
@@ -211,6 +211,7 @@ function popModal(c3, onExited) {
 }
 
 export function navigateToChannel(channelId) {
+  let conjureListFromChannels;
   let guildId;
   let messageId;
   let obj3;
@@ -218,7 +219,7 @@ export function navigateToChannel(channelId) {
   let replaceChannelAndFixRoot;
   let subRouteId;
   let tmp2Result2;
-  ({ channelId, guildId, messageId, subRouteId, replaceChannelAndFixRoot } = channelId);
+  ({ channelId, guildId, messageId, subRouteId, conjureListFromChannels, replaceChannelAndFixRoot } = channelId);
   if (replaceChannelAndFixRoot === undefined) {
     replaceChannelAndFixRoot = false;
   }
@@ -237,14 +238,14 @@ export function navigateToChannel(channelId) {
       }
       const rootState = rootNavigationRef.getRootState();
       if (replaceChannelAndFixRoot) {
-        const tmp13 = coerceMainRoute(rootState.routes[0]);
-        if (null != tmp13) {
-          if (null != tmp13.state) {
+        const tmp17 = coerceMainRoute(rootState.routes[0]);
+        if (null != tmp17) {
+          if (null != tmp17.state) {
             let obj4;
-            const tmp49 = coerceChannelRoute(tmp13.state.routes[tmp13.state.index]);
-            if (null != tmp49) {
+            const tmp53 = coerceChannelRoute(tmp17.state.routes[tmp17.state.index]);
+            if (null != tmp53) {
               const obj2 = { params: obj3 };
-              const merged = Object.assign(tmp49);
+              const merged = Object.assign(tmp53);
               obj4 = obj2;
               obj3 = { channelId, guildId, messageId, subRouteId };
             } else {
@@ -257,69 +258,69 @@ export function navigateToChannel(channelId) {
               obj4 = { name: "channel", key: combined, params: obj5 };
               obj5 = { channelId, guildId, messageId, subRouteId };
             }
-            let tmp19 = null;
-            const routes = tmp13.state.routes;
-            for (const item10080 of routes) {
+            let tmp23 = null;
+            const routes = tmp17.state.routes;
+            for (const item10086 of routes) {
               let state;
-              let tmp23 = coerceTabsRoute(item10080);
-              tmp19 = tmp23;
-              if (null != tmp23) {
-                obj12.return();
+              let tmp27 = coerceTabsRoute(item10086);
+              tmp23 = tmp27;
+              if (null != tmp27) {
+                obj13.return();
                 break;
               }
-              if (tmp19 != null) {
-                state = tmp19.state;
+              if (tmp23 != null) {
+                state = tmp23.state;
               }
-              if (null != tmp19) {
+              if (null != tmp23) {
                 if (null != state) {
                   let obj6 = { routes: items };
                   let merged1 = Object.assign(state);
                   let items = [];
                   let arraySpreadResult = HermesBuiltin.arraySpread(items, state.routes, 0);
                   let obj7 = { state: obj6 };
-                  let merged2 = Object.assign(tmp19);
-                  let tmp58 = obj7;
+                  let merged2 = Object.assign(tmp23);
+                  let tmp62 = obj7;
                   if (0 !== obj6.index) {
                     obj6.index = 0;
                   }
-                  let tmp28 = coerceGuildsRoute(obj6.routes[0]);
-                  let tmp29 = null == tmp28;
-                  if (!tmp29) {
-                    let params = tmp28.params;
+                  let tmp32 = coerceGuildsRoute(obj6.routes[0]);
+                  let tmp33 = null == tmp32;
+                  if (!tmp33) {
+                    let params = tmp32.params;
                     let guildId1;
                     if (params != null) {
                       guildId1 = params.guildId;
                     }
-                    let tmp31 = guildId1 === guildId;
-                    if (tmp31) {
-                      let params2 = tmp28.params;
+                    let tmp35 = guildId1 === guildId;
+                    if (tmp35) {
+                      let params2 = tmp32.params;
                       let channelId1;
                       if (params2 != null) {
                         channelId1 = params2.channelId;
                       }
-                      tmp31 = channelId1 === channelId;
+                      tmp35 = channelId1 === channelId;
                     }
-                    tmp29 = tmp31;
+                    tmp33 = tmp35;
                   }
-                  if (!tmp29) {
+                  if (!tmp33) {
                     let obj8 = { params: obj9 };
                     let routes2 = obj6.routes;
-                    let merged3 = Object.assign(tmp28);
+                    let merged3 = Object.assign(tmp32);
                     let obj9 = { guildId, channelId, drawerOpen: false };
                     routes2[0] = obj8;
                   }
                   let obj10 = { state: obj11 };
-                  let merged4 = Object.assign(tmp13);
+                  let merged4 = Object.assign(tmp17);
                   let obj11 = { routes: items1, index: 1 };
-                  let merged5 = Object.assign(tmp13.state);
-                  let items1 = [tmp58, obj4];
+                  let merged5 = Object.assign(tmp17.state);
+                  let items1 = [tmp62, obj4];
                   let dispatch2 = rootNavigationRef.dispatch;
                   let CommonActions2 = Link.CommonActions;
-                  let obj13 = { routes: items2, index: 0 };
+                  let obj12 = { routes: items2, index: 0 };
                   let reset = CommonActions2.reset;
                   let merged6 = Object.assign(rootState);
                   let items2 = [obj10];
-                  let dispatch2Result = dispatch2(reset(obj13));
+                  let dispatch2Result = dispatch2(reset(obj12));
                   let flag5 = true;
                   return true;
                 }
@@ -336,7 +337,7 @@ export function navigateToChannel(channelId) {
             if (tmp6.params.subRouteId === subRouteId) {
               const dispatch = rootNavigationRef.dispatch;
               const obj14 = { source: tmp6.key };
-              const CommonActions = tmp2(1507).CommonActions;
+              const CommonActions = tmp2(1510).CommonActions;
               const obj15 = { channelId, guildId, messageId, subRouteId };
               const merged7 = Object.assign(CommonActions.setParams(obj15));
               dispatch(obj14);
@@ -344,9 +345,15 @@ export function navigateToChannel(channelId) {
             return true;
           }
         }
+        let tmp7 = conjureListFromChannels;
         const navigate = rootNavigationRef.navigate;
-        const _HermesInternal = HermesInternal;
         const obj16 = { channelId, guildId, messageId, subRouteId, screenKey: "channel-" + tmp2Result2.v4() };
+        if (conjureListFromChannels) {
+          tmp7 = { conjureListFromChannels };
+          const obj17 = { conjureListFromChannels };
+        }
+        const merged8 = Object.assign(tmp7);
+        const _HermesInternal = HermesInternal;
         tmp2Result2 = v1;
         navigate("channel", obj16);
       }
@@ -362,7 +369,7 @@ export function navigateToRootTab(drawerOpen) {
   let obj3;
   let screen;
   let tmp2Result4;
-  let obj = icymiScreen(5416);
+  let obj = icymiScreen(5542);
   const rootNavigationRef = obj.getRootNavigationRef();
   ({ screen, forceNavigate } = drawerOpen);
   if (null != rootNavigationRef) {
@@ -381,35 +388,37 @@ export function navigateToRootTab(drawerOpen) {
           if (forceNavigate) {
             let obj2 = { screen, params: obj3 };
             obj3 = { guildId, channelId, drawerOpen: drawerOpen.drawerOpen };
-            const tmp2Result = icymiScreen(5416);
+            const tmp2Result = icymiScreen(5542);
             const rootNavigationRef1 = tmp2Result.getRootNavigationRef();
             if (null != rootNavigationRef1) {
               if (rootNavigationRef1.isReady()) {
                 if (tmp4) {
                   const rootState = rootNavigationRef1.getRootState();
                   const obj4 = { name: "tabs", key: "tabs-" + tmp2Result4.v4(), params: obj2 };
-                  const wrapRouteForRootNavigator = icymiScreen(5417).wrapRouteForRootNavigator;
-                  icymiScreen(5417);
+                  const wrapRouteForRootNavigator = icymiScreen(5543).wrapRouteForRootNavigator;
+                  icymiScreen(5543);
                   const _HermesInternal = HermesInternal;
                   const items = [obj4];
                   const items1 = [];
-                  tmp2Result4 = icymiScreen(1271);
+                  tmp2Result4 = icymiScreen(1273);
                   const arraySpreadResult = HermesBuiltin.arraySpread(items1, wrapRouteForRootNavigator(items), 0);
                   HermesBuiltin.arraySpread(items1, modalRoutesAboveMain(rootState.routes), arraySpreadResult);
-                  const dispatch = rootNavigationRef1.dispatch;
-                  let CommonActions = tmp2(1507).CommonActions;
-                  const reset = CommonActions.reset;
+                  const dispatch2 = rootNavigationRef1.dispatch;
+                  const CommonActions2 = tmp2(1510).CommonActions;
+                  const reset = CommonActions2.reset;
                   const obj5 = { routes: items1, index: items1.length - 1 };
                   const merged = Object.assign(rootState);
-                  dispatch(reset(obj5));
+                  dispatch2(reset(obj5));
                 } else {
                   rootNavigationRef1.navigate("tabs", obj2, { pop: true });
                 }
               }
             }
           } else {
+            const dispatch = rootNavigationRef.dispatch;
+            let CommonActions = tmp2(1510).CommonActions;
             const obj6 = { guildId, channelId, drawerOpen: drawerOpen.drawerOpen };
-            rootNavigationRef.setParams(obj6);
+            dispatch(CommonActions.setParams(obj6));
           }
         } else if ("notifications" === screen) {
           if (forceNavigate) {
@@ -461,7 +470,7 @@ export function pushModal(trigger) {
   let tmp4 = null == rootNavigationRef || !rootNavigationRef.isReady();
   if (!tmp4) {
     if (runningTTIAutomationResult) {
-      runningTTIAutomationResult = trigger.trigger !== tmp(5811).ModalOpenTrigger.USER_INTERACTION;
+      runningTTIAutomationResult = trigger.trigger !== tmp(5973).ModalOpenTrigger.USER_INTERACTION;
     }
     tmp4 = runningTTIAutomationResult;
   }
@@ -1143,19 +1152,21 @@ export function setHomeDrawerState(drawerOpen) {
     if (rootNavigationRef != null) {
       currentRoute = rootNavigationRef.getCurrentRoute();
     }
-    let tmp2 = null != currentRoute;
-    if (tmp2) {
-      let tmp3;
+    let tmp4 = null != currentRoute;
+    if (tmp4) {
+      let tmp5;
       if (null != currentRoute) {
         if ("guilds" === currentRoute.name) {
-          tmp3 = currentRoute;
+          tmp5 = currentRoute;
         }
       }
-      tmp2 = null != tmp3;
+      tmp4 = null != tmp5;
     }
-    if (tmp2) {
+    if (tmp4) {
+      const dispatch = rootNavigationRef.dispatch;
+      const CommonActions = Link.CommonActions;
       const obj2 = { drawerOpen };
-      rootNavigationRef.setParams(obj2);
+      dispatch(CommonActions.setParams(obj2));
     }
   }
 }

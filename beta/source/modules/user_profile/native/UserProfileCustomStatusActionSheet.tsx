@@ -1,22 +1,22 @@
-// Module ID: 14835
-// Function ID: 14836
+// Module ID: 15226
+// Function ID: 15227
 // Name: UserProfileCustomStatusActionSheet
-// Dependencies: [19, 17, 1389, 7719, 21, 5244, 575, 504, 14836, 5857, 1113, 13643, 8902, 14824, 2]
+// Dependencies: [19, 17, 1392, 7884, 21, 5396, 575, 504, 15227, 6019, 1114, 14046, 9089, 15215, 2]
 // Exports: default
 
-// Module 14835 (UserProfileCustomStatusActionSheet)
+// Module 15226 (UserProfileCustomStatusActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import HeaderAvatarDefault from "HeaderAvatar" /* 8902 */;
-import UserProfileStackedActionSheetDefault from "UserProfileStackedActionSheet" /* 13643 */;
-import UserProfileCustomStatusBubbleDefault from "UserProfileCustomStatusBubble" /* 14824 */;
-import useCustomStatusActivityForUserDefault from "useCustomStatusActivityForUser" /* 14836 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6019 */;
+import HeaderAvatarDefault from "HeaderAvatar" /* 9089 */;
+import UserProfileStackedActionSheetDefault from "UserProfileStackedActionSheet" /* 14046 */;
+import UserProfileCustomStatusBubbleDefault from "UserProfileCustomStatusBubble" /* 15215 */;
+import useCustomStatusActivityForUserDefault from "useCustomStatusActivityForUser" /* 15227 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
-import Constants from "Constants" /* 7719 */;
+import UserStore from "UserStore" /* 1392 */;
+import Constants from "Constants" /* 7884 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let AVATAR_CONTAINER_SIZE;
@@ -64,12 +64,12 @@ export default function UserProfileCustomStatusActionSheet(user) {
   const tmp6 = useCustomStatusActivityForUserDefault(user.id);
   const obj2 = NicknameUtilsDefault;
   const name = obj2.useName(guildId, channelId, user);
-  const intl = user(1113).intl;
+  const intl = user(1114).intl;
   if (stateFromStores) {
-    stringResult = intl.string(tmp2(1113).t.AHoLf4);
+    stringResult = intl.string(tmp2(1114).t.AHoLf4);
   } else {
     const obj3 = { username: name };
-    stringResult = intl.formatToPlainString(tmp2(1113).t["pP5Aa+"], obj3);
+    stringResult = intl.formatToPlainString(tmp2(1114).t["pP5Aa+"], obj3);
   }
   const obj4 = { title: stringResult, children: closure_6(View, obj5) };
   obj5 = { style: tmp.statusPreviewContainer, children: items2 };

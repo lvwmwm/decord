@@ -1,26 +1,27 @@
-// Module ID: 6057
-// Function ID: 6058
+// Module ID: 6219
+// Function ID: 6220
 // Name: UserOfferStore
-// Dependencies: [6058, 6059, 8631, 6061, 1389, 8400, 2185, 1391, 1082, 15313, 12, 504, 1453, 15314, 2180, 15315, 572, 2]
+// Dependencies: [6220, 6221, 8807, 6223, 1392, 8568, 2188, 1394, 1082, 15653, 6225, 12, 504, 1456, 15654, 2183, 15655, 572, 2]
 
-// Module 6057 (UserOfferStore)
+// Module 6219 (UserOfferStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1082 */;
-import ApexExperiment from "ApexExperiment" /* 1453 */;
-import PremiumUtils from "PremiumUtils" /* 2180 */;
-import ClearFetchingOfferCacheExperimentDefault from "ClearFetchingOfferCacheExperiment" /* 15313 */;
-import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15314 */;
-import shouldIncludeGenericTrialOffers from "shouldIncludeGenericTrialOffers" /* 15315 */;
-import DiscountRecord from "DiscountRecord" /* 6058 */;
-import ReferralTrialStore from "ReferralTrialStore" /* 6059 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8631 */;
-import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6061 */;
-import UserStore from "UserStore" /* 1389 */;
-import EntitlementStore from "EntitlementStore" /* 8400 */;
-import SubscriptionStore from "SubscriptionStore" /* 2185 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+import ApexExperiment from "ApexExperiment" /* 1456 */;
+import PremiumUtils from "PremiumUtils" /* 2183 */;
+import OfferDateUtils from "OfferDateUtils" /* 6225 */;
+import ClearFetchingOfferCacheExperimentDefault from "ClearFetchingOfferCacheExperiment" /* 15653 */;
+import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15654 */;
+import shouldIncludeGenericTrialOffers from "shouldIncludeGenericTrialOffers" /* 15655 */;
+import DiscountRecord from "DiscountRecord" /* 6220 */;
+import ReferralTrialStore from "ReferralTrialStore" /* 6221 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8807 */;
+import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6223 */;
+import UserStore from "UserStore" /* 1392 */;
+import EntitlementStore from "EntitlementStore" /* 8568 */;
+import SubscriptionStore from "SubscriptionStore" /* 2188 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -77,6 +78,10 @@ function rehydrateDiscountOffer(discount) {
           date2 = new Date(discount.expiresAt);
         }
         obj2.expiresAt = date2;
+        const obj3 = OfferDateUtils;
+        obj2.acknowledgedAt = obj3.parseOptionalOfferDate(discount.acknowledgedAt);
+        const obj4 = OfferDateUtils;
+        obj2.offerExpiresAt = obj4.parseOptionalOfferDate(discount.offerExpiresAt);
         const self9 = this;
         const self10 = this;
         fromServer = new obj(obj2);
@@ -124,6 +129,8 @@ class UserOfferStore extends PersistedStore {
         userTrialOffers: fromEntries(entries1.map(function(item) {
             let date;
             let date1;
+            let obj3;
+            let obj4;
             let tmp;
             let tmp2;
             [tmp, tmp2] = item;
@@ -134,7 +141,7 @@ class UserOfferStore extends PersistedStore {
               if ("trial_id" in tmp2) {
                 fromServer = obj.createFromServer(tmp2);
               } else {
-                const obj2 = { expiresAt: date, redeemedAt: date1 };
+                const obj2 = { expiresAt: date, acknowledgedAt: obj3.parseOptionalOfferDate(tmp2.acknowledgedAt), offerExpiresAt: obj4.parseOptionalOfferDate(tmp2.offerExpiresAt), redeemedAt: date1 };
                 const merged = Object.assign(tmp2);
                 date = null;
                 if (null != tmp2.expiresAt) {
@@ -143,7 +150,9 @@ class UserOfferStore extends PersistedStore {
                   const self2 = this;
                   date = new Date(tmp2.expiresAt);
                 }
+                obj3 = require("OfferDateUtils");
                 date1 = null;
+                obj4 = require("OfferDateUtils");
                 if (null != tmp2.redeemedAt) {
                   const _Date2 = Date;
                   const self3 = this;
@@ -214,8 +223,8 @@ class UserOfferStore extends PersistedStore {
       return closure_19.userDiscountOffers[arg0];
     }
   }
-  getAnyOfUserTrialOfferId(arg0) {
-    const iter = arg0[Symbol.iterator]();
+  getAnyOfUserTrialOfferId(items) {
+    const iter = items[Symbol.iterator]();
     const nextResult = iter.next();
     while (iter !== undefined) {
       if (null != closure_19.userTrialOffers[nextResult]) {
@@ -249,8 +258,8 @@ class UserOfferStore extends PersistedStore {
     }
     return trialId;
   }
-  getGenericUserDiscountOfferId(arg0) {
-    let closure_0 = arg0;
+  getGenericUserDiscountOfferId(PREMIUM_MONTH_TIER_2) {
+    let closure_0 = PREMIUM_MONTH_TIER_2;
     const values = Object.values(closure_19.userDiscountOffers);
     const found = values.filter((isGeneric) => {
       let tmp = isGeneric.isGeneric && !isGeneric.hasExpired() && !isGeneric.isApplied();

@@ -1,13 +1,13 @@
-// Module ID: 9209
-// Function ID: 9210
+// Module ID: 9400
+// Function ID: 9401
 // Name: PinotDiscoverable
-// Dependencies: [9210, 3667, 1113, 2]
+// Dependencies: [9401, 3781, 1114, 2]
 // Exports: getPinotCloneChannelFlags, getPinotDiscoverableFlags
 
-// Module 9209 (PinotDiscoverable)
-import intl from "intl" /* 1113 */;
-import _modDef3667 from "module_3667" /* 3667 */;
-import PinotConstants from "PinotConstants" /* 9210 */;
+// Module 9400 (PinotDiscoverable)
+import intl from "intl" /* 1114 */;
+import _modDef3781 from "module_3781" /* 3781 */;
+import PinotConstants from "PinotConstants" /* 9401 */;
 import size from "module_2" /* 2 */;
 
 let ALL_CONTENT;
@@ -20,7 +20,7 @@ const PinotDiscoverableOption = { ALL_CONTENT: "all_content", SUMMARIES: "summar
 ({ SWP_CHANNEL_SUMMARIES_EXCLUDED, SWP_CHANNEL_MESSAGES_EXCLUDED } = PinotConstants.PinotChannelFlags);
 let closure_1 = tmp2;
 let closure_2 = { [PinotDiscoverableOption.ALL_CONTENT]: 0, [PinotDiscoverableOption.SUMMARIES]: SWP_CHANNEL_MESSAGES_EXCLUDED, [PinotDiscoverableOption.MESSAGES]: SWP_CHANNEL_SUMMARIES_EXCLUDED, [PinotDiscoverableOption.NONE]: tmp2 };
-const obj2 = { [ALL_CONTENT]: _modDef3667.QsbbMS, [SUMMARIES]: intl.t.q21fUr, [MESSAGES]: intl.t.OIgYlQ, [NONE]: intl.t.PoWNfe };
+const obj2 = { [ALL_CONTENT]: _modDef3781.QsbbMS, [SUMMARIES]: intl.t.q21fUr, [MESSAGES]: intl.t.OIgYlQ, [NONE]: intl.t.PoWNfe };
 ({ ALL_CONTENT, SUMMARIES, MESSAGES, NONE } = PinotDiscoverableOption);
 const result = size.fileFinishedImporting("modules/pinot/PinotDiscoverable.tsx");
 

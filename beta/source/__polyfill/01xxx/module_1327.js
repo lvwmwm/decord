@@ -4,4 +4,4 @@
 
 // Module 1327
 
-export default Math.round;
+export default Math.min;

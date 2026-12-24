@@ -1,19 +1,19 @@
-// Module ID: 8239
-// Function ID: 8240
+// Module ID: 8404
+// Function ID: 8405
 // Name: AppStoreAgeSignalAttestation
-// Dependencies: [5, 1389, 1071, 8240, 510, 8241, 1381, 8242, 5455, 2]
+// Dependencies: [5, 1392, 1071, 8405, 510, 8406, 1383, 8407, 5604, 2]
 // Exports: buildIOSClientDataPayload, getAgeSignalIntegrityToken, getAppStoreAgeSignalAssertion, getAppStoreConsentReinstatementProof, warmAgeSignalAttestation
 
-// Module 8239 (AppStoreAgeSignalAttestation)
+// Module 8404 (AppStoreAgeSignalAttestation)
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import TimeUtils from "TimeUtils" /* 5455 */;
-import AppStoreAgeSignalActionCreators from "AppStoreAgeSignalActionCreators" /* 8240 */;
-import react_nativeDefault from "react-native" /* 8241 */;
-import react_nativeDefault2 from "react-native" /* 8242 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import TimeUtils from "TimeUtils" /* 5604 */;
+import AppStoreAgeSignalActionCreators from "AppStoreAgeSignalActionCreators" /* 8405 */;
+import react_nativeDefault from "react-native" /* 8406 */;
+import react_nativeDefault2 from "react-native" /* 8407 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let c0, c4, c8;
@@ -51,11 +51,7 @@ function buildRequestHashPayload(arg0, platform) {
     str4 = "";
   }
   items[5] = str4;
-  let str5 = platform.googleSignificantChangeStatus;
-  if (str5 == null) {
-    str5 = "";
-  }
-  items[6] = str5;
+  items[6] = "";
   const tmp3 = null != platform.googleInstallId && "" !== platform.googleInstallId;
   if (tmp3) {
     items.push(platform.googleInstallId);
@@ -83,7 +79,7 @@ let obj = function _requestIOSChallenge() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -108,7 +104,7 @@ let obj = function _requestIOSChallenge() {
         } else if (1 === tmp3) {
           c3 = 0;
           c1 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } else if (arg0 === 1) {
           c1 = 3;
           throw value;
@@ -171,7 +167,7 @@ obj = function _registerAttestKey() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -234,7 +230,7 @@ obj = function _registerAttestKey() {
           return obj;
         }
         c4 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp19) {
         c4 = 3;
         throw tmp19;
@@ -293,7 +289,7 @@ obj = function _getAppAttestAssertion() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -339,13 +335,13 @@ obj = function _getAppAttestAssertion() {
               }
             }
             c8 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else if (1 === tmp4) {
           c6 = 0;
           closure_133_13(null);
           c8 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } else {
           if (2 === tmp4) {
             if (arg0 === 1) {
@@ -361,7 +357,7 @@ obj = function _getAppAttestAssertion() {
               if (null == _null) {
                 c6 = 0;
                 c8 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               } else {
                 keyId = closure_1;
                 nonce = _null.nonce;
@@ -390,7 +386,7 @@ obj = function _getAppAttestAssertion() {
               if (null == keyId) {
                 c6 = 0;
                 c8 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               } else {
                 c7 = 5;
                 c8 = 1;
@@ -427,7 +423,7 @@ obj = function _getAppAttestAssertion() {
             if (null == nonce) {
               c6 = 0;
               c8 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             } else {
               let tmp7 = currentUser;
               nonce = nonce.nonce;
@@ -454,36 +450,30 @@ obj = function _getAppAttestAssertion() {
   return obj(...arguments);
 };
 obj = function _getAppStoreAgeSignalAssertion() {
-  obj = _asyncToGenerator(async (arg0, arg1) => {
+  obj = _asyncToGenerator(async (arg0) => {
+    let c1;
     let c2;
-    let c3;
     let closure_0;
-    let closure_1 = arg1;
     await getAppAttestAssertion((arg0) => {
       const items = [arg0, closure_0.platform, , , , ];
       let str = "";
-      let str2 = "";
       if (null != closure_0.ageLower) {
         const _String = String;
-        str2 = String(tmp.ageLower);
+        str = String(tmp.ageLower);
       }
-      items[2] = str2;
-      let StringResult = str;
+      items[2] = str;
+      let str2 = "";
       if (null != closure_0.ageUpper) {
         const _String2 = String;
-        StringResult = String(tmp.ageUpper);
+        str2 = String(tmp.ageUpper);
       }
-      items[3] = StringResult;
-      let appleVerifiedMethod = tmp.appleVerifiedMethod;
-      if (appleVerifiedMethod == null) {
-        appleVerifiedMethod = str;
+      items[3] = str2;
+      let str3 = tmp.appleVerifiedMethod;
+      if (str3 == null) {
+        str3 = "";
       }
-      items[4] = appleVerifiedMethod;
-      if (null != closure_1) {
-        const _String3 = String;
-        str = String(tmp2);
-      }
-      items[5] = str;
+      items[4] = str3;
+      items[5] = "";
       return items.join("|");
     });
     return arg1;
@@ -503,7 +493,7 @@ obj = function _getAppStoreConsentReinstatementProof() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -554,7 +544,7 @@ obj = function _getAppStoreConsentReinstatementProof() {
             tmp = value;
             if (null == tmp) {
               c3 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             } else {
               const obj7 = { platform: "ios", attest_key_id: tmp.keyId, attest_assertion: tmp.assertion };
               c3 = 3;
@@ -597,7 +587,7 @@ obj = function _getAppStoreConsentReinstatementProof() {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp26) {
         c3 = 3;
@@ -655,7 +645,7 @@ obj = function _getAgeSignalChallenge() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c2;
@@ -682,13 +672,13 @@ obj = function _getAgeSignalChallenge() {
               return obj5;
             } else {
               c0 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           }
         } else if (1 === tmp3) {
           c2 = 0;
           c0 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } else if (arg0 === 1) {
           c0 = 3;
           throw value;
@@ -733,7 +723,7 @@ obj = function _getAgeSignalIntegrityToken() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -753,7 +743,7 @@ obj = function _getAgeSignalIntegrityToken() {
             return obj4;
           } else {
             c2 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else if (arg0 === 1) {
           c2 = 3;
@@ -783,31 +773,26 @@ let result = size.fileFinishedImporting("modules/age_assurance/native/AppStoreAg
 export const PLAY_INTEGRITY_CLOUD_PROJECT_NUMBER_PROD = 179099419678;
 export const PLAY_INTEGRITY_CLOUD_PROJECT_NUMBER_STAGE = 976935287357;
 export { buildRequestHashPayload };
-export function buildIOSClientDataPayload(arg0, platform, arg2) {
+export function buildIOSClientDataPayload(arg0, platform) {
   const items = [arg0, platform.platform, , , , ];
   let str = "";
-  let str2 = "";
   if (null != platform.ageLower) {
     const _String = String;
-    str2 = String(platform.ageLower);
+    str = String(platform.ageLower);
   }
-  items[2] = str2;
-  let StringResult = str;
+  items[2] = str;
+  let str2 = "";
   if (null != platform.ageUpper) {
     const _String2 = String;
-    StringResult = String(platform.ageUpper);
+    str2 = String(platform.ageUpper);
   }
-  items[3] = StringResult;
-  let appleVerifiedMethod = platform.appleVerifiedMethod;
-  if (appleVerifiedMethod == null) {
-    appleVerifiedMethod = str;
+  items[3] = str2;
+  let str3 = platform.appleVerifiedMethod;
+  if (str3 == null) {
+    str3 = "";
   }
-  items[4] = appleVerifiedMethod;
-  if (null != arg2) {
-    const _String3 = String;
-    str = String(arg2);
-  }
-  items[5] = str;
+  items[4] = str3;
+  items[5] = "";
   return items.join("|");
 }
 export { buildConsentReinstatementPayload };

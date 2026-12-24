@@ -1,14 +1,14 @@
-// Module ID: 12580
-// Function ID: 12581
+// Module ID: 13041
+// Function ID: 13042
 // Name: AutomatedUnderageAppealModalActionCreators
-// Dependencies: [5, 8046, 5897, 21, 12578, 572, 8070, 5898, 8040, 5809, 8082, 2125, 2]
+// Dependencies: [5, 8211, 6059, 21, 13039, 572, 8235, 6060, 8205, 5971, 8247, 2128, 2]
 
-// Module 12580 (AutomatedUnderageAppealModalActionCreators)
+// Module 13041 (AutomatedUnderageAppealModalActionCreators)
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import AgeVerificationConstants from "AgeVerificationConstants" /* 5897 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8046 */;
-import SafetyHubActionCreators from "SafetyHubActionCreators" /* 12578 */;
+import AgeVerificationConstants from "AgeVerificationConstants" /* 6059 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8211 */;
+import SafetyHubActionCreators from "SafetyHubActionCreators" /* 13039 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -35,7 +35,7 @@ let obj = {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -106,7 +106,7 @@ let obj = {
               }), obj8, closure_1_5);
             }
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp23) {
           c3 = 3;

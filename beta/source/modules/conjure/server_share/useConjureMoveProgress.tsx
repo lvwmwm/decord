@@ -1,18 +1,18 @@
-// Module ID: 19225
-// Function ID: 19226
+// Module ID: 19532
+// Function ID: 19533
 // Name: useConjureMoveProgress
-// Dependencies: [5, 32, 19, 5245, 5115, 1113, 4381, 19219, 10865, 2]
+// Dependencies: [5, 32, 19, 5397, 5260, 1114, 4497, 19530, 11323, 2]
 // Exports: default
 
-// Module 19225 (useConjureMoveProgress)
-import intl11 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureProgressSteps from "ConjureProgressSteps" /* 10865 */;
+// Module 19532 (useConjureMoveProgress)
+import intl11 from "intl" /* 1114 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ConjureProgressSteps from "ConjureProgressSteps" /* 11323 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import GuildStore from "GuildStore" /* 5260 */;
 import size from "module_2" /* 2 */;
 
 let c4, c8, closure_4, guild;
@@ -50,52 +50,52 @@ function moveCopy(name, name2, to) {
   let formatToPlainStringResult;
   let intl;
   let obj2;
-  const obj = { title: intl.formatToPlainString(_modDef4381.bdJUQg, obj2), subtitle: null, labels: null };
+  const obj = { title: intl.formatToPlainString(_modDef4497.bdJUQg, obj2), subtitle: null, labels: null };
   intl = intl11.intl;
   obj2 = { projectName: name };
   if (null != name2) {
     let formatToPlainStringResult1;
     let formatToPlainStringResult2;
     if (null != to) {
-      const intl5 = tmp(1113).intl;
+      const intl5 = tmp(1114).intl;
       const obj3 = { from: name2, to };
-      formatToPlainStringResult = intl5.formatToPlainString(tmp3(4381).YMqOtm, obj3);
+      formatToPlainStringResult = intl5.formatToPlainString(tmp3(4497).YMqOtm, obj3);
     }
     obj.subtitle = formatToPlainStringResult;
-    const intl6 = tmp(1113).intl;
-    const items = [intl6.string(_modDef4381.gYsog5), , ];
+    const intl6 = tmp(1114).intl;
+    const items = [intl6.string(_modDef4497.gYsog5), , ];
     if (null != name2) {
-      const intl8 = tmp(1113).intl;
+      const intl8 = tmp(1114).intl;
       const obj4 = { from: name2 };
-      formatToPlainStringResult1 = intl8.formatToPlainString(tmp3(4381)["68xwBV"], obj4);
+      formatToPlainStringResult1 = intl8.formatToPlainString(tmp3(4497)["68xwBV"], obj4);
     } else {
-      const intl7 = tmp(1113).intl;
-      formatToPlainStringResult1 = intl7.string(tmp3(4381).b17WhD);
+      const intl7 = tmp(1114).intl;
+      formatToPlainStringResult1 = intl7.string(tmp3(4497).b17WhD);
     }
     items[1] = formatToPlainStringResult1;
     if (null != to) {
-      const intl10 = tmp(1113).intl;
+      const intl10 = tmp(1114).intl;
       const obj5 = { to };
-      formatToPlainStringResult2 = intl10.formatToPlainString(tmp3(4381).GaxR37, obj5);
+      formatToPlainStringResult2 = intl10.formatToPlainString(tmp3(4497).GaxR37, obj5);
     } else {
-      const intl9 = tmp(1113).intl;
-      formatToPlainStringResult2 = intl9.string(tmp3(4381).HmKH0M);
+      const intl9 = tmp(1114).intl;
+      formatToPlainStringResult2 = intl9.string(tmp3(4497).HmKH0M);
     }
     items[2] = formatToPlainStringResult2;
     obj.labels = items;
     return obj;
   }
   if (null != name2) {
-    const intl4 = tmp(1113).intl;
+    const intl4 = tmp(1114).intl;
     const obj6 = { from: name2 };
-    formatToPlainStringResult = intl4.formatToPlainString(tmp3(4381).QJoTEL, obj6);
+    formatToPlainStringResult = intl4.formatToPlainString(tmp3(4497).QJoTEL, obj6);
   } else if (null != to) {
-    const intl3 = tmp(1113).intl;
+    const intl3 = tmp(1114).intl;
     const obj7 = { to };
-    formatToPlainStringResult = intl3.formatToPlainString(tmp3(4381).phqFMV, obj7);
+    formatToPlainStringResult = intl3.formatToPlainString(tmp3(4497).phqFMV, obj7);
   } else {
-    const intl2 = tmp(1113).intl;
-    formatToPlainStringResult = intl2.string(tmp3(4381)["+1Em5x"]);
+    const intl2 = tmp(1114).intl;
+    formatToPlainStringResult = intl2.string(tmp3(4497)["+1Em5x"]);
   }
 }
 let react = react_mod;
@@ -142,7 +142,7 @@ export default function useConjureMoveProgress(arg0, arg1, arg2) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -262,7 +262,7 @@ export default function useConjureMoveProgress(arg0, arg1, arg2) {
                         const obj2 = { value, done: true };
                         return obj2;
                       } else {
-                        return { value: "JSON", done: "+95" };
+                        return { value: "JSON", done: null };
                       }
                     } else {
                       let c3;
@@ -331,7 +331,7 @@ export default function useConjureMoveProgress(arg0, arg1, arg2) {
                           const obj2 = { value, done: true };
                           return obj2;
                         } else {
-                          return { value: "JSON", done: "+95" };
+                          return { value: "JSON", done: null };
                         }
                       } else {
                         try {
@@ -384,7 +384,7 @@ export default function useConjureMoveProgress(arg0, arg1, arg2) {
                               closure_1_8(2);
                             }
                             c2 = 3;
-                            return { value: "JSON", done: "+95" };
+                            return { value: "JSON", done: null };
                           }
                         } catch (tmp31) {
                           c2 = 3;

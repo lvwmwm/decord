@@ -1,15 +1,15 @@
-// Module ID: 14714
-// Function ID: 14715
+// Module ID: 15103
+// Function ID: 15104
 // Name: OngoingCallTimer
-// Dependencies: [19, 8035, 21, 504, 11, 14715, 2]
+// Dependencies: [19, 8200, 21, 504, 11, 15104, 2]
 // Exports: default
 
-// Module 14714 (OngoingCallTimer)
+// Module 15103 (OngoingCallTimer)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Fragment from "Fragment" /* 21 */;
-import TimerDefault from "Timer" /* 14715 */;
+import TimerDefault from "Timer" /* 15104 */;
 import react from "react" /* 19 */;
-import CallStore from "CallStore" /* 8035 */;
+import CallStore from "CallStore" /* 8200 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

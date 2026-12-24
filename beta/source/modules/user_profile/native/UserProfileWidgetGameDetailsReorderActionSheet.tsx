@@ -1,19 +1,19 @@
-// Module ID: 15014
-// Function ID: 15015
+// Module ID: 15401
+// Function ID: 15402
 // Name: UserProfileWidgetGameDetailsReorderActionSheet
-// Dependencies: [32, 19, 17, 502, 21, 15008, 15015, 15016, 15028, 1113, 1659, 15002, 15031, 15032, 15033, 575, 15034, 15035, 504, 14998, 7854, 15040, 2]
+// Dependencies: [32, 19, 17, 502, 21, 15395, 15402, 15403, 15415, 1114, 1662, 11027, 15418, 15419, 15420, 575, 15423, 15424, 504, 15389, 8025, 15429, 2]
 // Exports: default
 
-// Module 15014 (UserProfileWidgetGameDetailsReorderActionSheet)
+// Module 15401 (UserProfileWidgetGameDetailsReorderActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1113 */;
-import WidgetUtils from "WidgetUtils" /* 15002 */;
-import useGameCoverLayoutDefault from "useGameCoverLayout" /* 15008 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15016 */;
-import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 15028 */;
-import useReorderAutoScroll from "useReorderAutoScroll" /* 15031 */;
-import getSortableReorderIndices from "getSortableReorderIndices" /* 15034 */;
+import intl2 from "intl" /* 1114 */;
+import WidgetUtils from "WidgetUtils" /* 11027 */;
+import useGameCoverLayoutDefault from "useGameCoverLayout" /* 15395 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15403 */;
+import UserProfileWidgetDraggableCard from "UserProfileWidgetDraggableCard" /* 15415 */;
+import ReorderUtils from "ReorderUtils" /* 15418 */;
+import getSortableReorderIndices from "getSortableReorderIndices" /* 15423 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -24,7 +24,7 @@ const UserProfileWidgetDraggableCardDefault = UserProfileWidgetDraggableCard;
 let importDefault, map;
 
 let tmp;
-const UserProfileGameDetailsRowDefault = tmp(15015);
+const UserProfileGameDetailsRowDefault = tmp(15402);
 function getGameMovedAnnouncement(from, to) {
   const intl = intl2.intl;
   const obj = { from, to };
@@ -61,7 +61,7 @@ function CustomDragAndDropGameDetailsReorderActionSheet(widgetType) {
   const callback1 = memo.useCallback((index, clampResult) => {
     const setGameOrderInWidget = WidgetUtils.setGameOrderInWidget;
     WidgetUtils;
-    const obj = useReorderAutoScroll;
+    const obj = ReorderUtils;
     return setGameOrderInWidget(widgetType, obj.moveItem(gameIds, index, clampResult));
   }, items2);
   currentUserId(games[13]);

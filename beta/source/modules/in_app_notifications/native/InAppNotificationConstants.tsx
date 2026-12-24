@@ -1,11 +1,11 @@
-// Module ID: 10943
-// Function ID: 10944
+// Module ID: 11378
+// Function ID: 11379
 // Name: InAppNotificationConstants
-// Dependencies: [575, 1659, 2]
+// Dependencies: [575, 1662, 2]
 
-// Module 10943 (InAppNotificationConstants)
+// Module 11378 (InAppNotificationConstants)
 import nativeDefault from "native" /* 575 */;
-import _mod1659 from "module_1659" /* 1659 */;
+import _mod1662 from "module_1662" /* 1662 */;
 import size from "module_2" /* 2 */;
 
 let Easing;
@@ -13,7 +13,7 @@ const set = new Set([10, 25]);
 const PX_8 = nativeDefault.space.PX_8;
 const obj = { duration: 220, easing: Easing.bezier(0.16, 1, 0.3, 1) };
 const PX_16 = nativeDefault.space.PX_16;
-Easing = _mod1659.Easing;
+Easing = _mod1662.Easing;
 const result = size.fileFinishedImporting("modules/in_app_notifications/native/InAppNotificationConstants.tsx");
 
 export const REACTION_MILESTONE_COUNTS = set;

@@ -1,19 +1,19 @@
-// Module ID: 9576
-// Function ID: 9577
+// Module ID: 9767
+// Function ID: 9768
 // Name: SkeletonCard
-// Dependencies: [19, 21, 5244, 575, 9535, 1659, 5788, 2]
+// Dependencies: [19, 21, 5396, 575, 9726, 1662, 5949, 2]
 // Exports: default
 
-// Module 9576 (SkeletonCard)
+// Module 9767 (SkeletonCard)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5788 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import timing_timing from "timing/timing" /* 5949 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1659 = _mod1659;
+const _modDef1662 = _mod1662;
 let set;
 
 const jsx = Fragment.jsx;
@@ -32,30 +32,30 @@ export default function _default(width) {
   let tmp11;
   let COLLECTIBLES_SHOP_CARD_WIDTH = width.width;
   if (COLLECTIBLES_SHOP_CARD_WIDTH === undefined) {
-    COLLECTIBLES_SHOP_CARD_WIDTH = sharedValue(9535).COLLECTIBLES_SHOP_CARD_WIDTH;
+    COLLECTIBLES_SHOP_CARD_WIDTH = sharedValue(9726).COLLECTIBLES_SHOP_CARD_WIDTH;
   }
   let COLLECTIBLES_SHOP_CARD_HEIGHT = width.height;
   sharedValue = undefined;
   const style = width.style;
   const tmp3 = closure_5;
   if (COLLECTIBLES_SHOP_CARD_HEIGHT == null) {
-    COLLECTIBLES_SHOP_CARD_HEIGHT = sharedValue(9535).COLLECTIBLES_SHOP_CARD_HEIGHT;
+    COLLECTIBLES_SHOP_CARD_HEIGHT = sharedValue(9726).COLLECTIBLES_SHOP_CARD_HEIGHT;
   }
   const tmp3Result = tmp3(COLLECTIBLES_SHOP_CARD_WIDTH, COLLECTIBLES_SHOP_CARD_HEIGHT);
-  let obj = sharedValue(1659);
+  let obj = sharedValue(1662);
   sharedValue = obj.useSharedValue(0.3);
   const items = [sharedValue];
   const effect = react.useEffect(() => {
     set = sharedValue.set;
-    const withRepeat = _mod1659.withRepeat;
-    _mod1659;
+    const withRepeat = _mod1662.withRepeat;
+    _mod1662;
     const obj = timing_timing;
     const result = set(withRepeat(obj.withTiming(1, { duration: 650 }), -1, true));
   }, items);
   const items1 = [closure_6, sharedValue];
   let c0;
   [tmp10, tmp11] = items1;
-  const obj2 = sharedValue(1659);
+  const obj2 = sharedValue(1662);
   class SkeletonCardTsx1 {
     constructor() {
       const obj = { opacity: _undefined.get() };
@@ -68,5 +68,5 @@ export default function _default(width) {
   SkeletonCardTsx1.__initData = tmp10;
   const animatedStyle = obj2.useAnimatedStyle(SkeletonCardTsx1);
   const items3 = [tmp3Result.skeletonCard, style, animatedStyle];
-  return jsx(_modDef1659.View, { style: items3 });
+  return jsx(_modDef1662.View, { style: items3 });
 };

@@ -1,13 +1,13 @@
-// Module ID: 6604
-// Function ID: 6605
+// Module ID: 6767
+// Function ID: 6768
 // Name: IosImageTypesManager
-// Dependencies: [32, 3, 2127, 1445, 2]
+// Dependencies: [32, 3, 2130, 1448, 2]
 
-// Module 6604 (IosImageTypesManager)
+// Module 6767 (IosImageTypesManager)
 import LoggerDefault from "Logger" /* 3 */;
-import react_nativeDefault from "react-native" /* 1445 */;
+import react_nativeDefault from "react-native" /* 1448 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import LifecycleManager from "LifecycleManager" /* 2127 */;
+import LifecycleManager from "LifecycleManager" /* 2130 */;
 import size from "module_2" /* 2 */;
 
 let set, set2;

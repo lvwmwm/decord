@@ -1,12 +1,12 @@
-// Module ID: 8874
-// Function ID: 8875
+// Module ID: 9060
+// Function ID: 9061
 // Name: CollectiblesWishlistUtils
-// Dependencies: [2118, 1113, 8364, 2]
+// Dependencies: [2121, 1114, 8532, 2]
 // Exports: getProductNameAndTypeFromSku, isWishlistableCollectiblesProduct
 
-// Module 8874 (CollectiblesWishlistUtils)
-import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8364 */;
+// Module 9060 (CollectiblesWishlistUtils)
+import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8532 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/wishlists/CollectiblesWishlistUtils.tsx");
@@ -24,19 +24,19 @@ export function getProductNameAndTypeFromSku(sku) {
     }
   }
   if (CollectiblesItemType.CollectiblesItemType.AVATAR_DECORATION === type) {
-    const intl2 = tmp2(1113).intl;
+    const intl2 = tmp2(1114).intl;
     const obj2 = { product: name };
-    formatToPlainStringResult = intl2.formatToPlainString(tmp2(1113).t.lvBzLi, obj2);
+    formatToPlainStringResult = intl2.formatToPlainString(tmp2(1114).t.lvBzLi, obj2);
   } else if (CollectiblesItemType.CollectiblesItemType.PROFILE_EFFECT === type) {
-    const intl = tmp2(1113).intl;
+    const intl = tmp2(1114).intl;
     const obj = { product: name };
-    formatToPlainStringResult = intl.formatToPlainString(tmp2(1113).t.eR7moP, obj);
+    formatToPlainStringResult = intl.formatToPlainString(tmp2(1114).t.eR7moP, obj);
   } else {
     formatToPlainStringResult = name;
     if (CollectiblesItemType.CollectiblesItemType.NAMEPLATE === type) {
-      const intl3 = tmp2(1113).intl;
+      const intl3 = tmp2(1114).intl;
       const obj3 = { product: name };
-      formatToPlainStringResult = intl3.formatToPlainString(tmp2(1113).t.YFOwHj, obj3);
+      formatToPlainStringResult = intl3.formatToPlainString(tmp2(1114).t.YFOwHj, obj3);
     }
   }
   return formatToPlainStringResult;

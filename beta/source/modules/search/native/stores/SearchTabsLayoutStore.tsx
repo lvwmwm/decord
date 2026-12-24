@@ -1,21 +1,21 @@
-// Module ID: 13360
-// Function ID: 13361
+// Module ID: 12415
+// Function ID: 12416
 // Name: SearchTabsLayoutStore
-// Dependencies: [13333, 5093, 8310, 13361, 13362, 13363, 13344, 9111, 558, 13337, 13332, 13334, 504, 572, 2]
+// Dependencies: [12387, 5248, 8477, 12416, 12417, 12418, 12398, 9302, 558, 12391, 12386, 12388, 504, 572, 2]
 
-// Module 13360 (SearchTabsLayoutStore)
+// Module 12415 (SearchTabsLayoutStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SmartSearchUtils from "SmartSearchUtils" /* 13332 */;
-import SearchUtils from "SearchUtils" /* 13337 */;
-import SmartSearchResultsStore from "SmartSearchResultsStore" /* 13333 */;
-import ChannelStore_mod from "ChannelStore" /* 5093 */;
-import SearchMessageStore from "SearchMessageStore" /* 8310 */;
-import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 13361 */;
-import SearchMemberTabStore from "SearchMemberTabStore" /* 13362 */;
-import SearchPeopleTabStore from "SearchPeopleTabStore" /* 13363 */;
-import SearchQueryStore from "SearchQueryStore" /* 13344 */;
-import SearchConstants from "SearchConstants" /* 9111 */;
+import SmartSearchUtils from "SmartSearchUtils" /* 12386 */;
+import SearchUtils from "SearchUtils" /* 12391 */;
+import SmartSearchResultsStore from "SmartSearchResultsStore" /* 12387 */;
+import ChannelStore_mod from "ChannelStore" /* 5248 */;
+import SearchMessageStore_mod from "SearchMessageStore" /* 8477 */;
+import SearchGuildChannelTabStore from "SearchGuildChannelTabStore" /* 12416 */;
+import SearchMemberTabStore from "SearchMemberTabStore" /* 12417 */;
+import SearchPeopleTabStore from "SearchPeopleTabStore" /* 12418 */;
+import SearchQueryStore from "SearchQueryStore" /* 12398 */;
+import SearchConstants from "SearchConstants" /* 9302 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -31,14 +31,15 @@ function handleSearchQuery(searchContext) {
   let value = map.get(searchContextId);
   const obj2 = map;
   if (value == null) {
-    value = { searchContext, wasInitialSearchQuery: true, candidateTabs: visibleTabs, visibleTabs, visibleTabCounts: null };
-    const obj3 = { searchContext, wasInitialSearchQuery: true, candidateTabs: visibleTabs, visibleTabs, visibleTabCounts: null };
+    value = { searchContext, wasInitialSearchQuery: true, candidateTabs: visibleTabs, visibleTabs, visibleTabCounts: null, contextualProperties: null };
+    const obj3 = { searchContext, wasInitialSearchQuery: true, candidateTabs: visibleTabs, visibleTabs, visibleTabCounts: null, contextualProperties: null };
   }
   const result = obj2.set(searchContextId, value);
   return computeLayoutForState(value);
 }
 function computeLayoutForState(value) {
   let closure_4;
+  let closure_5;
   let closure_8;
   let reduced;
   let tmp11;
@@ -55,7 +56,7 @@ function computeLayoutForState(value) {
     dependencyMap = isInitialSearchQueryResult;
     let closure_3 = obj.isTextInputValueEmpty(searchContext);
     ChannelStore = obj.hasUserAddedTags(searchContext);
-    let closure_5 = obj.isTagsEmpty(searchContext);
+    SearchMessageStore = obj.isTagsEmpty(searchContext);
     const searchResultsQuery = obj.getSearchResultsQuery(searchContext);
     const queryString = obj.getQueryString(searchContext);
     if (isInitialSearchQueryResult) {
@@ -117,7 +118,7 @@ function computeLayoutForState(value) {
         const tmp11 = searchResultsQuery;
         const tmp8 = require;
         if (null != totalCount2) {
-          const tmp8Result = tmp8(13332);
+          const tmp8Result = tmp8(12386);
           sum = totalCount2 + tmp8Result.getSmartSearchCitationsCount(tmp10, tmp11, totalCount2 > 0);
         }
         acc[item] = sum;
@@ -129,6 +130,7 @@ function computeLayoutForState(value) {
       return acc;
     }, {});
     let flag2 = true;
+    let contextualProperties1 = null;
     visibleTabCounts = null;
     visibleTabs = found;
     if (!isInitialSearchQueryResult) {
@@ -142,6 +144,7 @@ function computeLayoutForState(value) {
           return wasInitialSearchQuery;
         });
         flag2 = false;
+        contextualProperties1 = null;
         visibleTabCounts = null;
       } else if (found.every((item) => null != reduced[item])) {
         const found1 = found.filter((item) => {
@@ -154,7 +157,7 @@ function computeLayoutForState(value) {
               if (tmp8) {
                 const tmp4Result = SmartSearchUtils;
                 const smartSearchStatus = tmp4Result.getSmartSearchStatus(smartSearchQuery);
-                tmp8 = smartSearchStatus === tmp4(13334).SmartSearchStatus.LOADING;
+                tmp8 = smartSearchStatus === tmp4(12388).SmartSearchStatus.LOADING;
               }
               flag = tmp8;
             }
@@ -163,51 +166,57 @@ function computeLayoutForState(value) {
           }
           return flag;
         });
+        const tmp15 = 0 === reduced[constants.MESSAGES] && found1.includes(constants.MESSAGES);
+        if (tmp15) {
+          reduced[constants.MESSAGES] = null;
+        }
+        const getContextualProperties = SearchMessageStore.getContextualProperties;
+        const tmp6Result4 = require("SearchUtils");
+        contextualProperties1 = getContextualProperties(tmp6Result4.getSearchTabFetchId(searchContext, tmp14.MESSAGES, searchResultsQuery));
         flag2 = false;
         visibleTabCounts = reduced;
         visibleTabs = found1;
-        const tmp13 = 0 === reduced[constants.MESSAGES] && found1.includes(constants.MESSAGES);
-        if (tmp13) {
-          reduced[constants.MESSAGES] = null;
-          flag2 = false;
-          visibleTabCounts = reduced;
-          visibleTabs = found1;
-        }
       } else {
         ({ visibleTabs, visibleTabCounts } = value);
-        flag2 = tmp11;
+        flag2 = tmp12;
+        contextualProperties1 = tmp11;
       }
     }
-    const tmp6Result3 = require("shallowEqual");
-    const result = tmp6Result3.areArraysShallowEqual(value.candidateTabs, found);
-    let tmp15 = !result;
-    const tmp6Result4 = require("shallowEqual");
-    const result1 = tmp6Result4.areArraysShallowEqual(value.visibleTabs, visibleTabs);
+    value.contextualProperties = contextualProperties1;
+    const contextualProperties = value.contextualProperties;
+    const tmp6Result5 = require("shallowEqual");
+    const result = tmp6Result5.areArraysShallowEqual(value.candidateTabs, found);
+    let tmp18 = !result;
+    const tmp6Result6 = require("shallowEqual");
+    const result1 = tmp6Result6.areArraysShallowEqual(value.visibleTabs, visibleTabs);
     const visibleTabCounts2 = value.visibleTabCounts;
-    let tmp18 = visibleTabCounts2 === visibleTabCounts;
-    const tmp17 = !result1;
-    if (!tmp18) {
-      tmp18 = null != visibleTabCounts2 && null != visibleTabCounts && searchContext(558)(visibleTabCounts2, visibleTabCounts);
-      const tmp19 = null != visibleTabCounts2 && null != visibleTabCounts && searchContext(558)(visibleTabCounts2, visibleTabCounts);
+    let tmp21 = visibleTabCounts2 === visibleTabCounts;
+    const tmp20 = !result1;
+    if (!tmp21) {
+      tmp21 = null != visibleTabCounts2 && null != visibleTabCounts && searchContext(558)(visibleTabCounts2, visibleTabCounts);
+      const tmp22 = null != visibleTabCounts2 && null != visibleTabCounts && searchContext(558)(visibleTabCounts2, visibleTabCounts);
     }
-    const tmp21 = !tmp18;
+    const tmp24 = !tmp21;
     if (!result) {
       value.candidateTabs = found;
     }
     if (!result1) {
       value.visibleTabs = visibleTabs;
     }
-    if (!tmp18) {
+    if (!tmp21) {
       value.visibleTabCounts = visibleTabCounts;
     }
     value.wasInitialSearchQuery = flag2;
     if (result) {
-      tmp15 = tmp17;
+      tmp18 = tmp20;
     }
-    if (!tmp15) {
-      tmp15 = tmp21;
+    if (!tmp18) {
+      tmp18 = tmp24;
     }
-    return tmp15;
+    if (!tmp18) {
+      tmp18 = contextualProperties !== contextualProperties1;
+    }
+    return tmp18;
   }
 }
 function computeLayoutForAll() {
@@ -223,6 +232,7 @@ function computeLayoutForAll() {
   return flag;
 }
 let ChannelStore = ChannelStore_mod;
+let SearchMessageStore = SearchMessageStore_mod;
 ({ SearchTabs: c10, SEARCH_TYPE_TO_SEARCH_INITIAL_TABS: unpackModuleId, SEARCH_TYPE_TO_SEARCH_RESULT_TABS: closure_12 } = SearchConstants);
 const map = new Map();
 const Store = get_initializedDefault.Store;
@@ -236,8 +246,8 @@ class SearchTabsLayoutStore extends Store {
     const obj = SearchUtils;
     let value = map.get(obj.getSearchContextId(searchContext));
     if (value == null) {
-      value = { searchContext, wasInitialSearchQuery: true, candidateTabs: visibleTabs, visibleTabs, visibleTabCounts: null };
-      const obj2 = { searchContext, wasInitialSearchQuery: true, candidateTabs: visibleTabs, visibleTabs, visibleTabCounts: null };
+      value = { searchContext, wasInitialSearchQuery: true, candidateTabs: visibleTabs, visibleTabs, visibleTabCounts: null, contextualProperties: null };
+      const obj2 = { searchContext, wasInitialSearchQuery: true, candidateTabs: visibleTabs, visibleTabs, visibleTabCounts: null, contextualProperties: null };
     }
     return value.candidateTabs;
   }
@@ -245,17 +255,30 @@ class SearchTabsLayoutStore extends Store {
     const obj = SearchUtils;
     let value = map.get(obj.getSearchContextId(searchContext));
     if (value == null) {
-      value = { searchContext, wasInitialSearchQuery: true, candidateTabs: visibleTabs, visibleTabs, visibleTabCounts: null };
-      const obj2 = { searchContext, wasInitialSearchQuery: true, candidateTabs: visibleTabs, visibleTabs, visibleTabCounts: null };
+      value = { searchContext, wasInitialSearchQuery: true, candidateTabs: visibleTabs, visibleTabs, visibleTabCounts: null, contextualProperties: null };
+      const obj2 = { searchContext, wasInitialSearchQuery: true, candidateTabs: visibleTabs, visibleTabs, visibleTabCounts: null, contextualProperties: null };
     }
     return value.visibleTabs;
+  }
+  getContextualProperties(searchContext) {
+    const get = map.get;
+    const obj = SearchUtils;
+    const value = get(obj.getSearchContextId(searchContext));
+    let contextualProperties;
+    if (value != null) {
+      contextualProperties = value.contextualProperties;
+    }
+    if (contextualProperties == null) {
+      contextualProperties = null;
+    }
+    return contextualProperties;
   }
   getVisibleTabCounts(searchContext) {
     const obj = SearchUtils;
     let value = map.get(obj.getSearchContextId(searchContext));
     if (value == null) {
-      value = { searchContext, wasInitialSearchQuery: true, candidateTabs: visibleTabs, visibleTabs, visibleTabCounts: null };
-      const obj2 = { searchContext, wasInitialSearchQuery: true, candidateTabs: visibleTabs, visibleTabs, visibleTabCounts: null };
+      value = { searchContext, wasInitialSearchQuery: true, candidateTabs: visibleTabs, visibleTabs, visibleTabCounts: null, contextualProperties: null };
+      const obj2 = { searchContext, wasInitialSearchQuery: true, candidateTabs: visibleTabs, visibleTabs, visibleTabCounts: null, contextualProperties: null };
     }
     return value.visibleTabCounts;
   }

@@ -1,13 +1,13 @@
-// Module ID: 16592
-// Function ID: 16593
+// Module ID: 17019
+// Function ID: 17020
 // Name: CollectiblesRecommendationActionCreators
-// Dependencies: [5, 1071, 572, 1287, 5915, 8405, 2]
+// Dependencies: [5, 1071, 572, 1289, 6076, 8573, 2]
 // Exports: maybeFetchCollectiblesRecommendations
 
-// Module 16592 (CollectiblesRecommendationActionCreators)
+// Module 17019 (CollectiblesRecommendationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ let obj = function _maybeFetchCollectiblesRecommendations() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -90,7 +90,7 @@ let obj = function _maybeFetchCollectiblesRecommendations() {
             c3 = 0;
           }
           c5 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp28) {
         closure_2 = tmp28;

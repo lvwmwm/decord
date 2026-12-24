@@ -1,13 +1,13 @@
-// Module ID: 9530
-// Function ID: 9531
+// Module ID: 9721
+// Function ID: 9722
 // Name: useGameAnnouncements
-// Dependencies: [19, 9410, 504, 9531, 2]
+// Dependencies: [19, 9601, 504, 9722, 2]
 // Exports: default
 
-// Module 9530 (useGameAnnouncements)
+// Module 9721 (useGameAnnouncements)
 import react from "react" /* 19 */;
-import GameProfileHttpUtils from "GameProfileHttpUtils" /* 9531 */;
-import GameProfileStore from "GameProfileStore" /* 9410 */;
+import GameProfileHttpUtils from "GameProfileHttpUtils" /* 9722 */;
+import GameProfileStore from "GameProfileStore" /* 9601 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

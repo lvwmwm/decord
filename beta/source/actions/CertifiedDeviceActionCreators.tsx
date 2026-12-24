@@ -1,10 +1,10 @@
-// Module ID: 16425
-// Function ID: 16426
+// Module ID: 16866
+// Function ID: 16867
 // Name: CertifiedDeviceActionCreators
 // Dependencies: [572, 2]
 // Exports: setCertifiedDevices
 
-// Module 16425 (CertifiedDeviceActionCreators)
+// Module 16866 (CertifiedDeviceActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

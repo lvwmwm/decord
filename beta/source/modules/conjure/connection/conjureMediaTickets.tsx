@@ -1,11 +1,11 @@
-// Module ID: 15196
-// Function ID: 15197
+// Module ID: 11166
+// Function ID: 11167
 // Name: conjureMediaTickets
-// Dependencies: [7824, 2]
+// Dependencies: [7992, 2]
 // Exports: clearMediaTickets, getMediaTicket, retireMediaTicket
 
-// Module 15196 (conjureMediaTickets)
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7824 */;
+// Module 11166 (conjureMediaTickets)
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7992 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

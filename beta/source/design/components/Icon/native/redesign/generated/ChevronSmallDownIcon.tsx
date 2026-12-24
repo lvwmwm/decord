@@ -1,14 +1,14 @@
-// Module ID: 12956
-// Function ID: 12957
+// Module ID: 13418
+// Function ID: 13419
 // Name: ChevronSmallDownIcon
-// Dependencies: [19, 21, 575, 5957, 12957, 2]
+// Dependencies: [19, 21, 575, 6118, 13419, 2]
 // Exports: ChevronSmallDownIcon
 
-// Module 12956 (ChevronSmallDownIcon)
+// Module 13418 (ChevronSmallDownIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 12957 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 13419 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

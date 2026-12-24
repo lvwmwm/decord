@@ -1,20 +1,20 @@
-// Module ID: 1113
-// Function ID: 1114
+// Module ID: 1114
+// Function ID: 1115
 // Name: intl
-// Dependencies: [19, 1071, 21, 1114, 1115, 1153, 1188, 9922, 2, 16156, 16161]
+// Dependencies: [19, 1071, 21, 1115, 1116, 1154, 1189, 10113, 2, 16597, 16602]
 // Exports: getSystemLocale, useSyncMessages
 
-// Module 1113 (intl)
+// Module 1114 (intl)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import react_native from "react-native" /* 1114 */;
-import native from "native" /* 1188 */;
-import IntlLink from "IntlLink" /* 9922 */;
-import defaultMessageProxy from "defaultMessageProxy" /* 16156 */;
-import _modDef16161 from "module_16161" /* 16161 */;
+import react_native from "react-native" /* 1115 */;
+import native from "native" /* 1189 */;
+import IntlLink from "IntlLink" /* 10113 */;
+import defaultMessageProxy from "defaultMessageProxy" /* 16597 */;
+import _modDef16602 from "module_16602" /* 16602 */;
 import react from "react" /* 19 */;
-import util from "intl/util" /* 1115 */;
-import module_1153 from "module_1153" /* 1153 */;
+import util from "intl/util" /* 1116 */;
+import module_1154 from "module_1154" /* 1154 */;
 import size from "module_2" /* 2 */;
 
 const Fonts = Constants.Fonts;
@@ -60,10 +60,10 @@ const obj2 = {
     return jsx(IntlLink.IntlLink, { target: tmp, children }, arg1);
   }
 };
-const reactFormatter = module_1153.makeReactFormatter(obj2);
+const reactFormatter = module_1154.makeReactFormatter(obj2);
 const obj3 = { initialLocale: normalizedLocale, defaultLocale: "en-US" };
-const intlManager = new module_1153.IntlManager(obj3);
-const obj4 = { format: reactFormatter, formatToPlainString: module_1153.stringFormatter, formatToMarkdownString: module_1153.markdownFormatter, formatToParts: module_1153.astFormatter };
+const intlManager = new module_1154.IntlManager(obj3);
+const obj4 = { format: reactFormatter, formatToPlainString: module_1154.stringFormatter, formatToMarkdownString: module_1154.markdownFormatter, formatToParts: module_1154.astFormatter };
 const withFormattersResult = intlManager.withFormatters(obj4);
 const result = size.fileFinishedImporting("intl/index.native.tsx");
 
@@ -76,6 +76,6 @@ export function useSyncMessages(arg0) {
   return obj.useSyncMessages(arg0, withFormattersResult);
 }
 export const t = defaultMessageProxy._defaultMessages;
-export const international = _modDef16161;
+export const international = _modDef16602;
 export const systemLocale = str;
 export const initialLocale = normalizedLocale;

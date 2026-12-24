@@ -1,9 +1,9 @@
-// Module ID: 18237
-// Function ID: 18238
+// Module ID: 18674
+// Function ID: 18675
 // Name: AgeGateStore
 // Dependencies: [1096, 504, 572, 2]
 
-// Module 18237 (AgeGateStore)
+// Module 18674 (AgeGateStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;

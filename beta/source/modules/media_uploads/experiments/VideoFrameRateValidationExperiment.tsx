@@ -1,11 +1,11 @@
-// Module ID: 6607
-// Function ID: 6608
+// Module ID: 6770
+// Function ID: 6771
 // Name: VideoFrameRateValidationExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1456, 2]
 // Exports: getVideoFrameRateValidationExperimentConfig
 
-// Module 6607 (VideoFrameRateValidationExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 6770 (VideoFrameRateValidationExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2025-10-video-frame-rate-validation", kind: "user", defaultConfig: { enableFrameRateValidation: false }, variations: { 0: { enableFrameRateValidation: false }, 1: { enableFrameRateValidation: true } } };

@@ -1,25 +1,25 @@
-// Module ID: 13002
-// Function ID: 13003
+// Module ID: 13464
+// Function ID: 13465
 // Name: CustomTypingIndicatorDisplay
-// Dependencies: [19, 21, 5244, 1113, 12990, 5761, 13003, 5762, 6866, 575, 2]
+// Dependencies: [19, 21, 5396, 1114, 13451, 5922, 13465, 5923, 7029, 575, 2]
 // Exports: default
 
-// Module 13002 (CustomTypingIndicatorDisplay)
+// Module 13464 (CustomTypingIndicatorDisplay)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 12990 */;
-import CustomTypingIndicatorGlyphDefault from "CustomTypingIndicatorGlyph" /* 13003 */;
+import intl3 from "intl" /* 1114 */;
+import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13451 */;
+import CustomTypingIndicatorGlyphDefault from "CustomTypingIndicatorGlyph" /* 13465 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c3;
 let closure_4;
 let tmp3;
-const Stack_Stack = tmp3(5761);
-const Text_Text = tmp3(5762);
-const Pressables = tmp3(6866);
+const Stack_Stack = tmp3(5922);
+const Text_Text = tmp3(5923);
+const Pressables = tmp3(7029);
 ({ jsx: c3, jsxs: closure_4 } = Fragment);
 let closure_5 = createStyles.createStyles(() => ({ text: { flexShrink: 1 }, pressable: { flex: 1 } }));
 const result = size.fileFinishedImporting("modules/custom_typing_indicator/native/CustomTypingIndicatorDisplay.tsx");

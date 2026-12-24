@@ -1,19 +1,19 @@
-// Module ID: 16521
-// Function ID: 16522
+// Module ID: 16950
+// Function ID: 16951
 // Name: FramesManager
-// Dependencies: [5097, 5434, 1071, 7620, 16422, 7850, 5436, 16522, 13875, 1258, 2]
+// Dependencies: [5251, 5577, 1071, 7783, 16845, 16863, 8021, 5579, 16951, 14275, 1259, 2]
 
-// Module 16521 (FramesManager)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
-import leaveFrame from "leaveFrame" /* 7850 */;
-import closeFramePopoutDefault from "closeFramePopout" /* 13875 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16422 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16522 */;
-import FramesStore from "FramesStore" /* 5434 */;
+// Module 16950 (FramesManager)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
+import leaveFrame from "leaveFrame" /* 8021 */;
+import closeFramePopoutDefault from "closeFramePopout" /* 14275 */;
+import isShareSurfaceDefault from "isShareSurface" /* 16845 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16951 */;
+import FramesStore from "FramesStore" /* 5577 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -31,22 +31,35 @@ class FramesManager extends AutomaticLifecycleManager {
       FRAME_LAUNCH(arg0) {
         let analyticsContext;
         let applicationId;
-        ({ applicationId, analyticsContext } = arg0);
-        const obj = ActivitySessionAnalytics;
-        const result = obj.trackFrameSessionStart(applicationId, analyticsContext);
+        let surface;
+        ({ applicationId, analyticsContext, surface } = arg0);
+        const tmp = dependencyMap;
+        if (!isShareSurfaceDefault(surface)) {
+          const obj = require("ActivitySessionAnalytics");
+          const result = obj.trackFrameSessionStart(applicationId, analyticsContext);
+        }
       },
       FRAME_LAUNCH_FAIL(arg0) {
         let analyticsContext;
         let applicationId;
         let error;
-        ({ applicationId, error, analyticsContext } = arg0);
-        const obj = ActivitySessionAnalytics;
-        const result = obj.trackFrameSessionStartFailed(applicationId, error, analyticsContext);
+        let surface;
+        ({ applicationId, error, analyticsContext, surface } = arg0);
+        const tmp = dependencyMap;
+        if (!isShareSurfaceDefault(surface)) {
+          const obj = require("ActivitySessionAnalytics");
+          const result = obj.trackFrameSessionStartFailed(applicationId, error, analyticsContext);
+        }
       },
-      FRAME_STOP(applicationId) {
-        applicationId = applicationId.applicationId;
-        const obj = ActivitySessionAnalytics;
-        obj.trackFrameSessionEnd(applicationId);
+      FRAME_STOP(arg0) {
+        let applicationId;
+        let surface;
+        ({ applicationId, surface } = arg0);
+        const tmp = dependencyMap;
+        if (!isShareSurfaceDefault(surface)) {
+          const obj = require("ActivitySessionAnalytics");
+          obj.trackFrameSessionEnd(applicationId);
+        }
       },
       VOICE_CHANNEL_SELECT(arg0) {
         const result = require.handleVoiceChannelSelect(arg0);
@@ -69,13 +82,13 @@ class FramesManager extends AutomaticLifecycleManager {
             let tmp7 = dependencyMap;
             let tmp8 = item10014.surface.type !== EmbeddedSurfaceType.EmbeddedSurfaceType.MAIN;
             if (tmp8) {
-              tmp8 = tmp5.surface.type !== tmp6(tmp7[6]).EmbeddedSurfaceType.OVERLAY;
+              tmp8 = tmp5.surface.type !== tmp6(tmp7[7]).EmbeddedSurfaceType.OVERLAY;
             }
             if (tmp8) {
               tmp8 = tmp5.surface.guildId === guild.id;
             }
             if (tmp8) {
-              let tmp6Result = tmp6(tmp7[5]);
+              let tmp6Result = tmp6(tmp7[6]);
               let leaveFrameResult = tmp6Result.leaveFrame(tmp5.id);
             }
             continue;
@@ -97,7 +110,7 @@ class FramesManager extends AutomaticLifecycleManager {
                 tmp11 = tmp8.applicationId !== tmp.application_id;
               }
               if (tmp11) {
-                let tmp9Result = tmp9(tmp10[5]);
+                let tmp9Result = tmp9(tmp10[6]);
                 let leaveFrameResult = tmp9Result.leaveFrame(tmp8.id);
               }
               continue;

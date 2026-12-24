@@ -1,16 +1,16 @@
-// Module ID: 15464
-// Function ID: 15465
+// Module ID: 15897
+// Function ID: 15898
 // Name: GuildHeaderCountsStore
-// Dependencies: [7801, 5093, 5622, 1389, 5445, 504, 572, 2]
+// Dependencies: [7969, 5248, 5764, 1392, 5588, 504, 572, 2]
 
-// Module 15464 (GuildHeaderCountsStore)
+// Module 15897 (GuildHeaderCountsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7801 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
-import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7969 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5764 */;
+import UserStore from "UserStore" /* 1392 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
 import size from "module_2" /* 2 */;
 
 let closure_6;
@@ -63,7 +63,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "tag", onlineCount: "code", memberCount: "height" };
+      closure_6[guildId] = { activeChannelsCount: "AnalyticEvents", onlineCount: "code", memberCount: "rejectWithError" };
     }
     closure_6[guildId].memberCount = count;
   },
@@ -71,7 +71,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "tag", onlineCount: "code", memberCount: "height" };
+      closure_6[guildId] = { activeChannelsCount: "AnalyticEvents", onlineCount: "code", memberCount: "rejectWithError" };
     }
     closure_6[guildId].onlineCount = count;
   },
@@ -79,7 +79,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "tag", onlineCount: "code", memberCount: "height" };
+      closure_6[guildId] = { activeChannelsCount: "AnalyticEvents", onlineCount: "code", memberCount: "rejectWithError" };
     }
     closure_6[guildId].activeChannelsCount = count;
   }

@@ -1,17 +1,17 @@
-// Module ID: 6732
-// Function ID: 6733
+// Module ID: 6895
+// Function ID: 6896
 // Name: MarkupLinkRule
-// Dependencies: [32, 1457, 5885, 5796, 1257, 5859, 1382, 6733, 2074, 12, 2]
+// Dependencies: [32, 1460, 6047, 5957, 1258, 6021, 1384, 6896, 2077, 12, 2]
 
-// Module 6732 (MarkupLinkRule)
+// Module 6895 (MarkupLinkRule)
 import _modDef12 from "module_12" /* 12 */;
-import URLUtilsDefault from "URLUtils" /* 1382 */;
-import LRUCacheDefault from "LRUCache" /* 1457 */;
-import _modDef2074 from "module_2074" /* 2074 */;
-import MarkupTypes from "MarkupTypes" /* 5796 */;
-import findCodedLinks from "findCodedLinks" /* 5859 */;
-import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5885 */;
-import _modDef6733 from "module_6733" /* 6733 */;
+import URLUtilsDefault from "URLUtils" /* 1384 */;
+import LRUCacheDefault from "LRUCache" /* 1460 */;
+import _modDef2077 from "module_2077" /* 2077 */;
+import MarkupTypes from "MarkupTypes" /* 5957 */;
+import findCodedLinks from "findCodedLinks" /* 6021 */;
+import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 6047 */;
+import _modDef6896 from "module_6896" /* 6896 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -66,29 +66,29 @@ function getRawText(content) {
     let type = nextResult.type;
     let tmp3 = require;
     if (MarkupTypes.AST_KEY.TEXT !== type) {
-      if (tmp3(5796).AST_KEY.INLINE_CODE !== type) {
-        if (tmp3(5796).AST_KEY.CUSTOM_EMOJI === type) {
+      if (tmp3(5957).AST_KEY.INLINE_CODE !== type) {
+        if (tmp3(5957).AST_KEY.CUSTOM_EMOJI === type) {
           str = `${tmp2.name}`;
-        } else if (tmp3(5796).AST_KEY.EMOJI === type) {
+        } else if (tmp3(5957).AST_KEY.EMOJI === type) {
           str = `${tmp2.name}${tmp2.surrogate}`;
-        } else if (tmp3(5796).AST_KEY.LINE_BREAK === type) {
+        } else if (tmp3(5957).AST_KEY.LINE_BREAK === type) {
           str = `${tmp2.name}${tmp2.surrogate}
   `;
         } else {
-          if (tmp3(5796).AST_KEY.STRONG !== type) {
-            if (tmp3(5796).AST_KEY.ITALICS !== type) {
-              if (tmp3(5796).AST_KEY.UNDERLINE !== type) {
-                if (tmp3(5796).AST_KEY.STRIKETHROUGH !== type) {
-                  if (tmp3(5796).AST_KEY.SPOILER !== type) {
-                    if (tmp3(5796).AST_KEY.TIMESTAMP === type) {
+          if (tmp3(5957).AST_KEY.STRONG !== type) {
+            if (tmp3(5957).AST_KEY.ITALICS !== type) {
+              if (tmp3(5957).AST_KEY.UNDERLINE !== type) {
+                if (tmp3(5957).AST_KEY.STRIKETHROUGH !== type) {
+                  if (tmp3(5957).AST_KEY.SPOILER !== type) {
+                    if (tmp3(5957).AST_KEY.TIMESTAMP === type) {
                       str = `${tmp2.name}${tmp2.surrogate}
   <timestamp>`;
                     } else {
-                      if (tmp3(5796).AST_KEY.BLOCK_QUOTE !== type) {
-                        if (tmp3(5796).AST_KEY.LIST !== type) {
-                          if (tmp3(5796).AST_KEY.HEADING !== type) {
-                            if (tmp3(5796).AST_KEY.SUBTEXT !== type) {
-                              let tmp3Result = tmp3(1257);
+                      if (tmp3(5957).AST_KEY.BLOCK_QUOTE !== type) {
+                        if (tmp3(5957).AST_KEY.LIST !== type) {
+                          if (tmp3(5957).AST_KEY.HEADING !== type) {
+                            if (tmp3(5957).AST_KEY.SUBTEXT !== type) {
+                              let tmp3Result = tmp3(1258);
                               let assertNeverResult = tmp3Result.assertNever(tmp2.type);
                             }
                           }
@@ -110,27 +110,27 @@ function getRawText(content) {
   }
   return str;
 }
-function isSuspiciousUrl(assetURL) {
+function isSuspiciousUrl(url) {
   let tmpResult2;
   const obj = findCodedLinks;
-  if (obj.isSuspiciousCodedLink(assetURL)) {
+  if (obj.isSuspiciousCodedLink(url)) {
     return true;
   } else {
-    let value = closure_4.get(assetURL);
+    let value = closure_4.get(url);
     const obj2 = closure_4;
     if (null == value) {
       const tmpResult = UnicodeSanitizationUtils;
-      const sanitizeWhitespaceResult = tmpResult.sanitizeWhitespace(assetURL);
+      const sanitizeWhitespaceResult = tmpResult.sanitizeWhitespace(url);
       const obj3 = { whitespaceSanitized: sanitizeWhitespaceResult, fullySanitized: tmpResult2.sanitizeUnicodeConfusables(sanitizeWhitespaceResult) };
       tmpResult2 = UnicodeSanitizationUtils;
-      const result = obj2.set(assetURL, obj3);
+      const result = obj2.set(url, obj3);
       value = obj3;
     }
-    if (value.whitespaceSanitized !== assetURL) {
+    if (value.whitespaceSanitized !== url) {
       return true;
     } else {
       const obj7 = URLUtilsDefault;
-      const toURLSafeResult = obj7.toURLSafe(assetURL);
+      const toURLSafeResult = obj7.toURLSafe(url);
       const tmp9 = importDefault;
       if (null == toURLSafeResult) {
         return true;
@@ -140,12 +140,12 @@ function isSuspiciousUrl(assetURL) {
             return false;
           }
         }
-        const parts = assetURL.split("/");
+        const parts = url.split("/");
         let tmp7 = parts.length < 3;
         if (!tmp7) {
           let tmp8 = "" !== parts[1];
           if (!tmp8) {
-            const tmp9Result = tmp9(1382);
+            const tmp9Result = tmp9(1384);
             tmp8 = tmp9Result.safeDecodeURIComponent(parts[2]) !== parts[2];
           }
           tmp7 = tmp8;
@@ -155,22 +155,22 @@ function isSuspiciousUrl(assetURL) {
     }
   }
 }
-function punycodeLink(assetURL) {
+function punycodeLink(url) {
   let obj2;
   let obj4;
   try {
-    if (isSuspiciousUrl(assetURL)) {
+    if (isSuspiciousUrl(url)) {
       const _Error3 = Error;
       const _JSON = JSON;
       const self7 = this;
       const self8 = this;
-      const error = new Error("Rejected due to suspicious characters in URL: " + JSON.stringify(assetURL));
+      const error = new Error("Rejected due to suspicious characters in URL: " + JSON.stringify(url));
       throw error;
     } else {
       const _URL = URL;
       const self = this;
       const self2 = this;
-      const uRL = new URL(assetURL);
+      const uRL = new URL(url);
       if (items.includes((uRL.protocol ?? "").toLowerCase())) {
         if ("http:" === (uRL.protocol ?? "")) {
           const _Error2 = Error;
@@ -179,7 +179,7 @@ function punycodeLink(assetURL) {
           const error1 = new Error("no hostname");
           throw error1;
         }
-        const obj = _modDef6733;
+        const obj = _modDef6896;
         const str6 = uRL.hostname;
         uRL.hostname = obj.toASCII(str6.toLowerCase());
         uRL.username = "";
@@ -260,7 +260,7 @@ let obj = {
           }
           return null;
         }
-        const str2 = _modDef2074.defaultRules.link;
+        const str2 = _modDef2077.defaultRules.link;
         return str2.match(arr, allowLinks, arg2);
       }
     } else {
@@ -322,7 +322,7 @@ let obj = {
       const trimmed = str3.trim();
       if (0 !== str2.trim().length) {
         if (0 !== trimmed.length) {
-          const obj29 = _modDef2074;
+          const obj29 = _modDef2077;
           const tmp60 = punycodeLink(obj29.unescapeUrl(tmp5));
           if (null != tmp60) {
             const obj30 = findCodedLinks;
@@ -376,7 +376,7 @@ let obj = {
                         const tmp58Result = _modDef12;
                         const pickResult = tmp58Result.pick(rules.rules, tmp29);
                         const obj23 = { content: tmp58Result2.parserFor(pickResult)(value3.whitespaceSanitized, obj13), target: tmp60.target, title: value4.whitespaceSanitized };
-                        tmp58Result2 = _modDef2074;
+                        tmp58Result2 = _modDef2077;
                         return obj23;
                       }
                     }
@@ -396,7 +396,7 @@ let obj = {
     }
   }
 };
-let merged = Object.assign(_modDef2074.defaultRules.link);
+let merged = Object.assign(_modDef2077.defaultRules.link);
 let result = size.fileFinishedImporting("modules/markup/MarkupLinkRule.tsx");
 
 export default obj;

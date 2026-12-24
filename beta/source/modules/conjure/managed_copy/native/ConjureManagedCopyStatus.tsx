@@ -1,14 +1,15 @@
-// Module ID: 19125
-// Function ID: 19126
+// Module ID: 11137
+// Function ID: 11138
 // Name: ConjureManagedCopyStatus
-// Dependencies: [19, 21, 19115, 5761, 575, 5762, 1113, 4381, 19126, 2]
+// Dependencies: [19, 21, 11132, 11138, 5922, 575, 5923, 1114, 4497, 2]
 // Exports: default
 
-// Module 19125 (ConjureManagedCopyStatus)
+// Module 11137 (ConjureManagedCopyStatus)
 import nativeDefault from "native" /* 575 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import useConjureManagedCopy from "useConjureManagedCopy" /* 19115 */;
-import conjureManagedCopyStatusText from "conjureManagedCopyStatusText" /* 19126 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import useConjureManagedCopy from "useConjureManagedCopy" /* 11132 */;
+import conjureManagedCopyStatusText from "conjureManagedCopyStatusText" /* 11138 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -18,47 +19,63 @@ const useConjureManagedCopyDefault = useConjureManagedCopy;
 let c3;
 let closure_4;
 ({ jsx: c3, jsxs: closure_4 } = Fragment);
-const result = size.fileFinishedImporting("modules/conjure/managed_copy/native/ConjureManagedCopyStatus.tsx");
+let result = size.fileFinishedImporting("modules/conjure/managed_copy/native/ConjureManagedCopyStatus.tsx");
 
 export default function ConjureManagedCopyStatus(projectId) {
   let intl;
   let items;
-  let tmp4Result;
-  let tmp4Result2;
+  let lastSync;
+  let manualPublish;
   projectId = projectId.projectId;
   const tmp3 = useConjureManagedCopyDefault(projectId);
   const obj = useConjureManagedCopy;
   const conjureCopyLastSync = obj.useConjureCopyLastSync(projectId);
+  ({ lastSync, manualPublish } = conjureCopyLastSync);
   if (null == tmp3) {
     return null;
   } else {
-    let str;
+    let conjureCopySyncLineResult;
     const updatesPaused = tmp3.updatesPaused;
-    const obj2 = { spacing: nativeDefault.space.PX_4, children: items };
-    const Stack = tmp4(5761).Stack;
-    const obj3 = { variant: "body-md/medium", color: "text-default", children: intl.string(_modDef4381["+QBNDE"]) };
-    const Text = tmp4(5762).Text;
-    intl = tmp4(1113).intl;
-    items = [_false(Text, obj3), , ];
-    const obj4 = { variant: "body-sm/normal", color: "text-subtle", children: tmp4Result.conjureCopySourceLine(tmp3, updatesPaused) };
-    const Text2 = tmp4(5762).Text;
-    tmp4Result = conjureManagedCopyStatusText;
-    items[1] = _false(Text2, obj4);
-    const Text3 = tmp4(5762).Text;
-    const tmp7 = React3;
-    const tmp8 = _false;
-    if (updatesPaused) {
-      str = "text-muted";
-    } else {
-      let status;
-      if (conjureCopyLastSync != null) {
-        status = conjureCopyLastSync.status;
-      }
-      str = "text-feedback-critical";
+    let tmp6 = updatesPaused;
+    const conjureCopySourceLine = conjureManagedCopyStatusText.conjureCopySourceLine;
+    conjureManagedCopyStatusText;
+    if (!updatesPaused) {
+      tmp6 = manualPublish;
     }
-    const obj5 = { variant: "body-sm/normal", color: str, children: tmp4Result2.conjureCopySyncLine(conjureCopyLastSync, updatesPaused) };
-    tmp4Result2 = conjureManagedCopyStatusText;
-    items[2] = tmp8(Text3, obj5);
-    return tmp7(Stack, obj2);
+    const result = conjureCopySourceLine(tmp3, tmp6);
+    if (!manualPublish) {
+      const tmp4Result2 = conjureManagedCopyStatusText;
+      conjureCopySyncLineResult = tmp4Result2.conjureCopySyncLine(lastSync, updatesPaused);
+    } else {
+      conjureCopySyncLineResult = null;
+    }
+    const obj2 = { spacing: nativeDefault.space.PX_4, children: items };
+    const Stack = tmp4(5922).Stack;
+    const obj3 = { variant: "body-md/medium", color: "text-default", children: intl.string(_modDef4497["+QBNDE"]) };
+    const Text = tmp4(5923).Text;
+    intl = tmp4(1114).intl;
+    items = [_false(Text, obj3), , ];
+    const obj4 = { variant: "body-sm/normal", color: "text-subtle", children: result };
+    items[1] = _false(Text_Text.Text, obj4);
+    let tmp10Result = null;
+    const tmp10 = _false;
+    const tmp9 = React3;
+    if (null != conjureCopySyncLineResult) {
+      let str;
+      const Text2 = tmp4(5923).Text;
+      if (updatesPaused) {
+        str = "text-muted";
+      } else {
+        let status;
+        if (lastSync != null) {
+          status = lastSync.status;
+        }
+        str = "text-feedback-critical";
+      }
+      const obj5 = { variant: "body-sm/normal", color: str, children: conjureCopySyncLineResult };
+      tmp10Result = tmp10(Text2, obj5);
+    }
+    items[2] = tmp10Result;
+    return tmp9(Stack, obj2);
   }
 };

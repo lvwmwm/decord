@@ -1,17 +1,17 @@
-// Module ID: 19653
-// Function ID: 19654
+// Module ID: 19984
+// Function ID: 19985
 // Name: SmartSearchSkeleton
-// Dependencies: [19, 17, 15491, 21, 4605, 5244, 575, 5258, 1113, 15490, 15494, 19641, 2]
+// Dependencies: [19, 17, 15924, 21, 4721, 5396, 575, 5410, 1114, 15923, 15927, 19972, 2]
 
-// Module 19653 (SmartSearchSkeleton)
+// Module 19984 (SmartSearchSkeleton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4605 from "module_4605" /* 4605 */;
-import FormRowPlaceholderDefault from "FormRowPlaceholder" /* 19641 */;
+import _modDef4721 from "module_4721" /* 4721 */;
+import FormRowPlaceholderDefault from "FormRowPlaceholder" /* 19972 */;
 import react from "react" /* 19 */;
-import AILoaderConstants from "AILoaderConstants" /* 15491 */;
+import AILoaderConstants from "AILoaderConstants" /* 15924 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -21,7 +21,7 @@ let metroRequire;
 const View = react_native.View;
 ({ AI_LOADER_CYCLE_MS: hasOwnProperty, AI_LOADER_REDUCED_MOTION_CYCLE_MS: metroRequire } = AILoaderConstants);
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
-let items = [_modDef4605.Sb2fo2, _modDef4605.rXNe0Z, _modDef4605["22g6Ju"], _modDef4605.IogGZY, _modDef4605.UEnMJF, _modDef4605.kk7BVL, _modDef4605.UVa49v];
+let items = [_modDef4721.Sb2fo2, _modDef4721.rXNe0Z, _modDef4721["22g6Ju"], _modDef4721.IogGZY, _modDef4721.UEnMJF, _modDef4721.kk7BVL, _modDef4721.UVa49v];
 let closure_10 = createStyles.createStyles((arg0) => {
   let num2;
   let num3;
@@ -49,10 +49,10 @@ const memoResult = react.memo(function SmartSearchSkeleton(isCollapsed) {
   isCollapsed = isCollapsed.isCollapsed;
   let reducedMotion;
   let tmp = closure_10(isCollapsed);
-  reducedMotion = react.useContext(reducedMotion(5258).AccessibilityPreferencesContext).reducedMotion;
+  reducedMotion = react.useContext(reducedMotion(5410).AccessibilityPreferencesContext).reducedMotion;
   items = [reducedMotion.enabled];
   const memo = react.useMemo(() => {
-    items = [_modDef4605.ffCCEe, ...closure_1_9.sort(() => Math.random() - 0.5)];
+    items = [_modDef4721.ffCCEe, ...closure_1_9.sort(() => Math.random() - 0.5)];
     return items.map((item) => {
       const intl = reducedMotion(closure_1_2[8]).intl;
       return intl.string(item);
@@ -70,9 +70,9 @@ const memoResult = react.memo(function SmartSearchSkeleton(isCollapsed) {
   }, items);
   let obj = { style: tmp.block, children: items2 };
   let obj2 = { style: tmp.header, children: items1 };
-  items1 = [closure_7(reducedMotion(15490).AILoader, { size: 12, color: "interactive-text-default" }), ];
+  items1 = [closure_7(reducedMotion(15923).AILoader, { size: 12, color: "interactive-text-default" }), ];
   const obj3 = { text: memo, variant: "body-sm/semibold", color: "interactive-text-default", delay: memo1.shimmerDelayMs, initialDelay: memo1.shimmerInitialDelayMs, duration: memo1.shimmerDurationMs, style: tmp.label };
-  items1[1] = closure_7(reducedMotion(15494).AIShimmer, obj3);
+  items1[1] = closure_7(reducedMotion(15927).AIShimmer, obj3);
   items2 = [closure_8(View, obj2), ];
   let num = 6;
   const _Array = Array;

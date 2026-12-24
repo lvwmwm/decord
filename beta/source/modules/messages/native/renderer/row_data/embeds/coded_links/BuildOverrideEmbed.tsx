@@ -1,22 +1,22 @@
-// Module ID: 14946
-// Function ID: 14947
+// Module ID: 15339
+// Function ID: 15340
 // Name: BuildOverrideEmbed
-// Dependencies: [17, 11840, 5873, 8446, 12345, 14947, 1380, 1113, 8420, 575, 5251, 12408, 12409, 14945, 2]
+// Dependencies: [17, 12261, 6035, 8616, 12761, 15340, 1382, 1114, 8590, 575, 5403, 12874, 12875, 15338, 2]
 // Exports: createBuildOverrideEmbed
 
-// Module 14946 (BuildOverrideEmbed)
+// Module 15339 (BuildOverrideEmbed)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl6 from "intl" /* 1113 */;
-import react_nativeAll from "react-native" /* 1380 */;
-import shared from "shared" /* 5251 */;
-import Constants from "Constants" /* 5873 */;
-import react_native2 from "react-native" /* 8420 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8446 */;
-import BuildOverrideStore2 from "BuildOverrideStore" /* 11840 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12345 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14945 */;
-import validateBuildOverrideDefault from "validateBuildOverride" /* 14947 */;
+import intl6 from "intl" /* 1114 */;
+import react_nativeAll from "react-native" /* 1382 */;
+import shared from "shared" /* 5403 */;
+import Constants from "Constants" /* 6035 */;
+import react_native2 from "react-native" /* 8590 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8616 */;
+import BuildOverrideStore2 from "BuildOverrideStore" /* 12261 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12761 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15338 */;
+import validateBuildOverrideDefault from "validateBuildOverride" /* 15340 */;
 import size from "module_2" /* 2 */;
 
 const BuildOverrideStore = BuildOverrideStore2;
@@ -101,17 +101,17 @@ export function createBuildOverrideEmbed(code, arg1) {
                 }
               }
               if ("branch" === type) {
-                RCYGot = tmp28(1113).t.p9TwTG;
+                RCYGot = tmp28(1114).t.p9TwTG;
               } else {
-                RCYGot = tmp28(1113).t.RCYGot;
+                RCYGot = tmp28(1114).t.RCYGot;
               }
               str2 = "primary";
               if (tmp10) {
                 str2 = "destructive";
               }
-              const intl5 = tmp28(1113).intl;
+              const intl5 = tmp28(1114).intl;
               const string2 = intl5.string;
-              const t = tmp28(1113).t;
+              const t = tmp28(1114).t;
               if (tmp10) {
                 string2Result = string2(t.tX4xrt);
               } else {
@@ -130,8 +130,8 @@ export function createBuildOverrideEmbed(code, arg1) {
     stringResult1 = intl.string(intl6.t.d34xi4);
     obj4 = react_native2;
     if (tmpResultResult.valid) {
-      const intl2 = tmp20(1113).intl;
-      reason = intl2.string(tmp20(1113).t.ODXApH);
+      const intl2 = tmp20(1114).intl;
+      reason = intl2.string(tmp20(1114).t.ODXApH);
     } else {
       reason = tmpResultResult.reason;
     }
@@ -142,9 +142,9 @@ export function createBuildOverrideEmbed(code, arg1) {
     resolveAssetSource = Image.resolveAssetSource;
     const tmp20Result = shared;
     if (tmp20Result.isThemeDark(arg1)) {
-      tmpResult2 = tmp(12408);
+      tmpResult2 = tmp(12874);
     } else {
-      tmpResult2 = tmp(12409);
+      tmpResult2 = tmp(12875);
     }
   }
 }

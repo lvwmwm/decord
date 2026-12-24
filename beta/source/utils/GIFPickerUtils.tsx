@@ -1,12 +1,12 @@
-// Module ID: 11204
-// Function ID: 11205
+// Module ID: 11635
+// Function ID: 11636
 // Name: GIFPickerUtils
-// Dependencies: [1071, 11203, 2]
+// Dependencies: [1071, 11634, 2]
 // Exports: calculateAnalyticsMetadata, getGIFThumbnailForFavorite, isKlipyProvider, shouldUseAnimatedWebPThumbnail
 
-// Module 11204 (GIFPickerUtils)
+// Module 11635 (GIFPickerUtils)
 import Constants from "Constants" /* 1071 */;
-import GifProvider from "GifProvider" /* 11203 */;
+import GifProvider from "GifProvider" /* 11634 */;
 import size from "module_2" /* 2 */;
 
 const SearchTypes = Constants.SearchTypes;

@@ -1,15 +1,15 @@
-// Module ID: 2185
-// Function ID: 2186
+// Module ID: 2188
+// Function ID: 2189
 // Name: SubscriptionStore
-// Dependencies: [1390, 2177, 2186, 502, 1071, 504, 572, 2]
+// Dependencies: [1393, 2180, 2189, 502, 1071, 504, 572, 2]
 // Exports: getSubscriptionOfType
 
-// Module 2185 (SubscriptionStore)
+// Module 2188 (SubscriptionStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2177 */;
-import SubscriptionRecord2 from "SubscriptionRecord" /* 2186 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1390 */;
+import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2180 */;
+import SubscriptionRecord2 from "SubscriptionRecord" /* 2189 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1393 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -251,27 +251,34 @@ obj = {
     const item = subscriptions.forEach((user_id) => {
       if (user_id.user_id === constants) {
         const fromServer = SubscriptionRecord.createFromServer(user_id);
-        obj[fromServer.id] = fromServer;
-        if (fromServer.status !== constants.UNPAID) {
-          obj2[fromServer.id] = fromServer;
-          let tmp3 = fromServer.type === hasOwnProperty.GUILD;
-          const tmp2 = hasOwnProperty;
-          if (tmp3) {
-            tmp3 = fromServer.status !== tmp12.ENDED;
+        let result = fromServer;
+        if (undefined === fromServer.pause) {
+          result = fromServer;
+          if (null != tmp) {
+            result = fromServer.set("pause", tmp.pause);
           }
-          if (tmp3) {
-            items.push(fromServer);
+        }
+        obj[result.id] = result;
+        if (result.status !== constants.UNPAID) {
+          obj2[result.id] = result;
+          let tmp7 = result.type === hasOwnProperty.GUILD;
+          const tmp6 = hasOwnProperty;
+          if (tmp7) {
+            tmp7 = result.status !== tmp4.ENDED;
           }
-          const tmp6 = fromServer.type === tmp2.APPLICATION && fromServer.status !== constants.ENDED;
-          if (tmp6) {
-            items1.push(fromServer);
+          if (tmp7) {
+            items.push(result);
+          }
+          const tmp10 = result.type === tmp6.APPLICATION && result.status !== constants.ENDED;
+          if (tmp10) {
+            items1.push(result);
           }
         }
       }
     });
   },
   BILLING_SUBSCRIPTION_UPDATE_SUCCESS: function handleSubscriptionUpdate(subscription) {
-    const f86180 = (id) => id.id === result1.id;
+    const f87270 = (id) => id.id === result1.id;
     subscription = subscription.subscription;
     if (subscription.user_id === AuthenticationStore.getId()) {
       let activeDiscount;
@@ -317,7 +324,7 @@ obj = {
       const tmp13 = null != items3 && result1.type === hasOwnProperty.GUILD;
       if (tmp13) {
         let tmp21;
-        const findIndexResult = items3.findIndex(f86180);
+        const findIndexResult = items3.findIndex(f87270);
         if (-1 === findIndexResult) {
           const items = [result1];
           HermesBuiltin.arraySpread(items, items3, 1);
@@ -339,7 +346,7 @@ obj = {
       const tmp26 = null != _null && result1.type === hasOwnProperty.APPLICATION;
       if (tmp26) {
         let tmp34;
-        const findIndexResult1 = _null.findIndex(f86180);
+        const findIndexResult1 = _null.findIndex(f87270);
         if (-1 === findIndexResult1) {
           const items2 = [result1];
           HermesBuiltin.arraySpread(items2, _null, 1);

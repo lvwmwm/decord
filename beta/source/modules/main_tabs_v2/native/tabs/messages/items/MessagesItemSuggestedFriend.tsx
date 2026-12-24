@@ -1,27 +1,27 @@
-// Module ID: 18344
-// Function ID: 18345
+// Module ID: 18773
+// Function ID: 18774
 // Name: MessagesItemSuggestedFriend
-// Dependencies: [32, 19, 17, 5186, 1071, 21, 5244, 575, 5800, 5813, 2125, 563, 1113, 5299, 18345, 18346, 1258, 6866, 1188, 5762, 5776, 5969, 7627, 13946, 2]
+// Dependencies: [32, 19, 17, 5338, 1071, 21, 5396, 575, 5961, 5975, 2128, 563, 1114, 5596, 18774, 18775, 1259, 7029, 1189, 5923, 5937, 6130, 7790, 14319, 2]
 // Exports: getMessagesItemSuggestedFriendHeight
 
-// Module 18344 (MessagesItemSuggestedFriend)
+// Module 18773 (MessagesItemSuggestedFriend)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import UserUtilsDefault from "UserUtils" /* 5299 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5800 */;
-import defaultMVCPConfig from "defaultMVCPConfig" /* 7627 */;
-import LegendList from "LegendList" /* 13946 */;
-import FriendSuggestionUtils from "FriendSuggestionUtils" /* 18345 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18346 */;
+import intl3 from "intl" /* 1114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import UserUtilsDefault from "UserUtils" /* 5596 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5961 */;
+import defaultMVCPConfig from "defaultMVCPConfig" /* 7790 */;
+import LegendList from "LegendList" /* 14319 */;
+import FriendSuggestionUtils from "FriendSuggestionUtils" /* 18774 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18775 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -69,7 +69,7 @@ let closure_12 = react.memo(function MessagesItemSuggestedFriendView(height) {
     return items;
   }, items);
   const callback = react.useCallback(() => {
-    const promise = asyncRequire(5813, dependencyMap.paths);
+    const promise = asyncRequire(5975, dependencyMap.paths);
     promise.then((result) => {
       const obj = { userId: suggestedFriend.user.id, localUser: suggestedFriend.user, location: "Messages Tab User Profile" };
       return result.default(obj);

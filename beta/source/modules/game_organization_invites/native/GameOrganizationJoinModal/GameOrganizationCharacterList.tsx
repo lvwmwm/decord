@@ -1,22 +1,22 @@
-// Module ID: 12366
-// Function ID: 12367
+// Module ID: 12782
+// Function ID: 12783
 // Name: GameOrganizationCharacterList
-// Dependencies: [19, 17, 21, 5244, 575, 5761, 6974, 5762, 5753, 5305, 1113, 2685, 6859, 12213, 6948, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 5922, 7137, 5923, 5914, 5430, 1114, 2769, 7022, 12670, 7111, 2]
 // Exports: default
 
-// Module 12366 (GameOrganizationCharacterList)
+// Module 12782 (GameOrganizationCharacterList)
 import nativeDefault from "native" /* 575 */;
-import _modDef2685 from "module_2685" /* 2685 */;
-import react_native from "react-native" /* 5305 */;
-import useToken from "useToken" /* 5753 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import CircleErrorIcon2 from "CircleErrorIcon" /* 6974 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12213 */;
+import _modDef2769 from "module_2769" /* 2769 */;
+import react_native from "react-native" /* 5430 */;
+import useToken from "useToken" /* 5914 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import CircleErrorIcon2 from "CircleErrorIcon" /* 7137 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12670 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -82,12 +82,12 @@ let closure_9 = react.memo(function CharacterCard(character) {
   let formatToPlainStringResult = null;
   ({ accessibilityRole, accessibilityState } = radioA11yNative);
   if (!eligible) {
-    const intl = tmp2(1113).intl;
+    const intl = tmp2(1114).intl;
     const obj3 = { displayNoun };
-    formatToPlainStringResult = intl.formatToPlainString(tmp4(2685).VNY3C1, obj3);
+    formatToPlainStringResult = intl.formatToPlainString(tmp4(2769).VNY3C1, obj3);
   }
   let fn;
-  const Card = tmp2(6859).Card;
+  const Card = tmp2(7022).Card;
   if (eligible) {
     fn = () => closure_1_1(character.id);
   }
@@ -105,7 +105,7 @@ let closure_9 = react.memo(function CharacterCard(character) {
     name = character.name;
   }
   obj5 = { direction: "horizontal", spacing: nativeDefault.space.PX_16, align: "center", style: items1, children: items2 };
-  Stack = tmp2(5761).Stack;
+  Stack = tmp2(5922).Stack;
   items1 = [tmp.cardContent, selected && tmp.selectedCardContent];
   let tmp9Result = selected;
   if (tmp9Result) {
@@ -117,10 +117,10 @@ let closure_9 = react.memo(function CharacterCard(character) {
   const tmp4Result = GameOrganizationIconDefault;
   items2[1] = hasOwnProperty(tmp4Result, obj7);
   const obj8 = { spacing: nativeDefault.space.PX_4, style: tmp.labels, children: items3 };
-  const Stack2 = tmp2(5761).Stack;
+  const Stack2 = tmp2(5922).Stack;
   const obj9 = { variant: token, color: str3, children: character.name };
   str3 = "text-default";
-  const Text = tmp2(5762).Text;
+  const Text = tmp2(5923).Text;
   if (!eligible) {
     str3 = "text-muted";
   }
@@ -168,10 +168,10 @@ export default function GameOrganizationCharacterList(characters) {
   }, items);
   let someResult = characters.some((eligible) => !eligible.eligible);
   let obj = { spacing: nativeDefault.space.PX_12, children: items1 };
-  const Stack = characters(5761).Stack;
-  const obj2 = { style: tmp.title, title: intl.formatToPlainString(_modDef2685["Xm+emB"], { displayNoun }) };
-  const TableRowGroupTitle = characters(6948).TableRowGroupTitle;
-  intl = characters(1113).intl;
+  const Stack = characters(5922).Stack;
+  const obj2 = { style: tmp.title, title: intl.formatToPlainString(_modDef2769["Xm+emB"], { displayNoun }) };
+  const TableRowGroupTitle = characters(7111).TableRowGroupTitle;
+  intl = characters(1114).intl;
   items1 = [closure_5(TableRowGroupTitle, obj2), , ];
   const obj3 = {
     accessibilityRole: "radiogroup",
@@ -185,9 +185,9 @@ export default function GameOrganizationCharacterList(characters) {
   const tmp3 = closure_6;
   const tmp7 = closure_5;
   if (someResult) {
-    const obj4 = { variant: "body-md/normal", color: "text-muted", children: intl2.formatToPlainString(_modDef2685.ybJIQJ, obj5) };
-    const Text = tmp4(5762).Text;
-    intl2 = tmp4(1113).intl;
+    const obj4 = { variant: "body-md/normal", color: "text-muted", children: intl2.formatToPlainString(_modDef2769.ybJIQJ, obj5) };
+    const Text = tmp4(5923).Text;
+    intl2 = tmp4(1114).intl;
     obj5 = { displayNoun };
     someResult = tmp7(Text, obj4);
   }

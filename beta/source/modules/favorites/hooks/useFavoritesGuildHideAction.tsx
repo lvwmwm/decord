@@ -1,17 +1,17 @@
-// Module ID: 18439
-// Function ID: 18440
+// Module ID: 18867
+// Function ID: 18868
 // Name: useFavoritesGuildHideAction
-// Dependencies: [19, 5276, 1071, 10802, 5118, 1099, 1113, 3961, 2]
+// Dependencies: [19, 5765, 1071, 10996, 5599, 1100, 1114, 4075, 2]
 // Exports: default
 
-// Module 18439 (useFavoritesGuildHideAction)
+// Module 18867 (useFavoritesGuildHideAction)
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1113 */;
-import _modDef3961 from "module_3961" /* 3961 */;
-import FavoritesUtils from "FavoritesUtils" /* 5118 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10802 */;
+import intl3 from "intl" /* 1114 */;
+import _modDef4075 from "module_4075" /* 4075 */;
+import FavoritesUtils from "FavoritesUtils" /* 5599 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 10996 */;
 import react from "react" /* 19 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;
@@ -23,7 +23,7 @@ export default function useFavoritesGuildHideAction() {
   let guildId;
   let intl;
   let intl2;
-  let obj = { label: intl.string(_modDef3961["8FO0y9"]), subLabel: intl2.string(_modDef3961.FaHxWl), perform: callback };
+  let obj = { label: intl.string(_modDef4075["8FO0y9"]), subLabel: intl2.string(_modDef4075.FaHxWl), perform: callback };
   callback = react.useCallback(() => {
     const obj = FavoritesActionCreators;
     const result = obj.setFavoritesGuildVisibility(false, "server_context_menu");

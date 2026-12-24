@@ -1,38 +1,38 @@
-// Module ID: 17035
-// Function ID: 17036
+// Module ID: 17460
+// Function ID: 17461
 // Name: UserSettingsAuthedApp
-// Dependencies: [19, 17, 5092, 7609, 5093, 5186, 6100, 2196, 1071, 10685, 11764, 21, 5244, 575, 5975, 5762, 1506, 1507, 1113, 7675, 9917, 7905, 504, 13638, 1416, 5684, 13636, 5671, 11765, 2125, 1266, 8020, 8015, 7361, 7365, 7980, 5416, 7621, 7616, 11, 13044, 13151, 6948, 7712, 2358, 6857, 2]
+// Dependencies: [19, 17, 5247, 7772, 5248, 5338, 6263, 2199, 1071, 10878, 12184, 21, 5396, 575, 6136, 5923, 1509, 1510, 1114, 7840, 10108, 8077, 504, 14041, 1419, 5845, 14039, 5832, 12185, 2128, 1267, 8192, 8187, 7524, 7528, 8152, 5542, 7784, 7779, 11, 13507, 13604, 7111, 7877, 2440, 7020, 2]
 // Exports: default, handleDeleteApp
 
-// Module 17035 (UserSettingsAuthedApp)
+// Module 17460 (UserSettingsAuthedApp)
 import nativeDefault from "native" /* 575 */;
-import intl14 from "intl" /* 1113 */;
-import Link from "Link" /* 1507 */;
-import RootNavigationRef from "RootNavigationRef" /* 5416 */;
-import useAlertStore from "useAlertStore" /* 5684 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import CircleInformationIcon2 from "CircleInformationIcon" /* 5975 */;
-import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7361 */;
-import UserSettingsUtils from "UserSettingsUtils" /* 7365 */;
-import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7616 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7621 */;
-import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7675 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7980 */;
-import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 9917 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10685 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 11764 */;
-import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 13636 */;
+import intl14 from "intl" /* 1114 */;
+import Link from "Link" /* 1510 */;
+import RootNavigationRef from "RootNavigationRef" /* 5542 */;
+import useAlertStore from "useAlertStore" /* 5845 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import CircleInformationIcon2 from "CircleInformationIcon" /* 6136 */;
+import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7524 */;
+import UserSettingsUtils from "UserSettingsUtils" /* 7528 */;
+import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7779 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7784 */;
+import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7840 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8152 */;
+import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10108 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10878 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12184 */;
+import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 14039 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
-import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7609 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
+import AuthorizedAppsStore from "AuthorizedAppsStore" /* 7772 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let navigation;
@@ -61,16 +61,16 @@ function AuthorizedAppTwoWay(application) {
   let obj3;
   navigation = undefined;
   application = application.application;
-  const obj = navigation(1506);
+  const obj = navigation(1509);
   navigation = obj.useNavigation();
   const items = [navigation];
-  const obj2 = { text: intl.format(navigation(1113).t.jUhnwb, obj3) };
+  const obj2 = { text: intl.format(navigation(1114).t.jUhnwb, obj3) };
   const callback = react.useCallback(() => {
     const dispatch = navigation.dispatch;
     const CommonActions = Link.CommonActions;
     dispatch(CommonActions.navigate(constants.CONNECTIONS));
   }, items);
-  intl = navigation(1113).intl;
+  intl = navigation(1114).intl;
   obj3 = { applicationName: application.name, onConnectionPress: callback };
   return closure_17(WarningLabel, obj2);
 }
@@ -204,11 +204,20 @@ export default function UserSettingsAuthedApp(oauth2Token) {
     openLazy(tmp2, closure_1_16, obj, "stack");
   }, []);
   let closure_5 = navigation.useCallback((id) => {
-    const obj = application(stateFromStores[31]);
+    let closure_0 = id;
+    let obj = application(stateFromStores[31]);
     const obj2 = { location: constants.SETTINGS_AUTHORIZED_APP };
-    obj.unblockUser(id, obj2);
-    const obj3 = application(stateFromStores[32]);
-    const result = obj3.showUnblockSuccessToast(id);
+    const obj3 = {
+      onSuccess() {
+        const obj = application(stateFromStores[32]);
+        return obj.showUnblockSuccessToast(id);
+      },
+      onError() {
+        const obj = application(stateFromStores[32]);
+        return obj.showFailedToast();
+      }
+    };
+    obj.unblockUser(id, obj2, undefined, obj3);
   }, []);
   const items5 = [ChannelStore];
   const obj8 = oauth2Token(stateFromStores[22]);

@@ -1,19 +1,19 @@
-// Module ID: 10571
-// Function ID: 10572
+// Module ID: 10764
+// Function ID: 10765
 // Name: SlayerStorefrontDisclaimerUtils
-// Dependencies: [2196, 7753, 1071, 10572, 1113, 4251, 2]
+// Dependencies: [2199, 7918, 1071, 10765, 1114, 4367, 2]
 // Exports: getCheckoutDisclaimerMessageForApplication, getFinePrintMessageForApplication, getGiftLinkAccountDescriptionForApplication, getMobileFinePrintMessageForApplication, getNotSupportedSentence, getRedeemPurchaseDescriptionForApplication
 
-// Module 10571 (SlayerStorefrontDisclaimerUtils)
+// Module 10764 (SlayerStorefrontDisclaimerUtils)
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1113 */;
-import _modDef4251 from "module_4251" /* 4251 */;
-import StorefrontPlatform from "StorefrontPlatform" /* 10572 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7753 */;
+import intl4 from "intl" /* 1114 */;
+import _modDef4367 from "module_4367" /* 4367 */;
+import StorefrontPlatform from "StorefrontPlatform" /* 10765 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7918 */;
 import size from "module_2" /* 2 */;
 
-const f99990 = (item) => closure_1_6[item];
+const f101352 = (item) => closure_1_6[item];
 const MarketingURLs = Constants.MarketingURLs;
 let closure_6 = { [StorefrontPlatform.StorefrontPlatform.DESKTOP]: "PC", [StorefrontPlatform.StorefrontPlatform.XBOX]: "Xbox", [StorefrontPlatform.StorefrontPlatform.PLAYSTATION]: "PlayStation", [StorefrontPlatform.StorefrontPlatform.SWITCH]: "Switch", [StorefrontPlatform.StorefrontPlatform.APPLE_ARCADE]: "Apple Arcade", [StorefrontPlatform.StorefrontPlatform.NETFLIX]: "Netflix", [StorefrontPlatform.StorefrontPlatform.AMAZON_KIDS_PLUS]: "Amazon Kids+" };
 let items = [StorefrontPlatform.StorefrontPlatform.PLAYSTATION];
@@ -35,8 +35,8 @@ export function getNotSupportedSentence(id) {
     const _Intl = Intl;
     const self = this;
     const self2 = this;
-    const obj = { platforms: listFormat.format(arr.map(f99990)), count: arr.length };
-    const v5h8p5P = _modDef4251["5h8p5P"];
+    const obj = { platforms: listFormat.format(arr.map(f101352)), count: arr.length };
+    const v5h8p5P = _modDef4367["5h8p5P"];
     listFormat = new Intl.ListFormat(LocaleStore.locale);
     str = formatToPlainString(v5h8p5P, obj);
   }
@@ -48,7 +48,7 @@ export function getCheckoutDisclaimerMessageForApplication(id) {
   const intl = intl4.intl;
   const format = intl.format;
   id = undefined;
-  const Q0dHYO = _modDef4251.Q0dHYO;
+  const Q0dHYO = _modDef4367.Q0dHYO;
   if (id != null) {
     id = id.id;
   }
@@ -65,8 +65,8 @@ export function getCheckoutDisclaimerMessageForApplication(id) {
     const _Intl = Intl;
     const self = this;
     const self2 = this;
-    const obj = { platforms: listFormat.format(arr.map(f99990)), count: arr.length };
-    const v5h8p5P = _modDef4251["5h8p5P"];
+    const obj = { platforms: listFormat.format(arr.map(f101352)), count: arr.length };
+    const v5h8p5P = _modDef4367["5h8p5P"];
     listFormat = new Intl.ListFormat(LocaleStore.locale);
     platforms_info = formatToPlainString(v5h8p5P, obj);
   }
@@ -91,11 +91,11 @@ export function getFinePrintMessageForApplication(name, shouldAppendDisclaimer) 
   if (shouldAppendDisclaimer) {
     let arr;
     const obj2 = { applicationName: str, platforms_info: format2(Q0dHYO, obj4) };
-    const prop = _modDef4251["3ah/a2"];
-    const intl2 = tmp(1113).intl;
+    const prop = _modDef4367["3ah/a2"];
+    const intl2 = tmp(1114).intl;
     format2 = intl2.format;
     let id;
-    Q0dHYO = _modDef4251.Q0dHYO;
+    Q0dHYO = _modDef4367.Q0dHYO;
     const tmp4 = importDefault;
     if (name != null) {
       id = name.id;
@@ -108,13 +108,13 @@ export function getFinePrintMessageForApplication(name, shouldAppendDisclaimer) 
     }
     let str2 = "";
     if (0 !== arr.length) {
-      const intl3 = tmp(1113).intl;
+      const intl3 = tmp(1114).intl;
       const formatToPlainString = intl3.formatToPlainString;
       const _Intl = Intl;
       const self = this;
       const self2 = this;
-      const obj3 = { platforms: listFormat.format(arr.map(f99990)), count: arr.length };
-      const v5h8p5P = tmp4(4251)["5h8p5P"];
+      const obj3 = { platforms: listFormat.format(arr.map(f101352)), count: arr.length };
+      const v5h8p5P = tmp4(4367)["5h8p5P"];
       listFormat = new Intl.ListFormat(LocaleStore.locale);
       str2 = formatToPlainString(v5h8p5P, obj3);
     }
@@ -122,7 +122,7 @@ export function getFinePrintMessageForApplication(name, shouldAppendDisclaimer) 
     formatResult = format(prop, obj2);
   } else {
     const obj = { applicationName: str };
-    formatResult = format(tmp(1113).t.CVITgq, obj);
+    formatResult = format(tmp(1114).t.CVITgq, obj);
   }
   return formatResult;
 }
@@ -140,7 +140,7 @@ export function getMobileFinePrintMessageForApplication(getOrFetchApplication, s
   const obj = { buyButtonLabel: stringResult, paidServiceTermURL: MarketingURLs.PAID_TERMS, applicationName: str };
   const intl = intl4.intl;
   const format = intl.format;
-  const tmp4 = _modDef4251;
+  const tmp4 = _modDef4367;
   if (shouldAppendDisclaimer) {
     let arr2;
     let id;
@@ -156,20 +156,20 @@ export function getMobileFinePrintMessageForApplication(getOrFetchApplication, s
     }
     let str2 = "";
     if (0 !== arr2.length) {
-      const intl3 = tmp(1113).intl;
+      const intl3 = tmp(1114).intl;
       const formatToPlainString = intl3.formatToPlainString;
       const _Intl = Intl;
       const self = this;
       const self2 = this;
-      const obj2 = { platforms: listFormat.format(arr2.map(f99990)), count: arr2.length };
-      const v5h8p5P = tmp3(4251)["5h8p5P"];
+      const obj2 = { platforms: listFormat.format(arr2.map(f101352)), count: arr2.length };
+      const v5h8p5P = tmp3(4367)["5h8p5P"];
       listFormat = new Intl.ListFormat(LocaleStore.locale);
       str2 = formatToPlainString(v5h8p5P, obj2);
     }
     const obj3 = { platforms_info: str2 };
     items = [format(Q0dHYO, obj3), ];
-    const intl2 = tmp(1113).intl;
-    items[1] = intl2.format(_modDef4251.Ufm9XX, obj);
+    const intl2 = tmp(1114).intl;
+    items[1] = intl2.format(_modDef4367.Ufm9XX, obj);
     items1 = items;
   } else {
     items1 = [format(tmp4.Ufm9XX, obj)];
@@ -185,7 +185,7 @@ export function getRedeemPurchaseDescriptionForApplication(name) {
   const format = intl.format;
   const id = name.id;
   const obj = { applicationName: name, platforms_info: str };
-  const fO4b1C = _modDef4251.fO4b1C;
+  const fO4b1C = _modDef4367.fO4b1C;
   if (null == id) {
     arr = items;
   } else {
@@ -199,8 +199,8 @@ export function getRedeemPurchaseDescriptionForApplication(name) {
     const _Intl = Intl;
     const self = this;
     const self2 = this;
-    const obj2 = { platforms: listFormat.format(arr.map(f99990)), count: arr.length };
-    const v5h8p5P = _modDef4251["5h8p5P"];
+    const obj2 = { platforms: listFormat.format(arr.map(f101352)), count: arr.length };
+    const v5h8p5P = _modDef4367["5h8p5P"];
     listFormat = new Intl.ListFormat(LocaleStore.locale);
     str = formatToPlainString(v5h8p5P, obj2);
   }
@@ -214,7 +214,7 @@ export function getGiftLinkAccountDescriptionForApplication(name, hasAlreadyLink
   let vyAtfo;
   hasAlreadyLinked = hasAlreadyLinked.hasAlreadyLinked;
   name = name.name;
-  const tmp3 = _modDef4251;
+  const tmp3 = _modDef4367;
   if (hasAlreadyLinked) {
     vyAtfo = tmp3.yqAKVO;
     tmp4 = tmp;
@@ -239,8 +239,8 @@ export function getGiftLinkAccountDescriptionForApplication(name, hasAlreadyLink
     const _Intl = Intl;
     const self = this;
     const self2 = this;
-    const obj2 = { platforms: listFormat.format(arr.map(f99990)), count: arr.length };
-    const v5h8p5P = tmp4(4251)["5h8p5P"];
+    const obj2 = { platforms: listFormat.format(arr.map(f101352)), count: arr.length };
+    const v5h8p5P = tmp4(4367)["5h8p5P"];
     listFormat = new Intl.ListFormat(LocaleStore.locale);
     str = formatToPlainString(v5h8p5P, obj2);
   }

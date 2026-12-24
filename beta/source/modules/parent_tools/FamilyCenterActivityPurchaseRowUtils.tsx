@@ -1,43 +1,46 @@
-// Module ID: 16982
-// Function ID: 16983
+// Module ID: 17409
+// Function ID: 17410
 // Name: FamilyCenterActivityPurchaseRowUtils
-// Dependencies: [8357, 8358, 1391, 2118, 1113, 2881, 1416, 2]
+// Dependencies: [8525, 8526, 1394, 2121, 1114, 2933, 1419, 2183, 2]
 // Exports: getAvatarDecorationPreviewUrl, getProfileEffectPreviewUrl, getPurchaseDisplayInfo, isGuildBoostSubscription
 
-// Module 16982 (FamilyCenterActivityPurchaseRowUtils)
-import AvatarUtils from "AvatarUtils" /* 1416 */;
-import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8357 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8358 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+// Module 17409 (FamilyCenterActivityPurchaseRowUtils)
+import AvatarUtils from "AvatarUtils" /* 1419 */;
+import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
+import PremiumUtils from "PremiumUtils" /* 2183 */;
+import _modDef2933 from "module_2933" /* 2933 */;
+import AvatarDecorationRecord from "AvatarDecorationRecord" /* 8525 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8526 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
+let metroImportAll;
+let metroImportDefault;
 let metroRequire;
 function getCollectibleTypeName(type) {
   if (CollectiblesItemType.CollectiblesItemType.AVATAR_DECORATION === type) {
-    const intl5 = tmp(1113).intl;
-    return intl5.string(_modDef2881.obi47v);
+    const intl5 = tmp(1114).intl;
+    return intl5.string(_modDef2933.obi47v);
   } else if (CollectiblesItemType.CollectiblesItemType.PROFILE_EFFECT === type) {
-    const intl4 = tmp(1113).intl;
-    return intl4.string(_modDef2881.RX8BMR);
+    const intl4 = tmp(1114).intl;
+    return intl4.string(_modDef2933.RX8BMR);
   } else if (CollectiblesItemType.CollectiblesItemType.NAMEPLATE === type) {
-    const intl3 = tmp(1113).intl;
-    return intl3.string(_modDef2881.nNGEHk);
+    const intl3 = tmp(1114).intl;
+    return intl3.string(_modDef2933.nNGEHk);
   } else if (CollectiblesItemType.CollectiblesItemType.BUNDLE === type) {
-    const intl2 = tmp(1113).intl;
-    return intl2.string(_modDef2881.VS1fKo);
+    const intl2 = tmp(1114).intl;
+    return intl2.string(_modDef2933.VS1fKo);
   } else if (CollectiblesItemType.CollectiblesItemType.PROFILE_FRAME === type) {
-    const intl = tmp(1113).intl;
-    return intl.string(_modDef2881.JiIY1l);
+    const intl = tmp(1114).intl;
+    return intl.string(_modDef2933.JiIY1l);
   } else {
     return "";
   }
 }
 const isAvatarDecorationRecord = AvatarDecorationRecord.isAvatarDecorationRecord;
 const isProfileEffectRecord = ProfileEffectRecord.isProfileEffectRecord;
-({ PremiumSubscriptionSKUs: hasOwnProperty, SubscriptionPlanInfo: metroRequire } = PremiumConstants);
+({ PREMIUM_GUILD_SUBSCRIPTION_PLANS: hasOwnProperty, PREMIUM_PLANS: metroRequire, PremiumSubscriptionSKUs: metroImportDefault, SubscriptionPlanInfo: metroImportAll } = PremiumConstants);
 const result = size.fileFinishedImporting("modules/parent_tools/FamilyCenterActivityPurchaseRowUtils.tsx");
 
 export const PREVIEW_SIZE = 40;
@@ -76,27 +79,33 @@ export function isGuildBoostSubscription(subscriptionPlanId) {
     return false;
   } else {
     let skuId;
-    if (metroRequire[subscriptionPlanId] != null) {
+    if (metroImportAll[subscriptionPlanId] != null) {
       skuId = tmp2.skuId;
     }
-    return skuId === hasOwnProperty.GUILD;
+    return skuId === metroImportDefault.GUILD;
   }
 }
 export function getPurchaseDisplayInfo(name, subscriptionPlanId) {
-  let displayName;
+  let displayName2;
   let typeName;
   const isSubscription = null != subscriptionPlanId;
   if (null != name) {
-    displayName = name.name;
+    displayName2 = name.name;
     typeName = getCollectibleTypeName(name.type);
-  } else if (isSubscription) {
-    if (null != subscriptionPlanId) {
+  } else {
+    const tmp2 = isSubscription && null != subscriptionPlanId;
+    if (tmp2) {
+      if (metroRequire.has(subscriptionPlanId)) {
+        const obj = PremiumUtils;
+        let displayName = obj.getDisplayName(subscriptionPlanId);
+        displayName2 = displayName;
+      }
       let name1;
-      if (metroRequire[subscriptionPlanId] != null) {
-        name1 = tmp4.name;
+      if (metroImportAll[subscriptionPlanId] != null) {
+        name1 = tmp10.name;
       }
       displayName = name1;
     }
   }
-  return { displayName, typeName, isSubscription };
+  return { displayName: displayName2, typeName, isSubscription };
 }

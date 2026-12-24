@@ -1,15 +1,16 @@
-// Module ID: 8629
-// Function ID: 8630
+// Module ID: 8803
+// Function ID: 8804
 // Name: useDiscountOffer
-// Dependencies: [32, 19, 1389, 6057, 1391, 504, 2180, 5087, 2]
+// Dependencies: [32, 19, 1392, 6219, 1394, 1071, 504, 2183, 5244, 2]
 // Exports: default
 
-// Module 8629 (useDiscountOffer)
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+// Module 8803 (useDiscountOffer)
+import Constants from "Constants" /* 1071 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
-import UserOfferStore from "UserOfferStore" /* 6057 */;
+import UserStore from "UserStore" /* 1392 */;
+import UserOfferStore from "UserOfferStore" /* 6219 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -18,6 +19,7 @@ let _require;
 let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
 const CHURN_DISCOUNT_IDS = PremiumConstants.CHURN_DISCOUNT_IDS;
+const MAX_TIMEOUT_MS = Constants.MAX_TIMEOUT_MS;
 const result = size.fileFinishedImporting("modules/premium/hooks/useDiscountOffer.tsx");
 
 export default function useDiscountOffer(arg0, arg1) {
@@ -28,9 +30,9 @@ export default function useDiscountOffer(arg0, arg1) {
   let stateFromStores;
   _require = arg0;
   let tmp = _require;
-  let tmp2 = stateFromStores;
   let obj = require("get initialized");
   const items = [UserOfferStore];
+  const tmp2 = stateFromStores;
   stateFromStores = obj.useStateFromStores(items, () => UserOfferStore.getUserDiscountOffer(closure_0));
   let hasExpiredResult;
   const useState = react.useState;
@@ -44,74 +46,76 @@ export default function useDiscountOffer(arg0, arg1) {
   }
   const tmp5 = _slicedToArray(useState(tmp4), 2);
   _slicedToArray = tmp5[1];
+  const tmp6 = null != arg0 && tmp5[0] === arg0;
   react = tmp6;
   const items1 = [UserStore];
   let hasItem = null != arg0;
-  const tmpResult = tmp(tmp2[5]);
+  const tmpResult = tmp(tmp2[6]);
   const stateFromStores1 = tmpResult.useStateFromStores(items1, () => {
-    const obj = closure_0(stateFromStores[6]);
+    const obj = closure_0(stateFromStores[7]);
     return obj.isPremium(currentUser.getCurrentUser());
   });
   if (hasItem) {
     hasItem = CHURN_DISCOUNT_IDS.includes(arg0);
   }
-  const items2 = [null != arg0 && tmp5[0] === arg0, stateFromStores];
+  const items2 = [tmp6, stateFromStores];
   const effect = obj3.useEffect(function() {
-    const f141949 = () => {
-      const tmp = closure_3;
-      if (!tmp) {
-        const tmp2 = stateFromStores;
-        if (stateFromStores.hasExpired()) {
-          closure_2(tmp2.discountId);
+    const f144079 = () => {
+      if (stateFromStores.hasExpired()) {
+        closure_2(stateFromStores.discountId);
+      } else {
+        let hasAcknowledgedResult;
+        if (stateFromStores != null) {
+          hasAcknowledgedResult = obj.hasAcknowledged();
+        }
+        if (hasAcknowledgedResult) {
+          let num = 0;
+          if (null != stateFromStores.expiresAt) {
+            const expiresAt = obj.expiresAt;
+            const _Date = Date;
+            const time = expiresAt.getTime();
+            num = time - Date.now();
+          }
+          const obj2 = timeout;
+          if (timeout != null) {
+            const _Math = Math;
+            obj2.start(Math.min(num, MAX_TIMEOUT_MS), f144079);
+          }
         }
       }
+    };
+    const tmp = closure_3;
+    if (!tmp) {
+      const obj = stateFromStores;
       let hasAcknowledgedResult;
       if (stateFromStores != null) {
         hasAcknowledgedResult = obj.hasAcknowledged();
       }
       if (hasAcknowledgedResult) {
-        let num = 0;
-        if (null != stateFromStores.expiresAt) {
-          const expiresAt = obj.expiresAt;
-          const _Date = Date;
-          const time = expiresAt.getTime();
-          num = time - Date.now();
+        const self = this;
+        const self2 = this;
+        const timeout = new closure_0(stateFromStores[8]).Timeout();
+        let hasAcknowledgedResult1;
+        if (obj != null) {
+          hasAcknowledgedResult1 = obj.hasAcknowledged();
         }
-        const obj2 = timeout;
-        if (timeout != null) {
-          obj2.start(num, f141949);
+        if (hasAcknowledgedResult1) {
+          let num = 0;
+          if (null != obj.expiresAt) {
+            let expiresAt = obj.expiresAt;
+            let _Date = Date;
+            let time = expiresAt.getTime();
+            num = time - Date.now();
+          }
+          let _Math = Math;
+          timeout.start(Math.min(num, MAX_TIMEOUT_MS), f144079);
         }
+        return () => timeout.stop();
       }
-    };
-    const obj = stateFromStores;
-    let hasAcknowledgedResult;
-    if (stateFromStores != null) {
-      hasAcknowledgedResult = obj.hasAcknowledged();
-    }
-    if (hasAcknowledgedResult) {
-      let tmp2 = closure_0;
-      const self = this;
-      const self2 = this;
-      const timeout = new closure_0(stateFromStores[7]).Timeout();
-      let hasAcknowledgedResult1;
-      if (obj != null) {
-        hasAcknowledgedResult1 = obj.hasAcknowledged();
-      }
-      if (hasAcknowledgedResult1) {
-        let num = 0;
-        if (null != obj.expiresAt) {
-          let expiresAt = obj.expiresAt;
-          let _Date = Date;
-          let time = expiresAt.getTime();
-          num = time - Date.now();
-        }
-        timeout.start(num, f141949);
-      }
-      return () => timeout.stop();
     }
   }, items2);
   let tmp11 = null;
-  if (!(null != arg0 && tmp5[0] === arg0)) {
+  if (!tmp6) {
     if (stateFromStores1) {
       const tmp12 = arg1;
       if (!tmp12) {

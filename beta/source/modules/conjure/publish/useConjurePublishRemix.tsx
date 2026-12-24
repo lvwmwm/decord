@@ -1,11 +1,11 @@
-// Module ID: 19117
-// Function ID: 19118
+// Module ID: 19547
+// Function ID: 19548
 // Name: useConjurePublishRemix
-// Dependencies: [32, 19, 13923, 2]
+// Dependencies: [32, 19, 11067, 2]
 // Exports: default
 
-// Module 19117 (useConjurePublishRemix)
-import useConjureSharingModeDefault from "useConjureSharingMode" /* 13923 */;
+// Module 19547 (useConjurePublishRemix)
+import useConjureSharingModeDefault from "useConjureSharingMode" /* 11067 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -13,21 +13,17 @@ import size from "module_2" /* 2 */;
 const result = size.fileFinishedImporting("modules/conjure/publish/useConjurePublishRemix.tsx");
 
 export default function useConjurePublishRemix(arg0) {
-  let callback;
+  let first;
   let tmp4;
-  const tmp = useConjureSharingModeDefault(arg0);
-  const tmp2 = _slicedToArray(react.useState(null), 2);
-  let first = tmp2[0];
-  const mode = tmp.mode;
+  const tmp = useConjureSharingModeDefault(arg0, { loadShareLinks: false });
+  [first, tmp4] = react.useState(null);
+  const access = tmp.access;
   let canChange = tmp.canChange;
   const changeMode = tmp.changeMode;
-  const items = [first, mode, canChange, changeMode];
-  const project = tmp.project;
-  const obj = { options: tmp.options, value: first, setValue: tmp4, canChange, loading: null != project && null == mode && !tmp.loadFailed, loadFailed: tmp.loadFailed && null == mode, reload: tmp.reload, save: callback };
-  tmp4 = tmp2[1];
-  callback = react.useCallback(() => {
+  const items = [first, access, canChange, changeMode];
+  const callback = react.useCallback(() => {
     if (null != first) {
-      if (first !== mode) {
+      if (first !== access) {
         let resolved;
         const tmp3 = canChange;
         if (tmp3) {
@@ -39,8 +35,9 @@ export default function useConjurePublishRemix(arg0) {
     resolved = Promise.resolve(true);
   }, items);
   if (first == null) {
-    first = mode;
+    first = access;
   }
+  const obj = { value: first, setValue: tmp4, canChange, save: callback };
   if (canChange) {
     canChange = !tmp.changing;
   }

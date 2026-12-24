@@ -1,20 +1,21 @@
-// Module ID: 14793
-// Function ID: 14794
+// Module ID: 15184
+// Function ID: 15185
 // Name: MediaModalOverlayFooterAction
-// Dependencies: [19, 17, 21, 5244, 575, 7625, 1381, 5748, 14786, 5776, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 9132, 7788, 1383, 5909, 15177, 5937, 2]
 // Exports: MediaModalOverlayFooterAction
 
-// Module 14793 (MediaModalOverlayFooterAction)
+// Module 15184 (MediaModalOverlayFooterAction)
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import VisualEffectViewDefault from "VisualEffectView" /* 5748 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
-import MediaViewerThumbnailsDefault from "MediaViewerThumbnails" /* 14786 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import VisualEffectViewDefault from "VisualEffectView" /* 5909 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7788 */;
+import useMediaViewerSyncer from "useMediaViewerSyncer" /* 9132 */;
+import MediaViewerThumbnailsDefault from "MediaViewerThumbnails" /* 15177 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -37,37 +38,39 @@ const result = size.fileFinishedImporting("modules/media_viewer/native/component
 export function MediaModalOverlayFooterAction(arg0) {
   let footerAction;
   let items1;
-  let obj5;
+  let obj6;
   let sliderElement;
   let syncer;
-  let tmp3Result;
+  let tmp5Result;
   ({ footerAction, sliderElement, syncer } = arg0);
   const tmp = closure_8();
+  const obj = useMediaViewerSyncer;
+  const hasThumbnails = obj.useHasThumbnails(syncer);
   const rect = { bottom: true, left: true, right: true, style: tmp.container, children: items1 };
   const SafeAreaPaddingView = common_SafeAreaView.SafeAreaPaddingView;
   if (null != sliderElement) {
-    const tmp4Result = PlatformUtils;
-    let isIOSResult = tmp4Result.isIOS();
+    const tmp2Result = PlatformUtils;
+    let isIOSResult = tmp2Result.isIOS();
     const tmp7 = metroRequire;
     if (isIOSResult) {
-      const obj = { blurTheme: "dark", style: absoluteFill.absoluteFill };
-      isIOSResult = hasOwnProperty(VisualEffectViewDefault, obj);
+      const obj2 = { blurTheme: "dark", style: absoluteFill.absoluteFill };
+      isIOSResult = hasOwnProperty(VisualEffectViewDefault, obj2);
     }
     const items = [isIOSResult, sliderElement, ];
     let tmp12 = null;
-    if (syncer.sources.length > 1) {
-      const obj2 = { syncer };
-      tmp12 = hasOwnProperty(MediaViewerThumbnailsDefault, obj2);
+    if (hasThumbnails) {
+      const obj3 = { syncer };
+      tmp12 = hasOwnProperty(MediaViewerThumbnailsDefault, obj3);
     }
-    const obj3 = { children: items };
+    const obj4 = { children: items };
     items[2] = tmp12;
-    tmp3Result = tmp3(tmp7, obj3);
+    tmp5Result = tmp5(tmp7, obj4);
   } else {
-    tmp3Result = null;
+    tmp5Result = null;
   }
-  items1 = [tmp3Result, ];
-  const obj4 = { style: tmp.buttonContainer, children: hasOwnProperty(components_Button_Button.Button, obj5) };
-  obj5 = { size: "lg", text: footerAction.text, onPress: footerAction.onPress };
-  items1[1] = hasOwnProperty(React3, obj4);
+  items1 = [tmp5Result, ];
+  const obj5 = { style: tmp.buttonContainer, children: hasOwnProperty(components_Button_Button.Button, obj6) };
+  obj6 = { size: "lg", text: footerAction.text, onPress: footerAction.onPress };
+  items1[1] = hasOwnProperty(React3, obj5);
   return metroImportDefault(SafeAreaPaddingView, rect);
 }

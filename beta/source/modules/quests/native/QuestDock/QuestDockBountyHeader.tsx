@@ -1,19 +1,19 @@
-// Module ID: 17374
-// Function ID: 17375
+// Module ID: 17800
+// Function ID: 17801
 // Name: QuestDockBountyHeader
-// Dependencies: [19, 17, 6106, 17242, 21, 575, 5244, 17276, 17243, 1659, 5773, 8923, 17369, 17239, 17261, 6109, 9752, 17355, 17350, 1381, 5958, 5762, 6866, 1113, 2]
+// Dependencies: [19, 17, 6269, 17665, 21, 575, 5396, 17699, 17666, 1662, 5934, 9109, 17795, 17662, 17684, 6272, 9943, 17781, 17776, 1383, 6119, 5923, 7029, 1114, 2]
 
-// Module 17374 (QuestDockBountyHeader)
+// Module 17800 (QuestDockBountyHeader)
 import nativeDefault from "native" /* 575 */;
-import QuestConstants from "QuestConstants" /* 6106 */;
-import QuestTypes from "QuestTypes" /* 6109 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
-import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17261 */;
+import QuestConstants from "QuestConstants" /* 6269 */;
+import QuestTypes from "QuestTypes" /* 6272 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9943 */;
+import QuestDisclosureModalActionCreatorsDefault from "QuestDisclosureModalActionCreators" /* 17684 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import QuestDockConstants from "QuestDockConstants" /* 17242 */;
+import QuestDockConstants from "QuestDockConstants" /* 17665 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT;
@@ -29,6 +29,7 @@ let size;
 const QuestDockMode = QuestConstants.QuestDockMode;
 ({ QUEST_DOCK_COLLAPSED_HEADER_PADDING_LEFT, QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED: metroRequire } = QuestDockConstants);
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
+const EXPANDED = QuestDockMode.EXPANDED;
 const PX_32 = nativeDefault.space.PX_32;
 const PX_12 = nativeDefault.space.PX_12;
 let createStyles = createStyles_mod;
@@ -38,9 +39,9 @@ createStyles = createStyles.createStyles;
 size = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.sm, flexGrow: 0, flexShrink: 0, height: PX_32, width: PX_32 };
 obj3 = {};
 const merged = Object.assign(StyleSheet.absoluteFillObject);
-let closure_9 = createStyles(obj);
-let closure_10 = { code: "(function QuestDockBountyHeaderTsx1(){let[withSpring,activeQuestDockMode,QuestDockMode,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED]=this.__closure;return{opacity:withSpring(activeQuestDockMode.get()===QuestDockMode.EXPANDED?0:1,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)};})" };
-let closure_11 = { code: "(function QuestDockBountyHeaderTsx2(){let[withSpring,activeQuestDockMode,QuestDockMode,PROMOTED_LABEL_OPACITY,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED]=this.__closure;return{opacity:withSpring(activeQuestDockMode.get()===QuestDockMode.EXPANDED?PROMOTED_LABEL_OPACITY:0,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)};})" };
+let closure_10 = createStyles(obj);
+let closure_11 = { code: "(function QuestDockBountyHeaderTsx1(){let[withSpring,activeQuestDockMode,QUEST_DOCK_MODE_EXPANDED,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED]=this.__closure;return{opacity:withSpring(activeQuestDockMode.get()===QUEST_DOCK_MODE_EXPANDED?0:1,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)};})" };
+let closure_12 = { code: "(function QuestDockBountyHeaderTsx2(){let[withSpring,activeQuestDockMode,QUEST_DOCK_MODE_EXPANDED,PROMOTED_LABEL_OPACITY,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED]=this.__closure;return{opacity:withSpring(activeQuestDockMode.get()===QUEST_DOCK_MODE_EXPANDED?PROMOTED_LABEL_OPACITY:0,QUEST_DOCK_MODE_CHANGE_PHYSICS_CLAMPED)};})" };
 const memoResult = react.memo(function QuestDockBountyHeader() {
   let PressableOpacity;
   let Text;
@@ -82,16 +83,16 @@ const memoResult = react.memo(function QuestDockBountyHeader() {
   let tmp = width;
   let obj = width(bountyCreative[7]);
   const questDockBounty = obj.useQuestDockBounty();
-  const tmp4 = closure_9();
+  const tmp4 = closure_10();
   const productName = questDockBounty.productName;
   let obj2 = react;
   const activeQuestDockMode = react.useContext(width(bountyCreative[8]).QuestDockGestureContext).activeQuestDockMode;
-  const items = [closure_10, , , , ];
+  const items = [closure_11, , , , ];
   const useAnimatedStyle = width(bountyCreative[9]).useAnimatedStyle;
   width(bountyCreative[9]);
   items[1] = width(bountyCreative[10]).withSpring;
   items[2] = activeQuestDockMode;
-  items[3] = QuestDockMode;
+  items[3] = EXPANDED;
   items[4] = closure_6;
   let c0;
   let c1;
@@ -102,7 +103,7 @@ const memoResult = react.memo(function QuestDockBountyHeader() {
     constructor() {
       let num = 1;
       const tmp = c0;
-      if (_undefined.get() === _undefined2.EXPANDED) {
+      if (_undefined.get() === c2) {
         num = 0;
       }
       const obj = { opacity: tmp(num, c3) };
@@ -111,15 +112,15 @@ const memoResult = react.memo(function QuestDockBountyHeader() {
   }
   const items1 = [tmp9, tmp10, tmp11, tmp12];
   QuestDockBountyHeaderTsx1.__closure = items1;
-  QuestDockBountyHeaderTsx1.__workletHash = 10424459914452;
+  QuestDockBountyHeaderTsx1.__workletHash = 4915103954045;
   QuestDockBountyHeaderTsx1.__initData = tmp8;
   const animatedStyle = useAnimatedStyle(QuestDockBountyHeaderTsx1);
-  const items2 = [closure_11, , , , , ];
+  const items2 = [closure_12, , , , , ];
   const useAnimatedStyle2 = tmp(bountyCreative[9]).useAnimatedStyle;
   tmp(bountyCreative[9]);
   items2[1] = tmp(bountyCreative[10]).withSpring;
   items2[2] = activeQuestDockMode;
-  items2[3] = QuestDockMode;
+  items2[3] = EXPANDED;
   items2[4] = 0.7;
   items2[5] = closure_6;
   c0 = undefined;
@@ -132,7 +133,7 @@ const memoResult = react.memo(function QuestDockBountyHeader() {
     constructor() {
       let num = 0;
       const tmp = c0;
-      if (_undefined.get() === _undefined2.EXPANDED) {
+      if (_undefined.get() === c2) {
         num = c3;
       }
       const obj = { opacity: tmp(num, c4) };
@@ -141,7 +142,7 @@ const memoResult = react.memo(function QuestDockBountyHeader() {
   }
   const items3 = [tmp16, tmp17, tmp18, tmp19, tmp20];
   QuestDockBountyHeaderTsx2.__closure = items3;
-  QuestDockBountyHeaderTsx2.__workletHash = 15710355794986;
+  QuestDockBountyHeaderTsx2.__workletHash = 10626770064643;
   QuestDockBountyHeaderTsx2.__initData = tmp15;
   const animatedStyle2 = useAnimatedStyle2(QuestDockBountyHeaderTsx2);
   const tmp23 = height(bountyCreative[11])(activeQuestDockMode) === QuestDockMode.EXPANDED;

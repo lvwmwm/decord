@@ -1,20 +1,20 @@
-// Module ID: 14423
-// Function ID: 14424
+// Module ID: 14806
+// Function ID: 14807
 // Name: StageMusicManager
-// Dependencies: [5093, 2137, 5147, 5445, 6080, 5098, 14421, 10950, 504, 6090, 6084, 7620, 2]
+// Dependencies: [5248, 2140, 5300, 5588, 6243, 5252, 14804, 11385, 504, 6253, 6247, 7783, 2]
 // Exports: shouldShowStageMusicMuteButton, useShowStageMusicMuteButton
 
-// Module 14423 (StageMusicManager)
-import StageChannelParticipants from "StageChannelParticipants" /* 6084 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6080 */;
-import StageInstanceStore from "StageInstanceStore" /* 5098 */;
-import StageMusicStore from "StageMusicStore" /* 14421 */;
-import SoundUtils from "SoundUtils" /* 10950 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+// Module 14806 (StageMusicManager)
+import StageChannelParticipants from "StageChannelParticipants" /* 6247 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6243 */;
+import StageInstanceStore from "StageInstanceStore" /* 5252 */;
+import StageMusicStore from "StageMusicStore" /* 14804 */;
+import SoundUtils from "SoundUtils" /* 11385 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

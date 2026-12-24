@@ -1,9 +1,9 @@
-// Module ID: 9980
-// Function ID: 9981
+// Module ID: 10171
+// Function ID: 10172
 // Name: DiceRollConstants
 // Dependencies: [2]
 
-// Module 9980 (DiceRollConstants)
+// Module 10171 (DiceRollConstants)
 import size from "module_2" /* 2 */;
 
 const items = [4, 6, 8, 10, 12, 20];

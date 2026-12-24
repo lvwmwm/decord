@@ -1,17 +1,17 @@
-// Module ID: 18612
-// Function ID: 18613
+// Module ID: 19026
+// Function ID: 19027
 // Name: DiscoverServerCounts
-// Dependencies: [19, 17, 21, 5244, 575, 1113, 5762, 2689, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 1114, 5923, 2773, 2]
 // Exports: default
 
-// Module 18612 (DiscoverServerCounts)
+// Module 19026 (DiscoverServerCounts)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1113 */;
-import _modDef2689 from "module_2689" /* 2689 */;
+import intl5 from "intl" /* 1114 */;
+import _modDef2773 from "module_2773" /* 2773 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -116,15 +116,15 @@ export default function DiscoverServerCounts(arg0) {
   }
   let formatToPlainStringResult = null;
   if (isFiniteResult) {
-    const intl = tmp2(1113).intl;
+    const intl = tmp2(1114).intl;
     let obj = { count: members };
-    formatToPlainStringResult = intl.formatToPlainString(tmp2(1113).t.zRl6XR, obj);
+    formatToPlainStringResult = intl.formatToPlainString(tmp2(1114).t.zRl6XR, obj);
   }
   let formatToPlainStringResult1 = null;
   if (isFiniteResult1) {
-    const intl2 = tmp2(1113).intl;
+    const intl2 = tmp2(1114).intl;
     const obj2 = { membersOnline: online };
-    formatToPlainStringResult1 = intl2.formatToPlainString(tmp2(1113).t["LC+S+m"], obj2);
+    formatToPlainStringResult1 = intl2.formatToPlainString(tmp2(1114).t["LC+S+m"], obj2);
   }
   if (null != formatToPlainStringResult) {
     let tmp20Result = null;
@@ -136,12 +136,12 @@ export default function DiscoverServerCounts(arg0) {
       ({ dot: arr2[0], onlineDot: arr2[1] } = tmp);
       items2 = [hasOwnProperty(View, obj5), ];
       const obj6 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.countText, children: formatToPlainStringResult1 };
-      const Text = tmp2(5762).Text;
+      const Text = tmp2(5923).Text;
       const tmp23 = hasOwnProperty;
       if (null != tmp12) {
-        const intl3 = tmp2(1113).intl;
+        const intl3 = tmp2(1114).intl;
         const obj7 = { formattedCount: tmp12 };
-        formatToPlainStringResult1 = intl3.formatToPlainString(_modDef2689["1T9/af"], obj7);
+        formatToPlainStringResult1 = intl3.formatToPlainString(_modDef2773["1T9/af"], obj7);
       }
       items2[1] = tmp23(Text, obj6);
       tmp20Result = tmp20(tmp21, obj4);
@@ -155,12 +155,12 @@ export default function DiscoverServerCounts(arg0) {
       ({ dot: arr5[0], memberDot: arr5[1] } = tmp);
       items5 = [hasOwnProperty(View, obj9), ];
       const obj10 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.countText, children: formatToPlainStringResult };
-      const Text2 = tmp2(5762).Text;
+      const Text2 = tmp2(5923).Text;
       const tmp26 = hasOwnProperty;
       if (null != tmp7) {
-        const intl4 = tmp2(1113).intl;
+        const intl4 = tmp2(1114).intl;
         const obj11 = { formattedCount: tmp7 };
-        formatToPlainStringResult = intl4.formatToPlainString(_modDef2689.zLb6Nu, obj11);
+        formatToPlainStringResult = intl4.formatToPlainString(_modDef2773.zLb6Nu, obj11);
       }
       items5[1] = tmp26(Text2, obj10);
       tmp20Result3 = tmp20(tmp21, obj8);

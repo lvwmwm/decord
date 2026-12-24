@@ -1,11 +1,11 @@
-// Module ID: 19253
-// Function ID: 19254
+// Module ID: 19561
+// Function ID: 19562
 // Name: getInlineFramePresentation
-// Dependencies: [5435, 2]
+// Dependencies: [5578, 2]
 // Exports: default
 
-// Module 19253 (getInlineFramePresentation)
-import FramesConstants from "FramesConstants" /* 5435 */;
+// Module 19561 (getInlineFramePresentation)
+import FramesConstants from "FramesConstants" /* 5578 */;
 import size from "module_2" /* 2 */;
 
 const FrameLayoutModes = FramesConstants.FrameLayoutModes;

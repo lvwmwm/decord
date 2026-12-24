@@ -1,12 +1,12 @@
-// Module ID: 11595
-// Function ID: 11596
+// Module ID: 12015
+// Function ID: 12016
 // Name: getGameOrganizationInviteCtaState
-// Dependencies: [1113, 2685, 2]
+// Dependencies: [1114, 2769, 2]
 // Exports: default
 
-// Module 11595 (getGameOrganizationInviteCtaState)
-import intl6 from "intl" /* 1113 */;
-import _modDef2685 from "module_2685" /* 2685 */;
+// Module 12015 (getGameOrganizationInviteCtaState)
+import intl6 from "intl" /* 1114 */;
+import _modDef2769 from "module_2769" /* 2769 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organization_invites/getGameOrganizationInviteCtaState.tsx");
@@ -24,7 +24,7 @@ export default function getGameOrganizationInviteCtaState(displayNoun) {
   if (displayNoun.accepted) {
     let obj3;
     if (displayNoun.canGoToGuild) {
-      const obj2 = { kind: "go_to_server", label: intl5.string(_modDef2685.H1wMHV), actionable: true };
+      const obj2 = { kind: "go_to_server", label: intl5.string(_modDef2769.H1wMHV), actionable: true };
       intl5 = intl6.intl;
       obj3 = obj2;
     } else {
@@ -33,16 +33,16 @@ export default function getGameOrganizationInviteCtaState(displayNoun) {
     }
     obj = obj3;
   } else if (tmp2) {
-    const obj4 = { kind: "full", label: intl3.formatToPlainString(_modDef2685.rMimTG, obj5), actionable: false };
+    const obj4 = { kind: "full", label: intl3.formatToPlainString(_modDef2769.rMimTG, obj5), actionable: false };
     intl3 = intl6.intl;
     obj = obj4;
     obj5 = { displayNoun };
   } else if (tmp) {
-    const obj6 = { kind: "awaiting", label: intl2.string(_modDef2685.OkMPbI), actionable: false };
+    const obj6 = { kind: "awaiting", label: intl2.string(_modDef2769.OkMPbI), actionable: false };
     intl2 = intl6.intl;
     obj = obj6;
   } else {
-    obj = { kind: "join", label: intl.formatToPlainString(_modDef2685["Cz/ZUM"], obj7), actionable: true };
+    obj = { kind: "join", label: intl.formatToPlainString(_modDef2769["Cz/ZUM"], obj7), actionable: true };
     intl = intl6.intl;
     obj7 = { displayNoun };
   }

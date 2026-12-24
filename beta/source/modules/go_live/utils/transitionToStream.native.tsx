@@ -1,14 +1,14 @@
-// Module ID: 12055
-// Function ID: 12056
+// Module ID: 12512
+// Function ID: 12513
 // Name: transitionToStream
-// Dependencies: [5093, 5671, 5809, 9129, 2]
+// Dependencies: [5248, 5832, 5971, 9320, 2]
 // Exports: default
 
-// Module 12055 (transitionToStream)
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9129 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+// Module 12512 (transitionToStream)
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9320 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/go_live/utils/transitionToStream.native.tsx");

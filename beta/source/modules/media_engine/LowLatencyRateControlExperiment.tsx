@@ -1,11 +1,11 @@
-// Module ID: 16087
-// Function ID: 16088
+// Module ID: 16528
+// Function ID: 16529
 // Name: LowLatencyRateControlExperiment
-// Dependencies: [1454, 2]
+// Dependencies: [1457, 2]
 // Exports: getLowLatencyRateControlExperimentConfig
 
-// Module 16087 (LowLatencyRateControlExperiment)
-import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1454 */;
+// Module 16528 (LowLatencyRateControlExperiment)
+import apex_ApexExperimentDefault from "apex/ApexExperiment" /* 1457 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

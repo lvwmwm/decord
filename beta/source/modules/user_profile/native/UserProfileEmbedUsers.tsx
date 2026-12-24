@@ -1,12 +1,12 @@
-// Module ID: 11894
-// Function ID: 11895
+// Module ID: 12314
+// Function ID: 12315
 // Name: UserProfileEmbedUsers
-// Dependencies: [32, 5863, 11895, 2]
-// Exports: areUserProfileEmbedUsersEqual, collectUserProfileEmbedUserIds, getUserProfileEmbedUsers
+// Dependencies: [32, 6025, 12315, 8996, 12321, 2]
+// Exports: areUserProfileEmbedUsersEqual, collectUserProfileEmbedUserIds, getUnloadedUserProfileEmbedFrameSkuIds, getUserProfileEmbedUsers
 
-// Module 11894 (UserProfileEmbedUsers)
-import CodedLink from "CodedLink" /* 5863 */;
-import UserProfileEmbedCard from "UserProfileEmbedCard" /* 11895 */;
+// Module 12314 (UserProfileEmbedUsers)
+import CodedLink from "CodedLink" /* 6025 */;
+import UserProfileEmbedCard from "UserProfileEmbedCard" /* 12315 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -14,10 +14,12 @@ let set;
 
 const items = [];
 let map = new Map();
+const items1 = [];
 let result = size.fileFinishedImporting("modules/user_profile/native/UserProfileEmbedUsers.tsx");
 
 export const NO_USER_PROFILE_EMBED_USER_IDS = items;
 export const NO_USER_PROFILE_EMBED_USERS = map;
+export const NO_USER_PROFILE_EMBED_FRAME_SKU_IDS = items1;
 export function collectUserProfileEmbedUserIds(arr) {
   set = new Set();
   const item = arr.forEach((getContentMessage) => {
@@ -56,6 +58,45 @@ export function getUserProfileEmbedUsers(arg0, guild_id, id) {
     }
     return map;
   }
+}
+export function getUnloadedUserProfileEmbedFrameSkuIds(arg0, guildId) {
+  let arr;
+  set = new Set();
+  const iter = arg0[Symbol.iterator]();
+  const nextResult = iter.next();
+  while (iter !== undefined) {
+    let tmp3 = require;
+    let tmp2 = nextResult;
+    let obj2 = UserProfileEmbedCard;
+    if (!obj2.isUserProfileEmbedRestricted(nextResult)) {
+      let tmp3Result = tmp3(8996);
+      let displayProfile = tmp3Result.getDisplayProfile(tmp2, guildId);
+      let skuId;
+      if (displayProfile != null) {
+        let profileFrame = displayProfile.profileFrame;
+        if (profileFrame != null) {
+          skuId = profileFrame.skuId;
+        }
+      }
+      let tmp8 = skuId;
+      let tmp9 = null != skuId;
+      if (tmp9) {
+        let tmp3Result2 = tmp3(12321);
+        tmp9 = null == tmp3Result2.getUserProfileEmbedProfileFrame(tmp8);
+      }
+      if (tmp9) {
+        let addResult = set.add(tmp8);
+      }
+    }
+    continue;
+  }
+  if (0 === set.size) {
+    arr = items1;
+  } else {
+    const _Array = Array;
+    arr = Array.from(set);
+  }
+  return arr;
 }
 export function areUserProfileEmbedUsersEqual(size, size2) {
   if (size === size2) {

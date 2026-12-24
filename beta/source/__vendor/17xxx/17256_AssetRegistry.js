@@ -1,10 +1,10 @@
 // Module ID: 17256
 // Function ID: 17257
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 17256 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "3ba857c31c01ecf1567374bfd4da8171", name: "RedoIcon", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/images", width: 92, height: 92, scales: [2], hash: "f7554503ce3d782dd42ebcfb917a0839", name: "googleauth-logo", type: "png" });

@@ -1,12 +1,12 @@
-// Module ID: 5877
-// Function ID: 5878
+// Module ID: 6039
+// Function ID: 6040
 // Name: scopes
-// Dependencies: [1113, 5878, 2]
+// Dependencies: [1114, 6040, 2]
 // Exports: getScopeNames, getSecurityMessage, isSocialLayerUmbrellaScope
 
-// Module 5877 (scopes)
-import intl66 from "intl" /* 1113 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
+// Module 6039 (scopes)
+import intl66 from "intl" /* 1114 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 6040 */;
 import size from "module_2" /* 2 */;
 
 let items = [
@@ -328,9 +328,9 @@ export function getSecurityMessage(scopes) {
         const SCOPES_CAN_READ_MESSAGES = OAuth2Scopes.OAuth2ScopesSets.SCOPES_CAN_READ_MESSAGES;
         return SCOPES_CAN_READ_MESSAGES.has(item);
       });
-      const intl = tmp(1113).intl;
+      const intl = tmp(1114).intl;
       const format = intl.format;
-      const t = tmp(1113).t;
+      const t = tmp(1114).t;
       if (someResult) {
         formatResult = format(t.Soy7jJ, {});
       } else {
@@ -339,6 +339,6 @@ export function getSecurityMessage(scopes) {
     }
     return formatResult;
   }
-  const intl2 = tmp(1113).intl;
-  formatResult = intl2.format(tmp(1113).t.o0GMBD, {});
+  const intl2 = tmp(1114).intl;
+  formatResult = intl2.format(tmp(1114).t.o0GMBD, {});
 }

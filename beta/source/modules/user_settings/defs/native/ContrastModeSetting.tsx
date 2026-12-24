@@ -1,19 +1,19 @@
-// Module ID: 17605
-// Function ID: 17606
+// Module ID: 18031
+// Function ID: 18032
 // Name: ContrastModeSetting
-// Dependencies: [19, 5245, 8486, 21, 16379, 17501, 13134, 11884, 1113, 1188, 2]
+// Dependencies: [19, 5397, 8656, 21, 16819, 17927, 12424, 12305, 1114, 1189, 2]
 
-// Module 17605 (ContrastModeSetting)
+// Module 18031 (ContrastModeSetting)
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import CirclePlusIcon from "CirclePlusIcon" /* 13134 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16379 */;
-import CircleMinusIcon from "CircleMinusIcon" /* 17501 */;
+import intl2 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import SettingsConstants from "SettingsConstants" /* 8656 */;
+import CirclePlusIcon from "CirclePlusIcon" /* 12424 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16819 */;
+import CircleMinusIcon from "CircleMinusIcon" /* 17927 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

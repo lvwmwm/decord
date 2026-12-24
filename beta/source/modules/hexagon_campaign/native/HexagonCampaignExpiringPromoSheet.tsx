@@ -1,19 +1,19 @@
-// Module ID: 20003
-// Function ID: 20004
+// Module ID: 20331
+// Function ID: 20332
 // Name: HexagonCampaignExpiringPromoSheet
-// Dependencies: [19, 5269, 1071, 5090, 21, 16599, 6109, 5771, 9752, 10252, 10129, 16713, 10808, 19999, 1113, 4765, 5762, 10079, 2]
+// Dependencies: [19, 5421, 1071, 5243, 21, 17026, 6272, 5932, 9943, 10446, 10322, 17143, 11002, 20327, 1114, 4881, 5923, 10272, 2]
 // Exports: default
 
-// Module 20003 (HexagonCampaignExpiringPromoSheet)
+// Module 20331 (HexagonCampaignExpiringPromoSheet)
 import Fragment from "Fragment" /* 21 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import QuestTypes from "QuestTypes" /* 6109 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10129 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10252 */;
-import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 16599 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5421 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import QuestTypes from "QuestTypes" /* 6272 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9943 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10322 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10446 */;
+import HexagonCampaignAnalytics from "HexagonCampaignAnalytics" /* 17026 */;
 import react_mod from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -87,5 +87,5 @@ export default function HexagonCampaignExpiringPromoSheet(markAsDismissed) {
   ({ text: intl3.string(markAsDismissed(callback[14]).t.hIVbiP), onPress: callback1, shiny: false });
   require("NitroUpsellButton");
   intl3 = markAsDismissed(callback[14]).intl;
-  return <PromoSheet illustration={null} title={intl.string(require("module_4765").sL4EQm)} description={intl2.format(require("module_4765")["8WoUjt"], obj4)} onDismiss={callback2} actions={null} />;
+  return <PromoSheet illustration={null} title={intl.string(require("module_4881").sL4EQm)} description={intl2.format(require("module_4881")["8WoUjt"], obj4)} onDismiss={callback2} actions={null} />;
 };

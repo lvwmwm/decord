@@ -1,17 +1,16 @@
-// Module ID: 10875
-// Function ID: 10876
+// Module ID: 11075
+// Function ID: 11076
 // Name: ConjurePublishEvalTypes
 // Dependencies: [2]
 // Exports: conjurePublishEvalShowAfter, conjurePublishEvalShowAt, isConjurePublishEvalExpired
 
-// Module 10875 (ConjurePublishEvalTypes)
+// Module 11075 (ConjurePublishEvalTypes)
 import size from "module_2" /* 2 */;
 
 let c0 = 120000;
 let c1 = 604800000;
 const result = size.fileFinishedImporting("modules/conjure/publish_eval/ConjurePublishEvalTypes.tsx");
 
-export const CONJURE_PUBLISH_EVAL_GUILD_IDS = ["1564353503839784973", "1570573740985548912"];
 export const CONJURE_PUBLISH_EVAL_FEEDBACK_MAX_LENGTH = 2000;
 export const CONJURE_PUBLISH_EVAL_COOLDOWN_MS = 259200000;
 export const CONJURE_PUBLISH_EVAL_SOAK_MS = 120000;

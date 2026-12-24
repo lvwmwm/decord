@@ -1,20 +1,22 @@
-// Module ID: 16474
-// Function ID: 16475
+// Module ID: 16915
+// Function ID: 16916
 // Name: activities
-// Dependencies: [5, 1071, 16412, 16411, 14364, 2157, 7791, 7785, 5442, 5441, 7844, 2]
+// Dependencies: [5, 6081, 1071, 16853, 16852, 14747, 2160, 7959, 7953, 5585, 5584, 8014, 2]
 
-// Module 16474 (activities)
-import RPCHelpers from "RPCHelpers" /* 14364 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16411 */;
+// Module 16915 (activities)
+import Constants2 from "Constants" /* 6081 */;
+import RPCHelpers from "RPCHelpers" /* 14747 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16852 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16412 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16853 */;
 import size from "module_2" /* 2 */;
 
 let c5, closure_2, constants;
 
 let RPCCommands;
 let closure_4;
+const RPC_EMBEDDED_APP_SCOPE = Constants2.RPC_EMBEDDED_APP_SCOPE;
 ({ RPCCommands, RPCErrors: closure_4 } = Constants);
 let obj = {};
 const GET_ACTIVITY_INSTANCE_CONNECTED_PARTICIPANTS = RPCCommands.GET_ACTIVITY_INSTANCE_CONNECTED_PARTICIPANTS;
@@ -33,7 +35,7 @@ obj[GET_ACTIVITY_INSTANCE_CONNECTED_PARTICIPANTS] = CONTEXT_MENU_ICON_NAMES.crea
 const REQUEST_PROXY_TICKET_REFRESH = RPCCommands.REQUEST_PROXY_TICKET_REFRESH;
 CONTEXT_MENU_ICON_NAMES = CONTEXT_MENU_ICON_NAMES_mod;
 let obj3 = {
-  scope: activityInstanceConnectedParticipants.activityInstanceConnectedParticipantsScope,
+  scope: RPC_EMBEDDED_APP_SCOPE,
   handler(socket) {
     socket = socket.socket;
     return (async function(arg0, value) {
@@ -50,7 +52,7 @@ let obj3 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -65,18 +67,18 @@ let obj3 = {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              const obj12 = value(closure_2[4]);
+              const obj12 = value(closure_2[5]);
               const result = obj12.validatePostMessageTransport(socket.transport);
-              const obj13 = value(closure_2[4]);
+              const obj13 = value(closure_2[5]);
               const validateApplicationResult = obj13.validateApplication(socket.application);
-              const obj14 = value(closure_2[5]);
+              const obj14 = value(closure_2[6]);
               if (obj14.isEmbeddedApplication(socket.application)) {
                 let context;
-                if (tmp(closure_2[7])(socket)) {
+                if (tmp(closure_2[8])(socket)) {
                   context = tmp40.context;
                 }
                 let surface;
-                const tmp22 = tmp(closure_2[8]);
+                const tmp22 = tmp(closure_2[9]);
                 if (context != null) {
                   surface = context.surface;
                 }
@@ -87,26 +89,26 @@ let obj3 = {
                 if (context != null) {
                   type = context.source.type;
                 }
-                if (type === value(closure_2[9]).EmbeddedContextSourceType.FRAME) {
-                  const createProxyTicket = value(closure_2[10]).createProxyTicket;
-                  const tmp38Result = value(closure_2[10]);
+                if (type === value(closure_2[10]).EmbeddedContextSourceType.FRAME) {
+                  const createProxyTicket = value(closure_2[11]).createProxyTicket;
+                  const tmp38Result = value(closure_2[11]);
                   constants = 3;
                   c5 = 1;
                   const obj4 = { value: createProxyTicket(validateApplicationResult, tmp38Result3.getProxyTicketChannelId(context.surface), context.surface.type), done: false };
-                  tmp38Result3 = value(closure_2[8]);
+                  tmp38Result3 = value(closure_2[9]);
                   return obj4;
                 } else {
                   constants = 2;
                   c5 = 1;
                   const obj5 = { value: tmp38Result4.createProxyTicket(validateApplicationResult, tmp22Result), done: false };
-                  tmp38Result4 = value(closure_2[10]);
+                  tmp38Result4 = value(closure_2[11]);
                   return obj5;
                 }
               } else {
                 const obj6 = { errorCode: constants.UNAUTHORIZED_FOR_APPLICATION };
                 const self3 = this;
                 const self4 = this;
-                const tmp17 = new tmp(closure_2[6])(obj6, "This application cannot access this API");
+                const tmp17 = new tmp(closure_2[7])(obj6, "This application cannot access this API");
                 throw tmp17;
               }
             }
@@ -115,7 +117,7 @@ let obj3 = {
             const obj7 = { errorCode: constants.UNKNOWN_ERROR };
             const self = this;
             const self2 = this;
-            const tmp13 = new tmp(closure_2[6])(obj7, "Failed to create proxy ticket");
+            const tmp13 = new tmp(closure_2[7])(obj7, "Failed to create proxy ticket");
             throw tmp13;
           } else {
             if (2 === constants) {

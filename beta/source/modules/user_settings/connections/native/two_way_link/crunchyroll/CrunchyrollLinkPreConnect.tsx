@@ -1,17 +1,17 @@
-// Module ID: 7969
-// Function ID: 7970
+// Module ID: 8141
+// Function ID: 8142
 // Name: CrunchyrollLinkPreConnect
-// Dependencies: [19, 7964, 1071, 7970, 21, 5244, 1506, 7932, 7971, 1113, 2]
+// Dependencies: [19, 8136, 1071, 8142, 21, 5396, 1509, 8104, 8143, 1114, 2]
 // Exports: default
 
-// Module 7969 (CrunchyrollLinkPreConnect)
+// Module 8141 (CrunchyrollLinkPreConnect)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import CrunchyrollLinkConstants from "CrunchyrollLinkConstants" /* 7964 */;
-import CrunchyrollConnectionConstants from "CrunchyrollConnectionConstants" /* 7970 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7971 */;
+import CrunchyrollLinkConstants from "CrunchyrollLinkConstants" /* 8136 */;
+import CrunchyrollConnectionConstants from "CrunchyrollConnectionConstants" /* 8142 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8143 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -26,7 +26,7 @@ const result = size.fileFinishedImporting("modules/user_settings/connections/nat
 export default function CrunchyrollLinkPreConnect() {
   let constants;
   const tmp = closure_8();
-  const obj = navigation(1506);
+  const obj = navigation(1509);
   navigation = obj.useNavigation();
   const items = [navigation];
   const items1 = [navigation];
@@ -36,8 +36,8 @@ export default function CrunchyrollLinkPreConnect() {
   const callback1 = react.useCallback(() => {
     navigation.push(constants.ERROR);
   }, items1);
-  const TwoWayLinkPreConnect = navigation(7932).TwoWayLinkPreConnect;
-  const intl = navigation(1113).intl;
-  const intl2 = navigation(1113).intl;
-  return <TwoWayLinkPreConnect platformType={PlatformTypes.CRUNCHYROLL} onError={callback1} onNext={callback} img={AssetRegistryDefault} imgStyle={tmp.image} title={intl.string(navigation(1113).t.siPkNp)} body={intl2.string(navigation(1113).t.oS4NEH)} redirectDestination={redirectDestination} />;
+  const TwoWayLinkPreConnect = navigation(8104).TwoWayLinkPreConnect;
+  const intl = navigation(1114).intl;
+  const intl2 = navigation(1114).intl;
+  return <TwoWayLinkPreConnect platformType={PlatformTypes.CRUNCHYROLL} onError={callback1} onNext={callback} img={AssetRegistryDefault} imgStyle={tmp.image} title={intl.string(navigation(1114).t.siPkNp)} body={intl2.string(navigation(1114).t.oS4NEH)} redirectDestination={redirectDestination} />;
 };

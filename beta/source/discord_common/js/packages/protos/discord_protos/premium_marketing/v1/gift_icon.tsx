@@ -1,11 +1,11 @@
-// Module ID: 9650
-// Function ID: 9651
+// Module ID: 9841
+// Function ID: 9842
 // Name: gift_icon
-// Dependencies: [32, 1198, 9651, 2]
+// Dependencies: [32, 1199, 9842, 2]
 
-// Module 9650 (gift_icon)
-import _mod1198 from "module_1198" /* 1198 */;
-import gradient2 from "gradient" /* 9651 */;
+// Module 9841 (gift_icon)
+import _mod1199 from "module_1199" /* 1199 */;
+import gradient2 from "gradient" /* 9842 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -15,7 +15,7 @@ let tmp;
 function T() {
   return gradient2.Gradient;
 }
-const MessageType = _mod1198.MessageType;
+const MessageType = _mod1199.MessageType;
 class GiftIcon$Type extends MessageType {
   constructor() {
     const items = [{ no: 1, name: "box_animation_url", kind: "scalar", T: 9 }, { no: 2, name: "trinket_animation_url", kind: "scalar", T: 9 }, { no: 3, name: "trinket_glow_animation_url", kind: "scalar", T: 9 }, { no: 4, name: "gradient", kind: "message", T }, { no: 5, name: "trinket_rive_animation_url", kind: "scalar", T: 9 }];
@@ -26,9 +26,9 @@ class GiftIcon$Type extends MessageType {
     const obj = { boxAnimationUrl: "", trinketAnimationUrl: "", trinketGlowAnimationUrl: "", trinketRiveAnimationUrl: "" };
     const _Object = Object;
     const obj2 = { enumerable: false, value: this };
-    _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, obj2);
+    _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, obj2);
     if (undefined !== partialSettings) {
-      const tmpResult = _mod1198;
+      const tmpResult = _mod1199;
       const result = tmpResult.reflectionMergePartial(this, obj, partialSettings);
     }
     return obj;
@@ -74,7 +74,7 @@ class GiftIcon$Type extends MessageType {
             let skipResult = pos.skip(tmp6);
             if (false !== onRead) {
               if (true === onRead) {
-                onRead = _mod1198.UnknownFieldHandler.onRead;
+                onRead = _mod1199.UnknownFieldHandler.onRead;
               }
               let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
             }
@@ -86,33 +86,33 @@ class GiftIcon$Type extends MessageType {
   }
   internalBinaryWrite(boxAnimationUrl, tag, writeUnknownFields) {
     if ("" !== boxAnimationUrl.boxAnimationUrl) {
-      const tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
+      const tagResult = tag.tag(1, _mod1199.WireType.LengthDelimited);
       tagResult.string(boxAnimationUrl.boxAnimationUrl);
     }
     if ("" !== boxAnimationUrl.trinketAnimationUrl) {
-      const tagResult1 = tag.tag(2, _mod1198.WireType.LengthDelimited);
+      const tagResult1 = tag.tag(2, _mod1199.WireType.LengthDelimited);
       tagResult1.string(boxAnimationUrl.trinketAnimationUrl);
     }
     if ("" !== boxAnimationUrl.trinketGlowAnimationUrl) {
-      const tagResult2 = tag.tag(3, _mod1198.WireType.LengthDelimited);
+      const tagResult2 = tag.tag(3, _mod1199.WireType.LengthDelimited);
       tagResult2.string(boxAnimationUrl.trinketGlowAnimationUrl);
     }
     if (boxAnimationUrl.gradient) {
       const Gradient = gradient2.Gradient;
       internalBinaryWrite = Gradient.internalBinaryWrite;
       const gradient = boxAnimationUrl.gradient;
-      const tagResult3 = tag.tag(4, _mod1198.WireType.LengthDelimited);
+      const tagResult3 = tag.tag(4, _mod1199.WireType.LengthDelimited);
       const internalBinaryWriteResult = internalBinaryWrite(gradient, tagResult3.fork(), writeUnknownFields);
       const joined = internalBinaryWriteResult.join();
     }
     if ("" !== boxAnimationUrl.trinketRiveAnimationUrl) {
-      const tagResult4 = tag.tag(5, _mod1198.WireType.LengthDelimited);
+      const tagResult4 = tag.tag(5, _mod1199.WireType.LengthDelimited);
       tagResult4.string(boxAnimationUrl.trinketRiveAnimationUrl);
     }
     let onWrite = writeUnknownFields.writeUnknownFields;
     if (false !== onWrite) {
       if (1 == onWrite) {
-        onWrite = _mod1198.UnknownFieldHandler.onWrite;
+        onWrite = _mod1199.UnknownFieldHandler.onWrite;
       }
       const self = this;
       onWrite(this.typeName, boxAnimationUrl, tag);

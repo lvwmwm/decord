@@ -1,14 +1,14 @@
-// Module ID: 17614
-// Function ID: 17615
+// Module ID: 18040
+// Function ID: 18041
 // Name: LanguageSetting
-// Dependencies: [2196, 1071, 504, 1113, 11884, 9628, 17615, 2]
+// Dependencies: [2199, 1071, 504, 1114, 12305, 9819, 18041, 2]
 
-// Module 17614 (LanguageSetting)
+// Module 18040 (LanguageSetting)
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1113 */;
-import LanguageIcon from "LanguageIcon" /* 9628 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+import intl2 from "intl" /* 1114 */;
+import LanguageIcon from "LanguageIcon" /* 9819 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -34,7 +34,7 @@ let obj = {
     const found = availableLocales.find((value) => value.value === closure_0);
     let stringResult = null;
     if (null != found) {
-      const intl = tmp(1113).intl;
+      const intl = tmp(1114).intl;
       stringResult = intl.string(found.localizedName);
     }
     return stringResult;

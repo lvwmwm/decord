@@ -1,26 +1,26 @@
-// Module ID: 19582
-// Function ID: 19583
+// Module ID: 19913
+// Function ID: 19914
 // Name: SwipeForMemberListWrapper
-// Dependencies: [32, 19, 17, 9109, 9090, 1071, 21, 3, 5244, 575, 5621, 11721, 5418, 1659, 5771, 6050, 7408, 5827, 11911, 1108, 18301, 8923, 18312, 14597, 5416, 5415, 5756, 1507, 19020, 13451, 18305, 18310, 18307, 7024, 19583, 12980, 19013, 10621, 7661, 19584, 13845, 2]
+// Dependencies: [32, 19, 17, 9300, 9281, 1071, 21, 3, 5396, 575, 5783, 12141, 5545, 1662, 5932, 6212, 7571, 5989, 12340, 1109, 18730, 9109, 18741, 14986, 5542, 5541, 5917, 1510, 19425, 13856, 18734, 18739, 18736, 7187, 19914, 13441, 19418, 10814, 7824, 19915, 14245, 2]
 // Exports: default
 
-// Module 19582 (SwipeForMemberListWrapper)
+// Module 19913 (SwipeForMemberListWrapper)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
-import RootNavigationRef from "RootNavigationRef" /* 5416 */;
-import useChatLayout from "useChatLayout" /* 5418 */;
-import ChatInputUtils from "ChatInputUtils" /* 5827 */;
-import react_native from "react-native" /* 9090 */;
-import getJankSurfaceName from "getJankSurfaceName" /* 18312 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5541 */;
+import RootNavigationRef from "RootNavigationRef" /* 5542 */;
+import useChatLayout from "useChatLayout" /* 5545 */;
+import ChatInputUtils from "ChatInputUtils" /* 5989 */;
+import react_native from "react-native" /* 9281 */;
+import getJankSurfaceName from "getJankSurfaceName" /* 18741 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import ChannelDetailsStore from "ChannelDetailsStore" /* 9109 */;
+import ChannelDetailsStore from "ChannelDetailsStore" /* 9300 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -59,7 +59,7 @@ let closure_18 = { code: "(function SwipeForMemberListWrapperTsx2(isVisible,wasV
 let closure_19 = { code: "(function SwipeForMemberListWrapperTsx3(){let[isChatLockedOpen,mainTranslateX,stackTranslateX]=this.__closure;return!isChatLockedOpen&&mainTranslateX.get()>0||stackTranslateX!=null&&stackTranslateX.get()>0;})" };
 let closure_20 = { code: "(function SwipeForMemberListWrapperTsx4(isInactive,wasInactive){let[panelDisallowGesture]=this.__closure;if(isInactive===wasInactive)return;panelDisallowGesture.set(isInactive);})" };
 let closure_21 = { code: "(function SwipeForMemberListWrapperTsx5(){let[maxWidth,translateX]=this.__closure;return maxWidth-translateX.get();})" };
-let closure_22 = { code: "(function SwipeForMemberListWrapperTsx6(){let[theme,ThemeTypes,isChatBesideChannelList,translateX,ONYX_BORDER_WIDTH]=this.__closure;if(theme!==ThemeTypes.ONYX||isChatBesideChannelList)return translateX.get();return translateX.get()-ONYX_BORDER_WIDTH;})" };
+let closure_22 = { code: "(function SwipeForMemberListWrapperTsx6(){let[theme,workletThemeTypesOnyx,isChatBesideChannelList,translateX,ONYX_BORDER_WIDTH]=this.__closure;if(theme!==workletThemeTypesOnyx||isChatBesideChannelList)return translateX.get();return translateX.get()-ONYX_BORDER_WIDTH;})" };
 let closure_23 = { code: "(function SwipeForMemberListWrapperTsx7(){let[shownPixels,PEEK_PIXEL_THRESHOLD]=this.__closure;const exceedsPeekThreshold=shownPixels.get()>PEEK_PIXEL_THRESHOLD*2;return{display:exceedsPeekThreshold?'none':'flex',opacity:exceedsPeekThreshold?0:1-shownPixels.get()/PEEK_PIXEL_THRESHOLD};})" };
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/channel/SwipeForMemberListWrapper.tsx");
 
@@ -206,11 +206,8 @@ export default function _default(channelId) {
     const obj = channelId(isBackEnabled[22]);
     const result = obj.setJankChannelDetailsOpen(memo1, false);
   }, items7);
-  const items8 = [closure_22, tmp4, , , , ];
-  items8[2] = callback4;
-  items8[3] = isChatBesideChannelList;
-  items8[4] = translateX;
-  items8[5] = derivedStateFromSharedValue;
+  const ONYX = callback4.ONYX;
+  const items8 = [closure_22, tmp4, ONYX, isChatBesideChannelList, translateX, derivedStateFromSharedValue];
   c0 = undefined;
   c1 = undefined;
   let c2;
@@ -220,20 +217,20 @@ export default function _default(channelId) {
   const tmp13Result9 = channelId(tmp3[13]);
   class SwipeForMemberListWrapperTsx6 {
     constructor() {
-      if (c0 === _undefined.ONYX) {
+      if (c0 === c1) {
         let diff;
         const tmp = c2;
         if (!tmp) {
-          diff = _undefined2.get() - c4;
+          diff = _undefined.get() - c4;
         }
         return diff;
       }
-      diff = _undefined2.get();
+      diff = _undefined.get();
     }
   }
   const items9 = [tmp25, tmp26, tmp27, tmp28, tmp29];
   SwipeForMemberListWrapperTsx6.__closure = items9;
-  SwipeForMemberListWrapperTsx6.__workletHash = 5263013881598;
+  SwipeForMemberListWrapperTsx6.__workletHash = 16244857867856;
   SwipeForMemberListWrapperTsx6.__initData = tmp24;
   const derivedValue1 = tmp13Result9.useDerivedValue(SwipeForMemberListWrapperTsx6);
   const items10 = [channelId, screenIndex, movePanel];

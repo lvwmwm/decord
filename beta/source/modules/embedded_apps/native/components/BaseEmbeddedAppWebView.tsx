@@ -1,24 +1,24 @@
-// Module ID: 14372
-// Function ID: 14373
+// Module ID: 14755
+// Function ID: 14756
 // Name: BaseEmbeddedAppWebView
-// Dependencies: [32, 5, 19, 5440, 1071, 21, 5244, 3, 14373, 14374, 8056, 14375, 13904, 1380, 14360, 14376, 14377, 1382, 14378, 14379, 1258, 563, 5669, 1113, 14385, 14351, 5902, 2]
+// Dependencies: [32, 5, 19, 5583, 1071, 21, 5396, 3, 14756, 14757, 8221, 14758, 14305, 1382, 14743, 14759, 14760, 1384, 14761, 14762, 1259, 563, 5830, 1114, 14768, 14734, 6064, 2]
 // Exports: BaseEmbeddedAppWebView
 
-// Module 14372 (BaseEmbeddedAppWebView)
+// Module 14755 (BaseEmbeddedAppWebView)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1113 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import URLUtilsDefault from "URLUtils" /* 1382 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import WebView2 from "WebView" /* 8056 */;
-import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14373 */;
+import intl4 from "intl" /* 1114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import URLUtilsDefault from "URLUtils" /* 1384 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
+import WebView2 from "WebView" /* 8221 */;
+import useEmbeddedAppCSPDefault from "useEmbeddedAppCSP" /* 14756 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5440 */;
-import createStyles from "createStyles" /* 5244 */;
+import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5583 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, c3, c8, c9, closure_6;
@@ -63,6 +63,7 @@ function BaseEmbeddedAppWebViewContent(deepLinkQueryParams) {
   let tmp6;
   let tmp7;
   let url;
+  let waitForPreviewContent;
   ({ framePolicy, iframeId } = deepLinkQueryParams);
   deepLinkQueryParams = deepLinkQueryParams.deepLinkQueryParams;
   const shellBridgeSecret = deepLinkQueryParams.shellBridgeSecret;
@@ -74,7 +75,7 @@ function BaseEmbeddedAppWebViewContent(deepLinkQueryParams) {
   ({ queryParams, onActivityCrash } = deepLinkQueryParams);
   const onInvalidUrl = deepLinkQueryParams.onInvalidUrl;
   const isPipOrGridMode = deepLinkQueryParams.isPipOrGridMode;
-  ({ ignoreSilentHardwareSwitch, onLoadEnd, allowPopups, referrerPolicy } = deepLinkQueryParams);
+  ({ ignoreSilentHardwareSwitch, onLoadEnd, waitForPreviewContent, allowPopups, referrerPolicy } = deepLinkQueryParams);
   if (ignoreSilentHardwareSwitch === undefined) {
     ignoreSilentHardwareSwitch = true;
   }
@@ -312,7 +313,7 @@ function BaseEmbeddedAppWebViewContent(deepLinkQueryParams) {
     }
     tmp37 = num12;
   }
-  let obj5 = { applicationId, shellUrl: url, iframeUrl: memo1, framePolicy, frameInsets: rect1 };
+  let obj5 = { applicationId, shellUrl: url, iframeUrl: memo1, framePolicy, frameInsets: rect1, waitForPreviewContent };
   url = undefined;
   const tmp8Result = activityUrl(tmp3[24]);
   if (tmp19 != null) {
@@ -353,7 +354,7 @@ function BaseEmbeddedAppWebViewContent(deepLinkQueryParams) {
                 const obj2 = { value, done: true };
                 return obj2;
               } else {
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
             } else {
               let c7;
@@ -461,7 +462,7 @@ function BaseEmbeddedAppWebViewContent(deepLinkQueryParams) {
                   c7 = 0;
                 }
                 c9 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               } catch (tmp31) {
                 closure_6 = tmp31;
                 if (0 === c7) {

@@ -1,18 +1,18 @@
-// Module ID: 11240
-// Function ID: 11241
+// Module ID: 11671
+// Function ID: 11672
 // Name: StickerPackInformationPopout
-// Dependencies: [19, 17, 21, 5244, 575, 6555, 1113, 5762, 6866, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 6718, 1114, 5923, 7029, 2]
 // Exports: default, doesStickerPackHavePopoutInformation
 
-// Module 11240 (StickerPackInformationPopout)
+// Module 11671 (StickerPackInformationPopout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import StickersUtils from "StickersUtils" /* 6555 */;
+import intl5 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import StickersUtils from "StickersUtils" /* 6718 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -51,23 +51,23 @@ export default function StickerPackInformationPopout(stickerPack) {
   if (obj.isStickerPackAnimated(stickerPack)) {
     let obj2 = { key: "animated", description: intl.string(require("intl").t.W11rMa) };
     const push = items.push;
-    intl = tmp2(1113).intl;
+    intl = tmp2(1114).intl;
     push(obj2);
   }
   let obj3 = { style: items1, children: items3 };
   items1 = [tmp.informationContainer, style];
   const obj4 = { style: tmp.headerContainer, children: items2 };
   const obj5 = { style: tmp.informationHeader, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl2.format(require("intl").t.XDm6yN, obj6) };
-  const Text = tmp2(5762).Text;
-  intl2 = tmp2(1113).intl;
+  const Text = tmp2(5923).Text;
+  intl2 = tmp2(1114).intl;
   obj6 = { stickerPackName: stickerPack.name };
   items2 = [closure_3(Text, obj5), ];
   const obj7 = { onPress: onClose, accessibilityRole: "button", accessibilityLabel: intl3.string(require("intl").t.cpT0Cq), children: closure_3(Text2, obj8) };
-  const PressableOpacity = tmp2(6866).PressableOpacity;
-  intl3 = tmp2(1113).intl;
+  const PressableOpacity = tmp2(7029).PressableOpacity;
+  intl3 = tmp2(1114).intl;
   obj8 = { variant: "body-md/semibold", color: "text-brand", children: intl4.string(require("intl").t.cpT0Cq) };
-  Text2 = tmp2(5762).Text;
-  intl4 = tmp2(1113).intl;
+  Text2 = tmp2(5923).Text;
+  intl4 = tmp2(1114).intl;
   items2[1] = closure_3(PressableOpacity, obj7);
   items3 = [
     closure_4(View, obj4),
@@ -94,7 +94,7 @@ export function doesStickerPackHavePopoutInformation(stickerPack) {
   if (obj.isStickerPackAnimated(stickerPack)) {
     const push = items.push;
     const obj2 = { key: "animated", description: intl.string(intl5.t.W11rMa) };
-    intl = tmp(1113).intl;
+    intl = tmp(1114).intl;
     push(obj2);
   }
   return items.length > 0;

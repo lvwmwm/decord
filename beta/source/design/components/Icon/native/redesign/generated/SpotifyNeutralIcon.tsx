@@ -1,14 +1,14 @@
-// Module ID: 18385
-// Function ID: 18386
+// Module ID: 18814
+// Function ID: 18815
 // Name: SpotifyNeutralIcon
-// Dependencies: [19, 21, 575, 5957, 18386, 2]
+// Dependencies: [19, 21, 575, 6118, 18815, 2]
 // Exports: SpotifyNeutralIcon
 
-// Module 18385 (SpotifyNeutralIcon)
+// Module 18814 (SpotifyNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 18386 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 18815 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

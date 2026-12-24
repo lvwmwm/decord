@@ -1,19 +1,19 @@
-// Module ID: 1240
-// Function ID: 1241
+// Module ID: 1241
+// Function ID: 1242
 // Name: CustomThemeMobileStore
-// Dependencies: [1194, 1193, 1195, 1233, 1081, 1241, 5302, 1197, 572, 504, 2]
+// Dependencies: [1195, 1194, 1196, 1234, 1081, 1242, 5427, 1198, 572, 504, 2]
 
-// Module 1240 (CustomThemeMobileStore)
+// Module 1241 (CustomThemeMobileStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import ClientThemesUtils from "ClientThemesUtils" /* 1241 */;
-import isPerModeThemingActive from "isPerModeThemingActive" /* 5302 */;
-import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
-import ThemeStore from "ThemeStore" /* 1193 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
+import ClientThemesUtils from "ClientThemesUtils" /* 1242 */;
+import isPerModeThemingActive from "isPerModeThemingActive" /* 5427 */;
+import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
+import ThemeStore from "ThemeStore" /* 1194 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import size from "module_2" /* 2 */;
 
 let c5, closure_3, prop;
@@ -98,7 +98,7 @@ class CustomThemeMobileStore extends PersistedStore {
       obj = { theme, customTheme: prop };
       const obj2 = { theme, customTheme: prop };
     } else {
-      obj = { theme: "tag", customTheme: "code" };
+      obj = { theme: "right", customTheme: "color" };
     }
     return obj;
   }
@@ -181,7 +181,7 @@ class CustomThemeMobileStore extends PersistedStore {
         if (null == prop) {
           theme = tmp3.theme;
         } else {
-          const tmp10Result = tmp10(1241);
+          const tmp10Result = tmp10(1242);
           theme = tmp10Result.getCustomThemeBaseTheme(tmp3.theme);
         }
         obj = { baseTheme: theme, customTheme: prop };

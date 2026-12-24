@@ -1,8 +1,8 @@
-// Module ID: 20256
-// Function ID: 20257
+// Module ID: 20584
+// Function ID: 20585
 // Dependencies: [2]
 
-// Module 20256
+// Module 20584
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/SpeakerSpotIllustration-3x.png.js");

@@ -1,9 +1,9 @@
-// Module ID: 11910
-// Function ID: 11911
+// Module ID: 12339
+// Function ID: 12340
 // Name: DimensionActionCreators
 // Dependencies: [572, 2]
 
-// Module 11910 (DimensionActionCreators)
+// Module 12339 (DimensionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
@@ -25,9 +25,9 @@ let obj = {
     const obj2 = { type: "UPDATE_CHANNEL_LIST_DIMENSIONS", guildId, scrollTop, channelIds: items };
     obj.dispatch(obj2);
   },
-  channelListScrollTo(guildId, dMFromUserId) {
+  channelListScrollTo(result3, dMFromUserId) {
     const obj = DispatcherDefault;
-    const obj2 = { type: "UPDATE_CHANNEL_LIST_DIMENSIONS", guildId, scrollTo: dMFromUserId, channelIds: [] };
+    const obj2 = { type: "UPDATE_CHANNEL_LIST_DIMENSIONS", guildId: result3, scrollTo: dMFromUserId, channelIds: [] };
     obj.dispatch(obj2);
   },
   clearChannelListScrollTo(guildId) {

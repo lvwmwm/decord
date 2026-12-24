@@ -1,15 +1,15 @@
-// Module ID: 19694
-// Function ID: 19695
+// Module ID: 20025
+// Function ID: 20026
 // Name: ThreadListTableRow
-// Dependencies: [19, 17, 5093, 21, 5244, 6857, 19695, 504, 2]
+// Dependencies: [19, 17, 5248, 21, 5396, 7020, 20026, 504, 2]
 
-// Module 19694 (ThreadListTableRow)
+// Module 20025 (ThreadListTableRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import TableRow2 from "TableRow" /* 6857 */;
+import TableRow2 from "TableRow" /* 7020 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import createStyles from "createStyles" /* 5244 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 function ThreadListTableRow(thread) {

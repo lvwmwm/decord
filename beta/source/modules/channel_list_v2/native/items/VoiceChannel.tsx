@@ -1,25 +1,25 @@
-// Module ID: 18538
-// Function ID: 18539
+// Module ID: 18969
+// Function ID: 18970
 // Name: VoiceChannel
-// Dependencies: [5, 19, 17, 9795, 5176, 5432, 6100, 5450, 5799, 1071, 21, 575, 6784, 6685, 2125, 9129, 9143, 18537, 18539, 9929, 504, 18530, 10635, 6724, 8453, 9262, 1258, 18531, 18419, 10682, 1113, 5849, 18431, 18424, 13048, 2]
+// Dependencies: [5, 19, 17, 9987, 5328, 5575, 6263, 5593, 5960, 1071, 21, 575, 6947, 6848, 2128, 9320, 9334, 18968, 18970, 10120, 504, 18961, 10828, 18972, 6887, 8623, 9453, 1259, 18962, 18848, 10875, 1114, 6011, 18859, 18853, 13511, 2]
 
-// Module 18538 (VoiceChannel)
+// Module 18969 (VoiceChannel)
 import react_native from "react-native" /* 17 */;
-import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import SortedVoiceStateStore2 from "SortedVoiceStateStore" /* 5450 */;
-import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9262 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10682 */;
-import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13048 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import SortedVoiceStateStore2 from "SortedVoiceStateStore" /* 5593 */;
+import getChannelA11yLabelDefault from "getChannelA11yLabel" /* 9453 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10875 */;
+import useEmbeddedAppsForChannelDefault from "useEmbeddedAppsForChannel" /* 13511 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9795 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import ReadStateStore from "ReadStateStore" /* 5432 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9987 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import ReadStateStore from "ReadStateStore" /* 5575 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5960 */;
 import Constants from "Constants" /* 1071 */;
+import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -28,6 +28,9 @@ const SortedVoiceStateStore = SortedVoiceStateStore2;
 let CHANNEL_MARGIN_VERTICAL;
 let closure_12;
 let closure_14;
+let closure_15;
+let closure_16;
+let closure_17;
 let map1;
 let obj2;
 let obj3;
@@ -63,21 +66,27 @@ const View = react_native.View;
 const NO_VOICE_STATES = SortedVoiceStateStore2.NO_VOICE_STATES;
 ({ CHANNEL_SUBTITLE_TEXT_VARIANT: closure_12, CHANNEL_MARGIN_VERTICAL } = RedesignChannelListConstants);
 ({ AnalyticEvents: map1, Permissions: closure_14 } = Constants);
-const jsx = Fragment.jsx;
+({ Fragment: closure_15, jsxs: closure_16, jsx: closure_17 } = Fragment);
 obj = { channelInfo: obj2, voiceStates: { marginLeft: 36, marginTop: -4, marginBottom: 2 }, voiceStatesCollapsed: { marginLeft: 16 }, container: obj3 };
 obj2 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8, maxHeight: 1 };
 obj3 = { marginVertical: CHANNEL_MARGIN_VERTICAL, marginHorizontal: 8, borderRadius: nativeDefault.radii.md };
-let closure_18 = react.memo(function VoiceChannel(channel) {
+let closure_20 = react.memo(function VoiceChannel(channel) {
   let c4;
   let collapsed;
   let embeddedActivitiesCount;
-  let items3;
+  let intl;
+  let items2;
+  let items4;
   let locked;
   let mentionCount;
   let obj12;
+  let obj14;
+  let obj16;
   let resolvedUnreadSetting;
   let selected;
   let subtitle;
+  let tmp24Result;
+  let tmp26;
   let voiceStates;
   channel = channel.channel;
   ({ selected, collapsed, subtitle, embeddedActivitiesCount: importDefault } = channel);
@@ -117,13 +126,20 @@ let closure_18 = react.memo(function VoiceChannel(channel) {
   }
   const tmpResult = channel(ensureSyncedChannelVoiceStates[22]);
   gameMentionsAsPlainText = tmpResult.useGameMentionsAsPlainText(text);
-  let result = null;
+  const tmpResult4 = channel(ensureSyncedChannelVoiceStates[23]);
+  const inlineCustomEmojiLayout = tmpResult4.useInlineCustomEmojiLayout(textVariant);
+  let tmp13 = null;
   if (null != gameMentionsAsPlainText) {
-    const obj7 = { channelId: channel.id, linkVariant: textVariant, textVariant };
-    const obj8 = require("MarkupUtils");
-    result = obj8.parseVoiceChannelStatus(gameMentionsAsPlainText, true, obj7);
+    const obj7 = { children: items2 };
+    items2 = [tmp(tmp2[23]).INLINE_CUSTOM_EMOJI_LINE_ANCHOR, ];
+    const obj8 = { channelId: channel.id, linkVariant: textVariant, textVariant };
+    const parseVoiceChannelStatus = require("MarkupUtils").parseVoiceChannelStatus;
+    require("MarkupUtils");
+    const merged = Object.assign(inlineCustomEmojiLayout);
+    items2[1] = parseVoiceChannelStatus(gameMentionsAsPlainText, true, obj8);
+    tmp13 = closure_16(closure_15, obj7);
   }
-  const items2 = [, , ];
+  const items3 = [, , ];
   const obj9 = {
     expensive() {
       obj = { channel, unread: hasUnread, mentionCount, voiceStates: ensureSyncedChannelVoiceStates, embeddedActivitiesCount: importDefault };
@@ -131,10 +147,10 @@ let closure_18 = react.memo(function VoiceChannel(channel) {
     },
     cheap: channel.name
   };
-  ({ id: arr4[0], guild_id: arr4[1] } = channel);
-  items2[2] = gameMentionsAsPlainText;
-  const tmpResult3 = channel(ensureSyncedChannelVoiceStates[24]);
-  const accessibilityLabelOrCheapFallbackUnsafe = tmpResult3.getAccessibilityLabelOrCheapFallbackUnsafe(obj9);
+  ({ id: arr5[0], guild_id: arr5[1] } = channel);
+  items3[2] = gameMentionsAsPlainText;
+  const tmpResult5 = channel(ensureSyncedChannelVoiceStates[25]);
+  const accessibilityLabelOrCheapFallbackUnsafe = tmpResult5.getAccessibilityLabelOrCheapFallbackUnsafe(obj9);
   const effect = react.useEffect(() => {
     if (null !== gameMentionsAsPlainText) {
       const obj3 = { guild_id: null, channel_id: null };
@@ -142,45 +158,65 @@ let closure_18 = react.memo(function VoiceChannel(channel) {
       obj = AnalyticsUtilsDefault;
       obj.track(map1.VOICE_CHANNEL_TOPIC_VIEWED, obj3);
     }
-  }, items2);
-  if (result == null) {
+  }, items3);
+  if (tmp13 == null) {
     let subtitle1;
     if (channelSubtitleData != null) {
       subtitle1 = channelSubtitleData.subtitle;
     }
-    result = subtitle1;
+    tmp13 = subtitle1;
   }
-  const tmp19 = jsx(require("ChannelInfo"), { channel, isChannelSelected: selected, isChannelCollapsed: collapsed, voiceStates: ensureSyncedChannelVoiceStates, enableConnectedUserLimit: true, enableActivities: true });
-  require("ChannelItem");
-  const intl = tmp(tmp2[30]).intl;
+  const obj10 = {
+    onPress() {
+      function handleVoiceChannelPress() {
+        return closure_1_19(...arguments);
+      }
+      return handleVoiceChannelPress(channel);
+    },
+    onLongPress() {
+      obj = openChannelLongPressActionSheet;
+      const result = obj.openChannelLongPressActionSheet(channel.id);
+    },
+    style: obj.container,
+    accessible: true,
+    accessibilityRole: "button",
+    accessibilityLabel: accessibilityLabelOrCheapFallbackUnsafe,
+    accessibilityHint: intl.string(channel(ensureSyncedChannelVoiceStates[31]).t["9C444m"]),
+    channel,
+    selected,
+    locked,
+    unread: hasUnread,
+    resolvedUnreadSetting,
+    subtitle: tmp13,
+    isChannelLive: null != activeEvent || null != startTime,
+    channelInfo: tmp26,
+    children: tmp24Result
+  };
+  tmp26 = closure_17(require("ChannelInfo"), { channel, isChannelSelected: selected, isChannelCollapsed: collapsed, voiceStates: ensureSyncedChannelVoiceStates, enableConnectedUserLimit: true, enableActivities: true });
+  const tmp27 = require("ChannelItem");
+  intl = tmp(tmp2[31]).intl;
   if (hasUnread) {
     hasUnread = isConnectedToVoiceChannel;
   }
-  let tmp17Result = null;
+  tmp24Result = null;
   if (0 !== ensureSyncedChannelVoiceStates.length) {
     if (collapsed) {
-      const obj11 = { channels: items3, selectedChannelId: null, selectedVoiceChannelId: null, voiceStates: obj12 };
-      items3 = [channel];
+      const obj11 = { channels: items4, selectedChannelId: null, selectedVoiceChannelId: null, voiceStates: obj12 };
+      items4 = [channel];
       obj12 = {};
       obj12[channel.id] = ensureSyncedChannelVoiceStates;
-      const obj13 = { style: obj.voiceStatesCollapsed, children: null };
-      const tmpResult4 = channel(ensureSyncedChannelVoiceStates[31]);
-      const summarizedVoiceUsers = tmpResult4.computeSummarizedVoiceUsers(obj11);
-      tmp17Result = tmp17(gameMentionsAsPlainText, obj13);
+      const obj13 = { style: obj.voiceStatesCollapsed, children: closure_17(require("VoiceUserSummary"), obj14) };
+      const tmpResult6 = channel(ensureSyncedChannelVoiceStates[32]);
+      const summarizedVoiceUsers = tmpResult6.computeSummarizedVoiceUsers(obj11);
+      obj14 = { users: summarizedVoiceUsers, max: 8, guildId: channel.guild_id, renderIcon: false };
+      tmp24Result = tmp24(gameMentionsAsPlainText, obj13);
     } else {
-      const obj15 = { style: obj.voiceStates, children: null };
-      tmp17Result = tmp17(gameMentionsAsPlainText, obj15);
+      const obj15 = { style: obj.voiceStates, children: closure_17(require("VoiceUsers"), obj16) };
+      obj16 = { channel, collapsed, voiceStates: ensureSyncedChannelVoiceStates };
+      tmp24Result = tmp24(gameMentionsAsPlainText, obj15);
     }
   }
-  return <tmp20 onPress={function onPress() {
-    function handleVoiceChannelPress() {
-      return closure_1_17(...arguments);
-    }
-    return handleVoiceChannelPress(channel);
-  }} onLongPress={function onLongPress() {
-    obj = openChannelLongPressActionSheet;
-    const result = obj.openChannelLongPressActionSheet(channel.id);
-  }} style={obj.container} accessible accessibilityRole="button" accessibilityLabel={accessibilityLabelOrCheapFallbackUnsafe} accessibilityHint={intl.string(channel(ensureSyncedChannelVoiceStates[30]).t["9C444m"])} channel={channel} selected={selected} locked={locked} unread={hasUnread} resolvedUnreadSetting={resolvedUnreadSetting} subtitle={result} isChannelLive={null != activeEvent || null != startTime} channelInfo={tmp19}>{tmp17Result}</tmp20>;
+  return closure_17(tmp27, obj10);
 });
 const memoResult = react.memo(function ConnectedVoiceChannel(channel) {
   let bypassLimit;
@@ -206,8 +242,8 @@ const memoResult = react.memo(function ConnectedVoiceChannel(channel) {
   const obj3 = { channel, embeddedActivitiesCount: num, collapsed, voiceStates: tmp5, selected, locked, bypassLimit, subtitle };
   num = undefined;
   ({ locked, bypassLimit, collapsed } = stateFromStoresObject);
-  const tmp3 = jsx;
-  const tmp4 = closure_18;
+  const tmp3 = closure_17;
+  const tmp4 = closure_20;
   if (arr3 != null) {
     num = arr3.length;
   }

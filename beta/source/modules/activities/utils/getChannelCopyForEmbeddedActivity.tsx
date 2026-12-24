@@ -1,11 +1,11 @@
-// Module ID: 10646
-// Function ID: 10647
+// Module ID: 10839
+// Function ID: 10840
 // Name: getChannelCopyForEmbeddedActivity
-// Dependencies: [1113, 2]
+// Dependencies: [1114, 2]
 // Exports: default
 
-// Module 10646 (getChannelCopyForEmbeddedActivity)
-import intl2 from "intl" /* 1113 */;
+// Module 10839 (getChannelCopyForEmbeddedActivity)
+import intl2 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/getChannelCopyForEmbeddedActivity.tsx");

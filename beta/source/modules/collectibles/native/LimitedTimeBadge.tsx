@@ -1,21 +1,21 @@
-// Module ID: 8768
-// Function ID: 8769
+// Module ID: 8954
+// Function ID: 8955
 // Name: LimitedTimeBadge
-// Dependencies: [19, 17, 2196, 1193, 21, 5244, 575, 1113, 504, 5251, 6051, 5762, 2]
+// Dependencies: [19, 17, 2199, 1194, 21, 5396, 575, 1114, 504, 5403, 6213, 5923, 2]
 // Exports: default
 
-// Module 8768 (LimitedTimeBadge)
+// Module 8954 (LimitedTimeBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import intl8 from "intl" /* 1113 */;
-import shared from "shared" /* 5251 */;
-import useCountdownDefault from "useCountdown" /* 6051 */;
+import intl8 from "intl" /* 1114 */;
+import shared from "shared" /* 5403 */;
+import useCountdownDefault from "useCountdown" /* 6213 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
-import ThemeStore from "ThemeStore" /* 1193 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
+import ThemeStore from "ThemeStore" /* 1194 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -57,31 +57,31 @@ export default function LimitedTimeBadge(unpublishedAt) {
   if (hasItem) {
     let formatToPlainStringResult;
     if (days > 1) {
-      const intl6 = tmp2(1113).intl;
+      const intl6 = tmp2(1114).intl;
       const obj3 = { days };
-      formatToPlainStringResult = intl6.formatToPlainString(tmp2(1113).t.DkxLY0, obj3);
+      formatToPlainStringResult = intl6.formatToPlainString(tmp2(1114).t.DkxLY0, obj3);
     } else {
       if (days <= 1) {
         if (hours > 0) {
-          const intl5 = tmp2(1113).intl;
+          const intl5 = tmp2(1114).intl;
           const obj4 = { hours };
-          formatToPlainStringResult = intl5.formatToPlainString(tmp2(1113).t.WJieZ2, obj4);
+          formatToPlainStringResult = intl5.formatToPlainString(tmp2(1114).t.WJieZ2, obj4);
         }
       }
-      const intl4 = tmp2(1113).intl;
-      formatToPlainStringResult = intl4.formatToPlainString(tmp2(1113).t.WJieZ2, { hours: 0 });
+      const intl4 = tmp2(1114).intl;
+      formatToPlainStringResult = intl4.formatToPlainString(tmp2(1114).t.WJieZ2, { hours: 0 });
     }
     sum = formatToPlainStringResult;
   } else {
-    const intl = tmp2(1113).intl;
-    sum = days + intl.string(tmp2(1113).t.QJyuxY);
-    const intl2 = tmp2(1113).intl;
-    let sum1 = hours + intl2.string(tmp2(1113).t["1LyF1h"]);
+    const intl = tmp2(1114).intl;
+    sum = days + intl.string(tmp2(1114).t.QJyuxY);
+    const intl2 = tmp2(1114).intl;
+    let sum1 = hours + intl2.string(tmp2(1114).t["1LyF1h"]);
     if (days <= 1) {
       if (days > 1) {
-        const intl3 = tmp2(1113).intl;
+        const intl3 = tmp2(1114).intl;
         const string = intl3.string;
-        sum1 = `0${string(tmp2(1113).t["1LyF1h"])}`;
+        sum1 = `0${string(tmp2(1114).t["1LyF1h"])}`;
       }
       sum = sum1;
     }
@@ -90,11 +90,11 @@ export default function LimitedTimeBadge(unpublishedAt) {
   items3[1] = stateFromStores ? tmp.backgroundDarkMode : tmp.backgroundLightMode;
   items3[2] = style;
   let str2 = "text-overlay-light";
-  const Text = tmp2(5762).Text;
+  const Text = tmp2(5923).Text;
   if (stateFromStores) {
     str2 = "text-overlay-dark";
   }
   ({ color: str2, variant: "body-xs/semibold", accessibilityLabel: intl7.formatToPlainString(intl8.t.TlZULM, { daysLeft: days }), allowFontScaling: false, children: sum });
-  intl7 = tmp2(1113).intl;
+  intl7 = tmp2(1114).intl;
   return <tmp11 style={items3}>{null}</tmp11>;
 };

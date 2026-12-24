@@ -1,19 +1,19 @@
-// Module ID: 15144
-// Function ID: 15145
+// Module ID: 15491
+// Function ID: 15492
 // Name: InAppReportsBottomButton
-// Dependencies: [19, 17, 1082, 21, 5244, 575, 1113, 3085, 5762, 5776, 1188, 2]
+// Dependencies: [19, 17, 1082, 21, 5396, 575, 1114, 3199, 5923, 5937, 1189, 2]
 // Exports: default
 
-// Module 15144 (InAppReportsBottomButton)
+// Module 15491 (InAppReportsBottomButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import intl6 from "intl" /* 1113 */;
-import _modDef3085 from "module_3085" /* 3085 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
+import intl6 from "intl" /* 1114 */;
+import _modDef3199 from "module_3199" /* 3199 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -42,7 +42,7 @@ export default function InAppReportsBottomButton(button) {
   button = button.button;
   ({ onPress: closure_129_1, isModeratorReport, description } = button);
   ({ disabled, hasError } = button);
-  let tmp = closure_6();
+  const tmp = closure_6();
   if (null == button) {
     return null;
   } else {
@@ -54,40 +54,40 @@ export default function InAppReportsBottomButton(button) {
     if ("submit" === button.type) {
       let stringResult;
       let formatResult;
-      const intl2 = tmp15(1113).intl;
+      const intl2 = tmp15(1114).intl;
       const string = intl2.string;
       if (isModeratorReport) {
-        stringResult = string(_modDef3085.ZUyreS);
+        stringResult = string(_modDef3199.ZUyreS);
         formatResult = description;
       } else {
         const stringResult1 = string(intl6.t["G+vU89"]);
-        const intl3 = tmp15(1113).intl;
-        formatResult = intl3.format(tmp15(1113).t.Q0tSKT, {});
+        const intl3 = tmp15(1114).intl;
+        formatResult = intl3.format(tmp15(1114).t.Q0tSKT, {});
         stringResult = stringResult1;
       }
       str2 = "destructive";
       tmp2 = formatResult;
       stringResult2 = stringResult;
     } else if ("next" === button.type) {
-      const intl = tmp15(1113).intl;
-      stringResult2 = intl.string(tmp15(1113).t.PDTjLN);
+      const intl = tmp15(1114).intl;
+      stringResult2 = intl.string(tmp15(1114).t.PDTjLN);
       tmp2 = description;
     } else {
       tmp2 = description;
       stringResult2 = tmp17;
       if ("cancel" === button.type) {
-        const intl5 = tmp15(1113).intl;
-        stringResult2 = intl5.string(tmp15(1113).t["ETE/oC"]);
+        const intl5 = tmp15(1114).intl;
+        stringResult2 = intl5.string(tmp15(1114).t["ETE/oC"]);
         str2 = "secondary";
         tmp2 = description;
       }
     }
-    const intl4 = tmp15(1113).intl;
+    const intl4 = tmp15(1114).intl;
     const string2 = intl4.string;
     if (isModeratorReport) {
-      string2Result = string2(_modDef3085.psKFdJ);
+      string2Result = string2(_modDef3199.psKFdJ);
     } else {
-      string2Result = string2(tmp15(1113).t.h6D8Vy);
+      string2Result = string2(tmp15(1114).t.h6D8Vy);
     }
     const obj = { style: tmp.container, children: items };
     const obj2 = { style: tmp.divider };
@@ -96,7 +96,7 @@ export default function InAppReportsBottomButton(button) {
     const obj3 = { style: tmp.paddingHorizontal, children: items1 };
     if (null != tmp2) {
       const obj4 = { style: tmp.descriptionText, variant: "body-xs/medium", color: "text-default", children: tmp2 };
-      tmp12Result = tmp12(tmp15(5762).Text, obj4);
+      tmp12Result = tmp12(tmp15(5923).Text, obj4);
     }
     items1 = [tmp12Result, , ];
     const obj5 = {
@@ -111,7 +111,7 @@ export default function InAppReportsBottomButton(button) {
     let tmp12Result2 = null;
     if (hasError) {
       const obj6 = { style: tmp.errorText, children: string2Result };
-      tmp12Result2 = tmp12(tmp15(1188).LegacyText, obj6);
+      tmp12Result2 = tmp12(tmp15(1189).LegacyText, obj6);
     }
     items1[2] = tmp12Result2;
     items[1] = hasOwnProperty(View, obj3);

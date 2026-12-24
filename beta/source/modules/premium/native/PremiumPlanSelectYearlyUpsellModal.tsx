@@ -1,25 +1,25 @@
-// Module ID: 14235
-// Function ID: 14236
+// Module ID: 14618
+// Function ID: 14619
 // Name: PremiumPlanSelectYearlyUpsellModal
-// Dependencies: [32, 19, 17, 2196, 6040, 14221, 1391, 1082, 21, 5244, 5846, 6103, 10148, 504, 2031, 5794, 5958, 14236, 1188, 1113, 2180, 5776, 2]
+// Dependencies: [32, 19, 17, 2199, 6202, 14604, 1394, 1082, 21, 5396, 6008, 6266, 10342, 504, 2034, 5955, 6119, 14619, 1189, 1114, 2183, 5937, 2]
 // Exports: default
 
-// Module 14235 (PremiumPlanSelectYearlyUpsellModal)
+// Module 14618 (PremiumPlanSelectYearlyUpsellModal)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1082 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import AlertDefault from "Alert" /* 5794 */;
-import TextStylesDefault from "TextStyles" /* 5846 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import LegacyTokens from "LegacyTokens" /* 6103 */;
-import PremiumPlanSelectStore from "PremiumPlanSelectStore" /* 14221 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14236 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import AlertDefault from "Alert" /* 5955 */;
+import TextStylesDefault from "TextStyles" /* 6008 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import LegacyTokens from "LegacyTokens" /* 6266 */;
+import PremiumPlanSelectStore from "PremiumPlanSelectStore" /* 14604 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14619 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
-import IAPStore from "IAPStore" /* 6040 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
+import IAPStore from "IAPStore" /* 6202 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -77,7 +77,7 @@ export default function PremiumPlanSelectYearlyUpsellModal(arg0) {
   const tmp2 = usePremiumPlanSelectStore((isPurchasing) => isPurchasing.isPurchasing);
   [tmp4, c3] = _slicedToArray(react.useState(null), 2);
   const tmp3 = _slicedToArray(react.useState(null), 2);
-  const obj2 = productId(10148);
+  const obj2 = productId(10342);
   const premiumBundledItemsFromProductId = obj2.getPremiumBundledItemsFromProductId(productId);
   let items = [LocaleStore];
   const obj3 = productId(504);
@@ -108,7 +108,7 @@ export default function PremiumPlanSelectYearlyUpsellModal(arg0) {
   if (null == premiumTier || null == orderPriceString) {
     return null;
   } else {
-    const tmp5Result = productId(2031);
+    const tmp5Result = productId(2034);
     const formatPercentResult = tmp5Result.formatPercent(stateFromStores, closure_9 / 100);
     const obj5 = { onClose, noDefaultButtons: true, children: closure_11(View, obj6) };
     obj6 = { style: tmp.container, children: items2 };
@@ -117,22 +117,22 @@ export default function PremiumPlanSelectYearlyUpsellModal(arg0) {
     const tmp22 = FastImageDefault;
     items2 = [closure_10(tmp22, obj7), , , , , ];
     const obj8 = { style: tmp.header, accessibilityRole: "header", children: format(LQCVfK, obj9) };
-    const LegacyText = tmp5(1188).LegacyText;
-    const intl = tmp5(1113).intl;
+    const LegacyText = tmp5(1189).LegacyText;
+    const intl = tmp5(1114).intl;
     format = intl.format;
     obj9 = { discountPercentage: formatPercentResult, planName: tmp5Result2.getPremiumTypeDisplayName(premiumTier) };
-    LQCVfK = tmp5(1113).t.LQCVfK;
-    tmp5Result2 = productId(2180);
+    LQCVfK = tmp5(1114).t.LQCVfK;
+    tmp5Result2 = productId(2183);
     items2[1] = closure_10(LegacyText, obj8);
-    const obj10 = { style: tmp.description, children: intl2.format(productId(1113).t["7chOVL"], obj11) };
-    const LegacyText2 = tmp5(1188).LegacyText;
-    intl2 = tmp5(1113).intl;
+    const obj10 = { style: tmp.description, children: intl2.format(productId(1114).t["7chOVL"], obj11) };
+    const LegacyText2 = tmp5(1189).LegacyText;
+    intl2 = tmp5(1114).intl;
     obj11 = { discountPercentage: formatPercentResult };
     items2[2] = closure_10(LegacyText2, obj10);
     const obj12 = { style: tmp.upsellButton, children: closure_10(Button, obj13) };
     obj13 = {
       variant: "active",
-      text: intl3.formatToPlainString(productId(1113).t.Qvq6GE, obj14),
+      text: intl3.formatToPlainString(productId(1114).t.Qvq6GE, obj14),
       onPress() {
           _undefined("upsell");
           importDefault();
@@ -140,14 +140,14 @@ export default function PremiumPlanSelectYearlyUpsellModal(arg0) {
       disabled: tmp2 || tmp9[1],
       loading: "upsell" === tmp4 && tmp2
     };
-    Button = tmp5(5776).Button;
-    intl3 = tmp5(1113).intl;
+    Button = tmp5(5937).Button;
+    intl3 = tmp5(1114).intl;
     obj14 = { price: orderPriceString };
     items2[3] = closure_10(View, obj12);
     const obj15 = { style: tmp.continueButton, children: closure_10(Button2, obj16) };
     obj16 = {
       variant: "secondary",
-      text: intl4.string(productId(1113).t.YwEyQM),
+      text: intl4.string(productId(1114).t.YwEyQM),
       onPress() {
           _undefined("default");
           dependencyMap();
@@ -155,13 +155,13 @@ export default function PremiumPlanSelectYearlyUpsellModal(arg0) {
       disabled: tmp2 || tmp9[1],
       loading: "default" === tmp4 && tmp2
     };
-    Button2 = tmp5(5776).Button;
-    intl4 = tmp5(1113).intl;
+    Button2 = tmp5(5937).Button;
+    intl4 = tmp5(1114).intl;
     items2[4] = closure_10(View, obj15);
     const obj17 = { style: tmp.cancelButton, children: closure_10(Button3, obj18) };
-    obj18 = { variant: "tertiary", text: intl5.string(productId(1113).t.cpT0Cq), onPress: onClose };
-    Button3 = tmp5(5776).Button;
-    intl5 = tmp5(1113).intl;
+    obj18 = { variant: "tertiary", text: intl5.string(productId(1114).t.cpT0Cq), onPress: onClose };
+    Button3 = tmp5(5937).Button;
+    intl5 = tmp5(1114).intl;
     items2[5] = closure_10(View, obj17);
     return closure_10(tmp19, obj5);
   }

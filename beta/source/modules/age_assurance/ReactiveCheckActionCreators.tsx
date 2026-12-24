@@ -1,12 +1,12 @@
-// Module ID: 5903
-// Function ID: 5904
+// Module ID: 6065
+// Function ID: 6066
 // Name: ReactiveCheckActionCreators
-// Dependencies: [5, 1071, 1287, 572, 2]
+// Dependencies: [5, 1071, 1289, 572, 2]
 // Exports: fetchReactiveCheckResult, resetAgeVerification
 
-// Module 5903 (ReactiveCheckActionCreators)
+// Module 6065 (ReactiveCheckActionCreators)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -45,7 +45,7 @@ obj = function _resetAgeVerification() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -78,7 +78,7 @@ obj = function _resetAgeVerification() {
           obj = closure_128_1(closure_128_2[3]);
           obj.dispatch({ type: "AGE_VERIFICATION_RESET" });
           c2 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp12) {
         c2 = 3;

@@ -1,12 +1,12 @@
-// Module ID: 19411
-// Function ID: 19412
+// Module ID: 19732
+// Function ID: 19733
 // Name: ConjureSubagentMarks
-// Dependencies: [4381, 1113, 2]
+// Dependencies: [4497, 1114, 2]
 // Exports: assignSubagentMarkKeys, isConjureSubagentMarkKey, subagentMarkName
 
-// Module 19411 (ConjureSubagentMarks)
-import intl2 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
+// Module 19732 (ConjureSubagentMarks)
+import intl2 from "intl" /* 1114 */;
+import _modDef4497 from "module_4497" /* 4497 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -14,37 +14,37 @@ let map;
 const items = ["snail", "goat", "frog", "bunny", "cat", "caterpillar", "butterfly", "dog", "spider", "bee", "bot"];
 let closure_4 = {
   snail() {
-    return _modDef4381.ABeVsS;
+    return _modDef4497.ABeVsS;
   },
   goat() {
-    return _modDef4381.dhXay8;
+    return _modDef4497.dhXay8;
   },
   frog() {
-    return _modDef4381.SHeweG;
+    return _modDef4497.SHeweG;
   },
   bunny() {
-    return _modDef4381.FytFE1;
+    return _modDef4497.FytFE1;
   },
   cat() {
-    return _modDef4381["5c+sHs"];
+    return _modDef4497["5c+sHs"];
   },
   caterpillar() {
-    return _modDef4381["/FYcne"];
+    return _modDef4497["/FYcne"];
   },
   butterfly() {
-    return _modDef4381["Ib/AxK"];
+    return _modDef4497["Ib/AxK"];
   },
   dog() {
-    return _modDef4381.zDjBR1;
+    return _modDef4497.zDjBR1;
   },
   spider() {
-    return _modDef4381["6sxyrN"];
+    return _modDef4497["6sxyrN"];
   },
   bee() {
-    return _modDef4381.cVtefg;
+    return _modDef4497.cVtefg;
   },
   bot() {
-    return _modDef4381.MjCw0v;
+    return _modDef4497.MjCw0v;
   }
 };
 let result = size.fileFinishedImporting("modules/conjure/agent_activity/ConjureSubagentMarks.tsx");

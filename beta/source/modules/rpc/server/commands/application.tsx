@@ -1,20 +1,20 @@
-// Module ID: 16420
-// Function ID: 16421
+// Module ID: 16861
+// Function ID: 16862
 // Name: application
-// Dependencies: [2171, 5920, 1071, 14361, 14364, 16421, 7906, 7791, 16422, 1258, 1287, 10310, 2]
+// Dependencies: [2174, 6081, 1071, 14744, 14747, 16862, 8078, 7959, 16863, 1259, 1289, 10505, 2]
 
-// Module 16420 (application)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import Constants2 from "Constants" /* 5920 */;
-import RPCErrorDefault from "RPCError" /* 7791 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7906 */;
-import TestModeUtils from "TestModeUtils" /* 10310 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14361 */;
-import RPCHelpers from "RPCHelpers" /* 14364 */;
-import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 16421 */;
-import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16422 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
+// Module 16861 (application)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import Constants2 from "Constants" /* 6081 */;
+import RPCErrorDefault from "RPCError" /* 7959 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 8078 */;
+import TestModeUtils from "TestModeUtils" /* 10505 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14744 */;
+import RPCHelpers from "RPCHelpers" /* 14747 */;
+import getCurrentEmbeddedActivityChannelDefault from "getCurrentEmbeddedActivityChannel" /* 16862 */;
+import ActivitySessionAnalytics from "ActivitySessionAnalytics" /* 16863 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -87,20 +87,20 @@ let obj2 = {
   scope: RPC_LOCAL_SCOPE,
   handler(socket) {
     let obj2;
-    let obj3;
+    let obj4;
     const id = socket.socket.application.id;
     if (null == id) {
       const self = this;
       const self2 = this;
       const obj = { errorCode: metroRequire.INVALID_COMMAND };
-      const tmp8 = new RPCErrorDefault(obj, "No application.");
-      throw tmp8;
+      const tmp5 = new RPCErrorDefault(obj, "No application.");
+      throw tmp5;
     } else {
       const HTTP = HTTPUtils.HTTP;
       const request = { url: hasOwnProperty.APPLICATION_TICKET(id), body: obj2, retries: 3, oldFormErrors: true, rejectWithError: false };
       const post = HTTP.post;
-      obj2 = { test_mode: obj3.isTestModeForApplication(id) };
-      obj3 = TestModeUtils;
+      obj2 = { test_mode: obj4.isTestModeForApplication(id) };
+      obj4 = TestModeUtils;
       const postResult = post(request);
       return postResult.then((body) => body.body);
     }

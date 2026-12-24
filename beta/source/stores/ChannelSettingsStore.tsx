@@ -1,24 +1,24 @@
-// Module ID: 8278
-// Function ID: 8279
+// Module ID: 8443
+// Function ID: 8444
 // Name: ChannelSettingsStore
-// Dependencies: [5097, 7990, 1408, 5093, 1071, 1112, 5188, 5190, 5102, 5103, 1287, 572, 12, 5107, 2175, 504, 2]
+// Dependencies: [5251, 8162, 1411, 5248, 1071, 1113, 5340, 5342, 5256, 5257, 1289, 572, 12, 5269, 2178, 504, 2]
 
-// Module 8278 (ChannelSettingsStore)
+// Module 8443 (ChannelSettingsStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ThreadConstants from "ThreadConstants" /* 1112 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import _modDef2175 from "module_2175" /* 2175 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import ThreadSortOrder from "ThreadSortOrder" /* 5102 */;
-import ForumLayout from "ForumLayout" /* 5103 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
-import ReactionUtils from "ReactionUtils" /* 5188 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
-import InviteRecord from "InviteRecord" /* 7990 */;
-import UserRecord from "UserRecord" /* 1408 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ThreadConstants from "ThreadConstants" /* 1113 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import _modDef2178 from "module_2178" /* 2178 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
+import ThreadSortOrder from "ThreadSortOrder" /* 5256 */;
+import ForumLayout2 from "ForumLayout" /* 5257 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5269 */;
+import ReactionUtils from "ReactionUtils" /* 5340 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5342 */;
+import InviteRecord from "InviteRecord" /* 8162 */;
+import UserRecord from "UserRecord" /* 1411 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -29,17 +29,17 @@ let FormStates;
 let closure_14;
 let closure_15;
 let map1;
-const f95317 = (body) => {
+const f96640 = (body) => {
   c21 = false;
   const obj = DispatcherDefault;
   const obj2 = { type: "CHANNEL_SETTINGS_LOADED_INVITES", invites: body.body };
   obj.dispatch(obj2);
 };
-const f95318 = () => {
+const f96641 = () => {
   c21 = false;
   return false;
 };
-function normalizeChannelPropertyForCompare(item, toJSResult, type) {
+function normalizeChannelPropertyForCompare(item, toJSResult, type, arg3) {
   let obj3;
   let str = toJSResult;
   if ("topic_" === item) {
@@ -48,11 +48,11 @@ function normalizeChannelPropertyForCompare(item, toJSResult, type) {
     }
     return str;
   } else if ("defaultAutoArchiveDuration" === item) {
-    let tmp21 = str;
+    let tmp23 = str;
     if (str == null) {
-      tmp21 = closure_17;
+      tmp23 = closure_17;
     }
-    return tmp21;
+    return tmp23;
   } else if ("defaultSortOrder" === item) {
     let LATEST_ACTIVITY = str;
     if (str == null) {
@@ -61,15 +61,16 @@ function normalizeChannelPropertyForCompare(item, toJSResult, type) {
     return LATEST_ACTIVITY;
   } else if ("defaultForumLayout" === item) {
     if (type === constants2.GUILD_MEDIA) {
-      return ForumLayout.ForumLayout.GRID;
+      return ForumLayout2.ForumLayout.GRID;
     } else {
-      let LIST;
+      let tmp13;
       if (null == str) {
-        LIST = ForumLayout.ForumLayout.LIST;
+        const ForumLayout = ForumLayout2.ForumLayout;
+        tmp13 = arg3 ? ForumLayout.GRID : ForumLayout.LIST;
       } else {
-        LIST = str;
+        tmp13 = str;
       }
-      return LIST;
+      return tmp13;
     }
   } else {
     if ("rateLimitPerUser_" !== item) {
@@ -111,7 +112,7 @@ function normalizeChannelPropertyForCompare(item, toJSResult, type) {
 function _createInvite(code) {
   let fromInviteGuildResult;
   let tmp2;
-  const obj = { code: code.code, temporary: code.temporary, revoked: code.revoked, inviter: tmp2, channel: closure_9(code.channel), guild: fromInviteGuildResult, uses: null, maxUses: null, maxAge: null, createdAt: _modDef2175(code.created_at), type: null, roles: null };
+  const obj = { code: code.code, temporary: code.temporary, revoked: code.revoked, inviter: tmp2, channel: closure_9(code.channel), guild: fromInviteGuildResult, uses: null, maxUses: null, maxAge: null, createdAt: _modDef2178(code.created_at), type: null, roles: null };
   tmp2 = null;
   const tmp = InviteRecord;
   if (null != code.inviter) {
@@ -192,19 +193,23 @@ let closure_26 = module_12.debounce(() => {
   let closure_6;
   if (null != channel) {
     if (null != closure_5) {
-      let tmp = channel;
       const toJSResult = channel.toJS();
       require = toJSResult;
-      let tmp3 = closure_5;
       let closure_1 = closure_5.toJS();
       const type = toJSResult.type;
-      const everyResult = closure_24.every((item) => {
+      let closure_3 = channel.isGameInvitesChannel();
+      let everyResult = closure_24.every((item) => {
         const tmp = closure_1[item];
-        const tmp2 = normalizeChannelPropertyForCompare(item, require[item], type);
-        const tmp3 = normalizeChannelPropertyForCompare(item, tmp, type);
+        const tmp2 = normalizeChannelPropertyForCompare(item, require[item], type, closure_3);
+        const tmp3 = normalizeChannelPropertyForCompare(item, tmp, type, closure_3);
         const obj = module_12;
         return obj.isEqual(tmp2, tmp3);
-      }) && channel !== closure_5;
+      });
+      if (everyResult) {
+        let tmp = channel;
+        let tmp2 = closure_5;
+        everyResult = channel !== closure_5;
+      }
       if (everyResult) {
         channel = closure_5;
         channelSettingsStore.emitChange();
@@ -263,9 +268,11 @@ invites = {
       let channel2 = null;
       obj = {};
     } else {
-      let tmp11;
+      let tmp7;
       CLOSED = FormStates.OPEN;
-      closure_5 = channel;
+      const result = channel.set("nsfw", channel.isNSFW());
+      closure_5 = result;
+      channel = result;
       _location = null;
       if ("location" in channelId) {
         _location = null;
@@ -278,32 +285,29 @@ invites = {
         subsection = channelId.subsection;
       }
       let closure_4 = subsection;
-      if (null != channel) {
-        channel = channel.set("nsfw", channel.isNSFW());
-      }
       channel2 = obj.getChannel(channel.parent_id);
       overwriteId = channel.getGuildId();
       if (channel.isModeratorReportChannel()) {
-        OVERVIEW = tmp10.PERMISSIONS;
-        tmp11 = tmp10;
+        OVERVIEW = tmp6.PERMISSIONS;
+        tmp7 = tmp6;
       } else {
-        OVERVIEW = tmp10.OVERVIEW;
-        tmp11 = tmp10;
+        OVERVIEW = tmp6.OVERVIEW;
+        tmp7 = tmp6;
       }
       let closure_19 = {};
-      let tmp12 = OVERVIEW;
+      let tmp8 = OVERVIEW;
       if (OVERVIEW == null) {
-        tmp12 = OVERVIEW;
+        tmp8 = OVERVIEW;
       }
-      OVERVIEW = tmp12;
-      const tmp15 = null != channel && OVERVIEW === tmp11.INSTANT_INVITES;
-      if (tmp15) {
+      OVERVIEW = tmp8;
+      const tmp11 = null != channel && OVERVIEW === tmp7.INSTANT_INVITES;
+      if (tmp11) {
         let c21 = true;
         const HTTP = HTTPUtils.HTTP;
         let obj2 = { url: closure_15.INSTANT_INVITES(channel.id), oldFormErrors: true, rejectWithError: true };
         const get = HTTP.get;
         const value = get(obj2);
-        value.then(f95317, f95318);
+        value.then(f96640, f96641);
       }
       return true;
     }
@@ -470,7 +474,7 @@ invites = {
       const get = HTTP.get;
       const obj = { url: closure_15.INSTANT_INVITES(channel.id), oldFormErrors: true, rejectWithError: true };
       const value = get(obj);
-      value.then(f95317, f95318);
+      value.then(f96640, f96641);
     }
   },
   CHANNEL_SETTINGS_LOADED_INVITES: function handleLoadedInvites(invites) {

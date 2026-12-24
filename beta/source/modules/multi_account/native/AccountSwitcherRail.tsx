@@ -1,30 +1,30 @@
-// Module ID: 19727
-// Function ID: 19728
+// Module ID: 20058
+// Function ID: 20059
 // Name: AccountSwitcherRail
-// Dependencies: [19, 17, 1408, 5300, 1389, 13429, 15374, 13430, 1071, 21, 575, 5244, 5305, 5299, 1113, 5958, 1416, 7636, 5975, 1634, 5753, 15375, 504, 18763, 1258, 7694, 13433, 5961, 10750, 10052, 2]
+// Dependencies: [19, 17, 1411, 5597, 1392, 13834, 15806, 13835, 1071, 21, 575, 5396, 5430, 5596, 1114, 6119, 1419, 7799, 6136, 1637, 5914, 15810, 504, 19170, 1259, 7859, 13838, 6122, 10943, 10245, 2]
 
-// Module 19727 (AccountSwitcherRail)
+// Module 20058 (AccountSwitcherRail)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1113 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import SettingsIcon2 from "SettingsIcon" /* 10750 */;
-import MultiAccountStore2 from "MultiAccountStore" /* 13429 */;
-import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13433 */;
-import openManageAccountsModalDefault from "openManageAccountsModal" /* 18763 */;
+import intl4 from "intl" /* 1114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import SettingsIcon2 from "SettingsIcon" /* 10943 */;
+import MultiAccountStore2 from "MultiAccountStore" /* 13834 */;
+import MultiAccountActionCreatorsAll from "MultiAccountActionCreators" /* 13838 */;
+import openManageAccountsModalDefault from "openManageAccountsModal" /* 19170 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserRecord from "UserRecord" /* 1408 */;
-import StreamerModeStore from "StreamerModeStore" /* 5300 */;
-import UserStore from "UserStore" /* 1389 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15374 */;
-import Constants_mod from "Constants" /* 13430 */;
+import UserRecord from "UserRecord" /* 1411 */;
+import StreamerModeStore from "StreamerModeStore" /* 5597 */;
+import UserStore from "UserStore" /* 1392 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15806 */;
+import Constants_mod from "Constants" /* 13835 */;
 import Constants_mod2 from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -82,7 +82,7 @@ function AccountButton(user) {
   dependencyMap = closure_22();
   let tmp = user;
   let tmp2 = dependencyMap;
-  let obj = user(5305);
+  let obj = user(5430);
   const radioA11yNative = obj.useRadioA11yNative({ selected, disabled });
   ({ accessibilityRole, accessibilityState } = radioA11yNative);
   const tmp4 = new UserRecord(user);
@@ -125,11 +125,11 @@ function AccountButton(user) {
         items2[1] = tmp12;
         if (selected) {
           const obj4 = { size: "xxs", color: nativeDefault.colors.ICON_OVERLAY_LIGHT, accessible: false };
-          const CheckmarkSmallIcon = tmp13(7636).CheckmarkSmallIcon;
+          const CheckmarkSmallIcon = tmp13(7799).CheckmarkSmallIcon;
           tmp3Result = tmp3(CheckmarkSmallIcon, obj4);
         } else {
           const obj5 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_CRITICAL, accessible: false };
-          const CircleInformationIcon = tmp13(5975).CircleInformationIcon;
+          const CircleInformationIcon = tmp13(6136).CircleInformationIcon;
           tmp3Result = tmp3(CircleInformationIcon, obj5);
         }
         tmp3Result2 = tmp3(tmp4, obj3);
@@ -141,19 +141,19 @@ function AccountButton(user) {
     }
   };
   str = "always";
-  getUserTag = selected(5299).getUserTag;
+  getUserTag = selected(5596).getUserTag;
   const tmp6 = closure_17;
   const tmp7 = RailButton;
-  const tmp8 = selected(5299);
+  const tmp8 = selected(5596);
   if (hidePersonalInformation) {
     str = "never";
   }
   if (tmp5) {
-    const intl2 = tmp(1113).intl;
-    stringResult = intl2.string(tmp(1113).t.tYX2ps);
+    const intl2 = tmp(1114).intl;
+    stringResult = intl2.string(tmp(1114).t.tYX2ps);
   } else if (!selected) {
-    const intl = tmp(1113).intl;
-    stringResult = intl.string(tmp(1113).t.wY4y0R);
+    const intl = tmp(1114).intl;
+    stringResult = intl.string(tmp(1114).t.wY4y0R);
   }
   return tmp6(tmp7, obj2);
 }

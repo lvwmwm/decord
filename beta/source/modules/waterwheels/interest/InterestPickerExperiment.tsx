@@ -1,12 +1,12 @@
-// Module ID: 18625
-// Function ID: 18626
+// Module ID: 15700
+// Function ID: 15701
 // Name: InterestPickerExperiment
-// Dependencies: [19, 1453, 2]
+// Dependencies: [19, 1456, 2]
 // Exports: isInterestPickerExperimentEnabled, useInterestPickerGameList
 
-// Module 18625 (InterestPickerExperiment)
+// Module 15700 (InterestPickerExperiment)
 import react_mod from "react" /* 19 */;
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let react = react_mod;

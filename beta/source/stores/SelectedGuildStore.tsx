@@ -1,18 +1,18 @@
-// Module ID: 5276
-// Function ID: 5277
+// Module ID: 5765
+// Function ID: 5766
 // Name: SelectedGuildStore
-// Dependencies: [5277, 502, 5280, 5115, 1071, 1099, 504, 5281, 5294, 572, 2]
+// Dependencies: [5766, 502, 5544, 5260, 1071, 5268, 1100, 504, 5555, 5568, 572, 2]
 
-// Module 5276 (SelectedGuildStore)
+// Module 5765 (SelectedGuildStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import router_utils from "router_utils" /* 1099 */;
-import matchPathCompat from "matchPathCompat" /* 5281 */;
-import RouteUtils from "RouteUtils" /* 5294 */;
-import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5277 */;
+import router_utils from "router_utils" /* 1100 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5268 */;
+import matchPathCompat from "matchPathCompat" /* 5555 */;
+import UserGuildJoinRequestStore from "UserGuildJoinRequestStore" /* 5766 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import DefaultRouteStore from "DefaultRouteStore" /* 5280 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import DefaultRouteStore from "DefaultRouteStore" /* 5544 */;
+import GuildStore from "GuildStore" /* 5260 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -21,37 +21,45 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 function handleConnectionOpen() {
-  let tmp = null == selectedGuildId;
-  if (!tmp) {
-    tmp = selectedGuildId === metroImportDefault || tmp2 === React4;
+  let isPseudoGuildViewIdResult = null == selectedGuildId;
+  if (!isPseudoGuildViewIdResult) {
+    isPseudoGuildViewIdResult = selectedGuildId === metroImportDefault || tmp2 === React4;
     const tmp4 = selectedGuildId === metroImportDefault || tmp2 === React4;
   }
-  if (!tmp) {
-    tmp = null != GuildStore.getGuild(selectedGuildId);
+  if (!isPseudoGuildViewIdResult) {
+    const obj = PseudoGuildLookup;
+    isPseudoGuildViewIdResult = obj.isPseudoGuildViewId(selectedGuildId);
   }
-  if (!tmp) {
-    tmp = null != UserGuildJoinRequestStore.getRequest(selectedGuildId);
+  if (!isPseudoGuildViewIdResult) {
+    isPseudoGuildViewIdResult = null != GuildStore.getGuild(selectedGuildId);
   }
-  if (!tmp) {
+  if (!isPseudoGuildViewIdResult) {
+    isPseudoGuildViewIdResult = null != UserGuildJoinRequestStore.getRequest(selectedGuildId);
+  }
+  if (!isPseudoGuildViewIdResult) {
     selectedGuildId = null;
   }
-  let tmp10 = null == lastSelectedGuildId;
-  if (!tmp10) {
-    tmp10 = lastSelectedGuildId === metroImportDefault || tmp11 === React4;
-    const tmp13 = lastSelectedGuildId === metroImportDefault || tmp11 === React4;
+  let isPseudoGuildViewIdResult1 = null == lastSelectedGuildId;
+  if (!isPseudoGuildViewIdResult1) {
+    isPseudoGuildViewIdResult1 = lastSelectedGuildId === metroImportDefault || tmp14 === React4;
+    const tmp16 = lastSelectedGuildId === metroImportDefault || tmp14 === React4;
   }
-  if (!tmp10) {
-    tmp10 = null != GuildStore.getGuild(lastSelectedGuildId);
+  if (!isPseudoGuildViewIdResult1) {
+    const obj2 = PseudoGuildLookup;
+    isPseudoGuildViewIdResult1 = obj2.isPseudoGuildViewId(lastSelectedGuildId);
   }
-  if (!tmp10) {
-    tmp10 = null != UserGuildJoinRequestStore.getRequest(lastSelectedGuildId);
+  if (!isPseudoGuildViewIdResult1) {
+    isPseudoGuildViewIdResult1 = null != GuildStore.getGuild(lastSelectedGuildId);
   }
-  if (!tmp10) {
+  if (!isPseudoGuildViewIdResult1) {
+    isPseudoGuildViewIdResult1 = null != UserGuildJoinRequestStore.getRequest(lastSelectedGuildId);
+  }
+  if (!isPseudoGuildViewIdResult1) {
     lastSelectedGuildId = null;
   }
   if (null != selectedGuildId) {
     const _Date = Date;
-    prop[tmp19] = Date.now();
+    prop[tmp25] = Date.now();
   }
 }
 ({ ME: metroRequire, MOBILE_GUILD_UPSELL_LIST: metroImportDefault, Routes: metroImportAll, WATERWHEELS: c9 } = Constants);
@@ -87,12 +95,21 @@ class SelectedGuildStore extends PersistedStore {
     if (lastSelectedGuildId == null) {
       lastSelectedGuildId = null;
     }
+    const obj2 = PseudoGuildLookup;
+    const reservedPseudoGuild = obj2.getReservedPseudoGuild(lastSelectedGuildId);
+    let remembersSelection;
+    if (reservedPseudoGuild != null) {
+      remembersSelection = reservedPseudoGuild.navigation.remembersSelection;
+    }
+    if (false === remembersSelection) {
+      lastSelectedGuildId = null;
+    }
     const lastNonVoiceRoute = tmp2.lastNonVoiceRoute;
     const obj = { path: CHANNEL(RouteParam.guildId()) };
     const matchPath = matchPathCompat.matchPath;
     CHANNEL = metroImportAll.CHANNEL;
     matchPathCompat;
-    RouteParam = RouteUtils.RouteParam;
+    RouteParam = tmp6(5568).RouteParam;
     const matchPathResult = matchPath(lastNonVoiceRoute, obj);
     let guildId;
     if (matchPathResult != null) {
@@ -101,16 +118,16 @@ class SelectedGuildStore extends PersistedStore {
         guildId = params.guildId;
       }
     }
-    let tmp9 = null;
+    let tmp13 = null;
     if (guildId !== metroRequire) {
       if (guildId == null) {
         guildId = null;
       }
-      tmp9 = guildId;
+      tmp13 = guildId;
     }
-    const tmp10 = null != tmp9 && tmp9 !== selectedGuildId;
-    if (tmp10) {
-      selectedGuildId = tmp9;
+    const tmp14 = null != tmp13 && tmp13 !== selectedGuildId;
+    if (tmp14) {
+      selectedGuildId = tmp13;
     }
   }
   getState() {
@@ -153,7 +170,17 @@ let obj = {
         const _Date2 = Date;
         prop[guildId] = Date.now();
       }
-      if (null != guildId) {
+      let tmp6 = null != guildId;
+      if (tmp6) {
+        const obj = PseudoGuildLookup;
+        const reservedPseudoGuild = obj.getReservedPseudoGuild(guildId);
+        let remembersSelection;
+        if (reservedPseudoGuild != null) {
+          remembersSelection = reservedPseudoGuild.navigation.remembersSelection;
+        }
+        tmp6 = false !== remembersSelection;
+      }
+      if (tmp6) {
         lastSelectedGuildId = guildId;
       }
       selectedGuildId = guildId;

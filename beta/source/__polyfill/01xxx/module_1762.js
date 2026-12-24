@@ -1,21 +1,26 @@
 // Module ID: 1762
 // Function ID: 1763
-// Dependencies: [1763, 1777, 1782]
+// Dependencies: [1719, 1726]
+// Exports: createShareable
 
 // Module 1762
-import normalizeAnimationKeyframes from "normalizeAnimationKeyframes" /* 1763 */;
-import normalizeDelay from "normalizeDelay" /* 1777 */;
-import normalizeCSSTransitionProperties from "normalizeCSSTransitionProperties" /* 1782 */;
+import WorkletsModule2 from "WorkletsModule" /* 1719 */;
+import registerCustomSerializable from "registerCustomSerializable" /* 1726 */;
 
-for (const key10013 in normalizeAnimationKeyframes) {
-  exports[key10013] = normalizeAnimationKeyframes[key10013];
-  continue;
-}
-for (const key10017 in normalizeDelay) {
-  exports[key10017] = normalizeDelay[key10017];
-  continue;
-}
-for (const key10021 in normalizeCSSTransitionProperties) {
-  exports[key10021] = normalizeCSSTransitionProperties[key10021];
-  continue;
+
+export function createShareable(arg0, __initData, arg2) {
+  let hostDecorator;
+  let initSynchronously;
+  const tmp = arg2 || {};
+  const guestDecorator = tmp.guestDecorator;
+  ({ hostDecorator, initSynchronously } = tmp);
+  const WorkletsModule = WorkletsModule2.WorkletsModule;
+  const createShareable = WorkletsModule.createShareable;
+  const obj = registerCustomSerializable;
+  const serializable = obj.createSerializable(__initData);
+  const tmp3 = !initSynchronously;
+  const obj2 = registerCustomSerializable;
+  const serializable1 = obj2.createSerializable(hostDecorator);
+  const obj3 = registerCustomSerializable;
+  return globalThis.__shareableGuestUnpacker(arg0, createShareable(arg0, serializable, !tmp3, serializable1, obj3.createSerializable(guestDecorator)), guestDecorator);
 }

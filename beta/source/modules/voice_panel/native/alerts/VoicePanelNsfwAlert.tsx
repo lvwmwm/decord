@@ -1,14 +1,14 @@
-// Module ID: 18851
-// Function ID: 18852
+// Module ID: 19255
+// Function ID: 19256
 // Name: VoicePanelNsfwAlert
-// Dependencies: [19, 5111, 5115, 21, 5688, 5688, 1113, 6635, 2]
+// Dependencies: [19, 5266, 5260, 21, 5849, 5849, 1114, 6798, 2]
 // Exports: default
 
-// Module 18851 (VoicePanelNsfwAlert)
-import GuildRecord from "GuildRecord" /* 5111 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
+// Module 19255 (VoicePanelNsfwAlert)
+import GuildRecord from "GuildRecord" /* 5266 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6798 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildStore from "GuildStore" /* 5260 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -31,29 +31,29 @@ export default function VoicePanelNsfwAlert(guildId) {
   let stringResult;
   guildId = guildId.guildId;
   const onConnect = guildId.onConnect;
-  let obj = guildId(5688);
+  let obj = guildId(5849);
   dependencyMap = obj.useDismissModalCallback();
   const tmp3 = isGuildNSFW(GuildStore.getGuild(guildId));
-  const AlertModal = guildId(5688).AlertModal;
-  const intl = guildId(1113).intl;
+  const AlertModal = guildId(5849).AlertModal;
+  const intl = guildId(1114).intl;
   const string = intl.string;
-  const t = guildId(1113).t;
+  const t = guildId(1114).t;
   if (tmp3) {
     stringResult = string(t.xi46lg);
   } else {
     stringResult = string(t.ZmwvDc);
   }
   const obj2 = { title: stringResult, content: string2Result, actions: closure_6(AlertActions, obj3) };
-  const intl2 = tmp(1113).intl;
+  const intl2 = tmp(1114).intl;
   const string2 = intl2.string;
-  const t2 = tmp(1113).t;
+  const t2 = tmp(1114).t;
   if (tmp3) {
     string2Result = string2(t2.ZtuRts);
   } else {
     string2Result = string2(t2.E4Cd5I);
   }
   obj3 = { children: items };
-  AlertActions = tmp(5688).AlertActions;
+  AlertActions = tmp(5849).AlertActions;
   const obj4 = {
     variant: "primary",
     onPress: function handleAgree() {
@@ -62,10 +62,10 @@ export default function VoicePanelNsfwAlert(guildId) {
       onConnect();
       closure_2();
     },
-    text: intl3.string(guildId(1113).t.wVq7uo)
+    text: intl3.string(guildId(1114).t.wVq7uo)
   };
-  const AlertActionButton = tmp(5688).AlertActionButton;
-  intl3 = tmp(1113).intl;
+  const AlertActionButton = tmp(5849).AlertActionButton;
+  intl3 = tmp(1114).intl;
   items = [closure_5(AlertActionButton, obj4, "confirm"), ];
   const obj5 = {
     variant: "secondary",
@@ -74,10 +74,10 @@ export default function VoicePanelNsfwAlert(guildId) {
       obj.nsfwReturnToSafety(guildId);
       closure_2();
     },
-    text: intl4.string(guildId(1113).t["/g10LC"])
+    text: intl4.string(guildId(1114).t["/g10LC"])
   };
-  const AlertActionButton2 = tmp(5688).AlertActionButton;
-  intl4 = tmp(1113).intl;
+  const AlertActionButton2 = tmp(5849).AlertActionButton;
+  intl4 = tmp(1114).intl;
   items[1] = closure_5(AlertActionButton2, obj5, "add-profile-picture");
   return closure_5(AlertModal, obj2);
 };

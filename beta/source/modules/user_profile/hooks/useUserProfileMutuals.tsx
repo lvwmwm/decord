@@ -1,23 +1,23 @@
-// Module ID: 11898
-// Function ID: 11899
+// Module ID: 12318
+// Function ID: 12319
 // Name: useUserProfileMutuals
-// Dependencies: [32, 19, 8638, 6097, 7852, 12, 504, 9292, 2]
+// Dependencies: [32, 19, 8814, 6260, 8023, 12, 504, 9483, 2]
 // Exports: default, sortMutualFriends, sortMutualGuilds
 
-// Module 11898 (useUserProfileMutuals)
+// Module 12318 (useUserProfileMutuals)
 import _mod12 from "module_12" /* 12 */;
 import react from "react" /* 19 */;
-import reactDefault from "react" /* 9292 */;
+import reactDefault from "react" /* 9483 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8638 */;
-import SortedGuildStore from "SortedGuildStore" /* 6097 */;
-import UserProfileStore from "UserProfileStore" /* 7852 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8814 */;
+import SortedGuildStore from "SortedGuildStore" /* 6260 */;
+import UserProfileStore from "UserProfileStore" /* 8023 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap, importDefault, length;
 
-const f102961 = (item, index) => {
+const f105289 = (item, index) => {
   const items = [item, index];
   return items;
 };
@@ -83,7 +83,7 @@ export default function useUserProfileMutuals(arg0) {
       const arr2 = stateFromStores1;
       if (length.length >= 2) {
         const _Object = Object;
-        closure_1 = Object.fromEntries(arr2.map(f102961));
+        closure_1 = Object.fromEntries(arr2.map(f105289));
         const obj = _mod12;
         sortByResult = obj.sortBy(arr, (arg0) => {
           length = closure_1[arg0.guild.id];
@@ -134,7 +134,7 @@ export function sortMutualGuilds(mutualGuilds, flattenedGuildIds) {
     return mutualGuilds;
   } else {
     const _Object = Object;
-    let closure_1 = Object.fromEntries(flattenedGuildIds.map(f102961));
+    let closure_1 = Object.fromEntries(flattenedGuildIds.map(f105289));
     const obj = _mod12;
     return obj.sortBy(mutualGuilds, (arg0) => {
       length = closure_1[arg0.guild.id];

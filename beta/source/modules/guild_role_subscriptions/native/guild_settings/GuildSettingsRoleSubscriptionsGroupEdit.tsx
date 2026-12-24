@@ -1,14 +1,14 @@
-// Module ID: 20940
-// Function ID: 20941
+// Module ID: 21279
+// Function ID: 21280
 // Name: GuildSettingsRoleSubscriptionsGroupEdit
-// Dependencies: [5, 32, 19, 17, 1366, 21, 1506, 17393, 20941, 20874, 7353, 20942, 12, 6885, 7919, 1113, 5952, 575, 20944, 20948, 20953, 2]
+// Dependencies: [5, 32, 19, 17, 1368, 21, 1509, 17819, 21280, 21213, 7516, 21281, 12, 7048, 8091, 1114, 6113, 575, 21283, 21287, 21292, 2]
 // Exports: default
 
-// Module 20940 (GuildSettingsRoleSubscriptionsGroupEdit)
+// Module 21279 (GuildSettingsRoleSubscriptionsGroupEdit)
 import react_native from "react-native" /* 17 */;
-import ApplicationConstants from "ApplicationConstants" /* 1366 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 20953 */;
+import ApplicationConstants from "ApplicationConstants" /* 1368 */;
+import ToastUtils from "ToastUtils" /* 6113 */;
+import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 21292 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -110,7 +110,7 @@ function GuildSettingsRoleSubscriptionsGroupEditInner(guildId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -165,7 +165,7 @@ function GuildSettingsRoleSubscriptionsGroupEditInner(guildId) {
           closure_128_5(null);
         }
         c2 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp16) {
         c2 = 3;
         throw tmp16;
@@ -203,8 +203,8 @@ function GuildSettingsRoleSubscriptionsGroupEditInner(guildId) {
       ToastUtils;
       let anyErrorMessage = obj.getAnyErrorMessage();
       if (anyErrorMessage == null) {
-        const intl = tmp(1113).intl;
-        anyErrorMessage = intl.string(tmp(1113).t.ZUEGFn);
+        const intl = tmp(1114).intl;
+        anyErrorMessage = intl.string(tmp(1114).t.ZUEGFn);
       }
       presentError(anyErrorMessage);
     }

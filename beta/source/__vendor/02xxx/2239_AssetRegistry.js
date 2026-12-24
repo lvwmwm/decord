@@ -1,10 +1,10 @@
 // Module ID: 2239
 // Function ID: 2240
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 2239 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9zdHJlYW1fZHJhd2luZy93ZWI=", scales: [1], hash: "4669f781f8091e7ac9f1e1ea35219d42", name: "es-ES.messages.4669f781f8091e7ac9f1e1ea35219d42.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/discord_labs/labs", scales: [1], hash: "4d44e8e608db2d5a26cd67b4094d93aa", name: "TestLabs.compiled.messages", type: "jsona" });

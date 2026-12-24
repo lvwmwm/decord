@@ -1,17 +1,17 @@
-// Module ID: 19765
-// Function ID: 19766
+// Module ID: 20096
+// Function ID: 20097
 // Name: SpamRequestsScreen
-// Dependencies: [19, 5186, 1389, 9028, 1071, 21, 7667, 7694, 504, 19764, 5769, 1266, 5813, 10618, 2]
+// Dependencies: [19, 5338, 1392, 9218, 1071, 21, 7832, 7859, 504, 20095, 5930, 1267, 5975, 10811, 2]
 // Exports: default
 
-// Module 19765 (SpamRequestsScreen)
+// Module 20096 (SpamRequestsScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import UserRowConstants from "UserRowConstants" /* 9028 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
+import UserRowConstants from "UserRowConstants" /* 9218 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import UserStore from "UserStore" /* 1389 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const UserRowModes = UserRowConstants.UserRowModes;

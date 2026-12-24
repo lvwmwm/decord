@@ -1,18 +1,18 @@
-// Module ID: 19220
-// Function ID: 19221
+// Module ID: 18945
+// Function ID: 18946
 // Name: useConjureProjectServerChange
-// Dependencies: [5, 32, 19, 5115, 5423, 1071, 19221, 504, 5425, 7814, 12545, 19222, 10862, 1113, 4381, 10858, 2]
+// Dependencies: [5, 32, 19, 5260, 5550, 1071, 18946, 504, 5552, 7982, 11154, 18947, 11321, 1114, 4497, 11317, 2]
 // Exports: default, isConjureStaffOnlyServer, useConjureProjectServerCandidates
 
-// Module 19220 (useConjureProjectServerChange)
+// Module 18945 (useConjureProjectServerChange)
 import Constants from "Constants" /* 1071 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
-import conjureChangeRows from "conjureChangeRows" /* 19222 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7982 */;
+import conjureChangeRows from "conjureChangeRows" /* 18947 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildStore_mod from "GuildStore" /* 5115 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import GuildStore_mod from "GuildStore" /* 5260 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -167,7 +167,7 @@ export default function useConjureProjectServerChange(id) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -287,8 +287,8 @@ export default function useConjureProjectServerChange(id) {
   };
   return obj6;
 };
-export function isConjureStaffOnlyServer(features) {
-  features = features.features;
+export function isConjureStaffOnlyServer(guild) {
+  const features = guild.features;
   return features.has(GuildFeatures.INTERNAL_EMPLOYEE_ONLY);
 }
 export function useConjureProjectServerCandidates(arg0) {

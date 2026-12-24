@@ -1,11 +1,11 @@
-// Module ID: 8641
-// Function ID: 8642
+// Module ID: 8817
+// Function ID: 8818
 // Name: VoiceUserAffinityExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1456, 2]
 // Exports: getVoiceUserAffinitySortType, useVoiceUserAffinitySortType
 
-// Module 8641 (VoiceUserAffinityExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 8817 (VoiceUserAffinityExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj = { kind: "user", name: "2025-08-voice-user-affinity", defaultConfig: { enabled: false }, variations: { 0: { enabled: false, sortType: "isArray" }, 1: { enabled: true, sortType: "vc_probability" }, 2: { enabled: true, sortType: "communication_probability" } } };

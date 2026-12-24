@@ -1,18 +1,18 @@
-// Module ID: 15134
-// Function ID: 15135
+// Module ID: 15481
+// Function ID: 15482
 // Name: InAppReportsIgnoreUserElement
-// Dependencies: [19, 5093, 5186, 1071, 21, 504, 5857, 5621, 8020, 15133, 1113, 6984, 2]
+// Dependencies: [19, 5248, 5338, 1071, 21, 504, 6019, 5783, 8192, 15480, 1114, 7147, 2]
 // Exports: default
 
-// Module 15134 (InAppReportsIgnoreUserElement)
+// Module 15481 (InAppReportsIgnoreUserElement)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8020 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5783 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6019 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8192 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

@@ -1,16 +1,18 @@
-// Module ID: 12225
-// Function ID: 12226
+// Module ID: 12682
+// Function ID: 12683
 // Name: GameOrganizationInviteSendActionCreators
-// Dependencies: [5, 1071, 5249, 5914, 1266, 5105, 5916, 8017, 6063, 12226, 2]
+// Dependencies: [5, 12009, 1071, 5401, 5770, 1267, 5259, 6077, 8189, 12683, 6226, 12684, 2]
 
-// Module 12225 (GameOrganizationInviteSendActionCreators)
+// Module 12682 (GameOrganizationInviteSendActionCreators)
 import Constants from "Constants" /* 1071 */;
-import MessageConstants from "MessageConstants" /* 5249 */;
+import MessageConstants from "MessageConstants" /* 5401 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12009 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
-let c2, c4, c5;
+let c4, c5, constants;
 
+let closure_4 = GameOrganizationInviteConstants.GameOrganizationInviteSendFailureSteps;
 const Endpoints = Constants.Endpoints;
 const MessageSendLocation = MessageConstants.MessageSendLocation;
 let obj = {
@@ -18,7 +20,7 @@ let obj = {
     let closure_0 = arg0;
     let closure_1 = arg1;
     let closure_2 = arg2;
-    ({ source: _asyncToGenerator, linkedGuildId: Endpoints } = arg3);
+    ({ source: _asyncToGenerator, linkedGuildId: closure_4 } = arg3);
     return (async function(arg0, value) {
       let obj4;
       let obj5;
@@ -33,7 +35,7 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -51,18 +53,18 @@ let obj = {
             } else {
               application_id = tmp4;
               c3 = 1;
-              const request = { url: c4.GAME_ORGANIZATION_INVITES(application_id, tmp), body: obj4, rejectWithError: true, trackedActionData: obj5 };
-              const post = tmp(target_user_id[3]).post;
-              const tmp22 = tmp(target_user_id[3]);
+              const request = { url: c5.GAME_ORGANIZATION_INVITES(application_id, tmp), body: obj4, rejectWithError: true, trackedActionData: obj5 };
+              const post = tmp(target_user_id[4]).post;
+              const tmp22 = tmp(target_user_id[4]);
               obj4 = { target_user_id };
               obj5 = {
-                event: application_id(target_user_id[4]).NetworkActionNames.GAME_ORGANIZATION_INVITE_CREATE,
+                event: application_id(target_user_id[5]).NetworkActionNames.GAME_ORGANIZATION_INVITE_CREATE,
                 properties(ok) {
                           let expires_at;
                           let max_uses;
                           let code;
-                          const exact = application_id(target_user_id[5]).exact;
-                          application_id(target_user_id[5]);
+                          const exact = application_id(target_user_id[6]).exact;
+                          application_id(target_user_id[6]);
                           if (ok.ok) {
                             code = ok.body.code;
                           }
@@ -88,7 +90,7 @@ let obj = {
             application_id = target_user_id;
             const self = this;
             const self2 = this;
-            const tmp12 = new tmp(target_user_id[6])(application_id);
+            const tmp12 = new tmp(target_user_id[7])(application_id);
             throw tmp12;
           } else if (arg0 === 1) {
             c5 = 3;
@@ -119,9 +121,11 @@ let obj = {
   sendInvite(arg0, arg1) {
     let closure_0 = arg0;
     let closure_1 = arg1;
-    return (async (arg0, value) => {
-      if (c3 === 2) {
-        c3 = 3;
+    return (async function(arg0, value) {
+      let obj4;
+      let tmp;
+      if (c5 === 2) {
+        c5 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
       } else if (tmp3 === 3) {
         if (arg0 === 1) {
@@ -130,61 +134,86 @@ let obj = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
+        let c3;
         try {
-          c3 = 2;
-          if (0 === c2) {
+          c5 = 2;
+          if (0 === constants) {
             if (arg0 === 1) {
-              c3 = 3;
+              c5 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c3 = 3;
+              c5 = 3;
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              closure_1 = tmp4;
               closure_0 = undefined;
-              const obj4 = closure_1(c2[7]);
-              c2 = 1;
               c3 = 1;
+              constants = 3;
+              c5 = 1;
               const obj5 = { value: obj4.getOrEnsurePrivateChannel(closure_0), done: false };
+              obj4 = tmp(closure_2[8]);
               return obj5;
             }
-          } else if (1 === c2) {
+          } else if (1 === constants) {
+            c3 = 0;
+            tmp = closure_2;
+            const self3 = this;
+            const self4 = this;
+            const tmp23 = new tmp(closure_2[9])(constants.DM_CHANNEL, tmp);
+            throw tmp23;
+          } else if (2 === constants) {
+            c3 = 0;
+            const self = this;
+            const self2 = this;
+            const tmp13 = new tmp(closure_2[9])(constants.MESSAGE, closure_2);
+            throw tmp13;
+          } else if (3 === constants) {
             if (arg0 === 1) {
-              c3 = 3;
+              c5 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c3 = 3;
+              c3 = 0;
+              c5 = 3;
               const obj6 = { value, done: true };
               return obj6;
             } else {
               closure_0 = value;
-              const tmp16 = closure_1(c2[8]);
-              const obj7 = { content: closure_1(c2[9])(closure_129_1), tts: false, invalidEmojis: [], validNonShortcutEmojis: [] };
-              const sendMessage = tmp16.sendMessage;
-              const obj8 = { location: constants.GAME_ORGANIZATION_INVITE };
-              c2 = 2;
-              c3 = 1;
+              c3 = 2;
+              const tmp38 = tmp(closure_2[10]);
+              const obj7 = { content: tmp(closure_2[11])(closure_129_1), tts: false, invalidEmojis: [], validNonShortcutEmojis: [] };
+              const sendMessage = tmp38.sendMessage;
+              const obj8 = { location: constants2.GAME_ORGANIZATION_INVITE };
+              constants = 4;
+              c5 = 1;
               const obj9 = { value: sendMessage(closure_0, obj7, false, obj8), done: false };
               return obj9;
             }
           } else if (arg0 === 1) {
-            c3 = 3;
+            c5 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c3 = 3;
+            c3 = 0;
+            c5 = 3;
             const obj = { value, done: true };
             return obj;
           } else {
-            c3 = 3;
-            return { value: "JSON", done: "+95" };
+            c3 = 0;
+            c5 = 3;
+            return { value: "JSON", done: null };
           }
-        } catch (tmp8) {
-          c3 = 3;
-          throw tmp8;
+        } catch (tmp28) {
+          closure_2 = tmp28;
+          if (0 === c3) {
+            c5 = 3;
+            throw tmp28;
+          } else if (1 === tmp30) {
+            constants = 1;
+          } else {
+            constants = 2;
+          }
         }
       }
     })();

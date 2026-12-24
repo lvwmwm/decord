@@ -1,15 +1,15 @@
-// Module ID: 17193
-// Function ID: 17194
+// Module ID: 17617
+// Function ID: 17618
 // Name: OrbsArcadeRewardUtils
-// Dependencies: [17194, 1113, 2]
+// Dependencies: [17618, 1114, 2]
 // Exports: getOrbsArcadeClaimableRewards, getOrbsArcadeFocusedReward, getOrbsArcadeRewardScoreLabel, hasOrbsArcadeUnclaimedRewards, hasOrbsArcadeUnlockedRewards, isOrbsArcadeEnrollmentOver, mustClaimOrbsArcadeRewardsToPlay
 
-// Module 17193 (OrbsArcadeRewardUtils)
-import intl3 from "intl" /* 1113 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17194 */;
+// Module 17617 (OrbsArcadeRewardUtils)
+import intl3 from "intl" /* 1114 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17618 */;
 import size from "module_2" /* 2 */;
 
-const f113815 = (pendingAt) => null != pendingAt.pendingAt && null == pendingAt.claimedAt;
+const f116001 = (pendingAt) => null != pendingAt.pendingAt && null == pendingAt.claimedAt;
 function getOrbsArcadeRewardStatus(reward, gameState, ownedRewardSkuIds) {
   let tmp;
   if (gameState != null) {
@@ -93,7 +93,7 @@ export function hasOrbsArcadeUnclaimedRewards(gameState) {
     rewardGrants = {};
   }
   const values2 = values(rewardGrants);
-  return values2.some(f113815);
+  return values2.some(f116001);
 }
 export function isOrbsArcadeEnrollmentOver(gameState) {
   let tmp = null != gameState.expiresAt;
@@ -113,7 +113,7 @@ export function isOrbsArcadeEnrollmentOver(gameState) {
       rewardGrants = {};
     }
     const values2 = values(rewardGrants);
-    tmp = !values2.some(f113815);
+    tmp = !values2.some(f116001);
   }
   return tmp;
 }
@@ -135,7 +135,7 @@ export function mustClaimOrbsArcadeRewardsToPlay(stateFromStores) {
       rewardGrants = {};
     }
     const values2 = values(rewardGrants);
-    someResult = values2.some(f113815);
+    someResult = values2.some(f116001);
   }
   return someResult;
 }
@@ -171,9 +171,9 @@ export function getOrbsArcadeRewardScoreLabel(reward, orbsArcadeRewardStatus, ga
       const intl = intl3.intl;
       const formatToPlainString = intl.formatToPlainString;
       if (orbsArcadeRewardStatus === OrbsArcadeTypes.OrbsArcadeRewardStatus.LOCKED) {
-        Q8Vv0m = tmp13(1113).t.XKyikw;
+        Q8Vv0m = tmp13(1114).t.XKyikw;
       } else {
-        Q8Vv0m = tmp13(1113).t.Q8Vv0m;
+        Q8Vv0m = tmp13(1114).t.Q8Vv0m;
       }
       const obj = { score: reward.scoreTarget };
       formatToPlainStringResult = formatToPlainString(Q8Vv0m, obj);

@@ -1,77 +1,34 @@
 // Module ID: 7080
 // Function ID: 7081
 // Name: react
-// Dependencies: [19, 7059]
-// Exports: useMountReactions
+// Dependencies: [19]
+// Exports: getNamedContext
 
 // Module 7080 (react)
 import react from "react" /* 19 */;
-import MountRegistry2 from "MountRegistry" /* 7059 */;
 
-function shouldUpdateDetector(arg0, handlerTag) {
-  if (undefined === arg0) {
-    return false;
-  } else {
-    const iter = arg0[Symbol.iterator]();
-    const nextResult = iter.next();
-    while (iter !== undefined) {
-      let tmp4 = nextResult;
-      if (nextResult === handlerTag) {
-        iter.return();
-        let flag2 = true;
-        return true;
-      } else {
-        if (null !== tmp4) {
-          if (typeof tmp4 === "object") {
-            if ("current" in tmp4) {
-              let current = tmp4.current;
-              handlerTag = undefined;
-              if (current != null) {
-                handlerTag = current.handlerTag;
-              }
-              if (handlerTag === handlerTag.handlerTag) {
-                iter.return();
-                let flag = true;
-                return true;
-              }
-            }
-          }
-        }
-        continue;
-      }
-    }
-    return false;
-  }
+let __react_navigation__elements_contexts = "__react_navigation__elements_contexts";
+__react_navigation__elements_contexts = globalThis.__react_navigation__elements_contexts;
+let _globalThis = globalThis;
+if (__react_navigation__elements_contexts == null) {
+  const _Map = Map;
+  const self = this;
+  const self2 = this;
+  __react_navigation__elements_contexts = new Map();
 }
-const useEffect = react.useEffect;
+_globalThis.__react_navigation__elements_contexts = __react_navigation__elements_contexts;
 
-export function useMountReactions(detectorUpdater, current2) {
-  let closure_0 = detectorUpdater;
-  let closure_1 = current2;
-  const items = [detectorUpdater, current2];
-  const tmp = useEffect(() => {
-    let isMounted;
-    const MountRegistry = MountRegistry2.MountRegistry;
-    return MountRegistry.addMountListener((arg0) => {
-      if (isMounted.isMounted) {
-        if (isMounted.hasExternalRelations) {
-          const attachedGestures = tmp.attachedGestures;
-          if (!attachedGestures.includes(arg0)) {
-            const attachedGestures2 = tmp.attachedGestures;
-            const iter = attachedGestures2[Symbol.iterator]();
-            const nextResult = iter.next();
-            while (iter !== undefined) {
-              let requireToFail = nextResult.config.requireToFail;
-              let simultaneousWith = nextResult.config.simultaneousWith;
-              let tmp7 = shouldUpdateDetector;
-              if (!shouldUpdateDetector(nextResult.config.blocksHandlers, arg0)) {
-              }
-              let tmp11 = detectorUpdater();
-              iter.return();
-            }
-          }
-        }
-      }
-    });
-  }, items);
+export function getNamedContext(FrameContext, arg1) {
+  const obj = globalThis[__react_navigation__elements_contexts];
+  let value = obj.get(FrameContext);
+  const tmp = __react_navigation__elements_contexts;
+  if (!value) {
+    const context = react.createContext(arg1);
+    context.displayName = FrameContext;
+    const _globalThis = globalThis;
+    const obj2 = globalThis[tmp];
+    const result = obj2.set(FrameContext, context);
+    value = context;
+  }
+  return value;
 }

@@ -1,9 +1,9 @@
-// Module ID: 7834
-// Function ID: 7835
+// Module ID: 8005
+// Function ID: 8006
 // Name: EmbeddedAppCSPStore
 // Dependencies: [504, 572, 2]
 
-// Module 7834 (EmbeddedAppCSPStore)
+// Module 8005 (EmbeddedAppCSPStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -11,8 +11,8 @@ import size from "module_2" /* 2 */;
 const map = new Map();
 const Store = get_initializedDefault.Store;
 class EmbeddedAppCSPStore extends Store {
-  getPolicy(arg0) {
-    let value = map.get(arg0);
+  getPolicy(applicationRouterOrigin) {
+    let value = map.get(applicationRouterOrigin);
     if (value == null) {
       value = null;
     }

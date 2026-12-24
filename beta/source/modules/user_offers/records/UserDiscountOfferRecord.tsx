@@ -1,17 +1,19 @@
-// Module ID: 8631
-// Function ID: 8632
+// Module ID: 8807
+// Function ID: 8808
 // Name: UserDiscountOfferRecord
-// Dependencies: [1409, 6058, 2]
+// Dependencies: [1412, 6220, 6225, 2]
 
-// Module 8631 (UserDiscountOfferRecord)
-import Record from "Record" /* 1409 */;
-import DiscountRecord from "DiscountRecord" /* 6058 */;
+// Module 8807 (UserDiscountOfferRecord)
+import OfferDateUtils from "OfferDateUtils" /* 6225 */;
+import Record from "Record" /* 1412 */;
+import DiscountRecord from "DiscountRecord" /* 6220 */;
 import size from "module_2" /* 2 */;
 
 class UserDiscountOfferRecord extends Record {
   constructor(deletedAt) {
     let appliedAt;
-    const tmp = new UserDiscountOfferRecord(new.target, this, deletedAt);
+    let isGeneric;
+    const tmp = new UserDiscountOfferRecord(new.target, this, deletedAt, UserDiscountOfferRecord);
     ({ id: tmp.id, discountId: tmp.discountId, discount: tmp.discount, userId: tmp.userId, appliedAt } = deletedAt);
     if (appliedAt == null) {
       appliedAt = null;
@@ -27,18 +29,21 @@ class UserDiscountOfferRecord extends Record {
       expiresAt = null;
     }
     tmp.expiresAt = expiresAt;
-    let flag = deletedAt.isGeneric;
-    if (flag == null) {
-      flag = false;
+    ({ acknowledgedAt: tmp.acknowledgedAt, offerExpiresAt: tmp.offerExpiresAt, isGeneric } = deletedAt);
+    if (isGeneric == null) {
+      isGeneric = false;
     }
-    tmp.isGeneric = flag;
+    tmp.isGeneric = isGeneric;
+    let prop = deletedAt.paymentGatewayOfferNames;
+    if (prop == null) {
+      prop = {};
+    }
+    tmp.paymentGatewayOfferNames = prop;
     return tmp;
   }
   static createFromServer(discount) {
-    let _Date2;
     let discount_id;
     let id;
-    let self3;
     ({ id, discount_id } = discount);
     const fromServer = DiscountRecord.createFromServer(discount.discount);
     const user_id = discount.user_id;
@@ -51,47 +56,61 @@ class UserDiscountOfferRecord extends Record {
     }
     let date1 = null;
     if (null != discount.deleted_at) {
-      self3 = Date;
+      const _Date2 = Date;
+      const self3 = this;
       const self4 = this;
-      const self5 = this;
       date1 = new Date(discount.deleted_at);
     }
     let date2 = null;
     if (null != discount.expires_at) {
-      self3 = this;
+      const _Date3 = Date;
+      const self5 = this;
       const self6 = this;
-      _Date2 = Date;
       date2 = new Date(discount.expires_at);
     }
+    const obj = OfferDateUtils;
+    const result = obj.parseOptionalOfferDate(discount.acknowledged_at);
+    const obj2 = OfferDateUtils;
+    const result1 = obj2.parseOptionalOfferDate(discount.offer_expires_at);
     let flag = discount.is_generic;
     if (flag == null) {
       flag = false;
     }
+    let prop = discount.payment_gateway_offer_names;
+    if (prop == null) {
+      prop = {};
+    }
     if (typeof UserDiscountOfferRecord === "function") {
       const self7 = this;
       const self8 = this;
-      const tmp11 = new UserDiscountOfferRecord(tmp5, _Date2, self3, UserDiscountOfferRecord, this, id, discount_id, fromServer, user_id, date, date1);
-      tmp11.id = id;
-      tmp11.discountId = discount_id;
-      tmp11.discount = fromServer;
-      tmp11.userId = user_id;
+      const tmp13 = new UserDiscountOfferRecord(tmp5, obj, UserDiscountOfferRecord, this, id, discount_id, fromServer, user_id, date, date1, date2, result, result1, flag);
+      tmp13.id = id;
+      tmp13.discountId = discount_id;
+      tmp13.discount = fromServer;
+      tmp13.userId = user_id;
       if (date == null) {
         date = null;
       }
-      tmp11.appliedAt = date;
+      tmp13.appliedAt = date;
       if (date1 == null) {
         date1 = null;
       }
-      tmp11.deletedAt = date1;
+      tmp13.deletedAt = date1;
       if (date2 == null) {
         date2 = null;
       }
-      tmp11.expiresAt = date2;
+      tmp13.expiresAt = date2;
+      tmp13.acknowledgedAt = result;
+      tmp13.offerExpiresAt = result1;
       if (flag == null) {
         flag = false;
       }
-      tmp11.isGeneric = flag;
-      return tmp11;
+      tmp13.isGeneric = flag;
+      if (prop == null) {
+        prop = {};
+      }
+      tmp13.paymentGatewayOfferNames = prop;
+      return tmp13;
     } else {
       throw new TypeError("Trying to call a non-function");
     }
@@ -117,6 +136,6 @@ class UserDiscountOfferRecord extends Record {
   }
 }
 const prototype = UserDiscountOfferRecord.prototype;
-const result = size.fileFinishedImporting("modules/user_offers/records/UserDiscountOfferRecord.tsx");
+let result = size.fileFinishedImporting("modules/user_offers/records/UserDiscountOfferRecord.tsx");
 
 export default UserDiscountOfferRecord;

@@ -1,29 +1,29 @@
-// Module ID: 9702
-// Function ID: 9703
+// Module ID: 9893
+// Function ID: 9894
 // Name: QuestStore
-// Dependencies: [32, 9703, 9704, 6106, 12, 6114, 9707, 9708, 9709, 1244, 6109, 9710, 9711, 9719, 504, 572, 2]
+// Dependencies: [32, 9894, 9895, 6269, 12, 6277, 9898, 9899, 9900, 1245, 6272, 9901, 9902, 9910, 504, 572, 2]
 
-// Module 9702 (QuestStore)
+// Module 9893 (QuestStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import QuestConstants from "QuestConstants" /* 6106 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 9707 */;
-import QuestUserStatusUtils from "QuestUserStatusUtils" /* 9708 */;
-import getQuestLogger from "getQuestLogger" /* 9710 */;
-import QuestServerUtils from "QuestServerUtils" /* 9711 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9719 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import QuestConstants from "QuestConstants" /* 6269 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 9898 */;
+import QuestUserStatusUtils from "QuestUserStatusUtils" /* 9899 */;
+import getQuestLogger from "getQuestLogger" /* 9901 */;
+import QuestServerUtils from "QuestServerUtils" /* 9902 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9910 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ConsoleQuestUIStore from "ConsoleQuestUIStore" /* 9703 */;
-import VideoQuestUIStore from "VideoQuestUIStore" /* 9704 */;
+import ConsoleQuestUIStore from "ConsoleQuestUIStore" /* 9894 */;
+import VideoQuestUIStore from "VideoQuestUIStore" /* 9895 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, c0, c10, c11, c27, c3, c4, c5, closure_25, map2, set, set2;
 
 let tmp;
-const QuestExpirationUtils = tmp(9709);
+const QuestExpirationUtils = tmp(9900);
 function initializeState() {
   c3 = false;
   c4 = false;
@@ -94,7 +94,7 @@ function syncQuestProgressingOnDesktop(questId, userStatus) {
       let tmp5 = require;
       let obj2 = _mod12;
       if (!obj2.isNil(item10011)) {
-        let DESKTOP = tmp5(6114).FirstPartyQuestTaskTypesSets.DESKTOP;
+        let DESKTOP = tmp5(6277).FirstPartyQuestTaskTypesSets.DESKTOP;
         if (DESKTOP.has(tmp4.eventName)) {
           let heartbeat = tmp4.heartbeat;
           let lastBeatAt;
@@ -419,7 +419,7 @@ let obj = {
       const self4 = this;
       const id = tmp3.id;
       set = new Map(closure_25).set;
-      const tmp22Result = tmp22(9709);
+      const tmp22Result = tmp22(9900);
       closure_25 = set(id, tmp22Result.isQuestExpired(tmp3));
       if (null != c34) {
         const _clearTimeout = clearTimeout;
@@ -486,11 +486,11 @@ let obj = {
       set = map1.set;
       let id = nextResult.id;
       let tmp15 = mapped;
-      let obj3 = mapped(9709);
+      let obj3 = mapped(9900);
       let result1 = set(id, obj3.isQuestExpired(nextResult));
       let targetedContent = nextResult.targetedContent;
-      if (targetedContent.includes(mapped(6109).QuestContent.QUEST_BAR)) {
-        let tmp15Result = tmp15(9710);
+      if (targetedContent.includes(mapped(6272).QuestContent.QUEST_BAR)) {
+        let tmp15Result = tmp15(9901);
         let obj4 = { location: QuestsExperimentLocations.QUESTS_STORE };
         let questLogger = tmp15Result.getQuestLogger(obj4);
         let _HermesInternal2 = HermesInternal;
@@ -516,7 +516,7 @@ let obj = {
         let result3 = map.set(tmp28.id, tmp28);
         set2 = map1.set;
         let id2 = tmp28.id;
-        let obj8 = mapped(9709);
+        let obj8 = mapped(9900);
         let set2Result = set2(id2, obj8.isQuestExpired(tmp28));
       }
       continue;
@@ -610,7 +610,7 @@ let obj = {
           map2 = new Map(closure_25);
           closure_25 = map2;
           set = map2.set;
-          let tmp34Result = tmp34(9709);
+          let tmp34Result = tmp34(9900);
           let result4 = set(tmp10, tmp34Result.isQuestExpired(result2));
         }
       }

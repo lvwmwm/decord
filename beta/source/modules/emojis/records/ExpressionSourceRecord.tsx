@@ -1,15 +1,15 @@
-// Module ID: 6709
-// Function ID: 6710
+// Module ID: 6872
+// Function ID: 6873
 // Name: ExpressionSourceRecord
-// Dependencies: [5, 1409, 1071, 1287, 1416, 5110, 5107, 2]
+// Dependencies: [5, 1412, 1071, 1289, 1419, 5263, 5269, 2]
 
-// Module 6709 (ExpressionSourceRecord)
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
-import SetUtils from "SetUtils" /* 5110 */;
+// Module 6872 (ExpressionSourceRecord)
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import SetUtils from "SetUtils" /* 5263 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5269 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import Record from "Record" /* 1409 */;
+import Record from "Record" /* 1412 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -101,7 +101,7 @@ class ExpressionSourceGuildRecord extends Record {
     if (flag === undefined) {
       flag = false;
     }
-    obj = self(1416);
+    obj = self(1419);
     return obj.getAnimatableSourceWithFallback(flag, (canAnimate) => {
       obj = AvatarUtilsDefault;
       const obj2 = { id: self.id, size, icon: self.icon, canAnimate };

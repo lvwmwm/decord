@@ -1,17 +1,17 @@
-// Module ID: 14737
-// Function ID: 14738
+// Module ID: 15126
+// Function ID: 15127
 // Name: ForumChannelSearch
-// Dependencies: [19, 17, 5093, 8285, 21, 5244, 1507, 11825, 9089, 5776, 1113, 9123, 504, 7421, 8281, 2]
+// Dependencies: [19, 17, 5248, 8450, 21, 5396, 1510, 12247, 9280, 5937, 1114, 9314, 504, 7584, 8446, 2]
 
-// Module 14737 (ForumChannelSearch)
+// Module 15126 (ForumChannelSearch)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import Tracking from "Tracking" /* 8281 */;
-import ForumActionCreatorsDefault from "ForumActionCreators" /* 9123 */;
+import Tracking from "Tracking" /* 8446 */;
+import ForumActionCreatorsDefault from "ForumActionCreators" /* 9314 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import ForumSearchStore from "ForumSearchStore" /* 8285 */;
-import createStyles from "createStyles" /* 5244 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import ForumSearchStore from "ForumSearchStore" /* 8450 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -65,7 +65,7 @@ const memoResult1 = react.memo(function SearchInput(channelId) {
   ({ guildId: importDefault, placeholder } = channelId);
   let tmp2 = channelId;
   let tmp = closure_8();
-  let obj = channelId(11825);
+  let obj = channelId(12247);
   const canSearchForumPostsByChannelId = obj.useCanSearchForumPostsByChannelId(channelId);
   let obj2 = channelId(504);
   const items = [ForumSearchStore];
@@ -114,12 +114,12 @@ const memoResult1 = react.memo(function SearchInput(channelId) {
             },
         grow: false
       };
-      SearchBar = tmp2(7421).SearchBar;
+      SearchBar = tmp2(7584).SearchBar;
       const tmp9 = View;
       if (null == placeholder) {
-        const intl = tmp2(1113).intl;
+        const intl = tmp2(1114).intl;
         const string = intl.string;
-        const t = tmp2(1113).t;
+        const t = tmp2(1114).t;
         placeholder = string(tmp6 ? t["5h0QOP"] : t.Iy2gnS);
       }
       tmp8Result = tmp8(tmp9, obj3);

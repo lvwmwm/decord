@@ -1,21 +1,21 @@
-// Module ID: 7729
-// Function ID: 7730
+// Module ID: 7894
+// Function ID: 7895
 // Name: NsfwGateGuild
-// Dependencies: [19, 17, 5156, 1389, 7730, 1071, 21, 5244, 575, 1113, 2195, 1258, 7731, 6697, 5958, 7733, 5762, 5776, 2]
+// Dependencies: [19, 17, 5309, 1392, 7895, 1071, 21, 5396, 575, 1114, 2198, 1259, 7896, 6860, 6119, 7898, 5923, 5937, 2]
 // Exports: default
 
-// Module 7729 (NsfwGateGuild)
+// Module 7894 (NsfwGateGuild)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Constants2 from "Constants" /* 7730 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7731 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import Constants2 from "Constants" /* 7895 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7896 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import UserStore from "UserStore" /* 1389 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -41,15 +41,15 @@ export default function NsfwGateGuild(guildId) {
   let currentUser;
   const onClose = guildId.onClose;
   const tmp = closure_12();
-  const intl = guildId(1113).intl;
-  const stringResult = intl.string(guildId(1113).t.vAymlG);
-  const intl2 = guildId(1113).intl;
-  const stringResult1 = intl2.string(guildId(1113).t.Crj6eC);
-  const intl3 = guildId(1113).intl;
+  const intl = guildId(1114).intl;
+  const stringResult = intl.string(guildId(1114).t.vAymlG);
+  const intl2 = guildId(1114).intl;
+  const stringResult1 = intl2.string(guildId(1114).t.Crj6eC);
+  const intl3 = guildId(1114).intl;
   const format = intl3.format;
   let obj = { helpURL: obj2.getArticleURL(constants2.NSFW_GUILD_GUIDELINES) };
-  const Z12LNW = guildId(1113).t.Z12LNW;
-  obj2 = currentUser(2195);
+  const Z12LNW = guildId(1114).t.Z12LNW;
+  obj2 = currentUser(2198);
   const formatResult = format(Z12LNW, obj);
   currentUser = UserStore.getCurrentUser();
   const items = [guildId, currentUser];
@@ -84,20 +84,20 @@ export default function NsfwGateGuild(guildId) {
     track(GUILD_NSFW_GATE_VIEWED, obj);
   }, items);
   const obj3 = { style: tmp.container, children: items1 };
-  items1 = [closure_10(currentUser(6697), {}), , , , , ];
+  items1 = [closure_10(currentUser(6860), {}), , , , , ];
   const obj4 = { source: obj5, style: tmp.image };
-  obj5 = { uri: currentUser(7733) };
-  const tmp7 = currentUser(5958);
+  obj5 = { uri: currentUser(7898) };
+  const tmp7 = currentUser(6119);
   items1[1] = closure_10(tmp7, obj4);
   const obj6 = { style: tmp.header, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: stringResult };
-  items1[2] = closure_10(guildId(5762).Heading, obj6);
+  items1[2] = closure_10(guildId(5923).Heading, obj6);
   const obj7 = { style: tmp.description, variant: "body-md/normal", color: "text-default", children: stringResult1 };
-  items1[3] = closure_10(guildId(5762).Text, obj7);
+  items1[3] = closure_10(guildId(5923).Text, obj7);
   const obj8 = { style: tmp.description, variant: "body-md/normal", color: "text-default", children: formatResult };
-  items1[4] = closure_10(guildId(5762).Text, obj8);
-  const obj9 = { onPress: onClose, size: "md", text: intl4.string(guildId(1113).t.gRqiWV) };
-  const Button = guildId(5776).Button;
-  intl4 = guildId(1113).intl;
+  items1[4] = closure_10(guildId(5923).Text, obj8);
+  const obj9 = { onPress: onClose, size: "md", text: intl4.string(guildId(1114).t.gRqiWV) };
+  const Button = guildId(5937).Button;
+  intl4 = guildId(1114).intl;
   items1[5] = closure_10(Button, obj9);
   return closure_11(View, obj3);
 };

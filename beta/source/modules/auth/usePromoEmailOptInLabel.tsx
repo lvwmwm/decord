@@ -1,12 +1,12 @@
-// Module ID: 18273
-// Function ID: 18274
+// Module ID: 18709
+// Function ID: 18710
 // Name: usePromoEmailOptInLabel
-// Dependencies: [18274, 1113, 2]
+// Dependencies: [18710, 1114, 2]
 // Exports: usePromoEmailOptInLabel
 
-// Module 18273 (usePromoEmailOptInLabel)
-import intl2 from "intl" /* 1113 */;
-import RegistrationEmailOptInCopyExperimentDefault from "RegistrationEmailOptInCopyExperiment" /* 18274 */;
+// Module 18709 (usePromoEmailOptInLabel)
+import intl2 from "intl" /* 1114 */;
+import RegistrationEmailOptInCopyExperimentDefault from "RegistrationEmailOptInCopyExperiment" /* 18710 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/auth/usePromoEmailOptInLabel.tsx");

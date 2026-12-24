@@ -1,115 +1,317 @@
-// Module ID: 7833
-// Function ID: 7834
+// Module ID: 8004
+// Function ID: 8005
 // Name: loadEmbeddedAppCSPForLaunch
-// Dependencies: [5, 7834, 7835, 7836, 7840, 5438, 2]
-// Exports: default, getLaunchCSPURL
+// Dependencies: [5, 8005, 8006, 8007, 8012, 5581, 2]
+// Exports: default, getLaunchCSPURL, prefetchEmbeddedAppCSPOnHover
 
-// Module 7833 (loadEmbeddedAppCSPForLaunch)
-import getURLForApplication from "getURLForApplication" /* 5438 */;
-import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7835 */;
-import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7836 */;
+// Module 8004 (loadEmbeddedAppCSPForLaunch)
+import getURLForApplication from "getURLForApplication" /* 5581 */;
+import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 8006 */;
+import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 8007 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7834 */;
+import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 8005 */;
 import size from "module_2" /* 2 */;
 
 const getURLForApplicationDefault = getURLForApplication;
-let c4, c5;
+let c2, c6, c7;
 
-let obj = function _loadEmbeddedAppCSPForLaunch() {
+let obj = function _readForHover() {
+  obj = _asyncToGenerator(async (arg0, value) => {
+    let obj2;
+    let closure_0 = arg0;
+    if (c6 === 2) {
+      c6 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj3 = { value, done: true };
+        return obj3;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      let c4;
+      try {
+        c6 = 2;
+        if (0 === c5) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
+          } else {
+            let closure_2 = tmp;
+            let closure_1 = tmp4;
+            set.add(closure_0);
+            c4 = 2;
+            c5 = 3;
+            c6 = 1;
+            const obj5 = { value: obj2.fetchEmbeddedAppCSP(closure_0), done: false };
+            obj2 = EmbeddedAppCSPActionCreators;
+            return obj5;
+          }
+        } else if (1 === c5) {
+          c4 = 0;
+          closure_130_7.delete(closure_0);
+          throw closure_3;
+        } else {
+          if (2 === c5) {
+            c4 = 1;
+            closure_130_6.delete(closure_0);
+          } else if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 0;
+            closure_130_7.delete(closure_0);
+            c6 = 3;
+            obj = { value, done: true };
+            return obj;
+          } else {
+            c4 = 1;
+          }
+          c4 = 0;
+          closure_130_7.delete(closure_0);
+          c6 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp32) {
+        closure_3 = tmp32;
+        if (0 === c4) {
+          c6 = 3;
+          throw tmp32;
+        } else if (1 === tmp34) {
+          c5 = 1;
+        } else {
+          c5 = 2;
+        }
+      }
+    }
+  });
+  return obj(...arguments);
+};
+obj = function _loadEmbeddedAppCSPForLaunch() {
   let constants;
   let policy;
-  obj = _asyncToGenerator(async function(arg0, value) {
-    let tmp31Result2;
+  obj = _asyncToGenerator(async (arg0, value) => {
     let closure_0 = arg0;
-    if (c5 === 2) {
-      c5 = 3;
+    let closure_1 = value;
+    if (c7 === 2) {
+      c7 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp4 === 3) {
+    } else if (tmp3 === 3) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
+      }
+    } else {
+      let c5;
+      let closure_4;
+      try {
+        let c1;
+        let closure_2;
+        let closure_3;
+        c7 = 2;
+        if (0 === c6) {
+          if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c7 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            closure_0 = undefined;
+            c1 = undefined;
+            closure_2 = undefined;
+            closure_3 = undefined;
+            closure_4 = undefined;
+            const obj14 = EmbeddedAppFramePolicyExperiment;
+            const tmp43 = closure_0;
+            if (obj14.getIsEmbeddedAppFramePolicyEnabled("loadEmbeddedAppCSPForLaunch", closure_1)) {
+              const tmp29 = getLaunchRouterOrigin(tmp43);
+              closure_0 = tmp29;
+              if (null == tmp29) {
+                c7 = 3;
+                const obj4 = { value: constants.SKIPPED, done: true };
+                return obj4;
+              } else {
+                const deleteResult = set.delete(tmp29);
+                c1 = deleteResult;
+                if (null != policy.getPolicy(tmp29)) {
+                  let CACHED;
+                  if (deleteResult) {
+                    CACHED = tmp34.HOVER_PREFETCHED;
+                  } else {
+                    CACHED = tmp34.CACHED;
+                  }
+                  c7 = 3;
+                  const obj6 = { value: CACHED, done: true };
+                  return obj6;
+                } else {
+                  const obj8 = EmbeddedAppCSPActionCreators;
+                  closure_2 = obj8.isEmbeddedAppCSPReadInFlight(tmp29);
+                  closure_3 = set2.has(tmp29);
+                  c5 = 1;
+                  c6 = 2;
+                  c7 = 1;
+                  const obj7 = { value: readPolicyForLaunch(tmp29), done: false };
+                  return obj7;
+                }
+              }
+            } else {
+              c7 = 3;
+              const obj9 = { value: constants.SKIPPED, done: true };
+              return obj9;
+            }
+          }
+        } else if (1 === c6) {
+          c5 = 0;
+          let closure_5 = closure_4;
+          const tmp19 = closure_3;
+          if (tmp19) {
+            const obj5 = closure_131_0(closure_131_2[3]);
+            closure_4 = obj5.isEmbeddedAppCSPReadInFlight(closure_0);
+            c6 = 3;
+            c7 = 1;
+            const obj10 = { value: closure_131_11(closure_0), done: false };
+            return obj10;
+          } else {
+            throw tmp17;
+          }
+        } else if (2 === c6) {
+          if (arg0 === 1) {
+            c7 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 0;
+            c7 = 3;
+            const obj11 = { value, done: true };
+            return obj11;
+          } else {
+            let FETCHED2;
+            c5 = 0;
+            const tmp10 = closure_2;
+            if (tmp10) {
+              let IN_FLIGHT;
+              if (c1) {
+                IN_FLIGHT = tmp15.HOVER_IN_FLIGHT;
+              } else {
+                IN_FLIGHT = tmp15.IN_FLIGHT;
+              }
+              FETCHED2 = IN_FLIGHT;
+            } else {
+              FETCHED2 = closure_131_5.FETCHED;
+            }
+            c7 = 3;
+            const obj12 = { value: FETCHED2, done: true };
+            return obj12;
+          }
+        } else if (arg0 === 1) {
+          c7 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c7 = 3;
+          const obj13 = { value, done: true };
+          return obj13;
+        } else {
+          let FETCHED;
+          if (closure_4) {
+            FETCHED = tmp8.IN_FLIGHT;
+          } else {
+            FETCHED = tmp8.FETCHED;
+          }
+          c7 = 3;
+          obj = { value: FETCHED, done: true };
+          return obj;
+        }
+      } catch (tmp36) {
+        closure_4 = tmp36;
+        if (0 === c5) {
+          c7 = 3;
+          throw tmp36;
+        } else {
+          c6 = 1;
+        }
+      }
+    }
+  });
+  return obj(...arguments);
+};
+function readPolicyForLaunch() {
+  return obj(...arguments);
+}
+obj = function _readPolicyForLaunch() {
+  obj = _asyncToGenerator(async function(arg0, value) {
+    let obj2;
+    let closure_0 = arg0;
+    if (c4 === 2) {
+      c4 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj3 = { value, done: true };
+        return obj3;
+      } else {
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
       try {
-        c5 = 2;
-        if (0 === c4) {
+        c4 = 2;
+        if (0 === c2) {
           if (arg0 === 1) {
-            c5 = 3;
+            c4 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c5 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
+            c4 = 3;
+            const obj4 = { value, done: true };
+            return obj4;
           } else {
-            let closure_2 = tmp;
-            let closure_1 = tmp2;
-            closure_0 = undefined;
-            const obj11 = EmbeddedAppFramePolicyExperiment;
-            const tmp30 = closure_0;
-            if (obj11.getIsEmbeddedAppFramePolicyEnabled("loadEmbeddedAppCSPForLaunch")) {
-              const tmp19 = getLaunchRouterOrigin(tmp30);
-              if (null == tmp19) {
-                c5 = 3;
-                const obj4 = { value: constants.SKIPPED, done: true };
-                return obj4;
-              } else if (null != policy.getPolicy(tmp19)) {
-                c5 = 3;
-                const obj5 = { value: constants.CACHED, done: true };
-                return obj5;
-              } else {
-                const tmp31Result = EmbeddedAppCSPActionCreators;
-                closure_0 = tmp31Result.isEmbeddedAppCSPReadInFlight(tmp19);
-                c3 = 1;
-                c4 = 2;
-                c5 = 1;
-                const obj6 = { value: tmp31Result2.fetchEmbeddedAppCSP(tmp19), done: false };
-                tmp31Result2 = EmbeddedAppCSPActionCreators;
-                return obj6;
-              }
-            } else {
-              c5 = 3;
-              const obj7 = { value: constants.SKIPPED, done: true };
-              return obj7;
-            }
+            let closure_1 = tmp;
+            c3 = 1;
+            c2 = 2;
+            c4 = 1;
+            const obj5 = { value: obj2.fetchEmbeddedAppCSP(closure_0), done: false };
+            obj2 = EmbeddedAppCSPActionCreators;
+            return obj5;
           }
-        } else if (1 === tmp5) {
+        } else if (1 === tmp4) {
           c3 = 0;
           const self = this;
           const self2 = this;
-          const tmp13 = closure_130_1(closure_130_2[4]);
-          const tmp132 = new tmp13(closure_130_1(closure_130_2[4]).Reasons.CSP_UNAVAILABLE);
-          throw tmp132;
+          const tmp8 = closure_129_1(closure_129_2[4]);
+          const tmp82 = new tmp8(closure_129_1(closure_129_2[4]).Reasons.CSP_UNAVAILABLE);
+          throw tmp82;
         } else if (arg0 === 1) {
-          c5 = 3;
+          c4 = 3;
           throw value;
         } else if (arg0 === 2) {
           c3 = 0;
-          c5 = 3;
-          const obj8 = { value, done: true };
-          return obj8;
-        } else {
-          let FETCHED;
-          c3 = 0;
-          if (closure_0) {
-            FETCHED = tmp9.IN_FLIGHT;
-          } else {
-            FETCHED = tmp9.FETCHED;
-          }
-          c5 = 3;
-          obj = { value: FETCHED, done: true };
+          c4 = 3;
+          obj = { value, done: true };
           return obj;
-        }
-      } catch (tmp24) {
-        if (0 === c3) {
-          c5 = 3;
-          throw tmp24;
         } else {
-          c4 = 1;
+          c3 = 0;
+          c4 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp15) {
+        if (0 === c3) {
+          c4 = 3;
+          throw tmp15;
+        } else {
+          c2 = 1;
         }
       }
     }
@@ -125,13 +327,44 @@ function getLaunchRouterOrigin(arg0) {
   }
   return applicationRouterOrigin;
 }
-obj = { SKIPPED: "skipped", CACHED: "cached", IN_FLIGHT: "in_flight", FETCHED: "fetched" };
-const result = size.fileFinishedImporting("modules/embedded_apps/csp/loadEmbeddedAppCSPForLaunch.tsx");
+obj = { SKIPPED: "skipped", CACHED: "cached", IN_FLIGHT: "in_flight", FETCHED: "fetched", HOVER_PREFETCHED: "hover_prefetched", HOVER_IN_FLIGHT: "hover_in_flight" };
+const set = new Set();
+new Set();
+const set2 = new Set();
+let result = size.fileFinishedImporting("modules/embedded_apps/csp/loadEmbeddedAppCSPForLaunch.tsx");
 
 export default function loadEmbeddedAppCSPForLaunch() {
   return obj(...arguments);
 };
 export const EmbeddedAppCSPSource = obj;
+export function prefetchEmbeddedAppCSPOnHover(applicationId) {
+  function readForHover() {
+    return obj(...arguments);
+  }
+  const tmp2 = getURLForApplicationDefault(applicationId);
+  let applicationRouterOrigin = null;
+  if (null != tmp2) {
+    obj = getURLForApplication;
+    applicationRouterOrigin = obj.getApplicationRouterOrigin(tmp2);
+  }
+  const hasItem = null == applicationRouterOrigin || set2.has(applicationRouterOrigin);
+  if (!hasItem) {
+    const obj2 = EmbeddedAppFramePolicyExperiment;
+    const tmp7 = require;
+    if (obj2.getIsEmbeddedAppFramePolicyEnabled("prefetchEmbeddedAppCSPOnHover", { autoTrackExposure: false })) {
+      let result = null != EmbeddedAppCSPStore.getPolicy(applicationRouterOrigin);
+      if (!result) {
+        const tmp7Result = tmp7(8007);
+        result = tmp7Result.isEmbeddedAppCSPReadInFlight(applicationRouterOrigin);
+      }
+      if (!result) {
+        set2.add(applicationRouterOrigin);
+        set.add(applicationRouterOrigin);
+        readForHover(applicationRouterOrigin);
+      }
+    }
+  }
+}
 export function getLaunchCSPURL(arg0) {
   const tmp2 = getURLForApplicationDefault(arg0);
   let applicationRouterOrigin = null;

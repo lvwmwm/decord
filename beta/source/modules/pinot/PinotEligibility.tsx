@@ -1,15 +1,15 @@
-// Module ID: 9229
-// Function ID: 9230
+// Module ID: 9420
+// Function ID: 9421
 // Name: PinotEligibility
-// Dependencies: [9210, 1071, 9230, 1092, 5181, 2]
+// Dependencies: [9401, 1071, 9421, 1092, 5333, 2]
 // Exports: everyoneHasAccess, getPinotIneligibleReason, isChannelPinotPromotable, isPinotFeatureEnabled
 
-// Module 9229 (PinotEligibility)
+// Module 9420 (PinotEligibility)
 import Constants from "Constants" /* 1071 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
-import PinotTypes from "PinotTypes" /* 9230 */;
-import PinotConstants from "PinotConstants" /* 9210 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5333 */;
+import PinotTypes from "PinotTypes" /* 9421 */;
+import PinotConstants from "PinotConstants" /* 9401 */;
 import size from "module_2" /* 2 */;
 
 let PinotChannelFlags;
@@ -29,7 +29,7 @@ function isChannelPinotPromotableForFeature(id, guild_id, guildFeature) {
           const tmp5 = importAll;
           const tmp7 = Permissions;
           if (canEveryoneRoleResult) {
-            const tmp5Result = tmp5(5181);
+            const tmp5Result = tmp5(5333);
             canEveryoneRoleResult = tmp5Result.canEveryoneRole(tmp7.READ_MESSAGE_HISTORY, guild_id);
           }
           let tmp9 = "not_public";
@@ -58,7 +58,7 @@ const CHANNEL_MESSAGES = PinotTypes.PinotFeatureKey.CHANNEL_MESSAGES;
 obj[CHANNEL_MESSAGES] = obj3;
 const freezeResult = freeze(obj);
 let c3 = freezeResult;
-const items = [ChannelTypes.ChannelTypes.GUILD_TEXT, ChannelTypes.ChannelTypes.GUILD_ANNOUNCEMENT, ChannelTypes.ChannelTypes.GUILD_FORUM];
+const items = [ChannelTypes.ChannelTypes.GUILD_TEXT, ChannelTypes.ChannelTypes.GUILD_ANNOUNCEMENT, ChannelTypes.ChannelTypes.GUILD_FORUM, ChannelTypes.ChannelTypes.GUILD_MEDIA];
 const set = new Set(items);
 const result = size.fileFinishedImporting("modules/pinot/PinotEligibility.tsx");
 
@@ -74,7 +74,7 @@ export function getPinotIneligibleReason(type) {
       const tmp = importAll;
       const tmp3 = Permissions;
       if (canEveryoneRoleResult) {
-        const tmpResult = tmp(5181);
+        const tmpResult = tmp(5333);
         canEveryoneRoleResult = tmpResult.canEveryoneRole(tmp3.READ_MESSAGE_HISTORY, type);
       }
       let tmp5 = "not_public";

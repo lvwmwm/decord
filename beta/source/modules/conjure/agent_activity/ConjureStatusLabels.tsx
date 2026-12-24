@@ -1,83 +1,130 @@
-// Module ID: 19304
-// Function ID: 19305
+// Module ID: 19597
+// Function ID: 19598
 // Name: ConjureStatusLabels
-// Dependencies: [4381, 1113, 7866, 2]
-// Exports: connectionLabel, isPublishLineSwitch, isRecallingLine, recallingLine, runesUsedLabels, thinkingLine
+// Dependencies: [4497, 1114, 8037, 2]
+// Exports: connectionLabel, isPublishLineSwitch, isRecallingLine, recallingLine, retrySecondsLeft, retrySpokenLine, runesUsedLabels, thinkingLine
 
-// Module 19304 (ConjureStatusLabels)
-import intl9 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureUsageTypes from "ConjureUsageTypes" /* 7866 */;
+// Module 19597 (ConjureStatusLabels)
+import intl9 from "intl" /* 1114 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ConjureUsageTypes from "ConjureUsageTypes" /* 8037 */;
 import size from "module_2" /* 2 */;
 
-function thinkingLabel(saving) {
+function thinkingLabel(retry) {
   let activity;
   let compacting;
   let xnCAaP;
-  ({ activity, compacting } = saving);
+  ({ activity, compacting } = retry);
   if (compacting === undefined) {
     compacting = false;
   }
-  let flag = saving.saving;
+  retry = retry.retry;
+  if (retry === undefined) {
+    retry = null;
+  }
+  let flag = retry.saving;
   if (flag === undefined) {
     flag = false;
   }
-  let flag2 = saving.restoring;
+  let flag2 = retry.restoring;
   if (flag2 === undefined) {
     flag2 = false;
   }
-  let flag3 = saving.remixing;
+  let flag3 = retry.remixing;
   if (flag3 === undefined) {
     flag3 = false;
   }
-  let flag4 = saving.recalling;
+  let flag4 = retry.recalling;
   if (flag4 === undefined) {
     flag4 = false;
   }
-  let flag5 = saving.controlling;
+  let flag5 = retry.controlling;
   if (flag5 === undefined) {
     flag5 = false;
   }
-  let flag6 = saving.publishPending;
+  let flag6 = retry.publishPending;
   if (flag6 === undefined) {
     flag6 = false;
   }
-  let flag7 = saving.publishing;
+  let flag7 = retry.publishing;
   if (flag7 === undefined) {
     flag7 = false;
   }
-  let flag8 = saving.publishAdds;
+  let flag8 = retry.publishAdds;
   if (flag8 === undefined) {
     flag8 = false;
   }
-  const tmp = null != activity && "end" !== activity.phase;
+  const tmp2 = null != activity && "end" !== activity.phase;
   if (flag5) {
-    xnCAaP = _modDef4381["1jqaAc"];
+    xnCAaP = _modDef4497["1jqaAc"];
   } else if (flag6) {
-    const tmp15 = _modDef4381;
-    xnCAaP = flag8 ? tmp15["igiq+L"] : tmp15.xCdlEF;
+    const tmp20 = _modDef4497;
+    xnCAaP = flag8 ? tmp20["igiq+L"] : tmp20.xCdlEF;
   } else if (flag7) {
-    const tmp12 = _modDef4381;
-    xnCAaP = flag8 ? tmp12.ygxMYI : tmp12.Rhx0rn;
+    const tmp17 = _modDef4497;
+    xnCAaP = flag8 ? tmp17.ygxMYI : tmp17.Rhx0rn;
   } else if (flag2) {
-    xnCAaP = _modDef4381.M4KI5F;
+    xnCAaP = _modDef4497.M4KI5F;
   } else if (flag3) {
-    xnCAaP = _modDef4381.j8tmjK;
+    xnCAaP = _modDef4497.j8tmjK;
   } else if (flag4) {
     xnCAaP = items[0];
+  } else if (flag) {
+    xnCAaP = _modDef4497.mKK6wB;
+  } else if (null != retry) {
+    xnCAaP = _modDef4497.rOmyii;
   } else {
-    const tmp4 = _modDef4381;
-    if (flag) {
-      xnCAaP = tmp4.mKK6wB;
-    } else if (compacting) {
-      xnCAaP = tmp4.xnCAaP;
+    const tmp5 = _modDef4497;
+    if (compacting) {
+      xnCAaP = tmp5.xnCAaP;
     } else {
-      xnCAaP = tmp ? tmp4.izrt52 : tmp4.L9EDub;
+      xnCAaP = tmp2 ? tmp5.izrt52 : tmp5.L9EDub;
     }
   }
   return xnCAaP;
 }
-const items = [_modDef4381["AX+5lk"], _modDef4381.VAU6A7, _modDef4381["1emysd"], _modDef4381.EXHX3L, _modDef4381.ChslmX];
+function thinkingLabelText(rOmyii, retry, arg2) {
+  let nowResult = arg2;
+  if (arg2 === undefined) {
+    const _performance = performance;
+    nowResult = performance.now();
+  }
+  if (rOmyii === _modDef4497.rOmyii) {
+    let formatToPlainStringResult;
+    let num;
+    if (retry != null) {
+      num = retry.attempt;
+    }
+    if (num == null) {
+      num = 1;
+    }
+    let num3 = 0;
+    if (null != retry) {
+      const _Math = Math;
+      const bound = Math.min(retry.backoffMs, retry.retryAt - nowResult);
+      let num4 = 0;
+      if (bound > 0) {
+        const _Math2 = Math;
+        num4 = Math.ceil(bound / 1000);
+      }
+      num3 = num4;
+    }
+    if (num3 > 0) {
+      const intl3 = intl9.intl;
+      const obj2 = { attempt: num, seconds: num3 };
+      formatToPlainStringResult = intl3.formatToPlainString(rOmyii, obj2);
+    } else {
+      const intl2 = intl9.intl;
+      const obj = { attempt: num };
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef4497.QCyJyp, obj);
+    }
+    return formatToPlainStringResult;
+  } else {
+    const intl = intl9.intl;
+    return intl.string(rOmyii);
+  }
+}
+const items = [_modDef4497["AX+5lk"], _modDef4497.VAU6A7, _modDef4497["1emysd"], _modDef4497.EXHX3L, _modDef4497.ChslmX];
 const result = size.fileFinishedImporting("modules/conjure/agent_activity/ConjureStatusLabels.tsx");
 
 export const INDICATOR_PASS_MS = 1000;
@@ -85,32 +132,32 @@ export const INDICATOR_PASS_STAGGER_MS = 1800;
 export const RECALLING_LINES = items;
 export function isPublishLineSwitch(line, arg1) {
   const intl = intl9.intl;
-  let tmp4 = line === intl.string(_modDef4381.xCdlEF);
+  let tmp4 = line === intl.string(_modDef4497.xCdlEF);
   if (!tmp4) {
-    const intl2 = tmp(1113).intl;
-    tmp4 = line === intl2.string(tmp3(4381)["igiq+L"]);
-  }
-  if (!tmp4) {
-    const intl3 = tmp(1113).intl;
-    tmp4 = line === intl3.string(tmp3(4381).Rhx0rn);
+    const intl2 = tmp(1114).intl;
+    tmp4 = line === intl2.string(tmp3(4497)["igiq+L"]);
   }
   if (!tmp4) {
-    const intl4 = tmp(1113).intl;
-    tmp4 = line === intl4.string(tmp3(4381).ygxMYI);
+    const intl3 = tmp(1114).intl;
+    tmp4 = line === intl3.string(tmp3(4497).Rhx0rn);
   }
-  const intl5 = tmp(1113).intl;
-  let tmp5 = arg1 === intl5.string(tmp3(4381).xCdlEF);
+  if (!tmp4) {
+    const intl4 = tmp(1114).intl;
+    tmp4 = line === intl4.string(tmp3(4497).ygxMYI);
+  }
+  const intl5 = tmp(1114).intl;
+  let tmp5 = arg1 === intl5.string(tmp3(4497).xCdlEF);
   if (!tmp5) {
-    const intl6 = tmp(1113).intl;
-    tmp5 = arg1 === intl6.string(tmp3(4381)["igiq+L"]);
+    const intl6 = tmp(1114).intl;
+    tmp5 = arg1 === intl6.string(tmp3(4497)["igiq+L"]);
   }
   if (!tmp5) {
-    const intl7 = tmp(1113).intl;
-    tmp5 = arg1 === intl7.string(tmp3(4381).Rhx0rn);
+    const intl7 = tmp(1114).intl;
+    tmp5 = arg1 === intl7.string(tmp3(4497).Rhx0rn);
   }
   if (!tmp5) {
-    const intl8 = tmp(1113).intl;
-    tmp5 = arg1 === intl8.string(tmp3(4381).ygxMYI);
+    const intl8 = tmp(1114).intl;
+    tmp5 = arg1 === intl8.string(tmp3(4497).ygxMYI);
   }
   return tmp4 !== tmp5;
 }
@@ -125,22 +172,36 @@ export function isRecallingLine(current) {
     return intl.string(item) === current;
   });
 }
-export function connectionLabel(stateFromStores8) {
-  if ("connecting" === stateFromStores8) {
+export function connectionLabel(stateFromStores10) {
+  if ("connecting" === stateFromStores10) {
     const intl3 = intl9.intl;
-    return intl3.string(_modDef4381["ECl+Dx"]);
-  } else if ("closed" === stateFromStores8) {
+    return intl3.string(_modDef4497["ECl+Dx"]);
+  } else if ("closed" === stateFromStores10) {
     const intl2 = intl9.intl;
-    return intl2.string(_modDef4381.mQZSp1);
-  } else if ("failed" === stateFromStores8) {
+    return intl2.string(_modDef4497.mQZSp1);
+  } else if ("failed" === stateFromStores10) {
     const intl = intl9.intl;
-    return intl.string(_modDef4381.xzJSZ6);
+    return intl.string(_modDef4497.xzJSZ6);
   }
 }
 export { thinkingLabel };
-export function thinkingLine(saving) {
+export function retrySecondsLeft(backoffMs, arg1) {
+  const bound = Math.min(backoffMs.backoffMs, backoffMs.retryAt - arg1);
+  let num = 0;
+  if (bound > 0) {
+    const _Math = Math;
+    num = Math.ceil(bound / 1000);
+  }
+  return num;
+}
+export { thinkingLabelText };
+export function retrySpokenLine(retry) {
   const intl = intl9.intl;
-  return intl.string(thinkingLabel(saving));
+  const obj = { attempt: retry.attempt };
+  return intl.formatToPlainString(_modDef4497.KlMGai, obj);
+}
+export function thinkingLine(retry, arg1) {
+  return thinkingLabelText(thinkingLabel(retry), retry.retry, arg1);
 }
 export function runesUsedLabels(projectUsage) {
   let formatToPlainString;
@@ -149,11 +210,11 @@ export function runesUsedLabels(projectUsage) {
   let obj3;
   const obj = ConjureUsageTypes;
   const runesFromUsdResult = obj.runesFromUsd(projectUsage.cost_usd);
-  const obj2 = { text: formatToPlainString(gMuw5d, obj3), aria: intl2.formatToPlainString(_modDef4381.Z4LvGa, obj4) };
+  const obj2 = { text: formatToPlainString(gMuw5d, obj3), aria: intl2.formatToPlainString(_modDef4497.Z4LvGa, obj4) };
   const intl = intl9.intl;
   formatToPlainString = intl.formatToPlainString;
   obj3 = { mp: runesFromUsdResult.toLocaleString() };
-  gMuw5d = _modDef4381.gMuw5d;
+  gMuw5d = _modDef4497.gMuw5d;
   intl2 = intl9.intl;
   return obj2;
 }

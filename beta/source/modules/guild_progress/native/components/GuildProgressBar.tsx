@@ -1,18 +1,18 @@
-// Module ID: 15473
-// Function ID: 15474
+// Module ID: 15906
+// Function ID: 15907
 // Name: GuildProgressBar
-// Dependencies: [19, 17, 21, 5244, 13504, 575, 1659, 5788, 6696, 2]
+// Dependencies: [19, 17, 21, 5396, 13909, 575, 1662, 5949, 6859, 2]
 // Exports: default
 
-// Module 15473 (GuildProgressBar)
+// Module 15906 (GuildProgressBar)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import timingPresets from "timingPresets" /* 6696 */;
-import GuildProgressUtils from "GuildProgressUtils" /* 13504 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import timingPresets from "timingPresets" /* 6859 */;
+import GuildProgressUtils from "GuildProgressUtils" /* 13909 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -36,7 +36,7 @@ export default function GuildProgressBar(percent) {
   percent = percent.percent;
   const style = percent.style;
   const tmp = closure_6();
-  let obj = percent(1659);
+  let obj = percent(1662);
   const sharedValue = obj.useSharedValue(0);
   const items = [percent, sharedValue];
   const effect = react.useEffect(() => {
@@ -47,7 +47,7 @@ export default function GuildProgressBar(percent) {
   const items1 = [closure_7, sharedValue];
   let c0;
   [tmp5, tmp6] = items1;
-  const obj2 = percent(1659);
+  const obj2 = percent(1662);
   class GuildProgressBarTsx1 {
     constructor() {
       const obj = { width: "" + _undefined.get() + "%" };

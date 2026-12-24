@@ -1,19 +1,19 @@
-// Module ID: 7619
-// Function ID: 7620
+// Module ID: 7782
+// Function ID: 7783
 // Name: CategoryCollapseStore
-// Dependencies: [1233, 5093, 6099, 5174, 1071, 1197, 1257, 5118, 504, 572, 2]
+// Dependencies: [1234, 5248, 6262, 5327, 1071, 1198, 1258, 5268, 504, 572, 2]
 
-// Module 7619 (CategoryCollapseStore)
+// Module 7782 (CategoryCollapseStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import FavoritesUtils from "FavoritesUtils" /* 5118 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
-import GuildChannelStore from "GuildChannelStore" /* 5174 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5268 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6262 */;
+import GuildChannelStore from "GuildChannelStore" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let closure_7, set;
@@ -204,8 +204,8 @@ let obj = {
   },
   CATEGORY_COLLAPSE_ALL: function handleCategoryCollapseAll(guildId) {
     guildId = guildId.guildId;
-    const obj = FavoritesUtils;
-    if (obj.isFavoritesGuildId(guildId)) {
+    const obj = PseudoGuildLookup;
+    if (obj.isPseudoGuildViewId(guildId)) {
       return false;
     } else {
       const arr = GuildChannelStore.getChannels(guildId)[ChannelTypes.GUILD_CATEGORY];
@@ -219,8 +219,8 @@ let obj = {
   },
   CATEGORY_EXPAND_ALL: function handleCategoryExpandAll(guildId) {
     guildId = guildId.guildId;
-    const obj = FavoritesUtils;
-    if (obj.isFavoritesGuildId(guildId)) {
+    const obj = PseudoGuildLookup;
+    if (obj.isPseudoGuildViewId(guildId)) {
       return false;
     } else {
       const arr = GuildChannelStore.getChannels(guildId)[ChannelTypes.GUILD_CATEGORY];

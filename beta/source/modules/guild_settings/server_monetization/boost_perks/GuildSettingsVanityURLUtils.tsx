@@ -1,11 +1,11 @@
-// Module ID: 20590
-// Function ID: 20591
+// Module ID: 20881
+// Function ID: 20882
 // Name: GuildSettingsVanityURLUtils
-// Dependencies: [1071, 1113, 2]
+// Dependencies: [1071, 1114, 2]
 // Exports: canSeeVanityUrlSettings, getErrorMessageFromErrorCode
 
-// Module 20590 (GuildSettingsVanityURLUtils)
-import intl8 from "intl" /* 1113 */;
+// Module 20881 (GuildSettingsVanityURLUtils)
+import intl8 from "intl" /* 1114 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

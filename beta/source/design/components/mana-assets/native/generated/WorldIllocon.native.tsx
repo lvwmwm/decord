@@ -1,48 +1,51 @@
-// Module ID: 13785
-// Function ID: 13786
+// Module ID: 14185
+// Function ID: 14186
 // Name: WorldIllocon
-// Dependencies: [19, 21, 13786, 13787, 13788, 6957, 5958, 2]
-// Exports: WorldIllocon
+// Dependencies: [19, 21, 14186, 14187, 14188, 7120, 6119, 2]
 
-// Module 13785 (WorldIllocon)
+// Module 14185 (WorldIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import react_native from "react-native" /* 6957 */;
-import _modDef13786 from "module_13786" /* 13786 */;
-import _modDef13787 from "module_13787" /* 13787 */;
-import _modDef13788 from "module_13788" /* 13788 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import react_native from "react-native" /* 7120 */;
+import _modDef14186 from "module_14186" /* 14186 */;
+import _modDef14187 from "module_14187" /* 14187 */;
+import _modDef14188 from "module_14188" /* 14188 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class WorldIllocon {
+  constructor(size) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let resizeMode;
+    let num = size.size;
+    ({ accessible, accessibilityLabel, resizeMode } = size);
+    if (num === undefined) {
+      num = 64;
+    }
+    const items = [num];
+    const memo = react.useMemo(() => {
+      size = { width: num, height: num, intrinsicWidth: 64, intrinsicHeight: 64 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
+    FastImageDefault;
+    obj2 = num(7120);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef13786 };
+let obj2 = { uri: _modDef14186 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef13787 };
-({ uri: _modDef13787 });
-obj[3] = { uri: _modDef13788 };
-({ uri: _modDef13788 });
+obj[2] = { uri: _modDef14187 };
+({ uri: _modDef14187 });
+obj[3] = { uri: _modDef14188 };
+WorldIllocon.asset = { kind: "illocon", width: 64, height: 64 };
+({ uri: _modDef14188 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/WorldIllocon.native.tsx");
 
-export function WorldIllocon(size) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let resizeMode;
-  let num = size.size;
-  ({ accessible, accessibilityLabel, resizeMode } = size);
-  if (num === undefined) {
-    num = 64;
-  }
-  const items = [num];
-  const memo = react.useMemo(() => {
-    size = { width: num, height: num, intrinsicWidth: 64, intrinsicHeight: 64 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
-  FastImageDefault;
-  obj2 = num(6957);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
-}
+export { WorldIllocon };

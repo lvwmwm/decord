@@ -1,9 +1,9 @@
-// Module ID: 6120
-// Function ID: 6121
+// Module ID: 6283
+// Function ID: 6284
 // Name: TopEmojiStore
 // Dependencies: [504, 572, 2]
 
-// Module 6120 (TopEmojiStore)
+// Module 6283 (TopEmojiStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -48,6 +48,9 @@ const obj2 = {
     ({ guildId, topEmojisMetadata } = arg0);
     closure_1.topEmojisByGuildId[guildId] = topEmojisMetadata.map((emojiId) => emojiId.emojiId);
     closure_2[guildId] = false;
+  },
+  TOP_EMOJIS_FETCH_FAILURE: function handleTopEmojisFailed(guildId) {
+    closure_2[guildId.guildId] = false;
   }
 };
 const topEmojiStore = new TopEmojiStore(DispatcherDefault, obj2);

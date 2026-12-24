@@ -1,12 +1,12 @@
-// Module ID: 16018
-// Function ID: 16019
+// Module ID: 16459
+// Function ID: 16460
 // Name: SystemDateFormatter
-// Dependencies: [16019, 1381, 2]
+// Dependencies: [16460, 1383, 2]
 // Exports: supportsSystemDateFormatter
 
-// Module 16018 (SystemDateFormatter)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import react_native from "react-native" /* 16019 */;
+// Module 16459 (SystemDateFormatter)
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import react_native from "react-native" /* 16460 */;
 import size from "module_2" /* 2 */;
 
 let activateResult;

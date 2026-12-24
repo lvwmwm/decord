@@ -1,12 +1,12 @@
-// Module ID: 14336
-// Function ID: 14337
+// Module ID: 14719
+// Function ID: 14720
 // Name: mediaEngineContextFromParticipantType
-// Dependencies: [5447, 5451, 2]
+// Dependencies: [5590, 5600, 2]
 // Exports: default
 
-// Module 14336 (mediaEngineContextFromParticipantType)
-import CallConstants from "CallConstants" /* 5447 */;
-import Constants from "Constants" /* 5451 */;
+// Module 14719 (mediaEngineContextFromParticipantType)
+import CallConstants from "CallConstants" /* 5590 */;
+import Constants from "Constants" /* 5600 */;
 import size from "module_2" /* 2 */;
 
 const ParticipantTypes = CallConstants.ParticipantTypes;

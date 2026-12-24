@@ -1,10 +1,10 @@
-// Module ID: 5309
-// Function ID: 5310
+// Module ID: 5434
+// Function ID: 5435
 // Name: TransitionGroup/TransitionGroup
 // Dependencies: [32, 19, 21, 2]
 // Exports: TransitionItem
 
-// Module 5309 (TransitionGroup/TransitionGroup)
+// Module 5434 (TransitionGroup/TransitionGroup)
 import Fragment from "Fragment" /* 21 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

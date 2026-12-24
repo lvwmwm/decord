@@ -1,30 +1,31 @@
-// Module ID: 19198
-// Function ID: 19199
+// Module ID: 11282
+// Function ID: 11283
 // Name: ConjureNativeMarkdown
-// Dependencies: [19, 17, 21, 575, 5244, 19199, 5762, 19155, 19200, 2]
+// Dependencies: [19, 17, 21, 575, 5396, 11283, 5923, 11170, 11285, 11288, 2]
 // Exports: ConjureRevealedMarkdown
 
-// Module 19198 (ConjureNativeMarkdown)
+// Module 11282 (ConjureNativeMarkdown)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import conjureMarkup from "conjureMarkup" /* 19155 */;
-import ConjureMarkdownBlocks from "ConjureMarkdownBlocks" /* 19199 */;
-import useConjureRevealedText from "useConjureRevealedText" /* 19200 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import conjureMarkup from "conjureMarkup" /* 11170 */;
+import ConjureMarkdownBlocks from "ConjureMarkdownBlocks" /* 11283 */;
+import ConjureNativeMarkdownTableDefault from "ConjureNativeMarkdownTable" /* 11285 */;
+import useConjureRevealedText from "useConjureRevealedText" /* 11288 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
-let closure_4;
 let hasOwnProperty;
+let metroRequire;
 let obj4;
 let obj5;
 let obj6;
 class ConjureNativeMarkdown {
   constructor(source) {
     source = source.source;
-    const tmp = closure_9();
+    const tmp = closure_10();
     const list = tmp;
     let items = [source];
     const memo = react.useMemo(() => {
@@ -36,13 +37,16 @@ class ConjureNativeMarkdown {
       children: memo.map((kind, index) => {
         let items;
         let obj;
-        let obj3;
+        let obj4;
         let tmp4;
         if ("text" === kind.kind) {
-          obj2 = { variant: "body-md/normal", color: "text-default", children: obj3.parseConjureMarkup(kind.text, true, obj) };
+          obj2 = { variant: "body-md/normal", color: "text-default", children: obj4.parseConjureMarkup(kind.text, true, obj) };
           let Text = Text_Text.Text;
-          obj3 = conjureMarkup;
-          tmp4 = React3(Text, obj2, index);
+          obj4 = conjureMarkup;
+          tmp4 = hasOwnProperty(Text, obj2, index);
+        } else if ("table" === kind.kind) {
+          let obj3 = { table: kind.table };
+          tmp4 = hasOwnProperty(ConjureNativeMarkdownTableDefault, obj3, index);
         } else {
           obj = {
             style: list.list,
@@ -55,31 +59,31 @@ class ConjureNativeMarkdown {
                 let obj6;
                 let obj7;
                 const obj = { style: items, children: items1 };
-                items = [closure_1_1.item, ];
+                items = [list.item, ];
                 obj2 = { paddingLeft: children.depth * PX_16 };
                 items[1] = obj2;
-                const obj3 = { style: closure_1_1.marker, children: closure_2_4(source(closure_1[6]).Text, obj4) };
+                const obj3 = { style: list.marker, children: closure_2_5(source(dependencyMap[6]).Text, obj4) };
                 obj4 = { variant: "body-md/normal", color: "text-default", children: children.marker };
-                items1 = [closure_2_4(View, obj3), ];
-                const obj5 = { style: closure_1_1.itemText, children: closure_2_4(Text, obj6) };
-                obj6 = { variant: "body-md/normal", color: "text-default", children: obj7.parseConjureMarkup(children.text, true, closure_2_7) };
-                Text = source(closure_1[6]).Text;
-                obj7 = source(closure_1[7]);
-                items1[1] = closure_2_4(View, obj5);
-                return closure_2_5(View, obj, index);
+                items1 = [closure_2_5(View, obj3), ];
+                const obj5 = { style: list.itemText, children: closure_2_5(Text, obj6) };
+                obj6 = { variant: "body-md/normal", color: "text-default", children: obj7.parseConjureMarkup(children.text, true, closure_2_8) };
+                Text = source(dependencyMap[6]).Text;
+                obj7 = source(dependencyMap[7]);
+                items1[1] = closure_2_5(View, obj5);
+                return closure_2_6(View, obj, index);
               })
           };
           items = kind.items;
-          tmp4 = React3(View, obj, index);
+          tmp4 = hasOwnProperty(View, obj, index);
         }
         return tmp4;
       })
     };
-    return closure_4(View, obj);
+    return closure_5(View, obj);
   }
 }
 const View = react_native.View;
-({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
+({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 const CONJURE_MARKUP_OPTIONS = { allowList: true, allowHeading: true, allowLinks: true };
 let obj2 = { allowList: false };
 const merged = Object.assign(CONJURE_MARKUP_OPTIONS);
@@ -90,7 +94,7 @@ obj4 = { gap: nativeDefault.space.PX_8 };
 createStyles = createStyles.createStyles;
 obj5 = { gap: nativeDefault.space.PX_4 };
 obj6 = { minWidth: nativeDefault.space.PX_20, marginRight: nativeDefault.space.PX_4 };
-const React4 = createStyles(obj3);
+const authStore = createStyles(obj3);
 const result = size.fileFinishedImporting("modules/conjure/chat/native/ConjureNativeMarkdown.tsx");
 
 export default ConjureNativeMarkdown;
@@ -101,5 +105,5 @@ export function ConjureRevealedMarkdown(arg0) {
   ({ source, streaming } = arg0);
   const obj = useConjureRevealedText;
   obj2 = { source: obj.useConjureRevealedText(source, { streaming }).text };
-  return React3(ConjureNativeMarkdown, obj2);
+  return hasOwnProperty(ConjureNativeMarkdown, obj2);
 }

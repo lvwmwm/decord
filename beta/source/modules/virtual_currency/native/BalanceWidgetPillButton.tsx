@@ -1,16 +1,16 @@
-// Module ID: 10460
-// Function ID: 10461
+// Module ID: 10653
+// Function ID: 10654
 // Name: BalanceWidgetPillButton
-// Dependencies: [19, 17, 21, 5244, 5776, 8770, 1113, 8826, 2]
+// Dependencies: [19, 17, 21, 5396, 5937, 8956, 1114, 9012, 2]
 
-// Module 10460 (BalanceWidgetPillButton)
+// Module 10653 (BalanceWidgetPillButton)
 import react_native from "react-native" /* 17 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8770 */;
-import IndicatorDot from "IndicatorDot" /* 8826 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8956 */;
+import IndicatorDot from "IndicatorDot" /* 9012 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -50,13 +50,13 @@ class BalanceWidgetPillButton {
     if (flag) {
       str2 = "auto";
     }
-    const intl = tmp5(1113).intl;
+    const intl = tmp5(1114).intl;
     if (null === balance) {
-      stringResult = intl.string(tmp5(1113).t.y0WGqP);
+      stringResult = intl.string(tmp5(1114).t.y0WGqP);
     } else {
       const formatToPlainString = intl.formatToPlainString;
       const obj2 = { balance: balance.toString() };
-      const zPaLL9 = tmp5(1113).t.zPaLL9;
+      const zPaLL9 = tmp5(1114).t.zPaLL9;
       stringResult = formatToPlainString(zPaLL9, obj2);
     }
     const children = [React3(Button, obj), ];

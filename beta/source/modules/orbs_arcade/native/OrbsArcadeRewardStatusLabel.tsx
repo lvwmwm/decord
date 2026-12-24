@@ -1,17 +1,17 @@
-// Module ID: 17210
-// Function ID: 17211
+// Module ID: 17634
+// Function ID: 17635
 // Name: OrbsArcadeRewardStatusLabel
-// Dependencies: [19, 17, 21, 5244, 17194, 1113, 5762, 6820, 575, 2]
+// Dependencies: [19, 17, 21, 5396, 17618, 1114, 5923, 6983, 575, 2]
 // Exports: default
 
-// Module 17210 (OrbsArcadeRewardStatusLabel)
+// Module 17634 (OrbsArcadeRewardStatusLabel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17194 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17618 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -36,24 +36,24 @@ export default function OrbsArcadeRewardStatusLabel(status) {
   const tmp = hasOwnProperty;
   const tmp2 = View;
   if (OrbsArcadeTypes.OrbsArcadeRewardStatus.CLAIMED === status) {
-    const intl2 = tmp4(1113).intl;
-    stringResult = intl2.string(tmp4(1113).t.R6Ksr9);
+    const intl2 = tmp4(1114).intl;
+    stringResult = intl2.string(tmp4(1114).t.R6Ksr9);
   } else if (OrbsArcadeTypes.OrbsArcadeRewardStatus.CLAIMABLE === status) {
-    const intl = tmp4(1113).intl;
+    const intl = tmp4(1114).intl;
     const string = intl.string;
-    const t = tmp4(1113).t;
+    const t = tmp4(1114).t;
     stringResult = string(tmp9 ? t.pxxI1f : t["A7+nP8"]);
   } else if (OrbsArcadeTypes.OrbsArcadeRewardStatus.LOCKED === status) {
-    const intl3 = tmp4(1113).intl;
+    const intl3 = tmp4(1114).intl;
     const string2 = intl3.string;
-    const t2 = tmp4(1113).t;
+    const t2 = tmp4(1114).t;
     stringResult = string2(tmp9 ? t2.vJFuxl : t2["++O7TA"]);
   }
   items = [React3(Text, obj2), ];
   let tmp3Result = null;
   if (status === OrbsArcadeTypes.OrbsArcadeRewardStatus.LOCKED) {
     const obj3 = { size: "xxs", color: nativeDefault.colors.ICON_MUTED };
-    const LockIcon = tmp4(6820).LockIcon;
+    const LockIcon = tmp4(6983).LockIcon;
     tmp3Result = tmp3(LockIcon, obj3);
   }
   items[1] = tmp3Result;

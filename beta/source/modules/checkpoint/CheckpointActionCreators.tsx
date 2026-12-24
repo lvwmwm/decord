@@ -1,19 +1,19 @@
-// Module ID: 12648
-// Function ID: 12649
+// Module ID: 13111
+// Function ID: 13112
 // Name: CheckpointActionCreators
-// Dependencies: [5, 5093, 12640, 1071, 572, 12638, 6544, 12641, 1287, 8017, 8650, 6063, 9029, 1257, 2]
+// Dependencies: [5, 5248, 13103, 1071, 572, 13101, 6707, 13104, 1289, 8189, 8826, 6226, 9219, 1258, 2]
 // Exports: completeCheckpoint, fetchCheckpointData, resetCheckpoint, saveCheckpointProgress, selectCharacterTrait, sendCheckpointCard, sendSidekickMessage, setVolume, toggleMute
 
-// Module 12648 (CheckpointActionCreators)
+// Module 13111 (CheckpointActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
-import formatResults from "formatResults" /* 9029 */;
-import Tracking from "Tracking" /* 12638 */;
-import CheckpointStore2 from "CheckpointStore" /* 12640 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8189 */;
+import formatResults from "formatResults" /* 9219 */;
+import Tracking from "Tracking" /* 13101 */;
+import CheckpointStore2 from "CheckpointStore" /* 13103 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import size from "module_2" /* 2 */;
 
 const CheckpointStore = CheckpointStore2;
@@ -34,7 +34,7 @@ let obj = function _fetchCheckpointData() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c6;
@@ -182,7 +182,7 @@ obj = function _completeCheckpoint() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -265,7 +265,7 @@ obj = function _resetCheckpointCharacter() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c2;
@@ -346,7 +346,7 @@ obj = function _sendSidekickMessage() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -439,7 +439,7 @@ obj = function _sendCheckpointCard() {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       while (true) {
@@ -521,7 +521,7 @@ obj = function _sendCheckpointCard() {
               }
             }
             c10 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           c8 = 0;

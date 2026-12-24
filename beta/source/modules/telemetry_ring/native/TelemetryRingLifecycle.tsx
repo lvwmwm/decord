@@ -1,18 +1,18 @@
-// Module ID: 1247
-// Function ID: 1248
+// Module ID: 1248
+// Function ID: 1249
 // Name: telemetry_ring/TelemetryRingLifecycle
-// Dependencies: [1248, 1389, 2124, 1071, 2127, 2128, 1375, 572, 2132, 2]
+// Dependencies: [1249, 1392, 2127, 1071, 2130, 2131, 1377, 572, 2135, 2]
 
-// Module 1247 (telemetry_ring/TelemetryRingLifecycle)
+// Module 1248 (telemetry_ring/TelemetryRingLifecycle)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ProcessUtilsDefault from "ProcessUtils" /* 1375 */;
-import ZoomedInTelemetryDefault from "ZoomedInTelemetry" /* 2128 */;
-import TelemetryRingNativeDefault from "TelemetryRingNative" /* 2132 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import UserStore from "UserStore" /* 1389 */;
-import AppStateStore from "AppStateStore" /* 2124 */;
-import LifecycleManager from "LifecycleManager" /* 2127 */;
+import ProcessUtilsDefault from "ProcessUtils" /* 1377 */;
+import ZoomedInTelemetryDefault from "ZoomedInTelemetry" /* 2131 */;
+import TelemetryRingNativeDefault from "TelemetryRingNative" /* 2135 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
+import UserStore from "UserStore" /* 1392 */;
+import AppStateStore from "AppStateStore" /* 2127 */;
+import LifecycleManager from "LifecycleManager" /* 2130 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -65,7 +65,7 @@ class TelemetryRingLifecycleImpl extends LifecycleManager {
       self._experimentUnsubscribe = () => {
         ApexExperimentStore.removeChangeListener(self._handleEligibilityChange);
       };
-      const obj2 = self(2128);
+      const obj2 = self(2131);
       obj2.initialize();
       const result = self._updateZoomedInExport();
     }

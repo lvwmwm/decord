@@ -1,20 +1,20 @@
-// Module ID: 9265
-// Function ID: 9266
+// Module ID: 9456
+// Function ID: 9457
 // Name: useCanInviteForGuildEvent
-// Dependencies: [5098, 5093, 5174, 5115, 5176, 5872, 5099, 1071, 5181, 9266, 504, 2]
+// Dependencies: [5252, 5248, 5327, 5260, 5328, 6034, 5253, 1071, 5333, 9457, 504, 2]
 // Exports: default
 
-// Module 9265 (useCanInviteForGuildEvent)
+// Module 9456 (useCanInviteForGuildEvent)
 import Constants from "Constants" /* 1071 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
-import canViewInviteModal from "canViewInviteModal" /* 9266 */;
-import StageInstanceStore from "StageInstanceStore" /* 5098 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildChannelStore from "GuildChannelStore" /* 5174 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5253 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5333 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6034 */;
+import canViewInviteModal from "canViewInviteModal" /* 9457 */;
+import StageInstanceStore from "StageInstanceStore" /* 5252 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildChannelStore from "GuildChannelStore" /* 5327 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

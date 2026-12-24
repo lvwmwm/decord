@@ -1,15 +1,15 @@
-// Module ID: 1382
-// Function ID: 1383
+// Module ID: 1384
+// Function ID: 1385
 // Name: URLUtils
-// Dependencies: [1071, 1383, 1257, 1384, 1382, 12, 2]
+// Dependencies: [1071, 1385, 1258, 1386, 1384, 12, 2]
 
-// Module 1382 (URLUtils)
+// Module 1384 (URLUtils)
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import URLUtilsDefault from "URLUtils" /* 1382 */;
-import urlParseAll from "urlParse" /* 1384 */;
-import ip from "ip" /* 1383 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import URLUtilsDefault from "URLUtils" /* 1384 */;
+import urlParseAll from "urlParse" /* 1386 */;
+import ip from "ip" /* 1385 */;
 import size from "module_2" /* 2 */;
 
 function isDiscordDirectAssetUrl(shareURI) {
@@ -66,14 +66,14 @@ function isDiscordDirectAssetUrl(shareURI) {
     return tmp18;
   }
 }
-function isDiscordProxiedAssetUrl(assetURL, arg1, arg2) {
+function isDiscordProxiedAssetUrl(url, arg1, arg2) {
   const tmp = null != arg1 && null != arg2 && arg1 !== arg2;
   if (tmp) {
-    if (null == assetURL) {
+    if (null == url) {
       return false;
     } else {
       const obj4 = URLUtilsDefault;
-      const url = obj4.toURLSafe(assetURL);
+      url = obj4.toURLSafe(url);
       let tmp15 = null != url;
       if (tmp15) {
         const obj = GlobalUtils;
@@ -227,25 +227,25 @@ let obj = {
   },
   isDiscordDirectAssetUrl,
   isDiscordProxiedAssetUrl,
-  isAllowedGifProviderUrl(assetURL) {
-    if (null == assetURL) {
+  isAllowedGifProviderUrl(url) {
+    if (null == url) {
       return false;
     } else {
       const obj = URLUtilsDefault;
-      const toURLSafeResult = obj.toURLSafe(assetURL);
+      const toURLSafeResult = obj.toURLSafe(url);
       const hasItem = null != toURLSafeResult && set.has(toURLSafeResult.hostname);
       return hasItem;
     }
   },
-  isDiscordAssetUrl(assetURL, arg1, arg2) {
-    let tmp = isDiscordDirectAssetUrl(assetURL);
+  isDiscordAssetUrl(url, arg1, arg2) {
+    let tmp = isDiscordDirectAssetUrl(url);
     if (!tmp) {
-      let tmp5 = isDiscordProxiedAssetUrl(assetURL, arg1, arg2);
+      let tmp5 = isDiscordProxiedAssetUrl(url, arg1, arg2);
       if (!tmp5) {
         let flag = false;
-        if (null != assetURL) {
+        if (null != url) {
           const obj = URLUtilsDefault;
-          const toURLSafeResult = obj.toURLSafe(assetURL);
+          const toURLSafeResult = obj.toURLSafe(url);
           const hasItem = null != toURLSafeResult && set.has(toURLSafeResult.hostname);
           flag = hasItem;
         }
@@ -255,11 +255,11 @@ let obj = {
     }
     return tmp;
   },
-  isDiscordUrlOrUri(assetURL) {
+  isDiscordUrlOrUri(url) {
     let flag = false;
-    if (null != assetURL) {
+    if (null != url) {
       const obj = URLUtilsDefault;
-      const toURLSafeResult = obj.toURLSafe(assetURL);
+      const toURLSafeResult = obj.toURLSafe(url);
       let hostname;
       if (toURLSafeResult != null) {
         hostname = toURLSafeResult.hostname;
@@ -278,10 +278,10 @@ let obj = {
       }
     }
     if (!flag) {
-      let tmp8 = null != assetURL;
+      let tmp8 = null != url;
       if (tmp8) {
         const obj2 = urlParseAll;
-        const protocol = obj2.parse(assetURL).protocol;
+        const protocol = obj2.parse(url).protocol;
         tmp8 = null != protocol && "discord:" === protocol;
         const tmp11 = null != protocol && "discord:" === protocol;
       }
@@ -322,22 +322,22 @@ let obj = {
       return null;
     }
   },
-  toURLSafe(assetURL, arg1) {
+  toURLSafe(url, arg1) {
     try {
       const _URL = URL;
       const self = this;
       const self2 = this;
-      const uRL = new URL(assetURL, arg1);
+      const uRL = new URL(url, arg1);
       return uRL;
     } catch (err) {
       return null;
     }
   },
-  toOriginSafe(assetURL) {
+  toOriginSafe(url) {
     let tmp = null;
-    if (null != assetURL) {
+    if (null != url) {
       const obj = URLUtilsDefault;
-      const toURLSafeResult = obj.toURLSafe(assetURL);
+      const toURLSafeResult = obj.toURLSafe(url);
       let origin;
       if (toURLSafeResult != null) {
         origin = toURLSafeResult.origin;

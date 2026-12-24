@@ -1,24 +1,24 @@
-// Module ID: 20609
-// Function ID: 20610
+// Module ID: 20900
+// Function ID: 20901
 // Name: AutomodStore
-// Dependencies: [32, 5, 19, 12559, 1071, 1260, 20610, 1265, 12564, 5915, 5159, 2]
-// Exports: getRuleCountByTriggerType, useAutomodRulesList, useSyncAutomodRules, useSyncAutomodRulesEffect
+// Dependencies: [32, 5, 19, 13020, 1071, 1261, 20901, 1266, 13025, 6076, 5312, 2]
+// Exports: getRuleCountByTriggerType, useAutomodRulesList, useAutomodRulesLoadFailed, useSyncAutomodRules, useSyncAutomodRulesEffect
 
-// Module 20609 (AutomodStore)
+// Module 20900 (AutomodStore)
 import Constants from "Constants" /* 1071 */;
-import _slicedToArray2 from "_slicedToArray" /* 5159 */;
-import Constants2 from "Constants" /* 12559 */;
-import SystemRulesUtils from "SystemRulesUtils" /* 20610 */;
+import _slicedToArray2 from "_slicedToArray" /* 5312 */;
+import Constants2 from "Constants" /* 13020 */;
+import SystemRulesUtils from "SystemRulesUtils" /* 20901 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import module_1260 from "module_1260" /* 1260 */;
+import module_1261 from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, c0, c1, c6, c7, closure_5;
 
-const f122975 = (arg0) => {
+const f124785 = (arg0) => {
   const items = [, ];
   ({ syncRules: arr[0], fetching: arr[1] } = arg0);
   return items;
@@ -26,13 +26,14 @@ const f122975 = (arg0) => {
 const AutomodTriggerType = Constants2.AutomodTriggerType;
 const EMPTY_STRING_SNOWFLAKE_ID = Constants.EMPTY_STRING_SNOWFLAKE_ID;
 let closure_7 = {};
-const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
+const withEqualityFn = module_1261.createWithEqualityFn((arg0, arg1) => {
   let closure_0 = arg0;
   let closure_1 = arg1;
   let obj = {
     rules: {},
     fetching: false,
     error: null,
+    loadFailed: {},
     updateRule(guildId) {
       let mapped;
       let triggerType;
@@ -133,7 +134,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -181,9 +182,14 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
           const self = this;
           const self2 = this;
           aPIError = new closure_0(convertToRulesByTriggerType[9]).APIError(closure_4);
-          const obj3 = closure_0(convertToRulesByTriggerType[7]);
+          delete c7[closure_0];
+          let obj3 = closure_0(convertToRulesByTriggerType[7]);
           obj3.batchUpdates(() => {
-            const obj = { error };
+            let obj2;
+            const obj = { error, loadFailed: obj2 };
+            obj2 = {};
+            const merged = Object.assign(convertToRulesByTriggerType().loadFailed);
+            obj2[closure_1_0] = true;
             closure_0(obj);
           });
         } else if (arg0 === 1) {
@@ -200,16 +206,20 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
           let obj = closure_0(convertToRulesByTriggerType[7]);
           obj.batchUpdates(() => {
             let obj2;
-            const obj = { rules: obj2, error: null };
+            let obj3;
+            const obj = { rules: obj2, error: null, loadFailed: obj3 };
             obj2 = {};
             const merged = Object.assign(closure_1_2);
-            obj2[closure_1_0] = convertToRulesByTriggerType;
+            obj2[closure_1_0] = closure_1_1;
+            obj3 = {};
+            const merged1 = Object.assign(convertToRulesByTriggerType().loadFailed);
+            obj3[closure_1_0] = false;
             closure_0(obj);
           });
           c4 = 0;
         }
         c7 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp27) {
         closure_5 = tmp27;
         if (0 === c4) {
@@ -242,7 +252,7 @@ export function useSyncAutomodRules(arg0) {
   let first;
   let closure_0 = arg0;
   [first, closure_1] = react.useState(false);
-  const tmp3 = _slicedToArray(withEqualityFn(f122975, _slicedToArray2.shallow), 2);
+  const tmp3 = _slicedToArray(withEqualityFn(f124785, _slicedToArray2.shallow), 2);
   const first1 = tmp3[0];
   let closure_3 = tmp5;
   const items = [first, ];
@@ -258,7 +268,7 @@ export function useSyncAutomodRules(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -304,7 +314,7 @@ export function useSyncAutomodRules(arg0) {
           closure_128_1(false);
         }
         c4 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp21) {
         closure_2 = tmp21;
         if (0 === c3) {
@@ -327,7 +337,7 @@ export function useSyncAutomodRulesEffect(arg0) {
   let tmp8;
   _require = arg0;
   [first, closure_1] = react.useState(false);
-  [first1, tmp5] = withEqualityFn(f122975, require("_slicedToArray").shallow);
+  [first1, tmp5] = withEqualityFn(f124785, require("_slicedToArray").shallow);
   let closure_3 = tmp5;
   let items = [first, ];
   const items1 = [arg0, tmp5, first1];
@@ -342,7 +352,7 @@ export function useSyncAutomodRulesEffect(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -388,7 +398,7 @@ export function useSyncAutomodRulesEffect(arg0) {
           closure_128_1(false);
         }
         c4 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp21) {
         closure_2 = tmp21;
         if (0 === c3) {
@@ -415,7 +425,7 @@ export function useSyncAutomodRulesEffect(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -443,7 +453,7 @@ export function useSyncAutomodRulesEffect(arg0) {
             return obj;
           } else {
             c0 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp5) {
           c0 = 3;
@@ -454,6 +464,10 @@ export function useSyncAutomodRulesEffect(arg0) {
   }, items2);
   const items3 = [first2, tmp8];
   return items3;
+}
+export function useAutomodRulesLoadFailed(arg0) {
+  let closure_0 = arg0;
+  return withEqualityFn((arg0) => true === arg0.loadFailed[closure_0] && null == arg0.rules[tmp]);
 }
 export function useAutomodRulesList(arg0) {
   let closure_0;

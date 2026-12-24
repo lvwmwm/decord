@@ -1,8 +1,8 @@
-// Module ID: 12909
-// Function ID: 12910
+// Module ID: 13371
+// Function ID: 13372
 // Dependencies: [2]
 
-// Module 12909
+// Module 13371
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/messages_loop_static.png.js");

@@ -1,18 +1,18 @@
-// Module ID: 8330
-// Function ID: 8331
+// Module ID: 8497
+// Function ID: 8498
 // Name: InAppReportModal
-// Dependencies: [5, 32, 19, 8324, 8331, 21, 7919, 7920, 1113, 8332, 5771, 8411, 8329, 8326, 7369, 2]
+// Dependencies: [5, 32, 19, 8491, 8498, 21, 8091, 8092, 1114, 8499, 5932, 8581, 8496, 8493, 7532, 2]
 // Exports: default
 
-// Module 8330 (InAppReportModal)
+// Module 8497 (InAppReportModal)
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1113 */;
-import Navigator2 from "Navigator" /* 7369 */;
-import VoiceCallReportStore from "VoiceCallReportStore" /* 8324 */;
-import showReportModal from "showReportModal" /* 8326 */;
-import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8329 */;
-import InAppReportsConstants from "InAppReportsConstants" /* 8331 */;
-import FamilyCenterUtils from "FamilyCenterUtils" /* 8411 */;
+import intl2 from "intl" /* 1114 */;
+import Navigator2 from "Navigator" /* 7532 */;
+import VoiceCallReportStore from "VoiceCallReportStore" /* 8491 */;
+import showReportModal from "showReportModal" /* 8493 */;
+import in_app_reports_ReportUtils from "in_app_reports/ReportUtils" /* 8496 */;
+import InAppReportsConstants from "InAppReportsConstants" /* 8498 */;
+import FamilyCenterUtils from "FamilyCenterUtils" /* 8581 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -44,7 +44,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
   let menu;
   let name;
   let screens;
-  const f129436 = (fn) => fn();
+  const f131330 = (fn) => fn();
   ({ reportType: require, menu } = isEligibleForFeedback);
   ({ afterSubmit: dependencyMap, voiceCallMediaSessionId: _asyncToGenerator, initialReportId } = isEligibleForFeedback);
   isEligibleForFeedback = isEligibleForFeedback.isEligibleForFeedback;
@@ -73,7 +73,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
     }
     const obj2 = showReportModal;
     obj2.hideReportModal();
-    const item = _undefined2.forEach(f129436);
+    const item = _undefined2.forEach(f131330);
     const tmp11 = isEligibleForFeedback;
     if (tmp11) {
       const obj3 = in_app_reports_ReportUtils;
@@ -90,7 +90,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
   [c14, c15] = tmp4;
   [c16, c17] = initialReportId(isEligibleForFeedback.useState([]), 2);
   const tmp5 = initialReportId(isEligibleForFeedback.useState([]), 2);
-  const tmp7 = menu(5771)(() => {
+  const tmp7 = menu(5932)(() => {
     const obj = FamilyCenterUtils;
     const orFetchLinkedUsers = obj.getOrFetchLinkedUsers();
   });
@@ -115,7 +115,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -172,7 +172,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
               }
             }
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           } catch (tmp31) {
             c4 = 3;
             throw tmp31;
@@ -190,7 +190,7 @@ export default function InAppReportModal(isEligibleForFeedback) {
       }
       let obj2 = showReportModal;
       obj2.hideReportModal();
-      const item = _undefined2.forEach(f129436);
+      const item = _undefined2.forEach(f131330);
       const tmp17 = isEligibleForFeedback;
       if (tmp17) {
         let obj3 = in_app_reports_ReportUtils;

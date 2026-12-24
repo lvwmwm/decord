@@ -1,18 +1,18 @@
-// Module ID: 6884
-// Function ID: 6885
+// Module ID: 7047
+// Function ID: 7048
 // Name: ChangeEmailStore
-// Dependencies: [560, 1265, 2]
+// Dependencies: [560, 1266, 2]
 // Exports: resetChangeEmailStore, setChangeEmailError, setEmailToken, useChangeEmailError
 
-// Module 6884 (ChangeEmailStore)
-import react_native from "react-native" /* 1265 */;
+// Module 7047 (ChangeEmailStore)
+import react_native from "react-native" /* 1266 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap, errors;
 
-const f92540 = () => state.setState((errors) => {
+const f93831 = () => state.setState((errors) => {
   let obj2;
   const obj = { errors: obj2 };
   obj2 = {};
@@ -32,7 +32,7 @@ export function setChangeEmailError(arg0, arg1) {
   _require = arg0;
   dependencyMap = arg1;
   const obj = require("react-native");
-  obj.batchUpdates(f92540);
+  obj.batchUpdates(f93831);
 }
 export function useChangeEmailError(arg0) {
   let obj;
@@ -50,7 +50,7 @@ export function useChangeEmailError(arg0) {
       let state;
       let closure_1 = arg0;
       let obj = react_native;
-      obj.batchUpdates(f92540);
+      obj.batchUpdates(f93831);
     }
   ];
   return items;

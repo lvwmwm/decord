@@ -1,13 +1,13 @@
-// Module ID: 6978
-// Function ID: 6979
+// Module ID: 7141
+// Function ID: 7142
 // Name: useTextField
-// Dependencies: [32, 19, 5251, 1113, 5755, 2]
+// Dependencies: [32, 19, 5403, 1114, 5916, 2]
 // Exports: useTextField
 
-// Module 6978 (useTextField)
-import intl2 from "intl" /* 1113 */;
-import shared from "shared" /* 5251 */;
-import react_native from "react-native" /* 5755 */;
+// Module 7141 (useTextField)
+import intl2 from "intl" /* 1114 */;
+import shared from "shared" /* 5403 */;
+import react_native from "react-native" /* 5916 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -93,9 +93,12 @@ export function useTextField(merged, ref) {
   let obj = { onClear: callback };
   callback = react.useCallback(() => {
     const current = ref.current;
-    const tmp = ref;
     if (current != null) {
       current.clear();
+    }
+    const current2 = tmp.current;
+    if (current2 != null) {
+      current2.setNativeProps({ text: "" });
     }
     const onClear = merged.onClear;
     if (onClear != null) {

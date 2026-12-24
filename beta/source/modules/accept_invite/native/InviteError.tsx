@@ -1,29 +1,29 @@
-// Module ID: 13802
-// Function ID: 13803
+// Module ID: 14202
+// Function ID: 14203
 // Name: InviteError
-// Dependencies: [19, 17, 1071, 21, 5244, 575, 1113, 13803, 5253, 5761, 5762, 5776, 5251, 6050, 13804, 13805, 5958, 1416, 1188, 13806, 6708, 2195, 2]
+// Dependencies: [19, 17, 1071, 21, 5396, 575, 1114, 14203, 5405, 5922, 5923, 5937, 5403, 6212, 14204, 14205, 6119, 1419, 1189, 14206, 6871, 2198, 2]
 // Exports: RetryableInviteError, default
 
-// Module 13802 (InviteError)
+// Module 14202 (InviteError)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import shared from "shared" /* 5251 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import useThemeDefault from "useTheme" /* 6050 */;
-import GuildIcon from "GuildIcon" /* 6708 */;
-import InviteErrorUtils from "InviteErrorUtils" /* 13803 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13806 */;
+import intl5 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
+import shared from "shared" /* 5403 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5405 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import useThemeDefault from "useTheme" /* 6212 */;
+import GuildIcon from "GuildIcon" /* 6871 */;
+import InviteErrorUtils from "InviteErrorUtils" /* 14203 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14206 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -49,7 +49,7 @@ function InviteErrorBase(invite) {
   const tmp = closure_11();
   const obj = shared;
   let code;
-  const tmp4Result = importDefault(obj.isThemeDark(useThemeDefault()) ? 13804 : 13805);
+  const tmp4Result = importDefault(obj.isThemeDark(useThemeDefault()) ? 14204 : 14205);
   const getDescriptiveInviteError = InviteErrorUtils.getDescriptiveInviteError;
   InviteErrorUtils;
   if (inviteError != null) {
@@ -57,16 +57,16 @@ function InviteErrorBase(invite) {
   }
   const descriptiveInviteError = getDescriptiveInviteError(code);
   if (invite.state === metroImportDefault.BANNED) {
-    const intl2 = tmp2(1113).intl;
-    stringResult = intl2.string(tmp2(1113).t["GzD/aa"]);
+    const intl2 = tmp2(1114).intl;
+    stringResult = intl2.string(tmp2(1114).t["GzD/aa"]);
   } else {
     stringResult = undefined;
     if (descriptiveInviteError != null) {
       stringResult = descriptiveInviteError.description;
     }
     if (stringResult == null) {
-      const intl = tmp2(1113).intl;
-      stringResult = intl.string(tmp2(1113).t.FWkU6P);
+      const intl = tmp2(1114).intl;
+      stringResult = intl.string(tmp2(1114).t.FWkU6P);
     }
   }
   const items = [, , , ];
@@ -74,15 +74,15 @@ function InviteErrorBase(invite) {
   items[0] = metroImportAll(FastImageDefault, obj2);
   const obj3 = { style: tmp.expiredTitle, variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: title };
   title = undefined;
-  const Text = tmp2(5762).Text;
+  const Text = tmp2(5923).Text;
   const tmp10 = React4;
   const tmp11 = authStore;
   if (descriptiveInviteError != null) {
     title = descriptiveInviteError.title;
   }
   if (title == null) {
-    const intl3 = tmp2(1113).intl;
-    title = intl3.string(tmp2(1113).t.u9zxnX);
+    const intl3 = tmp2(1114).intl;
+    title = intl3.string(tmp2(1114).t.u9zxnX);
   }
   function handlePressClose() {
     closure_1_0();
@@ -92,8 +92,8 @@ function InviteErrorBase(invite) {
   const obj5 = { style: tmp.expiredBody, variant: "body-sm/medium", color: "text-default", children: stringResult };
   items[2] = metroImportAll(Text_Text.Text, obj5);
   const obj6 = { variant: "primary", size: "lg", text: intl4.string(intl5.t.wcqOoF), onPress: handlePressClose };
-  const Button = tmp2(5776).Button;
-  intl4 = tmp2(1113).intl;
+  const Button = tmp2(5937).Button;
+  intl4 = tmp2(1114).intl;
   items[3] = metroImportAll(Button, obj6);
   return tmp10(tmp11, obj4);
 }

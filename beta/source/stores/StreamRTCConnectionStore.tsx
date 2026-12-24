@@ -1,23 +1,23 @@
-// Module ID: 5818
-// Function ID: 5819
+// Module ID: 5980
+// Function ID: 5981
 // Name: StreamRTCConnectionStore
-// Dependencies: [2145, 502, 2137, 5623, 5449, 1071, 5819, 38, 5821, 12, 5823, 9373, 572, 5472, 1381, 504, 5935, 2]
+// Dependencies: [2148, 502, 2140, 5784, 5592, 1071, 5981, 38, 5983, 12, 5985, 9564, 572, 5621, 1383, 504, 6096, 2]
 
-// Module 5818 (StreamRTCConnectionStore)
+// Module 5980 (StreamRTCConnectionStore)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import get_initializedDefault from "get initialized" /* 504 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Constants2 from "Constants" /* 5819 */;
-import StreamRTCConnectionDefault from "StreamRTCConnection" /* 5821 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
-import canSpectateDefault from "canSpectate" /* 5935 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9373 */;
-import RunningGameStore from "RunningGameStore" /* 2145 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import Constants2 from "Constants" /* 5981 */;
+import StreamRTCConnectionDefault from "StreamRTCConnection" /* 5983 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5985 */;
+import canSpectateDefault from "canSpectate" /* 6096 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9564 */;
+import RunningGameStore from "RunningGameStore" /* 2148 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
+import PresenceStore from "PresenceStore" /* 5784 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
 import Constants from "Constants" /* 1071 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -26,8 +26,8 @@ let StreamLayouts;
 let c9;
 let obj2;
 let tmp;
-const BaseConnectionEvent = tmp(5472);
-const f91081 = (destroy, arg1) => {
+const BaseConnectionEvent = tmp(5621);
+const f92372 = (destroy, arg1) => {
   let str = "receiver-disconnect";
   destroy = destroy.destroy;
   if (destroy.isOwner) {
@@ -206,12 +206,12 @@ if (MediaEngineStore.isSupported()) {
     CONNECTION_OPEN: function handleConnectionOpen(sessionId) {
         sessionId = sessionId.sessionId;
         const arr = _modDef12;
-        const item = arr.forEach(closure_18, f91081);
+        const item = arr.forEach(closure_18, f92372);
       },
     CONNECTION_CLOSED: function handleConnectionClosed() {
         let c3 = null;
         const arr = _modDef12;
-        const item = arr.forEach(closure_18, f91081);
+        const item = arr.forEach(closure_18, f92372);
       },
     RTC_CONNECTION_STATE: handleRtcAction,
     RTC_CONNECTION_PING: handleRtcAction,
@@ -314,7 +314,7 @@ if (MediaEngineStore.isSupported()) {
     STREAM_STOP: function handleStreamStop(appContext) {
         appContext = appContext.appContext;
         const streamKey = appContext.streamKey;
-        closure_11[streamKey] = { appContext, analyticsLocations: "t" };
+        closure_11[streamKey] = { appContext, analyticsLocations: "isArray" };
         const arr = _modDef12;
         const item = arr.forEach(closure_18, (analyticsContext) => {
           analyticsContext = analyticsContext.analyticsContext;
@@ -374,7 +374,7 @@ if (MediaEngineStore.isSupported()) {
           }
           const obj3 = { streamRegion: region, streamApplication: closure_12[streamKey], streamSourceType: str2, actionContext: appContext, numViewers: num, goLiveModalDurationMs: closure_15[streamKey], analyticsLocations };
           str2 = "unknown";
-          const StreamRTCAnalyticsContext = tmp2(5821).StreamRTCAnalyticsContext;
+          const StreamRTCAnalyticsContext = tmp2(5983).StreamRTCAnalyticsContext;
           if (null != closure_14[streamKey]) {
             if (!PlatformUtils.isPlatformEmbedded) {
               let name;

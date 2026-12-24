@@ -1,24 +1,25 @@
-// Module ID: 16631
-// Function ID: 16632
+// Module ID: 17061
+// Function ID: 17062
 // Name: useProfileEffectSections
-// Dependencies: [32, 19, 8352, 8368, 563, 8364, 1113, 14889, 2]
+// Dependencies: [32, 19, 8520, 8536, 1073, 563, 8532, 1114, 8893, 2]
 // Exports: default
 
-// Module 16631 (useProfileEffectSections)
+// Module 17061 (useProfileEffectSections)
 import react from "react" /* 19 */;
-import intl4 from "intl" /* 1113 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8364 */;
+import intl4 from "intl" /* 1114 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8532 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8352 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8368 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8520 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8536 */;
+import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, premium_purchase;
 
 const useMemo = react.useMemo;
+const NONE_ITEM = CollectiblesShopConstants.NONE_ITEM;
+const SHOP_ITEM = CollectiblesShopConstants.SHOP_ITEM;
 const Section = { PURCHASE: "purchase", PREMIUM_PURCHASE: "premium_purchase", PREVIEW: "preview" };
-let obj2 = { skuId: "None" };
-let obj3 = { skuId: "Shop" };
 let result = size.fileFinishedImporting("modules/collectibles/profile_effects/useProfileEffectSections.tsx");
 
 export default function useProfileEffectSections() {
@@ -30,7 +31,7 @@ export default function useProfileEffectSections() {
   let obj = stateFromStores(563);
   let items = [CollectiblesPurchaseStore];
   stateFromStores = obj.useStateFromStores(items, () => purchases.purchases);
-  obj2 = stateFromStores(563);
+  let obj2 = stateFromStores(563);
   let items1 = [CollectiblesCategoryStore];
   [first, tmp4] = obj2.useStateFromStoresArray(items1, () => {
     const items = [, ];
@@ -50,10 +51,10 @@ export default function useProfileEffectSections() {
       let result;
       const value = closure_1_0.get(skuId.skuId);
       if (null != value) {
-        obj2 = stateFromStores(closure_2[5]);
+        const obj2 = stateFromStores(closure_2[6]);
         result = obj2.isPremiumCollectiblesPurchase(value);
       } else {
-        const obj = stateFromStores(closure_2[5]);
+        const obj = stateFromStores(closure_2[6]);
         result = obj.isPremiumCollectiblesProduct(closure_1_2.get(skuId.skuId));
       }
       if (result) {
@@ -68,11 +69,11 @@ export default function useProfileEffectSections() {
       }
       return premium_purchase;
     }, { purchase: [], premium_purchase: [], preview: [] });
-    obj2 = { section: obj.PURCHASE, items, height: 12, header: intl.string(intl4.t["9x1v/p"]) };
-    items = [obj2, obj3, ...reduced.purchase];
+    let obj2 = { section: obj.PURCHASE, items, height: 12, header: intl.string(intl4.t["9x1v/p"]) };
+    items = [NONE_ITEM, SHOP_ITEM, ...reduced.purchase];
     intl = intl4.intl;
     const items1 = [obj2, , ];
-    obj3 = { section: obj.PREMIUM_PURCHASE, items: reduced.premium_purchase, height: 12, header: intl2.string(intl4.t.TiLCgw) };
+    const obj3 = { section: obj.PREMIUM_PURCHASE, items: reduced.premium_purchase, height: 12, header: intl2.string(intl4.t.TiLCgw) };
     intl2 = intl4.intl;
     items1[1] = obj3;
     const obj4 = { section: obj.PREVIEW, items: reduced.preview, height: 12, header: intl3.string(intl4.t["1vbbee"]) };
@@ -80,8 +81,8 @@ export default function useProfileEffectSections() {
     items1[2] = obj4;
     return items1.filter((items) => items.items.length > 0);
   }, items2);
-  return first(14889)(tmp5, obj.PREVIEW);
+  return first(8893)(tmp5, obj.PREVIEW);
 };
 export { Section };
-export const NONE_ITEM = obj2;
-export const SHOP_ITEM = obj3;
+export { NONE_ITEM };
+export { SHOP_ITEM };

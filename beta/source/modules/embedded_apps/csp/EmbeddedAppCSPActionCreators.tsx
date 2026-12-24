@@ -1,12 +1,12 @@
-// Module ID: 7836
-// Function ID: 7837
+// Module ID: 8007
+// Function ID: 8008
 // Name: EmbeddedAppCSPActionCreators
-// Dependencies: [5, 1287, 7837, 572, 1244, 2]
+// Dependencies: [5, 1289, 8008, 572, 1245, 2]
 // Exports: fetchEmbeddedAppCSP, isEmbeddedAppCSPReadInFlight
 
-// Module 7836 (EmbeddedAppCSPActionCreators)
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import withTraceGrant from "withTraceGrant" /* 7837 */;
+// Module 8007 (EmbeddedAppCSPActionCreators)
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import withTraceGrant from "withTraceGrant" /* 8008 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -31,7 +31,7 @@ let obj = function _readPolicy() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -51,7 +51,7 @@ let obj = function _readPolicy() {
               c4 = 2;
               const HTTP = HTTPUtils.HTTP;
               const get = HTTP.get;
-              const obj5 = { url: obj9.withTraceGrant(getEmbeddedAppCSPURL(routerOrigin)), rejectWithError: true };
+              const obj5 = { url: obj9.withTraceGrant(getEmbeddedAppCSPURL(routerOrigin)), rejectWithError: true, timeout: 5000 };
               c5 = 3;
               c6 = 1;
               obj9 = withTraceGrant;
@@ -84,7 +84,7 @@ let obj = function _readPolicy() {
             c4 = 0;
             closure_130_4.delete(routerOrigin);
             c6 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp38) {
           closure_3 = tmp38;
@@ -105,9 +105,10 @@ let obj = function _readPolicy() {
 const map = new Map();
 let result = size.fileFinishedImporting("modules/embedded_apps/csp/EmbeddedAppCSPActionCreators.tsx");
 
+export const EMBEDDED_APP_CSP_READ_TIMEOUT_MS = 5000;
 export { getEmbeddedAppCSPURL };
-export function isEmbeddedAppCSPReadInFlight(arg0) {
-  return map.has(arg0);
+export function isEmbeddedAppCSPReadInFlight(applicationRouterOrigin) {
+  return map.has(applicationRouterOrigin);
 }
 export function fetchEmbeddedAppCSP(arg0) {
   function readPolicy() {

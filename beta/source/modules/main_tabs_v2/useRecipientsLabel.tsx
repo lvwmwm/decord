@@ -1,14 +1,14 @@
-// Module ID: 10680
-// Function ID: 10681
+// Module ID: 10873
+// Function ID: 10874
 // Name: useRecipientsLabel
-// Dependencies: [19, 1389, 1113, 504, 1257, 5299, 2]
+// Dependencies: [19, 1392, 1114, 504, 1258, 5596, 2]
 // Exports: useRecipientsLabel
 
-// Module 10680 (useRecipientsLabel)
-import intl5 from "intl" /* 1113 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
+// Module 10873 (useRecipientsLabel)
+import intl5 from "intl" /* 1114 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

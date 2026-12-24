@@ -1,8 +1,8 @@
-// Module ID: 12742
-// Function ID: 12743
+// Module ID: 13205
+// Function ID: 13206
 // Dependencies: [2]
 
-// Module 12742
+// Module 13205
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_face_14_possessed_textureAtlas.webp.js");

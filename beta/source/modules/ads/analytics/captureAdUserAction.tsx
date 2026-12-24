@@ -1,25 +1,25 @@
-// Module ID: 9740
-// Function ID: 9741
+// Module ID: 9931
+// Function ID: 9932
 // Name: captureAdUserAction
-// Dependencies: [5, 9702, 1071, 6113, 9741, 9746, 9752, 9840, 1258, 1271, 1381, 9758, 9841, 9753, 9710, 9842, 2]
+// Dependencies: [5, 9893, 1071, 6276, 9932, 9937, 9943, 10031, 1259, 1273, 1383, 9949, 10032, 9944, 9901, 10033, 2]
 // Exports: captureAdUserAction
 
-// Module 9740 (captureAdUserAction)
+// Module 9931 (captureAdUserAction)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AdCreativeType from "AdCreativeType" /* 6113 */;
-import getQuestLogger from "getQuestLogger" /* 9710 */;
-import AnalyticsActions from "AnalyticsActions" /* 9741 */;
-import QuestDataUtils from "QuestDataUtils" /* 9746 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
-import AdDataUtils from "AdDataUtils" /* 9753 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9758 */;
-import QuestHomeSearchSession from "QuestHomeSearchSession" /* 9840 */;
-import BrandSafetyContext from "BrandSafetyContext" /* 9841 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9842 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import AdCreativeType from "AdCreativeType" /* 6276 */;
+import getQuestLogger from "getQuestLogger" /* 9901 */;
+import AnalyticsActions from "AnalyticsActions" /* 9932 */;
+import QuestDataUtils from "QuestDataUtils" /* 9937 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9943 */;
+import AdDataUtils from "AdDataUtils" /* 9944 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9949 */;
+import QuestHomeSearchSession from "QuestHomeSearchSession" /* 10031 */;
+import BrandSafetyContext from "BrandSafetyContext" /* 10032 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10033 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import QuestStore from "QuestStore" /* 9702 */;
+import QuestStore from "QuestStore" /* 9893 */;
 import size from "module_2" /* 2 */;
 
 let c2, c5, c7, c8, click_id;
@@ -55,7 +55,7 @@ let obj = function _emitClickEventWithCreative() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -151,7 +151,7 @@ let obj = function _emitClickEventWithCreative() {
             trackQuestEvent(obj13);
           }
           c8 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp54) {
         c8 = 3;
@@ -181,7 +181,7 @@ obj = function _handleClickInternalAction() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -231,7 +231,7 @@ obj = function _handleClickInternalAction() {
             return { value, done: true };
           }
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp8) {
           c3 = 3;
           throw tmp8;
@@ -254,7 +254,7 @@ obj = function _handleClickExternalAdvertiserCtaAction() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -282,7 +282,7 @@ obj = function _handleClickExternalAdvertiserCtaAction() {
           return obj;
         } else {
           c1 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp6) {
         c1 = 3;
@@ -386,7 +386,7 @@ obj = function _handleViewInternalSurfaceImpressionAction() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -454,7 +454,7 @@ obj = function _handleViewInternalSurfaceImpressionAction() {
           track(QUEST_CONTENT_VIEWED, obj8);
         }
         c5 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp30) {
         c5 = 3;
         throw tmp30;

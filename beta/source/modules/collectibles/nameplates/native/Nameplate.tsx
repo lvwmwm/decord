@@ -1,16 +1,16 @@
-// Module ID: 8848
-// Function ID: 8849
+// Module ID: 9034
+// Function ID: 9035
 // Name: Nameplate
-// Dependencies: [19, 5245, 21, 5244, 504, 6050, 1659, 5788, 2115, 8849, 5789, 5958, 2]
+// Dependencies: [19, 5397, 21, 5396, 504, 6212, 1662, 5949, 2118, 9035, 5950, 6119, 2]
 // Exports: default
 
-// Module 8848 (Nameplate)
-import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5788 */;
+// Module 9034 (Nameplate)
+import _mod1662 from "module_1662" /* 1662 */;
+import timing_timing from "timing/timing" /* 5949 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -68,9 +68,9 @@ function NameplateInner(isFocused) {
   const tmp4 = closure_7(flag3, isPressed, flag, flag2, flag5);
   const tmp5 = sharedValue;
   let num = 1;
-  const tmp6 = sharedValue(6050)();
-  const useSharedValue = flag6(1659).useSharedValue;
-  flag6(1659);
+  const tmp6 = sharedValue(6212)();
+  const useSharedValue = flag6(1662).useSharedValue;
+  flag6(1662);
   if (flag6) {
     num = 0;
   }
@@ -81,17 +81,17 @@ function NameplateInner(isFocused) {
     const tmp = flag6;
     if (tmp) {
       set = sharedValue.set;
-      const obj = { duration: 100, easing: Easing.in(_mod1659.Easing.ease) };
+      const obj = { duration: 100, easing: Easing.in(_mod1662.Easing.ease) };
       const withTiming = timing_timing.withTiming;
       timing_timing;
-      Easing = _mod1659.Easing;
+      Easing = _mod1662.Easing;
       const result = set(withTiming(1, obj));
     }
   }, items1);
   const items2 = [closure_8, sharedValue];
   let c0;
   [tmp10, tmp11] = items2;
-  const tmpResult = tmp(1659);
+  const tmpResult = tmp(1662);
   class NameplateTsx1 {
     constructor() {
       const obj = { opacity: _undefined.get() };
@@ -103,9 +103,9 @@ function NameplateInner(isFocused) {
   NameplateTsx1.__workletHash = 2118555458479;
   NameplateTsx1.__initData = tmp10;
   const animatedStyle = tmpResult.useAnimatedStyle(NameplateTsx1);
-  const tmpResult3 = tmp(2115);
+  const tmpResult3 = tmp(2118);
   const backgroundGradientColors = tmpResult3.getBackgroundGradientColors(nameplate.palette, tmp6);
-  const tmpResult4 = tmp(8849);
+  const tmpResult4 = tmp(9035);
   const nameplateAssets = tmpResult4.getNameplateAssets(nameplate);
   let str = nameplateAssets.staticImageUrl;
   let tmp15 = true === flag7;
@@ -125,13 +125,13 @@ function NameplateInner(isFocused) {
   const obj2 = { style: items4, children: items6 };
   items4 = [tmp4.container, style, animatedStyle];
   let tmp18Result = null;
-  const View = tmp5(1659).View;
+  const View = tmp5(1662).View;
   const tmp16 = closure_6;
   if (null != backgroundGradientColors) {
     let num2 = 0;
     const obj3 = { style: tmp4.gradient, start: point, end: { x: 1, y: 0 }, colors: items5 };
     const tmp18 = closure_5;
-    const tmp5Result = tmp5(5789);
+    const tmp5Result = tmp5(5950);
     if (flag4) {
       num2 = -2;
     }
@@ -142,7 +142,7 @@ function NameplateInner(isFocused) {
   }
   items6 = [tmp18Result, ];
   const obj4 = { source: { uri: str }, style: tmp4.img, accessibilityRole: "image", enableAnimation: tmp15 };
-  items6[1] = closure_5(tmp5(5958), obj4);
+  items6[1] = closure_5(tmp5(6119), obj4);
   return tmp16(View, obj2);
 }
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);

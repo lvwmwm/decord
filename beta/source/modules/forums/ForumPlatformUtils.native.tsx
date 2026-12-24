@@ -1,10 +1,10 @@
-// Module ID: 8013
-// Function ID: 8014
+// Module ID: 8185
+// Function ID: 8186
 // Name: ForumPlatformUtils
-// Dependencies: [1113, 2]
+// Dependencies: [1114, 2]
 
-// Module 8013 (ForumPlatformUtils)
-import intl2 from "intl" /* 1113 */;
+// Module 8185 (ForumPlatformUtils)
+import intl2 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const obj = {

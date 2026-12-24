@@ -1,12 +1,12 @@
-// Module ID: 18830
-// Function ID: 18831
+// Module ID: 19234
+// Function ID: 19235
 // Name: useRingingOpacity
-// Dependencies: [19, 1659, 5788, 2]
+// Dependencies: [19, 1662, 5949, 2]
 // Exports: default
 
-// Module 18830 (useRingingOpacity)
-import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5788 */;
+// Module 19234 (useRingingOpacity)
+import _mod1662 from "module_1662" /* 1662 */;
+import timing_timing from "timing/timing" /* 5949 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -14,8 +14,8 @@ const require = globalThis.__r;
 let _require, set, set2;
 
 let Easing;
-let obj = { duration: 1000, easing: Easing.inOut(_mod1659.Easing.ease) };
-Easing = _mod1659.Easing;
+let obj = { duration: 1000, easing: Easing.inOut(_mod1662.Easing.ease) };
+Easing = _mod1662.Easing;
 let result = size.fileFinishedImporting("modules/calls/native/useRingingOpacity.tsx");
 
 export default function useRingingOpacity(arg0) {
@@ -37,7 +37,7 @@ export default function useRingingOpacity(arg0) {
   if (num3 === undefined) {
     num3 = 1000;
   }
-  let obj2 = require("module_1659");
+  let obj2 = require("module_1662");
   const sharedValue = obj2.useSharedValue(num);
   const items = [sharedValue, arg0, num, num2, num3];
   const effect = num2.useEffect(() => {
@@ -48,15 +48,15 @@ export default function useRingingOpacity(arg0) {
       const withTimingResult = obj2.withTiming(num2, obj);
       const obj3 = timing_timing;
       const withTimingResult1 = obj3.withTiming(num, obj);
-      const withRepeat = _mod1659.withRepeat;
-      _mod1659;
-      const obj4 = _mod1659;
+      const withRepeat = _mod1662.withRepeat;
+      _mod1662;
+      const obj4 = _mod1662;
       set = sharedValue.set;
       const withRepeatResult = withRepeat(obj4.withSequence(withTimingResult, withTimingResult1), -1);
-      const obj5 = _mod1659;
+      const obj5 = _mod1662;
       const result1 = set(obj5.withDelay(num3, withRepeatResult));
     } else {
-      obj = _mod1659;
+      obj = _mod1662;
       obj.cancelAnimation(sharedValue);
       const tmp4 = sharedValue;
       if (0.1 !== 0.1) {

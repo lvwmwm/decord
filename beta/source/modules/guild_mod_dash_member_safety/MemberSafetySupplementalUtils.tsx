@@ -1,22 +1,22 @@
-// Module ID: 9785
-// Function ID: 9786
+// Module ID: 9977
+// Function ID: 9978
 // Name: MemberSafetySupplementalUtils
-// Dependencies: [5, 1071, 1113, 7478, 9786, 6050, 5251, 1287, 2]
+// Dependencies: [5, 1071, 1114, 7641, 9978, 6212, 5403, 1289, 2]
 // Exports: fetchMemberSupplemental, getIntegrationLabel, getJoinSourceTypeLabel, registerFetchedSupplementals, useGetIntegrationIconString
 
-// Module 9785 (MemberSafetySupplementalUtils)
+// Module 9977 (MemberSafetySupplementalUtils)
 import Constants from "Constants" /* 1071 */;
-import intl11 from "intl" /* 1113 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import PlatformsDefault from "Platforms" /* 7478 */;
-import ConnectionsHooks from "ConnectionsHooks" /* 9786 */;
+import intl11 from "intl" /* 1114 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import PlatformsDefault from "Platforms" /* 7641 */;
+import ConnectionsHooks from "ConnectionsHooks" /* 9978 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let c6, c7;
 
 let tmp3;
-const shared = tmp3(5251);
+const shared = tmp3(5403);
 function createFetchKeys(arg0, arr) {
   let closure_0 = arg0;
   return arr.map((item) => closure_0 + item);
@@ -54,7 +54,7 @@ let obj = function _fetchMemberSupplemental() {
         obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;

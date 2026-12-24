@@ -1,24 +1,24 @@
-// Module ID: 17082
-// Function ID: 17083
+// Module ID: 17507
+// Function ID: 17508
 // Name: OrbWalletActionSheet
-// Dependencies: [19, 17, 1389, 15730, 17080, 1071, 21, 5244, 575, 17083, 7667, 17084, 504, 7694, 1113, 2421, 5762, 15732, 17081, 17085, 1258, 15731, 9556, 17088, 5671, 5304, 17099, 7653, 2]
+// Dependencies: [19, 17, 1392, 16166, 17505, 1071, 21, 5396, 575, 17508, 7832, 17509, 504, 7859, 1114, 2503, 5923, 16168, 17506, 17510, 1259, 16167, 9747, 17513, 5832, 5429, 17523, 7816, 2]
 
-// Module 17082 (OrbWalletActionSheet)
+// Module 17507 (OrbWalletActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1113 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import _modDef2421 from "module_2421" /* 2421 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import OrbChallengesStore2 from "OrbChallengesStore" /* 15730 */;
-import OrbChallengeActionCreators from "OrbChallengeActionCreators" /* 15732 */;
-import OrbWalletConstants from "OrbWalletConstants" /* 17080 */;
+import intl4 from "intl" /* 1114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import _modDef2503 from "module_2503" /* 2503 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import OrbChallengesStore2 from "OrbChallengesStore" /* 16166 */;
+import OrbChallengeActionCreators from "OrbChallengeActionCreators" /* 16168 */;
+import OrbWalletConstants from "OrbWalletConstants" /* 17505 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -67,7 +67,7 @@ function StatefulOrbChallengesCard(reopenWallet) {
       let stringResult;
       if (orbChallengesDisplayError.errorType === orbChallengesDisplayError.CLAIM_CHALLENGE) {
         const intl3 = intl4.intl;
-        stringResult = intl3.string(_modDef2421.FYb5rH);
+        stringResult = intl3.string(_modDef2503.FYb5rH);
       } else {
         const intl2 = intl4.intl;
         const obj2 = {
@@ -85,7 +85,7 @@ function StatefulOrbChallengesCard(reopenWallet) {
                 return closure_2_10(reopenWallet(orbWalletAnalyticsPage[16]).Text, obj);
               }
         };
-        stringResult = intl2.format(_modDef2421.ggLzeg, obj2);
+        stringResult = intl2.format(_modDef2503.ggLzeg, obj2);
       }
       tmp2 = { type: "warning", message: stringResult, role: "status" };
       const obj3 = { type: "warning", message: stringResult, role: "status" };
@@ -137,7 +137,7 @@ function StatefulOrbChallengesCard(reopenWallet) {
       return tmp4;
     });
   }, items4);
-  const obj6 = { title: intl.string(require("module_2421").H6Ny8N), isLoading: !hasFetchedChallenges, inlineNoticeProps: memo, challenges: memo1, onClaim: callback };
+  const obj6 = { title: intl.string(require("module_2503").H6Ny8N), isLoading: !hasFetchedChallenges, inlineNoticeProps: memo, challenges: memo1, onClaim: callback };
   const OrbChallengesCard = reopenWallet(orbWalletAnalyticsPage[19]).OrbChallengesCard;
   intl = reopenWallet(orbWalletAnalyticsPage[14]).intl;
   return closure_10(OrbChallengesCard, obj6);

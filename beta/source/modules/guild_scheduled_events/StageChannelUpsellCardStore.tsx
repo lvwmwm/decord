@@ -1,22 +1,22 @@
-// Module ID: 9198
-// Function ID: 9199
+// Module ID: 9389
+// Function ID: 9390
 // Name: StageChannelUpsellCardStore
-// Dependencies: [5099, 1260, 510, 1265, 5159, 2]
+// Dependencies: [5253, 1261, 510, 1266, 5312, 2]
 // Exports: useStageChannelUpsellCardStore
 
-// Module 9198 (StageChannelUpsellCardStore)
+// Module 9389 (StageChannelUpsellCardStore)
 import Storage2 from "Storage" /* 510 */;
-import react_native from "react-native" /* 1265 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
-import _slicedToArray from "_slicedToArray" /* 5159 */;
-import module_1260 from "module_1260" /* 1260 */;
+import react_native from "react-native" /* 1266 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5253 */;
+import _slicedToArray from "_slicedToArray" /* 5312 */;
+import module_1261 from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
 let closure_2 = GuildScheduledEventsConstants.GUILD_EVENT_STAGE_UPSELL_CARD_KEY;
-let closure_3 = module_1260.createWithEqualityFn((arg0) => {
+let closure_3 = module_1261.createWithEqualityFn((arg0) => {
   let Storage;
   let closure_0;
   _require = arg0;

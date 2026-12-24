@@ -1,27 +1,27 @@
-// Module ID: 18946
-// Function ID: 18947
+// Module ID: 19351
+// Function ID: 19352
 // Name: ICYMIContentSettingControl
-// Dependencies: [32, 19, 17, 6100, 8986, 21, 5244, 575, 8997, 1113, 1188, 18947, 18948, 18949, 9286, 9287, 504, 18950, 5762, 7712, 5858, 2]
+// Dependencies: [32, 19, 17, 6263, 9173, 21, 5396, 575, 9184, 1114, 1189, 19352, 19353, 19354, 9477, 9478, 504, 19355, 5923, 7877, 6020, 2]
 // Exports: ChannelScoreSettings, GuildScoreSettings
 
-// Module 18946 (ICYMIContentSettingControl)
+// Module 19351 (ICYMIContentSettingControl)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import ICYMIUtils from "ICYMIUtils" /* 8997 */;
-import SegmentedControlState from "SegmentedControlState" /* 9286 */;
-import SegmentedControl from "SegmentedControl" /* 9287 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18947 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 18948 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 18949 */;
-import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 18950 */;
+import intl5 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import ICYMIUtils from "ICYMIUtils" /* 9184 */;
+import SegmentedControlState from "SegmentedControlState" /* 9477 */;
+import SegmentedControl from "SegmentedControl" /* 9478 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19352 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 19353 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 19354 */;
+import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 19355 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
-import ICYMIStore from "ICYMIStore" /* 8986 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
+import ICYMIStore from "ICYMIStore" /* 9173 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -71,9 +71,9 @@ function ContentSettingsControl(initialValue) {
   items[1] = iconSelected;
   const items1 = [obj, , ];
   const obj3 = { label: intl2.string(intl5.t.SnrG00), id: "0", icon: closure_8(Icon2, obj4), page: null };
-  intl2 = tmp4(1113).intl;
+  intl2 = tmp4(1114).intl;
   obj4 = { source: AssetRegistryDefault2, style: items2 };
-  Icon2 = tmp4(1188).Icon;
+  Icon2 = tmp4(1189).Icon;
   items2 = [tmp.icon, ];
   let iconSelected1 = null;
   if (tmp3 === ICYMIUtils.ICYMICustomScore.DEFAULT) {
@@ -82,9 +82,9 @@ function ContentSettingsControl(initialValue) {
   items2[1] = iconSelected1;
   items1[1] = obj3;
   const obj5 = { label: intl3.string(intl5.t.Rxe3jF), id: "1", icon: closure_8(Icon3, obj6), page: null };
-  intl3 = tmp4(1113).intl;
+  intl3 = tmp4(1114).intl;
   obj6 = { source: AssetRegistryDefault3, style: items3 };
-  Icon3 = tmp4(1188).Icon;
+  Icon3 = tmp4(1189).Icon;
   items3 = [tmp.icon, ];
   let iconSelected2 = null;
   if (tmp3 === ICYMIUtils.ICYMICustomScore.MORE) {
@@ -97,9 +97,9 @@ function ContentSettingsControl(initialValue) {
     onSetActiveIndex(arg0) {
       let MORE = ICYMIUtils.ICYMICustomScore.DEFAULT;
       if (0 === arg0) {
-        MORE = tmp(8997).ICYMICustomScore.LESS;
+        MORE = tmp(9184).ICYMICustomScore.LESS;
       } else if (2 === arg0) {
-        MORE = tmp(8997).ICYMICustomScore.MORE;
+        MORE = tmp(9184).ICYMICustomScore.MORE;
       }
       _undefined(MORE);
       require(MORE);
@@ -107,7 +107,7 @@ function ContentSettingsControl(initialValue) {
     items: items1,
     defaultIndex: num
   };
-  const useSegmentedControlState = tmp4(9286).useSegmentedControlState;
+  const useSegmentedControlState = tmp4(9477).useSegmentedControlState;
   num = 0;
   SegmentedControlState;
   if (ICYMIUtils.ICYMICustomScore.LESS !== tmp3) {
@@ -158,10 +158,10 @@ export function GuildScoreSettings(guild) {
   let obj = id(504);
   const items = [ICYMIStore];
   const stateFromStores = obj.useStateFromStores(items, () => ICYMIStore.getCustomGuildScore(id));
-  let obj2 = id(8997);
+  let obj2 = id(9184);
   const numberToCustomScoreResult = obj2.numberToCustomScore(stateFromStores);
   let c1 = numberToCustomScoreResult;
-  const tmp5 = numberToCustomScoreResult === id(8997).ICYMICustomScore.MUTED;
+  const tmp5 = numberToCustomScoreResult === id(9184).ICYMICustomScore.MUTED;
   const items1 = [id];
   const items2 = [numberToCustomScoreResult, id];
   const callback = react.useCallback((arg0) => {
@@ -191,13 +191,13 @@ export function GuildScoreSettings(guild) {
     }
   }, items2);
   const tmp8 = closure_10();
-  const obj3 = { variant: "body-sm/semibold", color: "text-default", children: intl.string(id(1113).t.Clq6km) };
-  const Text = id(5762).Text;
-  intl = id(1113).intl;
+  const obj3 = { variant: "body-sm/semibold", color: "text-default", children: intl.string(id(1114).t.Clq6km) };
+  const Text = id(5923).Text;
+  intl = id(1114).intl;
   const items3 = [closure_8(Text, obj3), , , , ];
-  const obj4 = { variant: "body-xs/normal", color: "text-default", children: intl2.format(id(1113).t["0DhU2P"], obj5) };
-  const Text2 = id(5762).Text;
-  intl2 = id(1113).intl;
+  const obj4 = { variant: "body-xs/normal", color: "text-default", children: intl2.format(id(1114).t["0DhU2P"], obj5) };
+  const Text2 = id(5923).Text;
+  intl2 = id(1114).intl;
   obj5 = { guildName: guild.name };
   items3[1] = closure_8(Text2, obj4);
   let tmp11Result = null;
@@ -210,13 +210,13 @@ export function GuildScoreSettings(guild) {
   items3[2] = tmp11Result;
   const obj8 = { children: items3 };
   const obj9 = { style: tmp5 && tmp8.muted, children: closure_8(TableSwitchRow, obj10) };
-  obj10 = { value: !tmp5, onValueChange: callback, label: intl3.string(tmp(1113).t.oujX73), start: true, end: true };
-  TableSwitchRow = tmp(7712).TableSwitchRow;
-  intl3 = tmp(1113).intl;
+  obj10 = { value: !tmp5, onValueChange: callback, label: intl3.string(tmp(1114).t.oujX73), start: true, end: true };
+  TableSwitchRow = tmp(7877).TableSwitchRow;
+  intl3 = tmp(1114).intl;
   items3[3] = closure_8(View, obj9);
-  const obj11 = { variant: "body-xs/normal", color: "text-muted", style: tmp8.warningText, children: intl4.string(tmp(1113).t.vRVs07) };
-  const Text3 = tmp(5762).Text;
-  intl4 = tmp(1113).intl;
+  const obj11 = { variant: "body-xs/normal", color: "text-muted", style: tmp8.warningText, children: intl4.string(tmp(1114).t.vRVs07) };
+  const Text3 = tmp(5923).Text;
+  intl4 = tmp(1114).intl;
   items3[4] = closure_8(Text3, obj11);
   return tmp9(View, obj8);
 }

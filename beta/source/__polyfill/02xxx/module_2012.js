@@ -1,56 +1,20 @@
 // Module ID: 2012
 // Function ID: 2013
-// Dependencies: [19, 21, 2005, 2006, 2011, 1978, 2004]
+// Dependencies: [19, 17, 21, 2007]
 // Exports: default
 
 // Module 2012
-import react2 from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import KeyboardController2 from "KeyboardController" /* 1978 */;
-import _modDef2005 from "module_2005" /* 2005 */;
-import _modDef2006 from "module_2006" /* 2006 */;
+import TEST_ID_KEYBOARD_TOOLBAR from "TEST_ID_KEYBOARD_TOOLBAR" /* 2007 */;
+import react from "react" /* 19 */;
+import react_native from "react-native" /* 17 */;
 
-const useCallback = react2.useCallback;
+let StyleSheet;
+let c2;
+({ StyleSheet, View: c2 } = react_native);
 const jsx = Fragment.jsx;
+const styles = StyleSheet.create({ flex: { flex: 1 } });
 
-export default function _default(icon) {
-  let button;
-  let children;
-  let disabled;
-  let onPress;
-  let rippleRadius;
-  let style;
-  ({ children, onPress } = icon);
-  ({ disabled, button } = icon);
-  ({ rippleRadius, style } = icon);
-  if (button === undefined) {
-    const tmp = importDefault;
-    button = _modDef2005;
-  }
-  icon = icon.icon;
-  if (icon === undefined) {
-    icon = _modDef2006;
-  }
-  const obj = onPress(2011);
-  const toolbarContext = obj.useToolbarContext();
-  const theme = toolbarContext.theme;
-  const tmp5 = onPress;
-  if (disabled == null) {
-    disabled = toolbarContext.isNextDisabled;
-  }
-  const items = [onPress];
-  const tmp8 = useCallback((isDefaultPrevented) => {
-    if (onPress != null) {
-      tmp(isDefaultPrevented);
-    }
-    if (!isDefaultPrevented.isDefaultPrevented()) {
-      const KeyboardController = KeyboardController2.KeyboardController;
-      KeyboardController.setFocusTo("next");
-    }
-  }, items);
-  if (children == null) {
-    const obj3 = { disabled, theme, type: "next" };
-    children = tmp9(icon, obj3);
-  }
-  return <button accessibilityHint="Moves focus to the next field" accessibilityLabel="Next" disabled={disabled} rippleRadius={rippleRadius} style={style} testID={tmp5(2004).TEST_ID_KEYBOARD_TOOLBAR_NEXT} theme={theme} onPress={tmp8}>{children}</button>;
+export default function _default(children) {
+  return <React2 style={styles.flex} testID={TEST_ID_KEYBOARD_TOOLBAR.TEST_ID_KEYBOARD_TOOLBAR_CONTENT}>{arg0.children}</React2>;
 };

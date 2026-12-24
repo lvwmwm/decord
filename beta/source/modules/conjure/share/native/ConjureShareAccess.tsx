@@ -1,100 +1,112 @@
-// Module ID: 13927
-// Function ID: 13928
+// Module ID: 12856
+// Function ID: 12857
 // Name: ConjureShareAccess
-// Dependencies: [19, 17, 21, 5244, 575, 5671, 13928, 2125, 13928, 6948, 13929, 6857, 1113, 4381, 5761, 5762, 5776, 13932, 7701, 5952, 6869, 5967, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 12857, 5832, 11133, 2128, 11133, 1114, 4497, 7111, 7020, 12862, 5922, 5923, 5937, 7866, 6113, 9204, 7032, 6128, 12866, 2]
 // Exports: default
 
-// Module 13927 (ConjureShareAccess)
+// Module 12856 (ConjureShareAccess)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import ClipboardUtils from "ClipboardUtils" /* 7701 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 13928 */;
-import buildConjureProjectLinkDefault from "buildConjureProjectLink" /* 13932 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ToastUtils from "ToastUtils" /* 6113 */;
+import ClipboardUtils from "ClipboardUtils" /* 7866 */;
+import showShareActionSheet from "showShareActionSheet" /* 9204 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 11133 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
-
-const require = globalThis.__r;
-let _require;
 
 let hasOwnProperty;
 let metroRequire;
 let obj2;
 let obj3;
-let obj4;
-function ShareLinkRow(project) {
+function PublicLinkRows(link) {
   let TableRowIcon;
-  let closure_0;
+  let TableRowIcon2;
   let intl;
-  let obj2;
-  project = project.project;
-  const disabled = project.disabled;
-  const tmp = buildConjureProjectLinkDefault(project.application_id, project.name);
-  _require = tmp;
-  const items = [tmp];
+  let intl2;
+  let intl3;
+  let items2;
+  let obj3;
+  let obj5;
+  link = link.link;
+  const disabled = link.disabled;
+  const items = [link];
+  const items1 = [link];
   const callback = react.useCallback(() => {
     const obj = ClipboardUtils;
-    obj.copy(closure_0);
+    obj.copy(link);
     const obj2 = ToastUtils;
     obj2.presentLinkCopied();
   }, items);
-  let obj = { icon: closure_5(TableRowIcon, obj2), label: intl.string(require("intl").t.WqhZss), subLabel: tmp, subLabelLineClamp: 1, disabled, onPress: callback };
-  const TableRow = require("TableRow").TableRow;
-  obj2 = { IconComponent: require("LinkIcon").LinkIcon };
-  TableRowIcon = require("TableRowIcon").TableRowIcon;
-  intl = require("intl").intl;
-  return closure_5(TableRow, obj);
+  const callback1 = react.useCallback(() => {
+    const obj = showShareActionSheet;
+    const obj2 = { url: link };
+    obj.showShareActionSheet(obj2, "ConjureShareAccess");
+  }, items1);
+  let obj = { description: intl.string(_modDef4497.KLSEDd), hasIcons: true, children: items2 };
+  const TableRowGroup = link(7111).TableRowGroup;
+  intl = link(1114).intl;
+  let obj2 = { icon: closure_5(TableRowIcon, obj3), label: intl2.string(link(1114).t.WqhZss), subLabel: link, subLabelLineClamp: 1, disabled, onPress: callback };
+  const TableRow = link(7020).TableRow;
+  obj3 = { IconComponent: link(6128).LinkIcon };
+  TableRowIcon = link(7032).TableRowIcon;
+  intl2 = link(1114).intl;
+  items2 = [closure_5(TableRow, obj2), ];
+  const obj4 = { icon: closure_5(TableRowIcon2, obj5), label: intl3.string(link(1114).t.RDE0Sc), disabled, onPress: callback1 };
+  const TableRow2 = link(7020).TableRow;
+  obj5 = { IconComponent: link(12866).ShareIcon };
+  TableRowIcon2 = link(7032).TableRowIcon;
+  intl3 = link(1114).intl;
+  items2[1] = closure_5(TableRow2, obj4);
+  return closure_6(TableRowGroup, obj);
 }
 let react = react_mod;
 const View = react_native.View;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { body: obj2, notice: obj3, noticeText: { flex: 1 }, sharingMode: obj4 };
+let obj = { body: obj2, notice: obj3, noticeText: { flex: 1 } };
 obj2 = { gap: nativeDefault.space.PX_16 };
 createStyles = createStyles.createStyles;
 obj3 = { paddingHorizontal: nativeDefault.space.PX_16 };
-obj4 = { marginBottom: nativeDefault.space.PX_16 };
 let closure_7 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/conjure/share/native/ConjureShareAccess.tsx");
 
-export default function ConjureShareAccess(arg0) {
-  let TableRowGroup2;
+export default function ConjureShareAccess(sharing) {
+  let Stack;
   let Text;
   let Text2;
-  let canChange;
   let changeMode;
   let changing;
   let closure_3;
-  let intl;
+  let intl2;
   let intl3;
   let intl4;
   let intl5;
   let isOwner;
   let items2;
   let items3;
+  let loadFailed;
   let mode;
-  let obj12;
-  let obj27;
-  let obj3;
-  let obj9;
-  let project;
-  let sharing;
+  let obj10;
+  let obj13;
+  let obj8;
   let stringResult;
-  let tmp16Result;
-  let tmp22;
-  ({ project, sharing } = arg0);
+  let tmp18Result;
+  sharing = sharing.sharing;
   mode = undefined;
   changeMode = undefined;
   react = undefined;
+  const project = sharing.project;
   const tmp = closure_7();
   ({ isOwner, mode } = sharing);
   const options = sharing.options;
-  ({ changing, changeMode } = sharing);
-  const loadFailed = sharing.loadFailed;
+  ({ changing, loadFailed, changeMode } = sharing);
+  let tmp2 = options;
+  const tmp4 = options(changeMode[5])(project, sharing);
   const found = options.find((value) => value.value === mode);
   react = react.useRef(changeMode);
   const items = [changeMode];
@@ -102,8 +114,8 @@ export default function ConjureShareAccess(arg0) {
     closure_3.current = changeMode;
   }, items);
   const items1 = [options, mode];
-  let obj = { style: tmp.body, children: items2 };
-  let tmp7 = null;
+  const canChange = sharing.canChange;
+  let tmp8 = !canChange;
   const callback = react.useCallback(() => {
     let ref;
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
@@ -115,74 +127,85 @@ export default function ConjureShareAccess(arg0) {
         return ref.current(AUTO_DISMISS);
       }
     };
-    const tmp2 = asyncRequire(13928, dependencyMap.paths);
+    const tmp2 = asyncRequire(11133, dependencyMap.paths);
     openLazy(tmp2, ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, obj, "stack");
   }, items1);
-  if ("public" === mode) {
-    const obj2 = { hasIcons: true, children: closure_5(ShareLinkRow, obj3) };
-    obj3 = { project, disabled: changing };
-    const TableRowGroup = mode(changeMode[9]).TableRowGroup;
-    tmp7 = closure_5(TableRowGroup, obj2);
-  }
-  items2 = [tmp7, , , , ];
-  let tmp12 = null;
-  if ("link" === mode) {
-    const obj4 = { project, isOwner, disabled: changing };
-    tmp12 = closure_5(options(changeMode[10]), obj4);
-  }
-  items2[1] = tmp12;
-  const obj5 = { style: tmp.sharingMode, children: closure_5(TableRowGroup2, obj9) };
-  TableRowGroup2 = mode(changeMode[9]).TableRowGroup;
-  const obj7 = { label: intl.string(options(changeMode[13]).jDBYrs), subLabel: stringResult, trailing: tmp16Result, arrow: null, disabled: tmp22, onPress: callback };
-  const TableRow = mode(changeMode[11]).TableRow;
-  intl = mode(changeMode[12]).intl;
-  stringResult = undefined;
-  if (!isOwner) {
-    const intl2 = tmp17(tmp18[12]).intl;
-    stringResult = intl2.string(tmp19(tmp18[13]).WLBlI4);
-  }
-  tmp16Result = undefined;
-  if (null != found) {
-    const obj8 = { text: found.label };
-    tmp16Result = tmp16(tmp17(tmp18[11]).TableRow.TrailingText, obj8);
-  }
-  ({ canChange: obj6.arrow, canChange } = sharing);
-  tmp22 = !canChange;
   if (canChange) {
-    tmp22 = changing;
+    tmp8 = changing;
   }
-  obj9 = { hasIcons: false, children: closure_5(TableRow, obj7) };
-  items2[2] = closure_5(View, obj5);
-  let tmp5Result = null;
+  if (!tmp8) {
+    tmp8 = null == mode && !loadFailed;
+  }
+  if (isOwner) {
+    let tmp13;
+    if ("collaborators" === mode) {
+      let description;
+      if (found != null) {
+        description = found.description;
+      }
+      tmp13 = description;
+    }
+    stringResult = tmp13;
+  } else {
+    const intl = mode(tmp3[10]).intl;
+    stringResult = intl.string(tmp2(tmp3[11]).WLBlI4);
+  }
+  let obj = { style: tmp.body, children: items2 };
+  const TableRowGroup = mode(tmp3[12]).TableRowGroup;
+  const obj2 = { label: intl2.string(tmp2(changeMode[11]).SOmT0e), subLabel: stringResult, trailing: tmp18Result, arrow: !tmp8, disabled: tmp8, onPress: callback };
+  const TableRow = mode(tmp3[13]).TableRow;
+  intl2 = mode(tmp3[10]).intl;
+  tmp18Result = undefined;
+  if (null != found) {
+    const obj3 = { text: found.label };
+    tmp18Result = tmp18(tmp19(tmp3[13]).TableRow.TrailingText, obj3);
+  }
+  items2 = [, , , , ];
+  const obj4 = { hasIcons: false, children: closure_5(TableRow, obj2) };
+  items2[0] = closure_5(TableRowGroup, obj4);
+  let tmp18Result5 = null;
+  if ("public" === mode) {
+    const obj5 = { link: tmp4.link, disabled: changing };
+    tmp18Result5 = tmp18(PublicLinkRows, obj5);
+  }
+  items2[1] = tmp18Result5;
+  let tmp18Result6 = null;
+  if ("link" === mode) {
+    const obj6 = { shareLink: tmp4, isOwner, disabled: changing };
+    tmp18Result6 = tmp18(tmp2(tmp3[14]), obj6);
+  }
+  items2[2] = tmp18Result6;
+  let tmp18Result7 = null;
   if (loadFailed) {
-    tmp5Result = null;
+    tmp18Result7 = null;
     if (!changing) {
-      tmp5Result = null;
+      tmp18Result7 = null;
       if ("public" !== mode) {
-        const obj10 = { direction: "horizontal", spacing: options(changeMode[4]).space.PX_8, align: "center", style: tmp.notice, children: items3 };
-        const Stack = tmp17(tmp18[14]).Stack;
-        const obj11 = { style: tmp.noticeText, children: closure_5(Text2, obj12) };
-        obj12 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl4.string(options(changeMode[13])["0e9nOP"]) };
-        Text2 = tmp17(tmp18[15]).Text;
-        intl4 = tmp17(tmp18[12]).intl;
-        items3 = [closure_5(View, obj11), ];
-        const obj13 = { variant: "secondary", size: "sm", text: intl5.string(mode(changeMode[12]).t["5911Lb"]), onPress: sharing.reload };
-        const Button = tmp17(tmp18[16]).Button;
-        intl5 = tmp17(tmp18[12]).intl;
-        items3[1] = closure_5(Button, obj13);
-        tmp5Result = tmp5(Stack, obj10);
+        const obj7 = { accessibilityRole: "alert", style: tmp.notice, children: closure_6(Stack, obj8) };
+        obj8 = { direction: "horizontal", spacing: tmp2(changeMode[4]).space.PX_8, align: "center", children: items3 };
+        Stack = tmp19(tmp3[15]).Stack;
+        const obj9 = { style: tmp.noticeText, children: closure_5(Text2, obj10) };
+        obj10 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl4.string(tmp2(changeMode[11])["0e9nOP"]) };
+        Text2 = tmp19(tmp3[16]).Text;
+        intl4 = tmp19(tmp3[10]).intl;
+        items3 = [closure_5(View, obj9), ];
+        const obj11 = { variant: "secondary", size: "sm", text: intl5.string(mode(changeMode[10]).t["5911Lb"]), onPress: sharing.reload };
+        const Button = tmp19(tmp3[17]).Button;
+        intl5 = tmp19(tmp3[10]).intl;
+        items3[1] = closure_5(Button, obj11);
+        tmp18Result7 = tmp18(tmp17, obj7);
       }
     }
   }
-  items2[3] = tmp5Result;
-  let tmp16Result2 = null;
+  items2[3] = tmp18Result7;
+  let tmp18Result8 = null;
   if (sharing.saveFailed) {
-    const obj14 = { style: tmp.notice, children: closure_5(Text, obj27) };
-    obj27 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl3.string(options(changeMode[13]).wzqQPR) };
-    Text = tmp17(tmp18[15]).Text;
-    intl3 = tmp17(tmp18[12]).intl;
-    tmp16Result2 = tmp16(tmp6, obj14);
+    const obj12 = { accessibilityRole: "alert", style: tmp.notice, children: closure_5(Text, obj13) };
+    obj13 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl3.string(tmp2(changeMode[11]).wzqQPR) };
+    Text = tmp19(tmp3[16]).Text;
+    intl3 = tmp19(tmp3[10]).intl;
+    tmp18Result8 = tmp18(tmp17, obj12);
   }
-  items2[4] = tmp16Result2;
+  items2[4] = tmp18Result8;
   return closure_6(View, obj);
 };

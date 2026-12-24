@@ -1,12 +1,12 @@
-// Module ID: 14813
-// Function ID: 14814
+// Module ID: 15204
+// Function ID: 15205
 // Name: useMediaViewerClosePosition
-// Dependencies: [32, 19, 1071, 14814, 7345, 1659, 1712, 2]
+// Dependencies: [32, 19, 1071, 15205, 7508, 1662, 1715, 2]
 // Exports: default
 
-// Module 14813 (useMediaViewerClosePosition)
+// Module 15204 (useMediaViewerClosePosition)
 import Constants from "Constants" /* 1071 */;
-import getMediaViewerStateForScreenDefault from "getMediaViewerStateForScreen" /* 14814 */;
+import getMediaViewerStateForScreenDefault from "getMediaViewerStateForScreen" /* 15205 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -27,7 +27,7 @@ export default function useMediaViewerClosePosition(index) {
   let tmp8;
   let tmp9;
   index = index.index;
-  const sources = index.sources;
+  const getSource = index.getSource;
   let onClose = index.onClose;
   if (onClose === undefined) {
     onClose = closure_5;
@@ -35,12 +35,12 @@ export default function useMediaViewerClosePosition(index) {
   const windowHeight = index.windowHeight;
   const windowWidth = index.windowWidth;
   let tmp = windowHeight;
-  const tmp2 = sources(windowHeight[4])(onClose);
+  const tmp2 = getSource(windowHeight[4])(onClose);
   react = tmp2;
   let obj = react;
   let tmp3 = windowWidth(react.useState(() => {
     let obj;
-    const tmp3 = sources[index.get(index)];
+    const tmp3 = getSource(index.get());
     const tmp = windowWidth;
     if (null != tmp3) {
       obj = getMediaViewerStateForScreenDefault(tmp, tmp2, tmp3);
@@ -50,15 +50,16 @@ export default function useMediaViewerClosePosition(index) {
     return (windowHeight + obj.height) / 2;
   }), 2);
   closure_5 = tmp3[1];
-  const items = [tmp2, sources, windowHeight, windowWidth];
+  const items = [tmp2, getSource, windowHeight, windowWidth];
   const first = tmp3[0];
   const callback = react.useCallback((arg0) => {
     let obj;
-    if (null == sources[arg0]) {
+    const tmp = getSource(arg0);
+    if (null == tmp) {
       closure_4();
     }
     const tmp4 = closure_5;
-    if (null != sources[arg0]) {
+    if (null != tmp) {
       obj = getMediaViewerStateForScreenDefault(tmp5, tmp6, tmp);
     } else {
       obj = { height: windowHeight };

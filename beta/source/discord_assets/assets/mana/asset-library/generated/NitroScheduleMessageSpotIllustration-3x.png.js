@@ -1,8 +1,8 @@
-// Module ID: 10087
-// Function ID: 10088
+// Module ID: 10280
+// Function ID: 10281
 // Dependencies: [2]
 
-// Module 10087
+// Module 10280
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/NitroScheduleMessageSpotIllustration-3x.png.js");

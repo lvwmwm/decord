@@ -1,28 +1,28 @@
-// Module ID: 20474
-// Function ID: 20475
+// Module ID: 15714
+// Function ID: 15715
 // Name: PresetAvatarSelect
-// Dependencies: [19, 17, 21, 20475, 20476, 20477, 20478, 20479, 20480, 20481, 20482, 1149, 1113, 5244, 575, 5762, 6866, 5958, 2]
+// Dependencies: [19, 17, 21, 15715, 15716, 15717, 15718, 15719, 15720, 15721, 15722, 1150, 1114, 5396, 575, 5923, 7029, 6119, 2]
 // Exports: default, getDefaultAvatar
 
-// Module 20474 (PresetAvatarSelect)
+// Module 15714 (PresetAvatarSelect)
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import react_nativeDefault from "react-native" /* 1149 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import Pressables from "Pressables" /* 6866 */;
-import AssetRegistryDefault from "AssetRegistry" /* 20475 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 20476 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 20477 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 20478 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 20479 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 20480 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 20481 */;
-import AssetRegistryDefault8 from "AssetRegistry" /* 20482 */;
+import intl2 from "intl" /* 1114 */;
+import react_nativeDefault from "react-native" /* 1150 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import Pressables from "Pressables" /* 7029 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15715 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 15716 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 15717 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 15718 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 15719 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 15720 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 15721 */;
+import AssetRegistryDefault8 from "AssetRegistry" /* 15722 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3;
@@ -63,7 +63,7 @@ function DefaultAvatarButton(selected) {
   }
   items[1] = prop;
   const obj = { style: items, accessibilityRole: "button", accessibilityLabel, accessibilityState: { selected }, accessibilityHint: intl.string(intl2.t.vw2RsD), onPress: onSelect, children: hasOwnProperty(FastImageDefault, obj2) };
-  intl = tmp3(1113).intl;
+  intl = tmp3(1114).intl;
   obj2 = { style: tmp.defaultAvatarButton, source };
   return hasOwnProperty(PressableOpacity, obj);
 }

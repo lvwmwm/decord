@@ -1,29 +1,29 @@
-// Module ID: 20795
-// Function ID: 20796
+// Module ID: 21093
+// Function ID: 21094
 // Name: EnhancedRoleColorsSelectStyleModal
-// Dependencies: [17, 20775, 20777, 20774, 1082, 21, 5244, 575, 6050, 6734, 20796, 1113, 8416, 7653, 7652, 5671, 10060, 5153, 8473, 11643, 5762, 2913, 2]
+// Dependencies: [17, 21069, 21071, 21068, 1082, 21, 5396, 575, 6212, 6897, 21094, 1114, 8586, 7816, 7815, 5832, 10253, 5306, 8643, 12063, 5923, 2965, 2]
 // Exports: default
 
-// Module 20795 (EnhancedRoleColorsSelectStyleModal)
+// Module 21093 (EnhancedRoleColorsSelectStyleModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import intl6 from "intl" /* 1113 */;
-import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5153 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import useThemeDefault from "useTheme" /* 6050 */;
-import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6734 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7652 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
-import RowGeneratorDefault from "RowGenerator" /* 8416 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8473 */;
-import _modDef11643 from "module_11643" /* 11643 */;
-import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20774 */;
-import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 20775 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 20777 */;
-import useGuildSettingsRoleExampleMessage2 from "useGuildSettingsRoleExampleMessage" /* 20796 */;
+import intl6 from "intl" /* 1114 */;
+import EnhancedRoleColorUtils from "EnhancedRoleColorUtils" /* 5306 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import useThemeDefault from "useTheme" /* 6212 */;
+import useHasEnhancedRoleColors from "useHasEnhancedRoleColors" /* 6897 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7815 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
+import RowGeneratorDefault from "RowGenerator" /* 8586 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8643 */;
+import _modDef12063 from "module_12063" /* 12063 */;
+import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 21068 */;
+import GuildSettingsRolesStore from "GuildSettingsRolesStore" /* 21069 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 21071 */;
+import useGuildSettingsRoleExampleMessage2 from "useGuildSettingsRoleExampleMessage" /* 21094 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -35,8 +35,8 @@ let c9;
 let closure_4;
 let tmp;
 let tmp4;
-const _modDef2913 = tmp(2913);
-const Text_Text = tmp4(5762);
+const _modDef2965 = tmp(2965);
+const Text_Text = tmp4(5923);
 ({ Pressable: c3, View: closure_4 } = react_native);
 const RoleColorsStyle = GuildSettingsRolesStore.RoleColorsStyle;
 const HOLOGRAPHIC_ROLE_COLORS = EnhancedRoleColorConstants.HOLOGRAPHIC_ROLE_COLORS;
@@ -147,7 +147,7 @@ export default function EnhancedRoleColorsSelectStyleModal(arg0) {
           const obj2 = enhanced_role_colors_EnhancedRoleColorUtils;
           message.roleColors = obj2.processColorStrings(result);
           message.message.shouldShowRoleOnName = true;
-          message.message.avatarURL = _modDef11643;
+          message.message.avatarURL = _modDef12063;
         }
       };
       items1 = [closure_1_9(require("ChatItem"), obj2), ];
@@ -167,14 +167,14 @@ export default function EnhancedRoleColorsSelectStyleModal(arg0) {
     const intl3 = intl6.intl;
     format = intl3.format;
     obj8 = { magical: closure_9(Text2, obj9) };
-    VpEDJc = _modDef2913.VpEDJc;
-    obj9 = { gradientColors: items1, variant: "body-sm/semibold", children: intl4.string(_modDef2913["+/IHLl"]) };
+    VpEDJc = _modDef2965.VpEDJc;
+    obj9 = { gradientColors: items1, variant: "body-sm/semibold", children: intl4.string(_modDef2965["+/IHLl"]) };
     items1 = [, , ];
     ({ primary_color: arr2[0], secondary_color: arr2[1], tertiary_color: arr2[2] } = HOLOGRAPHIC_ROLE_COLORS);
     Text2 = Text_Text.Text;
     intl4 = intl6.intl;
     items2 = [closure_9(Text, obj7), ];
-    const obj10 = { style: tmp3.upsellText, variant: "body-sm/normal", children: intl5.string(_modDef2913.FJZeZF) };
+    const obj10 = { style: tmp3.upsellText, variant: "body-sm/normal", children: intl5.string(_modDef2965.FJZeZF) };
     const Text3 = Text_Text.Text;
     intl5 = intl6.intl;
     items2[1] = closure_9(Text3, obj10);

@@ -1,17 +1,17 @@
-// Module ID: 10355
-// Function ID: 10356
+// Module ID: 10549
+// Function ID: 10550
 // Name: PremiumManagementUtils
-// Dependencies: [1071, 1082, 21, 3, 5670, 1113, 1381, 1631, 10356, 10358, 2]
+// Dependencies: [1071, 1082, 21, 3, 5831, 1114, 1383, 1634, 10550, 10552, 2]
 // Exports: getExternalManagementMessage, getPremiumManagementMethod
 
-// Module 10355 (PremiumManagementUtils)
+// Module 10549 (PremiumManagementUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
-import intl5 from "intl" /* 1113 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
-import BillingStandaloneNativeUtils from "BillingStandaloneNativeUtils" /* 10356 */;
+import intl7 from "intl" /* 1114 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5831 */;
+import BillingStandaloneNativeUtils from "BillingStandaloneNativeUtils" /* 10550 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -24,11 +24,11 @@ function defaultMobileWebNitroManagementFailureCallback(arg0) {
   let intl;
   let intl2;
   logger.error("Failed to open mobile web Nitro Management page, error response: ", arg0);
-  const obj = { title: intl.string(intl5.t.NrBVjw), body: intl2.string(intl5.t["gD+grx"]), hideActionSheet: true };
+  const obj = { title: intl.string(intl7.t.NrBVjw), body: intl2.string(intl7.t["gD+grx"]), hideActionSheet: true };
   const show = actions_AlertActionCreatorsDefault.show;
   actions_AlertActionCreatorsDefault;
-  intl = intl5.intl;
-  intl2 = intl5.intl;
+  intl = intl7.intl;
+  intl2 = intl7.intl;
   show(obj);
 }
 const SubscriptionStatusTypes = Constants.SubscriptionStatusTypes;
@@ -62,8 +62,6 @@ export function getPremiumManagementMethod(isOnPlatformMatchingExternalPaymentGa
 export function getExternalManagementMessage(subscription, arg1) {
   let _null;
   let obj;
-  let string;
-  let t;
   let tmp = arg1;
   if (arg1 === undefined) {
     tmp = null;
@@ -88,22 +86,29 @@ export function getExternalManagementMessage(subscription, arg1) {
   }
   if (null != tmp2) {
     if (tmp2 !== obj.IN_APP) {
-      let str2 = "iOS";
-      const obj7 = require("PlatformUtils");
-      if (!obj7.isIOS()) {
-        let str = "Android";
-        const tmp13Result = require("MetaQuestUtils");
-        if (tmp13Result.isMetaQuest()) {
-          str = "Meta Quest";
+      let stringResult;
+      const obj8 = require("PlatformUtils");
+      if (obj8.isIOS()) {
+        const intl2 = tmp15(1114).intl;
+        stringResult = intl2.string(tmp15(1114).t.ccGCTu);
+      } else {
+        const tmp15Result = require("MetaQuestUtils");
+        const isMetaQuestResult = tmp15Result.isMetaQuest();
+        const intl = tmp15(1114).intl;
+        const string = intl.string;
+        const t = tmp15(1114).t;
+        if (isMetaQuestResult) {
+          stringResult = string(t.OPUqI3);
+        } else {
+          stringResult = string(t.wuQpJD);
         }
-        str2 = str;
       }
       if (tmp2 === obj.IN_EXTERNAL_MOBILE_PAYMENT_GATEWAY) {
         if (null != subscription) {
           if (null != subscription.paymentGateway) {
-            const intl4 = tmp13(1113).intl;
-            obj = { mobilePlatform: str2, externalPaymentGateway: closure_4[subscription.paymentGateway] };
-            return intl4.formatToPlainString(require("intl").t.cFZnqX, obj);
+            const intl6 = tmp15(1114).intl;
+            obj = { mobilePlatform: stringResult, externalPaymentGateway: closure_4[subscription.paymentGateway] };
+            return intl6.formatToPlainString(require("intl").t.cFZnqX, obj);
           }
         }
       }
@@ -111,36 +116,31 @@ export function getExternalManagementMessage(subscription, arg1) {
         if (null != tmp) {
           if (tmp.shouldAllowExternalManagement) {
             let formatResult;
-            if ("iOS" !== str2) {
+            const tmp15Result3 = require("PlatformUtils");
+            if (!tmp15Result3.isIOS()) {
               require("MetaQuestUtils");
             }
             let status;
             if (subscription != null) {
               status = subscription.status;
             }
-            const tmp8 = status === SubscriptionStatusTypes.CANCELED || status === SubscriptionStatusTypes.PAUSE_PENDING || status === SubscriptionStatusTypes.PAST_DUE;
+            const tmp10 = status === SubscriptionStatusTypes.CANCELED || status === SubscriptionStatusTypes.PAUSE_PENDING || status === SubscriptionStatusTypes.PAST_DUE;
             if (tmp.returnCtaAsComponent) {
-              let obj2 = {
-                containerStyle: { justifyContent: "flex-start" },
-                onPress() {
-                              let result;
-                              if (null != _null) {
-                                const obj = BillingStandaloneNativeUtils;
-                                const obj2 = { loadId: _null.loadId };
-                                const tmp5 = null != _null.onSuccessCallback ? _null.onSuccessCallback : defaultMobileWebNitroManagementSuccessCallback;
-                                const tmp6 = null != _null.onFailureCallback ? _null.onFailureCallback : defaultMobileWebNitroManagementFailureCallback;
-                                result = obj.goToStandaloneNitroManagementFromMobileApp("premium_external_management", obj2, tmp5, tmp6);
-                              }
-                              return result;
-                            },
-                text: string(tmp8 ? t.tqSSSA : t["olSp/D"]),
-                variant: "body-sm/semibold"
-              };
-              const LinkButton = tmp13(10358).LinkButton;
-              const intl3 = tmp13(1113).intl;
-              string = intl3.string;
-              t = tmp13(1113).t;
-              formatResult = jsx(LinkButton, obj2);
+              const LinkButton = tmp15(10552).LinkButton;
+              const intl5 = tmp15(1114).intl;
+              const string2 = intl5.string;
+              const t2 = tmp15(1114).t;
+              formatResult = <LinkButton containerStyle={{ justifyContent: "flex-start" }} onPress={function onPress() {
+                let result;
+                if (null != _null) {
+                  const obj = BillingStandaloneNativeUtils;
+                  const obj2 = { loadId: _null.loadId };
+                  const tmp5 = null != _null.onSuccessCallback ? _null.onSuccessCallback : defaultMobileWebNitroManagementSuccessCallback;
+                  const tmp6 = null != _null.onFailureCallback ? _null.onFailureCallback : defaultMobileWebNitroManagementFailureCallback;
+                  result = obj.goToStandaloneNitroManagementFromMobileApp("premium_external_management", obj2, tmp5, tmp6);
+                }
+                return result;
+              }} text={string2(tmp10 ? t2.tqSSSA : t2["olSp/D"])} variant="body-sm/semibold" />;
             } else {
               function manageExternalNitroSubscription() {
                 if (null != _null) {
@@ -151,16 +151,16 @@ export function getExternalManagementMessage(subscription, arg1) {
                   return obj.goToStandaloneNitroManagementFromMobileApp("premium_external_management", obj2, tmp4, tmp5);
                 }
               }
-              const intl2 = tmp13(1113).intl;
+              const intl4 = tmp15(1114).intl;
               const obj3 = { manageExternalNitroSubscription };
-              formatResult = intl2.format(tmp13(1113).t.IERwUb, obj3);
+              formatResult = intl4.format(tmp15(1114).t.IERwUb, obj3);
             }
             return formatResult;
           }
         }
-        const intl = tmp13(1113).intl;
-        const obj4 = { mobilePlatform: str2 };
-        return intl.formatToPlainString(require("intl").t.CnoyAN, obj4);
+        const intl3 = tmp15(1114).intl;
+        const obj4 = { mobilePlatform: stringResult };
+        return intl3.formatToPlainString(require("intl").t.CnoyAN, obj4);
       } else {
         return null;
       }

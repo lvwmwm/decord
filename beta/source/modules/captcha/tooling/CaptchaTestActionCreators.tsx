@@ -1,12 +1,12 @@
-// Module ID: 17897
-// Function ID: 17898
+// Module ID: 18323
+// Function ID: 18324
 // Name: CaptchaTestActionCreators
-// Dependencies: [5, 1071, 1287, 2]
+// Dependencies: [5, 1071, 1289, 2]
 // Exports: testCaptcha
 
-// Module 17897 (CaptchaTestActionCreators)
+// Module 18323 (CaptchaTestActionCreators)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let obj = function _testCaptcha() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -55,7 +55,7 @@ let obj = function _testCaptcha() {
             return { value, done: true };
           } else {
             c2 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp9) {
           c2 = 3;

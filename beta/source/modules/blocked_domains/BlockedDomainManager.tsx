@@ -1,12 +1,12 @@
-// Module ID: 20349
-// Function ID: 20350
+// Module ID: 20677
+// Function ID: 20678
 // Name: BlockedDomainManager
-// Dependencies: [7620, 1257, 1367, 2]
+// Dependencies: [7783, 1258, 1369, 2]
 
-// Module 20349 (BlockedDomainManager)
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import shim from "shim" /* 1367 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+// Module 20677 (BlockedDomainManager)
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import shim from "shim" /* 1369 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 import size from "module_2" /* 2 */;
 
 class BlockedDomainManager extends AutomaticLifecycleManager {

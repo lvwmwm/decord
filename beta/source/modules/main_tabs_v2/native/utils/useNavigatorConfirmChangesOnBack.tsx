@@ -1,10 +1,10 @@
-// Module ID: 10690
-// Function ID: 10691
+// Module ID: 10883
+// Function ID: 10884
 // Name: useNavigatorConfirmChangesOnBack
-// Dependencies: [19, 17, 1071, 10691, 10692, 2]
+// Dependencies: [19, 17, 1071, 10884, 10885, 2]
 // Exports: default
 
-// Module 10690 (useNavigatorConfirmChangesOnBack)
+// Module 10883 (useNavigatorConfirmChangesOnBack)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import react from "react" /* 19 */;
@@ -21,6 +21,6 @@ export default function useNavigatorConfirmChangesOnBack() {
   let resetPending;
   const ref = react.useRef(null);
   dependencyMap = react.useRef(false);
-  let obj = { onGoBack: ref(10691)(obj2).onGoBack, ref };
+  let obj = { onGoBack: ref(10884)(obj2).onGoBack, ref };
   return obj;
 };

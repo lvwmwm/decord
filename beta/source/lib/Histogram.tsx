@@ -1,10 +1,10 @@
-// Module ID: 5581
-// Function ID: 5582
+// Module ID: 5730
+// Function ID: 5731
 // Name: Histogram
-// Dependencies: [5582, 2]
+// Dependencies: [5731, 2]
 
-// Module 5581 (Histogram)
-import RBTree from "RBTree" /* 5582 */;
+// Module 5730 (Histogram)
+import RBTree from "RBTree" /* 5731 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("lib/Histogram.tsx");

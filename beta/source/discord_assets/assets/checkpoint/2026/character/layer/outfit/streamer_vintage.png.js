@@ -1,8 +1,8 @@
-// Module ID: 6332
-// Function ID: 6333
+// Module ID: 6495
+// Function ID: 6496
 // Dependencies: [2]
 
-// Module 6332
+// Module 6495
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/outfit/streamer_vintage.png.js");

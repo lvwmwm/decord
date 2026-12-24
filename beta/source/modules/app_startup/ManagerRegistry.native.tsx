@@ -1,11 +1,12 @@
-// Module ID: 20323
-// Function ID: 20324
+// Module ID: 20651
+// Function ID: 20652
 // Name: ManagerRegistry
-// Dependencies: [20324, 20327, 20336, 20337, 20338, 20339, 9879, 1381, 20342, 20343, 20346, 20347, 20349, 11052, 20350, 20352, 20353, 20357, 20358, 20359, 20361, 13492, 20366, 20367, 20368, 20369, 20370, 13721, 20372, 20373, 20374, 20376, 20377, 20382, 20383, 20391, 20392, 20395, 20397, 20414, 11098, 8292, 16520, 20415, 20416, 20418, 20419, 20421, 20422, 20423, 9274, 20424, 20425, 20426, 20427, 20433, 20434, 20440, 17773, 20442, 20443, 20446, 20450, 20452, 20454, 20455, 9051, 20462, 17508, 20463, 20464, 20469, 20470, 20484, 20509, 20511, 20514, 9132, 20515, 20516, 20518, 20527, 20528, 20530, 20533, 20534, 20536, 20537, 20540, 20542, 20543, 20545, 20546, 20547, 20548, 20549, 20550, 20554, 20555, 20557, 14423, 20558, 20561, 20562, 20564, 20565, 20569, 7618, 9034, 20570, 20571, 8896, 20572, 20344, 20573, 20574, 21016, 21017, 21018, 21024, 21025, 21026, 21028, 21029, 21031, 21032, 21034, 21035, 21036, 21038, 21039, 21040, 21041, 17891, 21043, 21044, 21047, 21048, 21070, 21073, 21074, 21075, 21078, 21079, 21104, 21105, 21106, 21107, 21108, 21109, 21110, 21111, 21112, 2]
+// Dependencies: [20652, 20655, 20664, 20665, 20666, 20667, 10070, 1383, 20670, 20671, 20674, 20675, 20677, 11485, 20678, 20680, 20681, 20685, 20686, 20687, 20689, 13897, 20694, 20695, 20696, 20697, 20698, 14121, 20700, 20701, 20702, 20704, 20705, 20710, 20711, 20719, 20720, 20723, 20725, 20742, 11530, 8459, 16949, 20743, 20744, 20746, 20747, 20749, 20750, 9465, 20751, 20752, 20753, 20754, 20760, 20761, 20762, 20768, 18199, 20770, 20771, 20774, 20778, 20780, 20782, 20783, 9241, 20790, 17934, 20791, 20792, 20797, 20798, 15691, 20799, 20801, 20804, 9323, 20805, 20806, 20808, 20817, 20818, 20820, 20823, 20824, 20826, 20827, 20830, 20832, 20833, 20835, 20836, 20837, 20838, 20839, 20840, 20844, 20845, 20847, 14806, 20848, 20851, 20852, 20854, 20855, 20859, 7781, 9224, 20860, 20861, 9083, 20862, 20672, 20863, 20864, 21355, 21356, 21357, 21363, 21364, 21365, 21367, 21368, 21370, 21371, 21373, 21374, 21375, 21377, 21378, 21379, 21380, 18317, 21382, 21383, 21386, 21387, 21409, 21412, 21413, 21414, 21417, 21418, 21443, 21444, 21445, 21446, 21447, 21448, 21449, 21450, 21451, 21456, 2]
 
-// Module 20323 (ManagerRegistry)
-import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
-import ManagerRegistryShared from "ManagerRegistryShared" /* 21112 */;
+// Module 20651 (ManagerRegistry)
+import PlatformUtils_mod from "PlatformUtils" /* 1383 */;
+import PseudoGuildRegistry_mod from "PseudoGuildRegistry" /* 21451 */;
+import ManagerRegistryShared from "ManagerRegistryShared" /* 21456 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -320,13 +321,6 @@ const obj = {
     neverLoadBeforeConnectionOpen: true,
     hasStoreChangeListeners: true
   },
-  GuildRoomManager: {
-    actions: ["VOICE_STATE_UPDATES", "CONNECTION_RESUMED"],
-    inlineRequire() {
-      return require("GuildRoomManager").default;
-    },
-    neverLoadBeforeConnectionOpen: true
-  },
   GuildScheduledEventManager: {
     actions: ["POST_CONNECTION_OPEN", "GUILD_DELETE", "GUILD_UNAVAILABLE", "INVITE_RESOLVE_SUCCESS", "CHANNEL_SELECT"],
     inlineRequire() {
@@ -365,6 +359,13 @@ const obj = {
     actions: ["APP_STATE_UPDATE", "POST_CONNECTION_OPEN"],
     inlineRequire() {
       return require("IAPManager").default;
+    }
+  },
+  InteractionTimeoutManager: {
+    actions: ["INTERACTION_QUEUE", "LOGOUT", "APP_STATE_UPDATE", "CONNECTION_RESUMED", "POST_CONNECTION_OPEN"],
+    hasStoreChangeListeners: true,
+    inlineRequire() {
+      return require("InteractionTimeoutManager").default;
     }
   },
   InteractionModalManager: {
@@ -1007,6 +1008,8 @@ const obj = {
 };
 PlatformUtils = PlatformUtils_mod;
 ({ actions: PlatformUtils.isIOS() ? ["POST_CONNECTION_OPEN", "APP_STATE_UPDATE", "PUSH_NOTIFICATION_AUTHORIZATION_STATUS_UPDATE"] : ["POST_CONNECTION_OPEN"], inlineRequire, neverLoadBeforeConnectionOpen: true });
+let PseudoGuildRegistry = PseudoGuildRegistry_mod;
+PseudoGuildRegistry = PseudoGuildRegistry.initPseudoGuildLookup();
 ManagerRegistryShared.initialize(obj);
 const result = size.fileFinishedImporting("modules/app_startup/ManagerRegistry.native.tsx");
 

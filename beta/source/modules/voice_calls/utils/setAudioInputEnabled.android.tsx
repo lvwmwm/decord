@@ -1,11 +1,11 @@
-// Module ID: 20345
-// Function ID: 20346
+// Module ID: 20673
+// Function ID: 20674
 // Name: react-native
-// Dependencies: [2142, 2]
+// Dependencies: [2145, 2]
 // Exports: default
 
-// Module 20345 (react-native)
-import react_nativeDefault from "react-native" /* 2142 */;
+// Module 20673 (react-native)
+import react_nativeDefault from "react-native" /* 2145 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/voice_calls/utils/setAudioInputEnabled.android.tsx");

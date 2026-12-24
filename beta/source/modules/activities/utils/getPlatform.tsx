@@ -1,11 +1,11 @@
-// Module ID: 12274
-// Function ID: 12275
+// Module ID: 11201
+// Function ID: 11202
 // Name: getPlatform
-// Dependencies: [2152, 2]
+// Dependencies: [2155, 2]
 // Exports: default
 
-// Module 12274 (getPlatform)
-import EmbeddedActivitySupportedPlatforms from "EmbeddedActivitySupportedPlatforms" /* 2152 */;
+// Module 11201 (getPlatform)
+import EmbeddedActivitySupportedPlatforms from "EmbeddedActivitySupportedPlatforms" /* 2155 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/getPlatform.tsx");

@@ -1,14 +1,14 @@
-// Module ID: 13924
-// Function ID: 13925
+// Module ID: 11064
+// Function ID: 11065
 // Name: useConjureShareLinksEnabled
-// Dependencies: [32, 5, 19, 7814, 2]
+// Dependencies: [32, 5, 19, 7982, 2]
 // Exports: default
 
-// Module 13924 (useConjureShareLinksEnabled)
-import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
-import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import react from "react" /* 19 */;
+// Module 11064 (useConjureShareLinksEnabled)
+import ConjureActionCreators from "ConjureActionCreators" /* 7982 */;
+import _slicedToArray_mod from "_slicedToArray" /* 32 */;
+import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
+import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, c5;
@@ -31,7 +31,7 @@ let obj = function _readShareLinksEnabled() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -91,22 +91,36 @@ let obj = function _readShareLinksEnabled() {
   });
   return obj(...arguments);
 };
+let _slicedToArray = _slicedToArray_mod;
+let _asyncToGenerator = _asyncToGenerator_mod;
+let react = react_mod;
 const result = size.fileFinishedImporting("modules/conjure/share/useConjureShareLinksEnabled.tsx");
 
 export default function useConjureShareLinksEnabled(arg0) {
-  let closure_1;
+  let closure_2;
+  let closure_3;
   let first;
-  let tmp4;
+  let first1;
+  let items1;
+  let ref;
   let closure_0 = arg0;
-  [first, closure_1] = react.useState(null);
-  const tmp3 = _slicedToArray(react.useState(false), 2);
-  [tmp4, _slicedToArray] = tmp3;
-  const setShareLinksEnabled = react.useCallback((arg0) => {
-    closure_1(arg0);
-    _slicedToArray(false);
+  let flag = arg1;
+  if (arg1 === undefined) {
+    flag = true;
+  }
+  _slicedToArray = undefined;
+  _asyncToGenerator = undefined;
+  react = undefined;
+  [first, _slicedToArray] = react.useState(null);
+  [first1, _asyncToGenerator] = react.useState(false);
+  react = react.useRef(0);
+  const items = [arg0, flag];
+  const callback = react.useCallback((arg0) => {
+    ref.current = ref.current + 1;
+    closure_2(arg0);
+    closure_3(false);
   }, []);
-  const items = [arg0, setShareLinksEnabled];
-  const effect = react.useEffect(() => {
+  const effect = react.useEffect(function() {
     function load() {
       return obj(...arguments);
     }
@@ -125,7 +139,7 @@ export default function useConjureShareLinksEnabled(arg0) {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -139,7 +153,7 @@ export default function useConjureShareLinksEnabled(arg0) {
                 const obj3 = { value, done: true };
                 return obj3;
               } else {
-                closure_1 = tmp4;
+                let closure_1 = tmp4;
                 closure_0 = undefined;
                 c2 = 1;
                 c3 = 1;
@@ -155,34 +169,44 @@ export default function useConjureShareLinksEnabled(arg0) {
               return obj;
             } else {
               closure_0 = value;
-              if (!closure_129_0.signal.aborted) {
+              const aborted = closure_129_0.signal.aborted || ref.current !== closure_129_1;
+              if (!aborted) {
                 if (null == closure_0) {
-                  c2(true);
+                  c3(true);
                 } else {
-                  c3(closure_0);
+                  c2(closure_0);
+                  c3(false);
                 }
               }
               c3 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
-          } catch (tmp22) {
+          } catch (tmp24) {
             c3 = 3;
-            throw tmp22;
+            throw tmp24;
           }
         }
       });
       return obj(...arguments);
     };
-    const abortController = new AbortController();
-    load();
-    return () => abortController.abort();
+    const tmp = flag;
+    if (tmp) {
+      const _AbortController = AbortController;
+      const self = this;
+      const self2 = this;
+      const abortController = new AbortController();
+      const tmp4 = abortController;
+      const sum = ref.current + 1;
+      ref.current = sum;
+      load();
+      return () => abortController.abort();
+    }
   }, items);
-  const items1 = [arg0, setShareLinksEnabled];
   obj = {
     shareLinksEnabled: first,
-    loadFailed: tmp4,
-    setShareLinksEnabled,
-    reload: react.useCallback(setShareLinksEnabled(function*(arg0, value) {
+    loadFailed: first1,
+    setShareLinksEnabled: callback,
+    reload: react.useCallback(_asyncToGenerator(async (arg0, value) => {
       if (c3 === 2) {
         c3 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -193,10 +217,12 @@ export default function useConjureShareLinksEnabled(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
+          let closure_1;
+          let c0;
           c3 = 2;
           if (0 === c2) {
             if (arg0 === 1) {
@@ -207,8 +233,11 @@ export default function useConjureShareLinksEnabled(arg0) {
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              closure_1 = tmp4;
-              closure_0 = undefined;
+              closure_0 = tmp;
+              closure_1 = undefined;
+              const sum = ref.current + 1;
+              ref.current = sum;
+              c0 = sum;
               c2 = 1;
               c3 = 1;
               const obj4 = { value: readShareLinksEnabled(closure_0), done: false };
@@ -222,21 +251,25 @@ export default function useConjureShareLinksEnabled(arg0) {
             obj = { value, done: true };
             return obj;
           } else {
-            closure_0 = value;
-            if (null == closure_0) {
-              closure_129_2(true);
-            } else {
-              closure_129_3(closure_0);
+            closure_1 = value;
+            if (closure_129_4.current === c0) {
+              if (null == closure_1) {
+                closure_129_3(true);
+              } else {
+                closure_129_2(closure_1);
+                closure_129_3(false);
+              }
             }
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
-        } catch (tmp18) {
+        } catch (tmp26) {
           c3 = 3;
-          throw tmp18;
+          throw tmp26;
         }
       }
     }), items1)
   };
+  items1 = [arg0];
   return obj;
 };

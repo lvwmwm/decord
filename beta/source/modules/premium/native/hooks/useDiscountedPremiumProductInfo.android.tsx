@@ -1,12 +1,12 @@
-// Module ID: 10149
-// Function ID: 10150
+// Module ID: 10343
+// Function ID: 10344
 // Name: useDiscountedPremiumProductInfo
-// Dependencies: [19, 1082, 10150, 8621, 6030, 2]
+// Dependencies: [19, 1082, 10344, 8799, 6191, 2]
 // Exports: useDiscountedPremiumProductInfo
 
-// Module 10149 (useDiscountedPremiumProductInfo)
+// Module 10343 (useDiscountedPremiumProductInfo)
 import Constants from "Constants" /* 1082 */;
-import ProductIds from "ProductIds" /* 8621 */;
+import PaymentGatewayOfferNamesUtils from "PaymentGatewayOfferNamesUtils" /* 8799 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -23,17 +23,18 @@ export function useDiscountedPremiumProductInfo(premiumDiscountOffer, items3) {
   const discountedPremiumPlan = obj.useDiscountedPremiumPlan(premiumDiscountOffer, items3);
   discountedProduct = discountedPremiumPlan.discountedProduct;
   const items = [premiumDiscountOffer, discountedProduct];
-  const obj2 = {
+  let obj2 = {
     discountedPlan: discountedPremiumPlan.discountedPlan,
     discountedProduct,
     discountedPriceString: react.useMemo(() => {
       if (null != closure_0) {
         if (null != discountedProduct) {
-          const tmp8 = ProductIds.DiscountIdToProductOfferId[tmp.discountId];
+          const obj2 = PaymentGatewayOfferNamesUtils;
+          const discountPaymentGatewayOfferNames = obj2.getDiscountPaymentGatewayOfferNames(tmp);
           let tmp2;
           const tmp6 = require;
-          if (tmp8 != null) {
-            tmp2 = tmp8[tmp5.identifier];
+          if (discountPaymentGatewayOfferNames != null) {
+            tmp2 = discountPaymentGatewayOfferNames[tmp5.identifier];
           }
           closure_0 = tmp2;
           if (null == tmp2) {
@@ -54,7 +55,7 @@ export function useDiscountedPremiumProductInfo(premiumDiscountOffer, items3) {
                 if (null != found.pricingPhases) {
                   if (found.pricingPhases.length > 0) {
                     const result = found.pricingPhases[0].price / 100;
-                    const tmp6Result = tmp6(6030);
+                    const tmp6Result = tmp6(6191);
                     return tmp6Result.formatPrice(result, USD, { convertToMajorUnits: false });
                   }
                 }

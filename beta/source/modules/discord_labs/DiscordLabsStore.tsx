@@ -1,18 +1,26 @@
-// Module ID: 15662
-// Function ID: 15663
+// Module ID: 16090
+// Function ID: 16091
 // Name: DiscordLabsStore
-// Dependencies: [1389, 559, 15663, 504, 572, 2]
+// Dependencies: [1392, 559, 1415, 16091, 504, 572, 2]
 
-// Module 15662 (DiscordLabsStore)
+// Module 16090 (DiscordLabsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DiscordLabsDefinitions from "DiscordLabsDefinitions" /* 15663 */;
-import UserStore from "UserStore" /* 1389 */;
+import isEqualDefault from "isEqual" /* 1415 */;
+import DiscordLabsDefinitions from "DiscordLabsDefinitions" /* 16091 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
-let closure_11, closure_12;
+let closure_12, closure_13;
 
+const f136953 = (item) => {
+  let tmp;
+  let tmp2;
+  [tmp, tmp2] = item;
+  const items = [tmp, true === tmp2.enabled];
+  return items;
+};
 function withoutLab(arg0, arg1) {
   let closure_0 = arg1;
   const entries = Object.entries(arg0);
@@ -23,24 +31,27 @@ function withoutLab(arg0, arg1) {
   }));
 }
 const FetchState = { NOT_FETCHED: 0, [0]: "NOT_FETCHED", FETCHING: 1, [1]: "FETCHING", FETCHED: 2, [2]: "FETCHED", ERROR: 3, [3]: "ERROR" };
-let closure_4 = [];
+let closure_5 = [];
 const set = new Set();
-let closure_7 = [];
+let closure_8 = [];
 let NOT_FETCHED = FetchState.NOT_FETCHED;
-let c9 = null;
 let c10 = null;
-const unpackModuleId = {};
+let c11 = null;
 const authStore2 = {};
-const tmp3 = new BackoffDefault(5000, 300000);
-let closure_13 = tmp3;
-let c14 = 0;
+let c14 = null;
+let tmp3 = new BackoffDefault(5000, 300000);
+let closure_15 = tmp3;
+let c16 = 0;
 const Store = get_initializedDefault.Store;
 class DiscordLabsStore extends Store {
+  isCurrentLabsRequest(arg0) {
+    return arg0 === c10;
+  }
   initialize() {
     this.waitFor(UserStore);
   }
   getLabIds() {
-    return closure_4;
+    return closure_5;
   }
   canEnableLab(arg0) {
     return !set.has(arg0);
@@ -49,7 +60,7 @@ class DiscordLabsStore extends Store {
     return NOT_FETCHED;
   }
   getAvailableLabIds() {
-    return closure_7;
+    return closure_8;
   }
   getAvailableFetchState() {
     return NOT_FETCHED;
@@ -60,14 +71,14 @@ class DiscordLabsStore extends Store {
       let tmp4 = NOT_FETCHED === tmp.ERROR;
       if (tmp4) {
         const _Date = Date;
-        tmp4 = Date.now() >= c14;
+        tmp4 = Date.now() >= c16;
       }
       tmp2 = tmp4;
     }
     return tmp2;
   }
   isLabEnabled(arg0) {
-    let tmp = closure_12[arg0];
+    let tmp = closure_13[arg0];
     if (tmp == null) {
       const currentUser = UserStore.getCurrentUser();
       let enabled;
@@ -84,7 +95,7 @@ class DiscordLabsStore extends Store {
     return tmp;
   }
   isLabUpdating(arg0) {
-    return null != closure_11[arg0];
+    return null != closure_12[arg0];
   }
 }
 const prototype = DiscordLabsStore.prototype;
@@ -97,10 +108,10 @@ let obj2 = {
     let labIds;
     let lockedLabIds;
     ({ labIds, lockedLabIds } = requestId);
-    if (requestId.requestId !== c9) {
+    if (requestId.requestId !== c10) {
       return false;
     } else {
-      closure_4 = labIds.filter(DiscordLabsDefinitions.isDefinedLab);
+      closure_5 = labIds.filter(DiscordLabsDefinitions.isDefinedLab);
       const _Set = Set;
       const self = this;
       const self2 = this;
@@ -109,7 +120,7 @@ let obj2 = {
     }
   },
   DISCORD_LABS_FETCH_FAILURE: function handleFetchFailure(requestId) {
-    if (requestId.requestId !== c9) {
+    if (requestId.requestId !== c10) {
       return false;
     } else {
       NOT_FETCHED = obj.ERROR;
@@ -121,22 +132,22 @@ let obj2 = {
   },
   DISCORD_LABS_AVAILABLE_FETCH_SUCCESS: function handleAvailableFetchSuccess(labIds) {
     labIds = labIds.labIds;
-    if (labIds.requestId !== c10) {
+    if (labIds.requestId !== c11) {
       return false;
     } else {
-      closure_7 = labIds.filter(DiscordLabsDefinitions.isDefinedLab);
+      closure_8 = labIds.filter(DiscordLabsDefinitions.isDefinedLab);
       NOT_FETCHED = obj.FETCHED;
-      closure_13.succeed();
+      closure_15.succeed();
     }
   },
   DISCORD_LABS_AVAILABLE_FETCH_FAILURE: function handleAvailableFetchFailure(requestId) {
-    if (requestId.requestId !== c10) {
+    if (requestId.requestId !== c11) {
       return false;
     } else {
       NOT_FETCHED = obj.ERROR;
       const _Date = Date;
       const timestamp = Date.now();
-      c14 = timestamp + closure_13.fail();
+      c16 = timestamp + closure_15.fail();
     }
   },
   DISCORD_LABS_SET_ENABLED_START: function handleSetEnabledStart(labId) {
@@ -145,28 +156,28 @@ let obj2 = {
     labId = labId.labId;
     const obj = {};
     ({ requestId, enabled } = labId);
-    const merged = Object.assign(closure_12);
+    const merged = Object.assign(closure_13);
     obj[labId] = enabled;
-    closure_12 = obj;
+    closure_13 = obj;
     const obj2 = {};
-    const merged1 = Object.assign(closure_11);
+    const merged1 = Object.assign(closure_12);
     obj2[labId] = requestId;
-    closure_11 = obj2;
+    closure_12 = obj2;
   },
   DISCORD_LABS_SET_ENABLED_SUCCESS: function handleSetEnabledSuccess(labId) {
     labId = labId.labId;
-    if (closure_11[labId] !== labId.requestId) {
+    if (closure_12[labId] !== labId.requestId) {
       return false;
     } else {
       const _Object = Object;
       const _Object2 = Object;
-      const entries = Object.entries(closure_11);
-      closure_11 = fromEntries(entries.filter((item) => {
+      const entries = Object.entries(closure_12);
+      closure_12 = fromEntries(entries.filter((item) => {
         let tmp;
         [tmp] = item;
         return tmp !== labId;
       }));
-      const f110953 = (arg0) => {
+      const f113084 = (arg0) => {
         currentUser = currentUser.getCurrentUser();
         let enabled;
         if (currentUser != null) {
@@ -177,32 +188,32 @@ let obj2 = {
             }
           }
         }
-        return true === enabled === closure_12[arg0];
+        return true === enabled === closure_13[arg0];
       };
       const _Object3 = Object;
-      const keys = Object.keys(closure_12);
+      const keys = Object.keys(closure_13);
       const found = keys.filter((item) => {
-        let tmp2 = null == closure_11[item];
+        let tmp2 = null == closure_12[item];
         if (tmp2) {
-          tmp2 = f110954(item);
+          tmp2 = f113085(item);
         }
         return tmp2;
       });
       if (0 !== found.length) {
-        closure_12 = found.reduce(withoutLab, closure_12);
+        closure_13 = found.reduce(withoutLab, closure_13);
       }
     }
   },
   DISCORD_LABS_SET_ENABLED_FAILURE: function handleSetEnabledFailure(labId) {
     labId = labId.labId;
-    if (closure_11[labId] !== labId.requestId) {
+    if (closure_12[labId] !== labId.requestId) {
       return false;
     } else {
-      const tmp = closure_11;
+      const tmp = closure_12;
       const _Object = Object;
       const _Object2 = Object;
-      const entries = Object.entries(closure_11);
-      closure_11 = fromEntries(entries.filter((item) => {
+      const entries = Object.entries(closure_12);
+      closure_12 = fromEntries(entries.filter((item) => {
         let tmp;
         [tmp] = item;
         return tmp !== labId;
@@ -210,8 +221,8 @@ let obj2 = {
       const _Object3 = Object;
       const _Object4 = Object;
       const fromEntries2 = Object.fromEntries;
-      const entries1 = Object.entries(closure_12);
-      closure_12 = fromEntries2(entries1.filter((item) => {
+      const entries1 = Object.entries(closure_13);
+      closure_13 = fromEntries2(entries1.filter((item) => {
         let tmp;
         [tmp] = item;
         return tmp !== labId;
@@ -219,7 +230,21 @@ let obj2 = {
     }
   },
   CURRENT_USER_UPDATE: function handleCurrentUserUpdate() {
-    const f110953 = (arg0) => {
+    const _Object = Object;
+    const _Object2 = Object;
+    let currentUser = UserStore.getCurrentUser();
+    let labs;
+    if (currentUser != null) {
+      labs = currentUser.labs;
+    }
+    if (labs == null) {
+      labs = {};
+    }
+    const entries1 = entries(labs);
+    const fromEntriesResult = fromEntries(entries1.map(f136953));
+    let tmp3 = null == c14 || !isEqualDefault(fromEntriesResult, c14);
+    c14 = fromEntriesResult;
+    const f113084 = (arg0) => {
       currentUser = currentUser.getCurrentUser();
       let enabled;
       if (currentUser != null) {
@@ -230,52 +255,72 @@ let obj2 = {
           }
         }
       }
-      return true === enabled === closure_12[arg0];
+      return true === enabled === closure_13[arg0];
     };
-    const keys = Object.keys(closure_12);
+    const keys = Object.keys(closure_13);
     const found = keys.filter((item) => {
-      let tmp2 = null == closure_11[item];
+      let tmp2 = null == closure_12[item];
       if (tmp2) {
-        tmp2 = f110954(item);
+        tmp2 = f113085(item);
       }
       return tmp2;
     });
     let flag = 0 !== found.length;
     if (flag) {
-      closure_12 = found.reduce(withoutLab, closure_12);
+      closure_13 = found.reduce(withoutLab, closure_13);
       flag = true;
     }
-    return flag;
+    if (!tmp3) {
+      tmp3 = flag;
+    }
+    return tmp3;
   },
   CONNECTION_OPEN: function handleConnectionOpen() {
-    const f110954 = () => true;
-    const keys = Object.keys(closure_12);
+    const _Object = Object;
+    const _Object2 = Object;
+    const currentUser = UserStore.getCurrentUser();
+    let labs;
+    if (currentUser != null) {
+      labs = currentUser.labs;
+    }
+    if (labs == null) {
+      labs = {};
+    }
+    const entries1 = entries(labs);
+    const fromEntriesResult = fromEntries(entries1.map(f136953));
+    let tmp3 = null == c14 || !isEqualDefault(fromEntriesResult, c14);
+    c14 = fromEntriesResult;
+    const f113085 = () => true;
+    const keys = Object.keys(closure_13);
     const found = keys.filter((item) => {
-      let tmp2 = null == closure_11[item];
+      let tmp2 = null == closure_12[item];
       if (tmp2) {
-        tmp2 = f110954(item);
+        tmp2 = f113085(item);
       }
       return tmp2;
     });
     let flag = 0 !== found.length;
     if (flag) {
-      let tmp2 = closure_12;
-      closure_12 = found.reduce(withoutLab, closure_12);
+      closure_13 = found.reduce(withoutLab, closure_13);
       flag = true;
     }
-    return flag;
+    if (!tmp3) {
+      tmp3 = flag;
+    }
+    return tmp3;
   },
   LOGOUT: function handleLogout() {
-    closure_4 = [];
+    closure_5 = [];
     new Set();
-    closure_7 = [];
+    closure_8 = [];
     NOT_FETCHED = obj.NOT_FETCHED;
-    c9 = null;
     c10 = null;
-    closure_11 = {};
+    c11 = null;
     closure_12 = {};
-    closure_13.succeed();
-    c14 = 0;
+    closure_13 = {};
+    c14 = null;
+    closure_15.succeed();
+    c16 = 0;
   }
 };
 const discordLabsStore = new DiscordLabsStore(DispatcherDefault, obj2);

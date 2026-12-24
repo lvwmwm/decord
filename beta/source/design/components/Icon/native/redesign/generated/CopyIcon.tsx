@@ -1,14 +1,14 @@
-// Module ID: 5971
-// Function ID: 5972
+// Module ID: 6132
+// Function ID: 6133
 // Name: CopyIcon
-// Dependencies: [19, 21, 575, 5957, 5972, 2]
+// Dependencies: [19, 21, 575, 6118, 6133, 2]
 // Exports: CopyIcon
 
-// Module 5971 (CopyIcon)
+// Module 6132 (CopyIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 5972 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 6133 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

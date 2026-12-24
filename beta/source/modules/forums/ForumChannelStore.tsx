@@ -1,16 +1,17 @@
-// Module ID: 12466
-// Function ID: 12467
+// Module ID: 12929
+// Function ID: 12930
 // Name: ForumChannelStore
-// Dependencies: [5093, 5103, 5102, 5104, 1265, 38, 8291, 560, 504, 2]
+// Dependencies: [5248, 5257, 5256, 5258, 8456, 1266, 38, 8457, 560, 8458, 504, 2]
 // Exports: useForumChannelStore, useForumChannelStoreApi
 
-// Module 12466 (ForumChannelStore)
+// Module 12929 (ForumChannelStore)
 import _modDef38 from "module_38" /* 38 */;
-import ThreadSortOrder from "ThreadSortOrder" /* 5102 */;
-import ForumLayout from "ForumLayout" /* 5103 */;
-import ThreadSearchTagSetting from "ThreadSearchTagSetting" /* 5104 */;
-import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8291 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ThreadSortOrder from "ThreadSortOrder" /* 5256 */;
+import ForumLayout from "ForumLayout" /* 5257 */;
+import ThreadSearchTagSetting from "ThreadSearchTagSetting" /* 5258 */;
+import ForumChannelAnalyticsManagerDefault from "ForumChannelAnalyticsManager" /* 8456 */;
+import getForumChannelLayoutDefault from "getForumChannelLayout" /* 8457 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -27,8 +28,10 @@ function setChannelState(channelId, arg1) {
   const merged1 = Object.assign(channelState);
   const merged2 = Object.assign(arg1);
   channelStates[channelId] = obj2;
-  const obj3 = channelStates(dependencyMap[4]);
-  obj3.batchUpdates(() => {
+  const obj3 = ForumChannelAnalyticsManagerDefault;
+  obj3.setLayout(channelId, channelStates[channelId].layoutType);
+  const obj4 = channelStates(dependencyMap[5]);
+  obj4.batchUpdates(() => {
     channelStates = { channelStates };
     return channelStates.set(channelStates);
   });
@@ -41,7 +44,7 @@ function getChannelState(channelId) {
     if (null == tmp6) {
       const channel = ChannelStore.getChannel(channelId);
       _modDef38(null != channel, "[Forum Channel Store] The channel should not be missing.");
-      obj = { layoutType: channel.getDefaultLayout(), sortOrder: channel.getDefaultSortOrder(), tagFilter: set, tagSetting: channel.getDefaultTagSetting() };
+      obj = { layoutType: getForumChannelLayoutDefault(channel), sortOrder: channel.getDefaultSortOrder(), tagFilter: set, tagSetting: channel.getDefaultTagSetting() };
       tmp6 = obj;
     }
     return tmp6;
@@ -59,11 +62,9 @@ function setSortOrder(channelId, sortOrder) {
   const obj2 = ForumChannelAnalyticsManagerDefault;
   obj2.setSortOrder(sortOrder);
 }
-function setLayoutType(channelId, c7) {
-  obj = { layoutType: c7 };
+function setLayoutType(channelId, c8) {
+  obj = { layoutType: c8 };
   obj.setChannelState(channelId, obj);
-  const obj2 = ForumChannelAnalyticsManagerDefault;
-  obj2.setLayout(c7);
 }
 function setTagSetting(channelId, tagSetting) {
   obj = { tagSetting };
@@ -124,17 +125,29 @@ let closure_7 = module_560.create((set, get) => {
 const result = size.fileFinishedImporting("modules/forums/ForumChannelStore.tsx");
 
 export function useForumChannelStore(parent_id) {
-  let channelState;
   _require = parent_id;
   obj = closure_7();
+  const obj2 = require("GameInvitesListViewExperiment");
+  const gameInvitesListViewEnabled = obj2.useGameInvitesListViewEnabled();
   const items = [ChannelStore];
-  const obj2 = require("get initialized");
-  if (null == obj2.useStateFromStores(items, () => ChannelStore.getChannel(parent_id))) {
-    channelState = obj;
+  const obj3 = require("get initialized");
+  const stateFromStores = obj3.useStateFromStores(items, () => ChannelStore.getChannel(parent_id));
+  const tmp = _require;
+  if (null == stateFromStores) {
+    return obj;
   } else {
-    channelState = obj.getChannelState(parent_id);
+    const channelState = obj.getChannelState(parent_id);
+    let tmp5 = channelState;
+    if (stateFromStores.isGameInvitesChannel()) {
+      tmp5 = channelState;
+      if (!gameInvitesListViewEnabled) {
+        const obj4 = { layoutType: tmp(5257).ForumLayout.GRID };
+        const merged = Object.assign(channelState);
+        tmp5 = obj4;
+      }
+    }
+    return tmp5;
   }
-  return channelState;
 }
 export function useForumChannelStoreApi() {
   return closure_7;

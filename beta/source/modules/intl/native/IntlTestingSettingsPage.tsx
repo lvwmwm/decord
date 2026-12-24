@@ -1,27 +1,27 @@
-// Module ID: 17826
-// Function ID: 17827
+// Module ID: 18252
+// Function ID: 18253
 // Name: IntlTestingSettingsPage
-// Dependencies: [32, 5, 19, 17, 2197, 2196, 21, 5244, 575, 6946, 1113, 5630, 6949, 504, 2175, 6948, 6857, 1153, 5761, 5762, 17827, 17859, 2]
+// Dependencies: [32, 5, 19, 17, 2200, 2199, 21, 5396, 575, 7109, 1114, 5791, 7112, 504, 2178, 7111, 7020, 1154, 5922, 5923, 18253, 18285, 2]
 // Exports: default
 
-// Module 17826 (IntlTestingSettingsPage)
+// Module 18252 (IntlTestingSettingsPage)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import intl7 from "intl" /* 1113 */;
-import _mod1153 from "module_1153" /* 1153 */;
-import _modDef2175 from "module_2175" /* 2175 */;
-import IntlLoaderStore from "IntlLoaderStore" /* 2197 */;
-import TableRow6 from "TableRow" /* 6857 */;
-import TableRowGroup2 from "TableRowGroup" /* 6948 */;
-import _modDef17827 from "module_17827" /* 17827 */;
-import _modDef17859 from "module_17859" /* 17859 */;
+import intl7 from "intl" /* 1114 */;
+import _mod1154 from "module_1154" /* 1154 */;
+import _modDef2178 from "module_2178" /* 2178 */;
+import IntlLoaderStore from "IntlLoaderStore" /* 2200 */;
+import TableRow6 from "TableRow" /* 7020 */;
+import TableRowGroup2 from "TableRowGroup" /* 7111 */;
+import _modDef18253 from "module_18253" /* 18253 */;
+import _modDef18285 from "module_18285" /* 18285 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -57,7 +57,7 @@ function TestLocaleSelector() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -89,7 +89,7 @@ function TestLocaleSelector() {
           const obj = tmp(closure_2[11]);
           obj.updateLocale(closure_0);
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp13) {
         c4 = 3;
@@ -115,16 +115,16 @@ function LocaleInfo() {
     ({ locale: arr[0], systemLocale: arr[1] } = LocaleStore);
     return items;
   });
-  [tmp5, require] = react.useState(_modDef2175.locale);
+  [tmp5, require] = react.useState(_modDef2178.locale);
   const items1 = [first];
-  _slicedToArray(react.useState(_modDef2175.locale), 2);
+  _slicedToArray(react.useState(_modDef2178.locale), 2);
   const effect = react.useEffect(() => {
     const timerId = setTimeout(() => {
-      const obj = _modDef2175;
+      const obj = _modDef2178;
       closure_1_0(obj.locale());
     }, 0);
   }, items1);
-  const obj2 = _modDef2175;
+  const obj2 = _modDef2178;
   const _abbr = obj2.localeData()._abbr;
   const TableRowGroup = TableRowGroup2.TableRowGroup;
   const obj3 = { label: "Active System", trailing: closure_10(TableRow6.TableRow.TrailingText, { text: "@discord/intl" }) };
@@ -178,7 +178,7 @@ export default function IntlTestingSettingsPage() {
   const syncExternalStore = react.useSyncExternalStore(require("intl").intl.onLocaleChange, () => closure_0(dependencyMap[10]).intl.currentLocale);
   _require = _slicedToArray(react.useState({}), 2)[1];
   const effect = react.useEffect(() => {
-    const obj = _mod1153;
+    const obj = _mod1154;
     const result = obj.waitForAllDefaultIntlMessagesLoaded();
     result.then(() => {
       closure_1_0({});
@@ -188,19 +188,19 @@ export default function IntlTestingSettingsPage() {
   obj2 = { spacing: 24, style: tmp.container, children: items };
   Stack = require("Stack/Stack").Stack;
   items = [closure_10(LocaleInfo, {}), closure_10(TestLocaleSelector, {}), , , , , , ];
-  const obj3 = { variant: "body-md/normal", children: intl.format(_modDef17827.HMvEC5, {}) };
+  const obj3 = { variant: "body-md/normal", children: intl.format(_modDef18253.HMvEC5, {}) };
   const Text = require("Text/Text").Text;
   intl = require("intl").intl;
   items[2] = closure_10(Text, obj3);
-  const obj4 = { variant: "body-md/normal", children: intl2.format(_modDef17859.swfLzV, {}) };
+  const obj4 = { variant: "body-md/normal", children: intl2.format(_modDef18285.swfLzV, {}) };
   const Text2 = require("Text/Text").Text;
   intl2 = require("intl").intl;
   items[3] = closure_10(Text2, obj4);
-  const obj5 = { variant: "body-md/normal", children: intl3.format(_modDef17827.rmps8y, {}) };
+  const obj5 = { variant: "body-md/normal", children: intl3.format(_modDef18253.rmps8y, {}) };
   const Text3 = require("Text/Text").Text;
   intl3 = require("intl").intl;
   items[4] = closure_10(Text3, obj5);
-  const obj6 = { variant: "body-md/normal", children: intl4.format(_modDef17827.uczI4g, obj7) };
+  const obj6 = { variant: "body-md/normal", children: intl4.format(_modDef18253.uczI4g, obj7) };
   const Text4 = require("Text/Text").Text;
   intl4 = require("intl").intl;
   obj7 = {
@@ -209,11 +209,11 @@ export default function IntlTestingSettingsPage() {
     }
   };
   items[5] = closure_10(Text4, obj6);
-  const obj8 = { variant: "body-md/normal", children: intl5.format(_modDef17827.rdfRyh, {}) };
+  const obj8 = { variant: "body-md/normal", children: intl5.format(_modDef18253.rdfRyh, {}) };
   const Text5 = require("Text/Text").Text;
   intl5 = require("intl").intl;
   items[6] = closure_10(Text5, obj8);
-  const obj9 = { variant: "body-md/normal", children: intl6.format(_modDef17827.XOdbAy, obj10) };
+  const obj9 = { variant: "body-md/normal", children: intl6.format(_modDef18253.XOdbAy, obj10) };
   const Text6 = require("Text/Text").Text;
   intl6 = require("intl").intl;
   obj10 = {

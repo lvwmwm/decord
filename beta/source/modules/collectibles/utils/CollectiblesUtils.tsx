@@ -1,13 +1,13 @@
-// Module ID: 8397
-// Function ID: 8398
+// Module ID: 8565
+// Function ID: 8566
 // Name: utils/CollectiblesUtils
-// Dependencies: [8398, 8399, 5065, 2]
+// Dependencies: [8566, 8567, 5221, 2]
 // Exports: buildFetchCollectiblesOptionsQuery, getOptimizedProfileEffectThumbnailUrl, useFetchFractionalPremiumInfo
 
-// Module 8397 (utils/CollectiblesUtils)
-import DateUtils from "DateUtils" /* 5065 */;
-import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8398 */;
-import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8399 */;
+// Module 8565 (utils/CollectiblesUtils)
+import DateUtils from "DateUtils" /* 5221 */;
+import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8566 */;
+import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8567 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/utils/CollectiblesUtils.tsx");
@@ -39,7 +39,7 @@ export function buildFetchCollectiblesOptionsQuery(noCache, tab) {
     }
     const tmp2 = require;
     if (noCache.variantsReturnStyle === ShopVariantsReturnStyle.ShopVariantsReturnStyle.VARIANTS_GROUP) {
-      obj.variants_return_style = tmp2(8398).ShopVariantsReturnStyle.VARIANTS_GROUP;
+      obj.variants_return_style = tmp2(8566).ShopVariantsReturnStyle.VARIANTS_GROUP;
     }
     if (null != noCache.shopHomeConfig) {
       obj.shop_home_config = noCache.shopHomeConfig;

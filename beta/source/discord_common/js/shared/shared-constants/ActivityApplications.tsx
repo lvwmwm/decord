@@ -1,9 +1,9 @@
-// Module ID: 2154
-// Function ID: 2155
+// Module ID: 2157
+// Function ID: 2158
 // Name: ActivityApplications
 // Dependencies: [2]
 
-// Module 2154 (ActivityApplications)
+// Module 2157 (ActivityApplications)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ActivityApplications.tsx");

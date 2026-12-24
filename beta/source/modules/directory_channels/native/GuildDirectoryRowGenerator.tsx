@@ -1,11 +1,11 @@
-// Module ID: 13710
-// Function ID: 13711
+// Module ID: 14110
+// Function ID: 14111
 // Name: GuildDirectoryRowGenerator
-// Dependencies: [13295, 13294, 1113, 2]
+// Dependencies: [13747, 13746, 1114, 2]
 // Exports: generateDirectoryRows
 
-// Module 13710 (GuildDirectoryRowGenerator)
-import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13295 */;
+// Module 14110 (GuildDirectoryRowGenerator)
+import GuildDirectoryConstants from "GuildDirectoryConstants" /* 13747 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -32,12 +32,12 @@ export function generateDirectoryRows(arg0, arr, currentCategoryId) {
   if (0 === arr.length) {
     return [];
   } else if (currentCategoryId !== DirectoryEntryCategories.ALL) {
-    const obj4 = set(13294);
+    const obj4 = set(13746);
     const rankGuildEntriesResult = obj4.rankGuildEntries(arr);
     return rankGuildEntriesResult.map((entry) => ({ type: constants.ENTRY, entry }));
   } else {
     const items = [];
-    const obj5 = set(13294);
+    const obj5 = set(13746);
     const rankByDateAddedResult = obj5.rankByDateAdded(arr);
     const _Set = Set;
     const self = this;
@@ -45,20 +45,20 @@ export function generateDirectoryRows(arg0, arr, currentCategoryId) {
     set = new Set(rankByDateAddedResult.map((guildId) => guildId.guildId));
     let combined = items;
     if (rankByDateAddedResult.length > 0) {
-      obj = { type: obj.HEADER, header: intl.string(set(1113).t.CbaapP) };
+      obj = { type: obj.HEADER, header: intl.string(set(1114).t.CbaapP) };
       const push = items.push;
-      intl = tmp13(1113).intl;
+      intl = tmp13(1114).intl;
       push(obj);
       combined = items.concat(rankByDateAddedResult.map((entry) => ({ type: constants.ENTRY, entry })));
     }
     const found = arr.filter((guildId) => !set.has(guildId.guildId));
-    const tmp13Result = set(13294);
+    const tmp13Result = set(13746);
     const result = tmp13Result.orderByTotalMemberCount(found);
     let combined1 = combined;
     if (result.length > 0) {
       const push2 = combined.push;
-      const obj2 = { type: obj.HEADER, header: intl2.string(set(1113).t.wxbhEe) };
-      intl2 = tmp13(1113).intl;
+      const obj2 = { type: obj.HEADER, header: intl2.string(set(1114).t.wxbhEe) };
+      intl2 = tmp13(1114).intl;
       push2(obj2);
       combined1 = combined.concat(result.map((entry) => ({ type: constants.ENTRY, entry })));
     }

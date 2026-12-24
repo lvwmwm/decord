@@ -1,25 +1,25 @@
-// Module ID: 8416
-// Function ID: 8417
+// Module ID: 8586
+// Function ID: 8587
 // Name: RowGenerator
-// Dependencies: [1193, 8417, 8418, 12, 8419, 8421, 14985, 14986, 1257, 2]
+// Dependencies: [1194, 8587, 8588, 12, 8589, 8591, 15378, 15379, 1258, 2]
 
-// Module 8416 (RowGenerator)
+// Module 8586 (RowGenerator)
 import _modDef12 from "module_12" /* 12 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import RenderMessageOptionsContext from "RenderMessageOptionsContext" /* 8418 */;
-import BlockedGroup from "BlockedGroup" /* 8419 */;
-import MessageWithContent from "MessageWithContent" /* 8421 */;
-import Separator from "Separator" /* 14985 */;
-import Loading from "Loading" /* 14986 */;
-import ThemeStore from "ThemeStore" /* 1193 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8417 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import RenderMessageOptionsContext from "RenderMessageOptionsContext" /* 8588 */;
+import BlockedGroup from "BlockedGroup" /* 8589 */;
+import MessageWithContent from "MessageWithContent" /* 8591 */;
+import Separator from "Separator" /* 15378 */;
+import Loading from "Loading" /* 15379 */;
+import ThemeStore from "ThemeStore" /* 1194 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8587 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
 let metroRequire;
 ({ RowType: closure_4, SeparatorType: hasOwnProperty, LoadingType: metroRequire } = RowGeneratorConstants);
-let obj = { constrainedWidth: 0, animatingStickerMessageId: null, forcedTheme: null, shouldObscureSpoiler: true, shouldDisableInteractiveComponents: true };
+let obj = { constrainedWidth: 0, animatingStickerMessageId: null, forcedTheme: null, shouldObscureSpoiler: true, shouldDisableInteractiveComponents: true, disableMediaInteractions: false, disableAccessibilityActions: false };
 let merged = Object.assign(RenderMessageOptionsContext.DEFAULT_OPTIONS);
 class RowManager {
   constructor() {

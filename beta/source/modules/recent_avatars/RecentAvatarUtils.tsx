@@ -1,17 +1,17 @@
-// Module ID: 8726
-// Function ID: 8727
+// Module ID: 9077
+// Function ID: 9078
 // Name: RecentAvatarUtils
-// Dependencies: [1071, 1416, 1450, 1493, 1113, 7360, 1257, 2]
+// Dependencies: [1071, 1419, 1453, 1496, 1114, 7523, 1258, 2]
 // Exports: generateAvatarDescription, generateRecentAvatarFileDetails, getImageFormat, getPendingAvatarSrc
 
-// Module 8726 (RecentAvatarUtils)
+// Module 9077 (RecentAvatarUtils)
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1113 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import AvatarUtils from "AvatarUtils" /* 1416 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
-import _modDef1493 from "module_1493" /* 1493 */;
-import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7360 */;
+import intl3 from "intl" /* 1114 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import AvatarUtils from "AvatarUtils" /* 1419 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1453 */;
+import _modDef1496 from "module_1496" /* 1496 */;
+import ProfilePendingImageTypes from "ProfilePendingImageTypes" /* 7523 */;
 import size_mod from "module_2" /* 2 */;
 
 function getArchivedAvatarURL(allowWebp) {
@@ -54,7 +54,7 @@ function getArchivedAvatarURL(allowWebp) {
       let str6 = "gif";
       if (flag) {
         str6 = "gif";
-        if (tmp2(1416).SUPPORTS_WEBP) {
+        if (tmp2(1419).SUPPORTS_WEBP) {
           str6 = "webp";
         }
       }
@@ -67,7 +67,7 @@ function getArchivedAvatarURL(allowWebp) {
     obj3 = ImageLoaderUtils;
     const tmp6 = require;
     if (isAnimatedIconHashResult) {
-      const tmp6Result = tmp6(1416);
+      const tmp6Result = tmp6(1419);
       isAnimatedIconHashResult = tmp6Result.isAnimatedIconHash(storageHash);
     }
     if (isAnimatedIconHashResult) {
@@ -75,7 +75,7 @@ function getArchivedAvatarURL(allowWebp) {
     }
     const _HermesInternal2 = HermesInternal;
     const ARCHIVED_AVATARResult = Endpoints.ARCHIVED_AVATAR(userId, avatarId, storageHash, str2);
-    const obj5 = _modDef1493;
+    const obj5 = _modDef1496;
     return "" + combined + ARCHIVED_AVATARResult + "?" + obj5.stringify(obj2);
   }
   str2 = "jpg";
@@ -112,7 +112,7 @@ export function getImageFormat(canAnimate) {
       let str5 = "gif";
       if (flag2) {
         str5 = "gif";
-        if (tmp(1416).SUPPORTS_WEBP) {
+        if (tmp(1419).SUPPORTS_WEBP) {
           str5 = "webp";
         }
       }
@@ -147,20 +147,20 @@ export function generateAvatarDescription(arg0) {
   if (assetOrigin !== ProfilePendingImageTypes.AssetOriginTypes.ARCHIVED_ASSET) {
     let DYil93;
     if (filename == null) {
-      const intl = tmp3(1113).intl;
-      filename = intl.string(tmp3(1113).t.lqaIxI);
+      const intl = tmp3(1114).intl;
+      filename = intl.string(tmp3(1114).t.lqaIxI);
     }
     const _Date = Date;
     const self = this;
     const self2 = this;
     const date = new Date();
     const toLocaleStringResult = date.toLocaleString(intl3.intl.currentLocale, { year: "numeric", day: "numeric", month: "long", hour: "numeric", minute: "numeric" });
-    const intl2 = tmp3(1113).intl;
+    const intl2 = tmp3(1114).intl;
     const formatToPlainString = intl2.formatToPlainString;
     if (assetOrigin === ProfilePendingImageTypes.AssetOriginTypes.EDITED_ARCHIVED_ASSET) {
-      DYil93 = tmp3(1113).t.eC2sZi;
+      DYil93 = tmp3(1114).t.eC2sZi;
     } else {
-      DYil93 = tmp3(1113).t.DYil93;
+      DYil93 = tmp3(1114).t.DYil93;
     }
     const obj2 = { name: filename, dateTime: toLocaleStringResult };
     return formatToPlainString(DYil93, obj2);
@@ -199,8 +199,8 @@ export function generateRecentAvatarFileDetails(storageHash, arg1) {
     }
   }
   if (null == arg1) {
-    const intl = tmp(1113).intl;
-    stringResult = intl.string(tmp(1113).t.lqaIxI);
+    const intl = tmp(1114).intl;
+    stringResult = intl.string(tmp(1114).t.lqaIxI);
   } else {
     stringResult = arg1.split(",")[0];
   }

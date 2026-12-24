@@ -7,7 +7,7 @@
 // Module 64 (sizesDiffer)
 let size;
 
-let closure_0 = { width: "tag", height: "code" };
+let closure_0 = { width: "right", height: "color" };
 
 export default function sizesDiffer(arg0, arg1) {
   size = arg0 || closure_0;

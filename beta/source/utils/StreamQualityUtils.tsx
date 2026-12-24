@@ -1,23 +1,23 @@
-// Module ID: 5640
-// Function ID: 5641
+// Module ID: 5801
+// Function ID: 5802
 // Name: StreamQualityUtils
-// Dependencies: [19, 5641, 502, 5115, 5449, 1389, 1071, 5546, 1391, 5451, 1113, 504, 5642, 1258, 2]
+// Dependencies: [19, 5802, 502, 5260, 5592, 1392, 1071, 5695, 1394, 5600, 1114, 504, 5803, 1259, 2]
 // Exports: getFPSText, getMaxQuality, getPremiumRequirement, getResolutionText, isPremiumFPS, isPremiumRequirement, isPremiumResolution, trackStreamSettingsUpdate, useMaxQuality
 
-// Module 5640 (StreamQualityUtils)
+// Module 5801 (StreamQualityUtils)
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1113 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import Constants2 from "Constants" /* 5451 */;
-import getReportedStreamResolutionDefault from "getReportedStreamResolution" /* 5642 */;
+import intl3 from "intl" /* 1114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import Constants2 from "Constants" /* 5600 */;
+import getReportedStreamResolutionDefault from "getReportedStreamResolution" /* 5803 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5641 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5802 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import UserStore from "UserStore" /* 1389 */;
-import StreamSettingsConstants from "StreamSettingsConstants" /* 5546 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import UserStore from "UserStore" /* 1392 */;
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5695 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

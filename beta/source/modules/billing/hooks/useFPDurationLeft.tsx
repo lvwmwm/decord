@@ -1,16 +1,16 @@
-// Module ID: 14121
-// Function ID: 14122
+// Module ID: 14500
+// Function ID: 14501
 // Name: useFPDurationLeft
-// Dependencies: [1113, 6051, 5065, 1244, 2]
+// Dependencies: [1114, 6213, 5221, 1245, 2]
 // Exports: default
 
-// Module 14121 (useFPDurationLeft)
-import intl from "intl" /* 1113 */;
-import useCountdownDefault from "useCountdown" /* 6051 */;
+// Module 14500 (useFPDurationLeft)
+import intl from "intl" /* 1114 */;
+import useCountdownDefault from "useCountdown" /* 6213 */;
 import size from "module_2" /* 2 */;
 
 let tmp16;
-const SentryUtilsDefault = tmp16(1244);
+const SentryUtilsDefault = tmp16(1245);
 function roundFPCountdownUnits(arg0) {
   let num7;
   const time = {};
@@ -105,7 +105,7 @@ export default function useFPDurationLeft(arg0, arg1) {
   useCountdownDefault;
   let str3 = "";
   try {
-    const tmp7Result = tmp7(5065);
+    const tmp7Result = tmp7(5221);
     str3 = tmp7Result.unitsAsStrings(tmp18, time4);
   } catch (err) {
     const tmp16Result = SentryUtilsDefault;

@@ -1,10 +1,10 @@
-// Module ID: 13098
-// Function ID: 13099
+// Module ID: 13554
+// Function ID: 13555
 // Name: useTrackAppLauncherHomeItemImpression
-// Dependencies: [19, 13099, 13086, 7906, 1083, 2]
+// Dependencies: [19, 13555, 13542, 8078, 1083, 2]
 // Exports: useTrackAppLauncherHomeItemImpression
 
-// Module 13098 (useTrackAppLauncherHomeItemImpression)
+// Module 13554 (useTrackAppLauncherHomeItemImpression)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -16,7 +16,7 @@ const result = size.fileFinishedImporting("modules/app_launcher/native/screens/h
 export function useTrackAppLauncherHomeItemImpression() {
   let items;
   let trackAppLauncherItemImpressionOnFirstView;
-  let obj = trackAppLauncherItemImpressionOnFirstView(13099);
+  let obj = trackAppLauncherItemImpressionOnFirstView(13555);
   trackAppLauncherItemImpressionOnFirstView = obj.useTrackAppLauncherItemImpressionOnFirstView().trackAppLauncherItemImpressionOnFirstView;
   let obj2 = {
     trackAppLauncherHomeItemImpression: react.useCallback((viewableItems) => {

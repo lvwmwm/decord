@@ -1,18 +1,18 @@
-// Module ID: 14349
-// Function ID: 14350
+// Module ID: 14732
+// Function ID: 14733
 // Name: createWebViewController
-// Dependencies: [5, 14350, 1071, 5920, 8056, 14351, 1244, 14352, 14355, 14354, 1108, 2]
+// Dependencies: [5, 14733, 1071, 6081, 8221, 14734, 1245, 14735, 14738, 14737, 1109, 2]
 // Exports: default
 
-// Module 14349 (createWebViewController)
+// Module 14732 (createWebViewController)
 import Constants2 from "Constants" /* 1071 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import bridgeProtocol from "bridgeProtocol" /* 14354 */;
-import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14355 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import bridgeProtocol from "bridgeProtocol" /* 14737 */;
+import WebViewPostMessageTransportDefault from "WebViewPostMessageTransport" /* 14738 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14350 */;
-import Constants from "Constants" /* 5920 */;
+import EmbeddedAppConstants from "EmbeddedAppConstants" /* 14733 */;
+import Constants from "Constants" /* 6081 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -48,7 +48,7 @@ export default function createWebViewController(id, contextSource) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c5;
@@ -90,7 +90,7 @@ export default function createWebViewController(id, contextSource) {
               c5 = 0;
             }
             c7 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp18) {
           closure_4 = tmp18;
@@ -122,7 +122,7 @@ export default function createWebViewController(id, contextSource) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -163,7 +163,7 @@ export default function createWebViewController(id, contextSource) {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp15) {
         closure_3 = tmp15;

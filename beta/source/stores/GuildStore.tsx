@@ -1,18 +1,17 @@
-// Module ID: 5115
-// Function ID: 5116
+// Module ID: 5260
+// Function ID: 5261
 // Name: GuildStore
-// Dependencies: [5108, 5116, 5111, 502, 5106, 5110, 5118, 11, 5107, 5119, 2]
+// Dependencies: [5261, 5264, 5266, 502, 5263, 5268, 11, 5269, 5272, 2]
 
-// Module 5115 (GuildStore)
+// Module 5260 (GuildStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import FavoritesConstants from "FavoritesConstants" /* 5106 */;
-import GuildRecordUtilsAll from "GuildRecordUtils" /* 5107 */;
-import SetUtils from "SetUtils" /* 5110 */;
-import LibdiscoreStore2 from "LibdiscoreStore" /* 5116 */;
-import FavoritesUtils from "FavoritesUtils" /* 5118 */;
-import libdiscoreExperiments from "libdiscoreExperiments" /* 5119 */;
-import PlainRecord from "PlainRecord" /* 5108 */;
-import GuildRecord from "GuildRecord" /* 5111 */;
+import SetUtils from "SetUtils" /* 5263 */;
+import LibdiscoreStore2 from "LibdiscoreStore" /* 5264 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5268 */;
+import GuildRecordUtilsAll from "GuildRecordUtils" /* 5269 */;
+import libdiscoreExperiments from "libdiscoreExperiments" /* 5272 */;
+import PlainRecord from "PlainRecord" /* 5261 */;
+import GuildRecord from "GuildRecord" /* 5266 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -51,7 +50,6 @@ function createGuildRecordFromRust(features) {
 ({ constructInPlace: closure_4, set: hasOwnProperty } = PlainRecord);
 const LibdiscoreStore = LibdiscoreStore2.LibdiscoreStore;
 ({ GuildRecordTypeTag: metroRequire, updateJoinedAt: metroImportDefault, updateGameApplications: metroImportAll } = GuildRecord);
-const FAVORITES_GUILD_RECORD = FavoritesConstants.FAVORITES_GUILD_RECORD;
 class GuildStore extends LibdiscoreStore {
   constructor() {
     const applyArgumentsResult = HermesBuiltin.applyArguments(this, new.target);
@@ -60,9 +58,17 @@ class GuildStore extends LibdiscoreStore {
     applyArgumentsResult.getGuild = function getGuild(guildId) {
       if (null != guildId) {
         let value;
-        const obj = FavoritesUtils;
-        if (obj.isFavoritesGuildId(guildId)) {
-          value = FAVORITES_GUILD_RECORD;
+        const obj = PseudoGuildLookup;
+        const tmp = require;
+        if (obj.isPseudoGuildViewId(guildId)) {
+          const tmpResult = tmp(5268);
+          const pseudoGuild = tmpResult.getPseudoGuild(guildId);
+          let guildRecord;
+          if (pseudoGuild != null) {
+            const identity = pseudoGuild.identity;
+            guildRecord = identity.getGuildRecord();
+          }
+          value = guildRecord;
         } else {
           const database = require.database;
           value = database.get(guildId);
@@ -84,6 +90,11 @@ class GuildStore extends LibdiscoreStore {
       return obj.keys(arg0);
     });
     return applyArgumentsResult;
+  }
+  initialize() {
+    const syncWith = this.syncWith;
+    const obj = PseudoGuildLookup;
+    syncWith(obj.getPseudoGuildAvailabilityStores(), () => true);
   }
   stateWrapper() {
     return this.database;

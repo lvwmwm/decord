@@ -1,9 +1,9 @@
-// Module ID: 5549
-// Function ID: 5550
+// Module ID: 5698
+// Function ID: 5699
 // Name: DaveKeyHolderRoster
 // Dependencies: [2]
 
-// Module 5549 (DaveKeyHolderRoster)
+// Module 5698 (DaveKeyHolderRoster)
 import size from "module_2" /* 2 */;
 
 let set = new Set();
@@ -12,7 +12,7 @@ class DaveKeyHolderRoster {
   constructor() {
     const merged = Object.assign({ lastSeq: 0, groups: null, pendingExecutes: null, installedSeq: 0, keyHolders: null });
     const items = [];
-    const obj = { seq: 0, members: set };
+    const obj = { seq: 0, members: set, hasGroup: false };
     items[0] = obj;
     merged[1] = items;
     set = new Set();
@@ -23,7 +23,7 @@ class DaveKeyHolderRoster {
   mlsReset() {
     const sum = this.lastSeq + 1;
     this.lastSeq = sum;
-    this.addGroup(sum, set);
+    this.addGroup(sum, set, false);
     return this.recomputeKeyHolders();
   }
   mlsMessageSubmitted() {
@@ -85,11 +85,27 @@ class DaveKeyHolderRoster {
   reset() {
     const sum = this.lastSeq + 1;
     this.lastSeq = sum;
-    this.addGroup(sum, set);
+    this.addGroup(sum, set, false);
     this.install(this.lastSeq);
     const pendingExecutes = this.pendingExecutes;
     pendingExecutes.clear();
     return this.recomputeKeyHolders();
+  }
+  getPendingExecuteUsers() {
+    const self = this;
+    set = new Set();
+    const upcomingExecutesResult = this.upcomingExecutes();
+    const item = upcomingExecutesResult.forEach((seq) => {
+      const keyAtResult = self.keyAt(seq.seq);
+      return keyAtResult.forEach((item) => set.add(item));
+    });
+    return set;
+  }
+  hasNewestGroup() {
+    return this.groups[this.groups.length - 1].hasGroup;
+  }
+  getNewestGroupUsers() {
+    return this.keyAt(this.lastSeq);
   }
   getInstalledUsers() {
     return this.keyAt(this.installedSeq);
@@ -97,15 +113,19 @@ class DaveKeyHolderRoster {
   getKeyHolders() {
     return this.keyHolders;
   }
-  addGroup(sum, set) {
-    const self = this;
+  addGroup(sum, set, arg2) {
     let closure_0 = sum;
+    let flag = arg2;
+    if (arg2 === undefined) {
+      flag = true;
+    }
+    const self = this;
     if (sum >= this.groups[0].seq) {
       const groups = self.groups;
       const findIndexResult = groups.findIndex((seq) => seq.seq >= set);
       if (-1 === findIndexResult) {
         const groups1 = self.groups;
-        const obj2 = { seq: sum, members: set };
+        const obj2 = { seq: sum, members: set, hasGroup: flag };
         groups1.push(obj2);
       } else {
         const groups2 = self.groups;
@@ -114,7 +134,7 @@ class DaveKeyHolderRoster {
         if (self.groups[findIndexResult].seq === sum) {
           num = 1;
         }
-        const obj = { seq: sum, members: set };
+        const obj = { seq: sum, members: set, hasGroup: flag };
         splice(findIndexResult, num, obj);
       }
     }
@@ -123,8 +143,8 @@ class DaveKeyHolderRoster {
     this.installedSeq = Math.max(this.installedSeq, arg0);
     this.prune();
   }
-  keyAt(installedSeq) {
-    let closure_0 = installedSeq;
+  keyAt(lastSeq) {
+    let closure_0 = lastSeq;
     const groups = this.groups;
     const findLastResult = groups.findLast((seq) => seq.seq <= closure_0);
     let members;

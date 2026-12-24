@@ -1,19 +1,19 @@
-// Module ID: 20069
-// Function ID: 20070
+// Module ID: 20396
+// Function ID: 20397
 // Name: ConjureAppPictureInPictures
-// Dependencies: [19, 17, 5434, 5435, 21, 5244, 1500, 1634, 20070, 6994, 1659, 20073, 504, 16493, 20074, 20076, 20077, 2]
+// Dependencies: [19, 17, 5577, 5578, 21, 5396, 1503, 1637, 20397, 7157, 1662, 20400, 504, 20401, 20402, 20404, 19904, 2]
 // Exports: default
 
-// Module 20069 (ConjureAppPictureInPictures)
+// Module 20396 (ConjureAppPictureInPictures)
 import react_native from "react-native" /* 17 */;
-import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 16493 */;
-import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20073 */;
-import useFloatConjureAppsOffScreenDefault from "useFloatConjureAppsOffScreen" /* 20077 */;
+import conjureAppPictureInPictureFrames from "conjureAppPictureInPictureFrames" /* 19904 */;
+import conjureAppPictureInPictureLayout from "conjureAppPictureInPictureLayout" /* 20400 */;
+import useFloatConjureAppsOffScreenDefault from "useFloatConjureAppsOffScreen" /* 20404 */;
 import react_mod from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5434 */;
-import FramesConstants from "FramesConstants" /* 5435 */;
+import FramesStore from "FramesStore" /* 5577 */;
+import FramesConstants from "FramesConstants" /* 5578 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let c9;
@@ -29,9 +29,9 @@ function ConjureAppPictureInPictureLayer(frameIds) {
   let height;
   let tmp = closure_10();
   let tmp2 = width;
-  const tmp3 = height;
   size = width(height[6])();
   width = size.width;
+  const tmp3 = height;
   height = size.height;
   const tmp4 = width(height[7])();
   react = tmp4;
@@ -39,7 +39,7 @@ function ConjureAppPictureInPictureLayer(frameIds) {
   const tmp5 = width(height[9])({ includeCustomKeyboard: true });
   let obj = frameIds(height[10]);
   const sharedValue = obj.useSharedValue(false);
-  let obj2 = frameIds(height[10]);
+  const obj2 = frameIds(height[10]);
   const sharedValue1 = obj2.useSharedValue(false);
   const items = [width, height, tmp4];
   const memo = react.useMemo(() => {
@@ -52,11 +52,7 @@ function ConjureAppPictureInPictureLayer(frameIds) {
   const stateFromStoresArray = obj3.useStateFromStoresArray(items1, () => frameIds.map((item) => {
     const tmp = sharedValue1(sharedValue.getFrame(item));
     const obj = frameIds(height[11]);
-    const pictureInPictureSize = obj.getPictureInPictureSize(width, memo(tmp));
-    const getPictureInPictureWindowSize = frameIds(height[11]).getPictureInPictureWindowSize;
-    frameIds(height[11]);
-    const obj2 = frameIds(height[13]);
-    return getPictureInPictureWindowSize(pictureInPictureSize, obj2.isConjureAppPictureInPictureInteractive(tmp, frameIds(height[14]).SHOWS_STATIC_CARD)).height;
+    return obj.getPictureInPictureSize(width, memo(tmp)).height;
   }), items2);
   const items3 = [stateFromStoresArray];
   let closure_9 = react.useMemo(() => {
@@ -77,7 +73,7 @@ function ConjureAppPictureInPictureLayer(frameIds) {
     str = "none";
   }
   items5 = [
-    stateFromStoresArray(tmp2(tmp3[15]), { center: memo, shown: sharedValue, hovered: sharedValue1 }),
+    stateFromStoresArray(tmp2(tmp3[13]), { center: memo, shown: sharedValue, hovered: sharedValue1 }),
     frameIds.map((frameId, index) => {
       let num;
       const obj = { frameId, stackOffset: num, windowWidth: width, windowHeight: height, safeArea, avoidance, closeTargetCenter: memo, closeTargetShown: sharedValue, closeTargetHovered: sharedValue1 };

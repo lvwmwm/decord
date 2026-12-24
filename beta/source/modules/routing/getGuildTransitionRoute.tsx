@@ -1,36 +1,46 @@
-// Module ID: 5421
-// Function ID: 5422
+// Module ID: 5548
+// Function ID: 5549
 // Name: getGuildTransitionRoute
-// Dependencies: [5422, 5096, 5428, 5093, 5174, 5115, 5147, 5429, 1071, 5100, 7764, 10660, 7751, 5118, 7737, 2]
+// Dependencies: [5549, 5571, 5248, 5327, 5260, 5300, 5572, 1071, 5254, 5268, 7932, 10853, 7916, 7902, 2]
 // Exports: getGuildTransitionRoute
 
-// Module 5421 (getGuildTransitionRoute)
-import ChannelConstants from "ChannelConstants" /* 5100 */;
-import FavoritesUtils from "FavoritesUtils" /* 5118 */;
-import ConjureUtils from "ConjureUtils" /* 7737 */;
-import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7751 */;
-import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7764 */;
-import canUseGuildSpace from "canUseGuildSpace" /* 10660 */;
-import ConjureServerProjectRouteStore from "ConjureServerProjectRouteStore" /* 5422 */;
-import FavoriteStore from "FavoriteStore" /* 5096 */;
-import GuildOnboardingStore from "GuildOnboardingStore" /* 5428 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildChannelStore from "GuildChannelStore" /* 5174 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5429 */;
+// Module 5548 (getGuildTransitionRoute)
+import ChannelConstants from "ChannelConstants" /* 5254 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5268 */;
+import ConjureUtils from "ConjureUtils" /* 7902 */;
+import SlayerStorefrontUtils from "SlayerStorefrontUtils" /* 7916 */;
+import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7932 */;
+import canUseGuildSpace from "canUseGuildSpace" /* 10853 */;
+import ConjureServerProjectRouteStore from "ConjureServerProjectRouteStore" /* 5549 */;
+import GuildOnboardingStore from "GuildOnboardingStore" /* 5571 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildChannelStore from "GuildChannelStore" /* 5327 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import PrivateChannelSortStore from "PrivateChannelSortStore" /* 5572 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
+let navigation;
+
 let c10;
-let unpackModuleId;
-({ ME: c10, WATERWHEELS: unpackModuleId } = Constants);
+let c9;
+({ ME: c9, WATERWHEELS: c10 } = Constants);
 const StaticChannelRoute = ChannelConstants.StaticChannelRoute;
 const CONJURE_PROJECT = StaticChannelRoute.CONJURE_PROJECT;
 const result = size.fileFinishedImporting("modules/routing/getGuildTransitionRoute.tsx");
 
 export function getGuildTransitionRoute(id) {
-  if (id === unpackModuleId) {
+  const obj = PseudoGuildLookup;
+  const pseudoGuild = obj.getPseudoGuild(id);
+  let entryRoute;
+  if (pseudoGuild != null) {
+    navigation = pseudoGuild.navigation;
+    entryRoute = navigation.getEntryRoute();
+  }
+  if (null != entryRoute) {
+    return entryRoute;
+  } else if (id === authStore) {
     return [null, null];
   } else {
     const channelId = SelectedChannelStore.getChannelId(id);
@@ -40,16 +50,16 @@ export function getGuildTransitionRoute(id) {
       id = defaultChannel.id;
     }
     if (id == null) {
-      let tmp3;
-      if (id === authStore) {
+      let tmp7;
+      if (id === React4) {
         const privateChannelIds = PrivateChannelSortStore.getPrivateChannelIds();
         let first;
         if (privateChannelIds.length > 0) {
           first = privateChannelIds[0];
         }
-        tmp3 = first;
+        tmp7 = first;
       }
-      id = tmp3;
+      id = tmp7;
     }
     if (channelId === StaticChannelRoute.GUILD_ONBOARDING) {
       if (!GuildOnboardingStore.shouldShowOnboarding(id)) {
@@ -58,30 +68,30 @@ export function getGuildTransitionRoute(id) {
       }
     }
     if (channelId === StaticChannelRoute.GUILD_HOME) {
-      const obj = OnboardingHomeUtils;
-      if (!obj.canSeeOnboardingHome(id)) {
+      const tmpResult = OnboardingHomeUtils;
+      if (!tmpResult.canSeeOnboardingHome(id)) {
         const items1 = [id, null];
         return items1;
       }
     }
     if (channelId === StaticChannelRoute.GUILD_SPACE) {
-      let tmp27;
+      let tmp21;
       const items2 = [, ];
-      const obj6 = canUseGuildSpace;
-      if (obj6.canUseGuildSpace(GuildStore.getGuild(id), "getChannelIdForGuildTransition")) {
+      const tmpResult6 = canUseGuildSpace;
+      if (tmpResult6.canUseGuildSpace(GuildStore.getGuild(id), "getChannelIdForGuildTransition")) {
         items2[0] = channelId;
         items2[1] = null;
-        tmp27 = items2;
+        tmp21 = items2;
       } else {
         items2[0] = id;
         items2[1] = null;
-        tmp27 = items2;
+        tmp21 = items2;
       }
-      return tmp27;
+      return tmp21;
     } else {
       if (channelId === StaticChannelRoute.GAME_SHOP) {
-        const obj2 = SlayerStorefrontUtils;
-        if (obj2.canSeeGameShop(id)) {
+        const tmpResult7 = SlayerStorefrontUtils;
+        if (tmpResult7.canSeeGameShop(id)) {
           const items3 = [channelId, null];
           return items3;
         }
@@ -92,7 +102,15 @@ export function getGuildTransitionRoute(id) {
           if (null != channel) {
             let items4;
             if (!channel.isGuildVocal()) {
-              FavoritesUtils;
+              const tmpResult8 = PseudoGuildLookup;
+              if (tmpResult8.isPseudoGuildViewId(id)) {
+                const tmpResult9 = PseudoGuildLookup;
+                const pseudoGuild1 = tmpResult9.getPseudoGuild(id);
+                if (pseudoGuild1 != null) {
+                  const channels = pseudoGuild1.channels;
+                  channels.containsChannel(channel);
+                }
+              }
               items4 = [channelId, null];
             }
             return items4;
@@ -104,8 +122,8 @@ export function getGuildTransitionRoute(id) {
       const guild = GuildStore.getGuild(id);
       let canAccessConjureResult = null != guild;
       if (canAccessConjureResult) {
-        const obj5 = ConjureUtils;
-        canAccessConjureResult = obj5.canAccessConjure(guild, "getChannelIdForGuildTransition");
+        const tmpResult10 = ConjureUtils;
+        canAccessConjureResult = tmpResult10.canAccessConjure(guild, "getChannelIdForGuildTransition");
       }
       if (canAccessConjureResult) {
         let items7;

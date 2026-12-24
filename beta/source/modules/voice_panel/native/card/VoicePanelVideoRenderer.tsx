@@ -1,22 +1,22 @@
-// Module ID: 20168
-// Function ID: 20169
+// Module ID: 20495
+// Function ID: 20496
 // Name: VoicePanelVideoRenderer
-// Dependencies: [32, 19, 17, 11691, 11689, 20068, 11692, 21, 1659, 14301, 5244, 11690, 5773, 9954, 1712, 5673, 7024, 5575, 11701, 14296, 14294, 20127, 11695, 20065, 5559, 5753, 575, 5788, 14298, 2]
+// Dependencies: [32, 19, 17, 12111, 12109, 20395, 12112, 21, 1662, 14684, 5396, 12110, 5934, 10145, 5834, 1715, 7187, 5724, 12121, 14679, 14677, 20454, 12115, 20392, 5708, 5914, 575, 5949, 14681, 2]
 
-// Module 20168 (VoicePanelVideoRenderer)
+// Module 20495 (VoicePanelVideoRenderer)
 import react_native from "react-native" /* 17 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11689 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11692 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11695 */;
-import DCDVideoRendererDefault from "DCDVideoRenderer" /* 14301 */;
-import VideoActionCreators from "VideoActionCreators" /* 20065 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20068 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12109 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12112 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12115 */;
+import DCDVideoRendererDefault from "DCDVideoRenderer" /* 14684 */;
+import VideoActionCreators from "VideoActionCreators" /* 20392 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20395 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12111 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1659 from "module_1659" /* 1659 */;
-import createStyles from "createStyles" /* 5244 */;
+import module_1662 from "module_1662" /* 1662 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, diff2, diff3, failResult, set, set2, set2Result, set3, set3Result, timestamp, value1;
@@ -32,10 +32,10 @@ let PixelRatio = react_native.PixelRatio;
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 const MODE_CHANGE_PHYSICS = VoicePanelConstants.MODE_CHANGE_PHYSICS;
 const VoicePanelControlsModes = VoicePanelControlsConstants.VoicePanelControlsModes;
-const VoicePanelPIPModes = VoicePanelPIPConstants.VoicePanelPIPModes;
+let VoicePanelPIPModes = VoicePanelPIPConstants.VoicePanelPIPModes;
 let SCALE_PHYSICS = MorphablePanelConstants.SCALE_PHYSICS;
 ({ jsx: unpackModuleId, jsxs: closure_12 } = Fragment);
-const DCDVideoRenderer = module_1659.createAnimatedComponent(DCDVideoRendererDefault);
+const DCDVideoRenderer = module_1662.createAnimatedComponent(DCDVideoRendererDefault);
 let items = [{ code: "(function getScaleChangeWithOverscroll_VoicePanelVideoRendererTsx1(currentScale,scaleChange,fitScale){let[MIN_OVERSCROLL,OVERSCOLL_INTENSITY_FACTOR]=this.__closure;if(currentScale>=fitScale){return scaleChange;}const underScale=1-currentScale;const factor=Math.max(MIN_OVERSCROLL,1-underScale*underScale*OVERSCOLL_INTENSITY_FACTOR);return 1+(scaleChange-1)*factor;})" }, 0.1, 5];
 let c1;
 [tmp4, tmp5, tmp6] = items;
@@ -74,11 +74,11 @@ let closure_32 = { code: "(function VoicePanelVideoRendererTsx18(layout,previous
 let closure_33 = { code: "(function VoicePanelVideoRendererTsx19(){let[coverScale]=this.__closure;return coverScale.get();})" };
 let closure_34 = { code: "(function VoicePanelVideoRendererTsx20(current,previous){let[currentSizeThreshold,resetToDefaultSize]=this.__closure;const _currentSizeThreshold=currentSizeThreshold.get();if(_currentSizeThreshold!=='cover'){return;}if(current===previous){return;}resetToDefaultSize(_currentSizeThreshold);})" };
 let closure_35 = { code: "(function VoicePanelVideoRendererTsx21(){let[isInSnap]=this.__closure;return isInSnap.get();})" };
-let closure_36 = { code: "(function VoicePanelVideoRendererTsx22(current,previous){let[scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes]=this.__closure;if(current===previous){return;}if(!current){return;}scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.IMPACT_LIGHT);})" };
+let closure_36 = { code: "(function VoicePanelVideoRendererTsx22(current,previous){let[scheduleOnRN,triggerHapticFeedback,workletHapticFeedbackTypesImpactLight]=this.__closure;if(current===previous){return;}if(!current){return;}scheduleOnRN(triggerHapticFeedback,workletHapticFeedbackTypesImpactLight);})" };
 let closure_37 = { code: "(function VoicePanelVideoRendererTsx23(e,manager){return manager.fail();})" };
 let closure_38 = { code: "(function VoicePanelVideoRendererTsx24(){let[isInDefaultZoom,resetOnLayoutChange,focused,id,scheduleOnRN,setFocused]=this.__closure;var _focused$get;if(!isInDefaultZoom.get()){resetOnLayoutChange();return;}if(((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)!==id){scheduleOnRN(setFocused,id);}else{scheduleOnRN(setFocused,null);}})" };
 let closure_39 = { code: "(function VoicePanelVideoRendererTsx25(e,manager){return manager.fail();})" };
-let closure_40 = { code: "(function VoicePanelVideoRendererTsx26(){let[controlsSpecs,VoicePanelControlsModes,scheduleOnRN,showControls,hideControls]=this.__closure;if(controlsSpecs.get().mode===VoicePanelControlsModes.HIDDEN){scheduleOnRN(showControls,{debounce:true});}else{scheduleOnRN(hideControls,{debounce:true});}})" };
+let closure_40 = { code: "(function VoicePanelVideoRendererTsx26(){let[controlsSpecs,workletVoicePanelControlsModesHidden,scheduleOnRN,showControls,hideControls]=this.__closure;if(controlsSpecs.get().mode===workletVoicePanelControlsModesHidden){scheduleOnRN(showControls,{debounce:true});}else{scheduleOnRN(hideControls,{debounce:true});}})" };
 let closure_41 = { code: "(function VoicePanelVideoRendererTsx27(event,manager){let[focused,id]=this.__closure;var _focused$get;if(((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)!==id){manager.fail();}})" };
 let closure_42 = { code: "(function VoicePanelVideoRendererTsx28(){let[numGesturesActive,isInPanToZoom,currentSizeThreshold]=this.__closure;numGesturesActive.set(numGesturesActive.get()+1);isInPanToZoom.set(false);currentSizeThreshold.set(null);})" };
 let closure_43 = { code: "(function VoicePanelVideoRendererTsx29(event){let[scale,getScaleChangeWithOverscroll,fitScale,containerLayout,translateX,translateY,isInSnap,isInCoverSnap]=this.__closure;scale.set(scale.get()*getScaleChangeWithOverscroll(scale.get(),event.scaleChange,fitScale.get()));const startingFocalFromCenterX=event.focalX-containerLayout.get().width/2;const startingFocalFromCenterY=event.focalY-containerLayout.get().height/2;const zoomCenteringX=-1*startingFocalFromCenterX*(event.scaleChange-1)/scale.get();const zoomCenteringY=-1*startingFocalFromCenterY*(event.scaleChange-1)/scale.get();translateX.set(translateX.get()+zoomCenteringX);translateY.set(translateY.get()+zoomCenteringY);isInSnap.set(isInCoverSnap());})" };
@@ -89,34 +89,34 @@ let closure_47 = { code: "(function VoicePanelVideoRendererTsx33(){let[isInPanTo
 let closure_48 = { code: "(function VoicePanelVideoRendererTsx34(event){let[isInPanToZoom,PAN_TO_ZOOM_SCALE_FACTOR,scale,getScaleChangeWithOverscroll,fitScale,translateX,translateY,isInSnap,isInCoverSnap]=this.__closure;if(isInPanToZoom.get()){const scaleChange=1+event.changeY*PAN_TO_ZOOM_SCALE_FACTOR;scale.set(scale.get()*getScaleChangeWithOverscroll(scale.get(),scaleChange,fitScale.get()));}else{translateX.set(translateX.get()+event.changeX/scale.get());translateY.set(translateY.get()+event.changeY/scale.get());}isInSnap.set(isInCoverSnap());})" };
 let closure_49 = { code: "(function VoicePanelVideoRendererTsx35(event){let[numGesturesActive,translateX,withSpring,FLING_VELOCITY_SCALING,scale,SCALE_PHYSICS,translateY,handleMovementEnd]=this.__closure;numGesturesActive.set(numGesturesActive.get()-1);translateX.set(withSpring(translateX.get()+event.velocityX*FLING_VELOCITY_SCALING/scale.get(),SCALE_PHYSICS));translateY.set(withSpring(translateY.get()+event.velocityY*FLING_VELOCITY_SCALING/scale.get(),SCALE_PHYSICS));handleMovementEnd();})" };
 let closure_50 = { code: "(function VoicePanelVideoRendererTsx36(){let[isInPanToZoom]=this.__closure;isInPanToZoom.set(false);})" };
-let items2 = [{ code: "(function shouldMakeActive_VoicePanelVideoRendererTsx37({mode:mode,focusedId:focusedId,selfId:selfId,isScrollVisible:isScrollVisible}){let[VoicePanelModes]=this.__closure;const isPIP=mode===VoicePanelModes.PIP;if(!isScrollVisible||isPIP||focusedId!=null&&focusedId!==selfId){return false;}return true;})" }, VoicePanelModes];
+let items2 = [{ code: "(function shouldMakeActive_VoicePanelVideoRendererTsx37({mode:mode,focusedId:focusedId,selfId:selfId,isScrollVisible:isScrollVisible}){let[workletVoicePanelModesPip]=this.__closure;const isPIP=mode===workletVoicePanelModesPip;if(!isScrollVisible||isPIP||focusedId!=null&&focusedId!==selfId){return false;}return true;})" }, VoicePanelModes.PIP];
 let c0;
 [tmp7, tmp8] = items2;
 function shouldMakeActive(selfId) {
   let focusedId;
   let isScrollVisible;
   ({ focusedId, isScrollVisible } = selfId);
-  let tmp = !isScrollVisible;
+  let tmp2 = !isScrollVisible;
   selfId = selfId.selfId;
   if (isScrollVisible) {
-    tmp = selfId.mode === _undefined.PIP;
+    tmp2 = tmp === c0;
   }
-  if (!tmp) {
-    tmp = null != focusedId && focusedId !== selfId;
+  if (!tmp2) {
+    tmp2 = null != focusedId && focusedId !== selfId;
   }
-  return !tmp;
+  return !tmp2;
 }
 let items3 = [tmp8];
 shouldMakeActive.__closure = items3;
-shouldMakeActive.__workletHash = 2956853120276;
+shouldMakeActive.__workletHash = 13274488007603;
 shouldMakeActive.__initData = tmp7;
 let closure_52 = { code: "(function VoicePanelVideoRendererTsx38(){let[mode,focused,isScrollVisible,streamId]=this.__closure;var _focused$get;return[mode.get(),(_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id,isScrollVisible.get(),streamId];})" };
 let closure_53 = { code: "(function VoicePanelVideoRendererTsx39(props,previous){let[cheapWorkletArrayShallowEqual,scheduleOnRN,setHasActiveVideoOutputSink,shouldMakeActive,id]=this.__closure;if(cheapWorkletArrayShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const[mode,focusedId,isScrollVisible,streamId]=props;if(streamId==null)return;scheduleOnRN(setHasActiveVideoOutputSink,streamId,shouldMakeActive({mode:mode,focusedId:focusedId,selfId:id,isScrollVisible:isScrollVisible}));})" };
 let closure_54 = { code: "(function VoicePanelVideoRendererTsx40(){let[focused,id,windowDimensions,sharedCoords]=this.__closure;var _focused$get;if(((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)===id){return{width:windowDimensions.get().width,height:windowDimensions.get().height};}return{width:sharedCoords.get().width,height:sharedCoords.get().height};})" };
 let closure_55 = { code: "(function VoicePanelVideoRendererTsx41(){let[scale,videoDimensions,mode]=this.__closure;return[scale.get(),videoDimensions.get(),mode.get()];})" };
 let closure_56 = { code: "(function VoicePanelVideoRendererTsx42(props,previous){let[streamId,cheapWorkletShallowEqual,scheduleOnRN,respondToVideoSizeUpdate]=this.__closure;if(streamId==null)return;if(cheapWorkletShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;scheduleOnRN(respondToVideoSizeUpdate);})" };
-let closure_57 = { code: "(function VoicePanelVideoRendererTsx43(){let[videoDimensions,isDockEnabled,dockJoinMorphOrigin,pipState,VoicePanelPIPModes,scale,disableAnimations,translateX,translateY,mirror]=this.__closure;let{width:width,height:height}=videoDimensions.get();const keepsPanelSize=isDockEnabled&&dockJoinMorphOrigin.get()==null;if(!keepsPanelSize&&pipState.mode===VoicePanelPIPModes.IN_APP){const pipScale=pipState.scale.get();if(width>height){width=width*(pipState.height*pipScale/height)/scale.get();height=pipState.height*pipScale/scale.get();}else{height=height*(pipState.width*pipScale/width)/scale.get();width=pipState.width*pipScale/scale.get();}}return{width:width,height:height,opacity:disableAnimations.get()?0:1,transform:[{scale:scale.get()},{translateX:translateX.get()},{translateY:translateY.get()},{scaleX:mirror?-1:1}]};})" };
-let closure_58 = { code: "(function VoicePanelVideoRendererTsx44(){let[mode,VoicePanelModes,focused,id]=this.__closure;var _focused$get;return{inPip:mode.get()===VoicePanelModes.PIP,isFocused:((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)===id};})" };
+let closure_57 = { code: "(function VoicePanelVideoRendererTsx43(){let[videoDimensions,isDockEnabled,dockJoinMorphOrigin,workletPipStateMode,workletVoicePanelPIPModesInApp,workletPipStateScale,workletPipStateHeight,scale,workletPipStateWidth,disableAnimations,translateX,translateY,mirror]=this.__closure;let{width:width,height:height}=videoDimensions.get();const keepsPanelSize=isDockEnabled&&dockJoinMorphOrigin.get()==null;if(!keepsPanelSize&&workletPipStateMode===workletVoicePanelPIPModesInApp){const pipScale=workletPipStateScale.get();if(width>height){width=width*(workletPipStateHeight*pipScale/height)/scale.get();height=workletPipStateHeight*pipScale/scale.get();}else{height=height*(workletPipStateWidth*pipScale/width)/scale.get();width=workletPipStateWidth*pipScale/scale.get();}}return{width:width,height:height,opacity:disableAnimations.get()?0:1,transform:[{scale:scale.get()},{translateX:translateX.get()},{translateY:translateY.get()},{scaleX:mirror?-1:1}]};})" };
+let closure_58 = { code: "(function VoicePanelVideoRendererTsx44(){let[mode,workletVoicePanelModesPip,focused,id]=this.__closure;var _focused$get;return{inPip:mode.get()===workletVoicePanelModesPip,isFocused:((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)===id};})" };
 let closure_59 = { code: "(function VoicePanelVideoRendererTsx45(curr,prev){let[cheapWorkletShallowEqual,strokeOpacity,withDelay,withTiming]=this.__closure;if(cheapWorkletShallowEqual(curr,prev!==null&&prev!==void 0?prev:undefined))return;if(curr.inPip||curr.isFocused){strokeOpacity.set(0);return;}const shouldDelay=(prev===null||prev===void 0?void 0:prev.isFocused)===true;strokeOpacity.set(shouldDelay?withDelay(300,withTiming(0.3,{duration:0},'animate-never')):0.3);})" };
 let closure_60 = { code: "(function VoicePanelVideoRendererTsx46(){let[isInSnap,SNAP_EDGE_INNER_THRESHOLD,borderRadius,strokeOpacity]=this.__closure;if(isInSnap.get()){return{position:'absolute',top:0,left:0,bottom:0,right:0,borderWidth:SNAP_EDGE_INNER_THRESHOLD,overflow:'hidden',borderColor:'white',opacity:0.5};}return{position:'absolute',top:-1,left:-1,bottom:-1,right:-1,borderWidth:2,borderRadius:borderRadius+2,overflow:'hidden',borderColor:'white',opacity:strokeOpacity.get()};})" };
 let closure_61 = { code: "(function VoicePanelVideoRendererTsx47(values){let[layout,disableAnimations]=this.__closure;return layout(values,disableAnimations.get());})" };
@@ -129,6 +129,7 @@ const memoResult = react.memo(function VideoRenderer(id) {
   let dismissToPIPGestureRef;
   let dockJoinMorphOrigin;
   let focused;
+  let height;
   let isCamera;
   let isDockEnabled;
   let isScrollVisible;
@@ -136,9 +137,11 @@ const memoResult = react.memo(function VideoRenderer(id) {
   let items73;
   let items74;
   let layoutManager;
+  let mode2;
   let obj7;
   let obj9;
   let ref;
+  let scale;
   let sharedCoords;
   let streamKey;
   let streamOutputSinkStack;
@@ -211,10 +214,10 @@ const memoResult = react.memo(function VideoRenderer(id) {
   let tmp180;
   let tmp181;
   let tmp182;
+  let tmp183;
+  let tmp184;
+  let tmp185;
   let tmp19;
-  let tmp191;
-  let tmp192;
-  let tmp193;
   let tmp194;
   let tmp195;
   let tmp196;
@@ -223,19 +226,22 @@ const memoResult = react.memo(function VideoRenderer(id) {
   let tmp199;
   let tmp20;
   let tmp200;
+  let tmp201;
   let tmp202;
   let tmp203;
-  let tmp204;
   let tmp205;
   let tmp206;
+  let tmp207;
   let tmp208;
   let tmp209;
   let tmp21;
-  let tmp210;
-  let tmp212Result;
+  let tmp211;
+  let tmp212;
   let tmp213;
-  let tmp214;
-  let tmp215;
+  let tmp215Result;
+  let tmp216;
+  let tmp217;
+  let tmp218;
   let tmp22;
   let tmp23;
   let tmp24;
@@ -296,6 +302,7 @@ const memoResult = react.memo(function VideoRenderer(id) {
   let tmp99;
   let userId;
   let videoSpinnerContext;
+  let width;
   let windowDimensions;
   let windowDimensions2;
   id = id.id;
@@ -318,7 +325,7 @@ const memoResult = react.memo(function VideoRenderer(id) {
   let mode;
   PixelRatio = undefined;
   layoutManager = undefined;
-  c9 = undefined;
+  VoicePanelPIPModes = undefined;
   let sharedValue2;
   let c13;
   let callback5;
@@ -390,7 +397,7 @@ const memoResult = react.memo(function VideoRenderer(id) {
   let items3 = [closure_53, , , , , ];
   const useAnimatedReaction = tmp2Result27.useAnimatedReaction;
   items3[1] = tmp2(tmp3[13]).cheapWorkletArrayShallowEqual;
-  items3[2] = tmp2(tmp3[14]).scheduleOnRN;
+  items3[2] = tmp2(tmp3[15]).scheduleOnRN;
   items3[3] = setHasActiveVideoOutputSink;
   items3[4] = shouldMakeActive;
   items3[5] = id;
@@ -572,7 +579,7 @@ const memoResult = react.memo(function VideoRenderer(id) {
   let c6;
   let c7;
   let c8;
-  c9 = undefined;
+  VoicePanelPIPModes = undefined;
   [tmp63, tmp64, tmp65, tmp66, tmp67, tmp68, tmp69, tmp70, tmp71, tmp72, tmp73] = items14;
   class VoicePanelVideoRendererTsx5 {
     constructor(arg0) {
@@ -706,7 +713,7 @@ const memoResult = react.memo(function VideoRenderer(id) {
   c6 = undefined;
   c7 = undefined;
   c8 = undefined;
-  c9 = undefined;
+  VoicePanelPIPModes = undefined;
   let c10;
   [tmp92, tmp93, tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100, tmp101, tmp102, tmp103] = items24;
   class VoicePanelVideoRendererTsx9 {
@@ -779,7 +786,7 @@ const memoResult = react.memo(function VideoRenderer(id) {
   c6 = undefined;
   c7 = undefined;
   c8 = undefined;
-  c9 = undefined;
+  VoicePanelPIPModes = undefined;
   c10 = undefined;
   [tmp105, tmp106, tmp107, tmp108, tmp109, tmp110, tmp111, tmp112, tmp113, tmp114, tmp115, tmp116] = items27;
   class VoicePanelVideoRendererTsx10 {
@@ -1003,6 +1010,7 @@ const memoResult = react.memo(function VideoRenderer(id) {
   VoicePanelVideoRendererTsx20.__workletHash = 16141218680131;
   VoicePanelVideoRendererTsx20.__initData = tmp145;
   const animatedReaction6 = tmp2Result45.useAnimatedReaction(VoicePanelVideoRendererTsx19, VoicePanelVideoRendererTsx20);
+  const IMPACT_LIGHT = tmp2(tmp3[14]).HapticFeedbackTypes.IMPACT_LIGHT;
   const items50 = [closure_35, sharedValue6];
   c0 = undefined;
   [tmp150, tmp151] = items50;
@@ -1018,9 +1026,9 @@ const memoResult = react.memo(function VideoRenderer(id) {
   VoicePanelVideoRendererTsx21.__initData = tmp150;
   const items52 = [closure_36, , , ];
   const useAnimatedReaction3 = tmp2Result46.useAnimatedReaction;
-  items52[1] = tmp2(tmp3[14]).scheduleOnRN;
-  items52[2] = tmp2(tmp3[15]).triggerHapticFeedback;
-  items52[3] = tmp2(tmp3[15]).HapticFeedbackTypes;
+  items52[1] = tmp2(tmp3[15]).scheduleOnRN;
+  items52[2] = tmp2(tmp3[14]).triggerHapticFeedback;
+  items52[3] = IMPACT_LIGHT;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -1029,13 +1037,13 @@ const memoResult = react.memo(function VideoRenderer(id) {
     constructor(arg0, arg1) {
       const tmp = arg0 !== arg1 && arg0;
       if (tmp) {
-        _undefined(c1, _undefined2.IMPACT_LIGHT);
+        _undefined(c1, c2);
       }
     }
   }
   const items53 = [tmp153, tmp154, tmp155];
   VoicePanelVideoRendererTsx22.__closure = items53;
-  VoicePanelVideoRendererTsx22.__workletHash = 639996379350;
+  VoicePanelVideoRendererTsx22.__workletHash = 4048075618395;
   VoicePanelVideoRendererTsx22.__initData = tmp152;
   const animatedReaction31 = useAnimatedReaction3(VoicePanelVideoRendererTsx21, VoicePanelVideoRendererTsx22);
   const items54 = [tmp14, dismissToPIPGestureRef, focused, id, sharedValue2, sharedValue3, sharedValue4, callback3, sharedValue5, sharedValue9, derivedValue, sharedValue6, callback4, callback21, sharedValue7, sharedValue8, derivedValue3, setFocused, hideControls, controlsSpecs, showControls, derivedValue2];
@@ -1108,6 +1116,7 @@ const memoResult = react.memo(function VideoRenderer(id) {
     let tmp90;
     let tmp91;
     let tmp92;
+    const HIDDEN = sharedValue1.HIDDEN;
     const Gesture = id(isCamera[16]).Gesture;
     const Simultaneous = Gesture.Simultaneous;
     const Gesture2 = id(isCamera[16]).Gesture;
@@ -1129,7 +1138,7 @@ const memoResult = react.memo(function VideoRenderer(id) {
     items1[4] = id;
     const onStart = numberOfTapsResult.onTouchesMove(VoicePanelVideoRendererTsx23).onStart;
     numberOfTapsResult.onTouchesMove(VoicePanelVideoRendererTsx23);
-    items1[5] = id(isCamera[14]).scheduleOnRN;
+    items1[5] = id(isCamera[15]).scheduleOnRN;
     items1[6] = setFocused;
     let c0;
     let c1;
@@ -1180,10 +1189,10 @@ const memoResult = react.memo(function VideoRenderer(id) {
     }
     VoicePanelVideoRendererTsx25.__workletHash = 14567264793250;
     VoicePanelVideoRendererTsx25.__initData = tmp15;
-    const items4 = [closure_2_40, controlsSpecs, sharedValue1, , , ];
+    const items4 = [closure_2_40, controlsSpecs, HIDDEN, , , ];
     const onStart2 = TapResult1.onTouchesMove(VoicePanelVideoRendererTsx25).onStart;
     TapResult1.onTouchesMove(VoicePanelVideoRendererTsx25);
-    items4[3] = id(isCamera[14]).scheduleOnRN;
+    items4[3] = id(isCamera[15]).scheduleOnRN;
     items4[4] = showControls;
     items4[5] = hideControls;
     c0 = undefined;
@@ -1194,7 +1203,7 @@ const memoResult = react.memo(function VideoRenderer(id) {
     [tmp18, tmp19, tmp20, tmp21, tmp22, tmp23] = items4;
     class VoicePanelVideoRendererTsx26 {
       constructor() {
-        if (closure_0.get().mode === closure_1.HIDDEN) {
+        if (closure_0.get().mode === closure_1) {
           tmp4 = closure_2;
           tmp5 = closure_3;
           tmp6 = closure_2(closure_3, { debounce: true });
@@ -1208,7 +1217,7 @@ const memoResult = react.memo(function VideoRenderer(id) {
     }
     const items5 = [tmp19, tmp20, tmp21, tmp22, tmp23];
     VoicePanelVideoRendererTsx26.__closure = items5;
-    VoicePanelVideoRendererTsx26.__workletHash = 2888366736852;
+    VoicePanelVideoRendererTsx26.__workletHash = 16632556727152;
     VoicePanelVideoRendererTsx26.__initData = tmp18;
     const ExclusiveResult = Exclusive(onStartResult, onStart2(VoicePanelVideoRendererTsx26));
     const Gesture5 = tmp(tmp2[16]).Gesture;
@@ -1360,7 +1369,7 @@ const memoResult = react.memo(function VideoRenderer(id) {
     const items18 = [closure_2_47, sharedValue8, , , , ];
     const onStart3 = onTouchesDownResult1.onBegin(VoicePanelVideoRendererTsx32).onStart;
     onTouchesDownResult1.onBegin(VoicePanelVideoRendererTsx32);
-    items18[2] = id(isCamera[14]).scheduleOnRN;
+    items18[2] = id(isCamera[15]).scheduleOnRN;
     items18[3] = tmp17;
     items18[4] = sharedValue5;
     items18[5] = tmp31;
@@ -1521,7 +1530,7 @@ const memoResult = react.memo(function VideoRenderer(id) {
   const items58 = [closure_56, streamId, , , ];
   const useAnimatedReaction4 = tmp2Result47.useAnimatedReaction;
   items58[2] = tmp2(tmp3[13]).cheapWorkletShallowEqual;
-  items58[3] = tmp2(tmp3[14]).scheduleOnRN;
+  items58[3] = tmp2(tmp3[15]).scheduleOnRN;
   items58[4] = callback5;
   c0 = undefined;
   c1 = undefined;
@@ -1560,7 +1569,9 @@ const memoResult = react.memo(function VideoRenderer(id) {
       }
     };
   }, items60);
-  const items61 = [closure_57, sharedValue1, isDockEnabled, dockJoinMorphOrigin, pIPState, c9, sharedValue2, sharedValue, sharedValue3, sharedValue4, flag];
+  ({ height, mode: mode2, scale, width } = pIPState);
+  const IN_APP = VoicePanelPIPModes.IN_APP;
+  const items61 = [closure_57, sharedValue1, isDockEnabled, dockJoinMorphOrigin, mode2, IN_APP, scale, height, sharedValue2, width, sharedValue, sharedValue3, sharedValue4, flag];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -1570,8 +1581,11 @@ const memoResult = react.memo(function VideoRenderer(id) {
   c6 = undefined;
   c7 = undefined;
   c8 = undefined;
-  c9 = undefined;
-  [tmp172, tmp173, tmp174, tmp175, tmp176, tmp177, tmp178, tmp179, tmp180, tmp181, tmp182] = items61;
+  VoicePanelPIPModes = undefined;
+  c10 = undefined;
+  let c11;
+  let c12;
+  [tmp172, tmp173, tmp174, tmp175, tmp176, tmp177, tmp178, tmp179, tmp180, tmp181, tmp182, tmp183, tmp184, tmp185] = items61;
   const tmp2Result48 = tmp2(tmp3[8]);
   class VoicePanelVideoRendererTsx43 {
     constructor() {
@@ -1585,51 +1599,49 @@ const memoResult = react.memo(function VideoRenderer(id) {
       ({ width, height } = value);
       const tmp2 = c1;
       if (!tmp2) {
-        size = _undefined3;
         result3 = height;
         result1 = width;
-        if (_undefined3.mode === _undefined4.IN_APP) {
-          const scale = size.scale;
-          const value2 = scale.get();
+        if (c3 === c4) {
+          const value2 = _undefined3.get();
           if (width > height) {
-            const result = width * (size.height * value2 / height);
-            result1 = result / _undefined5.get();
-            const result2 = size.height * value2;
-            result3 = result2 / _undefined5.get();
+            const result = width * (c6 * value2 / height);
+            result1 = result / _undefined4.get();
+            const result2 = c6 * value2;
+            result3 = result2 / _undefined4.get();
           } else {
-            const result4 = height * (size.width * value2 / width);
-            result3 = result4 / _undefined5.get();
-            const result5 = size.width * value2;
-            result1 = result5 / _undefined5.get();
+            const result4 = height * (c8 * value2 / width);
+            result3 = result4 / _undefined4.get();
+            const result5 = c8 * value2;
+            result1 = result5 / _undefined4.get();
           }
         }
       } else {
         result3 = height;
         result1 = width;
       }
-      const size1 = { width: result1, height: result3, opacity: num2, transform: items };
+      size = { width: result1, height: result3, opacity: num2, transform: items };
       let num = 1;
       num2 = 1;
-      if (_undefined6.get()) {
+      if (_undefined5.get()) {
         num2 = 0;
       }
-      items = [{ scale: _undefined5.get() }, , , ];
-      ({ scale: _undefined5.get() });
-      items[1] = { translateX: _undefined7.get() };
-      ({ translateX: _undefined7.get() });
-      items[2] = { translateY: _undefined8.get() };
-      ({ translateY: _undefined8.get() });
-      const tmp14 = c9;
-      if (tmp14) {
+      items = [{ scale: _undefined4.get() }, , , ];
+      ({ scale: _undefined4.get() });
+      items[1] = { translateX: _undefined6.get() };
+      ({ translateX: _undefined6.get() });
+      items[2] = { translateY: _undefined7.get() };
+      ({ translateY: _undefined7.get() });
+      const tmp19 = c12;
+      if (tmp19) {
         num = -1;
       }
       items[3] = { scaleX: num };
-      return size1;
+      return size;
     }
   }
-  const items62 = [tmp173, tmp174, tmp175, tmp176, tmp177, tmp178, tmp179, tmp180, tmp181, tmp182];
+  const items62 = [tmp173, tmp174, tmp175, tmp176, tmp177, tmp178, tmp179, tmp180, tmp181, tmp182, tmp183, tmp184, tmp185];
   VoicePanelVideoRendererTsx43.__closure = items62;
-  VoicePanelVideoRendererTsx43.__workletHash = 13635575059100;
+  VoicePanelVideoRendererTsx43.__workletHash = 15408104508859;
   VoicePanelVideoRendererTsx43.__initData = tmp172;
   const animatedStyle = tmp2Result48.useAnimatedStyle(VoicePanelVideoRendererTsx43);
   const tmp2Result49 = tmp2(tmp3[25]);
@@ -1637,7 +1649,7 @@ const memoResult = react.memo(function VideoRenderer(id) {
   const useSharedValue2 = tmp2(tmp3[8]).useSharedValue;
   let num = 0;
   tmp2(tmp3[8]);
-  const tmp186 = layoutManager;
+  const tmp189 = layoutManager;
   if (mode.get() !== layoutManager.PIP) {
     let value2 = focused.get();
     let id1;
@@ -1650,17 +1662,18 @@ const memoResult = react.memo(function VideoRenderer(id) {
     }
   }
   const sharedValue21 = useSharedValue2(num);
-  const items63 = [closure_58, mode, tmp186, focused, id];
+  const PIP = tmp189.PIP;
+  const items63 = [closure_58, mode, PIP, focused, id];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
-  [tmp191, tmp192, tmp193, tmp194, tmp195] = items63;
+  [tmp194, tmp195, tmp196, tmp197, tmp198] = items63;
   const tmp2Result51 = tmp2(tmp3[8]);
   class VoicePanelVideoRendererTsx44 {
     constructor() {
-      const obj = { inPip: _undefined.get() === _undefined2.PIP, isFocused: id === c3 };
-      const value = _undefined3.get();
+      const obj = { inPip: _undefined.get() === c1, isFocused: id === c3 };
+      const value = _undefined2.get();
       id = undefined;
       if (value != null) {
         id = value.id;
@@ -1668,10 +1681,10 @@ const memoResult = react.memo(function VideoRenderer(id) {
       return obj;
     }
   }
-  const items64 = [tmp192, tmp193, tmp194, tmp195];
+  const items64 = [tmp195, tmp196, tmp197, tmp198];
   VoicePanelVideoRendererTsx44.__closure = items64;
-  VoicePanelVideoRendererTsx44.__workletHash = 11803304067139;
-  VoicePanelVideoRendererTsx44.__initData = tmp191;
+  VoicePanelVideoRendererTsx44.__workletHash = 13873698331908;
+  VoicePanelVideoRendererTsx44.__initData = tmp194;
   const items65 = [closure_59, , , , ];
   const useAnimatedReaction5 = tmp2Result51.useAnimatedReaction;
   items65[1] = tmp2(tmp3[13]).cheapWorkletShallowEqual;
@@ -1682,7 +1695,7 @@ const memoResult = react.memo(function VideoRenderer(id) {
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
-  [tmp196, tmp197, tmp198, tmp199, tmp200] = items65;
+  [tmp199, tmp200, tmp201, tmp202, tmp203] = items65;
   class VoicePanelVideoRendererTsx45 {
     constructor(inPip, isFocused) {
       const tmp = c0;
@@ -1706,17 +1719,17 @@ const memoResult = react.memo(function VideoRenderer(id) {
       }
     }
   }
-  const items66 = [tmp197, tmp198, tmp199, tmp200];
+  const items66 = [tmp200, tmp201, tmp202, tmp203];
   VoicePanelVideoRendererTsx45.__closure = items66;
   VoicePanelVideoRendererTsx45.__workletHash = 4081353667825;
-  VoicePanelVideoRendererTsx45.__initData = tmp196;
+  VoicePanelVideoRendererTsx45.__initData = tmp199;
   const animatedReaction51 = useAnimatedReaction5(VoicePanelVideoRendererTsx44, VoicePanelVideoRendererTsx45);
   const items67 = [closure_60, sharedValue6, 25, token, sharedValue21];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
-  [tmp202, tmp203, tmp204, tmp205, tmp206] = items67;
+  [tmp205, tmp206, tmp207, tmp208, tmp209] = items67;
   const tmp2Result52 = tmp2(tmp3[8]);
   class VoicePanelVideoRendererTsx46 {
     constructor() {
@@ -1730,50 +1743,50 @@ const memoResult = react.memo(function VideoRenderer(id) {
       return rect1;
     }
   }
-  const items68 = [tmp203, tmp204, tmp205, tmp206];
+  const items68 = [tmp206, tmp207, tmp208, tmp209];
   VoicePanelVideoRendererTsx46.__closure = items68;
   VoicePanelVideoRendererTsx46.__workletHash = 13057876235952;
-  VoicePanelVideoRendererTsx46.__initData = tmp202;
+  VoicePanelVideoRendererTsx46.__initData = tmp205;
   const items69 = [closure_61, layout, sharedValue];
   c0 = undefined;
   c1 = undefined;
-  [tmp208, tmp209, tmp210] = items69;
+  [tmp211, tmp212, tmp213] = items69;
   class VoicePanelVideoRendererTsx47 {
     constructor(arg0) {
       return _undefined(arg0, _undefined2.get());
     }
   }
-  const items70 = [tmp209, tmp210];
+  const items70 = [tmp212, tmp213];
   VoicePanelVideoRendererTsx47.__closure = items70;
   VoicePanelVideoRendererTsx47.__workletHash = 1306418724990;
-  VoicePanelVideoRendererTsx47.__initData = tmp208;
+  VoicePanelVideoRendererTsx47.__initData = tmp211;
   const items71 = [layout, sharedValue];
   const animatedStyle1 = tmp2Result52.useAnimatedStyle(VoicePanelVideoRendererTsx46);
   const callback6 = obj2.useCallback(VoicePanelVideoRendererTsx47, items71);
-  const obj6 = { gesture: memo, children: tmp213(View, obj7) };
+  const obj6 = { gesture: memo, children: tmp216(View, obj7) };
   const GestureDetector = tmp2(tmp3[16]).GestureDetector;
   obj7 = { style: items72, layout: callback6, children: items74 };
   items72 = [tmp.wrapper, style];
   View = tmp5(tmp3[8]).View;
-  const obj8 = { style: items73, layout: callback6, children: onReady(tmp214, obj9) };
+  const obj8 = { style: items73, layout: callback6, children: onReady(tmp217, obj9) };
   items73 = [tmp.animatedWrapperStyles, animatedStyle];
-  obj9 = { useSurfaceDirectRenderer: surfaceDirectRendererExperiment, streamId: tmp215, onReady: callback, onSize: callback1, style: tmp.video, layout: callback6 };
-  tmp215 = null;
+  obj9 = { useSurfaceDirectRenderer: surfaceDirectRendererExperiment, streamId: tmp218, onReady: callback, onSize: callback1, style: tmp.video, layout: callback6 };
+  tmp218 = null;
   const View2 = tmp5(tmp3[8]).View;
-  tmp213 = sharedValue2;
-  tmp214 = c13;
+  tmp216 = sharedValue2;
+  tmp217 = c13;
   if (!tmp12) {
-    tmp215 = streamId;
+    tmp218 = streamId;
   }
   items74 = [onReady(View2, obj8), ];
   if (tmp14) {
     const obj10 = { animate: true, style: tmp.spinner };
-    tmp212Result = tmp212(tmp5(tmp3[28]), obj10);
+    tmp215Result = tmp215(tmp5(tmp3[28]), obj10);
   } else {
     const obj11 = { style: animatedStyle1, layout: callback6, pointerEvents: "none" };
-    tmp212Result = tmp212(tmp5(tmp3[8]).View, obj11);
+    tmp215Result = tmp215(tmp5(tmp3[8]).View, obj11);
   }
-  items74[1] = tmp212Result;
+  items74[1] = tmp215Result;
   return onReady(GestureDetector, obj6);
 });
 let size = size_mod;

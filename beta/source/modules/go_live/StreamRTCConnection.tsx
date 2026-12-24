@@ -1,39 +1,40 @@
-// Module ID: 5821
-// Function ID: 5822
+// Module ID: 5983
+// Function ID: 5984
 // Name: StreamRTCConnection
-// Dependencies: [2144, 5466, 5641, 5822, 502, 5093, 5936, 2137, 5588, 5449, 5545, 1071, 5451, 1088, 5453, 5937, 5087, 5823, 5938, 12, 572, 5939, 5567, 5472, 5940, 1258, 5250, 15561, 5455, 5642, 15562, 15563, 15565, 5577, 15567, 15568, 2]
+// Dependencies: [2147, 5615, 5802, 5984, 502, 5248, 6097, 2140, 5737, 5592, 5694, 1071, 5600, 1088, 1460, 5602, 6098, 5244, 5985, 6099, 12, 572, 6100, 5716, 5621, 6101, 1259, 5402, 15988, 10058, 5762, 5775, 5604, 5803, 15989, 15990, 15992, 5726, 15994, 15995, 2]
 
-// Module 5821 (StreamRTCConnection)
+// Module 5983 (StreamRTCConnection)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5250 */;
-import SystemAnalyticsStore from "SystemAnalyticsStore" /* 5466 */;
-import BaseConnectionEvent from "BaseConnectionEvent" /* 5472 */;
-import getReportedStreamResolutionDefault from "getReportedStreamResolution" /* 5642 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
-import SoundshareStatsAggregatorDefault from "SoundshareStatsAggregator" /* 5937 */;
-import VideoStreamStatsDefault from "VideoStreamStats" /* 5938 */;
-import _slicedToArrayDefault from "_slicedToArray" /* 5939 */;
-import GameAnalyticsUtils from "GameAnalyticsUtils" /* 5940 */;
-import getSoundshareAnalyticsContextDefault from "getSoundshareAnalyticsContext" /* 15561 */;
-import getStreamSourceMetadataDefault from "getStreamSourceMetadata" /* 15562 */;
-import ScreenShareDtxExperiment from "ScreenShareDtxExperiment" /* 15567 */;
-import ScreenShareDtxAvSyncExperiment from "ScreenShareDtxAvSyncExperiment" /* 15568 */;
-import ClipsStore from "ClipsStore" /* 2144 */;
-import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5641 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import LRUCacheDefault from "LRUCache" /* 1460 */;
+import CrossPlatformNativeUtilsDefault from "CrossPlatformNativeUtils" /* 5402 */;
+import SystemAnalyticsStore from "SystemAnalyticsStore" /* 5615 */;
+import BaseConnectionEvent from "BaseConnectionEvent" /* 5621 */;
+import getReportedStreamResolutionDefault from "getReportedStreamResolution" /* 5803 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5985 */;
+import SoundshareStatsAggregatorDefault from "SoundshareStatsAggregator" /* 6098 */;
+import VideoStreamStatsDefault from "VideoStreamStats" /* 6099 */;
+import _slicedToArrayDefault from "_slicedToArray" /* 6100 */;
+import GameAnalyticsUtils from "GameAnalyticsUtils" /* 6101 */;
+import getSoundshareAnalyticsContextDefault from "getSoundshareAnalyticsContext" /* 15988 */;
+import getStreamSourceMetadataDefault from "getStreamSourceMetadata" /* 15989 */;
+import ScreenShareDtxExperiment from "ScreenShareDtxExperiment" /* 15994 */;
+import ScreenShareDtxAvSyncExperiment from "ScreenShareDtxAvSyncExperiment" /* 15995 */;
+import ClipsStore from "ClipsStore" /* 2147 */;
+import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5802 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5984 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import HookErrorStore from "HookErrorStore" /* 5936 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import NetworkStore from "NetworkStore" /* 5588 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import RTCRegionStore from "RTCRegionStore" /* 5545 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import HookErrorStore from "HookErrorStore" /* 6097 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
+import NetworkStore from "NetworkStore" /* 5737 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import RTCRegionStore from "RTCRegionStore" /* 5694 */;
 import Constants_mod from "Constants" /* 1071 */;
-import Constants_mod2 from "Constants" /* 5451 */;
-import RTCConnection from "RTCConnection" /* 5453 */;
+import Constants_mod2 from "Constants" /* 5600 */;
+import RTCConnection from "RTCConnection" /* 5602 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -51,6 +52,8 @@ Constants = Constants_mod2;
 ({ ExperimentFlags: closure_17, MediaEngineContextTypes: closure_18 } = Constants);
 let closure_19 = 5 * DurationsDefault.Millis.SECOND;
 let closure_20 = { DETACHED: 0, [0]: "DETACHED", WAITING: 1, [1]: "WAITING", ATTACHED: 2, [2]: "ATTACHED", STARTED: 3, [3]: "STARTED", PLAYING: 4, [4]: "PLAYING", SILENCE: 5, [5]: "SILENCE" };
+let tmp4 = new LRUCacheDefault({ max: 50 });
+let closure_21 = tmp4;
 class StreamRTCConnection extends RTCConnection {
   constructor(arg0) {
     let STREAM;
@@ -74,22 +77,23 @@ class StreamRTCConnection extends RTCConnection {
     channelId2 = decodeStreamKeyResult.channelId;
     id = AuthenticationStore.getId();
     STREAM = constants4.STREAM;
-    const tmp3 = new tmp(obj2, tmp2, AuthenticationStore, id, sessionId, guildId, STREAM, serverId, channelId, new.target, tmp, _require, initialLayout, this);
-    _require = tmp3;
-    tmp3.soundshareStats = new SoundshareStatsAggregatorDefault();
-    tmp3._firstFrameDelivered = false;
-    tmp3.screenshareFinishedCount = 0;
-    tmp3.soundshareFailuresReported = {};
+    const tmp4 = new tmp(obj2, tmp3, tmp2, AuthenticationStore, id, sessionId, guildId, STREAM, channelId, new.target, tmp, streamKey, serverId, initialLayout, _require);
+    _require = tmp4;
+    tmp4.soundshareStats = new SoundshareStatsAggregatorDefault();
+    tmp4._firstFrameDelivered = false;
+    tmp4.screenshareFinishedCount = 0;
+    tmp4.soundshareFailuresReported = {};
     new SoundshareStatsAggregatorDefault();
     const timeout = new require("Timers").Timeout();
-    tmp3.errorTimer = timeout;
-    tmp3.streamContext = decodeStreamKeyResult;
-    tmp3.streamKey = streamKey;
-    tmp3.videoStreamStats = new VideoStreamStatsDefault(initialLayout, tmp3.isOwner);
-    tmp3.analyticsContext = analyticsContext;
-    new VideoStreamStatsDefault(initialLayout, tmp3.isOwner);
+    tmp4.errorTimer = timeout;
+    tmp4.streamContext = decodeStreamKeyResult;
+    tmp4.streamKey = streamKey;
+    tmp4.surveySessionKey = "" + streamKey + ":" + serverId;
+    tmp4.videoStreamStats = new VideoStreamStatsDefault(initialLayout, tmp4.isOwner);
+    tmp4.analyticsContext = analyticsContext;
+    new VideoStreamStatsDefault(initialLayout, tmp4.isOwner);
     const obj4 = _modDef12;
-    tmp3.updateVideoStreamId = obj4.debounce((streamId, rtcServerId) => {
+    tmp4.updateVideoStreamId = obj4.debounce((streamId, rtcServerId) => {
       let channelId;
       let guildId;
       let ownerId;
@@ -100,11 +104,11 @@ class StreamRTCConnection extends RTCConnection {
       const obj3 = { type: "RTC_CONNECTION_VIDEO", guildId, channelId, userId: ownerId, streamId, rtcServerId, mediaEngineConnectionId: mediaEngineConnectionId.getMediaEngineConnectionId(), context: constants.STREAM };
       obj2.dispatch(obj3);
     }, 200);
-    const videoStreamStats = tmp3.videoStreamStats;
+    const videoStreamStats = tmp4.videoStreamStats;
     videoStreamStats.start();
-    tmp3.initializeEvents();
-    ApplicationStreamingStore.addChangeListener(tmp3._handleDaveVoiceStatesChange);
-    return tmp3;
+    tmp4.initializeEvents();
+    ApplicationStreamingStore.addChangeListener(tmp4._handleDaveVoiceStatesChange);
+    return tmp4;
   }
   destroy(reason) {
     const videoStreamStats = this.videoStreamStats;
@@ -179,11 +183,21 @@ class StreamRTCConnection extends RTCConnection {
       return null;
     }
   }
+  _stopFragmentAnalytics(arg0) {
+    const self = this;
+    const videoStreamStats = this.videoStreamStats;
+    videoStreamStats.pause();
+    const tmp2 = arg0;
+    if (tmp2) {
+      const videoStreamStats2 = self.videoStreamStats;
+      videoStreamStats2.restartForFragment();
+      const soundshareStats = self.soundshareStats;
+      soundshareStats.restartForFragment();
+    }
+  }
   _restartFragmentAnalytics() {
     const videoStreamStats = this.videoStreamStats;
-    videoStreamStats.restartForFragment();
-    const soundshareStats = this.soundshareStats;
-    soundshareStats.restartForFragment();
+    videoStreamStats.resume();
   }
   getRegion() {
     return this.analyticsContext.streamRegion;
@@ -235,7 +249,7 @@ class StreamRTCConnection extends RTCConnection {
             let analyticsContext = videohook_frames.analyticsContext;
             videohook_frames.screenshareFinishedCount = videohook_frames.screenshareFinishedCount + 1;
             const streamApplicationFromHistory = analyticsContext.getStreamApplicationFromHistory(videohook_frames.screenshareFinishedCount);
-            let obj = closure_1_0(closure_1_2[24]);
+            let obj = closure_1_0(closure_1_2[25]);
             const runningGameAnalytics = obj.getRunningGameAnalytics(streamApplicationFromHistory);
             ({ gameName: closure_26, gameId: closure_27, exe: closure_28, distributor: closure_29 } = runningGameAnalytics);
             const media_session_id = videohook_frames.getMediaSessionId();
@@ -273,9 +287,9 @@ class StreamRTCConnection extends RTCConnection {
               let num12 = quartz_frames;
               let num13 = screencapturekit_frames;
               let num14 = go_live_camera_frames;
-              const track = self(dependencyMap[25]).track;
+              const track = self(dependencyMap[26]).track;
               const SCREENSHARE_FINISHED = constants.SCREENSHARE_FINISHED;
-              self(dependencyMap[25]);
+              self(dependencyMap[26]);
               const tmp2 = self;
               const tmp3 = dependencyMap;
               if (screenshare_frames == null) {
@@ -349,7 +363,7 @@ class StreamRTCConnection extends RTCConnection {
                 str = "native";
               }
               analyticsContext = tmp19.analyticsContext;
-              tmp2Result = tmp2(tmp3[26]);
+              tmp2Result = tmp2(tmp3[27]);
               const merged = Object.assign(tmp);
               track(SCREENSHARE_FINISHED, obj2);
             });
@@ -364,11 +378,11 @@ class StreamRTCConnection extends RTCConnection {
               desktopSource = goLiveSource.desktopSource;
             }
             if (null != desktopSource) {
-              const track = self(dependencyMap[25]).track;
+              const track = self(dependencyMap[26]).track;
               const SOUNDSHARE_ATTACHED = constants.SOUNDSHARE_ATTACHED;
               let desktopSource1;
-              self(dependencyMap[25]);
-              const tmp7 = self(dependencyMap[27]);
+              self(dependencyMap[26]);
+              const tmp7 = self(dependencyMap[28]);
               if (goLiveSource != null) {
                 desktopSource1 = goLiveSource.desktopSource;
               }
@@ -404,13 +418,13 @@ class StreamRTCConnection extends RTCConnection {
               desktopSource = goLiveSource.desktopSource;
             }
             if (null != desktopSource) {
-              const track = self(dependencyMap[25]).track;
+              const track = self(dependencyMap[26]).track;
               const SOUNDSHARE_TRANSMITTING = constants.SOUNDSHARE_TRANSMITTING;
               let desktopSource1;
-              self(dependencyMap[25]);
+              self(dependencyMap[26]);
               const tmp13 = self;
               const tmp14 = dependencyMap;
-              const tmp17 = self(dependencyMap[27]);
+              const tmp17 = self(dependencyMap[28]);
               if (goLiveSource != null) {
                 desktopSource1 = goLiveSource.desktopSource;
               }
@@ -419,7 +433,7 @@ class StreamRTCConnection extends RTCConnection {
               const merged1 = Object.assign(closure_1_1.getSoundshareAnalyticsProperties());
               track(SOUNDSHARE_TRANSMITTING, obj);
               if (null != hookError.getHookError(constants2.SOUND)) {
-                const tmp13Result = tmp13(tmp14[20]);
+                const tmp13Result = tmp13(tmp14[21]);
                 tmp13Result.dispatch({ type: "MEDIA_ENGINE_SOUNDSHARE_TRANSMITTING" });
               }
             }
@@ -447,7 +461,7 @@ class StreamRTCConnection extends RTCConnection {
             if ("soundshare_attach_requested" === type) {
               const errorTimer2 = tmp2.errorTimer;
               errorTimer2.start(closure_2_19, () => {
-                const obj = closure_1_1(closure_1_2[20]);
+                const obj = closure_1_1(closure_1_2[21]);
                 obj.dispatch({ type: "MEDIA_ENGINE_SOUNDSHARE_FAILED", errorMessage: "Sound Hook Failed" });
               });
             } else if ("soundshare_recv_failed" === type) {
@@ -466,7 +480,7 @@ class StreamRTCConnection extends RTCConnection {
                 if (!retry) {
                   const errorTimer = tmp2.errorTimer;
                   errorTimer.stop();
-                  let obj = self(dependencyMap[20]);
+                  let obj = self(dependencyMap[21]);
                   const obj2 = { type: "MEDIA_ENGINE_SOUNDSHARE_FAILED", errorMessage: reason, errorCode: code };
                   obj.dispatch(obj2);
                 }
@@ -475,7 +489,7 @@ class StreamRTCConnection extends RTCConnection {
               if (type.newState === constants4.PLAYING) {
                 const errorTimer3 = tmp2.errorTimer;
                 errorTimer3.stop();
-                const obj3 = self(dependencyMap[20]);
+                const obj3 = self(dependencyMap[21]);
                 obj3.dispatch({ type: "MEDIA_ENGINE_SOUNDSHARE_TRANSMITTING" });
               }
             }
@@ -494,15 +508,30 @@ class StreamRTCConnection extends RTCConnection {
             let nowResult;
             if (!closure_1_1._firstFrameDelivered) {
               closure_1_1._firstFrameDelivered = true;
+              const _HermesInternal = HermesInternal;
+              const combined = "" + AuthenticationStore.getId() + ":" + obj.surveySessionKey;
+              let isOwner = obj.isOwner;
+              if (!isOwner) {
+                const obj2 = self(dependencyMap[29]);
+                isOwner = "active" !== obj2.getState();
+              }
+              if (!isOwner) {
+                isOwner = map.has(combined);
+              }
+              if (!isOwner) {
+                const result = map.set(combined, true);
+                const obj3 = c0(dependencyMap[30]);
+                obj3.fireSurveyAction(c0(dependencyMap[31]).SurveyActionTypes.STREAM_WATCH_STARTED);
+              }
               const streamAnalyticsProperties = obj.getStreamAnalyticsProperties();
-              ({ guild_id: obj2.guild_id, channel_id: obj2.channel_id, rtc_connection_id: obj2.rtc_connection_id, media_session_id: obj2.media_session_id, parent_media_session_id: obj2.parent_media_session_id } = streamAnalyticsProperties);
-              const obj4 = { guild_id: null, channel_id: null, rtc_connection_id: null, media_session_id: null, parent_media_session_id: null, num_viewers: closure_1_1.analyticsContext.numViewers, time_connected_to_first_frame_delivered: closure_1_1.getDuration(), time_total_to_first_frame: nowResult - closure_1_1.getCreatedTime(), time_remote_user_to_video_stream_created: NumberResult, time_video_stream_created_to_video_data_received: NumberResult1, time_video_data_received_to_video_source_delivered_frame: NumberResult2, time_remote_user_to_mls_external_sender_updated: NumberResult3, time_remote_user_to_secure_frame_remote_key_ratchet_set: NumberResult4, time_remote_user_to_secure_frame_local_key_ratchet_set: NumberResult5, time_remote_user_to_first_frame_decrypted: NumberResult6 };
-              const track = self(dependencyMap[25]).track;
+              ({ guild_id: obj4.guild_id, channel_id: obj4.channel_id, rtc_connection_id: obj4.rtc_connection_id, media_session_id: obj4.media_session_id, parent_media_session_id: obj4.parent_media_session_id } = streamAnalyticsProperties);
+              const obj6 = { guild_id: null, channel_id: null, rtc_connection_id: null, media_session_id: null, parent_media_session_id: null, num_viewers: closure_1_1.analyticsContext.numViewers, time_connected_to_first_frame_delivered: closure_1_1.getDuration(), time_total_to_first_frame: nowResult - closure_1_1.getCreatedTime(), time_remote_user_to_video_stream_created: NumberResult, time_video_stream_created_to_video_data_received: NumberResult1, time_video_data_received_to_video_source_delivered_frame: NumberResult2, time_remote_user_to_mls_external_sender_updated: NumberResult3, time_remote_user_to_secure_frame_remote_key_ratchet_set: NumberResult4, time_remote_user_to_secure_frame_local_key_ratchet_set: NumberResult5, time_remote_user_to_first_frame_decrypted: NumberResult6 };
+              const track = self(dependencyMap[26]).track;
               const RECEIVER_FIRST_FRAME_DELIVERED = constants.RECEIVER_FIRST_FRAME_DELIVERED;
-              self(dependencyMap[25]);
-              const obj3 = c0(dependencyMap[28]);
+              self(dependencyMap[26]);
+              const obj5 = c0(dependencyMap[32]);
               NumberResult = null;
-              nowResult = obj3.now();
+              nowResult = obj5.now();
               if (undefined !== remoteVideoStreamCreatedTimestamp.remoteVideoStreamCreatedTimestamp) {
                 NumberResult = null;
                 if (undefined !== remoteVideoStreamCreatedTimestamp.remoteUserCreatedTimestamp) {
@@ -558,7 +587,7 @@ class StreamRTCConnection extends RTCConnection {
                   NumberResult6 = Number(remoteVideoStreamCreatedTimestamp.firstFrameDecryptedTimestamp - remoteVideoStreamCreatedTimestamp.remoteUserCreatedTimestamp);
                 }
               }
-              track(RECEIVER_FIRST_FRAME_DELIVERED, obj4);
+              track(RECEIVER_FIRST_FRAME_DELIVERED, obj6);
             }
           });
         }
@@ -573,9 +602,9 @@ class StreamRTCConnection extends RTCConnection {
             const streamAnalyticsProperties = closure_1_1.getStreamAnalyticsProperties();
             const obj = { guild_id: streamAnalyticsProperties.guild_id, channel_id: streamAnalyticsProperties.channel_id, rtc_connection_id: streamAnalyticsProperties.rtc_connection_id, media_session_id: streamAnalyticsProperties.media_session_id, parent_media_session_id: streamAnalyticsProperties.parent_media_session_id, time_local_user_to_video_receivers_set: NumberResult, time_local_user_to_mls_external_sender_updated: NumberResult1, time_local_user_to_secure_frame_remote_key_ratchet_set: NumberResult2, time_local_user_to_secure_frame_local_key_ratchet_set: NumberResult3, time_local_user_to_first_frame_encrypted: NumberResult4 };
             NumberResult = null;
-            const track = self(dependencyMap[25]).track;
+            const track = self(dependencyMap[26]).track;
             const STREAMER_FIRST_FRAME_ENCRYPTED = constants.STREAMER_FIRST_FRAME_ENCRYPTED;
-            self(dependencyMap[25]);
+            self(dependencyMap[26]);
             if (undefined !== videoReceiversSetTimestamp.videoReceiversSetTimestamp) {
               NumberResult = null;
               if (undefined !== videoReceiversSetTimestamp.localUserCreatedTimestamp) {
@@ -642,24 +671,24 @@ class StreamRTCConnection extends RTCConnection {
     });
     this.on(require("RTCConnectionEvent").RTCConnectionEvent.VideoSourceQualityChanged, (guildId, channelId, senderUserId, arg3, maxFrameRate, context) => {
       let tmp5;
-      id = id.getId();
+      const id = AuthenticationStore.getId();
       const obj = { type: "MEDIA_ENGINE_VIDEO_SOURCE_QUALITY_CHANGED", guildId, channelId, senderUserId, maxResolution: tmp5, maxFrameRate, context };
       tmp5 = arg3;
-      const dispatch = self(dependencyMap[20]).dispatch;
-      self(dependencyMap[20]);
+      const dispatch = self(dependencyMap[21]).dispatch;
+      self(dependencyMap[21]);
       const tmp2 = self;
       const tmp3 = dependencyMap;
       if (senderUserId === id) {
-        tmp5 = tmp2(tmp3[29])("StreamRTCConnection", guildId, arg3, maxFrameRate);
+        tmp5 = tmp2(tmp3[33])("StreamRTCConnection", guildId, arg3, maxFrameRate);
       }
       dispatch(obj);
     });
     this.on(require("RTCConnectionEvent").RTCConnectionEvent.SecureFramesUpdate, () => {
-      const obj = self(dependencyMap[20]);
+      const obj = self(dependencyMap[21]);
       obj.dispatch({ type: "RTC_CONNECTION_SECURE_FRAMES_UPDATE" });
     });
     this.on(require("RTCConnectionEvent").RTCConnectionEvent.RosterMapUpdate, (userIds) => {
-      const obj = self(dependencyMap[20]);
+      const obj = self(dependencyMap[21]);
       const obj2 = { type: "RTC_CONNECTION_ROSTER_MAP_UPDATE", userIds };
       obj.dispatch(obj2);
     });
@@ -774,14 +803,14 @@ class StreamRTCConnection extends RTCConnection {
     } else {
       codecUsageStats = getCodecUsageStats("receiver", ownerId);
     }
-    const _default = obj6(obj2[31]).default;
+    const _default = obj6(obj2[35]).default;
     const tmp6 = obj2;
     obj2 = { stream_application_name: _default.getApplicationNames() };
     const tmp5 = obj6;
     if (self.isOwner) {
       let obj3 = { clips_enabled: tmp5Result.isClipsEnabled(), clips_buffer_length: tmp7.clipsLength };
       let obj4 = obj3;
-      tmp5Result = tmp5(tmp6[32]);
+      tmp5Result = tmp5(tmp6[36]);
     } else {
       obj4 = {};
     }
@@ -818,7 +847,7 @@ class StreamRTCConnection extends RTCConnection {
         tmp = null;
         obj3 = CrossPlatformNativeUtilsDefault;
         if (self.isOwner) {
-          tmp = tmp30(5577)();
+          tmp = tmp30(5726)();
         }
         tmp30Result = CrossPlatformNativeUtilsDefault;
         push(obj);
@@ -854,7 +883,7 @@ class StreamRTCConnection extends RTCConnection {
         tmp2 = null;
         const tmp30 = importDefault;
         if (self.isOwner) {
-          tmp2 = tmp30(5577)();
+          tmp2 = tmp30(5726)();
         }
         const result = set(item, obj);
       }

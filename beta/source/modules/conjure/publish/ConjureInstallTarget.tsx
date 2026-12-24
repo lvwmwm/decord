@@ -1,11 +1,11 @@
-// Module ID: 10870
-// Function ID: 10871
+// Module ID: 11070
+// Function ID: 11071
 // Name: ConjureInstallTarget
-// Dependencies: [5, 7814, 2]
+// Dependencies: [5, 7982, 2]
 // Exports: claimConjureInstallGuild, conjureInstallGuildId, repairConjureGuildHints
 
-// Module 10870 (ConjureInstallTarget)
-import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
+// Module 11070 (ConjureInstallTarget)
+import ConjureActionCreators from "ConjureActionCreators" /* 7982 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -26,7 +26,7 @@ let obj = function _claimConjureInstallGuild() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -61,7 +61,7 @@ let obj = function _claimConjureInstallGuild() {
             return { value, done: true };
           }
           c2 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp8) {
           c2 = 3;
           throw tmp8;
@@ -87,7 +87,7 @@ obj = function _repairConjureGuildHints() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -118,7 +118,7 @@ obj = function _repairConjureGuildHints() {
             return { value, done: true };
           }
           c2 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp7) {
           c2 = 3;
           throw tmp7;

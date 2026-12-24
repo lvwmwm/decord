@@ -1,14 +1,14 @@
-// Module ID: 9592
-// Function ID: 9593
+// Module ID: 9783
+// Function ID: 9784
 // Name: PlaystationNeutralIcon
-// Dependencies: [19, 21, 575, 5957, 9593, 2]
+// Dependencies: [19, 21, 575, 6118, 9784, 2]
 // Exports: PlaystationNeutralIcon
 
-// Module 9592 (PlaystationNeutralIcon)
+// Module 9783 (PlaystationNeutralIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 9593 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 9784 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

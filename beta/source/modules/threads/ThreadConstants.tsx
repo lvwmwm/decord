@@ -1,12 +1,12 @@
-// Module ID: 1112
-// Function ID: 1113
+// Module ID: 1113
+// Function ID: 1114
 // Name: ThreadConstants
-// Dependencies: [1071, 1113, 2]
+// Dependencies: [1071, 1114, 2]
 // Exports: getThreadNotificationOptions
 
-// Module 1112 (ThreadConstants)
+// Module 1113 (ThreadConstants)
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1113 */;
+import intl4 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const AbortCodes = Constants.AbortCodes;

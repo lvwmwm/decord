@@ -1,24 +1,26 @@
-// Module ID: 11493
-// Function ID: 11494
+// Module ID: 11913
+// Function ID: 11914
 // Name: UploadPreviewActionSheet
-// Dependencies: [32, 19, 17, 1071, 7654, 21, 5244, 575, 38, 6570, 1500, 1634, 5771, 11494, 5671, 6583, 11495, 1381, 1258, 5953, 6581, 7653, 6996, 5761, 5762, 8953, 11511, 6948, 6857, 11522, 1113, 6856, 11524, 6812, 11526, 5776, 5978, 2]
+// Dependencies: [32, 19, 17, 1071, 7817, 21, 5396, 575, 38, 6733, 1503, 1637, 5932, 11914, 5832, 6746, 11915, 1383, 1259, 10181, 6114, 6744, 7816, 7159, 5922, 5923, 9140, 11931, 7111, 7020, 11942, 1114, 7019, 11944, 6975, 11946, 5937, 6139, 2]
 // Exports: default
 
-// Module 11493 (UploadPreviewActionSheet)
+// Module 11913 (UploadPreviewActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import utils_UploadUtils from "utils/UploadUtils" /* 6581 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
-import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11494 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11495 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import utils_UploadUtils from "utils/UploadUtils" /* 6744 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7817 */;
+import MediaDraftAnalytics from "MediaDraftAnalytics" /* 10181 */;
+import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11914 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11915 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let cropRect;
@@ -29,8 +31,6 @@ let hasOwnProperty;
 let metroRequire;
 let obj2;
 let obj3;
-let tmp2;
-const PlatformUtils = tmp2(1381);
 ({ Image: hasOwnProperty, View: metroRequire } = react_native);
 const AnalyticEvents = Constants.AnalyticEvents;
 const ACTION_SHEET_MAX_WIDTH = ActionSheetConstants.ACTION_SHEET_MAX_WIDTH;
@@ -46,7 +46,7 @@ let result = size.fileFinishedImporting("modules/media_uploads/native/UploadPrev
 
 export default function UploadPreviewActionSheet(onAdd) {
   let _undefined;
-  let c14;
+  let c15;
   let intl;
   let intl2;
   let intl3;
@@ -66,6 +66,7 @@ export default function UploadPreviewActionSheet(onAdd) {
   const onEdit = onAdd.onEdit;
   const onRemove = onAdd.onRemove;
   ({ onUpdate: _slicedToArray, onSetThumbnail, onClose: react, spoiler } = onAdd);
+  const analyticsLocation = onAdd.analyticsLocation;
   let flag = onAdd.disableAddDescription;
   const onAddDescription = onAdd.onAddDescription;
   if (flag === undefined) {
@@ -73,17 +74,17 @@ export default function UploadPreviewActionSheet(onAdd) {
   }
   const upload = onAdd.upload;
   const source = onAdd.source;
-  let item;
+  let isVideo;
   let width;
-  c14 = undefined;
+  c15 = undefined;
   const disableSpoiler = onAdd.disableSpoiler;
-  let tmp = item();
-  let closure_8 = tmp;
+  let tmp = isVideo();
+  let closure_9 = tmp;
   const id = upload.id;
-  const isVideo = upload.isVideo;
+  isVideo = upload.isVideo;
   ({ isImage, isThumbnail } = upload);
-  let tmp2 = undefined !== isThumbnail && isThumbnail;
-  item = upload.item;
+  const tmp2 = undefined !== isThumbnail && isThumbnail;
+  const item = upload.item;
   let mimeType;
   if ("" !== upload.mimeType) {
     mimeType = upload.mimeType;
@@ -96,7 +97,7 @@ export default function UploadPreviewActionSheet(onAdd) {
   const bottom = onEdit(onRemove[11])().bottom;
   const tmp9 = onEdit(onRemove[12])(() => {
     const obj = trackMediaDraftActionsOpened;
-    const result = obj.trackMediaDraftActionsOpened(upload, source);
+    const result = obj.trackMediaDraftActionsOpened(upload, source, analyticsLocation);
     return () => {
       if (closure_1_4 != null) {
         tmp();
@@ -108,7 +109,7 @@ export default function UploadPreviewActionSheet(onAdd) {
   size = react.useMemo(() => {
     let height;
     ({ height, width } = item);
-    const width1 = Math.min(width, ACTION_SHEET_MAX_WIDTH) - 2 * closure_8.contentContainer.padding - 2 * closure_8.imageWrap.padding;
+    const width1 = Math.min(width, ACTION_SHEET_MAX_WIDTH) - 2 * closure_9.contentContainer.padding - 2 * closure_9.imageWrap.padding;
     if (null != height) {
       if (null != width) {
         if (0 !== height) {
@@ -133,7 +134,7 @@ export default function UploadPreviewActionSheet(onAdd) {
       tmp2(id);
     }
   }, items1);
-  const items3 = [onEdit, item, mimeType];
+  const items3 = [onEdit, item, mimeType, analyticsLocation];
   const callback1 = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     obj.hideActionSheet();
@@ -146,7 +147,6 @@ export default function UploadPreviewActionSheet(onAdd) {
     let tmp6;
     let tmp7;
     let tmp = onEdit;
-    let tmp2 = onRemove;
     let obj = onEdit(onRemove[14]);
     obj.hideActionSheet();
     width = item.width;
@@ -168,7 +168,7 @@ export default function UploadPreviewActionSheet(onAdd) {
     size = { uri, freeStyleCropEnabled: true, width: tmp6, height: tmp7 };
     tmp6 = undefined;
     const launchCropper = tmp(tmp2[15]).launchCropper;
-    tmp(tmp2[15]);
+    tmp(onRemove[15]);
     if (null != width) {
       if (width > 0) {
         tmp6 = width;
@@ -207,19 +207,19 @@ export default function UploadPreviewActionSheet(onAdd) {
         tmp7 = tmp12;
         tmp6 = tmp8;
       }
-      const obj2 = { outcome: "saved", cropped: tmp7, rotated: tmp6, mime_type: mimeType, duration_ms: diff };
+      const obj2 = { outcome: "saved", cropped: tmp7, rotated: tmp6, mime_type: mimeType, duration_ms: diff, location: analyticsLocation };
       const obj3 = AnalyticsUtilsDefault;
       obj3.track(AnalyticEvents.MEDIA_DRAFT_EDITOR_SESSION_COMPLETED, obj2);
       c3 = true;
-      const tmp18 = AnalyticEvents;
-      const tmp19 = mimeType;
+      const tmp17 = mimeType;
+      const tmp18 = analyticsLocation;
       if (onEdit != null) {
         onEdit(result);
       }
       if (closure_2) {
-        const obj4 = { cropped: tmp7, rotated: tmp6, mime_type: tmp19 };
-        const tmp17Result = AnalyticsUtilsDefault;
-        tmp17Result.track(tmp18.MEDIA_DRAFT_EDITED, obj4);
+        const obj4 = { cropped: tmp7, rotated: tmp6, mime_type: tmp17 };
+        const tmp2Result2 = MediaDraftAnalytics;
+        const result1 = tmp2Result2.trackMediaDraftEdited(obj4, tmp18);
       }
     });
     nextPromise.catch((error) => {
@@ -233,7 +233,7 @@ export default function UploadPreviewActionSheet(onAdd) {
           str = "canceled";
         }
         const _Date = Date;
-        const obj = { outcome: str, mime_type: mimeType, duration_ms: Date.now() - closure_4 };
+        const obj = { outcome: str, mime_type: mimeType, duration_ms: Date.now() - closure_4, location: analyticsLocation };
         track(MEDIA_DRAFT_EDITOR_SESSION_COMPLETED, obj);
       }
       if ("E_PICKER_CANCELLED" !== error.code) {
@@ -252,7 +252,7 @@ export default function UploadPreviewActionSheet(onAdd) {
   let tmp15 = !tmp2 && !disableSpoiler;
   let tmp22Result11 = null != onSetThumbnail;
   let tmp17 = _slicedToArray(obj.useState(undefined), 2);
-  [tmp18, c14] = tmp17;
+  [tmp18, c15] = tmp17;
   let sum2;
   if (null != tmp18) {
     const sum = tmp18 + bottom;
@@ -263,10 +263,10 @@ export default function UploadPreviewActionSheet(onAdd) {
     isImage = null != onEdit;
   }
   let obj2 = { scrollable: true, startHeight: sum2, children: null };
-  const BottomSheet = tmp7(tmp5[21]).BottomSheet;
+  const BottomSheet = tmp7(tmp5[22]).BottomSheet;
   let obj3 = { contentContainerStyle: obj4, children: null };
   obj4 = { padding: tmp4(tmp5[7]).space.PX_16, paddingBottom: bottom };
-  const BottomSheetScrollView = tmp7(tmp5[22]).BottomSheetScrollView;
+  const BottomSheetScrollView = tmp7(tmp5[23]).BottomSheetScrollView;
   const obj5 = {
     spacing: 16,
     onLayout(nativeEvent) {
@@ -274,10 +274,10 @@ export default function UploadPreviewActionSheet(onAdd) {
     },
     children: null
   };
-  const Stack = tmp7(tmp5[23]).Stack;
+  const Stack = tmp7(tmp5[24]).Stack;
   const items5 = [, , , ];
   const obj6 = { variant: "body-md/semibold", children: item.filename };
-  items5[0] = id(tmp7(onRemove[24]).Text, obj6);
+  items5[0] = closure_9(tmp7(onRemove[25]).Text, obj6);
   const obj7 = { style: tmp.imageWrap, children: null };
   const obj8 = { style: items6, children: null };
   items6 = [tmp.imageContainer, { width: size.width, height: size.height }];
@@ -292,18 +292,18 @@ export default function UploadPreviewActionSheet(onAdd) {
         size1 = { width: null, height: null };
         ({ width: obj12.width, height: obj12.height } = size);
         obj10 = { uri: item.uri };
-        tmp22Result = tmp22(tmp7(tmp5[25]).VideoComponent, obj9);
+        tmp22Result = tmp22(tmp7(tmp5[26]).VideoComponent, obj9);
       }
       const items7 = [tmp22Result, ];
       let tmp22Result7 = null != memo && "" !== memo;
       if (tmp22Result7) {
         const obj11 = { label: memo };
-        tmp22Result7 = tmp22(tmp7(tmp5[26]).Caption, obj11);
+        tmp22Result7 = tmp22(tmp7(tmp5[27]).Caption, obj11);
       }
       items7[1] = tmp22Result7;
       obj8.children = items7;
-      obj7.children = isVideo(upload, obj8);
-      items5[1] = id(upload, obj7);
+      obj7.children = id(analyticsLocation, obj8);
+      items5[1] = closure_9(analyticsLocation, obj7);
       if (!(isImage && !flag)) {
         if (!tmp15) {
           let tmp23Result;
@@ -313,65 +313,65 @@ export default function UploadPreviewActionSheet(onAdd) {
           }
           items5[2] = tmp23Result;
           if (null != onRemove) {
-            const obj13 = { icon: id(tmp7(onRemove[36]).TrashIcon, { size: "sm", color: "control-primary-text-default" }), text: intl6.string(tmp7(onRemove[30]).t["40jBO/"]), onPress: callback, variant: "destructive" };
-            const Button2 = tmp7(tmp5[35]).Button;
-            intl6 = tmp7(tmp5[30]).intl;
+            const obj13 = { icon: closure_9(tmp7(onRemove[37]).TrashIcon, { size: "sm", color: "control-primary-text-default" }), text: intl6.string(tmp7(onRemove[31]).t["40jBO/"]), onPress: callback, variant: "destructive" };
+            const Button2 = tmp7(tmp5[36]).Button;
+            intl6 = tmp7(tmp5[31]).intl;
             tmp22Result8 = tmp22(Button2, obj13);
           } else {
             tmp22Result8 = null;
             if (null != onAdd) {
-              const obj14 = { icon: id(tmp7(onRemove[29]).ImageFileIcon, { size: "sm", color: "control-primary-text-default" }), text: intl5.string(tmp7(onRemove[30]).t.s7oPyG), onPress: callback1 };
-              const Button = tmp7(tmp5[35]).Button;
-              intl5 = tmp7(tmp5[30]).intl;
+              const obj14 = { icon: closure_9(tmp7(onRemove[30]).ImageFileIcon, { size: "sm", color: "control-primary-text-default" }), text: intl5.string(tmp7(onRemove[31]).t.s7oPyG), onPress: callback1 };
+              const Button = tmp7(tmp5[36]).Button;
+              intl5 = tmp7(tmp5[31]).intl;
               tmp22Result8 = tmp22(Button, obj14);
             }
           }
           items5[3] = tmp22Result8;
           obj5.children = items5;
-          obj3.children = isVideo(Stack, obj5);
-          obj2.children = id(BottomSheetScrollView, obj3);
-          return id(BottomSheet, obj2);
+          obj3.children = id(Stack, obj5);
+          obj2.children = closure_9(BottomSheetScrollView, obj3);
+          return closure_9(BottomSheet, obj2);
         }
       }
       let tmp22Result9 = null;
-      const TableRowGroup = tmp7(tmp5[27]).TableRowGroup;
+      const TableRowGroup = tmp7(tmp5[28]).TableRowGroup;
       if (isImage && !flag) {
-        const obj15 = { icon: id(tmp7(onRemove[29]).ImageFileIcon, {}), onPress: onAddDescription, label: intl.string(tmp7(onRemove[30]).t["5S2AK+"]), arrow: true };
-        const TableRow = tmp7(tmp5[28]).TableRow;
-        intl = tmp7(tmp5[30]).intl;
+        const obj15 = { icon: closure_9(tmp7(onRemove[30]).ImageFileIcon, {}), onPress: onAddDescription, label: intl.string(tmp7(onRemove[31]).t["5S2AK+"]), arrow: true };
+        const TableRow = tmp7(tmp5[29]).TableRow;
+        intl = tmp7(tmp5[31]).intl;
         tmp22Result9 = tmp22(TableRow, obj15);
       }
       const items8 = [tmp22Result9, , , ];
       let tmp22Result10 = null;
       if (tmp15) {
         const obj16 = {
-          icon: id(tmp7(onRemove[32]).SpoilerIcon, {}),
+          icon: closure_9(tmp7(onRemove[33]).SpoilerIcon, {}),
           onPress: function markSpoiler() {
                   const obj = ActionSheetActionCreatorsDefault;
                   obj.hideActionSheet();
                   const obj2 = { spoiler: !spoiler };
                   _slicedToArray(obj2);
                 },
-          label: intl2.string(tmp7(onRemove[30]).t["gsI+xC"]),
+          label: intl2.string(tmp7(onRemove[31]).t["gsI+xC"]),
           checked: spoiler
         };
-        const TableCheckboxRow = tmp7(tmp5[31]).TableCheckboxRow;
-        intl2 = tmp7(tmp5[30]).intl;
+        const TableCheckboxRow = tmp7(tmp5[32]).TableCheckboxRow;
+        intl2 = tmp7(tmp5[31]).intl;
         tmp22Result10 = tmp22(TableCheckboxRow, obj16);
       }
       items8[1] = tmp22Result10;
       if (tmp22Result11) {
-        const obj17 = { icon: id(tmp7(onRemove[33]).ImageIcon, {}), label: intl3.string(tmp7(onRemove[30]).t.ews2pj), onPress: onSetThumbnail, checked: tmp2 };
-        const TableCheckboxRow2 = tmp7(tmp5[31]).TableCheckboxRow;
-        intl3 = tmp7(tmp5[30]).intl;
+        const obj17 = { icon: closure_9(tmp7(onRemove[34]).ImageIcon, {}), label: intl3.string(tmp7(onRemove[31]).t.ews2pj), onPress: onSetThumbnail, checked: tmp2 };
+        const TableCheckboxRow2 = tmp7(tmp5[32]).TableCheckboxRow;
+        intl3 = tmp7(tmp5[31]).intl;
         tmp22Result11 = tmp22(TableCheckboxRow2, obj17);
       }
       items8[2] = tmp22Result11;
       let tmp22Result12 = null;
       if (isImage) {
-        const obj18 = { icon: id(tmp7(onRemove[34]).PencilSparkleIcon, {}), onPress: callback2, label: intl4.string(tmp7(onRemove[30]).t.b0y3DL), arrow: true };
-        const TableRow2 = tmp7(tmp5[28]).TableRow;
-        intl4 = tmp7(tmp5[30]).intl;
+        const obj18 = { icon: closure_9(tmp7(onRemove[35]).PencilSparkleIcon, {}), onPress: callback2, label: intl4.string(tmp7(onRemove[31]).t.b0y3DL), arrow: true };
+        const TableRow2 = tmp7(tmp5[29]).TableRow;
+        intl4 = tmp7(tmp5[31]).intl;
         tmp22Result12 = tmp22(TableRow2, obj18);
       }
       const obj19 = { hasIcons: true, children: items8 };

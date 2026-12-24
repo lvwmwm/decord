@@ -1,21 +1,21 @@
-// Module ID: 14185
-// Function ID: 14186
+// Module ID: 14565
+// Function ID: 14566
 // Name: BoostedGuildTierProgressCircle
-// Dependencies: [19, 17, 1071, 21, 5244, 575, 14186, 14190, 14191, 14192, 8521, 5958, 8515, 13628, 5762, 2]
+// Dependencies: [19, 17, 1071, 21, 5396, 575, 14566, 14570, 14571, 14572, 8691, 6119, 8685, 14031, 5923, 2]
 // Exports: default
 
-// Module 14185 (BoostedGuildTierProgressCircle)
+// Module 14565 (BoostedGuildTierProgressCircle)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8515 */;
-import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8521 */;
-import ProgressCircleDefault from "ProgressCircle" /* 13628 */;
-import Tier048Px from "Tier048Px" /* 14186 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8685 */;
+import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8691 */;
+import ProgressCircleDefault from "ProgressCircle" /* 14031 */;
+import Tier048Px from "Tier048Px" /* 14566 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -75,17 +75,17 @@ export default function BoostedGuildTierProgressCircle(arg0) {
       if (guild.premiumTier !== hasOwnProperty.NONE) {
         const premiumTier = guild.premiumTier;
         if (hasOwnProperty.TIER_1 === premiumTier) {
-          tmp2Result4 = tmp2(14190);
+          tmp2Result4 = tmp2(14570);
         } else if (hasOwnProperty.TIER_2 === premiumTier) {
-          tmp2Result4 = tmp2(14191);
+          tmp2Result4 = tmp2(14571);
         } else if (hasOwnProperty.TIER_3 === premiumTier) {
-          tmp2Result4 = tmp2(14192);
+          tmp2Result4 = tmp2(14572);
         }
       }
       const obj5 = { source: tmp2Result4, style: tmp.guildTierIcon, accessibilityElementsHidden: true, importantForAccessibility: "no" };
       const items = [metroRequire(tmp12, obj5), ];
       const obj6 = { style: tmp.guildTierName, variant: "body-xs/semibold", color: "interactive-text-active", children: tmp19Result.getTierName(guild.premiumTier) };
-      const Text = tmp19(5762).Text;
+      const Text = tmp19(5923).Text;
       tmp19Result = GuildBoostingUtils;
       items[1] = metroRequire(Text, obj6);
       obj4.children = items;

@@ -1,14 +1,14 @@
-// Module ID: 1243
-// Function ID: 1244
+// Module ID: 1244
+// Function ID: 1245
 // Name: ClientThemesTypes
-// Dependencies: [1196, 1244, 1197, 2, 5252]
+// Dependencies: [1197, 1245, 1198, 2, 5404]
 // Exports: getProtoThemeFromBaseTheme
 
-// Module 1243 (ClientThemesTypes)
-import ThemeConstants from "ThemeConstants" /* 1196 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import design_shared from "design/shared" /* 5252 */;
+// Module 1244 (ClientThemesTypes)
+import ThemeConstants from "ThemeConstants" /* 1197 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import design_shared from "design/shared" /* 5404 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = ThemeConstants.PROTO_THEME_MAP_WEB_REFRESH;

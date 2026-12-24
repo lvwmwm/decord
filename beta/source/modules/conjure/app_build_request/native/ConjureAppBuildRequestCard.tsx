@@ -1,22 +1,22 @@
-// Module ID: 19464
-// Function ID: 19465
+// Module ID: 19784
+// Function ID: 19785
 // Name: ConjureAppBuildRequestCard
-// Dependencies: [32, 19, 17, 21, 5244, 575, 19297, 1113, 4381, 19145, 5762, 8106, 6941, 6948, 6857, 5671, 19465, 7455, 5761, 10886, 6831, 12503, 5776, 2]
+// Dependencies: [32, 19, 17, 21, 5396, 575, 19624, 1114, 4497, 11156, 5923, 8271, 7104, 7111, 7020, 5832, 19785, 7618, 5922, 11298, 6994, 12966, 5937, 2]
 // Exports: default
 
-// Module 19464 (ConjureAppBuildRequestCard)
+// Module 19784 (ConjureAppBuildRequestCard)
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import AppsIcon2 from "AppsIcon" /* 6831 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 10886 */;
-import ConjureAppBuildRequest from "ConjureAppBuildRequest" /* 19297 */;
-import ConjureAppBuildRequestProjectsSheetDefault from "ConjureAppBuildRequestProjectsSheet" /* 19465 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5832 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import AppsIcon2 from "AppsIcon" /* 6994 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11298 */;
+import ConjureAppBuildRequest from "ConjureAppBuildRequest" /* 19624 */;
+import ConjureAppBuildRequestProjectsSheetDefault from "ConjureAppBuildRequestProjectsSheet" /* 19785 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -111,7 +111,7 @@ export default function ConjureAppBuildRequestCard(arg0) {
     publishAfterUpdate = conjureAppBuildRequestForm.publishAfterUpdate;
   }
   const intl = tmp2(tmp3[7]).intl;
-  const stringResult = intl.string(require("module_4381")["29gr8j"]);
+  const stringResult = intl.string(require("module_4497")["29gr8j"]);
   react = stringResult;
   if (failed) {
     let summary;
@@ -131,7 +131,7 @@ export default function ConjureAppBuildRequestCard(arg0) {
     obj5 = { variant: "body-md/semibold", color: "text-strong", accessibilityRole: "header", children: summary };
     const tmp10Result = require("ConjureNativeCardSurface");
     items = [closure_7(closure_6, obj4), ];
-    const obj6 = { variant: "tertiary", size: "sm", icon: closure_7(tmp2(tmp3[12]).XSmallIcon, { size: "sm" }), onPress: conjureAppBuildRequestForm.dismiss, accessibilityLabel: intl2.string(require("module_4381").KQUuAZ) };
+    const obj6 = { variant: "tertiary", size: "sm", icon: closure_7(tmp2(tmp3[12]).XSmallIcon, { size: "sm" }), onPress: conjureAppBuildRequestForm.dismiss, accessibilityLabel: intl2.string(require("module_4497").KQUuAZ) };
     const IconButton = tmp2(tmp3[11]).IconButton;
     intl2 = tmp2(tmp3[7]).intl;
     items[1] = closure_7(IconButton, obj6);
@@ -140,7 +140,7 @@ export default function ConjureAppBuildRequestCard(arg0) {
       let tmp17Result;
       const tmp19 = closure_9;
       if (0 === conjureAppBuildRequestForm.projects.length) {
-        const obj7 = { variant: "body-sm/normal", color: "text-muted", children: intl4.string(require("module_4381").TbbzW5) };
+        const obj7 = { variant: "body-sm/normal", color: "text-muted", children: intl4.string(require("module_4497").TbbzW5) };
         const Text = tmp2(tmp3[10]).Text;
         intl4 = tmp2(tmp3[7]).intl;
         tmp17Result = tmp17(Text, obj7);
@@ -183,7 +183,7 @@ export default function ConjureAppBuildRequestCard(arg0) {
       }
       const items2 = [tmp17Result, ];
       const obj10 = {
-        label: intl5.string(require("module_4381").XZNsDA),
+        label: intl5.string(require("module_4497").XZNsDA),
         value: null,
         onChange: null,
         maxLength: tmp2(tmp3[6]).CONJURE_APP_BUILD_PROMPT_MAX_LENGTH,

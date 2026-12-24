@@ -1,10 +1,11 @@
-// Module ID: 5402
-// Function ID: 5403
+// Module ID: 5527
+// Function ID: 5528
 // Name: GraphicTypes
-// Dependencies: [2]
-// Exports: isAnimatedAsset, isImage, isRive
+// Dependencies: [5528, 2]
+// Exports: getGraphicOwnAspectRatio, isAnimatedAsset, isIllustration, isImage, isRive
 
-// Module 5402 (GraphicTypes)
+// Module 5527 (GraphicTypes)
+import _mod5528 from "module_5528" /* 5528 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/design/components/Graphic/GraphicTypes.native.tsx");
@@ -17,4 +18,18 @@ export function isRive(merged) {
 }
 export function isAnimatedAsset(graphic) {
   return "animated-asset" === graphic.type;
+}
+export function isIllustration(graphic) {
+  return "illustration" === graphic.type;
+}
+export function getGraphicOwnAspectRatio(graphic) {
+  let animatedAssetAspectRatio;
+  if ("animated-asset" === graphic.type) {
+    const obj2 = _mod5528;
+    animatedAssetAspectRatio = obj2.getAnimatedAssetAspectRatio(graphic.animation);
+  } else if ("illustration" === graphic.type) {
+    const obj = _mod5528;
+    animatedAssetAspectRatio = obj.getIllustrationAspectRatio(graphic.illustration);
+  }
+  return animatedAssetAspectRatio;
 }

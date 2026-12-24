@@ -1,18 +1,18 @@
-// Module ID: 15046
-// Function ID: 15047
+// Module ID: 15435
+// Function ID: 15436
 // Name: UserProfileWidgetExpandableItems
-// Dependencies: [32, 19, 17, 21, 5244, 575, 5762, 1113, 2]
+// Dependencies: [32, 19, 17, 21, 5396, 575, 5923, 1114, 2]
 // Exports: WidgetViewMoreButton, useExpandableItems
 
-// Module 15046 (UserProfileWidgetExpandableItems)
+// Module 15435 (UserProfileWidgetExpandableItems)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import intl2 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5923 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -50,10 +50,10 @@ export function WidgetViewMoreButton(hiddenCount) {
     const intl = intl2.intl;
     const tmp5 = Pressable;
     if (expanded) {
-      let stringResult = intl.string(tmp7(1113).t["6MwJo/"]);
+      let stringResult = intl.string(tmp7(1114).t["6MwJo/"]);
     } else {
       const obj = { numberOfItems: hiddenCount };
-      stringResult = intl.formatToPlainString(tmp7(1113).t.zr0Y5R, obj);
+      stringResult = intl.formatToPlainString(tmp7(1114).t.zr0Y5R, obj);
     }
     tmp4Result = tmp4(tmp5, obj2);
   }

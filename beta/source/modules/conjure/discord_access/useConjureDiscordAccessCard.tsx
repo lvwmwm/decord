@@ -1,18 +1,18 @@
-// Module ID: 19478
-// Function ID: 19479
+// Module ID: 19798
+// Function ID: 19799
 // Name: useConjureDiscordAccessCard
-// Dependencies: [5, 32, 19, 7807, 5423, 1113, 4381, 504, 7814, 5251, 2]
+// Dependencies: [5, 32, 19, 7975, 5550, 1114, 4497, 504, 7982, 5403, 2]
 // Exports: default
 
-// Module 19478 (useConjureDiscordAccessCard)
-import intl4 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import shared from "shared" /* 5251 */;
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5423 */;
+// Module 19798 (useConjureDiscordAccessCard)
+import intl4 from "intl" /* 1114 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import shared from "shared" /* 5403 */;
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5550 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7807 */;
+import ConjureChatStore from "ConjureChatStore" /* 7975 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -26,10 +26,10 @@ function conjureDiscordAccessAnswer(messages, arg1, stateFromStores1) {
     return null;
   } else {
     const intl = intl4.intl;
-    const stringResult = intl.string(_modDef4381.Mt9ElY);
+    const stringResult = intl.string(_modDef4497.Mt9ElY);
     const intl2 = intl4.intl;
     let flag = false;
-    const stringResult1 = intl2.string(_modDef4381.peWVwI);
+    const stringResult1 = intl2.string(_modDef4497.peWVwI);
     const substr = messages.slice(findIndexResult + 1);
     const iter = substr[Symbol.iterator]();
     const nextResult = iter.next();
@@ -133,7 +133,7 @@ export default function useConjureDiscordAccessCard(arg0, arg1, arg2, arg3) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c2;
@@ -195,7 +195,7 @@ export default function useConjureDiscordAccessCard(arg0, arg1, arg2, arg3) {
           closure_129_2(intl3.string(tmp(c2[6]).Mt9ElY));
         }
         c4 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp30) {
         if (0 === c2) {
           c4 = 3;

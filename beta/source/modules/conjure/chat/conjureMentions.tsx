@@ -1,16 +1,16 @@
-// Module ID: 19334
-// Function ID: 19335
+// Module ID: 19580
+// Function ID: 19581
 // Name: conjureMentions
-// Dependencies: [19, 1389, 19165, 5299, 19159, 11928, 504, 1113, 4381, 2]
+// Dependencies: [19, 1392, 11180, 5596, 11174, 12358, 504, 1114, 4497, 2]
 // Exports: filterConjureMentionCandidates, findConjureMentionQuery, matchesConjureMentionQuery, resolveConjureTypedMentions, useConjureMentionNames, useRequestConjureMentionedUsers, withConjureMentionNames
 
-// Module 19334 (conjureMentions)
-import UserUtils from "UserUtils" /* 5299 */;
-import conjureMessageAuthors from "conjureMessageAuthors" /* 11928 */;
-import conjureFileMentions from "conjureFileMentions" /* 19159 */;
+// Module 19580 (conjureMentions)
+import UserUtils from "UserUtils" /* 5596 */;
+import conjureFileMentions from "conjureFileMentions" /* 11174 */;
+import conjureMessageAuthors from "conjureMessageAuthors" /* 12358 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
-import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 19165 */;
+import UserStore from "UserStore" /* 1392 */;
+import ConjureStoredAttachmentStore from "ConjureStoredAttachmentStore" /* 11180 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -157,7 +157,7 @@ export function useRequestConjureMentionedUsers(text) {
   _require = text;
   let items = [text];
   const memo = react.useMemo(() => {
-    const f137813 = (kind) => {
+    const f139823 = (kind) => {
       let items1;
       if ("mention" === kind.kind) {
         const items = [kind.userId];
@@ -168,8 +168,8 @@ export function useRequestConjureMentionedUsers(text) {
       return items1;
     };
     const obj = splitConjureMentions(_require);
-    let items = [...new Set(obj.flatMap(f137813))];
-    new Set(obj.flatMap(f137813));
+    let items = [...new Set(obj.flatMap(f139823))];
+    new Set(obj.flatMap(f139823));
     return items;
   }, items);
   let items1 = [memo];
@@ -188,15 +188,15 @@ export function useRequestConjureMentionedUsers(text) {
     return memo.filter((item) => null != user.getUser(item)).length;
   }, items3);
 }
-export function withConjureMentionNames(body) {
+export function withConjureMentionNames(text) {
   let attachment;
   let user;
-  const f119455 = (arg0) => user.getUser(arg0);
-  const f119456 = (arg0) => attachment.getAttachment(arg0);
-  return body.replace(closure_6, (arg0, arg1, arg2) => {
+  const f121037 = (arg0) => user.getUser(arg0);
+  const f121038 = (arg0) => attachment.getAttachment(arg0);
+  return text.replace(closure_6, (arg0, arg1, arg2) => {
     if (null == arg1) {
       let str2 = arg2;
-      const tmp7 = f137816;
+      const tmp7 = f139826;
       if (arg2 == null) {
         str2 = "";
       }
@@ -213,7 +213,7 @@ export function withConjureMentionNames(body) {
       return "@" + name;
     } else {
       let combined = arg0;
-      const tmp3 = f137815(arg1);
+      const tmp3 = f139825(arg1);
       if (null != tmp3) {
         const _HermesInternal = HermesInternal;
         const obj = trimmed(closure_2_2[3]);
@@ -229,12 +229,12 @@ export function useConjureMentionNames(trimmed) {
   const items = [UserStore, ConjureStoredAttachmentStore];
   const items1 = [trimmed];
   return obj.useStateFromStores(items, () => {
-    const f137815 = (arg0) => user.getUser(arg0);
-    const f137816 = (arg0) => attachment.getAttachment(arg0);
+    const f139825 = (arg0) => user.getUser(arg0);
+    const f139826 = (arg0) => attachment.getAttachment(arg0);
     return trimmed.replace(re6, (arg0, arg1, arg2) => {
       if (null == arg1) {
         let str2 = arg2;
-        const tmp7 = f137816;
+        const tmp7 = f139826;
         if (arg2 == null) {
           str2 = "";
         }
@@ -251,7 +251,7 @@ export function useConjureMentionNames(trimmed) {
         return "@" + name;
       } else {
         let combined = arg0;
-        const tmp3 = f137815(arg1);
+        const tmp3 = f139825(arg1);
         if (null != tmp3) {
           const _HermesInternal = HermesInternal;
           const obj = trimmed(closure_2_2[3]);

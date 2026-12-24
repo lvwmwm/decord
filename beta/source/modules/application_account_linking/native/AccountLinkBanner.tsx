@@ -1,20 +1,20 @@
-// Module ID: 18493
-// Function ID: 18494
+// Module ID: 18921
+// Function ID: 18922
 // Name: AccountLinkBanner
-// Dependencies: [19, 17, 1389, 5090, 21, 575, 7677, 5800, 5781, 5244, 563, 7667, 7694, 6859, 6866, 6941, 1188, 5762, 1113, 5776, 9514, 2]
+// Dependencies: [19, 17, 1392, 5243, 21, 575, 7842, 5961, 5942, 5396, 563, 7832, 7859, 7022, 7029, 7104, 1189, 5923, 1114, 5937, 9705, 2]
 // Exports: getScaledAccountLinkBannerHeight
 
-// Module 18493 (AccountLinkBanner)
+// Module 18921 (AccountLinkBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import ButtonConstants from "ButtonConstants" /* 5781 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5800 */;
-import GameIcon from "GameIcon" /* 7677 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import ButtonConstants from "ButtonConstants" /* 5942 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5961 */;
+import GameIcon from "GameIcon" /* 7842 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

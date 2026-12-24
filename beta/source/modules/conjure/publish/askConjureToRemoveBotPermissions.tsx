@@ -1,14 +1,14 @@
-// Module ID: 19322
-// Function ID: 19323
+// Module ID: 19646
+// Function ID: 19647
 // Name: askConjureToRemoveBotPermissions
-// Dependencies: [7863, 1113, 4381, 7817, 2]
+// Dependencies: [8034, 1114, 4497, 7985, 2]
 // Exports: default
 
-// Module 19322 (askConjureToRemoveBotPermissions)
-import intl2 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7817 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7863 */;
+// Module 19646 (askConjureToRemoveBotPermissions)
+import intl2 from "intl" /* 1114 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7985 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8034 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;
@@ -19,7 +19,7 @@ export default function askConjureToRemoveBotPermissions(arg0, allowableBotPermi
   const intl = intl2.intl;
   const formatToPlainString = intl.formatToPlainString;
   const obj = { permissions: result.join(", ") };
-  const tPn7DK = _modDef4381.tPn7DK;
+  const tPn7DK = _modDef4497.tPn7DK;
   const obj2 = conjureBotPermissions;
   result = obj2.conjureBotPermissionNames(allowableBotPermissions);
   return sendUserMessage(arg0, formatToPlainString(tPn7DK, obj));

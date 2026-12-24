@@ -1,21 +1,21 @@
-// Module ID: 14478
-// Function ID: 14479
+// Module ID: 14861
+// Function ID: 14862
 // Name: UserSettingsVoiceOutputOptions
-// Dependencies: [19, 17, 5822, 502, 2137, 5451, 21, 5244, 504, 38, 5602, 14470, 1113, 6857, 14479, 2]
+// Dependencies: [19, 17, 5984, 502, 2140, 5600, 21, 5396, 504, 38, 5750, 14853, 1114, 7020, 14862, 2]
 // Exports: default
 
-// Module 14478 (UserSettingsVoiceOutputOptions)
+// Module 14861 (UserSettingsVoiceOutputOptions)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
-import Constants from "Constants" /* 5451 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;
-import VolumeSliderDefault from "VolumeSlider" /* 14479 */;
+import Constants from "Constants" /* 5600 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5750 */;
+import VolumeSliderDefault from "VolumeSlider" /* 14862 */;
 import react from "react" /* 19 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5984 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let lastActiveStream;
@@ -77,12 +77,12 @@ export default function UserSettingsVoiceOutputOptions() {
     const obj = AudioActionCreatorsDefault;
     obj.setLocalVolume(stateFromStores1.ownerId, arg0, MediaEngineContextTypes.STREAM);
   }, items3);
-  const obj4 = { title: intl.string(stateFromStores1(1113).t.UXxPGB), hasIcons: false, children: items4 };
-  const UserSettingsTableRowGroup = stateFromStores1(14470).UserSettingsTableRowGroup;
-  intl = stateFromStores1(1113).intl;
-  const obj5 = { label: intl2.string(stateFromStores1(1113).t.xPHVBs), subLabel: closure_9(View, obj6) };
-  const TableRow = stateFromStores1(6857).TableRow;
-  intl2 = stateFromStores1(1113).intl;
+  const obj4 = { title: intl.string(stateFromStores1(1114).t.UXxPGB), hasIcons: false, children: items4 };
+  const UserSettingsTableRowGroup = stateFromStores1(14853).UserSettingsTableRowGroup;
+  intl = stateFromStores1(1114).intl;
+  const obj5 = { label: intl2.string(stateFromStores1(1114).t.xPHVBs), subLabel: closure_9(View, obj6) };
+  const TableRow = stateFromStores1(7020).TableRow;
+  intl2 = stateFromStores1(1114).intl;
   obj6 = { style: tmp.slider, children: closure_9(tmp12, obj7) };
   obj7 = {
     value: stateFromStores,
@@ -90,22 +90,22 @@ export default function UserSettingsVoiceOutputOptions() {
       const obj = AudioActionCreatorsDefault;
       return obj.setOutputVolume(arg0);
     },
-    accessibilityLabel: intl3.string(stateFromStores1(1113).t.xPHVBs)
+    accessibilityLabel: intl3.string(stateFromStores1(1114).t.xPHVBs)
   };
   tmp12 = VolumeSliderDefault;
-  intl3 = stateFromStores1(1113).intl;
+  intl3 = stateFromStores1(1114).intl;
   items4 = [closure_9(TableRow, obj5), ];
   let tmp9Result = null != stateFromStores1;
   const tmp10 = View;
   const tmp8 = closure_10;
   if (tmp9Result) {
-    const obj8 = { label: intl4.string(tmp2(1113).t.pEAl4b), subLabel: closure_9(tmp10, obj9) };
-    const TableRow2 = tmp2(6857).TableRow;
-    intl4 = tmp2(1113).intl;
+    const obj8 = { label: intl4.string(tmp2(1114).t.pEAl4b), subLabel: closure_9(tmp10, obj9) };
+    const TableRow2 = tmp2(7020).TableRow;
+    intl4 = tmp2(1114).intl;
     obj9 = { style: tmp.slider, children: closure_9(tmp11Result, obj10) };
-    obj10 = { value: stateFromStores2, onValueChange: callback, accessibilityLabel: intl5.string(tmp2(1113).t.pEAl4b) };
+    obj10 = { value: stateFromStores2, onValueChange: callback, accessibilityLabel: intl5.string(tmp2(1114).t.pEAl4b) };
     tmp11Result = VolumeSliderDefault;
-    intl5 = tmp2(1113).intl;
+    intl5 = tmp2(1114).intl;
     tmp9Result = tmp9(TableRow2, obj8);
   }
   items4[1] = tmp9Result;

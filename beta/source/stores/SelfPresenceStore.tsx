@@ -1,26 +1,26 @@
-// Module ID: 7802
-// Function ID: 7803
+// Module ID: 7970
+// Function ID: 7971
 // Name: SelfPresenceStore
-// Dependencies: [5092, 7778, 1233, 5093, 2165, 6073, 2169, 7803, 5623, 5444, 1071, 5624, 5625, 8401, 5068, 15218, 10647, 1346, 12, 504, 572, 2]
+// Dependencies: [5247, 7946, 1234, 5248, 2168, 6236, 2172, 7971, 5784, 5587, 1071, 5785, 5786, 8569, 5224, 15557, 10840, 1348, 12, 504, 572, 2]
 
-// Module 7802 (SelfPresenceStore)
+// Module 7970 (SelfPresenceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import _modDef1346 from "module_1346" /* 1346 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import PresenceStore2 from "PresenceStore" /* 5623 */;
-import ActivityTypes from "ActivityTypes" /* 5624 */;
-import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8401 */;
-import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 15218 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
-import SpotifyStore from "SpotifyStore" /* 7778 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import DetectableGameStore from "DetectableGameStore" /* 2165 */;
-import IdleStore from "IdleStore" /* 6073 */;
-import LibraryApplicationStore from "LibraryApplicationStore" /* 2169 */;
-import LocalActivityStore from "LocalActivityStore" /* 7803 */;
-import SessionsStore from "SessionsStore" /* 5444 */;
+import _modDef1348 from "module_1348" /* 1348 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import PresenceStore2 from "PresenceStore" /* 5784 */;
+import ActivityTypes from "ActivityTypes" /* 5785 */;
+import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8569 */;
+import isGuildSpaceEmbeddedActivityDefault from "isGuildSpaceEmbeddedActivity" /* 15557 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
+import SpotifyStore from "SpotifyStore" /* 7946 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import DetectableGameStore from "DetectableGameStore" /* 2168 */;
+import IdleStore from "IdleStore" /* 6236 */;
+import LibraryApplicationStore from "LibraryApplicationStore" /* 2172 */;
+import LocalActivityStore from "LocalActivityStore" /* 7971 */;
+import SessionsStore from "SessionsStore" /* 5587 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ const PresenceStore = PresenceStore2;
 let IDLE;
 let closure_18;
 let tmp;
-const isListeningOnSpotifyDefault = tmp(10647);
+const isListeningOnSpotifyDefault = tmp(10840);
 function filterPlayingActivities(arg0) {
   if (0 === arg0.length) {
     return arg0;
@@ -42,7 +42,7 @@ function filterPlayingActivities(arg0) {
       let tmp5 = nextResult;
       let tmp6 = require;
       if (nextResult.type === ActivityTypes.ActivityTypes.PLAYING) {
-        let tmp6Result = tmp6(5625);
+        let tmp6Result = tmp6(5786);
         if (!tmp6Result.isConjurePresenceActivity(tmp5)) {
           let arr = items1.push(tmp5);
         }
@@ -94,14 +94,14 @@ function shouldShowActivity(type) {
           const tmp3Result5 = LibraryApplicationUtils;
           result = tmp3Result5.shouldShareApplicationActivity(first, LibraryApplicationStore);
         } else {
-          const ShowCurrentGame = tmp3(5068).ShowCurrentGame;
+          const ShowCurrentGame = tmp3(5224).ShowCurrentGame;
           result = ShowCurrentGame.getSetting();
         }
       }
       return result;
     } else {
       if (ActivityTypes.ActivityTypes.STREAMING !== type) {
-        const WATCHING = tmp3(5624).ActivityTypes.WATCHING;
+        const WATCHING = tmp3(5785).ActivityTypes.WATCHING;
       }
       let result1 = null == type.application_id;
       if (!result1) {
@@ -152,7 +152,7 @@ function handleUpdate() {
     }
     let flag = false;
     const tmp15 = importDefault;
-    if (!_modDef1346(found, found)) {
+    if (!_modDef1348(found, found)) {
       let closure_21 = filterPlayingActivities(found);
       flag = true;
     }

@@ -1,15 +1,15 @@
-// Module ID: 20268
-// Function ID: 20269
+// Module ID: 20596
+// Function ID: 20597
 // Name: VoicePanelControlsDimOverlay
-// Dependencies: [19, 15481, 11691, 11689, 21, 11690, 1659, 20230, 5773, 16378, 5746, 2]
+// Dependencies: [19, 15914, 12111, 12109, 21, 12110, 1662, 20558, 5934, 16818, 5907, 2]
 
-// Module 20268 (VoicePanelControlsDimOverlay)
+// Module 20596 (VoicePanelControlsDimOverlay)
 import Fragment from "Fragment" /* 21 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11689 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11690 */;
-import BackdropConstants from "BackdropConstants" /* 15481 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12109 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12110 */;
+import BackdropConstants from "BackdropConstants" /* 15914 */;
 import react from "react" /* 19 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12111 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -18,7 +18,7 @@ let closure_4 = BackdropConstants.BACKDROP_OPAQUE_MAX_OPACITY;
 ({ PANEL_CONTROLS_HEIGHT_PHYSICS: hasOwnProperty, VoicePanelModes: metroRequire } = VoicePanelConstants);
 const VoicePanelControlsModes = VoicePanelControlsConstants.VoicePanelControlsModes;
 const jsx = Fragment.jsx;
-let closure_9 = { code: "(function VoicePanelControlsDimOverlayTsx1(){let[windowDimensions,getDrawerSpec,safeArea,controlsSpecs,VoicePanelControlsModes,mode,VoicePanelModes,interpolate,wrapperSpecs,BACKDROP_OPAQUE_MAX_OPACITY]=this.__closure;const{height:height}=windowDimensions.get();const{minHeight:minHeight,maxHeight:maxHeight}=getDrawerSpec(height,safeArea.get().top);if(controlsSpecs.get().mode!==VoicePanelControlsModes.DRAWER||mode.get()!==VoicePanelModes.PANEL){return 0;}return interpolate(wrapperSpecs.get().height,[minHeight,maxHeight],[0,BACKDROP_OPAQUE_MAX_OPACITY],'clamp');})" };
+let closure_9 = { code: "(function VoicePanelControlsDimOverlayTsx1(){let[windowDimensions,getDrawerSpec,safeArea,controlsSpecs,workletVoicePanelControlsModesDrawer,mode,workletVoicePanelModesPanel,interpolate,wrapperSpecs,BACKDROP_OPAQUE_MAX_OPACITY]=this.__closure;const{height:height}=windowDimensions.get();const{minHeight:minHeight,maxHeight:maxHeight}=getDrawerSpec(height,safeArea.get().top);if(controlsSpecs.get().mode!==workletVoicePanelControlsModesDrawer||mode.get()!==workletVoicePanelModesPanel){return 0;}return interpolate(wrapperSpecs.get().height,[minHeight,maxHeight],[0,BACKDROP_OPAQUE_MAX_OPACITY],'clamp');})" };
 let closure_10 = { code: "(function VoicePanelControlsDimOverlayTsx2(){let[overlayOpacity]=this.__closure;return overlayOpacity.get()>=0.35;})" };
 let closure_11 = { code: "(function VoicePanelControlsDimOverlayTsx3(){let[withSpring,overlayOpacity,PANEL_CONTROLS_HEIGHT_PHYSICS,accessibilityPreferencesSharedValue,overlayActive]=this.__closure;return{zIndex:1,opacity:withSpring(overlayOpacity.get(),PANEL_CONTROLS_HEIGHT_PHYSICS),display:accessibilityPreferencesSharedValue.get().screenReaderEnabled&&!overlayActive.get()?'none':'flex'};})" };
 let closure_12 = { code: "(function VoicePanelControlsDimOverlayTsx4(){let[overlayActive]=this.__closure;return{pointerEvents:!overlayActive.get()?'none':'auto'};})" };
@@ -53,16 +53,18 @@ const memoResult = react.memo(function VoicePanelControlsDimOverlay(wrapperSpecs
   const context = react.useContext(VoicePanelStateContextDefault);
   const setControlsMode = context.setControlsMode;
   ({ windowDimensions, controlsSpecs, safeArea, mode } = context);
+  const DRAWER = VoicePanelControlsModes.DRAWER;
+  const PANEL = constants.PANEL;
   let items = [closure_9, windowDimensions, , , , , , , , , ];
-  const useDerivedValue = setControlsMode(1659).useDerivedValue;
-  const tmp4 = setControlsMode(1659);
-  items[2] = setControlsMode(20230).getDrawerSpec;
+  const useDerivedValue = setControlsMode(1662).useDerivedValue;
+  const tmp4 = setControlsMode(1662);
+  items[2] = setControlsMode(20558).getDrawerSpec;
   items[3] = safeArea;
   items[4] = controlsSpecs;
-  items[5] = VoicePanelControlsModes;
+  items[5] = DRAWER;
   items[6] = mode;
-  items[7] = constants;
-  items[8] = setControlsMode(1659).interpolate;
+  items[7] = PANEL;
+  items[8] = setControlsMode(1662).interpolate;
   items[9] = wrapperSpecs;
   items[10] = closure_4;
   let c0;
@@ -83,12 +85,12 @@ const memoResult = react.memo(function VoicePanelControlsDimOverlay(wrapperSpecs
       ({ minHeight, maxHeight } = _undefined2(_undefined.get().height, _undefined3.get().top));
       let num = 0;
       _undefined2(_undefined.get().height, _undefined3.get().top);
-      if (_undefined4.get().mode === _undefined5.DRAWER) {
+      if (_undefined4.get().mode === c4) {
         num = 0;
-        if (_undefined6.get() === _undefined7.PANEL) {
+        if (_undefined5.get() === c6) {
           const items = [minHeight, maxHeight];
           const items1 = [0, c9];
-          num = _undefined8(_undefined9.get().height, items, items1, "clamp");
+          num = _undefined6(_undefined7.get().height, items, items1, "clamp");
         }
       }
       return num;
@@ -96,13 +98,13 @@ const memoResult = react.memo(function VoicePanelControlsDimOverlay(wrapperSpecs
   }
   let items1 = [tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14, tmp15];
   VoicePanelControlsDimOverlayTsx1.__closure = items1;
-  VoicePanelControlsDimOverlayTsx1.__workletHash = 15211606332422;
+  VoicePanelControlsDimOverlayTsx1.__workletHash = 4496784302759;
   VoicePanelControlsDimOverlayTsx1.__initData = tmp5;
   const derivedValue = useDerivedValue(VoicePanelControlsDimOverlayTsx1);
   const items2 = [closure_10, derivedValue];
   c0 = undefined;
   [tmp17, tmp18] = items2;
-  const tmp3Result = setControlsMode(1659);
+  const tmp3Result = setControlsMode(1662);
   class VoicePanelControlsDimOverlayTsx2 {
     constructor() {
       return _undefined.get() >= 0.35;
@@ -114,12 +116,12 @@ const memoResult = react.memo(function VoicePanelControlsDimOverlay(wrapperSpecs
   VoicePanelControlsDimOverlayTsx2.__initData = tmp17;
   const derivedValue1 = tmp3Result.useDerivedValue(VoicePanelControlsDimOverlayTsx2);
   const items4 = [closure_11, , , , , ];
-  const useAnimatedStyle = tmp3(1659).useAnimatedStyle;
-  setControlsMode(1659);
-  items4[1] = setControlsMode(5773).withSpring;
+  const useAnimatedStyle = tmp3(1662).useAnimatedStyle;
+  setControlsMode(1662);
+  items4[1] = setControlsMode(5934).withSpring;
   items4[2] = derivedValue;
   items4[3] = closure_5;
-  items4[4] = setControlsMode(16378).accessibilityPreferencesSharedValue;
+  items4[4] = setControlsMode(16818).accessibilityPreferencesSharedValue;
   items4[5] = derivedValue1;
   c0 = undefined;
   c1 = undefined;
@@ -149,7 +151,7 @@ const memoResult = react.memo(function VoicePanelControlsDimOverlay(wrapperSpecs
   const items6 = [closure_12, derivedValue1];
   c0 = undefined;
   [tmp28, tmp29] = items6;
-  const tmp3Result4 = setControlsMode(1659);
+  const tmp3Result4 = setControlsMode(1662);
   class VoicePanelControlsDimOverlayTsx4 {
     constructor() {
       let pointerEvents = "none";
@@ -169,7 +171,7 @@ const memoResult = react.memo(function VoicePanelControlsDimOverlay(wrapperSpecs
     const obj = { mode: VoicePanelControlsModes.FLOATING_DEFAULT };
     setControlsMode(obj);
   }, items8);
-  return jsx(setControlsMode(5746).Backdrop, { onDismiss, style, animatedProps, opaque: true, "aria-hidden": true });
+  return jsx(setControlsMode(5907).Backdrop, { onDismiss, style, animatedProps, opaque: true, "aria-hidden": true });
 });
 const result = size.fileFinishedImporting("modules/voice_panel/native/controls/VoicePanelControlsDimOverlay.tsx");
 

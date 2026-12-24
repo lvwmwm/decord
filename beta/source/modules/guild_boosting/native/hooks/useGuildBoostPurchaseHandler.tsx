@@ -1,10 +1,10 @@
-// Module ID: 13571
-// Function ID: 13572
+// Module ID: 13974
+// Function ID: 13975
 // Name: useGuildBoostPurchaseHandler
-// Dependencies: [5, 19, 1071, 3, 6018, 10292, 10356, 1258, 5670, 1113, 6093, 2]
+// Dependencies: [5, 19, 1071, 3, 6179, 10487, 10550, 1259, 5831, 1114, 6256, 2]
 // Exports: default
 
-// Module 13571 (useGuildBoostPurchaseHandler)
+// Module 13974 (useGuildBoostPurchaseHandler)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -37,7 +37,7 @@ export default function useGuildBoostPurchaseHandler(arg0) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -95,7 +95,7 @@ export default function useGuildBoostPurchaseHandler(arg0) {
           let obj = closure_0(dependencyMap[10]);
           obj.closeApplyBoostModal();
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp9) {
         c4 = 3;

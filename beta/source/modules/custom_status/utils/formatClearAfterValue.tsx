@@ -1,16 +1,16 @@
-// Module ID: 14846
-// Function ID: 14847
+// Module ID: 15239
+// Function ID: 15240
 // Name: formatClearAfterValue
-// Dependencies: [14827, 5065, 1113, 14831, 1088, 1257, 2]
+// Dependencies: [15218, 5221, 1114, 15222, 1088, 1258, 2]
 // Exports: default
 
-// Module 14846 (formatClearAfterValue)
+// Module 15239 (formatClearAfterValue)
 import DurationsDefault from "Durations" /* 1088 */;
-import intl6 from "intl" /* 1113 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import DateUtils from "DateUtils" /* 5065 */;
-import Constants from "Constants" /* 14827 */;
-import getClearAfterDurationDefault from "getClearAfterDuration" /* 14831 */;
+import intl6 from "intl" /* 1114 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import DateUtils from "DateUtils" /* 5221 */;
+import Constants from "Constants" /* 15218 */;
+import getClearAfterDurationDefault from "getClearAfterDuration" /* 15222 */;
 import size from "module_2" /* 2 */;
 
 const ClearAfterValues = Constants.ClearAfterValues;
@@ -44,8 +44,8 @@ export default function formatClearAfterValue(arg0) {
     } else {
       const formatToPlainString4 = intl5.formatToPlainString;
       const obj2 = { time: data7.formatTime(sum, { format: "short" }) };
-      const bI7n9i4 = tmp53(1113).t.bI7n9i;
-      data7 = tmp53(1113).intl.data;
+      const bI7n9i4 = tmp53(1114).t.bI7n9i;
+      data7 = tmp53(1114).intl.data;
       formatTimeResult = formatToPlainString4(bI7n9i4, obj2);
     }
     return formatTimeResult;
@@ -72,8 +72,8 @@ export default function formatClearAfterValue(arg0) {
     } else {
       const formatToPlainString3 = intl4.formatToPlainString;
       const obj3 = { time: data5.formatTime(sum1, { format: "short" }) };
-      const bI7n9i3 = tmp39(1113).t.bI7n9i;
-      data5 = tmp39(1113).intl.data;
+      const bI7n9i3 = tmp39(1114).t.bI7n9i;
+      data5 = tmp39(1114).intl.data;
       formatTimeResult1 = formatToPlainString3(bI7n9i3, obj3);
     }
     return formatTimeResult1;
@@ -99,8 +99,8 @@ export default function formatClearAfterValue(arg0) {
     } else {
       const formatToPlainString2 = intl3.formatToPlainString;
       const obj4 = { time: data3.formatTime(sum2, { format: "short" }) };
-      const bI7n9i2 = tmp25(1113).t.bI7n9i;
-      data3 = tmp25(1113).intl.data;
+      const bI7n9i2 = tmp25(1114).t.bI7n9i;
+      data3 = tmp25(1114).intl.data;
       formatTimeResult2 = formatToPlainString2(bI7n9i2, obj4);
     }
     return formatTimeResult2;
@@ -127,8 +127,8 @@ export default function formatClearAfterValue(arg0) {
     } else {
       const formatToPlainString = intl2.formatToPlainString;
       const obj5 = { time: data.formatTime(sum3, { format: "short" }) };
-      const bI7n9i = tmp12(1113).t.bI7n9i;
-      data = tmp12(1113).intl.data;
+      const bI7n9i = tmp12(1114).t.bI7n9i;
+      data = tmp12(1114).intl.data;
       formatTimeResult3 = formatToPlainString(bI7n9i, obj5);
     }
     return formatTimeResult3;

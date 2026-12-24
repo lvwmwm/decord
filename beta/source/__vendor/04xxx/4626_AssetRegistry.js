@@ -1,10 +1,10 @@
 // Module ID: 4626
 // Function ID: 4627
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 4626 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9pbnRlbGxpZ2VuY2VfbGF5ZXIvc2VhcmNo", scales: [1], hash: "e09d5b26e2c30d13fabbbb2873b2c761", name: "pt-BR.messages.e09d5b26e2c30d13fabbbb2873b2c761.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/voice_channel_apps", scales: [1], hash: "ea39eed55bb5f8db4b04b9a7862cc5c7", name: "VoiceChannelApps.compiled.messages", type: "jsona" });

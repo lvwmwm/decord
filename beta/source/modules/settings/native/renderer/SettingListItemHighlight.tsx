@@ -1,15 +1,15 @@
-// Module ID: 16758
-// Function ID: 16759
+// Module ID: 17188
+// Function ID: 17189
 // Name: SettingListItemHighlight
-// Dependencies: [19, 17, 16753, 21, 5244, 575, 1659, 5788, 1712, 2]
+// Dependencies: [19, 17, 17183, 21, 5396, 575, 1662, 5949, 1715, 2]
 
-// Module 16758 (SettingListItemHighlight)
+// Module 17188 (SettingListItemHighlight)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import UserSettingSearchStore from "UserSettingSearchStore" /* 16753 */;
-import createStyles from "createStyles" /* 5244 */;
+import UserSettingSearchStore from "UserSettingSearchStore" /* 17183 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let _undefined2, tmp2;
@@ -21,7 +21,7 @@ let obj = { background: obj2 };
 obj2 = { backgroundColor: nativeDefault.colors.INTERACTIVE_TEXT_HOVER };
 let closure_7 = createStyles.createStyles(obj);
 let closure_8 = { code: "(function SettingListItemHighlightTsx1(finished){let[scheduleOnRN,clearSelectedSearchResult]=this.__closure;if(finished){scheduleOnRN(clearSelectedSearchResult);}})" };
-let closure_9 = { code: "(function SettingListItemHighlightTsx2(){let[withSequence,withDelay,withTiming,Easing,_worklet_13822801574758_init_data,scheduleOnRN,clearSelectedSearchResult]=this.__closure;return{opacity:withSequence(withDelay(500,withTiming(0,{duration:0})),withTiming(0.2,{duration:300,easing:Easing.ease}),withTiming(0,{duration:300,easing:Easing.ease},'respect-motion-settings',function SettingListItemHighlightTsx1Factory([_worklet_13822801574758_init_data,scheduleOnRN,clearSelectedSearchResult]){const SettingListItemHighlightTsx1=function(finished){if(finished){scheduleOnRN(clearSelectedSearchResult);}};SettingListItemHighlightTsx1.__closure=[scheduleOnRN,clearSelectedSearchResult];SettingListItemHighlightTsx1.__workletHash=13822801574758;SettingListItemHighlightTsx1.__initData=_worklet_13822801574758_init_data;return SettingListItemHighlightTsx1;}([_worklet_13822801574758_init_data,scheduleOnRN,clearSelectedSearchResult])))};})" };
+let closure_9 = { code: "(function SettingListItemHighlightTsx2(){let[withSequence,withDelay,withTiming,workletEasingEase,_worklet_13822801574758_init_data,scheduleOnRN,clearSelectedSearchResult]=this.__closure;return{opacity:withSequence(withDelay(500,withTiming(0,{duration:0})),withTiming(0.2,{duration:300,easing:workletEasingEase}),withTiming(0,{duration:300,easing:workletEasingEase},'respect-motion-settings',function SettingListItemHighlightTsx1Factory([_worklet_13822801574758_init_data,scheduleOnRN,clearSelectedSearchResult]){const SettingListItemHighlightTsx1=function(finished){if(finished){scheduleOnRN(clearSelectedSearchResult);}};SettingListItemHighlightTsx1.__closure=[scheduleOnRN,clearSelectedSearchResult];SettingListItemHighlightTsx1.__workletHash=13822801574758;SettingListItemHighlightTsx1.__initData=_worklet_13822801574758_init_data;return SettingListItemHighlightTsx1;}([_worklet_13822801574758_init_data,scheduleOnRN,clearSelectedSearchResult])))};})" };
 const memoResult = react.memo(function SettingListItemHighlight(start) {
   let state;
   let tmp10;
@@ -64,15 +64,16 @@ const memoResult = react.memo(function SettingListItemHighlight(start) {
     state.setState({ selected: null });
   }, []);
   let tmp4 = dependencyMap;
-  const tmp5 = start(1659);
+  const ease = start(1662).Easing.ease;
+  const tmp5 = start(1662);
   let items1 = [closure_9, , , , , , , ];
   const useAnimatedStyle = tmp5.useAnimatedStyle;
-  items1[1] = start(1659).withSequence;
-  items1[2] = start(1659).withDelay;
-  items1[3] = start(5788).withTiming;
-  items1[4] = start(1659).Easing;
+  items1[1] = start(1662).withSequence;
+  items1[2] = start(1662).withDelay;
+  items1[3] = start(5949).withTiming;
+  items1[4] = ease;
   items1[5] = closure_8;
-  items1[6] = start(1712).scheduleOnRN;
+  items1[6] = start(1715).scheduleOnRN;
   items1[7] = callback;
   let c0;
   let c1;
@@ -89,9 +90,9 @@ const memoResult = react.memo(function SettingListItemHighlight(start) {
       let tmp6;
       let tmp7;
       let tmp = c0;
-      const obj = { duration: 300, easing: _undefined4.ease };
+      const obj = { duration: 300, easing };
       const items = [, , ];
-      const obj2 = { duration: 300, easing: _undefined4.ease };
+      const obj2 = { duration: 300, easing };
       items[0] = c4;
       items[1] = c5;
       items[2] = c6;
@@ -121,11 +122,11 @@ const memoResult = react.memo(function SettingListItemHighlight(start) {
   }
   const items2 = [tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13];
   SettingListItemHighlightTsx2.__closure = items2;
-  SettingListItemHighlightTsx2.__workletHash = 15031503673005;
+  SettingListItemHighlightTsx2.__workletHash = 8242422817891;
   SettingListItemHighlightTsx2.__initData = tmp6;
   const animatedStyle = useAnimatedStyle(SettingListItemHighlightTsx2);
   const items3 = [StyleSheet.absoluteFill, tmp.background, memo, animatedStyle, style];
-  return jsx(end(1659).View, { pointerEvents: "none", style: items3 });
+  return jsx(end(1662).View, { pointerEvents: "none", style: items3 });
 });
 const result = size.fileFinishedImporting("modules/settings/native/renderer/SettingListItemHighlight.tsx");
 

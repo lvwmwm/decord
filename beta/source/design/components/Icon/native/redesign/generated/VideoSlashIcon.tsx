@@ -1,14 +1,14 @@
-// Module ID: 15861
-// Function ID: 15862
+// Module ID: 16304
+// Function ID: 16305
 // Name: VideoSlashIcon
-// Dependencies: [19, 21, 575, 5957, 15862, 2]
+// Dependencies: [19, 21, 575, 6118, 16305, 2]
 // Exports: VideoSlashIcon
 
-// Module 15861 (VideoSlashIcon)
+// Module 16304 (VideoSlashIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 15862 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 16305 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

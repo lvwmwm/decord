@@ -1,15 +1,16 @@
-// Module ID: 14046
-// Function ID: 14047
+// Module ID: 14419
+// Function ID: 14420
 // Name: BadgeTierGrid
-// Dependencies: [19, 17, 21, 5244, 575, 5762, 1113, 11177, 14017, 14016, 6820, 2]
+// Dependencies: [19, 17, 21, 8978, 5396, 575, 5923, 1114, 11608, 14390, 14389, 6983, 2]
 // Exports: default
 
-// Module 14046 (BadgeTierGrid)
+// Module 14419 (BadgeTierGrid)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
+import BadgeId from "BadgeId" /* 8978 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let owned;
@@ -23,15 +24,17 @@ let obj5;
 let obj6;
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
+let items = [BadgeId.BadgeId.ORB_VOID];
+const set = new Set(items);
 let createStyles = createStyles_mod;
-let obj = { section: obj2, grid: obj3, row: { flexDirection: "row", justifyContent: "center" }, item: obj4, progressLabel: obj5, icon: obj6, dimmedIcon: { opacity: 0.4 }, subtitleRow: { flexDirection: "row", alignItems: "center", gap: 2 }, centeredText: { textAlign: "center" } };
+let obj = { section: obj2, grid: obj3, row: { flexDirection: "row", justifyContent: "center" }, item: obj4, wideItem: { width: "50%" }, progressLabel: obj5, icon: obj6, dimmedIcon: { opacity: 0.4 }, subtitleRow: { flexDirection: "row", alignItems: "center", gap: 2 }, centeredText: { textAlign: "center" } };
 obj2 = { gap: nativeDefault.space.PX_16 };
 createStyles = createStyles.createStyles;
 obj3 = { paddingHorizontal: nativeDefault.space.PX_16 };
 obj4 = { width: "33.333333333333336%", alignItems: "center", paddingHorizontal: nativeDefault.space.PX_4, paddingVertical: nativeDefault.space.PX_8 };
 obj5 = { marginTop: nativeDefault.space.PX_8 };
 obj6 = { marginBottom: nativeDefault.space.PX_4 };
-let closure_6 = createStyles(obj);
+let closure_7 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/badges/native/BadgeTierGrid.tsx");
 
 export default function BadgeTierGrid(badge) {
@@ -39,42 +42,47 @@ export default function BadgeTierGrid(badge) {
   let items;
   let obj3;
   let targetUsername;
-  let tmp9Result;
+  let tmp10Result;
   badge = badge.badge;
   let isViewingOtherUser = badge.isViewingOtherUser;
   ({ targetUsername, isViewerOnUpgradeableNitro: dependencyMap } = badge);
-  let tmp = closure_6();
+  let tmp = closure_7();
   const row = tmp;
-  const tmp3 = row;
+  const hasItem = set.has(badge.badge_id);
+  let num = 3;
+  if (hasItem) {
+    num = 2;
+  }
   let obj = { style: tmp.section, children: items };
-  const tmp2 = closure_5;
+  const tmp3 = closure_5;
   if (isViewingOtherUser) {
+    const tmp5 = null;
     isViewingOtherUser = null != targetUsername;
   }
   if (isViewingOtherUser) {
-    const tmp5 = closure_4;
-    const tmp6 = badge;
-    const tmp7 = dependencyMap;
-    let obj2 = { variant: "body-sm/medium", color: "text-default", style: tmp.progressLabel, children: intl.formatToPlainString(badge(1113).t.KyTwIh, obj3) };
-    let Text = badge(5762).Text;
-    intl = badge(1113).intl;
+    const tmp6 = hasItem;
+    const tmp7 = badge;
+    let tmp8 = dependencyMap;
+    let obj2 = { variant: "body-sm/medium", color: "text-default", style: tmp.progressLabel, children: intl.formatToPlainString(badge(1114).t.KyTwIh, obj3) };
+    let Text = badge(5923).Text;
+    intl = badge(1114).intl;
     obj3 = { username: targetUsername };
-    isViewingOtherUser = closure_4(Text, obj2);
+    isViewingOtherUser = hasItem(Text, obj2);
   }
   items = [isViewingOtherUser, ];
   let obj4 = {
     style: tmp.grid,
     accessibilityRole: "list",
-    children: tmp9Result.map((arr) => {
+    children: tmp10Result.map((arr) => {
       let isViewerOnUpgradeableNitro;
       let item;
       let obj = {
         style: row.row,
         collapsable: false,
         children: arr.map((owned) => {
-          let items1;
           let items2;
           let items3;
+          let items4;
           owned = owned.owned;
           let dimmedIcon = !owned;
           if (dimmedIcon) {
@@ -84,61 +92,64 @@ export default function BadgeTierGrid(badge) {
           if (complex_icon_static_url == null) {
             complex_icon_static_url = owned.complex_icon_static_url;
           }
-          const obj = badge(dependencyMap[8]);
+          const obj = badge(dependencyMap[9]);
           const obj2 = { tier: owned, isUnlocked: owned, isViewingOtherUser, isViewerOnUpgradeableNitro };
           const tierRowSubtitle = obj.getTierRowSubtitle(obj2);
-          const intl = badge(dependencyMap[6]).intl;
+          const intl = badge(dependencyMap[7]).intl;
           const string = intl.string;
-          const t = badge(dependencyMap[6]).t;
+          const t = badge(dependencyMap[7]).t;
           const items = [owned.name, tierRowSubtitle, string(owned ? t.sTFApF : t.uHtDcT)];
           const found = items.filter((item) => null != item && "" !== item);
-          let tmp9Result = null != complex_icon_static_url;
-          const obj3 = { style: item.item, accessible: true, accessibilityLabel: found.join(", "), children: items2 };
-          if (tmp9Result) {
-            const obj4 = { url: complex_icon_static_url, height: 32, style: items1 };
-            items1 = [item.icon, ];
-            const tmp11 = isViewingOtherUser(dependencyMap[9]);
-            const tmp9 = closure_2_4;
+          const items1 = [item.item, ];
+          const tmp8 = closure_1_4 && item.wideItem;
+          items1[1] = tmp8;
+          let tmp10Result = null != complex_icon_static_url;
+          const obj3 = { style: items1, accessible: true, accessibilityLabel: found.join(", "), children: items3 };
+          if (tmp10Result) {
+            const obj4 = { url: complex_icon_static_url, height: 32, style: items2 };
+            items2 = [item.icon, ];
+            const tmp10 = hasItem;
+            const tmp12 = isViewingOtherUser(dependencyMap[10]);
             if (dimmedIcon) {
               dimmedIcon = tmp7.dimmedIcon;
             }
-            items1[1] = dimmedIcon;
-            tmp9Result = tmp9(tmp11, obj4);
+            items2[1] = dimmedIcon;
+            tmp10Result = tmp10(tmp12, obj4);
           }
-          items2 = [tmp9Result, , ];
-          let tmp13Result = null != owned.name;
-          if (tmp13Result) {
+          items3 = [tmp10Result, , ];
+          let tmp14Result = null != owned.name;
+          if (tmp14Result) {
             let str = "text-muted";
-            const Text = tmp2(tmp3[5]).Text;
-            const tmp13 = closure_2_4;
+            const Text = tmp2(tmp3[6]).Text;
+            const tmp14 = hasItem;
             if (owned) {
               str = "text-default";
             }
             const obj5 = { variant: "body-sm/semibold", color: str, style: item.centeredText, children: owned.name };
-            tmp13Result = tmp13(Text, obj5);
+            tmp14Result = tmp14(Text, obj5);
           }
-          items2[1] = tmp13Result;
+          items3[1] = tmp14Result;
           let tmp5Result = "" !== tierRowSubtitle;
           if (tmp5Result) {
-            let tmp15 = !owned;
-            const obj6 = { style: item.subtitleRow, children: items3 };
-            if (tmp15) {
-              const obj7 = { size: "xxs", color: isViewingOtherUser(dependencyMap[4]).colors.ICON_MUTED };
-              const LockIcon = tmp2(tmp3[10]).LockIcon;
-              tmp15 = closure_2_4(LockIcon, obj7);
+            let tmp16 = !owned;
+            const obj6 = { style: item.subtitleRow, children: items4 };
+            if (tmp16) {
+              const obj7 = { size: "xxs", color: isViewingOtherUser(dependencyMap[5]).colors.ICON_MUTED };
+              const LockIcon = tmp2(tmp3[11]).LockIcon;
+              tmp16 = hasItem(LockIcon, obj7);
             }
-            items3 = [tmp15, ];
+            items4 = [tmp16, ];
             let str2 = "text-muted";
-            const Text2 = tmp2(tmp3[5]).Text;
-            const tmp18 = closure_2_4;
+            const Text2 = tmp2(tmp3[6]).Text;
+            const tmp19 = hasItem;
             if (owned) {
               str2 = "text-default";
             }
             const obj8 = { variant: "body-sm/normal", color: str2, style: item.centeredText, children: tierRowSubtitle };
-            items3[1] = tmp18(Text2, obj8);
+            items4[1] = tmp19(Text2, obj8);
             tmp5Result = tmp5(tmp6, obj6);
           }
-          items2[2] = tmp5Result;
+          items3[2] = tmp5Result;
           return closure_2_5(row, obj3, owned.key);
         })
       };
@@ -146,12 +157,12 @@ export default function BadgeTierGrid(badge) {
     })
   };
   let tiers = badge.tiers;
-  let tmp9 = isViewingOtherUser(11177);
-  const tmp8 = closure_4;
+  let tmp10 = isViewingOtherUser(11608);
+  const tmp9 = hasItem;
   if (tiers == null) {
     tiers = [];
   }
-  tmp9Result = tmp9(tiers, 3);
-  items[1] = tmp8(tmp3, obj4);
-  return tmp2(tmp3, obj);
+  tmp10Result = tmp10(tiers, num);
+  items[1] = tmp9(row, obj4);
+  return tmp3(row, obj);
 };

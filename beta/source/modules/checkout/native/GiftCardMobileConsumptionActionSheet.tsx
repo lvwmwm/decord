@@ -1,19 +1,19 @@
-// Module ID: 14114
-// Function ID: 14115
+// Module ID: 14492
+// Function ID: 14493
 // Name: GiftCardMobileConsumptionActionSheet
-// Dependencies: [19, 17, 5090, 21, 5244, 575, 1634, 5671, 7653, 5761, 14115, 5762, 1113, 2519, 5776, 2]
+// Dependencies: [19, 17, 5243, 21, 5396, 575, 1637, 5832, 7816, 5922, 14493, 5923, 1114, 2601, 5937, 2]
 // Exports: default
 
-// Module 14114 (GiftCardMobileConsumptionActionSheet)
+// Module 14492 (GiftCardMobileConsumptionActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import _modDef2519 from "module_2519" /* 2519 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import _modDef2601 from "module_2601" /* 2601 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -85,27 +85,27 @@ export default function GiftCardMobileConsumptionActionSheet(markAsDismissed) {
   };
   obj2 = { style: items2, children: closure_7(Stack, obj3) };
   items2 = [tmp.container, { paddingBottom: bottom }];
-  const BottomSheet = markAsDismissed(7653).BottomSheet;
+  const BottomSheet = markAsDismissed(7816).BottomSheet;
   obj3 = { spacing: nativeDefault.space.PX_16, children: items3 };
-  Stack = markAsDismissed(5761).Stack;
+  Stack = markAsDismissed(5922).Stack;
   items3 = [, , ];
-  const obj4 = { style: tmp.illustration, children: closure_6(markAsDismissed(14115).LaptopSpotIllustration, { scale: 1, width: 150, height: 123 }) };
+  const obj4 = { style: tmp.illustration, children: closure_6(markAsDismissed(14493).LaptopSpotIllustration, { scale: 1, width: 150, height: 123 }) };
   items3[0] = closure_6(View, obj4);
-  const obj5 = { variant: "body-md/medium", color: "text-default", style: tmp.body, children: intl.string(_modDef2519.V3DI1E) };
-  const Text = markAsDismissed(5762).Text;
-  intl = markAsDismissed(1113).intl;
+  const obj5 = { variant: "body-md/medium", color: "text-default", style: tmp.body, children: intl.string(_modDef2601.V3DI1E) };
+  const Text = markAsDismissed(5923).Text;
+  intl = markAsDismissed(1114).intl;
   items3[1] = closure_6(Text, obj5);
   const obj6 = {
     size: "lg",
     variant: "secondary",
     grow: true,
-    text: intl2.string(_modDef2519.YZePWx),
+    text: intl2.string(_modDef2601.YZePWx),
     onPress() {
       return closure_3(ContentDismissActionType.USER_DISMISS);
     }
   };
-  const Button = markAsDismissed(5776).Button;
-  intl2 = markAsDismissed(1113).intl;
+  const Button = markAsDismissed(5937).Button;
+  intl2 = markAsDismissed(1114).intl;
   items3[2] = closure_6(Button, obj6);
   return closure_6(BottomSheet, obj);
 };

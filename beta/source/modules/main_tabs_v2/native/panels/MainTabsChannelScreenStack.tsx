@@ -1,46 +1,47 @@
-// Module ID: 19015
-// Function ID: 19016
+// Module ID: 19420
+// Function ID: 19421
 // Name: MainTabsChannelScreenStack
-// Dependencies: [32, 19, 17, 19016, 9090, 1071, 1082, 21, 5244, 1659, 1712, 19017, 19019, 5771, 6050, 5418, 5420, 19020, 5304, 5713, 19021, 11912, 19022, 1507, 18301, 5827, 11721, 7024, 5411, 18298, 19724, 18300, 572, 5828, 2]
+// Dependencies: [32, 19, 17, 19421, 9281, 1071, 5254, 1082, 21, 5396, 1662, 1715, 19422, 19424, 5932, 6212, 5545, 5547, 19425, 5429, 5874, 19426, 12341, 19427, 1510, 18730, 5989, 12141, 7187, 5537, 18727, 20055, 6064, 18729, 572, 5990, 2]
 
-// Module 19015 (MainTabsChannelScreenStack)
+// Module 19420 (MainTabsChannelScreenStack)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants2 from "Constants" /* 1082 */;
-import Link from "Link" /* 1507 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import native from "native" /* 5304 */;
-import useChatLayoutDefault from "useChatLayout" /* 5418 */;
-import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5420 */;
-import ChatInputUtils from "ChatInputUtils" /* 5827 */;
-import useThemeDefault from "useTheme" /* 6050 */;
-import react_native from "react-native" /* 9090 */;
-import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 11721 */;
-import reactDefault from "react" /* 11912 */;
-import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18298 */;
-import MainTabsBackgroundChat from "MainTabsBackgroundChat" /* 18300 */;
-import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18301 */;
-import VisibleChannelScreenStore from "VisibleChannelScreenStore" /* 19016 */;
-import navigationTTIEnabled from "navigationTTIEnabled" /* 19017 */;
-import HideCoveredChannelsExperimentDefault from "HideCoveredChannelsExperiment" /* 19019 */;
-import useMainTabsChannelScreenStyles from "useMainTabsChannelScreenStyles" /* 19020 */;
-import StandaloneChannelScreenDefault from "StandaloneChannelScreen" /* 19022 */;
+import Link from "Link" /* 1510 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import ChannelConstants from "ChannelConstants" /* 5254 */;
+import native from "native" /* 5429 */;
+import useChatLayoutDefault from "useChatLayout" /* 5545 */;
+import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5547 */;
+import ChatInputUtils from "ChatInputUtils" /* 5989 */;
+import useThemeDefault from "useTheme" /* 6212 */;
+import react_native from "react-native" /* 9281 */;
+import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 12141 */;
+import reactDefault from "react" /* 12341 */;
+import useChannelScreensFromNavigation from "useChannelScreensFromNavigation" /* 18727 */;
+import MainTabsBackgroundChat from "MainTabsBackgroundChat" /* 18729 */;
+import useMainTabsPanelsGestureDefault from "useMainTabsPanelsGesture" /* 18730 */;
+import VisibleChannelScreenStore from "VisibleChannelScreenStore" /* 19421 */;
+import navigationTTIEnabled from "navigationTTIEnabled" /* 19422 */;
+import HideCoveredChannelsExperimentDefault from "HideCoveredChannelsExperiment" /* 19424 */;
+import useMainTabsChannelScreenStyles from "useMainTabsChannelScreenStyles" /* 19425 */;
+import StandaloneChannelScreenDefault from "StandaloneChannelScreen" /* 19427 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-const _modDef1659 = _mod1659;
+const _modDef1662 = _mod1662;
 let _require, importDefault, navigation, num;
 
 let c10;
 let c9;
 let closure_14;
+let closure_15;
 let hasOwnProperty;
-let map1;
 let metroImportDefault;
 let metroRequire;
 let tmp;
@@ -48,12 +49,12 @@ let tmp4;
 let tmp5;
 let tmp6;
 let unpackModuleId;
-const _mod1712 = tmp4(1712);
-const react2 = tmp6(5713);
-const LegacyBaseButton = tmp5(7024);
-const MainTabsNavigatorPanelContext = tmp5(11721);
-const ChannelScreenFrameContainer = tmp5(19021);
-const ChannelScreenFrameContainerDefault = tmp(19021);
+const _mod1715 = tmp4(1715);
+const react2 = tmp6(5874);
+const LegacyBaseButton = tmp5(7187);
+const MainTabsNavigatorPanelContext = tmp5(12141);
+const ChannelScreenFrameContainer = tmp5(19426);
+const ChannelScreenFrameContainerDefault = tmp(19426);
 function EnabledChannelScreenNavigationTTIVisibility(children) {
   let alwaysVisible;
   let highestFullyRenderedScreenIndex;
@@ -92,7 +93,7 @@ function EnabledChannelScreenNavigationTTIVisibility(children) {
   }), 2);
   [tmp2, tmp3] = tmp;
   let tmp4 = require;
-  const items = [closure_16, isStackVisible, highestFullyRenderedScreenIndex, index, alwaysVisible, translateX, maxWidth];
+  const items = [closure_17, isStackVisible, highestFullyRenderedScreenIndex, index, alwaysVisible, translateX, maxWidth];
   let c0;
   let c1;
   let c2;
@@ -100,7 +101,7 @@ function EnabledChannelScreenNavigationTTIVisibility(children) {
   let c4;
   let c5;
   [tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13] = items;
-  const tmp6 = _mod1659;
+  const tmp6 = _mod1662;
   class MainTabsChannelScreenStackTsx1 {
     constructor() {
       let tmp = c0 && _undefined.get() <= c2;
@@ -115,9 +116,9 @@ function EnabledChannelScreenNavigationTTIVisibility(children) {
   MainTabsChannelScreenStackTsx1.__closure = items1;
   MainTabsChannelScreenStackTsx1.__workletHash = 1997617240646;
   MainTabsChannelScreenStackTsx1.__initData = tmp7;
-  const items2 = [closure_17, , ];
+  const items2 = [closure_18, , ];
   const useAnimatedReaction = tmp6.useAnimatedReaction;
-  items2[1] = _mod1712.scheduleOnRN;
+  items2[1] = _mod1715.scheduleOnRN;
   items2[2] = tmp3;
   c0 = undefined;
   c1 = undefined;
@@ -142,7 +143,7 @@ function ChannelScreenNavigationTTIVisibility(children) {
   if (obj.isNavigationTTIEnabled()) {
     const obj2 = {};
     const merged = Object.assign(children);
-    childrenResult = map1(EnabledChannelScreenNavigationTTIVisibility, obj2);
+    childrenResult = gesture(EnabledChannelScreenNavigationTTIVisibility, obj2);
   } else {
     childrenResult = children.children(false);
   }
@@ -164,10 +165,10 @@ function useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translat
   let obj = HideCoveredChannelsExperimentDefault;
   const tmp2 = _require;
   const enabled = obj.useConfig({ location: "MainTabsChannelScreenStack" }).enabled;
-  let items = [closure_20, translateX];
+  let items = [closure_21, translateX];
   let c0;
   [tmp3, tmp4] = items;
-  const obj2 = require("module_1659");
+  const obj2 = require("module_1662");
   class MainTabsChannelScreenStackTsx3 {
     constructor() {
       return _undefined.get() > 0;
@@ -177,7 +178,7 @@ function useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translat
   MainTabsChannelScreenStackTsx3.__closure = items1;
   MainTabsChannelScreenStackTsx3.__workletHash = 14030664707715;
   MainTabsChannelScreenStackTsx3.__initData = tmp3;
-  const items2 = [closure_21, highestFullyRenderedScreenIndex, index];
+  const items2 = [closure_22, highestFullyRenderedScreenIndex, index];
   c0 = undefined;
   let c1;
   [tmp5, tmp6, tmp7] = items2;
@@ -200,13 +201,13 @@ function useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translat
   MainTabsChannelScreenStackTsx4.__workletHash = 15152975546238;
   MainTabsChannelScreenStackTsx4.__initData = tmp5;
   const animatedReaction = obj2.useAnimatedReaction(MainTabsChannelScreenStackTsx3, MainTabsChannelScreenStackTsx4);
-  const tmp2Result = tmp2(5771);
+  const tmp2Result = tmp2(5932);
   const unmountEffect = tmp2Result.useUnmountEffect(() => {
     let tmp;
     let tmp2;
     let tmp3;
-    let obj = _mod1712;
-    const items = [closure_22, highestFullyRenderedScreenIndex, index];
+    let obj = _mod1715;
+    const items = [closure_23, highestFullyRenderedScreenIndex, index];
     let c0;
     let c1;
     [tmp, tmp2, tmp3] = items;
@@ -226,12 +227,12 @@ function useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translat
     MainTabsChannelScreenStackTsx5.__initData = tmp;
     obj.scheduleOnUI(MainTabsChannelScreenStackTsx5);
   });
-  const items4 = [closure_23, enabled, highestFullyRenderedScreenIndex, index];
+  const items4 = [closure_24, enabled, highestFullyRenderedScreenIndex, index];
   c0 = undefined;
   c1 = undefined;
   let c2;
   [tmp10, tmp11, tmp12, tmp13] = items4;
-  const tmp2Result2 = tmp2(1659);
+  const tmp2Result2 = tmp2(1662);
   class MainTabsChannelScreenStackTsx6 {
     constructor() {
       const tmp = c0 && _undefined.get() > c2;
@@ -251,17 +252,18 @@ function getKey(index) {
 const setVisibleChannelScreen = VisibleChannelScreenStore.setVisibleChannelScreen;
 const ONYX_BORDER_WIDTH = react_native.ONYX_BORDER_WIDTH;
 ({ AnalyticsObjectTypes: c9, AnalyticsObjects: c10, AnalyticsSections: unpackModuleId } = Constants);
+const StaticChannelRoute = ChannelConstants.StaticChannelRoute;
 const ThemeTypes = Constants2.ThemeTypes;
-({ jsx: map1, jsxs: closure_14 } = Fragment);
+({ jsx: closure_14, jsxs: closure_15 } = Fragment);
 let obj = { onyxContainerStyles: { marginTop: -ONYX_BORDER_WIDTH, marginLeft: -ONYX_BORDER_WIDTH } };
-let closure_15 = createStyles.createStyles(obj);
-let closure_16 = { code: "(function MainTabsChannelScreenStackTsx1(){let[isStackVisible,highestFullyRenderedScreenIndex,index,alwaysVisible,translateX,maxWidth]=this.__closure;return isStackVisible&&highestFullyRenderedScreenIndex.get()<=index&&(alwaysVisible||translateX.get()<maxWidth);})" };
-let closure_17 = { code: "(function MainTabsChannelScreenStackTsx2(visible,wasVisible){let[scheduleOnRN,setIsVisible]=this.__closure;if(visible===wasVisible)return;scheduleOnRN(setIsVisible,visible);})" };
-let closure_20 = { code: "(function MainTabsChannelScreenStackTsx3(){let[translateX]=this.__closure;return translateX.get()>0;})" };
-let closure_21 = { code: "(function MainTabsChannelScreenStackTsx4(isVisibleBeneath,wasVisibleBeneath){let[highestFullyRenderedScreenIndex,index]=this.__closure;if(isVisibleBeneath===wasVisibleBeneath)return;if(isVisibleBeneath){if(highestFullyRenderedScreenIndex.get()>=index){highestFullyRenderedScreenIndex.set(index-1);}return;}if(highestFullyRenderedScreenIndex.get()<index){highestFullyRenderedScreenIndex.set(index);}})" };
-let closure_22 = { code: "(function MainTabsChannelScreenStackTsx5(){let[highestFullyRenderedScreenIndex,index]=this.__closure;if(highestFullyRenderedScreenIndex.get()>=index){highestFullyRenderedScreenIndex.set(index-1);}})" };
-let closure_23 = { code: "(function MainTabsChannelScreenStackTsx6(){let[enabled,highestFullyRenderedScreenIndex,index]=this.__closure;return enabled&&highestFullyRenderedScreenIndex.get()>index;})" };
-let closure_25 = react.memo(function FirstChannelScreen(index) {
+let closure_16 = createStyles.createStyles(obj);
+let closure_17 = { code: "(function MainTabsChannelScreenStackTsx1(){let[isStackVisible,highestFullyRenderedScreenIndex,index,alwaysVisible,translateX,maxWidth]=this.__closure;return isStackVisible&&highestFullyRenderedScreenIndex.get()<=index&&(alwaysVisible||translateX.get()<maxWidth);})" };
+let closure_18 = { code: "(function MainTabsChannelScreenStackTsx2(visible,wasVisible){let[scheduleOnRN,setIsVisible]=this.__closure;if(visible===wasVisible)return;scheduleOnRN(setIsVisible,visible);})" };
+let closure_21 = { code: "(function MainTabsChannelScreenStackTsx3(){let[translateX]=this.__closure;return translateX.get()>0;})" };
+let closure_22 = { code: "(function MainTabsChannelScreenStackTsx4(isVisibleBeneath,wasVisibleBeneath){let[highestFullyRenderedScreenIndex,index]=this.__closure;if(isVisibleBeneath===wasVisibleBeneath)return;if(isVisibleBeneath){if(highestFullyRenderedScreenIndex.get()>=index){highestFullyRenderedScreenIndex.set(index-1);}return;}if(highestFullyRenderedScreenIndex.get()<index){highestFullyRenderedScreenIndex.set(index);}})" };
+let closure_23 = { code: "(function MainTabsChannelScreenStackTsx5(){let[highestFullyRenderedScreenIndex,index]=this.__closure;if(highestFullyRenderedScreenIndex.get()>=index){highestFullyRenderedScreenIndex.set(index-1);}})" };
+let closure_24 = { code: "(function MainTabsChannelScreenStackTsx6(){let[enabled,highestFullyRenderedScreenIndex,index]=this.__closure;return enabled&&highestFullyRenderedScreenIndex.get()>index;})" };
+let closure_26 = react.memo(function FirstChannelScreen(index) {
   let channelId;
   let containerWidth;
   let focusChatPressableComponent;
@@ -293,7 +295,7 @@ let closure_25 = react.memo(function FirstChannelScreen(index) {
   let tmp2 = dependencyMap;
   ({ freeze, isNavigationTTIStackVisible, focusChatPressableComponent, parentFreezeValue } = index);
   const tmp3 = useThemeDefault();
-  let tmp4 = closure_15();
+  let tmp4 = closure_16();
   const isChatBesideChannelList = useChatLayoutDefault().isChatBesideChannelList;
   const width = useBaseAppContainerDimensionsDefault().width;
   let tmp5 = useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translateX);
@@ -307,8 +309,8 @@ let closure_25 = react.memo(function FirstChannelScreen(index) {
   }, items);
   const items1 = [mainTabsChannelScreenStyles, , ];
   let tmp10 = null;
-  const View = _modDef1659.View;
-  const tmp9 = closure_14;
+  const View = _modDef1662.View;
+  const tmp9 = closure_15;
   if (null != containerWidth) {
     let obj2 = { width: containerWidth };
     tmp10 = obj2;
@@ -322,9 +324,9 @@ let closure_25 = react.memo(function FirstChannelScreen(index) {
   }
   const obj3 = { style: items1, children: items2 };
   items1[2] = onyxContainerStyles;
-  const obj4 = { freeze, children: closure_13(tmpResult, obj5) };
+  const obj4 = { freeze, children: closure_14(tmpResult, obj5) };
   const Freeze = react2.Freeze;
-  obj5 = { collapsable: false, translateX, roundCorners: null == frame, pointerEvents: str, accessibilityElementsHidden: tmp14, importantForAccessibility: "no-hide-descendants", children: closure_13(ChannelScreenNavigationTTIVisibility, obj6) };
+  obj5 = { collapsable: false, translateX, roundCorners: null == frame, pointerEvents: str, accessibilityElementsHidden: tmp14, importantForAccessibility: "no-hide-descendants", children: closure_14(ChannelScreenNavigationTTIVisibility, obj6) };
   str = "box-only";
   tmpResult = ChannelScreenFrameContainerDefault;
   if (isActive) {
@@ -345,18 +347,18 @@ let closure_25 = react.memo(function FirstChannelScreen(index) {
       if (containerWidth == null) {
         tmp5 = width;
       }
-      const obj = { value: tmp5, children: map1(StandaloneChannelScreenDefault, obj2) };
+      const obj = { value: tmp5, children: gesture(StandaloneChannelScreenDefault, obj2) };
       obj2 = { guildId: require, channelId: importDefault, subRouteId: dependencyMap, isActive, isNavigationTTIVisible, showCreateThread: _slicedToArray, isNavigationScreen: null == tmp4, frame, screenIndex: index };
-      return map1(Provider, obj);
+      return gesture(Provider, obj);
     }
   };
   tmp14 = !isActive;
-  items2 = [closure_13(Freeze, obj4), focusChatPressableComponent];
+  items2 = [closure_14(Freeze, obj4), focusChatPressableComponent];
   return tmp9(View, obj3);
 });
-let closure_26 = { code: "(function MainTabsChannelScreenStackTsx7(){let[translateX]=this.__closure;return translateX.get()===0;})" };
-let closure_27 = { code: "(function MainTabsChannelScreenStackTsx8(isFullyOpen,prev){let[index,mainTabsDisallowGesture]=this.__closure;if(isFullyOpen===prev)return;if(index!==1)return;mainTabsDisallowGesture.set(isFullyOpen);})" };
-let closure_28 = react.memo(function ChannelScreen(cleanup) {
+let closure_27 = { code: "(function MainTabsChannelScreenStackTsx7(){let[translateX,maxWidth]=this.__closure;return translateX.get()<maxWidth;})" };
+let closure_28 = { code: "(function MainTabsChannelScreenStackTsx8(isCoveringMainChat,prev){let[index,mainTabsDisallowGesture]=this.__closure;if(isCoveringMainChat===prev)return;if(index!==1)return;mainTabsDisallowGesture.set(isCoveringMainChat);})" };
+let closure_29 = react.memo(function ChannelScreen(cleanup) {
   let Provider;
   let View;
   let channelId;
@@ -381,8 +383,9 @@ let closure_28 = react.memo(function ChannelScreen(cleanup) {
   let tmp13;
   let tmp14;
   let tmp15;
-  let tmp21;
-  let tmp23;
+  let tmp16;
+  let tmp22;
+  let tmp24;
   let transitionState;
   let translateX;
   ({ guildId: require, channelId: importDefault, subRouteId: dependencyMap, showCreateThread: _slicedToArray, transitionState } = cleanup);
@@ -397,7 +400,7 @@ let closure_28 = react.memo(function ChannelScreen(cleanup) {
   let tmp = importDefault;
   const tmp5 = require;
   const tmp3 = useThemeDefault();
-  const tmp4 = closure_15();
+  const tmp4 = closure_16();
   const isChatBesideChannelList = useChatLayoutDefault().isChatBesideChannelList;
   let obj = Link;
   navigation = obj.useNavigation();
@@ -421,23 +424,24 @@ let closure_28 = react.memo(function ChannelScreen(cleanup) {
   ({ gesture, panelGestureContext, movePanel } = tmp8Result);
   const tmp10 = useIsCompletelyCovered(index, highestFullyRenderedScreenIndex, translateX);
   const disallowGesture = transitionState.useContext(MainTabsNavigatorPanelContextDefault).disallowGesture;
-  const items1 = [closure_26, translateX];
+  const items1 = [closure_27, translateX, maxWidth];
   let c0;
-  [tmp11, tmp12] = items1;
-  const obj4 = _mod1659;
+  let c1;
+  [tmp11, tmp12, tmp13] = items1;
+  const obj4 = _mod1662;
   class MainTabsChannelScreenStackTsx7 {
     constructor() {
-      return 0 === _undefined.get();
+      return _undefined.get() < c1;
     }
   }
-  const items2 = [tmp12];
+  const items2 = [tmp12, tmp13];
   MainTabsChannelScreenStackTsx7.__closure = items2;
-  MainTabsChannelScreenStackTsx7.__workletHash = 4688173684036;
+  MainTabsChannelScreenStackTsx7.__workletHash = 3557207088057;
   MainTabsChannelScreenStackTsx7.__initData = tmp11;
-  const items3 = [closure_27, index, disallowGesture];
+  const items3 = [closure_28, index, disallowGesture];
   c0 = undefined;
-  let c1;
-  [tmp13, tmp14, tmp15] = items3;
+  c1 = undefined;
+  [tmp14, tmp15, tmp16] = items3;
   class MainTabsChannelScreenStackTsx8 {
     constructor(arg0, arg1) {
       const tmp = arg0 !== arg1 && 1 === c0;
@@ -446,10 +450,10 @@ let closure_28 = react.memo(function ChannelScreen(cleanup) {
       }
     }
   }
-  const items4 = [tmp14, tmp15];
+  const items4 = [tmp15, tmp16];
   MainTabsChannelScreenStackTsx8.__closure = items4;
-  MainTabsChannelScreenStackTsx8.__workletHash = 8338407226769;
-  MainTabsChannelScreenStackTsx8.__initData = tmp13;
+  MainTabsChannelScreenStackTsx8.__workletHash = 16536080514711;
+  MainTabsChannelScreenStackTsx8.__initData = tmp14;
   const animatedReaction = obj4.useAnimatedReaction(MainTabsChannelScreenStackTsx7, MainTabsChannelScreenStackTsx8);
   obj5 = { cleanup, movePanel };
   ref2 = obj2.useRef(obj5);
@@ -476,23 +480,23 @@ let closure_28 = react.memo(function ChannelScreen(cleanup) {
   }, items5);
   const tmp5Result = useMainTabsChannelScreenStyles;
   const mainTabsChannelScreenStyles = tmp5Result.useMainTabsChannelScreenStyles(isDragging, translateX, maxWidth, tmp10, parentFreezeValue);
-  const obj6 = { gesture, children: closure_13(Provider, obj7) };
+  const obj6 = { gesture, children: closure_14(Provider, obj7) };
   const GestureDetector = LegacyBaseButton.GestureDetector;
-  obj7 = { value: panelGestureContext, children: tmp21(View, obj8) };
+  obj7 = { value: panelGestureContext, children: tmp22(View, obj8) };
   Provider = MainTabsNavigatorPanelContext.MainTabsChannelScreenStackContext.Provider;
   const items6 = [mainTabsChannelScreenStyles, ];
   let onyxContainerStyles;
-  View = _modDef1659.View;
-  tmp21 = closure_14;
+  View = _modDef1662.View;
+  tmp22 = closure_15;
   if (tmp3 === ThemeTypes.ONYX) {
     if (!isChatBesideChannelList) {
       onyxContainerStyles = tmp4.onyxContainerStyles;
     }
   }
-  obj8 = { style: items6, accessibilityElementsHidden: tmp23, importantForAccessibility: "no-hide-descendants", children: items7 };
+  obj8 = { style: items6, accessibilityElementsHidden: tmp24, importantForAccessibility: "no-hide-descendants", children: items7 };
   items6[1] = onyxContainerStyles;
-  tmp23 = !isActive;
-  const obj9 = { freeze, children: closure_13(ChannelScreenNavigationTTIVisibility, obj10) };
+  tmp24 = !isActive;
+  const obj9 = { freeze, children: closure_14(ChannelScreenNavigationTTIVisibility, obj10) };
   obj10 = {
     translateX,
     maxWidth,
@@ -501,33 +505,34 @@ let closure_28 = react.memo(function ChannelScreen(cleanup) {
     isStackVisible: isNavigationTTIStackVisible,
     children(isNavigationTTIVisible) {
       const obj = { guildId: require, channelId: importDefault, subRouteId: dependencyMap, isActive, isNavigationTTIVisible, showCreateThread: _slicedToArray, isNavigationScreen: true, frame: null, screenIndex: index };
-      return map1(StandaloneChannelScreenDefault, obj);
+      return gesture(StandaloneChannelScreenDefault, obj);
     }
   };
   const Freeze = react2.Freeze;
-  items7 = [closure_13(Freeze, obj9), closure_13(ChannelScreenFrameContainer.ChannelScreenFrameTopBorder, {})];
-  return closure_13(GestureDetector, obj6);
+  items7 = [closure_14(Freeze, obj9), closure_14(ChannelScreenFrameContainer.ChannelScreenFrameTopBorder, {})];
+  return closure_14(GestureDetector, obj6);
 });
-let closure_30 = { code: "(function MainTabsChannelScreenStackTsx9(){let[translateX,maxWidth]=this.__closure;return translateX.get()===maxWidth;})" };
-let closure_31 = { code: "(function MainTabsChannelScreenStackTsx10(value,prev){let[scheduleOnRN,setIsHidden]=this.__closure;if(value===prev)return;scheduleOnRN(setIsHidden,value);})" };
+let closure_31 = { code: "(function MainTabsChannelScreenStackTsx9(){let[translateX,maxWidth,savingProjectList,isDragging]=this.__closure;if(translateX.get()===maxWidth)return'hidden';return savingProjectList&&isDragging.get()?'dragging':'visible';})" };
+let closure_32 = { code: "(function MainTabsChannelScreenStackTsx10(value,prev){let[scheduleOnRN,setPanelState]=this.__closure;if(value===prev)return;scheduleOnRN(setPanelState,value);})" };
 const memoResult = react.memo(function MainTabsChannelScreenStack(screens) {
   let ThemeContextProvider;
   let focusChatPressableComponent;
-  let obj3;
   let obj4;
   let obj5;
+  let obj6;
   let shouldFreeze;
   let tmp10;
   let tmp11;
-  let tmp12;
   let tmp13;
   let tmp14;
-  let tmp34Result;
-  let tmp35;
-  let tmp37;
-  let tmp5;
-  let tmp6;
-  let tmp9;
+  let tmp15;
+  let tmp16;
+  let tmp17;
+  let tmp18;
+  let tmp19;
+  let tmp20;
+  let tmp28;
+  let tmp44;
   screens = screens.screens;
   const screenStackActive = screens.screenStackActive;
   const screenStackVisible = screens.screenStackVisible;
@@ -540,39 +545,66 @@ const memoResult = react.memo(function MainTabsChannelScreenStack(screens) {
   const firstScreenWidth = screens.firstScreenWidth;
   const firstScreenFrame = screens.firstScreenFrame;
   let memo;
-  let closure_12;
-  let first;
+  let closure_13;
   let sharedValue;
   let ref;
   let ref2;
   let tmp2 = screenStackVisible;
   let tmp = screenStackActive;
+  const value = screens[0];
+  let type;
+  let tmp3 = screenStackActive(screenStackVisible[29])();
+  if (value != null) {
+    type = value.type;
+  }
+  const tmp6 = screens;
+  let tmp7 = type === screens(tmp2[30]).ChannelScreenType.BACKGROUND_SAVED;
+  if (tmp7) {
+    tmp7 = value.channelId === memo.CONJURE_PROJECT;
+  }
   let obj = translateX;
-  let tmp3 = screenStackActive(screenStackVisible[28])();
-  let tmp7 = screens;
-  [tmp5, tmp6] = navigationTTIStackVisible(translateX.useState(translateX.get() === maxWidth), 2);
-  const tmp4 = navigationTTIStackVisible(translateX.useState(translateX.get() === maxWidth), 2);
-  const tmp8 = screens(screenStackVisible[9]);
-  const items = [closure_30, translateX, maxWidth];
+  const tmp9 = navigationTTIStackVisible(translateX.useState(() => {
+    let str = "visible";
+    if (translateX.get() === maxWidth) {
+      str = "hidden";
+    }
+    return str;
+  }), 2);
+  [tmp10, tmp11] = tmp9;
+  const items = [closure_31, translateX, maxWidth, tmp7, isDragging];
   let c0;
   let c1;
-  [tmp9, tmp10, tmp11] = items;
+  let c2;
+  let c3;
+  [tmp13, tmp14, tmp15, tmp16, tmp17] = items;
+  const tmp6Result = tmp6(tmp2[10]);
   class MainTabsChannelScreenStackTsx9 {
     constructor() {
-      return _undefined.get() === c1;
+      let str = "hidden";
+      if (_undefined.get() !== c1) {
+        let str3 = "visible";
+        if (c2) {
+          str3 = "visible";
+          if (_undefined2.get()) {
+            str3 = "dragging";
+          }
+        }
+        str = str3;
+      }
+      return str;
     }
   }
-  const items1 = [tmp10, tmp11];
+  const items1 = [tmp14, tmp15, tmp16, tmp17];
   MainTabsChannelScreenStackTsx9.__closure = items1;
-  MainTabsChannelScreenStackTsx9.__workletHash = 2670211334166;
-  MainTabsChannelScreenStackTsx9.__initData = tmp9;
-  const items2 = [closure_31, , ];
-  const useAnimatedReaction = tmp8.useAnimatedReaction;
-  items2[1] = tmp7(tmp2[10]).scheduleOnRN;
-  items2[2] = tmp6;
+  MainTabsChannelScreenStackTsx9.__workletHash = 584252512390;
+  MainTabsChannelScreenStackTsx9.__initData = tmp13;
+  const items2 = [closure_32, , ];
+  const useAnimatedReaction = tmp6Result.useAnimatedReaction;
+  items2[1] = tmp6(tmp2[11]).scheduleOnRN;
+  items2[2] = tmp11;
   c0 = undefined;
   c1 = undefined;
-  [tmp12, tmp13, tmp14] = items2;
+  [tmp18, tmp19, tmp20] = items2;
   class MainTabsChannelScreenStackTsx10 {
     constructor(arg0, arg1) {
       if (arg0 !== arg1) {
@@ -580,10 +612,10 @@ const memoResult = react.memo(function MainTabsChannelScreenStack(screens) {
       }
     }
   }
-  const items3 = [tmp13, tmp14];
+  const items3 = [tmp19, tmp20];
   MainTabsChannelScreenStackTsx10.__closure = items3;
-  MainTabsChannelScreenStackTsx10.__workletHash = 1097722346952;
-  MainTabsChannelScreenStackTsx10.__initData = tmp12;
+  MainTabsChannelScreenStackTsx10.__workletHash = 12465090429960;
+  MainTabsChannelScreenStackTsx10.__initData = tmp18;
   const animatedReaction = useAnimatedReaction(MainTabsChannelScreenStackTsx9, MainTabsChannelScreenStackTsx10);
   const items4 = [screens];
   memo = obj.useMemo(() => {
@@ -618,21 +650,42 @@ const memoResult = react.memo(function MainTabsChannelScreenStack(screens) {
       }
     }
   }, items6);
-  const tmp20 = tmp(tmp2[30])();
-  closure_12 = tmp20;
-  first = screens[0];
-  if (shouldFreeze) {
-    shouldFreeze = tmp5;
+  const tmp26 = tmp(tmp2[31])();
+  closure_13 = tmp26;
+  let obj2 = { value, shouldUpdate: tmp28 };
+  tmp28 = !tmp7;
+  const usePreviousWhen = tmp6(tmp2[32]).usePreviousWhen;
+  tmp6(tmp2[32]);
+  if (tmp7) {
+    let str = "visible";
+    tmp28 = "visible" !== tmp10;
+  }
+  const previousWhen = usePreviousWhen(obj2);
+  if (tmp7) {
+    let subRouteId;
+    if (previousWhen != null) {
+      subRouteId = previousWhen.subRouteId;
+    }
+    tmp7 = null != subRouteId;
+  }
+  if (tmp7) {
+    tmp7 = previousWhen.guildId === value.guildId;
+  }
+  if (tmp7) {
+    tmp7 = previousWhen.channelId === value.channelId;
   }
   if (shouldFreeze) {
-    shouldFreeze = null == first || first.type !== tmp7(tmp2[29]).ChannelScreenType.DEFAULT;
-    const tmp23 = null == first || first.type !== tmp7(tmp2[29]).ChannelScreenType.DEFAULT;
+    shouldFreeze = "hidden" === tmp10;
   }
   if (shouldFreeze) {
-    shouldFreeze = !screens.some((channelId) => closure_12.includes(channelId.channelId));
+    shouldFreeze = null == value || value.type !== tmp6(tmp2[30]).ChannelScreenType.DEFAULT;
+    const tmp31 = null == value || value.type !== tmp6(tmp2[30]).ChannelScreenType.DEFAULT;
   }
-  let tmp7Result = tmp7(tmp2[9]);
-  sharedValue = tmp7Result.useSharedValue(0);
+  if (shouldFreeze) {
+    shouldFreeze = !screens.some((channelId) => closure_13.includes(channelId.channelId));
+  }
+  const tmp6Result5 = tmp6(tmp2[10]);
+  sharedValue = tmp6Result5.useSharedValue(0);
   const items7 = [shouldFreeze, sharedValue];
   const effect3 = obj.useEffect(() => {
     let closure_0;
@@ -641,7 +694,7 @@ const memoResult = react.memo(function MainTabsChannelScreenStack(screens) {
     }, 10);
     return () => clearTimeout(closure_0);
   }, items7);
-  const items8 = [screens.length, tmp20, focusChatPressableComponent, isDragging, translateX, firstScreenWidth, firstScreenFrame, maxWidth, sharedValue, screenStackActive, navigationTTIStackVisible, highestFullyRenderedScreenIndex];
+  const items8 = [screens.length, tmp26, focusChatPressableComponent, isDragging, translateX, firstScreenWidth, firstScreenFrame, maxWidth, sharedValue, screenStackActive, navigationTTIStackVisible, highestFullyRenderedScreenIndex];
   let channelId;
   const callback = obj.useCallback((arg0, channelId, transitionState, cleanup) => {
     let showCreateThread;
@@ -657,40 +710,40 @@ const memoResult = react.memo(function MainTabsChannelScreenStack(screens) {
         showCreateThread2 = false;
       }
       tmp14 = screenStackActive && NumberResult === screens.length - 1;
-      tmp18 = NumberResult < screens.length - 2 && !closure_12.includes(channelId.channelId);
-      const obj2 = { screen: channelId, children: map1(closure_25, obj, arg0) };
-      map1(closure_25, obj, arg0);
-      return map1(MainTabsBackgroundChat.BackgroundChatPortal, obj2, arg0);
+      tmp18 = NumberResult < screens.length - 2 && !closure_13.includes(channelId.channelId);
+      const obj2 = { screen: channelId, children: gesture(closure_26, obj, arg0) };
+      gesture(closure_26, obj, arg0);
+      return gesture(MainTabsBackgroundChat.BackgroundChatPortal, obj2, arg0);
     } else {
       const obj5 = { guildId: null, channelId: null, subRouteId: null, showCreateThread, index: NumberResult, transitionState, parentFreezeValue: sharedValue, cleanup, isActive: NumberResult === screens.length - 1, isNavigationTTIStackVisible: navigationTTIStackVisible, freeze: tmp5, highestFullyRenderedScreenIndex };
       ({ guildId: obj3.guildId, channelId: obj3.channelId, subRouteId: obj3.subRouteId, showCreateThread } = channelId);
-      const tmp29 = map1;
-      const tmp30 = closure_28;
+      const tmp29 = gesture;
+      const tmp30 = closure_29;
       if (showCreateThread == null) {
         showCreateThread = false;
       }
-      tmp5 = NumberResult < screens.length - 2 && !closure_12.includes(channelId.channelId);
+      tmp5 = NumberResult < screens.length - 2 && !closure_13.includes(channelId.channelId);
       return tmp29(tmp30, obj5, arg0);
     }
   }, items8);
   const useRef = obj.useRef;
-  if (first != null) {
-    channelId = first.channelId;
+  if (value != null) {
+    channelId = value.channelId;
   }
   if (channelId == null) {
     channelId = null;
   }
   ref = useRef(channelId);
   ref2 = obj.useRef(null);
-  let type;
+  let type1;
   const useEffect = obj.useEffect;
-  if (first != null) {
-    type = first.type;
+  if (value != null) {
+    type1 = value.type;
   }
-  const items9 = [type, ];
+  const items9 = [type1, ];
   let channelId1;
-  if (first != null) {
-    channelId1 = first.channelId;
+  if (value != null) {
+    channelId1 = value.channelId;
   }
   items9[1] = channelId1;
   const effect4 = useEffect(() => {
@@ -706,7 +759,7 @@ const memoResult = react.memo(function MainTabsChannelScreenStack(screens) {
         let isChatLockedOpen = tmp.type !== useChannelScreensFromNavigation.ChannelScreenType.DEFAULT;
         const tmp7 = require;
         if (!isChatLockedOpen) {
-          const tmp7Result = tmp7(5418);
+          const tmp7Result = tmp7(5545);
           isChatLockedOpen = tmp7Result.getChatLayout().isChatLockedOpen;
         }
         if (!isChatLockedOpen) {
@@ -720,26 +773,32 @@ const memoResult = react.memo(function MainTabsChannelScreenStack(screens) {
       }
     }
   }, items9);
-  const tmp7Result2 = tmp7(tmp2[33]);
-  tmp7Result2.freezeScreenIndex(shouldFreeze, 0);
-  if (!shouldFreeze) {
-    let obj2 = { freeze: shouldFreeze, children: first(tmp35, obj3) };
-    obj3 = { collapsable: false, style: maxWidth.absoluteFill, pointerEvents: "box-none", accessibilityElementsHidden: tmp37, importantForAccessibility: "no-hide-descendants", children: first(ThemeContextProvider, obj4) };
-    tmp37 = !screenStackActive;
-    const Freeze = tmp7(tmp2[19]).Freeze;
-    obj4 = { gradient: tmp3, children: first(tmp7(tmp2[18]).TransitionGroup, obj5) };
-    ThemeContextProvider = tmp7(tmp2[18]).ThemeContextProvider;
-    obj5 = { items: screens, renderItem: callback, getItemKey: getKey };
-    tmp34Result = tmp34(Freeze, obj2);
-    tmp35 = highestFullyRenderedScreenIndex;
-  } else {
+  const tmp6Result6 = tmp6(tmp2[35]);
+  tmp6Result6.freezeScreenIndex(shouldFreeze, 0);
+  if (shouldFreeze) {
     let showCreateThread;
-    if (first != null) {
-      showCreateThread = first.showCreateThread;
+    if (value != null) {
+      showCreateThread = value.showCreateThread;
     }
-    tmp34Result = null;
+    return null;
   }
-  return tmp34Result;
+  let tmp41 = screens;
+  if (tmp7) {
+    let str3 = "visible";
+    tmp41 = screens;
+    if ("visible" === tmp10) {
+      const items10 = [previousWhen];
+      tmp41 = items10;
+    }
+  }
+  let obj3 = { freeze: shouldFreeze, children: sharedValue(highestFullyRenderedScreenIndex, obj4) };
+  obj4 = { collapsable: false, style: maxWidth.absoluteFill, pointerEvents: "box-none", accessibilityElementsHidden: tmp44, importantForAccessibility: "no-hide-descendants", children: sharedValue(ThemeContextProvider, obj5) };
+  tmp44 = !screenStackActive;
+  const Freeze = tmp6(tmp2[20]).Freeze;
+  obj5 = { gradient: tmp3, children: sharedValue(tmp6(tmp2[19]).TransitionGroup, obj6) };
+  ThemeContextProvider = tmp6(tmp2[19]).ThemeContextProvider;
+  obj6 = { items: tmp41, renderItem: callback, getItemKey: getKey };
+  return sharedValue(Freeze, obj3);
 });
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/panels/MainTabsChannelScreenStack.tsx");
 

@@ -1,19 +1,19 @@
-// Module ID: 15394
-// Function ID: 15395
+// Module ID: 15827
+// Function ID: 15828
 // Name: ServerTagPreviewActionSheet
-// Dependencies: [19, 17, 9221, 21, 5244, 575, 9222, 9223, 15395, 5671, 5762, 1113, 5776, 7409, 7709, 7652, 2]
+// Dependencies: [19, 17, 9412, 21, 5396, 575, 9413, 9414, 15828, 5832, 5923, 1114, 5937, 7572, 7874, 7815, 2]
 // Exports: default
 
-// Module 15394 (ServerTagPreviewActionSheet)
+// Module 15827 (ServerTagPreviewActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import GuildProfileStore from "GuildProfileStore" /* 9221 */;
-import GuildProfileActionCreators from "GuildProfileActionCreators" /* 9223 */;
-import GuildSettingsServerTagPreviewDefault from "GuildSettingsServerTagPreview" /* 15395 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import GuildProfileStore from "GuildProfileStore" /* 9412 */;
+import GuildProfileActionCreators from "GuildProfileActionCreators" /* 9414 */;
+import GuildSettingsServerTagPreviewDefault from "GuildSettingsServerTagPreview" /* 15828 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;
@@ -37,7 +37,7 @@ export default function ServerTagPreviewActionSheet(guildId) {
   let tmp8;
   guildId = guildId.guildId;
   const tmp = closure_8();
-  let obj = guildId(9222);
+  let obj = guildId(9413);
   const guildProfile1 = obj.useGuildProfile(guildId);
   let guildProfile = guildProfile1.guildProfile;
   const items = [guildId];
@@ -65,32 +65,32 @@ export default function ServerTagPreviewActionSheet(guildId) {
     tmp8 = closure_6;
   } else if (fetchStatus === GuildProfileFetchStatus.FETCHED) {
     const obj3 = { style: tmp.error, children: items1 };
-    const obj4 = { variant: "body-md/medium", color: "text-muted", children: intl.string(guildId(1113).t.tmGHjc) };
-    const Text = tmp2(5762).Text;
-    intl = tmp2(1113).intl;
+    const obj4 = { variant: "body-md/medium", color: "text-muted", children: intl.string(guildId(1114).t.tmGHjc) };
+    const Text = tmp2(5923).Text;
+    intl = tmp2(1114).intl;
     items1 = [closure_6(Text, obj4), ];
     const obj6 = {
       variant: "secondary",
-      text: intl2.string(guildId(1113).t["5911Lb"]),
+      text: intl2.string(guildId(1114).t["5911Lb"]),
       onPress() {
           const obj = GuildProfileActionCreators;
           return obj.getGuildProfile(guildId, true);
         }
     };
-    const Button = tmp2(5776).Button;
-    intl2 = tmp2(1113).intl;
+    const Button = tmp2(5937).Button;
+    intl2 = tmp2(1114).intl;
     items1[1] = closure_6(Button, obj6);
     tmp7 = closure_7(View, obj3);
     tmp8 = closure_6;
   } else {
-    tmp7 = closure_6(tmp2(7409).SceneLoadingIndicator, {});
+    tmp7 = closure_6(tmp2(7572).SceneLoadingIndicator, {});
     tmp8 = closure_6;
   }
   const obj7 = { children: items2 };
-  const ActionSheet = tmp2(7709).ActionSheet;
-  const obj13 = { title: intl3.string(guildId(1113).t["2QmKZ2"]) };
-  const BottomSheetTitleHeader = tmp2(7652).BottomSheetTitleHeader;
-  intl3 = tmp2(1113).intl;
+  const ActionSheet = tmp2(7874).ActionSheet;
+  const obj13 = { title: intl3.string(guildId(1114).t["2QmKZ2"]) };
+  const BottomSheetTitleHeader = tmp2(7815).BottomSheetTitleHeader;
+  intl3 = tmp2(1114).intl;
   items2 = [tmp8(BottomSheetTitleHeader, obj13), tmp7];
   return closure_7(ActionSheet, obj7);
 };

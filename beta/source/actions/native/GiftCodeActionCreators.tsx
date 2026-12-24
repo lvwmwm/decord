@@ -1,12 +1,12 @@
-// Module ID: 11852
-// Function ID: 11853
+// Module ID: 12273
+// Function ID: 12274
 // Name: actions/GiftCodeActionCreators
-// Dependencies: [5, 1071, 10258, 10287, 572, 1287, 1258, 5915, 5809, 11853, 2125, 2]
+// Dependencies: [5, 1071, 10453, 10482, 572, 1289, 1259, 6076, 5971, 12274, 2128, 2]
 // Exports: openGiftCodeRedeemModal, redeemGiftCode
 
-// Module 11852 (actions/GiftCodeActionCreators)
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
+// Module 12273 (actions/GiftCodeActionCreators)
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -25,8 +25,6 @@ let value = function _redeemGiftCode() {
     let c4 = 0;
     const iter = (async function(arg0, value) {
       let c0;
-      let c2;
-      let c3;
       let obj9;
       let options;
       if (c6 === 2) {
@@ -38,10 +36,12 @@ let value = function _redeemGiftCode() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
+        let c4;
         try {
+          let onRedeemed;
           let channelId;
           let paymentSource;
           let billingError;
@@ -58,13 +58,13 @@ let value = function _redeemGiftCode() {
               closure_1 = tmp4;
               code = undefined;
               options = undefined;
-              c3 = undefined;
+              onRedeemed = undefined;
               ({ code: c0, options } = closure_0);
-              const tmp81 = closure_0;
+              const tmp56 = closure_0;
               if (options === undefined) {
                 options = closure_2_6;
               }
-              ({ onRedeemed: c2, onError: c3 } = tmp81);
+              onRedeemed = tmp56.onRedeemed;
               channelId = undefined;
               channel_id = undefined;
               paymentSource = undefined;
@@ -73,7 +73,7 @@ let value = function _redeemGiftCode() {
               billingError = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -87,20 +87,20 @@ let value = function _redeemGiftCode() {
               if (obj18.getIsPaymentsBlocked()) {
                 closure_130_1(closure_130_2[3])();
                 c6 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               } else {
                 channelId = options.channelId;
-                let tmp36 = null;
+                let tmp31 = null;
                 if (undefined !== channelId) {
-                  tmp36 = channelId;
+                  tmp31 = channelId;
                 }
-                channel_id = tmp36;
+                channel_id = tmp31;
                 paymentSource = options.paymentSource;
-                let tmp41 = null;
+                let tmp36 = null;
                 if (undefined !== paymentSource) {
-                  tmp41 = paymentSource;
+                  tmp36 = paymentSource;
                 }
-                id = tmp41;
+                id = tmp36;
                 const obj8 = { type: "GIFT_CODE_REDEEM", code };
                 const obj7 = closure_130_1(closure_130_2[4]);
                 obj7.dispatch(obj8);
@@ -121,18 +121,15 @@ let value = function _redeemGiftCode() {
             }
           } else if (2 === c5) {
             c4 = 0;
-            let closure_10 = closure_3;
+            let closure_9 = closure_3;
             const self = this;
             const self2 = this;
-            billingError = new closure_130_0(closure_130_2[7]).BillingError(closure_10);
+            billingError = new closure_130_0(closure_130_2[7]).BillingError(closure_9);
             const obj11 = { type: "GIFT_CODE_REDEEM_FAILURE", code, error: billingError };
             const obj4 = closure_130_1(closure_130_2[4]);
             obj4.dispatch(obj11);
             const obj6 = closure_130_1(closure_130_2[6]);
             obj6.track(closure_130_5.OPEN_MODAL, { type: "gift_accept", location: null });
-            if (c3 != null) {
-              tmp27(billingError);
-            }
             throw billingError;
           } else if (arg0 === 1) {
             c6 = 3;
@@ -148,19 +145,19 @@ let value = function _redeemGiftCode() {
             obj15.dispatch(obj13);
             const obj17 = closure_130_1(closure_130_2[6]);
             obj17.track(closure_130_5.OPEN_MODAL, { type: "gift_accept" });
-            if (tmp != null) {
-              tmp();
+            if (onRedeemed != null) {
+              onRedeemed();
             }
             value = { code, entitlement };
             c4 = 0;
             c6 = 3;
             return { value, done: true };
           }
-        } catch (tmp61) {
-          closure_3 = tmp61;
+        } catch (tmp57) {
+          closure_3 = tmp57;
           if (0 === c4) {
             c6 = 3;
-            throw tmp61;
+            throw tmp57;
           } else {
             c5 = 2;
           }
@@ -175,7 +172,7 @@ let value = function _redeemGiftCode() {
 function openGiftCodeRedeemModal(c0, fromServer) {
   const obj = ModalActionCreatorsDefault;
   const obj2 = { code: c0, giftCodeDebugOverride: fromServer };
-  obj.pushLazy(asyncRequire(11853, dependencyMap.paths), obj2, "GIFT_CODE_REDEEM_MODAL_KEY");
+  obj.pushLazy(asyncRequire(12274, dependencyMap.paths), obj2, "GIFT_CODE_REDEEM_MODAL_KEY");
 }
 ({ Endpoints: closure_4, AnalyticEvents: hasOwnProperty } = Constants);
 let closure_6 = Object.freeze({});

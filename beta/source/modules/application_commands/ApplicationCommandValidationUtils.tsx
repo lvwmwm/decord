@@ -1,15 +1,15 @@
-// Module ID: 13166
-// Function ID: 13167
-// Name: ApplicationCommandValidationUtils
-// Dependencies: [6730, 8316, 11268, 1113, 13167, 2]
+// Module ID: 13620
+// Function ID: 13621
+// Name: application_commands/ApplicationCommandValidationUtils
+// Dependencies: [6893, 8483, 11204, 1114, 13621, 2]
 // Exports: getValidationResults
 
-// Module 13166 (ApplicationCommandValidationUtils)
-import intl3 from "intl" /* 1113 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6730 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
-import ApplicationCommandOptionUtils from "ApplicationCommandOptionUtils" /* 11268 */;
-import ApplicationCommandValidatorsDefault from "ApplicationCommandValidators" /* 13167 */;
+// Module 13620 (application_commands/ApplicationCommandValidationUtils)
+import intl3 from "intl" /* 1114 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6893 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8483 */;
+import ApplicationCommandOptionUtils from "ApplicationCommandOptionUtils" /* 11204 */;
+import ApplicationCommandValidatorsDefault from "ApplicationCommandValidators" /* 13621 */;
 import size from "module_2" /* 2 */;
 
 function validateOptionContent(allowEmptyValues) {
@@ -78,14 +78,14 @@ function validateOptionContent(allowEmptyValues) {
 const getValidationErrorText = ApplicationCommandConstants.getValidationErrorText;
 const result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandValidationUtils.tsx");
 
-export function getValidationResults(activeCommand, optionValues, guild_id, id, allowEmptyValues) {
+export function getValidationResults(activeCommand, arg1, guild_id, id, allowEmptyValues) {
   const obj = {};
   const options = activeCommand.options;
   if (null == options) {
     return obj;
   } else {
     for (const item10012 of options) {
-      let obj2 = { option: item10012, content: optionValues[item10012.name], guildId: guild_id, channelId: id, allowEmptyValues };
+      let obj2 = { option: item10012, content: arg1[item10012.name], guildId: guild_id, channelId: id, allowEmptyValues };
       obj[item10012.name] = validateOptionContent(obj2);
       continue;
     }

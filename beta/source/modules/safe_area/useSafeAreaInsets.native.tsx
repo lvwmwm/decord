@@ -1,12 +1,12 @@
-// Module ID: 1634
-// Function ID: 1635
+// Module ID: 1637
+// Function ID: 1638
 // Name: useSafeAreaInsets
-// Dependencies: [1503, 1635, 2]
+// Dependencies: [1506, 1638, 2]
 // Exports: default, getSafeAreaInsets
 
-// Module 1634 (useSafeAreaInsets)
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1503 */;
-import SafeAreaStoreDefault from "SafeAreaStore" /* 1635 */;
+// Module 1637 (useSafeAreaInsets)
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1506 */;
+import SafeAreaStoreDefault from "SafeAreaStore" /* 1638 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/safe_area/useSafeAreaInsets.native.tsx");

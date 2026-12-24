@@ -1,16 +1,16 @@
-// Module ID: 18457
-// Function ID: 18458
+// Module ID: 18885
+// Function ID: 18886
 // Name: LurkerServerPreviewJoinButton
-// Dependencies: [5, 32, 19, 5093, 5177, 1071, 21, 10738, 1197, 6635, 6639, 5776, 1113, 2]
+// Dependencies: [5, 32, 19, 5248, 5329, 1071, 21, 10931, 1198, 6798, 6802, 5937, 1114, 2]
 
-// Module 18457 (LurkerServerPreviewJoinButton)
+// Module 18885 (LurkerServerPreviewJoinButton)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import LurkingStore from "LurkingStore" /* 5177 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import LurkingStore from "LurkingStore" /* 5329 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5;
@@ -45,7 +45,7 @@ const memoResult = react.memo(function LurkerServerPreviewJoinButton(guildId) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -130,7 +130,7 @@ const memoResult = react.memo(function LurkerServerPreviewJoinButton(guildId) {
           closure_129_3(false);
         }
         c5 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp50) {
         loading = tmp50;
         if (0 === c3) {

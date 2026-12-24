@@ -1,11 +1,11 @@
-// Module ID: 8929
-// Function ID: 8930
+// Module ID: 9115
+// Function ID: 9116
 // Name: MediaViewerVideoPerfExperiment
-// Dependencies: [1453, 1381, 2]
+// Dependencies: [1456, 1383, 2]
 
-// Module 8929 (MediaViewerVideoPerfExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+// Module 9115 (MediaViewerVideoPerfExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

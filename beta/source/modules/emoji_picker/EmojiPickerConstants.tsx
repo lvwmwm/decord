@@ -1,9 +1,9 @@
-// Module ID: 6121
-// Function ID: 6122
+// Module ID: 6284
+// Function ID: 6285
 // Name: EmojiPickerConstants
 // Dependencies: [2]
 
-// Module 6121 (EmojiPickerConstants)
+// Module 6284 (EmojiPickerConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/emoji_picker/EmojiPickerConstants.tsx");

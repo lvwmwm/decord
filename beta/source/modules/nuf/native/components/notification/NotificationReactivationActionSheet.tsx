@@ -1,60 +1,52 @@
-// Module ID: 20512
-// Function ID: 20513
+// Module ID: 20802
+// Function ID: 20803
 // Name: NotificationReactivationActionSheet
-// Dependencies: [19, 17, 13426, 1071, 21, 5244, 575, 1258, 13427, 5671, 7653, 5958, 20513, 5762, 1113, 6092, 5776, 2]
+// Dependencies: [19, 13831, 1071, 21, 5396, 575, 1259, 13832, 5832, 11002, 6119, 20803, 1114, 6255, 5937, 2]
 // Exports: default
 
-// Module 20512 (NotificationReactivationActionSheet)
-import react_native from "react-native" /* 17 */;
+// Module 20802 (NotificationReactivationActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13426 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13427 */;
-import AssetRegistryDefault from "AssetRegistry" /* 20513 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import NotificationPermissionConstants from "NotificationPermissionConstants" /* 13831 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13832 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20803 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
-let metroImportAll;
 let metroImportDefault;
+let metroRequire;
 let obj2;
-let obj3;
-let obj4;
-let obj5;
-const View = react_native.View;
 const EventActionType = NotificationPermissionConstants.EventActionType;
 const AnalyticEvents = Constants.AnalyticEvents;
-({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
-let createStyles = createStyles_mod;
-let obj = { container: obj2, image: obj3, title: { textAlign: "center" }, subtitle: obj4, buttons: obj5 };
-obj2 = { marginHorizontal: nativeDefault.space.PX_24, alignItems: "center" };
-createStyles = createStyles.createStyles;
-obj3 = { marginVertical: nativeDefault.space.PX_24, height: 120 };
-obj4 = { textAlign: "center", marginTop: nativeDefault.space.PX_8 };
-obj5 = { marginTop: nativeDefault.space.PX_8 };
-let closure_9 = createStyles(obj);
+({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
+let obj = { image: obj2, buttons: { paddingTop: 0 } };
+obj2 = { marginTop: nativeDefault.space.PX_24, height: 120 };
+let closure_8 = createStyles.createStyles(obj);
 const result = size.fileFinishedImporting("modules/nuf/native/components/notification/NotificationReactivationActionSheet.tsx");
 
 export default function NotificationReactivationActionSheet(location) {
+  let ButtonGroup;
   let intl;
   let intl2;
   let intl3;
   let intl4;
   let items2;
-  let items3;
   let obj2;
+  let obj3;
+  let tmp4;
   const _location = location.location;
-  const tmp = closure_9();
+  const tmp = closure_8();
   const items = [_location];
   const items1 = [_location];
   const callback = react.useCallback(() => {
     let obj = NotificationPermissionUtil;
     const pushNotificationPermission = obj.requestPushNotificationPermission(EventActionType.ALLOW_TO_REQUEST, _location, () => {
-      const obj = closure_1_1(closure_1_2[9]);
+      const obj = closure_1_1(closure_1_2[8]);
       obj.hideActionSheet();
     });
   }, items);
@@ -66,30 +58,21 @@ export default function NotificationReactivationActionSheet(location) {
     const obj3 = ActionSheetActionCreatorsDefault;
     obj3.hideActionSheet();
   }, items1);
-  let obj = { children: closure_8(View, obj2) };
-  obj2 = { style: tmp.container, children: items2 };
-  const BottomSheet = _location(7653).BottomSheet;
-  let obj3 = { style: tmp.image, source: AssetRegistryDefault, resizeMode: "contain" };
-  const tmp4 = FastImageDefault;
-  items2 = [closure_7(tmp4, obj3), , , ];
-  const obj4 = { style: tmp.title, variant: "heading-xl/semibold", accessibilityRole: "header", children: intl.string(_location(1113).t.a4bgO0) };
-  const Text = _location(5762).Text;
-  intl = _location(1113).intl;
-  items2[1] = closure_7(Text, obj4);
-  const obj5 = { style: tmp.subtitle, variant: "body-sm/medium", color: "text-default", children: intl2.string(_location(1113).t["rW5gw/"]) };
-  const Text2 = _location(5762).Text;
-  intl2 = _location(1113).intl;
-  items2[2] = closure_7(Text2, obj5);
-  const obj6 = { style: tmp.buttons, children: items3 };
-  const ButtonGroup = _location(6092).ButtonGroup;
-  const obj7 = { text: intl3.string(_location(1113).t.a4bgO0), onPress: callback };
-  const Button = _location(5776).Button;
-  intl3 = _location(1113).intl;
-  items3 = [closure_7(Button, obj7), ];
-  const obj8 = { text: intl4.string(_location(1113).t["/L3kom"]), onPress: callback1, variant: "secondary" };
-  const Button2 = _location(5776).Button;
-  intl4 = _location(1113).intl;
-  items3[1] = closure_7(Button2, obj8);
-  items2[3] = closure_8(ButtonGroup, obj6);
-  return closure_7(BottomSheet, obj);
+  let obj = { illustration: closure_6(tmp4, obj2), title: intl.string(_location(1114).t.a4bgO0), description: intl2.string(_location(1114).t["rW5gw/"]), actions: closure_7(ButtonGroup, obj3) };
+  const PromoSheet = _location(11002).PromoSheet;
+  obj2 = { style: tmp.image, source: AssetRegistryDefault, resizeMode: "contain", accessible: false, importantForAccessibility: "no-hide-descendants" };
+  tmp4 = FastImageDefault;
+  intl = _location(1114).intl;
+  intl2 = _location(1114).intl;
+  obj3 = { style: tmp.buttons, children: items2 };
+  ButtonGroup = _location(6255).ButtonGroup;
+  const obj4 = { text: intl3.string(_location(1114).t.a4bgO0), onPress: callback };
+  const Button = _location(5937).Button;
+  intl3 = _location(1114).intl;
+  items2 = [closure_6(Button, obj4), ];
+  const obj5 = { text: intl4.string(_location(1114).t["/L3kom"]), onPress: callback1, variant: "secondary" };
+  const Button2 = _location(5937).Button;
+  intl4 = _location(1114).intl;
+  items2[1] = closure_6(Button2, obj5);
+  return closure_6(PromoSheet, obj);
 };

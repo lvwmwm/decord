@@ -1,17 +1,17 @@
-// Module ID: 6722
-// Function ID: 6723
+// Module ID: 6885
+// Function ID: 6886
 // Name: TermsField
-// Dependencies: [19, 17, 21, 5244, 6723, 6856, 1113, 2]
+// Dependencies: [19, 17, 21, 5396, 6886, 7019, 1114, 2]
 // Exports: default
 
-// Module 6722 (TermsField)
+// Module 6885 (TermsField)
 import react_native from "react-native" /* 17 */;
-import intl2 from "intl" /* 1113 */;
-import TermsFieldListDefault from "TermsFieldList" /* 6723 */;
-import TableCheckboxRow2 from "TableCheckboxRow" /* 6856 */;
+import intl2 from "intl" /* 1114 */;
+import TermsFieldListDefault from "TermsFieldList" /* 6886 */;
+import TableCheckboxRow2 from "TableCheckboxRow" /* 7019 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -39,7 +39,7 @@ export default function TermsField(field) {
     flag = false;
   }
   const obj2 = { start: true, end: true, checked: flag, label: intl.string(intl2.t["2EXfGJ"]), onPress: onChange };
-  intl = tmp5(1113).intl;
+  intl = tmp5(1114).intl;
   items[1] = tmp3(TableCheckboxRow, obj2);
   return tmp(tmp2, obj);
 };

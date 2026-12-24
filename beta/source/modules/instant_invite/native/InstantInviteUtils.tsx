@@ -1,33 +1,32 @@
-// Module ID: 10728
-// Function ID: 10729
+// Module ID: 10921
+// Function ID: 10922
 // Name: instant_invite/InstantInviteUtils
-// Dependencies: [6066, 5097, 5093, 10729, 5174, 5860, 5623, 1389, 9519, 10733, 1071, 1258, 5874, 9373, 10734, 10735, 5861, 5671, 9014, 5952, 10727, 7701, 5944, 38, 10731, 2]
+// Dependencies: [6229, 5251, 5248, 10922, 5327, 6022, 5784, 1392, 9710, 10926, 1071, 1259, 6036, 9564, 10927, 10928, 6023, 5832, 9204, 6113, 10920, 7866, 6105, 10924, 2]
 // Exports: getShareMessage, handleCopy, handleOpenInviteActionsheet, handleOpenShareSheet, handlePressSettings, hasDeferredInvite, isAppInstalled, showInstantInviteActionSheetForChannel, showVanityUrlInviteActionSheet
 
-// Module 10728 (instant_invite/InstantInviteUtils)
-import _modDef38 from "module_38" /* 38 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5861 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5874 */;
-import DCDSendUtils from "DCDSendUtils" /* 5944 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import ClipboardUtils from "ClipboardUtils" /* 7701 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9373 */;
-import getInviteURLDefault from "getInviteURL" /* 10727 */;
-import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10731 */;
-import InstantInviteConstants from "InstantInviteConstants" /* 10733 */;
-import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10734 */;
-import openInstantInviteActionSheetDefault from "openInstantInviteActionSheet" /* 10735 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 6066 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import CreateInviteModalStore from "CreateInviteModalStore" /* 10729 */;
-import GuildChannelStore from "GuildChannelStore" /* 5174 */;
-import InviteStore from "InviteStore" /* 5860 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
-import UserStore from "UserStore" /* 1389 */;
-import DisplayedInviteStore from "DisplayedInviteStore" /* 9519 */;
+// Module 10921 (instant_invite/InstantInviteUtils)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 6023 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 6036 */;
+import DCDSendUtils from "DCDSendUtils" /* 6105 */;
+import ToastUtils from "ToastUtils" /* 6113 */;
+import ClipboardUtils from "ClipboardUtils" /* 7866 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9564 */;
+import getInviteURLDefault from "getInviteURL" /* 10920 */;
+import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10924 */;
+import InstantInviteConstants from "InstantInviteConstants" /* 10926 */;
+import CreateInviteModalActionCreatorsDefault from "CreateInviteModalActionCreators" /* 10927 */;
+import openInstantInviteActionSheetDefault from "openInstantInviteActionSheet" /* 10928 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 6229 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import CreateInviteModalStore from "CreateInviteModalStore" /* 10922 */;
+import GuildChannelStore from "GuildChannelStore" /* 5327 */;
+import InviteStore from "InviteStore" /* 6022 */;
+import PresenceStore from "PresenceStore" /* 5784 */;
+import UserStore from "UserStore" /* 1392 */;
+import DisplayedInviteStore from "DisplayedInviteStore" /* 9710 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -275,7 +274,7 @@ export function handleOpenShareSheet(code, channel, message, ADD_FRIENDS_WIDGET)
     if (flag) {
       trackOptionClicked(code, channel, constants2.SHARE, ADD_FRIENDS_WIDGET);
     }
-    const tmp26Result = tmp26(5671);
+    const tmp26Result = tmp26(5832);
     tmp26Result.hideAllActionSheets();
     const obj2 = {
       message,
@@ -287,7 +286,7 @@ export function handleOpenShareSheet(code, channel, message, ADD_FRIENDS_WIDGET)
           }
         }
     };
-    const tmp21Result = tmp21(9014);
+    const tmp21Result = tmp21(9204);
     tmp21Result.showShareActionSheet(obj2, ADD_FRIENDS_WIDGET);
   }
 }
@@ -345,7 +344,7 @@ export function handleCopy(code, channel, GROUP_DM, arg3) {
     if (flag) {
       trackOptionClicked(code, channel, constants2.COPY);
     }
-    const tmp13Result = tmp13(5952);
+    const tmp13Result = tmp13(6113);
     tmp13Result.presentLinkCopied();
   }
 }
@@ -390,28 +389,36 @@ export function handleOpenInviteActionsheet(guild, id, channels, GUILD_HEADER) {
   if (channel == null) {
     channel = GuildChannelStore.getDefaultChannel(guild.id, true, constants3.CREATE_INSTANT_INVITE);
   }
-  _modDef38(null != channel, "Channel cannot be null");
-  if (null != guild.vanityURLCode) {
-    if ("" !== guild.vanityURLCode) {
-      const obj3 = { type: "Vanity URL Invite", source: GUILD_HEADER };
-      const tmp4Result = AnalyticsUtilsDefault;
-      tmp4Result.track(map1.OPEN_POPOUT, obj3);
-      const tmp4Result2 = CreateInviteModalActionCreatorsDefault;
-      tmp4Result2.init(guild.id, channel.id, { skipCreateInvite: true });
-      const obj4 = { vanityURLCode: guild.vanityURLCode, channel, source: GUILD_HEADER, guildScheduledEventId: undefined, stackingBehavior: undefined };
-      openInstantInviteActionSheetDefault(obj4);
+  if (channel == null) {
+    let defaultChannel = null;
+    if (null != guild.vanityURLCode && "" !== guild.vanityURLCode) {
+      defaultChannel = GuildChannelStore.getDefaultChannel(guild.id, true);
     }
+    channel = defaultChannel;
   }
-  const obj2 = utils_InstantInviteUtils;
-  const inviteChannelId = obj2.getInviteChannelId(channel.id, channels);
-  if (null != inviteChannelId) {
-    let channel1 = obj.getChannel(inviteChannelId);
-    if (channel1 == null) {
-      channel1 = GuildChannelStore.getDefaultChannel(guild.id, true, constants3.CREATE_INSTANT_INVITE);
+  if (null != channel) {
+    if (null != guild.vanityURLCode && "" !== guild.vanityURLCode) {
+      const obj3 = { type: "Vanity URL Invite", source: GUILD_HEADER };
+      const obj4 = AnalyticsUtilsDefault;
+      obj4.track(map1.OPEN_POPOUT, obj3);
+      const obj6 = CreateInviteModalActionCreatorsDefault;
+      obj6.init(guild.id, channel.id, { skipCreateInvite: true });
+      const obj5 = { vanityURLCode: guild.vanityURLCode, channel, source: GUILD_HEADER, guildScheduledEventId: undefined, stackingBehavior: undefined };
+      openInstantInviteActionSheetDefault(obj5);
+    } else {
+      const obj2 = utils_InstantInviteUtils;
+      const inviteChannelId = obj2.getInviteChannelId(channel.id, channels);
+      if (null != inviteChannelId) {
+        let channel1 = obj.getChannel(inviteChannelId);
+        if (channel1 == null) {
+          channel1 = GuildChannelStore.getDefaultChannel(guild.id, true, constants3.CREATE_INSTANT_INVITE);
+        }
+        if (null != channel1) {
+          const obj7 = { source: GUILD_HEADER };
+          showInstantInviteActionSheet(channel1, obj7);
+        }
+      }
     }
-    _modDef38(null != channel1, "Channel cannot be null");
-    const obj5 = { source: GUILD_HEADER };
-    showInstantInviteActionSheet(channel1, obj5);
   }
 }
 export function hasDeferredInvite() {

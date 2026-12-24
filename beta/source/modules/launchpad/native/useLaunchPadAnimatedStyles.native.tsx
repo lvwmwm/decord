@@ -1,18 +1,18 @@
-// Module ID: 20020
-// Function ID: 20021
+// Module ID: 20347
+// Function ID: 20348
 // Name: useLaunchPadAnimatedStyles
-// Dependencies: [11880, 1381, 5244, 19085, 13021, 1634, 1659, 5773, 2]
+// Dependencies: [12301, 1383, 5396, 19491, 13484, 1637, 1662, 5934, 2]
 // Exports: default
 
-// Module 20020 (useLaunchPadAnimatedStyles)
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 11880 */;
-import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13021 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19085 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import createStyles from "createStyles" /* 5244 */;
+// Module 20347 (useLaunchPadAnimatedStyles)
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 12301 */;
+import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13484 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19491 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let _undefined, _undefined2;
@@ -53,11 +53,11 @@ export default function useLaunchpadAnimatedStyles(launchPadSharedState) {
   const tmp4 = useWindowDimensionsSharedValueDefault();
   const tmp5 = require;
   const top = useSafeAreaInsetsDefault().top;
-  const tmp6 = _mod1659;
+  const tmp6 = _mod1662;
   let items = [closure_7, , , , , , , , , , ];
   const useAnimatedStyle = tmp6.useAnimatedStyle;
   items[1] = spring_spring.withSpring;
-  items[2] = _mod1659.interpolate;
+  items[2] = _mod1662.interpolate;
   items[3] = launchPadSharedState;
   items[4] = tmp4;
   items[5] = LAUNCH_PAD_SPRING_CONFIG;
@@ -119,10 +119,10 @@ export default function useLaunchpadAnimatedStyles(launchPadSharedState) {
   const tmp7 = LAUNCH_PAD_SPRING_CONFIG;
   const animatedStyle = useAnimatedStyle(useLaunchPadAnimatedStylesNativeTsx2);
   let items2 = [closure_8, , , , ];
-  const useAnimatedStyle2 = _mod1659.useAnimatedStyle;
-  _mod1659;
+  const useAnimatedStyle2 = _mod1662.useAnimatedStyle;
+  _mod1662;
   items2[1] = spring_spring.withSpring;
-  items2[2] = _mod1659.interpolate;
+  items2[2] = _mod1662.interpolate;
   items2[3] = launchPadSharedState;
   items2[4] = tmp7;
   let c0;

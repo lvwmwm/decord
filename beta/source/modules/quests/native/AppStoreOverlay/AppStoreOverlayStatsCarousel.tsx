@@ -1,22 +1,22 @@
-// Module ID: 9886
-// Function ID: 9887
+// Module ID: 10077
+// Function ID: 10078
 // Name: AppStoreOverlayStatsCarousel
-// Dependencies: [19, 17, 21, 575, 5244, 9887, 1113, 9888, 5762, 1381, 7024, 9741, 9752, 2]
+// Dependencies: [19, 17, 21, 575, 5396, 10078, 1114, 10079, 5923, 1383, 7187, 9932, 9943, 2]
 // Exports: default
 
-// Module 9886 (AppStoreOverlayStatsCarousel)
+// Module 10077 (AppStoreOverlayStatsCarousel)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import AnalyticsActions from "AnalyticsActions" /* 9741 */;
-import AppStoreOverlayStatCardUtils from "AppStoreOverlayStatCardUtils" /* 9887 */;
-import AppStoreOverlayStarRatingDefault from "AppStoreOverlayStarRating" /* 9888 */;
+import intl3 from "intl" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import AnalyticsActions from "AnalyticsActions" /* 9932 */;
+import AppStoreOverlayStatCardUtils from "AppStoreOverlayStatCardUtils" /* 10078 */;
+import AppStoreOverlayStarRatingDefault from "AppStoreOverlayStarRating" /* 10079 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -61,15 +61,15 @@ function AppStoreOverlayStatCardItem(onRatingPress) {
     let result1;
     if (null != stat.ratingCount) {
       const tmp9Result = AppStoreOverlayStatCardUtils;
-      result1 = tmp9Result.formatAppStoreRatingCount(stat.ratingCount, tmp9(1113).intl.currentLocale);
+      result1 = tmp9Result.formatAppStoreRatingCount(stat.ratingCount, tmp9(1114).intl.currentLocale);
     }
     const tmp9Result2 = AppStoreOverlayStatCardUtils;
     const appStoreStarFillAmounts = tmp9Result2.getAppStoreStarFillAmounts(stat.rating, num);
-    const intl = tmp9(1113).intl;
+    const intl = tmp9(1114).intl;
     const formatToPlainString = intl.formatToPlainString;
     const obj4 = { label: stat.label, rating: result, maxRating: num, ratingCount: num2 };
     num2 = stat.ratingCount;
-    const prop = tmp9(1113).t["/0p2sz"];
+    const prop = tmp9(1114).t["/0p2sz"];
     if (num2 == null) {
       num2 = 0;
     }
@@ -122,7 +122,7 @@ function AppStoreOverlayStatCardItem(onRatingPress) {
     const tmp26 = metroRequire;
     if (null == secondaryContent) {
       const obj9 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, children: secondaryText };
-      secondaryContent = tmp24(tmp21(5762).Text, obj9);
+      secondaryContent = tmp24(tmp21(5923).Text, obj9);
     }
     tmp24Result = tmp24(tmp26, obj8);
   }
@@ -134,8 +134,8 @@ function AppStoreOverlayStatCardItem(onRatingPress) {
     const tmp21Result = PlatformUtils;
     const tmp30 = React3;
     if (tmp21Result.isIOS()) {
-      const intl2 = tmp21(1113).intl;
-      stringResult = intl2.string(tmp21(1113).t.quJD0Y);
+      const intl2 = tmp21(1114).intl;
+      stringResult = intl2.string(tmp21(1114).t.quJD0Y);
     }
     tmp24Result2 = tmp24(tmp30, obj10);
   } else {
@@ -193,9 +193,9 @@ export default function AppStoreOverlayStatsCarousel(arg0) {
         if (bound !== current) {
           const obj = { carouselType: AnalyticsActions.AppStoreOverlayCarouselTypes.STATS, scrollingDirection: LEFT, carouselPosition: bound, carouselSize: length };
           if (bound > current) {
-            LEFT = tmp2(9752).HorizontalScrollingDirection.RIGHT;
+            LEFT = tmp2(9943).HorizontalScrollingDirection.RIGHT;
           } else {
-            LEFT = tmp2(9752).HorizontalScrollingDirection.LEFT;
+            LEFT = tmp2(9943).HorizontalScrollingDirection.LEFT;
           }
           tmp(obj);
           tmp11.current = bound;

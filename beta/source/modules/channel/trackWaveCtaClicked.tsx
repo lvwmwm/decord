@@ -1,13 +1,13 @@
-// Module ID: 13264
-// Function ID: 13265
+// Module ID: 13717
+// Function ID: 13718
 // Name: trackWaveCtaClicked
-// Dependencies: [5093, 1071, 1258, 2]
+// Dependencies: [5248, 1071, 1259, 2]
 // Exports: getDmHasMessageHistory, trackWaveCtaClicked
 
-// Module 13264 (trackWaveCtaClicked)
+// Module 13717 (trackWaveCtaClicked)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

@@ -1,36 +1,39 @@
-// Module ID: 5777
-// Function ID: 5778
+// Module ID: 5938
+// Function ID: 5939
 // Name: BaseTextButton
-// Dependencies: [32, 19, 17, 21, 5244, 575, 1659, 5778, 5773, 5779, 5781, 1381, 5782, 5762, 5258, 5673, 5784, 5404, 5786, 2]
+// Dependencies: [32, 19, 17, 21, 5396, 575, 1662, 5939, 5934, 5940, 5942, 1383, 5943, 5923, 5410, 5834, 5945, 5530, 5947, 38, 2]
 
-// Module 5777 (BaseTextButton)
+// Module 5938 (BaseTextButton)
+import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import IconDefault from "Icon" /* 5778 */;
-import springPresets from "springPresets" /* 5779 */;
-import ButtonConstants from "ButtonConstants" /* 5781 */;
-import ButtonHooks from "ButtonHooks" /* 5782 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import HapticUtils from "HapticUtils" /* 5834 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import IconDefault from "Icon" /* 5939 */;
+import springPresets from "springPresets" /* 5940 */;
+import ButtonConstants from "ButtonConstants" /* 5942 */;
+import ButtonHooks from "ButtonHooks" /* 5943 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import react_mod from "react" /* 19 */;
+import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
-const module_1659 = _mod1659;
+const module_1662 = _mod1662;
 let nativeEvent, num2, obj1;
 
+let bound;
+let bound1;
+let bound2;
 let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let obj2;
-let rect;
-let rect1;
-let rect2;
+let tmp4;
+const Text_Text = tmp4(5923);
 function CollapsingText(collapseText) {
   let items7;
   let tmp10;
@@ -47,7 +50,7 @@ function CollapsingText(collapseText) {
   collapseText = collapseText.collapseText;
   const children = collapseText.children;
   let tmp2 = closure_10();
-  let obj = _mod1659;
+  let obj = _mod1662;
   const sharedValue = obj.useSharedValue(0);
   const items = [closure_14, sharedValue];
   let c0;
@@ -70,8 +73,8 @@ function CollapsingText(collapseText) {
   const items2 = [sharedValue];
   const callback = react.useCallback(BaseTextButtonNativeTsx1, items2);
   const items3 = [closure_16, sharedValue, , , ];
-  const useAnimatedStyle = _mod1659.useAnimatedStyle;
-  _mod1659;
+  const useAnimatedStyle = _mod1662.useAnimatedStyle;
+  _mod1662;
   items3[2] = spring_spring.withSpring;
   items3[3] = collapseText;
   items3[4] = springPresets.SUBTLE_SPRING;
@@ -116,7 +119,7 @@ function CollapsingText(collapseText) {
   c1 = undefined;
   c2 = undefined;
   [tmp16, tmp17, tmp18, tmp19] = items5;
-  const tmp3Result2 = _mod1659;
+  const tmp3Result2 = _mod1662;
   class BaseTextButtonNativeTsx3 {
     constructor() {
       if (0 === closure_0.get()) {
@@ -137,9 +140,9 @@ function CollapsingText(collapseText) {
   BaseTextButtonNativeTsx3.__workletHash = 8150809859497;
   BaseTextButtonNativeTsx3.__initData = tmp16;
   const animatedStyle1 = tmp3Result2.useAnimatedStyle(BaseTextButtonNativeTsx3);
-  let obj2 = { style: items7, onLayout: callback, children: metroImportDefault(module_1659.View, { style: animatedStyle1, children }) };
+  let obj2 = { style: items7, onLayout: callback, children: metroImportDefault(module_1662.View, { style: animatedStyle1, children }) };
   items7 = [tmp2.container, animatedStyle];
-  const View = module_1659.View;
+  const View = module_1662.View;
   return metroImportDefault(View, obj2);
 }
 function BaseTextButtonIcon(arg0) {
@@ -161,14 +164,13 @@ class BaseTextButton {
     let Provider;
     let accessibilityLabel;
     let accessibilityRole;
-    let c4;
     let collapseText;
     let icon;
     let iconPosition;
     let items3;
-    let items4;
-    let items5;
     let items6;
+    let items7;
+    let items8;
     let maxFontSizeMultiplier;
     let obj8;
     let obj9;
@@ -179,23 +181,28 @@ class BaseTextButton {
     let textElement;
     let textVariant;
     let tmp23;
-    let tmp31;
     let tmp32;
     let tmp33;
+    let tmp34;
     ref = ref.ref;
     let merged = Object.assign(ref, Object.assign({ ref: 0 }));
+    size = undefined;
+    maxFontSizeMultiplier = undefined;
     let onPressIn;
     let onPressOut;
     let onLayout;
+    let closure_5;
     let enabled;
-    react = undefined;
+    let c7;
     let ref1;
     ref = undefined;
-    let closure_7;
+    closure_10 = undefined;
+    let androidLineHeight;
+    let color;
     ({ text, textElement, size, style, pillStyle } = merged);
     if (undefined === size) {
-      let tmp3 = onLayout;
-      size = onPressIn(onLayout[10]).DEFAULT_BUTTON_SIZE;
+      let tmp3 = onPressIn;
+      size = size(onPressIn[10]).DEFAULT_BUTTON_SIZE;
     }
     ({ icon, iconPosition } = merged);
     let str = "start";
@@ -219,8 +226,8 @@ class BaseTextButton {
     }
     ({ accessibilityLabel, maxFontSizeMultiplier } = merged);
     if (undefined === maxFontSizeMultiplier) {
-      let tmp4 = onPressIn;
-      maxFontSizeMultiplier = onPressIn(onLayout[10]).BUTTON_DEFAULT_MAX_FONT_SIZE_MULTIPLIER;
+      let tmp4 = size;
+      maxFontSizeMultiplier = size(onPressIn[10]).BUTTON_DEFAULT_MAX_FONT_SIZE_MULTIPLIER;
     }
     const shiny = merged.shiny;
     onPressIn = merged.onPressIn;
@@ -230,14 +237,15 @@ class BaseTextButton {
     if (null != merged.textVariant) {
       textVariant = merged.textVariant;
     } else {
-      let obj = onPressIn(onLayout[10]);
+      let obj = size(onPressIn[10]);
       textVariant = obj.getButtonDefaultTextVariant(size);
     }
-    const tmp11 = onPressIn(onLayout[13]).TextStyleSheet[textVariant];
-    const tmp12 = closure_9(size, tmp11.fontSize);
-    let obj2 = react;
+    const tmp11 = size(onPressIn[13]).TextStyleSheet[textVariant];
+    closure_5 = tmp11;
+    const tmp12 = ref(size, tmp11.fontSize);
+    let obj2 = onLayout;
     const tmp13 = obj3[size];
-    enabled = react.useContext(onPressIn(onLayout[14]).AccessibilityPreferencesContext).reducedMotion.enabled;
+    enabled = onLayout.useContext(size(onPressIn[14]).AccessibilityPreferencesContext).reducedMotion.enabled;
     let str3 = merged.variant;
     if (str3 == null) {
       str3 = "primary";
@@ -245,22 +253,22 @@ class BaseTextButton {
     if ("tertiary" === str3) {
       str3 = "secondary";
     }
-    const tmp9Result = onPressIn(onLayout[6]);
+    const tmp9Result = size(onPressIn[6]);
     const sharedValue = tmp9Result.useSharedValue(0);
     const startsWithResult = str3.startsWith("expressive");
-    react = startsWithResult;
+    c7 = startsWithResult;
     ref1 = obj2.useRef(null);
     ref = obj2.useRef({ width: 0, height: 0 });
-    const tmp17 = enabled(obj2.useState({ pressed: false, posx: 0, posy: 0 }), 2);
-    closure_7 = tmp17[1];
-    const items = [onLayout, startsWithResult];
+    const tmp17 = onPressOut(obj2.useState({ pressed: false, posx: 0, posy: 0 }), 2);
+    closure_10 = tmp17[1];
+    let items = [onLayout, startsWithResult];
     const first = tmp17[0];
     const items1 = [startsWithResult, onPressIn, enabled];
     const callback = obj2.useCallback((nativeEvent) => {
       if (onLayout != null) {
         tmp(nativeEvent);
       }
-      const tmp3 = c4;
+      const tmp3 = c7;
       if (tmp3) {
         size = { width: null, height: null };
         ({ width: obj.width, height: obj.height } = nativeEvent.nativeEvent.layout);
@@ -272,7 +280,7 @@ class BaseTextButton {
       if (onPressIn != null) {
         tmp(nativeEvent);
       }
-      const tmp3 = c4;
+      const tmp3 = c7;
       if (tmp3) {
         const tmp4 = enabled;
         if (tmp4) {
@@ -284,7 +292,7 @@ class BaseTextButton {
           nativeEvent = nativeEvent.nativeEvent;
           const current = ref.current;
           const obj = { pressed: true, posx: nativeEvent.locationX - current.width / 2, posy: nativeEvent.locationY - current.height / 2 };
-          closure_7(obj);
+          closure_10(obj);
         }
         const obj2 = HapticUtils;
         const result = obj2.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.IMPACT_HEAVY);
@@ -294,9 +302,9 @@ class BaseTextButton {
       if (onPressOut != null) {
         tmp(arg0);
       }
-      const tmp4 = c4;
+      const tmp4 = c7;
       if (tmp4) {
-        closure_7((arg0) => {
+        closure_10((arg0) => {
           const obj = { pressed: false };
           const merged = Object.assign(arg0);
           return obj;
@@ -305,7 +313,7 @@ class BaseTextButton {
         const result = obj.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.IMPACT_MEDIUM);
       }
     }, items2);
-    const tmp9Result4 = onPressIn(onLayout[12]);
+    const tmp9Result4 = size(onPressIn[12]);
     const buttonTextColorStyles = tmp9Result4.useButtonTextColorStyles(str3);
     if (null == icon) {
       obj3 = {};
@@ -317,79 +325,84 @@ class BaseTextButton {
       items3 = [tmp12.icon, ];
       const obj5 = { tintColor: buttonTextColorStyles.color };
       items3[1] = obj5;
-      tmp23 = closure_7(BaseTextButtonIcon, obj4);
+      tmp23 = c7(BaseTextButtonIcon, obj4);
     } else {
       tmp23 = icon;
     }
-    if (null == textElement) {
-      const obj6 = { maxFontSizeMultiplier, numberOfLines: 1, style: items4, children: text };
-      items4 = [tmp12.buttonText, tmp11, , , ];
-      let androidLineHeight = null;
-      const tmp26 = closure_7;
-      const tmp27 = ref1;
-      const tmp9Result5 = onPressIn(onLayout[11]);
-      if (tmp9Result5.isAndroid()) {
-        androidLineHeight = tmp12.androidLineHeight;
-      }
-      items4[2] = androidLineHeight;
-      items4[3] = buttonTextColorStyles;
-      items4[4] = obj3;
-      textElement = tmp26(tmp27, obj6);
+    androidLineHeight = null;
+    const tmp9Result5 = size(onPressIn[11]);
+    if (tmp9Result5.isAndroid()) {
+      androidLineHeight = tmp12.androidLineHeight;
     }
-    const obj7 = { ref, onPressIn: callback1, onPressOut: callback2, onLayout: callback, style: items5, pointerEvents: str4, pressed: sharedValue, accessibilityRole: str2, accessibilityLabel, hitSlop: tmp13, children: closure_7(ButtonPill, obj8) };
+    color = buttonTextColorStyles.color;
+    const items4 = [size, maxFontSizeMultiplier, tmp11, androidLineHeight, color];
+    const memo = obj2.useMemo(() => {
+      let items;
+      const obj = { size, maxFontSizeMultiplier, style: items };
+      items = [closure_5, androidLineHeight, ];
+      const obj2 = { color };
+      items[2] = obj2;
+      return obj;
+    }, items4);
+    if (textElement == null) {
+      const items5 = [tmp12.buttonText, obj3];
+      const obj6 = { maxFontSizeMultiplier: memo.maxFontSizeMultiplier, numberOfLines: 1, style: items6, "aria-hidden": "t", children: text };
+      items6 = [memo.style, items5];
+      textElement = c7(closure_5, obj6);
+    }
+    const obj7 = { ref, onPressIn: callback1, onPressOut: callback2, onLayout: callback, style: items7, pointerEvents: str4, pressed: sharedValue, accessibilityRole: str2, accessibilityLabel, hitSlop: tmp13, children: c7(ButtonPill, obj8) };
     const BaseButton = tmp9(tmp10[16]).BaseButton;
     const merged1 = Object.assign(merged);
     if (grow2) {
       grow2 = tmp12.grow;
     }
-    items5 = [grow2, , , ];
+    items7 = [grow2, , , ];
     if (shrink2) {
       shrink2 = tmp12.shrink;
     }
-    items5[1] = shrink2;
-    items5[2] = style;
-    items5[3] = startsWithResult && tmp12.expressiveButtonContainer;
+    items7[1] = shrink2;
+    items7[2] = style;
+    items7[3] = startsWithResult && tmp12.expressiveButtonContainer;
     str4 = "box-only";
     if (!startsWithResult) {
       str4 = merged.pointerEvents;
     }
     if (accessibilityLabel == null) {
-      const tmp9Result6 = onPressIn(onLayout[17]);
+      const tmp9Result6 = size(onPressIn[17]);
       accessibilityLabel = tmp9Result6.getNodeText(text);
     }
-    obj8 = { variant: str3, size, loading, pressed: sharedValue, style: pillStyle, shiny: tmp6, expressiveRiveRef: tmp31, expressivePressState: tmp32, children: tmp33(Provider, obj9) };
-    tmp31 = undefined;
+    obj8 = { variant: str3, size, loading, pressed: sharedValue, style: pillStyle, shiny: tmp6, expressiveRiveRef: tmp32, expressivePressState: tmp33, children: tmp34(Provider, obj9) };
+    tmp32 = undefined;
     ButtonPill = tmp9(tmp10[18]).ButtonPill;
     if (startsWithResult) {
-      tmp31 = ref1;
+      tmp32 = ref1;
     }
-    tmp32 = undefined;
+    tmp33 = undefined;
     if (startsWithResult) {
-      tmp32 = first;
+      tmp33 = first;
     }
-    let tmp34 = null != icon;
+    let tmp35 = null != icon;
     Provider = redux.Provider;
-    obj9 = { value: size, children: items6 };
-    tmp33 = closure_8;
-    if (tmp34) {
-      tmp34 = "start" === str;
+    obj9 = { value: memo, children: items8 };
+    tmp34 = ref1;
+    if (tmp35) {
+      tmp35 = "start" === str;
     }
-    if (tmp34) {
-      tmp34 = tmp23;
+    if (tmp35) {
+      tmp35 = tmp23;
     }
-    items6 = [tmp34, , ];
-    let tmp29Result = textElement;
+    items8 = [tmp35, , ];
+    let tmp30Result = textElement;
     if (undefined !== collapseText) {
       const obj10 = { collapseText, children: textElement };
-      tmp29Result = tmp29(CollapsingText, obj10);
+      tmp30Result = tmp30(CollapsingText, obj10);
     }
-    items6[1] = tmp29Result;
-    const tmp37 = null != icon && "end" === str && tmp23;
-    items6[2] = tmp37;
-    return closure_7(BaseButton, obj7);
+    items8[1] = tmp30Result;
+    const tmp38 = null != icon && "end" === str && tmp23;
+    items8[2] = tmp38;
+    return c7(BaseButton, obj7);
   }
 }
-let react = react_mod;
 ({ Text: hasOwnProperty, View: metroRequire } = react_native);
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let createStyles = createStyles_mod;
@@ -422,8 +435,8 @@ createStyles = createStyles_mod;
 let obj = { entityWrapper: obj2 };
 obj2 = { borderWidth: 1, borderRadius: nativeDefault.radii.round, borderColor: nativeDefault.colors.BORDER_SUBTLE, overflow: "hidden" };
 let closure_11 = createStyles.createStyles(obj);
-const Icon = module_1659.createAnimatedComponent(IconDefault);
-react.createContext("md");
+const Icon = module_1662.createAnimatedComponent(IconDefault);
+react.createContext(null);
 let closure_14 = { code: "(function BaseTextButtonNativeTsx1({nativeEvent:nativeEvent}){let[containerWidth]=this.__closure;if(containerWidth.get()!==0)return;const{width:width}=nativeEvent.layout;containerWidth.set(width);})" };
 let closure_16 = { code: "(function BaseTextButtonNativeTsx2(){let[containerWidth,withSpring,collapsed,SUBTLE_SPRING]=this.__closure;if(containerWidth.get()===0)return{};return{width:withSpring(collapsed.get()===1?0:containerWidth.get(),SUBTLE_SPRING,'animate-always'),opacity:withSpring(collapsed.get()===1?0:1,SUBTLE_SPRING,'animate-always')};})" };
 let closure_17 = { code: "(function BaseTextButtonNativeTsx3(){let[collapsed,textCollapsed,containerWidth]=this.__closure;if(collapsed.get()===0)return{};return{...textCollapsed,width:containerWidth.get()};})" };
@@ -441,15 +454,12 @@ let closure_18 = createStyles.createStyles((arg0, marginLeft) => {
     return { offset: {} };
   }
 });
-let obj3 = { sm: rect, md: rect1, lg: rect2 };
+let obj3 = { sm: { top: bound, left: "t", right: "defineProperty", bottom: bound }, md: { top: bound1, left: "t", right: "defineProperty", bottom: bound1 }, lg: { top: bound2, left: "t", right: "defineProperty", bottom: bound2 } };
 const LARGE_BUTTON_HEIGHT = ButtonConstants.LARGE_BUTTON_HEIGHT;
-const bound = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.SMALL_BUTTON_HEIGHT) / 2, 0);
-rect = { top: bound, left: "t", right: "JSON", bottom: bound };
+bound = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.SMALL_BUTTON_HEIGHT) / 2, 0);
 const LARGE_BUTTON_HEIGHT2 = ButtonConstants.LARGE_BUTTON_HEIGHT;
-const bound1 = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.MEDIUM_BUTTON_HEIGHT) / 2, 0);
-rect1 = { top: bound1, left: "t", right: "JSON", bottom: bound1 };
-const bound2 = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.LARGE_BUTTON_HEIGHT) / 2, 0);
-rect2 = { top: bound2, left: "t", right: "JSON", bottom: bound2 };
+bound1 = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.MEDIUM_BUTTON_HEIGHT) / 2, 0);
+bound2 = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.LARGE_BUTTON_HEIGHT) / 2, 0);
 function getTextPlatformLineHeight(arg0, arg1) {
 
 }
@@ -464,17 +474,41 @@ BaseTextButton.Icon = function TextButtonIcon(variant) {
     flag = true;
   }
   const context = react.useContext(redux);
-  const tmp2 = closure_11();
-  const obj = ButtonHooks;
-  const obj2 = { source, disableColor: flag, style: obj.useIconSizeStyles(context) };
-  const tmp4 = metroImportDefault(Icon, obj2);
-  let tmp3Result = tmp4;
-  const tmp3 = metroImportDefault;
-  if ("entity" === str) {
-    obj3 = { style: tmp2.entityWrapper, children: tmp4 };
-    tmp3Result = tmp3(metroRequire, obj3);
+  size = undefined;
+  if (context != null) {
+    size = context.size;
   }
-  return tmp3Result;
+  if (size == null) {
+    size = ButtonConstants.DEFAULT_BUTTON_SIZE;
+  }
+  const tmp5 = closure_11();
+  const obj = ButtonHooks;
+  const obj2 = { source, disableColor: flag, style: obj.useIconSizeStyles(size) };
+  const tmp7 = metroImportDefault(Icon, obj2);
+  let tmp6Result = tmp7;
+  const tmp6 = metroImportDefault;
+  if ("entity" === str) {
+    obj3 = { style: tmp5.entityWrapper, children: tmp7 };
+    tmp6Result = tmp6(metroRequire, obj3);
+  }
+  return tmp6Result;
+};
+BaseTextButton.TextIcon = function TextButtonGlyph(glyph) {
+  let items;
+  let tmp5Result;
+  glyph = glyph.glyph;
+  const context = react.useContext(redux);
+  _modDef38(null != context, "Button.TextIcon must be placed inside a Button");
+  const obj = PlatformUtils;
+  if (obj.isAndroid()) {
+    const obj2 = { maxFontSizeMultiplier: 2, variant: "body-sm/normal", "aria-hidden": true, children: glyph };
+    tmp5Result = tmp5(Text_Text.Text, obj2);
+  } else {
+    obj3 = { maxFontSizeMultiplier: context.maxFontSizeMultiplier, numberOfLines: 1, style: items, "aria-hidden": true, children: glyph };
+    items = [context.style, undefined];
+    tmp5Result = tmp5(hasOwnProperty, obj3);
+  }
+  return tmp5Result;
 };
 let size = size_mod;
 let result = size.fileFinishedImporting("design/components/Button/native/BaseTextButton.native.tsx");

@@ -1,25 +1,25 @@
-// Module ID: 10138
-// Function ID: 10139
+// Module ID: 10332
+// Function ID: 10333
 // Name: usePremiumFeatures
-// Dependencies: [19, 1391, 2194, 1402, 10139, 5956, 1113, 3795, 10140, 2180, 9528, 10142, 8765, 7922, 10144, 10146, 575, 2]
+// Dependencies: [19, 1394, 2197, 1405, 10333, 6117, 1114, 3909, 10334, 2183, 9719, 10336, 8914, 8094, 10338, 10340, 575, 2]
 // Exports: default
 
-// Module 10138 (usePremiumFeatures)
-import intl11 from "intl" /* 1113 */;
-import user from "user" /* 1402 */;
-import PremiumUtils from "PremiumUtils" /* 2180 */;
-import PremiumGroupConstants from "PremiumGroupConstants" /* 2194 */;
-import _modDef3795 from "module_3795" /* 3795 */;
-import FriendsIcon from "FriendsIcon" /* 5956 */;
-import ScreenStreamIcon from "ScreenStreamIcon" /* 7922 */;
-import NitroWheelIcon from "NitroWheelIcon" /* 8765 */;
-import ReactionIcon from "ReactionIcon" /* 9528 */;
-import UploadIcon from "UploadIcon" /* 10140 */;
-import SuperReactionIcon from "SuperReactionIcon" /* 10142 */;
-import BoostGemIcon from "BoostGemIcon" /* 10144 */;
-import UserSquareIcon from "UserSquareIcon" /* 10146 */;
+// Module 10332 (usePremiumFeatures)
+import intl11 from "intl" /* 1114 */;
+import user from "user" /* 1405 */;
+import PremiumUtils from "PremiumUtils" /* 2183 */;
+import PremiumGroupConstants from "PremiumGroupConstants" /* 2197 */;
+import _modDef3909 from "module_3909" /* 3909 */;
+import FriendsIcon from "FriendsIcon" /* 6117 */;
+import ScreenStreamIcon from "ScreenStreamIcon" /* 8094 */;
+import NitroWheelIcon from "NitroWheelIcon" /* 8914 */;
+import ReactionIcon from "ReactionIcon" /* 9719 */;
+import UploadIcon from "UploadIcon" /* 10334 */;
+import SuperReactionIcon from "SuperReactionIcon" /* 10336 */;
+import BoostGemIcon from "BoostGemIcon" /* 10338 */;
+import UserSquareIcon from "UserSquareIcon" /* 10340 */;
 import react from "react" /* 19 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -96,7 +96,7 @@ export default function usePremiumFeatures(arg0) {
     let obj5;
     let obj6;
     let obj7;
-    let obj = { IconComponent: FriendsIcon.FriendsIcon, label: intl.formatToPlainString(_modDef3795.gsE005, obj2), premiumTypes: new Set(items), premiumGroupRoles: items1, availableOnFractional: false };
+    let obj = { IconComponent: FriendsIcon.FriendsIcon, label: intl.formatToPlainString(_modDef3909.gsE005, obj2), premiumTypes: new Set(items), premiumGroupRoles: items1, availableOnFractional: false };
     intl = intl11.intl;
     items = [hasOwnProperty.TIER_2];
     items1 = [];
@@ -104,7 +104,7 @@ export default function usePremiumFeatures(arg0) {
     new Set(items);
     items1[0] = user.PremiumSubscriptionGroupRole.PRIMARY;
     const items2 = [obj, , , , , , , , , ];
-    const obj3 = { IconComponent: FriendsIcon.FriendsIcon, label: intl2.string(_modDef3795["G6K/+s"]), premiumTypes: new Set(items3), premiumGroupRoles: items4, availableOnFractional: false };
+    const obj3 = { IconComponent: FriendsIcon.FriendsIcon, label: intl2.string(_modDef3909["G6K/+s"]), premiumTypes: new Set(items3), premiumGroupRoles: items4, availableOnFractional: false };
     intl2 = intl11.intl;
     items3 = [hasOwnProperty.TIER_2];
     items4 = [];
@@ -160,7 +160,7 @@ export default function usePremiumFeatures(arg0) {
     items14[1] = user.PremiumSubscriptionGroupRole.PRIMARY;
     items14[2] = user.PremiumSubscriptionGroupRole.MEMBER;
     items2[6] = obj11;
-    const obj12 = { IconComponent: BoostGemIcon.BoostGemIcon, label: intl8.formatToPlainString(_modDef3795.HVCRVf, obj13), premiumTypes: new Set(items15), premiumGroupRoles: items16, availableOnFractional: false };
+    const obj12 = { IconComponent: BoostGemIcon.BoostGemIcon, label: intl8.formatToPlainString(_modDef3909.HVCRVf, obj13), premiumTypes: new Set(items15), premiumGroupRoles: items16, availableOnFractional: false };
     intl8 = intl11.intl;
     items15 = [hasOwnProperty.TIER_2];
     items16 = [];

@@ -1,20 +1,20 @@
-// Module ID: 18678
-// Function ID: 18679
+// Module ID: 19083
+// Function ID: 19084
 // Name: GuildsBarAnimatedItemWrapper
-// Dependencies: [19, 5785, 18666, 21, 5244, 575, 5753, 5304, 1659, 5773, 1712, 18679, 18325, 18328, 1113, 5253, 18680, 6711, 8843, 2]
+// Dependencies: [19, 5946, 19071, 21, 5396, 575, 5914, 5429, 1662, 5934, 1715, 19084, 18754, 18757, 1114, 5405, 19085, 6874, 9029, 2]
 // Exports: default, useGuildsBarAnimatedWrapperStyles
 
-// Module 18678 (GuildsBarAnimatedItemWrapper)
+// Module 19083 (GuildsBarAnimatedItemWrapper)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
-import native from "native" /* 5304 */;
-import useToken from "useToken" /* 5753 */;
-import react_native from "react-native" /* 5785 */;
+import intl3 from "intl" /* 1114 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5405 */;
+import native from "native" /* 5429 */;
+import useToken from "useToken" /* 5914 */;
+import react_native from "react-native" /* 5946 */;
 import react from "react" /* 19 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18666 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 19071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -133,13 +133,14 @@ class UnreadIndicator {
     GuildsBarAnimatedItemWrapperTsx2.__workletHash = 2950744618769;
     GuildsBarAnimatedItemWrapperTsx2.__initData = tmp16;
     const items5 = [transitionState === MOUNTED, sharedId, id, token];
-    const items6 = [closure_16, , , , , , ];
     const entering = useCallback(GuildsBarAnimatedItemWrapperTsx2, items5);
+    const YEETED = tmp3(tmp4[7]).TransitionStates.YEETED;
+    const items6 = [closure_16, , , , , , ];
     const useCallback2 = tmp13.useCallback;
     items6[1] = transitionState(animatedStyle[9]).withSpring;
     items6[2] = closure_11;
     items6[3] = transitionState;
-    items6[4] = transitionState(animatedStyle[7]).TransitionStates;
+    items6[4] = YEETED;
     items6[5] = cleanUp;
     items6[6] = transitionState(animatedStyle[10]).scheduleOnRN;
     c0 = undefined;
@@ -156,7 +157,7 @@ class UnreadIndicator {
         obj.animations = obj1;
         obj.initialValues = { height: selected.currentHeight, originY: selected.currentOriginY, originX: selected.currentOriginX };
         obj.callback = function callback(arg0) {
-          const tmp = closure_1_2 === constants.YEETED && arg0 && null != closure_1_4;
+          const tmp = closure_1_2 === closure_1_3 && arg0 && null != closure_1_4;
           if (tmp) {
             closure_1_5(closure_1_4);
           }
@@ -166,9 +167,9 @@ class UnreadIndicator {
     }
     const items7 = [tmp25, tmp26, tmp27, tmp28, tmp29, tmp30];
     GuildsBarAnimatedItemWrapperTsx3.__closure = items7;
-    GuildsBarAnimatedItemWrapperTsx3.__workletHash = 3173579933441;
+    GuildsBarAnimatedItemWrapperTsx3.__workletHash = 7974106796291;
     GuildsBarAnimatedItemWrapperTsx3.__initData = tmp24;
-    const items8 = [transitionState, cleanUp];
+    const items8 = [transitionState, cleanUp, YEETED];
     const layout = useCallback2(GuildsBarAnimatedItemWrapperTsx3, items8);
     return closure_8(tmp5(animatedStyle[8]).View, { collapsable: false, entering, layout, style, pointerEvents: "none" });
   }
@@ -219,7 +220,7 @@ let closure_13 = createStyles.createStyles((arg0, arg1, width, height) => {
 });
 let closure_14 = { code: "(function GuildsBarAnimatedItemWrapperTsx1(){let[indicatorColor]=this.__closure;return{backgroundColor:indicatorColor};})" };
 let closure_15 = { code: "(function GuildsBarAnimatedItemWrapperTsx2(values){let[disableEntering,sharedId,id,withSpring,BAR_SPRING_PHYSICS,guildItemSize]=this.__closure;if(disableEntering||sharedId!=null&&sharedId.get()!==id){return{animations:{},initialValues:{}};}return{animations:{originY:withSpring(values.targetOriginY,BAR_SPRING_PHYSICS,'animate-always'),originX:withSpring(values.targetOriginX,BAR_SPRING_PHYSICS,'animate-always'),height:withSpring(values.targetHeight,BAR_SPRING_PHYSICS,'animate-always')},initialValues:{height:8,originY:guildItemSize/2,originX:-12}};})" };
-let closure_16 = { code: "(function GuildsBarAnimatedItemWrapperTsx3(values){let[withSpring,BAR_SPRING_PHYSICS,transitionState,TransitionStates,cleanUp,scheduleOnRN]=this.__closure;return{animations:{originY:withSpring(values.targetOriginY,BAR_SPRING_PHYSICS,'animate-always'),originX:withSpring(values.targetOriginX,BAR_SPRING_PHYSICS,'animate-always'),height:withSpring(values.targetHeight,BAR_SPRING_PHYSICS,'animate-always')},initialValues:{height:values.currentHeight,originY:values.currentOriginY,originX:values.currentOriginX},callback:function(finished){if(transitionState===TransitionStates.YEETED&&finished&&cleanUp!=null){scheduleOnRN(cleanUp);}}};})" };
+let closure_16 = { code: "(function GuildsBarAnimatedItemWrapperTsx3(values){let[withSpring,BAR_SPRING_PHYSICS,transitionState,workletTransitionStatesYeeted,cleanUp,scheduleOnRN]=this.__closure;return{animations:{originY:withSpring(values.targetOriginY,BAR_SPRING_PHYSICS,'animate-always'),originX:withSpring(values.targetOriginX,BAR_SPRING_PHYSICS,'animate-always'),height:withSpring(values.targetHeight,BAR_SPRING_PHYSICS,'animate-always')},initialValues:{height:values.currentHeight,originY:values.currentOriginY,originX:values.currentOriginX},callback:function(finished){if(transitionState===workletTransitionStatesYeeted&&finished&&cleanUp!=null){scheduleOnRN(cleanUp);}}};})" };
 let closure_19 = { code: "(function GuildsBarAnimatedItemWrapperTsx4(){let[withSpring,circle,guildItemSelectedBorderRadius,guildItemSize,CORNER_SPRING_PHYSICS]=this.__closure;return{borderRadius:withSpring(!circle?guildItemSelectedBorderRadius:guildItemSize/2,CORNER_SPRING_PHYSICS,'animate-always')};})" };
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarAnimatedItemWrapper.tsx");

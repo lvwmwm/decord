@@ -1,14 +1,14 @@
-// Module ID: 9522
-// Function ID: 9523
+// Module ID: 9713
+// Function ID: 9714
 // Name: AnnouncementMessageUtils
-// Dependencies: [5187, 2123, 6180, 5854, 1089, 9523, 6170, 9524, 1113, 1450, 1382, 2]
+// Dependencies: [5339, 2126, 6343, 6016, 1089, 9714, 6333, 9715, 1114, 1453, 1384, 2]
 // Exports: getAnnouncementMediaURL, getPollExpiryLabel, getPosterUrl, toAnnouncementMessages
 
-// Module 9522 (AnnouncementMessageUtils)
-import URLUtilsDefault from "URLUtils" /* 1382 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
-import MessageRecord from "MessageRecord" /* 5187 */;
-import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9524 */;
+// Module 9713 (AnnouncementMessageUtils)
+import URLUtilsDefault from "URLUtils" /* 1384 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1453 */;
+import MessageRecord from "MessageRecord" /* 5339 */;
+import useFormattedExpirationLabel from "useFormattedExpirationLabel" /* 9715 */;
 import size from "module_2" /* 2 */;
 
 let reactions;
@@ -268,19 +268,19 @@ export function getPollExpiryLabel(poll) {
   const obj = useFormattedExpirationLabel;
   let result = obj.formatExpirationLabel(poll.expiry);
   if (result == null) {
-    const intl = tmp(1113).intl;
-    result = intl.string(tmp(1113).t["e+J3JZ"]);
+    const intl = tmp(1114).intl;
+    result = intl.string(tmp(1114).t["e+J3JZ"]);
   }
   return result;
 }
-export function getAnnouncementMediaURL(assetURL, arg1, arg2) {
+export function getAnnouncementMediaURL(url, arg1, arg2) {
   const getBestMediaProxySize = ImageLoaderUtils.getBestMediaProxySize;
   ImageLoaderUtils;
   const obj = ImageLoaderUtils;
   const str = getBestMediaProxySize(arg2 * obj.getDevicePixelRatio());
   const str2 = Math.round(str / arg1);
   const obj2 = URLUtilsDefault;
-  const str3 = obj2.toURLSafe(assetURL);
+  const str3 = obj2.toURLSafe(url);
   let str1 = null;
   if (null != str3) {
     const searchParams = str3.searchParams;
@@ -296,7 +296,7 @@ export function getAnnouncementMediaURL(assetURL, arg1, arg2) {
     str1 = str3.toString();
   }
   if (str1 == null) {
-    str1 = assetURL;
+    str1 = url;
   }
   return str1;
 }

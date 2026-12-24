@@ -1,12 +1,12 @@
-// Module ID: 14977
-// Function ID: 14978
+// Module ID: 15370
+// Function ID: 15371
 // Name: PostPreviewEmbeds
-// Dependencies: [1071, 14978, 2]
+// Dependencies: [1071, 15371, 2]
 // Exports: createPostPreviewEmbeds
 
-// Module 14977 (PostPreviewEmbeds)
+// Module 15370 (PostPreviewEmbeds)
 import Constants from "Constants" /* 1071 */;
-import createMediaPostPreviewEmbedContentDefault from "createMediaPostPreviewEmbedContent" /* 14978 */;
+import createMediaPostPreviewEmbedContentDefault from "createMediaPostPreviewEmbedContent" /* 15371 */;
 import size from "module_2" /* 2 */;
 
 const MessageEmbedTypes = Constants.MessageEmbedTypes;

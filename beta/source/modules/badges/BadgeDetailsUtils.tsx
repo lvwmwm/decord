@@ -1,20 +1,20 @@
-// Module ID: 14025
-// Function ID: 14026
+// Module ID: 14398
+// Function ID: 14399
 // Name: BadgeDetailsUtils
-// Dependencies: [8907, 1391, 8792, 1113, 8908, 14017, 2159, 2]
+// Dependencies: [9093, 1394, 8978, 1114, 9094, 14390, 2162, 2]
 // Exports: getBadgeArtUrls, getBadgeCtaVariant, getBadgeDescriptionText, getBadgeProgressDisplay, getBadgeStatusText, getBadgeTitle, isLegacyDisplayBadge, isUpgradeableNitroViewer, shouldShowLegacyUnavailableNotice
 
-// Module 14025 (BadgeDetailsUtils)
-import intl5 from "intl" /* 1113 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import StringUtils from "StringUtils" /* 2159 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 8908 */;
-import BadgeUtils from "BadgeUtils" /* 14017 */;
+// Module 14398 (BadgeDetailsUtils)
+import intl5 from "intl" /* 1114 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import StringUtils from "StringUtils" /* 2162 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9093 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 9094 */;
+import BadgeUtils from "BadgeUtils" /* 14390 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const BadgeId = tmp(8792);
+const BadgeId = tmp(8978);
 const getObtainedAtFromBadge = BadgeDirectoryStore.getObtainedAtFromBadge;
 const PremiumTypes = PremiumConstants.PremiumTypes;
 const result = size.fileFinishedImporting("modules/badges/BadgeDetailsUtils.tsx");
@@ -77,8 +77,8 @@ export function getBadgeTitle(badge, displayTier) {
     name = displayTier.name;
   }
   if (tmp3) {
-    const intl = tmp(1113).intl;
-    name2 = intl.string(tmp(1113).t.Ipxkog);
+    const intl = tmp(1114).intl;
+    name2 = intl.string(tmp(1114).t.Ipxkog);
   } else {
     name2 = badge.name;
   }
@@ -116,29 +116,29 @@ export function getBadgeStatusText(badge, arg1) {
   if (badge.owned) {
     let stringResult;
     if (badge.badge_id === BadgeId.BadgeId.APRIL_FOOLS_2026) {
-      const intl4 = tmp5(1113).intl;
-      stringResult = intl4.string(tmp5(1113).t["5LcHT0"]);
+      const intl4 = tmp5(1114).intl;
+      stringResult = intl4.string(tmp5(1114).t["5LcHT0"]);
     } else {
       const tmp5Result = BadgeIdResolution;
-      const tmp7 = tmp5Result.isLegacyBadgeId(badge.badge_id) && !badge.is_earnable && badge.badge_id !== tmp5(8792).BadgeId.STAFF;
+      const tmp7 = tmp5Result.isLegacyBadgeId(badge.badge_id) && !badge.is_earnable && badge.badge_id !== tmp5(8978).BadgeId.STAFF;
       if (!tmp7) {
         if (null != tmp) {
           let formatToPlainStringResult;
           if (badge.badge_id !== BadgeId.BadgeId.STAFF) {
-            const intl3 = tmp5(1113).intl;
+            const intl3 = tmp5(1114).intl;
             const formatToPlainString = intl3.formatToPlainString;
             const _Date = Date;
             const self = this;
             const self2 = this;
             const obj = { date };
-            const XmaiRQ = tmp5(1113).t.XmaiRQ;
+            const XmaiRQ = tmp5(1114).t.XmaiRQ;
             date = new Date(tmp);
             formatToPlainStringResult = formatToPlainString(XmaiRQ, obj);
           }
           stringResult = formatToPlainStringResult;
         }
-        const intl2 = tmp5(1113).intl;
-        formatToPlainStringResult = intl2.string(tmp5(1113).t.sTFApF);
+        const intl2 = tmp5(1114).intl;
+        formatToPlainStringResult = intl2.string(tmp5(1114).t.sTFApF);
       } else {
         stringResult = arg1;
       }
@@ -216,21 +216,25 @@ export function getBadgeCtaVariant(isViewerOnUpgradeableNitro) {
   }
   return str;
 }
-export function shouldShowLegacyUnavailableNotice(arg0) {
+export function shouldShowLegacyUnavailableNotice(viewerOwnsBadge) {
   let badge;
   let isViewingOtherUser;
-  let viewerOwnsBadge;
-  ({ badge, isViewingOtherUser, viewerOwnsBadge } = arg0);
-  if (isViewingOtherUser) {
-    isViewingOtherUser = !badge.is_earnable;
+  ({ badge, isViewingOtherUser } = viewerOwnsBadge);
+  viewerOwnsBadge = viewerOwnsBadge.viewerOwnsBadge;
+  let tmp3 = badge.badge_id !== BadgeId.BadgeId.STAFF;
+  if (tmp3) {
+    tmp3 = badge.badge_id !== BadgeId.BadgeId.ORB_VOID;
   }
-  if (isViewingOtherUser) {
-    isViewingOtherUser = !viewerOwnsBadge;
+  if (tmp3) {
+    if (isViewingOtherUser) {
+      isViewingOtherUser = !badge.is_earnable;
+    }
+    if (isViewingOtherUser) {
+      isViewingOtherUser = !viewerOwnsBadge;
+    }
+    tmp3 = isViewingOtherUser;
   }
-  if (isViewingOtherUser) {
-    isViewingOtherUser = badge.badge_id !== BadgeId.BadgeId.STAFF;
-  }
-  return isViewingOtherUser;
+  return tmp3;
 }
 export function getBadgeProgressDisplay(badge, viewerBadge) {
   let simple_icon_url;
@@ -291,7 +295,7 @@ export function getBadgeProgressDisplay(badge, viewerBadge) {
     simple_icon_url1 = prop1;
   }
   let progress_helper_text;
-  const isNullOrEmpty = tmp2(2159).isNullOrEmpty;
+  const isNullOrEmpty = tmp2(2162).isNullOrEmpty;
   StringUtils;
   if (first != null) {
     progress_helper_text = first.progress_helper_text;

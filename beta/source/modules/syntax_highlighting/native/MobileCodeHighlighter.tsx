@@ -1,17 +1,17 @@
-// Module ID: 8573
-// Function ID: 8574
+// Module ID: 8743
+// Function ID: 8744
 // Name: MobileCodeHighlighter
-// Dependencies: [5, 19, 17, 8574, 1244, 8575, 1150, 2125, 8576, 8578, 6851, 2]
+// Dependencies: [5, 19, 17, 8744, 1245, 8745, 1151, 2128, 8746, 8748, 7014, 2]
 // Exports: getLinearHighlightState, highlightMessageCodeBlocks, highlightMobileCode, highlightMobileCodeAsync, loadMobileGrammars, toHighlightRuns, useLinearHighlightLanguage, useMobileGrammarsLoaded
 
-// Module 8573 (MobileCodeHighlighter)
+// Module 8743 (MobileCodeHighlighter)
 import react_native from "react-native" /* 17 */;
 import react from "react" /* 19 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import SyntaxHighlighter from "SyntaxHighlighter" /* 8574 */;
-import syntaxHighlighter from "syntaxHighlighter" /* 8575 */;
-import CodeBlockLanguageUtils from "CodeBlockLanguageUtils" /* 8576 */;
-import LinearSyntaxHighlightingExperiment2 from "LinearSyntaxHighlightingExperiment" /* 8578 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import SyntaxHighlighter from "SyntaxHighlighter" /* 8744 */;
+import syntaxHighlighter from "syntaxHighlighter" /* 8745 */;
+import CodeBlockLanguageUtils from "CodeBlockLanguageUtils" /* 8746 */;
+import LinearSyntaxHighlightingExperiment2 from "LinearSyntaxHighlightingExperiment" /* 8748 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -110,7 +110,7 @@ let obj = function _readGrammarPack() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -309,7 +309,7 @@ obj = function _highlightMobileCodeAsync() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c6;
@@ -503,10 +503,10 @@ export function highlightMessageCodeBlocks(content) {
   let enabled;
   const tmp = enabled;
   let tmp2 = dependencyMap;
-  obj = enabled(8575);
+  obj = enabled(8745);
   if (obj.hasCodeHighlighter()) {
     let c1 = false;
-    const tmpResult = tmp(6851);
+    const tmpResult = tmp(7014);
     tmpResult.walkAst(content, (type) => {
       if ("codeBlock" === type.type) {
         if (typeof type.content === "string") {

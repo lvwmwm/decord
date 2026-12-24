@@ -1,11 +1,11 @@
-// Module ID: 16101
-// Function ID: 16102
+// Module ID: 16542
+// Function ID: 16543
 // Name: WindowsPlayoutBufferExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1456, 2]
 // Exports: getWindowsPlayoutBufferExperimentConfig
 
-// Module 16101 (WindowsPlayoutBufferExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 16542 (WindowsPlayoutBufferExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

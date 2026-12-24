@@ -1,20 +1,20 @@
-// Module ID: 7460
-// Function ID: 7461
+// Module ID: 7623
+// Function ID: 7624
 // Name: MemberVerificationAlertUpdate
-// Dependencies: [19, 1071, 21, 5244, 5794, 1113, 5950, 5958, 7461, 5762, 2]
+// Dependencies: [19, 1071, 21, 5396, 5955, 1114, 6111, 6119, 7624, 5923, 2]
 // Exports: default
 
-// Module 7460 (MemberVerificationAlertUpdate)
+// Module 7623 (MemberVerificationAlertUpdate)
 import Constants from "Constants" /* 1071 */;
-import intl5 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import AlertDefault from "Alert" /* 5794 */;
-import LinkingDefault from "Linking" /* 5950 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import AssetRegistryDefault from "AssetRegistry" /* 7461 */;
+import intl5 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import AlertDefault from "Alert" /* 5955 */;
+import LinkingDefault from "Linking" /* 6111 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7624 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

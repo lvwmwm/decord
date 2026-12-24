@@ -1,21 +1,20 @@
-// Module ID: 16428
-// Function ID: 16429
+// Module ID: 16869
+// Function ID: 16870
 // Name: commands/confirmModal
-// Dependencies: [5920, 1071, 16429, 16412, 16404, 16430, 16431, 2]
+// Dependencies: [6081, 1071, 16870, 16853, 16844, 16871, 16872, 2]
 
-// Module 16428 (commands/confirmModal)
+// Module 16869 (commands/confirmModal)
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 5920 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16404 */;
-import _asyncToGeneratorDefault from "_asyncToGenerator" /* 16429 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16412 */;
+import Constants2 from "Constants" /* 6081 */;
+import _asyncToGeneratorDefault from "_asyncToGenerator" /* 16870 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16853 */;
 import size from "module_2" /* 2 */;
 
-let c1, title;
+let c1, dependencyMap;
 
 const RPC_EMBEDDED_APP_SCOPE = Constants2.RPC_EMBEDDED_APP_SCOPE;
 const RPCCommands = Constants.RPCCommands;
-let closure_3 = _asyncToGeneratorDefault({ cooldownMs: 0 });
+let closure_2 = _asyncToGeneratorDefault({ cooldownMs: 0 });
 let obj = {};
 const SHOW_CONFIRM_MODAL = RPCCommands.SHOW_CONFIRM_MODAL;
 let obj2 = {
@@ -23,22 +22,28 @@ let obj2 = {
   handler(arg0) {
     let _undefined;
     let args;
-    let body;
+    let c5;
     let cancelText;
+    let closure_3;
     let closure_4;
+    let confirmText;
+    let frame;
+    let iframeId;
     let socket;
+    let title;
     ({ socket, args } = arg0);
     let type = args.type;
-    ({ title: importDefault, body: dependencyMap, confirm_text: closure_3, cancel_text: closure_4 } = args);
+    ({ title: dependencyMap, body: closure_2, confirm_text: closure_3, cancel_text: closure_4 } = args);
+    c5 = undefined;
     let c6;
-    let tmp = validateEmbeddedAppFrameDefault(socket);
-    const iframeId = tmp.iframeId;
-    const frame = tmp.frame;
-    let obj = type(16430);
-    if (obj.isEmbeddedAppFrameVisible(frame)) {
+    let obj = type(16844);
+    const result = obj.validateEmbeddedAppFeedbackFrame(socket);
+    ({ iframeId: c5, frame } = result);
+    let obj2 = type(16871);
+    if (obj2.isEmbeddedAppFrameVisible(frame)) {
       let promise;
-      let tmp2 = confirmText;
-      const tryAcquireResult = confirmText.tryAcquire(socket);
+      let tmp2 = body;
+      const tryAcquireResult = body.tryAcquire(socket);
       c6 = tryAcquireResult;
       if (null == tryAcquireResult) {
         promise = "confirm" === type ? { confirmed: false } : { acknowledged: false };
@@ -48,13 +53,13 @@ let obj2 = {
         const self2 = this;
         promise = new Promise((fn) => {
           type = fn;
-          title = false;
+          dependencyMap = false;
           let obj = type(dependencyMap[6]);
           let obj2 = {
             iframeId,
             type,
-            title,
-            body: dependencyMap,
+            title: dependencyMap,
+            body,
             confirmText,
             cancelText,
             onSettle: function settle(confirmed) {
@@ -76,9 +81,9 @@ let obj2 = {
           };
           let tmp = type;
           if (!obj.openFrameConfirmModal(obj2)) {
-            const tmp2 = title;
+            const tmp2 = dependencyMap;
             if (!tmp2) {
-              title = true;
+              dependencyMap = true;
               _undefined();
               let tmp5 = fn("confirm" === tmp ? { confirmed: false } : { acknowledged: false });
             }
@@ -93,6 +98,6 @@ let obj2 = {
   }
 };
 obj[SHOW_CONFIRM_MODAL] = CONTEXT_MENU_ICON_NAMES.createRPCCommand(RPCCommands.SHOW_CONFIRM_MODAL, obj2);
-const result = size.fileFinishedImporting("modules/rpc/server/commands/confirmModal.tsx");
+let result = size.fileFinishedImporting("modules/rpc/server/commands/confirmModal.tsx");
 
 export default obj;

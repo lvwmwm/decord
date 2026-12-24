@@ -1,9 +1,9 @@
-// Module ID: 1350
-// Function ID: 1351
+// Module ID: 1352
+// Function ID: 1353
 // Name: AnalyticsSchema
 // Dependencies: [1082, 2]
 
-// Module 1350 (AnalyticsSchema)
+// Module 1352 (AnalyticsSchema)
 import Constants from "Constants" /* 1082 */;
 import size from "module_2" /* 2 */;
 

@@ -1,24 +1,24 @@
-// Module ID: 2144
-// Function ID: 2145
+// Module ID: 2147
+// Function ID: 2148
 // Name: ClipsStore
-// Dependencies: [32, 5, 2145, 502, 6574, 1071, 5546, 16024, 5054, 16025, 1407, 16026, 16028, 16029, 504, 572, 2]
+// Dependencies: [32, 5, 2148, 502, 6737, 1071, 5695, 16465, 5210, 16466, 1410, 16467, 16469, 16470, 504, 572, 2]
 
-// Module 2144 (ClipsStore)
+// Module 2147 (ClipsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FlagUtils from "FlagUtils" /* 1407 */;
-import DiscordNativeDefault from "DiscordNative" /* 5054 */;
-import ClipsDefaultSettingsUtils from "ClipsDefaultSettingsUtils" /* 16024 */;
-import clipPOVOverlap from "clipPOVOverlap" /* 16026 */;
-import DistributedClipsExperimentDefault from "DistributedClipsExperiment" /* 16028 */;
-import AutoclippingDefaultOverrideExperiment2 from "AutoclippingDefaultOverrideExperiment" /* 16029 */;
+import FlagUtils from "FlagUtils" /* 1410 */;
+import DiscordNativeDefault from "DiscordNative" /* 5210 */;
+import ClipsDefaultSettingsUtils from "ClipsDefaultSettingsUtils" /* 16465 */;
+import clipPOVOverlap from "clipPOVOverlap" /* 16467 */;
+import DistributedClipsExperimentDefault from "DistributedClipsExperiment" /* 16469 */;
+import AutoclippingDefaultOverrideExperiment2 from "AutoclippingDefaultOverrideExperiment" /* 16470 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import RunningGameStore from "RunningGameStore" /* 2145 */;
+import RunningGameStore from "RunningGameStore" /* 2148 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ClipsConstants from "ClipsConstants" /* 6574 */;
+import ClipsConstants from "ClipsConstants" /* 6737 */;
 import Constants from "Constants" /* 1071 */;
-import StreamSettingsConstants from "StreamSettingsConstants" /* 5546 */;
+import StreamSettingsConstants from "StreamSettingsConstants" /* 5695 */;
 import size from "module_2" /* 2 */;
 
 let _null, c4, c5, closure_2, revision;
@@ -51,7 +51,7 @@ let obj = function _migrateDefaultStorage() {
         obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -121,7 +121,7 @@ let obj = function _migrateDefaultStorage() {
           closure_129_55.emitChange();
         }
         c5 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp33) {
         closure_2 = tmp33;
         if (0 === c3) {

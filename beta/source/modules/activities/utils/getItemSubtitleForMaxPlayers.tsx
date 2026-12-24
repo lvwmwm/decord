@@ -1,11 +1,11 @@
-// Module ID: 13152
-// Function ID: 13153
+// Module ID: 13605
+// Function ID: 13606
 // Name: getItemSubtitleForMaxPlayers
-// Dependencies: [1113, 2]
+// Dependencies: [1114, 2]
 // Exports: default, getItemSubtitleForMaxPlayersShort, getItemSubtitleForMaxPlayersShorter
 
-// Module 13152 (getItemSubtitleForMaxPlayers)
-import intl3 from "intl" /* 1113 */;
+// Module 13605 (getItemSubtitleForMaxPlayers)
+import intl3 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/utils/getItemSubtitleForMaxPlayers.tsx");

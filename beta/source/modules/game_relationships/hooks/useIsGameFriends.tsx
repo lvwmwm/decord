@@ -1,13 +1,13 @@
-// Module ID: 15941
-// Function ID: 15942
+// Module ID: 16383
+// Function ID: 16384
 // Name: useIsGameFriends
-// Dependencies: [32, 9821, 1071, 504, 6091, 2]
+// Dependencies: [32, 10013, 1071, 504, 6254, 2]
 // Exports: useIsGameFriends
 
-// Module 15941 (useIsGameFriends)
+// Module 16383 (useIsGameFriends)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9821 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 10013 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

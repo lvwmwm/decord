@@ -1,22 +1,22 @@
-// Module ID: 9046
-// Function ID: 9047
+// Module ID: 9236
+// Function ID: 9237
 // Name: ForwardDestinationUtils
-// Dependencies: [19, 6159, 5097, 5093, 5176, 5186, 1389, 1071, 9029, 1257, 504, 1092, 6555, 2123, 5904, 5888, 5901, 5900, 9047, 1113, 6553, 9048, 5299, 5858, 2]
+// Dependencies: [19, 6322, 5251, 5248, 5328, 5338, 1392, 1071, 9219, 1258, 504, 1092, 6718, 2126, 6066, 6050, 6063, 6062, 9237, 1114, 6716, 9238, 5596, 6020, 2]
 // Exports: getDestinationIsUnavailable, isRatelimitedInChannel, useDestinationNamesWithSlowmode, useSelectedDestinationChannel, useSelectedDestinationNames
 
-// Module 9046 (ForwardDestinationUtils)
+// Module 9236 (ForwardDestinationUtils)
 import ChannelTypes from "ChannelTypes" /* 1092 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import StickersUtils from "StickersUtils" /* 6555 */;
-import ForwardAgeRestrictedDestinationsExperimentDefault from "ForwardAgeRestrictedDestinationsExperiment" /* 9047 */;
-import SlowmodeUtils from "SlowmodeUtils" /* 9048 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import StickersUtils from "StickersUtils" /* 6718 */;
+import ForwardAgeRestrictedDestinationsExperimentDefault from "ForwardAgeRestrictedDestinationsExperiment" /* 9237 */;
+import SlowmodeUtils from "SlowmodeUtils" /* 9238 */;
 import react from "react" /* 19 */;
-import StickersStore from "StickersStore" /* 6159 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import UserStore from "UserStore" /* 1389 */;
+import StickersStore from "StickersStore" /* 6322 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -34,8 +34,8 @@ const result = size.fileFinishedImporting("modules/forwarding/ForwardDestination
 
 export function useSelectedDestinationChannel(selectedDestinations) {
   let found;
-  const mapped = selectedDestinations.map(found(9029).getChannelIdFromDestinationId);
-  found = mapped.find(found(1257).isNotNullish);
+  const mapped = selectedDestinations.map(found(9219).getChannelIdFromDestinationId);
+  found = mapped.find(found(1258).isNotNullish);
   let obj = found(504);
   const items = [ChannelStore];
   const items1 = [found];
@@ -84,7 +84,7 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
           require("AgeGateUtils");
         }
         const obj2 = { label: intl.string(require("intl").t.KgPx1D), lineClamp: 2 };
-        intl = tmp13(1113).intl;
+        intl = tmp13(1114).intl;
         return obj2;
       }
       let flag2 = false;
@@ -101,7 +101,7 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
           let needsAgeVerificationResult = tmp13Result9.needsAgeVerification();
           if (needsAgeVerificationResult) {
             const tmp13Result10 = require("RegionalFeatureConfigUtils");
-            needsAgeVerificationResult = tmp13Result10.isFeatureAgeGated(tmp13(5900).AgeGatedFeature.AGE_GATED_SPACES);
+            needsAgeVerificationResult = tmp13Result10.isFeatureAgeGated(tmp13(6062).AgeGatedFeature.AGE_GATED_SPACES);
           }
           let disableAgeRestrictedDestinations = !(false !== nsfwAllowed && !needsAgeVerificationResult);
           if (disableAgeRestrictedDestinations) {
@@ -113,14 +113,14 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
       }
       if (flag2) {
         const obj3 = { label: intl7.string(require("intl").t.QHrFo6), lineClamp: 2 };
-        intl7 = tmp13(1113).intl;
+        intl7 = tmp13(1114).intl;
         return obj3;
       } else if (type instanceof closure_5) {
         if (closure_6(type.type)) {
           if (components.attachments.length > 0) {
             if (!PermissionStore.can(constants2.ATTACH_FILES, type)) {
               const obj4 = { label: intl2.string(require("intl").t.P7yvbm) };
-              intl2 = tmp13(1113).intl;
+              intl2 = tmp13(1114).intl;
               return obj4;
             }
           } else {
@@ -132,7 +132,7 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
               const tmp13Result12 = require("EmbedUtils");
               if (!tmp13Result12.shouldStripEmbeds(components)) {
                 const obj5 = { label: intl3.string(require("intl").t.Wr4RIX) };
-                intl3 = tmp13(1113).intl;
+                intl3 = tmp13(1114).intl;
                 return obj5;
               }
             }
@@ -143,7 +143,7 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
             const tmp13Result13 = require("EmbedUtils");
             if (!tmp13Result13.canEmbedLinks(type, PermissionStore)) {
               const obj6 = { label: intl4.string(require("intl").t.Wr4RIX) };
-              intl4 = tmp13(1113).intl;
+              intl4 = tmp13(1114).intl;
               return obj6;
             }
           }
@@ -171,7 +171,7 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
                 return isGuildStickerResult;
               })) {
                 const obj8 = { label: intl5.string(require("intl").t["0Yyrua"]) };
-                intl5 = tmp13(1113).intl;
+                intl5 = tmp13(1114).intl;
                 return obj8;
               }
             }
@@ -179,7 +179,7 @@ export function getDestinationIsUnavailable(components, channel, type, fn) {
           if (components.hasFlag(constants.IS_VOICE_MESSAGE)) {
             if (!PermissionStore.can(constants2.SEND_VOICE_MESSAGES, type)) {
               const obj9 = { label: intl6.string(require("intl").t.quj4DY) };
-              intl6 = tmp13(1113).intl;
+              intl6 = tmp13(1114).intl;
               return obj9;
             }
           } else {

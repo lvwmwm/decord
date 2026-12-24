@@ -1,16 +1,16 @@
-// Module ID: 12574
-// Function ID: 12575
+// Module ID: 13035
+// Function ID: 13036
 // Name: ClassificationDetailModal
-// Dependencies: [19, 21, 5244, 575, 5809, 6885, 12575, 12599, 12600, 12578, 1507, 7369, 1113, 2]
+// Dependencies: [19, 21, 5396, 575, 5971, 7048, 13036, 13060, 13061, 13039, 1510, 7532, 1114, 2]
 // Exports: default
 
-// Module 12574 (ClassificationDetailModal)
+// Module 13035 (ClassificationDetailModal)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 6885 */;
-import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 12578 */;
+import NavigatorHeader from "NavigatorHeader" /* 7048 */;
+import SafetyHubActionCreatorsAll from "SafetyHubActionCreators" /* 13039 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -33,7 +33,7 @@ export default function ClassificationDetailModal(classificationId) {
   }
   let tmp = closure_7();
   dependencyMap = tmp;
-  let obj = classificationId(12600);
+  let obj = classificationId(13061);
   const safetyHubInitialized = obj.useSafetyHubInitialized();
   const items = [safetyHubInitialized];
   const effect = safetyHubInitialized.useEffect(() => {
@@ -43,7 +43,7 @@ export default function ClassificationDetailModal(classificationId) {
       const safetyHubData = obj.getSafetyHubData();
     }
   }, items);
-  let obj2 = classificationId(1507);
+  let obj2 = classificationId(1510);
   const isFocused = obj2.useIsFocused();
   const items1 = [classificationId, flag, tmp, source];
   const memo = safetyHubInitialized.useMemo(() => {
@@ -90,7 +90,7 @@ export default function ClassificationDetailModal(classificationId) {
     obj3 = NavigatorHeader;
     return obj;
   }, items1);
-  const Navigator = classificationId(7369).Navigator;
-  const intl = classificationId(1113).intl;
-  return <Navigator screens={memo} initialRouteName={constants.CLASSIFICATION_DETAIL} headerBackTitle={intl.string(classificationId(1113).t["13/7kX"])} />;
+  const Navigator = classificationId(7532).Navigator;
+  const intl = classificationId(1114).intl;
+  return <Navigator screens={memo} initialRouteName={constants.CLASSIFICATION_DETAIL} headerBackTitle={intl.string(classificationId(1114).t["13/7kX"])} />;
 };

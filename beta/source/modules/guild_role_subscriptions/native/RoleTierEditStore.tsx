@@ -1,17 +1,17 @@
-// Module ID: 20949
-// Function ID: 20950
+// Module ID: 21288
+// Function ID: 21289
 // Name: RoleTierEditStore
-// Dependencies: [32, 5, 1265, 1260, 7745, 5159, 5771, 17393, 2]
+// Dependencies: [32, 5, 1266, 1261, 7910, 5312, 5932, 17819, 2]
 // Exports: resetImperatively, useCurrentTierEditScene, useGroupCoverState, useGroupDescriptionState, useGroupIsFullGateState, usePriceTiersAvailableInGuild, useResetTierEditState
 
-// Module 20949 (RoleTierEditStore)
-import react_native from "react-native" /* 1265 */;
-import _slicedToArray2 from "_slicedToArray" /* 5159 */;
-import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7745 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17393 */;
+// Module 21288 (RoleTierEditStore)
+import react_native from "react-native" /* 1266 */;
+import _slicedToArray2 from "_slicedToArray" /* 5312 */;
+import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7910 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17819 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_1260 from "module_1260" /* 1260 */;
+import module_1261 from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -28,7 +28,7 @@ function usePriceTiers(guildId) {
     return items;
   }, require("_slicedToArray").shallow);
   let closure_2 = tmp3;
-  tiers(5771)(() => {
+  tiers(5932)(() => {
     let tmp2 = null == first;
     const tmp = guildId;
     if (tmp2) {
@@ -53,7 +53,7 @@ function usePriceTiers(guildId) {
 }
 const LoadingState = { IDLE: 0, [0]: "IDLE", LOADING: 1, [1]: "LOADING", ERROR: 2, [2]: "ERROR" };
 let closure_7 = Object.freeze({ currentScene: null, groupCover: null, groupDescription: "", groupIsFullGate: false });
-const withEqualityFn = module_1260.createWithEqualityFn((arg0) => {
+const withEqualityFn = module_1261.createWithEqualityFn((arg0) => {
   let obj;
   function nestedUpdate(arg0) {
     closure_0 = arg0;
@@ -91,7 +91,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0) => {
             const obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c2;
@@ -147,7 +147,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0) => {
                 c2 = 0;
               }
               c4 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp21) {
             if (0 === c2) {

@@ -1,12 +1,12 @@
-// Module ID: 9579
-// Function ID: 9580
+// Module ID: 9770
+// Function ID: 9771
 // Name: StorefrontProductStore
-// Dependencies: [9580, 504, 572, 2]
+// Dependencies: [9771, 504, 572, 2]
 
-// Module 9579 (StorefrontProductStore)
+// Module 9770 (StorefrontProductStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GenericIAPStore from "GenericIAPStore" /* 9580 */;
+import GenericIAPStore from "GenericIAPStore" /* 9771 */;
 import size from "module_2" /* 2 */;
 
 let closure_2, closure_3, id, set;
@@ -230,7 +230,7 @@ let obj = {
       pricingKey = "";
     }
     const fetchedAt = Date.now();
-    closure_2 = products.reduce((acc, skuIds) => {
+    const reduced = products.reduce((acc, skuIds) => {
       let closure_1 = skuIds;
       skuIds = skuIds.skuIds;
       const item = skuIds.forEach((item) => {
@@ -244,15 +244,28 @@ let obj = {
       });
       return acc;
     }, {});
-    let item = skuIds.forEach((item) => {
-      if (null != closure_2[item]) {
-        const obj = { state: "success", products: tmp2[item], fetchedAt, pricingKey };
-        closure_3[item] = obj;
-      } else {
+    set = new Set(skuIds);
+    const entries = Object.entries(reduced);
+    let item = entries.forEach((item) => {
+      let tmp;
+      let tmp2;
+      [tmp, tmp2] = item;
+      let state;
+      if (set[tmp] != null) {
+        state = tmp3.state;
+      }
+      const tmp5 = set.has(tmp) || null == state || "error" === state;
+      if (tmp5) {
+        const obj = { state: "success", products: tmp2, fetchedAt, pricingKey };
+        set[tmp] = obj;
+      }
+    });
+    const item1 = skuIds.forEach((item) => {
+      if (null == reduced[item]) {
         delete closure_3[tmp];
       }
     });
-    const item1 = products.forEach((product) => {
+    const item2 = products.forEach((product) => {
       const obj = { state: "success", product, fetchedAt, includePricing: true };
       closure_2[product.id] = obj;
     });

@@ -1,15 +1,15 @@
-// Module ID: 11014
-// Function ID: 11015
+// Module ID: 11447
+// Function ID: 11448
 // Name: DebugUploadManager
-// Dependencies: [5, 5093, 3, 17, 5915, 5648, 11015, 7, 11016, 11018, 1367, 9832, 11019, 11020, 11021, 11022, 2]
+// Dependencies: [5, 5248, 3, 17, 6076, 5809, 11448, 7, 11449, 11451, 1369, 10023, 11452, 11453, 11454, 11455, 2]
 // Exports: uploadDebugLogFiles
 
-// Module 11014 (DebugUploadManager)
+// Module 11447 (DebugUploadManager)
 import LoggerDefault from "Logger" /* 3 */;
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import react_native from "react-native" /* 17 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import size from "module_2" /* 2 */;
 
 let appFirstVisibleTimestamp, body, message;
@@ -45,7 +45,7 @@ let obj = function _uploadDebugLogFiles() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -104,7 +104,7 @@ let obj = function _uploadDebugLogFiles() {
           } else {
             c5 = 0;
             c7 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp33) {
           closure_4 = tmp33;
@@ -149,7 +149,7 @@ obj = function _uploadAppLogFiles() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let tmp80;
@@ -308,7 +308,7 @@ obj = function _uploadAppLogFiles() {
               return obj13;
             }
             c7 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
           c5 = 3;
           appFirstVisibleTimestamp = closure_131_8;

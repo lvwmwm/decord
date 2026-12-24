@@ -1,15 +1,15 @@
-// Module ID: 8533
-// Function ID: 8534
+// Module ID: 8703
+// Function ID: 8704
 // Name: ApplicationCommandSourceSystemMessage
-// Dependencies: [1071, 6731, 8534, 8472, 1113, 8474, 8476, 2]
+// Dependencies: [1071, 6894, 8704, 8642, 1114, 8644, 8646, 2]
 // Exports: createApplicationCommandSourceSystemMessage
 
-// Module 8533 (ApplicationCommandSourceSystemMessage)
+// Module 8703 (ApplicationCommandSourceSystemMessage)
 import Constants from "Constants" /* 1071 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6731 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8472 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8474 */;
-import _slicedToArray from "_slicedToArray" /* 8534 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6894 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8642 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8644 */;
+import _slicedToArray from "_slicedToArray" /* 8704 */;
 import size from "module_2" /* 2 */;
 
 const MessageTypes = Constants.MessageTypes;
@@ -32,10 +32,10 @@ export function createApplicationCommandSourceSystemMessage(message) {
     if (null != name) {
       const tmpResult = useAuthorWithProcessedColor;
       const messageAuthorWithProcessedColor = tmpResult.getMessageAuthorWithProcessedColor(message);
-      const intl = tmp(1113).intl;
+      const intl = tmp(1114).intl;
       const formatToParts = intl.formatToParts;
       const obj2 = { username: messageAuthorWithProcessedColor.nick, usernameOnClick: formatUsernameOnClickDefault(obj3), commandName: name2, applicationName: name };
-      const prop = tmp(1113).t["1Zm+zw"];
+      const prop = tmp(1114).t["1Zm+zw"];
       obj3 = { message, author: messageAuthorWithProcessedColor, roleStyle };
       const tmp10 = importDefault;
       if (message.type === MessageTypes.CHAT_INPUT_COMMAND) {
@@ -45,7 +45,7 @@ export function createApplicationCommandSourceSystemMessage(message) {
         name2 = applicationCommand.name;
       }
       const obj4 = { content: formatToParts(prop, obj2) };
-      const merged = Object.assign(tmp10(8476)(message));
+      const merged = Object.assign(tmp10(8646)(message));
       return obj4;
     }
   }

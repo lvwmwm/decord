@@ -1,16 +1,16 @@
-// Module ID: 5187
-// Function ID: 5188
+// Module ID: 5339
+// Function ID: 5340
 // Name: MessageRecord
-// Dependencies: [1409, 1071, 1407, 5188, 6628, 8458, 7896, 2]
+// Dependencies: [1412, 1071, 1410, 5340, 6791, 8628, 8068, 2]
 // Exports: ModeratorReport, isMessageComponentsV2
 
-// Module 5187 (MessageRecord)
-import FlagUtils from "FlagUtils" /* 1407 */;
-import ReactionUtils from "ReactionUtils" /* 5188 */;
-import isForwardMessageDefault from "isForwardMessage" /* 6628 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7896 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8458 */;
-import Record from "Record" /* 1409 */;
+// Module 5339 (MessageRecord)
+import FlagUtils from "FlagUtils" /* 1410 */;
+import ReactionUtils from "ReactionUtils" /* 5340 */;
+import isForwardMessageDefault from "isForwardMessage" /* 6791 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8068 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8628 */;
+import Record from "Record" /* 1412 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -525,9 +525,9 @@ class MessageRecord extends MinimalMessageRecord {
     }
     return isNonUserBotResult;
   }
-  canDeleteOwnMessage(id3) {
+  canDeleteOwnMessage(id2) {
     const self = this;
-    if (this.author.id === id3) {
+    if (this.author.id === id2) {
       return true;
     } else {
       const interactionMetadata2 = self.interactionMetadata;
@@ -543,7 +543,7 @@ class MessageRecord extends MinimalMessageRecord {
       if (interactionMetadata != null) {
         id = interactionMetadata.user.id;
       }
-      let tmp2 = id === id3;
+      let tmp2 = id === id2;
       if (tmp2) {
         const _Object = Object;
         tmp2 = 1 === Object.keys(prop).length;

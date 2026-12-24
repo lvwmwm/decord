@@ -1,18 +1,18 @@
-// Module ID: 20156
-// Function ID: 20157
+// Module ID: 20483
+// Function ID: 20484
 // Name: useSpeakerTooltips
-// Dependencies: [32, 19, 20154, 11689, 5090, 21, 20157, 20122, 11650, 11690, 1659, 1712, 9720, 20138, 1113, 5076, 20159, 11559, 2]
+// Dependencies: [32, 19, 20481, 12109, 5243, 21, 20484, 20449, 12070, 12110, 1662, 1715, 9911, 20465, 1114, 5232, 20486, 11979, 2]
 // Exports: default
 
-// Module 20156 (useSpeakerTooltips)
+// Module 20483 (useSpeakerTooltips)
 import Fragment from "Fragment" /* 21 */;
-import intl3 from "intl" /* 1113 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11689 */;
-import VoicePanelConsoleFacepile from "VoicePanelConsoleFacepile" /* 20159 */;
+import intl3 from "intl" /* 1114 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12109 */;
+import VoicePanelConsoleFacepile from "VoicePanelConsoleFacepile" /* 20486 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConsoleVoiceUpsellStore from "ConsoleVoiceUpsellStore" /* 20154 */;
+import ConsoleVoiceUpsellStore from "ConsoleVoiceUpsellStore" /* 20481 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,14 +21,14 @@ let _require, closure_6, importDefault;
 let hasOwnProperty;
 let metroRequire;
 let tmp;
-const dismissible_content = tmp(5076);
+const dismissible_content = tmp(5232);
 let _slicedToArray = _slicedToArray_mod;
 ({ setVoiceUpsellDismissed: hasOwnProperty, useConsoleVoiceUpsellStore: metroRequire } = ConsoleVoiceUpsellStore);
 const VoicePanelControlsModes = VoicePanelControlsConstants.VoicePanelControlsModes;
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
 const jsx = Fragment.jsx;
 let closure_10 = { code: "(function useSpeakerTooltipsTsx1(){let[controlsSpecs]=this.__closure;return controlsSpecs.get().mode;})" };
-let closure_11 = { code: "(function useSpeakerTooltipsTsx2(currentControlsMode,previous){let[scheduleOnRN,setIsShowingControls,VoicePanelControlsModes]=this.__closure;if(currentControlsMode===previous)return;scheduleOnRN(setIsShowingControls,currentControlsMode===VoicePanelControlsModes.FLOATING_DEFAULT);})" };
+let closure_11 = { code: "(function useSpeakerTooltipsTsx2(currentControlsMode,previous){let[scheduleOnRN,setIsShowingControls,workletVoicePanelControlsModesFloatingDefault]=this.__closure;if(currentControlsMode===previous)return;scheduleOnRN(setIsShowingControls,currentControlsMode===workletVoicePanelControlsModesFloatingDefault);})" };
 const result = size.fileFinishedImporting("modules/voice_panel/native/hooks/useSpeakerTooltips.tsx");
 
 export default function useSpeakerTooltips(targetRef, arg1) {
@@ -46,13 +46,13 @@ export default function useSpeakerTooltips(targetRef, arg1) {
   let tmp17;
   let tmp18;
   let voiceUpsellDismissed;
-  const f121770 = () => {
+  const f123663 = () => {
     const obj = memo2;
     if (memo2.visible) {
       obj.onDismiss();
     }
   };
-  const f121771 = () => {
+  const f123664 = () => {
     const tmp = closure_1;
     if (!tmp) {
       callback1();
@@ -72,6 +72,7 @@ export default function useSpeakerTooltips(targetRef, arg1) {
   const isVoicePanelFullscreen = obj.useIsVoicePanelFullscreen();
   const controlsSpecs = first.useContext(require("VoicePanelStateContext")).controlsSpecs;
   [tmp10, tmp11] = first.useState(true);
+  const FLOATING_DEFAULT = memo1.FLOATING_DEFAULT;
   _slicedToArray(first.useState(true), 2);
   const items = [closure_10, controlsSpecs];
   [tmp13, tmp14] = items;
@@ -83,23 +84,23 @@ export default function useSpeakerTooltips(targetRef, arg1) {
   useSpeakerTooltipsTsx1.__workletHash = 14111641987858;
   useSpeakerTooltipsTsx1.__initData = tmp13;
   const items2 = [closure_11, , , ];
-  const useAnimatedReaction = require("module_1659").useAnimatedReaction;
-  require("module_1659");
-  items2[1] = require("module_1712").scheduleOnRN;
+  const useAnimatedReaction = require("module_1662").useAnimatedReaction;
+  require("module_1662");
+  items2[1] = require("module_1715").scheduleOnRN;
   items2[2] = tmp11;
-  items2[3] = memo1;
+  items2[3] = FLOATING_DEFAULT;
   let c0;
   let c1;
   let c2;
   [tmp15, tmp16, tmp17, tmp18] = items2;
   function useSpeakerTooltipsTsx2(arg0, arg1) {
     if (arg0 !== arg1) {
-      _undefined(c1, arg0 === _undefined2.FLOATING_DEFAULT);
+      _undefined(c1, arg0 === c2);
     }
   }
   const items3 = [tmp16, tmp17, tmp18];
   useSpeakerTooltipsTsx2.__closure = items3;
-  useSpeakerTooltipsTsx2.__workletHash = 11431330900869;
+  useSpeakerTooltipsTsx2.__workletHash = 7481704050863;
   useSpeakerTooltipsTsx2.__initData = tmp15;
   const animatedReaction = useAnimatedReaction(useSpeakerTooltipsTsx1, useSpeakerTooltipsTsx2);
   const tmp8 = _slicedToArray;
@@ -196,16 +197,16 @@ export default function useSpeakerTooltips(targetRef, arg1) {
     }
   }, items7);
   const items8 = [memo1];
-  const callback = obj2.useCallback(f121770, items8);
+  const callback = obj2.useCallback(f123663, items8);
   const items9 = [tmp, callback];
-  const effect1 = obj2.useEffect(f121771, items9);
+  const effect1 = obj2.useEffect(f123664, items9);
   const tmp6Result3 = require("useCoachmark");
   const coachmark = tmp6Result3.useCoachmark(targetRef, memo1);
   importDefault = tmp;
   const items10 = [memo2];
-  const callback1 = obj2.useCallback(f121770, items10);
+  const callback1 = obj2.useCallback(f123663, items10);
   const items11 = [tmp, callback1];
-  const effect2 = obj2.useEffect(f121771, items11);
+  const effect2 = obj2.useEffect(f123664, items11);
   const tmp6Result4 = require("useCoachmark");
   const coachmark1 = tmp6Result4.useCoachmark(targetRef, memo2);
 };

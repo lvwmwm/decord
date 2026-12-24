@@ -1,11 +1,11 @@
-// Module ID: 17217
-// Function ID: 17218
+// Module ID: 17641
+// Function ID: 17642
 // Name: useOrbsArcadePlayButtonLabel
-// Dependencies: [17192, 504, 14874, 1113, 2]
+// Dependencies: [17616, 504, 15268, 1114, 2]
 // Exports: default
 
-// Module 17217 (useOrbsArcadePlayButtonLabel)
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17192 */;
+// Module 17641 (useOrbsArcadePlayButtonLabel)
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17616 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -47,26 +47,26 @@ export default function useOrbsArcadePlayButtonLabel(orbCost) {
   }
   if (num > 0 && null != stateFromStores && stateFromStores <= 0) {
     let formatToPlainStringResult;
-    const intl3 = tmp(1113).intl;
+    const intl3 = tmp(1114).intl;
     if (null == virtualCurrencyBalance || virtualCurrencyBalance - stateFromStores1 >= num) {
       const obj4 = { count: num };
-      formatToPlainStringResult = intl3.formatToPlainString(tmp(1113).t["L1yi/U"], obj4);
+      formatToPlainStringResult = intl3.formatToPlainString(tmp(1114).t["L1yi/U"], obj4);
     } else {
-      formatToPlainStringResult = intl3.string(tmp(1113).t.T1eNyO);
+      formatToPlainStringResult = intl3.string(tmp(1114).t.T1eNyO);
     }
     return { text: formatToPlainStringResult, isPaidPlay: num > 0 && null != stateFromStores && stateFromStores <= 0, canAffordPlay: null == virtualCurrencyBalance || virtualCurrencyBalance - stateFromStores1 >= num };
   } else {
     if (num > 0) {
       let obj8;
       if (null != stateFromStores) {
-        const obj6 = { text: intl2.formatToPlainString(tmp(1113).t.onJEzB, obj7), isPaidPlay: num > 0 && null != stateFromStores && stateFromStores <= 0, canAffordPlay: true };
-        intl2 = tmp(1113).intl;
+        const obj6 = { text: intl2.formatToPlainString(tmp(1114).t.onJEzB, obj7), isPaidPlay: num > 0 && null != stateFromStores && stateFromStores <= 0, canAffordPlay: true };
+        intl2 = tmp(1114).intl;
         obj8 = obj6;
         obj7 = { count: stateFromStores };
       }
       return obj8;
     }
-    obj8 = { text: intl.string(tmp(1113).t["7/xnly"]), isPaidPlay: num > 0 && null != stateFromStores && stateFromStores <= 0, canAffordPlay: true };
-    intl = tmp(1113).intl;
+    obj8 = { text: intl.string(tmp(1114).t["7/xnly"]), isPaidPlay: num > 0 && null != stateFromStores && stateFromStores <= 0, canAffordPlay: true };
+    intl = tmp(1114).intl;
   }
 };

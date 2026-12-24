@@ -1,18 +1,18 @@
-// Module ID: 13055
-// Function ID: 13056
+// Module ID: 13518
+// Function ID: 13519
 // Name: BotsBanner
-// Dependencies: [19, 21, 13056, 13038, 13052, 1113, 2]
+// Dependencies: [19, 21, 13519, 13501, 13515, 1114, 2]
 // Exports: default
 
-// Module 13055 (BotsBanner)
+// Module 13518 (BotsBanner)
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1113 */;
-import useBannerBots from "useBannerBots" /* 13056 */;
+import intl2 from "intl" /* 1114 */;
+import useBannerBots from "useBannerBots" /* 13519 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp5;
-const BannerBaseDefault = tmp5(13052);
+const BannerBaseDefault = tmp5(13515);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/app_launcher/native/onboarding/banner/BotsBanner.tsx");
 
@@ -32,7 +32,7 @@ export default function BotsBanner(context) {
     if (null != secondBotApplication) {
       const obj2 = { image: tmp6, text: intl.formatToPlainString(intl2.t["9SN0xw"], obj3) };
       const tmp5Result = BannerBaseDefault;
-      intl = tmp(1113).intl;
+      intl = tmp(1114).intl;
       obj3 = { firstApplicationName: firstBotApplication.name, secondApplicationName: secondBotApplication.name };
       tmp4Result = tmp4(tmp5Result, obj2);
     }

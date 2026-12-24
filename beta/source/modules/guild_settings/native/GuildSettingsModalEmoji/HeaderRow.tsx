@@ -1,22 +1,22 @@
-// Module ID: 20685
-// Function ID: 20686
+// Module ID: 20976
+// Function ID: 20977
 // Name: HeaderRow
-// Dependencies: [5, 32, 19, 17, 20679, 1071, 1392, 21, 5244, 575, 9151, 11169, 1258, 1113, 1271, 6581, 5776, 5762, 504, 2]
+// Dependencies: [5, 32, 19, 17, 20970, 1071, 1395, 21, 5396, 575, 9342, 11600, 1259, 1114, 1273, 6744, 5937, 5923, 504, 2]
 // Exports: ConnectedHeaderRow
 
-// Module 20685 (HeaderRow)
+// Module 20976 (HeaderRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import EmojiConstants from "EmojiConstants" /* 1392 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import EmojiConstants from "EmojiConstants" /* 1395 */;
+import Text_Text from "Text/Text" /* 5923 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildSettingsEmojiStore from "GuildSettingsEmojiStore" /* 20679 */;
+import GuildSettingsEmojiStore from "GuildSettingsEmojiStore" /* 20970 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c8, closure_1, id, upload_id;
@@ -81,7 +81,7 @@ function HeaderRow(guild) {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c5;
@@ -205,7 +205,7 @@ function HeaderRow(guild) {
             c5 = 0;
             closure_132_4(false);
             c8 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp28) {
           upload_id = tmp28;
@@ -230,32 +230,32 @@ function HeaderRow(guild) {
   [c6, c7] = tmp6;
   let tmp7 = guild;
   let tmp8 = dependencyMap;
-  obj = guild(9151);
+  obj = guild(9342);
   let canCreateExpressions = obj.useManageResourcePermissions(guild).canCreateExpressions;
-  let intl = guild(1113).intl;
+  let intl = guild(1114).intl;
   let obj2 = { id: "GUILD_SETTINGS_EMOJI_UPLOAD_REQUIREMENTS_" + 1, text: stringResult };
-  stringResult = intl.string(guild(1113).t.N2qTQ3);
+  stringResult = intl.string(guild(1114).t.N2qTQ3);
   let items = [obj2, , , ];
-  let intl2 = guild(1113).intl;
+  let intl2 = guild(1114).intl;
   let obj3 = { maxSize: EMOJI_MAX_FILESIZE_KB };
   let obj4 = { id: "GUILD_SETTINGS_EMOJI_UPLOAD_REQUIREMENTS_" + 2, text: formatToPlainStringResult };
   items[1] = obj4;
-  formatToPlainStringResult = intl2.formatToPlainString(guild(1113).t.gfAXoR, obj3);
-  let intl3 = guild(1113).intl;
+  formatToPlainStringResult = intl2.formatToPlainString(guild(1114).t.gfAXoR, obj3);
+  let intl3 = guild(1114).intl;
   let obj5 = { id: "GUILD_SETTINGS_EMOJI_UPLOAD_REQUIREMENTS_" + 3, text: stringResult1 };
   items[2] = obj5;
-  stringResult1 = intl3.string(guild(1113).t.rnwKPH);
-  const intl4 = guild(1113).intl;
+  stringResult1 = intl3.string(guild(1114).t.rnwKPH);
+  const intl4 = guild(1114).intl;
   let obj6 = { id: "GUILD_SETTINGS_EMOJI_UPLOAD_REQUIREMENTS_" + 4, text: stringResult2 };
   items[3] = obj6;
   let tmp13 = closure_13;
   let tmp15 = closure_12;
   let tmp16 = c6;
   let obj7 = { style: tmp.headerContainer, children: items1 };
-  stringResult2 = intl4.string(guild(1113).t["8Vr5Qd"]);
+  stringResult2 = intl4.string(guild(1114).t["8Vr5Qd"]);
   const tmp14 = closure_14;
   if (canCreateExpressions) {
-    const Button = tmp7(5776).Button;
+    const Button = tmp7(5937).Button;
     if (!tmp3) {
       tmp3 = isUploading;
     }
@@ -265,26 +265,26 @@ function HeaderRow(guild) {
       onPress: function handleImagePicker() {
           return obj(...arguments);
         },
-      text: intl5.string(tmp7(1113).t["DU0dy/"]),
+      text: intl5.string(tmp7(1114).t["DU0dy/"]),
       disabled: uploadDisabled
     };
-    intl5 = tmp7(1113).intl;
+    intl5 = tmp7(1114).intl;
     canCreateExpressions = tmp13(Button, obj8);
   }
   items1 = [canCreateExpressions, , ];
   let tmp13Result = null != tmp5;
   if (tmp13Result) {
     let obj9 = { style: tmp.errorText, variant: "body-sm/medium", color: "text-feedback-critical", children: tmp5 };
-    tmp13Result = tmp13(tmp7(5762).Text, obj9);
+    tmp13Result = tmp13(tmp7(5923).Text, obj9);
   }
   let obj10 = { children: tmp15(tmp16, obj7) };
   items1[1] = tmp13Result;
   let obj11 = { style: tmp.uploadInstructionsContainer, children: items2 };
-  items2 = [tmp13(tmp7(5762).Text, { variant: "body-sm/medium", color: "text-muted", children: description }), , ];
+  items2 = [tmp13(tmp7(5923).Text, { variant: "body-sm/medium", color: "text-muted", children: description }), , ];
   const obj12 = { variant: "body-xs/semibold", color: "text-muted", style: tmp.uploadInstructionsHeading, children: str.toUpperCase() };
-  const Text = tmp7(5762).Text;
-  const intl6 = tmp7(1113).intl;
-  str = intl6.string(tmp7(1113).t.jrXfyw);
+  const Text = tmp7(5923).Text;
+  const intl6 = tmp7(1114).intl;
+  str = intl6.string(tmp7(1114).t.jrXfyw);
   items2[1] = tmp13(Text, obj12);
   const obj13 = {
     style: tmp.uploadInstructionsList,

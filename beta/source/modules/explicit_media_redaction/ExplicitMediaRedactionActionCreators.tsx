@@ -1,12 +1,12 @@
-// Module ID: 12112
-// Function ID: 12113
+// Module ID: 12569
+// Function ID: 12570
 // Name: ExplicitMediaRedactionActionCreators
-// Dependencies: [1071, 1287, 2]
+// Dependencies: [1071, 1289, 2]
 // Exports: reportFailedSendFalsePositive, reportFalsePositive, sendMessagesForScanning, sendMultiChannelMessagesForScanning
 
-// Module 12112 (ExplicitMediaRedactionActionCreators)
+// Module 12569 (ExplicitMediaRedactionActionCreators)
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
 import size from "module_2" /* 2 */;
 
 const Endpoints = Constants.Endpoints;
@@ -19,11 +19,11 @@ export function reportFalsePositive(channel_id, message_id, attachment_ids, embe
   obj = { channel_id, message_id, attachment_ids, embed_ids };
   return HTTP.post(request);
 }
-export function reportFailedSendFalsePositive(channelId, messageId, attachment_ids, filenames) {
+export function reportFailedSendFalsePositive(channelId, messageId, attachmentIds, filenames) {
   let obj;
   const HTTP = HTTPUtils.HTTP;
   const request = { url: Endpoints.EXPLICIT_MEDIA_SENDER_REPORT_FALSE_POSITIVE, body: obj, rejectWithError: false };
-  obj = { channel_id: channelId, message_id: messageId, attachment_ids, filenames };
+  obj = { channel_id: channelId, message_id: messageId, attachment_ids: attachmentIds, filenames };
   return HTTP.post(request);
 }
 export function sendMessagesForScanning(channel_id, message_ids) {

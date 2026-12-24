@@ -1,28 +1,32 @@
-// Module ID: 17314
-// Function ID: 17315
+// Module ID: 17737
+// Function ID: 17738
 // Name: QuestServerBlock
-// Dependencies: [32, 19, 17, 1389, 1071, 21, 5244, 575, 5753, 8362, 8703, 8109, 5762, 5107, 1416, 504, 5958, 6708, 9394, 1113, 2]
+// Dependencies: [32, 19, 17, 1392, 1071, 21, 5396, 575, 5914, 8530, 8879, 8274, 6212, 9580, 5950, 9578, 5269, 17738, 1419, 504, 5923, 6119, 6871, 9585, 1114, 2]
 // Exports: default
 
-// Module 17314 (QuestServerBlock)
+// Module 17737 (QuestServerBlock)
 import nativeDefault from "native" /* 575 */;
-import Constants from "Constants" /* 1071 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
-import useToken from "useToken" /* 5753 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import GuildIconDefault from "GuildIcon" /* 6708 */;
-import inlineStyles from "inlineStyles" /* 8109 */;
-import _modDef8362 from "module_8362" /* 8362 */;
-import useAvatarColorDefault from "useAvatarColor" /* 8703 */;
-import GuildBadgeV2Default from "GuildBadgeV2" /* 9394 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5269 */;
+import useToken from "useToken" /* 5914 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import LinearGradientDefault from "LinearGradient" /* 5950 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import useThemeDefault from "useTheme" /* 6212 */;
+import GuildIconDefault from "GuildIcon" /* 6871 */;
+import inlineStyles from "inlineStyles" /* 8274 */;
+import _modDef8530 from "module_8530" /* 8530 */;
+import useAvatarColorDefault from "useAvatarColor" /* 8879 */;
+import GuildProfileView from "GuildProfileView" /* 9578 */;
+import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9580 */;
+import GuildBadgeV2Default from "GuildBadgeV2" /* 9585 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1392 */;
+import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap, importDefault;
@@ -30,7 +34,9 @@ let dependencyMap, importDefault;
 let c10;
 let c9;
 let hasOwnProperty;
+let metroImportAll;
 let metroRequire;
+let unpackModuleId;
 function IconGlow(iconUrl) {
   let h;
   let items;
@@ -41,17 +47,17 @@ function IconGlow(iconUrl) {
   let obj4;
   let s;
   iconUrl = iconUrl.iconUrl;
-  const tmp = closure_11(false);
+  const tmp = closure_12(false);
   const obj = useToken;
   const token = obj.useToken(nativeDefault.colors.CARD_BACKGROUND_DEFAULT);
-  const tmp3 = _modDef8362;
+  const tmp3 = _modDef8530;
   const tmp3Result = tmp3(useAvatarColorDefault(iconUrl, token));
   ({ h, s } = tmp3Result.toHsl());
   const obj2 = { h, s: Math.min(s, 0.5), l: min(obj4.toHsl().l, 0.8) };
   tmp3Result.toHsl();
   min = Math.min;
-  const tmp5 = _modDef8362;
-  obj4 = _modDef8362(token);
+  const tmp5 = _modDef8530;
+  obj4 = _modDef8530(token);
   const tmp5Result = tmp5(obj2);
   const toHexStringResult = tmp5Result.toHexString();
   const id = react.useId();
@@ -62,34 +68,46 @@ function IconGlow(iconUrl) {
   const Defs = inlineStyles.Defs;
   const obj5 = { id, cx: "50%", cy: "0%", rx: "45%", ry: "100%", gradientUnits: "objectBoundingBox", children: items };
   const RadialGradient = inlineStyles.RadialGradient;
-  items = [React4(inlineStyles.Stop, { offset: "0", stopColor: toHexStringResult, stopOpacity: 0.45 }), React4(inlineStyles.Stop, { offset: "1", stopColor: toHexStringResult, stopOpacity: 0 })];
-  items1 = [authStore(RadialGradient, obj5), ];
+  items = [authStore(inlineStyles.Stop, { offset: "0", stopColor: toHexStringResult, stopOpacity: 0.45 }), authStore(inlineStyles.Stop, { offset: "1", stopColor: toHexStringResult, stopOpacity: 0 })];
+  items1 = [unpackModuleId(RadialGradient, obj5), ];
   const obj6 = { id: id1, cx: "50%", cy: "0%", rx: "45%", ry: "100%", gradientUnits: "objectBoundingBox", children: items2 };
   const RadialGradient2 = inlineStyles.RadialGradient;
-  items2 = [React4(inlineStyles.Stop, { offset: "0", stopColor: "#808080", stopOpacity: 0.06 }), React4(inlineStyles.Stop, { offset: "1", stopColor: "#808080", stopOpacity: 0 })];
-  items1[1] = authStore(RadialGradient2, obj6);
-  items3 = [authStore(Defs, obj3), , ];
+  items2 = [authStore(inlineStyles.Stop, { offset: "0", stopColor: "#808080", stopOpacity: 0.06 }), authStore(inlineStyles.Stop, { offset: "1", stopColor: "#808080", stopOpacity: 0 })];
+  items1[1] = unpackModuleId(RadialGradient2, obj6);
+  items3 = [unpackModuleId(Defs, obj3), , ];
   const size1 = { width: "100%", height: "100%", fill: "url(#" + id1 + ")" };
   const Rect = inlineStyles.Rect;
-  items3[1] = React4(Rect, size1);
+  items3[1] = authStore(Rect, size1);
   const size2 = { width: "100%", height: "100%", fill: "url(#" + id + ")" };
   const Rect2 = inlineStyles.Rect;
-  items3[2] = React4(Rect2, size2);
-  return authStore(Svg, size);
+  items3[2] = authStore(Rect2, size2);
+  return unpackModuleId(Svg, size);
 }
-function renderCount(children) {
-  const obj = { variant: "body-xs/semibold", color: "text-default", children };
-  return React4(Text_Text.Text, obj);
+function BannerGradient(profile) {
+  let obj4;
+  profile = profile.profile;
+  const tmp = closure_12(true);
+  const tmp2 = useThemeDefault();
+  const obj = useToken;
+  const token = obj.useToken(nativeDefault.colors.BACKGROUND_BASE_LOWEST);
+  const obj2 = guild_profile_GuildProfileUtils;
+  const profilePrimaryColor = obj2.useProfilePrimaryColor(profile, token);
+  const obj3 = { style: tmp.bannerGradient, start: GuildProfileView.DiagonalGradient.START, end: GuildProfileView.DiagonalGradient.END, colors: obj4.getBackgroundForProfile(tmp2, profilePrimaryColor) };
+  const tmp5 = LinearGradientDefault;
+  obj4 = GuildProfileView;
+  return authStore(tmp5, obj3);
 }
 ({ StyleSheet: hasOwnProperty, View: metroRequire } = react_native);
-const GuildFeatures = Constants.GuildFeatures;
-({ jsx: c9, jsxs: c10 } = Fragment);
-let closure_11 = createStyles.createStyles((arg0) => {
+({ Fonts: metroImportAll, GuildFeatures: c9 } = Constants);
+({ jsx: c10, jsxs: unpackModuleId } = Fragment);
+let closure_12 = createStyles.createStyles((arg0) => {
   let PX_24;
+  let obj5;
   let rect;
   let size1;
   let size2;
-  const obj = { tile: { borderRadius: nativeDefault.space.PX_20, backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT, overflow: "hidden" }, banner: { position: "absolute", top: 0, left: 0, right: 0, height: 100, resizeMode: "cover" }, body: { paddingTop: PX_24, paddingHorizontal: nativeDefault.space.PX_20, gap: nativeDefault.space.PX_10 + nativeDefault.space.PX_4 }, name: { flexShrink: 1 }, nameRow: { flexDirection: "row", gap: nativeDefault.space.PX_6, alignItems: "center" }, badge: size, footer: { marginTop: nativeDefault.space.PX_20, paddingHorizontal: nativeDefault.space.PX_20, paddingVertical: nativeDefault.space.PX_10 + nativeDefault.space.PX_4, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE, justifyContent: "center" }, counts: { flexDirection: "row", flexWrap: "wrap", gap: nativeDefault.space.PX_16 }, count: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 }, dot: size1, onlineDot: { backgroundColor: nativeDefault.colors.TEXT_STATUS_ONLINE }, member: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 }, avatars: { flexDirection: "row", alignItems: "center" }, smallIcon: { borderRadius: nativeDefault.space.PX_10, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE }, avatar: size2, glow: rect, edge: hasOwnProperty.absoluteFillObject };
+  let size3;
+  const obj = { tile: { borderRadius: nativeDefault.space.PX_20, backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT, overflow: "hidden" }, banner: { position: "absolute", top: 0, left: 0, right: 0, height: 100, resizeMode: "cover" }, bannerGradient: { position: "absolute", top: 0, left: 0, right: 0, height: 100 }, body: { paddingTop: PX_24, paddingHorizontal: nativeDefault.space.PX_20, gap: nativeDefault.space.PX_10 + nativeDefault.space.PX_4 }, icon: { borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE }, name: obj5, description: { fontSize: 15 }, countText: { fontSize: 13 }, nameRow: { flexDirection: "row", gap: nativeDefault.space.PX_6, alignItems: "center" }, badge: size, footer: { marginTop: nativeDefault.space.PX_20, paddingHorizontal: nativeDefault.space.PX_20, paddingVertical: nativeDefault.space.PX_10 + nativeDefault.space.PX_4, justifyContent: "center" }, footerLine: { position: "absolute", top: 0, left: 0 }, counts: { flexDirection: "row", flexWrap: "wrap", rowGap: nativeDefault.space.PX_4, columnGap: nativeDefault.space.PX_16 }, count: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 }, dot: size1, onlineDot: { backgroundColor: nativeDefault.colors.TEXT_STATUS_ONLINE }, member: { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 }, avatars: { flexDirection: "row", alignItems: "center" }, smallIcon: { borderRadius: nativeDefault.space.PX_10, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE }, avatar: size2, avatarImage: size3, glow: rect, edge: hasOwnProperty.absoluteFillObject };
   ({ borderRadius: nativeDefault.space.PX_20, backgroundColor: nativeDefault.colors.CARD_BACKGROUND_DEFAULT, overflow: "hidden" });
   const space = nativeDefault.space;
   const tmp3 = arg0;
@@ -99,16 +117,19 @@ let closure_11 = createStyles.createStyles((arg0) => {
     PX_24 = space.PX_24;
   }
   ({ paddingTop: PX_24, paddingHorizontal: nativeDefault.space.PX_20, gap: nativeDefault.space.PX_10 + nativeDefault.space.PX_4 });
+  obj5 = { flexShrink: 1, fontSize: 18, fontFamily: metroImportAll.PRIMARY_BOLD };
+  ({ borderRadius: nativeDefault.radii.lg, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE });
   ({ flexDirection: "row", gap: nativeDefault.space.PX_6, alignItems: "center" });
   size = { width: tmp(575).space.PX_16, height: tmp(575).space.PX_16 };
-  ({ marginTop: nativeDefault.space.PX_20, paddingHorizontal: nativeDefault.space.PX_20, paddingVertical: nativeDefault.space.PX_10 + nativeDefault.space.PX_4, borderTopWidth: 1, borderTopColor: nativeDefault.colors.BORDER_SUBTLE, justifyContent: "center" });
-  ({ flexDirection: "row", flexWrap: "wrap", gap: nativeDefault.space.PX_16 });
+  ({ marginTop: nativeDefault.space.PX_20, paddingHorizontal: nativeDefault.space.PX_20, paddingVertical: nativeDefault.space.PX_10 + nativeDefault.space.PX_4, justifyContent: "center" });
+  ({ flexDirection: "row", flexWrap: "wrap", rowGap: nativeDefault.space.PX_4, columnGap: nativeDefault.space.PX_16 });
   ({ flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_4 });
   size1 = { width: tmp(575).space.PX_8, height: tmp(575).space.PX_8, borderRadius: tmp(575).radii.round, backgroundColor: tmp(575).colors.TEXT_MUTED };
   ({ backgroundColor: nativeDefault.colors.TEXT_STATUS_ONLINE });
   ({ flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_12 });
   ({ borderRadius: nativeDefault.space.PX_10, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_SUBTLE });
-  size2 = { width: tmp(575).space.PX_32, height: tmp(575).space.PX_32, marginLeft: -tmp(575).space.PX_12, borderRadius: tmp(575).radii.round, borderWidth: 3, borderColor: tmp(575).colors.CARD_BACKGROUND_DEFAULT };
+  size2 = { width: tmp(575).space.PX_32, height: tmp(575).space.PX_32, marginLeft: -tmp(575).space.PX_12 };
+  size3 = { position: "absolute", top: -3, left: -3, width: tmp(575).space.PX_32 + 6, height: tmp(575).space.PX_32 + 6, borderRadius: tmp(575).radii.round, borderWidth: 3, borderColor: tmp(575).colors.CARD_BACKGROUND_DEFAULT };
   rect = { position: "absolute", top: 0, left: 0, right: 0, height: tmp(575).space.PX_64 + tmp(575).space.PX_8 };
   return obj;
 });
@@ -117,20 +138,20 @@ const result = size.fileFinishedImporting("modules/quests/native/QuestJoinServer
 
 export default function QuestServerBlock(profile) {
   let LinearGradient;
+  let RadialGradient;
   let _undefined;
-  let c1;
-  let closure_2;
+  let c2;
+  let countText;
   let currentUser;
-  let first;
   let intl;
   let intl2;
   let intl3;
   let intl4;
   let intl5;
   let items10;
-  let items11;
   let items12;
   let items13;
+  let items15;
   let items2;
   let items3;
   let items4;
@@ -139,34 +160,37 @@ export default function QuestServerBlock(profile) {
   let items7;
   let items8;
   let items9;
-  let joined;
-  let obj11;
-  let obj15;
+  let obj13;
   let obj20;
-  let obj32;
-  let obj34;
-  let obj37;
-  let obj39;
-  let obj42;
-  let showBanner;
-  let tmp19;
-  let tmp7Result;
-  let tmp7Result6;
+  let obj27;
+  let obj35;
+  let obj38;
+  let obj41;
+  let obj43;
+  let obj46;
+  let obj9;
+  let tmp18;
+  let tmp33;
+  let tmp8Result;
+  let tmp8Result5;
+  let tmp8Result6;
   profile = profile.profile;
   importDefault = undefined;
   dependencyMap = undefined;
   let obj = react;
   const items = [profile];
-  ({ joined, showBanner } = profile);
+  const joined = profile.joined;
   const memo = react.useMemo(() => {
     const obj = GuildRecordUtils;
     return obj.fromGuildProfile(profile);
   }, items);
+  const QuestJoinServerBannerExperiment = profile(17738).QuestJoinServerBannerExperiment;
+  const showBanner = QuestJoinServerBannerExperiment.useConfig({ location: "quest_join_server_mobile_sheet" }).showBanner;
   let guildDiscoverySplashURL = null;
   if (showBanner) {
     const features = memo.features;
     guildDiscoverySplashURL = null;
-    if (features.has(GuildFeatures.DISCOVERABLE)) {
+    if (features.has(constants2.DISCOVERABLE)) {
       guildDiscoverySplashURL = null;
       if (null != profile.customBanner) {
         const obj5 = { id: null, splash: null, size: 1024 };
@@ -176,136 +200,177 @@ export default function QuestServerBlock(profile) {
       }
     }
   }
-  const tmp6 = closure_11(null != guildDiscoverySplashURL);
+  const tmp7 = closure_12(showBanner);
+  importDefault = tmp7;
   const obj4 = AvatarUtilsDefault;
-  const obj8 = { id: profile.id, icon: profile.icon, size: 64 };
-  const guildIconURL = obj4.getGuildIconURL(obj8);
+  const obj6 = { id: profile.id, icon: profile.icon, size: 64 };
+  const guildIconURL = obj4.getGuildIconURL(obj6);
   const items1 = [UserStore];
-  const obj6 = profile(504);
-  const stateFromStores = obj6.useStateFromStores(items1, () => currentUser.getCurrentUser());
-  const obj7 = profile(5753);
-  const token = obj7.useToken(nativeDefault.colors.BORDER_STRONG);
+  const tmp2Result = profile(504);
+  const stateFromStores = tmp2Result.useStateFromStores(items1, () => currentUser.getCurrentUser());
+  const tmp2Result3 = profile(5914);
+  const token = tmp2Result3.useToken(nativeDefault.colors.BORDER_STRONG);
+  const tmp2Result4 = profile(5914);
+  const token1 = tmp2Result4.useToken(nativeDefault.colors.BORDER_SUBTLE);
   const id = obj.useId();
-  [size, c1] = obj.useState({ width: 0, height: 0 });
-  _slicedToArray(obj.useState({ width: 0, height: 0 }), 2);
-  [first, dependencyMap] = obj.useState(nativeDefault.space.PX_32);
-  const obj9 = {
-    style: tmp6.tile,
+  const id1 = obj.useId();
+  [size, c2] = obj.useState({ width: 0, height: 0 });
+  const obj7 = {
+    style: tmp7.tile,
     onLayout(nativeEvent) {
       return _undefined(nativeEvent.nativeEvent.layout);
     },
     children: items2
   };
-  if (null != guildDiscoverySplashURL) {
-    const obj10 = { source: obj11, style: tmp6.banner, accessible: false, importantForAccessibility: "no-hide-descendants" };
-    obj11 = { uri: guildDiscoverySplashURL };
-    tmp19 = closure_9(tmp7(5958), obj10);
+  _slicedToArray(obj.useState({ width: 0, height: 0 }), 2);
+  if (showBanner) {
+    let tmp23;
+    if (null != guildDiscoverySplashURL) {
+      const obj8 = { source: obj9, style: tmp7.banner, accessible: false, importantForAccessibility: "no-hide-descendants" };
+      obj9 = { uri: guildDiscoverySplashURL };
+      tmp23 = closure_10(tmp8(6119), obj8);
+    } else {
+      const obj10 = { profile };
+      tmp23 = closure_10(BannerGradient, obj10);
+    }
+    tmp18 = tmp23;
   } else {
-    tmp19 = null != profile.icon && null != guildIconURL;
-    if (tmp19) {
-      const obj13 = { iconUrl: guildIconURL };
-      tmp19 = closure_9(IconGlow, obj13);
+    tmp18 = null != profile.icon && null != guildIconURL;
+    if (tmp18) {
+      const obj11 = { iconUrl: guildIconURL };
+      tmp18 = closure_10(IconGlow, obj11);
     }
   }
-  items2 = [tmp19, , , ];
-  let tmp17Result = size.width > 0 && size.height > 0;
-  if (tmp17Result) {
-    const size1 = { style: tmp6.edge, width: null, height: null, accessible: false, importantForAccessibility: "no-hide-descendants", children: items4 };
-    ({ width: obj12.width, height: obj12.height } = size);
-    const Svg = tmp10(8109).Svg;
-    const obj14 = { children: closure_10(LinearGradient, obj15) };
-    const Defs = tmp10(8109).Defs;
-    obj15 = { id, x1: "0", y1: "0", x2: "0", y2: "1", children: items3 };
-    LinearGradient = tmp10(8109).LinearGradient;
-    const obj16 = { offset: "0", stopColor: token };
-    items3 = [closure_9(profile(8109).Stop, obj16), ];
+  items2 = [tmp18, , , ];
+  let tmp16Result = size.width > 0 && size.height > 0;
+  if (tmp16Result) {
+    const size1 = { style: tmp7.edge, width: null, height: null, accessible: false, importantForAccessibility: "no-hide-descendants", children: items4 };
+    ({ width: obj14.width, height: obj14.height } = size);
+    const Svg = tmp2(8274).Svg;
+    const obj12 = { children: closure_11(RadialGradient, obj13) };
+    const Defs = tmp2(8274).Defs;
+    obj13 = { id, cx: "50%", cy: "0%", rx: "75%", ry: "55%", children: items3 };
+    RadialGradient = tmp2(8274).RadialGradient;
+    const obj15 = { offset: "0", stopColor: token, stopOpacity: 0.5 };
+    items3 = [closure_10(profile(8274).Stop, obj15), , ];
+    const obj16 = { offset: "0.6", stopColor: token, stopOpacity: 0.2 };
+    items3[1] = closure_10(profile(8274).Stop, obj16);
     const obj17 = { offset: "1", stopColor: token, stopOpacity: 0 };
-    items3[1] = closure_9(profile(8109).Stop, obj17);
-    items4 = [closure_9(Defs, obj14), ];
-    const size2 = { x: 0.5, y: 0.5, width: Math.max(0, size.width - 1), height: Math.max(0, size.height - 1), rx: nativeDefault.space.PX_20 - 0.5, stroke: "url(#" + id + ")", strokeWidth: 1, fill: "none" };
+    items3[2] = closure_10(profile(8274).Stop, obj17);
+    items4 = [closure_10(Defs, obj12), , ];
+    const size2 = { x: 0.5, y: 0.5, width: Math.max(0, size.width - 1), height: Math.max(0, size.height - 1), rx: nativeDefault.space.PX_20 - 0.5, stroke: token1, strokeWidth: 1, fill: "none" };
     const _Math = Math;
-    const Rect = tmp10(8109).Rect;
+    const Rect = tmp2(8274).Rect;
     const _Math2 = Math;
+    items4[1] = closure_10(Rect, size2);
+    const size3 = { x: 0.5, y: 0.5, width: Math.max(0, size.width - 1), height: Math.max(0, size.height - 1), rx: nativeDefault.space.PX_20 - 0.5, stroke: "url(#" + id + ")", strokeWidth: 1, fill: "none" };
+    const _Math3 = Math;
+    const Rect2 = tmp2(8274).Rect;
+    const _Math4 = Math;
     const _HermesInternal = HermesInternal;
-    items4[1] = closure_9(Rect, size2);
-    tmp17Result = tmp17(Svg, size1);
+    items4[2] = closure_10(Rect2, size3);
+    tmp16Result = tmp16(Svg, size1);
   }
-  items2[1] = tmp17Result;
-  const obj18 = { style: tmp6.body, children: items5 };
-  const obj19 = { accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_9(tmp7Result, obj20) };
-  obj20 = { icon: guildIconURL, size: profile(6708).GuildIconSizes.LARGE, value: profile.name, selected: false };
-  tmp7Result = GuildIconDefault;
-  items5 = [closure_9(closure_6, obj19), , ];
-  const obj21 = { style: tmp6.nameRow, children: items6 };
+  items2[1] = tmp16Result;
+  const obj18 = { style: tmp7.body, children: items5 };
+  const obj19 = { accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_10(tmp8Result, obj20) };
+  obj20 = { icon: guildIconURL, size: profile(6871).GuildIconSizes.LARGE, value: profile.name, selected: false, style: tmp7.icon };
+  tmp8Result = GuildIconDefault;
+  items5 = [closure_10(closure_6, obj19), , ];
+  const obj21 = { style: tmp7.nameRow, children: items6 };
   items6 = [, ];
-  const obj22 = { variant: "heading-lg/semibold", color: "text-strong", lineClamp: 2, style: tmp6.name, children: profile.name };
-  items6[0] = closure_9(profile(5762).Text, obj22);
-  const obj23 = { guild: memo, style: tmp6.badge };
-  items6[1] = closure_9(GuildBadgeV2Default, obj23);
-  items5[1] = closure_10(closure_6, obj21);
-  let tmp26Result = "" !== profile.description;
-  if (tmp26Result) {
-    const obj24 = { variant: "body-md/normal", color: "text-muted", lineClamp: 3, children: profile.description };
-    tmp26Result = tmp26(tmp10(5762).Text, obj24);
+  const obj22 = { variant: "heading-lg/semibold", color: "text-strong", lineClamp: 2, style: tmp7.name, children: profile.name };
+  items6[0] = closure_10(profile(5923).Text, obj22);
+  const obj23 = { guild: memo, style: tmp7.badge };
+  items6[1] = closure_10(GuildBadgeV2Default, obj23);
+  items5[1] = closure_11(closure_6, obj21);
+  let tmp28Result = "" !== profile.description;
+  if (tmp28Result) {
+    const obj24 = { variant: "body-md/normal", color: "text-subtle", lineClamp: 3, style: tmp7.description, children: profile.description };
+    tmp28Result = tmp28(tmp2(5923).Text, obj24);
   }
-  items5[2] = tmp26Result;
-  items2[2] = closure_10(closure_6, obj18);
-  const obj25 = { style: items7, children: closure_10(closure_6, obj32) };
-  items7 = [tmp6.footer, { minHeight: first + 2 * (nativeDefault.space.PX_10 + nativeDefault.space.PX_4) }];
-  ({ minHeight: first + 2 * (nativeDefault.space.PX_10 + nativeDefault.space.PX_4) });
+  items5[2] = tmp28Result;
+  items2[2] = closure_11(closure_6, obj18);
+  let tmp16Result2 = size.width > 0;
+  const obj25 = { style: tmp7.footer, children: items9 };
+  if (tmp16Result2) {
+    const size4 = { style: tmp7.footerLine, width: size.width, height: 1, accessible: false, importantForAccessibility: "no-hide-descendants", children: items8 };
+    const Svg2 = tmp2(8274).Svg;
+    const obj26 = { children: closure_11(LinearGradient, obj27) };
+    const Defs2 = tmp2(8274).Defs;
+    obj27 = { id: id1, x1: "0", y1: "0", x2: "1", y2: "0", children: items7 };
+    LinearGradient = tmp2(8274).LinearGradient;
+    const obj28 = { offset: "0", stopColor: token1, stopOpacity: 0 };
+    items7 = [closure_10(profile(8274).Stop, obj28), , ];
+    const obj29 = { offset: "0.5", stopColor: token1, stopOpacity: 0.6 };
+    items7[1] = closure_10(profile(8274).Stop, obj29);
+    const obj30 = { offset: "1", stopColor: token1, stopOpacity: 0 };
+    items7[2] = closure_10(profile(8274).Stop, obj30);
+    items8 = [closure_10(Defs2, obj26), ];
+    const size5 = { width: "100%", height: 0.3, fill: "url(#" + id1 + ")" };
+    const _HermesInternal2 = HermesInternal;
+    const Rect3 = tmp2(8274).Rect;
+    items8[1] = closure_10(Rect3, size5);
+    tmp16Result2 = tmp16(Svg2, size4);
+  }
+  items9 = [tmp16Result2, ];
+  const obj31 = { style: null, children: null };
   if (joined) {
-    const obj27 = { style: tmp6.member, children: items9 };
-    const obj28 = { style: tmp6.avatars, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: items8 };
-    const obj29 = { icon: guildIconURL, size: profile(6708).GuildIconSizes.SMALL_32, value: profile.name, selected: false, style: tmp6.smallIcon };
-    const tmp7Result4 = GuildIconDefault;
-    items8 = [closure_9(tmp7Result4, obj29), ];
-    let tmp26Result2 = null != stateFromStores;
-    if (tmp26Result2) {
-      const obj30 = { source: tmp7Result6.getUserAvatarSource(stateFromStores, false, 32), style: tmp6.avatar };
-      const tmp7Result5 = FastImageDefault;
-      tmp7Result6 = AvatarUtilsDefault;
-      tmp26Result2 = tmp26(tmp7Result5, obj30);
+    obj31.style = tmp7.member;
+    const obj32 = { style: tmp7.avatars, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: items10 };
+    const obj33 = { icon: guildIconURL, size: profile(6871).GuildIconSizes.SMALL_32, value: profile.name, selected: false, style: tmp7.smallIcon };
+    const tmp8Result4 = GuildIconDefault;
+    items10 = [closure_10(tmp8Result4, obj33), ];
+    let tmp28Result2 = null != stateFromStores;
+    if (tmp28Result2) {
+      const obj34 = { style: tmp7.avatar, children: closure_10(tmp8Result5, obj35) };
+      obj35 = { source: tmp8Result6.getUserAvatarSource(stateFromStores, false, 32), style: tmp7.avatarImage };
+      tmp8Result5 = FastImageDefault;
+      tmp8Result6 = AvatarUtilsDefault;
+      tmp28Result2 = tmp28(tmp17, obj34);
     }
-    items8[1] = tmp26Result2;
-    items9 = [closure_10(closure_6, obj28), ];
-    const obj31 = { variant: "body-sm/semibold", color: "text-feedback-positive", lineClamp: 1, children: intl5.string(profile(1113).t.IlqtL9) };
-    const Text3 = tmp10(5762).Text;
-    intl5 = tmp10(1113).intl;
-    items9[1] = closure_9(Text3, obj31);
-    obj32 = obj27;
+    items10[1] = tmp28Result2;
+    const items11 = [closure_11(closure_6, obj32), ];
+    const obj36 = { variant: "body-sm/semibold", color: "text-feedback-positive", lineClamp: 1, children: intl5.string(profile(1114).t.IlqtL9) };
+    const Text3 = tmp2(5923).Text;
+    intl5 = tmp2(1114).intl;
+    items11[1] = closure_10(Text3, obj36);
+    obj31.children = items11;
+    tmp33 = obj31;
   } else {
-    obj32 = {
-      style: tmp6.counts,
-      onLayout(nativeEvent) {
-          return closure_2(Math.max(nativeDefault.space.PX_32, nativeEvent.nativeEvent.layout.height));
-        },
-      children: items12
-    };
-    const obj33 = { style: tmp6.count, accessible: true, accessibilityLabel: intl.formatToPlainString(profile(1113).t["LC+S+m"], obj34), children: items11 };
-    intl = tmp10(1113).intl;
-    const obj35 = { style: items10 };
-    items10 = [, ];
-    obj34 = { membersOnline: profile.onlineCount };
-    ({ dot: arr9[0], onlineDot: arr9[1] } = tmp6);
-    items11 = [closure_9(closure_6, obj35), ];
-    const obj36 = { variant: "body-xs/medium", color: "text-muted", children: intl2.format(profile(1113).t["4q108g"], obj37) };
-    const Text = tmp10(5762).Text;
-    intl2 = tmp10(1113).intl;
-    obj37 = { count: profile.onlineCount, countHook: renderCount };
-    items11[1] = closure_9(Text, obj36);
-    items12 = [closure_10(closure_6, obj33), ];
-    const obj38 = { style: tmp6.count, accessible: true, accessibilityLabel: intl3.formatToPlainString(profile(1113).t.zRl6XR, obj39), children: items13 };
-    intl3 = tmp10(1113).intl;
-    obj39 = { count: profile.memberCount };
-    const obj40 = { style: tmp6.dot };
-    items13 = [closure_9(closure_6, obj40), ];
-    const obj41 = { variant: "body-xs/medium", color: "text-muted", children: intl4.format(profile(1113).t["1DuiGd"], obj42) };
-    const Text2 = tmp10(5762).Text;
-    intl4 = tmp10(1113).intl;
-    obj42 = { count: profile.memberCount, countHook: renderCount };
-    items13[1] = closure_9(Text2, obj41);
-    items12[1] = closure_10(closure_6, obj38);
+    function renderCount(children) {
+      const obj = { variant: "body-xs/semibold", color: "text-default", style: countText.countText, children };
+      return authStore(Text_Text.Text, obj);
+    }
+    obj31.style = tmp7.counts;
+    const obj37 = { style: tmp7.count, accessible: true, accessibilityLabel: intl.formatToPlainString(profile(1114).t["LC+S+m"], obj38), children: items13 };
+    intl = tmp2(1114).intl;
+    const obj39 = { style: items12 };
+    items12 = [, ];
+    obj38 = { membersOnline: profile.onlineCount };
+    ({ dot: arr11[0], onlineDot: arr11[1] } = tmp7);
+    items13 = [closure_10(closure_6, obj39), ];
+    const obj40 = { variant: "body-xs/medium", color: "text-muted", style: tmp7.countText, children: intl2.format(profile(1114).t["4q108g"], obj41) };
+    const Text = tmp2(5923).Text;
+    intl2 = tmp2(1114).intl;
+    obj41 = { count: profile.onlineCount, countHook: renderCount };
+    items13[1] = closure_10(Text, obj40);
+    const items14 = [closure_11(closure_6, obj37), ];
+    const obj42 = { style: tmp7.count, accessible: true, accessibilityLabel: intl3.formatToPlainString(profile(1114).t.zRl6XR, obj43), children: items15 };
+    intl3 = tmp2(1114).intl;
+    obj43 = { count: profile.memberCount };
+    const obj44 = { style: tmp7.dot };
+    items15 = [closure_10(closure_6, obj44), ];
+    const obj45 = { variant: "body-xs/medium", color: "text-muted", style: tmp7.countText, children: intl4.format(profile(1114).t["1DuiGd"], obj46) };
+    const Text2 = tmp2(5923).Text;
+    intl4 = tmp2(1114).intl;
+    obj46 = { count: profile.memberCount, countHook: renderCount };
+    items15[1] = closure_10(Text2, obj45);
+    items14[1] = closure_11(closure_6, obj42);
+    obj31.children = items14;
+    tmp33 = obj31;
   }
-  items2[3] = closure_9(closure_6, obj25);
-  return closure_10(closure_6, obj9);
+  items9[1] = closure_11(closure_6, tmp33);
+  items2[3] = closure_11(closure_6, obj25);
+  return closure_11(closure_6, obj7);
 };

@@ -1,31 +1,31 @@
-// Module ID: 8784
-// Function ID: 8785
+// Module ID: 8970
+// Function ID: 8971
 // Name: WishlistButton
-// Dependencies: [5, 32, 19, 17, 502, 1389, 1073, 1082, 21, 1659, 5781, 5244, 575, 5304, 6989, 5251, 5258, 5953, 1113, 5788, 1712, 5773, 5779, 8785, 8787, 504, 8789, 8871, 8872, 8874, 2]
+// Dependencies: [5, 32, 19, 17, 502, 1392, 1073, 1082, 21, 1662, 5942, 5396, 575, 5429, 7152, 5403, 5410, 6114, 1114, 5949, 1715, 5934, 5940, 8971, 8973, 504, 8975, 9057, 9058, 9060, 2]
 // Exports: default
 
-// Module 8784 (WishlistButton)
+// Module 8970 (WishlistButton)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Constants from "Constants" /* 1082 */;
-import intl3 from "intl" /* 1113 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import native from "native" /* 5304 */;
-import ButtonConstants from "ButtonConstants" /* 5781 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import useProductPurchaseState from "useProductPurchaseState" /* 8872 */;
-import CollectiblesWishlistUtils from "CollectiblesWishlistUtils" /* 8874 */;
+import intl3 from "intl" /* 1114 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import native from "native" /* 5429 */;
+import ButtonConstants from "ButtonConstants" /* 5942 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import useProductPurchaseState from "useProductPurchaseState" /* 9058 */;
+import CollectiblesWishlistUtils from "CollectiblesWishlistUtils" /* 9060 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
-let constants2, set;
+let set;
 
 let Easing;
 let closure_12;
@@ -36,8 +36,6 @@ class WishlistButtonBase {
   constructor(isWishlisted) {
     let HeartIcon;
     let HeartOutlineIcon;
-    let _slicedToArray;
-    let button;
     let closure_12;
     let first;
     let items10;
@@ -87,7 +85,7 @@ class WishlistButtonBase {
     closure_12 = undefined;
     let sharedValue;
     let tmp = closure_17(size);
-    constants2 = tmp;
+    const button = tmp;
     let tmp2 = isWishlisted;
     let tmp3 = busy;
     let tmp4 = closure_16;
@@ -199,7 +197,8 @@ class WishlistButtonBase {
         return () => cancelAnimationFrame(closure_0);
       }
     }, items2);
-    const items3 = [closure_19, tmp, , , ];
+    const animationFill = tmp.animationFill;
+    const items3 = [closure_19, animationFill, , , ];
     const useAnimatedStyle = tmp2(tmp3[9]).useAnimatedStyle;
     tmp2(tmp3[9]);
     items3[2] = tmp2(tmp3[21]).withSpring;
@@ -215,7 +214,7 @@ class WishlistButtonBase {
         let items;
         let num2;
         obj = { opacity: _undefined(num2, c3, "animate-always"), transform: items };
-        const merged = Object.assign(_undefined.animationFill);
+        const merged = Object.assign(c0);
         let num = 1;
         num2 = 1;
         if (c2) {
@@ -231,17 +230,18 @@ class WishlistButtonBase {
     }
     const items4 = [tmp17, tmp18, tmp19, tmp20];
     WishlistButtonTsx2.__closure = items4;
-    WishlistButtonTsx2.__workletHash = 5411045007536;
+    WishlistButtonTsx2.__workletHash = 252754597191;
     WishlistButtonTsx2.__initData = tmp16;
     const animatedStyle = useAnimatedStyle(WishlistButtonTsx2);
-    const items5 = [closure_20, sharedValue, tmp, , , , , ];
+    const CLAMP = tmp2(tmp3[9]).Extrapolation.CLAMP;
+    const items5 = [closure_20, sharedValue, animationFill, , , , , ];
     const useAnimatedStyle2 = tmp2(tmp3[9]).useAnimatedStyle;
     tmp2(tmp3[9]);
     items5[3] = tmp2(tmp3[21]).withSpring;
     items5[4] = tmp9;
     items5[5] = tmp2(tmp3[22]).SUBTLE_SPRING;
     items5[6] = tmp2(tmp3[9]).interpolate;
-    items5[7] = tmp2(tmp3[9]).Extrapolation;
+    items5[7] = CLAMP;
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -257,27 +257,27 @@ class WishlistButtonBase {
         let tmp3;
         const value = _undefined.get();
         obj = { opacity: tmp3(num, c4, "animate-always"), transform: items };
-        const merged = Object.assign(_undefined2.animationFill);
+        const merged = Object.assign(c1);
         num = 0;
         tmp3 = c2;
         if (c3) {
           num = 1;
         }
-        items = [{ scale: _undefined3(value, [0, 0.625, 1], [0, 1.35, 1], _undefined4.CLAMP) }];
-        ({ scale: _undefined3(value, [0, 0.625, 1], [0, 1.35, 1], _undefined4.CLAMP) });
+        items = [{ scale: _undefined2(value, [0, 0.625, 1], [0, 1.35, 1], c6) }];
+        ({ scale: _undefined2(value, [0, 0.625, 1], [0, 1.35, 1], c6) });
         return obj;
       }
     }
     const items6 = [tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30];
     WishlistButtonTsx3.__closure = items6;
-    WishlistButtonTsx3.__workletHash = 698204376317;
+    WishlistButtonTsx3.__workletHash = 9516252887319;
     WishlistButtonTsx3.__initData = tmp23;
     const animatedStyle2 = useAnimatedStyle2(WishlistButtonTsx3);
-    const items7 = [closure_21, sharedValue, tmp, tmp9, , ];
+    const items7 = [closure_21, sharedValue, animationFill, tmp9, , ];
     const useAnimatedStyle3 = tmp2(tmp3[9]).useAnimatedStyle;
     tmp2(tmp3[9]);
     items7[4] = tmp2(tmp3[9]).interpolate;
-    items7[5] = tmp2(tmp3[9]).Extrapolation;
+    items7[5] = CLAMP;
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -290,19 +290,19 @@ class WishlistButtonBase {
         let num;
         const value = _undefined.get();
         obj = { opacity: num, transform: items };
-        const merged = Object.assign(_undefined2.animationFill);
+        const merged = Object.assign(c1);
         num = 0;
         if (c2) {
-          num = _undefined3(value, [0, 0.7], [1, 0], _undefined4.CLAMP);
+          num = _undefined2(value, [0, 0.7], [1, 0], c4);
         }
-        items = [{ scale: _undefined3(value, [0, 0.625, 1], [0, 1.35, 1], _undefined4.CLAMP) }];
-        ({ scale: _undefined3(value, [0, 0.625, 1], [0, 1.35, 1], _undefined4.CLAMP) });
+        items = [{ scale: _undefined2(value, [0, 0.625, 1], [0, 1.35, 1], c4) }];
+        ({ scale: _undefined2(value, [0, 0.625, 1], [0, 1.35, 1], c4) });
         return obj;
       }
     }
     const items8 = [tmp34, tmp35, tmp36, tmp37, tmp38];
     WishlistButtonTsx4.__closure = items8;
-    WishlistButtonTsx4.__workletHash = 2275753545643;
+    WishlistButtonTsx4.__workletHash = 10564925255699;
     WishlistButtonTsx4.__initData = tmp33;
     const obj4 = {
       style(pressed) {
@@ -316,7 +316,7 @@ class WishlistButtonBase {
         }
         items[3] = pressed;
         items[4] = disabled && button.disabled;
-        items[5] = constants;
+        items[5] = _slicedToArray;
         return items;
       },
       onPress: callback,
@@ -329,7 +329,7 @@ class WishlistButtonBase {
     };
     str = "togglebutton";
     const animatedStyle3 = useAnimatedStyle3(WishlistButtonTsx4);
-    const tmp41 = constants2;
+    const tmp41 = button;
     if (flag) {
       str = "none";
     }
@@ -427,7 +427,7 @@ const ShopCtaEnum = CollectiblesShopConstants.ShopCtaEnum;
 const ThemeTypes = Constants.ThemeTypes;
 ({ jsx: closure_12, jsxs: map1 } = Fragment);
 let obj = { duration: 400, easing: Easing.bezier(0.67, 0, 0.26, 1) };
-Easing = _mod1659.Easing;
+Easing = _mod1662.Easing;
 let obj2 = { sm: ButtonConstants.SMALL_BUTTON_HEIGHT, md: ButtonConstants.MEDIUM_BUTTON_HEIGHT };
 const authStore3 = { sm: "sm", md: "md" };
 const authStore4 = createStyles.createStyles((arg0) => {
@@ -446,9 +446,9 @@ const authStore4 = createStyles.createStyles((arg0) => {
   return obj;
 });
 let closure_18 = { code: "(function WishlistButtonTsx1(done){let[scheduleOnRN,setIsClickAnimating]=this.__closure;if(done){scheduleOnRN(setIsClickAnimating,false);}})" };
-let closure_19 = { code: "(function WishlistButtonTsx2(){let[styles,withSpring,showFilled,SUBTLE_SPRING]=this.__closure;return{...styles.animationFill,opacity:withSpring(showFilled?0:1,SUBTLE_SPRING,'animate-always'),transform:[{scale:withSpring(showFilled?0.9:1,SUBTLE_SPRING,'animate-always')}]};})" };
-let closure_20 = { code: "(function WishlistButtonTsx3(){let[animationFillProgress,styles,withSpring,showFilled,SUBTLE_SPRING,interpolate,Extrapolation]=this.__closure;const progress=animationFillProgress.get();return{...styles.animationFill,opacity:withSpring(showFilled?1:0,SUBTLE_SPRING,'animate-always'),transform:[{scale:interpolate(progress,[0,0.625,1],[0,1.35,1],Extrapolation.CLAMP)}]};})" };
-let closure_21 = { code: "(function WishlistButtonTsx4(){let[animationFillProgress,styles,showFilled,interpolate,Extrapolation]=this.__closure;const progress=animationFillProgress.get();return{...styles.animationFill,opacity:showFilled?interpolate(progress,[0,0.7],[1,0],Extrapolation.CLAMP):0,transform:[{scale:interpolate(progress,[0,0.625,1],[0,1.35,1],Extrapolation.CLAMP)}]};})" };
+let closure_19 = { code: "(function WishlistButtonTsx2(){let[workletStylesAnimationFill,withSpring,showFilled,SUBTLE_SPRING]=this.__closure;return{...workletStylesAnimationFill,opacity:withSpring(showFilled?0:1,SUBTLE_SPRING,'animate-always'),transform:[{scale:withSpring(showFilled?0.9:1,SUBTLE_SPRING,'animate-always')}]};})" };
+let closure_20 = { code: "(function WishlistButtonTsx3(){let[animationFillProgress,workletStylesAnimationFill,withSpring,showFilled,SUBTLE_SPRING,interpolate,workletExtrapolationClamp]=this.__closure;const progress=animationFillProgress.get();return{...workletStylesAnimationFill,opacity:withSpring(showFilled?1:0,SUBTLE_SPRING,'animate-always'),transform:[{scale:interpolate(progress,[0,0.625,1],[0,1.35,1],workletExtrapolationClamp)}]};})" };
+let closure_21 = { code: "(function WishlistButtonTsx4(){let[animationFillProgress,workletStylesAnimationFill,showFilled,interpolate,workletExtrapolationClamp]=this.__closure;const progress=animationFillProgress.get();return{...workletStylesAnimationFill,opacity:showFilled?interpolate(progress,[0,0.7],[1,0],workletExtrapolationClamp):0,transform:[{scale:interpolate(progress,[0,0.625,1],[0,1.35,1],workletExtrapolationClamp)}]};})" };
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/collectibles/native/WishlistButton.tsx");
 

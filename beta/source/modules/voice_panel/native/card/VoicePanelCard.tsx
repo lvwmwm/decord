@@ -1,45 +1,45 @@
-// Module ID: 20167
-// Function ID: 20168
+// Module ID: 20494
+// Function ID: 20495
 // Name: VoicePanelCard
-// Dependencies: [32, 19, 17, 5448, 5822, 5449, 6081, 15857, 11691, 11689, 20068, 11694, 1071, 5447, 11692, 21, 1659, 5762, 5789, 1188, 5244, 575, 504, 12026, 5823, 6711, 1113, 5776, 11690, 1712, 14286, 5472, 15850, 14288, 14285, 20168, 14295, 20169, 20064, 15835, 5788, 5773, 8870, 20170, 5958, 5753, 20172, 13081, 9954, 5304, 7667, 11701, 20148, 20067, 20173, 20174, 5813, 7024, 5561, 20175, 11693, 20176, 20177, 20178, 20179, 20180, 20181, 20191, 2]
+// Dependencies: [32, 19, 17, 5591, 5984, 5592, 6244, 16300, 12111, 12109, 20395, 12114, 1071, 5590, 12112, 21, 1662, 5923, 5950, 1189, 5396, 575, 504, 12509, 5985, 6874, 1114, 5937, 12110, 1715, 14669, 5621, 16292, 14671, 14668, 20495, 14678, 20496, 20391, 5949, 5934, 9056, 20497, 6119, 5914, 20499, 13537, 5429, 10145, 7832, 12121, 20475, 20394, 20500, 20501, 5975, 20502, 7187, 5710, 20503, 12113, 20504, 20505, 20506, 20507, 20508, 20509, 20519, 2]
 
-// Module 20167 (VoicePanelCard)
+// Module 20494 (VoicePanelCard)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 1188 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import CallConstants from "CallConstants" /* 5447 */;
-import useToken from "useToken" /* 5753 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
-import NativeViewDefault from "NativeView" /* 6711 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11689 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11690 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11692 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11694 */;
-import StreamActionCreators from "StreamActionCreators" /* 12026 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20068 */;
-import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20170 */;
-import computeCardBorderRadiusDefault from "computeCardBorderRadius" /* 20172 */;
+import native from "native" /* 1189 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import CallConstants from "CallConstants" /* 5590 */;
+import useToken from "useToken" /* 5914 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import LinearGradientDefault from "LinearGradient" /* 5950 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5985 */;
+import NativeViewDefault from "NativeView" /* 6874 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12109 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12110 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12112 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 12114 */;
+import StreamActionCreators from "StreamActionCreators" /* 12509 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20395 */;
+import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20497 */;
+import computeCardBorderRadiusDefault from "computeCardBorderRadius" /* 20499 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SoundboardStore from "SoundboardStore" /* 5448 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import SpeakingStore from "SpeakingStore" /* 6081 */;
-import StreamVolumeMovedStore from "StreamVolumeMovedStore" /* 15857 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
+import SoundboardStore from "SoundboardStore" /* 5591 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5984 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import SpeakingStore from "SpeakingStore" /* 6244 */;
+import StreamVolumeMovedStore from "StreamVolumeMovedStore" /* 16300 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12111 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
-const module_1659_mod = _mod1659;
+const module_1662_mod = _mod1662;
 let PANEL, currentUserActiveStream, importDefault, set;
 
 let closure_12;
@@ -65,8 +65,9 @@ let tmp;
 let tmp15;
 let tmp16;
 let unpackModuleId;
-const roundToNearestPixelDefault = tmp(13081);
+const roundToNearestPixelDefault = tmp(13537);
 function SelfStreamCard(stream) {
+  let constants;
   let intl3;
   let items4;
   let items5;
@@ -103,7 +104,7 @@ function SelfStreamCard(stream) {
   let c0;
   let c1;
   [tmp6, tmp7, tmp8] = items2;
-  const obj2 = stream(1659);
+  const obj2 = stream(1662);
   class VoicePanelCardTsx1 {
     constructor() {
       let str;
@@ -129,7 +130,7 @@ function SelfStreamCard(stream) {
   const tmp12 = NativeViewDefault;
   if (isFocused) {
     const obj4 = { style: tmp.blackBackground };
-    tmp13 = closure_24(NativeViewDefault, obj4);
+    tmp13 = isSelf(NativeViewDefault, obj4);
   }
   items4 = [tmp13, , ];
   const obj5 = { style: animatedStyle, variant: str, color: "text-overlay-light", children: stringResult };
@@ -138,22 +139,22 @@ function SelfStreamCard(stream) {
   if (isFocused) {
     str = "body-lg/semibold";
   }
-  const intl = tmp2(1113).intl;
+  const intl = tmp2(1114).intl;
   const string = intl.string;
-  const t = tmp2(1113).t;
+  const t = tmp2(1114).t;
   if (stateFromStores) {
     stringResult = string(t["5q17w5"]);
   } else {
     stringResult = string(t.gMOwov);
   }
-  items4[1] = closure_24(tmp16, obj5);
+  items4[1] = isSelf(tmp16, obj5);
   let tmp10Result = null;
   if (isFocused) {
     const obj6 = { style: tmp.selfStreamFocusedSubtitle, variant: "body-sm/medium", color: "text-overlay-light", children: string2Result };
-    const Text = tmp2(5762).Text;
-    const intl2 = tmp2(1113).intl;
+    const Text = tmp2(5923).Text;
+    const intl2 = tmp2(1114).intl;
     const string2 = intl2.string;
-    const t2 = tmp2(1113).t;
+    const t2 = tmp2(1114).t;
     const tmp19 = closure_25;
     if (stateFromStores) {
       string2Result = string2(t2.LV1NSN);
@@ -161,11 +162,11 @@ function SelfStreamCard(stream) {
       string2Result = string2(t2.dKeLGt);
     }
     const obj7 = { children: items5 };
-    items5 = [closure_24(Text, obj6), ];
-    const obj8 = { size: "lg", variant: "primary-overlay", onPress: callback, text: intl3.string(stream(1113).t.CpkXwZ) };
-    const Button = tmp2(5776).Button;
-    intl3 = tmp2(1113).intl;
-    items5[1] = closure_24(Button, obj8);
+    items5 = [isSelf(Text, obj6), ];
+    const obj8 = { size: "lg", variant: "primary-overlay", onPress: callback, text: intl3.string(stream(1114).t.CpkXwZ) };
+    const Button = tmp2(5937).Button;
+    intl3 = tmp2(1114).intl;
+    items5[1] = isSelf(Button, obj8);
     tmp10Result = tmp10(tmp19, obj7);
   }
   items4[2] = tmp10Result;
@@ -185,7 +186,7 @@ function useCardPanelMode() {
   let c1;
   let c2;
   [tmp2, tmp3, tmp4, tmp5] = items;
-  obj = _mod1659;
+  obj = _mod1662;
   class VoicePanelCardTsx4 {
     constructor() {
       tmp = closure_0;
@@ -216,6 +217,7 @@ function SpeakingIndicator(arg0) {
   let obj5;
   let require;
   let speakingOrPlayingSoundboard;
+  let tmp11;
   let tmp12;
   let tmp13;
   let tmp14;
@@ -225,7 +227,7 @@ function SpeakingIndicator(arg0) {
   let tmp18;
   let tmp19;
   let tmp20;
-  let tmp21;
+  let tmp23;
   let tmp24;
   let tmp25;
   let tmp26;
@@ -239,7 +241,7 @@ function SpeakingIndicator(arg0) {
   let tmp34;
   let tmp35;
   let tmp36;
-  let tmp37;
+  let tmp39;
   let tmp40;
   let tmp41;
   let tmp42;
@@ -251,8 +253,7 @@ function SpeakingIndicator(arg0) {
   let tmp48;
   let tmp49;
   let tmp50;
-  let tmp51;
-  let tmp54;
+  let tmp53;
   ({ id, userId: require, isSelf, speakingOrPlayingSoundboard, layout } = arg0);
   let tmp = importDefault;
   const focused = react.useContext(VoicePanelStateContextDefault).focused;
@@ -264,12 +265,10 @@ function SpeakingIndicator(arg0) {
   const token1 = obj2.useToken(nativeDefault.colors.REDESIGN_INPUT_CONTROL_SELECTED);
   let obj3 = get_initialized;
   const items = [SoundboardStore];
+  const PIP = closure_14.PIP;
   const stateFromStores = obj3.useStateFromStores(items, () => SoundboardStore.isUserPlayingSounds(_require));
-  const items1 = [closure_43, tmp3, , , , , , , , ];
-  items1[2] = closure_14;
-  items1[3] = focused;
-  items1[4] = id;
-  const useAnimatedStyle = _mod1659.useAnimatedStyle;
+  const items1 = [closure_43, tmp3, PIP, focused, id, , , , , ];
+  const useAnimatedStyle = _mod1662.useAnimatedStyle;
   items1[5] = spring_spring.withSpring;
   items1[6] = computeCardBorderRadiusDefault;
   items1[7] = isSelf;
@@ -284,7 +283,7 @@ function SpeakingIndicator(arg0) {
   let c6;
   let c7;
   let c8;
-  [tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21] = items1;
+  [tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20] = items1;
   class VoicePanelCardTsx7 {
     constructor() {
       let id1;
@@ -292,10 +291,10 @@ function SpeakingIndicator(arg0) {
       let str;
       let tmp16;
       let tmp7;
-      let tmp = _undefined.get() !== _undefined2.PIP;
+      let tmp = _undefined.get() !== c1;
       obj = _undefined;
       if (tmp) {
-        const value = _undefined3.get();
+        const value = _undefined2.get();
         id = undefined;
         if (value != null) {
           id = value.id;
@@ -311,7 +310,7 @@ function SpeakingIndicator(arg0) {
       tmp7 = c4;
       if (!tmp) {
         const obj3 = { id, mode: obj.get(), focused: id1, isSelf, defaultBorderRadius };
-        const value2 = _undefined3.get();
+        const value2 = _undefined2.get();
         id1 = undefined;
         const tmp8 = c5;
         if (value2 != null) {
@@ -327,14 +326,14 @@ function SpeakingIndicator(arg0) {
       return obj2;
     }
   }
-  const items2 = [tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21];
+  const items2 = [tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20];
   VoicePanelCardTsx7.__closure = items2;
-  VoicePanelCardTsx7.__workletHash = 2180139685709;
-  VoicePanelCardTsx7.__initData = tmp12;
+  VoicePanelCardTsx7.__workletHash = 8480889151754;
+  VoicePanelCardTsx7.__initData = tmp11;
   const animatedStyle = useAnimatedStyle(VoicePanelCardTsx7);
-  const items3 = [closure_44, tmp3, tmp10, focused, id, , , , , , , , , ];
-  const useAnimatedStyle2 = _mod1659.useAnimatedStyle;
-  _mod1659;
+  const items3 = [closure_44, tmp3, PIP, focused, id, , , , , , , , , ];
+  const useAnimatedStyle2 = _mod1662.useAnimatedStyle;
+  _mod1662;
   items3[5] = spring_spring.withSpring;
   items3[6] = computeCardBorderRadiusDefault;
   items3[7] = isSelf;
@@ -357,15 +356,15 @@ function SpeakingIndicator(arg0) {
   let c10;
   let c11;
   let c12;
-  [tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35, tmp36, tmp37] = items3;
+  [tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35, tmp36] = items3;
   class VoicePanelCardTsx8 {
     constructor() {
       let id1;
       let num2;
-      let tmp = _undefined.get() === _undefined2.PIP;
+      let tmp = _undefined.get() === c1;
       obj = _undefined;
       if (!tmp) {
-        const value = _undefined3.get();
+        const value = _undefined2.get();
         id = undefined;
         if (value != null) {
           id = value.id;
@@ -375,7 +374,7 @@ function SpeakingIndicator(arg0) {
       let num = 0;
       if (!tmp) {
         const obj2 = { id, mode: obj.get(), focused: id1, isSelf, defaultBorderRadius };
-        const value2 = _undefined3.get();
+        const value2 = _undefined2.get();
         id1 = undefined;
         const tmp8 = c5;
         if (value2 != null) {
@@ -392,8 +391,8 @@ function SpeakingIndicator(arg0) {
       num2 = 0;
       if (!tmp) {
         num2 = 0;
-        if (_undefined4.get()) {
-          num2 = _undefined5(c11 + c12);
+        if (_undefined3.get()) {
+          num2 = _undefined4(c11 + c12);
         }
       }
       if (tmp) {
@@ -402,14 +401,14 @@ function SpeakingIndicator(arg0) {
       return obj3;
     }
   }
-  const items4 = [tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35, tmp36, tmp37];
+  const items4 = [tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35, tmp36];
   VoicePanelCardTsx8.__closure = items4;
-  VoicePanelCardTsx8.__workletHash = 14127200655182;
-  VoicePanelCardTsx8.__initData = tmp24;
+  VoicePanelCardTsx8.__workletHash = 11224715694217;
+  VoicePanelCardTsx8.__initData = tmp23;
   const animatedStyle2 = useAnimatedStyle2(VoicePanelCardTsx8);
-  const items5 = [closure_45, tmp3, tmp10, focused, id, , , , , , , ];
-  const useAnimatedStyle3 = _mod1659.useAnimatedStyle;
-  _mod1659;
+  const items5 = [closure_45, tmp3, PIP, focused, id, , , , , , , ];
+  const useAnimatedStyle3 = _mod1662.useAnimatedStyle;
+  _mod1662;
   items5[5] = spring_spring.withSpring;
   items5[6] = computeCardBorderRadiusDefault;
   items5[7] = isSelf;
@@ -428,15 +427,15 @@ function SpeakingIndicator(arg0) {
   c8 = undefined;
   c9 = undefined;
   c10 = undefined;
-  [tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51] = items5;
+  [tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50] = items5;
   class VoicePanelCardTsx9 {
     constructor() {
       let id1;
       let num2;
-      let tmp = _undefined.get() === _undefined2.PIP;
+      let tmp = _undefined.get() === c1;
       obj = _undefined;
       if (!tmp) {
-        const value = _undefined3.get();
+        const value = _undefined2.get();
         id = undefined;
         if (value != null) {
           id = value.id;
@@ -446,7 +445,7 @@ function SpeakingIndicator(arg0) {
       let num = 0;
       if (!tmp) {
         const obj2 = { id, mode: obj.get(), focused: id1, isSelf, defaultBorderRadius };
-        const value2 = _undefined3.get();
+        const value2 = _undefined2.get();
         id1 = undefined;
         const tmp8 = c5;
         if (value2 != null) {
@@ -463,7 +462,7 @@ function SpeakingIndicator(arg0) {
       num2 = 0;
       if (!tmp) {
         num2 = 0;
-        if (_undefined4.get()) {
+        if (_undefined3.get()) {
           num2 = c10;
         }
       }
@@ -473,31 +472,31 @@ function SpeakingIndicator(arg0) {
       return obj3;
     }
   }
-  const items6 = [tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51];
+  const items6 = [tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50];
   VoicePanelCardTsx9.__closure = items6;
-  VoicePanelCardTsx9.__workletHash = 6036845509381;
-  VoicePanelCardTsx9.__initData = tmp40;
+  VoicePanelCardTsx9.__workletHash = 4471285720002;
+  VoicePanelCardTsx9.__initData = tmp39;
   const animatedStyle3 = useAnimatedStyle3(VoicePanelCardTsx9);
-  const obj4 = { style: tmp4.speakingIndicatorWrapper, layout, pointerEvents: "none", children: tmp54(View2, obj5) };
-  const View = module_1659.View;
+  const obj4 = { style: tmp4.speakingIndicatorWrapper, layout, pointerEvents: "none", children: tmp53(View2, obj5) };
+  const View = module_1662.View;
   obj5 = { style: items7, layout, children: items9 };
   items7 = [tmp4.speakingIndicatorClip, animatedStyle];
-  View2 = module_1659.View;
+  View2 = module_1662.View;
   const obj6 = { style: items8, layout };
   items8 = [tmp4.speakingIndicatorUnderlay, animatedStyle2];
-  items9 = [closure_24(module_1659.View, obj6), ];
+  items9 = [isSelf(module_1662.View, obj6), ];
   const items10 = [tmp4.speakingIndicatorBar, , ];
-  let tmp55 = null;
-  const View3 = module_1659.View;
-  tmp54 = closure_26;
+  let tmp54 = null;
+  const View3 = module_1662.View;
+  tmp53 = closure_26;
   if (stateFromStores) {
-    tmp55 = { borderColor: token1 };
+    tmp54 = { borderColor: token1 };
     const obj7 = { borderColor: token1 };
   }
-  items10[1] = tmp55;
+  items10[1] = tmp54;
   items10[2] = animatedStyle3;
-  items9[1] = closure_24(View3, { style: items10, layout });
-  return closure_24(View, obj4);
+  items9[1] = isSelf(View3, { style: items10, layout });
+  return isSelf(View, obj4);
 }
 function AnimatedWrapper(arg0) {
   let View;
@@ -512,12 +511,14 @@ function AnimatedWrapper(arg0) {
   let children;
   let cleanUp;
   let connected;
+  let constants;
   let contentDimensions;
   let coords;
   let fn;
   let fn2;
   let focused;
   let guildId;
+  let height;
   let id;
   let isDockEnabled;
   let isRTCConnected;
@@ -531,6 +532,7 @@ function AnimatedWrapper(arg0) {
   let pipCardSize;
   let pipHandoff;
   let safeArea;
+  let scale;
   let scrollPosition;
   let sharedVisible;
   let thawing;
@@ -539,15 +541,19 @@ function AnimatedWrapper(arg0) {
   let tmp102;
   let tmp103;
   let tmp104;
-  let tmp113;
-  let tmp114;
-  let tmp115;
-  let tmp116;
-  let tmp117;
+  let tmp105;
+  let tmp106;
+  let tmp107;
+  let tmp108;
   let tmp118;
   let tmp119;
   let tmp12;
   let tmp120;
+  let tmp121;
+  let tmp122;
+  let tmp123;
+  let tmp124;
+  let tmp125;
   let tmp13;
   let tmp14;
   let tmp15;
@@ -588,7 +594,7 @@ function AnimatedWrapper(arg0) {
   let tmp67;
   let tmp68;
   let tmp69;
-  let tmp6Result22;
+  let tmp6Result24;
   let tmp70;
   let tmp71;
   let tmp72;
@@ -620,6 +626,7 @@ function AnimatedWrapper(arg0) {
   let tmp98;
   let tmp99;
   let transitionState;
+  let width;
   let windowDimensions;
   let wrapperDimensions;
   let wrapperOffset;
@@ -640,7 +647,7 @@ function AnimatedWrapper(arg0) {
   let tmp = layoutPhysics;
   let tmp2 = analyticsLocations;
   ({ children, coords, longPressProgress } = arg0);
-  analyticsLocations = layoutPhysics(analyticsLocations[50])().analyticsLocations;
+  analyticsLocations = layoutPhysics(analyticsLocations[49])().analyticsLocations;
   obj = react;
   const tmp3 = closure_32();
   const context = react.useContext(layoutPhysics(analyticsLocations[28]));
@@ -650,19 +657,20 @@ function AnimatedWrapper(arg0) {
   ({ connected, guildId, pipAvoidanceSpecs, scrollPosition } = context);
   const tmp5 = useCardPanelMode();
   let tmp6 = id;
-  const obj2 = id(analyticsLocations[51]);
+  let obj2 = id(analyticsLocations[50]);
   const pIPState = obj2.usePIPState();
-  const tmp8 = layoutPhysics(analyticsLocations[52])(id, channelId, guildId);
-  let obj3 = id(analyticsLocations[52]);
+  const tmp8 = layoutPhysics(analyticsLocations[51])(id, channelId, guildId);
+  let obj3 = id(analyticsLocations[51]);
   let tmp9 = tmp8;
   if (!obj3.isStableParticipantWithUser(tmp8)) {
     tmp9 = closure_52;
   }
   isSelf = tmp9.isSelf;
   id2 = tmp9.user.id;
-  let items = [closure_54, id, pIPState, tmp5, ];
+  const PIP = closure_14.PIP;
+  let id3 = pIPState.id;
   const tmp11 = closure_14;
-  items[4] = closure_14;
+  let items = [closure_54, id, id3, tmp5, PIP];
   let c0;
   let c1;
   let c2;
@@ -671,23 +679,23 @@ function AnimatedWrapper(arg0) {
   const tmp6Result = tmp6(tmp2[16]);
   class VoicePanelCardTsx15 {
     constructor() {
-      const tmp = c0 === _undefined.id && _undefined2.get() === _undefined3.PIP;
+      const tmp = c0 === c1 && _undefined.get() === c3;
       return tmp;
     }
   }
   let items1 = [tmp13, tmp14, tmp15, tmp16];
   VoicePanelCardTsx15.__closure = items1;
-  VoicePanelCardTsx15.__workletHash = 15256278978202;
+  VoicePanelCardTsx15.__workletHash = 5416671398270;
   VoicePanelCardTsx15.__initData = tmp12;
   const derivedValue = tmp6Result.useDerivedValue(VoicePanelCardTsx15);
-  let items2 = [closure_55, focused, id, tmp5, tmp11, scrollPosition];
+  let items2 = [closure_55, focused, id, tmp5, PIP, scrollPosition];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
   react = undefined;
   [tmp18, tmp19, tmp20, tmp21, tmp22, tmp23] = items2;
-  const tmp6Result12 = tmp6(tmp2[16]);
+  const tmp6Result13 = tmp6(tmp2[16]);
   class VoicePanelCardTsx16 {
     constructor() {
       let num;
@@ -697,7 +705,7 @@ function AnimatedWrapper(arg0) {
         id = value.id;
       }
       if (id === c1) {
-        num = _undefined4.get();
+        num = _undefined3.get();
       } else {
         num = 0;
       }
@@ -706,9 +714,9 @@ function AnimatedWrapper(arg0) {
   }
   const items3 = [tmp19, tmp20, tmp21, tmp22, tmp23];
   VoicePanelCardTsx16.__closure = items3;
-  VoicePanelCardTsx16.__workletHash = 11655933282959;
+  VoicePanelCardTsx16.__workletHash = 4820810141640;
   VoicePanelCardTsx16.__initData = tmp18;
-  const derivedValue1 = tmp6Result12.useDerivedValue(VoicePanelCardTsx16);
+  const derivedValue1 = tmp6Result13.useDerivedValue(VoicePanelCardTsx16);
   const items4 = [closure_56, connected, EDGE_GUTTER, safeArea, windowDimensions, contentDimensions, wrapperDimensions];
   c0 = undefined;
   c1 = undefined;
@@ -717,7 +725,7 @@ function AnimatedWrapper(arg0) {
   react = undefined;
   let c5;
   [tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31] = items4;
-  const tmp6Result13 = tmp6(tmp2[16]);
+  const tmp6Result14 = tmp6(tmp2[16]);
   class VoicePanelCardTsx17 {
     constructor() {
       let maxResult;
@@ -736,10 +744,10 @@ function AnimatedWrapper(arg0) {
   VoicePanelCardTsx17.__workletHash = 15075734874118;
   VoicePanelCardTsx17.__initData = tmp25;
   importDefault = tmp8;
-  const derivedValue2 = tmp6Result13.useDerivedValue(VoicePanelCardTsx17);
-  const tmp6Result14 = tmp6(tmp2[16]);
-  const sharedValue = tmp6Result14.useSharedValue(transitionState);
-  const tmp34 = channelId(obj.useState(true), 2);
+  const derivedValue2 = tmp6Result14.useDerivedValue(VoicePanelCardTsx17);
+  const tmp6Result15 = tmp6(tmp2[16]);
+  const sharedValue = tmp6Result15.useSharedValue(transitionState);
+  let tmp34 = channelId(obj.useState(true), 2);
   react = tmp34[1];
   let type;
   const first = tmp34[0];
@@ -760,7 +768,7 @@ function AnimatedWrapper(arg0) {
   const items7 = [closure_48, focused];
   c0 = undefined;
   [tmp39, tmp40] = items7;
-  const tmp6Result15 = tmp6(tmp2[16]);
+  const tmp6Result16 = tmp6(tmp2[16]);
   class VoicePanelCardTsx10 {
     constructor() {
       const value = _undefined.get();
@@ -776,7 +784,7 @@ function AnimatedWrapper(arg0) {
   VoicePanelCardTsx10.__workletHash = 13460061917882;
   VoicePanelCardTsx10.__initData = tmp39;
   const items9 = [closure_49, , ];
-  const useAnimatedReaction = tmp6Result15.useAnimatedReaction;
+  const useAnimatedReaction = tmp6Result16.useAnimatedReaction;
   items9[1] = tmp6(tmp2[29]).scheduleOnRN;
   items9[2] = callback;
   c0 = undefined;
@@ -794,12 +802,14 @@ function AnimatedWrapper(arg0) {
   VoicePanelCardTsx11.__workletHash = 15970315567352;
   VoicePanelCardTsx11.__initData = tmp41;
   const animatedReaction = useAnimatedReaction(VoicePanelCardTsx10, VoicePanelCardTsx11);
+  const PIP2 = tmp11.PIP;
+  const YEETED = tmp6(tmp2[47]).TransitionStates.YEETED;
   const items11 = [closure_50, tmp5, focused, sharedValue];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   [tmp46, tmp47, tmp48, tmp49] = items11;
-  const tmp6Result16 = tmp6(tmp2[16]);
+  const tmp6Result17 = tmp6(tmp2[16]);
   class VoicePanelCardTsx12 {
     constructor() {
       obj = { mode: _undefined.get(), focused: _undefined2.get(), transitionState: _undefined3.get() };
@@ -811,10 +821,10 @@ function AnimatedWrapper(arg0) {
   VoicePanelCardTsx12.__workletHash = 13478324363917;
   VoicePanelCardTsx12.__initData = tmp46;
   const items13 = [closure_51, , , , , , , , ];
-  const useAnimatedReaction2 = tmp6Result16.useAnimatedReaction;
+  const useAnimatedReaction2 = tmp6Result17.useAnimatedReaction;
   items13[1] = tmp6(tmp2[48]).cheapWorkletShallowEqual;
-  items13[2] = tmp11;
-  items13[3] = tmp6(tmp2[49]).TransitionStates;
+  items13[2] = PIP2;
+  items13[3] = YEETED;
   items13[4] = sharedVisible;
   items13[5] = isScrollVisible;
   items13[6] = tmp6(tmp2[29]).scheduleOnRN;
@@ -836,37 +846,36 @@ function AnimatedWrapper(arg0) {
       if (!tmp(mode, tmp2)) {
         ({ focused, transitionState } = mode);
         mode = mode.mode;
-        const PIP = _undefined.PIP;
         if (focused != null) {
           id = focused.id;
         }
         if (null == transitionState) {
-          if (transitionState !== _undefined2.YEETED) {
-            const result = _undefined3.set(1);
+          if (transitionState !== c2) {
+            const result = _undefined.set(1);
           }
         }
-        if (transitionState === _undefined2.YEETED) {
-          obj = _undefined3;
-          if (1 === _undefined3.get()) {
-            if (_undefined4.get()) {
+        if (transitionState === c2) {
+          obj = _undefined;
+          if (1 === _undefined.get()) {
+            if (_undefined2.get()) {
               const result1 = obj.set(0);
             }
           }
-          _undefined5(c6);
+          _undefined3(c6);
         } else {
           let transitionState1;
           if (transitionState != null) {
             transitionState1 = transitionState.transitionState;
           }
-          if (transitionState1 === tmp5.YEETED) {
-            const result2 = _undefined3.set(1);
-          } else if (mode !== PIP) {
+          if (transitionState1 === tmp4) {
+            const result2 = _undefined.set(1);
+          } else if (mode !== c1) {
             if (null == id) {
-              const result3 = _undefined3.set(1);
+              const result3 = _undefined.set(1);
             } else if (id !== c7) {
-              const result4 = _undefined3.set(0);
+              const result4 = _undefined.set(0);
             } else {
-              const result5 = _undefined3.set(1);
+              const result5 = _undefined.set(1);
             }
           }
         }
@@ -875,52 +884,56 @@ function AnimatedWrapper(arg0) {
   }
   const items14 = [tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58];
   VoicePanelCardTsx13.__closure = items14;
-  VoicePanelCardTsx13.__workletHash = 3146139627673;
+  VoicePanelCardTsx13.__workletHash = 9799956040668;
   VoicePanelCardTsx13.__initData = tmp50;
   const animatedReaction2 = useAnimatedReaction2(VoicePanelCardTsx12, VoicePanelCardTsx13);
   const layoutEffect = obj.useLayoutEffect(() => {
     const result = sharedValue.set(transitionState);
   });
   closure_11 = tmp61;
-  const tmp6Result17 = tmp6(tmp2[45]);
-  const token = tmp6Result17.useToken(tmp(tmp2[21]).modules.mobile.VOICE_TILE_BORDER_RADIUS);
-  const items15 = [closure_58, coords, focused, id, tmp61, pIPState, , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ];
+  const tmp6Result18 = tmp6(tmp2[44]);
+  const token = tmp6Result18.useToken(tmp(tmp2[21]).modules.mobile.VOICE_TILE_BORDER_RADIUS);
+  ({ containerHeight, height, scale, showSecondaryPIP, width } = pIPState);
+  const YEETED2 = tmp6(tmp2[47]).TransitionStates.YEETED;
+  const items15 = [closure_58, coords, focused, id, tmp61, scale, width, height, , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ];
   const useAnimatedStyle = tmp6(tmp2[16]).useAnimatedStyle;
   tmp6(tmp2[16]);
-  items15[6] = tmp6(tmp2[53]).getScaledPIPContainerHeight;
-  items15[7] = tmp6(tmp2[53]).getClampedPIPPosition;
-  items15[8] = wrapperDimensions;
-  items15[9] = windowDimensions;
-  items15[10] = safeArea;
-  items15[11] = pipAvoidanceSpecs;
-  items15[12] = derivedValue1;
-  items15[13] = derivedValue2;
-  items15[14] = tmp(tmp2[54]);
-  items15[15] = contentDimensions;
-  items15[16] = sharedValue;
-  items15[17] = tmp6(tmp2[49]).TransitionStates;
-  items15[18] = derivedValue;
-  items15[19] = tmp(tmp2[46]);
-  items15[20] = tmp5;
-  items15[21] = isSelf;
-  items15[22] = token;
-  items15[23] = sharedVisible;
-  items15[24] = isRTCConnected;
-  items15[25] = 0.75;
-  items15[26] = wrapperOffset;
-  items15[27] = tmp6(tmp2[16]).withDelay;
-  items15[28] = tmp6(tmp2[40]).withTiming;
-  items15[29] = closure_31;
-  items15[30] = closure_30;
-  items15[31] = isScrollVisible;
-  items15[32] = closure_57;
-  items15[33] = tmp6(tmp2[29]).scheduleOnRN;
-  items15[34] = cleanUp;
-  items15[35] = isDockEnabled && !isRTCConnected;
-  items15[36] = tmp6(tmp2[41]).withSpring;
-  items15[37] = layoutPhysics;
-  items15[38] = obj;
-  items15[39] = SCALE_PHYSICS;
+  items15[8] = tmp6(tmp2[52]).getScaledPIPContainerHeight;
+  items15[9] = containerHeight;
+  items15[10] = showSecondaryPIP;
+  items15[11] = tmp6(tmp2[52]).getClampedPIPPosition;
+  items15[12] = wrapperDimensions;
+  items15[13] = windowDimensions;
+  items15[14] = safeArea;
+  items15[15] = pipAvoidanceSpecs;
+  items15[16] = derivedValue1;
+  items15[17] = derivedValue2;
+  items15[18] = tmp(tmp2[53]);
+  items15[19] = contentDimensions;
+  items15[20] = sharedValue;
+  items15[21] = YEETED2;
+  items15[22] = derivedValue;
+  items15[23] = tmp(tmp2[45]);
+  items15[24] = tmp5;
+  items15[25] = isSelf;
+  items15[26] = token;
+  items15[27] = sharedVisible;
+  items15[28] = isRTCConnected;
+  items15[29] = 0.75;
+  items15[30] = wrapperOffset;
+  items15[31] = tmp6(tmp2[16]).withDelay;
+  items15[32] = tmp6(tmp2[39]).withTiming;
+  items15[33] = closure_31;
+  items15[34] = closure_30;
+  items15[35] = isScrollVisible;
+  items15[36] = closure_57;
+  items15[37] = tmp6(tmp2[29]).scheduleOnRN;
+  items15[38] = cleanUp;
+  items15[39] = isDockEnabled && !isRTCConnected;
+  items15[40] = tmp6(tmp2[40]).withSpring;
+  items15[41] = layoutPhysics;
+  items15[42] = obj;
+  items15[43] = SCALE_PHYSICS;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -960,10 +973,13 @@ function AnimatedWrapper(arg0) {
   let c36;
   let c37;
   let c38;
-  [tmp65, tmp66, tmp67, tmp68, tmp69, tmp70, tmp71, tmp72, tmp73, tmp74, tmp75, tmp76, tmp77, tmp78, tmp79, tmp80, tmp81, tmp82, tmp83, tmp84, tmp85, tmp86, tmp87, tmp88, tmp89, tmp90, tmp91, tmp92, tmp93, tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100, tmp101, tmp102, tmp103, tmp104] = items15;
+  let c39;
+  let c40;
+  let c41;
+  let c42;
+  [tmp65, tmp66, tmp67, tmp68, tmp69, tmp70, tmp71, tmp72, tmp73, tmp74, tmp75, tmp76, tmp77, tmp78, tmp79, tmp80, tmp81, tmp82, tmp83, tmp84, tmp85, tmp86, tmp87, tmp88, tmp89, tmp90, tmp91, tmp92, tmp93, tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100, tmp101, tmp102, tmp103, tmp104, tmp105, tmp106, tmp107, tmp108] = items15;
   class VoicePanelCardTsx19 {
     constructor() {
-      let height;
       let height2;
       let id1;
       let items2;
@@ -973,15 +989,15 @@ function AnimatedWrapper(arg0) {
       let num6;
       let str;
       let sum;
-      let tmp14;
-      let tmp31;
-      let tmp32;
-      let tmp33;
-      let tmp34;
+      let tmp18;
       let tmp35;
       let tmp36;
       let tmp37;
       let tmp38;
+      let tmp39;
+      let tmp40;
+      let tmp41;
+      let tmp42;
       let width;
       let width2;
       let x;
@@ -997,17 +1013,15 @@ function AnimatedWrapper(arg0) {
       const tmp4 = c2;
       const tmp6 = c3;
       if (tmp6) {
-        const scale = _undefined5.scale;
-        const value7 = scale.get();
-        const result = _undefined5.width * value7;
-        height2 = _undefined5.height * value7;
-        const obj3 = { height: null, containerHeight: null, showSecondaryPIP: null, scale: value7 };
-        ({ height: obj2.height, containerHeight: obj2.containerHeight, showSecondaryPIP: obj2.showSecondaryPIP } = _undefined5);
-        size = { pipX: _undefined8.get().pipX, pipY: _undefined8.get().pipY, width: result, height: tmp14, windowDimensions: _undefined9.get(), safeArea: _undefined10.get(), bottomAvoidanceRegion: _undefined11.get().bottom, topAvoidanceRegion: _undefined11.get().top };
-        tmp14 = _undefined6(obj3);
-        const point = _undefined7(size);
+        const value7 = _undefined4.get();
+        const result = c5 * value7;
+        height2 = height * value7;
+        const obj2 = { height, containerHeight, showSecondaryPIP, scale: value7 };
+        size = { pipX: _undefined7.get().pipX, pipY: _undefined7.get().pipY, width: result, height: tmp18, windowDimensions: _undefined8.get(), safeArea: _undefined9.get(), bottomAvoidanceRegion: _undefined10.get().bottom, topAvoidanceRegion: _undefined10.get().top };
+        tmp18 = _undefined5(obj2);
+        const point = _undefined6(size);
         num = point.x;
-        sum = _undefined12.get() + point.y;
+        sum = _undefined11.get() + point.y;
         width2 = result;
         num2 = zIndex;
       } else if (null != _undefined2.get()) {
@@ -1017,22 +1031,22 @@ function AnimatedWrapper(arg0) {
         width2 = width;
         num2 = 0;
         if (id === c2) {
-          width2 = _undefined9.get().width;
-          height2 = _undefined9.get().height;
-          sum = _undefined12.get();
+          width2 = _undefined8.get().width;
+          height2 = _undefined8.get().height;
+          sum = _undefined11.get();
           num2 = 1;
           num = 0;
         }
       } else {
-        const sum1 = x + _undefined13.get();
-        const obj5 = { contentHeight: _undefined15.get().height, windowHeight: _undefined9.get().height, safeArea: _undefined10.get() };
-        const sum2 = y + _undefined14(obj5);
+        const sum1 = x + _undefined12.get();
+        const obj3 = { contentHeight: _undefined14.get().height, windowHeight: _undefined8.get().height, safeArea: _undefined9.get() };
+        const sum2 = y + _undefined13(obj3);
         sum = sum2;
         num = sum1;
         height2 = height;
         width2 = width;
         num2 = zIndex;
-        if (_undefined16.get() === _undefined17.YEETED) {
+        if (_undefined15.get() === c20) {
           sum = sum2 + height / 4;
           num = sum1;
           height2 = height;
@@ -1040,24 +1054,24 @@ function AnimatedWrapper(arg0) {
           num2 = zIndex;
         }
       }
-      const obj4 = _undefined18;
-      if (_undefined18.get()) {
+      const obj4 = _undefined16;
+      if (_undefined16.get()) {
         num2 = 9001;
       }
-      const obj7 = { id: tmp4, mode: _undefined19.get(), focused: id1, isSelf, defaultBorderRadius };
+      const obj5 = { id: tmp4, mode: _undefined17.get(), focused: id1, isSelf, defaultBorderRadius };
       const value8 = obj.get();
       id1 = undefined;
-      const tmp21 = c18;
+      const tmp25 = c22;
       if (value8 != null) {
         id1 = value8.id;
       }
-      const tmp21Result = tmp21(obj7);
-      if (0 !== _undefined20.get()) {
+      const tmp25Result = tmp25(obj5);
+      if (0 !== _undefined18.get()) {
         let num5 = 1;
         if (id !== c2) {
           num5 = 1;
-          if (!c23) {
-            num5 = c24;
+          if (!c27) {
+            num5 = c28;
           }
         }
         num3 = num5;
@@ -1069,8 +1083,8 @@ function AnimatedWrapper(arg0) {
         }
         num3 = 0;
       }
-      const gestureActive = _undefined21.get().gestureActive;
-      if (1 === _undefined20.get()) {
+      const gestureActive = _undefined19.get().gestureActive;
+      if (1 === _undefined18.get()) {
         num6 = 1;
       } else {
         const value10 = obj.get();
@@ -1081,19 +1095,19 @@ function AnimatedWrapper(arg0) {
         num6 = 0.8;
       }
       let num7 = 100;
-      const tmp30 = c26;
+      const tmp34 = c30;
       if (obj4.get()) {
         num7 = 0;
       }
-      const size1 = { zIndex: tmp30(num7, _undefined22(num2, c28)), opacity: tmp31(num3, tmp32, str, VoicePanelCardTsx18), width: width2, height: height2, transform: items2, borderRadius: _undefined24(tmp21Result, c38) };
+      const size1 = { zIndex: tmp34(num7, _undefined20(num2, c32)), opacity: tmp35(num3, tmp36, str, VoicePanelCardTsx18), width: width2, height: height2, transform: items2, borderRadius: _undefined22(tmp25Result, c42) };
       str = "animate-never";
-      tmp31 = _undefined22;
-      tmp32 = c29;
-      if (_undefined23.get()) {
+      tmp35 = _undefined20;
+      tmp36 = c33;
+      if (_undefined21.get()) {
         str = "animate-always";
       }
-      const items = [c31, _undefined20, _undefined16, _undefined17, c32, c33];
-      [tmp33, tmp34, tmp35, tmp36, tmp37, tmp38] = items;
+      const items = [c35, _undefined18, _undefined15, c20, c36, c37];
+      [tmp37, tmp38, tmp39, tmp40, tmp41, tmp42] = items;
       class VoicePanelCardTsx18 {
         constructor(arg0) {
           tmp = arg0;
@@ -1105,7 +1119,7 @@ function AnimatedWrapper(arg0) {
           if (tmp) {
             tmp3 = closure_1;
             tmp4 = closure_2;
-            tmp = closure_1.get() === closure_2.YEETED;
+            tmp = closure_1.get() === closure_2;
           }
           if (tmp) {
             tmp5 = closure_3;
@@ -1115,34 +1129,34 @@ function AnimatedWrapper(arg0) {
           return;
         }
       }
-      const items1 = [tmp34, tmp35, tmp36, tmp37, tmp38];
+      const items1 = [tmp38, tmp39, tmp40, tmp41, tmp42];
       VoicePanelCardTsx18.__closure = items1;
-      VoicePanelCardTsx18.__workletHash = 5099113999013;
-      VoicePanelCardTsx18.__initData = tmp33;
-      let tmp39 = num;
+      VoicePanelCardTsx18.__workletHash = 13179666060711;
+      VoicePanelCardTsx18.__initData = tmp37;
+      let tmp43 = num;
       if (!gestureActive) {
-        tmp39 = num;
-        if (!c34) {
-          tmp39 = _undefined24(num, c36, "respect-motion-settings");
+        tmp43 = num;
+        if (!c38) {
+          tmp43 = _undefined22(num, c40, "respect-motion-settings");
         }
       }
-      items2 = [{ translateX: tmp39 }, , ];
-      let tmp43 = sum;
+      items2 = [{ translateX: tmp43 }, , ];
+      let tmp47 = sum;
       if (!gestureActive) {
-        tmp43 = sum;
-        if (!c34) {
-          tmp43 = _undefined24(sum, c36, "respect-motion-settings");
+        tmp47 = sum;
+        if (!c38) {
+          tmp47 = _undefined22(sum, c40, "respect-motion-settings");
         }
       }
-      items2[1] = { translateY: tmp43 };
-      items2[2] = { scale: _undefined24(num6, c37) };
-      ({ scale: _undefined24(num6, c37) });
+      items2[1] = { translateY: tmp47 };
+      items2[2] = { scale: _undefined22(num6, c41) };
+      ({ scale: _undefined22(num6, c41) });
       return size1;
     }
   }
-  const items16 = [tmp66, tmp67, tmp68, tmp69, tmp70, tmp71, tmp72, tmp73, tmp74, tmp75, tmp76, tmp77, tmp78, tmp79, tmp80, tmp81, tmp82, tmp83, tmp84, tmp85, tmp86, tmp87, tmp88, tmp89, tmp90, tmp91, tmp92, tmp93, tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100, tmp101, tmp102, tmp103, tmp104];
+  const items16 = [tmp66, tmp67, tmp68, tmp69, tmp70, tmp71, tmp72, tmp73, tmp74, tmp75, tmp76, tmp77, tmp78, tmp79, tmp80, tmp81, tmp82, tmp83, tmp84, tmp85, tmp86, tmp87, tmp88, tmp89, tmp90, tmp91, tmp92, tmp93, tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100, tmp101, tmp102, tmp103, tmp104, tmp105, tmp106, tmp107, tmp108];
   VoicePanelCardTsx19.__closure = items16;
-  VoicePanelCardTsx19.__workletHash = 9981854611383;
+  VoicePanelCardTsx19.__workletHash = 7069865340821;
   VoicePanelCardTsx19.__initData = tmp65;
   const animatedStyle = useAnimatedStyle(VoicePanelCardTsx19);
   let obj4 = {
@@ -1159,9 +1173,9 @@ function AnimatedWrapper(arg0) {
     onDoubleTap: fn,
     onLongPress: fn2
   };
-  const tmpResult = tmp(tmp2[55]);
-  const tmp6Result19 = tmp6(tmp2[52]);
-  if (tmp6Result19.isStableActivityParticipant(tmp8)) {
+  const tmpResult = tmp(tmp2[54]);
+  const tmp6Result20 = tmp6(tmp2[51]);
+  if (tmp6Result20.isStableActivityParticipant(tmp8)) {
     fn = () => {
       const value = focused.get();
       id = undefined;
@@ -1175,7 +1189,7 @@ function AnimatedWrapper(arg0) {
       }
     };
   } else if (isSelf) {
-    tmp6(tmp2[52]);
+    tmp6(tmp2[51]);
   }
   fn2 = undefined;
   if (null != id2) {
@@ -1192,8 +1206,8 @@ function AnimatedWrapper(arg0) {
   }, items17);
   const items18 = [pipHandoff, id];
   const effect = obj.useEffect(() => () => pipHandoff.removeCard(id), items18);
-  const tmp6Result21 = tmp6(tmp2[16]);
-  sharedValue1 = tmp6Result21.useSharedValue(0);
+  const tmp6Result22 = tmp6(tmp2[16]);
+  sharedValue1 = tmp6Result22.useSharedValue(0);
   const items19 = [pipHandoff, id];
   callback1 = obj.useCallback(() => pipHandoff.setCardArrivedInPIP(id), items19);
   const items20 = [tmp61, layoutPhysics, sharedValue1, callback1];
@@ -1207,7 +1221,7 @@ function AnimatedWrapper(arg0) {
       set = sharedValue1.set;
       const items = [closure_59, , ];
       const withSpring = spring_spring.withSpring;
-      items[1] = _mod1712.scheduleOnRN;
+      items[1] = _mod1715.scheduleOnRN;
       items[2] = callback1;
       let c0;
       let c1;
@@ -1232,8 +1246,10 @@ function AnimatedWrapper(arg0) {
   }, items20);
   ({ thawing, pipCardSize } = pipHandoff.cardThaw);
   const items21 = [closure_60, tmp61, pipCardSize, tmp10, thawing, , , ];
+  const tmp6Result23 = tmp6(tmp2[56]);
+  const voicePanelGridAlignmentCardRef = tmp6Result23.useVoicePanelGridAlignmentCardRef(id);
   const useCallback2 = obj.useCallback;
-  items21[5] = tmp6(tmp2[41]).withSpring;
+  items21[5] = tmp6(tmp2[40]).withSpring;
   items21[6] = layoutPhysics;
   items21[7] = wrapperOffset;
   c0 = undefined;
@@ -1243,7 +1259,7 @@ function AnimatedWrapper(arg0) {
   react = undefined;
   c5 = undefined;
   c6 = undefined;
-  [tmp113, tmp114, tmp115, tmp116, tmp117, tmp118, tmp119, tmp120] = items21;
+  [tmp118, tmp119, tmp120, tmp121, tmp122, tmp123, tmp124, tmp125] = items21;
   class VoicePanelCardTsx21 {
     constructor(currentOriginX) {
       let size2;
@@ -1280,19 +1296,19 @@ function AnimatedWrapper(arg0) {
       return obj;
     }
   }
-  const items22 = [tmp114, tmp115, tmp116, tmp117, tmp118, tmp119, tmp120];
+  const items22 = [tmp119, tmp120, tmp121, tmp122, tmp123, tmp124, tmp125];
   VoicePanelCardTsx21.__closure = items22;
   VoicePanelCardTsx21.__workletHash = 7671746057522;
-  VoicePanelCardTsx21.__initData = tmp113;
+  VoicePanelCardTsx21.__initData = tmp118;
   const items23 = [tmp10, tmp61, layoutPhysics, pipCardSize, thawing, wrapperOffset];
   const callback2 = useCallback2(VoicePanelCardTsx21, items23);
-  let obj5 = { gesture: tmpResultResult, children: closure_24(View, obj6) };
+  let obj5 = { gesture: tmpResultResult, children: isSelf(View, obj6) };
   const GestureDetector = tmp6(tmp2[57]).GestureDetector;
-  obj6 = { nativeID: tmp6Result22.getExternalPipTileNativeId("card", id), style: items24, layout: callback2, children };
+  obj6 = { ref: voicePanelGridAlignmentCardRef, nativeID: tmp6Result24.getExternalPipTileNativeId("card", id), style: items24, layout: callback2, children };
   View = tmp(tmp2[16]).View;
   items24 = [tmp3.positionWrapper, animatedStyle];
-  tmp6Result22 = tmp6(tmp2[58]);
-  return closure_24(GestureDetector, obj5);
+  tmp6Result24 = tmp6(tmp2[58]);
+  return isSelf(GestureDetector, obj5);
 }
 let react = react_mod;
 const StyleSheet = react_native.StyleSheet;
@@ -1306,10 +1322,10 @@ const ApplicationStreamStates = Constants.ApplicationStreamStates;
 const ParticipantTypes = CallConstants.ParticipantTypes;
 const SCALE_PHYSICS = MorphablePanelConstants.SCALE_PHYSICS;
 ({ jsx: closure_24, Fragment: closure_25, jsxs: closure_26 } = Fragment);
-let module_1659 = module_1659_mod;
-let closure_27 = module_1659.createAnimatedComponent(Text_Text.Text);
-module_1659 = module_1659_mod;
-const LinearGradient = module_1659.createAnimatedComponent(LinearGradientDefault);
+let module_1662 = module_1662_mod;
+let closure_27 = module_1662.createAnimatedComponent(Text_Text.Text);
+module_1662 = module_1662_mod;
+const LinearGradient = module_1662.createAnimatedComponent(LinearGradientDefault);
 let tmp6 = native.AVATAR_SIZE_MAP[native.AvatarSizes.XXLARGE];
 let obj = { stiffness: 150 };
 let merged = Object.assign(SCALE_PHYSICS);
@@ -1434,24 +1450,24 @@ let closure_37 = react.memo(function AnimatedStreamCard(arg0) {
   const tmpResultResult = tmpResult(userId(setFocused[31]).MediaEngineContextTypes.STREAM, userId);
   if (isSelf) {
     let obj2 = { sharedCoords, stream, isFocused: tmp8 };
-    return closure_24(SelfStreamCard, obj2);
+    return isSelf(SelfStreamCard, obj2);
   } else if (null == activeStream) {
     const obj3 = { mode, stream, onPress: callback, disabled: false, layout };
-    return closure_24(userId(setFocused[32]).VoicePanelStreamPreview, obj3);
+    return isSelf(userId(setFocused[32]).VoicePanelStreamPreview, obj3);
   } else {
     if (null == tmpResultResult) {
       if (activeStream.state !== ApplicationStreamStates.FAILED) {
         if (activeStream.state === ApplicationStreamStates.ENDED) {
           const obj4 = { stream: activeStream, removeSplashImage: !tmp8, type: userId(setFocused[33]).VideoEmptyTypes.STREAM_ENDED, style: StyleSheet.absoluteFill };
           const tmpResult4 = streamGuildId(setFocused[33]);
-          return closure_24(tmpResult4, obj4);
+          return isSelf(tmpResult4, obj4);
         } else {
           let tmp22;
           if (activeStream.state === ApplicationStreamStates.RECONNECTING) {
             const obj5 = { title: intl.string(userId(setFocused[26]).t["pdFFK+"]) };
             const StreamTextOverlay = tmp4(tmp2[34]).StreamTextOverlay;
             intl = tmp4(tmp2[26]).intl;
-            tmp22 = closure_24(StreamTextOverlay, obj5);
+            tmp22 = isSelf(StreamTextOverlay, obj5);
           } else {
             tmp22 = null;
             if (activeStream.state === ApplicationStreamStates.PAUSED) {
@@ -1460,7 +1476,7 @@ let closure_37 = react.memo(function AnimatedStreamCard(arg0) {
               intl2 = tmp4(tmp2[26]).intl;
               intl3 = tmp4(tmp2[26]).intl;
               obj7 = { username: userNick };
-              tmp22 = closure_24(StreamTextOverlay2, obj6);
+              tmp22 = isSelf(StreamTextOverlay2, obj6);
             }
           }
           const obj8 = { layout, id, streamId, userId, streamKey: tmp4Result.encodeStreamKey(activeStream), isScrollVisible, videoSpinnerContext: userId(setFocused[36]).VideoSpinnerContext.REMOTE_STREAM, sharedCoords, isCamera: false, paused: activeStream.state === ApplicationStreamStates.PAUSED };
@@ -1472,21 +1488,21 @@ let closure_37 = react.memo(function AnimatedStreamCard(arg0) {
           }
           const obj9 = { children: items7 };
           tmp4Result = userId(setFocused[24]);
-          items7 = [closure_24(tmpResult5, obj8), tmp22, ];
+          items7 = [isSelf(tmpResult5, obj8), tmp22, ];
           const obj10 = { streamKey: id, longPressProgress };
-          items7[2] = closure_24(streamGuildId(setFocused[37]), obj10);
+          items7[2] = isSelf(streamGuildId(setFocused[37]), obj10);
           return tmp23(tmp24, obj9);
         }
       }
     }
     const obj11 = { avError: tmpResultResult, stream: activeStream, removeSplashImage: !tmp8, type: userId(setFocused[33]).VideoEmptyTypes.STREAM_FAILED, style: StyleSheet.absoluteFill };
     const tmpResult6 = streamGuildId(setFocused[33]);
-    return closure_24(tmpResult6, obj11);
+    return isSelf(tmpResult6, obj11);
   }
 });
 let closure_38 = { code: "(function VoicePanelCardTsx4(){let[isDockEnabled,mode,VoicePanelModes]=this.__closure;return isDockEnabled&&mode.get()===VoicePanelModes.PIP?VoicePanelModes.PANEL:mode.get();})" };
 let closure_40 = { code: "(function VoicePanelCardTsx5(){let[withTiming,isRinging,CONNECTING_OPACITY,backgroundColor]=this.__closure;return{opacity:withTiming(isRinging?CONNECTING_OPACITY:1,{duration:100},'animate-always'),backgroundColor:backgroundColor};})" };
-let closure_41 = { code: "(function VoicePanelCardTsx6(){let[withSpring,mode,VoicePanelModes,layoutPhysics]=this.__closure;return{transform:[{scale:withSpring(mode.get()===VoicePanelModes.PIP?64/80:1,layoutPhysics)}]};})" };
+let closure_41 = { code: "(function VoicePanelCardTsx6(){let[withSpring,mode,workletVoicePanelModesPip,layoutPhysics]=this.__closure;return{transform:[{scale:withSpring(mode.get()===workletVoicePanelModesPip?64/80:1,layoutPhysics)}]};})" };
 let closure_42 = react.memo(function AnimatedUserCardInner(guildId) {
   let View2;
   let View4;
@@ -1528,17 +1544,10 @@ let closure_42 = react.memo(function AnimatedUserCardInner(guildId) {
   const tmp5 = guildId(channelId[38])({ userId, guildId, avatarURI, location: "VoicePanelCard-native" });
   const gradientStops = tmp5.gradientStops;
   const backgroundColor = tmp5.backgroundColor;
-  const MobileRequestToStreamExperiment = userId(channelId[39]).MobileRequestToStreamExperiment;
-  let str = guildId;
-  const useConfig = MobileRequestToStreamExperiment.useConfig;
-  if (guildId == null) {
-    str = "";
-  }
-  const enabled = useConfig({ guildId: str, location: "VoicePanelCard" }).enabled;
   let items = [closure_40, , , , ];
-  const useAnimatedStyle = tmp6(tmp3[16]).useAnimatedStyle;
-  userId(channelId[16]);
-  items[1] = userId(channelId[40]).withTiming;
+  const useAnimatedStyle = userId(channelId[16]).useAnimatedStyle;
+  const tmp7 = userId(channelId[16]);
+  items[1] = userId(channelId[39]).withTiming;
   items[2] = isRinging;
   items[3] = 0.75;
   items[4] = backgroundColor;
@@ -1563,12 +1572,13 @@ let closure_42 = react.memo(function AnimatedUserCardInner(guildId) {
   VoicePanelCardTsx5.__workletHash = 3534867939077;
   VoicePanelCardTsx5.__initData = tmp8;
   const animatedStyle = useAnimatedStyle(VoicePanelCardTsx5);
+  const PIP = closure_14.PIP;
   const items2 = [closure_41, , , , ];
   const useAnimatedStyle2 = tmp6(tmp3[16]).useAnimatedStyle;
   userId(channelId[16]);
-  items2[1] = userId(channelId[41]).withSpring;
+  items2[1] = userId(channelId[40]).withSpring;
   items2[2] = tmp4;
-  items2[3] = closure_14;
+  items2[3] = PIP;
   items2[4] = layoutPhysics;
   c0 = undefined;
   c1 = undefined;
@@ -1579,7 +1589,7 @@ let closure_42 = react.memo(function AnimatedUserCardInner(guildId) {
     constructor() {
       let items;
       let num = 1;
-      if (_undefined.get() === _undefined2.PIP) {
+      if (_undefined.get() === c2) {
         num = 0.8;
       }
       obj = { transform: items };
@@ -1590,13 +1600,13 @@ let closure_42 = react.memo(function AnimatedUserCardInner(guildId) {
   }
   const items3 = [tmp16, tmp17, tmp18, tmp19];
   VoicePanelCardTsx6.__closure = items3;
-  VoicePanelCardTsx6.__workletHash = 9535486944330;
+  VoicePanelCardTsx6.__workletHash = 7187534430189;
   VoicePanelCardTsx6.__initData = tmp15;
   let cachedSourceFromURI;
   const animatedStyle2 = useAnimatedStyle2(VoicePanelCardTsx6);
   if (null != avatarURI) {
-    const tmp6Result4 = userId(channelId[42]);
-    cachedSourceFromURI = tmp6Result4.getCachedSourceFromURI(avatarURI);
+    const tmp6Result2 = userId(channelId[41]);
+    cachedSourceFromURI = tmp6Result2.getCachedSourceFromURI(avatarURI);
   }
   const items4 = [guildId, channelId, userId, controlsSpecs];
   const callback = obj.useCallback(() => {
@@ -1619,11 +1629,11 @@ let closure_42 = react.memo(function AnimatedUserCardInner(guildId) {
   if (null != avatarDecoration) {
     const obj2 = { source: cachedSourceFromURI, size: tmp6(tmp3[19]).AvatarSizes.XXLARGE, avatarDecoration };
     const Avatar = tmp6(tmp3[19]).Avatar;
-    tmp23Result = closure_24(Avatar, obj2);
-    tmp27 = closure_24;
+    tmp23Result = isSelf(Avatar, obj2);
+    tmp27 = isSelf;
   } else {
     size = { source: cachedSourceFromURI, resizeMode: "stretch", width: 80, height: 80, style: tmp.image };
-    const tmp2Result = tmp2(channelId[44]);
+    const tmp2Result = tmp2(channelId[43]);
     tmp23Result = tmp23(tmp2Result, size);
     tmp27 = tmp23;
   }
@@ -1653,7 +1663,7 @@ let closure_42 = react.memo(function AnimatedUserCardInner(guildId) {
     obj8 = { style: items7, children: tmp27Result4 };
     items7 = [prop, animatedStyle2];
     tmp27Result4 = tmp23Result;
-    if (enabled) {
+    if (null != guildId) {
       const obj9 = { onPress: callback, children: tmp23Result };
       tmp27Result4 = tmp27(Pressable, obj9);
     }
@@ -1662,9 +1672,9 @@ let closure_42 = react.memo(function AnimatedUserCardInner(guildId) {
   items6[1] = tmp27Result3;
   return tmp27(View, obj3);
 });
-let closure_43 = { code: "(function VoicePanelCardTsx7(){let[mode,VoicePanelModes,focused,id,withSpring,computeCardBorderRadius,isSelf,defaultBorderRadius,SPEAKING_PHYSICS]=this.__closure;var _focused$get,_focused$get2;const disable=mode.get()!==VoicePanelModes.PIP&&((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)===id;return{opacity:disable?0:1,borderRadius:withSpring(disable?0:computeCardBorderRadius({id:id,mode:mode.get(),focused:(_focused$get2=focused.get())===null||_focused$get2===void 0?void 0:_focused$get2.id,isSelf:isSelf,defaultBorderRadius:defaultBorderRadius}),SPEAKING_PHYSICS,!disable?'animate-always':'animate-never')};})" };
-let closure_44 = { code: "(function VoicePanelCardTsx8(){let[mode,VoicePanelModes,focused,id,withSpring,computeCardBorderRadius,isSelf,defaultBorderRadius,SPEAKING_PHYSICS,speakingOrPlayingSoundboard,roundToNearestPixel,SPEAKING_BORDER_SIZE,SPEAKING_INSET]=this.__closure;var _focused$get,_focused$get2;const disable=mode.get()===VoicePanelModes.PIP||((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)===id;return{borderRadius:withSpring(!disable?computeCardBorderRadius({id:id,mode:mode.get(),focused:(_focused$get2=focused.get())===null||_focused$get2===void 0?void 0:_focused$get2.id,isSelf:isSelf,defaultBorderRadius:defaultBorderRadius}):0,SPEAKING_PHYSICS,!disable?'animate-always':'animate-never'),borderWidth:withSpring(!disable&&speakingOrPlayingSoundboard.get()?roundToNearestPixel(SPEAKING_BORDER_SIZE+SPEAKING_INSET):0,SPEAKING_PHYSICS,!disable?'animate-always':'animate-never')};})" };
-let closure_45 = { code: "(function VoicePanelCardTsx9(){let[mode,VoicePanelModes,focused,id,withSpring,computeCardBorderRadius,isSelf,defaultBorderRadius,SPEAKING_PHYSICS,speakingOrPlayingSoundboard,SPEAKING_BORDER_SIZE]=this.__closure;var _focused$get,_focused$get2;const disable=mode.get()===VoicePanelModes.PIP||((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)===id;return{borderRadius:withSpring(!disable?computeCardBorderRadius({id:id,mode:mode.get(),focused:(_focused$get2=focused.get())===null||_focused$get2===void 0?void 0:_focused$get2.id,isSelf:isSelf,defaultBorderRadius:defaultBorderRadius}):0,SPEAKING_PHYSICS,!disable?'animate-always':'animate-never'),borderWidth:withSpring(!disable&&speakingOrPlayingSoundboard.get()?SPEAKING_BORDER_SIZE:0,SPEAKING_PHYSICS,!disable?'animate-always':'animate-never')};})" };
+let closure_43 = { code: "(function VoicePanelCardTsx7(){let[mode,workletVoicePanelModesPip,focused,id,withSpring,computeCardBorderRadius,isSelf,defaultBorderRadius,SPEAKING_PHYSICS]=this.__closure;var _focused$get,_focused$get2;const disable=mode.get()!==workletVoicePanelModesPip&&((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)===id;return{opacity:disable?0:1,borderRadius:withSpring(disable?0:computeCardBorderRadius({id:id,mode:mode.get(),focused:(_focused$get2=focused.get())===null||_focused$get2===void 0?void 0:_focused$get2.id,isSelf:isSelf,defaultBorderRadius:defaultBorderRadius}),SPEAKING_PHYSICS,!disable?'animate-always':'animate-never')};})" };
+let closure_44 = { code: "(function VoicePanelCardTsx8(){let[mode,workletVoicePanelModesPip,focused,id,withSpring,computeCardBorderRadius,isSelf,defaultBorderRadius,SPEAKING_PHYSICS,speakingOrPlayingSoundboard,roundToNearestPixel,SPEAKING_BORDER_SIZE,SPEAKING_INSET]=this.__closure;var _focused$get,_focused$get2;const disable=mode.get()===workletVoicePanelModesPip||((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)===id;return{borderRadius:withSpring(!disable?computeCardBorderRadius({id:id,mode:mode.get(),focused:(_focused$get2=focused.get())===null||_focused$get2===void 0?void 0:_focused$get2.id,isSelf:isSelf,defaultBorderRadius:defaultBorderRadius}):0,SPEAKING_PHYSICS,!disable?'animate-always':'animate-never'),borderWidth:withSpring(!disable&&speakingOrPlayingSoundboard.get()?roundToNearestPixel(SPEAKING_BORDER_SIZE+SPEAKING_INSET):0,SPEAKING_PHYSICS,!disable?'animate-always':'animate-never')};})" };
+let closure_45 = { code: "(function VoicePanelCardTsx9(){let[mode,workletVoicePanelModesPip,focused,id,withSpring,computeCardBorderRadius,isSelf,defaultBorderRadius,SPEAKING_PHYSICS,speakingOrPlayingSoundboard,SPEAKING_BORDER_SIZE]=this.__closure;var _focused$get,_focused$get2;const disable=mode.get()===workletVoicePanelModesPip||((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)===id;return{borderRadius:withSpring(!disable?computeCardBorderRadius({id:id,mode:mode.get(),focused:(_focused$get2=focused.get())===null||_focused$get2===void 0?void 0:_focused$get2.id,isSelf:isSelf,defaultBorderRadius:defaultBorderRadius}):0,SPEAKING_PHYSICS,!disable?'animate-always':'animate-never'),borderWidth:withSpring(!disable&&speakingOrPlayingSoundboard.get()?SPEAKING_BORDER_SIZE:0,SPEAKING_PHYSICS,!disable?'animate-always':'animate-never')};})" };
 let closure_47 = react.memo(function LazySpeakingIndicator(id) {
   let speaking;
   let userPlayingSounds;
@@ -1708,14 +1718,14 @@ let closure_47 = react.memo(function LazySpeakingIndicator(id) {
   if (first) {
     obj = {};
     const merged = Object.assign(id);
-    tmp4 = closure_24(SpeakingIndicator, obj);
+    tmp4 = isSelf(SpeakingIndicator, obj);
   }
   return tmp4;
 });
 let closure_48 = { code: "(function VoicePanelCardTsx10(){let[focused]=this.__closure;var _focused$get;return(_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id;})" };
 let closure_49 = { code: "(function VoicePanelCardTsx11(focusedId,previous){let[scheduleOnRN,handleFocusedParticipantChange]=this.__closure;if(focusedId===previous)return;scheduleOnRN(handleFocusedParticipantChange,focusedId);})" };
 let closure_50 = { code: "(function VoicePanelCardTsx12(){let[mode,focused,sharedTransitionState]=this.__closure;return{mode:mode.get(),focused:focused.get(),transitionState:sharedTransitionState.get()};})" };
-let closure_51 = { code: "(function VoicePanelCardTsx13(props,previous){let[cheapWorkletShallowEqual,VoicePanelModes,TransitionStates,sharedVisible,isScrollVisible,scheduleOnRN,cleanUp,id]=this.__closure;if(cheapWorkletShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const{mode:mode,focused:focused,transitionState:transitionState}=props;const isPIPMode=mode===VoicePanelModes.PIP;const manuallyFocusedId=focused===null||focused===void 0?void 0:focused.id;if(previous==null&&transitionState!==TransitionStates.YEETED){sharedVisible.set(1);}else if(transitionState===TransitionStates.YEETED){if(sharedVisible.get()===1&&isScrollVisible.get()){sharedVisible.set(0);}else{scheduleOnRN(cleanUp);}}else if((previous===null||previous===void 0?void 0:previous.transitionState)===TransitionStates.YEETED){sharedVisible.set(1);}else if(!isPIPMode){if(manuallyFocusedId==null){sharedVisible.set(1);}else{if(manuallyFocusedId!==id){sharedVisible.set(0);}else{sharedVisible.set(1);}}}})" };
+let closure_51 = { code: "(function VoicePanelCardTsx13(props,previous){let[cheapWorkletShallowEqual,workletVoicePanelModesPip,workletTransitionStatesYeeted,sharedVisible,isScrollVisible,scheduleOnRN,cleanUp,id]=this.__closure;if(cheapWorkletShallowEqual(props,previous!==null&&previous!==void 0?previous:undefined))return;const{mode:mode,focused:focused,transitionState:transitionState}=props;const isPIPMode=mode===workletVoicePanelModesPip;const manuallyFocusedId=focused===null||focused===void 0?void 0:focused.id;if(previous==null&&transitionState!==workletTransitionStatesYeeted){sharedVisible.set(1);}else if(transitionState===workletTransitionStatesYeeted){if(sharedVisible.get()===1&&isScrollVisible.get()){sharedVisible.set(0);}else{scheduleOnRN(cleanUp);}}else if((previous===null||previous===void 0?void 0:previous.transitionState)===workletTransitionStatesYeeted){sharedVisible.set(1);}else if(!isPIPMode){if(manuallyFocusedId==null){sharedVisible.set(1);}else{if(manuallyFocusedId!==id){sharedVisible.set(0);}else{sharedVisible.set(1);}}}})" };
 let closure_52 = { isSelf: false, hasVideo: false, user: { id: "isArray" } };
 let items = [{ code: "(function layoutTransitionFunction_VoicePanelCardTsx14(values,physics,disableAnimation=false){let[withSpring]=this.__closure;const shouldAnimate=!disableAnimation?'respect-motion-settings':'animate-never';return{animations:{originX:withSpring(values.targetOriginX,physics,shouldAnimate),originY:withSpring(values.targetOriginY,physics,shouldAnimate),width:withSpring(values.targetWidth,physics,shouldAnimate),height:withSpring(values.targetHeight,physics,shouldAnimate)},initialValues:{originX:values.currentOriginX,originY:values.currentOriginY,width:values.currentWidth,height:values.currentHeight}};})" }, spring_spring.withSpring];
 let c0;
@@ -1737,11 +1747,11 @@ let items1 = [tmp16];
 layoutTransitionFunction.__closure = items1;
 layoutTransitionFunction.__workletHash = 8511050440717;
 layoutTransitionFunction.__initData = tmp15;
-let closure_54 = { code: "(function VoicePanelCardTsx15(){let[id,pipState,mode,VoicePanelModes]=this.__closure;if(id===pipState.id&&mode.get()===VoicePanelModes.PIP){return true;}return false;})" };
-let closure_55 = { code: "(function VoicePanelCardTsx16(){let[focused,id,mode,VoicePanelModes,scrollPosition]=this.__closure;var _focused$get;return((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)===id||mode.get()===VoicePanelModes.PIP?scrollPosition.get():0;})" };
+let closure_54 = { code: "(function VoicePanelCardTsx15(){let[id,workletPipStateId,mode,workletVoicePanelModesPip]=this.__closure;if(id===workletPipStateId&&mode.get()===workletVoicePanelModesPip){return true;}return false;})" };
+let closure_55 = { code: "(function VoicePanelCardTsx16(){let[focused,id,mode,workletVoicePanelModesPip,scrollPosition]=this.__closure;var _focused$get;return((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)===id||mode.get()===workletVoicePanelModesPip?scrollPosition.get():0;})" };
 let closure_56 = { code: "(function VoicePanelCardTsx17(){let[connected,EDGE_GUTTER,safeArea,windowDimensions,contentDimensions,wrapperDimensions]=this.__closure;return connected.get()?Math.max(EDGE_GUTTER,safeArea.get().left,(windowDimensions.get().width-contentDimensions.get().width)/2):wrapperDimensions.get().drawerWidth/2;})" };
-let closure_57 = { code: "(function VoicePanelCardTsx18(finished){let[sharedVisible,sharedTransitionState,TransitionStates,scheduleOnRN,cleanUp]=this.__closure;if(finished&&sharedVisible.get()===0&&sharedTransitionState.get()===TransitionStates.YEETED){scheduleOnRN(cleanUp);}})" };
-let closure_58 = { code: "(function VoicePanelCardTsx19(){let[coords,focused,id,isPIP,pipState,getScaledPIPContainerHeight,getClampedPIPPosition,wrapperDimensions,windowDimensions,safeArea,pipAvoidanceSpecs,derivedScrollValue,xOffset,calculateContentCenterOffset,contentDimensions,sharedTransitionState,TransitionStates,zIndexOverride,computeCardBorderRadius,mode,isSelf,defaultBorderRadius,sharedVisible,isRTCConnected,CONNECTING_OPACITY,wrapperOffset,withDelay,withTiming,ZINDEX_TIMING,OPACITY_TIMING,isScrollVisible,_worklet_5099113999013_init_data,scheduleOnRN,cleanUp,holdPosition,withSpring,layoutPhysics,CARD_SCALE_PHYSICS,SCALE_PHYSICS]=this.__closure;var _focused$get,_focused$get2,_focused$get3,_focused$get4;let{zIndex:zIndex,width:width,height:height,x:x,y:y}=coords.get();const isFocused=((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)===id;if(isPIP){const pipScale=pipState.scale.get();width=pipState.width*pipScale;height=pipState.height*pipScale;const pipHeight=getScaledPIPContainerHeight({height:pipState.height,containerHeight:pipState.containerHeight,showSecondaryPIP:pipState.showSecondaryPIP,scale:pipScale});const pipPosition=getClampedPIPPosition({pipX:wrapperDimensions.get().pipX,pipY:wrapperDimensions.get().pipY,width:width,height:pipHeight,windowDimensions:windowDimensions.get(),safeArea:safeArea.get(),bottomAvoidanceRegion:pipAvoidanceSpecs.get().bottom,topAvoidanceRegion:pipAvoidanceSpecs.get().top});x=pipPosition.x;y=derivedScrollValue.get()+pipPosition.y;}else if(focused.get()!=null){if(isFocused){zIndex=1;width=windowDimensions.get().width;height=windowDimensions.get().height;x=0;y=derivedScrollValue.get();}else{zIndex=0;}}else{x+=xOffset.get();y+=calculateContentCenterOffset({contentHeight:contentDimensions.get().height,windowHeight:windowDimensions.get().height,safeArea:safeArea.get()});if(sharedTransitionState.get()===TransitionStates.YEETED){y+=height/4;}}if(zIndexOverride.get()){zIndex=9001;}const borderRadius=computeCardBorderRadius({id:id,mode:mode.get(),focused:(_focused$get2=focused.get())===null||_focused$get2===void 0?void 0:_focused$get2.id,isSelf:isSelf,defaultBorderRadius:defaultBorderRadius});const opacity=sharedVisible.get()===0&&((_focused$get3=focused.get())===null||_focused$get3===void 0?void 0:_focused$get3.id)!==id?0:!isFocused&&!isRTCConnected?CONNECTING_OPACITY:1;const gestureActive=wrapperOffset.get().gestureActive;const scaleTarget=sharedVisible.get()===1||((_focused$get4=focused.get())===null||_focused$get4===void 0?void 0:_focused$get4.id)===id?1:0.8;return{zIndex:withDelay(zIndexOverride.get()?0:100,withTiming(zIndex,ZINDEX_TIMING)),opacity:withTiming(opacity,OPACITY_TIMING,isScrollVisible.get()?'animate-always':'animate-never',function VoicePanelCardTsx18Factory([_worklet_5099113999013_init_data,sharedVisible,sharedTransitionState,TransitionStates,scheduleOnRN,cleanUp]){const VoicePanelCardTsx18=function(finished){if(finished&&sharedVisible.get()===0&&sharedTransitionState.get()===TransitionStates.YEETED){scheduleOnRN(cleanUp);}};VoicePanelCardTsx18.__closure=[sharedVisible,sharedTransitionState,TransitionStates,scheduleOnRN,cleanUp];VoicePanelCardTsx18.__workletHash=5099113999013;VoicePanelCardTsx18.__initData=_worklet_5099113999013_init_data;return VoicePanelCardTsx18;}([_worklet_5099113999013_init_data,sharedVisible,sharedTransitionState,TransitionStates,scheduleOnRN,cleanUp])),width:width,height:height,transform:[{translateX:gestureActive||holdPosition?x:withSpring(x,layoutPhysics,'respect-motion-settings')},{translateY:gestureActive||holdPosition?y:withSpring(y,layoutPhysics,'respect-motion-settings')},{scale:withSpring(scaleTarget,CARD_SCALE_PHYSICS)}],borderRadius:withSpring(borderRadius,SCALE_PHYSICS)};})" };
+let closure_57 = { code: "(function VoicePanelCardTsx18(finished){let[sharedVisible,sharedTransitionState,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]=this.__closure;if(finished&&sharedVisible.get()===0&&sharedTransitionState.get()===workletTransitionStatesYeeted){scheduleOnRN(cleanUp);}})" };
+let closure_58 = { code: "(function VoicePanelCardTsx19(){let[coords,focused,id,isPIP,workletPipStateScale,workletPipStateWidth,workletPipStateHeight,getScaledPIPContainerHeight,workletPipStateContainerHeight,workletPipStateShowSecondaryPIP,getClampedPIPPosition,wrapperDimensions,windowDimensions,safeArea,pipAvoidanceSpecs,derivedScrollValue,xOffset,calculateContentCenterOffset,contentDimensions,sharedTransitionState,workletTransitionStatesYeeted,zIndexOverride,computeCardBorderRadius,mode,isSelf,defaultBorderRadius,sharedVisible,isRTCConnected,CONNECTING_OPACITY,wrapperOffset,withDelay,withTiming,ZINDEX_TIMING,OPACITY_TIMING,isScrollVisible,_worklet_13179666060711_init_data,scheduleOnRN,cleanUp,holdPosition,withSpring,layoutPhysics,CARD_SCALE_PHYSICS,SCALE_PHYSICS]=this.__closure;var _focused$get,_focused$get2,_focused$get3,_focused$get4;let{zIndex:zIndex,width:width,height:height,x:x,y:y}=coords.get();const isFocused=((_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id)===id;if(isPIP){const pipScale=workletPipStateScale.get();width=workletPipStateWidth*pipScale;height=workletPipStateHeight*pipScale;const pipHeight=getScaledPIPContainerHeight({height:workletPipStateHeight,containerHeight:workletPipStateContainerHeight,showSecondaryPIP:workletPipStateShowSecondaryPIP,scale:pipScale});const pipPosition=getClampedPIPPosition({pipX:wrapperDimensions.get().pipX,pipY:wrapperDimensions.get().pipY,width:width,height:pipHeight,windowDimensions:windowDimensions.get(),safeArea:safeArea.get(),bottomAvoidanceRegion:pipAvoidanceSpecs.get().bottom,topAvoidanceRegion:pipAvoidanceSpecs.get().top});x=pipPosition.x;y=derivedScrollValue.get()+pipPosition.y;}else if(focused.get()!=null){if(isFocused){zIndex=1;width=windowDimensions.get().width;height=windowDimensions.get().height;x=0;y=derivedScrollValue.get();}else{zIndex=0;}}else{x+=xOffset.get();y+=calculateContentCenterOffset({contentHeight:contentDimensions.get().height,windowHeight:windowDimensions.get().height,safeArea:safeArea.get()});if(sharedTransitionState.get()===workletTransitionStatesYeeted){y+=height/4;}}if(zIndexOverride.get()){zIndex=9001;}const borderRadius=computeCardBorderRadius({id:id,mode:mode.get(),focused:(_focused$get2=focused.get())===null||_focused$get2===void 0?void 0:_focused$get2.id,isSelf:isSelf,defaultBorderRadius:defaultBorderRadius});const opacity=sharedVisible.get()===0&&((_focused$get3=focused.get())===null||_focused$get3===void 0?void 0:_focused$get3.id)!==id?0:!isFocused&&!isRTCConnected?CONNECTING_OPACITY:1;const gestureActive=wrapperOffset.get().gestureActive;const scaleTarget=sharedVisible.get()===1||((_focused$get4=focused.get())===null||_focused$get4===void 0?void 0:_focused$get4.id)===id?1:0.8;return{zIndex:withDelay(zIndexOverride.get()?0:100,withTiming(zIndex,ZINDEX_TIMING)),opacity:withTiming(opacity,OPACITY_TIMING,isScrollVisible.get()?'animate-always':'animate-never',function VoicePanelCardTsx18Factory([_worklet_13179666060711_init_data,sharedVisible,sharedTransitionState,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]){const VoicePanelCardTsx18=function(finished){if(finished&&sharedVisible.get()===0&&sharedTransitionState.get()===workletTransitionStatesYeeted){scheduleOnRN(cleanUp);}};VoicePanelCardTsx18.__closure=[sharedVisible,sharedTransitionState,workletTransitionStatesYeeted,scheduleOnRN,cleanUp];VoicePanelCardTsx18.__workletHash=13179666060711;VoicePanelCardTsx18.__initData=_worklet_13179666060711_init_data;return VoicePanelCardTsx18;}([_worklet_13179666060711_init_data,sharedVisible,sharedTransitionState,workletTransitionStatesYeeted,scheduleOnRN,cleanUp])),width:width,height:height,transform:[{translateX:gestureActive||holdPosition?x:withSpring(x,layoutPhysics,'respect-motion-settings')},{translateY:gestureActive||holdPosition?y:withSpring(y,layoutPhysics,'respect-motion-settings')},{scale:withSpring(scaleTarget,CARD_SCALE_PHYSICS)}],borderRadius:withSpring(borderRadius,SCALE_PHYSICS)};})" };
 let closure_59 = { code: "(function VoicePanelCardTsx20(finished){let[scheduleOnRN,reportPIPArrival]=this.__closure;if(finished===true){scheduleOnRN(reportPIPArrival);}})" };
 let closure_60 = { code: "(function VoicePanelCardTsx21(values){let[isPIP,pipCardSize,holdPosition,thawing,withSpring,layoutPhysics,wrapperOffset]=this.__closure;const initialValues={originX:values.currentOriginX,originY:values.currentOriginY,width:values.currentWidth,height:values.currentHeight};if(isPIP){pipCardSize.set({width:values.targetWidth,height:values.targetHeight});}const motion=holdPosition||thawing.get()?'animate-never':'respect-motion-settings';return{animations:{originX:withSpring(values.targetOriginX,layoutPhysics,motion),originY:withSpring(values.targetOriginY,layoutPhysics,motion),width:withSpring(values.targetWidth,layoutPhysics,motion),height:withSpring(values.targetHeight,layoutPhysics,motion)},initialValues:initialValues,callback:function(){const _wrapperOffset=wrapperOffset.get();if(!_wrapperOffset.gestureActive&&_wrapperOffset.y!==0){wrapperOffset.set({gestureActive:false,x:0,y:0});}}};})" };
 let closure_62 = { code: "(function VoicePanelCardTsx22(){let[EDGE_GUTTER,coords,scrollPosition,windowDimensions]=this.__closure;const yPos=EDGE_GUTTER+coords.get().y;return yPos>scrollPosition.get()-coords.get().height&&yPos<scrollPosition.get()+windowDimensions.get().height;})" };
@@ -1786,16 +1796,16 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
   let tmp = sharedValue2;
   let tmp2 = dependencyMap;
   cleanUp = cleanUp.cleanUp;
-  const context = react.useContext(sharedValue2(11690));
+  const context = react.useContext(sharedValue2(12110));
   ({ channelId, guildId, isCall, isDockEnabled, mountedCards } = context);
   const thawing = context.pipHandoff.cardThaw.thawing;
   const tmp4 = id2;
   ({ layoutManager, scrollPosition, windowDimensions } = context);
-  const obj2 = id2(1659);
+  const obj2 = id2(1662);
   const sharedValue = obj2.useSharedValue(0);
-  const tmp6 = sharedValue2(20148)(id, channelId, guildId);
+  const tmp6 = sharedValue2(20475)(id, channelId, guildId);
   let tmp7 = tmp6;
-  const obj3 = id2(20148);
+  const obj3 = id2(20475);
   if (!obj3.isStableParticipantWithUser(tmp6)) {
     tmp7 = closure_52;
   }
@@ -1804,7 +1814,7 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
   const items = [RTCConnectionStore];
   const tmp4Result = tmp4(504);
   const stateFromStores = tmp4Result.useStateFromStores(items, () => connected.isConnected());
-  const tmp4Result8 = tmp4(20148);
+  const tmp4Result8 = tmp4(20475);
   const tmp9 = tmp4Result8.isStableUserParticipant(tmp6) && tmp6.ringing;
   let str = "";
   if (null != tmp6) {
@@ -1814,28 +1824,28 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
     }
   }
   let type1;
-  const tmpResult = tmp(14286);
+  const tmpResult = tmp(14669);
   if (tmp6 != null) {
     type1 = tmp6.type;
   }
   if (type1 === ParticipantTypes.STREAM) {
-    DEFAULT = tmp4(5472).MediaEngineContextTypes.STREAM;
+    DEFAULT = tmp4(5621).MediaEngineContextTypes.STREAM;
   } else {
-    DEFAULT = tmp4(5472).MediaEngineContextTypes.DEFAULT;
+    DEFAULT = tmp4(5621).MediaEngineContextTypes.DEFAULT;
   }
   const tmpResultResult = tmpResult(DEFAULT, str);
-  const tmp14 = tmp(20175)(str);
-  const useSharedValue = tmp4(1659).useSharedValue;
-  tmp4(1659);
-  if (transitionState === tmp4(5304).TransitionStates.MOUNTED) {
+  const tmp14 = tmp(20503)(str);
+  const useSharedValue = tmp4(1662).useSharedValue;
+  tmp4(1662);
+  if (transitionState === tmp4(5429).TransitionStates.MOUNTED) {
     num = 1;
   } else {
     num = 0;
   }
   const sharedValue1 = useSharedValue(num);
   let tmp18 = null != id2;
-  const useSharedValue2 = tmp4(1659).useSharedValue;
-  tmp4(1659);
+  const useSharedValue2 = tmp4(1662).useSharedValue;
+  tmp4(1662);
   if (tmp18) {
     let isSpeakingResult = SpeakingStore.isSpeaking(id2) || SoundboardStore.isUserPlayingSounds(id2);
     tmp18 = isSpeakingResult;
@@ -1869,7 +1879,7 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
       const result1 = SoundboardStore.removeReactChangeListener(handleChange);
     };
   }, items1);
-  const tmp4Result11 = tmp4(11693);
+  const tmp4Result11 = tmp4(12113);
   const cardLayoutCoordsSubscription = tmp4Result11.useCardLayoutCoordsSubscription(id, layoutManager);
   const items2 = [closure_62, EDGE_GUTTER, cardLayoutCoordsSubscription, scrollPosition, windowDimensions];
   let c0;
@@ -1877,7 +1887,7 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
   let c2;
   let c3;
   [tmp25, tmp26, tmp27, tmp28, tmp29] = items2;
-  const tmp4Result12 = tmp4(1659);
+  const tmp4Result12 = tmp4(1662);
   class VoicePanelCardTsx22 {
     constructor() {
       const sum = c0 + _undefined.get().y;
@@ -1935,14 +1945,14 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
   if (item.type === closure_17.CTA) {
     const id3 = item.id;
     if (closure_13.NO_VIDEO_PARTICIPANTS === id3) {
-      tmp40 = closure_24(tmp(20177), {});
-      tmp41 = closure_24;
+      tmp40 = isSelf(tmp(20505), {});
+      tmp41 = isSelf;
     } else if (closure_13.CALLER_DISCONNECTED === id3) {
-      tmp40 = closure_24(tmp(20178), {});
-      tmp41 = closure_24;
+      tmp40 = isSelf(tmp(20506), {});
+      tmp41 = isSelf;
     } else if (closure_13.NO_STAGE_SPEAKERS === id3) {
-      tmp40 = closure_24(tmp(20179), {});
-      tmp41 = closure_24;
+      tmp40 = isSelf(tmp(20507), {});
+      tmp41 = isSelf;
     }
     const obj4 = { cleanUp, coords: cardLayoutCoordsSubscription, id, isRTCConnected: stateFromStores, isScrollVisible: derivedValue, layoutPhysics: memo, transitionState, sharedVisible: sharedValue1, longPressProgress: sharedValue, children: items7 };
     items7 = [tmp40, , ];
@@ -1952,15 +1962,15 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
     if (tmp41Result) {
       const obj5 = { isRinging: tmp9, participant: tmp6, label: userNick, layout: callback };
       userNick = undefined;
-      const tmpResult3 = tmp(20191);
-      const tmp4Result13 = tmp4(20148);
+      const tmpResult3 = tmp(20519);
+      const tmp4Result13 = tmp4(20475);
       if (tmp4Result13.isStableParticipantWithUser(tmp6)) {
         userNick = tmp6.userNick;
       }
       tmp41Result = tmp41(tmpResult3, obj5);
     }
     items7[1] = tmp41Result;
-    const tmp4Result14 = tmp4(20148);
+    const tmp4Result14 = tmp4(20475);
     let result = tmp4Result14.isStableParticipantWithUser(tmp6);
     if (result) {
       const obj6 = { speakingOrPlayingSoundboard: sharedValue2, id, userId: tmp6.user.id, isSelf, layout: callback };
@@ -1983,19 +1993,19 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
               let tmp46Result;
               if (null == tmp14) {
                 const obj7 = { avError: tmpResultResult, userId: user.id, style: StyleSheet.absoluteFill };
-                tmp46Result = closure_24(tmp(20180), obj7);
-                tmp46 = closure_24;
+                tmp46Result = isSelf(tmp(20508), obj7);
+                tmp46 = isSelf;
               }
               tmp43 = tmp46;
               tmp43Result = tmp46Result;
             }
-            tmp46 = closure_24;
+            tmp46 = isSelf;
             const obj9 = { id: tmp42, userId: user.id, streamId, isScrollVisible: derivedValue, videoSpinnerContext: isSelf ? VideoSpinnerContext.SELF_VIDEO : VideoSpinnerContext.REMOTE_VIDEO, sharedCoords: cardLayoutCoordsSubscription, isCamera: true, focusOnReady: isCall, layout: callback };
-            const tmpResult4 = tmp(20168);
+            const tmpResult4 = tmp(20495);
             if (streamId == null) {
               streamId = null;
             }
-            VideoSpinnerContext = tmp4(14295).VideoSpinnerContext;
+            VideoSpinnerContext = tmp4(14678).VideoSpinnerContext;
             if (isCall) {
               isCall = !isSelf;
             }
@@ -2005,7 +2015,7 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
           tmp40 = tmp43Result;
         }
       }
-      tmp43 = closure_24;
+      tmp43 = isSelf;
       let flag = false;
       const obj10 = { isRinging: tmp9, avatarURI: user.getAvatarURL(guildId, 80, false), avatarDecoration: userAvatarDecoration, layout: callback, layoutPhysics: memo, userId: user.id, guildId, channelId };
       userAvatarDecoration = tmp6.userAvatarDecoration;
@@ -2013,17 +2023,16 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
     } else if (ParticipantTypes.STREAM === type2) {
       const obj11 = { userId: tmp6.user.id, id: null, streamGuildId: null, streamId: null, userNick: null, isSelf, sharedCoords: cardLayoutCoordsSubscription, isScrollVisible: derivedValue, layout: callback, longPressProgress: sharedValue };
       ({ id: obj8.id, streamGuildId: obj8.streamGuildId, streamId: obj8.streamId, userNick: obj8.userNick } = tmp6);
-      tmp40 = closure_24(closure_37, obj11);
-      tmp41 = closure_24;
+      tmp40 = isSelf(closure_37, obj11);
+      tmp41 = isSelf;
     } else if (ParticipantTypes.ACTIVITY === type2) {
       const obj12 = { sharedVisible: sharedValue1, applicationId: tmp6.applicationId, layout: callback };
-      tmp40 = closure_24(tmp(20181), obj12, tmp6.id);
-      tmp41 = closure_24;
+      tmp40 = isSelf(tmp(20509), obj12, tmp6.id);
+      tmp41 = isSelf;
     }
   }
-  const obj13 = { isRinging: tmp9, avatarURI: "Array", avatarDecoration: "backgroundColor", layout: callback, layoutPhysics: memo, channelId };
-  tmp40 = closure_24(closure_42, obj13);
-  tmp41 = closure_24;
+  tmp40 = isSelf(closure_42, { isRinging: tmp9, avatarURI: "Array", avatarDecoration: "backgroundColor", layout: callback, layoutPhysics: memo, channelId });
+  tmp41 = isSelf;
 });
 size = size_mod;
 let result = size.fileFinishedImporting("modules/voice_panel/native/card/VoicePanelCard.tsx");

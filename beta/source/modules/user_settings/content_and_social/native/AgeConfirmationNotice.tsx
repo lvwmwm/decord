@@ -1,19 +1,19 @@
-// Module ID: 16895
-// Function ID: 16896
+// Module ID: 17326
+// Function ID: 17327
 // Name: AgeConfirmationNotice
-// Dependencies: [19, 17, 8010, 21, 8344, 16750, 5950, 2195, 8040, 5898, 575, 8103, 1113, 5762, 2]
+// Dependencies: [19, 17, 8182, 21, 8511, 17180, 6111, 2198, 8205, 6060, 575, 8268, 1114, 5923, 2]
 // Exports: default
 
-// Module 16895 (AgeConfirmationNotice)
+// Module 17326 (AgeConfirmationNotice)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import LinkingDefault from "Linking" /* 5950 */;
-import SafetySettingsUtils from "SafetySettingsUtils" /* 16750 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import LinkingDefault from "Linking" /* 6111 */;
+import SafetySettingsUtils from "SafetySettingsUtils" /* 17180 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 8010 */;
+import Constants from "Constants" /* 8182 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -32,7 +32,7 @@ export default function AgeConfirmationNotice() {
   let obj6;
   let onPress;
   let sensitiveContentFilterHelpArticle;
-  let obj = sensitiveContentFilterHelpArticle(8344);
+  let obj = sensitiveContentFilterHelpArticle(8511);
   sensitiveContentFilterHelpArticle = obj.useSensitiveContentFilterHelpArticle();
   const effect = react.useEffect(() => {
     const obj = sensitiveContentFilterHelpArticle(dependencyMap[5]);
@@ -55,15 +55,15 @@ export default function AgeConfirmationNotice() {
     const obj3 = sensitiveContentFilterHelpArticle(dependencyMap[5]);
     const result1 = obj3.trackSafetySettingsNoticeAnalytics(constants2.AGE_CONFIRMATION_NOTICE, constants.CONFIRM_AGE);
   }, []);
-  ({ type: "info", message: intl.format(sensitiveContentFilterHelpArticle(1113).t.mFgsfg, obj5), role: "status", action: obj6 });
-  const InlineNotice = sensitiveContentFilterHelpArticle(8103).InlineNotice;
-  intl = sensitiveContentFilterHelpArticle(1113).intl;
+  ({ type: "info", message: intl.format(sensitiveContentFilterHelpArticle(1114).t.mFgsfg, obj5), role: "status", action: obj6 });
+  const InlineNotice = sensitiveContentFilterHelpArticle(8268).InlineNotice;
+  intl = sensitiveContentFilterHelpArticle(1114).intl;
   obj5 = {
     hook(children) {
       return jsx(Text_Text.Text, { role: "link", variant: "body-sm/medium", color: "text-link", onPress, children });
     }
   };
-  obj6 = { text: intl2.string(sensitiveContentFilterHelpArticle(1113).t.FDSSia), onPress: callback };
-  intl2 = sensitiveContentFilterHelpArticle(1113).intl;
+  obj6 = { text: intl2.string(sensitiveContentFilterHelpArticle(1114).t.FDSSia), onPress: callback };
+  intl2 = sensitiveContentFilterHelpArticle(1114).intl;
   return <View style={obj3}>{null}</View>;
 };

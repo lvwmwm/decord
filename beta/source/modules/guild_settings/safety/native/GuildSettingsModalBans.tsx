@@ -1,25 +1,25 @@
-// Module ID: 20820
-// Function ID: 20821
+// Module ID: 21156
+// Function ID: 21157
 // Name: GuildSettingsModalBans
-// Dependencies: [32, 19, 17, 5115, 5176, 1389, 9252, 1071, 21, 5244, 575, 504, 5068, 5753, 5800, 6632, 6635, 9251, 6857, 1188, 6870, 1113, 7701, 5952, 7706, 7409, 20821, 7421, 11569, 7426, 7410, 2]
+// Dependencies: [32, 19, 17, 5260, 5328, 1392, 9443, 1071, 21, 5396, 575, 504, 5224, 5914, 5961, 6795, 6798, 9442, 7020, 1189, 7033, 1114, 7866, 6113, 7871, 7572, 21157, 7584, 11989, 7589, 7573, 2]
 // Exports: default
 
-// Module 20820 (GuildSettingsModalBans)
+// Module 21156 (GuildSettingsModalBans)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1113 */;
-import fuzzysearchDefault from "fuzzysearch" /* 6632 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
-import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7706 */;
+import intl4 from "intl" /* 1114 */;
+import fuzzysearchDefault from "fuzzysearch" /* 6795 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6798 */;
+import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7871 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import UserStore from "UserStore" /* 1392 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9443 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let bans, bansVersion, props;
@@ -285,7 +285,7 @@ export default function ConnectedGuildSettingsModalBans(guildId) {
     let str = "";
     if ("" === searchQuery) {
       if (0 === users.length) {
-        let obj4 = { Illustration: tmp(tmp2[26]).BansEmpty, title: intl2.string(tmp(tmp2[21]).t.ZEiY1D), body: intl3.string(tmp(tmp2[21]).t.zfCsAw) };
+        let obj4 = { Illustration: tmp(tmp2[26]).BansEmptyIllustration, title: intl2.string(tmp(tmp2[21]).t.ZEiY1D), body: intl3.string(tmp(tmp2[21]).t.zfCsAw) };
         const EmptyState2 = tmp(tmp2[19]).EmptyState;
         intl2 = tmp(tmp2[21]).intl;
         intl3 = tmp(tmp2[21]).intl;

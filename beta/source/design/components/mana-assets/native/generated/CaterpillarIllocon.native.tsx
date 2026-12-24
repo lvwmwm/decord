@@ -1,48 +1,51 @@
-// Module ID: 19387
-// Function ID: 19388
+// Module ID: 19708
+// Function ID: 19709
 // Name: CaterpillarIllocon
-// Dependencies: [19, 21, 19388, 19389, 19390, 6957, 5958, 2]
-// Exports: CaterpillarIllocon
+// Dependencies: [19, 21, 19709, 19710, 19711, 7120, 6119, 2]
 
-// Module 19387 (CaterpillarIllocon)
+// Module 19708 (CaterpillarIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import react_native from "react-native" /* 6957 */;
-import _modDef19388 from "module_19388" /* 19388 */;
-import _modDef19389 from "module_19389" /* 19389 */;
-import _modDef19390 from "module_19390" /* 19390 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import react_native from "react-native" /* 7120 */;
+import _modDef19709 from "module_19709" /* 19709 */;
+import _modDef19710 from "module_19710" /* 19710 */;
+import _modDef19711 from "module_19711" /* 19711 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class CaterpillarIllocon {
+  constructor(size) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let resizeMode;
+    let num = size.size;
+    ({ accessible, accessibilityLabel, resizeMode } = size);
+    if (num === undefined) {
+      num = 64;
+    }
+    const items = [num];
+    const memo = react.useMemo(() => {
+      size = { width: num, height: num, intrinsicWidth: 64, intrinsicHeight: 64 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
+    FastImageDefault;
+    obj2 = num(7120);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19388 };
+let obj2 = { uri: _modDef19709 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19389 };
-({ uri: _modDef19389 });
-obj[3] = { uri: _modDef19390 };
-({ uri: _modDef19390 });
+obj[2] = { uri: _modDef19710 };
+({ uri: _modDef19710 });
+obj[3] = { uri: _modDef19711 };
+CaterpillarIllocon.asset = { kind: "illocon", width: 64, height: 64 };
+({ uri: _modDef19711 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/CaterpillarIllocon.native.tsx");
 
-export function CaterpillarIllocon(size) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let resizeMode;
-  let num = size.size;
-  ({ accessible, accessibilityLabel, resizeMode } = size);
-  if (num === undefined) {
-    num = 64;
-  }
-  const items = [num];
-  const memo = react.useMemo(() => {
-    size = { width: num, height: num, intrinsicWidth: 64, intrinsicHeight: 64 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
-  FastImageDefault;
-  obj2 = num(6957);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
-}
+export { CaterpillarIllocon };

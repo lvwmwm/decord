@@ -1,9 +1,9 @@
-// Module ID: 2135
-// Function ID: 2136
+// Module ID: 2138
+// Function ID: 2139
 // Name: GatewaySocketOpcode
 // Dependencies: [2]
 
-// Module 2135 (GatewaySocketOpcode)
+// Module 2138 (GatewaySocketOpcode)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/gateway/GatewaySocketOpcode.tsx");

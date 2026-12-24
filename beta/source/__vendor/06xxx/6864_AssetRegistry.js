@@ -1,10 +1,10 @@
 // Module ID: 6864
 // Function ID: 6865
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 6864 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "c1eae5d24a46f9d36a9168ec38445f00", name: "DragIcon", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/auth/native/images", width: 615, height: 545, scales: [1], hash: "d54710903433aefed46a1fbeef429df2", name: "login-bg-square", type: "webp" });

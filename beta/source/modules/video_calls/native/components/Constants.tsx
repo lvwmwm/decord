@@ -1,9 +1,9 @@
-// Module ID: 9932
-// Function ID: 9933
+// Module ID: 10123
+// Function ID: 10124
 // Name: Constants
 // Dependencies: [2]
 
-// Module 9932 (Constants)
+// Module 10123 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/video_calls/native/components/Constants.tsx");

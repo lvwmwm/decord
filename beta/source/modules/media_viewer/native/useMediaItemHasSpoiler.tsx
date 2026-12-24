@@ -1,13 +1,13 @@
-// Module ID: 8920
-// Function ID: 8921
+// Module ID: 9106
+// Function ID: 9107
 // Name: useMediaItemHasSpoiler
-// Dependencies: [19, 5093, 8916, 8921, 563, 8927, 2]
+// Dependencies: [19, 5248, 9102, 9107, 563, 9113, 2]
 // Exports: useMediaItemHasSpoiler
 
-// Module 8920 (useMediaItemHasSpoiler)
-import MediaSourceUtil from "MediaSourceUtil" /* 8921 */;
+// Module 9106 (useMediaItemHasSpoiler)
+import MediaSourceUtil from "MediaSourceUtil" /* 9107 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -22,7 +22,7 @@ export function useMediaItemHasSpoiler(index) {
   const tmp = _require;
   const tmp2 = state;
   const MediaViewerSourcesStore = require("useMediaViewerSources").MediaViewerSourcesStore;
-  state = MediaViewerSourcesStore.useState((arg0) => arg0.sources[index]);
+  state = MediaViewerSourcesStore.useState((arg0) => arg0.sources[index - arg0.firstIndex]);
   const MediaViewerSourcesStore2 = require("useMediaViewerSources").MediaViewerSourcesStore;
   const state1 = MediaViewerSourcesStore2.useState((userRevealedIndexes) => {
     userRevealedIndexes = userRevealedIndexes.userRevealedIndexes;

@@ -1,9 +1,9 @@
-// Module ID: 6839
-// Function ID: 6840
+// Module ID: 7002
+// Function ID: 7003
 // Name: AgeRestrictionSource
 // Dependencies: [2]
 
-// Module 6839 (AgeRestrictionSource)
+// Module 7002 (AgeRestrictionSource)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/AgeRestrictionSource.tsx");

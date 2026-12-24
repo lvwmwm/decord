@@ -1,13 +1,13 @@
-// Module ID: 20367
-// Function ID: 20368
+// Module ID: 20695
+// Function ID: 20696
 // Name: ConjureProjectReconnectManager
-// Dependencies: [5423, 7620, 5627, 7814, 2]
+// Dependencies: [5550, 7783, 5788, 7982, 2]
 
-// Module 20367 (ConjureProjectReconnectManager)
-import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5627 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+// Module 20695 (ConjureProjectReconnectManager)
+import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5788 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7982 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 import size from "module_2" /* 2 */;
 
 function handlePostConnectionOpen() {

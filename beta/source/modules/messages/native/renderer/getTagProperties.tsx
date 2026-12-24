@@ -1,15 +1,15 @@
-// Module ID: 8558
-// Function ID: 8559
+// Module ID: 8728
+// Function ID: 8729
 // Name: getTagProperties
-// Dependencies: [17, 5249, 8559, 1113, 8561, 8563, 2]
+// Dependencies: [17, 5401, 8729, 1114, 8731, 8733, 2]
 // Exports: default
 
-// Module 8558 (getTagProperties)
+// Module 8728 (getTagProperties)
 import react_native from "react-native" /* 17 */;
-import intl7 from "intl" /* 1113 */;
-import MessageConstants from "MessageConstants" /* 5249 */;
-import PublicGuildsUtils from "PublicGuildsUtils" /* 8559 */;
-import isCrosspostDefault from "isCrosspost" /* 8561 */;
+import intl7 from "intl" /* 1114 */;
+import MessageConstants from "MessageConstants" /* 5401 */;
+import PublicGuildsUtils from "PublicGuildsUtils" /* 8729 */;
+import isCrosspostDefault from "isCrosspost" /* 8731 */;
 import size from "module_2" /* 2 */;
 
 const Image = react_native.Image;
@@ -37,19 +37,19 @@ export default function getTagProperties(arg0) {
     if (!isSystemDM) {
       const tmp4 = importDefault;
       if (isCrosspostDefault(message)) {
-        const intl2 = tmp2(1113).intl;
-        stringResult = intl2.string(tmp2(1113).t.PuJGuM);
+        const intl2 = tmp2(1114).intl;
+        stringResult = intl2.string(tmp2(1114).t.PuJGuM);
         SYSTEM_DM_TAG_SYSTEM_TYPE = MessageTagTypes.BOT_TAG_SERVER_TYPE;
         flag = isVerifiedBotResult;
       } else {
         flag = isVerifiedBotResult;
         stringResult = null;
         if (message.author.bot) {
-          const intl = tmp2(1113).intl;
+          const intl = tmp2(1114).intl;
           let uri;
           const stringResult1 = intl.string(intl7.t["9RNkeF"]);
           if (isVerifiedBotResult) {
-            uri = Image.resolveAssetSource(tmp4(8563)).uri;
+            uri = Image.resolveAssetSource(tmp4(8733)).uri;
           }
           flag = isVerifiedBotResult;
           stringResult = stringResult1;
@@ -64,9 +64,9 @@ export default function getTagProperties(arg0) {
         let stringResult2;
         if (!isSystemDM) {
           const tmp14 = isCrosspostDefault(message);
-          const intl4 = tmp2(1113).intl;
+          const intl4 = tmp2(1114).intl;
           const string = intl4.string;
-          const t = tmp2(1113).t;
+          const t = tmp2(1114).t;
           if (tmp14) {
             stringResult2 = string(t["39trQT"]);
           } else if (flag) {
@@ -77,8 +77,8 @@ export default function getTagProperties(arg0) {
         }
         tmp12 = stringResult2;
       }
-      const intl5 = tmp2(1113).intl;
-      stringResult2 = intl5.string(tmp2(1113).t["7s687k"]);
+      const intl5 = tmp2(1114).intl;
+      stringResult2 = intl5.string(tmp2(1114).t["7s687k"]);
     }
     let ownerId;
     if (channel != null) {
@@ -94,15 +94,15 @@ export default function getTagProperties(arg0) {
     }
     let stringResult3 = null;
     if (tmp17) {
-      const intl6 = tmp2(1113).intl;
-      stringResult3 = intl6.string(tmp2(1113).t.fyE8sH);
+      const intl6 = tmp2(1114).intl;
+      stringResult3 = intl6.string(tmp2(1114).t.fyE8sH);
     }
-    const obj2 = { tagText: stringResult, tagAccessibilityLabel: tmp12, tagVerified: flag, tagTextColor: "Boolean", tagBackgroundColor: "code", tagType: SYSTEM_DM_TAG_SYSTEM_TYPE, tagIconUrl: tmp5, opTagText: stringResult3, opTagTextColor: "defineProperty", opTagBackgroundColor: "style" };
+    const obj2 = { tagText: stringResult, tagAccessibilityLabel: tmp12, tagVerified: flag, tagTextColor: "Boolean", tagBackgroundColor: "LengthDelimited", tagType: SYSTEM_DM_TAG_SYSTEM_TYPE, tagIconUrl: tmp5, opTagText: stringResult3, opTagTextColor: null, opTagBackgroundColor: null };
     ({ opTagTextColor: obj3.opTagTextColor, opTagBackgroundColor: obj3.opTagBackgroundColor } = colors);
     return obj2;
   }
-  const intl3 = tmp2(1113).intl;
-  stringResult = intl3.string(tmp2(1113).t.lKQ7Wt);
+  const intl3 = tmp2(1114).intl;
+  stringResult = intl3.string(tmp2(1114).t.lKQ7Wt);
   SYSTEM_DM_TAG_SYSTEM_TYPE = MessageTagTypes.SYSTEM_DM_TAG_SYSTEM_TYPE;
   flag = true;
 };

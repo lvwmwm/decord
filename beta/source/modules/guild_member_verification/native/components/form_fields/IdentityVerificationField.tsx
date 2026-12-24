@@ -1,19 +1,19 @@
-// Module ID: 6879
-// Function ID: 6880
+// Module ID: 7042
+// Function ID: 7043
 // Name: IdentityVerificationField
-// Dependencies: [19, 17, 21, 5244, 575, 5762, 1113, 6880, 5776, 5279, 6882, 5809, 7413, 2125, 7416, 7451, 7341, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 5923, 1114, 7043, 5937, 5768, 7045, 5971, 7576, 2128, 7579, 7614, 7504, 2]
 // Exports: default
 
-// Module 6879 (IdentityVerificationField)
+// Module 7042 (IdentityVerificationField)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1113 */;
-import MemberVerificationTypes from "MemberVerificationTypes" /* 5279 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 6880 */;
+import intl4 from "intl" /* 1114 */;
+import MemberVerificationTypes from "MemberVerificationTypes" /* 5768 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 7043 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -22,8 +22,8 @@ let closure_4;
 let hasOwnProperty;
 let obj2;
 let tmp;
-const MobilePhoneIcon = tmp(7341);
-const EnvelopeIcon = tmp(7451);
+const MobilePhoneIcon = tmp(7504);
+const EnvelopeIcon = tmp(7614);
 function BaseIdentityVerificationField(icon) {
   let Button;
   let intl;
@@ -49,13 +49,13 @@ function BaseIdentityVerificationField(icon) {
   items[1] = React3(Text_Text.Text, obj3);
   if (passesVerification) {
     const obj4 = { style: tmp.verifiedContainer, accessible: true, accessibilityLabel: intl2.string(intl4.t.g62IJl), children: React3(CheckmarkLargeIcon.CheckmarkLargeIcon, { color: "status-positive" }) };
-    intl2 = tmp7(1113).intl;
+    intl2 = tmp7(1114).intl;
     obj5 = obj4;
   } else {
     obj5 = { style: tmp.ctaButton, children: React3(Button, obj6) };
     obj6 = { variant: "primary", size: "sm", grow: true, text: intl.string(intl4.t["13ofGu"]), onPress };
-    Button = tmp7(5776).Button;
-    intl = tmp7(1113).intl;
+    Button = tmp7(5937).Button;
+    intl = tmp7(1114).intl;
   }
   items[2] = React3(View, obj5);
   return tmp2(View, obj);

@@ -1,15 +1,15 @@
-// Module ID: 10831
-// Function ID: 10832
+// Module ID: 11024
+// Function ID: 11025
 // Name: openConjureDestination
-// Dependencies: [502, 8791, 5813, 10832, 5671, 10836, 2125, 2]
-// Exports: canOpenConjureOverlay, canPinConjureAppToRail, openConjureDestination, openConjurePatchNotesEditor, openOwnProfileWidgets
+// Dependencies: [502, 8977, 5975, 11025, 5832, 11036, 2128, 11056, 2]
+// Exports: canOpenConjureOverlay, canPinConjureAppToRail, openConjureAppSettings, openConjureDestination, openConjurePatchNotesEditor, openOwnProfileWidgets
 
-// Module 10831 (openConjureDestination)
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import Constants from "Constants" /* 8791 */;
-import openConjureDestinationShared from "openConjureDestinationShared" /* 10832 */;
+// Module 11024 (openConjureDestination)
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
+import Constants from "Constants" /* 8977 */;
+import openConjureDestinationShared from "openConjureDestinationShared" /* 11025 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -40,5 +40,10 @@ export function openConjureDestination(destination, transitionToGuildFirst) {
 }
 export function openConjurePatchNotesEditor(editorProps) {
   const obj = ActionSheetActionCreatorsDefault;
-  obj.openLazy(asyncRequire(10836, dependencyMap.paths), "ConjurePublishNotesSheet", editorProps);
+  obj.openLazy(asyncRequire(11036, dependencyMap.paths), "ConjurePublishNotesSheet", editorProps);
+}
+export function openConjureAppSettings(projectId, guildId) {
+  const obj = ActionSheetActionCreatorsDefault;
+  const obj2 = { projectId, guildId, initialTab: "app", isPreview: true };
+  obj.openLazy(asyncRequire(11056, dependencyMap.paths), "ConjureSettingsSheet", obj2);
 }

@@ -1,20 +1,20 @@
-// Module ID: 17280
-// Function ID: 17281
+// Module ID: 17703
+// Function ID: 17704
 // Name: VideoQuestModal
-// Dependencies: [32, 19, 17, 17242, 1071, 21, 5244, 575, 17281, 14622, 9741, 17243, 8923, 1659, 5773, 1634, 17282, 7625, 17285, 17312, 9732, 9735, 14615, 6109, 12164, 2]
+// Dependencies: [32, 19, 17, 17665, 1071, 21, 5396, 575, 17704, 15011, 9932, 17666, 9109, 1662, 5934, 1637, 17705, 7788, 17708, 17735, 9923, 9926, 15004, 6272, 12621, 2]
 
-// Module 17280 (VideoQuestModal)
+// Module 17703 (VideoQuestModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import QuestUtils from "QuestUtils" /* 9732 */;
-import AnalyticsActions from "AnalyticsActions" /* 9741 */;
-import applyOrientationLock2 from "applyOrientationLock" /* 14622 */;
-import QuestDockConstants from "QuestDockConstants" /* 17242 */;
+import QuestUtils from "QuestUtils" /* 9923 */;
+import AnalyticsActions from "AnalyticsActions" /* 9932 */;
+import applyOrientationLock2 from "applyOrientationLock" /* 15011 */;
+import QuestDockConstants from "QuestDockConstants" /* 17665 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -43,7 +43,7 @@ obj5 = { borderRadius: nativeDefault.radii.lg, flex: 1, overflow: "hidden", poin
 const merged1 = Object.assign(StyleSheet.absoluteFillObject);
 let closure_12 = createStyles(obj2);
 let closure_13 = { code: "(function VideoQuestModalTsx1(){let[withSpring,clamp,postWatchAnimationState,BACKGROUND_ENTRANCE_ANIMATION_SPRING_CONFIG,interpolate,CLOUDS_BACKGROUND_INVISIBLE_OFFSET_Y]=this.__closure;return{opacity:withSpring(clamp(postWatchAnimationState.get(),0,1),BACKGROUND_ENTRANCE_ANIMATION_SPRING_CONFIG),transform:[{translateY:withSpring(interpolate(postWatchAnimationState.get(),[0,1],[CLOUDS_BACKGROUND_INVISIBLE_OFFSET_Y,0]),BACKGROUND_ENTRANCE_ANIMATION_SPRING_CONFIG)}]};})" };
-let closure_14 = { code: "(function VideoQuestModalTsx2(){let[withSpring,interpolate,postWatchAnimationState,safeAreaInsets,BACKGROUND_ENTRANCE_ANIMATION_SPRING_CONFIG]=this.__closure;return{transform:[{translateY:withSpring(interpolate(postWatchAnimationState.get(),[0,1],[safeAreaInsets.top,0]),BACKGROUND_ENTRANCE_ANIMATION_SPRING_CONFIG)}],opacity:withSpring(postWatchAnimationState.get(),BACKGROUND_ENTRANCE_ANIMATION_SPRING_CONFIG)};})" };
+let closure_14 = { code: "(function VideoQuestModalTsx2(){let[withSpring,interpolate,postWatchAnimationState,workletSafeAreaInsetsTop,BACKGROUND_ENTRANCE_ANIMATION_SPRING_CONFIG]=this.__closure;return{transform:[{translateY:withSpring(interpolate(postWatchAnimationState.get(),[0,1],[workletSafeAreaInsetsTop,0]),BACKGROUND_ENTRANCE_ANIMATION_SPRING_CONFIG)}],opacity:withSpring(postWatchAnimationState.get(),BACKGROUND_ENTRANCE_ANIMATION_SPRING_CONFIG)};})" };
 let closure_15 = react.memo(function VideoQuestModalContent(sourceQuestContent) {
   let View;
   let closure_4;
@@ -200,13 +200,14 @@ let closure_15 = react.memo(function VideoQuestModalContent(sourceQuestContent) 
   VideoQuestModalTsx1.__initData = tmp27;
   const animatedStyle = useAnimatedStyle(VideoQuestModalTsx1);
   const tmp35 = sourceQuestContent(tmp2[15])();
+  const top = tmp35.top;
   const items6 = [closure_14, , , , , ];
   const useAnimatedStyle2 = tmp(tmp2[13]).useAnimatedStyle;
   tmp(tmp2[13]);
   items6[1] = tmp(tmp2[14]).withSpring;
   items6[2] = tmp(tmp2[13]).interpolate;
   items6[3] = sharedValue;
-  items6[4] = tmp35;
+  items6[4] = top;
   items6[5] = tmp26;
   c0 = undefined;
   c1 = undefined;
@@ -220,14 +221,14 @@ let closure_15 = react.memo(function VideoQuestModalContent(sourceQuestContent) 
       let items1;
       const obj = { transform: items1, opacity: _undefined(_undefined3.get(), c4) };
       const obj2 = { translateY: _undefined(_undefined2(_undefined3.get(), [0, 1], items), c4) };
-      items = [_undefined4.top, 0];
+      items = [c3, 0];
       items1 = [obj2];
       return obj;
     }
   }
   const items7 = [tmp38, tmp39, tmp40, tmp41, tmp42];
   VideoQuestModalTsx2.__closure = items7;
-  VideoQuestModalTsx2.__workletHash = 10709421427500;
+  VideoQuestModalTsx2.__workletHash = 17192204865929;
   VideoQuestModalTsx2.__initData = tmp37;
   const items8 = [sharedValue, first];
   const animatedStyle2 = useAnimatedStyle2(VideoQuestModalTsx2);

@@ -1,8 +1,8 @@
-// Module ID: 6236
-// Function ID: 6237
+// Module ID: 6399
+// Function ID: 6400
 // Dependencies: [2]
 
-// Module 6236
+// Module 6399
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/layer/base/orange.png.js");

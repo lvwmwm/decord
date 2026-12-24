@@ -1,11 +1,11 @@
-// Module ID: 1352
-// Function ID: 1353
+// Module ID: 1354
+// Function ID: 1355
 // Name: react-native
-// Dependencies: [1114, 2]
+// Dependencies: [1115, 2]
 // Exports: getSystemLocale
 
-// Module 1352 (react-native)
-import react_native from "react-native" /* 1114 */;
+// Module 1354 (react-native)
+import react_native from "react-native" /* 1115 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/i18n/getSystemLocale.tsx");

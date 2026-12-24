@@ -1,20 +1,20 @@
-// Module ID: 15769
-// Function ID: 15770
+// Module ID: 16213
+// Function ID: 16214
 // Name: useUserProfileOverscrollStyles
-// Dependencies: [32, 19, 5245, 1500, 504, 1659, 1712, 2]
+// Dependencies: [32, 19, 5397, 1503, 504, 1662, 1715, 2]
 // Exports: default
 
-// Module 15769 (useUserProfileOverscrollStyles)
+// Module 16213 (useUserProfileOverscrollStyles)
 import get_initialized from "get initialized" /* 504 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import _mod1659 from "module_1659" /* 1659 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
+import _mod1662 from "module_1662" /* 1662 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
-const _mod1712 = tmp2(1712);
+const _mod1715 = tmp2(1715);
 let closure_6 = { code: "(function useUserProfileOverscrollStylesTsx1(){let[position]=this.__closure;return position.get()<=0;})" };
 let closure_7 = { code: "(function useUserProfileOverscrollStylesTsx2(){let[isNegativeScrollPosition,position]=this.__closure;const transform=isNegativeScrollPosition.get()?[{translateY:position.get()}]:[];return{transform:transform};})" };
 let closure_8 = { code: "(function useUserProfileOverscrollStylesTsx3(){let[interpolate,position,minScrollPosition,SCALE_FACTOR,translateOnScale,isNegativeScrollPosition]=this.__closure;const scale=interpolate(position.get(),[minScrollPosition,0],[SCALE_FACTOR,1]);const translateY=interpolate(position.get(),[minScrollPosition,0],[translateOnScale,0]);const transform=isNegativeScrollPosition.get()?[{scale:scale},{translateY:translateY}]:[];return{transform:transform};})" };
@@ -70,7 +70,7 @@ export default function useUserProfileOverscrollStyles(arg0) {
     }
     return num;
   }, []);
-  let obj2 = _mod1659;
+  let obj2 = _mod1662;
   if (scrollPosition == null) {
     scrollPosition = obj2.useSharedValue(0);
   }
@@ -83,7 +83,7 @@ export default function useUserProfileOverscrollStyles(arg0) {
   useUserProfileOverscrollStylesTsx1.__closure = items2;
   useUserProfileOverscrollStylesTsx1.__workletHash = 921106787598;
   useUserProfileOverscrollStylesTsx1.__initData = tmp4;
-  const tmp2Result = _mod1659;
+  const tmp2Result = _mod1662;
   const derivedValue = tmp2Result.useDerivedValue(useUserProfileOverscrollStylesTsx1);
   let items3 = [closure_7, derivedValue, scrollPosition];
   [tmp7, tmp8, tmp9] = items3;
@@ -102,12 +102,12 @@ export default function useUserProfileOverscrollStyles(arg0) {
   useUserProfileOverscrollStylesTsx2.__closure = items4;
   useUserProfileOverscrollStylesTsx2.__workletHash = 3658505627420;
   useUserProfileOverscrollStylesTsx2.__initData = tmp7;
-  const tmp2Result6 = _mod1659;
+  const tmp2Result6 = _mod1662;
   const bannerAnimatedStyle = tmp2Result6.useAnimatedStyle(useUserProfileOverscrollStylesTsx2);
   const items5 = [closure_8, , , , , , ];
-  const useAnimatedStyle = _mod1659.useAnimatedStyle;
-  _mod1659;
-  items5[1] = _mod1659.interpolate;
+  const useAnimatedStyle = _mod1662.useAnimatedStyle;
+  _mod1662;
+  items5[1] = _mod1662.interpolate;
   items5[2] = scrollPosition;
   items5[3] = -bannerHeight;
   items5[4] = 1.5;
@@ -156,13 +156,13 @@ export default function useUserProfileOverscrollStyles(arg0) {
   useUserProfileOverscrollStylesTsx4.__closure = items8;
   useUserProfileOverscrollStylesTsx4.__workletHash = 2257948482275;
   useUserProfileOverscrollStylesTsx4.__initData = tmp20;
-  const tmp2Result8 = _mod1659;
+  const tmp2Result8 = _mod1662;
   const contentAnimatedStyle = tmp2Result8.useAnimatedStyle(useUserProfileOverscrollStylesTsx4);
   const items9 = [closure_10, , , , , ];
-  const useAnimatedProps = _mod1659.useAnimatedProps;
-  _mod1659;
-  items9[1] = _mod1659.clamp;
-  items9[2] = _mod1659.interpolate;
+  const useAnimatedProps = _mod1662.useAnimatedProps;
+  _mod1662;
+  items9[1] = _mod1662.clamp;
+  items9[2] = _mod1662.interpolate;
   items9[3] = scrollPosition;
   items9[4] = height;
   items9[5] = stateFromStores;
@@ -193,9 +193,9 @@ export default function useUserProfileOverscrollStyles(arg0) {
   useUserProfileOverscrollStylesTsx6.__workletHash = 4981140014420;
   useUserProfileOverscrollStylesTsx6.__initData = tmp37;
   const items13 = [closure_12, , ];
-  const useAnimatedReaction = _mod1659.useAnimatedReaction;
-  _mod1659;
-  items13[1] = _mod1712.scheduleOnRN;
+  const useAnimatedReaction = _mod1662.useAnimatedReaction;
+  _mod1662;
+  items13[1] = _mod1715.scheduleOnRN;
   items13[2] = tmp35;
   let c0;
   let c1;

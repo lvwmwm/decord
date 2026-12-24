@@ -1,255 +1,65 @@
-// Module ID: 19135
-// Function ID: 19136
+// Module ID: 11058
+// Function ID: 11059
 // Name: useConjureProjectSettingsForm
-// Dependencies: [5, 32, 19, 17, 5150, 1071, 21, 5244, 575, 504, 5424, 5671, 1113, 4381, 7709, 5762, 7652, 9186, 7421, 6948, 6856, 19136, 19115, 19125, 19127, 6857, 13928, 2125, 13928, 19141, 15534, 19142, 19144, 2]
+// Dependencies: [5, 19, 17, 5303, 1071, 21, 5396, 575, 11059, 11132, 504, 1114, 4497, 5832, 11133, 2128, 11133, 11134, 5923, 11137, 11139, 7111, 7020, 11146, 7019, 5551, 11147, 11152, 11155, 2]
 // Exports: default
 
-// Module 19135 (useConjureProjectSettingsForm)
+// Module 11058 (useConjureProjectSettingsForm)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl11 from "intl" /* 1113 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 13928 */;
+import intl11 from "intl" /* 1114 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5551 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ConjureSharingModeSheet from "ConjureSharingModeSheet" /* 11133 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
-import react_mod from "react" /* 19 */;
-import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import react from "react" /* 19 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import size_mod from "module_2" /* 2 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c3, c4, importDefault, set;
+let _require, c3, closure_0;
 
-let c10;
 let c9;
+let metroImportAll;
 let obj2;
 let obj3;
-let obj4;
-let obj5;
-let obj6;
-let obj7;
-function RoleColorCircle(color) {
-  const obj = { style: closure_13(color.color).circle };
-  return React4(View, obj);
-}
-function ConjureCollaboratorRolesSheet(guildId) {
-  let ActionSheetHeaderPressableText;
-  let BottomSheetTitleHeader;
-  let Text;
-  let intl2;
-  let intl3;
-  let intl4;
-  let intl5;
-  let intl6;
-  let intl7;
-  let items4;
-  let obj10;
-  let obj4;
-  let obj5;
-  let obj6;
-  let onSave;
-  let str;
-  let tmp13Result;
-  let tmp8;
-  guildId = guildId.guildId;
-  ({ initialSelectedRoleIds: importDefault, onSave } = guildId);
-  let first;
-  let c7;
-  let tmp = closure_12();
-  const roleLabel = tmp;
-  let tmp3 = onSave;
-  let obj = guildId(onSave[9]);
-  let items = [c7];
-  const items1 = [guildId];
-  const stateFromStoresArray = obj.useStateFromStoresArray(items, () => GuildRoleStore.getSortedRoles(guildId), items1);
-  const tmp5 = stateFromStoresArray(first.useState(() => {
-    set = new Set(importDefault);
-    return set;
-  }), 2);
-  first = tmp5[0];
-  let closure_6 = tmp5[1];
-  let tmp7 = stateFromStoresArray(first.useState(""), 2);
-  [str, tmp8] = tmp7;
-  const trimmed = str.trim();
-  let toLocaleLowerCaseResult = trimmed.toLocaleLowerCase();
-  c7 = toLocaleLowerCaseResult;
-  const items2 = [toLocaleLowerCaseResult, stateFromStoresArray];
-  const memo = first.useMemo(() => {
-    let found;
-    if ("" === c7) {
-      found = stateFromStoresArray;
-    } else {
-      const tmp = stateFromStoresArray;
-      found = stateFromStoresArray.filter((id) => {
-        let hasItem = id.id === closure_1_7;
-        if (!hasItem) {
-          const name = id.name;
-          const toLocaleLowerCaseResult = name.toLocaleLowerCase();
-          hasItem = toLocaleLowerCaseResult.includes(tmp);
-        }
-        return hasItem;
-      });
-    }
-    return found;
-  }, items2);
-  let closure_8 = first.useCallback((arg0, arg1) => {
-    let closure_0 = arg0;
-    let closure_1 = arg1;
-    closure_6((size) => {
-      if (closure_1) {
-        if (size.size >= guildId(onSave[10]).MAX_PROJECT_COLLABORATOR_ROLES) {
-          return size;
-        }
-      }
-      set = new Set(size);
-      if (closure_1) {
-        set.add(closure_0);
-      } else {
-        set.delete(closure_0);
-      }
-      return set;
-    });
-  }, []);
-  const items3 = [onSave, first];
-  const callback = first.useCallback(() => {
-    set = new Set(first);
-    onSave(set);
-    const obj = ActionSheetActionCreatorsDefault;
-    obj.hideActionSheet(ConjureCollaboratorRolesSheet_str);
-  }, items3);
-  let intl = guildId(onSave[12]).intl;
-  let formatToPlainString = intl.formatToPlainString;
-  let obj2 = { count: first.size, max: guildId(onSave[10]).MAX_PROJECT_COLLABORATOR_ROLES };
-  const g5I05P = require("module_4381").g5I05P;
-  let formatToPlainStringResult = formatToPlainString(g5I05P, obj2);
-  let obj3 = { startExpanded: true, keyboardShouldPersistTaps: "handled", dismissAccessibilityLabel: intl2.string(require("module_4381").un99lK), footer: closure_9(closure_6, obj4), header: closure_9(BottomSheetTitleHeader, obj5), children: items4 };
-  const ActionSheet = guildId(onSave[14]).ActionSheet;
-  intl2 = guildId(onSave[12]).intl;
-  obj4 = { style: tmp.roleListFooter, children: closure_9(guildId(onSave[15]).Text, { variant: "body-xs/normal", color: "text-muted", children: formatToPlainStringResult }) };
-  obj5 = { title: intl3.string(require("module_4381")["pO3+p5"]), trailing: closure_9(ActionSheetHeaderPressableText, obj6) };
-  BottomSheetTitleHeader = guildId(onSave[16]).BottomSheetTitleHeader;
-  intl3 = guildId(onSave[12]).intl;
-  obj6 = { label: intl4.string(guildId(onSave[12]).t.i4jeWR), onPress: callback };
-  ActionSheetHeaderPressableText = guildId(onSave[17]).ActionSheetHeaderPressableText;
-  intl4 = guildId(onSave[12]).intl;
-  const obj7 = { size: "md", round: true, grow: false, accessibilityLabel: intl5.string(guildId(onSave[12]).t.Sojqsr), placeholder: intl6.string(guildId(onSave[12]).t.Sojqsr), onChange: tmp8 };
-  const SearchBar = guildId(onSave[18]).SearchBar;
-  intl5 = guildId(onSave[12]).intl;
-  intl6 = guildId(onSave[12]).intl;
-  items4 = [closure_9(SearchBar, obj7), ];
-  const obj8 = { style: tmp.roleListContent, children: tmp13Result };
-  const tmp12 = closure_10;
-  if (0 === memo.length) {
-    const obj9 = { style: tmp.roleListEmpty, children: closure_9(Text, obj10) };
-    obj10 = { variant: "body-md/normal", color: "text-muted", children: intl7.string(guildId(tmp3[12]).t.V6nAfF) };
-    Text = tmp2(tmp3[15]).Text;
-    intl7 = tmp2(tmp3[12]).intl;
-    tmp13Result = tmp13(tmp14, obj9);
-  } else {
-    const obj11 = {
-      hasIcons: false,
-      children: memo.map((children) => {
-          let formatToPlainStringResult;
-          let items;
-          const hasItem = first.has(children.id);
-          let tmp3 = !hasItem;
-          const tmp = first;
-          if (tmp3) {
-            tmp3 = tmp.size >= guildId(onSave[10]).MAX_PROJECT_COLLABORATOR_ROLES;
-          }
-          const colorStrings = children.colorStrings;
-          let primaryColor;
-          const obj = { style: roleLabel.roleLabel, children: items };
-          const TableCheckboxRow = guildId(onSave[20]).TableCheckboxRow;
-          const tmp7 = closure_1_10;
-          const tmp8 = closure_6;
-          const tmp9 = RoleColorCircle;
-          if (colorStrings != null) {
-            primaryColor = colorStrings.primaryColor;
-          }
-          if (primaryColor == null) {
-            primaryColor = children.colorString;
-          }
-          if (primaryColor == null) {
-            primaryColor = closure_8;
-          }
-          const obj2 = {
-            label: tmp7(tmp8, obj),
-            checked: hasItem,
-            disabled: tmp3,
-            accessibilityHint: formatToPlainStringResult,
-            onPress(arg0) {
-              return closure_8(children.id, arg0);
-            }
-          };
-          items = [closure_1_9(tmp9, { color: primaryColor }), ];
-          const obj3 = { variant: "body-md/medium", children: children.name };
-          items[1] = closure_1_9(guildId(onSave[15]).Text, obj3);
-          formatToPlainStringResult = undefined;
-          if (tmp3) {
-            const intl = guildId(onSave[12]).intl;
-            const formatToPlainString = intl.formatToPlainString;
-            const obj4 = { max: guildId(onSave[10]).MAX_PROJECT_COLLABORATOR_ROLES };
-            const prop = require("module_4381")["dH7+/Z"];
-            formatToPlainStringResult = formatToPlainString(prop, obj4);
-          }
-          return closure_1_9(TableCheckboxRow, obj2, children.id);
-        })
-    };
-    const TableRowGroup = tmp2(tmp3[19]).TableRowGroup;
-    tmp13Result = tmp13(TableRowGroup, obj11);
-  }
-  items4[1] = closure_9(closure_6, obj8);
-  return tmp12(ActionSheet, obj3);
-}
-let react = react_mod;
 const View = react_native.View;
 const DEFAULT_ROLE_COLOR_HEX = Constants.DEFAULT_ROLE_COLOR_HEX;
-({ jsx: c9, jsxs: c10 } = Fragment);
-const ConjureCollaboratorRolesSheet_str = "ConjureCollaboratorRolesSheet";
+({ jsx: metroImportAll, jsxs: c9 } = Fragment);
 let createStyles = createStyles_mod;
-let obj = { content: obj2, roleLabel: obj3, roleListContent: obj4, roleListEmpty: obj5, collaboratorRolesSubLabel: obj6, roleListFooter: obj7 };
+let obj = { content: obj2, collaboratorRolesSubLabel: obj3 };
 obj2 = { gap: nativeDefault.space.PX_16 };
 createStyles = createStyles.createStyles;
-obj3 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
-obj4 = { paddingBottom: nativeDefault.space.PX_64 };
-obj5 = { alignItems: "center", paddingVertical: nativeDefault.space.PX_24 };
-obj6 = { gap: nativeDefault.space.PX_8 };
-obj7 = { alignItems: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_48, backgroundColor: nativeDefault.colors.MOBILE_ACTIONSHEET_BACKGROUND };
-let closure_12 = createStyles(obj);
-createStyles = createStyles_mod;
-let closure_13 = createStyles.createStyles((backgroundColor) => {
-  const obj = { circle: size };
-  size = { width: 12, height: 12, borderRadius: nativeDefault.radii.round, backgroundColor, flexShrink: 0 };
-  return obj;
-});
-let size = size_mod;
+obj3 = { gap: nativeDefault.space.PX_8 };
+let closure_10 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/conjure/settings/native/useConjureProjectSettingsForm.tsx");
 
 export default function useConjureProjectSettingsForm(projectId, arg1) {
   let TableCheckboxRow2;
   let TableCheckboxRow3;
   let _undefined;
-  let c1;
   let c5;
-  let c6;
   let canChangeSharing;
   let canSave;
   let checkingAppInGuild;
-  let closure_0;
+  let coverURL;
   let description;
+  let description1;
   let experimentalError;
+  let handleCoverChange;
+  let handleCoverRemove;
   let handleDescriptionChange;
   let handleIconChange;
+  let handleIconRemove;
   let handleLiveReloadChange;
   let handleNameChange;
   let handleRequireHostApprovalChange;
-  let handleRoleSelectionChange;
+  let handleSharingModeChange;
   let hostApproval;
   let iconURL;
   let intl;
@@ -263,31 +73,28 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
   let intl8;
   let intl9;
   let isGuildCollaboration;
-  let items4;
-  let items6;
+  let items5;
   let items7;
+  let items8;
   let liveReload;
   let name;
   let nameChanged;
   let nameError;
-  let obj13;
-  let obj19;
-  let obj22;
-  let obj24;
-  let obj26;
-  let obj53;
-  let onChange;
+  let obj14;
+  let obj20;
+  let obj23;
+  let obj25;
+  let obj27;
+  let obj54;
   let saveError;
   let saving;
   let selectedRoleIds;
-  let sharingOptions;
+  let sharingMode;
   let submit;
   let supportsCollaboration;
   let supportsCollaboratorRoles;
   let supportsVisibility;
-  let tmp17Result;
-  let tmp20;
-  let value;
+  let tmp19Result;
   _require = arg1;
   let obj = arg2;
   if (arg2 === undefined) {
@@ -297,29 +104,34 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
   if (flag === undefined) {
     flag = false;
   }
-  importDefault = undefined;
-  sharingOptions = undefined;
+  sharingMode = undefined;
+  let sharingOptions;
   selectedRoleIds = undefined;
-  react = undefined;
-  c6 = undefined;
-  handleRoleSelectionChange = undefined;
-  let tmp = closure_12();
-  let tmp2 = importDefault;
+  c5 = undefined;
+  handleSharingModeChange = undefined;
+  let stateFromStoresArray;
+  let tmp = closure_10();
+  let tmp2 = sharingMode;
   const tmp3 = sharingOptions;
-  const tmp4 = require("useConjureProjectSettingsDraft")(projectId, arg1);
-  ({ liveReload, sharingMode: c1, sharingOptions } = tmp4);
-  ({ canChangeSharing, isGuildCollaboration, selectedRoleIds } = tmp4);
+  const tmp4 = sharingMode(sharingOptions[8])(projectId, arg1);
+  ({ liveReload, sharingMode } = tmp4);
+  sharingOptions = tmp4.sharingOptions;
+  ({ isGuildCollaboration, selectedRoleIds } = tmp4);
   const showsManageServerDefault = tmp4.showsManageServerDefault;
-  ({ supportsVisibility, saving, saveError, experimentalError, handleFlagChange: c5, handleSharingModeChange: c6, handleRoleSelectionChange } = tmp4);
+  ({ supportsVisibility, saving, saveError, experimentalError, handleFlagChange: c5, handleSharingModeChange } = tmp4);
+  const handleRoleSelectionChange = tmp4.handleRoleSelectionChange;
   const ensureAppInGuild = tmp4.ensureAppInGuild;
-  ({ iconURL, description, hostApproval, name, nameError, nameChanged, supportsCollaboration, supportsCollaboratorRoles, checkingAppInGuild, canSave, handleIconChange, handleNameChange, handleDescriptionChange, handleLiveReloadChange, handleRequireHostApprovalChange, submit } = tmp4);
-  const found = sharingOptions.find((value) => value.value === c1);
+  let tmp5 = saving;
+  ({ iconURL, coverURL, description, hostApproval, name, nameError, nameChanged, canChangeSharing, supportsCollaboration, supportsCollaboratorRoles, checkingAppInGuild, canSave, handleIconChange, handleIconRemove, handleCoverChange, handleCoverRemove, handleNameChange, handleDescriptionChange, handleLiveReloadChange, handleRequireHostApprovalChange, submit } = tmp4);
+  if (!saving) {
+    tmp5 = flag;
+  }
   let obj2 = require("useConjureManagedCopy");
   const isConjureManagedCopy = obj2.useIsConjureManagedCopy(projectId);
   let obj3 = require("get initialized");
-  let items = [handleRoleSelectionChange];
+  let items = [handleSharingModeChange];
   const items1 = [arg1, selectedRoleIds];
-  const stateFromStoresArray = obj3.useStateFromStoresArray(items, () => {
+  stateFromStoresArray = obj3.useStateFromStoresArray(items, () => {
     let items;
     if (null == closure_0) {
       items = [];
@@ -328,13 +140,14 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
     }
     return items;
   }, items1);
+  let obj4 = showsManageServerDefault;
   const items2 = [stateFromStoresArray, showsManageServerDefault];
-  const memo = react.useMemo(() => {
+  const memo = showsManageServerDefault.useMemo(() => {
     let intl;
     let mapped;
     const tmp = showsManageServerDefault;
     if (tmp) {
-      let obj = { id: "anyone_with_manage_server", label: intl.string(_modDef4381.Ukbq9W) };
+      let obj = { id: "anyone_with_manage_server", label: intl.string(_modDef4497.Ukbq9W) };
       intl = intl11.intl;
       const items = [obj];
       mapped = items;
@@ -351,21 +164,37 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
           primaryColor = id.colorString;
         }
         if (primaryColor == null) {
-          primaryColor = ensureAppInGuild;
+          primaryColor = handleRoleSelectionChange;
         }
         return obj;
       });
     }
     return mapped;
   }, items2);
-  const items3 = [ensureAppInGuild, arg1, handleRoleSelectionChange, selectedRoleIds];
-  let obj4 = { style: tmp.content, children: items4 };
-  let tmp13 = null;
-  const callback = react.useCallback(selectedRoleIds(function*(arg0, value) {
+  const found = sharingOptions.find((value) => value.value === sharingMode);
+  const items3 = [handleSharingModeChange, sharingMode, sharingOptions];
+  const callback = obj4.useCallback(() => {
+    const openLazy = ActionSheetActionCreatorsDefault.openLazy;
+    ActionSheetActionCreatorsDefault;
+    const obj = {
+      options: sharingOptions,
+      value: sharingMode,
+      onChange(arg0) {
+        return handleSharingModeChange(arg0);
+      }
+    };
+    const tmp2 = asyncRequire(11133, dependencyMap.paths);
+    openLazy(tmp2, ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, obj, "stack");
+  }, items3);
+  const items4 = [ensureAppInGuild, arg1, handleRoleSelectionChange, selectedRoleIds];
+  const tmp14 = c5;
+  let obj5 = { style: tmp.content, children: items5 };
+  let tmp15 = null;
+  const callback1 = obj4.useCallback(selectedRoleIds(function*(arg0, value) {
     let c2;
-    let obj6;
-    if (c4 === 2) {
-      c4 = 3;
+    let v1;
+    if (c3 === 2) {
+      c3 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp3 === 3) {
       if (arg0 === 1) {
@@ -374,216 +203,193 @@ export default function useConjureProjectSettingsForm(projectId, arg1) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
-        c4 = 2;
-        if (0 === c3) {
+        c3 = 2;
+        if (0 === sharingMode) {
           if (arg0 === 1) {
-            c4 = 3;
+            c3 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c4 = 3;
+            c3 = 3;
             const obj3 = { value, done: true };
             return obj3;
           } else {
-            let closure_1 = tmp;
-            if (null != tmp) {
+            closure_0 = tmp;
+            if (null != closure_0) {
               sharingOptions = 1;
-              c3 = 2;
-              c4 = 1;
+              sharingMode = 2;
+              c3 = 1;
               const obj4 = { value: ensureAppInGuild(), done: false };
               return obj4;
             }
           }
         } else if (1 === tmp4) {
           sharingOptions = 0;
-          c4 = 3;
-          return { value: "JSON", done: "+95" };
+          c3 = 3;
+          return { value: "JSON", done: null };
         } else if (arg0 === 1) {
-          c4 = 3;
+          c3 = 3;
           throw value;
         } else if (arg0 === 2) {
           sharingOptions = 0;
-          c4 = 3;
+          c3 = 3;
           const obj5 = { value, done: true };
           return obj5;
         } else {
           sharingOptions = 0;
           if (value) {
-            const obj = { content: stateFromStoresArray(ConjureCollaboratorRolesSheet, obj6), key, stackingBehavior: "stack" };
-            obj6 = {
-              guildId: closure_129_0,
-              initialSelectedRoleIds: set,
-              onSave(arg0) {
-                        const items = [...arg0];
-                        return closure_1_7(items);
-                      }
-            };
-            const _Set = Set;
-            const self = this;
-            const self2 = this;
-            const showActionSheet = tmp(sharingOptions[11]).showActionSheet;
-            const tmp9 = tmp(sharingOptions[11]);
-            set = new Set(closure_129_3);
-            showActionSheet(obj);
+            const obj = { guildId: closure_128_0, initialSelectedRoleIds: closure_128_3, onSave: closure_128_7 };
+            sharingMode(sharingOptions[17])(obj);
           } else {
-            c4 = 3;
-            return { value: "JSON", done: "+95" };
+            c3 = 3;
+            return { value: "JSON", done: null };
           }
         }
-        c4 = 3;
-        return { value: "JSON", done: "+95" };
-      } catch (tmp20) {
+        c3 = 3;
+        return { value: "JSON", done: null };
+      } catch (tmp14) {
         if (0 === sharingOptions) {
-          c4 = 3;
-          throw tmp20;
+          c3 = 3;
+          throw tmp14;
         } else {
-          c3 = 1;
+          sharingMode = 1;
         }
       }
     }
-  }), items3);
+  }), items4);
   if (flag) {
-    let obj5 = { variant: "body-sm/normal", color: "text-muted", children: intl.string(tmp2(tmp3[13]).s7VnVF) };
-    const Text = tmp7(tmp3[15]).Text;
-    intl = tmp7(tmp3[12]).intl;
-    tmp13 = stateFromStoresArray(Text, obj5);
+    const obj6 = { variant: "body-sm/normal", color: "text-muted", children: intl.string(tmp2(tmp3[12]).s7VnVF) };
+    const Text = tmp6(tmp3[18]).Text;
+    intl = tmp6(tmp3[11]).intl;
+    tmp15 = ensureAppInGuild(Text, obj6);
   }
-  items4 = [tmp13, , , , , , , , ];
-  let tmp15 = null;
+  items5 = [tmp15, , , , , , , , ];
+  let tmp17 = null;
   if (isConjureManagedCopy) {
-    let obj6 = { projectId };
-    tmp15 = stateFromStoresArray(tmp2(tmp3[23]), obj6);
+    const obj7 = { projectId };
+    tmp17 = ensureAppInGuild(tmp2(tmp3[19]), obj7);
   }
-  items4[1] = tmp15;
-  items4[2] = stateFromStoresArray(require("ConjureAppIdentity").ConjureAppIdentitySection, { iconURL, onIconChange: handleIconChange, name, nameError, onNameChange: handleNameChange, description, onDescriptionChange: handleDescriptionChange, disabled: saving || flag });
-  let tmp17Result9 = null;
+  items5[1] = tmp17;
+  items5[2] = ensureAppInGuild(require("ConjureAppIdentity").ConjureAppIdentitySection, { iconURL, onIconChange: handleIconChange, onIconRemove: handleIconRemove, coverURL, onCoverChange: handleCoverChange, onCoverRemove: handleCoverRemove, name, nameError, onNameChange: handleNameChange, description, onDescriptionChange: handleDescriptionChange, disabled: tmp5 });
+  let tmp19Result9 = null;
   if (supportsVisibility) {
-    tmp17Result9 = null;
+    tmp19Result9 = null;
     if (!isConjureManagedCopy) {
-      const TableRowGroup = tmp7(tmp3[19]).TableRowGroup;
-      const obj7 = {
-        label: intl2.string(tmp2(tmp3[13]).jDBYrs),
-        trailing: tmp17Result,
-        arrow: !(saving || flag) && canChangeSharing,
-        disabled: tmp20,
-        onPress() {
-              const openLazy = ActionSheetActionCreatorsDefault.openLazy;
-              ActionSheetActionCreatorsDefault;
-              const obj = { options: sharingOptions, value, onChange };
-              const tmp2 = asyncRequire(13928, dependencyMap.paths);
-              return openLazy(tmp2, ConjureSharingModeSheet.CONJURE_SHARING_MODE_SHEET_KEY, obj, "stack");
-            }
-      };
-      const TableRow = tmp7(tmp3[25]).TableRow;
-      intl2 = tmp7(tmp3[12]).intl;
-      tmp17Result = undefined;
-      if (null != found) {
-        const obj8 = { text: found.label };
-        tmp17Result = tmp17(tmp7(tmp3[25]).TableRow.TrailingText, obj8);
+      const TableRowGroup = tmp6(tmp3[21]).TableRowGroup;
+      const obj8 = { label: intl2.string(tmp2(tmp3[12]).SOmT0e), subLabel: description1, trailing: tmp19Result, arrow: !(tmp5 || !canChangeSharing), disabled: tmp5 || !canChangeSharing, onPress: callback };
+      const TableRow = tmp6(tmp3[22]).TableRow;
+      intl2 = tmp6(tmp3[11]).intl;
+      description1 = undefined;
+      if (found != null) {
+        description1 = found.description;
       }
-      tmp20 = tmp6 || !canChangeSharing;
-      const obj9 = { hasIcons: false, children: stateFromStoresArray(TableRow, obj7) };
-      tmp17Result9 = tmp17(TableRowGroup, obj9);
+      tmp19Result = undefined;
+      if (null != found) {
+        const obj9 = { text: found.label };
+        tmp19Result = tmp19(tmp6(tmp3[22]).TableRow.TrailingText, obj9);
+      }
+      const obj10 = { hasIcons: false, children: ensureAppInGuild(TableRow, obj8) };
+      tmp19Result9 = tmp19(TableRowGroup, obj10);
     }
   }
-  items4[3] = tmp17Result9;
-  let tmp17Result10 = null;
+  items5[3] = tmp19Result9;
+  let tmp19Result10 = null;
   if (!flag) {
-    const obj10 = { projectId };
-    tmp17Result10 = tmp17(tmp2(tmp3[29]), obj10);
+    const obj11 = { projectId };
+    tmp19Result10 = tmp19(tmp2(tmp3[23]), obj11);
   }
-  items4[4] = tmp17Result10;
-  let tmp11Result = null;
+  items5[4] = tmp19Result10;
+  let tmp13Result = null;
   if (supportsVisibility) {
-    tmp11Result = null;
+    tmp13Result = null;
     if (supportsCollaboration) {
-      const TableRowGroup2 = tmp7(tmp3[19]).TableRowGroup;
-      const obj11 = {
-        label: intl3.string(tmp2(tmp3[13]).lVvR4E),
-        subLabel: intl4.string(tmp2(tmp3[13]).SQZGoV),
+      const TableRowGroup2 = tmp6(tmp3[21]).TableRowGroup;
+      const obj12 = {
+        label: intl3.string(tmp2(tmp3[12]).lVvR4E),
+        subLabel: intl4.string(tmp2(tmp3[12]).SQZGoV),
         checked: isGuildCollaboration,
-        disabled: saving || flag,
+        disabled: tmp5,
         onPress(arg0) {
               return _undefined(ConjureProjectTypes.ConjureProjectFlags.GUILD_COLLABORATION, arg0);
             }
       };
-      const TableCheckboxRow = tmp7(tmp3[20]).TableCheckboxRow;
-      intl3 = tmp7(tmp3[12]).intl;
-      intl4 = tmp7(tmp3[12]).intl;
-      const items5 = [stateFromStoresArray(TableCheckboxRow, obj11), ];
-      let tmp17Result12 = null;
+      const TableCheckboxRow = tmp6(tmp3[24]).TableCheckboxRow;
+      intl3 = tmp6(tmp3[11]).intl;
+      intl4 = tmp6(tmp3[11]).intl;
+      const items6 = [tmp19(TableCheckboxRow, obj12), ];
+      let tmp19Result12 = null;
       if (supportsCollaboratorRoles) {
-        tmp17Result12 = null;
+        tmp19Result12 = null;
         if (isGuildCollaboration) {
-          const obj12 = { label: intl5.string(tmp2(tmp3[13])["pO3+p5"]), subLabel: closure_10(c6, obj13), arrow: true, disabled: saving || flag || checkingAppInGuild, onPress: callback };
-          const TableRow2 = tmp7(tmp3[25]).TableRow;
-          intl5 = tmp7(tmp3[12]).intl;
-          obj13 = { style: tmp.collaboratorRolesSubLabel, children: items6 };
-          const obj14 = { variant: "body-xs/medium", color: "text-subtle", children: intl6.string(tmp2(tmp3[13]).AXPSq7) };
-          const Text2 = tmp7(tmp3[15]).Text;
-          intl6 = tmp7(tmp3[12]).intl;
-          items6 = [stateFromStoresArray(Text2, obj14), ];
-          let tmp17Result11 = null;
+          const obj13 = { label: intl5.string(tmp2(tmp3[12])["pO3+p5"]), subLabel: stateFromStoresArray(tmp14, obj14), arrow: true, disabled: tmp5 || checkingAppInGuild, onPress: callback1 };
+          const TableRow2 = tmp6(tmp3[22]).TableRow;
+          intl5 = tmp6(tmp3[11]).intl;
+          obj14 = { style: tmp.collaboratorRolesSubLabel, children: items7 };
+          const obj15 = { variant: "body-xs/medium", color: "text-subtle", children: intl6.string(tmp2(tmp3[12]).AXPSq7) };
+          const Text2 = tmp6(tmp3[18]).Text;
+          intl6 = tmp6(tmp3[11]).intl;
+          items7 = [tmp19(Text2, obj15), ];
+          let tmp19Result11 = null;
           if (memo.length > 0) {
-            const obj15 = { label: intl7.string(tmp2(tmp3[13])["pO3+p5"]), items: memo, size: "xs" };
-            const TagGroup = tmp7(tmp3[30]).TagGroup;
-            intl7 = tmp7(tmp3[12]).intl;
-            tmp17Result11 = tmp17(TagGroup, obj15);
+            const obj16 = { label: intl7.string(tmp2(tmp3[12])["pO3+p5"]), items: memo, size: "xs" };
+            const TagGroup = tmp6(tmp3[26]).TagGroup;
+            intl7 = tmp6(tmp3[11]).intl;
+            tmp19Result11 = tmp19(TagGroup, obj16);
           }
-          items6[1] = tmp17Result11;
-          tmp17Result12 = tmp17(TableRow2, obj12);
+          items7[1] = tmp19Result11;
+          tmp19Result12 = tmp19(TableRow2, obj13);
         }
       }
-      const obj16 = { hasIcons: false, children: items5 };
-      items5[1] = tmp17Result12;
-      tmp11Result = tmp11(TableRowGroup2, obj16);
+      const obj17 = { hasIcons: false, children: items6 };
+      items6[1] = tmp19Result12;
+      tmp13Result = tmp13(TableRowGroup2, obj17);
     }
   }
-  items4[5] = tmp11Result;
-  let tmp17Result13 = null;
+  items5[5] = tmp13Result;
+  let tmp19Result13 = null;
   if (liveReload.available) {
-    const obj17 = { hasIcons: false, children: stateFromStoresArray(TableCheckboxRow2, obj19) };
-    const TableRowGroup3 = tmp7(tmp3[19]).TableRowGroup;
-    obj19 = { label: intl8.string(tmp2(tmp3[13]).eEo0ye), subLabel: null, checked: null, disabled: saving || flag, onPress: handleLiveReloadChange };
-    TableCheckboxRow2 = tmp7(tmp3[20]).TableCheckboxRow;
-    intl8 = tmp7(tmp3[12]).intl;
-    ({ description: obj18.subLabel, checked: obj18.checked } = liveReload);
-    tmp17Result13 = tmp17(TableRowGroup3, obj17);
+    const obj18 = { hasIcons: false, children: ensureAppInGuild(TableCheckboxRow2, obj20) };
+    const TableRowGroup3 = tmp6(tmp3[21]).TableRowGroup;
+    obj20 = { label: intl8.string(tmp2(tmp3[12]).eEo0ye), subLabel: null, checked: null, disabled: tmp5, onPress: handleLiveReloadChange };
+    TableCheckboxRow2 = tmp6(tmp3[24]).TableCheckboxRow;
+    intl8 = tmp6(tmp3[11]).intl;
+    ({ description: obj19.subLabel, checked: obj19.checked } = liveReload);
+    tmp19Result13 = tmp19(TableRowGroup3, obj18);
   }
-  items4[6] = tmp17Result13;
-  let tmp17Result14 = null;
+  items5[6] = tmp19Result13;
+  let tmp19Result14 = null;
   if (!flag) {
-    const obj20 = { projectId };
-    tmp17Result14 = tmp17(tmp2(tmp3[31]), obj20);
+    const obj21 = { projectId };
+    tmp19Result14 = tmp19(tmp2(tmp3[27]), obj21);
   }
-  items4[7] = tmp17Result14;
-  let tmp17Result15 = null;
+  items5[7] = tmp19Result14;
+  let tmp19Result15 = null;
   if (null != saveError) {
-    const obj21 = { accessibilityRole: "alert", children: stateFromStoresArray(require("Text/Text").Text, obj22) };
-    obj22 = { variant: "body-xs/normal", color: "text-feedback-critical", children: saveError };
-    tmp17Result15 = tmp17(tmp12, obj21);
+    const obj22 = { accessibilityRole: "alert", children: ensureAppInGuild(require("Text/Text").Text, obj23) };
+    obj23 = { variant: "body-xs/normal", color: "text-feedback-critical", children: saveError };
+    tmp19Result15 = tmp19(tmp14, obj22);
   }
-  items4[8] = tmp17Result15;
-  const obj23 = { fields: closure_10(c6, obj4), experimentalFields: closure_10(c6, obj24), canSave, saving, nameChanged, submit };
-  obj24 = { style: tmp.content, children: items7 };
-  const obj25 = { hasIcons: false, children: stateFromStoresArray(TableCheckboxRow3, obj26) };
-  const TableRowGroup4 = tmp7(tmp3[19]).TableRowGroup;
-  obj26 = { label: intl9.string(tmp2(tmp3[13]).mpjaVm), subLabel: intl10.string(tmp2(tmp3[13])["2PxChh"]), checked: hostApproval.checked, disabled: saving, onPress: handleRequireHostApprovalChange };
-  TableCheckboxRow3 = tmp7(tmp3[20]).TableCheckboxRow;
-  intl9 = tmp7(tmp3[12]).intl;
-  intl10 = tmp7(tmp3[12]).intl;
-  items7 = [stateFromStoresArray(TableRowGroup4, obj25), , ];
-  const obj27 = { projectId };
-  items7[1] = stateFromStoresArray(require("host_approval/ConjureHostApproval").ConjureAllowedHostsSetting, obj27);
-  let tmp17Result16 = null;
+  items5[8] = tmp19Result15;
+  const obj24 = { fields: stateFromStoresArray(tmp14, obj5), experimentalFields: stateFromStoresArray(tmp14, obj25), canSave, saving, nameChanged, submit };
+  obj25 = { style: tmp.content, children: items8 };
+  const obj26 = { hasIcons: false, children: ensureAppInGuild(TableCheckboxRow3, obj27) };
+  const TableRowGroup4 = tmp6(tmp3[21]).TableRowGroup;
+  obj27 = { label: intl9.string(tmp2(tmp3[12]).mpjaVm), subLabel: intl10.string(tmp2(tmp3[12])["2PxChh"]), checked: hostApproval.checked, disabled: saving, onPress: handleRequireHostApprovalChange };
+  TableCheckboxRow3 = tmp6(tmp3[24]).TableCheckboxRow;
+  intl9 = tmp6(tmp3[11]).intl;
+  intl10 = tmp6(tmp3[11]).intl;
+  items8 = [tmp19(TableRowGroup4, obj26), , ];
+  const obj28 = { projectId };
+  items8[1] = ensureAppInGuild(require("host_approval/ConjureHostApproval").ConjureAllowedHostsSetting, obj28);
+  let tmp19Result16 = null;
   if (null != experimentalError) {
-    const obj28 = { accessibilityRole: "alert", children: stateFromStoresArray(require("Text/Text").Text, obj53) };
-    obj53 = { variant: "body-xs/normal", color: "text-feedback-critical", children: experimentalError };
-    tmp17Result16 = tmp17(tmp12, obj28);
+    const obj29 = { accessibilityRole: "alert", children: ensureAppInGuild(require("Text/Text").Text, obj54) };
+    obj54 = { variant: "body-xs/normal", color: "text-feedback-critical", children: experimentalError };
+    tmp19Result16 = tmp19(tmp14, obj29);
   }
-  items7[2] = tmp17Result16;
-  return obj23;
+  items8[2] = tmp19Result16;
+  return obj24;
 };

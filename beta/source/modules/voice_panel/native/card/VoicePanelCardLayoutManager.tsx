@@ -1,20 +1,20 @@
-// Module ID: 11693
-// Function ID: 11694
+// Module ID: 12113
+// Function ID: 12114
 // Name: VoicePanelCardLayoutManager
-// Dependencies: [32, 19, 17, 5433, 11691, 11694, 5447, 1659, 11695, 558, 11696, 11697, 11698, 1265, 2]
+// Dependencies: [32, 19, 17, 5576, 12111, 12114, 5590, 1662, 12115, 558, 12116, 12117, 12118, 1266, 2]
 // Exports: useCardLayoutCoordsSubscription, useManagerSubscription, useTargetDimensionsSubscription
 
-// Module 11693 (VoicePanelCardLayoutManager)
+// Module 12113 (VoicePanelCardLayoutManager)
 import react_native from "react-native" /* 17 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
-import react_native2 from "react-native" /* 1265 */;
-import CallConstants from "CallConstants" /* 5447 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11695 */;
+import react_native2 from "react-native" /* 1266 */;
+import CallConstants from "CallConstants" /* 5590 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12115 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11694 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12111 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 12114 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -105,16 +105,23 @@ class VoicePanelCardLayoutManager {
     setDirty(!tmp);
     self.items = items;
   }
-  updateProps(windowHeight) {
+  updateProps(arg0) {
     let controlBarSize;
+    let items;
     let safeAreaBottom;
+    let safeAreaLeft;
     let safeAreaRight;
     let safeAreaTop;
+    let windowHeight;
+    let windowWidth;
     const self = this;
-    windowHeight = windowHeight.windowHeight;
-    const obj = { windowHeight, windowWidth: windowHeight.windowWidth, chunkSize: windowHeight / unpackModuleId, safeAreaLeft: Math.max(windowHeight.safeAreaLeft, authStore2), safeAreaRight: Math.max(safeAreaRight, authStore2), safeAreaBottom: Math.max(safeAreaBottom, authStore2), safeAreaTop, gutter: map1, controlBarSize };
-    ({ safeAreaRight, safeAreaTop, safeAreaBottom, controlBarSize } = windowHeight);
-    if (!shallowEqualDefault(obj, this.props)) {
+    ({ items, windowHeight } = arg0);
+    ({ windowWidth, safeAreaLeft, safeAreaRight, safeAreaTop, safeAreaBottom, controlBarSize } = arg0);
+    if (null != items) {
+      self.updateItems(items);
+    }
+    const obj = { windowHeight, windowWidth, chunkSize: windowHeight / unpackModuleId, safeAreaLeft: Math.max(safeAreaLeft, authStore2), safeAreaRight: Math.max(safeAreaRight, authStore2), safeAreaBottom: Math.max(safeAreaBottom, authStore2), safeAreaTop, gutter: map1, controlBarSize };
+    if (!shallowEqualDefault(obj, self.props)) {
       self.props = obj;
       self.setDirty(true);
     }
@@ -861,8 +868,8 @@ export default VoicePanelCardLayoutManager;
 export function useCardLayoutCoordsSubscription(id, layoutManager) {
   let sharedValue;
   _require = id;
-  const useSharedValue = require("module_1659").useSharedValue;
-  require("module_1659");
+  const useSharedValue = require("module_1662").useSharedValue;
+  require("module_1662");
   let cardCoords = layoutManager.getCardCoords(id);
   if (cardCoords == null) {
     cardCoords = closure_15;
@@ -889,9 +896,9 @@ export function useCardLayoutCoordsSubscription(id, layoutManager) {
 export function useTargetDimensionsSubscription(participantId, layoutManager) {
   let sharedValue;
   _require = participantId;
-  const useSharedValue = require("module_1659").useSharedValue;
+  const useSharedValue = require("module_1662").useSharedValue;
   const obj = {};
-  require("module_1659");
+  require("module_1662");
   const merged = Object.assign(layoutManager.getTargetDimensions(participantId));
   sharedValue = useSharedValue(obj);
   const items = [participantId, layoutManager, sharedValue];
@@ -905,12 +912,12 @@ export function useTargetDimensionsSubscription(participantId, layoutManager) {
   }, items);
   return sharedValue;
 }
-export function useManagerSubscription(first5) {
+export function useManagerSubscription(layoutManager) {
   let closure_129_1;
   let tmp2;
-  let closure_0 = first5;
-  [tmp2, closure_129_1] = react.useState(first5.getLayoutKey());
-  _slicedToArray(react.useState(first5.getLayoutKey()), 2);
+  let closure_0 = layoutManager;
+  [tmp2, closure_129_1] = react.useState(layoutManager.getLayoutKey());
+  _slicedToArray(react.useState(layoutManager.getLayoutKey()), 2);
   const layoutEffect = react.useLayoutEffect(() => layoutKey.subscribeToManager(() => closure_1_1(layoutKey.getLayoutKey())));
   return tmp2;
 }

@@ -1,24 +1,24 @@
-// Module ID: 20225
-// Function ID: 20226
+// Module ID: 20553
+// Function ID: 20554
 // Name: VoicePanelPIPPushToTalkOverlay
-// Dependencies: [32, 19, 17, 2137, 11691, 21, 1659, 6711, 1188, 5244, 575, 11678, 11701, 11690, 20226, 1381, 5773, 20067, 7024, 1712, 1113, 20227, 2]
+// Dependencies: [32, 19, 17, 2140, 12111, 21, 1662, 6874, 1189, 5396, 575, 12098, 12121, 12110, 20554, 1383, 5934, 20394, 7187, 1715, 1114, 20555, 2]
 // Exports: default
 
-// Module 20225 (VoicePanelPIPPushToTalkOverlay)
+// Module 20553 (VoicePanelPIPPushToTalkOverlay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import NativeViewDefault from "NativeView" /* 6711 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
+import native from "native" /* 1189 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import NativeViewDefault from "NativeView" /* 6874 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12111 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1659_mod from "module_1659" /* 1659 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import module_1662_mod from "module_1662" /* 1662 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let flag, importDefault, tmp3;
@@ -31,10 +31,10 @@ let size;
 const StyleSheet = react_native.StyleSheet;
 const PUSH_TO_TALK_PIP_PHYSICS = VoicePanelConstants.PUSH_TO_TALK_PIP_PHYSICS;
 ({ jsx: metroImportDefault, Fragment: metroImportAll, jsxs: c9 } = Fragment);
-let module_1659 = module_1659_mod;
-const NativeView = module_1659.createAnimatedComponent(NativeViewDefault);
-module_1659 = module_1659_mod;
-let closure_11 = module_1659.createAnimatedComponent(native.Icon);
+let module_1662 = module_1662_mod;
+const NativeView = module_1662.createAnimatedComponent(NativeViewDefault);
+module_1662 = module_1662_mod;
+let closure_11 = module_1662.createAnimatedComponent(native.Icon);
 const hitSlop = { top: 6, bottom: 6, left: 6, right: 6 };
 let createStyles = createStyles_mod;
 let obj = { iconContainer: size, overlay: obj2 };
@@ -45,7 +45,7 @@ const merged = Object.assign(StyleSheet.absoluteFillObject);
 let closure_13 = createStyles(obj);
 let closure_14 = { code: "(function VoicePanelPIPPushToTalkOverlayTsx1(){let[isPushingToTalk,EXPANDED_ICON_SIZE,BASE_ICON_SIZE,withSpring,PUSH_TO_TALK_PIP_PHYSICS,white]=this.__closure;const padding=isPushingToTalk.get()?8*EXPANDED_ICON_SIZE/BASE_ICON_SIZE+8:8;return{right:withSpring(padding,PUSH_TO_TALK_PIP_PHYSICS),bottom:withSpring(padding,PUSH_TO_TALK_PIP_PHYSICS),transform:[{scale:withSpring(isPushingToTalk.get()?EXPANDED_ICON_SIZE/BASE_ICON_SIZE:1,PUSH_TO_TALK_PIP_PHYSICS)}],backgroundColor:withSpring(isPushingToTalk.get()?white:'rgba(0, 0, 0, 0.54)',PUSH_TO_TALK_PIP_PHYSICS)};})" };
 let closure_15 = { code: "(function VoicePanelPIPPushToTalkOverlayTsx2(){let[withSpring,isPushingToTalk,black,white,PUSH_TO_TALK_PIP_PHYSICS]=this.__closure;return{tintColor:withSpring(isPushingToTalk.get()?black:white,PUSH_TO_TALK_PIP_PHYSICS)};})" };
-let closure_16 = { code: "(function VoicePanelPIPPushToTalkOverlayTsx3(){let[withSpring,isPushingToTalk,PUSH_TO_TALK_PIP_PHYSICS,getVoicePanelPIPBorderRadius,pipState,isDockEnabled]=this.__closure;return{opacity:withSpring(isPushingToTalk.get()?0.5:0,PUSH_TO_TALK_PIP_PHYSICS),borderRadius:getVoicePanelPIPBorderRadius(pipState.width,pipState.height,isDockEnabled)};})" };
+let closure_16 = { code: "(function VoicePanelPIPPushToTalkOverlayTsx3(){let[withSpring,isPushingToTalk,PUSH_TO_TALK_PIP_PHYSICS,getVoicePanelPIPBorderRadius,workletPipStateWidth,workletPipStateHeight,isDockEnabled]=this.__closure;return{opacity:withSpring(isPushingToTalk.get()?0.5:0,PUSH_TO_TALK_PIP_PHYSICS),borderRadius:getVoicePanelPIPBorderRadius(workletPipStateWidth,workletPipStateHeight,isDockEnabled)};})" };
 let closure_17 = { code: "(function VoicePanelPIPPushToTalkOverlayTsx4(event,success){let[scheduleOnRN,handlePushToTalk]=this.__closure;if(!success){return;}scheduleOnRN(handlePushToTalk,false);})" };
 let closure_18 = { code: "(function VoicePanelPIPPushToTalkOverlayTsx5(){let[scheduleOnRN,handlePushToTalk]=this.__closure;scheduleOnRN(handlePushToTalk,true);})" };
 let closure_19 = { code: "(function VoicePanelPIPPushToTalkOverlayTsx6(){let[scheduleOnRN,handlePushToTalk]=this.__closure;scheduleOnRN(handlePushToTalk,false);})" };
@@ -58,6 +58,7 @@ export default function VoicePanelPIPPushToTalkOverlay() {
   let callback1;
   let closure_0;
   let closure_1;
+  let height;
   let intl;
   let items13;
   let items14;
@@ -89,16 +90,18 @@ export default function VoicePanelPIPPushToTalkOverlay() {
   let tmp42;
   let tmp43;
   let tmp44;
+  let tmp45;
   let tmp8;
+  let width;
   let tmp = require;
   const tmp2 = accessibilityActions;
   let obj = require("VoicePanelPIPStateContext");
-  const obj2 = callback1;
   const pIPState = obj.usePIPState();
+  const obj2 = callback1;
   const tmp4 = importDefault;
   const isDockEnabled = callback1.useContext(require("VoicePanelStateContext")).isDockEnabled;
   const tmp5 = closure_13();
-  const obj3 = require("module_1659");
+  const obj3 = require("module_1662");
   const sharedValue = obj3.useSharedValue(false);
   const tmp7 = onAccessibilityAction(callback1.useState(false), 2);
   [tmp8, c1] = tmp7;
@@ -149,8 +152,8 @@ export default function VoicePanelPIPPushToTalkOverlay() {
   const WHITE = require("native").unsafe_rawColors.WHITE;
   const BLACK = require("native").unsafe_rawColors.BLACK;
   const items6 = [closure_14, tmp12, 48, 32, , , ];
-  const useAnimatedStyle = require("module_1659").useAnimatedStyle;
-  require("module_1659");
+  const useAnimatedStyle = require("module_1662").useAnimatedStyle;
+  require("module_1662");
   items6[4] = require("spring/spring").withSpring;
   items6[5] = PUSH_TO_TALK_PIP_PHYSICS;
   items6[6] = WHITE;
@@ -213,22 +216,25 @@ export default function VoicePanelPIPPushToTalkOverlay() {
   VoicePanelPIPPushToTalkOverlayTsx2.__workletHash = 7041857478120;
   VoicePanelPIPPushToTalkOverlayTsx2.__initData = tmp30;
   const animatedStyle2 = useAnimatedStyle2(VoicePanelPIPPushToTalkOverlayTsx2);
-  const items10 = [closure_16, , , , , , ];
+  ({ height, width } = pIPState);
+  const items10 = [closure_16, , , , , , , ];
   const useAnimatedStyle3 = tmp(tmp2[6]).useAnimatedStyle;
   tmp(tmp2[6]);
   items10[1] = tmp(tmp2[16]).withSpring;
   items10[2] = tmp12;
   items10[3] = PUSH_TO_TALK_PIP_PHYSICS;
   items10[4] = tmp(tmp2[17]).getVoicePanelPIPBorderRadius;
-  items10[5] = pIPState;
-  items10[6] = isDockEnabled;
+  items10[5] = width;
+  items10[6] = height;
+  items10[7] = isDockEnabled;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
   c4 = undefined;
   c5 = undefined;
-  [tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44] = items10;
+  let c6;
+  [tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45] = items10;
   class VoicePanelPIPPushToTalkOverlayTsx3 {
     constructor() {
       let num = 0;
@@ -236,13 +242,13 @@ export default function VoicePanelPIPPushToTalkOverlay() {
       if (_undefined.get()) {
         num = 0.5;
       }
-      const obj = { opacity: tmp(num, c2), borderRadius: _undefined2(_undefined3.width, _undefined3.height, c5) };
+      const obj = { opacity: tmp(num, c2), borderRadius: _undefined2(c4, c5, c6) };
       return obj;
     }
   }
-  const items11 = [tmp39, tmp40, tmp41, tmp42, tmp43, tmp44];
+  const items11 = [tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45];
   VoicePanelPIPPushToTalkOverlayTsx3.__closure = items11;
-  VoicePanelPIPPushToTalkOverlayTsx3.__workletHash = 566617135577;
+  VoicePanelPIPPushToTalkOverlayTsx3.__workletHash = 2448236130450;
   VoicePanelPIPPushToTalkOverlayTsx3.__initData = tmp38;
   const items12 = [tmp14];
   const animatedStyle3 = useAnimatedStyle3(VoicePanelPIPPushToTalkOverlayTsx3);
@@ -267,7 +273,7 @@ export default function VoicePanelPIPPushToTalkOverlay() {
     const items = [closure_17, , ];
     const onEnd = TapResult.maxDistance(30).onEnd;
     TapResult.maxDistance(30);
-    items[1] = _mod1712.scheduleOnRN;
+    items[1] = _mod1715.scheduleOnRN;
     items[2] = closure_1;
     let c0;
     let c1;
@@ -295,7 +301,7 @@ export default function VoicePanelPIPPushToTalkOverlay() {
     const result = maxPointersResult.shouldCancelWhenOutside(false);
     const items2 = [closure_18, , ];
     const onBegin = result.onBegin;
-    items2[1] = _mod1712.scheduleOnRN;
+    items2[1] = _mod1715.scheduleOnRN;
     items2[2] = closure_1;
     c0 = undefined;
     c1 = undefined;
@@ -313,7 +319,7 @@ export default function VoicePanelPIPPushToTalkOverlay() {
     const items4 = [closure_19, , ];
     const onFinalize = onBegin(VoicePanelPIPPushToTalkOverlayTsx5).onFinalize;
     onBegin(VoicePanelPIPPushToTalkOverlayTsx5);
-    items4[1] = _mod1712.scheduleOnRN;
+    items4[1] = _mod1715.scheduleOnRN;
     items4[2] = closure_1;
     c0 = undefined;
     c1 = undefined;

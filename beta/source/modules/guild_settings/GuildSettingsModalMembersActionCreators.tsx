@@ -1,12 +1,12 @@
-// Module ID: 12528
-// Function ID: 12529
+// Module ID: 12990
+// Function ID: 12991
 // Name: GuildSettingsModalMembersActionCreators
-// Dependencies: [1071, 572, 1287, 1113, 2]
+// Dependencies: [1071, 572, 1289, 1114, 2]
 
-// Module 12528 (GuildSettingsModalMembersActionCreators)
+// Module 12990 (GuildSettingsModalMembersActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl4 from "intl" /* 1113 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+import intl4 from "intl" /* 1114 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -73,12 +73,12 @@ let obj = {
       const intl = intl4.intl;
       let stringResult = intl.string(intl4.t["5LO/Ss"]);
       if (null != userId) {
-        const intl2 = tmp(1113).intl;
-        stringResult = intl2.string(tmp(1113).t.rJfW6S);
+        const intl2 = tmp(1114).intl;
+        stringResult = intl2.string(tmp(1114).t.rJfW6S);
       }
       if (403 === status.status) {
-        const intl3 = tmp(1113).intl;
-        stringResult = intl3.formatToMarkdownString(tmp(1113).t.Izf9jO, {});
+        const intl3 = tmp(1114).intl;
+        stringResult = intl3.formatToMarkdownString(tmp(1114).t.Izf9jO, {});
       }
       const obj = DispatcherDefault;
       obj.dispatch({ type: "GUILD_SETTINGS_MODAL_MEMBERS_CHANGE_NICKNAME_FAILURE", error: stringResult });

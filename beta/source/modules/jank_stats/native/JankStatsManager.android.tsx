@@ -1,14 +1,14 @@
-// Module ID: 20450
-// Function ID: 20451
+// Module ID: 20778
+// Function ID: 20779
 // Name: JankStatsManager
-// Dependencies: [1071, 7620, 20451, 1258, 9759, 2]
+// Dependencies: [1071, 7783, 20779, 1259, 9950, 2]
 
-// Module 20450 (JankStatsManager)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9759 */;
-import react_nativeDefault from "react-native" /* 20451 */;
+// Module 20778 (JankStatsManager)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import TTIAnalyticsUtils from "TTIAnalyticsUtils" /* 9950 */;
+import react_nativeDefault from "react-native" /* 20779 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -75,7 +75,7 @@ class JankStatsManager extends AutomaticLifecycleManager {
     const tmp4 = 0 === report.totalFrameCount && 0 === report.frameMetricsTotalFrameCount;
     if (!tmp4) {
       const obj4 = { version: 2, trigger: background };
-      const track = tmp(1258).track;
+      const track = tmp(1259).track;
       const ANDROID_JANK_STATS = constants2.ANDROID_JANK_STATS;
       AnalyticsUtilsDefault;
       const obj3 = TTIAnalyticsUtils;

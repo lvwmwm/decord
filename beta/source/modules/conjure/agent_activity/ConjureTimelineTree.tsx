@@ -1,16 +1,16 @@
-// Module ID: 19284
-// Function ID: 19285
+// Module ID: 19596
+// Function ID: 19597
 // Name: ConjureTimelineTree
-// Dependencies: [32, 4381, 1113, 2]
+// Dependencies: [32, 4497, 1114, 2]
 // Exports: currentStepLine, describeNode, endsWithStreamedMessage, latestTodos, streamedContent, streamedMessages, turnLifecycle, turnSegments
 
-// Module 19284 (ConjureTimelineTree)
-import intl2 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
+// Module 19596 (ConjureTimelineTree)
+import intl2 from "intl" /* 1114 */;
+import _modDef4497 from "module_4497" /* 4497 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
-let error, map, map1, set, set2;
+let error, map, map1, map2, set, set2;
 
 function isLegacyControlLineNode(label_key) {
   label_key = undefined;
@@ -151,7 +151,7 @@ function buildTimelineTree(steps, arg1) {
   map = new Map();
   map1 = new Map();
   let sum1 = 0;
-  const map2 = new Map();
+  map2 = new Map();
   const map3 = new Map();
   const segmentOf = scanTurnColumn(steps).segmentOf;
   scanTurnColumn = cancelledLaneIds(steps);
@@ -617,7 +617,7 @@ function isTurnWorkFrame(task_id) {
   }
   return tmp;
 }
-let obj = { healthcheck_failed: _modDef4381.iwOTgo, preview_ready: _modDef4381.okkgSB, working: _modDef4381.t8skVB, error: _modDef4381.avt0ax, error_service_unavailable: _modDef4381.yreXyD, error_rate_limited: _modDef4381.d8lNBq, error_timeout: _modDef4381.t1R7Rt, error_usage_limit: _modDef4381["9zBM8L"], error_internal_error: _modDef4381.ZnbiGS };
+let obj = { healthcheck_failed: _modDef4497.iwOTgo, preview_ready: _modDef4497.okkgSB, working: _modDef4497.t8skVB, error: _modDef4497.avt0ax, error_service_unavailable: _modDef4497.yreXyD, error_rate_limited: _modDef4497.d8lNBq, error_timeout: _modDef4497.t1R7Rt, error_usage_limit: _modDef4497["9zBM8L"], error_internal_error: _modDef4497.ZnbiGS };
 const weakMap = new WeakMap();
 const weakMap1 = new WeakMap();
 let result = size.fileFinishedImporting("modules/conjure/agent_activity/ConjureTimelineTree.tsx");
@@ -642,7 +642,7 @@ export function describeNode(currentStepResult) {
   const intl = intl2.intl;
   const string = intl.string;
   if (t8skVB == null) {
-    t8skVB = _modDef4381.t8skVB;
+    t8skVB = _modDef4497.t8skVB;
   }
   return string(t8skVB);
 }
@@ -690,7 +690,7 @@ export function currentStepLine(steps) {
     const intl = intl2.intl;
     const string = intl.string;
     if (t8skVB == null) {
-      t8skVB = _modDef4381.t8skVB;
+      t8skVB = _modDef4497.t8skVB;
     }
     labelText = string(t8skVB);
   } else {

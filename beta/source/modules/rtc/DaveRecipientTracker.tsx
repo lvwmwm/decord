@@ -1,10 +1,10 @@
-// Module ID: 5552
-// Function ID: 5553
+// Module ID: 5701
+// Function ID: 5702
 // Name: DaveRecipientTracker
-// Dependencies: [5455, 2]
+// Dependencies: [5604, 2]
 
-// Module 5552 (DaveRecipientTracker)
-import TimeUtils from "TimeUtils" /* 5455 */;
+// Module 5701 (DaveRecipientTracker)
+import TimeUtils from "TimeUtils" /* 5604 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, set;
@@ -142,12 +142,12 @@ class DaveRecipientTracker {
       return self.summary;
     }
   }
-  isPresent(item) {
+  isPresent(arg0) {
     const voiceStateUsers = this.voiceStateUsers;
-    let hasItem = voiceStateUsers.has(item);
+    let hasItem = voiceStateUsers.has(arg0);
     if (!hasItem) {
       const connectedUsers = this.connectedUsers;
-      hasItem = connectedUsers.has(item);
+      hasItem = connectedUsers.has(arg0);
     }
     return hasItem;
   }

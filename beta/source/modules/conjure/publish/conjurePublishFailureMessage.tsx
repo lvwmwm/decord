@@ -1,13 +1,13 @@
-// Module ID: 10871
-// Function ID: 10872
+// Module ID: 11071
+// Function ID: 11072
 // Name: conjurePublishFailureMessage
-// Dependencies: [1113, 4381, 1340, 2]
+// Dependencies: [1114, 4497, 1342, 2]
 // Exports: conjurePublishSaveErrorMessage, default
 
-// Module 10871 (conjurePublishFailureMessage)
-import intl4 from "intl" /* 1113 */;
-import V8APIError from "V8APIError" /* 1340 */;
-import _modDef4381 from "module_4381" /* 4381 */;
+// Module 11071 (conjurePublishFailureMessage)
+import intl4 from "intl" /* 1114 */;
+import V8APIError from "V8APIError" /* 1342 */;
+import _modDef4497 from "module_4497" /* 4497 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/publish/conjurePublishFailureMessage.tsx");
@@ -21,10 +21,10 @@ export default function conjurePublishFailureMessage(detail) {
     let stringResult;
     if (20088 === detail.code) {
       const intl2 = intl4.intl;
-      stringResult = intl2.string(_modDef4381.UXEDPw);
+      stringResult = intl2.string(_modDef4497.UXEDPw);
     } else {
       const intl = intl4.intl;
-      stringResult = intl.string(_modDef4381.gMWZeG);
+      stringResult = intl.string(_modDef4497.gMWZeG);
     }
     trimmed = stringResult;
   }
@@ -40,7 +40,7 @@ export function conjurePublishSaveErrorMessage(status) {
   if (typeof status === "number") {
     if (status >= 500) {
       const intl3 = intl4.intl;
-      return intl3.string(_modDef4381.Fi7boI);
+      return intl3.string(_modDef4497.Fi7boI);
     }
   }
   if (status instanceof V8APIError.APIError) {
@@ -66,8 +66,8 @@ export function conjurePublishSaveErrorMessage(status) {
         }
         return trimmed1;
       }
-      const intl2 = tmp2(1113).intl;
-      trimmed1 = intl2.string(_modDef4381.Fi7boI);
+      const intl2 = tmp2(1114).intl;
+      trimmed1 = intl2.string(_modDef4497.Fi7boI);
     } catch (err) {
     }
   } else {
@@ -80,7 +80,7 @@ export function conjurePublishSaveErrorMessage(status) {
         try {
           const obj = { body, status: num };
           num = 400;
-          const APIError = tmp2(1340).APIError;
+          const APIError = tmp2(1342).APIError;
           if (typeof status === "number") {
             num = status;
           }
@@ -108,7 +108,7 @@ export function conjurePublishSaveErrorMessage(status) {
         }
       }
     }
-    const intl = tmp2(1113).intl;
-    return intl.string(_modDef4381.Fi7boI);
+    const intl = tmp2(1114).intl;
+    return intl.string(_modDef4497.Fi7boI);
   }
 }

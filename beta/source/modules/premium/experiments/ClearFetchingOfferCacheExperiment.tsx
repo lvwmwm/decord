@@ -1,10 +1,10 @@
-// Module ID: 15313
-// Function ID: 15314
+// Module ID: 15653
+// Function ID: 15654
 // Name: ClearFetchingOfferCacheExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1456, 2]
 
-// Module 15313 (ClearFetchingOfferCacheExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 15653 (ClearFetchingOfferCacheExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const apexExperiment = ApexExperiment.createApexExperiment({ kind: "user", name: "2026-12-clear-fetching-offer-cache", defaultConfig: false, variations: { 0: false, 1: true } });

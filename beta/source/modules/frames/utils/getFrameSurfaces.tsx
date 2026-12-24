@@ -1,15 +1,15 @@
-// Module ID: 12271
-// Function ID: 12272
+// Module ID: 11197
+// Function ID: 11198
 // Name: getFrameSurfaces
-// Dependencies: [1071, 12272, 2157, 5436, 7906, 2]
+// Dependencies: [1071, 11198, 2160, 5579, 8078, 2]
 // Exports: canOpenFrame, isFrameApp
 
-// Module 12271 (getFrameSurfaces)
+// Module 11197 (getFrameSurfaces)
 import Constants from "Constants" /* 1071 */;
-import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2157 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7906 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12272 */;
+import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2160 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 8078 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 11198 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -20,7 +20,7 @@ function getFrameSurfaces(application) {
     const obj5 = AppLauncherUtils;
     if (obj5.isRealApplication(application)) {
       const tmp19Result = EmbeddedSurfaceUtils;
-      let result = tmp19Result.supportsEmbeddedSurface(application, tmp19(5436).EmbeddedSurfaceType.MAIN);
+      let result = tmp19Result.supportsEmbeddedSurface(application, tmp19(5579).EmbeddedSurfaceType.MAIN);
       if (result) {
         const tmp19Result2 = ApplicationFlagUtils;
         result = tmp19Result2.hasApplicationFlag(application, ApplicationFlags.CONTEXTLESS_ACTIVITY);

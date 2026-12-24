@@ -1,137 +1,26 @@
-// Module ID: 19236
-// Function ID: 19237
+// Module ID: 19521
+// Function ID: 19522
 // Name: conjureAdminUnpublish
-// Dependencies: [5, 19, 2171, 7852, 5174, 5115, 5176, 1389, 5423, 7851, 504, 7862, 12545, 2]
-// Exports: conjureAdminUnpublishTarget, loadConjureAdminUnpublishLookup, useConjureAdminUnpublishLookup, useConjureAdminUnpublishTarget
+// Dependencies: [5, 19, 2174, 8023, 5327, 5260, 5328, 1392, 5550, 8022, 504, 8033, 11154, 2]
+// Exports: conjureAdminUnpublishTarget, useConjureAdminUnpublishLookup, useConjureAdminUnpublishTarget
 
-// Module 19236 (conjureAdminUnpublish)
-import ConjureProjectStore2 from "ConjureProjectStore" /* 5423 */;
-import conjureAppInServer from "conjureAppInServer" /* 7851 */;
+// Module 19521 (conjureAdminUnpublish)
+import ConjureProjectStore2 from "ConjureProjectStore" /* 5550 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
-import UserProfileStore from "UserProfileStore" /* 7852 */;
-import GuildChannelStore from "GuildChannelStore" /* 5174 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import UserStore from "UserStore" /* 1389 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
+import UserProfileStore from "UserProfileStore" /* 8023 */;
+import GuildChannelStore from "GuildChannelStore" /* 5327 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 const ConjureProjectStore = ConjureProjectStore2;
-let _require, c1, c2;
+let _require, c1, c2, guild;
 
-const f119053 = () => {
-  project = null;
-  const tmp = readUnknownBotUserId;
-  if (null != closure_0) {
-    project = project.getProject(tmp2);
-  }
-  return tmp(project);
-};
-function readUnknownBotUserId(guild_id) {
-  guild_id = undefined;
-  if (guild_id != null) {
-    guild_id = guild_id.guild_id;
-  }
-  let guild = null;
-  if (null != guild_id) {
-    guild = GuildStore.getGuild(guild_id.guild_id);
-  }
-  if (null != guild_id) {
-    if (null != guild) {
-      if (!isProjectOwner(guild_id)) {
-        const supported_surfaces = guild_id.supported_surfaces;
-        let num;
-        if (supported_surfaces != null) {
-          num = supported_surfaces.length;
-        }
-        if (num == null) {
-          num = 0;
-        }
-        if (0 === num) {
-          return null;
-        } else {
-          obj = conjureAppInServer;
-          if ("in_server" === obj.readConjureAppServerPresence(guild_id)) {
-            return null;
-          } else {
-            const tmp4Result = conjureAppInServer;
-            const result = tmp4Result.conjureProductionBotUserId(guild_id);
-            let tmp8 = null;
-            if (null == UserProfileStore.getMutualGuilds(result)) {
-              let tmp9 = null;
-              const tmp4Result2 = conjureAppInServer;
-              if (tmp4Result2.canRemoveConjureBot(guild, result)) {
-                tmp9 = result;
-              }
-              tmp8 = tmp9;
-            }
-            return tmp8;
-          }
-        }
-      }
-    }
-  }
-  return null;
-}
-let obj = function _loadConjureAdminUnpublishLookup() {
-  obj = _asyncToGenerator(async (arg0, value) => {
-    let closure_0 = arg0;
-    if (c1 === 2) {
-      c1 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp2 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "JSON", done: "+95" };
-      }
-    } else {
-      try {
-        c1 = 2;
-        if (0 === c2) {
-          if (arg0 === 1) {
-            c1 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c1 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
-          } else {
-            const tmp6 = readUnknownBotUserId(closure_0);
-            if (null != tmp6) {
-              c2 = 1;
-              c1 = 1;
-              const obj4 = { value: loadBotServers(tmp6), done: false };
-              return obj4;
-            }
-          }
-        } else if (arg0 === 1) {
-          c1 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c1 = 3;
-          obj = { value, done: true };
-          return obj;
-        }
-        c1 = 3;
-        return { value: "JSON", done: "+95" };
-      } catch (tmp9) {
-        c1 = 3;
-        throw tmp9;
-      }
-    }
-  });
-  return obj(...arguments);
-};
-function loadBotServers() {
-  return obj(...arguments);
-}
-obj = function _loadBotServers() {
+let obj = function _loadBotServers() {
   obj = _asyncToGenerator(async (arg0, value) => {
     let obj2;
     let closure_0 = arg0;
@@ -145,7 +34,7 @@ obj = function _loadBotServers() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -182,7 +71,7 @@ obj = function _loadBotServers() {
             c3 = 0;
           }
           c1 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp7) {
         if (0 === c3) {
@@ -212,32 +101,136 @@ export function conjureAdminUnpublishTarget(project, removeTarget) {
   }
   return tmp;
 }
-export function useConjureAdminUnpublishLookup(projectId) {
+export function useConjureAdminUnpublishLookup(id) {
   let stateFromStores;
-  _require = projectId;
+  _require = id;
   const items = [ConjureProjectStore, UserStore, GuildStore, GuildChannelStore, ApplicationStore, UserProfileStore, PermissionStore];
-  const items1 = [projectId];
+  const items1 = [id];
   obj = require("get initialized");
-  stateFromStores = obj.useStateFromStores(items, f119053, items1);
+  stateFromStores = obj.useStateFromStores(items, () => {
+    project = null;
+    if (null != closure_0) {
+      project = project.getProject(tmp);
+    }
+    let guild_id;
+    if (project != null) {
+      guild_id = project.guild_id;
+    }
+    guild = null;
+    if (null != guild_id) {
+      guild = guild.getGuild(project.guild_id);
+    }
+    let tmp7 = null;
+    if (null != project) {
+      tmp7 = null;
+      if (null != guild) {
+        tmp7 = null;
+        if (!isProjectOwner(project)) {
+          const supported_surfaces = project.supported_surfaces;
+          let num;
+          if (supported_surfaces != null) {
+            num = supported_surfaces.length;
+          }
+          if (num == null) {
+            num = 0;
+          }
+          tmp7 = null;
+          if (0 !== num) {
+            tmp7 = null;
+            obj = closure_0(conjureRemoveTarget[9]);
+            if ("in_server" !== obj.readConjureAppServerPresence(project)) {
+              const tmp9Result = closure_0(conjureRemoveTarget[9]);
+              const result = tmp9Result.conjureProductionBotUserId(project);
+              let tmp13 = null;
+              if (null == mutualGuilds.getMutualGuilds(result)) {
+                let tmp14 = null;
+                const tmp9Result2 = closure_0(conjureRemoveTarget[9]);
+                if (tmp9Result2.canRemoveConjureBot(guild, result)) {
+                  tmp14 = result;
+                }
+                tmp13 = tmp14;
+              }
+              tmp7 = tmp13;
+            }
+          }
+        }
+      }
+    }
+    return tmp7;
+  }, items1);
   const items2 = [stateFromStores];
   const effect = react.useEffect(() => {
+    function loadBotServers() {
+      return closure_1_12(...arguments);
+    }
     if (null != stateFromStores) {
       loadBotServers(tmp);
     }
   }, items2);
 }
-export function loadConjureAdminUnpublishLookup() {
-  return obj(...arguments);
-}
 export function useConjureAdminUnpublishTarget(id) {
   let conjureRemoveTarget;
+  let mutualGuilds;
   _require = id;
+  obj = require("get initialized");
   const items = [ConjureProjectStore, UserStore, GuildStore, GuildChannelStore, ApplicationStore, UserProfileStore, PermissionStore];
   const items1 = [id];
-  obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f119053, items1);
+  const stateFromStores = obj.useStateFromStores(items, () => {
+    project = null;
+    if (null != closure_0) {
+      project = project.getProject(tmp);
+    }
+    let guild_id;
+    if (project != null) {
+      guild_id = project.guild_id;
+    }
+    guild = null;
+    if (null != guild_id) {
+      guild = guild.getGuild(project.guild_id);
+    }
+    let tmp7 = null;
+    if (null != project) {
+      tmp7 = null;
+      if (null != guild) {
+        tmp7 = null;
+        if (!isProjectOwner(project)) {
+          const supported_surfaces = project.supported_surfaces;
+          let num;
+          if (supported_surfaces != null) {
+            num = supported_surfaces.length;
+          }
+          if (num == null) {
+            num = 0;
+          }
+          tmp7 = null;
+          if (0 !== num) {
+            tmp7 = null;
+            obj = closure_0(conjureRemoveTarget[9]);
+            if ("in_server" !== obj.readConjureAppServerPresence(project)) {
+              const tmp9Result = closure_0(conjureRemoveTarget[9]);
+              const result = tmp9Result.conjureProductionBotUserId(project);
+              let tmp13 = null;
+              if (null == mutualGuilds.getMutualGuilds(result)) {
+                let tmp14 = null;
+                const tmp9Result2 = closure_0(conjureRemoveTarget[9]);
+                if (tmp9Result2.canRemoveConjureBot(guild, result)) {
+                  tmp14 = result;
+                }
+                tmp13 = tmp14;
+              }
+              tmp7 = tmp13;
+            }
+          }
+        }
+      }
+    }
+    return tmp7;
+  }, items1);
   const items2 = [stateFromStores];
   const effect = react.useEffect(() => {
+    function loadBotServers() {
+      return closure_1_12(...arguments);
+    }
     if (null != stateFromStores) {
       loadBotServers(tmp);
     }

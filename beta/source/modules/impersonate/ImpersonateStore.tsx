@@ -1,19 +1,19 @@
-// Module ID: 5149
-// Function ID: 5150
+// Module ID: 5302
+// Function ID: 5303
 // Name: ImpersonateStore
-// Dependencies: [5150, 5115, 1071, 1081, 11, 5155, 1407, 504, 2167, 572, 2]
+// Dependencies: [5303, 5260, 1071, 1081, 11, 5308, 1410, 504, 2170, 572, 2]
 
-// Module 5149 (ImpersonateStore)
+// Module 5302 (ImpersonateStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import FlagUtilsAll from "FlagUtils" /* 1407 */;
-import FunctionUtils from "FunctionUtils" /* 2167 */;
-import ImpersonateTypes from "ImpersonateTypes" /* 5155 */;
-import GuildRoleStore from "GuildRoleStore" /* 5150 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import FlagUtilsAll from "FlagUtils" /* 1410 */;
+import FunctionUtils from "FunctionUtils" /* 2170 */;
+import ImpersonateTypes from "ImpersonateTypes" /* 5308 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
+import GuildStore from "GuildStore" /* 5260 */;
 import size from "module_2" /* 2 */;
 
 const GuildSettingsSections = Constants.GuildSettingsSections;
@@ -183,7 +183,7 @@ let obj = {
     if (null != guildId) {
       if (null != closure_8[guildId]) {
         if (null != closure_8[guildId]) {
-          if (closure_8[guildId].type === overrides(5155).ImpersonateType.NEW_MEMBER) {
+          if (closure_8[guildId].type === overrides(5308).ImpersonateType.NEW_MEMBER) {
             optInChannels = tmp4.optInChannels;
             if (optInChannels == null) {
               let tmp = globalThis;
@@ -271,7 +271,7 @@ let obj = {
           }, {});
         }
         flag = true;
-        const tmp3 = null != flags && tmp2.type === guildId(5155).ImpersonateType.NEW_MEMBER;
+        const tmp3 = null != flags && tmp2.type === guildId(5308).ImpersonateType.NEW_MEMBER;
         if (tmp3) {
           closure_8[guildId].memberOptions.flags = flags;
           flag = true;

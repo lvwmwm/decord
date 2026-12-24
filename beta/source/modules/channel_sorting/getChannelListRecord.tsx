@@ -1,14 +1,14 @@
-// Module ID: 13897
-// Function ID: 13898
+// Module ID: 14298
+// Function ID: 14299
 // Name: getChannelListRecord
-// Dependencies: [5093, 5174, 1071, 5118, 2]
+// Dependencies: [5248, 5327, 1071, 5268, 2]
 // Exports: default
 
-// Module 13897 (getChannelListRecord)
+// Module 14298 (getChannelListRecord)
 import Constants from "Constants" /* 1071 */;
-import FavoritesUtils from "FavoritesUtils" /* 5118 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildChannelStore_mod from "GuildChannelStore" /* 5174 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5268 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildChannelStore_mod from "GuildChannelStore" /* 5327 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -23,8 +23,8 @@ export default function getChannelListRecord(guildId, id) {
   let closure_0 = id;
   if (null != guildId) {
     if (null != id) {
-      const obj = FavoritesUtils;
-      if (obj.isFavoritesGuildId(guildId)) {
+      const obj = PseudoGuildLookup;
+      if (obj.isPseudoGuildViewId(guildId)) {
         const channels = GuildChannelStore.getChannels(guildId);
         const arr = channels[_false];
         let found = arr.find((channel) => channel.channel.id === closure_0);

@@ -1,15 +1,15 @@
-// Module ID: 20544
-// Function ID: 20545
+// Module ID: 20834
+// Function ID: 20835
 // Name: showOverdueRemindersToast
-// Dependencies: [11613, 11610, 5953, 1113, 5980, 2]
+// Dependencies: [12033, 12030, 6114, 1114, 6141, 2]
 // Exports: showOverdueRemindersToast
 
-// Module 20544 (showOverdueRemindersToast)
-import intl2 from "intl" /* 1113 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import ClockIcon from "ClockIcon" /* 5980 */;
-import MessageRemindersSeenStorage from "MessageRemindersSeenStorage" /* 11610 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11613 */;
+// Module 20834 (showOverdueRemindersToast)
+import intl2 from "intl" /* 1114 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import ClockIcon from "ClockIcon" /* 6141 */;
+import MessageRemindersSeenStorage from "MessageRemindersSeenStorage" /* 12030 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 12033 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/saved_messages/message_reminders/native/showOverdueRemindersToast.tsx");
@@ -28,7 +28,7 @@ export function showOverdueRemindersToast() {
       const obj3 = { text: intl.formatToPlainString(intl2.t.yBmFPA, obj4), icon: ClockIcon.ClockIcon, position: "bottom", duration: 5000 };
       const open = ToastActionCreatorsDefault.open;
       ToastActionCreatorsDefault;
-      intl = tmp3(1113).intl;
+      intl = tmp3(1114).intl;
       obj4 = { count: overdueMessageReminderCount };
       open("overdue-message-reminders", obj3);
     }

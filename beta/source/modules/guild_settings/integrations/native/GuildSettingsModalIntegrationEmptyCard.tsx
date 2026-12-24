@@ -1,14 +1,14 @@
-// Module ID: 20674
-// Function ID: 20675
+// Module ID: 20965
+// Function ID: 20966
 // Name: GuildSettingsModalIntegrationEmptyCard
-// Dependencies: [19, 21, 5244, 6859, 5762, 2]
+// Dependencies: [19, 21, 5396, 7022, 5923, 2]
 // Exports: default
 
-// Module 20674 (GuildSettingsModalIntegrationEmptyCard)
+// Module 20965 (GuildSettingsModalIntegrationEmptyCard)
 import Fragment from "Fragment" /* 21 */;
-import Card_Card from "Card/Card" /* 6859 */;
+import Card_Card from "Card/Card" /* 7022 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;

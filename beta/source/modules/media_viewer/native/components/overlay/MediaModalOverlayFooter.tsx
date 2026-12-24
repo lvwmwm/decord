@@ -1,34 +1,34 @@
-// Module ID: 14794
-// Function ID: 14795
+// Module ID: 15185
+// Function ID: 15186
 // Name: MediaModalOverlayFooter
-// Dependencies: [32, 19, 17, 21, 5244, 575, 1659, 11934, 5788, 1188, 14795, 7024, 1712, 7625, 7658, 14796, 14786, 2]
+// Dependencies: [32, 19, 17, 21, 5396, 575, 9132, 1662, 12364, 5949, 1189, 15186, 7187, 1715, 7788, 7821, 15187, 15177, 2]
 // Exports: MediaModalOverlayFooter
 
-// Module 14794 (MediaModalOverlayFooter)
+// Module 15185 (MediaModalOverlayFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import useMessagePreviewHeight from "useMessagePreviewHeight" /* 11934 */;
+import native from "native" /* 1189 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import useMessagePreviewHeight from "useMessagePreviewHeight" /* 12364 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
-let closure_0, closure_1, closure_2, flag, flag2, flag3, num3, obj1, result2, result3, set, str, str2, tmp23, tmp39, translationY;
+let closure_0, closure_1, closure_2, flag, flag2, flag3, obj1, obj4, result2, result3, set, str, str2, tmp23, tmp39, translationY;
 
 let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp;
 let tmp3;
-const _mod1659 = tmp(1659);
+const _mod1662 = tmp(1662);
 let View = react_native.View;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
-let obj = { drawerContainer: { overflow: "hidden", backgroundColor: "backgroundColor" }, drawerHeaderTab: obj2, drawerHeader: { backgroundColor: "isArray" }, messagePreviewContainer: { marginLeft: 6 }, thumbnailsContainer: { paddingTop: 8 } };
+let obj = { drawerContainer: { overflow: "hidden", backgroundColor: "code" }, drawerHeaderTab: obj2, drawerHeader: { backgroundColor: "isArray" }, messagePreviewContainer: { marginLeft: 6 }, thumbnailsContainer: { paddingTop: 8 } };
 obj2 = { width: 40, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_600 };
 let closure_8 = createStyles.createStyles(obj);
 let c9 = -1;
@@ -42,7 +42,7 @@ clamp.__initData = tmp3;
 let closure_11 = { code: "(function MediaModalOverlayFooterTsx2(){let[animationState,NONE,isCollapsed]=this.__closure;animationState.set(NONE);isCollapsed.set(false);})" };
 let closure_12 = { code: "(function MediaModalOverlayFooterTsx3(){let[animationState,NONE,isCollapsed]=this.__closure;animationState.set(NONE);isCollapsed.set(true);})" };
 let closure_13 = { code: "(function MediaModalOverlayFooterTsx4(){let[minFooterHeight,animationState,DRAWER_PANNING,animationDriver,COLLAPSED,interpolate,EXPANDED,EXPANDED_MORE,expandedHeight,MAX_DRAWER_VERTICAL_DRAG]=this.__closure;return{height:minFooterHeight>0&&(animationState.get()===DRAWER_PANNING||animationDriver.get()!==COLLAPSED)?interpolate(animationDriver.get(),[COLLAPSED,EXPANDED,EXPANDED_MORE],[minFooterHeight,Math.max(expandedHeight,minFooterHeight),Math.max(expandedHeight,minFooterHeight)+MAX_DRAWER_VERTICAL_DRAG],'clamp'):undefined,justifyContent:'flex-start'};})" };
-let closure_14 = { code: "(function MediaModalOverlayFooterTsx5(){let[interpolate,animationDriver,COLLAPSED,EXPANDED,thumbnailsElementHeight]=this.__closure;return{opacity:interpolate(animationDriver.get(),[COLLAPSED,EXPANDED],[1,0],'clamp'),height:interpolate(animationDriver.get(),[EXPANDED,COLLAPSED],[0,thumbnailsElementHeight],'clamp')};})" };
+let closure_14 = { code: "(function MediaModalOverlayFooterTsx5(){let[interpolate,animationDriver,COLLAPSED,EXPANDED,THUMBNAILS_HEIGHT]=this.__closure;return{opacity:interpolate(animationDriver.get(),[COLLAPSED,EXPANDED],[1,0],'clamp'),height:interpolate(animationDriver.get(),[EXPANDED,COLLAPSED],[0,THUMBNAILS_HEIGHT],'clamp')};})" };
 let closure_15 = { code: "(function MediaModalOverlayFooterTsx6(){let[interpolate,animationDriver,COLLAPSED,EXPANDED]=this.__closure;return{height:interpolate(animationDriver.get(),[COLLAPSED,EXPANDED],[0,24],'clamp')};})" };
 let closure_16 = { code: "(function MediaModalOverlayFooterTsx7(){let[r,g,b,interpolate,animationDriver,COLLAPSED,EXPANDED,a,DISMISSED]=this.__closure;return{backgroundColor:\"rgba(\"+r+\", \"+g+\", \"+b+\", \"+interpolate(animationDriver.get(),[COLLAPSED,EXPANDED],[a,1],'clamp')+\")\",paddingVertical:interpolate(animationDriver.get(),[COLLAPSED,EXPANDED],[8,0],'clamp'),transform:[{translateY:interpolate(animationDriver.get(),[DISMISSED,COLLAPSED],[100,0],'clamp')}]};})" };
 let closure_17 = { code: "(function MediaModalOverlayFooterTsx8(){let[scheduleOnRN,onFullViewToggled]=this.__closure;scheduleOnRN(onFullViewToggled);})" };
@@ -66,13 +66,16 @@ export function MediaModalOverlayFooter(channelId) {
   let items25;
   let items27;
   let items28;
+  let num2;
   let obj11;
-  let obj13;
+  let obj3;
   let obj6;
-  let obj8;
+  let obj9;
   let overlayEnabled;
   let r;
   let syncer;
+  let tmp17;
+  let tmp18;
   let tmp28;
   let tmp29;
   let tmp30;
@@ -114,23 +117,23 @@ export function MediaModalOverlayFooter(channelId) {
   let tmp = closure_8();
   const onFullViewToggled = channelId.onFullViewToggled;
   ({ overlayEnabled, syncer } = channelId);
-  let tmp86Result = syncer.sources.length > 1;
-  let num = 20;
+  let tmp2 = onFullViewToggled;
+  const tmp3 = num2;
   const sliderElement = channelId.sliderElement;
-  if (tmp86Result) {
+  let obj = onFullViewToggled(num2[6]);
+  const hasThumbnails = obj.useHasThumbnails(syncer);
+  let num = 20;
+  if (hasThumbnails) {
     num = 60;
   }
-  let num2 = 0;
-  if (tmp86Result) {
+  num2 = 0;
+  if (hasThumbnails) {
     num2 = 60;
   }
-  const tmp3 = onFullViewToggled;
-  let tmp4 = num2;
-  let obj = onFullViewToggled(num2[6]);
-  const sharedValue = obj.useSharedValue(true);
-  let obj2 = onFullViewToggled(num2[6]);
-  const sharedValue1 = obj2.useSharedValue(first2);
-  let obj3 = sharedValue1;
+  const tmp2Result = tmp2(tmp3[7]);
+  const sharedValue = tmp2Result.useSharedValue(true);
+  const tmp2Result8 = tmp2(tmp3[7]);
+  const sharedValue1 = tmp2Result8.useSharedValue(first2);
   const tmp7 = sharedValue;
   const tmp8 = sharedValue(sharedValue1.useState(false), 2);
   const full = tmp8[0];
@@ -144,23 +147,25 @@ export function MediaModalOverlayFooter(channelId) {
   const tmp15 = tmp13[1];
   const easing2 = tmp15;
   let tmp16 = sharedValue(sharedValue1.useState(0), 2);
-  const first3 = tmp16[0];
-  const tmp18 = tmp16[1];
-  closure_12 = tmp18;
-  let items = [first3, first2];
-  const effect = sharedValue1.useEffect(() => {
+  [tmp17, tmp18] = tmp16;
+  let num3 = 0;
+  if (tmp17 > 0) {
+    num3 = tmp17 + num2;
+  }
+  let items = [num3, first2];
+  const effect = obj4.useEffect(() => {
     const obj = useMessagePreviewHeight;
-    const obj2 = { collapsedHeight: first3, expandedHeight: first2 };
+    const obj2 = { collapsedHeight: num3, expandedHeight: first2 };
     const result = obj.setMesssagePreviewHeight(obj2);
   }, items);
   let items1 = [full, onFullViewToggled];
-  const effect1 = sharedValue1.useEffect(() => {
+  const effect1 = obj4.useEffect(() => {
     onFullViewToggled(first);
   }, items1);
-  const obj4 = onFullViewToggled(num2[6]);
-  const sharedValue2 = obj4.useSharedValue(0);
+  const tmp2Result9 = tmp2(tmp3[7]);
+  const sharedValue2 = tmp2Result9.useSharedValue(0);
   let items2 = [sharedValue2, sharedValue1, sharedValue];
-  const callback = sharedValue1.useCallback(() => {
+  const callback = obj4.useCallback(() => {
     let tmp5;
     let tmp6;
     let tmp7;
@@ -189,7 +194,7 @@ export function MediaModalOverlayFooter(channelId) {
     let result1 = set(withTiming(1, obj, "respect-motion-settings", MediaModalOverlayFooterTsx2));
   }, items2);
   let items3 = [sharedValue2, sharedValue1, sharedValue];
-  const callback1 = sharedValue1.useCallback(() => {
+  const callback1 = obj4.useCallback(() => {
     let tmp5;
     let tmp6;
     let tmp7;
@@ -218,7 +223,7 @@ export function MediaModalOverlayFooter(channelId) {
     let result1 = set(withTiming(0, obj, "respect-motion-settings", MediaModalOverlayFooterTsx3));
   }, items3);
   let items4 = [sharedValue1, sharedValue, first2, first1, callback, callback1];
-  const callback2 = sharedValue1.useCallback(() => {
+  const callback2 = obj4.useCallback(() => {
     if (sharedValue1.get() === c9) {
       let value = sharedValue.get();
       const obj = sharedValue;
@@ -236,16 +241,16 @@ export function MediaModalOverlayFooter(channelId) {
   }, items4);
   const items5 = [tmp15];
   const items6 = [tmp12];
-  const callback3 = sharedValue1.useCallback((arg0) => {
+  const callback3 = obj4.useCallback((arg0) => {
     easing2(arg0 + 17);
   }, items5);
-  const callback4 = sharedValue1.useCallback((arg0) => {
+  const callback4 = obj4.useCallback((arg0) => {
     closure_8(arg0 + 17);
   }, items6);
-  const tmp27 = onFullViewToggled(num2[6]);
-  const items7 = [sharedValue2, first3, sharedValue1, 2, sharedValue2, 0, , , , , ];
-  const useAnimatedStyle = tmp27.useAnimatedStyle;
-  items7[6] = onFullViewToggled(num2[6]).interpolate;
+  const items7 = [sharedValue2, num3, sharedValue1, 2, sharedValue2, 0, , , , , ];
+  const useAnimatedStyle = tmp2(tmp3[7]).useAnimatedStyle;
+  tmp2(tmp3[7]);
+  items7[6] = tmp2(tmp3[7]).interpolate;
   items7[7] = 1;
   items7[8] = 2;
   items7[9] = first2;
@@ -285,13 +290,13 @@ export function MediaModalOverlayFooter(channelId) {
   MediaModalOverlayFooterTsx4.__initData = tmp28;
   const animatedStyle = useAnimatedStyle(MediaModalOverlayFooterTsx4);
   const items9 = [callback, , , , , ];
-  const useAnimatedStyle2 = tmp3(tmp4[6]).useAnimatedStyle;
-  tmp3(tmp4[6]);
-  items9[1] = tmp3(tmp4[6]).interpolate;
+  const useAnimatedStyle2 = tmp2(tmp3[7]).useAnimatedStyle;
+  tmp2(tmp3[7]);
+  items9[1] = tmp2(tmp3[7]).interpolate;
   items9[2] = sharedValue2;
   items9[3] = 0;
   items9[4] = 1;
-  items9[5] = num2;
+  items9[5] = 60;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -312,21 +317,21 @@ export function MediaModalOverlayFooter(channelId) {
   }
   const items10 = [tmp42, tmp43, tmp44, tmp45, tmp46];
   MediaModalOverlayFooterTsx5.__closure = items10;
-  MediaModalOverlayFooterTsx5.__workletHash = 3232524289494;
+  MediaModalOverlayFooterTsx5.__workletHash = 7001897845270;
   MediaModalOverlayFooterTsx5.__initData = tmp41;
-  const items11 = [tmp18, num, sharedValue, sharedValue1];
+  const items11 = [tmp18, num, num2, sharedValue, sharedValue1];
   const animatedStyle2 = useAnimatedStyle2(MediaModalOverlayFooterTsx5);
-  const callback5 = obj3.useCallback((nativeEvent) => {
+  const callback5 = obj4.useCallback((nativeEvent) => {
     const height = nativeEvent.nativeEvent.layout.height;
     const value = height > num && sharedValue.get() && sharedValue1.get() === c9;
     if (value) {
-      closure_12(height);
+      tmp18(height - num2);
     }
   }, items11);
   const items12 = [callback1, , , , ];
-  const useAnimatedStyle3 = tmp3(tmp4[6]).useAnimatedStyle;
-  tmp3(tmp4[6]);
-  items12[1] = tmp3(tmp4[6]).interpolate;
+  const useAnimatedStyle3 = tmp2(tmp3[7]).useAnimatedStyle;
+  tmp2(tmp3[7]);
+  items12[1] = tmp2(tmp3[7]).interpolate;
   items12[2] = sharedValue2;
   items12[3] = 0;
   items12[4] = 1;
@@ -348,13 +353,13 @@ export function MediaModalOverlayFooter(channelId) {
   MediaModalOverlayFooterTsx6.__workletHash = 1997603737745;
   MediaModalOverlayFooterTsx6.__initData = tmp50;
   const animatedStyle3 = useAnimatedStyle3(MediaModalOverlayFooterTsx6);
-  const tmp57 = num(tmp4[10])();
+  const tmp57 = num(tmp3[11])();
   ({ r, g, b, a } = tmp57.mediaModalFooterBackgroundColorRgba);
   const MediaModalFooterUnderlay = tmp57.MediaModalFooterUnderlay;
   const items14 = [callback2, r, g, b, , , , , , ];
-  const useAnimatedStyle4 = tmp3(tmp4[6]).useAnimatedStyle;
-  tmp3(tmp4[6]);
-  items14[4] = tmp3(tmp4[6]).interpolate;
+  const useAnimatedStyle4 = tmp2(tmp3[7]).useAnimatedStyle;
+  tmp2(tmp3[7]);
+  items14[4] = tmp2(tmp3[7]).interpolate;
   items14[5] = sharedValue2;
   items14[6] = 0;
   items14[7] = 1;
@@ -392,13 +397,13 @@ export function MediaModalOverlayFooter(channelId) {
   MediaModalOverlayFooterTsx7.__workletHash = 8200199729064;
   MediaModalOverlayFooterTsx7.__initData = tmp59;
   const animatedStyle4 = useAnimatedStyle4(MediaModalOverlayFooterTsx7);
-  const ref = obj3.useRef(undefined);
-  const ref1 = obj3.useRef(undefined);
-  const tmp7Result = tmp7(obj3.useState(true), 2);
-  const first4 = tmp7Result[0];
+  const ref = obj4.useRef(undefined);
+  const ref1 = obj4.useRef(undefined);
+  const tmp7Result = tmp7(sharedValue1.useState(true), 2);
+  const first3 = tmp7Result[0];
   const items16 = [first1, first2, full, callback2];
   const tmp74 = tmp7Result[1];
-  const memo = obj3.useMemo(() => {
+  const memo = obj4.useMemo(() => {
     let tmp2;
     let tmp3;
     let tmp4;
@@ -407,7 +412,7 @@ export function MediaModalOverlayFooter(channelId) {
     const items = [closure_17, , ];
     const onStart = FlingResult.direction(LegacyBaseButton.Directions.UP).onStart;
     FlingResult.direction(LegacyBaseButton.Directions.UP);
-    items[1] = _mod1712.scheduleOnRN;
+    items[1] = _mod1715.scheduleOnRN;
     items[2] = callback2;
     let c0;
     let c1;
@@ -431,8 +436,8 @@ export function MediaModalOverlayFooter(channelId) {
     }
     return enabled(tmp6);
   }, items16);
-  const items17 = [sharedValue2, full, callback2, first4];
-  const memo1 = obj3.useMemo(() => {
+  const items17 = [sharedValue2, full, callback2, first3];
+  const memo1 = obj4.useMemo(() => {
     let tmp10;
     let tmp11;
     let tmp2;
@@ -453,7 +458,7 @@ export function MediaModalOverlayFooter(channelId) {
     items[5] = native.STANDARD_EASING;
     items[6] = closure_18;
     items[7] = 0;
-    items[8] = _mod1712.scheduleOnRN;
+    items[8] = _mod1715.scheduleOnRN;
     items[9] = callback2;
     let c0;
     let c1;
@@ -516,10 +521,10 @@ export function MediaModalOverlayFooter(channelId) {
     MediaModalOverlayFooterTsx10.__initData = tmp2;
     const onStartResult = onStart(MediaModalOverlayFooterTsx10);
     const withRefResult = onStartResult.withRef(ref1);
-    return withRefResult.enabled(first4);
+    return withRefResult.enabled(first3);
   }, items17);
-  const items18 = [sharedValue2, sharedValue1, first1, first2, full, sharedValue, first4, num2];
-  const memo2 = obj3.useMemo(() => {
+  const items18 = [sharedValue2, sharedValue1, first1, first2, full, sharedValue, first3, num2];
+  const memo2 = obj4.useMemo(() => {
     let tmp10;
     let tmp11;
     let tmp12;
@@ -560,7 +565,7 @@ export function MediaModalOverlayFooter(channelId) {
     const onUpdate = maxPointersResult.activeOffsetY(10).onUpdate;
     const tmp4 = sharedValue1;
     maxPointersResult.activeOffsetY(10);
-    items[11] = _mod1712.scheduleOnRN;
+    items[11] = _mod1715.scheduleOnRN;
     items[12] = closure_6;
     items[13] = 3;
     items[14] = 40;
@@ -625,12 +630,12 @@ export function MediaModalOverlayFooter(channelId) {
     let items2 = [closure_23, tmp5, 0.75, , , , , , , , , , , , ];
     const onEnd = onUpdate(MediaModalOverlayFooterTsx11).onEnd;
     onUpdate(MediaModalOverlayFooterTsx11);
-    items2[3] = _mod1712.scheduleOnRN;
+    items2[3] = _mod1715.scheduleOnRN;
     items2[4] = closure_6;
     items2[5] = sharedValue;
     items2[6] = 0;
     items2[7] = tmp4;
-    items2[8] = _mod1659.withDelay;
+    items2[8] = _mod1662.withDelay;
     items2[9] = timing_timing.withTiming;
     items2[10] = c9;
     items2[11] = native.STANDARD_EASING;
@@ -765,7 +770,7 @@ export function MediaModalOverlayFooter(channelId) {
     const enabled = onEnd(MediaModalOverlayFooterTsx14).enabled;
     onEnd(MediaModalOverlayFooterTsx14);
     if (first) {
-      tmp40 = first4;
+      tmp40 = first3;
     }
     return enabled(tmp40);
   }, items18);
@@ -773,7 +778,7 @@ export function MediaModalOverlayFooter(channelId) {
   c0 = undefined;
   c1 = undefined;
   [tmp78, tmp79, tmp80] = items19;
-  const tmp3Result6 = tmp3(tmp4[6]);
+  const tmp2Result14 = tmp2(tmp3[7]);
   class MediaModalOverlayFooterTsx15 {
     constructor() {
       const items = [_undefined.get(), _undefined2.get()];
@@ -802,38 +807,39 @@ export function MediaModalOverlayFooter(channelId) {
   MediaModalOverlayFooterTsx16.__closure = items22;
   MediaModalOverlayFooterTsx16.__workletHash = 2620357650006;
   MediaModalOverlayFooterTsx16.__initData = tmp81;
-  const animatedReaction = tmp3Result6.useAnimatedReaction(MediaModalOverlayFooterTsx15, MediaModalOverlayFooterTsx16);
+  const animatedReaction = tmp2Result14.useAnimatedReaction(MediaModalOverlayFooterTsx15, MediaModalOverlayFooterTsx16);
   const items23 = [memo2, memo1, memo];
-  const memo3 = obj3.useMemo(() => {
+  const memo3 = obj4.useMemo(() => {
     const Gesture = LegacyBaseButton.Gesture;
     return Gesture.Exclusive(memo, memo2, memo1);
   }, items23);
-  const obj5 = { gesture: memo3, children: first1(View, obj6) };
-  const GestureDetector = tmp3(tmp4[11]).GestureDetector;
-  obj6 = { style: animatedStyle4, children: items24 };
+  let obj2 = { gesture: memo3, children: first1(View, obj3) };
+  const GestureDetector = tmp2(tmp3[12]).GestureDetector;
+  obj3 = { style: animatedStyle4, children: items24 };
   items24 = [MediaModalFooterUnderlay, ];
-  View = tmp56(tmp4[6]).View;
-  const SafeAreaPaddingView = tmp3(tmp4[13]).SafeAreaPaddingView;
-  const obj7 = { style: items25, children: closure_6(tmp3(tmp4[14]).ActionSheetHeaderBar, obj8) };
+  View = tmp56(tmp3[7]).View;
+  const SafeAreaPaddingView = tmp2(tmp3[14]).SafeAreaPaddingView;
+  const obj5 = { style: items25, children: closure_6(tmp2(tmp3[15]).ActionSheetHeaderBar, obj6) };
   items25 = [animatedStyle3, tmp.drawerContainer];
-  const View2 = tmp56(tmp4[6]).View;
-  obj8 = { tabStyle: tmp.drawerHeaderTab, style: tmp.drawerHeader };
-  const items26 = [closure_6(View2, obj7), sliderElement, ];
-  const obj9 = { onLayout: callback5, style: animatedStyle, children: items27 };
-  const obj10 = { style: tmp.messagePreviewContainer, children: closure_6(num(tmp4[15]), obj11) };
-  const View3 = tmp56(tmp4[6]).View;
-  obj11 = { channelId: channelId.channelId, messageId: channelId.messageId, onClose: channelId.onClose, onTapMessage: callback2, onMeasureFullHeight: callback3, onMeasureCollapsedHeight: callback4, full, canExpand: first2 > first1, setScrollViewIsAtTop: tmp74, flingUpRef: ref, flingDownRef: ref1, animationDriver: sharedValue2, entranceAnimationDriver: channelId.entranceAnimationDriver };
-  items27 = [closure_6(full, obj10), ];
+  const View2 = tmp56(tmp3[7]).View;
+  obj6 = { tabStyle: tmp.drawerHeaderTab, style: tmp.drawerHeader };
+  const items26 = [closure_6(View2, obj5), sliderElement, ];
+  const obj7 = { onLayout: callback5, style: animatedStyle, children: items27 };
+  const obj8 = { style: tmp.messagePreviewContainer, children: closure_6(num(tmp3[16]), obj9) };
+  const View3 = tmp56(tmp3[7]).View;
+  obj9 = { channelId: channelId.channelId, messageId: channelId.messageId, onClose: channelId.onClose, onTapMessage: callback2, onMeasureFullHeight: callback3, onMeasureCollapsedHeight: callback4, full, canExpand: first2 > first1, setScrollViewIsAtTop: tmp74, flingUpRef: ref, flingDownRef: ref1, animationDriver: sharedValue2, entranceAnimationDriver: channelId.entranceAnimationDriver };
+  items27 = [closure_6(full, obj8), ];
+  let tmp86Result = hasThumbnails;
   if (tmp86Result) {
-    const obj12 = { style: items28, children: closure_6(num(tmp4[16]), obj13) };
+    const obj10 = { style: items28, children: closure_6(num(tmp3[17]), obj11) };
     items28 = [animatedStyle2, tmp.thumbnailsContainer];
-    const View4 = tmp56(tmp4[6]).View;
-    obj13 = { syncer };
-    tmp86Result = tmp86(View4, obj12);
+    const View4 = tmp56(tmp3[7]).View;
+    obj11 = { syncer };
+    tmp86Result = tmp86(View4, obj10);
   }
   const rect = { bottom: true, left: true, right: true, children: items26 };
   items27[1] = tmp86Result;
-  items26[2] = first1(View3, obj9);
+  items26[2] = first1(View3, obj7);
   items24[1] = first1(SafeAreaPaddingView, rect);
-  return closure_6(GestureDetector, obj5);
+  return closure_6(GestureDetector, obj2);
 }

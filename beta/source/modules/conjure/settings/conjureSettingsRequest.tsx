@@ -1,16 +1,16 @@
-// Module ID: 19150
-// Function ID: 19151
+// Module ID: 11160
+// Function ID: 11161
 // Name: conjureSettingsRequest
-// Dependencies: [15205, 2]
+// Dependencies: [11161, 2]
 // Exports: conjureSettingsRequestEntry, conjureSettingsRequestKeys, conjureSettingsRequestMissingKeys, conjureSettingsRequestNamedKeys, conjureSettingsRequestNeeded, conjureSettingsRequestPresentation, conjureSettingsRequestSections
 
-// Module 19150 (conjureSettingsRequest)
-import conjureSettingValues from "conjureSettingValues" /* 15205 */;
+// Module 11160 (conjureSettingsRequest)
+import conjureSettingValues from "conjureSettingValues" /* 11161 */;
 import size from "module_2" /* 2 */;
 
 let set;
 
-const f118795 = (item) => {
+const f102508 = (item) => {
   let obj2;
   closure_0 = item;
   const schema = closure_0.schema;
@@ -233,7 +233,7 @@ export function conjureSettingsRequestMissingKeys(items, arg1) {
     const _Set1 = new _Set(keys);
     const items1 = [];
     HermesBuiltin.arraySpread(items1, _Set1, 0);
-    items = items1.filter(f118795);
+    items = items1.filter(f102508);
   }
   return items;
 }
@@ -307,7 +307,7 @@ export function conjureSettingsRequestNeeded(request2, settings, saved) {
           const _Set1 = new _Set(keys1);
           const items2 = [];
           HermesBuiltin.arraySpread(items2, _Set1, 0);
-          items1 = items2.filter(f118795);
+          items1 = items2.filter(f102508);
         }
         num3 = 0;
         if (0 !== items1.length) {
@@ -318,14 +318,14 @@ export function conjureSettingsRequestNeeded(request2, settings, saved) {
     return num3;
   }
 }
-export function conjureSettingsRequestKeys(request2, schema) {
-  let keys = request2.keys;
+export function conjureSettingsRequestKeys(items, schema) {
+  let keys = items.keys;
   const _Set = Set;
   if (keys == null) {
     keys = [];
   }
   const _Set1 = new _Set(keys);
-  let items = [..._Set1];
+  items = [..._Set1];
   if (items.length <= 0) {
     schema = schema.schema;
     items = schema.map((key) => key.key);

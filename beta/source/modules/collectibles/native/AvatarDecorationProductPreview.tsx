@@ -1,18 +1,18 @@
-// Module ID: 14852
-// Function ID: 14853
+// Module ID: 15245
+// Function ID: 15246
 // Name: AvatarDecorationProductPreview
-// Dependencies: [19, 17, 21, 5244, 8735, 8728, 1113, 1188, 2]
+// Dependencies: [19, 17, 21, 5396, 8922, 8904, 1114, 1189, 2]
 // Exports: default
 
-// Module 14852 (AvatarDecorationProductPreview)
+// Module 15245 (AvatarDecorationProductPreview)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import useShopProductItems from "useShopProductItems" /* 8728 */;
-import useCurrentUser from "useCurrentUser" /* 8735 */;
+import intl2 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import useShopProductItems from "useShopProductItems" /* 8904 */;
+import useCurrentUser from "useCurrentUser" /* 8922 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -29,10 +29,10 @@ export default function AvatarDecorationProductPreview(product) {
   const firstAvatarDecoration = obj2.useShopProductItems(product).firstAvatarDecoration;
   let tmp5 = null;
   if (null != firstAvatarDecoration) {
-    const intl = tmp2(1113).intl;
+    const intl = tmp2(1114).intl;
     const obj4 = { a11y_text: firstAvatarDecoration.label };
     ({ user: currentUser, guildId: "isArray", size: native.AvatarSizes.GIFT_START, avatarDecoration: firstAvatarDecoration, animate: null });
-    const Avatar = tmp2(1188).Avatar;
+    const Avatar = tmp2(1189).Avatar;
     tmp5 = <View style={tmp.fullSizePreview} pointerEvents="box-none" accessibilityLabel={intl.formatToPlainString(intl2.t.Do2lxE, obj4)} accessibilityRole="image" accessible>{null}</View>;
   }
   return tmp5;

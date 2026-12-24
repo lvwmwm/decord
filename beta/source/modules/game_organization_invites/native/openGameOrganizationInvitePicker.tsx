@@ -1,13 +1,13 @@
-// Module ID: 12207
-// Function ID: 12208
+// Module ID: 12664
+// Function ID: 12665
 // Name: openGameOrganizationInvitePicker
-// Dependencies: [11589, 5671, 12208, 2125, 2]
+// Dependencies: [12009, 5832, 12665, 2128, 2]
 // Exports: default
 
-// Module 12207 (openGameOrganizationInvitePicker)
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11589 */;
+// Module 12664 (openGameOrganizationInvitePicker)
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12009 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = GameOrganizationInviteConstants.GAME_ORGANIZATION_INVITE_PICKER_ACTION_SHEET_KEY;
@@ -16,5 +16,5 @@ const result = size.fileFinishedImporting("modules/game_organization_invites/nat
 export default function openGameOrganizationInvitePicker(userId, source) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { userId, source };
-  obj.openLazy(asyncRequire(12208, dependencyMap.paths), closure_3, obj2);
+  obj.openLazy(asyncRequire(12665, dependencyMap.paths), closure_3, obj2);
 };

@@ -1,10 +1,10 @@
-// Module ID: 16003
-// Function ID: 16004
+// Module ID: 16444
+// Function ID: 16445
 // Name: OverlaySupported
-// Dependencies: [1381, 2]
+// Dependencies: [1383, 2]
 
-// Module 16003 (OverlaySupported)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+// Module 16444 (OverlaySupported)
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
 let flag = PlatformUtils.isPlatformEmbedded;

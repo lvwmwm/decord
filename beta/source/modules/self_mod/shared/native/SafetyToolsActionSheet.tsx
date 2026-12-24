@@ -1,28 +1,28 @@
-// Module ID: 11777
-// Function ID: 11778
+// Module ID: 12197
+// Function ID: 12198
 // Name: SafetyToolsActionSheet
-// Dependencies: [19, 17, 5186, 11734, 21, 5244, 575, 11775, 11778, 11779, 504, 11747, 7720, 1113, 8788, 8787, 5671, 11783, 2125, 5950, 6987, 6985, 6986, 6984, 8020, 11786, 6980, 8015, 5670, 11773, 11193, 11192, 8323, 8664, 10643, 5809, 11787, 11792, 11793, 11794, 10896, 10895, 11795, 11784, 6948, 6857, 6869, 2]
+// Dependencies: [19, 17, 5338, 12154, 21, 5396, 575, 12195, 12198, 12199, 504, 12167, 7885, 1114, 8974, 8973, 5832, 12203, 2128, 6111, 7150, 7148, 7149, 7147, 8192, 12206, 7143, 8187, 5831, 12193, 11624, 11623, 8490, 8840, 10836, 5971, 12207, 12212, 12213, 12214, 11331, 11330, 12215, 12204, 7111, 7020, 7032, 2]
 // Exports: default
 
-// Module 11777 (SafetyToolsActionSheet)
+// Module 12197 (SafetyToolsActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl18 from "intl" /* 1113 */;
-import TableRowGroup2 from "TableRowGroup" /* 6948 */;
-import ChevronSmallRightIcon2 from "ChevronSmallRightIcon" /* 7720 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8664 */;
-import HeartIcon from "HeartIcon" /* 8787 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8788 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 10896 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 11193 */;
-import SafetyWarningUtils from "SafetyWarningUtils" /* 11747 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 11786 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 11792 */;
+import intl18 from "intl" /* 1114 */;
+import TableRowGroup2 from "TableRowGroup" /* 7111 */;
+import ChevronSmallRightIcon2 from "ChevronSmallRightIcon" /* 7885 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8840 */;
+import HeartIcon from "HeartIcon" /* 8973 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8974 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 11331 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 11624 */;
+import SafetyWarningUtils from "SafetyWarningUtils" /* 12167 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 12206 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 12212 */;
 import react from "react" /* 19 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import Constants from "Constants" /* 11734 */;
-import createStyles from "createStyles" /* 5244 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import Constants from "Constants" /* 12154 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let buttons;
@@ -34,13 +34,13 @@ let metroImportDefault;
 let metroRequire;
 let obj2;
 let tmp;
-const CircleXIcon = tmp(6980);
-const EyeSlashIcon2 = tmp(6984);
-const EyeIcon = tmp(6986);
-const MusicIcon = tmp(10643);
-const ShieldIcon = tmp(10895);
-const FlagIcon = tmp(11192);
-const EducationIcon = tmp(11793);
+const CircleXIcon = tmp(7143);
+const EyeSlashIcon2 = tmp(7147);
+const EyeIcon = tmp(7149);
+const MusicIcon = tmp(10836);
+const ShieldIcon = tmp(11330);
+const FlagIcon = tmp(11623);
+const EducationIcon = tmp(12213);
 const View = react_native.View;
 ({ ACTION_SHEET_CONTEXT_MOBILE: metroRequire, getSafetyToolsActionSheetKey: metroImportDefault, THROUGHLINE_URL: metroImportAll, NOFILTR_URL: c9, VIBING_WUMPUS_MODAL_KEY: c10 } = Constants);
 const jsx = Fragment.jsx;
@@ -87,7 +87,6 @@ export default function SafetyToolsActionSheet(channelId) {
   const memo = recipientId.useMemo(() => {
     let EyeSlashIcon;
     let intl;
-    let intl10;
     let intl11;
     let intl12;
     let intl13;
@@ -104,6 +103,7 @@ export default function SafetyToolsActionSheet(channelId) {
     let string2Result;
     let stringResult;
     let stringResult1;
+    let stringResult2;
     let trackAnalyticsEvent;
     let tmp2 = dependencyMap;
     const ChevronSmallRightIcon = ChevronSmallRightIcon2.ChevronSmallRightIcon;
@@ -173,7 +173,7 @@ export default function SafetyToolsActionSheet(channelId) {
     const obj5 = {
       label: stringResult,
       subLabel: stringResult1,
-      icon: importDefault(stateFromStores1 ? 6987 : 6985),
+      icon: importDefault(stateFromStores1 ? 7150 : 7148),
       IconComponent: EyeSlashIcon,
       disabled: stateFromStores,
       onPress() {
@@ -201,15 +201,15 @@ export default function SafetyToolsActionSheet(channelId) {
     const intl9 = intl18.intl;
     const string2 = intl9.string;
     const t2 = intl18.t;
+    const tmp8 = stateFromStores;
     if (stateFromStores) {
       string2Result = string2(t2.Hro40y);
     } else {
       string2Result = string2(t2.oDxaKy);
     }
-    const obj6 = { sectionKey: "action", buttons: items };
-    const obj7 = {
+    const obj6 = {
       label: string2Result,
-      subLabel: intl10.string(intl18.t.Lj37az),
+      subLabel: stringResult2,
       icon: AssetRegistryDefault5,
       IconComponent: CircleXIcon.CircleXIcon,
       onPress() {
@@ -249,8 +249,13 @@ export default function SafetyToolsActionSheet(channelId) {
         }
       }
     };
-    intl10 = intl18.intl;
-    items[1] = obj7;
+    stringResult2 = undefined;
+    if (!tmp8) {
+      const intl10 = intl18.intl;
+      stringResult2 = intl10.string(intl18.t.Lj37az);
+    }
+    const obj7 = { sectionKey: "action", buttons: items };
+    items[1] = obj6;
     const obj8 = {
       label: intl11.string(intl18.t.X27yhD),
       subLabel: intl12.string(intl18.t["0tydOa"]),
@@ -266,7 +271,7 @@ export default function SafetyToolsActionSheet(channelId) {
     intl11 = intl18.intl;
     intl12 = intl18.intl;
     items[2] = obj8;
-    const items1 = [obj6, , ];
+    const items1 = [obj7, , ];
     const obj9 = {
       label: intl13.string(intl18.t.syuaPI),
       subLabel: intl14.string(intl18.t.LLBnNk),
@@ -317,10 +322,10 @@ export default function SafetyToolsActionSheet(channelId) {
     intl15 = intl18.intl;
     intl16 = intl18.intl;
     items2[1] = obj10;
-    const tmp9 = shouldShowHelplineLink;
-    if (!tmp9) {
-      const tmp10 = shouldShowThroughlineLink;
-      if (tmp10) {
+    const tmp11 = shouldShowHelplineLink;
+    if (!tmp11) {
+      const tmp12 = shouldShowThroughlineLink;
+      if (tmp12) {
         obj4 = obj3;
       }
       obj2 = obj4;
@@ -358,7 +363,7 @@ export default function SafetyToolsActionSheet(channelId) {
     return items1;
   }, items5);
   let obj7 = { headerTitle: intl.string(channelId(warningType[13]).t.MAhAp6), channelId, recipientId, warningId, warningType, onClose, children: stateFromStores1(onClose, obj8) };
-  let tmp9 = warningId(warningType[43]);
+  const tmp9 = warningId(warningType[43]);
   intl = channelId(warningType[13]).intl;
   obj8 = {
     style: tmp.container,

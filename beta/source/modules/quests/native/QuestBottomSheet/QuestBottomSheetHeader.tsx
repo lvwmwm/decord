@@ -1,18 +1,18 @@
-// Module ID: 17315
-// Function ID: 17316
+// Module ID: 17739
+// Function ID: 17740
 // Name: QuestBottomSheetHeader
-// Dependencies: [32, 19, 17, 1389, 21, 5244, 575, 9735, 9749, 17236, 504, 9856, 9747, 17316, 1113, 17272, 6109, 17276, 17239, 5745, 5755, 5762, 6866, 7913, 2]
+// Dependencies: [32, 19, 17, 1392, 21, 5396, 575, 9926, 9940, 17659, 504, 10047, 9938, 17740, 1114, 17695, 6272, 17699, 17662, 5906, 5916, 5923, 7029, 8085, 2]
 // Exports: default
 
-// Module 17315 (QuestBottomSheetHeader)
+// Module 17739 (QuestBottomSheetHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import react_native2 from "react-native" /* 5755 */;
+import react_native2 from "react-native" /* 5916 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -29,27 +29,30 @@ obj3 = { alignItems: "center", flexDirection: "row", paddingHorizontal: nativeDe
 let closure_9 = createStyles(obj);
 let result = size.fileFinishedImporting("modules/quests/native/QuestBottomSheet/QuestBottomSheetHeader.tsx");
 
-export default function QuestBottomSheetHeader(arg0) {
+export default function QuestBottomSheetHeader(onNavigateAway) {
   let MoreHorizontalIcon;
   let currentUser;
   let intl;
   let items5;
   let items6;
+  let menuButtonRef;
   let obj6;
+  let onPress;
   let quest;
   let step;
   let withActionSheet;
-  ({ quest, step, withActionSheet } = arg0);
+  ({ quest, step, withActionSheet } = onNavigateAway);
   if (withActionSheet === undefined) {
     withActionSheet = false;
   }
   let isScreenReaderEnabled;
   let ref;
+  onNavigateAway = onNavigateAway.onNavigateAway;
   let tmp = closure_9();
   let tmp2 = isScreenReaderEnabled;
-  let obj = isScreenReaderEnabled(17276);
+  let obj = isScreenReaderEnabled(17699);
   const questCreative = obj.useQuestCreative(quest);
-  let obj2 = isScreenReaderEnabled(17239);
+  let obj2 = isScreenReaderEnabled(17662);
   let closure_2;
   let gameTitle;
   let c4;
@@ -63,22 +66,23 @@ export default function QuestBottomSheetHeader(arg0) {
   let title;
   const userStatus = quest.userStatus;
   let completedAt;
-  const actionSheetPressHandler = obj2.useActionSheetPressHandler(questCreative);
+  ({ onPress, menuButtonRef } = obj2.useActionSheetPressHandlerWithFocus(questCreative, undefined, { onNavigateAway }));
+  obj2.useActionSheetPressHandlerWithFocus(questCreative, undefined, { onNavigateAway });
   if (userStatus != null) {
     completedAt = userStatus.completedAt;
   }
   let tmp7 = null != completedAt;
   closure_2 = tmp7;
   gameTitle = quest.config.messages.gameTitle;
-  const tmp2Result = tmp2(9735);
+  const tmp2Result = tmp2(9926);
   const questTaskDetails = tmp2Result.useQuestTaskDetails(quest);
-  const tmp2Result10 = tmp2(9749);
+  const tmp2Result10 = tmp2(9940);
   const hasWatchVideoTasksResult = tmp2Result10.hasWatchVideoTasks(quest);
   c4 = hasWatchVideoTasksResult;
-  const tmp2Result11 = tmp2(9749);
+  const tmp2Result11 = tmp2(9940);
   const isInGameQuestResult = tmp2Result11.isInGameQuest(quest);
   c5 = isInGameQuestResult;
-  const tmp2Result12 = tmp2(9735);
+  const tmp2Result12 = tmp2(9926);
   first = _slicedToArray(tmp2Result12.useTaskPlatformScreen(quest, questTaskDetails), 1)[0];
   targetMinutes = questTaskDetails.targetMinutes;
   const items = [quest];
@@ -87,17 +91,17 @@ export default function QuestBottomSheetHeader(arg0) {
     const obj2 = { quest };
     return obj.hasStreamOnDesktopTask(obj2);
   }, items);
-  const tmp2Result13 = tmp2(17236);
+  const tmp2Result13 = tmp2(17659);
   hasWatchVideoOnMobileTasks = tmp2Result13.useHasWatchVideoOnMobileTasks(quest.config);
   const items1 = [UserStore];
   const tmp2Result14 = tmp2(504);
   const stateFromStores = tmp2Result14.useStateFromStores(items1, () => currentUser.getCurrentUser());
-  const tmp2Result15 = tmp2(9856);
+  const tmp2Result15 = tmp2(10047);
   defaultRewardNameWithArticle = tmp2Result15.getDefaultRewardNameWithArticle(quest.config, stateFromStores);
-  const tmp2Result16 = tmp2(9747);
+  const tmp2Result16 = tmp2(9938);
   const isSponsoredPlayQuestResult = tmp2Result16.isSponsoredPlayQuest(quest);
   c11 = isSponsoredPlayQuestResult;
-  const tmp2Result17 = tmp2(17316);
+  const tmp2Result17 = tmp2(17740);
   const questJoinServerBarCopy = tmp2Result17.useQuestJoinServerBarCopy(quest);
   title = undefined;
   if (questJoinServerBarCopy != null) {
@@ -169,7 +173,7 @@ export default function QuestBottomSheetHeader(arg0) {
       }
     }
   }, items2);
-  const tmp2Result18 = tmp2(5745);
+  const tmp2Result18 = tmp2(5906);
   isScreenReaderEnabled = tmp2Result18.useIsScreenReaderEnabled();
   ref = obj7.useRef(null);
   const items3 = [isScreenReaderEnabled];
@@ -195,7 +199,7 @@ export default function QuestBottomSheetHeader(arg0) {
     let obj4 = { ref, variant: "heading-md/semibold", color: "mobile-text-heading-primary", accessibilityRole: "header", style: items5, children: memo1 };
     items5 = [tmp.title, ];
     let titleWithActionSheet = withActionSheet;
-    const Text = tmp2(5762).Text;
+    const Text = tmp2(5923).Text;
     const tmp26 = closure_7;
     if (withActionSheet) {
       titleWithActionSheet = tmp.titleWithActionSheet;
@@ -205,11 +209,11 @@ export default function QuestBottomSheetHeader(arg0) {
   }
   items6 = [tmp26Result, ];
   if (withActionSheet) {
-    let obj5 = { accessibilityRole: "button", accessibilityLabel: intl.string(tmp2(1113).t["UKOtz+"]), onPress: actionSheetPressHandler, style: tmp.actionSheetButton, children: closure_7(MoreHorizontalIcon, obj6) };
-    const PressableOpacity = tmp2(6866).PressableOpacity;
-    intl = tmp2(1113).intl;
+    let obj5 = { ref: menuButtonRef, accessibilityRole: "button", accessibilityLabel: intl.string(tmp2(1114).t["UKOtz+"]), onPress, style: tmp.actionSheetButton, children: closure_7(MoreHorizontalIcon, obj6) };
+    const PressableOpacity = tmp2(7029).PressableOpacity;
+    intl = tmp2(1114).intl;
     obj6 = { color: ref(575).colors.INTERACTIVE_TEXT_DEFAULT };
-    MoreHorizontalIcon = tmp2(7913).MoreHorizontalIcon;
+    MoreHorizontalIcon = tmp2(8085).MoreHorizontalIcon;
     withActionSheet = closure_7(PressableOpacity, obj5);
   }
   items6[1] = withActionSheet;

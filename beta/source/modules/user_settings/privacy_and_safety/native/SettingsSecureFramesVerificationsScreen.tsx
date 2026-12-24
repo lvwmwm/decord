@@ -1,18 +1,18 @@
-// Module ID: 18132
-// Function ID: 18133
+// Module ID: 18569
+// Function ID: 18570
 // Name: SettingsSecureFramesVerificationsScreen
-// Dependencies: [19, 17, 1389, 21, 5244, 9349, 6857, 1113, 6866, 6941, 5762, 7364, 1506, 504, 5299, 9089, 18128, 7627, 2]
+// Dependencies: [19, 17, 1392, 21, 5396, 9540, 7020, 1114, 7029, 7104, 5923, 7527, 1509, 504, 5596, 9280, 18565, 7790, 2]
 // Exports: default
 
-// Module 18132 (SettingsSecureFramesVerificationsScreen)
+// Module 18569 (SettingsSecureFramesVerificationsScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import SecureFramesUtils from "SecureFramesUtils" /* 9349 */;
+import intl3 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import SecureFramesUtils from "SecureFramesUtils" /* 9540 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
-import createStyles from "createStyles" /* 5244 */;
+import UserStore from "UserStore" /* 1392 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap, navigation;
@@ -34,10 +34,10 @@ function VerificationListItem(userId) {
     const obj = SecureFramesUtils;
     return obj.getSecureFramesUserVerifiedTimestamp(verification.timestamp);
   }, items1);
-  const TableRow = userId(6857).TableRow;
-  const intl = userId(1113).intl;
-  const PressableHighlight = userId(6866).PressableHighlight;
-  return <TableRow label={intl.formatToPlainString(userId(1113).t.N4qBBO, { index })} subLabel={memo} start={start} end={end} trailing={null} />;
+  const TableRow = userId(7020).TableRow;
+  const intl = userId(1114).intl;
+  const PressableHighlight = userId(7029).PressableHighlight;
+  return <TableRow label={intl.formatToPlainString(userId(1114).t.N4qBBO, { index })} subLabel={memo} start={start} end={end} trailing={null} />;
 }
 function SectionListItem(title) {
   title = title.title;
@@ -74,13 +74,13 @@ function ClearVerificationsListFooter(userId) {
     const obj = SecureFramesUtils;
     const result = obj.deleteUserPersistentVerifications(userId);
   }, items);
-  const TableRow = userId(6857).TableRow;
-  ({ variant: "body-md/semibold", color: "text-feedback-critical", children: intl.string(userId(1113).t["2xL5lu"]) });
-  const Text = userId(5762).Text;
-  intl = userId(1113).intl;
-  ({ variant: "body-xs/medium", color: "text-subtle", children: intl2.string(userId(1113).t.kgAfXN) });
-  const Text2 = userId(5762).Text;
-  intl2 = userId(1113).intl;
+  const TableRow = userId(7020).TableRow;
+  ({ variant: "body-md/semibold", color: "text-feedback-critical", children: intl.string(userId(1114).t["2xL5lu"]) });
+  const Text = userId(5923).Text;
+  intl = userId(1114).intl;
+  ({ variant: "body-xs/medium", color: "text-subtle", children: intl2.string(userId(1114).t.kgAfXN) });
+  const Text2 = userId(5923).Text;
+  intl2 = userId(1114).intl;
   return <TableRow label={null} subLabel={null} onPress={callback} start end />;
 }
 const View = react_native.View;
@@ -94,14 +94,14 @@ export default function SettingsSecureFramesVerificationsScreen() {
   let secureFramesUserVerifiedKeys;
   let userId;
   const tmp = closure_7();
-  let obj = userId(7364);
+  let obj = userId(7527);
   userId = obj.useSettingNavigationRoute().params.userId;
-  let obj2 = userId(1506);
+  let obj2 = userId(1509);
   navigation = obj2.useNavigation();
   let items = [UserStore];
   const obj3 = userId(504);
   const stateFromStores = obj3.useStateFromStores(items, () => UserStore.getUser(userId));
-  const obj4 = navigation(5299);
+  const obj4 = navigation(5596);
   dependencyMap = obj4.getFormattedName(stateFromStores, false);
   const layoutEffect = secureFramesUserVerifiedKeys.useLayoutEffect(() => {
     let intl;
@@ -117,7 +117,7 @@ export default function SettingsSecureFramesVerificationsScreen() {
     intl = intl3.intl;
     setOptions(obj);
   });
-  const obj5 = userId(18128);
+  const obj5 = userId(18565);
   secureFramesUserVerifiedKeys = obj5.useSecureFramesUserVerifiedKeys(userId);
   const items1 = [userId, secureFramesUserVerifiedKeys];
   const items2 = [navigation, secureFramesUserVerifiedKeys];
@@ -141,6 +141,6 @@ export default function SettingsSecureFramesVerificationsScreen() {
       navigation.pop();
     }
   }, items2);
-  const FlashList = userId(7627).FlashList;
+  const FlashList = userId(7790).FlashList;
   return <View style={tmp.list}>{null}</View>;
 };

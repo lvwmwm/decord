@@ -1,14 +1,14 @@
-// Module ID: 14017
-// Function ID: 14018
+// Module ID: 14390
+// Function ID: 14391
 // Name: BadgeUtils
-// Dependencies: [8791, 8792, 1113, 8908, 2159, 2]
+// Dependencies: [8977, 8978, 1114, 9094, 2162, 2]
 // Exports: findTier, getAlwaysVisibleCopy, getBadgeUnlockLabel, getDirectoryBadges, getDisplayTier, getLegacyDescriptionByBadgeId, getLegacyIconUrlByBadgeId, getProfileBadgeLabel, getTierRowSubtitle, groupCustomizableBadges, isPersonalizationGatedBadge
 
-// Module 14017 (BadgeUtils)
-import intl2 from "intl" /* 1113 */;
-import Constants from "Constants" /* 8791 */;
-import BadgeId from "BadgeId" /* 8792 */;
-import BadgeIdResolution from "BadgeIdResolution" /* 8908 */;
+// Module 14390 (BadgeUtils)
+import intl2 from "intl" /* 1114 */;
+import Constants from "Constants" /* 8977 */;
+import BadgeId from "BadgeId" /* 8978 */;
+import BadgeIdResolution from "BadgeIdResolution" /* 9094 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -62,9 +62,9 @@ export function getDisplayTier(badge) {
 export function getAlwaysVisibleCopy(badge_id) {
   let nPQVxb;
   if (badge_id === BadgeId.BadgeId.STAFF) {
-    nPQVxb = tmp(1113).t.t3udZb;
+    nPQVxb = tmp(1114).t.t3udZb;
   } else {
-    nPQVxb = tmp(1113).t.nPQVxb;
+    nPQVxb = tmp(1114).t.nPQVxb;
   }
   return nPQVxb;
 }
@@ -115,7 +115,7 @@ export function getProfileBadgeLabel(description, info_label) {
     const obj = BadgeIdResolution;
     const tmp = require;
     if (!obj.isLegacyBadgeId(info_label.badge_id)) {
-      tmp(2159);
+      tmp(2162);
     }
     return info_label;
   }
@@ -192,9 +192,9 @@ export function getBadgeUnlockLabel(badge, previousTierKey) {
     found = tiers.find((key) => key.key === closure_0);
   }
   if (null != found) {
-    K3TdAp = tmp(1113).t.K3TdAp;
+    K3TdAp = tmp(1114).t.K3TdAp;
   } else {
-    K3TdAp = tmp(1113).t["4oIsxf"];
+    K3TdAp = tmp(1114).t["4oIsxf"];
   }
   return string(K3TdAp);
 }

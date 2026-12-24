@@ -1,48 +1,51 @@
-// Module ID: 19371
-// Function ID: 19372
+// Module ID: 19692
+// Function ID: 19693
 // Name: GoatIllocon
-// Dependencies: [19, 21, 19372, 19373, 19374, 6957, 5958, 2]
-// Exports: GoatIllocon
+// Dependencies: [19, 21, 19693, 19694, 19695, 7120, 6119, 2]
 
-// Module 19371 (GoatIllocon)
+// Module 19692 (GoatIllocon)
 import Fragment from "Fragment" /* 21 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import react_native from "react-native" /* 6957 */;
-import _modDef19372 from "module_19372" /* 19372 */;
-import _modDef19373 from "module_19373" /* 19373 */;
-import _modDef19374 from "module_19374" /* 19374 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import react_native from "react-native" /* 7120 */;
+import _modDef19693 from "module_19693" /* 19693 */;
+import _modDef19694 from "module_19694" /* 19694 */;
+import _modDef19695 from "module_19695" /* 19695 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class GoatIllocon {
+  constructor(size) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let resizeMode;
+    let num = size.size;
+    ({ accessible, accessibilityLabel, resizeMode } = size);
+    if (num === undefined) {
+      num = 64;
+    }
+    const items = [num];
+    const memo = react.useMemo(() => {
+      size = { width: num, height: num, intrinsicWidth: 64, intrinsicHeight: 64 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
+    FastImageDefault;
+    obj2 = num(7120);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19372 };
+let obj2 = { uri: _modDef19693 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19373 };
-({ uri: _modDef19373 });
-obj[3] = { uri: _modDef19374 };
-({ uri: _modDef19374 });
+obj[2] = { uri: _modDef19694 };
+({ uri: _modDef19694 });
+obj[3] = { uri: _modDef19695 };
+GoatIllocon.asset = { kind: "illocon", width: 64, height: 64 };
+({ uri: _modDef19695 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GoatIllocon.native.tsx");
 
-export function GoatIllocon(size) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let resizeMode;
-  let num = size.size;
-  ({ accessible, accessibilityLabel, resizeMode } = size);
-  if (num === undefined) {
-    num = 64;
-  }
-  const items = [num];
-  const memo = react.useMemo(() => {
-    size = { width: num, height: num, intrinsicWidth: 64, intrinsicHeight: 64 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode };
-  FastImageDefault;
-  obj2 = num(6957);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={resizeMode} />;
-}
+export { GoatIllocon };

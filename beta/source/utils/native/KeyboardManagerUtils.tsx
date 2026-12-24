@@ -1,11 +1,11 @@
-// Module ID: 2024
-// Function ID: 2025
+// Module ID: 2027
+// Function ID: 2028
 // Name: KeyboardManagerUtils
-// Dependencies: [2025, 2]
+// Dependencies: [2028, 2]
 // Exports: clearCurrentFocusAndDismissKeyboard, dismissGlobalKeyboard, onKeyboardChanged
 
-// Module 2024 (KeyboardManagerUtils)
-import react_nativeDefault from "react-native" /* 2025 */;
+// Module 2027 (KeyboardManagerUtils)
+import react_nativeDefault from "react-native" /* 2028 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("utils/native/KeyboardManagerUtils.tsx");

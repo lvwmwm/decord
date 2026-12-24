@@ -1,51 +1,54 @@
-// Module ID: 13998
-// Function ID: 13999
+// Module ID: 14371
+// Function ID: 14372
 // Name: GiftBoxSpotIllustration
-// Dependencies: [19, 21, 13999, 14000, 14001, 6957, 5958, 2]
-// Exports: GiftBoxSpotIllustration
+// Dependencies: [19, 21, 14372, 14373, 14374, 7120, 6119, 2]
 
-// Module 13998 (GiftBoxSpotIllustration)
+// Module 14371 (GiftBoxSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6957 */;
-import _modDef13999 from "module_13999" /* 13999 */;
-import _modDef14000 from "module_14000" /* 14000 */;
-import _modDef14001 from "module_14001" /* 14001 */;
+import react_native from "react-native" /* 7120 */;
+import _modDef14372 from "module_14372" /* 14372 */;
+import _modDef14373 from "module_14373" /* 14373 */;
+import _modDef14374 from "module_14374" /* 14374 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class GiftBoxSpotIllustration {
+  constructor(width) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let obj3;
+    let resizeMode;
+    width = width.width;
+    const height = width.height;
+    let num = width.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = width);
+    if (num === undefined) {
+      num = 1;
+    }
+    const items = [width, height, num];
+    const memo = react.useMemo(() => {
+      size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 162 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
+    height(num[6]);
+    obj2 = width(num[5]);
+    obj3 = width(num[5]);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef13999 };
+let obj2 = { uri: _modDef14372 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef14000 };
+let obj3 = { uri: _modDef14373 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef14001 };
-({ uri: _modDef14001 });
+obj[3] = { uri: _modDef14374 };
+GiftBoxSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
+({ uri: _modDef14374 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/GiftBoxSpotIllustration.native.tsx");
 
-export function GiftBoxSpotIllustration(width) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let obj3;
-  let resizeMode;
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  const items = [width, height, num];
-  const memo = react.useMemo(() => {
-    size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 162 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
-  height(num[6]);
-  obj2 = width(num[5]);
-  obj3 = width(num[5]);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
-}
+export { GiftBoxSpotIllustration };

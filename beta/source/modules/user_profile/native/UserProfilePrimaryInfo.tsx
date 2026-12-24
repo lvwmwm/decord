@@ -1,41 +1,41 @@
-// Module ID: 14837
-// Function ID: 14838
+// Module ID: 15228
+// Function ID: 15229
 // Name: UserProfilePrimaryInfo
-// Dependencies: [32, 19, 17, 8907, 1389, 8791, 7719, 1071, 8444, 8909, 21, 575, 5244, 1381, 5762, 10470, 10471, 9301, 6866, 12956, 14838, 5416, 14840, 1113, 14842, 8792, 5958, 14015, 8274, 5953, 8891, 9740, 9842, 6109, 8843, 504, 13975, 8905, 14036, 14012, 14017, 14843, 8826, 13840, 8722, 9382, 5299, 2]
+// Dependencies: [32, 19, 17, 9093, 1392, 8977, 7884, 1071, 8614, 9095, 21, 575, 5396, 1383, 15229, 10664, 10665, 9492, 7029, 13418, 5923, 15230, 5542, 15233, 1114, 15235, 8978, 6119, 14388, 8439, 6114, 9078, 9931, 10033, 6272, 9029, 504, 14348, 9091, 14409, 14385, 14390, 15236, 9012, 14240, 8901, 9573, 5596, 2]
 // Exports: default
 
-// Module 14837 (UserProfilePrimaryInfo)
+// Module 15228 (UserProfilePrimaryInfo)
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
-import UserUtilsDefault from "UserUtils" /* 5299 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import QuestTypes from "QuestTypes" /* 6109 */;
-import openUserSettings from "openUserSettings" /* 8274 */;
-import GuildTagConstants from "GuildTagConstants" /* 8444 */;
-import GuildTagUtils from "GuildTagUtils" /* 8722 */;
-import Constants3 from "Constants" /* 8791 */;
-import BadgeId from "BadgeId" /* 8792 */;
-import ClipView from "ClipView" /* 8843 */;
-import useBadges from "useBadges" /* 8891 */;
-import Constants4 from "Constants" /* 8909 */;
-import BotTagDefault from "BotTag" /* 9301 */;
-import GuildTagDefault from "GuildTag" /* 9382 */;
-import captureAdUserAction2 from "captureAdUserAction" /* 9740 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 9842 */;
-import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10470 */;
-import types from "types" /* 10471 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14012 */;
-import BadgeUtils from "BadgeUtils" /* 14017 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14036 */;
+import UserUtilsDefault from "UserUtils" /* 5596 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import QuestTypes from "QuestTypes" /* 6272 */;
+import openUserSettings from "openUserSettings" /* 8439 */;
+import GuildTagConstants from "GuildTagConstants" /* 8614 */;
+import GuildTagUtils from "GuildTagUtils" /* 8901 */;
+import Constants3 from "Constants" /* 8977 */;
+import BadgeId from "BadgeId" /* 8978 */;
+import ClipView from "ClipView" /* 9029 */;
+import useBadges from "useBadges" /* 9078 */;
+import Constants4 from "Constants" /* 9095 */;
+import BotTagDefault from "BotTag" /* 9492 */;
+import GuildTagDefault from "GuildTag" /* 9573 */;
+import captureAdUserAction2 from "captureAdUserAction" /* 9931 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10033 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10664 */;
+import types from "types" /* 10665 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14385 */;
+import BadgeUtils from "BadgeUtils" /* 14390 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14409 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 8907 */;
-import UserStore from "UserStore" /* 1389 */;
-import Constants from "Constants" /* 7719 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9093 */;
+import UserStore from "UserStore" /* 1392 */;
+import Constants from "Constants" /* 7884 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -54,7 +54,7 @@ let obj3;
 let obj4;
 let obj5;
 let tmp4;
-const PlatformUtils = tmp4(1381);
+const PlatformUtils = tmp4(1383);
 class DisplayName {
   constructor(accessibilityHint) {
     let accessibilityRole;
@@ -68,7 +68,7 @@ class DisplayName {
     let stableHeight;
     let systemUser;
     let themeType;
-    let tmp13Result;
+    let tmp10Result;
     ({ user: require, guildId: importDefault, name } = accessibilityHint);
     ({ themeType, onPress, showChevron } = accessibilityHint);
     accessibilityHint = accessibilityHint.accessibilityHint;
@@ -90,16 +90,6 @@ class DisplayName {
     }
     if (tmp2 == null) {
       tmp2 = closure_20;
-    }
-    headingVariant = tmp2.headingVariant;
-    let tmp5 = name;
-    const tmp6 = require("Text/Text").TextStyleSheet[headingVariant];
-    let num = tmp6.fontSize;
-    const getMaxDisplayNameLineHeight = require("UsernameWithEffects").getMaxDisplayNameLineHeight;
-    const tmp7 = closure_22;
-    const tmp8 = require("UsernameWithEffects");
-    if (num == null) {
-      num = 0;
     }
     function renderDisplayName() {
       const obj = { userId: require.id, guildId: importDefault, userName: name, variant: headingVariant, effectDisplayType: types.EffectDisplayType.STATIC, lineClamp: 2, pendingDisplayNameStyles: _slicedToArray, defaultColor: "mobile-text-heading-primary", accessibilityRole: react, style: null, containerStyle: null };
@@ -130,24 +120,26 @@ class DisplayName {
       }
       return tmp;
     }
-    container = tmp7(getMaxDisplayNameLineHeight(num, tmp6.lineHeight));
+    headingVariant = tmp2.headingVariant;
+    let tmp5 = name;
+    let obj = require("useMaxDisplayNameLineHeight");
+    container = closure_22(obj.useMaxDisplayNameLineHeight(headingVariant));
     if (null == onPress) {
-      let tmp12 = closure_6;
-      let obj = { children: items };
+      let obj2 = { children: items };
       items = [renderDisplayName(), renderBotTag()];
-      tmp13Result = closure_15(closure_6, obj);
+      tmp10Result = closure_15(closure_6, obj2);
     } else {
-      let obj2 = { onPress, accessibilityRole: "button", accessibilityLabel: name, accessibilityHint, style: tmp.displayName, children: items1 };
+      let obj3 = { onPress, accessibilityRole: "button", accessibilityLabel: name, accessibilityHint, style: tmp.displayName, children: items1 };
       const PressableOpacity = tmp4(tmp5[18]).PressableOpacity;
       items1 = [renderDisplayName(), renderBotTag(), ];
-      const tmp13 = closure_15;
+      const tmp10 = closure_15;
       if (showChevron) {
         showChevron = closure_14(tmp4(tmp5[19]).ChevronSmallDownIcon, { size: "sm", color: "icon-muted" });
       }
       items1[2] = showChevron;
-      tmp13Result = tmp13(PressableOpacity, obj2);
+      tmp10Result = tmp10(PressableOpacity, obj3);
     }
-    return tmp13Result;
+    return tmp10Result;
   }
 }
 class UserTagAndPronouns {
@@ -182,7 +174,7 @@ class UserTagAndPronouns {
     textVariant = tmp3.textVariant;
     const tmp5 = userTag;
     let tmp6 = userTagAccessibilityHint;
-    const tmp7 = closure_23(userTag(userTagAccessibilityHint[14]).TextStyleSheet[textVariant].lineHeight);
+    const tmp7 = closure_23(userTag(userTagAccessibilityHint[20]).TextStyleSheet[textVariant].lineHeight);
     react = tmp7;
     const items = [onPressUserTag, tmp7.text, textVariant, userTag, userTagAccessibilityHint];
     let obj = { style: tmp.detailsText, children: items1 };
@@ -197,7 +189,7 @@ class UserTagAndPronouns {
           const tmp6 = require;
           if (null != onPressUserTag) {
             const obj3 = { onPress: tmp11, accessibilityRole: "button", accessibilityLabel: userTag, accessibilityHint: userTagAccessibilityHint, children: tmp10 };
-            tmp5Result = tmp5(tmp6(6866).PressableOpacity, obj3);
+            tmp5Result = tmp5(tmp6(7029).PressableOpacity, obj3);
           } else {
             const obj = { children: tmp10 };
             tmp5Result = tmp5(metroRequire, obj);
@@ -212,14 +204,14 @@ class UserTagAndPronouns {
       const tmp11 = closure_14;
       let tmp10 = closure_16;
       let obj2 = { variant: textVariant, color: "mobile-text-heading-primary", style: tmp7.text, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children };
-      const items2 = [closure_14(tmp5(tmp6[14]).Text, obj2), ];
+      const items2 = [closure_14(tmp5(tmp6[20]).Text, obj2), ];
       if (null != onPressUserTag) {
-        let obj3 = { onPress: onPressPronouns, accessibilityRole: "button", accessibilityLabel: pronouns, accessibilityHint: pronounsAccessibilityHint, children: tmp11(tmp5(tmp6[14]).Text, obj4) };
+        let obj3 = { onPress: onPressPronouns, accessibilityRole: "button", accessibilityLabel: pronouns, accessibilityHint: pronounsAccessibilityHint, children: tmp11(tmp5(tmp6[20]).Text, obj4) };
         const PressableOpacity = tmp5(tmp6[18]).PressableOpacity;
         obj4 = { variant: textVariant, color: "mobile-text-heading-primary", lineClamp: 1, style: tmp7.text, children: pronouns };
         tmp11Result = tmp11(PressableOpacity, obj3);
       } else {
-        const obj5 = { children: tmp11(tmp5(tmp6[14]).Text, obj6) };
+        const obj5 = { children: tmp11(tmp5(tmp6[20]).Text, obj6) };
         obj6 = { variant: textVariant, color: "mobile-text-heading-primary", lineClamp: 1, style: tmp7.text, children: pronouns };
         tmp11Result = tmp11(tmp9, obj5);
       }
@@ -256,9 +248,9 @@ function ProfileBadge(source) {
     size = { width: badgeSize, height: badgeSize };
   }
   const ref = react.useRef(null);
-  let obj2 = source(label[20]);
+  let obj2 = source(label[21]);
   closure_3 = obj2.useTieredTenureBadgeClickHandler(id, userId, themeType);
-  let obj3 = source(label[21]);
+  let obj3 = source(label[22]);
   const rootNavigationRef = obj3.getRootNavigationRef();
   let currentRoute;
   if (null != rootNavigationRef) {
@@ -277,10 +269,10 @@ function ProfileBadge(source) {
     flag = false;
   }
   let obj = { disabled: !flag };
-  const tmp4Result = source(label[22]);
+  const tmp4Result = source(label[23]);
   const orbsBadgeCoachmark = tmp4Result.useOrbsBadgeCoachmark(obj);
-  const intl = tmp4(tmp5[23]).intl;
-  const formatToPlainStringResult = intl.formatToPlainString(source(label[23]).t.A0LN9t, { badgeLabel: label });
+  const intl = tmp4(tmp5[24]).intl;
+  const formatToPlainStringResult = intl.formatToPlainString(source(label[24]).t.A0LN9t, { badgeLabel: label });
   let tmp10 = themeType === UserProfileThemeTypes.YOU_SCREEN;
   const tmp9 = UserProfileThemeTypes;
   if (tmp10) {
@@ -289,14 +281,14 @@ function ProfileBadge(source) {
   let tmp11 = null;
   if (tmp10) {
     let obj4 = { targetRef: ref, badgeId: id };
-    tmp11 = closure_14(id(tmp5[24]), obj4);
+    tmp11 = closure_14(id(tmp5[25]), obj4);
   }
   let tmp14 = themeType !== tmp9.YOU_SCREEN || typeof id !== "string";
   if (!tmp14) {
     let tmp15 = "orb_profile_badge" !== id;
     if (tmp15) {
       let tmp16 = getBadgeName;
-      tmp15 = id !== getBadgeName(tmp4(tmp5[25]).BadgeId.ORB_PROFILE);
+      tmp15 = id !== getBadgeName(tmp4(tmp5[26]).BadgeId.ORB_PROFILE);
     }
     tmp14 = tmp15;
   }
@@ -307,7 +299,7 @@ function ProfileBadge(source) {
   if (!tmp14) {
     let tmp19 = id;
     const obj5 = { badgeRef: ref };
-    const tmp20 = id(label[22]);
+    const tmp20 = id(label[23]);
     const merged = Object.assign(orbsBadgeCoachmark.props);
     tmp17 = closure_14(tmp20, obj5);
   }
@@ -368,12 +360,12 @@ function ProfileBadge(source) {
     if (null != source) {
       const obj8 = { style: items, source };
       items = [tmp.badge, tmp2];
-      tmp25Result = tmp25(id(tmp5[26]), obj8);
+      tmp25Result = tmp25(id(tmp5[27]), obj8);
     } else {
       tmp25Result = null;
       if (null != catalogBadge) {
         const obj9 = { badge: catalogBadge, size: badgeSize };
-        tmp25Result = tmp25(id(tmp5[27]), obj9);
+        tmp25Result = tmp25(id(tmp5[28]), obj9);
       }
     }
     const items1 = [closure_14(PressableOpacity, obj7), tmp11, tmp17];
@@ -385,12 +377,12 @@ function ProfileBadge(source) {
     if (null != source) {
       const obj11 = { style: items2, source };
       items2 = [tmp.badge, tmp2];
-      tmp25Result2 = tmp25(id(tmp5[26]), obj11);
+      tmp25Result2 = tmp25(id(tmp5[27]), obj11);
     } else {
       tmp25Result2 = null;
       if (null != catalogBadge) {
         const obj12 = { badge: catalogBadge, size: badgeSize };
-        tmp25Result2 = tmp25(id(tmp5[27]), obj12);
+        tmp25Result2 = tmp25(id(tmp5[28]), obj12);
       }
     }
     const items3 = [closure_14(tmp26, obj10), tmp11, tmp17];
@@ -426,7 +418,7 @@ function UnreadDotCutoutLayer(showDot) {
   const obj = { style: tmp.cutoutLayer, cutouts: memo, onLayout: callback, pointerEvents: "none", children: closure_14(closure_6, obj2) };
   obj2 = { style: items1 };
   items1 = [tmp.cutoutLayerFill, style];
-  const tmp6 = first(8843);
+  const tmp6 = first(9029);
   return closure_14(tmp6, obj);
 }
 class ProfileBadgeRows {
@@ -506,18 +498,18 @@ class ProfileBadgeRows {
       tmp8 = canOpenBadgeDirectory || flag;
     }
     closure_7 = tmp8;
-    let obj = userId(onOpenBadgeDirectory[35]);
+    let obj = userId(onOpenBadgeDirectory[36]);
     const items = [closure_7];
     const items1 = [tmp8, userId];
     stateFromStores = obj.useStateFromStores(items, () => {
       const tmp = closure_7 && BadgeDirectoryStore.getUnreadBadges(userId).length > 0;
       return tmp;
     }, items1);
-    let obj2 = userId(onOpenBadgeDirectory[36]);
+    let obj2 = userId(onOpenBadgeDirectory[37]);
     if (stateFromStores) {
       stateFromStores = obj2.useIsBadgeUnreadStateEnabled({ location: "ProfileBadgeRows", hasUnread: stateFromStores });
     }
-    const tmp10Result = userId(onOpenBadgeDirectory[37]);
+    const tmp10Result = userId(onOpenBadgeDirectory[38]);
     trackUserProfileAction = tmp10Result.useUserProfileAnalyticsContext().trackUserProfileAction;
     ref = badgeSize.useRef(false);
     const items2 = [stateFromStores, trackUserProfileAction];
@@ -563,21 +555,21 @@ class ProfileBadgeRows {
       isTryItOut = null == badges.find((id) => "premium" === id.id);
     }
     if (isTryItOut) {
-      let obj3 = { source: badges(onOpenBadgeDirectory[41]), id: "premium", userId, label: formatToPlainString(v8zbGNR, obj4), badgeSize, showToastOnPress: tmp4 };
+      let obj3 = { source: badges(onOpenBadgeDirectory[42]), id: "premium", userId, label: formatToPlainString(v8zbGNR, obj4), badgeSize, showToastOnPress: tmp4 };
       const push = mapped.push;
-      const intl = tmp10(tmp11[23]).intl;
+      const intl = tmp10(tmp11[24]).intl;
       formatToPlainString = intl.formatToPlainString;
       obj4 = { date };
       const _Date = Date;
       const self = this;
       const self2 = this;
-      v8zbGNR = tmp10(tmp11[23]).t["8zbGNR"];
+      v8zbGNR = tmp10(tmp11[24]).t["8zbGNR"];
       date = new Date();
       push(closure_14(ProfileBadge, obj3));
     }
     let mapped1;
     if (catalogBadges != null) {
-      const substr = catalogBadges.slice(0, tmp10(tmp11[40]).MAX_DISPLAYED_PROFILE_BADGES);
+      const substr = catalogBadges.slice(0, tmp10(tmp11[41]).MAX_DISPLAYED_PROFILE_BADGES);
       mapped1 = substr.map((badge_id) => {
         let obj4;
         let tmp5;
@@ -600,7 +592,7 @@ class ProfileBadgeRows {
       });
     }
     if (mapped1 == null) {
-      mapped1 = mapped.slice(0, tmp10(tmp11[40]).MAX_DISPLAYED_PROFILE_BADGES);
+      mapped1 = mapped.slice(0, tmp10(tmp11[41]).MAX_DISPLAYED_PROFILE_BADGES);
     }
     let length;
     if (catalogBadges != null) {
@@ -612,15 +604,15 @@ class ProfileBadgeRows {
     const diff = length - mapped1.length;
     let tmp27Result = null;
     if (stateFromStores) {
-      const obj5 = { style: tmp.unreadDot, pointerEvents: "none", accessible: !canOpenBadgeDirectory, accessibilityLabel: combined, children: closure_14(userId(onOpenBadgeDirectory[42]).IndicatorDot, { size: "sm" }) };
+      const obj5 = { style: tmp.unreadDot, pointerEvents: "none", accessible: !canOpenBadgeDirectory, accessibilityLabel: combined, children: closure_14(userId(onOpenBadgeDirectory[43]).IndicatorDot, { size: "sm" }) };
       combined = undefined;
       const tmp28 = closure_6;
       if (!canOpenBadgeDirectory) {
-        const intl2 = tmp10(tmp11[23]).intl;
-        const stringResult = intl2.string(userId(onOpenBadgeDirectory[23]).t.l6w3Vj);
-        const intl3 = tmp10(tmp11[23]).intl;
+        const intl2 = tmp10(tmp11[24]).intl;
+        const stringResult = intl2.string(userId(onOpenBadgeDirectory[24]).t.l6w3Vj);
+        const intl3 = tmp10(tmp11[24]).intl;
         const _HermesInternal = HermesInternal;
-        combined = "" + stringResult + ", " + intl3.string(tmp10(tmp11[23]).t.y2b7CA);
+        combined = "" + stringResult + ", " + intl3.string(tmp10(tmp11[24]).t.y2b7CA);
       }
       tmp27Result = tmp27(tmp28, obj5);
     }
@@ -631,13 +623,13 @@ class ProfileBadgeRows {
         if (userId === id) {
           const obj6 = { ref: badgeDirectoryEntryPointRef, accessibilityRole: "button", accessibilityLabel: combined1, onPress: callback, style: items6, children: items7 };
           const PressableOpacity2 = tmp10(tmp11[18]).PressableOpacity;
-          const intl7 = tmp10(tmp11[23]).intl;
-          const stringResult1 = intl7.string(userId(onOpenBadgeDirectory[23]).t.l6w3Vj);
+          const intl7 = tmp10(tmp11[24]).intl;
+          const stringResult1 = intl7.string(userId(onOpenBadgeDirectory[24]).t.l6w3Vj);
           const tmp40 = closure_15;
           if (stateFromStores) {
-            const intl8 = tmp10(tmp11[23]).intl;
+            const intl8 = tmp10(tmp11[24]).intl;
             const _HermesInternal4 = HermesInternal;
-            combined1 = "" + stringResult1 + ", " + intl8.string(tmp10(tmp11[23]).t.y2b7CA);
+            combined1 = "" + stringResult1 + ", " + intl8.string(tmp10(tmp11[24]).t.y2b7CA);
           } else {
             combined1 = stringResult1;
           }
@@ -648,11 +640,11 @@ class ProfileBadgeRows {
           const obj8 = { showDot: stateFromStores, style };
           items7 = [closure_14(UnreadDotCutoutLayer, obj8), , , ];
           const obj9 = { size: "xs", color: badges(onOpenBadgeDirectory[11]).colors.TEXT_STRONG };
-          const PlusMediumIcon = tmp10(tmp11[43]).PlusMediumIcon;
+          const PlusMediumIcon = tmp10(tmp11[44]).PlusMediumIcon;
           items7[1] = closure_14(PlusMediumIcon, obj9);
-          const obj10 = { variant: "body-xs/normal", color: "text-strong", children: intl9.string(userId(onOpenBadgeDirectory[23]).t.l6w3Vj) };
-          const Text2 = tmp10(tmp11[14]).Text;
-          intl9 = tmp10(tmp11[23]).intl;
+          const obj10 = { variant: "body-xs/normal", color: "text-strong", children: intl9.string(userId(onOpenBadgeDirectory[24]).t.l6w3Vj) };
+          const Text2 = tmp10(tmp11[20]).Text;
+          intl9 = tmp10(tmp11[24]).intl;
           items7[2] = closure_14(Text2, obj10);
           items7[3] = tmp27Result;
           tmp40Result = tmp40(PressableOpacity2, obj6);
@@ -670,9 +662,9 @@ class ProfileBadgeRows {
       let tmp49Result = diff > 0;
       const tmp47 = closure_15;
       if (tmp49Result) {
-        const obj14 = { variant: textVariant, color: "mobile-text-heading-primary", accessibilityLabel: intl4.formatToPlainString(userId(onOpenBadgeDirectory[23]).t.eIHfGZ, obj15), children: "+" + diff };
-        const Text = tmp10(tmp11[14]).Text;
-        intl4 = tmp10(tmp11[23]).intl;
+        const obj14 = { variant: textVariant, color: "mobile-text-heading-primary", accessibilityLabel: intl4.formatToPlainString(userId(onOpenBadgeDirectory[24]).t.eIHfGZ, obj15), children: "+" + diff };
+        const Text = tmp10(tmp11[20]).Text;
+        intl4 = tmp10(tmp11[24]).intl;
         const _HermesInternal2 = HermesInternal;
         obj15 = { overflow_count: diff };
         tmp49Result = tmp49(Text, obj14);
@@ -685,12 +677,12 @@ class ProfileBadgeRows {
       if (canOpenBadgeDirectory) {
         let combined2;
         const PressableOpacity = tmp10(tmp11[18]).PressableOpacity;
-        const intl5 = tmp10(tmp11[23]).intl;
-        const stringResult2 = intl5.string(userId(onOpenBadgeDirectory[23]).t.PEjP4L);
+        const intl5 = tmp10(tmp11[24]).intl;
+        const stringResult2 = intl5.string(userId(onOpenBadgeDirectory[24]).t.PEjP4L);
         if (stateFromStores) {
-          const intl6 = tmp10(tmp11[23]).intl;
+          const intl6 = tmp10(tmp11[24]).intl;
           const _HermesInternal3 = HermesInternal;
-          combined2 = "" + stringResult2 + ", " + intl6.string(tmp10(tmp11[23]).t.y2b7CA);
+          combined2 = "" + stringResult2 + ", " + intl6.string(tmp10(tmp11[24]).t.y2b7CA);
         } else {
           combined2 = stringResult2;
         }
@@ -779,7 +771,7 @@ let closure_20 = { headingVariant: "heading-xl/semibold", textVariant: "body-md/
 let obj6 = { headingVariant: "heading-lg/semibold", textVariant: "body-sm/normal", badgeSize: 16, badgeRowHorizontalPadding: 6, guildTagBadgeSize: GuildTagBadgeSize.SIZE_12, guildTagTextVariant: "body-xs/medium", guildTagHorizontalPadding: 6 };
 let closure_21 = { [UserProfileThemeTypes.PREVIEW]: obj6 };
 createStyles = createStyles_mod;
-let closure_22 = createStyles.createStyles((minHeight) => {
+const authStore5 = createStyles.createStyles((minHeight) => {
   const obj = { container: obj2 };
   return obj;
 });

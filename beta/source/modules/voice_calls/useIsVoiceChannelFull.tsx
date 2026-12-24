@@ -1,15 +1,15 @@
-// Module ID: 14457
-// Function ID: 14458
+// Module ID: 14840
+// Function ID: 14841
 // Name: useIsVoiceChannelFull
-// Dependencies: [5115, 5176, 5445, 1082, 504, 5849, 2]
+// Dependencies: [5260, 5328, 5588, 1082, 504, 6011, 2]
 // Exports: default, useIsVoiceChannelLocked
 
-// Module 14457 (useIsVoiceChannelFull)
+// Module 14840 (useIsVoiceChannelFull)
 import Constants from "Constants" /* 1082 */;
-import ChannelUtils from "ChannelUtils" /* 5849 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import ChannelUtils from "ChannelUtils" /* 6011 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

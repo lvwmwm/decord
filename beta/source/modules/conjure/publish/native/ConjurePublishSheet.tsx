@@ -1,29 +1,30 @@
-// Module ID: 19111
-// Function ID: 19112
+// Module ID: 19543
+// Function ID: 19544
 // Name: ConjurePublishSheet
-// Dependencies: [5, 32, 19, 17, 5423, 21, 5244, 575, 5671, 19110, 10869, 504, 8878, 19112, 5756, 7656, 10871, 5953, 19120, 1113, 4381, 7709, 5762, 7625, 5776, 19121, 6708, 1188, 2]
+// Dependencies: [19, 17, 2174, 8023, 5550, 21, 5396, 575, 5832, 19542, 11069, 504, 9064, 8022, 7819, 19544, 12846, 5917, 1114, 4497, 7874, 5923, 7788, 5937, 19551, 6871, 1189, 2]
 // Exports: default
 
-// Module 19111 (ConjurePublishSheet)
+// Module 19543 (ConjurePublishSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import GuildIcon from "GuildIcon" /* 6708 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 10869 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 19110 */;
-import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import _slicedToArray_mod from "_slicedToArray" /* 32 */;
-import react_mod from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import intl3 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import GuildIcon from "GuildIcon" /* 6871 */;
+import conjureAppInServer from "conjureAppInServer" /* 8022 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 11069 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19542 */;
+import react from "react" /* 19 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
+import UserProfileStore from "UserProfileStore" /* 8023 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
-let c1, c2, closure_2, importDefault, text;
+let importDefault;
 
 let c9;
 let metroImportAll;
@@ -35,360 +36,85 @@ function hidePublishSheet() {
 }
 function PublishSheetBody(project) {
   let NEPcoi;
-  let _undefined;
-  let c4;
-  let closure_5;
   let disabled;
-  let failure;
-  let identity;
+  let handlePublish;
   let items2;
   let items3;
-  let obj3;
-  let obj8;
+  let obj4;
   let obj9;
+  let onConjureIcon;
   let onLayout;
   let ref;
+  let review;
+  let saveError;
+  let tmp6Result;
   project = project.project;
   const publish = project.publish;
   const entryPoint = project.entryPoint;
-  let closure_3;
-  _slicedToArray = undefined;
-  react = undefined;
-  let current;
-  let closure_7;
-  function saveEdits(arg0) {
-    return obj(...arguments);
-  }
-  let obj = function _saveEdits() {
-    let ref;
-    obj = _asyncToGenerator(async (text) => {
-      let c5 = 0;
-      let c6 = 0;
-      let c4 = 0;
-      return (async (arg0, value) => {
-        if (c6 === 2) {
-          c6 = 3;
-          throw new TypeError("Generator functions may not be called on executing generators");
-        } else if (tmp3 === 3) {
-          if (arg0 === 1) {
-            throw value;
-          } else if (arg0 === 2) {
-            return { value, done: true };
-          } else {
-            return { value: "JSON", done: "+95" };
-          }
-        } else {
-          try {
-            c6 = 2;
-            if (0 === c5) {
-              if (arg0 === 1) {
-                c6 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c6 = 3;
-                return { value, done: true };
-              } else {
-                closure_2 = tmp;
-                closure_1 = tmp4;
-                text = undefined;
-                if (ref.current) {
-                  c6 = 3;
-                  return { value: false, done: true };
-                } else {
-                  _undefined(null);
-                  ref.current = true;
-                  c4 = 2;
-                  c5 = 3;
-                  c6 = 1;
-                  const obj6 = { publishing: tmp43 };
-                  const obj7 = { value: closure_2_3.save(obj6), done: false };
-                  return obj7;
-                }
-              }
-            } else if (1 === c5) {
-              c4 = 0;
-              closure_130_5.current = false;
-              throw closure_3;
-            } else if (2 === c5) {
-              c4 = 1;
-              closure_1 = closure_3;
-              const obj3 = text(closure_2[16]);
-              text = obj3.conjurePublishSaveErrorMessage(closure_1);
-              if (closure_130_7.current) {
-                closure_130_4(text);
-              } else {
-                const obj8 = { text, variant: "critical" };
-                const obj4 = closure_1(closure_2[17]);
-                obj4.open("CONJURE_PUBLISH_SHEET_ERROR", obj8);
-              }
-              c4 = 0;
-              closure_130_5.current = false;
-              c6 = 3;
-              return { value: false, done: true };
-            } else if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c4 = 0;
-              closure_130_5.current = false;
-              c6 = 3;
-              return { value, done: true };
-            } else {
-              c4 = 0;
-              closure_130_5.current = false;
-              c6 = 3;
-              return { value, done: true };
-            }
-          } catch (tmp36) {
-            closure_3 = tmp36;
-            if (0 === c4) {
-              c6 = 3;
-              throw tmp36;
-            } else if (1 === tmp38) {
-              c5 = 1;
-            } else {
-              c5 = 2;
-            }
-          }
-        }
-      })();
-    });
-    return obj(...arguments);
-  };
-  obj = function _handleConjureIcon() {
-    obj = _asyncToGenerator(async (arg0, value) => {
-      let v1;
-      if (c2 === 2) {
-        c2 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          const obj2 = { value, done: true };
-          return obj2;
-        } else {
-          return { value: "JSON", done: "+95" };
-        }
-      } else {
-        try {
-          c2 = 2;
-          if (0 === c1) {
-            if (arg0 === 1) {
-              c2 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c2 = 3;
-              const obj3 = { value, done: true };
-              return obj3;
-            } else {
-              let closure_0 = tmp;
-              c1 = 1;
-              c2 = 1;
-              const obj4 = { value: saveEdits(false), done: false };
-              return obj4;
-            }
-          } else if (arg0 === 1) {
-            c2 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c2 = 3;
-            obj = { value, done: true };
-            return obj;
-          } else {
-            if (value) {
-              closure_1_12();
-              c1(c2[18])(closure_128_0.id);
-            }
-            c2 = 3;
-            return { value: "JSON", done: "+95" };
-          }
-        } catch (tmp13) {
-          c2 = 3;
-          throw tmp13;
-        }
-      }
-    });
-    return obj(...arguments);
-  };
-  obj = function _handlePublish() {
-    obj = _asyncToGenerator(async (arg0, value) => {
-      let closure_0;
-      if (c2 === 2) {
-        c2 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          const obj2 = { value, done: true };
-          return obj2;
-        } else {
-          return { value: "JSON", done: "+95" };
-        }
-      } else {
-        try {
-          c2 = 2;
-          if (0 === c1) {
-            if (arg0 === 1) {
-              c2 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c2 = 3;
-              const obj3 = { value, done: true };
-              return obj3;
-            } else {
-              c1 = 1;
-              c2 = 1;
-              const obj4 = { value: saveEdits(true), done: false };
-              return obj4;
-            }
-          } else if (arg0 === 1) {
-            c2 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c2 = 3;
-            const obj5 = { value, done: true };
-            return obj5;
-          } else {
-            current = value && closure_128_7.current;
-            if (current) {
-              closure_1_12();
-              const run = closure_128_1.run;
-              obj = tmp(c2[13]);
-              run(closure_128_2, obj.conjurePublishReviewRequest(closure_128_3));
-            }
-            c2 = 3;
-            return { value: "JSON", done: "+95" };
-          }
-        } catch (tmp17) {
-          c2 = 3;
-          throw tmp17;
-        }
-      }
-    });
-    return obj(...arguments);
-  };
-  const tmp = publish;
-  const tmp3 = publish(entryPoint[12])();
+  const tmp3 = publish(9064)();
   const height = tmp3.height;
   let num = 0;
   ({ ref, onLayout } = tmp3);
-  const tmp4 = obj;
+  const tmp4 = closure_10;
   if (undefined !== height) {
     num = height;
   }
   const tmp4Result = tmp4(num);
-  const tmp6 = tmp(entryPoint[13])(project, publish.guildId);
-  closure_3 = tmp6;
-  obj = react;
-  [failure, c4] = _slicedToArray(react.useState(null), 2);
-  const items = [, , , ];
-  ({ name: arr[0], identity } = tmp6);
-  let iconURL;
-  const useEffect = react.useEffect;
-  const tmp7 = _slicedToArray(react.useState(null), 2);
-  if (identity != null) {
-    iconURL = identity.iconURL;
-  }
-  items[1] = iconURL;
-  const identity2 = tmp6.identity;
-  let description;
-  if (identity2 != null) {
-    description = identity2.description;
-  }
-  items[2] = description;
-  let value;
-  if (tmp6.remix != null) {
-    value = iter.value;
-  }
-  items[3] = value;
-  const effect = useEffect(() => {
-    _undefined(null);
-  }, items);
-  tmp(entryPoint[14])(() => true, tmp6.saving);
-  react = obj.useRef(false);
-  const context = obj.useContext(tmp(tmp2[15]));
+  let obj = project(504);
+  const items = [ApplicationStore, UserProfileStore];
+  const items1 = [project, publish.guildId];
+  const stateFromStores = obj.useStateFromStores(items, () => {
+    const obj = conjureAppInServer;
+    return obj.readConjureBotInGuild(project, publish.guildId);
+  }, items1);
+  const context = react.useContext(tmp(7819));
   let transitionState;
   if (context != null) {
     transitionState = context.transitionState;
   }
-  let tmp15 = null == transitionState;
-  if (!tmp15) {
-    tmp15 = "visible" === transitionState;
+  let tmp11 = null == transitionState;
+  const tmpResult = publish(19544);
+  if (!tmp11) {
+    tmp11 = "visible" === transitionState;
   }
-  current = tmp15;
-  closure_7 = obj.useRef(tmp15);
-  const items1 = [tmp15];
-  const layoutEffect = obj.useLayoutEffect(() => {
-    closure_7.current = current;
-    return () => {
-      closure_1_7.current = false;
-    };
-  }, items1);
-  if (failure == null) {
-    failure = publish.failure;
+  const obj2 = { open: tmp11, close: hidePublishSheet, placesViewsAsFirstPublish: tmp6Result.conjurePlacesViewsAsFirstPublish(project.install_scope, publish.status, stateFromStores) };
+  tmp6Result = project(12846);
+  ({ review, saveError, disabled, handlePublish, onConjureIcon } = tmpResult(project, publish, entryPoint, obj2));
+  tmpResult(project, publish, entryPoint, obj2);
+  if (saveError == null) {
+    saveError = publish.failure;
   }
-  const tmp17 = project;
-  const reason = tmp6.reason;
-  const intl = project(tmp2[19]).intl;
+  publish(5917)(() => true, review.saving);
+  const reason = review.reason;
+  const intl = tmp6(1114).intl;
   const string = intl.string;
   if ("adds_surfaces" === reason) {
-    NEPcoi = tmp(tmp2[20]).wnZ4yU;
+    NEPcoi = tmp(4497).wnZ4yU;
   } else {
-    NEPcoi = tmp(tmp2[20]).NEPcoi;
+    NEPcoi = tmp(4497).NEPcoi;
   }
-  let obj2 = { startExpanded: tmp6.editable, keyboardShouldPersistTaps: "handled", dismissAccessibilityLabel: string(NEPcoi), footer: tmp20(tmp21, obj3), children: tmp19(tmp21, obj8) };
-  obj3 = { style: tmp4Result.footer, ref, onLayout, children: items2 };
-  let tmp19Result = null;
-  string(NEPcoi);
-  const ActionSheet = tmp17(tmp2[21]).ActionSheet;
-  if (null != failure) {
-    let obj4 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", style: tmp4Result.footerError, children: failure };
-    tmp19Result = tmp19(tmp17(tmp2[22]).Text, obj4);
+  const obj3 = { startExpanded: review.editable, keyboardShouldPersistTaps: "handled", dismissAccessibilityLabel: string(NEPcoi), footer: closure_9(View, obj4), children: closure_8(View, obj9) };
+  let tmp15Result = null;
+  obj4 = { style: tmp4Result.footer, ref, onLayout, children: items2 };
+  const ActionSheet = tmp6(7874).ActionSheet;
+  if (null != saveError) {
+    const obj5 = { variant: "body-sm/normal", color: "text-feedback-critical", accessibilityRole: "alert", style: tmp4Result.footerError, children: saveError };
+    tmp15Result = tmp15(tmp6(5923).Text, obj5);
   }
-  items2 = [tmp19Result, ];
-  let obj5 = { bottom: true, style: tmp4Result.footerBody, children: items3 };
-  let tmp19Result2 = null;
-  const SafeAreaPaddingView = tmp17(tmp2[23]).SafeAreaPaddingView;
-  if (null != tmp6.destination) {
-    let obj6 = { destination: tmp6.destination };
-    tmp19Result2 = tmp19(PublishDestination, obj6);
+  items2 = [tmp15Result, ];
+  let tmp15Result2 = null;
+  const obj6 = { bottom: true, style: tmp4Result.footerBody, children: items3 };
+  const SafeAreaPaddingView = tmp6(7788).SafeAreaPaddingView;
+  if (null != review.destination) {
+    const obj7 = { destination: review.destination };
+    tmp15Result2 = tmp15(PublishDestination, obj7);
   }
-  items3 = [tmp19Result2, ];
-  let obj7 = {
-    variant: "primary",
-    size: "md",
-    text: publish.label,
-    disabled,
-    loading: tmp6.saving,
-    onPress: function handlePublish() {
-      return obj(...arguments);
-    }
-  };
-  disabled = publish.disabled;
-  const Button = tmp17(tmp2[24]).Button;
-  if (!disabled) {
-    disabled = null != tmp6.nameError;
-  }
-  if (!disabled) {
-    const placement = tmp6.placement;
-    let blocked;
-    if (placement != null) {
-      blocked = placement.blocked;
-    }
-    disabled = true === blocked;
-  }
-  items3[1] = saveEdits(Button, obj7);
-  items2[1] = obj(SafeAreaPaddingView, obj5);
-  obj8 = { style: tmp4Result.content, children: tmp19(tmp(tmp2[25]), obj9) };
-  obj9 = {
-    review: tmp6,
-    onConjureIcon: function handleConjureIcon() {
-      return obj(...arguments);
-    }
-  };
-  return saveEdits(ActionSheet, obj2);
+  items3 = [tmp15Result2, ];
+  const obj8 = { variant: "primary", size: "md", text: publish.label, disabled, loading: review.saving, onPress: handlePublish };
+  items3[1] = closure_8(project(5937).Button, obj8);
+  items2[1] = closure_9(SafeAreaPaddingView, obj6);
+  obj9 = { style: tmp4Result.content, children: closure_8(publish(19551), { review, onConjureIcon }) };
+  return closure_8(ActionSheet, obj3);
 }
 function PublishDestination(destination) {
   let intl2;
@@ -404,7 +130,7 @@ function PublishDestination(destination) {
     name = destination.guild.name;
   } else {
     const intl = intl3.intl;
-    name = intl.string(_modDef4381["11Xr/r"]);
+    name = intl.string(_modDef4497["11Xr/r"]);
   }
   const obj = { style: tmp.destination, accessible: true, children: items };
   if ("server" === destination.type) {
@@ -422,15 +148,13 @@ function PublishDestination(destination) {
   }
   items = [tmp11, ];
   const obj4 = { style: tmp.destinationText, children: items1 };
-  const obj5 = { variant: "body-xs/normal", color: "text-subtle", children: intl2.string(_modDef4381.XHjO6t) };
-  const Text = tmp8(5762).Text;
-  intl2 = tmp8(1113).intl;
-  items1 = [tmp10(Text, obj5), tmp10(tmp8(5762).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
+  const obj5 = { variant: "body-xs/normal", color: "text-subtle", children: intl2.string(_modDef4497.XHjO6t) };
+  const Text = tmp8(5923).Text;
+  intl2 = tmp8(1114).intl;
+  items1 = [tmp10(Text, obj5), tmp10(tmp8(5923).Text, { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: name })];
   items[1] = React4(View, obj4);
   return React4(View, obj);
 }
-let _slicedToArray = _slicedToArray_mod;
-let react = react_mod;
 const View = react_native.View;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);
 let createStyles = createStyles_mod;

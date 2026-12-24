@@ -1,20 +1,20 @@
-// Module ID: 18743
-// Function ID: 18744
+// Module ID: 19150
+// Function ID: 19151
 // Name: GuildsBarDragPreview
-// Dependencies: [19, 6097, 18669, 18666, 21, 5244, 18325, 1659, 5773, 1712, 5304, 5753, 575, 18677, 18697, 5159, 2]
+// Dependencies: [19, 6260, 19074, 19071, 21, 5396, 18754, 1662, 5934, 1715, 5429, 5914, 575, 19082, 19103, 5312, 2]
 
-// Module 18743 (GuildsBarDragPreview)
+// Module 19150 (GuildsBarDragPreview)
 import Fragment from "Fragment" /* 21 */;
-import _slicedToArray from "_slicedToArray" /* 5159 */;
-import native from "native" /* 5304 */;
-import SortedGuildStore from "SortedGuildStore" /* 6097 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18666 */;
+import _slicedToArray from "_slicedToArray" /* 5312 */;
+import native from "native" /* 5429 */;
+import SortedGuildStore from "SortedGuildStore" /* 6260 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 19071 */;
 import react from "react" /* 19 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18669 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 19074 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
-let _undefined2, set, tmp3;
+let _undefined, _undefined2, set, tmp3;
 
 function PreviewItem(overState) {
   let dragRegion;
@@ -56,9 +56,9 @@ function PreviewItem(overState) {
   ({ dropComplete, gestureState, dropPosition } = overState);
   let tmp = closure_8();
   const tmp2 = overNode;
-  let obj = overNode(18325);
+  let obj = overNode(18754);
   const isHomeDrawerEnabled = obj.useIsHomeDrawerEnabled();
-  let obj2 = overNode(1659);
+  let obj2 = overNode(1662);
   let items = [closure_11, scrollPosition, dragRegion, listInsets];
   let c0;
   let c1;
@@ -89,7 +89,7 @@ function PreviewItem(overState) {
   let c3;
   let c4;
   [tmp10, tmp11, tmp12, tmp13, tmp14, tmp15] = items2;
-  const tmp2Result = tmp2(1659);
+  const tmp2Result = tmp2(1662);
   class GuildsBarDragPreviewTsx2 {
     constructor() {
       let diff1;
@@ -116,12 +116,12 @@ function PreviewItem(overState) {
   GuildsBarDragPreviewTsx2.__initData = tmp10;
   const derivedValue1 = tmp2Result.useDerivedValue(GuildsBarDragPreviewTsx2);
   const items4 = [closure_14, dropPosition, scrollPosition, gestureState, draggedHeight, derivedValue, derivedValue1, windowSize, , , , , ];
-  const useAnimatedStyle = tmp2(1659).useAnimatedStyle;
-  tmp2(1659);
-  items4[8] = tmp2(5773).withSpring;
+  const useAnimatedStyle = tmp2(1662).useAnimatedStyle;
+  tmp2(1662);
+  items4[8] = tmp2(5934).withSpring;
   items4[9] = closure_10;
   items4[10] = closure_13;
-  items4[11] = tmp2(1712).scheduleOnRN;
+  items4[11] = tmp2(1715).scheduleOnRN;
   items4[12] = dropComplete;
   c0 = undefined;
   c1 = undefined;
@@ -196,7 +196,7 @@ function PreviewItem(overState) {
     let items;
     if ("convert-after" === overState) {
       if (null != overNode) {
-        const element = { type: GuildsNodeType.FOLDER, id: -1, parentId: "formatToPlainString", name: "t", color: "backgroundColor", expanded: 1090519759, children: items };
+        const element = { type: GuildsNodeType.FOLDER, id: -1, parentId: "formatToPlainString", name: "t", color: "code", expanded: 398541206, children: items };
         items = [tmp2];
         return element;
       }
@@ -204,13 +204,13 @@ function PreviewItem(overState) {
   }, items6);
   const items7 = [tmp.dragPreview, , ];
   let dragPreviewHome = null;
-  const View = overState(1659).View;
+  const View = overState(1662).View;
   if (isHomeDrawerEnabled) {
     dragPreviewHome = tmp.dragPreviewHome;
   }
   items7[1] = dragPreviewHome;
   items7[2] = animatedStyle;
-  const TransitionGroup = tmp2(5304).TransitionGroup;
+  const TransitionGroup = tmp2(5429).TransitionGroup;
   if (null != memo) {
     draggedNode = memo;
   }
@@ -243,32 +243,33 @@ function AnimatedItemPreview(cleanUp) {
   cleanUp = cleanUp.cleanUp;
   const tmp2 = transitionState;
   let tmp = closure_8();
-  let obj = transitionState(5753);
+  let obj = transitionState(5914);
   const tmp4 = sharedValue;
   const tmp5 = closure_9(GUILD_ITEM_INSET_LEFT + obj.useToken(sharedValue(575).modules.mobile.GUILD_BAR_ITEM_SIZE) / 2);
-  let obj2 = transitionState(18325);
+  let obj2 = transitionState(18754);
   let isHomeDrawerEnabled = obj2.useIsHomeDrawerEnabled();
-  const useSharedValue = transitionState(1659).useSharedValue;
+  const useSharedValue = transitionState(1662).useSharedValue;
   let num = 1;
-  const tmp7 = transitionState(1659);
-  if (transitionState === transitionState(5304).TransitionStates.ENTERED) {
+  const tmp7 = transitionState(1662);
+  if (transitionState === transitionState(5429).TransitionStates.ENTERED) {
     num = 0;
   }
   sharedValue = useSharedValue(num);
-  const YEETED = tmp2(5304).TransitionStates.YEETED;
+  const YEETED = tmp2(5429).TransitionStates.YEETED;
   const tmp9 = GuildsNodeType;
   if (isHomeDrawerEnabled) {
     isHomeDrawerEnabled = !tmp10;
   }
+  const YEETED2 = tmp2(5429).TransitionStates.YEETED;
   let items = [closure_19, tmp10, sharedValue, , , , , , , ];
-  const useAnimatedStyle = tmp2(1659).useAnimatedStyle;
-  tmp2(1659);
-  items[3] = tmp2(5773).withSpring;
+  const useAnimatedStyle = tmp2(1662).useAnimatedStyle;
+  tmp2(1662);
+  items[3] = tmp2(5934).withSpring;
   items[4] = closure_10;
   items[5] = closure_18;
   items[6] = transitionState;
-  items[7] = tmp2(5304).TransitionStates;
-  items[8] = tmp2(1712).scheduleOnRN;
+  items[7] = YEETED2;
+  items[8] = tmp2(1715).scheduleOnRN;
   items[9] = cleanUp;
   let c0;
   let c1;
@@ -282,7 +283,6 @@ function AnimatedItemPreview(cleanUp) {
   [tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21] = items;
   class GuildsBarDragPreviewTsx6 {
     constructor() {
-      let _undefined;
       let items;
       let num2;
       let obj;
@@ -338,7 +338,7 @@ function AnimatedItemPreview(cleanUp) {
             if (tmp) {
               tmp2 = closure_0;
               tmp3 = closure_1;
-              tmp = closure_0 === closure_1.YEETED;
+              tmp = closure_0 === closure_1;
             }
             if (tmp) {
               tmp = closure_2;
@@ -353,7 +353,7 @@ function AnimatedItemPreview(cleanUp) {
         }
         const items2 = [tmp13, tmp14, tmp15, tmp16, tmp17];
         GuildsBarDragPreviewTsx5.__closure = items2;
-        GuildsBarDragPreviewTsx5.__workletHash = 9896827730539;
+        GuildsBarDragPreviewTsx5.__workletHash = 5509430252553;
         GuildsBarDragPreviewTsx5.__initData = tmp12;
         items[2] = obj6;
         if (tmp) {
@@ -366,7 +366,7 @@ function AnimatedItemPreview(cleanUp) {
   }
   let items1 = [tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21];
   GuildsBarDragPreviewTsx6.__closure = items1;
-  GuildsBarDragPreviewTsx6.__workletHash = 9452285169812;
+  GuildsBarDragPreviewTsx6.__workletHash = 4236966999142;
   GuildsBarDragPreviewTsx6.__initData = tmp12;
   const animatedStyle = useAnimatedStyle(GuildsBarDragPreviewTsx6);
   const effect = react.useEffect(() => {
@@ -379,7 +379,7 @@ function AnimatedItemPreview(cleanUp) {
   });
   let items2 = [tmp.animatedPreviewStyle, , ];
   let prop = null;
-  const View = tmp4(1659).View;
+  const View = tmp4(1662).View;
   if (isHomeDrawerEnabled) {
     prop = tmp5.animatedPreviewStyleHome;
   }
@@ -388,11 +388,11 @@ function AnimatedItemPreview(cleanUp) {
   if (node.type === tmp9.FOLDER) {
     let obj4 = { id: null, expanded: null, color: null, name: null, childNodes: null, isDragPreview: true, hideExpandedChildren: !isHomeDrawerEnabled };
     ({ id: obj5.id, expanded: obj5.expanded, color: obj5.color, name: obj5.name, children: obj5.childNodes } = node);
-    tmp24Result = tmp24(tmp4(18677), obj4);
+    tmp24Result = tmp24(tmp4(19082), obj4);
   } else {
     const obj8 = { guildId: node.id, isDragPreview: true, hideExpandedChildren: tmp27 };
     tmp27 = !isHomeDrawerEnabled;
-    const tmp4Result = tmp4(18697);
+    const tmp4Result = tmp4(19103);
     if (isHomeDrawerEnabled) {
       tmp27 = transitionState === YEETED;
     }
@@ -419,8 +419,8 @@ let closure_11 = { code: "(function GuildsBarDragPreviewTsx1(){let[scrollPositio
 let closure_12 = { code: "(function GuildsBarDragPreviewTsx2(){let[scrollPosition,windowSize,listInsets,dragRegion,draggedHeight]=this.__closure;return Math.min(scrollPosition.get()+(windowSize-listInsets.get().end)>dragRegion.get().max?dragRegion.get().max-draggedHeight-scrollPosition.get():windowSize-listInsets.get().end-draggedHeight,windowSize-listInsets.get().end-draggedHeight);})" };
 let closure_13 = { code: "(function GuildsBarDragPreviewTsx3(finished){let[dropPosition,scheduleOnRN,dropComplete]=this.__closure;if(finished&&dropPosition!=null){scheduleOnRN(dropComplete);}})" };
 let closure_14 = { code: "(function GuildsBarDragPreviewTsx4(){let[dropPosition,scrollPosition,gestureState,draggedHeight,minY,maxY,windowSize,withSpring,DRAG_SPRING_PHYSICS,_worklet_1491691266645_init_data,scheduleOnRN,dropComplete]=this.__closure;let translateY=function(){if(dropPosition!=null){return dropPosition-scrollPosition.get();}return gestureState.get().absoluteY-draggedHeight/2;}();if(gestureState.get().mode!=null&&dropPosition==null){translateY=Math.min(Math.max(translateY,minY.get()),maxY.get());}else{translateY=Math.max(-draggedHeight,Math.min(translateY,windowSize));}return{top:withSpring(translateY,DRAG_SPRING_PHYSICS,'animate-always',function GuildsBarDragPreviewTsx3Factory([_worklet_1491691266645_init_data,dropPosition,scheduleOnRN,dropComplete]){const GuildsBarDragPreviewTsx3=function(finished){if(finished&&dropPosition!=null){scheduleOnRN(dropComplete);}};GuildsBarDragPreviewTsx3.__closure=[dropPosition,scheduleOnRN,dropComplete];GuildsBarDragPreviewTsx3.__workletHash=1491691266645;GuildsBarDragPreviewTsx3.__initData=_worklet_1491691266645_init_data;return GuildsBarDragPreviewTsx3;}([_worklet_1491691266645_init_data,dropPosition,scheduleOnRN,dropComplete]))};})" };
-let closure_18 = { code: "(function GuildsBarDragPreviewTsx5(finished){let[transitionState,TransitionStates,isFolder,scheduleOnRN,cleanUp]=this.__closure;if(finished&&transitionState===TransitionStates.YEETED&&isFolder){scheduleOnRN(cleanUp);}})" };
-let closure_19 = { code: "(function GuildsBarDragPreviewTsx6(){let[isFolder,visible,withSpring,DRAG_SPRING_PHYSICS,_worklet_9896827730539_init_data,transitionState,TransitionStates,scheduleOnRN,cleanUp]=this.__closure;const targetScale=function(){if(isFolder){return visible.get()===1?1:0.3;}return visible.get()===1?1:0.33;}();const{translateX:translateX,translateY:translateY}=function(){if(isFolder){return{translateX:0,translateY:0};}if(visible.get()===1){return{translateX:0,translateY:0};}return{translateX:10,translateY:-10};}();return{zIndex:isFolder?0:1,transform:[{translateY:withSpring(translateY,DRAG_SPRING_PHYSICS,'animate-always')},{translateX:withSpring(translateX,DRAG_SPRING_PHYSICS,'animate-always')},{scale:withSpring(targetScale,DRAG_SPRING_PHYSICS,'animate-always',function GuildsBarDragPreviewTsx5Factory([_worklet_9896827730539_init_data,transitionState,TransitionStates,isFolder,scheduleOnRN,cleanUp]){const GuildsBarDragPreviewTsx5=function(finished){if(finished&&transitionState===TransitionStates.YEETED&&isFolder){scheduleOnRN(cleanUp);}};GuildsBarDragPreviewTsx5.__closure=[transitionState,TransitionStates,isFolder,scheduleOnRN,cleanUp];GuildsBarDragPreviewTsx5.__workletHash=9896827730539;GuildsBarDragPreviewTsx5.__initData=_worklet_9896827730539_init_data;return GuildsBarDragPreviewTsx5;}([_worklet_9896827730539_init_data,transitionState,TransitionStates,isFolder,scheduleOnRN,cleanUp]))}],opacity:withSpring(isFolder?visible.get():1,DRAG_SPRING_PHYSICS,'animate-always')};})" };
+let closure_18 = { code: "(function GuildsBarDragPreviewTsx5(finished){let[transitionState,workletTransitionStatesYeeted,isFolder,scheduleOnRN,cleanUp]=this.__closure;if(finished&&transitionState===workletTransitionStatesYeeted&&isFolder){scheduleOnRN(cleanUp);}})" };
+let closure_19 = { code: "(function GuildsBarDragPreviewTsx6(){let[isFolder,visible,withSpring,DRAG_SPRING_PHYSICS,_worklet_5509430252553_init_data,transitionState,workletTransitionStatesYeeted,scheduleOnRN,cleanUp]=this.__closure;const targetScale=function(){if(isFolder){return visible.get()===1?1:0.3;}return visible.get()===1?1:0.33;}();const{translateX:translateX,translateY:translateY}=function(){if(isFolder){return{translateX:0,translateY:0};}if(visible.get()===1){return{translateX:0,translateY:0};}return{translateX:10,translateY:-10};}();return{zIndex:isFolder?0:1,transform:[{translateY:withSpring(translateY,DRAG_SPRING_PHYSICS,'animate-always')},{translateX:withSpring(translateX,DRAG_SPRING_PHYSICS,'animate-always')},{scale:withSpring(targetScale,DRAG_SPRING_PHYSICS,'animate-always',function GuildsBarDragPreviewTsx5Factory([_worklet_5509430252553_init_data,transitionState,workletTransitionStatesYeeted,isFolder,scheduleOnRN,cleanUp]){const GuildsBarDragPreviewTsx5=function(finished){if(finished&&transitionState===workletTransitionStatesYeeted&&isFolder){scheduleOnRN(cleanUp);}};GuildsBarDragPreviewTsx5.__closure=[transitionState,workletTransitionStatesYeeted,isFolder,scheduleOnRN,cleanUp];GuildsBarDragPreviewTsx5.__workletHash=5509430252553;GuildsBarDragPreviewTsx5.__initData=_worklet_5509430252553_init_data;return GuildsBarDragPreviewTsx5;}([_worklet_5509430252553_init_data,transitionState,workletTransitionStatesYeeted,isFolder,scheduleOnRN,cleanUp]))}],opacity:withSpring(isFolder?visible.get():1,DRAG_SPRING_PHYSICS,'animate-always')};})" };
 const memoResult = react.memo(function GuildsBarDragPreview() {
   const tmp = GuildsBarDnDStore((arg0) => {
     let dragRegion;

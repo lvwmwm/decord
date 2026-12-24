@@ -1,12 +1,12 @@
-// Module ID: 13925
-// Function ID: 13926
+// Module ID: 11065
+// Function ID: 11066
 // Name: conjureSharingMode
-// Dependencies: [5424, 13926, 2]
+// Dependencies: [5551, 11066, 2]
 // Exports: conjureSharingChange, conjureSharingMode
 
-// Module 13925 (conjureSharingMode)
-import ConjureProjectTypes from "ConjureProjectTypes" /* 5424 */;
-import conjureSharingFlags from "conjureSharingFlags" /* 13926 */;
+// Module 11065 (conjureSharingMode)
+import ConjureProjectTypes from "ConjureProjectTypes" /* 5551 */;
+import conjureSharingFlags from "conjureSharingFlags" /* 11066 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/share/conjureSharingMode.tsx");
@@ -27,9 +27,9 @@ export function conjureSharingMode(stateFromStores, shareLinksEnabled) {
   }
   return str;
 }
-export function conjureSharingChange(flags, arg1, arg2) {
+export function conjureSharingChange(flags, c3, first1) {
   const obj = conjureSharingFlags;
-  const conjureSharingFlagsResult = obj.conjureSharingFlags(flags, "public" === arg2);
+  const conjureSharingFlagsResult = obj.conjureSharingFlags(flags, "public" === first1);
   if (null == conjureSharingFlagsResult) {
     return null;
   } else {
@@ -37,11 +37,11 @@ export function conjureSharingChange(flags, arg1, arg2) {
     if (conjureSharingFlagsResult !== flags.flags) {
       obj2.flags = conjureSharingFlagsResult;
     }
-    const tmp3 = "link" === arg2 && true !== arg1;
+    const tmp3 = "link" === first1 && true !== c3;
     if (tmp3) {
       obj2.share_links_enabled = true;
     }
-    const tmp4 = "collaborators" === arg2 && false !== arg1;
+    const tmp4 = "collaborators" === first1 && false !== c3;
     if (tmp4) {
       obj2.share_links_enabled = false;
     }

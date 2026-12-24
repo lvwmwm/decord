@@ -1,20 +1,19 @@
-// Module ID: 12991
-// Function ID: 12992
+// Module ID: 13453
+// Function ID: 13454
 // Name: CustomTypingIndicatorAnalytics
-// Dependencies: [1402, 2]
+// Dependencies: [1405, 2]
 // Exports: getTypingIndicatorStyleAnalytics
 
-// Module 12991 (CustomTypingIndicatorAnalytics)
-import user from "user" /* 1402 */;
+// Module 13453 (CustomTypingIndicatorAnalytics)
+import user from "user" /* 1405 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/custom_typing_indicator/CustomTypingIndicatorAnalytics.tsx");
 
-export function getTypingIndicatorStyleAnalytics(config) {
-  let emojis;
+export function getTypingIndicatorStyleAnalytics(emojis) {
   let emojis1;
-  const obj = { emoji_names: emojis.map((name) => name.name), animation_name: user.TypingIndicatorAnimation[config.animation], typing_suggestion: user.TypingSuggestion[config.typingSuggestion], custom_emoji_count: emojis1.filter((id) => null != id.id).length };
-  emojis = config.emojis;
-  emojis1 = config.emojis;
+  const obj = { emoji_names: emojis.map((name) => name.name), animation_name: user.TypingIndicatorAnimation[emojis.animation], typing_suggestion: user.TypingSuggestion[emojis.typingSuggestion], custom_emoji_count: emojis1.filter((id) => null != id.id).length };
+  emojis = emojis.emojis;
+  emojis1 = emojis.emojis;
   return obj;
 }

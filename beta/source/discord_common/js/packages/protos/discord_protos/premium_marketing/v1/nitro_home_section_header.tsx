@@ -1,12 +1,12 @@
-// Module ID: 9681
-// Function ID: 9682
+// Module ID: 9872
+// Function ID: 9873
 // Name: nitro_home_section_header
-// Dependencies: [32, 1198, 9641, 9642, 2]
+// Dependencies: [32, 1199, 9832, 9833, 2]
 
-// Module 9681 (nitro_home_section_header)
-import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9641 */;
-import help_article from "help_article" /* 9642 */;
+// Module 9872 (nitro_home_section_header)
+import _mod1199 from "module_1199" /* 1199 */;
+import localized_string from "localized_string" /* 9832 */;
+import help_article from "help_article" /* 9833 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -20,7 +20,7 @@ const T2 = function T() {
 const T3 = function T() {
   return require("help_article").HelpArticle;
 };
-const MessageType = _mod1198.MessageType;
+const MessageType = _mod1199.MessageType;
 class NitroHomeSectionHeader$Type extends MessageType {
   constructor() {
     const items = [, , , , ];
@@ -43,9 +43,9 @@ class NitroHomeSectionHeader$Type extends MessageType {
     const obj = { header: "", subheader: "" };
     const _Object = Object;
     const obj2 = { enumerable: false, value: this };
-    _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, obj2);
+    _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, obj2);
     if (undefined !== partialSettings) {
-      const tmpResult = _mod1198;
+      const tmpResult = _mod1199;
       const result = tmpResult.reflectionMergePartial(this, obj, partialSettings);
     }
     return obj;
@@ -93,7 +93,7 @@ class NitroHomeSectionHeader$Type extends MessageType {
             let skipResult = pos.skip(tmp6);
             if (false !== onRead) {
               if (true === onRead) {
-                onRead = _mod1198.UnknownFieldHandler.onRead;
+                onRead = _mod1199.UnknownFieldHandler.onRead;
               }
               let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
             }
@@ -108,38 +108,38 @@ class NitroHomeSectionHeader$Type extends MessageType {
       const LocalizedString = localized_string.LocalizedString;
       internalBinaryWrite = LocalizedString.internalBinaryWrite;
       headerLocalized = headerLocalized.headerLocalized;
-      const tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
+      const tagResult = tag.tag(1, _mod1199.WireType.LengthDelimited);
       const internalBinaryWriteResult = internalBinaryWrite(headerLocalized, tagResult.fork(), writeUnknownFields);
       const joined = internalBinaryWriteResult.join();
     }
     if ("" !== headerLocalized.header) {
-      const tagResult1 = tag.tag(2, _mod1198.WireType.LengthDelimited);
+      const tagResult1 = tag.tag(2, _mod1199.WireType.LengthDelimited);
       tagResult1.string(headerLocalized.header);
     }
     if (headerLocalized.subheaderLocalized) {
       const LocalizedString2 = localized_string.LocalizedString;
       internalBinaryWrite2 = LocalizedString2.internalBinaryWrite;
       const subheaderLocalized = headerLocalized.subheaderLocalized;
-      const tagResult2 = tag.tag(3, _mod1198.WireType.LengthDelimited);
+      const tagResult2 = tag.tag(3, _mod1199.WireType.LengthDelimited);
       const internalBinaryWrite2Result = internalBinaryWrite2(subheaderLocalized, tagResult2.fork(), writeUnknownFields);
       const joined1 = internalBinaryWrite2Result.join();
     }
     if ("" !== headerLocalized.subheader) {
-      const tagResult3 = tag.tag(4, _mod1198.WireType.LengthDelimited);
+      const tagResult3 = tag.tag(4, _mod1199.WireType.LengthDelimited);
       tagResult3.string(headerLocalized.subheader);
     }
     if (headerLocalized.helpArticle) {
       const HelpArticle = help_article.HelpArticle;
       internalBinaryWrite3 = HelpArticle.internalBinaryWrite;
       const helpArticle = headerLocalized.helpArticle;
-      const tagResult4 = tag.tag(5, _mod1198.WireType.LengthDelimited);
+      const tagResult4 = tag.tag(5, _mod1199.WireType.LengthDelimited);
       const internalBinaryWrite3Result = internalBinaryWrite3(helpArticle, tagResult4.fork(), writeUnknownFields);
       const joined2 = internalBinaryWrite3Result.join();
     }
     let onWrite = writeUnknownFields.writeUnknownFields;
     if (false !== onWrite) {
       if (1 == onWrite) {
-        onWrite = _mod1198.UnknownFieldHandler.onWrite;
+        onWrite = _mod1199.UnknownFieldHandler.onWrite;
       }
       const self = this;
       onWrite(this.typeName, headerLocalized, tag);

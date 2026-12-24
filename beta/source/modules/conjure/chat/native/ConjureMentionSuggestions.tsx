@@ -1,17 +1,17 @@
-// Module ID: 19495
-// Function ID: 19496
+// Module ID: 19815
+// Function ID: 19816
 // Name: ConjureMentionSuggestions
-// Dependencies: [19, 21, 5244, 575, 6948, 1113, 4381, 6857, 1188, 5299, 19167, 2]
+// Dependencies: [19, 21, 5396, 575, 7111, 1114, 4497, 7020, 1189, 5596, 11182, 2]
 // Exports: default
 
-// Module 19495 (ConjureMentionSuggestions)
+// Module 19815 (ConjureMentionSuggestions)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import TableRowGroup3 from "TableRowGroup" /* 6948 */;
+import intl3 from "intl" /* 1114 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import TableRowGroup3 from "TableRowGroup" /* 7111 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -44,7 +44,7 @@ export default function ConjureMentionSuggestions(arg0) {
     const tmp13 = closure_4;
     if (found.length > 0) {
       let obj = {
-        title: intl.string(_modDef4381.Vb3sUg),
+        title: intl.string(_modDef4497.Vb3sUg),
         hasIcons: true,
         children: found.map((user) => {
               let Avatar;
@@ -74,7 +74,7 @@ export default function ConjureMentionSuggestions(arg0) {
     let tmp7 = null;
     if (found1.length > 0) {
       let obj2 = {
-        title: intl2.string(_modDef4381.zA5KLM),
+        title: intl2.string(_modDef4497.zA5KLM),
         hasIcons: true,
         children: found1.map((file) => {
               let obj2;

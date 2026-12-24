@@ -1,23 +1,24 @@
-// Module ID: 20490
-// Function ID: 20491
+// Module ID: 15704
+// Function ID: 15705
 // Name: NewUserModal
-// Dependencies: [19, 17, 21, 10694, 5244, 575, 20491, 2125, 5684, 7369, 20489, 5809, 20488, 6891, 20492, 1381, 18288, 20493, 13737, 13725, 20494, 20501, 20507, 2]
+// Dependencies: [19, 17, 21, 3, 10887, 5396, 575, 15705, 2128, 5845, 7532, 15696, 5971, 15695, 7054, 15706, 1383, 15708, 15713, 14137, 14125, 15728, 15733, 15766, 15772, 2]
 // Exports: default
 
-// Module 20490 (NewUserModal)
+// Module 15704 (NewUserModal)
+import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import NewUserUtils from "NewUserUtils" /* 20489 */;
-import InterestPickerPicksContextDefault from "InterestPickerPicksContext" /* 20492 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import NewUserUtils from "NewUserUtils" /* 15696 */;
+import InterestPickerPicksContextDefault from "InterestPickerPicksContext" /* 15706 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10694 */;
-import createStyles from "createStyles" /* 5244 */;
+import NativeStackView from "NativeStackView" /* 10887 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, closure_0, dependencyMap, flag, importDefault;
+let _require, closure_0, dependencyMap, flag, importDefault, info;
 
 let hasOwnProperty;
 let metroRequire;
@@ -25,10 +26,12 @@ let obj2;
 let react = react_mod;
 const NativeModules = react_native.NativeModules;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
+const tmp3 = new LoggerDefault("SteamContactSync");
+let closure_7 = tmp3;
 let Navigator = NativeStackView.createNativeStackNavigator();
 let obj = { header: obj2 };
 obj2 = { borderBottomWidth: 0, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, shadowColor: "transparent" };
-let closure_8 = createStyles.createStyles(obj);
+let closure_9 = createStyles.createStyles(obj);
 const result = size.fileFinishedImporting("modules/nuf/native/components/NewUserModal.tsx");
 
 export default function NewUserModal(arg0) {
@@ -40,17 +43,28 @@ export default function NewUserModal(arg0) {
   let ref;
   ({ initialRouteName, initialOnboardingStepIndex } = arg0);
   react = undefined;
-  _require = closure_8();
+  _require = closure_9();
   importDefault = react.useRef({ onboardingStepIndex: initialOnboardingStepIndex, lastShownStepIndex: initialOnboardingStepIndex });
   dependencyMap = react.useRef(null);
   let obj = require("Navigator");
   react = obj.useAccessibilityNativeStackOptions();
   const onComplete = react.useCallback((flag) => {
-    let lastShownStepIndex;
-    let onboardingStepIndex;
-    ({ lastShownStepIndex, onboardingStepIndex } = ref.current);
-    const tmp = NewUserUtils;
-    const getNextOnboardingStep = tmp.getNextOnboardingStep;
+    const current = ref.current;
+    const lastShownStepIndex = current.lastShownStepIndex;
+    let onboardingStepIndex = current.onboardingStepIndex;
+    const tmp = require;
+    let obj = NewUserUtils;
+    if ("steam-contact-sync" === obj.getKeyForOnboardingStep(lastShownStepIndex)) {
+      let flag2 = flag;
+      info = info.info;
+      if (flag == null) {
+        flag2 = false;
+      }
+      let obj2 = { reason: "step_callback", skip: flag2 };
+      info("NUF completion requested", obj2);
+    }
+    const getNextOnboardingStep = NewUserUtils.getNextOnboardingStep;
+    NewUserUtils;
     if (flag == null) {
       flag = false;
     }
@@ -60,12 +74,12 @@ export default function NewUserModal(arg0) {
       closure_1_1.current = { onboardingStepIndex, lastShownStepIndex: lastShownStepIndex.lastShownStepIndex };
       if (lastShownStepIndex.continueNavigation) {
         if (null != ref.current) {
-          const obj2 = closure_0(ref[10]);
+          const obj2 = closure_0(ref[11]);
           obj2.continueToNextStep(onboardingStepIndex, tmp.current);
         }
       }
-      const obj = closure_1(ref[11]);
-      obj.popWithKey(closure_0(ref[12]).NEW_USER_MODAL_KEY);
+      const obj = closure_1(ref[12]);
+      obj.popWithKey(closure_0(ref[13]).NEW_USER_MODAL_KEY);
     });
   }, []);
   let obj2 = require("useNavigatorBackPressHandler");
@@ -104,18 +118,18 @@ export default function NewUserModal(arg0) {
     initialRouteName,
     children: items
   };
-  Navigator = Navigator.Navigator;
   const tmp4 = InterestPickerPicksContextDefault;
+  Navigator = Navigator.Navigator;
   const tmp5 = closure_6;
   if (initialRouteName == null) {
     initialRouteName = "choose-avatar";
   }
-  items = [, , , , , ];
+  items = [, , , , , , ];
   const obj4 = { children: tmp5(Navigator, obj3) };
   const obj5 = {
     name: "enable-notification",
     getComponent() {
-      return closure_0(closure_2[16]).RedesignNotificationScreen;
+      return closure_0(closure_2[17]).RedesignNotificationScreen;
     },
     initialParams: { onComplete }
   };
@@ -123,7 +137,7 @@ export default function NewUserModal(arg0) {
   const obj6 = {
     name: "choose-avatar",
     getComponent() {
-      return closure_0(closure_2[17]).default;
+      return closure_0(closure_2[18]).default;
     },
     options() {
       let obj = {
@@ -132,8 +146,8 @@ export default function NewUserModal(arg0) {
             onPress() {
               let paths;
               closure_0 = closure_1_4;
-              const lazyResult = React.lazy(() => closure_1_0(paths[7])(paths[6], paths.paths));
-              const obj = closure_2_0(closure_2_2[8]);
+              const lazyResult = React.lazy(() => closure_1_0(paths[8])(paths[7], paths.paths));
+              const obj = closure_2_0(closure_2_2[9]);
               const obj2 = {
                 onConfirm() {
                   return closure_0(true);
@@ -142,7 +156,7 @@ export default function NewUserModal(arg0) {
               obj.openAlert("skip-avatar-upload", closure_2_5(lazyResult, obj2));
             }
           };
-          const tmp = ref(closure_2[18]);
+          const tmp = ref(closure_2[19]);
           const merged = Object.assign(arg0);
           return closure_2_5(tmp, obj);
         }
@@ -156,36 +170,45 @@ export default function NewUserModal(arg0) {
     name: "contact-sync",
     options: { headerShown: false },
     getComponent() {
-      return closure_0(closure_2[19]).ContactSyncOnboardingModal;
+      return closure_0(closure_2[20]).ContactSyncOnboardingModal;
     },
     initialParams: { onComplete }
   };
   items[2] = closure_5(Navigator.Screen, obj7);
   const obj8 = {
-    name: "interest-picker",
-    options: { headerShown: false },
-    getComponent() {
-      return closure_0(closure_2[20]).default;
-    },
-    initialParams: { onComplete }
-  };
-  items[3] = closure_5(Navigator.Screen, obj8);
-  const obj9 = {
-    name: "discoverability",
+    name: "steam-contact-sync",
     options: { headerShown: false },
     getComponent() {
       return closure_0(closure_2[21]).default;
     },
     initialParams: { onComplete }
   };
-  items[4] = closure_5(Navigator.Screen, obj9);
-  const obj10 = {
-    name: "connect-guardian",
+  items[3] = closure_5(Navigator.Screen, obj8);
+  const obj9 = {
+    name: "interest-picker",
+    options: { headerShown: false },
     getComponent() {
       return closure_0(closure_2[22]).default;
     },
     initialParams: { onComplete }
   };
+  items[4] = closure_5(Navigator.Screen, obj9);
+  const obj10 = {
+    name: "discoverability",
+    options: { headerShown: false },
+    getComponent() {
+      return closure_0(closure_2[23]).default;
+    },
+    initialParams: { onComplete }
+  };
   items[5] = closure_5(Navigator.Screen, obj10);
+  const obj11 = {
+    name: "connect-guardian",
+    getComponent() {
+      return closure_0(closure_2[24]).default;
+    },
+    initialParams: { onComplete }
+  };
+  items[6] = closure_5(Navigator.Screen, obj11);
   return closure_5(tmp4, obj4);
 };

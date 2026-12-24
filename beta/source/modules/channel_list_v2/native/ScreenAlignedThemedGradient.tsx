@@ -1,19 +1,19 @@
-// Module ID: 18354
-// Function ID: 18355
+// Module ID: 18783
+// Function ID: 18784
 // Name: ScreenAlignedThemedGradient
-// Dependencies: [17, 21, 5244, 13081, 9107, 10621, 18325, 1500, 1659, 2]
+// Dependencies: [17, 21, 5396, 13537, 9298, 10814, 18754, 1503, 1662, 2]
 // Exports: ScreenAlignedThemedGradientSliding, default
 
-// Module 18354 (ScreenAlignedThemedGradient)
+// Module 18783 (ScreenAlignedThemedGradient)
 import Fragment from "Fragment" /* 21 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import useActiveTheme from "useActiveTheme" /* 9107 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10621 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13081 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18325 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import useActiveTheme from "useActiveTheme" /* 9298 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10814 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13537 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18754 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let obj1, obj4;
@@ -61,8 +61,8 @@ export function ScreenAlignedThemedGradientSliding(arg0) {
   const panelTranslateX = obj2.useHomeDrawerState().panelTranslateX;
   const height = useWindowDimensionsDefault({ ignoreKeyboard: true }).height;
   let items = [closure_7, , , , ];
-  const useAnimatedStyle = _mod1659.useAnimatedStyle;
-  _mod1659;
+  const useAnimatedStyle = _mod1662.useAnimatedStyle;
+  _mod1662;
   items[1] = roundToNearestPixelDefault;
   items[2] = offsetX;
   items[3] = panelTranslateX;
@@ -92,6 +92,6 @@ export function ScreenAlignedThemedGradientSliding(arg0) {
   ScreenAlignedThemedGradientTsx1.__initData = tmp5;
   const animatedStyle = useAnimatedStyle(ScreenAlignedThemedGradientTsx1);
   const items2 = [_false.absoluteFill, animatedStyle];
-  const View = tmp3(1659).View;
+  const View = tmp3(1662).View;
   return <View pointerEvents="none" style={items2}>{null}</View>;
 }

@@ -1,10 +1,10 @@
 // Module ID: 3028
 // Function ID: 3029
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 3028 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3dlYg==", scales: [1], hash: "a2bd274648c382d82316da689168820a", name: "es-419.messages.a2bd274648c382d82316da689168820a.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/gifting", scales: [1], hash: "3ed383f08bc50a54af86d2303ff501e9", name: "PremiumGifting.compiled.messages", type: "jsona" });

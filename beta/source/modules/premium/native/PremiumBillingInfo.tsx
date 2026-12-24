@@ -1,26 +1,26 @@
-// Module ID: 10353
-// Function ID: 10354
+// Module ID: 10547
+// Function ID: 10548
 // Name: PremiumBillingInfo
-// Dependencies: [32, 19, 17, 1071, 21, 5244, 575, 2193, 5762, 1113, 2180, 10348, 7667, 7694, 10354, 10355, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5396, 575, 2196, 5923, 1114, 2183, 10542, 7832, 7859, 10548, 10549, 2]
 // Exports: default
 
-// Module 10353 (PremiumBillingInfo)
+// Module 10547 (PremiumBillingInfo)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import PremiumUtils from "PremiumUtils" /* 2180 */;
-import BillingPlatformUtils from "BillingPlatformUtils" /* 2193 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7667 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import PremiumSubscriptionInvoice from "PremiumSubscriptionInvoice" /* 10348 */;
-import BillingInformation from "BillingInformation" /* 10354 */;
-import PremiumManagementUtils from "PremiumManagementUtils" /* 10355 */;
+import intl3 from "intl" /* 1114 */;
+import PremiumUtils from "PremiumUtils" /* 2183 */;
+import BillingPlatformUtils from "BillingPlatformUtils" /* 2196 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7832 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import PremiumSubscriptionInvoice from "PremiumSubscriptionInvoice" /* 10542 */;
+import BillingInformation from "BillingInformation" /* 10548 */;
+import PremiumManagementUtils from "PremiumManagementUtils" /* 10549 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let USER_SETTINGS_CONTAINER_HORIZONTAL_PADDING;
@@ -42,11 +42,11 @@ class GoogleManagementLink {
       tmp3 = null;
       if (subscription.isPurchasedViaGoogle) {
         const obj2 = { style, variant: "body-sm/medium", color: "text-link", children: format(prop, obj3) };
-        const Text = tmp(5762).Text;
-        const intl = tmp(1113).intl;
+        const Text = tmp(5923).Text;
+        const intl = tmp(1114).intl;
         format = intl.format;
         obj3 = { onClick: tmpResult.getExternalSubscriptionMethodUrl(subscription.paymentGateway, "SUBSCRIPTION_MANAGEMENT") };
-        prop = tmp(1113).t["9NPc+O"];
+        prop = tmp(1114).t["9NPc+O"];
         tmpResult = PremiumUtils;
         tmp3 = metroRequire(Text, obj2);
       }
@@ -84,13 +84,13 @@ export default function PremiumBillingInfo(subscription) {
     const externalManagementMessage = tmp2Result.getExternalManagementMessage(subscription, { shouldAllowExternalManagement: true });
     const obj5 = { style, children: items };
     const obj6 = { style: tmp.title, accessibilityRole: "header", variant: "body-sm/medium", color: "text-default", children: intl.string(intl3.t.Sb6wI1) };
-    const Text = tmp2(5762).Text;
-    intl = tmp2(1113).intl;
+    const Text = tmp2(5923).Text;
+    intl = tmp2(1114).intl;
     items = [metroRequire(Text, obj6), , ];
     const obj7 = { style: tmp.billingContainer, children: items1 };
     const obj8 = { variant: "body-md/semibold", children: intl2.string(intl3.t.KXQjfc) };
-    const Text2 = tmp2(5762).Text;
-    intl2 = tmp2(1113).intl;
+    const Text2 = tmp2(5923).Text;
+    intl2 = tmp2(1114).intl;
     items1 = [metroRequire(Text2, obj8), , ];
     const obj9 = { style: tmp.billingRenewalInfo, variant: "body-sm/medium", children: tmp7 };
     items1[1] = metroRequire(Text_Text.Text, obj9);
@@ -103,7 +103,7 @@ export default function PremiumBillingInfo(subscription) {
     const tmp12 = metroRequire;
     if (null != externalManagementMessage) {
       const obj11 = { style: tmp.externalSubtext, variant: "body-sm/medium", children: externalManagementMessage };
-      tmp12Result = tmp12(tmp2(5762).Text, obj11);
+      tmp12Result = tmp12(tmp2(5923).Text, obj11);
     }
     items[2] = tmp12Result;
     return tmp10(tmp11, obj5);

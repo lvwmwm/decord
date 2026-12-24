@@ -1,19 +1,19 @@
-// Module ID: 14245
-// Function ID: 14246
+// Module ID: 14628
+// Function ID: 14629
 // Name: OutboundPromotionClaimAlert
-// Dependencies: [32, 19, 17, 21, 5244, 575, 14246, 7667, 7694, 9697, 5958, 14247, 5762, 1113, 5776, 7701, 14248, 5794, 5950, 2]
+// Dependencies: [32, 19, 17, 21, 5396, 575, 14629, 7832, 7859, 9888, 6119, 14630, 5923, 1114, 5937, 7866, 14631, 5955, 6111, 2]
 // Exports: default
 
-// Module 14245 (OutboundPromotionClaimAlert)
+// Module 14628 (OutboundPromotionClaimAlert)
 import nativeDefault from "native" /* 575 */;
-import LinkingDefault from "Linking" /* 5950 */;
-import ClipboardUtils from "ClipboardUtils" /* 7701 */;
-import PromotionUtils from "PromotionUtils" /* 9697 */;
+import LinkingDefault from "Linking" /* 6111 */;
+import ClipboardUtils from "ClipboardUtils" /* 7866 */;
+import PromotionUtils from "PromotionUtils" /* 9888 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -45,6 +45,7 @@ export default function OutboundPromotionClaimAlert(onCancel) {
   let intl2;
   let intl4;
   let intl5;
+  let intl6;
   let items1;
   let items2;
   let items3;
@@ -145,7 +146,10 @@ export default function OutboundPromotionClaimAlert(onCancel) {
     };
     items3[1] = closure_8(closure_6, obj13);
     items2[1] = closure_9(closure_6, obj9);
-    items2[2] = closure_8(onCancel(code[12]).Text, { variant: "body-sm/medium", color: "text-muted", children: "This code is included in your confirmation email" });
+    const obj15 = { variant: "body-sm/medium", color: "text-muted", children: intl4.string(onCancel(code[13]).t["F+nFTZ"]) };
+    const Text2 = tmp18(tmp5[12]).Text;
+    intl4 = tmp18(tmp5[13]).intl;
+    items2[2] = closure_8(Text2, obj15);
     items1[3] = closure_9(closure_6, obj6);
     tmp14Result = tmp14(tmp15, obj2);
     tmp11 = tmp16;
@@ -154,19 +158,19 @@ export default function OutboundPromotionClaimAlert(onCancel) {
     let obj = { style: tmp.loading };
     tmp14Result = closure_8(c5, obj);
   }
-  const obj15 = { style: tmp.body, children: items4 };
-  const obj16 = { source: onClaim(code[16]), style: tmp.errorArt };
+  const obj16 = { style: tmp.body, children: items4 };
+  const obj17 = { source: onClaim(code[16]), style: tmp.errorArt };
   const tmp4Result3 = onClaim(code[10]);
-  items4 = [tmp11(tmp4Result3, obj16), , ];
-  const obj17 = { style: tmp.errorTitle, variant: "body-lg/semibold", color: "mobile-text-heading-primary", children: intl4.string(onCancel(code[13]).t.iufib1) };
-  const Text2 = onCancel(tmp5[12]).Text;
-  intl4 = onCancel(tmp5[13]).intl;
-  items4[1] = tmp11(Text2, obj17);
-  const obj18 = { style: tmp.bodyText, variant: "body-md/medium", children: intl5.string(onCancel(code[13]).t.eAn6z2) };
+  items4 = [tmp11(tmp4Result3, obj17), , ];
+  const obj18 = { style: tmp.errorTitle, variant: "body-lg/semibold", color: "mobile-text-heading-primary", children: intl5.string(onCancel(code[13]).t.iufib1) };
   const Text3 = onCancel(tmp5[12]).Text;
   intl5 = onCancel(tmp5[13]).intl;
-  items4[2] = tmp11(Text3, obj18);
-  const obj19 = {
+  items4[1] = tmp11(Text3, obj18);
+  const obj19 = { style: tmp.bodyText, variant: "body-md/medium", children: intl6.string(onCancel(code[13]).t.eAn6z2) };
+  const Text4 = onCancel(tmp5[12]).Text;
+  intl6 = onCancel(tmp5[13]).intl;
+  items4[2] = tmp11(Text4, obj19);
+  const obj20 = {
     onCancel,
     confirmText: stringResult1,
     onConfirm() {
@@ -182,22 +186,22 @@ export default function OutboundPromotionClaimAlert(onCancel) {
     noDefaultButtons: null == code && null == tmp3,
     children: tmp14Result
   };
-  const tmp29 = closure_9(closure_6, obj15);
+  const tmp29 = closure_9(closure_6, obj16);
   const tmp4Result4 = onClaim(code[17]);
   if (null != tmp3) {
-    const intl7 = tmp28(tmp5[13]).intl;
-    stringResult1 = intl7.string(tmp28(tmp5[13]).t.cpT0Cq);
+    const intl8 = tmp28(tmp5[13]).intl;
+    stringResult1 = intl8.string(tmp28(tmp5[13]).t.cpT0Cq);
   } else {
-    const intl6 = tmp28(tmp5[13]).intl;
-    stringResult1 = intl6.string(tmp28(tmp5[13]).t["+zx47d"]);
+    const intl7 = tmp28(tmp5[13]).intl;
+    stringResult1 = intl7.string(tmp28(tmp5[13]).t["+zx47d"]);
   }
   stringResult2 = undefined;
   if (null == tmp3) {
-    const intl8 = tmp28(tmp5[13]).intl;
-    stringResult2 = intl8.string(tmp28(tmp5[13]).t.TulDPl);
+    const intl9 = tmp28(tmp5[13]).intl;
+    stringResult2 = intl9.string(tmp28(tmp5[13]).t.TulDPl);
   }
   if (null != tmp3) {
     tmp14Result = tmp29;
   }
-  return tmp11(tmp4Result4, obj19);
+  return tmp11(tmp4Result4, obj20);
 };

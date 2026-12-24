@@ -1,26 +1,26 @@
-// Module ID: 20166
-// Function ID: 20167
+// Module ID: 20493
+// Function ID: 20494
 // Name: VoicePanelCardView
-// Dependencies: [32, 19, 17, 5433, 5449, 11691, 11689, 20068, 11694, 5447, 21, 20167, 1659, 9954, 1712, 11690, 504, 5753, 575, 11697, 13081, 5773, 11727, 11701, 11700, 6710, 5713, 20128, 12, 5253, 1113, 5304, 2]
+// Dependencies: [32, 19, 17, 5576, 5592, 12111, 12109, 20395, 12114, 5590, 21, 20494, 1662, 10145, 1715, 12110, 504, 5914, 575, 12117, 13537, 5934, 12147, 12121, 12120, 6873, 5874, 20455, 20502, 12, 5405, 1114, 5429, 2]
 
-// Module 20166 (VoicePanelCardView)
+// Module 20493 (VoicePanelCardView)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1113 */;
-import _modDef1659 from "module_1659" /* 1659 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
-import CallConstants from "CallConstants" /* 5447 */;
-import react2 from "react" /* 5713 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11689 */;
-import VoicePanelCardConstants from "VoicePanelCardConstants" /* 11694 */;
-import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20068 */;
-import VoicePanelCardDefault from "VoicePanelCard" /* 20167 */;
+import intl2 from "intl" /* 1114 */;
+import _modDef1662 from "module_1662" /* 1662 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5405 */;
+import CallConstants from "CallConstants" /* 5590 */;
+import react2 from "react" /* 5874 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12109 */;
+import VoicePanelCardConstants from "VoicePanelCardConstants" /* 12114 */;
+import VoicePanelPIPConstants from "VoicePanelPIPConstants" /* 20395 */;
+import VoicePanelCardDefault from "VoicePanelCard" /* 20494 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12111 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -97,7 +97,7 @@ function CardContentFreezer(children) {
   let ref;
   dependencyMap = undefined;
   let tmp = children;
-  const tmp2 = animatedStyle;
+  let tmp2 = animatedStyle;
   obj = children(animatedStyle[23]);
   const obj2 = react;
   const tmp3 = importDefault;
@@ -106,6 +106,7 @@ function CardContentFreezer(children) {
   ({ isDockEnabled, pipHandoff } = context);
   const context1 = react.useContext(require("VoicePanelStateContext"));
   ({ mode: mode2, dockMinimizeProgress, dockPressed, wrapperOffset } = context1);
+  let tmp6 = _slicedToArray;
   [tmp8, tmp9] = _slicedToArray(react.useState(false), 2);
   let items = [closure_23, isDockEnabled, mode2, closure_10, dockMinimizeProgress, , , ];
   const tmp7 = _slicedToArray(react.useState(false), 2);
@@ -123,7 +124,6 @@ function CardContentFreezer(children) {
   let c6;
   [tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19] = items;
   const tmp11 = closure_10;
-  const tmp6 = _slicedToArray;
   class VoicePanelCardViewTsx4 {
     constructor() {
       const tmp = c0 && _undefined.get() === _undefined2.PIP && _undefined3.get() >= 1 - _undefined4.restDisplacementThreshold && !_undefined5.get() && !_undefined6.get().gestureActive;
@@ -151,6 +151,9 @@ function CardContentFreezer(children) {
   VoicePanelCardViewTsx5.__initData = tmp20;
   const animatedReaction = useAnimatedReaction(VoicePanelCardViewTsx4, VoicePanelCardViewTsx5);
   tmp(tmp2[24]);
+  if (!isDockEnabled) {
+    let tmp26 = VoicePanelPIPModes;
+  }
   _require = tmp8;
   ref = obj2.useRef(tmp8);
   dependencyMap = tmp6(obj2.useState({}), 2)[1];
@@ -191,7 +194,9 @@ function CardContentFreezer(children) {
   const stateFromStores = tmpResult6.useStateFromStores(items5, () => connected.isConnected());
   const tmpResult7 = tmp(tmp2[17]);
   const token = tmpResult7.useToken(tmp3(tmp2[18]).modules.mobile.VOICE_PANEL_GUTTER);
-  const items6 = [closure_22, controlsSpecs, VoicePanelControlsModes, safeArea, EDGE_GUTTER, , , , , , , , , , , , , , , , , ];
+  const HIDDEN = VoicePanelControlsModes.HIDDEN;
+  const PIP = tmp11.PIP;
+  const items6 = [closure_22, controlsSpecs, HIDDEN, safeArea, EDGE_GUTTER, , , , , , , , , , , , , , , , , ];
   const useAnimatedStyle = tmp(tmp2[12]).useAnimatedStyle;
   tmp(tmp2[12]);
   items6[5] = tmp3(tmp2[19]);
@@ -201,7 +206,7 @@ function CardContentFreezer(children) {
   items6[9] = windowDimensions;
   items6[10] = isDockEnabled2;
   items6[11] = mode3;
-  items6[12] = tmp11;
+  items6[12] = PIP;
   items6[13] = focused;
   items6[14] = wrapperOffset2;
   items6[15] = obj;
@@ -238,49 +243,49 @@ function CardContentFreezer(children) {
       let height;
       let items;
       let paddingTop;
-      let tmp23;
+      let tmp24;
       const mode = _undefined.get().mode;
-      const HIDDEN = _undefined2.HIDDEN;
-      const bound = Math.max(_undefined3.get().bottom, c3);
-      ({ height, paddingTop } = _undefined4(_undefined3.get(), c5));
+      const bound = Math.max(_undefined2.get().bottom, c3);
+      ({ height, paddingTop } = _undefined3(_undefined2.get(), c5));
       let num = 1;
       let num2 = 0;
       let num3 = 1;
       let num4 = 0;
-      _undefined4(_undefined3.get(), c5);
-      const tmp = c3;
-      if (_undefined5.get()) {
-        let height2 = paddingTop + _undefined6.get().height + bound;
-        if (height2 - _undefined7.get().height < 8) {
+      _undefined3(_undefined2.get(), c5);
+      const tmp = c1;
+      const tmp2 = c3;
+      if (_undefined4.get()) {
+        let height2 = paddingTop + _undefined5.get().height + bound;
+        if (height2 - _undefined6.get().height < 8) {
           height2 = obj3.get().height;
         }
-        const tmp5 = c9;
-        if (tmp5) {
+        const tmp6 = c9;
+        if (tmp6) {
           num2 = 0;
           num3 = num;
           num4 = height2;
-          if (mode !== HIDDEN) {
+          if (mode !== tmp) {
             num2 = 0;
             num3 = num;
             num4 = height2;
-            if (null == _undefined10.get()) {
+            if (null == _undefined8.get()) {
               let sum;
-              const diff = height2 - height - tmp;
+              const diff = height2 - height - tmp2;
               const diff1 = diff - obj.get().height - bound;
               const diff2 = obj3.get().height - paddingTop - bound;
               const diff3 = obj3.get().height - height;
               const diff4 = diff3 - obj.get().height - bound;
               let result = num;
-              if (_undefined6.get().height > diff1) {
+              if (_undefined5.get().height > diff1) {
                 result = diff1 / obj2.get().height;
               }
               let diff5 = height;
-              const tmp14 = _undefined6.get().height < diff2 && _undefined6.get().height > diff4;
-              if (tmp14) {
+              const tmp15 = _undefined5.get().height < diff2 && _undefined5.get().height > diff4;
+              if (tmp15) {
                 const result1 = (diff2 - obj2.get().height) / 2;
                 diff5 = height - (result1 - (diff4 - obj2.get().height * result) / 2) * result;
               }
-              if (_undefined6.get().height > diff1) {
+              if (_undefined5.get().height > diff1) {
                 sum = diff5 + (height2 * result - height2) / 2;
               } else {
                 sum = diff5 + (diff1 - (obj3.get().height - paddingTop - bound)) / 2;
@@ -298,12 +303,12 @@ function CardContentFreezer(children) {
       }
       let num9 = 0;
       if (!c9) {
-        num9 = _undefined11.get().y;
+        num9 = _undefined9.get().y;
       }
       if (c9) {
-        tmp23 = c14;
+        tmp24 = c14;
       } else {
-        tmp23 = c15;
+        tmp24 = c15;
       }
       let str = "respect-motion-settings";
       if (c9) {
@@ -312,13 +317,13 @@ function CardContentFreezer(children) {
           str = "animate-never";
         }
       }
-      size = { position: "relative", width: _undefined7.get().width, height: _undefined12(num4), transform: items, opacity: num };
-      items = [{ translateY: _undefined13(num2 + num9, tmp23, str) }, ];
-      ({ translateY: _undefined13(num2 + num9, tmp23, str) });
-      items[1] = { scale: _undefined13(num3, c14, str) };
-      ({ scale: _undefined13(num3, c14, str) });
-      const tmp25 = c19;
-      if (tmp25) {
+      size = { position: "relative", width: _undefined6.get().width, height: _undefined10(num4), transform: items, opacity: num };
+      items = [{ translateY: _undefined11(num2 + num9, tmp24, str) }, ];
+      ({ translateY: _undefined11(num2 + num9, tmp24, str) });
+      items[1] = { scale: _undefined11(num3, c14, str) };
+      ({ scale: _undefined11(num3, c14, str) });
+      const tmp26 = c19;
+      if (tmp26) {
         num = 0;
       }
       return size;
@@ -326,12 +331,12 @@ function CardContentFreezer(children) {
   }
   const items7 = [tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59];
   VoicePanelCardViewTsx3.__closure = items7;
-  VoicePanelCardViewTsx3.__workletHash = 14589964706813;
+  VoicePanelCardViewTsx3.__workletHash = 6649058918060;
   VoicePanelCardViewTsx3.__initData = tmp38;
   animatedStyle = useAnimatedStyle(VoicePanelCardViewTsx3);
   const items8 = [animatedStyle, tmp30, children];
   return obj2.useMemo(() => {
-    const View = _modDef1659.View;
+    const View = _modDef1662.View;
     const Freeze = react2.Freeze;
     return <View style={animatedStyle}>{null}</View>;
   }, items8);
@@ -349,7 +354,7 @@ const merged = Object.assign(UI_SHOW_HIDE_PHYSICS);
 let closure_19 = { start: 0, end: VOICE_PANEL_CHUNK_DIVISOR };
 let closure_20 = { code: "(function VoicePanelCardViewTsx1(){let[viewableChunks]=this.__closure;return viewableChunks.get();})" };
 let closure_21 = { code: "(function VoicePanelCardViewTsx2(newChunks,previous){let[cheapWorkletShallowEqual,scheduleOnRN,updateValueIfChange]=this.__closure;if(cheapWorkletShallowEqual(newChunks,previous!==null&&previous!==void 0?previous:undefined))return;scheduleOnRN(updateValueIfChange,newChunks);})" };
-let closure_22 = { code: "(function VoicePanelCardViewTsx3(){let[controlsSpecs,VoicePanelControlsModes,safeArea,EDGE_GUTTER,calculateVoicePanelHeaderSpecs,edgeGutter,connected,contentDimensions,windowDimensions,isDockEnabled,mode,VoicePanelModes,focused,wrapperOffset,SCALE_PHYSICS,LAYOUT_PHYSICS,isRTCConnected,roundToNearestPixel,withSpring,freeze,thawing]=this.__closure;const hidden=controlsSpecs.get().mode===VoicePanelControlsModes.HIDDEN;let height=0;let scale=1;let top=0;const safeAreaBottom=Math.max(safeArea.get().bottom,EDGE_GUTTER);const{height:headerBarHeight,paddingTop:safeAreaTop}=calculateVoicePanelHeaderSpecs(safeArea.get(),edgeGutter);if(connected.get()){height+=safeAreaTop;height+=contentDimensions.get().height;height+=safeAreaBottom;if(height-windowDimensions.get().height<8){height=windowDimensions.get().height;}if((isDockEnabled||mode.get()!==VoicePanelModes.PIP)&&!hidden&&focused.get()==null){const targetHeight=height-headerBarHeight-EDGE_GUTTER-controlsSpecs.get().height-safeAreaBottom;const fullView=windowDimensions.get().height-safeAreaTop-safeAreaBottom;const controlsView=windowDimensions.get().height-headerBarHeight-controlsSpecs.get().height-safeAreaBottom;top=headerBarHeight;scale=function(){if(contentDimensions.get().height>targetHeight){return targetHeight/contentDimensions.get().height;}return 1;}();if(contentDimensions.get().height<fullView&&contentDimensions.get().height>controlsView){const offsetOriginal=(fullView-contentDimensions.get().height)/2;const scaledContent=contentDimensions.get().height*scale;const scaledOffset=(controlsView-scaledContent)/2;top-=(offsetOriginal-scaledOffset)*scale;}if(contentDimensions.get().height>targetHeight){top+=(height*scale-height)/2;}else{top+=(targetHeight-(windowDimensions.get().height-safeAreaTop-safeAreaBottom))/2;}top-=safeAreaTop*scale;}}const offsetY=isDockEnabled?0:wrapperOffset.get().y;const translatePhysics=isDockEnabled||!wrapperOffset.get().gestureActive&&mode.get()!==VoicePanelModes.PIP?SCALE_PHYSICS:LAYOUT_PHYSICS;const motion=isDockEnabled&&!isRTCConnected?'animate-never':'respect-motion-settings';return{position:'relative',width:windowDimensions.get().width,height:roundToNearestPixel(height),transform:[{translateY:withSpring(top+offsetY,translatePhysics,motion)},{scale:withSpring(scale,SCALE_PHYSICS,motion)}],opacity:freeze||thawing.get()?0:1};})" };
+let closure_22 = { code: "(function VoicePanelCardViewTsx3(){let[controlsSpecs,workletVoicePanelControlsModesHidden,safeArea,EDGE_GUTTER,calculateVoicePanelHeaderSpecs,edgeGutter,connected,contentDimensions,windowDimensions,isDockEnabled,mode,workletVoicePanelModesPip,focused,wrapperOffset,SCALE_PHYSICS,LAYOUT_PHYSICS,isRTCConnected,roundToNearestPixel,withSpring,freeze,thawing]=this.__closure;const hidden=controlsSpecs.get().mode===workletVoicePanelControlsModesHidden;let height=0;let scale=1;let top=0;const safeAreaBottom=Math.max(safeArea.get().bottom,EDGE_GUTTER);const{height:headerBarHeight,paddingTop:safeAreaTop}=calculateVoicePanelHeaderSpecs(safeArea.get(),edgeGutter);if(connected.get()){height+=safeAreaTop;height+=contentDimensions.get().height;height+=safeAreaBottom;if(height-windowDimensions.get().height<8){height=windowDimensions.get().height;}if((isDockEnabled||mode.get()!==workletVoicePanelModesPip)&&!hidden&&focused.get()==null){const targetHeight=height-headerBarHeight-EDGE_GUTTER-controlsSpecs.get().height-safeAreaBottom;const fullView=windowDimensions.get().height-safeAreaTop-safeAreaBottom;const controlsView=windowDimensions.get().height-headerBarHeight-controlsSpecs.get().height-safeAreaBottom;top=headerBarHeight;scale=function(){if(contentDimensions.get().height>targetHeight){return targetHeight/contentDimensions.get().height;}return 1;}();if(contentDimensions.get().height<fullView&&contentDimensions.get().height>controlsView){const offsetOriginal=(fullView-contentDimensions.get().height)/2;const scaledContent=contentDimensions.get().height*scale;const scaledOffset=(controlsView-scaledContent)/2;top-=(offsetOriginal-scaledOffset)*scale;}if(contentDimensions.get().height>targetHeight){top+=(height*scale-height)/2;}else{top+=(targetHeight-(windowDimensions.get().height-safeAreaTop-safeAreaBottom))/2;}top-=safeAreaTop*scale;}}const offsetY=isDockEnabled?0:wrapperOffset.get().y;const translatePhysics=isDockEnabled||!wrapperOffset.get().gestureActive&&mode.get()!==workletVoicePanelModesPip?SCALE_PHYSICS:LAYOUT_PHYSICS;const motion=isDockEnabled&&!isRTCConnected?'animate-never':'respect-motion-settings';return{position:'relative',width:windowDimensions.get().width,height:roundToNearestPixel(height),transform:[{translateY:withSpring(top+offsetY,translatePhysics,motion)},{scale:withSpring(scale,SCALE_PHYSICS,motion)}],opacity:freeze||thawing.get()?0:1};})" };
 let closure_23 = { code: "(function VoicePanelCardViewTsx4(){let[isDockEnabled,mode,VoicePanelModes,dockMinimizeProgress,SHEET_MORPH_PHYSICS,dockPressed,wrapperOffset]=this.__closure;return isDockEnabled&&mode.get()===VoicePanelModes.PIP&&dockMinimizeProgress.get()>=1-SHEET_MORPH_PHYSICS.restDisplacementThreshold&&!dockPressed.get()&&!wrapperOffset.get().gestureActive;})" };
 let closure_24 = { code: "(function VoicePanelCardViewTsx5(current,previous){let[scheduleOnRN,setIsDockFrozen]=this.__closure;if(current!==previous){scheduleOnRN(setIsDockFrozen,current);}})" };
 const memoResult = react.memo(function VoicePanelCardView(viewableChunks) {
@@ -424,12 +429,14 @@ const memoResult = react.memo(function VoicePanelCardView(viewableChunks) {
   chunkedParticipants = tmp5Result.useChunkedParticipants(channelId, tmp3);
   const items4 = [ChannelRTCStore];
   const items5 = [channelId];
-  const tmp5Result2 = channelId(tmp[16]);
-  stateFromStoresArray = tmp5Result2.useStateFromStoresArray(items4, () => {
+  const tmp5Result3 = channelId(tmp[16]);
+  stateFromStoresArray = tmp5Result3.useStateFromStoresArray(items4, () => {
     const participants = ChannelRTCStore.getParticipants(channelId);
     return participants.filter((item) => closure_1_14(item));
   }, items5);
   _slicedToArray = obj.useRef(stateFromStoresArray);
+  const tmp5Result4 = channelId(tmp[28]);
+  const voicePanelGridAlignmentSentry = tmp5Result4.useVoicePanelGridAlignmentSentry(chunkedParticipants);
   const items6 = [stateFromStoresArray, channelId];
   const effect = obj.useEffect(() => {
     obj = _modDef12;

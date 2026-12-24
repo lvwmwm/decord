@@ -1,8 +1,8 @@
-// Module ID: 12797
-// Function ID: 12798
+// Module ID: 13260
+// Function ID: 13261
 // Dependencies: [2]
 
-// Module 12797
+// Module 13260
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_08_astronaut_martian.webp.js");

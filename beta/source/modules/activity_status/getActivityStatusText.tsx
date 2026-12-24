@@ -1,18 +1,18 @@
-// Module ID: 10644
-// Function ID: 10645
+// Module ID: 10837
+// Function ID: 10838
 // Name: getActivityStatusText
-// Dependencies: [5624, 10645, 9374, 5625, 10646, 1113, 10647, 10648, 8818, 2]
+// Dependencies: [5785, 10838, 9565, 5786, 10839, 1114, 10840, 10841, 9004, 2]
 // Exports: default
 
-// Module 10644 (getActivityStatusText)
-import intl9 from "intl" /* 1113 */;
-import ActivityTypes from "ActivityTypes" /* 5624 */;
-import conjurePresenceActivity from "conjurePresenceActivity" /* 5625 */;
-import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 8818 */;
-import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9374 */;
-import StatusDisplayTypes from "StatusDisplayTypes" /* 10645 */;
-import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10647 */;
-import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10648 */;
+// Module 10837 (getActivityStatusText)
+import intl9 from "intl" /* 1114 */;
+import ActivityTypes from "ActivityTypes" /* 5785 */;
+import conjurePresenceActivity from "conjurePresenceActivity" /* 5786 */;
+import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 9004 */;
+import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9565 */;
+import StatusDisplayTypes from "StatusDisplayTypes" /* 10838 */;
+import isListeningOnSpotifyDefault from "isListeningOnSpotify" /* 10840 */;
+import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10841 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activity_status/getActivityStatusText.tsx");
@@ -121,7 +121,7 @@ export default function getActivityStatusText(name) {
       if (type1 === ActivityTypes.ActivityTypes.PLAYING) {
         if (null != tmp16) {
           const obj = { text: tmp16, tooltip: intl8.formatToPlainString(intl9.t.lFApmz, obj2) };
-          intl8 = tmp11(1113).intl;
+          intl8 = tmp11(1114).intl;
           return obj;
         }
       }
@@ -134,7 +134,7 @@ export default function getActivityStatusText(name) {
               joined = parts.join(", ");
             }
             const obj3 = { text: joined, tooltip: intl7.formatToPlainString(intl9.t.Vnuxue, obj4) };
-            intl7 = tmp11(1113).intl;
+            intl7 = tmp11(1114).intl;
             return obj3;
           }
         }
@@ -143,7 +143,7 @@ export default function getActivityStatusText(name) {
       if (tmp11Result2.isStageActivity(name)) {
         if (null != tmp2) {
           const obj5 = { text: tmp2, tooltip: intl6.formatToPlainString(intl9.t.pW3Ip3, obj6) };
-          intl6 = tmp11(1113).intl;
+          intl6 = tmp11(1114).intl;
           obj17 = obj5;
           obj6 = { name: tmp2 };
         }
@@ -156,7 +156,7 @@ export default function getActivityStatusText(name) {
       if (type2 === ActivityTypes.ActivityTypes.LISTENING) {
         if (null != tmp16) {
           const obj7 = { text: tmp16, tooltip: intl5.formatToPlainString(intl9.t.Vnuxue, obj8) };
-          intl5 = tmp11(1113).intl;
+          intl5 = tmp11(1114).intl;
           obj17 = obj7;
           obj8 = { name: tmp16 };
         }
@@ -165,7 +165,7 @@ export default function getActivityStatusText(name) {
         if (flag) {
           if (null != tmp5) {
             const obj9 = { text: tmp5, tooltip: intl4.formatToPlainString(intl9.t.pW3Ip3, obj10) };
-            intl4 = tmp11(1113).intl;
+            intl4 = tmp11(1114).intl;
             obj17 = obj9;
             obj10 = { name: tmp5 };
           }
@@ -178,7 +178,7 @@ export default function getActivityStatusText(name) {
       if (type3 === ActivityTypes.ActivityTypes.WATCHING) {
         if (null != tmp16) {
           const obj11 = { text: tmp16, tooltip: intl3.formatToPlainString(intl9.t.pW3Ip3, obj12) };
-          intl3 = tmp11(1113).intl;
+          intl3 = tmp11(1114).intl;
           obj17 = obj11;
           obj12 = { name: tmp16 };
         }
@@ -190,7 +190,7 @@ export default function getActivityStatusText(name) {
       if (type4 === ActivityTypes.ActivityTypes.COMPETING) {
         if (null != tmp16) {
           const obj13 = { text: tmp16, tooltip: intl2.formatToPlainString(intl9.t.QQ2wVE, obj14) };
-          intl2 = tmp11(1113).intl;
+          intl2 = tmp11(1114).intl;
           obj17 = obj13;
           obj14 = { name: tmp16 };
         }
@@ -202,7 +202,7 @@ export default function getActivityStatusText(name) {
       if (type5 === ActivityTypes.ActivityTypes.STREAMING) {
         if (null != tmp16) {
           const obj15 = { text: tmp16, tooltip: intl.formatToPlainString(intl9.t["0wJXSh"], obj16) };
-          intl = tmp11(1113).intl;
+          intl = tmp11(1114).intl;
           obj17 = obj15;
           obj16 = { name: tmp16 };
         }
@@ -210,6 +210,6 @@ export default function getActivityStatusText(name) {
       obj17 = {};
     }
   }
-  const text = tmp20(10646)(tmp2);
+  const text = tmp20(10839)(tmp2);
   return { text, tooltip: text };
 };

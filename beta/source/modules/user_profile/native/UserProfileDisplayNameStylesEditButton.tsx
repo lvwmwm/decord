@@ -1,24 +1,26 @@
-// Module ID: 16703
-// Function ID: 16704
+// Module ID: 17133
+// Function ID: 17134
 // Name: UserProfileDisplayNameStylesEditButton
-// Dependencies: [32, 19, 17, 1071, 5090, 21, 5244, 575, 1506, 9720, 5076, 8723, 6547, 10473, 1400, 16704, 1258, 1113, 16621, 1188, 14896, 10470, 16707, 16642, 3375, 16709, 2]
+// Dependencies: [32, 19, 17, 1071, 5243, 21, 5396, 575, 1509, 9911, 5232, 8905, 6710, 10667, 1403, 17134, 1259, 1114, 17048, 1189, 8915, 10664, 3489, 17137, 17072, 17139, 2]
 // Exports: default
 
-// Module 16703 (UserProfileDisplayNameStylesEditButton)
+// Module 17133 (UserProfileDisplayNameStylesEditButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14896 */;
-import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 16621 */;
-import DisplayNameStylesColorSwatchDefault from "DisplayNameStylesColorSwatch" /* 16707 */;
+import intl3 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import _modDef3489 from "module_3489" /* 3489 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8915 */;
+import UsernameWithEffectsDefault from "UsernameWithEffects" /* 10664 */;
+import getDisplayNameStylesFontNameDefault from "getDisplayNameStylesFontName" /* 17048 */;
+import DisplayNameStylesColorSwatchDefault from "DisplayNameStylesColorSwatch" /* 17137 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -43,8 +45,11 @@ size = size_mod;
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileDisplayNameStylesEditButton.tsx");
 
 export default function UserProfileDisplayNameStylesEditButton(user) {
+  let UserProfileEditFormLabelBadges;
   let closure_3;
   let first;
+  let intl;
+  let tmp21Result;
   let tmp8;
   user = user.user;
   const guildId = user.guildId;
@@ -64,7 +69,6 @@ export default function UserProfileDisplayNameStylesEditButton(user) {
   let obj2 = user(isTryItOut[11]);
   const guildMemberOrUserPendingDisplayNameStyles = obj2.useGuildMemberOrUserPendingDisplayNameStyles(user, guildId);
   let pendingDisplayNameStyles = guildMemberOrUserPendingDisplayNameStyles.pendingDisplayNameStyles;
-  let tmp10 = guildId;
   const tryItOutDisplayNameStyles = guildMemberOrUserPendingDisplayNameStyles.tryItOutDisplayNameStyles;
   const obj3 = { userId: user.id, guildId, pendingDisplayNameStyles, ignoreDisabledStylesSetting: true };
   const tmp11 = guildId(isTryItOut[12]);
@@ -111,14 +115,18 @@ export default function UserProfileDisplayNameStylesEditButton(user) {
   const items3 = [tmp11Result, guildId, user.id, tmp];
   const items4 = [tmp11Result];
   const tmp19 = nativeStackNavigation(() => {
-    let tmp10;
+    let intl;
+    let tmp8;
     if (null == closure_6) {
       const Icon = native.Icon;
-      tmp10 = <Icon source={AssetRegistryDefault} style={closure_3.noneIcon} />;
+      tmp8 = <Icon source={AssetRegistryDefault} style={closure_3.noneIcon} />;
     } else {
-      tmp10 = <View style={closure_3.ggContainer}>{null}</View>;
+      ({ userId: user.id, guildId, userName: intl.string(_modDef3489["0VKwr0"]), pendingDisplayNameStyles: tmp, ignoreDisabledStylesSetting: true, variant: "heading-xl/semibold" });
+      UsernameWithEffectsDefault;
+      intl = intl3.intl;
+      tmp8 = <View style={closure_3.ggContainer}>{null}</View>;
     }
-    return tmp10;
+    return tmp8;
   }, items3);
   const tmp20 = nativeStackNavigation(() => {
     let effectId;
@@ -142,15 +150,16 @@ export default function UserProfileDisplayNameStylesEditButton(user) {
     }
     return tmp3Result;
   }, items4);
-  const UserProfileEditFormButton = tmp2(tmp3[23]).UserProfileEditFormButton;
-  let intl = tmp2(tmp3[17]).intl;
-  const UserProfileEditFormLabelBadges = tmp2(tmp3[23]).UserProfileEditFormLabelBadges;
+  const obj4 = { label: intl.string(guildId(tmp3[22])["86GtGH"]), labelTrailing: jsx(UserProfileEditFormLabelBadges, { showPremiumIcon: true, showNewBadge: showCampaignNewBadge }), buttonText: tmp18, accessibilityValue: { text: tmp18 }, onPress: tmp17, leading: tmp19(), trailing: tmp20(), footer: tmp21Result };
+  const UserProfileEditFormButton = tmp2(tmp3[24]).UserProfileEditFormButton;
+  intl = tmp2(tmp3[17]).intl;
+  UserProfileEditFormLabelBadges = tmp2(tmp3[24]).UserProfileEditFormLabelBadges;
   if (!showCampaignNewBadge) {
     showCampaignNewBadge = first === tmp2(tmp3[10]).DismissibleContent.DISPLAY_NAME_STYLES_FLYWHEEL_MOBILE_NEW_BADGE_PROFILE_PAGE;
   }
-  let tmp21Result;
+  tmp21Result = undefined;
   if (showCampaignPromo) {
     tmp21Result = tmp21(tmp10(tmp3[25]), {});
   }
-  return <UserProfileEditFormButton label={intl.string(tmp10(tmp3[24])["86GtGH"])} labelTrailing={null} buttonText={tmp18} accessibilityValue={{ text: tmp18 }} onPress={tmp17} leading={tmp19()} trailing={tmp20()} footer={tmp21Result} />;
+  return jsx(UserProfileEditFormButton, obj4);
 };

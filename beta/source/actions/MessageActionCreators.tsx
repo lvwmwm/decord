@@ -1,58 +1,58 @@
-// Module ID: 6063
-// Function ID: 6064
+// Module ID: 6226
+// Function ID: 6227
 // Name: MessageActionCreators
-// Dependencies: [32, 5, 6064, 5816, 6065, 6066, 6069, 15297, 11847, 8439, 6159, 5822, 502, 5093, 11848, 5115, 5860, 6168, 5176, 5623, 5432, 9986, 1389, 1071, 11593, 6067, 5249, 17, 3, 5859, 14924, 5863, 15299, 15300, 5621, 9746, 6111, 9741, 1258, 5861, 5871, 9373, 5990, 572, 15305, 1113, 2195, 6571, 11276, 6015, 10827, 8673, 1287, 6170, 8460, 9, 9772, 6557, 11, 5122, 5142, 9761, 15306, 11076, 10727, 15307, 2180, 8652, 1407, 7773, 8455, 15308, 6565, 12262, 15312, 9992, 10048, 10081, 6656, 1088, 8423, 2123, 8279, 5251, 10501, 5669, 2]
+// Dependencies: [32, 5, 6227, 5978, 6228, 6229, 6232, 15636, 12268, 8609, 6322, 5984, 502, 5248, 12269, 5260, 6022, 6331, 5328, 5784, 5575, 10177, 1392, 1071, 12013, 6230, 5401, 17, 3, 6021, 15317, 6025, 15638, 15639, 5783, 9937, 6274, 9932, 1259, 6023, 6033, 9564, 6151, 572, 15644, 1114, 2198, 6734, 11212, 6176, 11020, 8849, 1289, 6333, 8630, 9, 9963, 6720, 11, 5275, 5295, 9952, 15645, 11509, 10920, 15646, 2183, 8828, 1410, 7941, 8625, 15647, 6728, 12717, 15651, 10184, 10241, 10274, 15652, 6819, 1088, 8593, 2126, 8444, 6335, 5403, 5762, 5775, 10694, 5830, 2]
 
-// Module 6063 (MessageActionCreators)
+// Module 6226 (MessageActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl5 from "intl" /* 1113 */;
-import FlagUtils from "FlagUtils" /* 1407 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import InviteCodeUtils from "InviteCodeUtils" /* 5861 */;
-import InviteTypeUtils from "InviteTypeUtils" /* 5871 */;
-import merged5 from "merged5" /* 6015 */;
-import useClipMessageNoticeStore from "useClipMessageNoticeStore" /* 6064 */;
-import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6067 */;
-import UploadUtils from "UploadUtils" /* 6571 */;
-import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8439 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8673 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9373 */;
-import MessageCacheStatsDefault from "MessageCacheStats" /* 9772 */;
-import SlowmodeStore from "SlowmodeStore" /* 9986 */;
-import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10501 */;
-import getInviteURLDefault from "getInviteURL" /* 10727 */;
-import createNonce from "createNonce" /* 10827 */;
-import createMessage from "createMessage" /* 11276 */;
-import MessageEmbedConstants from "MessageEmbedConstants" /* 11593 */;
-import appMessageEmbedTracking from "appMessageEmbedTracking" /* 15300 */;
-import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15307 */;
+import intl5 from "intl" /* 1114 */;
+import FlagUtils from "FlagUtils" /* 1410 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5783 */;
+import InviteCodeUtils from "InviteCodeUtils" /* 6023 */;
+import InviteTypeUtils from "InviteTypeUtils" /* 6033 */;
+import merged5 from "merged5" /* 6176 */;
+import useClipMessageNoticeStore from "useClipMessageNoticeStore" /* 6227 */;
+import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6230 */;
+import UploadUtils from "UploadUtils" /* 6734 */;
+import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8609 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8849 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9564 */;
+import MessageCacheStatsDefault from "MessageCacheStats" /* 9963 */;
+import SlowmodeStore from "SlowmodeStore" /* 10177 */;
+import PremiumGiftingIntentActionCreators from "PremiumGiftingIntentActionCreators" /* 10694 */;
+import getInviteURLDefault from "getInviteURL" /* 10920 */;
+import createNonce from "createNonce" /* 11020 */;
+import createMessage from "createMessage" /* 11212 */;
+import MessageEmbedConstants from "MessageEmbedConstants" /* 12013 */;
+import appMessageEmbedTracking from "appMessageEmbedTracking" /* 15639 */;
+import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15646 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
-import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6065 */;
-import GuildTemplateStore from "GuildTemplateStore" /* 6066 */;
-import MessageRoundtripTrackerStore from "MessageRoundtripTrackerStore" /* 6069 */;
-import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15297 */;
-import PendingReplyStore from "PendingReplyStore" /* 11847 */;
-import StickersStore from "StickersStore" /* 6159 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5978 */;
+import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6228 */;
+import GuildTemplateStore from "GuildTemplateStore" /* 6229 */;
+import MessageRoundtripTrackerStore from "MessageRoundtripTrackerStore" /* 6232 */;
+import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15636 */;
+import PendingReplyStore from "PendingReplyStore" /* 12268 */;
+import StickersStore from "StickersStore" /* 6322 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5984 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import EditMessageStore from "EditMessageStore" /* 11848 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import InviteStore from "InviteStore" /* 5860 */;
-import MessageStore from "MessageStore" /* 6168 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
-import ReadStateStore from "ReadStateStore" /* 5432 */;
-import UserStore from "UserStore" /* 1389 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import EditMessageStore from "EditMessageStore" /* 12269 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import InviteStore from "InviteStore" /* 6022 */;
+import MessageStore from "MessageStore" /* 6331 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import PresenceStore from "PresenceStore" /* 5784 */;
+import ReadStateStore from "ReadStateStore" /* 5575 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
-import MessageConstants from "MessageConstants" /* 5249 */;
+import MessageConstants from "MessageConstants" /* 5401 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -447,7 +447,7 @@ let obj17 = {
   sendExplicitMediaClydeError(c0, attachments, EXPLICIT_MEDIA_ADD_MEDIA_TO_FORUM_POST_BLOCKED) {
     let message;
     let messageName;
-    const f91794 = () => {
+    const f93085 = () => {
       let intl;
       const obj = { message: intl.string(require("intl").t.i4AbAS), messageName: "BOT_GUILD_EXPLICIT_CONTENT" };
       intl = require("intl").intl;
@@ -471,8 +471,8 @@ let obj17 = {
         intl = require("intl").intl;
         return obj;
       });
-      ({ message, messageName } = withResult1.otherwise(f91794));
-      withResult1.otherwise(f91794);
+      ({ message, messageName } = withResult1.otherwise(f93085));
+      withResult1.otherwise(f93085);
       const obj8 = createNonce;
       const nonce = obj8.createNonce();
       obj17.sendBotMessage(c0, message, messageName, nonce);
@@ -576,7 +576,7 @@ let obj17 = {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -619,7 +619,7 @@ let obj17 = {
               return obj7;
             } else {
               c3 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           }
         } catch (tmp10) {
@@ -834,7 +834,7 @@ let obj17 = {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -919,7 +919,7 @@ let obj17 = {
             }
           }
           after = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp63) {
           after = 3;
           throw tmp63;
@@ -941,7 +941,7 @@ let obj17 = {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -1025,7 +1025,7 @@ let obj17 = {
             }
           }
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp26) {
           c3 = 3;
           throw tmp26;
@@ -1388,10 +1388,9 @@ let obj17 = {
     stringResult = intl2.string(intl5.t["Q87rI/"]);
     str = "INVALID_EXTERNAL_EMOJI_BODY";
   },
-  _sendMessage(arg0, arg1, arg2) {
+  _sendMessage(arg0, nonce, arg2) {
     let messageByReference;
     let closure_0 = arg0;
-    let closure_1 = arg1;
     let closure_2 = arg2;
     return (async function(arg0, value) {
       let activity;
@@ -1399,7 +1398,6 @@ let obj17 = {
       let closure_5;
       let closure_6;
       let currentUser;
-      let emojiUsed;
       let guildId;
       let invalidEmojis;
       let msg;
@@ -1408,19 +1406,20 @@ let obj17 = {
       let publish;
       let tmp127;
       let tmp187;
-      let tmp192;
+      let tmp2;
       let tts;
       if (c9 === 2) {
         c9 = 3;
         const str2 = "Generator functions may not be called on executing generators";
         throw new TypeError("Generator functions may not be called on executing generators");
       } else {
-        const str3 = "Converting channel to a private channel";
+        const tmp195 = tmp2;
+        let str3 = "Converting channel to a private channel";
         const tmp196 = globalThis;
         const flag2 = true;
-        let str4 = "Activity is required unless it is a non-game stream request.";
+        const str4 = "Activity is required unless it is a non-game stream request.";
         let str5 = "";
-        const flag3 = false;
+        let flag3 = false;
         let str6 = "_sendMessage";
         if (tmp3 === 3) {
           if (arg0 === 1) {
@@ -1429,12 +1428,13 @@ let obj17 = {
             let obj2 = { value, done: true };
             return obj2;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           let c7;
           let poll;
           try {
+            let message_id;
             let channelId;
             let onAttachmentUploadError;
             let scheduledTimestamp;
@@ -1460,7 +1460,7 @@ let obj17 = {
                 let obj4 = { value, done: true };
                 return obj4;
               } else {
-                let message_id = tmp;
+                message_id = tmp;
                 channelId = undefined;
                 c1 = undefined;
                 let _location;
@@ -1487,27 +1487,29 @@ let obj17 = {
                 reason = undefined;
                 responseBody = undefined;
                 value = undefined;
-                const promise = emojiUsed(publish[62])(channelId);
+                const promise = nonce(publish[62])(channelId);
                 if (null != promise) {
                   const infoResult = logger.info("Converting channel to a private channel");
                   c9 = 3;
                   let obj5 = {
                     value: promise.then((result) => {
                                   logger.info("Finished converting channel to a private channel");
-                                  return closure_2_56._sendMessage(result, emojiUsed, guildId);
+                                  return closure_2_56._sendMessage(result, closure_1_1, guildId);
                                 }),
                     done: true
                   };
                   return obj5;
                 } else {
                   let SEND;
-                  const content = emojiUsed.content;
-                  ({ invalidEmojis, validNonShortcutEmojis: c1, tts } = emojiUsed);
+                  const tmp209 = nonce;
+                  const content = nonce.content;
+                  ({ invalidEmojis, validNonShortcutEmojis: c1, tts } = nonce);
                   const tmp72 = undefined !== tts && tts;
                   const activityAction = guildId.activityAction;
                   _location = guildId.location;
                   inviteAnalyticsMetadata = guildId.inviteAnalyticsMetadata;
                   stickerIds = guildId.stickerIds;
+                  let tmp77 = guildId;
                   messageReference = guildId.messageReference;
                   const allowedMentions = guildId.allowedMentions;
                   poll = guildId.poll;
@@ -1526,7 +1528,7 @@ let obj17 = {
                     channelId = 0;
                   }
                   const tmp90 = channelId;
-                  const tmp94 = activity(emojiUsed(publish[67])(content), 2);
+                  const tmp94 = activity(nonce(publish[67])(content), 2);
                   const tmp95 = tmp94[1];
                   let addFlagResult = channelId;
                   let tmp97 = content;
@@ -1565,7 +1567,7 @@ let obj17 = {
                               if (type !== constants3.FORWARD) {
                                 if (null == attachments) {
                                   if (null == checkpointCardType) {
-                                    if (null == emojiUsed.components) {
+                                    if (null == tmp209.components) {
                                       if (null != attachmentsToUpload) {
                                         if (attachmentsToUpload.length > 0) {
                                           c11 = true;
@@ -1589,21 +1591,19 @@ let obj17 = {
                   } else {
                     DEFAULT = constants2.DEFAULT;
                   }
-                  const nonce = guildId.nonce;
-                  emojiUsed = nonce;
+                  nonce = guildId.nonce;
                   if (nonce == null) {
                     let obj16 = channelId(publish[50]);
-                    emojiUsed = obj16.createNonce();
+                    nonce = obj16.createNonce();
                   }
-                  closure_14 = emojiUsed;
-                  messageId = emojiUsed;
-                  let obj9 = { channelId, content: tmp97, tts: tmp72, type: DEFAULT, messageReference, allowedMentions, flags: tmp127, nonce: emojiUsed, poll: obj18.createPollServerDataFromCreateRequest(poll), sharedCustomTheme, mediaMention };
+                  closure_14 = nonce;
+                  messageId = nonce;
+                  let obj9 = { channelId, content: tmp97, tts: tmp72, type: DEFAULT, messageReference, allowedMentions, flags: tmp127, nonce, poll: obj18.createPollServerDataFromCreateRequest(poll), sharedCustomTheme, mediaMention };
                   tmp127 = undefined;
-                  const tmp125 = emojiUsed(publish[48]);
+                  const tmp125 = nonce(publish[48]);
                   if (0 !== addFlagResult1) {
                     tmp127 = addFlagResult1;
                   }
-                  let tmp128 = channelId;
                   obj18 = channelId(publish[70]);
                   const tmp125Result = tmp125(obj9);
                   const tmp132 = false !== guildId.eagerDispatch && null == scheduledTimestamp;
@@ -1614,6 +1614,7 @@ let obj17 = {
                       const mapped = stickerIds.map((item) => messageId.getStickerById(item));
                       tmp125Result.sticker_items = mapped.filter((item) => null != item);
                     }
+                    let tmp139 = guildId;
                     let flag = true;
                     const receiveMessageResult = closure_1_56.receiveMessage(channelId, tmp125Result, true, guildId);
                   }
@@ -1633,10 +1634,10 @@ let obj17 = {
                     SEND = channelId(publish[72]).MessageDataType.SEND;
                   }
                   obj10 = { type: SEND, message: obj11 };
-                  obj11 = { channelId, content: tmp97, nonce: emojiUsed, tts: tmp72, message_reference: messageReference, allowed_mentions: allowedMentions, flags: addFlagResult1, analyticsLocation: _location };
+                  obj11 = { channelId, content: tmp97, nonce, tts: tmp72, message_reference: messageReference, allowed_mentions: allowedMentions, flags: addFlagResult1, analyticsLocation: _location };
                   activity = tmp209.components;
                   if (null != activity) {
-                    obj10.message.components = emojiUsed.components;
+                    obj10.message.components = tmp209.components;
                   }
                   if (null != announcementSendOptions) {
                     obj10.message.create_thread = announcementSendOptions.createThread;
@@ -1649,7 +1650,7 @@ let obj17 = {
                     message.publish = publish;
                   }
                   if (null != activityAction) {
-                    activity = emojiUsed(publish[73]);
+                    activity = nonce(publish[73]);
                     let guild_id1;
                     const getConfig = activity.getConfig;
                     if (channel != null) {
@@ -1728,6 +1729,7 @@ let obj17 = {
                   if (null != stickerIds) {
                     obj10.message.sticker_ids = stickerIds;
                   }
+                  let tmp167 = enabled;
                   if (enabled.isEnabled()) {
                     obj10.message.has_poggermode_enabled = true;
                   }
@@ -1748,8 +1750,7 @@ let obj17 = {
                     if (attachmentsToUpload.length > 0) {
                       c7 = 1;
                       const tmp183 = channelId(publish[74]);
-                      let obj21 = { channelId, nonce: emojiUsed, items: attachmentsToUpload, pendingUploadId: guildId.pendingUploadId, message: tmp125Result, shouldUploadFailureSendNotification: tmp187 };
-                      const tmp184 = channelId;
+                      let obj21 = { channelId, nonce, items: attachmentsToUpload, pendingUploadId: guildId.pendingUploadId, message: tmp125Result, shouldUploadFailureSendNotification: tmp187 };
                       const doNotNotifyOnError = guildId.doNotNotifyOnError;
                       tmp187 = !doNotNotifyOnError;
                       const uploadMessageAttachments = tmp183.uploadMessageAttachments;
@@ -1796,15 +1797,16 @@ let obj17 = {
                 if (null == channel) {
                   c7 = 0;
                   c9 = 3;
-                  return { value: "JSON", done: "+95" };
+                  return { value: "JSON", done: null };
                 } else {
+                  let tmp203 = channel;
                   attachments2 = channel.attachments;
                   uploader = channel.uploader;
                   const tmp205 = c11;
                   if (tmp205) {
                     c7 = 0;
                     c9 = 3;
-                    return { value: "JSON", done: "+95" };
+                    return { value: "JSON", done: null };
                   }
                   let tmp45 = attachments2;
                   if (null != attachments2) {
@@ -1821,7 +1823,7 @@ let obj17 = {
               c7 = 0;
               let closure_26 = poll;
               if (null != uploader) {
-                let obj6 = emojiUsed(publish[43]);
+                let obj6 = nonce(publish[43]);
                 let obj27 = { type: "UPLOAD_FAIL", channelId: closure_133_0, file: uploader._file, messageId, noSendFailed: true };
                 let tmp26 = closure_133_0;
                 const dispatchResult = obj6.dispatch(obj27);
@@ -1832,6 +1834,7 @@ let obj17 = {
               }
               throw closure_26;
             } else if (arg0 === 1) {
+              let num4 = 3;
               c9 = 3;
               throw value;
             } else if (arg0 === 2) {
@@ -1842,7 +1845,7 @@ let obj17 = {
             } else {
               if (null != uploader) {
                 let tmp5 = activity;
-                let obj = emojiUsed(publish[43]);
+                let obj = nonce(publish[43]);
                 let obj29 = { type: "UPLOAD_COMPLETE", channelId: closure_133_0, file: uploader._file, aborted: false };
                 const dispatchResult1 = obj.dispatch(obj29);
               }
@@ -1855,6 +1858,8 @@ let obj17 = {
               return obj30;
             }
             if (null != scheduledTimestamp) {
+              const tmp174 = activity;
+              let tmp175 = message_id;
               c7 = 2;
               let obj25 = channelId(publish[76]);
               let obj31 = { channelId: closure_133_0, scheduledTimestamp, messageSendData: obj10.message };
@@ -1867,12 +1872,12 @@ let obj17 = {
               const self4 = this;
               const promise2 = new Promise((arg0, arg1) => {
                 closure_0 = arg0;
-                emojiUsed = arg1;
+                closure_1 = arg1;
                 closure_2 = Date.now();
-                const length = emojiUsed(inviteAnalyticsMetadata[72]).length;
+                const length = closure_1(inviteAnalyticsMetadata[72]).length;
                 const rounded = Math.floor(10000 * Math.random());
                 logger.info("Queueing message to be sent LogId:" + rounded);
-                let obj = emojiUsed(inviteAnalyticsMetadata[72]);
+                let obj = closure_1(inviteAnalyticsMetadata[72]);
                 obj.enqueue(closure_17, (ok) => {
                   let applicationStatus;
                   let closure_129_0;
@@ -1880,71 +1885,100 @@ let obj17 = {
                   let closure_129_2;
                   let closure_129_3;
                   let err;
+                  let flag3;
                   let guild_id;
                   let guild_id1;
                   let message1;
-                  let obj20;
-                  let obj31;
-                  let obj5;
+                  let num4;
+                  let obj22;
+                  let obj33;
+                  let obj6;
                   let overrideProperties;
                   let status;
                   let str5;
-                  let tmp128;
+                  let tmp139;
                   let tmp4;
                   let userId;
                   if (ok.ok) {
-                    const obj13 = closure_1(dependencyMap[65]);
-                    obj13.donateSentMessage(content, channelId);
-                    let obj4 = { sendAnalytics: obj5, poll };
-                    obj5 = { duration: tmp, queueSize: length };
-                    closure_4_56.receiveMessage(channelId, ok.body, true, obj4);
-                    const obj16 = closure_1(dependencyMap[58]);
-                    request = request.getRequest(obj16.cast(channelId));
+                    let str3 = closure_2_2;
+                    const tmp77 = null != closure_2_2 && str3 !== constants5.CHAT_INPUT && str3 !== constants5.GIF_REPLY && str3 !== constants5.STICKER_REPLY && str3 !== constants5.OVERLAY;
+                    if (!tmp77) {
+                      let attachments = ok.body.attachments;
+                      const fireMessageSendSurvey = closure_0(dependencyMap[78]).fireMessageSendSurvey;
+                      closure_0(dependencyMap[78]);
+                      if (attachments == null) {
+                        attachments = [];
+                      }
+                      let obj4 = { attachments, validNonShortcutEmojis: emojiUsed, hasGifMetadata: null != c2.gifMetadata, hasClipUpload: flag3, hasStickers: num4 > 0 };
+                      flag3 = undefined;
+                      const obj14 = closure_2_8;
+                      if (closure_2_8 != null) {
+                        flag3 = obj14.some((clip) => null != clip.clip);
+                      }
+                      if (flag3 == null) {
+                        flag3 = false;
+                      }
+                      num4 = undefined;
+                      if (stickerIds != null) {
+                        num4 = stickerIds.length;
+                      }
+                      if (num4 == null) {
+                        num4 = 0;
+                      }
+                      let result = fireMessageSendSurvey(obj4);
+                    }
+                    const obj15 = nonce(dependencyMap[65]);
+                    obj15.donateSentMessage(content, channelId);
+                    let obj5 = { sendAnalytics: obj6, poll };
+                    obj6 = { duration: tmp, queueSize: length };
+                    closure_4_56.receiveMessage(channelId, ok.body, true, obj5);
+                    const obj18 = nonce(dependencyMap[58]);
+                    request = request.getRequest(obj18.cast(channelId));
                     if (null != request) {
                       ({ guildId, userId, applicationStatus } = request);
-                      let obj6 = { guildId, channelId, messageId: ok.body.id, joinRequestStatus: applicationStatus, joinRequestUserId: userId };
-                      obj17 = closure_0(dependencyMap[78]);
-                      let result = obj17.trackMemberApplicationInterviewMessage(obj6);
+                      let obj8 = { guildId, channelId, messageId: ok.body.id, joinRequestStatus: applicationStatus, joinRequestUserId: userId };
+                      const obj19 = closure_0(dependencyMap[79]);
+                      let result1 = obj19.trackMemberApplicationInterviewMessage(obj8);
                     }
-                    let result1 = MessageRoundtripTrackerStore.recordMessageSendApiResponse(closure_2_14);
+                    let result2 = MessageRoundtripTrackerStore.recordMessageSendApiResponse(closure_2_14);
                     if (closure_2_13 === constants3.REPLY) {
                       const id4 = ok.body.id;
                       if (message_id != null) {
                         message_id = message_id.message_id;
                       }
-                      pendingReplyActionSource = pendingReplyActionSource.getPendingReplyActionSource(tmp184);
+                      pendingReplyActionSource = pendingReplyActionSource.getPendingReplyActionSource(tmp195);
                       if ("message_swipe" === pendingReplyActionSource) {
                         let message = null;
                         if (null != message_id) {
-                          message = MessageStore.getMessage(tmp184, message_id);
+                          message = MessageStore.getMessage(tmp195, message_id);
                         }
-                        channel = ChannelStore.getChannel(tmp184);
+                        channel = ChannelStore.getChannel(tmp195);
                         currentUser = authStore.getCurrentUser();
-                        let obj8 = { message_id: id4, channel_id: channelId, guild_id, swipe_action: "reply", is_own_message: tmp128 };
+                        let obj10 = { message_id: id4, channel_id: channelId, guild_id, swipe_action: "reply", is_own_message: tmp139 };
                         guild_id = undefined;
-                        let track = closure_1(dependencyMap[38]).track;
+                        let track = nonce(dependencyMap[38]).track;
                         const MESSAGE_SWIPE_ACTION_SENT = constants2.MESSAGE_SWIPE_ACTION_SENT;
-                        closure_1(dependencyMap[38]);
+                        nonce(dependencyMap[38]);
                         if (channel != null) {
                           guild_id = channel.guild_id;
                         }
-                        tmp128 = null != currentUser;
-                        if (tmp128) {
+                        tmp139 = null != currentUser;
+                        if (tmp139) {
                           let id1;
                           id = currentUser.id;
                           if (message != null) {
                             id1 = message.author.id;
                           }
-                          tmp128 = id === id1;
+                          tmp139 = id === id1;
                         }
-                        track(MESSAGE_SWIPE_ACTION_SENT, obj8);
+                        track(MESSAGE_SWIPE_ACTION_SENT, obj10);
                       } else if ("message_shortcut" === pendingReplyActionSource) {
-                        const channel1 = ChannelStore.getChannel(tmp184);
-                        let obj10 = { message_id: id4, channel_id: channelId, guild_id: guild_id1, original_message_id: message_id, action: "reply" };
+                        const channel1 = ChannelStore.getChannel(tmp195);
+                        let obj11 = { message_id: id4, channel_id: channelId, guild_id: guild_id1, original_message_id: message_id, action: "reply" };
                         guild_id1 = undefined;
-                        const track2 = closure_1(dependencyMap[38]).track;
+                        const track2 = nonce(dependencyMap[38]).track;
                         const MESSAGE_SHORTCUT_ACTION_SENT = constants2.MESSAGE_SHORTCUT_ACTION_SENT;
-                        closure_1(dependencyMap[38]);
+                        nonce(dependencyMap[38]);
                         if (channel1 != null) {
                           guild_id1 = channel1.guild_id;
                         }
@@ -1955,38 +1989,37 @@ let obj17 = {
                           guild_id2 = channel1.guild_id;
                         }
                         let merged = Object.assign(collectGuildAnalyticsMetadata(guild_id2));
-                        const obj19 = closure_0(dependencyMap[34]);
-                        let merged1 = Object.assign(obj19.collectChannelAnalyticsMetadata(channel1));
-                        track2(MESSAGE_SHORTCUT_ACTION_SENT, obj10);
+                        const obj21 = closure_0(dependencyMap[34]);
+                        let merged1 = Object.assign(obj21.collectChannelAnalyticsMetadata(channel1));
+                        track2(MESSAGE_SHORTCUT_ACTION_SENT, obj11);
                       }
                     }
-                    let obj11 = { type: "SLOWMODE_RESET_COOLDOWN", slowmodeType: SlowmodeType.SendMessage, channelId };
-                    const obj21 = closure_1(dependencyMap[43]);
-                    obj21.dispatch(obj11);
-                    const obj14 = { type: "EMOJI_TRACK_USAGE", emojiUsed };
-                    const obj23 = closure_1(dependencyMap[43]);
-                    obj23.dispatch(obj14);
-                    const obj15 = { type: "STICKER_TRACK_USAGE", stickerIds };
-                    const obj25 = closure_1(dependencyMap[43]);
-                    obj25.dispatch(obj15);
-                    const obj18 = { type: "LOCAL_MESSAGE_CREATE", message: obj20 };
-                    obj20 = { channel_id: channelId, author: authStore.getCurrentUser() };
-                    const dispatch2 = closure_1(dependencyMap[43]).dispatch;
-                    closure_1(dependencyMap[43]);
-                    dispatch2(obj18);
-                    let str4 = closure_2_2;
-                    const obj22 = { content, channelId, messageId: ok.body.id, location: str5, inviteAnalyticsMetadata };
-                    str5 = closure_2_2;
-                    if (closure_2_2 == null) {
+                    const obj13 = { type: "SLOWMODE_RESET_COOLDOWN", slowmodeType: SlowmodeType.SendMessage, channelId };
+                    const obj23 = nonce(dependencyMap[43]);
+                    obj23.dispatch(obj13);
+                    const obj16 = { type: "EMOJI_TRACK_USAGE", emojiUsed };
+                    const obj25 = nonce(dependencyMap[43]);
+                    obj25.dispatch(obj16);
+                    obj17 = { type: "STICKER_TRACK_USAGE", stickerIds };
+                    const obj27 = nonce(dependencyMap[43]);
+                    obj27.dispatch(obj17);
+                    let obj20 = { type: "LOCAL_MESSAGE_CREATE", message: obj22 };
+                    obj22 = { channel_id: channelId, author: authStore.getCurrentUser() };
+                    const dispatch2 = nonce(dependencyMap[43]).dispatch;
+                    nonce(dependencyMap[43]);
+                    dispatch2(obj20);
+                    const obj24 = { content, channelId, messageId: ok.body.id, location: str5, inviteAnalyticsMetadata };
+                    str5 = str3;
+                    if (str3 == null) {
                       str5 = "chat_input";
                     }
-                    ({ channelId: closure_129_0, messageId: closure_129_1, location: closure_129_2, inviteAnalyticsMetadata: closure_129_3, overrideProperties, content } = obj22);
+                    ({ channelId: closure_129_0, messageId: closure_129_1, location: closure_129_2, inviteAnalyticsMetadata: closure_129_3, overrideProperties, content } = obj24);
                     if (overrideProperties === undefined) {
                       overrideProperties = {};
                     }
                     const id6 = id.getId();
-                    const arr2 = closure_1(dependencyMap[29])(content);
-                    const item = arr2.forEach((url) => {
+                    const arr3 = nonce(dependencyMap[29])(content);
+                    const item = arr3.forEach((url) => {
                       let applicationId;
                       let code;
                       let obj8;
@@ -2102,16 +2135,16 @@ let obj17 = {
                         }
                       }
                     });
-                    let str6 = str4;
+                    let str6 = str3;
                     const id2 = ok.body.id;
-                    const tmp156 = channelId;
-                    if (str4 == null) {
+                    const tmp167 = channelId;
+                    if (str3 == null) {
                       str6 = "chat_input";
                     }
-                    closure_0 = tmp156;
+                    closure_0 = tmp167;
                     let closure_3 = c2.isGiftLinkSentOnBehalfOfUser;
-                    const obj30 = closure_0(dependencyMap[42]);
-                    const findGiftCodesResult = obj30.findGiftCodes(content);
+                    const obj32 = closure_0(dependencyMap[42]);
+                    const findGiftCodesResult = obj32.findGiftCodes(content);
                     const item1 = findGiftCodesResult.forEach((gift_code) => {
                       channel = channel.getChannel(closure_0);
                       if (null != channel) {
@@ -2126,35 +2159,35 @@ let obj17 = {
                     if (null != c2.gifMetadata) {
                       const gifMetadata = c2.gifMetadata;
                       const id5 = ok.body.id;
-                      const tmp192 = channelId;
-                      if (str4 == null) {
-                        str4 = "chat_input";
+                      const tmp203 = channelId;
+                      if (str3 == null) {
+                        str3 = "chat_input";
                       }
-                      const channel2 = ChannelStore.getChannel(tmp192);
+                      const channel2 = ChannelStore.getChannel(tmp203);
                       if (null != channel2) {
-                        const obj24 = { location: str4, message_id: id5, gif_provider: null, load_id: null, source_object: null, gif_url: null, gif_id: null };
-                        ({ gif_provider: obj37.gif_provider, load_id: obj37.load_id, source_object: obj37.source_object, gif_url: obj37.gif_url, gif_id: obj37.gif_id } = gifMetadata);
-                        const track3 = closure_1(dependencyMap[38]).track;
+                        const obj26 = { location: str3, message_id: id5, gif_provider: null, load_id: null, source_object: null, gif_url: null, gif_id: null };
+                        ({ gif_provider: obj39.gif_provider, load_id: obj39.load_id, source_object: obj39.source_object, gif_url: obj39.gif_url, gif_id: obj39.gif_id } = gifMetadata);
+                        const track3 = nonce(dependencyMap[38]).track;
                         const MESSAGE_SENT_WITH_GIF = constants2.MESSAGE_SENT_WITH_GIF;
-                        closure_1(dependencyMap[38]);
-                        const obj38 = closure_0(dependencyMap[34]);
-                        const merged2 = Object.assign(obj38.collectGuildAnalyticsMetadata(channel2.getGuildId()));
-                        const obj39 = closure_0(dependencyMap[34]);
-                        const merged3 = Object.assign(obj39.collectChannelAnalyticsMetadata(channel2));
-                        track3(MESSAGE_SENT_WITH_GIF, obj24);
+                        nonce(dependencyMap[38]);
+                        const obj40 = closure_0(dependencyMap[34]);
+                        const merged2 = Object.assign(obj40.collectGuildAnalyticsMetadata(channel2.getGuildId()));
+                        const obj41 = closure_0(dependencyMap[34]);
+                        const merged3 = Object.assign(obj41.collectChannelAnalyticsMetadata(channel2));
+                        track3(MESSAGE_SENT_WITH_GIF, obj26);
                       }
                     }
                     const id3 = ok.body.id;
-                    let attachments = ok.body.attachments;
-                    if (attachments == null) {
-                      attachments = [];
+                    let attachments1 = ok.body.attachments;
+                    if (attachments1 == null) {
+                      attachments1 = [];
                     }
                     let items = closure_2_8;
                     if (closure_2_8 == null) {
                       items = [];
                     }
-                    closure_0 = tmp163;
-                    const tmp164 = message_id;
+                    closure_0 = tmp174;
+                    const tmp175 = message_id;
                     if (items.some((clip) => {
                       clip = clip.clip;
                       let clipMethod;
@@ -2177,23 +2210,23 @@ let obj17 = {
                       return items1;
                     });
                     if (flatMapResult.length > 0) {
-                      const obj26 = { type: "CLIPS_POSTED", clipIds: flatMapResult };
-                      const obj32 = closure_1(dependencyMap[43]);
-                      obj32.dispatch(obj26);
+                      const obj28 = { type: "CLIPS_POSTED", clipIds: flatMapResult };
+                      const obj34 = nonce(dependencyMap[43]);
+                      obj34.dispatch(obj28);
                     }
-                    if (attachments.length === items.length) {
-                      const channel3 = ChannelStore.getChannel(tmp163);
+                    if (attachments1.length === items.length) {
+                      const channel3 = ChannelStore.getChannel(tmp174);
                       if (null != channel3) {
-                        const messageByReference2 = messageByReference.getMessageByReference(tmp164);
+                        const messageByReference2 = messageByReference.getMessageByReference(tmp175);
                         const item2 = items.forEach((clip, index) => {
                           clip = clip.clip;
                           if (null != clip) {
                             let someResult = closure_4.state === constants.LOADED;
                             if (someResult) {
-                              attachments = closure_4.message.attachments;
+                              const attachments = closure_4.message.attachments;
                               someResult = attachments.some((clip_remote_id) => clip_remote_id.clip_remote_id === clip.remoteClipId);
                             }
-                            const obj = { channel_id, guild_id: channel3.getGuildId(), channel_type: channel3.type, message_id: id3, attachment_id: attachments[index].id, is_distributed_clip_reply: someResult };
+                            const obj = { channel_id, guild_id: channel3.getGuildId(), channel_type: channel3.type, message_id: id3, attachment_id: attachments1[index].id, is_distributed_clip_reply: someResult };
                             const track = closure_2_1(length[38]).track;
                             const CLIP_SHARED = closure_2_28.CLIP_SHARED;
                             closure_2_1(length[38]);
@@ -2208,9 +2241,9 @@ let obj17 = {
                       }
                     }
                     if (null != closure_2_16) {
-                      const obj27 = { type: "UPLOAD_COMPLETE", channelId, file: closure_2_16._file, aborted: false };
-                      const obj34 = closure_1(dependencyMap[43]);
-                      obj34.dispatch(obj27);
+                      const obj29 = { type: "UPLOAD_COMPLETE", channelId, file: closure_2_16._file, aborted: false };
+                      const obj36 = nonce(dependencyMap[43]);
+                      obj36.dispatch(obj29);
                     }
                     closure_0(ok);
                   } else {
@@ -2254,23 +2287,23 @@ let obj17 = {
                               flag = false;
                               const tmp26 = null != retry_after && retry_after > 0;
                               if (tmp26) {
-                                const obj28 = { type: "SLOWMODE_SET_COOLDOWN", channelId, slowmodeType: SlowmodeType.SendMessage, cooldownMs: retry_after * closure_1(dependencyMap[79]).Millis.SECOND };
-                                const dispatch = closure_1(dependencyMap[43]).dispatch;
-                                closure_1(dependencyMap[43]);
-                                dispatch(obj28);
+                                const obj30 = { type: "SLOWMODE_SET_COOLDOWN", channelId, slowmodeType: SlowmodeType.SendMessage, cooldownMs: retry_after * nonce(dependencyMap[80]).Millis.SECOND };
+                                const dispatch = nonce(dependencyMap[43]).dispatch;
+                                nonce(dependencyMap[43]);
+                                dispatch(obj30);
                                 flag = false;
                               }
                             } else {
-                              const AUTOMOD_ERROR_CODES = closure_0(dependencyMap[80]).AUTOMOD_ERROR_CODES;
+                              const AUTOMOD_ERROR_CODES = closure_0(dependencyMap[81]).AUTOMOD_ERROR_CODES;
                               if (AUTOMOD_ERROR_CODES.has(ok.body.code)) {
-                                let obj3 = closure_1(dependencyMap[43]);
-                                const obj29 = { type: "MESSAGE_SEND_FAILED_AUTOMOD", messageData, errorResponseBody: obj31 };
-                                obj31 = { code: ok.body.code, message: ok.body.message };
-                                obj3.dispatch(obj29);
+                                let obj3 = nonce(dependencyMap[43]);
+                                const obj31 = { type: "MESSAGE_SEND_FAILED_AUTOMOD", messageData, errorResponseBody: obj33 };
+                                obj33 = { code: ok.body.code, message: ok.body.message };
+                                obj3.dispatch(obj31);
                                 flag = false;
                               } else if (ok.body.code === constants.POGGERMODE_TEMPORARILY_DISABLED) {
-                                let tmp18 = closure_1;
-                                let obj2 = closure_1(dependencyMap[43]);
+                                let tmp18 = nonce;
+                                let obj2 = nonce(dependencyMap[43]);
                                 obj2.dispatch({ type: "POGGERMODE_TEMPORARILY_DISABLED" });
                                 flag = false;
                               } else if (ok.body.code === constants.EXPLICIT_CONTENT) {
@@ -2298,9 +2331,9 @@ let obj17 = {
                       }
                     } else {
                       if (null != closure_2_16) {
-                        let obj7 = closure_1(dependencyMap[43]);
-                        const obj33 = { type: "UPLOAD_FAIL", channelId, file: closure_2_16._file, messageId, reason: EXPLICIT_CONTENT, noSendFailed: true };
-                        obj7.dispatch(obj33);
+                        let obj7 = nonce(dependencyMap[43]);
+                        const obj35 = { type: "UPLOAD_FAIL", channelId, file: closure_2_16._file, messageId, reason: EXPLICIT_CONTENT, noSendFailed: true };
+                        obj7.dispatch(obj35);
                       }
                       let hasErr = ok.hasErr;
                       if (!hasErr) {
@@ -2308,39 +2341,39 @@ let obj17 = {
                       }
                       if (!hasErr) {
                         const body2 = ok.body;
-                        let attachments1;
+                        let attachments2;
                         const sendExplicitMediaClydeError = closure_4_56.sendExplicitMediaClydeError;
                         const tmp45 = channelId;
                         if (body2 != null) {
-                          attachments1 = body2.attachments;
+                          attachments2 = body2.attachments;
                         }
-                        let result2 = sendExplicitMediaClydeError(tmp45, attachments1, closure_0(dependencyMap[51]).TrackMediaRedactionContext.EXPLICIT_MEDIA_MESSAGE_SEND_BLOCKED);
+                        let result3 = sendExplicitMediaClydeError(tmp45, attachments2, closure_0(dependencyMap[51]).TrackMediaRedactionContext.EXPLICIT_MEDIA_MESSAGE_SEND_BLOCKED);
                       }
-                      let obj9 = closure_1(dependencyMap[43]);
-                      const obj35 = { type: "MESSAGE_SEND_FAILED", messageId, channelId, shouldNotify: !c2.doNotNotifyOnError, reason: EXPLICIT_CONTENT };
-                      obj9.dispatch(obj35);
+                      let obj9 = nonce(dependencyMap[43]);
+                      const obj37 = { type: "MESSAGE_SEND_FAILED", messageId, channelId, shouldNotify: !c2.doNotNotifyOnError, reason: EXPLICIT_CONTENT };
+                      obj9.dispatch(obj37);
                       let status1;
                       const logMessageSendFailure = closure_0(dependencyMap[75]).logMessageSendFailure;
                       closure_0(dependencyMap[75]);
                       if (!ok.hasErr) {
                         status1 = ok.status;
                       }
-                      const obj36 = { failureCode: status1, errorMessage: message1 };
+                      const obj38 = { failureCode: status1, errorMessage: message1 };
                       message1 = undefined;
                       if (ok.hasErr) {
                         message1 = ok.err.message;
                       }
-                      let result3 = logMessageSendFailure(obj36);
-                      const obj12 = closure_1(dependencyMap[72]);
-                      let result4 = obj12.cancelPendingSendRequests(channelId);
-                      const item3 = result4.forEach((messageId) => {
+                      let result4 = logMessageSendFailure(obj38);
+                      const obj12 = nonce(dependencyMap[72]);
+                      let result5 = obj12.cancelPendingSendRequests(channelId);
+                      const item3 = result5.forEach((messageId) => {
                         logger.log("Cancelling pending message", messageId.nonce);
                         const obj = closure_1_1(length[43]);
                         const obj2 = { type: "MESSAGE_SEND_FAILED", messageId: messageId.nonce, channelId: messageId.channelId };
                         obj.dispatch(obj2);
                       });
                     }
-                    closure_1(ok);
+                    nonce(ok);
                   }
                 }, rounded);
               });
@@ -2400,6 +2433,7 @@ let obj17 = {
     let closure_1 = id2;
     ({ content: importAll, components: dependencyMap } = parsed);
     return (async (arg0, value) => {
+      let message;
       function tryTrackEditMessageSwipeSend(message_id, channel_id) {
         let guild_id;
         if ("message_swipe" === editActionSource.getEditActionSource(channel_id)) {
@@ -2440,7 +2474,7 @@ let obj17 = {
         c3 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
       } else {
-        let tmp14 = arg0;
+        let tmp38 = value;
         if (tmp4 === 3) {
           if (arg0 === 1) {
             throw value;
@@ -2448,13 +2482,16 @@ let obj17 = {
             let obj3 = { value, done: true };
             return obj3;
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
             let allowed_mentions;
             let isCrossposted;
-            let obj6;
+            let message2;
+            let allTextDisplayContent;
+            let allTextDisplayContent2;
+            let obj7;
             c3 = 2;
             if (0 === c2) {
               if (arg0 === 1) {
@@ -2467,12 +2504,16 @@ let obj17 = {
               } else {
                 allowed_mentions = undefined;
                 isCrossposted = undefined;
-                obj6 = undefined;
-                const tmp8 = tryTrackEditMessageSwipeSend(isCrossposted, allowed_mentions);
-                let obj2 = isCrossposted(c3[82]);
+                message2 = undefined;
+                let closure_3;
+                allTextDisplayContent = undefined;
+                allTextDisplayContent2 = undefined;
+                obj7 = undefined;
+                tryTrackEditMessageSwipeSend(isCrossposted, allowed_mentions);
                 c2 = 1;
+                const obj9 = isCrossposted(c3[83]);
                 c3 = 1;
-                let obj5 = { value: obj2.unarchiveThreadIfNecessary(allowed_mentions), done: false };
+                let obj5 = { value: obj9.unarchiveThreadIfNecessary(allowed_mentions), done: false };
                 return obj5;
               }
             } else if (arg0 === 1) {
@@ -2480,20 +2521,35 @@ let obj17 = {
               throw value;
             } else if (arg0 === 2) {
               c3 = 3;
-              let obj = { value, done: true };
-              return obj;
+              let obj6 = { value, done: true };
+              return obj6;
             } else {
               allowed_mentions = getAllowedMentionsForMessageEdit(closure_129_0, closure_129_1);
               isCrossposted = getIsCrosspostedForMessageEdit(closure_129_0, closure_129_1);
-              obj6 = { channelId: closure_129_0, messageId: closure_129_1, content: closure_129_2, isCrossposted, allowed_mentions, components: closure_129_3 };
-              const obj7 = { type: allowed_mentions(c3[72]).MessageDataType.EDIT, message: obj6 };
-              const enqueue = isCrossposted(c3[72]).enqueue;
-              const tmp30 = isCrossposted(c3[72]);
-              enqueue(obj7, (hasErr) => {
+              message2 = message.getMessage(closure_129_0, closure_129_1);
+              closure_3 = false;
+              if (null != message2) {
+                if (message2.hasFlag(IS_COMPONENTS_V2.IS_COMPONENTS_V2)) {
+                  if (null != closure_129_3) {
+                    let obj = allowed_mentions(c3[84]);
+                    allTextDisplayContent = obj.getAllTextDisplayContent(message2.components);
+                    let tmp17 = allowed_mentions;
+                    let obj2 = allowed_mentions(c3[84]);
+                    allTextDisplayContent2 = obj2.getAllTextDisplayContent(closure_129_3);
+                    closure_3 = allTextDisplayContent !== allTextDisplayContent2;
+                  }
+                }
+                closure_3 = message2.content !== closure_129_2;
+              }
+              obj7 = { channelId: closure_129_0, messageId: closure_129_1, content: closure_129_2, isCrossposted, allowed_mentions, components: closure_129_3 };
+              const tmp32 = isCrossposted(c3[72]);
+              const obj8 = { type: allowed_mentions(c3[72]).MessageDataType.EDIT, message: obj7 };
+              const enqueue = tmp32.enqueue;
+              enqueue(obj8, (hasErr) => {
                 let obj4;
                 let hasItem = !hasErr.hasErr;
                 if (hasItem) {
-                  const AUTOMOD_ERROR_CODES = channelId(dependencyMap[80]).AUTOMOD_ERROR_CODES;
+                  const AUTOMOD_ERROR_CODES = channelId(dependencyMap[81]).AUTOMOD_ERROR_CODES;
                   hasItem = AUTOMOD_ERROR_CODES.has(hasErr.body.code);
                 }
                 if (hasItem) {
@@ -2502,35 +2558,46 @@ let obj17 = {
                   const obj2 = messageId(dependencyMap[43]);
                   obj2.dispatch(obj3);
                 }
-                hasErr = hasErr.hasErr;
-                const AccessibilityAnnouncer = channelId(dependencyMap[83]).AccessibilityAnnouncer;
-                const announce = AccessibilityAnnouncer.announce;
-                const intl = channelId(dependencyMap[45]).intl;
-                const string = intl.string;
-                const t = channelId(dependencyMap[45]).t;
-                if (hasErr) {
-                  announce(string(t.Atp7FP));
-                } else if (hasItem) {
-                  announce(string(t.Hym4ix));
+                if (hasItem) {
+                  const AccessibilityAnnouncer3 = channelId(dependencyMap[85]).AccessibilityAnnouncer;
+                  const announce3 = AccessibilityAnnouncer3.announce;
+                  const intl3 = channelId(dependencyMap[45]).intl;
+                  announce3(intl3.string(channelId(dependencyMap[45]).t.Hym4ix));
                 } else {
-                  announce(string(t["0x1HBD"]));
+                  if (!hasErr.hasErr) {
+                    if (hasErr.ok) {
+                      const AccessibilityAnnouncer = channelId(dependencyMap[85]).AccessibilityAnnouncer;
+                      const announce = AccessibilityAnnouncer.announce;
+                      const intl = channelId(dependencyMap[45]).intl;
+                      announce(intl.string(channelId(dependencyMap[45]).t["0x1HBD"]));
+                      const tmp17 = closure_1_3;
+                      if (tmp17) {
+                        const obj5 = channelId(dependencyMap[86]);
+                        obj5.fireSurveyAction(channelId(dependencyMap[87]).SurveyActionTypes.MESSAGE_EDITED);
+                      }
+                    }
+                  }
+                  const AccessibilityAnnouncer2 = channelId(dependencyMap[85]).AccessibilityAnnouncer;
+                  const announce2 = AccessibilityAnnouncer2.announce;
+                  const intl2 = channelId(dependencyMap[45]).intl;
+                  announce2(intl2.string(channelId(dependencyMap[45]).t.Atp7FP));
                 }
-                let tmp14;
-                const obj5 = endEditMessage;
+                let tmp38;
+                const obj6 = endEditMessage;
                 endEditMessage = endEditMessage.endEditMessage;
                 if (!hasErr.hasErr) {
-                  tmp14 = hasErr;
+                  tmp38 = hasErr;
                 }
-                endEditMessage(channelId, tmp14);
-                const obj6 = { channelId, messageId };
-                obj5.focusMessage(obj6);
+                endEditMessage(channelId, tmp38);
+                const obj7 = { channelId, messageId };
+                obj6.focusMessage(obj7);
               });
               c3 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
-          } catch (tmp12) {
+          } catch (tmp37) {
             c3 = 3;
-            throw tmp12;
+            throw tmp37;
           }
         }
       }
@@ -2555,7 +2622,7 @@ let obj17 = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -2572,7 +2639,7 @@ let obj17 = {
             } else {
               tmp = undefined;
               c2 = 1;
-              const obj2 = tmp4(c3[82]);
+              const obj2 = tmp4(c3[83]);
               c3 = 1;
               const obj5 = { value: obj2.unarchiveThreadIfNecessary(tmp), done: false };
               return obj5;
@@ -2596,7 +2663,7 @@ let obj17 = {
               patch(request);
             }
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp8) {
           c3 = 3;
@@ -2625,7 +2692,7 @@ let obj17 = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -2642,7 +2709,7 @@ let obj17 = {
             } else {
               tmp = undefined;
               c2 = 1;
-              const obj2 = tmp4(c3[82]);
+              const obj2 = tmp4(c3[83]);
               c3 = 1;
               const obj5 = { value: obj2.unarchiveThreadIfNecessary(tmp), done: false };
               return obj5;
@@ -2666,7 +2733,7 @@ let obj17 = {
               patch(request);
             }
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp8) {
           c3 = 3;
@@ -2684,7 +2751,7 @@ let obj17 = {
       let obj7;
       let obj9;
       let v1;
-      const obj3 = id(dependencyMap[82]);
+      const obj3 = id(dependencyMap[83]);
       await obj3.unarchiveThreadIfNecessary(tmp3);
       const HTTP = tmp3(dependencyMap[52]).HTTP;
       const request = { url: closure_1_29.MESSAGE(closure_128_0, closure_128_1), body: obj7, oldFormErrors: true, rejectWithError: obj9.rejectWithMigratedError() };
@@ -2707,10 +2774,10 @@ let obj17 = {
         const obj = id(c3[43]);
         const obj2 = { type: "MESSAGE_DELETE", id, channelId, local };
         const dispatchResult = obj.dispatch(obj2);
-        dispatchResult.then(f145710);
+        dispatchResult.then(f147902);
       }
-      const f145710 = () => {
-        const AccessibilityAnnouncer = channelId(closure_1_3[83]).AccessibilityAnnouncer;
+      const f147902 = () => {
+        const AccessibilityAnnouncer = channelId(closure_1_3[85]).AccessibilityAnnouncer;
         const announce = AccessibilityAnnouncer.announce;
         const intl = channelId(closure_1_3[45]).intl;
         announce(intl.string(channelId(closure_1_3[45]).t.RYMs7s));
@@ -2725,7 +2792,7 @@ let obj17 = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -2746,7 +2813,7 @@ let obj17 = {
               if (tmp4) {
                 dispatchDelete();
               } else {
-                let obj2 = id(c3[82]);
+                let obj2 = id(c3[83]);
                 c2 = 1;
                 c3 = 1;
                 const obj5 = { value: obj2.unarchiveThreadIfNecessary(channelId), done: false };
@@ -2770,11 +2837,11 @@ let obj17 = {
               const obj = id(c3[43]);
               const obj2 = { type: "MESSAGE_DELETE", id, channelId, local };
               const dispatchResult = obj.dispatch(obj2);
-              dispatchResult.then(f145710);
+              dispatchResult.then(f147902);
             });
           }
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp9) {
           c3 = 3;
           throw tmp9;
@@ -2829,8 +2896,8 @@ let obj17 = {
       }
       body = formatToPlainStringResult;
       const obj7 = { title: intl3.string(body(c3[45]).t.Vd1hs6), body, confirmText: intl4.string(body(c3[45]).t.BddRzS) };
-      const show = tmp(c3[85]).show;
-      const tmp27 = tmp(c3[85]);
+      const show = tmp(c3[89]).show;
+      const tmp27 = tmp(c3[89]);
       intl3 = body(c3[45]).intl;
       intl4 = body(c3[45]).intl;
       show(obj7);

@@ -1,10 +1,10 @@
-// Module ID: 19883
-// Function ID: 19884
+// Module ID: 20214
+// Function ID: 20215
 // Name: MessageRequestStoreUtils
 // Dependencies: [11, 2]
 // Exports: sortChannelIds
 
-// Module 19883 (MessageRequestStoreUtils)
+// Module 20214 (MessageRequestStoreUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import size from "module_2" /* 2 */;
 

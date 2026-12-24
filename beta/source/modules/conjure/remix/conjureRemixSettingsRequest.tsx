@@ -1,12 +1,12 @@
-// Module ID: 19288
-// Function ID: 19289
+// Module ID: 19614
+// Function ID: 19615
 // Name: conjureRemixSettingsRequest
-// Dependencies: [1113, 4381, 2]
+// Dependencies: [1114, 4497, 2]
 // Exports: conjureRemixSettingsRequest
 
-// Module 19288 (conjureRemixSettingsRequest)
-import intl2 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
+// Module 19614 (conjureRemixSettingsRequest)
+import intl2 from "intl" /* 1114 */;
+import _modDef4497 from "module_4497" /* 4497 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/remix/conjureRemixSettingsRequest.tsx");
@@ -25,7 +25,7 @@ export function conjureRemixSettingsRequest(projectEvent) {
   if (null != settings_keys) {
     tmp3 = null;
     if (0 !== settings_keys.length) {
-      const obj = { keys: settings_keys, note: intl.string(_modDef4381.F2yVHg) };
+      const obj = { keys: settings_keys, note: intl.string(_modDef4497.F2yVHg) };
       intl = intl2.intl;
       tmp3 = obj;
     }

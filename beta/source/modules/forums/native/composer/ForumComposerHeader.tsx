@@ -1,22 +1,22 @@
-// Module ID: 11095
-// Function ID: 11096
+// Module ID: 11527
+// Function ID: 11528
 // Name: ForumComposerHeader
-// Dependencies: [19, 17, 21, 5244, 575, 5858, 6866, 1113, 6941, 6813, 5762, 6800, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 6020, 7029, 1114, 7104, 6976, 5923, 6963, 2]
 // Exports: default
 
-// Module 11095 (ForumComposerHeader)
+// Module 11527 (ForumComposerHeader)
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useChannelNameDefault from "useChannelName" /* 5858 */;
-import BookCheckIcon from "BookCheckIcon" /* 6800 */;
-import ForumIcon from "ForumIcon" /* 6813 */;
-import Pressables from "Pressables" /* 6866 */;
-import XSmallIcon from "XSmallIcon" /* 6941 */;
+import intl4 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import useChannelNameDefault from "useChannelName" /* 6020 */;
+import BookCheckIcon from "BookCheckIcon" /* 6963 */;
+import ForumIcon from "ForumIcon" /* 6976 */;
+import Pressables from "Pressables" /* 7029 */;
+import XSmallIcon from "XSmallIcon" /* 7104 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -72,8 +72,8 @@ export default function ForumComposerHeader(height) {
   const obj4 = { style: tmp.headerBarText, children: items2 };
   const Text = Text_Text.Text;
   if ("" === title) {
-    const intl2 = tmp7(1113).intl;
-    title = intl2.string(tmp7(1113).t["7EjFCk"]);
+    const intl2 = tmp7(1114).intl;
+    title = intl2.string(tmp7(1114).t["7EjFCk"]);
   }
   items2 = [hasOwnProperty(Text, { lineClamp: 1, ellipsizeMode: "tail", variant: "body-md/semibold", color: "mobile-text-heading-primary", children: title }), hasOwnProperty(Text_Text.Text, { variant: "body-xs/medium", color: "text-default", children: tmp3 })];
   items1[1] = metroRequire(React3, obj4);
@@ -85,8 +85,8 @@ export default function ForumComposerHeader(height) {
   let tmp6Result = null;
   if (length > 0) {
     const obj5 = { accessibilityRole: "button", accessibilityLabel: intl3.string(intl4.t.yR6HwZ), style: tmp.button, onPress: onGuidelinesPress, children: hasOwnProperty(BookCheckIcon.BookCheckIcon, {}) };
-    const PressableOpacity2 = tmp7(6866).PressableOpacity;
-    intl3 = tmp7(1113).intl;
+    const PressableOpacity2 = tmp7(7029).PressableOpacity;
+    intl3 = tmp7(1114).intl;
     tmp6Result = tmp6(PressableOpacity2, obj5);
   }
   items[2] = tmp6Result;

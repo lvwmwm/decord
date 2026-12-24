@@ -1,25 +1,25 @@
-// Module ID: 21094
-// Function ID: 21095
+// Module ID: 21433
+// Function ID: 21434
 // Name: ParentalConsentConnectionScreen
-// Dependencies: [5, 32, 19, 17, 8347, 1389, 8348, 21, 5244, 575, 21086, 21085, 12610, 5771, 20525, 16962, 8346, 504, 16960, 21095, 21081, 5953, 1113, 3247, 5671, 16961, 2125, 21089, 12367, 5761, 21096, 13894, 21097, 5762, 2881, 16963, 2]
+// Dependencies: [5, 32, 19, 17, 8514, 1392, 8515, 21, 5396, 575, 21425, 21424, 13073, 5932, 20815, 17390, 8513, 504, 15776, 21434, 21420, 6114, 1114, 3361, 5832, 17389, 2128, 21428, 12783, 5922, 21435, 14295, 21436, 5923, 2933, 15774, 2]
 // Exports: default
 
-// Module 21094 (ParentalConsentConnectionScreen)
+// Module 21433 (ParentalConsentConnectionScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1113 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import _modDef3247 from "module_3247" /* 3247 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8348 */;
-import shareGuardianConnectLink from "shareGuardianConnectLink" /* 16960 */;
+import intl5 from "intl" /* 1114 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import _modDef3361 from "module_3361" /* 3361 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8515 */;
+import shareGuardianConnectLink from "shareGuardianConnectLink" /* 15776 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
-import UserStore from "UserStore" /* 1389 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8514 */;
+import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c4, closure_2;
@@ -169,7 +169,7 @@ export default function ParentalConsentConnectionScreen() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -219,7 +219,7 @@ export default function ParentalConsentConnectionScreen() {
           c3 = 0;
           closure_128_5(false);
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp30) {
         closure_2 = tmp30;
@@ -240,9 +240,9 @@ export default function ParentalConsentConnectionScreen() {
     let intl2;
     let obj2;
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
-    const obj = { linkCode: str2, expiresAt: parsed, onRefresh: getLinkCode, title: intl.string(_modDef3247.dMMSA0), body: intl2.format(_modDef3247["6GaRTu"], obj2) };
+    const obj = { linkCode: str2, expiresAt: parsed, onRefresh: getLinkCode, title: intl.string(_modDef3361.dMMSA0), body: intl2.format(_modDef3361["6GaRTu"], obj2) };
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(16961, dependencyMap.paths);
+    const tmp2 = asyncRequire(17389, dependencyMap.paths);
     intl = intl5.intl;
     intl2 = intl5.intl;
     obj2 = { link };

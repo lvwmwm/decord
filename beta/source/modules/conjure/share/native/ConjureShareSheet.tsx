@@ -1,21 +1,21 @@
-// Module ID: 13922
-// Function ID: 13923
+// Module ID: 12855
+// Function ID: 12856
 // Name: ConjureShareSheet
-// Dependencies: [19, 17, 21, 5244, 575, 5671, 13923, 7709, 10886, 7652, 1113, 4381, 13927, 5776, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 5832, 11067, 1114, 4497, 7874, 11298, 7815, 12856, 5937, 2]
 // Exports: default
 
-// Module 13922 (ConjureShareSheet)
+// Module 12855 (ConjureShareSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ActionSheet2 from "ActionSheet" /* 7709 */;
-import useConjureSharingModeDefault from "useConjureSharingMode" /* 13923 */;
-import ConjureShareAccessDefault from "ConjureShareAccess" /* 13927 */;
+import intl4 from "intl" /* 1114 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ActionSheet2 from "ActionSheet" /* 7874 */;
+import useConjureSharingModeDefault from "useConjureSharingMode" /* 11067 */;
+import ConjureShareAccessDefault from "ConjureShareAccess" /* 12856 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -38,48 +38,48 @@ let closure_7 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/conjure/share/native/ConjureShareSheet.tsx");
 
 export default function ConjureShareSheet(projectId) {
-  let intl2;
   let intl3;
   let items;
   let items1;
-  let tmp7Result;
+  let tmp8Result;
   projectId = projectId.projectId;
   const tmp = closure_7();
   const tmp4 = useConjureSharingModeDefault(projectId);
   const project = tmp4.project;
-  let tmp5Result = null;
+  const intl = intl4.intl;
+  let tmp7Result = null;
   const obj = { style: tmp.header, children: items };
+  const stringResult = intl.string(_modDef4497.mbybxl);
   const ActionSheet = ActionSheet2.ActionSheet;
   if (null != project) {
     const obj2 = { project, size: "dialog" };
-    tmp5Result = tmp5(tmp2(10886), obj2);
+    tmp7Result = tmp7(tmp2(11298), obj2);
   }
-  items = [tmp5Result, ];
-  const BottomSheetTitleHeader = tmp6(7652).BottomSheetTitleHeader;
-  const intl = tmp6(1113).intl;
-  const formatToPlainString = intl.formatToPlainString;
+  items = [tmp7Result, ];
+  const BottomSheetTitleHeader = tmp5(7815).BottomSheetTitleHeader;
+  const intl2 = tmp5(1114).intl;
+  const formatToPlainString = intl2.formatToPlainString;
   let str;
-  const pgxjO4 = tmp2(4381).pgxjO4;
+  const pgxjO4 = tmp2(4497).pgxjO4;
   if (project != null) {
     str = project.name;
   }
   if (str == null) {
     str = "";
   }
-  const obj3 = { header: hasOwnProperty(View, obj), children: tmp7Result };
-  const obj4 = { title: formatToPlainString(pgxjO4, { app: str }), subtitle: intl2.string(_modDef4381.mbybxl) };
-  intl2 = tmp6(1113).intl;
+  const obj3 = { header: hasOwnProperty(View, obj), children: tmp8Result };
+  const obj4 = { title: formatToPlainString(pgxjO4, { app: str }), subtitle: stringResult };
   items[1] = React3(BottomSheetTitleHeader, obj4);
-  tmp7Result = null;
+  tmp8Result = null;
   if (null != project) {
     const obj5 = { style: tmp.body, children: items1 };
     const obj6 = { project, sharing: tmp4 };
     items1 = [React3(ConjureShareAccessDefault, obj6), ];
     const obj7 = { variant: "primary", text: intl3.string(intl4.t.i4jeWR), onPress: hideShareSheet };
-    const Button = tmp6(5776).Button;
-    intl3 = tmp6(1113).intl;
+    const Button = tmp5(5937).Button;
+    intl3 = tmp5(1114).intl;
     items1[1] = React3(Button, obj7);
-    tmp7Result = tmp7(tmp8, obj5);
+    tmp8Result = tmp8(tmp9, obj5);
   }
   return React3(ActionSheet, obj3);
 };

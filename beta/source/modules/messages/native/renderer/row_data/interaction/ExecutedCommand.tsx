@@ -1,25 +1,25 @@
-// Module ID: 14913
-// Function ID: 14914
+// Module ID: 15306
+// Function ID: 15307
 // Name: ExecutedCommand
-// Dependencies: [17, 1408, 5093, 1389, 1071, 1418, 1416, 6546, 12058, 575, 8314, 6177, 8473, 8475, 12300, 1113, 12272, 2]
+// Dependencies: [17, 1411, 5248, 1392, 1071, 1421, 1419, 6709, 12515, 575, 8481, 6340, 8643, 8645, 11231, 1114, 11198, 2]
 // Exports: createExecutedCommand
 
-// Module 14913 (ExecutedCommand)
+// Module 15306 (ExecutedCommand)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import InteractionTypes from "InteractionTypes" /* 6177 */;
-import useMessageAuthor from "useMessageAuthor" /* 6546 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8314 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8473 */;
-import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8475 */;
-import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 12058 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12272 */;
-import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 12300 */;
-import UserRecord from "UserRecord" /* 1408 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import UserStore from "UserStore" /* 1389 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import InteractionTypes from "InteractionTypes" /* 6340 */;
+import useMessageAuthor from "useMessageAuthor" /* 6709 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8481 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8643 */;
+import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8645 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 11198 */;
+import ActivitiesInTextUtils from "ActivitiesInTextUtils" /* 11231 */;
+import ApplicationInteractionInfoUtils from "ApplicationInteractionInfoUtils" /* 12515 */;
+import UserRecord from "UserRecord" /* 1411 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const processColor = react_native.processColor;
@@ -64,7 +64,7 @@ export function createExecutedCommand(message, channel, roleStyle, forcedTheme, 
       if (channel != null) {
         guildId = channel.getGuildId();
       }
-      tmp7(1418);
+      tmp7(1421);
       if (null != guildMemberAvatar) {
         let guildMemberAvatarSource;
         if (null != guildId) {
@@ -171,9 +171,9 @@ export function createExecutedCommand(message, channel, roleStyle, forcedTheme, 
       if (!result) {
         const tmp17Result18 = ActivitiesInTextUtils;
         const result3 = tmp17Result18.isActivitiesInTextEnabled(channel);
-        const intl = tmp17(1113).intl;
+        const intl = tmp17(1114).intl;
         const formatToParts = intl.formatToParts;
-        const t = tmp17(1113).t;
+        const t = tmp17(1114).t;
         if (result3) {
           const prop = t["R/mrBi"];
           const obj10 = { activityTextOnClick: obj11 };
@@ -196,10 +196,10 @@ export function createExecutedCommand(message, channel, roleStyle, forcedTheme, 
       const tmp17Result19 = AppLauncherUtils;
       result4 = tmp17Result19.formatPrimaryEntryPointCommandName(displayName);
     }
-    const intl2 = tmp17(1113).intl;
+    const intl2 = tmp17(1114).intl;
     const formatToParts2 = intl2.formatToParts;
     const obj15 = { commandName: result4, commandNameOnClick: obj16 };
-    const SSrolr = tmp17(1113).t.SSrolr;
+    const SSrolr = tmp17(1114).t.SSrolr;
     const merged2 = Object.assign(obj5);
     if (null == channel) {
       obj16 = {};
@@ -210,10 +210,10 @@ export function createExecutedCommand(message, channel, roleStyle, forcedTheme, 
     }
     formatToPartsResult = formatToParts2(SSrolr, obj15);
     if (null != tmp25) {
-      const intl3 = tmp17(1113).intl;
+      const intl3 = tmp17(1114).intl;
       const formatToParts3 = intl3.formatToParts;
       const obj18 = { commandName: result4, commandNameOnClick: {}, targetUsername: tmp17Result20.getUserAuthor(tmp25, channel).nick, targetUsernameOnClick: obj19 };
-      const mqKdCM = tmp17(1113).t.mqKdCM;
+      const mqKdCM = tmp17(1114).t.mqKdCM;
       const merged3 = Object.assign(obj5);
       let id3;
       tmp17Result20 = useMessageAuthor;

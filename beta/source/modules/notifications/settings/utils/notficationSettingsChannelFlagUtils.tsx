@@ -1,19 +1,19 @@
-// Module ID: 11799
-// Function ID: 11800
+// Module ID: 12219
+// Function ID: 12220
 // Name: notficationSettingsChannelFlagUtils
-// Dependencies: [6100, 6101, 1081, 7621, 10991, 7616, 2]
+// Dependencies: [6263, 6264, 1081, 7784, 11424, 7779, 2]
 // Exports: updateChannelUnreadSetting
 
-// Module 11799 (notficationSettingsChannelFlagUtils)
+// Module 12219 (notficationSettingsChannelFlagUtils)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import ReadStateConstants from "ReadStateConstants" /* 6101 */;
-import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7621 */;
-import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 10991 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
+import ReadStateConstants from "ReadStateConstants" /* 6264 */;
+import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7784 */;
+import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 11424 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
 import size from "module_2" /* 2 */;
 
 let tmp4;
-const NotificationSettingsUtils = tmp4(7616);
+const NotificationSettingsUtils = tmp4(7779);
 const UnreadSetting = ReadStateConstants.UnreadSetting;
 const constants = UserSettingsConstants.ChannelNotificationSettingsFlags;
 let result = size.fileFinishedImporting("modules/notifications/settings/utils/notficationSettingsChannelFlagUtils.tsx");

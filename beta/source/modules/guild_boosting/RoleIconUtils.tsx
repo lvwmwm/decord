@@ -1,15 +1,15 @@
-// Module ID: 7700
-// Function ID: 7701
+// Module ID: 7865
+// Function ID: 7866
 // Name: RoleIconUtils
-// Dependencies: [1071, 1381, 5190, 1450, 1416, 2]
+// Dependencies: [1071, 1383, 5342, 1453, 1419, 2]
 // Exports: canGuildUseRoleIcons, getRoleIconData, isRoleIconAssetUrl, replaceRoleIconSourceSize
 
-// Module 7700 (RoleIconUtils)
-import AvatarUtils from "AvatarUtils" /* 1416 */;
-import ImageLoaderUtils from "ImageLoaderUtils" /* 1450 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
+// Module 7865 (RoleIconUtils)
+import AvatarUtils from "AvatarUtils" /* 1419 */;
+import ImageLoaderUtils from "ImageLoaderUtils" /* 1453 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5342 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
 let c3;

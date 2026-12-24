@@ -1,15 +1,15 @@
-// Module ID: 6977
-// Function ID: 6978
+// Module ID: 7140
+// Function ID: 7141
 // Name: TextField
-// Dependencies: [19, 21, 6978, 6979, 6983, 6988, 6992, 2]
+// Dependencies: [19, 21, 7141, 7142, 7146, 7151, 7155, 2]
 // Exports: TextField
 
-// Module 6977 (TextField)
+// Module 7140 (TextField)
 import Fragment from "Fragment" /* 21 */;
-import useTextField from "useTextField" /* 6978 */;
-import useInputClearButton from "useInputClearButton" /* 6979 */;
-import useInputRevealButton from "useInputRevealButton" /* 6983 */;
-import useInputAttachments from "useInputAttachments" /* 6988 */;
+import useTextField from "useTextField" /* 7141 */;
+import useInputClearButton from "useInputClearButton" /* 7142 */;
+import useInputRevealButton from "useInputRevealButton" /* 7146 */;
+import useInputAttachments from "useInputAttachments" /* 7151 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -44,7 +44,7 @@ export function TextField(ref) {
   const tmp2Result = useInputAttachments;
   const inputAttachments = tmp2Result.useInputAttachments(merged, tmp7);
   ({ leading, trailing, inputStyle } = inputAttachments);
-  const BaseTextField = tmp2(6992).BaseTextField;
+  const BaseTextField = tmp2(7155).BaseTextField;
   const merged1 = Object.assign(inputProps);
   return <BaseTextField ref={innerRef} leading={leading} trailing={trailing} inputStyle={inputStyle} />;
 }

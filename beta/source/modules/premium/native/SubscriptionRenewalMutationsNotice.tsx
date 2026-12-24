@@ -1,21 +1,21 @@
-// Module ID: 10349
-// Function ID: 10350
+// Module ID: 10543
+// Function ID: 10544
 // Name: SubscriptionRenewalMutationsNotice
-// Dependencies: [19, 17, 2177, 21, 5244, 575, 6103, 1188, 1113, 2180, 10350, 2]
+// Dependencies: [19, 17, 2180, 21, 5396, 575, 6266, 1189, 1114, 2183, 10544, 2]
 // Exports: default
 
-// Module 10349 (SubscriptionRenewalMutationsNotice)
+// Module 10543 (SubscriptionRenewalMutationsNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2177 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
-import LegacyTokens from "LegacyTokens" /* 6103 */;
-import UndoPendingPlanChangeButtonDefault from "UndoPendingPlanChangeButton" /* 10350 */;
+import intl2 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import SubscriptionPlanRecord from "SubscriptionPlanRecord" /* 2180 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
+import LegacyTokens from "LegacyTokens" /* 6266 */;
+import UndoPendingPlanChangeButtonDefault from "UndoPendingPlanChangeButton" /* 10544 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -24,7 +24,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp5;
-const PremiumUtils = tmp5(2180);
+const PremiumUtils = tmp5(2183);
 const View = react_native.View;
 const isNoneSubscription = SubscriptionPlanRecord.isNoneSubscription;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);

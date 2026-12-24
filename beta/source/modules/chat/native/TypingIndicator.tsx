@@ -1,28 +1,28 @@
-// Module ID: 12989
-// Function ID: 12990
+// Module ID: 13450
+// Function ID: 13451
 // Name: TypingIndicator
-// Dependencies: [19, 17, 9944, 5765, 6119, 9986, 12484, 1389, 1071, 21, 12483, 504, 5244, 575, 12487, 12990, 5857, 1258, 7667, 7694, 12991, 12992, 1659, 5753, 5304, 5773, 5779, 13002, 1188, 5762, 13006, 2]
+// Dependencies: [19, 17, 10135, 5926, 6282, 10177, 12947, 1392, 1071, 21, 12946, 504, 5396, 575, 12950, 13451, 6019, 1259, 13452, 7832, 7859, 13454, 1662, 5914, 5429, 5934, 5940, 13464, 1189, 5923, 13468, 2]
 // Exports: hasTypingIndicatorContent, useTypingUserIdsForDisplay
 
-// Module 12989 (TypingIndicator)
+// Module 13450 (TypingIndicator)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import native from "native" /* 5304 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 9944 */;
-import SlowmodeStore from "SlowmodeStore" /* 9986 */;
-import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 12990 */;
-import CustomTypingIndicatorAnalytics from "CustomTypingIndicatorAnalytics" /* 12991 */;
-import openCustomTypingIndicatorAnnounceActionSheet from "openCustomTypingIndicatorAnnounceActionSheet" /* 12992 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import native from "native" /* 5429 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6019 */;
+import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10135 */;
+import SlowmodeStore from "SlowmodeStore" /* 10177 */;
+import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13451 */;
+import getViewedTypingIndicatorStyleAnalyticsDefault from "getViewedTypingIndicatorStyleAnalytics" /* 13452 */;
+import openCustomTypingIndicatorAnnounceActionSheet from "openCustomTypingIndicatorAnnounceActionSheet" /* 13454 */;
 import react from "react" /* 19 */;
-import DevSettingsStore from "DevSettingsStore" /* 5765 */;
-import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6119 */;
-import TypingStore from "TypingStore" /* 12484 */;
-import UserStore from "UserStore" /* 1389 */;
+import DevSettingsStore from "DevSettingsStore" /* 5926 */;
+import RawGuildEmojiStore from "RawGuildEmojiStore" /* 6282 */;
+import TypingStore from "TypingStore" /* 12947 */;
+import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let currentUser;
@@ -30,8 +30,8 @@ let currentUser;
 let closure_12;
 let closure_14;
 let map1;
-const f104983 = () => DevSettingsStore.get("preview_own_typing_indicator");
-const f104984 = () => {
+const f107525 = () => DevSettingsStore.get("preview_own_typing_indicator");
+const f107526 = () => {
   currentUser = currentUser.getCurrentUser();
   let id;
   if (currentUser != null) {
@@ -50,12 +50,12 @@ function TypingIndicatorInner(channel) {
   let tmp22;
   let tmp23;
   let tmp24;
+  let tmp26;
   let tmp27;
   let tmp28;
   let tmp29;
   let tmp30;
-  let tmp31;
-  let tmp34Result;
+  let tmp33Result;
   let transitionState;
   let typingUserIds;
   channel = channel.channel;
@@ -63,6 +63,7 @@ function TypingIndicatorInner(channel) {
   const cleanUp = channel.cleanUp;
   let stateFromStoresObject;
   let closure_6;
+  let closure_7;
   let analyticsLocations;
   let sharedValue;
   let sharedValue1;
@@ -73,12 +74,12 @@ function TypingIndicatorInner(channel) {
   let obj2 = { channelId: channel.id, guildId: channel.getGuildId(), typingUserIds };
   const tmp5 = transitionState(cleanUp[14]);
   const tmp5Result = tmp5(obj2);
-  let style_owner_user_id = null;
+  let first = null;
   if (1 === typingUserIds.length) {
-    style_owner_user_id = typingUserIds[0];
+    first = typingUserIds[0];
   }
-  const items1 = [sharedValue1, UserStore, analyticsLocations];
-  const items2 = [style_owner_user_id, stateFromStores, channel];
+  const items1 = [sharedValue, sharedValue1, closure_7];
+  const items2 = [first, stateFromStores, channel];
   const tmpResult = tmp(cleanUp[11]);
   stateFromStoresObject = tmpResult.useStateFromStoresObject(items1, () => {
     let obj2;
@@ -118,37 +119,34 @@ function TypingIndicatorInner(channel) {
     }
   }, items2);
   closure_6 = tmp9;
+  closure_7 = stateFromStores.useEffectEvent(() => {
+    const config = stateFromStoresObject.config;
+    const tmp = null != config && null != first;
+    if (tmp) {
+      const obj = AnalyticsUtilsDefault;
+      obj.track(AnalyticEvents.TYPING_INDICATOR_STYLE_SEEN, getViewedTypingIndicatorStyleAnalyticsDefault(channel, first, config));
+    }
+  });
   const items3 = [tmp9, , ];
   ({ id: arr4[1], type: arr4[2] } = channel);
   const effect = stateFromStores.useEffect(() => {
     const tmp = closure_6;
     if (tmp) {
-      const obj3 = { channel_id: null, channel_type: null };
-      ({ id: obj2.channel_id, type: obj2.channel_type } = channel);
-      const obj = AnalyticsUtilsDefault;
-      obj.track(AnalyticEvents.TYPING_INDICATOR_STYLE_SEEN, obj3);
+      closure_7();
     }
   }, items3);
-  const tmp4Result = transitionState(cleanUp[18]);
-  analyticsLocations = tmp4Result(tmp4(tmp2[19]).CHAT_TYPING_INDICATOR).analyticsLocations;
-  const items4 = [stateFromStoresObject, style_owner_user_id, , , ];
-  ({ id: arr5[2], type: arr5[3] } = channel);
-  items4[4] = analyticsLocations;
+  const tmp4Result = transitionState(cleanUp[19]);
+  analyticsLocations = tmp4Result(tmp4(tmp2[20]).CHAT_TYPING_INDICATOR).analyticsLocations;
+  const items4 = [stateFromStoresObject, first, channel, analyticsLocations];
   const callback = stateFromStores.useCallback(() => {
     const config = stateFromStoresObject.config;
-    const tmp = null != config && null != style_owner_user_id;
+    const tmp = null != config && null != first;
     if (tmp) {
-      const obj = { channel_id: null, channel_type: null, style_owner_user_id };
-      ({ id: obj.channel_id, type: obj.channel_type } = channel);
-      const track = AnalyticsUtilsDefault.track;
-      const TYPING_INDICATOR_STYLE_CLICKED = AnalyticEvents.TYPING_INDICATOR_STYLE_CLICKED;
-      AnalyticsUtilsDefault;
-      const obj2 = CustomTypingIndicatorAnalytics;
-      const merged = Object.assign(obj2.getTypingIndicatorStyleAnalytics(config));
-      track(TYPING_INDICATOR_STYLE_CLICKED, obj);
+      const obj = AnalyticsUtilsDefault;
+      obj.track(AnalyticEvents.TYPING_INDICATOR_STYLE_CLICKED, getViewedTypingIndicatorStyleAnalyticsDefault(channel, first, config));
     }
-    const obj3 = openCustomTypingIndicatorAnnounceActionSheet;
-    const result = obj3.openCustomTypingIndicatorAnnounceActionSheet(analyticsLocations);
+    const obj2 = openCustomTypingIndicatorAnnounceActionSheet;
+    const result = obj2.openCustomTypingIndicatorAnnounceActionSheet(analyticsLocations);
   }, items4);
   const tmpResult6 = tmp(cleanUp[22]);
   sharedValue = tmpResult6.useSharedValue(undefined);
@@ -207,15 +205,14 @@ function TypingIndicatorInner(channel) {
   TypingIndicatorTsx2.__workletHash = 3866076667250;
   TypingIndicatorTsx2.__initData = tmp21;
   const animatedReaction = useAnimatedReaction(TypingIndicatorTsx1, TypingIndicatorTsx2);
-  const items11 = [closure_18, sharedValue, sharedValue1, transitionState, ];
-  const useAnimatedStyle = tmp(tmp2[22]).useAnimatedStyle;
-  tmp(cleanUp[22]);
-  items11[4] = tmp(cleanUp[24]).TransitionStates;
+  const YEETED = tmp(tmp2[24]).TransitionStates.YEETED;
+  const items11 = [closure_18, sharedValue, sharedValue1, transitionState, YEETED];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   let c3;
-  [tmp27, tmp28, tmp29, tmp30, tmp31] = items11;
+  [tmp26, tmp27, tmp28, tmp29, tmp30] = items11;
+  const tmpResult10 = tmp(cleanUp[22]);
   class TypingIndicatorTsx3 {
     constructor() {
       let height;
@@ -237,39 +234,39 @@ function TypingIndicatorInner(channel) {
       return obj2;
     }
   }
-  const items12 = [tmp28, tmp29, tmp30, tmp31];
+  const items12 = [tmp27, tmp28, tmp29, tmp30];
   TypingIndicatorTsx3.__closure = items12;
-  TypingIndicatorTsx3.__workletHash = 15288723177178;
-  TypingIndicatorTsx3.__initData = tmp27;
-  const animatedStyle = useAnimatedStyle(TypingIndicatorTsx3);
-  let obj3 = { style: items13, onLayout: callback1, children: closure_14(style_owner_user_id, obj4) };
+  TypingIndicatorTsx3.__workletHash = 9477893416120;
+  TypingIndicatorTsx3.__initData = tmp26;
+  const animatedStyle = tmpResult10.useAnimatedStyle(TypingIndicatorTsx3);
+  let obj3 = { style: items13, onLayout: callback1, children: closure_14(first, obj4) };
   items13 = [tmp15.typingWrapper, animatedStyle];
   obj4 = { style: tmp15.wrapperHoriz, children: items15 };
-  const obj5 = { style: tmp15.horiz, children: tmp34Result };
+  const obj5 = { style: tmp15.horiz, children: tmp33Result };
   View = tmp4(tmp2[22]).View;
   if (null != stateFromStoresObject.config) {
     const obj6 = { config: null, username: null, onPress: callback };
-    ({ config: obj12.config, name: obj12.username } = stateFromStoresObject);
-    tmp34Result = tmp33(tmp4(tmp2[27]), obj6);
+    ({ config: obj13.config, name: obj13.username } = stateFromStoresObject);
+    tmp33Result = tmp32(tmp4(tmp2[27]), obj6);
   } else {
-    let tmp33Result3 = null;
-    const tmp36 = closure_13;
+    let tmp32Result3 = null;
+    const tmp35 = closure_13;
     if (null != tmp5Result) {
-      tmp33Result3 = tmp33(tmp(tmp2[28]).Ellipsis, {});
+      tmp32Result3 = tmp32(tmp(tmp2[28]).Ellipsis, {});
     }
     const obj7 = { children: items14 };
-    items14 = [tmp33Result3, ];
+    items14 = [tmp32Result3, ];
     const obj8 = { style: tmp15.text, lineClamp: 1, maxFontSizeMultiplier: 2, variant: "body-xs/medium", color: "interactive-text-default", includeFontPadding: true, ellipsizeMode: "tail", children: tmp5Result };
     items14[1] = closure_12(tmp(cleanUp[29]).Text, obj8);
-    tmp34Result = tmp34(tmp36, obj7);
+    tmp33Result = tmp33(tmp35, obj7);
   }
-  items15 = [closure_12(style_owner_user_id, obj5), ];
-  let tmp33Result4 = null;
+  items15 = [closure_12(first, obj5), ];
+  let tmp32Result4 = null;
   if (channel.rateLimitPerUser > 0) {
-    const obj9 = { channel, hasTypingText: null != tmp5Result, slowmodeType: sharedValue.SendMessage };
-    tmp33Result4 = tmp33(tmp4(tmp2[30]), obj9);
+    const obj9 = { channel, hasTypingText: null != tmp5Result, slowmodeType: analyticsLocations.SendMessage };
+    tmp32Result4 = tmp32(tmp4(tmp2[30]), obj9);
   }
-  items15[1] = tmp33Result4;
+  items15[1] = tmp32Result4;
   return closure_12(View, obj3);
 }
 function renderTypingIndicator(arg0, arg1, transitionState, cleanUp) {
@@ -290,7 +287,7 @@ let closure_15 = createStyles.createStyles((arg0) => {
 });
 let closure_16 = { code: "(function TypingIndicatorTsx1(){let[typingIndicatorLayout]=this.__closure;return typingIndicatorLayout.get();})" };
 let closure_17 = { code: "(function TypingIndicatorTsx2(current,prev){let[translateYValue,withSpring,springStandard]=this.__closure;if(current===prev)return;if(current==null)return;if(current.y.toFixed(2)!==current.height.toFixed(2))return;translateYValue.set(withSpring(-current.height,springStandard,'respect-motion-settings'));})" };
-let closure_18 = { code: "(function TypingIndicatorTsx3(){let[typingIndicatorLayout,translateYValue,transitionState,TransitionStates]=this.__closure;const layout=typingIndicatorLayout.get();return{opacity:translateYValue.get()===0||transitionState===TransitionStates.YEETED?0:1,top:layout===null||layout===void 0?void 0:layout.height,transform:[{translateY:translateYValue.get()}]};})" };
+let closure_18 = { code: "(function TypingIndicatorTsx3(){let[typingIndicatorLayout,translateYValue,transitionState,workletTransitionStatesYeeted]=this.__closure;const layout=typingIndicatorLayout.get();return{opacity:translateYValue.get()===0||transitionState===workletTransitionStatesYeeted?0:1,top:layout===null||layout===void 0?void 0:layout.height,transform:[{translateY:translateYValue.get()}]};})" };
 const memoResult = react.memo(function TypingIndicator(channel) {
   channel = channel.channel;
   let tmp = closure_5(channel.screenIndex);
@@ -302,10 +299,10 @@ const memoResult = react.memo(function TypingIndicator(channel) {
   typingUserIds = obj.useTypingUserIds(id, 4);
   let items = [DevSettingsStore];
   const obj2 = typingUserIds(stateFromStores1[11]);
-  const stateFromStores = obj2.useStateFromStores(items, f104983);
+  const stateFromStores = obj2.useStateFromStores(items, f107525);
   const items1 = [UserStore];
   const obj3 = typingUserIds(stateFromStores1[11]);
-  stateFromStores1 = obj3.useStateFromStores(items1, f104984);
+  stateFromStores1 = obj3.useStateFromStores(items1, f107526);
   const items2 = [stateFromStores, stateFromStores1, typingUserIds];
   const memo = react.useMemo(() => {
     const tmp = stateFromStores;
@@ -353,10 +350,10 @@ export function useTypingUserIdsForDisplay(id, arg1) {
   typingUserIds = obj.useTypingUserIds(id, arg1);
   const items = [DevSettingsStore];
   const obj2 = typingUserIds(stateFromStores1[11]);
-  const stateFromStores = obj2.useStateFromStores(items, f104983);
+  const stateFromStores = obj2.useStateFromStores(items, f107525);
   const items1 = [UserStore];
   const obj3 = typingUserIds(stateFromStores1[11]);
-  stateFromStores1 = obj3.useStateFromStores(items1, f104984);
+  stateFromStores1 = obj3.useStateFromStores(items1, f107526);
   const items2 = [stateFromStores, stateFromStores1, typingUserIds];
   return react.useMemo(() => {
     const tmp = stateFromStores;

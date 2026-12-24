@@ -1,16 +1,16 @@
-// Module ID: 10848
-// Function ID: 10849
+// Module ID: 11050
+// Function ID: 11051
 // Name: conjureVoiceChannelPin
-// Dependencies: [5, 5093, 5176, 1071, 572, 7823, 8277, 2]
+// Dependencies: [5, 5248, 5328, 1071, 572, 7991, 8442, 2]
 // Exports: parseVoiceChannelPinOutcome, pinVoiceChannel, resolveVoiceChannelPin
 
-// Module 10848 (conjureVoiceChannelPin)
+// Module 11050 (conjureVoiceChannelPin)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7823 */;
-import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8277 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7991 */;
+import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8442 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -39,7 +39,7 @@ let obj = function _pinVoiceChannel() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;

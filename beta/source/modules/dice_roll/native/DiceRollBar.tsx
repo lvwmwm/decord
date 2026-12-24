@@ -1,19 +1,19 @@
-// Module ID: 13390
-// Function ID: 13391
+// Module ID: 13795
+// Function ID: 13796
 // Name: DiceRollBar
-// Dependencies: [19, 17, 5245, 12984, 21, 5244, 575, 504, 1659, 5788, 1188, 13391, 8766, 5762, 2]
+// Dependencies: [19, 17, 5397, 13445, 21, 5396, 575, 504, 1662, 5949, 1189, 13796, 8952, 5923, 2]
 // Exports: default
 
-// Module 13390 (DiceRollBar)
+// Module 13795 (DiceRollBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import DiceRollStore from "DiceRollStore" /* 12984 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import DiceRollStore from "DiceRollStore" /* 13445 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let duration, set, set2;
@@ -90,9 +90,9 @@ export default function DiceRollBar(channelId) {
       const tmp2 = stateFromStores;
       if (!tmp2) {
         set = sharedValue2.set;
-        const withRepeat = _mod1659.withRepeat;
-        _mod1659;
-        const obj = { duration: 800, easing: _mod1659.Easing.linear };
+        const withRepeat = _mod1662.withRepeat;
+        _mod1662;
+        const obj = { duration: 800, easing: _mod1662.Easing.linear };
         const withTiming = timing_timing.withTiming;
         timing_timing;
         const result = set(withRepeat(withTiming(360, obj), -1, false));

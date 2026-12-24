@@ -1,9 +1,9 @@
-// Module ID: 6867
-// Function ID: 6868
+// Module ID: 7030
+// Function ID: 7031
 // Name: StyleSheetUtils
 // Dependencies: [2]
 
-// Module 6867 (StyleSheetUtils)
+// Module 7030 (StyleSheetUtils)
 import size from "module_2" /* 2 */;
 
 let getStyleProp;

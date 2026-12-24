@@ -1,29 +1,29 @@
-// Module ID: 21036
-// Function ID: 21037
+// Module ID: 21375
+// Function ID: 21376
 // Name: NativeExperimentBridgeManager
-// Dependencies: [5, 17, 1248, 2196, 502, 8955, 1381, 11655, 9838, 504, 9837, 1258, 21037, 1287, 7620, 2]
+// Dependencies: [5, 17, 1249, 2199, 502, 9142, 1383, 12075, 10029, 504, 10028, 1259, 21376, 1289, 7783, 2]
 
-// Module 21036 (NativeExperimentBridgeManager)
+// Module 21375 (NativeExperimentBridgeManager)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 9837 */;
-import react_nativeDefault from "react-native" /* 9838 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21037 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 10028 */;
+import react_nativeDefault from "react-native" /* 10029 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21376 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaPlaybackExperiment_mod from "MediaPlaybackExperiment" /* 8955 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import MediaPlaybackExperiment_mod from "MediaPlaybackExperiment" /* 9142 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2, result;
 
 let tmp;
-const YYTextReplacementExperiment = tmp(11655);
+const YYTextReplacementExperiment = tmp(12075);
 function initializeExperiments() {
   return obj(...arguments);
 }
@@ -40,7 +40,7 @@ function syncYYTextReplacementExperiment() {
         tmp7 = result !== result;
       }
       if (tmp7) {
-        const tmp5Result = tmp5(9838);
+        const tmp5Result = tmp5(10029);
         const result1 = tmp5Result.setShouldEnableYYTextReplacement(result);
       }
     }
@@ -58,7 +58,7 @@ let headers = function _initializeExperiments() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -89,7 +89,7 @@ let headers = function _initializeExperiments() {
           c9 = true;
           closure_128_10();
           c2 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp9) {
         c2 = 3;
@@ -112,7 +112,7 @@ function updateIOSExperiments() {
         tmp7 = result !== result;
       }
       if (tmp7) {
-        const tmp5Result = tmp5(9838);
+        const tmp5Result = tmp5(10029);
         const result1 = tmp5Result.setShouldEnableYYTextReplacement(result);
       }
     }

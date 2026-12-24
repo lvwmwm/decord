@@ -1,11 +1,11 @@
-// Module ID: 11507
-// Function ID: 11508
+// Module ID: 11927
+// Function ID: 11928
 // Name: useMediaKeyboardItemsPerRow
-// Dependencies: [19, 5419, 2]
+// Dependencies: [19, 5546, 2]
 // Exports: useMediaKeyboardItemsPerRow
 
-// Module 11507 (useMediaKeyboardItemsPerRow)
-import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5419 */;
+// Module 11927 (useMediaKeyboardItemsPerRow)
+import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5546 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

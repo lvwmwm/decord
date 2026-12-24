@@ -1,17 +1,17 @@
-// Module ID: 11128
-// Function ID: 11129
+// Module ID: 11559
+// Function ID: 11560
 // Name: ShinyButton
-// Dependencies: [19, 21, 5244, 575, 5777, 1188, 11129, 2]
+// Dependencies: [19, 21, 5396, 575, 5938, 1189, 11560, 2]
 // Exports: default
 
-// Module 11128 (ShinyButton)
+// Module 11559 (ShinyButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import BaseTextButton2 from "BaseTextButton" /* 5777 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11129 */;
+import native from "native" /* 1189 */;
+import BaseTextButton2 from "BaseTextButton" /* 5938 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11560 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -43,7 +43,7 @@ export default function ShinyButton(style) {
   const BaseTextButton = BaseTextButton2.BaseTextButton;
   if (!loading) {
     const obj2 = { size: native.Icon.Sizes.REFRESH_SMALL_16, source: AssetRegistryDefault, style: items1 };
-    const Icon = tmp4(1188).Icon;
+    const Icon = tmp4(1189).Icon;
     items1 = [tmp2.sparkleIcon, ];
     if (disabled) {
       disabled = tmp2.disabled;

@@ -1,11 +1,11 @@
-// Module ID: 9672
-// Function ID: 9673
+// Module ID: 9863
+// Function ID: 9864
 // Name: outbound_promotion_popover
-// Dependencies: [32, 1198, 9645, 2]
+// Dependencies: [32, 1199, 9836, 2]
 
-// Module 9672 (outbound_promotion_popover)
-import _mod1198 from "module_1198" /* 1198 */;
-import theme_aware_asset from "theme_aware_asset" /* 9645 */;
+// Module 9863 (outbound_promotion_popover)
+import _mod1199 from "module_1199" /* 1199 */;
+import theme_aware_asset from "theme_aware_asset" /* 9836 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -15,7 +15,7 @@ let tmp;
 function T() {
   return theme_aware_asset.ThemeAwareAsset;
 }
-const MessageType = _mod1198.MessageType;
+const MessageType = _mod1199.MessageType;
 class OutboundPromotionPopover$Type extends MessageType {
   constructor() {
     const items = [];
@@ -28,9 +28,9 @@ class OutboundPromotionPopover$Type extends MessageType {
     const obj = {};
     const _Object = Object;
     const obj2 = { enumerable: false, value: this };
-    _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, obj2);
+    _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, obj2);
     if (undefined !== partialSettings) {
-      const tmpResult = _mod1198;
+      const tmpResult = _mod1199;
       const result = tmpResult.reflectionMergePartial(this, obj, partialSettings);
     }
     return obj;
@@ -68,7 +68,7 @@ class OutboundPromotionPopover$Type extends MessageType {
             let skipResult = pos.skip(tmp6);
             if (false !== onRead) {
               if (true === onRead) {
-                onRead = _mod1198.UnknownFieldHandler.onRead;
+                onRead = _mod1199.UnknownFieldHandler.onRead;
               }
               let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
             }
@@ -83,14 +83,14 @@ class OutboundPromotionPopover$Type extends MessageType {
       const ThemeAwareAsset = theme_aware_asset.ThemeAwareAsset;
       internalBinaryWrite = ThemeAwareAsset.internalBinaryWrite;
       asset = asset.asset;
-      const tagResult = tag.tag(1, _mod1198.WireType.LengthDelimited);
+      const tagResult = tag.tag(1, _mod1199.WireType.LengthDelimited);
       const internalBinaryWriteResult = internalBinaryWrite(asset, tagResult.fork(), writeUnknownFields);
       const joined = internalBinaryWriteResult.join();
     }
     let onWrite = writeUnknownFields.writeUnknownFields;
     if (false !== onWrite) {
       if (1 == onWrite) {
-        onWrite = _mod1198.UnknownFieldHandler.onWrite;
+        onWrite = _mod1199.UnknownFieldHandler.onWrite;
       }
       const self = this;
       onWrite(this.typeName, asset, tag);

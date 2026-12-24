@@ -1,10 +1,10 @@
 // Module ID: 4636
 // Function ID: 4637
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 4636 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/intelligence_layer/search", scales: [1], hash: "60af52011985d9b9d318df776245f864", name: "SmartSearch.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9zdGFnZV9jaGFubmVscw==", scales: [1], hash: "11ed5fe24f096f7df84b8d58f7f35227", name: "fi.messages.11ed5fe24f096f7df84b8d58f7f35227.compiled.messages", type: "jsona" });

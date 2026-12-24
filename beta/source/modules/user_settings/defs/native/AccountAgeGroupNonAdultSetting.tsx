@@ -1,17 +1,17 @@
-// Module ID: 16795
-// Function ID: 16796
+// Module ID: 17225
+// Function ID: 17226
 // Name: AccountAgeGroupNonAdultSetting
-// Dependencies: [8486, 8040, 5898, 5888, 1113, 5901, 16747, 11884, 2]
+// Dependencies: [8656, 8205, 6060, 6050, 1114, 6063, 17177, 12305, 2]
 
-// Module 16795 (AccountAgeGroupNonAdultSetting)
-import intl3 from "intl" /* 1113 */;
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5888 */;
-import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 5898 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5901 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8040 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 16747 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+// Module 17225 (AccountAgeGroupNonAdultSetting)
+import intl3 from "intl" /* 1114 */;
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6050 */;
+import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6060 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6063 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8205 */;
+import SettingsConstants from "SettingsConstants" /* 8656 */;
+import AgeNoticeSettingsPredicate from "AgeNoticeSettingsPredicate" /* 17177 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
@@ -27,8 +27,8 @@ let obj = {
     const intl = intl3.intl;
     let stringResult = intl.string(intl3.t.lKDPGA);
     if (isAgeVerified) {
-      const intl2 = tmp(1113).intl;
-      stringResult = intl2.string(tmp(1113).t.sK0dmH);
+      const intl2 = tmp(1114).intl;
+      stringResult = intl2.string(tmp(1114).t.sK0dmH);
     }
     return stringResult;
   },

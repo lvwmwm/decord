@@ -1,22 +1,22 @@
-// Module ID: 12993
-// Function ID: 12994
+// Module ID: 13455
+// Function ID: 13456
 // Name: CustomTypingIndicatorAnnounceActionSheet
-// Dependencies: [32, 19, 17, 1071, 5090, 21, 1402, 1113, 4383, 12990, 5244, 575, 7667, 7694, 5073, 5076, 8274, 7653, 7625, 7658, 12994, 12995, 12996, 12997, 12998, 12999, 13000, 13001, 1188, 5762, 5776, 2]
+// Dependencies: [32, 19, 17, 1071, 5243, 21, 1405, 1114, 4499, 13451, 5396, 575, 7832, 7859, 5229, 5232, 8439, 7816, 7788, 7821, 13456, 13457, 13458, 13459, 13460, 13461, 13462, 13463, 1189, 5923, 5937, 2]
 // Exports: default
 
-// Module 12993 (CustomTypingIndicatorAnnounceActionSheet)
+// Module 13455 (CustomTypingIndicatorAnnounceActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import user from "user" /* 1402 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5073 */;
-import dismissible_content from "dismissible_content" /* 5076 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import openUserSettings from "openUserSettings" /* 8274 */;
+import user from "user" /* 1405 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5229 */;
+import dismissible_content from "dismissible_content" /* 5232 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import openUserSettings from "openUserSettings" /* 8439 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -52,12 +52,15 @@ export default function CustomTypingIndicatorAnnounceActionSheet(markAsDismissed
   let constants;
   let formatToPlainString;
   let intl;
+  let intl10;
   let intl2;
   let intl3;
   let intl4;
   let intl5;
   let intl6;
   let intl7;
+  let intl8;
+  let intl9;
   let items10;
   let items11;
   let items12;
@@ -120,15 +123,15 @@ export default function CustomTypingIndicatorAnnounceActionSheet(markAsDismissed
     intl3 = markAsDismissed(tmp4[7]).intl;
     tmp12 = obj2;
   } else if ("new_presets" === variant) {
-    let obj3 = { badge: intl6.string(markAsDismissed(tmp4[7]).t.oW0eUd), title: intl7.string(tmp3(tmp4[8]).LGMA0i), body: formatToPlainString(ByhEOe, obj4) };
-    intl6 = markAsDismissed(tmp4[7]).intl;
-    intl7 = markAsDismissed(tmp4[7]).intl;
-    const intl8 = markAsDismissed(tmp4[7]).intl;
-    formatToPlainString = intl8.formatToPlainString;
+    let obj3 = { badge: intl9.string(markAsDismissed(tmp4[7]).t.oW0eUd), title: intl10.string(tmp3(tmp4[8]).LGMA0i), body: formatToPlainString(ByhEOe, obj4) };
+    intl9 = markAsDismissed(tmp4[7]).intl;
+    intl10 = markAsDismissed(tmp4[7]).intl;
+    const intl11 = markAsDismissed(tmp4[7]).intl;
+    formatToPlainString = intl11.formatToPlainString;
     obj4 = { preset: string(obj22.getCustomTypingIndicatorSuggestionMessage(markAsDismissed(ref[6]).TypingSuggestion.KEYSMASHING)) };
     ByhEOe = tmp3(tmp4[8]).ByhEOe;
-    const intl9 = markAsDismissed(tmp4[7]).intl;
-    string = intl9.string;
+    const intl12 = markAsDismissed(tmp4[7]).intl;
+    string = intl12.string;
     tmp12 = obj3;
     obj22 = markAsDismissed(ref[9]);
   }
@@ -170,32 +173,26 @@ export default function CustomTypingIndicatorAnnounceActionSheet(markAsDismissed
   const obj10 = { style: items5, children: closure_8(tmp3Result, obj11) };
   items5 = [, ];
   ({ row: arr6[0], outerRow: arr6[1] } = tmp2);
-  obj11 = { name: "Cap", suggestion: tmp8, emojiSize: 24, spacing: 8, textVariant: "body-md/medium", textColor: "text-subtle", lineClamp: 1, emojiSource: items6, style: tmp2.outerStack };
-  items6 = [, , ];
+  obj11 = { name: intl4.string(flag(ref[8])["7EHbnt"]), suggestion: tmp8, emojiSize: 24, spacing: 8, textVariant: "body-md/medium", textColor: "text-subtle", lineClamp: 1, emojiSource: items6, style: tmp2.outerStack };
   tmp3Result = flag(ref[20]);
-  items6[0] = flag(ref[21]);
-  items6[1] = flag(ref[22]);
-  items6[2] = flag(ref[21]);
+  intl4 = markAsDismissed(tmp4[7]).intl;
+  items6 = [tmp3(tmp4[21]), tmp3(tmp4[22]), tmp3(tmp4[21])];
   items7 = [closure_8(View, obj10), , ];
   const obj12 = { style: items8, children: closure_8(tmp3Result3, obj13) };
   items8 = [, ];
   ({ row: arr9[0], innerRow: arr9[1] } = tmp2);
-  obj13 = { name: "Rose", suggestion: tmp9, emojiSize: 28, spacing: 10, textVariant: "body-lg/medium", textColor: "text-default", lineClamp: 1, style: tmp2.innerStack, emojiSource: items9 };
-  items9 = [, , ];
+  obj13 = { name: intl5.string(flag(ref[8]).gGCBb3), suggestion: tmp9, emojiSize: 28, spacing: 10, textVariant: "body-lg/medium", textColor: "text-default", lineClamp: 1, style: tmp2.innerStack, emojiSource: items9 };
   tmp3Result3 = flag(ref[20]);
-  items9[0] = flag(ref[23]);
-  items9[1] = flag(ref[24]);
-  items9[2] = flag(ref[23]);
+  intl5 = markAsDismissed(tmp4[7]).intl;
+  items9 = [tmp3(tmp4[23]), tmp3(tmp4[24]), tmp3(tmp4[23])];
   items7[1] = closure_8(View, obj12);
   const obj14 = { style: items10, children: closure_8(tmp3Result4, obj15) };
   items10 = [, ];
   ({ row: arr11[0], outerRow: arr11[1] } = tmp2);
-  obj15 = { name: "Loky", suggestion: tmp10, emojiSize: 24, spacing: 8, textVariant: "body-md/medium", textColor: "text-subtle", lineClamp: 1, style: tmp2.outerStack, emojiSource: items11 };
-  items11 = [, , ];
+  obj15 = { name: intl6.string(flag(ref[8]).auWFzf), suggestion: tmp10, emojiSize: 24, spacing: 8, textVariant: "body-md/medium", textColor: "text-subtle", lineClamp: 1, style: tmp2.outerStack, emojiSource: items11 };
   tmp3Result4 = flag(ref[20]);
-  items11[0] = flag(ref[25]);
-  items11[1] = flag(ref[26]);
-  items11[2] = flag(ref[27]);
+  intl6 = markAsDismissed(tmp4[7]).intl;
+  items11 = [tmp3(tmp4[25]), tmp3(tmp4[26]), tmp3(tmp4[27])];
   items7[2] = closure_8(View, obj14);
   items4[1] = closure_9(View, obj9);
   const obj16 = { text: tmp12.badge, color: markAsDismissed(ref[28]).BadgeColors.EXPRESSIVE, style: tmp2.newBadge };
@@ -206,13 +203,13 @@ export default function CustomTypingIndicatorAnnounceActionSheet(markAsDismissed
   const obj18 = { variant: "body-md/normal", style: tmp2.body, color: "text-muted", children: tmp12.body };
   items4[4] = closure_8(markAsDismissed(ref[29]).Text, obj18);
   const obj19 = { style: tmp2.actions, children: items12 };
-  const obj20 = { text: intl4.string(flag(ref[8]).TswY68), variant: "primary", size: "lg", onPress: callback1 };
+  const obj20 = { text: intl7.string(flag(ref[8]).TswY68), variant: "primary", size: "lg", onPress: callback1 };
   const Button = markAsDismissed(tmp4[30]).Button;
-  intl4 = markAsDismissed(tmp4[7]).intl;
+  intl7 = markAsDismissed(tmp4[7]).intl;
   items12 = [closure_8(Button, obj20), ];
-  const obj21 = { text: intl5.string(markAsDismissed(ref[7]).t.TulDPl), variant: "secondary", size: "lg", onPress: callback2 };
+  const obj21 = { text: intl8.string(markAsDismissed(ref[7]).t.TulDPl), variant: "secondary", size: "lg", onPress: callback2 };
   const Button2 = markAsDismissed(tmp4[30]).Button;
-  intl5 = markAsDismissed(tmp4[7]).intl;
+  intl8 = markAsDismissed(tmp4[7]).intl;
   items12[1] = closure_8(Button2, obj21);
   items4[5] = closure_9(View, obj19);
   return closure_8(BottomSheet, obj5);

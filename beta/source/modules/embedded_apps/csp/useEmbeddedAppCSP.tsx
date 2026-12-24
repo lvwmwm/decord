@@ -1,21 +1,21 @@
-// Module ID: 14373
-// Function ID: 14374
+// Module ID: 14756
+// Function ID: 14757
 // Name: useEmbeddedAppCSP
-// Dependencies: [5, 7834, 504, 7836, 7835, 5438, 2]
+// Dependencies: [5, 8005, 504, 8007, 8006, 5581, 2]
 // Exports: default
 
-// Module 14373 (useEmbeddedAppCSP)
-import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 7835 */;
-import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 7836 */;
+// Module 14756 (useEmbeddedAppCSP)
+import EmbeddedAppFramePolicyExperiment from "EmbeddedAppFramePolicyExperiment" /* 8006 */;
+import EmbeddedAppCSPActionCreators from "EmbeddedAppCSPActionCreators" /* 8007 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 7834 */;
+import EmbeddedAppCSPStore from "EmbeddedAppCSPStore" /* 8005 */;
 import get_initialized from "get initialized" /* 504 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
 
 let tmp;
-const getURLForApplication = tmp(5438);
+const getURLForApplication = tmp(5581);
 let obj = {
   getQueryId(arg0) {
     let combined = null;
@@ -25,10 +25,10 @@ let obj = {
     }
     return combined;
   },
-  get(arg0) {
+  get(applicationRouterOrigin) {
     let policy = null;
-    if (null != arg0) {
-      policy = EmbeddedAppCSPStore.getPolicy(arg0);
+    if (null != applicationRouterOrigin) {
+      policy = EmbeddedAppCSPStore.getPolicy(applicationRouterOrigin);
     }
     return policy;
   },
@@ -50,7 +50,7 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
       const obj3 = { value, done: true };
       return obj3;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -79,7 +79,7 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
         return obj;
       }
       c1 = 3;
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     } catch (tmp8) {
       c1 = 3;
       throw tmp8;
@@ -89,16 +89,16 @@ let closure_2 = _asyncToGenerator(async (arg0, value) => {
 const fetchStore = createFetchStore(EmbeddedAppCSPStore, obj);
 const result = size.fileFinishedImporting("modules/embedded_apps/csp/useEmbeddedAppCSP.tsx");
 
-export default function useEmbeddedAppCSP(assetURL) {
+export default function useEmbeddedAppCSP(url) {
   let obj4;
   const obj = EmbeddedAppFramePolicyExperiment;
   const isEmbeddedAppFramePolicyEnabled = obj.useIsEmbeddedAppFramePolicyEnabled("useEmbeddedAppCSP");
   let applicationRouterOrigin = null;
   if (isEmbeddedAppFramePolicyEnabled) {
     applicationRouterOrigin = null;
-    if (null != assetURL) {
+    if (null != url) {
       const tmpResult = getURLForApplication;
-      applicationRouterOrigin = tmpResult.getApplicationRouterOrigin(assetURL);
+      applicationRouterOrigin = tmpResult.getApplicationRouterOrigin(url);
     }
   }
   const data = fetchStore(applicationRouterOrigin).data;

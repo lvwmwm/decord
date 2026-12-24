@@ -1,25 +1,25 @@
-// Module ID: 8492
-// Function ID: 8493
+// Module ID: 8662
+// Function ID: 8663
 // Name: CallSystemMessage
-// Dependencies: [5433, 502, 5445, 1071, 5447, 8493, 8494, 1113, 1418, 5065, 8476, 2]
+// Dependencies: [5576, 502, 5588, 1071, 5590, 8663, 8664, 1114, 1421, 5221, 8646, 2]
 // Exports: createCallSystemMessage
 
-// Module 8492 (CallSystemMessage)
+// Module 8662 (CallSystemMessage)
 import Constants from "Constants" /* 1071 */;
-import utils_AvatarUtils from "utils/AvatarUtils" /* 1418 */;
-import DateUtils from "DateUtils" /* 5065 */;
-import CallConstants from "CallConstants" /* 5447 */;
-import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8493 */;
-import useIsCallActive from "useIsCallActive" /* 8494 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
+import utils_AvatarUtils from "utils/AvatarUtils" /* 1421 */;
+import DateUtils from "DateUtils" /* 5221 */;
+import CallConstants from "CallConstants" /* 5590 */;
+import getHumanizedCallDurationDefault from "getHumanizedCallDuration" /* 8663 */;
+import useIsCallActive from "useIsCallActive" /* 8664 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
 import size from "module_2" /* 2 */;
 
 let user;
 
 let tmp4;
-const createCommonMessageDefault = tmp4(8476);
+const createCommonMessageDefault = tmp4(8646);
 const ME = Constants.ME;
 const ParticipantTypes = CallConstants.ParticipantTypes;
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/CallSystemMessage.tsx");
@@ -48,16 +48,16 @@ export function createCallSystemMessage(message) {
     const participants1 = call.participants;
     tmp9 = -1 === participants1.indexOf(id);
   }
-  const intl = tmp7(1113).intl;
+  const intl = tmp7(1114).intl;
   const string = intl.string;
-  const t = tmp7(1113).t;
+  const t = tmp7(1114).t;
   if (checkIsCallActiveResult) {
     let str2 = "";
     const stringResult = string(t["NGg/fm"]);
     if (checkIsCallActiveResult) {
       if (null == userVoiceChannelId) {
-        const intl3 = tmp7(1113).intl;
-        str2 = intl3.string(tmp7(1113).t.DqA3mi);
+        const intl3 = tmp7(1114).intl;
+        str2 = intl3.string(tmp7(1114).t.DqA3mi);
       } else {
         str2 = "";
       }
@@ -77,10 +77,10 @@ export function createCallSystemMessage(message) {
       stringResult1 = string(t.v05Xd6);
     }
     if (null != tmp6) {
-      const intl2 = tmp7(1113).intl;
+      const intl2 = tmp7(1114).intl;
       const formatToPlainString = intl2.formatToPlainString;
       const obj2 = { duration: tmp6, timestamp: tmp7Result.calendarFormat(message.timestamp) };
-      const SBDnp1 = tmp7(1113).t.SBDnp1;
+      const SBDnp1 = tmp7(1114).t.SBDnp1;
       tmp7Result = DateUtils;
       formatToPlainStringResult = formatToPlainString(SBDnp1, obj2);
     } else {

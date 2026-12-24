@@ -1,10 +1,10 @@
-// Module ID: 14880
-// Function ID: 14881
+// Module ID: 15274
+// Function ID: 15275
 // Name: useHandleClaim
-// Dependencies: [5, 19, 8351, 5671, 10430, 5953, 1113, 2]
+// Dependencies: [5, 19, 8519, 5832, 10624, 6114, 1114, 2]
 // Exports: useHandleClaim
 
-// Module 14880 (useHandleClaim)
+// Module 15274 (useHandleClaim)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -34,7 +34,7 @@ export function useHandleClaim(product) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -83,7 +83,7 @@ export function useHandleClaim(product) {
               c3 = 0;
             }
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp18) {
           closure_2 = tmp18;

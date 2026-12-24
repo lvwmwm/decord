@@ -1,154 +1,169 @@
-// Module ID: 19208
-// Function ID: 19209
+// Module ID: 11304
+// Function ID: 11305
 // Name: ConjureDatabaseTab
-// Dependencies: [19, 17, 21, 5244, 575, 6859, 5761, 5762, 1113, 4381, 5776, 2]
+// Dependencies: [19, 21, 5922, 575, 5923, 1114, 4497, 11305, 7111, 7020, 5937, 2]
 // Exports: default
 
-// Module 19208 (ConjureDatabaseTab)
-import react_native from "react-native" /* 17 */;
+// Module 11304 (ConjureDatabaseTab)
 import nativeDefault from "native" /* 575 */;
-import intl14 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import Card_Card from "Card/Card" /* 6859 */;
+import intl12 from "intl" /* 1114 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import useConjureDatabaseLastBackupsDefault from "useConjureDatabaseLastBackups" /* 11305 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
 import size from "module_2" /* 2 */;
 
+let c3;
 let closure_4;
-let hasOwnProperty;
-let metroRequire;
-let obj2;
-function DatabaseCard(arg0) {
-  let description;
+function databaseSubLabel(children, relative) {
+  let intl;
   let items;
-  let items1;
-  let status;
-  let statusTone;
-  let title;
-  ({ title, status, statusTone, description } = arg0);
-  const tmp = closure_7();
-  const Card = Card_Card.Card;
-  const obj = { spacing: nativeDefault.space.PX_4, children: items1 };
-  const Stack = Stack_Stack.Stack;
-  const obj2 = { style: tmp.cardHeader, children: items };
-  items = [React3(Text_Text.Heading, { variant: "heading-sm/semibold", color: "text-strong", children: title }), ];
-  let str = "text-muted";
-  const Text = Text_Text.Text;
-  const tmp6 = View;
-  if ("active" === statusTone) {
-    str = "text-feedback-positive";
+  let obj4;
+  let tmp = children;
+  if (null != relative) {
+    const obj = { spacing: nativeDefault.space.PX_4, children: items };
+    const Stack = Stack_Stack.Stack;
+    const obj2 = { variant: "body-sm/normal", color: "text-subtle", children };
+    items = [_false(Text_Text.Text, obj2), ];
+    const obj3 = { variant: "body-xs/normal", color: "text-muted", children: intl.formatToPlainString(_modDef4497.YQtn5L, obj4) };
+    const Text = Text_Text.Text;
+    intl = intl12.intl;
+    obj4 = { time: relative.relative };
+    items[1] = _false(Text, obj3);
+    tmp = React3(Stack, obj);
   }
-  const obj3 = { children: hasOwnProperty(Stack, obj) };
-  items[1] = React3(Text, { variant: "body-xs/semibold", color: str, children: status });
-  items1 = [hasOwnProperty(tmp6, obj2), React3(Text_Text.Text, { variant: "body-sm/normal", color: "text-subtle", children: description })];
-  return React3(Card, obj3);
+  return tmp;
 }
-const View = react_native.View;
-({ jsx: closure_4, jsxs: hasOwnProperty, Fragment: metroRequire } = Fragment);
-let obj = { cardHeader: obj2 };
-obj2 = { flexDirection: "row", alignItems: "center", justifyContent: "space-between", gap: nativeDefault.space.PX_8 };
-let closure_7 = createStyles.createStyles(obj);
+({ jsx: c3, jsxs: closure_4 } = Fragment);
 const result = size.fileFinishedImporting("modules/conjure/settings/native/ConjureDatabaseTab.tsx");
 
-export default function ConjureDatabaseTab(arg0) {
+export default function ConjureDatabaseTab(projectId) {
   let hasConnectedApps;
   let hasPreview;
+  let intl10;
   let intl11;
-  let intl12;
-  let intl13;
-  let intl2;
-  let intl3;
-  let intl4;
   let intl5;
   let intl6;
   let intl7;
   let intl8;
+  let intl9;
   let isLive;
   let items;
+  let items1;
   let items2;
+  let items4;
+  let obj11;
+  let obj7;
   let onManageBackups;
   let onOpenConnectedApps;
-  let str;
-  let string2;
-  let string3;
-  let tmp4Result;
-  let tmp4Result2;
-  let tmp5Result3;
-  ({ hasPreview, isLive, hasConnectedApps, onManageBackups, onOpenConnectedApps } = arg0);
+  let tmp13;
+  let tmp9;
+  ({ hasPreview, isLive, hasConnectedApps, onManageBackups, onOpenConnectedApps } = projectId);
+  const tmp3 = useConjureDatabaseLastBackupsDefault(projectId.projectId, hasPreview, isLive);
   const obj = { spacing: nativeDefault.space.PX_16, children: items };
   const Stack = Stack_Stack.Stack;
   const Text = Text_Text.Text;
-  const intl = intl14.intl;
+  const intl = intl12.intl;
   const string = intl.string;
-  const tmp6 = _modDef4381;
+  const tmp7 = _modDef4497;
   items = [, , , ];
-  const obj2 = { variant: "body-sm/normal", color: "text-subtle", children: string(hasPreview ? tmp6.rOjt5M : tmp6.wRcCY8) };
-  items[0] = React3(Text, obj2);
-  const obj3 = { spacing: nativeDefault.space.PX_8, children: tmp5Result3 };
-  const Stack2 = tmp2(5761).Stack;
+  const obj2 = { variant: "body-sm/normal", color: "text-subtle", children: string(hasPreview ? tmp7.rOjt5M : tmp7.wRcCY8) };
+  items[0] = _false(Text, obj2);
+  const TableRowGroup = tmp5(7111).TableRowGroup;
+  const obj3 = { label: null, subLabel: null };
+  const TableRow = tmp5(7020).TableRow;
+  const intl2 = tmp5(1114).intl;
+  const string2 = intl2.string;
+  const tmpResult = _modDef4497;
   if (hasPreview) {
-    const obj4 = { title: intl5.string(_modDef4381.cjJdqL), status: intl6.string(_modDef4381.djGfCK), statusTone: "active", description: intl7.string(_modDef4381.NBIzSZ) };
-    intl5 = tmp2(1113).intl;
-    intl6 = tmp2(1113).intl;
-    intl7 = tmp2(1113).intl;
-    const items1 = [React3(DatabaseCard, obj4), ];
-    const obj5 = { title: intl8.string(_modDef4381.yLsAhA), status: string2(isLive ? tmp4Result.djGfCK : tmp4Result["9iTzqy"]), statusTone: str, description: string3(isLive ? tmp4Result2.zhnA45 : tmp4Result2.LXh3yd) };
-    intl8 = tmp2(1113).intl;
-    const intl9 = tmp2(1113).intl;
-    string2 = intl9.string;
-    tmp4Result = _modDef4381;
-    str = "muted";
-    const tmp10 = DatabaseCard;
-    const tmp9 = metroRequire;
-    if (isLive) {
-      str = "active";
+    obj3.label = string2(tmpResult.cjJdqL);
+    const intl4 = tmp5(1114).intl;
+    const stringResult = intl4.string(_modDef4497.NBIzSZ);
+    const preview = tmp3.preview;
+    let tmp4Result = stringResult;
+    const tmp14 = databaseSubLabel;
+    if (null != preview) {
+      const obj4 = { spacing: nativeDefault.space.PX_4, children: items1 };
+      const Stack4 = tmp5(5922).Stack;
+      const obj5 = { variant: "body-sm/normal", color: "text-subtle", children: stringResult };
+      items1 = [_false(Text_Text.Text, obj5), ];
+      const obj6 = { variant: "body-xs/normal", color: "text-muted", children: intl11.formatToPlainString(_modDef4497.YQtn5L, obj7) };
+      const Text4 = tmp5(5923).Text;
+      intl11 = tmp5(1114).intl;
+      obj7 = { time: preview.relative };
+      items1[1] = _false(Text4, obj6);
+      tmp4Result = tmp4(Stack4, obj4);
     }
-    const intl10 = tmp2(1113).intl;
-    string3 = intl10.string;
-    tmp4Result2 = _modDef4381;
-    const obj6 = { children: items1 };
-    items1[1] = React3(tmp10, obj5);
-    tmp5Result3 = tmp(tmp9, obj6);
+    obj3.subLabel = tmp4Result;
+    tmp9 = tmp14;
+    tmp13 = obj3;
   } else {
-    const obj7 = { title: intl2.string(_modDef4381.h3WBgO), status: intl3.string(_modDef4381.djGfCK), statusTone: "active", description: intl4.string(_modDef4381.sk1otB) };
-    intl2 = tmp2(1113).intl;
-    intl3 = tmp2(1113).intl;
-    intl4 = tmp2(1113).intl;
-    tmp5Result3 = tmp5(DatabaseCard, obj7);
+    obj3.label = string2(tmpResult.h3WBgO);
+    tmp9 = databaseSubLabel;
+    const intl3 = tmp5(1114).intl;
+    const stringResult1 = intl3.string(_modDef4497.sk1otB);
+    const live = tmp3.live;
+    let tmp4Result2 = stringResult1;
+    if (null != live) {
+      const obj8 = { spacing: nativeDefault.space.PX_4, children: items2 };
+      const Stack3 = tmp5(5922).Stack;
+      const obj9 = { variant: "body-sm/normal", color: "text-subtle", children: stringResult1 };
+      items2 = [_false(Text_Text.Text, obj9), ];
+      const obj10 = { variant: "body-xs/normal", color: "text-muted", children: intl10.formatToPlainString(_modDef4497.YQtn5L, obj11) };
+      const Text3 = tmp5(5923).Text;
+      intl10 = tmp5(1114).intl;
+      obj11 = { time: live.relative };
+      items2[1] = _false(Text3, obj10);
+      tmp4Result2 = tmp4(Stack3, obj8);
+    }
+    obj3.subLabel = tmp4Result2;
+    tmp13 = obj3;
   }
-  items[1] = React3(Stack2, obj3);
-  let tmp5Result = null;
-  if (hasConnectedApps) {
-    const obj8 = { variant: "body-sm/normal", color: "text-muted", children: intl11.string(_modDef4381.ktShzF) };
-    const Text2 = tmp2(5762).Text;
-    intl11 = tmp2(1113).intl;
-    tmp5Result = tmp5(Text2, obj8);
-  }
-  items[2] = tmp5Result;
-  const obj9 = { spacing: nativeDefault.space.PX_8, children: items2 };
-  const Stack3 = tmp2(5761).Stack;
-  let tmp5Result4 = null;
-  if (null != onManageBackups) {
-    const obj10 = { size: "sm", variant: "secondary", text: intl12.string(_modDef4381.DwC4Rm), onPress: onManageBackups };
-    const Button = tmp2(5776).Button;
-    intl12 = tmp2(1113).intl;
-    tmp5Result4 = tmp5(Button, obj10);
-  }
-  items2 = [tmp5Result4, ];
-  let tmp5Result5 = null;
-  if (hasConnectedApps) {
-    tmp5Result5 = null;
-    if (null != onOpenConnectedApps) {
-      const obj11 = { size: "sm", variant: "secondary", text: intl13.string(_modDef4381.ApimDg), onPress: onOpenConnectedApps };
-      const Button2 = tmp2(5776).Button;
-      intl13 = tmp2(1113).intl;
-      tmp5Result5 = tmp5(Button2, obj11);
+  const items3 = [_false(TableRow, tmp13), ];
+  let tmp6Result = null;
+  if (hasPreview) {
+    tmp6Result = null;
+    if (isLive) {
+      const obj12 = { label: intl5.string(_modDef4497.yLsAhA), subLabel: tmp9(intl6.string(_modDef4497.zhnA45), tmp3.live) };
+      const TableRow2 = tmp5(7020).TableRow;
+      intl5 = tmp5(1114).intl;
+      intl6 = tmp5(1114).intl;
+      tmp6Result = tmp6(TableRow2, obj12);
     }
   }
-  items2[1] = tmp5Result5;
-  items[3] = hasOwnProperty(Stack3, obj9);
-  return hasOwnProperty(Stack, obj);
+  items3[1] = tmp6Result;
+  items[1] = React3(TableRowGroup, { hasIcons: false, children: items3 });
+  let tmp6Result4 = null;
+  if (hasConnectedApps) {
+    const obj13 = { variant: "body-sm/normal", color: "text-muted", children: intl7.string(_modDef4497.ktShzF) };
+    const Text2 = tmp5(5923).Text;
+    intl7 = tmp5(1114).intl;
+    tmp6Result4 = tmp6(Text2, obj13);
+  }
+  items[2] = tmp6Result4;
+  const obj14 = { spacing: nativeDefault.space.PX_8, children: items4 };
+  const Stack2 = tmp5(5922).Stack;
+  let tmp6Result5 = null;
+  if (null != onManageBackups) {
+    const obj15 = { size: "sm", variant: "secondary", text: intl8.string(_modDef4497.DwC4Rm), onPress: onManageBackups };
+    const Button = tmp5(5937).Button;
+    intl8 = tmp5(1114).intl;
+    tmp6Result5 = tmp6(Button, obj15);
+  }
+  items4 = [tmp6Result5, ];
+  let tmp6Result6 = null;
+  if (hasConnectedApps) {
+    tmp6Result6 = null;
+    if (null != onOpenConnectedApps) {
+      const obj16 = { size: "sm", variant: "secondary", text: intl9.string(_modDef4497.ApimDg), onPress: onOpenConnectedApps };
+      const Button2 = tmp5(5937).Button;
+      intl9 = tmp5(1114).intl;
+      tmp6Result6 = tmp6(Button2, obj16);
+    }
+  }
+  items4[1] = tmp6Result6;
+  items[3] = React3(Stack2, obj14);
+  return React3(Stack, obj);
 };

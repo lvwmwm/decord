@@ -1,19 +1,19 @@
-// Module ID: 8045
-// Function ID: 8046
+// Module ID: 8210
+// Function ID: 8211
 // Name: SafetyHubUtils
-// Dependencies: [502, 8046, 1071, 2175, 5854, 1113, 8047, 1088, 11, 504, 2]
+// Dependencies: [502, 8211, 1071, 2178, 6016, 1114, 8212, 1088, 11, 504, 2]
 // Exports: capitalizeText, getAppealSignalDisplayText, getClassificationAccountStatusExpiration, getClassificationRelativeIncidentTime, getRequestReviewErrorFromCode, getSpoilerFlagsForAttachment, isAppealWindowExpired, isCurrentUserSuspended, isFlaggedContentEmpty, isGuildClassification, mapCtaToNativeData, parseMessageForProps, useIsSuspendedUser
 
-// Module 8045 (SafetyHubUtils)
+// Module 8210 (SafetyHubUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initialized from "get initialized" /* 504 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import intl5 from "intl" /* 1113 */;
-import _modDef2175 from "module_2175" /* 2175 */;
-import MediaFormatTesters from "MediaFormatTesters" /* 5854 */;
-import SafetyHubModels from "SafetyHubModels" /* 8047 */;
+import intl5 from "intl" /* 1114 */;
+import _modDef2178 from "module_2178" /* 2178 */;
+import MediaFormatTesters from "MediaFormatTesters" /* 6016 */;
+import SafetyHubModels from "SafetyHubModels" /* 8212 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8046 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8211 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -62,8 +62,8 @@ let c10 = result;
 const result1 = size.fileFinishedImporting("modules/safety_hub/SafetyHubUtils.tsx");
 
 export function getClassificationRelativeIncidentTime(timestamp) {
-  const obj = _modDef2175();
-  return obj.to(_modDef2175(timestamp));
+  const obj = _modDef2178();
+  return obj.to(_modDef2178(timestamp));
 }
 export function getSpoilerFlagsForAttachment(filename) {
   let num;

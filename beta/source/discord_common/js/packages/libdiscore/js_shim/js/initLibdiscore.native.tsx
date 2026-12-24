@@ -1,13 +1,13 @@
-// Module ID: 1371
-// Function ID: 1372
+// Module ID: 1373
+// Function ID: 1374
 // Name: initLibdiscore
-// Dependencies: [5, 17, 1372, 2]
+// Dependencies: [5, 17, 1374, 2]
 // Exports: initLibdiscore, isLibdiscoreInitialized
 
-// Module 1371 (initLibdiscore)
+// Module 1373 (initLibdiscore)
 import react_native from "react-native" /* 17 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import timers_mod from "timers" /* 1372 */;
+import timers_mod from "timers" /* 1374 */;
 import size from "module_2" /* 2 */;
 
 let c0;
@@ -24,7 +24,7 @@ let obj = function _initLibdiscore() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -38,7 +38,7 @@ let obj = function _initLibdiscore() {
           return obj;
         } else {
           c0 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp3) {
         c0 = 3;

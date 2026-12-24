@@ -1,23 +1,23 @@
-// Module ID: 18469
-// Function ID: 18470
+// Module ID: 18897
+// Function ID: 18898
 // Name: useGuildPowerupsCoachmark
-// Dependencies: [19, 5245, 5115, 8526, 1071, 5090, 1082, 21, 5244, 575, 504, 6050, 8521, 13542, 13528, 18470, 13512, 13552, 1113, 2913, 13554, 18471, 13551, 8445, 18472, 18473, 18474, 13585, 18475, 11559, 2]
+// Dependencies: [19, 5397, 5260, 8696, 1071, 5243, 1082, 21, 5396, 575, 504, 6212, 8691, 13945, 13933, 18898, 13917, 13955, 1114, 2965, 13957, 18899, 13954, 8615, 18900, 18901, 18902, 13988, 18903, 11979, 2]
 // Exports: default
 
-// Module 18469 (useGuildPowerupsCoachmark)
+// Module 18897 (useGuildPowerupsCoachmark)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1082 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import useGetGuildPowerupBannerImage from "useGetGuildPowerupBannerImage" /* 13551 */;
-import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 13552 */;
-import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13554 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import useGetGuildPowerupBannerImage from "useGetGuildPowerupBannerImage" /* 13954 */;
+import GuildPowerupsBoostGemDefault from "GuildPowerupsBoostGem" /* 13955 */;
+import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13957 */;
 import react_mod from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8526 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8696 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -29,8 +29,8 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp2;
-const _modDef18471 = tmp2(18471);
-const _modDef18472 = tmp2(18472);
+const _modDef18899 = tmp2(18899);
+const _modDef18900 = tmp2(18900);
 let react = react_mod;
 ({ GUILD_TAG_BADGE_PACKS_WAVE_ONE_SKU_ID_SET: metroRequire, GUILD_TAG_BADGE_PACKS_WAVE_TWO_SKU_ID_SET: metroImportDefault, GuildPowerupType: metroImportAll } = GuildPowerupsConstants);
 ({ AnalyticsPages: c9, AnalyticsSections: c10 } = Constants);
@@ -229,7 +229,7 @@ export default function useGuildPowerupsCoachmark(targetRef, arg1, type) {
                     const tmp = jsx;
                     const tmp4 = GuildPowerupsImageDefault;
                     if (powerups.length > 1) {
-                      str = _modDef18471;
+                      str = _modDef18899;
                     } else {
                       const obj = useGetGuildPowerupBannerImage;
                       str = obj.getGuildPowerupBannerImage(arr[0], stateFromStores1, true);
@@ -299,7 +299,7 @@ export default function useGuildPowerupsCoachmark(targetRef, arg1, type) {
                     const tmp = jsx;
                     const tmp5 = stateFromStores1;
                     if (guildPowerupBannerImage == null) {
-                      guildPowerupBannerImage = _modDef18472;
+                      guildPowerupBannerImage = _modDef18900;
                     }
                     const obj2 = { imageUrl: guildPowerupBannerImage, isAnimated: !tmp5, style: items };
                     items = [, ];
@@ -456,11 +456,7 @@ export default function useGuildPowerupsCoachmark(targetRef, arg1, type) {
         }
         Yr1ogl = tmp5(tmp51[19]).Yr1ogl;
       } else {
-        if (closure_0(tmp51[14]).GuildPowerupNotificationPopoutType.GAME_SERVER_HOSTING_AVAILABLE !== type) {
-          if (closure_0(tmp51[14]).GuildPowerupNotificationPopoutType.GAME_SERVER_HOSTING_GUILD_ELIGIBLE !== type) {
-            const GAME_SERVER_HOSTING_ENABLED = tmp50(tmp51[14]).GuildPowerupNotificationPopoutType.GAME_SERVER_HOSTING_ENABLED;
-          }
-        }
+        const GAME_SERVER_HOSTING_ENABLED = tmp50(tmp51[14]).GuildPowerupNotificationPopoutType.GAME_SERVER_HOSTING_ENABLED;
         return obj;
       }
     }

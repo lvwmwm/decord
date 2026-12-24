@@ -1,12 +1,12 @@
-// Module ID: 14715
-// Function ID: 14716
+// Module ID: 15104
+// Function ID: 15105
 // Name: Timer
-// Dependencies: [19, 21, 12, 1188, 2]
+// Dependencies: [19, 21, 12, 1189, 2]
 
-// Module 14715 (Timer)
+// Module 15104 (Timer)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
-import native from "native" /* 1188 */;
+import native from "native" /* 1189 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

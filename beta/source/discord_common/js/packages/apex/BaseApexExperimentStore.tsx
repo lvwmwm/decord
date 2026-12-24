@@ -1,16 +1,16 @@
-// Module ID: 1249
-// Function ID: 1250
+// Module ID: 1250
+// Function ID: 1251
 // Name: BaseApexExperimentStore
-// Dependencies: [109, 32, 1082, 4, 1250, 1251, 1253, 504, 510, 2]
+// Dependencies: [109, 32, 1082, 4, 1251, 1252, 1254, 504, 510, 2]
 
-// Module 1249 (BaseApexExperimentStore)
+// Module 1250 (BaseApexExperimentStore)
 import logger_Logger from "logger/Logger" /* 4 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1082 */;
-import _mod1250 from "module_1250" /* 1250 */;
-import ApexTypes from "ApexTypes" /* 1251 */;
-import _modDef1253 from "module_1253" /* 1253 */;
+import _mod1251 from "module_1251" /* 1251 */;
+import ApexTypes from "ApexTypes" /* 1252 */;
+import _modDef1254 from "module_1254" /* 1254 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
@@ -59,7 +59,7 @@ if (!tmp3) {
   tmp3 = tmp4;
 }
 if (!tmp3) {
-  const _module = _mod1250;
+  const _module = _mod1251;
 }
 let items = [ApexTypes.UnitType.User, ApexTypes.UnitType.Installation];
 let obj = { user: {}, guild: {}, installation: {} };
@@ -153,7 +153,7 @@ class BaseApexExperimentStore extends PersistedStore {
       for (const key10020 in buildOverrideExperiments) {
         let tmp9 = closure_20[key10020];
         if (null == tmp9) {
-          let obj2 = _modDef1253;
+          let obj2 = _modDef1254;
           let v3Result = obj2.v3(key10020);
           tmp12[key10020] = v3Result;
           tmp9 = v3Result;
@@ -313,7 +313,7 @@ class BaseApexExperimentStore extends PersistedStore {
     const merged = Object.assign(closure_11);
     let tmp3 = closure_20[experimentName];
     if (null == tmp3) {
-      const obj2 = _modDef1253;
+      const obj2 = _modDef1254;
       const v3Result = obj2.v3(experimentName);
       tmp2[experimentName] = v3Result;
       tmp3 = v3Result;
@@ -331,7 +331,7 @@ class BaseApexExperimentStore extends PersistedStore {
     const merged = Object.assign(closure_12);
     let tmp3 = closure_20[experimentName];
     if (null == tmp3) {
-      const obj2 = _modDef1253;
+      const obj2 = _modDef1254;
       const v3Result = obj2.v3(experimentName);
       tmp2[experimentName] = v3Result;
       tmp3 = v3Result;
@@ -414,7 +414,7 @@ class BaseApexExperimentStore extends PersistedStore {
   getServerAssignment(kind, id, name) {
     let tmp2 = closure_20[name];
     if (null == tmp2) {
-      obj = _modDef1253;
+      obj = _modDef1254;
       const v3Result = obj.v3(name);
       tmp[name] = v3Result;
       tmp2 = v3Result;
@@ -443,7 +443,7 @@ class BaseApexExperimentStore extends PersistedStore {
         let tmp3 = closure_20[name];
         const assignments = tmp10.assignments;
         if (null == tmp3) {
-          obj = _modDef1253;
+          obj = _modDef1254;
           const v3Result = obj.v3(name);
           tmp2[name] = v3Result;
           tmp3 = v3Result;
@@ -528,7 +528,7 @@ class BaseApexExperimentStore extends PersistedStore {
     const combined = "" + experimentName + "|" + revision + "|" + trackedVariantId + "|" + location + "|" + arg6 + "|1";
     let tmp3 = closure_20[combined];
     if (null == tmp3) {
-      obj = _modDef1253;
+      obj = _modDef1254;
       const v3Result = obj.v3(combined);
       tmp2[combined] = v3Result;
       tmp3 = v3Result;
@@ -560,7 +560,7 @@ class BaseApexExperimentStore extends PersistedStore {
       const combined = "" + evaluation + "|" + exposure_location;
       let tmp5 = closure_20[combined];
       if (null == tmp5) {
-        obj = _modDef1253;
+        obj = _modDef1254;
         const v3Result = obj.v3(combined);
         tmp4[combined] = v3Result;
         tmp5 = v3Result;
@@ -577,7 +577,7 @@ class BaseApexExperimentStore extends PersistedStore {
         const combined1 = "" + evaluation1 + "|" + exposure_location;
         let tmp14 = closure_20[combined1];
         if (null == tmp14) {
-          const obj2 = _modDef1253;
+          const obj2 = _modDef1254;
           const v3Result1 = obj2.v3(combined1);
           tmp13[combined1] = v3Result1;
           tmp14 = v3Result1;
@@ -711,7 +711,7 @@ class BaseApexExperimentStore extends PersistedStore {
   getHash(arg0) {
     let tmp2 = closure_20[arg0];
     if (null == tmp2) {
-      obj = _modDef1253;
+      obj = _modDef1254;
       const v3Result = obj.v3(arg0);
       tmp[arg0] = v3Result;
       tmp2 = v3Result;
@@ -729,17 +729,16 @@ class BaseApexExperimentStore extends PersistedStore {
       fetchOwners.delete(arg0);
     }
   }
-  handleFetchSuccess(arg0, apexExperiments, id) {
-    let closure_1 = id;
+  handleFetchSuccess(arg0, apexExperiments, fetchRequest) {
+    let closure_1 = fetchRequest;
     const self = this;
-    if (null != id) {
-      const fetchOwners = self.fetchOwners;
-      if (fetchOwners.get(arg0) !== id.id) {
+    if (null != fetchRequest) {
+      if (!self.isCurrentFetch(arg0, fetchRequest)) {
         return false;
       }
     }
-    self.handleFetchFailure(arg0, id);
-    if (null != id) {
+    self.handleFetchFailure(arg0, fetchRequest);
+    if (null != fetchRequest) {
       if (null != apexExperiments) {
         const assignments = {};
         function _loop() {
@@ -785,18 +784,21 @@ class BaseApexExperimentStore extends PersistedStore {
     }
     const result1 = self.setExperimentAssignments(apexExperiments);
   }
-  handleFetchFailure(arg0, id) {
+  handleFetchFailure(arg0, fetchRequest) {
     const self = this;
-    if (null != id) {
-      const fetchOwners = self.fetchOwners;
-      if (fetchOwners.get(arg0) !== id.id) {
+    if (null != fetchRequest) {
+      if (!self.isCurrentFetch(arg0, fetchRequest)) {
         return false;
       }
     }
-    const fetchOwners2 = self.fetchOwners;
-    fetchOwners2.delete(arg0);
+    const fetchOwners = self.fetchOwners;
+    fetchOwners.delete(arg0);
     set.delete(arg0);
     set1.add(arg0);
+  }
+  isCurrentFetch(arg0, fetchRequest) {
+    const fetchOwners = this.fetchOwners;
+    return fetchOwners.get(arg0) === fetchRequest.id;
   }
   isFetching(arg0) {
     return set.has(arg0);

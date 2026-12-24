@@ -1,26 +1,26 @@
-// Module ID: 18325
-// Function ID: 18326
+// Module ID: 18754
+// Function ID: 18755
 // Name: useHomeDrawerGesture
-// Dependencies: [32, 19, 18319, 18326, 1071, 11716, 11880, 16008, 1659, 1507, 1258, 5788, 1712, 5673, 1500, 1634, 5418, 11881, 18327, 5415, 5775, 18320, 7024, 7444, 2]
+// Dependencies: [32, 19, 18748, 18755, 1071, 12136, 12301, 16449, 1662, 1510, 1259, 5834, 5949, 1715, 1503, 1637, 5545, 12302, 18756, 5541, 5936, 18749, 7187, 7607, 2]
 // Exports: useDoesLandOnHomeDrawer, useHomeDrawerState, useHomeGesture, useIsHomeDrawerEnabled
 
-// Module 18325 (useHomeDrawerGesture)
+// Module 18754 (useHomeDrawerGesture)
 import Constants from "Constants" /* 1071 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import NavigationRouteUtils from "NavigationRouteUtils" /* 5415 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 11880 */;
-import HomeDrawerStore2 from "HomeDrawerStore" /* 18319 */;
-import HomeDrawerAnimations from "HomeDrawerAnimations" /* 18320 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5541 */;
+import HapticUtils from "HapticUtils" /* 5834 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 12301 */;
+import HomeDrawerStore2 from "HomeDrawerStore" /* 18748 */;
+import HomeDrawerAnimations from "HomeDrawerAnimations" /* 18749 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import HomeDrawerSubtitleStore from "HomeDrawerSubtitleStore" /* 18326 */;
-import GestureConstants from "GestureConstants" /* 11716 */;
+import HomeDrawerSubtitleStore from "HomeDrawerSubtitleStore" /* 18755 */;
+import GestureConstants from "GestureConstants" /* 12136 */;
 import "ReanimatedHelperTypes";
-import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7444 */;
+import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7607 */;
 import size from "module_2" /* 2 */;
 
 let navigation, set;
@@ -44,7 +44,7 @@ let closure_18 = 48 + result;
 let closure_19 = { PEEK: "PEEK", OPEN: "OPEN" };
 let closure_20 = { code: "(function useHomeDrawerGestureTsx1(){let[gestureState,dragOffsetX,INITIAL_OPEN_WIDTH]=this.__closure;return gestureState.get().panelX===0&&dragOffsetX.get()>=INITIAL_OPEN_WIDTH;})" };
 let closure_21 = { code: "(function useHomeDrawerGestureTsx2(){let[isSnappedOpen]=this.__closure;return isSnappedOpen.get();})" };
-let closure_22 = { code: "(function useHomeDrawerGestureTsx3(isSnapped,wasSnapped){let[gestureState,didSnapThisGesture,snapX,withTiming,SNAP_OPEN_DISTANCE,PULL_GESTURE_SNAP_TIMING,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes,flingThrow,PULL_GESTURE_UNSNAP_TIMING,hasThrown,snappedByDrag]=this.__closure;if(!gestureState.get().active||wasSnapped===null){return;}if(isSnapped===wasSnapped){return;}if(isSnapped){didSnapThisGesture.set(true);snapX.set(withTiming(SNAP_OPEN_DISTANCE,PULL_GESTURE_SNAP_TIMING,'animate-always'));scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.IMPACT_MEDIUM);return;}if(!didSnapThisGesture.get()){return;}flingThrow.set(withTiming(0,PULL_GESTURE_UNSNAP_TIMING));hasThrown.set(false);snappedByDrag.set(false);snapX.set(withTiming(0,PULL_GESTURE_UNSNAP_TIMING,'animate-always'));scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.SOFT);})" };
+let closure_22 = { code: "(function useHomeDrawerGestureTsx3(isSnapped,wasSnapped){let[gestureState,didSnapThisGesture,snapX,withTiming,SNAP_OPEN_DISTANCE,PULL_GESTURE_SNAP_TIMING,scheduleOnRN,triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium,flingThrow,PULL_GESTURE_UNSNAP_TIMING,hasThrown,snappedByDrag,workletHapticFeedbackTypesSoft]=this.__closure;if(!gestureState.get().active||wasSnapped===null){return;}if(isSnapped===wasSnapped){return;}if(isSnapped){didSnapThisGesture.set(true);snapX.set(withTiming(SNAP_OPEN_DISTANCE,PULL_GESTURE_SNAP_TIMING,'animate-always'));scheduleOnRN(triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium);return;}if(!didSnapThisGesture.get()){return;}flingThrow.set(withTiming(0,PULL_GESTURE_UNSNAP_TIMING));hasThrown.set(false);snappedByDrag.set(false);snapX.set(withTiming(0,PULL_GESTURE_UNSNAP_TIMING,'animate-always'));scheduleOnRN(triggerHapticFeedback,workletHapticFeedbackTypesSoft);})" };
 let closure_23 = { code: "(function useHomeDrawerGestureTsx4(){let[panelX,snapX,peekX]=this.__closure;return panelX.get()+snapX.get()+peekX.get();})" };
 let closure_24 = { code: "(function useHomeDrawerGestureTsx5(){let[panelTranslateX]=this.__closure;return{transform:[{translateX:panelTranslateX.get()}]};})" };
 let closure_25 = { code: "(function useHomeDrawerGestureTsx6(){let[isOpenTarget,isPanelTouchActive,panelTranslateX]=this.__closure;return isOpenTarget.get()||!isPanelTouchActive.get()&&panelTranslateX.get()<=0;})" };
@@ -60,7 +60,7 @@ let closure_34 = { code: "(function shouldOpenFromPosition_useHomeDrawerGestureT
 let closure_35 = { code: "(function useHomeDrawerGestureTsx16(event){let[isPanelTouchActive,dragOffsetX,activationOffsetX,didSettle,didSnapThisGesture,snappedByDrag,hasThrown,flingThrow,withTiming,HOME_DRAWER_FLING_RETURN_TIMING,gestureState,panelX,snapX]=this.__closure;isPanelTouchActive.set(true);dragOffsetX.set(0);activationOffsetX.set(0);didSettle.set(false);didSnapThisGesture.set(false);snappedByDrag.set(false);hasThrown.set(false);flingThrow.set(withTiming(0,HOME_DRAWER_FLING_RETURN_TIMING));gestureState.set({active:false,initialX:event.absoluteX,initialY:event.absoluteY,panelX:panelX.get()+snapX.get()});})" };
 let closure_36 = { code: "(function useHomeDrawerGestureTsx17(event,manager){let[gestureState,isOpenTarget,PULL_GESTURE_ACTIVATION_DISTANCE,beginDrag]=this.__closure;if(gestureState.get().active)return;const touchX=event.changedTouches[0].absoluteX;const touchY=event.changedTouches[0].absoluteY;const absoluteXDiff=Math.abs(touchX-gestureState.get().initialX);const absoluteYDiff=Math.abs(touchY-gestureState.get().initialY);const isOpen=isOpenTarget.get();if(absoluteYDiff>absoluteXDiff||!isOpen&&touchX<gestureState.get().initialX||isOpen&&touchX>gestureState.get().initialX){manager.fail();return;}if(absoluteXDiff<PULL_GESTURE_ACTIVATION_DISTANCE){return;}beginDrag(touchX);manager.activate();})" };
 let closure_37 = { code: "(function useHomeDrawerGestureTsx18(event){let[gestureState,dragOffsetX,panelX,snapX,INITIAL_OPEN_WIDTH,PULL_GESTURE_RESISTANCE,SNAP_OPEN_DISTANCE,MAX_HOME_DRAWER_ANIMATING_WIDTH,FLING_THROW_MIN_VELOCITY,snappedByDrag,fireThrow]=this.__closure;if(!gestureState.get().active)return;const newXOffset=event.absoluteX-gestureState.get().initialX;dragOffsetX.set(newXOffset);const previousReveal=panelX.get()+snapX.get();if(gestureState.get().panelX===0&&newXOffset>=0){panelX.set(newXOffset<INITIAL_OPEN_WIDTH?newXOffset/PULL_GESTURE_RESISTANCE:newXOffset-SNAP_OPEN_DISTANCE);}else{panelX.set(Math.max(newXOffset+gestureState.get().panelX,0));}if(previousReveal<MAX_HOME_DRAWER_ANIMATING_WIDTH&&panelX.get()+snapX.get()>=MAX_HOME_DRAWER_ANIMATING_WIDTH){if(event.velocityX<=FLING_THROW_MIN_VELOCITY){snappedByDrag.set(true);}else if(!snappedByDrag.get()){fireThrow();}}})" };
-let closure_38 = { code: "(function useHomeDrawerGestureTsx19(event){let[activationOffsetX,dragOffsetX,FLING_MIN_VELOCITY,FLING_MIN_DISTANCE,snappedByDrag,fireThrow,INITIAL_OPEN_WIDTH,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes,shouldOpenFromPosition,settleDrawer,didSettle,gestureState,trackServerDrawerInteract,ServerDrawerInteractAction]=this.__closure;const flingDistanceX=activationOffsetX.get()+dragOffsetX.get();const passesOpeningVelocity=event.velocityX>FLING_MIN_VELOCITY;const passesMinDistance=flingDistanceX>FLING_MIN_DISTANCE;const isBlockedByDragSnap=snappedByDrag.get();const isOpeningFling=passesOpeningVelocity&&passesMinDistance;const shouldAttemptThrow=isOpeningFling&&!isBlockedByDragSnap;if(shouldAttemptThrow){fireThrow();}let shouldOpen;if(isOpeningFling){shouldOpen=true;if(flingDistanceX<INITIAL_OPEN_WIDTH){scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.IMPACT_MEDIUM);}}else if(event.velocityX<-FLING_MIN_VELOCITY&&flingDistanceX<-FLING_MIN_DISTANCE){shouldOpen=false;scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.SOFT);}else{shouldOpen=shouldOpenFromPosition();}settleDrawer(shouldOpen);didSettle.set(true);const wasOpenAtStart=gestureState.get().panelX>0;if(shouldOpen&&!wasOpenAtStart){scheduleOnRN(trackServerDrawerInteract,ServerDrawerInteractAction.OPEN);}else if(!wasOpenAtStart){scheduleOnRN(trackServerDrawerInteract,ServerDrawerInteractAction.PEEK);}})" };
+let closure_38 = { code: "(function useHomeDrawerGestureTsx19(event){let[activationOffsetX,dragOffsetX,FLING_MIN_VELOCITY,FLING_MIN_DISTANCE,snappedByDrag,fireThrow,INITIAL_OPEN_WIDTH,scheduleOnRN,triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium,workletHapticFeedbackTypesSoft,shouldOpenFromPosition,settleDrawer,didSettle,gestureState,trackServerDrawerInteract,workletServerDrawerInteractActionOpen,workletServerDrawerInteractActionPeek]=this.__closure;const flingDistanceX=activationOffsetX.get()+dragOffsetX.get();const passesOpeningVelocity=event.velocityX>FLING_MIN_VELOCITY;const passesMinDistance=flingDistanceX>FLING_MIN_DISTANCE;const isBlockedByDragSnap=snappedByDrag.get();const isOpeningFling=passesOpeningVelocity&&passesMinDistance;const shouldAttemptThrow=isOpeningFling&&!isBlockedByDragSnap;if(shouldAttemptThrow){fireThrow();}let shouldOpen;if(isOpeningFling){shouldOpen=true;if(flingDistanceX<INITIAL_OPEN_WIDTH){scheduleOnRN(triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium);}}else if(event.velocityX<-FLING_MIN_VELOCITY&&flingDistanceX<-FLING_MIN_DISTANCE){shouldOpen=false;scheduleOnRN(triggerHapticFeedback,workletHapticFeedbackTypesSoft);}else{shouldOpen=shouldOpenFromPosition();}settleDrawer(shouldOpen);didSettle.set(true);const wasOpenAtStart=gestureState.get().panelX>0;if(shouldOpen&&!wasOpenAtStart){scheduleOnRN(trackServerDrawerInteract,workletServerDrawerInteractActionOpen);}else if(!wasOpenAtStart){scheduleOnRN(trackServerDrawerInteract,workletServerDrawerInteractActionPeek);}})" };
 let closure_39 = { code: "(function useHomeDrawerGestureTsx20(){let[gestureState,didSettle,settleDrawer,shouldOpenFromPosition,isPanelTouchActive,scheduleOnRN,noteInteraction,dragOffsetX,activationOffsetX]=this.__closure;if(gestureState.get().active&&!didSettle.get()){settleDrawer(shouldOpenFromPosition());}isPanelTouchActive.set(false);scheduleOnRN(noteInteraction);gestureState.set({active:false,initialX:0,initialY:0,panelX:0});dragOffsetX.set(0);activationOffsetX.set(0);})" };
 let obj = { gesture: Gesture.Pan(), panelStyles: {}, gestureState: ReanimatedHelperTypes.createFakeSharedValue({ active: false, initialX: 0, initialY: 0, panelX: 0 }), panelX: ReanimatedHelperTypes.createFakeSharedValue(0), panelTranslateX: ReanimatedHelperTypes.createFakeSharedValue(0), guildsBarDrawerStyle: {}, guildsBarPullX: ReanimatedHelperTypes.createFakeSharedValue(0) };
 Gesture = LegacyBaseButton.Gesture;
@@ -96,32 +96,33 @@ export function useHomeGesture() {
   let tmp34;
   let tmp35;
   let tmp36;
-  let tmp58;
+  let tmp37;
   let tmp59;
   let tmp60;
   let tmp61;
-  let tmp63;
+  let tmp62;
   let tmp64;
-  let tmp66;
+  let tmp65;
   let tmp67;
   let tmp68;
   let tmp69;
   let tmp70;
   let tmp71;
-  let tmp73;
+  let tmp72;
   let tmp74;
   let tmp75;
   let tmp76;
   let tmp77;
   let tmp78;
-  let tmp81;
+  let tmp79;
   let tmp82;
   let tmp83;
   let tmp84;
   let tmp85;
   let tmp86;
-  let tmp88;
+  let tmp87;
   let tmp89;
+  let tmp90;
   let updateMaxX;
   let tmp = landOnHome;
   let tmp2 = snapX;
@@ -174,7 +175,9 @@ export function useHomeGesture() {
   useHomeDrawerGestureTsx1.__initData = tmp14;
   const obj12 = landOnHome(snapX[8]);
   derivedValue = obj12.useDerivedValue(useHomeDrawerGestureTsx1);
-  let items2 = [closure_21, derivedValue];
+  const IMPACT_MEDIUM = tmp(tmp2[11]).HapticFeedbackTypes.IMPACT_MEDIUM;
+  const SOFT = tmp(tmp2[11]).HapticFeedbackTypes.SOFT;
+  let items2 = [IMPACT_MEDIUM, derivedValue];
   [tmp20, tmp21] = items2;
   function useHomeDrawerGestureTsx2() {
     return _undefined.get();
@@ -183,19 +186,20 @@ export function useHomeGesture() {
   useHomeDrawerGestureTsx2.__closure = items3;
   useHomeDrawerGestureTsx2.__workletHash = 2182322128830;
   useHomeDrawerGestureTsx2.__initData = tmp20;
-  let items4 = [closure_22, gestureState, sharedValue3, snapX, , , , , , , , , , ];
+  let items4 = [SOFT, gestureState, sharedValue3, snapX, , , , , , , , , , , ];
   const useAnimatedReaction = tmp(tmp2[8]).useAnimatedReaction;
   const tmpResult = tmp(tmp2[8]);
-  items4[4] = tmp(tmp2[11]).withTiming;
+  items4[4] = tmp(tmp2[12]).withTiming;
   items4[5] = sharedValue7;
   items4[6] = sharedValue3;
-  items4[7] = tmp(tmp2[12]).scheduleOnRN;
-  items4[8] = tmp(tmp2[13]).triggerHapticFeedback;
-  items4[9] = tmp(tmp2[13]).HapticFeedbackTypes;
+  items4[7] = tmp(tmp2[13]).scheduleOnRN;
+  items4[8] = tmp(tmp2[11]).triggerHapticFeedback;
+  items4[9] = IMPACT_MEDIUM;
   items4[10] = sharedValue5;
   items4[11] = sharedValue4;
   items4[12] = sharedValue7;
   items4[13] = sharedValue6;
+  items4[14] = SOFT;
   let c0;
   let c1;
   let c2;
@@ -209,7 +213,8 @@ export function useHomeGesture() {
   let c10;
   let c11;
   let c12;
-  [tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35, tmp36] = items4;
+  let c13;
+  [tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35, tmp36, tmp37] = items4;
   function useHomeDrawerGestureTsx3(arg0, arg1) {
     if (_undefined.get().active) {
       if (null !== arg1) {
@@ -217,52 +222,52 @@ export function useHomeGesture() {
           if (arg0) {
             result = obj.set(true);
             const result1 = _undefined2.set(_undefined3(c4, c5, "animate-always"));
-            _undefined4(c7, _undefined5.IMPACT_MEDIUM);
+            _undefined4(c7, c8);
           } else if (_undefined.get()) {
-            const result2 = _undefined6.set(_undefined3(0, c10));
-            const result3 = _undefined7.set(false);
-            const result4 = _undefined8.set(false);
+            const result2 = _undefined5.set(_undefined3(0, c10));
+            const result3 = _undefined6.set(false);
+            const result4 = _undefined7.set(false);
             const result5 = _undefined2.set(_undefined3(0, c10, "animate-always"));
-            _undefined4(c7, _undefined5.SOFT);
+            _undefined4(c7, c13);
           }
           return tmp18;
         }
       }
     }
   }
-  let items5 = [tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35, tmp36];
+  let items5 = [tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35, tmp36, tmp37];
   useHomeDrawerGestureTsx3.__closure = items5;
-  useHomeDrawerGestureTsx3.__workletHash = 16083884898345;
+  useHomeDrawerGestureTsx3.__workletHash = 10374003197166;
   useHomeDrawerGestureTsx3.__initData = tmp23;
   const animatedReaction = useAnimatedReaction(useHomeDrawerGestureTsx2, useHomeDrawerGestureTsx3);
-  const tmp38 = panelX(tmp2[14])();
-  closure_21 = tmp38;
-  const tmp39 = panelX(tmp2[15])();
-  closure_22 = tmp39;
+  const tmp39 = panelX(tmp2[14])();
+  closure_23 = tmp39;
+  const tmp40 = panelX(tmp2[15])();
+  closure_24 = tmp40;
   const isChatBesideChannelList = panelX(tmp2[16])().isChatBesideChannelList;
-  const tmp40 = panelX(tmp2[17])();
-  const tmp41 = tmp40 === sharedValue5.GESTURE_FULL || tmp40 === sharedValue5.GESTURE_EDGE;
+  const tmp41 = panelX(tmp2[17])();
+  const tmp42 = tmp41 === sharedValue5.GESTURE_FULL || tmp41 === sharedValue5.GESTURE_EDGE;
   const tmp22 = sharedValue7;
   if (enableHome) {
-    enableHome = !tmp41;
+    enableHome = !tmp42;
   }
   if (enableHome) {
     enableHome = !isChatBesideChannelList;
   }
   const tmpResult11 = tmp(tmp2[9]);
-  const tmp42 = enableHome && tmpResult11.useIsFocused();
-  closure_24 = tmp42;
+  const tmp43 = enableHome && tmpResult11.useIsFocused();
+  closure_26 = tmp43;
   const tmpResult12 = tmp(tmp2[8]);
   const sharedValue8 = tmpResult12.useSharedValue(0);
-  let tmp45 = enableHome;
+  let tmp46 = enableHome;
   const useHomeDrawerPeekHint = tmp(tmp2[18]).useHomeDrawerPeekHint;
   tmp(tmp2[18]);
   if (enableHome) {
-    tmp45 = enablePeekHint;
+    tmp46 = enablePeekHint;
   }
-  const homeDrawerPeekHint = useHomeDrawerPeekHint(tmp45, sharedValue8);
+  const homeDrawerPeekHint = useHomeDrawerPeekHint(tmp46, sharedValue8);
   let state = navigation.getState();
-  let tmp49;
+  let tmp50;
   let coerceGuildsRoute = tmp(tmp2[19]).coerceGuildsRoute;
   tmp(tmp2[19]);
   if (state != null) {
@@ -275,12 +280,12 @@ export function useHomeGesture() {
       if (num == null) {
         num = 0;
       }
-      tmp49 = routes[num];
+      tmp50 = routes[num];
     }
   }
-  let coerceGuildsRouteResult = coerceGuildsRoute(tmp49);
-  let tmp51 = enableHome;
-  if (tmp51) {
+  let coerceGuildsRouteResult = coerceGuildsRoute(tmp50);
+  let tmp52 = enableHome;
+  if (tmp52) {
     drawerOpen = undefined;
     if (coerceGuildsRouteResult != null) {
       let params = coerceGuildsRouteResult.params;
@@ -291,17 +296,17 @@ export function useHomeGesture() {
     if (drawerOpen == null) {
       drawerOpen = landOnHome;
     }
-    tmp51 = drawerOpen;
+    tmp52 = drawerOpen;
   }
-  drawerOpen = tmp51;
+  drawerOpen = tmp52;
   let num2 = 0;
-  if (tmp51) {
-    num2 = maxX(tmp38, tmp39);
+  if (tmp52) {
+    num2 = maxX(tmp39, tmp40);
   }
-  let items6 = [tmp38, tmp39, updateMaxX, enableHome];
+  let items6 = [tmp39, tmp40, updateMaxX, enableHome];
   const effect = obj11.useEffect(() => {
     if (enableHome) {
-      updateMaxX(closure_21, closure_22);
+      updateMaxX(closure_23, closure_24);
     } else {
       updateMaxX({ width: 0, height: 0 }, { top: 0, bottom: 0, left: 0, right: 0 });
     }
@@ -369,7 +374,7 @@ export function useHomeGesture() {
     };
   }, items8);
   const ref = obj11.useRef(false);
-  let items9 = [enableHome, tmp51, num2, panelX, isOpenTarget];
+  let items9 = [enableHome, tmp52, num2, panelX, isOpenTarget];
   const layoutEffect = obj11.useLayoutEffect(() => {
     const tmp = enableHome && !ref.current;
     if (tmp) {
@@ -382,21 +387,21 @@ export function useHomeGesture() {
       ref.current = true;
     }
   }, items9);
-  let items10 = [enableHome, panelX, snapX, sharedValue8];
-  [tmp58, tmp59, tmp60, tmp61] = items10;
+  let items10 = [closure_23, panelX, snapX, sharedValue8];
+  [tmp59, tmp60, tmp61, tmp62] = items10;
   function useHomeDrawerGestureTsx4() {
     const value = _undefined.get();
     const sum = value + _undefined2.get();
     return sum + _undefined3.get();
   }
-  let items11 = [tmp59, tmp60, tmp61];
+  let items11 = [tmp60, tmp61, tmp62];
   useHomeDrawerGestureTsx4.__closure = items11;
   useHomeDrawerGestureTsx4.__workletHash = 13135043941592;
-  useHomeDrawerGestureTsx4.__initData = tmp58;
+  useHomeDrawerGestureTsx4.__initData = tmp59;
   const tmpResult15 = tmp(tmp2[8]);
   const derivedValue1 = tmpResult15.useDerivedValue(useHomeDrawerGestureTsx4);
   let items12 = [closure_24, derivedValue1];
-  [tmp63, tmp64] = items12;
+  [tmp64, tmp65] = items12;
   function useHomeDrawerGestureTsx5() {
     let items;
     const obj = { transform: items };
@@ -404,14 +409,14 @@ export function useHomeGesture() {
     ({ translateX: _undefined.get() });
     return obj;
   }
-  let items13 = [tmp64];
+  let items13 = [tmp65];
   useHomeDrawerGestureTsx5.__closure = items13;
   useHomeDrawerGestureTsx5.__workletHash = 3831081045453;
-  useHomeDrawerGestureTsx5.__initData = tmp63;
+  useHomeDrawerGestureTsx5.__initData = tmp64;
   const tmpResult16 = tmp(tmp2[8]);
   const animatedStyle = tmpResult16.useAnimatedStyle(useHomeDrawerGestureTsx5);
-  let items14 = [drawerOpen, isOpenTarget, isPanelTouchActive, derivedValue1];
-  [tmp66, tmp67, tmp68, tmp69] = items14;
+  let items14 = [enableHome, isOpenTarget, isPanelTouchActive, derivedValue1];
+  [tmp67, tmp68, tmp69, tmp70] = items14;
   function useHomeDrawerGestureTsx6() {
     let value = _undefined.get();
     if (!value) {
@@ -421,26 +426,26 @@ export function useHomeGesture() {
     }
     return value;
   }
-  let items15 = [tmp67, tmp68, tmp69];
+  let items15 = [tmp68, tmp69, tmp70];
   useHomeDrawerGestureTsx6.__closure = items15;
   useHomeDrawerGestureTsx6.__workletHash = 10136721116202;
-  useHomeDrawerGestureTsx6.__initData = tmp66;
-  let items16 = [num2, sharedValue4];
-  [tmp70, tmp71] = items16;
+  useHomeDrawerGestureTsx6.__initData = tmp67;
+  let items16 = [closure_26, sharedValue4];
+  [tmp71, tmp72] = items16;
   function useHomeDrawerGestureTsx7(arg0) {
     const value = arg0 && _undefined.get();
     if (value) {
       result = _undefined.set(false);
     }
   }
-  let items17 = [tmp71];
+  let items17 = [tmp72];
   useHomeDrawerGestureTsx7.__closure = items17;
   useHomeDrawerGestureTsx7.__workletHash = 818068477594;
-  useHomeDrawerGestureTsx7.__initData = tmp70;
+  useHomeDrawerGestureTsx7.__initData = tmp71;
   const tmpResult17 = tmp(tmp2[8]);
   const animatedReaction1 = tmpResult17.useAnimatedReaction(useHomeDrawerGestureTsx6, useHomeDrawerGestureTsx7);
-  let items18 = [ref, derivedValue1, sharedValue4, navigation, 48, tmp22];
-  [tmp73, tmp74, tmp75, tmp76, tmp77, tmp78] = items18;
+  let items18 = [drawerOpen, derivedValue1, sharedValue4, navigation, 48, tmp22];
+  [tmp74, tmp75, tmp76, tmp77, tmp78, tmp79] = items18;
   function useHomeDrawerGestureTsx8() {
     const value = _undefined.get();
     let num = 0;
@@ -460,13 +465,13 @@ export function useHomeGesture() {
     }
     return num;
   }
-  let items19 = [tmp74, tmp75, tmp76, tmp77, tmp78];
+  let items19 = [tmp75, tmp76, tmp77, tmp78, tmp79];
   useHomeDrawerGestureTsx8.__closure = items19;
   useHomeDrawerGestureTsx8.__workletHash = 4744333108989;
-  useHomeDrawerGestureTsx8.__initData = tmp73;
+  useHomeDrawerGestureTsx8.__initData = tmp74;
   const tmpResult18 = tmp(tmp2[8]);
   const derivedValue2 = tmpResult18.useDerivedValue(useHomeDrawerGestureTsx8);
-  const items20 = [derivedValue1, , , , , ];
+  const items20 = [num2, , , , , ];
   const useDerivedValue = tmp(tmp2[8]).useDerivedValue;
   tmp(tmp2[8]);
   items20[1] = tmp(tmp2[20]).accessibilityPreferencesSharedValue;
@@ -478,7 +483,7 @@ export function useHomeGesture() {
   c2 = undefined;
   c3 = undefined;
   c4 = undefined;
-  [tmp81, tmp82, tmp83, tmp84, tmp85, tmp86] = items20;
+  [tmp82, tmp83, tmp84, tmp85, tmp86, tmp87] = items20;
   function useHomeDrawerGestureTsx9() {
     let num = 0;
     if (!_undefined.get().reduceMotion) {
@@ -488,14 +493,14 @@ export function useHomeGesture() {
     }
     return num;
   }
-  const items21 = [tmp82, tmp83, tmp84, tmp85, tmp86];
+  const items21 = [tmp83, tmp84, tmp85, tmp86, tmp87];
   useHomeDrawerGestureTsx9.__closure = items21;
   useHomeDrawerGestureTsx9.__workletHash = 7013202740043;
-  useHomeDrawerGestureTsx9.__initData = tmp81;
+  useHomeDrawerGestureTsx9.__initData = tmp82;
   const derivedValue3 = useDerivedValue(useHomeDrawerGestureTsx9);
-  const items22 = [animatedStyle, derivedValue3];
+  const items22 = [ref, derivedValue3];
   c0 = undefined;
-  [tmp88, tmp89] = items22;
+  [tmp89, tmp90] = items22;
   function useHomeDrawerGestureTsx10() {
     let items;
     const obj = { transform: items };
@@ -503,22 +508,24 @@ export function useHomeGesture() {
     ({ translateX: _undefined.get() });
     return obj;
   }
-  const items23 = [tmp89];
+  const items23 = [tmp90];
   useHomeDrawerGestureTsx10.__closure = items23;
   useHomeDrawerGestureTsx10.__workletHash = 3575476532345;
-  useHomeDrawerGestureTsx10.__initData = tmp88;
+  useHomeDrawerGestureTsx10.__initData = tmp89;
   const tmpResult20 = tmp(tmp2[8]);
   const guildsBarDrawerStyle = tmpResult20.useAnimatedStyle(useHomeDrawerGestureTsx10);
-  const items24 = [gestureState, panelX, snapX, isOpenTarget, sharedValue2, sharedValue3, derivedValue, sharedValue4, derivedValue2, sharedValue5, sharedValue6, sharedValue7, sharedValue, sharedValue1, tmp42, maxX, isPanelTouchActive, noteInteraction, callback];
+  const items24 = [gestureState, panelX, snapX, isOpenTarget, sharedValue2, sharedValue3, derivedValue, sharedValue4, derivedValue2, sharedValue5, sharedValue6, sharedValue7, sharedValue, sharedValue1, tmp43, maxX, isPanelTouchActive, noteInteraction, callback, IMPACT_MEDIUM, SOFT];
   const memo = obj11.useMemo(() => {
+    let OPEN;
+    let PEEK;
     let tmp100;
     let tmp101;
     let tmp102;
     let tmp103;
     let tmp104;
     let tmp105;
+    let tmp106;
     let tmp107;
-    let tmp108;
     let tmp109;
     let tmp110;
     let tmp111;
@@ -527,6 +534,8 @@ export function useHomeGesture() {
     let tmp114;
     let tmp115;
     let tmp116;
+    let tmp117;
+    let tmp118;
     let tmp12;
     let tmp13;
     let tmp14;
@@ -632,7 +641,7 @@ export function useHomeGesture() {
     items2[4] = maxX;
     items2[5] = HomeDrawerAnimations.HOME_DRAWER_SETTLE_TIMING;
     items2[6] = snapX;
-    items2[7] = _mod1712.scheduleOnRN;
+    items2[7] = _mod1715.scheduleOnRN;
     items2[8] = NavigationRouteUtils.setHomeDrawerState;
     [tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20] = items2;
     function settleDrawer(arg0) {
@@ -652,11 +661,11 @@ export function useHomeGesture() {
     settleDrawer.__initData = tmp12;
     const items4 = [closure_32, sharedValue7, sharedValue4, sharedValue5, , , , , , , , ];
     let tmp23 = sharedValue5;
-    items4[4] = _mod1659.clamp;
+    items4[4] = _mod1662.clamp;
     items4[5] = derivedValue2;
     items4[6] = 12;
     items4[7] = 16;
-    items4[8] = _mod1659.withSequence;
+    items4[8] = _mod1662.withSequence;
     items4[9] = timing_timing.withTiming;
     items4[10] = HomeDrawerAnimations.HOME_DRAWER_FLING_THROW_TIMING;
     items4[11] = HomeDrawerAnimations.HOME_DRAWER_FLING_RETURN_TIMING;
@@ -717,9 +726,10 @@ export function useHomeGesture() {
     shouldOpenFromPosition.__closure = items9;
     shouldOpenFromPosition.__workletHash = 345325928396;
     shouldOpenFromPosition.__initData = tmp47;
-    const Gesture = tmp8(7024).Gesture;
+    ({ OPEN, PEEK } = closure_19);
+    const Gesture = tmp8(7187).Gesture;
     const PanResult = Gesture.Pan();
-    const enabledResult = PanResult.enabled(closure_24);
+    const enabledResult = PanResult.enabled(closure_26);
     const manualActivationResult = enabledResult.manualActivation(true);
     result = manualActivationResult.shouldCancelWhenOutside(false);
     const items10 = [closure_35, isPanelTouchActive, sharedValue, sharedValue1, sharedValue2, sharedValue3, sharedValue6, sharedValue7, tmp23, , , , , ];
@@ -819,18 +829,20 @@ export function useHomeGesture() {
     useHomeDrawerGestureTsx18.__initData = tmp76;
     const onBeginResult = onBegin(useHomeDrawerGestureTsx16);
     const onTouchesMoveResult = onBeginResult.onTouchesMove(useHomeDrawerGestureTsx17);
-    const items16 = [closure_38, sharedValue1, sharedValue, authStore, React4, sharedValue6, fireThrow, c16, , , , , , , , , ];
+    const items16 = [closure_38, sharedValue1, sharedValue, authStore, React4, sharedValue6, fireThrow, c16, , , , , , , , , , , ];
     const onEnd = onTouchesMoveResult.onChange(useHomeDrawerGestureTsx18).onEnd;
     onTouchesMoveResult.onChange(useHomeDrawerGestureTsx18);
-    items16[8] = _mod1712.scheduleOnRN;
+    items16[8] = _mod1715.scheduleOnRN;
     items16[9] = HapticUtils.triggerHapticFeedback;
-    items16[10] = HapticUtils.HapticFeedbackTypes;
-    items16[11] = shouldOpenFromPosition;
-    items16[12] = settleDrawer;
-    items16[13] = sharedValue2;
-    items16[14] = gestureState;
-    items16[15] = callback;
-    items16[16] = closure_19;
+    items16[10] = IMPACT_MEDIUM;
+    items16[11] = SOFT;
+    items16[12] = shouldOpenFromPosition;
+    items16[13] = settleDrawer;
+    items16[14] = sharedValue2;
+    items16[15] = gestureState;
+    items16[16] = callback;
+    items16[17] = OPEN;
+    items16[18] = PEEK;
     let c9;
     let c10;
     let c11;
@@ -838,7 +850,9 @@ export function useHomeGesture() {
     let c13;
     let c14;
     let c15;
-    [tmp89, tmp90, tmp91, tmp92, tmp93, tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100, tmp101, tmp102, tmp103, tmp104, tmp105] = items16;
+    c16 = undefined;
+    let c17;
+    [tmp89, tmp90, tmp91, tmp92, tmp93, tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100, tmp101, tmp102, tmp103, tmp104, tmp105, tmp106, tmp107] = items16;
     function useHomeDrawerGestureTsx19(velocityX) {
       let flag;
       const value = _undefined.get();
@@ -856,38 +870,38 @@ export function useHomeGesture() {
       if (tmp4) {
         flag = true;
         if (sum < c6) {
-          _undefined5(c8, _undefined6.IMPACT_MEDIUM);
+          _undefined5(c8, c9);
           flag = true;
         }
       } else {
         if (velocityX.velocityX < -tmp3) {
           if (sum < -c3) {
-            _undefined5(c8, _undefined6.SOFT);
+            _undefined5(c8, c10);
             flag = false;
           }
         }
-        flag = _undefined7();
+        flag = _undefined6();
       }
-      _undefined8(flag);
-      result = _undefined9.set(true);
-      const tmp23 = _undefined10.get().panelX > 0;
+      _undefined7(flag);
+      result = _undefined8.set(true);
+      const tmp23 = _undefined9.get().panelX > 0;
       if (flag) {
         if (!tmp23) {
-          _undefined5(c14, _undefined11.OPEN);
+          _undefined5(c15, c16);
         }
       }
       if (!tmp23) {
-        _undefined5(c14, _undefined11.PEEK);
+        _undefined5(c15, c17);
       }
     }
-    const items17 = [tmp90, tmp91, tmp92, tmp93, tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100, tmp101, tmp102, tmp103, tmp104, tmp105];
+    const items17 = [tmp90, tmp91, tmp92, tmp93, tmp94, tmp95, tmp96, tmp97, tmp98, tmp99, tmp100, tmp101, tmp102, tmp103, tmp104, tmp105, tmp106, tmp107];
     useHomeDrawerGestureTsx19.__closure = items17;
-    useHomeDrawerGestureTsx19.__workletHash = 14013089644907;
+    useHomeDrawerGestureTsx19.__workletHash = 4257361677009;
     useHomeDrawerGestureTsx19.__initData = tmp89;
     const items18 = [closure_39, gestureState, sharedValue2, settleDrawer, shouldOpenFromPosition, isPanelTouchActive, , , , ];
     const onFinalize = onEnd(useHomeDrawerGestureTsx19).onFinalize;
     onEnd(useHomeDrawerGestureTsx19);
-    items18[6] = _mod1712.scheduleOnRN;
+    items18[6] = _mod1715.scheduleOnRN;
     items18[7] = noteInteraction;
     items18[8] = sharedValue;
     items18[9] = sharedValue1;
@@ -900,7 +914,7 @@ export function useHomeGesture() {
     let c6;
     let c7;
     let c8;
-    [tmp107, tmp108, tmp109, tmp110, tmp111, tmp112, tmp113, tmp114, tmp115, tmp116] = items18;
+    [tmp109, tmp110, tmp111, tmp112, tmp113, tmp114, tmp115, tmp116, tmp117, tmp118] = items18;
     function useHomeDrawerGestureTsx20() {
       let active = _undefined.get().active;
       const obj = _undefined;
@@ -916,10 +930,10 @@ export function useHomeGesture() {
       const result2 = _undefined7.set(0);
       const result3 = _undefined8.set(0);
     }
-    const items19 = [tmp108, tmp109, tmp110, tmp111, tmp112, tmp113, tmp114, tmp115, tmp116];
+    const items19 = [tmp110, tmp111, tmp112, tmp113, tmp114, tmp115, tmp116, tmp117, tmp118];
     useHomeDrawerGestureTsx20.__closure = items19;
     useHomeDrawerGestureTsx20.__workletHash = 4642709264773;
-    useHomeDrawerGestureTsx20.__initData = tmp107;
+    useHomeDrawerGestureTsx20.__initData = tmp109;
     return onFinalize(useHomeDrawerGestureTsx20);
   }, items24);
   const first = isOpenTarget(obj11.useState(() => ({ gesture: memo, panelStyles: animatedStyle, gestureState, panelX, panelTranslateX: derivedValue1, guildsBarDrawerStyle, guildsBarPullX: derivedValue3 })), 1)[0];

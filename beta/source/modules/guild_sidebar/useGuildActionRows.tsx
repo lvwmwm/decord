@@ -1,19 +1,20 @@
-// Module ID: 18568
-// Function ID: 18569
+// Module ID: 19000
+// Function ID: 19001
 // Name: useGuildActionRows
-// Dependencies: [32, 7765, 9802, 1071, 13378, 7763, 7739, 7761, 7751, 7764, 563, 7737, 7767, 13278, 7769, 10660, 11954, 9098, 13542, 18523, 7773, 7772, 18569, 9720, 5076, 2]
+// Dependencies: [32, 7933, 9994, 1071, 13783, 7931, 7904, 7926, 7916, 7932, 563, 19001, 7935, 13731, 7937, 10853, 12438, 9289, 13945, 18954, 7941, 7940, 19002, 9911, 5232, 2]
 // Exports: default
 
-// Module 18568 (useGuildActionRows)
+// Module 19000 (useGuildActionRows)
 import Constants from "Constants" /* 1071 */;
-import useIsNewMemberDefault from "useIsNewMember" /* 7767 */;
-import GuildSidebarConstants from "GuildSidebarConstants" /* 9802 */;
-import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 11954 */;
-import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13378 */;
-import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13542 */;
-import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 18523 */;
+import useIsNewMemberDefault from "useIsNewMember" /* 7935 */;
+import GuildSidebarConstants from "GuildSidebarConstants" /* 9994 */;
+import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 12438 */;
+import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13783 */;
+import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13945 */;
+import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 18954 */;
+import useShowConjureChannelDefault from "useShowConjureChannel" /* 19001 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7765 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7933 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -42,33 +43,32 @@ export default function useGuildActionRows(id) {
   const items1 = [id.id];
   const obj6 = require("useStateFromStores");
   const stateFromStores = obj6.useStateFromStores(items, () => GuildOnboardingHomeSettingsStore.getNewMemberActions(id.id), items1);
-  const obj7 = require("ConjureUtils");
-  const canAccessConjure = obj7.useCanAccessConjure(id, "useGuildActionRows");
+  const tmp9 = useShowConjureChannelDefault(id);
   const tmp10 = useIsNewMemberDefault(id.id);
-  const obj8 = require("MemberActionUtils");
-  const allActionsCompleted = obj8.useAllActionsCompleted(id.id);
-  const obj9 = require("MemberSafetyPermissionsUtils");
-  const canAccessMemberSafetyPage = obj9.useCanAccessMemberSafetyPage(id.id);
-  const obj10 = require("canUseGuildSpace");
-  const canUseGuildSpace = obj10.useCanUseGuildSpace(id.id, "useGuildActionRows");
+  const obj7 = require("MemberActionUtils");
+  const allActionsCompleted = obj7.useAllActionsCompleted(id.id);
+  const obj8 = require("MemberSafetyPermissionsUtils");
+  const canAccessMemberSafetyPage = obj8.useCanAccessMemberSafetyPage(id.id);
+  const obj9 = require("canUseGuildSpace");
+  const canUseGuildSpace = obj9.useCanUseGuildSpace(id.id, "useGuildActionRows");
   const tmp14 = useGuildOnboardingAvailableDefault(id);
   const features = id.features;
-  const obj11 = require("isOptInEnabled");
-  const optInEnabledForGuild = obj11.useOptInEnabledForGuild(id.id);
+  const obj10 = require("isOptInEnabled");
+  const optInEnabledForGuild = obj10.useOptInEnabledForGuild(id.id);
   const hasItem = features.has(GuildFeatures.HUB);
   ({ features: features2, features: features3 } = id);
   const hasItem1 = features2.has(GuildFeatures.COMMUNITY);
   const hasItem2 = features3.has(GuildFeatures.ENABLED_MODERATION_EXPERIENCE_FOR_NON_COMMUNITY);
   const tmp20 = useHasAllocateBoostPermissionDefault(id.id);
   const tmp21 = useTotalPossibleBoostCountDefault(id);
-  const obj12 = require("GuildOfficialMessageUtils");
-  const isGuildOfficialMessagesEnabled = obj12.useIsGuildOfficialMessagesEnabled(id.id, "useGuildActionRows");
-  const obj13 = require("GameServerExperiment");
-  const gameServerEnabled = obj13.useGameServerEnabled(id.id, "useGuildActionRows");
+  const obj11 = require("GuildOfficialMessageUtils");
+  const isGuildOfficialMessagesEnabled = obj11.useIsGuildOfficialMessagesEnabled(id.id, "useGuildActionRows");
+  const obj12 = require("GameServerExperiment");
+  const gameServerEnabled = obj12.useGameServerEnabled(id.id, "useGuildActionRows");
   const features4 = id.features;
   const hasItem3 = features4.has(GuildFeatures.GAME_SERVERS);
-  const obj14 = require("GameServerTabAlwaysOnExperiment");
-  const isGameServerTabAlwaysOnEnabled = obj14.useIsGameServerTabAlwaysOnEnabled("useGuildActionRows");
+  const obj13 = require("GameServerTabAlwaysOnExperiment");
+  const isGameServerTabAlwaysOnEnabled = obj13.useIsGameServerTabAlwaysOnEnabled("useGuildActionRows");
   require("useSelectedDismissibleContent");
   const tmp16 = GuildFeatures;
   const tmp3 = _require;
@@ -76,7 +76,7 @@ export default function useGuildActionRows(id) {
     if (isGameServerTabAlwaysOnEnabled) {
       let items2;
       if (!hasItem3) {
-        items2 = [tmp3(5076).DismissibleContent.EMPTY_GAME_SERVER_TAB];
+        items2 = [tmp3(5232).DismissibleContent.EMPTY_GAME_SERVER_TAB];
       }
       const items3 = [];
       const first = _slicedToArray(tmp27(items2, { bypassAutoDismiss: true }), 1)[0];
@@ -136,7 +136,7 @@ export default function useGuildActionRows(id) {
                   items3.push(ChannelListGuildActionRow.GAME_SERVERS_EMPTY);
                 }
               }
-              if (canAccessConjure) {
+              if (tmp9) {
                 items3.push(ChannelListGuildActionRow.GUILD_CONJURE);
               }
               return items3;

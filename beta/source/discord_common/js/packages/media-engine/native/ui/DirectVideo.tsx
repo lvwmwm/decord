@@ -1,13 +1,13 @@
-// Module ID: 5477
-// Function ID: 5478
+// Module ID: 5626
+// Function ID: 5627
 // Name: DirectVideo
-// Dependencies: [19, 21, 4, 5478, 5479, 2]
+// Dependencies: [19, 21, 4, 5627, 5628, 2]
 // Exports: default
 
-// Module 5477 (DirectVideo)
+// Module 5626 (DirectVideo)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Fragment from "Fragment" /* 21 */;
-import DirectVideoStream from "DirectVideoStream" /* 5478 */;
+import DirectVideoStream from "DirectVideoStream" /* 5627 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 

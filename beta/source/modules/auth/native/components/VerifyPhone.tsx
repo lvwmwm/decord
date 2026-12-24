@@ -1,18 +1,18 @@
-// Module ID: 18261
-// Function ID: 18262
+// Module ID: 18697
+// Function ID: 18698
 // Name: VerifyPhone
-// Dependencies: [5, 32, 19, 18234, 18235, 1071, 21, 18231, 18250, 5771, 7416, 1113, 7449, 18262, 7450, 2]
+// Dependencies: [5, 32, 19, 18671, 18672, 1071, 21, 18668, 18686, 5932, 7579, 1114, 7612, 18698, 7613, 2]
 // Exports: default
 
-// Module 18261 (VerifyPhone)
+// Module 18697 (VerifyPhone)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18234 */;
-import RegistrationBailoutButtonDefault from "RegistrationBailoutButton" /* 18262 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18671 */;
+import RegistrationBailoutButtonDefault from "RegistrationBailoutButton" /* 18698 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import RegistrationConstants from "RegistrationConstants" /* 18235 */;
+import RegistrationConstants from "RegistrationConstants" /* 18672 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, c4, closure_3;
@@ -53,8 +53,8 @@ export default function VerifyPhone(phone) {
   [tmp6, c6] = _slicedToArray(react.useState(false), 2);
   const tmp5 = _slicedToArray(react.useState(false), 2);
   let closure_7 = react.useRef(false);
-  const context = react.useContext(phone(18231).TrackRegistrationContext);
-  const tmp8 = onPhoneTokenReceived(18250);
+  const context = react.useContext(phone(18668).TrackRegistrationContext);
+  const tmp8 = onPhoneTokenReceived(18686);
   tmp8(closure_7(sourceState));
   const items = [context];
   const effect = react.useEffect(() => {
@@ -63,7 +63,7 @@ export default function VerifyPhone(phone) {
       context(obj);
     }
   }, items);
-  const tmp11 = onPhoneTokenReceived(5771)(() => {
+  const tmp11 = onPhoneTokenReceived(5932)(() => {
     let ref;
     return () => {
       let tmpResult;
@@ -88,7 +88,7 @@ export default function VerifyPhone(phone) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -156,7 +156,7 @@ export default function VerifyPhone(phone) {
             c4 = 0;
           }
           c6 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp41) {
         closure_3 = tmp41;
@@ -186,7 +186,7 @@ export default function VerifyPhone(phone) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -217,7 +217,7 @@ export default function VerifyPhone(phone) {
         } else {
           _undefined(false);
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp11) {
         c3 = 3;
@@ -229,7 +229,7 @@ export default function VerifyPhone(phone) {
   const callback2 = useCallback2(function() {
     return closure_0(...arguments);
   }, items2);
-  onPhoneTokenReceived(7449)(callback2);
+  onPhoneTokenReceived(7612)(callback2);
   const items3 = [onBail];
   const memo = react.useMemo(() => {
     let tmp2 = null;
@@ -238,6 +238,6 @@ export default function VerifyPhone(phone) {
     }
     return tmp2;
   }, items3);
-  onPhoneTokenReceived(7450);
-  return <tmp16 title={title} description={description} error={tmp4} onCodeEntered={onCodeEntered} codeType={phone(7450).CodeType.NUMERIC} footer={memo} disabled={tmp6} loading={first} disableKeyboardAvoidingView />;
+  onPhoneTokenReceived(7613);
+  return <tmp16 title={title} description={description} error={tmp4} onCodeEntered={onCodeEntered} codeType={phone(7613).CodeType.NUMERIC} footer={memo} disabled={tmp6} loading={first} disableKeyboardAvoidingView />;
 };

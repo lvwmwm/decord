@@ -1,31 +1,31 @@
-// Module ID: 21006
-// Function ID: 21007
+// Module ID: 21345
+// Function ID: 21346
 // Name: GuildSettingsModalOfficialMessages
-// Dependencies: [32, 19, 17, 6855, 5245, 5115, 9252, 5249, 1082, 21, 5244, 575, 1113, 17452, 11645, 17454, 1506, 504, 9251, 6885, 7919, 5671, 18675, 2125, 8878, 9286, 1659, 1712, 6857, 12510, 1089, 5762, 9287, 5065, 7773, 671, 1188, 17472, 2]
+// Dependencies: [32, 19, 17, 7018, 5397, 5260, 9443, 5401, 1082, 21, 5396, 575, 1114, 17878, 12065, 17880, 1509, 504, 9442, 7048, 8091, 5832, 19080, 2128, 9064, 9477, 1662, 1715, 7020, 12973, 1089, 5923, 9478, 5221, 7941, 671, 1189, 17898, 2]
 // Exports: default
 
-// Module 21006 (GuildSettingsModalOfficialMessages)
+// Module 21345 (GuildSettingsModalOfficialMessages)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1082 */;
-import intl4 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import TableRowConstants from "TableRowConstants" /* 6855 */;
-import GuildOfficialMessageUtils from "GuildOfficialMessageUtils" /* 7773 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7919 */;
-import AssetRegistryDefault from "AssetRegistry" /* 17472 */;
+import intl4 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import TableRowConstants from "TableRowConstants" /* 7018 */;
+import GuildOfficialMessageUtils from "GuildOfficialMessageUtils" /* 7941 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 8091 */;
+import AssetRegistryDefault from "AssetRegistry" /* 17898 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9252 */;
-import MessageConstants from "MessageConstants" /* 5249 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9443 */;
+import MessageConstants from "MessageConstants" /* 5401 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -80,7 +80,7 @@ function MessagePreview(theme) {
   obj4 = { style: items1, children: items2 };
   items1 = [tmp.chatContainerInner, { backgroundColor: alphaResult.hex() }];
   alphaResult.hex();
-  const View = tmp3(1659).View;
+  const View = tmp3(1662).View;
   const obj5 = { source: AssetRegistryDefault };
   const Avatar = native.Avatar;
   items2 = [authStore2(Avatar, obj5), ];
@@ -235,7 +235,7 @@ export default function GuildSettingsModalOfficialMessages(guildId) {
       }
     };
     ActionSheetActionCreatorsDefault;
-    const tmp2 = asyncRequire(18675, dependencyMap.paths);
+    const tmp2 = asyncRequire(19080, dependencyMap.paths);
     intl = intl4.intl;
     openLazy(tmp2, "RoleColorPicker", obj);
   }, items5);

@@ -1,51 +1,54 @@
-// Module ID: 19957
-// Function ID: 19958
+// Module ID: 20286
+// Function ID: 20287
 // Name: DisplayNameStylesV2AbstractUI
-// Dependencies: [19, 21, 19958, 19959, 19960, 6957, 5958, 2]
-// Exports: DisplayNameStylesV2AbstractUI
+// Dependencies: [19, 21, 20287, 20288, 20289, 7120, 6119, 2]
 
-// Module 19957 (DisplayNameStylesV2AbstractUI)
+// Module 20286 (DisplayNameStylesV2AbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6957 */;
-import _modDef19958 from "module_19958" /* 19958 */;
-import _modDef19959 from "module_19959" /* 19959 */;
-import _modDef19960 from "module_19960" /* 19960 */;
+import react_native from "react-native" /* 7120 */;
+import _modDef20287 from "module_20287" /* 20287 */;
+import _modDef20288 from "module_20288" /* 20288 */;
+import _modDef20289 from "module_20289" /* 20289 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class DisplayNameStylesV2AbstractUI {
+  constructor(width) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let obj3;
+    let resizeMode;
+    width = width.width;
+    const height = width.height;
+    let num = width.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = width);
+    if (num === undefined) {
+      num = 1;
+    }
+    const items = [width, height, num];
+    const memo = react.useMemo(() => {
+      size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 162 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
+    height(num[6]);
+    obj2 = width(num[5]);
+    obj3 = width(num[5]);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19958 };
+let obj2 = { uri: _modDef20287 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef19959 };
+let obj3 = { uri: _modDef20288 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef19960 };
-({ uri: _modDef19960 });
+obj[3] = { uri: _modDef20289 };
+DisplayNameStylesV2AbstractUI.asset = { kind: "illustration", width: 288, height: 162 };
+({ uri: _modDef20289 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/DisplayNameStylesV2AbstractUI.native.tsx");
 
-export function DisplayNameStylesV2AbstractUI(width) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let obj3;
-  let resizeMode;
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  const items = [width, height, num];
-  const memo = react.useMemo(() => {
-    size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 162 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
-  height(num[6]);
-  obj2 = width(num[5]);
-  obj3 = width(num[5]);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
-}
+export { DisplayNameStylesV2AbstractUI };

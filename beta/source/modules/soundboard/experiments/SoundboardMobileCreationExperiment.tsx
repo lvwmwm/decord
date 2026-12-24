@@ -1,10 +1,10 @@
-// Module ID: 20591
-// Function ID: 20592
+// Module ID: 20882
+// Function ID: 20883
 // Name: SoundboardMobileCreationExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1456, 2]
 
-// Module 20591 (SoundboardMobileCreationExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 20882 (SoundboardMobileCreationExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

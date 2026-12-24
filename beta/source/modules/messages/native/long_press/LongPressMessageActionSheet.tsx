@@ -1,35 +1,35 @@
-// Module ID: 12091
-// Function ID: 12092
+// Module ID: 12548
+// Function ID: 12549
 // Name: LongPressMessageActionSheet
-// Dependencies: [32, 19, 8422, 12092, 11613, 5187, 502, 5115, 5176, 5249, 1071, 21, 7667, 7694, 5621, 12090, 8487, 12093, 504, 7775, 12094, 12095, 5068, 7773, 12096, 6172, 1407, 12097, 8687, 12098, 7711, 12099, 7709, 1631, 12129, 12130, 1113, 11006, 5971, 5978, 5967, 10051, 12134, 9085, 6798, 11629, 10908, 12136, 9528, 6819, 10899, 12138, 12140, 12142, 11621, 5980, 12144, 6796, 6815, 5973, 11485, 11838, 11192, 10569, 3085, 6806, 11069, 11071, 6626, 5854, 8667, 8455, 12058, 2]
+// Dependencies: [5, 32, 19, 8592, 12549, 12033, 5339, 502, 5260, 5328, 5401, 1071, 21, 7832, 7859, 5783, 12547, 8657, 12550, 504, 7943, 12551, 12552, 5224, 7941, 12553, 6335, 1410, 12554, 8863, 6789, 12555, 10899, 7876, 12556, 7874, 1634, 12586, 12587, 1114, 11439, 6132, 6139, 6128, 10244, 12591, 9276, 6961, 12049, 11343, 12593, 9719, 6982, 11334, 12595, 12597, 12599, 12041, 6141, 12601, 6959, 6978, 6134, 11905, 12259, 11623, 10762, 3199, 6969, 11502, 11504, 6016, 8843, 8625, 12515, 2]
 // Exports: default
 
-// Module 12091 (LongPressMessageActionSheet)
+// Module 12548 (LongPressMessageActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import FlagUtils from "FlagUtils" /* 1407 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
-import MessageRecord from "MessageRecord" /* 5187 */;
-import MessageConstants from "MessageConstants" /* 5249 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import useAnalyticsLocations from "useAnalyticsLocations" /* 7667 */;
-import ActionSheet2 from "ActionSheet" /* 7709 */;
-import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12090 */;
-import LongPressMessageActionSheetUtils from "LongPressMessageActionSheetUtils" /* 12099 */;
-import EmojiRowUtils from "EmojiRowUtils" /* 12129 */;
-import EmojiRowDefault from "EmojiRow" /* 12130 */;
+import FlagUtils from "FlagUtils" /* 1410 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
+import MessageRecord from "MessageRecord" /* 5339 */;
+import MessageConstants from "MessageConstants" /* 5401 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5783 */;
+import useAnalyticsLocations from "useAnalyticsLocations" /* 7832 */;
+import ActionSheet2 from "ActionSheet" /* 7874 */;
+import showLongPressMessageActionSheet from "showLongPressMessageActionSheet" /* 12547 */;
+import EmojiRowUtils from "EmojiRowUtils" /* 12586 */;
+import EmojiRowDefault from "EmojiRow" /* 12587 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8422 */;
-import ReportToModStore from "ReportToModStore" /* 12092 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11613 */;
+import GuildAutomodMessageStore from "GuildAutomodMessageStore" /* 8592 */;
+import ReportToModStore from "ReportToModStore" /* 12549 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 12033 */;
 import AuthenticationStore_mod from "AuthenticationStore" /* 502 */;
-import GuildStore_mod from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+import GuildStore_mod from "GuildStore" /* 5260 */;
+import PermissionStore_mod from "PermissionStore" /* 5328 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, set;
+let _require, closure_2, set;
 
 let closure_14;
 let closure_15;
@@ -41,21 +41,22 @@ let closure_20;
 let closure_21;
 let closure_22;
 let closure_23;
-let map1;
+let closure_24;
 let isMessageComponentsV2 = MessageRecord.isMessageComponentsV2;
 let AuthenticationStore = AuthenticationStore_mod;
 let GuildStore = GuildStore_mod;
+let PermissionStore = PermissionStore_mod;
 const FileUploadErrorTypes = MessageConstants.FileUploadErrorTypes;
-({ AnalyticEvents: map1, AnalyticsPages: closure_14, ChannelTypes: closure_15, GuildFeatures: closure_16, LOCAL_BOT_ID: closure_17, MessageAttachmentFlags: closure_18, MessageFlags: closure_19, MessageStates: closure_20, MessageTypes: closure_21, MessageTypesSets: closure_22, Permissions: closure_23 } = Constants);
+({ AnalyticEvents: closure_14, AnalyticsPages: closure_15, ChannelTypes: closure_16, GuildFeatures: closure_17, LOCAL_BOT_ID: closure_18, MessageAttachmentFlags: closure_19, MessageFlags: closure_20, MessageStates: closure_21, MessageTypes: closure_22, MessageTypesSets: closure_23, Permissions: closure_24 } = Constants);
 const jsx = Fragment.jsx;
 let result = size.fileFinishedImporting("modules/messages/native/long_press/LongPressMessageActionSheet.tsx");
 
 export default function LongPressMessageActionSheet(analyticsLocation) {
   let allTextDisplayContent;
   let analyticsLocations;
-  let chatInputRef;
   let closure_10;
-  let closure_8;
+  let closure_11;
+  let closure_12;
   let closure_9;
   let intl10;
   let intl11;
@@ -102,42 +103,33 @@ export default function LongPressMessageActionSheet(analyticsLocation) {
   let isNonUserBotResult;
   let message;
   let props;
-  let props1;
-  let props11;
+  let props12;
   let props13;
   let props14;
-  let props15;
-  let props17;
+  let props16;
+  let props3;
   let props4;
   let props8;
   let selectedMedia;
   let tmp13;
   let tmp14;
   let user;
-  const f103530 = () => {
+  const f106047 = () => {
     const items = [SavedMessagesStore.isMessageReminder(channel.id, message.id), SavedMessagesStore.isMessageBookmarked(channel.id, message.id)];
     return items;
-  };
-  const f103531 = (flags) => {
-    let tmp = null == flags.flags;
-    if (!tmp) {
-      const obj = analyticsLocation(analyticsLocation[26]);
-      tmp = !obj.hasFlag(flags.flags, props12.IS_THUMBNAIL);
-    }
-    return tmp;
   };
   _require = analyticsLocation;
   let tmp = analyticsLocations;
   let tmp3 = analyticsLocation;
-  const tmp4 = analyticsLocations(analyticsLocation[12]);
-  analyticsLocations = tmp4(analyticsLocations(analyticsLocation[13]).MESSAGE_LONG_PRESS_MENU).analyticsLocations;
+  const tmp4 = analyticsLocations(analyticsLocation[13]);
+  analyticsLocations = tmp4(analyticsLocations(analyticsLocation[14]).MESSAGE_LONG_PRESS_MENU).analyticsLocations;
   analyticsLocation = analyticsLocation.analyticsLocation;
   if (undefined === analyticsLocation) {
     analyticsLocation = {};
   }
   ({ user, message } = analyticsLocation);
-  const channel = analyticsLocation.channel;
-  ({ chatInputRef: GuildAutomodMessageStore, selectedMedia } = analyticsLocation);
+  let channel = analyticsLocation.channel;
+  ({ chatInputRef: react, selectedMedia } = analyticsLocation);
   let actionSheetSource = analyticsLocation.actionSheetSource;
   let tmp5;
   if (undefined !== actionSheetSource) {
@@ -145,69 +137,71 @@ export default function LongPressMessageActionSheet(analyticsLocation) {
   }
   actionSheetSource = tmp5;
   const canAddNewReactions = analyticsLocation.canAddNewReactions;
-  isMessageComponentsV2 = undefined !== canAddNewReactions && canAddNewReactions;
+  let closure_8 = undefined !== canAddNewReactions && canAddNewReactions;
+  let obj2 = react;
   let items = [analyticsLocation, channel];
-  const effect = channel.useEffect(() => {
+  const effect = react.useEffect(() => {
     let obj2;
     const obj = { channel_id: channel.id, guild_id: channel.guild_id, location: obj2 };
     const trackWithMetadata = AppAnalyticsUtilsDefault.trackWithMetadata;
-    const MESSAGE_ACTION_SHEET_OPENED = map1.MESSAGE_ACTION_SHEET_OPENED;
+    const MESSAGE_ACTION_SHEET_OPENED = props1.MESSAGE_ACTION_SHEET_OPENED;
     AppAnalyticsUtilsDefault;
-    obj2 = { page: channel.isPrivate() ? gesture.DM_CHANNEL : gesture.GUILD_CHANNEL };
+    obj2 = { page: channel.isPrivate() ? props2.DM_CHANNEL : props2.GUILD_CHANNEL };
     const merged = Object.assign(analyticsLocation);
     trackWithMetadata(MESSAGE_ACTION_SHEET_OPENED, obj);
   }, items);
   const items1 = [analyticsLocation];
-  AuthenticationStore = channel.useCallback(() => {
+  isMessageComponentsV2 = react.useCallback(() => {
     const obj = showLongPressMessageActionSheet;
     const result = obj.showLongPressMessageActionSheet(analyticsLocation);
   }, items1);
   const tmp8 = _require;
-  let obj2 = require("canReplyToMessage");
-  const canReplyToMessage = obj2.useCanReplyToMessage(channel, message);
-  let obj3 = require("canForwardMessage");
-  const canForwardMessage = obj3.useCanForwardMessage(message);
+  let obj3 = require("canReplyToMessage");
+  const canReplyToMessage = obj3.useCanReplyToMessage(channel, message);
+  let obj4 = require("canForwardMessage");
+  const canForwardMessage = obj4.useCanForwardMessage(message);
   const guild = GuildStore.getGuild(channel.guild_id);
-  let obj4 = require("get initialized");
-  const items2 = [actionSheetSource];
-  [tmp13, tmp14] = message(obj4.useStateFromStoresArray(items2, f103530), 2);
-  const tmp12 = message(obj4.useStateFromStoresArray(items2, f103530), 2);
-  let obj5 = require("ThreadHooks");
-  const isNonModInLockedThread = obj5.useIsNonModInLockedThread(channel);
+  let obj5 = require("get initialized");
+  const items2 = [closure_8];
+  [tmp13, tmp14] = channel(obj5.useStateFromStoresArray(items2, f106047), 2);
+  const tmp12 = channel(obj5.useStateFromStoresArray(items2, f106047), 2);
+  const obj6 = require("ThreadHooks");
+  const isNonModInLockedThread = obj6.useIsNonModInLockedThread(channel);
   let id1;
-  const tmpResult = tmp(tmp3[20]);
+  const tmpResult = tmp(tmp3[21]);
   if (channel != null) {
     id1 = channel.id;
   }
   const tmpResultResult = tmpResult(id1);
   const interactionError = message.interactionError;
-  const EXPLICIT_CONTENT = props1.EXPLICIT_CONTENT;
-  const tmp19 = null != GuildAutomodMessageStore.getMessage(message.id);
-  const tmp20 = tmp(tmp3[21])(message);
-  const tmp8Result = tmp8(tmp3[19]);
-  GuildStore = tmp8Result.useIsActiveChannelOrUnarchivableThread(channel);
+  const EXPLICIT_CONTENT = props.EXPLICIT_CONTENT;
+  const tmp19 = null != selectedMedia.getMessage(message.id);
+  const tmp20 = tmp(tmp3[22])(message);
+  const tmp8Result = tmp8(tmp3[20]);
+  AuthenticationStore = tmp8Result.useIsActiveChannelOrUnarchivableThread(channel);
   if (user != null) {
     isNonUserBotResult = user.isNonUserBot();
   }
-  const id3 = AuthenticationStore.getId();
-  const DeveloperMode = tmp8(tmp3[22]).DeveloperMode;
+  const id2 = AuthenticationStore.getId();
+  const DeveloperMode = tmp8(tmp3[23]).DeveloperMode;
   const setting = DeveloperMode.getSetting();
-  const canResult = props.can(props17.MANAGE_MESSAGES, channel);
-  const canResult1 = props.can(props17.SEND_MESSAGES, channel);
-  const tmp8Result15 = tmp8(tmp3[23]);
-  const canToggleGuildOfficialMessages = tmp8Result15.useCanToggleGuildOfficialMessages(message, channel, "LongPressMessageActionSheet");
+  const canResult = PermissionStore.can(props16.MANAGE_MESSAGES, channel);
+  const tmp28 = props12;
+  const canResult1 = PermissionStore.can(props16.SEND_MESSAGES, channel);
+  const tmp8Result16 = tmp8(tmp3[24]);
+  const canToggleGuildOfficialMessages = tmp8Result16.useCanToggleGuildOfficialMessages(message, channel, "LongPressMessageActionSheet");
   const id = message.author.id;
-  let hasFlagResult = message.hasFlag(props13.CROSSPOSTED);
+  let hasFlagResult = message.hasFlag(props12.CROSSPOSTED);
   let tmp31 = !hasFlagResult;
-  const tmp30 = tmp(tmp3[24])(message, channel);
+  const tmp30 = tmp(tmp3[25])(message, channel);
   if (!hasFlagResult) {
-    tmp31 = channel.type === props4.GUILD_ANNOUNCEMENT;
+    tmp31 = channel.type === props3.GUILD_ANNOUNCEMENT;
   }
   if (tmp31) {
     let hasItem;
     if (guild != null) {
       const features = guild.features;
-      hasItem = features.has(props8.NEWS);
+      hasItem = features.has(props4.NEWS);
     }
     tmp31 = hasItem;
   }
@@ -215,77 +209,163 @@ export default function LongPressMessageActionSheet(analyticsLocation) {
     tmp31 = canResult1;
   }
   if (tmp31) {
-    tmp31 = id === id3 || canResult;
-    const tmp35 = id === id3 || canResult;
+    tmp31 = id === id2 || canResult;
+    const tmp35 = id === id2 || canResult;
   }
   if (tmp31) {
-    tmp31 = message.type === props15.DEFAULT;
+    tmp31 = message.type === props14.DEFAULT;
   }
   if (tmp31) {
     tmp31 = !message.isPoll();
   }
-  const tmp8Result16 = tmp8(tmp3[19]);
-  const canStartPublicThread = tmp8Result16.computeCanStartPublicThread(channel, message);
+  const tmp8Result17 = tmp8(tmp3[20]);
+  const canStartPublicThread = tmp8Result17.computeCanStartPublicThread(channel, message);
   const contentMessage = message.getContentMessage();
   if (isMessageComponentsV2(contentMessage)) {
-    const tmp8Result17 = tmp8(tmp3[25]);
-    allTextDisplayContent = tmp8Result17.getAllTextDisplayContent(contentMessage.components);
+    const tmp8Result18 = tmp8(tmp3[26]);
+    allTextDisplayContent = tmp8Result18.getAllTextDisplayContent(contentMessage.components);
   } else {
     allTextDisplayContent = contentMessage.content;
   }
-  let tmp41 = (canResult || message.canDeleteOwnMessage(id3)) && length > 0;
+  let tmp41 = canResult || message.canDeleteOwnMessage(id2);
   if (tmp41) {
-    tmp41 = message.author.id !== props11;
+    tmp41 = length > 0;
   }
   if (tmp41) {
-    const tmp8Result18 = tmp8(tmp3[26]);
-    tmp41 = !tmp8Result18.hasFlag(message.flags, tmp28.EPHEMERAL);
+    tmp41 = message.author.id !== props8;
   }
   if (tmp41) {
-    tmp41 = tmp(tmp3[27])(message) >= 1;
+    const tmp8Result19 = tmp8(tmp3[27]);
+    tmp41 = !tmp8Result19.hasFlag(message.flags, tmp28.EPHEMERAL);
+  }
+  if (tmp41) {
+    tmp41 = tmp(tmp3[28])(message) >= 1;
   }
   let tmp46 = !tmp19 && interactionError !== EXPLICIT_CONTENT;
   if (tmp46) {
     let result = null == message.interactionData;
     if (!result) {
-      const tmp8Result19 = tmp8(tmp3[28]);
-      result = tmp8Result19.canRetryInteractionData(message.interactionData);
+      const tmp8Result20 = tmp8(tmp3[29]);
+      result = tmp8Result20.canRetryInteractionData(message.interactionData);
     }
     tmp46 = result;
   }
   const attachments1 = message.attachments;
-  let tmp50 = message.author.id === id3;
+  let tmp50 = message.author.id === id2;
   if (tmp50) {
-    tmp50 = attachments1.filter(f103531).length > 1 || "" !== message.content;
-    const tmp51 = attachments1.filter(f103531).length > 1 || "" !== message.content;
+    let tmp51 = attachments1.filter((flags) => {
+      let tmp = null == flags.flags;
+      if (!tmp) {
+        const obj = analyticsLocation(analyticsLocation[27]);
+        tmp = !obj.hasFlag(flags.flags, props11.IS_THUMBNAIL);
+      }
+      return tmp;
+    }).length > 1;
+    if (!tmp51) {
+      tmp51 = "" !== message.content;
+    }
+    tmp50 = tmp51;
   }
-  const items3 = [selectedMedia];
-  const tmp8Result20 = tmp8(tmp3[18]);
-  const stateFromStores = tmp8Result20.useStateFromStores(items3, () => ReportToModStore.hasReportedMessage(message.channel_id, message.id));
-  tmp8(tmp3[29]);
+  if (tmp50) {
+    const tmp8Result21 = tmp8(tmp3[30]);
+    tmp50 = !tmp8Result21.isSocialSdkComponentsMessage(message);
+  }
+  const items3 = [actionSheetSource];
+  const tmp8Result22 = tmp8(tmp3[19]);
+  const stateFromStores = tmp8Result22.useStateFromStores(items3, () => ReportToModStore.hasReportedMessage(message.channel_id, message.id));
+  let id3;
+  const useIsReportToModEnabled = tmp8(tmp3[31]).useIsReportToModEnabled;
+  tmp8(tmp3[31]);
   if (guild != null) {
-    const id2 = guild.id;
+    id3 = guild.id;
   }
   function getProps(arrow) {
     let IconComponent;
     let disabled;
-    let onActionExecuted;
-    let onBack;
     let variant;
     const label = arrow.label;
     ({ onActionExecuted: analyticsLocations, disabled } = arrow);
+    message = undefined;
     let obj = {
       arrow: arrow.arrow,
-      icon: props18(analyticsLocation(analyticsLocation[30]).ActionSheetRow.Icon, { IconComponent }),
+      icon: props17(analyticsLocation(analyticsLocation[33]).ActionSheetRow.Icon, { IconComponent }),
       label,
       onPress() {
-        const obj = { actionSheetSource, analyticsLocations, channel, chatInputRef: GuildAutomodMessageStore, label, message, onBack, onActionExecuted: analyticsLocations, selectedMedia, disabled };
-        const result = LongPressMessageActionSheetUtils.longPressMessageOptionHandler(obj);
+        return message(...arguments);
       },
       variant,
       disabled
     };
     ({ IconComponent, variant } = arrow);
+    message = message(function*(arg0, value) {
+      if (channel === 2) {
+        channel = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          const obj2 = { value, done: true };
+          return obj2;
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          channel = 2;
+          if (0 === analyticsLocations) {
+            if (arg0 === 1) {
+              channel = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              channel = 3;
+              const obj3 = { value, done: true };
+              return obj3;
+            } else {
+              let closure_0 = tmp;
+              if (!ref.current) {
+                const obj4 = { actionSheetSource, analyticsLocations, announceAsyncCompletion, channel, chatInputRef, label, message, onBack, onActionExecuted, selectedMedia, disabled };
+                const result = label(disabled[34]).longPressMessageOptionHandler(obj4);
+                if (null != result) {
+                  ref.current = true;
+                  message = 1;
+                  analyticsLocations = 2;
+                  channel = 1;
+                  const obj5 = { value: result, done: false };
+                  return obj5;
+                }
+              }
+            }
+          } else if (1 === tmp4) {
+            message = 0;
+            ref.current = false;
+            throw closure_2;
+          } else if (arg0 === 1) {
+            channel = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            message = 0;
+            ref.current = false;
+            channel = 3;
+            const obj = { value, done: true };
+            return obj;
+          } else {
+            message = 0;
+            ref.current = false;
+          }
+          channel = 3;
+          return { value: "JSON", done: null };
+        } catch (tmp28) {
+          closure_2 = tmp28;
+          if (0 === message) {
+            channel = 3;
+            throw tmp28;
+          } else {
+            analyticsLocations = 1;
+          }
+        }
+      }
+    });
     return obj;
   }
   function render(items5) {
@@ -316,137 +396,146 @@ export default function LongPressMessageActionSheet(analyticsLocation) {
             let onPress;
             let variant;
             ({ icon, arrow, label, onPress, variant, disabled } = item);
-            return closure_1_24(closure_1_0(closure_1_2[30]).ActionSheetRow, { icon, arrow, label, onPress, variant, disabled }, index);
+            return closure_1_25(closure_1_0(closure_1_2[33]).ActionSheetRow, { icon, arrow, label, onPress, variant, disabled }, index);
           })
         };
-        const Group = closure_1_0(closure_1_2[30]).ActionSheetRow.Group;
-        return props18(Group, obj, index);
+        const Group = closure_1_0(closure_1_2[33]).ActionSheetRow.Group;
+        return props17(Group, obj, index);
       });
     }
     return <AnalyticsLocationProvider value={analyticsLocations}>{null}</AnalyticsLocationProvider>;
   }
-  if (message.state === props14.SEND_FAILED) {
+  const isReportToModEnabled = useIsReportToModEnabled(id3);
+  GuildStore = tmp(tmp3[32])();
+  PermissionStore = obj2.useRef(false);
+  if (message.state === props13.SEND_FAILED) {
     const items4 = [];
     if (tmp46) {
-      let obj = { label: intl17.string(tmp8(tmp3[36]).t["5911Lb"]), IconComponent: tmp8(tmp3[37]).RetryIcon };
+      let obj = { label: intl17.string(tmp8(tmp3[39]).t["5911Lb"]), IconComponent: tmp8(tmp3[40]).RetryIcon };
       const push3 = items4.push;
-      intl17 = tmp8(tmp3[36]).intl;
+      intl17 = tmp8(tmp3[39]).intl;
       push3(getProps(obj));
     }
-    const tmp189 = null != allTextDisplayContent && allTextDisplayContent.length > 0;
-    if (tmp189) {
+    let tmp192 = null != allTextDisplayContent;
+    if (tmp192) {
+      tmp192 = allTextDisplayContent.length > 0;
+    }
+    if (tmp192) {
       const push4 = items4.push;
-      const obj6 = { label: intl18.string(tmp8(tmp3[36]).t.JrGD7E), IconComponent: tmp8(tmp3[38]).CopyIcon };
-      intl18 = tmp8(tmp3[36]).intl;
-      push4(getProps(obj6));
+      const obj7 = { label: intl18.string(tmp8(tmp3[39]).t.JrGD7E), IconComponent: tmp8(tmp3[41]).CopyIcon };
+      intl18 = tmp8(tmp3[39]).intl;
+      push4(getProps(obj7));
     }
     const push5 = items4.push;
-    const obj8 = { label: intl19.string(require("intl").t.xwMqD7), IconComponent: require("TrashIcon").TrashIcon, variant: "danger" };
-    intl19 = tmp7(tmp2[36]).intl;
-    push5(getProps(obj8));
+    const obj9 = { label: intl19.string(require("intl").t.xwMqD7), IconComponent: require("TrashIcon").TrashIcon, variant: "danger" };
+    intl19 = tmp7(tmp2[39]).intl;
+    push5(getProps(obj9));
     const items5 = [items4];
     return render(items5);
-  } else if (message.state === tmp55.SENDING) {
+  } else if (message.state === tmp58.SENDING) {
+    let tmp182 = null != allTextDisplayContent;
+    if (tmp182) {
+      tmp182 = allTextDisplayContent.length > 0;
+    }
     const items6 = [];
-    const tmp179 = null != allTextDisplayContent && allTextDisplayContent.length > 0;
-    if (tmp179) {
+    if (tmp182) {
       const push = items6.push;
-      const obj9 = { label: intl15.string(tmp8(tmp3[36]).t.JrGD7E), IconComponent: tmp8(tmp3[38]).CopyIcon };
-      intl15 = tmp8(tmp3[36]).intl;
-      push(getProps(obj9));
+      const obj10 = { label: intl15.string(tmp8(tmp3[39]).t.JrGD7E), IconComponent: tmp8(tmp3[41]).CopyIcon };
+      intl15 = tmp8(tmp3[39]).intl;
+      push(getProps(obj10));
     }
     const push2 = items6.push;
-    const obj10 = { label: intl16.string(tmp8(tmp3[36]).t.xwMqD7), IconComponent: tmp8(tmp3[39]).TrashIcon, variant: "danger" };
-    intl16 = tmp8(tmp3[36]).intl;
-    push2(getProps(obj10));
+    const obj11 = { label: intl16.string(tmp8(tmp3[39]).t.xwMqD7), IconComponent: tmp8(tmp3[42]).TrashIcon, variant: "danger" };
+    intl16 = tmp8(tmp3[39]).intl;
+    push2(getProps(obj11));
     const items7 = [items6];
     return render(items7);
-  } else if (message.type === props15.THREAD_STARTER_MESSAGE) {
-    const obj11 = { label: intl14.string(tmp8(tmp3[36]).t.k5WiPf), IconComponent: tmp8(tmp3[40]).LinkIcon };
-    intl14 = tmp8(tmp3[36]).intl;
-    const items8 = [getProps(obj11)];
+  } else if (message.type === props14.THREAD_STARTER_MESSAGE) {
+    const obj12 = { label: intl14.string(tmp8(tmp3[39]).t.k5WiPf), IconComponent: tmp8(tmp3[43]).LinkIcon };
+    intl14 = tmp8(tmp3[39]).intl;
+    const items8 = [getProps(obj12)];
     const items9 = [items8];
     return render(items9);
   } else {
     let stringResult;
-    const obj12 = { label: intl20.string(tmp8(tmp3[36]).t.fsBWmS), IconComponent: tmp8(tmp3[41]).PencilIcon };
-    intl20 = tmp8(tmp3[36]).intl;
-    props = getProps(obj12);
-    const obj13 = { label: intl21.string(tmp8(tmp3[36]).t.Y8ujqr), IconComponent: tmp8(tmp3[41]).PencilIcon };
-    intl21 = tmp8(tmp3[36]).intl;
-    props1 = getProps(obj13);
-    const obj15 = { label: intl22.string(tmp8(tmp3[36]).t["5IEsGx"]), IconComponent: tmp8(tmp3[42]).ArrowAngleLeftUpIcon };
-    intl22 = tmp8(tmp3[36]).intl;
+    const obj13 = { label: intl20.string(tmp8(tmp3[39]).t.fsBWmS), IconComponent: tmp8(tmp3[44]).PencilIcon };
+    intl20 = tmp8(tmp3[39]).intl;
+    props = getProps(obj13);
+    const obj14 = { label: intl21.string(tmp8(tmp3[39]).t.Y8ujqr), IconComponent: tmp8(tmp3[44]).PencilIcon };
+    intl21 = tmp8(tmp3[39]).intl;
+    const props1 = getProps(obj14);
+    const obj15 = { label: intl22.string(tmp8(tmp3[39]).t["5IEsGx"]), IconComponent: tmp8(tmp3[45]).ArrowAngleLeftUpIcon };
+    intl22 = tmp8(tmp3[39]).intl;
     const props2 = getProps(obj15);
-    const obj16 = { label: intl23.string(tmp8(tmp3[36]).t.I3ltXO), IconComponent: tmp(tmp3[43]) };
-    intl23 = tmp8(tmp3[36]).intl;
-    const props3 = getProps(obj16);
-    const obj17 = { label: intl24.string(tmp8(tmp3[36]).t.rBIGBL), IconComponent: tmp8(tmp3[44]).ThreadIcon };
-    intl24 = tmp8(tmp3[36]).intl;
-    props4 = getProps(obj17);
-    const obj18 = { label: intl25.string(tmp8(tmp3[36]).t["39d0Wj"]), IconComponent: tmp8(tmp3[44]).ThreadIcon };
-    intl25 = tmp8(tmp3[36]).intl;
-    const props5 = getProps(obj18);
-    const obj19 = { label: intl26.string(tmp8(tmp3[36]).t["+TSRGD"]), IconComponent: tmp8(tmp3[45]).ChatArrowRightIcon };
-    intl26 = tmp8(tmp3[36]).intl;
-    const props6 = getProps(obj19);
-    const obj20 = { label: intl27.string(tmp8(tmp3[36]).t.JrGD7E), IconComponent: tmp8(tmp3[38]).CopyIcon };
-    intl27 = tmp8(tmp3[36]).intl;
-    const props7 = getProps(obj20);
-    const obj21 = { label: intl28.string(tmp8(tmp3[36]).t.RpE9k7), IconComponent: tmp8(tmp3[46]).ChatMarkUnreadIcon };
-    intl28 = tmp8(tmp3[36]).intl;
-    props8 = getProps(obj21);
-    const obj22 = { label: intl29.string(tmp8(tmp3[36]).t.grdwwt), IconComponent: tmp8(tmp3[47]).ClockXIcon };
-    intl29 = tmp8(tmp3[36]).intl;
-    const props9 = getProps(obj22);
-    const obj23 = { label: intl30.string(tmp8(tmp3[36]).t.gHp0C4), IconComponent: tmp8(tmp3[48]).ReactionIcon };
-    intl30 = tmp8(tmp3[36]).intl;
-    const props10 = getProps(obj23);
-    const obj24 = { label: intl31.string(tmp8(tmp3[36]).t.MFGE51), IconComponent: tmp8(tmp3[49]).AnnouncementsIcon };
-    intl31 = tmp8(tmp3[36]).intl;
-    props11 = getProps(obj24);
-    const obj25 = { label: intl32.string(tmp8(tmp3[36]).t.CvQ18w), IconComponent: tmp8(tmp3[50]).PinIcon };
-    intl32 = tmp8(tmp3[36]).intl;
-    const props12 = getProps(obj25);
-    const obj26 = { label: intl33.string(tmp8(tmp3[36]).t["Bse+F/"]), IconComponent: tmp8(tmp3[50]).PinIcon };
-    intl33 = tmp8(tmp3[36]).intl;
-    props13 = getProps(obj26);
-    const obj27 = { label: intl34.string(tmp8(tmp3[36]).t["lE/PG3"]), IconComponent: tmp8(tmp3[51]).StampIcon };
-    intl34 = tmp8(tmp3[36]).intl;
-    props14 = getProps(obj27);
-    const obj28 = { label: intl35.string(tmp8(tmp3[36]).t["2km5Gf"]), IconComponent: tmp8(tmp3[52]).StampXIcon };
-    intl35 = tmp8(tmp3[36]).intl;
-    props15 = getProps(obj28);
-    const obj29 = { label: intl36.string(tmp8(tmp3[36]).t.tpxJto), IconComponent: tmp8(tmp3[53]).BookmarkOutlineIcon };
-    intl36 = tmp8(tmp3[36]).intl;
-    const props16 = getProps(obj29);
-    const obj30 = { label: intl37.string(tmp8(tmp3[36]).t.SvXS1Z), IconComponent: tmp8(tmp3[54]).BookmarkIcon };
-    intl37 = tmp8(tmp3[36]).intl;
-    props17 = getProps(obj30);
-    const obj31 = { label: intl38.string(tmp8(tmp3[36]).t.mJ3P0N), IconComponent: tmp8(tmp3[55]).ClockIcon, arrow: true };
-    intl38 = tmp8(tmp3[36]).intl;
-    const props18 = getProps(obj31);
-    const obj32 = { label: intl39.string(tmp8(tmp3[36]).t.vrbqs1), IconComponent: tmp8(tmp3[55]).ClockIcon, arrow: true };
-    intl39 = tmp8(tmp3[36]).intl;
-    const props19 = getProps(obj32);
-    const obj33 = { label: intl40.string(tmp8(tmp3[36]).t.PHjkRE), IconComponent: tmp8(tmp3[56]).RobotIcon, arrow: true };
-    intl40 = tmp8(tmp3[36]).intl;
-    const props20 = getProps(obj33);
-    const obj35 = { label: intl41.string(tmp8(tmp3[36]).t["g33r/P"]), IconComponent: tmp8(tmp3[57]).ChatIcon };
-    intl41 = tmp8(tmp3[36]).intl;
+    const obj17 = { label: intl23.string(tmp8(tmp3[39]).t.I3ltXO), IconComponent: tmp(tmp3[46]) };
+    intl23 = tmp8(tmp3[39]).intl;
+    props3 = getProps(obj17);
+    const obj18 = { label: intl24.string(tmp8(tmp3[39]).t.rBIGBL), IconComponent: tmp8(tmp3[47]).ThreadIcon };
+    intl24 = tmp8(tmp3[39]).intl;
+    props4 = getProps(obj18);
+    const obj19 = { label: intl25.string(tmp8(tmp3[39]).t["39d0Wj"]), IconComponent: tmp8(tmp3[47]).ThreadIcon };
+    intl25 = tmp8(tmp3[39]).intl;
+    const props5 = getProps(obj19);
+    const obj20 = { label: intl26.string(tmp8(tmp3[39]).t["+TSRGD"]), IconComponent: tmp8(tmp3[48]).ChatArrowRightIcon };
+    intl26 = tmp8(tmp3[39]).intl;
+    const props6 = getProps(obj20);
+    const obj21 = { label: intl27.string(tmp8(tmp3[39]).t.JrGD7E), IconComponent: tmp8(tmp3[41]).CopyIcon };
+    intl27 = tmp8(tmp3[39]).intl;
+    const props7 = getProps(obj21);
+    const obj22 = { label: intl28.string(tmp8(tmp3[39]).t.RpE9k7), IconComponent: tmp8(tmp3[49]).ChatMarkUnreadIcon };
+    intl28 = tmp8(tmp3[39]).intl;
+    props8 = getProps(obj22);
+    const obj23 = { label: intl29.string(tmp8(tmp3[39]).t.grdwwt), IconComponent: tmp8(tmp3[50]).ClockXIcon };
+    intl29 = tmp8(tmp3[39]).intl;
+    const props9 = getProps(obj23);
+    const obj24 = { label: intl30.string(tmp8(tmp3[39]).t.gHp0C4), IconComponent: tmp8(tmp3[51]).ReactionIcon };
+    intl30 = tmp8(tmp3[39]).intl;
+    const props10 = getProps(obj24);
+    const obj25 = { label: intl31.string(tmp8(tmp3[39]).t.MFGE51), IconComponent: tmp8(tmp3[52]).AnnouncementsIcon };
+    intl31 = tmp8(tmp3[39]).intl;
+    const props11 = getProps(obj25);
+    const obj26 = { label: intl32.string(tmp8(tmp3[39]).t.CvQ18w), IconComponent: tmp8(tmp3[53]).PinIcon };
+    intl32 = tmp8(tmp3[39]).intl;
+    props12 = getProps(obj26);
+    const obj27 = { label: intl33.string(tmp8(tmp3[39]).t["Bse+F/"]), IconComponent: tmp8(tmp3[53]).PinIcon };
+    intl33 = tmp8(tmp3[39]).intl;
+    props13 = getProps(obj27);
+    const obj28 = { label: intl34.string(tmp8(tmp3[39]).t["lE/PG3"]), IconComponent: tmp8(tmp3[54]).StampIcon };
+    intl34 = tmp8(tmp3[39]).intl;
+    props14 = getProps(obj28);
+    const obj29 = { label: intl35.string(tmp8(tmp3[39]).t["2km5Gf"]), IconComponent: tmp8(tmp3[55]).StampXIcon };
+    intl35 = tmp8(tmp3[39]).intl;
+    const props15 = getProps(obj29);
+    const obj30 = { label: intl36.string(tmp8(tmp3[39]).t.tpxJto), IconComponent: tmp8(tmp3[56]).BookmarkOutlineIcon };
+    intl36 = tmp8(tmp3[39]).intl;
+    props16 = getProps(obj30);
+    const obj31 = { label: intl37.string(tmp8(tmp3[39]).t.SvXS1Z), IconComponent: tmp8(tmp3[57]).BookmarkIcon };
+    intl37 = tmp8(tmp3[39]).intl;
+    const props17 = getProps(obj31);
+    const obj32 = { label: intl38.string(tmp8(tmp3[39]).t.mJ3P0N), IconComponent: tmp8(tmp3[58]).ClockIcon, arrow: true };
+    intl38 = tmp8(tmp3[39]).intl;
+    const props18 = getProps(obj32);
+    const obj33 = { label: intl39.string(tmp8(tmp3[39]).t.vrbqs1), IconComponent: tmp8(tmp3[58]).ClockIcon, arrow: true };
+    intl39 = tmp8(tmp3[39]).intl;
+    const props19 = getProps(obj33);
+    const obj34 = { label: intl40.string(tmp8(tmp3[39]).t.PHjkRE), IconComponent: tmp8(tmp3[59]).RobotIcon, arrow: true };
+    intl40 = tmp8(tmp3[39]).intl;
+    const props20 = getProps(obj34);
+    const obj35 = { label: intl41.string(tmp8(tmp3[39]).t["g33r/P"]), IconComponent: tmp8(tmp3[60]).ChatIcon };
+    intl41 = tmp8(tmp3[39]).intl;
     const props21 = getProps(obj35);
-    const obj36 = { label: intl42.string(tmp8(tmp3[36]).t.P8tvKG), IconComponent: tmp8(tmp3[58]).AtIcon };
-    intl42 = tmp8(tmp3[36]).intl;
-    const props22 = getProps(obj36);
-    const obj37 = { label: intl43.string(tmp8(tmp3[36]).t["S/xNKV"]), IconComponent: tmp8(tmp3[59]).DownloadIcon };
-    intl43 = tmp8(tmp3[36]).intl;
-    const props23 = getProps(obj37);
-    const obj38 = { label: intl44.string(tmp8(tmp3[36]).t.JVuuz3), IconComponent: tmp8(tmp3[59]).DownloadIcon };
-    intl44 = tmp8(tmp3[36]).intl;
-    const props24 = getProps(obj38);
-    const obj39 = { label: intl45.string(tmp8(tmp3[36]).t.vbAEaA), IconComponent: tmp8(tmp3[59]).DownloadIcon };
-    intl45 = tmp8(tmp3[36]).intl;
-    const props25 = getProps(obj39);
+    const obj37 = { label: intl42.string(tmp8(tmp3[39]).t.P8tvKG), IconComponent: tmp8(tmp3[61]).AtIcon };
+    intl42 = tmp8(tmp3[39]).intl;
+    const props22 = getProps(obj37);
+    const obj38 = { label: intl43.string(tmp8(tmp3[39]).t["S/xNKV"]), IconComponent: tmp8(tmp3[62]).DownloadIcon };
+    intl43 = tmp8(tmp3[39]).intl;
+    const props23 = getProps(obj38);
+    const obj39 = { label: intl44.string(tmp8(tmp3[39]).t.JVuuz3), IconComponent: tmp8(tmp3[62]).DownloadIcon };
+    intl44 = tmp8(tmp3[39]).intl;
+    const props24 = getProps(obj39);
+    const obj40 = { label: intl45.string(tmp8(tmp3[39]).t.vbAEaA), IconComponent: tmp8(tmp3[62]).DownloadIcon };
+    intl45 = tmp8(tmp3[39]).intl;
+    const props25 = getProps(obj40);
     let flag = false;
     try {
       let mediaUrl;
@@ -464,63 +553,63 @@ export default function LongPressMessageActionSheet(analyticsLocation) {
       if (selectedMedia != null) {
         mediaType = selectedMedia.mediaType;
       }
-      let isMatch = "image" === mediaType && null != tmp59 && "cdn.discordapp.com" === tmp59.hostname;
+      let isMatch = "image" === mediaType && null != tmp62 && "cdn.discordapp.com" === tmp62.hostname;
       if (isMatch) {
-        const obj14 = /\.(png|jpe?g|webp|avif|bmp|svg)(\?|$)/i;
-        isMatch = obj14.test(uRL.pathname);
+        const obj16 = /\.(png|jpe?g|webp|avif|bmp|svg)(\?|$)/i;
+        isMatch = obj16.test(uRL.pathname);
       }
       flag = isMatch;
     } catch (err) {
     }
-    const intl = tmp8(tmp3[36]).intl;
+    const intl = tmp8(tmp3[39]).intl;
     const string = intl.string;
-    const t = tmp8(tmp3[36]).t;
-    const obj40 = { label: string(flag ? t["8xHmxo"] : t["92CPQ+"]), IconComponent: tmp8(tmp3[40]).LinkIcon };
-    const props26 = getProps(obj40);
-    const obj41 = { label: intl2.string(tmp8(tmp3[36]).t.Xrt5Po), IconComponent: tmp8(tmp3[40]).LinkIcon };
-    intl2 = tmp8(tmp3[36]).intl;
-    const props27 = getProps(obj41);
-    const obj42 = { label: intl3.string(tmp8(tmp3[36]).t.Rjezbz), IconComponent: tmp8(tmp3[55]).ClockIcon, arrow: true };
-    intl3 = tmp8(tmp3[36]).intl;
-    const props28 = getProps(obj42);
-    const obj43 = { label: intl4.string(tmp8(tmp3[36]).t.zBoHlf), IconComponent: tmp8(tmp3[60]).IdIcon };
-    intl4 = tmp8(tmp3[36]).intl;
-    const props29 = getProps(obj43);
+    const t = tmp8(tmp3[39]).t;
+    const obj41 = { label: string(flag ? t["8xHmxo"] : t["92CPQ+"]), IconComponent: tmp8(tmp3[43]).LinkIcon };
+    const props26 = getProps(obj41);
+    const obj42 = { label: intl2.string(tmp8(tmp3[39]).t.Xrt5Po), IconComponent: tmp8(tmp3[43]).LinkIcon };
+    intl2 = tmp8(tmp3[39]).intl;
+    const props27 = getProps(obj42);
+    const obj43 = { label: intl3.string(tmp8(tmp3[39]).t.Rjezbz), IconComponent: tmp8(tmp3[58]).ClockIcon, arrow: true };
+    intl3 = tmp8(tmp3[39]).intl;
+    const props28 = getProps(obj43);
+    const obj44 = { label: intl4.string(tmp8(tmp3[39]).t.zBoHlf), IconComponent: tmp8(tmp3[63]).IdIcon };
+    intl4 = tmp8(tmp3[39]).intl;
+    const props29 = getProps(obj44);
     if (contentMessage.embeds.length > 1) {
-      const intl6 = tmp8(tmp3[36]).intl;
-      stringResult = intl6.string(tmp8(tmp3[36]).t.wUIMqa);
+      const intl6 = tmp8(tmp3[39]).intl;
+      stringResult = intl6.string(tmp8(tmp3[39]).t.wUIMqa);
     } else {
-      const intl5 = tmp8(tmp3[36]).intl;
-      stringResult = intl5.string(tmp8(tmp3[36]).t["4sxKOb"]);
+      const intl5 = tmp8(tmp3[39]).intl;
+      stringResult = intl5.string(tmp8(tmp3[39]).t["4sxKOb"]);
     }
-    const obj44 = { label: stringResult, IconComponent: tmp8(tmp3[61]).XSmallBoldIcon, variant: "danger" };
-    const props30 = getProps(obj44);
-    const obj45 = { label: intl7.string(tmp8(tmp3[36]).t.ZbtGBm), IconComponent: tmp8(tmp3[39]).TrashIcon, variant: "danger" };
-    intl7 = tmp8(tmp3[36]).intl;
-    const props31 = getProps(obj45);
-    const obj46 = { label: intl8.string(tmp8(tmp3[36]).t.kFwAsa), IconComponent: tmp8(tmp3[39]).TrashIcon, variant: "danger" };
-    intl8 = tmp8(tmp3[36]).intl;
-    const props32 = getProps(obj46);
-    const obj47 = { label: intl9.string(tmp8(tmp3[36]).t["+78Pfm"]), IconComponent: tmp8(tmp3[62]).FlagIcon, variant: "danger" };
-    intl9 = tmp8(tmp3[36]).intl;
-    const props33 = getProps(obj47);
-    const obj48 = { label: intl10.string(tmp8(tmp3[36]).t.n5EBAJ), variant: "danger", IconComponent: tmp8(tmp3[63]).ClydeIcon };
-    intl10 = tmp8(tmp3[36]).intl;
-    const props34 = getProps(obj48);
-    const obj49 = { label: intl11.string(tmp(tmp3[64])["1D+vqy"]), IconComponent: tmp8(tmp3[62]).FlagIcon, disabled: stateFromStores };
-    intl11 = tmp8(tmp3[36]).intl;
-    const props35 = getProps(obj49);
-    const obj50 = { label: intl12.string(tmp8(tmp3[36]).t.ZH7P2h), IconComponent: tmp8(tmp3[65]).ImageWarningIcon };
-    intl12 = tmp8(tmp3[36]).intl;
-    const props36 = getProps(obj50);
-    const obj51 = { label: intl13.string(tmp8(tmp3[36]).t.xwMqD7), IconComponent: tmp8(tmp3[39]).TrashIcon, variant: "danger" };
-    intl13 = tmp8(tmp3[36]).intl;
-    const props37 = getProps(obj51);
+    const obj45 = { label: stringResult, IconComponent: tmp8(tmp3[64]).XSmallBoldIcon, variant: "danger" };
+    const props30 = getProps(obj45);
+    const obj46 = { label: intl7.string(tmp8(tmp3[39]).t.ZbtGBm), IconComponent: tmp8(tmp3[42]).TrashIcon, variant: "danger" };
+    intl7 = tmp8(tmp3[39]).intl;
+    const props31 = getProps(obj46);
+    const obj47 = { label: intl8.string(tmp8(tmp3[39]).t.kFwAsa), IconComponent: tmp8(tmp3[42]).TrashIcon, variant: "danger" };
+    intl8 = tmp8(tmp3[39]).intl;
+    const props32 = getProps(obj47);
+    const obj48 = { label: intl9.string(tmp8(tmp3[39]).t["+78Pfm"]), IconComponent: tmp8(tmp3[65]).FlagIcon, variant: "danger" };
+    intl9 = tmp8(tmp3[39]).intl;
+    const props33 = getProps(obj48);
+    const obj49 = { label: intl10.string(tmp8(tmp3[39]).t.n5EBAJ), variant: "danger", IconComponent: tmp8(tmp3[66]).ClydeIcon };
+    intl10 = tmp8(tmp3[39]).intl;
+    const props34 = getProps(obj49);
+    const obj50 = { label: intl11.string(tmp(tmp3[67])["1D+vqy"]), IconComponent: tmp8(tmp3[65]).FlagIcon, disabled: stateFromStores };
+    intl11 = tmp8(tmp3[39]).intl;
+    const props35 = getProps(obj50);
+    const obj51 = { label: intl12.string(tmp8(tmp3[39]).t.ZH7P2h), IconComponent: tmp8(tmp3[68]).ImageWarningIcon };
+    intl12 = tmp8(tmp3[39]).intl;
+    const props36 = getProps(obj51);
+    const obj52 = { label: intl13.string(tmp8(tmp3[39]).t.xwMqD7), IconComponent: tmp8(tmp3[42]).TrashIcon, variant: "danger" };
+    intl13 = tmp8(tmp3[39]).intl;
+    const props37 = getProps(obj52);
     set = (() => {
       let hasFlagResult = "Preview" === actionSheetSource;
       if (!hasFlagResult) {
         const obj = FlagUtils;
-        hasFlagResult = obj.hasFlag(message.flags, props13.EPHEMERAL);
+        hasFlagResult = obj.hasFlag(message.flags, props12.EPHEMERAL);
       }
       const items = [];
       if (hasFlagResult) {
@@ -529,13 +618,13 @@ export default function LongPressMessageActionSheet(analyticsLocation) {
       let tmp22 = closure_10;
       if (tmp22) {
         const obj2 = FlagUtils;
-        tmp22 = !obj2.hasFlag(message.flags, props13.EPHEMERAL);
+        tmp22 = !obj2.hasFlag(message.flags, props12.EPHEMERAL);
       }
       if (!tmp22) {
         items.push(props, props1, props2, props30, props32, props37, props11, props12, props13, props14, props15, props8, props22, props20, props31);
       }
       const obj3 = FlagUtils;
-      if (obj3.hasFlag(message.flags, props13.EPHEMERAL)) {
+      if (obj3.hasFlag(message.flags, props12.EPHEMERAL)) {
         items.push(props3, props2, props27, props33, props34, props35);
       }
       set = new Set(items);
@@ -547,88 +636,91 @@ export default function LongPressMessageActionSheet(analyticsLocation) {
     }
     if (canStartPublicThread) {
       items10.unshift(props4);
-    } else if (message.hasFlag(props13.HAS_THREAD)) {
+    } else if (message.hasFlag(tmp28.HAS_THREAD)) {
       items10.unshift(props5);
     }
     items10.unshift(props27);
     if (setting) {
       items10.unshift(props29);
     }
-    if (tmp54) {
-      const tmp8Result22 = tmp8(tmp3[66]);
-      if (tmp8Result22.canReportMessageToMods(message)) {
+    if (isReportToModEnabled) {
+      const tmp8Result24 = tmp8(tmp3[69]);
+      if (tmp8Result24.canReportMessageToMods(message)) {
         items10.unshift(props34);
         items10.unshift(props35);
       }
       items10.unshift(props8);
-      const tmp106 = tmp14 || tmp13 || channel.isPrivate() || props.can(props17.READ_MESSAGE_HISTORY, channel);
-      if (tmp106) {
+      const tmp109 = tmp14 || tmp13 || channel.isPrivate() || PermissionStore.can(props16.READ_MESSAGE_HISTORY, channel);
+      if (tmp109) {
         if (!tmp13) {
-          let tmp107 = props16;
+          let tmp110 = props16;
           const unshift = items10.unshift;
           if (tmp14) {
-            tmp107 = props17;
+            tmp110 = props17;
           }
-          unshift(tmp107);
+          unshift(tmp110);
         }
-        let tmp109 = props18;
+        let tmp112 = props18;
         const unshift2 = items10.unshift;
         if (tmp13) {
-          tmp109 = props19;
+          tmp112 = props19;
         }
-        unshift2(tmp109);
+        unshift2(tmp112);
       }
       if (tmp41) {
         items10.unshift(props30);
       }
-      let hasItem1 = !canResult && !message.canDeleteOwnMessage(id3);
+      let hasItem1 = !canResult && !message.canDeleteOwnMessage(id2);
       if (!hasItem1) {
-        const UNDELETABLE = props16.UNDELETABLE;
+        const UNDELETABLE = props15.UNDELETABLE;
         hasItem1 = UNDELETABLE.has(message.type);
       }
       if (!hasItem1) {
         items10.unshift(props37);
       }
-      const tmp116 = tmp(tmp3[68])(message, id3) && !isNonModInLockedThread;
-      if (tmp116) {
+      const tmp119 = tmp(tmp3[30])(message, id2) && !isNonModInLockedThread;
+      if (tmp119) {
         items10.unshift(props);
       }
       if (tmp31) {
         items10.unshift(props11);
       }
-      const tmp121 = channel.isPrivate() && !tmp120 || true === isNonUserBotResult;
-      if (!tmp121) {
-        const tmp122 = props.can(props17.SEND_MESSAGES, channel) || channel.type === props4.GROUP_DM;
-        if (tmp122) {
+      let tmp124 = channel.isPrivate() && !tmp123;
+      if (!tmp124) {
+        tmp124 = true === isNonUserBotResult;
+      }
+      if (!tmp124) {
+        const tmp125 = PermissionStore.can(props16.SEND_MESSAGES, channel) || channel.type === props3.GROUP_DM;
+        if (tmp125) {
           items10.unshift(props22);
         }
         let id4;
         if (user != null) {
           id4 = user.id;
         }
-        if (id3 !== id4) {
+        if (id2 !== id4) {
           items10.unshift(props21);
         }
       }
       if (tmp30) {
-        let tmp126 = props12;
+        let tmp129 = props12;
         const unshift3 = items10.unshift;
         if (message.pinned) {
-          tmp126 = props13;
+          tmp129 = props13;
         }
-        unshift3(tmp126);
+        unshift3(tmp129);
       }
       if (canToggleGuildOfficialMessages) {
         const unshift4 = items10.unshift;
-        let tmp130 = props14;
-        const tmp8Result23 = tmp8(tmp3[26]);
-        if (tmp8Result23.hasFlag(message.flags, props13.IS_GUILD_OFFICIAL)) {
-          tmp130 = props15;
+        let tmp133 = props14;
+        const tmp8Result25 = tmp8(tmp3[27]);
+        if (tmp8Result25.hasFlag(message.flags, tmp28.IS_GUILD_OFFICIAL)) {
+          tmp133 = props15;
         }
-        unshift4(tmp130);
+        unshift4(tmp133);
       }
-      const tmp132 = null != allTextDisplayContent && allTextDisplayContent.length > 0;
-      if (tmp132) {
+      const tmp135 = null != allTextDisplayContent && allTextDisplayContent.length > 0;
+      if (tmp135) {
         items10.unshift(props7);
       }
       if (canReplyToMessage) {
@@ -641,75 +733,75 @@ export default function LongPressMessageActionSheet(analyticsLocation) {
       if (selectedMedia != null) {
         sourceType = selectedMedia.sourceType;
       }
-      let tmp137 = "attachment" !== sourceType;
-      if (!tmp137) {
-        tmp137 = "image" !== selectedMedia.mediaType && "video" !== selectedMedia.mediaType;
-        const tmp138 = "image" !== selectedMedia.mediaType && "video" !== selectedMedia.mediaType;
+      let tmp140 = "attachment" !== sourceType;
+      if (!tmp140) {
+        tmp140 = "image" !== selectedMedia.mediaType && "video" !== selectedMedia.mediaType;
+        const tmp141 = "image" !== selectedMedia.mediaType && "video" !== selectedMedia.mediaType;
       }
-      if (!tmp137) {
-        tmp137 = !tmp(tmp3[68])(message, id3);
+      if (!tmp140) {
+        tmp140 = !tmp(tmp3[30])(message, id2);
       }
-      if (!tmp137) {
-        tmp137 = isNonModInLockedThread;
+      if (!tmp140) {
+        tmp140 = isNonModInLockedThread;
       }
-      if (!tmp137) {
+      if (!tmp140) {
         const attachments = message.attachments;
-        tmp137 = !attachments.some((id) => id.id === selectedMedia.source.id);
+        tmp140 = !attachments.some((id) => id.id === selectedMedia.source.id);
       }
-      if (!tmp137) {
+      if (!tmp140) {
         items10.unshift(props1);
       }
-      const tmp141 = null == selectedMedia || tmpResultResult;
-      if (!tmp141) {
+      const tmp144 = null == selectedMedia || tmpResultResult;
+      if (!tmp144) {
         items10.unshift(props26);
         if ("image" === selectedMedia.mediaType) {
           items10.unshift(props23);
         } else {
           if ("video" === selectedMedia.mediaType) {
-            const tmp8Result24 = tmp8(tmp3[69]);
-            if (!tmp8Result24.isWebPlayerVideoUrl(selectedMedia.mediaUrl)) {
+            const tmp8Result26 = tmp8(tmp3[71]);
+            if (!tmp8Result26.isWebPlayerVideoUrl(selectedMedia.mediaUrl)) {
               items10.unshift(props24);
             }
           }
-          const tmp146 = "audio" !== selectedMedia.mediaType && "file" !== selectedMedia.mediaType;
-          if (!tmp146) {
+          const tmp149 = "audio" !== selectedMedia.mediaType && "file" !== selectedMedia.mediaType;
+          if (!tmp149) {
             items10.unshift(props25);
           }
         }
-        const tmp8Result25 = tmp8(tmp3[70]);
-        if (tmp8Result25.messageHasObscurableMedia(message)) {
+        const tmp8Result27 = tmp8(tmp3[72]);
+        if (tmp8Result27.messageHasObscurableMedia(message)) {
           items10.unshift(props36);
         }
-        const tmp152 = "attachment" === selectedMedia.sourceType && tmp50;
-        if (tmp152) {
+        const tmp155 = "attachment" === selectedMedia.sourceType && tmp50;
+        if (tmp155) {
           items10.unshift(props32);
         }
       }
-      let tmp154 = message.reactions.length > 0;
-      if (tmp154) {
+      let tmp157 = message.reactions.length > 0;
+      if (tmp157) {
         const isPollResult = message.isPoll();
         let hasNonVoteReactionsResult = !isPollResult;
         if (isPollResult) {
-          const tmp8Result26 = tmp8(tmp3[71]);
-          hasNonVoteReactionsResult = tmp8Result26.hasNonVoteReactions(message);
+          const tmp8Result28 = tmp8(tmp3[73]);
+          hasNonVoteReactionsResult = tmp8Result28.hasNonVoteReactions(message);
         }
-        tmp154 = hasNonVoteReactionsResult;
+        tmp157 = hasNonVoteReactionsResult;
       }
-      if (tmp154) {
+      if (tmp157) {
         items10.unshift(props10);
         if (canResult) {
           items10.unshift(props31);
         }
       }
-      for (const item10615 of tmp20) {
-        if (item10615 === require("usePollMessageContextItemTypes").PollMessageContextItemTypes.END_EARLY) {
+      for (const item10628 of tmp20) {
+        if (item10628 === require("usePollMessageContextItemTypes").PollMessageContextItemTypes.END_EARLY) {
           let arr60 = items10.unshift(props9);
         }
         continue;
       }
       items10.unshift(props20);
-      const obj34 = require("ApplicationInteractionInfoUtils");
-      if (obj34.canViewInteractionInfo(message)) {
+      const obj36 = require("ApplicationInteractionInfoUtils");
+      if (obj36.canViewInteractionInfo(message)) {
         items10.unshift(props28);
       }
       const _Set = Set;
@@ -727,12 +819,12 @@ export default function LongPressMessageActionSheet(analyticsLocation) {
     }
     let canReportUserResult = null != user;
     if (canReportUserResult) {
-      const tmp8Result27 = tmp8(tmp3[67]);
-      canReportUserResult = tmp8Result27.canReportUser(user);
+      const tmp8Result29 = tmp8(tmp3[70]);
+      canReportUserResult = tmp8Result29.canReportUser(user);
     }
     if (canReportUserResult) {
-      const tmp8Result28 = tmp8(tmp3[67]);
-      canReportUserResult = tmp8Result28.canReportMessage(message);
+      const tmp8Result30 = tmp8(tmp3[70]);
+      canReportUserResult = tmp8Result30.canReportMessage(message);
     }
     if (canReportUserResult) {
       items10.unshift(props33);

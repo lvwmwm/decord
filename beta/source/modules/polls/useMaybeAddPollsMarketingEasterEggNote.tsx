@@ -1,12 +1,12 @@
-// Module ID: 11168
-// Function ID: 11169
+// Module ID: 11599
+// Function ID: 11600
 // Name: useMaybeAddPollsMarketingEasterEggNote
-// Dependencies: [2196, 504, 1113, 2]
+// Dependencies: [2199, 504, 1114, 2]
 // Exports: default
 
-// Module 11168 (useMaybeAddPollsMarketingEasterEggNote)
+// Module 11599 (useMaybeAddPollsMarketingEasterEggNote)
 import get_initialized from "get initialized" /* 504 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/polls/useMaybeAddPollsMarketingEasterEggNote.tsx");
@@ -18,9 +18,9 @@ export default function useMaybeAddPollsMarketingEasterEggNote(emojiName) {
   if (":pizza:" === emojiName) {
     formatToPlainStringResult = emojiName;
     if (tmp4) {
-      const intl = tmp(1113).intl;
+      const intl = tmp(1114).intl;
       const obj = { emojiName };
-      formatToPlainStringResult = intl.formatToPlainString(tmp(1113).t["1knDPI"], obj);
+      formatToPlainStringResult = intl.formatToPlainString(tmp(1114).t["1knDPI"], obj);
     }
   }
   return formatToPlainStringResult;

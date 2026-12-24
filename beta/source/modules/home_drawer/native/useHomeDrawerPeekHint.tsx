@@ -1,21 +1,21 @@
-// Module ID: 18327
-// Function ID: 18328
+// Module ID: 18756
+// Function ID: 18757
 // Name: useHomeDrawerPeekHint
-// Dependencies: [32, 19, 5245, 18319, 1071, 5090, 1659, 5076, 1507, 18328, 504, 18321, 5275, 9720, 5788, 5773, 18325, 1712, 2]
+// Dependencies: [32, 19, 5397, 18748, 1071, 5243, 1662, 5232, 1510, 18757, 504, 18750, 7928, 9911, 5949, 5934, 18754, 1715, 2]
 // Exports: useHomeDrawerPeekHint
 
-// Module 18327 (useHomeDrawerPeekHint)
+// Module 18756 (useHomeDrawerPeekHint)
 import Constants from "Constants" /* 1071 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import dismissible_content from "dismissible_content" /* 5076 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18325 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import dismissible_content from "dismissible_content" /* 5232 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18754 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import HomeDrawerStore_mod from "HomeDrawerStore" /* 18319 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import HomeDrawerStore_mod from "HomeDrawerStore" /* 18748 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -25,8 +25,8 @@ let HomeDrawerStore = HomeDrawerStore_mod;
 const ME = Constants.ME;
 const ContentDismissActionType = DismissibleContentConstants.ContentDismissActionType;
 let c8 = 2000;
-const Easing = _mod1659.Easing;
-let closure_9 = Easing.inOut(_mod1659.Easing.cubic);
+const Easing = _mod1662.Easing;
+let closure_9 = Easing.inOut(_mod1662.Easing.cubic);
 let closure_10 = [];
 let items = [dismissible_content.DismissibleContent.HOME_DRAWER_SWIPE_PEEK_NUX];
 let closure_12 = { code: "(function useHomeDrawerPeekHintTsx1(){let[gestureState,panelX,PEEK_HINT_DRAWER_DRAG_THRESHOLD]=this.__closure;return gestureState.get().active&&panelX.get()>PEEK_HINT_DRAWER_DRAG_THRESHOLD;})" };
@@ -242,8 +242,8 @@ export function useHomeDrawerPeekHint(enablePeekHint, sharedValue8) {
     useHomeDrawerPeekHintTsx1.__initData = tmp36;
     const items10 = [ref5, tmp26, , ];
     const useAnimatedReaction = tmp3(tmp4[6]).useAnimatedReaction;
-    require("module_1659");
-    items10[2] = require("module_1712").scheduleOnRN;
+    require("module_1662");
+    items10[2] = require("module_1715").scheduleOnRN;
     items10[3] = callback2;
     let c0;
     let c1;

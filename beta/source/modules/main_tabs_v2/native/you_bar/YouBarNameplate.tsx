@@ -1,20 +1,20 @@
-// Module ID: 18773
-// Function ID: 18774
+// Module ID: 19180
+// Function ID: 19181
 // Name: YouBarNameplate
-// Dependencies: [19, 5245, 17245, 21, 5753, 575, 17341, 504, 1659, 5773, 8848, 2]
+// Dependencies: [19, 5397, 17668, 21, 5914, 575, 17767, 504, 1662, 5934, 9034, 2]
 
-// Module 18773 (YouBarNameplate)
+// Module 19180 (YouBarNameplate)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import useToken from "useToken" /* 5753 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import NameplateDefault from "Nameplate" /* 8848 */;
-import YouBarConstants from "YouBarConstants" /* 17245 */;
-import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17341 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import useToken from "useToken" /* 5914 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import NameplateDefault from "Nameplate" /* 9034 */;
+import YouBarConstants from "YouBarConstants" /* 17668 */;
+import useQuestDockAnimatedBorderRadiusDefault from "useQuestDockAnimatedBorderRadius" /* 17767 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 import size from "module_2" /* 2 */;
 
 const YOU_BAR_SPRING_CONFIG = YouBarConstants.YOU_BAR_SPRING_CONFIG;
@@ -42,8 +42,8 @@ const memoResult = react.memo(function YouBarNameplate(arg0) {
   const obj2 = get_initialized;
   const stateFromStores = obj2.useStateFromStores(items, () => AccessibilityStore.animateYouBarNameplate);
   const items1 = [closure_6, , , , , ];
-  const useAnimatedStyle = _mod1659.useAnimatedStyle;
-  _mod1659;
+  const useAnimatedStyle = _mod1662.useAnimatedStyle;
+  _mod1662;
   items1[1] = spring_spring.withSpring;
   items1[2] = isQuestRendered;
   items1[3] = tmp4;
@@ -75,7 +75,7 @@ const memoResult = react.memo(function YouBarNameplate(arg0) {
   const animatedStyle = useAnimatedStyle(YouBarNameplateTsx1);
   const rect = { position: "absolute", top: 0, left: avatarSize, right: -1, bottom: 0, borderTopRightRadius: num, borderTopLeftRadius: 0, borderBottomRightRadius: token, borderBottomLeftRadius: 0, overflow: "hidden", width: barWidth - avatarSize };
   num = 0;
-  const View = tmp2(1659).View;
+  const View = tmp2(1662).View;
   if (!isQuestRendered) {
     num = token;
   }

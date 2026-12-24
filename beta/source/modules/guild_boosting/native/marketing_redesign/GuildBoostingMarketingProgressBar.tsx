@@ -1,21 +1,21 @@
-// Module ID: 15238
-// Function ID: 15239
+// Module ID: 15577
+// Function ID: 15578
 // Name: GuildBoostingMarketingProgressBar
-// Dependencies: [32, 19, 17, 5245, 1071, 21, 5244, 15239, 575, 6050, 563, 1659, 1712, 8515, 5773, 5789, 5251, 2]
+// Dependencies: [32, 19, 17, 5397, 1071, 21, 5396, 15578, 575, 6212, 563, 1662, 1715, 8685, 5934, 5950, 5403, 2]
 // Exports: default
 
-// Module 15238 (GuildBoostingMarketingProgressBar)
+// Module 15577 (GuildBoostingMarketingProgressBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8515 */;
-import GuildBoostingMarketingProgressBarMarker from "GuildBoostingMarketingProgressBarMarker" /* 15239 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8685 */;
+import GuildBoostingMarketingProgressBarMarker from "GuildBoostingMarketingProgressBarMarker" /* 15578 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildBoostingMarketingProgressBarMarkerDefault = GuildBoostingMarketingProgressBarMarker;
@@ -41,11 +41,15 @@ let items = [, , , ];
 let closure_12 = { stiffness: 27, damping: 10 };
 let closure_13 = { code: "(function GuildBoostingMarketingProgressBarTsx1(){let[width]=this.__closure;return{width:width.get()+\"%\"};})" };
 let closure_14 = { code: "(function GuildBoostingMarketingProgressBarTsx2(){let[width]=this.__closure;return width.get();})" };
-let closure_15 = { code: "(function GuildBoostingMarketingProgressBarTsx3(width){let[BoostedGuildTiers,TIER_REACHED_OFFSET,revealedTier,scheduleOnRN,setRevealedTier]=this.__closure;let tier=BoostedGuildTiers.NONE;if(width>=33.33-TIER_REACHED_OFFSET)tier=BoostedGuildTiers.TIER_1;if(width>=66.67-TIER_REACHED_OFFSET)tier=BoostedGuildTiers.TIER_2;if(width>=100-TIER_REACHED_OFFSET)tier=BoostedGuildTiers.TIER_3;if(tier!==revealedTier)scheduleOnRN(setRevealedTier,tier);})" };
+let closure_15 = { code: "(function GuildBoostingMarketingProgressBarTsx3(width){let[workletBoostedGuildTiersNone,TIER_REACHED_OFFSET,workletBoostedGuildTiersTier1,workletBoostedGuildTiersTier2,workletBoostedGuildTiersTier3,revealedTier,scheduleOnRN,setRevealedTier]=this.__closure;let tier=workletBoostedGuildTiersNone;if(width>=33.33-TIER_REACHED_OFFSET)tier=workletBoostedGuildTiersTier1;if(width>=66.67-TIER_REACHED_OFFSET)tier=workletBoostedGuildTiersTier2;if(width>=100-TIER_REACHED_OFFSET)tier=workletBoostedGuildTiersTier3;if(tier!==revealedTier)scheduleOnRN(setRevealedTier,tier);})" };
 size = size_mod;
 let result = size.fileFinishedImporting("modules/guild_boosting/native/marketing_redesign/GuildBoostingMarketingProgressBar.tsx");
 
 export default function ProgressBar(guild) {
+  let NONE;
+  let TIER_1;
+  let TIER_2;
+  let TIER_3;
   let items10;
   let items11;
   let items12;
@@ -62,6 +66,9 @@ export default function ProgressBar(guild) {
   let tmp21;
   let tmp22;
   let tmp23;
+  let tmp24;
+  let tmp25;
+  let tmp26;
   let tmp2Result;
   let useReducedMotion;
   guild = guild.guild;
@@ -97,6 +104,7 @@ export default function ProgressBar(guild) {
   GuildBoostingMarketingProgressBarTsx1.__workletHash = 12429210936939;
   GuildBoostingMarketingProgressBarTsx1.__initData = tmp12;
   const animatedStyle = obj4.useAnimatedStyle(GuildBoostingMarketingProgressBarTsx1);
+  ({ NONE, TIER_1, TIER_2, TIER_3 } = tmp8);
   const items3 = [closure_14, sharedValue];
   c0 = undefined;
   [tmp16, tmp17] = items3;
@@ -110,36 +118,39 @@ export default function ProgressBar(guild) {
   GuildBoostingMarketingProgressBarTsx2.__closure = items4;
   GuildBoostingMarketingProgressBarTsx2.__workletHash = 7658772434044;
   GuildBoostingMarketingProgressBarTsx2.__initData = tmp16;
-  const items5 = [closure_15, tmp8, 5, revealedTier, , ];
+  const items5 = [closure_15, NONE, 5, TIER_1, TIER_2, TIER_3, revealedTier, , ];
   const useAnimatedReaction = tmp5Result.useAnimatedReaction;
-  items5[4] = guild(tmp3[12]).scheduleOnRN;
-  items5[5] = tmp11;
+  items5[7] = guild(tmp3[12]).scheduleOnRN;
+  items5[8] = tmp11;
   c0 = undefined;
   let c1;
   let c2;
   let c3;
   let c4;
-  [tmp18, tmp19, tmp20, tmp21, tmp22, tmp23] = items5;
+  let c5;
+  let c6;
+  let c7;
+  [tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26] = items5;
   class GuildBoostingMarketingProgressBarTsx3 {
     constructor(arg0) {
-      let TIER_3 = _undefined.NONE;
+      let tmp = c0;
       if (arg0 >= 33.33 - c1) {
-        TIER_3 = tmp.TIER_1;
+        tmp = c2;
       }
       if (arg0 >= 66.67 - c1) {
-        TIER_3 = tmp.TIER_2;
+        tmp = c3;
       }
       if (arg0 >= 100 - c1) {
-        TIER_3 = tmp.TIER_3;
+        tmp = c4;
       }
-      if (TIER_3 !== c2) {
-        _undefined2(c4, TIER_3);
+      if (tmp !== c5) {
+        _undefined(c7, tmp);
       }
     }
   }
-  const items6 = [tmp19, tmp20, tmp21, tmp22, tmp23];
+  const items6 = [tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26];
   GuildBoostingMarketingProgressBarTsx3.__closure = items6;
-  GuildBoostingMarketingProgressBarTsx3.__workletHash = 1273150541408;
+  GuildBoostingMarketingProgressBarTsx3.__workletHash = 16908956849357;
   GuildBoostingMarketingProgressBarTsx3.__initData = tmp18;
   const animatedReaction = useAnimatedReaction(GuildBoostingMarketingProgressBarTsx2, GuildBoostingMarketingProgressBarTsx3);
   const items7 = [guild];

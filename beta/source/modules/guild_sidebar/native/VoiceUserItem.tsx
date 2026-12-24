@@ -1,21 +1,21 @@
-// Module ID: 18426
-// Function ID: 18427
+// Module ID: 18855
+// Function ID: 18856
 // Name: VoiceUserItem
-// Dependencies: [19, 17, 1071, 21, 1188, 5800, 5244, 575, 10967, 9376, 9378, 1258, 1416, 18427, 9324, 9326, 9320, 9322, 10963, 6760, 14682, 9381, 2]
+// Dependencies: [19, 17, 1071, 21, 1189, 5961, 5396, 575, 11402, 9567, 9569, 1259, 1419, 18856, 9515, 9517, 9511, 9513, 11398, 6923, 15071, 9572, 2]
 // Exports: getVoiceUserHeight
 
-// Module 18426 (VoiceUserItem)
+// Module 18855 (VoiceUserItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 1188 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5800 */;
+import native from "native" /* 1189 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5961 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import ChannelListLayout from "ChannelListLayout" /* 10967 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import ChannelListLayout from "ChannelListLayout" /* 11402 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

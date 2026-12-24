@@ -1,22 +1,22 @@
-// Module ID: 12512
-// Function ID: 12513
+// Module ID: 12975
+// Function ID: 12976
 // Name: HSVColorPicker
-// Dependencies: [19, 17, 21, 5244, 1659, 12513, 12514, 2]
+// Dependencies: [19, 17, 21, 5396, 1662, 12976, 12977, 2]
 // Exports: default
 
-// Module 12512 (HSVColorPicker)
+// Module 12975 (HSVColorPicker)
 import react_native from "react-native" /* 17 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import SaturationValueColorPickerDefault from "SaturationValueColorPicker" /* 12513 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import SaturationValueColorPickerDefault from "SaturationValueColorPicker" /* 12976 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
 let hasOwnProperty;
 let tmp9;
-const HuePickerDefault = tmp9(12514);
+const HuePickerDefault = tmp9(12977);
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let closure_6 = createStyles.createStyles({ hsvColorPicker: { alignItems: "center" } });
@@ -39,12 +39,12 @@ export default function HSVColorPicker(arg0) {
   ({ hue, saturation, value, onPanUpdate, onPanFinalize } = arg0);
   ({ saturationValuePickerStyle, saturationValueColorBoxStyle, saturationValueColorBoxInnerStyle, saturationValueSelectorStyle, huePickerStyle, hueColorBarInnerStyle, hueSliderStyle } = arg0);
   const tmp = closure_6();
-  const obj = _mod1659;
+  const obj = _mod1662;
   const sharedValue = obj.useSharedValue(0);
-  const obj2 = _mod1659;
+  const obj2 = _mod1662;
   const sharedValue1 = obj2.useSharedValue(1);
   const obj4 = { style: tmp.hsvColorPicker, children: items };
-  const obj3 = _mod1659;
+  const obj3 = _mod1662;
   const sharedValue2 = obj3.useSharedValue(1);
   let tmp11 = hue;
   const tmp10 = SaturationValueColorPickerDefault;

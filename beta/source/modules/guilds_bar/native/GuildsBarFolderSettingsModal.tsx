@@ -1,23 +1,23 @@
-// Module ID: 18673
-// Function ID: 18674
+// Module ID: 19078
+// Function ID: 19079
 // Name: GuildsBarFolderSettingsModal
-// Dependencies: [32, 19, 17, 6097, 18674, 21, 5244, 5630, 7353, 5671, 18675, 2125, 575, 5761, 6970, 1113, 6948, 6857, 1089, 12510, 6885, 504, 18672, 7369, 2]
+// Dependencies: [32, 19, 17, 6260, 19079, 21, 5396, 5791, 7516, 5832, 19080, 2128, 575, 5922, 7133, 1114, 7111, 7020, 1089, 12973, 7048, 504, 19077, 7532, 2]
 // Exports: default
 
-// Module 18673 (GuildsBarFolderSettingsModal)
-import intl5 from "intl" /* 1113 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5630 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import NavigatorHeader from "NavigatorHeader" /* 6885 */;
-import GuildsBarFolderSettingsModalActionCreators from "GuildsBarFolderSettingsModalActionCreators" /* 18672 */;
+// Module 19078 (GuildsBarFolderSettingsModal)
+import intl5 from "intl" /* 1114 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5791 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import NavigatorHeader from "NavigatorHeader" /* 7048 */;
+import GuildsBarFolderSettingsModalActionCreators from "GuildsBarFolderSettingsModalActionCreators" /* 19077 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SortedGuildStore from "SortedGuildStore" /* 6097 */;
-import GuildsBarConstants from "guilds_bar/GuildsBarConstants" /* 18674 */;
+import SortedGuildStore from "SortedGuildStore" /* 6260 */;
+import GuildsBarConstants from "guilds_bar/GuildsBarConstants" /* 19079 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_2;
@@ -49,7 +49,7 @@ function GuildFolderSettingsScene(color) {
   let tmp3 = dependencyMap;
   const tmp2 = onColorChange;
   const items = [color, onColorChange];
-  const insets = onColorChange(7353)().insets;
+  const insets = onColorChange(7516)().insets;
   let obj = { style: tmp.scrollView, keyboardShouldPersistTaps: "always", contentInset: { top: 0 }, automaticallyAdjustContentInsets: false, contentContainerStyle: obj2, children: tmp7(Stack, obj3) };
   obj2 = { padding: onColorChange(575).space.PX_16, paddingBottom: 38 + insets.bottom };
   const callback = react.useCallback(() => {
@@ -57,7 +57,7 @@ function GuildFolderSettingsScene(color) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     let tmp4 = color;
     ActionSheetActionCreatorsDefault;
-    const tmp3 = asyncRequire(18675, dependencyMap.paths);
+    const tmp3 = asyncRequire(19080, dependencyMap.paths);
     if (color == null) {
       tmp4 = metroImportAll;
     }
@@ -65,27 +65,27 @@ function GuildFolderSettingsScene(color) {
     openLazy(tmp3, "RoleColorPicker", obj);
   }, items);
   obj3 = { spacing: onColorChange(575).space.PX_16, children: items1 };
-  Stack = color(5761).Stack;
-  const obj4 = { label: intl.string(color(1113).t.tGRbjA), placeholder: intl2.string(color(1113).t.xV9hVh), value: name, onChange: onNameChange, maxLength: 32, autoFocus: true, clearable: true };
-  const TextInput = color(6970).TextInput;
-  intl = color(1113).intl;
-  intl2 = color(1113).intl;
+  Stack = color(5922).Stack;
+  const obj4 = { label: intl.string(color(1114).t.tGRbjA), placeholder: intl2.string(color(1114).t.xV9hVh), value: name, onChange: onNameChange, maxLength: 32, autoFocus: true, clearable: true };
+  const TextInput = color(7133).TextInput;
+  intl = color(1114).intl;
+  intl2 = color(1114).intl;
   items1 = [closure_10(TextInput, obj4), ];
-  const TableRowGroup = color(6948).TableRowGroup;
-  const obj5 = { label: intl3.string(color(1113).t.xpurRF), subLabel: int2hexResult, onPress: callback, arrow: true, trailing: closure_10(tmp2Result, obj7) };
-  const TableRow = color(6857).TableRow;
-  intl3 = color(1113).intl;
+  const TableRowGroup = color(7111).TableRowGroup;
+  const obj5 = { label: intl3.string(color(1114).t.xpurRF), subLabel: int2hexResult, onPress: callback, arrow: true, trailing: closure_10(tmp2Result, obj7) };
+  const TableRow = color(7020).TableRow;
+  intl3 = color(1114).intl;
   const tmp6 = closure_6;
   tmp7 = closure_11;
   if (null != color) {
     const tmp8Result = color(1089);
     int2hexResult = tmp8Result.int2hex(color);
   } else {
-    const intl4 = tmp8(1113).intl;
-    int2hexResult = intl4.string(tmp8(1113).t.bBvAEH);
+    const intl4 = tmp8(1114).intl;
+    int2hexResult = intl4.string(tmp8(1114).t.bBvAEH);
   }
   let tmp11 = color;
-  tmp2Result = tmp2(12510);
+  tmp2Result = tmp2(12973);
   if (color == null) {
     tmp11 = closure_8;
   }
@@ -201,13 +201,13 @@ export default function GuildFolderSettingsModal(folderId) {
     if (closure_5) {
       const getHeaderTextButton = NavigatorHeader.getHeaderTextButton;
       NavigatorHeader;
-      const intl2 = tmp3(1113).intl;
-      fn = getHeaderTextButton(intl2.string(tmp3(1113).t["R3BPH+"]), tmp);
+      const intl2 = tmp3(1114).intl;
+      fn = getHeaderTextButton(intl2.string(tmp3(1114).t["R3BPH+"]), tmp);
     } else {
       fn = () => null;
     }
     return { [tmp2]: obj2 };
   }, items3);
   let obj3 = { screens: memo, initialRouteName };
-  return closure_10(tmp(7369).Navigator, obj3);
+  return closure_10(tmp(7532).Navigator, obj3);
 };

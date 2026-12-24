@@ -1,13 +1,13 @@
-// Module ID: 13281
-// Function ID: 13282
-// Dependencies: [2, 13282, 13283, 13285, 13286, 13287]
+// Module ID: 13734
+// Function ID: 13735
+// Dependencies: [2, 13735, 13736, 13738, 13739, 13740]
 
-// Module 13281
-import ChannelBadge from "ChannelBadge" /* 13282 */;
-import VocalChannelJoinButtonDefault from "VocalChannelJoinButton" /* 13283 */;
-import Divider from "Divider" /* 13285 */;
-import NewBadgeDefault from "NewBadge" /* 13286 */;
-import GuildSearchAndInviteDefault from "GuildSearchAndInvite" /* 13287 */;
+// Module 13734
+import ChannelBadge from "ChannelBadge" /* 13735 */;
+import VocalChannelJoinButtonDefault from "VocalChannelJoinButton" /* 13736 */;
+import Divider from "Divider" /* 13738 */;
+import NewBadgeDefault from "NewBadge" /* 13739 */;
+import GuildSearchAndInviteDefault from "GuildSearchAndInvite" /* 13740 */;
 import size from "module_2" /* 2 */;
 
 const DividerDefault = Divider;

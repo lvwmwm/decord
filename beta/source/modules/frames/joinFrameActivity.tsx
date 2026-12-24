@@ -1,18 +1,18 @@
-// Module ID: 12302
-// Function ID: 12303
+// Module ID: 11233
+// Function ID: 11234
 // Name: joinFrameActivity
-// Dependencies: [5, 2171, 5093, 5445, 5435, 1071, 12282, 572, 12271, 5436, 12303, 9923, 1113, 12299, 12304, 11888, 9918, 5916, 12306, 10835, 7782, 8017, 12259, 2]
+// Dependencies: [5, 2174, 5248, 5588, 5578, 1071, 11192, 572, 11197, 5579, 11234, 10114, 1114, 11230, 11235, 11237, 10109, 6077, 11238, 11035, 7950, 8189, 11239, 2]
 // Exports: default
 
-// Module 12302 (joinFrameActivity)
-import FramesConstants from "FramesConstants" /* 5435 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
-import UserActivityActionCreators from "UserActivityActionCreators" /* 12259 */;
-import Constants2 from "Constants" /* 12282 */;
+// Module 11233 (joinFrameActivity)
+import FramesConstants from "FramesConstants" /* 5578 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8189 */;
+import Constants2 from "Constants" /* 11192 */;
+import UserActivityActionCreators from "UserActivityActionCreators" /* 11239 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -48,7 +48,7 @@ let obj = function _joinFrameActivity() {
           let obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c8;
@@ -106,7 +106,7 @@ let obj = function _joinFrameActivity() {
                 };
                 preferredChannelId = 1;
                 c10 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "formatToPlainString", done: null };
               }
               break;
             }
@@ -474,7 +474,7 @@ obj = function _getVoiceChannelAppChannelId() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -564,7 +564,7 @@ obj = function _getActivityChannelId() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -591,7 +591,7 @@ obj = function _getActivityChannelId() {
         } else if (1 === c3) {
           c4 = 0;
           c5 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;

@@ -1,11 +1,11 @@
-// Module ID: 5950
-// Function ID: 5951
+// Module ID: 6111
+// Function ID: 6112
 // Name: Linking
-// Dependencies: [17, 5947, 2]
+// Dependencies: [17, 6108, 2]
 
-// Module 5950 (Linking)
+// Module 6111 (Linking)
 import react_native from "react-native" /* 17 */;
-import handleURL from "handleURL" /* 5947 */;
+import handleURL from "handleURL" /* 6108 */;
 import size from "module_2" /* 2 */;
 
 const Linking = react_native.Linking;

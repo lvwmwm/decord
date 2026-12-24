@@ -1,51 +1,54 @@
-// Module ID: 20921
-// Function ID: 20922
+// Module ID: 21260
+// Function ID: 21261
 // Name: StarCoinsSpotIllustration
-// Dependencies: [19, 21, 20922, 20923, 20924, 6957, 5958, 2]
-// Exports: StarCoinsSpotIllustration
+// Dependencies: [19, 21, 21261, 21262, 21263, 7120, 6119, 2]
 
-// Module 20921 (StarCoinsSpotIllustration)
+// Module 21260 (StarCoinsSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6957 */;
-import _modDef20922 from "module_20922" /* 20922 */;
-import _modDef20923 from "module_20923" /* 20923 */;
-import _modDef20924 from "module_20924" /* 20924 */;
+import react_native from "react-native" /* 7120 */;
+import _modDef21261 from "module_21261" /* 21261 */;
+import _modDef21262 from "module_21262" /* 21262 */;
+import _modDef21263 from "module_21263" /* 21263 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class StarCoinsSpotIllustration {
+  constructor(width) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let obj3;
+    let resizeMode;
+    width = width.width;
+    const height = width.height;
+    let num = width.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = width);
+    if (num === undefined) {
+      num = 1;
+    }
+    const items = [width, height, num];
+    const memo = react.useMemo(() => {
+      size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 162 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
+    height(num[6]);
+    obj2 = width(num[5]);
+    obj3 = width(num[5]);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20922 };
+let obj2 = { uri: _modDef21261 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20923 };
+let obj3 = { uri: _modDef21262 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20924 };
-({ uri: _modDef20924 });
+obj[3] = { uri: _modDef21263 };
+StarCoinsSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
+({ uri: _modDef21263 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/StarCoinsSpotIllustration.native.tsx");
 
-export function StarCoinsSpotIllustration(width) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let obj3;
-  let resizeMode;
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  const items = [width, height, num];
-  const memo = react.useMemo(() => {
-    size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 162 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
-  height(num[6]);
-  obj2 = width(num[5]);
-  obj3 = width(num[5]);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
-}
+export { StarCoinsSpotIllustration };

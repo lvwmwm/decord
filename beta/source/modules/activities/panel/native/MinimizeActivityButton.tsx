@@ -1,15 +1,15 @@
-// Module ID: 20098
-// Function ID: 20099
+// Module ID: 20425
+// Function ID: 20426
 // Name: MinimizeActivityButton
-// Dependencies: [19, 17, 5437, 21, 5244, 5776, 12957, 1113, 8106, 2]
+// Dependencies: [19, 17, 5580, 21, 5396, 5937, 13419, 1114, 8271, 2]
 
-// Module 20098 (MinimizeActivityButton)
+// Module 20425 (MinimizeActivityButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5437 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12957 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5580 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13419 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const View = react_native.View;
@@ -28,16 +28,16 @@ const memoResult = react.memo(function MinimizeActivityButton(arg0) {
   if (undefined !== activityName) {
     let tmp3;
     if ("" !== activityName) {
-      ({ icon: AssetRegistryDefault, accessibilityLabel: intl2.string(setMode(1113).t.brPQ5U), onPress: callback, text: activityName, size: "sm", variant: "secondary-overlay", maxFontSizeMultiplier: 1, shrink: true });
-      const Button = setMode(5776).Button;
-      intl2 = setMode(1113).intl;
+      ({ icon: AssetRegistryDefault, accessibilityLabel: intl2.string(setMode(1114).t.brPQ5U), onPress: callback, text: activityName, size: "sm", variant: "secondary-overlay", maxFontSizeMultiplier: 1, shrink: true });
+      const Button = setMode(5937).Button;
+      intl2 = setMode(1114).intl;
       tmp3 = <View style={tmp2.buttonParent}>{null}</View>;
     }
     return tmp3;
   }
-  const IconButton = setMode(8106).IconButton;
-  const intl = setMode(1113).intl;
-  tmp3 = <IconButton icon={AssetRegistryDefault} accessibilityLabel={intl.string(setMode(1113).t.brPQ5U)} onPress={callback} size="sm" variant="secondary-overlay" maxFontSizeMultiplier={1} />;
+  const IconButton = setMode(8271).IconButton;
+  const intl = setMode(1114).intl;
+  tmp3 = <IconButton icon={AssetRegistryDefault} accessibilityLabel={intl.string(setMode(1114).t.brPQ5U)} onPress={callback} size="sm" variant="secondary-overlay" maxFontSizeMultiplier={1} />;
 });
 const result = size.fileFinishedImporting("modules/activities/panel/native/MinimizeActivityButton.tsx");
 

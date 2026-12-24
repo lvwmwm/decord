@@ -1,13 +1,13 @@
-// Module ID: 15876
-// Function ID: 15877
+// Module ID: 16319
+// Function ID: 16320
 // Name: GameRelationshipStoreHooks
-// Dependencies: [32, 9821, 1071, 504, 6091, 2]
+// Dependencies: [32, 10013, 1071, 504, 6254, 2]
 // Exports: useGameFriendsForUser, useGameRelationshipsByType, useHasGameRelationshipsForUser, useHasGameRelationshipsForUserByType, useIncomingGameRelationshipsForUser
 
-// Module 15876 (GameRelationshipStoreHooks)
+// Module 16319 (GameRelationshipStoreHooks)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GameRelationshipStore from "GameRelationshipStore" /* 9821 */;
+import GameRelationshipStore from "GameRelationshipStore" /* 10013 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

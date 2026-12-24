@@ -1,18 +1,18 @@
-// Module ID: 14900
-// Function ID: 14901
+// Module ID: 15293
+// Function ID: 15294
 // Name: AvatarGrid
-// Dependencies: [19, 17, 5245, 5623, 21, 5244, 575, 504, 1188, 8893, 2]
+// Dependencies: [19, 17, 5397, 5784, 21, 5396, 575, 504, 1189, 9080, 2]
 // Exports: default
 
-// Module 14900 (AvatarGrid)
+// Module 15293 (AvatarGrid)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
+import native from "native" /* 1189 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import PresenceStore from "PresenceStore" /* 5784 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -45,11 +45,11 @@ function GridAvatar(user) {
   if (showStatus) {
     tmp6 = stateFromStores;
   }
-  const Avatar = tmp2(1188).Avatar;
+  const Avatar = tmp2(1189).Avatar;
   const tmp7 = closure_5;
   if (undefined !== pendingAvatarSrc) {
     const obj4 = { source: tmp2Result.getAvatarSource(user, guildId, pendingAvatarSrc, stateFromStores1) };
-    tmp2Result = user(8893);
+    tmp2Result = user(9080);
     const merged = Object.assign(obj3);
     obj5 = obj4;
   } else {

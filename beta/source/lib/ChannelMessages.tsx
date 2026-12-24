@@ -1,17 +1,17 @@
-// Module ID: 6557
-// Function ID: 6558
+// Module ID: 6720
+// Function ID: 6721
 // Name: ChannelMessages
-// Dependencies: [1071, 3, 6558, 11, 6170, 12, 6559, 6560, 6561, 2]
+// Dependencies: [1071, 3, 6721, 11, 6333, 12, 6722, 6723, 6724, 2]
 // Exports: flatMapChannelMessages
 
-// Module 6557 (ChannelMessages)
+// Module 6720 (ChannelMessages)
 import LoggerDefault from "Logger" /* 3 */;
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
-import EnsureReceivedMessagesAddedInOrderExperimentDefault from "EnsureReceivedMessagesAddedInOrderExperiment" /* 6558 */;
-import flow_Client from "flow/Client" /* 6559 */;
-import SortedArrayUtilsAll from "SortedArrayUtils" /* 6561 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6333 */;
+import EnsureReceivedMessagesAddedInOrderExperimentDefault from "EnsureReceivedMessagesAddedInOrderExperiment" /* 6721 */;
+import flow_Client from "flow/Client" /* 6722 */;
+import SortedArrayUtilsAll from "SortedArrayUtils" /* 6724 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -249,17 +249,17 @@ Object.defineProperty(prototype, "length", {
 });
 class ChannelMessages {
   constructor(channelId) {
-    const merged = Object.assign({ ready: false, cacheLoadSequenceId: 0, membershipVersion: null, cached: false, jumpType: null, jumpTargetId: null, jumpTargetOffset: 0, jumpSequenceId: 1, jumped: false, jumpedToPresent: false, jumpFlash: true, jumpReturnTargetId: null, onJumpComplete: null, focusTargetId: null, focusSequenceId: 1, initialScrollSequenceId: 0, suppressRowAnimationSequenceId: 0, hasMoreBefore: true, hasMoreAfter: false, loadingMore: false, revealedMessageId: null, hasFetched: false, error: false, _array: null, _before: null, _after: null, _map: null });
+    const merged = Object.assign({ ready: false, cacheLoadSequenceId: 0, membershipVersion: null, cached: false, jumpType: null, jumpTargetId: null, jumpTargetOffset: 0, jumpSequenceId: 1, jumped: false, jumpedToPresent: false, jumpFlash: true, jumpReturnTargetId: null, onJumpComplete: null, focusTargetId: null, focusSequenceId: 1, initialScrollSequenceId: 0, suppressRowAnimationSequenceId: 0, hasMoreBefore: true, hasMoreAfter: false, loadingMore: false, isRecoveringFirstUnread: false, revealedMessageId: null, hasFetched: false, error: false, _array: null, _before: null, _after: null, _map: null });
     merged[2] = {};
     merged[4] = flow_Client.JumpType.ANIMATED;
-    merged[23] = [];
+    merged[24] = [];
     if (typeof MessageCache === "function") {
       const obj = Object.create(MessageCache.prototype);
       obj._messages = [];
       obj._map = {};
       obj._wasAtEdge = false;
       obj._isCacheBefore = true;
-      merged[24] = obj;
+      merged[25] = obj;
       const self = this;
       if (typeof MessageCache === "function") {
         const obj2 = Object.create(MessageCache.prototype);
@@ -267,8 +267,8 @@ class ChannelMessages {
         obj2._map = {};
         obj2._wasAtEdge = false;
         obj2._isCacheBefore = false;
-        merged[25] = obj2;
-        merged[26] = {};
+        merged[26] = obj2;
+        merged[27] = {};
         merged.channelId = channelId;
         return merged;
       } else {
@@ -355,7 +355,7 @@ class ChannelMessages {
       cloneResult1 = _before;
     }
     if (ready instanceof Function) {
-      ({ ready: obj.ready, jumpType: obj.jumpType, jumpTargetId: obj.jumpTargetId, jumpTargetOffset: obj.jumpTargetOffset, jumpSequenceId: obj.jumpSequenceId, jumped: obj.jumped, jumpedToPresent: obj.jumpedToPresent, jumpFlash: obj.jumpFlash, jumpReturnTargetId: obj.jumpReturnTargetId, onJumpComplete: obj.onJumpComplete, focusTargetId: obj.focusTargetId, focusSequenceId: obj.focusSequenceId, hasMoreBefore: obj.hasMoreBefore, hasMoreAfter: obj.hasMoreAfter, loadingMore: obj.loadingMore, revealedMessageId: obj.revealedMessageId, cached: obj.cached, hasFetched: obj.hasFetched, error: obj.error, initialScrollSequenceId: obj.initialScrollSequenceId, suppressRowAnimationSequenceId: obj.suppressRowAnimationSequenceId } = self);
+      ({ ready: obj.ready, jumpType: obj.jumpType, jumpTargetId: obj.jumpTargetId, jumpTargetOffset: obj.jumpTargetOffset, jumpSequenceId: obj.jumpSequenceId, jumped: obj.jumped, jumpedToPresent: obj.jumpedToPresent, jumpFlash: obj.jumpFlash, jumpReturnTargetId: obj.jumpReturnTargetId, onJumpComplete: obj.onJumpComplete, focusTargetId: obj.focusTargetId, focusSequenceId: obj.focusSequenceId, hasMoreBefore: obj.hasMoreBefore, hasMoreAfter: obj.hasMoreAfter, loadingMore: obj.loadingMore, isRecoveringFirstUnread: obj.isRecoveringFirstUnread, revealedMessageId: obj.revealedMessageId, cached: obj.cached, hasFetched: obj.hasFetched, error: obj.error, initialScrollSequenceId: obj.initialScrollSequenceId, suppressRowAnimationSequenceId: obj.suppressRowAnimationSequenceId } = self);
       ready(obj);
     } else if (typeof ready === "object") {
       let jumped;
@@ -407,6 +407,7 @@ class ChannelMessages {
       }
       obj.hasMoreAfter = hasMoreAfter;
       obj.loadingMore = undefined !== ready.loadingMore ? ready.loadingMore : self.loadingMore;
+      obj.isRecoveringFirstUnread = undefined !== ready.isRecoveringFirstUnread ? ready.isRecoveringFirstUnread : self.isRecoveringFirstUnread;
       obj.revealedMessageId = undefined !== ready.revealedMessageId ? ready.revealedMessageId : self.revealedMessageId;
       obj.cached = undefined !== ready.cached ? ready.cached : self.cached;
       obj.hasFetched = undefined !== ready.hasFetched ? ready.hasFetched : self.hasFetched;
@@ -414,6 +415,10 @@ class ChannelMessages {
       obj.onJumpComplete = undefined !== ready.onJumpComplete ? ready.onJumpComplete : self.onJumpComplete;
       obj.initialScrollSequenceId = undefined !== ready.initialScrollSequenceId ? ready.initialScrollSequenceId : self.initialScrollSequenceId;
       obj.suppressRowAnimationSequenceId = undefined !== ready.suppressRowAnimationSequenceId ? ready.suppressRowAnimationSequenceId : self.suppressRowAnimationSequenceId;
+    }
+    const tmp12 = obj.loadingMore || obj.hasMoreAfter;
+    if (!tmp12) {
+      obj.isRecoveringFirstUnread = false;
     }
     return obj;
   }
@@ -1462,7 +1467,7 @@ class ChannelMessages {
           jumpType = jump.jumpType;
         }
         if (jumpType == null) {
-          jumpType = id(6559).JumpType.ANIMATED;
+          jumpType = id(6722).JumpType.ANIMATED;
         }
         let obj2 = { ready: true, loadingMore: false, jumpType, jumpFlash: flag8, jumped: null != jump, jumpedToPresent: flag9, jumpTargetId: messageId, jumpTargetOffset: num, jumpSequenceId: null, jumpReturnTargetId: null, onJumpComplete: null, hasMoreBefore: null, hasMoreAfter: null, cached: null, hasFetched: null, error: false, initialScrollSequenceId: null, suppressRowAnimationSequenceId: null };
         flag8 = undefined;
@@ -1631,7 +1636,7 @@ class ChannelMessages {
     let reversed;
     let sum;
     const self = this;
-    let obj = reversed(6560);
+    let obj = reversed(6723);
     const result = obj.requireSortedDescending(messages);
     const mapped = messages.map((item) => mergeMessage(self, item));
     reversed = mapped.reverse();

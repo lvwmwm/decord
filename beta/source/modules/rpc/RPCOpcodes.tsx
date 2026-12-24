@@ -1,9 +1,9 @@
-// Module ID: 14358
-// Function ID: 14359
+// Module ID: 14741
+// Function ID: 14742
 // Name: RPCOpcodes
 // Dependencies: [2]
 
-// Module 14358 (RPCOpcodes)
+// Module 14741 (RPCOpcodes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rpc/RPCOpcodes.tsx");

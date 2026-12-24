@@ -1,7 +1,7 @@
 // Module ID: 15
 // Function ID: 16
 // Name: fast_connect
-// Dependencies: [16, 17, 499, 3, 500, 1266, 11078, 15617, 16167, 9812, 15599, 15587, 10, 9, 2]
+// Dependencies: [16, 17, 499, 3, 500, 1267, 11511, 16045, 16607, 10004, 16026, 16014, 10, 9, 2]
 // Exports: closeFastConnectSocket, createFastConnectSocket, getLastFastConnectIdentifyUserId, identifyWebSocket
 
 // Module 15 (fast_connect)
@@ -11,11 +11,11 @@ import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import react_native from "react-native" /* 17 */;
 import KvCacheVersionConstants from "KvCacheVersionConstants" /* 499 */;
 import QosToken from "QosToken" /* 500 */;
-import discord_common_AnalyticsUtilsAll from "discord_common/AnalyticsUtils" /* 1266 */;
-import isCacheEnabled from "isCacheEnabled" /* 9812 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11078 */;
-import GatewayCapabilities from "GatewayCapabilities" /* 15617 */;
-import react_nativeDefault from "react-native" /* 16167 */;
+import discord_common_AnalyticsUtilsAll from "discord_common/AnalyticsUtils" /* 1267 */;
+import isCacheEnabled from "isCacheEnabled" /* 10004 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11511 */;
+import GatewayCapabilities from "GatewayCapabilities" /* 16045 */;
+import react_nativeDefault from "react-native" /* 16607 */;
 import checkEnv from "checkEnv" /* 16 */;
 import size from "module_2" /* 2 */;
 
@@ -23,7 +23,7 @@ function createFastConnectSocket() {
   let obj;
   let obj3;
   if (null != window.WebSocket) {
-    obj = obj3(15599);
+    obj = obj3(16026);
     const constants = obj.getConstants();
     let flag;
     if (constants != null) {
@@ -43,7 +43,7 @@ function createFastConnectSocket() {
     obj.log(`[FAST CONNECT] ${tmp7}`);
     const _Date = Date;
     let closure_0 = Date.now();
-    const tmp9 = obj3(15587)(combined);
+    const tmp9 = obj3(16014)(combined);
     const _parseFloat = parseFloat;
     const parsed = parseFloat(tmp9._socketId);
     const _isNaN = isNaN;
@@ -51,7 +51,7 @@ function createFastConnectSocket() {
     if (isNaN(parsed)) {
       obj2.log("[FAST CONNECT] Unable to create socketId from NaN value ", tmp9._socketId);
     } else {
-      const tmp3Result = obj3(15599);
+      const tmp3Result = obj3(16026);
       if (flag) {
         const result = tmp3Result.enableZstdStreamSupport(parsed);
       } else {
@@ -116,7 +116,7 @@ export function identifyWebSocket() {
       let obj3;
       let obj6;
       let obj8;
-      let tmp11Result;
+      let tmp9Result;
       const loadFastConnectNativeModule = TTITrackerDefault.loadFastConnectNativeModule;
       const measureResult = loadFastConnectNativeModule.measure(() => {
         const obj = closure_1_1(closure_1_3[8]);
@@ -129,39 +129,42 @@ export function identifyWebSocket() {
       if (null != token) {
         if ("" !== token) {
           let obj7;
-          const _window = window;
+          const _window3 = window;
           const state = _ws.state;
-          let tmp7 = str2;
+          let tmp5 = str4;
           const _socketId = _ws.ws._socketId;
           if (measureResult.userId == null) {
-            tmp7 = null;
+            tmp5 = null;
           }
-          c7 = tmp7;
-          let tmp8 = str2;
+          c7 = tmp5;
+          let tmp6 = str4;
           if (measureResult.userId == null) {
-            tmp8 = null;
+            tmp6 = null;
           }
-          state.userId = tmp8;
+          state.userId = tmp6;
           let derivedQosData = null;
           if (null != measureResult.userId) {
             const tmpResult = react_nativeDefault;
-            derivedQosData = tmpResult.getDerivedQosData(str2);
+            derivedQosData = tmpResult.getDerivedQosData(str4);
           }
-          let prop = measureResult.analyticsInstallation;
-          if (prop == null) {
-            prop = null;
+          const analyticsInstallation = measureResult.analyticsInstallation;
+          let tmp8;
+          if (null != analyticsInstallation) {
+            if ("" !== analyticsInstallation) {
+              tmp8 = analyticsInstallation;
+            }
           }
           const obj2 = QosToken;
           const qosTokenFromDerivedData = obj2.buildQosTokenFromDerivedData(derivedQosData, true);
           logger.info("prepareIdentify: app state: ", AppState.currentState, "qosTokenPresent: ", qosTokenFromDerivedData.length > 0);
-          const d = { token, properties: obj3, capabilities: tmp11Result.getClientCapabilities(), client_state: obj8, qos_token: qosTokenFromDerivedData };
+          const d = { token, properties: obj3, capabilities: tmp9Result.getClientCapabilities(), client_state: obj8, qos_token: qosTokenFromDerivedData };
           obj3 = { client_app_state: AppState.currentState, is_fast_connect: true, gateway_connect_reasons: obj6.describeConnectionReasons() };
           const obj5 = discord_common_AnalyticsUtilsAll;
           const merged = Object.assign(obj5.getSuperProperties());
           obj6 = RequestGatewaySocketAll;
-          if (null != prop) {
-            obj7 = { installation_id: prop };
-            const obj4 = { installation_id: prop };
+          if (null != tmp8) {
+            obj7 = { installation_id: tmp8 };
+            const obj4 = { installation_id: tmp8 };
           } else {
             obj7 = {};
           }
@@ -169,30 +172,38 @@ export function identifyWebSocket() {
           const _JSON = JSON;
           obj8 = { guild_versions: {} };
           const obj9 = { op: 2, d };
-          tmp11Result = GatewayCapabilities;
+          tmp9Result = GatewayCapabilities;
           const json = JSON.stringify(obj9);
           let str1;
           const prepareIdentify = react_nativeDefault.prepareIdentify;
           const tmpResult2 = react_nativeDefault;
           if (measureResult.userId != null) {
-            str1 = str2.toString();
+            str1 = str4.toString();
           }
           if (str1 == null) {
             str1 = null;
           }
           const _parseFloat = parseFloat;
           const parsed = parseFloat(_socketId);
-          let tmp26;
-          const tmp11Result2 = isCacheEnabled;
-          if (tmp11Result2.isCacheEnabled()) {
-            tmp26 = closure_1_5;
+          let tmp24;
+          const tmp9Result2 = isCacheEnabled;
+          if (tmp9Result2.isCacheEnabled()) {
+            tmp24 = closure_1_5;
           }
-          prepareIdentify(str1, json, parsed, tmp26);
+          prepareIdentify(str1, json, parsed, tmp24);
           state.identify = true;
           state.clientState = d.client_state;
+          state.installationToken = tmp8;
         }
       }
       logger.log("Skipping fast_connect because we could not find a token to connect with.");
+      if (null != window._ws) {
+        const _window = window;
+        ws.close();
+        const _window2 = window;
+        window._ws = null;
+        c7 = null;
+      }
     });
   } else {
     obj.log("Skipping identifyWebSocket because socket is null");

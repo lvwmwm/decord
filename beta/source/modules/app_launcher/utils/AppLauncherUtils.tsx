@@ -1,30 +1,30 @@
-// Module ID: 12272
-// Function ID: 12273
+// Module ID: 11198
+// Function ID: 11199
 // Name: AppLauncherUtils
-// Dependencies: [109, 5, 9971, 2148, 12273, 1071, 6730, 5249, 1113, 2157, 5436, 7906, 12274, 1381, 2123, 8316, 11266, 8650, 6063, 5669, 1416, 12243, 12275, 8314, 12276, 2]
+// Dependencies: [109, 5, 10162, 2151, 11199, 1071, 6893, 5401, 1114, 2160, 5579, 8078, 11201, 1383, 2126, 8483, 11202, 8826, 6226, 5830, 1419, 11200, 11214, 8481, 11215, 2]
 // Exports: appLauncherShowsRecommendations, ensureRecommendationSectionsOnlyContainActivities, executeAppLauncherCommand, formatPrimaryEntryPointCommandName, getApplicationDetails, getConjureProjectId, getEmbeddedActivityConfig, getInstallAppProps, getInstallAppPropsFromProfileApplication, getInstallableApplication, getSectionDescription, getSectionName, getShelfBadgeNameIfActive, isActivityApp, isAppAvailableInAppLauncher, isApplicationAdSupported, isApplicationMonetizedWithIAP, isConjureAppWithoutIcon, isPartnerApplication, isPromotedApplication, isRealApplication
 
-// Module 12272 (AppLauncherUtils)
+// Module 11198 (AppLauncherUtils)
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import Server from "Server" /* 2123 */;
-import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2157 */;
-import MessageConstants from "MessageConstants" /* 5249 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6730 */;
-import ApplicationFlagUtils from "ApplicationFlagUtils" /* 7906 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8314 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 12243 */;
-import getPlatformDefault from "getPlatform" /* 12274 */;
-import ApplicationDirectoryCollectionItemType from "ApplicationDirectoryCollectionItemType" /* 12275 */;
-import ApplicationInstallUtils from "ApplicationInstallUtils" /* 12276 */;
+import intl4 from "intl" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import Server from "Server" /* 2126 */;
+import EmbeddedSurfaceUtils from "EmbeddedSurfaceUtils" /* 2160 */;
+import MessageConstants from "MessageConstants" /* 5401 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6893 */;
+import ApplicationFlagUtils from "ApplicationFlagUtils" /* 8078 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8481 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11200 */;
+import getPlatformDefault from "getPlatform" /* 11201 */;
+import ApplicationDirectoryCollectionItemType from "ApplicationDirectoryCollectionItemType" /* 11214 */;
+import ApplicationInstallUtils from "ApplicationInstallUtils" /* 11215 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9971 */;
-import ApplicationRecord from "ApplicationRecord" /* 2148 */;
-import AppLauncherStore from "AppLauncherStore" /* 12273 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10162 */;
+import ApplicationRecord from "ApplicationRecord" /* 2151 */;
+import AppLauncherStore from "AppLauncherStore" /* 11199 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -201,7 +201,7 @@ export function executeAppLauncherCommand(arg0) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -277,7 +277,7 @@ export function executeAppLauncherCommand(arg0) {
           }
           maxSizeCallback = 0;
           commandOrigin = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp37) {
         commandTargetId = tmp37;

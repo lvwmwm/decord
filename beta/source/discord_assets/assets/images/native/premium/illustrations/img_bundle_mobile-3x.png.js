@@ -1,8 +1,8 @@
-// Module ID: 10184
-// Function ID: 10185
+// Module ID: 10378
+// Function ID: 10379
 // Dependencies: [2]
 
-// Module 10184
+// Module 10378
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_bundle_mobile-3x.png.js");

@@ -1,29 +1,29 @@
-// Module ID: 20318
-// Function ID: 20319
+// Module ID: 20646
+// Function ID: 20647
 // Name: RestrictedHoursModal
-// Dependencies: [32, 19, 17, 1389, 21, 5244, 575, 6702, 1634, 20319, 504, 1659, 5788, 1113, 2881, 8048, 5958, 20320, 5398, 5762, 7369, 20321, 5910, 20317, 5756, 12164, 2]
+// Dependencies: [32, 19, 17, 1392, 21, 5396, 575, 6865, 1637, 20647, 504, 1662, 5949, 1114, 2933, 8213, 6119, 20648, 5523, 5923, 7532, 20649, 6072, 20645, 5917, 12621, 2]
 // Exports: default
 
-// Module 20318 (RestrictedHoursModal)
+// Module 20646 (RestrictedHoursModal)
 import nativeDefault from "native" /* 575 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import useBackPressHandlerDefault from "useBackPressHandler" /* 5756 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 5910 */;
-import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6702 */;
-import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20317 */;
-import useIsInRestrictedHoursDefault from "useIsInRestrictedHours" /* 20321 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import useBackPressHandlerDefault from "useBackPressHandler" /* 5917 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6072 */;
+import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6865 */;
+import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20645 */;
+import useIsInRestrictedHoursDefault from "useIsInRestrictedHours" /* 20649 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, currentUser, dependencyMap, importDefault, set, set2, set3;
+let _require, currentUser, dependencyMap, importDefault, set, set2, set3, set4;
 
 let StyleSheet;
 let hasOwnProperty;
@@ -108,31 +108,31 @@ function RestrictedHoursScreen(onLogin) {
     const obj = { duration: 3000, easing: Easing.bezier(0.24, 0.27, 0.58, 1) };
     const withTiming = timing_timing.withTiming;
     timing_timing;
-    Easing = _mod1659.Easing;
+    Easing = _mod1662.Easing;
     const result = set(withTiming(1, obj));
     set2 = sharedValue1.set;
-    const withDelay = _mod1659.withDelay;
-    _mod1659;
+    const withDelay = _mod1662.withDelay;
+    _mod1662;
     const obj2 = { duration: 1500, easing: Easing2.bezier(0, 0, 1, 1) };
     const withTiming2 = timing_timing.withTiming;
     timing_timing;
-    Easing2 = _mod1659.Easing;
+    Easing2 = _mod1662.Easing;
     set2(withDelay(1500, withTiming2(1, obj2)));
     set3 = sharedValue2.set;
-    const withDelay2 = _mod1659.withDelay;
-    _mod1659;
+    const withDelay2 = _mod1662.withDelay;
+    _mod1662;
     const obj3 = { duration: 1000, easing: Easing3.bezier(0.1, 0.24, 0.32, 1) };
     const withTiming3 = timing_timing.withTiming;
     timing_timing;
-    Easing3 = _mod1659.Easing;
+    Easing3 = _mod1662.Easing;
     set3(withDelay2(2000, withTiming3(1, obj3)));
-    const set4 = sharedValue3.set;
-    const withDelay3 = _mod1659.withDelay;
-    _mod1659;
+    set4 = sharedValue3.set;
+    const withDelay3 = _mod1662.withDelay;
+    _mod1662;
     const obj4 = { duration: 1000, easing: Easing4.bezier(0.1, 0.24, 0.32, 1) };
     const withTiming4 = timing_timing.withTiming;
     timing_timing;
-    Easing4 = _mod1659.Easing;
+    Easing4 = _mod1662.Easing;
     set4(withDelay3(2000, withTiming4(1, obj4)));
   }, items1);
   const items2 = [closure_13, sharedValue];

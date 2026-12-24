@@ -1,13 +1,13 @@
-// Module ID: 15565
-// Function ID: 15566
+// Module ID: 15992
+// Function ID: 15993
 // Name: isClipsEnabled
-// Dependencies: [2144, 15566, 504, 2]
+// Dependencies: [2147, 15993, 504, 2]
 // Exports: isClipsEnabled, useIsClipsEnabled
 
-// Module 15565 (isClipsEnabled)
+// Module 15992 (isClipsEnabled)
 import get_initialized from "get initialized" /* 504 */;
-import ClipsExperiment from "ClipsExperiment" /* 15566 */;
-import ClipsStore from "ClipsStore" /* 2144 */;
+import ClipsExperiment from "ClipsExperiment" /* 15993 */;
+import ClipsStore from "ClipsStore" /* 2147 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/clips/isClipsEnabled.tsx");

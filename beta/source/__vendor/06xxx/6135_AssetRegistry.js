@@ -1,10 +1,10 @@
 // Module ID: 6135
 // Function ID: 6136
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 6135 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/emoji_terms", scales: [1], hash: "3d6c37459986d405d1dcbc4d9ea2fe3c", name: "emoji-terms-fi", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/design/components/Icon/native/redesign/generated/images", width: 24, height: 24, scales: [2, 3], hash: "69ad990cd3c9b3023cf6437375e2fe6f", name: "DownloadIcon", type: "png" });

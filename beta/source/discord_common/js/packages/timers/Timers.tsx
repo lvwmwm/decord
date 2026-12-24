@@ -1,10 +1,10 @@
-// Module ID: 5087
-// Function ID: 5088
+// Module ID: 5244
+// Function ID: 5245
 // Name: Timers
 // Dependencies: [5, 2]
 // Exports: timeoutPromise
 
-// Module 5087 (Timers)
+// Module 5244 (Timers)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -140,12 +140,12 @@ class BatchInvocationManager {
       throw new TypeError("Trying to call a non-function");
     }
   }
-  queue(items) {
+  queue(arg0) {
     let resolved;
     const self = this;
-    let tmp = items;
-    if (!Array.isArray(items)) {
-      items = [items];
+    let tmp = arg0;
+    if (!Array.isArray(arg0)) {
+      const items = [arg0];
       tmp = items;
     }
     const items1 = [];
@@ -237,7 +237,7 @@ class BatchInvocationManager {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c6;
@@ -317,7 +317,7 @@ class BatchInvocationManager {
             closure_132_0._flush();
           }
           c8 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp34) {
           closure_5 = tmp34;
           if (0 === c6) {

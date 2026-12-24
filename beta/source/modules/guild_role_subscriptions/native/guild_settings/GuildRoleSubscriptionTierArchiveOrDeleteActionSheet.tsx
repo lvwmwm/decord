@@ -1,25 +1,25 @@
-// Module ID: 20955
-// Function ID: 20956
+// Module ID: 21294
+// Function ID: 21295
 // Name: GuildRoleSubscriptionTierArchiveOrDeleteActionSheet
-// Dependencies: [19, 17, 21, 5244, 575, 1634, 38, 20956, 7653, 6996, 5762, 1188, 5776, 5671, 1113, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 1637, 38, 21295, 7816, 7159, 5923, 1189, 5937, 5832, 1114, 2]
 // Exports: default
 
-// Module 20955 (GuildRoleSubscriptionTierArchiveOrDeleteActionSheet)
+// Module 21294 (GuildRoleSubscriptionTierArchiveOrDeleteActionSheet)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import BottomSheetModal from "BottomSheetModal" /* 6996 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
-import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 20956 */;
+import intl2 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import BottomSheetModal from "BottomSheetModal" /* 7159 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
+import useArchiveOrDeleteDefault from "useArchiveOrDelete" /* 21295 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -82,8 +82,8 @@ export default function GuildRoleSubscriptionTierArchiveOrDeleteActionSheet(grou
     children: hasOwnProperty(Text, obj6)
   };
   obj6 = { variant: "body-sm/semibold", color: "interactive-text-active", children: intl.string(intl2.t["ETE/oC"]) };
-  Text = tmp6(5762).Text;
-  intl = tmp6(1113).intl;
+  Text = tmp6(5923).Text;
+  intl = tmp6(1114).intl;
   items[6] = hasOwnProperty(_false, obj5);
   return hasOwnProperty(BottomSheet, obj4);
 };

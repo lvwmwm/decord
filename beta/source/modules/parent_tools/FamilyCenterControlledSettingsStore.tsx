@@ -1,13 +1,13 @@
-// Module ID: 8350
-// Function ID: 8351
+// Module ID: 8518
+// Function ID: 8519
 // Name: FamilyCenterControlledSettingsStore
-// Dependencies: [1235, 1197, 504, 572, 2]
+// Dependencies: [1236, 1198, 504, 572, 2]
 
-// Module 8350 (FamilyCenterControlledSettingsStore)
+// Module 8518 (FamilyCenterControlledSettingsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1235 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
+import user_settings_UserSettingsUtils from "user_settings/UserSettingsUtils" /* 1236 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, closure_4;

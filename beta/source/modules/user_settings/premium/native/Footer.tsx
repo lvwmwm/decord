@@ -1,21 +1,21 @@
-// Module ID: 14167
-// Function ID: 14168
+// Module ID: 14547
+// Function ID: 14548
 // Name: Footer
-// Dependencies: [19, 17, 21, 5244, 14168, 7694, 5762, 1113, 5776, 5958, 14169, 2]
+// Dependencies: [19, 17, 21, 5396, 14548, 7859, 5923, 1114, 5937, 6119, 14549, 2]
 // Exports: default
 
-// Module 14167 (Footer)
+// Module 14547 (Footer)
 import react_native from "react-native" /* 17 */;
-import intl2 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import useOpenPremiumMarketingPaymentDefault from "useOpenPremiumMarketingPayment" /* 14168 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14169 */;
+import intl2 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import useOpenPremiumMarketingPaymentDefault from "useOpenPremiumMarketingPayment" /* 14548 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14549 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

@@ -1,14 +1,14 @@
-// Module ID: 8769
-// Function ID: 8770
+// Module ID: 8955
+// Function ID: 8956
 // Name: OrbsIcon
-// Dependencies: [19, 21, 575, 5957, 8770, 2]
+// Dependencies: [19, 21, 575, 6118, 8956, 2]
 // Exports: OrbsIcon
 
-// Module 8769 (OrbsIcon)
+// Module 8955 (OrbsIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 8770 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 8956 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

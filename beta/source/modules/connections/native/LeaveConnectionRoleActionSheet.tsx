@@ -1,18 +1,18 @@
-// Module ID: 11978
-// Function ID: 11979
+// Module ID: 12462
+// Function ID: 12463
 // Name: LeaveConnectionRoleActionSheet
-// Dependencies: [19, 17, 21, 5244, 7653, 5762, 1113, 5776, 2]
+// Dependencies: [19, 17, 21, 5396, 7816, 5923, 1114, 5937, 2]
 // Exports: default
 
-// Module 11978 (LeaveConnectionRoleActionSheet)
+// Module 12462 (LeaveConnectionRoleActionSheet)
 import react_native from "react-native" /* 17 */;
-import intl4 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
+import intl4 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c3;

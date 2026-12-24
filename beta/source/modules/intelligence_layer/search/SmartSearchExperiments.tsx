@@ -1,14 +1,14 @@
-// Module ID: 13355
-// Function ID: 13356
+// Module ID: 12409
+// Function ID: 12410
 // Name: SmartSearchExperiments
-// Dependencies: [5115, 1071, 1453, 11995, 504, 2]
+// Dependencies: [5260, 1071, 1456, 12410, 504, 2]
 // Exports: guildIsDiscoverable, isNlpSearchEnabled, useIsNlpSearchEnabled
 
-// Module 13355 (SmartSearchExperiments)
+// Module 12409 (SmartSearchExperiments)
 import Constants from "Constants" /* 1071 */;
-import ConversationExperiments from "ConversationExperiments" /* 11995 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import ApexExperiment_mod from "ApexExperiment" /* 1453 */;
+import ConversationExperiments from "ConversationExperiments" /* 12410 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import ApexExperiment_mod from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

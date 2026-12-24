@@ -1,13 +1,13 @@
-// Module ID: 15367
-// Function ID: 15368
+// Module ID: 15796
+// Function ID: 15797
 // Name: RoleSubscriptionsCreateTierFromTemplatePickerFeatureSpec
-// Dependencies: [5660, 5176, 1071, 1113, 504, 15368, 2]
+// Dependencies: [5821, 5328, 1071, 1114, 504, 15797, 2]
 
-// Module 15367 (RoleSubscriptionsCreateTierFromTemplatePickerFeatureSpec)
+// Module 15796 (RoleSubscriptionsCreateTierFromTemplatePickerFeatureSpec)
 import get_initialized from "get initialized" /* 504 */;
-import intl2 from "intl" /* 1113 */;
-import ExperimentStore from "ExperimentStore" /* 5660 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+import intl2 from "intl" /* 1114 */;
+import ExperimentStore from "ExperimentStore" /* 5821 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

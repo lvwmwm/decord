@@ -1,36 +1,36 @@
-// Module ID: 10957
-// Function ID: 10958
+// Module ID: 11392
+// Function ID: 11393
 // Name: InAppNotificationContainer
-// Dependencies: [32, 19, 17, 10958, 10943, 1071, 21, 1659, 5244, 10959, 11005, 11008, 11009, 11054, 11055, 11607, 11644, 11647, 11648, 1361, 11655, 10942, 504, 5771, 5788, 1712, 1258, 7024, 5773, 1188, 7625, 10988, 2]
+// Dependencies: [32, 19, 17, 11393, 11378, 1071, 21, 1662, 5396, 11394, 11438, 11441, 11442, 11487, 11488, 12027, 12064, 12067, 12068, 1363, 12075, 11377, 504, 5932, 5949, 1715, 1259, 7187, 5934, 1189, 7788, 11421, 2]
 // Exports: default
 
-// Module 10957 (InAppNotificationContainer)
+// Module 11392 (InAppNotificationContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 10942 */;
-import MessageNotificationDefault from "MessageNotification" /* 10959 */;
-import MessageFailedToSendNotificationDefault from "MessageFailedToSendNotification" /* 11005 */;
-import ForumThreadCreatedNotificationDefault from "ForumThreadCreatedNotification" /* 11008 */;
-import BugReporterNotification from "BugReporterNotification" /* 11009 */;
-import AlertNotificationDefault from "AlertNotification" /* 11054 */;
-import ReactionNotificationDefault from "ReactionNotification" /* 11055 */;
-import ReminderNotificationDefault from "ReminderNotification" /* 11607 */;
-import RestrictedHoursWarningNotificationDefault from "RestrictedHoursWarningNotification" /* 11644 */;
-import MessageRequestNotificationDefault from "MessageRequestNotification" /* 11647 */;
-import StageSpeakInviteNotificationDefault from "StageSpeakInviteNotification" /* 11648 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11377 */;
+import MessageNotificationDefault from "MessageNotification" /* 11394 */;
+import MessageFailedToSendNotificationDefault from "MessageFailedToSendNotification" /* 11438 */;
+import ForumThreadCreatedNotificationDefault from "ForumThreadCreatedNotification" /* 11441 */;
+import BugReporterNotification from "BugReporterNotification" /* 11442 */;
+import AlertNotificationDefault from "AlertNotification" /* 11487 */;
+import ReactionNotificationDefault from "ReactionNotification" /* 11488 */;
+import ReminderNotificationDefault from "ReminderNotification" /* 12027 */;
+import RestrictedHoursWarningNotificationDefault from "RestrictedHoursWarningNotification" /* 12064 */;
+import MessageRequestNotificationDefault from "MessageRequestNotification" /* 12067 */;
+import StageSpeakInviteNotificationDefault from "StageSpeakInviteNotification" /* 12068 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 10958 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 10943 */;
+import NativeMenuStore from "NativeMenuStore" /* 11393 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 11378 */;
 import Constants from "Constants" /* 1071 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
-let set, set2;
+let set;
 
 let Easing;
 let NOTIFICATION_CONTAINER_MARGIN;
@@ -44,26 +44,26 @@ let unpackModuleId;
 function NotificationWrapper(notification) {
   notification = notification.notification;
   const type = notification.type;
-  if (constants.MESSAGE === type) {
+  if (authStore2.MESSAGE === type) {
     return jsx(MessageNotificationDefault, { notification });
-  } else if (constants.MESSAGE_FAILED_TO_SEND === type) {
+  } else if (authStore2.MESSAGE_FAILED_TO_SEND === type) {
     return jsx(MessageFailedToSendNotificationDefault, { notification });
-  } else if (constants.FORUM_THREAD_CREATED === type) {
+  } else if (authStore2.FORUM_THREAD_CREATED === type) {
     return jsx(ForumThreadCreatedNotificationDefault, { notification });
-  } else if (constants.BUG_REPORTER === type) {
+  } else if (authStore2.BUG_REPORTER === type) {
     return jsx(BugReporterNotification.BugReporterNotification, { notification });
-  } else if (constants.ALERT === type) {
+  } else if (authStore2.ALERT === type) {
     return jsx(AlertNotificationDefault, { notification });
-  } else if (constants.REACTION === type) {
+  } else if (authStore2.REACTION === type) {
     return jsx(ReactionNotificationDefault, { notification });
-  } else if (constants.MESSAGE_REMINDER === type) {
+  } else if (authStore2.MESSAGE_REMINDER === type) {
     return jsx(ReminderNotificationDefault, { notification });
   } else {
-    if (constants.RESTRICTED_HOURS_WARNING !== type) {
-      if (constants.RESTRICTED_SCHEDULE_UPDATED !== type) {
-        if (constants.MESSAGE_REQUEST === type) {
+    if (authStore2.RESTRICTED_HOURS_WARNING !== type) {
+      if (authStore2.RESTRICTED_SCHEDULE_UPDATED !== type) {
+        if (authStore2.MESSAGE_REQUEST === type) {
           return jsx(MessageRequestNotificationDefault, { notification });
-        } else if (constants.STAGE_SPEAK_INVITE === type) {
+        } else if (authStore2.STAGE_SPEAK_INVITE === type) {
           return jsx(StageSpeakInviteNotificationDefault, { notification });
         } else {
           return null;
@@ -77,24 +77,21 @@ const StyleSheet = react_native.StyleSheet;
 ({ DEFAULT_ANIMATION_TIMING: metroImportDefault, extrapolateConfig: metroImportAll, MIN_SWIPE_DISTANCE: c9, MIN_SWIPE_VELOCITY: c10, PAN_INPUT_RANGE: unpackModuleId, NOTIFICATION_CONTAINER_MARGIN } = InAppNotificationConstants);
 ({ InAppNotificationTypes: closure_12, AnalyticEvents: map1 } = Constants);
 const jsx = Fragment.jsx;
-let obj = { duration: 200, easing: Easing.in(_mod1659.Easing.ease) };
-Easing = _mod1659.Easing;
+let obj = { duration: 200, easing: Easing.in(_mod1662.Easing.ease) };
+Easing = _mod1662.Easing;
 let obj2 = { safeAreaContainer: { position: "absolute", left: 0, right: 0, backgroundColor: "transparent", marginTop: 8, top: 0, bottom: 0 }, animatedContainer: { marginLeft: NOTIFICATION_CONTAINER_MARGIN, marginRight: NOTIFICATION_CONTAINER_MARGIN } };
 let closure_16 = createStyles.createStyles(obj2);
 let closure_18 = { code: "(function InAppNotificationContainerTsx1(){let[scheduleOnRN,setInitialized]=this.__closure;return scheduleOnRN(setInitialized,true);})" };
 let closure_19 = { code: "(function InAppNotificationContainerTsx2(){let[startY,notificationGestureY,velocityY,scheduleOnRN,setPanning]=this.__closure;startY.set(notificationGestureY.get());velocityY.set(0);scheduleOnRN(setPanning,true);})" };
 let closure_20 = { code: "(function InAppNotificationContainerTsx3(event){let[startY,notificationGestureY,velocityY]=this.__closure;const rawY=startY.get()+event.translationY;const newY=Math.min(rawY,startY.get());notificationGestureY.set(newY);velocityY.set(event.velocityY);})" };
 let closure_21 = { code: "(function InAppNotificationContainerTsx4(finished){let[scheduleOnRN,handleDismissNotification]=this.__closure;if(finished){scheduleOnRN(handleDismissNotification,'swipe');}})" };
-let closure_22 = { code: "(function InAppNotificationContainerTsx5(event){let[velocityY,MIN_SWIPE_VELOCITY,MIN_SWIPE_DISTANCE,notificationGestureY,withTiming,PAN_INPUT_RANGE,DEFAULT_ANIMATION_TIMING,_worklet_14549346579562_init_data,scheduleOnRN,handleDismissNotification,setPanning,withSpring]=this.__closure;const shouldDismiss=Math.abs(velocityY.get())>=MIN_SWIPE_VELOCITY||Math.abs(event.translationY)>=MIN_SWIPE_DISTANCE;if(shouldDismiss&&event.translationY<=0){notificationGestureY.set(withTiming(event.translationY>0?PAN_INPUT_RANGE[2]:PAN_INPUT_RANGE[0],DEFAULT_ANIMATION_TIMING,'animate-always',function InAppNotificationContainerTsx4Factory([_worklet_14549346579562_init_data,scheduleOnRN,handleDismissNotification]){const InAppNotificationContainerTsx4=function(finished){if(finished){scheduleOnRN(handleDismissNotification,'swipe');}};InAppNotificationContainerTsx4.__closure=[scheduleOnRN,handleDismissNotification];InAppNotificationContainerTsx4.__workletHash=14549346579562;InAppNotificationContainerTsx4.__initData=_worklet_14549346579562_init_data;return InAppNotificationContainerTsx4;}([_worklet_14549346579562_init_data,scheduleOnRN,handleDismissNotification])));}else{scheduleOnRN(setPanning,false);notificationGestureY.set(withSpring(0,{damping:10,mass:1,stiffness:100,velocity:velocityY.get()},'animate-always'));}})" };
+let closure_22 = { code: "(function InAppNotificationContainerTsx5(event){let[velocityY,MIN_SWIPE_VELOCITY,MIN_SWIPE_DISTANCE,notificationGestureY,withTiming,workletPanInputRangeIndex2,workletPanInputRangeIndex0,DEFAULT_ANIMATION_TIMING,_worklet_14549346579562_init_data,scheduleOnRN,handleDismissNotification,setPanning,withSpring]=this.__closure;const shouldDismiss=Math.abs(velocityY.get())>=MIN_SWIPE_VELOCITY||Math.abs(event.translationY)>=MIN_SWIPE_DISTANCE;if(shouldDismiss&&event.translationY<=0){notificationGestureY.set(withTiming(event.translationY>0?workletPanInputRangeIndex2:workletPanInputRangeIndex0,DEFAULT_ANIMATION_TIMING,'animate-always',function InAppNotificationContainerTsx4Factory([_worklet_14549346579562_init_data,scheduleOnRN,handleDismissNotification]){const InAppNotificationContainerTsx4=function(finished){if(finished){scheduleOnRN(handleDismissNotification,'swipe');}};InAppNotificationContainerTsx4.__closure=[scheduleOnRN,handleDismissNotification];InAppNotificationContainerTsx4.__workletHash=14549346579562;InAppNotificationContainerTsx4.__initData=_worklet_14549346579562_init_data;return InAppNotificationContainerTsx4;}([_worklet_14549346579562_init_data,scheduleOnRN,handleDismissNotification])));}else{scheduleOnRN(setPanning,false);notificationGestureY.set(withSpring(0,{damping:10,mass:1,stiffness:100,velocity:velocityY.get()},'animate-always'));}})" };
 let closure_23 = { code: "(function InAppNotificationContainerTsx6(){let[scheduleOnRN,setPanning]=this.__closure;scheduleOnRN(setPanning,false);})" };
 let closure_24 = { code: "(function InAppNotificationContainerTsx7(){let[notificationGestureY,scale,initialized,interpolate,PAN_INPUT_RANGE,extrapolateConfig,usesFullScaleEntrance]=this.__closure;const gestureY=notificationGestureY.get();const scaleValue=scale.get();const scaleTransform=initialized?interpolate(gestureY,PAN_INPUT_RANGE,[0.3,1,0.3],extrapolateConfig):usesFullScaleEntrance?1:scaleValue;const opacityTransform=initialized?interpolate(gestureY,PAN_INPUT_RANGE,[0,1,0],extrapolateConfig):scaleValue;return{transform:[{translateY:gestureY},{scale:scaleTransform}],opacity:opacityTransform};})" };
 let result = size.fileFinishedImporting("modules/in_app_notifications/native/InAppNotificationContainer.tsx");
 
 export default function InAppNotificationContainer(notification) {
   let str;
-  let tmp21;
-  let tmp22;
-  let tmp23;
   let tmp24;
   let tmp25;
   let tmp26;
@@ -102,8 +99,9 @@ export default function InAppNotificationContainer(notification) {
   let tmp28;
   let tmp29;
   let tmp30;
+  let tmp31;
+  let tmp32;
   let tmp33;
-  let tmp34;
   let tmp35;
   let tmp36;
   let tmp37;
@@ -115,17 +113,20 @@ export default function InAppNotificationContainer(notification) {
   let tmp43;
   let tmp44;
   let tmp45;
+  let tmp46;
   let tmp47;
   let tmp48;
-  let tmp49;
+  let tmp50;
+  let tmp51;
   let tmp52;
-  let tmp53;
-  let tmp54;
   let tmp55;
   let tmp56;
   let tmp57;
   let tmp58;
   let tmp59;
+  let tmp60;
+  let tmp61;
+  let tmp62;
   notification = notification.notification;
   let guildId;
   let channelId;
@@ -185,7 +186,6 @@ export default function InAppNotificationContainer(notification) {
       onDismiss();
     }
   }, items2);
-  const tmp17 = guildId;
   guildId(tmp3[23])(() => {
     let tmp4;
     let tmp5;
@@ -194,7 +194,7 @@ export default function InAppNotificationContainer(notification) {
     set = sharedValue3.set;
     const withTiming = timing_timing.withTiming;
     timing_timing;
-    items[1] = _mod1712.scheduleOnRN;
+    items[1] = _mod1715.scheduleOnRN;
     items[2] = closure_9;
     let c0;
     let c1;
@@ -224,6 +224,8 @@ export default function InAppNotificationContainer(notification) {
       obj.track(map1.IN_APP_NOTIFICATION_SHOWN, obj2);
     }
   }, items3);
+  const first2 = handleDismissNotification[0];
+  const tmp22 = handleDismissNotification[2];
   const Gesture = tmp2(tmp3[27]).Gesture;
   const items4 = [closure_19, sharedValue2, sharedValue, sharedValue1, , ];
   const onBegin = Gesture.Pan().onBegin;
@@ -235,7 +237,9 @@ export default function InAppNotificationContainer(notification) {
   let c2;
   let c3;
   let c4;
-  [tmp21, tmp22, tmp23, tmp24, tmp25, tmp26] = items4;
+  [tmp24, tmp25, tmp26, tmp27, tmp28, tmp29] = items4;
+  const tmp17 = guildId;
+  const tmp20 = handleDismissNotification;
   class InAppNotificationContainerTsx2 {
     constructor() {
       const result = _undefined.set(_undefined2.get());
@@ -243,15 +247,15 @@ export default function InAppNotificationContainer(notification) {
       _undefined4(c4, true);
     }
   }
-  const items5 = [tmp22, tmp23, tmp24, tmp25, tmp26];
+  const items5 = [tmp25, tmp26, tmp27, tmp28, tmp29];
   InAppNotificationContainerTsx2.__closure = items5;
   InAppNotificationContainerTsx2.__workletHash = 9958676486255;
-  InAppNotificationContainerTsx2.__initData = tmp21;
+  InAppNotificationContainerTsx2.__initData = tmp24;
   const items6 = [closure_20, sharedValue2, sharedValue, sharedValue1];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
-  [tmp27, tmp28, tmp29, tmp30] = items6;
+  [tmp30, tmp31, tmp32, tmp33] = items6;
   const onBeginResult = onBegin(InAppNotificationContainerTsx2);
   class InAppNotificationContainerTsx3 {
     constructor(translationY) {
@@ -260,21 +264,22 @@ export default function InAppNotificationContainer(notification) {
       const result1 = _undefined3.set(translationY.velocityY);
     }
   }
-  const items7 = [tmp28, tmp29, tmp30];
+  const items7 = [tmp31, tmp32, tmp33];
   InAppNotificationContainerTsx3.__closure = items7;
   InAppNotificationContainerTsx3.__workletHash = 8301292753596;
-  InAppNotificationContainerTsx3.__initData = tmp27;
-  const items8 = [closure_22, sharedValue1, first1, closure_9, sharedValue, , , , , , , , ];
+  InAppNotificationContainerTsx3.__initData = tmp30;
+  const items8 = [closure_22, sharedValue1, first1, closure_9, sharedValue, , , , , , , , , ];
   const onEnd = onBeginResult.onUpdate(InAppNotificationContainerTsx3).onEnd;
   onBeginResult.onUpdate(InAppNotificationContainerTsx3);
   items8[5] = tmp2(tmp3[24]).withTiming;
-  items8[6] = handleDismissNotification;
-  items8[7] = sharedValue3;
-  items8[8] = closure_21;
-  items8[9] = tmp2(tmp3[25]).scheduleOnRN;
-  items8[10] = handleDismissNotification;
-  items8[11] = tmp12[1];
-  items8[12] = tmp2(tmp3[28]).withSpring;
+  items8[6] = tmp22;
+  items8[7] = first2;
+  items8[8] = sharedValue3;
+  items8[9] = closure_21;
+  items8[10] = tmp2(tmp3[25]).scheduleOnRN;
+  items8[11] = handleDismissNotification;
+  items8[12] = tmp12[1];
+  items8[13] = tmp2(tmp3[28]).withSpring;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -287,26 +292,19 @@ export default function InAppNotificationContainer(notification) {
   let c9;
   let c10;
   let c11;
-  [tmp33, tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45] = items8;
-  const tmp32 = handleDismissNotification;
+  let c12;
+  [tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48] = items8;
   class InAppNotificationContainerTsx5 {
     constructor(translationY) {
-      let tmp15;
-      let tmp16;
-      let tmp17;
+      let tmp10;
+      let tmp11;
+      let tmp12;
       obj = _undefined;
       if (Math.abs(_undefined.get()) >= c1) {
         if (translationY.translationY <= 0) {
-          let first;
-          set2 = _undefined2.set;
-          const tmp6 = c4;
-          if (translationY.translationY > 0) {
-            first = _undefined3[2];
-          } else {
-            first = _undefined3[0];
-          }
-          const items = [c7, _undefined4, c9];
-          [tmp15, tmp16, tmp17] = items;
+          const items = [c8, c9, c10];
+          const tmp4 = translationY.translationY > 0 ? c5 : c6;
+          [tmp10, tmp11, tmp12] = items;
           class InAppNotificationContainerTsx4 {
             constructor(arg0) {
               tmp = translationY;
@@ -319,26 +317,24 @@ export default function InAppNotificationContainer(notification) {
               return;
             }
           }
-          const items1 = [tmp16, tmp17];
+          const items1 = [tmp11, tmp12];
           InAppNotificationContainerTsx4.__closure = items1;
           InAppNotificationContainerTsx4.__workletHash = 14549346579562;
-          InAppNotificationContainerTsx4.__initData = tmp15;
-          set2(tmp6(first, c6, "animate-always", InAppNotificationContainerTsx4));
+          InAppNotificationContainerTsx4.__initData = tmp10;
+          const result = _undefined2.set(_undefined3(tmp4, tmp5, "animate-always", InAppNotificationContainerTsx4));
         }
       } else {
         const _Math = Math;
         let tmp = c2;
       }
-      _undefined4(c10, false);
-      set = _undefined2.set;
-      tmp3[3] = obj.get();
-      const result = set(_undefined5(0, tmp3, "animate-always"));
+      const obj2 = { damping: 10, mass: 1, stiffness: 100, velocity: obj.get() };
+      const result1 = _undefined2.set(_undefined4(0, obj2, "animate-always"));
     }
   }
-  const items9 = [tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45];
+  const items9 = [tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47, tmp48];
   InAppNotificationContainerTsx5.__closure = items9;
-  InAppNotificationContainerTsx5.__workletHash = 3427472707207;
-  InAppNotificationContainerTsx5.__initData = tmp33;
+  InAppNotificationContainerTsx5.__workletHash = 2367609266943;
+  InAppNotificationContainerTsx5.__initData = tmp35;
   const items10 = [closure_23, , ];
   const onFinalize = onEnd(InAppNotificationContainerTsx5).onFinalize;
   onEnd(InAppNotificationContainerTsx5);
@@ -346,22 +342,22 @@ export default function InAppNotificationContainer(notification) {
   items10[2] = tmp12[1];
   c0 = undefined;
   c1 = undefined;
-  [tmp47, tmp48, tmp49] = items10;
+  [tmp50, tmp51, tmp52] = items10;
   class InAppNotificationContainerTsx6 {
     constructor() {
       _undefined(c1, false);
     }
   }
-  const items11 = [tmp48, tmp49];
+  const items11 = [tmp51, tmp52];
   InAppNotificationContainerTsx6.__closure = items11;
   InAppNotificationContainerTsx6.__workletHash = 1825489770853;
-  InAppNotificationContainerTsx6.__initData = tmp47;
+  InAppNotificationContainerTsx6.__initData = tmp50;
   const items12 = [closure_24, sharedValue, sharedValue3, initialized, , , , ];
   const onFinalizeResult = onFinalize(InAppNotificationContainerTsx6);
   const useAnimatedStyle = tmp2(tmp3[7]).useAnimatedStyle;
   tmp2(tmp3[7]);
   items12[4] = tmp2(tmp3[7]).interpolate;
-  items12[5] = tmp32;
+  items12[5] = tmp20;
   items12[6] = initialized;
   items12[7] = isIOSResult;
   c0 = undefined;
@@ -371,7 +367,7 @@ export default function InAppNotificationContainer(notification) {
   c4 = undefined;
   c5 = undefined;
   c6 = undefined;
-  [tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59] = items12;
+  [tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62] = items12;
   class InAppNotificationContainerTsx7 {
     constructor() {
       let num;
@@ -394,10 +390,10 @@ export default function InAppNotificationContainer(notification) {
       return obj;
     }
   }
-  const items13 = [tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59];
+  const items13 = [tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62];
   InAppNotificationContainerTsx7.__closure = items13;
   InAppNotificationContainerTsx7.__workletHash = 9732012167849;
-  InAppNotificationContainerTsx7.__initData = tmp52;
+  InAppNotificationContainerTsx7.__initData = tmp55;
   const items14 = [handleDismissNotification, initialized, sharedValue, sharedValue1, first1];
   const animatedStyle = useAnimatedStyle(InAppNotificationContainerTsx7);
   const memo1 = obj3.useMemo(() => ({ notificationGestureY: sharedValue, velocityY: sharedValue1, initialized, handleDismissNotification, panning: first1 }), items14);

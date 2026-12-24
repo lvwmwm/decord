@@ -1,29 +1,29 @@
-// Module ID: 14412
-// Function ID: 14413
+// Module ID: 14795
+// Function ID: 14796
 // Name: FocusedControlsBottomControls
-// Dependencies: [32, 19, 17, 9925, 9926, 1071, 21, 1381, 5244, 575, 5846, 1188, 1634, 1659, 14413, 1091, 1113, 7658, 5788, 7024, 1712, 11210, 1500, 9957, 1108, 5304, 5748, 5251, 11677, 2]
+// Dependencies: [32, 19, 17, 10116, 10117, 1071, 21, 1383, 5396, 575, 6008, 1189, 1637, 1662, 14796, 1091, 1114, 7821, 5949, 11641, 7187, 1715, 1503, 10148, 1109, 5429, 5909, 5403, 12097, 2]
 // Exports: default
 
-// Module 14412 (FocusedControlsBottomControls)
+// Module 14795 (FocusedControlsBottomControls)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import intl2 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import CallPTTButton from "CallPTTButton" /* 11677 */;
-import useCanShowTooltip from "useCanShowTooltip" /* 14413 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
+import intl2 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import CallPTTButton from "CallPTTButton" /* 12097 */;
+import useCanShowTooltip from "useCanShowTooltip" /* 14796 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelCallStore from "ChannelCallStore" /* 9925 */;
-import ChannelCallConstants from "ChannelCallConstants" /* 9926 */;
+import ChannelCallStore from "ChannelCallStore" /* 10116 */;
+import ChannelCallConstants from "ChannelCallConstants" /* 10117 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import TextStyles from "TextStyles" /* 5846 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import TextStyles from "TextStyles" /* 6008 */;
 import size_mod from "module_2" /* 2 */;
 
 const CallPTTButtonDefault = CallPTTButton;
@@ -45,8 +45,8 @@ let obj3;
 let rect;
 let tmp2;
 let unpackModuleId;
-const _modDef1659 = tmp2(1659);
-const ActionSheetHeaderBar = tmp2(7658);
+const _modDef1662 = tmp2(1662);
+const ActionSheetHeaderBar = tmp2(7821);
 function FocusedControlsExpanded(availableHeight) {
   let closure_3;
   let expandedControls;
@@ -70,7 +70,7 @@ function FocusedControlsExpanded(availableHeight) {
       closure_3(nativeEvent.nativeEvent.layout.height > availableHeight - bottom);
     }
   }, items);
-  let obj = _mod1659;
+  let obj = _mod1662;
   const items1 = [closure_20, positionY, 20];
   let c0;
   let c1;
@@ -92,7 +92,7 @@ function FocusedControlsExpanded(availableHeight) {
   FocusedControlsBottomControlsTsx1.__workletHash = 1609383098366;
   FocusedControlsBottomControlsTsx1.__initData = tmp7;
   const obj2 = { style: { height: availableHeight }, children: map1(metroImportDefault, obj3) };
-  obj3 = { scrollEnabled: first, children: map1(_modDef1659.View, obj4) };
+  obj3 = { scrollEnabled: first, children: map1(_modDef1662.View, obj4) };
   const animatedStyle = obj.useAnimatedStyle(FocusedControlsBottomControlsTsx1);
   obj4 = { style: items3, onLayout: callback, children: expandedControls };
   items3 = [tmp.expandedControlsContainer, animatedStyle];
@@ -108,7 +108,7 @@ function FocusedControlsBottomDrawerTooltip(positionY) {
   const tmp = closure_17();
   let obj = useCanShowTooltip;
   const canShowTooltip = obj.useCanShowTooltip(ConstantsIOS.TooltipNames.SCREENSHARE_SWIPE_UP_CONTROLS, true);
-  _mod1659;
+  _mod1662;
   const items = [closure_22, positionY, 20];
   let c0;
   let c1;
@@ -126,11 +126,11 @@ function FocusedControlsBottomDrawerTooltip(positionY) {
   let tmp10 = null;
   if (canShowTooltip) {
     const obj2 = { style: tmp9, children: map1(Tooltip, obj5) };
-    const View = _modDef1659.View;
+    const View = _modDef1662.View;
     obj5 = { style: tmp.tooltipStyle, arrowPosition: native.TooltipArrowPositions.CENTER, arrowDirection: native.TooltipArrowDirections.DOWN, arrowWidth: 8, arrowHeight: 4, containerStyle: null, labelStyle: null, label: intl.string(intl2.t.zYzy2i) };
-    Tooltip = tmp2(1188).Tooltip;
+    Tooltip = tmp2(1189).Tooltip;
     ({ containerStyle: obj3.containerStyle, labelStyle: obj3.labelStyle } = tmp);
-    intl = tmp2(1113).intl;
+    intl = tmp2(1114).intl;
     tmp10 = map1(View, obj2);
   }
   return tmp10;
@@ -153,7 +153,7 @@ function FocusedControlsAboveActionBarView(arg0) {
   ({ positionY, aboveActionBar } = arg0);
   ({ offsetY, onPressHeader, isExpanded } = arg0);
   const tmp = closure_17();
-  let obj = _mod1659;
+  let obj = _mod1662;
   const items = [closure_24, offsetY, 20, positionY];
   let c0;
   let c1;
@@ -180,7 +180,7 @@ function FocusedControlsAboveActionBarView(arg0) {
   if (tmp9Result) {
     obj4 = { style: items3, children: aboveActionBar };
     items3 = [tmp.aboveActionBarChildrenContainer, animatedStyle];
-    tmp9Result = tmp9(_modDef1659.View, obj4);
+    tmp9Result = tmp9(_modDef1662.View, obj4);
   }
   items2[2] = tmp9Result;
   return map1(tmp10, obj2);
@@ -366,11 +366,13 @@ class FocusedControlsBottomDrawer {
           }
           closure_3(!tmp2);
         }, items2);
-        const Gesture = tmp19(tmp3[19]).Gesture;
+        const acknowledgeTooltip = tmp2(tmp3[19]).acknowledgeTooltip;
+        const SCREENSHARE_SWIPE_UP_CONTROLS = tmp19(tmp3[15]).TooltipNames.SCREENSHARE_SWIPE_UP_CONTROLS;
+        const Gesture = tmp19(tmp3[20]).Gesture;
         const items3 = [closure_27, , , , , , , ];
         const onStart = Gesture.Pan().onStart;
         Gesture.Pan();
-        items3[1] = reveal(tmp3[20]).scheduleOnRN;
+        items3[1] = reveal(tmp3[21]).scheduleOnRN;
         items3[2] = sendCallback;
         items3[3] = sharedValue2;
         items3[4] = sharedValue;
@@ -429,7 +431,7 @@ class FocusedControlsBottomDrawer {
         const items7 = [closure_29, sharedValue2, sharedValue, derivedValue, sharedValue3, 500, 0, , , , , , , , , , ];
         const onEnd = onStartResult.onUpdate(FocusedControlsBottomControlsTsx6).onEnd;
         onStartResult.onUpdate(FocusedControlsBottomControlsTsx6);
-        items7[7] = reveal(tmp3[20]).scheduleOnRN;
+        items7[7] = reveal(tmp3[21]).scheduleOnRN;
         items7[8] = function handleOpen() {
           const tmp = first;
           if (!tmp) {
@@ -442,8 +444,8 @@ class FocusedControlsBottomDrawer {
         items7[9] = sharedValue1;
         items7[10] = reveal(tmp3[18]).withTiming;
         items7[11] = obj4;
-        items7[12] = tmp2(tmp3[21]);
-        items7[13] = reveal(tmp3[15]).TooltipNames;
+        items7[12] = acknowledgeTooltip;
+        items7[13] = SCREENSHARE_SWIPE_UP_CONTROLS;
         items7[14] = obj5;
         items7[15] = stopCallback;
         items7[16] = function handleClose() {
@@ -472,7 +474,6 @@ class FocusedControlsBottomDrawer {
         let c14;
         let c15;
         [tmp64, tmp65, tmp66, tmp67, tmp68, tmp69, tmp70, tmp71, tmp72, tmp73, tmp74, tmp75, tmp76, tmp77, tmp78, tmp79, tmp80] = items7;
-        const tmp60 = obj4;
         class FocusedControlsBottomControlsTsx7 {
           constructor() {
             const value = _undefined.get();
@@ -495,7 +496,7 @@ class FocusedControlsBottomDrawer {
                   const result2 = _undefined6.set(-obj3.get());
                   const result3 = obj2.set(_undefined7(_undefined6.get(), c10));
                   const result4 = obj.set(true);
-                  _undefined5(_undefined8.acknowledgeTooltip, _undefined9.SCREENSHARE_SWIPE_UP_CONTROLS);
+                  _undefined5(c11, c12);
                 } else {
                   const result5 = _undefined6.set(0);
                   const result6 = obj2.set(_undefined7(tmp7, c13));
@@ -514,12 +515,12 @@ class FocusedControlsBottomDrawer {
             const result11 = _undefined6.set(-obj3.get());
             const result12 = obj2.set(_undefined7(_undefined6.get(), c10));
             const result13 = obj.set(true);
-            _undefined5(_undefined8.acknowledgeTooltip, _undefined9.SCREENSHARE_SWIPE_UP_CONTROLS);
+            _undefined5(c11, c12);
           }
         }
         const items8 = [tmp65, tmp66, tmp67, tmp68, tmp69, tmp70, tmp71, tmp72, tmp73, tmp74, tmp75, tmp76, tmp77, tmp78, tmp79, tmp80];
         FocusedControlsBottomControlsTsx7.__closure = items8;
-        FocusedControlsBottomControlsTsx7.__workletHash = 17091420502877;
+        FocusedControlsBottomControlsTsx7.__workletHash = 13478508851055;
         FocusedControlsBottomControlsTsx7.__initData = tmp64;
         const items9 = [sharedValue, onEnd(FocusedControlsBottomControlsTsx7), callback, first];
         const tmp23Result = tmp23(items9, 4);
@@ -531,7 +532,7 @@ class FocusedControlsBottomDrawer {
         const useAnimatedStyle = reveal(tmp3[13]).useAnimatedStyle;
         reveal(tmp3[13]);
         items10[7] = reveal(tmp3[18]).withTiming;
-        items10[8] = tmp60;
+        items10[8] = obj4;
         c0 = undefined;
         c1 = undefined;
         c2 = undefined;
@@ -634,7 +635,7 @@ class FocusedControlsBottomDrawer {
         obj4 = { style: animatedStyle, pointerEvents: "box-none", children: closure_13(GestureDetector, obj5) };
         const View = tmp2(tmp3[13]).View;
         obj5 = { gesture: tmp83, children: tmp111(View2, obj6) };
-        GestureDetector = tmp19(tmp3[19]).GestureDetector;
+        GestureDetector = tmp19(tmp3[20]).GestureDetector;
         obj6 = { style: items18, children: items20 };
         items18 = [tmp.bottomDrawerContainer, animatedStyle1];
         View2 = tmp2(tmp3[13]).View;
@@ -692,7 +693,7 @@ let closure_24 = { code: "(function FocusedControlsBottomControlsTsx3(){let[offs
 let closure_26 = { code: "(function FocusedControlsBottomControlsTsx4(){let[isLandscapeMode,controlMaxHeight,landscapeOffsetY,portraitOffsetY]=this.__closure;return isLandscapeMode?controlMaxHeight-landscapeOffsetY:controlMaxHeight-portraitOffsetY;})" };
 let closure_27 = { code: "(function FocusedControlsBottomControlsTsx5(){let[scheduleOnRN,clearFocusTimer,drawerOpen,positionY,CLOSE_DRAWER_POSITION,velocity,startY]=this.__closure;scheduleOnRN(clearFocusTimer);drawerOpen.set(positionY.get()!==CLOSE_DRAWER_POSITION);velocity.set(0);if(positionY.get()==null||!drawerOpen.get()){startY.set(0);}})" };
 let closure_28 = { code: "(function FocusedControlsBottomControlsTsx6(event){let[velocity,positionY,maxHeight,startY]=this.__closure;var _startY$get;velocity.set(event.velocityY);if(positionY.get()*-1>maxHeight.get()+16){return;}positionY.set(((_startY$get=startY.get())!==null&&_startY$get!==void 0?_startY$get:0)+event.translationY);})" };
-let closure_29 = { code: "(function FocusedControlsBottomControlsTsx7(){let[drawerOpen,positionY,maxHeight,velocity,MIN_GESTURE_TRIGGER_VELOCITY,CLOSE_DRAWER_POSITION,scheduleOnRN,handleOpen,startY,withTiming,TIMING_CONFIG,TooltipActionCreators,TooltipNames,TIMING_CONFIG_EXIT,resetFocusTimer,handleClose]=this.__closure;var _velocity$get,_velocity$get2;const isDrawerAlreadyOpen=drawerOpen.get();const isPassedTriggerThreshold=positionY.get()*-1>=maxHeight.get()/2;const isHighOpenVelocity=((_velocity$get=velocity.get())!==null&&_velocity$get!==void 0?_velocity$get:0)*-1>=MIN_GESTURE_TRIGGER_VELOCITY;const isHighCloseVelocity=((_velocity$get2=velocity.get())!==null&&_velocity$get2!==void 0?_velocity$get2:0)>=MIN_GESTURE_TRIGGER_VELOCITY;const isLowerThanMinHeight=positionY.get()>CLOSE_DRAWER_POSITION;function openDrawer(){scheduleOnRN(handleOpen);startY.set(-maxHeight.get());positionY.set(withTiming(startY.get(),TIMING_CONFIG));drawerOpen.set(true);scheduleOnRN(TooltipActionCreators.acknowledgeTooltip,TooltipNames.SCREENSHARE_SWIPE_UP_CONTROLS);}function closeDrawer(){startY.set(0);positionY.set(withTiming(CLOSE_DRAWER_POSITION,TIMING_CONFIG_EXIT));drawerOpen.set(false);scheduleOnRN(resetFocusTimer);scheduleOnRN(handleClose);}if(isHighOpenVelocity&&!isDrawerAlreadyOpen||isPassedTriggerThreshold&&!isDrawerAlreadyOpen){openDrawer();}else if(isLowerThanMinHeight||isHighCloseVelocity&&isDrawerAlreadyOpen){closeDrawer();}else if(isPassedTriggerThreshold){openDrawer();}else{closeDrawer();}})" };
+let closure_29 = { code: "(function FocusedControlsBottomControlsTsx7(){let[drawerOpen,positionY,maxHeight,velocity,MIN_GESTURE_TRIGGER_VELOCITY,CLOSE_DRAWER_POSITION,scheduleOnRN,handleOpen,startY,withTiming,TIMING_CONFIG,workletTooltipActionCreatorsAcknowledgeTooltip,workletTooltipNamesScreenshareSwipeUpControls,TIMING_CONFIG_EXIT,resetFocusTimer,handleClose]=this.__closure;var _velocity$get,_velocity$get2;const isDrawerAlreadyOpen=drawerOpen.get();const isPassedTriggerThreshold=positionY.get()*-1>=maxHeight.get()/2;const isHighOpenVelocity=((_velocity$get=velocity.get())!==null&&_velocity$get!==void 0?_velocity$get:0)*-1>=MIN_GESTURE_TRIGGER_VELOCITY;const isHighCloseVelocity=((_velocity$get2=velocity.get())!==null&&_velocity$get2!==void 0?_velocity$get2:0)>=MIN_GESTURE_TRIGGER_VELOCITY;const isLowerThanMinHeight=positionY.get()>CLOSE_DRAWER_POSITION;function openDrawer(){scheduleOnRN(handleOpen);startY.set(-maxHeight.get());positionY.set(withTiming(startY.get(),TIMING_CONFIG));drawerOpen.set(true);scheduleOnRN(workletTooltipActionCreatorsAcknowledgeTooltip,workletTooltipNamesScreenshareSwipeUpControls);}function closeDrawer(){startY.set(0);positionY.set(withTiming(CLOSE_DRAWER_POSITION,TIMING_CONFIG_EXIT));drawerOpen.set(false);scheduleOnRN(resetFocusTimer);scheduleOnRN(handleClose);}if(isHighOpenVelocity&&!isDrawerAlreadyOpen||isPassedTriggerThreshold&&!isDrawerAlreadyOpen){openDrawer();}else if(isLowerThanMinHeight||isHighCloseVelocity&&isDrawerAlreadyOpen){closeDrawer();}else if(isPassedTriggerThreshold){openDrawer();}else{closeDrawer();}})" };
 let closure_30 = { code: "(function FocusedControlsBottomControlsTsx8(){let[reveal,controlHeightWithOffset,sheetHeight,isLandscapeMode,safeAreaRight,sheetWidth,withTiming,TIMING_CONFIG]=this.__closure;const revealOffset=reveal?0:controlHeightWithOffset;return{position:'absolute',height:sheetHeight,overflow:'hidden',bottom:isLandscapeMode?16:0,right:isLandscapeMode?16+safeAreaRight:0,borderRadius:isLandscapeMode?8:0,width:sheetWidth,transform:[{translateY:withTiming(revealOffset,TIMING_CONFIG)}]};})" };
 let closure_31 = { code: "(function FocusedControlsBottomControlsTsx9(){let[sheetHeight,offsetY,positionY]=this.__closure;return{height:sheetHeight,transform:[{translateY:offsetY+positionY.get()}]};})" };
 let size = size_mod;

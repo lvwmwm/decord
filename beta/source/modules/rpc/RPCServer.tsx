@@ -1,16 +1,16 @@
-// Module ID: 7788
-// Function ID: 7789
+// Module ID: 7956
+// Function ID: 7957
 // Name: RPCServer
-// Dependencies: [5, 5920, 1071, 12, 7789, 7791, 7793, 1258, 38, 7794, 7796, 5087, 1088, 2]
+// Dependencies: [5, 6081, 1071, 12, 7957, 7959, 7961, 1259, 38, 7962, 7964, 5244, 1088, 2]
 
-// Module 7788 (RPCServer)
+// Module 7956 (RPCServer)
 import _modDef12 from "module_12" /* 12 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import Constants2 from "Constants" /* 5920 */;
-import transformUserDefault from "transformUser" /* 7789 */;
-import RPCErrorDefault from "RPCError" /* 7791 */;
-import validateScopeDefault from "validateScope" /* 7793 */;
-import RpcCommandInterception from "RpcCommandInterception" /* 7796 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import Constants2 from "Constants" /* 6081 */;
+import transformUserDefault from "transformUser" /* 7957 */;
+import RPCErrorDefault from "RPCError" /* 7959 */;
+import validateScopeDefault from "validateScope" /* 7961 */;
+import RpcCommandInterception from "RpcCommandInterception" /* 7964 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -87,7 +87,7 @@ class RPCServer {
     this.onDisconnect(abortController, arg1);
   }
   handleRequest(socket, arg1) {
-    const f128991 = function() {
+    const f130879 = function() {
       return closure_0(...arguments);
     };
     let closure_2 = arg1;
@@ -148,7 +148,7 @@ class RPCServer {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -221,8 +221,8 @@ class RPCServer {
         }
       })();
     });
-    const then2 = then(f128991).then;
-    then(f128991);
+    const then2 = then(f130879).then;
+    then(f130879);
     let closure_0 = self((command) => {
       let closure_1;
       let c3 = 0;

@@ -1,24 +1,24 @@
-// Module ID: 10052
-// Function ID: 10053
+// Module ID: 10245
+// Function ID: 10246
 // Name: ContextMenu
-// Dependencies: [19, 21, 1381, 1659, 5800, 10053, 5762, 1500, 10054, 5783, 5755, 10055, 5251, 1113, 10056, 1712, 7024, 5673, 5745, 2]
+// Dependencies: [19, 21, 1383, 1662, 5961, 10246, 5923, 1503, 10247, 5944, 5916, 10248, 5403, 1114, 10249, 1715, 7187, 5834, 5906, 2]
 // Exports: ContextMenu
 
-// Module 10052 (ContextMenu)
-import intl2 from "intl" /* 1113 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5745 */;
-import react_native from "react-native" /* 5755 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 10053 */;
-import ContextMenuState from "ContextMenuState" /* 10054 */;
-import UID from "UID" /* 10055 */;
+// Module 10245 (ContextMenu)
+import intl2 from "intl" /* 1114 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import HapticUtils from "HapticUtils" /* 5834 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5906 */;
+import react_native from "react-native" /* 5916 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 10246 */;
+import ContextMenuState from "ContextMenuState" /* 10247 */;
+import UID from "UID" /* 10248 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size_mod from "module_2" /* 2 */;
 
-let _Math, _Math2, _Math3, bound1, diff1, iter, label, nextResult, num4, num5, num6, str3, str4, sum3, sum4, tmp11, tmp12, tmp12Result, tmp13, tmp14, tmp20, tmp41Result, tmp41Result1, tmp49, tmp50, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp63, tmp64, tmp65, tmp66, tmp67, tmp68, tmp69, tmp70, tmp71, tmp72;
+let _Math, _Math2, _Math3, bound1, diff1, iter, label, nextResult, num4, num5, num6, str3, str4, sum3, sum4, tmp11, tmp12, tmp12Result, tmp13, tmp19, tmp20, tmp41Result, tmp41Result1, tmp50, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp63, tmp64, tmp65, tmp66, tmp67, tmp68, tmp69, tmp70, tmp71, tmp72;
 
 let closure_4;
 let hasOwnProperty;
@@ -27,11 +27,11 @@ let closure_6 = PlatformUtils.isIOS();
 let closure_7 = { code: "(function autoPositionHorizontal_ContextMenuNativeTsx1(){let[CONTEXT_MENU_EDGE_OFFSET,screenWidth,CONTEXT_MENU_MIN_WIDTH,pageX,minimumRightPosition]=this.__closure;const maxOffset=Math.max(CONTEXT_MENU_EDGE_OFFSET,screenWidth-CONTEXT_MENU_EDGE_OFFSET-CONTEXT_MENU_MIN_WIDTH);const fitsLeft=pageX<=maxOffset;const fitsRight=minimumRightPosition<=maxOffset;const distanceFromLeftEdge=pageX-CONTEXT_MENU_EDGE_OFFSET;const distanceFromRightEdge=screenWidth-CONTEXT_MENU_EDGE_OFFSET-(pageX+CONTEXT_MENU_MIN_WIDTH);let positionX='left';let x=pageX;if(fitsLeft!==fitsRight?fitsRight:distanceFromLeftEdge>distanceFromRightEdge){positionX='right';x=minimumRightPosition;}return{x:Math.min(x,maxOffset),positionX:positionX};})" };
 let closure_8 = { code: "(function alignedPositionHorizontal_ContextMenuNativeTsx2(){let[menuAlign,pageX,width,CONTEXT_MENU_OFFSET,minimumRightPosition]=this.__closure;const positionX=menuAlign==='left'?'right':'left';const x=positionX==='left'?pageX+width+CONTEXT_MENU_OFFSET:minimumRightPosition+width+CONTEXT_MENU_OFFSET;return{x:x,positionX:positionX};})" };
 let closure_9 = { code: "(function autoPositionVertical_ContextMenuNativeTsx3(offset){let[pageY,height,CONTEXT_MENU_OFFSET,wouldOverflowBelow,wouldOverflowAbove,availableSpaceBelow,availableSpaceAbove,positionAboveOffset,positionBelowOffset]=this.__closure;let positionY='below';let y=pageY+height+CONTEXT_MENU_OFFSET;if(wouldOverflowBelow===wouldOverflowAbove){if(availableSpaceBelow>availableSpaceAbove){positionY='below';}else{positionY='above';}}else if(wouldOverflowBelow){positionY='above';}else{positionY='below';}y=(positionY==='above'?positionAboveOffset:positionBelowOffset)+(offset!==null&&offset!==void 0?offset:0);return{y:y,positionY:positionY};})" };
-let closure_10 = { code: "(function ContextMenuNativeTsx4(){let[_isIOS,buttonTagSV,measureInWindowForFWO,measure,buttonRef,screenWidth,CONTEXT_MENU_EDGE_OFFSET,_worklet_6415449136191_init_data,CONTEXT_MENU_MIN_WIDTH,_worklet_902167285228_init_data,menuAlign,CONTEXT_MENU_OFFSET,title,itemCount,dividerIndexes,subLabelSizes,approximateItemHeight,CONTEXT_MENU_DIVIDER_HEIGHT,subLabelLineHeight,screenHeight,_worklet_17476909660843_init_data,scheduleOnRN,showMenu]=this.__closure;let pageX;let pageY;let width;let height;if(_isIOS){const tag=buttonTagSV.get();if(tag===-1)return;const m=measureInWindowForFWO(tag);if(m==null)return;pageX=m.x;pageY=m.y;width=m.width;height=m.height;}else{const m=measure(buttonRef);if(m==null)return;pageX=m.pageX;pageY=m.pageY;width=m.width;height=m.height;}const minimumRightPosition=Math.max(screenWidth-pageX-width,CONTEXT_MENU_EDGE_OFFSET);const autoPositionHorizontal=function autoPositionHorizontal_ContextMenuNativeTsx1Factory([_worklet_6415449136191_init_data,CONTEXT_MENU_EDGE_OFFSET,screenWidth,CONTEXT_MENU_MIN_WIDTH,pageX,minimumRightPosition]){const autoPositionHorizontal=function(){const maxOffset=Math.max(CONTEXT_MENU_EDGE_OFFSET,screenWidth-CONTEXT_MENU_EDGE_OFFSET-CONTEXT_MENU_MIN_WIDTH);const fitsLeft=pageX<=maxOffset;const fitsRight=minimumRightPosition<=maxOffset;const distanceFromLeftEdge=pageX-CONTEXT_MENU_EDGE_OFFSET;const distanceFromRightEdge=screenWidth-CONTEXT_MENU_EDGE_OFFSET-(pageX+CONTEXT_MENU_MIN_WIDTH);let positionX='left';let x=pageX;if(fitsLeft!==fitsRight?fitsRight:distanceFromLeftEdge>distanceFromRightEdge){positionX='right';x=minimumRightPosition;}return{x:Math.min(x,maxOffset),positionX:positionX};};autoPositionHorizontal.__closure=[CONTEXT_MENU_EDGE_OFFSET,screenWidth,CONTEXT_MENU_MIN_WIDTH,pageX,minimumRightPosition];autoPositionHorizontal.__workletHash=6415449136191;autoPositionHorizontal.__initData=_worklet_6415449136191_init_data;return autoPositionHorizontal;}([_worklet_6415449136191_init_data,CONTEXT_MENU_EDGE_OFFSET,screenWidth,CONTEXT_MENU_MIN_WIDTH,pageX,minimumRightPosition]);const alignedPositionHorizontal=function alignedPositionHorizontal_ContextMenuNativeTsx2Factory([_worklet_902167285228_init_data,menuAlign,pageX,width,CONTEXT_MENU_OFFSET,minimumRightPosition]){const alignedPositionHorizontal=function(){const positionX=menuAlign==='left'?'right':'left';const x=positionX==='left'?pageX+width+CONTEXT_MENU_OFFSET:minimumRightPosition+width+CONTEXT_MENU_OFFSET;return{x:x,positionX:positionX};};alignedPositionHorizontal.__closure=[menuAlign,pageX,width,CONTEXT_MENU_OFFSET,minimumRightPosition];alignedPositionHorizontal.__workletHash=902167285228;alignedPositionHorizontal.__initData=_worklet_902167285228_init_data;return alignedPositionHorizontal;}([_worklet_902167285228_init_data,menuAlign,pageX,width,CONTEXT_MENU_OFFSET,minimumRightPosition]);const{x:x,positionX:positionX}=menuAlign==='left'||menuAlign==='right'?alignedPositionHorizontal():autoPositionHorizontal();const rowCount=title!=null?itemCount+1:itemCount;const dividerCount=(title!=null?1:0)+dividerIndexes.length;const menuWidth=Math.max(screenWidth-CONTEXT_MENU_EDGE_OFFSET-x,CONTEXT_MENU_MIN_WIDTH);let subLabelLineCount=0;for(const{textWidth:textWidth,inset:inset}of subLabelSizes){subLabelLineCount+=Math.max(1,Math.ceil(textWidth/(menuWidth-inset)));}const menuHeight=approximateItemHeight.get()*rowCount+CONTEXT_MENU_DIVIDER_HEIGHT*dividerCount+subLabelLineHeight*subLabelLineCount;const positionBelowOffset=pageY+height+CONTEXT_MENU_OFFSET;const positionAboveOffset=screenHeight-pageY+CONTEXT_MENU_OFFSET;const availableSpaceBelow=screenHeight-positionBelowOffset-CONTEXT_MENU_EDGE_OFFSET;const availableSpaceAbove=pageY-CONTEXT_MENU_EDGE_OFFSET;const wouldOverflowBelow=availableSpaceBelow<menuHeight;const wouldOverflowAbove=availableSpaceAbove<menuHeight;const autoPositionVertical=function autoPositionVertical_ContextMenuNativeTsx3Factory([_worklet_17476909660843_init_data,pageY,height,CONTEXT_MENU_OFFSET,wouldOverflowBelow,wouldOverflowAbove,availableSpaceBelow,availableSpaceAbove,positionAboveOffset,positionBelowOffset]){const autoPositionVertical=function(offset){let positionY='below';let y=pageY+height+CONTEXT_MENU_OFFSET;if(wouldOverflowBelow===wouldOverflowAbove){if(availableSpaceBelow>availableSpaceAbove){positionY='below';}else{positionY='above';}}else if(wouldOverflowBelow){positionY='above';}else{positionY='below';}y=(positionY==='above'?positionAboveOffset:positionBelowOffset)+(offset!==null&&offset!==void 0?offset:0);return{y:y,positionY:positionY};};autoPositionVertical.__closure=[pageY,height,CONTEXT_MENU_OFFSET,wouldOverflowBelow,wouldOverflowAbove,availableSpaceBelow,availableSpaceAbove,positionAboveOffset,positionBelowOffset];autoPositionVertical.__workletHash=17476909660843;autoPositionVertical.__initData=_worklet_17476909660843_init_data;return autoPositionVertical;}([_worklet_17476909660843_init_data,pageY,height,CONTEXT_MENU_OFFSET,wouldOverflowBelow,wouldOverflowAbove,availableSpaceBelow,availableSpaceAbove,positionAboveOffset,positionBelowOffset]);if(menuAlign==='auto'){const{y:y,positionY:positionY}=autoPositionVertical();scheduleOnRN(showMenu,x,y,positionX,positionY,menuHeight,width);}else if(menuAlign==='above'||menuAlign==='below'){const positionY=menuAlign;const y=positionY==='above'?positionAboveOffset:positionBelowOffset;scheduleOnRN(showMenu,x,y,positionX,positionY,menuHeight,width);}else{const{y:y,positionY:positionY}=autoPositionVertical(-1*(CONTEXT_MENU_OFFSET+height));scheduleOnRN(showMenu,x,y,positionX,positionY,menuHeight,width);}})" };
-let closure_11 = { code: "(function onPanGestureEnd_ContextMenuNativeTsx5(){let[state,scheduleOnRN,requestClose]=this.__closure;const{activeIndex:activeIndex}=state;const isDismiss=activeIndex.get()===-1;scheduleOnRN(requestClose,isDismiss);})" };
+let closure_10 = { code: "(function ContextMenuNativeTsx4(){let[_isIOS,buttonTagSV,measureInWindowForFWO,measure,buttonRef,screenWidth,CONTEXT_MENU_EDGE_OFFSET,_worklet_6415449136191_init_data,CONTEXT_MENU_MIN_WIDTH,_worklet_902167285228_init_data,menuAlign,CONTEXT_MENU_OFFSET,title,itemCount,workletDividerIndexesLength,subLabelSizes,approximateItemHeight,CONTEXT_MENU_DIVIDER_HEIGHT,subLabelLineHeight,screenHeight,_worklet_17476909660843_init_data,scheduleOnRN,showMenu]=this.__closure;let pageX;let pageY;let width;let height;if(_isIOS){const tag=buttonTagSV.get();if(tag===-1)return;const m=measureInWindowForFWO(tag);if(m==null)return;pageX=m.x;pageY=m.y;width=m.width;height=m.height;}else{const m=measure(buttonRef);if(m==null)return;pageX=m.pageX;pageY=m.pageY;width=m.width;height=m.height;}const minimumRightPosition=Math.max(screenWidth-pageX-width,CONTEXT_MENU_EDGE_OFFSET);const autoPositionHorizontal=function autoPositionHorizontal_ContextMenuNativeTsx1Factory([_worklet_6415449136191_init_data,CONTEXT_MENU_EDGE_OFFSET,screenWidth,CONTEXT_MENU_MIN_WIDTH,pageX,minimumRightPosition]){const autoPositionHorizontal=function(){const maxOffset=Math.max(CONTEXT_MENU_EDGE_OFFSET,screenWidth-CONTEXT_MENU_EDGE_OFFSET-CONTEXT_MENU_MIN_WIDTH);const fitsLeft=pageX<=maxOffset;const fitsRight=minimumRightPosition<=maxOffset;const distanceFromLeftEdge=pageX-CONTEXT_MENU_EDGE_OFFSET;const distanceFromRightEdge=screenWidth-CONTEXT_MENU_EDGE_OFFSET-(pageX+CONTEXT_MENU_MIN_WIDTH);let positionX='left';let x=pageX;if(fitsLeft!==fitsRight?fitsRight:distanceFromLeftEdge>distanceFromRightEdge){positionX='right';x=minimumRightPosition;}return{x:Math.min(x,maxOffset),positionX:positionX};};autoPositionHorizontal.__closure=[CONTEXT_MENU_EDGE_OFFSET,screenWidth,CONTEXT_MENU_MIN_WIDTH,pageX,minimumRightPosition];autoPositionHorizontal.__workletHash=6415449136191;autoPositionHorizontal.__initData=_worklet_6415449136191_init_data;return autoPositionHorizontal;}([_worklet_6415449136191_init_data,CONTEXT_MENU_EDGE_OFFSET,screenWidth,CONTEXT_MENU_MIN_WIDTH,pageX,minimumRightPosition]);const alignedPositionHorizontal=function alignedPositionHorizontal_ContextMenuNativeTsx2Factory([_worklet_902167285228_init_data,menuAlign,pageX,width,CONTEXT_MENU_OFFSET,minimumRightPosition]){const alignedPositionHorizontal=function(){const positionX=menuAlign==='left'?'right':'left';const x=positionX==='left'?pageX+width+CONTEXT_MENU_OFFSET:minimumRightPosition+width+CONTEXT_MENU_OFFSET;return{x:x,positionX:positionX};};alignedPositionHorizontal.__closure=[menuAlign,pageX,width,CONTEXT_MENU_OFFSET,minimumRightPosition];alignedPositionHorizontal.__workletHash=902167285228;alignedPositionHorizontal.__initData=_worklet_902167285228_init_data;return alignedPositionHorizontal;}([_worklet_902167285228_init_data,menuAlign,pageX,width,CONTEXT_MENU_OFFSET,minimumRightPosition]);const{x:x,positionX:positionX}=menuAlign==='left'||menuAlign==='right'?alignedPositionHorizontal():autoPositionHorizontal();const rowCount=title!=null?itemCount+1:itemCount;const dividerCount=(title!=null?1:0)+workletDividerIndexesLength;const menuWidth=Math.max(screenWidth-CONTEXT_MENU_EDGE_OFFSET-x,CONTEXT_MENU_MIN_WIDTH);let subLabelLineCount=0;for(const{textWidth:textWidth,inset:inset}of subLabelSizes){subLabelLineCount+=Math.max(1,Math.ceil(textWidth/(menuWidth-inset)));}const menuHeight=approximateItemHeight.get()*rowCount+CONTEXT_MENU_DIVIDER_HEIGHT*dividerCount+subLabelLineHeight*subLabelLineCount;const positionBelowOffset=pageY+height+CONTEXT_MENU_OFFSET;const positionAboveOffset=screenHeight-pageY+CONTEXT_MENU_OFFSET;const availableSpaceBelow=screenHeight-positionBelowOffset-CONTEXT_MENU_EDGE_OFFSET;const availableSpaceAbove=pageY-CONTEXT_MENU_EDGE_OFFSET;const wouldOverflowBelow=availableSpaceBelow<menuHeight;const wouldOverflowAbove=availableSpaceAbove<menuHeight;const autoPositionVertical=function autoPositionVertical_ContextMenuNativeTsx3Factory([_worklet_17476909660843_init_data,pageY,height,CONTEXT_MENU_OFFSET,wouldOverflowBelow,wouldOverflowAbove,availableSpaceBelow,availableSpaceAbove,positionAboveOffset,positionBelowOffset]){const autoPositionVertical=function(offset){let positionY='below';let y=pageY+height+CONTEXT_MENU_OFFSET;if(wouldOverflowBelow===wouldOverflowAbove){if(availableSpaceBelow>availableSpaceAbove){positionY='below';}else{positionY='above';}}else if(wouldOverflowBelow){positionY='above';}else{positionY='below';}y=(positionY==='above'?positionAboveOffset:positionBelowOffset)+(offset!==null&&offset!==void 0?offset:0);return{y:y,positionY:positionY};};autoPositionVertical.__closure=[pageY,height,CONTEXT_MENU_OFFSET,wouldOverflowBelow,wouldOverflowAbove,availableSpaceBelow,availableSpaceAbove,positionAboveOffset,positionBelowOffset];autoPositionVertical.__workletHash=17476909660843;autoPositionVertical.__initData=_worklet_17476909660843_init_data;return autoPositionVertical;}([_worklet_17476909660843_init_data,pageY,height,CONTEXT_MENU_OFFSET,wouldOverflowBelow,wouldOverflowAbove,availableSpaceBelow,availableSpaceAbove,positionAboveOffset,positionBelowOffset]);if(menuAlign==='auto'){const{y:y,positionY:positionY}=autoPositionVertical();scheduleOnRN(showMenu,x,y,positionX,positionY,menuHeight,width);}else if(menuAlign==='above'||menuAlign==='below'){const positionY=menuAlign;const y=positionY==='above'?positionAboveOffset:positionBelowOffset;scheduleOnRN(showMenu,x,y,positionX,positionY,menuHeight,width);}else{const{y:y,positionY:positionY}=autoPositionVertical(-1*(CONTEXT_MENU_OFFSET+height));scheduleOnRN(showMenu,x,y,positionX,positionY,menuHeight,width);}})" };
+let closure_11 = { code: "(function onPanGestureEnd_ContextMenuNativeTsx5(){let[workletActiveIndex,scheduleOnRN,requestClose]=this.__closure;const isDismiss=workletActiveIndex.get()===-1;scheduleOnRN(requestClose,isDismiss);})" };
 let closure_12 = { code: "(function ContextMenuNativeTsx6(e){let[updateContextMenuState,state]=this.__closure;updateContextMenuState(e.absoluteX,e.absoluteY,state);})" };
 let closure_13 = { code: "(function ContextMenuNativeTsx7(){let[scheduleOnRN,triggerHapticFeedback,CONTEXT_MENU_OPEN_HAPTIC,measureButtonAndShowMenu]=this.__closure;scheduleOnRN(triggerHapticFeedback,CONTEXT_MENU_OPEN_HAPTIC);measureButtonAndShowMenu();})" };
-let length = { code: "(function ContextMenuNativeTsx8(){let[measureButtonAndShowMenu]=this.__closure;measureButtonAndShowMenu();})" };
+let closure_14 = { code: "(function ContextMenuNativeTsx8(){let[measureButtonAndShowMenu]=this.__closure;measureButtonAndShowMenu();})" };
 let closure_15 = { code: "(function ContextMenuNativeTsx9(){let[scheduleOnRN,triggerHapticFeedback,CONTEXT_MENU_OPEN_HAPTIC,measureButtonAndShowMenu]=this.__closure;scheduleOnRN(triggerHapticFeedback,CONTEXT_MENU_OPEN_HAPTIC);measureButtonAndShowMenu();})" };
 let closure_16 = { code: "(function ContextMenuNativeTsx10(e){let[updateContextMenuState,state]=this.__closure;updateContextMenuState(e.absoluteX,e.absoluteY,state);})" };
 let size = size_mod;
@@ -111,6 +111,7 @@ export function ContextMenu(triggerOnLongPress) {
   let requestClose;
   let callback1;
   let callback3;
+  let activeIndex2;
   let tmp = items;
   let tmp2 = flag2;
   let obj = items(flag2[3]);
@@ -145,7 +146,6 @@ export function ContextMenu(triggerOnLongPress) {
   }, items2);
   items3 = memo.items;
   dividerIndexes = memo.dividerIndexes;
-  length = items3.length;
   const tmpResult7 = tmp(tmp2[4]);
   scaledTextLineHeight = tmpResult7.useScaledTextLineHeight(tmp(tmp2[5]).CONTEXT_MENU_ITEM_SUB_LABEL_VARIANT);
   let items4 = [items3, scaledTextLineHeight];
@@ -161,17 +161,17 @@ export function ContextMenu(triggerOnLongPress) {
         const result = 2 * ContextMenuConstants.CONTEXT_MENU_ITEM_PADDING;
         const sum = result + ContextMenuConstants.CONTEXT_MENU_ITEM_GAP;
         if (null != tmp) {
-          num = tmp11(10053).CONTEXT_MENU_ITEM_ICON_SIZE;
+          num = tmp11(10246).CONTEXT_MENU_ITEM_ICON_SIZE;
         } else {
           num = 0;
         }
         let num2 = 0;
         const sum1 = sum + num;
         if (null != tmp3) {
-          num2 = tmp11(10053).CONTEXT_MENU_ITEM_GAP + tmp11(10053).CONTEXT_MENU_ITEM_ICON_SIZE;
+          num2 = tmp11(10246).CONTEXT_MENU_ITEM_GAP + tmp11(10246).CONTEXT_MENU_ITEM_ICON_SIZE;
         }
         const sum2 = sum1 + num2;
-        const match = str.match(tmp11(10053).CONTEXT_MENU_ITEM_SUB_LABEL_FULL_WIDTH_CHARACTERS);
+        const match = str.match(tmp11(10246).CONTEXT_MENU_ITEM_SUB_LABEL_FULL_WIDTH_CHARACTERS);
         let num3;
         if (match != null) {
           num3 = match.length;
@@ -249,9 +249,9 @@ export function ContextMenu(triggerOnLongPress) {
     obj3.showContextMenu(size);
     const obj4 = PlatformUtils;
     if (obj4.isAndroid()) {
-      const AccessibilityAnnouncer = tmp3(5251).AccessibilityAnnouncer;
+      const AccessibilityAnnouncer = tmp3(5403).AccessibilityAnnouncer;
       const announce = AccessibilityAnnouncer.announce;
-      const intl = tmp3(1113).intl;
+      const intl = tmp3(1114).intl;
       announce(intl.string(intl2.t.ZqK0uI));
     }
   }, items8);
@@ -268,8 +268,8 @@ export function ContextMenu(triggerOnLongPress) {
   items9[11] = str;
   items9[12] = tmp(tmp2[5]).CONTEXT_MENU_OFFSET;
   items9[13] = title;
-  items9[14] = length;
-  items9[15] = dividerIndexes;
+  items9[14] = items3.length;
+  items9[15] = dividerIndexes.length;
   items9[16] = memo1;
   items9[17] = sharedValue1;
   items9[18] = tmp(tmp2[5]).CONTEXT_MENU_DIVIDER_HEIGHT;
@@ -431,7 +431,7 @@ export function ContextMenu(triggerOnLongPress) {
         }
         tmp20 = closure_14;
         _Math = Math;
-        sum1 = num3 + closure_14.length;
+        sum1 = num3 + closure_14;
         num4 = 0;
         tmp24 = closure_15;
         bound1 = Math.max(tmp8 - tmp9 - x, tmp11);
@@ -560,53 +560,52 @@ export function ContextMenu(triggerOnLongPress) {
   }
   let items10 = [tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44];
   ContextMenuNativeTsx4.__closure = items10;
-  ContextMenuNativeTsx4.__workletHash = 10100660931029;
+  ContextMenuNativeTsx4.__workletHash = 2041389680583;
   ContextMenuNativeTsx4.__initData = tmp21;
-  let items11 = [buttonRef, sharedValue, sharedValue1, title, length, memo1, scaledTextLineHeight, height, str, callback2, width, dividerIndexes];
+  let items11 = [buttonRef, sharedValue, sharedValue1, title, items3.length, memo1, scaledTextLineHeight, height, str, callback2, width, dividerIndexes.length];
   callback3 = useCallback(ContextMenuNativeTsx4, items11);
-  const items12 = [flag, flag2, requestClose, flag5, contextMenuState, callback3];
+  activeIndex2 = contextMenuState.activeIndex;
+  const items12 = [flag, flag2, requestClose, flag5, contextMenuState, activeIndex2, callback3];
   const items13 = [items3];
   const memo2 = obj3.useMemo(() => {
+    let tmp14;
     let tmp15;
     let tmp16;
     let tmp17;
     let tmp18;
-    let tmp19;
     let tmp23;
     let tmp24;
+    let tmp3;
     let tmp30;
     let tmp31;
-    let tmp36;
     let tmp37;
     let tmp38;
+    let tmp39;
     let tmp4;
-    let tmp44;
     let tmp45;
     let tmp46;
     let tmp47;
     let tmp48;
+    let tmp49;
     let tmp5;
     let tmp6;
-    let tmp7;
-    items = [closure_11, , , ];
-    items[1] = contextMenuState;
-    items[2] = _mod1712.scheduleOnRN;
+    items = [closure_11, activeIndex2, , ];
+    items[2] = _mod1715.scheduleOnRN;
     items[3] = callback;
     let c0;
     let c1;
     let c2;
-    [tmp4, tmp5, tmp6, tmp7] = items;
+    [tmp3, tmp4, tmp5, tmp6] = items;
     function onPanGestureEnd() {
-      activeIndex = _undefined.activeIndex;
-      _undefined2(c2, -1 === activeIndex.get());
+      _undefined2(c2, -1 === _undefined.get());
     }
-    const items1 = [tmp5, tmp6, tmp7];
+    const items1 = [tmp4, tmp5, tmp6];
     onPanGestureEnd.__closure = items1;
-    onPanGestureEnd.__workletHash = 16518527967049;
-    onPanGestureEnd.__initData = tmp4;
-    const tmp8 = flag;
-    if (tmp8) {
-      const Gesture2 = tmp2(7024).Gesture;
+    onPanGestureEnd.__workletHash = 4414189696740;
+    onPanGestureEnd.__initData = tmp3;
+    const tmp7 = flag;
+    if (tmp7) {
+      const Gesture2 = tmp(7187).Gesture;
       const PanResult = Gesture2.Pan();
       const items2 = [closure_12, , ];
       const onUpdate2 = PanResult.enabled(flag5).onUpdate;
@@ -615,27 +614,27 @@ export function ContextMenu(triggerOnLongPress) {
       items2[2] = contextMenuState;
       c0 = undefined;
       c1 = undefined;
-      [tmp36, tmp37, tmp38] = items2;
+      [tmp37, tmp38, tmp39] = items2;
       const tmp32 = flag5;
       class ContextMenuNativeTsx6 {
         constructor(absoluteX) {
           _undefined(absoluteX.absoluteX, absoluteX.absoluteY, c1);
         }
       }
-      items3 = [tmp37, tmp38];
+      items3 = [tmp38, tmp39];
       ContextMenuNativeTsx6.__closure = items3;
       ContextMenuNativeTsx6.__workletHash = 89879631185;
-      ContextMenuNativeTsx6.__initData = tmp36;
+      ContextMenuNativeTsx6.__initData = tmp37;
       const onUpdate2Result = onUpdate2(ContextMenuNativeTsx6);
       const onEndResult = onUpdate2Result.onEnd(onPanGestureEnd);
-      const Gesture3 = tmp2(7024).Gesture;
+      const Gesture3 = tmp(7187).Gesture;
       const LongPressResult = Gesture3.LongPress();
       const enabledResult1 = LongPressResult.enabled(tmp32);
       const minDurationResult = enabledResult1.minDuration(ContextMenuConstants.CONTEXT_MENU_LONG_PRESS_DURATION_MS);
       const result = minDurationResult.shouldCancelWhenOutside(false);
       const items4 = [closure_13, , , , ];
       const onStart = result.onStart;
-      items4[1] = _mod1712.scheduleOnRN;
+      items4[1] = _mod1715.scheduleOnRN;
       items4[2] = HapticUtils.triggerHapticFeedback;
       items4[3] = ContextMenuConstants.CONTEXT_MENU_OPEN_HAPTIC;
       items4[4] = callback3;
@@ -643,25 +642,25 @@ export function ContextMenu(triggerOnLongPress) {
       c1 = undefined;
       c2 = undefined;
       let c3;
-      [tmp44, tmp45, tmp46, tmp47, tmp48] = items4;
+      [tmp45, tmp46, tmp47, tmp48, tmp49] = items4;
       class ContextMenuNativeTsx7 {
         constructor() {
           _undefined(c1, c2);
           _undefined2();
         }
       }
-      const items5 = [tmp45, tmp46, tmp47, tmp48];
+      const items5 = [tmp46, tmp47, tmp48, tmp49];
       ContextMenuNativeTsx7.__closure = items5;
       ContextMenuNativeTsx7.__workletHash = 8112947832354;
-      ContextMenuNativeTsx7.__initData = tmp44;
+      ContextMenuNativeTsx7.__initData = tmp45;
       const onStartResult = onStart(ContextMenuNativeTsx7);
-      const Gesture4 = tmp2(7024).Gesture;
+      const Gesture4 = tmp(7187).Gesture;
       return Gesture4.Simultaneous(onStartResult, onEndResult);
     } else {
       let onStartResult1;
-      const Gesture = tmp2(7024).Gesture;
+      const Gesture = tmp(7187).Gesture;
       if (flag2) {
-        const items6 = [length, callback3];
+        const items6 = [closure_14, callback3];
         c0 = undefined;
         [tmp30, tmp31] = items6;
         const TapResult = Gesture.Tap();
@@ -672,6 +671,7 @@ export function ContextMenu(triggerOnLongPress) {
           }
         }
         const items7 = [tmp31];
+        ContextMenuNativeTsx8.__closure = items7;
         class ContextMenuNativeTsx6 {
           constructor(absoluteX) {
             _undefined(absoluteX.absoluteX, absoluteX.absoluteY, c1);
@@ -685,7 +685,7 @@ export function ContextMenu(triggerOnLongPress) {
         const items8 = [closure_15, , , , ];
         const onBegin = PanResult1.enabled(flag5).onBegin;
         PanResult1.enabled(flag5);
-        items8[1] = _mod1712.scheduleOnRN;
+        items8[1] = _mod1715.scheduleOnRN;
         items8[2] = HapticUtils.triggerHapticFeedback;
         items8[3] = ContextMenuConstants.CONTEXT_MENU_OPEN_HAPTIC;
         class ContextMenuNativeTsx8 {
@@ -695,23 +695,23 @@ export function ContextMenu(triggerOnLongPress) {
         }
         c0 = undefined;
         c1 = undefined;
+        c2 = undefined;
         class ContextMenuNativeTsx6 {
           constructor(absoluteX) {
             _undefined(absoluteX.absoluteX, absoluteX.absoluteY, c1);
           }
         }
-        c3 = undefined;
-        [tmp15, tmp16, tmp17, tmp18, tmp19] = items8;
+        [tmp14, tmp15, tmp16, tmp17, tmp18] = items8;
         class ContextMenuNativeTsx9 {
           constructor() {
-            _undefined(c1, closure_1_2);
-            _undefined2();
+            _undefined(c1, c2);
+            closure_1_3();
           }
         }
-        const items9 = [tmp16, tmp17, tmp18, tmp19];
+        const items9 = [tmp15, tmp16, tmp17, tmp18];
         ContextMenuNativeTsx9.__closure = items9;
         ContextMenuNativeTsx9.__workletHash = 16873439989804;
-        ContextMenuNativeTsx9.__initData = tmp15;
+        ContextMenuNativeTsx9.__initData = tmp14;
         const items10 = [closure_16, , ];
         const onUpdate = onBegin(ContextMenuNativeTsx9).onUpdate;
         onBegin(ContextMenuNativeTsx9);
@@ -719,7 +719,7 @@ export function ContextMenu(triggerOnLongPress) {
         items10[2] = contextMenuState;
         c0 = undefined;
         c1 = undefined;
-        [r10099, tmp23, tmp24] = items10;
+        [r10100, tmp23, tmp24] = items10;
         class ContextMenuNativeTsx10 {
           constructor(absoluteX) {
             _undefined(absoluteX.absoluteX, absoluteX.absoluteY, c1);
@@ -774,7 +774,7 @@ export function ContextMenu(triggerOnLongPress) {
       isAndroidResult = tmpResult.getIsScreenReaderEnabled();
     }
     if (isAndroidResult) {
-      const tmpResult2 = _mod1712;
+      const tmpResult2 = _mod1715;
       tmpResult2.scheduleOnUI(callback3);
     }
   }, items15);

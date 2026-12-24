@@ -1,30 +1,30 @@
-// Module ID: 9634
-// Function ID: 9635
+// Module ID: 9825
+// Function ID: 9826
 // Name: PromotionsStore
-// Dependencies: [2196, 1233, 9635, 1389, 1390, 9636, 9684, 2167, 9685, 12, 504, 9637, 9638, 9695, 9696, 572, 2]
+// Dependencies: [2199, 1234, 9826, 1392, 1393, 9827, 9875, 2170, 9876, 12, 504, 9828, 9829, 9886, 9887, 572, 2]
 
-// Module 9634 (PromotionsStore)
+// Module 9825 (PromotionsStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9637 */;
-import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9685 */;
-import selectActiveMarketingComponentDefault from "selectActiveMarketingComponent" /* 9695 */;
-import filterActiveMarketingComponentsUnprioritizedDefault from "filterActiveMarketingComponentsUnprioritized" /* 9696 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import PromotionRecord from "PromotionRecord" /* 9635 */;
-import UserStore from "UserStore" /* 1389 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1390 */;
-import MarketingComponentRecord from "MarketingComponentRecord" /* 9636 */;
-import FunctionUtils from "FunctionUtils" /* 2167 */;
+import MarketingSurfaceTypeUtils from "MarketingSurfaceTypeUtils" /* 9828 */;
+import CampaignDevToolsUtils from "CampaignDevToolsUtils" /* 9876 */;
+import selectActiveMarketingComponentDefault from "selectActiveMarketingComponent" /* 9886 */;
+import filterActiveMarketingComponentsUnprioritizedDefault from "filterActiveMarketingComponentsUnprioritized" /* 9887 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
+import PromotionRecord from "PromotionRecord" /* 9826 */;
+import UserStore from "UserStore" /* 1392 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1393 */;
+import MarketingComponentRecord from "MarketingComponentRecord" /* 9827 */;
+import FunctionUtils from "FunctionUtils" /* 2170 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let closure_22, hasBogoReward;
+let _null2, closure_22, hasBogoReward;
 
 let tmp;
-const MarketingSurfaceType = tmp(9638);
+const MarketingSurfaceType = tmp(9829);
 function createEmptyPromotionsByType() {
   return { [closure_1_0(closure_1_2[6]).PromotionTypes.THIRD_PARTY]: {}, [closure_1_0(closure_1_2[6]).PromotionTypes.BOGO]: {}, [closure_1_0(closure_1_2[6]).PromotionTypes.THIRD_PARTY_DIRECT_FULFILLMENT]: {}, [closure_1_0(closure_1_2[6]).PromotionTypes.MARKETING_MOMENT]: {}, [closure_1_0(closure_1_2[6]).PromotionTypes.THIRD_PARTY_INBOUND]: {}, [closure_1_0(closure_1_2[6]).PromotionTypes.THIRD_PARTY_OUTBOUND]: {}, [closure_1_0(closure_1_2[6]).PromotionTypes.GIFT_PROMOTION]: {}, [closure_1_0(closure_1_2[6]).PromotionTypes.THIRD_PARTY_OUTBOUND_RECURRING]: {} };
 }
@@ -33,30 +33,26 @@ function syncCampaignOverrideComponents() {
   if (tmp) {
     const currentUser = UserStore.getCurrentUser();
     const items = [];
-    let tmp4 = items;
+    let tmp5 = items;
     if (null != c18) {
-      let isStaffResult;
-      if (currentUser != null) {
-        isStaffResult = currentUser.isStaff();
-      }
-      tmp4 = items;
-      if (true === isStaffResult) {
+      tmp5 = items;
+      if (null != currentUser) {
         let premiumTypeOverride;
-        const obj2 = OverridePremiumTypeStore;
+        const obj = OverridePremiumTypeStore;
         if (OverridePremiumTypeStore.hasPremiumTypeOverride(currentUser)) {
-          premiumTypeOverride = obj2.getPremiumTypeOverride();
+          premiumTypeOverride = obj.getPremiumTypeOverride();
         }
-        tmp4 = closure_20(c18, currentUser, LocaleStore.locale, premiumTypeOverride);
+        tmp5 = closure_20(c18, currentUser, LocaleStore.locale, premiumTypeOverride);
       }
     }
-    const obj3 = _modDef12;
-    let flag2 = !obj3.isEqual(tmp4, closure_19);
-    obj3.isEqual(tmp4, closure_19);
-    if (flag2) {
-      closure_19 = tmp4;
-      flag2 = true;
+    const obj2 = _modDef12;
+    let flag = !obj2.isEqual(tmp5, closure_19);
+    obj2.isEqual(tmp5, closure_19);
+    if (flag) {
+      closure_19 = tmp5;
+      flag = true;
     }
-    tmp = flag2;
+    tmp = flag;
   }
   return tmp;
 }
@@ -108,8 +104,11 @@ let c18 = null;
 let closure_19 = [];
 let closure_20 = FunctionUtils.cachedFunction((components, arg1, arg2, arg3) => CampaignDevToolsUtils.resolveCampaignComponents(components.components, arg1, arg2, components.endDate, arg3));
 const authStore5 = null;
-let closure_23 = [];
-let c24 = false;
+let c23 = null;
+let c24 = null;
+let closure_25 = [];
+let c26 = false;
+let c27 = false;
 const PersistedStore = get_initializedDefault.PersistedStore;
 class PromotionsStore extends PersistedStore {
   initialize(arg0) {
@@ -152,32 +151,26 @@ class PromotionsStore extends PersistedStore {
       const tmp3 = MarketingSurfaceType.MarketingSurfaceKindByType[items];
       let closure_0 = tmp3;
       if (null != c18) {
-        const currentUser = UserStore.getCurrentUser();
-        let isStaffResult;
-        if (currentUser != null) {
-          isStaffResult = currentUser.isStaff();
+        found = closure_19.filter((properties) => properties.properties.properties.oneofKind === closure_0);
+      } else {
+        let oneofKind;
+        if (closure_22 != null) {
+          oneofKind = closure_22.properties.properties.oneofKind;
         }
-        if (true === isStaffResult) {
-          found = closure_19.filter((properties) => properties.properties.properties.oneofKind === closure_0);
+        found = null;
+        if (oneofKind === tmp3) {
+          items = [closure_22];
+          found = items;
         }
-        if (null == found) {
-          let items1 = map.get(tmp3);
-          if (items1 == null) {
-            items1 = [];
-          }
-          found = items1;
+      }
+      if (null == found) {
+        let items1 = map.get(tmp3);
+        if (items1 == null) {
+          items1 = [];
         }
-        return found;
+        found = items1;
       }
-      let oneofKind;
-      if (closure_22 != null) {
-        oneofKind = closure_22.properties.properties.oneofKind;
-      }
-      found = null;
-      if (oneofKind === tmp3) {
-        items = [closure_22];
-        found = items;
-      }
+      return found;
     } else {
       return [];
     }
@@ -193,50 +186,44 @@ class PromotionsStore extends PersistedStore {
   }
   getMarketingComponentByKind(arg0) {
     let found;
-    let currentUser2 = arg0;
+    let tmp7Result;
+    let currentUser = arg0;
     if (null != c18) {
-      let tmp9Result;
-      const currentUser = UserStore.getCurrentUser();
-      let isStaffResult;
-      if (currentUser != null) {
-        isStaffResult = currentUser.isStaff();
+      found = closure_19.filter((properties) => properties.properties.properties.oneofKind === closure_0);
+    } else {
+      let oneofKind;
+      if (closure_22 != null) {
+        oneofKind = closure_22.properties.properties.oneofKind;
       }
-      if (true === isStaffResult) {
-        found = closure_19.filter((properties) => properties.properties.properties.oneofKind === closure_0);
+      found = null;
+      if (oneofKind === arg0) {
+        const items = [closure_22];
+        found = items;
       }
-      if (null != found) {
-        let first = found[0];
-        if (first == null) {
-          first = null;
-        }
-        tmp9Result = first;
-      } else {
-        const tmp9 = selectActiveMarketingComponentDefault;
-        currentUser2 = UserStore.getCurrentUser();
-        const _Date = Date;
-        const self = this;
-        const self2 = this;
-        const date = new Date();
-        let items1 = map.get(arg0);
-        if (items1 == null) {
-          items1 = [];
-        }
-        tmp9Result = tmp9(items1, date, (isIncludedInRollout) => {
-          const isIncludedInRolloutResult = null != closure_0 && isIncludedInRollout.isIncludedInRollout(tmp.id, date);
-          return isIncludedInRolloutResult;
-        });
+    }
+    if (null != found) {
+      let first = found[0];
+      if (first == null) {
+        first = null;
       }
-      return tmp9Result;
+      tmp7Result = first;
+    } else {
+      const tmp7 = selectActiveMarketingComponentDefault;
+      currentUser = UserStore.getCurrentUser();
+      const _Date = Date;
+      const self = this;
+      const self2 = this;
+      const date = new Date();
+      let items1 = map.get(arg0);
+      if (items1 == null) {
+        items1 = [];
+      }
+      tmp7Result = tmp7(items1, date, (isIncludedInRollout) => {
+        const isIncludedInRolloutResult = null != closure_0 && isIncludedInRollout.isIncludedInRollout(tmp.id, date);
+        return isIncludedInRolloutResult;
+      });
     }
-    let oneofKind;
-    if (closure_22 != null) {
-      oneofKind = closure_22.properties.properties.oneofKind;
-    }
-    found = null;
-    if (oneofKind === arg0) {
-      const items = [closure_22];
-      found = items;
-    }
+    return tmp7Result;
   }
   getActiveMarketingComponentsBySurfaceUnprioritized(items) {
     const tmp = require;
@@ -244,43 +231,37 @@ class PromotionsStore extends PersistedStore {
     if (obj.isMarketingSurfaceType(items)) {
       let found;
       const tmp3 = MarketingSurfaceType.MarketingSurfaceKindByType[items];
-      let currentUser2 = tmp3;
+      let currentUser = tmp3;
       if (null != c18) {
-        const currentUser = UserStore.getCurrentUser();
-        let isStaffResult;
-        if (currentUser != null) {
-          isStaffResult = currentUser.isStaff();
+        found = closure_19.filter((properties) => properties.properties.properties.oneofKind === closure_0);
+      } else {
+        let oneofKind;
+        if (closure_22 != null) {
+          oneofKind = closure_22.properties.properties.oneofKind;
         }
-        if (true === isStaffResult) {
-          found = closure_19.filter((properties) => properties.properties.properties.oneofKind === closure_0);
+        found = null;
+        if (oneofKind === tmp3) {
+          items = [closure_22];
+          found = items;
         }
-        if (found == null) {
-          const tmp13 = filterActiveMarketingComponentsUnprioritizedDefault;
-          currentUser2 = UserStore.getCurrentUser();
-          const _Date = Date;
-          const self = this;
-          const self2 = this;
-          const date = new Date();
-          let items1 = map.get(tmp3);
-          if (items1 == null) {
-            items1 = [];
-          }
-          found = tmp13(items1, date, (isIncludedInRollout) => {
-            const isIncludedInRolloutResult = null != closure_0 && isIncludedInRollout.isIncludedInRollout(tmp.id, date);
-            return isIncludedInRolloutResult;
-          });
+      }
+      if (found == null) {
+        const tmp11 = filterActiveMarketingComponentsUnprioritizedDefault;
+        currentUser = UserStore.getCurrentUser();
+        const _Date = Date;
+        const self = this;
+        const self2 = this;
+        const date = new Date();
+        let items1 = map.get(tmp3);
+        if (items1 == null) {
+          items1 = [];
         }
-        return found;
+        found = tmp11(items1, date, (isIncludedInRollout) => {
+          const isIncludedInRolloutResult = null != closure_0 && isIncludedInRollout.isIncludedInRollout(tmp.id, date);
+          return isIncludedInRolloutResult;
+        });
       }
-      let oneofKind;
-      if (closure_22 != null) {
-        oneofKind = closure_22.properties.properties.oneofKind;
-      }
-      found = null;
-      if (oneofKind === tmp3) {
-        items = [closure_22];
-        found = items;
-      }
+      return found;
     } else {
       return [];
     }
@@ -428,69 +409,63 @@ Object.defineProperty(prototype, "promotionsByType", {
 });
 Object.defineProperty(prototype, "campaignOverrideId", {
   get: function campaignOverrideId() {
-    const currentUser = UserStore.getCurrentUser();
-    let isStaffResult;
-    if (currentUser != null) {
-      isStaffResult = currentUser.isStaff();
+    let promotionId;
+    if (_null != null) {
+      promotionId = _null.promotionId;
     }
-    let tmp2 = null;
-    if (true === isStaffResult) {
-      let promotionId;
-      if (_null != null) {
-        promotionId = _null.promotionId;
-      }
-      if (promotionId == null) {
-        promotionId = null;
-      }
-      tmp2 = promotionId;
+    if (promotionId == null) {
+      promotionId = null;
     }
-    return tmp2;
+    return promotionId;
   },
   set: undefined
 });
 Object.defineProperty(prototype, "campaignOverrideRows", {
   get: function campaignOverrideRows() {
-    let items;
-    const currentUser = UserStore.getCurrentUser();
-    let isStaffResult;
-    if (currentUser != null) {
-      isStaffResult = currentUser.isStaff();
+    let components;
+    if (_null != null) {
+      components = _null.components;
     }
-    if (true !== isStaffResult) {
-      items = [];
-    } else {
-      items = undefined;
-      if (_null != null) {
-        items = _null.components;
-      }
-      if (items == null) {
-        items = [];
-      }
+    if (components == null) {
+      components = [];
     }
-    return items;
+    return components;
   },
   set: undefined
 });
 Object.defineProperty(prototype, "campaignOverrideComponents", {
   get: function campaignOverrideComponents() {
-    const currentUser = UserStore.getCurrentUser();
-    let isStaffResult;
-    if (currentUser != null) {
-      isStaffResult = currentUser.isStaff();
-    }
-    return true !== isStaffResult ? [] : closure_19;
+    return closure_19;
+  },
+  set: undefined
+});
+Object.defineProperty(prototype, "lastSuccessfulRecurringOutboundPromotions", {
+  get: function lastSuccessfulRecurringOutboundPromotions() {
+    return c23;
+  },
+  set: undefined
+});
+Object.defineProperty(prototype, "lastSuccessfulClaimedOutboundPromotionCodes", {
+  get: function lastSuccessfulClaimedOutboundPromotionCodes() {
+    return c24;
   },
   set: undefined
 });
 Object.defineProperty(prototype, "claimedOutboundPromotionCodes", {
   get: function claimedOutboundPromotionCodes() {
-    return closure_23;
+    return closure_25;
+  },
+  set: undefined
+});
+Object.defineProperty(prototype, "claimedOutboundPromotionCodesFetchFailed", {
+  get: function claimedOutboundPromotionCodesFetchFailed() {
+    return c27;
   },
   set: undefined
 });
 Object.defineProperty(prototype, "claimedOutboundPromotionCodesLoaded", {
   get: function claimedOutboundPromotionCodesLoaded() {
-    return c24;
+    return c26;
   },
   set: undefined
 });
@@ -498,46 +473,31 @@ PromotionsStore.displayName = "PromotionsStore";
 PromotionsStore.persistKey = "PromotionsPersistedStore";
 let obj = {
   CAMPAIGN_OVERRIDE_SET: function handleCampaignOverride(promotionId) {
+    let tmp = null;
+    if (null != promotionId.promotionId) {
+      tmp = promotionId;
+    }
+    let c18 = tmp;
     const currentUser = UserStore.getCurrentUser();
-    let isStaffResult;
-    const obj = UserStore;
-    if (currentUser != null) {
-      isStaffResult = currentUser.isStaff();
-    }
-    let flag = true === isStaffResult;
-    if (flag) {
-      let tmp3 = null;
-      if (null != promotionId.promotionId) {
-        tmp3 = promotionId;
-      }
-      let c18 = tmp3;
-      const currentUser1 = obj.getCurrentUser();
-      const items = [];
-      let tmp5 = items;
-      if (null != c18) {
-        let isStaffResult1;
-        if (currentUser1 != null) {
-          isStaffResult1 = currentUser1.isStaff();
+    const items = [];
+    let tmp3 = items;
+    if (null != c18) {
+      tmp3 = items;
+      if (null != currentUser) {
+        let premiumTypeOverride;
+        const obj = OverridePremiumTypeStore;
+        if (OverridePremiumTypeStore.hasPremiumTypeOverride(currentUser)) {
+          premiumTypeOverride = obj.getPremiumTypeOverride();
         }
-        tmp5 = items;
-        if (true === isStaffResult1) {
-          let premiumTypeOverride;
-          const obj4 = OverridePremiumTypeStore;
-          if (OverridePremiumTypeStore.hasPremiumTypeOverride(currentUser1)) {
-            premiumTypeOverride = obj4.getPremiumTypeOverride();
-          }
-          tmp5 = closure_20(c18, currentUser1, LocaleStore.locale, premiumTypeOverride);
-        }
-      }
-      const obj5 = _modDef12;
-      flag = true;
-      const isEqualResult = obj5.isEqual(tmp5, closure_19);
-      if (!isEqualResult) {
-        closure_19 = tmp5;
-        flag = true;
+        tmp3 = closure_20(c18, currentUser, LocaleStore.locale, premiumTypeOverride);
       }
     }
-    return flag;
+    const obj2 = _modDef12;
+    const tmp11 = !obj2.isEqual(tmp3, closure_19);
+    if (tmp11) {
+      closure_19 = tmp3;
+    }
+    return true;
   },
   ACTIVE_PROMOTIONS_FETCH_SUCCESS: function handleActivePromotionsFetchSuccess(promotions) {
     promotions = promotions.promotions;
@@ -564,6 +524,7 @@ let obj = {
         });
       }
     });
+    c23 = closure_15[require("promotions/constants").PromotionTypes.THIRD_PARTY_OUTBOUND_RECURRING];
     c13 = Date.now();
     c11 = false;
     c12 = false;
@@ -584,6 +545,7 @@ let obj = {
     c12 = true;
   },
   ACTIVE_PROMOTIONS_CLEAR: function handleActivePromotionsClear() {
+    c23 = null;
     closure_15 = createEmptyPromotionsByType();
     map = new Map();
     closure_22 = null;
@@ -613,24 +575,35 @@ let obj = {
     }
   },
   CLAIMED_OUTBOUND_PROMOTION_CODES_FETCH_SUCCESS: function handleClaimedOutboundPromotionCodesFetchSuccess(claimedOutboundPromotionCodes) {
-    closure_23 = claimedOutboundPromotionCodes.claimedOutboundPromotionCodes;
-    c24 = true;
+    claimedOutboundPromotionCodes = claimedOutboundPromotionCodes.claimedOutboundPromotionCodes;
+    closure_25 = claimedOutboundPromotionCodes;
+    let c24 = claimedOutboundPromotionCodes;
+    c27 = false;
+    c26 = true;
   },
   CLAIMED_OUTBOUND_PROMOTION_CODES_FETCH_FAIL: function handleClaimedOutboundPromotionCodesFetchFail() {
-    closure_23 = [];
-    c24 = true;
+    c27 = true;
+    closure_25 = [];
+    c26 = true;
   },
   CLAIMED_OUTBOUND_PROMOTION_CODE_ADD: function handleClaimedOutboundPromotionCodeAdd(claimedOutboundPromotionCode) {
     claimedOutboundPromotionCode = claimedOutboundPromotionCode.claimedOutboundPromotionCode;
-    if (closure_23.some((promotion) => promotion.promotion.id === claimedOutboundPromotionCode.promotion.id)) {
+    if (closure_25.some((promotion) => promotion.promotion.id === claimedOutboundPromotionCode.promotion.id)) {
       return false;
     } else {
       const items = [];
-      items[HermesBuiltin.arraySpread(items, closure_23, 0)] = claimedOutboundPromotionCode;
-      closure_23 = items;
+      items[HermesBuiltin.arraySpread(items, closure_25, 0)] = claimedOutboundPromotionCode;
+      closure_25 = items;
+      if (null != _null2) {
+        const items1 = [];
+        items1[HermesBuiltin.arraySpread(items1, _null2.filter((promotion) => promotion.promotion.id !== id.promotion.id), 0)] = claimedOutboundPromotionCode;
+        _null2 = items1;
+      }
     }
   },
   LOGOUT: function handleLogout() {
+    c23 = null;
+    let c24 = null;
     let c18 = null;
     closure_19 = [];
     closure_9 = { hasFetchedConsumedInboundPromotionId: false, consumedInboundPromotionId: null, lastSeenOutboundPromotionStartDate: null };
@@ -640,8 +613,9 @@ let obj = {
     closure_15 = createEmptyPromotionsByType();
     map.clear();
     closure_22 = null;
-    closure_23 = [];
-    c24 = false;
+    closure_25 = [];
+    c26 = false;
+    c27 = false;
   },
   PREMIUM_MARKETING_PREVIEW: function handlePremiumMarketingPreview(data) {
     data = data.data;

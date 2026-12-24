@@ -1,28 +1,28 @@
-// Module ID: 16965
-// Function ID: 16966
+// Module ID: 17392
+// Function ID: 17393
 // Name: FamilyCenterFeatureRow
-// Dependencies: [19, 17, 21, 5244, 575, 12613, 1113, 2881, 16966, 16967, 13382, 6986, 10757, 16964, 5761, 5762, 6948, 6857, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 13076, 1114, 2933, 17393, 17394, 13787, 7149, 10950, 17391, 5922, 5923, 7111, 7020, 2]
 // Exports: default
 
-// Module 16965 (FamilyCenterFeatureRow)
+// Module 17392 (FamilyCenterFeatureRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl11 from "intl" /* 1113 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import TableRow2 from "TableRow" /* 6857 */;
-import TableRowGroup2 from "TableRowGroup" /* 6948 */;
-import EyeIcon from "EyeIcon" /* 6986 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10757 */;
-import useAgeSpecificText4 from "useAgeSpecificText" /* 12613 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13382 */;
-import QrCodeIcon from "QrCodeIcon" /* 16964 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 16966 */;
-import ChatCheckIcon from "ChatCheckIcon" /* 16967 */;
+import intl11 from "intl" /* 1114 */;
+import _modDef2933 from "module_2933" /* 2933 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import TableRow2 from "TableRow" /* 7020 */;
+import TableRowGroup2 from "TableRowGroup" /* 7111 */;
+import EyeIcon from "EyeIcon" /* 7149 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10950 */;
+import useAgeSpecificText4 from "useAgeSpecificText" /* 13076 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13787 */;
+import QrCodeIcon from "QrCodeIcon" /* 17391 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 17393 */;
+import ChatCheckIcon from "ChatCheckIcon" /* 17394 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let header;
@@ -49,34 +49,34 @@ export default function FamilyCenterFeatureRows() {
   const useAgeSpecificText = useAgeSpecificText4.useAgeSpecificText;
   useAgeSpecificText4;
   const intl = intl11.intl;
-  const stringResult = intl.string(_modDef2881.qITXhY);
+  const stringResult = intl.string(_modDef2933.qITXhY);
   const intl2 = intl11.intl;
-  const ageSpecificText = useAgeSpecificText(stringResult, intl2.string(_modDef2881.bmhCnL));
+  const ageSpecificText = useAgeSpecificText(stringResult, intl2.string(_modDef2933.bmhCnL));
   const useAgeSpecificText2 = useAgeSpecificText4.useAgeSpecificText;
   useAgeSpecificText4;
   const intl3 = intl11.intl;
-  const stringResult1 = intl3.string(_modDef2881.t7SkFy);
+  const stringResult1 = intl3.string(_modDef2933.t7SkFy);
   const intl4 = intl11.intl;
-  const ageSpecificText2 = useAgeSpecificText2(stringResult1, intl4.string(_modDef2881["68zfxD"]));
+  const ageSpecificText2 = useAgeSpecificText2(stringResult1, intl4.string(_modDef2933["68zfxD"]));
   const useAgeSpecificText3 = useAgeSpecificText4.useAgeSpecificText;
   useAgeSpecificText4;
   const intl5 = intl11.intl;
-  const stringResult2 = intl5.string(_modDef2881["+pi4Yt"]);
+  const stringResult2 = intl5.string(_modDef2933["+pi4Yt"]);
   const intl6 = intl11.intl;
-  let obj = { icon: AssetRegistryDefault3, IconComponent: ChatCheckIcon.ChatCheckIcon, header: intl7.string(_modDef2881["001l3m"]), description: ageSpecificText };
-  const ageSpecificText3 = useAgeSpecificText3(stringResult2, intl6.string(_modDef2881["1xPTwE"]));
+  let obj = { icon: AssetRegistryDefault3, IconComponent: ChatCheckIcon.ChatCheckIcon, header: intl7.string(_modDef2933["001l3m"]), description: ageSpecificText };
+  const ageSpecificText3 = useAgeSpecificText3(stringResult2, intl6.string(_modDef2933["1xPTwE"]));
   intl7 = intl11.intl;
   const items = [obj, , ];
-  const obj2 = { icon: AssetRegistryDefault2, IconComponent: EyeIcon.EyeIcon, header: intl8.string(_modDef2881.yipAeP), description: ageSpecificText2 };
+  const obj2 = { icon: AssetRegistryDefault2, IconComponent: EyeIcon.EyeIcon, header: intl8.string(_modDef2933.yipAeP), description: ageSpecificText2 };
   intl8 = intl11.intl;
   items[1] = obj2;
-  const obj3 = { icon: AssetRegistryDefault, IconComponent: QrCodeIcon.QrCodeIcon, header: intl9.string(_modDef2881.hhOuMe), description: ageSpecificText3 };
+  const obj3 = { icon: AssetRegistryDefault, IconComponent: QrCodeIcon.QrCodeIcon, header: intl9.string(_modDef2933.hhOuMe), description: ageSpecificText3 };
   intl9 = intl11.intl;
   items[2] = obj3;
   const obj4 = { style: tmp.tableGroup, children: hasOwnProperty(Stack, obj5) };
   obj5 = { spacing: 8, children: items1 };
   Stack = Stack_Stack.Stack;
-  const obj6 = { accessibilityRole: "header", variant: "body-sm/semibold", color: "text-muted", children: intl10.string(_modDef2881["6JkHSg"]) };
+  const obj6 = { accessibilityRole: "header", variant: "body-sm/semibold", color: "text-muted", children: intl10.string(_modDef2933["6JkHSg"]) };
   const Text = Text_Text.Text;
   intl10 = intl11.intl;
   items1 = [React3(Text, obj6), ];

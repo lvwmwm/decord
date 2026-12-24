@@ -1,24 +1,24 @@
-// Module ID: 9409
-// Function ID: 9410
+// Module ID: 9600
+// Function ID: 9601
 // Name: GameProfileScreen
-// Dependencies: [32, 19, 17, 9410, 21, 5244, 575, 5776, 1113, 8727, 9411, 5950, 9413, 9379, 6836, 1659, 9408, 9414, 5788, 1712, 9415, 9420, 9437, 5671, 9439, 7653, 6996, 9440, 9438, 9442, 9620, 9630, 9631, 7658, 2]
+// Dependencies: [32, 19, 17, 9601, 21, 5396, 575, 5937, 1114, 8907, 9602, 6111, 9604, 9570, 6999, 1662, 9599, 9605, 5949, 1715, 9606, 9611, 9628, 5832, 9630, 7816, 7159, 9631, 9629, 9633, 9811, 9821, 9822, 7821, 2]
 // Exports: default
 
-// Module 9409 (GameProfileScreen)
+// Module 9600 (GameProfileScreen)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9408 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9413 */;
-import getGameProfileStoreWebsiteDataDefault from "getGameProfileStoreWebsiteData" /* 9420 */;
-import GameProfileStoreLinksActionSheet from "GameProfileStoreLinksActionSheet" /* 9439 */;
+import intl3 from "intl" /* 1114 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5832 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import GameProfileActionCreatorsDefault from "GameProfileActionCreators" /* 9599 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9604 */;
+import getGameProfileStoreWebsiteDataDefault from "getGameProfileStoreWebsiteData" /* 9611 */;
+import GameProfileStoreLinksActionSheet from "GameProfileStoreLinksActionSheet" /* 9630 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GameProfileStore from "GameProfileStore" /* 9410 */;
+import GameProfileStore from "GameProfileStore" /* 9601 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const GameProfileStoreLinksActionSheetDefault = GameProfileStoreLinksActionSheet;
@@ -450,7 +450,7 @@ export default function GameProfileScreen(hideClaim) {
   const obj4 = { ref: bottomSheetRef, startExpanded: true, scrollable: true, handleDisabled: true, onExpand: callback, children: null };
   if (!isLoading) {
     let tmp81;
-    let tmp81Result5;
+    let tmp81Result6;
     if (null != data) {
       tmp81 = first1;
       const obj5 = { ref, style: tmp.scrollView, contentContainerStyle: memo1, lockableScrollableContentOffsetY: sharedValue, children: name(tmp5Result4, obj6) };
@@ -467,41 +467,45 @@ export default function GameProfileScreen(hideClaim) {
         tmp81Result = tmp81(tmp5Result5, obj7);
       }
       items24 = [tmp81Result, ];
-      let tmp81Result4 = selectedTab === tmp2(tmp3[28]).GameProfileNavTab.COMMUNITIES;
-      if (tmp81Result4) {
+      let tmp81Result5 = selectedTab === tmp2(tmp3[28]).GameProfileNavTab.COMMUNITIES;
+      if (tmp81Result5) {
         const obj8 = { game: data, viewId, scrollY: sharedValue, trackAction: callback1, closeModal: gameId(tmp3[23]).hideAllActionSheets };
         const tmp5Result6 = gameId(tmp3[30]);
-        tmp81Result4 = tmp81(tmp5Result6, obj8);
+        tmp81Result5 = tmp81(tmp5Result6, obj8);
       }
-      items24[1] = tmp81Result4;
-      tmp81Result5 = tmp81(BottomSheetScrollView, obj5);
+      items24[1] = tmp81Result5;
+      tmp81Result6 = tmp81(BottomSheetScrollView, obj5);
     }
-    const items25 = [tmp81Result5, , , ];
-    const obj9 = { style: items26, pointerEvents: str, accessibilityElementsHidden: !tmp26, importantForAccessibility: str2, children: tmp81(gameId(tmp3[31]), obj10) };
-    items26 = [tmp.stickyHeader, animatedStyle];
-    str = "none";
-    const View = tmp5(tmp3[15]).View;
-    if (tmp26) {
-      str = "box-none";
+    const items25 = [tmp81Result6, , , ];
+    let tmp81Result7 = !tmp12;
+    if (tmp81Result7) {
+      const obj9 = { style: items26, pointerEvents: str, accessibilityElementsHidden: !tmp26, importantForAccessibility: str2, children: tmp81(gameId(tmp3[31]), obj10) };
+      items26 = [tmp.stickyHeader, animatedStyle];
+      str = "none";
+      const View = tmp5(tmp3[15]).View;
+      if (tmp26) {
+        str = "box-none";
+      }
+      str2 = "no-hide-descendants";
+      if (tmp26) {
+        str2 = "auto";
+      }
+      obj10 = { game: data, headerRight: memo2 };
+      tmp81Result7 = tmp81(View, obj9);
     }
-    str2 = "no-hide-descendants";
-    if (tmp26) {
-      str2 = "auto";
-    }
-    obj10 = { game: data, headerRight: memo2 };
-    items25[1] = tmp81(View, obj9);
-    let tmp81Result6 = !isLoading && null != data;
-    if (tmp81Result6) {
+    items25[1] = tmp81Result7;
+    let tmp81Result8 = !isLoading && null != data;
+    if (tmp81Result8) {
       const obj11 = { game: data, navigation, onLayout: callback2 };
-      tmp81Result6 = tmp81(tmp5(tmp3[32]), obj11);
+      tmp81Result8 = tmp81(tmp5(tmp3[32]), obj11);
     }
-    items25[2] = tmp81Result6;
+    items25[2] = tmp81Result8;
     const obj12 = { variant: "overlay", onPress: bottomSheetClose };
     items25[3] = tmp81(tmp2(tmp3[33]).ActionSheetHeaderBar, obj12);
     obj4.children = items25;
     return name(tmp75, obj4);
   }
   const obj13 = { style: tmp.loadingContainer, children: first1(viewId, { animating: true, size: "large" }) };
-  tmp81Result5 = first1(closure_5, obj13);
+  tmp81Result6 = first1(closure_5, obj13);
   tmp81 = first1;
 };

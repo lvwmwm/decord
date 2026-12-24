@@ -1,40 +1,41 @@
-// Module ID: 9051
-// Function ID: 9052
+// Module ID: 9241
+// Function ID: 9242
 // Name: MessageManager
-// Dependencies: [32, 5433, 5816, 5097, 8309, 5093, 5115, 5432, 5147, 5276, 1071, 5100, 1088, 3, 9052, 6557, 9082, 6559, 7984, 6063, 9083, 510, 5281, 1099, 8311, 5669, 1113, 572, 7620, 2]
+// Dependencies: [32, 5576, 5978, 5251, 8476, 5248, 5260, 5575, 5300, 5765, 1071, 5254, 1088, 3, 9242, 6720, 9272, 6722, 9273, 8156, 6226, 9274, 510, 5555, 1100, 8478, 5830, 1114, 572, 7783, 2]
 
-// Module 9051 (MessageManager)
+// Module 9241 (MessageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import router_utils from "router_utils" /* 1099 */;
-import intl3 from "intl" /* 1113 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import ChannelConstants from "ChannelConstants" /* 5100 */;
-import matchPathCompat from "matchPathCompat" /* 5281 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import MessageActionCreatorsDefault from "MessageActionCreators" /* 6063 */;
-import ChannelMessagesDefault from "ChannelMessages" /* 6557 */;
-import flow_Client from "flow/Client" /* 6559 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8311 */;
-import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 9052 */;
-import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9082 */;
-import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9083 */;
+import router_utils from "router_utils" /* 1100 */;
+import intl3 from "intl" /* 1114 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
+import ChannelConstants from "ChannelConstants" /* 5254 */;
+import matchPathCompat from "matchPathCompat" /* 5555 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
+import MessageActionCreatorsDefault from "MessageActionCreators" /* 6226 */;
+import ChannelMessagesDefault from "ChannelMessages" /* 6720 */;
+import flow_Client from "flow/Client" /* 6722 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8478 */;
+import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 9242 */;
+import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9272 */;
+import RestoreFirstUnreadRecoveryExperiment from "RestoreFirstUnreadRecoveryExperiment" /* 9273 */;
+import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9274 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8309 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import ReadStateStore from "ReadStateStore" /* 5432 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5978 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8476 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import ReadStateStore from "ReadStateStore" /* 5575 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
 import Constants from "Constants" /* 1071 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 import size from "module_2" /* 2 */;
 
-let map, obj4;
+let map, obj5;
 
 let closure_14;
 let closure_15;
@@ -51,17 +52,18 @@ function fetchMessages(arg0) {
   let guildId;
   let isPreload;
   let messageId;
-  let obj12;
-  let obj18;
-  let obj24;
-  let obj6;
-  let obj9;
+  let obj11;
+  let obj16;
+  let obj21;
+  let obj28;
+  let obj8;
   let skipLocalFetch;
+  let tmp62;
   ({ guildId, channelId, messageId, forceFetch, isPreload, skipLocalFetch, avoidInitialScroll, fetchKey } = arg0);
   if (null != channelId) {
     if (!isStaticChannelRoute(channelId)) {
       let nitroMessagePrefetchKey;
-      if (tmp2) {
+      if (tmp3) {
         const obj = getNitroMessagePrefetchKey;
         nitroMessagePrefetchKey = obj.getNitroMessagePrefetchKey(channelId);
       }
@@ -76,46 +78,78 @@ function fetchMessages(arg0) {
           type1 = channel.type;
         }
         if (null == type1) {
-          let flag;
+          let flag2;
           const obj3 = ChannelMessagesDefault;
           const orCreate = obj3.getOrCreate(channelId);
           let orCreate1 = orCreate;
           if (orCreate.some(AttachmentUrlUtilsAll.messageHasExpiredAttachmentUrl)) {
             logger.log("Found expired attachment link, clearing messages");
-            const tmp11Result = ChannelMessagesDefault;
-            tmp11Result.clear(channelId);
-            const tmp11Result9 = ChannelMessagesDefault;
-            orCreate1 = tmp11Result9.getOrCreate(channelId);
+            const tmp12Result = ChannelMessagesDefault;
+            tmp12Result.clear(channelId);
+            const tmp12Result9 = ChannelMessagesDefault;
+            orCreate1 = tmp12Result9.getOrCreate(channelId);
           }
           let obj7 = orCreate1;
-          const tmp18 = null != orCreate1.jumpTargetId && null == messageId;
-          if (tmp18) {
+          const tmp19 = null != orCreate1.jumpTargetId && null == messageId;
+          if (tmp19) {
             const mutate = orCreate1.mutate;
             const obj2 = { jumpTargetId: null, jumped: false, jumpType: flow_Client.JumpType.ANIMATED };
             const mutation = mutate(obj2);
-            const tmp11Result10 = ChannelMessagesDefault;
-            tmp11Result10.commit(mutation);
+            const tmp12Result10 = ChannelMessagesDefault;
+            tmp12Result10.commit(mutation);
             obj7 = mutation;
           }
           let obj10 = obj7;
-          const tmp22 = null != obj7.focusTargetId && null == messageId;
-          if (tmp22) {
+          const tmp23 = null != obj7.focusTargetId && null == messageId;
+          if (tmp23) {
             const mutation1 = obj7.mutate({ focusTargetId: null });
-            const tmp11Result11 = ChannelMessagesDefault;
-            tmp11Result11.commit(mutation1);
+            const tmp12Result11 = ChannelMessagesDefault;
+            tmp12Result11.commit(mutation1);
             obj10 = mutation1;
+          }
+          let oldestUnreadMessageId = null;
+          if (null == messageId) {
+            oldestUnreadMessageId = null;
+            if (!isPreload) {
+              oldestUnreadMessageId = null;
+              if (!tmp) {
+                oldestUnreadMessageId = null;
+                if (obj10.ready) {
+                  oldestUnreadMessageId = null;
+                  if (!obj10.hasMoreAfter) {
+                    oldestUnreadMessageId = null;
+                    if (!obj10.cached) {
+                      oldestUnreadMessageId = null;
+                      if (!obj10.loadingMore) {
+                        oldestUnreadMessageId = null;
+                        const obj12 = ReadStateStore;
+                        if (ReadStateStore.hasTrackedUnread(channelId)) {
+                          oldestUnreadMessageId = obj12.getOldestUnreadMessageId(channelId);
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+          let result = null != oldestUnreadMessageId && !obj10.has(oldestUnreadMessageId, false);
+          if (result) {
+            const obj13 = RestoreFirstUnreadRecoveryExperiment;
+            result = obj13.isRestoreFirstUnreadRecoveryEnabled();
           }
           if (isPreload) {
             if (!GatewayConnectionStore.isConnected()) {
-              flag = true;
+              flag2 = true;
             }
-            const hasUnreadResult = tmp11(7984)(channelId) && ReadStateStore.hasUnread(channelId);
+            const hasUnreadResult = tmp12(8156)(channelId) && ReadStateStore.hasUnread(channelId);
             if (hasUnreadResult) {
-              flag = true;
+              flag2 = true;
             }
-            if (flag) {
-              const tmp11Result12 = ChannelMessagesDefault;
-              tmp11Result12.commit(obj10.mutate({ loadingMore: true }));
+            if (flag2) {
+              const obj4 = { loadingMore: true, isRecoveringFirstUnread: result };
+              const tmp12Result12 = ChannelMessagesDefault;
+              tmp12Result12.commit(obj10.mutate(obj4));
               if (null == messageId) {
                 let messageLimit;
                 let isThreadResult;
@@ -123,43 +157,43 @@ function fetchMessages(arg0) {
                   isThreadResult = channel.isThread();
                 }
                 if (isThreadResult) {
-                  let flag2 = false;
+                  let flag3 = false;
                   if (!ReadStateStore.hasOpenedThread(channelId)) {
-                    if (null == obj4) {
+                    if (null == obj5) {
                       const Storage = Storage3.Storage;
-                      obj4 = Storage.get(viewedThreadIds, {});
-                      if (obj4 == null) {
-                        obj4 = {};
+                      obj5 = Storage.get(viewedThreadIds, {});
+                      if (obj5 == null) {
+                        obj5 = {};
                       }
                     }
-                    flag2 = false;
-                    if (!(channelId in obj4)) {
+                    flag3 = false;
+                    if (!(channelId in obj5)) {
                       const _Date = Date;
-                      obj4[channelId] = Date.now();
+                      obj5[channelId] = Date.now();
                       const _Date2 = Date;
-                      for (const key10139 in obj4) {
-                        if (obj4[key10139] >= tmp41) {
+                      for (const key10158 in obj5) {
+                        if (obj5[key10158] >= tmp45) {
                           continue;
                         } else {
-                          delete obj4[tmp65];
+                          delete obj5[tmp70];
                           continue;
                         }
                         continue;
                       }
                       const Storage2 = Storage3.Storage;
-                      const result = Storage2.set(viewedThreadIds, obj4);
-                      flag2 = true;
+                      const result1 = Storage2.set(viewedThreadIds, obj5);
+                      flag3 = true;
                     }
                   }
-                  if (flag2) {
+                  if (flag3) {
                     const _HermesInternal2 = HermesInternal;
                     logger.log("Jumping to start of thread " + channel.id);
-                    const obj5 = { channelId, limit: obj24.getMessageLimit("MessageManager.threadStart"), jump: obj6, isPreload, skipLocalFetch, avoidInitialScroll, fetchKey };
+                    const obj6 = { channelId, limit: obj28.getMessageLimit("MessageManager.threadStart"), jump: obj8, isPreload, skipLocalFetch, avoidInitialScroll, fetchKey };
                     const fetchMessages3 = MessageActionCreatorsDefault.fetchMessages;
                     MessageActionCreatorsDefault;
-                    obj24 = getAdaptiveMessageLimit;
-                    obj6 = { messageId: channelId, flash: false };
-                    return fetchMessages3(obj5);
+                    obj28 = getAdaptiveMessageLimit;
+                    obj8 = { messageId: channelId, flash: false };
+                    return fetchMessages3(obj6);
                   }
                 }
                 let isThreadResult1;
@@ -167,49 +201,58 @@ function fetchMessages(arg0) {
                   isThreadResult1 = channel.isThread();
                 }
                 if (isThreadResult1) {
-                  const obj16 = ReadStateStore;
+                  const obj19 = ReadStateStore;
                   if (ReadStateStore.hasTrackedUnread(channel.id)) {
                     if (!obj10.ready) {
-                      const trackedAckMessageId = obj16.getTrackedAckMessageId(channel.id);
+                      const trackedAckMessageId = obj19.getTrackedAckMessageId(channel.id);
                       const _HermesInternal = HermesInternal;
                       logger.log("Jumping to most recent message in thread " + channel.id + " - " + trackedAckMessageId);
-                      const obj8 = { channelId, limit: obj18.getMessageLimit("MessageManager.threadUnread"), jump: obj9, isPreload, skipLocalFetch, avoidInitialScroll, fetchKey };
+                      const obj9 = { channelId, limit: obj21.getMessageLimit("MessageManager.threadUnread"), jump: obj11, isPreload, skipLocalFetch, avoidInitialScroll, fetchKey };
                       fetchMessages = MessageActionCreatorsDefault.fetchMessages;
                       MessageActionCreatorsDefault;
-                      obj18 = getAdaptiveMessageLimit;
-                      obj9 = { messageId: trackedAckMessageId, flash: false, offset: 1 };
-                      return fetchMessages(obj8);
+                      obj11 = { messageId: trackedAckMessageId, flash: false, offset: 1 };
+                      obj21 = getAdaptiveMessageLimit;
+                      return fetchMessages(obj9);
                     }
                   }
                 }
                 if (null != nitroMessagePrefetchKey) {
                   messageLimit = closure_15;
                 } else {
-                  const obj20 = getAdaptiveMessageLimit;
-                  messageLimit = obj20.getMessageLimit("MessageManager.initialFetch");
+                  const obj23 = getAdaptiveMessageLimit;
+                  messageLimit = obj23.getMessageLimit("MessageManager.initialFetch");
                 }
-                const obj11 = { channelId, limit: messageLimit, isPreload, skipLocalFetch, jump: obj12, avoidInitialScroll, fetchKey, nitroPrefetchKey: nitroMessagePrefetchKey };
-                obj12 = { jumpType: flow_Client.JumpType.ANIMATED };
+                const obj14 = { channelId, limit: messageLimit, isPreload, skipLocalFetch: tmp62, jump: obj16, avoidInitialScroll, fetchKey, nitroPrefetchKey: nitroMessagePrefetchKey };
+                tmp62 = skipLocalFetch;
                 const fetchMessages2 = MessageActionCreatorsDefault.fetchMessages;
                 MessageActionCreatorsDefault;
-                return fetchMessages2(obj11);
+                if (!skipLocalFetch) {
+                  tmp62 = result;
+                }
+                if (result) {
+                  obj16 = { messageId: oldestUnreadMessageId, flash: false };
+                  const obj15 = { messageId: oldestUnreadMessageId, flash: false };
+                } else {
+                  obj16 = { jumpType: flow_Client.JumpType.ANIMATED };
+                }
+                return fetchMessages2(obj14);
               } else {
-                const obj13 = { channelId, messageId, flash: true, isPreload, skipLocalFetch, jumpType: tmp, avoidInitialScroll, nitroPrefetchKey: nitroMessagePrefetchKey };
-                const tmp11Result16 = MessageActionCreatorsDefault;
-                tmp11Result16.jumpToMessage(obj13);
+                const obj17 = { channelId, messageId, flash: true, isPreload, skipLocalFetch, jumpType: tmp2, avoidInitialScroll, nitroPrefetchKey: nitroMessagePrefetchKey };
+                const tmp12Result16 = MessageActionCreatorsDefault;
+                tmp12Result16.jumpToMessage(obj17);
               }
             }
           }
           if (!obj10.loadingMore) {
-            flag = forceFetch;
-            const tmp26 = null != guildId && null == GuildStore.getGuild(guildId);
-            if (!tmp26) {
-              flag = true;
+            flag2 = forceFetch;
+            const tmp30 = null != guildId && null == GuildStore.getGuild(guildId);
+            if (!tmp30) {
+              flag2 = true;
             }
           }
-          flag = forceFetch;
+          flag2 = forceFetch;
           if (null != messageId) {
-            flag = true;
+            flag2 = true;
           }
         } else {
           const GUILD_THREADS_ONLY = constants3.GUILD_THREADS_ONLY;
@@ -252,10 +295,10 @@ function handleConnectionOpen() {
       const id = channel1.id;
       const guildId = channel1.getGuildId();
       const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(id);
-      const obj5 = ChannelSectionStore;
+      obj5 = ChannelSectionStore;
       const tmp7 = fetchMessages;
       if (null != currentSidebarChannelId) {
-        obj4 = { guildId, channelId: currentSidebarChannelId, messageId: obj5.getCurrentSidebarMessageId(id) };
+        const obj4 = { guildId, channelId: currentSidebarChannelId, messageId: obj5.getCurrentSidebarMessageId(id), skipFirstUnreadRecovery: "formatToPlainString" };
         tmp7(obj4);
       }
     }
@@ -277,11 +320,11 @@ function loadSelectedChannelIfNecessary() {
         }
         if (!loadingMore) {
           ({ id: obj3.channelId, id: id2 } = channel);
-          const obj5 = { guildId: channel.getGuildId(), channelId: null, messageId: message };
+          obj5 = { guildId: channel.getGuildId(), channelId: null, messageId: message };
           const matchPath = matchPathCompat.matchPath;
           matchPathCompat;
           const obj7 = { path: closure_19.CHANNEL(":guild", ":channel", ":message"), exact: true };
-          obj4 = router_utils;
+          const obj4 = router_utils;
           const pathname = obj4.getHistory().location.pathname;
           const matchPathResult = matchPath(pathname, obj7);
           message = undefined;
@@ -299,7 +342,7 @@ function loadSelectedChannelIfNecessary() {
         const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(id3);
         const obj6 = ChannelSectionStore;
         if (null != currentSidebarChannelId) {
-          const obj8 = { guildId, channelId: currentSidebarChannelId, messageId: obj6.getCurrentSidebarMessageId(id3) };
+          const obj8 = { guildId, channelId: currentSidebarChannelId, messageId: obj6.getCurrentSidebarMessageId(id3), skipFirstUnreadRecovery: "formatToPlainString" };
           fetchMessages(obj8);
         }
       } else {
@@ -308,7 +351,7 @@ function loadSelectedChannelIfNecessary() {
         const currentSidebarChannelId1 = ChannelSectionStore.getCurrentSidebarChannelId(id);
         const obj = ChannelSectionStore;
         if (null != currentSidebarChannelId1) {
-          const obj9 = { guildId: guildId1, channelId: currentSidebarChannelId1, messageId: obj.getCurrentSidebarMessageId(id) };
+          const obj9 = { guildId: guildId1, channelId: currentSidebarChannelId1, messageId: obj.getCurrentSidebarMessageId(id), skipFirstUnreadRecovery: "formatToPlainString" };
           fetchMessages(obj9);
         }
       }
@@ -328,7 +371,7 @@ function handleChannelSelect(skipMessageFetch) {
     const obj2 = ChannelSectionStore;
     const tmp3 = fetchMessages;
     if (null != currentSidebarChannelId) {
-      const obj3 = { guildId, channelId: currentSidebarChannelId, messageId: obj2.getCurrentSidebarMessageId(channelId) };
+      const obj3 = { guildId, channelId: currentSidebarChannelId, messageId: obj2.getCurrentSidebarMessageId(channelId), skipFirstUnreadRecovery: "formatToPlainString" };
       tmp3(obj3);
     }
   }
@@ -355,7 +398,7 @@ function handleChannelSectionStoreChange() {
       if (!tmp6) {
         const currentSidebarChannelId = obj2.getCurrentSidebarChannelId(channelId);
         if (null != currentSidebarChannelId) {
-          const obj = { guildId, channelId: currentSidebarChannelId, messageId: ChannelSectionStore.getCurrentSidebarMessageId(channelId) };
+          const obj = { guildId, channelId: currentSidebarChannelId, messageId: ChannelSectionStore.getCurrentSidebarMessageId(channelId), skipFirstUnreadRecovery: "formatToPlainString" };
           fetchMessages(obj);
         }
       }
@@ -367,13 +410,13 @@ function handleChannelPreload(context) {
   let guildId;
   ({ guildId, channelId } = context);
   if (context.context === authStore3) {
-    const obj = { guildId, channelId };
+    const obj = { guildId, channelId, skipFirstUnreadRecovery: true };
     fetchMessages(obj);
     const currentSidebarChannelId = ChannelSectionStore.getCurrentSidebarChannelId(channelId);
     const obj2 = ChannelSectionStore;
     const tmp = fetchMessages;
     if (null != currentSidebarChannelId) {
-      const obj3 = { guildId, channelId: currentSidebarChannelId, messageId: obj2.getCurrentSidebarMessageId(channelId) };
+      const obj3 = { guildId, channelId: currentSidebarChannelId, messageId: obj2.getCurrentSidebarMessageId(channelId), skipFirstUnreadRecovery: true };
       tmp(obj3);
     }
   }

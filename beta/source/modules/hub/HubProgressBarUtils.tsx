@@ -1,18 +1,18 @@
-// Module ID: 13709
-// Function ID: 13710
+// Module ID: 14109
+// Function ID: 14110
 // Name: HubProgressBarUtils
-// Dependencies: [19, 1233, 7476, 10739, 1071, 504, 1197, 1113, 1257, 1407, 2]
+// Dependencies: [19, 1234, 7639, 10932, 1071, 504, 1198, 1114, 1258, 1410, 2]
 // Exports: getHubProgressTitleForStep, getNextHubProgressStep, useHubProgressBarCompletedSteps
 
-// Module 13709 (HubProgressBarUtils)
+// Module 14109 (HubProgressBarUtils)
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1113 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import HubProgressBarConstants from "HubProgressBarConstants" /* 10739 */;
+import intl4 from "intl" /* 1114 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import HubProgressBarConstants from "HubProgressBarConstants" /* 10932 */;
 import react from "react" /* 19 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7639 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -23,13 +23,13 @@ const result = size.fileFinishedImporting("modules/hub/HubProgressBarUtils.tsx")
 
 export function getHubProgressTitleForStep(nextHubProgressStep) {
   if (preloaded_user_settings.HubProgressStep.JOIN_GUILD === nextHubProgressStep) {
-    const intl3 = tmp(1113).intl;
+    const intl3 = tmp(1114).intl;
     return intl3.string(intl4.t.iNR25n);
   } else if (preloaded_user_settings.HubProgressStep.INVITE_USER === nextHubProgressStep) {
-    const intl2 = tmp(1113).intl;
+    const intl2 = tmp(1114).intl;
     return intl2.string(intl4.t["3NlTYU"]);
   } else if (preloaded_user_settings.HubProgressStep.CONTACT_SYNC === nextHubProgressStep) {
-    const intl = tmp(1113).intl;
+    const intl = tmp(1114).intl;
     return intl.string(intl4.t.HFvFte);
   } else if (preloaded_user_settings.HubProgressStep.NO_PROGRESS === nextHubProgressStep) {
     return null;

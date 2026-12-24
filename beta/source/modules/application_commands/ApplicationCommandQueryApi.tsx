@@ -1,23 +1,23 @@
-// Module ID: 11273
-// Function ID: 11274
+// Module ID: 11209
+// Function ID: 11210
 // Name: ApplicationCommandQueryApi
-// Dependencies: [32, 19, 5115, 9971, 6730, 1071, 8314, 9977, 504, 9979, 1257, 2123, 9976, 11274, 8316, 2]
+// Dependencies: [32, 19, 5260, 10162, 6893, 1071, 8481, 10168, 504, 10170, 1258, 2126, 10167, 11210, 8483, 2]
 // Exports: executeQuery, getCachedApplicationSection, getCachedCommand, getCachedResults, getChangeKeys, useAccessibleCommandsForApplication, useCachedResults, useCommand, useDiscovery, useQuery
 
-// Module 11273 (ApplicationCommandQueryApi)
+// Module 11209 (ApplicationCommandQueryApi)
 import Constants from "Constants" /* 1071 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import Server from "Server" /* 2123 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6730 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8314 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
-import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 9977 */;
-import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 9979 */;
-import CommandPermissionUtils from "CommandPermissionUtils" /* 11274 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import Server from "Server" /* 2126 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6893 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8481 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8483 */;
+import ApplicationCommandQueryTypes from "ApplicationCommandQueryTypes" /* 10168 */;
+import ApplicationCommandBuiltIns from "ApplicationCommandBuiltIns" /* 10170 */;
+import CommandPermissionUtils from "CommandPermissionUtils" /* 11210 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 9971 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import ApplicationCommandIndexStore_mod from "ApplicationCommandIndexStore" /* 10162 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -199,7 +199,7 @@ let result = size.fileFinishedImporting("modules/application_commands/Applicatio
 export function getCachedCommand(type, commandId, applicationId) {
   let closure_0 = applicationId;
   if (null == commandId) {
-    return { application: "tag", command: "code", section: "height" };
+    return { application: "AnalyticEvents", command: "code", section: "rejectWithError" };
   } else {
     const userState = ApplicationCommandIndexStore.getUserState();
     const result2 = userState.result;
@@ -250,7 +250,7 @@ export function getCachedCommand(type, commandId, applicationId) {
         }
       }
     }
-    return { application: "tag", command: "code", section: "height" };
+    return { application: "AnalyticEvents", command: "code", section: "rejectWithError" };
   }
 }
 export function getCachedApplicationSection(type, CHAT, applicationId) {
@@ -568,7 +568,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "tag", application: "code" };
+    return { command: "right", application: "color" };
   }, items);
 }
 export { useCommandsForApplication };

@@ -1,12 +1,12 @@
-// Module ID: 11086
-// Function ID: 11087
+// Module ID: 11518
+// Function ID: 11519
 // Name: ChatRestrictions
-// Dependencies: [1071, 11087, 1113, 2]
+// Dependencies: [1071, 11519, 1114, 2]
 
-// Module 11086 (ChatRestrictions)
+// Module 11518 (ChatRestrictions)
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1113 */;
-import MentionGuardUtilsDefault from "MentionGuardUtils" /* 11087 */;
+import intl3 from "intl" /* 1114 */;
+import MentionGuardUtilsDefault from "MentionGuardUtils" /* 11519 */;
 import size from "module_2" /* 2 */;
 
 const TOKEN_REGEX = Constants.TOKEN_REGEX;
@@ -36,17 +36,17 @@ let obj = {
             const powResult = Math.pow(10, Math.floor(Math.log10(everyoneMemberCountResult)));
             let v47E5Rz = intl3.t["47E5Rz"];
             if (getGuildId.isForumPost()) {
-              v47E5Rz = tmp7(1113).t.sYW2cy;
+              v47E5Rz = tmp7(1114).t.sYW2cy;
             } else if (getGuildId.isThread()) {
-              v47E5Rz = tmp7(1113).t["2YaiQ1"];
+              v47E5Rz = tmp7(1114).t["2YaiQ1"];
             }
             const obj = { body: formatToPlainString(v47E5Rz, obj2), footer: intl2.string(intl3.t.mVyrtu) };
-            const intl = tmp7(1113).intl;
+            const intl = tmp7(1114).intl;
             const _Math4 = Math;
             formatToPlainString = intl.formatToPlainString;
             obj2 = { role: extractEveryoneRoleResult, count: result.toLocaleString() };
             result = Math.trunc(everyoneMemberCountResult / powResult) * powResult;
-            intl2 = tmp7(1113).intl;
+            intl2 = tmp7(1114).intl;
             return obj;
           } else {
             return false;

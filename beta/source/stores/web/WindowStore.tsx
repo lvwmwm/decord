@@ -1,14 +1,14 @@
-// Module ID: 6680
-// Function ID: 6681
+// Module ID: 6843
+// Function ID: 6844
 // Name: WindowStore
-// Dependencies: [38, 504, 6681, 572, 1258, 2125, 2]
+// Dependencies: [38, 504, 6844, 572, 1259, 2128, 2]
 
-// Module 6680 (WindowStore)
+// Module 6843 (WindowStore)
 import _modDef38 from "module_38" /* 38 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import WindowIdUtils from "WindowIdUtils" /* 6681 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import WindowIdUtils from "WindowIdUtils" /* 6844 */;
 import size_mod from "module_2" /* 2 */;
 
 let c3 = null;
@@ -189,7 +189,7 @@ let obj = {
   }
 };
 const windowStore = new WindowStore(DispatcherDefault, obj);
-const promise = asyncRequire(1258, dependencyMap.paths);
+const promise = asyncRequire(1259, dependencyMap.paths);
 promise.then((addExtraAnalyticsDecorator) => {
   const result = addExtraAnalyticsDecorator.addExtraAnalyticsDecorator(() => {
 

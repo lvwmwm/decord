@@ -1,27 +1,27 @@
-// Module ID: 18866
-// Function ID: 18867
+// Module ID: 19270
+// Function ID: 19271
 // Name: SoundButton
-// Dependencies: [19, 17, 18858, 21, 1659, 5244, 575, 1381, 6866, 5773, 7633, 12633, 5753, 1089, 5788, 5789, 18867, 18868, 7667, 7694, 18870, 18871, 1113, 5762, 6820, 2]
+// Dependencies: [19, 17, 19262, 21, 1662, 5396, 575, 1383, 7029, 5934, 7796, 13096, 5914, 1089, 5949, 5950, 19271, 19272, 7832, 7859, 19274, 19275, 1114, 5923, 6983, 2]
 
-// Module 18866 (SoundButton)
+// Module 19270 (SoundButton)
 import nativeDefault from "native" /* 575 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import Pressables from "Pressables" /* 6866 */;
-import EmojiDefault from "Emoji" /* 7633 */;
-import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 12633 */;
-import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18858 */;
-import openSoundboardSoundPreviewActionSheetDefault from "openSoundboardSoundPreviewActionSheet" /* 18871 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import Pressables from "Pressables" /* 7029 */;
+import EmojiDefault from "Emoji" /* 7796 */;
+import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 13096 */;
+import SoundboardStyleConstants from "SoundboardStyleConstants" /* 19262 */;
+import openSoundboardSoundPreviewActionSheetDefault from "openSoundboardSoundPreviewActionSheet" /* 19275 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size_mod from "module_2" /* 2 */;
 
-const module_1659_mod = _mod1659;
-let obj1, playing, playing2, pressed2, pressed3, set, tmp4Result, value, value1;
+const module_1662_mod = _mod1662;
+let obj1, set, tmp3Result, value, value1;
 
 let View;
 let closure_4;
@@ -37,77 +37,96 @@ let rect2;
 let size;
 let size1;
 function useAnimation(arg0) {
+  let playing;
+  let playing2;
+  let playingAnimationDelay;
+  let pressed;
+  let pressed2;
+  let pressedRotationDegrees;
+  let scaleFactors;
+  let sharedValues;
+  let tmp10;
+  let tmp11;
+  let tmp12;
   let tmp2;
   let tmp3;
   let tmp4;
   let tmp5;
   let tmp6;
   let tmp7;
-  const tmp = _mod1659;
-  let items = [closure_15, arg0, , , , ];
-  const useAnimatedStyle = tmp.useAnimatedStyle;
-  items[2] = _mod1659.withDelay;
-  items[3] = spring_spring.withSpring;
-  items[4] = _mod1659.interpolate;
-  items[5] = closure_12;
+  let tmp8;
+  let tmp9;
+  ({ scaleFactors, sharedValues } = arg0);
+  ({ playingAnimationDelay, pressedRotationDegrees } = arg0);
+  ({ playing, pressed } = sharedValues);
+  ({ playing: playing2, pressed: pressed2 } = scaleFactors);
+  let items = [closure_15, pressed, playing, , , , , , , , ];
+  const useAnimatedStyle = _mod1662.useAnimatedStyle;
+  _mod1662;
+  items[3] = _mod1662.withDelay;
+  items[4] = playingAnimationDelay;
+  items[5] = spring_spring.withSpring;
+  items[6] = _mod1662.interpolate;
+  items[7] = playing2;
+  items[8] = closure_12;
+  items[9] = pressed2;
+  items[10] = pressedRotationDegrees;
   let c0;
   let c1;
   let c2;
   let c3;
   let c4;
-  [tmp2, tmp3, tmp4, tmp5, tmp6, tmp7] = items;
+  let c5;
+  let c6;
+  let c7;
+  let c8;
+  let c9;
+  [tmp2, tmp3, tmp4, tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12] = items;
   class SoundButtonTsx1 {
     constructor() {
-      tmp = closure_0;
-      pressed = closure_0.sharedValues.pressed;
-      playing = closure_0.sharedValues.playing;
-      value = pressed.get();
-      num = closure_0.playingAnimationDelay;
-      tmp3 = playing.get() > 0;
-      tmp4 = closure_1;
-      if (num == null) {
+      obj = closure_0;
+      obj2 = closure_1;
+      value = closure_0.get();
+      num = closure_3;
+      tmp2 = closure_1.get() > 0;
+      tmp3 = closure_2;
+      if (closure_3 == null) {
         num = 0;
       }
-      playing2 = tmp.sharedValues.playing;
-      tmp5 = closure_3;
+      tmp4 = closure_5;
       items = [1];
-      items[1] = tmp.scaleFactors.playing;
-      pressed2 = tmp.sharedValues.pressed;
-      tmp4Result = tmp4(num, closure_2(closure_3(playing2.get(), [0, 1], items), closure_4));
+      items[1] = closure_6;
+      tmp3Result = tmp3(num, closure_4(closure_5(obj2.get(), [0, 1], items), closure_7));
       items1 = [1];
-      items1[1] = tmp.scaleFactors.pressed;
-      tmp7 = closure_2(closure_3(pressed2.get(), [0, 1], items1), closure_4);
-      tmp8 = tmp7;
+      items1[1] = closure_8;
+      tmp6 = closure_4(closure_5(obj.get(), [0, 1], items1), closure_7);
+      tmp7 = tmp6;
       if (0 === value) {
-        tmp8 = tmp7;
-        if (tmp3) {
-          tmp8 = tmp4Result;
+        tmp7 = tmp6;
+        if (tmp2) {
+          tmp7 = tmp3Result;
         }
       }
       items2 = [, ];
-      items2[0] = { scale: tmp8 };
-      pressed3 = tmp.sharedValues.pressed;
-      num2 = undefined;
-      value1 = pressed3.get();
-      if (tmp != null) {
-        num2 = tmp.pressedRotationDegrees;
-      }
-      if (num2 == null) {
+      items2[0] = { scale: tmp7 };
+      num2 = closure_9;
+      value1 = obj.get();
+      if (closure_9 == null) {
         num2 = 0;
       }
-      obj = { transform: null };
-      obj1 = { rotate: null };
+      obj1 = { transform: null };
+      obj5 = { rotate: null };
       items3 = [0];
       items3[1] = num2;
-      obj1.rotate = "" + tmp5(value1, [0, 1], items3) + "deg";
-      items2[1] = obj1;
-      obj.transform = items2;
-      return obj;
+      obj5.rotate = "" + tmp4(value1, [0, 1], items3) + "deg";
+      items2[1] = obj5;
+      obj1.transform = items2;
+      return obj1;
     }
   }
-  let items1 = [tmp3, tmp4, tmp5, tmp6, tmp7];
+  let items1 = [tmp3, tmp4, tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12];
   SoundButtonTsx1.__closure = items1;
-  SoundButtonTsx1.__workletHash = 3937789014357;
+  SoundButtonTsx1.__workletHash = 11812333324229;
   SoundButtonTsx1.__initData = tmp2;
   return useAnimatedStyle(SoundButtonTsx1);
 }
@@ -204,18 +223,18 @@ function NewSoundSheen(startTime) {
         num2 = num * duration - bound;
       }
       set = sharedValue.set;
-      const withDelay = _mod1659.withDelay;
-      _mod1659;
-      const withRepeat = _mod1659.withRepeat;
-      _mod1659;
-      const withSequence = _mod1659.withSequence;
-      _mod1659;
+      const withDelay = _mod1662.withDelay;
+      _mod1662;
+      const withRepeat = _mod1662.withRepeat;
+      _mod1662;
+      const withSequence = _mod1662.withSequence;
+      _mod1662;
       let obj = timing_timing;
       const withTimingResult = obj.withTiming(0, { duration: 0 });
-      const obj2 = { duration, easing: Easing.inOut(_mod1659.Easing.ease) };
+      const obj2 = { duration, easing: Easing.inOut(_mod1662.Easing.ease) };
       const withTiming = timing_timing.withTiming;
       timing_timing;
-      Easing = _mod1659.Easing;
+      Easing = _mod1662.Easing;
       const result = set(withDelay(num2, withRepeat(withSequence(withTimingResult, withTiming(1, obj2)), diff)));
       return () => {
         const obj = startTime(token[4]);
@@ -232,8 +251,8 @@ function NewSoundSheen(startTime) {
 ({ StyleSheet: closure_4, View } = react_native);
 const SOUND_BUTTON_HEIGHT = SoundboardStyleConstants.SOUND_BUTTON_HEIGHT;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
-let module_1659 = module_1659_mod;
-let closure_8 = module_1659.createAnimatedComponent(View);
+let module_1662 = module_1662_mod;
+let closure_8 = module_1662.createAnimatedComponent(View);
 const locations = [0.3, 0.5, 0.7];
 const angleCenter = { x: 0.5, y: 0.5 };
 let c11 = 1500;
@@ -255,9 +274,9 @@ if (PlatformUtils.isIOS()) {
 size = { display: "flex", alignItems: "center", justifyContent: "center", height: 40, width: 40, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_MUTED, backgroundSize: 32, borderRadius: nativeDefault.radii.round, marginBottom: 8 };
 size1 = { position: "absolute", top: nativeDefault.space.PX_12, end: nativeDefault.space.PX_12, width: 12, height: 12, tintColor: nativeDefault.colors.WHITE };
 let closure_13 = createStyles(obj);
-module_1659 = module_1659_mod;
-let closure_14 = module_1659.createAnimatedComponent(Pressables.PressableOpacity);
-let closure_15 = { code: "(function SoundButtonTsx1(){let[animationConfig,withDelay,withSpring,interpolate,SPRING_CONFIG]=this.__closure;var _animationConfig$play,_animationConfig$pres,_animationConfig;const isNotPressed=animationConfig.sharedValues.pressed.get()===0;const isPlaying=animationConfig.sharedValues.playing.get()>0;const shouldDoPlayingAnimation=isNotPressed&&isPlaying;const playingAnimationScaleValue=withDelay((_animationConfig$play=animationConfig.playingAnimationDelay)!==null&&_animationConfig$play!==void 0?_animationConfig$play:0,withSpring(interpolate(animationConfig.sharedValues.playing.get(),[0,1],[1,animationConfig.scaleFactors.playing]),SPRING_CONFIG));const pressedAnimationScaleValue=withSpring(interpolate(animationConfig.sharedValues.pressed.get(),[0,1],[1,animationConfig.scaleFactors.pressed]),SPRING_CONFIG);const rotationScaleValue=interpolate(animationConfig.sharedValues.pressed.get(),[0,1],[0,(_animationConfig$pres=(_animationConfig=animationConfig)===null||_animationConfig===void 0?void 0:_animationConfig.pressedRotationDegrees)!==null&&_animationConfig$pres!==void 0?_animationConfig$pres:0]);return{transform:[{scale:shouldDoPlayingAnimation?playingAnimationScaleValue:pressedAnimationScaleValue},{rotate:rotationScaleValue+\"deg\"}]};})" };
+module_1662 = module_1662_mod;
+let closure_14 = module_1662.createAnimatedComponent(Pressables.PressableOpacity);
+let closure_15 = { code: "(function SoundButtonTsx1(){let[workletAnimationConfigSharedValuesPressed,workletAnimationConfigSharedValuesPlaying,withDelay,workletAnimationConfigPlayingAnimationDelay,withSpring,interpolate,workletAnimationConfigScaleFactorsPlaying,SPRING_CONFIG,workletAnimationConfigScaleFactorsPressed,workletAnimationConfigPressedRotationDegrees]=this.__closure;var _workletAnimationConf,_workletAnimationConf2;const isNotPressed=workletAnimationConfigSharedValuesPressed.get()===0;const isPlaying=workletAnimationConfigSharedValuesPlaying.get()>0;const shouldDoPlayingAnimation=isNotPressed&&isPlaying;const playingAnimationScaleValue=withDelay((_workletAnimationConf=workletAnimationConfigPlayingAnimationDelay)!==null&&_workletAnimationConf!==void 0?_workletAnimationConf:0,withSpring(interpolate(workletAnimationConfigSharedValuesPlaying.get(),[0,1],[1,workletAnimationConfigScaleFactorsPlaying]),SPRING_CONFIG));const pressedAnimationScaleValue=withSpring(interpolate(workletAnimationConfigSharedValuesPressed.get(),[0,1],[1,workletAnimationConfigScaleFactorsPressed]),SPRING_CONFIG);const rotationScaleValue=interpolate(workletAnimationConfigSharedValuesPressed.get(),[0,1],[0,(_workletAnimationConf2=workletAnimationConfigPressedRotationDegrees)!==null&&_workletAnimationConf2!==void 0?_workletAnimationConf2:0]);return{transform:[{scale:shouldDoPlayingAnimation?playingAnimationScaleValue:pressedAnimationScaleValue},{rotate:rotationScaleValue+\"deg\"}]};})" };
 let closure_18 = { code: "(function SoundButtonTsx2(){let[interpolate,progress,buttonWidth]=this.__closure;return{transform:[{translateX:interpolate(progress.get(),[0,1],[-buttonWidth,buttonWidth])}]};})" };
 const memoResult = react.memo(function SoundButtonComponent(sound) {
   let combined;

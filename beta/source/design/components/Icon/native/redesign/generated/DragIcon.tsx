@@ -1,14 +1,14 @@
-// Module ID: 6863
-// Function ID: 6864
+// Module ID: 7026
+// Function ID: 7027
 // Name: DragIcon
-// Dependencies: [19, 21, 575, 5957, 6864, 2]
+// Dependencies: [19, 21, 575, 6118, 7027, 2]
 // Exports: DragIcon
 
-// Module 6863 (DragIcon)
+// Module 7026 (DragIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 6864 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 7027 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

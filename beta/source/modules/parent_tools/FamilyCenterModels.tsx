@@ -1,12 +1,12 @@
-// Module ID: 1414
-// Function ID: 1415
+// Module ID: 1417
+// Function ID: 1418
 // Name: FamilyCenterModels
-// Dependencies: [1409, 1402, 2]
+// Dependencies: [1412, 1405, 2]
 // Exports: ensureRestrictedScheduleRecord
 
-// Module 1414 (FamilyCenterModels)
-import user from "user" /* 1402 */;
-import Record from "Record" /* 1409 */;
+// Module 1417 (FamilyCenterModels)
+import user from "user" /* 1405 */;
+import Record from "Record" /* 1412 */;
 import size from "module_2" /* 2 */;
 
 let end_time;
@@ -81,7 +81,7 @@ class ScheduleRuleRecord extends Record {
               let SUNDAY;
               const tmp6 = require;
               if (arg0 === user.DayOfWeek.MONDAY) {
-                SUNDAY = tmp6(1402).DayOfWeek.SUNDAY;
+                SUNDAY = tmp6(1405).DayOfWeek.SUNDAY;
               } else {
                 SUNDAY = arg0 - 1;
               }

@@ -10,8 +10,64 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
 
-let c0, c1, dependencyMap, importDefault;
+let dependencyMap, importDefault;
 
+function deliverStorageValue() {
+  return obj(...arguments);
+}
+let impl = function _deliverStorageValue() {
+  const obj = _asyncToGenerator(async (value, arg1) => {
+    let closure_1 = arg1;
+    let c3 = 0;
+    let c4 = 0;
+    return (async (arg0, value) => {
+      if (c4 === 2) {
+        c4 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp2 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          return { value, done: true };
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        try {
+          c4 = 2;
+          if (0 === c3) {
+            if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              return { value, done: true };
+            } else {
+              closure_2 = closure_1;
+              c3 = 1;
+              c4 = 1;
+              return { value, done: false };
+            }
+          } else if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            return { value, done: true };
+          } else {
+            closure_2(value);
+            c4 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp7) {
+          c4 = 3;
+          throw tmp7;
+        }
+      }
+    })();
+  });
+  return obj(...arguments);
+};
 function parseValue(arg0) {
   let parsed = arg0;
   if (null != arg0) {
@@ -99,12 +155,15 @@ class ProxyAsyncStorage {
       return items;
     });
   }
+  keys() {
+    return Object.keys(this.storage);
+  }
   parse(arg0) {
     let tmp;
     let tmp2;
     const self = this;
     [tmp, tmp2] = arg0;
-    self(513)(tmp2, (rawData, arg1) => {
+    const tmp3 = self(513)(tmp2, (rawData, arg1) => {
       const obj = { parsed: false, rawData };
       self.storage[arg1] = obj;
     });
@@ -113,10 +172,9 @@ class ProxyAsyncStorage {
       const secureKeys = self.secureKeys;
       if (secureKeys.has(arg1)) {
         let closure_0 = arg1;
-        let tmp = DCDStrongboxManager;
-        const result = DCDStrongboxManager.setItem(arg1, rawData);
-        result.then((result) => {
-          const tmp = result;
+        let tmp = deliverStorageValue;
+        deliverStorageValue(DCDStrongboxManager.setItem(arg1, rawData), (arg0) => {
+          const tmp = arg0;
           if (tmp) {
             const obj = self(closure_2_1[2]);
             obj.removeItem(closure_0);
@@ -146,105 +204,45 @@ class ProxyAsyncStorage {
   getAfterRefresh(arg0) {
     let closure_0 = arg0;
     const self = this;
-    return (async (arg0, value) => {
-      let parsePromise;
-      if (c0 === 2) {
-        c0 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp2 === 3) {
-        if (arg0 === 1) {
-          throw value;
-        } else if (arg0 === 2) {
-          const obj2 = { value, done: true };
-          return obj2;
-        } else {
-          return { value: "JSON", done: "+95" };
-        }
-      } else {
-        try {
-          c0 = 2;
-          if (0 === c1) {
-            if (arg0 === 1) {
-              c0 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c0 = 3;
-              const obj3 = { value, done: true };
-              return obj3;
-            } else {
-              c1 = 1;
-              c0 = 1;
-              const obj4 = { value: parsePromise.then(() => closure_1_1.get(closure_1_0)), done: false };
-              parsePromise = self.parsePromise;
-              return obj4;
-            }
-          } else if (arg0 === 1) {
-            c0 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c0 = 3;
-            const obj5 = { value, done: true };
-            return obj5;
-          } else {
-            c0 = 3;
-            const obj = { value, done: true };
-            return obj;
-          }
-        } catch (tmp5) {
-          c0 = 3;
-          throw tmp5;
-        }
-      }
+    return (async () => {
+      let c1;
+      let c2;
+      await self.parsePromise;
+      return closure_128_1.get(closure_128_0);
     })();
   }
   asyncGet(ContactSyncDMListCTADismissed, arg1, arg2) {
     let closure_0;
+    let value;
     const self = this;
     dependencyMap = ContactSyncDMListCTADismissed;
     let closure_2 = arg1;
     importDefault = arg2;
     const secureKeys = this.secureKeys;
+    const tmp = deliverStorageValue;
     if (secureKeys.has(ContactSyncDMListCTADismissed)) {
-      const value = self.getItem(ContactSyncDMListCTADismissed);
-      value.then((result) => {
-        if (null != result) {
-          const _Date = Date;
-          const timestamp = Date.now();
-          const tmp7 = parseValue(result);
-          const obj = { parsed: true, value: tmp7 };
-          self.storage[tmp] = obj;
-          const _Date2 = Date;
-          if (null != closure_0) {
-            const obj2 = AppStartPerformanceDefault;
-            obj2.mark("\u{1F4BE}", tmp10, tmp9);
-          }
-          closure_2(tmp7);
-        } else {
-          closure_2(null);
-        }
-      });
+      value = self.getItem(ContactSyncDMListCTADismissed);
     } else {
-      const tmp = importDefault;
       let obj = react_nativeDefault;
-      const value2 = obj.getItem(ContactSyncDMListCTADismissed);
-      value2.then((result) => {
-        if (null != result) {
-          const _Date = Date;
-          const timestamp = Date.now();
-          const tmp7 = parseValue(result);
-          const obj = { parsed: true, value: tmp7 };
-          self.storage[tmp] = obj;
-          const _Date2 = Date;
-          if (null != closure_0) {
-            const obj2 = AppStartPerformanceDefault;
-            obj2.mark("\u{1F4BE}", tmp10, tmp9);
-          }
-          closure_2(tmp7);
-        } else {
-          closure_2(null);
-        }
-      });
+      value = obj.getItem(ContactSyncDMListCTADismissed);
     }
+    tmp(value, (arg0) => {
+      if (null != arg0) {
+        const _Date = Date;
+        const timestamp = Date.now();
+        const tmp7 = parseValue(arg0);
+        const obj = { parsed: true, value: tmp7 };
+        self.storage[tmp] = obj;
+        const _Date2 = Date;
+        if (null != closure_0) {
+          const obj2 = AppStartPerformanceDefault;
+          obj2.mark("\u{1F4BE}", tmp10, tmp9);
+        }
+        closure_2(tmp7);
+      } else {
+        closure_2(null);
+      }
+    });
   }
   asyncGetRaw(arg0, arg1) {
     let item;
@@ -349,15 +347,15 @@ class ProxyAsyncStorage {
   }
 }
 const prototype = ProxyAsyncStorage.prototype;
-let obj = Object.create(ProxyAsyncStorage.prototype);
+impl = Object.create(ProxyAsyncStorage.prototype);
 const promise = new Promise((parseResolve) => {
   obj.parseResolve = parseResolve;
 });
-obj.parsePromise = promise;
-obj.storage = {};
+impl.parsePromise = promise;
+impl.storage = {};
 const set = new Set();
-obj.secureKeys = set;
-obj.hasLoaded = false;
+impl.secureKeys = set;
+impl.hasLoaded = false;
 let result = size.fileFinishedImporting("../discord_common/js/packages/storage/native/Storage.tsx");
 
-export const impl = obj;
+export { impl };

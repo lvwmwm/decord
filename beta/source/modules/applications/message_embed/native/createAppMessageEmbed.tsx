@@ -1,38 +1,38 @@
-// Module ID: 12961
-// Function ID: 12962
+// Module ID: 13423
+// Function ID: 13424
 // Name: createAppMessageEmbed
-// Dependencies: [32, 1389, 7800, 2171, 1505, 12962, 7668, 12963, 8446, 1113, 12964, 12272, 7799, 12271, 12965, 12967, 1416, 1382, 12968, 12281, 7694, 8316, 5827, 1632, 12414, 7701, 5952, 1257, 2]
+// Dependencies: [32, 1392, 7968, 2174, 1508, 13424, 7833, 13425, 8616, 1114, 13426, 11198, 7967, 11197, 13427, 13429, 1419, 1384, 13430, 11191, 7859, 8483, 5989, 1635, 12880, 7866, 6113, 1258, 2]
 // Exports: createAppMessageEmbed, getAppLinkGateResult, handleTapAppMessageEmbed
 
-// Module 12961 (createAppMessageEmbed)
-import intl7 from "intl" /* 1113 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import URLUtilsDefault from "URLUtils" /* 1382 */;
-import AvatarUtils from "AvatarUtils" /* 1416 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
-import KeyboardTypes from "KeyboardTypes" /* 1632 */;
-import ChatInputUtils from "ChatInputUtils" /* 5827 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import ApplicationActionCreators from "ApplicationActionCreators" /* 7668 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import ClipboardUtils from "ClipboardUtils" /* 7701 */;
-import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7799 */;
-import ApplicationAssetsStore2 from "ApplicationAssetsStore" /* 7800 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
-import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8446 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 12271 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 12272 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 12281 */;
-import ApplicationUtils from "ApplicationUtils" /* 12414 */;
-import CodedLinksConstants from "CodedLinksConstants" /* 12962 */;
-import ContentClassificationVisibility from "ContentClassificationVisibility" /* 12963 */;
-import CodedLinksTypes from "CodedLinksTypes" /* 12964 */;
-import getPlayInContext from "getPlayInContext" /* 12965 */;
-import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 12967 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 12968 */;
+// Module 13423 (createAppMessageEmbed)
+import intl7 from "intl" /* 1114 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import URLUtilsDefault from "URLUtils" /* 1384 */;
+import AvatarUtils from "AvatarUtils" /* 1419 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1508 */;
+import KeyboardTypes from "KeyboardTypes" /* 1635 */;
+import ChatInputUtils from "ChatInputUtils" /* 5989 */;
+import ToastUtils from "ToastUtils" /* 6113 */;
+import ApplicationActionCreators from "ApplicationActionCreators" /* 7833 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import ClipboardUtils from "ClipboardUtils" /* 7866 */;
+import ApplicationAssetUtils from "ApplicationAssetUtils" /* 7967 */;
+import ApplicationAssetsStore2 from "ApplicationAssetsStore" /* 7968 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8483 */;
+import getEmbedThemeColorsDefault from "getEmbedThemeColors" /* 8616 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 11191 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 11197 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 11198 */;
+import ApplicationUtils from "ApplicationUtils" /* 12880 */;
+import CodedLinksConstants from "CodedLinksConstants" /* 13424 */;
+import ContentClassificationVisibility from "ContentClassificationVisibility" /* 13425 */;
+import CodedLinksTypes from "CodedLinksTypes" /* 13426 */;
+import getPlayInContext from "getPlayInContext" /* 13427 */;
+import nativeAppMessageEmbedUtil from "nativeAppMessageEmbedUtil" /* 13429 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 13430 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import UserStore from "UserStore" /* 1389 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
+import UserStore from "UserStore" /* 1392 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
 import size from "module_2" /* 2 */;
 
 const ApplicationAssetsStore = ApplicationAssetsStore2;
@@ -70,16 +70,16 @@ export function getAppLinkGateResult(appId) {
       let stringResult;
       const baseColors = getEmbedThemeColorsDefault(theme).baseColors;
       if (contentClassificationVisibility === ContentClassificationVisibility.ContentClassificationVisibility.BLOCK_UNDERAGE) {
-        const intl2 = tmp3(1113).intl;
-        stringResult = intl2.string(tmp3(1113).t.LPOzxB);
+        const intl2 = tmp3(1114).intl;
+        stringResult = intl2.string(tmp3(1114).t.LPOzxB);
       } else {
-        const intl = tmp3(1113).intl;
-        stringResult = intl.string(tmp3(1113).t.NIZyKq);
+        const intl = tmp3(1114).intl;
+        stringResult = intl.string(tmp3(1114).t.NIZyKq);
       }
       const obj2 = { state: "blocked", model: obj3 };
       obj3 = { displayType: CodedLinksTypes.AppMessageEmbedDisplayType.BLOCKED, appId: "", messageId: message.id, title: null, header: intl3.string(intl7.t.bZBN64), info: stringResult, tagline: null, iconSrc: null, staticBannerSrc: null, bannerRatio: "bot", actions: [], embedUrl: null, extendedType: CodedLinkExtendedType.APP_MESSAGE_EMBED, gradientColors: [], type: null, headerText: null };
       const merged = Object.assign(baseColors);
-      intl3 = tmp3(1113).intl;
+      intl3 = tmp3(1114).intl;
       obj4 = obj2;
     } else {
       obj4 = { state: "display", app: application };
@@ -125,9 +125,9 @@ export function createAppMessageEmbed(arg0) {
     let formatToPlainStringResult;
     let obj10;
     if (maxParticipants > 0) {
-      const intl2 = tmp2(1113).intl;
+      const intl2 = tmp2(1114).intl;
       const obj2 = { count: maxParticipants };
-      formatToPlainStringResult = intl2.formatToPlainString(tmp2(1113).t.z8EAJW, obj2);
+      formatToPlainStringResult = intl2.formatToPlainString(tmp2(1114).t.z8EAJW, obj2);
     }
     const items = [];
     const tmp2Result9 = getFrameSurfaces;
@@ -136,7 +136,7 @@ export function createAppMessageEmbed(arg0) {
       if (canOpenFrameResult) {
         const push2 = items.push;
         const obj3 = { id: "play_frame", label: intl6.string(intl7.t.RscU7I) };
-        intl6 = tmp2(1113).intl;
+        intl6 = tmp2(1114).intl;
         push2(obj3);
       } else {
         const tmp2Result10 = getPlayInContext;
@@ -144,15 +144,15 @@ export function createAppMessageEmbed(arg0) {
         const isCurrentlyInInstance = playInContext.isCurrentlyInInstance;
         if (playInContext.canLaunchInChannel) {
           let stringResult;
-          const string = tmp2(1113).intl.string;
+          const string = tmp2(1114).intl.string;
           if (isCurrentlyInInstance) {
-            const intl5 = tmp2(1113).intl;
-            stringResult = intl5.string(tmp2(1113).t.DPfdsq);
+            const intl5 = tmp2(1114).intl;
+            stringResult = intl5.string(tmp2(1114).t.DPfdsq);
           } else {
             stringResult = tmp12;
             if (null != tmp10) {
-              const intl4 = tmp2(1113).intl;
-              stringResult = intl4.string(tmp2(1113).t.VJlc0S);
+              const intl4 = tmp2(1114).intl;
+              stringResult = intl4.string(tmp2(1114).t.VJlc0S);
             }
           }
           const obj4 = { id: "play_in_channel", label: stringResult, disabled: isCurrentlyInInstance };
@@ -160,7 +160,7 @@ export function createAppMessageEmbed(arg0) {
         } else {
           const push = items.push;
           const obj5 = { id: "play_in_dm", label: intl3.string(intl7.t.JeK1Wg) };
-          intl3 = tmp2(1113).intl;
+          intl3 = tmp2(1114).intl;
           push(obj5);
         }
       }
@@ -212,8 +212,8 @@ export function createAppMessageEmbed(arg0) {
     }
     obj10 = { bannerRatio: "bot", staticBannerSrc: null };
   }
-  const intl = tmp2(1113).intl;
-  formatToPlainStringResult = intl.string(tmp2(1113).t.RjceQU);
+  const intl = tmp2(1114).intl;
+  formatToPlainStringResult = intl.string(tmp2(1114).t.RjceQU);
 }
 export function handleTapAppMessageEmbed(appId) {
   let items;

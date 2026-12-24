@@ -1,18 +1,18 @@
-// Module ID: 1235
-// Function ID: 1236
+// Module ID: 1236
+// Function ID: 1237
 // Name: user_settings/UserSettingsUtils
-// Dependencies: [32, 1081, 1071, 1197, 1234, 1236, 1198, 1226, 12, 2]
+// Dependencies: [32, 1081, 1071, 1198, 1235, 1237, 1199, 1227, 12, 2]
 // Exports: b64ToPreloadedUserSettingsProto, b64ToProtoWithType, mergeTopLevelFields, mutateUserChannelSettings, mutateUserChannelSettingsInternal, mutateUserGuildSettings, mutateUserGuildSettingsInternal, protoToB64, protoToB64WithType, runMigrations, serializeUsageHistory
 
-// Module 1235 (user_settings/UserSettingsUtils)
+// Module 1236 (user_settings/UserSettingsUtils)
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import _mod1198 from "module_1198" /* 1198 */;
-import user_settings_shared from "user_settings_shared" /* 1226 */;
-import frecency_user_settings from "frecency_user_settings" /* 1234 */;
-import ProtoUtils from "ProtoUtils" /* 1236 */;
+import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
+import _mod1199 from "module_1199" /* 1199 */;
+import user_settings_shared from "user_settings_shared" /* 1227 */;
+import frecency_user_settings from "frecency_user_settings" /* 1235 */;
+import ProtoUtils from "ProtoUtils" /* 1237 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -79,14 +79,14 @@ export function mergeTopLevelFields(ProtoClass, proto, proto2) {
     let obj2 = nextResult;
     if ("message" === nextResult.kind) {
       let tmp13 = require;
-      if (obj2.repeat === _mod1198.RepeatType.NO) {
+      if (obj2.repeat === _mod1199.RepeatType.NO) {
         let localName = obj2.localName;
         let tmp6 = proto2[localName];
         if (null != tmp6) {
           let TResult = obj2.T();
           let fromBinary = TResult.fromBinary;
           let toBinaryResult = TResult.toBinary(tmp7);
-          obj[tmp5] = fromBinary(toBinaryResult, tmp13(1236).BINARY_READ_OPTIONS);
+          obj[tmp5] = fromBinary(toBinaryResult, tmp13(1237).BINARY_READ_OPTIONS);
         }
       }
     }
@@ -112,7 +112,7 @@ export function mutateUserGuildSettings(guilds, arg1, fn) {
   }
   return fn(guilds.guilds[tmp3]);
 }
-export function mutateUserGuildSettingsInternal(guilds, arg1, f89645) {
+export function mutateUserGuildSettingsInternal(guilds, arg1, f90905) {
   let tmp = arg1;
   const tmp2 = null != arg1 && "null" !== tmp;
   if (!tmp2) {
@@ -123,7 +123,7 @@ export function mutateUserGuildSettingsInternal(guilds, arg1, f89645) {
     const GuildSettings = preloaded_user_settings.GuildSettings;
     guilds[tmp] = GuildSettings.create();
   }
-  return f89645(guilds.guilds[tmp]);
+  return f90905(guilds.guilds[tmp]);
 }
 export function mutateUserChannelSettings(guilds, arg1, id, fn) {
   if (null == guilds.guilds) {
@@ -148,13 +148,13 @@ export function mutateUserChannelSettings(guilds, arg1, id, fn) {
   }
   return fn(guilds.guilds[tmp3].channels[id]);
 }
-export function mutateUserChannelSettingsInternal(channels, arg1, f89645) {
+export function mutateUserChannelSettingsInternal(channels, arg1, f90905) {
   if (!(arg1 in channels.channels)) {
     channels = channels.channels;
     const ChannelSettings = preloaded_user_settings.ChannelSettings;
     channels[arg1] = ChannelSettings.create();
   }
-  return f89645(channels.channels[arg1]);
+  return f90905(channels.channels[arg1]);
 }
 export function runMigrations(proto, arg1) {
   if (null == proto.versions) {

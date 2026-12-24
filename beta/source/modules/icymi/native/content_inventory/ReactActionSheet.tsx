@@ -1,24 +1,24 @@
-// Module ID: 18992
-// Function ID: 18993
+// Module ID: 19397
+// Function ID: 19398
 // Name: ReactActionSheet
-// Dependencies: [5, 32, 19, 17, 7654, 1392, 21, 1113, 5244, 575, 11553, 8458, 6866, 9528, 8702, 8998, 11115, 5411, 9105, 1500, 7709, 5762, 10621, 5409, 5304, 18987, 5958, 1416, 6970, 5299, 8106, 5969, 18940, 2]
+// Dependencies: [5, 32, 19, 17, 7817, 1395, 21, 1114, 5396, 575, 11973, 8628, 7029, 9719, 8878, 9185, 11547, 5537, 9296, 1503, 7874, 5923, 10814, 5535, 5429, 19392, 6119, 1419, 7133, 5596, 8271, 6130, 19345, 2]
 // Exports: default, getStatusReplyContent
 
-// Module 18992 (ReactActionSheet)
+// Module 19397 (ReactActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl6 from "intl" /* 1113 */;
-import EmojiConstants from "EmojiConstants" /* 1392 */;
-import ActionSheetConstants from "ActionSheetConstants" /* 7654 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8458 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8998 */;
-import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11553 */;
-import ICYMIContext from "ICYMIContext" /* 18940 */;
+import intl6 from "intl" /* 1114 */;
+import EmojiConstants from "EmojiConstants" /* 1395 */;
+import ActionSheetConstants from "ActionSheetConstants" /* 7817 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8628 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9185 */;
+import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11973 */;
+import ICYMIContext from "ICYMIContext" /* 19345 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -122,7 +122,7 @@ function ReactActionSheetBase(content) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -159,7 +159,7 @@ function ReactActionSheetBase(content) {
             closure_128_5(false);
             closure_128_8("");
             sendMessage = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp9) {
           sendMessage = 3;
@@ -184,7 +184,7 @@ function ReactActionSheetBase(content) {
           } else if (arg0 === 2) {
             return { value, done: true };
           } else {
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else {
           try {
@@ -217,7 +217,7 @@ function ReactActionSheetBase(content) {
             } else {
               closure_1_5(false);
               c3 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } catch (tmp8) {
             c3 = 3;
@@ -415,10 +415,10 @@ export function getStatusReplyContent(reply) {
   }
   if (null != attachments) {
     if (attachments.length > 0) {
-      const intl2 = tmp5(1113).intl;
+      const intl2 = tmp5(1114).intl;
       const _HermesInternal2 = HermesInternal;
       const obj3 = { attachmentsCount: attachments.length };
-      items.push("> -# *" + intl2.formatToPlainString(tmp5(1113).t["JiNPo+"], obj3) + "*");
+      items.push("> -# *" + intl2.formatToPlainString(tmp5(1114).t["JiNPo+"], obj3) + "*");
     }
   }
   items.push(reply);

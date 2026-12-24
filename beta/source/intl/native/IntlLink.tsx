@@ -1,16 +1,16 @@
-// Module ID: 9922
-// Function ID: 9923
+// Module ID: 10113
+// Function ID: 10114
 // Name: IntlLink
-// Dependencies: [19, 21, 5244, 575, 5258, 5950, 2074, 1188, 2]
+// Dependencies: [19, 21, 5396, 575, 5410, 6111, 2077, 1189, 2]
 // Exports: IntlLink
 
-// Module 9922 (IntlLink)
+// Module 10113 (IntlLink)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef2074 from "module_2074" /* 2074 */;
-import LinkingDefault from "Linking" /* 5950 */;
+import _modDef2077 from "module_2077" /* 2077 */;
+import LinkingDefault from "Linking" /* 6111 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -34,12 +34,12 @@ export function IntlLink(target) {
   target = target.target;
   const children = target.children;
   const tmp = target;
-  const tmp3 = closure_5(react.useContext(target(5258).AccessibilityPreferencesContext).alwaysShowLinkDecorations);
+  const tmp3 = closure_5(react.useContext(target(5410).AccessibilityPreferencesContext).alwaysShowLinkDecorations);
   if (typeof target === "string") {
     fn = function y() {
       const openURL = LinkingDefault.openURL;
       LinkingDefault;
-      const obj = _modDef2074;
+      const obj = _modDef2077;
       return openURL(obj.sanitizeUrl(target));
     };
     str = "link";
@@ -59,5 +59,5 @@ export function IntlLink(target) {
       }
     }
   }
-  return jsx(tmp(1188).LegacyText, { accessible: true, accessibilityRole: str, onPress: fn, style: tmp3.link, children });
+  return jsx(tmp(1189).LegacyText, { accessible: true, accessibilityRole: str, onPress: fn, style: tmp3.link, children });
 }

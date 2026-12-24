@@ -1,10 +1,10 @@
-// Module ID: 17363
-// Function ID: 17364
+// Module ID: 17790
+// Function ID: 17791
 // Name: MobileQuestBarStandardCtaExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1456, 2]
 
-// Module 17363 (MobileQuestBarStandardCtaExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 17790 (MobileQuestBarStandardCtaExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-11-mobile-quest-bar-standard-cta", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

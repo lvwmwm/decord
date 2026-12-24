@@ -1,28 +1,28 @@
-// Module ID: 18969
-// Function ID: 18970
+// Module ID: 19374
+// Function ID: 19375
 // Name: ICYMIJoinGuildsScreen
-// Dependencies: [5, 32, 19, 17, 5245, 5115, 18968, 1071, 21, 18939, 575, 6708, 10799, 1659, 5788, 7426, 504, 1416, 8843, 5958, 6866, 5762, 5776, 7683, 1113, 1634, 16374, 8998, 5953, 5809, 18954, 7627, 2]
+// Dependencies: [5, 32, 19, 17, 5397, 5260, 19373, 1071, 21, 19344, 575, 6871, 10993, 1662, 5949, 7589, 504, 1419, 9029, 6119, 7029, 5923, 5937, 7848, 1114, 1637, 16814, 9185, 6114, 5971, 19359, 7790, 2]
 // Exports: default
 
-// Module 18969 (ICYMIJoinGuildsScreen)
+// Module 19374 (ICYMIJoinGuildsScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import GuildIcon from "GuildIcon" /* 6708 */;
-import ClipViewDefault from "ClipView" /* 8843 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8998 */;
-import ServerIcon2 from "ServerIcon" /* 10799 */;
-import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16374 */;
-import ICYMIInfoModalTypes from "ICYMIInfoModalTypes" /* 18954 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import GuildIcon from "GuildIcon" /* 6871 */;
+import ClipViewDefault from "ClipView" /* 9029 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9185 */;
+import ServerIcon2 from "ServerIcon" /* 10993 */;
+import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16814 */;
+import ICYMIInfoModalTypes from "ICYMIInfoModalTypes" /* 19359 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import ICYMIPopularGuildsStore from "ICYMIPopularGuildsStore" /* 18968 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import ICYMIPopularGuildsStore from "ICYMIPopularGuildsStore" /* 19373 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 18939 */;
+import createICYMIStyles from "createICYMIStyles" /* 19344 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;
@@ -73,7 +73,7 @@ function SelectedServersRow(selectedGuilds) {
   let tmp12;
   let tmp13;
   let tmp14;
-  let tmp9Result;
+  let tmp7Result;
   selectedGuilds = selectedGuilds.selectedGuilds;
   first = undefined;
   dependencyMap = undefined;
@@ -104,13 +104,15 @@ function SelectedServersRow(selectedGuilds) {
       closure_2(selectedGuilds.length);
     }
   }, items1);
+  const length = selectedGuilds.length;
+  const PX_24 = first(575).space.PX_24;
   const items2 = [closure_17, , , , ];
-  const useAnimatedStyle = selectedGuilds(1659).useAnimatedStyle;
-  const tmp8 = selectedGuilds(1659);
-  items2[1] = selectedGuilds(5788).withTiming;
-  items2[2] = selectedGuilds;
+  const useAnimatedStyle = selectedGuilds(1662).useAnimatedStyle;
+  selectedGuilds(1662);
+  items2[1] = selectedGuilds(5949).withTiming;
+  items2[2] = length;
   items2[3] = 50;
-  items2[4] = first(575);
+  items2[4] = PX_24;
   let c0;
   let c1;
   let c2;
@@ -121,32 +123,32 @@ function SelectedServersRow(selectedGuilds) {
       let num2;
       let num3;
       let num = 0;
-      if (_undefined.length > 0) {
+      if (c1 > 0) {
         num = 1;
       }
       const obj = { opacity: _undefined(num), height: _undefined(num2), marginTop: _undefined(num3) };
       num2 = 0;
-      if (_undefined.length > 0) {
+      if (c1 > 0) {
         num2 = c2;
       }
       num3 = 0;
-      if (_undefined.length > 0) {
-        num3 = _undefined2.space.PX_24;
+      if (c1 > 0) {
+        num3 = c3;
       }
       return obj;
     }
   }
   const items3 = [tmp11, tmp12, tmp13, tmp14];
   ICYMIJoinGuildsScreenTsx1.__closure = items3;
-  ICYMIJoinGuildsScreenTsx1.__workletHash = 3416613751694;
+  ICYMIJoinGuildsScreenTsx1.__workletHash = 12011698191145;
   ICYMIJoinGuildsScreenTsx1.__initData = tmp10;
   const animatedStyle = useAnimatedStyle(ICYMIJoinGuildsScreenTsx1);
-  let obj = { style: items4, children: closure_12(tmp9Result, obj2) };
+  let obj = { style: items4, children: closure_12(tmp7Result, obj2) };
   items4 = [tmp.selectedServersRowContainer, animatedStyle];
-  const View = tmp9(1659).View;
+  const View = tmp7(1662).View;
   let num = 3;
   obj2 = { ref, sections: items5, insetStart: first(575).space.PX_24, insetEnd: first(575).space.PX_12, renderItem: callback, estimatedListSize: "windowSize", itemSize: 50 + first(575).space.PX_12, horizontal: true, listId: "selected-servers-list", showsHorizontalScrollIndicator: false };
-  tmp9Result = first(7426);
+  tmp7Result = first(7589);
   if (selectedGuilds.length >= 3) {
     let num2 = 1;
     num = selectedGuilds.length + 1;
@@ -182,13 +184,13 @@ function CutoutGuildBanner(guild) {
   }
   const obj3 = { style: tmp.bannerImage, children: items3 };
   const obj4 = { cutouts: items1, children: tmp11Result };
-  size = { shape: guild(8843).CutoutShape.RoundedRect, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
+  size = { shape: guild(9029).CutoutShape.RoundedRect, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
   items1 = [size];
   const tmp13 = ClipViewDefault;
   const tmp9 = closure_13;
   if (null != guild.banner) {
     const obj5 = { style: tmp.bannerImage, source: animatableSourceWithFallback, resizeMode: "cover" };
-    tmp11Result = tmp11(tmp12(5958), obj5);
+    tmp11Result = tmp11(tmp12(6119), obj5);
   } else {
     const obj6 = { style: items2 };
     items2 = [, ];
@@ -196,7 +198,7 @@ function CutoutGuildBanner(guild) {
     tmp11Result = tmp11(tmp10, obj6);
   }
   items3 = [closure_12(tmp13, obj4), ];
-  const obj7 = { style: items4, guild, size: guild(6708).GuildIconSizes.LARGE, animate: !stateFromStores };
+  const obj7 = { style: items4, guild, size: guild(6871).GuildIconSizes.LARGE, animate: !stateFromStores };
   items4 = [, ];
   ({ guildIcon: arr5[0], guildIconBorder: arr5[1] } = tmp);
   const tmp12Result = GuildIconDefault;
@@ -220,29 +222,29 @@ function FeaturedServer(guild) {
     handlePress(guild);
   }, items1);
   const obj2 = { underlayColor: tmp.pressableUnderlayColor.backgroundColor, unstable_pressDelay: 50, style: tmp.featuredServerContainer, onPress: callback, children: null };
-  const PressableHighlight = guild(6866).PressableHighlight;
+  const PressableHighlight = guild(7029).PressableHighlight;
   const items2 = [closure_12(CutoutGuildBanner, { guild }), ];
   const obj3 = { style: tmp.featuredServerInnerContainer, children: null };
   const items3 = [, , ];
   const obj4 = { maxFontSizeMultiplier: 1, style: tmp.featuredServerTitle, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: guild.name };
-  items3[0] = closure_12(guild(5762).Text, obj4);
+  items3[0] = closure_12(guild(5923).Text, obj4);
   const obj5 = { maxFontSizeMultiplier: 1, lineClamp: 2, variant: "body-xs/normal", color: "text-default", children: guild.description };
-  items3[1] = closure_12(guild(5762).Text, obj5);
+  items3[1] = closure_12(guild(5923).Text, obj5);
   const obj6 = { style: tmp.buttonContainer, children: null };
   const obj7 = { accessibilityHint: "checkbox", accessibilityState: { checked: selected }, disabled: stateFromStores, icon: tmp7Result, text: null, size: "sm", onPress: null, variant: null, grow: true };
   tmp7Result = undefined;
-  const Button = guild(5776).Button;
+  const Button = guild(5937).Button;
   if (selected) {
     const obj8 = { size: "sm", color: handlePress(575).colors.CONTROL_CONNECTED_TEXT_DEFAULT };
-    const CircleCheckIcon = tmp2(7683).CircleCheckIcon;
+    const CircleCheckIcon = tmp2(7848).CircleCheckIcon;
     tmp7Result = tmp7(CircleCheckIcon, obj8);
   }
   if (stateFromStores) {
     let stringResult;
     let str;
     if (!loading) {
-      const intl = tmp2(1113).intl;
-      stringResult = intl.string(tmp2(1113).t.cEnaWx);
+      const intl = tmp2(1114).intl;
+      stringResult = intl.string(tmp2(1114).t.cEnaWx);
     }
     obj7.text = stringResult;
     obj7.onPress = callback;
@@ -259,9 +261,9 @@ function FeaturedServer(guild) {
     obj2.children = items2;
     return closure_13(PressableHighlight, obj2);
   }
-  const intl2 = tmp2(1113).intl;
+  const intl2 = tmp2(1114).intl;
   const string = intl2.string;
-  const t = tmp2(1113).t;
+  const t = tmp2(1114).t;
   if (selected) {
     stringResult1 = string(t["TwueC+"]);
   } else {
@@ -297,7 +299,7 @@ let closure_15 = createICYMIStyles.createICYMIStyles((margin) => {
   ({ borderRadius: nativeDefault.radii.md });
   return obj;
 });
-let closure_17 = { code: "(function ICYMIJoinGuildsScreenTsx1(){let[withTiming,selectedGuilds,SELECTED_SERVER_SIZE_WITH_BORDER,tokens]=this.__closure;return{opacity:withTiming(selectedGuilds.length>0?1:0),height:withTiming(selectedGuilds.length>0?SELECTED_SERVER_SIZE_WITH_BORDER:0),marginTop:withTiming(selectedGuilds.length>0?tokens.space.PX_24:0)};})" };
+let closure_17 = { code: "(function ICYMIJoinGuildsScreenTsx1(){let[withTiming,workletSelectedGuildsLength,SELECTED_SERVER_SIZE_WITH_BORDER,workletTokensSpacePx24]=this.__closure;return{opacity:withTiming(workletSelectedGuildsLength>0?1:0),height:withTiming(workletSelectedGuildsLength>0?SELECTED_SERVER_SIZE_WITH_BORDER:0),marginTop:withTiming(workletSelectedGuildsLength>0?workletTokensSpacePx24:0)};})" };
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/icymi/native/info_modal/ICYMIJoinGuildsScreen.tsx");
 
@@ -386,7 +388,7 @@ export default function ICYMIJoinGuildsScreen() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -471,7 +473,7 @@ export default function ICYMIJoinGuildsScreen() {
           const obj20 = stateFromStoresArray1(stateFromStores[29]);
           obj20.popWithKey(stateFromStoresArray(stateFromStores[30]).ICYMI_INFO_MODAL_KEY);
           stateFromStores = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp33) {
         stateFromStores = 3;

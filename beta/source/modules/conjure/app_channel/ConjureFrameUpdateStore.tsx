@@ -1,18 +1,22 @@
-// Module ID: 19571
-// Function ID: 19572
+// Module ID: 19895
+// Function ID: 19896
 // Name: ConjureFrameUpdateStore
-// Dependencies: [5434, 504, 572, 2]
+// Dependencies: [5577, 5578, 504, 572, 2]
 // Exports: useConjureFrameUpdateAvailable
 
-// Module 19571 (ConjureFrameUpdateStore)
+// Module 19895 (ConjureFrameUpdateStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import FramesStore from "FramesStore" /* 5434 */;
+import FramesStore from "FramesStore" /* 5577 */;
+import FramesConstants from "FramesConstants" /* 5578 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
+let c3;
+let closure_4;
+({ FRAME_HOST_STATE_MAX_AGE_MS: c3, isLaunched: closure_4 } = FramesConstants);
 const map = new Map();
 const set = new Set();
 const Store = get_initializedDefault.Store;
@@ -65,9 +69,18 @@ let obj = {
     return flag;
   },
   FRAME_LAUNCH: function handleFrameLaunch(frameId) {
+    let diff;
     frameId = frameId.frameId;
-    const result = map.set(frameId, Date.now());
-    return set.delete(frameId);
+    const frame = FramesStore.getFrame(frameId);
+    const proxyTicketForRefresh = null != frame && React3(frame) && frame.data.proxyTicketForRefresh;
+    const timestamp = Date.now();
+    if (proxyTicketForRefresh) {
+      diff = timestamp;
+    } else {
+      diff = timestamp - _false;
+    }
+    const result = set(frameId, diff);
+    return map.set.delete(frameId);
   },
   FRAME_STOP: function handleFrameStop(frameId) {
     frameId = frameId.frameId;
@@ -75,9 +88,18 @@ let obj = {
     return set.delete(frameId);
   },
   FRAME_UPDATE_PROXY_TICKET: function handleProxyTicketUpdate(frameId) {
+    let diff;
     frameId = frameId.frameId;
-    const result = map.set(frameId, Date.now());
-    return set.delete(frameId);
+    const frame = FramesStore.getFrame(frameId);
+    const proxyTicketForRefresh = null != frame && React3(frame) && frame.data.proxyTicketForRefresh;
+    const timestamp = Date.now();
+    if (proxyTicketForRefresh) {
+      diff = timestamp;
+    } else {
+      diff = timestamp - _false;
+    }
+    const result = set(frameId, diff);
+    return map.set.delete(frameId);
   }
 };
 const conjureFrameUpdateStore = new ConjureFrameUpdateStore(DispatcherDefault, obj);

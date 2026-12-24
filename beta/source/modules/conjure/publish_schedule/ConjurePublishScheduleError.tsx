@@ -1,9 +1,9 @@
-// Module ID: 15203
-// Function ID: 15204
+// Module ID: 11294
+// Function ID: 11295
 // Name: ConjurePublishScheduleError
 // Dependencies: [2]
 
-// Module 15203 (ConjurePublishScheduleError)
+// Module 11294 (ConjurePublishScheduleError)
 import size from "module_2" /* 2 */;
 
 class ConjurePublishScheduleError extends Error {

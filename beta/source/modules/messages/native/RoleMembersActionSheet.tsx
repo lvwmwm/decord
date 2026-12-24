@@ -1,22 +1,22 @@
-// Module ID: 12165
-// Function ID: 12166
+// Module ID: 12622
+// Function ID: 12623
 // Name: RoleMembersActionSheet
-// Dependencies: [19, 17, 5245, 7801, 5150, 21, 5244, 575, 11, 7632, 504, 7630, 1188, 5762, 7653, 12166, 2]
+// Dependencies: [19, 17, 5397, 7969, 5303, 21, 5396, 575, 11, 7795, 504, 7793, 1189, 5923, 7816, 12623, 2]
 // Exports: default
 
-// Module 12165 (RoleMembersActionSheet)
+// Module 12622 (RoleMembersActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import GuildRoleMemberActionCreators from "GuildRoleMemberActionCreators" /* 7632 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7801 */;
+import native from "native" /* 1189 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import GuildRoleMemberActionCreators from "GuildRoleMemberActionCreators" /* 7795 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7969 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import GuildRoleStore from "GuildRoleStore" /* 5150 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import GuildRoleStore from "GuildRoleStore" /* 5303 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -79,7 +79,7 @@ export default function RoleMembersActionSheet(guildId) {
   const tmp9 = roleId;
   let obj3 = roleId(11);
   const result = obj3.castGuildIdAsEveryoneGuildRoleId(guildId);
-  const tmp11 = roleId(7630)(guildId);
+  const tmp11 = roleId(7793)(guildId);
   let tmp12 = null;
   if (roleId !== result) {
     let tmp13;
@@ -96,9 +96,9 @@ export default function RoleMembersActionSheet(guildId) {
   let tmp16Result = null;
   if (null != stateFromStores) {
     let obj4 = { scrollable: true, header: tmp14, children: closure_8(tmp9Result, obj5) };
-    const BottomSheet = tmp3(7653).BottomSheet;
+    const BottomSheet = tmp3(7816).BottomSheet;
     obj5 = { guildId, channelId, roleId, headerShown: false, inActionSheet: true, disableStickySections: true, disableThemedGradient: true };
-    tmp9Result = tmp9(12166);
+    tmp9Result = tmp9(12623);
     if (channelId == null) {
       channelId = EVERYONE_CHANNEL_ID;
     }

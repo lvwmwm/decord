@@ -1,18 +1,18 @@
-// Module ID: 20018
-// Function ID: 20019
+// Module ID: 20345
+// Function ID: 20346
 // Name: useLaunchPadGesture
-// Dependencies: [19, 11880, 5415, 1634, 7024, 1381, 13021, 11695, 1712, 5673, 2]
+// Dependencies: [19, 12301, 5541, 1637, 7187, 5834, 1383, 13484, 12115, 1715, 2]
 // Exports: default
 
-// Module 20018 (useLaunchPadGesture)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11695 */;
-import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 13021 */;
+// Module 20345 (useLaunchPadGesture)
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import HapticUtils from "HapticUtils" /* 5834 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12115 */;
+import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 13484 */;
 import react from "react" /* 19 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 11880 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 12301 */;
 import size from "module_2" /* 2 */;
 
 let set, set2;
@@ -27,9 +27,9 @@ let metroRequire;
 let unpackModuleId;
 ({ LAUNCH_PAD_EDGE_GESTURE_AFFORDANCE: closure_4, LAUNCH_PAD_END_TRANSLATION_THRESHOLD: hasOwnProperty, LAUNCH_PAD_END_VELOCITY_THRESHOLD: metroRequire, LAUNCH_PAD_PULL_TAB_HEIGHT: metroImportDefault, LAUNCH_PAD_PULL_TAB_HIT_SLOP: metroImportAll, LAUNCH_PAD_PULL_TAB_SCALE_FACTOR: c9, LAUNCH_PAD_PULL_TAB_WIDTH: c10, LaunchPadTypes: unpackModuleId } = LaunchPadConstants);
 let closure_12 = { code: "(function useLaunchPadGestureTsx1(event){let[gestureState,launchPadSharedState]=this.__closure;const{x:x,y:y}=event.changedTouches[0];gestureState.set({active:false,initialLaunchPadPosition:launchPadSharedState.get(),initialPullTabPosition:0,initialTouchX:x,initialTouchY:y,positionOffsetX:0,positionOffsetY:0,startTime:Date.now(),requiresPop:launchPadSharedState.get()===0,startShown:!(launchPadSharedState.get()===0)});})" };
-let closure_13 = { code: "(function useLaunchPadGestureTsx2(event,manager){let[gestureState,State,getWindowDimensionsWorklet,launchPadType,LaunchPadTypes,LAUNCH_PAD_EDGE_GESTURE_AFFORDANCE,LAUNCH_PAD_PULL_TAB_WIDTH,LAUNCH_PAD_PULL_TAB_HIT_SLOP,launchPadPullTabState,LAUNCH_PAD_PULL_TAB_HEIGHT,updaters,LAUNCH_PAD_PULL_TAB_SCALE_FACTOR,launchPadSharedState,MANUAL_ACTIVATION_THRESHOLD]=this.__closure;const{active:active,initialLaunchPadPosition:initialLaunchPadPosition,initialTouchX:initialTouchX,initialTouchY:initialTouchY}=gestureState.get();if(event.state!==State.BEGAN||active)return;const currentTouch=event.changedTouches[0];if(currentTouch==null){manager.fail();return;}const{x:x,y:y}=currentTouch;const{width:windowWidth}=getWindowDimensionsWorklet();switch(launchPadType){case LaunchPadTypes.DISABLED:manager.fail();return;case LaunchPadTypes.GESTURE_EDGE:if(initialLaunchPadPosition===0&&initialTouchX<windowWidth-LAUNCH_PAD_EDGE_GESTURE_AFFORDANCE){manager.fail();return;}break;case LaunchPadTypes.PULL_TAB:{if(initialLaunchPadPosition>0)break;const inPullTabX=x>windowWidth-LAUNCH_PAD_PULL_TAB_WIDTH-LAUNCH_PAD_PULL_TAB_HIT_SLOP&&x<windowWidth;const inPullTabY=y>launchPadPullTabState.get().position-LAUNCH_PAD_PULL_TAB_HIT_SLOP&&y<launchPadPullTabState.get().position+LAUNCH_PAD_PULL_TAB_HEIGHT+LAUNCH_PAD_PULL_TAB_HIT_SLOP;if(!inPullTabX||!inPullTabY){manager.fail();return;}gestureState.set({...gestureState.get(),initialPullTabPosition:launchPadPullTabState.get().position,active:true});updaters.setLaunchPadPullTabScale(LAUNCH_PAD_PULL_TAB_SCALE_FACTOR);updaters.setLaunchPadShown(true);manager.activate();return;}case LaunchPadTypes.GESTURE_FULL:break;default:launchPadType;manager.fail();return;}const horizontalDistance=x-initialTouchX;const verticalDistance=Math.abs(y-initialTouchY);const hasMovedCorrectDirection=launchPadSharedState.get()>0&&horizontalDistance>0||launchPadSharedState.get()<=0&&horizontalDistance<0;if(hasMovedCorrectDirection&&Math.abs(horizontalDistance)>verticalDistance){if(Math.abs(horizontalDistance)<MANUAL_ACTIVATION_THRESHOLD){return;}gestureState.set({...gestureState.get(),active:true});updaters.setLaunchPadShown(true);manager.activate();return;}manager.fail();})" };
-let closure_14 = { code: "(function useLaunchPadGestureTsx3({translationX:translationX,translationY:translationY,absoluteX:absoluteX}){let[gestureState,getWindowDimensionsWorklet,POP_RESISTANCE,launchPadType,LaunchPadTypes,PIP_POP_DISTANCE,updaters,updateSharedValueIfChanged,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes]=this.__closure;if(!gestureState.get().active)return;const{initialTouchX:initialTouchX,requiresPop:requiresPop}=gestureState.get();const{width:windowWidth}=getWindowDimensionsWorklet();const newXOffset=absoluteX-initialTouchX;const distance=Math.max(newXOffset*-1,0);const resistance=distance*POP_RESISTANCE;const positionOffsetX=absoluteX-gestureState.get().initialTouchX;const launchPadPosition=1-(gestureState.get().initialTouchX+translationX-(launchPadType!==LaunchPadTypes.PULL_TAB?40:0))/windowWidth;if(requiresPop&&distance<=PIP_POP_DISTANCE){if(launchPadType!==LaunchPadTypes.PULL_TAB){const a=(distance-resistance)/windowWidth;updaters.setLaunchPadPosition(a);}else{updaters.setLaunchPadPullTabTranslation(translationY);}updateSharedValueIfChanged(gestureState,{positionOffsetX:positionOffsetX});}else{if(requiresPop){updateSharedValueIfChanged(gestureState,{requiresPop:false,positionOffsetX:positionOffsetX});scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.IMPACT_MEDIUM);}else{updateSharedValueIfChanged(gestureState,{positionOffsetX:positionOffsetX});}updaters.setLaunchPadPosition(launchPadPosition);}})" };
-let closure_15 = { code: "(function useLaunchPadGestureTsx4({velocityX:velocityX,velocityY:velocityY,translationX:translationX,translationY:translationY}){let[gestureState,launchPadType,LaunchPadTypes,LAUNCH_PAD_END_TRANSLATION_THRESHOLD,LAUNCH_PAD_END_VELOCITY_THRESHOLD,updaters,launchPadSharedState]=this.__closure;const{requiresPop:requiresPop,startShown:startShown}=gestureState.get();if(requiresPop){if(!startShown){const isPullTabTapComplete=launchPadType===LaunchPadTypes.PULL_TAB&&Math.abs(translationX)<=LAUNCH_PAD_END_TRANSLATION_THRESHOLD&&Math.abs(translationY)<=LAUNCH_PAD_END_TRANSLATION_THRESHOLD&&Math.abs(velocityX)<=LAUNCH_PAD_END_VELOCITY_THRESHOLD&&Math.abs(velocityY)<=LAUNCH_PAD_END_VELOCITY_THRESHOLD;if(isPullTabTapComplete){updaters.setLaunchPadPosition(1);}else{updaters.setLaunchPadPosition(0);}}else{updaters.setLaunchPadPosition(1);}}else if(Math.abs(velocityX)<LAUNCH_PAD_END_VELOCITY_THRESHOLD){if(launchPadSharedState.get()>=0.5){updaters.setLaunchPadPosition(1);}else{updaters.setLaunchPadPosition(0);}}else if(velocityX>0){updaters.setLaunchPadPosition(0);}else{updaters.setLaunchPadPosition(1);}})" };
+let closure_13 = { code: "(function useLaunchPadGestureTsx2(event,manager){let[gestureState,workletStateBegan,getWindowDimensionsWorklet,launchPadType,workletLaunchPadTypesDisabled,workletLaunchPadTypesGestureEdge,LAUNCH_PAD_EDGE_GESTURE_AFFORDANCE,workletLaunchPadTypesPullTab,LAUNCH_PAD_PULL_TAB_WIDTH,LAUNCH_PAD_PULL_TAB_HIT_SLOP,launchPadPullTabState,LAUNCH_PAD_PULL_TAB_HEIGHT,updaters,LAUNCH_PAD_PULL_TAB_SCALE_FACTOR,workletLaunchPadTypesGestureFull,launchPadSharedState,MANUAL_ACTIVATION_THRESHOLD]=this.__closure;const{active:active,initialLaunchPadPosition:initialLaunchPadPosition,initialTouchX:initialTouchX,initialTouchY:initialTouchY}=gestureState.get();if(event.state!==workletStateBegan||active)return;const currentTouch=event.changedTouches[0];if(currentTouch==null){manager.fail();return;}const{x:x,y:y}=currentTouch;const{width:windowWidth}=getWindowDimensionsWorklet();switch(launchPadType){case workletLaunchPadTypesDisabled:manager.fail();return;case workletLaunchPadTypesGestureEdge:if(initialLaunchPadPosition===0&&initialTouchX<windowWidth-LAUNCH_PAD_EDGE_GESTURE_AFFORDANCE){manager.fail();return;}break;case workletLaunchPadTypesPullTab:{if(initialLaunchPadPosition>0)break;const inPullTabX=x>windowWidth-LAUNCH_PAD_PULL_TAB_WIDTH-LAUNCH_PAD_PULL_TAB_HIT_SLOP&&x<windowWidth;const inPullTabY=y>launchPadPullTabState.get().position-LAUNCH_PAD_PULL_TAB_HIT_SLOP&&y<launchPadPullTabState.get().position+LAUNCH_PAD_PULL_TAB_HEIGHT+LAUNCH_PAD_PULL_TAB_HIT_SLOP;if(!inPullTabX||!inPullTabY){manager.fail();return;}gestureState.set({...gestureState.get(),initialPullTabPosition:launchPadPullTabState.get().position,active:true});updaters.setLaunchPadPullTabScale(LAUNCH_PAD_PULL_TAB_SCALE_FACTOR);updaters.setLaunchPadShown(true);manager.activate();return;}case workletLaunchPadTypesGestureFull:break;default:launchPadType;manager.fail();return;}const horizontalDistance=x-initialTouchX;const verticalDistance=Math.abs(y-initialTouchY);const hasMovedCorrectDirection=launchPadSharedState.get()>0&&horizontalDistance>0||launchPadSharedState.get()<=0&&horizontalDistance<0;if(hasMovedCorrectDirection&&Math.abs(horizontalDistance)>verticalDistance){if(Math.abs(horizontalDistance)<MANUAL_ACTIVATION_THRESHOLD){return;}gestureState.set({...gestureState.get(),active:true});updaters.setLaunchPadShown(true);manager.activate();return;}manager.fail();})" };
+let closure_14 = { code: "(function useLaunchPadGestureTsx3({translationX:translationX,translationY:translationY,absoluteX:absoluteX}){let[gestureState,getWindowDimensionsWorklet,POP_RESISTANCE,launchPadType,workletLaunchPadTypesPullTab,PIP_POP_DISTANCE,updaters,updateSharedValueIfChanged,scheduleOnRN,triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium]=this.__closure;if(!gestureState.get().active)return;const{initialTouchX:initialTouchX,requiresPop:requiresPop}=gestureState.get();const{width:windowWidth}=getWindowDimensionsWorklet();const newXOffset=absoluteX-initialTouchX;const distance=Math.max(newXOffset*-1,0);const resistance=distance*POP_RESISTANCE;const positionOffsetX=absoluteX-gestureState.get().initialTouchX;const launchPadPosition=1-(gestureState.get().initialTouchX+translationX-(launchPadType!==workletLaunchPadTypesPullTab?40:0))/windowWidth;if(requiresPop&&distance<=PIP_POP_DISTANCE){if(launchPadType!==workletLaunchPadTypesPullTab){const a=(distance-resistance)/windowWidth;updaters.setLaunchPadPosition(a);}else{updaters.setLaunchPadPullTabTranslation(translationY);}updateSharedValueIfChanged(gestureState,{positionOffsetX:positionOffsetX});}else{if(requiresPop){updateSharedValueIfChanged(gestureState,{requiresPop:false,positionOffsetX:positionOffsetX});scheduleOnRN(triggerHapticFeedback,workletHapticFeedbackTypesImpactMedium);}else{updateSharedValueIfChanged(gestureState,{positionOffsetX:positionOffsetX});}updaters.setLaunchPadPosition(launchPadPosition);}})" };
+let closure_15 = { code: "(function useLaunchPadGestureTsx4({velocityX:velocityX,velocityY:velocityY,translationX:translationX,translationY:translationY}){let[gestureState,launchPadType,workletLaunchPadTypesPullTab,LAUNCH_PAD_END_TRANSLATION_THRESHOLD,LAUNCH_PAD_END_VELOCITY_THRESHOLD,updaters,launchPadSharedState]=this.__closure;const{requiresPop:requiresPop,startShown:startShown}=gestureState.get();if(requiresPop){if(!startShown){const isPullTabTapComplete=launchPadType===workletLaunchPadTypesPullTab&&Math.abs(translationX)<=LAUNCH_PAD_END_TRANSLATION_THRESHOLD&&Math.abs(translationY)<=LAUNCH_PAD_END_TRANSLATION_THRESHOLD&&Math.abs(velocityX)<=LAUNCH_PAD_END_VELOCITY_THRESHOLD&&Math.abs(velocityY)<=LAUNCH_PAD_END_VELOCITY_THRESHOLD;if(isPullTabTapComplete){updaters.setLaunchPadPosition(1);}else{updaters.setLaunchPadPosition(0);}}else{updaters.setLaunchPadPosition(1);}}else if(Math.abs(velocityX)<LAUNCH_PAD_END_VELOCITY_THRESHOLD){if(launchPadSharedState.get()>=0.5){updaters.setLaunchPadPosition(1);}else{updaters.setLaunchPadPosition(0);}}else if(velocityX>0){updaters.setLaunchPadPosition(0);}else{updaters.setLaunchPadPosition(1);}})" };
 let closure_16 = { code: "(function useLaunchPadGestureTsx5(){let[gestureState,updaters,updateSharedValueIfChanged]=this.__closure;const{initialLaunchPadPosition:initialLaunchPadPosition,active:active}=gestureState.get();if(active){if(initialLaunchPadPosition===1){updaters.setLaunchPadPosition(1);}else{updaters.setLaunchPadPosition(0);}}updateSharedValueIfChanged(gestureState,{active:false,initialLaunchPadPosition:0,initialPullTabPosition:0,initialTouchX:0,initialTouchY:0,positionOffsetX:0,positionOffsetY:0,startTime:-1});})" };
 let closure_17 = { code: "(function useLaunchPadGestureTsx6(){let[updateSharedValueIfChanged,gestureState,updaters]=this.__closure;updateSharedValueIfChanged(gestureState,{active:false,initialLaunchPadPosition:0,initialPullTabPosition:0,initialTouchX:0,initialTouchY:0,positionOffsetX:0,positionOffsetY:0,startTime:-1});updaters.setLaunchPadPullTabScale(1.0);})" };
 let result = size.fileFinishedImporting("modules/launchpad/native/useLaunchPadGesture.tsx");
@@ -48,6 +48,9 @@ export default function useLaunchPadGesture(launchPadType) {
   let items = [gestureState, tmp2, isModalOpen, launchPadPullTabState, launchPadSharedState, launchPadType, updaters];
   let obj2 = {
     gesture: gestureState.useMemo(() => {
+      let DISABLED;
+      let GESTURE_EDGE;
+      let GESTURE_FULL;
       let tmp11;
       let tmp12;
       let tmp13;
@@ -66,9 +69,9 @@ export default function useLaunchPadGesture(launchPadType) {
       let tmp28;
       let tmp29;
       let tmp30;
+      let tmp31;
+      let tmp32;
       let tmp33;
-      let tmp34;
-      let tmp35;
       let tmp36;
       let tmp37;
       let tmp38;
@@ -86,14 +89,17 @@ export default function useLaunchPadGesture(launchPadType) {
       let tmp50;
       let tmp51;
       let tmp52;
+      let tmp53;
       let tmp54;
       let tmp55;
-      let tmp56;
       let tmp57;
+      let tmp58;
       let tmp59;
       let tmp60;
-      let tmp61;
       let tmp62;
+      let tmp63;
+      let tmp64;
+      let tmp65;
       let tmp = launchPadType;
       const tmp2 = unpackModuleId;
       let num = 0;
@@ -102,6 +108,10 @@ export default function useLaunchPadGesture(launchPadType) {
         let num2 = -1;
         num = -1 * React3;
       }
+      const PULL_TAB = tmp2.PULL_TAB;
+      const BEGAN = LegacyBaseButton.State.BEGAN;
+      ({ DISABLED, GESTURE_EDGE, GESTURE_FULL } = tmp2);
+      const IMPACT_MEDIUM = HapticUtils.HapticFeedbackTypes.IMPACT_MEDIUM;
       const Gesture = LegacyBaseButton.Gesture;
       let tmp7 = !isModalOpen;
       const enabled = Gesture.Pan().enabled;
@@ -134,26 +144,32 @@ export default function useLaunchPadGesture(launchPadType) {
       useLaunchPadGestureTsx1.__initData = tmp11;
       const manualActivationResult = manualActivation(tmp4Result.isAndroid());
       const hitSlopResult = manualActivationResult.hitSlop(rect);
-      const items2 = [closure_13, tmp9, , , , , , , , , , , , , ];
+      const items2 = [closure_13, tmp9, BEGAN, , , , , , , , , , , , , , , ];
       const onTouchesMove = hitSlopResult.onTouchesDown(useLaunchPadGestureTsx1).onTouchesMove;
       hitSlopResult.onTouchesDown(useLaunchPadGestureTsx1);
-      items2[2] = LegacyBaseButton.State;
       items2[3] = useWindowDimensionsSharedValue.getWindowDimensionsWorklet;
       items2[4] = tmp;
-      items2[5] = tmp2;
-      items2[6] = React3;
-      items2[7] = authStore;
-      items2[8] = metroImportAll;
-      items2[9] = launchPadPullTabState;
-      items2[10] = metroImportDefault;
-      items2[11] = updaters;
-      items2[12] = React4;
-      items2[13] = launchPadSharedState;
-      items2[14] = 3;
+      items2[5] = DISABLED;
+      items2[6] = GESTURE_EDGE;
+      items2[7] = React3;
+      items2[8] = PULL_TAB;
+      items2[9] = authStore;
+      items2[10] = metroImportAll;
+      items2[11] = launchPadPullTabState;
+      items2[12] = metroImportDefault;
+      const tmp15 = updaters;
+      items2[13] = updaters;
+      items2[14] = React4;
+      items2[15] = GESTURE_FULL;
+      items2[16] = launchPadSharedState;
+      items2[17] = 3;
       let c11;
       let c12;
       let c13;
-      [tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30] = items2;
+      let c14;
+      let c15;
+      let c16;
+      [tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33] = items2;
       function useLaunchPadGestureTsx2(state, fail) {
         let initialLaunchPadPosition;
         let initialTouchX;
@@ -161,58 +177,58 @@ export default function useLaunchPadGesture(launchPadType) {
         let y;
         const value = _undefined.get();
         ({ initialLaunchPadPosition, initialTouchX } = value);
-        if (state.state === _undefined2.BEGAN) {
+        if (state.state === c1) {
           if (!value.active) {
             const first = state.changedTouches[0];
             if (null != first) {
               ({ x, y } = first);
-              const width = _undefined3().width;
-              if (_undefined4.DISABLED === c3) {
+              const width = _undefined2().width;
+              if (c4 === c3) {
                 fail.fail();
               } else {
-                if (_undefined4.GESTURE_EDGE === c3) {
+                if (c5 === c3) {
                   if (0 === initialLaunchPadPosition) {
-                    if (initialTouchX < width - c5) {
+                    if (initialTouchX < width - c6) {
                       fail.fail();
                     }
                   }
-                } else if (_undefined4.PULL_TAB === c3) {
+                } else if (c7 === c3) {
                   if (initialLaunchPadPosition <= 0) {
-                    const tmp11 = y > _undefined5.get().position - c7 && y < obj5.get().position + c9 + tmp38;
-                    if (x > width - c6 - c7) {
+                    const tmp12 = y > _undefined3.get().position - c9 && y < obj5.get().position + c11 + tmp41;
+                    if (x > width - c8 - c9) {
                       if (x < width) {
-                        if (tmp11) {
-                          const obj2 = { initialPullTabPosition: _undefined5.get().position, active: true };
+                        if (tmp12) {
+                          const obj2 = { initialPullTabPosition: _undefined3.get().position, active: true };
                           set = _undefined.set;
                           const merged = Object.assign(obj.get());
                           const result = set(obj2);
-                          const result1 = _undefined6.setLaunchPadPullTabScale(c11);
-                          _undefined6.setLaunchPadShown(true);
+                          const result1 = _undefined4.setLaunchPadPullTabScale(c13);
+                          _undefined4.setLaunchPadShown(true);
                           fail.activate();
                         }
-                        return tmp14;
+                        return tmp15;
                       }
                     }
                     fail.fail();
                   }
-                } else if (_undefined4.GESTURE_FULL !== c3) {
+                } else if (c14 !== c3) {
                   fail.fail();
                 }
                 const diff = x - initialTouchX;
                 const _Math = Math;
                 const absolute = Math.abs(y - tmp2);
-                if (_undefined7.get() <= 0) {
+                if (_undefined5.get() <= 0) {
                   fail.fail();
                 }
                 const _Math2 = Math;
                 if (Math.abs(diff) > absolute) {
                   const _Math3 = Math;
-                  if (Math.abs(diff) >= c13) {
+                  if (Math.abs(diff) >= c16) {
                     const obj4 = { active: true };
                     set2 = _undefined.set;
                     const merged1 = Object.assign(obj.get());
                     set2(obj4);
-                    _undefined6.setLaunchPadShown(true);
+                    _undefined4.setLaunchPadShown(true);
                     fail.activate();
                   }
                 }
@@ -223,9 +239,9 @@ export default function useLaunchPadGesture(launchPadType) {
           }
         }
       }
-      const items3 = [tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30];
+      const items3 = [tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33];
       useLaunchPadGestureTsx2.__closure = items3;
-      useLaunchPadGestureTsx2.__workletHash = 8151770639255;
+      useLaunchPadGestureTsx2.__workletHash = 10502641620660;
       useLaunchPadGestureTsx2.__initData = tmp16;
       const items4 = [closure_14, tmp9, , , , , , , , , , ];
       const onChange = onTouchesMove(useLaunchPadGestureTsx2).onChange;
@@ -233,18 +249,18 @@ export default function useLaunchPadGesture(launchPadType) {
       items4[2] = useWindowDimensionsSharedValue.getWindowDimensionsWorklet;
       items4[3] = 0.5;
       items4[4] = tmp;
-      items4[5] = tmp2;
+      items4[5] = PULL_TAB;
       items4[6] = 70;
-      items4[7] = updaters;
+      items4[7] = tmp15;
       items4[8] = updateSharedValueIfChangedDefault;
-      items4[9] = _mod1712.scheduleOnRN;
+      items4[9] = _mod1715.scheduleOnRN;
       items4[10] = HapticUtils.triggerHapticFeedback;
-      items4[11] = HapticUtils.HapticFeedbackTypes;
+      items4[11] = IMPACT_MEDIUM;
       let c7;
       let c8;
       let c9;
       let c10;
-      [tmp33, tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44] = items4;
+      [tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47] = items4;
       function useLaunchPadGestureTsx3(absoluteX) {
         let translationX;
         let translationY;
@@ -260,44 +276,42 @@ export default function useLaunchPadGesture(launchPadType) {
           const bound = Math.max(-1 * (absoluteX - initialTouchX), 0);
           const diff = absoluteX - obj.get().initialTouchX;
           const sum = obj.get().initialTouchX + translationX;
-          const tmp7 = c3;
-          const tmp8 = _undefined3;
-          if (c3 !== _undefined3.PULL_TAB) {
+          if (c3 !== c4) {
             num2 = 40;
           }
           const result = (sum - num2) / width;
           if (requiresPop) {
             if (bound <= c5) {
-              if (tmp7 !== tmp8.PULL_TAB) {
-                _undefined4.setLaunchPadPosition((bound - bound * c2) / width);
+              if (c3 !== c4) {
+                _undefined3.setLaunchPadPosition((bound - bound * c2) / width);
               } else {
-                const result1 = _undefined4.setLaunchPadPullTabTranslation(translationY);
+                const result1 = obj4.setLaunchPadPullTabTranslation(translationY);
               }
               const obj2 = { positionOffsetX: diff };
-              _undefined5(_undefined, obj2);
+              _undefined4(_undefined, obj2);
             }
           }
           if (requiresPop) {
             const obj3 = { requiresPop: false, positionOffsetX: diff };
-            _undefined5(_undefined, obj3);
-            _undefined6(c9, _undefined7.IMPACT_MEDIUM);
+            _undefined4(_undefined, obj3);
+            _undefined5(c9, c10);
           } else {
-            const obj4 = { positionOffsetX: diff };
-            _undefined5(_undefined, obj4);
+            const obj5 = { positionOffsetX: diff };
+            _undefined4(_undefined, obj5);
           }
-          _undefined4.setLaunchPadPosition(1 - result);
+          _undefined3.setLaunchPadPosition(1 - result);
         }
       }
-      const items5 = [tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44];
+      const items5 = [tmp37, tmp38, tmp39, tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47];
       useLaunchPadGestureTsx3.__closure = items5;
-      useLaunchPadGestureTsx3.__workletHash = 925122443250;
-      useLaunchPadGestureTsx3.__initData = tmp33;
-      const items6 = [closure_15, tmp9, tmp, tmp2, hasOwnProperty, metroRequire, tmp15, tmp10];
+      useLaunchPadGestureTsx3.__workletHash = 2520481252562;
+      useLaunchPadGestureTsx3.__initData = tmp36;
+      const items6 = [closure_15, tmp9, tmp, PULL_TAB, hasOwnProperty, metroRequire, tmp15, tmp10];
       let c3;
       let c4;
       let c5;
       let c6;
-      [tmp45, tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52] = items6;
+      [tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55] = items6;
       function useLaunchPadGestureTsx4(velocityX) {
         let translationX;
         let translationY;
@@ -307,9 +321,9 @@ export default function useLaunchPadGesture(launchPadType) {
         const value = _undefined.get();
         if (value.requiresPop) {
           if (value.startShown) {
-            _undefined3.setLaunchPadPosition(1);
+            _undefined2.setLaunchPadPosition(1);
           } else {
-            if (c1 === _undefined2.PULL_TAB) {
+            if (c1 === c2) {
               const _Math2 = Math;
               if (Math.abs(translationX) <= c3) {
                 const _Math3 = Math;
@@ -321,33 +335,33 @@ export default function useLaunchPadGesture(launchPadType) {
                 }
               }
             }
-            _undefined3.setLaunchPadPosition(0);
+            _undefined2.setLaunchPadPosition(0);
           }
         } else {
           const _Math = Math;
           if (Math.abs(velocityX) < c4) {
-            if (_undefined4.get() >= 0.5) {
-              _undefined3.setLaunchPadPosition(1);
+            if (_undefined3.get() >= 0.5) {
+              _undefined2.setLaunchPadPosition(1);
             } else {
-              _undefined3.setLaunchPadPosition(0);
+              _undefined2.setLaunchPadPosition(0);
             }
           } else if (velocityX > 0) {
-            _undefined3.setLaunchPadPosition(0);
+            _undefined2.setLaunchPadPosition(0);
           } else {
-            _undefined3.setLaunchPadPosition(1);
+            _undefined2.setLaunchPadPosition(1);
           }
         }
       }
-      const items7 = [tmp46, tmp47, tmp48, tmp49, tmp50, tmp51, tmp52];
+      const items7 = [tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55];
       useLaunchPadGestureTsx4.__closure = items7;
-      useLaunchPadGestureTsx4.__workletHash = 2846313959194;
-      useLaunchPadGestureTsx4.__initData = tmp45;
+      useLaunchPadGestureTsx4.__workletHash = 6318171445913;
+      useLaunchPadGestureTsx4.__initData = tmp48;
       const onChangeResult = onChange(useLaunchPadGestureTsx3);
       const items8 = [closure_16, tmp9, tmp15, ];
       const onTouchesCancelled = onChangeResult.onEnd(useLaunchPadGestureTsx4).onTouchesCancelled;
       onChangeResult.onEnd(useLaunchPadGestureTsx4);
       items8[3] = updateSharedValueIfChangedDefault;
-      [tmp54, tmp55, tmp56, tmp57] = items8;
+      [tmp57, tmp58, tmp59, tmp60] = items8;
       function useLaunchPadGestureTsx5() {
         const value = _undefined.get();
         const tmp = _undefined;
@@ -360,28 +374,28 @@ export default function useLaunchPadGesture(launchPadType) {
         }
         _undefined3(tmp, { active: false, initialLaunchPadPosition: 0, initialPullTabPosition: 0, initialTouchX: 0, initialTouchY: 0, positionOffsetX: 0, positionOffsetY: 0, startTime: -1 });
       }
-      const items9 = [tmp55, tmp56, tmp57];
+      const items9 = [tmp58, tmp59, tmp60];
       useLaunchPadGestureTsx5.__closure = items9;
       useLaunchPadGestureTsx5.__workletHash = 7907495432472;
-      useLaunchPadGestureTsx5.__initData = tmp54;
+      useLaunchPadGestureTsx5.__initData = tmp57;
       const items10 = [closure_17, , , ];
       const onFinalize = onTouchesCancelled(useLaunchPadGestureTsx5).onFinalize;
       onTouchesCancelled(useLaunchPadGestureTsx5);
       items10[1] = updateSharedValueIfChangedDefault;
       items10[2] = gestureState;
-      items10[3] = updaters;
+      items10[3] = tmp15;
       let c0;
       let c1;
       let c2;
-      [tmp59, tmp60, tmp61, tmp62] = items10;
+      [tmp62, tmp63, tmp64, tmp65] = items10;
       function useLaunchPadGestureTsx6() {
         _undefined(c1, { active: false, initialLaunchPadPosition: 0, initialPullTabPosition: 0, initialTouchX: 0, initialTouchY: 0, positionOffsetX: 0, positionOffsetY: 0, startTime: -1 });
         const result = _undefined2.setLaunchPadPullTabScale(1);
       }
-      const items11 = [tmp60, tmp61, tmp62];
+      const items11 = [tmp63, tmp64, tmp65];
       useLaunchPadGestureTsx6.__closure = items11;
       useLaunchPadGestureTsx6.__workletHash = 6246931034279;
-      useLaunchPadGestureTsx6.__initData = tmp59;
+      useLaunchPadGestureTsx6.__initData = tmp62;
       return onFinalize(useLaunchPadGestureTsx6);
     }, items),
     gestureRef: ref

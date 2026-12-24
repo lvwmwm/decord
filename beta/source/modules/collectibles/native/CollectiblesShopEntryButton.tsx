@@ -1,16 +1,16 @@
-// Module ID: 14658
-// Function ID: 14659
+// Module ID: 15047
+// Function ID: 15048
 // Name: CollectiblesShopEntryButton
-// Dependencies: [32, 19, 8367, 5090, 21, 9720, 5076, 14636, 13141, 1113, 14659, 563, 14660, 8375, 11481, 2]
+// Dependencies: [32, 19, 8535, 5243, 21, 9911, 5232, 15025, 13594, 1114, 15048, 563, 15049, 8543, 11901, 2]
 // Exports: default
 
-// Module 14658 (CollectiblesShopEntryButton)
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import YouScreenNavIconDefault from "YouScreenNavIcon" /* 14636 */;
-import MobileShopButtonCoachmarkDefault from "MobileShopButtonCoachmark" /* 14659 */;
+// Module 15047 (CollectiblesShopEntryButton)
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import YouScreenNavIconDefault from "YouScreenNavIcon" /* 15025 */;
+import MobileShopButtonCoachmarkDefault from "MobileShopButtonCoachmark" /* 15048 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8367 */;
+import CollectiblesMarketingsStore from "CollectiblesMarketingsStore" /* 8535 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -28,16 +28,16 @@ function CoachmarkVariant(shopButtonRef) {
   let navigateToShop;
   ({ marketing, navigateToShop } = shopButtonRef);
   shopButtonRef = shopButtonRef.shopButtonRef;
-  const obj = navigateToShop(9720);
-  let tmp = _slicedToArray(obj.useSelectedVersionedDismissibleContent(navigateToShop(5076).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING, marketing.version, undefined, true), 2);
+  const obj = navigateToShop(9911);
+  let tmp = _slicedToArray(obj.useSelectedVersionedDismissibleContent(navigateToShop(5232).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING, marketing.version, undefined, true), 2);
   importDefault = tmp2;
-  const tmp3 = tmp[0] === navigateToShop(5076).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING;
+  const tmp3 = tmp[0] === navigateToShop(5232).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING;
   dependencyMap = tmp3;
   const obj2 = { children: items };
   const obj3 = {
     ref: shopButtonRef,
-    IconComponent: navigateToShop(13141).ShopIcon,
-    accessibilityLabel: intl.string(navigateToShop(1113).t.pWG4ze),
+    IconComponent: navigateToShop(13594).ShopIcon,
+    accessibilityLabel: intl.string(navigateToShop(1114).t.pWG4ze),
     onPress() {
       const tmp = closure_2;
       if (tmp) {
@@ -48,7 +48,7 @@ function CoachmarkVariant(shopButtonRef) {
     showRedDot: tmp3
   };
   const tmp4 = YouScreenNavIconDefault;
-  intl = navigateToShop(1113).intl;
+  intl = navigateToShop(1114).intl;
   items = [closure_6(tmp4, obj3), closure_6(MobileShopButtonCoachmarkDefault, { marketing, shopButtonRef, navigateToShop, visible: tmp3, onDismiss: tmp2 })];
   return closure_8(closure_7, obj2);
 }
@@ -66,11 +66,11 @@ export default function CollectiblesShopEntryButton(navigateToShop) {
   const items = [CollectiblesMarketingsStore];
   const stateFromStores = obj.useStateFromStores(items, () => marketingBySurface.getMarketingBySurface(navigateToShop(dependencyMap[12]).CollectiblesMarketingSurface.MOBILE_SHOP_BUTTON));
   let type;
-  const tmp4 = null != stateFromStores && "dismissibleContent" in stateFromStores && stateFromStores.dismissibleContent === tmp(5076).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING;
+  const tmp4 = null != stateFromStores && "dismissibleContent" in stateFromStores && stateFromStores.dismissibleContent === tmp(5232).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING;
   if (stateFromStores != null) {
     type = stateFromStores.type;
   }
-  if (type === tmp(8375).CollectiblesMarketingType.COACHMARK) {
+  if (type === tmp(8543).CollectiblesMarketingType.COACHMARK) {
     const obj2 = { marketing: stateFromStores, navigateToShop, shopButtonRef };
     return closure_6(CoachmarkVariant, obj2);
   } else {
@@ -97,13 +97,13 @@ export default function CollectiblesShopEntryButton(navigateToShop) {
     }
     if (tmp4) {
       let type1;
-      const SelectedVersionedDismissibleContent = tmp(11481).SelectedVersionedDismissibleContent;
+      const SelectedVersionedDismissibleContent = tmp(11901).SelectedVersionedDismissibleContent;
       if (stateFromStores != null) {
         type1 = stateFromStores.type;
       }
       let prop = null;
-      if (type1 === tmp(8375).CollectiblesMarketingType.BADGE) {
-        prop = tmp(5076).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING;
+      if (type1 === tmp(8543).CollectiblesMarketingType.BADGE) {
+        prop = tmp(5232).DismissibleContent.COLLECTIBLES_SHOP_ENTRY_MARKETING;
       }
       const obj3 = { contentType: prop, latestVersion: num, children: content };
       num = undefined;
@@ -116,11 +116,11 @@ export default function CollectiblesShopEntryButton(navigateToShop) {
       tmp15Result = tmp15(SelectedVersionedDismissibleContent, obj3);
     } else {
       let type2;
-      const tmp7 = shopButtonRef(11481);
+      const tmp7 = shopButtonRef(11901);
       if (stateFromStores != null) {
         type2 = stateFromStores.type;
       }
-      if (type2 === tmp(8375).CollectiblesMarketingType.BADGE) {
+      if (type2 === tmp(8543).CollectiblesMarketingType.BADGE) {
         let items2;
         let dismissibleContent;
         if (stateFromStores != null) {

@@ -1,29 +1,43 @@
-// Module ID: 15644
-// Function ID: 15645
+// Module ID: 16072
+// Function ID: 16073
 // Name: AdPersonalizationStore
 // Dependencies: [504, 572, 2]
 
-// Module 15644 (AdPersonalizationStore)
+// Module 16072 (AdPersonalizationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 
 function reset() {
-
+  firstPartyLocked = false;
 }
-let flag = false;
+let firstPartyLocked = false;
 const Store = get_initializedDefault.Store;
 class AdPersonalizationStore extends Store {
-  isTogglesDisabled() {
-    return flag;
+  isFirstPartyLocked() {
+    return firstPartyLocked;
+  }
+  isThirdPartyLocked() {
+    return firstPartyLocked;
   }
 }
 const prototype = AdPersonalizationStore.prototype;
 const obj = {
   AD_PERSONALIZATION_TOGGLES_RESTRICTED: function handleAdPersonalizationTogglesRestricted(disabled) {
-    flag = disabled.disabled;
+    let flag = disabled.disabled;
     if (flag == null) {
       flag = false;
+    }
+    firstPartyLocked = disabled.firstPartyLocked;
+    if (firstPartyLocked == null) {
+      firstPartyLocked = flag;
+    }
+    if (!firstPartyLocked) {
+      let thirdPartyLocked = disabled.thirdPartyLocked;
+      if (thirdPartyLocked == null) {
+        thirdPartyLocked = flag;
+      }
+      firstPartyLocked = thirdPartyLocked;
     }
   },
   CONNECTION_OPEN: reset,

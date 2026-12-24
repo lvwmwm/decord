@@ -1,26 +1,26 @@
-// Module ID: 9947
-// Function ID: 9948
+// Module ID: 10138
+// Function ID: 10139
 // Name: PictureInPicture
-// Dependencies: [32, 19, 17, 9925, 1071, 21, 5244, 1188, 9948, 1500, 7353, 9951, 1659, 5773, 9952, 9953, 7024, 1381, 2]
+// Dependencies: [32, 19, 17, 10116, 1071, 21, 5396, 1189, 10139, 1503, 7516, 10142, 1662, 5934, 10143, 10144, 7187, 1383, 2]
 
-// Module 9947 (PictureInPicture)
+// Module 10138 (PictureInPicture)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7353 */;
-import ChannelCallStore from "ChannelCallStore" /* 9925 */;
-import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 9948 */;
-import usePipDimensionsDefault from "usePipDimensions" /* 9951 */;
-import useIsViewingActivity from "useIsViewingActivity" /* 9952 */;
-import useDraggablePip2 from "useDraggablePip" /* 9953 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7516 */;
+import ChannelCallStore from "ChannelCallStore" /* 10116 */;
+import useShouldForcePipOrientation from "useShouldForcePipOrientation" /* 10139 */;
+import usePipDimensionsDefault from "usePipDimensions" /* 10142 */;
+import useIsViewingActivity from "useIsViewingActivity" /* 10143 */;
+import useDraggablePip2 from "useDraggablePip" /* 10144 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import native_mod from "native" /* 1188 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import native_mod from "native" /* 1189 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -49,9 +49,10 @@ function getSpringAnimationConfig(velocity) {
 }
 getSpringAnimationConfig.__workletHash = 9813770049776;
 getSpringAnimationConfig.__initData = tmp6;
-let closure_11 = { code: "(function PictureInPictureTsx2(){let[insets,withSpring,getSpringAnimationConfig]=this.__closure;return{marginTop:insets.top,marginBottom:withSpring(insets.bottom,getSpringAnimationConfig())};})" };
+let closure_11 = { code: "(function PictureInPictureTsx2(){let[workletInsetsTop,withSpring,workletInsetsBottom,getSpringAnimationConfig]=this.__closure;return{marginTop:workletInsetsTop,marginBottom:withSpring(workletInsetsBottom,getSpringAnimationConfig())};})" };
 let TOP_LEFT = PictureInPicturePositions.TOP_LEFT;
 const memoResult = react.memo(function PictureInPicture(preferredPosition) {
+  let bottom;
   let c0;
   let children;
   let draggableGridItemStyles;
@@ -62,7 +63,9 @@ const memoResult = react.memo(function PictureInPicture(preferredPosition) {
   let tmp11;
   let tmp12;
   let tmp13;
-  let tmp17;
+  let tmp14;
+  let tmp18;
+  let top;
   let width;
   ({ children, style } = preferredPosition);
   if (preferredPosition.preferredPosition === undefined) {
@@ -79,46 +82,49 @@ const memoResult = react.memo(function PictureInPicture(preferredPosition) {
   const obj2 = { channelId: channel.id, forcedOrientation: shouldForcePipOrientation };
   size = usePipDimensionsDefault(obj2);
   [size2, c0] = react.useState({ x: 0, y: 0, width, height, pageX: 0, pageY: 0 });
+  ({ bottom, top } = insets);
   _slicedToArray(react.useState({ x: 0, y: 0, width, height, pageX: 0, pageY: 0 }), 2);
-  const items = [closure_11, insets, , ];
-  const useAnimatedStyle = _mod1659.useAnimatedStyle;
-  _mod1659;
+  const items = [closure_11, top, , , ];
+  const useAnimatedStyle = _mod1662.useAnimatedStyle;
+  _mod1662;
   items[2] = spring_spring.withSpring;
-  items[3] = getSpringAnimationConfig;
+  items[3] = bottom;
+  items[4] = getSpringAnimationConfig;
   c0 = undefined;
   let c1;
   let c2;
-  [tmp10, tmp11, tmp12, tmp13] = items;
+  let c3;
+  [tmp10, tmp11, tmp12, tmp13, tmp14] = items;
   const obj3 = react;
   class PictureInPictureTsx2 {
     constructor() {
-      obj = { marginTop: closure_0.top, marginBottom: closure_1(closure_0.bottom, closure_2()) };
+      obj = { marginTop: closure_0, marginBottom: closure_1(closure_2, closure_3()) };
       return obj;
     }
   }
-  const items1 = [tmp11, tmp12, tmp13];
+  const items1 = [tmp11, tmp12, tmp13, tmp14];
   PictureInPictureTsx2.__closure = items1;
-  PictureInPictureTsx2.__workletHash = 16667877031596;
+  PictureInPictureTsx2.__workletHash = 6562460207250;
   PictureInPictureTsx2.__initData = tmp10;
   const animatedStyle = useAnimatedStyle(PictureInPictureTsx2);
   const obj4 = { channelId: channel.id };
   const tmp3Result = useIsViewingActivity;
   const isViewingActivity = tmp3Result.useIsViewingActivity(obj4);
-  const size1 = { width: size.width, height: size.height, containerWidth: size2.width, containerHeight: size2.height, snapToCorners: !isViewingActivity, onPress: tmp17 };
-  tmp17 = undefined;
+  const size1 = { width: size.width, height: size.height, containerWidth: size2.width, containerHeight: size2.height, snapToCorners: !isViewingActivity, onPress: tmp18 };
+  tmp18 = undefined;
   const useDraggablePip = useDraggablePip2.useDraggablePip;
   useDraggablePip2;
   if (isViewingActivity) {
-    tmp17 = toggleFocus;
+    tmp18 = toggleFocus;
   }
   const draggablePip = useDraggablePip(size1);
   ({ gesture, draggableGridItemStyles } = draggablePip);
   ref = obj3.useRef(null);
   const items2 = [tmp2.pipOuterContainer, animatedStyle, style];
-  const View = tmp6(1659).View;
-  const GestureDetector = tmp3(7024).GestureDetector;
+  const View = tmp6(1662).View;
+  const GestureDetector = tmp3(7187).GestureDetector;
   const items3 = [draggableGridItemStyles, ];
-  const View2 = tmp6(1659).View;
+  const View2 = tmp6(1662).View;
   let elevationShadow;
   const tmp3Result4 = PlatformUtils;
   if (tmp3Result4.isIOS()) {

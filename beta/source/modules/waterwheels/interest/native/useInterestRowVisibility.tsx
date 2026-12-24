@@ -1,28 +1,26 @@
-// Module ID: 18633
-// Function ID: 18634
+// Module ID: 15748
+// Function ID: 15749
 // Name: useInterestRowVisibility
-// Dependencies: [32, 19, 7345, 2]
+// Dependencies: [32, 19, 7508, 2]
 // Exports: default
 
-// Module 18633 (useInterestRowVisibility)
+// Module 15748 (useInterestRowVisibility)
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import react_mod from "react" /* 19 */;
+import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let importDefault, map;
 
-let react = react_mod;
 let result = size.fileFinishedImporting("modules/waterwheels/interest/native/useInterestRowVisibility.tsx");
 
-export default function useInterestRowVisibility(arg0) {
+export default function useInterestRowVisibility(arg0, arg1, arg2, set) {
   let callback1;
   let closure_0;
   let items2;
   let items3;
   let items4;
   let items5;
-  let ref;
   importDefault = arg0;
   let flag = arg1;
   if (arg1 === undefined) {
@@ -32,32 +30,36 @@ export default function useInterestRowVisibility(arg0) {
   if (arg2 === undefined) {
     num = 0;
   }
-  react = undefined;
-  react = react.useRef(0);
-  const useRef = react.useRef;
+  let num2 = set;
+  if (set === undefined) {
+    num2 = 0;
+  }
+  const ref = num2.useRef(0);
+  const useRef = num2.useRef;
   map = new Map();
-  let closure_4 = useRef(map);
-  const ref2 = react.useRef({ offset: 0, height: 0 });
-  const ref3 = react.useRef(null);
-  const ref4 = react.useRef(true);
+  let closure_5 = useRef(map);
+  const ref2 = num2.useRef(num2);
+  const ref3 = num2.useRef({ offset: 0, height: 0 });
+  const ref4 = num2.useRef(null);
+  const ref5 = num2.useRef(true);
   const items = [flag, num, arg0];
-  const callback = react.useCallback(() => {
+  const callback = num2.useCallback(() => {
     let tmp10;
     let tmp11;
     const tmp = flag;
     if (tmp) {
-      if (ref4.current) {
+      if (ref5.current) {
         if (null != num) {
-          if (null != ref3.current) {
-            if (ref2.current.height > num) {
+          if (null != ref4.current) {
+            if (ref3.current.height > num) {
               const offset = tmp27.current.offset;
-              const current = closure_4.current;
+              const current = closure_5.current;
               const diff = offset + tmp27.current.height - tmp3;
               const tmp31 = current[Symbol.iterator]();
               while (tmp31 !== undefined) {
                 let tmp9 = _slicedToArray(tmp6, 2);
                 [tmp10, tmp11] = tmp9;
-                let sum = ref3.current + tmp11.y;
+                let sum = ref4.current + tmp11.y;
                 let tmp15 = tmp11.height > 0;
                 let tmp12 = tmp11;
                 if (tmp15) {
@@ -83,42 +85,43 @@ export default function useInterestRowVisibility(arg0) {
       }
     }
   }, items);
-  const items1 = [flag, callback];
-  const layoutEffect = react.useLayoutEffect(() => {
-    const tmp = flag;
+  const items1 = [num2, flag, callback];
+  const layoutEffect = num2.useLayoutEffect(() => {
+    const tmp = flag && ref2.current === num2;
     if (!tmp) {
-      const current = closure_4.current;
+      const current = closure_5.current;
       current.clear();
+      ref2.current = num2;
     }
     callback();
   }, items1);
   const tmp4 = require("useStableCallback")((current) => {
-    ref4.current = current;
+    ref5.current = current;
     if (current) {
       callback();
     } else {
-      current = closure_4.current;
+      current = closure_5.current;
       current.clear();
     }
   });
   let obj = {
-    onScroll: react.useCallback((offset, height) => {
+    onScroll: num2.useCallback((offset, height) => {
       const obj = { offset, height };
-      ref2.current = obj;
+      ref3.current = obj;
       callback();
     }, items2),
-    onViewportLayout: react.useCallback((nativeEvent) => {
-      ref2.current.height = nativeEvent.nativeEvent.layout.height;
+    onViewportLayout: num2.useCallback((nativeEvent) => {
+      ref3.current.height = nativeEvent.nativeEvent.layout.height;
       callback();
     }, items3),
-    onContentLayout: react.useCallback((nativeEvent) => {
-      ref3.current = nativeEvent.nativeEvent.layout.y;
+    onContentLayout: num2.useCallback((nativeEvent) => {
+      ref4.current = nativeEvent.nativeEvent.layout.y;
       callback();
     }, items4),
-    onRowLayout: react.useCallback((arg0, nativeEvent) => {
+    onRowLayout: num2.useCallback((arg0, nativeEvent) => {
       const tmp = flag;
       if (tmp) {
-        const current = closure_4.current;
+        const current = closure_5.current;
         const result = current.set(arg0, nativeEvent.nativeEvent.layout);
         callback();
       }
@@ -127,8 +130,8 @@ export default function useInterestRowVisibility(arg0) {
     resetScrollOffset: callback1
   };
   items2 = [callback];
-  callback1 = react.useCallback(() => {
-    ref2.current.offset = 0;
+  callback1 = num2.useCallback(() => {
+    ref3.current.offset = 0;
   }, []);
   items3 = [callback];
   items4 = [callback];

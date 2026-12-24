@@ -1,15 +1,15 @@
-// Module ID: 19020
-// Function ID: 19021
+// Module ID: 19425
+// Function ID: 19426
 // Name: useMainTabsChannelScreenStyles
-// Dependencies: [19, 17, 5244, 575, 1659, 2]
+// Dependencies: [19, 17, 5396, 575, 1662, 2]
 // Exports: useMainTabsChannelScreenStyles
 
-// Module 19020 (useMainTabsChannelScreenStyles)
+// Module 19425 (useMainTabsChannelScreenStyles)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1659 from "module_1659" /* 1659 */;
+import _mod1662 from "module_1662" /* 1662 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
@@ -21,10 +21,12 @@ createStyles = createStyles.createStyles;
 const merged = Object.assign(StyleSheet.absoluteFillObject);
 const merged1 = Object.assign(nativeDefault.shadows.SHADOW_LOW);
 let closure_3 = createStyles(obj);
-let closure_4 = { code: "(function useMainTabsChannelScreenStylesTsx1(){let[freezeValue,isDragging,translateX,maxWidth,elevationStyle,isCompletelyCovered]=this.__closure;var _freezeValue,_isCompletelyCovered;(_freezeValue=freezeValue)===null||_freezeValue===void 0||_freezeValue.get();const showBorder=isDragging.get()||translateX.get()!==0&&translateX.get()!==maxWidth;return{transform:[{translateX:translateX.get()}],shadowOpacity:showBorder?elevationStyle.shadowOpacity:0,elevation:showBorder?elevationStyle.elevation:0,opacity:(_isCompletelyCovered=isCompletelyCovered)!==null&&_isCompletelyCovered!==void 0&&_isCompletelyCovered.get()?0:1};})" };
+let closure_4 = { code: "(function useMainTabsChannelScreenStylesTsx1(){let[freezeValue,isDragging,translateX,maxWidth,workletElevationStyleShadowOpacity,workletElevationStyleElevation,isCompletelyCovered]=this.__closure;var _freezeValue,_isCompletelyCovered;(_freezeValue=freezeValue)===null||_freezeValue===void 0||_freezeValue.get();const showBorder=isDragging.get()||translateX.get()!==0&&translateX.get()!==maxWidth;return{transform:[{translateX:translateX.get()}],shadowOpacity:showBorder?workletElevationStyleShadowOpacity:0,elevation:showBorder?workletElevationStyleElevation:0,opacity:(_isCompletelyCovered=isCompletelyCovered)!==null&&_isCompletelyCovered!==void 0&&_isCompletelyCovered.get()?0:1};})" };
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/panels/useMainTabsChannelScreenStyles.tsx");
 
 export function useMainTabsChannelScreenStyles(isDragging, translateX, maxWidth, arg3, parentFreezeValue) {
+  let elevation;
+  let shadowOpacity;
   let tmp2;
   let tmp3;
   let tmp4;
@@ -32,18 +34,20 @@ export function useMainTabsChannelScreenStyles(isDragging, translateX, maxWidth,
   let tmp6;
   let tmp7;
   let tmp8;
+  let tmp9;
   const tmp = closure_3();
   let closure_0 = tmp;
-  const elevation = tmp.elevation;
-  let obj = _mod1659;
-  let items = [closure_4, parentFreezeValue, isDragging, translateX, maxWidth, elevation, arg3];
+  ({ elevation, shadowOpacity } = tmp.elevation);
+  let obj = _mod1662;
+  let items = [closure_4, parentFreezeValue, isDragging, translateX, maxWidth, shadowOpacity, elevation, arg3];
   let c0;
   let c1;
   let c2;
   let c3;
   let c4;
   let c5;
-  [tmp2, tmp3, tmp4, tmp5, tmp6, tmp7, tmp8] = items;
+  let c6;
+  [tmp2, tmp3, tmp4, tmp5, tmp6, tmp7, tmp8, tmp9] = items;
   function useMainTabsChannelScreenStylesTsx1() {
     let items;
     let num2;
@@ -67,15 +71,15 @@ export function useMainTabsChannelScreenStyles(isDragging, translateX, maxWidth,
     num2 = 0;
     ({ translateX: _undefined2.get() });
     if (value3) {
-      num2 = _undefined3.shadowOpacity;
+      num2 = c4;
     }
     num3 = 0;
     if (value3) {
-      num3 = _undefined3.elevation;
+      num3 = c5;
     }
     let value4;
-    const obj5 = c5;
-    if (c5 != null) {
+    const obj5 = c6;
+    if (c6 != null) {
       value4 = obj5.get();
     }
     num4 = 1;
@@ -84,9 +88,9 @@ export function useMainTabsChannelScreenStyles(isDragging, translateX, maxWidth,
     }
     return obj3;
   }
-  const items1 = [tmp3, tmp4, tmp5, tmp6, tmp7, tmp8];
+  const items1 = [tmp3, tmp4, tmp5, tmp6, tmp7, tmp8, tmp9];
   useMainTabsChannelScreenStylesTsx1.__closure = items1;
-  useMainTabsChannelScreenStylesTsx1.__workletHash = 1877489175721;
+  useMainTabsChannelScreenStylesTsx1.__workletHash = 206352079789;
   useMainTabsChannelScreenStylesTsx1.__initData = tmp2;
   const animatedStyle = obj.useAnimatedStyle(useMainTabsChannelScreenStylesTsx1);
   const items2 = [tmp, animatedStyle];

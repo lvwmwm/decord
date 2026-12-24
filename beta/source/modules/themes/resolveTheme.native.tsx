@@ -1,18 +1,18 @@
-// Module ID: 1239
-// Function ID: 1240
+// Module ID: 1240
+// Function ID: 1241
 // Name: resolveTheme
-// Dependencies: [1240, 1194, 1195, 1233, 1196, 9829, 1241, 1197, 2]
+// Dependencies: [1241, 1195, 1196, 1234, 1197, 9964, 1242, 1198, 2]
 // Exports: default
 
-// Module 1239 (resolveTheme)
-import preloaded_user_settings from "preloaded_user_settings" /* 1197 */;
-import ClientThemesUtils from "ClientThemesUtils" /* 1241 */;
-import AuthenticationUtils from "AuthenticationUtils" /* 9829 */;
-import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1240 */;
-import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ThemeConstants from "ThemeConstants" /* 1196 */;
+// Module 1240 (resolveTheme)
+import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
+import ClientThemesUtils from "ClientThemesUtils" /* 1242 */;
+import AuthenticationUtils from "AuthenticationUtils" /* 9964 */;
+import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1241 */;
+import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
+import ThemeConstants from "ThemeConstants" /* 1197 */;
 import size from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -64,7 +64,7 @@ export default function resolveTheme(arg0, arg1) {
         theme1 = appearance.theme;
       }
       if (theme1 == null) {
-        theme1 = tmp17(1197).Theme.UNSET;
+        theme1 = tmp17(1198).Theme.UNSET;
       }
       if (theme1 === preloaded_user_settings.Theme.UNSET) {
         let themeWithCustomSettings;

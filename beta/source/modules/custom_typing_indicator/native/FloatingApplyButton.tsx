@@ -1,23 +1,24 @@
-// Module ID: 17599
-// Function ID: 17600
+// Module ID: 18025
+// Function ID: 18026
 // Name: FloatingApplyButton
-// Dependencies: [19, 5245, 1630, 21, 504, 1634, 1659, 575, 5773, 5673, 5776, 2]
+// Dependencies: [19, 5397, 1633, 21, 575, 504, 1637, 1662, 5934, 5834, 5937, 2]
 // Exports: default
 
-// Module 17599 (FloatingApplyButton)
+// Module 18025 (FloatingApplyButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1630 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
+import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1633 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import HapticUtils from "HapticUtils" /* 5834 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 import size from "module_2" /* 2 */;
 
 let closure_5 = MediaKeyboardConstants.MEDIA_PICKER_SEND_BUTTON_SPRING;
 const jsx = Fragment.jsx;
-let closure_7 = { code: "(function FloatingApplyButtonTsx1(){let[visible]=this.__closure;return{pointerEvents:visible?'box-none':'none'};})" };
-let closure_8 = { code: "(function FloatingApplyButtonTsx2(){let[visible,tokens,reducedMotion,withSpring,MEDIA_PICKER_SEND_BUTTON_SPRING]=this.__closure;const targetOpacity=visible?1:0;const targetTranslateY=visible?0:60;const targetScale=visible?1:0.9;return{position:'absolute',bottom:0,left:0,right:0,marginHorizontal:tokens.space.PX_16,flexDirection:'column',justifyContent:'flex-end',transform:[{translateY:reducedMotion?targetTranslateY:withSpring(targetTranslateY,MEDIA_PICKER_SEND_BUTTON_SPRING)},{scale:reducedMotion?targetScale:withSpring(targetScale,MEDIA_PICKER_SEND_BUTTON_SPRING)}],opacity:reducedMotion?targetOpacity:withSpring(targetOpacity,MEDIA_PICKER_SEND_BUTTON_SPRING)};})" };
+const PX_16 = nativeDefault.space.PX_16;
+let closure_8 = { code: "(function FloatingApplyButtonTsx1(){let[visible]=this.__closure;return{pointerEvents:visible?'box-none':'none'};})" };
+let closure_9 = { code: "(function FloatingApplyButtonTsx2(){let[visible,APPLY_BUTTON_MARGIN,reducedMotion,withSpring,MEDIA_PICKER_SEND_BUTTON_SPRING]=this.__closure;const targetOpacity=visible?1:0;const targetTranslateY=visible?0:60;const targetScale=visible?1:0.9;return{position:'absolute',bottom:0,left:0,right:0,marginHorizontal:APPLY_BUTTON_MARGIN,flexDirection:'column',justifyContent:'flex-end',transform:[{translateY:reducedMotion?targetTranslateY:withSpring(targetTranslateY,MEDIA_PICKER_SEND_BUTTON_SPRING)},{scale:reducedMotion?targetScale:withSpring(targetScale,MEDIA_PICKER_SEND_BUTTON_SPRING)}],opacity:reducedMotion?targetOpacity:withSpring(targetOpacity,MEDIA_PICKER_SEND_BUTTON_SPRING)};})" };
 let result = size.fileFinishedImporting("modules/custom_typing_indicator/native/FloatingApplyButton.tsx");
 
 export default function FloatingApplyButton(renderButton) {
@@ -41,10 +42,10 @@ export default function FloatingApplyButton(renderButton) {
   let items = [AccessibilityStore];
   const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const bottom = useSafeAreaInsetsDefault().bottom;
-  const items1 = [closure_7, visible];
+  const items1 = [closure_8, visible];
   let c0;
   [tmp5, tmp6] = items1;
-  const obj2 = onPress(1659);
+  const obj2 = onPress(1662);
   class FloatingApplyButtonTsx1 {
     constructor() {
       let pointerEvents = "none";
@@ -59,12 +60,10 @@ export default function FloatingApplyButton(renderButton) {
   FloatingApplyButtonTsx1.__workletHash = 4329148887087;
   FloatingApplyButtonTsx1.__initData = tmp5;
   const animatedProps = obj2.useAnimatedProps(FloatingApplyButtonTsx1);
-  const items3 = [closure_8, visible, , , , ];
-  const useAnimatedStyle = tmp(1659).useAnimatedStyle;
-  onPress(1659);
-  items3[2] = nativeDefault;
-  items3[3] = stateFromStores;
-  items3[4] = onPress(5773).withSpring;
+  const items3 = [closure_9, visible, PX_16, stateFromStores, , ];
+  const useAnimatedStyle = tmp(1662).useAnimatedStyle;
+  onPress(1662);
+  items3[4] = onPress(5934).withSpring;
   items3[5] = closure_5;
   c0 = undefined;
   let c1;
@@ -88,27 +87,27 @@ export default function FloatingApplyButton(renderButton) {
       if (c0) {
         num3 = 1;
       }
-      const rect = { position: "absolute", bottom: 0, left: 0, right: 0, marginHorizontal: _undefined.space.PX_16, flexDirection: "column", justifyContent: "flex-end", transform: items, opacity: tmp9 };
+      const rect = { position: "absolute", bottom: 0, left: 0, right: 0, marginHorizontal, flexDirection: "column", justifyContent: "flex-end", transform: items, opacity: tmp9 };
       let tmp3 = num2;
       if (!c2) {
-        tmp3 = _undefined2(num2, c4);
+        tmp3 = _undefined(num2, c4);
       }
       items = [{ translateY: tmp3 }, ];
       let tmp6 = num3;
       if (!c2) {
-        tmp6 = _undefined2(num3, c4);
+        tmp6 = _undefined(num3, c4);
       }
       items[1] = { scale: tmp6 };
       tmp9 = num;
       if (!c2) {
-        tmp9 = _undefined2(num, c4);
+        tmp9 = _undefined(num, c4);
       }
       return rect;
     }
   }
   const items4 = [tmp10, tmp11, tmp12, tmp13, tmp14];
   FloatingApplyButtonTsx2.__closure = items4;
-  FloatingApplyButtonTsx2.__workletHash = 13112691757829;
+  FloatingApplyButtonTsx2.__workletHash = 4703084261585;
   FloatingApplyButtonTsx2.__initData = tmp9;
   const items5 = [onPress];
   const animatedStyle = useAnimatedStyle(FloatingApplyButtonTsx2);
@@ -117,16 +116,16 @@ export default function FloatingApplyButton(renderButton) {
     const result = obj.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.IMPACT_MEDIUM);
     onPress();
   }, items5);
-  const View = tmp4(1659).View;
+  const View = tmp4(1662).View;
   let renderButtonResult;
-  const View2 = tmp4(1659).View;
+  const View2 = tmp4(1662).View;
   if (renderButton != null) {
     const obj5 = { text, disabled, onPress: callback };
     renderButtonResult = renderButton(obj5);
   }
   if (renderButtonResult == null) {
     const obj6 = { variant: "primary", size: "lg", disabled, onPress: callback, text, loading };
-    renderButtonResult = tmp17(tmp(5776).Button, obj6);
+    renderButtonResult = tmp17(tmp(5937).Button, obj6);
   }
   return <View style={animatedStyle}>{null}</View>;
 };

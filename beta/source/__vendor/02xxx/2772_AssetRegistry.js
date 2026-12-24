@@ -1,10 +1,10 @@
 // Module ID: 2772
 // Function ID: 2773
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 2772 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9ndWlsZF9zcGFjZQ==", scales: [1], hash: "ead5a0dc03d441e1a05dbe9540ce267d", name: "no.messages.ead5a0dc03d441e1a05dbe9540ce267d.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/game_organizations", scales: [1], hash: "ee89e54cb4f749707b2e1d57671b7ed4", name: "GameOrganizations.compiled.messages", type: "jsona" });

@@ -1,24 +1,24 @@
-// Module ID: 13744
-// Function ID: 13745
+// Module ID: 14144
+// Function ID: 14145
 // Name: AddPhoneScreens
-// Dependencies: [5, 32, 19, 17, 1389, 13717, 21, 5244, 6943, 575, 1506, 5762, 1113, 7415, 7416, 13716, 563, 7408, 38, 7448, 7363, 2]
+// Dependencies: [5, 32, 19, 17, 1392, 14117, 21, 5396, 7106, 575, 1509, 5923, 1114, 7578, 7579, 14116, 563, 7571, 38, 7611, 7526, 2]
 // Exports: AddPhoneScreen, VerifyPasswordScreen, VerifyPhoneScreen
 
-// Module 13744 (AddPhoneScreens)
+// Module 14144 (AddPhoneScreens)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import NavigatorConstants from "NavigatorConstants" /* 6943 */;
-import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7408 */;
-import AddPhoneDefault from "AddPhone" /* 7415 */;
-import PhoneActionCreators from "PhoneActionCreators" /* 7416 */;
-import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 13716 */;
-import ContactSyncModalStore from "ContactSyncModalStore" /* 13717 */;
+import NavigatorConstants from "NavigatorConstants" /* 7106 */;
+import RunAfterInteractionsUtils from "RunAfterInteractionsUtils" /* 7571 */;
+import AddPhoneDefault from "AddPhone" /* 7578 */;
+import PhoneActionCreators from "PhoneActionCreators" /* 7579 */;
+import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14116 */;
+import ContactSyncModalStore from "ContactSyncModalStore" /* 14117 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const PhoneActionCreatorsDefault = PhoneActionCreators;
@@ -87,7 +87,7 @@ export function VerifyPhoneScreen() {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {

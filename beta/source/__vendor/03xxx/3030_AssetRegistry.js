@@ -1,10 +1,10 @@
 // Module ID: 3030
 // Function ID: 3031
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 3030 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL3dlYg==", scales: [1], hash: "217dbfe617ca2de71937340558841ed2", name: "fi.messages.217dbfe617ca2de71937340558841ed2.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/gifting", scales: [1], hash: "c38bed94cacb4a76640c47d499b60392", name: "GiftingBadge.compiled.messages", type: "jsona" });

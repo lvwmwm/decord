@@ -1,15 +1,15 @@
-// Module ID: 15479
-// Function ID: 15480
+// Module ID: 15912
+// Function ID: 15913
 // Name: subscriptionSettingsDeepLink
-// Dependencies: [5, 2185, 1071, 8274, 15480, 5671, 1113, 1258, 5993, 2]
+// Dependencies: [5, 2188, 1071, 8439, 15913, 5832, 1114, 1259, 6154, 2]
 // Exports: openSubscriptionSettingsFromDeepLink
 
-// Module 15479 (subscriptionSettingsDeepLink)
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import actions_BillingActionCreators from "actions/BillingActionCreators" /* 5993 */;
-import openUserSettings from "openUserSettings" /* 8274 */;
+// Module 15912 (subscriptionSettingsDeepLink)
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6154 */;
+import openUserSettings from "openUserSettings" /* 8439 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import SubscriptionStore from "SubscriptionStore" /* 2185 */;
+import SubscriptionStore from "SubscriptionStore" /* 2188 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -80,7 +80,7 @@ let obj = function _openSubscriptionSettingsFromDeepLink() {
         let obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -114,7 +114,7 @@ let obj = function _openSubscriptionSettingsFromDeepLink() {
           closure_130_11();
           closure_130_8();
           c5 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } else if (arg0 === 1) {
           c5 = 3;
           throw value;
@@ -142,7 +142,7 @@ let obj = function _openSubscriptionSettingsFromDeepLink() {
             showSubscriptionPicker();
           }
           c5 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
         const tmp28 = hasGuild;
         if (tmp28) {

@@ -1,16 +1,16 @@
-// Module ID: 12398
-// Function ID: 12399
+// Module ID: 12814
+// Function ID: 12815
 // Name: prefetchGameOrganizationAccountLinkState
-// Dependencies: [5, 2171, 7609, 11588, 11589, 7668, 7672, 7675, 2]
+// Dependencies: [5, 2174, 7772, 12008, 12009, 7833, 7837, 7840, 2]
 // Exports: default
 
-// Module 12398 (prefetchGameOrganizationAccountLinkState)
-import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7609 */;
-import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7668 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11589 */;
+// Module 12814 (prefetchGameOrganizationAccountLinkState)
+import AuthorizedAppsStore2 from "AuthorizedAppsStore" /* 7772 */;
+import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7833 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12009 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
-import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 11588 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
+import GameOrganizationInviteStore from "GameOrganizationInviteStore" /* 12008 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, invite;
@@ -30,7 +30,7 @@ let obj = function _prefetchGameOrganizationAccountLinkState() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -71,7 +71,7 @@ let obj = function _prefetchGameOrganizationAccountLinkState() {
         } else if (1 === c5) {
           c4 = 0;
           c6 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } else if (arg0 === 1) {
           c6 = 3;
           throw value;
@@ -99,7 +99,7 @@ let obj = function _prefetchGameOrganizationAccountLinkState() {
           }
         }
         c6 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp17) {
         if (0 === c4) {
           c6 = 3;

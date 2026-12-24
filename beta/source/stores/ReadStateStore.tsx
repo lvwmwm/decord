@@ -1,68 +1,68 @@
-// Module ID: 5432
-// Function ID: 5433
+// Module ID: 5575
+// Function ID: 5576
 // Name: ReadStateStore
-// Dependencies: [5, 32, 5092, 5433, 5148, 5660, 5872, 5430, 5431, 9095, 6165, 5178, 1233, 5097, 502, 8309, 5093, 6556, 6099, 5115, 6073, 6168, 5176, 5186, 5147, 6100, 1389, 6680, 1071, 5437, 5100, 5099, 6101, 1112, 3, 11, 1088, 572, 6551, 1481, 1287, 5087, 16003, 16004, 9867, 10933, 5932, 5185, 16005, 9098, 9092, 16006, 2125, 1407, 2175, 12, 1257, 5416, 16007, 10932, 5184, 5105, 504, 2124, 7984, 2]
+// Dependencies: [5, 32, 5247, 5576, 5301, 5821, 6034, 5573, 5574, 9286, 6328, 5330, 1234, 5251, 502, 8476, 5248, 6719, 6262, 5260, 6236, 6331, 5328, 5338, 5300, 6263, 1392, 6843, 1071, 5580, 5254, 5253, 6264, 1113, 3, 11, 1088, 572, 6714, 1484, 1289, 5244, 16444, 16445, 10058, 11368, 6093, 5337, 16446, 9289, 9283, 16447, 2128, 1410, 2178, 12, 1258, 5542, 16448, 11367, 5336, 5259, 504, 2127, 8156, 2]
 // Exports: isNonMutedPrivateMessage
 
-// Module 5432 (ReadStateStore)
+// Module 5575 (ReadStateStore)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ThreadConstants from "ThreadConstants" /* 1112 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import networkAwareRetryDefault from "networkAwareRetry" /* 1481 */;
-import AppStateStore from "AppStateStore" /* 2124 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import _modDef2175 from "module_2175" /* 2175 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
-import ThreadActionUtils from "ThreadActionUtils" /* 5184 */;
-import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5185 */;
-import RootNavigationRef from "RootNavigationRef" /* 5416 */;
-import GuildScheduledEventStore2 from "GuildScheduledEventStore" /* 5872 */;
-import NSFWContentGate from "NSFWContentGate" /* 5932 */;
-import ReadStateConstants from "ReadStateConstants" /* 6101 */;
-import isMessageMentioned from "isMessageMentioned" /* 6551 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 7984 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9092 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9867 */;
-import ThreadNotificationSettings from "ThreadNotificationSettings" /* 10932 */;
-import isChannelFocused from "isChannelFocused" /* 10933 */;
-import OverlaySupported from "OverlaySupported" /* 16003 */;
-import OverlayVisibility from "OverlayVisibility" /* 16004 */;
-import MessageRequestUtils from "MessageRequestUtils" /* 16005 */;
-import visibleInlineChannels from "visibleInlineChannels" /* 16007 */;
+import ThreadConstants from "ThreadConstants" /* 1113 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import networkAwareRetryDefault from "networkAwareRetry" /* 1484 */;
+import AppStateStore from "AppStateStore" /* 2127 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import _modDef2178 from "module_2178" /* 2178 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5253 */;
+import ThreadActionUtils from "ThreadActionUtils" /* 5336 */;
+import BasicPermissionUtilsDefault from "BasicPermissionUtils" /* 5337 */;
+import RootNavigationRef from "RootNavigationRef" /* 5542 */;
+import GuildScheduledEventStore2 from "GuildScheduledEventStore" /* 6034 */;
+import NSFWContentGate from "NSFWContentGate" /* 6093 */;
+import ReadStateConstants from "ReadStateConstants" /* 6264 */;
+import isMessageMentioned from "isMessageMentioned" /* 6714 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 8156 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9283 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 10058 */;
+import ThreadNotificationSettings from "ThreadNotificationSettings" /* 11367 */;
+import isChannelFocused from "isChannelFocused" /* 11368 */;
+import OverlaySupported from "OverlaySupported" /* 16444 */;
+import OverlayVisibility from "OverlayVisibility" /* 16445 */;
+import MessageRequestUtils from "MessageRequestUtils" /* 16446 */;
+import visibleInlineChannels from "visibleInlineChannels" /* 16448 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
-import GatedChannelStore from "GatedChannelStore" /* 5148 */;
-import ExperimentStore from "ExperimentStore" /* 5660 */;
-import MessageRequestStore from "MessageRequestStore" /* 5430 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5431 */;
-import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9095 */;
-import ActiveThreadsStore from "ActiveThreadsStore" /* 6165 */;
-import JoinedThreadsStore from "JoinedThreadsStore" /* 5178 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
+import GatedChannelStore from "GatedChannelStore" /* 5301 */;
+import ExperimentStore from "ExperimentStore" /* 5821 */;
+import MessageRequestStore from "MessageRequestStore" /* 5573 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5574 */;
+import NotificationCenterItemsStore from "NotificationCenterItemsStore" /* 9286 */;
+import ActiveThreadsStore from "ActiveThreadsStore" /* 6328 */;
+import JoinedThreadsStore from "JoinedThreadsStore" /* 5330 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8309 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import DimensionStore from "DimensionStore" /* 6556 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import IdleStore from "IdleStore" /* 6073 */;
-import MessageStore from "MessageStore" /* 6168 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
-import UserStore from "UserStore" /* 1389 */;
-import WindowStore from "WindowStore" /* 6680 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8476 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import DimensionStore from "DimensionStore" /* 6719 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6262 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import IdleStore from "IdleStore" /* 6236 */;
+import MessageStore from "MessageStore" /* 6331 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
+import UserStore from "UserStore" /* 1392 */;
+import WindowStore from "WindowStore" /* 6843 */;
 import Constants from "Constants" /* 1071 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5437 */;
-import ChannelConstants from "ChannelConstants" /* 5100 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5580 */;
+import ChannelConstants from "ChannelConstants" /* 5254 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -98,12 +98,12 @@ let closure_54;
 let closure_55;
 let closure_56;
 let tmp;
-const isOptInEnabled = tmp(9098);
-const f90253 = () => {
+const isOptInEnabled = tmp(9289);
+const f91499 = () => {
   obj = DispatcherDefault;
   obj.dispatch({ type: "DECAY_READ_STATES" });
 };
-const f90256 = (type) => {
+const f91502 = (type) => {
   let last_pin_timestamp;
   if (closure_1_18(type.type)) {
     const value = closure_1_84.get(type.id);
@@ -143,7 +143,7 @@ function setDecayedReadStateTimer() {
   const timestamp1 = Date.now();
   closure_75 = timestamp1 - 3 * DurationsDefault.Millis.DAY;
   clearTimeout(timeout);
-  timeout = setTimeout(f90253, DurationsDefault.Millis.HOUR);
+  timeout = setTimeout(f91499, DurationsDefault.Millis.HOUR);
 }
 function parseTimestamp(arg0) {
   if (null == arg0) {
@@ -195,7 +195,7 @@ let obj = function _processBulkAckQueue() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c4;
@@ -244,7 +244,7 @@ let obj = function _processBulkAckQueue() {
           closure_130_68.length = 0;
           c69 = false;
           c6 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } else if (2 === c5) {
           if (arg0 === 1) {
             c6 = 3;
@@ -256,7 +256,7 @@ let obj = function _processBulkAckQueue() {
           } else {
             closure_130_80(closure_0);
             c6 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else if (arg0 === 1) {
           c6 = 3;
@@ -412,26 +412,40 @@ function shouldAutomaticallyAck(value, arg1) {
           if (null != messages) {
             if (messages.ready) {
               if (!messages.loadingMore) {
+                if (messages.isRecoveringFirstUnread) {
+                  if (messages.hasMoreAfter) {
+                    const currentUser9 = obj.getCurrentUser();
+                    let hasAnyStaffLevelResult9;
+                    if (currentUser9 != null) {
+                      hasAnyStaffLevelResult9 = currentUser9.hasAnyStaffLevel();
+                    }
+                    flag6 = false;
+                    if (hasAnyStaffLevelResult9) {
+                      logger.log("STAFF-ACK-LOG:", "Newer messages not loaded", value.channelId);
+                      flag6 = false;
+                    }
+                  }
+                }
                 const obj10 = isChannelFocused;
                 const result = obj10.isChannelFocusedForReadStateAck(value.channelId, arg1);
-                const currentUser9 = obj.getCurrentUser();
+                const currentUser10 = obj.getCurrentUser();
                 if (result) {
-                  let hasAnyStaffLevelResult9;
-                  if (currentUser9 != null) {
-                    hasAnyStaffLevelResult9 = currentUser9.hasAnyStaffLevel();
+                  let hasAnyStaffLevelResult10;
+                  if (currentUser10 != null) {
+                    hasAnyStaffLevelResult10 = currentUser10.hasAnyStaffLevel();
                   }
                   flag6 = true;
-                  if (hasAnyStaffLevelResult9) {
+                  if (hasAnyStaffLevelResult10) {
                     logger.log("STAFF-ACK-LOG:", "Acked", value.channelId);
                     flag6 = true;
                   }
                 } else {
-                  let hasAnyStaffLevelResult10;
-                  if (currentUser9 != null) {
-                    hasAnyStaffLevelResult10 = currentUser9.hasAnyStaffLevel();
+                  let hasAnyStaffLevelResult11;
+                  if (currentUser10 != null) {
+                    hasAnyStaffLevelResult11 = currentUser10.hasAnyStaffLevel();
                   }
                   flag6 = false;
-                  if (hasAnyStaffLevelResult10) {
+                  if (hasAnyStaffLevelResult11) {
                     logger.log("STAFF-ACK-LOG:", "Chat not focused", value.channelId);
                     flag6 = false;
                   }
@@ -440,35 +454,35 @@ function shouldAutomaticallyAck(value, arg1) {
               return flag6;
             }
           }
-          const currentUser10 = obj.getCurrentUser();
-          let hasAnyStaffLevelResult11;
-          if (currentUser10 != null) {
-            hasAnyStaffLevelResult11 = currentUser10.hasAnyStaffLevel();
+          const currentUser11 = obj.getCurrentUser();
+          let hasAnyStaffLevelResult12;
+          if (currentUser11 != null) {
+            hasAnyStaffLevelResult12 = currentUser11.hasAnyStaffLevel();
           }
           flag6 = false;
-          if (hasAnyStaffLevelResult11) {
+          if (hasAnyStaffLevelResult12) {
             logger.log("STAFF-ACK-LOG:", "Still loading messages", value.channelId);
             flag6 = false;
           }
         }
       } else {
-        const currentUser11 = obj.getCurrentUser();
-        let hasAnyStaffLevelResult12;
-        if (currentUser11 != null) {
-          hasAnyStaffLevelResult12 = currentUser11.hasAnyStaffLevel();
+        const currentUser12 = obj.getCurrentUser();
+        let hasAnyStaffLevelResult13;
+        if (currentUser12 != null) {
+          hasAnyStaffLevelResult13 = currentUser12.hasAnyStaffLevel();
         }
-        if (hasAnyStaffLevelResult12) {
+        if (hasAnyStaffLevelResult13) {
           logger.log("STAFF-ACK-LOG:", "No unread or mentions", value.channelId);
         }
         return false;
       }
     } else {
-      const currentUser12 = obj.getCurrentUser();
-      let hasAnyStaffLevelResult13;
-      if (currentUser12 != null) {
-        hasAnyStaffLevelResult13 = currentUser12.hasAnyStaffLevel();
+      const currentUser13 = obj.getCurrentUser();
+      let hasAnyStaffLevelResult14;
+      if (currentUser13 != null) {
+        hasAnyStaffLevelResult14 = currentUser13.hasAnyStaffLevel();
       }
-      if (hasAnyStaffLevelResult13) {
+      if (hasAnyStaffLevelResult14) {
         logger.log("STAFF-ACK-LOG:", "Cannot track unreads", value.channelId);
       }
       return false;
@@ -576,7 +590,7 @@ function mergeForGuild(guild) {
   const value3 = obj.get(guild.id, tmp3.GUILD_HOME);
   const fromTimestamp = require("SnowflakeUtils").fromTimestamp;
   require("SnowflakeUtils");
-  const tmp13 = _modDef2175;
+  const tmp13 = _modDef2178;
   const tmp13Result = tmp13(Date.now());
   const subtractResult = tmp13Result.subtract(24, "h");
   value3.lastMessageId = fromTimestamp(subtractResult.valueOf());
@@ -745,7 +759,7 @@ function handleMessageDelete(channelId) {
 }
 function handleLoadArchivedThreadsSuccess(threads) {
   threads = threads.threads;
-  const item = threads.forEach(f90256);
+  const item = threads.forEach(f91502);
 }
 function handleSearchMessagesSuccess(data) {
   data = data.data;
@@ -756,9 +770,9 @@ function handleSearchMessagesSuccess(data) {
     item = messages.forEach((arr) => {
       const mapped = arr.map((thread) => thread.thread);
       const found = mapped.filter(closure_1_0(closure_1_2[56]).isNotNullish);
-      const item = found.forEach(f90256);
+      const item = found.forEach(f91502);
     });
-    const item1 = threads.forEach(f90256);
+    const item1 = threads.forEach(f91502);
   });
 }
 function handleChannelDelete(channel) {
@@ -956,7 +970,7 @@ class ReadState {
     if (arg1 === undefined) {
       CHANNEL = ReadStateTypes.CHANNEL;
     }
-    merged = Object.assign({ type: null, outgoingAckTimer: null, ackMessageIdAtChannelSelect: null, ackedWhileCached: "t" });
+    merged = Object.assign({ type: null, outgoingAckTimer: null, ackMessageIdAtChannelSelect: null, ackedWhileCached: "formatToPlainString" });
     merged[0] = ReadStateTypes.CHANNEL;
     merged.channelId = channelId;
     merged.type = CHANNEL;
@@ -1016,7 +1030,7 @@ class ReadState {
         if (CHANNEL === undefined) {
           CHANNEL2 = ReadStateTypes.CHANNEL;
         }
-        merged = Object.assign({ type: null, outgoingAckTimer: null, ackMessageIdAtChannelSelect: null, ackedWhileCached: "t" });
+        merged = Object.assign({ type: null, outgoingAckTimer: null, ackMessageIdAtChannelSelect: null, ackedWhileCached: "formatToPlainString" });
         merged[0] = ReadStateTypes.CHANNEL;
         merged.channelId = channelId;
         merged.type = CHANNEL2;
@@ -1500,7 +1514,7 @@ class ReadState {
         let tmp9 = !result;
         const tmp4 = require;
         if (tmp9) {
-          const tmp4Result = tmp4(9098);
+          const tmp4Result = tmp4(9289);
           const result1 = tmp4Result.isOptInEnabledForGuild(self._guildId) && self._lastMessageTimestamp < closure_74;
           tmp9 = !result1 && self.canTrackUnreads();
           !result1 && self.canTrackUnreads();
@@ -1829,7 +1843,7 @@ class ReadState {
           const tmp5 = dependencyMap;
           const tmp7 = closure_2;
           if (tmp7) {
-            const promise = asyncRequire(16006, tmp5.paths);
+            const promise = asyncRequire(16447, tmp5.paths);
             promise.then((result) => {
               obj = closure_1_1;
               channelId = channelId.channelId;
@@ -2412,13 +2426,13 @@ class ReadStateStoreClass extends Store {
       return tmp;
     }, false);
   }
-  hasTrackedUnread(id) {
+  hasTrackedUnread(channelId) {
     let CHANNEL = arg1;
     if (arg1 === undefined) {
       let tmp = ReadStateTypes;
       CHANNEL = ReadStateTypes.CHANNEL;
     }
-    return ReadState.getValue(id, CHANNEL, (canTrackUnreads) => {
+    return ReadState.getValue(channelId, CHANNEL, (canTrackUnreads) => {
       const tmp = canTrackUnreads.canTrackUnreads() && canTrackUnreads.hasUnread();
       return tmp;
     }, false);
@@ -2530,12 +2544,12 @@ class ReadStateStoreClass extends Store {
   lastPinTimestamp(arg0) {
     return ReadState.getValue(arg0, ReadStateTypes.CHANNEL, (lastPinTimestamp) => lastPinTimestamp.lastPinTimestamp, null);
   }
-  getOldestUnreadMessageId(id) {
+  getOldestUnreadMessageId(channelId) {
     let CHANNEL = arg1;
     if (arg1 === undefined) {
       CHANNEL = ReadStateTypes.CHANNEL;
     }
-    return ReadState.getValue(id, CHANNEL, (canTrackUnreads) => {
+    return ReadState.getValue(channelId, CHANNEL, (canTrackUnreads) => {
       let prop = null;
       if (canTrackUnreads.canTrackUnreads()) {
         prop = canTrackUnreads.oldestUnreadMessageId;
@@ -2906,7 +2920,7 @@ obj = {
     const timestamp1 = Date.now();
     closure_75 = timestamp1 - 3 * DurationsDefault.Millis.DAY;
     clearTimeout(timeout);
-    timeout = setTimeout(f90253, DurationsDefault.Millis.HOUR);
+    timeout = setTimeout(f91499, DurationsDefault.Millis.HOUR);
     token = null;
     const tmp5 = channelId !== selectedChannelId && null != channelId;
     if (tmp5) {
@@ -2936,7 +2950,7 @@ obj = {
     const timestamp1 = Date.now();
     closure_75 = timestamp1 - 3 * DurationsDefault.Millis.DAY;
     clearTimeout(timeout);
-    timeout = setTimeout(f90253, DurationsDefault.Millis.HOUR);
+    timeout = setTimeout(f91499, DurationsDefault.Millis.HOUR);
     const item = readStates.forEach(function(type) {
       let CHANNEL = type.type;
       if (CHANNEL == null) {
@@ -3032,7 +3046,10 @@ obj = {
             isAfter = messages1.has(value.ackMessageId, true);
           }
           if (isAfter) {
-            value.unreadCount = value.unreadCount + messages.length;
+            const tmp4 = messages1.isRecoveringFirstUnread && !value.estimated;
+            if (!tmp4) {
+              value.unreadCount = value.unreadCount + messages.length;
+            }
             if (null == value.oldestUnreadMessageId) {
               value.rebuildChannelState();
             }
@@ -3042,7 +3059,7 @@ obj = {
     }
     const mapped = messages.map((thread) => thread.thread);
     const found = mapped.filter(GlobalUtils.isNotNullish);
-    const item = found.forEach(f90256);
+    const item = found.forEach(f91502);
   },
   MESSAGE_CREATE: function handleIncomingMessage(arg0) {
     let channelId2;
@@ -3324,7 +3341,7 @@ obj = {
   },
   CHANNEL_LOCAL_ACK: function handleChannelLocalAck(channelId) {
     const value = ReadState.get(channelId.channelId);
-    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: 100, isExplicitUserAction: 50, trackAnalytics: true });
+    return value.ack({ messageId: "JSON", local: "JSON", immediate: "formatToPlainString", force: "", isExplicitUserAction: "", trackAnalytics: 0 });
   },
   CHANNEL_PINS_ACK: function handleChannelPinsAck(timestamp) {
     timestamp = timestamp.timestamp;
@@ -3724,7 +3741,7 @@ obj = {
     const item = found.forEach((messageId) => {
       messageId = messageId.messageId;
       const value = ReadState.get(messageId.channelId, messageId.readStateType);
-      value.ack({ messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: 8, trackAnalytics: 152 });
+      value.ack({ messageId, local: true, immediate: "JSON", force: "formatToPlainString", isExplicitUserAction: 0.565, trackAnalytics: 0.65 });
     });
     if (context === closure_42) {
       const push = navigation.push;

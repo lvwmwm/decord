@@ -1,50 +1,53 @@
-// Module ID: 20052
-// Function ID: 20053
+// Module ID: 20379
+// Function ID: 20380
 // Name: FrameView
-// Dependencies: [32, 19, 5423, 7838, 5435, 21, 7668, 504, 20053, 572, 7850, 20054, 14343, 20055, 5670, 1113, 5441, 20056, 14360, 16495, 14388, 2]
+// Dependencies: [32, 19, 5550, 5578, 21, 7833, 504, 7998, 20380, 8010, 572, 8021, 20381, 14726, 20382, 5831, 1114, 5584, 20383, 14743, 12841, 5579, 14771, 2]
 // Exports: default
 
-// Module 20052 (FrameView)
+// Module 20379 (FrameView)
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl3 from "intl" /* 1113 */;
-import FramesConstants from "FramesConstants" /* 5435 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
-import leaveFrame from "leaveFrame" /* 7850 */;
-import FramePoolManagerDefault from "FramePoolManager" /* 16495 */;
-import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 20054 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
+import intl3 from "intl" /* 1114 */;
+import FramesConstants from "FramesConstants" /* 5578 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5831 */;
+import leaveFrame from "leaveFrame" /* 8021 */;
+import FramePoolManagerDefault from "FramePoolManager" /* 12841 */;
+import frames_getDefaultOrientationLockState from "frames/getDefaultOrientationLockState" /* 20381 */;
+import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
-import FrameTraceGrantStore from "FrameTraceGrantStore" /* 7838 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 import size from "module_2" /* 2 */;
 
+let _slicedToArray = _slicedToArray_mod;
 const FrameLayoutModes = FramesConstants.FrameLayoutModes;
 const jsx = Fragment.jsx;
-const result = size.fileFinishedImporting("modules/frames/native/FrameView.tsx");
+let result = size.fileFinishedImporting("modules/frames/native/FrameView.tsx");
 
 export default function FrameView(frame) {
-  let grant;
+  let allowPopupsResult;
+  let c3;
+  let fn;
   let isLandscape;
   let isResetting;
   let obj4;
-  let tmp15;
-  let tmp6;
-  let tmp7;
-  let tmpResult6;
+  let tmp17;
+  let tmp8;
+  let tmp9;
   frame = frame.frame;
   const iframeId = frame.iframeId;
   const presentation = frame.presentation;
+  _slicedToArray = undefined;
   const layoutMode = presentation.layoutMode;
   let portraitSafeAreasConfig = presentation.portraitSafeAreasConfig;
+  let tmp = frame;
   const tmp2 = layoutMode;
   const onActivityCrash = frame.onActivityCrash;
   const landscapeSafeAreasConfig = presentation.landscapeSafeAreasConfig;
-  let obj = frame(layoutMode[6]);
+  let obj = frame(layoutMode[5]);
   const data = obj.useApplication(frame.applicationId).data;
   const orientationLock = frame.data.orientationLock;
   const items = [ConjureProjectStore];
-  const tmpResult = frame(tmp2[7]);
+  const tmpResult = tmp(tmp2[6]);
   let stateFromStores = tmpResult.useStateFromStores(items, () => ConjureProjectStore.isConjureProjectApplication(frame.applicationId));
   if (!stateFromStores) {
     let conjureProjectId;
@@ -53,11 +56,18 @@ export default function FrameView(frame) {
     }
     stateFromStores = null != conjureProjectId;
   }
-  [tmp6, tmp7] = react.useState(true);
+  const tmpResult5 = tmp(tmp2[7]);
+  const result = tmpResult5.isConjurePreviewSurface(frame.surface);
+  _slicedToArray = result;
+  const tmp6 = result && true === frame.data.launch.waitForPreviewContent;
+  [tmp8, tmp9] = react.useState(true);
   _slicedToArray(react.useState(true), 2);
   const items1 = [frame.data.proxyTicket];
-  const tmpResult4 = frame(tmp2[8]);
-  const memoOne = tmpResult4.useMemoOne(() => grant.getGrant(), items1);
+  const tmpResult6 = tmp(tmp2[8]);
+  const memoOne = tmpResult6.useMemoOne(() => {
+    const obj = frame(layoutMode[9]);
+    return obj.getLaunchTraceGrant();
+  }, items1);
   const items2 = [layoutMode, , ];
   ({ applicationId: arr3[1], id: arr3[2] } = frame);
   const layoutEffect = react.useLayoutEffect(() => {
@@ -75,11 +85,11 @@ export default function FrameView(frame) {
     const obj = frames_getDefaultOrientationLockState;
     return obj.setOrientationLockState(frame.id, arg0, arg1);
   }, items4);
-  const tmpResult5 = frame(tmp2[12]);
-  const baseActivityView = tmpResult5.useBaseActivityView({ orientationLockState: orientationLock, showLoadingIndicator: tmp6, setShowLoadingStateForLockingOrientation: tmp7, application: data, setOrientationLockState: callback1 });
+  const tmpResult7 = tmp(tmp2[13]);
+  const baseActivityView = tmpResult7.useBaseActivityView({ orientationLockState: orientationLock, showLoadingIndicator: tmp8, setShowLoadingStateForLockingOrientation: tmp9, application: data, setOrientationLockState: callback1 });
   ({ isResetting, isLandscape } = baseActivityView);
-  const BaseActivityView = tmp(tmp2[12]).BaseActivityView;
-  ({
+  const BaseActivityView = tmp(tmp2[13]).BaseActivityView;
+  let obj3 = {
     onActivityCrash,
     applicationId: frame.applicationId,
     iframeId,
@@ -101,29 +111,43 @@ export default function FrameView(frame) {
     },
     activityUrl: frame.data.url,
     contextSource: obj4,
-    queryParams: tmp15(frame, frame(tmp2[18]).ActivityPlatform.MOBILE, undefined, memoOne),
+    queryParams: tmp17(frame, tmp(tmp2[19]).ActivityPlatform.MOBILE, undefined, memoOne),
+    waitForPreviewContent: tmp6,
     onPageLoaded() {
-      const obj = DispatcherDefault;
-      const obj2 = { type: "FRAME_PAGE_LOADED", frameId: frame.id, iframeId };
-      return obj.dispatch(obj2);
+      const tmp = c3;
+      if (tmp) {
+        const obj = FramePoolManagerDefault;
+        obj.setWebViewLoaded(frame.id, iframeId);
+      }
+      const obj2 = DispatcherDefault;
+      const obj3 = { type: "FRAME_PAGE_LOADED", frameId: frame.id, iframeId };
+      obj2.dispatch(obj3);
     },
     onLoadError: callback,
-    onLoadEnd() {
-      const obj = FramePoolManagerDefault;
-      return obj.setWebViewLoaded(frame.id, iframeId);
-    },
-    allowPopups: tmpResult6.allowPopups(data),
+    onLoadEnd: fn,
+    allowPopups: allowPopupsResult,
     referrerPolicy: "origin",
     isPipOrGridMode: layoutMode === FrameLayoutModes.PIP,
     safeAreasConfig: portraitSafeAreasConfig,
     ignoreSilentHardwareSwitch: !stateFromStores
-  });
-  obj4 = { type: frame(tmp2[16]).EmbeddedContextSourceType.FRAME, frameId: frame.id };
-  iframeId(tmp2[13]);
-  tmp15 = iframeId(tmp2[17]);
-  tmpResult6 = frame(tmp2[20]);
+  };
+  obj4 = { type: tmp(tmp2[17]).EmbeddedContextSourceType.FRAME, frameId: frame.id };
+  iframeId(tmp2[14]);
+  fn = undefined;
+  tmp17 = iframeId(tmp2[18]);
+  if (!tmp6) {
+    fn = () => {
+      const obj = FramePoolManagerDefault;
+      return obj.setWebViewLoaded(frame.id, iframeId);
+    };
+  }
+  allowPopupsResult = frame.surface.type !== tmp(tmp2[21]).EmbeddedSurfaceType.DEMO;
+  if (allowPopupsResult) {
+    const tmpResult8 = tmp(tmp2[22]);
+    allowPopupsResult = tmpResult8.allowPopups(data);
+  }
   if (isLandscape) {
     portraitSafeAreasConfig = landscapeSafeAreasConfig;
   }
-  return <BaseActivityView showLoadingIndicator={tmp6} isResetting={isResetting}>{null}</BaseActivityView>;
+  return <BaseActivityView showLoadingIndicator={tmp8} isResetting={isResetting}>{null}</BaseActivityView>;
 };

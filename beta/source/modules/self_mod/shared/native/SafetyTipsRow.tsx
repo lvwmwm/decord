@@ -1,16 +1,16 @@
-// Module ID: 11758
-// Function ID: 11759
+// Module ID: 12178
+// Function ID: 12179
 // Name: SafetyTipsRow
-// Dependencies: [19, 17, 21, 5244, 575, 6857, 5762, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 7020, 5923, 2]
 // Exports: default
 
-// Module 11758 (SafetyTipsRow)
+// Module 12178 (SafetyTipsRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import Text_Text from "Text/Text" /* 5923 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,26 +1,26 @@
-// Module ID: 16874
-// Function ID: 16875
+// Module ID: 17304
+// Function ID: 17305
 // Name: BlockedUserRowV2
-// Dependencies: [19, 1389, 21, 8020, 7667, 1113, 5813, 6857, 1188, 16875, 5776, 504, 2]
+// Dependencies: [19, 1392, 21, 8192, 7832, 1114, 5975, 7020, 1189, 17305, 5937, 504, 2]
 // Exports: default
 
-// Module 16874 (BlockedUserRowV2)
+// Module 17304 (BlockedUserRowV2)
 import Fragment from "Fragment" /* 21 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8020 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8192 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 function BlockedUserRow(userRecord) {
   let intl2;
   userRecord = userRecord.userRecord;
   let analyticsLocations;
-  analyticsLocations = analyticsLocations(7667)().analyticsLocations;
-  const intl = userRecord(1113).intl;
+  analyticsLocations = analyticsLocations(7832)().analyticsLocations;
+  const intl = userRecord(1114).intl;
   const formatToPlainString = intl.formatToPlainString;
   let username = userRecord.globalName;
-  const izBDZN = userRecord(1113).t.izBDZN;
+  const izBDZN = userRecord(1114).t.izBDZN;
   if (username == null) {
     username = userRecord.username;
   }
@@ -29,14 +29,14 @@ function BlockedUserRow(userRecord) {
     showUserProfileActionSheetDefault(obj);
   }
   const formatToPlainStringResult = formatToPlainString(izBDZN, { name: username });
-  const TableRow = tmp2(6857).TableRow;
-  let obj2 = { user: userRecord, guildId: "t", size: tmp2(1188).AvatarSizes.REFRESH_MEDIUM_32 };
-  const Avatar = tmp2(1188).Avatar;
+  const TableRow = tmp2(7020).TableRow;
+  let obj2 = { user: userRecord, guildId: "t", size: tmp2(1189).AvatarSizes.REFRESH_MEDIUM_32 };
+  const Avatar = tmp2(1189).Avatar;
   const items = [{ name: "activate" }, { name: "unblock", label: formatToPlainStringResult }];
   ({
     size: "sm",
     variant: "secondary",
-    text: intl2.string(userRecord(1113).t["PR/xUz"]),
+    text: intl2.string(userRecord(1114).t["PR/xUz"]),
     accessibilityLabel: formatToPlainStringResult,
     onPress() {
       const id = userRecord.id;
@@ -44,8 +44,8 @@ function BlockedUserRow(userRecord) {
       obj.unblockUser(id, { location: "blocked-users-list-mobile-v2" });
     }
   });
-  const Button = tmp2(5776).Button;
-  intl2 = tmp2(1113).intl;
+  const Button = tmp2(5937).Button;
+  intl2 = tmp2(1114).intl;
   return <TableRow accessible={false} icon={null} label={null} onPress={handleOpenProfile} trailing={null} />;
 }
 const jsx = Fragment.jsx;

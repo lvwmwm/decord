@@ -1,24 +1,24 @@
-// Module ID: 15176
-// Function ID: 15177
+// Module ID: 15521
+// Function ID: 15522
 // Name: ApplicationEducation
-// Dependencies: [19, 17, 1071, 21, 5244, 575, 7905, 5878, 1113, 5956, 15177, 7924, 10750, 5762, 15179, 2]
+// Dependencies: [19, 17, 1071, 21, 5396, 575, 8077, 6040, 1114, 6117, 15522, 8096, 10943, 5923, 15524, 2]
 // Exports: default
 
-// Module 15176 (ApplicationEducation)
+// Module 15521 (ApplicationEducation)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import OAuth2Scopes from "OAuth2Scopes" /* 5878 */;
-import FriendsIcon from "FriendsIcon" /* 5956 */;
-import useIsSocialLayerParentApplicationDefault from "useIsSocialLayerParentApplication" /* 7905 */;
-import GameControllerIcon from "GameControllerIcon" /* 7924 */;
-import SettingsIcon from "SettingsIcon" /* 10750 */;
-import ChatSmileIcon from "ChatSmileIcon" /* 15177 */;
-import AuthorizeFormSeparator from "AuthorizeFormSeparator" /* 15179 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import OAuth2Scopes from "OAuth2Scopes" /* 6040 */;
+import FriendsIcon from "FriendsIcon" /* 6117 */;
+import useIsSocialLayerParentApplicationDefault from "useIsSocialLayerParentApplication" /* 8077 */;
+import GameControllerIcon from "GameControllerIcon" /* 8096 */;
+import SettingsIcon from "SettingsIcon" /* 10943 */;
+import ChatSmileIcon from "ChatSmileIcon" /* 15522 */;
+import AuthorizeFormSeparator from "AuthorizeFormSeparator" /* 15524 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -71,18 +71,18 @@ export default function ApplicationEducation(arg0) {
   const tmp3 = useIsSocialLayerParentApplicationDefault(application);
   if (accountScopes.includes(OAuth2Scopes.OAuth2Scopes.SDK_SOCIAL_LAYER)) {
     let formatToPlainStringResult;
-    const intl5 = tmp4(1113).intl;
+    const intl5 = tmp4(1114).intl;
     if (tmp3) {
       const obj2 = { applicationName: application.name };
-      formatToPlainStringResult = intl5.formatToPlainString(tmp4(1113).t["3Mau0y"], obj2);
+      formatToPlainStringResult = intl5.formatToPlainString(tmp4(1114).t["3Mau0y"], obj2);
     } else {
-      formatToPlainStringResult = intl5.string(tmp4(1113).t.ex4sMU);
+      formatToPlainStringResult = intl5.string(tmp4(1114).t.ex4sMU);
     }
     const push2 = items.push;
     const obj3 = { iconComponent: FriendsIcon.FriendsIcon, text: formatToPlainString2Result };
-    const intl6 = tmp4(1113).intl;
+    const intl6 = tmp4(1114).intl;
     const formatToPlainString2 = intl6.formatToPlainString;
-    const t4 = tmp4(1113).t;
+    const t4 = tmp4(1114).t;
     if (tmp3) {
       const obj4 = { maxFriends: MAX_FRIENDS };
       formatToPlainString2Result = formatToPlainString2(t4.z9peav, obj4);
@@ -91,27 +91,27 @@ export default function ApplicationEducation(arg0) {
       formatToPlainString2Result = formatToPlainString2(t4.WNKzo9, obj5);
     }
     const obj6 = { iconComponent: ChatSmileIcon.ChatSmileIcon, text: string3Result };
-    const intl7 = tmp4(1113).intl;
+    const intl7 = tmp4(1114).intl;
     const string3 = intl7.string;
-    const t5 = tmp4(1113).t;
+    const t5 = tmp4(1114).t;
     if (tmp3) {
       string3Result = string3(t5.daY6xj);
     } else {
       string3Result = string3(t5.j7peBh);
     }
     const obj7 = { iconComponent: GameControllerIcon.GameControllerIcon, text: string4Result };
-    const intl8 = tmp4(1113).intl;
+    const intl8 = tmp4(1114).intl;
     const string4 = intl8.string;
-    const t6 = tmp4(1113).t;
+    const t6 = tmp4(1114).t;
     if (tmp3) {
       string4Result = string4(t6["/bdaNN"]);
     } else {
       string4Result = string4(t6["feD3+i"]);
     }
     const obj8 = { iconComponent: SettingsIcon.SettingsIcon, text: string5Result };
-    const intl9 = tmp4(1113).intl;
+    const intl9 = tmp4(1114).intl;
     const string5 = intl9.string;
-    const t7 = tmp4(1113).t;
+    const t7 = tmp4(1114).t;
     if (tmp3) {
       string5Result = string5(t7.mSqazC);
     } else {
@@ -121,18 +121,18 @@ export default function ApplicationEducation(arg0) {
     arr2 = formatToPlainStringResult;
   } else if (accountScopes.includes(OAuth2Scopes.OAuth2Scopes.SDK_SOCIAL_LAYER_PRESENCE)) {
     let formatToPlainStringResult1;
-    const intl = tmp4(1113).intl;
+    const intl = tmp4(1114).intl;
     if (tmp3) {
       let obj = { applicationName: application.name };
-      formatToPlainStringResult1 = intl.formatToPlainString(tmp4(1113).t["3Mau0y"], obj);
+      formatToPlainStringResult1 = intl.formatToPlainString(tmp4(1114).t["3Mau0y"], obj);
     } else {
-      formatToPlainStringResult1 = intl.string(tmp4(1113).t.ex4sMU);
+      formatToPlainStringResult1 = intl.string(tmp4(1114).t.ex4sMU);
     }
     const push = items.push;
     const obj9 = { iconComponent: FriendsIcon.FriendsIcon, text: formatToPlainStringResult2 };
-    const intl2 = tmp4(1113).intl;
+    const intl2 = tmp4(1114).intl;
     const formatToPlainString = intl2.formatToPlainString;
-    const t = tmp4(1113).t;
+    const t = tmp4(1114).t;
     if (tmp3) {
       const obj10 = { maxFriends: MAX_FRIENDS };
       formatToPlainStringResult2 = formatToPlainString(t.z9peav, obj10);
@@ -141,18 +141,18 @@ export default function ApplicationEducation(arg0) {
       formatToPlainStringResult2 = formatToPlainString(t.WNKzo9, obj11);
     }
     const obj12 = { iconComponent: GameControllerIcon.GameControllerIcon, text: stringResult };
-    const intl3 = tmp4(1113).intl;
+    const intl3 = tmp4(1114).intl;
     const string = intl3.string;
-    const t2 = tmp4(1113).t;
+    const t2 = tmp4(1114).t;
     if (tmp3) {
       stringResult = string(t2["/bdaNN"]);
     } else {
       stringResult = string(t2["feD3+i"]);
     }
     const obj13 = { iconComponent: SettingsIcon.SettingsIcon, text: string2Result };
-    const intl4 = tmp4(1113).intl;
+    const intl4 = tmp4(1114).intl;
     const string2 = intl4.string;
-    const t3 = tmp4(1113).t;
+    const t3 = tmp4(1114).t;
     if (tmp3) {
       string2Result = string2(t3.mSqazC);
     } else {
@@ -171,7 +171,7 @@ export default function ApplicationEducation(arg0) {
       tmp26 = null;
       if (arr2.length > 0) {
         const obj15 = { variant: "body-sm/normal", color: "text-default", children: arr2 };
-        tmp26 = hasOwnProperty(tmp4(5762).Text, obj15);
+        tmp26 = hasOwnProperty(tmp4(5923).Text, obj15);
       }
     }
     const obj16 = { children: items2 };

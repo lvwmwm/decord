@@ -1,16 +1,18 @@
-// Module ID: 8781
-// Function ID: 8782
+// Module ID: 8967
+// Function ID: 8968
 // Name: CollectiblesTargetedOfferPromotionUtils
-// Dependencies: [8743, 7758, 8364, 8363, 2]
+// Dependencies: [8929, 8930, 7923, 8532, 8531, 2]
 // Exports: getTargetedOfferPromotionFlavorModalGradient, getTargetedOfferPromotionFlavorStyleOTPCheckout, getTargetedOfferPromotionForCollectiblesProduct, hasFiatExclusiveTargetedOfferPromotion, isCollectiblesTargetedOfferPromotion
 
-// Module 8781 (CollectiblesTargetedOfferPromotionUtils)
-import StorefrontTypes from "StorefrontTypes" /* 7758 */;
-import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8363 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8364 */;
-import StorefrontCollectiblesTypes from "StorefrontCollectiblesTypes" /* 8743 */;
+// Module 8967 (CollectiblesTargetedOfferPromotionUtils)
+import StorefrontTypes from "StorefrontTypes" /* 7923 */;
+import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8531 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8532 */;
+import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8929 */;
+import StorefrontCollectiblesTypes from "StorefrontCollectiblesTypes" /* 8930 */;
 import size from "module_2" /* 2 */;
 
+let closure_2 = StorefrontPromotionRecord.doesStorefrontPromotionCoverSku;
 const result = size.fileFinishedImporting("modules/collectibles/utils/CollectiblesTargetedOfferPromotionUtils.tsx");
 
 export function isCollectiblesTargetedOfferPromotion(collectiblesPromotionForProduct) {
@@ -26,7 +28,7 @@ export function isCollectiblesTargetedOfferPromotion(collectiblesPromotionForPro
   }
   return type === StorefrontCollectiblesTypes.StorefrontPromotionCollectiblesType.TARGETED_OFFER;
 }
-export function getTargetedOfferPromotionForCollectiblesProduct(isFirstParty, rewardStatus, collectiblesPricingPromotionForProduct) {
+export function getTargetedOfferPromotionForCollectiblesProduct(skuId, rewardStatus, collectiblesPricingPromotionForProduct) {
   let tmp = collectiblesPricingPromotionForProduct;
   if (collectiblesPricingPromotionForProduct === undefined) {
     tmp = null;
@@ -64,30 +66,35 @@ export function getTargetedOfferPromotionForCollectiblesProduct(isFirstParty, re
           }
           let tmp7 = null;
           if (null != discount) {
-            tmp7 = null;
-            const tmp3Result = CollectiblesUtils;
-            if (!tmp3Result.isPremiumCollectiblesProduct(isFirstParty)) {
-              let tmp9 = null;
-              if (isFirstParty.isFirstParty) {
-                let tmp10;
-                const tmp3Result3 = CollectiblesUtils;
-                if (!tmp3Result3.isBundleProduct(isFirstParty)) {
-                  let tmp11 = null;
-                  if (discount.fiatEnabled) {
-                    tmp11 = null;
-                    const tmp3Result4 = CollectiblesProductUtils;
-                    if (tmp3Result4.getHasNonOrbPrice(isFirstParty)) {
-                      tmp11 = rewardStatus;
+            let tmp10 = null;
+            if (closure_2(rewardStatus, skuId.skuId)) {
+              let tmp11 = null;
+              const tmp3Result = CollectiblesUtils;
+              if (!tmp3Result.isPremiumCollectiblesProduct(skuId)) {
+                let tmp12 = null;
+                if (skuId.isFirstParty) {
+                  let tmp13;
+                  const tmp3Result3 = CollectiblesUtils;
+                  if (!tmp3Result3.isBundleProduct(skuId)) {
+                    let tmp14 = null;
+                    if (discount.fiatEnabled) {
+                      tmp14 = null;
+                      const tmp3Result4 = CollectiblesProductUtils;
+                      if (tmp3Result4.getHasNonOrbPrice(skuId)) {
+                        tmp14 = rewardStatus;
+                      }
                     }
+                    tmp13 = tmp14;
+                  } else {
+                    tmp13 = null;
                   }
-                  tmp10 = tmp11;
-                } else {
-                  tmp10 = null;
+                  tmp12 = tmp13;
                 }
-                tmp9 = tmp10;
+                tmp11 = tmp12;
               }
-              tmp7 = tmp9;
+              tmp10 = tmp11;
             }
+            tmp7 = tmp10;
           }
           return tmp7;
         }

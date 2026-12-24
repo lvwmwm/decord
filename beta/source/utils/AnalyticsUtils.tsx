@@ -1,28 +1,28 @@
-// Module ID: 1258
-// Function ID: 1259
+// Module ID: 1259
+// Function ID: 1260
 // Name: AnalyticsUtils
-// Dependencies: [109, 19, 1259, 1363, 1071, 1365, 1366, 1367, 1373, 1266, 1374, 1244, 572, 1375, 1113, 7, 1271, 2, 1377]
+// Dependencies: [109, 19, 1260, 1365, 1071, 1367, 1368, 1369, 1375, 1267, 1376, 1245, 572, 1377, 1114, 7, 1273, 2, 1379]
 // Exports: addExtraAnalyticsDecorator, clearAnalyticsEventsRecording, debugLogEvent, expandLocation, getAnalyticsEventsRecording, getNewAnalyticsLoadId, isGameApplicationType, setUTMContext, startRecordingAnalyticsEvents, stopRecordingAnalyticsEvents, trackNetworkAction
 
-// Module 1258 (AnalyticsUtils)
+// Module 1259 (AnalyticsUtils)
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl from "intl" /* 1113 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import v1 from "v1" /* 1271 */;
-import AccessibilityConstants from "AccessibilityConstants" /* 1365 */;
-import ApplicationConstants from "ApplicationConstants" /* 1366 */;
-import utils_GlobalUtils from "utils/GlobalUtils" /* 1373 */;
-import CommonSentryInitUtils from "CommonSentryInitUtils" /* 1374 */;
-import ProcessUtilsDefault from "ProcessUtils" /* 1375 */;
-import utils_AnalyticsSchemaAll from "utils/AnalyticsSchema" /* 1377 */;
+import intl from "intl" /* 1114 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import v1 from "v1" /* 1273 */;
+import AccessibilityConstants from "AccessibilityConstants" /* 1367 */;
+import ApplicationConstants from "ApplicationConstants" /* 1368 */;
+import utils_GlobalUtils from "utils/GlobalUtils" /* 1375 */;
+import CommonSentryInitUtils from "CommonSentryInitUtils" /* 1376 */;
+import ProcessUtilsDefault from "ProcessUtils" /* 1377 */;
+import utils_AnalyticsSchemaAll from "utils/AnalyticsSchema" /* 1379 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import ImpressionStore from "ImpressionStore" /* 1259 */;
-import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1363 */;
+import ImpressionStore from "ImpressionStore" /* 1260 */;
+import DeveloperOptionsStore from "DeveloperOptionsStore" /* 1365 */;
 import Constants from "Constants" /* 1071 */;
-import shim from "shim" /* 1367 */;
-import AnalyticsUtils_mod from "discord_common/AnalyticsUtils" /* 1266 */;
+import shim from "shim" /* 1369 */;
+import AnalyticsUtils_mod from "discord_common/AnalyticsUtils" /* 1267 */;
 import size from "module_2" /* 2 */;
 
 let AnalyticEvents;
@@ -84,6 +84,7 @@ let obj57;
 let obj58;
 let obj59;
 let obj6;
+let obj60;
 let obj7;
 let obj8;
 let obj9;
@@ -277,16 +278,17 @@ let obj = {
   [AnalyticEvents.GUILD_TOOLTIP_SHOWN]: obj38,
   [AnalyticEvents.ACK_COMMUNITY_MESSAGES]: obj39,
   [AnalyticEvents.REDESIGN_NAV_BAR_CLICKED]: obj40,
-  [AnalyticEvents.CHANNEL_LIST_END_REACHED]: obj41,
-  [AnalyticEvents.EXPLICIT_MEDIA_REDACTABLE_MESSAGES_LOADED]: obj42,
-  [AnalyticEvents.LIVE_ACTIVITY_SETTINGS_UPDATED]: obj43,
-  [AnalyticEvents.MEDIA_INPUT_VOLUME_CHANGED]: obj44,
-  [AnalyticEvents.MEDIA_OUTPUT_VOLUME_CHANGED]: obj45,
-  [AnalyticEvents.APP_DMS_QUICK_LAUNCHER_IMPRESSION]: obj46,
-  [AnalyticEvents.USER_VOICE_ACTIVITY_VIEWED]: obj47,
-  [AnalyticEvents.PARTY_VOICE_ACTIVITY_VIEWED]: obj48,
-  [AnalyticEvents.MEMBER_LIST_SWIPE_PEEK]: obj49,
-  [AnalyticEvents.REDACTABLE_MESSAGE_LOADED]: obj50,
+  [AnalyticEvents.NAV_BUTTON_CLICKED]: obj41,
+  [AnalyticEvents.CHANNEL_LIST_END_REACHED]: obj42,
+  [AnalyticEvents.EXPLICIT_MEDIA_REDACTABLE_MESSAGES_LOADED]: obj43,
+  [AnalyticEvents.LIVE_ACTIVITY_SETTINGS_UPDATED]: obj44,
+  [AnalyticEvents.MEDIA_INPUT_VOLUME_CHANGED]: obj45,
+  [AnalyticEvents.MEDIA_OUTPUT_VOLUME_CHANGED]: obj46,
+  [AnalyticEvents.APP_DMS_QUICK_LAUNCHER_IMPRESSION]: obj47,
+  [AnalyticEvents.USER_VOICE_ACTIVITY_VIEWED]: obj48,
+  [AnalyticEvents.PARTY_VOICE_ACTIVITY_VIEWED]: obj49,
+  [AnalyticEvents.MEMBER_LIST_SWIPE_PEEK]: obj50,
+  [AnalyticEvents.REDACTABLE_MESSAGE_LOADED]: obj51,
   [AnalyticEvents.OPEN_MODAL]: (type) => {
     function throttleKeys(type) {
       const items = [type.type];
@@ -299,15 +301,15 @@ let obj = {
     }
     return tmp;
   },
-  [AnalyticEvents.MODERATOR_QUEUE_ACTION]: obj51,
-  [AnalyticEvents.NOTIFICATION_PERMISSION_STATUS]: obj52,
-  [AnalyticEvents.SEARCH_BAR_VIEWED]: obj53,
-  [AnalyticEvents.AD_IDENTIFIER_FETCHED]: obj54,
-  [AnalyticEvents.ACTIVITY_PANEL_SDK_LINK_VIEWED]: obj55,
-  [AnalyticEvents.LIBDISCORE_SLOW_TIMERS]: obj56,
-  [AnalyticEvents.VIDEO_STREAM_ZOOM_CHANGED]: obj57,
-  [AnalyticEvents.CACHE_STATS_RECORDED]: obj58,
-  [AnalyticEvents.TYPING_INDICATOR_STYLE_SEEN]: obj59
+  [AnalyticEvents.MODERATOR_QUEUE_ACTION]: obj52,
+  [AnalyticEvents.NOTIFICATION_PERMISSION_STATUS]: obj53,
+  [AnalyticEvents.SEARCH_BAR_VIEWED]: obj54,
+  [AnalyticEvents.AD_IDENTIFIER_FETCHED]: obj55,
+  [AnalyticEvents.ACTIVITY_PANEL_SDK_LINK_VIEWED]: obj56,
+  [AnalyticEvents.LIBDISCORE_SLOW_TIMERS]: obj57,
+  [AnalyticEvents.VIDEO_STREAM_ZOOM_CHANGED]: obj58,
+  [AnalyticEvents.CACHE_STATS_RECORDED]: obj59,
+  [AnalyticEvents.TYPING_INDICATOR_STYLE_SEEN]: obj60
 };
 obj2 = {
   throttlePeriod: 300000,
@@ -604,12 +606,20 @@ obj40 = {
 };
 obj41 = {
   throttlePeriod: 900000,
+  throttleKeys(arg0) {
+    const items = [, ];
+    ({ button: arr[0], gesture: arr[1] } = arg0);
+    return items;
+  }
+};
+obj42 = {
+  throttlePeriod: 900000,
   throttleKeys(guild_id) {
     const items = [guild_id.guild_id];
     return items;
   }
 };
-obj42 = {
+obj43 = {
   throttlePeriod: 60000,
   throttleKeys(arg0) {
     const items = [, ];
@@ -617,17 +627,10 @@ obj42 = {
     return items;
   }
 };
-obj43 = {
+obj44 = {
   throttlePeriod: 3600000,
   throttleKeys() {
     return [];
-  }
-};
-obj44 = {
-  throttlePeriod: 300000,
-  throttleKeys(location_stack) {
-    const items = [location_stack.location_stack];
-    return items;
   }
 };
 obj45 = {
@@ -638,13 +641,20 @@ obj45 = {
   }
 };
 obj46 = {
+  throttlePeriod: 300000,
+  throttleKeys(location_stack) {
+    const items = [location_stack.location_stack];
+    return items;
+  }
+};
+obj47 = {
   throttlePeriod: 900000,
   throttleKeys(channel_id) {
     const items = [channel_id.channel_id];
     return items;
   }
 };
-obj47 = {
+obj48 = {
   throttlePeriod: 300000,
   throttleKeys(arg0) {
     const items = [, ];
@@ -653,7 +663,7 @@ obj47 = {
   },
   deduplicate: true
 };
-obj48 = {
+obj49 = {
   throttlePeriod: 300000,
   throttleKeys(voice_channel_id) {
     const items = [voice_channel_id.voice_channel_id];
@@ -661,14 +671,14 @@ obj48 = {
   },
   deduplicate: true
 };
-obj49 = {
+obj50 = {
   throttlePeriod: 1000,
   throttleKeys(channel_id) {
     const items = [channel_id.channel_id];
     return items;
   }
 };
-obj50 = {
+obj51 = {
   throttlePeriod: 900000,
   throttleKeys(arg0) {
     const items = [, ];
@@ -676,14 +686,14 @@ obj50 = {
     return items;
   }
 };
-obj51 = {
+obj52 = {
   throttlePeriod: 10000,
   throttleKeys(guild_id) {
     const items = [guild_id.guild_id];
     return items;
   }
 };
-obj52 = {
+obj53 = {
   throttlePeriod: 43200000,
   throttleKeys(arg0) {
     const items = [, , , ];
@@ -691,59 +701,59 @@ obj52 = {
     return items;
   }
 };
-obj53 = {
+obj54 = {
   throttlePeriod: 3600000,
   throttleKeys(search_type) {
     const items = [search_type.search_type];
     return items;
   }
 };
-obj54 = {
+obj55 = {
   throttlePeriod: 86400000,
   throttleKeys() {
     return [];
   }
 };
-obj55 = {
+obj56 = {
   throttlePeriod: 86400000,
   throttleKeys(application_id) {
     const items = [application_id.application_id];
     return items;
   }
 };
-obj56 = {
+obj57 = {
   throttlePeriod: 3600000,
   throttleKeys() {
     return [];
   }
 };
-obj57 = {
+obj58 = {
   throttlePeriod: 1000,
   throttleKeys() {
     return [];
   }
 };
-obj58 = {
+obj59 = {
   throttlePeriod: 900000,
   throttleKeys() {
     return [];
   }
 };
-obj59 = {
+obj60 = {
   throttlePeriod: 86400000,
   throttleKeys() {
     return [];
   }
 };
 AnalyticsUtils = AnalyticsUtils_mod;
-const obj60 = { addBreadcrumb, analyticEventConfigs: obj, dispatcher: DispatcherDefault, TRACK_ACTION_NAME: "TRACK" };
-let closure_22 = AnalyticsUtils.trackMaker(obj60);
+const obj61 = { addBreadcrumb, analyticEventConfigs: obj, dispatcher: DispatcherDefault, TRACK_ACTION_NAME: "TRACK" };
+let closure_22 = AnalyticsUtils.trackMaker(obj61);
 let c24 = false;
 let closure_25 = {};
 AnalyticsUtils = AnalyticsUtils_mod;
-const obj61 = { addBreadcrumb, analyticEventConfigs: obj, dispatcher: DispatcherDefault, TRACK_ACTION_NAME: "TRACK" };
-let closure_26 = AnalyticsUtils.trackMaker(obj61);
-const obj62 = {
+const obj62 = { addBreadcrumb, analyticEventConfigs: obj, dispatcher: DispatcherDefault, TRACK_ACTION_NAME: "TRACK" };
+let closure_26 = AnalyticsUtils.trackMaker(obj62);
+const obj63 = {
   getCampaignParams: AnalyticsUtils.getCampaignParams,
   setSystemAccessibilityFeatures(getActiveFeatures) {
     getAccessibilityFeatures = getActiveFeatures;
@@ -792,7 +802,7 @@ const obj62 = {
 AnalyticsUtils = Object.assign(AnalyticsUtils);
 const result1 = size.fileFinishedImporting("utils/AnalyticsUtils.tsx");
 
-export default obj62;
+export default obj63;
 export const AnalyticsContext = context;
 export { launchSignature };
 export function addExtraAnalyticsDecorator(arg0) {

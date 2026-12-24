@@ -1,10 +1,10 @@
-// Module ID: 5446
-// Function ID: 5447
+// Module ID: 5589
+// Function ID: 5590
 // Name: VoiceStateRecord
-// Dependencies: [1409, 2]
+// Dependencies: [1412, 2]
 
-// Module 5446 (VoiceStateRecord)
-import Record from "Record" /* 1409 */;
+// Module 5589 (VoiceStateRecord)
+import Record from "Record" /* 1412 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("records/VoiceStateRecord.tsx");

@@ -1,15 +1,15 @@
-// Module ID: 12888
-// Function ID: 12889
+// Module ID: 13351
+// Function ID: 13352
 // Name: CheckpointPressable
-// Dependencies: [17, 6173, 21, 575, 5244, 2]
+// Dependencies: [17, 6336, 21, 575, 5396, 2]
 // Exports: default
 
-// Module 12888 (CheckpointPressable)
+// Module 13351 (CheckpointPressable)
 import nativeDefault from "native" /* 575 */;
 import react_native from "react-native" /* 17 */;
-import CheckpointConstants from "CheckpointConstants" /* 6173 */;
+import CheckpointConstants from "CheckpointConstants" /* 6336 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let CHECKPOINT_CONTROL_SIZE;

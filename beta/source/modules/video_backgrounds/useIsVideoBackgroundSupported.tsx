@@ -1,13 +1,13 @@
-// Module ID: 14475
-// Function ID: 14476
+// Module ID: 14858
+// Function ID: 14859
 // Name: useIsVideoBackgroundSupported
-// Dependencies: [2137, 504, 5638, 2]
+// Dependencies: [2140, 504, 5799, 2]
 // Exports: default
 
-// Module 14475 (useIsVideoBackgroundSupported)
+// Module 14858 (useIsVideoBackgroundSupported)
 import get_initialized from "get initialized" /* 504 */;
-import isVideoBackgroundSupportedDefault from "isVideoBackgroundSupported" /* 5638 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import isVideoBackgroundSupportedDefault from "isVideoBackgroundSupported" /* 5799 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/video_backgrounds/useIsVideoBackgroundSupported.tsx");

@@ -1,30 +1,30 @@
-// Module ID: 20473
-// Function ID: 20474
+// Module ID: 15727
+// Function ID: 15728
 // Name: AddAvatarModal
-// Dependencies: [5, 32, 19, 17, 8717, 1071, 21, 5244, 575, 6943, 5846, 1634, 504, 20474, 16575, 8726, 8894, 6581, 8721, 8723, 5762, 1113, 20483, 1188, 5776, 20471, 1266, 7919, 6885, 7369, 2]
+// Dependencies: [5, 32, 19, 17, 8897, 1071, 21, 5396, 575, 7106, 6008, 1637, 504, 15714, 15723, 9077, 9081, 6744, 8900, 8905, 5923, 1114, 15724, 1189, 5937, 15725, 1267, 8091, 7048, 7532, 2]
 
-// Module 20473 (AddAvatarModal)
+// Module 15727 (AddAvatarModal)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import intl5 from "intl" /* 1113 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import NavigatorHeader from "NavigatorHeader" /* 6885 */;
-import NavigatorConstants from "NavigatorConstants" /* 6943 */;
-import Navigator from "Navigator" /* 7369 */;
-import RecentAvatarUtils from "RecentAvatarUtils" /* 8726 */;
-import VideoBackground from "VideoBackground" /* 8894 */;
-import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 16575 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20471 */;
-import PresetAvatarSelect from "PresetAvatarSelect" /* 20474 */;
+import intl5 from "intl" /* 1114 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
+import NavigatorHeader from "NavigatorHeader" /* 7048 */;
+import NavigatorConstants from "NavigatorConstants" /* 7106 */;
+import Navigator from "Navigator" /* 7532 */;
+import RecentAvatarUtils from "RecentAvatarUtils" /* 9077 */;
+import VideoBackground from "VideoBackground" /* 9081 */;
+import PresetAvatarSelect from "PresetAvatarSelect" /* 15714 */;
+import ProfilePendingImageUtils from "ProfilePendingImageUtils" /* 15723 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 15725 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8897 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import TextStyles from "TextStyles" /* 5846 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import TextStyles from "TextStyles" /* 6008 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -67,7 +67,7 @@ function AddAvatarScreen() {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -107,7 +107,7 @@ function AddAvatarScreen() {
                 closure_129_0(true);
               }
               c3 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
             pendingImage = undefined;
             if (null != base64) {
@@ -143,7 +143,7 @@ function AddAvatarScreen() {
   const tmp4 = obj(react.useState(), 2);
   const selectedAvatar = tmp4[0];
   dependencyMap = tmp6;
-  const bottom = selectedAvatar(1634)().bottom;
+  const bottom = selectedAvatar(1637)().bottom;
   obj = get_initialized;
   const items = [UserProfileSettingsStore];
   const stateFromStores = obj.useStateFromStores(items, () => pendingChanges.getPendingChanges().pendingAvatar);
@@ -152,7 +152,7 @@ function AddAvatarScreen() {
   let pendingImage;
   if (null != defaultAvatar) {
     let obj3 = { imageUri: defaultAvatar.dataUri, description: tmp9Result3.generateAvatarDescription() };
-    let createPendingImage = tmp9(16575).createPendingImage;
+    let createPendingImage = tmp9(15723).createPendingImage;
     ProfilePendingImageUtils;
     tmp9Result3 = RecentAvatarUtils;
     pendingImage = createPendingImage(obj3);
@@ -166,7 +166,7 @@ function AddAvatarScreen() {
   }
   if (source == null) {
     let imageUri;
-    const memoizedImageSource = tmp9(8894).memoizedImageSource;
+    const memoizedImageSource = tmp9(9081).memoizedImageSource;
     VideoBackground;
     if (pendingImage != null) {
       imageUri = pendingImage.imageUri;
@@ -183,13 +183,13 @@ function AddAvatarScreen() {
   items1[1] = { paddingBottom: num };
   let obj5 = { style: tmp.headerContainer, children: items3 };
   let obj6 = { children: items2 };
-  let obj7 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(tmp9(1113).t.XQRWvR) };
-  const Text = tmp9(5762).Text;
-  intl = tmp9(1113).intl;
+  let obj7 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(tmp9(1114).t.XQRWvR) };
+  const Text = tmp9(5923).Text;
+  intl = tmp9(1114).intl;
   items2 = [closure_9(Text, obj7), ];
-  let obj8 = { style: tmp.subtitle, variant: "body-xs/medium", color: "text-default", children: intl2.string(tmp9(1113).t.fH9TLT) };
-  const Text2 = tmp9(5762).Text;
-  intl2 = tmp9(1113).intl;
+  let obj8 = { style: tmp.subtitle, variant: "body-xs/medium", color: "text-default", children: intl2.string(tmp9(1114).t.fH9TLT) };
+  const Text2 = tmp9(5923).Text;
+  intl2 = tmp9(1114).intl;
   items2[1] = closure_9(Text2, obj8);
   items3 = [tmp17(tmp18, obj6), , ];
   let obj9 = {
@@ -199,16 +199,16 @@ function AddAvatarScreen() {
       return obj(...arguments);
     }
   };
-  items3[1] = closure_9(selectedAvatar(20483), obj9);
+  items3[1] = closure_9(selectedAvatar(15724), obj9);
   let obj10 = { style: tmp.errorContainer, children: tmp19(LegacyText, obj11) };
   obj11 = { style: tmp.errorText, children: stringResult };
-  LegacyText = tmp9(1188).LegacyText;
+  LegacyText = tmp9(1189).LegacyText;
   if (stringResult) {
-    const intl3 = tmp9(1113).intl;
+    const intl3 = tmp9(1114).intl;
     stringResult = intl3.string(intl5.t.XyLlVm);
   }
   items3[2] = closure_9(View, obj10);
-  items4 = [tmp17(tmp18, obj5), tmp19(tmp7(20474), { onAvatarSelect: tmp6, selectedAvatar }), ];
+  items4 = [tmp17(tmp18, obj5), tmp19(tmp7(15714), { onAvatarSelect: tmp6, selectedAvatar }), ];
   const obj12 = { style: tmp.buttonContainer, children: closure_9(Button, obj13) };
   obj13 = {
     text: intl4.string(intl5.t.PDTjLN),
@@ -219,8 +219,8 @@ function AddAvatarScreen() {
     },
     disabled: null == pendingImage
   };
-  Button = tmp9(5776).Button;
-  intl4 = tmp9(1113).intl;
+  Button = tmp9(5937).Button;
+  intl4 = tmp9(1114).intl;
   items4[2] = closure_9(View, obj12);
   return tmp17(View, obj4);
 }

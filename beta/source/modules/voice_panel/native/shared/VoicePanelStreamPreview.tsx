@@ -1,77 +1,85 @@
-// Module ID: 15850
-// Function ID: 15851
+// Module ID: 16292
+// Function ID: 16293
 // Name: VoicePanelStreamPreview
-// Dependencies: [19, 17, 5822, 502, 21, 1659, 5776, 5244, 575, 14576, 504, 5823, 5788, 5958, 5762, 1113, 2]
+// Dependencies: [32, 19, 17, 5984, 502, 21, 1662, 5937, 5396, 575, 14965, 504, 5985, 5949, 14958, 6119, 5923, 1114, 2]
 // Exports: VoicePanelStreamPreview
 
-// Module 15850 (VoicePanelStreamPreview)
+// Module 16292 (VoicePanelStreamPreview)
 import nativeDefault from "native" /* 575 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import StreamKeyUtils from "StreamKeyUtils" /* 5823 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14576 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import StreamKeyUtils from "StreamKeyUtils" /* 5985 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5984 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1659_mod from "module_1659" /* 1659 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import module_1662_mod from "module_1662" /* 1662 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
+let dependencyMap;
+
 let Pressable;
-let c3;
-let closure_4;
-let metroImportAll;
-let metroImportDefault;
+let c10;
+let c9;
+let hasOwnProperty;
+let metroRequire;
 let obj2;
 let obj3;
 let size;
-let tmp2;
-const FastImageDefault = tmp2(5958);
-({ StyleSheet: c3, View: closure_4, Pressable } = react_native);
-({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
-let module_1659 = module_1659_mod;
-let closure_9 = module_1659.createAnimatedComponent(Pressable);
-module_1659 = module_1659_mod;
-let closure_10 = module_1659.createAnimatedComponent(components_Button_Button.Button);
-let closure_11 = { duration: 200 };
+({ StyleSheet: hasOwnProperty, View: metroRequire, Pressable } = react_native);
+({ jsx: c9, jsxs: c10 } = Fragment);
+let module_1662 = module_1662_mod;
+let closure_11 = module_1662.createAnimatedComponent(Pressable);
+module_1662 = module_1662_mod;
+let closure_12 = module_1662.createAnimatedComponent(components_Button_Button.Button);
+let closure_13 = { duration: 200 };
 let createStyles = createStyles_mod;
 let obj = { roundedCard: size, streamPreviewImage: { position: "absolute", width: "100%", height: "100%", opacity: 0.5 }, ownStreamTextContainer: obj2, ownStreamText: obj3 };
 size = { position: "absolute", alignItems: "center", justifyContent: "center", width: "100%", height: "100%", backgroundColor: nativeDefault.colors.VOICE_VIDEO_VIDEO_TILE_BACKGROUND };
 createStyles = createStyles.createStyles;
 obj2 = { backgroundColor: nativeDefault.colors.BACKGROUND_SCRIM, borderRadius: nativeDefault.radii.sm, marginHorizontal: nativeDefault.space.PX_16 };
 obj3 = { textAlign: "center", paddingHorizontal: nativeDefault.space.PX_16, paddingVertical: nativeDefault.space.PX_16 };
-let closure_12 = createStyles(obj);
-let closure_13 = { code: "(function VoicePanelStreamPreviewTsx1(){let[mode,withTiming,OPACITY_TIMING]=this.__closure;if(mode==null){return{opacity:1};}return{opacity:withTiming(mode.get()==='pip'?0:1,OPACITY_TIMING)};})" };
+let closure_14 = createStyles(obj);
+let closure_15 = { code: "(function VoicePanelStreamPreviewTsx1(){let[mode,withTiming,OPACITY_TIMING]=this.__closure;if(mode==null){return{opacity:1};}return{opacity:withTiming(mode.get()==='pip'?0:1,OPACITY_TIMING)};})" };
 size = size_mod;
 const result = size.fileFinishedImporting("modules/voice_panel/native/shared/VoicePanelStreamPreview.tsx");
 
 export function VoicePanelStreamPreview(stream) {
   let Text;
   let View3;
+  let closure_2;
   let disabled;
+  let illustrated;
   let intl;
   let intl2;
-  let items4;
+  let items5;
   let layout;
-  let obj4;
-  let obj5;
+  let obj11;
+  let obj6;
   let obj7;
   let obj9;
   let onPress;
-  let tmp11;
-  let tmp12;
-  let tmp13;
-  let tmp14;
+  let tmp15;
+  let tmp16;
+  let tmp17;
   let tmp18;
-  let tmp22Result;
+  let tmp22;
+  let tmp30Result;
   stream = stream.stream;
-  ({ disabled, onPress, layout } = stream);
+  ({ disabled, illustrated } = stream);
   const mode = stream.mode;
-  let tmp = closure_12();
-  let tmp2 = importDefault;
+  if (illustrated === undefined) {
+    illustrated = false;
+  }
+  ({ onPress, layout } = stream);
+  let previewUrl;
+  dependencyMap = undefined;
+  let tmp = closure_14();
+  let tmp2 = previewUrl;
   let guildId;
-  const tmp4 = useFetchStreamPreviewDefault;
+  const tmp4 = previewUrl(14965);
   if (stream != null) {
     guildId = stream.guildId;
   }
@@ -83,11 +91,24 @@ export function VoicePanelStreamPreview(stream) {
   if (stream != null) {
     ownerId = stream.ownerId;
   }
-  const previewUrl = tmp4(guildId, channelId, ownerId).previewUrl;
-  let obj = stream(504);
-  const items = [ApplicationStreamingStore, AuthenticationStore];
-  const items1 = [stream];
-  const stateFromStores = obj.useStateFromStores(items, () => {
+  const tmp4Result = tmp4(guildId, channelId, ownerId);
+  previewUrl = tmp4Result.previewUrl;
+  let obj = react;
+  const isLoading = tmp4Result.isLoading;
+  [, dependencyMap] = react.useState(null);
+  const items = [previewUrl];
+  const callback = obj.useCallback(() => {
+    let tmp2 = previewUrl;
+    const tmp = closure_2;
+    if (previewUrl == null) {
+      tmp2 = null;
+    }
+    return tmp(tmp2);
+  }, items);
+  let obj2 = stream(504);
+  const items1 = [ApplicationStreamingStore, AuthenticationStore];
+  const items2 = [stream];
+  const stateFromStores = obj2.useStateFromStores(items1, () => {
     let tmp2 = null != stream && tmp.ownerId === AuthenticationStore.getId();
     if (tmp2) {
       const getStreamerActiveStreamMetadataForStream = ApplicationStreamingStore.getStreamerActiveStreamMetadataForStream;
@@ -95,16 +116,16 @@ export function VoicePanelStreamPreview(stream) {
       tmp2 = null == getStreamerActiveStreamMetadataForStream(obj.encodeStreamKey(tmp));
     }
     return tmp2;
-  }, items1);
-  const items2 = [closure_13, mode, , ];
-  const useAnimatedStyle = stream(1659).useAnimatedStyle;
-  stream(1659);
-  items2[2] = stream(5788).withTiming;
-  items2[3] = closure_11;
+  }, items2);
+  const items3 = [closure_15, mode, , ];
+  const useAnimatedStyle = stream(1662).useAnimatedStyle;
+  stream(1662);
+  items3[2] = stream(5949).withTiming;
+  items3[3] = closure_13;
   let c0;
   let c1;
   let c2;
-  [tmp11, tmp12, tmp13, tmp14] = items2;
+  [tmp15, tmp16, tmp17, tmp18] = items3;
   class VoicePanelStreamPreviewTsx1 {
     constructor() {
       let obj2;
@@ -122,42 +143,62 @@ export function VoicePanelStreamPreview(stream) {
       return obj2;
     }
   }
-  const items3 = [tmp12, tmp13, tmp14];
-  VoicePanelStreamPreviewTsx1.__closure = items3;
+  const items4 = [tmp16, tmp17, tmp18];
+  VoicePanelStreamPreviewTsx1.__closure = items4;
   VoicePanelStreamPreviewTsx1.__workletHash = 4349610028794;
-  VoicePanelStreamPreviewTsx1.__initData = tmp11;
-  let obj2 = { layout, onPress, style: tmp.roundedCard, disabled: tmp18, accessible: false, children: items4 };
-  tmp18 = disabled;
+  VoicePanelStreamPreviewTsx1.__initData = tmp15;
+  const obj3 = { layout, onPress, style: tmp.roundedCard, disabled: tmp22, accessible: false, children: items5 };
+  tmp22 = disabled;
   const animatedStyle = useAnimatedStyle(VoicePanelStreamPreviewTsx1);
-  const tmp16 = closure_8;
-  const tmp17 = closure_9;
+  const tmp20 = closure_10;
+  const tmp21 = closure_11;
   if (!disabled) {
-    tmp18 = stateFromStores;
+    tmp22 = stateFromStores;
   }
-  let tmp19 = null;
+  let tmp23 = null;
+  if (illustrated) {
+    if (null == previewUrl) {
+      tmp23 = null;
+      if (!isLoading) {
+        tmp23 = null;
+        if (!stateFromStores) {
+          const obj4 = { style: closure_5.absoluteFill, children: closure_9(stream(14958).ExperimentalJoinStreamAbstractUI, { width: "100%", height: "100%", resizeMode: "cover" }) };
+          tmp23 = closure_9(closure_6, obj4);
+        }
+      }
+    } else {
+      tmp23 = null;
+    }
+  }
+  items5 = [tmp23, , ];
+  let tmp27 = null;
   if (null != previewUrl) {
-    const obj3 = { layout, style: tmp.streamPreviewImage, children: closure_7(FastImageDefault, obj4) };
-    const View = module_1659.View;
-    obj4 = { source: obj5, style: absoluteFill.absoluteFill, resizeMode: "cover" };
-    obj5 = { uri: previewUrl };
-    tmp19 = closure_7(View, obj3);
+    if (!illustrated) {
+      const obj5 = { layout, style: tmp.streamPreviewImage, children: closure_9(tmp2(6119), obj6) };
+      const View = tmp2(1662).View;
+      obj6 = { source: obj7, style: closure_5.absoluteFill, resizeMode: "cover", onError: callback };
+      obj7 = { uri: previewUrl };
+      tmp27 = closure_9(View, obj5);
+    } else {
+      tmp27 = null;
+    }
   }
-  items4 = [tmp19, ];
-  const obj6 = { layout, children: closure_7(View3, obj7) };
-  const View2 = module_1659.View;
-  obj7 = { style: animatedStyle, children: tmp22Result };
-  View3 = module_1659.View;
+  items5[1] = tmp27;
+  const obj8 = { layout, children: closure_9(View3, obj9) };
+  const View2 = tmp2(1662).View;
+  obj9 = { style: animatedStyle, children: tmp30Result };
+  View3 = tmp2(1662).View;
   if (stateFromStores) {
-    const obj8 = { style: tmp.ownStreamTextContainer, children: closure_7(Text, obj9) };
-    obj9 = { variant: "body-sm/semibold", color: "text-overlay-light", style: tmp.ownStreamText, children: intl2.string(stream(1113).t["ro/HN8"]) };
-    Text = tmp8(5762).Text;
-    intl2 = tmp8(1113).intl;
-    tmp22Result = tmp22(closure_4, obj8);
+    const obj10 = { style: tmp.ownStreamTextContainer, children: closure_9(Text, obj11) };
+    obj11 = { variant: "body-sm/semibold", color: "text-overlay-light", style: tmp.ownStreamText, children: intl2.string(stream(1114).t["ro/HN8"]) };
+    Text = tmp12(5923).Text;
+    intl2 = tmp12(1114).intl;
+    tmp30Result = tmp30(closure_6, obj10);
   } else {
-    const obj10 = { layout, disabled, text: intl.string(stream(1113).t["7Xq/nV"]), size: "sm", variant: "primary-overlay", onPress };
-    intl = tmp8(1113).intl;
-    tmp22Result = tmp22(closure_10, obj10);
+    const obj12 = { layout, disabled, text: intl.string(stream(1114).t["7Xq/nV"]), size: "sm", variant: "primary-overlay", onPress };
+    intl = tmp12(1114).intl;
+    tmp30Result = tmp30(closure_12, obj12);
   }
-  items4[1] = closure_7(View2, obj6);
-  return tmp16(tmp17, obj2);
+  items5[2] = closure_9(View2, obj8);
+  return tmp20(tmp21, obj3);
 }

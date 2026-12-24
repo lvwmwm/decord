@@ -1,15 +1,15 @@
-// Module ID: 9123
-// Function ID: 9124
+// Module ID: 9314
+// Function ID: 9315
 // Name: ForumActionCreators
-// Dependencies: [5, 1071, 5669, 1113, 572, 1287, 8279, 9124, 9125, 9126, 8281, 2]
+// Dependencies: [5, 1071, 5830, 1114, 572, 1289, 8444, 9315, 9316, 9317, 8446, 2]
 
-// Module 9123 (ForumActionCreators)
+// Module 9314 (ForumActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl3 from "intl" /* 1113 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
-import AnalyticsFeedItemSeenActionCreators from "AnalyticsFeedItemSeenActionCreators" /* 9124 */;
-import ForumChannelSeenManager from "ForumChannelSeenManager" /* 9125 */;
-import AnalyticsFeedItemSeenManager from "AnalyticsFeedItemSeenManager" /* 9126 */;
+import intl3 from "intl" /* 1114 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
+import AnalyticsFeedItemSeenActionCreators from "AnalyticsFeedItemSeenActionCreators" /* 9315 */;
+import ForumChannelSeenManager from "ForumChannelSeenManager" /* 9316 */;
+import AnalyticsFeedItemSeenManager from "AnalyticsFeedItemSeenManager" /* 9317 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -112,9 +112,9 @@ body = {
     }
     tmpResult = HTTPUtils;
     let closure_0 = put(request);
-    const intl = tmp(1113).intl;
+    const intl = tmp(1114).intl;
     const stringResult = intl.string(intl3.t.T8sBLJ);
-    const intl2 = tmp(1113).intl;
+    const intl2 = tmp(1114).intl;
     withErrorHandling(() => closure_0, stringResult, intl2.string(intl3.t.imcb5u));
   },
   deleteForumTag(channelId, id) {
@@ -190,7 +190,7 @@ body = {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -243,7 +243,7 @@ body = {
               c2 = 0;
             }
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp10) {
           if (0 === c2) {

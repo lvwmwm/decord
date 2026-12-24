@@ -1,14 +1,14 @@
-// Module ID: 8871
-// Function ID: 8872
+// Module ID: 9057
+// Function ID: 9058
 // Name: useWishlistButtonState
-// Dependencies: [5, 32, 19, 7852, 7667, 2159, 504, 8797, 8805, 5251, 1113, 2]
+// Dependencies: [5, 32, 19, 8023, 7832, 2162, 504, 8983, 8991, 5403, 1114, 2]
 // Exports: useWishlistButtonState
 
-// Module 8871 (useWishlistButtonState)
+// Module 9057 (useWishlistButtonState)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7852 */;
+import UserProfileStore from "UserProfileStore" /* 8023 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -84,7 +84,7 @@ export function useWishlistButtonState(onRemoveSuccess) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -104,14 +104,14 @@ export function useWishlistButtonState(onRemoveSuccess) {
               const tmp98 = first;
               if (!tmp98) {
                 closure_10(true);
-                const tmp67 = isSkuInWishlist;
-                if (tmp67) {
+                const tmp75 = isSkuInWishlist;
+                if (tmp75) {
                   if (null != stateFromStores) {
                     _undefined(false);
                     c3 = 3;
                     c4 = 4;
                     c5 = 1;
-                    const obj6 = { value: obj5.removeSkuFromWishlist(tmp68, skuId, analyticsLocations), done: false };
+                    const obj6 = { value: obj5.removeSkuFromWishlist(tmp76, skuId, analyticsLocations), done: false };
                     obj5 = tmp(onAddSuccess[8]);
                     return obj6;
                   }
@@ -139,7 +139,7 @@ export function useWishlistButtonState(onRemoveSuccess) {
             c3 = 1;
             closure_0 = onAddSuccess;
             if (closure_129_4 != null) {
-              tmp42(closure_0);
+              tmp50(closure_0);
             }
             c3 = 0;
             closure_129_8(null);
@@ -183,8 +183,8 @@ export function useWishlistButtonState(onRemoveSuccess) {
               const obj = { value, done: true };
               return obj;
             } else {
-              const tmp89 = closure_129_5;
-              if (!tmp89) {
+              const tmp97 = closure_129_5;
+              if (!tmp97) {
                 const AccessibilityAnnouncer = closure_0(onAddSuccess[9]).AccessibilityAnnouncer;
                 const announce = AccessibilityAnnouncer.announce;
                 const intl = closure_0(onAddSuccess[10]).intl;
@@ -200,12 +200,12 @@ export function useWishlistButtonState(onRemoveSuccess) {
             closure_129_10(false);
           }
           c5 = 3;
-          return { value: "JSON", done: "+95" };
-        } catch (tmp81) {
-          onAddSuccess = tmp81;
+          return { value: "JSON", done: null };
+        } catch (tmp89) {
+          onAddSuccess = tmp89;
           if (0 === c3) {
             c5 = 3;
-            throw tmp81;
+            throw tmp89;
           } else if (1 === c3) {
             c4 = 1;
           } else if (2 === c3) {

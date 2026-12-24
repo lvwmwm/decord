@@ -1,12 +1,12 @@
-// Module ID: 1232
-// Function ID: 1233
+// Module ID: 1233
+// Function ID: 1234
 // Name: getSystemTheme
-// Dependencies: [17, 1196, 2]
+// Dependencies: [17, 1197, 2]
 // Exports: default
 
-// Module 1232 (getSystemTheme)
+// Module 1233 (getSystemTheme)
 import react_native from "react-native" /* 17 */;
-import ThemeConstants from "ThemeConstants" /* 1196 */;
+import ThemeConstants from "ThemeConstants" /* 1197 */;
 import size from "module_2" /* 2 */;
 
 const Appearance = react_native.Appearance;

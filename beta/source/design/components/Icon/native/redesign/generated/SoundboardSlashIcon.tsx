@@ -1,14 +1,14 @@
-// Module ID: 15859
-// Function ID: 15860
+// Module ID: 16302
+// Function ID: 16303
 // Name: SoundboardSlashIcon
-// Dependencies: [19, 21, 575, 5957, 15860, 2]
+// Dependencies: [19, 21, 575, 6118, 16303, 2]
 // Exports: SoundboardSlashIcon
 
-// Module 15859 (SoundboardSlashIcon)
+// Module 16302 (SoundboardSlashIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 15860 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 16303 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

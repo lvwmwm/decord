@@ -1,10 +1,10 @@
-// Module ID: 14356
-// Function ID: 14357
+// Module ID: 14739
+// Function ID: 14740
 // Name: stripSensitiveLoggingData
 // Dependencies: [1071, 2]
 // Exports: default
 
-// Module 14356 (stripSensitiveLoggingData)
+// Module 14739 (stripSensitiveLoggingData)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -18,8 +18,9 @@ const set = new Set(items);
 const result = size.fileFinishedImporting("modules/rpc/helpers/stripSensitiveLoggingData.tsx");
 
 export default function stripSensitiveLoggingData(arg0) {
-  let obj4;
-  let obj8;
+  let obj10;
+  let obj3;
+  let obj6;
   const obj = {};
   const merged = Object.assign(arg0);
   const args = obj.args;
@@ -31,35 +32,43 @@ export default function stripSensitiveLoggingData(arg0) {
   if (tmp2) {
     const cmd = obj.cmd;
     if (_window.AUTHENTICATE !== cmd) {
-      let obj2;
+      let obj4;
       if (_window.GET_PROVIDER_ACCESS_TOKEN !== cmd) {
-        obj2 = {};
-        const merged1 = Object.assign(obj);
+        if (_window.SAVE_LOCAL_CLIP_EXPORT === cmd) {
+          const obj2 = { args: obj3 };
+          const merged1 = Object.assign(obj);
+          obj3 = { edit: removed };
+          const merged2 = Object.assign(obj.args);
+          obj4 = obj2;
+        } else {
+          obj4 = {};
+          const merged3 = Object.assign(obj);
+        }
       }
-      tmp3 = obj2;
+      tmp3 = obj4;
     }
-    const obj3 = { args: obj4 };
-    const merged2 = Object.assign(obj);
-    obj4 = { access_token: removed };
-    const merged3 = Object.assign(obj.args);
-    obj2 = obj3;
+    const obj5 = { args: obj6 };
+    const merged4 = Object.assign(obj);
+    obj6 = { access_token: removed };
+    const merged5 = Object.assign(obj.args);
+    obj4 = obj5;
   }
   const data = tmp3.data;
-  let tmp13 = typeof data === "object";
+  let tmp20 = typeof data === "object";
   if (typeof data === "object") {
-    tmp13 = typeof tmp3.cmd === "string";
+    tmp20 = typeof tmp3.cmd === "string";
   }
-  let tmp14 = tmp3;
-  if (tmp13) {
-    let obj6;
+  let tmp21 = tmp3;
+  if (tmp20) {
+    let obj8;
     if (tmp3.cmd === _window.DISPATCH) {
       if (null != tmp3.evt) {
         if (set.has(tmp3.evt)) {
-          const obj5 = { data: removed };
-          const merged4 = Object.assign(tmp3);
-          obj6 = obj5;
+          const obj7 = { data: removed };
+          const merged6 = Object.assign(tmp3);
+          obj8 = obj7;
         }
-        tmp14 = obj6;
+        tmp21 = obj8;
       }
     }
     const cmd2 = tmp3.cmd;
@@ -67,20 +76,20 @@ export default function stripSensitiveLoggingData(arg0) {
       if (_window.READ_LOCAL_CLIP_VIDEO !== cmd2) {
         if (_window.AUTHENTICATE !== cmd2) {
           if (_window.GET_PROVIDER_ACCESS_TOKEN !== cmd2) {
-            obj6 = {};
-            const merged5 = Object.assign(tmp3);
+            obj8 = {};
+            const merged7 = Object.assign(tmp3);
           }
         }
-        const obj7 = { data: obj8 };
-        const merged6 = Object.assign(tmp3);
-        obj8 = { access_token: removed };
-        const merged7 = Object.assign(tmp3.data);
-        obj6 = obj7;
+        const obj9 = { data: obj10 };
+        const merged8 = Object.assign(tmp3);
+        obj10 = { access_token: removed };
+        const merged9 = Object.assign(tmp3.data);
+        obj8 = obj9;
       }
     }
-    const obj9 = { data: removed };
-    const merged8 = Object.assign(tmp3);
-    obj6 = obj9;
+    const obj11 = { data: removed };
+    const merged10 = Object.assign(tmp3);
+    obj8 = obj11;
   }
-  return tmp14;
+  return tmp21;
 };

@@ -1,11 +1,11 @@
-// Module ID: 16570
-// Function ID: 16571
+// Module ID: 16999
+// Function ID: 17000
 // Name: UserProfileMobileEditingRefreshExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1456, 2]
 // Exports: useUserProfileEditingRefreshConfig
 
-// Module 16570 (UserProfileMobileEditingRefreshExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 16999 (UserProfileMobileEditingRefreshExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

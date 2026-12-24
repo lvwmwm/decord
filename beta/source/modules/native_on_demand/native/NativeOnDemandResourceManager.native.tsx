@@ -1,16 +1,16 @@
-// Module ID: 20469
-// Function ID: 20470
+// Module ID: 20797
+// Function ID: 20798
 // Name: NativeOnDemandResourceManager
-// Dependencies: [5, 2137, 2124, 1071, 7620, 1150, 510, 5602, 2]
+// Dependencies: [5, 2140, 2127, 1071, 7783, 1151, 510, 5750, 2]
 
-// Module 20469 (NativeOnDemandResourceManager)
+// Module 20797 (NativeOnDemandResourceManager)
 import Storage3 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;
-import AudioActionCreatorsDefault from "AudioActionCreators" /* 5602 */;
+import AudioActionCreatorsDefault from "AudioActionCreators" /* 5750 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import AppStateStore from "AppStateStore" /* 2124 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
+import AppStateStore from "AppStateStore" /* 2127 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3;
@@ -52,7 +52,7 @@ class NativeOnDemandResourceManager extends AutomaticLifecycleManager {
           const obj7 = { value, done: true };
           return obj7;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -125,7 +125,7 @@ class NativeOnDemandResourceManager extends AutomaticLifecycleManager {
             closure_129_0.restoreAutoThreshold();
           }
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp32) {
           c3 = 3;
           throw tmp32;

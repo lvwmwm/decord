@@ -1,15 +1,16 @@
-// Module ID: 13066
-// Function ID: 13067
+// Module ID: 12324
+// Function ID: 12325
 // Name: codedLinkQueue
-// Dependencies: [13067, 3, 2]
-// Exports: queueMessageInviteFetch, queueMessageLinkFetch
+// Dependencies: [12325, 3, 2]
+// Exports: queueMessageInviteFetch, queueMessageLinkFetch, queueProfileFrameFetch
 
-// Module 13066 (codedLinkQueue)
-import module_13067 from "module_13067" /* 13067 */;
+// Module 12324 (codedLinkQueue)
+import module_12325 from "module_12325" /* 12325 */;
 import Logger from "Logger" /* 3 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
+let tmp2;
 class RemovableQueue {
   constructor() {
     const merged = Object.assign({ tasks: null });
@@ -100,7 +101,7 @@ Object.defineProperty(RemovableQueue.prototype, "size", {
   },
   set: undefined
 });
-class MessageLinkQueue extends module_13067 {
+class MessageLinkQueue extends module_12325 {
   constructor() {
     const obj = { concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue };
     const tmp2 = new tmp(obj, new.target);
@@ -150,9 +151,13 @@ class MessageLinkQueue extends module_13067 {
 const prototype = MessageLinkQueue.prototype;
 const importDefaultResult11 = new Logger("codedLinkQueue");
 let obj = { concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue };
-const importDefaultResult12 = new Logger(obj, tmp);
+const importDefaultResult12 = new Logger(obj, tmp2);
 let obj2 = { concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue };
-const prototype1 = new prototype(obj2, tmp);
+let closure_3 = new tmp(obj2, tmp2);
+const obj3 = { concurrency: 5, intervalCap: 10, interval: 2000, queueClass: RemovableQueue };
+const tmp3 = new tmp(obj2, tmp2);
+let closure_4 = new this(obj3, tmp2);
+const tmp8 = new this(obj3, tmp2);
 importDefaultResult12.on("add", () => {
   if (importDefaultResult12.size > 0) {
     importDefaultResult11.warn("Message link fetch queue backlog:", tmp.size);
@@ -165,5 +170,8 @@ export function queueMessageLinkFetch(arg0, signal) {
   return importDefaultResult12.fetch(arg0, signal);
 }
 export function queueMessageInviteFetch(arg0, signal, arg2) {
-  return prototype1.fetch(arg0, signal, arg2);
+  return closure_3.fetch(arg0, signal, arg2);
+}
+export function queueProfileFrameFetch(arg0, signal) {
+  return closure_4.fetch(arg0, signal);
 }

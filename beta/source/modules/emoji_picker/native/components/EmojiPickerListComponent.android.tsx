@@ -1,24 +1,24 @@
-// Module ID: 11152
-// Function ID: 11153
+// Module ID: 11583
+// Function ID: 11584
 // Name: EmojiPickerListComponent
-// Dependencies: [19, 6118, 6121, 11120, 1229, 21, 5244, 1659, 11153, 6996, 1631, 1712, 5190, 7441, 11142, 2]
+// Dependencies: [19, 6281, 6284, 11551, 1230, 21, 5396, 1662, 11584, 7159, 1634, 1715, 5342, 7604, 11573, 2]
 // Exports: default
 
-// Module 11152 (EmojiPickerListComponent)
-import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
-import UnicodeEmojisDefault from "UnicodeEmojis" /* 5190 */;
-import EmojiPickerConstants from "EmojiPickerConstants" /* 6121 */;
-import PortalToNativeViewDefault from "PortalToNativeView" /* 7441 */;
-import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11120 */;
-import EmojiPickerPremiumSearchUpsell from "EmojiPickerPremiumSearchUpsell" /* 11142 */;
-import EmojiPickerNativeComponent2 from "EmojiPickerNativeComponent" /* 11153 */;
+// Module 11583 (EmojiPickerListComponent)
+import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
+import UnicodeEmojisDefault from "UnicodeEmojis" /* 5342 */;
+import EmojiPickerConstants from "EmojiPickerConstants" /* 6284 */;
+import PortalToNativeViewDefault from "PortalToNativeView" /* 7604 */;
+import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11551 */;
+import EmojiPickerPremiumSearchUpsell from "EmojiPickerPremiumSearchUpsell" /* 11573 */;
+import EmojiPickerNativeComponent2 from "EmojiPickerNativeComponent" /* 11584 */;
 import react from "react" /* 19 */;
-import EmojiStore from "EmojiStore" /* 6118 */;
+import EmojiStore from "EmojiStore" /* 6281 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
-import module_1659 from "module_1659" /* 1659 */;
-import BottomSheetModal from "BottomSheetModal" /* 6996 */;
-import MetaQuestUtils from "MetaQuestUtils" /* 1631 */;
+import createStyles from "createStyles" /* 5396 */;
+import module_1662 from "module_1662" /* 1662 */;
+import BottomSheetModal from "BottomSheetModal" /* 7159 */;
+import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
 import size from "module_2" /* 2 */;
 
 const EmojiPickerNativeComponentDefault = EmojiPickerNativeComponent2;
@@ -32,7 +32,7 @@ const IMAGE_SIZE = EmojiPickerListConstants.IMAGE_SIZE;
 const PADDING_VERTICAL = ExpressionPickerConstants.PADDING_VERTICAL;
 ({ jsx: metroImportAll, Fragment: c9, jsxs: c10 } = Fragment);
 let closure_11 = createStyles.createStyles({ container: { flex: 1 } });
-const EmojiPickerNativeComponent = module_1659.createAnimatedComponent(EmojiPickerNativeComponentDefault);
+const EmojiPickerNativeComponent = module_1662.createAnimatedComponent(EmojiPickerNativeComponentDefault);
 let closure_12 = BottomSheetModal.createBottomSheetScrollableComponent(BottomSheetModal.SCROLLABLE_TYPE.SCROLLVIEW, EmojiPickerNativeComponent);
 let closure_13 = MetaQuestUtils.isMetaQuest();
 let closure_14 = { code: "(function EmojiPickerListComponentAndroidTsx1(){let[bottomSheetIndex]=this.__closure;return bottomSheetIndex.get();})" };

@@ -1,16 +1,16 @@
-// Module ID: 14833
-// Function ID: 14834
+// Module ID: 15224
+// Function ID: 15225
 // Name: maybeShowUnsavedChangesAlert
-// Dependencies: [5, 32, 19, 21, 5684, 5688, 1113, 5827, 5671, 5670, 2]
+// Dependencies: [5, 32, 19, 21, 5845, 5849, 1114, 5989, 5832, 5831, 2]
 // Exports: default
 
-// Module 14833 (maybeShowUnsavedChangesAlert)
-import intl5 from "intl" /* 1113 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import useAlertStore2 from "useAlertStore" /* 5684 */;
-import AlertModal2 from "AlertModal" /* 5688 */;
-import ChatInputUtils from "ChatInputUtils" /* 5827 */;
+// Module 15224 (maybeShowUnsavedChangesAlert)
+import intl5 from "intl" /* 1114 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5831 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import useAlertStore2 from "useAlertStore" /* 5845 */;
+import AlertModal2 from "AlertModal" /* 5849 */;
+import ChatInputUtils from "ChatInputUtils" /* 5989 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -47,7 +47,7 @@ function UnsavedChangesSavePromptAlert(arg0) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         let c3;
@@ -98,7 +98,7 @@ function UnsavedChangesSavePromptAlert(arg0) {
             c3 = 0;
             closure_129_3(false);
             c5 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp24) {
           closure_2 = tmp24;

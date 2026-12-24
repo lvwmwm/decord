@@ -1,14 +1,14 @@
-// Module ID: 17797
-// Function ID: 17798
+// Module ID: 18223
+// Function ID: 18224
 // Name: CompassIcon
-// Dependencies: [19, 21, 575, 5957, 17798, 2]
+// Dependencies: [19, 21, 575, 6118, 18224, 2]
 // Exports: CompassIcon
 
-// Module 17797 (CompassIcon)
+// Module 18223 (CompassIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 17798 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 18224 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

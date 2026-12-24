@@ -1,23 +1,23 @@
-// Module ID: 17674
-// Function ID: 17675
+// Module ID: 18100
+// Function ID: 18101
 // Name: SettingsNotificationScreen
-// Dependencies: [19, 17, 17675, 8486, 21, 5244, 575, 13427, 17676, 17677, 5762, 1113, 6859, 6974, 11884, 17678, 17679, 16751, 2]
+// Dependencies: [19, 17, 18101, 8656, 21, 5396, 575, 13832, 18102, 18103, 5923, 1114, 7022, 7137, 12305, 18104, 18105, 17181, 2]
 
-// Module 17674 (SettingsNotificationScreen)
+// Module 18100 (SettingsNotificationScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl7 from "intl" /* 1113 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
-import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13427 */;
-import SettingLayoutDefault from "SettingLayout" /* 16751 */;
-import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17675 */;
-import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 17676 */;
-import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17677 */;
-import NotificationPermissionSettingsHeaderDefault from "NotificationPermissionSettingsHeader" /* 17678 */;
+import intl7 from "intl" /* 1114 */;
+import SettingsConstants from "SettingsConstants" /* 8656 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
+import NotificationPermissionUtil from "NotificationPermissionUtil" /* 13832 */;
+import SettingLayoutDefault from "SettingLayout" /* 17181 */;
+import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 18101 */;
+import ContextualOptInNudgeHoldoutExperimentDefault from "ContextualOptInNudgeHoldoutExperiment" /* 18102 */;
+import SettingsNotificationUtils from "SettingsNotificationUtils" /* 18103 */;
+import NotificationPermissionSettingsHeaderDefault from "NotificationPermissionSettingsHeader" /* 18104 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c9;
@@ -43,8 +43,8 @@ function SystemNotificationsSubLabel() {
   const tmp8 = React4;
   if (result) {
     const obj4 = { variant: "body-xs/normal", color: "text-muted", children: intl.string(intl7.t["/TZX1J"]) };
-    const Text = tmp2(5762).Text;
-    intl = tmp2(1113).intl;
+    const Text = tmp2(5923).Text;
+    intl = tmp2(1114).intl;
     result = metroImportDefault(Text, obj4);
   }
   const children = [result, ];
@@ -55,14 +55,14 @@ function SystemNotificationsSubLabel() {
     const obj5 = { style: tmp.card, children: metroImportDefault(Card, obj6) };
     obj6 = { border: "none", shadow: "none", children: metroImportAll(View, obj7) };
     obj7 = { style: tmp.cardContent, children: items1 };
-    Card = tmp2(6859).Card;
+    Card = tmp2(7022).Card;
     const obj8 = { color: nativeDefault.unsafe_rawColors.YELLOW_300 };
-    const CircleErrorIcon = tmp2(6974).CircleErrorIcon;
+    const CircleErrorIcon = tmp2(7137).CircleErrorIcon;
     items1 = [metroImportDefault(CircleErrorIcon, obj8), ];
     const obj9 = { style: tmp.text, children: metroImportDefault(Text2, obj10) };
     obj10 = { color: "text-default", variant: "body-sm/medium", children: intl2.string(intl7.t.TAuasM) };
-    Text2 = tmp2(5762).Text;
-    intl2 = tmp2(1113).intl;
+    Text2 = tmp2(5923).Text;
+    intl2 = tmp2(1114).intl;
     items1[1] = metroImportDefault(View, obj9);
     showReactivationPrompt = metroImportDefault(View, obj5);
   }

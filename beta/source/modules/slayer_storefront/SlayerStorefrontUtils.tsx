@@ -1,24 +1,24 @@
-// Module ID: 7751
-// Function ID: 7752
+// Module ID: 7916
+// Function ID: 7917
 // Name: SlayerStorefrontUtils
-// Dependencies: [2171, 7752, 2148, 5115, 5276, 7753, 7754, 1071, 1073, 5992, 7755, 12, 7756, 1382, 5879, 504, 7673, 2]
+// Dependencies: [2174, 7917, 2151, 5260, 5765, 7918, 7919, 1071, 1073, 6153, 7920, 12, 7921, 1384, 6041, 504, 7838, 2]
 // Exports: canSeeGameShop, getCardBackgroundImageURL, getCardImageURL, getForwardedSKUShareURL, getForwardedStorefrontEmbedShareURL, getGameItemThumbnailUrl, getHasWishlistOrPopularRecommendations, getMarketingGuildId, getOrderedStorefrontSkuIds, getPrimaryCarouselItemInfo, getRequiredSubscriptionPlanIds, getRewardRequirementPlanTargetingParams, getSocialLayerStorefrontApplicationId, getSocialLayerStorefrontBackgroundImageURL, getSocialLayerStorefrontGuildId, getStorefrontEmbedShareURL, isGameItemSKU, isOnCollectiblesShopGameShopPage, isOnSocialLayerStorefrontPage, isOnSocialLayerStorefrontSkuPage, isOwnsMinSkusRewardRequirement, transformSlayerApplicationStorefrontServer, transformSlayerApplicationStorefrontSummaryServer, transformStorefrontMetadataServer, useGetSocialLayerStorefrontApplicationId, useGetSocialLayerStorefrontGuildIdAndApplication
 
-// Module 7751 (SlayerStorefrontUtils)
+// Module 7916 (SlayerStorefrontUtils)
 import _modDef12 from "module_12" /* 12 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import URLUtilsDefault from "URLUtils" /* 1382 */;
-import _mod5879 from "module_5879" /* 5879 */;
-import StoreUtils from "StoreUtils" /* 5992 */;
-import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7752 */;
-import SocialLayerStorefrontTypes from "SocialLayerStorefrontTypes" /* 7755 */;
-import StorefrontUtils from "StorefrontUtils" /* 7756 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ApplicationRecord from "ApplicationRecord" /* 2148 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7753 */;
-import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7754 */;
+import URLUtilsDefault from "URLUtils" /* 1384 */;
+import _mod6041 from "module_6041" /* 6041 */;
+import StoreUtils from "StoreUtils" /* 6153 */;
+import WishlistRecommendationRecord from "WishlistRecommendationRecord" /* 7917 */;
+import SocialLayerStorefrontTypes from "SocialLayerStorefrontTypes" /* 7920 */;
+import StorefrontUtils from "StorefrontUtils" /* 7921 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
+import ApplicationRecord from "ApplicationRecord" /* 2151 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7918 */;
+import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7919 */;
 import Constants from "Constants" /* 1071 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -161,7 +161,7 @@ function getSKUShareURL(guildId, applicationId) {
     const _location2 = location;
     const _location3 = location;
     applicationId = applicationId.applicationId;
-    const obj = _mod5879;
+    const obj = _mod6041;
     const parsed = obj.parse(search);
     const skuId = parsed.skuId;
     ({ tab, applicationId: applicationId2 } = parsed);
@@ -203,7 +203,7 @@ function isOnCollectiblesShopGameShopPage(arr, arg1, arg2, arg3) {
   let applicationId;
   let skuId;
   let tab;
-  const obj = _mod5879;
+  const obj = _mod6041;
   const parsed = obj.parse(arg1);
   ({ tab, applicationId, skuId } = parsed);
   let tmp2 = arr.indexOf(gesture.COLLECTIBLES_SHOP) >= 0;
@@ -476,7 +476,7 @@ export function getPrimaryCarouselItemInfo(tenantMetadata, id) {
         let obj3;
         const first = tenantMetadata.tenantMetadata.socialLayer.carouselItems[0];
         if (null == first.labelIconAssetId) {
-          obj3 = { primaryIconAsset: "tag", primaryIconLabel: "code" };
+          obj3 = { primaryIconAsset: "right", primaryIconLabel: "color" };
         } else {
           const toURLSafe = URLUtilsDefault.toURLSafe;
           URLUtilsDefault;
@@ -488,7 +488,7 @@ export function getPrimaryCarouselItemInfo(tenantMetadata, id) {
       }
     }
   }
-  return { primaryIconAsset: "tag", primaryIconLabel: "code" };
+  return { primaryIconAsset: "right", primaryIconLabel: "color" };
 }
 export function getGameItemThumbnailUrl(value2) {
   let obj = arg1;
@@ -660,7 +660,7 @@ export function getHasWishlistOrPopularRecommendations(arr, arg1, arg2) {
 export function isOnSocialLayerStorefrontPage(arr, arg1, arg2, arg3) {
   let applicationId;
   let tab;
-  const obj = _mod5879;
+  const obj = _mod6041;
   const parsed = obj.parse(arg1);
   ({ tab, applicationId } = parsed);
   let tmp2 = arr.indexOf(gesture.COLLECTIBLES_SHOP) >= 0;
@@ -689,7 +689,7 @@ export function isOnSocialLayerStorefrontSkuPage(applicationId) {
   }
   ({ guildId, skuId } = applicationId);
   applicationId = applicationId.applicationId;
-  const obj = _mod5879;
+  const obj = _mod6041;
   const parsed = obj.parse(search);
   ({ tab, applicationId: applicationId2, skuId: skuId2 } = parsed);
   let tmp2 = pathname.indexOf(gesture.COLLECTIBLES_SHOP) >= 0;

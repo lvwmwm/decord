@@ -1,16 +1,16 @@
-// Module ID: 13408
-// Function ID: 13409
+// Module ID: 13813
+// Function ID: 13814
 // Name: ApplicationSectionHeader
-// Dependencies: [19, 17, 5156, 21, 5244, 575, 504, 13226, 1113, 5958, 5762, 2]
+// Dependencies: [19, 17, 5309, 21, 5396, 575, 504, 13679, 1114, 6119, 5923, 2]
 // Exports: default
 
-// Module 13408 (ApplicationSectionHeader)
+// Module 13813 (ApplicationSectionHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -49,7 +49,7 @@ export default function ApplicationSectionHeader(section) {
       }
     }
   });
-  const obj2 = section(13226);
+  const obj2 = section(13679);
   const applicationCommandsIconSource = obj2.getApplicationCommandsIconSource(section, stateFromStores);
   let nick;
   if (stateFromStores != null) {
@@ -60,16 +60,16 @@ export default function ApplicationSectionHeader(section) {
   } else if (section != null) {
     name = section.name;
   }
-  const obj3 = { style: tmp.applicationHeaderWrapper, accessibilityLabel: intl.formatToPlainString(tmp2(1113).t["Ocw/sM"], { applicationName: name }), children: items1 };
-  intl = tmp2(1113).intl;
+  const obj3 = { style: tmp.applicationHeaderWrapper, accessibilityLabel: intl.formatToPlainString(tmp2(1114).t["Ocw/sM"], { applicationName: name }), children: items1 };
+  intl = tmp2(1114).intl;
   let tmp9 = null != applicationCommandsIconSource;
   const tmp7 = closure_6;
   const tmp8 = View;
   if (tmp9) {
     const obj4 = { style: tmp.applicationIcon, source: applicationCommandsIconSource };
-    tmp9 = closure_5(guildId(5958), obj4);
+    tmp9 = closure_5(guildId(6119), obj4);
   }
-  items1 = [tmp9, closure_5(tmp2(5762).Text, { variant: "body-sm/medium", color: "interactive-text-default", children: name })];
+  items1 = [tmp9, closure_5(tmp2(5923).Text, { variant: "body-sm/medium", color: "interactive-text-default", children: name })];
   return tmp7(tmp8, obj3);
 };
 export const APPLICATION_SECTION_HEADER_HEIGHT = 32;

@@ -1,13 +1,13 @@
-// Module ID: 13550
-// Function ID: 13551
+// Module ID: 13953
+// Function ID: 13954
 // Name: useCalculatePowerupCardStatus
-// Dependencies: [19, 8526, 1113, 2913, 2]
+// Dependencies: [19, 8696, 1114, 2965, 2]
 // Exports: useCalculatePowerupCardStatus
 
-// Module 13550 (useCalculatePowerupCardStatus)
-import intl4 from "intl" /* 1113 */;
-import _modDef2913 from "module_2913" /* 2913 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8526 */;
+// Module 13953 (useCalculatePowerupCardStatus)
+import intl4 from "intl" /* 1114 */;
+import _modDef2965 from "module_2965" /* 2965 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8696 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -43,19 +43,19 @@ export function useCalculatePowerupCardStatus(powerup, arg1, arg2) {
         const formatToPlainString = intl2.formatToPlainString;
         const sourcePowerup = tmp.sourcePowerup;
         let title;
-        const WRRYUT = _modDef2913.WRRYUT;
+        const WRRYUT = _modDef2965.WRRYUT;
         if (sourcePowerup != null) {
           title = sourcePowerup.title;
         }
         if (title == null) {
-          const intl3 = tmp9(1113).intl;
-          title = intl3.string(tmp9(1113).t.BfF6ED);
+          const intl3 = tmp9(1114).intl;
+          title = intl3.string(tmp9(1114).t.BfF6ED);
         }
         const obj4 = { type: "active", statusText: formatToPlainString(WRRYUT, obj5) };
         tmp5 = obj4;
         obj5 = { perkName: title };
       } else if (sourceEntitlement.type !== tmp4.INACTIVE) {
-        const obj = { type: "active", statusText: intl.string(_modDef2913.FFLkmx) };
+        const obj = { type: "active", statusText: intl.string(_modDef2965.FFLkmx) };
         intl = intl4.intl;
         tmp5 = obj;
       }

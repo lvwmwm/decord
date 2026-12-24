@@ -1,14 +1,16 @@
-// Module ID: 19091
-// Function ID: 19092
+// Module ID: 19497
+// Function ID: 19498
 // Name: conjureStandaloneScenes
-// Dependencies: [1071, 5100, 12404, 10864, 2]
+// Dependencies: [1071, 5254, 5541, 5542, 11263, 11264, 2]
 // Exports: projectOpener, pushServerProjectScreen, takeServerProjectEntryPoint
 
-// Module 19091 (conjureStandaloneScenes)
+// Module 19497 (conjureStandaloneScenes)
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5100 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 10864 */;
-import openConjureProject from "openConjureProject" /* 12404 */;
+import ChannelConstants from "ChannelConstants" /* 5254 */;
+import NavigationRouteUtils from "NavigationRouteUtils" /* 5541 */;
+import RootNavigationRef from "RootNavigationRef" /* 5542 */;
+import openConjureProject2 from "openConjureProject" /* 11263 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11264 */;
 import size from "module_2" /* 2 */;
 
 const Routes = Constants.Routes;
@@ -16,7 +18,7 @@ const StaticChannelRoute = ChannelConstants.StaticChannelRoute;
 const map = new Map();
 let result = size.fileFinishedImporting("modules/conjure/builder/native/conjureStandaloneScenes.tsx");
 
-export const ConjureScreenScenes = { PROJECTS: "PROJECTS", CHAT: "CHAT", DEBUG: "DEBUG" };
+export const ConjureScreenScenes = { PROJECTS: "PROJECTS", CHAT: "CHAT", DEBUG: "DEBUG", ADD_TO_SERVER: "ADD_TO_SERVER" };
 export function pushServerProjectScreen(guildId, id, project_list) {
   const CHANNELResult = Routes.CHANNEL(guildId, StaticChannelRoute.CONJURE_PROJECT, id);
   if (null != project_list) {
@@ -24,8 +26,30 @@ export function pushServerProjectScreen(guildId, id, project_list) {
   } else {
     map.delete(CHANNELResult);
   }
-  const obj = openConjureProject;
-  obj.openConjureProject(guildId, id, { navigationReplace: false });
+  let tmp6 = "project_list" === project_list;
+  if (tmp6) {
+    const coerceChannelRoute = NavigationRouteUtils.coerceChannelRoute;
+    NavigationRouteUtils;
+    const obj = RootNavigationRef;
+    const rootNavigationRef = obj.getRootNavigationRef();
+    let currentRoute;
+    if (rootNavigationRef != null) {
+      currentRoute = rootNavigationRef.getCurrentRoute();
+    }
+    const coerceChannelRouteResult = coerceChannelRoute(currentRoute);
+    let prop;
+    if (coerceChannelRouteResult != null) {
+      prop = coerceChannelRouteResult.params.conjureListFromChannels;
+    }
+    tmp6 = prop;
+  }
+  let obj2;
+  const openConjureProject = openConjureProject2.openConjureProject;
+  openConjureProject2;
+  if (!tmp6) {
+    obj2 = { navigationReplace: false };
+  }
+  openConjureProject(guildId, id, obj2);
 }
 export function takeServerProjectEntryPoint(guildId, projectId) {
   const CHANNELResult = Routes.CHANNEL(guildId, StaticChannelRoute.CONJURE_PROJECT, projectId);
@@ -42,7 +66,7 @@ export function projectOpener(guildId, arg1) {
     } else if (null == guildId) {
       openConjureHomeScreenDefault(id);
     } else {
-      const obj = openConjureProject;
+      const obj = openConjureProject2;
       obj.openConjureProject(guildId, id);
     }
   };

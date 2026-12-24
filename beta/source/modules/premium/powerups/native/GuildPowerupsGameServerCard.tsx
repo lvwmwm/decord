@@ -1,24 +1,24 @@
-// Module ID: 13608
-// Function ID: 13609
+// Module ID: 14011
+// Function ID: 14012
 // Name: GuildPowerupsGameServerCard
-// Dependencies: [19, 17, 5245, 8522, 21, 5244, 575, 504, 13609, 13610, 13601, 13605, 5390, 2]
+// Dependencies: [19, 17, 5397, 8692, 21, 5396, 575, 504, 14012, 14013, 14004, 14008, 5515, 2]
 // Exports: default
 
-// Module 13608 (GuildPowerupsGameServerCard)
+// Module 14011 (GuildPowerupsGameServerCard)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import useGameServerPowerupStatusDefault from "useGameServerPowerupStatus" /* 13609 */;
-import useGameServerPerkDefault from "useGameServerPerk" /* 13610 */;
+import useGameServerPowerupStatusDefault from "useGameServerPowerupStatus" /* 14012 */;
+import useGameServerPerkDefault from "useGameServerPerk" /* 14013 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import GameServerStore from "GameServerStore" /* 8522 */;
-import createStyles from "createStyles" /* 5244 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import GameServerStore from "GameServerStore" /* 8692 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
 let tmp5;
-const GuildPowerupsPerkCardDefault = tmp5(13605);
+const GuildPowerupsPerkCardDefault = tmp5(14008);
 const View = react_native.View;
 const jsx = Fragment.jsx;
 let obj = { riveContainer: obj2 };

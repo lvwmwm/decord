@@ -1,8 +1,8 @@
-// Module ID: 10403
-// Function ID: 10404
+// Module ID: 10597
+// Function ID: 10598
 // Dependencies: [2]
 
-// Module 10403
+// Module 10597
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/perks/large_uploads-2x.png.js");

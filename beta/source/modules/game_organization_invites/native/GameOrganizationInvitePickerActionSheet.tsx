@@ -1,25 +1,25 @@
-// Module ID: 12208
-// Function ID: 12209
+// Module ID: 12665
+// Function ID: 12666
 // Name: GameOrganizationInvitePickerActionSheet
-// Dependencies: [19, 17, 11589, 21, 5244, 575, 12209, 12210, 5761, 5958, 7681, 5762, 6948, 12211, 12222, 5769, 1266, 1113, 2685, 7709, 5299, 2]
+// Dependencies: [19, 17, 12009, 21, 5396, 575, 12666, 12667, 5922, 6119, 7846, 5923, 7111, 12668, 12679, 5930, 1267, 1114, 2769, 7874, 5596, 2]
 // Exports: default
 
-// Module 12208 (GameOrganizationInvitePickerActionSheet)
+// Module 12665 (GameOrganizationInvitePickerActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef2685 from "module_2685" /* 2685 */;
-import UserUtilsDefault from "UserUtils" /* 5299 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import useTrackImpressionDefault from "useTrackImpression" /* 5769 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11589 */;
-import useGameOrganizationGameDefault from "useGameOrganizationGame" /* 12209 */;
-import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12210 */;
-import GameOrganizationInvitePickerRowDefault from "GameOrganizationInvitePickerRow" /* 12211 */;
-import useGameOrganizationInvitePickerDefault from "useGameOrganizationInvitePicker" /* 12222 */;
+import _modDef2769 from "module_2769" /* 2769 */;
+import UserUtilsDefault from "UserUtils" /* 5596 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import useTrackImpressionDefault from "useTrackImpression" /* 5930 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12009 */;
+import useGameOrganizationGameDefault from "useGameOrganizationGame" /* 12666 */;
+import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12667 */;
+import GameOrganizationInvitePickerRowDefault from "GameOrganizationInvitePickerRow" /* 12668 */;
+import useGameOrganizationInvitePickerDefault from "useGameOrganizationInvitePicker" /* 12679 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let importDefault, organization;
@@ -31,7 +31,7 @@ let obj3;
 let obj4;
 let size;
 let tmp2;
-const AssetRegistryDefault = tmp2(7681);
+const AssetRegistryDefault = tmp2(7846);
 function GameSection(arg0) {
   let gameOrganizations;
   let group;
@@ -62,7 +62,7 @@ function GameSection(arg0) {
   const obj5 = { source: tmp2Result, style: tmp.gameIcon };
   items[0] = closure_5(tmp9, obj5);
   const obj6 = { accessibilityRole: "header", variant: "body-sm/medium", color: "text-muted", children: tmp5Result.getGameOrganizationGameName(application, tmp4) };
-  const Text = tmp5(5762).Text;
+  const Text = tmp5(5923).Text;
   tmp5Result = getGameOrganizationGameDisplay;
   items[1] = closure_5(Text, obj6);
   items1 = [closure_6(Stack2, obj3), ];
@@ -75,7 +75,7 @@ function GameSection(arg0) {
     })
   };
   gameOrganizations = group.gameOrganizations;
-  const TableRowGroup = tmp5(6948).TableRowGroup;
+  const TableRowGroup = tmp5(7111).TableRowGroup;
   items1[1] = closure_5(TableRowGroup, obj7);
   return closure_6(Stack, obj2);
 }
@@ -119,7 +119,7 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
   importDefault = undefined;
   const tmp = closure_7();
   ({ groups, handleInvite: c1, user, error } = useGameOrganizationInvitePickerDefault(userId, source));
-  let obj = { name: userId(1266).ImpressionNames.GAME_ORGANIZATION_INVITE_ACTION_SHEET, type: userId(1266).ImpressionTypes.HALFSHEET, properties: { source } };
+  let obj = { name: userId(1267).ImpressionNames.GAME_ORGANIZATION_INVITE_ACTION_SHEET, type: userId(1267).ImpressionTypes.HALFSHEET, properties: { source } };
   useGameOrganizationInvitePickerDefault(userId, source);
   const tmp5 = useTrackImpressionDefault;
   tmp5(obj);
@@ -127,11 +127,11 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
     let tmp13;
     let tmp11;
     if (null != error) {
-      const obj2 = { variant: "body-sm/medium", color: "text-muted", style: items, children: intl2.string(userId(1113).t.fEptJP) };
+      const obj2 = { variant: "body-sm/medium", color: "text-muted", style: items, children: intl2.string(userId(1114).t.fEptJP) };
       items = [, ];
       ({ centeredText: arr2[0], status: arr2[1] } = tmp);
-      const Text2 = tmp6(5762).Text;
-      intl2 = tmp6(1113).intl;
+      const Text2 = tmp6(5923).Text;
+      intl2 = tmp6(1114).intl;
       tmp13 = closure_5(Text2, obj2);
       tmp11 = closure_5;
     } else {
@@ -142,11 +142,11 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
     tmp8 = tmp11;
     tmp9 = tmp13;
   } else if (0 === groups.length) {
-    const obj4 = { variant: "body-sm/medium", color: "text-muted", style: items1, children: intl.string(_modDef2685.v7A3HG) };
+    const obj4 = { variant: "body-sm/medium", color: "text-muted", style: items1, children: intl.string(_modDef2769.v7A3HG) };
     items1 = [, ];
     ({ centeredText: arr[0], status: arr[1] } = tmp);
-    const Text = tmp6(5762).Text;
-    intl = tmp6(1113).intl;
+    const Text = tmp6(5923).Text;
+    intl = tmp6(1114).intl;
     tmp9 = closure_5(Text, obj4);
     tmp8 = closure_5;
   } else {
@@ -159,23 +159,23 @@ export default function GameOrganizationInvitePickerActionSheet(userId) {
           return hasOwnProperty(GameSection, obj, group.application.id);
         })
     };
-    const Stack = tmp6(5761).Stack;
+    const Stack = tmp6(5922).Stack;
     tmp9 = closure_5(Stack, obj5);
   }
-  const obj6 = { scrollable: true, dismissAccessibilityLabel: intl3.string(userId(1113).t.cpT0Cq), header: tmp15(Stack2, obj7), children: tmp9 };
-  const ActionSheet = tmp6(7709).ActionSheet;
-  intl3 = tmp6(1113).intl;
+  const obj6 = { scrollable: true, dismissAccessibilityLabel: intl3.string(userId(1114).t.cpT0Cq), header: tmp15(Stack2, obj7), children: tmp9 };
+  const ActionSheet = tmp6(7874).ActionSheet;
+  intl3 = tmp6(1114).intl;
   obj7 = { spacing: nativeDefault.space.PX_4, style: tmp.header, children: items2 };
-  Stack2 = tmp6(5761).Stack;
-  const obj8 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.centeredText, children: intl4.string(_modDef2685["v5/qxX"]) };
-  const Heading = tmp6(5762).Heading;
-  intl4 = tmp6(1113).intl;
+  Stack2 = tmp6(5922).Stack;
+  const obj8 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.centeredText, children: intl4.string(_modDef2769["v5/qxX"]) };
+  const Heading = tmp6(5923).Heading;
+  intl4 = tmp6(1114).intl;
   items2 = [tmp8(Heading, obj8), ];
   const obj9 = { variant: "body-sm/medium", color: "text-muted", style: tmp.centeredText, children: formatToPlainString(txHfjn, obj10) };
-  const Text3 = tmp6(5762).Text;
-  const intl5 = tmp6(1113).intl;
+  const Text3 = tmp6(5923).Text;
+  const intl5 = tmp6(1114).intl;
   formatToPlainString = intl5.formatToPlainString;
-  txHfjn = tmp2(2685).txHfjn;
+  txHfjn = tmp2(2769).txHfjn;
   const tmp2Result = UserUtilsDefault;
   let str = tmp2Result.getName(user);
   tmp15 = closure_6;

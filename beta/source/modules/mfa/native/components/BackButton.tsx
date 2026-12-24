@@ -1,13 +1,13 @@
-// Module ID: 17880
-// Function ID: 17881
+// Module ID: 18306
+// Function ID: 18307
 // Name: BackButton
-// Dependencies: [21, 1506, 17881, 1113, 17875, 2]
+// Dependencies: [21, 1509, 18307, 1114, 18301, 2]
 // Exports: default
 
-// Module 17880 (BackButton)
+// Module 18306 (BackButton)
 import Fragment from "Fragment" /* 21 */;
-import MfaStepsTypes from "MfaStepsTypes" /* 17875 */;
-import buttonDefault from "button" /* 17881 */;
+import MfaStepsTypes from "MfaStepsTypes" /* 18301 */;
+import buttonDefault from "button" /* 18307 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -18,11 +18,11 @@ const result = size.fileFinishedImporting("modules/mfa/native/components/BackBut
 export default function BackButton(props) {
   let closure_1;
   props = props.props;
-  const obj = props(1506);
+  const obj = props(1509);
   importDefault = obj.useNavigation();
   buttonDefault;
-  const intl = props(1113).intl;
-  return <tmp variant="secondary" text={intl.string(props(1113).t.Tot4EC)} onPress={function onPress() {
+  const intl = props(1114).intl;
+  return <tmp variant="secondary" text={intl.string(props(1114).t.Tot4EC)} onPress={function onPress() {
     closure_1.push(MfaStepsTypes.MfaScreens.SELECT, props);
   }} />;
 };

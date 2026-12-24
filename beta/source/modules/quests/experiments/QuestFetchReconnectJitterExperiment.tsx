@@ -1,12 +1,12 @@
-// Module ID: 21033
-// Function ID: 21034
+// Module ID: 21372
+// Function ID: 21373
 // Name: QuestFetchReconnectJitterExperiment
-// Dependencies: [1088, 1453, 2]
+// Dependencies: [1088, 1456, 2]
 // Exports: getQuestFetchReconnectJitterConfig
 
-// Module 21033 (QuestFetchReconnectJitterExperiment)
+// Module 21372 (QuestFetchReconnectJitterExperiment)
 import DurationsDefault from "Durations" /* 1088 */;
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj3;

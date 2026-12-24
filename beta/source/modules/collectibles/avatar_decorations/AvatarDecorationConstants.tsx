@@ -1,9 +1,9 @@
-// Module ID: 1417
-// Function ID: 1418
+// Module ID: 1420
+// Function ID: 1421
 // Name: AvatarDecorationConstants
 // Dependencies: [2]
 
-// Module 1417 (AvatarDecorationConstants)
+// Module 1420 (AvatarDecorationConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/collectibles/avatar_decorations/AvatarDecorationConstants.tsx");

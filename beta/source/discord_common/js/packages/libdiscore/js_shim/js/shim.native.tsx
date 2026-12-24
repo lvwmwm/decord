@@ -1,12 +1,12 @@
-// Module ID: 1367
-// Function ID: 1368
+// Module ID: 1369
+// Function ID: 1370
 // Name: shim
-// Dependencies: [1368, 2, 1371]
-// Exports: consumeLogs, getExperimentCacher, getHttpClientAPI, isBlockedDomain, isUnsupportedBrowser, startFetchingBlockedDomains
+// Dependencies: [1370, 2, 1373]
+// Exports: consumeLogs, getApexLaunchLatch, getExperimentCacher, getHttpClientAPI, isBlockedDomain, isUnsupportedBrowser, startFetchingBlockedDomains
 
-// Module 1367 (shim)
-import ExperimentCacher from "ExperimentCacher" /* 1368 */;
-import initLibdiscore from "initLibdiscore" /* 1371 */;
+// Module 1369 (shim)
+import ExperimentCacher from "ExperimentCacher" /* 1370 */;
+import initLibdiscore from "initLibdiscore" /* 1373 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("../discord_common/js/packages/libdiscore/js_shim/js/shim.native.tsx");
@@ -38,3 +38,6 @@ export const crash = ExperimentCacher.crash;
 export const generateLaunchSignature = ExperimentCacher.generateLaunchSignature;
 export const getFluxApi = ExperimentCacher.getFluxApi;
 export const isLibdiscoreInitialized = initLibdiscore.isLibdiscoreInitialized;
+export function getApexLaunchLatch() {
+  return ExperimentCacher.ApexLaunchLatch;
+}

@@ -1,19 +1,19 @@
-// Module ID: 17027
-// Function ID: 17028
+// Module ID: 17452
+// Function ID: 17453
 // Name: ConnectedApplicationIdentity
-// Dependencies: [5, 32, 19, 17, 21, 5244, 17028, 1113, 1188, 5762, 11869, 5669, 17035, 5794, 1416, 5778, 7846, 8106, 9368, 6858, 6857, 7712, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5396, 17453, 1114, 1189, 5923, 12290, 5830, 17460, 5955, 1419, 5939, 8016, 8271, 9559, 7021, 7020, 7877, 2]
 // Exports: default
 
-// Module 17027 (ConnectedApplicationIdentity)
+// Module 17452 (ConnectedApplicationIdentity)
 import react_native from "react-native" /* 17 */;
-import intl6 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import Icon from "Icon" /* 5778 */;
-import AlertDefault from "Alert" /* 5794 */;
-import InfoBoxDefault from "InfoBox" /* 11869 */;
+import intl6 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import Icon from "Icon" /* 5939 */;
+import AlertDefault from "Alert" /* 5955 */;
+import InfoBoxDefault from "InfoBox" /* 12290 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -25,7 +25,7 @@ let closure_1, v3;
 let metroImportAll;
 let metroImportDefault;
 let tmp;
-const IconDefault = tmp(5778);
+const IconDefault = tmp(5939);
 let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
 const View = react_native.View;
@@ -164,7 +164,7 @@ export default function ConnectedApplicationIdentity(identity) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -208,7 +208,7 @@ export default function ConnectedApplicationIdentity(identity) {
               c3 = 0;
             }
             v3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp17) {
           if (0 === c3) {

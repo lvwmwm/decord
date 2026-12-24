@@ -1,13 +1,13 @@
-// Module ID: 13133
-// Function ID: 13134
+// Module ID: 13589
+// Function ID: 13590
 // Name: useCanInstallApplication
-// Dependencies: [5423, 2171, 504, 12276, 2]
+// Dependencies: [5550, 2174, 504, 11215, 2]
 // Exports: default
 
-// Module 13133 (useCanInstallApplication)
-import ApplicationInstallUtils from "ApplicationInstallUtils" /* 12276 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
+// Module 13589 (useCanInstallApplication)
+import ApplicationInstallUtils from "ApplicationInstallUtils" /* 11215 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

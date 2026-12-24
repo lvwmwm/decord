@@ -1,21 +1,21 @@
-// Module ID: 20953
-// Function ID: 20954
+// Module ID: 21292
+// Function ID: 21293
 // Name: GuildSettingsRoleSubscriptionContainer
-// Dependencies: [19, 17, 5115, 1071, 21, 5244, 504, 20928, 13217, 20878, 1113, 17394, 20945, 2]
+// Dependencies: [19, 17, 5260, 1071, 21, 5396, 504, 21267, 13670, 21217, 1114, 17820, 21284, 2]
 // Exports: default
 
-// Module 20953 (GuildSettingsRoleSubscriptionContainer)
+// Module 21292 (GuildSettingsRoleSubscriptionContainer)
 import Constants from "Constants" /* 1071 */;
-import ErrorBlockDefault from "ErrorBlock" /* 13217 */;
-import GroupListingsFetchContext from "GroupListingsFetchContext" /* 17394 */;
-import WarningNoticeDefault from "WarningNotice" /* 20878 */;
-import useOnboardingMonetizationEnableFlowDefault from "useOnboardingMonetizationEnableFlow" /* 20928 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 20945 */;
+import ErrorBlockDefault from "ErrorBlock" /* 13670 */;
+import GroupListingsFetchContext from "GroupListingsFetchContext" /* 17820 */;
+import WarningNoticeDefault from "WarningNotice" /* 21217 */;
+import useOnboardingMonetizationEnableFlowDefault from "useOnboardingMonetizationEnableFlow" /* 21267 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 21284 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildStore from "GuildStore" /* 5260 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -54,28 +54,28 @@ function ApplicationRejectedNotice(guildId) {
     tmp14 = closure_7(tmp9Result, obj2);
   } else if (null != requestRejectedNoticeText) {
     const obj3 = { notice: requestRejectedNoticeText };
-    tmp14 = closure_7(tmp9(20878), obj3);
+    tmp14 = closure_7(tmp9(21217), obj3);
   } else if (tmp13) {
-    const obj4 = { notice: intl3.string(guildId(1113).t.MyJpJT) };
+    const obj4 = { notice: intl3.string(guildId(1114).t.MyJpJT) };
     const tmp9Result5 = WarningNoticeDefault;
-    intl3 = tmp2(1113).intl;
+    intl3 = tmp2(1114).intl;
     tmp14 = closure_7(tmp9Result5, obj4);
   } else if (null != reapplyNoticeText) {
-    const obj5 = { notice: reapplyNoticeText, ctaLabel: intl2.string(guildId(1113).t["YKw/NQ"]), onClick: tmp12, submitting: tmp11 };
+    const obj5 = { notice: reapplyNoticeText, ctaLabel: intl2.string(guildId(1114).t["YKw/NQ"]), onClick: tmp12, submitting: tmp11 };
     const tmp9Result6 = WarningNoticeDefault;
-    intl2 = tmp2(1113).intl;
+    intl2 = tmp2(1114).intl;
     tmp14 = closure_7(tmp9Result6, obj5);
   } else if (true === hasItem1) {
-    const obj6 = { notice: intl.string(guildId(1113).t.e2g9sW) };
+    const obj6 = { notice: intl.string(guildId(1114).t.e2g9sW) };
     const tmp9Result7 = WarningNoticeDefault;
-    intl = tmp2(1113).intl;
+    intl = tmp2(1114).intl;
     tmp14 = closure_7(tmp9Result7, obj6);
   } else {
     tmp14 = null;
     if (true === hasItem) {
-      const obj7 = { notice: intl4.string(guildId(1113).t.rxI9sl) };
+      const obj7 = { notice: intl4.string(guildId(1114).t.rxI9sl) };
       const tmp9Result8 = WarningNoticeDefault;
-      intl4 = tmp2(1113).intl;
+      intl4 = tmp2(1114).intl;
       tmp14 = closure_7(tmp9Result8, obj7);
     }
   }

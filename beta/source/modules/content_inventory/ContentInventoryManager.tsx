@@ -1,25 +1,25 @@
-// Module ID: 21029
-// Function ID: 21030
+// Module ID: 21368
+// Function ID: 21369
 // Name: ContentInventoryManager
-// Dependencies: [5, 5816, 7476, 6073, 6680, 12635, 8987, 8994, 1071, 1088, 12, 15934, 572, 15667, 21030, 7620, 2]
+// Dependencies: [5, 5978, 7639, 6236, 6843, 13098, 9174, 9181, 1071, 1088, 12, 16376, 572, 16103, 21369, 7783, 2]
 
-// Module 21029 (ContentInventoryManager)
+// Module 21368 (ContentInventoryManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import ContentInventoryConstants from "ContentInventoryConstants" /* 8994 */;
-import ContentInventoryExperiments from "ContentInventoryExperiments" /* 15667 */;
-import ContentInventoryHttpApi from "ContentInventoryHttpApi" /* 15934 */;
-import ContentInventoryFeature from "ContentInventoryFeature" /* 21030 */;
+import ContentInventoryConstants from "ContentInventoryConstants" /* 9181 */;
+import ContentInventoryExperiments from "ContentInventoryExperiments" /* 16103 */;
+import ContentInventoryHttpApi from "ContentInventoryHttpApi" /* 16376 */;
+import ContentInventoryFeature from "ContentInventoryFeature" /* 21369 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
-import IdleStore from "IdleStore" /* 6073 */;
-import WindowStore from "WindowStore" /* 6680 */;
-import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 12635 */;
-import ContentInventoryStore from "ContentInventoryStore" /* 8987 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5978 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7639 */;
+import IdleStore from "IdleStore" /* 6236 */;
+import WindowStore from "WindowStore" /* 6843 */;
+import ContentInventoryPersistedStore from "ContentInventoryPersistedStore" /* 13098 */;
+import ContentInventoryStore from "ContentInventoryStore" /* 9174 */;
 import module_12 from "module_12" /* 12 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 import size from "module_2" /* 2 */;
 
 let refresh_token;
@@ -188,84 +188,132 @@ let actions = function _fetchInventory() {
       let c0;
       let c1;
       let force;
-      if (1 === c6) {
+      if (c7 === 2) {
+        c7 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
         if (arg0 === 1) {
-          c7 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c7 = 3;
           return { value, done: true };
         } else {
-          c5 = 1;
-          feed.getFeed(feedId);
-          set.add(feedId);
-          closure_131_20(feedId, { loading: true });
-          refresh_token = undefined;
-          const getMyContentInventory = closure_131_0(closure_131_2[11]).getMyContentInventory;
-          closure_131_0(closure_131_2[11]);
-          if (refresh_token != null) {
-            refresh_token = refresh_token.refresh_token;
-          }
-          c6 = 3;
-          c7 = 1;
-          const obj6 = { token: refresh_token, feedId, feature };
-          const obj7 = { value: getMyContentInventory(obj6), done: false };
-          return obj7;
+          return { value: "JSON", done: null };
         }
-      } else if (2 === c6) {
-        c5 = 0;
-        value = closure_131_16.get(feedId);
-        feature = value;
-        if (value == null) {
-          feature = 0;
-        }
-        let closure_5 = feature;
-        if (closure_5 < 4) {
-          const _Math = Math;
-          let closure_6 = closure_131_1(closure_131_2[9]).Millis.MINUTE * Math.pow(2, closure_5);
-          let closure_7 = closure_131_19(closure_5);
-          const _setTimeout = setTimeout;
-          const result = closure_131_14.set(feedId, setTimeout(() => {
-            const obj = { feedId, feature, force };
-            return closure_2_23(obj);
-          }, closure_6 + closure_7));
-          const result1 = closure_131_16.set(feedId, closure_5 + 1);
-        } else {
-          const obj8 = { type: "CONTENT_INVENTORY_CLEAR_FEED", feedId };
-          const obj2 = closure_131_1(closure_131_2[12]);
-          obj2.dispatch(obj8);
-        }
-        set.delete(feedId);
-      } else if (arg0 === 1) {
-        c7 = 3;
-        throw value;
-      } else if (arg0 === 2) {
-        c5 = 0;
-        c7 = 3;
-        let obj = { value, done: true };
-        return obj;
       } else {
-        feed = value;
-        const obj10 = { type: "CONTENT_INVENTORY_SET_FEED", feedId, feed };
-        const obj9 = closure_131_1(closure_131_2[12]);
-        obj9.dispatch(obj10);
-        const result2 = closure_131_16.set(feedId, 0);
-        set.delete(feedId);
-        closure_131_20(feedId, { loading: false });
-        if (feedId === closure_131_12) {
-          let c17 = null;
-          closure_131_22();
+        try {
+          let closure_5;
+          let closure_6;
+          let closure_7;
+          c7 = 2;
+          if (0 === c6) {
+            if (arg0 === 1) {
+              c7 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c7 = 3;
+              return { value, done: true };
+            } else {
+              refresh_token = tmp;
+              feedId = undefined;
+              feature = undefined;
+              force = undefined;
+              ({ feedId: c0, feature: c1, force } = feedId);
+              if (force === undefined) {
+                force = false;
+              }
+              refresh_token = undefined;
+              feed = undefined;
+              closure_5 = undefined;
+              closure_6 = undefined;
+              closure_7 = undefined;
+              c6 = 1;
+              c7 = 1;
+              return { value: "formatToPlainString", done: null };
+            }
+          } else {
+            if (1 === c6) {
+              if (arg0 === 1) {
+                c7 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c7 = 3;
+                return { value, done: true };
+              } else {
+                c5 = 1;
+                feed.getFeed(feedId);
+                set.add(feedId);
+                closure_131_20(feedId, { loading: true });
+                refresh_token = undefined;
+                const getMyContentInventory = closure_131_0(closure_131_2[11]).getMyContentInventory;
+                closure_131_0(closure_131_2[11]);
+                if (refresh_token != null) {
+                  refresh_token = refresh_token.refresh_token;
+                }
+                c6 = 3;
+                c7 = 1;
+                const obj6 = { token: refresh_token, feedId, feature };
+                const obj7 = { value: getMyContentInventory(obj6), done: false };
+                return obj7;
+              }
+            } else if (2 === c6) {
+              c5 = 0;
+              value = closure_131_16.get(feedId);
+              feature = value;
+              if (value == null) {
+                feature = 0;
+              }
+              closure_5 = feature;
+              if (closure_5 < 4) {
+                const _Math = Math;
+                closure_6 = closure_131_1(closure_131_2[9]).Millis.MINUTE * Math.pow(2, closure_5);
+                closure_7 = closure_131_19(closure_5);
+                const _setTimeout = setTimeout;
+                const result = closure_131_14.set(feedId, setTimeout(() => {
+                  const obj = { feedId, feature, force };
+                  return closure_2_23(obj);
+                }, closure_6 + closure_7));
+                const result1 = closure_131_16.set(feedId, closure_5 + 1);
+              } else {
+                const obj8 = { type: "CONTENT_INVENTORY_CLEAR_FEED", feedId };
+                const obj2 = closure_131_1(closure_131_2[12]);
+                obj2.dispatch(obj8);
+              }
+              set.delete(feedId);
+            } else if (arg0 === 1) {
+              c7 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c5 = 0;
+              c7 = 3;
+              let obj = { value, done: true };
+              return obj;
+            } else {
+              feed = value;
+              const obj10 = { type: "CONTENT_INVENTORY_SET_FEED", feedId, feed };
+              const obj9 = closure_131_1(closure_131_2[12]);
+              obj9.dispatch(obj10);
+              const result2 = closure_131_16.set(feedId, 0);
+              set.delete(feedId);
+              closure_131_20(feedId, { loading: false });
+              if (feedId === closure_131_12) {
+                let c17 = null;
+                closure_131_22();
+              }
+              c5 = 0;
+            }
+            c7 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp64) {
+          feed = tmp64;
+          if (0 === c5) {
+            c7 = 3;
+            throw tmp64;
+          } else {
+            c6 = 2;
+          }
         }
-        c5 = 0;
       }
-      await "JSON";
-      refresh_token = tmp;
-      force = tmp4;
-      ({ feedId: c0, feature: c1, force } = feedId);
-      if (force === undefined) {
-        force = false;
-      }
-      return "formatToPlainString";
     })();
     iter.next();
     return iter;

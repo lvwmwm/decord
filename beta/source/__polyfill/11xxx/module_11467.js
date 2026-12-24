@@ -1,91 +1,55 @@
 // Module ID: 11467
 // Function ID: 11468
-// Dependencies: [41, 42, 93, 95, 98, 11285, 11454, 11312, 11292]
+// Dependencies: [5, 17, 11460]
+// Exports: saveDocuments
 
 // Module 11467
-import repeatedTimeunitPattern from "repeatedTimeunitPattern" /* 11285 */;
-import AbstractParserWithWordBoundaryChecking from "AbstractParserWithWordBoundaryChecking" /* 11292 */;
-import _mod11454 from "module_11454" /* 11454 */;
-import _classCallCheck from "_classCallCheck" /* 41 */;
-import _createClass from "_createClass" /* 42 */;
-import c3 from "_possibleConstructorReturn" /* 93 */;
-import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
-import _inherits from "_inherits" /* 98 */;
+import react_native from "react-native" /* 17 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 
-let tmp2;
-const _mod11312 = tmp2(11312);
-function _isNativeReflectConstruct() {
-  try {
-    const _Boolean = Boolean;
-    const _Reflect = Reflect;
-    const _Boolean2 = Boolean;
-    let closure_0 = !valueOf.call(Reflect.construct(Boolean, [], () => {
+let closure_1;
 
-    }));
-    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
-      return closure_0;
-    };
-    return _isNativeReflectConstruct();
-  } catch (err) {
-  }
-}
-const regExp = new RegExp("(?:(?:\\,|\\(|\\\uFF08)\\s*)?(?:il\\s*?)?(?:(questa|l'ultima|scorsa|prossima)\\s*)?(" + repeatedTimeunitPattern.matchAnyPattern(_mod11454.WEEKDAY_DICTIONARY) + ")(?:\\s*(?:\\,|\\)|\\\uFF09))?(?:\\s*(questa|l'ultima|scorsa|prossima)\\s*settimana)?(?=\\W|$)", "i");
-class ITWeekdayParser {
-  constructor() {
-    let constructResult;
-    const self = this;
-    _classCallCheck(this, ITWeekdayParser);
-    const obj = _getPrototypeOf(ITWeekdayParser);
-    const tmp2 = _getPrototypeOf;
-    const tmp3 = c3;
-    if (_isNativeReflectConstruct()) {
-      const _Reflect = Reflect;
-      constructResult = Reflect.construct(obj, arguments, tmp2(self).constructor);
-    } else {
-      constructResult = obj(...arguments);
+let obj = function _saveDocuments() {
+  obj = _asyncToGenerator(async (arg0) => {
+    let c2;
+    let c3;
+    let closure_0 = arg0;
+    if (arg0 === 1) {
+      throw arg1;
     }
-    return tmp3(self, constructResult);
-  }
-}
-_inherits(ITWeekdayParser, AbstractParserWithWordBoundaryChecking.AbstractParserWithWordBoundaryChecking);
-const entry = {
-  key: "innerPattern",
-  value: function innerPattern() {
-    return regExp;
-  }
+    if (arg0 === 2) {
+      return arg1;
+    }
+    await _asyncToGenerator(async () => {
+      let tmp;
+      closure_1 = tmp4;
+      const tmp18 = tmp;
+      if (tmp.sourceUris.length > 1) {
+        const _console = console;
+        const _HermesInternal = HermesInternal;
+        console.warn("DocumentPicker.saveDocuments: Android only allows to save one file at a time.\n\n      You provided an array with " + tmp.sourceUris.length + " entries.");
+      }
+      const NativeDocumentPicker2 = tmp(closure_1[2]).NativeDocumentPicker;
+      tmp = await NativeDocumentPicker2.saveDocument(tmp18);
+      const NativeDocumentPicker = tmp(closure_1[2]).NativeDocumentPicker;
+      await NativeDocumentPicker.writeDocuments(tmp);
+      return arg1;
+    })();
+    if (arg0 === 1) {
+      throw arg1;
+    }
+    if (arg0 === 2) {
+      return arg1;
+    }
+    return arg1.map(closure_129_4);
+  });
+  return obj(...arguments);
 };
-const items = [
-  entry,
-  {
-    key: "innerExtract",
-    value: function innerExtract(reference, arg1) {
-      const str = arg1[2];
-      const formatted = str.toLowerCase();
-      let str2 = arg1[1];
-      const tmp4 = _mod11454.WEEKDAY_DICTIONARY[formatted];
-      if (!str2) {
-        str2 = arg1[3];
-      }
-      if (!str2) {
-        str2 = "";
-      }
-      const formatted1 = str2.toLowerCase();
-      let str3 = "ultima";
-      if ("ultima" != formatted1) {
-        str3 = "ultima";
-        if ("scorsa" != formatted1) {
-          str3 = "prossima";
-          if ("prossima" != formatted1) {
-            str3 = null;
-            if ("questa" == formatted1) {
-              str3 = "questa";
-            }
-          }
-        }
-      }
-      return _mod11312.createParsingComponentsAtWeekday(reference.reference, tmp4, str3);
-    }
-  }
-];
+function keepOnlySpecifiedFields(uri) {
+  return { uri: uri.uri, name: uri.name, error: uri.error };
+}
+const Platform = react_native.Platform;
 
-export default _createClass(ITWeekdayParser, items);
+export function saveDocuments(arg0) {
+  return obj(...arguments);
+}

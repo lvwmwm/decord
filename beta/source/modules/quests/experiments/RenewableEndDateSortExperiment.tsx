@@ -1,10 +1,10 @@
-// Module ID: 9873
-// Function ID: 9874
+// Module ID: 10064
+// Function ID: 10065
 // Name: RenewableEndDateSortExperiment
-// Dependencies: [1453, 2]
+// Dependencies: [1456, 2]
 
-// Module 9873 (RenewableEndDateSortExperiment)
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+// Module 10064 (RenewableEndDateSortExperiment)
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 const obj = { name: "2026-07-renewable-end-date-sort", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

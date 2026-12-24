@@ -1,21 +1,23 @@
-// Module ID: 7810
-// Function ID: 7811
+// Module ID: 7978
+// Function ID: 7979
 // Name: conjureChatHistory
-// Dependencies: [32, 7809, 11, 2]
+// Dependencies: [32, 7977, 11, 2]
 // Exports: messagesFromHistory
 
-// Module 7810 (conjureChatHistory)
+// Module 7978 (conjureChatHistory)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import conjureStepTimeline from "conjureStepTimeline" /* 7809 */;
-import _slicedToArray_mod from "_slicedToArray" /* 32 */;
+import conjureStepTimeline from "conjureStepTimeline" /* 7977 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
-let closure_3, map, set;
+let length, map, set;
 
 function newMessage(assistant, content, arg2) {
   let id;
+  let inReplyTo;
   let obj4;
   let obj6;
+  let obj8;
   let parsed;
   let ts;
   let turnId;
@@ -24,7 +26,7 @@ function newMessage(assistant, content, arg2) {
   if (arg2 === undefined) {
     obj = {};
   }
-  ({ ts, id, userId, turnId } = obj);
+  ({ ts, id, userId, turnId, inReplyTo } = obj);
   const attachments = obj.attachments;
   if (id == null) {
     const sum = c7 + 1;
@@ -46,6 +48,13 @@ function newMessage(assistant, content, arg2) {
     obj6 = {};
   }
   const merged1 = Object.assign(obj6);
+  if (null != inReplyTo) {
+    obj8 = { in_reply_to: inReplyTo };
+    const obj7 = { in_reply_to: inReplyTo };
+  } else {
+    obj8 = {};
+  }
+  const merged2 = Object.assign(obj8);
   if (null != ts) {
     const _Date2 = Date;
     parsed = Date.parse(ts);
@@ -56,36 +65,12 @@ function newMessage(assistant, content, arg2) {
   return obj2;
 }
 function newMessageFromHistory(ts) {
-  let length;
-  function snowflakeTimeOf(id) {
-    let startsWithResult;
-    if (id != null) {
-      startsWithResult = id.startsWith(length);
-    }
-    let substr = id;
-    if (true === startsWithResult) {
-      substr = id.slice(length.length);
-    }
-    let extractTimestampResult = null;
-    if (null != substr) {
-      extractTimestampResult = null;
-      const obj = SnowflakeUtilsDefault;
-      const tmp6 = importDefault;
-      const tmp7 = dependencyMap;
-      if (obj.isProbablyAValidSnowflake(substr)) {
-        const tmp6Result = tmp6(tmp7[2]);
-        extractTimestampResult = tmp6Result.extractTimestamp(substr);
-      }
-    }
-    return extractTimestampResult;
-  }
-  let obj = { ts: ts.ts, id: ts.id, userId: ts.user_id, attachments: ts.attachments };
+  let obj = { ts: ts.ts, id: ts.id, userId: ts.user_id, attachments: ts.attachments, inReplyTo: ts.in_reply_to };
   const tmp = newMessage(ts.role, ts.content, obj);
   const tmp2 = snowflakeTimeOf(ts.id);
   let tmp3 = null == tmp2;
   if (!tmp3) {
     tmp3 = "assistant" !== ts.role && null != ts.ts;
-    const tmp4 = "assistant" !== ts.role && null != ts.ts;
   }
   if (!tmp3) {
     tmp.created_at = tmp2;
@@ -100,7 +85,7 @@ function newMessageFromHistory(ts) {
       }
     }
   }
-  let tmp7 = null != ts.kind && "context_boundary" !== ts.kind;
+  const tmp7 = null != ts.kind && "context_boundary" !== ts.kind;
   if (tmp7) {
     tmp.kind = ts.kind;
   }
@@ -172,6 +157,9 @@ function newMessageFromHistory(ts) {
   if (tmp13) {
     tmp.secretRequest = ts.secret_request;
   }
+  if (ts.setup_request_canceled) {
+    tmp.setupRequestCanceled = true;
+  }
   if (null != ts.settings_request) {
     tmp.settingsRequest = ts.settings_request;
   }
@@ -206,7 +194,27 @@ function newMessageFromHistory(ts) {
   }
   return tmp;
 }
-let _slicedToArray = _slicedToArray_mod;
+function snowflakeTimeOf(id) {
+  let startsWithResult;
+  if (id != null) {
+    startsWithResult = id.startsWith(length);
+  }
+  let substr = id;
+  if (true === startsWithResult) {
+    substr = id.slice(length.length);
+  }
+  let extractTimestampResult = null;
+  if (null != substr) {
+    extractTimestampResult = null;
+    const obj = SnowflakeUtilsDefault;
+    const tmp6 = importDefault;
+    if (obj.isProbablyAValidSnowflake(substr)) {
+      const tmp6Result = tmp6(11);
+      extractTimestampResult = tmp6Result.extractTimestamp(substr);
+    }
+  }
+  return extractTimestampResult;
+}
 let c6 = "turn:";
 let c7 = 0;
 let result = size.fileFinishedImporting("modules/conjure/chat/conjureChatHistory.tsx");
@@ -214,28 +222,27 @@ let result = size.fileFinishedImporting("modules/conjure/chat/conjureChatHistory
 export { newMessage };
 export { newMessageFromHistory };
 export function messagesFromHistory(entries) {
-  let tmp4;
-  let found = entries.filter((kind) => "context_boundary" !== kind.kind);
-  const mapped = found.map(newMessageFromHistory);
-  map = new Map();
-  _slicedToArray = [];
-  function _loop(id) {
-    let obj2;
+  let sum;
+  function _loop() {
+    let created_at;
+    let items1;
+    let num;
     let obj4;
-    let tmp22;
-    let tmp23;
-    function interruptionAt(found, created_at) {
+    let obj6;
+    let tmp29;
+    let tmp30;
+    function interruptionAt(created_at, created_at2) {
       let tmp2;
-      if ("publish_notice" === found.kind) {
+      if ("publish_notice" === created_at.kind) {
         created_at = null;
-        if (null != found.ts) {
+        if (null != created_at.ts) {
           created_at = created_at.created_at;
         }
         tmp2 = created_at;
       } else {
         tmp2 = null;
-        if ("user" === found.role) {
-          let steered_at = found.steered_at;
+        if ("user" === created_at.role) {
+          let steered_at = created_at.steered_at;
           if (steered_at == null) {
             steered_at = null;
           }
@@ -250,7 +257,7 @@ export function messagesFromHistory(entries) {
       } else {
         const items = [[]];
         HermesBuiltin.arraySpread(items, arr.map(() => []), 1);
-        let num = 0;
+        num = 0;
         const iter = steps[Symbol.iterator]();
         const nextResult = iter.next();
         while (iter !== undefined) {
@@ -278,85 +285,215 @@ export function messagesFromHistory(entries) {
         return items;
       }
     }
-    let closure_0 = id;
-    let tmp2 = found;
-    const tmp4 = interruptionAt(found[index], id);
-    if (null != tmp4) {
-      const obj3 = { index, at: tmp4 };
-      let arr = closure_3.push(obj3);
-      return 0;
-    } else {
-      id = id.id;
-      const arr6 = c6;
-      if (id.startsWith(c6)) {
-        let num = id.settled_at;
-        if (num == null) {
-          num = -Infinity;
-        }
-        let tmp5 = closure_3;
-        found = closure_3.filter((item) => created_at.created_at < item.at && item.at < num);
-        closure_3 = [];
-        let items = [];
-        let tmp7 = items;
-        let tmp8 = found;
-        HermesBuiltin.arraySpread(items, found, 0);
-        const sorted = items.sort((arg0, arg1) => arg0.at - arg1.at);
-        let tmp11 = null;
-        if (0 !== sorted.length) {
-          tmp11 = stepsAroundTimes(tmp2[tmp3].steps, tmp10);
-        }
-        if (null != tmp11) {
-          const substr = tmp11.slice(0, -1);
-          if (!substr.every((item) => 0 === item.length)) {
-            const id1 = id.id;
-            const substr1 = id1.slice(arr6.length);
-            let at = id.created_at;
-            const entries = sorted.entries();
-            let tmp14 = entries;
-            let tmp16 = globalThis;
-            const tmp15 = entries[Symbol.iterator]();
-            while (tmp15 !== undefined) {
-              let items2;
-              let tmp21 = _slicedToArray(tmp18, 2);
-              [tmp22, tmp23] = tmp21;
-              let tmp24 = tmp23;
-              let _HermesInternal = HermesInternal;
-              let combined = "" + id.id + ":" + tmp22;
-              let obj = { id: combined, render_id: combined, role: "assistant", content: "", turn_id: substr1, steps: obj2.replayTimeline(tmp11[tmp22]), created_at: at, continued: true, finished_at: tmp23.at };
-              obj2 = conjureStepTimeline;
-              set = map.set;
-              index = found[tmp22].index;
-              if (tmp11[tmp22].length > 0) {
-                let items1 = [tmp29, ];
-                items1[1] = mapped[tmp24.index];
-                items2 = items1;
+    let tmp2 = created_at;
+    let tmp5 = num[c4];
+    if ("side_reply" === created_at[c4].kind) {
+      let tmp65 = tmp3;
+      if (c4 > 0) {
+        const diff = tmp3 - 1;
+        tmp65 = tmp3;
+        if ("user" === tmp2[diff].role) {
+          let tmp68 = tmp3;
+          tmp65 = tmp3;
+          if (null == tmp2[diff].steered_at) {
+            const diff1 = tmp68 - 1;
+            tmp65 = diff1;
+            while (0 < diff1) {
+              let diff2 = diff1 - 1;
+              tmp65 = diff1;
+              if ("user" !== created_at[diff2].role) {
+                break;
               } else {
-                items2 = [mapped[tmp24.index]];
+                tmp68 = diff1;
+                tmp65 = diff1;
+                if (null != tmp70[diff2].steered_at) {
+                  break;
+                }
               }
-              let result = set(index, items2);
-              at = tmp24.at;
-              continue;
             }
-            const obj5 = { turn_id: substr1, steps: obj4.replayTimeline(tmp11[sorted.length]), created_at: at };
-            const merged = Object.assign(id);
-            mapped[index] = obj5;
-            obj4 = conjureStepTimeline;
           }
         }
+      }
+      let items = [];
+      let sum = tmp65;
+      if (tmp65 <= c4) {
+        do {
+          let arr = items.push(sum);
+          sum = sum + 1;
+        } while (sum <= c4);
+      }
+      const created_at3 = num[tmp65].created_at;
+      const _Number = Number;
+      if (Number.isFinite(created_at3)) {
+        let obj = { indices: items, at: created_at3 };
+        let arr2 = closure_3.push(obj);
+      }
+      return 0;
+    } else {
+      const tmp80 = interruptionAt(created_at[c4], tmp5);
+      if (null != tmp80) {
+        const obj2 = { indices: items1, at: tmp80 };
+        items1 = [tmp3];
+        closure_3.push(obj2);
         return 0;
       } else {
+        const id2 = tmp5.id;
+        const startsWithResult = id2.startsWith(length);
+        let tmp6;
+        const arr11 = length;
+        if (!startsWithResult) {
+          if ("assistant" === created_at[c4].role) {
+            if (null == created_at[c4].ts) {
+              if (null == created_at[c4].kind) {
+                const steps1 = tmp4.steps;
+                let turn_id;
+                if (steps1 != null) {
+                  found = steps1.find((turn_id) => null != turn_id.turn_id);
+                  if (found != null) {
+                    turn_id = found.turn_id;
+                  }
+                }
+                tmp6 = turn_id;
+              }
+            }
+          }
+        }
+        if (!startsWithResult) {
+          if (null == tmp6) {
+            return 0;
+          }
+        }
+        let substr = tmp6;
+        if (tmp6 == null) {
+          const id1 = tmp5.id;
+          substr = id1.slice(arr11.length);
+        }
+        if (null != tmp6) {
+          let tmp11 = snowflakeTimeOf;
+          let created_at2 = snowflakeTimeOf(tmp6);
+          if (created_at2 == null) {
+            const steps = tmp4.steps;
+            let ts;
+            if (steps != null) {
+              const first = steps[0];
+              if (first != null) {
+                ts = first.ts;
+              }
+            }
+            created_at2 = ts;
+          }
+          if (created_at2 == null) {
+            created_at2 = tmp5.created_at;
+          }
+          created_at = created_at2;
+        } else {
+          created_at = tmp5.created_at;
+        }
+        num = Infinity;
+        if (null == tmp6) {
+          let num2 = tmp5.settled_at;
+          if (num2 == null) {
+            num2 = -Infinity;
+          }
+          num = num2;
+        }
+        let tmp14 = closure_3;
+        mapped = closure_3.map((indices) => {
+          if (indices.indices.length <= 1) {
+            return indices;
+          } else {
+            indices = indices.indices;
+            found = indices.filter((item) => {
+              indices = indices.indices;
+              const tmp = item === indices.at(-1) || mapped[item].created_at > created_at;
+              return tmp;
+            });
+            let tmp = indices;
+            if (0 !== found.length) {
+              tmp = { indices: found, at: (0)[found[0]].created_at };
+              const obj = { indices: found, at: (0)[found[0]].created_at };
+            }
+            return tmp;
+          }
+        });
+        const found1 = mapped.filter((item) => created_at < item.at && item.at < num);
+        closure_3 = [];
+        const items2 = [];
+        let tmp16 = found1;
+        HermesBuiltin.arraySpread(items2, found1, 0);
+        const sorted = items2.sort((arg0, arg1) => arg0.at - arg1.at);
+        let tmp19 = null;
+        if (0 !== sorted.length) {
+          tmp19 = stepsAroundTimes(tmp4.steps, tmp18);
+        }
+        if (null != tmp19) {
+          if (found1.every((item, index) => item === sorted[index])) {
+            const substr1 = tmp19.slice(0, -1);
+          }
+          let at = created_at;
+          const entries = sorted.entries();
+          const tmp22 = entries[Symbol.iterator]();
+          while (tmp22 !== undefined) {
+            let id;
+            let tmp43;
+            let tmp28 = closure_3(tmp25, 2);
+            [tmp29, tmp30] = tmp28;
+            if (startsWithResult) {
+              id = tmp5.id;
+            } else {
+              let _HermesInternal = HermesInternal;
+              id = "" + length + substr;
+            }
+            let _HermesInternal2 = HermesInternal;
+            let combined = "" + id + ":" + tmp29;
+            let obj3 = { id: combined, render_id: combined, role: "assistant", content: "", turn_id: substr, steps: obj4.replayTimeline(tmp19[tmp29]), created_at: at, continued: true, finished_at: tmp30.at };
+            obj4 = found(map[1]);
+            let indices = found1[tmp29].indices;
+            let arr6 = indices;
+            let indices1 = tmp30.indices;
+            let tmp39 = obj3;
+            let mapped1 = indices1.map((item) => num[item]);
+            set = sorted.set;
+            let first1 = indices[0];
+            if (tmp19[tmp29].length > 0) {
+              let items3 = [tmp39];
+              let arraySpreadResult2 = HermesBuiltin.arraySpread(items3, mapped1, 1);
+              tmp43 = items3;
+            } else {
+              tmp43 = mapped1;
+            }
+            let result = set(first1, tmp43);
+            let substr2 = arr6.slice(1);
+            for (const item10140 of substr2) {
+              let result1 = sorted.set(item10140, []);
+              continue;
+            }
+            at = tmp30.at;
+            continue;
+          }
+          const obj5 = { turn_id: substr, steps: obj6.replayTimeline(tmp19[sorted.length]), created_at: at };
+          const merged = Object.assign(tmp5);
+          num[c4] = obj5;
+          obj6 = found(map[1]);
+        }
         return 0;
       }
     }
   }
-  entries = mapped.entries();
-  const tmp3 = entries[Symbol.iterator]();
-  while (tmp3 !== undefined) {
-    let tmp5 = _slicedToArray;
-    let tmp6 = _slicedToArray(tmp4, 2);
-    let index = tmp6[0];
-    let _loopResult = _loop(tmp6[1]);
-    continue;
+  let found = entries.filter((kind) => "context_boundary" !== kind.kind);
+  let mapped = found.map(newMessageFromHistory);
+  map = new Map();
+  let closure_3 = [];
+  let c4 = 0;
+  let num = 0;
+  if (0 < mapped.length) {
+    do {
+      let tmp2 = _loop();
+      sum = num + 1;
+      c4 = sum;
+      num = sum;
+      length = mapped.length;
+    } while (sum < length);
   }
   let flatMapResult = mapped;
   if (0 !== map.size) {

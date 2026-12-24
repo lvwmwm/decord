@@ -1,20 +1,20 @@
-// Module ID: 18337
-// Function ID: 18338
+// Module ID: 18766
+// Function ID: 18767
 // Name: MessagesItemChannelAvatar
-// Dependencies: [19, 5245, 502, 5623, 12484, 1389, 5799, 21, 5244, 575, 1188, 504, 10058, 2]
+// Dependencies: [19, 5397, 502, 5784, 12947, 1392, 5960, 21, 5396, 575, 1189, 504, 10251, 2]
 
-// Module 18337 (MessagesItemChannelAvatar)
+// Module 18766 (MessagesItemChannelAvatar)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
-import GroupDMAvatarDefault from "GroupDMAvatar" /* 10058 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5960 */;
+import GroupDMAvatarDefault from "GroupDMAvatar" /* 10251 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
-import TypingStore from "TypingStore" /* 12484 */;
-import UserStore from "UserStore" /* 1389 */;
-import createStyles from "createStyles" /* 5244 */;
+import PresenceStore from "PresenceStore" /* 5784 */;
+import TypingStore from "TypingStore" /* 12947 */;
+import UserStore from "UserStore" /* 1392 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -57,7 +57,7 @@ const memoResult = react.memo(function MessagesItemChannelAvatar(channel) {
   }
   const tmpResult = tmp(muted);
   let tmp3 = channel;
-  const REFRESH_MEDIUM_32 = channel(1188).AvatarSizes.REFRESH_MEDIUM_32;
+  const REFRESH_MEDIUM_32 = channel(1189).AvatarSizes.REFRESH_MEDIUM_32;
   dependencyMap = AuthenticationStore.getId();
   let obj = channel(504);
   const items = [TypingStore];
@@ -119,7 +119,7 @@ const memoResult = react.memo(function MessagesItemChannelAvatar(channel) {
     tmp11Result = null;
     if (null != stateFromStores2) {
       const obj7 = { user: stateFromStores2, avatarDecoration: stateFromStores2.avatarDecoration, guildId: "Date", isMobileOnline: stateFromStores3, isVROnline: stateFromStores4, status: tmp12, streaming: isStreaming, style: tmpResult.avatar, size: REFRESH_MEDIUM_32, animate: stateFromStores1, typing: stateFromStores, autoStatusCutout: true };
-      const Avatar = tmp3(1188).Avatar;
+      const Avatar = tmp3(1189).Avatar;
       tmp12 = null;
       const tmp11 = jsx;
       if (!stateFromStores2.isSystemUser()) {

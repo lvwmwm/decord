@@ -1,22 +1,22 @@
-// Module ID: 18717
-// Function ID: 18718
+// Module ID: 19123
+// Function ID: 19124
 // Name: getGuildsBarGuildAccessibilityActions
-// Dependencies: [5115, 1113, 18718, 18719, 5251, 6635, 2]
+// Dependencies: [5260, 1114, 19124, 19125, 5403, 6798, 2]
 // Exports: default
 
-// Module 18717 (getGuildsBarGuildAccessibilityActions)
-import shared from "shared" /* 5251 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
-import getGuildBarNeighborsDefault from "getGuildBarNeighbors" /* 18718 */;
-import moveGuildNode from "moveGuildNode" /* 18719 */;
-import GuildStore from "GuildStore" /* 5115 */;
+// Module 19123 (getGuildsBarGuildAccessibilityActions)
+import shared from "shared" /* 5403 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6798 */;
+import getGuildBarNeighborsDefault from "getGuildBarNeighbors" /* 19124 */;
+import moveGuildNode from "moveGuildNode" /* 19125 */;
+import GuildStore from "GuildStore" /* 5260 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, dependencyMap, importDefault;
 
 let tmp3;
-const moveGuildNodeDefault = tmp3(18719);
+const moveGuildNodeDefault = tmp3(19125);
 let result = size.fileFinishedImporting("modules/guilds_bar/native/utils/getGuildsBarGuildAccessibilityActions.tsx");
 
 export default function getGuildsBarGuildAccessibilityActions(arg0) {
@@ -78,7 +78,7 @@ export default function getGuildsBarGuildAccessibilityActions(arg0) {
             }
       };
       const push = items.push;
-      intl = tmp16(1113).intl;
+      intl = tmp16(1114).intl;
       push(obj);
     }
     if (null != above) {
@@ -114,7 +114,7 @@ export default function getGuildsBarGuildAccessibilityActions(arg0) {
                       }
                     }
           };
-          intl4 = tmp16(1113).intl;
+          intl4 = tmp16(1114).intl;
           obj5 = { folderName: name };
           push3(obj4);
           const _HermesInternal2 = HermesInternal;
@@ -138,12 +138,12 @@ export default function getGuildsBarGuildAccessibilityActions(arg0) {
                       }
                     }
           };
-          intl5 = tmp16(1113).intl;
+          intl5 = tmp16(1114).intl;
           obj7 = { folderName: name };
           push4(obj6);
         }
-        const intl3 = tmp16(1113).intl;
-        name = intl3.string(tmp16(1113).t.ebAnWE);
+        const intl3 = tmp16(1114).intl;
+        name = intl3.string(tmp16(1114).t.ebAnWE);
       } else {
         const push2 = items.push;
         const obj8 = {
@@ -165,7 +165,7 @@ export default function getGuildsBarGuildAccessibilityActions(arg0) {
                   }
                 }
         };
-        intl2 = tmp16(1113).intl;
+        intl2 = tmp16(1114).intl;
         push2(obj8);
       }
     }
@@ -202,7 +202,7 @@ export default function getGuildsBarGuildAccessibilityActions(arg0) {
                       }
                     }
           };
-          intl8 = tmp16(1113).intl;
+          intl8 = tmp16(1114).intl;
           obj10 = { folderName: name2 };
           push6(obj9);
           const _HermesInternal4 = HermesInternal;
@@ -226,12 +226,12 @@ export default function getGuildsBarGuildAccessibilityActions(arg0) {
                       }
                     }
           };
-          intl9 = tmp16(1113).intl;
+          intl9 = tmp16(1114).intl;
           obj12 = { folderName: name2 };
           push7(obj11);
         }
-        const intl7 = tmp16(1113).intl;
-        name2 = intl7.string(tmp16(1113).t.ebAnWE);
+        const intl7 = tmp16(1114).intl;
+        name2 = intl7.string(tmp16(1114).t.ebAnWE);
       } else {
         const push5 = items.push;
         const obj13 = {
@@ -253,7 +253,7 @@ export default function getGuildsBarGuildAccessibilityActions(arg0) {
                   }
                 }
         };
-        intl6 = tmp16(1113).intl;
+        intl6 = tmp16(1114).intl;
         push5(obj13);
       }
     }
@@ -283,7 +283,7 @@ export default function getGuildsBarGuildAccessibilityActions(arg0) {
                   }
                 }
         };
-        intl11 = tmp16(1113).intl;
+        intl11 = tmp16(1114).intl;
         obj15 = { folderName: name3 };
         push8(obj14);
         const _HermesInternal6 = HermesInternal;
@@ -305,12 +305,12 @@ export default function getGuildsBarGuildAccessibilityActions(arg0) {
                   }
                 }
         };
-        intl12 = tmp16(1113).intl;
+        intl12 = tmp16(1114).intl;
         obj17 = { folderName: name3 };
         push9(obj16);
       }
-      const intl10 = tmp16(1113).intl;
-      name3 = intl10.string(tmp16(1113).t.ebAnWE);
+      const intl10 = tmp16(1114).intl;
+      name3 = intl10.string(tmp16(1114).t.ebAnWE);
     }
     return items;
   }

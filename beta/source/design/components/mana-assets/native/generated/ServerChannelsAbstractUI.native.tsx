@@ -1,51 +1,54 @@
-// Module ID: 9135
-// Function ID: 9136
+// Module ID: 9326
+// Function ID: 9327
 // Name: ServerChannelsAbstractUI
-// Dependencies: [19, 21, 9136, 9137, 9138, 6957, 5958, 2]
-// Exports: ServerChannelsAbstractUI
+// Dependencies: [19, 21, 9327, 9328, 9329, 7120, 6119, 2]
 
-// Module 9135 (ServerChannelsAbstractUI)
+// Module 9326 (ServerChannelsAbstractUI)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6957 */;
-import _modDef9136 from "module_9136" /* 9136 */;
-import _modDef9137 from "module_9137" /* 9137 */;
-import _modDef9138 from "module_9138" /* 9138 */;
+import react_native from "react-native" /* 7120 */;
+import _modDef9327 from "module_9327" /* 9327 */;
+import _modDef9328 from "module_9328" /* 9328 */;
+import _modDef9329 from "module_9329" /* 9329 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class ServerChannelsAbstractUI {
+  constructor(width) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let obj3;
+    let resizeMode;
+    width = width.width;
+    const height = width.height;
+    let num = width.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = width);
+    if (num === undefined) {
+      num = 1;
+    }
+    const items = [width, height, num];
+    const memo = react.useMemo(() => {
+      size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 162 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
+    height(num[6]);
+    obj2 = width(num[5]);
+    obj3 = width(num[5]);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef9136 };
+let obj2 = { uri: _modDef9327 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef9137 };
+let obj3 = { uri: _modDef9328 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef9138 };
-({ uri: _modDef9138 });
+obj[3] = { uri: _modDef9329 };
+ServerChannelsAbstractUI.asset = { kind: "illustration", width: 288, height: 162 };
+({ uri: _modDef9329 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ServerChannelsAbstractUI.native.tsx");
 
-export function ServerChannelsAbstractUI(width) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let obj3;
-  let resizeMode;
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  const items = [width, height, num];
-  const memo = react.useMemo(() => {
-    size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 162 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
-  height(num[6]);
-  obj2 = width(num[5]);
-  obj3 = width(num[5]);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
-}
+export { ServerChannelsAbstractUI };

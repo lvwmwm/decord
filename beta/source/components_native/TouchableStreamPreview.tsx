@@ -1,28 +1,29 @@
-// Module ID: 14572
-// Function ID: 14573
+// Module ID: 14957
+// Function ID: 14958
 // Name: TouchableStreamPreview
-// Dependencies: [19, 17, 5443, 5822, 502, 5093, 5115, 5176, 5445, 1071, 21, 5244, 5241, 575, 5849, 504, 1113, 6074, 12026, 12055, 5805, 5823, 5771, 14573, 5762, 2]
+// Dependencies: [19, 17, 5586, 5984, 502, 5248, 5260, 5328, 5588, 1071, 21, 5396, 5393, 575, 14958, 6011, 504, 1114, 6237, 12509, 12512, 5967, 5985, 5932, 14962, 5937, 5923, 2]
 // Exports: default
 
-// Module 14572 (TouchableStreamPreview)
+// Module 14957 (TouchableStreamPreview)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5805 */;
-import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6074 */;
-import StreamActionCreators from "StreamActionCreators" /* 12026 */;
-import transitionToStreamDefault from "transitionToStream" /* 12055 */;
+import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5967 */;
+import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6237 */;
+import StreamActionCreators from "StreamActionCreators" /* 12509 */;
+import transitionToStreamDefault from "transitionToStream" /* 12512 */;
+import ExperimentalJoinStreamAbstractUI from "ExperimentalJoinStreamAbstractUI" /* 14958 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GameConsoleStore from "GameConsoleStore" /* 5443 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
+import GameConsoleStore from "GameConsoleStore" /* 5586 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5984 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import ColorUtils_mod from "ColorUtils" /* 5241 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import ColorUtils_mod from "ColorUtils" /* 5393 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,69 +34,102 @@ let StyleSheet;
 let closure_4;
 let obj2;
 let obj3;
+let obj4;
+let obj5;
 let tmp5;
-const StreamKeyUtils = tmp5(5823);
-function StreamPreviewContainer(disableTransition) {
-  let flag;
-  let remoteSessionId;
-  let stringResult1;
-  disableTransition = disableTransition.disableTransition;
-  const onPress = disableTransition.onPress;
-  const stream = disableTransition.stream;
-  const channel = disableTransition.channel;
-  const style = disableTransition.style;
+const StreamKeyUtils = tmp5(5985);
+function JoinStreamIllustration() {
+  return <React3 style={closure_14().illustration}>{jsx(ExperimentalJoinStreamAbstractUI.ExperimentalJoinStreamAbstractUI, { width: "100%", height: "100%", resizeMode: "cover" })}</React3>;
+}
+function renderIllustratedFallback(arg0) {
+  let tmp = null;
+  if (!arg0) {
+    tmp = <JoinStreamIllustration />;
+  }
+  return tmp;
+}
+function StreamPreviewContainer(illustrated) {
+  let disableTransition;
+  let disabled;
+  let flag2;
+  let items6;
+  let items7;
+  let obj7;
+  let style;
+  let tmp10;
+  ({ style, disableTransition } = illustrated);
+  let flag = illustrated.illustrated;
+  if (flag === undefined) {
+    flag = false;
+  }
+  const stream = illustrated.stream;
+  const channel = illustrated.channel;
+  let stringResult3;
+  let c6;
+  let onPress;
   const tmp = closure_14();
+  let closure_4 = tmp;
   const tmp3 = stream;
-  let obj = disableTransition(stream[14]);
+  let obj = disableTransition(stream[15]);
   const isChannelFullResult = obj.isChannelFull(channel, VoiceStateStore, GuildStore);
-  let obj2 = disableTransition(stream[15]);
-  const items = [GameConsoleStore];
-  const stateFromStores = obj2.useStateFromStores(items, () => null != remoteSessionId.getRemoteSessionId());
+  let obj2 = disableTransition(stream[16]);
+  const items = [stringResult3];
+  const stateFromStores = obj2.useStateFromStores(items, () => null != stringResult3.getRemoteSessionId());
   const items1 = [PermissionStore];
-  const obj3 = disableTransition(stream[15]);
+  const obj3 = disableTransition(stream[16]);
   const stateFromStores1 = obj3.useStateFromStores(items1, () => !PermissionStore.can(Permissions.CONNECT, channel));
   const items2 = [VoiceStateStore];
-  const obj4 = disableTransition(stream[15]);
+  const obj4 = disableTransition(stream[16]);
   let stateFromStores2 = obj4.useStateFromStores(items2, () => VoiceStateStore.isInChannel(channel.id));
-  const items3 = [ApplicationStreamingStore, AuthenticationStore];
+  const items3 = [c6, onPress];
   const items4 = [channel.id, stream.ownerId];
-  const obj5 = disableTransition(stream[15]);
+  const obj5 = disableTransition(stream[16]);
   const stateFromStores3 = obj5.useStateFromStores(items3, () => {
     const isSelfStreamHiddenResult = stream.ownerId === AuthenticationStore.getId() && ApplicationStreamingStore.isSelfStreamHidden(channel.id);
     return isSelfStreamHiddenResult;
   }, items4);
-  const intl = disableTransition(stream[16]).intl;
-  let stringResult = intl.string(disableTransition(stream[16]).t["7Xq/nV"]);
+  const intl = disableTransition(stream[17]).intl;
+  let stringResult = intl.string(disableTransition(stream[17]).t["7Xq/nV"]);
+  stringResult3 = stringResult;
+  c6 = false;
   if (stateFromStores) {
-    const intl4 = tmp2(tmp3[16]).intl;
-    stringResult1 = intl4.string(tmp2(tmp3[16]).t.gcnYT2);
-    flag = true;
+    const intl4 = tmp2(tmp3[17]).intl;
+    const stringResult1 = intl4.string(disableTransition(tmp3[17]).t.gcnYT2);
+    stringResult3 = stringResult1;
+    c6 = true;
+    flag2 = true;
+    tmp10 = stringResult1;
   } else {
     if (!stateFromStores2) {
       stateFromStores2 = stateFromStores3;
     }
-    flag = false;
-    stringResult1 = stringResult;
+    flag2 = false;
+    tmp10 = stringResult;
     if (!stateFromStores2) {
-      let flag2;
+      let flag3;
       if (isChannelFullResult) {
-        const intl3 = tmp2(tmp3[16]).intl;
-        stringResult = intl3.string(tmp2(tmp3[16]).t.rZfiNq);
-        flag2 = true;
+        const intl3 = tmp2(tmp3[17]).intl;
+        const stringResult2 = intl3.string(disableTransition(tmp3[17]).t.rZfiNq);
+        stringResult3 = stringResult2;
+        c6 = true;
+        flag3 = true;
+        stringResult = stringResult2;
       } else {
-        flag2 = false;
+        flag3 = false;
         if (stateFromStores1) {
-          const intl2 = tmp2(tmp3[16]).intl;
-          stringResult = intl2.string(tmp2(tmp3[16]).t.TVBCKZ);
-          flag2 = true;
+          const intl2 = tmp2(tmp3[17]).intl;
+          stringResult3 = intl2.string(tmp2(tmp3[17]).t.TVBCKZ);
+          c6 = true;
+          flag3 = true;
+          stringResult = stringResult3;
         }
       }
-      flag = flag2;
-      stringResult1 = stringResult;
+      flag2 = flag3;
+      tmp10 = stringResult;
     }
   }
   const items5 = [stream, disableTransition, onPress];
-  const callback = channel.useCallback(() => {
+  onPress = channel.useCallback(() => {
     const obj = SelectedChannelActionCreatorsDefault;
     const voiceChannel = obj.selectVoiceChannel(stream.channelId);
     const obj2 = StreamActionCreators;
@@ -116,26 +150,47 @@ function StreamPreviewContainer(disableTransition) {
       onPress();
     }
   }, items5);
-  onPress(tmp3[22])(() => {
+  onPress(tmp3[23])(() => {
     if (channel.isGuildStageVoice()) {
       const obj = StreamActionCreators;
       obj.watchStream(stream, { noFocus: true });
     }
   });
-  const items6 = [tmp.touchable, style];
-  onPress(tmp3[23]);
-  return <tmp13 stream={stream} ctaText={stringResult1} style={items6} onPress={callback} disabled={flag}>{null}</tmp13>;
+  onPress(tmp3[24]);
+  if (flag) {
+    const obj6 = {
+      stream,
+      ctaText: tmp10,
+      style: items6,
+      onPress,
+      disabled: flag2,
+      renderFallback: renderIllustratedFallback,
+      children(arg0) {
+          return <React3 style={arg0 ? closure_4.illustratedCtaWrapper : closure_4.ctaWrapper}>{null}</React3>;
+        }
+    };
+    items6 = [tmp.touchable, style];
+    obj7 = obj6;
+  } else {
+    obj7 = { stream, ctaText: tmp10, style: items7, onPress, disabled: flag2, children: null };
+    items7 = [tmp.touchable, style];
+  }
+  return <tmp17 {...obj7} />;
 }
-({ View: closure_4, StyleSheet } = react_native);
+({ StyleSheet, View: closure_4 } = react_native);
 const Permissions = Constants.Permissions;
 const jsx = Fragment.jsx;
 let createStyles = createStyles_mod;
-let obj = { touchable: { borderRadius: 5, overflow: "hidden" }, ctaWrapper: obj2, ctaBackground: obj3, ctaText: { lineHeight: 20 } };
+let obj = { touchable: { borderRadius: 5, overflow: "hidden" }, ctaWrapper: obj2, ctaBackground: obj3, ctaText: { lineHeight: 20 }, illustratedCtaWrapper: obj4, illustration: obj5 };
 obj2 = { alignItems: "center", justifyContent: "center", backgroundColor: ColorUtils.hexWithOpacity(nativeDefault.unsafe_rawColors.PRIMARY_700, 0.7) };
 createStyles = createStyles.createStyles;
 let merged = Object.assign(StyleSheet.absoluteFillObject);
 ColorUtils = ColorUtils_mod;
 obj3 = { height: 40, paddingHorizontal: 16, borderRadius: 20, backgroundColor: nativeDefault.unsafe_rawColors.PRIMARY_500, justifyContent: "center", alignItems: "center" };
+obj4 = { alignItems: "center", justifyContent: "center" };
+const merged1 = Object.assign(StyleSheet.absoluteFillObject);
+obj5 = {};
+const merged2 = Object.assign(StyleSheet.absoluteFillObject);
 let closure_14 = createStyles(obj);
 let result = size.fileFinishedImporting("components_native/TouchableStreamPreview.tsx");
 

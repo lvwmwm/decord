@@ -1,73 +1,52 @@
 // Module ID: 7284
 // Function ID: 7285
-// Dependencies: [7237, 19, 7282]
-// Exports: useOnListLoad
+// Dependencies: [7258, 7275, 7249]
+// Exports: useRotationGesture
 
 // Module 7284
-import _slicedToArray2 from "_slicedToArray" /* 7282 */;
-import _slicedToArray from "_slicedToArray" /* 7237 */;
-import react from "react" /* 19 */;
+import ComposedGestureName from "ComposedGestureName" /* 7249 */;
+import _mod7258 from "module_7258" /* 7258 */;
+import _mod7275 from "module_7275" /* 7275 */;
 
-let isFirstLayoutComplete;
-
-let c3;
-let closure_4;
-let hasOwnProperty;
-let metroRequire;
-({ useEffect: c3, useMemo: closure_4, useRef: hasOwnProperty, useState: metroRequire } = react);
-function useOnLoad(arg0, arg1) {
-  let closure_0 = arg0;
-  let closure_1 = arg1;
-  let closure_2 = hasOwnProperty(false);
-  _false(() => {
-    isFirstLayoutComplete = isFirstLayoutComplete.getIsFirstLayoutComplete() && !ref.current;
-    if (isFirstLayoutComplete) {
-      ref.current = true;
-      f93335();
-    }
-  });
+let tmp2;
+let tmp3;
+function transformRotationProps(arg0) {
+  const obj = _mod7258;
+  arg0.changeEventCalculator = obj.getChangeEventCalculator(diffCalculator);
+  arg0.fillInDefaultValues = fillInDefaultValues;
+  return arg0;
 }
-
-export const useOnListLoad = (getDataLength, arg1) => {
-  let closure_129_3;
-  let tmp3;
-  let closure_0 = getDataLength;
-  let closure_1 = arg1;
-  let tmp = hasOwnProperty;
-  let closure_2 = hasOwnProperty(Date.now());
-  [tmp3, closure_129_3] = _slicedToArray(metroRequire(false), 2);
-  const tmp2 = _slicedToArray(metroRequire(false), 2);
-  const dataLength = getDataLength.getDataLength();
-  let obj = _slicedToArray2;
-  const requestAnimationFrame = obj.useUnmountAwareAnimationFrame().requestAnimationFrame;
-  const items = [dataLength];
-  React3(() => {
-    closure_2.current = Date.now();
-  }, items);
-  if (typeof useOnLoad === "function") {
-    closure_0 = getDataLength;
-    const f93335 = () => {
-      const elapsedTimeInMs = Date.now() - ref.current;
-      const tmp = closure_4(() => {
-        elapsedTimeInMs.isFirstPaintOnUiComplete = true;
-        if (f93335 != null) {
-          const obj = { elapsedTimeInMs };
-          tmp(obj);
-        }
-        closure_2_3(true);
-      });
-    };
-    closure_2 = tmp(false);
-    _false(() => {
-      isFirstLayoutComplete = isFirstLayoutComplete.getIsFirstLayoutComplete() && !ref.current;
-      if (isFirstLayoutComplete) {
-        ref.current = true;
-        f93335();
-      }
-    });
-    return { isLoaded: tmp3 };
+const items = [{ code: "(function diffCalculator_Pnpm_useRotationGestureTs1(current,previous){return{rotationChange:previous?current.rotation-previous.rotation:current.rotation};})" }];
+[tmp2] = items;
+function diffCalculator(rotation, rotation2) {
+  let rotationChange;
+  rotation = rotation.rotation;
+  if (rotation2) {
+    rotationChange = rotation - rotation2.rotation;
   } else {
-    throw new TypeError("Trying to call a non-function");
+    rotationChange = rotation;
   }
-};
-export { useOnLoad };
+  return { rotationChange };
+}
+diffCalculator.__workletHash = 4592561053326;
+diffCalculator.__initData = tmp2;
+const items1 = [{ code: "(function fillInDefaultValues_Pnpm_useRotationGestureTs2(event){event.rotationChange=0;})" }];
+[tmp3] = items1;
+function fillInDefaultValues(arg0) {
+  arg0.rotationChange = 0;
+}
+fillInDefaultValues.__workletHash = 4459233048852;
+fillInDefaultValues.__initData = tmp3;
+const map = new Map();
+let closure_6 = {};
+
+export function useRotationGesture(gestureHandlerProps) {
+  let tmp = gestureHandlerProps;
+  if (gestureHandlerProps === undefined) {
+    tmp = closure_6;
+  }
+  const obj = _mod7258;
+  const clonedAndRemappedConfig = obj.useClonedAndRemappedConfig(tmp, map, transformRotationProps);
+  const obj2 = _mod7275;
+  return obj2.useGesture(ComposedGestureName.SingleGestureName.Rotation, clonedAndRemappedConfig);
+}

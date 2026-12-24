@@ -1,14 +1,14 @@
-// Module ID: 10926
-// Function ID: 10927
+// Module ID: 11361
+// Function ID: 11362
 // Name: RestrictedScheduleNotificationUtils
-// Dependencies: [12, 2881, 1113, 10927, 2]
+// Dependencies: [12, 2933, 1114, 11362, 2]
 // Exports: diffSchedules, getRestrictedScheduleNotificationSubtitle, getRestrictedScheduleNotificationTitle, restrictedScheduleNotificationKey, toScheduleSnapshot
 
-// Module 10926 (RestrictedScheduleNotificationUtils)
+// Module 11361 (RestrictedScheduleNotificationUtils)
 import _modDef12 from "module_12" /* 12 */;
-import intl2 from "intl" /* 1113 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 10927 */;
+import intl2 from "intl" /* 1114 */;
+import _modDef2933 from "module_2933" /* 2933 */;
+import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 11362 */;
 import size from "module_2" /* 2 */;
 
 let _require, c0, c3, closure_5, dependencyMap, importDefault, set;
@@ -48,7 +48,7 @@ function isOnlyDayLoss(label, label2) {
 }
 let obj = { Created: "created", Enabled: "enabled", Disabled: "disabled", Updated: "updated", Removed: "removed", Multiple: "multiple" };
 let map = new Map();
-let obj2 = { [Created]: _modDef2881["5V7eBH"], [Enabled]: _modDef2881.iefrVg, [Disabled]: _modDef2881["k+s9cM"], [Updated]: _modDef2881.Nm6hZV, [Multiple]: _modDef2881.Nm6hZV, [Removed]: _modDef2881.jR6uOs };
+let obj2 = { [Created]: _modDef2933["5V7eBH"], [Enabled]: _modDef2933.iefrVg, [Disabled]: _modDef2933["k+s9cM"], [Updated]: _modDef2933.Nm6hZV, [Multiple]: _modDef2933.Nm6hZV, [Removed]: _modDef2933.jR6uOs };
 ({ Created, Enabled, Disabled, Updated, Multiple, Removed } = obj);
 let result = size.fileFinishedImporting("modules/parent_tools/RestrictedScheduleNotificationUtils.tsx");
 
@@ -233,7 +233,7 @@ export function getRestrictedScheduleNotificationSubtitle(rule) {
   }
   if (result == null) {
     const intl = intl2.intl;
-    result = intl.string(_modDef2881["8OlpoY"]);
+    result = intl.string(_modDef2933["8OlpoY"]);
   }
   return result;
 }

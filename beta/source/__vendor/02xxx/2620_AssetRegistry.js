@@ -1,10 +1,10 @@
 // Module ID: 2620
 // Function ID: 2621
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 2620 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/go_live/web/modal", scales: [1], hash: "f889c5b7c8371c3cc603ea58338ab84f", name: "GoLiveModal.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9naWZ0X2NhcmRzL21lc3NhZ2Vz", scales: [1], hash: "86fd3b81002b29a8d5755d7a7211d1f5", name: "lt.messages.86fd3b81002b29a8d5755d7a7211d1f5.compiled.messages", type: "jsona" });

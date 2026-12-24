@@ -1,35 +1,35 @@
-// Module ID: 18631
-// Function ID: 18632
+// Module ID: 15751
+// Function ID: 15752
 // Name: InterestGamePicker
-// Dependencies: [32, 19, 17, 5245, 2146, 18616, 1071, 21, 5244, 575, 18617, 18629, 1258, 5753, 1634, 1659, 6994, 1503, 5756, 1381, 8878, 504, 18632, 6834, 15000, 5673, 2689, 18633, 7345, 18634, 5788, 5253, 1113, 5953, 5671, 18635, 9379, 7625, 9089, 5762, 18638, 7421, 1712, 18639, 18640, 18641, 5776, 18642, 18643, 18645, 18646, 2]
+// Dependencies: [32, 19, 17, 5397, 2149, 15739, 1071, 21, 5396, 575, 15752, 15740, 1259, 5914, 1637, 1662, 7157, 1506, 5917, 1383, 9064, 504, 15753, 6997, 15391, 5834, 2773, 15748, 7508, 15749, 5949, 5405, 1114, 6114, 5832, 15754, 9570, 7788, 9280, 5923, 15758, 7584, 1715, 15742, 15759, 15760, 5937, 15761, 15762, 15764, 15765, 2]
 // Exports: default
 
-// Module 18631 (InterestGamePicker)
+// Module 15751 (InterestGamePicker)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl13 from "intl" /* 1113 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import _modDef2689 from "module_2689" /* 2689 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6834 */;
-import useKeyboardIsOpen from "useKeyboardIsOpen" /* 6994 */;
-import useGame2 from "useGame" /* 9379 */;
-import InterestPickerPerformance2 from "InterestPickerPerformance" /* 18629 */;
-import InterestReviewGamesSheetDefault from "InterestReviewGamesSheet" /* 18635 */;
-import InterestGameTileDefault from "InterestGameTile" /* 18643 */;
+import intl13 from "intl" /* 1114 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import _modDef2773 from "module_2773" /* 2773 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5405 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5832 */;
+import HapticUtils from "HapticUtils" /* 5834 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import GameAutocompleteUtils from "GameAutocompleteUtils" /* 6997 */;
+import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7157 */;
+import useGame2 from "useGame" /* 9570 */;
+import InterestPickerPerformance2 from "InterestPickerPerformance" /* 15740 */;
+import InterestReviewGamesSheetDefault from "InterestReviewGamesSheet" /* 15754 */;
+import InterestGameTileDefault from "InterestGameTile" /* 15762 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import GameStore from "GameStore" /* 2146 */;
-import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18616 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import GameStore from "GameStore" /* 2149 */;
+import InterestGamePickerConstants from "InterestGamePickerConstants" /* 15739 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -44,19 +44,20 @@ let closure_16;
 let closure_17;
 let closure_18;
 let closure_19;
-let closure_21;
+let closure_20;
 let closure_22;
+let closure_23;
 let hasOwnProperty;
 let map1;
 let metroImportDefault;
 let metroRequire;
 let unpackModuleId;
 ({ Keyboard: hasOwnProperty, PixelRatio: metroRequire, View: metroImportDefault } = react_native);
-({ FIRST_RUN_TRAY_ENTER: c10, FIRST_RUN_TRAY_EXIT: unpackModuleId, FOOTER_BORDER_WIDTH: closure_12, GRID_COLUMNS: map1, GRID_GAP: closure_14, MAX_SELECTIONS: closure_15, MIN_SELECTIONS: closure_16, SCREEN_HORIZONTAL_PADDING: closure_17, INTEREST_GAME_TRAY_HEIGHT: closure_18, TILE_ASPECT_RATIO: closure_19 } = InterestGamePickerConstants);
+({ FIRST_RUN_TRAY_ENTER: c10, FIRST_RUN_TRAY_EXIT: unpackModuleId, FOOTER_BORDER_WIDTH: closure_12, GRID_GAP: map1, MAX_GRID_TILE_WIDTH: closure_14, MIN_GRID_COLUMNS: closure_15, MAX_SELECTIONS: closure_16, MIN_SELECTIONS: closure_17, SCREEN_HORIZONTAL_PADDING: closure_18, INTEREST_GAME_TRAY_HEIGHT: closure_19, TILE_ASPECT_RATIO: closure_20 } = InterestGamePickerConstants);
 const AnalyticEvents = Constants.AnalyticEvents;
-({ jsx: closure_21, jsxs: closure_22 } = Fragment);
-let c23 = "waterwheels-interest-review-games";
-let closure_24 = createStyles.createStyles((borderRadius, minWidth) => {
+({ jsx: closure_22, jsxs: closure_23 } = Fragment);
+let c24 = "waterwheels-interest-review-games";
+let closure_25 = createStyles.createStyles((borderRadius, minWidth) => {
   let obj10;
   let obj11;
   let obj13;
@@ -68,7 +69,7 @@ let closure_24 = createStyles.createStyles((borderRadius, minWidth) => {
   ({ flex: 1, alignItems: "center", justifyContent: "center", paddingHorizontal: right, gap: nativeDefault.space.PX_4 });
   ({ flexShrink: 0, alignItems: "center", gap: nativeDefault.space.PX_4, paddingHorizontal: right, paddingTop: nativeDefault.space.PX_12, paddingBottom: nativeDefault.space.PX_16 });
   ({ flexShrink: 0, paddingHorizontal: right, paddingTop: 0, paddingBottom: nativeDefault.space.PX_16 });
-  obj10 = { gap, paddingHorizontal: right, paddingTop: 0 };
+  obj10 = { gap: map1, paddingHorizontal: right, paddingTop: 0 };
   obj11 = { borderRadius };
   ({ backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.md });
   ({ flex: 1, alignItems: "center", justifyContent: "center", gap: nativeDefault.space.PX_8, paddingHorizontal: right });
@@ -78,9 +79,9 @@ let closure_24 = createStyles.createStyles((borderRadius, minWidth) => {
   ({ minWidth: nativeDefault.space.PX_96 + nativeDefault.space.PX_16 });
   return obj;
 });
-let closure_25 = { code: "(function InterestGamePickerTsx1(generation){let[catalogScrollGeneration,scrollTo,scrollRef,scrollY]=this.__closure;catalogScrollGeneration.set(generation);scrollTo(scrollRef,0,0,false);scrollY.set(0);})" };
-let closure_26 = { code: "(function InterestGamePickerTsx2(){let[reduceMotion,allowEmptySelection,trayProgress,footerHeight,footerInset,tokens]=this.__closure;return{opacity:reduceMotion||allowEmptySelection?trayProgress.get():1,transform:[{translateY:reduceMotion||allowEmptySelection?0:(1-trayProgress.get())*(footerHeight>0?footerInset:tokens.space.PX_128)}]};})" };
-let closure_27 = { code: "(function InterestGamePickerTsx3(){let[trayProgress]=this.__closure;return{opacity:trayProgress.get()};})" };
+let closure_26 = { code: "(function InterestGamePickerTsx1(generation){let[catalogScrollGeneration,scrollTo,scrollRef,scrollY]=this.__closure;catalogScrollGeneration.set(generation);scrollTo(scrollRef,0,0,false);scrollY.set(0);})" };
+let closure_27 = { code: "(function InterestGamePickerTsx2(){let[reduceMotion,allowEmptySelection,trayProgress,footerHeight,footerInset,tokens]=this.__closure;return{opacity:reduceMotion||allowEmptySelection?trayProgress.get():1,transform:[{translateY:reduceMotion||allowEmptySelection?0:(1-trayProgress.get())*(footerHeight>0?footerInset:tokens.space.PX_128)}]};})" };
+let closure_28 = { code: "(function InterestGamePickerTsx3(){let[trayProgress]=this.__closure;return{opacity:trayProgress.get()};})" };
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/waterwheels/interest/native/InterestGamePicker.tsx");
 
@@ -90,9 +91,11 @@ export default function InterestGamePicker(catalog) {
   let SearchBar;
   let _undefined;
   let _undefined2;
+  let _undefined3;
   let arr3;
   let c10;
   let c17;
+  let c23;
   let columnGap;
   let intl;
   let intl11;
@@ -114,12 +117,14 @@ export default function InterestGamePicker(catalog) {
   let items40;
   let items41;
   let items42;
-  let items44;
+  let items43;
   let items45;
   let items46;
   let items47;
   let items48;
   let items49;
+  let items50;
+  let items51;
   let key;
   let minResult;
   let minSelection;
@@ -127,10 +132,10 @@ export default function InterestGamePicker(catalog) {
   let obj17;
   let obj25;
   let obj28;
-  let obj43;
-  let obj48;
-  let obj49;
-  let obj52;
+  let obj45;
+  let obj50;
+  let obj51;
+  let obj54;
   let onLayout;
   let onRowSeen;
   let ref;
@@ -139,23 +144,22 @@ export default function InterestGamePicker(catalog) {
   let str4;
   let str5;
   let stringResult;
-  let subtitle;
   let title;
-  let tmp110Result;
-  let tmp110Result8;
+  let tmp101;
+  let tmp102;
+  let tmp117Result;
+  let tmp117Result8;
   let tmp20;
-  let tmp84;
-  let tmp85;
-  let tmp86;
-  let tmp87;
-  let tmp88;
-  let tmp89;
   let tmp9;
-  let tmp90;
+  let tmp91;
+  let tmp92;
+  let tmp93;
   let tmp94;
   let tmp95;
-  const f117087 = (item, index) => item !== first4[index];
-  const f117112 = (arr, index) => {
+  let tmp96;
+  let tmp97;
+  const f112183 = (item, index) => item !== first4[index];
+  const f112208 = (arr, index) => {
     let items;
     let onPress;
     let radius;
@@ -164,9 +168,9 @@ export default function InterestGamePicker(catalog) {
     let obj = {
       style: items,
       onLayout(nativeEvent) {
-        closure_62.onRowLayout(index + 1, nativeEvent);
+        closure_63.onRowLayout(index + 1, nativeEvent);
         const tmp = index;
-        const tmp3 = closure_42;
+        const tmp3 = closure_43;
         if (!tmp3) {
           first.setRow(tmp, nativeEvent.nativeEvent.layout);
         }
@@ -183,22 +187,22 @@ export default function InterestGamePicker(catalog) {
           } else {
             length = memo7.length;
           }
-          tmp2 = length >= closure_15;
+          tmp2 = length >= closure_16;
         }
-        const obj = { game, performanceTracker, gridPosition: index * map1 + index, width, selected: hasItem, unavailable: tmp2, reduceMotion: stateFromStores, radius, onPress };
-        return closure_21(InterestGameTileDefault, obj, game.id);
+        const obj = { game, performanceTracker, gridPosition: index * bound + index, width, selected: hasItem, unavailable: tmp2, reduceMotion: stateFromStores, radius, onPress };
+        return authStore5(InterestGameTileDefault, obj, game.id);
       })
     };
     items = [closure_12.gridRow, ];
     const obj2 = { columnGap };
     items[1] = obj2;
-    return closure_21(onSearch, obj, index);
+    return ref3(onSearch, obj, "" + bound + "-" + index);
   };
   catalog = catalog.catalog;
-  ({ performanceContext: importDefault, title, minSelection } = catalog);
-  ({ onRowSeen, subtitle } = catalog);
+  ({ performanceContext: importDefault, onRowSeen, title, minSelection } = catalog);
+  const subtitle = catalog.subtitle;
   if (minSelection === undefined) {
-    minSelection = closure_16;
+    minSelection = c17;
   }
   const onContinue = catalog.onContinue;
   const onSkip = catalog.onSkip;
@@ -215,18 +219,19 @@ export default function InterestGamePicker(catalog) {
   c10 = undefined;
   c17 = undefined;
   c23 = undefined;
-  let ref1;
+  let animatedRef;
   let ref7;
   let stateFromStores;
-  let c35;
+  let bound;
   let c36;
-  let closure_37;
+  let c37;
+  let closure_38;
   results = undefined;
   let error;
   let onSelect;
-  let closure_42;
   let closure_43;
   let closure_44;
+  let closure_45;
   let memo;
   let stateFromStores2;
   let ref8;
@@ -234,42 +239,43 @@ export default function InterestGamePicker(catalog) {
   let memo4;
   let memo3;
   let memo5;
-  let closure_52;
   let closure_53;
+  let closure_54;
   let stateFromStoresArray;
   let memo6;
   let memo7;
-  let closure_57;
   let closure_58;
+  let closure_59;
   let sum1;
   let first4;
-  let closure_61;
   let closure_62;
+  let closure_63;
   let scrollY;
   let sharedValue1;
   let ref9;
-  let result1;
+  let result2;
   let ref10;
-  let closure_68;
   let closure_69;
   let closure_70;
+  let closure_71;
   let onRemove;
   let obj = initialSelection;
   let tmp = onSkip;
   const performanceTracker = onSkip(initialSelection.useState(() => {
+    let constants;
     const InterestPickerPerformance = InterestPickerPerformance2.InterestPickerPerformance;
     const random = Math.random();
     const interestPickerPerformance = new InterestPickerPerformance((arg0) => {
       const obj = { sample_rate: catalog(onContinue[11]).COVER_LOAD_SAMPLE_RATE };
       const track = require("AnalyticsUtils").track;
-      const WATERWHEELS_INTEREST_COVER_LOADED = first3.WATERWHEELS_INTEREST_COVER_LOADED;
+      const WATERWHEELS_INTEREST_COVER_LOADED = constants.WATERWHEELS_INTEREST_COVER_LOADED;
       require("AnalyticsUtils");
       const merged = Object.assign(closure_1_1);
       const merged1 = Object.assign(arg0);
       return track(WATERWHEELS_INTEREST_COVER_LOADED, obj);
     }, (arg0) => {
       const track = require("AnalyticsUtils").track;
-      const WATERWHEELS_INTEREST_PICKER_READY = first3.WATERWHEELS_INTEREST_PICKER_READY;
+      const WATERWHEELS_INTEREST_PICKER_READY = constants.WATERWHEELS_INTEREST_PICKER_READY;
       const obj = {};
       require("AnalyticsUtils");
       const merged = Object.assign(closure_1_1);
@@ -299,7 +305,7 @@ export default function InterestGamePicker(catalog) {
   [tmp9, c10] = tmp8;
   const tmp10 = onSkip(initialSelection.useState(0), 2);
   let closure_11 = tmp10[1];
-  const tmp11 = ref1(roundToNearestPixelResult, Math.max(require("native").space.PX_64, tmp9, tmp10[0]));
+  const tmp11 = animatedRef(roundToNearestPixelResult, Math.max(require("native").space.PX_64, tmp9, tmp10[0]));
   let closure_12 = tmp11;
   const bottom = require("useSafeAreaInsets")().bottom;
   const tmp12 = onSkip(initialSelection.useState(0), 2);
@@ -308,10 +314,10 @@ export default function InterestGamePicker(catalog) {
   let tmp14 = onSkip(initialSelection.useState(() => {
     set = new Set(initialSelection);
     const fromResult = from(set);
-    return fromResult.slice(0, closure_15);
+    return fromResult.slice(0, closure_16);
   }), 2);
   const first2 = tmp14[0];
-  closure_16 = tmp14[1];
+  let closure_16 = tmp14[1];
   const tmp16 = onSkip(initialSelection.useState(""), 2);
   [arr3, c17] = tmp16;
   ref = initialSelection.useRef(arr3);
@@ -322,9 +328,9 @@ export default function InterestGamePicker(catalog) {
   const ref3 = initialSelection.useRef(false);
   let tmp19 = onSkip(initialSelection.useState(0), 2);
   [tmp20, c23] = tmp19;
-  ref1 = initialSelection.useRef(null);
+  const ref1 = initialSelection.useRef(null);
   let obj4 = catalog(onContinue[15]);
-  const animatedRef = obj4.useAnimatedRef();
+  animatedRef = obj4.useAnimatedRef();
   const ref4 = initialSelection.useRef(0);
   const obj5 = catalog(onContinue[15]);
   const sharedValue = obj5.useSharedValue(0);
@@ -424,40 +430,46 @@ export default function InterestGamePicker(catalog) {
   const items4 = [performanceTracker];
   const tmp4Result = tmp4(tmp5[21]);
   stateFromStores = tmp4Result.useStateFromStores(items4, () => first.useReducedMotion);
-  let result = (num - 2 * c17 - closure_14 * (first1 - 1)) / first1;
+  let result1 = ref;
+  let diff = num - 2 * ref;
+  bound = Math.max(first2, Math.floor((diff + first1) / (closure_14 + first1)));
+  let result = (diff - first1 * (bound - 1)) / bound;
+  const bound1 = Math.min(result, closure_14);
   const roundToNearestPixel2 = obj2.roundToNearestPixel;
-  const rounded = Math.floor(result * obj2.get());
+  const rounded = Math.floor(bound1 * obj2.get());
   const roundToNearestPixel2Result = roundToNearestPixel2(rounded / obj2.get());
-  c35 = roundToNearestPixel2Result;
-  const sum = closure_14 + (result - roundToNearestPixel2Result) * first1 / (first1 - 1);
-  c36 = sum;
+  c36 = roundToNearestPixel2Result;
+  const sum = first1 + (bound1 - roundToNearestPixel2Result) * bound / (bound - 1);
+  c37 = sum;
+  const tmp37 = first1;
+  if (bound1 < result) {
+    result1 = (num - roundToNearestPixel2Result * bound - sum * (bound - 1)) / 2;
+  }
   let num3 = 4;
-  const tmp35 = closure_14;
-  const tmp36 = first1;
   if (roundToNearestPixel2Result > 0) {
     const _Math = Math;
     const _Math2 = Math;
-    num3 = Math.max(4, Math.ceil(num2 / (roundToNearestPixel2Result / ref2 + tmp35)) + 1);
+    num3 = Math.max(4, Math.ceil(num2 / (roundToNearestPixel2Result / first3 + tmp37)) + 1);
   }
-  closure_37 = obj.useRef(false);
+  closure_38 = obj.useRef(false);
   if (Number.isFinite(minSelection)) {
     let num4 = 0;
     const _Math3 = Math;
     const _Math4 = Math;
     max = Math.max;
     if (!flag) {
-      num4 = closure_16;
+      num4 = c17;
     }
-    minResult = min(max(minSelection, num4), first2);
+    minResult = min(max(minSelection, num4), closure_16);
   } else {
-    minResult = closure_16;
+    minResult = c17;
   }
-  const tmp44 = tmp6(tmp5[22])(arr3);
-  results = tmp44.results;
-  error = tmp44.error;
-  onSelect = tmp44.onSelect;
+  const tmp47 = tmp6(tmp5[22])(arr3);
+  results = tmp47.results;
+  error = tmp47.error;
+  onSelect = tmp47.onSelect;
   const items5 = [results];
-  ({ isLoading, retry } = tmp44);
+  ({ isLoading, retry } = tmp47);
   memo = obj.useMemo(() => {
     let items = results;
     if (results == null) {
@@ -466,24 +478,24 @@ export default function InterestGamePicker(catalog) {
     const found = items.filter(GameAutocompleteUtils.isGameAutocompleteResultAllowedInGameWidgets);
     return found.map((id) => id.id);
   }, items5);
-  const tmp46 = arr3.trim().length > 0;
-  closure_42 = tmp46;
+  const tmp49 = arr3.trim().length > 0;
+  closure_43 = tmp49;
   const items6 = [memo, catalog, first2];
   const memo1 = obj.useMemo(() => {
     const items = [...first2];
     set = new Set(items);
     return from(set);
   }, items6);
-  const tmp48 = tmp6(tmp5[24])(memo1);
-  closure_43 = tmp48;
-  closure_44 = tmp46;
-  let tmp49 = catalog;
-  if (tmp46) {
-    tmp49 = memo;
+  const tmp51 = tmp6(tmp5[24])(memo1);
+  closure_44 = tmp51;
+  closure_45 = tmp49;
+  let tmp52 = catalog;
+  if (tmp49) {
+    tmp52 = memo;
   }
-  memo = tmp49;
+  memo = tmp52;
   const items7 = [c9];
-  const items8 = [tmp49];
+  const items8 = [tmp52];
   const tmp4Result9 = tmp4(tmp5[21]);
   const stateFromStores1 = tmp4Result9.useStateFromStores(items7, () => {
     let game;
@@ -506,9 +518,9 @@ export default function InterestGamePicker(catalog) {
     }
     ref8.current = stateFromStores2;
   }, items11);
-  const items12 = [tmp48];
+  const items12 = [tmp51];
   memo2 = obj.useMemo(() => {
-    map = new Map(closure_43.map((id) => {
+    map = new Map(closure_44.map((id) => {
       const items = [id.id, id];
       return items;
     }));
@@ -546,32 +558,32 @@ export default function InterestGamePicker(catalog) {
       return items1;
     });
   }, items14);
-  const tmp50 = c9;
-  if (tmp46) {
+  const tmp53 = c9;
+  if (tmp49) {
     memo3 = memo4;
   }
-  const items15 = [memo3];
+  const items15 = [bound, memo3];
   memo5 = obj.useMemo(() => {
-    const obj = { length: Math.ceil(memo3.length / map1) };
-    return Array.from(obj, (arg0, arg1) => memo3.slice(arg1 * first1, (arg1 + 1) * first1));
+    const obj = { length: Math.ceil(memo3.length / bound) };
+    return Array.from(obj, (arg0, arg1) => memo3.slice(arg1 * bound, (arg1 + 1) * bound));
   }, items15);
-  closure_52 = tmp55;
-  let tmp108Result3 = tmp46 && !tmp55 && null == error && 0 === memo3.length;
-  let tmp57 = !tmp46;
-  let tmp58 = tmp57;
-  if (!tmp46) {
-    tmp58 = !tmp55;
-  }
   closure_53 = tmp58;
-  let tmp108Result4 = tmp58 && 0 === memo3.length;
-  const tmp60 = tmp46 && !(tmp46 && isLoading || stateFromStores1) && null != error;
+  let tmp115Result3 = tmp49 && !tmp58 && null == error && 0 === memo3.length;
+  let tmp60 = !tmp49;
+  let tmp61 = tmp60;
+  if (!tmp49) {
+    tmp61 = !tmp58;
+  }
+  closure_54 = tmp61;
+  let tmp115Result4 = tmp61 && 0 === memo3.length;
+  const tmp63 = tmp49 && !(tmp49 && isLoading || stateFromStores1) && null != error;
   if (!stateFromStores2) {
     let OYUipC;
     let sum2;
-    if (!tmp60) {
+    if (!tmp63) {
       OYUipC = tmp6(tmp5[26]).OYUipC;
     }
-    const items16 = [tmp50];
+    const items16 = [tmp53];
     const items17 = [flag, first2];
     const tmp4Result11 = tmp4(tmp5[21]);
     stateFromStoresArray = tmp4Result11.useStateFromStoresArray(items16, () => {
@@ -612,30 +624,30 @@ export default function InterestGamePicker(catalog) {
     }, items18);
     const items19 = [memo6];
     memo7 = obj.useMemo(() => memo6.map((id) => id.id), items19);
-    closure_57 = tmp62;
-    const tmp63 = flag ? stateFromStoresArray.length : memo7.length;
-    closure_58 = tmp63;
+    closure_58 = tmp65;
+    const tmp66 = flag ? stateFromStoresArray.length : memo7.length;
+    closure_59 = tmp66;
     sum1 = first1 + 64;
     const _Math5 = Math;
-    const bound = Math.max(bottom, tmp6(tmp5[9]).space.PX_16);
+    const bound2 = Math.max(bottom, tmp6(tmp5[9]).space.PX_16);
     const tmpResult = tmp(obj.useState(memo6), 2);
     first4 = tmpResult[0];
-    let tmp68 = memo6.length > 0;
-    const tmp67 = tmpResult[1];
-    if (tmp68) {
-      tmp68 = memo6.length !== first4.length || memo6.some(f117087);
-      memo6.length !== first4.length || memo6.some(f117087);
+    let tmp71 = memo6.length > 0;
+    const tmp70 = tmpResult[1];
+    if (tmp71) {
+      tmp71 = memo6.length !== first4.length || memo6.some(f112183);
+      memo6.length !== first4.length || memo6.some(f112183);
     }
-    if (tmp68) {
-      tmp67(memo6);
+    if (tmp71) {
+      tmp70(memo6);
     }
-    closure_61 = tmp71;
-    const items20 = [tmp58, roundToNearestPixel2Result, memo5, performanceTracker, first1, sum1, memo6.length > 0 && !tmp24 && !first3];
+    closure_62 = tmp74;
+    const items20 = [tmp61, roundToNearestPixel2Result, memo5, performanceTracker, first1, sum1, memo6.length > 0 && !tmp24 && !first3];
     const effect3 = obj.useEffect(() => {
-      let tmp = closure_53 && c35 > 0;
+      let tmp = closure_54 && c36 > 0;
       if (tmp) {
-        let tmp4 = !closure_61;
-        if (closure_61) {
+        let tmp4 = !closure_62;
+        if (closure_62) {
           tmp4 = first1 > 0;
         }
         tmp = tmp4;
@@ -644,7 +656,7 @@ export default function InterestGamePicker(catalog) {
         const setGames = first.setGames;
         let num3 = 0;
         const mapped = memo5.map((arr) => arr.map((id) => id.id));
-        if (closure_61) {
+        if (closure_62) {
           num3 = sum1;
         }
         setGames(mapped, num3);
@@ -653,26 +665,26 @@ export default function InterestGamePicker(catalog) {
     if (!first3) {
       first3 = tmp24;
     }
-    let tmp73 = null;
+    let tmp76 = null;
     if (!first3) {
       let num6 = 0;
       if (memo6.length > 0 && !tmp24 && !first3) {
-        let tmp74 = null;
+        let tmp77 = null;
         if (first1 > 0) {
-          tmp74 = sum1;
+          tmp77 = sum1;
         }
-        num6 = tmp74;
+        num6 = tmp77;
       }
-      tmp73 = num6;
+      tmp76 = num6;
     }
     const tmp6Result = tmp6(tmp5[27]);
-    if (!tmp46) {
-      tmp57 = !tmp55;
+    if (!tmp49) {
+      tmp60 = !tmp58;
     }
-    const tmp6ResultResult = tmp6Result(onRowSeen, tmp57, tmp73);
-    closure_62 = tmp6ResultResult;
-    const tmp77 = tmp6(tmp5[28])((arg0, arg1, arg2) => {
-      let tmp = closure_42;
+    const tmp6ResultResult = tmp6Result(onRowSeen, tmp60, tmp76, bound);
+    closure_63 = tmp6ResultResult;
+    const tmp84 = tmp6(tmp5[28])((arg0, arg1, arg2) => {
+      let tmp = closure_43;
       if (!tmp) {
         const str = ref.current;
         tmp = str.trim().length > 0;
@@ -681,16 +693,16 @@ export default function InterestGamePicker(catalog) {
         tmp = arg2 !== ref4.current;
       }
       if (!tmp) {
-        closure_62.onScroll(arg0, arg1);
+        closure_63.onScroll(arg0, arg1);
       }
     });
     const tmp4Result12 = tmp4(tmp5[29]);
-    const interestScrollHeader = tmp4Result12.useInterestScrollHeader(tmp77, sharedValue);
+    const interestScrollHeader = tmp4Result12.useInterestScrollHeader(tmp84, sharedValue);
     scrollY = interestScrollHeader.scrollY;
     const onScroll = interestScrollHeader.onScroll;
     if (tmp24) {
       let num8 = 0;
-      if (!tmp108Result3) {
+      if (!tmp115Result3) {
         num8 = tmp6(tmp5[9]).space.PX_16;
       }
       sum2 = num8;
@@ -698,7 +710,7 @@ export default function InterestGamePicker(catalog) {
       sum2 = bottom;
       if (memo6.length > 0 && !tmp24 && !first3) {
         let num7 = 0;
-        if (!tmp108Result3) {
+        if (!tmp115Result3) {
           num7 = tmp6(tmp5[9]).space.PX_32;
         }
         sum2 = sum1 + num7;
@@ -706,7 +718,7 @@ export default function InterestGamePicker(catalog) {
     }
     const tmp4Result13 = tmp4(tmp5[15]);
     sharedValue1 = tmp4Result13.useSharedValue(0);
-    const items21 = [ref4, stateFromStores, flag, sharedValue1, first1, sum1, ];
+    const items21 = [sharedValue, stateFromStores, flag, sharedValue1, first1, sum1, ];
     const useAnimatedStyle = tmp4(tmp5[15]).useAnimatedStyle;
     tmp4(tmp5[15]);
     items21[6] = tmp6(tmp5[9]);
@@ -716,7 +728,7 @@ export default function InterestGamePicker(catalog) {
     let c3;
     let c4;
     let c5;
-    [tmp84, tmp85, tmp86, tmp87, tmp88, tmp89, tmp90] = items21;
+    [tmp91, tmp92, tmp93, tmp94, tmp95, tmp96, tmp97] = items21;
     class InterestGamePickerTsx2 {
       constructor() {
         let items;
@@ -745,14 +757,14 @@ export default function InterestGamePicker(catalog) {
         return obj;
       }
     }
-    const items22 = [tmp85, tmp86, tmp87, tmp88, tmp89, tmp90];
+    const items22 = [tmp92, tmp93, tmp94, tmp95, tmp96, tmp97];
     InterestGamePickerTsx2.__closure = items22;
     InterestGamePickerTsx2.__workletHash = 9249123634342;
-    InterestGamePickerTsx2.__initData = tmp84;
+    InterestGamePickerTsx2.__initData = tmp91;
     const animatedStyle = useAnimatedStyle(InterestGamePickerTsx2);
-    const items23 = [sharedValue, sharedValue1];
+    const items23 = [ref5, sharedValue1];
     c0 = undefined;
-    [tmp94, tmp95] = items23;
+    [tmp101, tmp102] = items23;
     const tmp4Result15 = tmp4(tmp5[15]);
     class InterestGamePickerTsx3 {
       constructor() {
@@ -760,10 +772,10 @@ export default function InterestGamePicker(catalog) {
         return obj;
       }
     }
-    const items24 = [tmp95];
+    const items24 = [tmp102];
     InterestGamePickerTsx3.__closure = items24;
     InterestGamePickerTsx3.__workletHash = 9597945551336;
-    InterestGamePickerTsx3.__initData = tmp94;
+    InterestGamePickerTsx3.__initData = tmp101;
     const items25 = [sharedValue1, memo6.length > 0 && !tmp24 && !first3, stateFromStores, flag];
     const animatedStyle1 = tmp4Result15.useAnimatedStyle(InterestGamePickerTsx3);
     const effect4 = obj.useEffect(() => {
@@ -775,14 +787,14 @@ export default function InterestGamePicker(catalog) {
         if (tmp2) {
           obj = { duration: 160 };
         } else {
-          obj = closure_61 ? authStore : unpackModuleId;
+          obj = closure_62 ? authStore : unpackModuleId;
         }
       }
       let num = 0;
       set = sharedValue1.set;
       const withTiming = timing_timing.withTiming;
       timing_timing;
-      if (closure_61) {
+      if (closure_62) {
         num = 1;
       }
       let str = "respect-motion-settings";
@@ -791,29 +803,29 @@ export default function InterestGamePicker(catalog) {
       }
       const result = set(withTiming(num, obj, str));
     }, items25);
-    ref9 = obj.useRef(tmp63);
-    const items26 = [tmp63];
+    ref9 = obj.useRef(tmp66);
+    const items26 = [tmp66];
     const effect5 = obj.useEffect(() => {
       if (ref9.current !== count) {
         ref9.current = count;
         const AccessibilityAnnouncer = AccessibilityAnnouncer2.AccessibilityAnnouncer;
         const announce = AccessibilityAnnouncer.announce;
         const intl = intl13.intl;
-        const obj = { count, max: first2 };
-        announce(intl.formatToPlainString(_modDef2689.v9v0uY, obj));
+        const obj = { count, max };
+        announce(intl.formatToPlainString(_modDef2773.v9v0uY, obj));
       }
     }, items26);
     const tmp4Result16 = tmp4(tmp5[23]);
-    result1 = tmp4Result16.normalizeGameAutocompleteQuery(arr3);
+    result2 = tmp4Result16.normalizeGameAutocompleteQuery(arr3);
     ref10 = obj.useRef(null);
-    const items27 = [result1, tmp46 && isLoading || stateFromStores1, error, results, memo4.length, onSearch];
+    const items27 = [result2, tmp49 && isLoading || stateFromStores1, error, results, memo4.length, onSearch];
     const effect6 = obj.useEffect(() => {
-      if (null != result1) {
-        const tmp3 = closure_52 || null != error || null == results || ref10.current === tmp;
+      if (null != result2) {
+        const tmp3 = closure_53 || null != error || null == results || ref10.current === tmp;
         if (!tmp3) {
-          ref10.current = result1;
+          ref10.current = result2;
           if (onSearch != null) {
-            const obj = { query: result1, resultCount: memo4.length };
+            const obj = { query: result2, resultCount: memo4.length };
             tmp8(obj);
           }
         }
@@ -821,18 +833,18 @@ export default function InterestGamePicker(catalog) {
         ref10.current = null;
       }
     }, items27);
-    closure_68 = obj.useRef(stateFromStoresArray);
+    closure_69 = obj.useRef(stateFromStoresArray);
     const items28 = [stateFromStoresArray];
     const layoutEffect = obj.useLayoutEffect(() => {
-      closure_68.current = stateFromStoresArray;
+      closure_69.current = stateFromStoresArray;
     }, items28);
     const items29 = [onGameToggle, memo3];
-    closure_69 = obj.useCallback((arg0) => {
+    closure_70 = obj.useCallback((arg0) => {
       let closure_0 = arg0;
-      if (!closure_37.current) {
-        const current = closure_68.current;
+      if (!closure_38.current) {
+        const current = closure_69.current;
         const hasItem = current.includes(arg0);
-        const tmp2 = closure_68;
+        const tmp2 = closure_69;
         if (hasItem) {
           let found;
           if (hasItem) {
@@ -854,19 +866,19 @@ export default function InterestGamePicker(catalog) {
         }
       }
     }, items29);
-    closure_70 = tmp6(tmp5[28])((arg0) => {
-      if (!closure_37.current) {
+    closure_71 = tmp6(tmp5[28])((arg0) => {
+      if (!closure_38.current) {
         callback();
         hasOwnProperty.dismiss();
-        const current = closure_68.current;
-        if (current.length >= first2) {
+        const current = closure_69.current;
+        if (current.length >= max) {
           if (!current.includes(arg0)) {
             const _Date = Date;
             const timestamp = Date.now();
             ref7.current = timestamp;
             const intl = intl13.intl;
-            const obj = { count: first2, max: first2 };
-            const formatToPlainStringResult = intl.formatToPlainString(_modDef2689.v9v0uY, obj);
+            const obj = { count: max, max };
+            const formatToPlainStringResult = intl.formatToPlainString(_modDef2773.v9v0uY, obj);
             const obj2 = HapticUtils;
             const result = obj2.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.NOTIFICATION_WARNING);
             const obj4 = { text: formatToPlainStringResult };
@@ -876,7 +888,7 @@ export default function InterestGamePicker(catalog) {
             AccessibilityAnnouncer.announce(formatToPlainStringResult);
           }
         }
-        const tmp19 = closure_44;
+        const tmp19 = closure_45;
         if (tmp19) {
           onSelect(arg0);
         }
@@ -884,17 +896,17 @@ export default function InterestGamePicker(catalog) {
         HapticUtils;
         const hasItem = current.includes(arg0);
         const HapticFeedbackTypes = HapticUtils.HapticFeedbackTypes;
-        result1 = triggerHapticFeedback(hasItem ? HapticFeedbackTypes.SELECTION : HapticFeedbackTypes.RIGID);
-        closure_69(arg0);
+        const result1 = triggerHapticFeedback(hasItem ? HapticFeedbackTypes.SELECTION : HapticFeedbackTypes.RIGID);
+        closure_70(arg0);
       }
     });
     const items30 = [flag, memo7.length >= minResult, onContinue, stateFromStoresArray, memo7];
     const callback3 = obj.useCallback(() => {
-      const current = closure_37.current;
+      const current = closure_38.current;
       let tmp2 = !current;
-      const tmp = closure_37;
+      const tmp = closure_38;
       if (!current) {
-        tmp2 = closure_57;
+        tmp2 = closure_58;
       }
       if (tmp2) {
         tmp.current = true;
@@ -902,12 +914,12 @@ export default function InterestGamePicker(catalog) {
       }
     }, items30);
     onRemove = tmp6(tmp5[28])((arg0) => {
-      const current = closure_68.current;
-      const tmp = closure_68;
+      const current = closure_69.current;
+      const tmp = closure_69;
       if (current.includes(arg0)) {
         let obj = HapticUtils;
         const result = obj.triggerHapticFeedback(HapticUtils.HapticFeedbackTypes.SELECTION);
-        closure_69(arg0);
+        closure_70(arg0);
         const current2 = tmp.current;
         let closure_0 = memo2;
         const current3 = 0 === current2.flatMap((item) => {
@@ -925,16 +937,16 @@ export default function InterestGamePicker(catalog) {
         if (current3) {
           ref2.current = false;
           const obj2 = ActionSheetActionCreatorsDefault;
-          obj2.hideActionSheet(c23);
+          obj2.hideActionSheet(c24);
         }
       }
     });
-    const tmp103 = tmp6(tmp5[28])(() => {
+    const tmp110 = tmp6(tmp5[28])(() => {
       let obj2;
-      const current = 0 === closure_68.current.length || closure_37.current || ref2.current;
+      const current = 0 === closure_69.current.length || closure_38.current || ref2.current;
       if (!current) {
         ref2.current = true;
-        const obj = { key, content: closure_21(InterestReviewGamesSheetDefault, obj2) };
+        const obj = { key, content: authStore5(InterestReviewGamesSheetDefault, obj2) };
         const showActionSheet = ActionSheetActionCreators.showActionSheet;
         obj2 = {
           initialGames: memo6,
@@ -950,12 +962,12 @@ export default function InterestGamePicker(catalog) {
     const effect7 = obj.useEffect(() => () => {
       if (ref.current) {
         const obj = require("ActionSheetActionCreators");
-        obj.hideActionSheet(c23);
+        obj.hideActionSheet(ref1);
       }
     }, []);
     const items31 = [onSkip, memo7];
     const callback4 = obj.useCallback(() => {
-      if (!closure_37.current) {
+      if (!closure_38.current) {
         tmp.current = true;
         onSkip(memo7);
       }
@@ -981,29 +993,29 @@ export default function InterestGamePicker(catalog) {
       onLayout(nativeEvent) {
           return closure_11(nativeEvent.nativeEvent.layout.width);
         },
-      children: tmp110Result
+      children: tmp117Result
     };
-    tmp110Result = flag;
+    tmp117Result = flag;
     const obj10 = { style: tmp11.header, children: items34 };
-    const obj8 = { style: tmp11.screen, children: items44 };
+    const obj8 = { style: tmp11.screen, children: items46 };
     const obj9 = { ref, onLayout, style: tmp11.body, children: items35 };
     const SafeAreaPaddingView = tmp4(tmp5[37]).SafeAreaPaddingView;
     if (flag) {
       const obj12 = { label: intl.string(tmp4(tmp5[32]).t["ETE/oC"]), labelStyle: tmp11.cancel, onPress: callback4 };
       const HeaderTextButton = tmp4(tmp5[38]).HeaderTextButton;
       intl = tmp4(tmp5[32]).intl;
-      tmp110Result = tmp110(HeaderTextButton, obj12);
+      tmp117Result = tmp117(HeaderTextButton, obj12);
     }
-    items34 = [closure_21(onSearch, obj11), , ];
-    const obj13 = { style: tmp11.navTitle, collapsable: false, children: closure_21(tmp4(tmp5[29]).InterestCompactTitle, obj14) };
+    items34 = [ref3(onSearch, obj11), , ];
+    const obj13 = { style: tmp11.navTitle, collapsable: false, children: ref3(tmp4(tmp5[29]).InterestCompactTitle, obj14) };
     obj14 = { title, scrollY, collapseOffset: tmp20 };
-    items34[1] = closure_21(onSearch, obj13);
+    items34[1] = ref3(onSearch, obj13);
     const obj15 = {
       style: tmp11.navActions,
       onLayout(nativeEvent) {
           return _undefined(nativeEvent.nativeEvent.layout.width);
         },
-      children: closure_21(HeaderTextButton2, obj17)
+      children: ref3(HeaderTextButton2, obj17)
     };
     HeaderTextButton2 = tmp4(tmp5[38]).HeaderTextButton;
     if (flag) {
@@ -1014,15 +1026,15 @@ export default function InterestGamePicker(catalog) {
       obj17 = { label: intl2.string(tmp4(tmp5[32]).t["5Wxrcd"]), labelStyle: tmp11.skip, onPress: callback4 };
       intl2 = tmp4(tmp5[32]).intl;
     }
-    const obj18 = { top: true, children: ref3(onSearch, obj10) };
-    items34[2] = closure_21(onSearch, obj15);
-    items35 = [closure_21(SafeAreaPaddingView, obj18), ];
+    const obj18 = { top: true, children: c23(onSearch, obj10) };
+    items34[2] = ref3(onSearch, obj15);
+    items35 = [ref3(SafeAreaPaddingView, obj18), ];
     const obj19 = {
       ref: animatedRef,
       stickyHeaderIndices: [1],
       onScroll,
       onLayout(nativeEvent) {
-          closure_62.onViewportLayout(nativeEvent);
+          closure_63.onViewportLayout(nativeEvent);
           first.setViewport(nativeEvent.nativeEvent.layout.height);
         },
       scrollEventThrottle: 16,
@@ -1046,21 +1058,21 @@ export default function InterestGamePicker(catalog) {
       style: tmp11.intro,
       collapsable: false,
       onLayout(nativeEvent) {
-          return key(nativeEvent.nativeEvent.layout.height);
+          return _undefined3(nativeEvent.nativeEvent.layout.height);
         },
       children: items37
     };
     const ScrollView = tmp6(tmp5[15]).ScrollView;
     const obj22 = { variant: "heading-xl/semibold", color: "text-strong", style: tmp11.subtitle, children: title };
-    items37 = [closure_21(tmp4(tmp5[39]).Heading, obj22), ];
+    items37 = [ref3(tmp4(tmp5[39]).Heading, obj22), ];
     const obj23 = { style: tmp11.subtitle, variant: "body-sm/normal", color: "text-default", lineBreakStrategyIOS: "push-out", textBreakStrategy: "balanced", children: subtitle };
-    items37[1] = closure_21(tmp4(tmp5[39]).Text, obj23);
-    items38 = [ref3(onSearch, obj21), , ];
-    const obj24 = { children: ref3(onSearch, obj25) };
+    items37[1] = ref3(tmp4(tmp5[39]).Text, obj23);
+    items38 = [c23(onSearch, obj21), , ];
+    const obj24 = { children: c23(onSearch, obj25) };
     obj25 = { style: tmp11.search, children: items39 };
     const obj26 = { scrollY, collapseOffset: tmp20 };
-    items39 = [closure_21(tmp6(tmp5[40]), obj26), ];
-    const obj27 = { style: tmp11.searchField, children: closure_21(SearchBar, obj28) };
+    items39 = [ref3(tmp6(tmp5[40]), obj26), ];
+    const obj27 = { style: tmp11.searchField, children: ref3(SearchBar, obj28) };
     obj28 = {
       ref: ref1,
       grow: false,
@@ -1082,12 +1094,12 @@ export default function InterestGamePicker(catalog) {
           if (trimmed !== trimmed1) {
             if (0 === trimmed1.length) {
               ref4.current = ref4.current + 1;
-              closure_62.resetScrollOffset();
+              closure_63.resetScrollOffset();
             }
-            const items = [closure_25, sharedValue, , , ];
-            const scheduleOnUI = _mod1712.scheduleOnUI;
-            _mod1712;
-            items[2] = _mod1659.scrollTo;
+            const items = [ref4, sharedValue, , , ];
+            const scheduleOnUI = _mod1715.scheduleOnUI;
+            _mod1715;
+            items[2] = _mod1662.scrollTo;
             items[3] = animatedRef;
             items[4] = scrollY;
             let c0;
@@ -1124,28 +1136,31 @@ export default function InterestGamePicker(catalog) {
     SearchBar = tmp4(tmp5[41]).SearchBar;
     intl4 = tmp4(tmp5[32]).intl;
     intl5 = tmp4(tmp5[32]).intl;
-    items39[1] = closure_21(onSearch, obj27);
-    items38[1] = closure_21(onSearch, obj24);
-    let tmp108Result = tmp55;
+    items39[1] = ref3(onSearch, obj27);
+    items38[1] = ref3(onSearch, obj24);
+    let tmp115Result = tmp58;
     const obj29 = {
       style: tmp11.content,
       onLayout(nativeEvent) {
-          const tmp = closure_42;
+          const tmp = closure_43;
           if (!tmp) {
-            closure_62.onContentLayout(nativeEvent);
+            closure_63.onContentLayout(nativeEvent);
           }
           first.setContentTop(nativeEvent.nativeEvent.layout.y);
         },
-      children: items41
+      children: items42
     };
-    if (tmp108Result) {
-      const obj30 = { style: tmp11.grid, accessible: true, accessibilityLabel: intl6.string(tmp4(tmp5[32]).t.ZTNur7), accessibilityState: { busy: true }, children: items40 };
+    if (tmp115Result) {
+      const obj30 = { style: items40, accessible: true, accessibilityLabel: intl6.string(tmp4(tmp5[32]).t.ZTNur7), accessibilityState: { busy: true }, children: items41 };
+      items40 = [tmp11.grid, ];
+      const obj31 = { paddingHorizontal: result1 };
+      items40[1] = obj31;
       intl6 = tmp4(tmp5[32]).intl;
       let arr = roundToNearestPixel2Result > 0;
       if (arr) {
         const _Array = Array;
-        const obj31 = { length: num3 };
-        arr = Array.from(obj31, (arg0, arg1) => {
+        const obj32 = { length: num3 };
+        arr = Array.from(obj32, (arg0, arg1) => {
           let items;
           let obj3;
           let radius;
@@ -1156,64 +1171,64 @@ export default function InterestGamePicker(catalog) {
               let items;
               let items1;
               const obj = { style: size, children: items1 };
-              size = { width, height: onGameToggle.roundToNearestPixel(width / ref2) };
+              size = { width, height: onGameToggle.roundToNearestPixel(width / first3) };
               const obj2 = { style: items };
               items = [, ];
               ({ screen: arr[0], tileWrapper: arr[1] } = closure_1_12);
-              items1 = [closure_21(require("InterestGhost"), obj2), ];
+              items1 = [ref3(require("InterestGhost"), obj2), ];
               const obj3 = { radius };
-              items1[1] = closure_21(require("InterestTileEdge"), obj3);
-              return ref3(onSearch, obj, arg1);
+              items1[1] = ref3(require("InterestTileEdge"), obj3);
+              return c23(onSearch, obj, arg1);
             })
           };
           items = [closure_12.gridRow, ];
           let obj2 = { columnGap };
           items[1] = obj2;
-          obj3 = { length: map1 };
-          return closure_21(metroImportDefault, obj, arg1);
+          obj3 = { length: bound };
+          return authStore5(metroImportDefault, obj, arg1);
         });
       }
-      items40 = [arr, ];
-      const obj32 = { count: num3 * tmp36, tileWidth: roundToNearestPixel2Result, columnGap: sum, radius: roundToNearestPixelResult };
-      items40[1] = closure_21(tmp6(tmp5[45]), obj32);
-      tmp108Result = tmp108(tmp109, obj30);
+      items41 = [arr, ];
+      const obj33 = { count: num3 * bound, columns: bound, sidePadding: result1, tileWidth: roundToNearestPixel2Result, columnGap: sum, radius: roundToNearestPixelResult };
+      items41[1] = ref3(tmp6(tmp5[45]), obj33);
+      tmp115Result = tmp115(tmp116, obj30);
     }
-    items41 = [tmp108Result, , , ];
-    if (tmp108Result3) {
-      const obj33 = { style: tmp11.empty, children: items42 };
-      const obj34 = { variant: "body-sm/semibold", color: "text-muted", style: tmp11.subtitle, children: intl7.string(tmp6(tmp5[26]).w5cRz0) };
+    items42 = [tmp115Result, , , ];
+    if (tmp115Result3) {
+      const obj34 = { style: tmp11.empty, children: items43 };
+      const obj35 = { variant: "body-sm/semibold", color: "text-muted", style: tmp11.subtitle, children: intl7.string(tmp6(tmp5[26]).w5cRz0) };
       const Heading = tmp4(tmp5[39]).Heading;
       intl7 = tmp4(tmp5[32]).intl;
-      items42 = [closure_21(Heading, obj34), ];
-      const obj35 = { variant: "body-sm/semibold", color: "text-muted", style: tmp11.subtitle, children: intl8.string(tmp6(tmp5[26]).Khsqzs) };
+      items43 = [ref3(Heading, obj35), ];
+      const obj36 = { variant: "body-sm/semibold", color: "text-muted", style: tmp11.subtitle, children: intl8.string(tmp6(tmp5[26]).Khsqzs) };
       const Text = tmp4(tmp5[39]).Text;
       intl8 = tmp4(tmp5[32]).intl;
-      items42[1] = closure_21(Text, obj35);
-      tmp108Result3 = tmp108(tmp109, obj33);
+      items43[1] = ref3(Text, obj36);
+      tmp115Result3 = tmp115(tmp116, obj34);
     }
-    items41[1] = tmp108Result3;
-    if (!tmp108Result4) {
-      tmp108Result4 = tmp60;
+    items42[1] = tmp115Result3;
+    if (!tmp115Result4) {
+      tmp115Result4 = tmp63;
     }
-    if (tmp108Result4) {
-      const obj36 = { style: tmp11.status, children: null };
-      const obj37 = { variant: "body-md/semibold", color: "text-strong", style: tmp11.subtitle, children: null };
+    if (tmp115Result4) {
+      const obj37 = { style: tmp11.status, children: null };
+      const obj38 = { variant: "body-md/semibold", color: "text-strong", style: tmp11.subtitle, children: null };
       const Heading2 = tmp4(tmp5[39]).Heading;
       const intl9 = tmp4(tmp5[32]).intl;
       if (!stateFromStores2) {
         let V7UsE0;
-        if (!tmp60) {
+        if (!tmp63) {
           V7UsE0 = tmp6(tmp5[26]).V7UsE0;
         }
-        obj37.children = tmp114(V7UsE0);
-        const items43 = [closure_21(Heading2, obj37), , ];
-        let tmp116 = flag;
-        if (tmp116) {
-          tmp116 = stateFromStores2 || tmp60;
+        obj38.children = tmp121(V7UsE0);
+        const items44 = [ref3(Heading2, obj38), , ];
+        let tmp123 = flag;
+        if (tmp123) {
+          tmp123 = stateFromStores2 || tmp63;
         }
-        let tmp110Result5 = !tmp116;
-        if (tmp110Result5) {
-          const obj38 = { variant: "body-sm/normal", color: "text-muted", style: tmp11.subtitle, children: stringResult };
+        let tmp117Result5 = !tmp123;
+        if (tmp117Result5) {
+          const obj39 = { variant: "body-sm/normal", color: "text-muted", style: tmp11.subtitle, children: stringResult };
           const Text2 = tmp4(tmp5[39]).Text;
           const intl10 = tmp4(tmp5[32]).intl;
           const string = intl10.string;
@@ -1222,64 +1237,67 @@ export default function InterestGamePicker(catalog) {
           } else {
             stringResult = string(OYUipC);
           }
-          tmp110Result5 = tmp110(Text2, obj38);
+          tmp117Result5 = tmp117(Text2, obj39);
         }
-        items43[1] = tmp110Result5;
+        items44[1] = tmp117Result5;
         if (!stateFromStores2) {
-          stateFromStores2 = tmp60;
+          stateFromStores2 = tmp63;
         }
         if (stateFromStores2) {
           const Button = tmp4(tmp5[46]).Button;
-          if (tmp60) {
+          if (tmp63) {
             callback6 = retry;
           }
-          const obj39 = { onPress: callback6, size: "sm", text: intl11.string(tmp4(tmp5[32]).t["5911Lb"]), variant: "primary" };
+          const obj40 = { onPress: callback6, size: "sm", text: intl11.string(tmp4(tmp5[32]).t["5911Lb"]), variant: "primary" };
           intl11 = tmp4(tmp5[32]).intl;
-          stateFromStores2 = tmp110(Button, obj39);
+          stateFromStores2 = tmp117(Button, obj40);
         }
-        items43[2] = stateFromStores2;
-        obj36.children = items43;
-        tmp108Result4 = tmp108(tmp109, obj36);
+        items44[2] = stateFromStores2;
+        obj37.children = items44;
+        tmp115Result4 = tmp115(tmp116, obj37);
       }
       V7UsE0 = tmp6(tmp5[26])["+np3yH"];
     }
-    items41[2] = tmp108Result4;
-    let tmp110Result6 = !tmp55 && !tmp60 && memo3.length > 0 && roundToNearestPixel2Result > 0;
-    if (tmp110Result6) {
-      const obj40 = { games: memo3, tileWidth: roundToNearestPixel2Result, columnGap: sum, radius: roundToNearestPixelResult, gridStyle: tmp11.grid, onRevealedChange: setGridRevealed, children: roundToNearestPixel2Result > 0 && memo5.map(f117112) };
+    items42[2] = tmp115Result4;
+    let tmp117Result6 = !tmp58 && !tmp63 && memo3.length > 0 && roundToNearestPixel2Result > 0;
+    if (tmp117Result6) {
+      const obj41 = { games: memo3, columns: bound, sidePadding: result1, tileWidth: roundToNearestPixel2Result, columnGap: sum, radius: roundToNearestPixelResult, gridStyle: items45, onRevealedChange: setGridRevealed, children: roundToNearestPixel2Result > 0 && memo5.map(f112208) };
+      items45 = [tmp11.grid, ];
+      const obj42 = { paddingHorizontal: result1 };
+      items45[1] = obj42;
       setGridRevealed = undefined;
       const tmp6Result2 = tmp6(tmp5[47]);
-      if (!tmp46) {
+      if (!tmp49) {
         setGridRevealed = tmp6ResultResult.setGridRevealed;
       }
       let str = "browse";
-      roundToNearestPixel2Result > 0 && memo5.map(f117112);
-      if (tmp46) {
+      roundToNearestPixel2Result > 0 && memo5.map(f112208);
+      if (tmp49) {
         str = "search";
       }
-      tmp110Result6 = tmp110(tmp6Result2, obj40, str);
+      tmp117Result6 = tmp117(tmp6Result2, obj41, str);
     }
-    items41[3] = tmp110Result6;
+    items42[3] = tmp117Result6;
     let str2 = "search";
-    if (!tmp46) {
+    if (!tmp49) {
       let str3 = "catalog";
-      if (tmp46 && isLoading || stateFromStores1) {
+      if (tmp49 && isLoading || stateFromStores1) {
         str3 = "loading";
       }
       str2 = str3;
     }
-    items38[2] = ref3(onSearch, obj29, str2);
-    items35[1] = ref3(ScrollView, obj19);
-    items44 = [ref3(onSearch, obj9), , ];
-    let tmp110Result7 = flag;
-    if (tmp110Result7) {
-      const obj41 = { pointerEvents: "none", style: items45, children: closure_21(tmp6(tmp5[49]), {}) };
-      items45 = [tmp11.fade, animatedStyle1];
+    items38[2] = c23(onSearch, obj29, str2);
+    items35[1] = c23(ScrollView, obj19);
+    items46 = [c23(onSearch, obj9), , ];
+    let tmp117Result7 = flag;
+    if (tmp117Result7) {
+      const obj43 = { pointerEvents: "none", style: items47, children: ref3(tmp6(tmp5[49]), {}) };
+      items47 = [tmp11.fade, animatedStyle1];
       const View = tmp6(tmp5[15]).View;
-      tmp110Result7 = tmp110(View, obj41);
+      tmp117Result7 = tmp117(View, obj43);
     }
-    items44[1] = tmp110Result7;
-    const obj42 = { accessibilityElementsHidden: !(memo6.length > 0 && !tmp24 && !first3), importantForAccessibility: str4, pointerEvents: str5, style: items46, children: ref3(onSearch, obj43) };
+    items46[1] = tmp117Result7;
+    const obj44 = { accessibilityElementsHidden: !(memo6.length > 0 && !tmp24 && !first3), importantForAccessibility: str4, pointerEvents: str5, style: items48, children: c23(onSearch, obj45) };
     str4 = "no-hide-descendants";
     const View2 = tmp6(tmp5[15]).View;
     if (memo6.length > 0 && !tmp24 && !first3) {
@@ -1289,46 +1307,46 @@ export default function InterestGamePicker(catalog) {
     if (memo6.length > 0 && !tmp24 && !first3) {
       str5 = "box-none";
     }
-    items46 = [tmp11.footerPosition, animatedStyle];
+    items48 = [tmp11.footerPosition, animatedStyle];
     let str6 = "auto";
-    obj43 = { pointerEvents: "box-none", style: tmp11.footer, children: items48 };
+    obj45 = { pointerEvents: "box-none", style: tmp11.footer, children: items50 };
     if (flag) {
       str6 = "box-none";
     }
-    const obj44 = {
+    const obj46 = {
       pointerEvents: str6,
       onLayout(nativeEvent) {
           return closure_14(nativeEvent.nativeEvent.layout.height);
         },
-      style: items47,
-      children: tmp110Result8
+      style: items49,
+      children: tmp117Result8
     };
     if (flag) {
-      items47 = { height: ref - 64 + bound };
-      const obj45 = { height: ref - 64 + bound };
+      items49 = { height: ref2 - 64 + bound2 };
+      const obj47 = { height: ref2 - 64 + bound2 };
     } else {
-      items47 = [tmp11.footerContent, ];
-      const obj46 = { paddingBottom: bound };
-      items47[1] = obj46;
+      items49 = [tmp11.footerContent, ];
+      const obj48 = { paddingBottom: bound2 };
+      items49[1] = obj48;
     }
-    tmp110Result8 = !flag;
-    if (tmp110Result8) {
-      const obj47 = { style: tmp11.footerActions, children: closure_21(onSearch, obj48) };
-      obj48 = { style: tmp11.nextButton, children: closure_21(Button2, obj49) };
-      obj49 = { text: intl12.string(tmp4(tmp5[32]).t.PDTjLN), disabled: memo7.length < minResult, onPress: callback3, size: "lg", variant: "primary" };
+    tmp117Result8 = !flag;
+    if (tmp117Result8) {
+      const obj49 = { style: tmp11.footerActions, children: ref3(onSearch, obj50) };
+      obj50 = { style: tmp11.nextButton, children: ref3(Button2, obj51) };
+      obj51 = { text: intl12.string(tmp4(tmp5[32]).t.PDTjLN), disabled: memo7.length < minResult, onPress: callback3, size: "lg", variant: "primary" };
       Button2 = tmp4(tmp5[46]).Button;
       intl12 = tmp4(tmp5[32]).intl;
-      tmp110Result8 = tmp110(tmp109, obj47);
+      tmp117Result8 = tmp117(tmp116, obj49);
     }
-    items48 = [closure_21(onSearch, obj44), ];
-    const obj50 = { pointerEvents: "box-none", style: items49, children: closure_21(tmp6(tmp5[50]), obj52) };
-    items49 = [flag ? tmp11.centeredFan : tmp11.fan, ];
-    const obj51 = { bottom: bound };
-    items49[1] = obj51;
-    obj52 = { games: first4, selectionEmpty: 0 === memo6.length, coverImageWidth: roundToNearestPixel2Result, selectionCount: tmp63, reduceMotion: stateFromStores, firstRun: !flag, centered: flag, onOpenSheet: tmp103 };
-    items48[1] = closure_21(onSearch, obj50);
-    items44[2] = closure_21(View2, obj42);
-    return ref3(onSearch, obj8);
+    items50 = [ref3(onSearch, obj46), ];
+    const obj52 = { pointerEvents: "box-none", style: items51, children: ref3(tmp6(tmp5[50]), obj54) };
+    items51 = [flag ? tmp11.centeredFan : tmp11.fan, ];
+    const obj53 = { bottom: bound2 };
+    items51[1] = obj53;
+    obj54 = { games: first4, selectionEmpty: 0 === memo6.length, coverImageWidth: roundToNearestPixel2Result, selectionCount: tmp66, reduceMotion: stateFromStores, firstRun: !flag, centered: flag, onOpenSheet: tmp110 };
+    items50[1] = ref3(onSearch, obj52);
+    items46[2] = ref3(View2, obj44);
+    return c23(onSearch, obj8);
   }
   OYUipC = tmp6(tmp5[26])["+z/i45"];
 };

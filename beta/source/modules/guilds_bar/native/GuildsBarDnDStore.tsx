@@ -1,15 +1,15 @@
-// Module ID: 18669
-// Function ID: 18670
+// Module ID: 19074
+// Function ID: 19075
 // Name: GuildsBarDnDStore
-// Dependencies: [6097, 1260, 1659, 1265, 1244, 5159, 2]
+// Dependencies: [6260, 1261, 1662, 1266, 1245, 5312, 2]
 // Exports: useFolderBGHeightOffset, useItemDragState
 
-// Module 18669 (GuildsBarDnDStore)
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import react_native from "react-native" /* 1265 */;
-import _slicedToArray from "_slicedToArray" /* 5159 */;
-import SortedGuildStore from "SortedGuildStore" /* 6097 */;
-import module_1260 from "module_1260" /* 1260 */;
+// Module 19074 (GuildsBarDnDStore)
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import react_native from "react-native" /* 1266 */;
+import _slicedToArray from "_slicedToArray" /* 5312 */;
+import SortedGuildStore from "SortedGuildStore" /* 6260 */;
+import module_1261 from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -18,7 +18,7 @@ let _require, set;
 const GuildsNodeType = SortedGuildStore.GuildsNodeType;
 const INITIAL_GESTURE_STATE = { mode: null, initialX: 0, initialY: 0, absoluteX: 0, absoluteY: 0 };
 let c5 = -1;
-const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
+const withEqualityFn = module_1261.createWithEqualityFn((arg0, arg1) => {
   let closure_5;
   let obj;
   let obj2;
@@ -37,7 +37,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
     dragDropInProgress: obj4.makeMutable(false),
     listInsets: obj5.makeMutable({ start: 0, end: 0 }),
     scrollPosition: obj6.makeMutable(0),
-    windowSize: null,
+    windowSize: "t",
     setStateShallow(obj) {
       closure_0 = obj;
       const tmp = closure_1();
@@ -77,7 +77,7 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
       } else {
         const obj4 = dropSpecs(tmp2[3]);
         obj4.batchUpdates(() => {
-          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "JSON" };
+          const obj = { dropSpecs, dragSpecs: "t", overSpecs: "defineProperty" };
           return dropSpecs(obj);
         });
         const _clearTimeout = clearTimeout;
@@ -124,11 +124,11 @@ const withEqualityFn = module_1260.createWithEqualityFn((arg0, arg1) => {
       }
     }
   };
-  obj2 = require("module_1659");
-  obj3 = require("module_1659");
-  obj4 = require("module_1659");
-  obj5 = require("module_1659");
-  obj6 = require("module_1659");
+  obj2 = require("module_1662");
+  obj3 = require("module_1662");
+  obj4 = require("module_1662");
+  obj5 = require("module_1662");
+  obj6 = require("module_1662");
   return obj;
 });
 let result = size.fileFinishedImporting("modules/guilds_bar/native/GuildsBarDnDStore.tsx");

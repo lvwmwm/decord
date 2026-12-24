@@ -1,13 +1,13 @@
-// Module ID: 5773
-// Function ID: 5774
+// Module ID: 5934
+// Function ID: 5935
 // Name: spring/spring
-// Dependencies: [5774, 5775, 1659, 2]
+// Dependencies: [5935, 1662, 5936, 2]
 // Exports: withSpring
 
-// Module 5773 (spring/spring)
-import _mod1659 from "module_1659" /* 1659 */;
-import ReanimatedConstants from "ReanimatedConstants" /* 5774 */;
-import reanimated_AccessibilityPreferencesSharedValue from "reanimated/AccessibilityPreferencesSharedValue" /* 5775 */;
+// Module 5934 (spring/spring)
+import _mod1662 from "module_1662" /* 1662 */;
+import ReanimatedConstants from "ReanimatedConstants" /* 5935 */;
+import reanimated_AccessibilityPreferencesSharedValue from "reanimated/AccessibilityPreferencesSharedValue" /* 5936 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
@@ -15,12 +15,13 @@ let tmp3;
 let tmp4;
 let tmp5;
 let tmp6;
-const items = [{ code: "(function withSpring_springTsx1(toValue,config,shouldAnimate='respect-motion-settings',callback){let[accessibilityPreferencesSharedValue,CONFIG_NEVER_ANIMATE,ReduceMotion,REAwithSpring]=this.__closure;const reducedMotionEnabled=accessibilityPreferencesSharedValue.get().reduceMotion;const animate=shouldAnimate==='animate-always'||shouldAnimate==='respect-motion-settings'&&!reducedMotionEnabled;const configForRea=!animate?CONFIG_NEVER_ANIMATE:shouldAnimate==='animate-always'?{...(config!==null&&config!==void 0?config:{}),reduceMotion:ReduceMotion.Never}:config;return REAwithSpring(toValue,configForRea,callback);})" }, , , , ];
 const CONFIG_NEVER_ANIMATE = ReanimatedConstants.CONFIG_NEVER_ANIMATE;
+const items = [{ code: "(function withSpring_springTsx1(toValue,config,shouldAnimate='respect-motion-settings',callback){let[accessibilityPreferencesSharedValue,CONFIG_NEVER_ANIMATE,REDUCE_MOTION_NEVER,REAwithSpring]=this.__closure;const reducedMotionEnabled=accessibilityPreferencesSharedValue.get().reduceMotion;const animate=shouldAnimate==='animate-always'||shouldAnimate==='respect-motion-settings'&&!reducedMotionEnabled;const configForRea=!animate?CONFIG_NEVER_ANIMATE:shouldAnimate==='animate-always'?{...(config!==null&&config!==void 0?config:{}),reduceMotion:REDUCE_MOTION_NEVER}:config;return REAwithSpring(toValue,configForRea,callback);})" }, , , , ];
+const Never = _mod1662.ReduceMotion.Never;
 items[1] = reanimated_AccessibilityPreferencesSharedValue.accessibilityPreferencesSharedValue;
 items[2] = CONFIG_NEVER_ANIMATE;
-items[3] = _mod1659.ReduceMotion;
-items[4] = _mod1659.withSpring;
+items[3] = Never;
+items[4] = _mod1662.withSpring;
 let c0;
 let c1;
 let c2;
@@ -39,7 +40,7 @@ function withSpring(channelDockHeight, Reanimated3DefaultSpringConfig, arg2, Bal
       if (Reanimated3DefaultSpringConfig == null) {
         obj = {};
       }
-      const obj2 = { reduceMotion: Never.Never };
+      const obj2 = { reduceMotion };
       const merged = Object.assign(obj);
       tmp5 = obj2;
     }
@@ -47,11 +48,11 @@ function withSpring(channelDockHeight, Reanimated3DefaultSpringConfig, arg2, Bal
   } else {
     tmp3 = c1;
   }
-  return _undefined2(channelDockHeight, tmp3, BalanceCounterTsx1);
+  return _undefined(channelDockHeight, tmp3, BalanceCounterTsx1);
 }
 const items1 = [tmp3, tmp4, tmp5, tmp6];
 withSpring.__closure = items1;
-withSpring.__workletHash = 7534957405213;
+withSpring.__workletHash = 16491982985593;
 withSpring.__initData = tmp2;
 const result = size.fileFinishedImporting("design/animation/reanimated/spring/spring.tsx");
 

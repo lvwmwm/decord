@@ -1,10 +1,10 @@
-// Module ID: 1256
-// Function ID: 1257
+// Module ID: 1257
+// Function ID: 1258
 // Name: FingerprintUtils
 // Dependencies: [2]
 // Exports: extractId, maybeExtractId
 
-// Module 1256 (FingerprintUtils)
+// Module 1257 (FingerprintUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/fingerprint-utils/FingerprintUtils.tsx");

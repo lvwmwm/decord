@@ -1,20 +1,20 @@
-// Module ID: 13847
-// Function ID: 13848
+// Module ID: 14247
+// Function ID: 14248
 // Name: TabsGradient
-// Dependencies: [19, 1071, 21, 1659, 5789, 5244, 5773, 2]
+// Dependencies: [19, 1071, 21, 1662, 5950, 5396, 5934, 2]
 // Exports: default
 
-// Module 13847 (TabsGradient)
+// Module 14247 (TabsGradient)
 import Constants from "Constants" /* 1071 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import LinearGradientDefault from "LinearGradient" /* 5950 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
-const module_1659 = _mod1659;
+const module_1662 = _mod1662;
 
 let closure_4;
 let hasOwnProperty;
@@ -24,7 +24,7 @@ function useGradientAnimatedStyle(tmpResult) {
   let tmp3;
   let tmp4;
   let tmp5;
-  let tmp = _mod1659;
+  let tmp = _mod1662;
   const items = [closure_10, , , ];
   const useAnimatedStyle = tmp.useAnimatedStyle;
   items[1] = spring_spring.withSpring;
@@ -53,17 +53,19 @@ function useGradientAnimatedStyle(tmpResult) {
 }
 const HorizontalGradient = Constants.HorizontalGradient;
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: metroRequire } = Fragment);
-const LinearGradient = module_1659.createAnimatedComponent(LinearGradientDefault);
+const LinearGradient = module_1662.createAnimatedComponent(LinearGradientDefault);
 let closure_8 = { mass: 1, damping: 30, stiffness: 250 };
 let closure_9 = createStyles.createStyles({ gradient: { width: 50, position: "absolute", top: 0, bottom: 0, zIndex: 100 }, left: { left: 0 }, right: { right: 0 } });
 let closure_10 = { code: "(function TabsGradientNativeTsx1(){let[withSpring,visible,SPRING_CONFIG]=this.__closure;return{opacity:withSpring(visible.get()?1:0,SPRING_CONFIG)};})" };
-let closure_12 = { code: "(function TabsGradientNativeTsx2(){let[itemDimensions,state]=this.__closure;const items=itemDimensions.get();const itemWidths=items.reduce(function(s,layout){var _layout$width;return s+((_layout$width=layout===null||layout===void 0?void 0:layout.width)!==null&&_layout$width!==void 0?_layout$width:0);},0);const itemsSpacing=items.length*state.itemSpacing;return itemWidths+itemsSpacing;})" };
+let closure_12 = { code: "(function TabsGradientNativeTsx2(){let[itemDimensions,workletStateItemSpacing]=this.__closure;const items=itemDimensions.get();const itemWidths=items.reduce(function(s,layout){var _layout$width;return s+((_layout$width=layout===null||layout===void 0?void 0:layout.width)!==null&&_layout$width!==void 0?_layout$width:0);},0);const itemsSpacing=items.length*workletStateItemSpacing;return itemWidths+itemsSpacing;})" };
 let closure_13 = { code: "(function TabsGradientNativeTsx3(){let[scrollOffset,totalItemWidth,pageWidth]=this.__closure;return scrollOffset.get()>0&&totalItemWidth.get()>pageWidth;})" };
 let closure_14 = { code: "(function TabsGradientNativeTsx4(){let[scrollOffset,totalItemWidth,pageWidth]=this.__closure;return scrollOffset.get()<totalItemWidth.get()-pageWidth&&totalItemWidth.get()>pageWidth;})" };
 const result = size.fileFinishedImporting("design/components/Tabs/native/TabsGradient.native.tsx");
 
 export default function TabsGradient(arg0) {
   let colors;
+  let itemDimensions;
+  let itemSpacing;
   let items7;
   let items8;
   let items9;
@@ -85,12 +87,12 @@ export default function TabsGradient(arg0) {
   ({ scrollOffset, pageWidth } = state);
   let tmp = require;
   const tmp2 = dependencyMap;
-  const itemDimensions = state.itemDimensions;
-  let items = [closure_12, itemDimensions, state];
+  ({ itemDimensions, itemSpacing } = state);
+  let items = [closure_12, itemDimensions, itemSpacing];
   let c0;
   let c1;
   [tmp3, tmp4, tmp5] = items;
-  const obj = _mod1659;
+  const obj = _mod1662;
   class TabsGradientNativeTsx2 {
     constructor() {
       value = closure_0.get();
@@ -103,12 +105,12 @@ export default function TabsGradient(arg0) {
           num = 0;
         }
         return acc + num;
-      }, 0) + value.length * closure_1.itemSpacing;
+      }, 0) + value.length * closure_1;
     }
   }
   const items1 = [tmp4, tmp5];
   TabsGradientNativeTsx2.__closure = items1;
-  TabsGradientNativeTsx2.__workletHash = 829705063742;
+  TabsGradientNativeTsx2.__workletHash = 12492797939716;
   TabsGradientNativeTsx2.__initData = tmp3;
   const derivedValue = obj.useDerivedValue(TabsGradientNativeTsx2);
   const items2 = [closure_13, scrollOffset, derivedValue, pageWidth];
@@ -116,7 +118,7 @@ export default function TabsGradient(arg0) {
   c1 = undefined;
   let c2;
   [tmp7, tmp8, tmp9, tmp10] = items2;
-  const tmpResult = _mod1659;
+  const tmpResult = _mod1662;
   class TabsGradientNativeTsx3 {
     constructor() {
       const tmp = _undefined.get() > 0 && _undefined2.get() > c2;
@@ -134,7 +136,7 @@ export default function TabsGradient(arg0) {
   [tmp13, tmp14, tmp15, tmp16] = items4;
   const tmp12 = useGradientAnimatedStyle(tmpResult.useDerivedValue(TabsGradientNativeTsx3));
   const tmp11 = useGradientAnimatedStyle;
-  const tmpResult2 = _mod1659;
+  const tmpResult2 = _mod1662;
   class TabsGradientNativeTsx4 {
     constructor() {
       const value = _undefined.get();

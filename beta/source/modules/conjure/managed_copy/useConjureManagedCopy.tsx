@@ -1,17 +1,17 @@
-// Module ID: 19115
-// Function ID: 19116
+// Module ID: 11132
+// Function ID: 11133
 // Name: useConjureManagedCopy
-// Dependencies: [7872, 504, 2]
+// Dependencies: [8043, 504, 2]
 // Exports: default, useConjureCopyLastSync, useConjureDownstreamUpdates, useIsConjureManagedCopy
 
-// Module 19115 (useConjureManagedCopy)
-import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 7872 */;
+// Module 11132 (useConjureManagedCopy)
+import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8043 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f118623 = () => {
+const f102408 = () => {
   let copy = null;
   if (null != id) {
     copy = ConjureManagedCopyStore.getCopy(tmp);
@@ -26,21 +26,27 @@ export default function useConjureManagedCopy(arg0) {
   const items = [ConjureManagedCopyStore];
   const items1 = [arg0];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f118623, items1);
+  return obj.useStateFromStores(items, f102408, items1);
 };
 export function useIsConjureManagedCopy(id) {
   _require = id;
   const items = [ConjureManagedCopyStore];
   const items1 = [id];
   const obj = require("get initialized");
-  return null != obj.useStateFromStores(items, f118623, items1);
+  return null != obj.useStateFromStores(items, f102408, items1);
 }
 export function useConjureCopyLastSync(projectId) {
   _require = projectId;
   const items = [ConjureManagedCopyStore];
   const items1 = [projectId];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, () => ConjureManagedCopyStore.getLastSync(projectId), items1);
+  const stateFromStores = obj.useStateFromStores(items, () => ConjureManagedCopyStore.getLastSync(projectId), items1);
+  let status;
+  const obj2 = { lastSync: stateFromStores, manualPublish: tmp3 };
+  if (stateFromStores != null) {
+    status = stateFromStores.status;
+  }
+  return obj2;
 }
 export function useConjureDownstreamUpdates(projectId) {
   _require = projectId;

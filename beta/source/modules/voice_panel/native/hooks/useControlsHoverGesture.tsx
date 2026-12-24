@@ -1,20 +1,20 @@
-// Module ID: 20144
-// Function ID: 20145
+// Module ID: 20471
+// Function ID: 20472
 // Name: useControlsHoverGesture
-// Dependencies: [19, 11691, 11689, 11690, 1659, 7024, 1712, 2]
+// Dependencies: [19, 12111, 12109, 12110, 1662, 7187, 1715, 2]
 // Exports: default
 
-// Module 20144 (useControlsHoverGesture)
-import _mod1712 from "module_1712" /* 1712 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11689 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
+// Module 20471 (useControlsHoverGesture)
+import _mod1715 from "module_1715" /* 1715 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12109 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12111 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 const VoicePanelControlsModes = VoicePanelControlsConstants.VoicePanelControlsModes;
-let closure_6 = { code: "(function useControlsHoverGestureTsx1(){let[connected,mode,VoicePanelModes,controlsSpecs,VoicePanelControlsModes,scheduleOnRN,showControls,lastIdleRefreshMillis,IDLE_REFRESH_DEBOUNCE_MILLIS,refreshIdleTimeout]=this.__closure;if(!connected.get())return;if(mode.get()!==VoicePanelModes.PANEL)return;const controlsHidden=controlsSpecs.get().mode===VoicePanelControlsModes.HIDDEN;if(controlsHidden){scheduleOnRN(showControls);return;}const currentTimeMillis=Date.now();if(currentTimeMillis-lastIdleRefreshMillis.get()<IDLE_REFRESH_DEBOUNCE_MILLIS)return;lastIdleRefreshMillis.set(currentTimeMillis);refreshIdleTimeout();})" };
+let closure_6 = { code: "(function useControlsHoverGestureTsx1(){let[connected,mode,workletVoicePanelModesPanel,controlsSpecs,workletVoicePanelControlsModesHidden,scheduleOnRN,showControls,lastIdleRefreshMillis,IDLE_REFRESH_DEBOUNCE_MILLIS,refreshIdleTimeout]=this.__closure;if(!connected.get())return;if(mode.get()!==workletVoicePanelModesPanel)return;const controlsHidden=controlsSpecs.get().mode===workletVoicePanelControlsModesHidden;if(controlsHidden){scheduleOnRN(showControls);return;}const currentTimeMillis=Date.now();if(currentTimeMillis-lastIdleRefreshMillis.get()<IDLE_REFRESH_DEBOUNCE_MILLIS)return;lastIdleRefreshMillis.set(currentTimeMillis);refreshIdleTimeout();})" };
 let result = size.fileFinishedImporting("modules/voice_panel/native/hooks/useControlsHoverGesture.tsx");
 
 export default function useControlsHoverGesture() {
@@ -42,11 +42,13 @@ export default function useControlsHoverGesture() {
     let tmp7;
     let tmp8;
     let tmp9;
+    const PANEL = VoicePanelModes.PANEL;
+    const HIDDEN = VoicePanelControlsModes.HIDDEN;
     const Gesture = LegacyBaseButton.Gesture;
-    const items = [closure_6, connected, mode, VoicePanelModes, controlsSpecs, VoicePanelControlsModes, , , , , ];
+    const items = [closure_6, connected, mode, PANEL, controlsSpecs, HIDDEN, , , , , ];
     const onUpdate = Gesture.Hover().onUpdate;
     Gesture.Hover();
-    items[6] = _mod1712.scheduleOnRN;
+    items[6] = _mod1715.scheduleOnRN;
     items[7] = showControls;
     items[8] = sharedValue;
     items[9] = 500;
@@ -64,16 +66,16 @@ export default function useControlsHoverGesture() {
     [tmp2, tmp3, tmp4, tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12] = items;
     function useControlsHoverGestureTsx1() {
       if (_undefined.get()) {
-        if (_undefined2.get() === _undefined3.PANEL) {
-          if (_undefined4.get().mode === _undefined5.HIDDEN) {
-            _undefined6(c6);
+        if (_undefined2.get() === c2) {
+          if (_undefined3.get().mode === c4) {
+            _undefined4(c6);
           } else {
             const _Date = Date;
             const timestamp = Date.now();
-            const obj = _undefined7;
-            if (timestamp - _undefined7.get() >= c8) {
+            const obj = _undefined5;
+            if (timestamp - _undefined5.get() >= c8) {
               const result = obj.set(timestamp);
-              _undefined8();
+              _undefined6();
             }
           }
         }
@@ -81,7 +83,7 @@ export default function useControlsHoverGesture() {
     }
     const items1 = [tmp3, tmp4, tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12];
     useControlsHoverGestureTsx1.__closure = items1;
-    useControlsHoverGestureTsx1.__workletHash = 12491338829340;
+    useControlsHoverGestureTsx1.__workletHash = 4773795692256;
     useControlsHoverGestureTsx1.__initData = tmp2;
     return onUpdate(useControlsHoverGestureTsx1);
   }, items);

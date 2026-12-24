@@ -1,8 +1,8 @@
-// Module ID: 12782
-// Function ID: 12783
+// Module ID: 13245
+// Function ID: 13246
 // Dependencies: [2]
 
-// Module 12782
+// Module 13245
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_05_athlete_checkered.webp.js");

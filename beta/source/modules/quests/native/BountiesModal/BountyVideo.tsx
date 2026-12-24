@@ -1,26 +1,26 @@
-// Module ID: 17130
-// Function ID: 17131
+// Module ID: 17554
+// Function ID: 17555
 // Name: BountyVideo
-// Dependencies: [32, 19, 17, 17109, 21, 1361, 9851, 575, 1659, 5789, 671, 5244, 17131, 17132, 5753, 5788, 6696, 17119, 17133, 17145, 5958, 1113, 17146, 17148, 17151, 10450, 2]
+// Dependencies: [32, 19, 17, 17533, 21, 1363, 10042, 575, 1662, 5950, 671, 5396, 17555, 17556, 5914, 5949, 6859, 17543, 17557, 17569, 6119, 1114, 17570, 17572, 17575, 10643, 2]
 // Exports: BountyVideo
 
-// Module 17130 (BountyVideo)
+// Module 17554 (BountyVideo)
 import nativeDefault from "native" /* 575 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import timingPresets from "timingPresets" /* 6696 */;
-import AssetUtils from "AssetUtils" /* 9851 */;
-import BountiesModalProgress from "BountiesModalProgress" /* 17131 */;
-import pickBountyVideoRendition from "pickBountyVideoRendition" /* 17132 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import LinearGradientDefault from "LinearGradient" /* 5950 */;
+import timingPresets from "timingPresets" /* 6859 */;
+import AssetUtils from "AssetUtils" /* 10042 */;
+import BountiesModalProgress from "BountiesModalProgress" /* 17555 */;
+import pickBountyVideoRendition from "pickBountyVideoRendition" /* 17556 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BountiesModalConstants from "BountiesModalConstants" /* 17109 */;
+import BountiesModalConstants from "BountiesModalConstants" /* 17533 */;
 import Fragment from "Fragment" /* 21 */;
-import PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import module_1659 from "module_1659" /* 1659 */;
+import PlatformUtils from "utils/PlatformUtils" /* 1363 */;
+import module_1662 from "module_1662" /* 1662 */;
 import module_671_mod from "module_671" /* 671 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let borderRadius, set;
@@ -43,7 +43,7 @@ if (PlatformUtils.isAndroid()) {
 }
 const contentInsets = { top: 48, bottom: 16, left: 16, right: 16 };
 const lg = nativeDefault.radii.lg;
-const LinearGradient = module_1659.createAnimatedComponent(LinearGradientDefault);
+const LinearGradient = module_1662.createAnimatedComponent(LinearGradientDefault);
 const start = { x: 0, y: 0 };
 const end = { x: 0, y: 1 };
 let module_671 = module_671_mod;
@@ -74,8 +74,8 @@ let closure_21 = createStyles.createStyles(() => {
 });
 let closure_22 = { code: "(function BountyVideoTsx1(){let[posterOpacity]=this.__closure;return{opacity:posterOpacity.get()};})" };
 let closure_23 = { code: "(function BountyVideoTsx2(){let[isScrollingInBoundsSharedValue,withTiming,isActive,timingStandard]=this.__closure;var _isScrollingInBoundsS;const isScrollingInBounds=((_isScrollingInBoundsS=isScrollingInBoundsSharedValue)===null||_isScrollingInBoundsS===void 0?void 0:_isScrollingInBoundsS.get())===true;return{opacity:withTiming(isActive&&!isScrollingInBounds?1:0,timingStandard)};})" };
-let closure_24 = { code: "(function BountyVideoTsx3(){let[videoEndPeekProgress,StyleSheet,getBountyVideoEndPeekScale,videoEndPeekTargetScale,getBountyVideoEndPeekClipHeight,width,height,VIDEO_CONTAINER_BORDER_RADIUS]=this.__closure;if(videoEndPeekProgress==null){return StyleSheet.absoluteFillObject;}const progress=videoEndPeekProgress.get();const scale=getBountyVideoEndPeekScale(progress,videoEndPeekTargetScale);const clipHeight=getBountyVideoEndPeekClipHeight(progress,width,height);const centerPivotCompensation=clipHeight*(1-scale)/2;return{position:'absolute',top:0,left:0,width:width,height:clipHeight,overflow:'hidden',borderRadius:VIDEO_CONTAINER_BORDER_RADIUS,transform:[{translateY:-centerPivotCompensation},{scale:scale}]};})" };
-let closure_25 = { code: "(function BountyVideoTsx4(){let[videoEndPeekProgress,StyleSheet,getBountyVideoEndPeekClipHeight,width,height]=this.__closure;if(videoEndPeekProgress==null){return StyleSheet.absoluteFillObject;}const progress=videoEndPeekProgress.get();const clipHeight=getBountyVideoEndPeekClipHeight(progress,width,height);return{width:width,height:height,transform:[{translateY:(clipHeight-height)/2}]};})" };
+let closure_24 = { code: "(function BountyVideoTsx3(){let[videoEndPeekProgress,workletStyleSheetAbsoluteFillObject,getBountyVideoEndPeekScale,videoEndPeekTargetScale,getBountyVideoEndPeekClipHeight,width,height,VIDEO_CONTAINER_BORDER_RADIUS]=this.__closure;if(videoEndPeekProgress==null){return workletStyleSheetAbsoluteFillObject;}const progress=videoEndPeekProgress.get();const scale=getBountyVideoEndPeekScale(progress,videoEndPeekTargetScale);const clipHeight=getBountyVideoEndPeekClipHeight(progress,width,height);const centerPivotCompensation=clipHeight*(1-scale)/2;return{position:'absolute',top:0,left:0,width:width,height:clipHeight,overflow:'hidden',borderRadius:VIDEO_CONTAINER_BORDER_RADIUS,transform:[{translateY:-centerPivotCompensation},{scale:scale}]};})" };
+let closure_25 = { code: "(function BountyVideoTsx4(){let[videoEndPeekProgress,workletStyleSheetAbsoluteFillObject,getBountyVideoEndPeekClipHeight,width,height]=this.__closure;if(videoEndPeekProgress==null){return workletStyleSheetAbsoluteFillObject;}const progress=videoEndPeekProgress.get();const clipHeight=getBountyVideoEndPeekClipHeight(progress,width,height);return{width:width,height:height,transform:[{translateY:(clipHeight-height)/2}]};})" };
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/quests/native/BountiesModal/BountyVideo.tsx");
 
@@ -351,7 +351,8 @@ export function BountyVideo(handleVideoProgress) {
   if (num == null) {
     num = 1;
   }
-  const items11 = [closure_24, tmp35, first, videoHls, num, sharedValue, width, height, lg];
+  const absoluteFillObject = first.absoluteFillObject;
+  const items11 = [closure_24, tmp35, absoluteFillObject, videoHls, num, sharedValue, width, height, lg];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -366,11 +367,11 @@ export function BountyVideo(handleVideoProgress) {
     constructor() {
       const obj = c0;
       if (null == c0) {
-        return _undefined.absoluteFillObject;
+        return c1;
       } else {
         const value = obj.get();
-        const tmp5 = _undefined2(value, c3);
-        const tmp9 = _undefined3(value, width, c6);
+        const tmp5 = _undefined(value, c3);
+        const tmp9 = _undefined2(value, width, c6);
         size = { position: "absolute", top: 0, left: 0, width, height: tmp9, overflow: "hidden", borderRadius, transform: items };
         items = [{ translateY: -tmp9 * (1 - tmp5) / 2 }, ];
         const obj2 = { translateY: -tmp9 * (1 - tmp5) / 2 };
@@ -382,10 +383,10 @@ export function BountyVideo(handleVideoProgress) {
   }
   const items12 = [tmp40, tmp41, tmp42, tmp43, tmp44, tmp45, tmp46, tmp47];
   BountyVideoTsx3.__closure = items12;
-  BountyVideoTsx3.__workletHash = 9514254449235;
+  BountyVideoTsx3.__workletHash = 14544222012016;
   BountyVideoTsx3.__initData = tmp39;
   const animatedStyle2 = tmp7Result7.useAnimatedStyle(BountyVideoTsx3);
-  const items13 = [closure_25, tmp35, first, sharedValue, width, height];
+  const items13 = [closure_25, tmp35, absoluteFillObject, sharedValue, width, height];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -397,18 +398,18 @@ export function BountyVideo(handleVideoProgress) {
     constructor() {
       const obj = c0;
       if (null == c0) {
-        return _undefined.absoluteFillObject;
+        return c1;
       } else {
         size = { width, height, transform: items };
-        items = [{ translateY: (_undefined2(obj.get(), width, height) - height) / 2 }];
-        const obj2 = { translateY: (_undefined2(obj.get(), width, height) - height) / 2 };
+        items = [{ translateY: (_undefined(obj.get(), width, height) - height) / 2 }];
+        const obj2 = { translateY: (_undefined(obj.get(), width, height) - height) / 2 };
         return size;
       }
     }
   }
   const items14 = [tmp50, tmp51, tmp52, tmp53, tmp54];
   BountyVideoTsx4.__closure = items14;
-  BountyVideoTsx4.__workletHash = 10206614241485;
+  BountyVideoTsx4.__workletHash = 2885219610510;
   BountyVideoTsx4.__initData = tmp49;
   let prop1 = null;
   const animatedStyle3 = tmp7Result8.useAnimatedStyle(BountyVideoTsx4);

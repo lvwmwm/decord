@@ -1,35 +1,38 @@
-// Module ID: 19549
-// Function ID: 19550
+// Module ID: 19873
+// Function ID: 19874
 // Name: ConjureDebugLabels
-// Dependencies: [1113, 4381, 19550, 2]
+// Dependencies: [1114, 4497, 19874, 2]
 // Exports: analyticsMemoryValue, analyticsRoleLabel, analyticsUnavailableReason, debugEnvLabel, debugLogFilterLabel, debugYesNo, filterDebugLogs, forceCompactionStatus, isRenderableLog, sandboxRestartStatus
 
-// Module 19549 (ConjureDebugLabels)
-import intl6 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import ConjureDebugFormat from "ConjureDebugFormat" /* 19550 */;
+// Module 19873 (ConjureDebugLabels)
+import intl6 from "intl" /* 1114 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import ConjureDebugFormat from "ConjureDebugFormat" /* 19874 */;
 import size from "module_2" /* 2 */;
 
 let log;
 
 let closure_3 = {
+  logs() {
+    return _modDef4497.KtPwZU;
+  },
   db() {
-    return _modDef4381["7l+DFG"];
+    return _modDef4497["7l+DFG"];
   },
   db_preview() {
-    return _modDef4381.FAuffi;
+    return _modDef4497.FAuffi;
   },
   runtime() {
-    return _modDef4381["Gkl+ab"];
+    return _modDef4497["Gkl+ab"];
   },
   runtime_preview() {
-    return _modDef4381.ynpJzv;
+    return _modDef4497.ynpJzv;
   },
   bot() {
-    return _modDef4381["5/i0cj"];
+    return _modDef4497["5/i0cj"];
   },
   bot_preview() {
-    return _modDef4381.m2jsnw;
+    return _modDef4497.m2jsnw;
   }
 };
 const result = size.fileFinishedImporting("modules/conjure/debug/ConjureDebugLabels.tsx");
@@ -39,16 +42,16 @@ export function debugEnvLabel(env) {
   const intl = intl6.intl;
   const string = intl.string;
   if ("preview" === env) {
-    eiAi57 = _modDef4381["2yLYlG"];
+    eiAi57 = _modDef4497["2yLYlG"];
   } else {
-    eiAi57 = _modDef4381.eiAi57;
+    eiAi57 = _modDef4497.eiAi57;
   }
   return string(eiAi57);
 }
 export function debugYesNo(connected) {
   const intl = intl6.intl;
   const string = intl.string;
-  const tmp = _modDef4381;
+  const tmp = _modDef4497;
   return string(connected ? tmp.Wv025I : tmp["7/lsFY"]);
 }
 export const DEBUG_LOG_FILTERS = ["all", "preview", "stable", "web"];
@@ -58,19 +61,19 @@ export function debugLogFilterLabel(id) {
     if ("stable" !== id) {
       if ("web" === id) {
         const intl2 = intl6.intl;
-        return intl2.string(_modDef4381.IVzfVV);
+        return intl2.string(_modDef4497.IVzfVV);
       } else {
         const intl = intl6.intl;
-        return intl.string(_modDef4381["Um1/8L"]);
+        return intl.string(_modDef4497["Um1/8L"]);
       }
     }
   }
   const intl3 = intl6.intl;
   const string = intl3.string;
   if ("preview" === id) {
-    eiAi57 = _modDef4381["2yLYlG"];
+    eiAi57 = _modDef4497["2yLYlG"];
   } else {
-    eiAi57 = _modDef4381.eiAi57;
+    eiAi57 = _modDef4497.eiAi57;
   }
   return string(eiAi57);
 }
@@ -139,36 +142,36 @@ export function filterDebugLogs(stateFromStores, arg1, first1) {
 export function forceCompactionStatus(forceState) {
   if ("idle" === forceState) {
     const intl5 = intl6.intl;
-    return intl5.string(_modDef4381.wox6Ev);
+    return intl5.string(_modDef4497.wox6Ev);
   } else if ("pending" === forceState) {
     const intl4 = intl6.intl;
-    return intl4.string(_modDef4381.OcPHQ1);
+    return intl4.string(_modDef4497.OcPHQ1);
   } else {
     const obj3 = ConjureDebugFormat;
     const formatObservedAtResult = obj3.formatObservedAt(forceState.observedAt);
     if ("compacted" === forceState.outcome) {
-      const intl3 = tmp13(1113).intl;
+      const intl3 = tmp13(1114).intl;
       const obj2 = { time: formatObservedAtResult };
-      return intl3.formatToPlainString(_modDef4381.BhRjZZ, obj2);
+      return intl3.formatToPlainString(_modDef4497.BhRjZZ, obj2);
     } else {
       let ZoUSVK;
       let tmp2;
       if ("declined" === forceState.outcome) {
-        ZoUSVK = _modDef4381["o/FKzF"];
+        ZoUSVK = _modDef4497["o/FKzF"];
         tmp2 = importDefault;
       } else if ("busy" === forceState.outcome) {
-        ZoUSVK = _modDef4381.YZb4hK;
+        ZoUSVK = _modDef4497.YZb4hK;
         tmp2 = importDefault;
       } else {
-        ZoUSVK = _modDef4381.ZoUSVK;
+        ZoUSVK = _modDef4497.ZoUSVK;
         tmp2 = importDefault;
       }
-      const intl = tmp13(1113).intl;
+      const intl = tmp13(1114).intl;
       let reason = forceState.reason;
       const formatToPlainString = intl.formatToPlainString;
       if (reason == null) {
-        const intl2 = tmp13(1113).intl;
-        reason = intl2.string(tmp2(4381)["8bqZ/R"]);
+        const intl2 = tmp13(1114).intl;
+        reason = intl2.string(tmp2(4497)["8bqZ/R"]);
       }
       const obj = { reason, time: formatObservedAtResult };
       return formatToPlainString(ZoUSVK, obj);
@@ -179,22 +182,22 @@ export function analyticsUnavailableReason(analytics) {
   const reason = analytics.reason;
   if ("local" === reason) {
     const intl5 = intl6.intl;
-    return intl5.string(_modDef4381.mUeKML);
+    return intl5.string(_modDef4497.mUeKML);
   } else if ("unconfigured" === reason) {
     const intl4 = intl6.intl;
-    return intl4.string(_modDef4381.bGefb5);
+    return intl4.string(_modDef4497.bGefb5);
   } else if ("unauthorized" === reason) {
     const intl3 = intl6.intl;
-    return intl3.string(_modDef4381.KLx6Bb);
+    return intl3.string(_modDef4497.KLx6Bb);
   } else {
     let formatToPlainStringResult;
     if (null != analytics.detail) {
       const intl2 = intl6.intl;
       const obj = { detail: analytics.detail };
-      formatToPlainStringResult = intl2.formatToPlainString(_modDef4381.t09Q6q, obj);
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef4497.t09Q6q, obj);
     } else {
       const intl = intl6.intl;
-      formatToPlainStringResult = intl.string(_modDef4381["t+tG59"]);
+      formatToPlainStringResult = intl.string(_modDef4497["t+tG59"]);
     }
     return formatToPlainStringResult;
   }
@@ -206,7 +209,7 @@ export function analyticsMemoryValue(found) {
   if (null != found.memory_p50_bytes) {
     const intl = intl6.intl;
     const formatToPlainString = intl.formatToPlainString;
-    const prop = _modDef4381["XO/bN4"];
+    const prop = _modDef4497["XO/bN4"];
     let num = found.memory_p50_bytes;
     const formatBytes = ConjureDebugFormat.formatBytes;
     ConjureDebugFormat;
@@ -215,7 +218,7 @@ export function analyticsMemoryValue(found) {
     }
     const obj = { p50: formatBytes(num), p999: formatBytes2(num2) };
     num2 = found.memory_p999_bytes;
-    formatBytes2 = tmp2(19550).formatBytes;
+    formatBytes2 = tmp2(19874).formatBytes;
     ConjureDebugFormat;
     if (num2 == null) {
       num2 = found.memory_p50_bytes;
@@ -244,10 +247,10 @@ export function analyticsRoleLabel(role) {
 export function sandboxRestartStatus(restartState) {
   if ("idle" === restartState) {
     const intl2 = intl6.intl;
-    return intl2.string(_modDef4381.mlok8D);
+    return intl2.string(_modDef4497.mlok8D);
   } else if ("pending" === restartState) {
     const intl = intl6.intl;
-    return intl.string(_modDef4381["1ugSyK"]);
+    return intl.string(_modDef4497["1ugSyK"]);
   } else {
     let FiVRoT;
     const obj2 = ConjureDebugFormat;
@@ -255,9 +258,9 @@ export function sandboxRestartStatus(restartState) {
     const intl3 = intl6.intl;
     const formatToPlainString = intl3.formatToPlainString;
     if ("restarted" === restartState.outcome) {
-      FiVRoT = _modDef4381["76mfqO"];
+      FiVRoT = _modDef4497["76mfqO"];
     } else {
-      FiVRoT = _modDef4381.FiVRoT;
+      FiVRoT = _modDef4497.FiVRoT;
     }
     let str = restartState.reason;
     if (str == null) {

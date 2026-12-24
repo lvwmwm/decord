@@ -1,15 +1,15 @@
-// Module ID: 15973
-// Function ID: 15974
+// Module ID: 16414
+// Function ID: 16415
 // Name: useWishlistSuggestionsDismissibleContent
-// Dependencies: [32, 19, 7852, 5090, 1088, 504, 9720, 5076, 2]
+// Dependencies: [32, 19, 8023, 5243, 1088, 504, 9911, 5232, 2]
 // Exports: default
 
-// Module 15973 (useWishlistSuggestionsDismissibleContent)
+// Module 16414 (useWishlistSuggestionsDismissibleContent)
 import DurationsDefault from "Durations" /* 1088 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7852 */;
+import UserProfileStore from "UserProfileStore" /* 8023 */;
 import size from "module_2" /* 2 */;
 
 let _slicedToArray = _slicedToArray_mod;

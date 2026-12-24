@@ -1,15 +1,15 @@
-// Module ID: 17006
-// Function ID: 17007
+// Module ID: 17431
+// Function ID: 17432
 // Name: FamilyCenterLinkWrapper
-// Dependencies: [19, 21, 5244, 575, 7667, 6866, 5813, 2]
+// Dependencies: [19, 21, 5396, 575, 7832, 7029, 5975, 2]
 // Exports: default
 
-// Module 17006 (FamilyCenterLinkWrapper)
+// Module 17431 (FamilyCenterLinkWrapper)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -23,10 +23,10 @@ export default function FamilyCenterLinkRowWrapper(userId) {
   let analyticsLocations;
   const children = userId.children;
   const tmp = closure_4();
-  analyticsLocations = analyticsLocations(7667)().analyticsLocations;
+  analyticsLocations = analyticsLocations(7832)().analyticsLocations;
   let tmp3 = null;
   if (undefined !== userId) {
-    tmp3 = jsx(userId(6866).PressableOpacity, {
+    tmp3 = jsx(userId(7029).PressableOpacity, {
       style: tmp.container,
       onPress: function handlePress() {
           const obj = { userId, disableCalls: true, disableMessage: true, sourceAnalyticsLocations: analyticsLocations };

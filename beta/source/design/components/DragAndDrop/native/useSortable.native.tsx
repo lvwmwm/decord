@@ -1,12 +1,12 @@
-// Module ID: 15029
-// Function ID: 15030
+// Module ID: 15416
+// Function ID: 15417
 // Name: useSortable
-// Dependencies: [19, 15030, 1659, 5773, 1113, 2265, 2]
+// Dependencies: [19, 15417, 1662, 5934, 1114, 2340, 2]
 // Exports: useSortable
 
-// Module 15029 (useSortable)
-import intl4 from "intl" /* 1113 */;
-import _modDef2265 from "module_2265" /* 2265 */;
+// Module 15416 (useSortable)
+import intl4 from "intl" /* 1114 */;
+import _modDef2340 from "module_2340" /* 2340 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -68,18 +68,18 @@ export function useSortable(id, accessibilityLabel) {
   let ref = moveItem.useRef(accessibilityLabel);
   ref.current = accessibilityLabel;
   const getAccessibilityLabel = moveItem.useCallback(() => ref.current, []);
-  let obj4 = require("module_1659");
+  let obj4 = require("module_1662");
   const animatedRef = obj4.useAnimatedRef();
-  const obj5 = require("module_1659");
+  const obj5 = require("module_1662");
   const sharedValue = obj5.useSharedValue(false);
-  const obj6 = require("module_1659");
+  const obj6 = require("module_1662");
   const sharedValue1 = obj6.useSharedValue(id);
-  const obj7 = require("module_1659");
+  const obj7 = require("module_1662");
   const sharedValue2 = obj7.useSharedValue(disabled);
   ref = moveItem.useRef(disabled);
   let items = [dragDisabled, sharedValue, disabled, dragDisabled, dragSource, id, dropTarget, sharedValue2, gap, , ];
-  const useAnimatedStyle = require("module_1659").useAnimatedStyle;
-  const tmp10 = require("module_1659");
+  const useAnimatedStyle = require("module_1662").useAnimatedStyle;
+  const tmp10 = require("module_1662");
   items[9] = require("spring/spring").withSpring;
   items[10] = dropTarget;
   let c6;
@@ -293,21 +293,21 @@ export function useSortable(id, accessibilityLabel) {
       tmp2 = false === value;
     }
     if (tmp2) {
-      tmp2 = _undefined.get() === c3;
+      tmp2 = _undefined2.get() === c3;
     }
     if (tmp2) {
-      targetOriginY = _undefined2(originY.targetOriginY, c5, "animate-always");
+      targetOriginY = _undefined3(originY.targetOriginY, c5, "animate-always");
     } else {
       targetOriginY = originY.targetOriginY;
     }
     size = { originY: targetOriginY, height: targetHeight, width: targetWidth };
     if (tmp2) {
-      targetHeight = _undefined2(originY.targetHeight, c5, "animate-always");
+      targetHeight = _undefined3(originY.targetHeight, c5, "animate-always");
     } else {
       targetHeight = originY.targetHeight;
     }
     if (tmp2) {
-      targetWidth = _undefined2(originY.targetWidth, c5, "animate-always");
+      targetWidth = _undefined3(originY.targetWidth, c5, "animate-always");
     } else {
       targetWidth = originY.targetWidth;
     }
@@ -336,7 +336,7 @@ export function useSortable(id, accessibilityLabel) {
       const tmp2 = dragDisabled;
       if (!tmp2) {
         obj = {
-          accessibilityHint: intl.string(_modDef2265.IdLbJn),
+          accessibilityHint: intl.string(_modDef2340.IdLbJn),
           accessibilityActions: items,
           onAccessibilityAction(nativeEvent) {
                 const actionName = nativeEvent.nativeEvent.actionName;
@@ -348,16 +348,16 @@ export function useSortable(id, accessibilityLabel) {
               }
         };
         intl = intl4.intl;
-        const obj2 = { name: "move-up", label: intl2.string(_modDef2265.mRmvIb) };
+        const obj2 = { name: "move-up", label: intl2.string(_modDef2340.mRmvIb) };
         intl2 = intl4.intl;
         items = [obj2, ];
-        const obj3 = { name: "move-down", label: intl3.string(_modDef2265.xjVHBb) };
+        const obj3 = { name: "move-down", label: intl3.string(_modDef2340.xjVHBb) };
         intl3 = intl4.intl;
         items[1] = obj3;
       }
       return obj;
     }
-    obj = { accessibilityHint: "tag", accessibilityActions: "code", onAccessibilityAction: "height" };
+    obj = { accessibilityHint: "AnalyticEvents", accessibilityActions: "code", onAccessibilityAction: "rejectWithError" };
   }, items11);
   const accessibilityHint = memo1.accessibilityHint;
   const accessibilityActions = memo1.accessibilityActions;

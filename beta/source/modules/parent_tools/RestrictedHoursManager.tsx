@@ -1,20 +1,20 @@
-// Module ID: 21106
-// Function ID: 21107
+// Module ID: 21445
+// Function ID: 21446
 // Name: RestrictedHoursManager
-// Dependencies: [10925, 1389, 8347, 1113, 2881, 1414, 10927, 572, 20317, 7620, 2]
+// Dependencies: [11360, 1392, 8514, 1114, 2933, 1417, 11362, 572, 20645, 7783, 2]
 // Exports: getCurrentRestrictedHoursState
 
-// Module 21106 (RestrictedHoursManager)
+// Module 21445 (RestrictedHoursManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl2 from "intl" /* 1113 */;
-import FamilyCenterModels from "FamilyCenterModels" /* 1414 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 10927 */;
-import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20317 */;
-import NotificationSettingsStore from "NotificationSettingsStore" /* 10925 */;
-import UserStore from "UserStore" /* 1389 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import intl2 from "intl" /* 1114 */;
+import FamilyCenterModels from "FamilyCenterModels" /* 1417 */;
+import _modDef2933 from "module_2933" /* 2933 */;
+import FamilyCenterRestrictedHoursUtils from "FamilyCenterRestrictedHoursUtils" /* 11362 */;
+import RestrictedHoursActionCreators from "RestrictedHoursActionCreators" /* 20645 */;
+import NotificationSettingsStore from "NotificationSettingsStore" /* 11360 */;
+import UserStore from "UserStore" /* 1392 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8514 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 import size from "module_2" /* 2 */;
 
 let isInRestrictedHours, map;
@@ -62,7 +62,7 @@ function scheduleUpcomingWarning() {
         const _Date2 = Date;
         const self3 = this;
         const self4 = this;
-        const stringResult = intl.string(_modDef2881["0JlDg0"]);
+        const stringResult = intl.string(_modDef2933["0JlDg0"]);
         const JS_DAY_TO_DAY_OF_WEEK = FamilyCenterModels.JS_DAY_TO_DAY_OF_WEEK;
         const date2 = new Date(startAtMs);
         const items = [JS_DAY_TO_DAY_OF_WEEK[date2.getDay(date2)]];

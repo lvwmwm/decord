@@ -1,13 +1,13 @@
-// Module ID: 8870
-// Function ID: 8871
+// Module ID: 9056
+// Function ID: 9057
 // Name: DominantColorUtils
-// Dependencies: [32, 19, 17, 1457, 5241, 575, 558, 2029, 2]
+// Dependencies: [32, 19, 17, 1460, 5393, 575, 558, 2032, 2]
 // Exports: getCachedSourceFromURI, useDominantColorFromImage, useDominantRGBFromImage
 
-// Module 8870 (DominantColorUtils)
+// Module 9056 (DominantColorUtils)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import LRUCacheDefault from "LRUCache" /* 1457 */;
+import LRUCacheDefault from "LRUCache" /* 1460 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, importDefault;
 
-const f96288 = () => () => {
+const f97649 = () => () => {
   closure_1_1.current = false;
 };
 const Image = react_native.Image;
@@ -53,7 +53,7 @@ export function useDominantRGBFromImage(arg0) {
   let first;
   _require = arg0;
   importDefault = react.useRef(true);
-  const effect = react.useEffect(f96288, []);
+  const effect = react.useEffect(f97649, []);
   let hexToRgbResult;
   const useState = react.useState;
   const obj = react;
@@ -132,7 +132,7 @@ export function useDominantColorFromImage(uri) {
   _require = uri;
   let obj = react;
   importDefault = react.useRef(true);
-  const effect = react.useEffect(f96288, []);
+  const effect = react.useEffect(f97649, []);
   let hexToRgbResult;
   const useState = react.useState;
   if (null != uri) {

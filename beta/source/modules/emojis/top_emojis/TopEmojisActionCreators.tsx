@@ -1,10 +1,10 @@
-// Module ID: 11108
-// Function ID: 11109
+// Module ID: 11540
+// Function ID: 11541
 // Name: TopEmojisActionCreators
-// Dependencies: [1071, 5294, 572, 1287, 2]
+// Dependencies: [1071, 5568, 572, 1289, 2]
 // Exports: fetchTopEmojis, updateNewlyAddedEmojiSeenAcknowledged, updateNewlyAddedLastSeen
 
-// Module 11108 (TopEmojisActionCreators)
+// Module 11540 (TopEmojisActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -16,31 +16,37 @@ const Endpoints = Constants.Endpoints;
 const result = size.fileFinishedImporting("modules/emojis/top_emojis/TopEmojisActionCreators.tsx");
 
 export function fetchTopEmojis(guildId) {
+  let resolved;
   _require = guildId;
   const tmp = _require;
   let obj = require("RouteUtils");
-  if (!obj.isPseudoGuildId(guildId)) {
+  if (obj.isPseudoGuildId(guildId)) {
+    resolved = Promise.resolve(false);
+  } else {
     let obj2 = DispatcherDefault;
     const obj3 = { type: "TOP_EMOJIS_FETCH", guildId };
     obj2.dispatch(obj3);
-    const HTTP = tmp(1287).HTTP;
+    const HTTP = tmp(1289).HTTP;
     const get = HTTP.get;
     const obj4 = { url: Endpoints.TOP_EMOJIS_FOR_GUILD(guildId), oldFormErrors: true, rejectWithError: true };
     const value = get(obj4);
-    value.then((body) => {
+    resolved = value.then((body) => {
       let mapped;
       const items = body.body.items;
       const obj = { type: "TOP_EMOJIS_FETCH_SUCCESS", guildId, topEmojisMetadata: mapped.sort((rank, rank2) => rank.rank - rank2.rank) };
       const dispatch = DispatcherDefault.dispatch;
       DispatcherDefault;
       mapped = items.map((emojiId) => ({ emojiId: emojiId.emoji_id, rank: emojiId.emoji_rank }));
-      return dispatch(obj);
+      dispatch(obj);
+      return true;
     }, () => {
       const obj = DispatcherDefault;
       const obj2 = { type: "TOP_EMOJIS_FETCH_FAILURE", guildId };
-      return obj.dispatch(obj2);
+      obj.dispatch(obj2);
+      return false;
     });
   }
+  return resolved;
 }
 export function updateNewlyAddedLastSeen(guildId, id) {
   const obj = DispatcherDefault;

@@ -1,21 +1,21 @@
-// Module ID: 16602
-// Function ID: 16603
+// Module ID: 17029
+// Function ID: 17030
 // Name: useGuildProfileEditForm
-// Dependencies: [109, 5, 19, 8717, 7852, 5156, 5115, 6097, 1389, 1071, 5269, 504, 12568, 5087, 10448, 16603, 10442, 5272, 7359, 16599, 6109, 16600, 5915, 1113, 8724, 2]
+// Dependencies: [109, 5, 19, 8897, 8023, 5309, 5260, 6260, 1392, 1071, 5421, 504, 13029, 5244, 10641, 17030, 10633, 5424, 7522, 17026, 6272, 17027, 6076, 1114, 10635, 2]
 // Exports: default
 
-// Module 16602 (useGuildProfileEditForm)
+// Module 17029 (useGuildProfileEditForm)
 import Constants from "Constants" /* 1071 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
-import UserProfileSettingsStore2 from "UserProfileSettingsStore" /* 8717 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5421 */;
+import UserProfileSettingsStore2 from "UserProfileSettingsStore" /* 8897 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 7852 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import SortedGuildStore from "SortedGuildStore" /* 6097 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserProfileStore from "UserProfileStore" /* 8023 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import SortedGuildStore from "SortedGuildStore" /* 6260 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6;
@@ -142,7 +142,7 @@ export default function useGuildProfileEditForm() {
         const obj = { value, done: true };
         return obj;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -241,7 +241,7 @@ export default function useGuildProfileEditForm() {
               }
             }
             c6 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else if (1 === tmp5) {
           if (arg0 === 1) {

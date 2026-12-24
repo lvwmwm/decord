@@ -1,20 +1,20 @@
-// Module ID: 8095
-// Function ID: 8096
+// Module ID: 8260
+// Function ID: 8261
 // Name: useInitiateAgeVerification
-// Dependencies: [5, 32, 19, 1389, 1071, 8010, 8015, 8096, 504, 572, 8040, 8097, 8044, 2]
+// Dependencies: [5, 32, 19, 1392, 1071, 8182, 8187, 8261, 504, 572, 8205, 8262, 8209, 2]
 // Exports: useInitiateAgeVerification, useInitiateAgeVerificationV2
 
-// Module 8095 (useInitiateAgeVerification)
+// Module 8260 (useInitiateAgeVerification)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import Constants2 from "Constants" /* 8010 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
-import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 8044 */;
-import AgeVerificationRateLimit from "AgeVerificationRateLimit" /* 8096 */;
+import Constants2 from "Constants" /* 8182 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8187 */;
+import AgeVerificationURLActionCreators from "AgeVerificationURLActionCreators" /* 8209 */;
+import AgeVerificationRateLimit from "AgeVerificationRateLimit" /* 8261 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let v2;
@@ -75,7 +75,7 @@ function useAgeVerificationRunner(onComplete) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -176,7 +176,7 @@ function useAgeVerificationRunner(onComplete) {
             tmp80(false);
           }
           c7 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp80) {
           if (0 === c5) {
             c7 = 3;

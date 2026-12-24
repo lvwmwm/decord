@@ -1,26 +1,25 @@
-// Module ID: 18676
-// Function ID: 18677
+// Module ID: 19081
+// Function ID: 19082
 // Name: useGuildsBarProps
-// Dependencies: [19, 5816, 5177, 5430, 5431, 15738, 6099, 5156, 5115, 15746, 5276, 6097, 18669, 18666, 21, 18677, 18691, 18692, 18694, 18697, 18721, 18724, 18726, 18727, 18728, 18730, 18731, 18732, 18733, 18734, 18736, 18737, 5753, 575, 1634, 17236, 17248, 8996, 17514, 12649, 504, 16005, 18739, 18740, 5745, 1500, 18742, 7443, 2]
+// Dependencies: [19, 5978, 5329, 5573, 5574, 16174, 6262, 5309, 5260, 16182, 5765, 6260, 19074, 19071, 21, 19082, 19096, 19097, 19100, 19103, 19127, 19130, 19132, 19133, 19134, 19136, 19137, 19138, 19139, 19140, 19142, 19143, 5914, 575, 1637, 17659, 17671, 9183, 17940, 13112, 504, 16446, 19145, 19146, 5906, 1503, 19148, 7606, 2]
 // Exports: default
 
-// Module 18676 (useGuildsBarProps)
-import useWindowDimensions from "useWindowDimensions" /* 1500 */;
-import SortedGuildStore2 from "SortedGuildStore" /* 6097 */;
-import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 18730 */;
+// Module 19081 (useGuildsBarProps)
+import SortedGuildStore2 from "SortedGuildStore" /* 6260 */;
+import GuildsBarFooterWrapperDefault from "GuildsBarFooterWrapper" /* 19136 */;
 import react from "react" /* 19 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
-import LurkingStore from "LurkingStore" /* 5177 */;
-import MessageRequestStore from "MessageRequestStore" /* 5430 */;
-import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5431 */;
-import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 15738 */;
-import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6099 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 15746 */;
-import SelectedGuildStore from "SelectedGuildStore" /* 5276 */;
-import GuildsBarDnDStore from "GuildsBarDnDStore" /* 18669 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 18666 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5978 */;
+import LurkingStore from "LurkingStore" /* 5329 */;
+import MessageRequestStore from "MessageRequestStore" /* 5573 */;
+import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5574 */;
+import GeoRestrictedGuildStore from "GeoRestrictedGuildStore" /* 16174 */;
+import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6262 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PrivateChannelReadStateStore from "PrivateChannelReadStateStore" /* 16182 */;
+import SelectedGuildStore from "SelectedGuildStore" /* 5765 */;
+import GuildsBarDnDStore from "GuildsBarDnDStore" /* 19074 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 19071 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -176,19 +175,18 @@ export default function useGuildsBarProps(arg0) {
   const stateFromStores3 = tmp2Result15.useStateFromStores(items7, () => num.totalUnavailableGuilds);
   const tmp2Result16 = tmp2(tmp3[44]);
   const isScreenReaderEnabled = tmp2Result16.useIsScreenReaderEnabled();
-  const items8 = [isScreenReaderEnabled, token, youBarTotalHeight, bottom, top, mobileQuestDockHeight, youBarTotalHeight1];
+  const height = tmp4(tmp3[45])({ ignoreKeyboard: true }).height;
+  const items8 = [isScreenReaderEnabled, token, youBarTotalHeight, bottom, top, mobileQuestDockHeight, youBarTotalHeight1, height];
   const memo = obj5.useMemo(() => {
     let diff;
-    let obj3;
     let rect;
-    const obj = { showsVerticalScrollIndicator: !isScreenReaderEnabled, scrollIndicatorInsets: rect, insetStart: top, insetEnd: mobileQuestDockHeight + 2 * token + youBarTotalHeight1, chunkBase: obj3.getWindowDimensions().height };
+    const obj = { showsVerticalScrollIndicator: !isScreenReaderEnabled, scrollIndicatorInsets: rect, insetStart: top, insetEnd: mobileQuestDockHeight + 2 * token + youBarTotalHeight1, chunkBase: height };
     rect = { top: 3 * token, bottom: diff };
     if (youBarTotalHeight > 0) {
       diff = tmp2 - 16;
     } else {
       diff = bottom + 3 * tmp;
     }
-    obj3 = useWindowDimensions;
     return obj;
   }, items8);
   const items9 = [, , ];
@@ -219,7 +217,7 @@ export default function useGuildsBarProps(arg0) {
     const guildId = stateFromStores.getGuildId();
     let tmp2;
     if (null != guildId) {
-      tmp2 = memo(guildId);
+      tmp2 = height(guildId);
     }
     if (null != tmp2) {
       const obj = { initialScrollItem: null, initialScrollSection: null };
@@ -558,12 +556,12 @@ export default function useGuildsBarProps(arg0) {
             if (null == obj.getState().dragSpecs) {
               let SEPARATOR;
               if (guildsNFolders.MESSAGES === arg0) {
-                SEPARATOR = memo1.MESSAGES;
+                SEPARATOR = memo.MESSAGES;
               } else if (guildsNFolders.FAVORITES === arg0) {
-                SEPARATOR = memo1.FAVORITES;
+                SEPARATOR = memo.FAVORITES;
               } else if (guildsNFolders.PENDING_JOIN_REQUESTS === arg0) {
                 if (null == arg1) {
-                  SEPARATOR = memo1.PENDING_JOIN_REQUESTS;
+                  SEPARATOR = memo.PENDING_JOIN_REQUESTS;
                 } else {
                   let id1;
                   if (pendingFolderNode != null) {
@@ -574,41 +572,41 @@ export default function useGuildsBarProps(arg0) {
                   let combined;
                   if (null != id1) {
                     const _HermesInternal5 = HermesInternal;
-                    combined = "" + memo1.PENDING_JOIN_REQUESTS + ":" + id1;
+                    combined = "" + memo.PENDING_JOIN_REQUESTS + ":" + id1;
                   }
                   SEPARATOR = combined;
                 }
               } else if (guildsNFolders.LURKING_GUILDS === arg0) {
                 let LURKING_GUILDS;
                 if (null == arg1) {
-                  LURKING_GUILDS = memo1.LURKING_GUILDS;
+                  LURKING_GUILDS = memo.LURKING_GUILDS;
                 } else {
                   const _HermesInternal4 = HermesInternal;
-                  LURKING_GUILDS = "" + memo1.LURKING_GUILDS + ":" + tmp2[arg1];
+                  LURKING_GUILDS = "" + memo.LURKING_GUILDS + ":" + tmp2[arg1];
                 }
                 SEPARATOR = LURKING_GUILDS;
               } else if (guildsNFolders.GUEST_GUILDS === arg0) {
                 let GUEST_GUILDS;
                 if (null == arg1) {
-                  GUEST_GUILDS = memo1.GUEST_GUILDS;
+                  GUEST_GUILDS = memo.GUEST_GUILDS;
                 } else {
                   const _HermesInternal3 = HermesInternal;
-                  GUEST_GUILDS = "" + memo1.GUEST_GUILDS + ":" + tmp3[arg1];
+                  GUEST_GUILDS = "" + memo.GUEST_GUILDS + ":" + tmp3[arg1];
                 }
                 SEPARATOR = GUEST_GUILDS;
               } else if (guildsNFolders.UNREAD_PRIVATE_CHANNELS === arg0) {
                 let UNREAD_PRIVATE_CHANNELS;
                 if (null == arg1) {
-                  UNREAD_PRIVATE_CHANNELS = memo1.UNREAD_PRIVATE_CHANNELS;
+                  UNREAD_PRIVATE_CHANNELS = memo.UNREAD_PRIVATE_CHANNELS;
                 } else {
                   const _HermesInternal2 = HermesInternal;
-                  UNREAD_PRIVATE_CHANNELS = "" + memo1.UNREAD_PRIVATE_CHANNELS + ":" + tmp4[arg1];
+                  UNREAD_PRIVATE_CHANNELS = "" + memo.UNREAD_PRIVATE_CHANNELS + ":" + tmp4[arg1];
                 }
                 SEPARATOR = UNREAD_PRIVATE_CHANNELS;
               } else if (guildsNFolders.CHECKPOINT_INTRO === arg0) {
-                SEPARATOR = memo1.CHECKPOINT_INTRO;
+                SEPARATOR = memo.CHECKPOINT_INTRO;
               } else if (guildsNFolders.SEPARATOR === arg0) {
-                SEPARATOR = memo1.SEPARATOR;
+                SEPARATOR = memo.SEPARATOR;
               } else {
                 let id;
                 const GUILDS = tmp7.GUILDS;
@@ -632,7 +630,7 @@ export default function useGuildsBarProps(arg0) {
                 }
                 if (null != id) {
                   const _HermesInternal = HermesInternal;
-                  SEPARATOR = "" + memo1.GUILDS + ":" + id;
+                  SEPARATOR = "" + memo.GUILDS + ":" + id;
                 }
               }
               return SEPARATOR;

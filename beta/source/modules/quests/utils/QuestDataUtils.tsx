@@ -1,21 +1,21 @@
-// Module ID: 9746
-// Function ID: 9747
+// Module ID: 9937
+// Function ID: 9938
 // Name: QuestDataUtils
-// Dependencies: [9736, 2196, 9737, 9702, 6106, 6109, 1407, 9709, 6113, 9719, 1244, 2]
+// Dependencies: [9927, 2199, 9928, 9893, 6269, 6272, 1410, 9900, 6276, 9910, 1245, 2]
 // Exports: captureQuestsException, earnedDecisionIsValid, findQuestOrReplacement, getAdContext, getAdDecisionData, getAdMetadataSealed, getAdProvenanceMetadataSealed, getAdTrafficMetadataSealed, getBountyByPlacementAndId, getIsQuestExpiredButWithinThirtyDayLookback, getQuestFormattedDate, getQuestPlacementFromQuestContent, hasUnclaimedReward, isBillableQuestContent, isBountyQuestHomePlacement, isDismissed, isDismissible
 
-// Module 9746 (QuestDataUtils)
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import FlagUtils from "FlagUtils" /* 1407 */;
-import QuestTypes from "QuestTypes" /* 6109 */;
-import AdCreativeType from "AdCreativeType" /* 6113 */;
-import QuestExpirationUtils from "QuestExpirationUtils" /* 9709 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9719 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9736 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
-import BountyStore from "BountyStore" /* 9737 */;
-import QuestStore from "QuestStore" /* 9702 */;
-import QuestConstants from "QuestConstants" /* 6106 */;
+// Module 9937 (QuestDataUtils)
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import FlagUtils from "FlagUtils" /* 1410 */;
+import QuestTypes from "QuestTypes" /* 6272 */;
+import AdCreativeType from "AdCreativeType" /* 6276 */;
+import QuestExpirationUtils from "QuestExpirationUtils" /* 9900 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9910 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9927 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
+import BountyStore from "BountyStore" /* 9928 */;
+import QuestStore from "QuestStore" /* 9893 */;
+import QuestConstants from "QuestConstants" /* 6269 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,24 +1,24 @@
-// Module ID: 20296
-// Function ID: 20297
+// Module ID: 20624
+// Function ID: 20625
 // Name: superagentPatch
-// Dependencies: [5, 5660, 1071, 1288, 20297, 1382, 1453, 572, 1287, 502, 1363, 2196, 1389, 1258, 1381, 20298, 1114, 20299, 20300, 20302, 7, 1244, 20305, 2125, 5996, 17872, 8023, 6637, 20316, 5826, 20317, 1482, 2]
+// Dependencies: [5, 5821, 1071, 1290, 20625, 1384, 1456, 572, 1289, 502, 1365, 2199, 1392, 1259, 1383, 20626, 1115, 20627, 20628, 20630, 7, 1245, 20633, 2128, 6157, 18298, 8195, 6800, 20644, 5988, 20645, 1485, 2]
 
-// Module 20296 (superagentPatch)
+// Module 20624 (superagentPatch)
 import LogAggregatorAll from "LogAggregator" /* 7 */;
 import Constants from "Constants" /* 1071 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import RequestDefault from "Request" /* 1288 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 8023 */;
-import IdGenerator from "IdGenerator" /* 20297 */;
-import getTimeZoneDefault from "getTimeZone" /* 20299 */;
-import trackHttpRequestDefault from "trackHttpRequest" /* 20302 */;
-import GuildLimitedAccessUtils from "GuildLimitedAccessUtils" /* 20316 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import RequestDefault from "Request" /* 1290 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import UserLimitedAccessUtils from "UserLimitedAccessUtils" /* 8195 */;
+import IdGenerator from "IdGenerator" /* 20625 */;
+import getTimeZoneDefault from "getTimeZone" /* 20627 */;
+import trackHttpRequestDefault from "trackHttpRequest" /* 20630 */;
+import GuildLimitedAccessUtils from "GuildLimitedAccessUtils" /* 20644 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ExperimentStore from "ExperimentStore" /* 5660 */;
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+import ExperimentStore from "ExperimentStore" /* 5821 */;
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import Dispatcher from "Dispatcher" /* 572 */;
-import HTTPUtils_mod from "HTTPUtils" /* 1287 */;
+import HTTPUtils_mod from "HTTPUtils" /* 1289 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -129,66 +129,72 @@ let obj3 = {
         const result3 = promise.set("X-Fingerprint", fingerprint);
       }
       const installationForTracking = _default.getInstallationForTracking();
-      let tmp13 = null != installationForTracking && "" !== installationForTracking;
-      if (tmp13) {
-        const result4 = promise.set("X-Installation-ID", installationForTracking);
-      }
-      if (isPlatformEmbedded) {
-        let items = [];
-        const _default6 = require("react-native").default;
-        if (null != _default6) {
-          let Languages = _default6.getConstants().Languages;
-          if (Languages == null) {
-            Languages = [];
+      const value = promise.get("X-Installation-ID");
+      if (null != installationForTracking) {
+        if ("" !== installationForTracking) {
+          const tmp14 = null != value && "" !== value;
+          if (!tmp14) {
+            const result4 = promise.set("X-Installation-ID", installationForTracking);
           }
-          items = Languages;
         }
-        const result5 = promise.set("Accept-Language", populateQValues(items));
-      }
-      const result6 = promise.set("X-Discord-Locale", _default3.locale);
-      const tmp18 = getTimeZoneDefault();
-      if (null != tmp18) {
-        const result7 = promise.set("X-Discord-Timezone", tmp18);
-      }
-      const debugOptionsHeaderValue = _default2.getDebugOptionsHeaderValue();
-      const tmp21 = null != debugOptionsHeaderValue && "" !== debugOptionsHeaderValue;
-      if (tmp21) {
-        const result8 = promise.set("X-Debug-Options", debugOptionsHeaderValue);
-      }
-      const routingKeyHeaderValue = _default2.getRoutingKeyHeaderValue();
-      const tmp24 = null != routingKeyHeaderValue && "" !== routingKeyHeaderValue;
-      if (tmp24) {
-        const result9 = promise.set("X-Routing-Key", routingKeyHeaderValue);
-      }
-      const tmpResult4 = require("TrafficContextHeader");
-      const trafficContextHeaderValue = tmpResult4.getTrafficContextHeaderValue();
-      const tmp27 = null != trafficContextHeaderValue && "" !== trafficContextHeaderValue;
-      if (tmp27) {
-        const result10 = promise.set(tmp(20300).TRAFFIC_CONTEXT_HEADER, trafficContextHeaderValue);
-      }
-      if (_default2.isTracingRequests) {
-        const currentUser = _default4.getCurrentUser();
-        let str15;
-        const generate = idGenerator.generate;
-        if (currentUser != null) {
-          str15 = currentUser.id;
-        }
-        if (str15 == null) {
-          str15 = "0";
-        }
-        const generateResult = generate(str15);
-        const result11 = promise.set("x-client-trace-id", generateResult);
-        try {
-          const _URL = URL;
-          const self = this;
-          const self2 = this;
-          const uRL = new URL(promise.url);
-          if (!isAnalyticsEndpoint(uRL.pathname)) {
-            getDatadogAPMUrl(generateResult);
+        if (isPlatformEmbedded) {
+          let items = [];
+          const _default6 = require("react-native").default;
+          if (null != _default6) {
+            let Languages = _default6.getConstants().Languages;
+            if (Languages == null) {
+              Languages = [];
+            }
+            items = Languages;
           }
-        } catch (err) {
+          const result5 = promise.set("Accept-Language", populateQValues(items));
+        }
+        const result6 = promise.set("X-Discord-Locale", _default3.locale);
+        const tmp20 = getTimeZoneDefault();
+        if (null != tmp20) {
+          const result7 = promise.set("X-Discord-Timezone", tmp20);
+        }
+        const debugOptionsHeaderValue = _default2.getDebugOptionsHeaderValue();
+        const tmp23 = null != debugOptionsHeaderValue && "" !== debugOptionsHeaderValue;
+        if (tmp23) {
+          const result8 = promise.set("X-Debug-Options", debugOptionsHeaderValue);
+        }
+        const routingKeyHeaderValue = _default2.getRoutingKeyHeaderValue();
+        const tmp26 = null != routingKeyHeaderValue && "" !== routingKeyHeaderValue;
+        if (tmp26) {
+          const result9 = promise.set("X-Routing-Key", routingKeyHeaderValue);
+        }
+        const tmpResult4 = require("TrafficContextHeader");
+        const trafficContextHeaderValue = tmpResult4.getTrafficContextHeaderValue();
+        const tmp29 = null != trafficContextHeaderValue && "" !== trafficContextHeaderValue;
+        if (tmp29) {
+          const result10 = promise.set(tmp(20628).TRAFFIC_CONTEXT_HEADER, trafficContextHeaderValue);
+        }
+        if (_default2.isTracingRequests) {
+          const currentUser = _default4.getCurrentUser();
+          let str15;
+          const generate = idGenerator.generate;
+          if (currentUser != null) {
+            str15 = currentUser.id;
+          }
+          if (str15 == null) {
+            str15 = "0";
+          }
+          const generateResult = generate(str15);
+          const result11 = promise.set("x-client-trace-id", generateResult);
+          try {
+            const _URL = URL;
+            const self = this;
+            const self2 = this;
+            const uRL = new URL(promise.url);
+            if (!isAnalyticsEndpoint(uRL.pathname)) {
+              getDatadogAPMUrl(generateResult);
+            }
+          } catch (err) {
+          }
         }
       }
+      promise.unset("X-Installation-ID");
     }
     importAll = shouldTrackHttpRequest(promise.url);
     const obj3 = LogAggregatorAll;
@@ -302,7 +308,7 @@ let obj3 = {
         captcha_key = body.captcha_key;
       }
       if (captcha_key) {
-        const items = [asyncRequire(20305, dependencyMap.paths), asyncRequire(5996, dependencyMap.paths)];
+        const items = [asyncRequire(20633, dependencyMap.paths), asyncRequire(6157, dependencyMap.paths)];
         const allResult = all(items);
         const nextPromise = allResult.then((result) => {
           const iter = result[Symbol.iterator]();
@@ -357,7 +363,7 @@ let obj3 = {
           mfa = body3.mfa;
         }
         if (mfa) {
-          const promise4 = asyncRequire(17872, dependencyMap.paths);
+          const promise4 = asyncRequire(18298, dependencyMap.paths);
           const nextPromise2 = promise4.then((openMFAModal) => {
             openMFAModal.openMFAModal(closure_0.body.mfa, closure_1, closure_2);
           });
@@ -375,7 +381,7 @@ let obj3 = {
       code1 = body4.code;
     }
     if (isLimitedAccessErrorCode(statusCode, code1)) {
-      const promise3 = asyncRequire(6637, dependencyMap.paths);
+      const promise3 = asyncRequire(6800, dependencyMap.paths);
       promise3.then((result) => {
         result.default();
       });
@@ -383,14 +389,14 @@ let obj3 = {
     } else {
       const body5 = statusCode.body;
       let code2;
-      const isLimitedAccessErrorCode2 = tmp7(20316).isLimitedAccessErrorCode;
+      const isLimitedAccessErrorCode2 = tmp7(20644).isLimitedAccessErrorCode;
       const statusCode2 = statusCode.statusCode;
       GuildLimitedAccessUtils;
       if (body5 != null) {
         code2 = body5.code;
       }
       if (isLimitedAccessErrorCode2(statusCode2, code2)) {
-        const promise2 = asyncRequire(5826, dependencyMap.paths);
+        const promise2 = asyncRequire(5988, dependencyMap.paths);
         promise2.then((result) => {
           const body = closure_0.body;
           let guild_id;
@@ -409,7 +415,7 @@ let obj3 = {
             code3 = body6.code;
           }
           if (code3 === AbortCodes.RESTRICTED_HOURS_ACTIVE) {
-            const promise = asyncRequire(20317, dependencyMap.paths);
+            const promise = asyncRequire(20645, dependencyMap.paths);
             promise.then((openRestrictedHoursModal) => {
               const result = openRestrictedHoursModal.openRestrictedHoursModal();
             });
@@ -451,7 +457,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -491,7 +497,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
         obj.report("Network", "Network detected online, retrying " + closure_0);
       }
       c4 = 3;
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     } catch (tmp13) {
       c4 = 3;
       throw tmp13;

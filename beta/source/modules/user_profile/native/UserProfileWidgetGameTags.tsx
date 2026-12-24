@@ -1,23 +1,23 @@
-// Module ID: 15025
-// Function ID: 15026
+// Module ID: 15412
+// Function ID: 15413
 // Name: UserProfileWidgetGameTags
-// Dependencies: [19, 17, 502, 8791, 21, 6989, 575, 5800, 5244, 5762, 1113, 6941, 14990, 15002, 5253, 8906, 5755, 15026, 2]
+// Dependencies: [19, 17, 502, 8977, 21, 7152, 575, 5961, 5396, 5923, 1114, 7104, 15383, 11027, 5405, 9092, 5916, 15413, 2]
 
-// Module 15025 (UserProfileWidgetGameTags)
+// Module 15412 (UserProfileWidgetGameTags)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import IconSize from "IconSize" /* 6989 */;
-import Constants from "Constants" /* 8791 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 8906 */;
-import WidgetUtils from "WidgetUtils" /* 15002 */;
-import openUserProfileAddTagActionSheetDefault from "openUserProfileAddTagActionSheet" /* 15026 */;
+import intl3 from "intl" /* 1114 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5405 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import IconSize from "IconSize" /* 7152 */;
+import Constants from "Constants" /* 8977 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9092 */;
+import WidgetUtils from "WidgetUtils" /* 11027 */;
+import openUserProfileAddTagActionSheetDefault from "openUserProfileAddTagActionSheet" /* 15413 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -55,12 +55,12 @@ function GameTag(removeButtonRef) {
   const tmp5 = xs;
   if (tmp4Result) {
     const obj4 = { ref: removeButtonRef, onPress: onRemove, accessibilityRole: "button", accessibilityLabel: formatToPlainString(GCn1ne, obj5), hitSlop, children: metroImportAll(XSmallIcon, obj6) };
-    const intl = tmp8(1113).intl;
+    const intl = tmp8(1114).intl;
     formatToPlainString = intl.formatToPlainString;
     obj5 = { tag: metadata.getText() };
-    GCn1ne = tmp8(1113).t.GCn1ne;
+    GCn1ne = tmp8(1114).t.GCn1ne;
     obj6 = { size: tmp5, color: nativeDefault.colors.ICON_MUTED };
-    XSmallIcon = tmp8(6941).XSmallIcon;
+    XSmallIcon = tmp8(7104).XSmallIcon;
     tmp4Result = tmp4(React3, obj4);
   }
   items[2] = tmp4Result;

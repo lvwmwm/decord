@@ -1,13 +1,13 @@
-// Module ID: 15732
-// Function ID: 15733
+// Module ID: 16168
+// Function ID: 16169
 // Name: OrbChallengeActionCreators
-// Dependencies: [5, 1071, 572, 1287, 5915, 1244, 2]
+// Dependencies: [5, 1071, 572, 1289, 6076, 1245, 2]
 // Exports: ackOrbChallengesUnread, claimOrbChallenge, fetchOrbChallenges, fetchOrbChallengesUnread
 
-// Module 15732 (OrbChallengeActionCreators)
+// Module 16168 (OrbChallengeActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import HTTPUtils from "HTTPUtils" /* 1287 */;
+import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

@@ -1,12 +1,12 @@
-// Module ID: 17416
-// Function ID: 17417
+// Module ID: 17842
+// Function ID: 17843
 // Name: FastAssetImage
-// Dependencies: [32, 19, 21, 5992, 5958, 2]
+// Dependencies: [32, 19, 21, 6153, 6119, 2]
 // Exports: default
 
-// Module 17416 (FastAssetImage)
+// Module 17842 (FastAssetImage)
 import Fragment from "Fragment" /* 21 */;
-import StoreUtils from "StoreUtils" /* 5992 */;
+import StoreUtils from "StoreUtils" /* 6153 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

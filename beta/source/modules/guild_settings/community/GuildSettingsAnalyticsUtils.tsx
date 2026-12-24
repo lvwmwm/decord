@@ -1,17 +1,17 @@
-// Module ID: 20852
-// Function ID: 20853
+// Module ID: 21191
+// Function ID: 21192
 // Name: GuildSettingsAnalyticsUtils
-// Dependencies: [19, 5622, 5115, 20853, 1071, 504, 1113, 20870, 2031, 2]
+// Dependencies: [19, 5764, 5260, 21192, 1071, 504, 1114, 21209, 2034, 2]
 // Exports: getGuildAnalyticsCardProps, useGuildAnalyticsOverview
 
-// Module 20852 (GuildSettingsAnalyticsUtils)
-import intl4 from "intl" /* 1113 */;
-import NumberUtils from "NumberUtils" /* 2031 */;
-import GuildSettingsAnalyticsActionCreators from "GuildSettingsAnalyticsActionCreators" /* 20870 */;
+// Module 21191 (GuildSettingsAnalyticsUtils)
+import intl4 from "intl" /* 1114 */;
+import NumberUtils from "NumberUtils" /* 2034 */;
+import GuildSettingsAnalyticsActionCreators from "GuildSettingsAnalyticsActionCreators" /* 21209 */;
 import react from "react" /* 19 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import GuildSettingsAnalyticsStore from "GuildSettingsAnalyticsStore" /* 20853 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5764 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import GuildSettingsAnalyticsStore from "GuildSettingsAnalyticsStore" /* 21192 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -85,18 +85,18 @@ export function useGuildAnalyticsOverview(guildId) {
   }, items6);
   let obj3 = { analytics, notice: tmp12 };
   if (tmp5) {
-    const obj4 = { type: "info", message: intl3.string(tmp(1113).t["FsgE/B"]), role: "none" };
-    intl3 = tmp(1113).intl;
+    const obj4 = { type: "info", message: intl3.string(tmp(1114).t["FsgE/B"]), role: "none" };
+    intl3 = tmp(1114).intl;
     tmp12 = obj4;
   } else if (errorCode === constants.NOT_ENOUGH_GUILD_MEMBERS) {
-    const obj5 = { type: "info", message: intl2.string(tmp(1113).t["FsgE/B"]), role: "status" };
-    intl2 = tmp(1113).intl;
+    const obj5 = { type: "info", message: intl2.string(tmp(1114).t["FsgE/B"]), role: "status" };
+    intl2 = tmp(1114).intl;
     tmp12 = obj5;
   } else {
     tmp12 = null;
     if (null != errorCode) {
-      const obj6 = { type: "critical", message: intl.string(tmp(1113).t.Iju63e), role: "alert" };
-      intl = tmp(1113).intl;
+      const obj6 = { type: "critical", message: intl.string(tmp(1114).t.Iju63e), role: "alert" };
+      intl = tmp(1114).intl;
       tmp12 = obj6;
     }
   }

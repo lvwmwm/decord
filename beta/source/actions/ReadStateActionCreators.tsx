@@ -1,18 +1,18 @@
-// Module ID: 7612
-// Function ID: 7613
+// Module ID: 7775
+// Function ID: 7776
 // Name: ReadStateActionCreators
-// Dependencies: [6164, 5097, 5093, 7613, 1389, 1071, 572, 11, 2]
+// Dependencies: [6327, 5251, 5248, 7776, 1392, 1071, 572, 11, 2]
 // Exports: ackChannel, ackGuildFeature, ackUserFeature, bulkAck, clearOldestUnreadMessageId, disableAutomaticAck, enableAutomaticAck, localAck, registerVisibleInlineChannel, unregisterVisibleInlineChannel
 
-// Module 7612 (ReadStateActionCreators)
+// Module 7775 (ReadStateActionCreators)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6164 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildCategoryStore from "GuildCategoryStore" /* 7613 */;
-import UserStore from "UserStore" /* 1389 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
+import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6327 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildCategoryStore from "GuildCategoryStore" /* 7776 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 function ack(channelId, location, arg2, arg3, messageId) {

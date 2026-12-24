@@ -1,17 +1,17 @@
-// Module ID: 5195
-// Function ID: 5196
+// Module ID: 5347
+// Function ID: 5348
 // Name: EmojiPackStore
-// Dependencies: [1248, 5196, 5197, 504, 572, 2]
+// Dependencies: [1249, 5348, 5349, 504, 572, 2]
 
-// Module 5195 (EmojiPackStore)
+// Module 5347 (EmojiPackStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DefaultEmojisExperiment2 from "DefaultEmojisExperiment" /* 5196 */;
-import emojiPacksFromServer from "emojiPacksFromServer" /* 5197 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
+import DefaultEmojisExperiment2 from "DefaultEmojisExperiment" /* 5348 */;
+import emojiPacksFromServer from "emojiPacksFromServer" /* 5349 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import size from "module_2" /* 2 */;
 
-const f89955 = (available) => {
+const f91220 = (available) => {
   let found;
   if (available.available) {
     const emojis = available.emojis;
@@ -21,7 +21,7 @@ const f89955 = (available) => {
   }
   return found;
 };
-const f89956 = (id) => id.id;
+const f91221 = (id) => id.id;
 function handleExperimentChange() {
   const DefaultEmojisExperiment = DefaultEmojisExperiment2.DefaultEmojisExperiment;
   enabled = DefaultEmojisExperiment.getConfig({ location: "emoji_pack_store" }, { autoTrackExposure: false }).enabled;
@@ -30,7 +30,7 @@ function handleExperimentChange() {
     let flatMapResult;
     if (enabled) {
       const packs = obj.packs;
-      flatMapResult = packs.flatMap(f89955);
+      flatMapResult = packs.flatMap(f91220);
     } else {
       flatMapResult = items;
     }
@@ -41,7 +41,7 @@ function handleExperimentChange() {
     const _Set = Set;
     const self = this;
     const self2 = this;
-    new Set(items.map(f89956));
+    new Set(items.map(f91221));
     flag = true;
   }
   return flag;
@@ -67,7 +67,7 @@ class EmojiPackStore extends PersistedStore {
     enabled = DefaultEmojisExperiment.getConfig({ location: "emoji_pack_store" }, { autoTrackExposure: false }).enabled;
     if (enabled) {
       packs = obj.packs;
-      flatMapResult = packs.flatMap(f89955);
+      flatMapResult = packs.flatMap(f91220);
     } else {
       flatMapResult = items;
     }
@@ -75,7 +75,7 @@ class EmojiPackStore extends PersistedStore {
       flatMapResult = items;
     }
     items = flatMapResult;
-    new Set(items.map(f89956));
+    new Set(items.map(f91221));
     items = [ApexExperimentStore];
     this.syncWith(items, handleExperimentChange);
   }
@@ -98,20 +98,20 @@ class EmojiPackStore extends PersistedStore {
   getPack(arg0) {
     return obj.packsById[arg0];
   }
-  getPackForEmoji(arg0) {
+  getPackForEmoji(id) {
     let tmp2;
-    if (null != obj.packIdByEmojiId[arg0]) {
+    if (null != obj.packIdByEmojiId[id]) {
       tmp2 = obj.packsById[tmp];
     }
     return tmp2;
   }
-  getEmoji(arg0) {
-    let closure_0 = arg0;
-    const packForEmoji = this.getPackForEmoji(arg0);
+  getEmoji(id) {
+    let closure_0 = id;
+    const packForEmoji = this.getPackForEmoji(id);
     let found;
     if (packForEmoji != null) {
       const emojis = packForEmoji.emojis;
-      found = emojis.find((id) => id.id === closure_0);
+      found = emojis.find((id) => id.id === id);
     }
     return found;
   }
@@ -125,7 +125,7 @@ let obj2 = {
     const tmp = enabled;
     if (tmp) {
       const packs = obj.packs;
-      flatMapResult = packs.flatMap(f89955);
+      flatMapResult = packs.flatMap(f91220);
     } else {
       flatMapResult = items;
     }
@@ -133,7 +133,7 @@ let obj2 = {
       flatMapResult = items;
     }
     items = flatMapResult;
-    new Set(items.map(f89956));
+    new Set(items.map(f91221));
   },
   EMOJI_PACKS_FETCH_START: function handleFetchStart() {
     if ("FETCHING" === obj.fetchState) {
@@ -152,7 +152,7 @@ let obj2 = {
     const tmp2 = enabled;
     if (tmp2) {
       const packs2 = obj.packs;
-      flatMapResult = packs2.flatMap(f89955);
+      flatMapResult = packs2.flatMap(f91220);
     } else {
       flatMapResult = items;
     }
@@ -160,7 +160,7 @@ let obj2 = {
       flatMapResult = items;
     }
     items = flatMapResult;
-    new Set(items.map(f89956));
+    new Set(items.map(f91221));
   },
   EMOJI_PACKS_FETCH_FAIL: function handleFetchFail() {
     obj = { fetchState: "FAILED" };

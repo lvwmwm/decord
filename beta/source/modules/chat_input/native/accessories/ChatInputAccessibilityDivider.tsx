@@ -1,13 +1,13 @@
-// Module ID: 13262
-// Function ID: 13263
+// Module ID: 13715
+// Function ID: 13716
 // Name: ChatInputAccessibilityDivider
-// Dependencies: [19, 17, 21, 5745, 1381, 1113, 2]
+// Dependencies: [19, 17, 21, 5906, 1383, 1114, 2]
 
-// Module 13262 (ChatInputAccessibilityDivider)
+// Module 13715 (ChatInputAccessibilityDivider)
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5745 */;
+import intl2 from "intl" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5906 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
@@ -23,7 +23,7 @@ const memoResult = react.memo(function ChatInputAccessibilityDivider() {
     tmp3 = null;
     const tmpResult = PlatformUtils;
     if (!tmpResult.isAndroid()) {
-      const intl = tmp(1113).intl;
+      const intl = tmp(1114).intl;
       const items = [absoluteFill.absoluteFill, { height: 1 }];
       tmp3 = <_false nativeID="chat-input-accessibility-divider" accessible accessibilityLabel={intl.string(intl2.t["uKZtC/"])} accessibilityRole="header" style={items} />;
     }

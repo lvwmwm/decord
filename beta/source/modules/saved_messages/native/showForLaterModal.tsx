@@ -1,14 +1,14 @@
-// Module ID: 11608
-// Function ID: 11609
+// Module ID: 12028
+// Function ID: 12029
 // Name: showForLaterModal
-// Dependencies: [11609, 11610, 5809, 11611, 2125, 2]
+// Dependencies: [12029, 12030, 5971, 12031, 2128, 2]
 // Exports: showForLaterModal
 
-// Module 11608 (showForLaterModal)
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import SavedMessagesTypes from "SavedMessagesTypes" /* 11609 */;
-import MessageRemindersSeenStorage from "MessageRemindersSeenStorage" /* 11610 */;
+// Module 12028 (showForLaterModal)
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import SavedMessagesTypes from "SavedMessagesTypes" /* 12029 */;
+import MessageRemindersSeenStorage from "MessageRemindersSeenStorage" /* 12030 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/saved_messages/native/showForLaterModal.tsx");
@@ -21,5 +21,5 @@ export function showForLaterModal(BOOKMARK) {
   }
   const obj = { type: BOOKMARK };
   const obj2 = ModalActionCreatorsDefault;
-  obj2.pushLazy(asyncRequire(11611, tmp2.paths), obj, "for-later-modal", { presentation: "modal" });
+  obj2.pushLazy(asyncRequire(12031, tmp2.paths), obj, "for-later-modal", { presentation: "modal" });
 }

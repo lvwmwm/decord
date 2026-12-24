@@ -1,16 +1,16 @@
-// Module ID: 9275
-// Function ID: 9276
+// Module ID: 9466
+// Function ID: 9467
 // Name: GuildScheduledEventHeaderUtils
-// Dependencies: [5872, 5099, 9146, 575, 9276, 1113, 8272, 9277, 2]
+// Dependencies: [6034, 5253, 9337, 575, 9467, 1114, 8437, 9468, 2]
 // Exports: getGuildScheduledEventHeaderProps
 
-// Module 9275 (GuildScheduledEventHeaderUtils)
+// Module 9466 (GuildScheduledEventHeaderUtils)
 import nativeDefault from "native" /* 575 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
-import ScheduleUtils from "ScheduleUtils" /* 9146 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9276 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9277 */;
-import GuildScheduledEventStore from "GuildScheduledEventStore" /* 5872 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5253 */;
+import ScheduleUtils from "ScheduleUtils" /* 9337 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9467 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9468 */;
+import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6034 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -49,30 +49,30 @@ export function getGuildScheduledEventHeaderProps(eventTimeData) {
   const ICON_SUBTLE = nativeDefault.colors.ICON_SUBTLE;
   let tmp8Result = AssetRegistryDefault;
   if (tmp4) {
-    const intl4 = tmp(1113).intl;
-    let stringResult = intl4.string(tmp(1113).t["X2K3/4"]);
+    const intl4 = tmp(1114).intl;
+    let stringResult = intl4.string(tmp(1114).t["X2K3/4"]);
     if (isStage) {
-      tmp8Result = tmp8(8272);
+      tmp8Result = tmp8(8437);
     }
     let entity_type;
     if (event != null) {
       entity_type = event.entity_type;
     }
     if (entity_type === constants.EXTERNAL) {
-      const intl5 = tmp(1113).intl;
-      stringResult = intl5.string(tmp(1113).t.TxqPQR);
+      const intl5 = tmp(1114).intl;
+      stringResult = intl5.string(tmp(1114).t.TxqPQR);
     }
     ICON_FEEDBACK_CRITICAL = tmp8(575).colors.ICON_FEEDBACK_POSITIVE;
     stringResult1 = stringResult;
     tmp8Result3 = tmp8Result;
   } else if (tmp7) {
-    tmp8Result3 = tmp8(9277);
+    tmp8Result3 = tmp8(9468);
     stringResult1 = startDateTimeString;
     ICON_FEEDBACK_CRITICAL = ICON_SUBTLE;
   } else if (currentOrPastEvent) {
-    tmp8Result3 = tmp8(9277);
-    const intl3 = tmp(1113).intl;
-    stringResult1 = intl3.string(tmp(1113).t.WINqKV);
+    tmp8Result3 = tmp8(9468);
+    const intl3 = tmp(1114).intl;
+    stringResult1 = intl3.string(tmp(1114).t.WINqKV);
     ICON_FEEDBACK_CRITICAL = ICON_SUBTLE;
   } else {
     tmp8Result3 = tmp8Result;
@@ -82,12 +82,12 @@ export function getGuildScheduledEventHeaderProps(eventTimeData) {
       let formatToPlainStringResult;
       const tmp8Result4 = AssetRegistryDefault2;
       if (diffMinutes > 0) {
-        const intl2 = tmp(1113).intl;
+        const intl2 = tmp(1114).intl;
         const obj2 = { minutes: diffMinutes };
-        formatToPlainStringResult = intl2.formatToPlainString(tmp(1113).t.PQlCWk, obj2);
+        formatToPlainStringResult = intl2.formatToPlainString(tmp(1114).t.PQlCWk, obj2);
       } else {
-        const intl = tmp(1113).intl;
-        formatToPlainStringResult = intl.string(tmp(1113).t.WINqKV);
+        const intl = tmp(1114).intl;
+        formatToPlainStringResult = intl.string(tmp(1114).t.WINqKV);
       }
       stringResult1 = formatToPlainStringResult;
       tmp8Result3 = tmp8Result4;

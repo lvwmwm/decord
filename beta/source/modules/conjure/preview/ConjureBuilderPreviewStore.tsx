@@ -1,75 +1,104 @@
-// Module ID: 15194
-// Function ID: 15195
+// Module ID: 15539
+// Function ID: 15540
 // Name: ConjureBuilderPreviewStore
-// Dependencies: [5434, 504, 2151, 572, 2]
+// Dependencies: [5577, 5578, 2154, 504, 572, 2]
 
-// Module 15194 (ConjureBuilderPreviewStore)
+// Module 15539 (ConjureBuilderPreviewStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2151 */;
-import FramesStore from "FramesStore" /* 5434 */;
+import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2154 */;
+import FramesConstants from "FramesConstants" /* 5578 */;
+import FramesStore from "FramesStore" /* 5577 */;
 import size from "module_2" /* 2 */;
 
-let applicationId = null;
-let enabled = false;
-let closure_6 = false;
+const isLaunched = FramesConstants.isLaunched;
+let c4 = null;
+let c5 = null;
+let c6 = false;
+let closure_7 = false;
 const Store = get_initializedDefault.Store;
 class ConjureBuilderPreviewStore extends Store {
   initialize() {
     this.waitFor(FramesStore);
   }
   getBuilderPreviewApplicationId() {
-    return applicationId;
+    return c4;
   }
   getPhoneLensApplicationId() {
-    return applicationId;
+    return c5;
   }
   getLastBuilderPreviewApplicationId() {
-    return applicationId;
+    return c5;
   }
   isBuilderPreviewMobile() {
-    return enabled;
+    return c6;
   }
   isBuilderPreviewLandscape() {
-    return closure_6;
+    return closure_7;
   }
 }
 const prototype = ConjureBuilderPreviewStore.prototype;
 const obj = {
   LOGOUT: function handleLogout() {
-    if (null == applicationId) {
-      if (null == applicationId) {
-        const tmp2 = enabled;
+    if (null == c4) {
+      if (null == c5) {
+        const tmp2 = c6;
         if (!tmp2) {
-          const tmp3 = closure_6;
+          const tmp3 = closure_7;
           if (!tmp3) {
             return false;
           }
         }
       }
     }
-    applicationId = null;
-    enabled = false;
-    closure_6 = false;
+    c4 = null;
+    c5 = null;
+    c6 = false;
+    closure_7 = false;
   },
   CONJURE_BUILDER_PREVIEW_APPLICATION_SET: function handleBuilderPreviewApplicationSet(applicationId) {
     applicationId = applicationId.applicationId;
     if (applicationId === applicationId) {
       return false;
+    } else {
+      const tmp2 = null != applicationId && applicationId !== applicationId;
+      if (tmp2) {
+        let someResult = null != applicationId;
+        if (someResult) {
+          const allFrames = FramesStore.getAllFrames();
+          someResult = allFrames.some((applicationId) => {
+            const tmp = applicationId.applicationId === closure_0 && isLaunched(applicationId) && applicationId.data.orientationLock === EmbeddedActivityOrientationLockState.EmbeddedActivityOrientationLockState.LANDSCAPE;
+            return tmp;
+          });
+        }
+        closure_7 = someResult;
+      }
     }
   },
   CONJURE_BUILDER_PREVIEW_MOBILE_SET: function handleBuilderPreviewMobileSet(enabled) {
     enabled = enabled.enabled;
     if (enabled === enabled) {
       return false;
+    } else {
+      let tmp = c5;
+      let closure_0 = c5;
+      let someResult = null != c5;
+      if (someResult) {
+        const allFrames = FramesStore.getAllFrames();
+        someResult = allFrames.some((applicationId) => {
+          const tmp = applicationId.applicationId === closure_0 && isLaunched(applicationId) && applicationId.data.orientationLock === EmbeddedActivityOrientationLockState.EmbeddedActivityOrientationLockState.LANDSCAPE;
+          return tmp;
+        });
+      }
+      closure_7 = someResult;
     }
   },
   CONJURE_BUILDER_PREVIEW_LANDSCAPE_SET: function handleBuilderPreviewLandscapeSet(landscape) {
     landscape = landscape.landscape;
-    if (closure_6 === landscape) {
+    if (closure_7 === landscape) {
       return false;
     } else {
-      closure_6 = landscape;
+      closure_7 = landscape;
     }
   },
   FRAME_SET_ORIENTATION_LOCK_STATE: function handleFrameSetOrientationLockState(lockState) {
@@ -82,12 +111,12 @@ const obj = {
     }
     const frame = FramesStore.getFrame(frameId);
     if (null != frame) {
-      if (frame.applicationId === applicationId) {
+      if (frame.applicationId === c5) {
         const tmp5 = lockState === EmbeddedActivityOrientationLockState.EmbeddedActivityOrientationLockState.LANDSCAPE;
-        if (closure_6 === tmp5) {
+        if (closure_7 === tmp5) {
           return false;
         } else {
-          closure_6 = tmp5;
+          closure_7 = tmp5;
         }
       }
     }

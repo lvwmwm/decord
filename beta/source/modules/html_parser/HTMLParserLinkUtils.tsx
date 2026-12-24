@@ -1,16 +1,16 @@
-// Module ID: 9504
-// Function ID: 9505
+// Module ID: 9695
+// Function ID: 9696
 // Name: HTMLParserLinkUtils
-// Dependencies: [109, 9478, 5885, 5859, 1382, 2074, 6732, 9503, 2]
+// Dependencies: [109, 9669, 6047, 6021, 1384, 2077, 6895, 9694, 2]
 // Exports: addTextLinks
 
-// Module 9504 (HTMLParserLinkUtils)
-import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 5885 */;
-import MarkupLinkRule2 from "MarkupLinkRule" /* 6732 */;
-import HTMLParserRunUtils from "HTMLParserRunUtils" /* 9503 */;
+// Module 9695 (HTMLParserLinkUtils)
+import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 6047 */;
+import MarkupLinkRule2 from "MarkupLinkRule" /* 6895 */;
+import HTMLParserRunUtils from "HTMLParserRunUtils" /* 9694 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
-import HTMLParserConstants from "HTMLParserConstants" /* 9478 */;
-import module_2074_mod from "module_2074" /* 2074 */;
+import HTMLParserConstants from "HTMLParserConstants" /* 9669 */;
+import module_2077_mod from "module_2077" /* 2077 */;
 import size from "module_2" /* 2 */;
 
 const MarkupLinkRuleDefault = MarkupLinkRule2;
@@ -27,7 +27,7 @@ let map1;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
-let module_2074;
+let module_2077;
 let obj2;
 let obj3;
 let unpackModuleId;
@@ -441,7 +441,7 @@ function validateSplitURLs(items) {
 }
 let closure_3 = ["rawURL"];
 ({ ALLOWED_MAILTO_HEADERS: hasOwnProperty, BIDI_CONTROL_CHARACTERS: metroRequire, BIDI_CONTROL_CHARACTERS_GLOBAL: metroImportDefault, BIDI_PARAGRAPH_SEPARATOR: metroImportAll, BIDI_PARAGRAPH_SEPARATORS: c9, BROKEN_URL_SCHEME_IN_LABEL: c10, EMAIL_IN_LABEL: unpackModuleId, HTTP_URL_SCHEME: closure_12, URL_IN_LABEL: map1, URL_LABEL_IGNORABLE_CHARACTERS: closure_14, URL_MATCH: closure_15, URL_TEXT_BOUNDARY: closure_16 } = HTMLParserConstants);
-let obj = { text: module_2074.defaultRules.text, link: obj2, url: obj3 };
+let obj = { text: module_2077.defaultRules.text, link: obj2, url: obj3 };
 obj2 = {
   match(arg0, arg1, arg2) {
     const str = MarkupLinkRuleDefault;
@@ -450,7 +450,7 @@ obj2 = {
     if (null != match) {
       tmp4 = null;
       if (!metroImportAll.test(match[0])) {
-        const tmpResult = module_2074;
+        const tmpResult = module_2077;
         const unescapeUrlResult = tmpResult.unescapeUrl(match[2]);
         let tmp7;
         if (null != unescapeUrlResult) {
@@ -471,7 +471,7 @@ obj2 = {
     return tmp4;
   },
   parse(content, arg1, arg2) {
-    const obj = module_2074;
+    const obj = module_2077;
     const unescapeUrlResult = obj.unescapeUrl(content[2]);
     let tmp4;
     if (null != unescapeUrlResult) {
@@ -501,7 +501,7 @@ obj2 = {
 };
 const MarkupLinkRule = Object.assign(MarkupLinkRuleDefault);
 obj3 = {
-  order: module_2074.defaultRules.url.order,
+  order: module_2077.defaultRules.url.order,
   requiredFirstCharacters: ["h", "H"],
   match(arg0) {
     const match = regex3.exec(arg0);
@@ -579,8 +579,8 @@ obj3 = {
     }
   }
 };
-module_2074 = module_2074_mod;
-let closure_22 = module_2074.parserFor(obj);
+module_2077 = module_2077_mod;
+let closure_22 = module_2077.parserFor(obj);
 const result = size.fileFinishedImporting("modules/html_parser/HTMLParserLinkUtils.tsx");
 
 export { getLink };

@@ -1,17 +1,17 @@
-// Module ID: 8293
-// Function ID: 8294
+// Module ID: 8460
+// Function ID: 8461
 // Name: ForumUtils
-// Dependencies: [5093, 5115, 5432, 8294, 5100, 1113, 5102, 2]
+// Dependencies: [5248, 5260, 5575, 8461, 5254, 1114, 5256, 2]
 // Exports: canDisplayPostUnreadMessageCount, getForumPostReadStates, getForumPostReadStatesById, getForumTimestampFormatter, isForumPostPinned
 
-// Module 8293 (ForumUtils)
-import intl2 from "intl" /* 1113 */;
-import ChannelConstants from "ChannelConstants" /* 5100 */;
-import ThreadSortOrder from "ThreadSortOrder" /* 5102 */;
-import ForumConstants from "ForumConstants" /* 8294 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import ReadStateStore from "ReadStateStore" /* 5432 */;
+// Module 8460 (ForumUtils)
+import intl2 from "intl" /* 1114 */;
+import ChannelConstants from "ChannelConstants" /* 5254 */;
+import ThreadSortOrder from "ThreadSortOrder" /* 5256 */;
+import ForumConstants from "ForumConstants" /* 8461 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import ReadStateStore from "ReadStateStore" /* 5575 */;
 import size from "module_2" /* 2 */;
 
 function getCreationDefaultFormatter() {

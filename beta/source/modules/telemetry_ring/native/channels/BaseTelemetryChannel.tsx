@@ -1,9 +1,9 @@
-// Module ID: 2131
-// Function ID: 2132
+// Module ID: 2134
+// Function ID: 2135
 // Name: BaseTelemetryChannel
 // Dependencies: [2]
 
-// Module 2131 (BaseTelemetryChannel)
+// Module 2134 (BaseTelemetryChannel)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/telemetry_ring/native/channels/BaseTelemetryChannel.tsx");

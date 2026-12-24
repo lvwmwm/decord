@@ -1,24 +1,24 @@
-// Module ID: 14743
-// Function ID: 14744
+// Module ID: 15132
+// Function ID: 15133
 // Name: ChannelHeader
-// Dependencies: [19, 5093, 1071, 5100, 21, 1381, 5827, 11882, 1108, 5416, 563, 5904, 14744, 14745, 14748, 14753, 1113, 14754, 2]
+// Dependencies: [19, 5248, 1071, 5254, 21, 1383, 5989, 12303, 1109, 5542, 563, 6066, 15133, 15134, 15137, 15142, 1114, 15143, 2]
 // Exports: default, navigateToChannelDetails
 
-// Module 14743 (ChannelHeader)
+// Module 15132 (ChannelHeader)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import ChannelConstants from "ChannelConstants" /* 5100 */;
-import RootNavigationRef from "RootNavigationRef" /* 5416 */;
-import ChatInputUtils from "ChatInputUtils" /* 5827 */;
-import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 11882 */;
-import GuildRoleSubscriptionsChannelHeaderDefault from "GuildRoleSubscriptionsChannelHeader" /* 14744 */;
-import HomeChannelHeaderDefault from "HomeChannelHeader" /* 14745 */;
-import PrivateChannelHeaderDefault from "PrivateChannelHeader" /* 14748 */;
-import ForumChannelHeaderDefault from "ForumChannelHeader" /* 14753 */;
-import GuildChannelHeaderDefault from "GuildChannelHeader" /* 14754 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import ChannelConstants from "ChannelConstants" /* 5254 */;
+import RootNavigationRef from "RootNavigationRef" /* 5542 */;
+import ChatInputUtils from "ChatInputUtils" /* 5989 */;
+import SwipeToMemberListUtils from "SwipeToMemberListUtils" /* 12303 */;
+import GuildRoleSubscriptionsChannelHeaderDefault from "GuildRoleSubscriptionsChannelHeader" /* 15133 */;
+import HomeChannelHeaderDefault from "HomeChannelHeader" /* 15134 */;
+import PrivateChannelHeaderDefault from "PrivateChannelHeader" /* 15137 */;
+import ForumChannelHeaderDefault from "ForumChannelHeader" /* 15142 */;
+import GuildChannelHeaderDefault from "GuildChannelHeader" /* 15143 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import size from "module_2" /* 2 */;
 
 const ComponentActions = Constants.ComponentActions;
@@ -50,7 +50,7 @@ export default function ChannelHeader(channelId) {
   const items = [ChannelStore];
   const obj = channelId(563);
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId));
-  const obj3 = channelId(5904);
+  const obj3 = channelId(6066);
   const isChannelContentGated = obj3.useIsChannelContentGated(stateFromStores);
   if (channelId === StaticChannelRoute.ROLE_SUBSCRIPTIONS) {
     tmp8Result = jsx(GuildRoleSubscriptionsChannelHeaderDefault, {});
@@ -77,8 +77,8 @@ export default function ChannelHeader(channelId) {
         }
         stringResult = undefined;
         if (!stateFromStores.isForumChannel()) {
-          const intl = tmp(1113).intl;
-          stringResult = intl.string(tmp(1113).t["L9fR+P"]);
+          const intl = tmp(1114).intl;
+          stringResult = intl.string(tmp(1114).t["L9fR+P"]);
         }
         tmp8Result = tmp8(tmp9Result, obj4);
       } else {
@@ -105,7 +105,7 @@ export function navigateToChannelDetails(channelId, screenIndex, source) {
   }
   const tmpResult3 = SwipeToMemberListUtils;
   if (tmpResult3.isSwipeToMemberListEnabledForChannel(channelId)) {
-    const ComponentDispatch = tmp(1108).ComponentDispatch;
+    const ComponentDispatch = tmp(1109).ComponentDispatch;
     const obj2 = { source, channelId, screenIndex };
     ComponentDispatch.dispatch(ComponentActions.SHOW_CHANNEL_DETAILS, obj2);
   } else {

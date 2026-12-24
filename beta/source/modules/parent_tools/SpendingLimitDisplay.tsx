@@ -1,17 +1,17 @@
-// Module ID: 16990
-// Function ID: 16991
+// Module ID: 17417
+// Function ID: 17418
 // Name: SpendingLimitDisplay
-// Dependencies: [8347, 1391, 504, 16892, 6030, 6031, 1113, 2881, 2]
+// Dependencies: [8514, 1394, 504, 17323, 6191, 6192, 1114, 2933, 2]
 // Exports: useSpendingLimitDisplayState, useTeenSpendingLimit
 
-// Module 16990 (SpendingLimitDisplay)
+// Module 17417 (SpendingLimitDisplay)
 import get_initialized from "get initialized" /* 504 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import PriceUtils from "PriceUtils" /* 6030 */;
-import utils_PriceUtils from "utils/PriceUtils" /* 6031 */;
-import SpendingLimitUtils from "SpendingLimitUtils" /* 16892 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import _modDef2933 from "module_2933" /* 2933 */;
+import PriceUtils from "PriceUtils" /* 6191 */;
+import utils_PriceUtils from "utils/PriceUtils" /* 6192 */;
+import SpendingLimitUtils from "SpendingLimitUtils" /* 17323 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8514 */;
 import size from "module_2" /* 2 */;
 
 let spendingLimit;
@@ -47,9 +47,9 @@ function getSpendingLimitDisplayState(currency, arg1) {
       const diff = currency.amount - arg1;
       if (diff <= 10 * 10 ** num) {
         const obj4 = { kind: "close-to-limit", monthlyText: formatRateResult, remainingText: formatToPlainString(prop, obj6) };
-        const intl = tmp11(1113).intl;
+        const intl = tmp11(1114).intl;
         formatToPlainString = intl.formatToPlainString;
-        prop = _modDef2881["+Q+bU1"];
+        prop = _modDef2933["+Q+bU1"];
         let obj5;
         const formatPrice2 = PriceUtils.formatPrice;
         PriceUtils;

@@ -1,16 +1,16 @@
-// Module ID: 17304
-// Function ID: 17305
+// Module ID: 17727
+// Function ID: 17728
 // Name: QuestGameLogotype
-// Dependencies: [32, 19, 17, 21, 5779, 5244, 575, 1659, 5773, 8109, 5958, 2]
+// Dependencies: [32, 19, 17, 21, 5940, 5396, 575, 7790, 1662, 5934, 8274, 6119, 2]
 
-// Module 17304 (QuestGameLogotype)
+// Module 17727 (QuestGameLogotype)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import springPresets from "springPresets" /* 5779 */;
+import springPresets from "springPresets" /* 5940 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -20,19 +20,19 @@ let obj3;
 const jsx = Fragment.jsx;
 let obj = { overshootClamping: true };
 const merged = Object.assign(springPresets.springSlow);
-const obj2 = { logo: obj3 };
+let obj2 = { logo: obj3 };
 obj3 = { marginBottom: nativeDefault.space.PX_4 };
 let closure_9 = createStyles.createStyles(obj2);
 let closure_10 = { code: "(function QuestGameLogotypeTsx1(){let[withSpring,logoDimensionStyles,SPRING_CONFIG]=this.__closure;return{opacity:withSpring(logoDimensionStyles==null?0:1,SPRING_CONFIG,'animate-always')};})" };
 const memoResult = react.memo(function QuestGameLogotype(assetUrl) {
-  let items6;
   let items7;
-  let obj5;
+  let items8;
+  let obj6;
   let tmp10;
   let tmp11;
   let tmp12;
-  let tmp15Result;
-  let tmp9;
+  let tmp13;
+  let tmp16Result;
   assetUrl = assetUrl.assetUrl;
   let num = assetUrl.width;
   if (num === undefined) {
@@ -44,11 +44,13 @@ const memoResult = react.memo(function QuestGameLogotype(assetUrl) {
   const onError = assetUrl.onError;
   const style = assetUrl.style;
   let tmp = closure_9();
-  obj = maxHeight;
-  const tmp2 = maxWidth(maxHeight.useState(null), 2);
-  const first = tmp2[0];
-  let closure_6 = tmp2[1];
-  const items = [first, num, height, maxWidth, maxHeight];
+  obj = assetUrl(height[7]);
+  const items = [assetUrl];
+  const tmp4 = maxWidth(obj.useRecyclingState(null, items), 2);
+  const first = tmp4[0];
+  const tmp6 = tmp4[1];
+  size = tmp6;
+  const items1 = [first, num, height, maxWidth, maxHeight];
   const memo = maxHeight.useMemo(() => {
     size = first;
     if (null != first) {
@@ -72,28 +74,32 @@ const memoResult = react.memo(function QuestGameLogotype(assetUrl) {
       }
       return size2;
     }
-  }, items);
-  const items1 = [assetUrl];
+  }, items1);
+  const items2 = [assetUrl, tmp6];
   const effect = maxHeight.useEffect(() => {
-    metroRequire = metroRequire.getSize(assetUrl, (width, height) => {
-      const tmp = width > 0 && height > 0;
+    let c0 = false;
+    size = size.getSize(c0, (width, height) => {
+      const tmp = !c0 && width > 0 && height > 0;
       if (tmp) {
         size = { width, height };
-        closure_1_6(size);
+        closure_6(size, true);
       }
     });
-  }, items1);
-  const tmp6 = assetUrl;
-  const items2 = [closure_10, , , ];
-  const useAnimatedStyle = assetUrl(height[7]).useAnimatedStyle;
-  assetUrl(height[7]);
-  items2[1] = assetUrl(height[8]).withSpring;
-  items2[2] = memo;
-  items2[3] = obj;
+    return () => {
+      c0 = true;
+    };
+  }, items2);
+  const items3 = [closure_10, , , ];
+  const useAnimatedStyle = assetUrl(height[8]).useAnimatedStyle;
+  assetUrl(height[8]);
+  items3[1] = assetUrl(height[9]).withSpring;
+  items3[2] = memo;
+  items3[3] = obj;
   let c0;
   let c1;
   let c2;
-  [tmp9, tmp10, tmp11, tmp12] = items2;
+  [tmp10, tmp11, tmp12, tmp13] = items3;
+  const obj2 = maxHeight;
   class QuestGameLogotypeTsx1 {
     constructor() {
       num = 1;
@@ -105,28 +111,28 @@ const memoResult = react.memo(function QuestGameLogotype(assetUrl) {
       return obj;
     }
   }
-  const items3 = [tmp10, tmp11, tmp12];
-  QuestGameLogotypeTsx1.__closure = items3;
+  const items4 = [tmp11, tmp12, tmp13];
+  QuestGameLogotypeTsx1.__closure = items4;
   QuestGameLogotypeTsx1.__workletHash = 2309549072991;
-  QuestGameLogotypeTsx1.__initData = tmp9;
-  const items4 = [assetUrl];
+  QuestGameLogotypeTsx1.__initData = tmp10;
+  const items5 = [assetUrl];
   const animatedStyle = useAnimatedStyle(QuestGameLogotypeTsx1);
-  const memo1 = obj.useMemo(() => assetUrl.endsWith(".svg"), items4);
-  const items5 = [animatedStyle, style];
-  const View = num(tmp7[7]).View;
-  const tmp16 = num;
+  const memo1 = obj2.useMemo(() => assetUrl.endsWith(".svg"), items5);
+  const items6 = [animatedStyle, style];
+  const View = num(tmp3[8]).View;
+  const tmp17 = num;
   if (memo1) {
-    const obj3 = { style: items6, children: null };
-    items6 = [memo, tmp.logo];
-    size = { height: "100%", width: "100%", uri: assetUrl, onError };
-    tmp15Result = tmp15(first, obj3);
-  } else {
-    const obj4 = { source: obj5, style: items7, onError };
+    const obj4 = { style: items7, children: null };
     items7 = [memo, tmp.logo];
-    obj5 = { uri: assetUrl };
-    tmp15Result = tmp15(tmp16(tmp7[10]), obj4);
+    size = { height: "100%", width: "100%", uri: assetUrl, onError };
+    tmp16Result = tmp16(first, obj4);
+  } else {
+    const obj5 = { source: obj6, style: items8, onError };
+    items8 = [memo, tmp.logo];
+    obj6 = { uri: assetUrl };
+    tmp16Result = tmp16(tmp17(tmp3[11]), obj5);
   }
-  return <View style={items5}>{tmp15Result}</View>;
+  return <View style={items6}>{tmp16Result}</View>;
 });
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/quests/native/QuestGameLogotype.tsx");

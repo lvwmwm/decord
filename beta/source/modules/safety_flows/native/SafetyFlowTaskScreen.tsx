@@ -1,18 +1,18 @@
-// Module ID: 21089
-// Function ID: 21090
+// Module ID: 21428
+// Function ID: 21429
 // Name: SafetyFlowTaskScreen
-// Dependencies: [19, 21, 5244, 8048, 8050, 5761, 5762, 12367, 21087, 13894, 2]
+// Dependencies: [19, 21, 5396, 8213, 8215, 5922, 5923, 12783, 21426, 14295, 2]
 // Exports: default
 
-// Module 21089 (SafetyFlowTaskScreen)
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ModalScreen2 from "ModalScreen" /* 8048 */;
-import ModalContent2 from "ModalContent" /* 8050 */;
-import LogOutDisclaimerDefault from "LogOutDisclaimer" /* 21087 */;
+// Module 21428 (SafetyFlowTaskScreen)
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import ModalScreen2 from "ModalScreen" /* 8213 */;
+import ModalContent2 from "ModalContent" /* 8215 */;
+import LogOutDisclaimerDefault from "LogOutDisclaimer" /* 21426 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -58,14 +58,14 @@ export default function SafetyFlowTaskScreen(title) {
   let tmp7Result = null != subtitle;
   if (tmp7Result) {
     const obj2 = { variant: "body-md/medium", color: subtitleColor, style: tmp2.header, children: subtitle };
-    tmp7Result = tmp7(tmp4(5762).Text, obj2);
+    tmp7Result = tmp7(tmp4(5923).Text, obj2);
   }
   const obj3 = { children: items1 };
   items[2] = tmp7Result;
   items1 = [React3(Stack, { align: "center", justify: "center", spacing: 8, children: items }), children];
   const children1 = [React3(ModalContent, obj3), ];
   if (undefined === footer) {
-    const ModalFooter = tmp4(12367).ModalFooter;
+    const ModalFooter = tmp4(12783).ModalFooter;
     if (withLogout) {
       withLogout = tmp7(LogOutDisclaimerDefault, {});
     }
@@ -73,7 +73,7 @@ export default function SafetyFlowTaskScreen(title) {
     let tmp7Result2 = null != action;
     if (tmp7Result2) {
       const obj4 = { variant: "primary", text: action, onPress: onAction, loading: submitting };
-      tmp7Result2 = tmp7(tmp4(13894).ModalActionButton, obj4);
+      tmp7Result2 = tmp7(tmp4(14295).ModalActionButton, obj4);
     }
     const obj5 = { children: items3 };
     items3[1] = tmp7Result2;

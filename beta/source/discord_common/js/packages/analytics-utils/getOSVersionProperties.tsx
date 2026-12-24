@@ -1,10 +1,10 @@
-// Module ID: 1354
-// Function ID: 1355
+// Module ID: 1356
+// Function ID: 1357
 // Name: getOSVersionProperties
 // Dependencies: [2]
 // Exports: getDesktopOSVersionProperties, getNativeOSVersionProperties
 
-// Module 1354 (getOSVersionProperties)
+// Module 1356 (getOSVersionProperties)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/analytics-utils/getOSVersionProperties.tsx");

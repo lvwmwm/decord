@@ -1,18 +1,18 @@
-// Module ID: 17480
-// Function ID: 17481
+// Module ID: 17906
+// Function ID: 17907
 // Name: SettingsAppearanceChannelRowItem
-// Dependencies: [19, 17, 1071, 21, 5244, 575, 1188, 10058, 5762, 2]
+// Dependencies: [19, 17, 1071, 21, 5396, 575, 1189, 10251, 5923, 2]
 // Exports: default
 
-// Module 17480 (SettingsAppearanceChannelRowItem)
+// Module 17906 (SettingsAppearanceChannelRowItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import GroupDMAvatar from "GroupDMAvatar" /* 10058 */;
+import GroupDMAvatar from "GroupDMAvatar" /* 10251 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import native_mod from "native" /* 1188 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import native_mod from "native" /* 1189 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_4;
@@ -95,14 +95,14 @@ export default function ChannelRowItem(isUnread) {
   items3 = [, ];
   const obj6 = { style: tmp2.channelItemContent, children: items4 };
   const obj8 = { animated: true, style: flag ? animatedStyles.textNormal : animatedStyles.textMuted, variant: "heading-sm/semibold", children: title };
-  items3[0] = React3(tmp6(5762).Text, obj8);
+  items3[0] = React3(tmp6(5923).Text, obj8);
   const obj9 = { animated: true, style: animatedStyles.textMuted, variant: "body-xs/medium", children: timestamp };
-  items3[1] = React3(tmp6(5762).Text, obj9);
+  items3[1] = React3(tmp6(5923).Text, obj9);
   items4 = [hasOwnProperty(View, obj7), ];
   let tmp5Result2 = null;
   if (null != preview) {
     const obj10 = { animated: true, style: flag ? animatedStyles.textNormal : animatedStyles.textMuted, variant: "heading-sm/medium", lineClamp: 1, children: preview };
-    tmp5Result2 = tmp5(tmp6(5762).Text, obj10);
+    tmp5Result2 = tmp5(tmp6(5923).Text, obj10);
   }
   items4[1] = tmp5Result2;
   items1[2] = hasOwnProperty(View, obj6);

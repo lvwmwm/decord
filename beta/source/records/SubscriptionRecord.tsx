@@ -1,18 +1,18 @@
-// Module ID: 2186
-// Function ID: 2187
+// Module ID: 2189
+// Function ID: 2190
 // Name: SubscriptionRecord
-// Dependencies: [1409, 2187, 2188, 2189, 1071, 2191, 1391, 2192, 38, 1381, 2193, 2114, 2]
+// Dependencies: [1412, 2190, 2191, 2192, 1071, 2194, 1394, 2195, 38, 1383, 2196, 2117, 2]
 
-// Module 2186 (SubscriptionRecord)
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
-import PremiumSubscription from "PremiumSubscription" /* 2192 */;
-import Record from "Record" /* 1409 */;
-import SubscriptionActiveDiscountRecord from "SubscriptionActiveDiscountRecord" /* 2187 */;
-import GooglePlayPriceChangeRecord from "GooglePlayPriceChangeRecord" /* 2188 */;
-import InvoiceRecord from "InvoiceRecord" /* 2189 */;
+// Module 2189 (SubscriptionRecord)
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
+import PremiumSubscription from "PremiumSubscription" /* 2195 */;
+import Record from "Record" /* 1412 */;
+import SubscriptionActiveDiscountRecord from "SubscriptionActiveDiscountRecord" /* 2190 */;
+import GooglePlayPriceChangeRecord from "GooglePlayPriceChangeRecord" /* 2191 */;
+import InvoiceRecord from "InvoiceRecord" /* 2192 */;
 import Constants from "Constants" /* 1071 */;
-import BillingConstants from "BillingConstants" /* 2191 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+import BillingConstants from "BillingConstants" /* 2194 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -45,7 +45,7 @@ class SubscriptionRecord extends Record {
       activeDiscount = null;
     }
     tmp6.activeDiscount = activeDiscount;
-    ({ latestInvoice: tmp6.latestInvoice, useStorekitResubscribe: tmp6.useStorekitResubscribe, price: tmp6.price, userId: tmp6.userId, streakStartedAt: tmp6.streakStartedAt, eligiblePaymentGateways: tmp6.eligiblePaymentGateways, priceChange: tmp6.priceChange, giftSubscription: tmp6.giftSubscription } = type);
+    ({ latestInvoice: tmp6.latestInvoice, useStorekitResubscribe: tmp6.useStorekitResubscribe, price: tmp6.price, userId: tmp6.userId, streakStartedAt: tmp6.streakStartedAt, eligiblePaymentGateways: tmp6.eligiblePaymentGateways, priceChange: tmp6.priceChange, giftSubscription: tmp6.giftSubscription, pause: tmp6.pause } = type);
     const renewalMutations = tmp6.renewalMutations;
     let planId = type.items[0].planId;
     let planId2 = null;
@@ -58,7 +58,7 @@ class SubscriptionRecord extends Record {
       tmp9 = basePlanIdForSubscriptionItems;
       const tmp11 = require;
       if (null != renewalMutations) {
-        const tmp11Result = tmp11(2192);
+        const tmp11Result = tmp11(2195);
         const basePlanIdForSubscriptionItems1 = tmp11Result.getBasePlanIdForSubscriptionItems(renewalMutations.items, interval, intervalCount);
         planId2 = basePlanIdForSubscriptionItems1;
         tmp8 = basePlanIdForSubscriptionItems1;
@@ -99,7 +99,7 @@ class SubscriptionRecord extends Record {
     let prop;
     let tmp18;
     let tmp8;
-    const obj = { id: id.id, type: id.type, createdAt: new Date(id.created_at), canceledAt: date1, currentPeriodStart: new Date(id.current_period_start), currentPeriodEnd: new Date(id.current_period_end), status: null, paymentSourceId: null, paymentGateway: null, paymentGatewayPlanId: null, paymentGatewaySubscriptionId: null, trialId: null, trialEndsAt: date4, items: items.map(createSubscriptionItemFromServer), renewalMutations: tmp8, streakStartedAt: date5, currency: id.currency, pauseEndsAt: date6, pauseReason: null, metadata: null, activeDiscount: fromServer, useStorekitResubscribe: null, price: null, userId: null, eligiblePaymentGateways: prop, priceChange: fromServer1, giftSubscription: tmp18 };
+    const obj = { id: id.id, type: id.type, createdAt: new Date(id.created_at), canceledAt: date1, currentPeriodStart: new Date(id.current_period_start), currentPeriodEnd: new Date(id.current_period_end), status: null, paymentSourceId: null, paymentGateway: null, paymentGatewayPlanId: null, paymentGatewaySubscriptionId: null, trialId: null, trialEndsAt: date4, items: items.map(createSubscriptionItemFromServer), renewalMutations: tmp8, streakStartedAt: date5, currency: id.currency, pauseEndsAt: date6, pauseReason: null, metadata: null, activeDiscount: fromServer, useStorekitResubscribe: null, price: null, userId: null, eligiblePaymentGateways: prop, priceChange: fromServer1, giftSubscription: tmp18, pause: id.pause };
     date1 = null;
     new Date(id.created_at);
     const tmp = SubscriptionRecord;

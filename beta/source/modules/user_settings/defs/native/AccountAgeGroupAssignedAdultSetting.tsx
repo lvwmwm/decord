@@ -1,15 +1,15 @@
-// Module ID: 16793
-// Function ID: 16794
+// Module ID: 17223
+// Function ID: 17224
 // Name: AccountAgeGroupAssignedAdultSetting
-// Dependencies: [8486, 1071, 11884, 1113, 3603, 16794, 16789, 2]
+// Dependencies: [8656, 1071, 12305, 1114, 3717, 17224, 17219, 2]
 
-// Module 16793 (AccountAgeGroupAssignedAdultSetting)
+// Module 17223 (AccountAgeGroupAssignedAdultSetting)
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1113 */;
-import _modDef3603 from "module_3603" /* 3603 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 16794 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+import intl3 from "intl" /* 1114 */;
+import _modDef3717 from "module_3717" /* 3717 */;
+import SettingsConstants from "SettingsConstants" /* 8656 */;
+import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 17224 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -26,7 +26,7 @@ const obj = {
     const intl = intl3.intl;
     const stringResult = intl.string(intl3.t.XxRj7f);
     const intl2 = intl3.intl;
-    return "" + stringResult + " \u2022 " + intl2.string(_modDef3603.FTawSP);
+    return "" + stringResult + " \u2022 " + intl2.string(_modDef3717.FTawSP);
   },
   usePredicate: AgeGroupScreenRowProps.useShowAssignedAdultAgeGroupRow,
   screen: {

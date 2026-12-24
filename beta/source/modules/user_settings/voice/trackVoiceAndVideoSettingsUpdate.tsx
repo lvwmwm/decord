@@ -1,12 +1,12 @@
-// Module ID: 5566
-// Function ID: 5567
+// Module ID: 5715
+// Function ID: 5716
 // Name: trackVoiceAndVideoSettingsUpdate
-// Dependencies: [1071, 1258, 2]
+// Dependencies: [1071, 1259, 2]
 // Exports: default
 
-// Module 5566 (trackVoiceAndVideoSettingsUpdate)
+// Module 5715 (trackVoiceAndVideoSettingsUpdate)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

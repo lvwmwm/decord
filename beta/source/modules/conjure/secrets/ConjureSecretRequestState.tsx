@@ -1,60 +1,32 @@
-// Module ID: 19285
-// Function ID: 19286
+// Module ID: 19611
+// Function ID: 19612
 // Name: ConjureSecretRequestState
-// Dependencies: [32, 19, 1113, 4381, 7808, 2]
-// Exports: markMcpSecretRequestSaved, secretRequestStatuses, unmarkMcpSecretRequestSaved, useSecretRequestStatusChanged
+// Dependencies: [32, 19, 1114, 4497, 7976, 2]
+// Exports: secretRequestStatuses, useSecretRequestStatusChanged
 
-// Module 19285 (ConjureSecretRequestState)
-import intl3 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import conjureChatTurns from "conjureChatTurns" /* 7808 */;
+// Module 19611 (ConjureSecretRequestState)
+import intl3 from "intl" /* 1114 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import conjureChatTurns from "conjureChatTurns" /* 7976 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
-let map, set2;
+let map, set, set2;
 
 function isSecretsSavedMessage(content) {
   const str = content.content;
   const trimmed = str.trim();
   const intl = intl3.intl;
-  let tmp5 = trimmed === intl.string(_modDef4381.UGqnoV);
+  let tmp5 = trimmed === intl.string(_modDef4497.UGqnoV);
   if (!tmp5) {
     const intl2 = intl3.intl;
-    tmp5 = trimmed === intl2.string(_modDef4381.sMQt5O);
+    tmp5 = trimmed === intl2.string(_modDef4497.sMQt5O);
   }
   return tmp5;
 }
-function isSavedMcpCard(secretRequest) {
-  secretRequest = secretRequest.secretRequest;
-  let over_mcp;
-  if (secretRequest != null) {
-    over_mcp = secretRequest.over_mcp;
-  }
-  let tmp2 = true === over_mcp;
-  if (tmp2) {
-    let tmp3 = true !== secretRequest.finished;
-    if (!tmp3) {
-      const hasItem = null != secretRequest.request_id && set.has(secretRequest.request_id);
-      tmp3 = hasItem;
-    }
-    tmp2 = tmp3;
-  }
-  return tmp2;
-}
-let set = new Set();
 let result = size.fileFinishedImporting("modules/conjure/secrets/ConjureSecretRequestState.tsx");
 
-export function markMcpSecretRequestSaved(request_id) {
-  if (null != request_id) {
-    set.add(request_id);
-  }
-}
-export function unmarkMcpSecretRequestSaved(request_id) {
-  if (null != request_id) {
-    set.delete(request_id);
-  }
-}
 export function secretRequestStatuses(memo, secrets) {
   let set1 = null;
   if (null != secrets) {
@@ -91,39 +63,39 @@ export function secretRequestStatuses(memo, secrets) {
             flag3 = flag;
             flag4 = flag2;
             if (obj3.turnSettled(tmp4)) {
-              let tmp10 = flag;
-              if (!tmp10) {
-                tmp10 = isSavedMcpCard(tmp4);
-              }
-              if (tmp10) {
-                if (null == set1) {
-                  let result = map.set(tmp4.render_id, "pending");
-                  let tmp17 = fields[Symbol.iterator]();
-                  flag3 = false;
-                  flag4 = true;
-                  while (tmp17 !== undefined) {
-                    let addResult = set2.add(tmp19.name);
-                    continue;
-                  }
-                }
-              }
-              if (tmp10) {
-                if (null != set1) {
-                  if (fields.every((name) => set1.has(name.name))) {
-                    let result1 = map.set(tmp4.render_id, "received");
-                  }
-                }
-              }
-              set = map.set;
-              let render_id = tmp4.render_id;
-              if (flag2) {
-                let str = "inactive";
-                if (fields.some((name) => set2.has(name.name))) {
-                  str = "superseded";
-                }
-                let result2 = set(render_id, str);
+              if (tmp4.setupRequestCanceled) {
+                let result = map.set(tmp4.render_id, "canceled");
               } else {
-                let result3 = set(render_id, "open");
+                if (flag) {
+                  if (null == set1) {
+                    let result1 = map.set(tmp4.render_id, "pending");
+                  }
+                }
+                if (flag) {
+                  if (null != set1) {
+                    if (fields.every((name) => set1.has(name.name))) {
+                      let result2 = map.set(tmp4.render_id, "received");
+                    }
+                  }
+                }
+                set = map.set;
+                let render_id = tmp4.render_id;
+                if (flag2) {
+                  let str = "inactive";
+                  if (fields.some((name) => set2.has(name.name))) {
+                    str = "superseded";
+                  }
+                  let result3 = set(render_id, str);
+                } else {
+                  let result4 = set(render_id, "open");
+                }
+              }
+              let tmp16 = fields[Symbol.iterator]();
+              flag3 = false;
+              flag4 = true;
+              while (tmp16 !== undefined) {
+                let addResult = set2.add(tmp18.name);
+                continue;
               }
             }
           }

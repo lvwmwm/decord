@@ -1,34 +1,35 @@
-// Module ID: 16971
-// Function ID: 16972
+// Module ID: 17398
+// Function ID: 17399
 // Name: FamilyCenterModalDataTooltip
-// Dependencies: [19, 17, 8348, 21, 6796, 12615, 5956, 15244, 6798, 8091, 5980, 12617, 5244, 575, 5762, 12613, 1113, 2881, 12614, 8411, 8048, 8050, 12367, 5776, 5809, 6885, 12164, 2]
+// Dependencies: [19, 17, 8515, 21, 6959, 13078, 6117, 15583, 6961, 8256, 6141, 13080, 5396, 575, 5923, 13076, 1114, 2933, 13077, 8578, 8581, 8213, 8215, 12783, 5937, 5971, 7048, 12621, 2]
 // Exports: default
 
-// Module 16971 (FamilyCenterModalDataTooltip)
+// Module 17398 (FamilyCenterModalDataTooltip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1113 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import FriendsIcon from "FriendsIcon" /* 5956 */;
-import ClockIcon from "ClockIcon" /* 5980 */;
-import ChatIcon from "ChatIcon" /* 6796 */;
-import ThreadIcon from "ThreadIcon" /* 6798 */;
-import CreditCardIcon from "CreditCardIcon" /* 8091 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8348 */;
-import Modal2 from "Modal" /* 12164 */;
-import useIsParentExperienceDefault from "useIsParentExperience" /* 12614 */;
-import PhoneIcon from "PhoneIcon" /* 12615 */;
-import GiftIcon from "GiftIcon" /* 12617 */;
-import ServerGridIcon from "ServerGridIcon" /* 15244 */;
+import intl4 from "intl" /* 1114 */;
+import _modDef2933 from "module_2933" /* 2933 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import FriendsIcon from "FriendsIcon" /* 6117 */;
+import ClockIcon from "ClockIcon" /* 6141 */;
+import ChatIcon from "ChatIcon" /* 6959 */;
+import ThreadIcon from "ThreadIcon" /* 6961 */;
+import CreditCardIcon from "CreditCardIcon" /* 8256 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8515 */;
+import useSubscriptionParentalConsentEnabledDefault from "useSubscriptionParentalConsentEnabled" /* 8578 */;
+import Modal2 from "Modal" /* 12621 */;
+import useIsParentExperienceDefault from "useIsParentExperience" /* 13077 */;
+import PhoneIcon from "PhoneIcon" /* 13078 */;
+import GiftIcon from "GiftIcon" /* 13080 */;
+import ServerGridIcon from "ServerGridIcon" /* 15583 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require;
+let _require, importDefault;
 
 let GIFTS;
 let GUILD_ADD;
@@ -69,6 +70,7 @@ function Row(arg0) {
 function FamilyCenterModalDataTooltipScreen() {
   let Button;
   let closure_0;
+  let closure_1;
   let intl3;
   let items;
   let items1;
@@ -78,10 +80,11 @@ function FamilyCenterModalDataTooltipScreen() {
   const tmp2 = require("useAgeSpecificText");
   const useAgeSpecificText = tmp2.useAgeSpecificText;
   const intl = require("intl").intl;
-  const stringResult = intl.string(_modDef2881.n6LOrh);
+  const stringResult = intl.string(_modDef2933.n6LOrh);
   const intl2 = require("intl").intl;
-  const ageSpecificText = useAgeSpecificText(stringResult, intl2.string(_modDef2881.JNLpDZ));
+  const ageSpecificText = useAgeSpecificText(stringResult, intl2.string(_modDef2933.JNLpDZ));
   _require = useIsParentExperienceDefault();
+  importDefault = useSubscriptionParentalConsentEnabledDefault();
   obj = require("FamilyCenterUtils");
   const sortedActivityTypeConfigs = obj.getSortedActivityTypeConfigs();
   let obj2 = { children: items1 };
@@ -96,7 +99,7 @@ function FamilyCenterModalDataTooltipScreen() {
     let tmp;
     let tooltipDescription;
     [tmp, obj] = item;
-    const obj2 = { IconComponent: obj[tmp], header: obj.tooltipHeader(), description: tooltipDescription(closure_0) };
+    const obj2 = { IconComponent: obj[tmp], header: obj.tooltipHeader(), description: tooltipDescription(closure_0, closure_1) };
     tooltipDescription = obj.tooltipDescription;
     return hasOwnProperty(Row, obj2, tmp);
   });

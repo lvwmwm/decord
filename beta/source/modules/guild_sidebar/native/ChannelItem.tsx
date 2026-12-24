@@ -1,28 +1,28 @@
-// Module ID: 18419
-// Function ID: 18420
+// Module ID: 18848
+// Function ID: 18849
 // Name: ChannelItem
-// Dependencies: [109, 19, 17, 5623, 5186, 1389, 1071, 5100, 6101, 21, 5244, 575, 6103, 13385, 1416, 5958, 18420, 6800, 6755, 504, 1188, 6738, 18421, 5858, 1099, 2]
+// Dependencies: [109, 19, 17, 5784, 5338, 1392, 1071, 5254, 6264, 21, 5396, 575, 6266, 13790, 1419, 6119, 18849, 6963, 6918, 504, 1189, 6901, 18850, 6020, 1100, 2]
 
-// Module 18419 (ChannelItem)
+// Module 18848 (ChannelItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import router_utils from "router_utils" /* 1099 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import ChannelConstants from "ChannelConstants" /* 5100 */;
-import ReadStateConstants from "ReadStateConstants" /* 6101 */;
-import LegacyTokens from "LegacyTokens" /* 6103 */;
-import utils_ChannelUtils from "utils/ChannelUtils" /* 6755 */;
-import BookCheckIcon2 from "BookCheckIcon" /* 6800 */;
-import BaseChannelItem from "BaseChannelItem" /* 13385 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18420 */;
+import router_utils from "router_utils" /* 1100 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import ChannelConstants from "ChannelConstants" /* 5254 */;
+import ReadStateConstants from "ReadStateConstants" /* 6264 */;
+import LegacyTokens from "LegacyTokens" /* 6266 */;
+import utils_ChannelUtils from "utils/ChannelUtils" /* 6918 */;
+import BookCheckIcon2 from "BookCheckIcon" /* 6963 */;
+import BaseChannelItem from "BaseChannelItem" /* 13790 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18849 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import UserStore from "UserStore" /* 1389 */;
+import PresenceStore from "PresenceStore" /* 5784 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -94,7 +94,7 @@ function ChannelIcon(arg0) {
       const tmp5 = importDefault;
       if (null != channelIconSource) {
         const obj5 = { style: tmp.groupDmAvatar, source: channelIconSource };
-        return map1(tmp5(5958), obj5);
+        return map1(tmp5(6119), obj5);
       }
     }
     if (tmp2) {
@@ -113,7 +113,7 @@ function ChannelIcon(arg0) {
     }
     const obj8 = { mode: tmp3, source: tmp13, isChannelLive, style: channelIconLive };
     channelIconLive = undefined;
-    const BaseChannelIcon = tmp10(13385).BaseChannelIcon;
+    const BaseChannelIcon = tmp10(13790).BaseChannelIcon;
     const tmp17 = map1;
     if (isChannelLive) {
       channelIconLive = tmp.channelIconLive;
@@ -148,8 +148,8 @@ function DMChannelIcon(userId) {
     return obj;
   }, items3);
   ({ status, isMobileOnline, isVROnline } = stateFromStoresObject);
-  const obj3 = { user: stateFromStores, guildId: "Button", size: userId(1188).AvatarSizes.XSMALL_20, style: tmp.dmAvatar, status, isMobileOnline, isVROnline, statusStyle: items4 };
-  const Avatar = userId(1188).Avatar;
+  const obj3 = { user: stateFromStores, guildId: "Button", size: userId(1189).AvatarSizes.XSMALL_20, style: tmp.dmAvatar, status, isMobileOnline, isVROnline, statusStyle: items4 };
+  const Avatar = userId(1189).Avatar;
   items4 = [tmp.avatarStatus, ];
   const tmp4 = closure_13;
   if (avatarStatusSelected) {

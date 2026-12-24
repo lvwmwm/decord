@@ -1,21 +1,21 @@
-// Module ID: 5844
-// Function ID: 5845
+// Module ID: 6006
+// Function ID: 6007
 // Name: GuildLimitedAccessInfoAlert
-// Dependencies: [19, 5115, 5845, 1071, 21, 5244, 5846, 575, 1113, 5794, 1188, 5762, 2]
+// Dependencies: [19, 5260, 6007, 1071, 21, 5396, 6008, 575, 1114, 5955, 1189, 5923, 2]
 // Exports: default
 
-// Module 5844 (GuildLimitedAccessInfoAlert)
+// Module 6006 (GuildLimitedAccessInfoAlert)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl4 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import AlertDefault from "Alert" /* 5794 */;
-import GuildLimitedAccessConstants from "GuildLimitedAccessConstants" /* 5845 */;
+import intl4 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import AlertDefault from "Alert" /* 5955 */;
+import GuildLimitedAccessConstants from "GuildLimitedAccessConstants" /* 6007 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildStore from "GuildStore" /* 5260 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import TextStyles from "TextStyles" /* 5846 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import TextStyles from "TextStyles" /* 6008 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -46,15 +46,15 @@ export default function GuildLimitedAccessInfoAlert(arg0) {
   let formatResult1 = formatResult;
   const tmp4 = helpdeskArticle;
   if (null != guild) {
-    const intl2 = tmp2(1113).intl;
+    const intl2 = tmp2(1114).intl;
     const obj2 = { guildName: guild.name, helpdeskArticle: tmp4 };
-    formatResult1 = intl2.format(tmp2(1113).t.jn0Xyx, obj2);
+    formatResult1 = intl2.format(tmp2(1114).t.jn0Xyx, obj2);
   }
   const obj3 = { onClose, children: items };
   const obj4 = { style: tmp.header, children: intl3.string(intl4.t.kJwpBW) };
   const tmp8 = AlertDefault;
-  const LegacyText = tmp2(1188).LegacyText;
-  intl3 = tmp2(1113).intl;
+  const LegacyText = tmp2(1189).LegacyText;
+  intl3 = tmp2(1114).intl;
   items = [hasOwnProperty(LegacyText, obj4), ];
   const obj5 = { style: tmp.text, variant: "body-md/medium", children: formatResult1 };
   items[1] = hasOwnProperty(Text_Text.Text, obj5);

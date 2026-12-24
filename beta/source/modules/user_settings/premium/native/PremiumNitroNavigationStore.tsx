@@ -1,10 +1,10 @@
-// Module ID: 10361
-// Function ID: 10362
+// Module ID: 10555
+// Function ID: 10556
 // Name: PremiumNitroNavigationStore
-// Dependencies: [5831, 2]
+// Dependencies: [5993, 2]
 
-// Module 10361 (PremiumNitroNavigationStore)
-import ZustandStore from "ZustandStore" /* 5831 */;
+// Module 10555 (PremiumNitroNavigationStore)
+import ZustandStore from "ZustandStore" /* 5993 */;
 import size from "module_2" /* 2 */;
 
 const zustandStore = ZustandStore.createZustandStore(() => ({ scrollToSectionId: "isArray" }));

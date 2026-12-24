@@ -1,18 +1,23 @@
-// Module ID: 18783
-// Function ID: 18784
+// Module ID: 19190
+// Function ID: 19191
 // Name: YouBarNotificationsButton
-// Dependencies: [19, 17, 11613, 17245, 21, 5244, 575, 16609, 1659, 5773, 504, 5673, 11608, 11609, 1113, 9269, 18780, 8106, 1188, 5416, 2]
+// Dependencies: [19, 17, 12033, 17668, 21, 5396, 575, 17036, 1662, 5934, 504, 5834, 12028, 12029, 19098, 7859, 5542, 1114, 9460, 19187, 8271, 1189, 2]
 
-// Module 18783 (YouBarNotificationsButton)
+// Module 19190 (YouBarNotificationsButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useNotificationsTabBadgeDefault from "useNotificationsTabBadge" /* 16609 */;
+import RootNavigationRef from "RootNavigationRef" /* 5542 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19098 */;
 import react from "react" /* 19 */;
-import SavedMessagesStore from "SavedMessagesStore" /* 11613 */;
-import YouBarConstants from "YouBarConstants" /* 17245 */;
+import SavedMessagesStore from "SavedMessagesStore" /* 12033 */;
+import YouBarConstants from "YouBarConstants" /* 17668 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
+
+const require = globalThis.__r;
+let _require, importDefault;
 
 let YOU_BAR_BUTTON_ICON_SIZE;
 let c9;
@@ -20,17 +25,17 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let obj2;
-let tmp2;
-const _modDef1659 = tmp2(1659);
 let View = react_native.View;
 ({ YOU_BAR_SPRING_CONFIG: metroRequire, YOU_BAR_BUTTON_HIT_SLOP: metroImportDefault, YOU_BAR_BUTTON_ICON_SIZE } = YouBarConstants);
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);
 let obj = { icon: { width: YOU_BAR_BUTTON_ICON_SIZE, height: YOU_BAR_BUTTON_ICON_SIZE }, iconContainer: { display: "flex", flexDirection: "row", alignItems: "center" }, overdueReminderDot: obj2 };
 obj2 = { backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_NOTIFICATION };
 let closure_10 = createStyles.createStyles(obj);
-let closure_11 = { code: "(function YouBarNotificationsButtonTsx1(){let[withSpring,badgeCount,YOU_BAR_SPRING_CONFIG,tokens]=this.__closure;return{transform:[{scaleX:withSpring(badgeCount>0?1:0,YOU_BAR_SPRING_CONFIG)}],marginLeft:withSpring(badgeCount>0?tokens.space.PX_4:0,YOU_BAR_SPRING_CONFIG),opacity:withSpring(badgeCount>0?1:0,YOU_BAR_SPRING_CONFIG)};})" };
+let closure_11 = { code: "(function YouBarNotificationsButtonTsx1(){let[withSpring,badgeCount,YOU_BAR_SPRING_CONFIG,workletTokensSpacePx4]=this.__closure;return{transform:[{scaleX:withSpring(badgeCount>0?1:0,YOU_BAR_SPRING_CONFIG)}],marginLeft:withSpring(badgeCount>0?workletTokensSpacePx4:0,YOU_BAR_SPRING_CONFIG),opacity:withSpring(badgeCount>0?1:0,YOU_BAR_SPRING_CONFIG)};})" };
 const memoResult = react.memo(function YouBarNotificationsButton(hasNameplate) {
-  let items4;
+  let badgeCount;
+  let hasDotBadge;
+  let items7;
   let obj5;
   let overdueMessageReminderCount;
   let str;
@@ -41,21 +46,26 @@ const memoResult = react.memo(function YouBarNotificationsButton(hasNameplate) {
   let tmp8;
   let tmp9;
   hasNameplate = hasNameplate.hasNameplate;
-  let onLongPress;
-  const tmp = closure_10();
-  const value = useNotificationsTabBadgeDefault().value;
+  importDefault = undefined;
+  let callback;
+  let callback1;
+  let tmp = closure_10();
+  const value = require("useNotificationsTabBadge")().value;
+  _require = value;
+  const PX_4 = require("native").space.PX_4;
   let items = [closure_11, , , , ];
-  const useAnimatedStyle = onLongPress(1659).useAnimatedStyle;
-  onLongPress(1659);
-  items[1] = onLongPress(5773).withSpring;
+  const useAnimatedStyle = require("module_1662").useAnimatedStyle;
+  require("module_1662");
+  items[1] = require("spring/spring").withSpring;
   items[2] = value;
   items[3] = closure_6;
-  items[4] = nativeDefault;
-  let c0;
+  items[4] = PX_4;
+  _require = undefined;
   let c1;
   let c2;
   let c3;
   [tmp6, tmp7, tmp8, tmp9, tmp10] = items;
+  const tmp2 = importDefault;
   class YouBarNotificationsButtonTsx1 {
     constructor() {
       let items;
@@ -70,7 +80,7 @@ const memoResult = react.memo(function YouBarNotificationsButton(hasNameplate) {
       num2 = 0;
       ({ scaleX: _undefined(num, c2) });
       if (c1 > 0) {
-        num2 = _undefined.space.PX_4;
+        num2 = c3;
       }
       num3 = 0;
       if (c1 > 0) {
@@ -81,67 +91,72 @@ const memoResult = react.memo(function YouBarNotificationsButton(hasNameplate) {
   }
   const items1 = [tmp7, tmp8, tmp9, tmp10];
   YouBarNotificationsButtonTsx1.__closure = items1;
-  YouBarNotificationsButtonTsx1.__workletHash = 35233906729;
+  YouBarNotificationsButtonTsx1.__workletHash = 6482947619822;
   YouBarNotificationsButtonTsx1.__initData = tmp6;
   const animatedStyle = useAnimatedStyle(YouBarNotificationsButtonTsx1);
   const items2 = [SavedMessagesStore];
-  const tmp4Result = onLongPress(504);
+  const tmp4Result = require("get initialized");
   const stateFromStores = tmp4Result.useStateFromStores(items2, () => overdueMessageReminderCount.getOverdueMessageReminderCount());
-  onLongPress = react.useCallback(() => {
-    const obj = callback(dependencyMap[11]);
-    const result = obj.triggerHapticFeedback(callback(dependencyMap[11]).HapticFeedbackTypes.SOFT);
-    const obj2 = callback(dependencyMap[12]);
-    obj2.showForLaterModal(callback(dependencyMap[13]).SavedMessageSortTypes.BOOKMARK);
+  importDefault = tmp13;
+  callback = callback1.useCallback(() => {
+    const obj = badgeCount(callback[11]);
+    const result = obj.triggerHapticFeedback(badgeCount(callback[11]).HapticFeedbackTypes.SOFT);
+    const obj2 = badgeCount(callback[12]);
+    obj2.showForLaterModal(badgeCount(callback[13]).SavedMessageSortTypes.BOOKMARK);
   }, []);
-  const items3 = [onLongPress];
-  const memo = react.useMemo(() => {
+  const items3 = [value, stateFromStores > 0 && 0 === value];
+  callback1 = callback1.useCallback((gesture) => {
+    const obj = { location: AnalyticsLocationDefault.YOU_BAR, button: "notifications", badgeCount, hasDotBadge, gesture };
+    const tmp = trackNavButtonClickedDefault;
+    return tmp(obj);
+  }, items3);
+  const items4 = [callback1];
+  const items5 = [callback1, callback];
+  const callback2 = callback1.useCallback(() => {
+    callback1("tap");
+    const obj = RootNavigationRef;
+    const rootNavigationRef = obj.getRootNavigationRef();
+    if (null != rootNavigationRef) {
+      rootNavigationRef.navigate("notifications", { inNestedNavigator: true });
+    }
+  }, items4);
+  const callback3 = callback1.useCallback(() => {
+    callback1("long_press");
+    callback();
+  }, items5);
+  const items6 = [callback];
+  const memo = callback1.useMemo(() => {
     let intl;
-    const obj = { name: "open-bookmarks", label: intl.string(callback(dependencyMap[14]).t["2pAkDA"]) };
-    intl = callback(dependencyMap[14]).intl;
+    const obj = { name: "open-bookmarks", label: intl.string(badgeCount(callback[17]).t["2pAkDA"]) };
+    intl = badgeCount(callback[17]).intl;
     const items = [obj];
     return items;
   }, []);
-  const callback1 = react.useCallback((nativeEvent) => {
+  const callback4 = callback1.useCallback((nativeEvent) => {
     if ("open-bookmarks" === nativeEvent.nativeEvent.actionName) {
       callback();
     }
-  }, items3);
+  }, items6);
   let obj = { size: "custom", style: tmp.icon, color: str };
   str = undefined;
-  const BellIcon = tmp4(9269).BellIcon;
+  const BellIcon = tmp4(tmp3[18]).BellIcon;
   if (hasNameplate) {
     str = "white";
   }
-  const tmp17Result = closure_8(BellIcon, obj);
-  let intl = tmp4(1113).intl;
-  const formatToPlainStringResult = intl.formatToPlainString(onLongPress(1113).t.kedGua, { count: value });
+  const tmp20Result = closure_8(BellIcon, obj);
+  let intl = tmp4(tmp3[17]).intl;
+  const formatToPlainStringResult = intl.formatToPlainString(require("intl").t.kedGua, { count: value });
   let combined = formatToPlainStringResult;
   if (stateFromStores > 0 && 0 === value) {
-    const intl2 = tmp4(1113).intl;
+    const intl2 = tmp4(tmp3[17]).intl;
     let obj2 = { count: stateFromStores };
     const _HermesInternal = HermesInternal;
-    combined = "" + formatToPlainStringResult + ", " + intl2.formatToPlainString(tmp4(1113).t.yBmFPA, obj2);
+    combined = "" + formatToPlainStringResult + ", " + intl2.formatToPlainString(tmp4(tmp3[17]).t.yBmFPA, obj2);
   }
-  const YouBarButtonContainer = tmp4(18780).YouBarButtonContainer;
-  const obj3 = {
-    accessibilityLabel: combined,
-    accessibilityActions: memo,
-    onAccessibilityAction: callback1,
-    variant: str4,
-    size: "sm",
-    icon: closure_9(View, obj5),
-    onPress() {
-      const obj = callback(dependencyMap[19]);
-      const rootNavigationRef = obj.getRootNavigationRef();
-      if (null != rootNavigationRef) {
-        rootNavigationRef.navigate("notifications", { inNestedNavigator: true });
-      }
-    },
-    onLongPress,
-    hitSlop
-  };
+  const YouBarButtonContainer = tmp4(tmp3[19]).YouBarButtonContainer;
+  const obj3 = { accessibilityLabel: combined, accessibilityActions: memo, onAccessibilityAction: callback4, variant: str4, size: "sm", icon: closure_9(View, obj5), onPress: callback2, onLongPress: callback3, hitSlop };
   str4 = "secondary-overlay";
-  const IconButton = tmp4(8106).IconButton;
+  const IconButton = tmp4(tmp3[20]).IconButton;
   if (!hasNameplate) {
     let str5 = "tertiary";
     if (value > 0) {
@@ -149,14 +164,14 @@ const memoResult = react.memo(function YouBarNotificationsButton(hasNameplate) {
     }
     str4 = str5;
   }
-  obj5 = { style: tmp.iconContainer, children: items4 };
-  items4 = [, ];
+  obj5 = { style: tmp.iconContainer, children: items7 };
+  items7 = [, ];
   const obj4 = { children: closure_8(IconButton, obj3) };
-  const obj6 = { icon: tmp17Result, hasBadge: stateFromStores > 0 && 0 === value, badgeStyle: tmp.overdueReminderDot };
-  items4[0] = closure_8(onLongPress(18780).YouBarButtonIcon, obj6);
-  const obj7 = { style: animatedStyle, children: closure_8(onLongPress(1188).Badge, { value }) };
-  View = _modDef1659.View;
-  items4[1] = closure_8(View, obj7);
+  const obj6 = { icon: tmp20Result, hasBadge: stateFromStores > 0 && 0 === value, badgeStyle: tmp.overdueReminderDot };
+  items7[0] = closure_8(require("YouBarButton").YouBarButtonIcon, obj6);
+  const obj7 = { style: animatedStyle, children: closure_8(require("native").Badge, { value }) };
+  View = tmp2(tmp3[8]).View;
+  items7[1] = closure_8(View, obj7);
   return closure_8(YouBarButtonContainer, obj4);
 });
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/you_bar/YouBarNotificationsButton.tsx");

@@ -1,16 +1,16 @@
-// Module ID: 12978
-// Function ID: 12979
+// Module ID: 13440
+// Function ID: 13441
 // Name: createConversationHeader
-// Dependencies: [8417, 8448, 12979, 1113, 4253, 11582, 2]
+// Dependencies: [8587, 8618, 11287, 1114, 4369, 12002, 2]
 // Exports: default, findConversationHeaderRowIndex
 
-// Module 12978 (createConversationHeader)
-import intl2 from "intl" /* 1113 */;
-import _modDef4253 from "module_4253" /* 4253 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8448 */;
-import computeScrollData from "computeScrollData" /* 11582 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12979 */;
-import RowGeneratorConstants from "RowGeneratorConstants" /* 8417 */;
+// Module 13440 (createConversationHeader)
+import intl2 from "intl" /* 1114 */;
+import _modDef4369 from "module_4369" /* 4369 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8618 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11287 */;
+import computeScrollData from "computeScrollData" /* 12002 */;
+import RowGeneratorConstants from "RowGeneratorConstants" /* 8587 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -21,7 +21,7 @@ const result = size.fileFinishedImporting("modules/conversations/native/createCo
 export default function createConversationHeader(conversationId) {
   let intl;
   let obj2;
-  const obj = { conversationId: conversationId.id, channelId: conversationId.channelId, startMessageId: conversationId.startMessageId, title: conversationId.title, expandIconUrl: obj2.getAssetUriForEmbed(AssetRegistryDefault), expandAccessibilityLabel: intl.string(_modDef4253.pU5Dut) };
+  const obj = { conversationId: conversationId.id, channelId: conversationId.channelId, startMessageId: conversationId.startMessageId, title: conversationId.title, expandIconUrl: obj2.getAssetUriForEmbed(AssetRegistryDefault), expandAccessibilityLabel: intl.string(_modDef4369.pU5Dut) };
   obj2 = renderer_EmbedUtils;
   intl = intl2.intl;
   return obj;

@@ -1,11 +1,11 @@
-// Module ID: 14697
-// Function ID: 14698
+// Module ID: 15086
+// Function ID: 15087
 // Name: restoreEventRecurrence
-// Dependencies: [9158, 2]
+// Dependencies: [9349, 2]
 // Exports: default
 
-// Module 14697 (restoreEventRecurrence)
-import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9158 */;
+// Module 15086 (restoreEventRecurrence)
+import GuildScheduledEventsActionCreatorsDefault from "GuildScheduledEventsActionCreators" /* 9349 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/guild_scheduled_events/restoreEventRecurrence.tsx");

@@ -1,9 +1,9 @@
-// Module ID: 1252
-// Function ID: 1253
+// Module ID: 1253
+// Function ID: 1254
 // Name: ExperimentsConstants
 // Dependencies: [2]
 
-// Module 1252 (ExperimentsConstants)
+// Module 1253 (ExperimentsConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ExperimentsConstants.tsx");

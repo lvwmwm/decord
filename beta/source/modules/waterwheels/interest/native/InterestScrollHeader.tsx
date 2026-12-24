@@ -1,20 +1,20 @@
-// Module ID: 18634
-// Function ID: 18635
+// Module ID: 15749
+// Function ID: 15750
 // Name: InterestScrollHeader
-// Dependencies: [19, 17, 21, 5244, 1659, 1712, 575, 5762, 2]
+// Dependencies: [19, 17, 21, 5396, 1662, 1715, 575, 5923, 2]
 // Exports: InterestCompactTitle, interestHeaderElevation, useInterestScrollHeader
 
-// Module 18634 (InterestScrollHeader)
+// Module 15749 (InterestScrollHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import _mod1712 from "module_1712" /* 1712 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import _mod1715 from "module_1715" /* 1715 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
-const _modDef1659 = _mod1659;
+const _modDef1662 = _mod1662;
 let max, min, tmp2, value, y;
 
 let tmp3;
@@ -43,11 +43,11 @@ export function useInterestScrollHeader(onScroll, sharedValue) {
   let tmp5;
   let tmp6;
   let tmp7;
-  let obj = _mod1659;
+  let obj = _mod1662;
   sharedValue = obj.useSharedValue(0);
   const items = [closure_6, sharedValue, sharedValue, onScroll, ];
-  const useAnimatedScrollHandler = _mod1659.useAnimatedScrollHandler;
-  items[4] = _mod1712.scheduleOnRN;
+  const useAnimatedScrollHandler = _mod1662.useAnimatedScrollHandler;
+  items[4] = _mod1715.scheduleOnRN;
   let c0;
   let c1;
   let c2;
@@ -96,7 +96,7 @@ export function InterestCompactTitle(collapseOffset) {
     num = 160;
   }
   const tmp = closure_5();
-  let obj = _mod1659;
+  let obj = _mod1662;
   const items = [closure_7, scrollY, num];
   let c0;
   let c1;
@@ -117,6 +117,6 @@ export function InterestCompactTitle(collapseOffset) {
   InterestScrollHeaderTsx3.__initData = tmp4;
   const animatedStyle = obj.useAnimatedStyle(InterestScrollHeaderTsx3);
   const items2 = [tmp.normal, animatedStyle];
-  View = _modDef1659.View;
+  View = _modDef1662.View;
   return <View style={tmp.title} collapsable={false}>{null}</View>;
 }

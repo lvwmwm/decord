@@ -1,11 +1,10 @@
-// Module ID: 15496
-// Function ID: 15497
+// Module ID: 15929
+// Function ID: 15930
 // Name: waveTransition
-// Dependencies: [32, 2]
+// Dependencies: [2]
 // Exports: bandArrivalTime, bandDepartureTime, bandEdgesAt, bandGlyphsAt, cellStateAt, charForState, dirtyRangeAt, glyphLayerOpacityAt, glyphRampIndexAt, isResolvedState, pickSlotFaces, shiftedLineFor, slotCountFor, waveArrivalTime
 
-// Module 15496 (waveTransition)
-import _slicedToArray from "_slicedToArray" /* 32 */;
+// Module 15929 (waveTransition)
 import size from "module_2" /* 2 */;
 
 let tmp10;
@@ -30,6 +29,9 @@ let tmp27;
 let tmp28;
 let tmp29;
 let tmp3;
+let tmp30;
+let tmp31;
+let tmp32;
 let tmp4;
 let tmp5;
 let tmp6;
@@ -39,21 +41,21 @@ let tmp9;
 function shiftChar(str, arg1) {
   let fromCharCodeResult;
   const charCodeAtResult = str.charCodeAt(0);
-  if (charCodeAtResult >= closure_4) {
+  if (charCodeAtResult >= closure_3) {
     if (charCodeAtResult <= 90) {
       const _String3 = String;
       fromCharCodeResult = String.fromCharCode(tmp2 + (charCodeAtResult - tmp2 + arg1) % 26);
     }
     return fromCharCodeResult;
   }
-  if (charCodeAtResult >= closure_5) {
+  if (charCodeAtResult >= closure_4) {
     if (charCodeAtResult <= 122) {
       const _String2 = String;
       fromCharCodeResult = String.fromCharCode(tmp3 + (charCodeAtResult - tmp3 + arg1) % 26);
     }
   }
   fromCharCodeResult = str;
-  if (charCodeAtResult >= closure_6) {
+  if (charCodeAtResult >= closure_5) {
     fromCharCodeResult = str;
     if (charCodeAtResult <= 57) {
       const _String = String;
@@ -62,8 +64,9 @@ function shiftChar(str, arg1) {
   }
 }
 const items = [{ offset: 0, span: 0.66, ease: 1.6 }, { offset: 0.08, span: 0.78, ease: 1.6 }, { offset: 0.08, span: 0.9, ease: 7.5 }, { offset: 0.08, span: 0.92, ease: 9 }];
-const items1 = [{ code: "(function bezierAxis_waveTransitionTsx1(progress,controlPoint1,controlPoint2){const remaining=1-progress;return 3*remaining*remaining*progress*controlPoint1+3*remaining*progress*progress*controlPoint2+progress*progress*progress;})" }];
-[tmp2] = items1;
+const items1 = [0.5, 0.5, 0.45, 0.9];
+const items2 = [{ code: "(function bezierAxis_waveTransitionTsx1(progress,controlPoint1,controlPoint2){const remaining=1-progress;return 3*remaining*remaining*progress*controlPoint1+3*remaining*progress*progress*controlPoint2+progress*progress*progress;})" }];
+[tmp2] = items2;
 function bezierAxis(arg0, arg1, arg2) {
   const diff = 1 - arg0;
   const result = 3 * diff;
@@ -71,49 +74,50 @@ function bezierAxis(arg0, arg1, arg2) {
 }
 bezierAxis.__workletHash = 15877266054614;
 bezierAxis.__initData = tmp2;
-const items2 = [{ code: "(function easeTail_waveTransitionTsx2(progress){let[TIME_CURVE,bezierAxis]=this.__closure;if(progress<=0)return 0;if(progress>=1)return 1;const[x1,y1,x2,y2]=TIME_CURVE;let low=0;let high=1;for(let iteration=0;iteration<20;iteration++){const midpoint=(low+high)/2;if(bezierAxis(midpoint,x1,x2)<progress){low=midpoint;}else{high=midpoint;}}return bezierAxis((low+high)/2,y1,y2);})" }, [0.5, 0.5, 0.45, 0.9], bezierAxis];
-[tmp3, tmp4, tmp5] = items2;
+const items3 = [{ code: "(function easeTail_waveTransitionTsx2(progress){let[bezierAxis,TIME_CURVE_X1,TIME_CURVE_X2,TIME_CURVE_Y1,TIME_CURVE_Y2]=this.__closure;if(progress<=0)return 0;if(progress>=1)return 1;let low=0;let high=1;for(let iteration=0;iteration<20;iteration++){const midpoint=(low+high)/2;if(bezierAxis(midpoint,TIME_CURVE_X1,TIME_CURVE_X2)<progress){low=midpoint;}else{high=midpoint;}}return bezierAxis((low+high)/2,TIME_CURVE_Y1,TIME_CURVE_Y2);})" }, bezierAxis, , , , ];
+[arr4[2], arr4[4], arr4[3], arr4[5]] = items1;
+[tmp3, tmp4, tmp5, tmp6, tmp7, tmp8] = items3;
 function easeTail(arg0) {
-  let tmp11;
-  let tmp13;
   let tmp2;
-  let tmp5;
-  let tmp6;
+  let tmp7;
+  let tmp8;
   if (arg0 <= 0) {
     return 0;
-  } else if (arg0 >= 1) {
-    return 1;
   } else {
-    [, tmp11, , tmp13] = c0;
-    let num = 0;
-    let num2 = 1;
-    let num3 = 0;
-    do {
-      let result = (num3 + num2) / 2;
-      tmp2 = _undefined;
-      tmp5 = num3;
-      tmp6 = result;
-      if (_undefined(result, tmp10, tmp12) < arg0) {
-        tmp6 = num2;
-        tmp5 = result;
-      }
-      num = num + 1;
-      num2 = tmp6;
-      num3 = tmp5;
-    } while (num < 20);
-    return tmp2((tmp5 + tmp6) / 2, tmp11, tmp13);
+    let num4 = 0;
+    let num5 = 1;
+    let num6 = 0;
+    if (arg0 >= 1) {
+      return 1;
+    } else {
+      do {
+        let result = (num6 + num5) / 2;
+        tmp2 = _undefined;
+        tmp7 = num6;
+        tmp8 = result;
+        if (_undefined(result, c1, c2) < arg0) {
+          tmp8 = num5;
+          tmp7 = result;
+        }
+        num4 = num4 + 1;
+        num5 = tmp8;
+        num6 = tmp7;
+      } while (num4 < 20);
+      return tmp2((tmp7 + tmp8) / 2, c3, c4);
+    }
   }
 }
-const items3 = [tmp4, tmp5];
-easeTail.__closure = items3;
-easeTail.__workletHash = 16150703563713;
+const items4 = [tmp4, tmp5, tmp6, tmp7, tmp8];
+easeTail.__closure = items4;
+easeTail.__workletHash = 12304525298948;
 easeTail.__initData = tmp3;
-let c3 = "789ABC";
-let closure_4 = "A".charCodeAt(0);
-let closure_5 = "a".charCodeAt(0);
-let closure_6 = "0".charCodeAt(0);
-const items4 = [{ code: "(function waveFrontAt_waveTransitionTsx3(edgeIndex,progress){let[WAVE_SCHEDULE]=this.__closure;const{offset:offset,span:span,ease:ease}=WAVE_SCHEDULE[edgeIndex];const edgeProgress=(progress-offset)/span;if(edgeProgress<=0)return 0;if(edgeProgress>=1)return 1;return edgeProgress**ease;})" }, items];
-[tmp6, tmp7] = items4;
+let c2 = "789ABC";
+const length = items.length;
+let closure_3 = "A".charCodeAt(0);
+let closure_4 = "a".charCodeAt(0);
+let closure_5 = "0".charCodeAt(0);
+const items5 = [{ code: "(function waveFrontAt_waveTransitionTsx3(edgeIndex,progress){let[WAVE_SCHEDULE]=this.__closure;const{offset:offset,span:span,ease:ease}=WAVE_SCHEDULE[edgeIndex];const edgeProgress=(progress-offset)/span;if(edgeProgress<=0)return 0;if(edgeProgress>=1)return 1;return edgeProgress**ease;})" }, items];
+[tmp9, tmp10] = items5;
 function waveFrontAt(arg0, arg1) {
   const ease = tmp.ease;
   const result = (arg1 - tmp.offset) / tmp.span;
@@ -127,12 +131,12 @@ function waveFrontAt(arg0, arg1) {
   }
   return num;
 }
-const items5 = [tmp7];
-waveFrontAt.__closure = items5;
+const items6 = [tmp10];
+waveFrontAt.__closure = items6;
 waveFrontAt.__workletHash = 13583994726522;
-waveFrontAt.__initData = tmp6;
-const items6 = [{ code: "(function glyphLayerOpacityAt_waveTransitionTsx4(progress){let[waveFrontAt,GLYPH_BAND_END_EDGE_INDEX,GLYPH_BAND_START_EDGE_INDEX,GLYPH_FADE_IN_WIDTH,GLYPH_FADE_OUT_WIDTH]=this.__closure;const bandEnd=waveFrontAt(GLYPH_BAND_END_EDGE_INDEX,progress);const bandWidth=bandEnd-waveFrontAt(GLYPH_BAND_START_EDGE_INDEX,progress);if(bandWidth<=0)return 0;const opening=bandEnd<1;const fadeDistance=opening?GLYPH_FADE_IN_WIDTH:GLYPH_FADE_OUT_WIDTH;const opacityProgress=Math.min(1,bandWidth/fadeDistance);return opacityProgress*opacityProgress*(3-2*opacityProgress);})" }, waveFrontAt, 1, 2, 0.15, 0.5];
-[tmp8, tmp9, tmp10, tmp11, tmp12, tmp13] = items6;
+waveFrontAt.__initData = tmp9;
+const items7 = [{ code: "(function glyphLayerOpacityAt_waveTransitionTsx4(progress){let[waveFrontAt,GLYPH_BAND_END_EDGE_INDEX,GLYPH_BAND_START_EDGE_INDEX,GLYPH_FADE_IN_WIDTH,GLYPH_FADE_OUT_WIDTH]=this.__closure;const bandEnd=waveFrontAt(GLYPH_BAND_END_EDGE_INDEX,progress);const bandWidth=bandEnd-waveFrontAt(GLYPH_BAND_START_EDGE_INDEX,progress);if(bandWidth<=0)return 0;const opening=bandEnd<1;const fadeDistance=opening?GLYPH_FADE_IN_WIDTH:GLYPH_FADE_OUT_WIDTH;const opacityProgress=Math.min(1,bandWidth/fadeDistance);return opacityProgress*opacityProgress*(3-2*opacityProgress);})" }, waveFrontAt, 1, 2, 0.15, 0.5];
+[tmp11, tmp12, tmp13, tmp14, tmp15, tmp16] = items7;
 function glyphLayerOpacityAt(arg0) {
   const tmp = _undefined(c1, arg0);
   const diff = tmp - _undefined(c2, arg0);
@@ -144,47 +148,47 @@ function glyphLayerOpacityAt(arg0) {
     return bound * bound * (3 - 2 * bound);
   }
 }
-const items7 = [tmp9, tmp10, tmp11, tmp12, tmp13];
-glyphLayerOpacityAt.__closure = items7;
+const items8 = [tmp12, tmp13, tmp14, tmp15, tmp16];
+glyphLayerOpacityAt.__closure = items8;
 glyphLayerOpacityAt.__workletHash = 4261116665264;
-glyphLayerOpacityAt.__initData = tmp8;
-const items8 = [{ code: "(function bandEndAt_waveTransitionTsx5(progress){let[waveFrontAt,GLYPH_BAND_END_EDGE_INDEX]=this.__closure;return waveFrontAt(GLYPH_BAND_END_EDGE_INDEX,progress);})" }, waveFrontAt, 1];
-[tmp14, tmp15, tmp16] = items8;
+glyphLayerOpacityAt.__initData = tmp11;
+const items9 = [{ code: "(function bandEndAt_waveTransitionTsx5(progress){let[waveFrontAt,GLYPH_BAND_END_EDGE_INDEX]=this.__closure;return waveFrontAt(GLYPH_BAND_END_EDGE_INDEX,progress);})" }, waveFrontAt, 1];
+[tmp17, tmp18, tmp19] = items9;
 function bandEndAt(arg0) {
   return _undefined(c1, arg0);
 }
-const items9 = [tmp15, tmp16];
-bandEndAt.__closure = items9;
+const items10 = [tmp18, tmp19];
+bandEndAt.__closure = items10;
 bandEndAt.__workletHash = 1100427923899;
-bandEndAt.__initData = tmp14;
-const items10 = [{ code: "(function bandStartAt_waveTransitionTsx6(progress){let[waveFrontAt,GLYPH_BAND_START_EDGE_INDEX]=this.__closure;return waveFrontAt(GLYPH_BAND_START_EDGE_INDEX,progress);})" }, waveFrontAt, 2];
-[tmp17, tmp18, tmp19] = items10;
+bandEndAt.__initData = tmp17;
+const items11 = [{ code: "(function bandStartAt_waveTransitionTsx6(progress){let[waveFrontAt,GLYPH_BAND_START_EDGE_INDEX]=this.__closure;return waveFrontAt(GLYPH_BAND_START_EDGE_INDEX,progress);})" }, waveFrontAt, 2];
+[tmp20, tmp21, tmp22] = items11;
 function bandStartAt(arg0) {
   return _undefined(c1, arg0);
 }
-const items11 = [tmp18, tmp19];
-bandStartAt.__closure = items11;
+const items12 = [tmp21, tmp22];
+bandStartAt.__closure = items12;
 bandStartAt.__workletHash = 16157365904055;
-bandStartAt.__initData = tmp17;
-const items12 = [{ code: "(function bandEdgesAt_waveTransitionTsx7(progress,width,extraTravel){let[easeTail,waveFrontAt,WAVE_SCHEDULE,bandStartAt,bandEndAt]=this.__closure;const easedProgress=easeTail(progress);const travelDistance=width+2*extraTravel;return{incomingTextEnd:waveFrontAt(WAVE_SCHEDULE.length-1,easedProgress)*travelDistance-extraTravel,bandStart:bandStartAt(easedProgress)*travelDistance-extraTravel,bandEnd:bandEndAt(easedProgress)*travelDistance-extraTravel,outgoingTextStart:waveFrontAt(0,easedProgress)*travelDistance-extraTravel};})" }, easeTail, waveFrontAt, items, bandStartAt, bandEndAt];
-c3 = undefined;
+bandStartAt.__initData = tmp20;
+const items13 = [{ code: "(function bandEdgesAt_waveTransitionTsx7(progress,width,extraTravel){let[easeTail,waveFrontAt,WAVE_SCHEDULE_LENGTH,bandStartAt,bandEndAt]=this.__closure;const easedProgress=easeTail(progress);const travelDistance=width+2*extraTravel;return{incomingTextEnd:waveFrontAt(WAVE_SCHEDULE_LENGTH-1,easedProgress)*travelDistance-extraTravel,bandStart:bandStartAt(easedProgress)*travelDistance-extraTravel,bandEnd:bandEndAt(easedProgress)*travelDistance-extraTravel,outgoingTextStart:waveFrontAt(0,easedProgress)*travelDistance-extraTravel};})" }, easeTail, waveFrontAt, length, bandStartAt, bandEndAt];
+let c3;
 let c4;
-[tmp20, tmp21, tmp22, tmp23, tmp24, tmp25] = items12;
+[tmp23, tmp24, tmp25, tmp26, tmp27, tmp28] = items13;
 function bandEdgesAt(arg0, arg1, arg2) {
   const tmp = _undefined(arg0);
   const sum = arg1 + 2 * arg2;
-  const obj = { incomingTextEnd: _undefined2(_undefined3.length - 1, tmp) * sum - arg2, bandStart: _undefined4(tmp) * sum - arg2, bandEnd: _undefined5(tmp) * sum - arg2, outgoingTextStart: _undefined2(0, tmp) * sum - arg2 };
+  const obj = { incomingTextEnd: _undefined2(c2 - 1, tmp) * sum - arg2, bandStart: _undefined3(tmp) * sum - arg2, bandEnd: _undefined4(tmp) * sum - arg2, outgoingTextStart: _undefined2(0, tmp) * sum - arg2 };
   return obj;
 }
-const items13 = [tmp21, tmp22, tmp23, tmp24, tmp25];
-bandEdgesAt.__closure = items13;
-bandEdgesAt.__workletHash = 7012522582496;
-bandEdgesAt.__initData = tmp20;
-const items14 = [{ code: "(function bandGlyphsAt_waveTransitionTsx8(progress,slotCount,glyphChoices,extraTravel){let[bandEdgesAt,GLYPH_RAMP,RAMP_SLOTS]=this.__closure;if(slotCount<=0||glyphChoices.length===0)return'';const{bandStart:bandStart,bandEnd:bandEnd}=bandEdgesAt(progress,slotCount,extraTravel);const outsideGlyph=GLYPH_RAMP.charAt(0);let glyphs='';for(let slot=0;slot<slotCount;slot++){const darkestGlyph=glyphChoices.charAt(slot%glyphChoices.length);const slotCenter=slot+0.5;if(slotCenter>=bandEnd||slotCenter<bandStart){glyphs+=outsideGlyph;continue;}const distanceFromEdge=Math.min(slotCenter-bandStart,bandEnd-slotCenter);const densityIndex=Math.max(0,Math.min(Math.floor(distanceFromEdge/RAMP_SLOTS*GLYPH_RAMP.length),GLYPH_RAMP.length));glyphs+=densityIndex<GLYPH_RAMP.length?GLYPH_RAMP.charAt(densityIndex):darkestGlyph;}return glyphs;})" }, bandEdgesAt, "123456", 4];
+const items14 = [tmp24, tmp25, tmp26, tmp27, tmp28];
+bandEdgesAt.__closure = items14;
+bandEdgesAt.__workletHash = 17229633333970;
+bandEdgesAt.__initData = tmp23;
+const items15 = [{ code: "(function bandGlyphsAt_waveTransitionTsx8(progress,slotCount,glyphChoices,extraTravel){let[bandEdgesAt,GLYPH_RAMP,RAMP_SLOTS]=this.__closure;if(slotCount<=0||glyphChoices.length===0)return'';const{bandStart:bandStart,bandEnd:bandEnd}=bandEdgesAt(progress,slotCount,extraTravel);const outsideGlyph=GLYPH_RAMP.charAt(0);let glyphs='';for(let slot=0;slot<slotCount;slot++){const darkestGlyph=glyphChoices.charAt(slot%glyphChoices.length);const slotCenter=slot+0.5;if(slotCenter>=bandEnd||slotCenter<bandStart){glyphs+=outsideGlyph;continue;}const distanceFromEdge=Math.min(slotCenter-bandStart,bandEnd-slotCenter);const densityIndex=Math.max(0,Math.min(Math.floor(distanceFromEdge/RAMP_SLOTS*GLYPH_RAMP.length),GLYPH_RAMP.length));glyphs+=densityIndex<GLYPH_RAMP.length?GLYPH_RAMP.charAt(densityIndex):darkestGlyph;}return glyphs;})" }, bandEdgesAt, "123456", 4];
 let c0;
 let c1;
-let c2;
-[tmp26, tmp27, tmp28, tmp29] = items14;
+c2 = undefined;
+[tmp29, tmp30, tmp31, tmp32] = items15;
 function bandGlyphsAt(arg0, arg1, str, arg3) {
   let bandEnd;
   let bandStart;
@@ -228,13 +232,11 @@ function bandGlyphsAt(arg0, arg1, str, arg3) {
   }
   return "";
 }
-const items15 = [tmp27, tmp28, tmp29];
-bandGlyphsAt.__closure = items15;
+const items16 = [tmp30, tmp31, tmp32];
+bandGlyphsAt.__closure = items16;
 bandGlyphsAt.__workletHash = 9167158967271;
-bandGlyphsAt.__initData = tmp26;
+bandGlyphsAt.__initData = tmp29;
 function waveArrivalTime(arg0, arg1) {
-  let tmp11;
-  let tmp13;
   let num = 0;
   let num2 = 1;
   let num3 = 0;
@@ -246,35 +248,34 @@ function waveArrivalTime(arg0, arg1) {
       let result = (tmp5 + num2) / 2;
       let num4 = 0;
       if (result > 0) {
+        let num5 = 0;
+        let num6 = 1;
+        let num7 = 0;
         num4 = 1;
         if (1 > result) {
-          let tmp15;
-          let tmp18;
-          let tmp19;
-          [, tmp11, , tmp13] = _slicedToArray;
-          let num5 = 0;
-          let num6 = 1;
-          let num7 = 0;
+          let tmp8;
+          let tmp13;
+          let tmp14;
           do {
             let result1 = (num7 + num6) / 2;
-            tmp15 = items;
-            tmp18 = num7;
-            tmp19 = result1;
-            if (items(result1, tmp10, tmp12) < result) {
-              tmp19 = num6;
-              tmp18 = result1;
+            tmp8 = closure_129_0;
+            tmp13 = num7;
+            tmp14 = result1;
+            if (closure_129_0(result1, closure_129_1, closure_129_2) < result) {
+              tmp14 = num6;
+              tmp13 = result1;
             }
             num5 = num5 + 1;
-            num6 = tmp19;
-            num7 = tmp18;
+            num6 = tmp14;
+            num7 = tmp13;
           } while (num5 < 20);
-          num4 = tmp15((tmp18 + tmp19) / 2, tmp11, tmp13);
+          num4 = tmp8((tmp13 + tmp14) / 2, closure_129_3, closure_129_4);
         }
       }
       if (typeof tmp === "function") {
-        let tmp21 = closure_136_0[arg0];
-        let ease = tmp21.ease;
-        let result2 = (num4 - tmp21.offset) / tmp21.span;
+        let tmp18 = closure_135_0[arg0];
+        let ease = tmp18.ease;
+        let result2 = (num4 - tmp18.offset) / tmp18.span;
         let num8 = 0;
         if (result2 > 0) {
           let num9 = 1;
@@ -283,18 +284,18 @@ function waveArrivalTime(arg0, arg1) {
           }
           num8 = num9;
         }
-        let tmp25 = result;
+        let tmp22 = result;
         if (num8 < arg1) {
-          tmp25 = num2;
+          tmp22 = num2;
           tmp5 = result;
         }
         num = num + 1;
-        num2 = tmp25;
+        num2 = tmp22;
         num3 = tmp5;
         if (num < 24) {
           continue;
         } else {
-          return (tmp5 + tmp25) / 2;
+          return (tmp5 + tmp22) / 2;
         }
       } else {
         let str2 = "Trying to call a non-function";
@@ -314,8 +315,6 @@ export const STATE_SETTLED = 4;
 export { easeTail };
 export { waveArrivalTime };
 export function bandArrivalTime(arg0) {
-  let tmp11;
-  let tmp13;
   let num = 0;
   let num2 = 1;
   let num3 = 0;
@@ -326,35 +325,34 @@ export function bandArrivalTime(arg0) {
       let result = (tmp5 + num2) / 2;
       let num5 = 0;
       if (result > 0) {
+        let num6 = 0;
+        let num7 = 1;
+        let num8 = 0;
         num5 = 1;
         if (1 > result) {
-          let tmp15;
-          let tmp18;
-          let tmp19;
-          [, tmp11, , tmp13] = _slicedToArray;
-          let num6 = 0;
-          let num7 = 1;
-          let num8 = 0;
+          let tmp8;
+          let tmp13;
+          let tmp14;
           do {
             let result1 = (num8 + num7) / 2;
-            tmp15 = items;
-            tmp18 = num8;
-            tmp19 = result1;
-            if (items(result1, tmp10, tmp12) < result) {
-              tmp19 = num7;
-              tmp18 = result1;
+            tmp8 = closure_129_0;
+            tmp13 = num8;
+            tmp14 = result1;
+            if (closure_129_0(result1, closure_129_1, closure_129_2) < result) {
+              tmp14 = num7;
+              tmp13 = result1;
             }
             num6 = num6 + 1;
-            num7 = tmp19;
-            num8 = tmp18;
+            num7 = tmp14;
+            num8 = tmp13;
           } while (num6 < 20);
-          num5 = tmp15((tmp18 + tmp19) / 2, tmp11, tmp13);
+          num5 = tmp8((tmp13 + tmp14) / 2, closure_129_3, closure_129_4);
         }
       }
       if (typeof tmp === "function") {
-        let tmp21 = closure_136_0[1];
-        let ease = tmp21.ease;
-        let result2 = (num5 - tmp21.offset) / tmp21.span;
+        let tmp18 = closure_135_0[1];
+        let ease = tmp18.ease;
+        let result2 = (num5 - tmp18.offset) / tmp18.span;
         let num9 = 0;
         if (result2 > 0) {
           let num10 = 1;
@@ -363,18 +361,18 @@ export function bandArrivalTime(arg0) {
           }
           num9 = num10;
         }
-        let tmp25 = result;
+        let tmp22 = result;
         if (num9 < arg0) {
-          tmp25 = num2;
+          tmp22 = num2;
           tmp5 = result;
         }
         num = num + 1;
-        num2 = tmp25;
+        num2 = tmp22;
         num3 = tmp5;
         if (num < 24) {
           continue;
         } else {
-          num4 = (tmp5 + tmp25) / 2;
+          num4 = (tmp5 + tmp22) / 2;
         }
       } else {
         let str2 = "Trying to call a non-function";
@@ -386,8 +384,6 @@ export function bandArrivalTime(arg0) {
   return num4;
 }
 export function bandDepartureTime(arg0) {
-  let tmp11;
-  let tmp13;
   let num = 0;
   let num2 = 1;
   let num3 = 0;
@@ -398,35 +394,34 @@ export function bandDepartureTime(arg0) {
       let result = (tmp5 + num2) / 2;
       let num5 = 0;
       if (result > 0) {
+        let num6 = 0;
+        let num7 = 1;
+        let num8 = 0;
         num5 = 1;
         if (1 > result) {
-          let tmp15;
-          let tmp18;
-          let tmp19;
-          [, tmp11, , tmp13] = _slicedToArray;
-          let num6 = 0;
-          let num7 = 1;
-          let num8 = 0;
+          let tmp8;
+          let tmp13;
+          let tmp14;
           do {
             let result1 = (num8 + num7) / 2;
-            tmp15 = items;
-            tmp18 = num8;
-            tmp19 = result1;
-            if (items(result1, tmp10, tmp12) < result) {
-              tmp19 = num7;
-              tmp18 = result1;
+            tmp8 = closure_129_0;
+            tmp13 = num8;
+            tmp14 = result1;
+            if (closure_129_0(result1, closure_129_1, closure_129_2) < result) {
+              tmp14 = num7;
+              tmp13 = result1;
             }
             num6 = num6 + 1;
-            num7 = tmp19;
-            num8 = tmp18;
+            num7 = tmp14;
+            num8 = tmp13;
           } while (num6 < 20);
-          num5 = tmp15((tmp18 + tmp19) / 2, tmp11, tmp13);
+          num5 = tmp8((tmp13 + tmp14) / 2, closure_129_3, closure_129_4);
         }
       }
       if (typeof tmp === "function") {
-        let tmp21 = closure_136_0[2];
-        let ease = tmp21.ease;
-        let result2 = (num5 - tmp21.offset) / tmp21.span;
+        let tmp18 = closure_135_0[2];
+        let ease = tmp18.ease;
+        let result2 = (num5 - tmp18.offset) / tmp18.span;
         let num9 = 0;
         if (result2 > 0) {
           let num10 = 1;
@@ -435,18 +430,18 @@ export function bandDepartureTime(arg0) {
           }
           num9 = num10;
         }
-        let tmp25 = result;
+        let tmp22 = result;
         if (num9 < arg0) {
-          tmp25 = num2;
+          tmp22 = num2;
           tmp5 = result;
         }
         num = num + 1;
-        num2 = tmp25;
+        num2 = tmp22;
         num3 = tmp5;
         if (num < 24) {
           continue;
         } else {
-          num4 = (tmp5 + tmp25) / 2;
+          num4 = (tmp5 + tmp22) / 2;
         }
       } else {
         let str2 = "Trying to call a non-function";
@@ -474,7 +469,7 @@ export function cellStateAt(arg0, arg1, arg2) {
   if (0 < items.length) {
     let sum = num2;
     while (typeof waveFrontAt === "function") {
-      let tmp5 = closure_136_0[num];
+      let tmp5 = closure_135_0[num];
       let ease = tmp5.ease;
       let result = (arg1 - tmp5.offset) / tmp5.span;
       let num4 = 0;
@@ -517,21 +512,21 @@ export function charForState(arg0, arg1, arg2, arg3) {
             str2 = "";
           }
           const charCodeAtResult = str2.charCodeAt(0);
-          if (charCodeAtResult >= closure_4) {
+          if (charCodeAtResult >= closure_3) {
             if (charCodeAtResult <= 90) {
               const _String3 = String;
               fromCharCodeResult = String.fromCharCode(tmp4 + (charCodeAtResult - tmp4 + 6) % 26);
             }
             return fromCharCodeResult;
           }
-          if (charCodeAtResult >= closure_5) {
+          if (charCodeAtResult >= closure_4) {
             if (charCodeAtResult <= 122) {
               const _String2 = String;
               fromCharCodeResult = String.fromCharCode(tmp6 + (charCodeAtResult - tmp6 + 6) % 26);
             }
           }
           fromCharCodeResult = str2;
-          if (charCodeAtResult >= closure_6) {
+          if (charCodeAtResult >= closure_5) {
             fromCharCodeResult = str2;
             if (charCodeAtResult <= 57) {
               const _String = String;
@@ -552,21 +547,21 @@ export function charForState(arg0, arg1, arg2, arg3) {
       str3 = "";
     }
     const charCodeAtResult1 = str3.charCodeAt(0);
-    if (charCodeAtResult1 >= closure_4) {
+    if (charCodeAtResult1 >= closure_3) {
       if (charCodeAtResult1 <= 90) {
         const _String6 = String;
         fromCharCodeResult1 = String.fromCharCode(tmp14 + (charCodeAtResult1 - tmp14 + 6) % 26);
       }
       return fromCharCodeResult1;
     }
-    if (charCodeAtResult1 >= closure_5) {
+    if (charCodeAtResult1 >= closure_4) {
       if (charCodeAtResult1 <= 122) {
         const _String5 = String;
         fromCharCodeResult1 = String.fromCharCode(tmp16 + (charCodeAtResult1 - tmp16 + 6) % 26);
       }
     }
     fromCharCodeResult1 = str3;
-    if (charCodeAtResult1 >= closure_6) {
+    if (charCodeAtResult1 >= closure_5) {
       fromCharCodeResult1 = str3;
       if (charCodeAtResult1 <= 57) {
         const _String4 = String;
@@ -581,7 +576,7 @@ export function dirtyRangeAt(arg0, arg1) {
     const ease = tmp9.ease;
     const result = (arg0 - tmp9.offset) / tmp9.span;
     let num3 = 0;
-    const tmp8 = closure_129_0;
+    const tmp8 = closure_128_0;
     if (result > 0) {
       let tmp11 = num;
       if (result < num) {
@@ -615,9 +610,9 @@ export { bandEndAt };
 export { bandStartAt };
 export function glyphRampIndexAt(arg0, arg1, arg2) {
   if (typeof bandEndAt === "function") {
-    const result = closure_137_0(closure_137_1, arg1) * arg2;
+    const result = closure_136_0(closure_136_1, arg1) * arg2;
     if (typeof bandStartAt === "function") {
-      const result1 = closure_138_0(closure_138_1, arg1) * arg2;
+      const result1 = closure_137_0(closure_137_1, arg1) * arg2;
       const sum = arg0 + 0.5;
       if (sum < result) {
         if (sum >= result1) {

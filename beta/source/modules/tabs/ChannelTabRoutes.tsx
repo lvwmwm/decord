@@ -1,27 +1,29 @@
-// Module ID: 13887
-// Function ID: 13888
+// Module ID: 14288
+// Function ID: 14289
 // Name: ChannelTabRoutes
-// Dependencies: [1071, 5100, 1072, 5294, 1113, 2881, 4381, 2913, 3439, 1100, 5281, 2]
+// Dependencies: [1071, 5254, 1072, 5568, 1114, 2933, 4497, 2965, 3553, 1101, 5555, 5268, 2]
 // Exports: getChannelTabPage, getChannelTabPageName, getFriendsTabLocation, getTabLocationForPath, isSameTabLocation
 
-// Module 13887 (ChannelTabRoutes)
+// Module 14288 (ChannelTabRoutes)
 import RouteConstants from "RouteConstants" /* 1072 */;
-import _mod1100 from "module_1100" /* 1100 */;
-import intl2 from "intl" /* 1113 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import _modDef2913 from "module_2913" /* 2913 */;
-import _modDef3439 from "module_3439" /* 3439 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import RouteUtils from "RouteUtils" /* 5294 */;
+import _mod1101 from "module_1101" /* 1101 */;
+import intl2 from "intl" /* 1114 */;
+import _modDef2933 from "module_2933" /* 2933 */;
+import _modDef2965 from "module_2965" /* 2965 */;
+import _modDef3553 from "module_3553" /* 3553 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import PseudoGuildLookup from "PseudoGuildLookup" /* 5268 */;
+import RouteUtils from "RouteUtils" /* 5568 */;
 import Constants from "Constants" /* 1071 */;
-import ChannelConstants from "ChannelConstants" /* 5100 */;
+import ChannelConstants from "ChannelConstants" /* 5254 */;
 import size from "module_2" /* 2 */;
 
 let Routes;
 let c3;
 let tmp;
-const matchPathCompat = tmp(5281);
+const matchPathCompat = tmp(5555);
 function getRouteTabForLocation(location) {
+  let identity;
   let pathname;
   let search;
   let stringResult;
@@ -38,7 +40,7 @@ function getRouteTabForLocation(location) {
     if (!pathname.startsWith("" + tmp.APP + "/")) {
       const _HermesInternal = HermesInternal;
       const combined = "" + pathname + search + str;
-      const obj = _mod1100;
+      const obj = _mod1101;
       const pathname2 = obj.parsePath(combined).pathname;
       let str2 = "";
       if (undefined !== pathname2) {
@@ -48,29 +50,47 @@ function getRouteTabForLocation(location) {
       const tmp3Result = matchPathCompat;
       const matchPathResult = tmp3Result.matchPath(str2, obj2);
       if (null != matchPathResult) {
-        let obj6;
-        let tmp12;
+        let obj8;
         if (isStaticChannelRoute(matchPathResult.params.page)) {
           obj3 = { page: matchPathResult.params.page, guildId: matchPathResult.params.guildId };
-          obj6 = obj3;
+          obj8 = obj3;
         }
-        const page = obj6.page;
-        if ("other" !== page) {
-          const obj4 = { kind: "route", routePath: combined, routeLabel: stringResult };
-          stringResult = undefined;
-          if (obj3[page] != null) {
-            stringResult = tmp13();
+        const page = obj8.page;
+        if ("other" === page) {
+          const obj4 = { path: path2 };
+          const tmp11 = path2;
+          const tmp3Result4 = matchPathCompat;
+          if (null != tmp3Result4.matchPath(pathname, obj4)) {
+            const obj5 = { path: tmp11, exact: true };
+            const tmp3Result5 = matchPathCompat;
+            const matchPathResult1 = tmp3Result5.matchPath(pathname, obj5);
+            let pseudoGuild;
+            if (null != matchPathResult1) {
+              const tmp3Result6 = PseudoGuildLookup;
+              pseudoGuild = tmp3Result6.getPseudoGuild(matchPathResult1.params.guildId);
+            }
+            let tmp16 = null;
+            if (null != pseudoGuild) {
+              tmp16 = null;
+              if (!pseudoGuild.navigation.remembersSelection) {
+                const obj6 = { kind: "route", routePath: combined, routeLabel: identity.getDisplayName() };
+                identity = pseudoGuild.identity;
+                tmp16 = obj6;
+              }
+            }
+            return tmp16;
           }
-          if (stringResult == null) {
-            const intl = tmp3(1113).intl;
-            stringResult = intl.string(tmp3(1113).t["/7xJCF"]);
-          }
-          tmp12 = obj4;
-        } else {
-          tmp12 = null;
-          matchPathCompat;
         }
-        return tmp12;
+        const obj7 = { kind: "route", routePath: combined, routeLabel: stringResult };
+        stringResult = undefined;
+        if (obj3[page] != null) {
+          stringResult = tmp12();
+        }
+        if (stringResult == null) {
+          const intl = tmp3(1114).intl;
+          stringResult = intl.string(tmp3(1114).t["/7xJCF"]);
+        }
+        return obj7;
       }
       const found = items.find((path) => {
         let startsWithResult;
@@ -94,7 +114,7 @@ function getRouteTabForLocation(location) {
       if (str3 == null) {
         str3 = "other";
       }
-      obj6 = { page: str3, guildId: null };
+      obj8 = { page: str3, guildId: null };
     }
   }
   return null;
@@ -153,11 +173,11 @@ let obj3 = {
   },
   family_center() {
     const intl = intl2.intl;
-    return intl.string(_modDef2881.RZqaJn);
+    return intl.string(_modDef2933.RZqaJn);
   },
   my_projects() {
     const intl = intl2.intl;
-    return intl.string(_modDef4381.uk6jhJ);
+    return intl.string(_modDef4497.uk6jhJ);
   },
   notifications() {
     const intl = intl2.intl;
@@ -166,11 +186,11 @@ let obj3 = {
 };
 obj3[StaticChannelRoute.CONJURE] = () => {
   const intl = intl2.intl;
-  return intl.string(_modDef4381.uk6jhJ);
+  return intl.string(_modDef4497.uk6jhJ);
 };
 obj3[StaticChannelRoute.CONJURE_PROJECT] = () => {
   const intl = intl2.intl;
-  return intl.string(_modDef4381.uk6jhJ);
+  return intl.string(_modDef4497.uk6jhJ);
 };
 obj3[StaticChannelRoute.ROLE_SUBSCRIPTIONS] = () => {
   const intl = intl2.intl;
@@ -206,11 +226,11 @@ obj3[StaticChannelRoute.CUSTOMIZE_COMMUNITY] = () => {
 };
 obj3[StaticChannelRoute.GUILD_BOOSTS] = () => {
   const intl = intl2.intl;
-  return intl.string(_modDef2913.yv3DJJ);
+  return intl.string(_modDef2965.yv3DJJ);
 };
 obj3[StaticChannelRoute.GAME_SERVERS] = () => {
   const intl = intl2.intl;
-  return intl.string(_modDef3439.vCzwM7);
+  return intl.string(_modDef3553.vCzwM7);
 };
 obj3[StaticChannelRoute.GUILD_OFFICIAL_MESSAGES] = () => {
   const intl = intl2.intl;
@@ -223,7 +243,7 @@ obj3[StaticChannelRoute.GUILD_SPACE] = () => {
 const result = size.fileFinishedImporting("modules/tabs/ChannelTabRoutes.tsx");
 
 export function getChannelTabPage(routePath) {
-  const obj = _mod1100;
+  const obj = _mod1101;
   const pathname = obj.parsePath(routePath).pathname;
   let str = "";
   if (undefined !== pathname) {
@@ -263,7 +283,7 @@ export function getChannelTabPage(routePath) {
 }
 export function getChannelTabPageName(routePath) {
   let str2;
-  let obj = _mod1100;
+  let obj = _mod1101;
   const pathname = obj.parsePath(routePath).pathname;
   let str = "";
   if (undefined !== pathname) {
@@ -321,7 +341,7 @@ export function getFriendsTabLocation() {
 export { getRouteTabForLocation };
 export function getTabLocationForPath(path) {
   let tmp9;
-  const obj = _mod1100;
+  const obj = _mod1101;
   const parsePathResult = obj.parsePath(path);
   const pathname = parsePathResult.pathname;
   const obj2 = { pathname, search: parsePathResult.search, hash: parsePathResult.hash };

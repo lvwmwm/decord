@@ -1,16 +1,16 @@
-// Module ID: 19207
-// Function ID: 19208
+// Module ID: 11297
+// Function ID: 11298
 // Name: conjureLinkedAppData
-// Dependencies: [4381, 1113, 2]
+// Dependencies: [4497, 1114, 2]
 // Exports: linkedAppCallerSides, linkedAppDataSummary, linkedAppHeaderAria, linkedAppPurpose, linkedAppSettings, linkedAppTargetSides
 
-// Module 19207 (conjureLinkedAppData)
-import intl6 from "intl" /* 1113 */;
-import _modDef4381 from "module_4381" /* 4381 */;
+// Module 11297 (conjureLinkedAppData)
+import intl6 from "intl" /* 1114 */;
+import _modDef4497 from "module_4497" /* 4497 */;
 import size from "module_2" /* 2 */;
 
-let obj = { live: _modDef4381["PeX+1n"], preview: _modDef4381["Gtd/KL"] };
-let obj2 = { gets: _modDef4381.aiHmSc, sends: _modDef4381.i1D8eM, both: _modDef4381.QEIP5j };
+let obj = { live: _modDef4497["PeX+1n"], preview: _modDef4497["Gtd/KL"] };
+let obj2 = { gets: _modDef4497.aiHmSc, sends: _modDef4497.i1D8eM, both: _modDef4497.QEIP5j };
 const result = size.fileFinishedImporting("modules/conjure/linked_apps/conjureLinkedAppData.tsx");
 
 export function linkedAppCallerSides(caller, callerHasPreview) {
@@ -43,7 +43,7 @@ export function linkedAppSettings(sides, build) {
       str2 = "auto";
     }
     if ("preview" === build) {
-      obj2 = { testDataToggle: null, legacyLiveUsesPreview: true, fixLiveBuild: str2, note: intl5.formatToPlainString(_modDef4381["U+jxta"], obj) };
+      obj2 = { testDataToggle: null, legacyLiveUsesPreview: true, fixLiveBuild: str2, note: intl5.formatToPlainString(_modDef4497["U+jxta"], obj) };
       intl5 = intl6.intl;
       tmp6 = obj2;
     } else {
@@ -52,8 +52,8 @@ export function linkedAppSettings(sides, build) {
         let tmp7 = null;
         if (sides.callerHasPreview) {
           const obj4 = {
-            label: intl2.string(_modDef4381["5mm4Eu"]),
-            description: intl3.formatToPlainString(_modDef4381["7PCPT1"], obj5),
+            label: intl2.string(_modDef4497["5mm4Eu"]),
+            description: intl3.formatToPlainString(_modDef4497["7PCPT1"], obj5),
             checked: "preview" === str4,
             buildFor(arg0) {
                       let str = "published";
@@ -79,7 +79,7 @@ export function linkedAppSettings(sides, build) {
         if (!sides.callerHasPreview) {
           const intl4 = intl6.intl;
           const obj6 = { target: sides.target };
-          formatToPlainStringResult = intl4.formatToPlainString(_modDef4381.QhPlAe, obj6);
+          formatToPlainStringResult = intl4.formatToPlainString(_modDef4497.QhPlAe, obj6);
         }
         obj3.note = formatToPlainStringResult;
         tmp6 = obj3;
@@ -87,7 +87,7 @@ export function linkedAppSettings(sides, build) {
         obj3.fixLiveBuild = str2;
         const intl = intl6.intl;
         const obj7 = { target: sides.target };
-        obj3.note = intl.formatToPlainString(_modDef4381.LDcVj4, obj7);
+        obj3.note = intl.formatToPlainString(_modDef4497.LDcVj4, obj7);
         tmp6 = obj3;
       }
     }
@@ -108,7 +108,7 @@ export function linkedAppDataSummary(sides, build) {
     const callerHasPreview = sides.callerHasPreview;
     const intl = intl6.intl;
     const formatToPlainString = intl.formatToPlainString;
-    const tmp6 = _modDef4381;
+    const tmp6 = _modDef4497;
     if (callerHasPreview) {
       let str5 = "preview";
       const MZuPO3 = tmp6.MZuPO3;
@@ -116,13 +116,13 @@ export function linkedAppDataSummary(sides, build) {
         str5 = "live";
       }
       obj2 = { preview: intl3.string(obj[str5]), live: intl4.string(tmp9[str6]) };
-      intl3 = tmp3(1113).intl;
+      intl3 = tmp3(1114).intl;
       str6 = "live";
       tmp9 = obj;
       if ("preview" === build) {
         str6 = "preview";
       }
-      intl4 = tmp3(1113).intl;
+      intl4 = tmp3(1114).intl;
       formatToPlainStringResult = formatToPlainString(MZuPO3, obj2);
     } else {
       let str = "live";
@@ -131,7 +131,7 @@ export function linkedAppDataSummary(sides, build) {
         str = "preview";
       }
       obj = { live: intl2.string(obj[str]) };
-      intl2 = tmp3(1113).intl;
+      intl2 = tmp3(1114).intl;
       formatToPlainStringResult = formatToPlainString(Tt5ih9, obj);
     }
     return formatToPlainStringResult;
@@ -160,7 +160,7 @@ export function linkedAppHeaderAria(caller, flow) {
   const intl = intl6.intl;
   const formatToPlainString = intl.formatToPlainString;
   if (null == flow) {
-    tkCyiM = _modDef4381.tkCyiM;
+    tkCyiM = _modDef4497.tkCyiM;
   } else {
     tkCyiM = obj2[flow];
   }

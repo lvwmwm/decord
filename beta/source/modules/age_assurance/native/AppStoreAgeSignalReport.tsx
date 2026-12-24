@@ -1,30 +1,25 @@
-// Module ID: 8227
-// Function ID: 8228
+// Module ID: 8392
+// Function ID: 8393
 // Name: AppStoreAgeSignalReport
-// Dependencies: [32, 5, 1389, 2124, 1071, 8228, 8079, 1244, 1381, 8232, 8233, 8239, 8240, 8243, 5901, 5455, 2]
-// Exports: beginAppStoreAgeSignalReport, isAppStoreAgeSignalColdLaunch, isAppStoreAgeSignalLaunchPending, queueAppStoreAgeSignalSubmit, resumeAppStoreAgeSignalReport, settleAppStoreAgeSignalReport, startPendingAppStoreAgeSignalReport
+// Dependencies: [5, 1392, 2127, 1071, 8393, 8244, 1245, 8397, 8398, 8404, 8405, 8408, 6063, 1383, 2]
+// Exports: beginAppStoreAgeSignalReport, isAppStoreAgeSignalColdLaunch, isAppStoreAgeSignalLaunchPending, queueAppStoreAgeSignalSubmit, resumeAppStoreAgeSignalReport, startPendingAppStoreAgeSignalReport
 
-// Module 8227 (AppStoreAgeSignalReport)
+// Module 8392 (AppStoreAgeSignalReport)
 import Constants from "Constants" /* 1071 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8079 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
-import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
-import UserStore from "UserStore" /* 1389 */;
-import AppStateStore from "AppStateStore" /* 2124 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8244 */;
+import AppStoreAgeAssurance from "AppStoreAgeAssurance" /* 8393 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
+import UserStore from "UserStore" /* 1392 */;
+import AppStateStore from "AppStateStore" /* 2127 */;
 import size from "module_2" /* 2 */;
 
-const require = globalThis.__r;
-let _null, _require, c0, c1, c2, c5, c6, closure_11, dependencyMap;
+let c1, c2, c4, c5, c7, closure_8, connection;
 
-function collectAgeSignal() {
-  return obj(...arguments);
-}
 let obj = function _collectAgeSignal() {
   obj = _asyncToGenerator(async (arg0, value) => {
-    let obj10;
-    if (c6 === 2) {
-      c6 = 3;
+    if (c5 === 2) {
+      c5 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp3 === 3) {
       if (arg0 === 1) {
@@ -33,72 +28,62 @@ let obj = function _collectAgeSignal() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
       try {
-        c6 = 2;
-        if (0 === c5) {
+        let closure_0;
+        c5 = 2;
+        if (0 === c4) {
           if (arg0 === 1) {
-            c6 = 3;
+            c5 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c6 = 3;
+            c5 = 3;
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            let closure_2 = tmp;
-            let closure_1 = tmp4;
+            let closure_1 = tmp;
+            closure_0 = tmp4;
             c3 = 1;
-            value = {};
-            const obj6 = { firstAgeGate: require("AppStoreAgeSignalSupport").MIN_AGE_GATE, secondAgeGate: require("AppStoreAgeSignalSupport").ADULT_AGE_GATE };
-            const getAgeSignals = require("AppStoreAgeAssurance").default.getAgeSignals;
-            const _default = require("AppStoreAgeAssurance").default;
-            c5 = 2;
-            c6 = 1;
-            const obj7 = { value: getAgeSignals(obj6), done: false };
-            return obj7;
+            const obj5 = { firstAgeGate: AppStoreAgeSignalSupport.MIN_AGE_GATE, secondAgeGate: AppStoreAgeSignalSupport.ADULT_AGE_GATE };
+            const getAgeSignals = AppStoreAgeAssurance.default.getAgeSignals;
+            const _default = AppStoreAgeAssurance.default;
+            c4 = 2;
+            c5 = 1;
+            const obj6 = { value: getAgeSignals(obj5), done: false };
+            return obj6;
           }
-        } else if (1 === c5) {
+        } else if (1 === c4) {
           c3 = 0;
-          value = closure_4;
-          const obj8 = { tags: { source: "parental_consent_manager", step: "collect_age_signal" } };
-          const obj3 = closure_130_1(closure_130_2[7]);
-          obj3.captureException(value, obj8);
-          let str = "android";
-          const obj5 = closure_130_0(closure_130_2[8]);
-          if (obj5.isIOS()) {
-            str = "ios";
-          }
-          const obj9 = { signal: obj10, degraded: true };
-          obj10 = { platform: str };
-          c6 = 3;
-          const obj11 = { value: obj9, done: true };
-          return obj11;
+          closure_0 = closure_2;
+          const obj7 = { tags: { source: "parental_consent_manager", step: "collect_age_signal" } };
+          const obj3 = closure_129_1(closure_129_2[6]);
+          obj3.captureException(closure_0, obj7);
+          c5 = 3;
+          return { value: null, done: true };
         } else if (arg0 === 1) {
-          c6 = 3;
+          c5 = 3;
           throw value;
         } else if (arg0 === 2) {
           c3 = 0;
-          c6 = 3;
-          const obj12 = { value, done: true };
-          return obj12;
+          c5 = 3;
+          const obj8 = { value, done: true };
+          return obj8;
         } else {
-          value.signal = value;
-          value.degraded = false;
           c3 = 0;
-          c6 = 3;
+          c5 = 3;
           obj = { value, done: true };
           return obj;
         }
-      } catch (tmp17) {
-        closure_4 = tmp17;
+      } catch (tmp13) {
+        closure_2 = tmp13;
         if (0 === c3) {
-          c6 = 3;
-          throw tmp17;
+          c5 = 3;
+          throw tmp13;
         } else {
-          c5 = 1;
+          c4 = 1;
         }
       }
     }
@@ -107,12 +92,33 @@ let obj = function _collectAgeSignal() {
 };
 obj = function _performAgeCheck() {
   obj = _asyncToGenerator(async (arg0, value) => {
-    let closure_2;
-    let obj10;
-    let obj18;
-    let closure_0 = arg0;
-    if (c6 === 2) {
-      c6 = 3;
+    let obj12;
+    let obj20;
+    let obj8;
+    let tmp;
+    let tmp3;
+    function collectAgeSignal() {
+      return closure_1_10(...arguments);
+    }
+    function hasAgeSignalToSubmit(ageLower) {
+      let tmp = null != ageLower.ageLower || null != ageLower.ageUpper;
+      if ("android" === ageLower.platform) {
+        let tmp3 = "SHARED" === ageLower.googleAgeSignalsStatus;
+        const tmp2 = null != ageLower.googleInstallId && "" !== ageLower.googleInstallId;
+        if (tmp3) {
+          if (!tmp) {
+            tmp = tmp2;
+          }
+          tmp3 = tmp;
+        }
+        return tmp3;
+      } else {
+        return tmp;
+      }
+    }
+    if (c5 === 2) {
+      c5 = 3;
+      const str2 = "Generator functions may not be called on executing generators";
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp3 === 3) {
       if (arg0 === 1) {
@@ -121,447 +127,216 @@ obj = function _performAgeCheck() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
-      let c4;
-      let closure_3;
+      let c3;
+      let closure_2;
       try {
-        let tmp;
+        let closure_0;
+        let closure_3;
+        let closure_4;
         let closure_5;
-        let closure_6;
-        let signal;
-        let closure_8;
-        let closure_9;
         let submitted;
-        let trackAgeSignalReported;
-        c6 = 2;
-        if (0 === c5) {
+        c5 = 2;
+        if (0 === c4) {
           if (arg0 === 1) {
-            c6 = 3;
+            c5 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c6 = 3;
+            c5 = 3;
             const obj5 = { value, done: true };
             return obj5;
           } else {
-            let tmp121 = closure_0;
+            let closure_1 = tmp;
             closure_0 = undefined;
-            tmp = undefined;
+            closure_2 = undefined;
             closure_3 = undefined;
+            closure_4 = undefined;
             closure_5 = undefined;
-            closure_6 = undefined;
-            signal = undefined;
-            closure_8 = undefined;
-            closure_9 = undefined;
             submitted = "failed";
-            c4 = 2;
-            const obj31 = require("AppStoreConsentReinstateEndpointExperiment");
-            const isAppStoreConsentReinstateEndpointEnabled = obj31.getIsAppStoreConsentReinstateEndpointEnabled("appStoreAgeSignalReport", false);
-            if (isAppStoreConsentReinstateEndpointEnabled) {
-              tmp121 = null;
-            }
-            c4 = tmp121;
-            if (isAppStoreConsentReinstateEndpointEnabled) {
-              c5 = 3;
-              c6 = 1;
-              const obj7 = { value: collectAgeSignal(), done: false };
-              return obj7;
-            } else {
-              const obj25 = require("AppStoreAgeSignalAttestation");
-              const result = obj25.warmAgeSignalAttestation();
-              trackAgeSignalReported = Promise;
-              const items = [collectAgeSignal(), ];
-              const obj26 = require("AppStoreAgeSignalAttestation");
-              items[1] = obj26.getAgeSignalChallenge();
-              c5 = 4;
-              c6 = 1;
-              const obj9 = { value: all(items), done: false };
-              return obj9;
-            }
+            c3 = 2;
+            c4 = 3;
+            c5 = 1;
+            const obj7 = { value: collectAgeSignal(), done: false };
+            return obj7;
           }
-        } else if (1 === c5) {
-          c4 = 0;
-          trackAgeSignalReported = submitted;
-          const obj24 = closure_130_0(closure_130_2[13]);
-          const result1 = obj24.trackAgeSignalReported("app_start", submitted, closure_0);
-          throw closure_3;
+        } else if (1 === c4) {
+          c3 = 0;
+          const obj29 = closure_129_0(closure_129_2[11]);
+          const result = obj29.trackAgeSignalReported("app_start", submitted, closure_0);
+          throw closure_2;
         } else {
-          if (2 === c5) {
-            c4 = 1;
-            let closure_10 = closure_3;
-            const obj11 = { tags: { source: "parental_consent_manager", step: "perform_age_check" } };
-            const obj22 = closure_130_1(closure_130_2[7]);
-            obj22.captureException(closure_10, obj11);
-          } else if (3 === c5) {
+          if (2 === c4) {
+            c3 = 1;
+            let closure_6 = closure_2;
+            const obj9 = { tags: { source: "parental_consent_manager", step: "perform_age_check" } };
+            const obj26 = closure_129_1(closure_129_2[6]);
+            obj26.captureException(closure_6, obj9);
+          } else if (3 === c4) {
             if (arg0 === 1) {
-              c6 = 3;
+              c5 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c4 = 0;
-              const obj20 = closure_130_0(closure_130_2[13]);
-              const result2 = obj20.trackAgeSignalReported("app_start", submitted, closure_0);
-              c6 = 3;
-              const obj13 = { value, done: true };
-              return obj13;
+              c3 = 0;
+              const obj24 = closure_129_0(closure_129_2[11]);
+              const result1 = obj24.trackAgeSignalReported("app_start", submitted, closure_0);
+              c5 = 3;
+              const obj11 = { value, done: true };
+              return obj11;
             } else {
-              tmp = value;
-              if (!value.degraded) {
-                trackAgeSignalReported = closure_130_0(closure_130_2[10]);
-                if (trackAgeSignalReported.isAgeSignalCached(tmp.signal)) {
+              closure_2 = value;
+              if (null == closure_2) {
+                c3 = 0;
+                const obj23 = closure_129_0(closure_129_2[11]);
+                const result2 = obj23.trackAgeSignalReported("app_start", submitted, closure_0);
+                c5 = 3;
+                return { value: "JSON", done: null };
+              } else {
+                if (!hasAgeSignalToSubmit(closure_2)) {
+                  const obj16 = closure_129_0(closure_129_2[7]);
+                  if (obj16.isAppStoreAgeSignalLocalSkipEnabled("AppStoreAgeSignalReport.performAgeCheck")) {
+                    submitted = "local_skip";
+                    c3 = 0;
+                    const obj17 = closure_129_0(closure_129_2[11]);
+                    const result3 = obj17.trackAgeSignalReported("app_start", submitted, closure_0);
+                    c5 = 3;
+                    return { value: "JSON", done: null };
+                  }
+                }
+                const obj18 = closure_129_0(closure_129_2[8]);
+                if (obj18.isAgeSignalCached(closure_2)) {
                   submitted = "cache_hit";
-                  c4 = 0;
-                  const obj17 = closure_130_0(closure_130_2[13]);
-                  const result3 = obj17.trackAgeSignalReported("app_start", submitted, closure_0);
-                  c6 = 3;
-                  return { value: "JSON", done: "+95" };
+                  c3 = 0;
+                  const obj22 = closure_129_0(closure_129_2[11]);
+                  const result4 = obj22.trackAgeSignalReported("app_start", submitted, closure_0);
+                  c5 = 3;
+                  return { value: "JSON", done: null };
+                } else {
+                  const obj19 = closure_129_0(closure_129_2[9]);
+                  const result5 = obj19.warmAgeSignalAttestation();
+                  c4 = 4;
+                  c5 = 1;
+                  const obj13 = { value: obj20.getAgeSignalChallenge(), done: false };
+                  obj20 = closure_129_0(closure_129_2[9]);
+                  return obj13;
                 }
               }
-              trackAgeSignalReported = closure_130_0(closure_130_2[11]);
-              const result4 = trackAgeSignalReported.warmAgeSignalAttestation();
-              c5 = 6;
-              c6 = 1;
-              const obj14 = { value: obj18.getAgeSignalChallenge(), done: false };
-              obj18 = closure_130_0(closure_130_2[11]);
-              return obj14;
             }
-          } else {
-            if (4 === c5) {
-              if (arg0 === 1) {
-                c6 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c4 = 0;
-                const obj15 = closure_130_0(closure_130_2[13]);
-                const result5 = obj15.trackAgeSignalReported("app_start", submitted, closure_0);
-                c6 = 3;
-                const obj16 = { value, done: true };
-                return obj16;
-              } else {
-                closure_5 = value;
-                trackAgeSignalReported = closure_130_3;
-                closure_6 = closure_130_3(closure_5, 2);
-                tmp = closure_6[0];
-                closure_3 = closure_6[1];
-              }
-            } else if (5 === c5) {
-              if (arg0 === 1) {
-                c6 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c4 = 0;
-                const obj12 = closure_130_0(closure_130_2[13]);
-                const result6 = obj12.trackAgeSignalReported("app_start", submitted, closure_0);
-                c6 = 3;
-                const obj19 = { value, done: true };
-                return obj19;
-              } else {
-                closure_8 = value;
-                c5 = 7;
-                c6 = 1;
-                const obj21 = { value: obj10.getAppStoreAgeSignalAssertion(signal, c4), done: false };
-                obj10 = closure_130_0(closure_130_2[11]);
-                return obj21;
-              }
-            } else if (6 === c5) {
-              if (arg0 === 1) {
-                c6 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c4 = 0;
-                const obj8 = closure_130_0(closure_130_2[13]);
-                const result7 = obj8.trackAgeSignalReported("app_start", submitted, closure_0);
-                c6 = 3;
-                const obj23 = { value, done: true };
-                return obj23;
-              } else {
-                closure_3 = value;
-              }
-            } else if (7 === c5) {
-              if (arg0 === 1) {
-                c6 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c4 = 0;
-                const obj6 = closure_130_0(closure_130_2[13]);
-                const result8 = obj6.trackAgeSignalReported("app_start", submitted, closure_0);
-                c6 = 3;
-                const obj27 = { value, done: true };
-                return obj27;
-              } else {
-                closure_9 = value;
-                trackAgeSignalReported = closure_130_0;
-                const obj4 = closure_130_0(closure_130_2[12]);
-                c5 = 8;
-                c6 = 1;
-                const obj28 = { value: obj4.submitAgeSignal(signal, closure_8, c4, "app_start", closure_9), done: false };
-                return obj28;
-              }
-            } else if (arg0 === 1) {
-              c6 = 3;
+          } else if (4 === c4) {
+            if (arg0 === 1) {
+              c5 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c4 = 0;
-              const obj2 = closure_130_0(closure_130_2[13]);
-              const result9 = obj2.trackAgeSignalReported("app_start", submitted, closure_0);
-              c6 = 3;
-              const obj29 = { value, done: true };
-              return obj29;
+              c3 = 0;
+              const obj14 = closure_129_0(closure_129_2[11]);
+              const result6 = obj14.trackAgeSignalReported("app_start", submitted, closure_0);
+              c5 = 3;
+              const obj15 = { value, done: true };
+              return obj15;
             } else {
-              closure_0 = value;
-              submitted = "submitted";
-              if (!tmp.degraded) {
-                obj = closure_130_0(closure_130_2[10]);
-                const result10 = obj.recordAgeSignalSubmitted(signal, closure_0);
-              }
-              c4 = 1;
+              closure_3 = value;
+              c4 = 5;
+              c5 = 1;
+              const obj21 = { value: obj12.getAgeSignalIntegrityToken(closure_3, closure_2), done: false };
+              obj12 = closure_129_0(closure_129_2[9]);
+              return obj21;
             }
-            signal = tmp.signal;
-            trackAgeSignalReported = closure_130_0(closure_130_2[11]).getAgeSignalIntegrityToken;
-            c5 = 5;
-            c6 = 1;
-            const obj30 = { value: trackAgeSignalReported(closure_3, signal), done: false };
-            const tmp62 = closure_130_0(closure_130_2[11]);
-            return obj30;
+          } else if (5 === c4) {
+            if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c3 = 0;
+              const obj10 = closure_129_0(closure_129_2[11]);
+              const result7 = obj10.trackAgeSignalReported("app_start", submitted, closure_0);
+              c5 = 3;
+              const obj25 = { value, done: true };
+              return obj25;
+            } else {
+              closure_4 = value;
+              c4 = 6;
+              c5 = 1;
+              const obj27 = { value: obj8.getAppStoreAgeSignalAssertion(closure_2), done: false };
+              obj8 = closure_129_0(closure_129_2[9]);
+              return obj27;
+            }
+          } else if (6 === c4) {
+            if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c3 = 0;
+              const obj6 = closure_129_0(closure_129_2[11]);
+              const result8 = obj6.trackAgeSignalReported("app_start", submitted, closure_0);
+              c5 = 3;
+              const obj30 = { value, done: true };
+              return obj30;
+            } else {
+              closure_5 = value;
+              const obj4 = closure_129_0(closure_129_2[10]);
+              const str = "app_start";
+              c4 = 7;
+              c5 = 1;
+              const obj31 = { value: obj4.submitAgeSignal(closure_2, closure_4, "app_start", closure_5), done: false };
+              return obj31;
+            }
+          } else if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c3 = 0;
+            const obj2 = closure_129_0(closure_129_2[11]);
+            const result9 = obj2.trackAgeSignalReported("app_start", submitted, closure_0);
+            c5 = 3;
+            const obj32 = { value, done: true };
+            return obj32;
+          } else {
+            closure_0 = value;
+            submitted = "submitted";
+            obj = closure_129_0(closure_129_2[8]);
+            const result10 = obj.recordAgeSignalSubmitted(closure_2, closure_0);
+            c3 = 1;
           }
-          c4 = 0;
-          trackAgeSignalReported = closure_130_0(closure_130_2[13]).trackAgeSignalReported;
-          const tmp109 = closure_130_0(closure_130_2[13]);
-          const result11 = trackAgeSignalReported("app_start", submitted, closure_0);
-          c6 = 3;
-          return { value: "JSON", done: "+95" };
+          c3 = 0;
+          const obj28 = closure_129_0(closure_129_2[11]);
+          const result11 = obj28.trackAgeSignalReported("app_start", submitted, closure_0);
+          c5 = 3;
+          return { value: "JSON", done: null };
         }
-      } catch (tmp129) {
-        closure_3 = tmp129;
-        if (0 === c4) {
-          c6 = 3;
-          throw tmp129;
-        } else if (1 === tmp131) {
-          c5 = 1;
+      } catch (tmp125) {
+        closure_2 = tmp125;
+        if (0 === c3) {
+          c5 = 3;
+          throw tmp125;
+        } else if (1 === tmp127) {
+          c4 = 1;
         } else {
-          c5 = 2;
+          c4 = 2;
         }
       }
     }
   });
   return obj(...arguments);
 };
-function startAgeSignalReport(isColdLaunch, connection) {
-  let closure_2;
-  let obj2;
-  let tmp = null != UserStore.getCurrentUser();
-  if (tmp) {
-    obj = require("AppStoreAgeSignalSupport");
-    let result = obj.isAppStoreAgeSignalSupported();
-    const tmp2 = _require;
-    if (result) {
-      const tmp2Result = tmp2(5901);
-      result = tmp2Result.shouldCollectAppStoreSignal();
-    }
-    tmp = result;
-  }
-  if (tmp) {
-    const obj3 = require("PlatformUtils");
-    const isAndroidResult = obj3.isAndroid() && AppStateStore.getState() !== AppStates.ACTIVE;
-    if (!isAndroidResult) {
-      _require = isColdLaunch;
-      let closure_1 = connection;
-      function _run() {
-        obj = _asyncToGenerator(async (arg0, value) => {
-          function performAgeCheck() {
-            return closure_1_15(...arguments);
-          }
-          if (c5 === 2) {
-            c5 = 3;
-            throw new TypeError("Generator functions may not be called on executing generators");
-          } else if (tmp3 === 3) {
-            if (arg0 === 1) {
-              throw value;
-            } else if (arg0 === 2) {
-              const obj2 = { value, done: true };
-              return obj2;
-            } else {
-              return { value: "JSON", done: "+95" };
-            }
-          } else {
-            let c3;
-            try {
-              c5 = 2;
-              if (0 === c4) {
-                if (arg0 === 1) {
-                  c5 = 3;
-                  throw value;
-                } else if (arg0 === 2) {
-                  c5 = 3;
-                  const obj3 = { value, done: true };
-                  return obj3;
-                } else {
-                  let closure_1 = tmp;
-                  let closure_0 = tmp;
-                  c3 = 1;
-                  if (null != closure_2_2) {
-                    c4 = 2;
-                    c5 = 1;
-                    const obj4 = { value: tmp27, done: false };
-                    return obj4;
-                  }
-                }
-              } else if (1 === c4) {
-                c3 = 0;
-                const tmp23 = closure_2;
-                if (c11 === closure_129_4) {
-                  c11 = null;
-                }
-                throw tmp23;
-              } else if (2 === c4) {
-                if (arg0 === 1) {
-                  c5 = 3;
-                  throw value;
-                } else if (arg0 === 2) {
-                  c3 = 0;
-                  if (c11 === closure_129_4) {
-                    c11 = null;
-                  }
-                  c5 = 3;
-                  const obj5 = { value, done: true };
-                  return obj5;
-                } else if (closure_129_1 !== closure_1_12) {
-                  c3 = 0;
-                  if (c11 === closure_129_4) {
-                    c11 = null;
-                  }
-                  c5 = 3;
-                  return { value: "JSON", done: "+95" };
-                } else if (closure_1_17()) {
-                  const obj6 = { isColdLaunch: closure_129_0, connection: closure_129_1, until: "foreground" };
-                  c3 = 0;
-                  if (c11 === closure_129_4) {
-                    c11 = null;
-                  }
-                  c5 = 3;
-                  const obj7 = { value: undefined, done: true };
-                  return obj7;
-                }
-              } else if (arg0 === 1) {
-                c5 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c3 = 0;
-                if (c11 === closure_129_4) {
-                  c11 = null;
-                }
-                c5 = 3;
-                obj = { value, done: true };
-                return obj;
-              } else {
-                c3 = 0;
-                if (c11 === closure_129_4) {
-                  c11 = null;
-                }
-                c5 = 3;
-                return { value: "JSON", done: "+95" };
-              }
-              c4 = 3;
-              c5 = 1;
-              const obj8 = { value: performAgeCheck(closure_129_0), done: false };
-              return obj8;
-            } catch (tmp31) {
-              closure_2 = tmp31;
-              if (0 === c3) {
-                c5 = 3;
-                throw tmp31;
-              } else {
-                c4 = 1;
-              }
-            }
-          }
-        });
-        return obj(...arguments);
-      }
-      dependencyMap = closure_11;
-      const tmp13 = (function run() {
-        return obj(...arguments);
-      })();
-      let closure_4 = tmp13;
-      closure_11 = tmp13;
-      let closure_9 = tmp13;
-    }
-  }
-}
 function mustWaitForForeground() {
   obj = PlatformUtils;
   const isAndroidResult = obj.isAndroid() && AppStateStore.getState() !== AppStates.ACTIVE;
   return isAndroidResult;
 }
-obj = function _settleAppStoreAgeSignalReport() {
-  obj = _asyncToGenerator(async (arg0, value) => {
-    if (c0 === 2) {
-      c0 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp2 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
-      } else {
-        return { value: "JSON", done: "+95" };
-      }
-    } else {
-      try {
-        c0 = 2;
-        if (0 === c1) {
-          if (arg0 === 1) {
-            c0 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c0 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else if (null != closure_2_9) {
-            const items = [tmp11, ];
-            const obj2 = require("TimeUtils");
-            items[1] = obj2.sleep(15000);
-            c1 = 1;
-            c0 = 1;
-            const obj5 = { value: race(items), done: false };
-            return obj5;
-          }
-        } else if (arg0 === 1) {
-          c0 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c0 = 3;
-          obj = { value, done: true };
-          return obj;
-        }
-        c0 = 3;
-        return { value: "JSON", done: "+95" };
-      } catch (tmp7) {
-        c0 = 3;
-        throw tmp7;
-      }
-    }
-  });
-  return obj(...arguments);
-};
-let _asyncToGenerator = _asyncToGenerator_mod;
 const AppStates = Constants.AppStates;
-let c8 = false;
-let c9 = null;
-let c10 = null;
-let c11 = null;
-let sum = 0;
+let closure_7 = null;
+let c8 = null;
+let c9 = 0;
 let result = size.fileFinishedImporting("modules/age_assurance/native/AppStoreAgeSignalReport.tsx");
 
 export function isAppStoreAgeSignalColdLaunch() {
-  return 1 === sum;
+  return 1 === c9;
 }
 export function isAppStoreAgeSignalLaunchPending() {
-  return !c8;
+  return 0 === c9;
 }
 export function queueAppStoreAgeSignalSubmit(submitUserInitiatedAgeSignal) {
-  let closure_4;
   function settle() {
     return obj(...arguments);
   }
@@ -578,7 +353,7 @@ export function queueAppStoreAgeSignalSubmit(submitUserInitiatedAgeSignal) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -607,11 +382,11 @@ export function queueAppStoreAgeSignalSubmit(submitUserInitiatedAgeSignal) {
             obj = { value, done: true };
             return obj;
           } else {
-            if (c11 === closure_128_4) {
-              c11 = null;
+            if (c8 === closure_128_4) {
+              c8 = null;
             }
             c2 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp10) {
           c2 = 3;
@@ -621,8 +396,8 @@ export function queueAppStoreAgeSignalSubmit(submitUserInitiatedAgeSignal) {
     });
     return obj(...arguments);
   };
-  let closure_1 = closure_11;
-  const tmp = (async (arg0, value) => {
+  let closure_1 = closure_8;
+  const tmp = obj(function*(arg0, value) {
     if (c2 === 2) {
       c2 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -633,7 +408,7 @@ export function queueAppStoreAgeSignalSubmit(submitUserInitiatedAgeSignal) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -688,62 +463,190 @@ export function queueAppStoreAgeSignalSubmit(submitUserInitiatedAgeSignal) {
   })();
   let closure_2 = tmp;
   const tmp2 = settle();
-  _asyncToGenerator = tmp2;
-  closure_11 = tmp2;
+  let closure_4 = tmp2;
+  closure_8 = tmp2;
   return tmp;
 }
-export function beginAppStoreAgeSignalReport(result) {
-  let flag = result;
-  if (result === undefined) {
-    flag = false;
-  }
-  c8 = true;
-  sum = sum + 1;
-  c9 = null;
-  let c10 = null;
-  if (flag) {
-    c10 = { isColdLaunch: !c8, connection: sum, until: "post_connection_open" };
-    obj = { isColdLaunch: !c8, connection: sum, until: "post_connection_open" };
-  } else {
-    startAgeSignalReport(!c8, sum);
-  }
+export function beginAppStoreAgeSignalReport() {
+  connection = connection + 1;
+  closure_7 = { connection, until: "post_connection_open" };
 }
 export function startPendingAppStoreAgeSignalReport() {
+  let _run;
+  let obj2;
   let until;
-  if (_null != null) {
+  if (obj2 != null) {
     until = tmp.until;
   }
   if ("post_connection_open" === until) {
-    _null = null;
-    startAgeSignalReport(_null.isColdLaunch, _null.connection);
-  }
-}
-export function resumeAppStoreAgeSignalReport() {
-  let require;
-  const tmp = c10;
-  let until;
-  if (c10 != null) {
-    until = tmp.until;
-  }
-  if ("foreground" === until) {
-    c10 = null;
+    obj2 = null;
+    connection = tmp.connection;
     let tmp6 = null != UserStore.getCurrentUser();
     if (tmp6) {
-      const tmp3 = require;
-      obj = AppStoreAgeSignalSupport;
+      obj = connection(_run[5]);
       let result = obj.isAppStoreAgeSignalSupported();
+      const tmp3 = connection;
+      const tmp4 = _run;
       if (result) {
-        const tmp3Result = tmp3(5901);
+        const tmp3Result = tmp3(tmp4[12]);
         result = tmp3Result.shouldCollectAppStoreSignal();
       }
       tmp6 = result;
     }
     if (tmp6) {
-      ({ isColdLaunch: require, connection: importDefault } = tmp);
+      const obj3 = connection(_run[13]);
+      const isAndroidResult = obj3.isAndroid() && AppStateStore.getState() !== AppStates.ACTIVE;
+      if (isAndroidResult) {
+        obj2 = { connection, until: "foreground" };
+      } else {
+        _run = function _run() {
+          obj = _asyncToGenerator(async (arg0, value) => {
+            function performAgeCheck() {
+              return closure_1_11(...arguments);
+            }
+            if (c5 === 2) {
+              c5 = 3;
+              throw new TypeError("Generator functions may not be called on executing generators");
+            } else if (tmp3 === 3) {
+              if (arg0 === 1) {
+                throw value;
+              } else if (arg0 === 2) {
+                const obj2 = { value, done: true };
+                return obj2;
+              } else {
+                return { value: "JSON", done: null };
+              }
+            } else {
+              let c3;
+              try {
+                c5 = 2;
+                if (0 === c4) {
+                  if (arg0 === 1) {
+                    c5 = 3;
+                    throw value;
+                  } else if (arg0 === 2) {
+                    c5 = 3;
+                    const obj3 = { value, done: true };
+                    return obj3;
+                  } else {
+                    closure_1 = tmp;
+                    let closure_0 = tmp;
+                    c3 = 1;
+                    if (null != closure_2_1) {
+                      c4 = 2;
+                      c5 = 1;
+                      const obj4 = { value: tmp26, done: false };
+                      return obj4;
+                    }
+                  }
+                } else if (1 === c4) {
+                  c3 = 0;
+                  const tmp22 = closure_2;
+                  if (c8 === closure_129_3) {
+                    c8 = null;
+                  }
+                  throw tmp22;
+                } else if (2 === c4) {
+                  if (arg0 === 1) {
+                    c5 = 3;
+                    throw value;
+                  } else if (arg0 === 2) {
+                    c3 = 0;
+                    if (c8 === closure_129_3) {
+                      c8 = null;
+                    }
+                    c5 = 3;
+                    const obj5 = { value, done: true };
+                    return obj5;
+                  } else if (closure_129_0 !== closure_1_9) {
+                    c3 = 0;
+                    if (c8 === closure_129_3) {
+                      c8 = null;
+                    }
+                    c5 = 3;
+                    return { value: "JSON", done: null };
+                  } else if (closure_1_12()) {
+                    const obj6 = { connection: closure_129_0, until: "foreground" };
+                    c3 = 0;
+                    if (c8 === closure_129_3) {
+                      c8 = null;
+                    }
+                    c5 = 3;
+                    const obj7 = { value: undefined, done: true };
+                    return obj7;
+                  }
+                } else if (arg0 === 1) {
+                  c5 = 3;
+                  throw value;
+                } else if (arg0 === 2) {
+                  c3 = 0;
+                  if (c8 === closure_129_3) {
+                    c8 = null;
+                  }
+                  c5 = 3;
+                  obj = { value, done: true };
+                  return obj;
+                } else {
+                  c3 = 0;
+                  if (c8 === closure_129_3) {
+                    c8 = null;
+                  }
+                  c5 = 3;
+                  return { value: "JSON", done: null };
+                }
+                c4 = 3;
+                c5 = 1;
+                const obj8 = { value: performAgeCheck(), done: false };
+                return obj8;
+              } catch (tmp28) {
+                closure_2 = tmp28;
+                if (0 === c3) {
+                  c5 = 3;
+                  throw tmp28;
+                } else {
+                  c4 = 1;
+                }
+              }
+            }
+          });
+          return obj(...arguments);
+        };
+        let closure_1 = closure_8;
+        const tmp13 = (function run() {
+          return obj(...arguments);
+        })();
+        let closure_3 = tmp13;
+        closure_8 = tmp13;
+      }
+    }
+  }
+}
+export function resumeAppStoreAgeSignalReport() {
+  const tmp = c7;
+  let until;
+  if (c7 != null) {
+    until = tmp.until;
+  }
+  if ("foreground" === until) {
+    c7 = null;
+    let tmp6 = null != UserStore.getCurrentUser();
+    if (tmp6) {
+      const tmp3 = connection;
+      const tmp4 = obj;
+      obj = connection(obj[5]);
+      let result = obj.isAppStoreAgeSignalSupported();
+      if (result) {
+        const tmp3Result = tmp3(tmp4[12]);
+        result = tmp3Result.shouldCollectAppStoreSignal();
+      }
+      tmp6 = result;
+    }
+    if (tmp6) {
+      connection = tmp.connection;
       obj = function _run() {
         obj = _asyncToGenerator(async (arg0, value) => {
           function performAgeCheck() {
-            return closure_1_15(...arguments);
+            return closure_1_11(...arguments);
           }
           if (c5 === 2) {
             c5 = 3;
@@ -755,7 +658,7 @@ export function resumeAppStoreAgeSignalReport() {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } else {
             let c3;
@@ -770,47 +673,47 @@ export function resumeAppStoreAgeSignalReport() {
                   const obj3 = { value, done: true };
                   return obj3;
                 } else {
-                  let closure_1 = tmp;
+                  closure_1 = tmp;
                   let closure_0 = tmp;
                   c3 = 1;
-                  if (null != closure_2_2) {
+                  if (null != closure_2_1) {
                     c4 = 2;
                     c5 = 1;
-                    const obj4 = { value: tmp27, done: false };
+                    const obj4 = { value: tmp26, done: false };
                     return obj4;
                   }
                 }
               } else if (1 === c4) {
                 c3 = 0;
-                const tmp23 = closure_2;
-                if (c11 === closure_129_4) {
-                  c11 = null;
+                const tmp22 = closure_2;
+                if (c8 === closure_129_3) {
+                  c8 = null;
                 }
-                throw tmp23;
+                throw tmp22;
               } else if (2 === c4) {
                 if (arg0 === 1) {
                   c5 = 3;
                   throw value;
                 } else if (arg0 === 2) {
                   c3 = 0;
-                  if (c11 === closure_129_4) {
-                    c11 = null;
+                  if (c8 === closure_129_3) {
+                    c8 = null;
                   }
                   c5 = 3;
                   const obj5 = { value, done: true };
                   return obj5;
-                } else if (closure_129_1 !== closure_1_12) {
+                } else if (closure_129_0 !== closure_1_9) {
                   c3 = 0;
-                  if (c11 === closure_129_4) {
-                    c11 = null;
+                  if (c8 === closure_129_3) {
+                    c8 = null;
                   }
                   c5 = 3;
-                  return { value: "JSON", done: "+95" };
-                } else if (closure_1_17()) {
-                  const obj6 = { isColdLaunch: closure_129_0, connection: closure_129_1, until: "foreground" };
+                  return { value: "JSON", done: null };
+                } else if (closure_1_12()) {
+                  const obj6 = { connection: closure_129_0, until: "foreground" };
                   c3 = 0;
-                  if (c11 === closure_129_4) {
-                    c11 = null;
+                  if (c8 === closure_129_3) {
+                    c8 = null;
                   }
                   c5 = 3;
                   const obj7 = { value: undefined, done: true };
@@ -821,29 +724,29 @@ export function resumeAppStoreAgeSignalReport() {
                 throw value;
               } else if (arg0 === 2) {
                 c3 = 0;
-                if (c11 === closure_129_4) {
-                  c11 = null;
+                if (c8 === closure_129_3) {
+                  c8 = null;
                 }
                 c5 = 3;
                 obj = { value, done: true };
                 return obj;
               } else {
                 c3 = 0;
-                if (c11 === closure_129_4) {
-                  c11 = null;
+                if (c8 === closure_129_3) {
+                  c8 = null;
                 }
                 c5 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
               c4 = 3;
               c5 = 1;
-              const obj8 = { value: performAgeCheck(closure_129_0), done: false };
+              const obj8 = { value: performAgeCheck(), done: false };
               return obj8;
-            } catch (tmp31) {
-              closure_2 = tmp31;
+            } catch (tmp28) {
+              closure_2 = tmp28;
               if (0 === c3) {
                 c5 = 3;
-                throw tmp31;
+                throw tmp28;
               } else {
                 c4 = 1;
               }
@@ -852,16 +755,12 @@ export function resumeAppStoreAgeSignalReport() {
         });
         return obj(...arguments);
       };
-      dependencyMap = closure_11;
+      let closure_1 = closure_8;
       const tmp8 = (function run() {
         return obj(...arguments);
       })();
-      let closure_4 = tmp8;
-      closure_11 = tmp8;
-      let closure_9 = tmp8;
+      let closure_3 = tmp8;
+      closure_8 = tmp8;
     }
   }
-}
-export function settleAppStoreAgeSignalReport() {
-  return obj(...arguments);
 }

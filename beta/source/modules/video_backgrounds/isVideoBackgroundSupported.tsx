@@ -1,12 +1,12 @@
-// Module ID: 5638
-// Function ID: 5639
+// Module ID: 5799
+// Function ID: 5800
 // Name: isVideoBackgroundSupported
-// Dependencies: [2137, 5451, 2]
+// Dependencies: [2140, 5600, 2]
 // Exports: default
 
-// Module 5638 (isVideoBackgroundSupported)
-import Constants from "Constants" /* 5451 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+// Module 5799 (isVideoBackgroundSupported)
+import Constants from "Constants" /* 5600 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import size from "module_2" /* 2 */;
 
 const Features = Constants.Features;

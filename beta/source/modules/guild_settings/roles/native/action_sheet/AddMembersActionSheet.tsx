@@ -1,28 +1,28 @@
-// Module ID: 20780
-// Function ID: 20781
+// Module ID: 21074
+// Function ID: 21075
 // Name: AddMembersActionSheet
-// Dependencies: [32, 19, 17, 20774, 21, 5244, 575, 5305, 10723, 6876, 7353, 5808, 1188, 5253, 1113, 7627, 9238, 6634, 20779, 11, 9243, 12492, 7653, 7652, 5776, 9251, 5671, 5762, 2]
+// Dependencies: [32, 19, 17, 21068, 21, 5396, 575, 5430, 10916, 7039, 7516, 5970, 1189, 5405, 1114, 7790, 9429, 6797, 21073, 11, 9434, 12955, 7816, 7815, 5937, 9442, 5832, 5923, 2]
 // Exports: default
 
-// Module 20780 (AddMembersActionSheet)
+// Module 21074 (AddMembersActionSheet)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1113 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
-import react_native2 from "react-native" /* 5305 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import RegexUtilsDefault from "RegexUtils" /* 5808 */;
-import GuildUtilsDefault from "GuildUtils" /* 6634 */;
-import FormCheckbox from "FormCheckbox" /* 6876 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9251 */;
-import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10723 */;
-import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20774 */;
-import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 20779 */;
+import intl4 from "intl" /* 1114 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5405 */;
+import react_native2 from "react-native" /* 5430 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import RegexUtilsDefault from "RegexUtils" /* 5970 */;
+import GuildUtilsDefault from "GuildUtils" /* 6797 */;
+import FormCheckbox from "FormCheckbox" /* 7039 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9442 */;
+import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10916 */;
+import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 21068 */;
+import GuildSettingsRolesUtils from "GuildSettingsRolesUtils" /* 21073 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;

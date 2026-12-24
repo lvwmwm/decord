@@ -1,12 +1,12 @@
-// Module ID: 1453
-// Function ID: 1454
+// Module ID: 1456
+// Function ID: 1457
 // Name: ApexExperiment
-// Dependencies: [1248, 2, 1454, 1456]
+// Dependencies: [1249, 2, 1457, 1459]
 
-// Module 1453 (ApexExperiment)
-import apex_ApexExperiment from "apex/ApexExperiment" /* 1454 */;
-import apex_ApexTypes from "apex/ApexTypes" /* 1456 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
+// Module 1456 (ApexExperiment)
+import apex_ApexExperiment from "apex/ApexExperiment" /* 1457 */;
+import apex_ApexTypes from "apex/ApexTypes" /* 1459 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import size from "module_2" /* 2 */;
 
 const apex_ApexExperimentDefault = apex_ApexExperiment;

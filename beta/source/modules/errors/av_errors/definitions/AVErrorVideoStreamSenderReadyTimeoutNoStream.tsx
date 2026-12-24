@@ -1,12 +1,12 @@
-// Module ID: 21066
-// Function ID: 21067
+// Module ID: 21405
+// Function ID: 21406
 // Name: AVErrorVideoStreamSenderReadyTimeoutNoStream
-// Dependencies: [502, 9936, 5648, 2]
+// Dependencies: [502, 10127, 5809, 2]
 
-// Module 21066 (AVErrorVideoStreamSenderReadyTimeoutNoStream)
-import AVError from "AVError" /* 5648 */;
+// Module 21405 (AVErrorVideoStreamSenderReadyTimeoutNoStream)
+import AVError from "AVError" /* 5809 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import VideoStreamStore from "VideoStreamStore" /* 9936 */;
+import VideoStreamStore from "VideoStreamStore" /* 10127 */;
 import size from "module_2" /* 2 */;
 
 let obj = {

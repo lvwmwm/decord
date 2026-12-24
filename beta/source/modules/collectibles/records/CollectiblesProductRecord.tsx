@@ -1,15 +1,15 @@
-// Module ID: 8354
-// Function ID: 8355
+// Module ID: 8522
+// Function ID: 8523
 // Name: CollectiblesProductRecord
-// Dependencies: [32, 8355, 8356, 8361, 1073, 1071, 2176, 2118, 2]
+// Dependencies: [32, 8523, 8524, 8529, 1073, 1071, 2179, 2121, 2]
 
-// Module 8354 (CollectiblesProductRecord)
+// Module 8522 (CollectiblesProductRecord)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
-import getPricesFromServerDefault from "getPricesFromServer" /* 2176 */;
+import getPricesFromServerDefault from "getPricesFromServer" /* 2179 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8355 */;
-import CollectiblesItemRecord from "CollectiblesItemRecord" /* 8356 */;
-import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8361 */;
+import CollectiblesBundledProductRecord from "CollectiblesBundledProductRecord" /* 8523 */;
+import CollectiblesItemRecord from "CollectiblesItemRecord" /* 8524 */;
+import CollectiblesStoreListingRecord from "CollectiblesStoreListingRecord" /* 8529 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -184,7 +184,8 @@ class CollectiblesProductRecord extends CollectiblesStoreListingRecord {
               let previewAssetPaths;
               let str;
               let str2;
-              let str3;
+              let str4;
+              let trimmed;
               skus = tenantMetadata;
               tenantMetadata = tenantMetadata.tenantMetadata;
               let collectibles;
@@ -200,7 +201,7 @@ class CollectiblesProductRecord extends CollectiblesStoreListingRecord {
                 }
                 ({ items, item } = obj);
                 first = _slicedToArray(tenantMetadata.selectedOptions, 1)[0];
-                const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: str, variantValue: str2, storeListingId: null, skuId: null, name: null, summary: null, styles: "Error", type: "t", premiumType: premiumType1, items, categorySkuId: str3, categoryWillUnpublishAt: skus.primaryCollectionWillUnpublishAt, isCategoryReward: closure_7.some((rewardSkuId) => rewardSkuId.rewardSkuId === id.id), prices: "mentionable", previewAssets: previewAssetPaths, googleSkuIds, eligibleOffers: tenantMetadata.eligibleOffers, variants: "MessageSnapshotRecord", bundledProducts: "person_light_skin_tone_bald", isFirstParty: collectibles.isFirstParty };
+                const obj3 = { baseVariantName: skus.name, baseVariantSkuId: first.id, variantLabel: str, variantValue: str2, storeListingId: null, skuId: null, name: null, summary: trimmed, styles: "Error", type: "t", premiumType: premiumType1, items, categorySkuId: str4, categoryWillUnpublishAt: skus.primaryCollectionWillUnpublishAt, isCategoryReward: closure_7.some((rewardSkuId) => rewardSkuId.rewardSkuId === id.id), prices: "<string:1092804177>", previewAssets: previewAssetPaths, googleSkuIds, eligibleOffers: tenantMetadata.eligibleOffers, variants: "Invited guild available in the store", bundledProducts: "<string:1372088145>", isFirstParty: collectibles.isFirstParty };
                 str = undefined;
                 const tmp5 = CollectiblesVariantProductRecord;
                 if (first != null) {
@@ -213,7 +214,11 @@ class CollectiblesProductRecord extends CollectiblesStoreListingRecord {
                 if (str2 == null) {
                   str2 = "";
                 }
-                ({ id: obj2.storeListingId, id: obj2.skuId, name: obj2.name, summary: obj2.summary } = tenantMetadata);
+                ({ id: obj2.storeListingId, id: obj2.skuId, name: obj2.name } = tenantMetadata);
+                trimmed = undefined;
+                if (skus.summary != null) {
+                  trimmed = str3.trim();
+                }
                 ({ type: obj2.type, premiumType } = collectibles);
                 let items1 = metroImportAll;
                 premiumType1 = null;
@@ -225,12 +230,12 @@ class CollectiblesProductRecord extends CollectiblesStoreListingRecord {
                   item = (item) => null != item;
                   items = items1.filter(item);
                 }
-                str3 = tmp6.primaryCollectionId;
-                if (str3 == null) {
-                  str3 = collectibles.categorySkuId;
+                str4 = tmp6.primaryCollectionId;
+                if (str4 == null) {
+                  str4 = collectibles.categorySkuId;
                 }
-                if (str3 == null) {
-                  str3 = "";
+                if (str4 == null) {
+                  str4 = "";
                 }
                 ({ prices: obj2.prices, previewAssetPaths } = tenantMetadata);
                 googleSkuIds = tenantMetadata.googleSkuIds;
@@ -245,9 +250,9 @@ class CollectiblesProductRecord extends CollectiblesStoreListingRecord {
                 if (typeof tmp5 === "function") {
                   const self2 = this;
                   const self3 = this;
-                  const tmp13 = new CollectiblesVariantProductRecord(obj3, tmp, premiumType, items1, premiumType1, item);
-                  ({ baseVariantName: tmp13.baseVariantName, baseVariantSkuId: tmp13.baseVariantSkuId, variantLabel: tmp13.variantLabel, variantValue: tmp13.variantValue } = obj3);
-                  return tmp13;
+                  const tmp14 = new CollectiblesVariantProductRecord(obj3, tmp, premiumType, items1, premiumType1, item);
+                  ({ baseVariantName: tmp14.baseVariantName, baseVariantSkuId: tmp14.baseVariantSkuId, variantLabel: tmp14.variantLabel, variantValue: tmp14.variantValue } = obj3);
+                  return tmp14;
                 } else {
                   throw new TypeError("Trying to call a non-function");
                 }
@@ -298,6 +303,7 @@ class CollectiblesProductRecord extends CollectiblesStoreListingRecord {
             ({ summary: tmp23.summary, type: tmp23.type, premiumType: tmp23.premiumType, items: tmp23.items, categorySkuId: tmp23.categorySkuId, isCategoryReward: tmp23.isCategoryReward, prices: tmp23.prices, bundledProducts: tmp23.bundledProducts, previewAssets: tmp23.previewAssets, googleSkuIds: tmp23.googleSkuIds, variants: tmp23.variants, eligibleOffers: tmp23.eligibleOffers, badgeOverride: tmp23.badgeOverride, hideBadge: tmp23.hideBadge, isFirstParty: tmp23.isFirstParty, baseVariantName: tmp23.baseVariantName, variantLabel: tmp23.variantLabel, categoryWillUnpublishAt: tmp23.categoryWillUnpublishAt } = obj4);
             return tmp23;
           } else {
+            let str4 = "Trying to call a non-function";
             throw new TypeError("Trying to call a non-function");
           }
         }

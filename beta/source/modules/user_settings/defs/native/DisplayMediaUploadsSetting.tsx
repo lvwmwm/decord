@@ -1,13 +1,13 @@
-// Module ID: 17653
-// Function ID: 17654
+// Module ID: 18079
+// Function ID: 18080
 // Name: DisplayMediaUploadsSetting
-// Dependencies: [8486, 11884, 1113, 5068, 2]
+// Dependencies: [8656, 12305, 1114, 5224, 2]
 
-// Module 17653 (DisplayMediaUploadsSetting)
-import intl2 from "intl" /* 1113 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+// Module 18079 (DisplayMediaUploadsSetting)
+import intl2 from "intl" /* 1114 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import SettingsConstants from "SettingsConstants" /* 8656 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

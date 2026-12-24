@@ -1,13 +1,13 @@
-// Module ID: 8244
-// Function ID: 8245
+// Module ID: 8409
+// Function ID: 8410
 // Name: AppStoreUserInitiatedAgeSignal
-// Dependencies: [32, 5, 8239, 8228, 8079, 8240, 8233, 8243, 2]
+// Dependencies: [32, 5, 8404, 8393, 8244, 8405, 8398, 8408, 2]
 // Exports: submitUserInitiatedAgeSignal
 
-// Module 8244 (AppStoreUserInitiatedAgeSignal)
-import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8079 */;
-import AppStoreAgeAssuranceDefault from "AppStoreAgeAssurance" /* 8228 */;
-import AppStoreAgeSignalAttestation from "AppStoreAgeSignalAttestation" /* 8239 */;
+// Module 8409 (AppStoreUserInitiatedAgeSignal)
+import AppStoreAgeSignalSupport from "AppStoreAgeSignalSupport" /* 8244 */;
+import AppStoreAgeAssuranceDefault from "AppStoreAgeAssurance" /* 8393 */;
+import AppStoreAgeSignalAttestation from "AppStoreAgeSignalAttestation" /* 8404 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -28,7 +28,7 @@ let obj = function _submitUserInitiatedAgeSignal() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -114,7 +114,7 @@ let obj = function _submitUserInitiatedAgeSignal() {
             closure_4 = value;
             c4 = 4;
             c5 = 1;
-            const obj13 = { value: obj8.getAppStoreAgeSignalAssertion(appleVerifiedMethod, false), done: false };
+            const obj13 = { value: obj8.getAppStoreAgeSignalAssertion(appleVerifiedMethod), done: false };
             obj8 = closure_129_0(closure_129_2[2]);
             return obj13;
           }
@@ -132,7 +132,7 @@ let obj = function _submitUserInitiatedAgeSignal() {
             const obj5 = closure_129_0(closure_129_2[5]);
             c4 = 5;
             c5 = 1;
-            const obj16 = { value: obj5.submitAgeSignal(appleVerifiedMethod, closure_4, false, "user_initiated", closure_5), done: false };
+            const obj16 = { value: obj5.submitAgeSignal(appleVerifiedMethod, closure_4, "user_initiated", closure_5), done: false };
             return obj16;
           }
         } else if (arg0 === 1) {

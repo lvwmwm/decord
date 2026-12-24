@@ -1,11 +1,11 @@
-// Module ID: 9561
-// Function ID: 9562
+// Module ID: 9752
+// Function ID: 9753
 // Name: useRedeemVirtualCurrency
-// Dependencies: [5, 32, 19, 9562, 6037, 9559, 1113, 2]
+// Dependencies: [5, 32, 19, 9753, 6199, 9750, 1114, 2]
 // Exports: useRedeemVirtualCurrency
 
-// Module 9561 (useRedeemVirtualCurrency)
-import intl3 from "intl" /* 1113 */;
+// Module 9752 (useRedeemVirtualCurrency)
+import intl3 from "intl" /* 1114 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -81,7 +81,7 @@ export function useRedeemVirtualCurrency(arg0) {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -164,7 +164,7 @@ export function useRedeemVirtualCurrency(arg0) {
               v3(false);
             }
             v3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp52) {
           if (0 === v0) {

@@ -1,11 +1,11 @@
-// Module ID: 8923
-// Function ID: 8924
+// Module ID: 9109
+// Function ID: 9110
 // Name: useStateFromSharedValue
-// Dependencies: [32, 19, 1265, 1712, 2]
+// Dependencies: [32, 19, 1266, 1715, 2]
 // Exports: default, useDerivedStateFromSharedValue
 
-// Module 8923 (useStateFromSharedValue)
-import _mod1712 from "module_1712" /* 1712 */;
+// Module 9109 (useStateFromSharedValue)
+import _mod1715 from "module_1715" /* 1715 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -28,8 +28,8 @@ export default function useStateFromSharedValue(arg0) {
     let tmp10;
     let tmp9;
     let obj = map;
-    let tmp = activeIndex;
-    let value = map.get(activeIndex);
+    let tmp = selectedIndex;
+    let value = map.get(selectedIndex);
     if (value == null) {
       const tmp3 = globalThis;
       const _Set = Set;
@@ -54,15 +54,15 @@ export default function useStateFromSharedValue(arg0) {
       sum = sum + 1;
       value = obj2;
     }
-    activeIndex = value;
+    selectedIndex = value;
     let listeners = value.listeners;
     listeners.add(callback);
     if (1 === value.listeners.size) {
       const result = obj.set(tmp, value);
-      const tmp18 = activeIndex(callback[3]);
+      const tmp18 = selectedIndex(callback[3]);
       let items = [closure_1_6, ];
       const scheduleOnUI = tmp18.scheduleOnUI;
-      items[1] = activeIndex(callback[3]).scheduleOnRN;
+      items[1] = selectedIndex(callback[3]).scheduleOnRN;
       let c0;
       [tmp9, tmp10] = items;
       function useStateFromSharedValueTsx1(arg0, arg1, addListener) {
@@ -88,15 +88,15 @@ export default function useStateFromSharedValue(arg0) {
         }
         useStateFromSharedValueTsx2.__workletHash = 7876346397934;
         useStateFromSharedValueTsx2.__initData = tmp3;
-        const obj = _mod1712;
-        obj.scheduleOnUI(useStateFromSharedValueTsx2, tmp.listenerId, activeIndex);
-        map.delete(activeIndex);
+        const obj = _mod1715;
+        obj.scheduleOnUI(useStateFromSharedValueTsx2, tmp.listenerId, selectedIndex);
+        map.delete(selectedIndex);
       }
     };
   }, items);
   return first;
 };
-export function useDerivedStateFromSharedValue(activeIndex, set) {
+export function useDerivedStateFromSharedValue(selectedIndex, set) {
   let closure_129_2;
   let tmp2;
   let closure_1 = set;
@@ -111,13 +111,13 @@ export function useDerivedStateFromSharedValue(activeIndex, set) {
     closure_0 = arg0;
     return closure_2((items1) => ref.current(closure_0, items1));
   }, []);
-  let items = [activeIndex, callback];
+  let items = [selectedIndex, callback];
   const layoutEffect1 = react.useLayoutEffect(function() {
     let tmp10;
     let tmp9;
     let obj = map;
-    let tmp = activeIndex;
-    let value = map.get(activeIndex);
+    let tmp = selectedIndex;
+    let value = map.get(selectedIndex);
     if (value == null) {
       const tmp3 = globalThis;
       const _Set = Set;
@@ -142,15 +142,15 @@ export function useDerivedStateFromSharedValue(activeIndex, set) {
       sum = sum + 1;
       value = obj2;
     }
-    activeIndex = value;
+    selectedIndex = value;
     let listeners = value.listeners;
     listeners.add(callback);
     if (1 === value.listeners.size) {
       const result = obj.set(tmp, value);
-      const tmp18 = activeIndex(callback[3]);
+      const tmp18 = selectedIndex(callback[3]);
       let items = [closure_1_6, ];
       const scheduleOnUI = tmp18.scheduleOnUI;
-      items[1] = activeIndex(callback[3]).scheduleOnRN;
+      items[1] = selectedIndex(callback[3]).scheduleOnRN;
       let c0;
       [tmp9, tmp10] = items;
       function useStateFromSharedValueTsx1(arg0, arg1, addListener) {
@@ -176,9 +176,9 @@ export function useDerivedStateFromSharedValue(activeIndex, set) {
         }
         useStateFromSharedValueTsx2.__workletHash = 7876346397934;
         useStateFromSharedValueTsx2.__initData = tmp3;
-        const obj = _mod1712;
-        obj.scheduleOnUI(useStateFromSharedValueTsx2, tmp.listenerId, activeIndex);
-        map.delete(activeIndex);
+        const obj = _mod1715;
+        obj.scheduleOnUI(useStateFromSharedValueTsx2, tmp.listenerId, selectedIndex);
+        map.delete(selectedIndex);
       }
     };
   }, items);

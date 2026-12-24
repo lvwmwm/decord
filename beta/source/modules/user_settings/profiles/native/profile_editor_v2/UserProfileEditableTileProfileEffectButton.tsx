@@ -1,18 +1,18 @@
-// Module ID: 16629
-// Function ID: 16630
+// Module ID: 17059
+// Function ID: 17060
 // Name: UserProfileEditableTileProfileEffectButton
-// Dependencies: [19, 17, 8829, 21, 575, 5244, 5304, 8795, 5753, 8723, 11861, 5671, 16630, 2125, 16619, 1113, 16620, 9567, 5958, 8831, 8832, 2]
+// Dependencies: [19, 17, 9015, 21, 575, 5396, 5429, 8981, 5914, 8905, 12282, 5832, 17060, 2128, 17046, 1114, 17047, 9758, 6119, 9017, 9018, 2]
 // Exports: default
 
-// Module 16629 (UserProfileEditableTileProfileEffectButton)
+// Module 17059 (UserProfileEditableTileProfileEffectButton)
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 8829 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 9015 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -88,7 +88,7 @@ export default function UserProfileEditableTileProfileEffectButton(user) {
   const callback = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { user, currentProfileEffect: pendingProfileEffect, guildId };
-    obj.openLazy(asyncRequire(16630, dependencyMap.paths), "Profile Effect", obj2);
+    obj.openLazy(asyncRequire(17060, dependencyMap.paths), "Profile Effect", obj2);
   }, items);
   const obj4 = { onPress: callback, disabled, accessibilityLabel: intl.string(user(pendingProfileEffect[15]).t.wR5wOo), accessibilityValue: getProfileEffectAccessibleValue(obj5), children: items1 };
   const tmp5Result = guildId(pendingProfileEffect[14]);

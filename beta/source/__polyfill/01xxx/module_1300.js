@@ -4,4 +4,4 @@
 
 // Module 1300
 
-export default Object.getOwnPropertyDescriptor;
+export default TypeError;

@@ -1,31 +1,31 @@
-// Module ID: 9387
-// Function ID: 9388
+// Module ID: 9578
+// Function ID: 9579
 // Name: GuildProfileView
-// Dependencies: [19, 17, 5115, 1071, 21, 5266, 5304, 5244, 575, 504, 5107, 1500, 1416, 9388, 5958, 6050, 5753, 9389, 5789, 9390, 5762, 9403, 14668, 2]
+// Dependencies: [19, 17, 5260, 1071, 21, 5418, 5429, 5396, 575, 504, 5269, 1503, 1419, 9579, 6119, 6212, 5914, 9580, 5950, 9581, 5923, 9594, 15057, 2]
 // Exports: default, getBackgroundForProfile
 
-// Module 9387 (GuildProfileView)
+// Module 9578 (GuildProfileView)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
-import themes from "themes" /* 5266 */;
-import native from "native" /* 5304 */;
-import useToken from "useToken" /* 5753 */;
-import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import useThemeDefault from "useTheme" /* 6050 */;
-import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 9388 */;
-import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9389 */;
-import GuildProfileHeaderDefault from "GuildProfileHeader" /* 9390 */;
-import GuildProfileGamesDefault from "GuildProfileGames" /* 9403 */;
-import GuildProfileTraitsDefault from "GuildProfileTraits" /* 14668 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5269 */;
+import themes from "themes" /* 5418 */;
+import native from "native" /* 5429 */;
+import useToken from "useToken" /* 5914 */;
+import LinearGradientDefault from "LinearGradient" /* 5950 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import useThemeDefault from "useTheme" /* 6212 */;
+import getDevicePixelRatioDefault from "getDevicePixelRatio" /* 9579 */;
+import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9580 */;
+import GuildProfileHeaderDefault from "GuildProfileHeader" /* 9581 */;
+import GuildProfileGamesDefault from "GuildProfileGames" /* 9594 */;
+import GuildProfileTraitsDefault from "GuildProfileTraits" /* 15057 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildStore from "GuildStore" /* 5260 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let metroImportAll;
@@ -52,7 +52,7 @@ function GuildProfileBackground(guildProfile) {
     if (null != guildProfile.customBanner) {
       ({ id: obj2.id, customBanner: obj2.splash } = guildProfile);
       const obj3 = { id: null, splash: null, size: getDevicePixelRatioDefault() * width };
-      const getGuildDiscoverySplashSource = tmp3(1416).getGuildDiscoverySplashSource;
+      const getGuildDiscoverySplashSource = tmp3(1419).getGuildDiscoverySplashSource;
       AvatarUtilsDefault;
       const guildDiscoverySplashSource = getGuildDiscoverySplashSource(obj3);
       const obj5 = { style: tmp4.imageBanner, source: guildDiscoverySplashSource };
@@ -133,22 +133,22 @@ export default function GuildProfileView(guildProfile) {
   let tmp7Result = null != guildProfile.description && guildProfile.description.length > 0;
   if (tmp7Result) {
     const obj4 = { variant: "body-md/medium", color: "text-subtle", children: guildProfile.description };
-    tmp7Result = tmp7(guildProfile(5762).Text, obj4);
+    tmp7Result = tmp7(guildProfile(5923).Text, obj4);
   }
   items2 = [tmp7Result, closure_7(GuildProfileGamesDefault, { profile: guildProfile }), closure_7(GuildProfileTraitsDefault, { profile: guildProfile })];
   items1[2] = closure_8(View, obj3);
   return closure_8(View, obj);
 };
-export function getBackgroundForProfile(theme, token) {
+export function getBackgroundForProfile(theme, profilePrimaryColor) {
   let brightenColorResult;
-  const items = [token, ];
+  const items = [profilePrimaryColor, ];
   const obj = themes;
   const isThemeDarkResult = obj.isThemeDark(theme);
   const obj2 = native;
   if (isThemeDarkResult) {
-    brightenColorResult = obj2.brightenColor(token, 0.8);
+    brightenColorResult = obj2.brightenColor(profilePrimaryColor, 0.8);
   } else {
-    brightenColorResult = obj2.darkenColor(token, 0.8);
+    brightenColorResult = obj2.darkenColor(profilePrimaryColor, 0.8);
   }
   items[1] = brightenColorResult;
   return items;

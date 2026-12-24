@@ -1,14 +1,14 @@
-// Module ID: 13469
-// Function ID: 13470
+// Module ID: 13874
+// Function ID: 13875
 // Name: ChatInputGuardMessageRequest
-// Dependencies: [5, 19, 1389, 21, 1506, 13470, 504, 13471, 5953, 1113, 5802, 13477, 2]
+// Dependencies: [5, 19, 1392, 21, 1509, 13875, 504, 13876, 6114, 1114, 5963, 13882, 2]
 
-// Module 13469 (ChatInputGuardMessageRequest)
+// Module 13874 (ChatInputGuardMessageRequest)
 import Fragment from "Fragment" /* 21 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13477 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13882 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 let c1, closure_1, dependencyMap, id, importDefault;
@@ -46,7 +46,7 @@ const memoResult = react.memo(function ChatInputGuardMessageRequest(channel) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -78,7 +78,7 @@ const memoResult = react.memo(function ChatInputGuardMessageRequest(channel) {
             obj = id(c2[10]);
             obj.transitionToChannel(closure_129_0.id, { navigationReplace: true });
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp13) {
           c3 = 3;
@@ -102,7 +102,7 @@ const memoResult = react.memo(function ChatInputGuardMessageRequest(channel) {
           const obj2 = { value, done: true };
           return obj2;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -131,7 +131,7 @@ const memoResult = react.memo(function ChatInputGuardMessageRequest(channel) {
             return obj;
           } else {
             c1 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp8) {
           c1 = 3;
@@ -143,14 +143,14 @@ const memoResult = react.memo(function ChatInputGuardMessageRequest(channel) {
   };
   const tmp = channel;
   const tmp2 = dependencyMap;
-  obj = channel(1506);
+  obj = channel(1509);
   importDefault = obj.useNavigation();
-  let obj2 = channel(13470);
+  let obj2 = channel(13875);
   const isMessageRequestRestrictedViewer = obj2.useIsMessageRequestRestrictedViewer();
   let obj3 = channel(504);
   const items = [obj];
   const stateFromStores = obj3.useStateFromStores(items, () => UserStore.getUser(channel.getRecipientId()));
-  let obj4 = channel(13471);
+  let obj4 = channel(13876);
   let obj5 = {
     user: stateFromStores,
     onError: function handleRequestError() {
@@ -169,9 +169,9 @@ const memoResult = react.memo(function ChatInputGuardMessageRequest(channel) {
   ({ acceptMessageRequest: c2, rejectMessageRequest: c3, isAcceptLoading, isRejectLoading, isUserProfileLoading, isOptimisticAccepted, isOptimisticRejected } = messageRequestActions);
   const obj6 = {
     type: "button-action",
-    message: intl.string(tmp(1113).t["e/eQVB"]),
+    message: intl.string(tmp(1114).t["e/eQVB"]),
     subtext: string(isMessageRequestRestrictedViewer ? t.YQ0uUE : t.HcVzGI),
-    buttonPrimaryText: intl3.string(tmp(1113).t.Kz8Pwr),
+    buttonPrimaryText: intl3.string(tmp(1114).t.Kz8Pwr),
     buttonPrimaryOnPress: function onAcceptClick(arg0) {
       return obj(...arguments);
     },
@@ -185,11 +185,11 @@ const memoResult = react.memo(function ChatInputGuardMessageRequest(channel) {
     buttonSecondaryLoading: isRejectLoading
   };
   const tmp8 = ChatInputGuardDefault;
-  intl = tmp(1113).intl;
-  const intl2 = tmp(1113).intl;
+  intl = tmp(1114).intl;
+  const intl2 = tmp(1114).intl;
   string = intl2.string;
-  t = tmp(1113).t;
-  intl3 = tmp(1113).intl;
+  t = tmp(1114).t;
+  intl3 = tmp(1114).intl;
   const tmp7 = obj;
   if (!isAcceptLoading) {
     isAcceptLoading = isUserProfileLoading;
@@ -197,9 +197,9 @@ const memoResult = react.memo(function ChatInputGuardMessageRequest(channel) {
   if (!isAcceptLoading) {
     isAcceptLoading = isOptimisticAccepted;
   }
-  const intl4 = tmp(1113).intl;
+  const intl4 = tmp(1114).intl;
   string2 = intl4.string;
-  t2 = tmp(1113).t;
+  t2 = tmp(1114).t;
   if (!isRejectLoading) {
     isRejectLoading = isOptimisticRejected;
   }

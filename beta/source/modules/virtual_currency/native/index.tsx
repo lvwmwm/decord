@@ -1,13 +1,13 @@
-// Module ID: 10449
-// Function ID: 10450
+// Module ID: 10642
+// Function ID: 10643
 // Name: BalanceWidgetPill
-// Dependencies: [2, 10450, 10460, 10458, 10461]
+// Dependencies: [2, 10643, 10653, 10651, 10654]
 
-// Module 10449 (BalanceWidgetPill)
-import virtual_currency_BalanceWidgetPill from "virtual_currency/BalanceWidgetPill" /* 10450 */;
-import BalanceCounter from "BalanceCounter" /* 10458 */;
-import BalanceWidgetPillButton from "BalanceWidgetPillButton" /* 10460 */;
-import BalanceWidgetActionSheetDefault from "BalanceWidgetActionSheet" /* 10461 */;
+// Module 10642 (BalanceWidgetPill)
+import virtual_currency_BalanceWidgetPill from "virtual_currency/BalanceWidgetPill" /* 10643 */;
+import BalanceCounter from "BalanceCounter" /* 10651 */;
+import BalanceWidgetPillButton from "BalanceWidgetPillButton" /* 10653 */;
+import BalanceWidgetActionSheetDefault from "BalanceWidgetActionSheet" /* 10654 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/virtual_currency/native/index.tsx");

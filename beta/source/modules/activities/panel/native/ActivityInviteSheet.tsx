@@ -1,26 +1,26 @@
-// Module ID: 20095
-// Function ID: 20096
+// Module ID: 20422
+// Function ID: 20423
 // Name: ActivityInviteSheet
-// Dependencies: [32, 19, 17, 10791, 10741, 1071, 5873, 1082, 21, 5244, 575, 10737, 7667, 7694, 5671, 5813, 10730, 11888, 504, 10743, 5874, 7653, 7652, 1113, 1188, 10744, 7421, 20096, 2]
+// Dependencies: [32, 19, 17, 10985, 10934, 1071, 6035, 1082, 21, 5396, 575, 10930, 7832, 7859, 5832, 5975, 10923, 11237, 504, 10936, 6036, 7816, 7815, 1114, 1189, 10937, 7584, 20423, 2]
 // Exports: default
 
-// Module 20095 (ActivityInviteSheet)
+// Module 20422 (ActivityInviteSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import Constants3 from "Constants" /* 5873 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5874 */;
-import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10737 */;
-import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10743 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
+import Constants3 from "Constants" /* 6035 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 6036 */;
+import UserPlaceholderRowDefault from "UserPlaceholderRow" /* 10930 */;
+import InviteSuggestionsActionCreators from "InviteSuggestionsActionCreators" /* 10936 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10791 */;
-import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10741 */;
+import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10985 */;
+import InviteSuggestionsStore from "InviteSuggestionsStore" /* 10934 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -102,8 +102,8 @@ export default function ActivityInviteSheet(activity) {
   let tmp = closure_15();
   let tmp3 = dependencyMap;
   const tmp2 = analyticsLocations;
-  const tmp4 = analyticsLocations(7667);
-  analyticsLocations = tmp4(analyticsLocations(7694).ACTIVITY_INVITE_SHEET).analyticsLocations;
+  const tmp4 = analyticsLocations(7832);
+  analyticsLocations = tmp4(analyticsLocations(7859).ACTIVITY_INVITE_SHEET).analyticsLocations;
   let tmp5 = _slicedToArray(react.useState(null), 2);
   [tmp6, c2] = tmp5;
   const tmp7 = closure_7((arg0) => arg0);
@@ -197,9 +197,9 @@ export default function ActivityInviteSheet(activity) {
   }, []);
   const tmp17 = closure_12;
   let obj2 = { value: analyticsLocations, children: tmp17(BottomSheet, obj3) };
-  const AnalyticsLocationProvider = tmp11(7667).AnalyticsLocationProvider;
+  const AnalyticsLocationProvider = tmp11(7832).AnalyticsLocationProvider;
   let tmp18 = null != tmp6;
-  BottomSheet = tmp11(7653).BottomSheet;
+  BottomSheet = tmp11(7816).BottomSheet;
   if (!tmp18) {
     tmp18 = !tmp15;
   }
@@ -207,12 +207,12 @@ export default function ActivityInviteSheet(activity) {
     tmp18 = !tmp16;
   }
   obj3 = { showGradient: tmp18, scrollable: true, startExpanded: true, header: tmp17(BottomSheetTitleHeader, obj4), children: tmp19Result };
-  obj4 = { title: intl.string(activity(1113).t["OzOM/q"]) };
-  BottomSheetTitleHeader = tmp11(7652).BottomSheetTitleHeader;
-  intl = tmp11(1113).intl;
+  obj4 = { title: intl.string(activity(1114).t["OzOM/q"]) };
+  BottomSheetTitleHeader = tmp11(7815).BottomSheetTitleHeader;
+  intl = tmp11(1114).intl;
   if (null != tmp6) {
-    const obj5 = { style: tmp.emptyState, Illustration: activity(10744).AppCrash, title: tmp6 };
-    const EmptyState2 = tmp11(1188).EmptyState;
+    const obj5 = { style: tmp.emptyState, Illustration: activity(10937).AppCrash, title: tmp6 };
+    const EmptyState2 = tmp11(1189).EmptyState;
     tmp19Result = tmp17(EmptyState2, obj5);
   } else if (0 === stateFromStores.length && tmp13) {
     tmp19Result = tmp17(Loading, {});
@@ -220,20 +220,20 @@ export default function ActivityInviteSheet(activity) {
     let tmp17Result2;
     const obj6 = { children: tmp17(View, obj7) };
     obj7 = { style: tmp.searchAndShareContainer, children: tmp17(SearchBar, obj8) };
-    obj8 = { size: "md", round: true, onChange: activity(10743).searchInviteSuggestions, placeholder: intl2.string(activity(1113).t.iI1gMg) };
-    SearchBar = tmp11(7421).SearchBar;
-    intl2 = tmp11(1113).intl;
+    obj8 = { size: "md", round: true, onChange: activity(10936).searchInviteSuggestions, placeholder: intl2.string(activity(1114).t.iI1gMg) };
+    SearchBar = tmp11(7584).SearchBar;
+    intl2 = tmp11(1114).intl;
     const items4 = [tmp17(View, obj6), ];
     const tmp19 = closure_14;
     const tmp20 = closure_13;
     if (0 === stateFromStores.length && !tmp13) {
-      const obj9 = { style: tmp.emptyState, title: intl3.string(activity(1113).t.ojoWgX) };
-      const EmptyState = tmp11(1188).EmptyState;
-      intl3 = tmp11(1113).intl;
+      const obj9 = { style: tmp.emptyState, title: intl3.string(activity(1114).t.ojoWgX) };
+      const EmptyState = tmp11(1189).EmptyState;
+      intl3 = tmp11(1114).intl;
       tmp17Result2 = tmp17(EmptyState, obj9);
     } else {
       const obj10 = { data: stateFromStores, error: tmp6, getSendState: callback, onInviteSent: callback2, onPressAvatar: callback1 };
-      tmp17Result2 = tmp17(tmp2(20096), obj10);
+      tmp17Result2 = tmp17(tmp2(20423), obj10);
     }
     const obj11 = { children: items4 };
     items4[1] = tmp17Result2;

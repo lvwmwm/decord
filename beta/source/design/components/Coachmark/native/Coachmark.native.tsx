@@ -1,24 +1,23 @@
-// Module ID: 11561
-// Function ID: 11562
+// Module ID: 11981
+// Function ID: 11982
 // Name: Coachmark
-// Dependencies: [109, 32, 19, 17, 1071, 21, 1659, 5244, 575, 10809, 8760, 5782, 5304, 10810, 5958, 5755, 5762, 5776, 1113, 6941, 9168, 8049, 1381, 2]
+// Dependencies: [109, 32, 19, 17, 1071, 21, 1662, 5396, 575, 11003, 8947, 5943, 5429, 6119, 5916, 5923, 5937, 1114, 7104, 9359, 8214, 1383, 2]
 // Exports: CoachmarkContainer
 
-// Module 11561 (Coachmark)
+// Module 11981 (Coachmark)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 5304 */;
-import react_native from "react-native" /* 5755 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import Graphic2 from "Graphic" /* 10809 */;
-import _mod10810 from "module_10810" /* 10810 */;
+import native from "native" /* 5429 */;
+import react_native from "react-native" /* 5916 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import Graphic3 from "Graphic" /* 11003 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1659 from "module_1659" /* 1659 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import module_1662 from "module_1662" /* 1662 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let Pressable;
@@ -120,53 +119,85 @@ class Coachmark {
     items3 = [
       sharedValue.useMemo(() => {
         let Graphic;
-        let obj5;
+        let Graphic2;
+        let obj10;
+        let obj6;
+        let tmp41;
         let tmp = graphic;
         if (null != graphic) {
           let str;
           if (null == tmp.aspectRatio) {
             const obj3 = native;
-            if (obj3.isAnimatedAsset(tmp)) {
-              const obj4 = _mod10810;
-              const animatedAssetAspectRatio = obj4.getAnimatedAssetAspectRatio(tmp.animation);
-              const _Object = Object;
-              const keys = Object.keys(closure_15);
-              str = keys.reduce((acc, item) => {
-                let tmp = acc;
-                const absolute = Math.abs(Math.log(graphic(renderImgComponent[9]).ASPECT_RATIO_MAP[item] / closure_0));
-                if (absolute < Math.abs(Math.log(graphic(renderImgComponent[9]).ASPECT_RATIO_MAP[acc] / closure_0))) {
-                  tmp = item;
+            if (obj3.isIllustration(tmp)) {
+              const obj4 = native;
+              if (obj4.isIlloconComponent(tmp.illustration)) {
+                const obj2 = { style: closure_3.bottomMargin, children: tmp41(Graphic2, obj6) };
+                obj6 = { aspectRatio: "1/1", style: size };
+                Graphic2 = Graphic3.Graphic;
+                const merged = Object.assign(tmp);
+                let DEFAULT_ILLOCON_GRAPHIC_SIZE = tmp.size;
+                const tmp38 = authStore;
+                const tmp39 = metroImportDefault;
+                tmp41 = authStore;
+                if (DEFAULT_ILLOCON_GRAPHIC_SIZE == null) {
+                  DEFAULT_ILLOCON_GRAPHIC_SIZE = native.DEFAULT_ILLOCON_GRAPHIC_SIZE;
                 }
-                return tmp;
-              });
+                size = { height: DEFAULT_ILLOCON_GRAPHIC_SIZE, width: "auto" };
+                return tmp38(tmp39, obj2);
+              }
             }
-            size = { height: closure_15[str], width: "auto" };
-            const obj6 = native;
-            const tmp21 = obj6.isAnimatedAsset(tmp) && { maxWidth: "100%" };
-            const merged = Object.assign(tmp21);
-            const obj2 = { style: closure_3.bottomMargin, children: authStore(Graphic, obj5) };
-            obj5 = { style: size };
-            Graphic = Graphic2.Graphic;
-            const merged1 = Object.assign(tmp);
-            return authStore(metroImportDefault, obj2);
           }
-          str = tmp.aspectRatio;
-          if (str == null) {
-            str = "1/1";
+          let graphicOwnAspectRatio;
+          if (null == tmp.aspectRatio) {
+            const obj5 = native;
+            graphicOwnAspectRatio = obj5.getGraphicOwnAspectRatio(tmp);
           }
+          if (null != graphicOwnAspectRatio) {
+            const _Object = Object;
+            const keys = Object.keys(closure_15);
+            str = keys.reduce((acc, item) => {
+              let tmp = acc;
+              const absolute = Math.abs(Math.log(graphic(renderImgComponent[9]).ASPECT_RATIO_MAP[item] / graphicOwnAspectRatio));
+              if (absolute < Math.abs(Math.log(graphic(renderImgComponent[9]).ASPECT_RATIO_MAP[acc] / graphicOwnAspectRatio))) {
+                tmp = item;
+              }
+              return tmp;
+            });
+          } else {
+            str = tmp.aspectRatio;
+            if (str == null) {
+              str = "1/1";
+            }
+          }
+          const size1 = { height: closure_15[str], width: "auto" };
+          const obj7 = native;
+          let isAnimatedAssetResult = obj7.isAnimatedAsset(tmp);
+          if (!isAnimatedAssetResult) {
+            const obj9 = native;
+            isAnimatedAssetResult = obj9.isIllustration(tmp);
+          }
+          if (isAnimatedAssetResult) {
+            isAnimatedAssetResult = { maxWidth: "100%" };
+          }
+          const merged1 = Object.assign(isAnimatedAssetResult);
+          const obj8 = { style: closure_3.bottomMargin, children: authStore(Graphic, obj10) };
+          obj10 = { style: size1 };
+          Graphic = Graphic3.Graphic;
+          const merged2 = Object.assign(tmp);
+          return authStore(metroImportDefault, obj8);
         } else {
-          let tmp34Result = null;
+          let tmp49Result = null;
           if (null != renderImgComponent) {
-            tmp34Result = tmp34();
+            tmp49Result = tmp49();
           }
           if (null != imgSource) {
             const obj = { source: tmp3, style: closure_3.image };
-            tmp34Result = authStore(FastImageDefault, obj);
+            tmp49Result = authStore(FastImageDefault, obj);
           }
           let tmp8 = null;
-          if (null != tmp34Result) {
-            const obj7 = { style: closure_3.bottomMargin, children: tmp34Result };
-            tmp8 = authStore(metroImportDefault, obj7);
+          if (null != tmp49Result) {
+            const obj11 = { style: closure_3.bottomMargin, children: tmp49Result };
+            tmp8 = authStore(metroImportDefault, obj11);
           }
           return tmp8;
         }
@@ -176,24 +207,24 @@ class Coachmark {
     let obj4 = { style: tmp.textGap, children: items5 };
     const items4 = [tmp.text, ];
     let textOnlyPadding;
-    const Text = graphic(renderImgComponent[16]).Text;
+    const Text = graphic(renderImgComponent[15]).Text;
     if (null == graphic) {
       textOnlyPadding = tmp.textOnlyPadding;
     }
     items4[1] = textOnlyPadding;
     items5 = [tmp17(Text, { style: items4, variant: "body-md/semibold", color: "mobile-text-heading-primary", children: title }), ];
     let obj5 = { style: tmp.text, variant: "body-sm/medium", color: "text-subtle", children: description };
-    items5[1] = closure_10(tmp8(renderImgComponent[16]).Text, obj5);
+    items5[1] = closure_10(tmp8(renderImgComponent[15]).Text, obj5);
     items3[1] = closure_11(closure_7, obj4);
-    const items6 = [tmp14(tmp16, obj3), , ];
+    const items6 = [tmp14(closure_7, obj3), , ];
     let tmp14Result = null;
     if (null != buttonLabel) {
       tmp14Result = null;
       if (null != onButtonPress) {
         let obj8;
         let obj6 = { style: tmp.buttonSpacing };
-        const items7 = [tmp17(tmp16, obj6), ];
-        const Button = tmp8(tmp6[17]).Button;
+        const items7 = [tmp17(closure_7, obj6), ];
+        const Button = tmp8(tmp6[16]).Button;
         if (experimental_withBlurBackground) {
           let obj7 = { variant: "secondary-overlay", size: "lg", icon: buttonIcon, text: buttonLabel, onPress: onButtonPress, grow: true };
           obj8 = obj7;
@@ -203,22 +234,22 @@ class Coachmark {
           }
           obj8 = { variant: buttonVariant, size: "sm", icon: buttonIcon, text: buttonLabel, onPress: onButtonPress, shiny: buttonShiny, grow: true };
         }
-        const obj9 = { children: items7 };
+        let obj9 = { children: items7 };
         items7[1] = closure_10(Button, obj8);
         tmp14Result = tmp14(tmp15, obj9);
       }
     }
-    const obj10 = { children: items6 };
+    let obj10 = { children: items6 };
     items6[1] = tmp14Result;
-    const obj11 = { accessibilityRole: "button", accessibilityLabel: intl.string(tmp8(renderImgComponent[18]).t.cpT0Cq), style: tmp.closeButton, onPress: onDismiss, onPressIn: callback, onPressOut: callback1, children: closure_10(XSmallIcon, obj12) };
-    intl = tmp8(tmp6[18]).intl;
+    let obj11 = { accessibilityRole: "button", accessibilityLabel: intl.string(tmp8(tmp6[17]).t.cpT0Cq), style: tmp.closeButton, onPress: onDismiss, onPressIn: callback, onPressOut: callback1, children: tmp17(XSmallIcon, obj12) };
+    intl = tmp8(tmp6[17]).intl;
     obj12 = { size: "xs", color: imgSource(renderImgComponent[8]).colors.ICON_STRONG };
-    XSmallIcon = tmp8(tmp6[19]).XSmallIcon;
+    XSmallIcon = tmp8(tmp6[18]).XSmallIcon;
     items6[2] = closure_10(Pressable, obj11);
     const tmp14Result2 = closure_11(closure_12, obj10);
     if (experimental_withBlurBackground) {
       const obj13 = { style: tmp.bodyContainer, blurTheme: "dark", pressed: sharedValue, children: tmp14Result2 };
-      tmp14Result3 = tmp17(tmp8(tmp6[20]).BackgroundBlurView, obj13);
+      tmp14Result3 = tmp17(tmp8(tmp6[19]).BackgroundBlurView, obj13);
     } else {
       const obj14 = { style: items8, children: items9 };
       items8 = [, ];
@@ -226,7 +257,7 @@ class Coachmark {
       let tmp17Result4 = null;
       if (null != gradientColor) {
         const obj15 = { style: tmp.gradient, color: gradientColor, backgroundColor: imgSource(renderImgComponent[8]).colors.MOBILE_COACHMARK_BACKGROUND_DEFAULT };
-        const ExpressiveGradient = tmp8(tmp6[21]).ExpressiveGradient;
+        const ExpressiveGradient = tmp8(tmp6[20]).ExpressiveGradient;
         tmp17Result4 = tmp17(ExpressiveGradient, obj15);
       }
       items9 = [tmp17Result4, tmp14Result2];
@@ -243,7 +274,7 @@ class Coachmark {
     };
     items10 = [tmp.container, , ];
     let shadow;
-    const tmp8Result = tmp8(renderImgComponent[22]);
+    const tmp8Result = tmp8(renderImgComponent[21]);
     if (tmp8Result.isIOS()) {
       shadow = tmp.shadow;
     }
@@ -263,7 +294,7 @@ class Coachmark {
     let merged = Object.assign(tmp13);
     items12 = [tmp.body, ];
     const tmp26 = closure_13;
-    const tmp8Result2 = tmp8(renderImgComponent[22]);
+    const tmp8Result2 = tmp8(renderImgComponent[21]);
     if (tmp8Result2.isAndroid()) {
       const items13 = [tmp.shadow, enterExitAnimatedStyles];
       items14 = items13;
@@ -305,7 +336,7 @@ let closure_3 = ["style"];
 ({ View: metroImportDefault, Pressable } = react_native2);
 const ThemeTypes = Constants.ThemeTypes;
 ({ jsx: c10, jsxs: unpackModuleId, Fragment: closure_12 } = Fragment);
-let closure_13 = module_1659.createAnimatedComponent(Pressable);
+let closure_13 = module_1662.createAnimatedComponent(Pressable);
 let createStyles = createStyles_mod;
 let obj = { container: { position: "absolute", alignItems: "center" }, shadow: obj2, body: obj3, textGap: { gap: 4 }, textOnlyPadding: obj4, bodyBgColor: obj5, gradient: obj6, bodyContainer: obj7, center: { alignItems: "center", justifyContent: "center" }, buttonSpacing: obj8, text: { maxWidth: 200, textAlign: "center" }, cursorContainer: { alignItems: "center", zIndex: 0 }, cursorHead: size, cursorSpine: size1, image: { height: 40, width: 40 }, bottomMargin: obj9, closeButton: rect };
 obj2 = {};

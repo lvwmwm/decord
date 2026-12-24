@@ -1,17 +1,17 @@
-// Module ID: 15018
-// Function ID: 15019
+// Module ID: 15405
+// Function ID: 15406
 // Name: GameCoverImage
-// Dependencies: [19, 17, 21, 5244, 14990, 575, 1113, 9448, 2]
+// Dependencies: [19, 17, 21, 5396, 15383, 575, 1114, 9639, 2]
 
-// Module 15018 (GameCoverImage)
+// Module 15405 (GameCoverImage)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import GameCoverArt from "GameCoverArt" /* 9448 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 14990 */;
+import intl2 from "intl" /* 1114 */;
+import GameCoverArt from "GameCoverArt" /* 9639 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15383 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let obj2;

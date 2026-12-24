@@ -1,15 +1,15 @@
-// Module ID: 8246
-// Function ID: 8247
+// Module ID: 8411
+// Function ID: 8412
 // Name: ManualReviewPendingAlertModal
-// Dependencies: [19, 21, 5688, 1113, 3699, 5688, 1266, 2]
+// Dependencies: [19, 21, 5849, 1114, 3813, 5849, 1267, 2]
 // Exports: default
 
-// Module 8246 (ManualReviewPendingAlertModal)
+// Module 8411 (ManualReviewPendingAlertModal)
 import Fragment from "Fragment" /* 21 */;
-import intl4 from "intl" /* 1113 */;
-import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1266 */;
-import _modDef3699 from "module_3699" /* 3699 */;
-import AlertModal2 from "AlertModal" /* 5688 */;
+import intl4 from "intl" /* 1114 */;
+import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
+import _modDef3813 from "module_3813" /* 3813 */;
+import AlertModal2 from "AlertModal" /* 5849 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,5 +27,5 @@ export default function ManualReviewPendingAlertModal() {
   intl3 = intl4.intl;
   const obj4 = { impression: { impressionName: discord_common_AnalyticsUtils.ImpressionNames.USER_AGE_VERIFICATION_MANUAL_REVIEW_PENDING } };
   ({ impressionName: discord_common_AnalyticsUtils.ImpressionNames.USER_AGE_VERIFICATION_MANUAL_REVIEW_PENDING });
-  return <AlertModal title={intl.string(_modDef3699.CNm4w6)} content={intl2.string(_modDef3699["14Fje3"])} actions={null} trackingProps={obj4} />;
+  return <AlertModal title={intl.string(_modDef3813.CNm4w6)} content={intl2.string(_modDef3813["14Fje3"])} actions={null} trackingProps={obj4} />;
 };

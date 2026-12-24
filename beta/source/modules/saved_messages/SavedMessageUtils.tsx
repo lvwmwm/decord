@@ -1,18 +1,18 @@
-// Module ID: 11623
-// Function ID: 11624
+// Module ID: 12043
+// Function ID: 12044
 // Name: SavedMessageUtils
-// Dependencies: [5, 19, 5097, 502, 5093, 1071, 1113, 2175, 504, 8017, 7734, 5415, 2]
+// Dependencies: [5, 19, 5251, 502, 5248, 1071, 1114, 2178, 504, 8189, 7899, 5541, 2]
 // Exports: savedMessageJumpToMessage, useDueInString, useSavedMessageChannel
 
-// Module 11623 (SavedMessageUtils)
-import intl2 from "intl" /* 1113 */;
-import _modDef2175 from "module_2175" /* 2175 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8017 */;
+// Module 12043 (SavedMessageUtils)
+import intl2 from "intl" /* 1114 */;
+import _modDef2178 from "module_2178" /* 2178 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8189 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -38,7 +38,7 @@ let obj = function _savedMessageJumpToMessage() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c5;
@@ -85,11 +85,11 @@ let obj = function _savedMessageJumpToMessage() {
             if (null == guildId.recipients) {
               c5 = 0;
               c7 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             } else if (guildId.recipients.length > 1) {
               c5 = 0;
               c7 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             } else {
               const recipients = guildId.recipients;
               const obj2 = closure_131_1(closure_131_2[9]);
@@ -113,9 +113,10 @@ let obj = function _savedMessageJumpToMessage() {
         }
         guildId = closure_1 == null;
         let guildId1;
+        const safeTransitionToForDirectNavigation = closure_131_0(closure_131_2[10]).safeTransitionToForDirectNavigation;
         const CHANNEL = closure_131_10.CHANNEL;
         const obj5 = closure_1;
-        const tmp16 = closure_131_1(closure_131_2[10]);
+        const tmp16 = closure_131_0(closure_131_2[10]);
         if (!guildId) {
           guildId1 = obj5.getGuildId();
         }
@@ -123,9 +124,9 @@ let obj = function _savedMessageJumpToMessage() {
         const obj6 = closure_131_0(closure_131_2[11]);
         guildId = !obj6.isGuildsOnTopOfTabs();
         const obj11 = { openChannel: true, navigationReplace: !guildId };
-        guildId = tmp16(CHANNELResult, obj11);
+        guildId = safeTransitionToForDirectNavigation(CHANNELResult, obj11);
         c7 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp29) {
         let closure_4 = tmp29;
         if (0 === c5) {
@@ -168,19 +169,19 @@ export function useDueInString(arg0) {
       H4gnX9 = intl2.t.H4gnX9;
     }
     if (type === tmp10.LONG) {
-      haia16 = tmp(1113).t.haia16;
+      haia16 = tmp(1114).t.haia16;
     } else {
-      haia16 = tmp(1113).t["Uq7Y+7"];
+      haia16 = tmp(1114).t["Uq7Y+7"];
     }
     if (now > dueAt) {
       H4gnX9 = haia16;
     }
     obj = { dueInText: formatToPlainString(H4gnX9, obj2), isOverdue: now > dueAt };
-    const intl = tmp(1113).intl;
+    const intl = tmp(1114).intl;
     formatToPlainString = intl.formatToPlainString;
     obj2 = { duration: durationResult.humanize() };
-    const duration = _modDef2175.duration;
-    _modDef2175;
+    const duration = _modDef2178.duration;
+    _modDef2178;
     const time = dueAt.getTime();
     durationResult = duration(time - now.getTime(), "millisecond");
     return obj;

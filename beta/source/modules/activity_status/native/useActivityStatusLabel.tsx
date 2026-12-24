@@ -1,21 +1,21 @@
-// Module ID: 14749
-// Function ID: 14750
+// Module ID: 15138
+// Function ID: 15139
 // Name: useActivityStatusLabel
-// Dependencies: [5822, 5093, 5176, 5623, 5186, 5445, 504, 5624, 10635, 10633, 10634, 10641, 1113, 10644, 10649, 2]
+// Dependencies: [5984, 5248, 5328, 5784, 5338, 5588, 504, 5785, 10828, 10826, 10827, 10834, 1114, 10837, 10842, 2]
 // Exports: default
 
-// Module 14749 (useActivityStatusLabel)
-import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10633 */;
-import useUserVoiceActivity from "useUserVoiceActivity" /* 10634 */;
-import isGameActivityDefault from "isGameActivity" /* 10641 */;
-import getActivityStatusTextDefault from "getActivityStatusText" /* 10644 */;
-import VoiceActivityStatus from "VoiceActivityStatus" /* 10649 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+// Module 15138 (useActivityStatusLabel)
+import useDiscoverableApplicationStream from "useDiscoverableApplicationStream" /* 10826 */;
+import useUserVoiceActivity from "useUserVoiceActivity" /* 10827 */;
+import isGameActivityDefault from "isGameActivity" /* 10834 */;
+import getActivityStatusTextDefault from "getActivityStatusText" /* 10837 */;
+import VoiceActivityStatus from "VoiceActivityStatus" /* 10842 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5984 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import PresenceStore from "PresenceStore" /* 5784 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
 import size from "module_2" /* 2 */;
 
 let type;
@@ -87,14 +87,14 @@ export default function useActivityStatusLabel(userId) {
       if (null != name) {
         let formatToPlainStringResult;
         if ("" !== name) {
-          const intl2 = tmp4(1113).intl;
+          const intl2 = tmp4(1114).intl;
           const obj5 = { name };
-          formatToPlainStringResult = intl2.formatToPlainString(tmp4(1113).t["0wJXSh"], obj5);
+          formatToPlainStringResult = intl2.formatToPlainString(tmp4(1114).t["0wJXSh"], obj5);
         }
         voiceActivityStatusText = formatToPlainStringResult;
       }
-      const intl = tmp4(1113).intl;
-      formatToPlainStringResult = intl.string(tmp4(1113).t.eXan7B);
+      const intl = tmp4(1114).intl;
+      formatToPlainStringResult = intl.string(tmp4(1114).t.eXan7B);
     } else {
       let found1;
       if (activities != null) {

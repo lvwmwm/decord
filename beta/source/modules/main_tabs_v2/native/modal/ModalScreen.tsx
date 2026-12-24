@@ -1,18 +1,18 @@
-// Module ID: 19872
-// Function ID: 19873
+// Module ID: 20203
+// Function ID: 20204
 // Name: modal/ModalScreen
-// Dependencies: [109, 19, 17, 1071, 21, 5244, 575, 7326, 5201, 19873, 12000, 5809, 5769, 1266, 9759, 16562, 1381, 19265, 2]
+// Dependencies: [109, 19, 17, 1071, 21, 5396, 575, 7489, 5353, 20204, 12483, 5971, 5930, 1267, 9950, 16991, 1383, 19570, 2]
 // Exports: default
 
-// Module 19872 (modal/ModalScreen)
+// Module 20203 (modal/ModalScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7326 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7489 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -22,9 +22,9 @@ let c9;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const useTrackImpressionDefault = tmp(5769);
-const ModalActionCreatorsDefault = tmp(5809);
-const useAppFrameDefault = tmp(12000);
+const useTrackImpressionDefault = tmp(5930);
+const ModalActionCreatorsDefault = tmp(5971);
+const useAppFrameDefault = tmp(12483);
 let closure_3 = ["impressionName", "impressionProperties"];
 ({ View: metroRequire, StyleSheet: metroImportDefault } = react_native);
 const NOOP = Constants.NOOP;
@@ -55,14 +55,14 @@ export default function Modal(route) {
   const presentation = params.presentation;
   let isIpadOSResult = useIsWindowLargeDefault();
   if (isIpadOSResult) {
-    let obj = modal(5201);
+    let obj = modal(5353);
     isIpadOSResult = obj.isIpadOS();
   }
   if (isIpadOSResult) {
     isIpadOSResult = "modal" === presentation;
   }
   if (!isIpadOSResult) {
-    const obj2 = modal(19873);
+    const obj2 = modal(20204);
     isIpadOSResult = obj2.shouldExcludeSafeAreaForModalKey(modal.key);
   }
   const obj3 = { enabled: !isIpadOSResult };
@@ -79,7 +79,7 @@ export default function Modal(route) {
     const arr = closure_1(dependencyMap[11]);
     arr.pop();
   }, []);
-  const obj4 = { type: modal(1266).ImpressionTypes.MODAL, name: impressionName, properties: impressionProperties };
+  const obj4 = { type: modal(1267).ImpressionTypes.MODAL, name: impressionName, properties: impressionProperties };
   const tmpResult = useTrackImpressionDefault;
   tmpResult(obj4);
   let callbacks = modal.callbacks;
@@ -130,7 +130,7 @@ export default function Modal(route) {
   items1 = [tmp7.content, styles.content];
   const obj8 = { style: items2, collapsable: null == styles.container, children: null };
   items2 = [tmp7.content, styles.body];
-  SafeAreaProvider = tmp12(16562).SafeAreaProvider;
+  SafeAreaProvider = tmp12(16991).SafeAreaProvider;
   const createElement = obj5.createElement;
   const modal2 = modal.modal;
   const merged = Object.assign(tmp9);
@@ -142,8 +142,8 @@ export default function Modal(route) {
   }
   items3[1] = tmp18Result;
   items4 = [closure_10(closure_6, obj7), ];
-  const tmp12Result = modal(1381);
-  items4[1] = tmp12Result.isIOS() && closure_9(modal(19265).PortalKeyboardRenderer, { portal: false });
-  tmp12Result.isIOS() && closure_9(modal(19265).PortalKeyboardRenderer, { portal: false });
+  const tmp12Result = modal(1383);
+  items4[1] = tmp12Result.isIOS() && closure_9(modal(19570).PortalKeyboardRenderer, { portal: false });
+  tmp12Result.isIOS() && closure_9(modal(19570).PortalKeyboardRenderer, { portal: false });
   return closure_9(closure_6, obj6);
 };

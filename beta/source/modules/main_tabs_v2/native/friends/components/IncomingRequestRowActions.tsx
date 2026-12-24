@@ -1,15 +1,15 @@
-// Module ID: 19751
-// Function ID: 19752
+// Module ID: 20082
+// Function ID: 20083
 // Name: IncomingRequestRowActions
-// Dependencies: [19, 17, 21, 5244, 1659, 5788, 18346, 5761, 8106, 17010, 14939, 5776, 1113, 5762, 2]
+// Dependencies: [19, 17, 21, 5396, 1662, 5949, 18775, 5922, 8271, 17435, 15332, 5937, 1114, 2]
 // Exports: IncomingRequestRowActions
 
-// Module 19751 (IncomingRequestRowActions)
+// Module 20082 (IncomingRequestRowActions)
 import react_native from "react-native" /* 17 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18346 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18775 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -333,7 +333,7 @@ export function IncomingRequestRowActions(user) {
       const result = sharedValue2.set(nativeEvent.nativeEvent.layout.width);
       const result1 = sharedValue3.set(nativeEvent.nativeEvent.layout.height);
     },
-    children: sharedValue(tmp2(tmp3[13]).Text, { maxFontSizeMultiplier: 2, variant: "body-sm/normal", children: "\u{1F44B}" })
+    children: sharedValue(tmp2(tmp3[11]).Button.TextIcon, { glyph: "\u{1F44B}" })
   };
   items14[1] = sharedValue(View2, obj10);
   return tmp42(tmp43, obj5);

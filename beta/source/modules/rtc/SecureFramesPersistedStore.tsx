@@ -1,9 +1,9 @@
-// Module ID: 5465
-// Function ID: 5466
+// Module ID: 5614
+// Function ID: 5615
 // Name: SecureFramesPersistedStore
 // Dependencies: [504, 572, 2]
 
-// Module 5465 (SecureFramesPersistedStore)
+// Module 5614 (SecureFramesPersistedStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

@@ -1,16 +1,16 @@
-// Module ID: 2196
-// Function ID: 2197
+// Module ID: 2199
+// Function ID: 2200
 // Name: LocaleStore
-// Dependencies: [5, 2197, 1233, 5054, 1113, 504, 572, 2]
+// Dependencies: [5, 2200, 1234, 5210, 1114, 504, 572, 2]
 
-// Module 2196 (LocaleStore)
+// Module 2199 (LocaleStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import intl from "intl" /* 1113 */;
-import IntlLoaderStore from "IntlLoaderStore" /* 2197 */;
-import DiscordNativeDefault from "DiscordNative" /* 5054 */;
+import intl from "intl" /* 1114 */;
+import IntlLoaderStore from "IntlLoaderStore" /* 2200 */;
+import DiscordNativeDefault from "DiscordNative" /* 5210 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3;
@@ -30,7 +30,7 @@ let obj = function _getSystemLocale() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {

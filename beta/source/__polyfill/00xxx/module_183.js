@@ -151,10 +151,9 @@ let obj = {
     const timer = obj.createTimer(tmp, 1, timestamp, false);
     return +closure_12;
   },
-  requestIdleCallback(arg0, timeout) {
+  requestIdleCallback(fn, timeout) {
     let closure_1;
-    let fn = arg0;
-    let closure_0 = arg0;
+    let closure_0 = fn;
     if (0 === closure_10.length) {
       const tmp = _require;
       const tmp2 = dependencyMap;
@@ -169,7 +168,7 @@ let obj = {
           obj.clearTimeout(closure_11[closure_1]);
           delete tmp[tmp2];
         }
-        return closure_0(arg0);
+        return fn(arg0);
       };
     }
     closure_12 = tmp8 + 1;

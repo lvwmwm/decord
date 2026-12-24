@@ -1,17 +1,17 @@
-// Module ID: 12183
-// Function ID: 12184
+// Module ID: 12640
+// Function ID: 12641
 // Name: PremiumPerkGates
-// Dependencies: [1391, 6572, 5921, 12184, 1402, 2114, 1395, 2]
+// Dependencies: [1394, 6735, 6082, 12641, 1405, 2117, 1398, 2]
 // Exports: canEditDiscriminator, canInstallPremiumApplications, canRedeemPremiumPerks, canStreamQuality, canUploadLargeFiles, canUseAnimatedAvatar, canUseAnimatedEmojis, canUseBadges, canUseClientThemes, canUseCollectibles, canUseCustomBackgrounds, canUseCustomCallSounds, canUseCustomStickersEverywhere, canUseCustomTypingIndicator, canUseEmojisEverywhere, canUseHighVideoUploadQuality, canUseIncreasedGroupDMSizeLimit, canUseIncreasedGuildCap, canUseIncreasedMessageLength, canUseMonthlyOrbs, canUseMoreQuestOrbs, canUsePremiumAppIcons, canUsePremiumGuildMemberProfile, canUsePremiumProfileCustomization, canUseQuestOrbMultiplier, canUseShopDiscounts, canUseSoundboardEverywhere, canUseTenureBadge, getMaxFileSizeForPremiumType, hasBoostDiscount, hasFreeBoosts
 
-// Module 12183 (PremiumPerkGates)
-import PerksStateUtils from "PerksStateUtils" /* 1395 */;
-import user2 from "user" /* 1402 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
-import FileSizeUtils from "FileSizeUtils" /* 5921 */;
-import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6572 */;
-import ProductCatalog from "ProductCatalog" /* 12184 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+// Module 12640 (PremiumPerkGates)
+import PerksStateUtils from "PerksStateUtils" /* 1398 */;
+import user2 from "user" /* 1405 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
+import FileSizeUtils from "FileSizeUtils" /* 6082 */;
+import NitroFileUploadExperiments from "NitroFileUploadExperiments" /* 6735 */;
+import ProductCatalog from "ProductCatalog" /* 12641 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -110,9 +110,9 @@ export function canUsePremiumProfileCustomization(isPremiumWithFractionalPremium
   const obj = ProductCatalog;
   return obj.canUserUse(user2.Perk.PROFILE_PREMIUM_FEATURES, isPremiumWithFractionalPremiumOnly);
 }
-export function canUseCustomTypingIndicator(stateFromStores) {
+export function canUseCustomTypingIndicator(currentUser) {
   const obj = ProductCatalog;
-  return obj.canUserUse(user2.Perk.CUSTOM_TYPING_INDICATOR, stateFromStores);
+  return obj.canUserUse(user2.Perk.CUSTOM_TYPING_INDICATOR, currentUser);
 }
 export function canUsePremiumAppIcons(currentUser) {
   const obj = ProductCatalog;
@@ -145,7 +145,7 @@ export function canStreamQuality(MID, currentUser) {
     }
     if (isPremiumAtLeastResult) {
       const tmp5Result = ProductCatalog;
-      isPremiumAtLeastResult = tmp5Result.canUserUse(tmp5(1402).Perk.STREAM_HIGH_QUALITY, currentUser);
+      isPremiumAtLeastResult = tmp5Result.canUserUse(tmp5(1405).Perk.STREAM_HIGH_QUALITY, currentUser);
     }
     isPremiumAtLeast2Result = isPremiumAtLeastResult;
   } else {
@@ -165,7 +165,7 @@ export function canStreamQuality(MID, currentUser) {
     }
     if (isPremiumAtLeast2Result) {
       const tmp13Result = ProductCatalog;
-      isPremiumAtLeast2Result = tmp13Result.canUserUse(tmp13(1402).Perk.STREAM_MID_QUALITY, currentUser);
+      isPremiumAtLeast2Result = tmp13Result.canUserUse(tmp13(1405).Perk.STREAM_MID_QUALITY, currentUser);
     }
   }
   return isPremiumAtLeast2Result;
@@ -223,10 +223,10 @@ export function canUseShopDiscounts(currentUser) {
   if (currentUser != null) {
     perks = currentUser.perks;
   }
-  let hasPerkResult = hasPerk(perks, tmp(1402).Perk.SHOP_DISCOUNTS);
+  let hasPerkResult = hasPerk(perks, tmp(1405).Perk.SHOP_DISCOUNTS);
   if (!hasPerkResult) {
     const tmpResult = ProductCatalog;
-    hasPerkResult = tmpResult.canUserUse(tmp(1402).Perk.PREMIUM_COLLECTIBLES, currentUser);
+    hasPerkResult = tmpResult.canUserUse(tmp(1405).Perk.PREMIUM_COLLECTIBLES, currentUser);
   }
   return hasPerkResult;
 }
@@ -237,7 +237,7 @@ export function canUseMoreQuestOrbs(perks) {
   if (perks != null) {
     perks = perks.perks;
   }
-  let hasPerkResult = hasPerk(perks, tmp(1402).Perk.MORE_QUEST_ORBS);
+  let hasPerkResult = hasPerk(perks, tmp(1405).Perk.MORE_QUEST_ORBS);
   if (!hasPerkResult) {
     let isPremiumExactlyResult = null != perks && !perks.isFractionalPremiumWithNoStandardSub();
     if (isPremiumExactlyResult) {

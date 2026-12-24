@@ -1,22 +1,22 @@
-// Module ID: 12147
-// Function ID: 12148
+// Module ID: 12604
+// Function ID: 12605
 // Name: contentHandlers
-// Dependencies: [5, 12088, 9082, 7985, 5950, 12148, 11950, 5813, 7694, 5671, 12165, 2125, 11, 5068, 1113, 7701, 5952, 5669, 11161, 2]
+// Dependencies: [5, 12545, 9272, 8157, 6111, 12605, 12434, 5975, 7859, 5832, 12622, 2128, 11, 5224, 1114, 7866, 6113, 5830, 11592, 2]
 
-// Module 12147 (contentHandlers)
+// Module 12604 (contentHandlers)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import ClipboardUtils from "ClipboardUtils" /* 7701 */;
-import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 11161 */;
-import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12088 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
+import ToastUtils from "ToastUtils" /* 6113 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import ClipboardUtils from "ClipboardUtils" /* 7866 */;
+import showEmojiActionSheetDefault from "showEmojiActionSheet" /* 11592 */;
+import showLongPressURLActionSheetDefault from "showLongPressURLActionSheet" /* 12545 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
-let closure_1, fileName, urlString;
+let closure_1, closure_2, closure_3, fileName, urlString;
 
 let obj = {
   onLongPressLink(nativeEvent) {
@@ -49,7 +49,7 @@ let obj = {
     let roleId;
     let roleName;
     let userId;
-    let obj = parsedUserId(11950);
+    let obj = parsedUserId(12434);
     const nativeSyntheticEventData = obj.getNativeSyntheticEventData(nativeEvent);
     ({ userId, channelId, roleName, parsedUserId } = nativeSyntheticEventData);
     ({ roleId, guildId } = nativeSyntheticEventData);
@@ -64,7 +64,7 @@ let obj = {
         if (null != guildId) {
           const obj3 = { guildId, roleId, channelId };
           const obj7 = ActionSheetActionCreatorsDefault;
-          obj7.openLazy(parsedUserId(2125)(12165, dependencyMap.paths), "RoleMembersActionSheet", obj3);
+          obj7.openLazy(parsedUserId(2128)(12622, dependencyMap.paths), "RoleMembersActionSheet", obj3);
         }
       }
       if ("@everyone" === roleName) {
@@ -72,18 +72,18 @@ let obj = {
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           const obj4 = { guildId, roleId: obj6.castGuildIdAsEveryoneGuildRoleId(guildId), channelId };
           ActionSheetActionCreatorsDefault;
-          const tmp12 = parsedUserId(2125)(12165, dependencyMap.paths);
+          const tmp12 = parsedUserId(2128)(12622, dependencyMap.paths);
           obj6 = SnowflakeUtilsDefault;
           openLazy(tmp12, "RoleMembersActionSheet", obj4);
         }
       }
       if (null == roleName) {
-        const DeveloperMode = tmp(5068).DeveloperMode;
+        const DeveloperMode = tmp(5224).DeveloperMode;
         if (DeveloperMode.getSetting()) {
           let obj9;
           if (null != parsedUserId) {
             const obj5 = {
-              secondaryConfirmText: intl.string(parsedUserId(1113).t["/AXYnE"]),
+              secondaryConfirmText: intl.string(parsedUserId(1114).t["/AXYnE"]),
               onConfirmSecondary() {
                         const obj = ClipboardUtils;
                         obj.copy(parsedUserId);
@@ -91,15 +91,15 @@ let obj = {
                         const result = obj2.presentCopiedToClipboard();
                       }
             };
-            intl = tmp(1113).intl;
+            intl = tmp(1114).intl;
             obj9 = obj5;
           }
-          const obj8 = { title: intl2.string(parsedUserId(1113).t.r0DLNm), body: intl3.string(parsedUserId(1113).t.Fqqbhg), confirmText: intl4.string(parsedUserId(1113).t.BddRzS), isDismissable: true };
+          const obj8 = { title: intl2.string(parsedUserId(1114).t.r0DLNm), body: intl3.string(parsedUserId(1114).t.Fqqbhg), confirmText: intl4.string(parsedUserId(1114).t.BddRzS), isDismissable: true };
           const show = AlertActionCreatorsDefault.show;
           AlertActionCreatorsDefault;
-          intl2 = tmp(1113).intl;
-          intl3 = tmp(1113).intl;
-          intl4 = tmp(1113).intl;
+          intl2 = tmp(1114).intl;
+          intl3 = tmp(1114).intl;
+          intl4 = tmp(1114).intl;
           const merged = Object.assign(obj9);
           show(obj8);
         }
@@ -127,52 +127,84 @@ let obj = {
   }
 };
 let closure_6 = _asyncToGenerator(async (arg0) => {
-  let closure_2;
   const nativeEvent = arg0;
   let c3 = 0;
   let c4 = 0;
   const iter = (async (arg0, value) => {
-    let attachmentUrl;
     let obj4;
-    if (1 === c3) {
+    if (c4 === 2) {
+      c4 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
       if (arg0 === 1) {
-        c4 = 3;
         throw value;
       } else if (arg0 === 2) {
-        c4 = 3;
         return { value, done: true };
-      } else if (null != attachmentUrl) {
-        if ("" !== attachmentUrl) {
-          c3 = 2;
-          c4 = 1;
-          const obj7 = { value: obj4.maybeRefreshAttachmentUrl(attachmentUrl), done: false };
-          obj4 = closure_130_2(closure_130_3[2]);
-          return obj7;
-        }
+      } else {
+        return { value: "JSON", done: null };
       }
-    } else if (arg0 === 1) {
-      c4 = 3;
-      throw value;
-    } else if (arg0 === 2) {
-      c4 = 3;
-      return { value, done: true };
     } else {
-      closure_1 = value;
-      const obj = closure_130_1(closure_130_3[3]);
-      obj.trackLinkClicked(closure_1);
-      const obj2 = closure_130_1(closure_130_3[4]);
-      obj2.openURL(closure_1);
+      try {
+        let attachmentUrl;
+        c4 = 2;
+        if (0 === c3) {
+          if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            return { value, done: true };
+          } else {
+            closure_2 = tmp4;
+            attachmentUrl = nativeEvent.nativeEvent.data.attachmentUrl;
+            closure_1 = undefined;
+            c3 = 1;
+            c4 = 1;
+            return { value: "formatToPlainString", done: null };
+          }
+        } else {
+          if (1 === c3) {
+            if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              return { value, done: true };
+            } else if (null != attachmentUrl) {
+              if ("" !== attachmentUrl) {
+                c3 = 2;
+                c4 = 1;
+                const obj7 = { value: obj4.maybeRefreshAttachmentUrl(attachmentUrl), done: false };
+                obj4 = closure_130_2(closure_130_3[2]);
+                return obj7;
+              }
+            }
+          } else if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            return { value, done: true };
+          } else {
+            closure_1 = value;
+            const obj = closure_130_1(closure_130_3[3]);
+            obj.trackLinkClicked(closure_1);
+            const obj2 = closure_130_1(closure_130_3[4]);
+            obj2.openURL(closure_1);
+          }
+          c4 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp24) {
+        c4 = 3;
+        throw tmp24;
+      }
     }
-    await "JSON";
-    closure_1 = tmp;
-    attachmentUrl = nativeEvent.nativeEvent.data.attachmentUrl;
-    return "formatToPlainString";
   })();
   iter.next();
   return iter;
 });
 let closure_5 = _asyncToGenerator(async (arg0) => {
-  let closure_3;
   const nativeEvent = arg0;
   let c4 = 0;
   let c5 = 0;
@@ -180,85 +212,154 @@ let closure_5 = _asyncToGenerator(async (arg0) => {
     let c0;
     let c1;
     let obj3;
-    if (1 === c4) {
+    if (c5 === 2) {
+      c5 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
       if (arg0 === 1) {
-        c5 = 3;
         throw value;
       } else if (arg0 === 2) {
-        c5 = 3;
         return { value, done: true };
-      } else if (null != c0) {
-        if ("" !== c0) {
-          c4 = 2;
-          c5 = 1;
-          const obj6 = { value: obj3.maybeRefreshAttachmentUrl(c0), done: false };
-          obj3 = closure_131_2(closure_131_3[2]);
-          return obj6;
-        }
+      } else {
+        return { value: "JSON", done: null };
       }
-    } else if (arg0 === 1) {
-      c5 = 3;
-      throw value;
-    } else if (arg0 === 2) {
-      c5 = 3;
-      return { value, done: true };
     } else {
-      url = value;
-      const obj = { url, fileName };
-      const openPlaintextFilePreview = closure_131_0(closure_131_3[5]).openPlaintextFilePreview;
-      closure_131_0(closure_131_3[5]);
-      if (fileName == null) {
-        fileName = "";
+      try {
+        c5 = 2;
+        if (0 === c4) {
+          if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            return { value, done: true };
+          } else {
+            closure_3 = tmp4;
+            c0 = undefined;
+            fileName = undefined;
+            ({ attachmentUrl: c0, fileName: c1 } = nativeEvent.nativeEvent.data);
+            url = undefined;
+            c4 = 1;
+            c5 = 1;
+            return { value: "formatToPlainString", done: null };
+          }
+        } else {
+          if (1 === c4) {
+            if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c5 = 3;
+              return { value, done: true };
+            } else if (null != c0) {
+              if ("" !== c0) {
+                c4 = 2;
+                c5 = 1;
+                const obj6 = { value: obj3.maybeRefreshAttachmentUrl(c0), done: false };
+                obj3 = closure_131_2(closure_131_3[2]);
+                return obj6;
+              }
+            }
+          } else if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            return { value, done: true };
+          } else {
+            url = value;
+            const obj = { url, fileName };
+            const openPlaintextFilePreview = closure_131_0(closure_131_3[5]).openPlaintextFilePreview;
+            closure_131_0(closure_131_3[5]);
+            if (fileName == null) {
+              fileName = "";
+            }
+            const result = openPlaintextFilePreview(obj);
+          }
+          c5 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp25) {
+        c5 = 3;
+        throw tmp25;
       }
-      const result = openPlaintextFilePreview(obj);
     }
-    await "JSON";
-    url = tmp;
-    ({ attachmentUrl: c0, fileName: c1 } = nativeEvent.nativeEvent.data);
-    return "formatToPlainString";
   })();
   iter.next();
   return iter;
 });
 let closure_4 = _asyncToGenerator(async (arg0) => {
-  let closure_2;
   const nativeEvent = arg0;
   let c3 = 0;
   let c4 = 0;
   const iter = (async (arg0, value) => {
-    let attachmentUrl;
     let obj3;
-    if (1 === c3) {
+    if (c4 === 2) {
+      c4 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
       if (arg0 === 1) {
-        c4 = 3;
         throw value;
       } else if (arg0 === 2) {
-        c4 = 3;
         return { value, done: true };
-      } else if (null != attachmentUrl) {
-        if ("" !== attachmentUrl) {
-          c3 = 2;
-          c4 = 1;
-          const obj6 = { value: obj3.maybeRefreshAttachmentUrl(attachmentUrl), done: false };
-          obj3 = closure_130_2(closure_130_3[2]);
-          return obj6;
-        }
+      } else {
+        return { value: "JSON", done: null };
       }
-    } else if (arg0 === 1) {
-      c4 = 3;
-      throw value;
-    } else if (arg0 === 2) {
-      c4 = 3;
-      return { value, done: true };
     } else {
-      urlString = value;
-      const obj = { urlString };
-      closure_130_1(closure_130_3[1])(obj);
+      try {
+        let attachmentUrl;
+        c4 = 2;
+        if (0 === c3) {
+          if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            return { value, done: true };
+          } else {
+            closure_2 = tmp4;
+            attachmentUrl = nativeEvent.nativeEvent.data.attachmentUrl;
+            urlString = undefined;
+            c3 = 1;
+            c4 = 1;
+            return { value: "formatToPlainString", done: null };
+          }
+        } else {
+          if (1 === c3) {
+            if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              return { value, done: true };
+            } else if (null != attachmentUrl) {
+              if ("" !== attachmentUrl) {
+                c3 = 2;
+                c4 = 1;
+                const obj6 = { value: obj3.maybeRefreshAttachmentUrl(attachmentUrl), done: false };
+                obj3 = closure_130_2(closure_130_3[2]);
+                return obj6;
+              }
+            }
+          } else if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            return { value, done: true };
+          } else {
+            urlString = value;
+            const obj = { urlString };
+            closure_130_1(closure_130_3[1])(obj);
+          }
+          c4 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp21) {
+        c4 = 3;
+        throw tmp21;
+      }
     }
-    await "JSON";
-    urlString = tmp;
-    attachmentUrl = nativeEvent.nativeEvent.data.attachmentUrl;
-    return "formatToPlainString";
   })();
   iter.next();
   return iter;

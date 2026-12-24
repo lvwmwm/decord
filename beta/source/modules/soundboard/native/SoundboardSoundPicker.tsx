@@ -1,25 +1,25 @@
-// Module ID: 18856
-// Function ID: 18857
+// Module ID: 19260
+// Function ID: 19261
 // Name: SoundboardSoundPicker
-// Dependencies: [32, 19, 17, 18857, 5449, 1389, 6745, 18858, 1071, 21, 5244, 575, 1659, 563, 18859, 18863, 6747, 18864, 15226, 7353, 7667, 7694, 5769, 1266, 18865, 5673, 5674, 1381, 11104, 7653, 5834, 5762, 1113, 7421, 18874, 18875, 2]
+// Dependencies: [32, 19, 17, 19261, 5592, 1392, 6908, 19262, 1071, 21, 5396, 575, 1662, 563, 19263, 19267, 6910, 19268, 15565, 7516, 7832, 7859, 5930, 1267, 19269, 5834, 5835, 1383, 11536, 7816, 5996, 5923, 1114, 7584, 19279, 19280, 2]
 
-// Module 18856 (SoundboardSoundPicker)
+// Module 19260 (SoundboardSoundPicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
-import SoundboardConstants from "SoundboardConstants" /* 6745 */;
-import SoundboardTypes from "SoundboardTypes" /* 6747 */;
-import searchSounds from "searchSounds" /* 15226 */;
-import SoundboardStyleConstants from "SoundboardStyleConstants" /* 18858 */;
-import SoundboardSoundPickerList from "SoundboardSoundPickerList" /* 18865 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5835 */;
+import SoundboardConstants from "SoundboardConstants" /* 6908 */;
+import SoundboardTypes from "SoundboardTypes" /* 6910 */;
+import searchSounds from "searchSounds" /* 15565 */;
+import SoundboardStyleConstants from "SoundboardStyleConstants" /* 19262 */;
+import SoundboardSoundPickerList from "SoundboardSoundPickerList" /* 19269 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ExpressionPickerStore from "ExpressionPickerStore" /* 18857 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import UserStore from "UserStore" /* 1389 */;
+import ExpressionPickerStore from "ExpressionPickerStore" /* 19261 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let map;
@@ -153,7 +153,7 @@ const memoResult = react.memo(function SoundboardSoundPicker(channel) {
     _undefined(obj.searchSounds(arg0, availableSounds, stateFromStores, channel));
   }, items5);
   const obj5 = { type: tmp7(tmp8[23]).ImpressionTypes.HALFSHEET, name: tmp7(tmp8[23]).ImpressionNames.SOUNDBOARD_POPOUT, properties: obj6 };
-  obj6 = { source: analyticsSource, guild_id: channel.guild_id, media_session_id: stateFromStores1, type: SoundboardPickerType.FULL_PICKER };
+  obj6 = { source: analyticsSource, guild_id: channel.guild_id, media_session_id: stateFromStores1, type: SoundboardPickerType.FULL_PICKER, premium_default_sounds_shown: false };
   const tmp12Result3 = tmp12(tmp8[22]);
   tmp12Result3(obj5);
   const tmp7Result7 = tmp7(tmp8[12]);
@@ -179,7 +179,7 @@ const memoResult = react.memo(function SoundboardSoundPicker(channel) {
           tmp10 = isNewSound;
         }
         const result = scrollToSoundboardCategory(current, tmp2, tmp, tmp8, tmp10);
-        const tmp5Result = tmp5(5673);
+        const tmp5Result = tmp5(5834);
         const result1 = tmp5Result.triggerHapticFeedback(haptics_HapticFeedbackTypesDefault.IMPACT_LIGHT);
       }
     });

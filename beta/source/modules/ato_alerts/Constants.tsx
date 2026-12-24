@@ -1,11 +1,11 @@
-// Module ID: 11746
-// Function ID: 11747
+// Module ID: 12166
+// Function ID: 12167
 // Name: Constants
-// Dependencies: [1113, 2]
+// Dependencies: [1114, 2]
 // Exports: getLikelyAtoMoreTips
 
-// Module 11746 (Constants)
-import intl7 from "intl" /* 1113 */;
+// Module 12166 (Constants)
+import intl7 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/ato_alerts/Constants.tsx");

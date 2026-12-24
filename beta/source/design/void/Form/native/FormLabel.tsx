@@ -1,12 +1,12 @@
-// Module ID: 7642
-// Function ID: 7643
+// Module ID: 7805
+// Function ID: 7806
 // Name: FormLabel
-// Dependencies: [19, 21, 5762, 2]
+// Dependencies: [19, 21, 5923, 2]
 // Exports: default
 
-// Module 7642 (FormLabel)
+// Module 7805 (FormLabel)
 import Fragment from "Fragment" /* 21 */;
-import Text_Text from "Text/Text" /* 5762 */;
+import Text_Text from "Text/Text" /* 5923 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

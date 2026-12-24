@@ -1,13 +1,12 @@
-// Module ID: 15031
-// Function ID: 15032
+// Module ID: 15422
+// Function ID: 15423
 // Name: useReorderAutoScroll
-// Dependencies: [32, 19, 1659, 13081, 1712, 2]
-// Exports: default, getAutoScrollSpeed, moveItem
+// Dependencies: [19, 1662, 13537, 1715, 2]
+// Exports: default, getAutoScrollSpeed
 
-// Module 15031 (useReorderAutoScroll)
-import _mod1659 from "module_1659" /* 1659 */;
-import roundToNearestPixelDefault from "roundToNearestPixel" /* 13081 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
+// Module 15422 (useReorderAutoScroll)
+import _mod1662 from "module_1662" /* 1662 */;
+import roundToNearestPixelDefault from "roundToNearestPixel" /* 13537 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -15,31 +14,11 @@ let tmp;
 let tmp2;
 let tmp3;
 let tmp4;
-let tmp5;
-const _mod1712 = tmp(1712);
-let items = [{ code: "(function moveItem_useReorderAutoScrollTsx1(items,fromIndex,toIndex){if(fromIndex===toIndex||fromIndex<0||fromIndex>=items.length){return items;}const next=[...items];const[moved]=next.splice(fromIndex,1);next.splice(Math.min(Math.max(toIndex,0),next.length),0,moved);return next;})" }];
-[tmp2] = items;
-function moveItem(value, index, clampResult) {
-  if (index !== clampResult) {
-    if (index >= 0) {
-      if (index < value.length) {
-        const items = [];
-        HermesBuiltin.arraySpread(items, value, 0);
-        const _Math = Math;
-        const _Math2 = Math;
-        items.splice(Math.min(Math.max(clampResult, 0), items.length), 0, _slicedToArray(items.splice(index, 1), 1)[0]);
-        return items;
-      }
-    }
-  }
-  return value;
-}
-moveItem.__workletHash = 7484397552136;
-moveItem.__initData = tmp2;
-let items1 = [{ code: "(function getAutoScrollSpeed_useReorderAutoScrollTsx2(absoluteY,viewport){let[AUTO_SCROLL_EDGE_SIZE,clamp]=this.__closure;if(viewport==null){return 0;}const fromTop=absoluteY-viewport.pageY;const fromBottom=viewport.pageY+viewport.height-absoluteY;if(fromTop<AUTO_SCROLL_EDGE_SIZE){return-1+clamp(fromTop,0,AUTO_SCROLL_EDGE_SIZE)/AUTO_SCROLL_EDGE_SIZE;}if(fromBottom<AUTO_SCROLL_EDGE_SIZE){return 1-clamp(fromBottom,0,AUTO_SCROLL_EDGE_SIZE)/AUTO_SCROLL_EDGE_SIZE;}return 0;})" }, 80, _mod1659.clamp];
+const _mod1715 = tmp(1715);
+let items = [{ code: "(function getAutoScrollSpeed_useReorderAutoScrollTsx1(absoluteY,viewport){let[AUTO_SCROLL_EDGE_SIZE,clamp]=this.__closure;if(viewport==null){return 0;}const fromTop=absoluteY-viewport.pageY;const fromBottom=viewport.pageY+viewport.height-absoluteY;if(fromTop<AUTO_SCROLL_EDGE_SIZE){return-1+clamp(fromTop,0,AUTO_SCROLL_EDGE_SIZE)/AUTO_SCROLL_EDGE_SIZE;}if(fromBottom<AUTO_SCROLL_EDGE_SIZE){return 1-clamp(fromBottom,0,AUTO_SCROLL_EDGE_SIZE)/AUTO_SCROLL_EDGE_SIZE;}return 0;})" }, 80, _mod1662.clamp];
 let c0;
 let c1;
-[tmp3, tmp4, tmp5] = items1;
+[tmp2, tmp3, tmp4] = items;
 function getAutoScrollSpeed(arg0, pageY) {
   if (null == pageY) {
     return 0;
@@ -58,16 +37,16 @@ function getAutoScrollSpeed(arg0, pageY) {
     return num2;
   }
 }
-let items2 = [tmp4, tmp5];
-getAutoScrollSpeed.__closure = items2;
-getAutoScrollSpeed.__workletHash = 5342100963338;
-getAutoScrollSpeed.__initData = tmp3;
-let closure_5 = { code: "(function useReorderAutoScrollTsx3({timeSincePreviousFrame:timeSincePreviousFrame}){let[autoScrollSpeed,autoScrollElapsed,MS_PER_FRAME_60FPS,AUTO_SCROLL_PIXELS_PER_SECOND,scrollTo,scrollRef,roundToNearestPixel,scrollOffset]=this.__closure;const speed=autoScrollSpeed.get();if(speed===0||timeSincePreviousFrame==null||timeSincePreviousFrame<=0){return;}autoScrollElapsed.set(autoScrollElapsed.get()+timeSincePreviousFrame);const elapsed=autoScrollElapsed.get();if(elapsed<MS_PER_FRAME_60FPS){return;}autoScrollElapsed.set(0);const delta=speed*AUTO_SCROLL_PIXELS_PER_SECOND*elapsed/1000;scrollTo(scrollRef,0,Math.max(roundToNearestPixel(scrollOffset.get()+delta),0),false);})" };
-let closure_6 = { code: "(function useReorderAutoScrollTsx4(){let[autoScrollSpeed]=this.__closure;return autoScrollSpeed.get()!==0;})" };
-let closure_7 = { code: "(function useReorderAutoScrollTsx5(isScrolling,wasScrolling){let[autoScrollElapsed,scheduleOnRN,setAutoScrollerActive]=this.__closure;if(wasScrolling==null||isScrolling===wasScrolling){return;}autoScrollElapsed.set(0);scheduleOnRN(setAutoScrollerActive,isScrolling);})" };
+let items1 = [tmp3, tmp4];
+getAutoScrollSpeed.__closure = items1;
+getAutoScrollSpeed.__workletHash = 13290876354185;
+getAutoScrollSpeed.__initData = tmp2;
+let closure_4 = { code: "(function useReorderAutoScrollTsx2({timeSincePreviousFrame:timeSincePreviousFrame}){let[autoScrollSpeed,autoScrollElapsed,MS_PER_FRAME_60FPS,AUTO_SCROLL_PIXELS_PER_SECOND,scrollTo,scrollRef,roundToNearestPixel,scrollOffset]=this.__closure;const speed=autoScrollSpeed.get();if(speed===0||timeSincePreviousFrame==null||timeSincePreviousFrame<=0){return;}autoScrollElapsed.set(autoScrollElapsed.get()+timeSincePreviousFrame);const elapsed=autoScrollElapsed.get();if(elapsed<MS_PER_FRAME_60FPS){return;}autoScrollElapsed.set(0);const delta=speed*AUTO_SCROLL_PIXELS_PER_SECOND*elapsed/1000;scrollTo(scrollRef,0,Math.max(roundToNearestPixel(scrollOffset.get()+delta),0),false);})" };
+let closure_5 = { code: "(function useReorderAutoScrollTsx3(){let[autoScrollSpeed]=this.__closure;return autoScrollSpeed.get()!==0;})" };
+let closure_6 = { code: "(function useReorderAutoScrollTsx4(isScrolling,wasScrolling){let[autoScrollElapsed,scheduleOnRN,setAutoScrollerActive]=this.__closure;if(wasScrolling==null||isScrolling===wasScrolling){return;}autoScrollElapsed.set(0);scheduleOnRN(setAutoScrollerActive,isScrolling);})" };
 let result = size.fileFinishedImporting("modules/user_profile/native/useReorderAutoScroll.tsx");
 
-export default function useReorderAutoScroll(animatedRef) {
+export default function useReorderAutoScroll(ref) {
   let tmp10;
   let tmp11;
   let tmp12;
@@ -84,16 +63,16 @@ export default function useReorderAutoScroll(animatedRef) {
   let tmp8;
   let tmp9;
   let tmp = require;
-  let obj = _mod1659;
-  const scrollOffset = obj.useScrollOffset(animatedRef);
-  const obj2 = _mod1659;
+  let obj = _mod1662;
+  const scrollOffset = obj.useScrollOffset(ref);
+  const obj2 = _mod1662;
   const autoScrollSpeed = obj2.useSharedValue(0);
-  const obj3 = _mod1659;
+  const obj3 = _mod1662;
   const sharedValue1 = obj3.useSharedValue(0);
-  const items = [closure_5, autoScrollSpeed, sharedValue1, 16.666666666666668, 700, , , , ];
-  const useFrameCallback = _mod1659.useFrameCallback;
-  items[5] = _mod1659.scrollTo;
-  items[6] = animatedRef;
+  const items = [closure_4, autoScrollSpeed, sharedValue1, 16.666666666666668, 700, , , , ];
+  const useFrameCallback = _mod1662.useFrameCallback;
+  items[5] = _mod1662.scrollTo;
+  items[6] = ref;
   items[7] = roundToNearestPixelDefault;
   items[8] = scrollOffset;
   let c3;
@@ -102,7 +81,7 @@ export default function useReorderAutoScroll(animatedRef) {
   let c6;
   let c7;
   [tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14, tmp15] = items;
-  function useReorderAutoScrollTsx3(timeSincePreviousFrame) {
+  function useReorderAutoScrollTsx2(timeSincePreviousFrame) {
     timeSincePreviousFrame = timeSincePreviousFrame.timeSincePreviousFrame;
     const value = _undefined.get();
     if (0 !== value) {
@@ -121,33 +100,33 @@ export default function useReorderAutoScroll(animatedRef) {
     }
   }
   const items1 = [tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14, tmp15];
-  useReorderAutoScrollTsx3.__closure = items1;
-  useReorderAutoScrollTsx3.__workletHash = 4518768737638;
-  useReorderAutoScrollTsx3.__initData = tmp7;
-  const frameCallback = useFrameCallback(useReorderAutoScrollTsx3, false);
+  useReorderAutoScrollTsx2.__closure = items1;
+  useReorderAutoScrollTsx2.__workletHash = 1669274751943;
+  useReorderAutoScrollTsx2.__initData = tmp7;
+  const frameCallback = useFrameCallback(useReorderAutoScrollTsx2, false);
   const items2 = [frameCallback];
   const callback = react.useCallback((arg0) => {
     frameCallback.setActive(arg0);
   }, items2);
-  const items3 = [closure_6, autoScrollSpeed];
+  const items3 = [closure_5, autoScrollSpeed];
   [tmp19, tmp20] = items3;
-  function useReorderAutoScrollTsx4() {
+  function useReorderAutoScrollTsx3() {
     return 0 !== _undefined.get();
   }
   const items4 = [tmp20];
-  useReorderAutoScrollTsx4.__closure = items4;
-  useReorderAutoScrollTsx4.__workletHash = 2569488261101;
-  useReorderAutoScrollTsx4.__initData = tmp19;
-  const items5 = [closure_7, sharedValue1, , ];
-  const useAnimatedReaction = _mod1659.useAnimatedReaction;
-  _mod1659;
-  items5[2] = _mod1712.scheduleOnRN;
+  useReorderAutoScrollTsx3.__closure = items4;
+  useReorderAutoScrollTsx3.__workletHash = 11289985824458;
+  useReorderAutoScrollTsx3.__initData = tmp19;
+  const items5 = [closure_6, sharedValue1, , ];
+  const useAnimatedReaction = _mod1662.useAnimatedReaction;
+  _mod1662;
+  items5[2] = _mod1715.scheduleOnRN;
   items5[3] = callback;
   let c0;
   let c1;
   let c2;
   [tmp21, tmp22, tmp23, tmp24] = items5;
-  function useReorderAutoScrollTsx5(arg0, arg1) {
+  function useReorderAutoScrollTsx4(arg0, arg1) {
     const tmp = null != arg1 && arg0 !== arg1;
     if (tmp) {
       const result = _undefined.set(0);
@@ -155,11 +134,10 @@ export default function useReorderAutoScroll(animatedRef) {
     }
   }
   const items6 = [tmp22, tmp23, tmp24];
-  useReorderAutoScrollTsx5.__closure = items6;
-  useReorderAutoScrollTsx5.__workletHash = 9996610993833;
-  useReorderAutoScrollTsx5.__initData = tmp21;
-  const animatedReaction = useAnimatedReaction(useReorderAutoScrollTsx4, useReorderAutoScrollTsx5);
+  useReorderAutoScrollTsx4.__closure = items6;
+  useReorderAutoScrollTsx4.__workletHash = 10800247473224;
+  useReorderAutoScrollTsx4.__initData = tmp21;
+  const animatedReaction = useAnimatedReaction(useReorderAutoScrollTsx3, useReorderAutoScrollTsx4);
   return { scrollOffset, autoScrollSpeed };
 };
-export { moveItem };
 export { getAutoScrollSpeed };

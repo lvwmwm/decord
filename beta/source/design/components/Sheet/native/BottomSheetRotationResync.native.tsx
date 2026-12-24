@@ -1,17 +1,17 @@
-// Module ID: 7660
-// Function ID: 7661
+// Module ID: 7823
+// Function ID: 7824
 // Name: BottomSheetRotationResync
-// Dependencies: [19, 6996, 1659, 7024, 7655, 2]
+// Dependencies: [19, 7159, 1662, 7187, 7818, 2]
 // Exports: BottomSheetRotationResync
 
-// Module 7660 (BottomSheetRotationResync)
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
-import BottomSheetSnapPoints from "BottomSheetSnapPoints" /* 7655 */;
+// Module 7823 (BottomSheetRotationResync)
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
+import BottomSheetSnapPoints from "BottomSheetSnapPoints" /* 7818 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = { code: "(function BottomSheetRotationResyncNativeTsx1(){let[animatedIndex,animatedAnimationState,ANIMATION_STATE,isResyncPending]=this.__closure;return{index:animatedIndex.get(),isAnimating:animatedAnimationState.get()===ANIMATION_STATE.RUNNING,isPending:isResyncPending.get()};})" };
-let closure_4 = { code: "(function BottomSheetRotationResyncNativeTsx2({index:index,isAnimating:isAnimating,isPending:isPending}){let[settledIndex,wasAtHighestSnapPoint,animatedSnapPoints]=this.__closure;if(isPending||isAnimating){return;}const roundedIndex=Math.round(index);if(roundedIndex<0||Math.abs(index-roundedIndex)>0.01){return;}settledIndex.set(roundedIndex);wasAtHighestSnapPoint.set(roundedIndex===animatedSnapPoints.get().length-1);})" };
+let closure_4 = { code: "(function BottomSheetRotationResyncNativeTsx2({index:index,isAnimating:isAnimating,isPending:isPending}){let[animatedSnapPoints,isSingleSnapPointForced,shouldRecordRotationRestingIndex,settledIndex,wasAtHighestSnapPoint]=this.__closure;if(isPending||isAnimating){return;}const roundedIndex=Math.round(index);if(roundedIndex<0||Math.abs(index-roundedIndex)>0.01){return;}const snapPointCount=animatedSnapPoints.get().length;if(isSingleSnapPointForced&&!shouldRecordRotationRestingIndex({snapPointCount:snapPointCount,hasRestingIndex:settledIndex.get()>=0})){return;}settledIndex.set(roundedIndex);wasAtHighestSnapPoint.set(roundedIndex===snapPointCount-1);})" };
 let closure_5 = { code: "(function BottomSheetRotationResyncNativeTsx3(){let[animatedContainerHeight]=this.__closure;return animatedContainerHeight.get();})" };
 let closure_6 = { code: "(function BottomSheetRotationResyncNativeTsx4(height,previousHeight){let[isResyncPending,runOnJS,scheduleResync]=this.__closure;if(previousHeight==null||previousHeight<=0||height<=0||height===previousHeight){return;}isResyncPending.set(true);runOnJS(scheduleResync)(true);})" };
 let closure_7 = { code: "(function BottomSheetRotationResyncNativeTsx5(){let[animatedSnapPoints]=this.__closure;return animatedSnapPoints.get();})" };
@@ -31,21 +31,24 @@ export function BottomSheetRotationResync(bottomSheetRef) {
   let tmp17;
   let tmp18;
   let tmp19;
-  let tmp22;
-  let tmp23;
+  let tmp20;
+  let tmp21;
   let tmp24;
   let tmp25;
   let tmp26;
   let tmp27;
-  let tmp30;
-  let tmp31;
+  let tmp28;
+  let tmp29;
   let tmp32;
   let tmp33;
   let tmp34;
   let tmp35;
+  let tmp36;
+  let tmp37;
   bottomSheetRef = bottomSheetRef.bottomSheetRef;
   const isExitingRef = bottomSheetRef.isExitingRef;
   let tmp = bottomSheetRef;
+  const isSingleSnapPointForced = bottomSheetRef.isSingleSnapPointForced;
   let obj = bottomSheetRef(isExitingRef[1]);
   const bottomSheetInternal = obj.useBottomSheetInternal();
   const animatedSnapPoints = bottomSheetInternal.animatedSnapPoints;
@@ -132,11 +135,13 @@ export function BottomSheetRotationResync(bottomSheetRef) {
   BottomSheetRotationResyncNativeTsx1.__closure = items3;
   BottomSheetRotationResyncNativeTsx1.__workletHash = 332265499455;
   BottomSheetRotationResyncNativeTsx1.__initData = tmp11;
-  const items4 = [animatedHandleGestureState, sharedValue, sharedValue1, animatedSnapPoints];
+  const items4 = [animatedHandleGestureState, animatedSnapPoints, isSingleSnapPointForced, tmp(tmp2[4]).shouldRecordRotationRestingIndex, sharedValue, sharedValue1];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
-  [tmp16, tmp17, tmp18, tmp19] = items4;
+  c3 = undefined;
+  let c4;
+  [tmp16, tmp17, tmp18, tmp19, tmp20, tmp21] = items4;
   class BottomSheetRotationResyncNativeTsx2 {
     constructor(index) {
       index = index.index;
@@ -144,37 +149,43 @@ export function BottomSheetRotationResync(bottomSheetRef) {
         if (!index.isAnimating) {
           const _Math = Math;
           const rounded = Math.round(index);
-          let tmp3 = rounded < 0;
-          if (!tmp3) {
+          if (rounded >= 0) {
             const _Math2 = Math;
-            tmp3 = Math.abs(index - rounded) > 0.01;
-          }
-          if (!tmp3) {
-            const result = _undefined.set(rounded);
-            const result1 = _undefined2.set(rounded === _undefined3.get().length - 1);
+            if (Math.abs(index - rounded) <= 0.01) {
+              const length = _undefined.get().length;
+              let tmp4 = c1;
+              if (tmp4) {
+                const obj = { snapPointCount: length, hasRestingIndex: _undefined3.get() >= 0 };
+                tmp4 = !_undefined2(obj);
+              }
+              if (!tmp4) {
+                const result = _undefined3.set(rounded);
+                const result1 = _undefined4.set(rounded === length - 1);
+              }
+            }
           }
         }
       }
     }
   }
-  const items5 = [tmp17, tmp18, tmp19];
+  const items5 = [tmp17, tmp18, tmp19, tmp20, tmp21];
   BottomSheetRotationResyncNativeTsx2.__closure = items5;
-  BottomSheetRotationResyncNativeTsx2.__workletHash = 5550662404596;
+  BottomSheetRotationResyncNativeTsx2.__workletHash = 13949726618847;
   BottomSheetRotationResyncNativeTsx2.__initData = tmp16;
   const animatedReaction = useAnimatedReaction(BottomSheetRotationResyncNativeTsx1, BottomSheetRotationResyncNativeTsx2);
   const items6 = [sharedValue, animatedContainerHeight];
   c0 = undefined;
-  [tmp22, tmp23] = items6;
+  [tmp24, tmp25] = items6;
   const tmpResult = tmp(isExitingRef[2]);
   class BottomSheetRotationResyncNativeTsx3 {
     constructor() {
       return _undefined.get();
     }
   }
-  const items7 = [tmp23];
+  const items7 = [tmp25];
   BottomSheetRotationResyncNativeTsx3.__closure = items7;
   BottomSheetRotationResyncNativeTsx3.__workletHash = 91405314278;
-  BottomSheetRotationResyncNativeTsx3.__initData = tmp22;
+  BottomSheetRotationResyncNativeTsx3.__initData = tmp24;
   const items8 = [sharedValue1, sharedValue2, , ];
   const useAnimatedReaction2 = tmpResult.useAnimatedReaction;
   items8[2] = tmp(isExitingRef[2]).runOnJS;
@@ -182,7 +193,7 @@ export function BottomSheetRotationResync(bottomSheetRef) {
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
-  [tmp24, tmp25, tmp26, tmp27] = items8;
+  [tmp26, tmp27, tmp28, tmp29] = items8;
   class BottomSheetRotationResyncNativeTsx4 {
     constructor(arg0, arg1) {
       const tmp = null == arg1 || arg1 <= 0 || arg0 <= 0 || arg0 === arg1;
@@ -192,24 +203,24 @@ export function BottomSheetRotationResync(bottomSheetRef) {
       }
     }
   }
-  const items9 = [tmp25, tmp26, tmp27];
+  const items9 = [tmp27, tmp28, tmp29];
   BottomSheetRotationResyncNativeTsx4.__closure = items9;
   BottomSheetRotationResyncNativeTsx4.__workletHash = 10618511840168;
-  BottomSheetRotationResyncNativeTsx4.__initData = tmp24;
+  BottomSheetRotationResyncNativeTsx4.__initData = tmp26;
   const animatedReaction2 = useAnimatedReaction2(BottomSheetRotationResyncNativeTsx3, BottomSheetRotationResyncNativeTsx4);
   const items10 = [sharedValue2, animatedSnapPoints];
   c0 = undefined;
-  [tmp30, tmp31] = items10;
+  [tmp32, tmp33] = items10;
   const tmpResult2 = tmp(isExitingRef[2]);
   class BottomSheetRotationResyncNativeTsx5 {
     constructor() {
       return _undefined.get();
     }
   }
-  const items11 = [tmp31];
+  const items11 = [tmp33];
   BottomSheetRotationResyncNativeTsx5.__closure = items11;
   BottomSheetRotationResyncNativeTsx5.__workletHash = 8125636855552;
-  BottomSheetRotationResyncNativeTsx5.__initData = tmp30;
+  BottomSheetRotationResyncNativeTsx5.__initData = tmp32;
   const items12 = [ref, sharedValue2, , ];
   const useAnimatedReaction3 = tmpResult2.useAnimatedReaction;
   items12[2] = tmp(isExitingRef[2]).runOnJS;
@@ -217,7 +228,7 @@ export function BottomSheetRotationResync(bottomSheetRef) {
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
-  [tmp32, tmp33, tmp34, tmp35] = items12;
+  [tmp34, tmp35, tmp36, tmp37] = items12;
   class BottomSheetRotationResyncNativeTsx6 {
     constructor(arg0, arg1) {
       const value = null != arg1 && _undefined.get();
@@ -226,10 +237,10 @@ export function BottomSheetRotationResync(bottomSheetRef) {
       }
     }
   }
-  const items13 = [tmp33, tmp34, tmp35];
+  const items13 = [tmp35, tmp36, tmp37];
   BottomSheetRotationResyncNativeTsx6.__closure = items13;
   BottomSheetRotationResyncNativeTsx6.__workletHash = 16028021278103;
-  BottomSheetRotationResyncNativeTsx6.__initData = tmp32;
+  BottomSheetRotationResyncNativeTsx6.__initData = tmp34;
   const animatedReaction3 = useAnimatedReaction3(BottomSheetRotationResyncNativeTsx5, BottomSheetRotationResyncNativeTsx6);
   return null;
 }

@@ -1,22 +1,22 @@
-// Module ID: 15101
-// Function ID: 15102
+// Module ID: 15446
+// Function ID: 15447
 // Name: MarkupLiteralImageRule
-// Dependencies: [2074, 5796, 2]
+// Dependencies: [2077, 5957, 2]
 
-// Module 15101 (MarkupLiteralImageRule)
-import _modDef2074 from "module_2074" /* 2074 */;
-import MarkupTypes from "MarkupTypes" /* 5796 */;
+// Module 15446 (MarkupLiteralImageRule)
+import _modDef2077 from "module_2077" /* 2077 */;
+import MarkupTypes from "MarkupTypes" /* 5957 */;
 import size from "module_2" /* 2 */;
 
 let obj = {
-  order: _modDef2074.defaultRules.link.order - 0.5,
+  order: _modDef2077.defaultRules.link.order - 0.5,
   requiredFirstCharacters: ["!"],
   parse(content) {
     const obj = { type: MarkupTypes.AST_KEY.TEXT, content: content[0] };
     return obj;
   }
 };
-const merged = Object.assign(_modDef2074.defaultRules.image);
+const merged = Object.assign(_modDef2077.defaultRules.image);
 const result = size.fileFinishedImporting("modules/markup/MarkupLiteralImageRule.tsx");
 
 export default obj;

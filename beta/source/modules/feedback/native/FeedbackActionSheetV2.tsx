@@ -1,23 +1,23 @@
-// Module ID: 20402
-// Function ID: 20403
+// Module ID: 20730
+// Function ID: 20731
 // Name: FeedbackActionSheetV2
-// Dependencies: [32, 19, 17, 12065, 21, 5244, 575, 5671, 12, 5902, 5771, 5809, 12087, 2125, 1113, 5762, 12069, 6856, 6948, 6857, 5776, 1634, 7653, 7652, 7710, 6996, 2]
+// Dependencies: [32, 19, 17, 12522, 21, 5396, 575, 5832, 12, 6064, 5932, 5971, 12544, 2128, 1114, 5923, 12526, 7019, 7111, 7020, 5937, 1637, 7816, 7815, 7875, 7159, 2]
 // Exports: default
 
-// Module 20402 (FeedbackActionSheetV2)
+// Module 20730 (FeedbackActionSheetV2)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1113 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import usePreviousDefault from "usePrevious" /* 5902 */;
-import Constants from "Constants" /* 12065 */;
+import intl4 from "intl" /* 1114 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import usePreviousDefault from "usePrevious" /* 6064 */;
+import Constants from "Constants" /* 12522 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let onPress;
@@ -28,9 +28,9 @@ let metroImportDefault;
 let obj2;
 let obj3;
 let tmp3;
-const useSafeAreaInsetsDefault = tmp3(1634);
-const useMountEffectDefault = tmp3(5771);
-const RatingSelectorDefault = tmp3(12069);
+const useSafeAreaInsetsDefault = tmp3(1637);
+const useMountEffectDefault = tmp3(5932);
+const RatingSelectorDefault = tmp3(12526);
 function closeActionSheet() {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet();
@@ -81,7 +81,7 @@ export default function FeedbackActionSheetV2(optionsTree) {
   let tmp33Result;
   let tmp40Result;
   let tmp41;
-  const f122399 = (problemOptions) => {
+  const f124295 = (problemOptions) => {
     let concat;
     let freeformConfig;
     const obj = { problemOptions: concat(freeformConfig) };
@@ -125,14 +125,14 @@ export default function FeedbackActionSheetV2(optionsTree) {
   let closure_5 = tmp5;
   const useState = ref.useState;
   let obj2 = _modDef12;
-  [first, closure_7] = useState(obj2.shuffle(optionsTree.map(f122399)));
+  [first, closure_7] = useState(obj2.shuffle(optionsTree.map(f124295)));
   const items = [optionsTree, tmp5];
   const effect = ref.useEffect(() => {
     let obj = _modDef12;
     const arr = optionsTree;
     if (!obj.isEqual(closure_5, optionsTree)) {
       const tmpResult = _modDef12;
-      closure_7(tmpResult.shuffle(arr.map(f122399)));
+      closure_7(tmpResult.shuffle(arr.map(f124295)));
     }
   }, items);
   [first1, closure_9] = ref.useState(false);
@@ -156,7 +156,7 @@ export default function FeedbackActionSheetV2(optionsTree) {
     }
     dependencyMap();
   });
-  let obj3 = optionsTree(5771);
+  let obj3 = optionsTree(5932);
   const unmountEffect = obj3.useUnmountEffect(() => {
     let hideHelpdeskLink;
     let intl;
@@ -169,7 +169,7 @@ export default function FeedbackActionSheetV2(optionsTree) {
       const obj2 = { rating: first2, category: value, reason: first5, dontShowAgain: first1 };
       value = undefined;
       ModalActionCreatorsDefault;
-      const tmp13 = asyncRequire(12087, dependencyMap.paths);
+      const tmp13 = asyncRequire(12544, dependencyMap.paths);
       if (first4 != null) {
         value = iter.value;
       }
@@ -193,7 +193,7 @@ export default function FeedbackActionSheetV2(optionsTree) {
       if (first4 != null) {
         problemsHeader = iter.problemsHeader;
       }
-      intl = tmp12(1113).intl;
+      intl = tmp12(1114).intl;
       hideHelpdeskLink = undefined;
       if (first4 != null) {
         const freeformConfig = iter.freeformConfig;
@@ -262,7 +262,7 @@ export default function FeedbackActionSheetV2(optionsTree) {
     const tmp34 = first1;
     if (null != ratingBody) {
       const obj4 = { style: tmp.ratingsBody, variant: "body-md/medium", color: "text-default", children: ratingBody };
-      tmp35 = closure_7(tmp20(5762).Text, obj4);
+      tmp35 = closure_7(tmp20(5923).Text, obj4);
     }
     const items2 = [tmp35, , ];
     const obj5 = { ratingOptions, selectedRating: first2, onChangeRating: callback };
@@ -274,13 +274,13 @@ export default function FeedbackActionSheetV2(optionsTree) {
         start: true,
         end: true,
         checked: first1,
-        label: intl3.string(optionsTree(1113).t["5E9SB9"]),
+        label: intl3.string(optionsTree(1114).t["5E9SB9"]),
         onPress() {
               return closure_9(!first1);
             }
       };
-      const TableCheckboxRow = tmp20(6856).TableCheckboxRow;
-      intl3 = tmp20(1113).intl;
+      const TableCheckboxRow = tmp20(7019).TableCheckboxRow;
+      intl3 = tmp20(1114).intl;
       tmp37Result = tmp37(TableCheckboxRow, obj6);
     }
     const obj7 = { children: items2 };
@@ -306,18 +306,18 @@ export default function FeedbackActionSheetV2(optionsTree) {
                   return closure_7(optionsTree(dependencyMap[19]).TableRow, obj, index);
                 })
         };
-        TableRowGroup2 = tmp20(6948).TableRowGroup;
+        TableRowGroup2 = tmp20(7111).TableRowGroup;
         items3 = [closure_7(closure_5, obj9), ];
         const obj11 = {
           variant: "secondary",
           size: "sm",
-          text: intl2.string(optionsTree(1113).t["13/7kX"]),
+          text: intl2.string(optionsTree(1114).t["13/7kX"]),
           onPress() {
                   return closure_11(null);
                 }
         };
-        const Button2 = tmp20(5776).Button;
-        intl2 = tmp20(1113).intl;
+        const Button2 = tmp20(5937).Button;
+        intl2 = tmp20(1114).intl;
         items3[1] = closure_7(Button2, obj11);
         tmp33Result = closure_9(first1, obj8);
         problemsHeader = categoriesHeader;
@@ -344,12 +344,12 @@ export default function FeedbackActionSheetV2(optionsTree) {
             })
       };
       problemOptions = first4.problemOptions;
-      TableRowGroup = tmp20(6948).TableRowGroup;
+      TableRowGroup = tmp20(7111).TableRowGroup;
       items4 = [closure_7(closure_5, obj13), ];
       const obj15 = {
         variant: "secondary",
         size: "sm",
-        text: intl.string(optionsTree(1113).t["13/7kX"]),
+        text: intl.string(optionsTree(1114).t["13/7kX"]),
         onPress() {
               let tmp3;
               if (1 === first.length) {
@@ -360,8 +360,8 @@ export default function FeedbackActionSheetV2(optionsTree) {
               return tmp3;
             }
       };
-      const Button = tmp20(5776).Button;
-      intl = tmp20(1113).intl;
+      const Button = tmp20(5937).Button;
+      intl = tmp20(1114).intl;
       items4[1] = closure_7(Button, obj15);
       tmp33Result = closure_9(first1, obj12);
     }
@@ -372,18 +372,18 @@ export default function FeedbackActionSheetV2(optionsTree) {
     num = 0;
   }
   const sum = 232 + num + bottom;
-  const obj16 = { scrollable: true, ref, startHeight: sum, maxHeight: tmp41, header: closure_7(BottomSheetTitleHeader, obj17), children: closure_7(optionsTree(6996).BottomSheetScrollView, obj19) };
+  const obj16 = { scrollable: true, ref, startHeight: sum, maxHeight: tmp41, header: closure_7(BottomSheetTitleHeader, obj17), children: closure_7(optionsTree(7159).BottomSheetScrollView, obj19) };
   tmp41 = undefined;
-  const BottomSheet = tmp20(7653).BottomSheet;
+  const BottomSheet = tmp20(7816).BottomSheet;
   if (null == first2) {
     tmp41 = sum;
   }
   obj17 = { title: problemsHeader, trailing: tmp40Result };
   tmp40Result = null;
-  BottomSheetTitleHeader = tmp20(7652).BottomSheetTitleHeader;
+  BottomSheetTitleHeader = tmp20(7815).BottomSheetTitleHeader;
   if (showHeaderCloseButton) {
     const obj18 = { onPress };
-    tmp40Result = tmp40(tmp20(7710).ActionSheetCloseButton, obj18);
+    tmp40Result = tmp40(tmp20(7875).ActionSheetCloseButton, obj18);
   }
   obj19 = { contentContainerStyle: items5, children: tmp33Result };
   items5 = [tmp.container, { paddingBottom: tmp.container.padding + bottom }];

@@ -1,14 +1,14 @@
-// Module ID: 7855
-// Function ID: 7856
+// Module ID: 8026
+// Function ID: 8027
 // Name: UserProfileWidgetConstants
-// Dependencies: [2171, 7853, 1113, 2653, 2]
+// Dependencies: [2174, 8024, 1114, 2737, 2]
 // Exports: widgetShowsGameDetails, widgetSupportsComment, widgetSupportsTags
 
-// Module 7855 (UserProfileWidgetConstants)
-import intl2 from "intl" /* 1113 */;
-import _modDef2653 from "module_2653" /* 2653 */;
-import WidgetType from "WidgetType" /* 7853 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
+// Module 8026 (UserProfileWidgetConstants)
+import intl2 from "intl" /* 1114 */;
+import _modDef2737 from "module_2737" /* 2737 */;
+import WidgetType from "WidgetType" /* 8024 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
 import size from "module_2" /* 2 */;
 
 const items = [WidgetType.WidgetType.CLIPS_GALLERY, WidgetType.WidgetType.APPLICATION, WidgetType.WidgetType.FAVORITE_GAMES, WidgetType.WidgetType.PLAYED_GAMES, WidgetType.WidgetType.CURRENT_GAMES, WidgetType.WidgetType.WANT_TO_PLAY_GAMES];
@@ -43,7 +43,7 @@ const obj = {
   },
   [WidgetType.WidgetType.CLIPS_GALLERY]: () => {
     const intl = intl2.intl;
-    return intl.string(_modDef2653.zY8Ghg);
+    return intl.string(_modDef2737.zY8Ghg);
   }
 };
 items1[0] = WidgetType.WidgetType.FAVORITE_GAMES;

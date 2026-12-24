@@ -1,14 +1,14 @@
-// Module ID: 20675
-// Function ID: 20676
+// Module ID: 20966
+// Function ID: 20967
 // Name: GuildSettingsModalIntegrationsApps
-// Dependencies: [19, 20665, 21, 5244, 5753, 575, 504, 6948, 20676, 9216, 6857, 5761, 5762, 17388, 12144, 19715, 12240, 2]
+// Dependencies: [19, 20956, 21, 5396, 5914, 575, 504, 7111, 20967, 9407, 7020, 5922, 5923, 17814, 12601, 20046, 12698, 2]
 // Exports: default
 
-// Module 20675 (GuildSettingsModalIntegrationsApps)
+// Module 20966 (GuildSettingsModalIntegrationsApps)
 import react from "react" /* 19 */;
-import ApplicationSubscriptionsStore from "ApplicationSubscriptionsStore" /* 20665 */;
+import ApplicationSubscriptionsStore from "ApplicationSubscriptionsStore" /* 20956 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -26,9 +26,9 @@ export default function GuildSettingsModalIntegrationsApps(guildId) {
   let name;
   const title = guildId.title;
   name = name();
-  let obj = guildId(5753);
+  let obj = guildId(5914);
   const variant = obj.useToken(apps(575).modules.mobile.TABLE_ROW_LABEL_TEXT_STYLE);
-  let obj2 = guildId(5753);
+  let obj2 = guildId(5914);
   const color = obj2.useToken(apps(575).modules.mobile.TABLE_ROW_LABEL_COLOR);
   let obj3 = guildId(504);
   let items = [ApplicationSubscriptionsStore];
@@ -111,6 +111,6 @@ export default function GuildSettingsModalIntegrationsApps(guildId) {
       tmp16Result = tmp16(Stack2, obj8);
     })
   };
-  const TableRowGroup = guildId(6948).TableRowGroup;
+  const TableRowGroup = guildId(7111).TableRowGroup;
   return closure_4(TableRowGroup, obj4);
 };

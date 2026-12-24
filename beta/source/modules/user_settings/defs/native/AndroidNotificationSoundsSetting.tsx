@@ -1,18 +1,18 @@
-// Module ID: 17697
-// Function ID: 17698
+// Module ID: 18123
+// Function ID: 18124
 // Name: AndroidNotificationSoundsSetting
-// Dependencies: [17675, 8486, 1381, 17677, 1113, 11884, 16392, 3279, 17681, 2]
+// Dependencies: [18101, 8656, 1383, 18103, 1114, 12305, 16832, 3393, 18107, 2]
 
-// Module 17697 (AndroidNotificationSoundsSetting)
-import intl2 from "intl" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import _modDef3279 from "module_3279" /* 3279 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16392 */;
-import SettingsNotificationUtils from "SettingsNotificationUtils" /* 17677 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 17681 */;
-import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 17675 */;
-import SettingBuilders_mod from "SettingBuilders" /* 11884 */;
+// Module 18123 (AndroidNotificationSoundsSetting)
+import intl2 from "intl" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import _modDef3393 from "module_3393" /* 3393 */;
+import SettingsConstants from "SettingsConstants" /* 8656 */;
+import notifications_NotificationSettingsUtils from "notifications/NotificationSettingsUtils" /* 16832 */;
+import SettingsNotificationUtils from "SettingsNotificationUtils" /* 18103 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 18107 */;
+import AndroidNotificationSettingsStore from "AndroidNotificationSettingsStore" /* 18101 */;
+import SettingBuilders_mod from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -63,7 +63,7 @@ const createToggle2 = SettingBuilders.createToggle;
 const obj3 = {
   useTitle() {
     const intl = intl2.intl;
-    return intl.string(_modDef3279["8klfHo"]);
+    return intl.string(_modDef3393["8klfHo"]);
   },
   parent: MobileNotifSettings.MobileNotifSettings.NOTIFICATIONS_REDESIGN,
   usePredicate() {

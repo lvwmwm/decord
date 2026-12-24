@@ -1,23 +1,23 @@
-// Module ID: 18521
-// Function ID: 18522
+// Module ID: 18952
+// Function ID: 18953
 // Name: GuildPowerupsProgressBar
-// Dependencies: [19, 17, 18522, 5115, 21, 575, 1659, 5789, 5244, 563, 18523, 18524, 5788, 13512, 7694, 1113, 2913, 9168, 5762, 7720, 2]
+// Dependencies: [19, 17, 18953, 5260, 21, 575, 1662, 5950, 5396, 563, 18954, 18955, 5949, 13917, 7859, 1114, 2965, 9359, 5923, 7885, 2]
 // Exports: default
 
-// Module 18521 (GuildPowerupsProgressBar)
+// Module 18952 (GuildPowerupsProgressBar)
 import nativeDefault from "native" /* 575 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import AnalyticsLocationDefault from "AnalyticsLocation" /* 7694 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13512 */;
-import GuildBoostingProgressBarActionCreators from "GuildBoostingProgressBarActionCreators" /* 18524 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import LinearGradientDefault from "LinearGradient" /* 5950 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13917 */;
+import GuildBoostingProgressBarActionCreators from "GuildBoostingProgressBarActionCreators" /* 18955 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import GuildBoostingProgressBarPersistedStore from "GuildBoostingProgressBarPersistedStore" /* 18522 */;
-import GuildStore from "GuildStore" /* 5115 */;
+import GuildBoostingProgressBarPersistedStore from "GuildBoostingProgressBarPersistedStore" /* 18953 */;
+import GuildStore from "GuildStore" /* 5260 */;
 import Fragment from "Fragment" /* 21 */;
-import module_1659 from "module_1659" /* 1659 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import module_1662 from "module_1662" /* 1662 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let set, set2;
@@ -35,7 +35,7 @@ let obj6;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 const colors = ["rgba(255, 115, 250, 0.4)", "rgba(255, 115, 250, 0.1)"];
 let result = 2 * nativeDefault.space.PX_4;
-const LinearGradient = module_1659.createAnimatedComponent(LinearGradientDefault);
+const LinearGradient = module_1662.createAnimatedComponent(LinearGradientDefault);
 let createStyles = createStyles_mod;
 let obj = { container: obj2, track: obj3, fillContainer: obj4, fill: obj5, fillShadow: { shadowColor: "rgba(0, 0, 0, 0.14)", shadowOffset: { width: 0, height: 1 }, shadowOpacity: 1, shadowRadius: 4, elevation: 2 }, textContainer: obj6, headerText: { flexShrink: 1 }, rightContent: { flexDirection: "row", alignItems: "center", flexShrink: 1 }, descriptionText: { flexShrink: 1, opacity: 0.7 } };
 obj2 = { paddingVertical: nativeDefault.space.PX_4, paddingHorizontal: nativeDefault.space.PX_16 };

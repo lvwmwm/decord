@@ -1,21 +1,26 @@
-// Module ID: 19092
-// Function ID: 19093
+// Module ID: 19498
+// Function ID: 19499
 // Name: useConjurePreviewBot
-// Dependencies: [32, 5, 19, 7863, 5423, 7817, 10869, 15209, 5424, 504, 2]
-// Exports: default, retryConjurePreviewBot
+// Dependencies: [32, 5, 19, 5260, 5328, 8034, 5550, 1071, 1114, 4497, 7985, 11069, 15548, 5551, 504, 2]
+// Exports: conjurePreviewBotInstallFailedMessage, default, retryConjurePreviewBot
 
-// Module 19092 (useConjurePreviewBot)
-import conjureBotPermissions from "conjureBotPermissions" /* 7817 */;
-import useConjurePublishAction from "useConjurePublishAction" /* 10869 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15209 */;
-import _slicedToArray_mod from "_slicedToArray" /* 32 */;
+// Module 19498 (useConjurePreviewBot)
+import Constants from "Constants" /* 1071 */;
+import intl3 from "intl" /* 1114 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7985 */;
+import useConjurePublishAction from "useConjurePublishAction" /* 11069 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15548 */;
+import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7863 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8034 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
 import size from "module_2" /* 2 */;
 
-let c4, c5, dependencyMap, integrationStatus;
+let c4, c5, dependencyMap, importDefault, integrationStatus;
 
 let obj = function _retryConjurePreviewBot() {
   obj = _asyncToGenerator(async (arg0, value) => {
@@ -33,7 +38,7 @@ let obj = function _retryConjurePreviewBot() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -86,7 +91,7 @@ let obj = function _retryConjurePreviewBot() {
             obj = { value, done: true };
             return obj;
           } else {
-            integrationStatus = closure_131_6.getIntegrationStatus(closure_0);
+            integrationStatus = closure_131_9.getIntegrationStatus(closure_0);
             let prop;
             if (integrationStatus != null) {
               prop = integrationStatus.integration_installed;
@@ -105,7 +110,7 @@ let obj = function _retryConjurePreviewBot() {
   });
   return obj(...arguments);
 };
-let _slicedToArray = _slicedToArray_mod;
+const Permissions = Constants.Permissions;
 const result = size.fileFinishedImporting("modules/conjure/preview/useConjurePreviewBot.tsx");
 
 export default function useConjurePreviewBot(id, approvable_bot_permissions, arg2) {
@@ -125,7 +130,7 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
   }
   let usesPreviewAppResult = "guild" === install_scope && null != id.guild_id;
   if (usesPreviewAppResult) {
-    obj = id(5424);
+    obj = id(5551);
     usesPreviewAppResult = obj.usesPreviewApp(id);
   }
   if (usesPreviewAppResult) {
@@ -150,7 +155,7 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
     usesPreviewAppResult = true === preview_ready;
   }
   if (usesPreviewAppResult) {
-    const obj2 = id(7817);
+    const obj2 = id(7985);
     usesPreviewAppResult = obj2.approvesConjureProjectPermissions(approvable_bot_permissions);
   }
   const items = [ConjureConnectionStore];
@@ -161,7 +166,7 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
     return isPreviewBotReadyResult;
   }, items1);
   [tmp13, tmp14] = react.useState(null);
-  dependencyMap = tmp14;
+  importDefault = tmp14;
   _slicedToArray(react.useState(null), 2);
   const obj4 = react;
   if (stateFromStores) {
@@ -176,7 +181,7 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
   if (usesPreviewAppResult) {
     usesPreviewAppResult = tmp13 !== id;
   }
-  _slicedToArray = usesPreviewAppResult;
+  dependencyMap = usesPreviewAppResult;
   const items2 = [usesPreviewAppResult, id];
   const effect = obj4.useEffect(() => {
     let closure_0;
@@ -185,13 +190,41 @@ export default function useConjurePreviewBot(id, approvable_bot_permissions, arg
     if (tmp) {
       if (null != timeout) {
         const _setTimeout = setTimeout;
-        timeout = setTimeout(() => closure_1_1(closure_0), id(dependencyMap[7]).CONJURE_PREVIEW_BOT_WAIT_MS);
+        timeout = setTimeout(() => closure_1_1(closure_0), id(dependencyMap[12]).CONJURE_PREVIEW_BOT_WAIT_MS);
         return () => clearTimeout(closure_0);
       }
     }
   }, items2);
   return usesPreviewAppResult;
 };
+export function conjurePreviewBotInstallFailedMessage(arg0, arg1) {
+  let tmp = null;
+  if (null != arg0) {
+    const project = ConjureProjectStore.getProject(arg0);
+    let guild_id;
+    if (project != null) {
+      guild_id = project.guild_id;
+    }
+    tmp = guild_id;
+  }
+  if (tmp == null) {
+    tmp = arg1;
+  }
+  let guild = null;
+  if (null != tmp) {
+    guild = GuildStore.getGuild(tmp);
+  }
+  if (null != guild) {
+    let stringResult;
+    if (PermissionStore.can(Permissions.MANAGE_GUILD, guild)) {
+      const intl2 = intl3.intl;
+      stringResult = intl2.string(_modDef4497.omAJZf);
+    }
+    return stringResult;
+  }
+  const intl = intl3.intl;
+  stringResult = intl.string(_modDef4497.ThLkCA);
+}
 export function retryConjurePreviewBot() {
   return obj(...arguments);
 }

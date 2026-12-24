@@ -1,19 +1,19 @@
-// Module ID: 14814
-// Function ID: 14815
+// Module ID: 15205
+// Function ID: 15206
 // Name: getMediaViewerStateForScreen
-// Dependencies: [8921, 2]
+// Dependencies: [9107, 2]
 // Exports: default
 
-// Module 14814 (getMediaViewerStateForScreen)
-import MediaSourceUtil from "MediaSourceUtil" /* 8921 */;
+// Module 15205 (getMediaViewerStateForScreen)
+import MediaSourceUtil from "MediaSourceUtil" /* 9107 */;
 import size_mod from "module_2" /* 2 */;
 
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/media_viewer/native/getMediaViewerStateForScreen.tsx");
 
-export default function getMediaViewerStateForScreen(width, height, sources) {
+export default function getMediaViewerStateForScreen(width, height, found1) {
   const obj = MediaSourceUtil;
-  size = obj.flattenSource(sources, true);
+  size = obj.flattenSource(found1, true);
   if (null == size) {
     const size1 = { maximumZoomScale: 1, width, height };
     return size1;

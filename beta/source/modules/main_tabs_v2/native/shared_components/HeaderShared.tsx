@@ -1,28 +1,28 @@
-// Module ID: 9089
-// Function ID: 9090
+// Module ID: 9280
+// Function ID: 9281
 // Name: HeaderShared
-// Dependencies: [19, 17, 9090, 21, 5244, 575, 5753, 6886, 5762, 6866, 1381, 9091, 9103, 1634, 1507, 9105, 558, 9108, 14743, 1188, 2]
+// Dependencies: [19, 17, 9281, 21, 5396, 575, 5914, 7049, 5923, 7029, 1383, 9282, 9294, 1637, 1510, 9296, 558, 9299, 15132, 1189, 2]
 // Exports: HeaderIconButton, getDefaultChannelStackHeaderProps, getDefaultStackHeaderProps, getRenderBackImage, getRenderHeaderTextButton, getRenderModalBackImage, getRenderModalCloseImage, renderHeader
 
-// Module 9089 (HeaderShared)
+// Module 9280 (HeaderShared)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import useToken2 from "useToken" /* 5753 */;
-import Pressables from "Pressables" /* 6866 */;
-import react_native from "react-native" /* 9090 */;
-import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9103 */;
-import ChannelActionsDefault from "ChannelActions" /* 9108 */;
-import ChannelHeaderDefault from "ChannelHeader" /* 14743 */;
+import native from "native" /* 1189 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import useToken2 from "useToken" /* 5914 */;
+import Pressables from "Pressables" /* 7029 */;
+import react_native from "react-native" /* 9281 */;
+import PressableNavigatorModalIconDefault from "PressableNavigatorModalIcon" /* 9294 */;
+import ChannelActionsDefault from "ChannelActions" /* 9299 */;
+import ChannelHeaderDefault from "ChannelHeader" /* 15132 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, importDefault;
+let _require, importDefault, variant;
 
 let Platform;
 let closure_4;
@@ -33,7 +33,7 @@ let obj3;
 let obj4;
 let obj5;
 let tmp2;
-const Text_Text = tmp2(5762);
+const Text_Text = tmp2(5923);
 class GenericHeaderTitle {
   constructor(subtitleColor) {
     let children;
@@ -58,7 +58,7 @@ class GenericHeaderTitle {
     let closure_5;
     const merged = Object.assign(subtitleColor, Object.assign({ title: 0, subtitle: 0, color: 0, subtitleColor: 0, icon: 0, maxFontSizeMultiplier: 0, titleRef: 0 }));
     const useToken = useToken2.useToken;
-    let variant = merged.variant;
+    variant = merged.variant;
     const tmp5 = color;
     if (variant == null) {
       variant = useToken(color(575).modules.mobile.HEADER_TITLE_TEXT_STYLE);
@@ -80,7 +80,7 @@ class GenericHeaderTitle {
     }
     const tmp6 = closure_8();
     closure_5 = tmp6;
-    const tmp7 = tmp5(6886)("os-drawn");
+    const tmp7 = tmp5(7049)("os-drawn");
     if (null == subtitle) {
       if (null == tmp7) {
         let renderTitleContainerResult;
@@ -96,7 +96,7 @@ class GenericHeaderTitle {
     const tmp8 = closure_7;
     const tmp9 = variant;
     if (null != subtitle) {
-      let obj2 = { lineClamp: 1, variant: "body-xs/medium", color: str, style: tmp6.subtitleText, maxFontSizeMultiplier, children: subtitle };
+      let obj2 = { lineClamp: 1, variant, color: str, style: tmp6.subtitleText, maxFontSizeMultiplier, children: subtitle };
       tmp10 = closure_6(Text_Text.Text, obj2);
     }
     items[1] = tmp10;
@@ -189,6 +189,7 @@ obj3 = { tintColor: nativeDefault.colors.MOBILE_HEADER_ICON_DEFAULT };
 obj4 = { flexDirection: "row", alignItems: "center", justifyContent: "center", flexShrink: 0, paddingHorizontal: nativeDefault.space.PX_8, paddingVertical: nativeDefault.space.PX_4, borderRadius: nativeDefault.radii.md, overflow: "hidden" };
 obj5 = { flexDirection: "row", alignItems: "center", gap: nativeDefault.space.PX_8 };
 const metroImportAll = createStyles(obj);
+const React4 = "body-xs/medium";
 const rect = { top: nativeDefault.space.PX_16, right: nativeDefault.space.PX_16, bottom: nativeDefault.space.PX_16, left: nativeDefault.space.PX_16 };
 const memoResult = react.memo(function HeaderInner(route) {
   let back;
@@ -286,9 +287,10 @@ const memoResult = react.memo(function HeaderInner(route) {
   }
   return tmpResultResult;
 });
-const map1 = memoResult;
 const result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/HeaderShared.tsx");
 
+export const GENERIC_HEADER_TITLE_MAX_FONT_SIZE_MULTIPLIER = 2;
+export const GENERIC_HEADER_SUBTITLE_VARIANT = "body-xs/medium";
 export { GenericHeaderTitle };
 export { renderGenericTitle };
 export { HeaderTextButton };
@@ -303,7 +305,7 @@ export function getRenderHeaderTextButton(intl, onPress) {
 export function renderHeader(arg0) {
   const obj = {};
   const merged = Object.assign(arg0);
-  return metroRequire(map1, obj);
+  return metroRequire(memoResult, obj);
 }
 export function getRenderBackImage(navigation, arg1) {
   let closure_0 = navigation;

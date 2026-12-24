@@ -1,12 +1,12 @@
-// Module ID: 17039
-// Function ID: 17040
+// Module ID: 17464
+// Function ID: 17465
 // Name: AuthorizedAppSetting
-// Dependencies: [8486, 1071, 11884, 17040, 2]
+// Dependencies: [8656, 1071, 12305, 17465, 2]
 
-// Module 17039 (AuthorizedAppSetting)
+// Module 17464 (AuthorizedAppSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8486 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+import SettingsConstants from "SettingsConstants" /* 8656 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

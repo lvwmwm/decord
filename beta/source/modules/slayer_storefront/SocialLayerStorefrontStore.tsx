@@ -1,12 +1,12 @@
-// Module ID: 7753
-// Function ID: 7754
+// Module ID: 7918
+// Function ID: 7919
 // Name: SocialLayerStorefrontStore
-// Dependencies: [2196, 502, 504, 572, 2]
+// Dependencies: [2199, 502, 504, 572, 2]
 
-// Module 7753 (SocialLayerStorefrontStore)
+// Module 7918 (SocialLayerStorefrontStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 
@@ -114,6 +114,17 @@ class SocialLayerStorefrontStore extends Store {
       config = null;
     }
     return config;
+  }
+  getGameShopTemplate() {
+    const config = this.getConfig();
+    let gameShopTemplate;
+    if (config != null) {
+      gameShopTemplate = config.gameShopTemplate;
+    }
+    if (gameShopTemplate == null) {
+      gameShopTemplate = null;
+    }
+    return gameShopTemplate;
   }
   getConfigForApplicationId(id) {
     return closure_20[id];

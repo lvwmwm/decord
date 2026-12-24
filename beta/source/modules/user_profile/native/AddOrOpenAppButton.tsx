@@ -1,20 +1,20 @@
-// Module ID: 15806
-// Function ID: 15807
+// Module ID: 16249
+// Function ID: 16250
 // Name: AddOrOpenAppButton
-// Dependencies: [5, 32, 19, 9971, 1071, 1505, 21, 13149, 12414, 5671, 7701, 13131, 5952, 1382, 12505, 9571, 1113, 5776, 575, 7668, 8017, 5827, 1632, 1258, 2]
+// Dependencies: [5, 32, 19, 10162, 1071, 1508, 21, 13602, 12880, 5832, 7866, 13587, 6113, 1384, 12968, 9762, 1114, 5937, 575, 7833, 8189, 5989, 1635, 1259, 2]
 // Exports: default
 
-// Module 15806 (AddOrOpenAppButton)
+// Module 16249 (AddOrOpenAppButton)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1505 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ToastUtils from "ToastUtils" /* 5952 */;
-import ClipboardUtils from "ClipboardUtils" /* 7701 */;
-import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 9971 */;
-import ApplicationUtils from "ApplicationUtils" /* 12414 */;
-import getApplicationInstallURL from "getApplicationInstallURL" /* 13131 */;
-import useIsAppDMDefault from "useIsAppDM" /* 13149 */;
+import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1508 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ToastUtils from "ToastUtils" /* 6113 */;
+import ClipboardUtils from "ClipboardUtils" /* 7866 */;
+import ApplicationCommandIndexStore from "ApplicationCommandIndexStore" /* 10162 */;
+import ApplicationUtils from "ApplicationUtils" /* 12880 */;
+import getApplicationInstallURL from "getApplicationInstallURL" /* 13587 */;
+import useIsAppDMDefault from "useIsAppDM" /* 13602 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -40,9 +40,9 @@ function AddAppButton(application) {
   const customInstallUrl = application.customInstallUrl;
   if (null != customInstallUrl) {
     let tmp6;
-    let obj2 = guildId(1382);
+    let obj2 = guildId(1384);
     if (!obj2.isDiscordUrl(customInstallUrl)) {
-      let PlusSmallIcon = application(12505).LinkExternalSmallIcon;
+      let PlusSmallIcon = application(12968).LinkExternalSmallIcon;
       tmp6 = application;
     }
     const items1 = [application];
@@ -63,12 +63,12 @@ function AddAppButton(application) {
         obj2.presentLinkCopied();
       }
     }, items1);
-    const Button = tmp6(5776).Button;
-    let intl = tmp6(1113).intl;
+    const Button = tmp6(5937).Button;
+    let intl = tmp6(1114).intl;
     ({ size: "sm", color: guildId(575).colors.WHITE });
-    return <Button text={intl.string(tmp6(1113).t.NgXl3C)} onPress={callback} onLongPress={tmp2} accessibilityActions={memo} onAccessibilityAction={callback1} icon={null} />;
+    return <Button text={intl.string(tmp6(1114).t.NgXl3C)} onPress={callback} onLongPress={tmp2} accessibilityActions={memo} onAccessibilityAction={callback1} icon={null} />;
   }
-  PlusSmallIcon = application(9571).PlusSmallIcon;
+  PlusSmallIcon = application(9762).PlusSmallIcon;
   tmp6 = application;
 }
 function OpenAppButton(profileApplication) {
@@ -96,7 +96,7 @@ function OpenAppButton(profileApplication) {
         let obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -179,7 +179,7 @@ function OpenAppButton(profileApplication) {
             obj.track(constants.APP_PROFILE_OPEN_APP_BUTTON_CLICKED, obj11);
           }
           c4 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
         tmp = application1;
         closure_130_3(false);

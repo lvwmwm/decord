@@ -1,21 +1,21 @@
-// Module ID: 10741
-// Function ID: 10742
+// Module ID: 10934
+// Function ID: 10935
 // Name: InviteSuggestionsStore
-// Dependencies: [9030, 8638, 5093, 6085, 5156, 5176, 5186, 1071, 10730, 6633, 5874, 1257, 504, 572, 2]
+// Dependencies: [9220, 8814, 5248, 6248, 5309, 5328, 5338, 1071, 10923, 6796, 6036, 1258, 504, 572, 2]
 
-// Module 10741 (InviteSuggestionsStore)
+// Module 10934 (InviteSuggestionsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import InviteTargetTypes from "InviteTargetTypes" /* 5874 */;
-import sortByMatchScoreDefault from "sortByMatchScore" /* 6633 */;
-import InstantInviteUtils from "InstantInviteUtils" /* 10730 */;
-import QuickSwitcherStore from "QuickSwitcherStore" /* 9030 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8638 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6085 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import InviteTargetTypes from "InviteTargetTypes" /* 6036 */;
+import sortByMatchScoreDefault from "sortByMatchScore" /* 6796 */;
+import InstantInviteUtils from "InstantInviteUtils" /* 10923 */;
+import QuickSwitcherStore from "QuickSwitcherStore" /* 9220 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8814 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6248 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

@@ -1,9 +1,9 @@
-// Module ID: 16822
-// Function ID: 16823
+// Module ID: 17252
+// Function ID: 17253
 // Name: TwoFAConstants
 // Dependencies: [1071, 2]
 
-// Module 16822 (TwoFAConstants)
+// Module 17252 (TwoFAConstants)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

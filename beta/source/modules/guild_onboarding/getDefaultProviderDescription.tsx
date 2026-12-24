@@ -1,12 +1,12 @@
-// Module ID: 7687
-// Function ID: 7688
+// Module ID: 7852
+// Function ID: 7853
 // Name: getDefaultProviderDescription
-// Dependencies: [1071, 1113, 2]
+// Dependencies: [1071, 1114, 2]
 // Exports: default
 
-// Module 7687 (getDefaultProviderDescription)
+// Module 7852 (getDefaultProviderDescription)
 import Constants from "Constants" /* 1071 */;
-import intl3 from "intl" /* 1113 */;
+import intl3 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const PlatformTypes = Constants.PlatformTypes;

@@ -1,14 +1,14 @@
-// Module ID: 20669
-// Function ID: 20670
+// Module ID: 20960
+// Function ID: 20961
 // Name: useManageableAppWebhooks
-// Dependencies: [5093, 5176, 19842, 1071, 504, 2]
+// Dependencies: [5248, 5328, 20169, 1071, 504, 2]
 // Exports: default
 
-// Module 20669 (useManageableAppWebhooks)
+// Module 20960 (useManageableAppWebhooks)
 import Constants from "Constants" /* 1071 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import WebhooksStore from "WebhooksStore" /* 19842 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import WebhooksStore from "WebhooksStore" /* 20169 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

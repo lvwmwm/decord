@@ -1,42 +1,42 @@
-// Module ID: 17108
-// Function ID: 17109
+// Module ID: 17532
+// Function ID: 17533
 // Name: BountiesModalContentScroll
-// Dependencies: [32, 19, 17, 9737, 6106, 17109, 1071, 5090, 21, 1361, 575, 5244, 1659, 1500, 1634, 17110, 9735, 9746, 17105, 5788, 6696, 9741, 9879, 1108, 504, 17113, 17114, 1271, 9752, 17115, 9738, 6113, 6111, 9906, 1712, 17116, 17156, 17119, 14615, 17157, 7627, 17161, 5789, 17162, 5304, 16710, 2]
+// Dependencies: [32, 19, 17, 9928, 6269, 17533, 1071, 5243, 21, 1363, 575, 5396, 1662, 1503, 1637, 17534, 9926, 9937, 17529, 5949, 6859, 9932, 10070, 1109, 504, 17537, 17538, 1273, 9943, 17539, 9929, 6276, 6274, 10097, 1715, 17540, 17580, 17543, 15004, 17581, 7790, 17585, 5950, 17586, 5429, 17140, 2]
 // Exports: default
 
-// Module 17108 (BountiesModalContentScroll)
+// Module 17532 (BountiesModalContentScroll)
 import nativeDefault from "native" /* 575 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import native from "native" /* 5304 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import QuestContent from "QuestContent" /* 6111 */;
-import AdCreativeType from "AdCreativeType" /* 6113 */;
-import timingPresets from "timingPresets" /* 6696 */;
-import QuestActionCreators from "QuestActionCreators" /* 9738 */;
-import AnalyticsActions from "AnalyticsActions" /* 9741 */;
-import QuestDataUtils from "QuestDataUtils" /* 9746 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
-import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 9879 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 9906 */;
-import shared_ThemeTypes from "shared/ThemeTypes" /* 16710 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17105 */;
-import BountiesScrollVideoItem2 from "BountiesScrollVideoItem" /* 17116 */;
-import BountiesScrollRecapPage from "BountiesScrollRecapPage" /* 17157 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import native from "native" /* 5429 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import QuestContent from "QuestContent" /* 6274 */;
+import AdCreativeType from "AdCreativeType" /* 6276 */;
+import timingPresets from "timingPresets" /* 6859 */;
+import QuestActionCreators from "QuestActionCreators" /* 9929 */;
+import AnalyticsActions from "AnalyticsActions" /* 9932 */;
+import QuestDataUtils from "QuestDataUtils" /* 9937 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9943 */;
+import AppStoreOverlayTelemetryManager from "AppStoreOverlayTelemetryManager" /* 10070 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 10097 */;
+import shared_ThemeTypes from "shared/ThemeTypes" /* 17140 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17529 */;
+import BountiesScrollVideoItem2 from "BountiesScrollVideoItem" /* 17540 */;
+import BountiesScrollRecapPage from "BountiesScrollRecapPage" /* 17581 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import BountyStore from "BountyStore" /* 9737 */;
-import QuestConstants from "QuestConstants" /* 6106 */;
-import BountiesModalConstants from "BountiesModalConstants" /* 17109 */;
+import BountyStore from "BountyStore" /* 9928 */;
+import QuestConstants from "QuestConstants" /* 6269 */;
+import BountiesModalConstants from "BountiesModalConstants" /* 17533 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import PlatformUtils from "utils/PlatformUtils" /* 1361 */;
-import createStyles from "createStyles" /* 5244 */;
+import PlatformUtils from "utils/PlatformUtils" /* 1363 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
-const _modDef1659 = _mod1659;
+const _modDef1662 = _mod1662;
 let _require, absolute, adContentId, dependencyMap, set;
 
 let c10;
@@ -85,12 +85,13 @@ function BountiesScrollVideoItemContainer(arg0) {
   let tmp9;
   ({ index, slotHeight, scrollY, style, isPeekEnabled, children } = arg0);
   let tmp = dependencyMap;
+  const CLAMP = _mod1662.Extrapolation.CLAMP;
   let items = [closure_31, scrollY, index, slotHeight, isPeekEnabled, 0.8, , , ];
-  const useAnimatedStyle = _mod1659.useAnimatedStyle;
-  _mod1659;
-  items[6] = _mod1659.interpolate;
+  const useAnimatedStyle = _mod1662.useAnimatedStyle;
+  _mod1662;
+  items[6] = _mod1662.interpolate;
   items[7] = 0.3;
-  items[8] = _mod1659.Extrapolation;
+  items[8] = CLAMP;
   let c0;
   let c1;
   let c2;
@@ -122,18 +123,18 @@ function BountiesScrollVideoItemContainer(arg0) {
       obj = { opacity: null };
       items1 = [1, 1];
       items1[2] = num;
-      obj.opacity = tmp4(absolute, items, items1, closure_7.CLAMP);
+      obj.opacity = tmp4(absolute, items, items1, closure_7);
       return obj;
     }
   }
   let items1 = [tmp4, tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11];
   BountiesModalContentScrollTsx2.__closure = items1;
-  BountiesModalContentScrollTsx2.__workletHash = 5598409177263;
+  BountiesModalContentScrollTsx2.__workletHash = 15638737906770;
   BountiesModalContentScrollTsx2.__initData = tmp3;
   const animatedStyle = useAnimatedStyle(BountiesModalContentScrollTsx2);
   let obj = { style: items2, children };
   items2 = [style, animatedStyle];
-  return authStore4(_modDef1659.View, obj);
+  return authStore4(_modDef1662.View, obj);
 }
 function BountiesModalContentScrollInner(initialBountyId) {
   let QuestContentImpressionTrackerNative;
@@ -142,6 +143,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   let c11;
   let c4;
   let closure_2;
+  let height4;
   let items69;
   let items70;
   let items71;
@@ -172,29 +174,29 @@ function BountiesModalContentScrollInner(initialBountyId) {
   let tmp119;
   let tmp120;
   let tmp121;
-  let tmp128;
-  let tmp129;
+  let tmp122;
+  let tmp123;
   let tmp130;
   let tmp131;
   let tmp132;
-  let tmp139;
-  let tmp140;
+  let tmp133;
+  let tmp134;
   let tmp141;
   let tmp142;
   let tmp143;
-  let tmp146;
-  let tmp147;
+  let tmp144;
+  let tmp145;
   let tmp148;
   let tmp149;
-  let tmp152;
-  let tmp153;
+  let tmp150;
+  let tmp151;
   let tmp154;
   let tmp155;
   let tmp156;
   let tmp157;
+  let tmp158;
+  let tmp159;
   let tmp16;
-  let tmp160;
-  let tmp161;
   let tmp162;
   let tmp163;
   let tmp164;
@@ -204,20 +206,22 @@ function BountiesModalContentScrollInner(initialBountyId) {
   let tmp168;
   let tmp169;
   let tmp170;
-  let tmp175;
-  let tmp176;
+  let tmp171;
+  let tmp172;
   let tmp177;
   let tmp178;
   let tmp179;
-  let tmp182;
-  let tmp183;
+  let tmp180;
+  let tmp181;
   let tmp184;
   let tmp185;
   let tmp186;
   let tmp187;
-  let tmp194Result6;
-  let tmp195;
-  let tmp196;
+  let tmp188;
+  let tmp189;
+  let tmp196Result6;
+  let tmp197;
+  let tmp198;
   let tmp40;
   let tmp41;
   let tmp43;
@@ -260,6 +264,8 @@ function BountiesModalContentScrollInner(initialBountyId) {
   let tmp97;
   let tmp98;
   let tmp99;
+  let top;
+  let width2;
   initialBountyId = initialBountyId.initialBountyId;
   const sourceQuestContent = initialBountyId.sourceQuestContent;
   react = undefined;
@@ -274,20 +280,20 @@ function BountiesModalContentScrollInner(initialBountyId) {
   dependencyMap = tmp;
   let tmp2 = sourceQuestContent;
   let tmp3 = dependencyMap;
-  const height = sourceQuestContent(1500)().height;
+  const height = sourceQuestContent(1503)().height;
   let obj = react;
   react.useRef(null);
   const tmp5 = initialBountyId;
-  [tmp8, c4] = height(react.useState(initialBountyId(17110).BOUNTIES_MODAL_BASE_FOOTER_HEIGHT), 2);
+  [tmp8, c4] = height(react.useState(initialBountyId(17534).BOUNTIES_MODAL_BASE_FOOTER_HEIGHT), 2);
   _require = tmp8;
-  const tmp7 = height(react.useState(initialBountyId(17110).BOUNTIES_MODAL_BASE_FOOTER_HEIGHT), 2);
+  const tmp7 = height(react.useState(initialBountyId(17534).BOUNTIES_MODAL_BASE_FOOTER_HEIGHT), 2);
   const callback = react.useCallback((nativeEvent) => {
     _undefined(Math.ceil(nativeEvent.nativeEvent.layout.height));
   }, []);
-  size = sourceQuestContent(1500)();
+  size = sourceQuestContent(1503)();
   const width = size.width;
   const height2 = size.height;
-  const tmp10 = sourceQuestContent(1634)();
+  const tmp10 = sourceQuestContent(1637)();
   let closure_3 = tmp10;
   let items = [width, height2, , , , ];
   ({ top: arr[2], left: arr[3], right: arr[4] } = tmp10);
@@ -305,7 +311,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
     size = { top: rect.top, left: Math.floor(rect.left + (diff - result1) / 2), width: Math.floor(result1), height: Math.floor(result) };
     return size;
   }, items);
-  let obj2 = initialBountyId(9735);
+  let obj2 = initialBountyId(9926);
   const questHomeBounties = obj2.useQuestHomeBounties({ includeExpired: true }).questHomeBounties;
   const data = height(react.useState(() => {
     let items;
@@ -343,7 +349,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
     }
   }, items1);
   adContentId = closure_8;
-  let obj3 = initialBountyId(1659);
+  let obj3 = initialBountyId(1662);
   const sharedValue = obj3.useSharedValue(0);
   const tmp15 = height(react.useState(null), 2);
   [tmp16, c11] = tmp15;
@@ -397,7 +403,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   const items7 = [data];
   const items8 = [data, closure_8];
   const stateFromStores = obj4.useStateFromStores(items7, () => BountyStore.getCompletedBountyCount(first) * adContentId, items8);
-  let obj5 = initialBountyId(17113);
+  let obj5 = initialBountyId(17537);
   const bountyRecurringSwipeUpNux = obj5.useBountyRecurringSwipeUpNux({ isEligible: tmp24 });
   let hasRecurringSwipeUpNux = bountyRecurringSwipeUpNux.hasRecurringSwipeUpNux;
   const dismissRecurringSwipeUpNux = bountyRecurringSwipeUpNux.dismissRecurringSwipeUpNux;
@@ -412,7 +418,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   const items9 = [sum1, result, height3];
   const memo4 = react.useMemo(() => ({ lastBounty, fullRecap: sum1, revealHeight: height3 }), items9);
   const items10 = [data, sum1, stateFromStores > 0, sum];
-  const obj6 = initialBountyId(17114);
+  const obj6 = initialBountyId(17538);
   const handleRecapMomentumEnd = obj6.useBountiesRecapScroll({ listRef: ref, enabled: tmp28, offsets: memo4 }).handleRecapMomentumEnd;
   const memo5 = react.useMemo(() => {
     const mapped = first.map((item, index) => index * slotHeight);
@@ -435,11 +441,11 @@ function BountiesModalContentScrollInner(initialBountyId) {
   const tmp45 = height(react.useState(0), 2);
   const first3 = tmp45[0];
   let closure_29 = tmp45[1];
-  const obj7 = initialBountyId(1659);
+  const obj7 = initialBountyId(1662);
   sharedValue1 = obj7.useSharedValue(false);
-  const obj8 = initialBountyId(1659);
+  const obj8 = initialBountyId(1662);
   const sharedValue2 = obj8.useSharedValue(false);
-  const obj9 = initialBountyId(1659);
+  const obj9 = initialBountyId(1662);
   const sharedValue3 = obj9.useSharedValue(0);
   const memo6 = react.useMemo(() => {
     const obj = initialBountyId(closure_2[27]);
@@ -485,7 +491,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
     callback2();
     callback3(arg0);
   }, items12);
-  const obj10 = initialBountyId(17115);
+  const obj10 = initialBountyId(17539);
   const orbAmount = obj10.useBountiesRecapOrbCount({ scrollY: sharedValue3, lastBountyScrollOffset: result, recapRevealHeight: height3, targetOrbAmount: stateFromStores, enabled: tmp28 });
   const items13 = [data, first3];
   const effect2 = react.useEffect(() => {
@@ -548,7 +554,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   let c3;
   [tmp57, tmp58, tmp59, tmp60, tmp61] = items16;
   const obj11 = { onScroll: BountiesModalContentScrollTsx3, onBeginDrag: BountiesModalContentScrollTsx4, onEndDrag: BountiesModalContentScrollTsx5, onMomentumEnd: BountiesModalContentScrollTsx6 };
-  const tmp56 = initialBountyId(1659);
+  const tmp56 = initialBountyId(1662);
   const tmp6 = height;
   class BountiesModalContentScrollTsx3 {
     constructor(contentOffset) {
@@ -597,7 +603,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx5.__initData = tmp66;
   const items22 = [orbAmount, stateFromStores > 0, , , ];
   const useAnimatedScrollHandler = tmp56.useAnimatedScrollHandler;
-  items22[2] = tmp5(1712).scheduleOnRN;
+  items22[2] = tmp5(1715).scheduleOnRN;
   items22[3] = handleRecapMomentumEnd;
   items22[4] = sharedValue1;
   c0 = undefined;
@@ -624,7 +630,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   c2 = undefined;
   [tmp77, tmp78, tmp79, tmp80] = items24;
   const animatedScrollHandler = useAnimatedScrollHandler(obj11);
-  const tmp5Result = tmp5(1659);
+  const tmp5Result = tmp5(1662);
   class BountiesModalContentScrollTsx7 {
     constructor() {
       return Math.min(Math.max(Math.round(_undefined.get() / c1), 0), c2);
@@ -636,7 +642,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx7.__initData = tmp77;
   const items26 = [animatedStyle, , ];
   const useAnimatedReaction = tmp5Result.useAnimatedReaction;
-  items26[1] = tmp5(1712).scheduleOnRN;
+  items26[1] = tmp5(1715).scheduleOnRN;
   items26[2] = callback4;
   c0 = undefined;
   c1 = undefined;
@@ -654,9 +660,9 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx8.__initData = tmp81;
   const animatedReaction = useAnimatedReaction(BountiesModalContentScrollTsx7, BountiesModalContentScrollTsx8);
   const items28 = [first4, stateFromStores > 0, sharedValue3, result, ];
-  const useAnimatedReaction2 = tmp5(1659).useAnimatedReaction;
-  tmp5(1659);
-  items28[4] = tmp5(17114).RECAP_SNAP_EPSILON;
+  const useAnimatedReaction2 = tmp5(1662).useAnimatedReaction;
+  tmp5(1662);
+  items28[4] = tmp5(17538).RECAP_SNAP_EPSILON;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -672,7 +678,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx9.__closure = items29;
   BountiesModalContentScrollTsx9.__workletHash = 1510735356441;
   BountiesModalContentScrollTsx9.__initData = tmp86;
-  const items30 = [memo10, tmp5(1712).scheduleOnRN, tmp44];
+  const items30 = [memo10, tmp5(1715).scheduleOnRN, tmp44];
   c0 = undefined;
   c1 = undefined;
   [tmp91, tmp92, tmp93] = items30;
@@ -693,7 +699,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   c1 = undefined;
   c2 = undefined;
   [tmp96, tmp97, tmp98, tmp99] = items32;
-  const tmp5Result13 = tmp5(1659);
+  const tmp5Result13 = tmp5(1662);
   class BountiesModalContentScrollTsx11 {
     constructor() {
       const tmp = c0 && _undefined.get() > c2;
@@ -706,7 +712,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx11.__initData = tmp96;
   const items34 = [hasRecurringSwipeUpNux, , ];
   const useAnimatedReaction3 = tmp5Result13.useAnimatedReaction;
-  items34[1] = tmp5(1712).scheduleOnRN;
+  items34[1] = tmp5(1715).scheduleOnRN;
   items34[2] = tmp35;
   c0 = undefined;
   c1 = undefined;
@@ -724,9 +730,9 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx12.__initData = tmp100;
   const animatedReaction3 = useAnimatedReaction3(BountiesModalContentScrollTsx11, BountiesModalContentScrollTsx12);
   const items36 = [closure_43, stateFromStores > 0, sharedValue3, sum1, ];
-  const useAnimatedReaction4 = tmp5(1659).useAnimatedReaction;
-  tmp5(1659);
-  items36[4] = tmp5(17114).RECAP_SNAP_EPSILON;
+  const useAnimatedReaction4 = tmp5(1662).useAnimatedReaction;
+  tmp5(1662);
+  items36[4] = tmp5(17538).RECAP_SNAP_EPSILON;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -742,7 +748,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   BountiesModalContentScrollTsx13.__closure = items37;
   BountiesModalContentScrollTsx13.__workletHash = 2596573002466;
   BountiesModalContentScrollTsx13.__initData = tmp105;
-  const items38 = [closure_44, tmp5(1712).scheduleOnRN, tmp38];
+  const items38 = [closure_44, tmp5(1715).scheduleOnRN, tmp38];
   c0 = undefined;
   c1 = undefined;
   [tmp110, tmp111, tmp112] = items38;
@@ -767,31 +773,33 @@ function BountiesModalContentScrollInner(initialBountyId) {
     }
     return tmp;
   }, items40);
-  const items41 = [closure_45, sharedValue, ref, memo1, c11, memo, 97];
+  ({ height: height4, top, width: width2 } = memo);
+  const items41 = [closure_45, sharedValue, ref, memo1, c11, width2, height4, 97, top];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
   react = undefined;
   let c5;
-  [tmp115, tmp116, tmp117, tmp118, tmp119, tmp120, tmp121] = items41;
-  const tmp5Result15 = tmp5(1659);
+  let c6;
+  let c7;
+  [tmp115, tmp116, tmp117, tmp118, tmp119, tmp120, tmp121, tmp122, tmp123] = items41;
+  const tmp5Result15 = tmp5(1662);
   class BountiesModalContentScrollTsx15 {
     constructor() {
       const value = _undefined.get();
       let num = 0;
       const tmp2 = _undefined2(value, c2);
-      const tmp3 = _undefined4;
-      const tmp4 = _undefined3(value, _undefined4.width, _undefined4.height);
+      const sum = c7 + _undefined3(value, c4, c5) * tmp2;
       if (value <= 0) {
-        num = c5;
+        num = c6;
       }
-      return { height: tmp3.top + tmp4 * tmp2 + num };
+      return { height: sum + num };
     }
   }
-  const items42 = [tmp116, tmp117, tmp118, tmp119, tmp120, tmp121];
+  const items42 = [tmp116, tmp117, tmp118, tmp119, tmp120, tmp121, tmp122, tmp123];
   BountiesModalContentScrollTsx15.__closure = items42;
-  BountiesModalContentScrollTsx15.__workletHash = 11345166526440;
+  BountiesModalContentScrollTsx15.__workletHash = 2154028687988;
   BountiesModalContentScrollTsx15.__initData = tmp115;
   animatedStyle = tmp5Result15.useAnimatedStyle(BountiesModalContentScrollTsx15);
   const items43 = [animatedStyle, tmp.listWrapper, , ];
@@ -807,25 +815,25 @@ function BountiesModalContentScrollInner(initialBountyId) {
   first4 = tmp6Result[0];
   const items44 = [closure_46, sharedValue];
   c0 = undefined;
-  const tmp126 = tmp6Result[1];
-  [tmp128, tmp129] = items44;
-  const tmp5Result16 = tmp5(1659);
+  const tmp128 = tmp6Result[1];
+  [tmp130, tmp131] = items44;
+  const tmp5Result16 = tmp5(1662);
   class BountiesModalContentScrollTsx16 {
     constructor() {
       return _undefined.get() > 0;
     }
   }
-  const items45 = [tmp129];
+  const items45 = [tmp131];
   BountiesModalContentScrollTsx16.__closure = items45;
   BountiesModalContentScrollTsx16.__workletHash = 13605926420267;
-  BountiesModalContentScrollTsx16.__initData = tmp128;
+  BountiesModalContentScrollTsx16.__initData = tmp130;
   const items46 = [closure_47, , ];
   const useAnimatedReaction5 = tmp5Result16.useAnimatedReaction;
-  items46[1] = tmp5(1712).scheduleOnRN;
-  items46[2] = tmp126;
+  items46[1] = tmp5(1715).scheduleOnRN;
+  items46[2] = tmp128;
   c0 = undefined;
   c1 = undefined;
-  [tmp130, tmp131, tmp132] = items46;
+  [tmp132, tmp133, tmp134] = items46;
   class BountiesModalContentScrollTsx17 {
     constructor(arg0, arg1) {
       if (arg0 !== arg1) {
@@ -833,10 +841,10 @@ function BountiesModalContentScrollInner(initialBountyId) {
       }
     }
   }
-  const items47 = [tmp131, tmp132];
+  const items47 = [tmp133, tmp134];
   BountiesModalContentScrollTsx17.__closure = items47;
   BountiesModalContentScrollTsx17.__workletHash = 2131624119443;
-  BountiesModalContentScrollTsx17.__initData = tmp130;
+  BountiesModalContentScrollTsx17.__initData = tmp132;
   const animatedReaction5 = useAnimatedReaction5(BountiesModalContentScrollTsx16, BountiesModalContentScrollTsx17);
   const items48 = [first4, memo.top];
   const items49 = [, ];
@@ -881,9 +889,9 @@ function BountiesModalContentScrollInner(initialBountyId) {
     return items;
   }, items51);
   const items52 = [closure_48, , , , ];
-  const useDerivedValue = tmp5(1659).useDerivedValue;
-  tmp5(1659);
-  items52[1] = tmp5(17114).getRevealProgress;
+  const useDerivedValue = tmp5(1662).useDerivedValue;
+  tmp5(1662);
+  items52[1] = tmp5(17538).getRevealProgress;
   items52[2] = sharedValue3;
   items52[3] = result;
   items52[4] = height3;
@@ -891,85 +899,86 @@ function BountiesModalContentScrollInner(initialBountyId) {
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
-  [tmp139, tmp140, tmp141, tmp142, tmp143] = items52;
+  [tmp141, tmp142, tmp143, tmp144, tmp145] = items52;
   class BountiesModalContentScrollTsx18 {
     constructor() {
       return _undefined(_undefined2.get(), c2, c3);
     }
   }
-  const items53 = [tmp140, tmp141, tmp142, tmp143];
+  const items53 = [tmp142, tmp143, tmp144, tmp145];
   BountiesModalContentScrollTsx18.__closure = items53;
   BountiesModalContentScrollTsx18.__workletHash = 3609524767718;
-  BountiesModalContentScrollTsx18.__initData = tmp139;
+  BountiesModalContentScrollTsx18.__initData = tmp141;
   const derivedValue = useDerivedValue(BountiesModalContentScrollTsx18);
+  const CLAMP = tmp5(1662).Extrapolation.CLAMP;
   const items54 = [closure_49, , , ];
-  const useAnimatedStyle = tmp5(1659).useAnimatedStyle;
-  tmp5(1659);
-  items54[1] = tmp5(1659).interpolate;
+  const useAnimatedStyle = tmp5(1662).useAnimatedStyle;
+  tmp5(1662);
+  items54[1] = tmp5(1662).interpolate;
   items54[2] = derivedValue;
-  items54[3] = tmp5(1659).Extrapolation;
+  items54[3] = CLAMP;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
-  [tmp146, tmp147, tmp148, tmp149] = items54;
+  [tmp148, tmp149, tmp150, tmp151] = items54;
   class BountiesModalContentScrollTsx19 {
     constructor() {
-      const obj = { opacity: _undefined(_undefined2.get(), [0, 1], [0, 1], _undefined3.CLAMP) };
+      const obj = { opacity: _undefined(_undefined2.get(), [0, 1], [0, 1], c2) };
       return obj;
     }
   }
-  const items55 = [tmp147, tmp148, tmp149];
+  const items55 = [tmp149, tmp150, tmp151];
   BountiesModalContentScrollTsx19.__closure = items55;
-  BountiesModalContentScrollTsx19.__workletHash = 12052812104767;
-  BountiesModalContentScrollTsx19.__initData = tmp146;
+  BountiesModalContentScrollTsx19.__workletHash = 9070789313890;
+  BountiesModalContentScrollTsx19.__initData = tmp148;
   const animatedStyle1 = useAnimatedStyle(BountiesModalContentScrollTsx19);
   const items56 = [closure_50, , , , , ];
-  const useAnimatedStyle2 = tmp5(1659).useAnimatedStyle;
-  tmp5(1659);
-  items56[1] = tmp5(1659).interpolate;
+  const useAnimatedStyle2 = tmp5(1662).useAnimatedStyle;
+  tmp5(1662);
+  items56[1] = tmp5(1662).interpolate;
   items56[2] = derivedValue;
   items56[3] = 0.05;
   items56[4] = 0.1;
-  items56[5] = tmp5(1659).Extrapolation;
+  items56[5] = CLAMP;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
   react = undefined;
-  [tmp152, tmp153, tmp154, tmp155, tmp156, tmp157] = items56;
+  [tmp154, tmp155, tmp156, tmp157, tmp158, tmp159] = items56;
   class BountiesModalContentScrollTsx20 {
     constructor() {
       let items;
-      const obj = { opacity: _undefined(_undefined2.get(), items, [1, 0], _undefined3.CLAMP) };
+      const obj = { opacity: _undefined(_undefined2.get(), items, [1, 0], c4) };
       items = [c2, c3];
       return obj;
     }
   }
-  const items57 = [tmp153, tmp154, tmp155, tmp156, tmp157];
+  const items57 = [tmp155, tmp156, tmp157, tmp158, tmp159];
   BountiesModalContentScrollTsx20.__closure = items57;
-  BountiesModalContentScrollTsx20.__workletHash = 12251993225876;
-  BountiesModalContentScrollTsx20.__initData = tmp152;
+  BountiesModalContentScrollTsx20.__workletHash = 1135306190793;
+  BountiesModalContentScrollTsx20.__initData = tmp154;
   const animatedStyle2 = useAnimatedStyle2(BountiesModalContentScrollTsx20);
   const items58 = [closure_51, sharedValue3, result, sum, derivedValue, , , , , , ];
-  const useAnimatedStyle3 = tmp5(1659).useAnimatedStyle;
-  tmp5(1659);
-  items58[5] = tmp5(17114).getRevealProgress;
+  const useAnimatedStyle3 = tmp5(1662).useAnimatedStyle;
+  tmp5(1662);
+  items58[5] = tmp5(17538).getRevealProgress;
   items58[6] = height3;
-  items58[7] = tmp5(1659).interpolate;
+  items58[7] = tmp5(1662).interpolate;
   items58[8] = 0.05;
   items58[9] = 0.1;
-  items58[10] = tmp5(1659).Extrapolation;
+  items58[10] = CLAMP;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
   react = undefined;
   c5 = undefined;
-  let c6;
-  let c7;
+  c6 = undefined;
+  c7 = undefined;
   let c8;
   let c9;
-  [tmp160, tmp161, tmp162, tmp163, tmp164, tmp165, tmp166, tmp167, tmp168, tmp169, tmp170] = items58;
+  [tmp162, tmp163, tmp164, tmp165, tmp166, tmp167, tmp168, tmp169, tmp170, tmp171, tmp172] = items58;
   class BountiesModalContentScrollTsx21 {
     constructor() {
       let items;
@@ -980,19 +989,19 @@ function BountiesModalContentScrollInner(initialBountyId) {
       } else {
         value = _undefined3(obj.get(), 0, c5);
       }
-      const obj2 = { opacity: _undefined4(value, items, [1, 0], _undefined5.CLAMP) };
+      const obj2 = { opacity: _undefined4(value, items, [1, 0], c9) };
       items = [c7, c8];
       return obj2;
     }
   }
-  const items59 = [tmp161, tmp162, tmp163, tmp164, tmp165, tmp166, tmp167, tmp168, tmp169, tmp170];
+  const items59 = [tmp163, tmp164, tmp165, tmp166, tmp167, tmp168, tmp169, tmp170, tmp171, tmp172];
   BountiesModalContentScrollTsx21.__closure = items59;
-  BountiesModalContentScrollTsx21.__workletHash = 1048703085737;
-  BountiesModalContentScrollTsx21.__initData = tmp160;
+  BountiesModalContentScrollTsx21.__workletHash = 14077396900852;
+  BountiesModalContentScrollTsx21.__initData = tmp162;
   const items60 = [tmp.peekGradient, , , , ];
   ({ left: arr62[1], width: arr62[2], top: arr62[3], height: arr62[4] } = memo);
   const animatedStyle3 = useAnimatedStyle3(BountiesModalContentScrollTsx21);
-  let tmp173 = tmp24;
+  let tmp175 = tmp24;
   const memo13 = obj.useMemo(() => {
     const items = [closure_2.peekGradient, ];
     const rect = { left: memo.left, width: memo.width, top: memo.top + memo.height, bottom: 0 };
@@ -1000,61 +1009,61 @@ function BountiesModalContentScrollInner(initialBountyId) {
     return items;
   }, items60);
   if (data.length > 1) {
-    tmp173 = hasRecurringSwipeUpNux;
+    tmp175 = hasRecurringSwipeUpNux;
   }
-  if (tmp173) {
-    tmp173 = !tmp17;
+  if (tmp175) {
+    tmp175 = !tmp17;
   }
-  isPeekEnabled = tmp173;
+  isPeekEnabled = tmp175;
   if (hasRecurringSwipeUpNux) {
     hasRecurringSwipeUpNux = tmp24;
   }
   const items61 = [closure_52, , , , ];
-  const useAnimatedStyle4 = tmp5(1659).useAnimatedStyle;
-  tmp5(1659);
-  items61[1] = tmp5(1659).interpolate;
+  const useAnimatedStyle4 = tmp5(1662).useAnimatedStyle;
+  tmp5(1662);
+  items61[1] = tmp5(1662).interpolate;
   items61[2] = sharedValue3;
   items61[3] = sum;
-  items61[4] = tmp5(1659).Extrapolation;
+  items61[4] = CLAMP;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
-  [tmp175, tmp176, tmp177, tmp178, tmp179] = items61;
+  [tmp177, tmp178, tmp179, tmp180, tmp181] = items61;
   class BountiesModalContentScrollTsx22 {
     constructor() {
       let items;
-      const obj = { opacity: _undefined(_undefined2.get(), items, [1, 0], _undefined3.CLAMP) };
+      const obj = { opacity: _undefined(_undefined2.get(), items, [1, 0], c3) };
       items = [0, c2];
       return obj;
     }
   }
-  const items62 = [tmp176, tmp177, tmp178, tmp179];
+  const items62 = [tmp178, tmp179, tmp180, tmp181];
   BountiesModalContentScrollTsx22.__closure = items62;
-  BountiesModalContentScrollTsx22.__workletHash = 7822704338666;
-  BountiesModalContentScrollTsx22.__initData = tmp175;
+  BountiesModalContentScrollTsx22.__workletHash = 7954582053143;
+  BountiesModalContentScrollTsx22.__initData = tmp177;
   const animatedStyle4 = useAnimatedStyle4(BountiesModalContentScrollTsx22);
   const items63 = [closure_53, derivedValue, 0.1];
   c0 = undefined;
   c1 = undefined;
-  [tmp182, tmp183, tmp184] = items63;
-  const tmp5Result22 = tmp5(1659);
+  [tmp184, tmp185, tmp186] = items63;
+  const tmp5Result22 = tmp5(1662);
   class BountiesModalContentScrollTsx23 {
     constructor() {
       return _undefined.get() < c1;
     }
   }
-  const items64 = [tmp183, tmp184];
+  const items64 = [tmp185, tmp186];
   BountiesModalContentScrollTsx23.__closure = items64;
   BountiesModalContentScrollTsx23.__workletHash = 4049505759859;
-  BountiesModalContentScrollTsx23.__initData = tmp182;
+  BountiesModalContentScrollTsx23.__initData = tmp184;
   const items65 = [closure_54, , ];
   const useAnimatedReaction6 = tmp5Result22.useAnimatedReaction;
-  items65[1] = tmp5(1712).scheduleOnRN;
+  items65[1] = tmp5(1715).scheduleOnRN;
   items65[2] = tmp41;
   c0 = undefined;
   c1 = undefined;
-  [tmp185, tmp186, tmp187] = items65;
+  [tmp187, tmp188, tmp189] = items65;
   class BountiesModalContentScrollTsx24 {
     constructor(arg0, arg1) {
       if (arg0 !== arg1) {
@@ -1062,12 +1071,12 @@ function BountiesModalContentScrollInner(initialBountyId) {
       }
     }
   }
-  const items66 = [tmp186, tmp187];
+  const items66 = [tmp188, tmp189];
   BountiesModalContentScrollTsx24.__closure = items66;
   BountiesModalContentScrollTsx24.__workletHash = 16546668186590;
-  BountiesModalContentScrollTsx24.__initData = tmp185;
+  BountiesModalContentScrollTsx24.__initData = tmp187;
   const animatedReaction6 = useAnimatedReaction6(BountiesModalContentScrollTsx23, BountiesModalContentScrollTsx24);
-  const items67 = [sum, sharedValue3, memo10, tmp173, hasRecurringSwipeUpNux, sourceQuestContent, , , , , , ];
+  const items67 = [sum, sharedValue3, memo10, tmp175, hasRecurringSwipeUpNux, sourceQuestContent, , , , , , ];
   ({ width: arr69[6], height: arr69[7] } = memo);
   items67[8] = first3;
   items67[9] = first1;
@@ -1075,7 +1084,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
   items67[11] = sharedValue1;
   const items68 = [first3, first1, first2, , , , ];
   ({ width: arr70[3], height: arr70[4] } = memo);
-  items68[5] = tmp173;
+  items68[5] = tmp175;
   items68[6] = null != tmp16;
   const callback6 = obj.useCallback((arg0) => {
     let BountiesScrollVideoItem;
@@ -1101,29 +1110,29 @@ function BountiesModalContentScrollInner(initialBountyId) {
   if (0 === data.length) {
     return null;
   } else {
-    let tmp193 = null;
+    let tmp195 = null;
     if (tmp43) {
       const obj12 = { orbAmount: stateFromStores };
-      tmp193 = callback2(tmp5(17156).BountiesScrollRecapFooter, obj12);
+      tmp195 = callback2(tmp5(17580).BountiesScrollRecapFooter, obj12);
     }
-    const obj13 = { value: memo3, children: tmp195(tmp196, obj14) };
-    let tmp194Result = null;
+    const obj13 = { value: memo3, children: tmp197(tmp198, obj14) };
+    let tmp196Result = null;
     obj14 = { style: tmp.root, children: items70 };
-    const BountyVideoEndAppStoreProvider = tmp5(17119).BountyVideoEndAppStoreProvider;
-    tmp195 = hasRecurringSwipeUpNux;
-    tmp196 = questHomeBounties;
+    const BountyVideoEndAppStoreProvider = tmp5(17543).BountyVideoEndAppStoreProvider;
+    tmp197 = hasRecurringSwipeUpNux;
+    tmp198 = questHomeBounties;
     if (stateFromStores > 0) {
       const obj15 = { style: items69, pointerEvents: str, children: callback2(QuestContentImpressionTrackerNative, obj16) };
       items69 = [memo12, animatedStyle1];
       str = "none";
-      const View = tmp2(1659).View;
+      const View = tmp2(1662).View;
       if (first2) {
         str = "box-none";
       }
       obj16 = {
         adContentId,
-        adCreativeType: tmp5(6113).AdCreativeType.BOUNTY,
-        questContent: tmp5(6111).QuestContent.BOUNTIES_END_INTERSTITIAL,
+        adCreativeType: tmp5(6276).AdCreativeType.BOUNTY,
+        questContent: tmp5(6274).QuestContent.BOUNTIES_END_INTERSTITIAL,
         overrideVisibility: first2,
         sourceQuestContent,
         children() {
@@ -1131,12 +1140,12 @@ function BountiesModalContentScrollInner(initialBountyId) {
               return authStore4(BountiesScrollRecapPage.BountiesScrollRecapPage, obj);
             }
       };
-      QuestContentImpressionTrackerNative = tmp5(14615).QuestContentImpressionTrackerNative;
-      tmp194Result = tmp194(View, obj15);
+      QuestContentImpressionTrackerNative = tmp5(15004).QuestContentImpressionTrackerNative;
+      tmp196Result = tmp196(View, obj15);
     }
-    items70 = [tmp194Result, , , , , ];
-    const obj17 = { style: memo8, children: callback2(tmp5(7627).AnimatedFlashList, obj18) };
-    const View2 = tmp2(1659).View;
+    items70 = [tmp196Result, , , , , ];
+    const obj17 = { style: memo8, children: callback2(tmp5(7790).AnimatedFlashList, obj18) };
+    const View2 = tmp2(1662).View;
     obj18 = {
       ref,
       data,
@@ -1145,7 +1154,7 @@ function BountiesModalContentScrollInner(initialBountyId) {
         },
       renderItem: callback6,
       extraData: memo14,
-      overrideItemLayout: tmp191,
+      overrideItemLayout: tmp193,
       ItemSeparatorComponent: first2,
       ListFooterComponent: memo7,
       snapToOffsets: memo5,
@@ -1159,40 +1168,40 @@ function BountiesModalContentScrollInner(initialBountyId) {
       contentContainerStyle: memo9
     };
     items70[1] = callback2(View2, obj17);
-    let tmp194Result4 = null;
+    let tmp196Result4 = null;
     if (null != tmp16) {
       const obj19 = { metadata: tmp16.metadata, sheetHeight: memo2, revealProgress: sharedValue, onDismiss: callback2, onInstallPress: null, onOverlaySurfaceClick: null, onCarouselScroll: null };
       ({ onInstallPress: obj20.onInstallPress, onOverlaySurfaceClick: obj20.onOverlaySurfaceClick, onCarouselScroll: obj20.onCarouselScroll } = tmp16);
-      tmp194Result4 = tmp194(tmp2(17161), obj19);
+      tmp196Result4 = tmp196(tmp2(17585), obj19);
     }
-    items70[2] = tmp194Result4;
-    let tmp194Result5 = null;
-    if (tmp173) {
-      tmp194Result5 = null;
+    items70[2] = tmp196Result4;
+    let tmp196Result5 = null;
+    if (tmp175) {
+      tmp196Result5 = null;
       if (data.length > 1) {
-        const obj21 = { pointerEvents: "none", style: items71, children: callback2(tmp2(5789), obj22) };
+        const obj21 = { pointerEvents: "none", style: items71, children: callback2(tmp2(5950), obj22) };
         items71 = [memo13, animatedStyle4];
-        const View3 = tmp2(1659).View;
+        const View3 = tmp2(1662).View;
         obj22 = { colors: first1, style: memo.absoluteFill };
-        tmp194Result5 = tmp194(View3, obj21);
+        tmp196Result5 = tmp196(View3, obj21);
       }
     }
-    items70[3] = tmp194Result5;
-    const obj23 = { style: items72, pointerEvents: str2, children: tmp194Result6 };
+    items70[3] = tmp196Result5;
+    const obj23 = { style: items72, pointerEvents: str2, children: tmp196Result6 };
     items72 = [memo11, animatedStyle2];
     str2 = "none";
-    const View4 = tmp2(1659).View;
+    const View4 = tmp2(1662).View;
     if (tmp40) {
       str2 = "box-none";
     }
-    tmp194Result6 = null;
+    tmp196Result6 = null;
     if (tmp40) {
       const obj24 = { onPress: callback5 };
-      tmp194Result6 = tmp194(tmp2(17162), obj24);
+      tmp196Result6 = tmp196(tmp2(17586), obj24);
     }
     items70[4] = callback2(View4, obj23);
-    const obj25 = { visible: tmp43, onContentLayout: callback, zIndex: height3, opacityStyle: animatedStyle3, children: tmp193 };
-    const tmp2Result = tmp2(17110);
+    const obj25 = { visible: tmp43, onContentLayout: callback, zIndex: height3, opacityStyle: animatedStyle3, children: tmp195 };
+    const tmp2Result = tmp2(17534);
     items70[5] = callback2(tmp2Result, obj25);
     return callback2(BountyVideoEndAppStoreProvider, obj13);
   }
@@ -1223,7 +1232,7 @@ let closure_30 = createStyles.createStyles(() => {
   const obj = { root: { flex: 1 }, recapPage: obj2, listWrapper: obj3, closeButton: obj4, peekGradient: obj5 };
   return obj;
 });
-let closure_31 = { code: "(function BountiesModalContentScrollTsx2(){let[scrollY,index,slotHeight,isPeekEnabled,PEEK_OPACITY,interpolate,FADE_DEADBAND,Extrapolation]=this.__closure;const signedDistance=(scrollY.get()-index*slotHeight)/slotHeight;const distance=Math.abs(signedDistance);const peekOpacity=isPeekEnabled&&signedDistance<0&&index===1?PEEK_OPACITY:0;const opacity=interpolate(distance,[0,FADE_DEADBAND,1],[1,1,peekOpacity],Extrapolation.CLAMP);return{opacity:opacity};})" };
+let closure_31 = { code: "(function BountiesModalContentScrollTsx2(){let[scrollY,index,slotHeight,isPeekEnabled,PEEK_OPACITY,interpolate,FADE_DEADBAND,workletExtrapolationClamp]=this.__closure;const signedDistance=(scrollY.get()-index*slotHeight)/slotHeight;const distance=Math.abs(signedDistance);const peekOpacity=isPeekEnabled&&signedDistance<0&&index===1?PEEK_OPACITY:0;const opacity=interpolate(distance,[0,FADE_DEADBAND,1],[1,1,peekOpacity],workletExtrapolationClamp);return{opacity:opacity};})" };
 let closure_33 = { code: "(function BountiesModalContentScrollTsx3(event){let[scrollY,isDraggingSharedValue,isScrollingInBoundsSharedValue,isScrollEventInBounds]=this.__closure;scrollY.set(event.contentOffset.y);if(isDraggingSharedValue.get()){isScrollingInBoundsSharedValue.set(isScrollEventInBounds(event));}})" };
 let closure_34 = { code: "(function BountiesModalContentScrollTsx4(event){let[isDraggingSharedValue,isScrollingInBoundsSharedValue,isScrollEventInBounds]=this.__closure;isDraggingSharedValue.set(true);isScrollingInBoundsSharedValue.set(isScrollEventInBounds(event));})" };
 let closure_35 = { code: "(function BountiesModalContentScrollTsx5(){let[isDraggingSharedValue,IS_ANDROID,isScrollingInBoundsSharedValue]=this.__closure;isDraggingSharedValue.set(false);if(!IS_ANDROID){isScrollingInBoundsSharedValue.set(false);}})" };
@@ -1236,14 +1245,14 @@ let closure_41 = { code: "(function BountiesModalContentScrollTsx11(){let[showRe
 let closure_42 = { code: "(function BountiesModalContentScrollTsx12(revealed,previousRevealed){let[scheduleOnRN,setIsRecapPageRevealed]=this.__closure;if(revealed!==previousRevealed){scheduleOnRN(setIsRecapPageRevealed,revealed);}})" };
 let closure_43 = { code: "(function BountiesModalContentScrollTsx13(){let[showRecapPullZone,scrollY,fullRecapScrollOffset,RECAP_SNAP_EPSILON]=this.__closure;return showRecapPullZone&&scrollY.get()>=fullRecapScrollOffset-RECAP_SNAP_EPSILON;})" };
 let closure_44 = { code: "(function BountiesModalContentScrollTsx14(onTop,previousOnTop){let[scheduleOnRN,setIsRecapPageOnTop]=this.__closure;if(onTop!==previousOnTop){scheduleOnRN(setIsRecapPageOnTop,onTop);}})" };
-let closure_45 = { code: "(function BountiesModalContentScrollTsx15(){let[videoEndPeekProgress,getBountyVideoEndPeekScale,videoEndPeekTargetScale,getBountyVideoEndPeekClipHeight,videoLayout,BOUNTIES_MODAL_FOOTER_HEIGHT]=this.__closure;const progress=videoEndPeekProgress.get();const scale=getBountyVideoEndPeekScale(progress,videoEndPeekTargetScale);const clipHeight=getBountyVideoEndPeekClipHeight(progress,videoLayout.width,videoLayout.height);const footerHeight=progress>0?0:BOUNTIES_MODAL_FOOTER_HEIGHT;return{height:videoLayout.top+clipHeight*scale+footerHeight};})" };
+let closure_45 = { code: "(function BountiesModalContentScrollTsx15(){let[videoEndPeekProgress,getBountyVideoEndPeekScale,videoEndPeekTargetScale,getBountyVideoEndPeekClipHeight,workletVideoLayoutWidth,workletVideoLayoutHeight,BOUNTIES_MODAL_FOOTER_HEIGHT,workletVideoLayoutTop]=this.__closure;const progress=videoEndPeekProgress.get();const scale=getBountyVideoEndPeekScale(progress,videoEndPeekTargetScale);const clipHeight=getBountyVideoEndPeekClipHeight(progress,workletVideoLayoutWidth,workletVideoLayoutHeight);const footerHeight=progress>0?0:BOUNTIES_MODAL_FOOTER_HEIGHT;return{height:workletVideoLayoutTop+clipHeight*scale+footerHeight};})" };
 let closure_46 = { code: "(function BountiesModalContentScrollTsx16(){let[videoEndPeekProgress]=this.__closure;return videoEndPeekProgress.get()>0;})" };
 let closure_47 = { code: "(function BountiesModalContentScrollTsx17(hide,previousHide){let[scheduleOnRN,setHideListFooterPadding]=this.__closure;if(hide!==previousHide){scheduleOnRN(setHideListFooterPadding,hide);}})" };
 let closure_48 = { code: "(function BountiesModalContentScrollTsx18(){let[getRevealProgress,scrollY,lastBountyScrollOffset,recapRevealHeight]=this.__closure;return getRevealProgress(scrollY.get(),lastBountyScrollOffset,recapRevealHeight);})" };
-let closure_49 = { code: "(function BountiesModalContentScrollTsx19(){let[interpolate,recapPullProgress,Extrapolation]=this.__closure;return{opacity:interpolate(recapPullProgress.get(),[0,1],[0,1],Extrapolation.CLAMP)};})" };
-let closure_50 = { code: "(function BountiesModalContentScrollTsx20(){let[interpolate,recapPullProgress,FOOTER_FADE_START_PROGRESS,FOOTER_FADE_END_PROGRESS,Extrapolation]=this.__closure;return{opacity:interpolate(recapPullProgress.get(),[FOOTER_FADE_START_PROGRESS,FOOTER_FADE_END_PROGRESS],[1,0],Extrapolation.CLAMP)};})" };
-let closure_51 = { code: "(function BountiesModalContentScrollTsx21(){let[scrollY,lastBountyScrollOffset,slotHeight,recapPullProgress,getRevealProgress,recapRevealHeight,interpolate,FOOTER_FADE_START_PROGRESS,FOOTER_FADE_END_PROGRESS,Extrapolation]=this.__closure;const progress=scrollY.get()>=lastBountyScrollOffset-slotHeight/2?recapPullProgress.get():getRevealProgress(scrollY.get(),0,recapRevealHeight);return{opacity:interpolate(progress,[FOOTER_FADE_START_PROGRESS,FOOTER_FADE_END_PROGRESS],[1,0],Extrapolation.CLAMP)};})" };
-let closure_52 = { code: "(function BountiesModalContentScrollTsx22(){let[interpolate,scrollY,slotHeight,Extrapolation]=this.__closure;return{opacity:interpolate(scrollY.get(),[0,slotHeight],[1,0],Extrapolation.CLAMP)};})" };
+let closure_49 = { code: "(function BountiesModalContentScrollTsx19(){let[interpolate,recapPullProgress,workletExtrapolationClamp]=this.__closure;return{opacity:interpolate(recapPullProgress.get(),[0,1],[0,1],workletExtrapolationClamp)};})" };
+let closure_50 = { code: "(function BountiesModalContentScrollTsx20(){let[interpolate,recapPullProgress,FOOTER_FADE_START_PROGRESS,FOOTER_FADE_END_PROGRESS,workletExtrapolationClamp]=this.__closure;return{opacity:interpolate(recapPullProgress.get(),[FOOTER_FADE_START_PROGRESS,FOOTER_FADE_END_PROGRESS],[1,0],workletExtrapolationClamp)};})" };
+let closure_51 = { code: "(function BountiesModalContentScrollTsx21(){let[scrollY,lastBountyScrollOffset,slotHeight,recapPullProgress,getRevealProgress,recapRevealHeight,interpolate,FOOTER_FADE_START_PROGRESS,FOOTER_FADE_END_PROGRESS,workletExtrapolationClamp]=this.__closure;const progress=scrollY.get()>=lastBountyScrollOffset-slotHeight/2?recapPullProgress.get():getRevealProgress(scrollY.get(),0,recapRevealHeight);return{opacity:interpolate(progress,[FOOTER_FADE_START_PROGRESS,FOOTER_FADE_END_PROGRESS],[1,0],workletExtrapolationClamp)};})" };
+let closure_52 = { code: "(function BountiesModalContentScrollTsx22(){let[interpolate,scrollY,slotHeight,workletExtrapolationClamp]=this.__closure;return{opacity:interpolate(scrollY.get(),[0,slotHeight],[1,0],workletExtrapolationClamp)};})" };
 let closure_53 = { code: "(function BountiesModalContentScrollTsx23(){let[recapPullProgress,FOOTER_FADE_END_PROGRESS]=this.__closure;return recapPullProgress.get()<FOOTER_FADE_END_PROGRESS;})" };
 let closure_54 = { code: "(function BountiesModalContentScrollTsx24(pressable,previousPressable){let[scheduleOnRN,setIsCloseButtonPressable]=this.__closure;if(pressable!==previousPressable){scheduleOnRN(setIsCloseButtonPressable,pressable);}})" };
 let size = size_mod;

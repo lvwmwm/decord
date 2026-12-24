@@ -1,25 +1,25 @@
-// Module ID: 18806
-// Function ID: 18807
+// Module ID: 19213
+// Function ID: 19214
 // Name: useVoicePanelVideoToggle
-// Dependencies: [19, 9945, 5093, 5115, 2137, 5176, 5451, 21, 504, 5847, 14739, 5684, 14742, 1113, 18807, 9305, 9968, 2]
+// Dependencies: [19, 10136, 5248, 5260, 2140, 5328, 5600, 21, 504, 6009, 15128, 5845, 15131, 1114, 19214, 9496, 10159, 2]
 // Exports: default
 
-// Module 18806 (useVoicePanelVideoToggle)
+// Module 19213 (useVoicePanelVideoToggle)
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1113 */;
-import Constants from "Constants" /* 5451 */;
-import useAlertStore from "useAlertStore" /* 5684 */;
-import StreamPermissionUtils from "StreamPermissionUtils" /* 5847 */;
-import CallsUtils from "CallsUtils" /* 9305 */;
-import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 9968 */;
-import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 14742 */;
-import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 18807 */;
+import intl2 from "intl" /* 1114 */;
+import Constants from "Constants" /* 5600 */;
+import useAlertStore from "useAlertStore" /* 5845 */;
+import StreamPermissionUtils from "StreamPermissionUtils" /* 6009 */;
+import CallsUtils from "CallsUtils" /* 9496 */;
+import openIgnoreThermalStateAlert from "openIgnoreThermalStateAlert" /* 10159 */;
+import VoicePanelVideoGuardErrorAlert from "VoicePanelVideoGuardErrorAlert" /* 15131 */;
+import VoicePanelNoVideoPermissionsAlert from "VoicePanelNoVideoPermissionsAlert" /* 19214 */;
 import react from "react" /* 19 */;
-import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 9945 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+import ChannelCallLifecycleStore from "ChannelCallLifecycleStore" /* 10136 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

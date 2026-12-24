@@ -1,54 +1,54 @@
-// Module ID: 18447
-// Function ID: 18448
+// Module ID: 18875
+// Function ID: 18876
 // Name: GuildSettingsModalChannels
-// Dependencies: [19, 17, 5093, 5115, 5176, 5186, 1389, 18445, 1071, 21, 5244, 5846, 575, 5118, 5304, 18448, 1113, 5251, 1089, 8253, 1188, 18450, 504, 6755, 5858, 6866, 1634, 5776, 7706, 9208, 9571, 5755, 5253, 5745, 13900, 4991, 7919, 5181, 18451, 7410, 8277, 18452, 18446, 12343, 17487, 13899, 10802, 12203, 6635, 5953, 1381, 5669, 1506, 38, 5783, 2]
+// Dependencies: [19, 17, 5248, 5260, 5328, 5338, 1392, 18873, 1071, 21, 5396, 6008, 575, 5599, 5429, 18876, 1114, 5403, 1089, 8418, 1189, 18878, 504, 6918, 6020, 7029, 1637, 5937, 7871, 9399, 9762, 5916, 5405, 5906, 14301, 5107, 8091, 5333, 18879, 7573, 8442, 18880, 18874, 12759, 17913, 14300, 10996, 12660, 6798, 6114, 1383, 5830, 1509, 38, 5944, 2]
 // Exports: default
 
-// Module 18447 (GuildSettingsModalChannels)
+// Module 18875 (GuildSettingsModalChannels)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import intl5 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import useNavigation from "useNavigation" /* 1506 */;
-import _modDef4991 from "module_4991" /* 4991 */;
-import FavoritesUtils from "FavoritesUtils" /* 5118 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
-import shared from "shared" /* 5251 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
-import native2 from "native" /* 5304 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5745 */;
-import react_native from "react-native" /* 5755 */;
-import useFontScale from "useFontScale" /* 5783 */;
-import useChannelName from "useChannelName" /* 5858 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import GuildActionCreatorsDefault from "GuildActionCreators" /* 6635 */;
-import Pressables from "Pressables" /* 6866 */;
-import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7706 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 7919 */;
-import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8277 */;
-import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12203 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12343 */;
-import canManageChannelListDefault from "canManageChannelList" /* 13899 */;
-import ChannelSortingUtils from "ChannelSortingUtils" /* 13900 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 17487 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18446 */;
-import ChannelReorderActions from "ChannelReorderActions" /* 18448 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 18452 */;
+import intl5 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import useNavigation from "useNavigation" /* 1509 */;
+import _modDef5107 from "module_5107" /* 5107 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5333 */;
+import shared from "shared" /* 5403 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5405 */;
+import native2 from "native" /* 5429 */;
+import FavoritesUtils from "FavoritesUtils" /* 5599 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5906 */;
+import react_native from "react-native" /* 5916 */;
+import useFontScale from "useFontScale" /* 5944 */;
+import useChannelName from "useChannelName" /* 6020 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import GuildActionCreatorsDefault from "GuildActionCreators" /* 6798 */;
+import Pressables from "Pressables" /* 7029 */;
+import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7871 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 8091 */;
+import ChannelSettingsActionCreators from "ChannelSettingsActionCreators" /* 8442 */;
+import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12660 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12759 */;
+import canManageChannelListDefault from "canManageChannelList" /* 14300 */;
+import ChannelSortingUtils from "ChannelSortingUtils" /* 14301 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 17913 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18874 */;
+import ChannelReorderActions from "ChannelReorderActions" /* 18876 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 18880 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import UserStore from "UserStore" /* 1389 */;
-import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18445 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
+import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18873 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
-import TextStyles_mod from "TextStyles" /* 5846 */;
+import createStyles from "createStyles" /* 5396 */;
+import TextStyles_mod from "TextStyles" /* 6008 */;
 import size from "module_2" /* 2 */;
 
 let _require, currentUser, dependencyMap, navigation;
@@ -212,9 +212,9 @@ function CreateButton(guild) {
   guild = guild.guild;
   let bottom;
   const tmp = guild;
-  let obj = guild(5244);
+  let obj = guild(5396);
   const legacyClassComponentStyles = obj.useLegacyClassComponentStyles(closure_18);
-  bottom = bottom(1634)().bottom;
+  bottom = bottom(1637)().bottom;
   let items = [bottom];
   const memo = react.useMemo(() => ({ bottom: 16 + bottom }), items);
   let tmp5 = null;
@@ -222,7 +222,7 @@ function CreateButton(guild) {
     let obj2 = { style: items1, children: closure_16(Button, obj3) };
     items1 = [legacyClassComponentStyles.floatingActionButtonContainer, memo];
     obj3 = {
-      text: intl.string(tmp(1113).t.CumH4u),
+      text: intl.string(tmp(1114).t.CumH4u),
       onPress: function handlePressButton() {
           let intl;
           let intl2;
@@ -255,10 +255,10 @@ function CreateButton(guild) {
           items[1] = obj4;
           const result = showSimpleActionSheet(obj);
         },
-      icon: closure_16(tmp(9571).PlusSmallIcon, { color: "white" })
+      icon: closure_16(tmp(9762).PlusSmallIcon, { color: "white" })
     };
-    Button = tmp(5776).Button;
-    intl = tmp(1113).intl;
+    Button = tmp(5937).Button;
+    intl = tmp(1114).intl;
     tmp5 = closure_16(closure_5, obj2);
   }
   return tmp5;
@@ -383,7 +383,7 @@ class Category extends PureComponent {
     obj5 = { title: category.name, numberOfLines: 1, textStyle: tmp.categoryText, viewStyle: items1, icon: tmp3Result };
     items1 = [tmp.categoryView, ];
     let sortingCategoryView = null;
-    FormTitle = tmp6(8253).FormTitle;
+    FormTitle = tmp6(8418).FormTitle;
     if (sortingEnabled) {
       sortingCategoryView = tmp.sortingCategoryView;
     }
@@ -399,8 +399,8 @@ class Category extends PureComponent {
     } else {
       tmp3Result = null;
       if (null != sortHandlers) {
-        const obj7 = { source: tmp12(18450), style: actionIconStyle };
-        const Icon = tmp6(1188).Icon;
+        const obj7 = { source: tmp12(18878), style: actionIconStyle };
+        const Icon = tmp6(1189).Icon;
         tmp3Result = tmp3(Icon, obj7);
       }
     }
@@ -555,13 +555,13 @@ class GuildSettingsModalChannels extends PureComponent3 {
         let _setTimeout = setTimeout;
         tmp.focusTimer = setTimeout(() => {
           let retry;
-          const f146502 = () => {
+          const f148753 = () => {
             if (typeof retry === "function") {
               const diff = tmp - 1;
               if (retry.pendingFocusId === retry) {
                 if (0 < diff) {
                   const _setTimeout = setTimeout;
-                  retry.focusTimer = setTimeout(f146502, 100);
+                  retry.focusTimer = setTimeout(f148753, 100);
                 }
                 retry.revealPendingRow();
               }
@@ -579,7 +579,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
             let c0 = 10;
             if (pendingFocusId.pendingFocusId === retry) {
               let _setTimeout = setTimeout;
-              pendingFocusId.focusTimer = setTimeout(f146502, 100);
+              pendingFocusId.focusTimer = setTimeout(f148753, 100);
               obj2.revealPendingRow();
             }
           }
@@ -613,10 +613,10 @@ class GuildSettingsModalChannels extends PureComponent3 {
             channel = found.channel;
           }
           const scheduleFeedback = require.scheduleFeedback;
-          const intl = tmp11(1113).intl;
+          const intl = tmp11(1114).intl;
           const formatToPlainString = intl.formatToPlainString;
           const isCategoryResult = localChannel.isCategory();
-          const tmp5 = _modDef4991;
+          const tmp5 = _modDef5107;
           const obj = { name: tmp11Result.computeChannelName(localChannel, UserStore, RelationshipStore), category: channelName, position, count };
           const tmp6 = isCategoryResult ? tmp5.pFQlDd : tmp5["4nn94X"];
           tmp11Result = useChannelName;
@@ -626,8 +626,8 @@ class GuildSettingsModalChannels extends PureComponent3 {
             const tmp11Result2 = useChannelName;
             channelName = tmp11Result2.computeChannelName(channel, tmp7, tmp8);
           } else {
-            const intl2 = tmp11(1113).intl;
-            channelName = intl2.string(tmp11(1113).t.GSfOoo);
+            const intl2 = tmp11(1114).intl;
+            channelName = intl2.string(tmp11(1114).t.GSfOoo);
           }
           scheduleFeedback(order, formatToPlainString(tmp6, obj));
         }
@@ -658,7 +658,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
             let tmp12 = null != dropData;
             const tmp4 = require;
             if (tmp12) {
-              const tmp4Result = tmp4(5118);
+              const tmp4Result = tmp4(5599);
               let isFavoritesGuildIdResult = tmp4Result.isFavoritesGuildId(guild.id);
               if (!isFavoritesGuildIdResult) {
                 let canResult;
@@ -948,7 +948,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
           }
           let tmp5 = null == parent_id || null != tmp2;
           if (tmp5) {
-            const tmp8Result = tmp8(13899);
+            const tmp8Result = tmp8(14300);
             tmp5 = tmp8Result.canViewChannelList(tmp2) && canManageChannelListDefault(tmp2, guild);
             const canViewChannelListResult = tmp8Result.canViewChannelList(tmp2) && canManageChannelListDefault(tmp2, guild);
           }
@@ -1040,7 +1040,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
         let obj = {
           key: "ChannelReorderCategory-" + id,
           name: obj2.computeChannelName(localChannel, UserStore, RelationshipStore),
-          title: intl.string(_modDef4991.FINzph),
+          title: intl.string(_modDef5107.FINzph),
           returnRef: require.getReorderRef(id),
           onClose() {
               return require.scheduleReorderFocus(id);
@@ -1214,7 +1214,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
                     let intl = tmp2(tmp3[16]).intl;
                     formatToPlainString = intl.formatToPlainString;
                     obj3 = { name: tmp2Result2.computeChannelName(closure_1_0, UserStore, RelationshipStore) };
-                    prop = require("module_4991")["bH+Fhl"];
+                    prop = require("module_5107")["bH+Fhl"];
                     tmp2Result2 = useChannelName;
                     open("CHANNEL_REORDER_FAILED", obj2);
                   }
@@ -1272,7 +1272,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
                         let intl = tmp2(tmp3[16]).intl;
                         formatToPlainString = intl.formatToPlainString;
                         obj3 = { name: tmp2Result2.computeChannelName(closure_1_0, UserStore, RelationshipStore) };
-                        prop = require("module_4991")["bH+Fhl"];
+                        prop = require("module_5107")["bH+Fhl"];
                         tmp2Result2 = useChannelName;
                         open("CHANNEL_REORDER_FAILED", obj2);
                       }
@@ -1339,7 +1339,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
                                       let intl = tmp2(tmp3[16]).intl;
                                       formatToPlainString = intl.formatToPlainString;
                                       obj3 = { name: tmp2Result2.computeChannelName(closure_1_0, UserStore, RelationshipStore) };
-                                      prop = require("module_4991")["bH+Fhl"];
+                                      prop = require("module_5107")["bH+Fhl"];
                                       tmp2Result2 = useChannelName;
                                       open("CHANNEL_REORDER_FAILED", obj2);
                                     }
@@ -1551,7 +1551,7 @@ export default function GuildSettingsModalChannelsConnected(onDone) {
   const items5 = [GuildSettingsModalChannelsStore];
   const obj7 = get_initialized;
   const stateFromStores5 = obj7.useStateFromStores(items5, () => GuildSettingsModalChannelsStore.sortingType);
-  const tmp8 = contentContainerStyle(1634)();
+  const tmp8 = contentContainerStyle(1637)();
   dependencyMap = tmp8;
   const items6 = [contentContainerStyle, tmp8.bottom, stateFromStores5];
   const memo = react.useMemo(() => {

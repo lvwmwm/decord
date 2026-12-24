@@ -1,9 +1,9 @@
-// Module ID: 1230
-// Function ID: 1231
+// Module ID: 1231
+// Function ID: 1232
 // Name: expression_picker_refresh/ExpressionPickerConstants
 // Dependencies: [2]
 
-// Module 1230 (expression_picker_refresh/ExpressionPickerConstants)
+// Module 1231 (expression_picker_refresh/ExpressionPickerConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/expression_picker_refresh/ExpressionPickerConstants.tsx");
@@ -20,4 +20,4 @@ export const EMOJI_LIST_PADDING_LEFT = 12;
 export const EMOJI_LIST_PADDING_BOTTOM = 72;
 export const EMOJI_LIST_SCROLLBAR_WIDTH = 8;
 export const EMOJI_ROW_END_INSET = 4;
-export const ExpressionSortOrder = { DEFAULT: "default", NEWEST: "newest", FREQUENT: "frequent", RECENT: "recent", ALPHABETICAL: "alphabetical" };
+export const ExpressionSortOrder = { DEFAULT: "default", NEWEST: "newest", POPULAR: "popular", RECENT: "recent", ALPHABETICAL: "alphabetical" };

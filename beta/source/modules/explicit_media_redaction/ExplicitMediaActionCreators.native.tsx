@@ -1,18 +1,19 @@
-// Module ID: 12604
-// Function ID: 12605
+// Module ID: 13065
+// Function ID: 13066
 // Name: ExplicitMediaActionCreators
-// Dependencies: [8668, 6563, 8673, 5670, 1113, 12605, 5671, 12606, 2125, 2]
+// Dependencies: [8844, 6726, 8849, 5831, 1114, 13066, 13067, 5832, 13068, 2128, 2]
 // Exports: handleSenderFalsePositiveFlow
 
-// Module 12604 (ExplicitMediaActionCreators)
-import intl4 from "intl" /* 1113 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5670 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 6563 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8673 */;
-import ExplicitMediaFalsePositiveActionCreatorsDefault from "ExplicitMediaFalsePositiveActionCreators" /* 12605 */;
-import ExplicitMediaStore from "ExplicitMediaStore" /* 8668 */;
+// Module 13065 (ExplicitMediaActionCreators)
+import intl4 from "intl" /* 1114 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5831 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 6726 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8849 */;
+import ExplicitMediaFalsePositiveActionCreatorsDefault from "ExplicitMediaFalsePositiveActionCreators" /* 13066 */;
+import PerUploadSensitiveMediaFeedbackExperiment from "PerUploadSensitiveMediaFeedbackExperiment" /* 13067 */;
+import ExplicitMediaStore from "ExplicitMediaStore" /* 8844 */;
 import size from "module_2" /* 2 */;
 
 let closure_4 = ExplicitMediaRedactionConstants.EXPLICIT_MEDIA_SENDER_FALSE_POSITIVE_ACTION_SHEET_KEY;
@@ -25,20 +26,23 @@ export function handleSenderFalsePositiveFlow(channelId, messageId) {
   const obj = ExplicitMediaRedactionUtils;
   const obj2 = { action: ExplicitMediaRedactionUtils.TrackMediaRedactionActionType.EXPLICIT_MEDIA_SENDER_FALSE_POSITIVE_BUTTON_CLICKED, messageId, channelId };
   const result = obj.trackMediaRedactionAction(obj2);
+  const obj3 = ExplicitMediaStore;
   const tmp2 = dependencyMap;
   if (ExplicitMediaStore.canSubmitFpReport(messageId)) {
-    const obj3 = { channelId, messageId };
-    const tmp4Result = ActionSheetActionCreatorsDefault;
-    tmp4Result.openLazy(asyncRequire(12606, tmp2.paths), closure_4, obj3);
+    const tmpResult = PerUploadSensitiveMediaFeedbackExperiment;
+    const result1 = tmpResult.shouldRequirePerUploadSelection(obj3.getFpMessageInfo(messageId).attachments.length);
+    const obj4 = { channelId, messageId, requiresSelection: result1 };
+    const obj7 = ActionSheetActionCreatorsDefault;
+    obj7.openLazy(asyncRequire(13068, tmp2.paths), closure_4, obj4);
   } else {
-    const obj4 = { title: intl.string(intl4.t["iS/eFN"]), body: intl2.string(intl4.t.YrjcgR), confirmText: intl3.string(intl4.t.BddRzS) };
+    const obj6 = { title: intl.string(intl4.t["iS/eFN"]), body: intl2.string(intl4.t.YrjcgR), confirmText: intl3.string(intl4.t.BddRzS) };
     const show = actions_AlertActionCreatorsDefault.show;
     actions_AlertActionCreatorsDefault;
-    intl = tmp(1113).intl;
-    intl2 = tmp(1113).intl;
-    intl3 = tmp(1113).intl;
-    show(obj4);
-    const tmp4Result4 = ExplicitMediaFalsePositiveActionCreatorsDefault;
-    const result1 = tmp4Result4.disableFalsePositiveButton(channelId, messageId);
+    intl = tmp(1114).intl;
+    intl2 = tmp(1114).intl;
+    intl3 = tmp(1114).intl;
+    show(obj6);
+    const obj5 = ExplicitMediaFalsePositiveActionCreatorsDefault;
+    const result2 = obj5.disableFalsePositiveButton(channelId, messageId);
   }
 }

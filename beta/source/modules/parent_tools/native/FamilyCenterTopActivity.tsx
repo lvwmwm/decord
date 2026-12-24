@@ -1,20 +1,20 @@
-// Module ID: 16976
-// Function ID: 16977
+// Module ID: 17403
+// Function ID: 17404
 // Name: FamilyCenterTopActivity
-// Dependencies: [19, 17, 1389, 8347, 21, 5244, 575, 563, 5671, 16977, 2125, 16978, 12576, 1113, 2881, 5762, 1188, 6708, 2]
+// Dependencies: [19, 17, 1392, 8514, 21, 5396, 575, 563, 5832, 17404, 2128, 17405, 13037, 1114, 2933, 5923, 1189, 6871, 2]
 // Exports: default
 
-// Module 16976 (FamilyCenterTopActivity)
+// Module 17403 (FamilyCenterTopActivity)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import GuildIcon from "GuildIcon" /* 6708 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import GuildIcon from "GuildIcon" /* 6871 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
+import UserStore from "UserStore" /* 1392 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8514 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -66,7 +66,7 @@ export default function FamilyCenterTopActivity() {
   const callback = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { topUserActivities: stateFromStores };
-    obj.openLazy(asyncRequire(16977, dependencyMap.paths), "FamilyCenterTopUsers", obj2);
+    obj.openLazy(asyncRequire(17404, dependencyMap.paths), "FamilyCenterTopUsers", obj2);
   }, items2);
   if (0 !== stateFromStores.length) {
     let tmp9 = stateFromStores.length > 0;

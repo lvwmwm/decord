@@ -1,21 +1,21 @@
-// Module ID: 14565
-// Function ID: 14566
+// Module ID: 14950
+// Function ID: 14951
 // Name: SpeakerTileStatuses
-// Dependencies: [19, 17, 2137, 5445, 6082, 21, 5244, 575, 504, 9318, 14509, 14333, 14334, 1188, 14566, 14567, 6985, 2]
+// Dependencies: [19, 17, 2140, 5588, 6245, 21, 5396, 575, 504, 9509, 14894, 14716, 14717, 1189, 14951, 14952, 7148, 2]
 // Exports: BlockedStatus, IgnoredStatus
 
-// Module 14565 (SpeakerTileStatuses)
+// Module 14950 (SpeakerTileStatuses)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import AssetRegistryDefault from "AssetRegistry" /* 6985 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14567 */;
+import native from "native" /* 1189 */;
+import AssetRegistryDefault from "AssetRegistry" /* 7148 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14952 */;
 import react from "react" /* 19 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
-import StageChannelRoleStore from "StageChannelRoleStore" /* 6082 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
+import StageChannelRoleStore from "StageChannelRoleStore" /* 6245 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj2;
@@ -41,13 +41,13 @@ const memoResult = react.memo(function VoiceStatus(userId) {
   const tmp = closure_8();
   const obj = userId(504);
   const stateFromStores = obj.useStateFromStores(items, () => MediaEngineStore.isLocalMute(userId), items1);
-  const withLocalSelfMuteDeaf = userId(9318).withLocalSelfMuteDeaf;
-  userId(9318);
+  const withLocalSelfMuteDeaf = userId(9509).withLocalSelfMuteDeaf;
+  userId(9509);
   const items2 = [VoiceStateStore];
   const items3 = [channelId, userId];
   const obj2 = userId(504);
   const stateFromStores1 = obj2.useStateFromStores(items2, () => VoiceStateStore.getVoiceStateForChannel(channelId, userId), items3);
-  const obj3 = userId(9318);
+  const obj3 = userId(9509);
   const result = withLocalSelfMuteDeaf(stateFromStores1, obj3.useLocalSelfMuteDeaf());
   let flag;
   if (result != null) {
@@ -64,23 +64,23 @@ const memoResult = react.memo(function VoiceStatus(userId) {
     flag2 = false;
   }
   if (stateFromStores) {
-    tmp7 = channelId(14509);
+    tmp7 = channelId(14894);
     flag3 = true;
   } else if (flag2) {
-    tmp7 = channelId(14333);
+    tmp7 = channelId(14716);
     flag3 = false;
   } else {
     flag3 = false;
     if (flag) {
-      tmp7 = channelId(14334);
+      tmp7 = channelId(14717);
       flag3 = false;
     }
   }
   let tmp11 = null;
   if (null != tmp7) {
     const items4 = [tmp.voiceStatusWrapper, style];
-    ({ source: tmp7, size: userId(1188).Icon.Sizes.SMALL, color: channelId(575).unsafe_rawColors.BLACK, disableColor: flag3 });
-    const Icon = tmp2(1188).Icon;
+    ({ source: tmp7, size: userId(1189).Icon.Sizes.SMALL, color: channelId(575).unsafe_rawColors.BLACK, disableColor: flag3 });
+    const Icon = tmp2(1189).Icon;
     tmp11 = <View style={items4}>{null}</View>;
   }
   return tmp11;
@@ -95,13 +95,13 @@ const memoResult1 = react.memo(function ModeratorStatus(userId) {
   const tmp = closure_8();
   const obj = userId(504);
   if (obj.useStateFromStores(items, () => StageChannelRoleStore.isModerator(userId, channelId), items1)) {
-    tmp4 = channelId(14566);
+    tmp4 = channelId(14951);
   }
   let tmp6 = null;
   if (null != tmp4) {
     const items2 = [tmp.moderatorStatusWrapper, style];
-    ({ source: tmp4, size: userId(1188).Icon.Sizes.SMALL, color: channelId(575).unsafe_rawColors.BLACK });
-    const Icon = tmp2(1188).Icon;
+    ({ source: tmp4, size: userId(1189).Icon.Sizes.SMALL, color: channelId(575).unsafe_rawColors.BLACK });
+    const Icon = tmp2(1189).Icon;
     tmp6 = <View style={items2}>{null}</View>;
   }
   return tmp6;

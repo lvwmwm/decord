@@ -1,24 +1,24 @@
-// Module ID: 1389
-// Function ID: 1390
+// Module ID: 1392
+// Function ID: 1393
 // Name: UserStore
-// Dependencies: [1390, 1408, 502, 1070, 1071, 1391, 1410, 1405, 2110, 2111, 1397, 1411, 1413, 1414, 1407, 12, 2122, 2123, 1257, 2]
+// Dependencies: [1393, 1411, 502, 1070, 1071, 1394, 1413, 1408, 2113, 2114, 1400, 1414, 1416, 1417, 1410, 12, 2125, 2126, 1258, 2]
 
-// Module 1389 (UserStore)
+// Module 1392 (UserStore)
 import _mod12 from "module_12" /* 12 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1397 */;
-import UserStoreUtils from "UserStoreUtils" /* 1405 */;
-import FlagUtilsAll from "FlagUtils" /* 1407 */;
-import PrimaryGuildUtils from "PrimaryGuildUtils" /* 1410 */;
-import CustomTypingIndicatorTypes from "CustomTypingIndicatorTypes" /* 1411 */;
-import PremiumStateUtils from "PremiumStateUtils" /* 1413 */;
-import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2110 */;
-import mappers from "mappers" /* 2111 */;
-import isActivityParticipantValidGuildMemberDefault from "isActivityParticipantValidGuildMember" /* 2122 */;
-import Server from "Server" /* 2123 */;
-import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1390 */;
-import UserRecord from "UserRecord" /* 1408 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import DisplayNameStylesUtils from "DisplayNameStylesUtils" /* 1400 */;
+import UserStoreUtils from "UserStoreUtils" /* 1408 */;
+import FlagUtilsAll from "FlagUtils" /* 1410 */;
+import PrimaryGuildUtils from "PrimaryGuildUtils" /* 1413 */;
+import CustomTypingIndicatorTypes from "CustomTypingIndicatorTypes" /* 1414 */;
+import PremiumStateUtils from "PremiumStateUtils" /* 1416 */;
+import AvatarDecorationUtils from "AvatarDecorationUtils" /* 2113 */;
+import mappers from "mappers" /* 2114 */;
+import isActivityParticipantValidGuildMemberDefault from "isActivityParticipantValidGuildMember" /* 2125 */;
+import Server from "Server" /* 2126 */;
+import OverridePremiumTypeStore from "OverridePremiumTypeStore" /* 1393 */;
+import UserRecord from "UserRecord" /* 1411 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
 import Constants from "Constants" /* 1071 */;
@@ -56,7 +56,7 @@ function mergeUserPrimaryGuild(id, primary_guild) {
     if (tmp8) {
       let flag = null == tmp2.primaryGuild || null != primary_guild.primary_guild;
       if (flag) {
-        const tmp5Result = tmp5(1410);
+        const tmp5Result = tmp5(1413);
         obj[id].primaryGuild = tmp5Result.ensureUserPrimaryGuild(primary_guild.primary_guild);
         tmp[obj[id].id] = obj[id];
         closure_12 = closure_12 + 1;
@@ -150,7 +150,7 @@ function transformUser(mfa_enabled) {
   }
   const restricted_schedule = mfa_enabled.restricted_schedule;
   if (undefined !== restricted_schedule) {
-    const RestrictedScheduleRecord = tmp2(1414).RestrictedScheduleRecord;
+    const RestrictedScheduleRecord = tmp2(1417).RestrictedScheduleRecord;
     let fromServerResult = RestrictedScheduleRecord.fromServer(restricted_schedule);
     if (fromServerResult == null) {
       fromServerResult = null;
@@ -260,7 +260,7 @@ function mergeUser(user, arg1) {
           const obj5 = PrimaryGuildUtils;
           const tmp18 = require;
           if (obj5.isUserPrimaryGuildEqual(obj[user.id].primaryGuild, user.primary_guild) !== true) {
-            const tmp18Result = tmp18(1410);
+            const tmp18Result = tmp18(1413);
             user.primary_guild = tmp18Result.ensureUserPrimaryGuild(user.primary_guild);
           }
         }
@@ -761,7 +761,7 @@ function handleIncomingMessage(message) {
       if (flag) {
         id = obj2.getId();
         set = tmp6.set;
-        const tmp2Result = tmp2(1407);
+        const tmp2Result = tmp2(1410);
         tmp5[id] = set("flags", tmp2Result.setFlag(tmp6.flags, metroImportDefault.HAS_UNREAD_URGENT_MESSAGES, true));
         flag = true;
       }

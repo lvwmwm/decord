@@ -1,15 +1,15 @@
-// Module ID: 2147
-// Function ID: 2148
+// Module ID: 2150
+// Function ID: 2151
 // Name: GameRecord
-// Dependencies: [1409, 2148, 2123, 2158, 1416, 1257, 2]
+// Dependencies: [1412, 2151, 2126, 2161, 1419, 1258, 2]
 
-// Module 2147 (GameRecord)
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import AvatarUtils from "AvatarUtils" /* 1416 */;
-import Server from "Server" /* 2123 */;
-import ApplicationRecord2 from "ApplicationRecord" /* 2148 */;
-import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2158 */;
-import Record from "Record" /* 1409 */;
+// Module 2150 (GameRecord)
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import AvatarUtils from "AvatarUtils" /* 1419 */;
+import Server from "Server" /* 2126 */;
+import ApplicationRecord2 from "ApplicationRecord" /* 2151 */;
+import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2161 */;
+import Record from "Record" /* 1412 */;
 import size_mod from "module_2" /* 2 */;
 
 const ApplicationRecord = ApplicationRecord2;

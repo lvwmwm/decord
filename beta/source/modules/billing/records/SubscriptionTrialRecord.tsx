@@ -1,10 +1,10 @@
-// Module ID: 6062
-// Function ID: 6063
+// Module ID: 6224
+// Function ID: 6225
 // Name: SubscriptionTrialRecord
-// Dependencies: [1409, 2]
+// Dependencies: [1412, 2]
 
-// Module 6062 (SubscriptionTrialRecord)
-import Record from "Record" /* 1409 */;
+// Module 6224 (SubscriptionTrialRecord)
+import Record from "Record" /* 1412 */;
 import size from "module_2" /* 2 */;
 
 class SubscriptionTrialRecord extends Record {

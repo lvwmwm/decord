@@ -1,27 +1,27 @@
-// Module ID: 14375
-// Function ID: 14376
+// Module ID: 14758
+// Function ID: 14759
 // Name: useStableSafeAreaInsets
-// Dependencies: [32, 19, 1503, 1381, 1646, 1634, 11723, 2]
+// Dependencies: [32, 19, 1506, 1383, 1649, 1637, 12143, 2]
 // Exports: default, getStableSafeAreaInsets
 
-// Module 14375 (useStableSafeAreaInsets)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import AppEntryKeyContext from "AppEntryKeyContext" /* 1503 */;
-import react_nativeDefault from "react-native" /* 1646 */;
-import subscribeToSafeAreaInsetsDefault from "subscribeToSafeAreaInsets" /* 11723 */;
+// Module 14758 (useStableSafeAreaInsets)
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import AppEntryKeyContext from "AppEntryKeyContext" /* 1506 */;
+import react_nativeDefault from "react-native" /* 1649 */;
+import subscribeToSafeAreaInsetsDefault from "subscribeToSafeAreaInsets" /* 12143 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp3;
-const useSafeAreaInsets = tmp3(1634);
+const useSafeAreaInsets = tmp3(1637);
 const result = size.fileFinishedImporting("modules/safe_area/useStableSafeAreaInsets.native.tsx");
 
 export default function useStableSafeAreaInsets() {
   let appEntryKey;
   let closure_1;
   let first;
-  let obj = appEntryKey(1503);
+  let obj = appEntryKey(1506);
   appEntryKey = obj.useAppEntryKey();
   [first, closure_1] = react.useState(() => {
     let stableSafeAreaInsets;

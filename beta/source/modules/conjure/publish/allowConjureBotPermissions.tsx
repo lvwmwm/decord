@@ -1,13 +1,13 @@
-// Module ID: 19321
-// Function ID: 19322
+// Module ID: 19645
+// Function ID: 19646
 // Name: allowConjureBotPermissions
-// Dependencies: [5, 7863, 7817, 7814, 1113, 4381, 2]
+// Dependencies: [5, 8034, 7985, 7982, 1114, 4497, 2]
 // Exports: default
 
-// Module 19321 (allowConjureBotPermissions)
-import ConjureActionCreators from "ConjureActionCreators" /* 7814 */;
-import conjureBotPermissions from "conjureBotPermissions" /* 7817 */;
-import ConjureConnectionStore from "ConjureConnectionStore" /* 7863 */;
+// Module 19645 (allowConjureBotPermissions)
+import ConjureActionCreators from "ConjureActionCreators" /* 7982 */;
+import conjureBotPermissions from "conjureBotPermissions" /* 7985 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8034 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -29,7 +29,7 @@ let obj = function _allowConjureBotPermissions() {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -89,7 +89,7 @@ let obj = function _allowConjureBotPermissions() {
             closure_132_4(closure_0, formatToPlainString(vdTDw0, obj7));
           }
           c7 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp29) {
         c7 = 3;

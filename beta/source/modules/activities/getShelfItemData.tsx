@@ -1,11 +1,11 @@
-// Module ID: 12290
-// Function ID: 12291
+// Module ID: 11220
+// Function ID: 11221
 // Name: getShelfItemData
-// Dependencies: [2171, 2]
+// Dependencies: [2174, 2]
 // Exports: default
 
-// Module 12290 (getShelfItemData)
-import ApplicationStore from "ApplicationStore" /* 2171 */;
+// Module 11220 (getShelfItemData)
+import ApplicationStore from "ApplicationStore" /* 2174 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/activities/getShelfItemData.tsx");

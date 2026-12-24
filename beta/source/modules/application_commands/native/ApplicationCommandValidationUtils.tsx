@@ -1,14 +1,34 @@
-// Module ID: 13168
-// Function ID: 13169
-// Name: application_commands/ApplicationCommandValidationUtils
-// Dependencies: [2]
-// Exports: getFirstInvalidOption
+// Module ID: 13619
+// Function ID: 13620
+// Name: ApplicationCommandValidationUtils
+// Dependencies: [12923, 13620, 2]
+// Exports: getFirstInvalidOption, validateOptionContentForSend
 
-// Module 13168 (application_commands/ApplicationCommandValidationUtils)
+// Module 13619 (ApplicationCommandValidationUtils)
+import ApplicationCommandOptionValueParser from "ApplicationCommandOptionValueParser" /* 12923 */;
+import application_commands_ApplicationCommandValidationUtils from "application_commands/ApplicationCommandValidationUtils" /* 13620 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/application_commands/native/ApplicationCommandValidationUtils.tsx");
 
+export function validateOptionContentForSend(activeCommand, channel, content) {
+  content = content.content;
+  let tmp = content;
+  if (null != content) {
+    tmp = content;
+    if (0 !== content.length) {
+      const obj2 = {};
+      obj2[content.option.name] = content;
+      const obj = ApplicationCommandOptionValueParser;
+      tmp = obj.parseOptionValuesForSend(channel, activeCommand, obj2)[content.option.name];
+    }
+  }
+  const obj3 = { content: tmp };
+  const prop = application_commands_ApplicationCommandValidationUtils.validateOptionContent;
+  application_commands_ApplicationCommandValidationUtils;
+  const merged = Object.assign(content);
+  return prop(obj3);
+}
 export function getFirstInvalidOption(activeCommand, first2) {
   const options = activeCommand.options;
   if (null == options) {

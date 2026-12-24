@@ -1,19 +1,19 @@
-// Module ID: 9762
-// Function ID: 9763
+// Module ID: 9953
+// Function ID: 9954
 // Name: SaveableChannelsStore
-// Dependencies: [5093, 5622, 1070, 5147, 9763, 9764, 9765, 9767, 9768, 9769, 9770, 2]
+// Dependencies: [5248, 5764, 1070, 5300, 9954, 9955, 9956, 9958, 9959, 9960, 9961, 2]
 
-// Module 9762 (SaveableChannelsStore)
-import ExtendedMemoryLru from "ExtendedMemoryLru" /* 9764 */;
-import Lru from "Lru" /* 9765 */;
-import isPrivateChannel from "isPrivateChannel" /* 9767 */;
-import isReadableChannel from "isReadableChannel" /* 9768 */;
-import withFallbacks from "withFallbacks" /* 9770 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberCountStore from "GuildMemberCountStore" /* 5622 */;
+// Module 9953 (SaveableChannelsStore)
+import ExtendedMemoryLru from "ExtendedMemoryLru" /* 9955 */;
+import Lru from "Lru" /* 9956 */;
+import isPrivateChannel from "isPrivateChannel" /* 9958 */;
+import isReadableChannel from "isReadableChannel" /* 9959 */;
+import withFallbacks from "withFallbacks" /* 9961 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildMemberCountStore from "GuildMemberCountStore" /* 5764 */;
 import MobileCacheSnapshotStore from "MobileCacheSnapshotStore" /* 1070 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import FileSystemStore from "FileSystemStore" /* 9763 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import FileSystemStore from "FileSystemStore" /* 9954 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -229,7 +229,7 @@ class SaveableChannelsStore extends MobileCacheSnapshotStore {
         const obj = { guildId: guild_id, channelId: id, channelType: basicChannel.type };
         lastChannel = obj;
         extendedMemoryLru.put(id, obj);
-        const tmp9Result = tmp9(9769);
+        const tmp9Result = tmp9(9960);
         if (tmp9Result.isLimitedChannel(basicChannel)) {
           const putResult1 = lru.put(id, null);
           if (null != putResult1) {

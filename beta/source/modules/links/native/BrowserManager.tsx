@@ -1,17 +1,17 @@
-// Module ID: 5982
-// Function ID: 5983
+// Module ID: 6143
+// Function ID: 6144
 // Name: BrowserManager
-// Dependencies: [5, 17, 1381, 5983, 5984, 560, 1091, 5950, 1257, 2]
+// Dependencies: [5, 17, 1383, 6144, 6145, 560, 1091, 6111, 1258, 2]
 // Exports: browserManagerClearWebsiteData, browserManagerCloseBrowser, browserManagerOpenUrl, browserManagerSelectBrowser, getBrowserManagerSelectedBrowser, getIsInAppBrowserOpen, openPlayStoreInlineInstall, subscribeToIsInAppBrowserOpen, useBrowserManagerSelectedBrowser, useBrowserManagerSupportsInAppBrowser, useIsInAppBrowserOpen
 
-// Module 5982 (BrowserManager)
+// Module 6143 (BrowserManager)
 import react_native from "react-native" /* 17 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import LinkingDefault from "Linking" /* 5950 */;
-import react_native2 from "react-native" /* 5983 */;
-import react_nativeDefault2 from "react-native" /* 5984 */;
+import LinkingDefault from "Linking" /* 6111 */;
+import react_native2 from "react-native" /* 6144 */;
+import react_nativeDefault2 from "react-native" /* 6145 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ let c0, c1, closure_7;
 
 let importDefaultResult;
 let tmp2;
-const GlobalUtils = tmp2(1257);
+const GlobalUtils = tmp2(1258);
 let obj = function _browserManagerClearWebsiteData() {
   obj = _asyncToGenerator(async (arg0, value) => {
     let obj3;
@@ -35,7 +35,7 @@ let obj = function _browserManagerClearWebsiteData() {
         const obj4 = { value, done: true };
         return obj4;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -68,7 +68,7 @@ let obj = function _browserManagerClearWebsiteData() {
           return obj;
         }
         c0 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp7) {
         c0 = 3;
         throw tmp7;
@@ -116,10 +116,10 @@ export function subscribeToIsInAppBrowserOpen(arg0) {
     }
   });
 }
-export function browserManagerOpenUrl(tryHandleUniversalLink, EXTERNAL) {
+export function browserManagerOpenUrl(tryHandleUniversalLink, IN_APP) {
   let nextPromise;
-  let selectedBrowser = EXTERNAL;
-  if (EXTERNAL === undefined) {
+  let selectedBrowser = IN_APP;
+  if (IN_APP === undefined) {
     selectedBrowser = state.getState().selectedBrowser;
   }
   let tmp2 = require;

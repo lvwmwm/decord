@@ -1,14 +1,14 @@
-// Module ID: 12548
-// Function ID: 12549
+// Module ID: 13009
+// Function ID: 13010
 // Name: ClockWarningIcon
-// Dependencies: [19, 21, 575, 5957, 12549, 2]
+// Dependencies: [19, 21, 575, 6118, 13010, 2]
 // Exports: ClockWarningIcon
 
-// Module 12548 (ClockWarningIcon)
+// Module 13009 (ClockWarningIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 12549 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 13010 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

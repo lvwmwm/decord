@@ -1,15 +1,15 @@
-// Module ID: 14597
-// Function ID: 14598
+// Module ID: 14986
+// Function ID: 14987
 // Name: RouteManager
-// Dependencies: [5816, 14598, 1071, 1099, 14599, 673, 2]
+// Dependencies: [5978, 14987, 1071, 1100, 14988, 673, 2]
 
-// Module 14597 (RouteManager)
+// Module 14986 (RouteManager)
 import addSentryBreadcrumbDefault from "addSentryBreadcrumb" /* 673 */;
 import Constants from "Constants" /* 1071 */;
-import router_utils from "router_utils" /* 1099 */;
-import convertRouteToNavigation from "convertRouteToNavigation" /* 14599 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
-import KeybindRouterStore from "KeybindRouterStore" /* 14598 */;
+import router_utils from "router_utils" /* 1100 */;
+import convertRouteToNavigation from "convertRouteToNavigation" /* 14988 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5978 */;
+import KeybindRouterStore from "KeybindRouterStore" /* 14987 */;
 import size from "module_2" /* 2 */;
 
 function handleConnectionChange() {
@@ -29,7 +29,7 @@ function handleRouteChange(pathname, REPLACE) {
       obj = convertRouteToNavigation;
       const tmp2 = require;
       if (!obj.convertRouteToNavigation(pathname)) {
-        const tmp2Result = tmp2(1099);
+        const tmp2Result = tmp2(1100);
         tmp2Result.replaceWith(Routes.ME);
       }
     }
@@ -111,7 +111,7 @@ class RouteManager {
           let obj3 = { message: "RouteManager.handleRouteChange: A route rewrite is replacing the current route", data: obj4 };
           obj4 = { replacePath: tmp7Result.path, previousPath: pathname };
           let tmp14 = addSentryBreadcrumbDefault(obj3);
-          let tmp9Result = tmp9(1099);
+          let tmp9Result = tmp9(1100);
           let replaceWithResult = tmp9Result.replaceWith(tmp7Result.path, tmp7Result.state);
           obj.return();
           let flag = true;
@@ -162,7 +162,7 @@ class RouteManager {
       const tmp3 = voiceRouteRewriter(_location, obj2.getHistory().action);
       const tmp = require;
       if (null != tmp3) {
-        const tmpResult = tmp(1099);
+        const tmpResult = tmp(1100);
         tmpResult.replaceWith(tmp3.path, tmp3.state);
       }
     }

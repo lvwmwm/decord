@@ -1,24 +1,24 @@
-// Module ID: 14601
-// Function ID: 14602
+// Module ID: 14990
+// Function ID: 14991
 // Name: useModalPanGesture
-// Dependencies: [1659, 7024, 1712, 5773, 5809, 2]
+// Dependencies: [1662, 5971, 7187, 1715, 5934, 2]
 // Exports: default
 
-// Module 14601 (useModalPanGesture)
-import _mod1659 from "module_1659" /* 1659 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
+// Module 14990 (useModalPanGesture)
+import _mod1662 from "module_1662" /* 1662 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
 import size from "module_2" /* 2 */;
 
 let _undefined;
 
 let tmp;
-const spring_spring = tmp(5773);
+const spring_spring = tmp(5934);
 let closure_3 = { code: "(function useModalPanGestureTsx1(){let[onStart,scheduleOnRN,start,translateY]=this.__closure;if(onStart!=null){scheduleOnRN(onStart);}start.set({y:translateY.get()});})" };
-let closure_4 = { code: "(function useModalPanGestureTsx2({translationY:translationY}){let[translateY,interpolate,start,maxTranslate,Extrapolate]=this.__closure;translateY.set(interpolate(start.get().y+translationY,[0,maxTranslate],[0,maxTranslate],Extrapolate.CLAMP));})" };
-let closure_5 = { code: "(function useModalPanGestureTsx3(){let[scheduleOnRN,ModalActionCreators]=this.__closure;scheduleOnRN(ModalActionCreators.pop);})" };
-let closure_6 = { code: "(function useModalPanGestureTsx4({velocityY:velocityY}){let[translateY,thresholdTranslate,thresholdVelocity,withSpring,height,_worklet_7373190729132_init_data,scheduleOnRN,ModalActionCreators,onClose,onEnd]=this.__closure;const config={damping:15,mass:1,stiffness:250,overshootClamping:true,velocity:velocityY};if(translateY.get()>=thresholdTranslate||velocityY>=thresholdVelocity){translateY.set(withSpring(height,config,'respect-motion-settings',function useModalPanGestureTsx3Factory([_worklet_7373190729132_init_data,scheduleOnRN,ModalActionCreators]){const useModalPanGestureTsx3=function(){scheduleOnRN(ModalActionCreators.pop);};useModalPanGestureTsx3.__closure=[scheduleOnRN,ModalActionCreators];useModalPanGestureTsx3.__workletHash=7373190729132;useModalPanGestureTsx3.__initData=_worklet_7373190729132_init_data;return useModalPanGestureTsx3;}([_worklet_7373190729132_init_data,scheduleOnRN,ModalActionCreators])));if(onClose!=null){scheduleOnRN(onClose);}}else{translateY.set(withSpring(0,config));}if(onEnd!=null){scheduleOnRN(onEnd);}})" };
+let closure_4 = { code: "(function useModalPanGestureTsx2({translationY:translationY}){let[translateY,interpolate,start,maxTranslate,workletExtrapolateClamp]=this.__closure;translateY.set(interpolate(start.get().y+translationY,[0,maxTranslate],[0,maxTranslate],workletExtrapolateClamp));})" };
+let closure_5 = { code: "(function useModalPanGestureTsx3(){let[scheduleOnRN,workletModalActionCreatorsPop]=this.__closure;scheduleOnRN(workletModalActionCreatorsPop);})" };
+let closure_6 = { code: "(function useModalPanGestureTsx4({velocityY:velocityY}){let[translateY,thresholdTranslate,thresholdVelocity,withSpring,height,_worklet_8111535972109_init_data,scheduleOnRN,workletModalActionCreatorsPop,onClose,onEnd]=this.__closure;const config={damping:15,mass:1,stiffness:250,overshootClamping:true,velocity:velocityY};if(translateY.get()>=thresholdTranslate||velocityY>=thresholdVelocity){translateY.set(withSpring(height,config,'respect-motion-settings',function useModalPanGestureTsx3Factory([_worklet_8111535972109_init_data,scheduleOnRN,workletModalActionCreatorsPop]){const useModalPanGestureTsx3=function(){scheduleOnRN(workletModalActionCreatorsPop);};useModalPanGestureTsx3.__closure=[scheduleOnRN,workletModalActionCreatorsPop];useModalPanGestureTsx3.__workletHash=8111535972109;useModalPanGestureTsx3.__initData=_worklet_8111535972109_init_data;return useModalPanGestureTsx3;}([_worklet_8111535972109_init_data,scheduleOnRN,workletModalActionCreatorsPop])));if(onClose!=null){scheduleOnRN(onClose);}}else{translateY.set(withSpring(0,config));}if(onEnd!=null){scheduleOnRN(onEnd);}})" };
 let result = size.fileFinishedImporting("modules/video_calls/native/components/useModalPanGesture.tsx");
 
 export default function useModalPanGesture(thresholdVelocity) {
@@ -58,14 +58,16 @@ export default function useModalPanGesture(thresholdVelocity) {
   const translateY = thresholdVelocity.translateY;
   const tmp = require;
   ({ gestureEnabled, maxTranslate, thresholdTranslate, height, onStart, onEnd, onClose } = thresholdVelocity);
-  let obj = _mod1659;
+  let obj = _mod1662;
   const sharedValue = obj.useSharedValue({ y: 0 });
+  const CLAMP = _mod1662.Extrapolate.CLAMP;
+  const pop = ModalActionCreatorsDefault.pop;
   const Gesture = LegacyBaseButton.Gesture;
   const PanResult = Gesture.Pan();
   let items = [closure_3, onStart, , , ];
   const onStart2 = PanResult.enabled(gestureEnabled).onStart;
   PanResult.enabled(gestureEnabled);
-  items[2] = _mod1712.scheduleOnRN;
+  items[2] = _mod1715.scheduleOnRN;
   items[3] = sharedValue;
   items[4] = translateY;
   [tmp5, tmp6, tmp7, tmp8, tmp9] = items;
@@ -83,19 +85,19 @@ export default function useModalPanGesture(thresholdVelocity) {
   const items2 = [closure_4, translateY, , , , ];
   const onUpdate = onStart2(useModalPanGestureTsx1).onUpdate;
   onStart2(useModalPanGestureTsx1);
-  items2[2] = _mod1659.interpolate;
+  items2[2] = _mod1662.interpolate;
   items2[3] = sharedValue;
   items2[4] = maxTranslate;
-  items2[5] = _mod1659.Extrapolate;
+  items2[5] = CLAMP;
   [tmp11, tmp12, tmp13, tmp14, tmp15, tmp16] = items2;
   function useModalPanGestureTsx2(translationY) {
     const items = [0, c3];
     const items1 = [0, c3];
-    const result = _undefined.set(_undefined2(_undefined3.get().y + translationY.translationY, items, items1, _undefined4.CLAMP));
+    const result = _undefined.set(_undefined2(_undefined3.get().y + translationY.translationY, items, items1, c4));
   }
   const items3 = [tmp12, tmp13, tmp14, tmp15, tmp16];
   useModalPanGestureTsx2.__closure = items3;
-  useModalPanGestureTsx2.__workletHash = 6248783476229;
+  useModalPanGestureTsx2.__workletHash = 14390004431256;
   useModalPanGestureTsx2.__initData = tmp11;
   const items4 = [closure_6, translateY, thresholdTranslate, num, , , , , , , ];
   const onEnd2 = onUpdate(useModalPanGestureTsx2).onEnd;
@@ -103,8 +105,8 @@ export default function useModalPanGesture(thresholdVelocity) {
   items4[4] = spring_spring.withSpring;
   items4[5] = height;
   items4[6] = closure_5;
-  items4[7] = _mod1712.scheduleOnRN;
-  items4[8] = ModalActionCreatorsDefault;
+  items4[7] = _mod1715.scheduleOnRN;
+  items4[8] = pop;
   items4[9] = onClose;
   items4[10] = onEnd;
   let c0;
@@ -137,11 +139,11 @@ export default function useModalPanGesture(thresholdVelocity) {
     c1 = undefined;
     [tmp6, tmp7, tmp8] = items;
     function useModalPanGestureTsx3() {
-      _undefined(_undefined2.pop);
+      _undefined(c1);
     }
     const items1 = [tmp7, tmp8];
     useModalPanGestureTsx3.__closure = items1;
-    useModalPanGestureTsx3.__workletHash = 7373190729132;
+    useModalPanGestureTsx3.__workletHash = 8111535972109;
     useModalPanGestureTsx3.__initData = tmp6;
     const result1 = obj2.set(_undefined2(c4, obj, "respect-motion-settings", useModalPanGestureTsx3));
     const tmp5 = _undefined3;
@@ -151,7 +153,7 @@ export default function useModalPanGesture(thresholdVelocity) {
   }
   const items5 = [tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28];
   useModalPanGestureTsx4.__closure = items5;
-  useModalPanGestureTsx4.__workletHash = 15324722005675;
+  useModalPanGestureTsx4.__workletHash = 14866673148211;
   useModalPanGestureTsx4.__initData = tmp18;
   const onEnd2Result = onEnd2(useModalPanGestureTsx4);
   const failOffsetYResult = onEnd2Result.failOffsetY(-0.01);

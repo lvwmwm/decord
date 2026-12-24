@@ -1,15 +1,15 @@
-// Module ID: 15487
-// Function ID: 15488
+// Module ID: 15920
+// Function ID: 15921
 // Name: MenuGroup
-// Dependencies: [19, 17, 21, 5244, 575, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 2]
 // Exports: MenuGroup
 
-// Module 15487 (MenuGroup)
+// Module 15920 (MenuGroup)
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let StyleSheet;

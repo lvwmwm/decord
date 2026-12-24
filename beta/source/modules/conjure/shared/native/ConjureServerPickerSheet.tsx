@@ -1,23 +1,23 @@
-// Module ID: 10884
-// Function ID: 10885
+// Module ID: 11327
+// Function ID: 11328
 // Name: ConjureServerPickerSheet
-// Dependencies: [32, 19, 17, 21, 5244, 575, 7709, 7652, 7421, 1113, 4381, 6996, 5762, 6946, 5671, 6949, 6708, 2]
+// Dependencies: [32, 19, 17, 21, 5396, 575, 7874, 7815, 7584, 1114, 4497, 7159, 5923, 7109, 5832, 7112, 6871, 2]
 // Exports: default
 
-// Module 10884 (ConjureServerPickerSheet)
+// Module 11327 (ConjureServerPickerSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1113 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import GuildIcon from "GuildIcon" /* 6708 */;
-import TableRadioRow2 from "TableRadioRow" /* 6949 */;
-import SearchBar2 from "SearchBar" /* 7421 */;
-import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7652 */;
-import ActionSheet2 from "ActionSheet" /* 7709 */;
+import intl4 from "intl" /* 1114 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import GuildIcon from "GuildIcon" /* 6871 */;
+import TableRadioRow2 from "TableRadioRow" /* 7112 */;
+import SearchBar2 from "SearchBar" /* 7584 */;
+import BottomSheetTitleHeader from "BottomSheetTitleHeader" /* 7815 */;
+import ActionSheet2 from "ActionSheet" /* 7874 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let name;
@@ -90,7 +90,7 @@ export default function ConjureServerPickerSheet(selectedGuildId) {
   }
   let obj = { scrollable: true, startExpanded: true, keyboardShouldPersistTaps: "handled", header: closure_6(BottomSheetTitleHeader.BottomSheetTitleHeader, { title }), children: null };
   const ActionSheet = ActionSheet2.ActionSheet;
-  let obj2 = { size: "md", round: true, grow: false, accessibilityLabel: intl.string(guilds(4381)["+g5NWE"]), placeholder: intl2.string(guilds(4381)["+g5NWE"]), onChange: tmp4 };
+  let obj2 = { size: "md", round: true, grow: false, accessibilityLabel: intl.string(guilds(4497)["+g5NWE"]), placeholder: intl2.string(guilds(4497)["+g5NWE"]), onChange: tmp4 };
   const SearchBar = SearchBar2.SearchBar;
   intl = intl4.intl;
   intl2 = intl4.intl;
@@ -102,8 +102,8 @@ export default function ConjureServerPickerSheet(selectedGuildId) {
     if (null == tmp6) {
       const obj4 = { style: tmp2.empty, children: closure_6(Text, obj5) };
       obj5 = { variant: "body-md/normal", color: "text-muted", children: intl3.string(intl4.t.V6nAfF) };
-      Text = tmp8(5762).Text;
-      intl3 = tmp8(1113).intl;
+      Text = tmp8(5923).Text;
+      intl3 = tmp8(1114).intl;
       tmp10Result = tmp10(View, obj4);
     }
     obj3.children = tmp10Result;
@@ -112,7 +112,7 @@ export default function ConjureServerPickerSheet(selectedGuildId) {
     return tmp7(ActionSheet, obj);
   }
   let selected;
-  const TableRadioGroup = tmp8(6946).TableRadioGroup;
+  const TableRadioGroup = tmp8(7109).TableRadioGroup;
   if (otherOption != null) {
     selected = otherOption.selected;
   }
@@ -146,7 +146,7 @@ export default function ConjureServerPickerSheet(selectedGuildId) {
   if (null != tmp6) {
     const obj8 = { value: other, label: null, labelLineClamp: 1, icon: null };
     ({ label: obj7.label, icon: obj7.icon } = tmp6);
-    const items2 = [tmp10(tmp8(6949).TableRadioRow, obj8, other)];
+    const items2 = [tmp10(tmp8(7112).TableRadioRow, obj8, other)];
     items3 = items2;
   } else {
     items3 = [];

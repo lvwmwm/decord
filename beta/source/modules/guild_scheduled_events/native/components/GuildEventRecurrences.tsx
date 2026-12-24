@@ -1,18 +1,18 @@
-// Module ID: 9290
-// Function ID: 9291
+// Module ID: 9481
+// Function ID: 9482
 // Name: GuildEventRecurrences
-// Dependencies: [19, 17, 21, 5244, 575, 9291, 5762, 1113, 11, 9293, 5776, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 9482, 5923, 1114, 11, 9484, 5937, 2]
 // Exports: default
 
-// Module 9290 (GuildEventRecurrences)
+// Module 9481 (GuildEventRecurrences)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
-import useGuildEventRecurrencesDefault from "useGuildEventRecurrences" /* 9291 */;
-import GuildEventRecurrenceDefault from "GuildEventRecurrence" /* 9293 */;
+import useGuildEventRecurrencesDefault from "useGuildEventRecurrences" /* 9482 */;
+import GuildEventRecurrenceDefault from "GuildEventRecurrence" /* 9484 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;
@@ -48,10 +48,10 @@ export default function GuildEventRecurrences(guildEventId) {
   const tmp2 = closure_8();
   ({ recurrenceStartTimes, canViewMoreRecurrences, updateRecurrenceStartTimes: c4 } = useGuildEventRecurrencesDefault(guildEventId, guildId, recurrenceRule));
   let obj = { style: tmp2.container, children: items };
-  let obj2 = { variant: "heading-sm/semibold", children: intl.string(guildEventId(1113).t["D/jjoa"]) };
+  let obj2 = { variant: "heading-sm/semibold", children: intl.string(guildEventId(1114).t["D/jjoa"]) };
   useGuildEventRecurrencesDefault(guildEventId, guildId, recurrenceRule);
-  const Text = guildEventId(5762).Text;
-  intl = guildEventId(1113).intl;
+  const Text = guildEventId(5923).Text;
+  intl = guildEventId(1114).intl;
   items = [closure_6(Text, obj2), , ];
   const obj3 = {
     style: tmp2.scrollView,
@@ -72,7 +72,7 @@ export default function GuildEventRecurrences(guildEventId) {
   }
   if (canViewMoreRecurrences) {
     const obj4 = {
-      text: intl2.string(guildEventId(1113).t["8O7Hpy"]),
+      text: intl2.string(guildEventId(1114).t["8O7Hpy"]),
       onPress: function handleViewMore(stopPropagation) {
           stopPropagation.stopPropagation();
           _undefined();
@@ -83,8 +83,8 @@ export default function GuildEventRecurrences(guildEventId) {
         },
       size: "sm"
     };
-    const Button = tmp8(5776).Button;
-    intl2 = tmp8(1113).intl;
+    const Button = tmp8(5937).Button;
+    intl2 = tmp8(1114).intl;
     canViewMoreRecurrences = tmp7(Button, obj4);
   }
   items[2] = canViewMoreRecurrences;

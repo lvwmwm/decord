@@ -1,51 +1,54 @@
-// Module ID: 20503
-// Function ID: 20504
+// Module ID: 15768
+// Function ID: 15769
 // Name: LanternSpotIllustration
-// Dependencies: [19, 21, 20504, 20505, 20506, 6957, 5958, 2]
-// Exports: LanternSpotIllustration
+// Dependencies: [19, 21, 15769, 15770, 15771, 7120, 6119, 2]
 
-// Module 20503 (LanternSpotIllustration)
+// Module 15768 (LanternSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
-import react_native from "react-native" /* 6957 */;
-import _modDef20504 from "module_20504" /* 20504 */;
-import _modDef20505 from "module_20505" /* 20505 */;
-import _modDef20506 from "module_20506" /* 20506 */;
+import react_native from "react-native" /* 7120 */;
+import _modDef15769 from "module_15769" /* 15769 */;
+import _modDef15770 from "module_15770" /* 15770 */;
+import _modDef15771 from "module_15771" /* 15771 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
+class LanternSpotIllustration {
+  constructor(width) {
+    let accessibilityLabel;
+    let accessible;
+    let obj2;
+    let obj3;
+    let resizeMode;
+    width = width.width;
+    const height = width.height;
+    let num = width.scale;
+    ({ accessible, accessibilityLabel, resizeMode } = width);
+    if (num === undefined) {
+      num = 1;
+    }
+    const items = [width, height, num];
+    const memo = react.useMemo(() => {
+      size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 192 };
+      obj = react_native;
+      return obj.getAssetSizeStyle(size);
+    }, items);
+    obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
+    height(num[6]);
+    obj2 = width(num[5]);
+    obj3 = width(num[5]);
+    return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
+  }
+}
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20504 };
+let obj2 = { uri: _modDef15769 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20505 };
+let obj3 = { uri: _modDef15770 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20506 };
-({ uri: _modDef20506 });
+obj[3] = { uri: _modDef15771 };
+LanternSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
+({ uri: _modDef15771 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/LanternSpotIllustration.native.tsx");
 
-export function LanternSpotIllustration(width) {
-  let accessibilityLabel;
-  let accessible;
-  let obj2;
-  let obj3;
-  let resizeMode;
-  width = width.width;
-  const height = width.height;
-  let num = width.scale;
-  ({ accessible, accessibilityLabel, resizeMode } = width);
-  if (num === undefined) {
-    num = 1;
-  }
-  const items = [width, height, num];
-  const memo = react.useMemo(() => {
-    size = { width, height, scale: num, intrinsicWidth: 288, intrinsicHeight: 192 };
-    obj = react_native;
-    return obj.getAssetSizeStyle(size);
-  }, items);
-  obj = { fadeDuration: 0, source: obj2.getAssetSource(obj), style: memo, accessible, accessibilityLabel, resizeMode: obj3.getAssetResizeMode(resizeMode) };
-  height(num[6]);
-  obj2 = width(num[5]);
-  obj3 = width(num[5]);
-  return <tmp2 fadeDuration={0} source={obj2.getAssetSource(obj)} style={memo} accessible={accessible} accessibilityLabel={accessibilityLabel} resizeMode={obj3.getAssetResizeMode(resizeMode)} />;
-}
+export { LanternSpotIllustration };

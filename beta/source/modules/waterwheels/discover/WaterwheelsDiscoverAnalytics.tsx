@@ -1,13 +1,13 @@
-// Module ID: 18602
-// Function ID: 18603
+// Module ID: 19044
+// Function ID: 19045
 // Name: WaterwheelsDiscoverAnalytics
-// Dependencies: [1071, 9001, 1258, 2]
+// Dependencies: [1071, 9189, 1259, 2]
 // Exports: getDiscoverActionParameters
 
-// Module 18602 (WaterwheelsDiscoverAnalytics)
+// Module 19044 (WaterwheelsDiscoverAnalytics)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9001 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9189 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;
@@ -58,14 +58,25 @@ let obj = {
   interacted(arg0) {
     let impressionId;
     let item;
+    let obj3;
     let parameters;
     let sessionId;
     let sessionInteractionIndex;
     ({ item, parameters } = arg0);
     ({ sessionId, impressionId, sessionInteractionIndex } = arg0);
-    const obj = AnalyticsUtilsDefault;
-    const obj2 = { load_id: item.loadId, feed_item_type: item.cardType, feed_item_id: item.itemId, home_session_id: gravity, action_type: parameters.actionType, feed_item_index: item.brokerPosition, icymi_session_id: sessionId, impression_id: impressionId, ux_variation: waterwheels_discover, session_interaction_index: sessionInteractionIndex, guild_id: parameters.guildId, game_id: parameters.gameId, connection_provider: parameters.connectionProvider };
-    return obj.track(AnalyticEvents.FEED_ITEM_INTERACTED, obj2);
+    const obj = { load_id: item.loadId, feed_item_type: item.cardType, feed_item_id: item.itemId, home_session_id: gravity, action_type: parameters.actionType, feed_item_index: item.brokerPosition, icymi_session_id: sessionId, impression_id: impressionId, ux_variation: waterwheels_discover, session_interaction_index: sessionInteractionIndex, guild_id: parameters.guildId };
+    const track = AnalyticsUtilsDefault.track;
+    const FEED_ITEM_INTERACTED = AnalyticEvents.FEED_ITEM_INTERACTED;
+    AnalyticsUtilsDefault;
+    if (null != item.messageId) {
+      obj3 = { message_id: item.messageId };
+      const obj2 = { message_id: item.messageId };
+    } else {
+      obj3 = {};
+    }
+    const merged = Object.assign(obj3);
+    ({ gameId: obj.game_id, connectionProvider: obj.connection_provider } = parameters);
+    return track(FEED_ITEM_INTERACTED, obj);
   },
   actioned(arg0) {
     let impressionId;

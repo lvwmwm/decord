@@ -1,14 +1,14 @@
-// Module ID: 14503
-// Function ID: 14504
+// Module ID: 14888
+// Function ID: 14889
 // Name: BlurBackgroundIcon
-// Dependencies: [19, 21, 575, 5957, 14504, 2]
+// Dependencies: [19, 21, 575, 6118, 14889, 2]
 // Exports: BlurBackgroundIcon
 
-// Module 14503 (BlurBackgroundIcon)
+// Module 14888 (BlurBackgroundIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import BaseIconImage2 from "BaseIconImage" /* 5957 */;
-import AssetRegistry from "AssetRegistry" /* 14504 */;
+import BaseIconImage2 from "BaseIconImage" /* 6118 */;
+import AssetRegistry from "AssetRegistry" /* 14889 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -1,25 +1,25 @@
-// Module ID: 9316
-// Function ID: 9317
+// Module ID: 9507
+// Function ID: 9508
 // Name: FormComponents
-// Dependencies: [19, 5623, 21, 5244, 575, 6711, 6948, 9317, 9319, 1188, 7667, 9330, 8034, 6547, 9371, 5813, 504, 9373, 9376, 9378, 5762, 1113, 6857, 5776, 8019, 9381, 5299, 9382, 14679, 2]
+// Dependencies: [19, 5784, 21, 5396, 575, 6874, 7111, 9508, 9510, 1189, 7832, 9521, 8199, 6710, 9562, 5975, 504, 9564, 9567, 9569, 5923, 1114, 7020, 5937, 8191, 9572, 5596, 9573, 15068, 2]
 // Exports: MemberRowItem, VoicePanelFormSection
 
-// Module 9316 (FormComponents)
+// Module 9507 (FormComponents)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import NativeViewDefault from "NativeView" /* 6711 */;
-import TableRowGroup2 from "TableRowGroup" /* 6948 */;
-import CallActionCreatorsDefault from "CallActionCreators" /* 8019 */;
-import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9317 */;
-import VoiceStateIcons from "VoiceStateIcons" /* 9319 */;
-import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9373 */;
+import intl3 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
+import NativeViewDefault from "NativeView" /* 6874 */;
+import TableRowGroup2 from "TableRowGroup" /* 7111 */;
+import CallActionCreatorsDefault from "CallActionCreators" /* 8191 */;
+import VoiceStateIconUtils from "VoiceStateIconUtils" /* 9508 */;
+import VoiceStateIcons from "VoiceStateIcons" /* 9510 */;
+import StreamerApplicationSelectors from "StreamerApplicationSelectors" /* 9564 */;
 import react from "react" /* 19 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
+import PresenceStore from "PresenceStore" /* 5784 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let hasOwnProperty;

@@ -1,18 +1,18 @@
-// Module ID: 16594
-// Function ID: 16595
+// Module ID: 17021
+// Function ID: 17022
 // Name: UserProfileEditorV2RouteContext
-// Dependencies: [32, 19, 10447, 1081, 8791, 21, 6035, 15040, 7364, 16595, 2180, 2]
+// Dependencies: [32, 19, 10640, 1081, 8977, 21, 6197, 15429, 7527, 17022, 2183, 2]
 // Exports: UserProfileEditorV2RouteProvider
 
-// Module 16594 (UserProfileEditorV2RouteContext)
+// Module 17021 (UserProfileEditorV2RouteContext)
 import Fragment from "Fragment" /* 21 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import ContextUtilsDefault from "ContextUtils" /* 6035 */;
-import Constants from "Constants" /* 8791 */;
-import UserProfileEditorV2Route from "UserProfileEditorV2Route" /* 16595 */;
+import ContextUtilsDefault from "ContextUtils" /* 6197 */;
+import Constants from "Constants" /* 8977 */;
+import UserProfileEditorV2Route from "UserProfileEditorV2Route" /* 17022 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ProfileCustomizationNavigationStore_mod from "ProfileCustomizationNavigationStore" /* 10447 */;
+import ProfileCustomizationNavigationStore_mod from "ProfileCustomizationNavigationStore" /* 10640 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

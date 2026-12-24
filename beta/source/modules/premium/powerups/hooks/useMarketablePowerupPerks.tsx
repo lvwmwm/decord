@@ -1,18 +1,18 @@
-// Module ID: 15233
-// Function ID: 15234
+// Module ID: 15572
+// Function ID: 15573
 // Name: useMarketablePowerupPerks
-// Dependencies: [19, 8525, 8526, 8445, 504, 13610, 2]
+// Dependencies: [19, 8695, 8696, 8615, 504, 2]
 // Exports: default
 
-// Module 15233 (useMarketablePowerupPerks)
-import Powerups from "Powerups" /* 8445 */;
+// Module 15572 (useMarketablePowerupPerks)
+import Powerups from "Powerups" /* 8615 */;
 import react from "react" /* 19 */;
-import GuildPowerupsStore from "GuildPowerupsStore" /* 8525 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8526 */;
+import GuildPowerupsStore from "GuildPowerupsStore" /* 8695 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8696 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, dependencyMap;
+let _require;
 
 const GuildPowerupType = GuildPowerupsConstants.GuildPowerupType;
 const GUILD_TAG_BADGE_PACKS_WAVE_TWO_SKU_ID_SET = GuildPowerupsConstants.GUILD_TAG_BADGE_PACKS_WAVE_TWO_SKU_ID_SET;
@@ -22,11 +22,11 @@ const result = size.fileFinishedImporting("modules/premium/powerups/hooks/useMar
 
 export default function useMarketablePowerupPerks(arg0) {
   let closure_0;
-  let closure_2;
+  let stateFromStores;
   _require = arg0;
   let items = [GuildPowerupsStore];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, () => {
+  stateFromStores = obj.useStateFromStores(items, () => {
     const stateForGuild = GuildPowerupsStore.getStateForGuild(closure_0);
     let tmp2;
     if (stateForGuild != null) {
@@ -37,18 +37,12 @@ export default function useMarketablePowerupPerks(arg0) {
     }
     return tmp2;
   });
-  let tmp2 = stateFromStores(13610)(arg0);
-  dependencyMap = tmp2;
-  let items1 = [stateFromStores, tmp2];
+  const items1 = [stateFromStores];
   return react.useMemo(() => {
     let items = stateFromStores;
     if (stateFromStores == null) {
       items = [];
     }
-    const items1 = [...items];
-    if (null != closure_2) {
-      items1.push(tmp);
-    }
-    return items1.filter((skuId) => !set.has(skuId.skuId));
+    return items.filter((skuId) => !set.has(skuId.skuId));
   }, items1);
 };

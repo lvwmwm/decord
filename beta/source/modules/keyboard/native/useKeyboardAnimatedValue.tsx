@@ -1,35 +1,35 @@
-// Module ID: 6705
-// Function ID: 6706
+// Module ID: 6868
+// Function ID: 6869
 // Name: useKeyboardAnimatedValue
-// Dependencies: [19, 1659, 1381, 5788, 6706, 2]
+// Dependencies: [19, 1662, 1383, 5949, 6869, 2]
 // Exports: default
 
-// Module 6705 (useKeyboardAnimatedValue)
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import useKeyboardDuration from "useKeyboardDuration" /* 6706 */;
+// Module 6868 (useKeyboardAnimatedValue)
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import useKeyboardDuration from "useKeyboardDuration" /* 6869 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const Easing = _mod1659.Easing;
+const Easing = _mod1662.Easing;
 const bezierResult = Easing.bezier(0.2, 0, 0, 1);
 let c3 = bezierResult;
 const result = size.fileFinishedImporting("modules/keyboard/native/useKeyboardAnimatedValue.tsx");
 
-export default function useKeyboardAnimatedValue(point) {
+export default function useKeyboardAnimatedValue(UNDETERMINED) {
   let easing;
-  _require = point;
+  _require = UNDETERMINED;
   let flag = arg1;
   if (arg1 === undefined) {
     flag = true;
   }
-  let obj = require("module_1659");
-  const sharedValue = obj.useSharedValue(point);
-  const items = [sharedValue, point, flag];
+  let obj = require("module_1662");
+  const sharedValue = obj.useSharedValue(UNDETERMINED);
+  const items = [sharedValue, UNDETERMINED, flag];
   const effect = sharedValue.useEffect(() => {
     let tmp4Result2;
     const tmp3 = flag;
@@ -41,11 +41,11 @@ export default function useKeyboardAnimatedValue(point) {
         const withTiming = timing_timing.withTiming;
         timing_timing;
         tmp4Result2 = useKeyboardDuration;
-        withTimingResult = withTiming(point, obj2);
+        withTimingResult = withTiming(UNDETERMINED, obj2);
       }
       tmp2(withTimingResult);
     }
-    withTimingResult = point;
+    withTimingResult = UNDETERMINED;
   }, items);
   return sharedValue;
 };

@@ -1,14 +1,14 @@
-// Module ID: 9868
-// Function ID: 9869
+// Module ID: 10059
+// Function ID: 10060
 // Name: EarnedDecisionRoundtripTracker
-// Dependencies: [5588, 1071, 6070, 1258, 9758, 9846, 2]
+// Dependencies: [5737, 1071, 6233, 1259, 9949, 10037, 2]
 
-// Module 9868 (EarnedDecisionRoundtripTracker)
+// Module 10059 (EarnedDecisionRoundtripTracker)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import NetStats from "NetStats" /* 6070 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9758 */;
-import NetworkStore from "NetworkStore" /* 5588 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import NetStats from "NetStats" /* 6233 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9949 */;
+import NetworkStore from "NetworkStore" /* 5737 */;
 import size from "module_2" /* 2 */;
 
 function trackRoundtrip(apiResponseTimestamp) {
@@ -34,7 +34,7 @@ function trackRoundtrip(apiResponseTimestamp) {
     }
     const merged1 = Object.assign(tmp11);
     ({ callerSource: obj2.caller_source, requestId: obj2.request_id, fetchedAt: obj2.fetched_at } = apiResponseTimestamp);
-    tmp2Result = tmp2(9846);
+    tmp2Result = tmp2(10037);
     track(EARNED_DECISION_ROUNDTRIP, obj3);
   }
 }

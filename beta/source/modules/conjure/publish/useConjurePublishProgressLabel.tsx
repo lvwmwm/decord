@@ -1,20 +1,20 @@
-// Module ID: 10880
-// Function ID: 10881
+// Module ID: 11128
+// Function ID: 11129
 // Name: useConjurePublishProgressLabel
-// Dependencies: [32, 19, 7827, 4381, 504, 1113, 10881, 2]
+// Dependencies: [32, 19, 7995, 4497, 504, 1114, 11129, 2]
 // Exports: default
 
-// Module 10880 (useConjurePublishProgressLabel)
-import _modDef4381 from "module_4381" /* 4381 */;
+// Module 11128 (useConjurePublishProgressLabel)
+import _modDef4497 from "module_4497" /* 4497 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7995 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-let obj = { preparing: _modDef4381.GQeas1, approval: _modDef4381["TkHHD+"], approved_by_grant: _modDef4381["9+kNt8"], setup: _modDef4381["F+AxgM"], build: _modDef4381.oQeMIy, deploy: _modDef4381.LqZvZ2, discord: _modDef4381.LFcGAT, activating: _modDef4381.ff1Fq1 };
+let obj = { preparing: _modDef4497.GQeas1, approval: _modDef4497["TkHHD+"], approved_by_grant: _modDef4497["9+kNt8"], setup: _modDef4497["F+AxgM"], build: _modDef4497.oQeMIy, deploy: _modDef4497.LqZvZ2, discord: _modDef4497.LFcGAT, activating: _modDef4497.ff1Fq1 };
 const result = size.fileFinishedImporting("modules/conjure/publish/useConjurePublishProgressLabel.tsx");
 
 export default function useConjurePublishProgressLabel(arg0) {
@@ -47,12 +47,12 @@ export default function useConjurePublishProgressLabel(arg0) {
   }, items1);
   let formatToPlainStringResult = null;
   if (null != stateFromStores) {
-    const intl = tmp(1113).intl;
+    const intl = tmp(1114).intl;
     const formatToPlainString = intl.formatToPlainString;
     const obj2 = { action: intl2.string(obj[stateFromStores.stage]), detail: tmpResult.formatElapsed(first - stateFromStores.stageStartedAt) };
-    const prop = stateFromStores(4381)["ndkR+x"];
-    intl2 = tmp(1113).intl;
-    tmpResult = tmp(10881);
+    const prop = stateFromStores(4497)["ndkR+x"];
+    intl2 = tmp(1114).intl;
+    tmpResult = tmp(11129);
     formatToPlainStringResult = formatToPlainString(prop, obj2);
   }
   return formatToPlainStringResult;

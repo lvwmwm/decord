@@ -1,23 +1,23 @@
-// Module ID: 9736
-// Function ID: 9737
+// Module ID: 9927
+// Function ID: 9928
 // Name: AdDeliveryStore
-// Dependencies: [717, 1088, 9719, 559, 6112, 6113, 9711, 504, 572, 2]
+// Dependencies: [717, 1088, 9910, 559, 6275, 6276, 9902, 504, 572, 2]
 
-// Module 9736 (AdDeliveryStore)
+// Module 9927 (AdDeliveryStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import AdPlacement from "AdPlacement" /* 6112 */;
-import QuestServerUtils from "QuestServerUtils" /* 9711 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9719 */;
+import AdPlacement from "AdPlacement" /* 6275 */;
+import QuestServerUtils from "QuestServerUtils" /* 9902 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9910 */;
 import _toArray from "_toArray" /* 717 */;
 import size from "module_2" /* 2 */;
 
 let set2;
 
 let tmp;
-const AdCreativeType = tmp(6113);
+const AdCreativeType = tmp(6276);
 function updateQuestSeriesRewardUserStatus(fn, fn2) {
   let obj3;
   let obj4;
@@ -239,7 +239,7 @@ let obj = {
         const self = this;
         const self2 = this;
         obj6 = AdDecisionUtils;
-        const map2 = new Map(map1);
+        map2 = new Map(map1);
         map1 = map2;
         set2 = map2.set;
         if (adDecisions == null) {
@@ -310,7 +310,9 @@ let obj = {
     const result = map.set(placement, true);
   },
   QUESTS_FETCH_QUEST_HOME_HERO_SUCCESS: function handleFetchQuestHomeHeroSuccess(fetchedAt) {
-    let obj5;
+    let min;
+    let obj6;
+    let responseTtl;
     c14 = false;
     closure_13 = Date.now();
     const placement = fetchedAt.placement;
@@ -326,9 +328,12 @@ let obj = {
       tmp4 = { type: AdCreativeType.AdCreativeType.QUEST_HOME_HERO, questHomeHero: fetchedAt.questHomeHero };
       const obj = { type: AdCreativeType.AdCreativeType.QUEST_HOME_HERO, questHomeHero: fetchedAt.questHomeHero };
     }
-    const obj2 = { creative: tmp4, fetchedAt: fetchedAt.fetchedAt, ttlMillis: obj5.resolveResponseTtl(fetchedAt.responseTtlSeconds), adDecisionData: null, adContext: null, metadataSealed: null, trafficMetadataSealed: null, provenanceMetadataSealed: null };
+    const obj2 = { creative: tmp4, fetchedAt: fetchedAt.fetchedAt, ttlMillis: min(responseTtl, obj6.resolveResponseTtl(fetchedAt.batchTtlSeconds)), adDecisionData: null, adContext: null, metadataSealed: null, trafficMetadataSealed: null, provenanceMetadataSealed: null };
+    min = Math.min;
+    const obj5 = AdDecisionUtils;
+    responseTtl = obj5.resolveResponseTtl(fetchedAt.responseTtlSeconds);
     ({ adDecisionData: obj4.adDecisionData, adContext: obj4.adContext, metadataSealed: obj4.metadataSealed, trafficMetadataSealed: obj4.trafficMetadataSealed, provenanceMetadataSealed: obj4.provenanceMetadataSealed } = fetchedAt);
-    obj5 = AdDecisionUtils;
+    obj6 = AdDecisionUtils;
     map1 = new Map(map1);
     items = [obj2];
     const result1 = map1.set(fetchedAt.placement, items);

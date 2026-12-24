@@ -1,142 +1,72 @@
 // Module ID: 1795
 // Function ID: 1796
-// Dependencies: [32, 41, 42, 1672, 1796, 1797, 1798, 1765, 1669, 1799]
+// Dependencies: [41, 42]
 
 // Module 1795
 import _createClassDefault from "_createClass" /* 42 */;
-import _mod1669 from "module_1669" /* 1669 */;
-import _mod1672 from "module_1672" /* 1672 */;
-import _mod1765 from "module_1765" /* 1765 */;
-import _modDef1796 from "module_1796" /* 1796 */;
-import _modDef1797 from "module_1797" /* 1797 */;
-import _modDef1798 from "module_1798" /* 1798 */;
-import _modDef1799 from "module_1799" /* 1799 */;
-import _slicedToArray from "_slicedToArray" /* 32 */;
 import _classCallCheck from "_classCallCheck" /* 41 */;
 
-class CSSManager {
-  constructor(_getViewInfoResult, name) {
-    let reactViewName;
-    let shadowNodeWrapper;
-    let viewTag;
-    ({ shadowNodeWrapper, viewTag, reactViewName } = _getViewInfoResult);
-    if (reactViewName === undefined) {
-      reactViewName = "RCTView";
-    }
-    let str = name;
-    if (name === undefined) {
-      str = "";
-    }
-    _classCallCheck(this, CSSManager);
-    this.cssCallbacksManager = null;
-    this.hadTransitionLastUpdate = false;
-    this.viewTag = viewTag;
-    const obj = _mod1672;
-    const compoundComponentName = obj.getCompoundComponentName(reactViewName, str);
-    const obj2 = _mod1672;
-    this.propsBuilder = obj2.getPropsBuilder(compoundComponentName);
-    this.cssAnimationsManager = new _modDef1796(shadowNodeWrapper, viewTag, compoundComponentName);
-    new _modDef1796(shadowNodeWrapper, viewTag, compoundComponentName);
-    this.cssTransitionsManager = new _modDef1797(shadowNodeWrapper, viewTag);
-    new _modDef1797(shadowNodeWrapper, viewTag);
-    this.cssPseudoStylesManager = new _modDef1798(shadowNodeWrapper, viewTag, this.propsBuilder, compoundComponentName);
-    new _modDef1798(shadowNodeWrapper, viewTag, this.propsBuilder, compoundComponentName);
+class CSSCallbackStore {
+  constructor(props) {
+    _classCallCheck(this, CSSCallbackStore);
+    this.callbacks = {};
+    this.present = new Set();
+    this.props = props;
+    new Set();
   }
 }
 const entry = {
-  key: "update",
-  value: function update(iter) {
-    let buildResult;
-    let tmp4;
-    let tmp5;
-    let obj = arg1;
-    if (arg1 === undefined) {
-      obj = {};
-    }
+  key: "sync",
+  value: function sync(callbacks) {
     const self = this;
-    const obj2 = _mod1765;
-    const tmp3 = _slicedToArray(obj2.filterCSSAndStyleProperties(iter), 4);
-    [tmp4, tmp5] = tmp3;
-    let tmp8 = null !== tmp4;
-    const cssAnimationsManager = this.cssAnimationsManager;
-    const tmp6 = tmp3[2];
-    const tmp7 = tmp3[3];
-    const result = cssAnimationsManager.hasAttachedAnimations();
-    const obj3 = _mod1765;
-    const tmp11 = _slicedToArray(obj3.splitCSSCallbacks(obj), 2);
-    this.syncCallbacks(tmp11[0], tmp11[1]);
-    if (!tmp8) {
-      if (null === tmp5) {
-        const cssTransitionsManager = self.cssTransitionsManager;
-        let tmp17 = buildResult;
-        if (tmp17) {
-          if (!tmp8) {
-            tmp8 = result;
-          }
-          if (!tmp8) {
-            let IS_ANDROID = tmp(1672).IS_ANDROID;
-            if (IS_ANDROID) {
-              IS_ANDROID = null !== tmp5 || tmp15;
-            }
-            tmp8 = IS_ANDROID;
-          }
-          tmp17 = tmp8;
+    this.callbacks = callbacks;
+    let flag = false;
+    const props = this.props;
+    for (const item10011 of props) {
+      let tmp = item10011;
+      let tmp2 = typeof callbacks[item10011] === "function";
+      if (tmp2) {
+        let present4 = self.present;
+        if (!present4.has(tmp)) {
+          let present = self.present;
+          let addResult = present.add(tmp);
+          flag = true;
         }
-        if (tmp17) {
-          const tmpResult = _mod1669;
-          tmpResult.setViewStyle(self.viewTag, buildResult);
-        }
-        const cssAnimationsManager2 = self.cssAnimationsManager;
-        cssAnimationsManager2.update(tmp4, tmp13);
-        const cssPseudoStylesManager = self.cssPseudoStylesManager;
-        cssPseudoStylesManager.update(tmp6, tmp5);
-        self.hadTransitionLastUpdate = null !== tmp5;
+        continue;
+      }
+      let hasItem = !tmp2;
+      if (hasItem) {
+        let present2 = self.present;
+        hasItem = present2.has(tmp);
+      }
+      if (hasItem) {
+        let present3 = self.present;
+        let deleteResult = present3.delete(tmp);
+        flag = true;
       }
     }
-    const propsBuilder = self.propsBuilder;
-    buildResult = propsBuilder.build(tmp7);
+    if (flag) {
+      self.onPresenceChanged(self.present);
+    }
   }
 };
 const items = [
   entry,
   {
-    key: "unmountCleanup",
-    value: function unmountCleanup() {
-      const self = this;
-      if (this.cssCallbacksManager != null) {
-        this.cssCallbacksManager.retire();
-      }
-      const cssAnimationsManager = self.cssAnimationsManager;
-      cssAnimationsManager.unmountCleanup();
-      const cssTransitionsManager = self.cssTransitionsManager;
-      cssTransitionsManager.unmountCleanup();
-      const cssPseudoStylesManager = self.cssPseudoStylesManager;
-      cssPseudoStylesManager.unmountCleanup();
+    key: "detach",
+    value: function detach() {
+      this.sync({});
     }
   },
   {
-    key: "syncCallbacks",
-    value: function syncCallbacks(arg0, arg1) {
-      const self = this;
-      if (!this.cssCallbacksManager) {
-        if (!arg0) {
-          if (!arg1) {
-            return { animationEventMask: 0, transitionEventMask: 0 };
-          }
-        }
-        const self2 = this;
-        const self3 = this;
-        self.cssCallbacksManager = new _modDef1799(self.viewTag);
-        const tmp3 = new _modDef1799(self.viewTag);
+    key: "invoke",
+    value: function invoke(arg0, arg1) {
+      const callbacks = this.callbacks;
+      if (callbacks[arg0] != null) {
+        callbacks[arg0](arg1);
       }
-      const cssCallbacksManager = self.cssCallbacksManager;
-      const result = cssCallbacksManager.syncAnimationCallbacks(arg0);
-      const cssCallbacksManager2 = self.cssCallbacksManager;
-      const result1 = cssCallbacksManager2.syncTransitionCallbacks(arg1);
-      const obj = { animationEventMask: cssCallbacksManager3.getAnimationEventMask(), transitionEventMask: cssCallbacksManager4.getTransitionEventMask() };
-      return obj;
     }
   }
 ];
 
-export default _createClassDefault(CSSManager, items);
+export default _createClassDefault(CSSCallbackStore, items);

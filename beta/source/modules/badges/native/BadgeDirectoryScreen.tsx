@@ -1,18 +1,18 @@
-// Module ID: 14013
-// Function ID: 14014
+// Module ID: 14386
+// Function ID: 14387
 // Name: BadgeDirectoryScreen
-// Dependencies: [19, 1389, 21, 5244, 6943, 575, 504, 1113, 6885, 14012, 14014, 7369, 12164, 2]
+// Dependencies: [19, 1392, 21, 5396, 7106, 575, 504, 1114, 7048, 14385, 14387, 7532, 12621, 2]
 // Exports: default
 
-// Module 14013 (BadgeDirectoryScreen)
+// Module 14386 (BadgeDirectoryScreen)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import NavigatorHeader from "NavigatorHeader" /* 6885 */;
-import NavigatorConstants from "NavigatorConstants" /* 6943 */;
-import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14012 */;
+import NavigatorHeader from "NavigatorHeader" /* 7048 */;
+import NavigatorConstants from "NavigatorConstants" /* 7106 */;
+import openBadgeDirectoryScreen from "openBadgeDirectoryScreen" /* 14385 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import UserStore from "UserStore" /* 1392 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let currentUser, dependencyMap;
@@ -68,9 +68,9 @@ export default function BadgeDirectoryScreen(targetUserId) {
       let formatToPlainStringResult;
       let tmp9Result;
       if (null != stateFromStores1) {
-        const intl2 = tmp2(1113).intl;
+        const intl2 = tmp2(1114).intl;
         let obj3 = { username: stateFromStores1 };
-        formatToPlainStringResult = intl2.formatToPlainString(tmp2(1113).t.EIcwoe, obj3);
+        formatToPlainStringResult = intl2.formatToPlainString(tmp2(1114).t.EIcwoe, obj3);
       }
       dependencyMap = formatToPlainStringResult;
       const items2 = [formatToPlainStringResult, targetUserId, stateFromStores1];
@@ -89,18 +89,18 @@ export default function BadgeDirectoryScreen(targetUserId) {
         obj3 = NavigatorHeader;
         return obj;
       }, items2);
-      const tmp2Result = targetUserId(14012);
+      const tmp2Result = targetUserId(14385);
       if (tmp2Result.isBadgeDirectoryIOSPageSheet()) {
         const obj4 = { screens: memo, initialRouteName, headerStatusBarHeight: 0, headerStyle: null, viewStyle: null };
         ({ sheetHeader: obj6.headerStyle, view: obj6.viewStyle } = tmp);
-        tmp9Result = tmp9(tmp2(7369).Navigator, obj4);
+        tmp9Result = tmp9(tmp2(7532).Navigator, obj4);
       } else {
         const obj5 = { screens: memo, initialRouteName, viewStyle: tmp.view };
-        tmp9Result = tmp9(tmp2(12164).Modal, obj5);
+        tmp9Result = tmp9(tmp2(12621).Modal, obj5);
       }
       return tmp9Result;
     }
   }
-  const intl = tmp2(1113).intl;
-  formatToPlainStringResult = intl.string(tmp2(1113).t.UqnlQF);
+  const intl = tmp2(1114).intl;
+  formatToPlainStringResult = intl.string(tmp2(1114).t.UqnlQF);
 };

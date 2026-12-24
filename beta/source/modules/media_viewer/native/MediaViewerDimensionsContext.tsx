@@ -1,13 +1,13 @@
-// Module ID: 8948
-// Function ID: 8949
+// Module ID: 9135
+// Function ID: 9136
 // Name: MediaViewerDimensionsContext
-// Dependencies: [19, 21, 1500, 38, 2]
+// Dependencies: [19, 21, 1503, 38, 2]
 // Exports: MediaViewerDimensionsProvider, useMediaViewerDimensions
 
-// Module 8948 (MediaViewerDimensionsContext)
+// Module 9135 (MediaViewerDimensionsContext)
 import Fragment from "Fragment" /* 21 */;
 import _modDef38 from "module_38" /* 38 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

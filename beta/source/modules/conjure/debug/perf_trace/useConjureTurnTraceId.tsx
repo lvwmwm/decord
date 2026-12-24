@@ -1,11 +1,11 @@
-// Module ID: 19343
-// Function ID: 19344
+// Module ID: 19666
+// Function ID: 19667
 // Name: useConjureTurnTraceId
-// Dependencies: [7864, 19230, 7808, 504, 2]
+// Dependencies: [8035, 19510, 7976, 504, 2]
 // Exports: default
 
-// Module 19343 (useConjureTurnTraceId)
-import ConjureDebugStore from "ConjureDebugStore" /* 7864 */;
+// Module 19666 (useConjureTurnTraceId)
+import ConjureDebugStore from "ConjureDebugStore" /* 8035 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

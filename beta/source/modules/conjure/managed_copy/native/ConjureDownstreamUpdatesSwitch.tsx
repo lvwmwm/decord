@@ -1,18 +1,18 @@
-// Module ID: 19141
-// Function ID: 19142
+// Module ID: 11146
+// Function ID: 11147
 // Name: ConjureDownstreamUpdatesSwitch
-// Dependencies: [32, 19, 17, 21, 5244, 575, 19115, 7889, 6948, 7712, 1113, 4381, 5762, 2]
+// Dependencies: [32, 19, 17, 21, 5396, 575, 11132, 8061, 7111, 7877, 1114, 4497, 5923, 2]
 // Exports: default
 
-// Module 19141 (ConjureDownstreamUpdatesSwitch)
+// Module 11146 (ConjureDownstreamUpdatesSwitch)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _modDef4381 from "module_4381" /* 4381 */;
-import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 7889 */;
+import _modDef4497 from "module_4497" /* 4497 */;
+import conjureManagedCopyConnection from "conjureManagedCopyConnection" /* 8061 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -41,7 +41,7 @@ export default function ConjureDownstreamUpdatesSwitch(projectId) {
   projectId = projectId.projectId;
   importDefault = undefined;
   const tmp = closure_8();
-  let obj = projectId(19115);
+  let obj = projectId(11132);
   const conjureDownstreamUpdates = obj.useConjureDownstreamUpdates(projectId);
   [first, importDefault] = react.useState(false);
   [][0] = projectId;
@@ -50,20 +50,20 @@ export default function ConjureDownstreamUpdatesSwitch(projectId) {
     let tmp11Result;
     const obj2 = { style: tmp.container, children: items };
     const obj3 = { hasIcons: false, children: closure_6(TableSwitchRow, obj5) };
-    const TableRowGroup = tmp2(6948).TableRowGroup;
-    obj5 = { label: intl.string(_modDef4381["Nf+zrD"]), subLabel: intl2.string(_modDef4381.heoCNf), value: null, disabled: null, onValueChange: tmp7 };
-    TableSwitchRow = tmp2(7712).TableSwitchRow;
-    intl = tmp2(1113).intl;
-    intl2 = tmp2(1113).intl;
+    const TableRowGroup = tmp2(7111).TableRowGroup;
+    obj5 = { label: intl.string(_modDef4497["Nf+zrD"]), subLabel: intl2.string(_modDef4497.heoCNf), value: null, disabled: null, onValueChange: tmp7 };
+    TableSwitchRow = tmp2(7877).TableSwitchRow;
+    intl = tmp2(1114).intl;
+    intl2 = tmp2(1114).intl;
     ({ enabled: obj4.value, pending: obj4.disabled } = conjureDownstreamUpdates);
     items = [closure_6(TableRowGroup, obj3), ];
     const tmp12 = importDefault;
     const tmp9 = closure_7;
     if (first) {
       const obj6 = { accessibilityRole: "alert", children: closure_6(Text, obj11) };
-      obj11 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl3.string(tmp12(4381)["UU+oef"]) };
-      Text = tmp2(5762).Text;
-      intl3 = tmp2(1113).intl;
+      obj11 = { variant: "body-sm/normal", color: "text-feedback-critical", children: intl3.string(tmp12(4497)["UU+oef"]) };
+      Text = tmp2(5923).Text;
+      intl3 = tmp2(1114).intl;
       tmp11Result = tmp11(tmp10, obj6);
     } else {
       tmp11Result = null;

@@ -1,11 +1,11 @@
-// Module ID: 2178
-// Function ID: 2179
+// Module ID: 2181
+// Function ID: 2182
 // Name: transformSKUTenantMetadata
-// Dependencies: [2118, 2]
+// Dependencies: [2121, 2]
 // Exports: default
 
-// Module 2178 (transformSKUTenantMetadata)
-import CollectiblesItemType from "CollectiblesItemType" /* 2118 */;
+// Module 2181 (transformSKUTenantMetadata)
+import CollectiblesItemType from "CollectiblesItemType" /* 2121 */;
 import size_mod from "module_2" /* 2 */;
 
 function transformProfileEffectKeyFrameFromServer(src) {

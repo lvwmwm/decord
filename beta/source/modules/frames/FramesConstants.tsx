@@ -1,13 +1,13 @@
-// Module ID: 5435
-// Function ID: 5436
+// Module ID: 5578
+// Function ID: 5579
 // Name: FramesConstants
-// Dependencies: [1071, 5436, 38, 2]
+// Dependencies: [1071, 5579, 38, 2]
 // Exports: asLaunched, getFrameHostWindowKey, getFrameIntentForSurface, getFrameLaunchChannelId, getFrameLaunchParams, getFrameSurfaceForChannel, getPipOrientationLockStateForFrame, isLaunched, makeFrameId
 
-// Module 5435 (FramesConstants)
+// Module 5578 (FramesConstants)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
 import size from "module_2" /* 2 */;
 
 const ChannelTypes = Constants.ChannelTypes;
@@ -19,17 +19,26 @@ const result = size.fileFinishedImporting("modules/frames/FramesConstants.tsx");
 export const FrameLayoutModes = { FOCUSED: 0, [0]: "FOCUSED", PIP: 1, [1]: "PIP" };
 export const MAIN_SURFACE = obj;
 export const OVERLAY_SURFACE = obj2;
+export const FRAME_HOST_STATE_MAX_AGE_MS = 5000;
 export const FrameIntent = obj3;
 export function getFrameIntentForSurface(type) {
   type = type.type;
   if (EmbeddedSurfaceType.EmbeddedSurfaceType.MAIN === type) {
-    return obj3.MAIN;
+    let INLINE;
+    if (null == type.shareModalId) {
+      INLINE = obj3.MAIN;
+    } else {
+      INLINE = obj3.INLINE;
+    }
+    return INLINE;
   } else {
-    if (EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL !== type) {
-      if (EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL !== type) {
-        if (EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY !== type) {
-          if (EmbeddedSurfaceType.EmbeddedSurfaceType.INTERACTION_MODAL === type) {
-            _modDef38(false, "A Frame cannot be launched at an INTERACTION_MODAL surface");
+    if (EmbeddedSurfaceType.EmbeddedSurfaceType.DEMO !== type) {
+      if (EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL !== type) {
+        if (EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL !== type) {
+          if (EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY !== type) {
+            if (EmbeddedSurfaceType.EmbeddedSurfaceType.INTERACTION_MODAL === type) {
+              _modDef38(false, "A Frame cannot be launched at an INTERACTION_MODAL surface");
+            }
           }
         }
       }
@@ -40,28 +49,48 @@ export function getFrameIntentForSurface(type) {
 export function makeFrameId(applicationId, type) {
   type = type.type;
   if (EmbeddedSurfaceType.EmbeddedSurfaceType.MAIN === type) {
-    const _HermesInternal6 = HermesInternal;
-    return "main:" + applicationId;
-  } else if (EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL === type) {
-    const _HermesInternal4 = HermesInternal;
-    const combined = "app-channel:" + applicationId + ":" + type.channelId;
-    const instanceKey2 = type.instanceKey;
+    const _HermesInternal8 = HermesInternal;
+    const combined = "main:" + applicationId;
+    const shareModalId = type.shareModalId;
     let combined1 = combined;
-    if (null != instanceKey2) {
-      const _HermesInternal5 = HermesInternal;
-      combined1 = "" + combined + ":" + instanceKey2;
+    if (null != shareModalId) {
+      const _HermesInternal9 = HermesInternal;
+      combined1 = "" + combined + ":" + shareModalId;
     }
     return combined1;
-  } else if (EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL === type) {
-    const _HermesInternal2 = HermesInternal;
-    const combined2 = "voice-channel:" + applicationId + ":" + type.channelId;
-    const instanceKey = type.instanceKey;
+  } else if (EmbeddedSurfaceType.EmbeddedSurfaceType.DEMO === type) {
+    const _HermesInternal6 = HermesInternal;
+    const combined2 = "demo:" + applicationId;
+    const instanceKey3 = type.instanceKey;
     let combined3 = combined2;
-    if (null != instanceKey) {
-      const _HermesInternal3 = HermesInternal;
-      combined3 = "" + combined2 + ":" + instanceKey;
+    if (null != instanceKey3) {
+      const _HermesInternal7 = HermesInternal;
+      combined3 = "" + combined2 + ":" + instanceKey3;
     }
     return combined3;
+  } else if (EmbeddedSurfaceType.EmbeddedSurfaceType.APP_CHANNEL === type) {
+    const _HermesInternal4 = HermesInternal;
+    const combined4 = "app-channel:" + applicationId + ":" + type.channelId;
+    let instanceKey2 = type.shareModalId;
+    if (instanceKey2 == null) {
+      instanceKey2 = type.instanceKey;
+    }
+    let combined5 = combined4;
+    if (null != instanceKey2) {
+      const _HermesInternal5 = HermesInternal;
+      combined5 = "" + combined4 + ":" + instanceKey2;
+    }
+    return combined5;
+  } else if (EmbeddedSurfaceType.EmbeddedSurfaceType.VOICE_CHANNEL === type) {
+    const _HermesInternal2 = HermesInternal;
+    const combined6 = "voice-channel:" + applicationId + ":" + type.channelId;
+    const instanceKey = type.instanceKey;
+    let combined7 = combined6;
+    if (null != instanceKey) {
+      const _HermesInternal3 = HermesInternal;
+      combined7 = "" + combined6 + ":" + instanceKey;
+    }
+    return combined7;
   } else if (EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY === type) {
     const _HermesInternal = HermesInternal;
     return "overlay:" + applicationId;

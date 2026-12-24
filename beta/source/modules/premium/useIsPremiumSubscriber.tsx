@@ -1,13 +1,13 @@
-// Module ID: 14839
-// Function ID: 14840
+// Module ID: 15231
+// Function ID: 15232
 // Name: useIsPremiumSubscriber
-// Dependencies: [1389, 1391, 504, 2114, 2]
+// Dependencies: [1392, 1394, 504, 2117, 2]
 // Exports: useIsPremiumSubscriber
 
-// Module 14839 (useIsPremiumSubscriber)
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
-import UserStore from "UserStore" /* 1389 */;
+// Module 15231 (useIsPremiumSubscriber)
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const PremiumTypes = PremiumConstants.PremiumTypes;

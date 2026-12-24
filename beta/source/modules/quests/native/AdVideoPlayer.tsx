@@ -1,21 +1,21 @@
-// Module ID: 17133
-// Function ID: 17134
+// Module ID: 17557
+// Function ID: 17558
 // Name: AdVideoPlayer
-// Dependencies: [32, 19, 17, 2124, 1071, 21, 575, 8954, 5244, 671, 17117, 1659, 5773, 5779, 5788, 6696, 1108, 504, 1381, 1244, 1634, 1113, 6866, 17134, 17136, 17138, 17140, 17141, 11006, 7966, 8931, 17142, 17143, 2]
+// Dependencies: [32, 19, 17, 2127, 1071, 21, 575, 9141, 5396, 671, 17541, 1662, 5934, 5940, 5949, 6859, 1109, 504, 1383, 1245, 1637, 1114, 7029, 17558, 17560, 17562, 17564, 17565, 11439, 8138, 9117, 17566, 17567, 2]
 
-// Module 17133 (AdVideoPlayer)
+// Module 17557 (AdVideoPlayer)
 import nativeDefault from "native" /* 575 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import media_playback_VideoDefault from "media_playback/Video" /* 8954 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17117 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import media_playback_VideoDefault from "media_playback/Video" /* 9141 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17541 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AppStateStore from "AppStateStore" /* 2124 */;
+import AppStateStore from "AppStateStore" /* 2127 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import module_671 from "module_671" /* 671 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -92,7 +92,7 @@ obj7 = { height: 1, backgroundColor: nativeDefault.colors.WHITE, shadowOffset: {
 obj8 = { color: nativeDefault.colors.TEXT_DEFAULT };
 obj9 = { padding: nativeDefault.space.PX_8 };
 let closure_18 = createStyles(obj);
-let closure_19 = { code: "(function shouldShowControls_AdVideoPlayerTsx3(){let[hasLoaded,hideControls,showControls,playerState,PlayerState,isVideoEnded]=this.__closure;return hasLoaded&&!hideControls&&(showControls.get()||playerState===PlayerState.PAUSED||playerState===PlayerState.ENDED||playerState===PlayerState.ERRORED||isVideoEnded);})" };
+let closure_19 = { code: "(function shouldShowControls_AdVideoPlayerTsx3(){let[hasLoaded,hideControls,showControls,playerState,workletPlayerStatePaused,workletPlayerStateEnded,workletPlayerStateErrored,isVideoEnded]=this.__closure;return hasLoaded&&!hideControls&&(showControls.get()||playerState===workletPlayerStatePaused||playerState===workletPlayerStateEnded||playerState===workletPlayerStateErrored||isVideoEnded);})" };
 let closure_20 = { code: "(function AdVideoPlayerTsx4(){let[shouldShowControls,withSpring,SUBTLE_SPRING]=this.__closure;const show=shouldShowControls();return{opacity:withSpring(show?1:0,SUBTLE_SPRING),pointerEvents:show?'auto':'none'};})" };
 let closure_21 = { code: "(function AdVideoPlayerTsx5(){let[withTiming,progressSharedValue,timingFast]=this.__closure;return{width:withTiming(progressSharedValue.get()*100+\"%\",timingFast,'animate-always')};})" };
 const memoResult = react.memo(function AdVideoPlayer(initialProgress) {
@@ -152,18 +152,20 @@ const memoResult = react.memo(function AdVideoPlayer(initialProgress) {
   let tmp23;
   let tmp24;
   let tmp25;
+  let tmp26;
   let tmp27;
-  let tmp28;
   let tmp29;
   let tmp30;
-  let tmp35;
-  let tmp36;
+  let tmp31;
+  let tmp32;
   let tmp37;
   let tmp38;
-  let tmp43;
-  let tmp73;
-  let tmp82Result5;
-  let tmp88;
+  let tmp39;
+  let tmp40;
+  let tmp45;
+  let tmp75;
+  let tmp84Result5;
+  let tmp90;
   let videoRef;
   initialProgress = initialProgress.initialProgress;
   let num = initialProgress.contentDuration;
@@ -299,22 +301,26 @@ const memoResult = react.memo(function AdVideoPlayer(initialProgress) {
   closure_27 = tmp15;
   const tmp8Result = tmp8(tmp9[11]);
   sharedValue = tmp8Result.useSharedValue(false);
-  let items1 = [closure_19, tmp13, flag9, sharedValue, first2, tmp8(tmp9[10]).PlayerState, tmp15];
+  const ENDED = tmp8(tmp9[10]).PlayerState.ENDED;
+  const ERRORED = tmp8(tmp9[10]).PlayerState.ERRORED;
+  let items1 = [closure_19, tmp13, flag9, sharedValue, first2, tmp8(tmp9[10]).PlayerState.PAUSED, ENDED, ERRORED, tmp15];
   let c3;
   let c4;
   let c5;
-  [tmp20, tmp21, tmp22, obj4, tmp23, tmp24, tmp25] = items1;
+  let c6;
+  let c7;
+  [tmp20, tmp21, tmp22, obj4, tmp23, tmp24, tmp25, tmp26, tmp27] = items1;
   function shouldShowControls() {
     let tmp = c0 && !c1;
     if (tmp) {
-      const value = _undefined.get() || c3 === _undefined2.PAUSED || c3 === _undefined2.ENDED || c3 === _undefined2.ERRORED || c5;
+      const value = _undefined.get() || c3 === c4 || c3 === c5 || c3 === c6 || c7;
       tmp = value;
     }
     return tmp;
   }
-  const items2 = [tmp21, tmp22, obj4, tmp23, tmp24, tmp25];
+  const items2 = [tmp21, tmp22, obj4, tmp23, tmp24, tmp25, tmp26, tmp27];
   shouldShowControls.__closure = items2;
-  shouldShowControls.__workletHash = 7564458846587;
+  shouldShowControls.__workletHash = 7968937324372;
   shouldShowControls.__initData = tmp20;
   const items3 = [first2, shouldShowControls, , ];
   const useAnimatedStyle = tmp8(tmp9[11]).useAnimatedStyle;
@@ -324,7 +330,7 @@ const memoResult = react.memo(function AdVideoPlayer(initialProgress) {
   let c0;
   let c1;
   let c2;
-  [tmp27, tmp28, tmp29, tmp30] = items3;
+  [tmp29, tmp30, tmp31, tmp32] = items3;
   class AdVideoPlayerTsx4 {
     constructor() {
       let str;
@@ -342,17 +348,17 @@ const memoResult = react.memo(function AdVideoPlayer(initialProgress) {
       return obj;
     }
   }
-  const items4 = [tmp28, tmp29, tmp30];
+  const items4 = [tmp30, tmp31, tmp32];
   AdVideoPlayerTsx4.__closure = items4;
   AdVideoPlayerTsx4.__workletHash = 15853617044197;
-  AdVideoPlayerTsx4.__initData = tmp27;
+  AdVideoPlayerTsx4.__initData = tmp29;
   const animatedStyle = useAnimatedStyle(AdVideoPlayerTsx4);
   if (tmp21) {
     tmp21 = !tmp22;
   }
   if (tmp21) {
-    tmp21 = obj4.get() || tmp23 === tmp24.PAUSED || tmp23 === tmp24.ENDED || tmp23 === tmp24.ERRORED || tmp25;
-    obj4.get() || tmp23 === tmp24.PAUSED || tmp23 === tmp24.ENDED || tmp23 === tmp24.ERRORED || tmp25;
+    tmp21 = obj4.get() || tmp23 === tmp24 || tmp23 === tmp25 || tmp23 === tmp26 || tmp27;
+    obj4.get() || tmp23 === tmp24 || tmp23 === tmp25 || tmp23 === tmp26 || tmp27;
   }
   const tmp8Result6 = tmp8(tmp9[11]);
   sharedValue1 = tmp8Result6.useSharedValue(0);
@@ -365,17 +371,17 @@ const memoResult = react.memo(function AdVideoPlayer(initialProgress) {
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
-  [tmp35, tmp36, tmp37, tmp38] = items5;
+  [tmp37, tmp38, tmp39, tmp40] = items5;
   class AdVideoPlayerTsx5 {
     constructor() {
       const obj = { width: _undefined(`${100 * c1.get()}%`, c2, "animate-always") };
       return obj;
     }
   }
-  const items6 = [tmp36, tmp37, tmp38];
+  const items6 = [tmp38, tmp39, tmp40];
   AdVideoPlayerTsx5.__closure = items6;
   AdVideoPlayerTsx5.__workletHash = 12359561558571;
-  AdVideoPlayerTsx5.__initData = tmp35;
+  AdVideoPlayerTsx5.__initData = tmp37;
   const animatedStyle2 = useAnimatedStyle2(AdVideoPlayerTsx5);
   closure_30 = obj.useRef(-1);
   const items7 = [sharedValue];
@@ -404,7 +410,7 @@ const memoResult = react.memo(function AdVideoPlayer(initialProgress) {
     });
   }, []);
   const tmp2Result = tmp2(obj.useState(false), 2);
-  [tmp43, c32] = tmp2Result;
+  [tmp45, c32] = tmp2Result;
   const items8 = [onReadyForDisplay];
   const items9 = [flag, , , , ];
   ({ duration: arr10[1], maxTimestampSec: arr10[2] } = first1);
@@ -579,25 +585,25 @@ const memoResult = react.memo(function AdVideoPlayer(initialProgress) {
       }
     }
   }, items18);
-  let tmp55 = first2 === tmp8(tmp9[10]).PlayerState.ERRORED;
-  if (!tmp55) {
+  let tmp57 = first2 === tmp8(tmp9[10]).PlayerState.ERRORED;
+  if (!tmp57) {
     let timestampSec = first1.timestampSec;
     if (typeof closure_17 === "function") {
-      let tmp61 = !closure_145_0(timestampSec, tmp58);
-      closure_145_0(timestampSec, tmp58);
-      if (tmp61) {
+      let tmp63 = !closure_145_0(timestampSec, tmp60);
+      closure_145_0(timestampSec, tmp60);
+      if (tmp63) {
         if (!flag) {
-          flag = timestampSec <= tmp57 - 1;
+          flag = timestampSec <= tmp59 - 1;
         }
-        tmp61 = flag;
+        tmp63 = flag;
       }
-      tmp55 = !tmp61;
+      tmp57 = !tmp63;
     } else {
       throw new TypeError("Trying to call a non-function");
     }
   }
-  closure_38 = tmp55;
-  const items19 = [callback4, first, sharedValue1, tmp55];
+  closure_38 = tmp57;
+  const items19 = [callback4, first, sharedValue1, tmp57];
   const items20 = [callback4, first, sharedValue1, first2, callback];
   const callback12 = obj.useCallback(() => {
     const tmp = closure_38;
@@ -664,7 +670,7 @@ const memoResult = react.memo(function AdVideoPlayer(initialProgress) {
   }, items24);
   const items25 = [onSeek];
   const tmp8Result8 = tmp8(tmp9[17]);
-  const tmp69 = tmp8Result8.useStateFromStores(items25, () => onSeek.getState()) === onError.ACTIVE;
+  const tmp71 = tmp8Result8.useStateFromStores(items25, () => onSeek.getState()) === onError.ACTIVE;
   const items26 = [videoRef];
   const layoutEffect = obj.useLayoutEffect(() => {
     let obj = PlatformUtils;
@@ -688,18 +694,18 @@ const memoResult = react.memo(function AdVideoPlayer(initialProgress) {
       };
     }
   }, items26);
-  let tmp71 = !tmp69;
-  if (tmp69) {
-    tmp71 = first2 === tmp8(tmp9[10]).PlayerState.PAUSED;
+  let tmp73 = !tmp71;
+  if (tmp71) {
+    tmp73 = first2 === tmp8(tmp9[10]).PlayerState.PAUSED;
   }
-  if (!tmp71) {
-    tmp71 = first2 === tmp8(tmp9[10]).PlayerState.LOADING;
+  if (!tmp73) {
+    tmp73 = first2 === tmp8(tmp9[10]).PlayerState.LOADING;
   }
-  if (!tmp71) {
-    tmp71 = externallyPaused;
+  if (!tmp73) {
+    tmp73 = externallyPaused;
   }
   importDefault = obj.useRef(false);
-  [tmp73, closure_132_2] = tmp2(obj.useState(false), 2);
+  [tmp75, closure_132_2] = tmp2(obj.useState(false), 2);
   const items27 = [onBuffer];
   tmp2(obj.useState(false), 2);
   callback17 = obj.useCallback((current) => {
@@ -722,7 +728,7 @@ const memoResult = react.memo(function AdVideoPlayer(initialProgress) {
     } else {
       const tmp2 = require;
       if (first2 !== AdsVideoTypes.PlayerState.LOADING) {
-        tmp2(1381);
+        tmp2(1383);
       }
       callback17(true);
     }
@@ -741,37 +747,37 @@ const memoResult = react.memo(function AdVideoPlayer(initialProgress) {
     }
   }, items30);
   rect = flag(tmp9[20])();
-  let tmp79 = isFullscreen && null != rect;
-  if (tmp79) {
+  let tmp81 = isFullscreen && null != rect;
+  if (tmp81) {
     let _Math = Math;
     let _Math2 = Math;
-    tmp79 = { paddingRight: Math.max(rect.right, onResumePlayback.right), paddingLeft: Math.max(rect.left, onResumePlayback.left) };
+    tmp81 = { paddingRight: Math.max(rect.right, onResumePlayback.right), paddingLeft: Math.max(rect.left, onResumePlayback.left) };
     const obj3 = { paddingRight: Math.max(rect.right, onResumePlayback.right), paddingLeft: Math.max(rect.left, onResumePlayback.left) };
   }
   const obj5 = { style: items31, accessible: false, children: null };
   items31 = [tmp.container, style];
-  const obj6 = { style: tmp.videoContainer, onPress: callback10, accessible: !tmp21, accessibilityLabel: string(tmp71 ? t.R3aFPe : t.fTMEUi), children: null };
+  const obj6 = { style: tmp.videoContainer, onPress: callback10, accessible: !tmp21, accessibilityLabel: string(tmp73 ? t.R3aFPe : t.fTMEUi), children: null };
   const intl = tmp8(tmp9[21]).intl;
   string = intl.string;
   t = tmp8(tmp9[21]).t;
-  let tmp82Result = first2 !== tmp8(tmp9[10]).PlayerState.ERRORED;
-  const tmp85 = onProgress;
-  if (tmp82Result) {
-    const obj7 = { mixWithOthers: "inherit", httpEngine, automaticallyWaitsToMinimizeStalling, maxBitRate, bufferConfig, preferredForwardBufferDuration, ref: videoRef, accessible: false, importantForAccessibility: "no-hide-descendants", accessibilityRole: "none", style: tmp.video, paused: tmp71, repeat, source, onBuffer: callback18, onPlaybackStalled: callback19, onPlaybackResume: callback20, onLoad: callback5, onSeek: callback11, onProgress: callback13, onLoadStart: callback15, onEnd: callback14, onError: callback16, onReadyForDisplay: callback3, onVideoTracks, onLayout: onVideoLayout, resizeMode: "contain", selectedTextTrack: tmp88 };
-    tmp88 = undefined;
-    const tmp87 = repeat;
+  let tmp84Result = first2 !== tmp8(tmp9[10]).PlayerState.ERRORED;
+  const tmp87 = onProgress;
+  if (tmp84Result) {
+    const obj7 = { mixWithOthers: "inherit", httpEngine, automaticallyWaitsToMinimizeStalling, maxBitRate, bufferConfig, preferredForwardBufferDuration, ref: videoRef, accessible: false, importantForAccessibility: "no-hide-descendants", accessibilityRole: "none", style: tmp.video, paused: tmp73, repeat, source, onBuffer: callback18, onPlaybackStalled: callback19, onPlaybackResume: callback20, onLoad: callback5, onSeek: callback11, onProgress: callback13, onLoadStart: callback15, onEnd: callback14, onError: callback16, onReadyForDisplay: callback3, onVideoTracks, onLayout: onVideoLayout, resizeMode: "contain", selectedTextTrack: tmp90 };
+    tmp90 = undefined;
+    const tmp89 = repeat;
     if (flag3) {
-      tmp88 = videoRef;
+      tmp90 = videoRef;
     }
-    tmp82Result = tmp82(tmp87, obj7);
+    tmp84Result = tmp84(tmp89, obj7);
   }
-  const items32 = [tmp82Result, , , , , ];
+  const items32 = [tmp84Result, , , , , ];
   let renderCaptionsResult;
   if (renderCaptions != null) {
     renderCaptionsResult = renderCaptions(first1.timestampSec);
   }
   items32[1] = renderCaptionsResult;
-  if (tmp82Result5) {
+  if (tmp84Result5) {
     const items33 = [tmp.bufferingSpinner, ];
     if (!isFullscreen) {
       let rect1;
@@ -795,29 +801,29 @@ const memoResult = react.memo(function AdVideoPlayer(initialProgress) {
       }
       items33[1] = rect1;
       const obj8 = { animating: true, style: items33, color: flag(tmp9[6]).unsafe_rawColors.WHITE };
-      tmp82Result5 = onPlayerStateChange(tmp90, obj8);
+      tmp84Result5 = onPlayerStateChange(tmp92, obj8);
     }
     rect1 = tmp.bufferingSpinnerCentered;
   }
-  items32[2] = tmp82Result5;
-  let tmp82Result6 = !tmp43;
-  if (tmp82Result6) {
+  items32[2] = tmp84Result5;
+  let tmp84Result6 = !tmp45;
+  if (tmp84Result6) {
     const obj9 = { style: tmp.loadingContainer, children: onPlayerStateChange(onSeekStart, { animating: true }) };
-    tmp82Result6 = tmp82(tmp83, obj9);
+    tmp84Result6 = tmp84(tmp85, obj9);
   }
-  items32[3] = tmp82Result6;
+  items32[3] = tmp84Result6;
   const obj10 = { style: items34, accessible: false, children: null };
   items34 = [tmp.controls, animatedStyle];
-  let tmp84Result = flag4;
-  const View = tmp78(tmp9[11]).View;
+  let tmp86Result = flag4;
+  const View = tmp80(tmp9[11]).View;
   if (!flag4) {
-    tmp84Result = flag5;
+    tmp86Result = flag5;
   }
-  if (tmp84Result) {
+  if (tmp86Result) {
     const obj11 = { style: items35, children: items36 };
     items35 = [, , ];
     ({ controlsTopBottom: arr36[0], controlsTop: arr36[1] } = tmp);
-    items35[2] = tmp79;
+    items35[2] = tmp81;
     if (flag4) {
       const obj12 = { accessibilityRole: "togglebutton", accessibilityState: obj13, accessibilityLabel: intl2.string(tmp8(tmp9[21]).t.bDSZO1), onPress: onToggleCaptions, style: tmp.controlButton, children: onPlayerStateChange(ClosedCaptionsOutlineIcon, obj14) };
       obj13 = { checked: captionsEnabled };
@@ -829,7 +835,7 @@ const memoResult = react.memo(function AdVideoPlayer(initialProgress) {
         ClosedCaptionsOutlineIcon = tmp8(tmp9[24]).ClosedCaptionsOutlineIcon;
       }
       obj14 = { color: tmp.icon.color };
-      flag4 = tmp82(PressableOpacity, obj12);
+      flag4 = tmp84(PressableOpacity, obj12);
     }
     items36 = [flag4, ];
     if (flag5) {
@@ -837,50 +843,50 @@ const memoResult = react.memo(function AdVideoPlayer(initialProgress) {
       const PressableOpacity2 = tmp8(tmp9[22]).PressableOpacity;
       intl3 = tmp8(tmp9[21]).intl;
       obj16 = { color: tmp.icon.color };
-      flag5 = tmp82(PressableOpacity2, obj15);
+      flag5 = tmp84(PressableOpacity2, obj15);
     }
     items36[1] = flag5;
-    tmp84Result = tmp84(tmp83, obj11);
+    tmp86Result = tmp86(tmp85, obj11);
   }
-  const items37 = [tmp84Result, , ];
+  const items37 = [tmp86Result, , ];
   const obj17 = { style: tmp.controlsMiddle, children: null };
-  let tmp82Result7 = flag8;
-  if (tmp82Result7) {
+  let tmp84Result7 = flag8;
+  if (tmp84Result7) {
     const obj18 = { disabled: first2 === tmp8(tmp9[10]).PlayerState.ERRORED, accessibilityRole: "button", accessibilityLabel: intl4.string(tmp8(tmp9[21]).t.r9s3Uv), onPress: callback1Result, children: onPlayerStateChange(tmp8(tmp9[27]).SkipBackwardIcon, size) };
     const VideoQuestPlayerControlButton = tmp8(tmp9[26]).VideoQuestPlayerControlButton;
     intl4 = tmp8(tmp9[21]).intl;
     size = { color: tmp.icon.color, width: 16, height: 16 };
-    tmp82Result7 = tmp82(VideoQuestPlayerControlButton, obj18);
+    tmp84Result7 = tmp84(VideoQuestPlayerControlButton, obj18);
   }
-  const items38 = [tmp82Result7, , ];
+  const items38 = [tmp84Result7, , ];
   const VideoQuestPlayerControlButton2 = tmp8(tmp9[26]).VideoQuestPlayerControlButton;
   const intl5 = tmp8(tmp9[21]).intl;
   if (!tmp15) {
     let K0e7M9;
     if (first2 !== tmp8(tmp9[10]).PlayerState.ERRORED) {
       const t2 = tmp8(tmp9[21]).t;
-      K0e7M9 = tmp71 ? t2.R3aFPe : t2.fTMEUi;
+      K0e7M9 = tmp73 ? t2.R3aFPe : t2.fTMEUi;
     }
-    const obj19 = { accessibilityRole: "button", accessibilityLabel: tmp95(K0e7M9), onPress: callback7, children: null };
+    const obj19 = { accessibilityRole: "button", accessibilityLabel: tmp97(K0e7M9), onPress: callback7, children: null };
     if (!tmp15) {
-      let tmp82Result8;
+      let tmp84Result8;
       if (first2 !== tmp8(tmp9[10]).PlayerState.ERRORED) {
         let PauseIcon;
-        if (tmp71) {
+        if (tmp73) {
           PauseIcon = tmp8(tmp9[29]).PlayIcon;
         } else {
           PauseIcon = tmp8(tmp9[30]).PauseIcon;
         }
-        tmp82Result8 = tmp82(PauseIcon, { size: "lg" });
+        tmp84Result8 = tmp84(PauseIcon, { size: "lg" });
       }
-      obj19.children = tmp82Result8;
+      obj19.children = tmp84Result8;
       items38[1] = onPlayerStateChange(VideoQuestPlayerControlButton2, obj19);
       if (flag8) {
-        const obj20 = { disabled: tmp55, accessibilityRole: "button", accessibilityLabel: intl6.string(tmp8(tmp9[21]).t.zWDcNP), onPress: callback1Result1, children: onPlayerStateChange(tmp8(tmp9[31]).SkipForwardIcon, size1) };
+        const obj20 = { disabled: tmp57, accessibilityRole: "button", accessibilityLabel: intl6.string(tmp8(tmp9[21]).t.zWDcNP), onPress: callback1Result1, children: onPlayerStateChange(tmp8(tmp9[31]).SkipForwardIcon, size1) };
         const VideoQuestPlayerControlButton3 = tmp8(tmp9[26]).VideoQuestPlayerControlButton;
         intl6 = tmp8(tmp9[21]).intl;
         size1 = { color: tmp.icon.color, width: 16, height: 16 };
-        flag8 = tmp82(VideoQuestPlayerControlButton3, obj20);
+        flag8 = tmp84(VideoQuestPlayerControlButton3, obj20);
       }
       items38[2] = flag8;
       obj17.children = items38;
@@ -889,11 +895,11 @@ const memoResult = react.memo(function AdVideoPlayer(initialProgress) {
         const obj21 = { style: items39, children: onPlayerStateChange(PressableOpacity3, obj22) };
         items39 = [, , ];
         ({ controlsTopBottom: arr40[0], controlsBottom: arr40[1] } = tmp);
-        items39[2] = tmp79;
+        items39[2] = tmp81;
         obj22 = { accessibilityRole: "button", accessibilityLabel: intl7.string(tmp8(tmp9[21]).t.vKZT5t), onPress: onToggleFullscreen, style: tmp.controlButton, children: onPlayerStateChange(tmp8(tmp9[32]).FullscreenEnterIcon, {}) };
         PressableOpacity3 = tmp8(tmp9[22]).PressableOpacity;
         intl7 = tmp8(tmp9[21]).intl;
-        flag6 = tmp82(tmp83, obj21);
+        flag6 = tmp84(tmp85, obj21);
       }
       items37[2] = flag6;
       obj10.children = items37;
@@ -902,14 +908,14 @@ const memoResult = react.memo(function AdVideoPlayer(initialProgress) {
         const obj23 = { style: tmp.progressContainer, children: onPlayerStateChange(flag(tmp9[11]).View, obj24) };
         obj24 = { style: items40 };
         items40 = [tmp.progress, animatedStyle2];
-        flag7 = tmp82(tmp83, obj23);
+        flag7 = tmp84(tmp85, obj23);
       }
       items32[5] = flag7;
       obj6.children = items32;
-      obj5.children = onPausePlayback(tmp85, obj6);
+      obj5.children = onPausePlayback(tmp87, obj6);
       return onPlayerStateChange(onReadyForDisplay, obj5);
     }
-    tmp82Result8 = tmp82(tmp8(tmp9[28]).RetryIcon, { size: "lg" });
+    tmp84Result8 = tmp84(tmp8(tmp9[28]).RetryIcon, { size: "lg" });
   }
   K0e7M9 = tmp8(tmp9[21]).t.K0e7M9;
 });

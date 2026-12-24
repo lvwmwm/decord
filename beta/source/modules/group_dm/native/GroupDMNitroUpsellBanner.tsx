@@ -1,27 +1,27 @@
-// Module ID: 19677
-// Function ID: 19678
+// Module ID: 20008
+// Function ID: 20009
 // Name: GroupDMNitroUpsellBanner
-// Dependencies: [32, 19, 17, 5245, 12182, 21, 575, 5244, 1634, 19085, 5753, 1659, 671, 5773, 5789, 504, 12185, 12180, 12189, 19678, 5776, 1113, 8618, 5762, 2]
+// Dependencies: [32, 19, 17, 5397, 12639, 21, 575, 5396, 1637, 19491, 5914, 1662, 671, 5934, 5950, 504, 12642, 12637, 12646, 20009, 5937, 1114, 8788, 5923, 2]
 // Exports: default
 
-// Module 19677 (GroupDMNitroUpsellBanner)
+// Module 20008 (GroupDMNitroUpsellBanner)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import intl4 from "intl" /* 1113 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8618 */;
-import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12180 */;
-import GroupDMConstants from "GroupDMConstants" /* 12182 */;
-import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12185 */;
-import useGroupDMNitroUpsellActionDefault from "useGroupDMNitroUpsellAction" /* 12189 */;
-import GroupDMNitroCapBannerDefault from "GroupDMNitroCapBanner" /* 19678 */;
+import intl4 from "intl" /* 1114 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8788 */;
+import GroupDMNitroUpsellModel from "GroupDMNitroUpsellModel" /* 12637 */;
+import GroupDMConstants from "GroupDMConstants" /* 12639 */;
+import GroupDMNitroCapExperimentDefault from "GroupDMNitroCapExperiment" /* 12642 */;
+import useGroupDMNitroUpsellActionDefault from "useGroupDMNitroUpsellAction" /* 12646 */;
+import GroupDMNitroCapBannerDefault from "GroupDMNitroCapBanner" /* 20009 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let set, set2;
@@ -132,7 +132,7 @@ function FloatingBanner(visible) {
     const result2 = set(withSpring(num2, closure_16));
     let num3 = 0;
     set2 = sharedValue1.set;
-    const withSpring2 = tmp8(5773).withSpring;
+    const withSpring2 = tmp8(5934).withSpring;
     spring_spring;
     const tmp11 = closure_16;
     if (!visible) {
@@ -265,17 +265,17 @@ export default function GroupDMNitroUpsellBanner(wrapperStyle) {
   }
   const obj6 = { showLeadingIcon: false, wrapperStyle: tmp13, trailing: React4(Button, obj7), children: items2 };
   obj7 = { text: string(tmp2Result.getGroupDMNitroCapCTAMessage(groupDMNitroAudience)), size: "sm", variant: "experimental_premium-primary", shiny: tmp9 && !stateFromStores, icon: AssetRegistryDefault, onPress: tmp7Result };
-  Button = tmp2(5776).Button;
-  const intl = tmp2(1113).intl;
+  Button = tmp2(5937).Button;
+  const intl = tmp2(1114).intl;
   string = intl.string;
   tmp2Result = GroupDMNitroUpsellModel;
   const obj8 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", children: intl2.string(intl4.t.KCD0Hp) };
-  const Text = tmp2(5762).Text;
-  intl2 = tmp2(1113).intl;
+  const Text = tmp2(5923).Text;
+  intl2 = tmp2(1114).intl;
   items2 = [React4(Text, obj8), ];
   const obj9 = { variant: "body-xs/medium", color: "mobile-text-heading-primary", children: intl3.formatToPlainString(intl4.t["8o8Zk5"], obj10) };
-  const Text2 = tmp2(5762).Text;
-  intl3 = tmp2(1113).intl;
+  const Text2 = tmp2(5923).Text;
+  intl3 = tmp2(1114).intl;
   obj10 = { number };
   items2[1] = React4(Text2, obj9);
   const tmp11Result = tmp11(tmp5Result, obj6);

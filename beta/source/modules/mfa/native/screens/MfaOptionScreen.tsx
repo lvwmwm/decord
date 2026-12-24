@@ -1,17 +1,17 @@
-// Module ID: 17878
-// Function ID: 17879
+// Module ID: 18304
+// Function ID: 18305
 // Name: MfaOptionScreen
-// Dependencies: [19, 17, 21, 7325, 17879, 7625, 5761, 5762, 17880, 6697, 2]
+// Dependencies: [19, 17, 21, 7488, 18305, 7788, 5922, 5923, 18306, 6860, 2]
 // Exports: default
 
-// Module 17878 (MfaOptionScreen)
+// Module 18304 (MfaOptionScreen)
 import react_native from "react-native" /* 17 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import BackgroundImageDefault from "BackgroundImage" /* 6697 */;
-import useWideAuthViewDefault from "useWideAuthView" /* 7325 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
-import MfaScreenUtilsDefault from "MfaScreenUtils" /* 17879 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import BackgroundImageDefault from "BackgroundImage" /* 6860 */;
+import useWideAuthViewDefault from "useWideAuthView" /* 7488 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7788 */;
+import MfaScreenUtilsDefault from "MfaScreenUtils" /* 18305 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -62,13 +62,13 @@ export default function MFAOptionScreen(arg0) {
   let tmp10Result = null != subtitle;
   if (tmp10Result) {
     const obj4 = { variant: "heading-xs/medium", color: "text-default", children: subtitle };
-    tmp10Result = tmp10(tmp8(5762).Text, obj4);
+    tmp10Result = tmp10(tmp8(5923).Text, obj4);
   }
   items[2] = tmp10Result;
   let tmp10Result4 = null != error;
   if (tmp10Result4) {
     const obj5 = { variant: "body-sm/normal", color: "text-feedback-critical", children: error };
-    tmp10Result4 = tmp10(tmp8(5762).Text, obj5);
+    tmp10Result4 = tmp10(tmp8(5923).Text, obj5);
   }
   let tmp10Result5 = type === mfaMethod;
   const obj6 = { children: items1 };
@@ -77,10 +77,10 @@ export default function MFAOptionScreen(arg0) {
   items2 = [hasOwnProperty(Stack, obj6), content, ];
   const obj7 = { style: screenStyles.submit, children: items3 };
   items3 = [submit, ];
-  const Stack3 = tmp8(5761).Stack;
+  const Stack3 = tmp8(5922).Stack;
   if (tmp10Result5) {
     const obj8 = { props: screenProps };
-    tmp10Result5 = tmp10(tmp(17880), obj8);
+    tmp10Result5 = tmp10(tmp(18306), obj8);
   }
   items3[1] = tmp10Result5;
   items2[2] = hasOwnProperty(Stack3, obj7);

@@ -1,23 +1,23 @@
-// Module ID: 19917
-// Function ID: 19918
+// Module ID: 20248
+// Function ID: 20249
 // Name: PlayableFrameBanner
-// Dependencies: [5, 32, 19, 17237, 1071, 21, 3, 575, 5244, 1634, 504, 9876, 5982, 1108, 572, 9865, 9878, 6113, 9752, 6109, 17150, 17149, 2]
+// Dependencies: [5, 32, 19, 17660, 1071, 21, 3, 575, 5396, 1637, 504, 10067, 6143, 1109, 572, 10056, 10069, 6276, 9943, 6272, 17574, 17573, 2]
 // Exports: default
 
-// Module 19917 (PlayableFrameBanner)
+// Module 20248 (PlayableFrameBanner)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import QuestTypes from "QuestTypes" /* 6109 */;
-import PlayableTypes from "PlayableTypes" /* 9865 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
+import QuestTypes from "QuestTypes" /* 6272 */;
+import PlayableTypes from "PlayableTypes" /* 10056 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import PlayableStore from "PlayableStore" /* 17237 */;
-import createStyles from "createStyles" /* 5244 */;
+import PlayableStore from "PlayableStore" /* 17660 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let ref2;
@@ -112,7 +112,7 @@ export default function PlayableFrameBanner(frameId) {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -180,7 +180,7 @@ export default function PlayableFrameBanner(frameId) {
           ref2.current = false;
         }
         ref2 = 3;
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       } catch (tmp35) {
         if (0 === c4) {
           ref2 = 3;

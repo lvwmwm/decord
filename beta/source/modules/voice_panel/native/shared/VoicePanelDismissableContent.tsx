@@ -1,28 +1,28 @@
-// Module ID: 20207
-// Function ID: 20208
+// Module ID: 20535
+// Function ID: 20536
 // Name: VoicePanelDismissableContent
-// Dependencies: [32, 19, 5433, 11691, 5447, 21, 20208, 2125, 11690, 1659, 1712, 5076, 11481, 11482, 2]
+// Dependencies: [32, 19, 5576, 12111, 5590, 21, 20536, 2128, 12110, 1662, 1715, 5232, 11901, 11902, 2]
 
-// Module 20207 (VoicePanelDismissableContent)
+// Module 20535 (VoicePanelDismissableContent)
 import Fragment from "Fragment" /* 21 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import CallConstants from "CallConstants" /* 5447 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 11690 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import CallConstants from "CallConstants" /* 5590 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12110 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12111 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const SelectedDismissibleContentDefault = tmp(11481);
+const SelectedDismissibleContentDefault = tmp(11901);
 function VoiceControlsNuxActionSheetImporter() {
-  return asyncRequire(20208, dependencyMap.paths);
+  return asyncRequire(20536, dependencyMap.paths);
 }
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
 const isActivityParticipant = CallConstants.isActivityParticipant;
 const jsx = Fragment.jsx;
-let closure_10 = { code: "(function VoicePanelDismissableContentTsx1(){let[mode,VoicePanelModes,focused]=this.__closure;var _focused$get;return mode.get()===VoicePanelModes.PANEL?(_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id:undefined;})" };
+let closure_10 = { code: "(function VoicePanelDismissableContentTsx1(){let[mode,workletVoicePanelModesPanel,focused]=this.__closure;var _focused$get;return mode.get()===workletVoicePanelModesPanel?(_focused$get=focused.get())===null||_focused$get===void 0?void 0:_focused$get.id:undefined;})" };
 let closure_11 = { code: "(function VoicePanelDismissableContentTsx2(manualId,previousManualId){let[scheduleOnRN,handleFocusChange]=this.__closure;if(manualId!==previousManualId){scheduleOnRN(handleFocusChange,manualId);}})" };
 const memoResult = react.memo(function VoicePanelDismissibleContent() {
   let closure_1;
@@ -49,17 +49,18 @@ const memoResult = react.memo(function VoicePanelDismissibleContent() {
     const tmp = null != arg0 && isActivityParticipant(ChannelRTCStore.getParticipant(channelId, arg0));
     closure_1(tmp);
   }, items);
-  const items1 = [closure_10, mode, VoicePanelModes, focused];
+  const PANEL = VoicePanelModes.PANEL;
+  const items1 = [closure_10, mode, PANEL, focused];
   let c0;
   let c1;
   let c2;
   [tmp9, tmp10, tmp11, tmp12] = items1;
-  const tmp8 = channelId(1659);
+  const tmp8 = channelId(1662);
   class VoicePanelDismissableContentTsx1 {
     constructor() {
       let tmp;
-      if (_undefined.get() === _undefined2.PANEL) {
-        const value = _undefined3.get();
+      if (_undefined.get() === c1) {
+        const value = _undefined2.get();
         let id;
         if (value != null) {
           id = value.id;
@@ -71,11 +72,11 @@ const memoResult = react.memo(function VoicePanelDismissibleContent() {
   }
   const items2 = [tmp10, tmp11, tmp12];
   VoicePanelDismissableContentTsx1.__closure = items2;
-  VoicePanelDismissableContentTsx1.__workletHash = 2390811461540;
+  VoicePanelDismissableContentTsx1.__workletHash = 1669475342172;
   VoicePanelDismissableContentTsx1.__initData = tmp9;
   const items3 = [closure_11, , ];
   const useAnimatedReaction = tmp8.useAnimatedReaction;
-  items3[1] = channelId(1712).scheduleOnRN;
+  items3[1] = channelId(1715).scheduleOnRN;
   items3[2] = callback;
   c0 = undefined;
   c1 = undefined;
@@ -93,7 +94,7 @@ const memoResult = react.memo(function VoicePanelDismissibleContent() {
   VoicePanelDismissableContentTsx2.__initData = tmp13;
   const animatedReaction = useAnimatedReaction(VoicePanelDismissableContentTsx1, VoicePanelDismissableContentTsx2);
   if (first) {
-    const items5 = [channelId(5076).DismissibleContent.ACTIVITIES_MOBILE_PIP_FAB_NUX];
+    const items5 = [channelId(5232).DismissibleContent.ACTIVITIES_MOBILE_PIP_FAB_NUX];
     items6 = items5;
   } else {
     items6 = [];

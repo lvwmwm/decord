@@ -1,15 +1,15 @@
-// Module ID: 15990
-// Function ID: 15991
+// Module ID: 16431
+// Function ID: 16432
 // Name: usePrivateChannelCall
-// Dependencies: [5, 19, 5093, 504, 1113, 10625, 8017, 2]
+// Dependencies: [5, 19, 5248, 504, 1114, 10818, 8189, 2]
 // Exports: default
 
-// Module 15990 (usePrivateChannelCall)
-import intl3 from "intl" /* 1113 */;
-import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10625 */;
+// Module 16431 (usePrivateChannelCall)
+import intl3 from "intl" /* 1114 */;
+import getPrivateChannelCallDefault from "getPrivateChannelCall" /* 10818 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -51,9 +51,9 @@ export default function usePrivateChannelCall(arg0, arg1, arg2) {
       tmp10 = tmp6;
     }
     const obj3 = { text: stringResult, accessibilityHint: string2Result, inCall: false };
-    const intl2 = tmp10(1113).intl;
+    const intl2 = tmp10(1114).intl;
     const string2 = intl2.string;
-    const t2 = tmp10(1113).t;
+    const t2 = tmp10(1114).t;
     if (closure_1) {
       string2Result = string2(t2.oCqlGG);
     } else {
@@ -76,7 +76,7 @@ export default function usePrivateChannelCall(arg0, arg1, arg2) {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -128,7 +128,7 @@ export default function usePrivateChannelCall(arg0, arg1, arg2) {
             closure_129_2();
           }
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         } catch (tmp24) {
           c3 = 3;
           throw tmp24;

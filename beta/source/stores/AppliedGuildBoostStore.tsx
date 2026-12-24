@@ -1,9 +1,9 @@
-// Module ID: 13596
-// Function ID: 13597
+// Module ID: 13999
+// Function ID: 14000
 // Name: AppliedGuildBoostStore
 // Dependencies: [504, 572, 2]
 
-// Module 13596 (AppliedGuildBoostStore)
+// Module 13999 (AppliedGuildBoostStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

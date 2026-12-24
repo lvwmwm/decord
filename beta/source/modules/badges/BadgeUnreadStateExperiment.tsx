@@ -1,13 +1,13 @@
-// Module ID: 13975
-// Function ID: 13976
+// Module ID: 14348
+// Function ID: 14349
 // Name: BadgeUnreadStateExperiment
-// Dependencies: [32, 19, 1453, 504, 2]
+// Dependencies: [32, 19, 1456, 504, 2]
 // Exports: useIsBadgeUnreadStateEnabled
 
-// Module 13975 (BadgeUnreadStateExperiment)
+// Module 14348 (BadgeUnreadStateExperiment)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApexExperiment from "ApexExperiment" /* 1453 */;
+import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
 let obj = { name: "2026-10-badges-unread-state", kind: "user", defaultConfig: { enabled: false }, variations: { 0: { enabled: false }, 1: { enabled: true } } };

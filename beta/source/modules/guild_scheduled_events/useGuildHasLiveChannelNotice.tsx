@@ -1,21 +1,21 @@
-// Module ID: 18483
-// Function ID: 18484
+// Module ID: 18911
+// Function ID: 18912
 // Name: useGuildHasLiveChannelNotice
-// Dependencies: [19, 6080, 5098, 5822, 5093, 5176, 5450, 18484, 5099, 1082, 18485, 504, 9143, 18486, 6090, 6084, 2]
+// Dependencies: [19, 6243, 5252, 5984, 5248, 5328, 5593, 18912, 5253, 1082, 18913, 504, 9334, 18914, 6253, 6247, 2]
 // Exports: useGuildHasLiveChannelNotice, useGuildLiveChannelNoticeInfo
 
-// Module 18483 (useGuildHasLiveChannelNotice)
+// Module 18911 (useGuildHasLiveChannelNotice)
 import Constants from "Constants" /* 1082 */;
-import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5099 */;
-import StageChannelParticipants from "StageChannelParticipants" /* 6084 */;
+import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5253 */;
+import StageChannelParticipants from "StageChannelParticipants" /* 6247 */;
 import react from "react" /* 19 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6080 */;
-import StageInstanceStore from "StageInstanceStore" /* 5098 */;
-import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5822 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
-import LiveChannelNoticesStore from "LiveChannelNoticesStore" /* 18484 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6243 */;
+import StageInstanceStore from "StageInstanceStore" /* 5252 */;
+import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5984 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5593 */;
+import LiveChannelNoticesStore from "LiveChannelNoticesStore" /* 18912 */;
 import size from "module_2" /* 2 */;
 
 let closure_11 = GuildScheduledEventsConstants.GuildScheduledEventEntityTypes;

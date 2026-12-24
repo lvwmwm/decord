@@ -1,22 +1,22 @@
-// Module ID: 5097
-// Function ID: 5098
+// Module ID: 5251
+// Function ID: 5252
 // Name: ChannelRecord
-// Dependencies: [5098, 1071, 5100, 1257, 1083, 12, 5101, 5102, 5103, 5104, 1407, 5105, 1457, 11, 2]
+// Dependencies: [5252, 1071, 5254, 1258, 1083, 12, 5255, 5256, 5257, 5258, 1410, 5259, 1460, 11, 2]
 // Exports: castChannelRecord, createChannelRecordFromInvite, createChannelRecordFromServer, getAccessPermissions, getBasicAccessPermissions, isChannelChatInSidebar, isChannelMainAreaUploadAllowed, isChannelThreadsForcedOpenedInFullView, isGuildChannelType, isGuildReadableType, isGuildSelectableChannelType, isGuildTextChannelType, isGuildVocalChannelOrVocalThreadType, isGuildVocalChannelType, isMultiUserDM, isPrivate, isReadableType, isTextChannel, isThread, isVocalThreadType, isVoiceChannel
 
-// Module 5097 (ChannelRecord)
+// Module 5251 (ChannelRecord)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import FlagUtils from "FlagUtils" /* 1407 */;
-import LRUCacheDefault from "LRUCache" /* 1457 */;
-import ChannelConstants from "ChannelConstants" /* 5100 */;
-import StageChannelPermissions from "StageChannelPermissions" /* 5101 */;
-import ThreadSortOrder from "ThreadSortOrder" /* 5102 */;
-import ForumLayout from "ForumLayout" /* 5103 */;
-import ThreadSearchTagSetting from "ThreadSearchTagSetting" /* 5104 */;
-import TypeUtils from "TypeUtils" /* 5105 */;
-import StageInstanceStore from "StageInstanceStore" /* 5098 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import FlagUtils from "FlagUtils" /* 1410 */;
+import LRUCacheDefault from "LRUCache" /* 1460 */;
+import ChannelConstants from "ChannelConstants" /* 5254 */;
+import StageChannelPermissions from "StageChannelPermissions" /* 5255 */;
+import ThreadSortOrder from "ThreadSortOrder" /* 5256 */;
+import ForumLayout from "ForumLayout" /* 5257 */;
+import ThreadSearchTagSetting from "ThreadSearchTagSetting" /* 5258 */;
+import TypeUtils from "TypeUtils" /* 5259 */;
+import StageInstanceStore from "StageInstanceStore" /* 5252 */;
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtils from "BigFlagUtils" /* 1083 */;
 import size from "module_2" /* 2 */;
@@ -27,11 +27,11 @@ let ChannelTypes;
 let Permissions;
 let hasOwnProperty;
 let metroImportAll;
-const f89737 = (arg0, id) => {
+const f90997 = (arg0, id) => {
   arg0[id.id] = id.nick;
   return arg0;
 };
-const f89738 = (id) => {
+const f90998 = (id) => {
   let emoji_id;
   obj = { id: id.id, name: id.name, emojiId: emoji_id, emojiName: null, moderated: null, color: null };
   emoji_id = undefined;
@@ -43,7 +43,7 @@ const f89738 = (id) => {
 };
 function createChannelRecord(type) {
   let GUILD_TEXT = type.type;
-  const tmp2 = closure_33;
+  const tmp2 = closure_34;
   if (GUILD_TEXT == null) {
     GUILD_TEXT = ChannelTypes.GUILD_TEXT;
   }
@@ -137,6 +137,7 @@ const items15 = [, ];
 const set15 = new Set(items15);
 const items16 = [, , , , ];
 ({ GUILD_TEXT: arr17[0], GUILD_ANNOUNCEMENT: arr17[1], GUILD_FORUM: arr17[2], GUILD_MEDIA: arr17[3], GUILD_APP: arr17[4] } = ChannelTypes);
+const re22 = /^nsfw(-|$)/;
 const items17 = [, , , , , , , , , , , , ];
 ({ DM: arr18[0], GROUP_DM: arr18[1], GUILD_TEXT: arr18[2], GUILD_ANNOUNCEMENT: arr18[3], ANNOUNCEMENT_THREAD: arr18[4], PUBLIC_THREAD: arr18[5], PRIVATE_THREAD: arr18[6], GUILD_FORUM: arr18[7], GUILD_MEDIA: arr18[8], GUILD_DIRECTORY: arr18[9], GUILD_VOICE: arr18[10], GUILD_STAGE_VOICE: arr18[11], GUILD_APP: arr18[12] } = ChannelTypes);
 const set16 = new Set(items16);
@@ -177,8 +178,8 @@ const items29 = [...set28];
 const set29 = new Set(items29);
 const items30 = [...set28, ChannelTypes.GUILD_FORUM, ChannelTypes.GUILD_MEDIA];
 const set30 = new Set(items30);
-let closure_26 = BigFlagUtils.combine(Permissions.CONNECT, Permissions.VIEW_CHANNEL);
-let closure_27 = BasicPermissions.CONNECT | BasicPermissions.VIEW_CHANNEL;
+let closure_27 = BigFlagUtils.combine(Permissions.CONNECT, Permissions.VIEW_CHANNEL);
+let closure_28 = BasicPermissions.CONNECT | BasicPermissions.VIEW_CHANNEL;
 class ChannelRecordProperties {
   constructor(name) {
     let type;
@@ -201,7 +202,7 @@ class ChannelRecordProperties {
     return obj;
   }
 }
-let closure_28 = Object.freeze({});
+let closure_29 = Object.freeze({});
 class ChannelRecordBase extends ChannelRecordProperties {
   toJS() {
     obj = {};
@@ -283,7 +284,21 @@ class ChannelRecordBase extends ChannelRecordProperties {
     }
   }
   isNSFW() {
-    return this.nsfw;
+    const self = this;
+    let nsfw = this.nsfw;
+    if (!nsfw) {
+      let hasItem = !self.isThread();
+      self.isThread();
+      if (hasItem) {
+        const GUILD_TEXTUAL = metroImportAll.GUILD_TEXTUAL;
+        hasItem = GUILD_TEXTUAL.has(self.type);
+      }
+      if (hasItem) {
+        hasItem = re22.test(self.name);
+      }
+      nsfw = hasItem;
+    }
+    return nsfw;
   }
   isManaged() {
     const APPLICATION_MANAGEABLE = metroImportAll.APPLICATION_MANAGEABLE;
@@ -507,7 +522,7 @@ Object.defineProperty(prototype, "permissionOverwrites", {
   get: function permissionOverwrites() {
     let permissionOverwrites_ = this.permissionOverwrites_;
     if (permissionOverwrites_ == null) {
-      permissionOverwrites_ = closure_28;
+      permissionOverwrites_ = closure_29;
     }
     return permissionOverwrites_;
   },
@@ -589,7 +604,7 @@ Object.defineProperty(prototype, "accessPermissions", {
     const type = this.type;
     const hasItem = "SELECTABLE" !== type && set7.has(type);
     if (hasItem) {
-      VIEW_CHANNEL = closure_26;
+      VIEW_CHANNEL = closure_27;
     } else {
       VIEW_CHANNEL = Permissions.VIEW_CHANNEL;
     }
@@ -636,7 +651,7 @@ class UnknownChannelRecord extends ChannelRecordBase {
     let tmp2;
     let tmp5;
     let tmp6;
-    obj = { application_id: application_id.application_id, appliedTags: application_id.applied_tags, availableTags: tmp, bitrate_: null, defaultAutoArchiveDuration: null, defaultForumLayout: null, defaultReactionEmoji: tmp2, defaultSortOrder: null, defaultTagSetting: null, defaultThreadRateLimitPerUser: null, flags_: null, gameId: null, guild_id, icon: null, iconEmoji: tmp5, id: null, isMessageRequest: null, isMessageRequestTimestamp: null, isSpam: null, lastMessageId: null, lastNonMessageActivityTimestamp: null, lastPinTimestamp: null, member: tmp6, memberCount: null, memberIdsPreview: null, memberListId: null, messageCount: null, name, nicks: obj6, nsfw_: null, originChannelId: null, ownerId: null, parent_id: null, parentChannelThreadType: "getId", permissionOverwrites_: obj7, position_: true, rateLimitPerUser_: true, rawRecipients: null != application_id.recipients ? application_id.recipients : [], recipients: mapped, recipientFlags: true, rtcRegion: "M10 6V7H9V10H11V11H12V6H10Z", safetyWarnings: null, blockedUserWarningDismissed: 64, template: 64, themeColor: null, threadMetadata: tmp10, topic_: "transparent", totalMessageSent: null, type: UNKNOWN, userLimit_: "body-lg/semibold", version: "Android Payment Flow Test", videoQualityMode: null, linkedLobby: null, hdStreamingUntil: null, hdStreamingBuyerId: null, voiceHangout: null };
+    obj = { application_id: application_id.application_id, appliedTags: application_id.applied_tags, availableTags: tmp, bitrate_: null, defaultAutoArchiveDuration: null, defaultForumLayout: null, defaultReactionEmoji: tmp2, defaultSortOrder: null, defaultTagSetting: null, defaultThreadRateLimitPerUser: null, flags_: null, gameId: null, guild_id, icon: null, iconEmoji: tmp5, id: null, isMessageRequest: null, isMessageRequestTimestamp: null, isSpam: null, lastMessageId: null, lastNonMessageActivityTimestamp: null, lastPinTimestamp: null, member: tmp6, memberCount: null, memberIdsPreview: null, memberListId: null, messageCount: null, name, nicks: obj6, nsfw_: null, originChannelId: null, ownerId: null, parent_id: null, parentChannelThreadType: "getId", permissionOverwrites_: obj7, position_: true, rateLimitPerUser_: true, rawRecipients: null != application_id.recipients ? application_id.recipients : [], recipients: mapped, recipientFlags: true, rtcRegion: "audio", safetyWarnings: null, blockedUserWarningDismissed: null, template: null, themeColor: null, threadMetadata: tmp10, topic_: null, totalMessageSent: null, type: UNKNOWN, userLimit_: null, version: null, videoQualityMode: null, linkedLobby: null, hdStreamingUntil: null, hdStreamingBuyerId: null, voiceHangout: null };
     tmp = undefined;
     if (null != application_id.available_tags) {
       let items;
@@ -644,7 +659,7 @@ class UnknownChannelRecord extends ChannelRecordBase {
       if (null == available_tags) {
         items = [];
       } else {
-        items = available_tags.map(f89738);
+        items = available_tags.map(f90998);
       }
       tmp = items;
     }
@@ -688,7 +703,7 @@ class UnknownChannelRecord extends ChannelRecordBase {
       obj6 = {};
     } else {
       const arr3 = _modDef12;
-      obj6 = arr3.reduce(nicks, f89737, {});
+      obj6 = arr3.reduce(nicks, f90997, {});
     }
     ({ nsfw: obj.nsfw_, origin_channel_id: obj.originChannelId, owner_id: obj.ownerId, parent_id: obj.parent_id, permission_overwrites } = application_id);
     obj7 = {};
@@ -727,7 +742,7 @@ class UnknownChannelRecord extends ChannelRecordBase {
       UNKNOWN = ChannelTypes.UNKNOWN;
     }
     ({ user_limit: obj.userLimit_, version: obj.version, video_quality_mode: obj.videoQualityMode, linked_lobby: obj.linkedLobby, hd_streaming_until: obj.hdStreamingUntil, hd_streaming_buyer_id: obj.hdStreamingBuyerId, voice_hangout: obj.voiceHangout } = application_id);
-    const obj8 = obj7(5105);
+    const obj8 = obj7(5259);
     return obj8.dangerouslyCast(obj, UnknownChannelRecord);
   }
 }
@@ -799,7 +814,7 @@ class GuildVocalChannelRecord extends ChannelRecordBase {
     }
     ({ user_limit: obj.userLimit_, version: obj.version, video_quality_mode: obj.videoQualityMode, hd_streaming_until: obj.hdStreamingUntil, hd_streaming_buyer_id: obj.hdStreamingBuyerId, voice_hangout: obj.voiceHangout } = application_id);
     let GUILD_TEXT = obj.type;
-    const tmp5 = closure_33;
+    const tmp5 = closure_34;
     if (GUILD_TEXT == null) {
       GUILD_TEXT = ChannelTypes.GUILD_TEXT;
     }
@@ -807,7 +822,7 @@ class GuildVocalChannelRecord extends ChannelRecordBase {
     if (tmp7 == null) {
       tmp7 = UnknownChannelRecord;
     }
-    const obj4 = obj6(5105);
+    const obj4 = obj6(5259);
     return obj4.dangerouslyCast(obj, tmp7);
   }
 }
@@ -879,7 +894,7 @@ class GuildTextualChannelRecord extends ChannelRecordBase {
     }
     ({ linked_lobby: obj.linkedLobby, hd_streaming_until: obj.hdStreamingUntil, hd_streaming_buyer_id: obj.hdStreamingBuyerId, version: obj.version } = application_id);
     let GUILD_TEXT2 = obj.type;
-    const tmp5 = closure_33;
+    const tmp5 = closure_34;
     if (GUILD_TEXT2 == null) {
       GUILD_TEXT2 = ChannelTypes.GUILD_TEXT;
     }
@@ -887,7 +902,7 @@ class GuildTextualChannelRecord extends ChannelRecordBase {
     if (tmp7 == null) {
       tmp7 = UnknownChannelRecord;
     }
-    const obj4 = obj6(5105);
+    const obj4 = obj6(5259);
     return obj4.dangerouslyCast(obj, tmp7);
   }
 }
@@ -943,7 +958,7 @@ class ForumChannelRecord extends ChannelRecordBase {
       if (null == available_tags) {
         items = [];
       } else {
-        items = available_tags.map(f89738);
+        items = available_tags.map(f90998);
       }
       items1 = items;
     } else {
@@ -1005,7 +1020,7 @@ class ForumChannelRecord extends ChannelRecordBase {
     } else {
       GUILD_TEXT = ChannelTypes.GUILD_TEXT;
     }
-    const obj5 = obj8(5105);
+    const obj5 = obj8(5259);
     return obj5.dangerouslyCast(obj, ForumChannelRecord);
   }
 }
@@ -1094,7 +1109,7 @@ class PrivateChannelRecord extends ChannelRecordBase {
       obj2 = {};
     } else {
       const arr2 = _modDef12;
-      obj2 = arr2.reduce(nicks, f89737, {});
+      obj2 = arr2.reduce(nicks, f90997, {});
     }
     ({ recipient_flags: obj.recipientFlags, safety_warnings: obj.safetyWarnings, blocked_user_warning_dismissed: obj.blockedUserWarningDismissed } = application_id);
     if (null != application_id.type) {
@@ -1215,8 +1230,8 @@ class ThreadChannelRecord extends ChannelRecordBase {
     return obj4.dangerouslyCast(obj, ThreadChannelRecord);
   }
 }
-let closure_32 = { [ChannelTypes.DM]: PrivateChannelRecord.fromServer, [ChannelTypes.GROUP_DM]: PrivateChannelRecord.fromServer, [ChannelTypes.GUILD_TEXT]: GuildTextualChannelRecord.fromServer, [ChannelTypes.GUILD_VOICE]: GuildVocalChannelRecord.fromServer, [ChannelTypes.GUILD_STAGE_VOICE]: GuildVocalChannelRecord.fromServer, [ChannelTypes.GUILD_CATEGORY]: GuildTextualChannelRecord.fromServer, [ChannelTypes.GUILD_ANNOUNCEMENT]: GuildTextualChannelRecord.fromServer, [ChannelTypes.GUILD_STORE]: GuildTextualChannelRecord.fromServer, [ChannelTypes.ANNOUNCEMENT_THREAD]: ThreadChannelRecord.fromServer, [ChannelTypes.PUBLIC_THREAD]: ThreadChannelRecord.fromServer, [ChannelTypes.PRIVATE_THREAD]: ThreadChannelRecord.fromServer, [ChannelTypes.MEDIA_THREAD]: ThreadChannelRecord.fromServer, [ChannelTypes.GUILD_DIRECTORY]: GuildTextualChannelRecord.fromServer, [ChannelTypes.GUILD_FORUM]: ForumChannelRecord.fromServer, [ChannelTypes.GUILD_MEDIA]: ForumChannelRecord.fromServer, [ChannelTypes.GUILD_SPACE]: GuildTextualChannelRecord.fromServer, [ChannelTypes.GUILD_APP]: GuildTextualChannelRecord.fromServer };
-let closure_33 = { [ChannelTypes.DM]: DMChannelRecord, [ChannelTypes.GROUP_DM]: GroupDMChannelRecord, [ChannelTypes.GUILD_TEXT]: GuildTextChannelRecord, [ChannelTypes.GUILD_VOICE]: GuildVoiceChannelRecord, [ChannelTypes.GUILD_STAGE_VOICE]: GuildStageVoiceChannelRecord, [ChannelTypes.GUILD_CATEGORY]: GuildCategoryChannelRecord, [ChannelTypes.GUILD_ANNOUNCEMENT]: GuildAnnouncementChannelRecord, [ChannelTypes.GUILD_STORE]: GuildStoreChannelRecord, [ChannelTypes.ANNOUNCEMENT_THREAD]: ThreadChannelRecord, [ChannelTypes.PUBLIC_THREAD]: ThreadChannelRecord, [ChannelTypes.PRIVATE_THREAD]: ThreadChannelRecord, [ChannelTypes.MEDIA_THREAD]: ThreadChannelRecord, [ChannelTypes.GUILD_DIRECTORY]: GuildDirectoryChannelRecord, [ChannelTypes.GUILD_FORUM]: ForumChannelRecord, [ChannelTypes.GUILD_MEDIA]: ForumChannelRecord, [ChannelTypes.GUILD_SPACE]: GuildSpaceChannelRecord, [ChannelTypes.GUILD_APP]: GuildAppChannelRecord };
+let closure_33 = { [ChannelTypes.DM]: PrivateChannelRecord.fromServer, [ChannelTypes.GROUP_DM]: PrivateChannelRecord.fromServer, [ChannelTypes.GUILD_TEXT]: GuildTextualChannelRecord.fromServer, [ChannelTypes.GUILD_VOICE]: GuildVocalChannelRecord.fromServer, [ChannelTypes.GUILD_STAGE_VOICE]: GuildVocalChannelRecord.fromServer, [ChannelTypes.GUILD_CATEGORY]: GuildTextualChannelRecord.fromServer, [ChannelTypes.GUILD_ANNOUNCEMENT]: GuildTextualChannelRecord.fromServer, [ChannelTypes.GUILD_STORE]: GuildTextualChannelRecord.fromServer, [ChannelTypes.ANNOUNCEMENT_THREAD]: ThreadChannelRecord.fromServer, [ChannelTypes.PUBLIC_THREAD]: ThreadChannelRecord.fromServer, [ChannelTypes.PRIVATE_THREAD]: ThreadChannelRecord.fromServer, [ChannelTypes.MEDIA_THREAD]: ThreadChannelRecord.fromServer, [ChannelTypes.GUILD_DIRECTORY]: GuildTextualChannelRecord.fromServer, [ChannelTypes.GUILD_FORUM]: ForumChannelRecord.fromServer, [ChannelTypes.GUILD_MEDIA]: ForumChannelRecord.fromServer, [ChannelTypes.GUILD_SPACE]: GuildTextualChannelRecord.fromServer, [ChannelTypes.GUILD_APP]: GuildTextualChannelRecord.fromServer };
+let closure_34 = { [ChannelTypes.DM]: DMChannelRecord, [ChannelTypes.GROUP_DM]: GroupDMChannelRecord, [ChannelTypes.GUILD_TEXT]: GuildTextChannelRecord, [ChannelTypes.GUILD_VOICE]: GuildVoiceChannelRecord, [ChannelTypes.GUILD_STAGE_VOICE]: GuildStageVoiceChannelRecord, [ChannelTypes.GUILD_CATEGORY]: GuildCategoryChannelRecord, [ChannelTypes.GUILD_ANNOUNCEMENT]: GuildAnnouncementChannelRecord, [ChannelTypes.GUILD_STORE]: GuildStoreChannelRecord, [ChannelTypes.ANNOUNCEMENT_THREAD]: ThreadChannelRecord, [ChannelTypes.PUBLIC_THREAD]: ThreadChannelRecord, [ChannelTypes.PRIVATE_THREAD]: ThreadChannelRecord, [ChannelTypes.MEDIA_THREAD]: ThreadChannelRecord, [ChannelTypes.GUILD_DIRECTORY]: GuildDirectoryChannelRecord, [ChannelTypes.GUILD_FORUM]: ForumChannelRecord, [ChannelTypes.GUILD_MEDIA]: ForumChannelRecord, [ChannelTypes.GUILD_SPACE]: GuildSpaceChannelRecord, [ChannelTypes.GUILD_APP]: GuildAppChannelRecord };
 let result = size.fileFinishedImporting("records/ChannelRecord.tsx");
 
 export function isGuildSelectableChannelType(arg0) {
@@ -1299,7 +1314,7 @@ export function getAccessPermissions(arg0) {
   let VIEW_CHANNEL;
   const hasItem = "SELECTABLE" !== arg0 && set7.has(arg0);
   if (hasItem) {
-    VIEW_CHANNEL = closure_26;
+    VIEW_CHANNEL = closure_27;
   } else {
     VIEW_CHANNEL = Permissions.VIEW_CHANNEL;
   }
@@ -1309,7 +1324,7 @@ export function getBasicAccessPermissions(arg0) {
   let VIEW_CHANNEL;
   const hasItem = "SELECTABLE" !== arg0 && set7.has(arg0);
   if (hasItem) {
-    VIEW_CHANNEL = closure_27;
+    VIEW_CHANNEL = closure_28;
   } else {
     VIEW_CHANNEL = BasicPermissions.VIEW_CHANNEL;
   }
@@ -1336,7 +1351,7 @@ export { GroupDMChannelRecord };
 export { ThreadChannelRecord };
 export function createChannelRecordFromServer(type, arg1) {
   let GUILD_TEXT = type.type;
-  const tmp = closure_32;
+  const tmp = closure_33;
   if (GUILD_TEXT == null) {
     GUILD_TEXT = ChannelTypes.GUILD_TEXT;
   }
@@ -1351,7 +1366,7 @@ export function createChannelRecordFromInvite(type) {
 }
 export function castChannelRecord(type) {
   let GUILD_TEXT = type.type;
-  const tmp = closure_33;
+  const tmp = closure_34;
   if (GUILD_TEXT == null) {
     GUILD_TEXT = ChannelTypes.GUILD_TEXT;
   }

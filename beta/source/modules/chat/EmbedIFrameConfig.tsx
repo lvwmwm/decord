@@ -1,12 +1,12 @@
-// Module ID: 14806
-// Function ID: 14807
+// Module ID: 15197
+// Function ID: 15198
 // Name: EmbedIFrameConfig
-// Dependencies: [1071, 1382, 2]
+// Dependencies: [1071, 1384, 2]
 // Exports: formatProviderSrc
 
-// Module 14806 (EmbedIFrameConfig)
+// Module 15197 (EmbedIFrameConfig)
 import Constants from "Constants" /* 1071 */;
-import URLUtilsDefault from "URLUtils" /* 1382 */;
+import URLUtilsDefault from "URLUtils" /* 1384 */;
 import size from "module_2" /* 2 */;
 
 function dynamicParams(autoMute) {
@@ -16,10 +16,11 @@ function dynamicParams(autoMute) {
   }
   return { mute };
 }
-const obj = { YOUTUBE: "YouTube", TIKTOK: "TikTok", TWITCH: "Twitch" };
+const obj = { YOUTUBE: "YouTube", TIKTOK: "TikTok", TWITCH: "Twitch", SOUNDCLOUD: "SoundCloud" };
 const obj2 = {};
 obj2[obj.YOUTUBE] = { params: { autoplay: "1", auto_play: "1", pageType: Constants.YOUTUBE_EMBED_PAGE_TYPE }, dynamicParams };
 obj2[obj.TIKTOK] = { params: { utm_source: "discord.gg" } };
+obj2[obj.SOUNDCLOUD] = { params: { auto_play: "true" } };
 const obj5 = {
   stripParams: ["parent"],
   appendParams: { parent: ["discord.co", "discord.com", "discordapp.com", "ptb.discord.com", "canary.discord.com", "localhost"] },

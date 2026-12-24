@@ -1,20 +1,20 @@
-// Module ID: 15137
-// Function ID: 15138
+// Module ID: 15484
+// Function ID: 15485
 // Name: InAppReportsMuteUserElement
-// Dependencies: [32, 19, 5093, 1071, 1081, 21, 504, 5857, 10993, 5621, 8015, 15133, 1113, 10912, 2]
+// Dependencies: [32, 19, 5248, 1071, 1081, 21, 504, 6019, 11426, 5783, 8187, 15480, 1114, 11347, 2]
 // Exports: default
 
-// Module 15137 (InAppReportsMuteUserElement)
+// Module 15484 (InAppReportsMuteUserElement)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5621 */;
-import NicknameUtilsDefault from "NicknameUtils" /* 5857 */;
-import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8015 */;
-import MuteSettingsUtils from "MuteSettingsUtils" /* 10993 */;
+import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5783 */;
+import NicknameUtilsDefault from "NicknameUtils" /* 6019 */;
+import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 8187 */;
+import MuteSettingsUtils from "MuteSettingsUtils" /* 11426 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ChannelStore_mod from "ChannelStore" /* 5093 */;
+import ChannelStore_mod from "ChannelStore" /* 5248 */;
 import size from "module_2" /* 2 */;
 
 let ChannelStore = ChannelStore_mod;

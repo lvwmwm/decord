@@ -1,18 +1,18 @@
-// Module ID: 8310
-// Function ID: 8311
+// Module ID: 8477
+// Function ID: 8478
 // Name: SearchMessageStore
-// Dependencies: [502, 5093, 5186, 1071, 5915, 6170, 5188, 504, 572, 2]
+// Dependencies: [502, 5248, 5338, 1071, 6076, 6333, 5340, 504, 572, 2]
 
-// Module 8310 (SearchMessageStore)
+// Module 8477 (SearchMessageStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
-import ReactionUtils from "ReactionUtils" /* 5188 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5915 */;
-import MessageRecordUtils from "MessageRecordUtils" /* 6170 */;
+import ReactionUtils from "ReactionUtils" /* 5340 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6076 */;
+import MessageRecordUtils from "MessageRecordUtils" /* 6333 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -56,8 +56,8 @@ function handleReaction(reactionType) {
 const ChannelTypes = Constants.ChannelTypes;
 class SearchState {
   constructor() {
-    const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
-    merged[8] = new Set();
+    const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+    merged[9] = new Set();
     new Set();
     return merged;
   }
@@ -84,19 +84,29 @@ class SearchState {
     this.analyticsId = null;
     this.documentsIndexed = 0;
   }
-  handleSearchSuccess(analyticsId, arr) {
+  handleSearchSuccess(contextualProperties, arr) {
+    let cursor;
+    let documentsIndexed;
+    let doingHistoricalIndex;
+    let totalResults;
     const self = this;
+    contextualProperties = contextualProperties.contextualProperties;
     let items;
     let items1;
-    this.analyticsId = analyticsId.analyticsId;
-    this.isFetching = false;
-    this.isIndexing = false;
-    this.isInitialFetchComplete = true;
-    this.isHistoricalIndexing = analyticsId.doingHistoricalIndex;
-    this.error = null;
-    ({ documentsIndexed: this.documentsIndexed, cursor: this.cursor } = analyticsId);
-    let messages = this.messages;
-    const totalResults = analyticsId.totalResults;
+    this.analyticsId = contextualProperties.analyticsId;
+    ({ cursor, totalResults, doingHistoricalIndex, documentsIndexed } = contextualProperties);
+    if (contextualProperties == null) {
+      contextualProperties = null;
+    }
+    self.contextualProperties = contextualProperties;
+    self.isFetching = false;
+    self.isIndexing = false;
+    self.isInitialFetchComplete = true;
+    self.isHistoricalIndexing = doingHistoricalIndex;
+    self.error = null;
+    self.documentsIndexed = documentsIndexed;
+    self.cursor = cursor;
+    let messages = self.messages;
     if (messages == null) {
       messages = [];
     }
@@ -138,11 +148,11 @@ class SearchMessageStore extends Store {
     if (value == null) {
       const self = this;
       if (typeof SearchState === "function") {
-        const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+        const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
         const _Set = Set;
         const self2 = this;
         const self3 = this;
-        merged[8] = new Set();
+        merged[9] = new Set();
         value = merged;
         set = new Set();
       } else {
@@ -151,16 +161,34 @@ class SearchMessageStore extends Store {
     }
     return value.totalResults;
   }
+  getContextualProperties(arg0) {
+    let value = map.get(arg0);
+    if (value == null) {
+      const self = this;
+      if (typeof SearchState === "function") {
+        const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+        const _Set = Set;
+        const self2 = this;
+        const self3 = this;
+        merged[9] = new Set();
+        value = merged;
+        set = new Set();
+      } else {
+        throw new TypeError("Trying to call a non-function");
+      }
+    }
+    return value.contextualProperties;
+  }
   getIsInitialFetchComplete(arg0) {
     let value = map.get(arg0);
     if (value == null) {
       const self = this;
       if (typeof SearchState === "function") {
-        const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+        const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
         const _Set = Set;
         const self2 = this;
         const self3 = this;
-        merged[8] = new Set();
+        merged[9] = new Set();
         value = merged;
         set = new Set();
       } else {
@@ -174,11 +202,11 @@ class SearchMessageStore extends Store {
     if (value == null) {
       const self = this;
       if (typeof SearchState === "function") {
-        const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+        const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
         const _Set = Set;
         const self2 = this;
         const self3 = this;
-        merged[8] = new Set();
+        merged[9] = new Set();
         value = merged;
         set = new Set();
       } else {
@@ -192,11 +220,11 @@ class SearchMessageStore extends Store {
     if (value == null) {
       const self = this;
       if (typeof SearchState === "function") {
-        const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+        const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
         const _Set = Set;
         const self2 = this;
         const self3 = this;
-        merged[8] = new Set();
+        merged[9] = new Set();
         value = merged;
         set = new Set();
       } else {
@@ -210,11 +238,11 @@ class SearchMessageStore extends Store {
     if (value == null) {
       const self = this;
       if (typeof SearchState === "function") {
-        const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+        const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
         const _Set = Set;
         const self2 = this;
         const self3 = this;
-        merged[8] = new Set();
+        merged[9] = new Set();
         value = merged;
         set = new Set();
       } else {
@@ -228,11 +256,11 @@ class SearchMessageStore extends Store {
     if (value == null) {
       const self = this;
       if (typeof SearchState === "function") {
-        const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+        const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
         const _Set = Set;
         const self2 = this;
         const self3 = this;
-        merged[8] = new Set();
+        merged[9] = new Set();
         value = merged;
         set = new Set();
       } else {
@@ -246,11 +274,11 @@ class SearchMessageStore extends Store {
     if (value == null) {
       const self = this;
       if (typeof SearchState === "function") {
-        const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+        const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
         const _Set = Set;
         const self2 = this;
         const self3 = this;
-        merged[8] = new Set();
+        merged[9] = new Set();
         value = merged;
         set = new Set();
       } else {
@@ -264,11 +292,11 @@ class SearchMessageStore extends Store {
     if (value == null) {
       const self = this;
       if (typeof SearchState === "function") {
-        const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+        const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
         const _Set = Set;
         const self2 = this;
         const self3 = this;
-        merged[8] = new Set();
+        merged[9] = new Set();
         value = merged;
         set = new Set();
       } else {
@@ -282,11 +310,11 @@ class SearchMessageStore extends Store {
     if (value == null) {
       const self = this;
       if (typeof SearchState === "function") {
-        const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+        const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
         const _Set = Set;
         const self2 = this;
         const self3 = this;
-        merged[8] = new Set();
+        merged[9] = new Set();
         value = merged;
         set = new Set();
       } else {
@@ -300,11 +328,11 @@ class SearchMessageStore extends Store {
     if (value == null) {
       const self = this;
       if (typeof SearchState === "function") {
-        const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+        const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
         const _Set = Set;
         const self2 = this;
         const self3 = this;
-        merged[8] = new Set();
+        merged[9] = new Set();
         value = merged;
         set = new Set();
       } else {
@@ -327,11 +355,11 @@ let obj = {
       if (value == null) {
         const self = this;
         if (typeof SearchState === "function") {
-          const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+          const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
           const _Set = Set;
           const self2 = this;
           const self3 = this;
-          merged[8] = new Set();
+          merged[9] = new Set();
           value = merged;
           set = new Set();
         } else {
@@ -350,11 +378,11 @@ let obj = {
       if (value == null) {
         const self = this;
         if (typeof SearchState === "function") {
-          const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+          const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
           const _Set = Set;
           const self2 = this;
           const self3 = this;
-          merged[8] = new Set();
+          merged[9] = new Set();
           value = merged;
           set = new Set();
         } else {
@@ -386,11 +414,11 @@ let obj = {
       if (value == null) {
         const self = this;
         if (typeof SearchState === "function") {
-          const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+          const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
           const _Set = Set;
           const self2 = this;
           const self3 = this;
-          merged[8] = new Set();
+          merged[9] = new Set();
           value = merged;
           set = new Set();
         } else {
@@ -408,11 +436,11 @@ let obj = {
       if (value == null) {
         const self = this;
         if (typeof SearchState === "function") {
-          const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
+          const merged = Object.assign({ isIndexing: false, isHistoricalIndexing: false, isFetching: false, analyticsId: null, contextualProperties: null, error: null, messages: null, documentsIndexed: 0, totalResults: null, messageIds: null, isInitialFetchComplete: false, cursor: null });
           const _Set = Set;
           const self2 = this;
           const self3 = this;
-          merged[8] = new Set();
+          merged[9] = new Set();
           value = merged;
           set = new Set();
         } else {

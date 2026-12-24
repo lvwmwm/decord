@@ -1,24 +1,24 @@
-// Module ID: 17243
-// Function ID: 17244
+// Module ID: 17666
+// Function ID: 17667
 // Name: QuestDockGestureContext
-// Dependencies: [19, 17240, 6106, 17242, 21, 7444, 1500, 1659, 17244, 1634, 17241, 13022, 2]
+// Dependencies: [19, 17663, 6269, 17665, 21, 7607, 1503, 1662, 17667, 1637, 17664, 13485, 2]
 
-// Module 17243 (QuestDockGestureContext)
+// Module 17666 (QuestDockGestureContext)
 import Fragment from "Fragment" /* 21 */;
-import QuestConstants from "QuestConstants" /* 6106 */;
-import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 13022 */;
-import QuestDockConstants from "QuestDockConstants" /* 17242 */;
+import QuestConstants from "QuestConstants" /* 6269 */;
+import subscribeToWindowDimensionsDefault from "subscribeToWindowDimensions" /* 13485 */;
+import QuestDockConstants from "QuestDockConstants" /* 17665 */;
 import react from "react" /* 19 */;
-import QuestDockStore from "QuestDockStore" /* 17240 */;
+import QuestDockStore from "QuestDockStore" /* 17663 */;
 import "ReanimatedHelperTypes";
-import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7444 */;
+import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7607 */;
 import size_mod from "module_2" /* 2 */;
 
 let ReanimatedHelperTypes;
 const QuestDockMode = QuestConstants.QuestDockMode;
 const height = QuestDockConstants.QUEST_DOCK_COLLAPSED_HEIGHT;
 const jsx = Fragment.jsx;
-const obj = { questDockWrapperSpecs: ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0, x: 0, y: 0, prevDeltaY: 0 }), windowDimensions: ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0, maxContentHeight: 0, landscape: false }), activeQuestDockMode: ReanimatedHelperTypes.createFakeSharedValue(QuestDockMode.COLLAPSED), minExpandedContentHeight: ReanimatedHelperTypes.createFakeSharedValue(0) };
+const obj = { questDockWrapperSpecs: ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0, x: 0, y: 0, prevDeltaY: 0 }), windowDimensions: ReanimatedHelperTypes.createFakeSharedValue({ width: 0, height: 0, maxContentHeight: 0, landscape: false }), activeQuestDockMode: ReanimatedHelperTypes.createFakeSharedValue(QuestDockMode.COLLAPSED), minExpandedContentHeight: ReanimatedHelperTypes.createFakeSharedValue(0), contentScrollOffset: ReanimatedHelperTypes.createFakeSharedValue(null), panGestureRef: { current: "isArray" } };
 const createContext = react.createContext;
 ReanimatedHelperTypes = ReanimatedHelperTypes_mod;
 const context = createContext(obj);
@@ -29,12 +29,12 @@ const memoResult = react.memo(function QuestDockGestureContextProviderInner(chil
   let sharedValue;
   let sharedValue2;
   let sharedValue3;
+  let sharedValue4;
   let creativeId = children.creativeId;
   const expandedHeight = children.expandedHeight;
   size = sharedValue3.useMemo(sharedValue(sharedValue2[6]).getWindowDimensions, []);
   const size1 = { width: size.width, height: size.height, landscape: size.width > size.height, maxContentHeight: size.height };
   const obj2 = sharedValue(sharedValue2[7]);
-  const tmp2 = sharedValue;
   sharedValue = obj2.useSharedValue(size1);
   const obj4 = sharedValue(sharedValue2[8]);
   const youBarHorizontalMargin = obj4.useYouBarHorizontalMargin();
@@ -49,15 +49,17 @@ const memoResult = react.memo(function QuestDockGestureContextProviderInner(chil
   const useSharedValue2 = sharedValue(sharedValue2[7]).useSharedValue;
   sharedValue(sharedValue2[7]);
   const isSoftDismissed = sharedValue(sharedValue2[10]).isSoftDismissed;
-  const getQuestDockSoftDismissedAt = QuestDockStore.getQuestDockSoftDismissedAt;
+  const getQuestDockSoftDismissedAt = sharedValue4.getQuestDockSoftDismissedAt;
   sharedValue(sharedValue2[10]);
-  const tmp3 = sharedValue2;
   if (creativeId == null) {
     creativeId = null;
   }
   sharedValue2 = useSharedValue2(isSoftDismissed(getQuestDockSoftDismissedAt(creativeId)) ? tmp12.SOFT_DISMISSED : tmp12.COLLAPSED);
-  const tmp2Result = tmp2(tmp3[7]);
+  const tmp2Result = sharedValue(sharedValue2[7]);
   sharedValue3 = tmp2Result.useSharedValue(expandedHeight);
+  const tmp2Result2 = sharedValue(sharedValue2[7]);
+  sharedValue4 = tmp2Result2.useSharedValue(null);
+  const panGestureRef = obj.useRef(undefined);
   const items = [sharedValue];
   const effect = obj.useEffect(() => subscribeToWindowDimensionsDefault((arg0) => {
     let width;
@@ -65,8 +67,8 @@ const memoResult = react.memo(function QuestDockGestureContextProviderInner(chil
     size = { width, height, landscape: width > height, maxContentHeight: height };
     const result = sharedValue.set(size);
   }), items);
-  const items1 = [sharedValue, sharedValue1, sharedValue2, sharedValue3];
-  return <context.Provider value={sharedValue3.useMemo(() => ({ windowDimensions: sharedValue, questDockWrapperSpecs: sharedValue1, activeQuestDockMode: sharedValue2, minExpandedContentHeight: sharedValue3 }), items1)}>{arg0.children}</context.Provider>;
+  const items1 = [sharedValue, sharedValue1, sharedValue2, sharedValue3, sharedValue4];
+  return <context.Provider value={sharedValue3.useMemo(() => ({ windowDimensions: sharedValue, questDockWrapperSpecs: sharedValue1, activeQuestDockMode: sharedValue2, minExpandedContentHeight: sharedValue3, contentScrollOffset: sharedValue4, panGestureRef }), items1)}>{arg0.children}</context.Provider>;
 });
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockGestureContext.tsx");

@@ -1,25 +1,25 @@
-// Module ID: 14215
-// Function ID: 14216
+// Module ID: 14598
+// Function ID: 14599
 // Name: PremiumSubscriptionPricingUpsell
-// Dependencies: [32, 19, 17, 2196, 1389, 2184, 2185, 6040, 1071, 1391, 21, 5244, 504, 2180, 10364, 10260, 8621, 5762, 1381, 6031, 6030, 1113, 2031, 2]
+// Dependencies: [32, 19, 17, 2199, 1392, 2187, 2188, 6202, 1071, 1394, 21, 5396, 504, 2183, 10558, 10455, 8791, 5923, 1383, 6192, 6191, 1114, 2034, 2]
 // Exports: default
 
-// Module 14215 (PremiumSubscriptionPricingUpsell)
+// Module 14598 (PremiumSubscriptionPricingUpsell)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import intl6 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useSubscriptionPlansLoaded from "useSubscriptionPlansLoaded" /* 10364 */;
+import intl6 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import useSubscriptionPlansLoaded from "useSubscriptionPlansLoaded" /* 10558 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
-import UserStore from "UserStore" /* 1389 */;
-import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2184 */;
-import SubscriptionStore from "SubscriptionStore" /* 2185 */;
-import IAPStore from "IAPStore" /* 6040 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
+import UserStore from "UserStore" /* 1392 */;
+import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2187 */;
+import SubscriptionStore from "SubscriptionStore" /* 2188 */;
+import IAPStore from "IAPStore" /* 6202 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -65,7 +65,7 @@ function PricingSubheadingCopy() {
   let tmp16;
   let tmp2Result17;
   let tmp2Result18;
-  const f107878 = () => {
+  const f110187 = () => {
     const items = [IAPStore.getProduct(closure_0(str3[16]).ProductIds.PREMIUM_GUILD_1_MONTHLY), IAPStore.getProduct(closure_0(str3[16]).ProductIds.PREMIUM_TIER_2_MONTHLY), IAPStore.getProduct(closure_0(str3[16]).ProductIds.PREMIUM_TIER_2_PREMIUM_GUILD_1_MONTHLY), IAPStore.getProduct(closure_0(str3[16]).ProductIds.PREMIUM_TIER_2_YEARLY), IAPStore.getProduct(closure_0(str3[16]).ProductIds.PREMIUM_TIER_2_PREMIUM_GUILD_1_YEARLY)];
     return items;
   };
@@ -101,8 +101,8 @@ function PricingSubheadingCopy() {
   }, []);
   const items4 = [IAPStore];
   const obj7 = require("get initialized");
-  [tmp12, tmp13, tmp14, tmp15, tmp16] = str2(obj7.useStateFromStoresArray(items4, f107878), 5);
-  str2(obj7.useStateFromStoresArray(items4, f107878), 5);
+  [tmp12, tmp13, tmp14, tmp15, tmp16] = str2(obj7.useStateFromStoresArray(items4, f110187), 5);
+  str2(obj7.useStateFromStoresArray(items4, f110187), 5);
   const obj8 = IAPStore;
   if (stateFromStores2 == null) {
     stateFromStores2 = closure_13[constants.PREMIUM_MONTH_GUILD];

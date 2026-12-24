@@ -4,4 +4,4 @@
 
 // Module 1325
 
-export default Math.min;
+export default Math.floor;

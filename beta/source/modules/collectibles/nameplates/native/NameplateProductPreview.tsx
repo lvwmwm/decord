@@ -1,22 +1,22 @@
-// Module ID: 14853
-// Function ID: 14854
+// Module ID: 15246
+// Function ID: 15247
 // Name: NameplateProductPreview
-// Dependencies: [19, 17, 5245, 21, 5244, 575, 8728, 2115, 1113, 5762, 5789, 8735, 8903, 8723, 504, 5299, 6547, 10470, 10471, 1188, 10678, 6857, 2]
+// Dependencies: [19, 17, 5397, 21, 5396, 575, 8904, 2118, 1114, 5923, 5950, 8922, 8903, 8905, 504, 5596, 6710, 10664, 10665, 1189, 10871, 7020, 2]
 // Exports: default
 
-// Module 14853 (NameplateProductPreview)
+// Module 15246 (NameplateProductPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import utils from "utils" /* 2115 */;
-import LinearGradientDefault from "LinearGradient" /* 5789 */;
-import TableRow2 from "TableRow" /* 6857 */;
-import useShopProductItems from "useShopProductItems" /* 8728 */;
+import intl4 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import utils from "utils" /* 2118 */;
+import LinearGradientDefault from "LinearGradient" /* 5950 */;
+import TableRow2 from "TableRow" /* 7020 */;
+import useShopProductItems from "useShopProductItems" /* 8904 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -62,7 +62,7 @@ function NameplateUser(arg0) {
   }
   const items1 = [currentUser, tmp5Result, stateFromStores];
   const icon = react.useMemo(() => {
-    const obj = { user: currentUser, guildId: "Array", size: native.AvatarSizes.NORMAL, avatarDecoration, animate: !stateFromStores, autoStatusCutout: "I", "aria-hidden": false };
+    const obj = { user: currentUser, guildId: "Array", size: native.AvatarSizes.NORMAL, avatarDecoration, animate: !stateFromStores, autoStatusCutout: "(function normalizeBodyPure_Pnpm_bodyJs4(body){let[TEXT_CONTENT_TYPE,FORM_CONTENT_TYPE,BYTES_CONTENT_TYPE,viewToBuffer]=this.__closure;if(body==null)return undefined;if(typeof body==='string')return{bodyString:body,contentType:TEXT_CONTENT_TYPE};if(typeof body==='object'&&body!==null&&typeof body.toString==='function'&&Object.prototype.toString.call(body)==='[object URLSearchParams]'){return{bodyString:body.toString(),contentType:FORM_CONTENT_TYPE};}if(typeof ArrayBuffer!=='undefined'&&Object.prototype.toString.call(body)==='[object ArrayBuffer]'){return{bodyBytes:body,contentType:BYTES_CONTENT_TYPE};}if(ArrayBuffer.isView(body)){return{bodyBytes:viewToBuffer(body),contentType:BYTES_CONTENT_TYPE};}throw new Error('Unsupported body type for nitro fetch worklet (FormData is not available in worklets)');})", "aria-hidden": "(function normalizeBody_Pnpm_bodyJs3(body){let[TEXT_CONTENT_TYPE,isFormData,serializeFormData,URLSearchParams,FORM_CONTENT_TYPE,BYTES_CONTENT_TYPE,viewToBuffer]=this.__closure;if(body==null)return undefined;if(typeof body==='string')return{bodyString:body,contentType:TEXT_CONTENT_TYPE};if(isFormData(body)){return{bodyFormData:serializeFormData(body)};}if(body instanceof URLSearchParams)return{bodyString:body.toString(),contentType:FORM_CONTENT_TYPE};if(typeof ArrayBuffer!=='undefined'&&body instanceof ArrayBuffer)return{bodyBytes:body,contentType:BYTES_CONTENT_TYPE};if(ArrayBuffer.isView(body)){return{bodyBytes:viewToBuffer(body),contentType:BYTES_CONTENT_TYPE};}throw new Error('Unsupported body type for nitro fetch');})" };
     const Avatar = native.Avatar;
     return metroRequire(Avatar, obj);
   }, items1);
@@ -120,14 +120,14 @@ export default function NameplateProductPreview(arg0) {
   let tmp6 = null;
   if (null != nameplateData) {
     const obj4 = { style: tmp.container, pointerEvents: "box-none", accessibilityLabel: intl.formatToPlainString(intl4.t.YJig7C, obj5), accessibilityRole: "image", accessible: true, children: items3 };
-    intl = tmp2(1113).intl;
+    intl = tmp2(1114).intl;
     obj5 = { a11y_text: nameplateData.imgAlt };
     const obj6 = { style: tmp.memberListContainer, children: items };
     const obj7 = { user: nameplateSampleUsers.mallow, end: true };
     items = [metroRequire(PlaceholderUser, obj7), , , , , , ];
     const obj8 = { maxFontSizeMultiplier: 2, variant: "body-sm/semibold", accessibilityRole: "header", color: "interactive-text-default", style: tmp.memberListTitle, children: items1 };
-    const Text = tmp2(5762).Text;
-    const intl2 = tmp2(1113).intl;
+    const Text = tmp2(5923).Text;
+    const intl2 = tmp2(1114).intl;
     items1 = [intl2.string(intl4.t["yzW/fZ"]), " \u2014 3"];
     items[1] = metroImportDefault(Text, obj8);
     const obj9 = { user: nameplateSampleUsers.phibi, start: true };
@@ -137,8 +137,8 @@ export default function NameplateProductPreview(arg0) {
     const obj11 = { user: nameplateSampleUsers.locke, end: true };
     items[4] = metroRequire(PlaceholderUser, obj11);
     const obj12 = { maxFontSizeMultiplier: 2, variant: "body-sm/semibold", accessibilityRole: "header", color: "interactive-text-default", style: tmp.memberListTitle, children: items2 };
-    const Text2 = tmp2(5762).Text;
-    const intl3 = tmp2(1113).intl;
+    const Text2 = tmp2(5923).Text;
+    const intl3 = tmp2(1114).intl;
     items2 = [intl3.string(intl4.t["NG43/6"]), " \u2014 12"];
     items[5] = metroImportDefault(Text2, obj12);
     const obj13 = { user: nameplateSampleUsers.boom, start: true };

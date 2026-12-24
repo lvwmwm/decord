@@ -1,20 +1,20 @@
-// Module ID: 20284
-// Function ID: 20285
+// Module ID: 20612
+// Function ID: 20613
 // Name: MediaPlaybackPanelController
-// Dependencies: [32, 19, 5245, 5092, 8005, 16524, 5437, 11692, 21, 1659, 1634, 20070, 16523, 504, 20285, 2]
+// Dependencies: [32, 19, 5397, 5247, 8177, 16953, 5580, 12112, 21, 1662, 1637, 20397, 16952, 504, 20613, 2]
 // Exports: default
 
-// Module 20284 (MediaPlaybackPanelController)
+// Module 20612 (MediaPlaybackPanelController)
 import Fragment from "Fragment" /* 21 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5437 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11692 */;
-import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16523 */;
-import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16524 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5580 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12112 */;
+import MediaPlayerManagerDefault from "MediaPlayerManager" /* 16952 */;
+import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16953 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import AccessibilityStore_mod from "AccessibilityStore" /* 5245 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
-import VoicePanelStore from "VoicePanelStore" /* 8005 */;
+import AccessibilityStore_mod from "AccessibilityStore" /* 5397 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
+import VoicePanelStore from "VoicePanelStore" /* 8177 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -24,14 +24,17 @@ const MediaPlaybackPanelModes = MediaPlaybackPanelConstants.MediaPlaybackPanelMo
 const ActivityPanelModes = ActivityPanelConstants.ActivityPanelModes;
 const MorphablePanelModes = MorphablePanelConstants.MorphablePanelModes;
 const jsx = Fragment.jsx;
-let closure_12 = { code: "(function MediaPlaybackPanelControllerTsx1(){let[mode,MediaPlaybackPanelModes,MorphablePanelModes]=this.__closure;switch(mode.get()){case MediaPlaybackPanelModes.PIP:{return MorphablePanelModes.PIP;}default:{return MorphablePanelModes.UNDEFINED;}}})" };
+let closure_12 = { code: "(function MediaPlaybackPanelControllerTsx1(){let[mode,workletMediaPlaybackPanelModesPip,workletMorphablePanelModesPip,workletMorphablePanelModesUndefined]=this.__closure;switch(mode.get()){case workletMediaPlaybackPanelModesPip:{return workletMorphablePanelModesPip;}default:{return workletMorphablePanelModesUndefined;}}})" };
 let result = size.fileFinishedImporting("modules/media_panel/native/MediaPlaybackPanelController.tsx");
 
 export default function MediaPlaybackPanelController(children) {
+  let PIP2;
+  let UNDEFINED;
   let pipAvoidanceSpecs;
   let tmp10;
   let tmp11;
   let tmp12;
+  let tmp13;
   let tmp9;
   let sharedValue;
   let derivedValue;
@@ -75,40 +78,37 @@ export default function MediaPlaybackPanelController(children) {
   const sharedValue4 = obj7.useSharedValue(true);
   const obj8 = sharedValue(sharedValue1[9]);
   const sharedValue5 = obj8.useSharedValue(0);
-  const items1 = [setMode, sharedValue, sharedValue6, dismissToPipGestureRef];
+  const PIP = sharedValue6.PIP;
+  ({ PIP: PIP2, UNDEFINED } = dismissToPipGestureRef);
+  const items1 = [setMode, sharedValue, PIP, PIP2, UNDEFINED];
   let c0;
   let c1;
   let c2;
-  [tmp9, tmp10, tmp11, tmp12] = items1;
+  let c3;
+  [tmp9, tmp10, tmp11, tmp12, tmp13] = items1;
   const obj9 = sharedValue(sharedValue1[9]);
   class MediaPlaybackPanelControllerTsx1 {
     constructor() {
-      let UNDEFINED;
-      if (_undefined.get() === _undefined2.PIP) {
-        UNDEFINED = _undefined3.PIP;
-      } else {
-        UNDEFINED = _undefined3.UNDEFINED;
-      }
-      return UNDEFINED;
+      return _undefined.get() === c1 ? c2 : c3;
     }
   }
-  const items2 = [tmp10, tmp11, tmp12];
+  const items2 = [tmp10, tmp11, tmp12, tmp13];
   MediaPlaybackPanelControllerTsx1.__closure = items2;
-  MediaPlaybackPanelControllerTsx1.__workletHash = 13130636479883;
+  MediaPlaybackPanelControllerTsx1.__workletHash = 5977146828727;
   MediaPlaybackPanelControllerTsx1.__initData = tmp9;
   derivedValue = obj9.useDerivedValue(MediaPlaybackPanelControllerTsx1);
-  const tmp14 = derivedValue(tmp2[10])();
-  const tmp15 = derivedValue(tmp2[11])(tmp14);
+  const tmp15 = derivedValue(tmp2[10])();
+  const tmp16 = derivedValue(tmp2[11])(tmp15);
   const tmpResult = tmp(tmp2[9]);
   sharedValue6 = tmpResult.useSharedValue(false);
-  AccessibilityStore = tmp15;
+  AccessibilityStore = tmp16;
   const tmpResult3 = tmp(tmp2[9]);
   wrapperOffset = tmpResult3.useSharedValue({ x: 0, y: 0, gestureActive: false });
   dismissToPipGestureRef = value.useRef(undefined);
-  const tmp17 = sharedValue3(value.useState(sharedValue.get()), 2);
-  first = tmp17[0];
-  setMode = tmp19;
-  const items3 = [first, tmp17[1]];
+  const tmp18 = sharedValue3(value.useState(sharedValue.get()), 2);
+  first = tmp18[0];
+  setMode = tmp20;
+  const items3 = [first, tmp18[1]];
   dismissPanel = value.useCallback(() => {
     let flag = first === MediaPlaybackPanelModes.PIP;
     if (flag) {
@@ -119,12 +119,12 @@ export default function MediaPlaybackPanelController(children) {
     }
     return flag;
   }, items3);
-  const tmp20 = sharedValue4((voicePanelsPIP) => voicePanelsPIP.voicePanelsPIP.size > 0);
-  closure_14 = tmp20;
+  const tmp21 = sharedValue4((voicePanelsPIP) => voicePanelsPIP.voicePanelsPIP.size > 0);
+  closure_14 = tmp21;
   const items4 = [sharedValue5];
   const tmpResult4 = tmp(tmp2[13]);
   stateFromStores = tmpResult4.useStateFromStores(items4, () => sharedValue5.getActivityPanelMode() === wrapperOffset.PIP);
-  const items5 = [sharedValue4, tmp20, stateFromStores];
+  const items5 = [sharedValue4, tmp21, stateFromStores];
   const layoutEffect = value.useLayoutEffect(() => {
     let tmp2 = !closure_14;
     set = sharedValue4.set;

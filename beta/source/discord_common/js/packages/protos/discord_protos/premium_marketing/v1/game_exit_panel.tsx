@@ -1,13 +1,13 @@
-// Module ID: 9677
-// Function ID: 9678
+// Module ID: 9868
+// Function ID: 9869
 // Name: game_exit_panel
-// Dependencies: [32, 1198, 9641, 9643, 9645, 2]
+// Dependencies: [32, 1199, 9832, 9834, 9836, 2]
 
-// Module 9677 (game_exit_panel)
-import _mod1198 from "module_1198" /* 1198 */;
-import localized_string from "localized_string" /* 9641 */;
-import cta_button from "cta_button" /* 9643 */;
-import theme_aware_asset from "theme_aware_asset" /* 9645 */;
+// Module 9868 (game_exit_panel)
+import _mod1199 from "module_1199" /* 1199 */;
+import localized_string from "localized_string" /* 9832 */;
+import cta_button from "cta_button" /* 9834 */;
+import theme_aware_asset from "theme_aware_asset" /* 9836 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -21,7 +21,7 @@ const T2 = function T() {
 const T3 = function T() {
   return require("theme_aware_asset").ThemeAwareAsset;
 };
-const MessageType = _mod1198.MessageType;
+const MessageType = _mod1199.MessageType;
 class GameExitPanel$Type extends MessageType {
   constructor() {
     const items = [{ no: 6, name: "trigger_application_id", kind: "scalar", T: 9 }, { no: 2, name: "body_localized", kind: "message", T: T2 }, { no: 3, name: "body", kind: "scalar", T: 9 }, , ];
@@ -40,9 +40,9 @@ class GameExitPanel$Type extends MessageType {
     const obj = { triggerApplicationId: "", body: "" };
     const _Object = Object;
     const obj2 = { enumerable: false, value: this };
-    _Object.defineProperty(obj, _mod1198.MESSAGE_TYPE, obj2);
+    _Object.defineProperty(obj, _mod1199.MESSAGE_TYPE, obj2);
     if (undefined !== partialSettings) {
-      const tmpResult = _mod1198;
+      const tmpResult = _mod1199;
       const result = tmpResult.reflectionMergePartial(this, obj, partialSettings);
     }
     return obj;
@@ -90,7 +90,7 @@ class GameExitPanel$Type extends MessageType {
             let skipResult = pos.skip(tmp6);
             if (false !== onRead) {
               if (true === onRead) {
-                onRead = _mod1198.UnknownFieldHandler.onRead;
+                onRead = _mod1199.UnknownFieldHandler.onRead;
               }
               let onReadResult = onRead(self.typeName, obj, tmp5, tmp6, skipResult);
             }
@@ -102,26 +102,26 @@ class GameExitPanel$Type extends MessageType {
   }
   internalBinaryWrite(triggerApplicationId, tag, writeUnknownFields) {
     if ("" !== triggerApplicationId.triggerApplicationId) {
-      const tagResult = tag.tag(6, _mod1198.WireType.LengthDelimited);
+      const tagResult = tag.tag(6, _mod1199.WireType.LengthDelimited);
       tagResult.string(triggerApplicationId.triggerApplicationId);
     }
     if (triggerApplicationId.bodyLocalized) {
       const LocalizedString = localized_string.LocalizedString;
       internalBinaryWrite = LocalizedString.internalBinaryWrite;
       const bodyLocalized = triggerApplicationId.bodyLocalized;
-      const tagResult1 = tag.tag(2, _mod1198.WireType.LengthDelimited);
+      const tagResult1 = tag.tag(2, _mod1199.WireType.LengthDelimited);
       const internalBinaryWriteResult = internalBinaryWrite(bodyLocalized, tagResult1.fork(), writeUnknownFields);
       const joined = internalBinaryWriteResult.join();
     }
     if ("" !== triggerApplicationId.body) {
-      const tagResult2 = tag.tag(3, _mod1198.WireType.LengthDelimited);
+      const tagResult2 = tag.tag(3, _mod1199.WireType.LengthDelimited);
       tagResult2.string(triggerApplicationId.body);
     }
     if (triggerApplicationId.cta) {
       const CTAButton = cta_button.CTAButton;
       internalBinaryWrite2 = CTAButton.internalBinaryWrite;
       const cta = triggerApplicationId.cta;
-      const tagResult3 = tag.tag(4, _mod1198.WireType.LengthDelimited);
+      const tagResult3 = tag.tag(4, _mod1199.WireType.LengthDelimited);
       const internalBinaryWrite2Result = internalBinaryWrite2(cta, tagResult3.fork(), writeUnknownFields);
       const joined1 = internalBinaryWrite2Result.join();
     }
@@ -129,14 +129,14 @@ class GameExitPanel$Type extends MessageType {
       const ThemeAwareAsset = theme_aware_asset.ThemeAwareAsset;
       internalBinaryWrite3 = ThemeAwareAsset.internalBinaryWrite;
       const image = triggerApplicationId.image;
-      const tagResult4 = tag.tag(5, _mod1198.WireType.LengthDelimited);
+      const tagResult4 = tag.tag(5, _mod1199.WireType.LengthDelimited);
       const internalBinaryWrite3Result = internalBinaryWrite3(image, tagResult4.fork(), writeUnknownFields);
       const joined2 = internalBinaryWrite3Result.join();
     }
     let onWrite = writeUnknownFields.writeUnknownFields;
     if (false !== onWrite) {
       if (1 == onWrite) {
-        onWrite = _mod1198.UnknownFieldHandler.onWrite;
+        onWrite = _mod1199.UnknownFieldHandler.onWrite;
       }
       const self = this;
       onWrite(this.typeName, triggerApplicationId, tag);

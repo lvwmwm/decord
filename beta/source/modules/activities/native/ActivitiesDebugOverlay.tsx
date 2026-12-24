@@ -1,20 +1,20 @@
-// Module ID: 20184
-// Function ID: 20185
+// Module ID: 20512
+// Function ID: 20513
 // Name: ActivitiesDebugOverlay
-// Dependencies: [19, 17, 21, 5244, 5241, 575, 16409, 16410, 1113, 1634, 5762, 2]
+// Dependencies: [19, 17, 21, 5396, 5393, 575, 16850, 16851, 1114, 1637, 5923, 2]
 // Exports: default
 
-// Module 20184 (ActivitiesDebugOverlay)
+// Module 20512 (ActivitiesDebugOverlay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl6 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useThermalStateDefault from "useThermalState" /* 16409 */;
-import ThermalStates from "ThermalStates" /* 16410 */;
+import intl6 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import useThermalStateDefault from "useThermalState" /* 16850 */;
+import ThermalStates from "ThermalStates" /* 16851 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import ColorUtils_mod from "ColorUtils" /* 5241 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import ColorUtils_mod from "ColorUtils" /* 5393 */;
 import size from "module_2" /* 2 */;
 
 let ColorUtils;
@@ -22,7 +22,7 @@ let closure_4;
 let hasOwnProperty;
 let rect;
 let tmp2;
-const useSafeAreaInsetsDefault = tmp2(1634);
+const useSafeAreaInsetsDefault = tmp2(1637);
 const View = react_native.View;
 ({ jsxs: closure_4, jsx: hasOwnProperty } = Fragment);
 let createStyles = createStyles_mod;
@@ -44,20 +44,20 @@ export default function ActivitiesDebugOverlay() {
   let str2 = "";
   if (ThermalStates.ThermalStates.UNHANDLED !== tmp4) {
     if (ThermalStates.ThermalStates.NOMINAL === tmp4) {
-      const intl3 = tmp5(1113).intl;
-      str2 = intl3.string(tmp5(1113).t.w403Q0);
+      const intl3 = tmp5(1114).intl;
+      str2 = intl3.string(tmp5(1114).t.w403Q0);
       str = "text-feedback-positive";
     } else if (ThermalStates.ThermalStates.FAIR === tmp4) {
-      const intl2 = tmp5(1113).intl;
-      str2 = intl2.string(tmp5(1113).t.ZNZpLQ);
+      const intl2 = tmp5(1114).intl;
+      str2 = intl2.string(tmp5(1114).t.ZNZpLQ);
       str = "text-feedback-warning";
     } else if (ThermalStates.ThermalStates.SERIOUS === tmp4) {
-      const intl = tmp5(1113).intl;
-      str2 = intl.string(tmp5(1113).t.q6JNEL);
+      const intl = tmp5(1114).intl;
+      str2 = intl.string(tmp5(1114).t.q6JNEL);
       str = "text-feedback-critical";
     } else if (ThermalStates.ThermalStates.CRITICAL === tmp4) {
-      const intl5 = tmp5(1113).intl;
-      str2 = intl5.string(tmp5(1113).t.uoznz8);
+      const intl5 = tmp5(1114).intl;
+      str2 = intl5.string(tmp5(1114).t.uoznz8);
       str = "text-feedback-critical";
     }
   }
@@ -68,8 +68,8 @@ export default function ActivitiesDebugOverlay() {
   items[1] = obj2;
   obj3 = { style: tmp.row, children: items2 };
   const obj4 = { variant: "body-md/normal", color: "text-overlay-light", children: items1 };
-  const Text = tmp5(5762).Text;
-  const intl4 = tmp5(1113).intl;
+  const Text = tmp5(5923).Text;
+  const intl4 = tmp5(1114).intl;
   items1 = [intl4.string(intl6.t.bguoEH), " "];
   items2 = [React3(Text, obj4), hasOwnProperty(Text_Text.Text, { variant: "body-md/normal", color: str, children: str2 })];
   return hasOwnProperty(View, obj);

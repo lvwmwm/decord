@@ -1,21 +1,21 @@
-// Module ID: 14251
-// Function ID: 14252
+// Module ID: 14634
+// Function ID: 14635
 // Name: GiftCodeRow
-// Dependencies: [19, 17, 1071, 21, 5244, 575, 5304, 11850, 5990, 9014, 6990, 5762, 5776, 1113, 14252, 2175, 1188, 2]
+// Dependencies: [19, 17, 1071, 21, 5396, 575, 5429, 12271, 6151, 9204, 7153, 5923, 5937, 1114, 14635, 2178, 1189, 2]
 
-// Module 14251 (GiftCodeRow)
+// Module 14634 (GiftCodeRow)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import native from "native" /* 1188 */;
-import native2 from "native" /* 5304 */;
-import GiftCodeUtils from "GiftCodeUtils" /* 5990 */;
-import showShareActionSheet2 from "showShareActionSheet" /* 9014 */;
-import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 11850 */;
-import copyGiftCodeDefault from "copyGiftCode" /* 14252 */;
+import native from "native" /* 1189 */;
+import native2 from "native" /* 5429 */;
+import GiftCodeUtils from "GiftCodeUtils" /* 6151 */;
+import showShareActionSheet2 from "showShareActionSheet" /* 9204 */;
+import GiftCodeActionCreatorsDefault from "GiftCodeActionCreators" /* 12271 */;
+import copyGiftCodeDefault from "copyGiftCode" /* 14635 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -145,7 +145,7 @@ class GiftCodeRow extends PureComponent {
       const t = tmp7(tmp8[13]).t;
       if (canRevoke) {
         const obj11 = {
-          hours: expiresAt2.diff(require("module_2175")(), "h"),
+          hours: expiresAt2.diff(require("module_2178")(), "h"),
           revokeHook(children, arg1) {
                 let code;
                 let items;
@@ -167,7 +167,7 @@ class GiftCodeRow extends PureComponent {
         const b1BfWD = t.b1BfWD;
         formatResult = format(b1BfWD, obj11);
       } else {
-        const obj12 = { hours: expiresAt.diff(require("module_2175")(), "h") };
+        const obj12 = { hours: expiresAt.diff(require("module_2178")(), "h") };
         expiresAt = giftCode.expiresAt;
         const ltVZcJ = t.ltVZcJ;
         formatResult = format(ltVZcJ, obj12);

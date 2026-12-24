@@ -1,11 +1,11 @@
-// Module ID: 16959
-// Function ID: 16960
+// Module ID: 15775
+// Function ID: 15776
 // Name: useRefreshLinkCodeOnExpiry
-// Dependencies: [19, 7345, 2]
+// Dependencies: [19, 7508, 2]
 // Exports: default
 
-// Module 16959 (useRefreshLinkCodeOnExpiry)
-import useStableCallbackDefault from "useStableCallback" /* 7345 */;
+// Module 15775 (useRefreshLinkCodeOnExpiry)
+import useStableCallbackDefault from "useStableCallback" /* 7508 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

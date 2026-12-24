@@ -1,26 +1,27 @@
-// Module ID: 16403
-// Function ID: 16404
+// Module ID: 16843
+// Function ID: 16844
 // Name: ConjureVoiceSessionCoordinator
-// Dependencies: [5434, 502, 2137, 5449, 1389, 5445, 1071, 5604, 5451, 16404, 5605, 7791, 16405, 1271, 572, 16406, 12, 5602, 16407, 5442, 2]
+// Dependencies: [5577, 502, 2140, 5592, 1392, 5588, 1071, 5752, 5600, 16844, 5585, 16846, 5753, 7959, 1273, 572, 16847, 12, 5750, 16848, 2]
 
-// Module 16403 (ConjureVoiceSessionCoordinator)
+// Module 16843 (ConjureVoiceSessionCoordinator)
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants2 from "Constants" /* 1071 */;
-import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5442 */;
-import SpatialAudioConstants from "SpatialAudioConstants" /* 5604 */;
-import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5605 */;
-import RPCErrorDefault from "RPCError" /* 7791 */;
-import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 16404 */;
-import ConjureVoiceAcoustics from "ConjureVoiceAcoustics" /* 16406 */;
-import ConjureVoiceGeometry from "ConjureVoiceGeometry" /* 16407 */;
-import FramesStore from "FramesStore" /* 5434 */;
+import getChannelIdForEmbeddedSurfaceDefault from "getChannelIdForEmbeddedSurface" /* 5585 */;
+import SpatialAudioConstants from "SpatialAudioConstants" /* 5752 */;
+import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5753 */;
+import RPCErrorDefault from "RPCError" /* 7959 */;
+import validateEmbeddedAppFrame from "validateEmbeddedAppFrame" /* 16844 */;
+import validateConjureAppFrame from "validateConjureAppFrame" /* 16846 */;
+import ConjureVoiceAcoustics from "ConjureVoiceAcoustics" /* 16847 */;
+import ConjureVoiceGeometry from "ConjureVoiceGeometry" /* 16848 */;
+import FramesStore from "FramesStore" /* 5577 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
-import Constants from "Constants" /* 5451 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import UserStore from "UserStore" /* 1392 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
+import Constants from "Constants" /* 5600 */;
 import size from "module_2" /* 2 */;
 
 const validateEmbeddedAppFrameDefault = validateEmbeddedAppFrame;
@@ -29,7 +30,7 @@ let dependencyMap, importDefault, set, user, user_id;
 let closure_12;
 let tmp7;
 let unpackModuleId;
-const AudioActionCreatorsDefault = tmp7(5602);
+const AudioActionCreatorsDefault = tmp7(5750);
 const RPCErrors = Constants2.RPCErrors;
 const authStore = SpatialAudioConstants.SpatialAudioOverrideSource;
 ({ Features: unpackModuleId, MediaEngineContextTypes: closure_12 } = Constants);
@@ -74,18 +75,40 @@ class ConjureVoiceSessionCoordinator {
     return obj;
   }
   getCapabilitiesForSocket(socket) {
+    const self = this;
     const obj = validateEmbeddedAppFrame;
-    const result = obj.validateEmbeddedAppFrameOnAnySurface(socket);
-    return this.getCapabilities();
+    const frame = obj.validateEmbeddedAppFrameOnAnySurface(socket).frame;
+    const connectedRTCConnection = this.getConnectedRTCConnection();
+    const tmp2 = null != connectedRTCConnection && self.canUseVoiceChannel(frame, connectedRTCConnection.channelId);
+    return self.buildCapabilities(tmp2);
   }
   getParticipantsForSession(socket, session_id) {
     return this.getParticipants(this.validateSession(socket, session_id).channelId);
   }
   getCapabilities() {
-    let spatialCapabilities;
-    const obj = { available: true, connected: null != this.getConnectedRTCConnection(), participant_updates: true, binary_speaking: true, spatial: spatialCapabilities };
-    spatialCapabilities = this.getSpatialCapabilities();
+    return this.buildCapabilities(null != this.getConnectedRTCConnection());
+  }
+  buildCapabilities(connected) {
+    const obj = { available: true, connected, participant_updates: true, binary_speaking: true, spatial: this.getSpatialCapabilities() };
     return obj;
+  }
+  canUseVoiceChannel(frame, channelId) {
+    let tmp2 = getChannelIdForEmbeddedSurfaceDefault(frame.surface) === channelId;
+    if (!tmp2) {
+      const obj = validateConjureAppFrame;
+      let isConjureApplicationResult = obj.isConjureApplication(frame.applicationId);
+      if (isConjureApplicationResult) {
+        const tmp3Result = validateConjureAppFrame;
+        let result = tmp3Result.isUserScopedConjureApplication(frame.applicationId);
+        if (!result) {
+          const tmp3Result2 = validateConjureAppFrame;
+          result = tmp3Result2.isVoiceChannelInFrameGuild(frame, channelId);
+        }
+        isConjureApplicationResult = result;
+      }
+      tmp2 = isConjureApplicationResult;
+    }
+    return tmp2;
   }
   getSpatialCapabilities() {
     const obj = SpatialAudioForVoiceExperimentDefault;
@@ -133,14 +156,13 @@ class ConjureVoiceSessionCoordinator {
   }
   start(id) {
     let applicationId;
-    let channelId;
     let frame;
     let frameId;
     let handleFrameLifecycleChange;
     let mediaEngineConnectionId;
-    let obj7;
+    let obj5;
     const self = this;
-    ({ frameId, applicationId, frame, channelId } = this.validateFrame(id));
+    ({ frameId, applicationId, frame } = this.validateFrame(id));
     this.validateFrame(id);
     const connectedRTCConnection = this.getConnectedRTCConnection();
     if (connectedRTCConnection != null) {
@@ -148,77 +170,69 @@ class ConjureVoiceSessionCoordinator {
     }
     if (null != connectedRTCConnection) {
       if (null != mediaEngineConnectionId) {
-        if (channelId !== connectedRTCConnection.channelId) {
-          const obj13 = handleFrameLifecycleChange(16405);
-          if (obj13.isConjureApplication(applicationId)) {
-            const tmp33Result = handleFrameLifecycleChange(16405);
-            if (!tmp33Result.isUserScopedConjureApplication(applicationId)) {
-              const tmp33Result2 = handleFrameLifecycleChange(16405);
-              if (!tmp33Result2.isVoiceChannelInFrameGuild(frame, connectedRTCConnection.channelId)) {
-                const self4 = this;
-                const self5 = this;
-                const obj = { errorCode: RPCErrors.UNAUTHORIZED_FOR_APPLICATION };
-                const tmp11 = new RPCErrorDefault(obj, "This app can only start a voice session in a voice channel in the server it is installed in");
-                throw tmp11;
-              }
+        if (self.canUseVoiceChannel(frame, connectedRTCConnection.channelId)) {
+          const sessions = self.sessions;
+          const value = sessions.get(frameId);
+          if (null != value) {
+            self.releaseSession(value);
+          }
+          let focusSequence;
+          if (value != null) {
+            focusSequence = value.focusSequence;
+          }
+          if (focusSequence == null) {
+            let num = 0;
+            if (FramesStore.isFrameVisible(frameId)) {
+              const sum = self.focusSequence + 1;
+              self.focusSequence = sum;
+              num = sum;
             }
+            focusSequence = num;
+          }
+          const obj = { id: obj5.v4(), socketId: id.id, frameId, applicationId, channelId: connectedRTCConnection.channelId, rtcConnectionId: connectedRTCConnection.getRTCConnectionId(), mediaEngineConnectionId, spatialEnabled: false, acoustics: {}, focusSequence, backgrounded: !FramesStore.isFrameVisible(frameId), pooled: FramesStore.isFramePooled(frameId), sources: [], appliedUserIds: set, updateTimer: null };
+          const _Set = Set;
+          const self4 = this;
+          const self5 = this;
+          obj5 = handleFrameLifecycleChange(1273);
+          const obj6 = FramesStore;
+          set = new Set();
+          if (self.hasMediaEngineConnection(obj)) {
+            const sessions2 = self.sessions;
+            const result = sessions2.set(frameId, obj);
+            if (self.unsubscribeFrameLifecycle == null) {
+              handleFrameLifecycleChange = self.handleFrameLifecycleChange;
+              obj6.addChangeListener(handleFrameLifecycleChange);
+              self.unsubscribeFrameLifecycle = () => FramesStore.removeChangeListener(handleFrameLifecycleChange);
+            }
+            const obj2 = { type: "CONJURE_VOICE_ACCESS_STARTED", frameId, applicationId };
+            const obj8 = DispatcherDefault;
+            obj8.dispatch(obj2);
+            return obj;
           } else {
-            const self2 = this;
-            const self3 = this;
-            const obj2 = { errorCode: RPCErrors.UNAUTHORIZED_FOR_APPLICATION };
-            const tmp6 = new RPCErrorDefault(obj2, "Only an app running in your voice channel can start a voice session");
-            throw tmp6;
+            const self6 = this;
+            const self7 = this;
+            const obj4 = { errorCode: RPCErrors.INVALID_CHANNEL };
+            const tmp25 = new RPCErrorDefault(obj4, "The voice connection is unavailable");
+            throw tmp25;
           }
-        }
-        const sessions = self.sessions;
-        const value = sessions.get(frameId);
-        if (null != value) {
-          self.releaseSession(value);
-        }
-        let focusSequence;
-        if (value != null) {
-          focusSequence = value.focusSequence;
-        }
-        if (focusSequence == null) {
-          let num = 0;
-          if (FramesStore.isFrameVisible(frameId)) {
-            const sum = self.focusSequence + 1;
-            self.focusSequence = sum;
-            num = sum;
-          }
-          focusSequence = num;
-        }
-        const obj3 = { id: obj7.v4(), socketId: id.id, frameId, applicationId, channelId: connectedRTCConnection.channelId, rtcConnectionId: connectedRTCConnection.getRTCConnectionId(), mediaEngineConnectionId, spatialEnabled: false, acoustics: {}, focusSequence, backgrounded: !FramesStore.isFrameVisible(frameId), pooled: FramesStore.isFramePooled(frameId), sources: [], appliedUserIds: set, updateTimer: null };
-        const _Set = Set;
-        const self6 = this;
-        const self7 = this;
-        obj7 = handleFrameLifecycleChange(1271);
-        const obj8 = FramesStore;
-        set = new Set();
-        if (self.hasMediaEngineConnection(obj3)) {
-          const sessions2 = self.sessions;
-          const result = sessions2.set(frameId, obj3);
-          if (self.unsubscribeFrameLifecycle == null) {
-            handleFrameLifecycleChange = self.handleFrameLifecycleChange;
-            obj8.addChangeListener(handleFrameLifecycleChange);
-            self.unsubscribeFrameLifecycle = () => FramesStore.removeChangeListener(handleFrameLifecycleChange);
-          }
-          const obj4 = { type: "CONJURE_VOICE_ACCESS_STARTED", frameId, applicationId };
-          const obj10 = DispatcherDefault;
-          obj10.dispatch(obj4);
-          return obj3;
         } else {
-          const self8 = this;
-          const self9 = this;
-          const obj5 = { errorCode: RPCErrors.INVALID_CHANNEL };
-          const tmp26 = new RPCErrorDefault(obj5, "The voice connection is unavailable");
-          throw tmp26;
+          const obj7 = { errorCode: RPCErrors.UNAUTHORIZED_FOR_APPLICATION };
+          let str = "Only an app running in your voice channel can start a voice session";
+          const tmp5 = RPCErrorDefault;
+          const obj3 = handleFrameLifecycleChange(16846);
+          if (obj3.isConjureApplication(applicationId)) {
+            str = "This app can only start a voice session in a voice channel in the server it is installed in";
+          }
+          const self2 = this;
+          const self3 = this;
+          const tmp52 = new tmp5(obj7, str);
+          throw tmp52;
         }
       }
     }
-    const obj6 = { errorCode: RPCErrors.INVALID_CHANNEL };
-    const tmp32 = new RPCErrorDefault(obj6, "Join a voice channel before starting a voice session");
-    throw tmp32;
+    const obj9 = { errorCode: RPCErrors.INVALID_CHANNEL };
+    const tmp31 = new RPCErrorDefault(obj9, "Join a voice channel before starting a voice session");
+    throw tmp31;
   }
   enableSpatial(socket, session_id) {
     const self = this;
@@ -259,7 +273,7 @@ class ConjureVoiceSessionCoordinator {
         const tmp18 = new RPCErrorDefault(obj3, roomError);
         throw tmp18;
       } else {
-        const tmp9Result = tmp9(16406);
+        const tmp9Result = tmp9(16847);
         validateSessionResult.acoustics = tmp9Result.toSpatialAudioOverrides(acoustics);
         const result = self.syncSpatialAudioOverrides();
       }

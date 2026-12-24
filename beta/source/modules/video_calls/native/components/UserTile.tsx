@@ -1,34 +1,34 @@
-// Module ID: 14306
-// Function ID: 14307
+// Module ID: 14689
+// Function ID: 14690
 // Name: UserTile
-// Dependencies: [32, 19, 17, 5448, 14307, 502, 5093, 2137, 1071, 5447, 5451, 21, 5244, 575, 5241, 504, 8894, 1188, 12518, 5762, 1113, 14293, 14295, 14332, 14333, 14334, 14335, 9318, 7798, 11696, 14336, 10920, 14283, 7024, 14337, 2]
+// Dependencies: [32, 19, 17, 5591, 14690, 502, 5248, 2140, 1071, 5590, 5600, 21, 5396, 575, 5393, 504, 9081, 1189, 12981, 5923, 1114, 14676, 14678, 14715, 14716, 14717, 14718, 9509, 7966, 12116, 14719, 11355, 14666, 7187, 14720, 2]
 // Exports: default
 
-// Module 14306 (UserTile)
+// Module 14689 (UserTile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import CallConstants from "CallConstants" /* 5447 */;
-import Constants2 from "Constants" /* 5451 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12518 */;
-import VoiceChannelEffectsStore2 from "VoiceChannelEffectsStore" /* 14307 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14332 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 14333 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 14334 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 14335 */;
-import mediaEngineContextFromParticipantTypeDefault from "mediaEngineContextFromParticipantType" /* 14336 */;
+import intl2 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import CallConstants from "CallConstants" /* 5590 */;
+import Constants2 from "Constants" /* 5600 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12981 */;
+import VoiceChannelEffectsStore2 from "VoiceChannelEffectsStore" /* 14690 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14715 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 14716 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 14717 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 14718 */;
+import mediaEngineContextFromParticipantTypeDefault from "mediaEngineContextFromParticipantType" /* 14719 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import SoundboardStore from "SoundboardStore" /* 5448 */;
+import SoundboardStore from "SoundboardStore" /* 5591 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
-import ColorUtils_mod from "ColorUtils" /* 5241 */;
+import createStyles_mod from "createStyles" /* 5396 */;
+import ColorUtils_mod from "ColorUtils" /* 5393 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -198,8 +198,8 @@ let closure_20 = react.memo(function VoiceStatus(userId) {
     if (tmp5) {
       const obj2 = { style: items2, children: closure_15(Icon, obj3) };
       items2 = [tmp.statusWrapper, style];
-      obj3 = { source: AssetRegistryDefault5, size: userId(1188).Icon.Sizes.SMALL, disableColor: true };
-      Icon = tmp2(1188).Icon;
+      obj3 = { source: AssetRegistryDefault5, size: userId(1189).Icon.Sizes.SMALL, disableColor: true };
+      Icon = tmp2(1189).Icon;
       tmp15 = closure_15(View, obj2);
     }
     const items3 = [tmp15, ];
@@ -213,8 +213,8 @@ let closure_20 = react.memo(function VoiceStatus(userId) {
       }
       items4[2] = obj4;
       const obj5 = { style: items4, children: closure_15(Icon2, obj6) };
-      obj6 = { source: tmp7, size: userId(1188).Icon.Sizes.SMALL, color: nativeDefault.unsafe_rawColors.WHITE, disableColor: tmp7 === AssetRegistryDefault2 };
-      Icon2 = tmp2(1188).Icon;
+      obj6 = { source: tmp7, size: userId(1189).Icon.Sizes.SMALL, color: nativeDefault.unsafe_rawColors.WHITE, disableColor: tmp7 === AssetRegistryDefault2 };
+      Icon2 = tmp2(1189).Icon;
       tmp20Result = tmp20(tmp21, obj5);
     }
     const obj7 = { children: items3 };

@@ -1,28 +1,99 @@
-// Module ID: 15163
-// Function ID: 15164
+// Module ID: 12825
+// Function ID: 12826
 // Name: ConjureAppProfileSheet
-// Dependencies: [19, 17, 21, 5244, 575, 5671, 15162, 15164, 11925, 13913, 6702, 5761, 6820, 5762, 1113, 4381, 13915, 13920, 7709, 15165, 13938, 2]
+// Dependencies: [19, 17, 5300, 21, 5396, 575, 5832, 12824, 12826, 12355, 12827, 6865, 5922, 6983, 5923, 1114, 4497, 12828, 7874, 12821, 12832, 12852, 12870, 12871, 2]
 // Exports: default
 
-// Module 15163 (ConjureAppProfileSheet)
+// Module 12825 (ConjureAppProfileSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 11925 */;
-import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator" /* 13938 */;
-import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 15162 */;
-import useConjureProjectPeople from "useConjureProjectPeople" /* 15165 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12355 */;
+import useConjureSharedProjectFrameDefault from "useConjureSharedProjectFrame" /* 12821 */;
+import openConjureAppProfileSheet from "openConjureAppProfileSheet" /* 12824 */;
+import ConjureAppProfileDefault from "ConjureAppProfile" /* 12828 */;
+import ConjureAppProfileActionsDefault from "ConjureAppProfileActions" /* 12852 */;
+import useConjureProjectPeople from "useConjureProjectPeople" /* 12870 */;
+import ConjureAppProfileCreatorDefault from "ConjureAppProfileCreator" /* 12871 */;
 import react from "react" /* 19 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
-let hasOwnProperty;
+const require = globalThis.__r;
+let _require, importDefault;
+
+let metroImportDefault;
 let metroRequire;
 let obj2;
 function hideSheet() {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet(openConjureAppProfileSheet.CONJURE_APP_PROFILE_SHEET_KEY);
+}
+function ReadyProfileSheetContent(arg0) {
+  let Stack;
+  let channelId;
+  let closure_0;
+  let guildId;
+  let items1;
+  let items2;
+  let linkRemix;
+  let obj5;
+  let obj8;
+  let onCoverError;
+  let ref;
+  let shared;
+  let ticket;
+  let tmp10;
+  ({ shared, guildId, channelId } = arg0);
+  _require = undefined;
+  importDefault = undefined;
+  ({ ticket, linkRemix, onCoverError } = arg0);
+  let tmp = closure_8();
+  if (channelId == null) {
+    channelId = SelectedChannelStore.getChannelId();
+  }
+  if (channelId == null) {
+    channelId = null;
+  }
+  const tmp5 = useConjureSharedProjectFrameDefault(shared.project, shared.application, { guildId, channelId });
+  _require = tmp5;
+  importDefault = react.useRef(false);
+  const items = [tmp5];
+  const effect = react.useEffect(() => {
+    let current = null == closure_0;
+    const tmp = closure_0;
+    if (!current) {
+      current = ref.current;
+    }
+    if (!current) {
+      ref.current = true;
+      const obj = ActionSheetActionCreatorsDefault;
+      obj.hideActionSheet(openConjureAppProfileSheet.CONJURE_APP_PROFILE_SHEET_KEY);
+      tmp();
+    }
+  }, items);
+  if (null != tmp5) {
+    let obj = { style: tmp.state, children: closure_6(require("ActivityIndicator/ActivityIndicator").ActivityIndicator, {}) };
+    tmp10 = closure_6(View, obj);
+  } else {
+    const obj2 = { accessibilityViewIsModal: true, onAccessibilityEscape: hideSheet, children: items1 };
+    const obj3 = { shared, guildId, channelId, ticket, onClose: hideSheet };
+    items1 = [closure_6(tmp3(12832), obj3), ];
+    const obj4 = { application: shared.application, coverURL: null, onCoverError, onClose: hideSheet, types: [], hasFullDescription: true, actions: closure_7(Stack, obj5), footer: closure_6(Creator, obj8) };
+    obj5 = { spacing: nativeDefault.space.PX_16, children: items2 };
+    const tmp3Result = ConjureAppProfileDefault;
+    Stack = require("Stack/Stack").Stack;
+    const obj6 = { shared };
+    items2 = [closure_6(require("ConjureRecipientFrame").ConjureShareIncludes, obj6), ];
+    const obj7 = { remixProject: null, editProject: null, guildId, linkRemix, onClose: hideSheet };
+    items2[1] = closure_6(ConjureAppProfileActionsDefault, obj7);
+    obj8 = { project: shared.project, guildId };
+    items1[1] = closure_6(tmp3Result, obj4);
+    tmp10 = closure_7(View, obj2);
+  }
+  return tmp10;
 }
 function Creator(arg0) {
   let guildId;
@@ -33,38 +104,37 @@ function Creator(arg0) {
   let tmp2 = null;
   if (null != creator) {
     const obj2 = { creator, guildId, onClose: hideSheet };
-    tmp2 = hasOwnProperty(ConjureAppProfileCreatorDefault, obj2);
+    tmp2 = metroRequire(ConjureAppProfileCreatorDefault, obj2);
   }
   return tmp2;
 }
 const View = react_native.View;
-({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
+({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 let obj = { state: obj2, notice: { flexShrink: 1 } };
 obj2 = { alignItems: "center", paddingVertical: nativeDefault.space.PX_24 };
-let closure_7 = createStyles.createStyles(obj);
+let closure_8 = createStyles.createStyles(obj);
 const result = size.fileFinishedImporting("modules/conjure/app_hover_card/native/ConjureAppProfileSheet.tsx");
 
-export default function ConjureAppProfileSheet(applicationId) {
+export default function ConjureAppProfileSheet(ticket) {
   let Text;
   let application;
+  let applicationId;
+  let channelId;
+  let children;
   let coverURL;
   let guildId;
   let intl;
   let items2;
   let mQma36;
-  let obj4;
-  let obj6;
+  let obj3;
   let onCoverError;
   let string;
-  let ticket;
-  let tmp24Result;
-  let tmp24Result2;
-  ({ guildId, ticket } = applicationId);
+  ticket = ticket.ticket;
   let project;
   let project1;
-  applicationId = applicationId.applicationId;
-  const tmp = closure_7();
-  const tmp4 = project(project1[7])(applicationId, ticket);
+  ({ applicationId, guildId, channelId } = ticket);
+  const tmp = closure_8();
+  const tmp4 = project(project1[8])(applicationId, ticket);
   project = null;
   if ("ready" === tmp4.type) {
     project = tmp4.project;
@@ -96,56 +166,54 @@ export default function ConjureAppProfileSheet(applicationId) {
   } else {
     application = null;
   }
-  ({ coverURL, onCoverError } = project(project1[9])(application));
+  ({ coverURL, onCoverError } = project(project1[10])(application));
   const type = tmp4.type;
-  project(project1[9])(application);
+  project(project1[10])(application);
   if ("loading" === type) {
-    const obj2 = { style: tmp.state, children: closure_5(ticket(project1[10]).ActivityIndicator, {}) };
-    tmp24Result2 = closure_5(View, obj2);
+    const obj2 = { style: tmp.state, children: closure_6(ticket(project1[11]).ActivityIndicator, {}) };
+    children = closure_6(View, obj2);
   } else {
     if ("unavailable" !== type) {
       if ("no_access" !== type) {
         if ("expired" !== type) {
           if ("info_only" === type) {
-            const obj3 = { application: tmp4.application, coverURL, onCoverError, onClose: hideSheet, types: memo1, hasFullDescription: true, actions: closure_5(Text, obj4) };
-            obj4 = { variant: "body-sm/normal", color: "text-muted", children: intl.string(project(project1[15])["2DSRxV"]) };
-            const tmp2Result = project(project1[16]);
-            Text = ticket(tmp3[13]).Text;
-            intl = ticket(tmp3[14]).intl;
-            tmp24Result2 = closure_5(tmp2Result, obj3);
+            const obj = { application: tmp4.application, coverURL, onCoverError, onClose: hideSheet, types: memo1, hasFullDescription: true, actions: closure_6(Text, obj3) };
+            obj3 = { variant: "body-sm/normal", color: "text-muted", children: intl.string(project(project1[16])["2DSRxV"]) };
+            const tmp2Result = project(project1[17]);
+            Text = ticket(tmp3[14]).Text;
+            intl = ticket(tmp3[15]).intl;
+            children = closure_6(tmp2Result, obj);
           } else if ("ready" === type) {
-            const obj5 = { application: tmp4.application, coverURL, onCoverError, onClose: hideSheet, types: memo1, hasFullDescription: true, actions: closure_5(project(project1[17]), obj6), footer: tmp24Result };
-            obj6 = { remixProject: null, editProject: null, guildId, linkRemix: memo, onClose: hideSheet };
-            tmp24Result = null;
-            const tmp2Result2 = project(project1[16]);
-            if (null != project) {
-              const obj = { project, guildId };
-              tmp24Result = tmp24(Creator, obj);
-            }
-            tmp24Result2 = tmp24(tmp2Result2, obj5);
+            const obj4 = { shared: tmp4, guildId, channelId, ticket, linkRemix: memo, onCoverError };
+            children = closure_6(ReadyProfileSheetContent, obj4);
           }
         }
       }
     }
-    const obj7 = { direction: "horizontal", spacing: project(project1[4]).space.PX_8, align: "center", justify: "center", style: tmp.state, children: items2 };
-    const Stack = ticket(tmp3[11]).Stack;
-    const obj8 = { size: "sm", color: project(project1[4]).colors.TEXT_MUTED };
-    const LockIcon = ticket(tmp3[12]).LockIcon;
-    items2 = [closure_5(LockIcon, obj8), ];
-    const obj9 = { variant: "body-sm/medium", color: "text-muted", style: tmp.notice, children: string(mQma36) };
-    const Text2 = ticket(tmp3[13]).Text;
-    const intl2 = ticket(tmp3[14]).intl;
+    const obj5 = { direction: "horizontal", spacing: project(project1[5]).space.PX_8, align: "center", justify: "center", style: tmp.state, children: items2 };
+    const Stack = ticket(tmp3[12]).Stack;
+    const obj6 = { size: "sm", color: project(project1[5]).colors.TEXT_MUTED };
+    const LockIcon = ticket(tmp3[13]).LockIcon;
+    items2 = [closure_6(LockIcon, obj6), ];
+    const obj7 = { variant: "body-sm/medium", color: "text-muted", style: tmp.notice, children: string(mQma36) };
+    const Text2 = ticket(tmp3[14]).Text;
+    const intl2 = ticket(tmp3[15]).intl;
     string = intl2.string;
+    const tmp16 = closure_7;
     const tmp18 = closure_6;
-    const tmp20 = closure_5;
     if ("expired" === tmp4.type) {
-      mQma36 = tmp2(tmp3[15]).wahvH2;
+      mQma36 = tmp2(tmp3[16]).wahvH2;
     } else {
-      mQma36 = tmp2(tmp3[15]).mQma36;
+      mQma36 = tmp2(tmp3[16]).mQma36;
     }
-    items2[1] = tmp20(Text2, obj9);
-    tmp24Result2 = tmp18(Stack, obj7);
+    items2[1] = tmp18(Text2, obj7);
+    children = tmp16(Stack, obj5);
   }
-  const obj10 = { startExpanded: true, handleDisabled: null != coverURL, children: tmp24Result2 };
-  return closure_5(ticket(project1[18]).ActionSheet, obj10);
+  let handleDisabled = "info_only" === tmp4.type;
+  const ActionSheet = ticket(tmp3[18]).ActionSheet;
+  const tmp22 = closure_6;
+  if (handleDisabled) {
+    handleDisabled = null != coverURL;
+  }
+  return tmp22(ActionSheet, { startExpanded: true, handleDisabled, children });
 };

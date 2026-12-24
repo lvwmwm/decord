@@ -1,18 +1,18 @@
-// Module ID: 13414
-// Function ID: 13415
+// Module ID: 13819
+// Function ID: 13820
 // Name: GameMentionSearchBar
-// Dependencies: [19, 17, 21, 5244, 575, 13399, 7924, 5762, 1113, 8253, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 13804, 8096, 5923, 1114, 8418, 2]
 
-// Module 13414 (GameMentionSearchBar)
+// Module 13819 (GameMentionSearchBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import GameControllerIcon from "GameControllerIcon" /* 7924 */;
-import _mod8253 from "module_8253" /* 8253 */;
-import useGameMentionSearchBarHeight from "useGameMentionSearchBarHeight" /* 13399 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import GameControllerIcon from "GameControllerIcon" /* 8096 */;
+import _mod8418 from "module_8418" /* 8418 */;
+import useGameMentionSearchBarHeight from "useGameMentionSearchBarHeight" /* 13804 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -54,14 +54,14 @@ const memoResult = react.memo(function GameMentionSearchBar(error) {
   if (error) {
     str = "text-feedback-critical";
   }
-  const intl = tmp5(1113).intl;
+  const intl = tmp5(1114).intl;
   string = intl.string;
-  t = tmp5(1113).t;
+  t = tmp5(1114).t;
   const obj6 = { accessible: true, accessibilityRole: "header", children: items1 };
   items1[1] = _false(Text2, obj5);
   items2 = [React3(View, obj6), ];
   const obj7 = { style: tmp.divider };
-  items2[1] = _false(_mod8253.FormDivider, obj7);
+  items2[1] = _false(_mod8418.FormDivider, obj7);
   return React3(View, obj);
 });
 const result = size.fileFinishedImporting("modules/game_mentions/native/GameMentionSearchBar.tsx");

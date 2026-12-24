@@ -1,15 +1,15 @@
-// Module ID: 11847
-// Function ID: 11848
+// Module ID: 12268
+// Function ID: 12269
 // Name: PendingReplyStore
-// Dependencies: [32, 5093, 6168, 11, 504, 572, 2]
+// Dependencies: [32, 5248, 6331, 11, 504, 572, 2]
 
-// Module 11847 (PendingReplyStore)
+// Module 12268 (PendingReplyStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import MessageStore from "MessageStore" /* 6168 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import MessageStore from "MessageStore" /* 6331 */;
 import size from "module_2" /* 2 */;
 
 let closure_5, closure_7;

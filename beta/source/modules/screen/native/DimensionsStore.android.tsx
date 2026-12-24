@@ -1,21 +1,21 @@
-// Module ID: 1501
-// Function ID: 1502
+// Module ID: 1504
+// Function ID: 1505
 // Name: DimensionsStore
-// Dependencies: [17, 1502, 2026, 1634, 2027, 1647, 1265, 560, 1635, 2]
+// Dependencies: [17, 1505, 2029, 1637, 2030, 1650, 1266, 560, 1638, 2]
 
-// Module 1501 (DimensionsStore)
+// Module 1504 (DimensionsStore)
 import react_native from "react-native" /* 17 */;
-import react_native2 from "react-native" /* 1265 */;
-import useSafeAreaInsets from "useSafeAreaInsets" /* 1634 */;
-import AppEntryKey from "AppEntryKey" /* 1647 */;
-import react_native3 from "react-native" /* 2026 */;
-import useSystemKeyboardHeight from "useSystemKeyboardHeight" /* 2027 */;
-import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1502 */;
+import react_native2 from "react-native" /* 1266 */;
+import useSafeAreaInsets from "useSafeAreaInsets" /* 1637 */;
+import AppEntryKey from "AppEntryKey" /* 1650 */;
+import react_native3 from "react-native" /* 2029 */;
+import useSystemKeyboardHeight from "useSystemKeyboardHeight" /* 2030 */;
+import subscribeToKeyboardUIStore from "subscribeToKeyboardUIStore" /* 1505 */;
 import module_560 from "module_560" /* 560 */;
-import SafeAreaStore from "SafeAreaStore" /* 1635 */;
+import SafeAreaStore from "SafeAreaStore" /* 1638 */;
 import size_mod from "module_2" /* 2 */;
 
-const f84101 = () => state.setState((arg0) => closure_1_4(arg0));
+const f85191 = () => state.setState((arg0) => closure_1_4(arg0));
 function getDimensionsStoreStateForEntry(appEntryKey, arg1) {
   let height2;
   let height4;
@@ -132,16 +132,16 @@ const Dimensions = react_native.Dimensions;
 let byAppEntry = module_560.create(() => getDimensionsStoreState(undefined));
 const subscription = SafeAreaStore.subscribe(() => {
   const obj = react_native2;
-  obj.batchUpdates(f84101);
+  obj.batchUpdates(f85191);
 });
 subscribeToKeyboardUIStore(() => {
   const obj = react_native2;
-  obj.batchUpdates(f84101);
+  obj.batchUpdates(f85191);
 });
 const listener = Dimensions.addEventListener("change", () => {
   let state;
   const obj = react_native2;
-  obj.batchUpdates(f84101);
+  obj.batchUpdates(f85191);
 });
 let size = size_mod;
 const result = size.fileFinishedImporting("modules/screen/native/DimensionsStore.android.tsx");

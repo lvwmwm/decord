@@ -1,19 +1,19 @@
-// Module ID: 1195
-// Function ID: 1196
+// Module ID: 1196
+// Function ID: 1197
 // Name: UnsyncedUserSettingsStore
-// Dependencies: [109, 1196, 1081, 1071, 1229, 1230, 1231, 1232, 504, 510, 12, 572, 2]
+// Dependencies: [109, 1197, 1081, 1071, 1230, 1231, 1232, 1233, 504, 510, 12, 572, 2]
 
-// Module 1195 (UnsyncedUserSettingsStore)
+// Module 1196 (UnsyncedUserSettingsStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import ThemeConstants from "ThemeConstants" /* 1196 */;
-import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1229 */;
-import expression_picker_refresh_ExpressionPickerConstants from "expression_picker_refresh/ExpressionPickerConstants" /* 1230 */;
-import StageAudienceSidebarConstants from "StageAudienceSidebarConstants" /* 1231 */;
-import getSystemThemeDefault from "getSystemTheme" /* 1232 */;
+import ThemeConstants from "ThemeConstants" /* 1197 */;
+import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
+import expression_picker_refresh_ExpressionPickerConstants from "expression_picker_refresh/ExpressionPickerConstants" /* 1231 */;
+import StageAudienceSidebarConstants from "StageAudienceSidebarConstants" /* 1232 */;
+import getSystemThemeDefault from "getSystemTheme" /* 1233 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -180,6 +180,12 @@ Object.defineProperty(prototype, "threadSidebarWidth", {
       threadSidebarWidth = metroImportDefault;
     }
     return threadSidebarWidth;
+  },
+  set: undefined
+});
+Object.defineProperty(prototype, "capDetailsSidebarWidth", {
+  get: function capDetailsSidebarWidth() {
+    return closure_16.capDetailsSidebarWidth;
   },
   set: undefined
 });

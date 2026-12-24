@@ -1,23 +1,23 @@
-// Module ID: 14573
-// Function ID: 14574
+// Module ID: 14962
+// Function ID: 14963
 // Name: StreamPreview
-// Dependencies: [19, 17, 1193, 21, 5244, 575, 5304, 5958, 5251, 14574, 14575, 1113, 6866, 14576, 504, 2]
+// Dependencies: [19, 17, 1194, 21, 5396, 575, 5429, 6119, 5403, 14963, 14964, 1114, 7029, 14965, 504, 2]
 // Exports: default
 
-// Module 14573 (StreamPreview)
+// Module 14962 (StreamPreview)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import shared from "shared" /* 5251 */;
-import native from "native" /* 5304 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import Pressables from "Pressables" /* 6866 */;
-import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14576 */;
+import intl2 from "intl" /* 1114 */;
+import shared from "shared" /* 5403 */;
+import native from "native" /* 5429 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import Pressables from "Pressables" /* 7029 */;
+import useFetchStreamPreviewDefault from "useFetchStreamPreview" /* 14965 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ThemeStore from "ThemeStore" /* 1193 */;
+import ThemeStore from "ThemeStore" /* 1194 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let StyleSheet;
@@ -50,9 +50,9 @@ class DefaultFallback extends PureComponent {
     const obj3 = shared;
     const tmp3 = _false;
     if (obj3.isThemeDark(theme)) {
-      tmp4Result = tmp4(14574);
+      tmp4Result = tmp4(14963);
     } else {
-      tmp4Result = tmp4(14575);
+      tmp4Result = tmp4(14964);
     }
     return hasOwnProperty(tmp3, obj);
   }
@@ -82,6 +82,7 @@ class StreamPreview extends PureComponent2 {
     return applyArgumentsResult;
   }
   render() {
+    let children;
     let isFetching;
     let items;
     let items1;
@@ -91,39 +92,49 @@ class StreamPreview extends PureComponent2 {
     let theme;
     let url;
     const tmp = closure_9(this.context);
-    ({ url, isFetching, renderFallback, theme } = this.props);
-    const state = this.state;
+    ({ url, isFetching, renderFallback, children, theme } = this.props);
+    const isImageErrored = this.state.isImageErrored;
     if (null != url) {
       if (!isFetching) {
-        let tmp8;
-        let tmp13;
-        if (!state.isImageErrored) {
-          if (!tmp7) {
+        let tmp7;
+        let tmp12;
+        if (!isImageErrored) {
+          if (!tmp6) {
             let renderFallbackResult;
             if (renderFallback != null) {
               renderFallbackResult = renderFallback(true, theme);
             }
-            tmp8 = renderFallbackResult;
+            tmp7 = renderFallbackResult;
           }
           const obj = { resizeMode: "contain", style: tmp.image, source: obj2, onLoadStart: null, onLoad: null, onError: null };
           obj2 = { uri: url, cache: "force-cache" };
           ({ handleLoadStart: obj.onLoadStart, handleLoad: obj.onLoad, handleError: obj.onError } = this);
-          tmp13 = hasOwnProperty(FastImageDefault, obj);
+          tmp12 = hasOwnProperty(FastImageDefault, obj);
         }
-        const obj3 = { accessibilityRole: "button", accessibilityLabel: tmp2, activeOpacity: 0.6, style: items, disabled: tmp6, onPress: tmp5, children: items2 };
+        const obj3 = { accessibilityRole: "button", accessibilityLabel: tmp2, activeOpacity: 0.6, style: items, disabled: tmp5, onPress: tmp4, children: items2 };
         items = [tmp.touchable, tmp3];
         const obj4 = { style: tmp.imageContainer, children: items1 };
-        items1 = [tmp8, tmp13];
+        items1 = [tmp7, tmp12];
         const PressableOpacity = Pressables.PressableOpacity;
-        items2 = [metroRequire(_false, obj4), tmp4];
-        return metroRequire(PressableOpacity, obj3);
+        items2 = [metroRequire(_false, obj4), ];
+        let childrenResult = children;
+        const tmp14 = metroRequire;
+        if (typeof children === "function") {
+          let tmp20 = !isFetching;
+          if (tmp20) {
+            tmp20 = null == url || isImageErrored;
+          }
+          childrenResult = children(tmp20);
+        }
+        items2[1] = childrenResult;
+        return tmp14(PressableOpacity, obj3);
       }
     }
     let renderFallbackResult1;
     if (renderFallback != null) {
       renderFallbackResult1 = renderFallback(isFetching, theme);
     }
-    tmp8 = renderFallbackResult1;
+    tmp7 = renderFallbackResult1;
   }
 }
 const prototype2 = StreamPreview.prototype;

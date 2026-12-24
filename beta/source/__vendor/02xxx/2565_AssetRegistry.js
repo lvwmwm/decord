@@ -1,10 +1,10 @@
 // Module ID: 2565
 // Function ID: 2566
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 2565 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9jb2xsZWN0aWJsZXMvd2Vi", scales: [1], hash: "6d4e210a646eecf2f9d7bdd560e8b8e6", name: "hr.messages.6d4e210a646eecf2f9d7bdd560e8b8e6.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9vcmJfdm9pZA==", scales: [1], hash: "688487f84a946734a432ff564c6b1d44", name: "zh-TW.messages.688487f84a946734a432ff564c6b1d44.compiled.messages", type: "jsona" });

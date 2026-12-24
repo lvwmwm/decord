@@ -1,18 +1,18 @@
-// Module ID: 15295
-// Function ID: 15296
+// Module ID: 15634
+// Function ID: 15635
 // Name: sampleWithUserId
-// Dependencies: [1253, 2]
+// Dependencies: [1254, 2]
 // Exports: sampleWithUserId
 
-// Module 15295 (sampleWithUserId)
-import _modDef1253 from "module_1253" /* 1253 */;
+// Module 15634 (sampleWithUserId)
+import _modDef1254 from "module_1254" /* 1254 */;
 import size from "module_2" /* 2 */;
 
 let c2 = 2147483647;
 const result = size.fileFinishedImporting("modules/app_analytics/sampleWithUserId.tsx");
 
 export function sampleWithUserId(id, arg1) {
-  const obj = _modDef1253;
+  const obj = _modDef1254;
   const v3Result = obj.v3(String(id));
   let sum = v3Result;
   if (v3Result < 0) {

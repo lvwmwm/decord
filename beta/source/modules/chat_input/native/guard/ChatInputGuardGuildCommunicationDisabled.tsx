@@ -1,14 +1,14 @@
-// Module ID: 13490
-// Function ID: 13491
+// Module ID: 13895
+// Function ID: 13896
 // Name: ChatInputGuardGuildCommunicationDisabled
-// Dependencies: [19, 5158, 21, 13491, 13477, 12548, 1113, 2]
+// Dependencies: [19, 5311, 21, 13896, 13882, 13009, 1114, 2]
 
-// Module 13490 (ChatInputGuardGuildCommunicationDisabled)
+// Module 13895 (ChatInputGuardGuildCommunicationDisabled)
 import Fragment from "Fragment" /* 21 */;
-import intl3 from "intl" /* 1113 */;
-import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5158 */;
-import ChatInputGuardDefault from "ChatInputGuard" /* 13477 */;
-import useCommunicationDisabledCountdownCleanup from "useCommunicationDisabledCountdownCleanup" /* 13491 */;
+import intl3 from "intl" /* 1114 */;
+import GuildDisableCommunicationConstants from "GuildDisableCommunicationConstants" /* 5311 */;
+import ChatInputGuardDefault from "ChatInputGuard" /* 13882 */;
+import useCommunicationDisabledCountdownCleanup from "useCommunicationDisabledCountdownCleanup" /* 13896 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -32,8 +32,8 @@ const memoResult = react.memo(function CommunicationDisabledNoticeForGuild(guild
     date = new Date(communicationDisabledUntil);
   }
   ChatInputGuardDefault;
-  const intl = tmp(1113).intl;
-  const intl2 = tmp(1113).intl;
+  const intl = tmp(1114).intl;
+  const intl2 = tmp(1114).intl;
   const obj3 = { link };
   return <tmp8 type="simple-action" icon={null} message={intl.string(intl3.t.VSpdzK)} subtext={intl2.format(intl3.t["4ZwD5G"], obj3)} countdown={date} />;
 });

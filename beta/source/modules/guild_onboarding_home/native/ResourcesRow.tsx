@@ -1,20 +1,20 @@
-// Module ID: 19052
-// Function ID: 19053
+// Module ID: 19457
+// Function ID: 19458
 // Name: ResourcesRow
-// Dependencies: [19, 17, 19053, 21, 5244, 575, 19054, 13275, 5671, 19055, 2125, 6866, 5762, 1113, 2]
+// Dependencies: [19, 17, 19458, 21, 5396, 575, 19459, 13728, 5832, 19460, 2128, 7029, 5923, 1114, 2]
 // Exports: default
 
-// Module 19052 (ResourcesRow)
+// Module 19457 (ResourcesRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13275 */;
-import OnboardingHomeConstants from "OnboardingHomeConstants" /* 19053 */;
-import useResourceChannelsDefault from "useResourceChannels" /* 19054 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import GuildOnboardingHomeActionCreators from "GuildOnboardingHomeActionCreators" /* 13728 */;
+import OnboardingHomeConstants from "OnboardingHomeConstants" /* 19458 */;
+import useResourceChannelsDefault from "useResourceChannels" /* 19459 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let importDefault;
@@ -48,6 +48,7 @@ export default function ResourcesRow(guildId) {
     substr.map((children) => {
       let obj2;
       let obj = {
+        accessibilityRole: "button",
         style: channelItem.channelItem,
         onPress() {
           const channelId = children.channelId;
@@ -67,18 +68,19 @@ export default function ResourcesRow(guildId) {
   const tmp5 = ScrollView;
   if (tmp3) {
     let obj2 = {
+      accessibilityRole: "button",
       style: tmp.channelItem,
       onPress() {
           const obj = ActionSheetActionCreatorsDefault;
           const obj2 = { guildId };
-          obj.openLazy(asyncRequire(19055, dependencyMap.paths), closure_4, obj2);
+          obj.openLazy(asyncRequire(19460, dependencyMap.paths), closure_4, obj2);
         },
       children: closure_5(Text, obj3)
     };
-    let PressableOpacity = guildId(6866).PressableOpacity;
-    obj3 = { variant: "body-md/medium", color: "text-default", children: intl.format(guildId(1113).t.F6iMs4, obj4) };
-    Text = guildId(5762).Text;
-    intl = guildId(1113).intl;
+    let PressableOpacity = guildId(7029).PressableOpacity;
+    obj3 = { variant: "body-md/medium", color: "text-default", children: intl.format(guildId(1114).t.F6iMs4, obj4) };
+    Text = guildId(5923).Text;
+    intl = guildId(1114).intl;
     obj4 = { count: arr.length - 2 };
     tmp6 = closure_5(PressableOpacity, obj2);
   }

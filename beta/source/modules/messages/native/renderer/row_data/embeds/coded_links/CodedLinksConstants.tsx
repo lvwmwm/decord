@@ -1,9 +1,9 @@
-// Module ID: 12962
-// Function ID: 12963
+// Module ID: 13424
+// Function ID: 13425
 // Name: CodedLinksConstants
 // Dependencies: [2]
 
-// Module 12962 (CodedLinksConstants)
+// Module 13424 (CodedLinksConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/messages/native/renderer/row_data/embeds/coded_links/CodedLinksConstants.tsx");

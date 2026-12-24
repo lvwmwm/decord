@@ -1,12 +1,12 @@
-// Module ID: 1255
-// Function ID: 1256
+// Module ID: 1256
+// Function ID: 1257
 // Name: ApexUnitUtils
-// Dependencies: [502, 1256, 1257, 2]
+// Dependencies: [502, 1257, 1258, 2]
 // Exports: getInstallationUnitId, getUnitId
 
-// Module 1255 (ApexUnitUtils)
-import FingerprintUtils from "FingerprintUtils" /* 1256 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
+// Module 1256 (ApexUnitUtils)
+import FingerprintUtils from "FingerprintUtils" /* 1257 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;
 

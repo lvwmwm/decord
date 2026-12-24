@@ -1,18 +1,18 @@
-// Module ID: 8554
-// Function ID: 8555
+// Module ID: 8724
+// Function ID: 8725
 // Name: StageRaiseHandSystemMessage
-// Dependencies: [6080, 5093, 5176, 1071, 1113, 2195, 8472, 11, 5851, 8474, 8476, 2]
+// Dependencies: [6243, 5248, 5328, 1071, 1114, 2198, 8642, 11, 6013, 8644, 8646, 2]
 // Exports: createStageRaiseHandSystemMessage
 
-// Module 8554 (StageRaiseHandSystemMessage)
+// Module 8724 (StageRaiseHandSystemMessage)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import intl5 from "intl" /* 1113 */;
-import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2195 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8472 */;
-import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8474 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6080 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+import intl5 from "intl" /* 1114 */;
+import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8642 */;
+import formatUsernameOnClickDefault from "formatUsernameOnClick" /* 8644 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6243 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -61,29 +61,29 @@ export function createStageRaiseHandSystemMessage(message) {
     if (participant != null) {
       rtsState = participant.rtsState;
     }
-    canResult = rtsState === tmp(5851).RequestToSpeakStates.REQUESTED_TO_SPEAK;
+    canResult = rtsState === tmp(6013).RequestToSpeakStates.REQUESTED_TO_SPEAK;
   }
   if (canResult) {
     canResult = toISOStringResult === toISOStringResult1;
   }
   const obj3 = { content: formatToParts(M87x7Y, obj4), showInviteToSpeakButton: canResult, buttonLabel: intl2.string(intl5.t.f0T7hI), ephemeralIndication: tmp10 };
-  const intl = tmp(1113).intl;
+  const intl = tmp(1114).intl;
   formatToParts = intl.formatToParts;
   obj4 = { username: messageAuthorWithProcessedColor.nick, usernameOnClick: formatUsernameOnClickDefault({ message, author: messageAuthorWithProcessedColor, roleStyle }) };
-  M87x7Y = tmp(1113).t.M87x7Y;
-  intl2 = tmp(1113).intl;
+  M87x7Y = tmp(1114).t.M87x7Y;
+  intl2 = tmp(1114).intl;
   tmp10 = undefined;
   if (message.hasFlag(metroImportDefault.EPHEMERAL)) {
     if (message.type === metroImportAll.STAGE_RAISE_HAND) {
       const obj5 = { content: intl3.formatToParts(intl5.t["qDAX++"], obj6), helpArticleLink: tmp6Result.getArticleURL(metroRequire.EPHEMERAL_MESSAGES), helpButtonAccessibilityLabel: intl4.string(intl5.t.htHOrp) };
-      intl3 = tmp(1113).intl;
+      intl3 = tmp(1114).intl;
       obj6 = { handleDelete: obj7 };
       obj7 = { action: "bindDismissMessage", message };
       tmp6Result = HelpdeskUtilsDefault;
-      intl4 = tmp(1113).intl;
+      intl4 = tmp(1114).intl;
       tmp10 = obj5;
     }
   }
-  const merged = Object.assign(tmp6(8476)(message));
+  const merged = Object.assign(tmp6(8646)(message));
   return obj3;
 }

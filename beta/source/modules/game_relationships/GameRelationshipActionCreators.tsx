@@ -1,16 +1,18 @@
-// Module ID: 10627
-// Function ID: 10628
+// Module ID: 10820
+// Function ID: 10821
 // Name: GameRelationshipActionCreators
-// Dependencies: [5, 1071, 5915, 5669, 1113, 1287, 5251, 2]
+// Dependencies: [5, 1071, 6076, 5830, 1114, 1289, 5403, 2]
 
-// Module 10627 (GameRelationshipActionCreators)
-import intl3 from "intl" /* 1113 */;
-import shared from "shared" /* 5251 */;
-import AlertActionCreatorsDefault from "AlertActionCreators" /* 5669 */;
-import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 5915 */;
+// Module 10820 (GameRelationshipActionCreators)
+import intl3 from "intl" /* 1114 */;
+import shared from "shared" /* 5403 */;
+import AlertActionCreatorsDefault from "AlertActionCreators" /* 5830 */;
+import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6076 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
+
+let c5, c6, closure_3;
 
 let closure_4;
 let hasOwnProperty;
@@ -23,8 +25,8 @@ function showRequestFailedAlert(arg0) {
   AlertActionCreatorsDefault;
   intl = intl3.intl;
   if (null == anyErrorMessage) {
-    const intl2 = tmp(1113).intl;
-    anyErrorMessage = intl2.string(tmp(1113).t.fEptJP);
+    const intl2 = tmp(1114).intl;
+    anyErrorMessage = intl2.string(tmp(1114).t.fEptJP);
   }
   show(obj);
 }
@@ -37,57 +39,170 @@ let obj = function _deleteGameRelationship() {
     let c1;
     let c2;
     let closure_0 = arg0;
-    const HTTP = closure_130_0(closure_130_2[5]).HTTP;
-    const obj5 = { url: closure_130_4.USER_GAME_RELATIONSHIP(c0, c1), oldFormErrors: true, rejectWithError: false };
-    const del = HTTP.del;
-    let delResult = del(obj5);
-    await delResult;
-    if (2 === c5) {
-      delResult = closure_3;
-      let c4 = 0;
-      closure_130_6(closure_3);
-    } else if (arg0 === 1) {
-      let c6 = 3;
-      throw value;
-    } else if (arg0 === 2) {
-      c4 = 0;
+    if (c6 === 2) {
       c6 = 3;
-      obj = { value, done: true };
-      return obj;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
+      }
     } else {
-      tmp();
-      c4 = 0;
+      let c4;
+      try {
+        c6 = 2;
+        if (0 === c5) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            let closure_2 = tmp;
+            c0 = undefined;
+            c1 = undefined;
+            ({ userId: c0, applicationId: c1, onSuccess: c2 } = closure_0);
+            c5 = 1;
+            c6 = 1;
+            return { value: "formatToPlainString", done: null };
+          }
+        } else {
+          let delResult;
+          if (1 === c5) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              const obj4 = { value, done: true };
+              return obj4;
+            } else {
+              c4 = 1;
+              const HTTP = closure_130_0(closure_130_2[5]).HTTP;
+              const obj5 = { url: closure_130_4.USER_GAME_RELATIONSHIP(c0, c1), oldFormErrors: true, rejectWithError: false };
+              const del = HTTP.del;
+              delResult = del(obj5);
+              c5 = 3;
+              c6 = 1;
+              const obj6 = { value: delResult, done: false };
+              return obj6;
+            }
+          } else {
+            if (2 === c5) {
+              delResult = closure_3;
+              c4 = 0;
+              closure_130_6(closure_3);
+            } else if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 0;
+              c6 = 3;
+              obj = { value, done: true };
+              return obj;
+            } else {
+              tmp();
+              c4 = 0;
+            }
+            c6 = 3;
+            return { value: "JSON", done: null };
+          }
+        }
+      } catch (tmp21) {
+        closure_3 = tmp21;
+        if (0 === c4) {
+          c6 = 3;
+          throw tmp21;
+        } else {
+          c5 = 2;
+        }
+      }
     }
-    await "JSON";
-    let closure_2 = tmp;
-    ({ userId: c0, applicationId: c1, onSuccess: c2 } = closure_0);
-    return "formatToPlainString";
   });
   return obj(...arguments);
 };
 obj = function _removeGameFriend() {
   obj = _asyncToGenerator(async (userId) => {
-    let applicationId;
-    let closure_2;
     let c3 = 0;
     let c4 = 0;
-    const iter = (async (arg0) => {
+    const iter = (async (arg0, value) => {
       let c0;
       let c1;
-      const obj5 = {
-        userId,
-        applicationId,
-        onSuccess() {
-          const AccessibilityAnnouncer = userId(closure_1_2[6]).AccessibilityAnnouncer;
-          const announce = AccessibilityAnnouncer.announce;
-          const intl = userId(closure_1_2[4]).intl;
-          announce(intl.string(userId(closure_1_2[4]).t.zRf8cO));
+      if (c4 === 2) {
+        c4 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          return { value, done: true };
+        } else {
+          return { value: "JSON", done: null };
         }
-      };
-      await closure_130_7(obj5);
-      await "JSON";
-      ({ userId: c0, applicationId: c1 } = closure_0);
-      return "formatToPlainString";
+      } else {
+        try {
+          c4 = 2;
+          if (0 === c3) {
+            if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              return { value, done: true };
+            } else {
+              closure_2 = tmp4;
+              let closure_1 = tmp;
+              userId = undefined;
+              applicationId = undefined;
+              ({ userId: c0, applicationId: c1 } = closure_0);
+              c3 = 1;
+              c4 = 1;
+              return { value: "formatToPlainString", done: null };
+            }
+          } else if (1 === c3) {
+            if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              return { value, done: true };
+            } else {
+              c3 = 2;
+              c4 = 1;
+              const obj5 = {
+                userId,
+                applicationId,
+                onSuccess() {
+                          const AccessibilityAnnouncer = userId(closure_1_2[6]).AccessibilityAnnouncer;
+                          const announce = AccessibilityAnnouncer.announce;
+                          const intl = userId(closure_1_2[4]).intl;
+                          announce(intl.string(userId(closure_1_2[4]).t.zRf8cO));
+                        }
+              };
+              const obj6 = { value: closure_130_7(obj5), done: false };
+              return obj6;
+            }
+          } else if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            return { value, done: true };
+          } else {
+            c4 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp11) {
+          c4 = 3;
+          throw tmp11;
+        }
+      }
     })();
     iter.next();
     return iter;
@@ -96,27 +211,80 @@ obj = function _removeGameFriend() {
 };
 obj = function _cancelGameFriendRequest() {
   obj = _asyncToGenerator(async (userId) => {
-    let applicationId;
-    let closure_2;
     let c3 = 0;
     let c4 = 0;
-    const iter = (async (arg0) => {
+    const iter = (async (arg0, value) => {
       let c0;
       let c1;
-      const obj5 = {
-        userId,
-        applicationId,
-        onSuccess() {
-          const AccessibilityAnnouncer = userId(closure_1_2[6]).AccessibilityAnnouncer;
-          const announce = AccessibilityAnnouncer.announce;
-          const intl = userId(closure_1_2[4]).intl;
-          announce(intl.string(userId(closure_1_2[4]).t.XMf21q));
+      if (c4 === 2) {
+        c4 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          return { value, done: true };
+        } else {
+          return { value: "JSON", done: null };
         }
-      };
-      await closure_130_7(obj5);
-      await "JSON";
-      ({ userId: c0, applicationId: c1 } = closure_0);
-      return "formatToPlainString";
+      } else {
+        try {
+          c4 = 2;
+          if (0 === c3) {
+            if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              return { value, done: true };
+            } else {
+              closure_2 = tmp4;
+              let closure_1 = tmp;
+              userId = undefined;
+              applicationId = undefined;
+              ({ userId: c0, applicationId: c1 } = closure_0);
+              c3 = 1;
+              c4 = 1;
+              return { value: "formatToPlainString", done: null };
+            }
+          } else if (1 === c3) {
+            if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              return { value, done: true };
+            } else {
+              c3 = 2;
+              c4 = 1;
+              const obj5 = {
+                userId,
+                applicationId,
+                onSuccess() {
+                          const AccessibilityAnnouncer = userId(closure_1_2[6]).AccessibilityAnnouncer;
+                          const announce = AccessibilityAnnouncer.announce;
+                          const intl = userId(closure_1_2[4]).intl;
+                          announce(intl.string(userId(closure_1_2[4]).t.XMf21q));
+                        }
+              };
+              const obj6 = { value: closure_130_7(obj5), done: false };
+              return obj6;
+            }
+          } else if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 3;
+            return { value, done: true };
+          } else {
+            c4 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp11) {
+          c4 = 3;
+          throw tmp11;
+        }
+      }
     })();
     iter.next();
     return iter;
@@ -136,7 +304,7 @@ obj = {
     }
     ({ userId, applicationId } = arg0);
     const FRIEND = constants.FRIEND;
-    const HTTP = onSuccess(1287).HTTP;
+    const HTTP = onSuccess(1289).HTTP;
     const request = { url: closure_4.USER_GAME_RELATIONSHIP(userId, applicationId), body: { type: FRIEND }, oldFormErrors: true, rejectWithError: false };
     const putResult = HTTP.put(request);
     const nextPromise = putResult.then(() => {

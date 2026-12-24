@@ -1,15 +1,15 @@
-// Module ID: 18272
-// Function ID: 18273
+// Module ID: 18708
+// Function ID: 18709
 // Name: PromotionalEmailCheckBox
-// Dependencies: [19, 17, 5911, 21, 5244, 5305, 18273, 1113, 6876, 5762, 2]
+// Dependencies: [19, 17, 6073, 21, 5396, 5430, 18709, 1114, 7039, 5923, 2]
 // Exports: default
 
-// Module 18272 (PromotionalEmailCheckBox)
+// Module 18708 (PromotionalEmailCheckBox)
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import PromoEmailConsentStore from "PromoEmailConsentStore" /* 5911 */;
+import PromoEmailConsentStore from "PromoEmailConsentStore" /* 6073 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

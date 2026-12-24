@@ -1,14 +1,14 @@
-// Module ID: 20161
-// Function ID: 20162
+// Module ID: 20488
+// Function ID: 20489
 // Name: VoiceChannelAppHeaderButtons
-// Dependencies: [19, 21, 20162, 20103, 18013, 6760, 1113, 4479, 13876, 13873, 2]
+// Dependencies: [19, 21, 20489, 20430, 18433, 6923, 1114, 4595, 14276, 14273, 2]
 // Exports: default
 
-// Module 20161 (VoiceChannelAppHeaderButtons)
-import _modDef4479 from "module_4479" /* 4479 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13873 */;
-import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 13876 */;
-import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20103 */;
+// Module 20488 (VoiceChannelAppHeaderButtons)
+import _modDef4595 from "module_4595" /* 4595 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14273 */;
+import VoiceChannelAppActionCreators from "VoiceChannelAppActionCreators" /* 14276 */;
+import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20430 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -27,17 +27,17 @@ export default function VoiceChannelAppHeaderButtons(arg0) {
   let string;
   ({ channel, inCall } = arg0);
   let id;
-  let obj = id(20162);
+  let obj = id(20489);
   const voiceChannelAppAvailable = obj.useVoiceChannelAppAvailable(channel, inCall);
-  const obj2 = id(20162);
+  const obj2 = id(20489);
   const voiceChannelAppOpen = obj2.useVoiceChannelAppOpen(channel, inCall);
-  const obj3 = id(20162);
+  const obj3 = id(20489);
   const voiceChannelAppVisible = obj3.useVoiceChannelAppVisible(channel);
   id = channel.id;
   let tmp7Result = null;
   if (voiceChannelAppAvailable) {
     const obj4 = {
-      icon: importDefault(voiceChannelAppVisible ? 18013 : 6760),
+      icon: importDefault(voiceChannelAppVisible ? 18433 : 6923),
       accessibilityLabel: string(ZtYyOx),
       onPress() {
           const obj = VoiceChannelAppActionCreators;
@@ -45,28 +45,28 @@ export default function VoiceChannelAppHeaderButtons(arg0) {
         }
     };
     const tmp11 = VoicePanelIconButtonDefault;
-    const intl = tmp(1113).intl;
+    const intl = tmp(1114).intl;
     string = intl.string;
     const tmp7 = closure_5;
     const tmp8 = closure_4;
     if (voiceChannelAppVisible) {
-      ZtYyOx = tmp(1113).t["3jrUBj"];
+      ZtYyOx = tmp(1114).t["3jrUBj"];
     } else {
-      ZtYyOx = tmp10(4479).ZtYyOx;
+      ZtYyOx = tmp10(4595).ZtYyOx;
     }
     const items = [closure_3(tmp11, obj4), ];
     let tmp9Result = null;
     if (voiceChannelAppOpen) {
       const obj5 = {
         icon: AssetRegistryDefault,
-        accessibilityLabel: intl2.string(_modDef4479["D+wwh8"]),
+        accessibilityLabel: intl2.string(_modDef4595["D+wwh8"]),
         onPress() {
               const obj = VoiceChannelAppActionCreators;
               return obj.closeVoiceChannelApp(id);
             }
       };
       const tmp10Result = VoicePanelIconButtonDefault;
-      intl2 = tmp(1113).intl;
+      intl2 = tmp(1114).intl;
       tmp9Result = tmp9(tmp10Result, obj5);
     }
     const obj6 = { children: items };

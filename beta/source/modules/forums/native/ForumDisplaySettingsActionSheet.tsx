@@ -1,15 +1,15 @@
-// Module ID: 13851
-// Function ID: 13852
+// Module ID: 14251
+// Function ID: 14252
 // Name: ForumDisplaySettingsActionSheet
-// Dependencies: [32, 19, 5093, 12466, 21, 1113, 5102, 5103, 5104, 504, 5771, 8281, 7709, 7652, 9186, 6996, 5761, 575, 6946, 6949, 2]
+// Dependencies: [32, 19, 5248, 12929, 21, 1114, 5256, 5257, 5258, 504, 5932, 8446, 7874, 7815, 9377, 7159, 5922, 575, 7109, 7112, 2]
 // Exports: default
 
-// Module 13851 (ForumDisplaySettingsActionSheet)
-import Tracking from "Tracking" /* 8281 */;
+// Module 14251 (ForumDisplaySettingsActionSheet)
+import Tracking from "Tracking" /* 8446 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import ForumChannelStore from "ForumChannelStore" /* 12466 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import ForumChannelStore from "ForumChannelStore" /* 12929 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -27,10 +27,10 @@ export default function ForumDisplaySettingsActionSheet(channelId) {
   let BottomSheetScrollView;
   let BottomSheetTitleHeader;
   let _undefined;
-  let _undefined2;
   let _undefined3;
+  let _undefined4;
   let c10;
-  let c5;
+  let c11;
   let c6;
   let c7;
   let c8;
@@ -55,36 +55,45 @@ export default function ForumDisplaySettingsActionSheet(channelId) {
   let items2;
   let items3;
   let items4;
-  let obj16;
+  let obj15;
+  let obj3;
   let obj4;
-  let obj5;
   channelId = channelId.channelId;
   let sortOrder;
-  c5 = undefined;
+  let closure_5;
   c6 = undefined;
   c7 = undefined;
   c8 = undefined;
   c9 = undefined;
   c10 = undefined;
+  c11 = undefined;
+  let ref;
+  let ref1;
+  let ref2;
   let obj = channelId(sortOrder[9]);
-  const items = [c5];
+  const items = [closure_5];
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId));
   const tmp3 = c7(channelId);
   sortOrder = tmp3.sortOrder;
   const layoutType = tmp3.layoutType;
   const tagSetting = tmp3.tagSetting;
   react = c6();
-  [c5, c6] = layoutType(react.useState(sortOrder), 2);
-  layoutType(react.useState(sortOrder), 2);
-  [c7, c8] = layoutType(react.useState(layoutType), 2);
-  const tmp5 = layoutType(react.useState(layoutType), 2);
-  [c9, c10] = layoutType(react.useState(tagSetting), 2);
-  const tmp6 = layoutType(react.useState(tagSetting), 2);
-  const ref = react.useRef(null);
-  const ref1 = react.useRef(null);
-  const ref2 = react.useRef(null);
-  let obj3 = channelId(sortOrder[10]);
-  const unmountEffect = obj3.useUnmountEffect(() => {
+  let isGameInvitesChannelResult;
+  if (stateFromStores != null) {
+    isGameInvitesChannelResult = stateFromStores.isGameInvitesChannel();
+  }
+  closure_5 = !isGameInvitesChannelResult;
+  let tmp5 = layoutType(react.useState(sortOrder), 2);
+  [c6, c7] = tmp5;
+  [c8, c9] = layoutType(react.useState(layoutType), 2);
+  const tmp6 = layoutType(react.useState(layoutType), 2);
+  [c10, c11] = layoutType(react.useState(tagSetting), 2);
+  const tmp7 = layoutType(react.useState(tagSetting), 2);
+  ref = react.useRef(null);
+  ref1 = react.useRef(null);
+  ref2 = react.useRef(null);
+  const tmpResult = channelId(sortOrder[10]);
+  const unmountEffect = tmpResult.useUnmountEffect(() => {
     if (null != stateFromStores) {
       if (sortOrder !== sortOrder) {
         const obj5 = { guildId: null, channelId: null, sortOrder };
@@ -92,121 +101,124 @@ export default function ForumDisplaySettingsActionSheet(channelId) {
         const obj = Tracking;
         const result = obj.trackForumSortOrderUpdated(obj5);
       }
-      if (layoutType !== forumLayout) {
-        const obj6 = { guildId: null, channelId: null, forumLayout };
-        ({ guild_id: obj4.guildId, id: obj4.channelId } = stateFromStores);
-        const obj3 = Tracking;
-        const result1 = obj3.trackForumLayoutUpdated(obj6);
+      const tmp5 = closure_5;
+      if (tmp5) {
+        if (layoutType !== forumLayout) {
+          const obj6 = { guildId: null, channelId: null, forumLayout };
+          ({ guild_id: obj4.guildId, id: obj4.channelId } = stateFromStores);
+          const obj3 = Tracking;
+          const result1 = obj3.trackForumLayoutUpdated(obj6);
+        }
+        const state = closure_4.getState();
+        state.setLayoutType(channelId, forumLayout);
       }
-      const state = closure_4.getState();
-      state.setLayoutType(channelId, forumLayout);
       const state1 = closure_4.getState();
       state1.setSortOrder(channelId, sortOrder);
       const state2 = closure_4.getState();
-      state2.setTagSetting(channelId, c9);
+      state2.setTagSetting(channelId, c10);
     }
   });
   [][0] = stateFromStores;
   if (null == stateFromStores) {
     return null;
   } else {
-    const tmp12 = null != stateFromStores.availableTags && stateFromStores.availableTags.length > 0;
-    const obj2 = { scrollable: true, header: c8(BottomSheetTitleHeader, obj4), children: c8(BottomSheetScrollView, obj16) };
+    const tmp13 = null != stateFromStores.availableTags && stateFromStores.availableTags.length > 0;
+    const obj2 = { scrollable: true, header: c8(BottomSheetTitleHeader, obj3), children: tmp14(BottomSheetScrollView, obj15) };
     const ActionSheet = tmp(tmp2[12]).ActionSheet;
-    obj4 = { title: intl.string(tmp(tmp2[5]).t.xyYt8A), leading: c8(ActionSheetHeaderPressableText, obj5) };
+    obj3 = { title: intl.string(tmp(tmp2[5]).t.xyYt8A), leading: c8(ActionSheetHeaderPressableText, obj4) };
     BottomSheetTitleHeader = tmp(tmp2[13]).BottomSheetTitleHeader;
     intl = tmp(tmp2[5]).intl;
-    obj5 = { onPress: tmp11, label: intl2.string(tmp(tmp2[5]).t.yBZMsQ) };
+    obj4 = { onPress: tmp12, label: intl2.string(tmp(tmp2[5]).t.yBZMsQ) };
     ActionSheetHeaderPressableText = tmp(tmp2[14]).ActionSheetHeaderPressableText;
     intl2 = tmp(tmp2[5]).intl;
     BottomSheetScrollView = tmp(tmp2[15]).BottomSheetScrollView;
-    let obj6 = { direction: "vertical", spacing: stateFromStores(tmp2[17]).space.PX_16, children: items2 };
+    let obj5 = { direction: "vertical", spacing: stateFromStores(tmp2[17]).space.PX_16, children: items2 };
     const Stack = tmp(tmp2[16]).Stack;
-    const obj7 = {
+    let obj6 = {
       groupRef: ref,
       hasIcons: false,
       defaultValue: sortOrder,
       onChange: function handleSortOrderChange(arg0) {
           _undefined(arg0);
         },
-      title: intl3.string(channelId(sortOrder[5]).t.f8wNDl),
-      accessibilityLabel: intl4.string(channelId(sortOrder[5]).t.f8wNDl),
+      title: intl3.string(tmp(tmp2[5]).t.f8wNDl),
+      accessibilityLabel: intl4.string(tmp(tmp2[5]).t.f8wNDl),
       children: items1.map((label) => {
           const value = label.value;
-          return _undefined2(channelId(sortOrder[19]).TableRadioRow, { label: label.label, value }, value);
+          return forumLayout(channelId(sortOrder[19]).TableRadioRow, { label: label.label, value }, value);
         })
     };
     const TableRadioGroup = tmp(tmp2[18]).TableRadioGroup;
     intl3 = tmp(tmp2[5]).intl;
     intl4 = tmp(tmp2[5]).intl;
-    const obj8 = { label: intl5.string(channelId(sortOrder[5]).t.jOPmcI), value: channelId(sortOrder[6]).ThreadSortOrder.LATEST_ACTIVITY };
+    const obj7 = { label: intl5.string(channelId(sortOrder[5]).t.jOPmcI), value: channelId(sortOrder[6]).ThreadSortOrder.LATEST_ACTIVITY };
     intl5 = tmp(tmp2[5]).intl;
-    items1 = [obj8, ];
-    const obj9 = { label: intl6.string(channelId(sortOrder[5]).t.UIltXd), value: channelId(sortOrder[6]).ThreadSortOrder.CREATION_DATE };
+    items1 = [obj7, ];
+    const obj8 = { label: intl6.string(channelId(sortOrder[5]).t.UIltXd), value: channelId(sortOrder[6]).ThreadSortOrder.CREATION_DATE };
     intl6 = tmp(tmp2[5]).intl;
-    items1[1] = obj9;
-    items2 = [c8(TableRadioGroup, obj7), , ];
-    let tmp13Result = null;
-    const tmp14 = c9;
+    items1[1] = obj8;
+    items2 = [c8(TableRadioGroup, obj6), , ];
+    let tmp14Result = null;
+    const tmp15 = c9;
     if (stateFromStores.isForumChannel()) {
-      tmp13Result = null;
-      if (!stateFromStores.isGameInvitesChannel()) {
-        const obj10 = {
+      tmp14Result = null;
+      if (!isGameInvitesChannelResult) {
+        const obj9 = {
           groupRef: ref1,
           hasIcons: false,
           defaultValue: layoutType,
           onChange: function handleLayoutTypeChange(arg0) {
-                  _undefined2(arg0);
+                  _undefined3(arg0);
                 },
           title: intl7.string(channelId(sortOrder[5]).t.mFMDSq),
-          accessibilityLabel: intl8.string(channelId(sortOrder[5]).t.h850Ss),
+          accessibilityLabel: intl8.string(channelId(sortOrder[5]).t.mFMDSq),
           children: items3.map((label) => {
                   const value = label.value;
-                  return _undefined2(channelId(sortOrder[19]).TableRadioRow, { label: label.label, value }, value);
+                  return forumLayout(channelId(sortOrder[19]).TableRadioRow, { label: label.label, value }, value);
                 })
         };
         const TableRadioGroup2 = tmp(tmp2[18]).TableRadioGroup;
         intl7 = tmp(tmp2[5]).intl;
         intl8 = tmp(tmp2[5]).intl;
-        const obj11 = { label: intl9.string(channelId(sortOrder[5]).t["NJFr+g"]), value: channelId(sortOrder[7]).ForumLayout.LIST };
+        const obj10 = { label: intl9.string(channelId(sortOrder[5]).t["NJFr+g"]), value: channelId(sortOrder[7]).ForumLayout.LIST };
         intl9 = tmp(tmp2[5]).intl;
-        items3 = [obj11, ];
-        const obj12 = { label: intl10.string(channelId(sortOrder[5]).t.wKeggb), value: channelId(sortOrder[7]).ForumLayout.GRID };
+        items3 = [obj10, ];
+        const obj11 = { label: intl10.string(channelId(sortOrder[5]).t.wKeggb), value: channelId(sortOrder[7]).ForumLayout.GRID };
         intl10 = tmp(tmp2[5]).intl;
-        items3[1] = obj12;
-        tmp13Result = tmp13(TableRadioGroup2, obj10);
+        items3[1] = obj11;
+        tmp14Result = tmp14(TableRadioGroup2, obj9);
       }
     }
-    items2[1] = tmp13Result;
-    let tmp13Result2 = null;
-    if (tmp12) {
-      const obj13 = {
+    items2[1] = tmp14Result;
+    let tmp14Result2 = null;
+    if (tmp13) {
+      const obj12 = {
         groupRef: ref2,
         hasIcons: false,
         defaultValue: tagSetting,
         onChange: function handleTagSettingChange(arg0) {
-              _undefined3(arg0);
+              _undefined4(arg0);
             },
         title: intl11.string(channelId(sortOrder[5]).t.Paxaug),
         accessibilityLabel: intl12.string(channelId(sortOrder[5]).t.f8wNDl),
         children: items4.map((label) => {
               const value = label.value;
-              return _undefined2(channelId(sortOrder[19]).TableRadioRow, { label: label.label, value }, value);
+              return forumLayout(channelId(sortOrder[19]).TableRadioRow, { label: label.label, value }, value);
             })
       };
       const TableRadioGroup3 = tmp(tmp2[18]).TableRadioGroup;
       intl11 = tmp(tmp2[5]).intl;
       intl12 = tmp(tmp2[5]).intl;
-      const obj14 = { label: intl13.string(channelId(sortOrder[5]).t.rQ0ctQ), value: channelId(sortOrder[8]).ThreadSearchTagSetting.MATCH_SOME };
+      const obj13 = { label: intl13.string(channelId(sortOrder[5]).t.rQ0ctQ), value: channelId(sortOrder[8]).ThreadSearchTagSetting.MATCH_SOME };
       intl13 = tmp(tmp2[5]).intl;
-      items4 = [obj14, ];
-      const obj15 = { label: intl14.string(channelId(sortOrder[5]).t.FCXUu0), value: channelId(sortOrder[8]).ThreadSearchTagSetting.MATCH_ALL };
+      items4 = [obj13, ];
+      const obj14 = { label: intl14.string(channelId(sortOrder[5]).t.FCXUu0), value: channelId(sortOrder[8]).ThreadSearchTagSetting.MATCH_ALL };
       intl14 = tmp(tmp2[5]).intl;
-      items4[1] = obj15;
-      tmp13Result2 = tmp13(TableRadioGroup3, obj13);
+      items4[1] = obj14;
+      tmp14Result2 = tmp14(TableRadioGroup3, obj12);
     }
-    items2[2] = tmp13Result2;
-    obj16 = { children: tmp14(Stack, obj6) };
+    items2[2] = tmp14Result2;
+    obj15 = { children: tmp15(Stack, obj5) };
     return c8(ActionSheet, obj2);
   }
 };

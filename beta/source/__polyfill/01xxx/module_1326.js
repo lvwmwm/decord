@@ -4,4 +4,4 @@
 
 // Module 1326
 
-export default Math.pow;
+export default Math.max;

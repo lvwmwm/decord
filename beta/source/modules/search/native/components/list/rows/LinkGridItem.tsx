@@ -1,39 +1,38 @@
-// Module ID: 19642
-// Function ID: 19643
+// Module ID: 19973
+// Function ID: 19974
 // Name: LinkGridItem
-// Dependencies: [32, 19, 17, 5093, 8310, 9111, 21, 5244, 504, 1113, 8593, 19643, 5762, 6796, 13329, 5967, 12019, 19636, 6866, 19634, 38, 7980, 2]
+// Dependencies: [32, 19, 17, 5248, 8477, 9302, 21, 5396, 504, 1114, 8763, 19974, 5923, 6959, 12383, 6128, 12502, 19967, 7029, 19965, 8152, 2]
 
-// Module 19642 (LinkGridItem)
-import _modDef38 from "module_38" /* 38 */;
-import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import LinkIcon from "LinkIcon" /* 5967 */;
-import ChatIcon from "ChatIcon" /* 6796 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 7980 */;
-import renderMessageMarkup from "renderMessageMarkup" /* 8593 */;
-import MarkupReactLinkUtils from "MarkupReactLinkUtils" /* 12019 */;
-import SearchPlatformUtils from "SearchPlatformUtils" /* 13329 */;
-import SearchMediaImage from "SearchMediaImage" /* 19634 */;
-import SearchResultLinkPreviewMarkup from "SearchResultLinkPreviewMarkup" /* 19643 */;
+// Module 19973 (LinkGridItem)
+import intl3 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import LinkIcon from "LinkIcon" /* 6128 */;
+import ChatIcon from "ChatIcon" /* 6959 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8152 */;
+import renderMessageMarkup from "renderMessageMarkup" /* 8763 */;
+import SearchPlatformUtils from "SearchPlatformUtils" /* 12383 */;
+import MarkupReactLinkUtils from "MarkupReactLinkUtils" /* 12502 */;
+import SearchMediaImage from "SearchMediaImage" /* 19965 */;
+import SearchResultLinkPreviewMarkup from "SearchResultLinkPreviewMarkup" /* 19974 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import SearchMessageStore from "SearchMessageStore" /* 8310 */;
-import SearchConstants from "SearchConstants" /* 9111 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import SearchMessageStore from "SearchMessageStore" /* 8477 */;
+import SearchConstants from "SearchConstants" /* 9302 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c10;
 let c9;
-let closure_12;
+let closure_4;
 let hasOwnProperty;
-let metroRequire;
+let metroImportAll;
 let unpackModuleId;
-const f120221 = (type) => {
+const f122131 = (type) => {
   if (Array.isArray(type)) {
-    const item = type.forEach(f120221);
+    const item = type.forEach(f122131);
   } else {
     if ("link" !== type.type) {
       if ("channelMention" !== type.type) {
@@ -43,19 +42,19 @@ const f120221 = (type) => {
           closure_1 = tmp2;
           const _Array = Array;
           if (Array.isArray(content)) {
-            const item1 = content.forEach(f120221);
+            const item1 = content.forEach(f122131);
           } else {
             if ("link" !== content.type) {
               if ("channelMention" !== content.type) {
                 if (null != content.content) {
-                  closure_2_14(content.content, closure_0, closure_1);
+                  closure_2_13(content.content, closure_0, closure_1);
                 }
               }
             }
             if (0 === closure_0) {
               closure_1(content);
             } else {
-              closure_2_14(content, closure_0 - 1, closure_1);
+              closure_2_13(content, closure_0 - 1, closure_1);
             }
           }
         }
@@ -68,19 +67,19 @@ const f120221 = (type) => {
       closure_1 = tmp2;
       const _Array2 = Array;
       if (Array.isArray(type)) {
-        const item2 = type.forEach(f120221);
+        const item2 = type.forEach(f122131);
       } else {
         if ("link" !== type.type) {
           if ("channelMention" !== type.type) {
             if (null != type.content) {
-              closure_2_14(type.content, diff, closure_1);
+              closure_2_13(type.content, diff, closure_1);
             }
           }
         }
         if (0 === diff) {
           closure_1(type);
         } else {
-          closure_2_14(type, diff - 1, closure_1);
+          closure_2_13(type, diff - 1, closure_1);
         }
       }
     }
@@ -91,7 +90,7 @@ function getLinkNodeAtIndex(content, diff, fn) {
   let closure_0 = diff;
   let closure_1 = fn;
   if (Array.isArray(content)) {
-    const item = content.forEach(f120221);
+    const item = content.forEach(f122131);
   } else {
     if ("link" !== content.type) {
       if ("channelMention" !== content.type) {
@@ -121,30 +120,30 @@ function LinkParsedGridItem(author) {
   const onPressSearchLink = author.onPressSearchLink;
   const onPressGuildVoiceChannelMention = author.onPressGuildVoiceChannelMention;
   const onPress = author.onPress;
-  let stateFromStores;
+  let postProcessor;
   ({ imageStyle, containerStyle } = author);
-  let tmp = closure_13();
+  let tmp = postProcessor();
   const tapToSee = tmp;
   let tmp2 = author;
-  const tmp3 = channelId;
-  let obj = author(channelId[8]);
-  const items = [stateFromStores];
-  stateFromStores = obj.useStateFromStores(items, () => SearchMessageStore.getMessage(messageId));
-  let obj2 = author(channelId[8]);
-  const items1 = [tapToSee];
+  const tmp3 = linkIndex;
+  let obj = author(linkIndex[8]);
+  const items = [tapToSee];
+  const stateFromStores = obj.useStateFromStores(items, () => SearchMessageStore.getMessage(messageId));
+  let obj2 = author(linkIndex[8]);
+  const items1 = [onPress];
   const stateFromStores1 = obj2.useStateFromStores(items1, () => ChannelStore.getChannel(channelId));
-  let obj3 = onPressSearchLink;
-  const tmp6 = messageId(onPressSearchLink.useState(null), 2);
+  let obj3 = messageId;
+  const tmp6 = channelId(messageId.useState(null), 2);
   const first = tmp6[0];
   let closure_11 = tmp6[1];
   const items2 = [linkIndex];
-  const postProcessor = onPressSearchLink.useCallback((type) => {
+  postProcessor = messageId.useCallback((type) => {
     const tmp = linkIndex;
     const tmp2 = closure_11;
     let closure_0 = linkIndex;
     let closure_1 = closure_11;
     if (Array.isArray(type)) {
-      let item = type.forEach(f120221);
+      let item = type.forEach(f122131);
     } else {
       if ("link" !== type.type) {
         if ("channelMention" !== type.type) {
@@ -154,7 +153,7 @@ function LinkParsedGridItem(author) {
             closure_1 = tmp2;
             let _Array = Array;
             if (Array.isArray(content)) {
-              let item1 = content.forEach(f120221);
+              let item1 = content.forEach(f122131);
             } else {
               if ("link" !== content.type) {
                 if ("channelMention" !== content.type) {
@@ -179,7 +178,7 @@ function LinkParsedGridItem(author) {
         closure_1 = tmp2;
         let _Array2 = Array;
         if (Array.isArray(type)) {
-          let item2 = type.forEach(f120221);
+          let item2 = type.forEach(f122131);
         } else {
           if ("link" !== type.type) {
             if ("channelMention" !== type.type) {
@@ -200,7 +199,7 @@ function LinkParsedGridItem(author) {
   }, items2);
   const items3 = [stateFromStores, postProcessor];
   const items4 = [first, tmp.tapToSee];
-  const memo = onPressSearchLink.useMemo(() => {
+  const memo = messageId.useMemo(() => {
     let obj;
     let obj4;
     if (null == stateFromStores) {
@@ -208,21 +207,21 @@ function LinkParsedGridItem(author) {
       return intl.string(intl3.t.mE3KJN);
     } else {
       const obj2 = { postProcessor };
-      const obj3 = { pointerEvents: "none", children: unpackModuleId(Text_Text.Text, obj4) };
+      const obj3 = { pointerEvents: "none", children: authStore(Text_Text.Text, obj4) };
       obj4 = { variant: "body-md/semibold", color: "mobile-text-heading-primary", lineClamp: 1, children: obj.renderMessageMarkupWithParser(SearchResultLinkPreviewMarkup.NativeSearchResultLinkPreviewParser, tmp, obj2).content };
       obj = renderMessageMarkup;
-      return unpackModuleId(hasOwnProperty, obj3);
+      return authStore(React3, obj3);
     }
   }, items3);
   let target;
-  const memo1 = onPressSearchLink.useMemo(() => {
+  const memo1 = messageId.useMemo(() => {
     let intl;
     if (null != first) {
       if ("link" === first.type) {
         if (null != first.target) {
           if ("" !== first.target) {
             const obj2 = { variant: "body-xs/normal", color: "text-link", lineClamp: 1, children: first.target };
-            return unpackModuleId(Text_Text.Text, obj2);
+            return authStore(Text_Text.Text, obj2);
           }
         }
       }
@@ -234,15 +233,15 @@ function LinkParsedGridItem(author) {
       }
       if ("channelMention" === type) {
         const obj3 = { variant: "body-xs/normal", color: "text-link", lineClamp: 1, children: first.originalLink };
-        return unpackModuleId(Text_Text.Text, obj3);
+        return authStore(Text_Text.Text, obj3);
       }
     }
     const obj = { variant: "body-xs/normal", color: "interactive-text-default", lineClamp: 1, style: tapToSee.tapToSee, children: intl.string(intl3.t.q2IIoP) };
     const Text = Text_Text.Text;
     intl = intl3.intl;
-    return unpackModuleId(Text, obj);
+    return authStore(Text, obj);
   }, items4);
-  const useMemo = onPressSearchLink.useMemo;
+  const useMemo = messageId.useMemo;
   if (first != null) {
     target = first.target;
   }
@@ -259,12 +258,12 @@ function LinkParsedGridItem(author) {
       type = tmp.type;
     }
     if ("channelMention" === type) {
-      return unpackModuleId(ChatIcon.ChatIcon, { size: "lg" });
+      return authStore(ChatIcon.ChatIcon, { size: "lg" });
     } else if ("link" === type) {
       const obj = SearchPlatformUtils;
-      return unpackModuleId(obj.getUrlIcon(first.target), { size: "lg" });
+      return authStore(obj.getUrlIcon(first.target), { size: "lg" });
     } else {
-      return unpackModuleId(LinkIcon.LinkIcon, { size: "lg" });
+      return authStore(LinkIcon.LinkIcon, { size: "lg" });
     }
   }, items5);
   const items7 = [author, ];
@@ -314,15 +313,15 @@ function LinkParsedGridItem(author) {
   }, items8);
   let obj4 = { containerStyle, onPress: callback1, children: items10 };
   const SearchListCardContainer = tmp2(tmp3[17]).SearchListCardContainer;
-  let obj5 = { thumbnail: closure_11(onPressGuildVoiceChannelMention, obj6) };
+  let obj5 = { thumbnail: first(onPressSearchLink, obj6) };
   obj6 = { style: items9, children: memo2 };
   items9 = [tmp.iconContainer, imageStyle];
   const SearchListCardThumbnail = tmp2(tmp3[17]).SearchListCardThumbnail;
-  items10 = [closure_11(SearchListCardThumbnail, obj5), closure_11(tmp2(tmp3[17]).SearchListCardContent, { label: memo, subLabel: memo1 }), ];
-  const obj7 = { onPress: callback2, children: closure_11(tmp2(tmp3[17]).SearchListCardFooter, { author, avatarSource: memo21, channel: stateFromStores1 }) };
+  items10 = [first(SearchListCardThumbnail, obj5), first(tmp2(tmp3[17]).SearchListCardContent, { label: memo, subLabel: memo1 }), ];
+  const obj7 = { onPress: callback2, children: first(tmp2(tmp3[17]).SearchListCardFooter, { author, avatarSource: memo21, channel: stateFromStores1 }) };
   const PressableHighlight = tmp2(tmp3[18]).PressableHighlight;
-  items10[2] = closure_11(PressableHighlight, obj7);
-  return postProcessor(SearchListCardContainer, obj4);
+  items10[2] = first(PressableHighlight, obj7);
+  return closure_11(SearchListCardContainer, obj4);
 }
 function LinkEmbedGridItem(embed) {
   let Text;
@@ -335,18 +334,19 @@ function LinkEmbedGridItem(embed) {
   const onPressSearchLink = embed.onPressSearchLink;
   const onPress = embed.onPress;
   const imageStyle = embed.imageStyle;
+  let url2;
   const containerStyle = embed.containerStyle;
-  const tmp = closure_13();
+  const tmp = url2();
   let closure_8 = tmp;
-  let obj = embed(author[8]);
-  let items = [closure_8];
+  let obj = embed(sources[8]);
+  let items = [imageStyle];
   const stateFromStores = obj.useStateFromStores(items, () => SearchMessageStore.getMessage(messageId));
-  let obj2 = embed(author[8]);
-  const items1 = [imageStyle];
+  let obj2 = embed(sources[8]);
+  const items1 = [onPress];
   const stateFromStores1 = obj2.useStateFromStores(items1, () => ChannelStore.getChannel(channelId));
-  const scale = onPress().scale;
+  const scale = onPressSearchLink().scale;
   let url = embed.url;
-  let url2 = embed.rawTitle;
+  url2 = embed.rawTitle;
   if (url2 == null) {
     const author2 = embed.author;
     let name;
@@ -358,10 +358,11 @@ function LinkEmbedGridItem(embed) {
   if (url2 == null) {
     url2 = embed.url;
   }
+  let obj3 = channelId;
   const items2 = [author.id, channelId, embed, imageStyle, messageId, scale, sources, tmp.iconContainer];
   const items3 = [author, ];
   let guild_id;
-  const memo = messageId.useMemo(() => {
+  const memo = channelId.useMemo(() => {
     let iconContainer;
     let obj = {
       messageId,
@@ -372,22 +373,22 @@ function LinkEmbedGridItem(embed) {
       containerStyle: imageStyle,
       renderFallback() {
         let items;
-        const obj = { style: items, children: url(embed(author[15]).LinkIcon, { size: "md" }) };
+        const obj = { style: items, children: scale(embed(sources[15]).LinkIcon, { size: "md" }) };
         items = [iconContainer.iconContainer, imageStyle];
-        return url(onPressSearchLink, obj);
+        return scale(messageId, obj);
       },
       scale,
-      containerHeight: imageStyle.height + React4,
-      containerWidth: imageStyle.width + React4
+      containerHeight: imageStyle.height + metroImportAll,
+      containerWidth: imageStyle.width + metroImportAll
     };
-    return unpackModuleId(SearchMediaImage.SearchEmbedMediaImage, obj);
+    return authStore(SearchMediaImage.SearchEmbedMediaImage, obj);
   }, items2);
-  const useMemo = messageId.useMemo;
+  const useMemo = channelId.useMemo;
   if (stateFromStores1 != null) {
     guild_id = stateFromStores1.guild_id;
   }
   items3[1] = guild_id;
-  const items4 = [url, onPressSearchLink, url2, channelId, messageId];
+  const items4 = [url, onPressSearchLink, url2, channelId, messageId, onPress];
   const memo1 = useMemo(() => {
     let guild_id;
     const getAvatarSource = author.getAvatarSource;
@@ -398,11 +399,16 @@ function LinkEmbedGridItem(embed) {
   }, items3);
   const items5 = [channelId, messageId, onPress];
   const callback = obj3.useCallback(() => {
-    let obj2;
-    _modDef38(null != url, "[LinkGridItem] Embed url cannot be null");
-    const obj = { url, trusted: obj2.isLinkTrusted(url, url2), messageId, channelId };
-    obj2 = MaskedLinkUtils;
-    onPressSearchLink(obj);
+    let obj3;
+    if (null != url) {
+      if ("" !== url) {
+        const obj2 = { url, trusted: obj3.isLinkTrusted(url, url2), messageId, channelId };
+        obj3 = MaskedLinkUtils;
+        onPressSearchLink(obj2);
+      }
+    }
+    const obj = { channelId, messageId };
+    onPress(obj);
   }, items4);
   const callback1 = obj3.useCallback(() => {
     const obj = { channelId, messageId };
@@ -410,29 +416,29 @@ function LinkEmbedGridItem(embed) {
   }, items5);
   const obj4 = { containerStyle, onPress: callback, children: items6 };
   const SearchListCardContainer = tmp2(tmp3[17]).SearchListCardContainer;
-  items6 = [url(tmp2(author[17]).SearchListCardThumbnail, { thumbnail: memo }), , ];
+  items6 = [scale(tmp2(tmp3[17]).SearchListCardThumbnail, { thumbnail: memo }), , ];
   const SearchListCardContent = tmp2(tmp3[17]).SearchListCardContent;
-  const tmp12 = url2;
+  const tmp12 = url;
   if (null == stateFromStores) {
     const intl = tmp2(tmp3[9]).intl;
     url2 = intl.string(tmp2(tmp3[9]).t.mE3KJN);
   }
-  const obj5 = { label: url2, subLabel: url(Text, { variant: "body-xs/normal", color: "text-link", lineClamp: 1, children: url }) };
+  const obj5 = { label: url2, subLabel: scale(Text, { variant: "body-xs/normal", color: "text-link", lineClamp: 1, children: url }) };
   Text = tmp2(tmp3[12]).Text;
-  if (url == null) {
+  if (null == url) {
     const intl2 = tmp2(tmp3[9]).intl;
     url = intl2.string(tmp2(tmp3[9]).t.q2IIoP);
   }
-  items6[1] = url(SearchListCardContent, obj5);
-  const obj6 = { onPress: callback1, children: url(embed(author[17]).SearchListCardFooter, { author, avatarSource: memo1, channel: stateFromStores1 }) };
+  items6[1] = scale(SearchListCardContent, obj5);
+  const obj6 = { onPress: callback1, children: scale(embed(sources[17]).SearchListCardFooter, { author, avatarSource: memo1, channel: stateFromStores1 }) };
   const PressableHighlight = tmp2(tmp3[18]).PressableHighlight;
-  items6[2] = url(PressableHighlight, obj6);
+  items6[2] = scale(PressableHighlight, obj6);
   return tmp12(SearchListCardContainer, obj4);
 }
-({ View: hasOwnProperty, useWindowDimensions: metroRequire } = react_native);
-({ FILE_OR_LINK_IMAGE_BUFFER: c9, SearchLinkTypes: c10 } = SearchConstants);
-({ jsx: unpackModuleId, jsxs: closure_12 } = Fragment);
-let closure_13 = createStyles.createStyles({ iconContainer: { alignItems: "center", justifyContent: "center" }, tapToSee: { fontStyle: "italic" } });
+({ View: closure_4, useWindowDimensions: hasOwnProperty } = react_native);
+({ FILE_OR_LINK_IMAGE_BUFFER: metroImportAll, SearchLinkTypes: c9 } = SearchConstants);
+({ jsx: c10, jsxs: unpackModuleId } = Fragment);
+let closure_12 = createStyles.createStyles({ iconContainer: { alignItems: "center", justifyContent: "center" }, tapToSee: { fontStyle: "italic" } });
 const memoResult = react.memo(function LinkGridItem(arg0) {
   let containerStyle;
   let data;
@@ -444,11 +450,11 @@ const memoResult = react.memo(function LinkGridItem(arg0) {
   if (constants.EMBED === type) {
     const obj3 = { embed: null, sources: null, messageId: null, channelId: null, author: null, linkIndex: null, onPressSearchLink, onPress, imageStyle, containerStyle };
     ({ embed: obj2.embed, sources: obj2.sources, messageId: obj2.messageId, channelId: obj2.channelId, author: obj2.author, linkIndex: obj2.linkIndex } = data);
-    return unpackModuleId(LinkEmbedGridItem, obj3);
+    return authStore(LinkEmbedGridItem, obj3);
   } else if (tmp2.TEXT === type) {
     const obj = { messageId: null, channelId: null, author: null, linkIndex: null, onPressSearchLink, onPressGuildVoiceChannelMention: tmp, onPress, imageStyle, containerStyle };
     ({ messageId: obj.messageId, channelId: obj.channelId, author: obj.author, linkIndex: obj.linkIndex } = data);
-    return unpackModuleId(LinkParsedGridItem, obj);
+    return authStore(LinkParsedGridItem, obj);
   } else {
     return null;
   }

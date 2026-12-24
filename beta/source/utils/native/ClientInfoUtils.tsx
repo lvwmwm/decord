@@ -1,11 +1,11 @@
-// Module ID: 1380
-// Function ID: 1381
+// Module ID: 1382
+// Function ID: 1383
 // Name: react-native
-// Dependencies: [1359, 2]
+// Dependencies: [1361, 2]
 // Exports: getBuildNumberLabel, getConstants
 
-// Module 1380 (react-native)
-import react_nativeDefault from "react-native" /* 1359 */;
+// Module 1382 (react-native)
+import react_nativeDefault from "react-native" /* 1361 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("utils/native/ClientInfoUtils.tsx");
@@ -16,10 +16,10 @@ export function getConstants() {
 }
 export function getBuildNumberLabel() {
   const items = ["0", "123456", "1234567890"];
-  let str = "35912300000000";
-  if (items.includes("35912300000000")) {
+  let str = "36011200000000";
+  if (items.includes("36011200000000")) {
     const _HermesInternal = HermesInternal;
-    str = "dev (" + "35912300000000" + ")";
+    str = "dev (" + "36011200000000" + ")";
   }
   return str;
 }

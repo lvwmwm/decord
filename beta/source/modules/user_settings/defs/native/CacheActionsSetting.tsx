@@ -1,25 +1,25 @@
-// Module ID: 17771
-// Function ID: 17772
+// Module ID: 18197
+// Function ID: 18198
 // Name: CacheActionsSetting
-// Dependencies: [5, 32, 19, 5816, 21, 5671, 5953, 5975, 1113, 504, 5068, 17772, 7709, 7652, 6948, 6857, 12454, 17776, 17773, 10984, 6702, 17777, 5982, 11884, 2]
+// Dependencies: [5, 32, 19, 5978, 21, 5832, 6114, 6136, 1114, 504, 5224, 18198, 7874, 7815, 7111, 7020, 12915, 18202, 18199, 11183, 6865, 18203, 6143, 12305, 2]
 
-// Module 17771 (CacheActionsSetting)
+// Module 18197 (CacheActionsSetting)
 import react from "react" /* 19 */;
 import get_initialized from "get initialized" /* 504 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ToastActionCreatorsDefault from "ToastActionCreators" /* 5953 */;
-import CircleInformationIcon from "CircleInformationIcon" /* 5975 */;
-import BrowserManager from "BrowserManager" /* 5982 */;
-import CacheActionsDiskUsageSection from "CacheActionsDiskUsageSection" /* 17772 */;
-import DiskUsageManagerDefault from "DiskUsageManager" /* 17773 */;
-import CacheActionCreators from "CacheActionCreators" /* 17776 */;
-import FileWarningIcon from "FileWarningIcon" /* 17777 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ToastActionCreatorsDefault from "ToastActionCreators" /* 6114 */;
+import CircleInformationIcon from "CircleInformationIcon" /* 6136 */;
+import BrowserManager from "BrowserManager" /* 6143 */;
+import CacheActionsDiskUsageSection from "CacheActionsDiskUsageSection" /* 18198 */;
+import DiskUsageManagerDefault from "DiskUsageManager" /* 18199 */;
+import CacheActionCreators from "CacheActionCreators" /* 18202 */;
+import FileWarningIcon from "FileWarningIcon" /* 18203 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import GatewayConnectionStore from "GatewayConnectionStore" /* 5816 */;
+import GatewayConnectionStore from "GatewayConnectionStore" /* 5978 */;
 import Fragment from "Fragment" /* 21 */;
-import SettingBuilders from "SettingBuilders" /* 11884 */;
+import SettingBuilders from "SettingBuilders" /* 12305 */;
 import size from "module_2" /* 2 */;
 
 let c1, c2;
@@ -28,15 +28,15 @@ let metroImportAll;
 let metroImportDefault;
 let tmp;
 let tmp10;
-const intl6 = tmp(1113);
-const ActivityIndicator_ActivityIndicator = tmp(6702);
-const TableRow4 = tmp(6857);
-const TableRowGroup2 = tmp(6948);
-const BottomSheetTitleHeader2 = tmp(7652);
-const ActionSheet2 = tmp(7709);
-const FileIcon = tmp(10984);
-const FileUpIcon = tmp(12454);
-const CacheActionsDiskUsageSectionDefault = tmp10(17772);
+const intl6 = tmp(1114);
+const ActivityIndicator_ActivityIndicator = tmp(6865);
+const TableRow4 = tmp(7020);
+const TableRowGroup2 = tmp(7111);
+const BottomSheetTitleHeader2 = tmp(7815);
+const ActionSheet2 = tmp(7874);
+const FileIcon = tmp(11183);
+const FileUpIcon = tmp(12915);
+const CacheActionsDiskUsageSectionDefault = tmp10(18198);
 function handleCacheActionPress(text) {
   const obj = ToastActionCreatorsDefault;
   const obj2 = { text, icon: CircleInformationIcon.CircleInformationIcon };
@@ -92,7 +92,7 @@ function CacheActionsActionSheet() {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -124,7 +124,7 @@ function CacheActionsActionSheet() {
             const intl = closure_128_0(closure_128_2[8]).intl;
             closure_128_10(intl.string(closure_128_0(closure_128_2[8]).t.GgUIfl));
             c2 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp14) {
           c2 = 3;
@@ -170,7 +170,7 @@ function CacheActionsActionSheet() {
           const obj5 = { value, done: true };
           return obj5;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -206,7 +206,7 @@ function CacheActionsActionSheet() {
             const intl = closure_128_0(closure_128_2[8]).intl;
             closure_128_10(intl.string(closure_128_0(closure_128_2[8]).t["23xR5w"]));
             c2 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp20) {
           c2 = 3;

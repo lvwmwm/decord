@@ -1,11 +1,11 @@
-// Module ID: 7828
-// Function ID: 7829
+// Module ID: 7996
+// Function ID: 7997
 // Name: conjureViewsStatus
-// Dependencies: [7829, 12, 2]
+// Dependencies: [7997, 12, 2]
 // Exports: parseConjureViewsStatus, sameConjureViewsStatus
 
-// Module 7828 (conjureViewsStatus)
-import ConjureViewsTypes from "ConjureViewsTypes" /* 7829 */;
+// Module 7996 (conjureViewsStatus)
+import ConjureViewsTypes from "ConjureViewsTypes" /* 7997 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -25,13 +25,13 @@ export function parseConjureViewsStatus(views) {
   let flatMapResult2;
   let obj2;
   let tmp6;
-  const f94373 = (item) => typeof item === "string";
+  const f95696 = (item) => typeof item === "string";
   if (Array.isArray(views.views)) {
     let found;
     let flatMapResult1;
     let found1;
-    let obj4;
-    let obj6;
+    let obj5;
+    let obj7;
     const _Set = Set;
     const self = this;
     const self2 = this;
@@ -84,7 +84,7 @@ export function parseConjureViewsStatus(views) {
     const missing_views = views.missing_views;
     let _Array = Array;
     if (Array.isArray(missing_views)) {
-      found = missing_views.filter(f94373);
+      found = missing_views.filter(f95696);
     } else {
       found = [];
     }
@@ -132,7 +132,7 @@ export function parseConjureViewsStatus(views) {
     const prop = views.views_without_app_channel;
     const _Array3 = Array;
     if (Array.isArray(prop)) {
-      found1 = prop.filter(f94373);
+      found1 = prop.filter(f95696);
     } else {
       found1 = [];
     }
@@ -192,20 +192,35 @@ export function parseConjureViewsStatus(views) {
     } else {
       flatMapResult2 = [];
     }
+    const _Array5 = Array;
+    let isArray = Array.isArray(views.renamable_app_channel_ids);
+    if (isArray) {
+      let found2;
+      const prop1 = views.renamable_app_channel_ids;
+      const _Array6 = Array;
+      if (Array.isArray(prop1)) {
+        found2 = prop1.filter(f95696);
+      } else {
+        found2 = [];
+      }
+      isArray = { renamableAppChannelIds: found2 };
+      const obj3 = { renamableAppChannelIds: found2 };
+    }
+    const merged = Object.assign(isArray);
     if (flatMapResult1.length > 0) {
-      obj4 = { newViewChannels: flatMapResult1 };
-      const obj3 = { newViewChannels: flatMapResult1 };
+      obj5 = { newViewChannels: flatMapResult1 };
+      const obj4 = { newViewChannels: flatMapResult1 };
     } else {
-      obj4 = {};
+      obj5 = {};
     }
-    const merged = Object.assign(obj4);
+    const merged1 = Object.assign(obj5);
     if (found1.length > 0) {
-      obj6 = { viewsWithoutAppChannel: found1 };
-      const obj5 = { viewsWithoutAppChannel: found1 };
+      obj7 = { viewsWithoutAppChannel: found1 };
+      const obj6 = { viewsWithoutAppChannel: found1 };
     } else {
-      obj6 = {};
+      obj7 = {};
     }
-    const merged1 = Object.assign(obj6);
+    const merged2 = Object.assign(obj7);
     return obj;
   } else {
     let tmp = null;
@@ -225,16 +240,28 @@ export function sameConjureViewsStatus(views1, views) {
         isEqualResult = tmp;
       }
       if (isEqualResult) {
-        let prop = views1.viewsWithoutAppChannel;
+        let prop = views1.renamableAppChannelIds;
         if (prop == null) {
           prop = [];
         }
-        let prop1 = views.viewsWithoutAppChannel;
+        let prop1 = views.renamableAppChannelIds;
         if (prop1 == null) {
           prop1 = [];
         }
         const tmp3 = prop.length === prop1.length && prop.every((item, index) => item === suggestedSurfaces1[index]);
         isEqualResult = tmp3;
+      }
+      if (isEqualResult) {
+        let prop2 = views1.viewsWithoutAppChannel;
+        if (prop2 == null) {
+          prop2 = [];
+        }
+        let prop3 = views.viewsWithoutAppChannel;
+        if (prop3 == null) {
+          prop3 = [];
+        }
+        isEqualResult = prop2.length === prop3.length && prop2.every((item, index) => item === suggestedSurfaces1[index]);
+        prop2.length === prop3.length && prop2.every((item, index) => item === suggestedSurfaces1[index]);
       }
       if (isEqualResult) {
         let newViewChannels = views1.newViewChannels;

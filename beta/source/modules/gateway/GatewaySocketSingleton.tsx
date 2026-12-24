@@ -1,21 +1,21 @@
-// Module ID: 15583
-// Function ID: 15584
+// Module ID: 16010
+// Function ID: 16011
 // Name: GatewaySocketSingleton
-// Dependencies: [15374, 502, 3, 15584, 15618, 15621, 9867, 1258, 11078, 1381, 5054, 1482, 572, 2]
+// Dependencies: [15806, 502, 3, 16011, 16046, 16049, 10058, 1259, 11511, 1383, 5210, 1485, 572, 2]
 
-// Module 15583 (GatewaySocketSingleton)
+// Module 16010 (GatewaySocketSingleton)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import DiscordNativeDefault from "DiscordNative" /* 5054 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 9867 */;
-import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11078 */;
-import GatewaySocketDefault from "GatewaySocket" /* 15584 */;
-import LocalPresenceStateManagerDefault from "LocalPresenceStateManager" /* 15618 */;
-import LocalVoiceStateManagerDefault from "LocalVoiceStateManager" /* 15621 */;
-import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15374 */;
+import DiscordNativeDefault from "DiscordNative" /* 5210 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 10058 */;
+import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11511 */;
+import GatewaySocketDefault from "GatewaySocket" /* 16011 */;
+import LocalPresenceStateManagerDefault from "LocalPresenceStateManager" /* 16046 */;
+import LocalVoiceStateManagerDefault from "LocalVoiceStateManager" /* 16049 */;
+import MultiAccountSwitchStore from "MultiAccountSwitchStore" /* 15806 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import NetworkUtils_mod from "NetworkUtils" /* 1482 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import NetworkUtils_mod from "NetworkUtils" /* 1485 */;
 import size from "module_2" /* 2 */;
 
 let delayMs;
@@ -46,7 +46,7 @@ socket.handleIdentify = () => {
       id = MultiAccountSwitchStore.getTargetUserId();
     }
     obj4 = { client_app_state: state, is_fast_connect: false, gateway_connect_reasons: obj5.describeConnectionReasons() };
-    const tmp12Result = tmp12(1258);
+    const tmp12Result = tmp12(1259);
     const merged = Object.assign(tmp12Result.getSuperProperties());
     obj5 = RequestGatewaySocketAll;
     if (null != installationForTracking) {

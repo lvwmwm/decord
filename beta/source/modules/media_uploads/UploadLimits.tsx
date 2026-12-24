@@ -1,10 +1,10 @@
-// Module ID: 6606
-// Function ID: 6607
+// Module ID: 6769
+// Function ID: 6770
 // Name: UploadLimits
 // Dependencies: [2]
 // Exports: getEffectiveUploadLimit
 
-// Module 6606 (UploadLimits)
+// Module 6769 (UploadLimits)
 import size from "module_2" /* 2 */;
 
 let c0 = 20971520;

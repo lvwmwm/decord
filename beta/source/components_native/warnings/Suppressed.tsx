@@ -1,16 +1,16 @@
-// Module ID: 19937
-// Function ID: 19938
+// Module ID: 20268
+// Function ID: 20269
 // Name: Suppressed
-// Dependencies: [19, 15745, 21, 19938, 1113, 19939, 19940, 5794, 2]
+// Dependencies: [19, 16181, 21, 20269, 1114, 20270, 20271, 5955, 2]
 
-// Module 19937 (Suppressed)
+// Module 20268 (Suppressed)
 import Fragment from "Fragment" /* 21 */;
-import intl4 from "intl" /* 1113 */;
-import PermissionActionCreatorsDefault from "PermissionActionCreators" /* 19938 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19939 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 19940 */;
+import intl4 from "intl" /* 1114 */;
+import PermissionActionCreatorsDefault from "PermissionActionCreators" /* 20269 */;
+import AssetRegistryDefault from "AssetRegistry" /* 20270 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 20271 */;
 import react from "react" /* 19 */;
-import PermissionSpeakStore from "PermissionSpeakStore" /* 15745 */;
+import PermissionSpeakStore from "PermissionSpeakStore" /* 16181 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -35,18 +35,18 @@ class Suppressed extends Component {
     const t = intl4.t;
     if (isAFKChannelResult) {
       stringResult = string(t.KuYcnU);
-      const intl3 = tmp2(1113).intl;
-      stringResult1 = intl3.string(tmp2(1113).t["RaFZ3+"]);
+      const intl3 = tmp2(1114).intl;
+      stringResult1 = intl3.string(tmp2(1114).t["RaFZ3+"]);
       tmp7 = AssetRegistryDefault;
       tmp6 = importDefault;
     } else {
       stringResult = string(t.FJSZVM);
-      const intl2 = tmp2(1113).intl;
-      stringResult1 = intl2.string(tmp2(1113).t.etJjgW);
+      const intl2 = tmp2(1114).intl;
+      stringResult1 = intl2.string(tmp2(1114).t.etJjgW);
       tmp6 = importDefault;
       tmp7 = AssetRegistryDefault2;
     }
-    return jsx(tmp6(5794), { title: stringResult, body: stringResult1, iconSource: tmp7, onConfirm: this.close });
+    return jsx(tmp6(5955), { title: stringResult, body: stringResult1, iconSource: tmp7, onConfirm: this.close });
   }
 }
 const prototype = Suppressed.prototype;

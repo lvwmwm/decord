@@ -1,75 +1,18 @@
-// Module ID: 10820
-// Function ID: 10821
+// Module ID: 11013
+// Function ID: 11014
 // Name: buildFavoritesSectionButtons
-// Dependencies: [5, 10802, 2125, 1113, 3961, 9891, 9889, 2]
+// Dependencies: [5, 10996, 2128, 1114, 4075, 10082, 10080, 2]
 // Exports: default
 
-// Module 10820 (buildFavoritesSectionButtons)
-import _modDef3961 from "module_3961" /* 3961 */;
+// Module 11013 (buildFavoritesSectionButtons)
+import _modDef4075 from "module_4075" /* 4075 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let c2, c3;
 
-let obj = function _addChannelToFavorites() {
-  let paths;
-  obj = _asyncToGenerator(async (arg0, value) => {
-    let items;
-    let closure_0 = arg0;
-    if (c3 === 2) {
-      c3 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "JSON", done: "+95" };
-      }
-    } else {
-      try {
-        c3 = 2;
-        if (0 === c2) {
-          if (arg0 === 1) {
-            c3 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c3 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
-          } else {
-            let closure_1 = tmp;
-            c2 = 1;
-            c3 = 1;
-            const obj4 = { value: require("asyncRequire")(paths[1], paths.paths), done: false };
-            return obj4;
-          }
-        } else if (arg0 === 1) {
-          c3 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c3 = 3;
-          const obj5 = { value, done: true };
-          return obj5;
-        } else {
-          obj = { channelIds: items, source: "channel_context_menu" };
-          items = [closure_0];
-          value.addFavoriteChannels(obj);
-          c3 = 3;
-          return { value: "JSON", done: "+95" };
-        }
-      } catch (tmp11) {
-        c3 = 3;
-        throw tmp11;
-      }
-    }
-  });
-  return obj(...arguments);
-};
-obj = function _removeChannelFromFavorites() {
+let obj = function _removeChannelFromFavorites() {
   let paths;
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_0 = arg0;
@@ -83,7 +26,7 @@ obj = function _removeChannelFromFavorites() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -113,7 +56,7 @@ obj = function _removeChannelFromFavorites() {
         } else {
           const result = value.removeFavoriteChannel(closure_0);
           c3 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp11) {
         c3 = 3;
@@ -134,32 +77,23 @@ export default function buildFavoritesSectionButtons(channelId) {
     let tmp3;
     if (channelId.isChannelInFavorites) {
       const obj2 = {
-        label: intl2.string(_modDef3961.TN4nAX),
-        IconComponent: channelId(9891).StarIcon,
+        label: intl2.string(_modDef4075.TN4nAX),
+        IconComponent: channelId(10082).StarIcon,
         isDestructive: true,
         onPress() {
               function removeChannelFromFavorites() {
-                return closure_1_5(...arguments);
+                return closure_1_4(...arguments);
               }
               return removeChannelFromFavorites(channelId);
             }
       };
-      intl2 = channelId(1113).intl;
+      intl2 = channelId(1114).intl;
       tmp3 = obj2;
     } else {
       tmp3 = null;
       if (!tmp) {
-        obj = {
-          label: intl.string(_modDef3961.G9fGlP),
-          IconComponent: channelId(9889).StarOutlineIcon,
-          onPress() {
-                  function addChannelToFavorites() {
-                    return closure_1_4(...arguments);
-                  }
-                  return addChannelToFavorites(channelId);
-                }
-        };
-        intl = channelId(1113).intl;
+        obj = { label: intl.string(_modDef4075.G9fGlP), IconComponent: channelId(10080).StarOutlineIcon, onPress: channelId.addToFavorites };
+        intl = channelId(1114).intl;
         tmp3 = obj;
       }
     }

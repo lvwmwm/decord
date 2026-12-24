@@ -1,62 +1,84 @@
-// Module ID: 20110
-// Function ID: 20111
+// Module ID: 20437
+// Function ID: 20438
 // Name: FramePanelFocusedView
-// Dependencies: [19, 5434, 5435, 5437, 21, 504, 20091, 20107, 9913, 20111, 19575, 19257, 16497, 2]
+// Dependencies: [19, 5577, 5578, 5580, 21, 504, 20434, 1503, 1637, 20418, 10104, 20438, 19906, 12839, 12843, 2]
 
-// Module 20110 (FramePanelFocusedView)
+// Module 20437 (FramePanelFocusedView)
 import Fragment from "Fragment" /* 21 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5437 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 9913 */;
-import FrameRenderTargetDefault from "FrameRenderTarget" /* 19257 */;
-import ConjureFrameUpdateBarDefault from "ConjureFrameUpdateBar" /* 19575 */;
-import ActivityPanelFocusedView from "ActivityPanelFocusedView" /* 20091 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 20107 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10104 */;
+import FrameRenderTargetDefault from "FrameRenderTarget" /* 12839 */;
+import ConjureFrameUpdateBarDefault from "ConjureFrameUpdateBar" /* 19906 */;
+import ActivityPanelFocusedView from "ActivityPanelFocusedView" /* 20418 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 20434 */;
 import react from "react" /* 19 */;
-import FramesStore from "FramesStore" /* 5434 */;
-import FramesConstants from "FramesConstants" /* 5435 */;
-import size from "module_2" /* 2 */;
+import FramesStore from "FramesStore" /* 5577 */;
+import FramesConstants from "FramesConstants" /* 5578 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5580 */;
+import size_mod from "module_2" /* 2 */;
 
+let c9;
 let hasOwnProperty;
+let metroImportAll;
+let metroImportDefault;
 let metroRequire;
 let tmp2;
-const FrameStackLevel = tmp2(16497);
+const FrameStackLevel = tmp2(12843);
 ({ asLaunched: hasOwnProperty, FrameLayoutModes: metroRequire } = FramesConstants);
-const ActivityPanelModes = ActivityPanelConstants.ActivityPanelModes;
+({ ACTIVITY_PANEL_PORTRAIT_HEADER_HEIGHT: metroImportDefault, ActivityPanelModes: metroImportAll, LANDSCAPE_IFRAME_HORIZONTAL_MARGIN: c9 } = ActivityPanelConstants);
 const jsx = Fragment.jsx;
 const memoResult = react.memo(function FramePanelFocusedView(transitionState) {
   transitionState = transitionState.transitionState;
   const transitionCleanUp = transitionState.transitionCleanUp;
   let stateFromStores;
-  let landscapeSafeAreasConfig;
+  let wrapperDimensions;
+  let width;
   let obj = transitionState(stateFromStores[5]);
-  const items = [landscapeSafeAreasConfig];
+  const items = [width];
   stateFromStores = obj.useStateFromStores(items, () => {
-    const tmp = callback(landscapeSafeAreasConfig.getMainFrame());
+    const tmp = height(width.getMainFrame());
     let id;
     if (tmp != null) {
       id = tmp.id;
     }
     return id;
   });
-  let obj2 = transitionState(stateFromStores[6]);
-  const obj3 = { context: transitionCleanUp(stateFromStores[7]) };
-  const baseActivityPanelFocusedView = obj2.useBaseActivityPanelFocusedView(obj3);
-  const portraitSafeAreasConfig = baseActivityPanelFocusedView.portraitSafeAreasConfig;
-  landscapeSafeAreasConfig = baseActivityPanelFocusedView.landscapeSafeAreasConfig;
-  const items1 = [stateFromStores];
-  const updateActivityPanelModeToPIP = portraitSafeAreasConfig.useCallback(() => {
-    if (null != stateFromStores) {
-      const obj = FramesActionCreatorsDefault;
-      obj.updateFramePanelMode(tmp, ActivityPanelModes.PIP);
+  wrapperDimensions = wrapperDimensions.useContext(transitionCleanUp(stateFromStores[6])).wrapperDimensions;
+  size = transitionCleanUp(stateFromStores[7])();
+  width = size.width;
+  const height = size.height;
+  const top = transitionCleanUp(stateFromStores[8])().top;
+  const items1 = [wrapperDimensions, width, height, top];
+  const memo = wrapperDimensions.useMemo(() => {
+    size = wrapperDimensions;
+    if (wrapperDimensions.isWindowLandscape) {
+      const _Math2 = Math;
+      const obj2 = { right: Math.max(0, React4 - (width - size.width) / 2) };
+      return obj2;
+    } else {
+      const _Math = Math;
+      const obj = { top: Math.max(0, metroImportDefault - (height - top - size.height) / 2) };
+      return obj;
     }
   }, items1);
-  const items2 = [stateFromStores, landscapeSafeAreasConfig, portraitSafeAreasConfig, transitionCleanUp, transitionState, updateActivityPanelModeToPIP];
-  return portraitSafeAreasConfig.useMemo(() => {
+  let obj2 = transitionState(stateFromStores[9]);
+  const obj3 = { context: transitionCleanUp(stateFromStores[6]) };
+  const baseActivityPanelFocusedView = obj2.useBaseActivityPanelFocusedView(obj3);
+  const portraitSafeAreasConfig = baseActivityPanelFocusedView.portraitSafeAreasConfig;
+  const landscapeSafeAreasConfig = baseActivityPanelFocusedView.landscapeSafeAreasConfig;
+  const items2 = [stateFromStores];
+  const updateActivityPanelModeToPIP = wrapperDimensions.useCallback(() => {
+    if (null != stateFromStores) {
+      const obj = FramesActionCreatorsDefault;
+      obj.updateFramePanelMode(tmp, metroImportAll.PIP);
+    }
+  }, items2);
+  const items3 = [stateFromStores, memo, landscapeSafeAreasConfig, portraitSafeAreasConfig, transitionCleanUp, transitionState, updateActivityPanelModeToPIP];
+  return wrapperDimensions.useMemo(() => {
     let obj4;
     let tmpResult = null;
     const BaseActivityPanelFocusedView = ActivityPanelFocusedView.BaseActivityPanelFocusedView;
     if (null != stateFromStores) {
-      const obj2 = { frameId: stateFromStores, children: null };
+      const obj2 = { frameId: stateFromStores, barStyle: memo, children: null };
       ({ frameId: stateFromStores, level: FrameStackLevel.FrameStackLevel.AboveAppContent, presentation: obj4 });
       const tmp6Result = ConjureFrameUpdateBarDefault;
       FrameRenderTargetDefault;
@@ -64,8 +86,9 @@ const memoResult = react.memo(function FramePanelFocusedView(transitionState) {
       tmpResult = tmp(tmp6Result, obj2);
     }
     return <BaseActivityPanelFocusedView transitionState={transitionState} transitionCleanUp={transitionCleanUp} updateActivityPanelModeToPIP={updateActivityPanelModeToPIP} hasActivity={null != stateFromStores} context={FramePanelStateContextDefault} header={null}>{tmpResult}</BaseActivityPanelFocusedView>;
-  }, items2);
+  }, items3);
 });
+let size = size_mod;
 const result = size.fileFinishedImporting("modules/frames/panel/native/FramePanelFocusedView.tsx");
 
 export default memoResult;

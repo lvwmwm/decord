@@ -1,13 +1,13 @@
-// Module ID: 16010
-// Function ID: 16011
+// Module ID: 16451
+// Function ID: 16452
 // Name: SavedCustomThemeStore
-// Dependencies: [1196, 1244, 504, 572, 2]
+// Dependencies: [1197, 1245, 504, 572, 2]
 
-// Module 16010 (SavedCustomThemeStore)
+// Module 16451 (SavedCustomThemeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SentryUtilsDefault from "SentryUtils" /* 1244 */;
-import ThemeConstants from "ThemeConstants" /* 1196 */;
+import SentryUtilsDefault from "SentryUtils" /* 1245 */;
+import ThemeConstants from "ThemeConstants" /* 1197 */;
 import size from "module_2" /* 2 */;
 
 let closure_4;

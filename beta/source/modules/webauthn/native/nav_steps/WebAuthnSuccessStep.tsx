@@ -1,13 +1,13 @@
-// Module ID: 16864
-// Function ID: 16865
+// Module ID: 17294
+// Function ID: 17295
 // Name: WebAuthnSuccessStep
-// Dependencies: [19, 21, 16839, 1113, 2]
+// Dependencies: [19, 21, 17269, 1114, 2]
 // Exports: default
 
-// Module 16864 (WebAuthnSuccessStep)
+// Module 17294 (WebAuthnSuccessStep)
 import Fragment from "Fragment" /* 21 */;
-import intl2 from "intl" /* 1113 */;
-import UserSettingsAccountBackupCodesDefault from "UserSettingsAccountBackupCodes" /* 16839 */;
+import intl2 from "intl" /* 1114 */;
+import UserSettingsAccountBackupCodesDefault from "UserSettingsAccountBackupCodes" /* 17269 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

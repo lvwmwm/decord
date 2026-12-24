@@ -1,11 +1,11 @@
-// Module ID: 12210
-// Function ID: 12211
+// Module ID: 12667
+// Function ID: 12668
 // Name: getGameOrganizationGameDisplay
-// Dependencies: [2158, 2]
+// Dependencies: [2161, 2]
 // Exports: getGameOrganizationGameIconURL, getGameOrganizationGameName
 
-// Module 12210 (getGameOrganizationGameDisplay)
-import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2158 */;
+// Module 12667 (getGameOrganizationGameDisplay)
+import getGameMediaRefURLDefault from "getGameMediaRefURL" /* 2161 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organizations/getGameOrganizationGameDisplay.tsx");

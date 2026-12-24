@@ -1,25 +1,25 @@
-// Module ID: 13824
-// Function ID: 13825
+// Module ID: 14224
+// Function ID: 14225
 // Name: HubEmailConnectionGuildSelect
-// Dependencies: [5, 32, 19, 17, 13800, 21, 5244, 575, 8253, 6708, 5107, 5762, 1113, 1634, 5776, 1188, 1506, 7919, 7422, 13816, 5915, 13810, 7627, 2]
+// Dependencies: [5, 32, 19, 17, 14200, 21, 5396, 575, 8418, 6871, 5269, 5923, 1114, 1637, 5937, 1189, 1509, 8091, 7585, 14216, 6076, 14210, 7790, 2]
 // Exports: default
 
-// Module 13824 (HubEmailConnectionGuildSelect)
+// Module 14224 (HubEmailConnectionGuildSelect)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import GuildRecordUtils from "GuildRecordUtils" /* 5107 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import GuildIconDefault from "GuildIcon" /* 6708 */;
-import _mod8253 from "module_8253" /* 8253 */;
-import HubConstants from "HubConstants" /* 13800 */;
+import intl2 from "intl" /* 1114 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import GuildRecordUtils from "GuildRecordUtils" /* 5269 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import GuildIconDefault from "GuildIcon" /* 6871 */;
+import _mod8418 from "module_8418" /* 8418 */;
+import HubConstants from "HubConstants" /* 14200 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c4, c5, closure_2, navigation;
@@ -31,7 +31,7 @@ let obj3;
 let obj4;
 let obj5;
 let tmp6;
-const native = tmp6(1188);
+const native = tmp6(1189);
 class HubEmailConnectionGuildSelectRow {
   constructor(guildInfo) {
     let fromGuildBasic;
@@ -43,8 +43,8 @@ class HubEmailConnectionGuildSelectRow {
     guildInfo = guildInfo.guildInfo;
     ({ signup, loading } = guildInfo);
     const tmp = closure_10();
-    const obj = { onPress: signup, disabled: loading, DEPRECATED_style: tmp.rowContainer, label: guildInfo.name, leading: metroImportAll(tmp2, obj2), trailing: metroImportAll(_mod8253.FormRow.Arrow, {}) };
-    const FormRow = _mod8253.FormRow;
+    const obj = { onPress: signup, disabled: loading, DEPRECATED_style: tmp.rowContainer, label: guildInfo.name, leading: metroImportAll(tmp2, obj2), trailing: metroImportAll(_mod8418.FormRow.Arrow, {}) };
+    const FormRow = _mod8418.FormRow;
     obj2 = { style: tmp.guildIcon, guild: fromGuildBasic(obj3) };
     obj3 = { features: [] };
     tmp2 = GuildIconDefault;
@@ -184,7 +184,7 @@ export default function HubEmailConnectionGuildSelect(onClose) {
               const obj2 = { value, done: true };
               return obj2;
             } else {
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
           } else {
             let c3;
@@ -239,7 +239,7 @@ export default function HubEmailConnectionGuildSelect(onClose) {
                 c3 = 0;
                 constants(false);
                 c5 = 3;
-                return { value: "JSON", done: "+95" };
+                return { value: "JSON", done: null };
               }
             } catch (tmp42) {
               closure_2 = tmp42;

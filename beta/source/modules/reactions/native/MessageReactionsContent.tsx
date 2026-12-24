@@ -1,43 +1,43 @@
-// Module ID: 11563
-// Function ID: 11564
+// Module ID: 11983
+// Function ID: 11984
 // Name: MessageReactionsContent
-// Dependencies: [32, 19, 17, 5245, 5093, 5156, 8456, 5176, 1071, 21, 5244, 575, 504, 5188, 1346, 8458, 8457, 6719, 12, 7667, 5857, 5299, 5813, 7640, 1188, 1416, 9300, 1381, 6941, 8259, 11564, 1113, 11565, 5241, 5068, 7633, 5762, 11566, 5671, 11567, 2125, 7720, 11568, 5673, 5674, 1634, 11569, 7653, 6996, 510, 7775, 5202, 11573, 11575, 7443, 2]
+// Dependencies: [32, 19, 17, 5397, 5248, 5309, 8626, 5328, 1071, 21, 5396, 575, 504, 5340, 1348, 8628, 8627, 6882, 12, 7832, 6019, 5596, 5975, 7803, 1189, 1419, 9491, 1383, 7104, 8424, 11984, 1114, 11985, 5393, 5224, 7796, 5923, 11986, 5832, 11987, 2128, 7885, 11988, 5834, 5835, 1637, 11989, 7816, 7159, 510, 7943, 5354, 11993, 11995, 7606, 2]
 // Exports: MessageReactionsContent, MessageReactionsEmpty
 
-// Module 11563 (MessageReactionsContent)
+// Module 11983 (MessageReactionsContent)
 import _modDef12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import native from "native" /* 1188 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ColorUtils from "ColorUtils" /* 5241 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import HapticUtils from "HapticUtils" /* 5673 */;
-import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5674 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import BottomSheetModal from "BottomSheetModal" /* 6996 */;
-import FastListDefault from "FastList" /* 7443 */;
-import EmojiDefault from "Emoji" /* 7633 */;
-import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7653 */;
-import ReactionActionCreatorsAll from "ReactionActionCreators" /* 8457 */;
-import useEmojiColorPalette2 from "useEmojiColorPalette" /* 11565 */;
-import NoResults from "NoResults" /* 11569 */;
-import SwipeableFastListDefault from "SwipeableFastList" /* 11575 */;
+import intl3 from "intl" /* 1114 */;
+import native from "native" /* 1189 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ColorUtils from "ColorUtils" /* 5393 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import HapticUtils from "HapticUtils" /* 5834 */;
+import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5835 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
+import BottomSheetModal from "BottomSheetModal" /* 7159 */;
+import FastListDefault from "FastList" /* 7606 */;
+import EmojiDefault from "Emoji" /* 7796 */;
+import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7816 */;
+import ReactionActionCreatorsAll from "ReactionActionCreators" /* 8627 */;
+import useEmojiColorPalette2 from "useEmojiColorPalette" /* 11985 */;
+import NoResults from "NoResults" /* 11989 */;
+import SwipeableFastListDefault from "SwipeableFastList" /* 11995 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import MessageReactionsStore from "MessageReactionsStore" /* 8456 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import MessageReactionsStore from "MessageReactionsStore" /* 8626 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c26, channel, dependencyMap, member;
@@ -181,7 +181,7 @@ function ReactionTab(arg0) {
   const items = [AccessibilityStore];
   const tmp3Result2 = get_initialized;
   const stateFromStores = tmp3Result2.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-  const AnimateEmoji = tmp3(5068).AnimateEmoji;
+  const AnimateEmoji = tmp3(5224).AnimateEmoji;
   let emojiURL;
   if (null != emoji.id) {
     const obj3 = { id: null, animated, size: 48 };
@@ -221,7 +221,7 @@ function ReactionTab(arg0) {
   items4 = [authStore4(EmojiDefault, obj6), ];
   const items5 = [tmp.reactionCountText, , ];
   let prop = null;
-  const Text = tmp3(5762).Text;
+  const Text = tmp3(5923).Text;
   const tmp19 = authStore4;
   if (selected) {
     prop = tmp.reactionCountTextSelected;
@@ -254,7 +254,7 @@ function EmojiOptionsButton(channelId) {
   const items = [ChannelStore];
   const items1 = [channelId];
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
-  const tmp3 = messageId(11566)(stateFromStores);
+  const tmp3 = messageId(11986)(stateFromStores);
   const canRemoveReactions = tmp3;
   dependencyMap = tmp4;
   const items2 = [channelId, messageId, reactions[reactionSelectedIndex], tmp3];
@@ -262,17 +262,17 @@ function EmojiOptionsButton(channelId) {
     onPress: react.useCallback(() => {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { channelId, messageId, reaction, canRemoveReactions };
-      obj.openLazy(asyncRequire(11567, dependencyMap.paths), "ReactionEmojiOptionsActionSheet", obj2, "replaceTopSheet");
+      obj.openLazy(asyncRequire(11987, dependencyMap.paths), "ReactionEmojiOptionsActionSheet", obj2, "replaceTopSheet");
     }, items2),
     style: tmp.emojiOptionsButton,
     children: items3
   };
-  const obj3 = { variant: "body-xs/semibold", color: "text-subtle", children: intl.string(channelId(1113).t.pCaYID) };
-  const Text = channelId(5762).Text;
-  intl = channelId(1113).intl;
+  const obj3 = { variant: "body-xs/semibold", color: "text-subtle", children: intl.string(channelId(1114).t.pCaYID) };
+  const Text = channelId(5923).Text;
+  intl = channelId(1114).intl;
   items3 = [closure_17(Text, obj3), ];
   const obj4 = { color: messageId(575).colors.ICON_SUBTLE, size: "xs" };
-  const ChevronSmallRightIcon = channelId(7720).ChevronSmallRightIcon;
+  const ChevronSmallRightIcon = channelId(7885).ChevronSmallRightIcon;
   items3[1] = closure_17(ChevronSmallRightIcon, obj4);
   return closure_18(closure_7, obj2);
 }
@@ -311,13 +311,13 @@ function ReactionTabs(setReactionSelectedIndex) {
       setReactionSelectedIndex(arg0);
     }
   };
-  let tmp2 = setReactionSelectedIndex(11568);
+  let tmp2 = setReactionSelectedIndex(11988);
   ({ tab: obj2.tabStyle, tabActive: obj2.tabStyleActive, tabSelected: obj2.tabStyleSelected } = tmp);
-  items = [closure_17(tmp2, obj3), closure_17(setReactionSelectedIndex(8259), { outer: true }), ];
+  items = [closure_17(tmp2, obj3), closure_17(setReactionSelectedIndex(8424), { outer: true }), ];
   const obj4 = { style: tmp.removeButtonContainer, children: items1 };
   const obj6 = { style: tmp.emojiTextIdentifier, variant: "body-sm/medium", color: "text-default", children: obj5.getReactionEmojiName(reactions[reactionSelectedIndex].emoji) };
-  const Text = reactionSelectedIndex(5762).Text;
-  obj5 = reactionSelectedIndex(5188);
+  const Text = reactionSelectedIndex(5923).Text;
+  obj5 = reactionSelectedIndex(5340);
   items1 = [closure_17(Text, obj6), ];
   const obj10 = {};
   const merged = Object.assign(setReactionSelectedIndex);
@@ -441,7 +441,7 @@ export function MessageReactionsContent(channelId) {
   let tmp4 = tmp3[1];
   const bound = Math.min(tmp3[0], reactions.length - 1);
   if (null != reactions[bound].me_vote) {
-    NORMAL = channelId(8458).ReactionTypes.VOTE;
+    NORMAL = channelId(8628).ReactionTypes.VOTE;
     tmp9 = channelId;
     let tmp10 = dependencyMap;
     tmp11 = channelId;
@@ -451,13 +451,13 @@ export function MessageReactionsContent(channelId) {
     if (reactions[bound].burst_count > 0) {
       let tmp13 = channelId;
       const tmp14 = dependencyMap;
-      NORMAL = channelId(8458).ReactionTypes.BURST;
+      NORMAL = channelId(8628).ReactionTypes.BURST;
       tmp9 = channelId;
       tmp10 = dependencyMap;
       tmp11 = channelId;
       tmp12 = dependencyMap;
     } else {
-      NORMAL = channelId(8458).ReactionTypes.NORMAL;
+      NORMAL = channelId(8628).ReactionTypes.NORMAL;
       tmp9 = channelId;
       tmp10 = dependencyMap;
       tmp11 = channelId;
@@ -470,7 +470,7 @@ export function MessageReactionsContent(channelId) {
   const items1 = [channelId];
   const tmp11Result = tmp11(504);
   const stateFromStores = tmp11Result.useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
-  const tmp11Result3 = tmp11(7775);
+  const tmp11Result3 = tmp11(7943);
   const isActiveChannelOrUnarchivableThread = tmp11Result3.useIsActiveChannelOrUnarchivableThread(stateFromStores);
   const items2 = [PermissionStore];
   const items3 = [channelId];
@@ -485,7 +485,7 @@ export function MessageReactionsContent(channelId) {
     name = tmp6.emoji.name;
   }
   let obj2 = {
-    accessibilityLabel: intl.string(tmp11(1113).t.gHp0C4),
+    accessibilityLabel: intl.string(tmp11(1114).t.gHp0C4),
     footerSize: 48,
     insetBottom: tmp21.bottom,
     onScroll: useReactorsOnScrollNative({ channelId, messageId, reactionSelected: tmp6, reactors, reactorsHasMore, reactionType: NORMAL }),
@@ -620,13 +620,13 @@ export function MessageReactionsContent(channelId) {
     sections: items7,
     style: tmp2.container
   };
-  intl = tmp11(1113).intl;
+  intl = tmp11(1114).intl;
   const tmpResult = tmp();
   items4 = [reactors, reactorsHasMore, tmpResult];
   let closure_3 = tmp6;
   const tmpResult3 = tmp();
   let closure_5 = tmpResult3;
-  const analyticsLocations = tmp20(7667)().analyticsLocations;
+  const analyticsLocations = tmp20(7832)().analyticsLocations;
   items5 = [reactors, channelId, tmp22, messageId, tmp6, tmpResult3, analyticsLocations];
   let closure_2 = tmp6;
   const tmpResult4 = tmp();
@@ -638,13 +638,13 @@ export function MessageReactionsContent(channelId) {
     const Storage = channelId(dependencyMap[49]).Storage;
     const result = Storage.set(MessageReactionsContent_SwipableBounced, true);
   }, []);
-  const tmp11Result4 = tmp11(1381);
-  let obj3 = { scrollable: true, backdropOpacity: tmp11(5202).BACKDROP_OPACITY, backdropChildren: tmp28Result, header: tmp28Result3, children: tmp28Result4 };
+  const tmp11Result4 = tmp11(1383);
+  let obj3 = { scrollable: true, backdropOpacity: tmp11(5354).BACKDROP_OPACITY, backdropChildren: tmp28Result, header: tmp28Result3, children: tmp28Result4 };
   const tmp27 = tmp11Result4.isIOS() && tmp22;
-  const BottomSheet = tmp11(7653).BottomSheet;
+  const BottomSheet = tmp11(7816).BottomSheet;
   tmp28Result = null;
-  if (NORMAL === tmp9(8458).ReactionTypes.BURST) {
-    let obj4 = { style: absoluteFill.absoluteFill, pointerEvents: "none", children: closure_17(tmp20(11573), obj5) };
+  if (NORMAL === tmp9(8628).ReactionTypes.BURST) {
+    let obj4 = { style: absoluteFill.absoluteFill, pointerEvents: "none", children: closure_17(tmp20(11993), obj5) };
     obj5 = { emoji: tmp6.emoji, reactionType: NORMAL, messageId, channelId };
     tmp28Result = tmp28(closure_9, obj4);
   }

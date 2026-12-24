@@ -1,22 +1,22 @@
-// Module ID: 16405
-// Function ID: 16406
+// Module ID: 16846
+// Function ID: 16847
 // Name: validateConjureAppFrame
-// Dependencies: [2171, 5423, 5093, 1071, 7896, 5436, 16404, 12277, 7791, 2]
+// Dependencies: [2174, 5550, 5248, 1071, 8068, 5579, 16844, 11216, 7959, 2]
 // Exports: default, isUserScopedConjureApplication, isVoiceChannelInFrameGuild
 
-// Module 16405 (validateConjureAppFrame)
+// Module 16846 (validateConjureAppFrame)
 import Constants from "Constants" /* 1071 */;
-import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5436 */;
-import ApplicationIntegrationType from "ApplicationIntegrationType" /* 7896 */;
-import isConjureApplicationDefault from "isConjureApplication" /* 12277 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16404 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
+import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5579 */;
+import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8068 */;
+import isConjureApplicationDefault from "isConjureApplication" /* 11216 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16844 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const RPCErrorDefault = tmp(7791);
+const RPCErrorDefault = tmp(7959);
 const RPCErrors = Constants.RPCErrors;
 let result = size.fileFinishedImporting("modules/rpc/helpers/validateConjureAppFrame.tsx");
 
@@ -28,7 +28,7 @@ export default function validateConjureAppFrame(arg0) {
     const self = this;
     const self2 = this;
     const obj = { errorCode: RPCErrors.UNAUTHORIZED_FOR_APPLICATION };
-    const tmp6 = new RPCErrorDefault(obj, "Only a Conjuring app can use this API");
+    const tmp6 = new RPCErrorDefault(obj, "Only a Conjure app can use this API");
     throw tmp6;
   }
 };
@@ -47,10 +47,10 @@ export function isUserScopedConjureApplication(applicationId) {
     return result1;
   }
 }
-export function isVoiceChannelInFrameGuild(frame, channelId) {
+export function isVoiceChannelInFrameGuild(surface, channelId) {
   let guildId;
-  if (frame.surface.type !== EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY) {
-    guildId = frame.surface.guildId;
+  if (surface.surface.type !== EmbeddedSurfaceType.EmbeddedSurfaceType.OVERLAY) {
+    guildId = surface.surface.guildId;
   }
   const channel = ChannelStore.getChannel(channelId);
   const tmp2 = null != guildId && null != channel && channel.isGuildVocal() && channel.getGuildId() === guildId;

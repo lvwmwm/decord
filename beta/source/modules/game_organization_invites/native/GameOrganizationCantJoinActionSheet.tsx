@@ -1,26 +1,26 @@
-// Module ID: 12357
-// Function ID: 12358
+// Module ID: 12773
+// Function ID: 12774
 // Name: GameOrganizationCantJoinActionSheet
-// Dependencies: [19, 5115, 11589, 21, 5671, 12358, 12359, 12360, 1266, 504, 9012, 2685, 10808, 7652, 1113, 5776, 2]
+// Dependencies: [19, 5260, 12009, 21, 5832, 12774, 12775, 12776, 1267, 504, 9202, 2769, 11002, 7815, 1114, 5937, 2]
 // Exports: default
 
-// Module 12357 (GameOrganizationCantJoinActionSheet)
+// Module 12773 (GameOrganizationCantJoinActionSheet)
 import Fragment from "Fragment" /* 21 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import transitionToGuild from "transitionToGuild" /* 9012 */;
-import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12358 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12359 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import transitionToGuild from "transitionToGuild" /* 9202 */;
+import useResolvedGameOrganizationInviteDefault from "useResolvedGameOrganizationInvite" /* 12774 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12775 */;
 import react from "react" /* 19 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 11589 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12009 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const _modDef2685 = tmp(2685);
-const useTrackGameOrganizationInviteJoinImpressionDefault = tmp(12360);
+const _modDef2769 = tmp(2769);
+const useTrackGameOrganizationInviteJoinImpressionDefault = tmp(12776);
 function hideSheet() {
   const obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet(hasOwnProperty);
@@ -48,7 +48,7 @@ export default function GameOrganizationCantJoinActionSheet(reason) {
   if (tmp3 != null) {
     guildId = tmp3.guildId;
   }
-  let obj = { invite: tmp3, step: ERROR, type: guildId(1266).ImpressionTypes.HALFSHEET };
+  let obj = { invite: tmp3, step: ERROR, type: guildId(1267).ImpressionTypes.HALFSHEET };
   const tmp9 = constants;
   const tmpResult = useTrackGameOrganizationInviteJoinImpressionDefault;
   if (reason === constants.NO_CHARACTERS) {
@@ -70,23 +70,23 @@ export default function GameOrganizationCantJoinActionSheet(reason) {
     let lXyJMS;
     const displayNoun = tmp4Result.displayNoun;
     if (reason === tmp9.NO_CHARACTERS) {
-      lXyJMS = _modDef2685.lXyJMS;
+      lXyJMS = _modDef2769.lXyJMS;
     } else {
-      lXyJMS = _modDef2685["IIR/NZ"];
+      lXyJMS = _modDef2769["IIR/NZ"];
     }
-    const PromoSheet = tmp12(10808).PromoSheet;
-    const intl = tmp12(1113).intl;
+    const PromoSheet = tmp12(11002).PromoSheet;
+    const intl = tmp12(1114).intl;
     const obj4 = { displayNoun };
-    const intl2 = tmp12(1113).intl;
+    const intl2 = tmp12(1114).intl;
     const obj5 = { displayNoun, guildName: tmp3.linkedGuild.name };
-    const Button = tmp12(5776).Button;
+    const Button = tmp12(5937).Button;
     if (stateFromStores) {
-      const obj6 = { text: intl4.string(_modDef2685.H1wMHV), size: "lg", onPress: tmp15 };
-      intl4 = tmp12(1113).intl;
+      const obj6 = { text: intl4.string(_modDef2769.H1wMHV), size: "lg", onPress: tmp15 };
+      intl4 = tmp12(1114).intl;
     } else {
-      ({ text: intl3.string(guildId(1113).t.cpT0Cq), variant: "secondary", size: "lg", onPress: hideSheet });
-      intl3 = tmp12(1113).intl;
+      ({ text: intl3.string(guildId(1114).t.cpT0Cq), variant: "secondary", size: "lg", onPress: hideSheet });
+      intl3 = tmp12(1114).intl;
     }
-    return <PromoSheet header={null} title={intl.formatToPlainString(_modDef2685.DinVUQ, obj4)} description={intl2.formatToPlainString(lXyJMS, obj5)} actions={null} />;
+    return <PromoSheet header={null} title={intl.formatToPlainString(_modDef2769.DinVUQ, obj4)} description={intl2.formatToPlainString(lXyJMS, obj5)} actions={null} />;
   }
 };

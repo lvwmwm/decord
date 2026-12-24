@@ -1,13 +1,13 @@
-// Module ID: 6090
-// Function ID: 6091
+// Module ID: 6253
+// Function ID: 6254
 // Name: StageChannelParticipantStoreHooks
-// Dependencies: [32, 6080, 504, 6091, 6084, 2]
+// Dependencies: [32, 6243, 504, 6254, 6247, 2]
 // Exports: useActualStageSpeakerCount, useSortedRequestToSpeakParticipants, useStageParticipants, useStageParticipantsCount
 
-// Module 6090 (StageChannelParticipantStoreHooks)
-import StageChannelParticipants from "StageChannelParticipants" /* 6084 */;
+// Module 6253 (StageChannelParticipantStoreHooks)
+import StageChannelParticipants from "StageChannelParticipants" /* 6247 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6080 */;
+import StageChannelParticipantStore from "StageChannelParticipantStore" /* 6243 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

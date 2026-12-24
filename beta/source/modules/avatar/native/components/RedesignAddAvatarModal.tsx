@@ -1,20 +1,20 @@
-// Module ID: 20493
-// Function ID: 20494
+// Module ID: 15713
+// Function ID: 15714
 // Name: RedesignAddAvatarModal
-// Dependencies: [5, 32, 19, 17, 8717, 1071, 21, 5244, 575, 1634, 504, 20474, 16575, 8726, 8894, 6581, 8721, 8723, 5762, 1113, 20483, 5776, 20471, 2]
+// Dependencies: [5, 32, 19, 17, 8897, 1071, 21, 5396, 575, 1637, 504, 15714, 15723, 9077, 9081, 6744, 8900, 8905, 5923, 1114, 15724, 5937, 15725, 2]
 // Exports: default
 
-// Module 20493 (RedesignAddAvatarModal)
+// Module 15713 (RedesignAddAvatarModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 20471 */;
+import AddAvatarModalActionCreators from "AddAvatarModalActionCreators" /* 15725 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8717 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8897 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -75,7 +75,7 @@ export default function RedesignAddAvatarModal(route) {
           const obj4 = { value, done: true };
           return obj4;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -115,7 +115,7 @@ export default function RedesignAddAvatarModal(route) {
                 closure_129_1(true);
               }
               c3 = 3;
-              return { value: "JSON", done: "+95" };
+              return { value: "JSON", done: null };
             }
             pendingImage = undefined;
             if (null != base64) {

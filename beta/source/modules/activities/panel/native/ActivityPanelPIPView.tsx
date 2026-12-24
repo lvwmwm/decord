@@ -1,29 +1,29 @@
-// Module ID: 20086
-// Function ID: 20087
+// Module ID: 20413
+// Function ID: 20414
 // Name: ActivityPanelPIPView
-// Dependencies: [19, 17, 5245, 14395, 5093, 5092, 5437, 19925, 1071, 11692, 12282, 21, 1188, 5244, 575, 1634, 504, 1500, 20082, 11695, 1659, 20087, 5304, 1712, 5788, 5773, 20088, 20089, 1113, 7024, 5165, 20084, 14343, 2]
+// Dependencies: [19, 17, 5397, 14778, 5248, 5247, 5580, 20256, 1071, 12112, 11192, 21, 1189, 5396, 575, 1637, 504, 1503, 20409, 12115, 5429, 1662, 20414, 1715, 5949, 5934, 20415, 20416, 1114, 7187, 5318, 20411, 14726, 2]
 // Exports: useBaseActivityPanelPIPView
 
-// Module 20086 (ActivityPanelPIPView)
+// Module 20413 (ActivityPanelPIPView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1113 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 11692 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11695 */;
-import Constants2 from "Constants" /* 12282 */;
-import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 19925 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20084 */;
+import intl2 from "intl" /* 1114 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import Constants2 from "Constants" /* 11192 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12112 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12115 */;
+import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 20256 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20411 */;
 import react from "react" /* 19 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14395 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5092 */;
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5437 */;
-import native from "native" /* 1188 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14778 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5247 */;
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5580 */;
+import native from "native" /* 1189 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -34,7 +34,7 @@ let map1;
 let obj2;
 let obj3;
 let unpackModuleId;
-const f121573 = () => {
+const f123465 = () => {
   let num;
   const _Math = Math;
   if (right != null) {
@@ -77,66 +77,71 @@ class BaseActivityPanelPIPView {
     let tmp32;
     let tmp33;
     let tmp34;
-    let tmp37;
+    let tmp35;
     let tmp38;
     let tmp39;
     let tmp40;
+    let tmp41;
     let transitionCleanUp;
     let transitionState;
     let useReducedMotion;
+    let width;
     let wrapperDimensions;
     ({ transitionState, hasActivity, context } = arg0);
     let wrapperOffset;
     let setMode;
-    let width;
-    let height;
+    let width2;
+    let height2;
     ({ children, transitionCleanUp, pipOrientationLockState } = arg0);
     let tmp = closure_20();
     let tmp2 = wrapperOffset;
-    let tmp3 = width;
-    let obj = wrapperOffset(width[16]);
+    let tmp3 = width2;
+    let obj = wrapperOffset(width2[16]);
     let items = [AccessibilityStore];
     const stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
-    let tmp6 = setMode(width[17])();
-    const obj2 = height;
-    const tmp7 = setMode(width[15])();
-    const context1 = height.useContext(context);
+    let tmp6 = setMode(width2[17])();
+    const obj2 = height2;
+    const tmp7 = setMode(width2[15])();
+    const context1 = height2.useContext(context);
     wrapperOffset = context1.wrapperOffset;
     setMode = context1.setMode;
     ({ pipState, pipAvoidanceSpecs, wrapperDimensions } = context1);
-    let obj3 = wrapperOffset(width[18]);
+    let obj3 = wrapperOffset(width2[18]);
     const lockedWebView = obj3.useLockedWebView({ transitionState, hasActivity, context });
     const renderWebView = lockedWebView.renderWebView;
     let items1 = [wrapperOffset];
     const shown = lockedWebView.shown;
-    const effect = height.useEffect(() => {
+    const effect = height2.useEffect(() => {
       updateSharedValueIfChangedDefault(wrapperOffset, { gestureActive: false });
     }, items1);
-    const tmp11 = SafeAreaDisabledStore((shouldDisableSafeAreas) => shouldDisableSafeAreas.shouldDisableSafeAreas());
-    const tmp12 = wrapperOffset(width[20]);
-    let items2 = [closure_22, pipState, , , , , , , , , , , , , , , , , , , , ];
-    const useAnimatedStyle = tmp12.useAnimatedStyle;
-    items2[2] = wrapperOffset(width[21]).getClampedPIPPosition;
     size = ACTIVITY_PIP_SIZE;
-    items2[3] = ACTIVITY_PIP_SIZE;
-    items2[4] = tmp6;
-    items2[5] = tmp7;
-    items2[6] = pipAvoidanceSpecs;
-    items2[7] = wrapperOffset;
-    items2[8] = tmp11;
-    items2[9] = shown;
-    items2[10] = stateFromStores;
-    items2[11] = PIP_WINDOW_OFFSET;
-    items2[12] = closure_21;
-    items2[13] = transitionState;
-    items2[14] = wrapperOffset(width[22]).TransitionStates;
-    items2[15] = wrapperOffset(width[23]).scheduleOnRN;
-    items2[16] = transitionCleanUp;
-    items2[17] = wrapperOffset(width[24]).withTiming;
-    items2[18] = closure_19;
-    items2[19] = wrapperOffset(width[25]).withSpring;
-    items2[20] = closure_11;
-    items2[21] = closure_12;
+    ({ height, width } = ACTIVITY_PIP_SIZE);
+    const tmp11 = SafeAreaDisabledStore((shouldDisableSafeAreas) => shouldDisableSafeAreas.shouldDisableSafeAreas());
+    const YEETED = wrapperOffset(width2[20]).TransitionStates.YEETED;
+    const tmp12 = wrapperOffset(width2[21]);
+    let items2 = [closure_22, pipState, , , , , , , , , , , , , , , , , , , , , ];
+    const useAnimatedStyle = tmp12.useAnimatedStyle;
+    items2[2] = wrapperOffset(width2[22]).getClampedPIPPosition;
+    items2[3] = width;
+    items2[4] = height;
+    items2[5] = tmp6;
+    items2[6] = tmp7;
+    items2[7] = pipAvoidanceSpecs;
+    items2[8] = wrapperOffset;
+    items2[9] = tmp11;
+    items2[10] = shown;
+    items2[11] = stateFromStores;
+    items2[12] = PIP_WINDOW_OFFSET;
+    items2[13] = closure_21;
+    items2[14] = transitionState;
+    items2[15] = YEETED;
+    items2[16] = wrapperOffset(width2[23]).scheduleOnRN;
+    items2[17] = transitionCleanUp;
+    items2[18] = wrapperOffset(width2[24]).withTiming;
+    items2[19] = closure_19;
+    items2[20] = wrapperOffset(width2[25]).withSpring;
+    items2[21] = closure_11;
+    items2[22] = closure_12;
     let c0;
     let c1;
     let c2;
@@ -158,7 +163,8 @@ class BaseActivityPanelPIPView {
     let c18;
     let c19;
     let c20;
-    [tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34] = items2;
+    let c21;
+    [tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35] = items2;
     class ActivityPanelPIPViewTsx2 {
       constructor() {
         let items2;
@@ -170,32 +176,32 @@ class BaseActivityPanelPIPView {
         let value;
         const point = _undefined.get();
         const x = point.x;
-        size = { pipX: x, pipY: point.y, width: _undefined2.width, height: _undefined2.height, windowDimensions, safeArea, bottomAvoidanceRegion: _undefined3.get().bottom, topAvoidanceRegion: _undefined3.get().top, positionOffset: value, disableHorizontalSafeAreas };
+        size = { pipX: x, pipY: point.y, width, height, windowDimensions, safeArea, bottomAvoidanceRegion: _undefined2.get().bottom, topAvoidanceRegion: _undefined2.get().top, positionOffset: value, disableHorizontalSafeAreas };
         value = undefined;
         const tmp = c1;
-        const tmp2 = _undefined2;
+        const tmp2 = width;
         const tmp3 = windowDimensions;
-        if (_undefined4.get().gestureActive) {
+        if (_undefined3.get().gestureActive) {
           value = obj2.get();
         }
         const point2 = tmp(size);
         let x2 = point2.x;
         const y = point2.y;
-        const obj3 = _undefined5;
-        const tmp6 = _undefined5.get() || c9;
+        const obj3 = _undefined4;
+        const tmp6 = _undefined4.get() || c10;
         if (!tmp6) {
           if (x < 0.5) {
             let sum;
             if (x >= 0) {
               const _Math2 = Math;
-              sum = -tmp2.width + Math.max(tmp4.right, c10);
+              sum = -tmp2 + Math.max(tmp4.right, c11);
             }
             x2 = sum;
           }
           const _Math = Math;
-          sum = tmp3.width + Math.max(tmp4.right, c10);
+          sum = tmp3.width + Math.max(tmp4.right, c11);
         }
-        const items = [c11, c12, c13, c14, c15];
+        const items = [c12, c13, c14, c15, c16];
         [tmp12, tmp13, tmp14, tmp15, tmp16] = items;
         function transitionComplete() {
           let flag = arg0;
@@ -203,7 +209,7 @@ class BaseActivityPanelPIPView {
             flag = false;
           }
           if (flag) {
-            flag = closure_1_0 === constants.YEETED;
+            flag = closure_1_0 === closure_1_1;
           }
           if (flag) {
             closure_1_2(closure_1_3);
@@ -211,23 +217,23 @@ class BaseActivityPanelPIPView {
         }
         const items1 = [tmp13, tmp14, tmp15, tmp16];
         transitionComplete.__closure = items1;
-        transitionComplete.__workletHash = 17198390609646;
+        transitionComplete.__workletHash = 14647858265868;
         transitionComplete.__initData = tmp12;
         let num3 = 1;
-        if (c9) {
+        if (c10) {
           let num4 = 0;
-          const tmp18 = c16;
+          const tmp18 = c17;
           if (obj3.get()) {
             num4 = 1;
           }
-          num3 = tmp18(num4, c17, "animate-always", transitionComplete);
+          num3 = tmp18(num4, c18, "animate-always", transitionComplete);
         }
         const obj = { opacity: num3, transform: items2 };
-        items2 = [{ translateY: _undefined(y, _undefined4.get().gestureActive ? c19 : c20, "animate-always") }, ];
-        ({ translateY: _undefined(y, _undefined4.get().gestureActive ? c19 : c20, "animate-always") });
+        items2 = [{ translateY: _undefined(y, _undefined3.get().gestureActive ? c20 : c21, "animate-always") }, ];
+        ({ translateY: _undefined(y, _undefined3.get().gestureActive ? c20 : c21, "animate-always") });
         let tmp24;
-        const tmp23 = _undefined4.get().gestureActive ? c19 : c20;
-        if (!c9) {
+        const tmp23 = _undefined3.get().gestureActive ? c20 : c21;
+        if (!c10) {
           tmp24 = transitionComplete;
         }
         items2[1] = { translateX: _undefined(x2, tmp23, "animate-always", tmp24) };
@@ -235,39 +241,40 @@ class BaseActivityPanelPIPView {
         return obj;
       }
     }
-    const items3 = [tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34];
+    const items3 = [tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29, tmp30, tmp31, tmp32, tmp33, tmp34, tmp35];
     ActivityPanelPIPViewTsx2.__closure = items3;
-    ActivityPanelPIPViewTsx2.__workletHash = 9482530480999;
+    ActivityPanelPIPViewTsx2.__workletHash = 15764555021654;
     ActivityPanelPIPViewTsx2.__initData = tmp13;
     const animatedStyle = useAnimatedStyle(ActivityPanelPIPViewTsx2);
     const obj4 = { pipWidth: size.width, pipHeight: size.height, pipOrientationLockState, isLandscape: wrapperDimensions.isLandscape };
     const size2 = tmp5(tmp3[26])(obj4);
-    width = size2.width;
-    height = size2.height;
-    const items4 = [width, height];
+    width2 = size2.width;
+    height2 = size2.height;
+    const items4 = [width2, height2];
+    const PANEL = constants.PANEL;
     const items5 = [closure_23, , , ];
     const memo = obj2.useMemo(() => {
-      size = { width, height, pointerEvents: "none" };
+      size = { width: width2, height: height2, pointerEvents: "none" };
       return size;
     }, items4);
     const useCallback = obj2.useCallback;
     items5[1] = tmp2(tmp3[23]).scheduleOnRN;
     items5[2] = setMode;
-    items5[3] = constants;
+    items5[3] = PANEL;
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
-    [tmp37, tmp38, tmp39, tmp40] = items5;
+    [tmp38, tmp39, tmp40, tmp41] = items5;
     class ActivityPanelPIPViewTsx3 {
       constructor() {
-        _undefined(c1, _undefined2.PANEL);
+        _undefined(c1, c2);
       }
     }
-    const items6 = [tmp38, tmp39, tmp40];
+    const items6 = [tmp39, tmp40, tmp41];
     ActivityPanelPIPViewTsx3.__closure = items6;
-    ActivityPanelPIPViewTsx3.__workletHash = 10897460805018;
-    ActivityPanelPIPViewTsx3.__initData = tmp37;
-    const items7 = [setMode];
+    ActivityPanelPIPViewTsx3.__workletHash = 3126448992930;
+    ActivityPanelPIPViewTsx3.__initData = tmp38;
+    const items7 = [setMode, PANEL];
     const callback = useCallback(ActivityPanelPIPViewTsx3, items7);
     const obj5 = { panGestureEnabled: true, onTapGestureStart: callback, mode: tmp2(tmp3[27]).MorphablePanelModes.PIP, pipState, wrapperOffset, disableHorizontalSafeAreas: false };
     const items8 = [setMode];
@@ -289,20 +296,20 @@ class BaseActivityPanelPIPView {
       items = [{ name: "activate" }];
       return obj;
     }, items8);
-    const ThemeContextProvider = tmp2(tmp3[22]).ThemeContextProvider;
+    const ThemeContextProvider = tmp2(tmp3[20]).ThemeContextProvider;
     const items9 = [tmp.wrapper, animatedStyle];
-    const View = tmp5(tmp3[20]).View;
+    const View = tmp5(tmp3[21]).View;
     const merged = Object.assign(memo1);
-    let tmp48 = !renderWebView;
+    let tmp49 = !renderWebView;
     const obj8 = { gesture: tmp5ResultResult, children: null };
     const GestureDetector = tmp2(tmp3[29]).GestureDetector;
     if (renderWebView) {
-      tmp48 = !hasActivity;
+      tmp49 = !hasActivity;
     }
-    let tmp45Result = !tmp48;
-    if (tmp45Result) {
+    let tmp46Result = !tmp49;
+    if (tmp46Result) {
       const obj10 = { style: memo, children };
-      tmp45Result = tmp45(tmp47, obj10);
+      tmp46Result = tmp46(tmp48, obj10);
     }
     return <ThemeContextProvider theme={ThemeTypes.DARK}>{null}</ThemeContextProvider>;
   }
@@ -326,9 +333,9 @@ const merged1 = Object.assign(boxShadowStyle);
 obj3 = { flexDirection: "row", alignItems: "center", justifyContent: "center", overflow: "hidden", borderRadius: nativeDefault.radii.lg, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW };
 const merged2 = Object.assign(ACTIVITY_PIP_SIZE);
 let closure_20 = createStyles(obj);
-let closure_21 = { code: "(function transitionComplete_ActivityPanelPIPViewTsx1(finished=false){let[transitionState,TransitionStates,scheduleOnRN,transitionCleanUp]=this.__closure;if(finished&&transitionState===TransitionStates.YEETED){scheduleOnRN(transitionCleanUp);}})" };
-let closure_22 = { code: "(function ActivityPanelPIPViewTsx2(){let[pipState,getClampedPIPPosition,ACTIVITY_PIP_SIZE,windowDimensions,safeArea,pipAvoidanceSpecs,wrapperOffset,disableHorizontalSafeAreas,shown,reduceMotion,PIP_WINDOW_OFFSET,_worklet_17198390609646_init_data,transitionState,TransitionStates,scheduleOnRN,transitionCleanUp,withTiming,REDUCED_MOTION_TIMING,withSpring,ACTIVITY_LAYOUT_PHYSICS_GESTURE,ACTIVITY_LAYOUT_PHYSICS_DEFAULT]=this.__closure;const{x:pipX,y:pipY}=pipState.get();let{x:x,y:y}=getClampedPIPPosition({pipX:pipX,pipY:pipY,width:ACTIVITY_PIP_SIZE.width,height:ACTIVITY_PIP_SIZE.height,windowDimensions:windowDimensions,safeArea:safeArea,bottomAvoidanceRegion:pipAvoidanceSpecs.get().bottom,topAvoidanceRegion:pipAvoidanceSpecs.get().top,positionOffset:wrapperOffset.get().gestureActive?wrapperOffset.get():undefined,disableHorizontalSafeAreas:disableHorizontalSafeAreas});if(!shown.get()&&!reduceMotion){if(pipX<0.5&&pipX>=0){x=-(ACTIVITY_PIP_SIZE.width+Math.max(safeArea.right,PIP_WINDOW_OFFSET));}else{x=windowDimensions.width+Math.max(safeArea.right,PIP_WINDOW_OFFSET);}}const transitionComplete=function transitionComplete_ActivityPanelPIPViewTsx1Factory([_worklet_17198390609646_init_data,transitionState,TransitionStates,scheduleOnRN,transitionCleanUp]){const transitionComplete=function(finished=false){if(finished&&transitionState===TransitionStates.YEETED){scheduleOnRN(transitionCleanUp);}};transitionComplete.__closure=[transitionState,TransitionStates,scheduleOnRN,transitionCleanUp];transitionComplete.__workletHash=17198390609646;transitionComplete.__initData=_worklet_17198390609646_init_data;return transitionComplete;}([_worklet_17198390609646_init_data,transitionState,TransitionStates,scheduleOnRN,transitionCleanUp]);return{opacity:reduceMotion?withTiming(shown.get()?1:0,REDUCED_MOTION_TIMING,'animate-always',transitionComplete):1,transform:[{translateY:withSpring(y,wrapperOffset.get().gestureActive?ACTIVITY_LAYOUT_PHYSICS_GESTURE:ACTIVITY_LAYOUT_PHYSICS_DEFAULT,'animate-always')},{translateX:withSpring(x,wrapperOffset.get().gestureActive?ACTIVITY_LAYOUT_PHYSICS_GESTURE:ACTIVITY_LAYOUT_PHYSICS_DEFAULT,'animate-always',!reduceMotion?transitionComplete:undefined)}]};})" };
-let closure_23 = { code: "(function ActivityPanelPIPViewTsx3(){let[scheduleOnRN,setMode,ActivityPanelModes]=this.__closure;scheduleOnRN(setMode,ActivityPanelModes.PANEL);})" };
+let closure_21 = { code: "(function transitionComplete_ActivityPanelPIPViewTsx1(finished=false){let[transitionState,workletTransitionStatesYeeted,scheduleOnRN,transitionCleanUp]=this.__closure;if(finished&&transitionState===workletTransitionStatesYeeted){scheduleOnRN(transitionCleanUp);}})" };
+let closure_22 = { code: "(function ActivityPanelPIPViewTsx2(){let[pipState,getClampedPIPPosition,workletActivityPipSizeWidth,workletActivityPipSizeHeight,windowDimensions,safeArea,pipAvoidanceSpecs,wrapperOffset,disableHorizontalSafeAreas,shown,reduceMotion,PIP_WINDOW_OFFSET,_worklet_14647858265868_init_data,transitionState,workletTransitionStatesYeeted,scheduleOnRN,transitionCleanUp,withTiming,REDUCED_MOTION_TIMING,withSpring,ACTIVITY_LAYOUT_PHYSICS_GESTURE,ACTIVITY_LAYOUT_PHYSICS_DEFAULT]=this.__closure;const{x:pipX,y:pipY}=pipState.get();let{x:x,y:y}=getClampedPIPPosition({pipX:pipX,pipY:pipY,width:workletActivityPipSizeWidth,height:workletActivityPipSizeHeight,windowDimensions:windowDimensions,safeArea:safeArea,bottomAvoidanceRegion:pipAvoidanceSpecs.get().bottom,topAvoidanceRegion:pipAvoidanceSpecs.get().top,positionOffset:wrapperOffset.get().gestureActive?wrapperOffset.get():undefined,disableHorizontalSafeAreas:disableHorizontalSafeAreas});if(!shown.get()&&!reduceMotion){if(pipX<0.5&&pipX>=0){x=-(workletActivityPipSizeWidth+Math.max(safeArea.right,PIP_WINDOW_OFFSET));}else{x=windowDimensions.width+Math.max(safeArea.right,PIP_WINDOW_OFFSET);}}const transitionComplete=function transitionComplete_ActivityPanelPIPViewTsx1Factory([_worklet_14647858265868_init_data,transitionState,workletTransitionStatesYeeted,scheduleOnRN,transitionCleanUp]){const transitionComplete=function(finished=false){if(finished&&transitionState===workletTransitionStatesYeeted){scheduleOnRN(transitionCleanUp);}};transitionComplete.__closure=[transitionState,workletTransitionStatesYeeted,scheduleOnRN,transitionCleanUp];transitionComplete.__workletHash=14647858265868;transitionComplete.__initData=_worklet_14647858265868_init_data;return transitionComplete;}([_worklet_14647858265868_init_data,transitionState,workletTransitionStatesYeeted,scheduleOnRN,transitionCleanUp]);return{opacity:reduceMotion?withTiming(shown.get()?1:0,REDUCED_MOTION_TIMING,'animate-always',transitionComplete):1,transform:[{translateY:withSpring(y,wrapperOffset.get().gestureActive?ACTIVITY_LAYOUT_PHYSICS_GESTURE:ACTIVITY_LAYOUT_PHYSICS_DEFAULT,'animate-always')},{translateX:withSpring(x,wrapperOffset.get().gestureActive?ACTIVITY_LAYOUT_PHYSICS_GESTURE:ACTIVITY_LAYOUT_PHYSICS_DEFAULT,'animate-always',!reduceMotion?transitionComplete:undefined)}]};})" };
+let closure_23 = { code: "(function ActivityPanelPIPViewTsx3(){let[scheduleOnRN,setMode,workletActivityPanelModesPanel]=this.__closure;scheduleOnRN(setMode,workletActivityPanelModesPanel);})" };
 const memoResult = react.memo(function ActivityPanelPIPView(transitionState) {
   let _undefined;
   let activity;
@@ -346,8 +353,8 @@ const memoResult = react.memo(function ActivityPanelPIPView(transitionState) {
   const items = [EmbeddedActivitiesStore];
   const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
     let obj2;
-    const connectedActivityLocation = EmbeddedActivitiesStore.getConnectedActivityLocation();
-    const obj = { channelId: obj2.getEmbeddedActivityLocationChannelId(connectedActivityLocation), activity: EmbeddedActivitiesStore.getSelfEmbeddedActivityForLocation(connectedActivityLocation) };
+    const connectedActivityLocation = disableHorizontalSafeAreas.getConnectedActivityLocation();
+    const obj = { channelId: obj2.getEmbeddedActivityLocationChannelId(connectedActivityLocation), activity: disableHorizontalSafeAreas.getSelfEmbeddedActivityForLocation(connectedActivityLocation) };
     obj2 = transitionState(c2[30]);
     return obj;
   });
@@ -369,10 +376,10 @@ const memoResult = react.memo(function ActivityPanelPIPView(transitionState) {
   const items2 = [memo];
   const tmpResult2 = tmp(504);
   stateFromStores1 = tmpResult2.useStateFromStores(items2, () => ChannelStore.getChannel(c2));
-  const tmp8 = transitionCleanUp(1634)();
+  const tmp8 = transitionCleanUp(1637)();
   let closure_0 = tmp8;
   const items3 = [tmp8.right];
-  memo = activity.useMemo(f121573, items3);
+  memo = activity.useMemo(f123465, items3);
   const items4 = [activity, stateFromStores1, memo, stateFromStores, transitionCleanUp, transitionState];
   return activity.useMemo(() => <BaseActivityPanelPIPView transitionState={transitionState} transitionCleanUp={transitionCleanUp} pipOrientationLockState={stateFromStores} hasActivity={null != activity} context={ActivityPanelStateContextDefault}>{null}</BaseActivityPanelPIPView>, items4);
 });
@@ -384,7 +391,7 @@ export function useBaseActivityPanelPIPView() {
   let items;
   const tmp = useSafeAreaInsetsDefault();
   let closure_0 = tmp;
-  const obj = { landscapeSafeAreasConfig: react.useMemo(f121573, items) };
+  const obj = { landscapeSafeAreasConfig: react.useMemo(f123465, items) };
   items = [tmp.right];
   return obj;
 }

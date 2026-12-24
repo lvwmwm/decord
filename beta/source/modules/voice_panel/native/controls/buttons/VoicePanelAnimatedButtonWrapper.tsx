@@ -1,20 +1,20 @@
-// Module ID: 20243
-// Function ID: 20244
+// Module ID: 20571
+// Function ID: 20572
 // Name: VoicePanelAnimatedButtonWrapper
-// Dependencies: [19, 17, 11691, 21, 5244, 575, 1659, 20138, 1381, 5773, 5788, 2]
+// Dependencies: [19, 17, 12111, 21, 5396, 575, 1662, 20465, 1383, 5934, 5949, 2]
 // Exports: default
 
-// Module 20243 (VoicePanelAnimatedButtonWrapper)
+// Module 20571 (VoicePanelAnimatedButtonWrapper)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 11691 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12111 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
-import module_1659 from "module_1659" /* 1659 */;
+import createStyles from "createStyles" /* 5396 */;
+import module_1662 from "module_1662" /* 1662 */;
 import size_mod from "module_2" /* 2 */;
 
 let obj1, obj5, obj6;
@@ -26,7 +26,7 @@ let jsx = Fragment.jsx;
 let obj = { pressableWrapper: obj2 };
 obj2 = { justifyContent: "center", alignItems: "center", borderRadius: nativeDefault.modules.button.BORDER_RADIUS_LG };
 let closure_6 = createStyles.createStyles(obj);
-let closure_7 = module_1659.createAnimatedComponent(Pressable);
+let closure_7 = module_1662.createAnimatedComponent(Pressable);
 let closure_8 = { code: "(function VoicePanelAnimatedButtonWrapperTsx1(values){let[offsetFromCenter,withSpring,MODE_CHANGE_PHYSICS,withTiming]=this.__closure;offsetFromCenter.set(values.windowWidth/2-values.targetGlobalOriginX-values.targetWidth/2);return{initialValues:{originX:values.targetOriginX+offsetFromCenter.get(),opacity:0,transform:[{scale:0.5}]},animations:{originX:withSpring(values.targetOriginX,MODE_CHANGE_PHYSICS),opacity:withTiming(1,{duration:100}),transform:[{scale:withSpring(1,MODE_CHANGE_PHYSICS)}]}};})" };
 let closure_9 = { code: "(function VoicePanelAnimatedButtonWrapperTsx2(values){let[withSpring,offsetFromCenter,MODE_CHANGE_PHYSICS,withTiming]=this.__closure;return{initialValues:{originX:values.currentOriginX,opacity:1,transform:[{scale:1}]},animations:{originX:withSpring(values.currentOriginX+offsetFromCenter.get(),MODE_CHANGE_PHYSICS),opacity:withTiming(0,{duration:100}),transform:[{scale:withSpring(0.5,MODE_CHANGE_PHYSICS)}]}};})" };
 let size = size_mod;

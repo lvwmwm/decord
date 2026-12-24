@@ -1,18 +1,18 @@
-// Module ID: 16120
-// Function ID: 16121
+// Module ID: 16561
+// Function ID: 16562
 // Name: IconPill
-// Dependencies: [19, 17, 1082, 21, 5244, 575, 5778, 8270, 2]
+// Dependencies: [19, 17, 1082, 21, 5396, 575, 5939, 8435, 2]
 // Exports: default
 
-// Module 16120 (IconPill)
+// Module 16561 (IconPill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
-import IconDefault from "Icon" /* 5778 */;
-import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8270 */;
+import IconDefault from "Icon" /* 5939 */;
+import LegacyText_LegacyTextDefault from "LegacyText/LegacyText" /* 8435 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c3;

@@ -1,11 +1,11 @@
-// Module ID: 15848
-// Function ID: 15849
+// Module ID: 16290
+// Function ID: 16291
 // Name: getStreamURL
-// Dependencies: [2150, 2]
+// Dependencies: [2153, 2]
 // Exports: default
 
-// Module 15848 (getStreamURL)
-import Constants from "Constants" /* 2150 */;
+// Module 16290 (getStreamURL)
+import Constants from "Constants" /* 2153 */;
 import size from "module_2" /* 2 */;
 
 const validStreamURL = Constants.validStreamURL;

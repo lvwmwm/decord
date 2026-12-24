@@ -1,21 +1,21 @@
-// Module ID: 11875
-// Function ID: 11876
+// Module ID: 12296
+// Function ID: 12297
 // Name: GiftCodeRedeemError
-// Dependencies: [19, 17, 21, 5244, 575, 1507, 7625, 5958, 11876, 11877, 5762, 1113, 5776, 5809, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 1510, 7788, 6119, 12297, 12298, 5923, 1114, 5937, 5971, 2]
 // Exports: default
 
-// Module 11875 (GiftCodeRedeemError)
+// Module 12296 (GiftCodeRedeemError)
 import nativeDefault from "native" /* 575 */;
-import intl3 from "intl" /* 1113 */;
-import Link from "Link" /* 1507 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import common_SafeAreaView from "common/SafeAreaView" /* 7625 */;
+import intl3 from "intl" /* 1114 */;
+import Link from "Link" /* 1510 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import common_SafeAreaView from "common/SafeAreaView" /* 7788 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -48,14 +48,14 @@ export default function GiftCodeRedeemError(message) {
   const tmp6 = React3;
   const tmp9 = FastImageDefault;
   if (theme.dark) {
-    tmp8Result = tmp8(11876);
+    tmp8Result = tmp8(12297);
   } else {
-    tmp8Result = tmp8(11877);
+    tmp8Result = tmp8(12298);
   }
   items = [hasOwnProperty(tmp9, { source: tmp8Result }), , ];
   const obj4 = { variant: "heading-xl/semibold", style: tmp.header, children: intl.formatToMarkdownString(intl3.t.JUvC0s, {}) };
-  const Text = tmp2(5762).Text;
-  intl = tmp2(1113).intl;
+  const Text = tmp2(5923).Text;
+  intl = tmp2(1114).intl;
   items[1] = hasOwnProperty(Text, obj4);
   const obj5 = { variant: "body-lg/medium", style: tmp.message, children: message };
   items[2] = hasOwnProperty(Text_Text.Text, obj5);
@@ -69,8 +69,8 @@ export default function GiftCodeRedeemError(message) {
       return arr.pop();
     }
   };
-  Button = tmp2(5776).Button;
-  intl2 = tmp2(1113).intl;
+  Button = tmp2(5937).Button;
+  intl2 = tmp2(1114).intl;
   items1[1] = hasOwnProperty(_false, obj6);
   return metroRequire(SafeAreaPaddingView, obj2);
 };

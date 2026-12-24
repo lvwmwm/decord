@@ -1,13 +1,13 @@
-// Module ID: 13130
-// Function ID: 13131
+// Module ID: 13586
+// Function ID: 13587
 // Name: AppLauncherBackButton
-// Dependencies: [19, 21, 1507, 8106, 6890, 6942, 1113, 2]
+// Dependencies: [19, 21, 1510, 8271, 7053, 7105, 1114, 2]
 // Exports: default
 
-// Module 13130 (AppLauncherBackButton)
+// Module 13586 (AppLauncherBackButton)
 import Fragment from "Fragment" /* 21 */;
-import Link from "Link" /* 1507 */;
-import IconButton2 from "IconButton" /* 8106 */;
+import Link from "Link" /* 1510 */;
+import IconButton2 from "IconButton" /* 8271 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -22,9 +22,9 @@ export default function AppLauncherBackButton(onPress) {
   navigation = obj.useNavigation();
   const canGoBackResult = navigation.canGoBack();
   const IconButton = IconButton2.IconButton;
-  const intl = tmp(1113).intl;
+  const intl = tmp(1114).intl;
   const string = intl.string;
-  const t = tmp(1113).t;
-  return <IconButton size="sm" variant="secondary-overlay" icon={importDefault(canGoBackResult ? 6890 : 6942)} onPress={onPress} accessibilityLabel={string(canGoBackResult ? t["13/7kX"] : t.cpT0Cq)} maxFontSizeMultiplier={1.5} />;
+  const t = tmp(1114).t;
+  return <IconButton size="sm" variant="secondary-overlay" icon={importDefault(canGoBackResult ? 7053 : 7105)} onPress={onPress} accessibilityLabel={string(canGoBackResult ? t["13/7kX"] : t.cpT0Cq)} maxFontSizeMultiplier={1.5} />;
 };
 export const BACK_BUTTON_SIZE = 32;

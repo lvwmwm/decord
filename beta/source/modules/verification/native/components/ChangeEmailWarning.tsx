@@ -1,20 +1,20 @@
-// Module ID: 6952
-// Function ID: 6953
+// Module ID: 7115
+// Function ID: 7116
 // Name: ChangeEmailWarning
-// Dependencies: [19, 17, 1389, 6945, 1071, 21, 5244, 575, 1506, 504, 1258, 1091, 6953, 5762, 1113, 5776, 6882, 2]
+// Dependencies: [19, 17, 1392, 7108, 1071, 21, 5396, 575, 1509, 504, 1259, 1091, 7116, 5923, 1114, 5937, 7045, 2]
 // Exports: default
 
-// Module 6952 (ChangeEmailWarning)
+// Module 7115 (ChangeEmailWarning)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import VerificationConstants from "VerificationConstants" /* 6945 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import VerificationConstants from "VerificationConstants" /* 7108 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -52,7 +52,7 @@ export default function ChangeEmailWarning(changeEmailReason) {
   let obj4;
   changeEmailReason = changeEmailReason.changeEmailReason;
   const tmp = closure_11();
-  let obj = changeEmailReason(1506);
+  let obj = changeEmailReason(1509);
   navigation = obj.useNavigation();
   let obj2 = changeEmailReason(504);
   const items = [UserStore];
@@ -62,36 +62,36 @@ export default function ChangeEmailWarning(changeEmailReason) {
   if (null != stateFromStores) {
     const obj3 = { keyboardShouldPersistTaps: "handled", alwaysBounceVertical: false, children: closure_10(closure_4, obj4) };
     obj4 = { style: tmp.container, children: items2 };
-    items2 = [closure_9(changeEmailReason(6953).TrafficConeSpotIllustration, {}), , , ];
-    const obj5 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(changeEmailReason(1113).t.hhR7gX) };
-    const Text = tmp2(5762).Text;
-    intl = tmp2(1113).intl;
+    items2 = [closure_9(changeEmailReason(7116).TrafficConeSpotIllustration, {}), , , ];
+    const obj5 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(changeEmailReason(1114).t.hhR7gX) };
+    const Text = tmp2(5923).Text;
+    intl = tmp2(1114).intl;
     items2[1] = closure_9(Text, obj5);
     const obj6 = { style: tmp.body, accessibilityRole: "header", variant: "body-md/normal", color: "mobile-text-heading-primary", children: items3 };
-    const Text2 = tmp2(5762).Text;
-    const intl2 = tmp2(1113).intl;
+    const Text2 = tmp2(5923).Text;
+    const intl2 = tmp2(1114).intl;
     const obj7 = { hcArticle };
-    items3 = [intl2.format(changeEmailReason(1113).t.rqWXUf, obj7), "\n\n", ];
-    const intl3 = tmp2(1113).intl;
-    items3[2] = intl3.string(changeEmailReason(1113).t["3LW10C"]);
+    items3 = [intl2.format(changeEmailReason(1114).t.rqWXUf, obj7), "\n\n", ];
+    const intl3 = tmp2(1114).intl;
+    items3[2] = intl3.string(changeEmailReason(1114).t["3LW10C"]);
     items2[2] = closure_10(Text2, obj6);
     const obj8 = { style: tmp.buttonContainer, children: items4 };
-    const obj9 = { size: "md", variant: "tertiary", text: intl4.string(changeEmailReason(1113).t.rwTBFs), onPress: tmp6, shrink: true };
-    const Button = tmp2(5776).Button;
-    intl4 = tmp2(1113).intl;
+    const obj9 = { size: "md", variant: "tertiary", text: intl4.string(changeEmailReason(1114).t.rwTBFs), onPress: tmp6, shrink: true };
+    const Button = tmp2(5937).Button;
+    intl4 = tmp2(1114).intl;
     items4 = [closure_9(Button, obj9), ];
     const obj10 = {
       size: "md",
       variant: "primary",
-      text: intl5.string(changeEmailReason(1113).t["ETE/oC"]),
+      text: intl5.string(changeEmailReason(1114).t["ETE/oC"]),
       onPress() {
           const obj = navigation(dependencyMap[16]);
           return obj.close();
         },
       shrink: true
     };
-    const Button2 = tmp2(5776).Button;
-    intl5 = tmp2(1113).intl;
+    const Button2 = tmp2(5937).Button;
+    intl5 = tmp2(1114).intl;
     items4[1] = closure_9(Button2, obj10);
     items2[3] = closure_10(closure_4, obj8);
     tmp7 = closure_9(closure_5, obj3);

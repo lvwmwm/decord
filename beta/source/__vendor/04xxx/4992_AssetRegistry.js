@@ -1,10 +1,10 @@
 // Module ID: 4992
 // Function ID: 4993
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 4992 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/guild_settings/native", scales: [1], hash: "8a8aa97e2b0a4ed939bd5b20d425f15b", name: "ChannelReorder.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy91c2VyX3NldHRpbmdzL3Bob2VuaXhfbGF1bmNo", scales: [1], hash: "3b4c9000c7f7dac5e7ae47e83b6ba4a2", name: "ja.messages.3b4c9000c7f7dac5e7ae47e83b6ba4a2.compiled.messages", type: "jsona" });

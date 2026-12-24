@@ -1,11 +1,11 @@
-// Module ID: 13425
-// Function ID: 13426
+// Module ID: 13830
+// Function ID: 13831
 // Name: react-native
-// Dependencies: [6598, 2]
+// Dependencies: [6761, 2]
 // Exports: default
 
-// Module 13425 (react-native)
-import react_nativeDefault from "react-native" /* 6598 */;
+// Module 13830 (react-native)
+import react_nativeDefault from "react-native" /* 6761 */;
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/native_permissions/mobile/openNotificationSettings.native.tsx");

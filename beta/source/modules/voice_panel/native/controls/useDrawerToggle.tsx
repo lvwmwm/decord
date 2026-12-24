@@ -1,12 +1,12 @@
-// Module ID: 20229
-// Function ID: 20230
+// Module ID: 20557
+// Function ID: 20558
 // Name: useDrawerToggle
-// Dependencies: [19, 11689, 11690, 1659, 8923, 18808, 1113, 2]
+// Dependencies: [19, 12109, 12110, 1662, 9109, 19215, 1114, 2]
 // Exports: default
 
-// Module 20229 (useDrawerToggle)
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 11689 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 18808 */;
+// Module 20557 (useDrawerToggle)
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12109 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 19215 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -14,7 +14,7 @@ const require = globalThis.__r;
 let _require;
 
 const VoicePanelControlsModes = VoicePanelControlsConstants.VoicePanelControlsModes;
-let closure_5 = { code: "(function useDrawerToggleTsx1(){let[controlsSpecs,VoicePanelControlsModes]=this.__closure;return controlsSpecs.get().mode===VoicePanelControlsModes.DRAWER;})" };
+let closure_5 = { code: "(function useDrawerToggleTsx1(){let[controlsSpecs,workletVoicePanelControlsModesDrawer]=this.__closure;return controlsSpecs.get().mode===workletVoicePanelControlsModesDrawer;})" };
 const result = size.fileFinishedImporting("modules/voice_panel/native/controls/useDrawerToggle.tsx");
 
 export default function useDrawerToggle(arg0) {
@@ -33,18 +33,19 @@ export default function useDrawerToggle(arg0) {
   controlsSpecs = context.controlsSpecs;
   connected = context.connected;
   dismissPanel = context.dismissPanel;
-  const items = [closure_5, controlsSpecs, VoicePanelControlsModes];
+  const DRAWER = VoicePanelControlsModes.DRAWER;
+  const items = [closure_5, controlsSpecs, DRAWER];
   let c0;
   let c1;
   [tmp5, tmp6, tmp7] = items;
   function useDrawerToggleTsx1() {
-    return _undefined.get().mode === _undefined2.DRAWER;
+    return _undefined.get().mode === c1;
   }
   const items1 = [tmp6, tmp7];
   useDrawerToggleTsx1.__closure = items1;
-  useDrawerToggleTsx1.__workletHash = 13427978758146;
+  useDrawerToggleTsx1.__workletHash = 15533413110619;
   useDrawerToggleTsx1.__initData = tmp5;
-  const obj2 = require("module_1659");
+  const obj2 = require("module_1662");
   const derivedValue = obj2.useDerivedValue(useDrawerToggleTsx1);
   const tmp9 = controlsSpecs(connected[4])(derivedValue);
   const items2 = [arg0, dismissPanel, connected, controlsSpecs];

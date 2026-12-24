@@ -1,12 +1,12 @@
-// Module ID: 14991
-// Function ID: 14992
+// Module ID: 15384
+// Function ID: 15385
 // Name: UserProfileGameWidgetTagMetadata
-// Dependencies: [14992, 1113, 2]
+// Dependencies: [11031, 1114, 2]
 // Exports: buildWidgetGameTagMetadata, clearWidgetGameTagSection, toggleWidgetGameTag
 
-// Module 14991 (UserProfileGameWidgetTagMetadata)
-import intl2 from "intl" /* 1113 */;
-import WidgetGameTag from "WidgetGameTag" /* 14992 */;
+// Module 15384 (UserProfileGameWidgetTagMetadata)
+import intl2 from "intl" /* 1114 */;
+import WidgetGameTag from "WidgetGameTag" /* 11031 */;
 import size from "module_2" /* 2 */;
 
 let items;
@@ -185,7 +185,7 @@ export function toggleWidgetGameTag(arr, arg1) {
   if (type === obj17.RADIO) {
     const items = [];
     items[HermesBuiltin.arraySpread(items, arr.filter((item) => {
-      const tags = obj.tags;
+      const tags = _undefined.tags;
       return !tags.includes(item);
     }), 0)] = arg1;
     found1 = items;

@@ -1,22 +1,22 @@
-// Module ID: 13733
-// Function ID: 13734
+// Module ID: 14133
+// Function ID: 14134
 // Name: ContactSyncLandingOnboardingRedesign
-// Dependencies: [5, 19, 17, 6582, 21, 5244, 575, 6943, 6589, 5958, 13734, 5762, 1113, 5776, 13735, 13726, 2]
+// Dependencies: [5, 19, 17, 6745, 21, 5396, 575, 7106, 6752, 6119, 14134, 5923, 1114, 5937, 14135, 14126, 2]
 // Exports: default
 
-// Module 13733 (ContactSyncLandingOnboardingRedesign)
+// Module 14133 (ContactSyncLandingOnboardingRedesign)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import NativePermissionConstants from "NativePermissionConstants" /* 6582 */;
-import NavigatorConstants from "NavigatorConstants" /* 6943 */;
-import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 13726 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13734 */;
-import ContactSyncErrorDefault from "ContactSyncError" /* 13735 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import NativePermissionConstants from "NativePermissionConstants" /* 6745 */;
+import NavigatorConstants from "NavigatorConstants" /* 7106 */;
+import RedesignContactSyncDiscoverabilityFooterDefault from "RedesignContactSyncDiscoverabilityFooter" /* 14126 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14134 */;
+import ContactSyncErrorDefault from "ContactSyncError" /* 14135 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let c1, c2;
@@ -78,7 +78,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
         const obj3 = { value, done: true };
         return obj3;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       try {
@@ -111,7 +111,7 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
             closure_128_0();
           }
           c2 = 3;
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } catch (tmp10) {
         c2 = 3;
@@ -122,18 +122,18 @@ export default function ContactSyncLandingOnboardingRedesign(onNext) {
   let obj3 = { resizeMode: "contain", style: tmp.headerImage, source: AssetRegistryDefault };
   const tmp3 = FastImageDefault;
   items1 = [closure_7(tmp3, obj3), , , , ];
-  let obj4 = { style: tmp.title, variant: "heading-xl/semibold", accessibilityRole: "header", children: intl.string(onNext(1113).t["/G+nci"]) };
-  const Text = onNext(5762).Text;
-  intl = onNext(1113).intl;
+  let obj4 = { style: tmp.title, variant: "heading-xl/semibold", accessibilityRole: "header", children: intl.string(onNext(1114).t["/G+nci"]) };
+  const Text = onNext(5923).Text;
+  intl = onNext(1114).intl;
   items1[1] = closure_7(Text, obj4);
-  let obj5 = { style: tmp.subtitle, variant: "body-sm/medium", children: intl2.string(onNext(1113).t.G8zcHt) };
-  const Text2 = onNext(5762).Text;
-  intl2 = onNext(1113).intl;
+  let obj5 = { style: tmp.subtitle, variant: "body-sm/medium", children: intl2.string(onNext(1114).t.G8zcHt) };
+  const Text2 = onNext(5923).Text;
+  intl2 = onNext(1114).intl;
   items1[2] = closure_7(Text2, obj5);
   const obj6 = { style: tmp.buttonContainer, children: closure_7(Button, obj7) };
-  obj7 = { variant: "primary", size: "lg", text: intl3.string(onNext(1113).t.LhlgY9), onPress: callback, loading };
-  Button = onNext(5776).Button;
-  intl3 = onNext(1113).intl;
+  obj7 = { variant: "primary", size: "lg", text: intl3.string(onNext(1114).t.LhlgY9), onPress: callback, loading };
+  Button = onNext(5937).Button;
+  intl3 = onNext(1114).intl;
   items1[3] = closure_7(View, obj6);
   items1[4] = closure_7(ContactSyncErrorDefault, { error });
   items2 = [closure_8(View, obj2), ];

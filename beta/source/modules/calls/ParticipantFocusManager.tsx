@@ -1,12 +1,12 @@
-// Module ID: 20527
-// Function ID: 20528
+// Module ID: 20817
+// Function ID: 20818
 // Name: ParticipantFocusManager
-// Dependencies: [5449, 5433, 7620, 2]
+// Dependencies: [5592, 5576, 7783, 2]
 
-// Module 20527 (ParticipantFocusManager)
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import ChannelRTCStore from "ChannelRTCStore" /* 5433 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+// Module 20817 (ParticipantFocusManager)
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import ChannelRTCStore from "ChannelRTCStore" /* 5576 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 import size from "module_2" /* 2 */;
 
 let map;

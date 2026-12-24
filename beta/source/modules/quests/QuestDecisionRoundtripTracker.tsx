@@ -1,17 +1,17 @@
-// Module ID: 9845
-// Function ID: 9846
+// Module ID: 10036
+// Function ID: 10037
 // Name: QuestDecisionRoundtripTracker
-// Dependencies: [9736, 5588, 1071, 6113, 9719, 6070, 1258, 9758, 9846, 2]
+// Dependencies: [9927, 5737, 1071, 6276, 9910, 6233, 1259, 9949, 10037, 2]
 
-// Module 9845 (QuestDecisionRoundtripTracker)
+// Module 10036 (QuestDecisionRoundtripTracker)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import NetStats from "NetStats" /* 6070 */;
-import AdCreativeType from "AdCreativeType" /* 6113 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9719 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9758 */;
-import AdDeliveryStore from "AdDeliveryStore" /* 9736 */;
-import NetworkStore from "NetworkStore" /* 5588 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import NetStats from "NetStats" /* 6233 */;
+import AdCreativeType from "AdCreativeType" /* 6276 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9910 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9949 */;
+import AdDeliveryStore from "AdDeliveryStore" /* 9927 */;
+import NetworkStore from "NetworkStore" /* 5737 */;
 import size from "module_2" /* 2 */;
 
 function trackRoundtrip(apiResponseTimestamp, transition_case, fetched_at) {
@@ -58,7 +58,7 @@ function trackRoundtrip(apiResponseTimestamp, transition_case, fetched_at) {
     if (fetchedAt == null) {
       fetchedAt = null;
     }
-    tmp2Result = tmp2(9846);
+    tmp2Result = tmp2(10037);
     track(QUEST_DECISION_ROUNDTRIP, obj3);
   }
 }
@@ -199,7 +199,7 @@ class QuestDecisionRoundtripTracker {
             }
             const deliveredAdCreativeId = getDeliveredAdCreativeId(creative);
             let creative1;
-            const getDeliveredAdCreativeId2 = tmp12(9719).getDeliveredAdCreativeId;
+            const getDeliveredAdCreativeId2 = tmp12(9910).getDeliveredAdCreativeId;
             AdDecisionUtils;
             if (tmp6 != null) {
               creative1 = tmp6.creative;

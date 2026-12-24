@@ -1,19 +1,19 @@
-// Module ID: 5645
-// Function ID: 5646
+// Module ID: 5806
+// Function ID: 5807
 // Name: SpatialAudioSessionStats
-// Dependencies: [32, 5, 1248, 502, 2137, 5603, 5604, 5451, 5646, 5605, 5455, 2]
+// Dependencies: [32, 5, 1249, 502, 2140, 5751, 5752, 5600, 5807, 5753, 5604, 2]
 
-// Module 5645 (SpatialAudioSessionStats)
-import SpatialAudioConstants from "SpatialAudioConstants" /* 5604 */;
-import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5605 */;
-import classifyOutputDevice from "classifyOutputDevice" /* 5646 */;
+// Module 5806 (SpatialAudioSessionStats)
+import SpatialAudioConstants from "SpatialAudioConstants" /* 5752 */;
+import SpatialAudioForVoiceExperimentDefault from "SpatialAudioForVoiceExperiment" /* 5753 */;
+import classifyOutputDevice from "classifyOutputDevice" /* 5807 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import SpatialAudioStore from "SpatialAudioStore" /* 5603 */;
-import Constants from "Constants" /* 5451 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
+import SpatialAudioStore from "SpatialAudioStore" /* 5751 */;
+import Constants from "Constants" /* 5600 */;
 import size from "module_2" /* 2 */;
 
 const classifyOutputDeviceDefault = classifyOutputDevice;
@@ -47,7 +47,7 @@ obj = function _readNativeStats() {
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -183,7 +183,7 @@ class SpatialAudioSessionStats {
     let TimeStampProducer = arg0;
     if (arg0 === undefined) {
       let tmp = obj;
-      TimeStampProducer = obj(5455).TimeStampProducer;
+      TimeStampProducer = obj(5604).TimeStampProducer;
     }
     obj = Object.create(new.target.prototype);
     let obj2 = SpatialAudioForVoiceExperimentDefault;
@@ -209,7 +209,7 @@ class SpatialAudioSessionStats {
     obj.lastOverrideSource = constants.NONE;
     obj.anyOverride = false;
     new Map();
-    obj.outputClassAtStart = obj(5646).OutputDeviceClass.UNKNOWN;
+    obj.outputClassAtStart = obj(5807).OutputDeviceClass.UNKNOWN;
     obj.numOutputClassChanges = 0;
     obj.numStatusChanges = 0;
     obj.numMonoTransitions = 0;

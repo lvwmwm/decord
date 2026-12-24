@@ -1,10 +1,10 @@
-// Module ID: 2188
-// Function ID: 2189
+// Module ID: 2191
+// Function ID: 2192
 // Name: GooglePlayPriceChangeRecord
-// Dependencies: [1409, 2]
+// Dependencies: [1412, 2]
 
-// Module 2188 (GooglePlayPriceChangeRecord)
-import Record from "Record" /* 1409 */;
+// Module 2191 (GooglePlayPriceChangeRecord)
+import Record from "Record" /* 1412 */;
 import size from "module_2" /* 2 */;
 
 const GooglePlayPriceChangeMode = { PRICE_CHANGE_MODE_UNSPECIFIED: "PRICE_CHANGE_MODE_UNSPECIFIED", PRICE_DECREASE: "PRICE_DECREASE", PRICE_INCREASE: "PRICE_INCREASE", OPT_OUT_PRICE_INCREASE: "OPT_OUT_PRICE_INCREASE" };

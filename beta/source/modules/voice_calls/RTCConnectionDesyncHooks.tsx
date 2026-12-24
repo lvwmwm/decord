@@ -1,24 +1,24 @@
-// Module ID: 18539
-// Function ID: 18540
+// Module ID: 18970
+// Function ID: 18971
 // Name: RTCConnectionDesyncHooks
-// Dependencies: [32, 19, 502, 15748, 5449, 5445, 1071, 12, 504, 9935, 18540, 2]
+// Dependencies: [32, 19, 502, 16184, 5592, 5588, 1071, 12, 504, 10126, 18971, 2]
 // Exports: useDesyncedChannelParticipants, useEnsureSyncedChannelParticipants, useEnsureSyncedChannelVoiceStates, useIsRTCDisconnectedUIVisible, useIsSelfDisconnectedUIVisible
 
-// Module 18539 (RTCConnectionDesyncHooks)
+// Module 18970 (RTCConnectionDesyncHooks)
 import Constants from "Constants" /* 1071 */;
-import VoiceConnectFeedbackExperimentDefault from "VoiceConnectFeedbackExperiment" /* 18540 */;
+import VoiceConnectFeedbackExperimentDefault from "VoiceConnectFeedbackExperiment" /* 18971 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import RTCConnectionDesyncStore from "RTCConnectionDesyncStore" /* 15748 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import RTCConnectionDesyncStore from "RTCConnectionDesyncStore" /* 16184 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, desyncedParticipants, set;
+let _require, desyncedParticipants, importDefault, set;
 
-const f116818 = () => {
+const f119102 = () => {
   desyncedParticipants = null;
   if (closure_0 === channelId.getChannelId()) {
     desyncedParticipants = desyncedParticipants.getDesyncedParticipants();
@@ -79,7 +79,7 @@ export function useDesyncedChannelParticipants(arg0) {
   _require = arg0;
   const items = [RTCConnectionDesyncStore, RTCConnectionStore];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f116818);
+  return obj.useStateFromStores(items, f119102);
 }
 export function useEnsureSyncedChannelParticipants(arg0, arg1) {
   let channelId;
@@ -87,7 +87,7 @@ export function useEnsureSyncedChannelParticipants(arg0, arg1) {
   _require = arg0;
   let obj = require("get initialized");
   let items = [RTCConnectionDesyncStore, RTCConnectionStore];
-  const stateFromStores = obj.useStateFromStores(items, f116818);
+  const stateFromStores = obj.useStateFromStores(items, f119102);
   const items1 = [stateFromStores, arg1];
   return react.useMemo(() => {
     let tmp3 = closure_0;
@@ -110,24 +110,33 @@ export function useEnsureSyncedChannelParticipants(arg0, arg1) {
     return tmp3;
   }, items1);
 }
-export function useIsSelfDisconnectedUIVisible(arg0) {
+export function useIsSelfDisconnectedUIVisible(arg0, arg1) {
   let closure_0;
+  let closure_1;
   _require = arg0;
+  importDefault = arg1;
   const items = [AuthenticationStore];
   const obj = require("get initialized");
-  let stateFromStores = obj.useStateFromStores(items, () => AuthenticationStore.getId() === closure_0);
+  let stateFromStores = obj.useStateFromStores(items, () => AuthenticationStore.getId() === closure_1);
   const obj2 = VoiceConnectFeedbackExperimentDefault;
   const showSelfConnectingUI = obj2.useConfig({ location: "useIsSelfDisconnectedUIVisible" }).showSelfConnectingUI;
   const items1 = [RTCConnectionStore];
   const obj3 = require("get initialized");
-  const stateFromStores1 = obj3.useStateFromStores(items1, () => RTCConnectionStore.getState());
+  const stateFromStores1 = obj3.useStateFromStores(items1, () => RTCConnectionStore.getChannelId() === closure_0);
   const items2 = [RTCConnectionStore];
   const obj4 = require("get initialized");
+  const stateFromStores2 = obj4.useStateFromStores(items2, () => RTCConnectionStore.getState());
+  const items3 = [RTCConnectionStore];
+  const obj5 = require("get initialized");
+  const stateFromStores3 = obj5.useStateFromStores(items3, () => RTCConnectionStore.getWasEverRtcConnected());
   if (stateFromStores) {
-    stateFromStores = obj4.useStateFromStores(items2, () => RTCConnectionStore.getWasEverRtcConnected());
+    stateFromStores = stateFromStores1;
   }
   if (stateFromStores) {
-    stateFromStores = stateFromStores1 !== RTCConnectionStates.RTC_CONNECTED;
+    stateFromStores = stateFromStores3;
+  }
+  if (stateFromStores) {
+    stateFromStores = stateFromStores2 !== RTCConnectionStates.RTC_CONNECTED;
   }
   if (stateFromStores) {
     stateFromStores = showSelfConnectingUI;

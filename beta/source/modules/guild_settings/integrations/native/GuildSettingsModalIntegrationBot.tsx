@@ -1,24 +1,24 @@
-// Module ID: 20759
-// Function ID: 20760
+// Module ID: 21053
+// Function ID: 21054
 // Name: GuildSettingsModalIntegrationBot
-// Dependencies: [19, 1071, 21, 5244, 575, 1506, 20760, 5761, 5958, 1416, 5762, 1113, 9301, 7697, 6857, 20676, 20742, 12144, 6859, 20674, 2]
+// Dependencies: [19, 1071, 21, 5396, 575, 1509, 21054, 5922, 6119, 1419, 5923, 1114, 9492, 7862, 7020, 20967, 21036, 12601, 7022, 20965, 2]
 // Exports: default
 
-// Module 20759 (GuildSettingsModalIntegrationBot)
+// Module 21053 (GuildSettingsModalIntegrationBot)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl5 from "intl" /* 1113 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import BotTagDefault from "BotTag" /* 9301 */;
-import RobotIcon from "RobotIcon" /* 12144 */;
-import IntegrationAppUtils from "IntegrationAppUtils" /* 20676 */;
-import GuildSettingsModalIntegrationSectionTitleDefault from "GuildSettingsModalIntegrationSectionTitle" /* 20742 */;
-import useIntegrationBotDefault from "useIntegrationBot" /* 20760 */;
+import intl5 from "intl" /* 1114 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import BotTagDefault from "BotTag" /* 9492 */;
+import RobotIcon from "RobotIcon" /* 12601 */;
+import IntegrationAppUtils from "IntegrationAppUtils" /* 20967 */;
+import GuildSettingsModalIntegrationSectionTitleDefault from "GuildSettingsModalIntegrationSectionTitle" /* 21036 */;
+import useIntegrationBotDefault from "useIntegrationBot" /* 21054 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let importDefault;
@@ -49,7 +49,7 @@ function BotDetails(arg0) {
   let tmp4Result3;
   ({ guild, application } = arg0);
   const tmp = closure_6();
-  let obj = application(1506);
+  let obj = application(1509);
   importDefault = obj.useNavigation();
   const tmp5 = useIntegrationBotDefault(guild, application);
   if (null == tmp5) {
@@ -58,9 +58,9 @@ function BotDetails(arg0) {
     ({ bot, roleIds } = tmp5);
     ({ member, grantedPermissions } = tmp5);
     const obj2 = { spacing: nativeDefault.space.PX_16, children: items1 };
-    const Stack2 = tmp2(5761).Stack;
+    const Stack2 = tmp2(5922).Stack;
     const obj3 = { direction: "horizontal", align: "center", spacing: nativeDefault.space.PX_8, children: items };
-    const Stack3 = tmp2(5761).Stack;
+    const Stack3 = tmp2(5922).Stack;
     const obj4 = { source: tmp4Result3.getApplicationIconSource(obj5), style: tmp.avatar };
     obj5 = { id: application.id, guildMember: member, bot: null, icon: null, size: 24 };
     ({ bot: obj12.bot, icon: obj12.icon } = application);
@@ -68,11 +68,11 @@ function BotDetails(arg0) {
     tmp4Result3 = AvatarUtilsDefault;
     items = [closure_4(tmp4Result, obj4), , ];
     const obj6 = { variant: "body-md/semibold", color: "text-strong", lineClamp: 1, style: tmp.botName, children: formatToPlainString(GyhzGw, obj7) };
-    const Text2 = tmp2(5762).Text;
-    const intl4 = tmp2(1113).intl;
+    const Text2 = tmp2(5923).Text;
+    const intl4 = tmp2(1114).intl;
     formatToPlainString = intl4.formatToPlainString;
     obj7 = { user: bot.toString() };
-    GyhzGw = tmp2(1113).t.GyhzGw;
+    GyhzGw = tmp2(1114).t.GyhzGw;
     items[1] = closure_4(Text2, obj6);
     const obj8 = { verified: bot.isVerifiedBot() };
     const tmp4Result4 = BotTagDefault;
@@ -81,20 +81,20 @@ function BotDetails(arg0) {
     let tmp7Result = null;
     if (roleIds.length > 0) {
       const obj9 = { spacing: nativeDefault.space.PX_8, children: items2 };
-      const Stack = tmp2(5761).Stack;
-      const obj10 = { variant: "heading-xs/semibold", color: "text-strong", children: intl.formatToPlainString(application(1113).t.PCs0oo, obj11) };
-      const Text = tmp2(5762).Text;
-      intl = tmp2(1113).intl;
+      const Stack = tmp2(5922).Stack;
+      const obj10 = { variant: "heading-xs/semibold", color: "text-strong", children: intl.formatToPlainString(application(1114).t.PCs0oo, obj11) };
+      const Text = tmp2(5923).Text;
+      intl = tmp2(1114).intl;
       obj11 = { numRoles: roleIds.length };
       items2 = [closure_4(Text, obj10), ];
       const obj13 = { guildId: guild.id, guildMemberRoleIds: roleIds };
-      items2[1] = closure_4(application(7697).RolesList, obj13);
+      items2[1] = closure_4(application(7862).RolesList, obj13);
       tmp7Result = tmp7(Stack, obj9);
     }
     items1[1] = tmp7Result;
     const obj14 = {
-      label: intl2.string(application(1113).t.xrmhRX),
-      subLabel: intl3.formatToPlainString(application(1113).t.WABWEC, obj15),
+      label: intl2.string(application(1114).t.xrmhRX),
+      subLabel: intl3.formatToPlainString(application(1114).t.WABWEC, obj15),
       arrow: true,
       start: true,
       end: true,
@@ -103,9 +103,9 @@ function BotDetails(arg0) {
           return closure_1.push(GuildSettingsSections.INTEGRATION_BOT_PERMISSIONS, obj);
         }
     };
-    const TableRow = tmp2(6857).TableRow;
-    intl2 = tmp2(1113).intl;
-    intl3 = tmp2(1113).intl;
+    const TableRow = tmp2(7020).TableRow;
+    intl2 = tmp2(1114).intl;
+    intl3 = tmp2(1114).intl;
     obj15 = { count: grantedPermissions.length };
     items1[2] = closure_4(TableRow, obj14);
     return closure_5(Stack2, obj2);
@@ -142,12 +142,12 @@ export default function GuildSettingsModalIntegrationBot(application) {
     if (integrationHasBotResult) {
       const obj5 = { children: React3(BotDetails, obj6) };
       obj6 = { guild: tmp, application };
-      const Card = tmp6(6859).Card;
+      const Card = tmp6(7022).Card;
       tmp11Result = tmp11(Card, obj5);
     } else {
       const obj = { text: intl.string(intl5.t.pfLnza) };
-      const tmp10Result = tmp10(20674);
-      intl = tmp6(1113).intl;
+      const tmp10Result = tmp10(20965);
+      intl = tmp6(1114).intl;
       tmp11Result = tmp11(tmp10Result, obj);
     }
     items[1] = tmp11Result;

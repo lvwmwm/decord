@@ -1,19 +1,19 @@
-// Module ID: 14834
-// Function ID: 14835
+// Module ID: 15225
+// Function ID: 15226
 // Name: CustomStatusPreview
-// Dependencies: [19, 17, 7719, 21, 5244, 575, 8810, 8891, 8884, 8886, 8795, 5827, 5671, 14835, 2125, 5304, 8892, 8901, 14822, 14824, 14837, 8832, 2]
+// Dependencies: [19, 17, 7884, 21, 5396, 575, 8996, 9078, 9070, 9072, 8981, 5989, 5832, 15226, 2128, 5429, 9079, 9088, 15213, 15215, 15228, 9018, 2]
 // Exports: default
 
-// Module 14834 (CustomStatusPreview)
+// Module 15225 (CustomStatusPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ChatInputUtils from "ChatInputUtils" /* 5827 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ChatInputUtils from "ChatInputUtils" /* 5989 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 7719 */;
+import Constants from "Constants" /* 7884 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -72,7 +72,7 @@ export default function CustomStatusPreview(user) {
     obj.dismissKeyboard();
     const obj2 = ActionSheetActionCreatorsDefault;
     const obj3 = { user, previewText: pendingStatusText, previewEmoji: pendingStatusEmoji };
-    obj2.openLazy(asyncRequire(14835, dependencyMap.paths), "UserProfileCustomStatusActionSheet", obj3, "stack");
+    obj2.openLazy(asyncRequire(15226, dependencyMap.paths), "UserProfileCustomStatusActionSheet", obj3, "stack");
   }, items);
   let obj2 = { theme, primaryColor, secondaryColor, children: closure_8(View, obj3) };
   obj3 = { style: tmp7.profileContainer, children: items1 };

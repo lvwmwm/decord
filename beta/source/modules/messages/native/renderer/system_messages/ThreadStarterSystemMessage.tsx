@@ -1,20 +1,20 @@
-// Module ID: 8536
-// Function ID: 8537
+// Module ID: 8706
+// Function ID: 8707
 // Name: ThreadStarterSystemMessage
-// Dependencies: [8439, 1071, 38, 1113, 8476, 2]
+// Dependencies: [8609, 1071, 38, 1114, 8646, 2]
 // Exports: createThreadStarterSystemMessage
 
-// Module 8536 (ThreadStarterSystemMessage)
+// Module 8706 (ThreadStarterSystemMessage)
 import _modDef38 from "module_38" /* 38 */;
 import Constants from "Constants" /* 1071 */;
-import intl2 from "intl" /* 1113 */;
-import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8439 */;
+import intl2 from "intl" /* 1114 */;
+import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8609 */;
 import size from "module_2" /* 2 */;
 
 const ReferencedMessageStore = ReferencedMessageStore2;
 
 let tmp;
-const createCommonMessageDefault = tmp(8476);
+const createCommonMessageDefault = tmp(8646);
 const ReferencedMessageState = ReferencedMessageStore2.ReferencedMessageState;
 const MessageTypes = Constants.MessageTypes;
 const result = size.fileFinishedImporting("modules/messages/native/renderer/system_messages/ThreadStarterSystemMessage.tsx");
@@ -32,9 +32,9 @@ export function createThreadStarterSystemMessage(message) {
     const intl = intl2.intl;
     const string = intl.string;
     if (messageByReference.state === tmp6.DELETED) {
-      OCs36J = tmp10(1113).t.mE3KJN;
+      OCs36J = tmp10(1114).t.mE3KJN;
     } else {
-      OCs36J = tmp10(1113).t.OCs36J;
+      OCs36J = tmp10(1114).t.OCs36J;
     }
     const obj = { content: string(OCs36J) };
     const merged = Object.assign(createCommonMessageDefault(message));

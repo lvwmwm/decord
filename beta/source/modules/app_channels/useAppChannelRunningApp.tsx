@@ -1,13 +1,13 @@
-// Module ID: 13902
-// Function ID: 13903
+// Module ID: 14303
+// Function ID: 14304
 // Name: useAppChannelRunningApp
-// Dependencies: [5434, 1071, 5435, 504, 13903, 1113, 2]
+// Dependencies: [5577, 1071, 5578, 504, 14304, 1114, 2]
 // Exports: default
 
-// Module 13902 (useAppChannelRunningApp)
+// Module 14303 (useAppChannelRunningApp)
 import Constants from "Constants" /* 1071 */;
-import FramesStore from "FramesStore" /* 5434 */;
-import FramesConstants from "FramesConstants" /* 5435 */;
+import FramesStore from "FramesStore" /* 5577 */;
+import FramesConstants from "FramesConstants" /* 5578 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -49,7 +49,7 @@ export default function useAppChannelRunningApp(arg0) {
     }
     return tmp4;
   }, items1);
-  let tmp4 = stateFromStores(13903)(stateFromStores);
+  let tmp4 = stateFromStores(14304)(stateFromStores);
   const items2 = [FramesStore];
   const items3 = [stateFromStores];
   const obj2 = require("get initialized");
@@ -75,8 +75,8 @@ export default function useAppChannelRunningApp(arg0) {
   stringResult = null;
   ({ audible, userMuted } = stateFromStoresObject);
   if (tmp4) {
-    const intl = tmp(1113).intl;
-    stringResult = intl.string(tmp(1113).t["1yCkJY"]);
+    const intl = tmp(1114).intl;
+    stringResult = intl.string(tmp(1114).t["1yCkJY"]);
   }
   return obj3;
 };

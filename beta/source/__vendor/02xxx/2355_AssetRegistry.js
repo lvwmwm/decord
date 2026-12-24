@@ -1,10 +1,10 @@
 // Module ID: 2355
 // Function ID: 2356
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 2355 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/global_discovery/games", scales: [1], hash: "7372a35f5e976247374edf657becc489", name: "GlobalDiscoveryGames.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/ZGVzaWdu", scales: [1], hash: "6cf97261272012e267de46b3c6805de0", name: "ja.messages.6cf97261272012e267de46b3c6805de0.compiled.messages", type: "jsona" });

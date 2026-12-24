@@ -1,34 +1,34 @@
-// Module ID: 9995
-// Function ID: 9996
+// Module ID: 10188
+// Function ID: 10189
 // Name: PremiumUpsellUtils
-// Dependencies: [19, 1389, 1071, 1391, 21, 6606, 9996, 5921, 2180, 2114, 9997, 1113, 3017, 9998, 9999, 10027, 10028, 10029, 10030, 5670, 10099, 2125, 6054, 10129, 5827, 1258, 5671, 10252, 2]
+// Dependencies: [19, 1392, 1071, 1394, 21, 6769, 10189, 6082, 2183, 2117, 10190, 1114, 3069, 10191, 10192, 10220, 10221, 10222, 10223, 5831, 10292, 2128, 6216, 10322, 5989, 1259, 5832, 10446, 2]
 // Exports: getUpsellItems, usePremiumUpsellConfig
 
-// Module 9995 (PremiumUpsellUtils)
+// Module 10188 (PremiumUpsellUtils)
 import Fragment from "Fragment" /* 21 */;
-import intl18 from "intl" /* 1113 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import PremiumTypeUtils from "PremiumTypeUtils" /* 2114 */;
-import asyncRequire from "asyncRequire" /* 2125 */;
-import PremiumUtils from "PremiumUtils" /* 2180 */;
-import _modDef3017 from "module_3017" /* 3017 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
-import ChatInputUtils from "ChatInputUtils" /* 5827 */;
-import FileSizeUtils from "FileSizeUtils" /* 5921 */;
-import UploadLimits from "UploadLimits" /* 6606 */;
-import PremiumFeatureUtils from "PremiumFeatureUtils" /* 9996 */;
-import EclairExperiment from "EclairExperiment" /* 9997 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9998 */;
-import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 9999 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10027 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 10028 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 10029 */;
-import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10129 */;
-import openPremiumModalDefault from "openPremiumModal" /* 10252 */;
+import intl18 from "intl" /* 1114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import PremiumTypeUtils from "PremiumTypeUtils" /* 2117 */;
+import asyncRequire from "asyncRequire" /* 2128 */;
+import PremiumUtils from "PremiumUtils" /* 2183 */;
+import _modDef3069 from "module_3069" /* 3069 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
+import ChatInputUtils from "ChatInputUtils" /* 5989 */;
+import FileSizeUtils from "FileSizeUtils" /* 6082 */;
+import UploadLimits from "UploadLimits" /* 6769 */;
+import PremiumFeatureUtils from "PremiumFeatureUtils" /* 10189 */;
+import EclairExperiment from "EclairExperiment" /* 10190 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10191 */;
+import PremiumUpsellAlertImages from "PremiumUpsellAlertImages" /* 10192 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10220 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 10221 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 10222 */;
+import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10322 */;
+import openPremiumModalDefault from "openPremiumModal" /* 10446 */;
 import react from "react" /* 19 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -55,13 +55,13 @@ function getUploadUpsellDescription(stateFromStores) {
     let formatResult;
     const tmpResult = EclairExperiment;
     if (tmpResult.getIsEclairEnabled("PremiumUpsellUploadDescription")) {
-      const intl2 = tmp(1113).intl;
-      formatResult = intl2.format(_modDef3017.zrDnxE, obj2);
+      const intl2 = tmp(1114).intl;
+      formatResult = intl2.format(_modDef3069.zrDnxE, obj2);
     }
     return formatResult;
   }
-  const intl = tmp(1113).intl;
-  formatResult = intl.format(tmp(1113).t.DUT5IC, obj2);
+  const intl = tmp(1114).intl;
+  formatResult = intl.format(tmp(1114).t.DUT5IC, obj2);
 }
 function usePremiumUpsellConfig(upsellType, analyticsLocations, analyticsLocation) {
   let _location;
@@ -265,7 +265,7 @@ let obj = {
           importer() {
                 let imageSource;
                 let largestFileSize;
-                const promise = asyncRequire(10099, dependencyMap.paths);
+                const promise = asyncRequire(10292, dependencyMap.paths);
                 return promise.then((result) => {
                   let closure_0 = result.default;
                   return (arg0) => {

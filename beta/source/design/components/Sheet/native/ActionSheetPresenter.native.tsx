@@ -1,82 +1,127 @@
-// Module ID: 15499
-// Function ID: 15500
+// Module ID: 15932
+// Function ID: 15933
 // Name: ActionSheetPresenter
-// Dependencies: [32, 19, 17, 5672, 1071, 21, 5769, 1266, 5671, 5756, 7656, 5741, 504, 13439, 5689, 2]
+// Dependencies: [32, 19, 17, 5833, 1071, 21, 5930, 1267, 5832, 5917, 7819, 5902, 504, 13844, 5850, 2]
 // Exports: ActionSheetPresenter
 
-// Module 15499 (ActionSheetPresenter)
+// Module 15932 (ActionSheetPresenter)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5671 */;
+import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5832 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
-import react from "react" /* 19 */;
-import ActionSheetStore from "ActionSheetStore" /* 5672 */;
+import react_mod from "react" /* 19 */;
+import ActionSheetStore from "ActionSheetStore" /* 5833 */;
 import size from "module_2" /* 2 */;
 
-let dependencyMap;
+let dependencyMap, set;
 
 let _slicedToArray = _slicedToArray_mod;
+let react = react_mod;
 const StyleSheet = react_native.StyleSheet;
 const NOOP = Constants.NOOP;
-const jsx = Fragment.jsx;
+let jsx = Fragment.jsx;
 function TrackedWrapperInner(sheetKey) {
   let closure_2;
   let content;
   let impressionName;
   let impressionProperties;
   let ref;
+  let ref2;
+  let ref3;
   let transitionState;
   let zIndex;
   sheetKey = sheetKey.sheetKey;
   transitionState = undefined;
   dependencyMap = undefined;
-  let registerDismissHandler;
-  let callback2;
+  react = undefined;
   ({ content, impressionName, impressionProperties, zIndex, ref } = sheetKey);
-  [transitionState, dependencyMap] = registerDismissHandler.useState("visible");
-  _slicedToArray = registerDismissHandler.useRef(callback2);
-  registerDismissHandler = registerDismissHandler.useCallback((current) => {
-    ref.current = current;
+  [transitionState, dependencyMap] = react.useState("visible");
+  const useRef = react.useRef;
+  set = new Set();
+  _slicedToArray = useRef(set);
+  react = react.useRef(false);
+  let closure_5 = react.useRef(false);
+  const callback = react.useCallback(() => {
+    ref2.current = true;
+    const current = ref.current;
+    for (const item10008 of current) {
+      let item10008Result = item10008();
+      continue;
+    }
+    const current2 = ref.current;
+    current2.clear();
   }, []);
-  const ref2 = registerDismissHandler.useRef(callback2);
-  const callback1 = registerDismissHandler.useCallback(() => {
-    ref2.current();
+  const callback1 = react.useCallback(function() {
+    let resolveResult;
+    if (ref2.current) {
+      resolveResult = _Promise.resolve();
+    } else {
+      const self = this;
+      const self2 = this;
+      resolveResult = new _Promise((arg0) => {
+        const current = ref.current;
+        return current.add(arg0);
+      });
+    }
+    return resolveResult;
   }, []);
-  let obj = { type: sheetKey(1266).ImpressionTypes.HALFSHEET, name: impressionName, properties: impressionProperties };
-  const tmp5 = transitionState(5769);
-  tmp5(obj);
-  const imperativeHandle = registerDismissHandler.useImperativeHandle(ref, () => ({
+  const items = [callback];
+  const effect = react.useEffect(() => {
+    ref2.current = false;
+    return callback;
+  }, items);
+  jsx = react.useRef(callback1);
+  const callback2 = react.useCallback((current) => {
+    ref3.current = current;
+  }, []);
+  const ref4 = react.useRef(callback1);
+  const callback3 = react.useCallback(() => {
+    ref4.current();
+  }, []);
+  let obj = { type: sheetKey(1267).ImpressionTypes.HALFSHEET, name: impressionName, properties: impressionProperties };
+  const tmp9 = transitionState(5930);
+  tmp9(obj);
+  const items1 = [callback];
+  const imperativeHandle = react.useImperativeHandle(ref, () => ({
     componentDidEnter() {
+      const tmp = ref;
+      if (ref.current) {
+        callback();
+      }
+      tmp.current = false;
+      ref2.current = false;
       closure_1_2("visible");
     },
     componentWillLeave(current) {
+      ref.current = true;
       closure_1_2("exiting");
-      ref2.current = current;
+      ref4.current = current;
     },
     componentDidLeave() {
+      callback();
       closure_1_2("exited");
-      ref2.current = callback2;
+      ref4.current = callback1;
     }
-  }), []);
-  const items = [sheetKey];
-  callback2 = registerDismissHandler.useCallback(() => {
+  }), items1);
+  const items2 = [sheetKey];
+  const callback4 = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     obj.hideActionSheet(sheetKey);
-  }, items);
-  const items1 = [transitionState, callback2, callback1, registerDismissHandler];
-  const items2 = [callback2];
-  const memo = registerDismissHandler.useMemo(() => ({ transitionState, close: callback2, onLeave: callback1, registerDismissHandler }), items1);
-  const callback3 = registerDismissHandler.useCallback(() => {
-    const current = ref.current;
+  }, items2);
+  const items3 = [transitionState, callback4, callback1, callback3, callback2];
+  const items4 = [callback4];
+  const memo = react.useMemo(() => ({ transitionState, close: callback4, waitForClose: callback1, onLeave: callback3, registerDismissHandler: callback2 }), items3);
+  const callback5 = react.useCallback(() => {
+    const current = ref3.current;
     if (current != null) {
       current();
     }
-    callback2();
+    callback4();
     return true;
-  }, items2);
-  transitionState(5756)(callback3);
-  const Provider = transitionState(7656).Provider;
+  }, items4);
+  transitionState(5917)(callback5);
+  const Provider = transitionState(7819).Provider;
   return <Provider value={memo}>{null}</Provider>;
 }
 let result = size.fileFinishedImporting("design/components/Sheet/native/ActionSheetPresenter.native.tsx");
@@ -94,6 +139,6 @@ export function ActionSheetPresenter(appEntryKey) {
   const stateFromStoresArray = obj.useStateFromStoresArray(items1, () => stack.getStack(), []);
   const found = stateFromStoresArray.filter((appEntryKey) => appEntryKey.appEntryKey === appEntryKey);
   const mapped = found.map((content) => <TrackedWrapperInner key={arg0.key} sheetKey={arg0.key} content={arg0.content} impressionName={arg0.impressionName} impressionProperties={arg0.impressionProperties} zIndex={arg0.zIndex} />);
-  const TransitionGroup = appEntryKey(13439).TransitionGroup;
-  return <TransitionGroup style={StyleSheet.absoluteFill} component={appEntryKey(5689).TransitionGroupOverlayView}>{mapped}</TransitionGroup>;
+  const TransitionGroup = appEntryKey(13844).TransitionGroup;
+  return <TransitionGroup style={StyleSheet.absoluteFill} component={appEntryKey(5850).TransitionGroupOverlayView}>{mapped}</TransitionGroup>;
 }

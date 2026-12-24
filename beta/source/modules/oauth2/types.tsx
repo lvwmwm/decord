@@ -1,9 +1,9 @@
-// Module ID: 7909
-// Function ID: 7910
+// Module ID: 8081
+// Function ID: 8082
 // Name: types
 // Dependencies: [2]
 
-// Module 7909 (types)
+// Module 8081 (types)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/oauth2/types.tsx");

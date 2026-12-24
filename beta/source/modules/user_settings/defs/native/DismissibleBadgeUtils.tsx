@@ -1,13 +1,13 @@
-// Module ID: 16788
-// Function ID: 16789
+// Module ID: 17218
+// Function ID: 17219
 // Name: DismissibleBadgeUtils
-// Dependencies: [32, 19, 5090, 21, 9720, 16787, 2]
+// Dependencies: [32, 19, 5243, 21, 9911, 17217, 2]
 // Exports: createDismissibleBadgePreNavigationAction, createDismissibleBadgeRouteProps
 
-// Module 16788 (DismissibleBadgeUtils)
+// Module 17218 (DismissibleBadgeUtils)
 import Fragment from "Fragment" /* 21 */;
-import DismissibleContentConstants from "DismissibleContentConstants" /* 5090 */;
-import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 16787 */;
+import DismissibleContentConstants from "DismissibleContentConstants" /* 5243 */;
+import DismissiblePremiumNewBadgeDefault from "DismissiblePremiumNewBadge" /* 17217 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -51,9 +51,8 @@ export function createDismissibleBadgePreNavigationAction(CUSTOM_TYPING_INDICATO
     }, items1);
   };
 }
-export function createDismissibleBadgeRouteProps(CUSTOM_APP_ICONS_NEW_BADGE) {
+export function createDismissibleBadgeRouteProps(dismissibleContent) {
   let constants;
-  const dismissibleContent = CUSTOM_APP_ICONS_NEW_BADGE;
   let closure_1 = useAlwaysShow;
   return {
     useTrailing() {

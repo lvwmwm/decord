@@ -1,19 +1,19 @@
-// Module ID: 19218
-// Function ID: 19219
+// Module ID: 19529
+// Function ID: 19530
 // Name: showConjureMoveProjectSheet
-// Dependencies: [5, 19, 17, 21, 5244, 575, 19219, 19225, 1113, 4381, 5671, 5953, 7709, 10885, 6869, 12436, 6708, 7652, 5762, 6948, 6857, 10884, 5776, 2]
+// Dependencies: [5, 19, 17, 21, 5396, 575, 19530, 19532, 1114, 4497, 5832, 6114, 7874, 11328, 7032, 11256, 6871, 7815, 5923, 19533, 7111, 7020, 11327, 5937, 2]
 // Exports: default
 
-// Module 19218 (showConjureMoveProjectSheet)
+// Module 19529 (showConjureMoveProjectSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5671 */;
-import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 10884 */;
-import UserIcon from "UserIcon" /* 12436 */;
+import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5832 */;
+import UserIcon from "UserIcon" /* 11256 */;
+import ConjureServerPickerSheetDefault from "ConjureServerPickerSheet" /* 11327 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -33,11 +33,10 @@ function ConjureMoveProjectSheet(onMakeCopy) {
   let formatToPlainStringResult;
   let fromServer;
   let hint;
+  let intl7;
   let intl8;
-  let intl9;
   let items;
-  let obj10;
-  let obj12;
+  let obj11;
   let obj3;
   let obj4;
   let obj8;
@@ -46,9 +45,9 @@ function ConjureMoveProjectSheet(onMakeCopy) {
   let project;
   let stringResult2;
   let title;
-  let tmp12;
+  let tmp11;
+  let tmp17;
   let tmp18;
-  let tmp19;
   onMakeCopy = onMakeCopy.onMakeCopy;
   importDefault = undefined;
   fromServer = undefined;
@@ -68,7 +67,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
           const obj3 = { value, done: true };
           return obj3;
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -108,7 +107,7 @@ function ConjureMoveProjectSheet(onMakeCopy) {
               const timerId = setTimeout(() => message.open(), 300);
             }
             c3 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } catch (tmp16) {
           c3 = 3;
@@ -130,42 +129,40 @@ function ConjureMoveProjectSheet(onMakeCopy) {
   ({ hint, pending } = tmp4);
   ({ error, pickDestination: c6 } = tmp4);
   const intl = onMakeCopy(fromServer[8]).intl;
-  const stringResult = intl.string(require("module_4381").wcTYHC);
+  const stringResult = intl.string(require("module_4497").wcTYHC);
   let c7 = stringResult;
   const intl2 = onMakeCopy(fromServer[8]).intl;
-  let stringResult1 = intl2.string(require("module_4381")["4GZfkV"]);
+  let stringResult1 = intl2.string(require("module_4497")["4GZfkV"]);
   const tmp9 = destination === onMakeCopy(fromServer[6]).CONJURE_MOVE_PERSONAL;
   selected = tmp9;
   let found = guilds.find((id) => id.id === destination);
   if (found == null) {
     found = null;
   }
-  let tmp11 = fromServer;
-  if (!tmp11) {
-    tmp11 = guilds.length > 0;
+  if (!fromServer) {
+    fromServer = guilds.length > 0;
   }
   if (null != progress) {
-    let tmp16Result2;
+    let tmp15Result2;
     if (null != project) {
       let obj2 = { startExpanded: true, children: pending(destination, obj3) };
       obj3 = { style: tmp.progress, children: pending(tmp2(tmp3[13]), obj4) };
       const ActionSheet2 = tmp6(tmp3[12]).ActionSheet;
       obj4 = { project, title: null, subtitle: null, steps: null };
-      ({ title: obj15.title, subtitle: obj15.subtitle, steps: obj15.steps } = progress);
-      tmp16Result2 = pending(ActionSheet2, obj2);
+      ({ title: obj14.title, subtitle: obj14.subtitle, steps: obj14.steps } = progress);
+      tmp15Result2 = pending(ActionSheet2, obj2);
     }
-    return tmp16Result2;
+    return tmp15Result2;
   }
   if (tmp9) {
     let obj5 = { IconComponent: tmp6(tmp3[15]).UserIcon };
     let TableRowIcon = tmp6(tmp3[14]).TableRowIcon;
-    tmp12 = pending(TableRowIcon, obj5);
+    tmp11 = pending(TableRowIcon, obj5);
   } else if (null != found) {
     obj = { guild: found, size: tmp6(tmp3[16]).GuildIconSizes.SMALL_32 };
     const tmp2Result = require("GuildIcon");
-    tmp12 = pending(tmp2Result, obj);
+    tmp11 = pending(tmp2Result, obj);
   }
-  const tmp16 = pending;
   const ActionSheet = tmp6(tmp3[12]).ActionSheet;
   const BottomSheetTitleHeader = tmp6(tmp3[17]).BottomSheetTitleHeader;
   if (null != project) {
@@ -176,40 +173,38 @@ function ConjureMoveProjectSheet(onMakeCopy) {
     const intl3 = tmp6(tmp3[8]).intl;
     formatToPlainStringResult = intl3.string(tmp2(tmp3[9]).J9OF2X);
   }
-  let obj7 = { header: tmp16(BottomSheetTitleHeader, { title: formatToPlainStringResult }), children: tmp18(tmp19, obj8) };
+  let obj7 = { header: tmp15(BottomSheetTitleHeader, { title: formatToPlainStringResult }), children: tmp17(tmp18, obj8) };
   obj8 = { style: tmp.content, children: items };
-  const Text = tmp6(tmp3[18]).Text;
-  const intl5 = tmp6(tmp3[8]).intl;
-  const format = intl5.format;
-  const tmp2Result2 = require("module_4381");
-  const obj9 = { variant: "body-md/normal", color: "text-default", children: format(fromServer ? tmp2Result2.CYYB01 : tmp2Result2.Tm08Vx, obj10) };
-  obj10 = {
-    onMakeCopy: function makeCopy() {
+  const obj9 = {
+    variant: "body-md/normal",
+    color: "text-default",
+    children: require("conjureMoveProjectBody")(tmp4, function makeCopy() {
       const tmp = pending;
       if (!tmp) {
         obj = ActionSheetActionCreatorsDefault;
         obj.hideActionSheet(ConjureMoveProjectSheet_str);
         onMakeCopy();
       }
-    }
+    })
   };
-  items = [tmp16(Text, obj9), , , , ];
-  const obj11 = { title: stringResult, helperText: stringResult2, hasIcons: null != tmp12, children: tmp16(TableRow, obj12) };
-  const TableRowGroup = tmp6(tmp3[19]).TableRowGroup;
-  tmp18 = c6;
-  tmp19 = destination;
-  if (tmp11) {
+  const Text = tmp6(tmp3[18]).Text;
+  items = [tmp15(Text, obj9), , , , ];
+  const obj10 = { title: stringResult, helperText: stringResult2, hasIcons: null != tmp11, children: pending(TableRow, obj11) };
+  const TableRowGroup = tmp6(tmp3[20]).TableRowGroup;
+  tmp17 = c6;
+  tmp18 = destination;
+  if (fromServer) {
     stringResult2 = hint;
   } else {
-    const intl6 = tmp6(tmp3[8]).intl;
-    stringResult2 = intl6.string(tmp2(tmp3[9]).NXvmoQ);
+    const intl5 = tmp6(tmp3[8]).intl;
+    stringResult2 = intl5.string(tmp2(tmp3[9]).NXvmoQ);
   }
-  obj12 = {
-    icon: tmp12,
+  obj11 = {
+    icon: tmp11,
     label: stringResult1,
     labelLineClamp: 1,
     arrow: true,
-    disabled: pending || !tmp11,
+    disabled: pending || !fromServer,
     onPress: function pickFromList() {
       let TableRowIcon;
       let id;
@@ -246,56 +241,56 @@ function ConjureMoveProjectSheet(onMakeCopy) {
             }
         };
         obj4 = { IconComponent: UserIcon.UserIcon };
-        TableRowIcon = tmp(6869).TableRowIcon;
+        TableRowIcon = tmp(7032).TableRowIcon;
         tmp7 = obj3;
       }
       showActionSheet(obj);
     }
   };
-  TableRow = tmp6(tmp3[20]).TableRow;
+  TableRow = tmp6(tmp3[21]).TableRow;
   if (!tmp9) {
     let name;
     if (found != null) {
       name = found.name;
     }
     if (name == null) {
-      const intl7 = tmp6(tmp3[8]).intl;
-      name = intl7.string(tmp2(tmp3[9])["UMvU+1"]);
+      const intl6 = tmp6(tmp3[8]).intl;
+      name = intl6.string(tmp2(tmp3[9])["UMvU+1"]);
     }
     stringResult1 = name;
   }
-  items[1] = tmp16(TableRowGroup, obj11);
-  let tmp16Result = null;
+  items[1] = pending(TableRowGroup, obj10);
+  let tmp15Result = null;
   if (null != error) {
-    const obj13 = { variant: "body-sm/medium", color: "text-feedback-critical", accessibilityRole: "alert", children: error };
-    tmp16Result = tmp16(tmp6(tmp3[18]).Text, obj13);
+    const obj12 = { variant: "body-sm/medium", color: "text-feedback-critical", accessibilityRole: "alert", children: error };
+    tmp15Result = tmp15(tmp6(tmp3[18]).Text, obj12);
   }
-  items[2] = tmp16Result;
-  const obj14 = {
+  items[2] = tmp15Result;
+  const obj13 = {
     variant: "primary",
-    text: intl8.string(require("module_4381").EGt8GG),
+    text: intl7.string(require("module_4497").EGt8GG),
     loading: pending,
     disabled: null == destination,
     onPress: function confirm() {
       return obj(...arguments);
     }
   };
-  const Button = tmp6(tmp3[22]).Button;
-  intl8 = tmp6(tmp3[8]).intl;
-  items[3] = tmp16(Button, obj14);
-  const obj29 = {
+  const Button = tmp6(tmp3[23]).Button;
+  intl7 = tmp6(tmp3[8]).intl;
+  items[3] = pending(Button, obj13);
+  const obj27 = {
     variant: "secondary",
-    text: intl9.string(onMakeCopy(tmp3[8]).t["ETE/oC"]),
+    text: intl8.string(onMakeCopy(tmp3[8]).t["ETE/oC"]),
     disabled: pending,
     onPress() {
       obj = _undefined(fromServer[10]);
       return obj.hideActionSheet(c7);
     }
   };
-  const Button2 = tmp6(tmp3[22]).Button;
-  intl9 = tmp6(tmp3[8]).intl;
-  items[4] = tmp16(Button2, obj29);
-  tmp16Result2 = tmp16(ActionSheet, obj7);
+  const Button2 = tmp6(tmp3[23]).Button;
+  intl8 = tmp6(tmp3[8]).intl;
+  items[4] = pending(Button2, obj27);
+  tmp15Result2 = tmp15(ActionSheet, obj7);
 }
 const View = react_native.View;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);

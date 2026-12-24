@@ -1,28 +1,26 @@
-// Module ID: 15556
-// Function ID: 15557
+// Module ID: 15984
+// Function ID: 15985
 // Name: CutoutableAvatarImage
-// Dependencies: [19, 17, 15557, 21, 3, 1416, 14936, 15558, 8843, 5958, 1659, 5773, 1271, 8109, 558, 2]
+// Dependencies: [19, 17, 15985, 21, 3, 1419, 15329, 15986, 9029, 6119, 1662, 5934, 1273, 8274, 558, 2]
 
-// Module 15556 (CutoutableAvatarImage)
+// Module 15984 (CutoutableAvatarImage)
 import LoggerDefault from "Logger" /* 3 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
-import v1 from "v1" /* 1271 */;
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import FastImageDefault from "FastImage" /* 5958 */;
-import inlineStyles from "inlineStyles" /* 8109 */;
-import ClipView from "ClipView" /* 8843 */;
-import getChannelIcon from "getChannelIcon" /* 14936 */;
-import ChannelAnimationConstants from "ChannelAnimationConstants" /* 15557 */;
-import getReactNativeSVGImageSourceDefault from "getReactNativeSVGImageSource" /* 15558 */;
+import v1 from "v1" /* 1273 */;
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import FastImageDefault from "FastImage" /* 6119 */;
+import inlineStyles from "inlineStyles" /* 8274 */;
+import ClipView from "ClipView" /* 9029 */;
+import getChannelIcon from "getChannelIcon" /* 15329 */;
+import ChannelAnimationConstants from "ChannelAnimationConstants" /* 15985 */;
+import getReactNativeSVGImageSourceDefault from "getReactNativeSVGImageSource" /* 15986 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;
 
 const ClipViewDefault = ClipView;
-let obj1, point, tmp, tmp2;
+let obj1, point, tmp2;
 
 let closure_4;
 let hasOwnProperty;
@@ -30,8 +28,11 @@ let metroImportAll;
 let metroImportDefault;
 let obj3;
 let obj4;
+let tmp;
 let tmp11;
-const inlineStylesDefault = tmp11(8109);
+const _mod1662 = tmp(1662);
+const spring_spring = tmp(5934);
+const inlineStylesDefault = tmp11(8274);
 function StaticNativeCutoutAvatarImage(cutout) {
   let imageStyle;
   let items1;
@@ -50,51 +51,98 @@ function StaticNativeCutoutAvatarImage(cutout) {
   const tmp3 = ClipViewDefault;
   return metroImportDefault(tmp3, obj);
 }
-function AnimatedNativeCutoutAvatarImage(arg0) {
-  let cutout;
+function AnimatedNativeCutoutAvatarImage(cutout) {
+  let cornerRadius;
+  let height;
   let imageStyle;
   let items2;
+  let num;
   let source;
   let style;
+  let tmp10;
+  let tmp11;
+  let tmp12;
+  let tmp13;
+  let tmp14;
+  let tmp15;
   let tmp4;
   let tmp5;
   let tmp6;
   let tmp7;
   let tmp8;
-  ({ cutout, source, style, imageStyle } = arg0);
-  let items = [closure_15, cutout, , , ];
-  const useAnimatedProps = _mod1659.useAnimatedProps;
-  items[2] = ClipView.CutoutShape;
+  let tmp9;
+  let width;
+  let x;
+  let y;
+  cutout = cutout.cutout;
+  const tmp = require;
+  ({ source, style, imageStyle } = cutout);
+  ({ shape, x, y } = cutout);
+  const Circle = ClipView.CutoutShape.Circle;
+  const RoundedRect = ClipView.CutoutShape.RoundedRect;
+  if (cutout.shape === ClipView.CutoutShape.Circle) {
+    num = cutout.size;
+    width = 0;
+    height = 0;
+    cornerRadius = 0;
+  } else {
+    ({ cornerRadius, height, width } = cutout);
+    num = 0;
+  }
+  let items = [closure_15, shape, RoundedRect, , , , , , , , , ];
+  const useAnimatedProps = _mod1662.useAnimatedProps;
+  _mod1662;
   items[3] = spring_spring.withSpring;
-  items[4] = CHANNEL_SPRING_CONFIG;
+  items[4] = x;
+  items[5] = CHANNEL_SPRING_CONFIG;
+  items[6] = y;
+  items[7] = width;
+  items[8] = height;
+  items[9] = cornerRadius;
+  items[10] = Circle;
+  items[11] = num;
   let c0;
   let c1;
   let c2;
   let c3;
-  [tmp4, tmp5, tmp6, tmp7, tmp8] = items;
+  let c4;
+  let c5;
+  let c6;
+  let c7;
+  let c8;
+  let c9;
+  let c10;
+  [tmp4, tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14, tmp15] = items;
   class CutoutableAvatarImageTsx1 {
     constructor() {
-      size = closure_0;
-      tmp = closure_1;
-      if (closure_0.shape === closure_1.RoundedRect) {
-        size1 = { shape: null, x: null, y: null, width: null, height: null, cornerRadius: null };
-        size1.shape = tmp.RoundedRect;
-        tmp4 = closure_2;
-        tmp5 = closure_3;
-        size1.x = closure_2(size.x, closure_3);
-        size1.y = closure_2(size.y, closure_3);
-        size1.width = closure_2(size.width, closure_3);
-        size1.height = closure_2(size.height, closure_3);
-        size1.cornerRadius = closure_2(size.cornerRadius, closure_3);
-        point = size1;
+      if (closure_0 === closure_1) {
+        size = { shape: null, x: null, y: null, width: null, height: null, cornerRadius: null };
+        size.shape = tmp;
+        tmp8 = closure_2;
+        tmp9 = closure_3;
+        tmp10 = closure_4;
+        size.x = closure_2(closure_3, closure_4);
+        tmp11 = closure_5;
+        size.y = closure_2(closure_5, closure_4);
+        tmp12 = closure_6;
+        size.width = closure_2(closure_6, closure_4);
+        tmp13 = closure_7;
+        size.height = closure_2(closure_7, closure_4);
+        tmp14 = closure_8;
+        size.cornerRadius = closure_2(closure_8, closure_4);
+        point = size;
       } else {
         point = { shape: null, x: null, y: null, size: null };
-        point.shape = tmp.Circle;
-        tmp2 = closure_2;
-        tmp3 = closure_3;
-        point.x = closure_2(size.x, closure_3);
-        point.y = closure_2(size.y, closure_3);
-        point.size = closure_2(size.size, closure_3);
+        tmp2 = closure_9;
+        point.shape = closure_9;
+        tmp3 = closure_2;
+        tmp4 = closure_3;
+        tmp5 = closure_4;
+        point.x = closure_2(closure_3, closure_4);
+        tmp6 = closure_5;
+        point.y = closure_2(closure_5, closure_4);
+        tmp7 = closure_10;
+        point.size = closure_2(closure_10, closure_4);
       }
       obj1 = { cutouts: null };
       items = [];
@@ -103,15 +151,15 @@ function AnimatedNativeCutoutAvatarImage(arg0) {
       return obj1;
     }
   }
-  const items1 = [tmp5, tmp6, tmp7, tmp8];
+  const items1 = [tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14, tmp15];
   CutoutableAvatarImageTsx1.__closure = items1;
-  CutoutableAvatarImageTsx1.__workletHash = 1467452427852;
+  CutoutableAvatarImageTsx1.__workletHash = 3014506573987;
   CutoutableAvatarImageTsx1.__initData = tmp4;
   const animatedProps = useAnimatedProps(CutoutableAvatarImageTsx1);
   let obj = { style, animatedProps, children: metroImportDefault(FastImageDefault, obj2) };
-  const tmp10 = getReactNativeSVGImageSourceDefault(source);
+  const tmp17 = getReactNativeSVGImageSourceDefault(source);
   const ClipViewAnimated = ClipView.ClipViewAnimated;
-  obj2 = { style: items2, source: tmp10, usesSmallCache: true };
+  obj2 = { style: items2, source: tmp17, usesSmallCache: true };
   items2 = [obj2.image, imageStyle];
   return metroImportDefault(ClipViewAnimated, obj);
 }
@@ -174,7 +222,7 @@ function CutoutAvatarImage(arg0) {
     if (null != tintColor) {
       const size1 = { x: "0", y: "0", height: "100%", width: "100%", mask: "url(#" + v4Result + ")", children: metroImportDefault(tmp16, obj2) };
       const _HermesInternal = HermesInternal;
-      const ForeignObject = tmp7(8109).ForeignObject;
+      const ForeignObject = tmp7(8274).ForeignObject;
       obj2 = { style: obj3, source: getReactNativeSVGImageSourceDefault(source), usesSmallCache: true };
       obj3 = { tintColor };
       tmp16 = FastImageDefault;
@@ -183,16 +231,16 @@ function CutoutAvatarImage(arg0) {
     }
     const obj4 = { style, children: metroImportAll(tmp11Result, size5) };
     tmp11Result = inlineStylesDefault;
-    const Defs = tmp7(8109).Defs;
+    const Defs = tmp7(8274).Defs;
     const size2 = { width: size, height: size, id: v4Result, children: items };
-    const Mask = tmp7(8109).Mask;
+    const Mask = tmp7(8274).Mask;
     const tmp17 = hasOwnProperty;
     if (CIRCULAR === obj6.CIRCULAR) {
       obj5 = { cx: result, cy: result, r: result, fill: "white" };
-      tmp12Result = tmp12(tmp7(8109).Circle, obj5);
+      tmp12Result = tmp12(tmp7(8274).Circle, obj5);
     } else {
       const size3 = { x: 0, y: 0, height: size, width: size, fill: "white" };
-      tmp12Result = tmp12(tmp7(8109).Rect, size3);
+      tmp12Result = tmp12(tmp7(8274).Rect, size3);
     }
     obj6 = { children: metroImportAll(Mask, size2) };
     items = [tmp12Result, ];
@@ -205,12 +253,12 @@ function CutoutAvatarImage(arg0) {
       if (CIRCULAR === obj6.CIRCULAR) {
         const _HermesInternal3 = HermesInternal;
         const obj8 = { cx: result, cy: result, r: result, fill: "none", mask: "url(#" + v4Result + ")", stroke: cutout.border.color, strokeWidth: cutout.border.width };
-        const Circle = tmp7(8109).Circle;
+        const Circle = tmp7(8274).Circle;
         tmp12Result2 = tmp12(Circle, obj8);
       } else {
         const size4 = { x: 0, y: 0, height: size, width: size, fill: "none", mask: "url(#" + v4Result + ")", stroke: cutout.border.color, strokeWidth: cutout.border.width };
         const _HermesInternal2 = HermesInternal;
-        const Rect = tmp7(8109).Rect;
+        const Rect = tmp7(8274).Rect;
         tmp12Result2 = tmp12(Rect, size4);
       }
       tmp21 = tmp12Result2;
@@ -220,7 +268,7 @@ function CutoutAvatarImage(arg0) {
     return tmp12(tmp17, obj4);
   }
   const size6 = { x: "0", y: "0", height: "100%", width: "100%", href: getReactNativeSVGImageSourceDefault(source), mask: "url(#" + v4Result + ")" };
-  const Image = tmp7(8109).Image;
+  const Image = tmp7(8274).Image;
   tmp10 = metroImportDefault(Image, size6);
   tmp12 = metroImportDefault;
 }
@@ -228,7 +276,7 @@ function CutoutAvatarImage(arg0) {
 const CHANNEL_SPRING_CONFIG = ChannelAnimationConstants.CHANNEL_SPRING_CONFIG;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let tmp4 = new LoggerDefault("UIKit - AvatarImage");
-const logger = tmp4;
+const shape = tmp4;
 let obj = { XXSMALL: "xxsmall", XSMALL: "xsmall", SMALL: "small", NORMAL: "normal", LARGE: "large", XLARGE: "xlarge", XLARGE_72: "xlarge72", XXLARGE: "xxlarge", PROFILE: "profile", REFRESH_MEDIUM_32: "refreshMedium32", XXSMALL_10: "xsmall10", XSMALL_20: "xsmall20", SIZE_16: "size16", LARGE_48: "large48", EDIT_AVATAR_DECORATION: "editAvatarDecoration", GIFT_START: "giftStart", GIFT_SUCCESS: "giftSuccess", YOUBAR_60: "youBar60", TABS_22: "tabs22" };
 const frozen = Object.freeze({ [obj.XXSMALL_10]: 10, [obj.SIZE_16]: 16, [obj.XXSMALL]: 18, [obj.XSMALL_20]: 20, [obj.XSMALL]: 24, [obj.SMALL]: 30, [obj.NORMAL]: 40, [obj.LARGE_48]: 48, [obj.LARGE]: 50, [obj.XLARGE]: 64, [obj.XLARGE_72]: 72, [obj.XXLARGE]: 80, [obj.PROFILE]: 128, [obj.EDIT_AVATAR_DECORATION]: 144, [obj.GIFT_START]: 184, [obj.GIFT_SUCCESS]: 236, [obj.REFRESH_MEDIUM_32]: 32, [obj.YOUBAR_60]: 60, [obj.TABS_22]: 22 });
 let obj2 = { image: { width: "100%", height: "100%" }, xxsmall: { width: frozen[obj.XXSMALL], height: frozen[obj.XXSMALL] }, xsmall10: { width: frozen[obj.XXSMALL_10], height: frozen[obj.XXSMALL_10] }, xsmall20: { width: frozen[obj.XSMALL_20], height: frozen[obj.XSMALL_20] }, xsmall: { width: frozen[obj.XSMALL], height: frozen[obj.XSMALL] }, small: { width: frozen[obj.SMALL], height: frozen[obj.SMALL] }, normal: { width: frozen[obj.NORMAL], height: frozen[obj.NORMAL] }, large: { width: frozen[obj.LARGE], height: frozen[obj.LARGE] }, xlarge: { width: frozen[obj.XLARGE], height: frozen[obj.XLARGE] }, xlarge72: { width: frozen[obj.XLARGE_72], height: frozen[obj.XLARGE_72] }, xxlarge: { width: frozen[obj.XXLARGE], height: frozen[obj.XXLARGE] }, refreshMedium32: { width: frozen[obj.REFRESH_MEDIUM_32], height: frozen[obj.REFRESH_MEDIUM_32] }, profile: { width: frozen[obj.PROFILE], height: frozen[obj.PROFILE] }, size16: { width: frozen[obj.SIZE_16], height: frozen[obj.SIZE_16] }, large48: { width: frozen[obj.LARGE_48], height: frozen[obj.LARGE_48] }, editAvatarDecoration: { width: frozen[obj.EDIT_AVATAR_DECORATION], height: frozen[obj.EDIT_AVATAR_DECORATION] }, giftStart: { width: frozen[obj.GIFT_START], height: frozen[obj.GIFT_START] }, giftSuccess: { width: frozen[obj.GIFT_SUCCESS], height: frozen[obj.GIFT_SUCCESS] }, youBar60: { width: frozen[obj.YOUBAR_60], height: frozen[obj.YOUBAR_60] }, tabs22: { width: frozen[obj.TABS_22], height: frozen[obj.TABS_22] }, borderRadii: obj3 };
@@ -236,7 +284,7 @@ obj3 = { xxsmall: obj4, xsmall10: { borderRadius: frozen[obj.XXSMALL_10] / 2 }, 
 obj4 = { borderRadius: frozen[obj.XXSMALL] / 2 };
 let obj5 = { RIGHT: 0, [0]: "RIGHT", BOTTOM_RIGHT: 1, [1]: "BOTTOM_RIGHT", BOTTOM_LEFT: 2, [2]: "BOTTOM_LEFT" };
 let obj6 = { RECTANGULAR: 0, [0]: "RECTANGULAR", CIRCULAR: 1, [1]: "CIRCULAR" };
-let closure_15 = { code: "(function CutoutableAvatarImageTsx1(){let[cutout,CutoutShape,withSpring,CHANNEL_SPRING_CONFIG]=this.__closure;const animatedCutout=cutout.shape===CutoutShape.RoundedRect?{shape:CutoutShape.RoundedRect,x:withSpring(cutout.x,CHANNEL_SPRING_CONFIG),y:withSpring(cutout.y,CHANNEL_SPRING_CONFIG),width:withSpring(cutout.width,CHANNEL_SPRING_CONFIG),height:withSpring(cutout.height,CHANNEL_SPRING_CONFIG),cornerRadius:withSpring(cutout.cornerRadius,CHANNEL_SPRING_CONFIG)}:{shape:CutoutShape.Circle,x:withSpring(cutout.x,CHANNEL_SPRING_CONFIG),y:withSpring(cutout.y,CHANNEL_SPRING_CONFIG),size:withSpring(cutout.size,CHANNEL_SPRING_CONFIG)};return{cutouts:[animatedCutout]};})" };
+let closure_15 = { code: "(function CutoutableAvatarImageTsx1(){let[workletCutoutShape,workletCutoutShapeRoundedRect,withSpring,workletCutoutX,CHANNEL_SPRING_CONFIG,workletCutoutY,workletCutoutWidth,workletCutoutHeight,workletCutoutCornerRadius,workletCutoutShapeCircle,workletCutoutSize]=this.__closure;const animatedCutout=workletCutoutShape===workletCutoutShapeRoundedRect?{shape:workletCutoutShapeRoundedRect,x:withSpring(workletCutoutX,CHANNEL_SPRING_CONFIG),y:withSpring(workletCutoutY,CHANNEL_SPRING_CONFIG),width:withSpring(workletCutoutWidth,CHANNEL_SPRING_CONFIG),height:withSpring(workletCutoutHeight,CHANNEL_SPRING_CONFIG),cornerRadius:withSpring(workletCutoutCornerRadius,CHANNEL_SPRING_CONFIG)}:{shape:workletCutoutShapeCircle,x:withSpring(workletCutoutX,CHANNEL_SPRING_CONFIG),y:withSpring(workletCutoutY,CHANNEL_SPRING_CONFIG),size:withSpring(workletCutoutSize,CHANNEL_SPRING_CONFIG)};return{cutouts:[animatedCutout]};})" };
 const memoResult = react.memo(function CutoutableAvatarImage(style) {
   let animate;
   let animate2;
@@ -276,7 +324,7 @@ const memoResult = react.memo(function CutoutableAvatarImage(style) {
     }
     avatarSource = tmp13;
   } else {
-    logger.warn("No image found from provided data");
+    shape.warn("No image found from provided data");
   }
   if (null == avatarSource) {
     return null;

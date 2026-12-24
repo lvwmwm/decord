@@ -1,21 +1,21 @@
-// Module ID: 13417
-// Function ID: 13418
+// Module ID: 13822
+// Function ID: 13823
 // Name: ChatInputAppCommandManager
-// Dependencies: [32, 19, 8307, 8308, 2146, 6833, 1389, 6731, 5244, 575, 12461, 12, 9379, 504, 6836, 12462, 12460, 11273, 2123, 13418, 2]
+// Dependencies: [32, 19, 8474, 8475, 2149, 6996, 1392, 6894, 5396, 575, 12922, 12, 9570, 504, 6999, 12923, 12921, 11209, 2126, 13823, 2]
 
-// Module 13417 (ChatInputAppCommandManager)
+// Module 13822 (ChatInputAppCommandManager)
 import nativeDefault from "native" /* 575 */;
-import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12460 */;
-import ApplicationCommandManagerDefault from "ApplicationCommandManager" /* 13418 */;
+import ChatInputCommandOptionParser from "ChatInputCommandOptionParser" /* 12921 */;
+import ApplicationCommandManagerDefault from "ApplicationCommandManager" /* 13823 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8307 */;
-import ApplicationCommandStore from "ApplicationCommandStore" /* 8308 */;
-import GameStore from "GameStore" /* 2146 */;
-import GameAutocompleteStore from "GameAutocompleteStore" /* 6833 */;
-import UserStore from "UserStore" /* 1389 */;
-import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6731 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8474 */;
+import ApplicationCommandStore from "ApplicationCommandStore" /* 8475 */;
+import GameStore from "GameStore" /* 2149 */;
+import GameAutocompleteStore from "GameAutocompleteStore" /* 6996 */;
+import UserStore from "UserStore" /* 1392 */;
+import ChannelAutocompleteConstants from "ChannelAutocompleteConstants" /* 6894 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let gameById, map, set;
@@ -260,7 +260,7 @@ class ChatInputAppCommandManager {
         current.updateStyles(obj);
       }
     }, items7);
-    const items8 = [stateFromStores2, first1, chatInputRef, chatInputStateRef, callback1];
+    const items8 = [stateFromStores2, first1, chatInputRef, chatInputStateRef];
     const effect2 = applicationCommandOptionValueParser.useEffect(() => {
       const current = ref.current;
       if (null != stateFromStores2) {
@@ -285,9 +285,6 @@ class ChatInputAppCommandManager {
               }
               const current2 = chatInputRef.current;
               current2.setText(replaced);
-              chatInputStateRef.current.textPrev = chatInputStateRef.current.text;
-              chatInputStateRef.current.text = replaced;
-              callback1();
             }
           }
         }

@@ -1,28 +1,28 @@
-// Module ID: 18409
-// Function ID: 18410
+// Module ID: 18838
+// Function ID: 18839
 // Name: RedesignCategory
-// Dependencies: [19, 17, 9799, 7619, 6100, 5799, 21, 5244, 575, 1381, 5762, 13840, 6866, 12956, 11963, 10682, 504, 5858, 13878, 18410, 18411, 7615, 1113, 7707, 11964, 6980, 2]
+// Dependencies: [19, 17, 9991, 7782, 6263, 5960, 21, 5396, 575, 1383, 5923, 14240, 7029, 13418, 12447, 10875, 504, 6020, 14279, 18839, 18840, 7778, 1114, 7872, 12448, 7143, 2]
 // Exports: CategoryChannel, RecentlyActiveCategory, SuggestedCategory, useCategoryPressEvents
 
-// Module 18409 (RedesignCategory)
+// Module 18838 (RedesignCategory)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl2 from "intl" /* 1113 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import useChannelNameDefault from "useChannelName" /* 5858 */;
-import CircleXIcon from "CircleXIcon" /* 6980 */;
-import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7615 */;
-import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7707 */;
-import useFavoritesGuildCategoryAddActionDefault from "useFavoritesGuildCategoryAddAction" /* 13878 */;
-import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 18410 */;
-import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 18411 */;
+import intl2 from "intl" /* 1114 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import useChannelNameDefault from "useChannelName" /* 6020 */;
+import CircleXIcon from "CircleXIcon" /* 7143 */;
+import OptInChannelsActionCreators from "OptInChannelsActionCreators" /* 7778 */;
+import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7872 */;
+import useFavoritesGuildCategoryAddActionDefault from "useFavoritesGuildCategoryAddAction" /* 14279 */;
+import useFavoritesGuildCategoryFullNoticeDefault from "useFavoritesGuildCategoryFullNotice" /* 18839 */;
+import useFavoritesGuildCategoryLongPressDefault from "useFavoritesGuildCategoryLongPress" /* 18840 */;
 import react from "react" /* 19 */;
-import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 9799 */;
-import CategoryCollapseStore from "CategoryCollapseStore" /* 7619 */;
-import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6100 */;
-import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5799 */;
+import RecentlyActiveCollapseStore from "RecentlyActiveCollapseStore" /* 9991 */;
+import CategoryCollapseStore from "CategoryCollapseStore" /* 7782 */;
+import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6263 */;
+import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5960 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c10;
@@ -71,7 +71,7 @@ function renderCategoryItem(muted) {
   const tmp3 = marginBottom;
   if (typeof name === "string") {
     let str = "text-subtle";
-    const Text = trailingAction(5762).Text;
+    const Text = trailingAction(5923).Text;
     const tmp33 = closure_12;
     if (flag) {
       str = "text-muted";
@@ -89,14 +89,14 @@ function renderCategoryItem(muted) {
     Icon = trailingAction.Icon;
   }
   if (Icon == null) {
-    Icon = trailingAction(13840).PlusMediumIcon;
+    Icon = trailingAction(14240).PlusMediumIcon;
   }
   let tmp11Result = null;
   if (null != trailingAction) {
     const obj4 = { style: styles.endAlignedWrapper, children: closure_12(PressableOpacity, obj6) };
     ({ label: obj5.accessibilityLabel, perform: obj5.onPress } = trailingAction);
     obj6 = { accessibilityRole: "button", accessibilityLabel: null, onPress: null, hitSlop, androidRippleConfig, children: closure_12(Icon, obj7) };
-    PressableOpacity = trailingAction(6866).PressableOpacity;
+    PressableOpacity = trailingAction(7029).PressableOpacity;
     const colors = tmp(575).colors;
     obj7 = { accessible: false, size: "xxs", color: flag ? colors.ICON_MUTED : colors.TEXT_SUBTLE };
     tmp11Result = tmp11(View, obj4);
@@ -150,7 +150,7 @@ function renderCategoryItem(muted) {
   }
   const obj25 = { accessibilityRole: "header", accessibilityState, accessibilityActions: tmp30, onAccessibilityAction: handleAccessibilityAction, onPress, onLongPress, style: items, children: tmp16Result };
   tmp30 = undefined;
-  const PressableHighlight = trailingAction(6866).PressableHighlight;
+  const PressableHighlight = trailingAction(7029).PressableHighlight;
   const tmp29 = closure_12;
   if (items2.length > 0) {
     tmp30 = items2;
@@ -279,13 +279,13 @@ export function CategoryChannel(channel) {
   if (null != tmp10) {
     const obj4 = { variant: "body-xs/medium", color: "text-muted", accessibilityLabel: null, children: null };
     ({ tooltip: obj3.accessibilityLabel, label: obj3.children } = tmp10);
-    tmp13 = closure_12(tmp2(5762).Text, obj4);
+    tmp13 = closure_12(tmp2(5923).Text, obj4);
   }
   const collapsed2 = obj2.collapsed;
   const merged = Object.assign(obj2, Object.assign({ collapsed: 0 }));
   const muted2 = merged.muted;
   const colors = nativeDefault.colors;
-  const obj7 = { icon: closure_12(channel(12956).ChevronSmallDownIcon, { size: "xxs", color: tmp16, style: tmp17 }), accessibilityState: { expanded: !collapsed2 } };
+  const obj7 = { icon: closure_12(channel(13418).ChevronSmallDownIcon, { size: "xxs", color: tmp16, style: tmp17 }), accessibilityState: { expanded: !collapsed2 } };
   tmp16 = muted2 ? colors.ICON_MUTED : colors.TEXT_SUBTLE;
   tmp17 = collapsed2 ? obj2 : obj3;
   const merged1 = Object.assign(merged);
@@ -303,17 +303,17 @@ export function RecentlyActiveCategory(guildId) {
   const items = [RecentlyActiveCollapseStore];
   const stateFromStores = obj.useStateFromStores(items, () => RecentlyActiveCollapseStore.isCollapsed(guildId));
   const items1 = [guildId, stateFromStores];
-  obj2 = { name: intl.string(guildId(1113).t.uZyspD), collapsed: stateFromStores, onPress: callback, withMarginTop, styles: tmp };
+  obj2 = { name: intl.string(guildId(1114).t.uZyspD), collapsed: stateFromStores, onPress: callback, withMarginTop, styles: tmp };
   callback = react.useCallback(() => {
     const obj = OptInChannelsActionCreators;
     return obj.setRecentlyActiveCollapsed(guildId, !stateFromStores);
   }, items1);
-  intl = guildId(1113).intl;
+  intl = guildId(1114).intl;
   const collapsed = obj2.collapsed;
   const merged = Object.assign(obj2, Object.assign({ collapsed: 0 }));
   const muted = merged.muted;
   const colors = stateFromStores(575).colors;
-  obj3 = { icon: closure_12(guildId(12956).ChevronSmallDownIcon, { size: "xxs", color: tmp7, style: tmp8 }), accessibilityState: { expanded: !collapsed } };
+  obj3 = { icon: closure_12(guildId(13418).ChevronSmallDownIcon, { size: "xxs", color: tmp7, style: tmp8 }), accessibilityState: { expanded: !collapsed } };
   tmp7 = muted ? colors.ICON_MUTED : colors.TEXT_SUBTLE;
   tmp8 = collapsed ? obj2 : obj3;
   const merged1 = Object.assign(merged);
@@ -327,7 +327,7 @@ export function SuggestedCategory(guildId) {
   const withMarginTop = guildId.withMarginTop;
   let items = [guildId, channelIds];
   const tmp = styles();
-  let obj = { name: intl.string(guildId(1113).t.HbJ7eD), onPress: callback, withMarginTop, styles: tmp };
+  let obj = { name: intl.string(guildId(1114).t.HbJ7eD), onPress: callback, withMarginTop, styles: tmp };
   callback = react.useCallback(() => {
     let intl;
     let items;
@@ -346,6 +346,6 @@ export function SuggestedCategory(guildId) {
     items = [obj2];
     const result = showSimpleActionSheet(obj);
   }, items);
-  intl = guildId(1113).intl;
+  intl = guildId(1114).intl;
   return renderCategoryItem(obj);
 }

@@ -1,13 +1,13 @@
-// Module ID: 15978
-// Function ID: 15979
+// Module ID: 16419
+// Function ID: 16420
 // Name: UserProfileTabPages
-// Dependencies: [32, 19, 17, 21, 1659, 1500, 1634, 5745, 1712, 13656, 2]
+// Dependencies: [32, 19, 17, 21, 1662, 1503, 1637, 5906, 1715, 14056, 2]
 // Exports: useMeasuredTabItems
 
-// Module 15978 (UserProfileTabPages)
+// Module 16419 (UserProfileTabPages)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5745 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5906 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -19,8 +19,8 @@ const ScrollView = react_native.ScrollView;
 const jsx = Fragment.jsx;
 let closure_7 = { code: "(function UserProfileTabPagesTsx1(){let[isDragging,activeIndex,pageHeights]=this.__closure;if(isDragging.get())return-1;const index=Math.round(activeIndex.get());return pageHeights.get()[index]==null?-1:index;})" };
 let closure_8 = { code: "(function UserProfileTabPagesTsx2(index){let[destinationIndex,scrollPosition,fillHeight,pagerHeight,pageHeights,scheduleOnRN,scrollUpToFit]=this.__closure;if(index===-1||index===destinationIndex.get())return;const isInitialPage=destinationIndex.get()===-1;destinationIndex.set(index);if(isInitialPage||scrollPosition==null||fillHeight<=0)return;const heightDelta=pagerHeight.get()-Math.max(pageHeights.get()[index],fillHeight);if(heightDelta>0){scheduleOnRN(scrollUpToFit,heightDelta,scrollPosition.get());}})" };
-let closure_9 = { code: "(function UserProfileTabPagesTsx3(){let[pageHeights,visiblePageRange,fillHeight,scrollPosition,releaseScrollY]=this.__closure;var _heights$lo,_heights$hi,_scrollPosition$get,_scrollPosition;const heights=pageHeights.get();const[lo,hi]=visiblePageRange.get();const contentHeight=Math.max((_heights$lo=heights[lo])!==null&&_heights$lo!==void 0?_heights$lo:0,(_heights$hi=heights[hi])!==null&&_heights$hi!==void 0?_heights$hi:0);return[Math.max(contentHeight,fillHeight),(_scrollPosition$get=(_scrollPosition=scrollPosition)===null||_scrollPosition===void 0?void 0:_scrollPosition.get())!==null&&_scrollPosition$get!==void 0?_scrollPosition$get:0,releaseScrollY.get()];})" };
-let closure_10 = { code: "(function UserProfileTabPagesTsx4([targetHeight,scrollY,releaseY]){let[pagerHeight,scrollPosition,fillHeight,releaseScrollY]=this.__closure;const currentHeight=pagerHeight.get();let nextHeight=targetHeight;if(targetHeight<currentHeight&&scrollPosition!=null&&fillHeight>0){if(releaseY>=0&&scrollY<=releaseY+1){releaseScrollY.set(-1);}else{nextHeight=Math.max(targetHeight,Math.min(currentHeight,scrollY+fillHeight));}}if(nextHeight!==currentHeight){pagerHeight.set(nextHeight);}})" };
+let closure_9 = { code: "(function UserProfileTabPagesTsx3(){let[pageHeights,visiblePageRange,fillHeight,scrollPosition,releaseScrollY]=this.__closure;var _heights$lo,_heights$hi,_scrollPosition$get,_scrollPosition;const heights=pageHeights.get();const[lo,hi]=visiblePageRange.get();const contentHeight=Math.max((_heights$lo=heights[lo])!==null&&_heights$lo!==void 0?_heights$lo:0,(_heights$hi=heights[hi])!==null&&_heights$hi!==void 0?_heights$hi:0);return{pageIndex:lo===hi?lo:null,targetHeight:Math.max(contentHeight,fillHeight),scrollY:(_scrollPosition$get=(_scrollPosition=scrollPosition)===null||_scrollPosition===void 0?void 0:_scrollPosition.get())!==null&&_scrollPosition$get!==void 0?_scrollPosition$get:0,releaseY:releaseScrollY.get()};})" };
+let closure_10 = { code: "(function UserProfileTabPagesTsx4({pageIndex:pageIndex,targetHeight:targetHeight,scrollY:scrollY,releaseY:releaseY},previous){let[pagerHeight,scrollPosition,fillHeight,scheduleOnRN,scrollUpToFit,releaseScrollY]=this.__closure;const currentHeight=pagerHeight.get();let nextHeight=targetHeight;if(targetHeight<currentHeight&&scrollPosition!=null&&fillHeight>0){const pageShrank=pageIndex!=null&&(previous===null||previous===void 0?void 0:previous.pageIndex)===pageIndex&&targetHeight<previous.targetHeight;if(pageShrank&&scrollY+fillHeight>targetHeight){scheduleOnRN(scrollUpToFit,currentHeight-targetHeight,scrollY);return;}if(releaseY>=0&&scrollY<=releaseY+1){releaseScrollY.set(-1);}else{nextHeight=Math.max(targetHeight,Math.min(currentHeight,scrollY+fillHeight));}}if(nextHeight!==currentHeight){pagerHeight.set(nextHeight);}})" };
 let closure_11 = { code: "(function UserProfileTabPagesTsx5(){let[pagerHeight]=this.__closure;const height=pagerHeight.get();return height>0?{height:height}:{};})" };
 let closure_12 = { code: "(function UserProfileTabPagesTsx6(){let[isDragging]=this.__closure;isDragging.set(true);})" };
 let closure_13 = { code: "(function UserProfileTabPagesTsx7(){let[isDragging]=this.__closure;isDragging.set(false);})" };
@@ -44,7 +44,6 @@ const memoResult = react.memo(function UserProfileTabPages(arg0) {
   let tmp23;
   let tmp24;
   let tmp25;
-  let tmp27;
   let tmp28;
   let tmp29;
   let tmp30;
@@ -55,6 +54,7 @@ const memoResult = react.memo(function UserProfileTabPages(arg0) {
   let tmp35;
   let tmp36;
   let tmp37;
+  let tmp38;
   let tmp39;
   let tmp4;
   let tmp40;
@@ -62,19 +62,20 @@ const memoResult = react.memo(function UserProfileTabPages(arg0) {
   let tmp43;
   let tmp45;
   let tmp46;
+  let tmp48;
+  let tmp49;
   let useReducedMotion;
   let visiblePageRange;
   ({ state, pageHeights, scrollPosition, scrollViewRef } = arg0);
   c3 = undefined;
   let tmp2 = useReducedMotion;
-  const tmp = sharedValue1;
   const height = sharedValue1(useReducedMotion[5])().height;
   const bottom = sharedValue1(useReducedMotion[6])().bottom;
   let obj = react;
-  let tmp3 = _slicedToArray(react.useState(0), 2);
+  const tmp3 = _slicedToArray(react.useState(0), 2);
   [tmp4, c3] = tmp3;
   const ref = react.useRef(null);
-  let items = [height, bottom, scrollPosition];
+  const items = [height, bottom, scrollPosition];
   const callback = react.useCallback(() => {
     const current = ref.current;
     if (current != null) {
@@ -101,6 +102,7 @@ const memoResult = react.memo(function UserProfileTabPages(arg0) {
   let obj2 = scrollViewRef(useReducedMotion[4]);
   const sharedValue = obj2.useSharedValue(0);
   const obj3 = scrollViewRef(useReducedMotion[4]);
+  const tmp = sharedValue1;
   sharedValue1 = obj3.useSharedValue(-1);
   const obj4 = scrollViewRef(useReducedMotion[4]);
   const sharedValue2 = obj4.useSharedValue(false);
@@ -216,88 +218,110 @@ const memoResult = react.memo(function UserProfileTabPages(arg0) {
   c2 = undefined;
   c3 = undefined;
   c4 = undefined;
-  [tmp27, tmp28, tmp29, tmp30, tmp31, tmp32] = items6;
+  [tmp28, tmp29, tmp30, tmp31, tmp32, tmp33] = items6;
   const tmp7Result = scrollViewRef(tmp2[4]);
   class UserProfileTabPagesTsx3 {
     constructor() {
+      let num3;
+      let tmp3;
+      let tmp4;
       const value = _undefined.get();
-      const tmp2 = _slicedToArray(_undefined2.get(), 2);
-      let num = value[tmp2[0]];
+      [tmp3, tmp4] = _undefined2.get();
+      let num = value[tmp3];
       const _Math = Math;
-      const tmp3 = tmp2[1];
+      _slicedToArray(_undefined2.get(), 2);
       if (num == null) {
         num = 0;
       }
-      let num2 = value[tmp3];
+      let num2 = value[tmp4];
       if (num2 == null) {
         num2 = 0;
       }
-      const items = [Math.max(max(num, num2), c2), , ];
-      let num3;
-      const obj = c3;
+      let tmp6 = null;
+      const maxResult = max(num, num2);
+      if (tmp3 === tmp4) {
+        tmp6 = tmp3;
+      }
+      const obj = { pageIndex: tmp6, targetHeight: Math.max(maxResult, c2), scrollY: num3, releaseY: _undefined3.get() };
+      num3 = undefined;
+      const obj2 = c3;
       if (c3 != null) {
-        num3 = obj.get();
+        num3 = obj2.get();
       }
       if (num3 == null) {
         num3 = 0;
       }
-      items[1] = num3;
-      items[2] = _undefined3.get();
-      return items;
+      return obj;
     }
   }
-  const items7 = [tmp28, tmp29, tmp30, tmp31, tmp32];
+  const items7 = [tmp29, tmp30, tmp31, tmp32, tmp33];
   UserProfileTabPagesTsx3.__closure = items7;
-  UserProfileTabPagesTsx3.__workletHash = 5507427512978;
-  UserProfileTabPagesTsx3.__initData = tmp27;
-  const items8 = [closure_10, sharedValue, scrollPosition, tmp4, sharedValue1];
+  UserProfileTabPagesTsx3.__workletHash = 15864881713307;
+  UserProfileTabPagesTsx3.__initData = tmp28;
+  const items8 = [closure_10, sharedValue, scrollPosition, tmp4, , , ];
+  const useAnimatedReaction2 = tmp7Result.useAnimatedReaction;
+  items8[4] = scrollViewRef(tmp2[8]).scheduleOnRN;
+  items8[5] = callback1;
+  items8[6] = sharedValue1;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
-  [tmp33, tmp34, tmp35, tmp36, tmp37] = items8;
+  c4 = undefined;
+  c5 = undefined;
+  [tmp34, tmp35, tmp36, tmp37, tmp38, tmp39, tmp40] = items8;
   class UserProfileTabPagesTsx4 {
-    constructor(arg0) {
-      let tmp;
-      let tmp2;
-      let tmp3;
-      [tmp, tmp2, tmp3] = arg0;
+    constructor(arg0, pageIndex) {
+      let releaseY;
+      let scrollY;
+      let targetHeight;
+      ({ pageIndex, targetHeight, scrollY, releaseY } = arg0);
       const value = _undefined.get();
-      let tmp5 = tmp < value;
+      let bound = targetHeight;
       const obj = _undefined;
-      if (tmp5) {
-        tmp5 = null != c1;
-      }
-      if (tmp5) {
-        tmp5 = c2 > 0;
-      }
-      let tmp9 = tmp;
-      if (tmp5) {
-        if (tmp3 >= 0) {
-          let bound;
-          if (tmp2 <= tmp3 + 1) {
-            const result = _undefined2.set(-1);
-            bound = tmp;
+      if (targetHeight < value) {
+        bound = targetHeight;
+        if (null != c1) {
+          bound = targetHeight;
+          if (c2 > 0) {
+            if (null != pageIndex) {
+              let pageIndex1;
+              if (pageIndex != null) {
+                pageIndex1 = pageIndex.pageIndex;
+              }
+              if (pageIndex1 === pageIndex) {
+                if (targetHeight < pageIndex.targetHeight) {
+                  if (scrollY + c2 > targetHeight) {
+                    _undefined2(c4, value - targetHeight, scrollY);
+                  }
+                }
+              }
+            }
+            if (releaseY >= 0) {
+              if (scrollY <= releaseY + 1) {
+                const result = _undefined3.set(-1);
+                bound = targetHeight;
+              }
+            }
+            const _Math = Math;
+            const _Math2 = Math;
+            bound = Math.max(targetHeight, Math.min(value, scrollY + tmp14));
           }
-          tmp9 = bound;
         }
-        const _Math = Math;
-        const _Math2 = Math;
-        bound = Math.max(tmp, Math.min(value, tmp2 + c2));
       }
-      if (tmp9 !== value) {
-        const result1 = obj.set(tmp9);
+      if (bound !== value) {
+        const result1 = obj.set(bound);
       }
     }
   }
-  const items9 = [tmp34, tmp35, tmp36, tmp37];
+  const items9 = [tmp35, tmp36, tmp37, tmp38, tmp39, tmp40];
   UserProfileTabPagesTsx4.__closure = items9;
-  UserProfileTabPagesTsx4.__workletHash = 12442150107490;
-  UserProfileTabPagesTsx4.__initData = tmp33;
-  const animatedReaction1 = tmp7Result.useAnimatedReaction(UserProfileTabPagesTsx3, UserProfileTabPagesTsx4);
+  UserProfileTabPagesTsx4.__workletHash = 16427141116659;
+  UserProfileTabPagesTsx4.__initData = tmp34;
+  const animatedReaction2 = useAnimatedReaction2(UserProfileTabPagesTsx3, UserProfileTabPagesTsx4);
   const items10 = [closure_11, sharedValue];
   c0 = undefined;
-  [tmp39, tmp40] = items10;
+  [tmp42, tmp43] = items10;
   const tmp7Result2 = scrollViewRef(tmp2[4]);
   class UserProfileTabPagesTsx5 {
     constructor() {
@@ -312,36 +336,36 @@ const memoResult = react.memo(function UserProfileTabPages(arg0) {
       return obj;
     }
   }
-  const items11 = [tmp40];
+  const items11 = [tmp43];
   UserProfileTabPagesTsx5.__closure = items11;
   UserProfileTabPagesTsx5.__workletHash = 14364504137498;
-  UserProfileTabPagesTsx5.__initData = tmp39;
+  UserProfileTabPagesTsx5.__initData = tmp42;
   const items12 = [closure_12, sharedValue2];
   c0 = undefined;
-  [tmp42, tmp43] = items12;
+  [tmp45, tmp46] = items12;
   class UserProfileTabPagesTsx6 {
     constructor() {
       const result = _undefined.set(true);
     }
   }
-  const items13 = [tmp43];
+  const items13 = [tmp46];
   UserProfileTabPagesTsx6.__closure = items13;
   UserProfileTabPagesTsx6.__workletHash = 5669274193379;
-  UserProfileTabPagesTsx6.__initData = tmp42;
+  UserProfileTabPagesTsx6.__initData = tmp45;
   const items14 = [sharedValue2];
   const animatedStyle = tmp7Result2.useAnimatedStyle(UserProfileTabPagesTsx5);
   const items15 = [closure_13, sharedValue2];
   c0 = undefined;
-  [tmp45, tmp46] = items15;
+  [tmp48, tmp49] = items15;
   class UserProfileTabPagesTsx7 {
     constructor() {
       const result = _undefined.set(false);
     }
   }
-  const items16 = [tmp46];
+  const items16 = [tmp49];
   UserProfileTabPagesTsx7.__closure = items16;
   UserProfileTabPagesTsx7.__workletHash = 9823673150153;
-  UserProfileTabPagesTsx7.__initData = tmp45;
+  UserProfileTabPagesTsx7.__initData = tmp48;
   const items17 = [sharedValue2];
   const callback2 = obj.useCallback(UserProfileTabPagesTsx6, items14);
   const callback3 = obj.useCallback(UserProfileTabPagesTsx7, items17);
@@ -355,7 +379,7 @@ export function useMeasuredTabItems(items) {
   let items1;
   let ref;
   _require = items;
-  let obj = require("module_1659");
+  let obj = require("module_1662");
   const sharedValue = obj.useSharedValue([]);
   dependencyMap = react.useRef([]);
   items = [sharedValue];

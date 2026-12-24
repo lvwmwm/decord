@@ -1,22 +1,22 @@
-// Module ID: 12128
-// Function ID: 12129
+// Module ID: 12585
+// Function ID: 12586
 // Name: AppInteractionInfoActionSheet
-// Dependencies: [19, 1408, 5115, 1389, 21, 5244, 575, 7652, 1113, 6866, 6889, 7896, 504, 7862, 6857, 6708, 1188, 5813, 7653, 6948, 2]
+// Dependencies: [19, 1411, 5260, 1392, 21, 5396, 575, 7815, 1114, 7029, 7052, 8068, 504, 8033, 7020, 6871, 1189, 5975, 7816, 7111, 2]
 // Exports: default
 
-// Module 12128 (AppInteractionInfoActionSheet)
+// Module 12585 (AppInteractionInfoActionSheet)
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1113 */;
-import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5813 */;
-import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 6889 */;
-import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7652 */;
-import UserActionCreators from "UserActionCreators" /* 7862 */;
+import intl4 from "intl" /* 1114 */;
+import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5975 */;
+import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7052 */;
+import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7815 */;
+import UserActionCreators from "UserActionCreators" /* 8033 */;
 import react_mod from "react" /* 19 */;
-import UserRecord from "UserRecord" /* 1408 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import UserStore from "UserStore" /* 1389 */;
+import UserRecord from "UserRecord" /* 1411 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let dependencyMap;
@@ -72,21 +72,21 @@ export default function AppInteractionInfoActionSheet(message) {
     tmpResult = null != onBack;
     if (tmpResult) {
       const obj2 = { accessibilityRole: "button", accessibilityLabel: intl2.string(intl4.t["13/7kX"]), onPress: tmp4, children: metroImportDefault(ArrowLargeLeftIcon.ArrowLargeLeftIcon, { size: "md" }) };
-      const PressableOpacity = tmp2(6866).PressableOpacity;
-      intl2 = tmp2(1113).intl;
+      const PressableOpacity = tmp2(7029).PressableOpacity;
+      intl2 = tmp2(1114).intl;
       tmpResult = tmp(PressableOpacity, obj2);
     }
     return metroImportDefault(BottomSheetTitleHeader, obj);
   }, items);
   if (interactionMetadata != null) {
     const tmp4 = message;
-    tmp3 = interactionMetadata.authorizing_integration_owners[message(undefined, 7896).ApplicationIntegrationType.USER_INSTALL];
+    tmp3 = interactionMetadata.authorizing_integration_owners[message(undefined, 8068).ApplicationIntegrationType.USER_INSTALL];
   }
   dependencyMap = tmp3;
   const interactionMetadata2 = message.interactionMetadata;
   let tmp6;
   if (interactionMetadata2 != null) {
-    tmp6 = interactionMetadata2.authorizing_integration_owners[message(undefined, 7896).ApplicationIntegrationType.GUILD_INSTALL];
+    tmp6 = interactionMetadata2.authorizing_integration_owners[message(undefined, 8068).ApplicationIntegrationType.GUILD_INSTALL];
   }
   react = tmp6;
   const interactionMetadata3 = message.interactionMetadata;
@@ -127,11 +127,11 @@ export default function AppInteractionInfoActionSheet(message) {
     tmp16 = tmp172;
   }
   if (null != stateFromStores1) {
-    const obj5 = { icon: closure_7(tmp26, obj6), label: stateFromStores1.name, subLabel: intl2.formatToPlainString(message(1113).t.ShLXXB, obj7) };
-    const TableRow2 = tmp10(6857).TableRow;
-    obj6 = { guild: stateFromStores1, size: message(6708).GuildIconSizes.SMALL_32 };
-    tmp26 = onBack(6708);
-    intl2 = tmp10(1113).intl;
+    const obj5 = { icon: closure_7(tmp26, obj6), label: stateFromStores1.name, subLabel: intl2.formatToPlainString(message(1114).t.ShLXXB, obj7) };
+    const TableRow2 = tmp10(7020).TableRow;
+    obj6 = { guild: stateFromStores1, size: message(6871).GuildIconSizes.SMALL_32 };
+    tmp26 = onBack(6871);
+    intl2 = tmp10(1114).intl;
     obj7 = { application: message.author.username };
     tmp23 = closure_7(TableRow2, obj5);
   } else {
@@ -140,42 +140,42 @@ export default function AppInteractionInfoActionSheet(message) {
       const obj8 = {
         icon: closure_7(Avatar, obj9),
         label: stateFromStores.username,
-        subLabel: intl.formatToPlainString(message(1113).t.ShLXXB, obj10),
+        subLabel: intl.formatToPlainString(message(1114).t.ShLXXB, obj10),
         onPress() {
               const obj = { userId: stateFromStores.id, channelId: message.channel_id };
               return showUserProfileActionSheetDefault(obj);
             },
         arrow: true
       };
-      const TableRow = tmp10(6857).TableRow;
-      obj9 = { user: stateFromStores, size: message(1188).AvatarSizes.REFRESH_MEDIUM_32, guildId };
-      Avatar = tmp10(1188).Avatar;
-      intl = tmp10(1113).intl;
+      const TableRow = tmp10(7020).TableRow;
+      obj9 = { user: stateFromStores, size: message(1189).AvatarSizes.REFRESH_MEDIUM_32, guildId };
+      Avatar = tmp10(1189).Avatar;
+      intl = tmp10(1114).intl;
       obj10 = { application: message.author.username };
       tmp23 = closure_7(TableRow, obj8);
     }
   }
   const obj11 = { header: memo, bodyStyles: tmp.body, children: tmp28(TableRowGroup, { hasIcons: true, children: items5 }) };
-  const BottomSheet = tmp10(7653).BottomSheet;
+  const BottomSheet = tmp10(7816).BottomSheet;
   items5 = [tmp23, ];
   let tmp27Result = null;
-  TableRowGroup = tmp10(6948).TableRowGroup;
+  TableRowGroup = tmp10(7111).TableRowGroup;
   tmp28 = closure_8;
   if (null != tmp16) {
     const obj12 = {
       icon: closure_7(Avatar2, obj13),
       label: tmp16.username,
-      subLabel: intl3.string(message(1113).t["04gxNg"]),
+      subLabel: intl3.string(message(1114).t["04gxNg"]),
       onPress() {
           const obj = { userId: id.id, channelId: message.channel_id };
           return showUserProfileActionSheetDefault(obj);
         },
       arrow: true
     };
-    const TableRow3 = tmp10(6857).TableRow;
-    obj13 = { user: tmp16, size: message(1188).AvatarSizes.REFRESH_MEDIUM_32, guildId };
-    Avatar2 = tmp10(1188).Avatar;
-    intl3 = tmp10(1113).intl;
+    const TableRow3 = tmp10(7020).TableRow;
+    obj13 = { user: tmp16, size: message(1189).AvatarSizes.REFRESH_MEDIUM_32, guildId };
+    Avatar2 = tmp10(1189).Avatar;
+    intl3 = tmp10(1114).intl;
     tmp27Result = tmp27(TableRow3, obj12);
   }
   items5[1] = tmp27Result;

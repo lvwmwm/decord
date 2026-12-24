@@ -1,26 +1,31 @@
 // Module ID: 1768
 // Function ID: 1769
-// Dependencies: [1769, 1770, 1771, 1772]
+// Dependencies: [1769, 1770, 1776, 1777, 1778]
 
 // Module 1768
-import ANIMATION_NAME_PREFIX from "ANIMATION_NAME_PREFIX" /* 1769 */;
-import NATIVE_PSEUDO_SELECTORS_PRIORITY from "NATIVE_PSEUDO_SELECTORS_PRIORITY" /* 1770 */;
-import PERCENTAGE_REGEX from "PERCENTAGE_REGEX" /* 1771 */;
-import VALID_PREDEFINED_TIMING_FUNCTIONS from "VALID_PREDEFINED_TIMING_FUNCTIONS" /* 1772 */;
+import deepEqual from "deepEqual" /* 1769 */;
+import smellsLikeTimingFunction from "smellsLikeTimingFunction" /* 1770 */;
+import splitByComma from "splitByComma" /* 1776 */;
+import _slicedToArray from "_slicedToArray" /* 1777 */;
+import filterCSSAndStyleProperties from "filterCSSAndStyleProperties" /* 1778 */;
 
-for (const key10013 in ANIMATION_NAME_PREFIX) {
-  exports[key10013] = ANIMATION_NAME_PREFIX[key10013];
+for (const key10013 in deepEqual) {
+  exports[key10013] = deepEqual[key10013];
   continue;
 }
-for (const key10017 in NATIVE_PSEUDO_SELECTORS_PRIORITY) {
-  exports[key10017] = NATIVE_PSEUDO_SELECTORS_PRIORITY[key10017];
+for (const key10017 in smellsLikeTimingFunction) {
+  exports[key10017] = smellsLikeTimingFunction[key10017];
   continue;
 }
-for (const key10021 in PERCENTAGE_REGEX) {
-  exports[key10021] = PERCENTAGE_REGEX[key10021];
+for (const key10021 in splitByComma) {
+  exports[key10021] = splitByComma[key10021];
   continue;
 }
-for (const key10025 in VALID_PREDEFINED_TIMING_FUNCTIONS) {
-  exports[key10025] = VALID_PREDEFINED_TIMING_FUNCTIONS[key10025];
+for (const key10025 in _slicedToArray) {
+  exports[key10025] = _slicedToArray[key10025];
+  continue;
+}
+for (const key10029 in filterCSSAndStyleProperties) {
+  exports[key10029] = filterCSSAndStyleProperties[key10029];
   continue;
 }

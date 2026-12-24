@@ -1,21 +1,21 @@
-// Module ID: 8245
-// Function ID: 8246
+// Module ID: 8410
+// Function ID: 8411
 // Name: ManualReviewDecidedTeenAlertModal
-// Dependencies: [19, 5897, 21, 5762, 8040, 2195, 1113, 3699, 5688, 5688, 1266, 2]
+// Dependencies: [19, 6059, 21, 5923, 8205, 2198, 1114, 3813, 5849, 5849, 1267, 2]
 // Exports: default
 
-// Module 8245 (ManualReviewDecidedTeenAlertModal)
+// Module 8410 (ManualReviewDecidedTeenAlertModal)
 import Fragment from "Fragment" /* 21 */;
-import intl4 from "intl" /* 1113 */;
-import _modDef3699 from "module_3699" /* 3699 */;
-import AlertModal2 from "AlertModal" /* 5688 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import AgeVerificationConstants from "AgeVerificationConstants" /* 5897 */;
+import intl4 from "intl" /* 1114 */;
+import _modDef3813 from "module_3813" /* 3813 */;
+import AlertModal2 from "AlertModal" /* 5849 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import AgeVerificationConstants from "AgeVerificationConstants" /* 6059 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
-const discord_common_AnalyticsUtils = tmp2(1266);
+const discord_common_AnalyticsUtils = tmp2(1267);
 const FALLBACK_TEEN_AGE_RANGE = AgeVerificationConstants.FALLBACK_TEEN_AGE_RANGE;
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/age_assurance/native/ManualReviewDecidedTeenAlertModal.tsx");
@@ -47,12 +47,12 @@ export default function ManualReviewDecidedTeenAlertModal(teenAgeRange) {
   }
   const tmp = jsx;
   const decidedPassed = teenAgeRange.decidedPassed;
-  const obj = { title: intl.string(_modDef3699.AA3xYb), content: formatResult, actions: tmp(AlertActions, obj4), trackingProps: obj6 };
+  const obj = { title: intl.string(_modDef3813.AA3xYb), content: formatResult, actions: tmp(AlertActions, obj4), trackingProps: obj6 };
   const AlertModal = AlertModal2.AlertModal;
   intl = intl4.intl;
   const intl2 = intl4.intl;
   const format = intl2.format;
-  const tmp4 = _modDef3699;
+  const tmp4 = _modDef3813;
   if (decidedPassed) {
     const prop = tmp4["2+f8w1"];
     if (teenAgeRange == null) {

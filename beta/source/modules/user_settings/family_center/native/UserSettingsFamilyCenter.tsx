@@ -1,33 +1,33 @@
-// Module ID: 16942
-// Function ID: 16943
+// Module ID: 17372
+// Function ID: 17373
 // Name: UserSettingsFamilyCenter
-// Dependencies: [19, 17, 8347, 1389, 1071, 1096, 8348, 21, 5761, 1113, 2881, 5253, 575, 6974, 5762, 5776, 8349, 5244, 1506, 7667, 7694, 8346, 16943, 16944, 8410, 563, 16945, 8878, 9286, 16946, 16997, 1258, 5998, 6003, 5771, 17015, 5888, 5909, 572, 9287, 13656, 2]
+// Dependencies: [19, 17, 8514, 1392, 1071, 1096, 8515, 21, 5922, 1114, 2933, 5405, 575, 7137, 5923, 5937, 8517, 5396, 1509, 7832, 7859, 8513, 17373, 17374, 8580, 563, 17375, 9064, 9477, 17376, 17422, 1259, 6159, 6164, 5932, 17440, 6050, 6071, 572, 9478, 14056, 2]
 // Exports: default
 
-// Module 16942 (UserSettingsFamilyCenter)
+// Module 17372 (UserSettingsFamilyCenter)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
-import intl3 from "intl" /* 1113 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import _modDef2881 from "module_2881" /* 2881 */;
-import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5253 */;
-import Stack_Stack from "Stack/Stack" /* 5761 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import components_Button_Button from "components/Button/Button" /* 5776 */;
-import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 5909 */;
-import MonitoringAgentDefault from "MonitoringAgent" /* 5998 */;
-import MetricEvents from "MetricEvents" /* 6003 */;
-import CircleErrorIcon2 from "CircleErrorIcon" /* 6974 */;
-import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8349 */;
+import intl3 from "intl" /* 1114 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import _modDef2933 from "module_2933" /* 2933 */;
+import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5405 */;
+import Stack_Stack from "Stack/Stack" /* 5922 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import components_Button_Button from "components/Button/Button" /* 5937 */;
+import AgeGateModalActionCreators from "AgeGateModalActionCreators" /* 6071 */;
+import MonitoringAgentDefault from "MonitoringAgent" /* 6159 */;
+import MetricEvents from "MetricEvents" /* 6164 */;
+import CircleErrorIcon2 from "CircleErrorIcon" /* 7137 */;
+import FamilyCenterActionCreatorsDefault from "FamilyCenterActionCreators" /* 8517 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
-import UserStore from "UserStore" /* 1389 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8348 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8514 */;
+import UserStore from "UserStore" /* 1392 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8515 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -52,7 +52,7 @@ function FamilyCenterLoadError() {
   let items2;
   const tmp = closure_18();
   const intl = intl3.intl;
-  const stringResult = intl.string(_modDef2881.nGX8Co);
+  const stringResult = intl.string(_modDef2933.nGX8Co);
   require = stringResult;
   items = [stringResult];
   const effect = react.useEffect(() => {

@@ -1,11 +1,11 @@
-// Module ID: 13930
-// Function ID: 13931
+// Module ID: 12859
+// Function ID: 12860
 // Name: conjureShareLinkMaxAges
-// Dependencies: [1113, 2]
+// Dependencies: [1114, 2]
 // Exports: conjureShareLinkMaxAgeLabel
 
-// Module 13930 (conjureShareLinkMaxAges)
-import intl4 from "intl" /* 1113 */;
+// Module 12859 (conjureShareLinkMaxAges)
+import intl4 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 let c2 = 3600;
@@ -15,19 +15,19 @@ const result = size.fileFinishedImporting("modules/conjure/share/conjureShareLin
 
 export const CONJURE_SHARE_LINK_MAX_AGES = items;
 export const CONJURE_SHARE_LINK_DEFAULT_MAX_AGE = 604800;
-export function conjureShareLinkMaxAgeLabel(value) {
+export function conjureShareLinkMaxAgeLabel(maxAge) {
   let formatToPlainStringResult;
-  if (value < c2) {
+  if (maxAge < c2) {
     const intl3 = intl4.intl;
-    const obj2 = { minutes: value / 60 };
+    const obj2 = { minutes: maxAge / 60 };
     formatToPlainStringResult = intl3.formatToPlainString(intl4.t.iXLF9W, obj2);
-  } else if (value < c3) {
+  } else if (maxAge < c3) {
     const intl2 = intl4.intl;
-    const obj3 = { hours: value / tmp };
+    const obj3 = { hours: maxAge / tmp };
     formatToPlainStringResult = intl2.formatToPlainString(intl4.t.xCjYxK, obj3);
   } else {
     const intl = intl4.intl;
-    const obj = { days: value / tmp9 };
+    const obj = { days: maxAge / tmp9 };
     formatToPlainStringResult = intl.formatToPlainString(intl4.t["k2UNz+"], obj);
   }
   return formatToPlainStringResult;

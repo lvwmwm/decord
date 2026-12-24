@@ -1,14 +1,14 @@
-// Module ID: 10887
-// Function ID: 10888
+// Module ID: 11299
+// Function ID: 11300
 // Name: useConjureProjectIcon
-// Dependencies: [19, 2171, 504, 10888, 1416, 2]
+// Dependencies: [19, 2174, 504, 11300, 1419, 2]
 // Exports: conjureProjectIconMetrics, default
 
-// Module 10887 (useConjureProjectIcon)
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import prefetchConjureApplicationDefault from "prefetchConjureApplication" /* 10888 */;
+// Module 11299 (useConjureProjectIcon)
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import prefetchConjureApplicationDefault from "prefetchConjureApplication" /* 11300 */;
 import react from "react" /* 19 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
+import ApplicationStore from "ApplicationStore" /* 2174 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/projects/useConjureProjectIcon.tsx");
@@ -41,7 +41,7 @@ export default function useConjureProjectIcon(preview_application_id, size) {
   const merged = Object.assign(obj5);
   return obj4;
 };
-export function conjureProjectIconMetrics(size) {
-  const obj = { glyphSize: Math.round(0.6 * size), radius: size / 4 };
+export function conjureProjectIconMetrics(PROJECT_TITLE_ICON_SIZE) {
+  const obj = { glyphSize: Math.round(0.6 * PROJECT_TITLE_ICON_SIZE), radius: PROJECT_TITLE_ICON_SIZE / 4 };
   return obj;
 }

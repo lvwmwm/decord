@@ -1,9 +1,9 @@
-// Module ID: 8958
-// Function ID: 8959
+// Module ID: 9145
+// Function ID: 9146
 // Name: MediaPlaybackViewNativeComponent
 // Dependencies: [17, 106, 65, 114, 2]
 
-// Module 8958 (MediaPlaybackViewNativeComponent)
+// Module 9145 (MediaPlaybackViewNativeComponent)
 import renderElement from "renderElement" /* 114 */;
 import react_native from "react-native" /* 17 */;
 import DynamicallyInjectedByGestureHandler from "DynamicallyInjectedByGestureHandler" /* 106 */;

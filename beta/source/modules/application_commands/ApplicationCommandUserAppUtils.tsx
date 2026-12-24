@@ -1,15 +1,15 @@
-// Module ID: 8658
-// Function ID: 8659
+// Module ID: 8834
+// Function ID: 8835
 // Name: ApplicationCommandUserAppUtils
-// Dependencies: [8659, 1113, 2]
+// Dependencies: [8835, 1114, 2]
 // Exports: getEphemeralReasonMessage
 
-// Module 8658 (ApplicationCommandUserAppUtils)
-import EphemeralMessageReason from "EphemeralMessageReason" /* 8659 */;
+// Module 8834 (ApplicationCommandUserAppUtils)
+import EphemeralMessageReason from "EphemeralMessageReason" /* 8835 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const intl20 = tmp(1113);
+const intl20 = tmp(1114);
 const result = size.fileFinishedImporting("modules/application_commands/ApplicationCommandUserAppUtils.tsx");
 
 export function getEphemeralReasonMessage(ephemerality_reason1) {

@@ -1,12 +1,12 @@
-// Module ID: 14598
-// Function ID: 14599
+// Module ID: 14987
+// Function ID: 14988
 // Name: KeybindRouterStore
-// Dependencies: [1071, 5281, 5294, 1260, 1265, 2]
+// Dependencies: [1071, 5555, 5568, 1261, 1266, 2]
 
-// Module 14598 (KeybindRouterStore)
-import matchPathCompat from "matchPathCompat" /* 5281 */;
+// Module 14987 (KeybindRouterStore)
+import matchPathCompat from "matchPathCompat" /* 5555 */;
 import Constants from "Constants" /* 1071 */;
-import module_1260 from "module_1260" /* 1260 */;
+import module_1261 from "module_1261" /* 1261 */;
 import size from "module_2" /* 2 */;
 
 let c2;
@@ -28,18 +28,18 @@ function getMatchData(pathname) {
   }
   const obj = { path: CHANNEL(guildIdResult, RouteParam2.channelId({ optional: true }), ":messageId?") };
   CHANNEL = constants.CHANNEL;
-  const RouteParam = tmp(5294).RouteParam;
+  const RouteParam = tmp(5568).RouteParam;
   guildIdResult = RouteParam.guildId();
-  RouteParam2 = tmp(5294).RouteParam;
+  RouteParam2 = tmp(5568).RouteParam;
   const matchPathResult = matchPath(str2, obj);
   const tmp4 = constants;
   if (null != matchPathResult) {
     ({ guildId, channelId } = matchPathResult.params);
-    let tmp10 = null;
+    let tmp9 = null;
     if (guildId !== _false) {
-      tmp10 = guildId;
+      tmp9 = guildId;
     }
-    const obj2 = { guildId: tmp10, channelId };
+    const obj2 = { guildId: tmp9, channelId };
     if (channelId == null) {
       channelId = null;
     }
@@ -53,7 +53,7 @@ function getMatchData(pathname) {
     }
     const obj3 = { path: GUILD_BOOSTING_MARKETING(RouteParam3.guildId()) };
     GUILD_BOOSTING_MARKETING = tmp4.GUILD_BOOSTING_MARKETING;
-    RouteParam3 = tmp(5294).RouteParam;
+    RouteParam3 = tmp(5568).RouteParam;
     const matchPath2Result = matchPath2(str, obj3);
     if (null != matchPath2Result) {
       obj5 = { guildId: matchPath2Result.params.guildId, channelId: null };
@@ -65,7 +65,7 @@ function getMatchData(pathname) {
   }
 }
 ({ Routes: c2, ME: c3 } = Constants);
-const withEqualityFn = module_1260.createWithEqualityFn((arg0) => {
+const withEqualityFn = module_1261.createWithEqualityFn((arg0) => {
   let closure_0 = arg0;
   let obj = {
     path: null,

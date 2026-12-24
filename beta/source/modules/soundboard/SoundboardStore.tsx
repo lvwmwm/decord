@@ -1,9 +1,9 @@
-// Module ID: 5448
-// Function ID: 5449
+// Module ID: 5591
+// Function ID: 5592
 // Name: SoundboardStore
-// Dependencies: [32, 1233, 5449, 1389, 16002, 6745, 1071, 1081, 1088, 559, 5463, 2175, 12, 5068, 1258, 5612, 11, 504, 572, 2]
+// Dependencies: [32, 1234, 5592, 1392, 16443, 6908, 1071, 1081, 1088, 559, 5612, 2178, 12, 5224, 1259, 5760, 11, 504, 572, 2]
 
-// Module 5448 (SoundboardStore)
+// Module 5591 (SoundboardStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import BackoffDefault from "Backoff" /* 559 */;
@@ -11,17 +11,17 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import _modDef2175 from "module_2175" /* 2175 */;
-import UserSettings from "UserSettings" /* 5068 */;
-import FrecencyDefault from "Frecency" /* 5463 */;
-import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5612 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import _modDef2178 from "module_2178" /* 2178 */;
+import UserSettings from "UserSettings" /* 5224 */;
+import FrecencyDefault from "Frecency" /* 5612 */;
+import PerceptualVolumeUtils from "PerceptualVolumeUtils" /* 5760 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import UserStore from "UserStore" /* 1389 */;
-import TopSoundboardSoundStore from "TopSoundboardSoundStore" /* 16002 */;
-import SoundboardConstants from "SoundboardConstants" /* 6745 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import UserStore from "UserStore" /* 1392 */;
+import TopSoundboardSoundStore from "TopSoundboardSoundStore" /* 16443 */;
+import SoundboardConstants from "SoundboardConstants" /* 6908 */;
 import module_12_mod from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
@@ -117,7 +117,7 @@ let obj2 = {
     return 100;
   },
   computeWeight(arg0) {
-    const obj = _modDef2175();
+    const obj = _modDef2178();
     if (arg0 > obj.diff(closure_25, "days")) {
       return 0;
     } else {
@@ -526,7 +526,7 @@ const obj3 = {
     const guildId = topSoundsMetadata.guildId;
     const obj = { soundIds: topSoundsMetadata.map((soundId) => soundId.soundId), topSoundsTTL: addResult.valueOf() };
     set = map1.set;
-    const obj2 = _modDef2175();
+    const obj2 = _modDef2178();
     addResult = obj2.add(1, "days");
     const result = set(guildId, obj);
   }

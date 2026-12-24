@@ -1,20 +1,20 @@
-// Module ID: 6736
-// Function ID: 6737
+// Module ID: 6899
+// Function ID: 6900
 // Name: MarkupTextRule
-// Dependencies: [2074, 2]
+// Dependencies: [2077, 2]
 // Exports: textMarkupPatternWithExclusions
 
-// Module 6736 (MarkupTextRule)
-import _modDef2074 from "module_2074" /* 2074 */;
+// Module 6899 (MarkupTextRule)
+import _modDef2077 from "module_2077" /* 2077 */;
 import size from "module_2" /* 2 */;
 
-const module_2074_mod = _modDef2074;
+const module_2077_mod = _modDef2077;
 
-let module_2074;
+let module_2077;
 const tmp2 = /^[\s\S]+?(?=[^0-9A-Za-z\s\u00c0-\uffff]|\n\n| {2,}\n|\w+:\S|[0-9]+\.|$)/;
-const obj = { match: module_2074.anyScopeRegex(tmp2) };
-const merged = Object.assign(_modDef2074.defaultRules.text);
-module_2074 = module_2074_mod;
+const obj = { match: module_2077.anyScopeRegex(tmp2) };
+const merged = Object.assign(_modDef2077.defaultRules.text);
+module_2077 = module_2077_mod;
 const result = size.fileFinishedImporting("modules/markup/MarkupTextRule.tsx");
 
 export default obj;

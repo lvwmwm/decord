@@ -1,57 +1,89 @@
-// Module ID: 17360
-// Function ID: 17361
+// Module ID: 17786
+// Function ID: 17787
 // Name: QuestDockUnenrolledBody
-// Dependencies: [19, 6106, 21, 17276, 17339, 17239, 17361, 9752, 9735, 9876, 9874, 9858, 9859, 14612, 6109, 9732, 9878, 17362, 17322, 1113, 8106, 15143, 9861, 2]
+// Dependencies: [19, 17, 6269, 21, 5396, 575, 17742, 8138, 17699, 17765, 17662, 17659, 17787, 17788, 9943, 9926, 10067, 10065, 10049, 10050, 15001, 6272, 9923, 10069, 17789, 17746, 1114, 8271, 15490, 10052, 2]
 
-// Module 17360 (QuestDockUnenrolledBody)
-import Fragment from "Fragment" /* 21 */;
-import QuestConstants from "QuestConstants" /* 6106 */;
-import QuestTypes from "QuestTypes" /* 6109 */;
-import QuestUtils from "QuestUtils" /* 9732 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9752 */;
-import QuestPlatformUtils from "QuestPlatformUtils" /* 9878 */;
+// Module 17786 (QuestDockUnenrolledBody)
+import react_native from "react-native" /* 17 */;
+import nativeDefault from "native" /* 575 */;
+import QuestConstants from "QuestConstants" /* 6269 */;
+import QuestTypes from "QuestTypes" /* 6272 */;
+import PlayIcon2 from "PlayIcon" /* 8138 */;
+import QuestUtils from "QuestUtils" /* 9923 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9943 */;
+import QuestPlatformUtils from "QuestPlatformUtils" /* 10069 */;
+import QuestDockBlurredContentBackgroundDefault from "QuestDockBlurredContentBackground" /* 17742 */;
 import react from "react" /* 19 */;
-import size from "module_2" /* 2 */;
+import Fragment from "Fragment" /* 21 */;
+import createStyles from "createStyles" /* 5396 */;
+import size_mod from "module_2" /* 2 */;
 
+let metroImportDefault;
+let metroRequire;
+let size;
+function QuestDockHeroPlayButton() {
+  let items;
+  const obj = { pointerEvents: "none", style: closure_8().playButtonWrapper, children: items };
+  items = [metroRequire(QuestDockBlurredContentBackgroundDefault, { blurTheme: "light" }), ];
+  const obj2 = { color: nativeDefault.colors.WHITE };
+  const PlayIcon = PlayIcon2.PlayIcon;
+  items[1] = metroRequire(PlayIcon, obj2);
+  return metroImportDefault(View, obj);
+}
+const View = react_native.View;
 const QuestsExperimentLocations = QuestConstants.QuestsExperimentLocations;
-const jsx = Fragment.jsx;
+({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
+let obj = { playButtonWrapper: size };
+size = { alignItems: "center", justifyContent: "center", borderRadius: nativeDefault.radii.round, overflow: "hidden", width: 60, height: 60 };
+let closure_8 = createStyles.createStyles(obj);
 const memoResult = react.memo(function QuestDockUnenrolledBody() {
+  let QuestDockBodyQuestRewardTile;
   let getQuestImpressionId;
   let handleAcceptQuest;
+  let intl;
   let isEnrolling;
+  let obj14;
+  let obj16;
   let primaryCtaCopy;
   let questDockQuest;
+  let tmp18Result3;
+  let tmp18Result4;
   let tmpResult2;
-  let obj = questDockQuest(getQuestImpressionId[3]);
+  let obj = questDockQuest(getQuestImpressionId[8]);
   questDockQuest = obj.useQuestDockQuest();
   let obj2 = react;
-  const isRendered = react.useContext(handleAcceptQuest(getQuestImpressionId[4])).isRendered;
-  const obj3 = questDockQuest(getQuestImpressionId[5]);
+  const isRendered = react.useContext(handleAcceptQuest(getQuestImpressionId[9])).isRendered;
+  const obj3 = questDockQuest(getQuestImpressionId[10]);
   let isQuestDockExpanded = obj3.useIsQuestDockExpanded();
-  const obj4 = questDockQuest(getQuestImpressionId[6]);
-  const questDockAcceptQuest = obj4.useQuestDockAcceptQuest();
+  const obj4 = questDockQuest(getQuestImpressionId[11]);
+  const hasWatchVideoOnMobileTasks = obj4.useHasWatchVideoOnMobileTasks(questDockQuest.config);
+  const QuestBarStartQuestOnClickExperiment = questDockQuest(getQuestImpressionId[12]).QuestBarStartQuestOnClickExperiment;
+  const obj5 = { location: QuestsExperimentLocations.QUESTS_BAR_MOBILE };
+  const enabled = QuestBarStartQuestOnClickExperiment.useConfig(obj5, { autoTrackExposure: hasWatchVideoOnMobileTasks }).enabled;
+  const obj6 = questDockQuest(getQuestImpressionId[13]);
+  const questDockAcceptQuest = obj6.useQuestDockAcceptQuest();
   handleAcceptQuest = questDockAcceptQuest.handleAcceptQuest;
   const items = [handleAcceptQuest];
   ({ isEnrolling, primaryCtaCopy } = questDockAcceptQuest);
   const callback = react.useCallback(() => {
     handleAcceptQuest(AnalyticsTypes.QuestContentCTA.ACCEPT_QUEST);
   }, items);
-  const obj5 = questDockQuest(getQuestImpressionId[8]);
-  const questTaskDetails = obj5.useQuestTaskDetails(questDockQuest);
-  const obj6 = questDockQuest(getQuestImpressionId[9]);
-  getQuestImpressionId = obj6.useGetQuestImpressionId();
-  const QuestMobileBarSecondaryCtaExperiment = questDockQuest(getQuestImpressionId[10]).QuestMobileBarSecondaryCtaExperiment;
-  const obj7 = { location: QuestsExperimentLocations.QUESTS_BAR_MOBILE };
-  const enabled = QuestMobileBarSecondaryCtaExperiment.useConfig(obj7).enabled;
-  const obj8 = questDockQuest(getQuestImpressionId[11]);
-  const questOrbMultiplierEligibility = obj8.useQuestOrbMultiplierEligibility();
-  const obj9 = questDockQuest(getQuestImpressionId[8]);
-  const shouldShowBonusOrbsUX = obj9.useShouldShowBonusOrbsUX(questDockQuest, questOrbMultiplierEligibility);
-  const tmp13 = shouldShowBonusOrbsUX && questOrbMultiplierEligibility === questDockQuest(getQuestImpressionId[12]).QuestOrbMultiplierEligibilityType.NITRO;
+  const obj7 = questDockQuest(getQuestImpressionId[15]);
+  const questTaskDetails = obj7.useQuestTaskDetails(questDockQuest);
+  const obj8 = questDockQuest(getQuestImpressionId[16]);
+  getQuestImpressionId = obj8.useGetQuestImpressionId();
+  const QuestMobileBarSecondaryCtaExperiment = questDockQuest(getQuestImpressionId[17]).QuestMobileBarSecondaryCtaExperiment;
+  const obj9 = { location: QuestsExperimentLocations.QUESTS_BAR_MOBILE };
+  const enabled2 = QuestMobileBarSecondaryCtaExperiment.useConfig(obj9).enabled;
+  const obj10 = questDockQuest(getQuestImpressionId[18]);
+  const questOrbMultiplierEligibility = obj10.useQuestOrbMultiplierEligibility();
+  const obj11 = questDockQuest(getQuestImpressionId[15]);
+  const shouldShowBonusOrbsUX = obj11.useShouldShowBonusOrbsUX(questDockQuest, questOrbMultiplierEligibility);
+  const tmp14 = shouldShowBonusOrbsUX && questOrbMultiplierEligibility === questDockQuest(getQuestImpressionId[19]).QuestOrbMultiplierEligibilityType.NITRO;
   const items1 = [questDockQuest];
-  const tmpResult = questDockQuest(getQuestImpressionId[13]);
-  const obj10 = { quest: questDockQuest, location: QuestsExperimentLocations.QUESTS_BAR_MOBILE, taskDetails: questTaskDetails, sourceQuestContent: questDockQuest(getQuestImpressionId[14]).QuestContent.QUEST_BAR_MOBILE };
-  const questsInstructionsToWinReward = tmpResult.useQuestsInstructionsToWinReward(obj10);
+  const tmpResult = questDockQuest(getQuestImpressionId[20]);
+  const obj12 = { quest: questDockQuest, location: QuestsExperimentLocations.QUESTS_BAR_MOBILE, taskDetails: questTaskDetails, sourceQuestContent: questDockQuest(getQuestImpressionId[21]).QuestContent.QUEST_BAR_MOBILE };
+  const questsInstructionsToWinReward = tmpResult.useQuestsInstructionsToWinReward(obj12);
   const items2 = [questDockQuest, getQuestImpressionId];
   const callback1 = obj2.useCallback(() => {
     const obj = QuestUtils;
@@ -62,31 +94,40 @@ const memoResult = react.memo(function QuestDockUnenrolledBody() {
     const obj2 = { content: QuestTypes.QuestContent.QUEST_BAR_MOBILE, ctaContent: AnalyticsTypes.QuestContentCTA.OPEN_GAME_LINK, impressionId: getQuestImpressionId(), sourceQuestContent: QuestTypes.QuestContent.QUEST_BAR_MOBILE };
     obj.openGameLinkDirectly(questDockQuest, obj2);
   }, items2);
-  let tmp19 = !isQuestDockExpanded;
-  handleAcceptQuest(getQuestImpressionId[17]);
-  const QuestDockBodyQuestRewardTile = tmp(tmp2[17]).QuestDockBodyQuestRewardTile;
-  if (isQuestDockExpanded) {
-    tmp19 = !isRendered;
+  let tmp18Result;
+  const tmp4Result = handleAcceptQuest(getQuestImpressionId[24]);
+  if (enabled) {
+    if (hasWatchVideoOnMobileTasks) {
+      tmp18Result = tmp18(QuestDockHeroPlayButton, {});
+    }
   }
+  let tmp22 = !isQuestDockExpanded;
+  const obj13 = { heroOverlay: tmp18Result, rewardTile: closure_6(QuestDockBodyQuestRewardTile, obj14), premiumRewardPerkPill: tmp18Result3, title: intl.format(questDockQuest(getQuestImpressionId[26]).t.EQa7os, obj16), description: questsInstructionsToWinReward, ctaText: primaryCtaCopy, onCtaPress: callback, renderCtaIcon: callback1, ctaButtonVariant: "shiny", ctaLoading: isEnrolling, showBonusOrbsGradient: tmp14, secondaryCta: tmp18Result4 };
+  QuestDockBodyQuestRewardTile = tmp(tmp2[24]).QuestDockBodyQuestRewardTile;
+  if (isQuestDockExpanded) {
+    tmp22 = !isRendered;
+  }
+  obj14 = { paused: tmp22, quest: questDockQuest, withAnimation: isQuestDockExpanded };
   if (isQuestDockExpanded) {
     isQuestDockExpanded = isRendered;
   }
-  let tmp17Result;
+  tmp18Result3 = undefined;
   if (shouldShowBonusOrbsUX) {
-    const obj13 = { questId: questDockQuest.config.id, orbMultiplierEligibility: questOrbMultiplierEligibility };
-    tmp17Result = tmp17(tmp(tmp2[18]).QuestOrbMultiplierPerkPill, obj13);
+    const obj15 = { questId: questDockQuest.config.id, orbMultiplierEligibility: questOrbMultiplierEligibility };
+    tmp18Result3 = tmp18(tmp(tmp2[25]).QuestOrbMultiplierPerkPill, obj15);
   }
-  const intl = tmp(tmp2[19]).intl;
-  let tmp17Result2;
-  const obj14 = { questName: questDockQuest.config.messages.questName };
-  if (enabled) {
-    const obj15 = { variant: "secondary", size: "md", icon: handleAcceptQuest(getQuestImpressionId[21]), accessibilityLabel: tmpResult2.getExternalCtaLabel(questDockQuest), onPress: callback2 };
-    const IconButton = tmp(tmp2[20]).IconButton;
-    tmpResult2 = questDockQuest(getQuestImpressionId[22]);
-    tmp17Result2 = tmp17(IconButton, obj15);
+  intl = tmp(tmp2[26]).intl;
+  tmp18Result4 = undefined;
+  obj16 = { questName: questDockQuest.config.messages.questName };
+  if (enabled2) {
+    const obj17 = { variant: "secondary", size: "md", icon: handleAcceptQuest(getQuestImpressionId[28]), accessibilityLabel: tmpResult2.getExternalCtaLabel(questDockQuest), onPress: callback2 };
+    const IconButton = tmp(tmp2[27]).IconButton;
+    tmpResult2 = questDockQuest(getQuestImpressionId[29]);
+    tmp18Result4 = tmp18(IconButton, obj17);
   }
-  return <tmp4Result rewardTile={<QuestDockBodyQuestRewardTile paused={tmp19} quest={questDockQuest} withAnimation={isQuestDockExpanded} />} premiumRewardPerkPill={tmp17Result} title={intl.format(questDockQuest(getQuestImpressionId[19]).t.EQa7os, obj14)} description={questsInstructionsToWinReward} ctaText={primaryCtaCopy} onCtaPress={callback} renderCtaIcon={callback1} ctaButtonVariant="shiny" ctaLoading={isEnrolling} showBonusOrbsGradient={tmp13} secondaryCta={tmp17Result2} />;
+  return closure_6(tmp4Result, obj13);
 });
+size = size_mod;
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockUnenrolledBody.tsx");
 
 export default memoResult;

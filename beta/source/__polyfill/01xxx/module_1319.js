@@ -4,4 +4,4 @@
 
 // Module 1319
 
-export default SyntaxError;
+export default RangeError;

@@ -1,17 +1,17 @@
-// Module ID: 18931
-// Function ID: 18932
+// Module ID: 19336
+// Function ID: 19337
 // Name: ForYouEmptyState
-// Dependencies: [19, 17, 21, 5244, 18932, 5762, 1113, 2]
+// Dependencies: [19, 17, 21, 5396, 19337, 5923, 1114, 2]
 // Exports: ForYouEmptyState
 
-// Module 18931 (ForYouEmptyState)
+// Module 19336 (ForYouEmptyState)
 import react_native from "react-native" /* 17 */;
-import intl3 from "intl" /* 1113 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import MailboxSpotIllustration from "MailboxSpotIllustration" /* 18932 */;
+import intl3 from "intl" /* 1114 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import MailboxSpotIllustration from "MailboxSpotIllustration" /* 19337 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let c3;

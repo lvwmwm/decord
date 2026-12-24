@@ -1,25 +1,25 @@
-// Module ID: 18646
-// Function ID: 18647
+// Module ID: 15765
+// Function ID: 15766
 // Name: InterestGameTray
-// Dependencies: [32, 19, 17, 18616, 21, 575, 5244, 1659, 5788, 18636, 1500, 1634, 1113, 2689, 7024, 1712, 5762, 2]
+// Dependencies: [32, 19, 17, 15739, 21, 575, 5396, 1662, 5949, 15755, 1503, 1637, 1114, 2773, 7187, 1715, 5923, 2]
 // Exports: default
 
-// Module 18646 (InterestGameTray)
+// Module 15765 (InterestGameTray)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import timing_timing from "timing/timing" /* 5788 */;
-import LegacyBaseButton from "LegacyBaseButton" /* 7024 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import timing_timing from "timing/timing" /* 5949 */;
+import LegacyBaseButton from "LegacyBaseButton" /* 7187 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import InterestGamePickerConstants from "InterestGamePickerConstants" /* 18616 */;
+import InterestGamePickerConstants from "InterestGamePickerConstants" /* 15739 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let set, set2, set3;
+let set, set2, set3, set4;
 
 let INTEREST_GAME_TRAY_HEIGHT;
 let c10;
@@ -271,7 +271,7 @@ function TrayCover(game) {
             const obj4 = game(reduceMotion[8]);
             const withTimingResult2 = obj4.withTiming(0, { duration: 260 });
             let withDelayResult1 = withTimingResult2;
-            const set4 = sharedValue3.set;
+            set4 = sharedValue3.set;
             if (count > 1) {
               const obj5 = game(reduceMotion[7]);
               withDelayResult1 = obj5.withDelay(num4, withTimingResult2);
@@ -586,7 +586,7 @@ export default function InterestGameTray(games) {
     const items = [closure_26, , ];
     const onEnd = enabledResult.maxDistance(10).onEnd;
     enabledResult.maxDistance(10);
-    items[1] = _mod1712.scheduleOnRN;
+    items[1] = _mod1715.scheduleOnRN;
     items[2] = onOpenSheet;
     let c0;
     let c1;
@@ -673,10 +673,10 @@ export default function InterestGameTray(games) {
     let tmp10;
     let tmp11;
     let tmp = require;
-    obj = _mod1659;
+    obj = _mod1662;
     let obj2 = sharedValue;
     obj.cancelAnimation(sharedValue);
-    const obj3 = _mod1659;
+    const obj3 = _mod1662;
     obj3.cancelAnimation(sharedValue1);
     const tmp5 = reduceMotion;
     if (tmp5) {
@@ -688,13 +688,13 @@ export default function InterestGameTray(games) {
       const result2 = set(0);
       const result3 = obj4.set(0);
       set2 = obj2.set;
-      const withDelay = _mod1659.withDelay;
-      _mod1659;
+      const withDelay = _mod1662.withDelay;
+      _mod1662;
       const tmpResult5 = timing_timing;
       set2(withDelay(authStore2, tmpResult5.withTiming(1, unpackModuleId)));
       set3 = sharedValue1.set;
-      const withDelay2 = _mod1659.withDelay;
-      _mod1659;
+      const withDelay2 = _mod1662.withDelay;
+      _mod1662;
       const tmpResult7 = timing_timing;
       set3(withDelay2(authStore2, tmpResult7.withTiming(1, unpackModuleId)));
     } else {

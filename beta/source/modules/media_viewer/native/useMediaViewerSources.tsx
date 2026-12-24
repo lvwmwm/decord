@@ -1,17 +1,17 @@
-// Module ID: 8916
-// Function ID: 8917
+// Module ID: 9102
+// Function ID: 9103
 // Name: useMediaViewerSources
-// Dependencies: [5831, 2]
-// Exports: removeSpoiler, setMediaViewerSources, toggleSpoiler, updateMediaViewerSources
+// Dependencies: [5993, 2]
+// Exports: prependMediaViewerSources, removeSpoiler, setMediaViewerSources, toggleSpoiler, updateMediaViewerSources
 
-// Module 8916 (useMediaViewerSources)
-import ZustandStore from "ZustandStore" /* 5831 */;
+// Module 9102 (useMediaViewerSources)
+import ZustandStore from "ZustandStore" /* 5993 */;
 import size from "module_2" /* 2 */;
 
 let set;
 
 const zustandStore = ZustandStore.createZustandStore(() => {
-  const obj = { sources: [], userRevealedIndexes: new Set() };
+  const obj = { sources: [], firstIndex: 0, userRevealedIndexes: new Set() };
   new Set();
   return obj;
 });
@@ -36,10 +36,18 @@ export function setMediaViewerSources(initialIndex) {
     const self2 = this;
     set = new Set();
   }
-  zustandStore.setState({ sources, userRevealedIndexes: set });
+  zustandStore.setState({ sources, firstIndex: 0, userRevealedIndexes: set });
 }
-export function updateMediaViewerSources(mediaViewerSources) {
-  const obj = { sources: mediaViewerSources };
+export function prependMediaViewerSources(mediaViewerSources) {
+  let items;
+  const state = zustandStore.getState();
+  const sources = state.sources;
+  const obj = { sources: items, firstIndex: state.firstIndex - mediaViewerSources.length };
+  items = [...sources];
+  zustandStore.setState(obj);
+}
+export function updateMediaViewerSources(items) {
+  const obj = { sources: items };
   zustandStore.setState(obj);
 }
 export function removeSpoiler(arg0) {

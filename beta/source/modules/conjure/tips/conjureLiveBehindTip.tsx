@@ -1,12 +1,12 @@
-// Module ID: 19313
-// Function ID: 19314
+// Module ID: 19637
+// Function ID: 19638
 // Name: conjureLiveBehindTip
-// Dependencies: [19278, 19314, 2]
+// Dependencies: [19605, 19638, 2]
 // Exports: resolveLiveBehindTip
 
-// Module 19313 (conjureLiveBehindTip)
-import conjurePublishCard from "conjurePublishCard" /* 19278 */;
-import conjureTipImpressions from "conjureTipImpressions" /* 19314 */;
+// Module 19637 (conjureLiveBehindTip)
+import conjurePublishCard from "conjurePublishCard" /* 19605 */;
+import conjureTipImpressions from "conjureTipImpressions" /* 19638 */;
 import size from "module_2" /* 2 */;
 
 function resolveLiveBehindTip(draftHasText) {
@@ -22,22 +22,29 @@ function resolveLiveBehindTip(draftHasText) {
       if ("action_needed" === state) {
         if (publish.isUpdate) {
           if (null == publish.disabledReason) {
-            let tmp9;
-            if (tmp >= c3) {
-              if (null == turn.publishCta) {
-                tmp9 = "hint";
-                conjureTipImpressions;
-              } else {
-                conjurePublishCard;
-              }
+            const status = publish.status;
+            let safetyHold;
+            if (status != null) {
+              safetyHold = status.safetyHold;
             }
-            return tmp9;
+            if (true !== safetyHold) {
+              let tmp10;
+              if (tmp >= c3) {
+                if (null == turn.publishCta) {
+                  tmp10 = "hint";
+                  conjureTipImpressions;
+                } else {
+                  conjurePublishCard;
+                }
+              }
+              return tmp10;
+            }
           }
         }
       }
     }
   }
-  tmp9 = null;
+  tmp10 = null;
 }
 const live_behind = "live_behind";
 let c3 = 120000;

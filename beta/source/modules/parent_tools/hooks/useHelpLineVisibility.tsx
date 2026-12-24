@@ -1,19 +1,19 @@
-// Module ID: 11778
-// Function ID: 11779
+// Module ID: 12198
+// Function ID: 12199
 // Name: useHelpLineVisibility
-// Dependencies: [19, 2196, 8347, 8409, 563, 10905, 2]
+// Dependencies: [19, 2199, 8514, 8577, 563, 11340, 2]
 // Exports: useShouldShowHelplineLink, useShouldShowThroughlineLink
 
-// Module 11778 (useHelpLineVisibility)
-import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8409 */;
-import MessageRequestActionCreators from "MessageRequestActionCreators" /* 10905 */;
+// Module 12198 (useHelpLineVisibility)
+import useIsInAdultAgeGroupDefault from "useIsInAdultAgeGroup" /* 8577 */;
+import MessageRequestActionCreators from "MessageRequestActionCreators" /* 11340 */;
 import react from "react" /* 19 */;
-import LocaleStore from "LocaleStore" /* 2196 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
+import LocaleStore from "LocaleStore" /* 2199 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8514 */;
 import size from "module_2" /* 2 */;
 
-const f102667 = () => userCountry.getUserCountry();
-const f102668 = () => locale.locale;
+const f104999 = () => userCountry.getUserCountry();
+const f105000 = () => locale.locale;
 const set = new Set(["US"]);
 const set1 = new Set(["en-US", "es-ES"]);
 const result = size.fileFinishedImporting("modules/parent_tools/hooks/useHelpLineVisibility.tsx");
@@ -23,11 +23,11 @@ export function useShouldShowHelplineLink() {
   const items = [FamilyCenterStore];
   const tmp = useIsInAdultAgeGroupDefault();
   const obj = stateFromStores(563);
-  stateFromStores = obj.useStateFromStores(items, f102667);
+  stateFromStores = obj.useStateFromStores(items, f104999);
   const items1 = [LocaleStore];
   const items2 = [stateFromStores];
   const obj2 = stateFromStores(563);
-  const stateFromStores1 = obj2.useStateFromStores(items1, f102668);
+  const stateFromStores1 = obj2.useStateFromStores(items1, f105000);
   const effect = react.useEffect(() => {
     if (null == stateFromStores) {
       const obj = MessageRequestActionCreators;
@@ -45,11 +45,11 @@ export function useShouldShowThroughlineLink() {
   const tmp2 = useIsInAdultAgeGroupDefault();
   let obj = stateFromStores(563);
   const items = [FamilyCenterStore];
-  stateFromStores = obj.useStateFromStores(items, f102667);
+  stateFromStores = obj.useStateFromStores(items, f104999);
   const items1 = [LocaleStore];
   const items2 = [stateFromStores];
   const obj2 = stateFromStores(563);
-  const stateFromStores1 = obj2.useStateFromStores(items1, f102668);
+  const stateFromStores1 = obj2.useStateFromStores(items1, f105000);
   const effect = react.useEffect(() => {
     if (null == stateFromStores) {
       const obj = MessageRequestActionCreators;

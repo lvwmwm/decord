@@ -1,13 +1,13 @@
-// Module ID: 18161
-// Function ID: 18162
+// Module ID: 18598
+// Function ID: 18599
 // Name: DefaultDMSettingsExperiment
-// Dependencies: [5901, 5900, 5888, 2]
+// Dependencies: [6063, 6062, 6050, 2]
 // Exports: shouldAgeVerifyForDMDefaultOff
 
-// Module 18161 (DefaultDMSettingsExperiment)
-import AgeVerificationUtils from "AgeVerificationUtils" /* 5888 */;
-import AgeGatedFeature from "AgeGatedFeature" /* 5900 */;
-import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 5901 */;
+// Module 18598 (DefaultDMSettingsExperiment)
+import AgeVerificationUtils from "AgeVerificationUtils" /* 6050 */;
+import AgeGatedFeature from "AgeGatedFeature" /* 6062 */;
+import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6063 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/content_and_social/DefaultDMSettingsExperiment.tsx");

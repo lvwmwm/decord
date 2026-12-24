@@ -1,27 +1,27 @@
-// Module ID: 5849
-// Function ID: 5850
+// Module ID: 6011
+// Function ID: 6012
 // Name: ChannelUtils
-// Dependencies: [5097, 5093, 5174, 5176, 5147, 5450, 1071, 1391, 5181, 1083, 2123, 5850, 5851, 1113, 5299, 5852, 11, 2, 5886]
+// Dependencies: [5251, 5248, 5327, 5328, 5300, 5593, 1071, 1394, 5333, 1083, 2126, 6012, 6013, 1114, 5596, 6014, 11, 2, 6048]
 // Exports: channelTypeString, computeSummarizedVoiceStates, computeSummarizedVoiceUsers, denyChannelAccessForNonPaidUsers, getBitrateLimit, getChannelAnalyticsPage, getChannelLinkToCopy, getChannelPermalink, getChannelThreadPermalink, getMentionIconType, getPrivateChannelUserTagsString, isAnyVoiceStateStage, isChannelFull, permissionOverwriteForRole, permissionOverwriteForUser, permissionOverwritesForAnnouncement, permissionOverwritesForRoles, previousTextChannelRouteForGuild
 
-// Module 5849 (ChannelUtils)
+// Module 6011 (ChannelUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import intl14 from "intl" /* 1113 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
-import Server from "Server" /* 2123 */;
-import PermissionUtilsAll from "PermissionUtils" /* 5181 */;
-import UserUtilsDefault from "UserUtils" /* 5299 */;
-import ChannelListUtils from "ChannelListUtils" /* 5850 */;
-import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 5851 */;
-import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 5852 */;
-import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 5886 */;
-import ChannelRecord from "ChannelRecord" /* 5097 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildChannelStore from "GuildChannelStore" /* 5174 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5450 */;
+import intl14 from "intl" /* 1114 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
+import Server from "Server" /* 2126 */;
+import PermissionUtilsAll from "PermissionUtils" /* 5333 */;
+import UserUtilsDefault from "UserUtils" /* 5596 */;
+import ChannelListUtils from "ChannelListUtils" /* 6012 */;
+import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6013 */;
+import MediaPostEmbedUtils from "MediaPostEmbedUtils" /* 6014 */;
+import sanitizeGuildTextChannelNameDefault from "sanitizeGuildTextChannelName" /* 6048 */;
+import ChannelRecord from "ChannelRecord" /* 5251 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildChannelStore from "GuildChannelStore" /* 5327 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5593 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -507,13 +507,13 @@ export function previousTextChannelRouteForGuild(id) {
     id = defaultChannel.id;
   }
 }
-export function getChannelPermalink(guild_id, id, id2, id3) {
+export function getChannelPermalink(guild_id, channelId, id, id2) {
   let str = "";
-  if (null != id3) {
+  if (null != id2) {
     const _HermesInternal = HermesInternal;
-    str = "?summaryId=" + id3;
+    str = "?summaryId=" + id2;
   }
-  return "" + location.protocol + "//" + location.host + closure_18.CHANNEL(guild_id, id, id2) + str;
+  return "" + location.protocol + "//" + location.host + closure_18.CHANNEL(guild_id, channelId, id) + str;
 }
 export function getChannelThreadPermalink(guildId, id, id2, result) {
   if (null != guildId) {

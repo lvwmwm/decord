@@ -1,19 +1,19 @@
-// Module ID: 19271
-// Function ID: 19272
+// Module ID: 19576
+// Function ID: 19577
 // Name: MediaKeyboardFloatingSend
-// Dependencies: [32, 19, 17, 8289, 21, 5244, 575, 504, 1659, 1634, 5773, 5779, 671, 5789, 9175, 1113, 5969, 2]
+// Dependencies: [32, 19, 17, 8454, 21, 5396, 575, 504, 1662, 1637, 5934, 5940, 671, 5950, 9366, 1114, 6130, 2]
 
-// Module 19271 (MediaKeyboardFloatingSend)
+// Module 19576 (MediaKeyboardFloatingSend)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import LinearGradientDefault from "LinearGradient" /* 5789 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import LinearGradientDefault from "LinearGradient" /* 5950 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8289 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8454 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -36,9 +36,11 @@ const merged2 = Object.assign(StyleSheet.absoluteFillObject);
 let closure_8 = createStyles(obj);
 let closure_9 = { code: "(function MediaKeyboardFloatingSendTsx1(){let[animatedIndex,INDEX_HEADER_CHANGE_THRESHOLD,hasUploads]=this.__closure;const isSheetOpen=animatedIndex.get()>INDEX_HEADER_CHANGE_THRESHOLD;return isSheetOpen&&hasUploads;})" };
 let closure_10 = { code: "(function MediaKeyboardFloatingSendTsx2(visible){let[isSendVisibleSharedValue]=this.__closure;isSendVisibleSharedValue.set(visible);})" };
-let closure_11 = { code: "(function MediaKeyboardFloatingSendTsx3(){let[insetFab,tokens,withSpring,sendVisibleSharedValue,Reanimated3DefaultSpringConfig]=this.__closure;return{height:insetFab+tokens.space.PX_64+tokens.space.PX_32,opacity:withSpring(sendVisibleSharedValue.get()?1:0,Reanimated3DefaultSpringConfig)};})" };
+let closure_11 = { code: "(function MediaKeyboardFloatingSendTsx3(){let[insetFab,workletTokensSpacePx64,workletTokensSpacePx32,withSpring,sendVisibleSharedValue,Reanimated3DefaultSpringConfig]=this.__closure;return{height:insetFab+workletTokensSpacePx64+workletTokensSpacePx32,opacity:withSpring(sendVisibleSharedValue.get()?1:0,Reanimated3DefaultSpringConfig)};})" };
 let closure_12 = { code: "(function MediaKeyboardFloatingSendTsx4(){let[sendVisibleSharedValue]=this.__closure;return{pointerEvents:sendVisibleSharedValue.get()?'box-none':'none'};})" };
 const memoResult = react.memo(function MediaKeyboardFloatingSendInner(arg0) {
+  let PX_32;
+  let PX_64;
   let animatedIndex;
   let bottom;
   let c1;
@@ -62,8 +64,9 @@ const memoResult = react.memo(function MediaKeyboardFloatingSendInner(arg0) {
   let tmp20;
   let tmp21;
   let tmp22;
-  let tmp24;
+  let tmp23;
   let tmp25;
+  let tmp26;
   let tmp9;
   let uploadCount;
   ({ channelId, draftType } = arg0);
@@ -82,9 +85,9 @@ const memoResult = react.memo(function MediaKeyboardFloatingSendInner(arg0) {
   let items = [UploadAttachmentStore];
   const items1 = [channelId, draftType];
   const stateFromStores = obj2.useStateFromStores(items, () => uploadCount.getUploadCount(channelId, draftType) > 0, items1);
-  const obj3 = require("module_1659");
+  const obj3 = require("module_1662");
   const sharedValue = obj3.useSharedValue(false);
-  let obj4 = require("module_1659");
+  let obj4 = require("module_1662");
   const items2 = [closure_9, animatedIndex, 0.7, stateFromStores];
   let c0;
   importDefault = undefined;
@@ -113,41 +116,42 @@ const memoResult = react.memo(function MediaKeyboardFloatingSendInner(arg0) {
   MediaKeyboardFloatingSendTsx2.__workletHash = 6688752148537;
   MediaKeyboardFloatingSendTsx2.__initData = tmp13;
   const animatedReaction = obj4.useAnimatedReaction(MediaKeyboardFloatingSendTsx1, MediaKeyboardFloatingSendTsx2);
-  const items6 = [closure_11, bottom, , , , ];
-  const useAnimatedStyle = require("module_1659").useAnimatedStyle;
-  require("module_1659");
-  items6[2] = nativeDefault;
-  items6[3] = require("spring/spring").withSpring;
-  items6[4] = sharedValue;
-  items6[5] = require("springPresets").Reanimated3DefaultSpringConfig;
+  ({ PX_32, PX_64 } = nativeDefault.space);
+  const items6 = [closure_11, bottom, PX_64, PX_32, , , ];
+  const useAnimatedStyle = require("module_1662").useAnimatedStyle;
+  require("module_1662");
+  items6[4] = require("spring/spring").withSpring;
+  items6[5] = sharedValue;
+  items6[6] = require("springPresets").Reanimated3DefaultSpringConfig;
   c0 = undefined;
   importDefault = undefined;
   c2 = undefined;
   let c3;
   let c4;
-  [tmp17, tmp18, tmp19, tmp20, tmp21, tmp22] = items6;
+  let c5;
+  [tmp17, tmp18, tmp19, tmp20, tmp21, tmp22, tmp23] = items6;
   class MediaKeyboardFloatingSendTsx3 {
     constructor() {
       let num;
       let tmp;
-      const obj = { height: c0 + _undefined.space.PX_64 + _undefined.space.PX_32, opacity: tmp(num, c4) };
+      const obj = { height: c0 + c1 + c2, opacity: tmp(num, c5) };
       num = 0;
-      tmp = c2;
-      if (_undefined2.get()) {
+      tmp = c3;
+      if (_undefined.get()) {
         num = 1;
       }
       return obj;
     }
   }
-  const items7 = [tmp18, tmp19, tmp20, tmp21, tmp22];
+  const items7 = [tmp18, tmp19, tmp20, tmp21, tmp22, tmp23];
   MediaKeyboardFloatingSendTsx3.__closure = items7;
-  MediaKeyboardFloatingSendTsx3.__workletHash = 13845638317384;
+  MediaKeyboardFloatingSendTsx3.__workletHash = 7636872322703;
   MediaKeyboardFloatingSendTsx3.__initData = tmp17;
   const animatedStyle = useAnimatedStyle(MediaKeyboardFloatingSendTsx3);
   const items8 = [closure_12, sharedValue];
   c0 = undefined;
-  [tmp24, tmp25] = items8;
-  const tmp6Result2 = require("module_1659");
+  [tmp25, tmp26] = items8;
+  const tmp6Result2 = require("module_1662");
   class MediaKeyboardFloatingSendTsx4 {
     constructor() {
       let pointerEvents = "none";
@@ -157,10 +161,10 @@ const memoResult = react.memo(function MediaKeyboardFloatingSendInner(arg0) {
       return { pointerEvents };
     }
   }
-  const items9 = [tmp25];
+  const items9 = [tmp26];
   MediaKeyboardFloatingSendTsx4.__closure = items9;
   MediaKeyboardFloatingSendTsx4.__workletHash = 6914604421188;
-  MediaKeyboardFloatingSendTsx4.__initData = tmp24;
+  MediaKeyboardFloatingSendTsx4.__initData = tmp25;
   const items10 = [tmp.gradient.color];
   const animatedProps = tmp6Result2.useAnimatedProps(MediaKeyboardFloatingSendTsx4);
   const memo = obj.useMemo(() => {
@@ -177,14 +181,14 @@ const memoResult = react.memo(function MediaKeyboardFloatingSendInner(arg0) {
   const imperativeHandle = obj.useImperativeHandle(ref, () => ({ setInsetFab }));
   const obj5 = { style: items11, animatedProps, children: items12 };
   items11 = [animatedStyle, tmp.sendContainer];
-  const View = tmp2(1659).View;
+  const View = tmp2(1662).View;
   const obj6 = { style: tmp.gradient, pointerEvents: "none" };
   const tmp2Result = LinearGradientDefault;
   const merged = Object.assign(memo);
   items12 = [closure_6(tmp2Result, obj6), ];
   const obj7 = { accessibilityLabel: intl.string(require("intl").t.TXNS7S), icon: closure_6(require("SendMessageIcon").SendMessageIcon, {}), onPress: onSend, positionBottom: bottom };
-  const FloatingActionButton = tmp6(9175).FloatingActionButton;
-  intl = tmp6(1113).intl;
+  const FloatingActionButton = tmp6(9366).FloatingActionButton;
+  intl = tmp6(1114).intl;
   items12[1] = closure_6(FloatingActionButton, obj7);
   return closure_7(View, obj5);
 });

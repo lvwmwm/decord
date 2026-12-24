@@ -1,34 +1,69 @@
-// Module ID: 13344
-// Function ID: 13345
+// Module ID: 12398
+// Function ID: 12399
 // Name: SearchQueryStore
-// Dependencies: [5093, 5186, 1389, 9111, 9110, 1071, 5858, 1113, 13337, 13345, 2167, 504, 572, 2]
+// Dependencies: [5248, 5338, 1392, 9302, 9301, 1071, 6020, 1114, 12391, 12399, 2170, 504, 572, 2]
 
-// Module 13344 (SearchQueryStore)
+// Module 12398 (SearchQueryStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import TrackingConstants from "TrackingConstants" /* 9110 */;
-import SearchUtils from "SearchUtils" /* 13337 */;
-import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 13345 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import UserStore from "UserStore" /* 1389 */;
-import SearchConstants from "SearchConstants" /* 9111 */;
+import intl2 from "intl" /* 1114 */;
+import useChannelName from "useChannelName" /* 6020 */;
+import TrackingConstants from "TrackingConstants" /* 9301 */;
+import SearchUtils from "SearchUtils" /* 12391 */;
+import SearchQueryTagManagerDefault from "SearchQueryTagManager" /* 12399 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import UserStore from "UserStore" /* 1392 */;
+import SearchConstants from "SearchConstants" /* 9302 */;
 import Constants from "Constants" /* 1071 */;
-import FunctionUtils from "FunctionUtils" /* 2167 */;
+import FunctionUtils from "FunctionUtils" /* 2170 */;
 import size from "module_2" /* 2 */;
 
 let c10;
 let c9;
 let metroImportDefault;
 let metroRequire;
+function getInitialTags(searchContext) {
+  let obj4;
+  let stringResult;
+  const type = searchContext.type;
+  if (constants3.THREAD !== type) {
+    if (constants3.GUILD_CHANNEL !== type) {
+      return [];
+    }
+  }
+  const channel = ChannelStore.getChannel(searchContext.channelId);
+  let isObfuscatedResult;
+  if (channel != null) {
+    isObfuscatedResult = channel.isObfuscated();
+  }
+  if (isObfuscatedResult) {
+    return [];
+  } else {
+    let items;
+    let channelName;
+    if (null != channel) {
+      const obj2 = useChannelName;
+      channelName = obj2.computeChannelName(channel, UserStore, RelationshipStore);
+    }
+    if (null == channelName) {
+      items = [];
+    } else {
+      const obj = { type: metroImportDefault.COMPLETE, searchTokenType: constants2.FILTER_IN, text: "" + stringResult + ": " + obj4.quoteChannelName(channelName), channelId: searchContext.channelId, location: SearchFilterAddLocations.CLIENT_AUTO_ADD };
+      const intl = intl2.intl;
+      const _HermesInternal = HermesInternal;
+      stringResult = intl.string(intl2.t.WNpFHa);
+      items = [obj];
+      obj4 = SearchUtils;
+    }
+    return items;
+  }
+}
 ({ EMPTY_SEARCH_QUERY_STRING: metroRequire, SearchQueryTagTypes: metroImportDefault } = SearchConstants);
 const SearchFilterAddLocations = TrackingConstants.SearchFilterAddLocations;
 ({ SearchTokenTypes: c9, SearchTypes: c10 } = Constants);
 class SearchQueryStateManager {
   constructor(searchContext) {
-    let items;
-    let obj4;
-    let stringResult;
     const obj = Object.create(new.target.prototype);
     obj.isExplicitSearchSubmitted = false;
     obj.getQueryString = function getQueryString() {
@@ -162,57 +197,22 @@ class SearchQueryStateManager {
       obj.draftTextInputValue = null;
       obj.isExplicitSearchSubmitted = false;
       const tagsManager = obj.tagsManager;
-      const result = tagsManager.set(obj.initialTagsSnapshot);
+      const result = tagsManager.set(getInitialTags(obj.searchContext));
     };
     obj.textInputValue = searchResultsQuery;
     obj.textInputChangedFromInput = false;
     obj.searchResultsQuery = searchResultsQuery;
-    const type = searchContext.type;
-    if (constants3.THREAD !== type) {
-      if (constants3.GUILD_CHANNEL !== type) {
-        items = [];
-      }
-      obj.initialTagsSnapshot = items;
-      const self = this;
-      const self2 = this;
-      obj.tagsManager = new SearchQueryTagManagerDefault();
-      let tagsManager = obj.tagsManager;
-      const tmp10 = new SearchQueryTagManagerDefault();
-      let result = tagsManager.set(obj.initialTagsSnapshot);
-      obj.draftTextInputValue = null;
-      return obj;
-    }
-    const channel = ChannelStore.getChannel(searchContext.channelId);
-    let isObfuscatedResult;
-    if (channel != null) {
-      isObfuscatedResult = channel.isObfuscated();
-    }
-    if (isObfuscatedResult) {
-      items = [];
-    } else {
-      let items1;
-      let channelName;
-      if (null != channel) {
-        const obj2 = obj(5858);
-        channelName = obj2.computeChannelName(channel, UserStore, RelationshipStore);
-      }
-      if (null == channelName) {
-        items1 = [];
-      } else {
-        const obj3 = { type: constants.COMPLETE, searchTokenType: constants2.FILTER_IN, text: "" + stringResult + ": " + obj4.quoteChannelName(channelName), channelId: searchContext.channelId, location: SearchFilterAddLocations.CLIENT_AUTO_ADD };
-        const intl = obj(1113).intl;
-        let _HermesInternal = HermesInternal;
-        let str = ": ";
-        stringResult = intl.string(obj(1113).t.WNpFHa);
-        items1 = [obj3];
-        obj4 = obj(13337);
-      }
-      items = items1;
-    }
+    obj.searchContext = searchContext;
+    let tmp2 = new SearchQueryTagManagerDefault();
+    obj.tagsManager = tmp2;
+    let tagsManager = obj.tagsManager;
+    let result = tagsManager.set(getInitialTags(searchContext));
+    obj.draftTextInputValue = null;
+    return obj;
   }
 }
 const map = new Map();
-FunctionUtils.cachedFunction((searchContext) => new SearchQueryStateManager(searchContext));
+const gesture = FunctionUtils.cachedFunction((searchContext) => new SearchQueryStateManager(searchContext));
 const Store = get_initializedDefault.Store;
 class NativeSearchQueryStore extends Store {
   initialize() {
@@ -223,7 +223,7 @@ class NativeSearchQueryStore extends Store {
     const obj = SearchUtils;
     let value = get(obj.getSearchContextId(searchContext));
     if (value == null) {
-      value = closure_13(searchContext);
+      value = closure_14(searchContext);
     }
     return value;
   }
@@ -236,7 +236,7 @@ class NativeSearchQueryStore extends Store {
     const obj = SearchUtils;
     let value = get(obj.getSearchContextId(searchContext));
     if (value == null) {
-      value = closure_13(searchContext);
+      value = closure_14(searchContext);
     }
     return value.getQueryString(flag);
   }
@@ -245,7 +245,7 @@ class NativeSearchQueryStore extends Store {
     const obj = SearchUtils;
     let value = get(obj.getSearchContextId(searchContext));
     if (value == null) {
-      value = closure_13(searchContext);
+      value = closure_14(searchContext);
     }
     return value.isQueryStringEmpty();
   }
@@ -254,7 +254,7 @@ class NativeSearchQueryStore extends Store {
     const obj = SearchUtils;
     let value = get(obj.getSearchContextId(searchContext));
     if (value == null) {
-      value = closure_13(searchContext);
+      value = closure_14(searchContext);
     }
     return value.getTextInputValue();
   }
@@ -263,7 +263,7 @@ class NativeSearchQueryStore extends Store {
     const obj = SearchUtils;
     let value = get(obj.getSearchContextId(searchContext));
     if (value == null) {
-      value = closure_13(searchContext);
+      value = closure_14(searchContext);
     }
     return value.isInitialSearchQuery();
   }
@@ -272,7 +272,7 @@ class NativeSearchQueryStore extends Store {
     const obj = SearchUtils;
     let value = get(obj.getSearchContextId(searchContext));
     if (value == null) {
-      value = closure_13(searchContext);
+      value = closure_14(searchContext);
     }
     return value.getSearchResultsQuery();
   }
@@ -281,7 +281,7 @@ class NativeSearchQueryStore extends Store {
     const obj = SearchUtils;
     let value = get(obj.getSearchContextId(searchContext));
     if (value == null) {
-      value = closure_13(searchContext);
+      value = closure_14(searchContext);
     }
     return value.isTextInputValueEmpty();
   }
@@ -290,7 +290,7 @@ class NativeSearchQueryStore extends Store {
     const obj = SearchUtils;
     let value = get(obj.getSearchContextId(searchContext));
     if (value == null) {
-      value = closure_13(searchContext);
+      value = closure_14(searchContext);
     }
     return value.getTextValueChangedFromInput();
   }
@@ -299,7 +299,7 @@ class NativeSearchQueryStore extends Store {
     const obj = SearchUtils;
     let value = get(obj.getSearchContextId(searchContext));
     if (value == null) {
-      value = closure_13(searchContext);
+      value = closure_14(searchContext);
     }
     return value.hasUserAddedTags();
   }
@@ -308,7 +308,7 @@ class NativeSearchQueryStore extends Store {
     const obj = SearchUtils;
     let value = get(obj.getSearchContextId(searchContext));
     if (value == null) {
-      value = closure_13(searchContext);
+      value = closure_14(searchContext);
     }
     return value.getTags();
   }
@@ -317,7 +317,7 @@ class NativeSearchQueryStore extends Store {
     const obj = SearchUtils;
     let value = get(obj.getSearchContextId(searchContext));
     if (value == null) {
-      value = closure_13(searchContext);
+      value = closure_14(searchContext);
     }
     return value.getPrefixTag();
   }
@@ -326,7 +326,7 @@ class NativeSearchQueryStore extends Store {
     const obj = SearchUtils;
     let value = get(obj.getSearchContextId(searchContext));
     if (value == null) {
-      value = closure_13(searchContext);
+      value = closure_14(searchContext);
     }
     return value.isAutocompleteVisible();
   }
@@ -335,7 +335,7 @@ class NativeSearchQueryStore extends Store {
     const obj = SearchUtils;
     let value = get(obj.getSearchContextId(searchContext));
     if (value == null) {
-      value = closure_13(searchContext);
+      value = closure_14(searchContext);
     }
     return value.getChannelIds();
   }
@@ -344,7 +344,7 @@ class NativeSearchQueryStore extends Store {
     const obj = SearchUtils;
     let value = get(obj.getSearchContextId(searchContext));
     if (value == null) {
-      value = closure_13(searchContext);
+      value = closure_14(searchContext);
     }
     return value.getUserIds(arg1);
   }
@@ -353,7 +353,7 @@ class NativeSearchQueryStore extends Store {
     const obj = SearchUtils;
     let value = get(obj.getSearchContextId(searchContext));
     if (value == null) {
-      value = closure_13(searchContext);
+      value = closure_14(searchContext);
     }
     return value.isTagsEmpty();
   }

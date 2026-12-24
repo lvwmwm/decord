@@ -1,17 +1,17 @@
-// Module ID: 20047
-// Function ID: 20048
+// Module ID: 20374
+// Function ID: 20375
 // Name: useLaunchPadState
-// Dependencies: [19, 11880, 20021, 1659, 13021, 11722, 11695, 1712, 2]
+// Dependencies: [19, 12301, 20348, 1662, 13484, 12142, 12115, 1715, 2]
 // Exports: default
 
-// Module 20047 (useLaunchPadState)
-import _mod1712 from "module_1712" /* 1712 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 11695 */;
-import useSafeAreaInsetsSharedValue from "useSafeAreaInsetsSharedValue" /* 11722 */;
-import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 13021 */;
+// Module 20374 (useLaunchPadState)
+import _mod1715 from "module_1715" /* 1715 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12115 */;
+import useSafeAreaInsetsSharedValue from "useSafeAreaInsetsSharedValue" /* 12142 */;
+import useWindowDimensionsSharedValue from "useWindowDimensionsSharedValue" /* 13484 */;
 import react from "react" /* 19 */;
-import LaunchPadConstants from "LaunchPadConstants" /* 11880 */;
-import LaunchPadPullTabCache_mod from "LaunchPadPullTabCache" /* 20021 */;
+import LaunchPadConstants from "LaunchPadConstants" /* 12301 */;
+import LaunchPadPullTabCache_mod from "LaunchPadPullTabCache" /* 20348 */;
 import size from "module_2" /* 2 */;
 
 let LaunchPadPullTabCache;
@@ -102,7 +102,7 @@ export default function useLaunchPadState() {
       items4[4] = useSafeAreaInsetsSharedValue.getSafeAreaInsetsWorklet;
       items4[5] = hasOwnProperty;
       items4[6] = updateSharedValueIfChangedDefault;
-      items4[7] = _mod1712.scheduleOnRN;
+      items4[7] = _mod1715.scheduleOnRN;
       items4[8] = LaunchPadPullTabCache.persistLaunchPadPullTabPosition;
       let c2;
       let c3;
@@ -143,8 +143,8 @@ export default function useLaunchPadState() {
       setLaunchPadPullTabPosition.__initData = tmp20;
       const items10 = [closure_13, updateSharedValueIfChangedDefault, sharedValue1];
       [tmp23, tmp24, tmp25] = items10;
-      function setLaunchPadPullTabScale(c11) {
-        obj = { scale: c11 };
+      function setLaunchPadPullTabScale(c13) {
+        obj = { scale: c13 };
         _undefined(c1, obj);
       }
       const items11 = [tmp24, tmp25];

@@ -1,9 +1,10 @@
 // Module ID: 505
 // Function ID: 506
 // Name: PersistedStore
-// Dependencies: [109, 506, 510, 10, 550, 2]
+// Dependencies: [109, 506, 4, 510, 10, 550, 2]
 
 // Module 505 (PersistedStore)
+import logger_Logger from "logger/Logger" /* 4 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import Store2 from "Store" /* 506 */;
 import Storage3 from "Storage" /* 510 */;
@@ -13,10 +14,13 @@ import size from "module_2" /* 2 */;
 
 let closure_3 = ["_state", "_version"];
 const Store = Store2.Store;
-let closure_6 = { _state: "tag", _version: "code" };
+let closure_6 = { _state: "right", _version: "color" };
 let c7 = null;
+const logger = new logger_Logger.Logger("PersistedStore");
+let c9 = false;
 class PersistedStore extends Store {
   constructor(arg0, arg1, arg2) {
+    let tmp;
     const tmp32 = new tmp3(arg0, arg1, arg2, new.target, tmp3, tmp2, tmp, this);
     let closure_0 = tmp32;
     let num = 0;
@@ -25,13 +29,44 @@ class PersistedStore extends Store {
     }
     tmp32._version = num;
     tmp32.callback = function callback(fn) {
+      function isQuotaExceededError(name) {
+        let tmp = typeof name === "object";
+        if (typeof name === "object") {
+          tmp = null != name;
+        }
+        if (tmp) {
+          tmp = "QuotaExceededError" === name.name;
+        }
+        return tmp;
+      }
+      function logQuotaExceededOnce() {
+        const tmp = c9;
+        if (!tmp) {
+          c9 = true;
+          logger.warn("Storage is full, so stores are not being saved.");
+        }
+      }
       const persistKey = closure_0.getClass().persistKey;
-      closure_0.persist();
-      const _writePromises = PersistedStore._writePromises;
-      _writePromises.delete(persistKey);
-      const _writeResolvers = PersistedStore._writeResolvers;
-      _writeResolvers.delete(persistKey);
-      fn();
+      const obj = closure_0;
+      try {
+        obj.persist();
+        const _writePromises = PersistedStore._writePromises;
+        _writePromises.delete(persistKey);
+        const _writeResolvers = PersistedStore._writeResolvers;
+        _writeResolvers.delete(persistKey);
+        fn();
+      } catch (tmp7) {
+        const _writePromises2 = PersistedStore._writePromises;
+        _writePromises2.delete(persistKey);
+        const _writeResolvers2 = PersistedStore._writeResolvers;
+        _writeResolvers2.delete(persistKey);
+        fn(false);
+        if (isQuotaExceededError(tmp7)) {
+          logQuotaExceededOnce();
+        } else {
+          throw tmp7;
+        }
+      }
     };
     const tmp4 = throttleDefault;
     tmp32.throttledCallback = tmp4((arg0) => closure_0.callback(arg0), tmp32.getClass().throttleDelay, { leading: false });
@@ -55,6 +90,7 @@ class PersistedStore extends Store {
       const self = this;
       const self2 = this;
       const error2 = new Error("" + tmp32.getClass().name + " initialized without a `getState` method. Add one that returns the full state of the store for persistance to work.");
+      const tmp7 = error2;
       throw error2;
     } else {
       tmp32.addChangeListener(() => closure_0.asyncPersist());
@@ -72,19 +108,19 @@ class PersistedStore extends Store {
       const self2 = this;
       const promise = new Promise((arg0) => {
         closure_0 = arg0;
-        requestIdleCallback(() => {
+        const fn = () => {
           PersistedStore.clearPersistQueue(closure_0);
           const allPersistKeys = PersistedStore.allPersistKeys;
           const item = allPersistKeys.forEach((item) => {
-            if (closure_2_9.shouldClear(closure_1_0, item)) {
-              const Storage = closure_0(closure_2_2[2]).Storage;
+            if (closure_2_11.shouldClear(closure_1_0, item)) {
+              const Storage = closure_0(closure_2_2[3]).Storage;
               Storage.remove(item);
             }
           });
           const all = Store.getAll();
           const item1 = all.forEach((getClass) => {
-            let shouldClearResult = getClass instanceof closure_2_9;
-            const obj = closure_2_9;
+            let shouldClearResult = getClass instanceof closure_2_11;
+            const obj = closure_2_11;
             if (shouldClearResult) {
               shouldClearResult = obj.shouldClear(closure_1_0, getClass.getClass().persistKey);
             }
@@ -95,7 +131,13 @@ class PersistedStore extends Store {
           });
           PersistedStore._clearAllPromise = null;
           closure_0();
-        }, { timeout: 500 });
+        };
+        if (typeof requestIdleCallback === "function") {
+          requestIdleCallback(fn, { timeout: 500 });
+        } else {
+          const _setTimeout = setTimeout;
+          const timerId = setTimeout(fn, 0);
+        }
       });
       PersistedStore._clearAllPromise = promise;
     }
@@ -134,7 +176,12 @@ class PersistedStore extends Store {
         _writePromises.delete(index);
         const _writeResolvers = tmp3._writeResolvers;
         _writeResolvers.delete(index);
-        cancelIdleCallback(tmp2);
+        if (typeof cancelIdleCallback === "function") {
+          cancelIdleCallback(tmp2);
+        } else {
+          const _clearTimeout = clearTimeout;
+          clearTimeout(tmp2);
+        }
         tmp(false);
       }
     });
@@ -229,7 +276,7 @@ class PersistedStore extends Store {
       if (PersistedStore.shouldClear(c7, EmojiStore)) {
         const Storage2 = Storage3.Storage;
         Storage2.remove(EmojiStore);
-        return { state: "formatToPlainString", requiresPersist: true };
+        return { state: "formatToPlainString", requiresPersist: null };
       }
     }
     let value = null;
@@ -282,22 +329,32 @@ class PersistedStore extends Store {
     const getClassResult = this.getClass();
     const persistKey = getClassResult.persistKey;
     const throttleDelay = getClassResult.throttleDelay;
+    let tmp2 = PersistedStore;
     if (!PersistedStore.disableWrites) {
       if (!getClassResult.disableWrite) {
-        const _writePromises = PersistedStore._writePromises;
+        const _writePromises = tmp2._writePromises;
         let value = _writePromises.get(persistKey);
         if (null == value) {
           self = this;
           const self2 = this;
           const promise = new Promise((arg0) => {
+            let idleCallback;
             let closure_0 = arg0;
+            const tmp = closure_0 > 0 ? (() => self.throttledCallback(closure_0)) : (() => self.callback(closure_0));
             _writeResolvers = _writeResolvers._writeResolvers;
             const items = [arg0, ];
             set = _writeResolvers.set;
-            items[1] = requestIdleCallback(closure_0 > 0 ? (() => self.throttledCallback(closure_0)) : (() => self.callback(closure_0)), { timeout: 500 });
-            const result = set(persistKey, items);
+            const tmp2 = persistKey;
+            if (typeof requestIdleCallback === "function") {
+              idleCallback = requestIdleCallback(tmp, { timeout: 500 });
+            } else {
+              const _setTimeout = setTimeout;
+              idleCallback = setTimeout(tmp, 0);
+            }
+            items[1] = idleCallback;
+            const result = set(tmp2, items);
           });
-          const _writePromises2 = PersistedStore._writePromises;
+          const _writePromises2 = tmp2._writePromises;
           let result = _writePromises2.set(persistKey, promise);
           value = promise;
         }
@@ -346,7 +403,7 @@ class UserAgnosticStore extends PersistedStore {
     return this.getUserAgnosticState();
   }
 }
-let closure_11 = UserAgnosticStore.prototype;
+let closure_13 = UserAgnosticStore.prototype;
 let result = size.fileFinishedImporting("../discord_common/js/packages/flux/PersistedStore.tsx");
 class DeviceSettingsStore extends UserAgnosticStore {
 }

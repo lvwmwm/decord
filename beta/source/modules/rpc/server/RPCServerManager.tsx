@@ -1,38 +1,38 @@
-// Module ID: 16402
-// Function ID: 16403
+// Module ID: 16842
+// Function ID: 16843
 // Name: RPCServerManager
-// Dependencies: [32, 9702, 5093, 5156, 5115, 2137, 5623, 5449, 5186, 5147, 1389, 5445, 5920, 1071, 5435, 12282, 5451, 1381, 572, 1258, 16403, 504, 1257, 14365, 16408, 14366, 7784, 6021, 16409, 16411, 7789, 14364, 9749, 2]
+// Dependencies: [32, 9893, 5248, 5309, 5260, 2140, 5784, 5592, 5338, 5300, 1392, 5588, 6081, 1071, 5578, 11192, 5600, 1383, 572, 1259, 16843, 504, 1258, 14748, 16849, 14749, 7952, 6182, 16850, 16852, 7957, 14747, 9940, 2]
 
-// Module 16402 (RPCServerManager)
+// Module 16842 (RPCServerManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GlobalUtils from "GlobalUtils" /* 1257 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import PlatformUtils from "PlatformUtils" /* 1381 */;
-import FramesConstants from "FramesConstants" /* 5435 */;
-import Constants2 from "Constants" /* 5451 */;
-import Constants3 from "Constants" /* 5920 */;
-import frameDeepLinks from "frameDeepLinks" /* 6021 */;
-import transformUserDefault from "transformUser" /* 7789 */;
-import QuestTaskUtils from "QuestTaskUtils" /* 9749 */;
-import Constants4 from "Constants" /* 12282 */;
-import RPCHelpers from "RPCHelpers" /* 14364 */;
-import transformMessage from "transformMessage" /* 14365 */;
-import getRemoteIconURLDefault from "getRemoteIconURL" /* 14366 */;
-import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16403 */;
-import useThermalState from "useThermalState" /* 16409 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16411 */;
+import GlobalUtils from "GlobalUtils" /* 1258 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import PlatformUtils from "PlatformUtils" /* 1383 */;
+import FramesConstants from "FramesConstants" /* 5578 */;
+import Constants2 from "Constants" /* 5600 */;
+import Constants3 from "Constants" /* 6081 */;
+import frameDeepLinks from "frameDeepLinks" /* 6182 */;
+import transformUserDefault from "transformUser" /* 7957 */;
+import QuestTaskUtils from "QuestTaskUtils" /* 9940 */;
+import Constants4 from "Constants" /* 11192 */;
+import RPCHelpers from "RPCHelpers" /* 14747 */;
+import transformMessage from "transformMessage" /* 14748 */;
+import getRemoteIconURLDefault from "getRemoteIconURL" /* 14749 */;
+import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16843 */;
+import useThermalState from "useThermalState" /* 16850 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16852 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import QuestStore from "QuestStore" /* 9702 */;
-import ChannelStore from "ChannelStore" /* 5093 */;
-import GuildMemberStore from "GuildMemberStore" /* 5156 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import MediaEngineStore from "MediaEngineStore" /* 2137 */;
-import PresenceStore from "PresenceStore" /* 5623 */;
-import RTCConnectionStore from "RTCConnectionStore" /* 5449 */;
-import RelationshipStore from "RelationshipStore" /* 5186 */;
-import SelectedChannelStore from "SelectedChannelStore" /* 5147 */;
-import UserStore from "UserStore" /* 1389 */;
-import VoiceStateStore from "VoiceStateStore" /* 5445 */;
+import QuestStore from "QuestStore" /* 9893 */;
+import ChannelStore from "ChannelStore" /* 5248 */;
+import GuildMemberStore from "GuildMemberStore" /* 5309 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import MediaEngineStore from "MediaEngineStore" /* 2140 */;
+import PresenceStore from "PresenceStore" /* 5784 */;
+import RTCConnectionStore from "RTCConnectionStore" /* 5592 */;
+import RelationshipStore from "RelationshipStore" /* 5338 */;
+import SelectedChannelStore from "SelectedChannelStore" /* 5300 */;
+import UserStore from "UserStore" /* 1392 */;
+import VoiceStateStore from "VoiceStateStore" /* 5588 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

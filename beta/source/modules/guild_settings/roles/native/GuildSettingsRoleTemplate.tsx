@@ -1,28 +1,28 @@
-// Module ID: 20778
-// Function ID: 20779
+// Module ID: 21072
+// Function ID: 21073
 // Name: GuildSettingsRoleTemplate
-// Dependencies: [32, 19, 17, 5245, 5115, 20774, 1071, 21, 5244, 575, 7326, 1500, 5745, 1659, 1258, 5621, 8933, 6866, 5762, 10515, 1188, 11969, 5776, 1113, 2]
+// Dependencies: [32, 19, 17, 5397, 5260, 21068, 1071, 21, 5396, 575, 7489, 1503, 5906, 1662, 1259, 5783, 9119, 7029, 5923, 10708, 1189, 12453, 5937, 1114, 2]
 // Exports: default
 
-// Module 20778 (GuildSettingsRoleTemplate)
+// Module 21072 (GuildSettingsRoleTemplate)
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import useWindowDimensionsDefault from "useWindowDimensions" /* 1500 */;
-import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5621 */;
-import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5745 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import useIsWindowLargeDefault from "useIsWindowLarge" /* 7326 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11969 */;
+import native from "native" /* 1189 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
+import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5783 */;
+import useIsScreenReaderEnabled from "useIsScreenReaderEnabled" /* 5906 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import useIsWindowLargeDefault from "useIsWindowLarge" /* 7489 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12453 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import AccessibilityStore from "AccessibilityStore" /* 5245 */;
-import GuildStore from "GuildStore" /* 5115 */;
-import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 20774 */;
+import AccessibilityStore from "AccessibilityStore" /* 5397 */;
+import GuildStore from "GuildStore" /* 5260 */;
+import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 21068 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let title;
@@ -41,9 +41,9 @@ let obj3;
 let tmp11;
 let tmp2;
 let unpackModuleId;
-const _mod1659 = tmp11(1659);
-const _modDef8933 = tmp2(8933);
-const PaginationDefault = tmp2(10515);
+const _mod1662 = tmp11(1662);
+const _modDef9119 = tmp2(9119);
+const PaginationDefault = tmp2(10708);
 let _slicedToArray = _slicedToArray_mod;
 ({ View: hasOwnProperty, Dimensions, ScrollView: metroRequire } = react_native);
 ({ PermissionTemplateTypes: c9, PermissionTemplates: c10, DEFAULT_TEMPLATE_TYPE: unpackModuleId } = GuildSettingsRoleConstants);
@@ -56,7 +56,7 @@ obj2 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWER, flex: 1 };
 createStyles = createStyles.createStyles;
 obj3 = { backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOW, borderColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: nativeDefault.radii.sm, borderStyle: "solid", borderWidth: 1, flex: 1, flexDirection: "column", marginVertical: 16, padding: 16, paddingTop: 20 };
 let closure_17 = createStyles(obj);
-let closure_18 = { code: "(function GuildSettingsRoleTemplateTsx1(value){let[interpolate,sheetWidth,parallaxScrollingOffset,Extrapolation,inactiveOpacity]=this.__closure;const translate=interpolate(value,[-1,0,1],[-sheetWidth+parallaxScrollingOffset,0,sheetWidth-parallaxScrollingOffset]);const zIndex=Math.round(interpolate(value,[-1,0,1],[0,sheetWidth,0],Extrapolation.CLAMP));return{transform:[{translateX:translate}],opacity:interpolate(value,[-1,0,1],[inactiveOpacity,1,inactiveOpacity],Extrapolation.CLAMP),zIndex:zIndex};})" };
+let closure_18 = { code: "(function GuildSettingsRoleTemplateTsx1(value){let[interpolate,sheetWidth,parallaxScrollingOffset,workletExtrapolationClamp,inactiveOpacity]=this.__closure;const translate=interpolate(value,[-1,0,1],[-sheetWidth+parallaxScrollingOffset,0,sheetWidth-parallaxScrollingOffset]);const zIndex=Math.round(interpolate(value,[-1,0,1],[0,sheetWidth,0],workletExtrapolationClamp));return{transform:[{translateX:translate}],opacity:interpolate(value,[-1,0,1],[inactiveOpacity,1,inactiveOpacity],workletExtrapolationClamp),zIndex:zIndex};})" };
 let size = size_mod;
 const result = size.fileFinishedImporting("modules/guild_settings/roles/native/GuildSettingsRoleTemplate.tsx");
 
@@ -86,7 +86,7 @@ export default function GuildSettingsRoleTemplate(arg0) {
   closure_7 = undefined;
   c8 = undefined;
   let tmp = closure_17();
-  const _slicedToArray = tmp;
+  _slicedToArray = tmp;
   let tmp2 = importDefault;
   const tmp3 = dependencyMap;
   const tmp4 = useIsWindowLargeDefault();
@@ -126,12 +126,13 @@ export default function GuildSettingsRoleTemplate(arg0) {
       });
     }
   }, items);
+  const CLAMP = _mod1662.Extrapolation.CLAMP;
   let items1 = [closure_18, , , , , ];
   const useCallback = obj.useCallback;
-  items1[1] = _mod1659.interpolate;
+  items1[1] = _mod1662.interpolate;
   items1[2] = tmp10;
   items1[3] = bound;
-  items1[4] = _mod1659.Extrapolation;
+  items1[4] = CLAMP;
   items1[5] = num;
   let c0;
   let c1;
@@ -146,19 +147,19 @@ export default function GuildSettingsRoleTemplate(arg0) {
       let rounded;
       const items = [-c1 + c2, 0, c1 - c2];
       const items1 = [0, c1, 0];
-      const obj = { transform: items2, opacity: _undefined(arg0, [-1, 0, 1], items3, _undefined2.CLAMP), zIndex: rounded };
+      const obj = { transform: items2, opacity: _undefined(arg0, [-1, 0, 1], items3, c3), zIndex: rounded };
       items2 = [{ translateX: _undefined(arg0, [-1, 0, 1], items) }];
       items3 = [c4, 1, c4];
       _undefined(arg0, [-1, 0, 1], items);
-      rounded = Math.round(_undefined(arg0, [-1, 0, 1], items1, _undefined2.CLAMP));
+      rounded = Math.round(_undefined(arg0, [-1, 0, 1], items1, c3));
       return obj;
     }
   }
   let items2 = [tmp17, tmp18, tmp19, tmp20, tmp21];
   GuildSettingsRoleTemplateTsx1.__closure = items2;
-  GuildSettingsRoleTemplateTsx1.__workletHash = 3460011847829;
+  GuildSettingsRoleTemplateTsx1.__workletHash = 12280086769978;
   GuildSettingsRoleTemplateTsx1.__initData = tmp16;
-  let items3 = [tmp10, bound, num];
+  let items3 = [tmp10, bound, num, CLAMP];
   function updateLevel(arg0) {
     const rounded = Math.round(arg0);
     closure_7(rounded);
@@ -172,7 +173,7 @@ export default function GuildSettingsRoleTemplate(arg0) {
   const values = Object.values(closure_10);
   let obj3 = { ref, style: tmp.container, children: items5 };
   let obj4 = { style: tmp.sliderContainer, children: items4 };
-  let obj5 = { accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_14(_modDef8933, obj6) };
+  let obj5 = { accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: closure_14(_modDef9119, obj6) };
   obj6 = { maximumValue: values.length - 1, minimumTrackTintColor: values[value].color, minimumValue: constants.COSMETIC, onSlidingComplete: updateLevel, style: tmp.slider, thumbTintColor: values[value].color, value, accessible: false, accessibilityElementsHidden: true, importantForAccessibility: "no" };
   items4 = [closure_14(ref1, obj5), ];
   let obj7 = {

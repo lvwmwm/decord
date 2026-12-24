@@ -1,10 +1,10 @@
 // Module ID: 2996
 // Function ID: 2997
 // Name: AssetRegistry
-// Dependencies: [1119]
+// Dependencies: [1120]
 
 // Module 2996 (AssetRegistry)
-import AssetRegistry from "AssetRegistry" /* 1119 */;
+import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/.cache/intl/bW9kdWxlcy9wcmVtaXVtL2ZpbGVfdXBsb2Fk", scales: [1], hash: "b8c5b371de663601f49d91d68f57d9fb", name: "hi.messages.b8c5b371de663601f49d91d68f57d9fb.compiled.messages", type: "jsona" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/powerups", scales: [1], hash: "5cff42be8d10b8ed2a823798c82bc963", name: "GuildPowerups.compiled.messages", type: "jsona" });

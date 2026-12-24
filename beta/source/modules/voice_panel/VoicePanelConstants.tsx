@@ -1,11 +1,11 @@
-// Module ID: 11691
-// Function ID: 11692
+// Module ID: 12111
+// Function ID: 12112
 // Name: VoicePanelConstants
-// Dependencies: [1381, 2]
+// Dependencies: [1383, 2]
 // Exports: getAnalyticsNameForVoicePanelMode
 
-// Module 11691 (VoicePanelConstants)
-import PlatformUtils_mod from "PlatformUtils" /* 1381 */;
+// Module 12111 (VoicePanelConstants)
+import PlatformUtils_mod from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 
 const VoicePanelModes = { DISMISSED: "dismissed", PIP: "pip", PANEL: "panel" };

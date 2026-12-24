@@ -1,11 +1,11 @@
-// Module ID: 18234
-// Function ID: 18235
+// Module ID: 18671
+// Function ID: 18672
 // Name: RegistrationUIStore
-// Dependencies: [560, 1265, 2]
+// Dependencies: [560, 1266, 2]
 // Exports: clearRegistrationErrorMessage, doesRegistrationHaveIdentityType, resetRegistration, setRegistrationErrors, setSubmitting, updateRegistrationOptions
 
-// Module 18234 (RegistrationUIStore)
-import react_native from "react-native" /* 1265 */;
+// Module 18671 (RegistrationUIStore)
+import react_native from "react-native" /* 1266 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
@@ -28,7 +28,7 @@ export function clearRegistrationErrorMessage() {
   errors = {};
   const merged = Object.assign(errors.getState().errors);
   delete errors["message"];
-  const obj2 = errors(1265);
+  const obj2 = errors(1266);
   obj2.batchUpdates(() => {
     errors = { errors };
     errors.setState(errors);

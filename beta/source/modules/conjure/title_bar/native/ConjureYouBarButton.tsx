@@ -1,63 +1,76 @@
-// Module ID: 18779
-// Function ID: 18780
+// Module ID: 19186
+// Function ID: 19187
 // Name: ConjureYouBarButton
-// Dependencies: [19, 17245, 21, 5244, 575, 14646, 14630, 1507, 18780, 14639, 10892, 14641, 2]
+// Dependencies: [19, 17668, 21, 5396, 575, 15019, 1510, 19098, 7859, 15030, 15035, 19187, 15028, 11141, 2]
 
-// Module 18779 (ConjureYouBarButton)
+// Module 19186 (ConjureYouBarButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import Link from "Link" /* 1507 */;
-import useConjureWandStatusDefault from "useConjureWandStatus" /* 14630 */;
-import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 14641 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 14646 */;
-import YouBarConstants from "YouBarConstants" /* 17245 */;
-import YouBarButtonDefault from "YouBarButton" /* 18780 */;
+import AnalyticsLocationDefault from "AnalyticsLocation" /* 7859 */;
+import useConjureWandStatusDefault from "useConjureWandStatus" /* 15019 */;
+import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 15030 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 15035 */;
+import YouBarConstants from "YouBarConstants" /* 17668 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19098 */;
+import YouBarButtonDefault from "YouBarButton" /* 19187 */;
 import react from "react" /* 19 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let obj2;
-let tmp5;
-const MagicWandIcon2 = tmp5(10892);
-function confirmUnpin() {
-  confirmConjureYouBarPinDefault(false);
-}
+let tmp2;
+const ConjureWorkingWandDefault = tmp2(15028);
 const YOU_BAR_BUTTON_ICON_SIZE = YouBarConstants.YOU_BAR_BUTTON_ICON_SIZE;
 const jsx = Fragment.jsx;
 let obj = { icon: { width: YOU_BAR_BUTTON_ICON_SIZE, height: YOU_BAR_BUTTON_ICON_SIZE }, badge: obj2 };
 obj2 = { backgroundColor: nativeDefault.colors.BACKGROUND_BRAND };
-let closure_5 = createStyles.createStyles(obj);
+let closure_6 = createStyles.createStyles(obj);
 const memoResult = react.memo(function ConjureYouBarButton(hasNameplate) {
   let accessibilityLabel;
-  let hasBadge;
   let str;
-  let tmp7Result;
+  let tmp9Result;
   let working;
   hasNameplate = hasNameplate.hasNameplate;
   const canUnpin = hasNameplate.canUnpin;
-  const tmp = closure_5();
-  ({ working, hasBadge, accessibilityLabel } = useConjureWandStatusDefault());
-  useConjureWandStatusDefault();
-  const obj = Link;
+  let tmp = closure_6();
+  const tmp4 = useConjureWandStatusDefault();
+  const hasBadge = tmp4.hasBadge;
+  ({ working, accessibilityLabel } = tmp4);
+  let obj = hasBadge(1510);
+  const items = [hasBadge];
   const isFocused = obj.useIsFocused();
+  const items1 = [hasBadge];
+  const callback = react.useCallback(() => {
+    const obj = { location: AnalyticsLocationDefault.YOU_BAR, button: "conjure", hasDotBadge: hasBadge };
+    const tmp = trackNavButtonClickedDefault;
+    tmp(obj);
+    openConjureProjectsSheetDefault();
+  }, items);
+  const callback1 = react.useCallback(() => {
+    const obj = { location: AnalyticsLocationDefault.YOU_BAR, button: "conjure", hasDotBadge: hasBadge, gesture: "long_press" };
+    const tmp = trackNavButtonClickedDefault;
+    tmp(obj);
+    confirmConjureYouBarPinDefault(false);
+  }, items1);
   YouBarButtonDefault;
+  const tmp5 = hasBadge;
   if (working) {
     const obj3 = { size: YOU_BAR_BUTTON_ICON_SIZE, paused: !isFocused };
-    tmp7Result = tmp7(tmp2(14639), obj3);
+    tmp9Result = tmp9(ConjureWorkingWandDefault, obj3);
   } else {
     const obj4 = { size: "custom", style: tmp.icon, color: str };
     str = undefined;
-    const MagicWandIcon = MagicWandIcon2.MagicWandIcon;
+    const MagicWandIcon = tmp5(11141).MagicWandIcon;
     if (hasNameplate) {
       str = "white";
     }
-    tmp7Result = tmp7(MagicWandIcon, obj4);
+    tmp9Result = tmp9(MagicWandIcon, obj4);
   }
-  let tmp11;
+  let tmp13;
   if (canUnpin) {
-    tmp11 = confirmUnpin;
+    tmp13 = callback1;
   }
-  return <tmp8 hasNameplate={hasNameplate} icon={tmp7Result} hasBadge={hasBadge} badgeStyle={tmp.badge} onPress={openConjureProjectsSheetDefault} onLongPress={tmp11} accessibilityLabel={accessibilityLabel} />;
+  return <tmp10 hasNameplate={hasNameplate} icon={tmp9Result} hasBadge={hasBadge} badgeStyle={tmp.badge} onPress={callback} onLongPress={tmp13} accessibilityLabel={accessibilityLabel} />;
 });
 const result = size.fileFinishedImporting("modules/conjure/title_bar/native/ConjureYouBarButton.tsx");
 

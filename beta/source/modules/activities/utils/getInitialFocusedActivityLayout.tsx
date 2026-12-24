@@ -1,16 +1,16 @@
-// Module ID: 14277
-// Function ID: 14278
+// Module ID: 14660
+// Function ID: 14661
 // Name: getInitialFocusedActivityLayout
-// Dependencies: [5437, 8316, 2153, 2]
+// Dependencies: [5580, 8483, 2156, 2]
 // Exports: default
 
-// Module 14277 (getInitialFocusedActivityLayout)
-import ActivityPanelConstants from "ActivityPanelConstants" /* 5437 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
+// Module 14660 (getInitialFocusedActivityLayout)
+import ActivityPanelConstants from "ActivityPanelConstants" /* 5580 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8483 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const EmbeddedActivityFocusedLayout = tmp(2153);
+const EmbeddedActivityFocusedLayout = tmp(2156);
 const FocusedActivityLayouts = ActivityPanelConstants.FocusedActivityLayouts;
 const result = size.fileFinishedImporting("modules/activities/utils/getInitialFocusedActivityLayout.tsx");
 

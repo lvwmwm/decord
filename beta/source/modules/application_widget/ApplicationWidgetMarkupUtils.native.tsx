@@ -1,16 +1,16 @@
-// Module ID: 15100
-// Function ID: 15101
+// Module ID: 15445
+// Function ID: 15446
 // Name: ApplicationWidgetMarkupUtils
-// Dependencies: [6728, 12, 6729, 15101, 5797, 6851, 2]
+// Dependencies: [6891, 12, 6892, 15446, 5958, 7014, 2]
 // Exports: parseApplicationWidgetText, parseApplicationWidgetTextToAST
 
-// Module 15100 (ApplicationWidgetMarkupUtils)
-import MarkupReactRulesDefault from "MarkupReactRules" /* 5797 */;
-import MarkupRulesDefault from "MarkupRules" /* 6729 */;
-import MarkupLiteralImageRuleDefault from "MarkupLiteralImageRule" /* 15101 */;
-import combineMarkupRules from "combineMarkupRules" /* 6728 */;
+// Module 15445 (ApplicationWidgetMarkupUtils)
+import MarkupReactRulesDefault from "MarkupReactRules" /* 5958 */;
+import MarkupRulesDefault from "MarkupRules" /* 6892 */;
+import MarkupLiteralImageRuleDefault from "MarkupLiteralImageRule" /* 15446 */;
+import combineMarkupRules from "combineMarkupRules" /* 6891 */;
 import module_12 from "module_12" /* 12 */;
-import MarkupParser_mod from "markup/MarkupParser" /* 6851 */;
+import MarkupParser_mod from "markup/MarkupParser" /* 7014 */;
 import size from "module_2" /* 2 */;
 
 const items = ["text", "link", "emoji"];
@@ -26,13 +26,13 @@ let closure_1 = MarkupParser.astParserFor(importDefaultResultResult);
 const result = size.fileFinishedImporting("modules/application_widget/ApplicationWidgetMarkupUtils.native.tsx");
 
 export const APPLICATION_WIDGET_TEXT_RULE_KEYS = items;
-export function parseApplicationWidgetText(text, arg1) {
+export function parseApplicationWidgetText(formatResult, arg1) {
   const obj = { allowLinks: true };
   const merged = Object.assign(arg1);
-  return closure_0(text, true, obj);
+  return closure_0(formatResult, true, obj);
 }
-export function parseApplicationWidgetTextToAST(text, arg1) {
+export function parseApplicationWidgetTextToAST(formatResult, arg1) {
   const obj = { allowLinks: true };
   const merged = Object.assign(arg1);
-  return closure_1(text, true, obj);
+  return closure_1(formatResult, true, obj);
 }

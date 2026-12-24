@@ -1,19 +1,19 @@
-// Module ID: 16451
-// Function ID: 16452
+// Module ID: 16892
+// Function ID: 16893
 // Name: providers
-// Dependencies: [5, 7476, 5920, 1071, 2150, 1082, 7690, 7791, 14361, 14364, 7478, 16430, 572, 1108, 7915, 2]
+// Dependencies: [5, 7639, 6081, 1071, 2153, 1082, 7855, 7959, 14744, 14747, 7641, 16871, 572, 1109, 8087, 2]
 
-// Module 16451 (providers)
+// Module 16892 (providers)
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1108 */;
-import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7690 */;
-import RPCErrorDefault from "RPCError" /* 7791 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14361 */;
+import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
+import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7855 */;
+import RPCErrorDefault from "RPCError" /* 7959 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14744 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7476 */;
-import Constants_mod from "Constants" /* 5920 */;
+import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7639 */;
+import Constants_mod from "Constants" /* 6081 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import Constants_mod3 from "Constants" /* 2150 */;
+import Constants_mod3 from "Constants" /* 2153 */;
 import Constants_mod4 from "Constants" /* 1082 */;
 import size from "module_2" /* 2 */;
 
@@ -47,7 +47,7 @@ let value = function _refreshProviderAccessToken() {
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -269,7 +269,7 @@ let closure_11 = _asyncToGenerator(async function(arg0, value) {
       const obj2 = { value, done: true };
       return obj2;
     } else {
-      return { value: "JSON", done: "+95" };
+      return { value: "JSON", done: null };
     }
   } else {
     try {
@@ -298,7 +298,7 @@ let closure_11 = _asyncToGenerator(async function(arg0, value) {
           access_token = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === c3) {
         if (arg0 === 1) {

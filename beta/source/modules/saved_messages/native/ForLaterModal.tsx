@@ -1,22 +1,22 @@
-// Module ID: 11611
-// Function ID: 11612
+// Module ID: 12031
+// Function ID: 12032
 // Name: ForLaterModal
-// Dependencies: [19, 17, 21, 5244, 575, 1634, 1113, 11609, 6892, 9089, 1381, 6885, 5809, 11612, 5411, 10621, 5304, 2]
+// Dependencies: [19, 17, 21, 5396, 575, 1637, 1114, 12029, 7055, 9280, 1383, 7048, 5971, 12032, 5537, 10814, 5429, 2]
 // Exports: default
 
-// Module 11611 (ForLaterModal)
+// Module 12031 (ForLaterModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1634 */;
-import native from "native" /* 5304 */;
-import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5411 */;
-import ModalActionCreatorsDefault from "ModalActionCreators" /* 5809 */;
-import HeaderShared from "HeaderShared" /* 9089 */;
-import ThemedGradientDefault from "ThemedGradient" /* 10621 */;
-import ForLaterScreenDefault from "ForLaterScreen" /* 11612 */;
+import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
+import native from "native" /* 5429 */;
+import useColorThemeBackgroundDefault from "useColorThemeBackground" /* 5537 */;
+import ModalActionCreatorsDefault from "ModalActionCreators" /* 5971 */;
+import HeaderShared from "HeaderShared" /* 9280 */;
+import ThemedGradientDefault from "ThemedGradient" /* 10814 */;
+import ForLaterScreenDefault from "ForLaterScreen" /* 12032 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -40,9 +40,9 @@ function ForLaterModalContent(type) {
   const intl = require("intl").intl;
   const string = intl.string;
   if (type === require("SavedMessagesTypes").SavedMessageSortTypes.REMINDER) {
-    aUXxzT = tmp4(1113).t.aUXxzT;
+    aUXxzT = tmp4(1114).t.aUXxzT;
   } else {
-    aUXxzT = tmp4(1113).t["2pAkDA"];
+    aUXxzT = tmp4(1114).t["2pAkDA"];
   }
   const stringResult = string(aUXxzT);
   _require = stringResult;
@@ -61,7 +61,7 @@ function ForLaterModalContent(type) {
     headerStyle: null,
     headerShadowVisible: false
   };
-  const Header = tmp4(6892).Header;
+  const Header = tmp4(7055).Header;
   num = 0;
   const tmp4Result = require("PlatformUtils");
   const tmp7 = closure_5;

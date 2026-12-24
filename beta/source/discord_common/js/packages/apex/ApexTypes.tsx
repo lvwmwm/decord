@@ -1,10 +1,10 @@
-// Module ID: 1251
-// Function ID: 1252
+// Module ID: 1252
+// Function ID: 1253
 // Name: ApexTypes
-// Dependencies: [1252, 2]
+// Dependencies: [1253, 2]
 
-// Module 1251 (ApexTypes)
-import ExperimentsConstants from "ExperimentsConstants" /* 1252 */;
+// Module 1252 (ApexTypes)
+import ExperimentsConstants from "ExperimentsConstants" /* 1253 */;
 import size from "module_2" /* 2 */;
 
 const obj = { User: 1, [1]: "User", Installation: 2, [2]: "Installation", Guild: 3, [3]: "Guild" };

@@ -1,11 +1,11 @@
-// Module ID: 20411
-// Function ID: 20412
+// Module ID: 20739
+// Function ID: 20740
 // Name: getInAppReportsFeedbackOptions
-// Dependencies: [1113, 2]
+// Dependencies: [1114, 2]
 // Exports: default
 
-// Module 20411 (getInAppReportsFeedbackOptions)
-import intl4 from "intl" /* 1113 */;
+// Module 20739 (getInAppReportsFeedbackOptions)
+import intl4 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 
 const InAppReportsFeedbackReasonOption = { COULD_NOT_FIND: "I couldn't find what I was looking for", CONFUSING_LANGUAGE: "I found the language confusing", OTHER: "Other" };

@@ -1,12 +1,12 @@
-// Module ID: 9635
-// Function ID: 9636
+// Module ID: 9826
+// Function ID: 9827
 // Name: PromotionRecord
-// Dependencies: [1409, 9636, 9684, 1407, 2]
+// Dependencies: [1412, 9827, 9875, 1410, 2]
 
-// Module 9635 (PromotionRecord)
-import FlagUtils from "FlagUtils" /* 1407 */;
-import Record from "Record" /* 1409 */;
-import MarketingComponentRecord from "MarketingComponentRecord" /* 9636 */;
+// Module 9826 (PromotionRecord)
+import FlagUtils from "FlagUtils" /* 1410 */;
+import Record from "Record" /* 1412 */;
+import MarketingComponentRecord from "MarketingComponentRecord" /* 9827 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -263,12 +263,6 @@ class PromotionRecord extends Record {
   }
 }
 const prototype = PromotionRecord.prototype;
-Object.defineProperty(prototype, "isBogo", {
-  get: function isBogo() {
-    return this.promotionType === require("promotions/constants").PromotionTypes.BOGO;
-  },
-  set: undefined
-});
 Object.defineProperty(prototype, "isMarketingMoment", {
   get: function isMarketingMoment() {
     return this.promotionType === require("promotions/constants").PromotionTypes.MARKETING_MOMENT;

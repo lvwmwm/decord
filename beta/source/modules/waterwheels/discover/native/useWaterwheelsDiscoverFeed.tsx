@@ -1,26 +1,26 @@
-// Module ID: 18592
-// Function ID: 18593
+// Module ID: 19036
+// Function ID: 19037
 // Name: useWaterwheelsDiscoverFeed
-// Dependencies: [32, 19, 1248, 8986, 502, 1389, 8999, 8998, 504, 8995, 18593, 18598, 18599, 2]
+// Dependencies: [32, 19, 1249, 9173, 502, 1392, 9186, 9185, 504, 9187, 9182, 19037, 19040, 19041, 2]
 // Exports: default, useWaterwheelsDiscoverInitialRequest
 
-// Module 18592 (useWaterwheelsDiscoverFeed)
-import DiscoverRequestState from "DiscoverRequestState" /* 8995 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 8998 */;
-import useWaterwheelsCardEligibilityDefault from "useWaterwheelsCardEligibility" /* 18593 */;
-import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 18598 */;
-import useWaterwheelsDiscoverGameMetadataDefault from "useWaterwheelsDiscoverGameMetadata" /* 18599 */;
+// Module 19036 (useWaterwheelsDiscoverFeed)
+import DiscoverRequestState from "DiscoverRequestState" /* 9182 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9185 */;
+import useWaterwheelsCardEligibilityDefault from "useWaterwheelsCardEligibility" /* 19037 */;
+import WaterwheelsDiscoverFeedState from "WaterwheelsDiscoverFeedState" /* 19040 */;
+import useWaterwheelsDiscoverGameMetadataDefault from "useWaterwheelsDiscoverGameMetadata" /* 19041 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ApexExperimentStore from "ApexExperimentStore" /* 1248 */;
-import ICYMIStore from "ICYMIStore" /* 8986 */;
+import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
+import ICYMIStore from "ICYMIStore" /* 9173 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import UserStore from "UserStore" /* 1389 */;
-import InterestPickerSessionStore from "InterestPickerSessionStore" /* 8999 */;
+import UserStore from "UserStore" /* 1392 */;
+import InterestPickerSessionStore from "InterestPickerSessionStore" /* 9186 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, dependencyMap, importDefault;
+let _require, dependencyMap, discoverSnapshot, importDefault;
 
 function retryWaterwheelsDiscover() {
   let isPickerOpenResult = InterestPickerSessionStore.isPickerOpen();
@@ -36,52 +36,64 @@ function retryWaterwheelsDiscover() {
 let result = size.fileFinishedImporting("modules/waterwheels/discover/native/useWaterwheelsDiscoverFeed.tsx");
 
 export default function useWaterwheelsDiscoverFeed(arg0) {
-  let EMPTY_DISCOVER_SNAPSHOT;
+  let announcementEnabled;
   let closure_1;
-  let discoverSnapshot;
   let first;
+  let storeSlot;
+  let storeSnapshot;
   let str2;
-  let tmp8;
-  let tmp = EMPTY_DISCOVER_SNAPSHOT;
-  let obj = EMPTY_DISCOVER_SNAPSHOT(504);
+  let tmp10;
+  let tmp19;
+  let tmp = storeSnapshot;
+  let obj = storeSnapshot(504);
   const items = [ICYMIStore, ApexExperimentStore, AuthenticationStore, UserStore];
-  EMPTY_DISCOVER_SNAPSHOT = obj.useStateFromStores(items, () => discoverSnapshot.getDiscoverSnapshot());
+  const stateFromStoresObject = obj.useStateFromStoresObject(items, () => {
+    let obj2;
+    const obj = { storeSnapshot: ICYMIStore.getDiscoverSnapshot(), storeSlot: ICYMIStore.getDiscoverAnnouncementSlot(), announcementEnabled: obj2.getDiscoverAnnouncementEnabled("WaterwheelsDiscoverFeed") };
+    obj2 = storeSnapshot(dependencyMap[9]);
+    return obj;
+  });
+  ({ storeSnapshot, storeSlot, announcementEnabled } = stateFromStoresObject);
   if (!arg0) {
-    EMPTY_DISCOVER_SNAPSHOT = tmp(8995).EMPTY_DISCOVER_SNAPSHOT;
+    storeSnapshot = tmp(9182).EMPTY_DISCOVER_SNAPSHOT;
   }
-  const tmp3 = useWaterwheelsCardEligibilityDefault();
-  importDefault = tmp3;
-  const items1 = [EMPTY_DISCOVER_SNAPSHOT, tmp3];
+  let tmp4 = null;
+  if (arg0) {
+    tmp4 = storeSlot;
+  }
+  const tmp5 = useWaterwheelsCardEligibilityDefault();
+  importDefault = tmp5;
+  const items1 = [storeSnapshot, tmp5];
   const memo = react.useMemo(() => {
     const obj = WaterwheelsDiscoverFeedState;
-    return obj.selectWaterwheelsDiscoverEntries(EMPTY_DISCOVER_SNAPSHOT, (layout) => {
+    return obj.selectWaterwheelsDiscoverEntries(storeSnapshot, (layout) => {
       const tmp = "carousel" !== layout.layout.type && closure_1_1(layout);
       return tmp;
     });
   }, items1);
-  const tmp5 = useWaterwheelsDiscoverGameMetadataDefault(EMPTY_DISCOVER_SNAPSHOT.loadId, memo);
-  [first, tmp8] = react.useState(null);
-  let tmp10 = !tmp9;
-  if (tmp5 || !EMPTY_DISCOVER_SNAPSHOT.hasSnapshot || !arg0) {
-    tmp10 = null != first && first.snapshot === EMPTY_DISCOVER_SNAPSHOT && first.entries === memo;
+  const tmp7 = useWaterwheelsDiscoverGameMetadataDefault(storeSnapshot.loadId, memo);
+  [first, tmp10] = react.useState(null);
+  let tmp12 = !tmp11;
+  if (tmp7 || !storeSnapshot.hasSnapshot || !arg0) {
+    tmp12 = null != first && first.snapshot === storeSnapshot && first.entries === memo && first.slot === tmp4;
   }
-  if (!tmp10) {
-    const obj2 = { snapshot: EMPTY_DISCOVER_SNAPSHOT, entries: memo };
-    tmp8(obj2);
+  if (!tmp12) {
+    let obj2 = { snapshot: storeSnapshot, entries: memo, slot: tmp4 };
+    tmp10(obj2);
   }
-  let tmp13 = EMPTY_DISCOVER_SNAPSHOT;
-  if (!(tmp5 || !EMPTY_DISCOVER_SNAPSHOT.hasSnapshot || !arg0)) {
+  let tmp15 = storeSnapshot;
+  if (!(tmp7 || !storeSnapshot.hasSnapshot || !arg0)) {
     let snapshot;
     if (first != null) {
       snapshot = first.snapshot;
     }
     if (snapshot == null) {
-      snapshot = EMPTY_DISCOVER_SNAPSHOT;
+      snapshot = storeSnapshot;
     }
-    tmp13 = snapshot;
+    tmp15 = snapshot;
   }
   let arr3 = memo;
-  if (!(tmp5 || !EMPTY_DISCOVER_SNAPSHOT.hasSnapshot || !arg0)) {
+  if (!(tmp7 || !storeSnapshot.hasSnapshot || !arg0)) {
     let entries;
     if (first != null) {
       entries = first.entries;
@@ -91,10 +103,24 @@ export default function useWaterwheelsDiscoverFeed(arg0) {
     }
     arr3 = entries;
   }
-  const obj3 = { snapshot: tmp13, entries: arr3, status: str2, retry: retryWaterwheelsDiscover };
-  if (tmp5) {
-    const tmpResult = tmp(18598);
-    str2 = tmpResult.getWaterwheelsDiscoverFeedStatus(tmp13, arr3.length);
+  if (!(tmp7 || !storeSnapshot.hasSnapshot || !arg0)) {
+    let slot;
+    if (first != null) {
+      slot = first.slot;
+    }
+    tmp4 = slot;
+  }
+  const obj3 = { snapshot: tmp15, announcementSlot: tmp19, entries: arr3, status: str2, retry: retryWaterwheelsDiscover };
+  tmp19 = null;
+  if (null != tmp4) {
+    tmp19 = null;
+    if (null != tmp4.announcement === announcementEnabled) {
+      tmp19 = tmp4;
+    }
+  }
+  if (tmp7) {
+    const tmpResult = tmp(19040);
+    str2 = tmpResult.getWaterwheelsDiscoverFeedStatus(tmp15, arr3.length);
   } else {
     str2 = "loading";
     if (null != first) {
@@ -173,7 +199,7 @@ export function useWaterwheelsDiscoverInitialRequest(enabled, visible, snapshot)
           if (!InterestPickerSessionStore.isPickerOpen()) {
             function requestWhenReady() {
               let obj2;
-              const tmp2 = enabled(snapshot[11]);
+              const tmp2 = enabled(snapshot[12]);
               const shouldRequestWaterwheelsDiscover = tmp2.shouldRequestWaterwheelsDiscover;
               const obj = { enabled, visible, snapshot: discoverSnapshot.getDiscoverSnapshot(), hasRequestInFlight: obj2.hasDiscoverRequestInFlight(), isPickerOpen: InterestPickerSessionStore.isPickerOpen() };
               obj2 = visible(snapshot[7]);
@@ -192,7 +218,7 @@ export function useWaterwheelsDiscoverInitialRequest(enabled, visible, snapshot)
             obj3 = ICYMIActionCreatorsDefault;
             const tmp4 = importDefault;
             if (shouldRequestWaterwheelsDiscover(obj2)) {
-              const tmp4Result = tmp4(8998);
+              const tmp4Result = tmp4(9185);
               let dehydrated = tmp4Result.fetchDehydrated();
             }
             return result;

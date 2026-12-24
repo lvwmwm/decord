@@ -1,19 +1,19 @@
-// Module ID: 14632
-// Function ID: 14633
+// Module ID: 15021
+// Function ID: 15022
 // Name: conjureHomeProjectState
-// Dependencies: [1233, 5432, 7807, 5423, 7827, 6184, 4381, 7820, 7821, 504, 10852, 2]
+// Dependencies: [1234, 5575, 7975, 5550, 7995, 6347, 4497, 7988, 7989, 504, 11044, 2]
 // Exports: conjureHomeProjectShowsDraft, conjureHomeProjectState, conjureProjectActivityTimeLabel, conjureProjectStatus, hasConjureUnpublishedChanges, useConjureHomeProjectState, useConjureProjectItemState
 
-// Module 14632 (conjureHomeProjectState)
-import _modDef4381 from "module_4381" /* 4381 */;
-import getTimestampString from "getTimestampString" /* 6184 */;
-import conjureUnread from "conjureUnread" /* 7820 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 10852 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ReadStateStore from "ReadStateStore" /* 5432 */;
-import ConjureChatStore from "ConjureChatStore" /* 7807 */;
-import ConjureProjectStore from "ConjureProjectStore" /* 5423 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7827 */;
+// Module 15021 (conjureHomeProjectState)
+import _modDef4497 from "module_4497" /* 4497 */;
+import getTimestampString from "getTimestampString" /* 6347 */;
+import conjureUnread from "conjureUnread" /* 7988 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11044 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
+import ReadStateStore from "ReadStateStore" /* 5575 */;
+import ConjureChatStore from "ConjureChatStore" /* 7975 */;
+import ConjureProjectStore from "ConjureProjectStore" /* 5550 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7995 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,9 +21,9 @@ const getTimestampStringDefault = getTimestampString;
 let _require, dependencyMap;
 
 let tmp3;
-const conjureProjectMute = tmp3(7821);
+const conjureProjectMute = tmp3(7989);
 function getFullFormatterWithWeeks() {
-  const obj = { weeks: _modDef4381["ArVv/D"] };
+  const obj = { weeks: _modDef4497["ArVv/D"] };
   const obj2 = getTimestampString;
   const merged = Object.assign(obj2.getFullFormatter());
   return obj;
@@ -107,7 +107,7 @@ export function conjureHomeProjectShowsDraft(conjureHomeProjectState, stateFromS
   }
   return tmp;
 }
-export function conjureProjectActivityTimeLabel(project, abbreviated) {
+export function conjureProjectActivityTimeLabel(project, full) {
   let _NaN;
   let getAbbreviatedFormatter;
   if (null != project.updated_at) {
@@ -121,7 +121,7 @@ export function conjureProjectActivityTimeLabel(project, abbreviated) {
   if (!Number.isNaN(_NaN)) {
     const obj = { since: _NaN, getFormatter: getAbbreviatedFormatter, includeWeeks: true };
     const tmp7 = getTimestampStringDefault;
-    if ("full" === abbreviated) {
+    if ("full" === full) {
       getAbbreviatedFormatter = getFullFormatterWithWeeks;
     } else {
       getAbbreviatedFormatter = getTimestampString.getAbbreviatedFormatter;
@@ -170,7 +170,7 @@ export function useConjureProjectItemState(project) {
   }
   const tmp = num > 0;
   let closure_1 = tmp;
-  const obj = id(10852);
+  const obj = id(11044);
   const result = obj.conjureProjectHasBuild(project, null);
   dependencyMap = result;
   let obj2 = id(504);

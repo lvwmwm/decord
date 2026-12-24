@@ -1,25 +1,26 @@
-// Module ID: 11724
-// Function ID: 11725
+// Module ID: 12144
+// Function ID: 12145
 // Name: useSafeAreaBottomKeyboardInfoController
-// Dependencies: [19, 1631, 1381, 1646, 1647, 1503, 1648, 1659, 2023, 1712, 2]
+// Dependencies: [19, 1634, 1383, 1649, 1650, 1506, 1651, 1662, 2026, 1715, 2]
 // Exports: default
 
-// Module 11724 (useSafeAreaBottomKeyboardInfoController)
-import KeyboardStateDebuggingDefault from "KeyboardStateDebugging" /* 2023 */;
+// Module 12144 (useSafeAreaBottomKeyboardInfoController)
+import KeyboardStateDebuggingDefault from "KeyboardStateDebugging" /* 2026 */;
 import react from "react" /* 19 */;
-import MetaQuestUtils_mod from "MetaQuestUtils" /* 1631 */;
+import MetaQuestUtils_mod from "MetaQuestUtils" /* 1634 */;
 import size from "module_2" /* 2 */;
 
 let MetaQuestUtils = MetaQuestUtils_mod;
 MetaQuestUtils = MetaQuestUtils.isMetaQuest();
-let closure_5 = { code: "(function useSafeAreaBottomKeyboardInfoControllerTsx1(e){let[scheduleOnRN,KeyboardStateDebugging,IS_SYSTEM_KEYBOARD_EXTERNAL,keyboardOverlapsCurrentAppEntry,keyboardOpenedHeight]=this.__closure;scheduleOnRN(KeyboardStateDebugging.keyboardControllerWorkletEvent,'onStart',e.height);if(IS_SYSTEM_KEYBOARD_EXTERNAL)return;if(e.height>0&&keyboardOverlapsCurrentAppEntry.get()){keyboardOpenedHeight.set(e.height);}})" };
-let closure_6 = { code: "(function useSafeAreaBottomKeyboardInfoControllerTsx2(e){let[scheduleOnRN,KeyboardStateDebugging,IS_SYSTEM_KEYBOARD_EXTERNAL,keyboardOverlapsCurrentAppEntry,keyboardOpenedHeight]=this.__closure;scheduleOnRN(KeyboardStateDebugging.keyboardControllerWorkletEvent,'onEnd',e.height);if(IS_SYSTEM_KEYBOARD_EXTERNAL)return;if(e.height>0&&keyboardOverlapsCurrentAppEntry.get()){keyboardOpenedHeight.set(e.height);}})" };
+let closure_5 = { code: "(function useSafeAreaBottomKeyboardInfoControllerTsx1(e){let[scheduleOnRN,workletKeyboardStateDebuggingKeyboardControllerWorkletEvent,IS_SYSTEM_KEYBOARD_EXTERNAL,keyboardOverlapsCurrentAppEntry,keyboardOpenedHeight]=this.__closure;scheduleOnRN(workletKeyboardStateDebuggingKeyboardControllerWorkletEvent,'onStart',e.height);if(IS_SYSTEM_KEYBOARD_EXTERNAL)return;if(e.height>0&&keyboardOverlapsCurrentAppEntry.get()){keyboardOpenedHeight.set(e.height);}})" };
+let closure_6 = { code: "(function useSafeAreaBottomKeyboardInfoControllerTsx2(e){let[scheduleOnRN,workletKeyboardStateDebuggingKeyboardControllerWorkletEvent,IS_SYSTEM_KEYBOARD_EXTERNAL,keyboardOverlapsCurrentAppEntry,keyboardOpenedHeight]=this.__closure;scheduleOnRN(workletKeyboardStateDebuggingKeyboardControllerWorkletEvent,'onEnd',e.height);if(IS_SYSTEM_KEYBOARD_EXTERNAL)return;if(e.height>0&&keyboardOverlapsCurrentAppEntry.get()){keyboardOpenedHeight.set(e.height);}})" };
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/channel/useSafeAreaBottomKeyboardInfoController.tsx");
 
 export default function useSafeAreaBottomKeyboardInfoController() {
   let appEntryKey;
   let keyboardOpenOrOpening;
   let keyboardOpenedHeight;
+  let tmp19;
   let tmp20;
   let tmp21;
   let tmp22;
@@ -31,7 +32,6 @@ export default function useSafeAreaBottomKeyboardInfoController() {
   let tmp28;
   let tmp29;
   let tmp30;
-  let tmp31;
   let useSafeAreaBottomKeyboardInfoControllerTsx1;
   let useSafeAreaBottomKeyboardInfoControllerTsx2;
   let tmp = appEntryKey;
@@ -189,50 +189,51 @@ export default function useSafeAreaBottomKeyboardInfoController() {
       };
     }
   }, items);
+  const keyboardControllerWorkletEvent = keyboardOpenedHeight(tmp2[8]).keyboardControllerWorkletEvent;
   const items1 = [closure_5, , , , , ];
   const useKeyboardHandler = tmp(tmp2[6]).useKeyboardHandler;
   items1[1] = tmp(tmp2[9]).scheduleOnRN;
-  items1[2] = keyboardOpenedHeight(tmp2[8]);
+  items1[2] = keyboardControllerWorkletEvent;
   items1[3] = tmp4;
   items1[4] = keyboardOverlapsCurrentAppEntry;
   items1[5] = keyboardOpenedHeight;
-  [tmp20, tmp21, tmp22, tmp23, tmp24, tmp25] = items1;
+  [tmp19, tmp20, tmp21, tmp22, tmp23, tmp24] = items1;
   let obj2 = { onStart: useSafeAreaBottomKeyboardInfoControllerTsx1, onEnd: useSafeAreaBottomKeyboardInfoControllerTsx2 };
   useSafeAreaBottomKeyboardInfoControllerTsx1 = function useSafeAreaBottomKeyboardInfoControllerTsx1(height) {
-    _undefined(_undefined2.keyboardControllerWorkletEvent, "onStart", height.height);
+    _undefined(c1, "onStart", height.height);
     const tmp2 = c2;
     if (!tmp2) {
-      const value = height.height > 0 && _undefined3.get();
+      const value = height.height > 0 && _undefined2.get();
       if (value) {
-        const result = _undefined4.set(height.height);
+        const result = _undefined3.set(height.height);
       }
     }
   };
-  const items2 = [tmp21, tmp22, tmp23, tmp24, tmp25];
+  const items2 = [tmp20, tmp21, tmp22, tmp23, tmp24];
   useSafeAreaBottomKeyboardInfoControllerTsx1.__closure = items2;
-  useSafeAreaBottomKeyboardInfoControllerTsx1.__workletHash = 16041436337775;
-  useSafeAreaBottomKeyboardInfoControllerTsx1.__initData = tmp20;
-  const items3 = [closure_6, tmp(tmp2[9]).scheduleOnRN, keyboardOpenedHeight(tmp2[8]), tmp4, keyboardOverlapsCurrentAppEntry, keyboardOpenedHeight];
+  useSafeAreaBottomKeyboardInfoControllerTsx1.__workletHash = 13090011129344;
+  useSafeAreaBottomKeyboardInfoControllerTsx1.__initData = tmp19;
+  const items3 = [closure_6, tmp(tmp2[9]).scheduleOnRN, keyboardControllerWorkletEvent, tmp4, keyboardOverlapsCurrentAppEntry, keyboardOpenedHeight];
   let c0;
   let c1;
   let c2;
   let c3;
   let c4;
-  [tmp26, tmp27, tmp28, tmp29, tmp30, tmp31] = items3;
+  [tmp25, tmp26, tmp27, tmp28, tmp29, tmp30] = items3;
   useSafeAreaBottomKeyboardInfoControllerTsx2 = function useSafeAreaBottomKeyboardInfoControllerTsx2(height) {
-    _undefined(_undefined2.keyboardControllerWorkletEvent, "onEnd", height.height);
+    _undefined(c1, "onEnd", height.height);
     const tmp2 = c2;
     if (!tmp2) {
-      const value = height.height > 0 && _undefined3.get();
+      const value = height.height > 0 && _undefined2.get();
       if (value) {
-        const result = _undefined4.set(height.height);
+        const result = _undefined3.set(height.height);
       }
     }
   };
-  const items4 = [tmp27, tmp28, tmp29, tmp30, tmp31];
+  const items4 = [tmp26, tmp27, tmp28, tmp29, tmp30];
   useSafeAreaBottomKeyboardInfoControllerTsx2.__closure = items4;
-  useSafeAreaBottomKeyboardInfoControllerTsx2.__workletHash = 7470195563171;
-  useSafeAreaBottomKeyboardInfoControllerTsx2.__initData = tmp26;
+  useSafeAreaBottomKeyboardInfoControllerTsx2.__workletHash = 8653807290988;
+  useSafeAreaBottomKeyboardInfoControllerTsx2.__initData = tmp25;
   useKeyboardHandler(obj2, []);
   return { keyboardOpenOrOpening, keyboardOpenedHeight, keyboardOverlapsCurrentAppEntry };
 };

@@ -1,15 +1,15 @@
-// Module ID: 16988
-// Function ID: 16989
+// Module ID: 17415
+// Function ID: 17416
 // Name: ChangeSpendingLimitFormState
-// Dependencies: [5, 32, 19, 8347, 16890, 504, 6031, 16892, 16989, 8349, 2]
+// Dependencies: [5, 32, 19, 8514, 17321, 504, 6192, 17323, 17416, 8517, 2]
 // Exports: useChangeSpendingLimitFormState
 
-// Module 16988 (ChangeSpendingLimitFormState)
-import SpendingLimitUtils from "SpendingLimitUtils" /* 16892 */;
+// Module 17415 (ChangeSpendingLimitFormState)
+import SpendingLimitUtils from "SpendingLimitUtils" /* 17323 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import FamilyCenterStore from "FamilyCenterStore" /* 8347 */;
+import FamilyCenterStore from "FamilyCenterStore" /* 8514 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -150,7 +150,7 @@ export function useChangeSpendingLimitFormState(teenId, closeChangeSpendingLimit
         const obj2 = { value, done: true };
         return obj2;
       } else {
-        return { value: "JSON", done: "+95" };
+        return { value: "JSON", done: null };
       }
     } else {
       let c3;
@@ -186,7 +186,7 @@ export function useChangeSpendingLimitFormState(teenId, closeChangeSpendingLimit
               }
             }
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
         } else if (1 === c1) {
           c3 = 0;

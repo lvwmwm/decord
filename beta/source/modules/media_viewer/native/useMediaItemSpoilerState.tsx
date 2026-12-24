@@ -1,13 +1,13 @@
-// Module ID: 14787
-// Function ID: 14788
+// Module ID: 15178
+// Function ID: 15179
 // Name: useMediaItemSpoilerState
-// Dependencies: [32, 19, 8920, 1659, 5788, 1188, 1712, 2]
+// Dependencies: [32, 19, 9106, 1662, 5949, 1189, 1715, 2]
 // Exports: useMediaItemSpoilerState
 
-// Module 14787 (useMediaItemSpoilerState)
-import native from "native" /* 1188 */;
-import _mod1712 from "module_1712" /* 1712 */;
-import timing_timing from "timing/timing" /* 5788 */;
+// Module 15178 (useMediaItemSpoilerState)
+import native from "native" /* 1189 */;
+import _mod1715 from "module_1715" /* 1715 */;
+import timing_timing from "timing/timing" /* 5949 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -25,11 +25,11 @@ export function useMediaItemSpoilerState(index) {
   let tmp5;
   let tmp9;
   const tmp = mediaItemHasSpoiler;
-  let obj = mediaItemHasSpoiler(8920);
+  let obj = mediaItemHasSpoiler(9106);
   mediaItemHasSpoiler = obj.useMediaItemHasSpoiler(index);
   const tmp4 = sharedValue(react.useState(mediaItemHasSpoiler), 2);
   [tmp5, dependencyMap] = tmp4;
-  const tmp6 = mediaItemHasSpoiler(1659);
+  const tmp6 = mediaItemHasSpoiler(1662);
   let num = 0;
   const useSharedValue = tmp6.useSharedValue;
   const obj2 = react;
@@ -52,7 +52,7 @@ export function useMediaItemSpoilerState(index) {
     }
     const items = [closure_4, , , ];
     const obj = { duration: 200, easing: native.STANDARD_EASING };
-    items[1] = _mod1712.scheduleOnRN;
+    items[1] = _mod1715.scheduleOnRN;
     items[2] = dependencyMap;
     items[3] = mediaItemHasSpoiler;
     let c0;
@@ -80,7 +80,7 @@ export function useMediaItemSpoilerState(index) {
   useMediaItemSpoilerStateTsx2.__workletHash = 9056847135964;
   useMediaItemSpoilerStateTsx2.__initData = tmp9;
   const items3 = [tmp5, ];
-  const tmpResult = tmp(1659);
+  const tmpResult = tmp(1662);
   items3[1] = tmpResult.useAnimatedStyle(useMediaItemSpoilerStateTsx2);
   return items3;
 }

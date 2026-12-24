@@ -1,20 +1,19 @@
-// Module ID: 20434
-// Function ID: 20435
+// Module ID: 20762
+// Function ID: 20763
 // Name: InteractionModalManager
-// Dependencies: [5, 2171, 8436, 1071, 6177, 20435, 2125, 1258, 5119, 1244, 20436, 16522, 5436, 20439, 7620, 2]
+// Dependencies: [5, 8606, 1071, 20763, 2128, 1259, 20764, 16951, 5579, 20767, 7783, 2]
 
-// Module 20434 (InteractionModalManager)
+// Module 20762 (InteractionModalManager)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16522 */;
-import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 20436 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import isPostMessageDisconnectDefault from "isPostMessageDisconnect" /* 16951 */;
+import openInteractionIframeModalDefault from "openInteractionIframeModal" /* 20764 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ApplicationStore from "ApplicationStore" /* 2171 */;
-import InteractionStore from "InteractionStore" /* 8436 */;
-import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7620 */;
+import InteractionStore from "InteractionStore" /* 8606 */;
+import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7783 */;
 import size from "module_2" /* 2 */;
 
-let closure_2, data, iFrameModal, interactionDebugContext;
+let closure_1, closure_2, iFrameModal;
 
 let obj = function _handleInteractionModalCreate() {
   let paths;
@@ -23,62 +22,16 @@ let obj = function _handleInteractionModalCreate() {
     let c3 = 0;
     let c4 = 0;
     return (async (arg0, value) => {
-      function getInteractionModalDebugData(interactionId) {
-        let applicationId;
-        let components;
-        let interactionType;
-        let messageId;
-        let tmp11;
-        let tmp9;
-        interactionDebugContext = interactionDebugContext.getInteractionDebugContext(interactionId.nonce);
-        data = undefined;
-        if (interactionDebugContext != null) {
-          data = interactionDebugContext.interaction.data;
-        }
-        obj = { interactionId: interactionId.id, nonce: interactionId.nonce, channelId: interactionId.channelId, applicationId: interactionId.application.id, hasApplicationRecord: null != application.getApplication(interactionId.application.id), hasActionApplicationBot: null != interactionId.application.bot, componentCount: interactionId.components.length, componentTypes: components.map((type) => type.type), sourceInteractionType: interactionType, sourceApplicationId: applicationId, sourceMessageId: messageId, hasSourceCustomId: tmp9, hasSourceComponentId: tmp11 };
-        components = interactionId.components;
-        interactionType = undefined;
-        if (data != null) {
-          interactionType = data.interactionType;
-        }
-        applicationId = undefined;
-        if (data != null) {
-          applicationId = data.applicationId;
-        }
-        messageId = undefined;
-        if (interactionDebugContext != null) {
-          messageId = interactionDebugContext.messageId;
-        }
-        let interactionType1;
-        if (data != null) {
-          interactionType1 = data.interactionType;
-        }
-        tmp9 = undefined;
-        const tmp7 = closure_1_0;
-        const tmp8 = closure_1_2;
-        if (interactionType1 === closure_1_0(closure_1_2[4]).InteractionTypes.MESSAGE_COMPONENT) {
-          tmp9 = null != data.customId;
-        }
-        let interactionType2;
-        if (data != null) {
-          interactionType2 = data.interactionType;
-        }
-        tmp11 = undefined;
-        if (interactionType2 === tmp7(tmp8[4]).InteractionTypes.MESSAGE_COMPONENT) {
-          tmp11 = null != data.componentId;
-        }
-        return obj;
-      }
       if (c4 === 2) {
         c4 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp4 === 3) {
+      } else if (tmp3 === 3) {
         if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
           return { value, done: true };
         } else {
-          return { value: "JSON", done: "+95" };
+          return { value: "JSON", done: null };
         }
       } else {
         try {
@@ -91,11 +44,11 @@ let obj = function _handleInteractionModalCreate() {
               c4 = 3;
               return { value, done: true };
             } else {
-              closure_2 = tmp;
-              data = undefined;
+              closure_2 = tmp4;
+              closure_1 = tmp;
               c3 = 1;
               c4 = 1;
-              const obj4 = { value: require("asyncRequire")(paths[5], paths.paths), done: false };
+              const obj4 = { value: require("asyncRequire")(paths[3], paths.paths), done: false };
               return obj4;
             }
           } else if (arg0 === 1) {
@@ -107,25 +60,14 @@ let obj = function _handleInteractionModalCreate() {
           } else {
             value.openInteractionModal(application);
             const obj6 = { type: "interaction_modal", application_id: application.application.id };
-            const obj7 = closure_130_1(closure_130_2[7]);
-            obj7.track(closure_130_6.OPEN_MODAL, obj6);
-            const AndroidPullModeRenderingExperiment = closure_130_0(closure_130_2[8]).AndroidPullModeRenderingExperiment;
-            if (AndroidPullModeRenderingExperiment.getCurrentConfig().treatmentId >= 2) {
-              let tmp7 = closure_2;
-              let tmp8 = application;
-              data = getInteractionModalDebugData(application);
-              let tmp9 = closure_130_1;
-              obj = closure_130_1(closure_130_2[9]);
-              let tmp11 = data;
-              const obj8 = { category: "interaction_modal", message: "Interaction modal opened", data };
-              obj.addBreadcrumb(obj8);
-            }
+            obj = closure_130_1(closure_130_2[5]);
+            obj.track(closure_130_5.OPEN_MODAL, obj6);
             c4 = 3;
-            return { value: "JSON", done: "+95" };
+            return { value: "JSON", done: null };
           }
-        } catch (tmp18) {
+        } catch (tmp19) {
           c4 = 3;
-          throw tmp18;
+          throw tmp19;
         }
       }
     })();
@@ -142,7 +84,7 @@ class InteractionModalManager extends AutomaticLifecycleManager {
     applyArgumentsResult.actions = {
       INTERACTION_MODAL_CREATE(arg0) {
         function handleInteractionModalCreate() {
-          return closure_1_8(...arguments);
+          return closure_1_7(...arguments);
         }
         !handleInteractionModalCreate(arg0);
       },
@@ -166,23 +108,25 @@ class InteractionModalManager extends AutomaticLifecycleManager {
         obj.track(AnalyticEvents.MODAL_DISMISSED, obj2);
         tmp.iframeModalOpenTimeMs = undefined;
       },
-      RPC_APP_DISCONNECTED(context) {
+      RPC_APP_DISCONNECTED(reason) {
         iFrameModal = iFrameModal.getIFrameModal();
-        if (null != iFrameModal) {
-          const tmp7 = importDefault;
-          if (isPostMessageDisconnectDefault(context)) {
-            context = context.context;
-            let tmp3 = context.surface.type === require("EmbeddedSurfaceType").EmbeddedSurfaceType.INTERACTION_MODAL;
-            if (tmp3) {
-              const launch = context.launch;
-              let interactionId;
-              if (launch != null) {
-                interactionId = launch.interactionId;
+        if (null != reason.reason) {
+          if (null != iFrameModal) {
+            const tmp6 = importDefault;
+            if (isPostMessageDisconnectDefault(reason)) {
+              const context = reason.context;
+              let tmp3 = context.surface.type === require("EmbeddedSurfaceType").EmbeddedSurfaceType.INTERACTION_MODAL;
+              if (tmp3) {
+                const launch = context.launch;
+                let interactionId;
+                if (launch != null) {
+                  interactionId = launch.interactionId;
+                }
+                tmp3 = interactionId === iFrameModal.interactionId;
               }
-              tmp3 = interactionId === iFrameModal.interactionId;
-            }
-            if (tmp3) {
-              tmp7(dependencyMap[13])(iFrameModal.applicationId, iFrameModal.modalKey);
+              if (tmp3) {
+                tmp6(dependencyMap[9])(iFrameModal.applicationId, iFrameModal.modalKey);
+              }
             }
           }
         }

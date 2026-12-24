@@ -1,38 +1,39 @@
-// Module ID: 17344
-// Function ID: 17345
+// Module ID: 17770
+// Function ID: 17771
 // Name: QuestDockContentExpanded
-// Dependencies: [19, 17, 6106, 17242, 21, 5244, 17243, 11722, 1659, 17241, 5773, 2]
+// Dependencies: [19, 17, 6269, 17665, 21, 5396, 17666, 12142, 1662, 17664, 5934, 2]
 
-// Module 17344 (QuestDockContentExpanded)
+// Module 17770 (QuestDockContentExpanded)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import _mod1659 from "module_1659" /* 1659 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import QuestConstants from "QuestConstants" /* 6106 */;
-import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 11722 */;
-import QuestDockUtils from "QuestDockUtils" /* 17241 */;
-import QuestDockConstants from "QuestDockConstants" /* 17242 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17243 */;
+import _mod1662 from "module_1662" /* 1662 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import QuestConstants from "QuestConstants" /* 6269 */;
+import useSafeAreaInsetsSharedValueDefault from "useSafeAreaInsetsSharedValue" /* 12142 */;
+import QuestDockUtils from "QuestDockUtils" /* 17664 */;
+import QuestDockConstants from "QuestDockConstants" /* 17665 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17666 */;
 import react from "react" /* 19 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size_mod from "module_2" /* 2 */;
 
 let maxHeight, num, obj1, obj3, tmp2, tmp3, width, width2, width3;
 
 let obj2;
 let tmp4;
-const _modDef1659 = tmp4(1659);
+const _modDef1662 = tmp4(1662);
 const StyleSheet = react_native.StyleSheet;
 const QuestDockMode = QuestConstants.QuestDockMode;
-let closure_5 = QuestDockConstants.QUEST_DOCK_MODE_CHANGE_PHYSICS;
+let closure_4 = QuestDockConstants.QUEST_DOCK_MODE_CHANGE_PHYSICS;
 const jsx = Fragment.jsx;
+const EXPANDED = QuestDockMode.EXPANDED;
 let createStyles = createStyles_mod;
 let obj = { wrapper: obj2 };
 obj2 = { bottom: undefined, display: "flex", zIndex: 1 };
 createStyles = createStyles.createStyles;
 const merged = Object.assign(StyleSheet.absoluteFillObject);
 let closure_7 = createStyles(obj);
-const constants = { code: "(function QuestDockContentExpandedTsx1(){let[expandedHeightMode,getQuestDockExpandedHeightLimits,windowDimensions,safeArea,expandedHeight,getQuestDockExpandedWidth,withSpring,activeQuestDockMode,QuestDockMode,QUEST_DOCK_MODE_CHANGE_PHYSICS,questDockWrapperSpecs]=this.__closure;return{height:expandedHeightMode==='content'?undefined:getQuestDockExpandedHeightLimits(windowDimensions.get().height,safeArea.get().top,expandedHeight).maxHeight,width:getQuestDockExpandedWidth(windowDimensions.get().width,safeArea.get().left,safeArea.get().right),opacity:withSpring(activeQuestDockMode.get()===QuestDockMode.EXPANDED?1:0,QUEST_DOCK_MODE_CHANGE_PHYSICS),transform:[{translateX:withSpring((questDockWrapperSpecs.get().width-getQuestDockExpandedWidth(windowDimensions.get().width,safeArea.get().left,safeArea.get().right))/2,QUEST_DOCK_MODE_CHANGE_PHYSICS)}]};})" };
+let closure_8 = { code: "(function QuestDockContentExpandedTsx1(){let[expandedHeightMode,getQuestDockExpandedHeightLimits,windowDimensions,safeArea,expandedHeight,getQuestDockExpandedWidth,withSpring,activeQuestDockMode,QUEST_DOCK_MODE_EXPANDED,QUEST_DOCK_MODE_CHANGE_PHYSICS,questDockWrapperSpecs]=this.__closure;return{height:expandedHeightMode==='content'?undefined:getQuestDockExpandedHeightLimits(windowDimensions.get().height,safeArea.get().top,expandedHeight).maxHeight,width:getQuestDockExpandedWidth(windowDimensions.get().width,safeArea.get().left,safeArea.get().right),opacity:withSpring(activeQuestDockMode.get()===QUEST_DOCK_MODE_EXPANDED?1:0,QUEST_DOCK_MODE_CHANGE_PHYSICS),transform:[{translateX:withSpring((questDockWrapperSpecs.get().width-getQuestDockExpandedWidth(windowDimensions.get().width,safeArea.get().left,safeArea.get().right))/2,QUEST_DOCK_MODE_CHANGE_PHYSICS)}]};})" };
 const memoResult = react.memo(function QuestDockContentExpanded(arg0) {
   let activeQuestDockMode;
   let children;
@@ -57,8 +58,8 @@ const memoResult = react.memo(function QuestDockContentExpanded(arg0) {
   const context = react.useContext(QuestDockGestureContext.QuestDockGestureContext);
   ({ activeQuestDockMode, questDockWrapperSpecs, windowDimensions } = context);
   const tmp5 = useSafeAreaInsetsSharedValueDefault();
-  let tmp6 = _mod1659;
-  let items = [constants, expandedHeightMode, , , , , , , , , , ];
+  let tmp6 = _mod1662;
+  let items = [closure_8, expandedHeightMode, , , , , , , , , , ];
   const useAnimatedStyle = tmp6.useAnimatedStyle;
   items[2] = QuestDockUtils.getQuestDockExpandedHeightLimits;
   items[3] = windowDimensions;
@@ -67,8 +68,8 @@ const memoResult = react.memo(function QuestDockContentExpanded(arg0) {
   items[6] = QuestDockUtils.getQuestDockExpandedWidth;
   items[7] = spring_spring.withSpring;
   items[8] = activeQuestDockMode;
-  items[9] = QuestDockMode;
-  items[10] = closure_5;
+  items[9] = EXPANDED;
+  items[10] = closure_4;
   items[11] = questDockWrapperSpecs;
   let c0;
   let c1;
@@ -100,7 +101,7 @@ const memoResult = react.memo(function QuestDockContentExpanded(arg0) {
       size.width = closure_5(width, closure_3.get().left, closure_3.get().right);
       tmp7 = closure_6;
       num = 0;
-      if (closure_7.get() === closure_8.EXPANDED) {
+      if (closure_7.get() === closure_8) {
         num = 1;
       }
       size.opacity = tmp7(num, closure_9);
@@ -116,11 +117,11 @@ const memoResult = react.memo(function QuestDockContentExpanded(arg0) {
   }
   const items1 = [tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18];
   QuestDockContentExpandedTsx1.__closure = items1;
-  QuestDockContentExpandedTsx1.__workletHash = 5435658496809;
+  QuestDockContentExpandedTsx1.__workletHash = 15917903711840;
   QuestDockContentExpandedTsx1.__initData = tmp7;
   const animatedStyle = useAnimatedStyle(QuestDockContentExpandedTsx1);
   const items2 = [tmp.wrapper, animatedStyle];
-  return jsx(_modDef1659.View, { pointerEvents: "box-none", style: items2, children });
+  return jsx(_modDef1662.View, { pointerEvents: "box-none", style: items2, children });
 });
 let size = size_mod;
 const result = size.fileFinishedImporting("modules/quests/native/QuestDock/QuestDockContentExpanded.tsx");

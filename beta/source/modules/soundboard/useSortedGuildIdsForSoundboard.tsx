@@ -1,17 +1,17 @@
-// Module ID: 18861
-// Function ID: 18862
+// Module ID: 19265
+// Function ID: 19266
 // Name: useSortedGuildIdsForSoundboard
-// Dependencies: [19, 5176, 6097, 1389, 1071, 1082, 563, 2180, 2]
+// Dependencies: [19, 5328, 6260, 1392, 1071, 1082, 563, 2183, 2]
 // Exports: useSortedGuildIdsForSoundboard
 
-// Module 18861 (useSortedGuildIdsForSoundboard)
+// Module 19265 (useSortedGuildIdsForSoundboard)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
-import PremiumUtilsDefault from "PremiumUtils" /* 2180 */;
+import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
 import react from "react" /* 19 */;
-import PermissionStore from "PermissionStore" /* 5176 */;
-import SortedGuildStore from "SortedGuildStore" /* 6097 */;
-import UserStore from "UserStore" /* 1389 */;
+import PermissionStore from "PermissionStore" /* 5328 */;
+import SortedGuildStore from "SortedGuildStore" /* 6260 */;
+import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

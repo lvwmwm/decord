@@ -1,13 +1,13 @@
-// Module ID: 18808
-// Function ID: 18809
+// Module ID: 19215
+// Function ID: 19216
 // Name: trackVoicePanelTabOpened
-// Dependencies: [5432, 1071, 1258, 2]
+// Dependencies: [5575, 1071, 1259, 2]
 // Exports: default
 
-// Module 18808 (trackVoicePanelTabOpened)
+// Module 19215 (trackVoicePanelTabOpened)
 import Constants from "Constants" /* 1071 */;
-import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1258 */;
-import ReadStateStore from "ReadStateStore" /* 5432 */;
+import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
+import ReadStateStore from "ReadStateStore" /* 5575 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

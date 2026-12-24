@@ -1,20 +1,20 @@
-// Module ID: 13226
-// Function ID: 13227
+// Module ID: 13679
+// Function ID: 13680
 // Name: application_commands/ApplicationCommandUtils
-// Dependencies: [8282, 8289, 6730, 1416, 13227, 13228, 8316, 2113, 11489, 11494, 9988, 2]
+// Dependencies: [8447, 8454, 6893, 1419, 13680, 13681, 8483, 2116, 11909, 11914, 10179, 2]
 // Exports: getApplicationCommandsIconSource, openCommandAttachmentPreview
 
-// Module 13226 (application_commands/ApplicationCommandUtils)
-import AvatarUtilsDefault from "AvatarUtils" /* 1416 */;
-import AssetRegistryDefault from "AssetRegistry" /* 2113 */;
-import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6730 */;
-import DraftStore from "DraftStore" /* 8282 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8316 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 9988 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11489 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13227 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 13228 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8289 */;
+// Module 13679 (application_commands/ApplicationCommandUtils)
+import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
+import AssetRegistryDefault from "AssetRegistry" /* 2116 */;
+import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6893 */;
+import DraftStore from "DraftStore" /* 8447 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8483 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10179 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11909 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13680 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 13681 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8454 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

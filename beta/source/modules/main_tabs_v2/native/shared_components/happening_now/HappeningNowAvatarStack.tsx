@@ -1,21 +1,21 @@
-// Module ID: 18387
-// Function ID: 18388
+// Module ID: 18816
+// Function ID: 18817
 // Name: HappeningNowAvatarStack
-// Dependencies: [32, 19, 17, 2196, 15557, 21, 5244, 575, 1188, 1659, 563, 5773, 1712, 8843, 5762, 2031, 18388, 2]
+// Dependencies: [32, 19, 17, 2199, 15985, 21, 5396, 575, 1189, 1662, 563, 5934, 1715, 9029, 5923, 2034, 18817, 2]
 // Exports: HappeningNowAvatarStack
 
-// Module 18387 (HappeningNowAvatarStack)
+// Module 18816 (HappeningNowAvatarStack)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import native from "native" /* 1188 */;
-import spring_spring from "spring/spring" /* 5773 */;
-import ClipView from "ClipView" /* 8843 */;
-import ChannelAnimationConstants from "ChannelAnimationConstants" /* 15557 */;
+import native from "native" /* 1189 */;
+import spring_spring from "spring/spring" /* 5934 */;
+import ClipView from "ClipView" /* 9029 */;
+import ChannelAnimationConstants from "ChannelAnimationConstants" /* 15985 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import LocaleStore_mod from "LocaleStore" /* 2196 */;
+import LocaleStore_mod from "LocaleStore" /* 2199 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles from "createStyles" /* 5244 */;
+import createStyles from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -25,7 +25,7 @@ let set;
 let c9;
 let metroImportAll;
 let tmp2;
-const _mod1712 = tmp2(1712);
+const _mod1715 = tmp2(1715);
 let View = react_native.View;
 let LocaleStore = LocaleStore_mod;
 const CHANNEL_SPRING_CONFIG = ChannelAnimationConstants.CHANNEL_SPRING_CONFIG;
@@ -42,7 +42,7 @@ let closure_11 = createStyles.createStyles((arg0, marginLeft) => {
 });
 let closure_12 = { code: "(function HappeningNowAvatarStackTsx1(){let[interpolate,typingValue,ELLIPSIS_WIDTH]=this.__closure;return{opacity:interpolate(typingValue.get(),[0,1],[0,1]),width:interpolate(typingValue.get(),[0,1],[0,ELLIPSIS_WIDTH])};})" };
 let closure_13 = { code: "(function HappeningNowAvatarStackTsx2(finished){let[scheduleOnRN,setRenderComponents,isTyping]=this.__closure;if(!finished)return;scheduleOnRN(setRenderComponents,isTyping);})" };
-let closure_14 = { code: "(function HappeningNowAvatarStackTsx3(){let[isStage,extraUsers,avatars,AVATAR_SIZE_MAP,avatarSize,avatarOverlap,withSpring,SPRING_CONFIG]=this.__closure;const hasExtraBubble=!isStage&&extraUsers>0;const numBubbles=avatars.length+(hasExtraBubble?1:0);const width=numBubbles>0?numBubbles*AVATAR_SIZE_MAP[avatarSize]-(numBubbles-1)*avatarOverlap:0;return{width:withSpring(width,SPRING_CONFIG),marginRight:numBubbles===0?0:4};})" };
+let closure_14 = { code: "(function HappeningNowAvatarStackTsx3(){let[isStage,extraUsers,workletAvatarsLength,AVATAR_SIZE_MAP,avatarSize,avatarOverlap,withSpring,SPRING_CONFIG]=this.__closure;const hasExtraBubble=!isStage&&extraUsers>0;const numBubbles=workletAvatarsLength+(hasExtraBubble?1:0);const width=numBubbles>0?numBubbles*AVATAR_SIZE_MAP[avatarSize]-(numBubbles-1)*avatarOverlap:0;return{width:withSpring(width,SPRING_CONFIG),marginRight:numBubbles===0?0:4};})" };
 let result = size.fileFinishedImporting("modules/main_tabs_v2/native/shared_components/happening_now/HappeningNowAvatarStack.tsx");
 
 export function HappeningNowAvatarStack(userLimit) {
@@ -64,6 +64,7 @@ export function HappeningNowAvatarStack(userLimit) {
   let tmp13;
   let tmp14;
   let tmp15;
+  let tmp20;
   let tmp21;
   let tmp22;
   let tmp23;
@@ -72,9 +73,8 @@ export function HappeningNowAvatarStack(userLimit) {
   let tmp26;
   let tmp27;
   let tmp28;
-  let tmp29;
-  let tmp34Result2;
-  let tmp36;
+  let tmp33Result2;
+  let tmp35;
   let tmp5;
   let tmp6Result7;
   let userCount;
@@ -114,7 +114,7 @@ export function HappeningNowAvatarStack(userLimit) {
   [tmp5, c7] = tmp4;
   let tmp6 = require;
   let tmp7 = isStage;
-  const tmp8 = require("module_1659");
+  const tmp8 = require("module_1662");
   let num4 = 0;
   const useSharedValue = tmp8.useSharedValue;
   if (isTyping) {
@@ -160,7 +160,7 @@ export function HappeningNowAvatarStack(userLimit) {
     if (isTyping) {
       num = 1;
     }
-    const items = [closure_13, _mod1712.scheduleOnRN, c7, tmp5];
+    const items = [closure_13, _mod1715.scheduleOnRN, c7, tmp5];
     let c0;
     let c1;
     let c2;
@@ -216,7 +216,8 @@ export function HappeningNowAvatarStack(userLimit) {
     }
     return metroImportAll(tmp7, obj2, user.id);
   });
-  const items4 = [closure_14, isStage, diff, mapped, , , , , ];
+  const items4 = [closure_14, isStage, diff, mapped.length, , , , , ];
+  const length = mapped.length;
   const useAnimatedStyle2 = tmp6(tmp7[9]).useAnimatedStyle;
   tmp6(tmp7[9]);
   items4[4] = tmp6(tmp7[8]).AVATAR_SIZE_MAP;
@@ -232,24 +233,24 @@ export function HappeningNowAvatarStack(userLimit) {
   let c5;
   let c6;
   c7 = undefined;
-  [tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29] = items4;
+  [tmp20, tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28] = items4;
   class HappeningNowAvatarStackTsx3 {
     constructor() {
       let num4;
       let num = 0;
-      const length = _undefined.length;
+      const tmp = c2;
       if (!c0) {
         num = 0;
         if (c1 > 0) {
           num = 1;
         }
       }
-      const sum = length + num;
+      const sum = tmp + num;
       num2 = 0;
       if (sum > 0) {
-        num2 = sum * _undefined2[c4] - (sum - 1) * c5;
+        num2 = sum * _undefined[c4] - (sum - 1) * c5;
       }
-      const obj = { width: _undefined3(num2, c7), marginRight: num4 };
+      const obj = { width: _undefined2(num2, c7), marginRight: num4 };
       num4 = 4;
       if (0 === sum) {
         num4 = 0;
@@ -257,10 +258,10 @@ export function HappeningNowAvatarStack(userLimit) {
       return obj;
     }
   }
-  const items5 = [tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28, tmp29];
+  const items5 = [tmp21, tmp22, tmp23, tmp24, tmp25, tmp26, tmp27, tmp28];
   HappeningNowAvatarStackTsx3.__closure = items5;
-  HappeningNowAvatarStackTsx3.__workletHash = 14791568232776;
-  HappeningNowAvatarStackTsx3.__initData = tmp21;
+  HappeningNowAvatarStackTsx3.__workletHash = 8494036567706;
+  HappeningNowAvatarStackTsx3.__initData = tmp20;
   const animatedStyle2 = useAnimatedStyle2(HappeningNowAvatarStackTsx3);
   let obj2 = { style: null, children: null };
   if (isStage) {
@@ -274,7 +275,7 @@ export function HappeningNowAvatarStack(userLimit) {
     tmp6Result7 = tmp6(tmp7[15]);
     items8[1] = sharedValue(Text2, obj4);
     obj2.children = items8;
-    tmp36 = obj2;
+    tmp35 = obj2;
   } else {
     const items9 = [tmp3.avatarStack, style];
     obj2.style = items9;
@@ -283,8 +284,8 @@ export function HappeningNowAvatarStack(userLimit) {
     const obj6 = { style: tmp3.avatars, children: mapped };
     View = isTyping(tmp7[9]).View;
     items11 = [sharedValue(num3, obj6), ];
-    let tmp34Result = null;
-    const tmp33 = isTyping;
+    let tmp33Result = null;
+    const tmp32 = isTyping;
     if (diff > 0) {
       const obj7 = { style: tmp3.userCounter, children: substr(Text, obj8) };
       obj8 = { color: "text-default", variant: "footnote/semibold", allowFontScaling: false, children: items12 };
@@ -292,23 +293,23 @@ export function HappeningNowAvatarStack(userLimit) {
       items12 = ["+"];
       const tmp6Result8 = tmp6(tmp7[15]);
       items12[1] = tmp6Result8.humanizeValue(diff, stateFromStores);
-      tmp34Result = tmp34(tmp32, obj7);
+      tmp33Result = tmp33(tmp31, obj7);
     }
-    items11[1] = tmp34Result;
+    items11[1] = tmp33Result;
     const items13 = [substr(View, obj5), ];
-    if (!tmp34Result2) {
-      tmp34Result2 = isTyping;
+    if (!tmp33Result2) {
+      tmp33Result2 = isTyping;
     }
-    if (tmp34Result2) {
+    if (tmp33Result2) {
       const obj9 = { style: items14, children: sharedValue(tmp6(tmp7[16]).TypingIndicator, obj10) };
       items14 = [tmp3.ellipsisWrapper, animatedStyle];
-      const View2 = tmp33(tmp7[9]).View;
+      const View2 = tmp32(tmp7[9]).View;
       obj10 = { style: tmp3.ellipsisBorder };
-      tmp34Result2 = tmp34(View2, obj9);
+      tmp33Result2 = tmp33(View2, obj9);
     }
-    items13[1] = tmp34Result2;
+    items13[1] = tmp33Result2;
     obj2.children = items13;
-    tmp36 = obj2;
+    tmp35 = obj2;
   }
-  return substr(num3, tmp36);
+  return substr(num3, tmp35);
 }

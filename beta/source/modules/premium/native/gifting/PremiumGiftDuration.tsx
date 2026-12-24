@@ -1,21 +1,21 @@
-// Module ID: 13988
-// Function ID: 13989
+// Module ID: 14361
+// Function ID: 14362
 // Name: PremiumGiftDuration
-// Dependencies: [19, 17, 1391, 21, 5244, 575, 10481, 6857, 8255, 10508, 5305, 5762, 1113, 2]
+// Dependencies: [19, 17, 1394, 21, 5396, 575, 10675, 7020, 8420, 10701, 5430, 5923, 1114, 2]
 // Exports: default
 
-// Module 13988 (PremiumGiftDuration)
+// Module 14361 (PremiumGiftDuration)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import intl4 from "intl" /* 1113 */;
-import react_native2 from "react-native" /* 5305 */;
-import Text_Text from "Text/Text" /* 5762 */;
-import NativeGiftContext from "NativeGiftContext" /* 10481 */;
-import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10508 */;
+import intl4 from "intl" /* 1114 */;
+import react_native2 from "react-native" /* 5430 */;
+import Text_Text from "Text/Text" /* 5923 */;
+import NativeGiftContext from "NativeGiftContext" /* 10675 */;
+import usePremiumProductPricingStringDefault from "usePremiumProductPricingString" /* 10701 */;
 import react from "react" /* 19 */;
-import PremiumConstants from "PremiumConstants" /* 1391 */;
+import PremiumConstants from "PremiumConstants" /* 1394 */;
 import Fragment from "Fragment" /* 21 */;
-import createStyles_mod from "createStyles" /* 5244 */;
+import createStyles_mod from "createStyles" /* 5396 */;
 import size from "module_2" /* 2 */;
 
 let SubscriptionIntervalTypes;
@@ -46,9 +46,9 @@ function PremiumGiftDurationButton(arg0) {
   const premiumType = nativeGiftContext.premiumType;
   const tmp4 = closure_9();
   if (selected) {
-    RowButton = tmp(6857).TableRow;
+    RowButton = tmp(7020).TableRow;
   } else {
-    RowButton = tmp(8255).RowButton;
+    RowButton = tmp(8420).RowButton;
   }
   let combined = null;
   const tmp5 = SubscriptionIntervalTypes;
@@ -67,22 +67,22 @@ function PremiumGiftDurationButton(arg0) {
   items[1] = selected;
   const obj2 = { style: items, children: metroRequire(RowButton, obj7) };
   const obj3 = { style: tmp4.labelContainer, children: items1 };
-  const Text = tmp(5762).Text;
+  const Text = tmp(5923).Text;
   const tmp13 = metroImportDefault;
   if (planInterval === tmp5.MONTH) {
-    const intl2 = tmp(1113).intl;
-    stringResult = intl2.string(tmp(1113).t.Mh9bTt);
+    const intl2 = tmp(1114).intl;
+    stringResult = intl2.string(tmp(1114).t.Mh9bTt);
   } else {
-    const intl = tmp(1113).intl;
-    stringResult = intl.string(tmp(1113).t.DRgqMo);
+    const intl = tmp(1114).intl;
+    stringResult = intl.string(tmp(1114).t.DRgqMo);
   }
   items1 = [metroRequire(Text, { variant: "body-md/semibold", children: stringResult }), ];
   let tmp11Result = null != combined;
   if (tmp11Result) {
     const obj4 = { style: tmp4.labelPromo, children: metroRequire(Text2, obj5) };
     obj5 = { variant: "body-md/semibold", color: "text-overlay-light", children: str3.toUpperCase() };
-    Text2 = tmp(5762).Text;
-    const intl3 = tmp(1113).intl;
+    Text2 = tmp(5923).Text;
+    const intl3 = tmp(1114).intl;
     const obj6 = { discount: combined };
     str3 = intl3.formatToPlainString(intl4.t.IAybsG, obj6);
     tmp11Result = tmp11(tmp12, obj4);
@@ -126,12 +126,12 @@ export default function PremiumGiftDuration() {
   let intl;
   let planInterval;
   const tmp = closure_11();
-  let obj = planInterval(10481);
+  let obj = planInterval(10675);
   planInterval = obj.useNativeGiftContext().planInterval;
   const obj2 = { style: tmp.durationContainer, children: items };
-  const obj3 = { style: tmp.durationTitle, variant: "body-sm/semibold", children: intl.string(planInterval(1113).t["8XT6Nf"]) };
-  const Text = planInterval(5762).Text;
-  intl = planInterval(1113).intl;
+  const obj3 = { style: tmp.durationTitle, variant: "body-sm/semibold", children: intl.string(planInterval(1114).t["8XT6Nf"]) };
+  const Text = planInterval(5923).Text;
+  intl = planInterval(1114).intl;
   items = [closure_6(Text, obj3), ];
   items[1] = items.map((planInterval, index) => {
     const obj = { selected: planInterval === planInterval, planInterval };

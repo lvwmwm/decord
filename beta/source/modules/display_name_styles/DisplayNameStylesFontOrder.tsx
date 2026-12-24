@@ -1,13 +1,13 @@
-// Module ID: 17525
-// Function ID: 17526
+// Module ID: 17951
+// Function ID: 17952
 // Name: DisplayNameStylesFontOrder
-// Dependencies: [19, 1398, 5269, 5273, 2]
+// Dependencies: [19, 1401, 5421, 5425, 2]
 // Exports: useVisibleFontOrder
 
-// Module 17525 (DisplayNameStylesFontOrder)
+// Module 17951 (DisplayNameStylesFontOrder)
 import react from "react" /* 19 */;
-import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1398 */;
-import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5269 */;
+import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1401 */;
+import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5421 */;
 import size from "module_2" /* 2 */;
 
 let c3;
@@ -28,7 +28,7 @@ export function useVisibleFontOrder(arg0) {
     flag = false;
   }
   flag = undefined;
-  flag(5273);
+  flag(5425);
   if (flag) {
     let tmp3 = constants;
     flag = tmp2 !== constants.HIDDEN;

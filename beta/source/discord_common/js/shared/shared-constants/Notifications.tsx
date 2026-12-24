@@ -1,9 +1,9 @@
-// Module ID: 5820
-// Function ID: 5821
+// Module ID: 5982
+// Function ID: 5983
 // Name: Notifications
 // Dependencies: [2]
 
-// Module 5820 (Notifications)
+// Module 5982 (Notifications)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/Notifications.tsx");

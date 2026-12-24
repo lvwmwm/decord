@@ -1,21 +1,21 @@
-// Module ID: 1193
-// Function ID: 1194
+// Module ID: 1194
+// Function ID: 1195
 // Name: ThemeStore
-// Dependencies: [1194, 1195, 1233, 1196, 1081, 1071, 582, 1232, 1239, 16111, 504, 5073, 572, 2]
+// Dependencies: [1195, 1196, 1234, 1197, 1081, 1071, 582, 1233, 1240, 16552, 504, 5229, 572, 2]
 
-// Module 1193 (ThemeStore)
+// Module 1194 (ThemeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import mapValuesDefault from "mapValues" /* 582 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
-import getSystemThemeDefault from "getSystemTheme" /* 1232 */;
-import resolveThemeDefault from "resolveTheme" /* 1239 */;
-import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5073 */;
-import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1194 */;
-import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1195 */;
-import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1233 */;
-import ThemeConstants from "ThemeConstants" /* 1196 */;
+import getSystemThemeDefault from "getSystemTheme" /* 1233 */;
+import resolveThemeDefault from "resolveTheme" /* 1240 */;
+import UserSettingsProtoActionCreators from "UserSettingsProtoActionCreators" /* 5229 */;
+import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
+import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
+import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
+import ThemeConstants from "ThemeConstants" /* 1197 */;
 import size from "module_2" /* 2 */;
 
 let syncedClientThemes, syncedThemesEnabled;
@@ -24,7 +24,7 @@ let THEME_PREFERENCES_MOBILE;
 let THEME_PREFERENCES_WEB_REFRESH;
 let metroRequire;
 let tmp;
-const updateBackgroundColorDefault = tmp(16111);
+const updateBackgroundColorDefault = tmp(16552);
 function handleThemeChange() {
   const tmp3 = resolveThemeDefault(systemTheme, obj2, c17);
   DARK = ThemeTypes.DARK;
@@ -252,7 +252,7 @@ const obj3 = {
       }
       let flag = DARK !== DARK;
       if (flag) {
-        tmp2(16111)(DARK);
+        tmp2(16552)(DARK);
         flag = true;
       }
       tmp = flag;
