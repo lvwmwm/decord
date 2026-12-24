@@ -1749,6 +1749,13 @@
         "width": 24,
         "height": 24
     },
+    "DpadIcon": {
+        "file": "app/design/components/Icon/native/redesign/generated/images/DpadIcon.png",
+        "hash": "42581ae0891e2476f08825c1d150dde1",
+        "scales": [],
+        "width": 24,
+        "height": 24
+    },
     "DragIcon": {
         "file": "app/design/components/Icon/native/redesign/generated/images/DragIcon.png",
         "hash": "c1eae5d24a46f9d36a9168ec38445f00",
