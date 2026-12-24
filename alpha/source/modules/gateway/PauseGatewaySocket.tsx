@@ -1,10 +1,10 @@
-// Module ID: 16045
-// Function ID: 16046
+// Module ID: 16056
+// Function ID: 16057
 // Name: PauseGatewaySocket
 // Dependencies: [2]
 // Exports: getIsPaused, setIsPaused
 
-// Module 16045 (PauseGatewaySocket)
+// Module 16056 (PauseGatewaySocket)
 import size from "module_2" /* 2 */;
 
 let c0 = false;

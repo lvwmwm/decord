@@ -1,13 +1,13 @@
-// Module ID: 14012
-// Function ID: 14013
+// Module ID: 14020
+// Function ID: 14021
 // Name: useMultiPerkStatusValues
-// Dependencies: [8698, 13953, 1114, 2967, 2]
+// Dependencies: [8700, 13961, 1114, 2967, 2]
 // Exports: default
 
-// Module 14012 (useMultiPerkStatusValues)
+// Module 14020 (useMultiPerkStatusValues)
 import _modDef2967 from "module_2967" /* 2967 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8698 */;
-import usePowerupActiveStatus from "usePowerupActiveStatus" /* 13953 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8700 */;
+import usePowerupActiveStatus from "usePowerupActiveStatus" /* 13961 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

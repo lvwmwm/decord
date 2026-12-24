@@ -1,15 +1,15 @@
-// Module ID: 8640
-// Function ID: 8641
+// Module ID: 8642
+// Function ID: 8643
 // Name: transformReactions
-// Dependencies: [5348, 1419, 8625, 5342, 8641, 1383, 1245, 2]
+// Dependencies: [5348, 1419, 8627, 5342, 8643, 1383, 1245, 2]
 // Exports: default
 
-// Module 8640 (transformReactions)
+// Module 8642 (transformReactions)
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5348 */;
-import getAccessibilityLabelOrCheapFallbackUnsafe2 from "getAccessibilityLabelOrCheapFallbackUnsafe" /* 8625 */;
+import getAccessibilityLabelOrCheapFallbackUnsafe2 from "getAccessibilityLabelOrCheapFallbackUnsafe" /* 8627 */;
 import size from "module_2" /* 2 */;
 
 let burst_count, emoji;
@@ -69,7 +69,7 @@ export default function transformReactions(arg0) {
       if (Array.isArray(obj5.burst_colors)) {
         if (obj5.burst_colors.length > 0) {
           const obj7 = { colors: obj5.burst_colors, shouldProcessMobileColors: tmp9Result.isIOS() };
-          const buildPlatformedThemedEmojiColorPalette = tmp9(8641).buildPlatformedThemedEmojiColorPalette;
+          const buildPlatformedThemedEmojiColorPalette = tmp9(8643).buildPlatformedThemedEmojiColorPalette;
           tmp9Result = PlatformUtils;
           obj5.themedBurstColors = buildPlatformedThemedEmojiColorPalette(obj7);
         }

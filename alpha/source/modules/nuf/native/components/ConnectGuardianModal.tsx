@@ -1,15 +1,15 @@
-// Module ID: 15774
-// Function ID: 15775
+// Module ID: 15785
+// Function ID: 15786
 // Name: ConnectGuardianModal
-// Dependencies: [19, 17, 1071, 8517, 21, 5398, 575, 1637, 15775, 1259, 6867, 5925, 1114, 2935, 15776, 5939, 2]
+// Dependencies: [19, 17, 1071, 8519, 21, 5398, 575, 1637, 15786, 1259, 6867, 5925, 1114, 2935, 15787, 5939, 2]
 // Exports: default
 
-// Module 15774 (ConnectGuardianModal)
+// Module 15785 (ConnectGuardianModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import FamilyCenterConstants from "FamilyCenterConstants" /* 8517 */;
+import FamilyCenterConstants from "FamilyCenterConstants" /* 8519 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -61,7 +61,7 @@ export default function ConnectGuardianModal(route) {
   const onComplete = route.route.params.onComplete;
   const tmp = closure_9();
   const bottom = connectGuardianGate(1637)().bottom;
-  let obj = onComplete(15775);
+  let obj = onComplete(15786);
   connectGuardianGate = obj.useConnectGuardianGate();
   dependencyMap = react.useRef(false);
   const items = [connectGuardianGate.state, onComplete];
@@ -101,7 +101,7 @@ export default function ConnectGuardianModal(route) {
     items4 = [closure_7(Text3, obj8), ];
     const obj10 = { shareActions: "compact", linkCode: null, expiresAt: null, onRefresh: null };
     ({ linkCode: obj9.linkCode, expiresAt: obj9.expiresAt, refresh: obj9.onRefresh } = connectGuardianGate);
-    items4[1] = closure_7(onComplete(15776).ConnectGuardianCard, obj10);
+    items4[1] = closure_7(onComplete(15787).ConnectGuardianCard, obj10);
     items3[1] = closure_8(View, obj7);
     const obj11 = { style: tmp.grow };
     items3[2] = closure_7(View, obj11);

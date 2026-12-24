@@ -1,10 +1,10 @@
-// Module ID: 18245
-// Function ID: 18246
+// Module ID: 18257
+// Function ID: 18258
 // Name: DevToolsDataStorageScreen
-// Dependencies: [32, 19, 17, 505, 502, 21, 5398, 575, 7022, 5277, 6116, 504, 5294, 1510, 7518, 7585, 10818, 10815, 7586, 5834, 5925, 7591, 7876, 7817, 7878, 2]
+// Dependencies: [32, 19, 17, 505, 502, 21, 5398, 575, 7022, 5277, 6116, 504, 5294, 1510, 7518, 7585, 10821, 10818, 7586, 5834, 5925, 7591, 7876, 7817, 7878, 2]
 // Exports: default
 
-// Module 18245 (DevToolsDataStorageScreen)
+// Module 18257 (DevToolsDataStorageScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;

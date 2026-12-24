@@ -1,10 +1,10 @@
-// Module ID: 10985
-// Function ID: 10986
+// Module ID: 10988
+// Function ID: 10989
 // Name: InstantInviteFriendsList
-// Dependencies: [19, 1071, 21, 5398, 6010, 575, 1189, 1114, 7031, 5834, 5544, 5925, 10986, 7518, 7792, 2]
+// Dependencies: [19, 1071, 21, 5398, 6010, 575, 1189, 1114, 7031, 5834, 5544, 5925, 10989, 7518, 7792, 2]
 // Exports: default
 
-// Module 10985 (InstantInviteFriendsList)
+// Module 10988 (InstantInviteFriendsList)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
@@ -13,7 +13,7 @@ import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import Pressables from "Pressables" /* 7031 */;
-import InstantInviteRowDefault from "InstantInviteRow" /* 10986 */;
+import InstantInviteRowDefault from "InstantInviteRow" /* 10989 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

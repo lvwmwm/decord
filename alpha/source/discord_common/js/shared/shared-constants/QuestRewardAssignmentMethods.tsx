@@ -1,9 +1,9 @@
-// Module ID: 10055
-// Function ID: 10056
+// Module ID: 10058
+// Function ID: 10059
 // Name: QuestRewardAssignmentMethods
 // Dependencies: [2]
 
-// Module 10055 (QuestRewardAssignmentMethods)
+// Module 10058 (QuestRewardAssignmentMethods)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestRewardAssignmentMethods.tsx");

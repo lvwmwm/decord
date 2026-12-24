@@ -1,19 +1,19 @@
-// Module ID: 9953
-// Function ID: 9954
+// Module ID: 9956
+// Function ID: 9957
 // Name: CacheStore
-// Dependencies: [32, 5, 5980, 502, 5302, 5767, 1071, 3, 510, 5299, 9954, 9965, 9966, 9, 10, 5298, 9967, 9968, 9969, 9970, 9971, 10001, 10020, 504, 572, 5297, 10007, 10013, 10011, 10005, 10021, 1383, 10023, 5294, 2]
+// Dependencies: [32, 5, 5980, 502, 5302, 5767, 1071, 3, 510, 5299, 9957, 9968, 9969, 9, 10, 5298, 9970, 9971, 9972, 9973, 9974, 10004, 10023, 504, 572, 5297, 10010, 10016, 10014, 10008, 10024, 1383, 10026, 5294, 2]
 
-// Module 9953 (CacheStore)
+// Module 9956 (CacheStore)
 import LoggerDefault from "Logger" /* 3 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage4 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import TryLoad from "TryLoad" /* 5297 */;
-import modules_MessagesDefault from "modules/Messages" /* 9954 */;
-import AuthenticationUtils from "AuthenticationUtils" /* 9966 */;
-import timeRequireDefault from "timeRequire" /* 9970 */;
-import NonGuildVersionsDefault from "NonGuildVersions" /* 10013 */;
+import modules_MessagesDefault from "modules/Messages" /* 9957 */;
+import AuthenticationUtils from "AuthenticationUtils" /* 9969 */;
+import timeRequireDefault from "timeRequire" /* 9973 */;
+import NonGuildVersionsDefault from "NonGuildVersions" /* 10016 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
@@ -914,7 +914,7 @@ function resumeFluxAndSocket(arg0) {
     let dispatcher;
     let obj3;
     try {
-      f148276();
+      f148431();
       dispatcher = dispatcher.dispatcher;
       if (dispatcher.hasStuffToDispatchNow()) {
         let c2 = true;
@@ -928,7 +928,7 @@ function resumeFluxAndSocket(arg0) {
         const processFirstQueuedDispatch = dispatcher3.processFirstQueuedDispatch;
         set = new Set(["READY", "INITIAL_GUILD"]);
         const result = processFirstQueuedDispatch(set);
-        _setTimeout = setTimeout;
+        const _setTimeout = setTimeout;
         const timerId = setTimeout(() => {
           closure_2_13.verbose("Unpausing Dispatch Queue");
           dispatcher = dispatcher.dispatcher;
@@ -1007,7 +1007,7 @@ class CacheStoreClass extends Store {
       }
       function dontLoadLateLazyCache() {
         let _true;
-        const f148276 = () => {
+        const f148431 = () => {
           obj = closure_1(c2[24]);
           return obj.dispatch({ type: "CACHE_LOADED_LAZY_NO_CACHE" });
         };
@@ -1018,7 +1018,7 @@ class CacheStoreClass extends Store {
           let dispatcher;
           let obj3;
           try {
-            f148276();
+            f148431();
             dispatcher = dispatcher.dispatcher;
             if (dispatcher.hasStuffToDispatchNow()) {
               let c2 = true;
@@ -1032,7 +1032,7 @@ class CacheStoreClass extends Store {
               const processFirstQueuedDispatch = dispatcher3.processFirstQueuedDispatch;
               set = new Set(["READY", "INITIAL_GUILD"]);
               const result = processFirstQueuedDispatch(set);
-              _setTimeout = setTimeout;
+              const _setTimeout = setTimeout;
               const timerId = setTimeout(() => {
                 closure_2_13.verbose("Unpausing Dispatch Queue");
                 dispatcher = dispatcher.dispatcher;
@@ -1080,13 +1080,13 @@ class CacheStoreClass extends Store {
           let c3;
           let closure_2;
           try {
-            let _setTimeout;
             let id;
             let closure_3;
             let closure_4;
             let closure_5;
             let closure_6;
             let closure_7;
+            let c0;
             c5 = 2;
             let tmp4 = c4;
             if (0 === c4) {
@@ -1098,7 +1098,6 @@ class CacheStoreClass extends Store {
                 let obj3 = { value, done: true };
                 return obj3;
               } else {
-                _setTimeout = undefined;
                 id = undefined;
                 closure_2 = undefined;
                 closure_3 = undefined;
@@ -1106,15 +1105,15 @@ class CacheStoreClass extends Store {
                 closure_5 = undefined;
                 closure_6 = undefined;
                 closure_7 = undefined;
-                const obj13 = _setTimeout(closure_2[32]);
-                const callOnceResult = obj13.callOnce(tmp);
-                _setTimeout = callOnceResult;
-                const obj14 = tmp(closure_2[13]);
-                obj14.setInitialPage(_setTimeout.page);
-                const guildId = _setTimeout.guildId;
+                const obj14 = value(closure_2[32]);
+                const callOnceResult = obj14.callOnce(tmp);
+                c0 = callOnceResult;
+                const obj15 = tmp(closure_2[13]);
+                obj15.setInitialPage(closure_0.page);
+                const guildId = closure_0.guildId;
                 let tmp26 = null;
                 const setInitialGuildId = tmp(closure_2[13]).setInitialGuildId;
-                const tmp62 = tmp(closure_2[13]);
+                const tmp68 = tmp(closure_2[13]);
                 if (null != guildId) {
                   tmp26 = null;
                   if ("@me" !== guildId) {
@@ -1125,7 +1124,7 @@ class CacheStoreClass extends Store {
                 if ("initializing" !== initializing) {
                   tmp(closure_2[22])("cache:lazy_cache_not_initializing");
                   callOnceResult();
-                  _setTimeout = setTimeout;
+                  value = setTimeout;
                   let timerId = setTimeout(() => {
                     const socket = closure_1_5.getSocket();
                     let unpauseDispatchQueueResult;
@@ -1143,20 +1142,18 @@ class CacheStoreClass extends Store {
                 } else {
                   c3 = 1;
                   id = id.getId();
-                  const obj15 = tmp(closure_2[33]);
-                  closure_2 = obj15.carefullyOpenDatabase(id);
+                  const obj9 = tmp(closure_2[33]);
+                  closure_2 = obj9.carefullyOpenDatabase(id);
                   const loadMiniCache = tmp(closure_2[13]).loadMiniCache;
+                  value = () => {
+                    function loadEarlyCache() {
+                      return closure_1_21(...arguments);
+                    }
+                    return loadEarlyCache(closure_1_2, closure_1_1, closure_2_0);
+                  };
                   c4 = 2;
                   c5 = 1;
-                  const obj5 = {
-                    value: loadMiniCache.measureAsync(async () => {
-                                  function loadEarlyCache() {
-                                    return closure_1_21(...arguments);
-                                  }
-                                  return loadEarlyCache(closure_1_2, closure_1_1, _setTimeout);
-                                }),
-                    done: false
-                  };
+                  const obj5 = { value: loadMiniCache.measureAsync(value), done: false };
                   return obj5;
                 }
               }
@@ -1167,7 +1164,7 @@ class CacheStoreClass extends Store {
                 logger.error("clearing cache. exception encountered while loading cache.", error, error.stack);
                 const tmp17 = closure_2;
                 tmp(closure_2[22])("cache:exception", error);
-                const tmp21 = _setTimeout();
+                const tmp21 = c0();
                 const obj7 = { type: "RESET_SOCKET", args: obj8 };
                 obj8 = { error, action: "loadCacheAsync" };
                 const obj6 = tmp(closure_2[24]);
@@ -1179,26 +1176,26 @@ class CacheStoreClass extends Store {
                 } else if (arg0 === 2) {
                   c3 = 0;
                   c5 = 3;
-                  const obj9 = { value, done: true };
-                  return obj9;
+                  const obj10 = { value, done: true };
+                  return obj10;
                 } else {
                   closure_3 = value;
                   closure_4 = c3(closure_3, 3);
                   closure_5 = closure_4[0];
                   closure_6 = closure_4[1];
                   closure_7 = closure_4[2];
-                  _setTimeout();
+                  c0();
                   if (closure_5) {
-                    _setTimeout = loadLateLazyCache(closure_2, id, closure_6, closure_7);
+                    value = loadLateLazyCache(closure_2, id, closure_6, closure_7);
                     c4 = 4;
                     c5 = 1;
-                    const obj10 = { value: _setTimeout, done: false };
-                    return obj10;
+                    const obj11 = { value, done: false };
+                    return obj11;
                   } else {
                     c4 = 3;
                     c5 = 1;
-                    const obj11 = { value: dontLoadLateLazyCache(), done: false };
-                    return obj11;
+                    const obj12 = { value: dontLoadLateLazyCache(), done: false };
+                    return obj12;
                   }
                 }
               } else {
@@ -1209,8 +1206,8 @@ class CacheStoreClass extends Store {
                   } else if (arg0 === 2) {
                     c3 = 0;
                     c5 = 3;
-                    const obj12 = { value, done: true };
-                    return obj12;
+                    const obj13 = { value, done: true };
+                    return obj13;
                   }
                 } else if (arg0 === 1) {
                   c5 = 3;
@@ -1226,11 +1223,11 @@ class CacheStoreClass extends Store {
               c5 = 3;
               return { value: "JSON", done: null };
             }
-          } catch (tmp34) {
-            closure_2 = tmp34;
+          } catch (tmp40) {
+            closure_2 = tmp40;
             if (0 === c3) {
               c5 = 3;
-              throw tmp34;
+              throw tmp40;
             } else {
               c4 = 1;
             }

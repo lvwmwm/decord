@@ -1,20 +1,20 @@
-// Module ID: 17875
-// Function ID: 17876
+// Module ID: 17887
+// Function ID: 17888
 // Name: SettingsAppearanceScreen
-// Dependencies: [19, 5422, 1195, 1194, 17876, 8658, 1071, 21, 1509, 1383, 9282, 1114, 5964, 1266, 4077, 2198, 5934, 17877, 563, 12307, 17183, 2]
+// Dependencies: [19, 5422, 1195, 1194, 17888, 8660, 1071, 21, 1509, 1383, 9285, 1114, 5964, 1266, 4077, 2198, 5934, 17889, 563, 12313, 17195, 2]
 
-// Module 17875 (SettingsAppearanceScreen)
+// Module 17887 (SettingsAppearanceScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl6 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
-import SettingsConstants from "SettingsConstants" /* 8658 */;
-import HeaderShared from "HeaderShared" /* 9282 */;
+import SettingsConstants from "SettingsConstants" /* 8660 */;
+import HeaderShared from "HeaderShared" /* 9285 */;
 import react from "react" /* 19 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5422 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
-import FontScaleStore from "FontScaleStore" /* 17876 */;
+import FontScaleStore from "FontScaleStore" /* 17888 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -68,7 +68,7 @@ const memoResult = react.memo(function SettingsAppearanceScreen() {
     if (obj.isAndroid()) {
       if (closure_0.persistedFontScale === closure_0.fontScale) {
         if (closure_0.persistedIsClassicChatFontScaleEnabled === closure_0.isClassicChatFontScaleEnabled) {
-          nativeStackNavigation.setOptions({ headerRight: "isArray" });
+          nativeStackNavigation.setOptions({ headerRight: "useEffect" });
         }
       }
       const setOptions = nativeStackNavigation.setOptions;
@@ -147,7 +147,7 @@ const memoResult = react.memo(function SettingsAppearanceScreen() {
     items1[7] = obj11;
     return createList(obj);
   }, []);
-  nativeStackNavigation(17183);
+  nativeStackNavigation(17195);
   return <tmp8 key={"" + theme + "-" + gradientPresetId} node={node} />;
 });
 const result = size.fileFinishedImporting("modules/user_settings/appearance/native/SettingsAppearanceScreen.tsx");

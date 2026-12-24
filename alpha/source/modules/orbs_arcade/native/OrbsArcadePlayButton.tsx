@@ -1,20 +1,20 @@
-// Module ID: 17641
-// Function ID: 17642
+// Module ID: 17653
+// Function ID: 17654
 // Name: OrbsArcadePlayButton
-// Dependencies: [19, 17, 9926, 17618, 21, 5398, 1114, 8957, 575, 5925, 5944, 17642, 7834, 17643, 504, 17644, 17627, 5834, 17645, 17619, 17638, 5939, 5940, 2]
+// Dependencies: [19, 17, 9929, 17630, 21, 5398, 1114, 8959, 575, 5925, 5944, 17654, 7834, 17655, 504, 17656, 17639, 5834, 17657, 17631, 17650, 5939, 5940, 2]
 // Exports: default
 
-// Module 17641 (OrbsArcadePlayButton)
+// Module 17653 (OrbsArcadePlayButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import ButtonConstants from "ButtonConstants" /* 5944 */;
-import QuestHomeNavigationStore2 from "QuestHomeNavigationStore" /* 9926 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17627 */;
-import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17645 */;
+import QuestHomeNavigationStore2 from "QuestHomeNavigationStore" /* 9929 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17639 */;
+import launchOrbsArcadeGameDefault from "launchOrbsArcadeGame" /* 17657 */;
 import react from "react" /* 19 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17618 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17630 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -109,7 +109,7 @@ export default function OrbsArcadePlayButton(game) {
   }
   if (null != tmp8) {
     const kind = tmp8.kind;
-    const obj4 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text, loading: "nextRoundStarting" === tmp8.kind, disabled: true, onPress: "Array" };
+    const obj4 = { grow: true, size: DEFAULT_BUTTON_SIZE, variant: "primary", text, loading: "nextRoundStarting" === tmp8.kind, disabled: true, onPress: "t" };
     const Button = tmp6(tmp4[21]).Button;
     const tmp15 = jsx;
     if ("enrollmentClosed" === kind) {

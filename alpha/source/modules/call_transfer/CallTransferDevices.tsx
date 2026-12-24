@@ -1,15 +1,15 @@
-// Module ID: 19246
-// Function ID: 19247
+// Module ID: 19259
+// Function ID: 19260
 // Name: CallTransferDevices
-// Dependencies: [5, 5589, 16075, 19247, 19248, 3651, 504, 1114, 2]
+// Dependencies: [5, 5589, 12144, 19260, 19261, 3651, 504, 1114, 2]
 // Exports: getLocalTransferDeviceInfo, useTransferDevice
 
-// Module 19246 (CallTransferDevices)
+// Module 19259 (CallTransferDevices)
 import _modDef3651 from "module_3651" /* 3651 */;
-import DeviceType from "DeviceType" /* 19247 */;
+import DeviceType from "DeviceType" /* 19260 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import SessionsStore from "SessionsStore" /* 5589 */;
-import CallTransferStore from "CallTransferStore" /* 16075 */;
+import CallTransferStore from "CallTransferStore" /* 12144 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

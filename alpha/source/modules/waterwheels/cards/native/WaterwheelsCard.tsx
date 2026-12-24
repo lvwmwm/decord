@@ -1,21 +1,21 @@
-// Module ID: 19040
-// Function ID: 19041
+// Module ID: 19052
+// Function ID: 19053
 // Name: WaterwheelsCard
-// Dependencies: [19, 17, 7641, 13828, 1071, 6747, 21, 5398, 575, 9191, 504, 19041, 6121, 5925, 19034, 5939, 6877, 1114, 7887, 2]
+// Dependencies: [19, 17, 7641, 13836, 1071, 6747, 21, 5398, 575, 9193, 504, 19053, 6121, 5925, 19046, 5939, 6877, 1114, 7888, 2]
 // Exports: WaterwheelsCard, useWaterwheelsCardEligible
 
-// Module 19040 (WaterwheelsCard)
+// Module 19052 (WaterwheelsCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6747 */;
-import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9191 */;
-import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 19041 */;
+import WaterwheelsCardTypes from "WaterwheelsCardTypes" /* 9193 */;
+import entry_data_ErrorBoundary from "entry_data/ErrorBoundary" /* 19053 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
-import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13828 */;
+import PushNotificationPermissionStore from "PushNotificationPermissionStore" /* 13836 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -163,8 +163,8 @@ function WaterwheelsCardContent(card) {
       if (action != null) {
         type = action.type;
       }
-      if (type === tmp2(9191).WaterwheelsActionType.OPEN_CONNECTION) {
-        const obj12 = { style: tmp.card, children: closure_10(onAction(19034), obj13) };
+      if (type === tmp2(9193).WaterwheelsActionType.OPEN_CONNECTION) {
+        const obj12 = { style: tmp.card, children: closure_10(onAction(19046), obj13) };
         obj13 = { post: layout, action, onAction: handleAction };
         tmp26Result = closure_10(closure_5, obj12);
       } else {

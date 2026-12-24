@@ -1,10 +1,10 @@
-// Module ID: 12496
-// Function ID: 12497
+// Module ID: 12502
+// Function ID: 12503
 // Name: ConversationPreviewBlockedMessage
-// Dependencies: [19, 21, 5924, 575, 12192, 7149, 5925, 1114, 2]
+// Dependencies: [19, 21, 5924, 575, 12198, 7149, 5925, 1114, 2]
 // Exports: default
 
-// Module 12496 (ConversationPreviewBlockedMessage)
+// Module 12502 (ConversationPreviewBlockedMessage)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;
 import react from "react" /* 19 */;
@@ -24,7 +24,7 @@ export default function ConversationPreviewBlockedMessage(reason) {
   const Stack = Stack_Stack.Stack;
   const tmp = React3;
   if ("blocked" === reason) {
-    EyeSlashIcon = tmp2(12192).DenyIcon;
+    EyeSlashIcon = tmp2(12198).DenyIcon;
   } else {
     EyeSlashIcon = tmp2(7149).EyeSlashIcon;
   }

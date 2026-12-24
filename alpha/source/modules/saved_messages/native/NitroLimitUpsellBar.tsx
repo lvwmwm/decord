@@ -1,18 +1,18 @@
-// Module ID: 10272
-// Function ID: 10273
+// Module ID: 10275
+// Function ID: 10276
 // Name: NitroLimitUpsellBar
-// Dependencies: [17, 21, 5398, 575, 8271, 6121, 10273, 5925, 1114, 10274, 5939, 2]
+// Dependencies: [17, 21, 5398, 575, 8273, 6121, 10276, 5925, 1114, 10277, 5939, 2]
 // Exports: default
 
-// Module 10272 (NitroLimitUpsellBar)
+// Module 10275 (NitroLimitUpsellBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import WarningIcon from "WarningIcon" /* 8271 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10273 */;
-import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10274 */;
+import WarningIcon from "WarningIcon" /* 8273 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10276 */;
+import NitroUpsellButtonDefault from "NitroUpsellButton" /* 10277 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

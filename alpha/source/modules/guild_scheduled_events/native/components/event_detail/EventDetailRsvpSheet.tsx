@@ -1,10 +1,10 @@
-// Module ID: 9488
-// Function ID: 9489
+// Module ID: 9491
+// Function ID: 9492
 // Name: EventDetailRsvpSheet
-// Dependencies: [19, 17, 5786, 1392, 1082, 21, 5398, 575, 6010, 9489, 9492, 5925, 1114, 8420, 6121, 7834, 504, 1189, 9493, 5598, 5977, 9496, 7161, 6867, 7792, 2]
+// Dependencies: [19, 17, 5786, 1392, 1082, 21, 5398, 575, 6010, 9492, 9495, 5925, 1114, 8422, 6121, 7834, 504, 1189, 9496, 5598, 5977, 9499, 7161, 6867, 7792, 2]
 // Exports: default
 
-// Module 9488 (EventDetailRsvpSheet)
+// Module 9491 (EventDetailRsvpSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -13,10 +13,10 @@ import Text_Text from "Text/Text" /* 5925 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import BottomSheetModal from "BottomSheetModal" /* 7161 */;
-import _mod8420 from "module_8420" /* 8420 */;
-import StageSparkleDefault from "StageSparkle" /* 9489 */;
-import AssetRegistryDefault from "AssetRegistry" /* 9492 */;
-import EventDetailTypes from "EventDetailTypes" /* 9496 */;
+import _mod8422 from "module_8422" /* 8422 */;
+import StageSparkleDefault from "StageSparkle" /* 9492 */;
+import AssetRegistryDefault from "AssetRegistry" /* 9495 */;
+import EventDetailTypes from "EventDetailTypes" /* 9499 */;
 import react from "react" /* 19 */;
 import PresenceStore from "PresenceStore" /* 5786 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -76,7 +76,7 @@ function RemainingUsersRow(remainingUsersGroup) {
   const tmp = closure_9();
   const obj = { DEPRECATED_style: tmp.userListRow, leading: metroImportDefault(View, obj2), label: intl.formatToPlainString(intl2.t.BdQTfR, obj4) };
   obj2 = { style: tmp.remainingUsersIconContainer, children: metroImportDefault(tmp2, obj3) };
-  const FormRow = _mod8420.FormRow;
+  const FormRow = _mod8422.FormRow;
   obj3 = { source: AssetRegistryDefault, style: tmp.remainingUsersIcon };
   tmp2 = FastImageDefault;
   intl = intl2.intl;
@@ -141,7 +141,7 @@ const memoResult = react.memo(function UserRow(eventUser) {
     }
   };
   tmp7Result = null;
-  const FormRow = eventUser(8420).FormRow;
+  const FormRow = eventUser(8422).FormRow;
   if (null != stateFromStores) {
     const obj4 = { user: stateFromStores, guildId, isMobileOnline, isVROnline, status, size: eventUser(1189).AvatarSizes.REFRESH_MEDIUM_32, autoStatusCutout: true };
     const Avatar = tmp4(1189).Avatar;
@@ -150,7 +150,7 @@ const memoResult = react.memo(function UserRow(eventUser) {
   const member = eventUser.member;
   obj6 = { user: stateFromStores, nick, usernameStyle: null, nicknameStyle: null };
   nick = undefined;
-  tmp2Result = analyticsLocations(9493);
+  tmp2Result = analyticsLocations(9496);
   if (member != null) {
     nick = member.nick;
   }
@@ -278,7 +278,7 @@ export default function EventDetailRsvpSheet(arg0) {
     }
     tmp8 = closure_7(StaticMessageContainer, obj6);
   } else {
-    let obj = { contentContainerStyle: items4, data: userListItems, renderItem: callback, ItemSeparatorComponent: guildId(8420).FormDivider, keyExtractor };
+    let obj = { contentContainerStyle: items4, data: userListItems, renderItem: callback, ItemSeparatorComponent: guildId(8422).FormDivider, keyExtractor };
     items4 = [tmp.userList, ];
     class StaticMessageContainer {
       constructor(children) {

@@ -1,13 +1,13 @@
-// Module ID: 19810
-// Function ID: 19811
+// Module ID: 19824
+// Function ID: 19825
 // Name: ConjureAppBuildProgressNotice
-// Dependencies: [19, 17, 21, 5398, 575, 19628, 8270, 5925, 8273, 7106, 1114, 4499, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 19642, 8272, 5925, 8275, 7106, 1114, 4499, 2]
 // Exports: default
 
-// Module 19810 (ConjureAppBuildProgressNotice)
+// Module 19824 (ConjureAppBuildProgressNotice)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureAppBuildProgress2 from "conjureAppBuildProgress" /* 19628 */;
+import conjureAppBuildProgress2 from "conjureAppBuildProgress" /* 19642 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -31,17 +31,17 @@ export default function ConjureAppBuildProgressNotice(projectId) {
   let items;
   projectId = projectId.projectId;
   const tmp = closure_7();
-  let obj = projectId(19628);
+  let obj = projectId(19642);
   const conjureAppBuildProgress = obj.useConjureAppBuildProgress(projectId);
   if (null == conjureAppBuildProgress) {
     return null;
   } else {
     let tmp6;
-    const tmp2Result = projectId(19628);
+    const tmp2Result = projectId(19642);
     const result = tmp2Result.formatConjureAppBuildProgress(conjureAppBuildProgress);
     if ("publish_failed" === conjureAppBuildProgress.phase) {
       const obj2 = { type: "warning", role: "alert", message: result };
-      tmp6 = closure_5(tmp2(8270).InlineNotice, obj2);
+      tmp6 = closure_5(tmp2(8272).InlineNotice, obj2);
     } else {
       const obj3 = { style: tmp.pill, accessibilityLiveRegion: "polite", children: items };
       items = [closure_5(closure_3, { size: "small" }), , ];
@@ -57,7 +57,7 @@ export default function ConjureAppBuildProgressNotice(projectId) {
               return obj.dismissConjureAppBuildProgress(projectId);
             }
       };
-      const IconButton = tmp2(8273).IconButton;
+      const IconButton = tmp2(8275).IconButton;
       intl = tmp2(1114).intl;
       items[2] = closure_5(IconButton, obj5);
       tmp6 = closure_6(closure_4, obj3);

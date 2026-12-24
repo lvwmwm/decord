@@ -1,10 +1,10 @@
-// Module ID: 17825
-// Function ID: 17826
+// Module ID: 17837
+// Function ID: 17838
 // Name: ManageSubscriptionCard
-// Dependencies: [32, 5, 19, 17, 1071, 5256, 21, 5398, 575, 1114, 5925, 7031, 6873, 13420, 17826, 5833, 17827, 2128, 10327, 7834, 17823, 17829, 6156, 7139, 1189, 17830, 6138, 6115, 7113, 7022, 6113, 2183, 1100, 11561, 17831, 1509, 7024, 2]
+// Dependencies: [32, 5, 19, 17, 1071, 5256, 21, 5398, 575, 1114, 5925, 7031, 6873, 13428, 17838, 5833, 17839, 2128, 10330, 7834, 17835, 17841, 6156, 7139, 1189, 17842, 6138, 6115, 7113, 7022, 6113, 2183, 1100, 11564, 17843, 1509, 7024, 2]
 // Exports: default
 
-// Module 17825 (ManageSubscriptionCard)
+// Module 17837 (ManageSubscriptionCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
@@ -16,8 +16,8 @@ import Text_Text from "Text/Text" /* 5925 */;
 import LinkingDefault from "Linking" /* 6113 */;
 import GuildIconDefault from "GuildIcon" /* 6873 */;
 import Pressables from "Pressables" /* 7031 */;
-import FormSeparatorDefault from "FormSeparator" /* 17826 */;
-import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17831 */;
+import FormSeparatorDefault from "FormSeparator" /* 17838 */;
+import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17843 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -123,7 +123,7 @@ function Header(guild) {
   items2[1] = unpackModuleId(Text, { variant: "body-sm/medium", color: "interactive-text-default", children: name });
   items1[1] = authStore2(View, obj3);
   let expandIconExpanded;
-  const ChevronSmallDownIcon = tmp3(13420).ChevronSmallDownIcon;
+  const ChevronSmallDownIcon = tmp3(13428).ChevronSmallDownIcon;
   if (expanded) {
     expandIconExpanded = tmp.expandIconExpanded;
   }

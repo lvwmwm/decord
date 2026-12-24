@@ -1,18 +1,18 @@
-// Module ID: 18649
-// Function ID: 18650
+// Module ID: 18661
+// Function ID: 18662
 // Name: EffectiveNotifSettingsLayout
-// Dependencies: [19, 1234, 502, 16058, 21, 5398, 575, 18650, 5924, 8270, 1114, 3395, 16072, 504, 572, 17183, 7574, 2]
+// Dependencies: [19, 1234, 502, 16069, 21, 5398, 575, 18662, 5924, 8272, 1114, 3395, 16083, 504, 572, 17195, 7574, 2]
 // Exports: default
 
-// Module 18649 (EffectiveNotifSettingsLayout)
+// Module 18661 (EffectiveNotifSettingsLayout)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3395 from "module_3395" /* 3395 */;
-import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18650 */;
+import EffectiveNotifSettingsActionCreators from "EffectiveNotifSettingsActionCreators" /* 18662 */;
 import react from "react" /* 19 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 16058 */;
+import NotifSettingsProtoStore from "NotifSettingsProtoStore" /* 16069 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -53,7 +53,7 @@ function EffectiveSettingsHeader() {
     let obj = { style: tmp.notice, children: closure_7(InlineNotice, obj2) };
     const Stack = loading(5924).Stack;
     obj2 = { type: "warning", role: "status", message: intl.string(_modDef3395.Nu2TMI), action: obj3 };
-    InlineNotice = loading(8270).InlineNotice;
+    InlineNotice = loading(8272).InlineNotice;
     intl = loading(1114).intl;
     obj3 = { text: intl2.string(loading(1114).t["5911Lb"]), onPress: callback, loading };
     intl2 = loading(1114).intl;

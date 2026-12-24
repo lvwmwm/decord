@@ -1,9 +1,9 @@
-// Module ID: 10096
-// Function ID: 10097
+// Module ID: 10099
+// Function ID: 10100
 // Name: IosAttributionFramework
 // Dependencies: [2]
 
-// Module 10096 (IosAttributionFramework)
+// Module 10099 (IosAttributionFramework)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/IosAttributionFramework.tsx");

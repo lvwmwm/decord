@@ -1,10 +1,10 @@
-// Module ID: 19557
-// Function ID: 19558
+// Module ID: 19573
+// Function ID: 19574
 // Name: ConjurePrivateAppChannelCheckbox
 // Dependencies: [19, 21, 5398, 575, 5432, 7031, 1114, 4499, 7041, 5925, 2]
 // Exports: default
 
-// Module 19557 (ConjurePrivateAppChannelCheckbox)
+// Module 19573 (ConjurePrivateAppChannelCheckbox)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;

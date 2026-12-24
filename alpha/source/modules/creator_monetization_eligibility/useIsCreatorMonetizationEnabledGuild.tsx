@@ -1,10 +1,10 @@
-// Module ID: 7907
-// Function ID: 7908
+// Module ID: 7908
+// Function ID: 7909
 // Name: useIsCreatorMonetizationEnabledGuild
 // Dependencies: [5262, 1071, 504, 2]
 // Exports: default, isCreatorMonetizationEnabledGuild
 
-// Module 7907 (useIsCreatorMonetizationEnabledGuild)
+// Module 7908 (useIsCreatorMonetizationEnabledGuild)
 import Constants from "Constants" /* 1071 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import size from "module_2" /* 2 */;

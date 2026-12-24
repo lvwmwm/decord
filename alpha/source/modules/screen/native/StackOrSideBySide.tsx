@@ -1,10 +1,10 @@
-// Module ID: 10955
-// Function ID: 10956
+// Module ID: 10958
+// Function ID: 10959
 // Name: StackOrSideBySide
 // Dependencies: [19, 17, 21, 5398, 5548, 2]
 // Exports: default
 
-// Module 10955 (StackOrSideBySide)
+// Module 10958 (StackOrSideBySide)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5548 */;

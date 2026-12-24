@@ -1,12 +1,12 @@
-// Module ID: 12835
-// Function ID: 12836
+// Module ID: 12843
+// Function ID: 12844
 // Name: useConjureRecipientFrame
-// Dependencies: [5, 32, 19, 5579, 5580, 12823, 5581, 504, 10108, 1289, 8023, 2]
+// Dependencies: [5, 32, 19, 5579, 5580, 12831, 5581, 504, 10111, 1289, 8025, 2]
 // Exports: default
 
-// Module 12835 (useConjureRecipientFrame)
+// Module 12843 (useConjureRecipientFrame)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import leaveFrame from "leaveFrame" /* 8023 */;
+import leaveFrame from "leaveFrame" /* 8025 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

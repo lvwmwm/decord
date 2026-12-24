@@ -1,9 +1,9 @@
-// Module ID: 12432
-// Function ID: 12433
+// Module ID: 12438
+// Function ID: 12439
 // Name: SearchFetcher
 // Dependencies: [5, 5250, 1071, 1088, 3, 1289, 1496, 2]
 
-// Module 12432 (SearchFetcher)
+// Module 12438 (SearchFetcher)
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _modDef1496 from "module_1496" /* 1496 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

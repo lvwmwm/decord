@@ -1,14 +1,14 @@
-// Module ID: 9483
-// Function ID: 9484
+// Module ID: 9486
+// Function ID: 9487
 // Name: GuildEventRecurrences
-// Dependencies: [19, 17, 21, 5398, 575, 9484, 5925, 1114, 11, 9486, 5939, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 9487, 5925, 1114, 11, 9489, 5939, 2]
 // Exports: default
 
-// Module 9483 (GuildEventRecurrences)
+// Module 9486 (GuildEventRecurrences)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
-import useGuildEventRecurrencesDefault from "useGuildEventRecurrences" /* 9484 */;
-import GuildEventRecurrenceDefault from "GuildEventRecurrence" /* 9486 */;
+import useGuildEventRecurrencesDefault from "useGuildEventRecurrences" /* 9487 */;
+import GuildEventRecurrenceDefault from "GuildEventRecurrence" /* 9489 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

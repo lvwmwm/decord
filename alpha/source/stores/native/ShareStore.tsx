@@ -1,16 +1,16 @@
-// Module ID: 16812
-// Function ID: 16813
+// Module ID: 16822
+// Function ID: 16823
 // Name: ShareStore
-// Dependencies: [502, 5250, 5262, 5302, 5767, 1392, 1071, 1258, 9207, 1267, 1259, 504, 572, 2]
+// Dependencies: [502, 5250, 5262, 5302, 5767, 1392, 1071, 1258, 9210, 1267, 1259, 504, 572, 2]
 
-// Module 16812 (ShareStore)
+// Module 16822 (ShareStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
-import react_nativeDefault from "react-native" /* 9207 */;
+import react_nativeDefault from "react-native" /* 9210 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;

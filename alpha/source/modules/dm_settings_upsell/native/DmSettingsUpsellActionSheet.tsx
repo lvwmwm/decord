@@ -1,18 +1,18 @@
-// Module ID: 20711
-// Function ID: 20712
+// Module ID: 20725
+// Function ID: 20726
 // Name: DmSettingsUpsellActionSheet
-// Dependencies: [19, 17, 5262, 21, 5398, 575, 504, 20708, 20712, 7876, 6121, 12173, 5925, 1114, 6873, 5939, 7530, 5226, 6116, 5834, 15821, 2]
+// Dependencies: [19, 17, 5262, 21, 5398, 575, 504, 20722, 20726, 7876, 6121, 12179, 5925, 1114, 6873, 5939, 7530, 5226, 6116, 5834, 15832, 2]
 // Exports: default
 
-// Module 20711 (DmSettingsUpsellActionSheet)
+// Module 20725 (DmSettingsUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15821 */;
-import DmSettingsUpsellManager from "DmSettingsUpsellManager" /* 20708 */;
-import DmSettingsUpsellUtils from "DmSettingsUpsellUtils" /* 20712 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15832 */;
+import DmSettingsUpsellManager from "DmSettingsUpsellManager" /* 20722 */;
+import DmSettingsUpsellUtils from "DmSettingsUpsellUtils" /* 20726 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import Fragment from "Fragment" /* 21 */;
@@ -67,7 +67,7 @@ export default function DmSettingsUpsellActionSheet(guildId) {
     let obj2 = { startExpanded: true, children: closure_7(View, obj3) };
     obj3 = { style: tmp.container, children: items2 };
     const ActionSheet = tmp2(7876).ActionSheet;
-    let obj4 = { source: stateFromStores(12173), style: tmp.headerImage };
+    let obj4 = { source: stateFromStores(12179), style: tmp.headerImage };
     const tmp11 = stateFromStores(6121);
     items2 = [closure_6(tmp11, obj4), , , , , , ];
     const obj5 = { variant: "heading-lg/semibold", color: "mobile-text-heading-primary", style: tmp.title, children: intl.string(guildId(1114).t.w2BvnL) };

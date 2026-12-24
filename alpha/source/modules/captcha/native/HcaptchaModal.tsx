@@ -1,9 +1,9 @@
-// Module ID: 20646
-// Function ID: 20647
+// Module ID: 20661
+// Function ID: 20662
 // Name: HcaptchaModal
-// Dependencies: [109, 19, 17, 2199, 1392, 1071, 21, 5398, 504, 1509, 2126, 1637, 1114, 6159, 5919, 5924, 575, 5925, 1383, 20644, 7031, 10848, 2]
+// Dependencies: [109, 19, 17, 2199, 1392, 1071, 21, 5398, 504, 1509, 2126, 1637, 1114, 6159, 5919, 5924, 575, 5925, 1383, 20659, 7031, 10851, 2]
 
-// Module 20646 (HcaptchaModal)
+// Module 20661 (HcaptchaModal)
 import Constants from "Constants" /* 1071 */;
 import SharedCaptchaUtils from "SharedCaptchaUtils" /* 6159 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
@@ -90,7 +90,7 @@ class HcaptchaModal {
     items3 = [tmp13Result, , ];
     const obj7 = { style: absoluteFillObject.absoluteFillObject, children: closure_11(tmp9Result, obj8) };
     obj8 = { languageCode: LocaleStore.locale, onMessage };
-    tmp9Result = onPress(20644);
+    tmp9Result = onPress(20659);
     const merged = Object.assign(tmp);
     items3[1] = closure_11(closure_7, obj7);
     const obj9 = { style: items4, pointerEvents: "box-none", children: closure_11(PressableOpacity, obj11) };
@@ -100,7 +100,7 @@ class HcaptchaModal {
     PressableOpacity = tmp3(7031).PressableOpacity;
     intl2 = tmp3(1114).intl;
     obj12 = { color: onPress(575).colors.INTERACTIVE_ICON_DEFAULT };
-    XLargeIcon = tmp3(10848).XLargeIcon;
+    XLargeIcon = tmp3(10851).XLargeIcon;
     items3[2] = closure_11(closure_7, obj9);
     return closure_12(closure_7, obj3);
   }

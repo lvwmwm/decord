@@ -1,13 +1,13 @@
-// Module ID: 8260
-// Function ID: 8261
+// Module ID: 8262
+// Function ID: 8263
 // Name: ShowExpressiveModalSubtitleAltFlag
-// Dependencies: [8239, 1456, 8212, 504, 2]
+// Dependencies: [8241, 1456, 8214, 504, 2]
 // Exports: shouldShowExpressiveModalSubtitleAlt, useShouldShowExpressiveModalSubtitleAlt
 
-// Module 8260 (ShowExpressiveModalSubtitleAltFlag)
+// Module 8262 (ShowExpressiveModalSubtitleAltFlag)
 import get_initialized from "get initialized" /* 504 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8212 */;
-import SafetyHubStore from "SafetyHubStore" /* 8239 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8214 */;
+import SafetyHubStore from "SafetyHubStore" /* 8241 */;
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

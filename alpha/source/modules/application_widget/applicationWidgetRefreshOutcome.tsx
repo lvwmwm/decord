@@ -1,10 +1,10 @@
-// Module ID: 15463
-// Function ID: 15464
+// Module ID: 15474
+// Function ID: 15475
 // Name: applicationWidgetRefreshOutcome
 // Dependencies: [1114, 3879, 2]
 // Exports: default
 
-// Module 15463 (applicationWidgetRefreshOutcome)
+// Module 15474 (applicationWidgetRefreshOutcome)
 import intl7 from "intl" /* 1114 */;
 import _modDef3879 from "module_3879" /* 3879 */;
 import size from "module_2" /* 2 */;

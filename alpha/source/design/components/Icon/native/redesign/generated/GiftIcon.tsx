@@ -1,14 +1,14 @@
-// Module ID: 13082
-// Function ID: 13083
+// Module ID: 13090
+// Function ID: 13091
 // Name: GiftIcon
-// Dependencies: [19, 21, 575, 6120, 8833, 2]
+// Dependencies: [19, 21, 575, 6120, 8835, 2]
 // Exports: GiftIcon
 
-// Module 13082 (GiftIcon)
+// Module 13090 (GiftIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6120 */;
-import AssetRegistry from "AssetRegistry" /* 8833 */;
+import AssetRegistry from "AssetRegistry" /* 8835 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

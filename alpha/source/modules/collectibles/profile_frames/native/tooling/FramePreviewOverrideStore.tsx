@@ -1,15 +1,15 @@
-// Module ID: 9043
-// Function ID: 9044
+// Module ID: 9045
+// Function ID: 9046
 // Name: FramePreviewOverrideStore
-// Dependencies: [5, 17, 9044, 3, 9045, 1150, 9046, 9050, 560, 2]
+// Dependencies: [5, 17, 9046, 3, 9047, 1150, 9048, 9052, 560, 2]
 
-// Module 9043 (FramePreviewOverrideStore)
+// Module 9045 (FramePreviewOverrideStore)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import react_nativeDefault from "react-native" /* 1150 */;
-import FileManagerUtils from "FileManagerUtils" /* 9045 */;
+import FileManagerUtils from "FileManagerUtils" /* 9047 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import FrameOverrideConstants from "FrameOverrideConstants" /* 9044 */;
+import FrameOverrideConstants from "FrameOverrideConstants" /* 9046 */;
 import module_560 from "module_560" /* 560 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -42,7 +42,7 @@ function measure(arg0) {
 }
 let obj = function _readManifest() {
   obj = _asyncToGenerator(async (arg0, value) => {
-    let obj6;
+    let obj3;
     if (c2 === 2) {
       c2 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -65,24 +65,24 @@ let obj = function _readManifest() {
             throw value;
           } else if (arg0 === 2) {
             c2 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
+            const obj4 = { value, done: true };
+            return obj4;
           } else {
             closure_0 = undefined;
             const _HermesInternal = HermesInternal;
             c1 = 1;
             c2 = 1;
-            const obj4 = { value: obj6.readFile("documents", "" + metroRequire + "/" + hasOwnProperty, "utf8"), done: false };
-            obj6 = FileManagerUtils;
-            return obj4;
+            const obj5 = { value: obj3.readFile("documents", "" + metroRequire + "/" + hasOwnProperty, "utf8"), done: false };
+            obj3 = FileManagerUtils;
+            return obj5;
           }
         } else if (arg0 === 1) {
           c2 = 3;
           throw value;
         } else if (arg0 === 2) {
           c2 = 3;
-          const obj5 = { value, done: true };
-          return obj5;
+          const obj6 = { value, done: true };
+          return obj6;
         } else {
           closure_0 = value;
           let parsed = null;
@@ -94,9 +94,9 @@ let obj = function _readManifest() {
           obj = { value: parsed, done: true };
           return obj;
         }
-      } catch (tmp11) {
+      } catch (tmp16) {
         c2 = 3;
-        throw tmp11;
+        throw tmp16;
       }
     }
   });

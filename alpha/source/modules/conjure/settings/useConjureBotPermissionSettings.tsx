@@ -1,14 +1,14 @@
-// Module ID: 11262
-// Function ID: 11263
+// Module ID: 11265
+// Function ID: 11266
 // Name: useConjureBotPermissionSettings
-// Dependencies: [32, 5, 19, 5268, 5305, 5262, 5330, 5552, 1071, 504, 8024, 7984, 1083, 7987, 2]
+// Dependencies: [32, 5, 19, 5268, 5305, 5262, 5330, 5552, 1071, 504, 8026, 7986, 1083, 7989, 2]
 // Exports: default
 
-// Module 11262 (useConjureBotPermissionSettings)
+// Module 11265 (useConjureBotPermissionSettings)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
-import conjureAppInServer from "conjureAppInServer" /* 8024 */;
+import conjureAppInServer from "conjureAppInServer" /* 8026 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -280,8 +280,8 @@ export default function useConjureBotPermissionSettings(arg0) {
             closure_1_8(false);
             c5 = 2;
             const updateConjureBotPermissions = deny(requested[11]).updateConjureBotPermissions;
-            const tmp34 = deny(requested[11]);
-            const tmp35 = deny;
+            const tmp27 = deny(requested[11]);
+            const tmp28 = deny;
             if (closure_1) {
               const obj4 = { allow: deny };
               obj5 = obj4;
@@ -290,7 +290,7 @@ export default function useConjureBotPermissionSettings(arg0) {
             }
             c3 = 3;
             c6 = 1;
-            const obj6 = { value: updateConjureBotPermissions(tmp35, obj5), done: false };
+            const obj6 = { value: updateConjureBotPermissions(tmp28, obj5), done: false };
             return obj6;
           }
         } else if (1 === c3) {
@@ -318,12 +318,12 @@ export default function useConjureBotPermissionSettings(arg0) {
           c6 = 3;
           return { value: "JSON", done: null };
         }
-      } catch (tmp19) {
-        closure_4 = tmp19;
+      } catch (tmp29) {
+        closure_4 = tmp29;
         if (0 === c5) {
           c6 = 3;
-          throw tmp19;
-        } else if (1 === tmp21) {
+          throw tmp29;
+        } else if (1 === tmp31) {
           c3 = 1;
         } else {
           c3 = 2;

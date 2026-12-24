@@ -1,9 +1,9 @@
-// Module ID: 12085
-// Function ID: 12086
+// Module ID: 12089
+// Function ID: 12090
 // Name: ChannelFollowerActionCreators
 // Dependencies: [5, 1071, 1289, 572, 2]
 
-// Module 12085 (ChannelFollowerActionCreators)
+// Module 12089 (ChannelFollowerActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;

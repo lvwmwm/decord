@@ -1,10 +1,10 @@
-// Module ID: 11486
-// Function ID: 11487
+// Module ID: 11489
+// Function ID: 11490
 // Name: BugReporterFeatureActionSheet
-// Dependencies: [32, 19, 17, 21, 5398, 575, 5925, 7114, 11448, 5834, 7518, 12, 6797, 7585, 10818, 7818, 7817, 1114, 7586, 7591, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 5925, 7114, 11451, 5834, 7518, 12, 6797, 7585, 10821, 7818, 7817, 1114, 7586, 7591, 2]
 // Exports: default
 
-// Module 11486 (BugReporterFeatureActionSheet)
+// Module 11489 (BugReporterFeatureActionSheet)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -62,10 +62,10 @@ let closure_10 = react.memo(function BugReporterFeature(item) {
     }
   };
   const TableRadioRow = item(7114).TableRadioRow;
-  obj2 = item(11448);
-  const obj3 = item(11448);
+  obj2 = item(11451);
+  const obj3 = item(11451);
   featureId = obj3.getFeatureId(item);
-  obj4 = item(11448);
+  obj4 = item(11451);
   return closure_6(TableRadioRow, obj);
 });
 const result = size.fileFinishedImporting("modules/bug_reporter/native/components/BugReporterFeatureActionSheet.tsx");

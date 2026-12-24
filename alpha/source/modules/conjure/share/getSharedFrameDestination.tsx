@@ -1,17 +1,17 @@
-// Module ID: 12824
-// Function ID: 12825
+// Module ID: 12832
+// Function ID: 12833
 // Name: getSharedFrameDestination
-// Dependencies: [5268, 5262, 7997, 11046, 11199, 5553, 5581, 12825, 2]
+// Dependencies: [5268, 5262, 7999, 11049, 11202, 5553, 5581, 12833, 2]
 // Exports: default
 
-// Module 12824 (getSharedFrameDestination)
+// Module 12832 (getSharedFrameDestination)
 import GuildRecord from "GuildRecord" /* 5268 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11046 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 11199 */;
-import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 12825 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11049 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 11202 */;
+import findLoadedAppChannelDefault from "findLoadedAppChannel" /* 12833 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7997 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
 import size from "module_2" /* 2 */;
 
 const isGuildLurker = GuildRecord.isGuildLurker;

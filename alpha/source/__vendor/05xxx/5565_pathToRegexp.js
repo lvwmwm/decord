@@ -7,7 +7,7 @@
 import _mod5566 from "module_5566" /* 5566 */;
 
 function parse(str, delimiter) {
-  let str6;
+  let str7;
   const items = [];
   const tmp = delimiter && delimiter.delimiter || "/";
   let match = regExp.exec(str);
@@ -42,9 +42,17 @@ function parse(str, delimiter) {
       let tmp15 = null != str2 && null != tmp9 && tmp9 !== str2;
       let tmp16 = "+" === tmp12 || "*" === tmp12;
       let tmp17 = "?" === tmp12 || "*" === tmp12;
-      let str5 = match[2] || tmp;
+      let str5 = str2 || tmp;
       if (!str3) {
         str3 = tmp11;
+      }
+      let arr3 = str2;
+      if (!arr3) {
+        let str6 = "";
+        if (typeof items[items.length - 1] === "string") {
+          str6 = items[items.length - 1];
+        }
+        arr3 = str6;
       }
       sum1 = num2;
       let push = items.push;
@@ -52,16 +60,25 @@ function parse(str, delimiter) {
         sum1 = num2 + 1;
         tmp10 = num2;
       }
-      let obj = { name: tmp10, prefix: str2, delimiter: str5, optional: tmp17, repeat: tmp16, partial: tmp15, asterisk: tmp13, pattern: str6 };
+      let obj = { name: tmp10, prefix: str2, delimiter: str5, optional: tmp17, repeat: tmp16, partial: tmp15, asterisk: tmp13, pattern: str7 };
       if (!str2) {
         str2 = "";
       }
       if (str3) {
-        str6 = str3.replace(/([=!:$\/()])/g, "\\$1");
+        str7 = str3.replace(/([=!:$\/()])/g, "\\$1");
       } else {
-        str6 = ".*";
+        str7 = ".*";
         if (!tmp13) {
-          str6 = `${"[^" + str5.replace(/([.+*?=^!:${}()[\]|\/\\])/g, "\\$1")}]+?`;
+          if (arr3) {
+            let text3;
+            if (arr3.indexOf(str5) <= -1) {
+              let text1 = `${arr3.replace(/([.+*?=^!:${}()[\]|\/\\])/g, "\\$1")}|(?:(?!`;
+              let text2 = `${arr3.replace(/([.+*?=^!:${}()[\]|\/\\])/g, "\\$1")}|(?:(?!${arr3.replace(/([.+*?=^!:${}()[\]|\/\\])/g, "\\$1")}`;
+              text3 = `${`${arr3.replace(/([.+*?=^!:${}()[\]|\/\\])/g, "\\$1")}|(?:(?!${arr3.replace(/([.+*?=^!:${}()[\]|\/\\])/g, "\\$1")}` + ")[^" + str5.replace(/([.+*?=^!:${}()[\]|\/\\])/g, "\\$1")}])+?`;
+            }
+            str7 = text3;
+          }
+          text3 = `${"[^" + str5.replace(/([.+*?=^!:${}()[\]|\/\\])/g, "\\$1")}]+?`;
         }
       }
       let arr2 = push(obj);
@@ -165,8 +182,11 @@ function tokensToRegExp(arg0, items, arg2) {
   const _RegExp = RegExp;
   const combined3 = "^" + text2 + str6;
   let str10 = "i";
-  if (obj.sensitive) {
-    str10 = "";
+  if (obj) {
+    str10 = "i";
+    if (obj.sensitive) {
+      str10 = "";
+    }
   }
   const _RegExp1 = new _RegExp(combined3, str10);
   _RegExp1.keys = items;
@@ -185,8 +205,8 @@ function pathToRegexp(source, items, arg2) {
     obj = {};
   }
   if (source instanceof RegExp) {
-    const str5 = source.source;
-    const match = str5.match(/\((?!\?)/g);
+    const str6 = source.source;
+    const match = str6.match(/\((?!\?)/g);
     if (match) {
       let num3 = 0;
       if (0 < match.length) {
@@ -211,14 +231,17 @@ function pathToRegexp(source, items, arg2) {
       } while (num < length);
     }
     const _RegExp = RegExp;
-    let str3 = "i";
+    let str4 = "i";
     const text = `(?:${arr2.join("|")}`;
-    if (obj.sensitive) {
-      str3 = "";
+    if (obj) {
+      str4 = "i";
+      if (obj.sensitive) {
+        str4 = "";
+      }
     }
     const self = this;
     const self2 = this;
-    const _RegExp1 = new _RegExp(text + ")", str3);
+    const _RegExp1 = new _RegExp(text + ")", str4);
     _RegExp1.keys = items;
     tmp6 = _RegExp1;
   } else {
@@ -227,19 +250,27 @@ function pathToRegexp(source, items, arg2) {
   return tmp6;
 }
 module.exports.parse = parse;
-module.exports.compile = function compile(arg0, arg1) {
+module.exports.compile = function compile(arg0, sensitive) {
   let num;
-  let arr = parse(arg0, arg1);
+  let arr = parse(arg0, sensitive);
   const array = new Array(arr.length);
   for (let num = 0; num < arr.length; num = num + 1) {
     let tmp2 = num;
     if (typeof arr[num] === "object") {
+      let str = "i";
       let _RegExp = RegExp;
+      let text = `^(?:${arr[num].pattern}`;
+      if (sensitive) {
+        str = "i";
+        if (sensitive.sensitive) {
+          str = "";
+        }
+      }
       let self = this;
       let self2 = this;
-      regExp = new RegExp("^(?:" + arr[num].pattern + ")$");
-      let tmp4 = regExp;
-      array[num] = regExp;
+      let _RegExp1 = new _RegExp(text + ")$", str);
+      let tmp5 = _RegExp1;
+      array[num] = _RegExp1;
     }
   }
   return function(arg0, arg1) {
@@ -363,17 +394,25 @@ module.exports.compile = function compile(arg0, arg1) {
     return str2;
   };
 };
-module.exports.tokensToFunction = function tokensToFunction(arg0) {
+module.exports.tokensToFunction = function tokensToFunction(arg0, sensitive) {
   let num;
   let closure_0 = arg0;
   const array = new Array(arg0.length);
   for (let num = 0; num < arg0.length; num = num + 1) {
     if (typeof arg0[num] === "object") {
+      let str = "i";
       let _RegExp = RegExp;
+      let text = `^(?:${arg0[num].pattern}`;
+      if (sensitive) {
+        str = "i";
+        if (sensitive.sensitive) {
+          str = "";
+        }
+      }
       let self = this;
       let self2 = this;
-      regExp = new RegExp("^(?:" + arg0[num].pattern + ")$");
-      array[num] = regExp;
+      let _RegExp1 = new _RegExp(text + ")$", str);
+      array[num] = _RegExp1;
     }
   }
   return function(arg0, arg1) {
@@ -499,6 +538,6 @@ module.exports.tokensToFunction = function tokensToFunction(arg0) {
 };
 module.exports.tokensToRegExp = tokensToRegExp;
 let items = ["(\\\\.)", "([\\/.])?(?:(?:\\:(\\w+)(?:\\(((?:\\\\.|[^\\\\()])+)\\))?|\\(((?:\\\\.|[^\\\\()])+)\\))([+*?])?|(\\*))"];
-let regExp = new RegExp(items.join("|"), "g");
+const regExp = new RegExp(items.join("|"), "g");
 
 export default pathToRegexp;

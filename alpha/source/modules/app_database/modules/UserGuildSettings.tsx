@@ -1,9 +1,9 @@
-// Module ID: 9969
-// Function ID: 9970
+// Module ID: 9972
+// Function ID: 9973
 // Name: UserGuildSettings
 // Dependencies: [5, 6265, 3, 5277, 12, 2]
 
-// Module 9969 (UserGuildSettings)
+// Module 9972 (UserGuildSettings)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import DatabaseDaosDefault from "DatabaseDaos" /* 5277 */;

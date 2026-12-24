@@ -1,16 +1,16 @@
-// Module ID: 12112
-// Function ID: 12113
+// Module ID: 12116
+// Function ID: 12117
 // Name: VoicePanelStateContext
-// Dependencies: [19, 12113, 12111, 12114, 7609, 12115, 1639, 12121, 2]
+// Dependencies: [19, 12117, 12115, 12118, 7609, 12119, 1639, 12125, 2]
 
-// Module 12112 (VoicePanelStateContext)
+// Module 12116 (VoicePanelStateContext)
 import SafeAreaConstants from "SafeAreaConstants" /* 1639 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12113 */;
-import MorphablePanelConstants from "MorphablePanelConstants" /* 12114 */;
-import VoicePanelCardLayoutManagerDefault from "VoicePanelCardLayoutManager" /* 12115 */;
-import VoicePanelPIPHandoffDefault from "VoicePanelPIPHandoff" /* 12121 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12117 */;
+import MorphablePanelConstants from "MorphablePanelConstants" /* 12118 */;
+import VoicePanelCardLayoutManagerDefault from "VoicePanelCardLayoutManager" /* 12119 */;
+import VoicePanelPIPHandoffDefault from "VoicePanelPIPHandoff" /* 12125 */;
 import react from "react" /* 19 */;
-import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12111 */;
+import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12115 */;
 import "ReanimatedHelperTypes";
 import ReanimatedHelperTypes_mod from "ReanimatedHelperTypes" /* 7609 */;
 import size from "module_2" /* 2 */;
@@ -51,7 +51,7 @@ const obj = {
   dockPressed: ReanimatedHelperTypes.createFakeSharedValue(false),
   dockPTTPortalHostName: null,
   dockPTTMeasureHostRef: { current: null },
-  dismissToPIPGestureRef: { current: "isArray" },
+  dismissToPIPGestureRef: { current: "useEffect" },
   dragScrolling: ReanimatedHelperTypes.createFakeSharedValue(false),
   focused: ReanimatedHelperTypes.createFakeSharedValue(null),
   generateStateLocker() {
@@ -72,6 +72,9 @@ const obj = {
   isHeldElsewhere: ReanimatedHelperTypes.createFakeSharedValue(false),
   heldSheetTop: ReanimatedHelperTypes.createFakeSharedValue(0),
   sheetMorphOrigin: ReanimatedHelperTypes.createFakeSharedValue(null),
+  isRemoteDrawer: ReanimatedHelperTypes.createFakeSharedValue(false),
+  isRemoteDrawerShown: ReanimatedHelperTypes.createFakeSharedValue(false),
+  dockRowInset: ReanimatedHelperTypes.createFakeSharedValue(0),
   isDockEnabled: null,
   isDockExpanding: ReanimatedHelperTypes.createFakeSharedValue(true),
   isFocusedVideoZoomed: ReanimatedHelperTypes.createFakeSharedValue(false),

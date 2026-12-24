@@ -1,14 +1,14 @@
-// Module ID: 14054
-// Function ID: 14055
+// Module ID: 14062
+// Function ID: 14063
 // Name: NoMutualFriends
-// Dependencies: [19, 21, 9437, 14055, 14056, 14057, 5405, 6121, 2]
+// Dependencies: [19, 21, 9440, 14063, 14064, 14065, 5405, 6121, 2]
 // Exports: NoMutualFriends, getNoMutualFriendsSource, useNoMutualFriendsSource
 
-// Module 14054 (NoMutualFriends)
+// Module 14062 (NoMutualFriends)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5405 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import _mod9437 from "module_9437" /* 9437 */;
+import _mod9440 from "module_9440" /* 9440 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/NoMutualFriends.tsx");
 
 export function getNoMutualFriendsSource(theme) {
-  const obj = _mod9437;
+  const obj = _mod9440;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useNoMutualFriendsSource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9437;
+  const obj2 = _mod9440;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function NoMutualFriends(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9437;
+  const obj2 = _mod9440;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

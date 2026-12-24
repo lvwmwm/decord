@@ -1,10 +1,10 @@
-// Module ID: 13471
-// Function ID: 13472
+// Module ID: 13479
+// Function ID: 13480
 // Name: useTextareaPlaceholderAndLabels
 // Dependencies: [1071, 6022, 1114, 2]
 // Exports: default
 
-// Module 13471 (useTextareaPlaceholderAndLabels)
+// Module 13479 (useTextareaPlaceholderAndLabels)
 import intl15 from "intl" /* 1114 */;
 import useChannelNameDefault from "useChannelName" /* 6022 */;
 import Constants from "Constants" /* 1071 */;

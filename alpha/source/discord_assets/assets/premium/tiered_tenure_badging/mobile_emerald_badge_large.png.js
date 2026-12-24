@@ -1,8 +1,8 @@
-// Module ID: 14454
-// Function ID: 14455
+// Module ID: 14463
+// Function ID: 14464
 // Dependencies: [2]
 
-// Module 14454
+// Module 14463
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/tiered_tenure_badging/mobile_emerald_badge_large.png.js");

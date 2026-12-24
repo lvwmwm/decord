@@ -1,10 +1,10 @@
-// Module ID: 19482
-// Function ID: 19483
+// Module ID: 19495
+// Function ID: 19496
 // Name: openJoinRequestActionSheet
-// Dependencies: [5834, 19483, 2128, 2]
+// Dependencies: [5834, 19496, 2128, 2]
 // Exports: default
 
-// Module 19482 (openJoinRequestActionSheet)
+// Module 19495 (openJoinRequestActionSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import size from "module_2" /* 2 */;
@@ -15,6 +15,6 @@ export default function openJoinRequestActionSheet(joinRequest) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
   const obj = { joinRequest };
-  const tmp2 = asyncRequire(19483, dependencyMap.paths);
+  const tmp2 = asyncRequire(19496, dependencyMap.paths);
   openLazy(tmp2, "joinRequestActionSheet" + joinRequest.joinRequestId, obj);
 };

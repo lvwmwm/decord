@@ -1,16 +1,16 @@
-// Module ID: 19951
-// Function ID: 19952
+// Module ID: 19965
+// Function ID: 19966
 // Name: SearchHistoryRow
-// Dependencies: [5, 19, 17, 5250, 5577, 1392, 9304, 21, 5398, 575, 12416, 7031, 7106, 19937, 12407, 19949, 5925, 7587, 563, 19950, 8035, 8191, 19948, 19952, 19965, 1114, 2]
+// Dependencies: [5, 19, 17, 5250, 5577, 1392, 9307, 21, 5398, 575, 12422, 7031, 7106, 19951, 12413, 19963, 5925, 7587, 563, 19964, 8037, 8193, 19962, 19966, 19979, 1114, 2]
 
-// Module 19951 (SearchHistoryRow)
+// Module 19965 (SearchHistoryRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import UserActionCreators from "UserActionCreators" /* 8035 */;
-import SearchConstants from "SearchConstants" /* 9304 */;
-import TrackingDefault from "Tracking" /* 12407 */;
-import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12416 */;
+import UserActionCreators from "UserActionCreators" /* 8037 */;
+import SearchConstants from "SearchConstants" /* 9307 */;
+import TrackingDefault from "Tracking" /* 12413 */;
+import SearchPlatformActionCreatorsDefault from "SearchPlatformActionCreators" /* 12422 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -46,7 +46,7 @@ function SearchHistoryTextRow(searchContext) {
   const searchHistoryItem = searchContext.searchHistoryItem;
   const tmp = closure_12();
   dependencyMap = tmp;
-  let obj = searchContext(19937);
+  let obj = searchContext(19951);
   const onPressSearchHistoryText = obj.useOnPressSearchHistoryText({ searchContext });
   const items = [onPressSearchHistoryText, searchContext, , , ];
   ({ tags: arr[2], text: arr[3], type: arr[4] } = searchHistoryItem);
@@ -59,7 +59,7 @@ function SearchHistoryTextRow(searchContext) {
   let obj2 = { style: tmp.textContainer, children: items1 };
   const tags = searchHistoryItem.tags;
   let mapped;
-  const SearchListRow = searchContext(19949).SearchListRow;
+  const SearchListRow = searchContext(19963).SearchListRow;
   const tmp7 = closure_11;
   if (tags != null) {
     mapped = tags.map((children) => {

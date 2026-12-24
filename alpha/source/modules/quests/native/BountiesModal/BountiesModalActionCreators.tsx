@@ -1,9 +1,9 @@
-// Module ID: 17531
-// Function ID: 17532
+// Module ID: 17543
+// Function ID: 17544
 // Name: BountiesModalActionCreators
-// Dependencies: [5973, 17532, 2128, 2]
+// Dependencies: [5973, 17544, 2128, 2]
 
-// Module 17531 (BountiesModalActionCreators)
+// Module 17543 (BountiesModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import size from "module_2" /* 2 */;
@@ -17,7 +17,7 @@ let obj = {
     let variant;
     ({ bountyId, sourceQuestContent, variant, bounty } = arg0);
     const obj = ModalActionCreatorsDefault;
-    obj.pushLazy(asyncRequire(17532, dependencyMap.paths), { bountyId, sourceQuestContent, variant, bounty }, BOUNTIES_MODAL);
+    obj.pushLazy(asyncRequire(17544, dependencyMap.paths), { bountyId, sourceQuestContent, variant, bounty }, BOUNTIES_MODAL);
   },
   hideModal() {
     const obj = ModalActionCreatorsDefault;

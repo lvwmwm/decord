@@ -1,14 +1,14 @@
-// Module ID: 16378
-// Function ID: 16379
+// Module ID: 16388
+// Function ID: 16389
 // Name: ContentInventoryHttpApi
-// Dependencies: [5, 9183, 1071, 1289, 6078, 572, 1114, 2]
+// Dependencies: [5, 9185, 1071, 1289, 6078, 572, 1114, 2]
 // Exports: deleteContentInventoryEntryHistory, getContentInventoryOutbox, getMyContentInventory, postTrackToContentInventory
 
-// Module 16378 (ContentInventoryHttpApi)
+// Module 16388 (ContentInventoryHttpApi)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import ContentInventoryConstants from "ContentInventoryConstants" /* 9183 */;
+import ContentInventoryConstants from "ContentInventoryConstants" /* 9185 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -62,7 +62,7 @@ let obj = function _getMyContentInventory() {
             date = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === c5) {
           if (arg0 === 1) {

@@ -1,10 +1,10 @@
-// Module ID: 14428
-// Function ID: 14429
+// Module ID: 14437
+// Function ID: 14438
 // Name: PhoenixInstallRollout
 // Dependencies: [2]
 // Exports: isRolloutForced, reevaluatedRollout, shouldStoreRollout
 
-// Module 14428 (PhoenixInstallRollout)
+// Module 14437 (PhoenixInstallRollout)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/phoenix_launch/PhoenixInstallRollout.tsx");

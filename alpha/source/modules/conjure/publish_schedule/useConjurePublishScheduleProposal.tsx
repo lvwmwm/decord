@@ -1,10 +1,10 @@
-// Module ID: 19792
-// Function ID: 19793
+// Module ID: 19806
+// Function ID: 19807
 // Name: useConjurePublishScheduleProposal
-// Dependencies: [5, 32, 19, 5552, 504, 11295, 11296, 1114, 4499, 11297, 2]
+// Dependencies: [5, 32, 19, 5552, 504, 11298, 11299, 1114, 4499, 11300, 2]
 // Exports: default
 
-// Module 19792 (useConjurePublishScheduleProposal)
+// Module 19806 (useConjurePublishScheduleProposal)
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5552 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -127,12 +127,12 @@ export default function useConjurePublishScheduleProposal(arg0, trigger, arg2) {
     const formatToPlainString = intl.formatToPlainString;
     let obj2 = { time: tmpResult.formatPublishScheduleTime(trigger.next_run_at) };
     const orZDqY = _modDef4499.orZDqY;
-    tmpResult = tmp(11297);
+    tmpResult = tmp(11300);
     formatToPlainStringResult = formatToPlainString(orZDqY, obj2);
   }
   let obj3 = { summary: tmpResult2.publishScheduleSummary(trigger.trigger), firstPublish: formatToPlainStringResult, status: tmp5, error: first, onTurnOn: tmp11 };
   tmp11 = undefined;
-  tmpResult2 = tmp(11297);
+  tmpResult2 = tmp(11300);
   if (stateFromStores) {
     let tmp12 = arg2;
     if (tmp12) {

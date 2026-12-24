@@ -1,13 +1,13 @@
-// Module ID: 16279
-// Function ID: 16280
+// Module ID: 16289
+// Function ID: 16290
 // Name: useTrackUserProfileActivityView
-// Dependencies: [32, 19, 9001, 504, 2]
+// Dependencies: [32, 19, 9003, 504, 2]
 // Exports: default
 
-// Module 16279 (useTrackUserProfileActivityView)
+// Module 16289 (useTrackUserProfileActivityView)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 9001 */;
+import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 9003 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

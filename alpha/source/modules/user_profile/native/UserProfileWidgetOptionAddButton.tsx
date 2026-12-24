@@ -1,14 +1,14 @@
-// Module ID: 16357
-// Function ID: 16358
+// Module ID: 16367
+// Function ID: 16368
 // Name: UserProfileWidgetOptionAddButton
-// Dependencies: [19, 17, 21, 575, 5398, 15405, 6121, 16358, 16360, 12426, 5925, 2]
+// Dependencies: [19, 17, 21, 575, 5398, 15416, 6121, 16368, 16370, 12432, 5925, 2]
 // Exports: default
 
-// Module 16357 (UserProfileWidgetOptionAddButton)
+// Module 16367 (UserProfileWidgetOptionAddButton)
 import nativeDefault from "native" /* 575 */;
-import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15405 */;
-import AddWidgetButtonConfig from "AddWidgetButtonConfig" /* 16358 */;
-import UserProfileApplicationWidgetPreviewDefault from "UserProfileApplicationWidgetPreview" /* 16360 */;
+import useGameNameAndCoverImageDefault from "useGameNameAndCoverImage" /* 15416 */;
+import AddWidgetButtonConfig from "AddWidgetButtonConfig" /* 16368 */;
+import UserProfileApplicationWidgetPreviewDefault from "UserProfileApplicationWidgetPreview" /* 16370 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -182,7 +182,7 @@ export default function UserProfileWidgetOptionAddButton(onPress) {
   items = [tmp9, ];
   const obj7 = { style: tmp3.overlay, children: items1 };
   const obj8 = { size: "md", color: nativeDefault.colors.TEXT_DEFAULT };
-  const CirclePlusIcon = tmp4(12426).CirclePlusIcon;
+  const CirclePlusIcon = tmp4(12432).CirclePlusIcon;
   items1 = [hasOwnProperty(CirclePlusIcon, obj8), ];
   const obj9 = { variant: "body-md/medium", color: "text-strong", children: tmp4Result.getAddWidgetTitle(widget) };
   const Text = tmp4(5925).Text;

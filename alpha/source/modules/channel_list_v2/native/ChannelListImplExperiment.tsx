@@ -1,9 +1,9 @@
-// Module ID: 18908
-// Function ID: 18909
+// Module ID: 18920
+// Function ID: 18921
 // Name: ChannelListImplExperiment
 // Dependencies: [1456, 2]
 
-// Module 18908 (ChannelListImplExperiment)
+// Module 18920 (ChannelListImplExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

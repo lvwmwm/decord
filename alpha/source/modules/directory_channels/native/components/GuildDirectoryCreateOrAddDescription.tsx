@@ -1,11 +1,11 @@
-// Module ID: 13763
-// Function ID: 13764
+// Module ID: 13771
+// Function ID: 13772
 // Name: GuildDirectoryCreateOrAddDescription
-// Dependencies: [5, 19, 17, 21, 5398, 13764, 5271, 13765, 13752, 13753, 5925, 1114, 13761, 2]
+// Dependencies: [5, 19, 17, 21, 5398, 13772, 5271, 13773, 13760, 13761, 5925, 1114, 13769, 2]
 // Exports: default
 
-// Module 13763 (GuildDirectoryCreateOrAddDescription)
-import GuildDirectoryEditDescriptionTemplateDefault from "GuildDirectoryEditDescriptionTemplate" /* 13761 */;
+// Module 13771 (GuildDirectoryCreateOrAddDescription)
+import GuildDirectoryEditDescriptionTemplateDefault from "GuildDirectoryEditDescriptionTemplate" /* 13769 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -120,7 +120,7 @@ export default function GuildDirectoryCreateOrAddDescription(directoryChannelId)
   obj = { children: closure_7(closure_5, obj2) };
   obj2 = { style: tmp.container, keyboardShouldPersistTaps: "handled", children: items1 };
   const obj3 = { style: tmp.header, children: items };
-  const GuildDirectoryAddModalScreen = directoryChannelId(13753).GuildDirectoryAddModalScreen;
+  const GuildDirectoryAddModalScreen = directoryChannelId(13761).GuildDirectoryAddModalScreen;
   const obj4 = { style: tmp.title, accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", children: intl.string(directoryChannelId(1114).t["5bQcoa"]) };
   const Text = directoryChannelId(5925).Text;
   intl = directoryChannelId(1114).intl;

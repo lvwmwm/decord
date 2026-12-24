@@ -1,10 +1,10 @@
-// Module ID: 21100
-// Function ID: 21101
+// Module ID: 21114
+// Function ID: 21115
 // Name: GuildSettingsRoleEditPermissions
-// Dependencies: [32, 19, 17, 5268, 5330, 1392, 1071, 21, 5398, 575, 5335, 38, 5925, 1114, 5834, 21101, 2128, 19760, 21098, 7586, 1259, 1083, 19764, 7879, 7113, 1189, 9436, 2]
+// Dependencies: [32, 19, 17, 5268, 5330, 1392, 1071, 21, 5398, 575, 5335, 38, 5925, 1114, 5834, 21115, 2128, 19774, 21112, 7586, 1259, 1083, 19778, 7879, 7113, 1189, 9439, 2]
 // Exports: default
 
-// Module 21100 (GuildSettingsRoleEditPermissions)
+// Module 21114 (GuildSettingsRoleEditPermissions)
 import nativeDefault from "native" /* 575 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -118,7 +118,7 @@ export default function GuildSettingsRoleEditPermission(guild) {
           const openLazy = ActionSheetActionCreatorsDefault.openLazy;
           ActionSheetActionCreatorsDefault;
           const obj = { permissionsEdited, onPermissionsChanged: dependencyMap, guildId: guild.id };
-          const tmp3 = asyncRequire(21101, dependencyMap.paths);
+          const tmp3 = asyncRequire(21115, dependencyMap.paths);
           openLazy(tmp3, "role-permission-templates-" + guild.id + "-" + role.id, obj);
         },
       accessibilityRole: "button"
@@ -126,7 +126,7 @@ export default function GuildSettingsRoleEditPermission(guild) {
     tmp19Result = tmp19(Text, obj3);
   }
   const tmp19Result3 = closure_14(closure_6, { children: tmp19Result });
-  const tmp15Result = role(19760);
+  const tmp15Result = role(19774);
   const guildPermissionSpec = tmp15Result.generateGuildPermissionSpec(guild);
   const mapped = guildPermissionSpec.map((permissions) => {
     const obj = {
@@ -146,7 +146,7 @@ export default function GuildSettingsRoleEditPermission(guild) {
   const mapped1 = found.map((title) => ({ title: title.title, data: title.permissions }));
   const children = [, , , ];
   const tmp25 = mapped1.length > 0;
-  children[0] = closure_14(role(21098), { role });
+  children[0] = closure_14(role(21112), { role });
   let obj6 = { children: tmp19(guild(7586).SearchBar, obj7) };
   obj7 = {
     size: "md",
@@ -256,7 +256,7 @@ export default function GuildSettingsRoleEditPermission(guild) {
     };
     tmp19Result4 = tmp19(closure_8, obj8);
   } else {
-    const obj9 = { Illustration: guild(9436).NoResultsAlt, style: null, bodyStyle: null, body: intl2.format(guild(1114).t.Psh5OO, obj11) };
+    const obj9 = { Illustration: guild(9439).NoResultsAlt, style: null, bodyStyle: null, body: intl2.format(guild(1114).t.Psh5OO, obj11) };
     const EmptyState = tmp28(1189).EmptyState;
     ({ emptyState: obj10.style, emptyStateText: obj10.bodyStyle } = tmp);
     intl2 = tmp28(1114).intl;

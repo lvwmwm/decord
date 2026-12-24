@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/cake", scales: [1], hash: "e7f9e70c28c400a96f0d558cf5e5f2c1", name: "cake-idle", type: "lottiejson" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/../discord_common/js/shared/animations/app/gifts/standard/box", scales: [1], hash: "d938ae2bdc6f4f682225e84931c5e62e", name: "box-idle", type: "lottiejson" });

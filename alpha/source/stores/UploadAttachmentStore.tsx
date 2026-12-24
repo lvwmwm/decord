@@ -1,15 +1,15 @@
-// Module ID: 8456
-// Function ID: 8457
+// Module ID: 8458
+// Function ID: 8459
 // Name: UploadAttachmentStore
-// Dependencies: [8449, 1071, 5832, 1114, 12, 6733, 6744, 504, 572, 2]
+// Dependencies: [8451, 1071, 5832, 1114, 12, 6733, 6744, 504, 572, 2]
 
-// Module 8456 (UploadAttachmentStore)
+// Module 8458 (UploadAttachmentStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import CloudUpload from "CloudUpload" /* 6733 */;
 import uploader_UploadUtils from "uploader/UploadUtils" /* 6744 */;
-import DraftStore from "DraftStore" /* 8449 */;
+import DraftStore from "DraftStore" /* 8451 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// Module ID: 12159
-// Function ID: 12160
+// Module ID: 12165
+// Function ID: 12166
 // Name: useIsMessageRequest
 // Dependencies: [5575, 5576, 504, 2]
 // Exports: useIsEitherTypeOfMessageRequest, useIsMessageRequest
 
-// Module 12159 (useIsMessageRequest)
+// Module 12165 (useIsMessageRequest)
 import MessageRequestStore from "MessageRequestStore" /* 5575 */;
 import SpamMessageRequestStore from "SpamMessageRequestStore" /* 5576 */;
 import size from "module_2" /* 2 */;

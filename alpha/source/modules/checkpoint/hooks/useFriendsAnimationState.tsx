@@ -1,10 +1,10 @@
-// Module ID: 13392
-// Function ID: 13393
+// Module ID: 13400
+// Function ID: 13401
 // Name: useFriendsAnimationState
 // Dependencies: [32, 19, 6708, 2]
 // Exports: useFriendsAnimationState
 
-// Module 13392 (useFriendsAnimationState)
+// Module 13400 (useFriendsAnimationState)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

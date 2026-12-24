@@ -1,10 +1,10 @@
-// Module ID: 19120
-// Function ID: 19121
+// Module ID: 19132
+// Function ID: 19133
 // Name: GuildsBarActivityIndicator
-// Dependencies: [19, 21, 5398, 575, 5916, 6876, 1189, 9471, 9469, 6987, 8439, 9783, 19121, 11400, 19122, 6991, 19123, 6996, 6925, 19119, 2]
+// Dependencies: [19, 21, 5398, 575, 5916, 6876, 1189, 9474, 9472, 6987, 8441, 9786, 19133, 11403, 19134, 6991, 19135, 6996, 6925, 19131, 2]
 // Exports: useActivityIndicatorState
 
-// Module 19120 (GuildsBarActivityIndicator)
+// Module 19132 (GuildsBarActivityIndicator)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5916 */;
@@ -13,15 +13,15 @@ import AssetRegistryDefault from "AssetRegistry" /* 6925 */;
 import StageIcon from "StageIcon" /* 6987 */;
 import VoiceNormalIcon from "VoiceNormalIcon" /* 6991 */;
 import AppsIcon from "AppsIcon" /* 6996 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 8439 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 9469 */;
-import CalendarIcon from "CalendarIcon" /* 9471 */;
-import ScreenIcon from "ScreenIcon" /* 9783 */;
-import VideoIcon from "VideoIcon" /* 11400 */;
-import useGuildsBarGuildMediaStateDefault from "useGuildsBarGuildMediaState" /* 19119 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 19121 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 19122 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 19123 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 8441 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 9472 */;
+import CalendarIcon from "CalendarIcon" /* 9474 */;
+import ScreenIcon from "ScreenIcon" /* 9786 */;
+import VideoIcon from "VideoIcon" /* 11403 */;
+import useGuildsBarGuildMediaStateDefault from "useGuildsBarGuildMediaState" /* 19131 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 19133 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 19134 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 19135 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

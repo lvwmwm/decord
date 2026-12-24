@@ -17,7 +17,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c10, c9, closeResult;
+let _require, c10, c9, imageBitmap;
 
 let tmp2;
 const FileExtensionUtils = tmp2(6843);
@@ -93,18 +93,17 @@ obj = function _transcodeImageToPng() {
             } else {
               closure_0 = undefined;
               offscreenCanvas = undefined;
-              closeResult = undefined;
               tmp = undefined;
               const _Blob = Blob;
               const items = [closure_0];
-              const self3 = this;
-              const self4 = this;
+              const self = this;
+              const self2 = this;
               const obj4 = { type };
               const blob = new Blob(items, obj4);
+              imageBitmap = globalThis.createImageBitmap(blob);
               c6 = 1;
               c7 = 1;
-              const obj5 = { value: globalThis.createImageBitmap(blob), done: false };
-              return obj5;
+              return { value: imageBitmap, done: false };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {
@@ -116,12 +115,12 @@ obj = function _transcodeImageToPng() {
             } else {
               closure_0 = value;
               c5 = 1;
-              const self = this;
-              const self2 = this;
+              const self3 = this;
+              const self4 = this;
               offscreenCanvas = new globalThis.OffscreenCanvas(closure_0.width, closure_0.height);
-              closeResult = offscreenCanvas.getContext("2d");
-              closure_131_1(closure_131_2[3])(null != closeResult, "Failed to acquire 2d context for image transcode");
-              closeResult.drawImage(closure_0, 0, 0);
+              imageBitmap = offscreenCanvas.getContext("2d");
+              closure_131_1(closure_131_2[3])(null != imageBitmap, "Failed to acquire 2d context for image transcode");
+              imageBitmap.drawImage(closure_0, 0, 0);
               c6 = 3;
               c7 = 1;
               const obj7 = { value: offscreenCanvas.convertToBlob({ type: "image/png" }), done: false };
@@ -129,7 +128,7 @@ obj = function _transcodeImageToPng() {
             }
           } else if (2 === c6) {
             c5 = 0;
-            closeResult = closure_0.close();
+            imageBitmap = closure_0.close();
             throw closure_4;
           } else if (3 === c6) {
             if (arg0 === 1) {
@@ -137,38 +136,38 @@ obj = function _transcodeImageToPng() {
               throw value;
             } else if (arg0 === 2) {
               c5 = 0;
-              closeResult = closure_0;
+              imageBitmap = closure_0;
               closure_0.close();
               c7 = 3;
               return { value, done: true };
             } else {
               tmp = value;
-              closeResult = tmp.arrayBuffer();
+              imageBitmap = tmp.arrayBuffer();
               c6 = 4;
               c7 = 1;
-              return { value: closeResult, done: false };
+              return { value: imageBitmap, done: false };
             }
           } else if (arg0 === 1) {
             c7 = 3;
             throw value;
           } else if (arg0 === 2) {
             c5 = 0;
-            closeResult = closure_0;
+            imageBitmap = closure_0;
             closure_0.close();
             c7 = 3;
             return { value, done: true };
           } else {
             c5 = 0;
-            closeResult = closure_0;
+            imageBitmap = closure_0;
             closure_0.close();
             c7 = 3;
             return { value, done: true };
           }
-        } catch (tmp18) {
-          closure_4 = tmp18;
+        } catch (tmp24) {
+          closure_4 = tmp24;
           if (0 === c5) {
             c7 = 3;
-            throw tmp18;
+            throw tmp24;
           } else {
             c6 = 2;
           }
@@ -1911,8 +1910,8 @@ let obj2 = {
               if (app != null) {
                 updatePhoenix = app.updatePhoenix;
               }
-              const tmp7 = null != updatePhoenix && null != app.canInstallPhoenix;
-              tmp4 = tmp7;
+              const tmp8 = null != updatePhoenix && null != app.canInstallPhoenix;
+              tmp4 = tmp8;
               if (tmp4) {
                 c1 = 1;
                 c0 = 1;
@@ -1933,9 +1932,9 @@ let obj2 = {
           c0 = 3;
           const obj5 = { value: tmp4, done: true };
           return obj5;
-        } catch (tmp8) {
+        } catch (tmp9) {
           c0 = 3;
-          throw tmp8;
+          throw tmp9;
         }
       }
     })();

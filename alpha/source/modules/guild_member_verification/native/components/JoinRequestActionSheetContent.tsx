@@ -1,9 +1,9 @@
-// Module ID: 19484
-// Function ID: 19485
+// Module ID: 19497
+// Function ID: 19498
 // Name: JoinRequestActionSheetContent
-// Dependencies: [19, 17, 5250, 7819, 7886, 21, 5398, 575, 9074, 16209, 9072, 8983, 5977, 19482, 9081, 9090, 15215, 16317, 16423, 504, 14079, 5769, 5939, 6961, 1114, 5770, 15465, 5925, 7145, 5223, 11, 7850, 6257, 8273, 7045, 10848, 1637, 19485, 2]
+// Dependencies: [19, 17, 5250, 7819, 7887, 21, 5398, 575, 9076, 16219, 9074, 8985, 5977, 19495, 9083, 9092, 15225, 16327, 16433, 504, 14087, 5769, 5939, 6961, 1114, 5770, 15476, 5925, 7145, 5223, 11, 7850, 6257, 8275, 7045, 10851, 1637, 19498, 2]
 
-// Module 19484 (JoinRequestActionSheetContent)
+// Module 19497 (JoinRequestActionSheetContent)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,8 +13,8 @@ import MemberVerificationTypes from "MemberVerificationTypes" /* 5770 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7819 */;
-import Constants from "Constants" /* 7886 */;
-import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 19482 */;
+import Constants from "Constants" /* 7887 */;
+import openJoinRequestActionSheetDefault from "openJoinRequestActionSheet" /* 19495 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import Fragment from "Fragment" /* 21 */;
@@ -50,7 +50,7 @@ function OpenInterviewButton(arg0) {
     const tmp2 = null != interviewChannelId && null != ChannelStore.getChannel(tmp);
     return tmp2;
   }, items1);
-  const obj2 = interviewChannelId(14079);
+  const obj2 = interviewChannelId(14087);
   const joinRequestButtonActions = obj2.useJoinRequestButtonActions(joinRequest, interviewChannelId);
   ({ handleOpenInterview, submitting } = joinRequestButtonActions);
   const obj3 = interviewChannelId(5769);
@@ -103,11 +103,11 @@ let closure_12 = react.memo(function JoinRequestActionSheetHeader(user) {
   user = user.user;
   ({ displayProfile, joinRequest } = user);
   const tmp = joinRequest;
-  const tmp3 = joinRequest(9074)();
-  const tmp4 = joinRequest(16209)(ACTION_SHEET_MAX_WIDTH);
-  ({ primaryColor, secondaryColor, theme } = joinRequest(9072)({ user, displayProfile }));
-  joinRequest(9072)({ user, displayProfile });
-  let obj = user(8983);
+  const tmp3 = joinRequest(9076)();
+  const tmp4 = joinRequest(16219)(ACTION_SHEET_MAX_WIDTH);
+  ({ primaryColor, secondaryColor, theme } = joinRequest(9074)({ user, displayProfile }));
+  joinRequest(9074)({ user, displayProfile });
+  let obj = user(8985);
   const userProfileColors = obj.useUserProfileColors({ theme, primaryColor, secondaryColor });
   const items = [joinRequest, user.id];
   ({ gradientFallbackBackground, containerBackground, avatarBackground, statusBackground } = userProfileColors);
@@ -116,11 +116,11 @@ let closure_12 = react.memo(function JoinRequestActionSheetHeader(user) {
   if (null != user) {
     const obj2 = { children: items1 };
     const obj3 = { user, displayProfile, bannerHeight: tmp4 };
-    items1 = [closure_8(tmp(9081), obj3), ];
+    items1 = [closure_8(tmp(9083), obj3), ];
     const obj5 = { user, disableStatus: true, backgroundColor: avatarBackground, statusStyle: obj6, onPress: tmp8 };
     const obj4 = { children: items2 };
     obj6 = { backgroundColor: statusBackground };
-    items2 = [closure_8(tmp(9090), obj5), ];
+    items2 = [closure_8(tmp(9092), obj5), ];
     const obj7 = { fallbackBackground: gradientFallbackBackground, primaryColor, secondaryColor, containerStyle: items3, children: closure_9(View, obj9) };
     items3 = [, , ];
     ({ profileContentWrapper: arr4[0], profileContent: arr4[1] } = tmp3);
@@ -129,10 +129,10 @@ let closure_12 = react.memo(function JoinRequestActionSheetHeader(user) {
     obj9 = { style: tmp3.primaryInfo, children: items4 };
     items4 = [, ];
     const obj10 = { user, displayProfile, badgeContainerBackground: containerBackground, isPreviewingChanges: false };
-    const tmpResult = tmp(15215);
-    items4[0] = closure_8(tmp6(16317).PrimaryInfo, obj10);
+    const tmpResult = tmp(15225);
+    items4[0] = closure_8(tmp6(16327).PrimaryInfo, obj10);
     const obj11 = { user };
-    items4[1] = closure_8(tmp(16423), obj11);
+    items4[1] = closure_8(tmp(16433), obj11);
     items2[1] = closure_8(tmpResult, obj7);
     items1[1] = closure_9(View, obj4);
     tmp9 = closure_9(closure_10, obj2);
@@ -175,7 +175,7 @@ let closure_14 = react.memo(function JoinRequestActionSheetApplicationActions(jo
       const obj2 = { style: tmp.statusContainer, children: items1 };
       const obj3 = { style: tmp.statusRow, children: items };
       const obj4 = { size: "lg", color: nativeDefault.colors.STATUS_WARNING };
-      const HourglassIcon = tmp2(15465).HourglassIcon;
+      const HourglassIcon = tmp2(15476).HourglassIcon;
       items = [metroImportAll(HourglassIcon, obj4), ];
       const obj5 = { children: metroImportAll(Text8, obj6) };
       obj6 = { variant: "body-md/medium", color: "mobile-text-heading-primary", children: intl6.string(intl8.t["Vr+7eO"]) };
@@ -319,27 +319,27 @@ let closure_15 = react.memo(function JoinRequestActionSheetApplicationActions(jo
   const callback = react.useCallback(() => {
     openJoinRequestActionSheetDefault(joinRequest);
   }, items);
-  const obj = joinRequest(14079);
+  const obj = joinRequest(14087);
   const joinRequestButtonActions = obj.useJoinRequestButtonActions(joinRequest, joinRequest.interviewChannelId, callback);
   ({ submitting, approveRequest, rejectRequest, handleOpenInterview } = joinRequestButtonActions);
   const ButtonGroup = joinRequest(6257).ButtonGroup;
   const obj2 = { variant: "primary", icon: closure_8(CheckmarkLargeIcon, obj3), label: intl.string(joinRequest(1114).t.BzjDQJ), onPress: approveRequest, disabled: submitting };
-  const IconButton = joinRequest(8273).IconButton;
+  const IconButton = joinRequest(8275).IconButton;
   obj3 = { color: nativeDefault.colors.WHITE, size: "lg" };
   CheckmarkLargeIcon = joinRequest(7045).CheckmarkLargeIcon;
   intl = joinRequest(1114).intl;
   const children = [closure_8(IconButton, obj2), , ];
   const obj4 = { variant: "destructive", icon: closure_8(XLargeIcon, obj5), label: intl2.string(joinRequest(1114).t.hDtbsz), onPress: rejectRequest, disabled: submitting };
-  const IconButton2 = joinRequest(8273).IconButton;
+  const IconButton2 = joinRequest(8275).IconButton;
   obj5 = { color: nativeDefault.colors.WHITE, size: "lg" };
-  XLargeIcon = joinRequest(10848).XLargeIcon;
+  XLargeIcon = joinRequest(10851).XLargeIcon;
   intl2 = joinRequest(1114).intl;
   children[1] = closure_8(IconButton2, obj4);
   let tmp6Result = null == joinRequest.interviewChannelId;
   const tmp5 = closure_9;
   if (tmp6Result) {
     const obj6 = { variant: "secondary", icon: closure_8(ChatIcon, obj7), label: intl3.string(joinRequest(1114).t.KQeYoC), onPress: handleOpenInterview, disabled: submitting };
-    const IconButton3 = tmp2(8273).IconButton;
+    const IconButton3 = tmp2(8275).IconButton;
     obj7 = { color: nativeDefault.colors.CONTROL_SECONDARY_TEXT_DEFAULT, size: "lg" };
     ChatIcon = tmp2(6961).ChatIcon;
     intl3 = tmp2(1114).intl;
@@ -523,7 +523,7 @@ const memoResult = react.memo(function JoinRequestActionSheetContent(displayProf
   items1[2] = closure_8(View, obj6);
   items1[3] = closure_8(closure_17, { joinRequest, user });
   const obj7 = { guildId: joinRequest.guildId, userId: joinRequest.userId, selectedJoinRequestId: joinRequest.joinRequestId };
-  items1[4] = closure_8(tmp2(19485), obj7);
+  items1[4] = closure_8(tmp2(19498), obj7);
   return closure_9(View, obj);
 });
 size = size_mod;

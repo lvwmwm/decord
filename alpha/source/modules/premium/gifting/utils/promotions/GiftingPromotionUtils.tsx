@@ -1,17 +1,17 @@
-// Module ID: 10693
-// Function ID: 10694
+// Module ID: 10696
+// Function ID: 10697
 // Name: GiftingPromotionUtils
-// Dependencies: [32, 19, 9827, 504, 8910, 10694, 10695, 9831, 7930, 5234, 2]
+// Dependencies: [32, 19, 9830, 504, 8912, 10697, 10698, 9834, 7931, 5234, 2]
 // Exports: combinePromotionStyles, createBackgroundStyle, createGradientStyle, getRewardAssetIdMap, shouldShowGiftPromotionReminderNotice, useFetchClaimableGiftingPromotionRewardSkuIds, useIsPlanEligibleForGiftingPromotion, useShouldAutoSelectGiftingPromotionReward
 
-// Module 10693 (GiftingPromotionUtils)
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7930 */;
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9831 */;
-import GiftingPromotionPlanEligibility from "GiftingPromotionPlanEligibility" /* 10694 */;
-import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 10695 */;
+// Module 10696 (GiftingPromotionUtils)
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9834 */;
+import GiftingPromotionPlanEligibility from "GiftingPromotionPlanEligibility" /* 10697 */;
+import GiftPromotionReminderExperiment2 from "GiftPromotionReminderExperiment" /* 10698 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import PromotionsStore from "PromotionsStore" /* 9827 */;
+import PromotionsStore from "PromotionsStore" /* 9830 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

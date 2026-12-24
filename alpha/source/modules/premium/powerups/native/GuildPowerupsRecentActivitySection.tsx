@@ -1,19 +1,19 @@
-// Module ID: 14018
-// Function ID: 14019
+// Module ID: 14026
+// Function ID: 14027
 // Name: GuildPowerupsRecentActivitySection
-// Dependencies: [17, 5399, 21, 5398, 575, 14019, 5223, 504, 8645, 10340, 14021, 14023, 1189, 5925, 14025, 1114, 2]
+// Dependencies: [17, 5399, 21, 5398, 575, 14027, 5223, 504, 8647, 10343, 14029, 14031, 1189, 5925, 14033, 1114, 2]
 // Exports: default
 
-// Module 14018 (GuildPowerupsRecentActivitySection)
+// Module 14026 (GuildPowerupsRecentActivitySection)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import DateUtils from "DateUtils" /* 5223 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8645 */;
-import useMaybeGetSortedBoosts from "useMaybeGetSortedBoosts" /* 14019 */;
-import getBoostRowMessageTextDefault from "getBoostRowMessageText" /* 14025 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8647 */;
+import useMaybeGetSortedBoosts from "useMaybeGetSortedBoosts" /* 14027 */;
+import getBoostRowMessageTextDefault from "getBoostRowMessageText" /* 14033 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -58,11 +58,11 @@ function GuildPowerupsRecentActivityRow(row) {
     const tmp2Result2 = enhanced_role_colors_EnhancedRoleColorUtils;
     const isRoleStyleAndRoleColorsEligibleForERC = tmp2Result2.useIsRoleStyleAndRoleColorsEligibleForERC(boost.guildId, boost.userId, stateFromStores, processColorStringsArray);
     if ("gave" === phase) {
-      BoostGemSlashIcon = tmp2(10340).BoostGemIcon;
+      BoostGemSlashIcon = tmp2(10343).BoostGemIcon;
     } else if ("expiring" === phase) {
-      BoostGemSlashIcon = tmp2(14021).BoostTier1Icon;
+      BoostGemSlashIcon = tmp2(14029).BoostTier1Icon;
     } else {
-      BoostGemSlashIcon = tmp2(14023).BoostGemSlashIcon;
+      BoostGemSlashIcon = tmp2(14031).BoostGemSlashIcon;
     }
     const obj4 = { style: tmp.boostRowContainer, children: items1 };
     if ("gave" === phase) {

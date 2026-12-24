@@ -1,16 +1,16 @@
-// Module ID: 15416
-// Function ID: 15417
+// Module ID: 15427
+// Function ID: 15428
 // Name: UserProfileAddTagActionSheet
-// Dependencies: [19, 502, 8979, 21, 5398, 575, 7111, 15386, 7114, 1114, 15385, 7113, 7021, 7518, 504, 15391, 8027, 5848, 11029, 9094, 7818, 7817, 7161, 5924, 2]
+// Dependencies: [19, 502, 8981, 21, 5398, 575, 7111, 15397, 7114, 1114, 15396, 7113, 7021, 7518, 504, 15402, 8029, 5848, 11032, 9096, 7818, 7817, 7161, 5924, 2]
 // Exports: default
 
-// Module 15416 (UserProfileAddTagActionSheet)
+// Module 15427 (UserProfileAddTagActionSheet)
 import nativeDefault from "native" /* 575 */;
 import TableRowGroup2 from "TableRowGroup" /* 7113 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8027 */;
-import Constants from "Constants" /* 8979 */;
-import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15385 */;
-import UserProfileGameWidgetTagMetadata from "UserProfileGameWidgetTagMetadata" /* 15386 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8029 */;
+import Constants from "Constants" /* 8981 */;
+import UserProfileGameWidgetConstants from "UserProfileGameWidgetConstants" /* 15396 */;
+import UserProfileGameWidgetTagMetadata from "UserProfileGameWidgetTagMetadata" /* 15397 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Fragment from "Fragment" /* 21 */;

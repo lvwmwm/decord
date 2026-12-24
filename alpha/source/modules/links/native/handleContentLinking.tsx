@@ -1,10 +1,10 @@
-// Module ID: 12548
-// Function ID: 12549
+// Module ID: 12554
+// Function ID: 12555
 // Name: handleContentLinking
-// Dependencies: [5, 5978, 1071, 5973, 7901, 1100, 12127, 12476, 2]
+// Dependencies: [5, 5978, 1071, 5973, 7902, 1100, 12131, 12482, 2]
 // Exports: default
 
-// Module 12548 (handleContentLinking)
+// Module 12554 (handleContentLinking)
 import Constants from "Constants" /* 1071 */;
 import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5978 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -63,7 +63,7 @@ let obj = function _handleContentLinking() {
               isAppStartupNavigation = undefined;
               messageId = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else {
             if (1 === messageId) {

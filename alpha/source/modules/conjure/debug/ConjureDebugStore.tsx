@@ -1,13 +1,13 @@
-// Module ID: 8037
-// Function ID: 8038
+// Module ID: 8039
+// Function ID: 8040
 // Name: ConjureDebugStore
-// Dependencies: [504, 8038, 8039, 572, 2]
+// Dependencies: [504, 8040, 8041, 572, 2]
 
-// Module 8037 (ConjureDebugStore)
+// Module 8039 (ConjureDebugStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjurePerfTraceBatches from "ConjurePerfTraceBatches" /* 8038 */;
-import ConjureUsageTypes from "ConjureUsageTypes" /* 8039 */;
+import ConjurePerfTraceBatches from "ConjurePerfTraceBatches" /* 8040 */;
+import ConjureUsageTypes from "ConjureUsageTypes" /* 8041 */;
 import size from "module_2" /* 2 */;
 
 let set, set2, set3, set4;

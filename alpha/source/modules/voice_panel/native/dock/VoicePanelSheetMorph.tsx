@@ -1,10 +1,10 @@
-// Module ID: 12149
-// Function ID: 12150
+// Module ID: 12155
+// Function ID: 12156
 // Name: VoicePanelSheetMorph
 // Dependencies: [2]
 // Exports: getDockRect, getDockRowOpacity, getSheetMorphFadeProgress, isDockRowTouchable, scaleDockAroundCenter, shrinkDockAroundCenter
 
-// Module 12149 (VoicePanelSheetMorph)
+// Module 12155 (VoicePanelSheetMorph)
 import size_mod from "module_2" /* 2 */;
 
 let tmp10;
@@ -84,6 +84,7 @@ export const SHEET_MORPH_DOCKING_DOCK_FADE = obj;
 export const SHEET_MORPH_EXPANDING_PANEL_FADE = { start: 0.1, end: 0.45 };
 export const SHEET_MORPH_EXPANDING_DOCK_FADE = obj2;
 export const SHEET_MORPH_JOINING_PANEL_FADE = { start: 0.75, end: 1 };
+export const SHEET_MORPH_REMOTE_DRAWER_CLOSING_FADE = { start: 0.75, end: 1 };
 export const DOCK_CONTENT_SWAP_TIMING = { duration: 80 };
 export const SHEET_COMMIT_FLING_VELOCITY = 800;
 export { getSheetMorphFadeProgress };

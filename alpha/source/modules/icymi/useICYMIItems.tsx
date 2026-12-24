@@ -1,14 +1,14 @@
-// Module ID: 19380
-// Function ID: 19381
+// Module ID: 19393
+// Function ID: 19394
 // Name: useICYMIItems
-// Dependencies: [19, 9175, 9180, 9185, 504, 9187, 2]
+// Dependencies: [19, 9177, 9182, 9187, 504, 9189, 2]
 // Exports: default
 
-// Module 19380 (useICYMIItems)
-import ICYMITypes from "ICYMITypes" /* 9180 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9187 */;
+// Module 19393 (useICYMIItems)
+import ICYMITypes from "ICYMITypes" /* 9182 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9189 */;
 import react from "react" /* 19 */;
-import ICYMIStore from "ICYMIStore" /* 9175 */;
+import ICYMIStore from "ICYMIStore" /* 9177 */;
 import size from "module_2" /* 2 */;
 
 function createItem(id, type, unread, waterwheelsDiscoverEnabled, isWaterwheelsCardEligible) {
@@ -87,7 +87,7 @@ export default function useICYMIItems() {
   }
   const isWaterwheelsCardEligible = obj.isWaterwheelsCardEligible;
   let stateFromStores1;
-  const obj2 = stateFromStores1(9185);
+  const obj2 = stateFromStores1(9187);
   const waterwheelsDiscoverEnabled = obj2.useWaterwheelsDiscoverEnabled("icymi_items");
   const items = [ICYMIStore];
   const obj3 = stateFromStores1(504);
@@ -127,7 +127,7 @@ export default function useICYMIItems() {
           let tmp10 = stateFromStoresObject[tmp7.id];
           let tmp11 = null == tmp10;
           if (tmp11) {
-            tmp11 = tmp7.type === stateFromStores1(9180).ICYMIItemTypes.MESSAGE;
+            tmp11 = tmp7.type === stateFromStores1(9182).ICYMIItemTypes.MESSAGE;
           }
           if (tmp11) {
             let message_context = tmp7.data.message_context;
@@ -174,7 +174,7 @@ export default function useICYMIItems() {
           let tmp27 = stateFromStoresObject[tmp24.id];
           let tmp28 = null == tmp27;
           if (tmp28) {
-            tmp28 = tmp24.type === stateFromStores1(9180).ICYMIItemTypes.MESSAGE;
+            tmp28 = tmp24.type === stateFromStores1(9182).ICYMIItemTypes.MESSAGE;
           }
           if (tmp28) {
             let message_context2 = tmp24.data.message_context;

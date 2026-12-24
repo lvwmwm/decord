@@ -1,14 +1,13 @@
-// Module ID: 17014
-// Function ID: 17015
+// Module ID: 17024
+// Function ID: 17025
 // Name: useProfileEditorBadges
-// Dependencies: [19, 9095, 9080, 17015, 504, 9100, 16387, 2]
+// Dependencies: [19, 9097, 9082, 17025, 504, 17026, 16397, 2]
 // Exports: default
 
-// Module 17014 (useProfileEditorBadges)
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9100 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 16387 */;
+// Module 17024 (useProfileEditorBadges)
+import PendingBadgeSettings from "PendingBadgeSettings" /* 16397 */;
 import react from "react" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9097 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -19,15 +18,15 @@ let result = size.fileFinishedImporting("modules/badges/useProfileEditorBadges.t
 export default function useProfileEditorBadges(arg0, arg1) {
   let closure_0;
   let closure_1;
+  let items4;
   let items5;
-  let items6;
   let pendingBadgeDisplayOrder;
   let someResult;
   let stateFromStores;
   _require = arg0;
   const tmp = require("useBadges")(arg1);
   importDefault = tmp;
-  let tmp2 = require("usePendingBadgeSettings")();
+  const tmp2 = require("usePendingBadgeSettings")();
   pendingBadgeDisplayOrder = tmp2.pendingBadgeDisplayOrder;
   const pendingBadgeHiddenBadges = tmp2.pendingBadgeHiddenBadges;
   let obj = require("get initialized");
@@ -38,20 +37,13 @@ export default function useProfileEditorBadges(arg0, arg1) {
   const items2 = [stateFromStores];
   const items3 = [arg0];
   const stateFromStoresArray = obj2.useStateFromStoresArray(items2, () => BadgeDirectoryStore.getBadges(closure_0), items3);
-  const items4 = [arg0];
-  const effect = pendingBadgeHiddenBadges.useEffect(() => {
-    const tmp2 = BadgeDirectoryStore.hasCatalogFor(closure_0) && !BadgeDirectoryStore.isCatalogStaleFor(closure_0);
-    if (!tmp2) {
-      const obj2 = BadgeDirectoryActionCreators;
-      const badgeDirectory = obj2.fetchBadgeDirectory(tmp, { isAutomatic: true });
-    }
-  }, items4);
+  require("useFreshBadgeCatalog")(arg0);
   const obj3 = {
     pendingBadges: pendingBadgeHiddenBadges.useMemo(() => {
       const obj = PendingBadgeSettings;
       const obj2 = { pendingBadgeDisplayOrder, pendingBadgeHiddenBadges };
       return obj.getPendingProfileBadges(closure_1, stateFromStoresArray, obj2);
-    }, items5),
+    }, items4),
     pendingCatalogBadges: pendingBadgeHiddenBadges.useMemo(() => {
       let found = null;
       if (stateFromStores) {
@@ -61,11 +53,11 @@ export default function useProfileEditorBadges(arg0, arg1) {
         found = result.filter((owned) => owned.owned && !owned.hidden);
       }
       return found;
-    }, items6),
+    }, items5),
     ownsAnyBadge: someResult
   };
-  items5 = [tmp, stateFromStoresArray, pendingBadgeDisplayOrder, pendingBadgeHiddenBadges];
-  items6 = [stateFromStores, stateFromStoresArray, pendingBadgeDisplayOrder, pendingBadgeHiddenBadges];
+  items4 = [tmp, stateFromStoresArray, pendingBadgeDisplayOrder, pendingBadgeHiddenBadges];
+  items5 = [stateFromStores, stateFromStoresArray, pendingBadgeDisplayOrder, pendingBadgeHiddenBadges];
   someResult = !stateFromStores;
   if (stateFromStores) {
     someResult = stateFromStoresArray.some((owned) => owned.owned);

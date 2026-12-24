@@ -1,10 +1,10 @@
-// Module ID: 21094
-// Function ID: 21095
+// Module ID: 21108
+// Function ID: 21109
 // Name: RoleIconUploadUtils
 // Dependencies: [5, 1071, 1395, 1419, 1500, 2]
 // Exports: fetchCustomEmojiAsPngDataUri
 
-// Module 21094 (RoleIconUploadUtils)
+// Module 21108 (RoleIconUploadUtils)
 import Constants from "Constants" /* 1071 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
@@ -18,7 +18,7 @@ let obj = function _fetchCustomEmojiAsPngDataUri() {
     let c5 = 0;
     let c6 = 0;
     return (async (arg0, value) => {
-      let obj10;
+      let obj7;
       if (c6 === 2) {
         c6 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -49,8 +49,8 @@ let obj = function _fetchCustomEmojiAsPngDataUri() {
               c5 = 1;
               c6 = 1;
               const obj4 = { id, animated: false, size, forcePNG: true };
-              const obj5 = { value: fetch(obj10.getEmojiURL(obj4)), done: false };
-              obj10 = AvatarUtils;
+              const obj5 = { value: fetch(obj7.getEmojiURL(obj4)), done: false };
+              obj7 = AvatarUtils;
               return obj5;
             }
           } else if (1 === c5) {
@@ -67,8 +67,8 @@ let obj = function _fetchCustomEmojiAsPngDataUri() {
               readFileAsBase64 = tmp16.readFileAsBase64;
               c5 = 2;
               c6 = 1;
-              const obj7 = { value: id.blob(), done: false };
-              return obj7;
+              const obj8 = { value: id.blob(), done: false };
+              return obj8;
             }
           } else if (2 === c5) {
             if (arg0 === 1) {
@@ -80,8 +80,8 @@ let obj = function _fetchCustomEmojiAsPngDataUri() {
             } else {
               c5 = 3;
               c6 = 1;
-              const obj9 = { value: readFileAsBase64(value), done: false };
-              return obj9;
+              const obj10 = { value: readFileAsBase64(value), done: false };
+              return obj10;
             }
           } else if (arg0 === 1) {
             c6 = 3;
@@ -95,9 +95,9 @@ let obj = function _fetchCustomEmojiAsPngDataUri() {
             obj = { value: closure_131_3 + readFileAsBase64.slice(readFileAsBase64.indexOf(",") + 1), done: true };
             return obj;
           }
-        } catch (tmp18) {
+        } catch (tmp23) {
           c6 = 3;
-          throw tmp18;
+          throw tmp23;
         }
       }
     })();

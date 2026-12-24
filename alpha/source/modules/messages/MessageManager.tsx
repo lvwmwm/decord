@@ -1,9 +1,9 @@
-// Module ID: 9243
-// Function ID: 9244
+// Module ID: 9247
+// Function ID: 9248
 // Name: MessageManager
-// Dependencies: [32, 5578, 5980, 5253, 8478, 5250, 5262, 5577, 5302, 5767, 1071, 5256, 1088, 3, 9244, 6722, 9274, 6724, 9275, 8158, 6228, 9276, 510, 5557, 1100, 8480, 5832, 1114, 572, 7785, 2]
+// Dependencies: [32, 5578, 5980, 5253, 8480, 5250, 5262, 5577, 5302, 5767, 1071, 5256, 1088, 3, 9248, 6722, 9209, 6724, 9278, 8160, 6228, 9279, 510, 5557, 1100, 8482, 5832, 1114, 572, 7785, 2]
 
-// Module 9243 (MessageManager)
+// Module 9247 (MessageManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -17,15 +17,15 @@ import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
 import ChannelMessagesDefault from "ChannelMessages" /* 6722 */;
 import flow_Client from "flow/Client" /* 6724 */;
-import SidebarActionTypes from "SidebarActionTypes" /* 8480 */;
-import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 9244 */;
-import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9274 */;
-import RestoreFirstUnreadRecoveryExperiment from "RestoreFirstUnreadRecoveryExperiment" /* 9275 */;
-import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9276 */;
+import SidebarActionTypes from "SidebarActionTypes" /* 8482 */;
+import AttachmentUrlUtilsAll from "AttachmentUrlUtils" /* 9209 */;
+import getNitroMessagePrefetchKey from "getNitroMessagePrefetchKey" /* 9248 */;
+import RestoreFirstUnreadRecoveryExperiment from "RestoreFirstUnreadRecoveryExperiment" /* 9278 */;
+import getAdaptiveMessageLimit from "getAdaptiveMessageLimit" /* 9279 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8478 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8480 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
@@ -142,7 +142,7 @@ function fetchMessages(arg0) {
             if (!GatewayConnectionStore.isConnected()) {
               flag2 = true;
             }
-            const hasUnreadResult = tmp12(8158)(channelId) && ReadStateStore.hasUnread(channelId);
+            const hasUnreadResult = tmp12(8160)(channelId) && ReadStateStore.hasUnread(channelId);
             if (hasUnreadResult) {
               flag2 = true;
             }

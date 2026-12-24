@@ -1,8 +1,8 @@
-// Module ID: 20815
-// Function ID: 20816
+// Module ID: 20829
+// Function ID: 20830
 // Dependencies: [2]
 
-// Module 20815
+// Module 20829
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/FamilyKeysSpotIllustration-1x.png.js");

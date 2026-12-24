@@ -1,12 +1,12 @@
-// Module ID: 11061
-// Function ID: 11062
+// Module ID: 11064
+// Function ID: 11065
 // Name: useConjureProjectSettingsDraft
-// Dependencies: [5, 32, 19, 5552, 504, 11062, 11064, 8060, 11066, 5553, 7904, 11067, 11069, 11070, 7987, 8024, 11071, 1114, 4499, 11132, 7984, 11054, 11133, 2]
+// Dependencies: [5, 32, 19, 5552, 504, 11065, 11067, 8062, 11069, 5553, 7905, 11070, 11072, 11073, 7989, 8026, 11074, 1114, 4499, 11135, 7986, 11057, 11136, 2]
 // Exports: default
 
-// Module 11061 (useConjureProjectSettingsDraft)
+// Module 11064 (useConjureProjectSettingsDraft)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import useConjureSharingMode from "useConjureSharingMode" /* 11069 */;
+import useConjureSharingMode from "useConjureSharingMode" /* 11072 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

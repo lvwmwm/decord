@@ -1,10 +1,10 @@
-// Module ID: 13516
-// Function ID: 13517
+// Module ID: 13524
+// Function ID: 13525
 // Name: SubmittingOverlay
 // Dependencies: [21, 5398, 575, 1662, 5936, 5942, 5956, 2]
 // Exports: SubmittingOverlay
 
-// Module 13516 (SubmittingOverlay)
+// Module 13524 (SubmittingOverlay)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;

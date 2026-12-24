@@ -1,13 +1,13 @@
-// Module ID: 19613
-// Function ID: 19614
+// Module ID: 19627
+// Function ID: 19628
 // Name: ConjureSecretRequestState
-// Dependencies: [32, 19, 1114, 4499, 7978, 2]
+// Dependencies: [32, 19, 1114, 4499, 7979, 2]
 // Exports: secretRequestStatuses, useSecretRequestStatusChanged
 
-// Module 19613 (ConjureSecretRequestState)
+// Module 19627 (ConjureSecretRequestState)
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureChatTurns from "conjureChatTurns" /* 7978 */;
+import conjureChatTurns from "conjureChatTurns" /* 7979 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

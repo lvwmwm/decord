@@ -1,10 +1,10 @@
-// Module ID: 20808
-// Function ID: 20809
+// Module ID: 20822
+// Function ID: 20823
 // Name: PollsInteractionManager
-// Dependencies: [12268, 7785, 2]
+// Dependencies: [12274, 7785, 2]
 
-// Module 20808 (PollsInteractionManager)
-import PollsInteractionStore from "PollsInteractionStore" /* 12268 */;
+// Module 20822 (PollsInteractionManager)
+import PollsInteractionStore from "PollsInteractionStore" /* 12274 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;
 

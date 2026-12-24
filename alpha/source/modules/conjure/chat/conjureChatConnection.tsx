@@ -1,17 +1,17 @@
-// Module ID: 8053
-// Function ID: 8054
+// Module ID: 8055
+// Function ID: 8056
 // Name: conjureChatConnection
-// Dependencies: [572, 7981, 1114, 4499, 8054, 7993, 7984, 2]
+// Dependencies: [572, 7983, 1114, 4499, 8056, 7995, 7986, 2]
 // Exports: appendTurnStep, sendFailedStep, sendQueuedMessageAction
 
-// Module 8053 (conjureChatConnection)
+// Module 8055 (conjureChatConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureAgentReaction from "conjureAgentReaction" /* 7981 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7984 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7993 */;
-import ConjureAnalytics from "ConjureAnalytics" /* 8054 */;
+import conjureAgentReaction from "conjureAgentReaction" /* 7983 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7995 */;
+import ConjureAnalytics from "ConjureAnalytics" /* 8056 */;
 import size from "module_2" /* 2 */;
 
 let hasOwnProperty;
@@ -39,7 +39,7 @@ function handleProjectEvent(event, projectId) {
   const obj = DispatcherDefault;
   const obj2 = { type: "CONJURE_CHAT_PROJECT_EVENT", projectId, event };
   obj.dispatch(obj2);
-  const tmp3 = "app_channel_deleted" !== event.type && "remixed" !== event.type && "voice_channel_pin" !== event.type && "staff_notice" !== event.type;
+  const tmp3 = "app_channel_deleted" !== event.type && "remixed" !== event.type && "voice_channel_pin" !== event.type && "upstream_update_notice" !== event.type && "staff_notice" !== event.type;
   if (tmp3) {
     obj3 = ConjureActionCreators;
     const result = obj3.refreshConjureInstallState(projectId);
@@ -50,10 +50,18 @@ let obj = {
     hasOwnProperty = Object.prototype.hasOwnProperty;
     projectId = projectId.projectId;
     if (hasOwnProperty.call(closure_6, disposition.disposition)) {
-      obj3 = { type: "CONJURE_CHAT_MESSAGE_DISPOSITION", projectId, id: null, activeTurnId: null, disposition: null };
-      ({ id: obj2.id, active_turn_id: obj2.activeTurnId, disposition: obj2.disposition } = disposition);
-      const obj = DispatcherDefault;
-      obj.dispatch(obj3);
+      const obj = { type: "CONJURE_CHAT_MESSAGE_DISPOSITION", projectId, id: null, activeTurnId: null, disposition: null };
+      ({ id: obj.id, active_turn_id: obj.activeTurnId, disposition: obj.disposition } = disposition);
+      const dispatch = DispatcherDefault.dispatch;
+      DispatcherDefault;
+      if (null != disposition.queue_reply) {
+        obj3 = { queueReply: disposition.queue_reply };
+        const obj2 = { queueReply: disposition.queue_reply };
+      } else {
+        obj3 = {};
+      }
+      const merged = Object.assign(obj3);
+      dispatch(obj);
     }
   },
   setup_request_canceled(id, projectId) {
@@ -74,6 +82,7 @@ let obj = {
   app_channel_deleted: handleProjectEvent,
   remixed: handleProjectEvent,
   voice_channel_pin: handleProjectEvent,
+  upstream_update_notice: handleProjectEvent,
   staff_notice: handleProjectEvent,
   side_reply(id, projectId) {
     projectId = projectId.projectId;
@@ -143,7 +152,7 @@ let obj2 = {
       const tmp13Result = tmp13(572);
       tmp13Result.dispatch(obj3);
       const obj6 = { message: stringResult };
-      const trackConjureErrored = tmp11(8054).trackConjureErrored;
+      const trackConjureErrored = tmp11(8056).trackConjureErrored;
       ConjureAnalytics;
       const merged = Object.assign(tmp);
       trackConjureErrored(projectId, obj6);
@@ -270,7 +279,7 @@ let obj2 = {
       const tmp13Result = tmp13(572);
       tmp13Result.dispatch(obj3);
       const obj6 = { message: stringResult };
-      const trackConjureErrored = tmp11(8054).trackConjureErrored;
+      const trackConjureErrored = tmp11(8056).trackConjureErrored;
       ConjureAnalytics;
       const merged = Object.assign(tmp);
       trackConjureErrored(projectId, obj6);
@@ -439,7 +448,7 @@ let obj4 = { location: "agent", code: ConjureAnalytics.ConjureErrorCodes.AGENT_E
 let obj5 = { build_error: obj6, healthcheck_failed: obj7, error: { location: "agent", code: ConjureAnalytics.ConjureErrorCodes.AGENT_ERROR } };
 obj6 = { location: "build", code: ConjureAnalytics.ConjureErrorCodes.BUILD_FAILED };
 obj7 = { location: "healthcheck", code: ConjureAnalytics.ConjureErrorCodes.HEALTHCHECK_FAILED };
-let closure_6 = { steered: true, queued: true, restarting: true, answered: true };
+let closure_6 = { received: true, steered: true, queued: true, restarting: true, answered: true };
 ({ location: "agent", code: ConjureAnalytics.ConjureErrorCodes.AGENT_ERROR });
 let result = size.fileFinishedImporting("modules/conjure/chat/conjureChatConnection.tsx");
 

@@ -1,18 +1,18 @@
-// Module ID: 18866
-// Function ID: 18867
+// Module ID: 18878
+// Function ID: 18879
 // Name: ChannelListStickyHeader
-// Dependencies: [19, 17, 1071, 21, 1662, 5398, 575, 18838, 5601, 1114, 18867, 15821, 18865, 9585, 7033, 5270, 5916, 10084, 5925, 9587, 1189, 7887, 18883, 13742, 18887, 18888, 2]
+// Dependencies: [19, 17, 1071, 21, 1662, 5398, 575, 18850, 5601, 1114, 18879, 15832, 18877, 9588, 7033, 5270, 5916, 10087, 5925, 9590, 1189, 7888, 18895, 13750, 18899, 18900, 2]
 // Exports: default
 
-// Module 18866 (ChannelListStickyHeader)
+// Module 18878 (ChannelListStickyHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import GuildBadgeV2Default from "GuildBadgeV2" /* 9587 */;
-import openGuildActionSheetDefault from "openGuildActionSheet" /* 15821 */;
-import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18838 */;
-import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18865 */;
-import openFavoritesGuildActionSheetDefault from "openFavoritesGuildActionSheet" /* 18867 */;
-import LurkerServerPreviewJoinButtonDefault from "LurkerServerPreviewJoinButton" /* 18887 */;
+import GuildBadgeV2Default from "GuildBadgeV2" /* 9590 */;
+import openGuildActionSheetDefault from "openGuildActionSheet" /* 15832 */;
+import useIsGameCommunityServerPreviewDefault from "useIsGameCommunityServerPreview" /* 18850 */;
+import useStickyServerHeaderSubtitleDefault from "useStickyServerHeaderSubtitle" /* 18877 */;
+import openFavoritesGuildActionSheetDefault from "openFavoritesGuildActionSheet" /* 18879 */;
+import LurkerServerPreviewJoinButtonDefault from "LurkerServerPreviewJoinButton" /* 18899 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -111,7 +111,7 @@ export default function ChannelListStickyHeader(guild) {
     }
   }, items);
   const tmp10 = useStickyServerHeaderSubtitleDefault(guild);
-  const tmp6Result = guild(9585);
+  const tmp6Result = guild(9588);
   const isDiscoverableGuildResult = tmp6Result.isDiscoverableGuild(guild);
   const tmp6Result5 = guild(7033);
   const iOSPressEffects = tmp6Result5.useIOSPressEffects(4);
@@ -150,7 +150,7 @@ export default function ChannelListStickyHeader(guild) {
   const obj4 = { style: tmp.header, children: items2 };
   if (isFavoritesGuildIdResult) {
     const obj5 = { style: tmp.headerIcon, size: "sm", color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY };
-    const StarIcon = tmp6(10084).StarIcon;
+    const StarIcon = tmp6(10087).StarIcon;
     tmp23 = closure_6(StarIcon, obj5);
   }
   items2 = [tmp23, , , ];
@@ -162,7 +162,7 @@ export default function ChannelListStickyHeader(guild) {
   let tmp25Result = null;
   if (flag2) {
     const obj8 = { size: "xxs", color: nativeDefault.colors.TEXT_SUBTLE, style: tmp.chevron };
-    const ChevronSmallRightIcon = tmp6(7887).ChevronSmallRightIcon;
+    const ChevronSmallRightIcon = tmp6(7888).ChevronSmallRightIcon;
     tmp25Result = tmp25(ChevronSmallRightIcon, obj8);
   }
   items2[3] = tmp25Result;
@@ -201,14 +201,14 @@ export default function ChannelListStickyHeader(guild) {
   items6 = [tmp16Result2, ];
   let tmp25Result5 = null;
   if (isFavoritesGuildIdResult) {
-    tmp25Result5 = tmp25(tmp6(18883).FavoritesGuildHeaderActionButton, {});
+    tmp25Result5 = tmp25(tmp6(18895).FavoritesGuildHeaderActionButton, {});
   }
   items6[1] = tmp25Result5;
   items7 = [closure_7(closure_4, obj15), , , , ];
   let tmp25Result6 = null;
   if (flag) {
     const obj16 = { guild, useButtonComponent: true, useEventsButton: true };
-    tmp25Result6 = tmp25(tmp2(13742), obj16);
+    tmp25Result6 = tmp25(tmp2(13750), obj16);
   }
   items7[1] = tmp25Result6;
   if (tmp25Result7) {
@@ -222,7 +222,7 @@ export default function ChannelListStickyHeader(guild) {
   let tmp25Result8 = null;
   if (flag3) {
     const obj20 = { targetRef: ref, guild };
-    tmp25Result8 = tmp25(tmp2(18888), obj20);
+    tmp25Result8 = tmp25(tmp2(18900), obj20);
   }
   items7[4] = tmp25Result8;
   return closure_7(closure_4, obj14);

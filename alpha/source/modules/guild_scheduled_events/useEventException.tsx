@@ -1,17 +1,17 @@
-// Module ID: 9343
-// Function ID: 9344
+// Module ID: 9346
+// Function ID: 9347
 // Name: useEventException
 // Dependencies: [6036, 504, 2]
 // Exports: default, getEventException
 
-// Module 9343 (useEventException)
+// Module 9346 (useEventException)
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f98582 = (event_exception_id) => event_exception_id.event_exception_id === constants;
+const f98676 = (event_exception_id) => event_exception_id.event_exception_id === constants;
 const result = size.fileFinishedImporting("modules/guild_scheduled_events/useEventException.tsx");
 
 export default function useEventException(arg0, arg1) {
@@ -33,7 +33,7 @@ export default function useEventException(arg0, arg1) {
   _require = arg0;
   let found;
   if (stateFromStoresArray != null) {
-    found = stateFromStoresArray.find(f98582);
+    found = stateFromStoresArray.find(f98676);
   }
   return found;
 };
@@ -50,7 +50,7 @@ export function getEventException(recurrenceId, eventId) {
   let closure_0 = recurrenceId;
   let found;
   if (prop != null) {
-    found = prop.find(f98582);
+    found = prop.find(f98676);
   }
   return found;
 }

@@ -1,10 +1,10 @@
-// Module ID: 17150
-// Function ID: 17151
+// Module ID: 17162
+// Function ID: 17163
 // Name: useHexagonCampaignDaysLeft
 // Dependencies: [19, 1392, 5423, 1088, 504, 5426, 6215, 2]
 // Exports: useHexagonCampaignDaysLeft
 
-// Module 17150 (useHexagonCampaignDaysLeft)
+// Module 17162 (useHexagonCampaignDaysLeft)
 import DurationsDefault from "Durations" /* 1088 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5423 */;
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5426 */;

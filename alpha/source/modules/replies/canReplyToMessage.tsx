@@ -1,14 +1,14 @@
-// Module ID: 8659
-// Function ID: 8660
+// Module ID: 8661
+// Function ID: 8662
 // Name: canReplyToMessage
-// Dependencies: [32, 5330, 1392, 1071, 1082, 1087, 7945, 8660, 504, 2]
+// Dependencies: [32, 5330, 1392, 1071, 1082, 1087, 7946, 8662, 504, 2]
 // Exports: canReplyToMessage, useCanReplyToMessage
 
-// Module 8659 (canReplyToMessage)
+// Module 8661 (canReplyToMessage)
 import Constants2 from "Constants" /* 1082 */;
 import MessageTypes from "MessageTypes" /* 1087 */;
-import ThreadHooks from "ThreadHooks" /* 7945 */;
-import useUserCommunicationDisabled from "useUserCommunicationDisabled" /* 8660 */;
+import ThreadHooks from "ThreadHooks" /* 7946 */;
+import useUserCommunicationDisabled from "useUserCommunicationDisabled" /* 8662 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;

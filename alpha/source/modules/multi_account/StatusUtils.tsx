@@ -1,10 +1,10 @@
-// Module ID: 11377
-// Function ID: 11378
+// Module ID: 11380
+// Function ID: 11381
 // Name: StatusUtils
 // Dependencies: [1114, 2]
 // Exports: getStatusExpiryParts
 
-// Module 11377 (StatusUtils)
+// Module 11380 (StatusUtils)
 import intl from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

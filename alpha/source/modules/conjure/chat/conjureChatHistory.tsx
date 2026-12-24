@@ -1,12 +1,12 @@
-// Module ID: 7980
-// Function ID: 7981
+// Module ID: 7981
+// Function ID: 7982
 // Name: conjureChatHistory
-// Dependencies: [32, 7979, 11, 2]
+// Dependencies: [32, 7980, 7982, 11, 2]
 // Exports: messagesFromHistory
 
-// Module 7980 (conjureChatHistory)
+// Module 7981 (conjureChatHistory)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import conjureStepTimeline from "conjureStepTimeline" /* 7979 */;
+import conjureStepTimeline from "conjureStepTimeline" /* 7980 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -225,12 +225,15 @@ export function messagesFromHistory(entries) {
   let sum;
   function _loop() {
     let created_at;
+    let items;
     let items1;
+    let items3;
     let num;
-    let obj4;
     let obj6;
-    let tmp29;
-    let tmp30;
+    let obj8;
+    let tmp45;
+    let tmp46;
+    let tmp5;
     function interruptionAt(created_at, created_at2) {
       let tmp2;
       if ("publish_notice" === created_at.kind) {
@@ -242,105 +245,157 @@ export function messagesFromHistory(entries) {
       } else {
         tmp2 = null;
         if ("user" === created_at.role) {
-          let steered_at = created_at.steered_at;
-          if (steered_at == null) {
-            steered_at = null;
+          let created_at1;
+          if (null != created_at.steered_after_seq) {
+            created_at1 = created_at.created_at;
+          } else {
+            created_at1 = created_at.steered_at;
+            if (created_at1 == null) {
+              created_at1 = null;
+            }
           }
-          tmp2 = steered_at;
+          tmp2 = created_at1;
         }
       }
       return tmp2;
     }
-    function stepsAroundTimes(steps, arr) {
+    function stepsAroundCuts(steps, sorted) {
+      let afterSeq;
+      let at;
+      let tmp7;
+      let tmp8;
       if (null == steps) {
         return null;
       } else {
         const items = [[]];
-        HermesBuiltin.arraySpread(items, arr.map(() => []), 1);
+        HermesBuiltin.arraySpread(items, sorted.map(() => []), 1);
         num = 0;
-        const iter = steps[Symbol.iterator]();
-        const nextResult = iter.next();
-        while (iter !== undefined) {
-          let tmp5 = nextResult;
-          if (null == nextResult.ts) {
-            iter.return();
-            return null;
-          } else {
-            if (num < arr.length) {
-              if (arr[num] <= tmp5.ts) {
-                let sum = num + 1;
-                num = sum;
-                while (sum < arr.length) {
-                  if (arr[num] > tmp5.ts) {
-                    break;
-                  }
+        const obj2 = created_at(sorted[2]);
+        const segmentOf = obj2.scanTurnColumn(steps).segmentOf;
+        const entries = steps.entries();
+        const obj3 = entries[Symbol.iterator]();
+        while (obj3 !== undefined) {
+          let tmp6 = closure_3(tmp3, 2);
+          [tmp7, tmp8] = tmp6;
+          if (num < sorted.length) {
+            while (true) {
+              ({ afterSeq, at } = sorted[num]);
+              if (null != afterSeq) {
+                if (null != tmp8.turn_seq) {
+                  let sum = num + 1;
+                  num = sum;
                 }
               }
+              if (null == tmp8.ts) {
+                break;
+              }
             }
-            arr = items[num];
-            let arr2 = arr.push(tmp5);
-            continue;
+            obj3.return();
+            return null;
           }
+          let tmp22 = segmentOf[tmp7];
+          if (num > 0) {
+            if (tmp22 > 0) {
+              if (null == tmp8.segment) {
+                let obj = { segment: tmp22 };
+                let merged = Object.assign(tmp8);
+                let tmp28 = obj;
+                let tmp25Result = tmp25(tmp28);
+                continue;
+              }
+            }
+          }
+          tmp28 = tmp8;
         }
         return items;
       }
     }
     let tmp2 = created_at;
-    let tmp5 = num[c4];
+    const tmp3 = c4;
+    let tmp6 = num[c4];
     if ("side_reply" === created_at[c4].kind) {
-      let tmp65 = tmp3;
-      if (c4 > 0) {
+      if (null != created_at[c4].in_reply_to) {
         const diff = tmp3 - 1;
-        tmp65 = tmp3;
-        if ("user" === tmp2[diff].role) {
-          let tmp68 = tmp3;
-          tmp65 = tmp3;
-          if (null == tmp2[diff].steered_at) {
-            const diff1 = tmp68 - 1;
-            tmp65 = diff1;
-            while (0 < diff1) {
-              let diff2 = diff1 - 1;
-              tmp65 = diff1;
-              if ("user" !== created_at[diff2].role) {
-                break;
-              } else {
-                tmp68 = diff1;
-                tmp65 = diff1;
-                if (null != tmp70[diff2].steered_at) {
+        let id1;
+        if (tmp2[diff] != null) {
+          id1 = tmp83.id;
+        }
+        if (id1 === created_at[c4].in_reply_to) {
+          const steered_after_seq = tmp2[diff].steered_after_seq;
+          if (null == steered_after_seq) {
+            let obj = { indices: items, at: tmp5[diff].created_at };
+            items = [diff];
+            closure_3.push(obj);
+          }
+          let obj2 = { indices: items1, at: tmp6.created_at, afterSeq: steered_after_seq };
+          items1 = [tmp3];
+          closure_3.push(obj2);
+          return 0;
+        }
+      }
+      let tmp85 = tmp3;
+      if (tmp3 > 0) {
+        const diff1 = tmp3 - 1;
+        tmp85 = tmp3;
+        if ("user" === tmp2[diff1].role) {
+          tmp85 = tmp3;
+          if (null == tmp2[diff1].steered_at) {
+            let tmp86 = tmp3;
+            tmp85 = tmp3;
+            if (null == tmp2[diff1].steered_after_seq) {
+              const diff2 = tmp86 - 1;
+              tmp85 = diff2;
+              while (0 < diff2) {
+                let tmp88 = created_at;
+                let diff3 = diff2 - 1;
+                tmp85 = diff2;
+                if ("user" !== created_at[diff3].role) {
                   break;
+                } else {
+                  tmp85 = diff2;
+                  if (null != tmp88[diff3].steered_at) {
+                    break;
+                  } else {
+                    tmp86 = diff2;
+                    tmp85 = diff2;
+                    if (null != tmp88[diff3].steered_after_seq) {
+                      break;
+                    }
+                  }
                 }
               }
             }
           }
         }
       }
-      let items = [];
-      let sum = tmp65;
-      if (tmp65 <= c4) {
+      const items2 = [];
+      let sum = tmp85;
+      if (tmp85 <= c4) {
         do {
-          let arr = items.push(sum);
+          let arr3 = items2.push(sum);
           sum = sum + 1;
         } while (sum <= c4);
       }
-      const created_at3 = num[tmp65].created_at;
+      const created_at3 = num[tmp85].created_at;
       const _Number = Number;
       if (Number.isFinite(created_at3)) {
-        let obj = { indices: items, at: created_at3 };
-        let arr2 = closure_3.push(obj);
+        const obj4 = { indices: items2, at: created_at3, afterSeq: created_at[tmp85].steered_after_seq };
+        closure_3.push(obj4);
       }
       return 0;
     } else {
-      const tmp80 = interruptionAt(created_at[c4], tmp5);
-      if (null != tmp80) {
-        const obj2 = { indices: items1, at: tmp80 };
-        items1 = [tmp3];
-        closure_3.push(obj2);
+      const tmp103 = interruptionAt(created_at[c4], tmp6);
+      if (null != tmp103) {
+        const obj5 = { indices: items3, at: tmp103, afterSeq: created_at[c4].steered_after_seq };
+        items3 = [tmp3];
+        closure_3.push(obj5);
         return 0;
       } else {
-        const id2 = tmp5.id;
+        let num5;
+        const id2 = tmp6.id;
         const startsWithResult = id2.startsWith(length);
-        let tmp6;
-        const arr11 = length;
+        let tmp7;
+        const arr13 = length;
         if (!startsWithResult) {
           if ("assistant" === created_at[c4].role) {
             if (null == created_at[c4].ts) {
@@ -353,24 +408,24 @@ export function messagesFromHistory(entries) {
                     turn_id = found.turn_id;
                   }
                 }
-                tmp6 = turn_id;
+                tmp7 = turn_id;
               }
             }
           }
         }
         if (!startsWithResult) {
-          if (null == tmp6) {
+          if (null == tmp7) {
             return 0;
           }
         }
-        let substr = tmp6;
-        if (tmp6 == null) {
-          const id1 = tmp5.id;
-          substr = id1.slice(arr11.length);
+        let substr = tmp7;
+        if (tmp7 == null) {
+          const id3 = tmp6.id;
+          substr = id3.slice(arr13.length);
         }
-        if (null != tmp6) {
-          let tmp11 = snowflakeTimeOf;
-          let created_at2 = snowflakeTimeOf(tmp6);
+        if (null != tmp7) {
+          let tmp12 = snowflakeTimeOf;
+          let created_at2 = snowflakeTimeOf(tmp7);
           if (created_at2 == null) {
             const steps = tmp4.steps;
             let ts;
@@ -383,21 +438,21 @@ export function messagesFromHistory(entries) {
             created_at2 = ts;
           }
           if (created_at2 == null) {
-            created_at2 = tmp5.created_at;
+            created_at2 = tmp6.created_at;
           }
           created_at = created_at2;
         } else {
-          created_at = tmp5.created_at;
+          created_at = tmp6.created_at;
         }
         num = Infinity;
-        if (null == tmp6) {
-          let num2 = tmp5.settled_at;
+        if (null == tmp7) {
+          let num2 = tmp6.settled_at;
           if (num2 == null) {
             num2 = -Infinity;
           }
           num = num2;
         }
-        let tmp14 = closure_3;
+        let tmp15 = closure_3;
         mapped = closure_3.map((indices) => {
           if (indices.indices.length <= 1) {
             return indices;
@@ -410,71 +465,130 @@ export function messagesFromHistory(entries) {
             });
             let tmp = indices;
             if (0 !== found.length) {
-              tmp = { indices: found, at: (0)[found[0]].created_at };
               const obj = { indices: found, at: (0)[found[0]].created_at };
+              const merged = Object.assign(indices);
+              tmp = obj;
             }
             return tmp;
           }
         });
-        const found1 = mapped.filter((item) => created_at < item.at && item.at < num);
+        const found1 = mapped.filter((afterSeq) => {
+          let tmp2;
+          if (null != afterSeq.afterSeq) {
+            tmp2 = created_at <= afterSeq.at && afterSeq.at <= num;
+            const tmp5 = created_at <= afterSeq.at && afterSeq.at <= num;
+          } else {
+            tmp2 = created_at < afterSeq.at && afterSeq.at < num;
+          }
+          return tmp2;
+        });
         closure_3 = [];
-        const items2 = [];
-        let tmp16 = found1;
-        HermesBuiltin.arraySpread(items2, found1, 0);
-        const sorted = items2.sort((arg0, arg1) => arg0.at - arg1.at);
-        let tmp19 = null;
-        if (0 !== sorted.length) {
-          tmp19 = stepsAroundTimes(tmp4.steps, tmp18);
+        const items4 = [];
+        let tmp16 = items4;
+        let tmp17 = found1;
+        HermesBuiltin.arraySpread(items4, found1, 0);
+        const sorted = items4.sort((arg0, arg1) => num[arg0.indices[0]].created_at - num[arg1.indices[0]].created_at);
+        for (let num5 = 1; num5 < sorted.length; num5 = num5 + 1) {
+          let tmp19 = sorted[num5];
+          let tmp20 = sorted[num5 - 1];
+          let tmp21 = created_at;
+          let tmp22 = "side_reply" === created_at[tmp19.indices[0]].kind;
+          let tmp23 = num5;
+          if (tmp22) {
+            tmp22 = null != tmp19.afterSeq;
+          }
+          if (tmp22) {
+            tmp22 = null != tmp20.afterSeq;
+          }
+          if (tmp22) {
+            tmp22 = tmp19.afterSeq < tmp20.afterSeq;
+          }
+          if (tmp22) {
+            let obj7 = { afterSeq: tmp20.afterSeq };
+            let tmp24 = obj7;
+            let tmp25 = tmp19;
+            let merged = Object.assign(tmp19);
+            sorted[num5] = obj7;
+          }
         }
-        if (null != tmp19) {
+        let diff4 = sorted.length - 2;
+        if (0 <= diff4) {
+          while (true) {
+            let tmp28 = sorted[diff4 + 1];
+            let tmp29 = sorted[diff4];
+            let tmp30 = diff4;
+            if (null != tmp29.afterSeq) {
+              if (null != tmp28.afterSeq) {
+                let tmp31 = tmp29.afterSeq > tmp28.afterSeq;
+                if (tmp31) {
+                  let obj9 = {};
+                  let tmp32 = obj9;
+                  let merged1 = Object.assign(tmp29);
+                  ({ at: obj3.at, afterSeq: obj3.afterSeq } = tmp28);
+                  sorted[diff4] = obj9;
+                }
+                diff4 = diff4 - 1;
+                if (0 > diff4) {
+                  break;
+                }
+              }
+            }
+            tmp31 = tmp29.at > tmp28.at;
+          }
+        }
+        let tmp35 = null;
+        if (0 !== sorted.length) {
+          tmp35 = stepsAroundCuts(tmp4.steps, sorted);
+        }
+        if (null != tmp35) {
           if (found1.every((item, index) => item === sorted[index])) {
-            const substr1 = tmp19.slice(0, -1);
+            const substr1 = tmp35.slice(0, -1);
           }
           let at = created_at;
-          const entries = sorted.entries();
-          const tmp22 = entries[Symbol.iterator]();
-          while (tmp22 !== undefined) {
+          let entries = sorted.entries();
+          const tmp38 = entries[Symbol.iterator]();
+          while (tmp38 !== undefined) {
             let id;
-            let tmp43;
-            let tmp28 = closure_3(tmp25, 2);
-            [tmp29, tmp30] = tmp28;
+            let tmp59;
+            let tmp44 = closure_3(tmp41, 2);
+            [tmp45, tmp46] = tmp44;
             if (startsWithResult) {
-              id = tmp5.id;
+              id = tmp6.id;
             } else {
               let _HermesInternal = HermesInternal;
               id = "" + length + substr;
             }
             let _HermesInternal2 = HermesInternal;
-            let combined = "" + id + ":" + tmp29;
-            let obj3 = { id: combined, render_id: combined, role: "assistant", content: "", turn_id: substr, steps: obj4.replayTimeline(tmp19[tmp29]), created_at: at, continued: true, finished_at: tmp30.at };
-            obj4 = found(map[1]);
-            let indices = found1[tmp29].indices;
+            let combined = "" + id + ":" + tmp45;
+            let obj10 = { id: combined, render_id: combined, role: "assistant", content: "", turn_id: substr, steps: obj6.replayTimeline(tmp35[tmp45]), created_at: at, continued: true, finished_at: tmp46.at };
+            obj6 = found(map[1]);
+            let indices = found1[tmp45].indices;
             let arr6 = indices;
-            let indices1 = tmp30.indices;
-            let tmp39 = obj3;
+            let indices1 = tmp46.indices;
+            let tmp55 = obj10;
             let mapped1 = indices1.map((item) => num[item]);
             set = sorted.set;
             let first1 = indices[0];
-            if (tmp19[tmp29].length > 0) {
-              let items3 = [tmp39];
-              let arraySpreadResult2 = HermesBuiltin.arraySpread(items3, mapped1, 1);
-              tmp43 = items3;
+            if (tmp35[tmp45].length > 0) {
+              let items5 = [tmp55];
+              let arraySpreadResult2 = HermesBuiltin.arraySpread(items5, mapped1, 1);
+              tmp59 = items5;
             } else {
-              tmp43 = mapped1;
+              tmp59 = mapped1;
             }
-            let result = set(first1, tmp43);
+            let result = set(first1, tmp59);
             let substr2 = arr6.slice(1);
-            for (const item10140 of substr2) {
-              let result1 = sorted.set(item10140, []);
+            for (const item10179 of substr2) {
+              let result1 = sorted.set(item10179, []);
               continue;
             }
-            at = tmp30.at;
+            at = tmp46.at;
             continue;
           }
-          const obj5 = { turn_id: substr, steps: obj6.replayTimeline(tmp19[sorted.length]), created_at: at };
-          const merged = Object.assign(tmp5);
-          num[c4] = obj5;
-          obj6 = found(map[1]);
+          const obj11 = { turn_id: substr, steps: obj8.replayTimeline(tmp35[sorted.length]), created_at: at };
+          const merged2 = Object.assign(tmp6);
+          num[c4] = obj11;
+          obj8 = found(map[1]);
         }
         return 0;
       }

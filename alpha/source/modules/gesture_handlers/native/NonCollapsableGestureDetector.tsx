@@ -1,10 +1,10 @@
-// Module ID: 19154
-// Function ID: 19155
+// Module ID: 19166
+// Function ID: 19167
 // Name: NonCollapsableGestureDetector
 // Dependencies: [109, 19, 17, 21, 7189, 2]
 // Exports: NonCollapsableGestureDetector
 
-// Module 19154 (NonCollapsableGestureDetector)
+// Module 19166 (NonCollapsableGestureDetector)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;

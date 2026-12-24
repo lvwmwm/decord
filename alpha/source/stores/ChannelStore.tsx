@@ -28,7 +28,7 @@ import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 const deserializeChannelsDefault = deserializeChannels;
-let _require, c6, c7, closure_34, dependencyMap, importDefault;
+let _require, c6, c7, closure_27, closure_34, dependencyMap, importDefault;
 
 let c10;
 let c9;
@@ -36,7 +36,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let unpackModuleId;
-const f90990 = (item) => isChangelogUserDefault(item);
+const f91065 = (item) => isChangelogUserDefault(item);
 function ensureGuildLoaded(guild_id, Full, getBasicChannel) {
   let arr;
   let tmp41;
@@ -198,7 +198,7 @@ function setChannel(isPrivate) {
     } else {
       delete closure_32[id3];
       const recipients = isPrivate.recipients;
-      if (null == recipients.find(f90990)) {
+      if (null == recipients.find(f91065)) {
         closure_21[isPrivate.id] = isPrivate;
         if (isPrivate.type === ChannelTypes.DM) {
           closure_25[isPrivate.getRecipientId()] = isPrivate.id;
@@ -255,7 +255,7 @@ function setChannel(isPrivate) {
 }
 function setPrivateChannel(recipients) {
   recipients = recipients.recipients;
-  if (null != recipients.find(f90990)) {
+  if (null != recipients.find(f91065)) {
     return false;
   } else {
     closure_21[recipients.id] = recipients;
@@ -560,7 +560,6 @@ let closure_23 = {};
 let closure_24 = {};
 let closure_25 = {};
 let closure_26 = 0;
-let closure_27 = {};
 let closure_28 = {};
 let set = new Set();
 let closure_30 = {};

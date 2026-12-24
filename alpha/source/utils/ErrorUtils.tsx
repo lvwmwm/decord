@@ -1,10 +1,10 @@
-// Module ID: 10499
-// Function ID: 10500
+// Module ID: 10502
+// Function ID: 10503
 // Name: ErrorUtils
 // Dependencies: [2]
 // Exports: getUnderlyingIOSError
 
-// Module 10499 (ErrorUtils)
+// Module 10502 (ErrorUtils)
 import size from "module_2" /* 2 */;
 
 function getUnderlyingIOSExceptionRecursively(NSUnderlyingError) {

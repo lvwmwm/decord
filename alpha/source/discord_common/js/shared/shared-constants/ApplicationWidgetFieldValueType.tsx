@@ -1,9 +1,9 @@
-// Module ID: 11091
-// Function ID: 11092
+// Module ID: 11094
+// Function ID: 11095
 // Name: ApplicationWidgetFieldValueType
 // Dependencies: [2]
 
-// Module 11091 (ApplicationWidgetFieldValueType)
+// Module 11094 (ApplicationWidgetFieldValueType)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ApplicationWidgetFieldValueType.tsx");

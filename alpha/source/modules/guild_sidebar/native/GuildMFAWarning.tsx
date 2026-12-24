@@ -1,10 +1,10 @@
-// Module ID: 18928
-// Function ID: 18929
+// Module ID: 18940
+// Function ID: 18941
 // Name: GuildMFAWarning
-// Dependencies: [5, 19, 1071, 21, 5398, 575, 5963, 2198, 2128, 6113, 7031, 6121, 18929, 5925, 1114, 1189, 2]
+// Dependencies: [5, 19, 1071, 21, 5398, 575, 5963, 2198, 2128, 6113, 7031, 6121, 18941, 5925, 1114, 1189, 2]
 // Exports: default, getScaledGuildMFAWarningHeight
 
-// Module 18928 (GuildMFAWarning)
+// Module 18940 (GuildMFAWarning)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -12,7 +12,7 @@ import Text_Text from "Text/Text" /* 5925 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5963 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import Pressables from "Pressables" /* 7031 */;
-import AssetRegistryDefault from "AssetRegistry" /* 18929 */;
+import AssetRegistryDefault from "AssetRegistry" /* 18941 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;

@@ -1,17 +1,17 @@
-// Module ID: 17350
-// Function ID: 17351
+// Module ID: 17362
+// Function ID: 17363
 // Name: ContactSyncNameUpdateModal
-// Dependencies: [5, 32, 19, 17, 14120, 21, 5973, 5398, 575, 7108, 14122, 14126, 6116, 1114, 14140, 7050, 7534, 2]
+// Dependencies: [5, 32, 19, 17, 14128, 21, 5973, 5398, 575, 7108, 14130, 14134, 6116, 1114, 14148, 7050, 7534, 2]
 // Exports: default
 
-// Module 17350 (ContactSyncNameUpdateModal)
+// Module 17362 (ContactSyncNameUpdateModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import NavigatorConstants from "NavigatorConstants" /* 7108 */;
 import Navigator from "Navigator" /* 7534 */;
-import ContactSyncConstants from "ContactSyncConstants" /* 14120 */;
+import ContactSyncConstants from "ContactSyncConstants" /* 14128 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

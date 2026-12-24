@@ -1,10 +1,10 @@
-// Module ID: 10089
-// Function ID: 10090
+// Module ID: 10092
+// Function ID: 10093
 // Name: useMediaModalFooterAction
 // Dependencies: [560, 1266, 2]
 // Exports: clearMediaModalFooterAction, setMediaModalFooterAction
 
-// Module 10089 (useMediaModalFooterAction)
+// Module 10092 (useMediaModalFooterAction)
 import react_native from "react-native" /* 1266 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
@@ -27,5 +27,5 @@ export function setMediaModalFooterAction(footerAction) {
 export function clearMediaModalFooterAction() {
   let state;
   const obj = react_native;
-  obj.batchUpdates(() => state.setState({ footerAction: "isArray" }));
+  obj.batchUpdates(() => state.setState({ footerAction: "useEffect" }));
 }

@@ -1,10 +1,10 @@
-// Module ID: 8641
-// Function ID: 8642
+// Module ID: 8643
+// Function ID: 8644
 // Name: EmojiColorUtils
 // Dependencies: [5395, 5396, 671, 5354, 2]
 // Exports: buildEmojiColorPalette
 
-// Module 8641 (EmojiColorUtils)
+// Module 8643 (EmojiColorUtils)
 import _modDef671 from "module_671" /* 671 */;
 import EmojiUtilsPlatformedDefault from "EmojiUtilsPlatformed" /* 5354 */;
 import ColorUtils from "ColorUtils" /* 5395 */;

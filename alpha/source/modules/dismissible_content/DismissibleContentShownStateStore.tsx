@@ -27,14 +27,14 @@ let body, closure_3, closure_4, context, dependencyMap;
 
 let c10;
 let c9;
-const f90941 = (item) => {
+const f91016 = (item) => {
   content = undefined;
   if (content != null) {
     content = content.content;
   }
   return item !== content;
 };
-const f90943 = () => {
+const f91018 = () => {
   state.setState(() => {
     obj = { candidates: new Map(), deferredExclusiveCandidates: new Map(), shownFatigableCandidate: null, prevFatigableCandidate: null, recentlyShown: [], currentlyShown: new Set(), currentlyShownGroup: new Set(), lastWinnerTime: 0, postConnectionOpen: true };
     new Map();
@@ -265,7 +265,7 @@ function withUpdateWinner(candidates, arg1) {
             const items2 = [];
             HermesBuiltin.arraySpread(items2, candidates3.keys(), 0);
             const shownFatigableCandidate = candidates.shownFatigableCandidate;
-            const found = items2.filter(f90941);
+            const found = items2.filter(f91016);
             const tmp14 = withContent;
             if (null != shownFatigableCandidate) {
               if (null != shownFatigableCandidate.content) {
@@ -594,7 +594,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
                   const items1 = [];
                   HermesBuiltin.arraySpread(items1, candidates.keys(), 0);
                   const shownFatigableCandidate = obj.shownFatigableCandidate;
-                  let found = items1.filter(f90941);
+                  let found = items1.filter(f91016);
                   if (null != shownFatigableCandidate) {
                     if (null != shownFatigableCandidate.content) {
                       const currentlyShown = obj.currentlyShown;
@@ -669,7 +669,7 @@ DismissibleContentShownStateStore.displayName = "DismissibleContentShownStateSto
 obj = {
   CONNECTION_OPEN() {
     obj = react_native;
-    obj.batchUpdates(f90943);
+    obj.batchUpdates(f91018);
     closure_12 = {};
     c13 = null;
     closure_11.succeed();
@@ -678,7 +678,7 @@ obj = {
   LOGOUT() {
     let state;
     obj = react_native;
-    obj.batchUpdates(f90943);
+    obj.batchUpdates(f91018);
     closure_12 = {};
     c13 = null;
     closure_11.succeed();
@@ -942,7 +942,7 @@ export function getCurrentlyShownCounts() {
 }
 export function reset() {
   obj = react_native;
-  obj.batchUpdates(f90943);
+  obj.batchUpdates(f91018);
   closure_12 = {};
   c13 = null;
   closure_11.succeed();

@@ -1,10 +1,10 @@
-// Module ID: 14317
-// Function ID: 14318
+// Module ID: 14326
+// Function ID: 14327
 // Name: IarCallReportingExperiment
 // Dependencies: [1456, 2]
 // Exports: useIsIarCallReportingEnabled
 
-// Module 14317 (IarCallReportingExperiment)
+// Module 14326 (IarCallReportingExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 
@@ -13,9 +13,9 @@ const apexExperiment = ApexExperiment.createApexExperiment(obj);
 const result = size.fileFinishedImporting("modules/in_app_reports/IarCallReportingExperiment.tsx");
 
 export default apexExperiment;
-export function useIsIarCallReportingEnabled(location, stateFromStores) {
-  let flag = stateFromStores;
-  if (stateFromStores === undefined) {
+export function useIsIarCallReportingEnabled(location, stateFromStores1) {
+  let flag = stateFromStores1;
+  if (stateFromStores1 === undefined) {
     flag = true;
   }
   const obj = { location };

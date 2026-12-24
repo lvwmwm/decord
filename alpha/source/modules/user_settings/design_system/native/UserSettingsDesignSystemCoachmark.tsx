@@ -1,13 +1,13 @@
-// Module ID: 18444
-// Function ID: 18445
+// Module ID: 18456
+// Function ID: 18457
 // Name: UserSettingsDesignSystemCoachmark
-// Dependencies: [32, 19, 17, 21, 5398, 18442, 18445, 11981, 5939, 5952, 7113, 7879, 7111, 7114, 7790, 7826, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 18454, 18457, 11984, 5939, 5952, 7113, 7879, 7111, 7114, 7790, 7826, 2]
 // Exports: default
 
-// Module 18444 (UserSettingsDesignSystemCoachmark)
+// Module 18456 (UserSettingsDesignSystemCoachmark)
 import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
 import LayerScope2 from "LayerScope" /* 7826 */;
-import _modDef18445 from "module_18445" /* 18445 */;
+import _modDef18457 from "module_18457" /* 18457 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -100,8 +100,8 @@ function Content() {
       gradientColor: tmp
     };
     str2 = undefined;
-    obj2 = { type: "image", src: { uri: _modDef18445 }, aspectRatio: first5 };
-    ({ uri: _modDef18445 });
+    obj2 = { type: "image", src: { uri: _modDef18457 }, aspectRatio: first5 };
+    ({ uri: _modDef18457 });
     if (first3) {
       str2 = "Button";
     }

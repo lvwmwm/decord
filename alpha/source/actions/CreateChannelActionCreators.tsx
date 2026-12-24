@@ -1,9 +1,9 @@
-// Module ID: 9397
-// Function ID: 9398
+// Module ID: 9400
+// Function ID: 9401
 // Name: CreateChannelActionCreators
-// Dependencies: [6265, 1071, 1081, 572, 5772, 1267, 5261, 1289, 7786, 7781, 8203, 2]
+// Dependencies: [6265, 1071, 1081, 572, 5772, 1267, 5261, 1289, 7786, 7781, 8205, 2]
 
-// Module 9397 (CreateChannelActionCreators)
+// Module 9400 (CreateChannelActionCreators)
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
@@ -11,7 +11,7 @@ import TypeUtils from "TypeUtils" /* 5261 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5772 */;
 import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7781 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7786 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8203 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8205 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

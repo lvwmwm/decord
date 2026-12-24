@@ -1,10 +1,10 @@
-// Module ID: 10325
-// Function ID: 10326
+// Module ID: 10328
+// Function ID: 10329
 // Name: PremiumFeaturesCard
-// Dependencies: [32, 19, 17, 5399, 2187, 2188, 1071, 1394, 1082, 21, 5398, 575, 6010, 10326, 2183, 6193, 5925, 1114, 8788, 3911, 1405, 38, 6218, 8800, 10332, 8569, 6217, 10292, 7834, 7861, 504, 10334, 1634, 10344, 10345, 6213, 10347, 10348, 10349, 10351, 10446, 5939, 8916, 6187, 2]
+// Dependencies: [32, 19, 17, 5399, 2187, 2188, 1071, 1394, 1082, 21, 5398, 575, 6010, 10329, 2183, 6193, 5925, 1114, 8790, 3911, 1405, 38, 6218, 8802, 10335, 8571, 6217, 10295, 7834, 7861, 504, 10337, 1634, 10347, 10348, 6213, 10350, 10351, 10352, 10354, 10449, 5939, 8918, 6187, 2]
 // Exports: default
 
-// Module 10325 (PremiumFeaturesCard)
+// Module 10328 (PremiumFeaturesCard)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,13 +15,13 @@ import Text_Text from "Text/Text" /* 5925 */;
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6187 */;
 import PriceUtils from "PriceUtils" /* 6193 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
-import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8569 */;
-import PremiumGroupUtils from "PremiumGroupUtils" /* 8788 */;
-import usePremiumPlanPrice from "usePremiumPlanPrice" /* 10326 */;
-import usePremiumFeaturesDefault from "usePremiumFeatures" /* 10334 */;
-import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 10347 */;
-import PremiumFeaturesWumpusDefault from "PremiumFeaturesWumpus" /* 10351 */;
-import PremiumFeatureListDefault from "PremiumFeatureList" /* 10446 */;
+import useFractionalPremiumInfoDefault from "useFractionalPremiumInfo" /* 8571 */;
+import PremiumGroupUtils from "PremiumGroupUtils" /* 8790 */;
+import usePremiumPlanPrice from "usePremiumPlanPrice" /* 10329 */;
+import usePremiumFeaturesDefault from "usePremiumFeatures" /* 10337 */;
+import PremiumFeaturesBackgroundDefault from "PremiumFeaturesBackground" /* 10350 */;
+import PremiumFeaturesWumpusDefault from "PremiumFeaturesWumpus" /* 10354 */;
+import PremiumFeatureListDefault from "PremiumFeatureList" /* 10449 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -353,9 +353,9 @@ export default function PremiumFeaturesCard(premiumType) {
   tmp6(set.has(premiumType), "only Tier 0 and Tier 2 are supported");
   let obj = premiumType(6218);
   const premiumTrialOffer = obj.usePremiumTrialOffer();
-  const obj2 = premiumType(8800);
+  const obj2 = premiumType(8802);
   const premiumDiscountOffer = obj2.usePremiumDiscountOffer();
-  const obj3 = premiumType(10332);
+  const obj3 = premiumType(10335);
   const discountInfo = obj3.useActiveDiscountState().discountInfo;
   let subscriptionTrial;
   const tmp11 = useFractionalPremiumInfoDefault();
@@ -380,8 +380,8 @@ export default function PremiumFeaturesCard(premiumType) {
   const result = formatIntervalDuration(obj5);
   if (tmp44Result8) {
     let TIER_2;
-    const getTrialCtaOverride = premiumType(10292).getTrialCtaOverride;
-    premiumType(10292);
+    const getTrialCtaOverride = premiumType(10295).getTrialCtaOverride;
+    premiumType(10295);
     if (premiumType === PremiumTypes.TIER_0) {
       TIER_2 = closure_13.TIER_0;
     } else {
@@ -434,7 +434,7 @@ export default function PremiumFeaturesCard(premiumType) {
   if (interval1 == null) {
     interval1 = constants.MONTH;
   }
-  const tmp8Result14 = premiumType(10344);
+  const tmp8Result14 = premiumType(10347);
   premiumBundleWithPredicate = tmp8Result14.getPremiumBundleWithPredicate((additionalPlans) => {
     let interval;
     let numPremiumGuild;
@@ -457,7 +457,7 @@ export default function PremiumFeaturesCard(premiumType) {
   });
   _modDef38(null != premiumBundleWithPredicate, "could not find a premium item");
   const items3 = [premiumBundleWithPredicate];
-  const tmp8Result15 = premiumType(10345);
+  const tmp8Result15 = premiumType(10348);
   const discountedPriceString = tmp8Result15.useDiscountedPremiumProductInfo(premiumDiscountOffer, items3).discountedPriceString;
   let tmp39 = tmp31;
   if (tmp39) {
@@ -483,10 +483,10 @@ export default function PremiumFeaturesCard(premiumType) {
   const obj9 = { style: tmp3.card, children: items5 };
   const tmp4Result2 = PremiumFeaturesBackgroundDefault;
   if (flag3) {
-    tmp44Result = tmp44(tmp4(10348), { width: 185, height: 20, alwaysWhite: true });
+    tmp44Result = tmp44(tmp4(10351), { width: 185, height: 20, alwaysWhite: true });
   } else {
     const obj11 = { premiumType, style: tmp3.logo };
-    tmp44Result = tmp44(tmp4(10349), obj11);
+    tmp44Result = tmp44(tmp4(10352), obj11);
   }
   items5 = [closure_20(analyticsLocations, obj10), closure_20(PremiumFeaturesWumpusDefault, { premiumType }), , , ];
   if (flag3) {
@@ -543,7 +543,7 @@ export default function PremiumFeaturesCard(premiumType) {
       };
       if (null != premiumDiscountOffer) {
         const obj19 = { style: tmp3.buttonIcon, color: nativeDefault.colors.CONTROL_OVERLAY_PRIMARY_TEXT_DEFAULT, size: "sm" };
-        const NitroWheelIcon = tmp8(8916).NitroWheelIcon;
+        const NitroWheelIcon = tmp8(8918).NitroWheelIcon;
         tmp44Result6 = closure_20(NitroWheelIcon, obj19);
       }
       str = undefined;

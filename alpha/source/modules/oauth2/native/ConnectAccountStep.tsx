@@ -1,10 +1,10 @@
-// Module ID: 8086
-// Function ID: 8087
+// Module ID: 8088
+// Function ID: 8089
 // Name: ConnectAccountStep
-// Dependencies: [19, 17, 2174, 502, 1392, 21, 5398, 575, 6214, 504, 7643, 1419, 5405, 7835, 1189, 8087, 5925, 1114, 5939, 8089, 6138, 7045, 2]
+// Dependencies: [19, 17, 2174, 502, 1392, 21, 5398, 575, 6214, 504, 7643, 1419, 5405, 7835, 1189, 8089, 5925, 1114, 5939, 8091, 6138, 7045, 2]
 // Exports: ConnectedAccountCard, default
 
-// Module 8086 (ConnectAccountStep)
+// Module 8088 (ConnectAccountStep)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -14,7 +14,7 @@ import Text_Text from "Text/Text" /* 5925 */;
 import useThemeDefault from "useTheme" /* 6214 */;
 import PlatformsDefault from "Platforms" /* 7643 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7835 */;
-import authorizeConnectionDefault from "authorizeConnection" /* 8089 */;
+import authorizeConnectionDefault from "authorizeConnection" /* 8091 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -116,7 +116,7 @@ export default function ConnectAccountStep(clientId) {
   const Avatar = tmp5(1189).Avatar;
   items4 = [closure_8(Avatar, obj9), , ];
   const obj10 = { color: platformType(575).colors.INTERACTIVE_TEXT_DEFAULT, size: "md" };
-  const MoreHorizontalIcon = tmp5(8087).MoreHorizontalIcon;
+  const MoreHorizontalIcon = tmp5(8089).MoreHorizontalIcon;
   items4[1] = closure_8(MoreHorizontalIcon, obj10);
   const obj11 = { source: userAvatarSource, size: clientId(1189).AvatarSizes.XLARGE };
   const Avatar2 = tmp5(1189).Avatar;

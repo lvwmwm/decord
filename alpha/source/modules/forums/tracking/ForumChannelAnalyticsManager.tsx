@@ -1,10 +1,10 @@
-// Module ID: 8458
-// Function ID: 8459
+// Module ID: 8460
+// Function ID: 8461
 // Name: ForumChannelAnalyticsManager
-// Dependencies: [5250, 8459, 2]
+// Dependencies: [5250, 8461, 2]
 
-// Module 8458 (ForumChannelAnalyticsManager)
-import getForumChannelLayoutDefault from "getForumChannelLayout" /* 8459 */;
+// Module 8460 (ForumChannelAnalyticsManager)
+import getForumChannelLayoutDefault from "getForumChannelLayout" /* 8461 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 

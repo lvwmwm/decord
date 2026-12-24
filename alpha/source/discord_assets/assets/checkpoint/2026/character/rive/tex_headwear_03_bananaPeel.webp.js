@@ -1,8 +1,8 @@
-// Module ID: 13212
-// Function ID: 13213
+// Module ID: 13220
+// Function ID: 13221
 // Dependencies: [2]
 
-// Module 13212
+// Module 13220
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_headwear_03_bananaPeel.webp.js");

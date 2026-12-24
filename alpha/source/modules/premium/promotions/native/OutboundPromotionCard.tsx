@@ -1,10 +1,10 @@
-// Module ID: 14628
-// Function ID: 14629
+// Module ID: 14637
+// Function ID: 14638
 // Name: OutboundPromotionCard
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 6268, 7818, 7817, 1114, 5925, 6889, 6214, 9890, 14629, 5833, 14630, 2128, 9891, 6121, 5939, 5834, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 6268, 7818, 7817, 1114, 5925, 6889, 6214, 9893, 14638, 5833, 14639, 2128, 9894, 6121, 5939, 5834, 2]
 // Exports: default
 
-// Module 14628 (OutboundPromotionCard)
+// Module 14637 (OutboundPromotionCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

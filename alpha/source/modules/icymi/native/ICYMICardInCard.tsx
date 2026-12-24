@@ -1,10 +1,10 @@
-// Module ID: 19387
-// Function ID: 19388
+// Module ID: 19400
+// Function ID: 19401
 // Name: ICYMICardInCard
-// Dependencies: [19, 17, 5250, 5311, 5262, 1071, 21, 19346, 575, 9031, 6873, 1189, 5946, 504, 6712, 9564, 6021, 5925, 6022, 19388, 1114, 6970, 19386, 7031, 9290, 8087, 2]
+// Dependencies: [19, 17, 5250, 5311, 5262, 1071, 21, 19359, 575, 9033, 6873, 1189, 5946, 504, 6712, 9567, 6021, 5925, 6022, 19401, 1114, 6970, 19399, 7031, 9293, 8089, 2]
 // Exports: default
 
-// Module 19387 (ICYMICardInCard)
+// Module 19400 (ICYMICardInCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,15 +13,15 @@ import native from "native" /* 1189 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import GuildIcon from "GuildIcon" /* 6873 */;
 import TextIcon2 from "TextIcon" /* 6970 */;
-import ClipView from "ClipView" /* 9031 */;
-import openDetailsActionSheet from "openDetailsActionSheet" /* 19386 */;
-import getIconForChannel from "getIconForChannel" /* 19388 */;
+import ClipView from "ClipView" /* 9033 */;
+import openDetailsActionSheet from "openDetailsActionSheet" /* 19399 */;
+import getIconForChannel from "getIconForChannel" /* 19401 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 19346 */;
+import createICYMIStyles from "createICYMIStyles" /* 19359 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;

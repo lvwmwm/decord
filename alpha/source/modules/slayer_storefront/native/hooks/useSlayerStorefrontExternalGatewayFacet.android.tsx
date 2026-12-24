@@ -1,10 +1,10 @@
-// Module ID: 10757
-// Function ID: 10758
+// Module ID: 10760
+// Function ID: 10761
 // Name: useSlayerStorefrontExternalGatewayFacet
 // Dependencies: [19, 1071, 2]
 // Exports: default
 
-// Module 10757 (useSlayerStorefrontExternalGatewayFacet)
+// Module 10760 (useSlayerStorefrontExternalGatewayFacet)
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

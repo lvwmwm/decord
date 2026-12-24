@@ -1,14 +1,14 @@
-// Module ID: 17754
-// Function ID: 17755
+// Module ID: 17766
+// Function ID: 17767
 // Name: QuestHomeRoundtripTracker
-// Dependencies: [1071, 1259, 6161, 6166, 10060, 2]
+// Dependencies: [1071, 1259, 6161, 6166, 10063, 2]
 
-// Module 17754 (QuestHomeRoundtripTracker)
+// Module 17766 (QuestHomeRoundtripTracker)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 6161 */;
 import MetricEvents from "MetricEvents" /* 6166 */;
-import DiscordAppStateDefault from "DiscordAppState" /* 10060 */;
+import DiscordAppStateDefault from "DiscordAppState" /* 10063 */;
 import size from "module_2" /* 2 */;
 
 const AnalyticEvents = Constants.AnalyticEvents;

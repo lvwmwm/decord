@@ -1,10 +1,10 @@
-// Module ID: 19884
-// Function ID: 19885
+// Module ID: 19898
+// Function ID: 19899
 // Name: ConjureDebugGitSection
-// Dependencies: [32, 19, 17, 21, 5398, 575, 6964, 10246, 15018, 19885, 9471, 19887, 10995, 19889, 12741, 11185, 7850, 8271, 7145, 18400, 18402, 19891, 19878, 1114, 4499, 5925, 5432, 5851, 5924, 7041, 5939, 11441, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 6964, 10249, 15028, 19899, 9474, 19901, 10998, 19903, 12747, 11188, 7850, 8273, 7145, 18412, 18414, 19905, 19892, 1114, 4499, 5925, 5432, 5851, 5924, 7041, 5939, 11444, 2]
 // Exports: ConjureDebugGitSection, ConjureDebugRestartAgent
 
-// Module 19884 (ConjureDebugGitSection)
+// Module 19898 (ConjureDebugGitSection)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -12,20 +12,20 @@ import AlertModal from "AlertModal" /* 5851 */;
 import FolderIcon from "FolderIcon" /* 6964 */;
 import CircleXIcon from "CircleXIcon" /* 7145 */;
 import CircleCheckIcon from "CircleCheckIcon" /* 7850 */;
-import WarningIcon from "WarningIcon" /* 8271 */;
-import CalendarIcon from "CalendarIcon" /* 9471 */;
-import PencilIcon from "PencilIcon" /* 10246 */;
-import ServerIcon from "ServerIcon" /* 10995 */;
-import FileIcon from "FileIcon" /* 11185 */;
-import SpeedometerIcon from "SpeedometerIcon" /* 12741 */;
-import CloudIcon from "CloudIcon" /* 15018 */;
-import ArrowSmallUpIcon from "ArrowSmallUpIcon" /* 18400 */;
-import ArrowSmallDownIcon from "ArrowSmallDownIcon" /* 18402 */;
-import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19878 */;
-import ListNumberedIcon from "ListNumberedIcon" /* 19885 */;
-import SaveIcon from "SaveIcon" /* 19887 */;
-import CloudDownloadIcon from "CloudDownloadIcon" /* 19889 */;
-import ConjureDebugGit from "ConjureDebugGit" /* 19891 */;
+import WarningIcon from "WarningIcon" /* 8273 */;
+import CalendarIcon from "CalendarIcon" /* 9474 */;
+import PencilIcon from "PencilIcon" /* 10249 */;
+import ServerIcon from "ServerIcon" /* 10998 */;
+import FileIcon from "FileIcon" /* 11188 */;
+import SpeedometerIcon from "SpeedometerIcon" /* 12747 */;
+import CloudIcon from "CloudIcon" /* 15028 */;
+import ArrowSmallUpIcon from "ArrowSmallUpIcon" /* 18412 */;
+import ArrowSmallDownIcon from "ArrowSmallDownIcon" /* 18414 */;
+import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19892 */;
+import ListNumberedIcon from "ListNumberedIcon" /* 19899 */;
+import SaveIcon from "SaveIcon" /* 19901 */;
+import CloudDownloadIcon from "CloudDownloadIcon" /* 19903 */;
+import ConjureDebugGit from "ConjureDebugGit" /* 19905 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

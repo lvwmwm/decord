@@ -1,10 +1,10 @@
-// Module ID: 12765
-// Function ID: 12766
+// Module ID: 12771
+// Function ID: 12772
 // Name: RecentBuildOverrides
 // Dependencies: [510, 2]
 // Exports: getRecentDeviceBuildOverrides, recordDeviceBuildOverride
 
-// Module 12765 (RecentBuildOverrides)
+// Module 12771 (RecentBuildOverrides)
 import Storage3 from "Storage" /* 510 */;
 import size from "module_2" /* 2 */;
 

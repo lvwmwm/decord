@@ -1,9 +1,9 @@
-// Module ID: 8125
-// Function ID: 8126
+// Module ID: 8127
+// Function ID: 8128
 // Name: PlayStationLinkModalActionCreators
-// Dependencies: [5973, 8126, 2128, 2]
+// Dependencies: [5973, 8128, 2128, 2]
 
-// Module 8125 (PlayStationLinkModalActionCreators)
+// Module 8127 (PlayStationLinkModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import size from "module_2" /* 2 */;
@@ -21,7 +21,7 @@ let obj = {
     }
     const obj2 = ModalActionCreatorsDefault;
     const obj3 = { locationStack, platformType, startAtSignIn: flag };
-    obj2.pushLazy(asyncRequire(8126, dependencyMap.paths), obj3, USER_SETTINGS_CONNECTIONS_PS_LINK_MODAL_KEY);
+    obj2.pushLazy(asyncRequire(8128, dependencyMap.paths), obj3, USER_SETTINGS_CONNECTIONS_PS_LINK_MODAL_KEY);
   },
   hideModal() {
     const obj = ModalActionCreatorsDefault;

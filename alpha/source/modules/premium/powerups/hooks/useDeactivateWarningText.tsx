@@ -1,12 +1,12 @@
-// Module ID: 13981
-// Function ID: 13982
+// Module ID: 13989
+// Function ID: 13990
 // Name: useDeactivateWarningText
-// Dependencies: [19, 5766, 5305, 5262, 504, 7795, 8617, 1114, 2967, 2]
+// Dependencies: [19, 5766, 5305, 5262, 504, 7795, 8619, 1114, 2967, 2]
 // Exports: default
 
-// Module 13981 (useDeactivateWarningText)
+// Module 13989 (useDeactivateWarningText)
 import _modDef2967 from "module_2967" /* 2967 */;
-import Powerups from "Powerups" /* 8617 */;
+import Powerups from "Powerups" /* 8619 */;
 import react_mod from "react" /* 19 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5766 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
@@ -137,7 +137,7 @@ export default function useDeactivateWarningText(arg0, skuId) {
     let tmp19 = stateFromStores1;
     ({ text: formatToPlainStringResult1, critical: skuId.skuId === Powerups.VANITY_URL_POWERUP_SKU_ID });
     if (tmp19) {
-      tmp19 = tmp.skuId === tmp2(8617).GUILD_POWERUP_LEVEL_3_SKU_ID;
+      tmp19 = tmp.skuId === tmp2(8619).GUILD_POWERUP_LEVEL_3_SKU_ID;
     }
     if (tmp19) {
       const push = items.push;

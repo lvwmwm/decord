@@ -1,17 +1,17 @@
-// Module ID: 8091
-// Function ID: 8092
+// Module ID: 8093
+// Function ID: 8094
 // Name: XboxLinkModal
-// Dependencies: [19, 8092, 1071, 21, 8093, 8094, 8090, 1114, 8095, 8103, 8104, 8108, 8113, 8118, 8120, 8102, 8124, 7534, 2]
+// Dependencies: [19, 8094, 1071, 21, 8095, 8096, 8092, 1114, 8097, 8105, 8106, 8110, 8115, 8120, 8122, 8104, 8126, 7534, 2]
 // Exports: default
 
-// Module 8091 (XboxLinkModal)
+// Module 8093 (XboxLinkModal)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 8090 */;
-import XboxLinkConstants from "XboxLinkConstants" /* 8092 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 8093 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8094 */;
+import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 8092 */;
+import XboxLinkConstants from "XboxLinkConstants" /* 8094 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 8095 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8096 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -34,7 +34,7 @@ export default function XboxLinkModal(startAtSignIn) {
   if (flag === undefined) {
     flag = false;
   }
-  let obj = flag(8102);
+  let obj = flag(8104);
   const twoWayLinkStyles = obj.useTwoWayLinkStyles();
   const items = [twoWayLinkStyles, flag];
   const tmp6 = flag ? XboxLinkModalScenes.PRE_CONNECT : XboxLinkModalScenes.LANDING;
@@ -115,7 +115,7 @@ export default function XboxLinkModal(startAtSignIn) {
       }
     };
   }, items);
-  const tmpResult = flag(8124);
+  const tmpResult = flag(8126);
   const accountLinkStepTracking = tmpResult.useAccountLinkStepTracking(PlatformTypes.XBOX, locationStack, tmp6);
   const Navigator = tmp(7534).Navigator;
   const intl = tmp(1114).intl;

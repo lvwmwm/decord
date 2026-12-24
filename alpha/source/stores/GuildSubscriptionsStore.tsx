@@ -1,20 +1,20 @@
-// Module ID: 7947
-// Function ID: 7948
+// Module ID: 7948
+// Function ID: 7949
 // Name: GuildSubscriptionsStore
-// Dependencies: [32, 5823, 5331, 7948, 502, 7971, 8478, 5250, 6264, 5311, 5262, 5594, 5340, 5302, 5767, 1071, 15560, 572, 5270, 12, 504, 2]
+// Dependencies: [32, 5823, 5331, 7949, 502, 7972, 8480, 5250, 6264, 5311, 5262, 5594, 5340, 5302, 5767, 1071, 15571, 572, 5270, 12, 504, 2]
 
-// Module 7947 (GuildSubscriptionsStore)
+// Module 7948 (GuildSubscriptionsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7971 */;
-import GuildSubscriptionsDefault from "GuildSubscriptions" /* 15560 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7972 */;
+import GuildSubscriptionsDefault from "GuildSubscriptions" /* 15571 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ExperimentStore from "ExperimentStore" /* 5823 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
-import SpotifyStore from "SpotifyStore" /* 7948 */;
+import SpotifyStore from "SpotifyStore" /* 7949 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8478 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8480 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6264 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

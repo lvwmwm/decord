@@ -1,16 +1,16 @@
-// Module ID: 11489
-// Function ID: 11490
+// Module ID: 11492
+// Function ID: 11493
 // Name: AlertNotification
-// Dependencies: [19, 17, 21, 6873, 9031, 575, 5398, 11382, 1114, 5965, 11433, 8271, 11397, 2]
+// Dependencies: [19, 17, 21, 6873, 9033, 575, 5398, 11385, 1114, 5965, 11436, 8273, 11400, 2]
 // Exports: default
 
-// Module 11489 (AlertNotification)
+// Module 11492 (AlertNotification)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import transitionToChannel from "transitionToChannel" /* 5965 */;
 import GuildIcon from "GuildIcon" /* 6873 */;
-import ClipView from "ClipView" /* 9031 */;
+import ClipView from "ClipView" /* 9033 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -40,7 +40,7 @@ export default function AlertNotification(notification) {
   const guild = notification.guild;
   const key = notification.key;
   const tmp = closure_9();
-  let obj = channel(11382);
+  let obj = channel(11385);
   const incidentData = obj.useGuildIncidentsState(key).incidentData;
   let raidDetectedAt;
   if (incidentData != null) {
@@ -70,16 +70,16 @@ export default function AlertNotification(notification) {
     const obj = transitionToChannel;
     obj.transitionToChannel(channel.id, { navigationReplace: true });
   }, items1);
-  const obj2 = { icon: closure_7(closure_6, obj3), header: memo, children: closure_5(channel(11397).SystemMessageText, { text: stringResult }), onPress: callback, notification };
+  const obj2 = { icon: closure_7(closure_6, obj3), header: memo, children: closure_5(channel(11400).SystemMessageText, { text: stringResult }), onPress: callback, notification };
   obj3 = { children: items3 };
-  const NotificationPressable = tmp2(11433).NotificationPressable;
+  const NotificationPressable = tmp2(11436).NotificationPressable;
   const obj4 = { cutouts: items2, children: closure_5(guild(6873), { guild, selected: false }) };
   items2 = [size];
-  const tmp8 = guild(9031);
+  const tmp8 = guild(9033);
   items3 = [closure_5(tmp8, obj4), ];
   const obj5 = { style: tmp.warningBadge, children: closure_5(WarningIcon, obj6) };
   obj6 = { style: tmp.warningIcon, color: guild(575).colors.ICON_FEEDBACK_WARNING };
-  WarningIcon = tmp2(8271).WarningIcon;
+  WarningIcon = tmp2(8273).WarningIcon;
   items3[1] = closure_5(View, obj5);
   return closure_5(NotificationPressable, obj2);
 };

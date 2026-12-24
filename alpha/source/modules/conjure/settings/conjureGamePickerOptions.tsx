@@ -1,14 +1,14 @@
-// Module ID: 11192
-// Function ID: 11193
+// Module ID: 11195
+// Function ID: 11196
 // Name: conjureGamePickerOptions
-// Dependencies: [19, 2148, 2168, 11193, 504, 9879, 11161, 2]
+// Dependencies: [19, 2148, 2168, 11196, 504, 9882, 11164, 2]
 // Exports: conjureGamePickerOptions, useConjureGameNameLookup, useConjureGameOptions
 
-// Module 11192 (conjureGamePickerOptions)
+// Module 11195 (conjureGamePickerOptions)
 import get_initialized from "get initialized" /* 504 */;
-import _extends from "_extends" /* 9879 */;
-import useConjureSettingPickerOptions from "useConjureSettingPickerOptions" /* 11161 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 11193 */;
+import _extends from "_extends" /* 9882 */;
+import useConjureSettingPickerOptions from "useConjureSettingPickerOptions" /* 11164 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 11196 */;
 import react from "react" /* 19 */;
 import RunningGameStore from "RunningGameStore" /* 2148 */;
 import DetectableGameStore from "DetectableGameStore" /* 2168 */;
@@ -77,12 +77,12 @@ export function useConjureGameOptions() {
     return obj;
   }, items3);
 }
-export function conjureGamePickerOptions(allOptions, query, runningIds, first1) {
+export function conjureGamePickerOptions(allOptions, normalizeResult, runningIds, first1) {
   let found;
   let closure_0 = allOptions;
   let closure_1 = runningIds;
   set = new Set(first1);
-  if ("" === query.trim()) {
+  if ("" === normalizeResult.trim()) {
     found = allOptions.filter((value) => {
       const hasItem = set.has(value.value) || closure_1.includes(value.value);
       return hasItem;
@@ -93,7 +93,7 @@ export function conjureGamePickerOptions(allOptions, query, runningIds, first1) 
     _extends;
     HermesBuiltin.arraySpread(items, allOptions, 0);
     let obj = { keys };
-    const matchSorterResult = matchSorter(items, query, obj);
+    const matchSorterResult = matchSorter(items, normalizeResult, obj);
     found = matchSorterResult.slice(0, 50);
   }
   const set1 = new Set(found.map((value) => value.value));

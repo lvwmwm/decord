@@ -1,36 +1,36 @@
-// Module ID: 20723
-// Function ID: 20724
+// Module ID: 20737
+// Function ID: 20738
 // Name: ExplicitMediaManager
-// Dependencies: [8611, 502, 8478, 5250, 6333, 5302, 5767, 16108, 6728, 1071, 1081, 8851, 8845, 8848, 8850, 572, 12571, 6161, 6166, 20724, 20725, 11, 6335, 5678, 7785, 2]
+// Dependencies: [8613, 502, 8480, 5250, 6333, 5302, 5767, 16118, 6728, 1071, 1081, 8853, 8847, 8850, 8852, 572, 12577, 6161, 6166, 20738, 20739, 11, 6335, 5678, 7785, 2]
 
-// Module 20723 (ExplicitMediaManager)
+// Module 20737 (ExplicitMediaManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import flattenDefault from "flatten" /* 5678 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6335 */;
 import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 6728 */;
-import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8611 */;
-import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8845 */;
-import HarmTypeConfiguration from "HarmTypeConfiguration" /* 8848 */;
-import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8850 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8851 */;
-import ExplicitMediaRedactionActionCreators from "ExplicitMediaRedactionActionCreators" /* 12571 */;
-import uniqWithDefault from "uniqWith" /* 20725 */;
+import ReferencedMessageStore2 from "ReferencedMessageStore" /* 8613 */;
+import ObscuredMediaUtils from "ObscuredMediaUtils" /* 8847 */;
+import HarmTypeConfiguration from "HarmTypeConfiguration" /* 8850 */;
+import ExplicitMediaRedactionModels from "ExplicitMediaRedactionModels" /* 8852 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8853 */;
+import ExplicitMediaRedactionActionCreators from "ExplicitMediaRedactionActionCreators" /* 12577 */;
+import uniqWithDefault from "uniqWith" /* 20739 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import ChannelSectionStore from "ChannelSectionStore" /* 8478 */;
+import ChannelSectionStore from "ChannelSectionStore" /* 8480 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6333 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
-import ExplicitMediaSearchStore from "ExplicitMediaSearchStore" /* 16108 */;
+import ExplicitMediaSearchStore from "ExplicitMediaSearchStore" /* 16118 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;
 
 const ReferencedMessageStore = ReferencedMessageStore2;
 let messageByReference, set;
 
-const f124293 = (channel_id) => {
+const f124433 = (channel_id) => {
   const tmp = obj;
   if (null == obj[channel_id.channel_id]) {
     tmp[channel_id.channel_id] = { numOfAttachments: 0, numOfAttachmentsPendingScan: 0, numOfEmbeds: 0, numOfEmbedsPendingScan: 0 };
@@ -216,7 +216,7 @@ function withoutScheduledTimeout(arg0) {
 }
 function handleUnscannedMessages(found2, isMessageUpdate) {
   let found1;
-  const f124287 = (id) => id.id;
+  const f124427 = (id) => id.id;
   let obj = isMessageUpdate;
   if (isMessageUpdate == null) {
     obj = {};
@@ -305,16 +305,16 @@ function handleUnscannedMessages(found2, isMessageUpdate) {
         if (tmp) {
           const result = obj.sendMultiChannelMessagesForScanning(found);
         } else {
-          const result1 = obj.sendMessagesForScanning(found[0].channel_id, found.map(f124287));
+          const result1 = obj.sendMessagesForScanning(found[0].channel_id, found.map(f124427));
         }
       }
     }, 800 * Math.random());
   } else if (0 !== found1.length) {
-    let obj2 = found1(12571);
+    let obj2 = found1(12577);
     if (tmp) {
       let result = obj2.sendMultiChannelMessagesForScanning(found1);
     } else {
-      let result1 = obj2.sendMessagesForScanning(found1[0].channel_id, found1.map(f124287));
+      let result1 = obj2.sendMessagesForScanning(found1[0].channel_id, found1.map(f124427));
     }
   }
 }
@@ -355,14 +355,14 @@ function processMessagesFromAction(items, isMessageUpdate) {
     HermesBuiltin.arraySpread(items, found1, HermesBuiltin.arraySpread(items, found, 0));
     tmp3 = items;
   }
-  const arr4 = obj2(20725)(tmp3, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
+  const arr4 = obj2(20739)(tmp3, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
   const found2 = arr4.filter((item) => {
     obj = obj(dependencyMap[12]);
     return obj.hasUnscannedMedia(item);
   });
   let obj = {};
   obj2 = {};
-  const item = arr4.forEach(f124293);
+  const item = arr4.forEach(f124433);
   const obj3 = obj2(11);
   const entries = obj3.entries(obj);
   const item1 = entries.forEach((item) => {
@@ -486,7 +486,7 @@ function handleMessageCreate(optimistic) {
           if (tmp8) {
             const items = [message];
             const obj = { jitter: tmp10Result.shouldJitterMessageScan(channel) };
-            tmp10Result = tmp10(20724);
+            tmp10Result = tmp10(20738);
             tmp8 = processMessagesFromAction(items, obj);
           }
           return tmp8;
@@ -623,14 +623,14 @@ function maybeScanMessagesForChannelId(channelId) {
       HermesBuiltin.arraySpread(items, found1, HermesBuiltin.arraySpread(items, found, 0));
       tmp4 = items;
     }
-    const arr5 = obj2(20725)(tmp4, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
+    const arr5 = obj2(20739)(tmp4, (id, id2) => id.id === id2.id && id.channel_id === id2.channel_id);
     const found2 = arr5.filter((item) => {
       obj = obj(dependencyMap[12]);
       return obj.hasUnscannedMedia(item);
     });
     let obj = {};
     obj2 = {};
-    const item = arr5.forEach(f124293);
+    const item = arr5.forEach(f124433);
     const obj3 = obj2(11);
     const entries = obj3.entries(obj);
     const item1 = entries.forEach((item) => {

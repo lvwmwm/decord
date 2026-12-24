@@ -1,9 +1,9 @@
-// Module ID: 15150
-// Function ID: 15151
+// Module ID: 15160
+// Function ID: 15161
 // Name: ConjureAppChannelSheet
-// Dependencies: [19, 17, 15146, 5250, 5330, 1071, 21, 5398, 575, 7113, 5925, 1114, 4499, 5598, 15151, 15148, 5977, 6022, 5924, 12243, 15117, 7905, 14309, 9923, 14304, 504, 5834, 11018, 11266, 8444, 10923, 7022, 7034, 12839, 14274, 11143, 7035, 11016, 6138, 10945, 11351, 11332, 6979, 11334, 11625, 7818, 7161, 7790, 2]
+// Dependencies: [19, 17, 15156, 5250, 5330, 1071, 21, 5398, 575, 7113, 5925, 1114, 4499, 5598, 15161, 15158, 5977, 6022, 5924, 12249, 15127, 7906, 14317, 9926, 14312, 504, 5834, 11021, 11269, 8446, 10926, 7022, 7034, 12847, 14282, 11146, 7035, 11019, 6138, 10948, 11354, 11335, 6979, 11337, 11628, 7818, 7161, 7790, 2]
 
-// Module 15150 (ConjureAppChannelSheet)
+// Module 15160 (ConjureAppChannelSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -13,14 +13,14 @@ import Text_Text from "Text/Text" /* 5925 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
 import useChannelNameDefault from "useChannelName" /* 6022 */;
 import TableRowGroup from "TableRowGroup" /* 7113 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8444 */;
-import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10923 */;
-import ConjureRemixSheet from "ConjureRemixSheet" /* 11018 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11266 */;
-import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 15148 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15151 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8446 */;
+import instant_invite_InstantInviteUtils from "instant_invite/InstantInviteUtils" /* 10926 */;
+import ConjureRemixSheet from "ConjureRemixSheet" /* 11021 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11269 */;
+import openConjureAppChannelSheet from "openConjureAppChannelSheet" /* 15158 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15161 */;
 import react_mod from "react" /* 19 */;
-import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15146 */;
+import ChannelMemberCountStore from "ChannelMemberCountStore" /* 15156 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import Constants from "Constants" /* 1071 */;
@@ -97,7 +97,7 @@ function ConjureAppChannelSheetHeader(application) {
   let tmp7 = null;
   if (null != application) {
     const obj2 = { application, variant: "sheet" };
-    tmp7 = unpackModuleId(tmp2(12243), obj2);
+    tmp7 = unpackModuleId(tmp2(12249), obj2);
   }
   items = [tmp7, ];
   const obj3 = { spacing: nativeDefault.space.PX_4, children: items1 };
@@ -155,7 +155,7 @@ function ConjureAppChannelSheetContent(channel) {
   let string;
   let t;
   let tmp26Result;
-  const f111160 = () => {
+  const f111274 = () => {
     let fn = null;
     if (null != report) {
       fn = () => {
@@ -215,19 +215,19 @@ function ConjureAppChannelSheetContent(channel) {
   }, items4);
   const reload = appChannelAppActions.reload;
   const items5 = [reload];
-  const memo = react.useMemo(f111160, items5);
+  const memo = react.useMemo(f111274, items5);
   const close = appChannelAppActions.close;
   const items6 = [close];
-  const memo1 = react.useMemo(f111160, items6);
+  const memo1 = react.useMemo(f111274, items6);
   const appInfo = appChannelAppActions.appInfo;
   const items7 = [appInfo];
-  const memo2 = react.useMemo(f111160, items7);
+  const memo2 = react.useMemo(f111274, items7);
   const devicePermissions = appChannelAppActions.devicePermissions;
   const items8 = [devicePermissions];
-  const memo3 = react.useMemo(f111160, items8);
+  const memo3 = react.useMemo(f111274, items8);
   const report = appChannelAppActions.report;
   const items9 = [report];
-  const memo4 = react.useMemo(f111160, items9);
+  const memo4 = react.useMemo(f111274, items9);
   const items10 = [guild_id, remixProject];
   const items11 = [tmp11];
   const callback = react.useCallback(() => {

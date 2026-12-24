@@ -1,23 +1,23 @@
-// Module ID: 18302
-// Function ID: 18303
+// Module ID: 18314
+// Function ID: 18315
 // Name: MFAModal
-// Dependencies: [5, 19, 17, 21, 7497, 5973, 1114, 18303, 8093, 8094, 7050, 18304, 18305, 18310, 18313, 18314, 18315, 7534, 5833, 2]
+// Dependencies: [5, 19, 17, 21, 7497, 5973, 1114, 18315, 8095, 8096, 7050, 18316, 18317, 18322, 18325, 18326, 18327, 7534, 5833, 2]
 // Exports: openMFAModal
 
-// Module 18302 (MFAModal)
+// Module 18314 (MFAModal)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import NavigatorHeader from "NavigatorHeader" /* 7050 */;
 import MFAUtils from "MFAUtils" /* 7497 */;
-import MfaStepsTypes from "MfaStepsTypes" /* 18303 */;
+import MfaStepsTypes from "MfaStepsTypes" /* 18315 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;
 
-let data;
+let closure_2, data, mfaType;
 
 let LogBox;
 let hasOwnProperty;
@@ -48,21 +48,73 @@ class MFAModal {
     }, items);
     const useCallback = flag.useCallback;
     let closure_0 = handleOnClose((mfaType) => {
-      let closure_2;
       let ticket;
       let c3 = 0;
       let c4 = 0;
-      const iter = (function*(arg0) {
+      const iter = (function*(arg0, value) {
         let c0;
         let c1;
-        const obj5 = { mfaType, data, ticket: ticket.ticket };
-        yield data(obj5);
-        const obj = finish(cancel[5]);
-        obj.popWithKey(callback1);
-        yield "JSON";
-        data = tmp;
-        ({ mfaType: c0, data: c1 } = closure_0);
-        return "formatToPlainString";
+        if (c4 === 2) {
+          c4 = 3;
+          throw new TypeError("Generator functions may not be called on executing generators");
+        } else if (tmp3 === 3) {
+          if (arg0 === 1) {
+            throw value;
+          } else if (arg0 === 2) {
+            return { value, done: true };
+          } else {
+            return { value: "JSON", done: null };
+          }
+        } else {
+          try {
+            c4 = 2;
+            if (0 === c3) {
+              if (arg0 === 1) {
+                c4 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c4 = 3;
+                return { value, done: true };
+              } else {
+                closure_2 = tmp4;
+                mfaType = undefined;
+                data = undefined;
+                ({ mfaType: c0, data: c1 } = closure_0);
+                c3 = 1;
+                c4 = 1;
+                return { value: "formatToPlainString", done: null };
+              }
+            } else if (1 === c3) {
+              if (arg0 === 1) {
+                c4 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c4 = 3;
+                return { value, done: true };
+              } else {
+                c3 = 2;
+                c4 = 1;
+                const obj5 = { mfaType, data, ticket: ticket.ticket };
+                const obj6 = { value: data(obj5), done: false };
+                return obj6;
+              }
+            } else if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              return { value, done: true };
+            } else {
+              const obj = finish(cancel[5]);
+              obj.popWithKey(callback1);
+              c4 = 3;
+              return { value: "JSON", done: null };
+            }
+          } catch (tmp17) {
+            c4 = 3;
+            throw tmp17;
+          }
+        }
       })();
       iter.next();
       return iter;

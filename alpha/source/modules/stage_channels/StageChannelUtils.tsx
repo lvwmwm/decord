@@ -1,17 +1,17 @@
-// Module ID: 8185
-// Function ID: 8186
+// Module ID: 8187
+// Function ID: 8188
 // Name: StageChannelUtils
-// Dependencies: [5594, 5254, 6242, 1071, 8186, 12, 6021, 1114, 5335, 2]
+// Dependencies: [5594, 5254, 6242, 1071, 8188, 12, 6021, 1114, 5335, 2]
 // Exports: fillChunk, getParticipantNamesText, getRemoveModeratorTooltipHint, getStageChannelMetadata, summarizeUsernamesParticipating, summarizeUsernamesParticipatingWithSpeakerNickname
 
-// Module 8185 (StageChannelUtils)
+// Module 8187 (StageChannelUtils)
 import _mod12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
 import StageChannelsConstants from "StageChannelsConstants" /* 6242 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8186 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8188 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
 import size from "module_2" /* 2 */;

@@ -1,18 +1,18 @@
-// Module ID: 18906
-// Function ID: 18907
+// Module ID: 18918
+// Function ID: 18919
 // Name: ServerPreviewBannerControls
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 9204, 8273, 7055, 1114, 18907, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 9206, 8275, 7055, 1114, 18919, 2]
 // Exports: default
 
-// Module 18906 (ServerPreviewBannerControls)
+// Module 18918 (ServerPreviewBannerControls)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7055 */;
-import IconButton2 from "IconButton" /* 8273 */;
-import transitionToGuild from "transitionToGuild" /* 9204 */;
-import ServerPreviewPillDefault from "ServerPreviewPill" /* 18907 */;
+import IconButton2 from "IconButton" /* 8275 */;
+import transitionToGuild from "transitionToGuild" /* 9206 */;
+import ServerPreviewPillDefault from "ServerPreviewPill" /* 18919 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

@@ -1,16 +1,16 @@
-// Module ID: 8415
-// Function ID: 8416
+// Module ID: 8417
+// Function ID: 8418
 // Name: ManualReviewActionCreators
-// Dependencies: [5, 502, 1071, 8184, 1088, 1289, 572, 8212, 8207, 8189, 2]
+// Dependencies: [5, 502, 1071, 8186, 1088, 1289, 572, 8214, 8209, 8191, 2]
 // Exports: handleManualReviewCta, invalidateAgeVerificationCaches, invalidateManualReviewCache
 
-// Module 8415 (ManualReviewActionCreators)
+// Module 8417 (ManualReviewActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import Constants2 from "Constants" /* 8184 */;
-import SafetyHubUtils from "SafetyHubUtils" /* 8212 */;
+import Constants2 from "Constants" /* 8186 */;
+import SafetyHubUtils from "SafetyHubUtils" /* 8214 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;

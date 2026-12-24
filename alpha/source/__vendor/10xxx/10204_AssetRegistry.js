@@ -7,4 +7,4 @@
 import AssetRegistry from "AssetRegistry" /* 1120 */;
 
 
-export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/roadblocks/native/images", width: 90, height: 57, scales: [1], hash: "1784a0994f5f1c25cfe440b358031455", name: "img_guild_cap_upsell_dark_placeholder", type: "png" });
+export default AssetRegistry.registerAsset({ __packager_asset: true, httpServerLocation: "/assets/modules/premium/roadblocks/native/images", width: 39, height: 26, scales: [1], hash: "f9e30b8abab92c376664c5bf26cd4785", name: "img_nitro_file_upload_placeholder", type: "png" });

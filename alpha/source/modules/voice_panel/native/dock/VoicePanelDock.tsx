@@ -1,36 +1,33 @@
-// Module ID: 19210
-// Function ID: 19211
+// Module ID: 19222
+// Function ID: 19223
 // Name: VoicePanelDock
-// Dependencies: [19, 17, 5250, 12113, 12137, 12138, 21, 5398, 575, 19211, 1662, 10247, 1114, 10248, 5836, 12112, 504, 12139, 1651, 1383, 13486, 1637, 12149, 1715, 5710, 12117, 7189, 5951, 19209, 19232, 19260, 19237, 19285, 2]
+// Dependencies: [19, 17, 5250, 12117, 12141, 12142, 21, 5398, 19223, 1662, 10250, 1114, 10251, 5836, 12116, 504, 12143, 1651, 1383, 13494, 1637, 12155, 1715, 5710, 12121, 7189, 5951, 19221, 19244, 19245, 19250, 19274, 2]
 
-// Module 19210 (VoicePanelDock)
-import nativeDefault from "native" /* 575 */;
+// Module 19222 (VoicePanelDock)
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import HapticUtils from "HapticUtils" /* 5836 */;
 import timing_timing from "timing/timing" /* 5951 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
-import ContextMenu from "ContextMenu" /* 10247 */;
-import ContextMenuConstants from "ContextMenuConstants" /* 10248 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12112 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12113 */;
-import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12117 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12149 */;
-import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems" /* 19211 */;
+import ContextMenu from "ContextMenu" /* 10250 */;
+import ContextMenuConstants from "ContextMenuConstants" /* 10251 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12117 */;
+import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12121 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12155 */;
+import useVoicePanelDockContextMenuItemsDefault from "useVoicePanelDockContextMenuItems" /* 19223 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12137 */;
-import GestureConstants from "GestureConstants" /* 12138 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12141 */;
+import GestureConstants from "GestureConstants" /* 12142 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _Math3, absolute, bound, failResult, first, max, maxResult, num, result2, result3, set, set2, set2Result, tmp16, tmp17, tmp18, tmp21, tmp4;
+let _Math3, absolute, bound, failResult, first, max, maxResult, result2, result3, set, set2, set2Result, tmp16, tmp17, tmp18, tmp21, tmp4;
 
-let DOCK_DRAG_HANDLE_TOP;
-let DOCK_DRAG_HANDLE_WIDTH;
 let DOCK_GAP;
 let DOCK_PADDING_TOP;
 let DOCK_ROW_HEIGHT;
@@ -44,12 +41,10 @@ let closure_17;
 let closure_18;
 let closure_19;
 let closure_20;
-let closure_21;
 let closure_4;
 let hasOwnProperty;
 let map1;
 let metroImportAll;
-let size;
 let unpackModuleId;
 function DockPressTarget(arg0) {
   let channel;
@@ -61,7 +56,7 @@ function DockPressTarget(arg0) {
   let require;
   ({ style: require, onPressIn: importDefault, onPressOut: dependencyMap, onPress: react, onContextMenuOpen: closure_4 } = arg0);
   ({ channel, onExpand } = arg0);
-  const contextMenuAnchor = closure_22();
+  const contextMenuAnchor = closure_21();
   const tmp = useVoicePanelDockContextMenuItemsDefault(channel, onExpand);
   let obj = _mod1662;
   const animatedRef = obj.useAnimatedRef();
@@ -99,15 +94,15 @@ function DockPressTarget(arg0) {
             tmp3(arg0);
           }
         },
-        children: closure_1_19(contextMenuAnchor, obj2)
+        children: closure_1_18(contextMenuAnchor, obj2)
       };
       ({ ref, accessibilityActions, onAccessibilityAction } = onLongPress);
       intl = require("intl").intl;
       obj2 = { ref, style: contextMenuAnchor.contextMenuAnchor, pointerEvents: "none", collapsable: false };
-      return closure_1_19(closure_4, obj);
+      return closure_1_18(closure_4, obj);
     }
   };
-  return closure_19(ContextMenu.ContextMenu, obj3);
+  return closure_18(ContextMenu.ContextMenu, obj3);
 }
 function DockPressTargetGuard(arg0) {
   let intl;
@@ -119,61 +114,62 @@ function DockPressTargetGuard(arg0) {
   const items1 = [channelId];
   const obj = channelId(504);
   const stateFromStores = obj.useStateFromStores(items, () => ChannelStore.getChannel(channelId), items1);
-  channelId(12139);
+  channelId(12143);
   if (null == stateFromStores) {
     return null;
   } else if (tmp5) {
     const obj2 = { style: null, accessibilityRole: "button", accessibilityLabel: intl.string(channelId(1114).t.oN8bqe), onPressIn, onPressOut, onPress };
     ({ style: obj3.style, onPressIn, onPressOut, onPress } = arg0);
     intl = tmp2(1114).intl;
-    return closure_19(closure_4, obj2);
+    return closure_18(closure_4, obj2);
   } else {
     const obj5 = { channel: stateFromStores };
     const merged = Object.assign(arg0);
-    return closure_19(DockPressTarget, obj5);
+    return closure_18(DockPressTarget, obj5);
   }
 }
 ({ Pressable: closure_4, View: hasOwnProperty } = react_native);
 const VoicePanelModes = VoicePanelConstants.VoicePanelModes;
-({ DOCK_EXPAND_GESTURE_CANCEL_DISTANCE: metroImportAll, DOCK_PULL_SNAP_DISTANCE: c9, DOCK_PULL_SNAP_GIVE: c10, DOCK_TAP_MAX_MOVEMENT: unpackModuleId, getDockInset: closure_12, DOCK_DRAG_HANDLE_TOP, DOCK_DRAG_HANDLE_WIDTH, DOCK_GAP, DOCK_PADDING_TOP, DOCK_ROW_HEIGHT } = VoicePanelDockConstants);
-({ FLING_MIN_DISTANCE: map1, FLING_MIN_VELOCITY: closure_14, PULL_GESTURE_ACTIVATION_DISTANCE: closure_15, PULL_GESTURE_RESISTANCE: closure_16, PULL_GESTURE_SNAP_TIMING: closure_17, PULL_GESTURE_UNSNAP_TIMING: closure_18 } = GestureConstants);
-({ jsx: closure_19, Fragment: closure_20, jsxs: closure_21 } = Fragment);
-let obj = { dock: { position: "absolute", top: 0, left: 0, paddingTop: DOCK_PADDING_TOP, zIndex: 10 }, pressTarget: { position: "absolute", top: 0, left: 0, right: 0 }, contextMenuAnchor: { position: "absolute", top: 0, alignSelf: "center", width: 220, height: 0 }, dragHandle: size, row: { flexDirection: "row", alignItems: "center", gap: DOCK_GAP, height: DOCK_ROW_HEIGHT }, identity: { flexShrink: 1, flexGrow: 1, justifyContent: "center" } };
-size = { position: "absolute", top: DOCK_DRAG_HANDLE_TOP, alignSelf: "center", width: DOCK_DRAG_HANDLE_WIDTH, height: nativeDefault.modules.mobile.SHEET_HANDLE_HEIGHT, borderRadius: nativeDefault.radii.xs, backgroundColor: nativeDefault.colors.BACKGROUND_MOD_STRONG };
-let closure_22 = createStyles.createStyles(obj);
-let closure_25 = { code: "(function VoicePanelDockTsx1(){let[keyboardHeight,enabled,getWindowDimensionsWorklet,measure,rowRef]=this.__closure;const keyboardOverlap=-keyboardHeight.get();if(!enabled||keyboardOverlap<=0){return{opacity:1,pointerEvents:'box-none'};}const keyboardTop=getWindowDimensionsWorklet({ignoreKeyboard:true}).height-keyboardOverlap;const row=measure(rowRef);const covered=row!=null&&row.height>0?(row.pageY+row.height-keyboardTop)/row.height:0;const opacity=1-Math.min(Math.max(covered,0),1);return{opacity:opacity,pointerEvents:opacity>0?'box-none':'none'};})" };
-let closure_26 = { code: "(function VoicePanelDockTsx2(){let[dockMinimizeProgress,SHEET_MORPH_PHYSICS]=this.__closure;const progress=dockMinimizeProgress.get();const restThreshold=SHEET_MORPH_PHYSICS.restDisplacementThreshold;return progress<=restThreshold||progress>=1-restThreshold;})" };
-let closure_27 = { code: "(function VoicePanelDockTsx3(settled,previous){let[mode,VoicePanelModes,scheduleOnRN,updateSourceTrackingView]=this.__closure;if(settled&&previous!==settled&&mode.get()!==VoicePanelModes.DISMISSED){scheduleOnRN(updateSourceTrackingView);}})" };
-let closure_28 = { code: "(function VoicePanelDockTsx4(){let[pullActive,pullDistance,pullSnapOffset]=this.__closure;return{active:pullActive.get(),distance:pullDistance.get(),snapOffset:pullSnapOffset.get()};})" };
-let closure_29 = { code: "(function VoicePanelDockTsx5({active:active,distance:distance,snapOffset:snapOffset}){let[wrapperDimensions,dockHeight,heldSheetTop,pullSnapped,DOCK_PULL_SNAP_GIVE,PULL_GESTURE_RESISTANCE,updateSharedValueIfChanged,wrapperOffset]=this.__closure;if(!active){return;}const travel=wrapperDimensions.get().drawerHeight-dockHeight.get()-heldSheetTop.get();const pulled=(pullSnapped.get()?distance-DOCK_PULL_SNAP_GIVE:distance/PULL_GESTURE_RESISTANCE)+snapOffset;updateSharedValueIfChanged(wrapperOffset,{x:0,y:Math.min(Math.max(travel-pulled,0),travel)});})" };
-let closure_30 = { code: "(function VoicePanelDockTsx6(event){let[dockTouched,touchOrigin,touchMovement,contextMenuOpened]=this.__closure;dockTouched.set(true);touchOrigin.set({x:event.absoluteX,y:event.absoluteY});touchMovement.set(0);contextMenuOpened.set(false);})" };
-let closure_31 = { code: "(function VoicePanelDockTsx7(event,manager){let[contextMenuOpened,touchOrigin,touchMovement]=this.__closure;if(contextMenuOpened.get()){manager.fail();return;}const touch=event.changedTouches[0];if(touch==null){return;}const origin=touchOrigin.get();const moved=Math.max(Math.abs(touch.absoluteX-origin.x),Math.abs(touch.absoluteY-origin.y));if(moved>touchMovement.get()){touchMovement.set(moved);}})" };
-let closure_32 = { code: "(function VoicePanelDockTsx8(event){let[scheduleOnRN,showControls,pullSnapped,pullSnapOffset,pullDistance,pullActive,updateSharedValueIfChanged,wrapperOffset,wrapperDimensions,dockHeight,heldSheetTop]=this.__closure;scheduleOnRN(showControls);pullSnapped.set(false);pullSnapOffset.set(0);pullDistance.set(Math.max(-event.translationY,0));pullActive.set(true);updateSharedValueIfChanged(wrapperOffset,{gestureActive:true,x:0,y:Math.max(wrapperDimensions.get().drawerHeight-dockHeight.get()-heldSheetTop.get(),0)});})" };
-let closure_33 = { code: "(function VoicePanelDockTsx9(event){let[DOCK_PULL_SNAP_DISTANCE,pullSnapped,dockContentSwap,withTiming,DOCK_CONTENT_SWAP_TIMING,pullSnapOffset,DOCK_PULL_SNAP_GIVE,PULL_GESTURE_SNAP_TIMING,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes,PULL_GESTURE_UNSNAP_TIMING,pullDistance]=this.__closure;const distance=Math.max(-event.translationY,0);const snapped=distance>=DOCK_PULL_SNAP_DISTANCE;if(snapped!==pullSnapped.get()){pullSnapped.set(snapped);dockContentSwap.set(withTiming(snapped?1:0,DOCK_CONTENT_SWAP_TIMING));if(snapped){pullSnapOffset.set(withTiming(DOCK_PULL_SNAP_GIVE,PULL_GESTURE_SNAP_TIMING));scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.IMPACT_MEDIUM);}else{pullSnapOffset.set(withTiming(0,PULL_GESTURE_UNSNAP_TIMING));scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.SOFT);}}pullDistance.set(distance);})" };
-let closure_34 = { code: "(function VoicePanelDockTsx10(event){let[contextMenuOpened,FLING_MIN_VELOCITY,FLING_MIN_DISTANCE,pullSnapped,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes,committedMode,VoicePanelModes,handleExpand]=this.__closure;if(contextMenuOpened.get()){return;}const distance=Math.max(-event.translationY,0);const flungOpen=event.velocityY<-FLING_MIN_VELOCITY&&distance>FLING_MIN_DISTANCE;const flungClosed=event.velocityY>FLING_MIN_VELOCITY;const opens=flungOpen||!flungClosed&&pullSnapped.get();if(opens){if(!pullSnapped.get()){scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.IMPACT_MEDIUM);}committedMode.set(VoicePanelModes.PANEL);scheduleOnRN(handleExpand);}else if(pullSnapped.get()){scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.SOFT);}})" };
-let closure_35 = { code: "(function VoicePanelDockTsx11(){let[dockTouched,pullActive,pullSnapped,pullSnapOffset,updateSharedValueIfChanged,wrapperOffset]=this.__closure;dockTouched.set(false);pullActive.set(false);pullSnapped.set(false);pullSnapOffset.set(0);updateSharedValueIfChanged(wrapperOffset,{gestureActive:false,x:0,y:0});})" };
-let closure_36 = { code: "(function VoicePanelDockTsx12(){let[dockPressProgress]=this.__closure;return{opacity:dockPressProgress.get()};})" };
-let closure_37 = { code: "(function VoicePanelDockTsx13(){let[dockMinimizeProgress,wrapperDimensions,isDockConnected,getDockInset,dockPressProgress,safeArea,dockRestWidth,isInSlot,dockHeight,getDockRowOpacity,isDockExpanding,dockContentSwap,isDockRowTouchable,dockRestLeft]=this.__closure;const progress=1-dockMinimizeProgress.get();const{drawerWidth:drawerWidth,drawerHeight:drawerHeight}=wrapperDimensions.get();if(!isDockConnected.get()||drawerHeight<=0){return{opacity:0,pointerEvents:'none'};}const inset=getDockInset(dockPressProgress.get());const{left:left,right:right}=safeArea.get();const restWidth=dockRestWidth.get();const isBesideChat=restWidth>0&&restWidth<drawerWidth;return{width:isInSlot?'100%':isBesideChat?restWidth:drawerWidth,height:dockHeight.get(),opacity:getDockRowOpacity(progress,isDockExpanding.get(),dockContentSwap.get()),pointerEvents:isDockRowTouchable(progress)?'auto':'none',paddingLeft:(isBesideChat?dockRestLeft.get():left)+inset,paddingRight:(isBesideChat?0:right)+inset};})" };
+({ DOCK_EXPAND_GESTURE_CANCEL_DISTANCE: metroImportAll, DOCK_PULL_SNAP_DISTANCE: c9, DOCK_PULL_SNAP_GIVE: c10, DOCK_TAP_MAX_MOVEMENT: unpackModuleId, DOCK_GAP, DOCK_PADDING_TOP, DOCK_ROW_HEIGHT } = VoicePanelDockConstants);
+({ FLING_MIN_DISTANCE: closure_12, FLING_MIN_VELOCITY: map1, PULL_GESTURE_ACTIVATION_DISTANCE: closure_14, PULL_GESTURE_RESISTANCE: closure_15, PULL_GESTURE_SNAP_TIMING: closure_16, PULL_GESTURE_UNSNAP_TIMING: closure_17 } = GestureConstants);
+({ jsx: closure_18, Fragment: closure_19, jsxs: closure_20 } = Fragment);
+let obj = { dock: { position: "absolute", top: 0, left: 0, paddingTop: DOCK_PADDING_TOP, zIndex: 10 }, pressTarget: { position: "absolute", top: 0, left: 0, right: 0 }, contextMenuAnchor: { position: "absolute", top: 0, alignSelf: "center", width: 220, height: 0 }, row: { flexDirection: "row", alignItems: "center", gap: DOCK_GAP, height: DOCK_ROW_HEIGHT }, identity: { flexShrink: 1, flexGrow: 1, justifyContent: "center" } };
+let closure_21 = createStyles.createStyles(obj);
+let closure_24 = { code: "(function VoicePanelDockTsx1(){let[keyboardHeight,enabled,getWindowDimensionsWorklet,measure,rowRef]=this.__closure;const keyboardOverlap=-keyboardHeight.get();if(!enabled||keyboardOverlap<=0){return{opacity:1,pointerEvents:'box-none'};}const keyboardTop=getWindowDimensionsWorklet({ignoreKeyboard:true}).height-keyboardOverlap;const row=measure(rowRef);const covered=row!=null&&row.height>0?(row.pageY+row.height-keyboardTop)/row.height:0;const opacity=1-Math.min(Math.max(covered,0),1);return{opacity:opacity,pointerEvents:opacity>0?'box-none':'none'};})" };
+let closure_25 = { code: "(function VoicePanelDockTsx2(){let[dockMinimizeProgress,SHEET_MORPH_PHYSICS]=this.__closure;const progress=dockMinimizeProgress.get();const restThreshold=SHEET_MORPH_PHYSICS.restDisplacementThreshold;return progress<=restThreshold||progress>=1-restThreshold;})" };
+let closure_26 = { code: "(function VoicePanelDockTsx3(settled,previous){let[mode,VoicePanelModes,scheduleOnRN,updateSourceTrackingView]=this.__closure;if(settled&&previous!==settled&&mode.get()!==VoicePanelModes.DISMISSED){scheduleOnRN(updateSourceTrackingView);}})" };
+let closure_27 = { code: "(function VoicePanelDockTsx4(){let[pullActive,pullDistance,pullSnapOffset]=this.__closure;return{active:pullActive.get(),distance:pullDistance.get(),snapOffset:pullSnapOffset.get()};})" };
+let closure_28 = { code: "(function VoicePanelDockTsx5({active:active,distance:distance,snapOffset:snapOffset}){let[wrapperDimensions,dockHeight,heldSheetTop,pullSnapped,DOCK_PULL_SNAP_GIVE,PULL_GESTURE_RESISTANCE,updateSharedValueIfChanged,wrapperOffset]=this.__closure;if(!active){return;}const travel=wrapperDimensions.get().drawerHeight-dockHeight.get()-heldSheetTop.get();const pulled=(pullSnapped.get()?distance-DOCK_PULL_SNAP_GIVE:distance/PULL_GESTURE_RESISTANCE)+snapOffset;updateSharedValueIfChanged(wrapperOffset,{x:0,y:Math.min(Math.max(travel-pulled,0),travel)});})" };
+let closure_29 = { code: "(function VoicePanelDockTsx6(event){let[dockTouched,touchOrigin,touchMovement,contextMenuOpened]=this.__closure;dockTouched.set(true);touchOrigin.set({x:event.absoluteX,y:event.absoluteY});touchMovement.set(0);contextMenuOpened.set(false);})" };
+let closure_30 = { code: "(function VoicePanelDockTsx7(event,manager){let[contextMenuOpened,touchOrigin,touchMovement]=this.__closure;if(contextMenuOpened.get()){manager.fail();return;}const touch=event.changedTouches[0];if(touch==null){return;}const origin=touchOrigin.get();const moved=Math.max(Math.abs(touch.absoluteX-origin.x),Math.abs(touch.absoluteY-origin.y));if(moved>touchMovement.get()){touchMovement.set(moved);}})" };
+let closure_31 = { code: "(function VoicePanelDockTsx8(event){let[scheduleOnRN,showControls,pullSnapped,pullSnapOffset,pullDistance,pullActive,updateSharedValueIfChanged,wrapperOffset,wrapperDimensions,dockHeight,heldSheetTop]=this.__closure;scheduleOnRN(showControls);pullSnapped.set(false);pullSnapOffset.set(0);pullDistance.set(Math.max(-event.translationY,0));pullActive.set(true);updateSharedValueIfChanged(wrapperOffset,{gestureActive:true,x:0,y:Math.max(wrapperDimensions.get().drawerHeight-dockHeight.get()-heldSheetTop.get(),0)});})" };
+let closure_32 = { code: "(function VoicePanelDockTsx9(event){let[DOCK_PULL_SNAP_DISTANCE,pullSnapped,dockContentSwap,withTiming,DOCK_CONTENT_SWAP_TIMING,pullSnapOffset,DOCK_PULL_SNAP_GIVE,PULL_GESTURE_SNAP_TIMING,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes,PULL_GESTURE_UNSNAP_TIMING,pullDistance]=this.__closure;const distance=Math.max(-event.translationY,0);const snapped=distance>=DOCK_PULL_SNAP_DISTANCE;if(snapped!==pullSnapped.get()){pullSnapped.set(snapped);dockContentSwap.set(withTiming(snapped?1:0,DOCK_CONTENT_SWAP_TIMING));if(snapped){pullSnapOffset.set(withTiming(DOCK_PULL_SNAP_GIVE,PULL_GESTURE_SNAP_TIMING));scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.IMPACT_MEDIUM);}else{pullSnapOffset.set(withTiming(0,PULL_GESTURE_UNSNAP_TIMING));scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.SOFT);}}pullDistance.set(distance);})" };
+let closure_33 = { code: "(function VoicePanelDockTsx10(event){let[contextMenuOpened,FLING_MIN_VELOCITY,FLING_MIN_DISTANCE,pullSnapped,scheduleOnRN,triggerHapticFeedback,HapticFeedbackTypes,committedMode,VoicePanelModes,handleExpand]=this.__closure;if(contextMenuOpened.get()){return;}const distance=Math.max(-event.translationY,0);const flungOpen=event.velocityY<-FLING_MIN_VELOCITY&&distance>FLING_MIN_DISTANCE;const flungClosed=event.velocityY>FLING_MIN_VELOCITY;const opens=flungOpen||!flungClosed&&pullSnapped.get();if(opens){if(!pullSnapped.get()){scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.IMPACT_MEDIUM);}committedMode.set(VoicePanelModes.PANEL);scheduleOnRN(handleExpand);}else if(pullSnapped.get()){scheduleOnRN(triggerHapticFeedback,HapticFeedbackTypes.SOFT);}})" };
+let closure_34 = { code: "(function VoicePanelDockTsx11(){let[dockTouched,pullActive,pullSnapped,pullSnapOffset,updateSharedValueIfChanged,wrapperOffset]=this.__closure;dockTouched.set(false);pullActive.set(false);pullSnapped.set(false);pullSnapOffset.set(0);updateSharedValueIfChanged(wrapperOffset,{gestureActive:false,x:0,y:0});})" };
+let closure_35 = { code: "(function VoicePanelDockTsx12(){let[dockPressProgress]=this.__closure;return{opacity:dockPressProgress.get()};})" };
+let closure_36 = { code: "(function VoicePanelDockTsx13(){let[dockMinimizeProgress,wrapperDimensions,isDockConnected,dockRowInset,safeArea,dockRestWidth,isInSlot,isRemoteDrawer,dockSheetWidth,dockHeight,isRemoteDrawerShown,getDockRowOpacity,isDockExpanding,dockContentSwap,isDockRowTouchable,dockRestLeft]=this.__closure;const progress=1-dockMinimizeProgress.get();const{drawerWidth:drawerWidth,drawerHeight:drawerHeight}=wrapperDimensions.get();if(!isDockConnected.get()||drawerHeight<=0){return{opacity:0,pointerEvents:'none'};}const inset=dockRowInset.get();const{left:left,right:right}=safeArea.get();const restWidth=dockRestWidth.get();const isBesideChat=restWidth>0&&restWidth<drawerWidth;return{width:isInSlot?'100%':!isBesideChat?drawerWidth:isRemoteDrawer.get()?dockSheetWidth.get():restWidth,height:dockHeight.get(),opacity:isRemoteDrawerShown.get()?0:isRemoteDrawer.get()?1:getDockRowOpacity(progress,isDockExpanding.get(),dockContentSwap.get()),pointerEvents:isDockRowTouchable(progress)?'auto':'none',paddingLeft:(isBesideChat?dockRestLeft.get():left)+inset,paddingRight:(isBesideChat?0:right)+inset};})" };
 const memoResult = react.memo(function VoicePanelDock(isInSlot) {
   let View;
   let channelId;
   let committedMode;
   let dockMinimizeProgress;
   let dockPressProgress;
-  let dockPressed;
   let dockRef;
   let dockRestLeft;
   let dockRestWidth;
+  let dockRowInset;
+  let dockSheetWidth;
   let handleDockLayout;
   let isDockConnected;
   let isDockExpanding;
+  let isRemoteDrawer;
+  let isRemoteDrawerShown;
   let items20;
   let items21;
   let items22;
   let items23;
   let items24;
   let items25;
-  let items26;
   let measureGlowOffset;
   let mode;
   let obj3;
@@ -213,14 +209,16 @@ const memoResult = react.memo(function VoicePanelDock(isInSlot) {
   let tmp60;
   let tmp61;
   let tmp62;
-  let tmp68;
-  let tmp69;
+  let tmp63;
+  let tmp64;
   let tmp7;
   let tmp70;
   let tmp71;
   let tmp72;
   let tmp73;
-  let tmp76Result;
+  let tmp74;
+  let tmp75;
+  let tmp78Result;
   let tmp8;
   let tmp9;
   let wrapperDimensions;
@@ -231,7 +229,6 @@ const memoResult = react.memo(function VoicePanelDock(isInSlot) {
   committedMode = undefined;
   let heldSheetTop;
   let dockContentSwap;
-  dockPressed = undefined;
   wrapperDimensions = undefined;
   let onExpand;
   let sharedValue;
@@ -241,28 +238,28 @@ const memoResult = react.memo(function VoicePanelDock(isInSlot) {
   let sharedValue4;
   let sharedValue5;
   let sharedValue6;
-  let tmp = closure_22();
+  let tmp = closure_21();
   let tmp2 = committedMode;
   let tmp3 = heldSheetTop;
-  const bottom = committedMode(heldSheetTop[21])().bottom;
+  const bottom = committedMode(heldSheetTop[20])().bottom;
   let obj = dockContentSwap;
-  const context = dockContentSwap.useContext(committedMode(heldSheetTop[15]));
+  const context = dockContentSwap.useContext(committedMode(heldSheetTop[14]));
   ({ channelId, committedMode } = context);
   heldSheetTop = context.heldSheetTop;
   dockContentSwap = context.dockContentSwap;
   const dockHeight = context.dockHeight;
-  ({ dockPressProgress, dockPressed } = context);
+  const dockPressed = context.dockPressed;
   const dockTouched = context.dockTouched;
   const setMode = context.setMode;
   const showControls = context.showControls;
   ({ dockMinimizeProgress, wrapperDimensions } = context);
   const wrapperOffset = context.wrapperOffset;
   let tmp5 = bottom;
-  ({ dockRestLeft, dockRestWidth, isDockConnected, isDockExpanding, safeArea, mode } = context);
-  const tmp6 = bottom(heldSheetTop[10]);
-  let items = [closure_26, dockMinimizeProgress, ];
+  ({ isRemoteDrawer, isRemoteDrawerShown, dockPressProgress, dockRestLeft, dockRestWidth, dockRowInset, dockSheetWidth, isDockConnected, isDockExpanding, safeArea, mode } = context);
+  const tmp6 = bottom(heldSheetTop[9]);
+  let items = [closure_25, dockMinimizeProgress, ];
   const useAnimatedReaction = tmp6.useAnimatedReaction;
-  items[2] = bottom(heldSheetTop[22]).SHEET_MORPH_PHYSICS;
+  items[2] = bottom(heldSheetTop[21]).SHEET_MORPH_PHYSICS;
   let c0;
   let c1;
   [tmp7, tmp8, tmp9] = items;
@@ -277,7 +274,7 @@ const memoResult = react.memo(function VoicePanelDock(isInSlot) {
   VoicePanelDockTsx2.__closure = items1;
   VoicePanelDockTsx2.__workletHash = 9619339657143;
   VoicePanelDockTsx2.__initData = tmp7;
-  let items2 = [closure_27, mode, setMode, tmp5(tmp3[23]).scheduleOnRN, tmp2(tmp3[24]).updateSourceTrackingView];
+  let items2 = [closure_26, mode, setMode, tmp5(tmp3[22]).scheduleOnRN, tmp2(tmp3[23]).updateSourceTrackingView];
   c0 = undefined;
   c1 = undefined;
   let c2;
@@ -301,11 +298,11 @@ const memoResult = react.memo(function VoicePanelDock(isInSlot) {
     showControls();
     setMode(VoicePanelModes.PANEL);
   }, items4);
-  const tmp5Result = tmp5(tmp3[10]);
+  const tmp5Result = tmp5(tmp3[9]);
   sharedValue = tmp5Result.useSharedValue({ x: 0, y: 0 });
-  const tmp5Result15 = tmp5(tmp3[10]);
+  const tmp5Result15 = tmp5(tmp3[9]);
   sharedValue1 = tmp5Result15.useSharedValue(0);
-  const tmp5Result16 = tmp5(tmp3[10]);
+  const tmp5Result16 = tmp5(tmp3[9]);
   sharedValue2 = tmp5Result16.useSharedValue(false);
   let items5 = [onExpand, sharedValue1];
   const callback1 = obj.useCallback(() => {
@@ -315,20 +312,20 @@ const memoResult = react.memo(function VoicePanelDock(isInSlot) {
       callback();
     }
   }, items5);
-  const tmp5Result17 = tmp5(tmp3[10]);
+  const tmp5Result17 = tmp5(tmp3[9]);
   sharedValue3 = tmp5Result17.useSharedValue(0);
-  const tmp5Result18 = tmp5(tmp3[10]);
+  const tmp5Result18 = tmp5(tmp3[9]);
   sharedValue4 = tmp5Result18.useSharedValue(0);
-  const tmp5Result19 = tmp5(tmp3[10]);
+  const tmp5Result19 = tmp5(tmp3[9]);
   sharedValue5 = tmp5Result19.useSharedValue(false);
-  const tmp5Result20 = tmp5(tmp3[10]);
+  const tmp5Result20 = tmp5(tmp3[9]);
   sharedValue6 = tmp5Result20.useSharedValue(false);
-  let items6 = [closure_28, sharedValue6, sharedValue3, sharedValue4];
+  let items6 = [closure_27, sharedValue6, sharedValue3, sharedValue4];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   [tmp26, tmp27, tmp28, tmp29] = items6;
-  const tmp5Result21 = tmp5(tmp3[10]);
+  const tmp5Result21 = tmp5(tmp3[9]);
   class VoicePanelDockTsx4 {
     constructor() {
       const obj = { active: _undefined.get(), distance: _undefined2.get(), snapOffset: _undefined3.get() };
@@ -339,9 +336,9 @@ const memoResult = react.memo(function VoicePanelDock(isInSlot) {
   VoicePanelDockTsx4.__closure = items7;
   VoicePanelDockTsx4.__workletHash = 2673447581813;
   VoicePanelDockTsx4.__initData = tmp26;
-  let items8 = [closure_29, wrapperDimensions, dockHeight, heldSheetTop, sharedValue5, wrapperOffset, sharedValue4, , ];
+  let items8 = [closure_28, wrapperDimensions, dockHeight, heldSheetTop, sharedValue5, wrapperOffset, sharedValue3, , ];
   const useAnimatedReaction2 = tmp5Result21.useAnimatedReaction;
-  items8[7] = tmp2(tmp3[25]);
+  items8[7] = tmp2(tmp3[24]);
   items8[8] = wrapperOffset;
   c0 = undefined;
   c1 = undefined;
@@ -438,15 +435,15 @@ const memoResult = react.memo(function VoicePanelDock(isInSlot) {
     const PanResult = Gesture.Pan();
     const hitSlopResult = PanResult.hitSlop(obj);
     const items = [-metroImportAll, metroImportAll];
-    const activeOffsetYResult = hitSlopResult.activeOffsetY(-closure_15);
-    const items1 = [closure_30, dockTouched, sharedValue, sharedValue1, ];
+    const activeOffsetYResult = hitSlopResult.activeOffsetY(-gesture);
+    const items1 = [closure_29, dockTouched, sharedValue, sharedValue1, ];
     items1[4] = sharedValue2;
     let c0;
     let c1;
     let c2;
     let c3;
     [tmp7, tmp8, tmp9, tmp10, tmp11] = items1;
-    const failOffsetYResult = activeOffsetYResult.failOffsetY(closure_15);
+    const failOffsetYResult = activeOffsetYResult.failOffsetY(gesture);
     const failOffsetXResult = failOffsetYResult.failOffsetX(items);
     class VoicePanelDockTsx6 {
       constructor(arg0) {
@@ -464,7 +461,7 @@ const memoResult = react.memo(function VoicePanelDock(isInSlot) {
     VoicePanelDockTsx6.__initData = tmp7;
     const tmp3 = dockTouched;
     let tmp5 = sharedValue1;
-    const items3 = [closure_31, tmp6, sharedValue, tmp5];
+    const items3 = [closure_30, tmp6, sharedValue, tmp5];
     c0 = undefined;
     c1 = undefined;
     c2 = undefined;
@@ -502,7 +499,7 @@ const memoResult = react.memo(function VoicePanelDock(isInSlot) {
     VoicePanelDockTsx7.__closure = items4;
     VoicePanelDockTsx7.__workletHash = 8011174432382;
     VoicePanelDockTsx7.__initData = tmp12;
-    const items5 = [closure_32, , , , , , , , , , , ];
+    const items5 = [closure_31, , , , , , , , , , , ];
     const onStart = onBeginResult.onTouchesMove(VoicePanelDockTsx7).onStart;
     onBeginResult.onTouchesMove(VoicePanelDockTsx7);
     items5[1] = _mod1715.scheduleOnRN;
@@ -550,18 +547,18 @@ const memoResult = react.memo(function VoicePanelDock(isInSlot) {
     VoicePanelDockTsx8.__workletHash = 14166241569098;
     VoicePanelDockTsx8.__initData = tmp23;
     const tmp22 = wrapperOffset;
-    const items7 = [closure_33, React4, tmp17, dockContentSwap, , , , , , , , , , ];
+    const items7 = [closure_32, React4, tmp17, dockContentSwap, , , , , , , , , , ];
     const onChange = onStart(VoicePanelDockTsx8).onChange;
     onStart(VoicePanelDockTsx8);
     items7[4] = timing_timing.withTiming;
     items7[5] = VoicePanelSheetMorph.DOCK_CONTENT_SWAP_TIMING;
     items7[6] = sharedValue4;
     items7[7] = authStore;
-    items7[8] = authStore4;
+    items7[8] = authStore3;
     items7[9] = _mod1715.scheduleOnRN;
     items7[10] = HapticUtils.triggerHapticFeedback;
     items7[11] = HapticUtils.HapticFeedbackTypes;
-    items7[12] = closure_18;
+    items7[12] = authStore4;
     items7[13] = tmp19;
     c0 = undefined;
     c1 = undefined;
@@ -620,7 +617,7 @@ const memoResult = react.memo(function VoicePanelDock(isInSlot) {
     VoicePanelDockTsx9.__closure = items8;
     VoicePanelDockTsx9.__workletHash = 9262954094286;
     VoicePanelDockTsx9.__initData = tmp36;
-    const items9 = [closure_34, tmp6, gesture, map1, tmp17, , , , , , ];
+    const items9 = [closure_33, tmp6, map1, authStore2, tmp17, , , , , , ];
     const onEnd = onChange(VoicePanelDockTsx9).onEnd;
     onChange(VoicePanelDockTsx9);
     items9[5] = _mod1715.scheduleOnRN;
@@ -687,7 +684,7 @@ const memoResult = react.memo(function VoicePanelDock(isInSlot) {
     VoicePanelDockTsx10.__closure = items10;
     VoicePanelDockTsx10.__workletHash = 6770255881329;
     VoicePanelDockTsx10.__initData = tmp51;
-    const items11 = [closure_35, tmp3, tmp20, tmp17, tmp18, , ];
+    const items11 = [closure_34, tmp3, tmp20, tmp17, tmp18, , ];
     const onFinalize = onEnd(VoicePanelDockTsx10).onFinalize;
     onEnd(VoicePanelDockTsx10);
     items11[5] = updateSharedValueIfChangedDefault;
@@ -727,10 +724,10 @@ const memoResult = react.memo(function VoicePanelDock(isInSlot) {
     const result = sharedValue2.set(true);
     const result1 = dockPressed.set(false);
   }, items13);
-  const items14 = [closure_36, dockPressProgress];
+  const items14 = [closure_35, dockPressProgress];
   c0 = undefined;
   [tmp44, tmp45] = items14;
-  const tmp5Result22 = tmp5(tmp3[10]);
+  const tmp5Result22 = tmp5(tmp3[9]);
   class VoicePanelDockTsx12 {
     constructor() {
       const obj = { opacity: _undefined.get() };
@@ -742,14 +739,14 @@ const memoResult = react.memo(function VoicePanelDock(isInSlot) {
   VoicePanelDockTsx12.__workletHash = 16776422543157;
   VoicePanelDockTsx12.__initData = tmp44;
   const animatedStyle = tmp5Result22.useAnimatedStyle(VoicePanelDockTsx12);
-  const items16 = [closure_37, dockMinimizeProgress, wrapperDimensions, isDockConnected, sharedValue, dockPressProgress, safeArea, dockRestWidth, flag, dockHeight, , , , , ];
-  const useAnimatedStyle = tmp5(tmp3[10]).useAnimatedStyle;
-  tmp5(tmp3[10]);
-  items16[10] = tmp5(tmp3[22]).getDockRowOpacity;
-  items16[11] = isDockExpanding;
-  items16[12] = dockContentSwap;
-  items16[13] = tmp5(tmp3[22]).isDockRowTouchable;
-  items16[14] = dockRestLeft;
+  const items16 = [closure_36, dockMinimizeProgress, wrapperDimensions, isDockConnected, dockRowInset, safeArea, dockRestWidth, flag, isRemoteDrawer, dockSheetWidth, dockHeight, isRemoteDrawerShown, , , , , ];
+  const useAnimatedStyle = tmp5(tmp3[9]).useAnimatedStyle;
+  tmp5(tmp3[9]);
+  items16[12] = tmp5(tmp3[21]).getDockRowOpacity;
+  items16[13] = isDockExpanding;
+  items16[14] = dockContentSwap;
+  items16[15] = tmp5(tmp3[21]).isDockRowTouchable;
+  items16[16] = dockRestLeft;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -764,42 +761,55 @@ const memoResult = react.memo(function VoicePanelDock(isInSlot) {
   let c11;
   let c12;
   let c13;
-  [tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62] = items16;
+  let c14;
+  let c15;
+  [tmp48, tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62, tmp63, tmp64] = items16;
   class VoicePanelDockTsx13 {
     constructor() {
-      let num2;
+      let num3;
+      let num4;
       let str2;
-      let value4;
+      let num = 1;
       const diff = 1 - _undefined.get();
       const value = _undefined2.get();
       let drawerWidth = value.drawerWidth;
       const drawerHeight = value.drawerHeight;
       if (_undefined3.get()) {
         if (drawerHeight > 0) {
-          const tmp14 = _undefined4(_undefined5.get());
-          const rect = _undefined6.get();
+          const value4 = _undefined4.get();
+          const rect = _undefined5.get();
           let left = rect.left;
           const right = rect.right;
-          const value3 = _undefined7.get();
+          let value5 = _undefined6.get();
           let str = "100%";
-          if (!c7) {
-            if (value3 > 0 && value3 < drawerWidth) {
-              drawerWidth = value3;
+          if (!c6) {
+            if (value5 > 0 && value5 < drawerWidth) {
+              if (_undefined7.get()) {
+                value5 = _undefined8.get();
+              }
+              drawerWidth = value5;
             }
             str = drawerWidth;
           }
-          size = { width: str, height: _undefined8.get(), opacity: _undefined9(diff, value4, _undefined11.get()), pointerEvents: str2, paddingLeft: left + tmp14, paddingRight: num2 + tmp14 };
-          value4 = _undefined10.get();
+          size = { width: str, height: _undefined9.get(), opacity: num3, pointerEvents: str2, paddingLeft: left + value4, paddingRight: num4 + value4 };
+          num3 = 0;
+          if (!_undefined10.get()) {
+            if (!_undefined7.get()) {
+              const value6 = _undefined12.get();
+              num = _undefined11(diff, value6, _undefined13.get());
+            }
+            num3 = num;
+          }
           str2 = "none";
-          if (_undefined12(diff)) {
+          if (_undefined14(diff)) {
             str2 = "auto";
           }
-          if (value3 > 0 && value3 < drawerWidth) {
-            left = _undefined13.get();
+          if (value5 > 0 && value5 < drawerWidth) {
+            left = _undefined15.get();
           }
-          num2 = 0;
-          if (!(value3 > 0 && value3 < drawerWidth)) {
-            num2 = right;
+          num4 = 0;
+          if (!(value5 > 0 && value5 < drawerWidth)) {
+            num4 = right;
           }
           return size;
         }
@@ -807,31 +817,31 @@ const memoResult = react.memo(function VoicePanelDock(isInSlot) {
       return { opacity: 0, pointerEvents: "none" };
     }
   }
-  const items17 = [tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62];
+  const items17 = [tmp49, tmp50, tmp51, tmp52, tmp53, tmp54, tmp55, tmp56, tmp57, tmp58, tmp59, tmp60, tmp61, tmp62, tmp63, tmp64];
   VoicePanelDockTsx13.__closure = items17;
-  VoicePanelDockTsx13.__workletHash = 7399426325973;
+  VoicePanelDockTsx13.__workletHash = 15478428606872;
   VoicePanelDockTsx13.__initData = tmp48;
   const animatedStyle1 = useAnimatedStyle(VoicePanelDockTsx13);
-  const tmp64 = tmp2(tmp3[28])();
-  ({ dockRef, handleDockLayout, measureGlowOffset } = tmp64);
-  const tmp5Result24 = tmp5(tmp3[10]);
+  const tmp66 = tmp2(tmp3[27])();
+  ({ dockRef, handleDockLayout, measureGlowOffset } = tmp66);
+  const tmp5Result24 = tmp5(tmp3[9]);
   const animatedRef = tmp5Result24.useAnimatedRef();
-  const tmp5Result25 = tmp5(tmp3[18]);
+  const tmp5Result25 = tmp5(tmp3[17]);
   const height = tmp5Result25.useReanimatedKeyboardAnimation().height;
-  const tmp5Result26 = tmp5(tmp3[19]);
-  const items18 = [closure_25, height, tmp5Result26.isIOS(), , , ];
+  const tmp5Result26 = tmp5(tmp3[18]);
+  const items18 = [closure_24, height, tmp5Result26.isIOS(), , , ];
   const isIOSResult = tmp5Result26.isIOS();
-  const useAnimatedStyle2 = tmp5(tmp3[10]).useAnimatedStyle;
-  tmp5(tmp3[10]);
-  items18[3] = tmp5(tmp3[20]).getWindowDimensionsWorklet;
-  items18[4] = tmp5(tmp3[10]).measure;
+  const useAnimatedStyle2 = tmp5(tmp3[9]).useAnimatedStyle;
+  tmp5(tmp3[9]);
+  items18[3] = tmp5(tmp3[19]).getWindowDimensionsWorklet;
+  items18[4] = tmp5(tmp3[9]).measure;
   items18[5] = animatedRef;
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
   c3 = undefined;
   c4 = undefined;
-  [tmp68, tmp69, tmp70, tmp71, tmp72, tmp73] = items18;
+  [tmp70, tmp71, tmp72, tmp73, tmp74, tmp75] = items18;
   class VoicePanelDockTsx1 {
     constructor() {
       let str;
@@ -862,45 +872,42 @@ const memoResult = react.memo(function VoicePanelDock(isInSlot) {
       return { opacity: 1, pointerEvents: "box-none" };
     }
   }
-  const items19 = [tmp69, tmp70, tmp71, tmp72, tmp73];
+  const items19 = [tmp71, tmp72, tmp73, tmp74, tmp75];
   VoicePanelDockTsx1.__closure = items19;
   VoicePanelDockTsx1.__workletHash = 17112345546547;
-  VoicePanelDockTsx1.__initData = tmp68;
+  VoicePanelDockTsx1.__initData = tmp70;
   const animatedStyle2 = useAnimatedStyle2(VoicePanelDockTsx1);
-  const tmp5Result28 = tmp5(tmp3[17]);
+  const tmp5Result28 = tmp5(tmp3[16]);
   const dockedSessionId = tmp5Result28.useDockedSessionId(channelId);
-  const obj2 = { gesture: memo, children: closure_21(View, obj3) };
-  const GestureDetector = tmp5(tmp3[26]).GestureDetector;
+  const obj2 = { gesture: memo, children: closure_20(View, obj3) };
+  const GestureDetector = tmp5(tmp3[25]).GestureDetector;
   obj3 = { ref: dockRef, style: items20, onLayout: handleDockLayout, children: items22 };
   items20 = [tmp.dock, animatedStyle1];
   const obj4 = { style: items21, onPressIn: callback2, onPressOut: callback3, onPress: callback1, onExpand, onContextMenuOpen: callback4 };
   items21 = [tmp.pressTarget, { bottom }];
-  View = tmp2(tmp3[10]).View;
-  items22 = [closure_19(DockPressTargetGuard, obj4), , ];
-  const obj5 = { style: items23, pointerEvents: "none" };
-  items23 = [tmp.dragHandle, animatedStyle];
-  items22[1] = closure_19(tmp2(tmp3[10]).View, obj5);
-  const obj6 = { ref: animatedRef, style: items24, children: items25 };
-  items24 = [tmp.row, animatedStyle2];
-  const obj7 = { style: tmp.identity, pointerEvents: "none", children: closure_19(tmp2(tmp3[29]), {}) };
-  const View2 = tmp2(tmp3[10]).View;
-  items25 = [closure_19(dockPressed, obj7), ];
+  View = tmp2(tmp3[9]).View;
+  items22 = [sharedValue6(DockPressTargetGuard, obj4), sharedValue6(tmp2(tmp3[28]), { style: animatedStyle }), ];
+  const obj5 = { ref: animatedRef, style: items23, children: items24 };
+  items23 = [tmp.row, animatedStyle2];
+  const obj6 = { style: tmp.identity, pointerEvents: "none", children: sharedValue6(tmp2(tmp3[29]), {}) };
+  const View2 = tmp2(tmp3[9]).View;
+  items24 = [sharedValue6(dockPressed, obj6), ];
   if (null != dockedSessionId) {
-    const obj8 = { children: items26 };
-    const obj9 = { channelId, sessionId: dockedSessionId, onExpand, onContextMenuOpen: callback4 };
-    items26 = [closure_19(tmp5(tmp3[30]).CallTransferRemoteControls, obj9), ];
-    const obj10 = { channelId, sessionId: dockedSessionId };
-    items26[1] = closure_19(tmp5(tmp3[31]).CallTransferButton, obj10);
-    tmp76Result = tmp77(closure_20, obj8);
+    const obj7 = { children: items25 };
+    const obj8 = { channelId, onPress: callback1 };
+    items25 = [sharedValue6(tmp5(tmp3[30]).CallTransferRemoteControlsButton, obj8), ];
+    const obj9 = { channelId, sessionId: dockedSessionId };
+    items25[1] = sharedValue6(tmp5(tmp3[30]).CallTransferButton, obj9);
+    tmp78Result = tmp79(closure_19, obj7);
   } else {
-    const obj11 = { measureGlowOffset };
-    tmp76Result = tmp76(tmp2(tmp3[32]), obj11);
+    const obj10 = { measureGlowOffset };
+    tmp78Result = tmp78(tmp2(tmp3[31]), obj10);
   }
-  items25[1] = tmp76Result;
-  items22[2] = closure_21(View2, obj6);
-  return closure_19(GestureDetector, obj2);
+  items24[1] = tmp78Result;
+  items22[2] = closure_20(View2, obj5);
+  return sharedValue6(GestureDetector, obj2);
 });
-size = size_mod;
+let size = size_mod;
 let result = size.fileFinishedImporting("modules/voice_panel/native/dock/VoicePanelDock.tsx");
 
 export default memoResult;

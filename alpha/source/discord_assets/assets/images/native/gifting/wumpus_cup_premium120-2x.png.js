@@ -1,8 +1,8 @@
-// Module ID: 15312
-// Function ID: 15313
+// Module ID: 15323
+// Function ID: 15324
 // Dependencies: [2]
 
-// Module 15312
+// Module 15323
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/gifting/wumpus_cup_premium120-2x.png.js");

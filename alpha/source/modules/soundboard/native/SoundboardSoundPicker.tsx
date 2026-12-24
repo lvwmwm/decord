@@ -1,21 +1,21 @@
-// Module ID: 19262
-// Function ID: 19263
+// Module ID: 19283
+// Function ID: 19284
 // Name: SoundboardSoundPicker
-// Dependencies: [32, 19, 17, 19263, 5594, 1392, 6910, 19264, 1071, 21, 5398, 575, 1662, 563, 19265, 19269, 6912, 19270, 15567, 7518, 7834, 7861, 5932, 1267, 19271, 5836, 5837, 1383, 11538, 7818, 5998, 5925, 1114, 7586, 19281, 19282, 2]
+// Dependencies: [32, 19, 17, 19284, 5594, 1392, 6910, 19285, 1071, 21, 5398, 575, 1662, 563, 19286, 19276, 6912, 19275, 15578, 7518, 7834, 7861, 5932, 1267, 19290, 5836, 5837, 1383, 11541, 7818, 5998, 5925, 1114, 7586, 19300, 19301, 2]
 
-// Module 19262 (SoundboardSoundPicker)
+// Module 19283 (SoundboardSoundPicker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;
 import SoundboardConstants from "SoundboardConstants" /* 6910 */;
 import SoundboardTypes from "SoundboardTypes" /* 6912 */;
-import searchSounds from "searchSounds" /* 15567 */;
-import SoundboardStyleConstants from "SoundboardStyleConstants" /* 19264 */;
-import SoundboardSoundPickerList from "SoundboardSoundPickerList" /* 19271 */;
+import searchSounds from "searchSounds" /* 15578 */;
+import SoundboardStyleConstants from "SoundboardStyleConstants" /* 19285 */;
+import SoundboardSoundPickerList from "SoundboardSoundPickerList" /* 19290 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ExpressionPickerStore from "ExpressionPickerStore" /* 19263 */;
+import ExpressionPickerStore from "ExpressionPickerStore" /* 19284 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
@@ -71,6 +71,7 @@ const memoResult = react.memo(function SoundboardSoundPicker(channel) {
   SoundboardPickerType = undefined;
   let ref2;
   let callback1;
+  const onPressSound = channel.onPressSound;
   const tmp = closure_14();
   let obj = availableSounds;
   const tmp2 = categories;
@@ -234,7 +235,7 @@ const memoResult = react.memo(function SoundboardSoundPicker(channel) {
   SearchBar = tmp7(tmp8[33]).SearchBar;
   intl2 = tmp7(tmp8[32]).intl;
   items10[1] = callback1(isNewSound, obj12);
-  const obj14 = { style: tmp.body, children: callback1(tmp7(tmp8[24]).SoundboardSoundPickerList, { listRef: ref, channel, insetBottom: sum1, scrollPosition: sharedValue, setCategoryIndex: tmp5, categories: searchCategories, shouldShowPremiumUpsell: sharedValue2, newSoundCountsByGuildId: memo, showNewSoundBadges: tmp17, isNewSound, onGuildSoundsSeen: markGuildSeen }) };
+  const obj14 = { style: tmp.body, children: callback1(tmp7(tmp8[24]).SoundboardSoundPickerList, { listRef: ref, channel, insetBottom: sum1, scrollPosition: sharedValue, setCategoryIndex: tmp5, categories: searchCategories, shouldShowPremiumUpsell: sharedValue2, newSoundCountsByGuildId: memo, showNewSoundBadges: tmp17, isNewSound, onGuildSoundsSeen: markGuildSeen, onPressSound }) };
   items10[2] = callback1(isNewSound, obj14);
   items10[3] = callback1(tmp12(tmp8[34]), { shouldShow: sharedValue2 });
   items11 = [closure_13(isNewSound, obj10), ];

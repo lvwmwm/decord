@@ -1,29 +1,18 @@
-// Module ID: 11035
-// Function ID: 11036
+// Module ID: 11038
+// Function ID: 11039
 // Name: ConjureServerWidgetStore
 // Dependencies: [5553, 504, 572, 2]
 
-// Module 11035 (ConjureServerWidgetStore)
+// Module 11038 (ConjureServerWidgetStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import size from "module_2" /* 2 */;
 
-function offersServerWidget(install_scope) {
-  let tmp = "guild" === install_scope.install_scope;
-  if (tmp) {
-    const supported_surfaces = install_scope.supported_surfaces;
-    let hasItem;
-    if (supported_surfaces != null) {
-      hasItem = supported_surfaces.includes(ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET);
-    }
-    tmp = true === hasItem;
-  }
-  return tmp;
-}
 const items = [];
 let found = items;
 let unattempted = "unattempted";
+const set = new Set();
 const Store = get_initializedDefault.Store;
 class ConjureServerWidgetStore extends Store {
   getProjects() {
@@ -45,7 +34,23 @@ const obj = {
   },
   CONJURE_SERVER_PROFILE_WIDGETS_FETCH_SUCCESS: function handleFetchSuccess(projects) {
     projects = projects.projects;
-    found = projects.filter(offersServerWidget);
+    found = projects.filter((id) => {
+      const hasItem = set.has(id.id);
+      let tmp2 = !hasItem;
+      if (tmp2) {
+        let tmp3 = "guild" === id.install_scope;
+        if (tmp3) {
+          const supported_surfaces = id.supported_surfaces;
+          let hasItem1;
+          if (supported_surfaces != null) {
+            hasItem1 = supported_surfaces.includes(ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET);
+          }
+          tmp3 = true === hasItem1;
+        }
+        tmp2 = tmp3;
+      }
+      return tmp2;
+    });
     if (0 === found.length) {
       found = items;
     }
@@ -54,9 +59,24 @@ const obj = {
   CONJURE_SERVER_PROFILE_WIDGETS_FETCH_FAIL: function handleFetchFail() {
     unattempted = "error";
   },
+  CONJURE_PROJECT_DELETE_SUCCESS: function handleProjectDeleteSuccess(projectId) {
+    projectId = projectId.projectId;
+    if (true === projectId.forgotten) {
+      return false;
+    } else {
+      set.add(projectId);
+      found = found.filter((id) => id.id !== projectId);
+      if (found.length === found.length) {
+        return false;
+      } else if (0 === found.length) {
+        found = items;
+      }
+    }
+  },
   LOGOUT: function handleLogout() {
     found = items;
     unattempted = "unattempted";
+    set.clear();
   }
 };
 const conjureServerWidgetStore = new ConjureServerWidgetStore(DispatcherDefault, obj);

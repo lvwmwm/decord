@@ -1,10 +1,10 @@
-// Module ID: 8161
-// Function ID: 8162
+// Module ID: 8163
+// Function ID: 8164
 // Name: getOnClick
-// Dependencies: [32, 5, 2174, 6036, 7920, 502, 5311, 5262, 6024, 6333, 5302, 5767, 6262, 1071, 1073, 7921, 572, 6025, 8162, 9351, 2128, 6800, 7901, 9476, 15510, 6023, 6027, 6046, 6109, 1259, 13429, 11199, 15321, 11193, 13432, 15511, 6047, 10750, 9920, 1384, 9925, 6276, 5790, 15512, 6048, 6152, 8521, 5785, 5970, 8877, 12609, 2]
+// Dependencies: [32, 5, 2174, 6036, 7921, 502, 5311, 5262, 6024, 6333, 5302, 5767, 6262, 1071, 1073, 7922, 572, 6025, 8164, 9354, 2128, 6800, 7902, 9479, 15521, 6023, 6027, 6046, 6109, 1259, 13437, 11202, 15332, 11196, 13440, 15522, 6047, 10753, 9923, 1384, 9928, 6276, 5790, 15523, 6048, 6152, 8523, 5785, 5970, 8879, 12615, 2]
 // Exports: default
 
-// Module 8161 (getOnClick)
+// Module 8163 (getOnClick)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import URLUtilsDefault from "URLUtils" /* 1384 */;
@@ -15,19 +15,19 @@ import _slicedToArray2 from "_slicedToArray" /* 6046 */;
 import storefrontCodedLink from "storefrontCodedLink" /* 6047 */;
 import conjureProjectLink from "conjureProjectLink" /* 6048 */;
 import openURLDefault from "openURL" /* 6109 */;
-import safeTransitionTo from "safeTransitionTo" /* 7901 */;
-import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7921 */;
-import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8162 */;
-import QuestUtils from "QuestUtils" /* 9925 */;
-import GamesActionCreatorsDefault from "GamesActionCreators" /* 11193 */;
-import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12609 */;
-import activityBookmarkUtils from "activityBookmarkUtils" /* 13432 */;
-import openConjureProjectLinkSheet from "openConjureProjectLinkSheet" /* 15512 */;
+import safeTransitionTo from "safeTransitionTo" /* 7902 */;
+import SocialLayerStorefrontConstants from "SocialLayerStorefrontConstants" /* 7922 */;
+import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 8164 */;
+import QuestUtils from "QuestUtils" /* 9928 */;
+import GamesActionCreatorsDefault from "GamesActionCreators" /* 11196 */;
+import SuspiciousDownloadModalActionCreatorsDefault from "SuspiciousDownloadModalActionCreators" /* 12615 */;
+import activityBookmarkUtils from "activityBookmarkUtils" /* 13440 */;
+import openConjureProjectLinkSheet from "openConjureProjectLinkSheet" /* 15523 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
-import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7920 */;
+import SocialLayerStorefrontStore from "SocialLayerStorefrontStore" /* 7921 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -54,7 +54,7 @@ let map1;
 let tmp;
 let tmp11;
 const QuestContent = tmp11(6276);
-const SocialLayerStorefrontNativeActionCreators = tmp(10750);
+const SocialLayerStorefrontNativeActionCreators = tmp(10753);
 function openInviteModal() {
   return obj(...arguments);
 }
@@ -88,7 +88,7 @@ let obj = function _openInviteModal() {
             } else {
               c3 = 1;
               c2 = 1;
-              const obj5 = { type: "DISPLAYED_INVITE_SHOW", code, username: "t", deeplinkAttemptId: "JSON", invite_instance_id };
+              const obj5 = { type: "DISPLAYED_INVITE_SHOW", code, username: "t", deeplinkAttemptId: "backgroundColor", invite_instance_id };
               const obj6 = { value: obj2.dispatch(obj5), done: false };
               obj2 = DispatcherDefault;
               return obj6;
@@ -325,7 +325,7 @@ export default function getOnClick(url) {
           const tmp3Result = _slicedToArray2;
           result = tmp3Result.parseStorefrontSkuCodedLink(code);
           if (result == null) {
-            result = { applicationId: "includes", skuId: "clearTimeout" };
+            result = { applicationId: "t", skuId: "formatToPlainString" };
           }
         }
         ({ applicationId, skuId } = result);
@@ -417,7 +417,7 @@ export default function getOnClick(url) {
         }
         [closure_129_0, closure_129_1] = _undefined.code.split("-");
         _slicedToArray(_undefined.code.split("-"), 2);
-        const promise = asyncRequire(15511, dependencyMap.paths);
+        const promise = asyncRequire(15522, dependencyMap.paths);
         promise.then((openGuildProductLink) => {
           openGuildProductLink.openGuildProductLink(closure_1_0, closure_1_1);
         });
@@ -473,7 +473,7 @@ export default function getOnClick(url) {
   }
   if (null != findCodedLinkResult) {
     if (findCodedLinkResult.type === tmp2(6027).CodedLinkType.QUESTS_EMBED) {
-      const tmp2Result = tmp2(9920);
+      const tmp2Result = tmp2(9923);
       if (tmp2Result.getIsEligibleForQuests()) {
         return function(preventDefault) {
           if (preventDefault != null) {
@@ -646,7 +646,7 @@ export default function getOnClick(url) {
   let result = tmp2Result5.tryParseEventDetailsPath(pathname);
   closure_15.FEATURE("authorized-apps");
   if (!skipExtensionCheck) {
-    const tmp2Result6 = tmp2(8877);
+    const tmp2Result6 = tmp2(8879);
     if (null != tmp2Result6.isSuspiciousDownload(url)) {
       fn = (preventDefault) => {
         if (preventDefault != null) {

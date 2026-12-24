@@ -1,10 +1,10 @@
-// Module ID: 9368
-// Function ID: 9369
+// Module ID: 9371
+// Function ID: 9372
 // Name: FloatingActionButton
 // Dependencies: [19, 21, 5398, 575, 5944, 1662, 5936, 7027, 2]
 // Exports: FloatingActionButton
 
-// Module 9368 (FloatingActionButton)
+// Module 9371 (FloatingActionButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;

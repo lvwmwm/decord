@@ -1,10 +1,10 @@
-// Module ID: 15041
-// Function ID: 15042
+// Module ID: 15051
+// Function ID: 15052
 // Name: useConjureProjectShareTarget
 // Dependencies: [5262, 504, 1114, 4499, 2]
 // Exports: isConjureProjectWithoutServer, useConjureProjectShareTargetDetails
 
-// Module 15041 (useConjureProjectShareTarget)
+// Module 15051 (useConjureProjectShareTarget)
 import _modDef4499 from "module_4499" /* 4499 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import size from "module_2" /* 2 */;

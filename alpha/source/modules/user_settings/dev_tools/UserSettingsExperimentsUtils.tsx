@@ -1,10 +1,10 @@
-// Module ID: 12881
-// Function ID: 12882
+// Module ID: 12889
+// Function ID: 12890
 // Name: UserSettingsExperimentsUtils
 // Dependencies: [5678, 2]
 // Exports: getBestMatches, getEntries, getExperimentDateFromId, sortEntries
 
-// Module 12881 (UserSettingsExperimentsUtils)
+// Module 12889 (UserSettingsExperimentsUtils)
 import flattenDefault from "flatten" /* 5678 */;
 import size from "module_2" /* 2 */;
 

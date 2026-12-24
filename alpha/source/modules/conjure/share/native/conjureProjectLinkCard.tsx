@@ -1,22 +1,22 @@
-// Module ID: 12355
-// Function ID: 12356
+// Module ID: 12361
+// Function ID: 12362
 // Name: conjureProjectLinkCard
-// Dependencies: [109, 5399, 2174, 5250, 1392, 5552, 12354, 12356, 12357, 9923, 8644, 8645, 8647, 2]
+// Dependencies: [109, 5399, 2174, 5250, 1392, 5552, 12360, 12362, 12363, 9926, 8646, 8647, 8649, 2]
 // Exports: conjureProjectLinkCardKey
 
-// Module 12355 (conjureProjectLinkCard)
+// Module 12361 (conjureProjectLinkCard)
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5552 */;
-import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8644 */;
-import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8645 */;
-import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8647 */;
-import conjureShareApplicationDefault from "conjureShareApplication" /* 12356 */;
-import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12357 */;
+import useAuthorWithProcessedColor from "useAuthorWithProcessedColor" /* 8646 */;
+import enhanced_role_colors_EnhancedRoleColorUtils from "enhanced_role_colors/EnhancedRoleColorUtils" /* 8647 */;
+import createDisplayNameStylesMobile from "createDisplayNameStylesMobile" /* 8649 */;
+import conjureShareApplicationDefault from "conjureShareApplication" /* 12362 */;
+import conjureSharedProjectSurfaces from "conjureSharedProjectSurfaces" /* 12363 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12354 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12360 */;
 import size from "module_2" /* 2 */;
 
 const ConjureProjectStore = ConjureProjectStore2;
@@ -93,7 +93,7 @@ function readConjureProjectLinkCard(applicationId, ticket, memo2) {
                 }
                 ticketValid = status.ticketValid || canRemixProject(project);
                 if (ticketValid) {
-                  const tmp10Result = tmp10(9923);
+                  const tmp10Result = tmp10(9926);
                   ticketValid = tmp10Result.isConjureMobileEnabled("ConjureProjectLinkCard");
                 }
                 return obj3;

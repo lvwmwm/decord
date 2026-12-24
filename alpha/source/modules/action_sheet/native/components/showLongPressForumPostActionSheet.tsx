@@ -1,10 +1,10 @@
-// Module ID: 11494
-// Function ID: 11495
+// Module ID: 11497
+// Function ID: 11498
 // Name: showLongPressForumPostActionSheet
-// Dependencies: [5834, 11495, 2128, 2]
+// Dependencies: [5834, 11498, 2128, 2]
 // Exports: default
 
-// Module 11494 (showLongPressForumPostActionSheet)
+// Module 11497 (showLongPressForumPostActionSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import size from "module_2" /* 2 */;
@@ -18,5 +18,5 @@ export default function showLongPressForumPostActionSheet(thread, parentChannel)
   }
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { thread, parentChannel, onClose: hideActionSheet };
-  obj.openLazy(asyncRequire(11495, dependencyMap.paths), "ForumPostLongPressActionSheet", obj2);
+  obj.openLazy(asyncRequire(11498, dependencyMap.paths), "ForumPostLongPressActionSheet", obj2);
 };

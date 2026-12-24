@@ -1,24 +1,24 @@
-// Module ID: 17062
-// Function ID: 17063
+// Module ID: 17074
+// Function ID: 17075
 // Name: EditProfileEffectActionSheet
-// Dependencies: [32, 19, 17, 8538, 8528, 1071, 21, 5398, 575, 8998, 8909, 7834, 7861, 1259, 8906, 10637, 8902, 7818, 7817, 1114, 8918, 8910, 504, 17063, 15288, 8907, 8995, 17064, 15293, 15294, 8919, 9070, 5952, 2]
+// Dependencies: [32, 19, 17, 8540, 8530, 1071, 21, 5398, 575, 9000, 8911, 7834, 7861, 1259, 8908, 10640, 8904, 7818, 7817, 1114, 8920, 8912, 504, 17075, 15299, 8909, 8997, 17076, 15304, 15305, 8921, 9072, 5952, 2]
 // Exports: default
 
-// Module 17062 (EditProfileEffectActionSheet)
+// Module 17074 (EditProfileEffectActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import ProfileEffectRecord from "ProfileEffectRecord" /* 8528 */;
-import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8902 */;
-import useShopProductItems from "useShopProductItems" /* 8906 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
-import UserProfileActionCreators from "UserProfileActionCreators" /* 10637 */;
-import EditProfileEffectSection from "EditProfileEffectSection" /* 17064 */;
+import ProfileEffectRecord from "ProfileEffectRecord" /* 8530 */;
+import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators" /* 8904 */;
+import useShopProductItems from "useShopProductItems" /* 8908 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8997 */;
+import UserProfileActionCreators from "UserProfileActionCreators" /* 10640 */;
+import EditProfileEffectSection from "EditProfileEffectSection" /* 17076 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8538 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8540 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -139,7 +139,7 @@ function ProfileEffectSectionPreview(arg0) {
   let purchase;
   ({ previewSkuId, user, guildId } = arg0);
   const tmp = closure_12();
-  const tmp2 = purchase(8919)(previewSkuId);
+  const tmp2 = purchase(8921)(previewSkuId);
   const product = tmp2.product;
   let c0 = product;
   purchase = tmp2.purchase;
@@ -163,7 +163,7 @@ function ProfileEffectSectionPreview(arg0) {
     }
     return tmp3;
   }, items);
-  items1 = [closure_9(purchase(9070), { user, guildId, profileEffect: memo, maxWidth: 250 }), ];
+  items1 = [closure_9(purchase(9072), { user, guildId, profileEffect: memo, maxWidth: 250 }), ];
   const obj2 = { style: tmp.previewGradient, start: { x: 0, y: 0.6 }, end: { x: 0, y: 1 }, colors: items2 };
   items2 = [, ];
   const tmp4 = purchase(5952);
@@ -205,7 +205,7 @@ export default function EditProfileEffectActionSheet(isTryItOut) {
   let memo;
   let tmp = closure_12();
   let str = user.id;
-  let tmp4 = isTryItOut(8998);
+  let tmp4 = isTryItOut(9000);
   if (str == null) {
     str = "";
   }
@@ -214,7 +214,7 @@ export default function EditProfileEffectActionSheet(isTryItOut) {
   const tmp6 = selectedProfileEffect(memo.useState(currentProfileEffect), 2);
   selectedProfileEffect = tmp6[0];
   const tmp8 = tmp6[1];
-  let obj = guildId(8909);
+  let obj = guildId(8911);
   const bottomSheetRef = obj.useBottomSheetRef().bottomSheetRef;
   const tmp2Result = isTryItOut(7834);
   const analyticsLocations = tmp2Result(tmp2(7861).EDIT_PROFILE_EFFECT_SHEET).analyticsLocations;
@@ -274,7 +274,7 @@ export default function EditProfileEffectActionSheet(isTryItOut) {
   const obj6 = { user, currentSkuId: skuId, selectedSkuId: skuId1, isTryItOut, onApply: callback1, analyticsLocations, analyticsSource: isTryItOut(7861).EDIT_PROFILE_EFFECT_SHEET };
   skuId = undefined;
   tmp14 = closure_10;
-  const tmp2Result2 = isTryItOut(8918);
+  const tmp2Result2 = isTryItOut(8920);
   if (currentProfileEffect != null) {
     skuId = currentProfileEffect.skuId;
   }

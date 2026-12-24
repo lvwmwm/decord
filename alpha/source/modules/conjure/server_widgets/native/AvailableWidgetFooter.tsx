@@ -1,10 +1,10 @@
-// Module ID: 16354
-// Function ID: 16355
+// Module ID: 16364
+// Function ID: 16365
 // Name: AvailableWidgetFooter
-// Dependencies: [19, 17, 5399, 5329, 5311, 7886, 21, 5398, 575, 504, 8645, 5925, 5977, 1114, 4499, 5598, 6121, 1419, 9204, 5834, 5939, 9764, 2]
+// Dependencies: [19, 17, 5399, 5329, 5311, 7887, 21, 5398, 575, 504, 8647, 5925, 5977, 1114, 4499, 5598, 6121, 1419, 9206, 5834, 5939, 9767, 2]
 // Exports: ServerWidgetAttribution, default
 
-// Module 16354 (AvailableWidgetFooter)
+// Module 16364 (AvailableWidgetFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -13,9 +13,9 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834
 import Text_Text from "Text/Text" /* 5925 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import Constants from "Constants" /* 7886 */;
-import transitionToGuild from "transitionToGuild" /* 9204 */;
-import PlusSmallIcon from "PlusSmallIcon" /* 9764 */;
+import Constants from "Constants" /* 7887 */;
+import transitionToGuild from "transitionToGuild" /* 9206 */;
+import PlusSmallIcon from "PlusSmallIcon" /* 9767 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
@@ -63,13 +63,13 @@ function CreatorLine(creator) {
   }
   dependencyMap = tmp4(tmp5);
   let colorStrings;
-  const useProcessColorStringsArray = tmp(8645).useProcessColorStringsArray;
-  const tmpResult = tmp(8645);
+  const useProcessColorStringsArray = tmp(8647).useProcessColorStringsArray;
+  const tmpResult = tmp(8647);
   if (member != null) {
     colorStrings = member.colorStrings;
   }
   processColorStringsArray = useProcessColorStringsArray(colorStrings);
-  const tmpResult3 = tmp(8645);
+  const tmpResult3 = tmp(8647);
   roleStyle = tmpResult3.useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
   const obj2 = {
     variant: "body-sm/normal",

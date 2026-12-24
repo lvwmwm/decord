@@ -1,10 +1,10 @@
-// Module ID: 9426
-// Function ID: 9427
+// Module ID: 9429
+// Function ID: 9430
 // Name: AddMembersActionSheet
-// Dependencies: [5, 109, 32, 19, 17, 5311, 5305, 5262, 1392, 8186, 1082, 21, 5398, 575, 5335, 7518, 5972, 504, 9398, 5407, 1114, 1189, 5925, 9427, 7161, 7792, 9431, 6799, 8270, 9436, 6022, 6013, 9399, 6115, 5834, 7818, 7817, 5939, 2]
+// Dependencies: [5, 109, 32, 19, 17, 5311, 5305, 5262, 1392, 8188, 1082, 21, 5398, 575, 5335, 7518, 5972, 504, 9401, 5407, 1114, 1189, 5925, 9430, 7161, 7792, 9434, 6799, 8272, 9439, 6022, 6013, 9402, 6115, 5834, 7818, 7817, 5939, 2]
 // Exports: default
 
-// Module 9426 (AddMembersActionSheet)
+// Module 9429 (AddMembersActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl9 from "intl" /* 1114 */;
@@ -21,7 +21,7 @@ import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8186 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8188 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -41,7 +41,7 @@ let obj4;
 let obj5;
 let size;
 let tmp10;
-const ChannelPermissionsUtilsAll = tmp10(9398);
+const ChannelPermissionsUtilsAll = tmp10(9401);
 function _toPropertyKey(obj) {
   let StringResult = obj;
   if (typeof obj === "object") {
@@ -249,7 +249,7 @@ class AddMembersBody {
       }
     };
     const tmp31 = emptyStateInActionSheet ? tmp12Result.BottomSheetFlashList : tmp12Result.FlashList;
-    tmp8Result = tmp8(9431);
+    tmp8Result = tmp8(9434);
     intl5 = tmp12(1114).intl;
     intl6 = tmp12(1114).intl;
     const items10 = [closure_17(c8, obj9), , ];
@@ -259,7 +259,7 @@ class AddMembersBody {
     if (canEveryoneRoleResult) {
       const obj11 = { style: tmp4.adminWarning, children: closure_17(InlineNotice, obj12) };
       obj12 = { type: "warning", message: intl7.string(tmp12(1114).t["5f3HIC"]), role: "status" };
-      InlineNotice = tmp12(8270).InlineNotice;
+      InlineNotice = tmp12(8272).InlineNotice;
       intl7 = tmp12(1114).intl;
       canEveryoneRoleResult = tmp34(tmp35, obj11);
     }
@@ -270,7 +270,7 @@ class AddMembersBody {
         if (0 === membersRows.length) {
           const obj13 = { children: closure_17(EmptyState, obj14) };
           const merged1 = Object.assign(merged);
-          obj14 = { Illustration: tmp12(9436).NoResultsAlt, style: items11, bodyStyle: tmp4.emptyStateText, body: intl8.format(tmp12(1114).t.ErpIY3, obj15) };
+          obj14 = { Illustration: tmp12(9439).NoResultsAlt, style: items11, bodyStyle: tmp4.emptyStateText, body: intl8.format(tmp12(1114).t.ErpIY3, obj15) };
           EmptyState = tmp12(1189).EmptyState;
           items11 = [tmp4.emptyState, ];
           if (emptyStateInActionSheet) {

@@ -1,14 +1,14 @@
-// Module ID: 20189
-// Function ID: 20190
+// Module ID: 20203
+// Function ID: 20204
 // Name: ChannelSettingsChangeDefaultForumLayout
-// Dependencies: [32, 19, 17, 5250, 21, 5398, 575, 8444, 7111, 1114, 5259, 7114, 20146, 7628, 5925, 7113, 6121, 20190, 20191, 504, 2]
+// Dependencies: [32, 19, 17, 5250, 21, 5398, 575, 8446, 7111, 1114, 5259, 7114, 20160, 7628, 5925, 7113, 6121, 20204, 20205, 504, 2]
 // Exports: default
 
-// Module 20189 (ChannelSettingsChangeDefaultForumLayout)
+// Module 20203 (ChannelSettingsChangeDefaultForumLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8444 */;
+import ChannelSettingsActionCreatorsDefault from "ChannelSettingsActionCreators" /* 8446 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -60,7 +60,7 @@ class ChannelSettingsChangeDefaultForumLayout {
     if (tmp3 == null) {
       LIST = tmp7(5259).ForumLayout.LIST;
     }
-    let obj3 = { icon: closure_7(channel(20146).GridSquareIcon, {}), label: intl2.string(channel(1114).t["U+rQfW"]), value: channel(5259).ForumLayout.GRID };
+    let obj3 = { icon: closure_7(channel(20160).GridSquareIcon, {}), label: intl2.string(channel(1114).t["U+rQfW"]), value: channel(5259).ForumLayout.GRID };
     const TableRadioRow = tmp7(7114).TableRadioRow;
     intl2 = tmp7(1114).intl;
     items1 = [closure_7(TableRadioRow, obj3), ];
@@ -81,9 +81,9 @@ class ChannelSettingsChangeDefaultForumLayout {
     const tmp11 = FastImageDefault;
     const tmp9 = closure_7;
     if (tmp3 === channel(5259).ForumLayout.GRID) {
-      tmp10Result = tmp10(20190);
+      tmp10Result = tmp10(20204);
     } else {
-      tmp10Result = tmp10(20191);
+      tmp10Result = tmp10(20205);
     }
     items2[3] = tmp9(tmp11, obj7);
     return closure_8(tmp6, obj);

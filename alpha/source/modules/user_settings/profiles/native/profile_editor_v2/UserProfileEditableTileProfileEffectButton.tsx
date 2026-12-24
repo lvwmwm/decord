@@ -1,14 +1,14 @@
-// Module ID: 17061
-// Function ID: 17062
+// Module ID: 17073
+// Function ID: 17074
 // Name: UserProfileEditableTileProfileEffectButton
-// Dependencies: [19, 17, 9017, 21, 575, 5398, 5431, 8983, 5916, 8907, 12284, 5834, 17062, 2128, 17048, 1114, 17049, 9760, 6121, 9019, 9020, 2]
+// Dependencies: [19, 17, 9019, 21, 575, 5398, 5431, 8985, 5916, 8909, 12290, 5834, 17074, 2128, 17060, 1114, 17061, 9763, 6121, 9021, 9022, 2]
 // Exports: default
 
-// Module 17061 (UserProfileEditableTileProfileEffectButton)
+// Module 17073 (UserProfileEditableTileProfileEffectButton)
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 9017 */;
+import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 9019 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -88,7 +88,7 @@ export default function UserProfileEditableTileProfileEffectButton(user) {
   const callback = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { user, currentProfileEffect: pendingProfileEffect, guildId };
-    obj.openLazy(asyncRequire(17062, dependencyMap.paths), "Profile Effect", obj2);
+    obj.openLazy(asyncRequire(17074, dependencyMap.paths), "Profile Effect", obj2);
   }, items);
   const obj4 = { onPress: callback, disabled, accessibilityLabel: intl.string(user(pendingProfileEffect[15]).t.wR5wOo), accessibilityValue: getProfileEffectAccessibleValue(obj5), children: items1 };
   const tmp5Result = guildId(pendingProfileEffect[14]);

@@ -1,15 +1,15 @@
-// Module ID: 15286
-// Function ID: 15287
+// Module ID: 15296
+// Function ID: 15297
 // Name: CollectiblesProductOptionTile
-// Dependencies: [19, 1392, 21, 504, 2183, 8919, 8534, 8915, 2]
+// Dependencies: [19, 1392, 21, 504, 2183, 8921, 8536, 8917, 2]
 // Exports: CollectiblesProductOptionTile
 
-// Module 15286 (CollectiblesProductOptionTile)
+// Module 15296 (CollectiblesProductOptionTile)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8534 */;
-import useCollectiblesDataDefault from "useCollectiblesData" /* 8919 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8536 */;
+import useCollectiblesDataDefault from "useCollectiblesData" /* 8921 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
@@ -50,7 +50,7 @@ export function CollectiblesProductOptionTile(skuId) {
     str = "locked";
   }
   const obj4 = { name, badge: str };
-  const CollectiblesOptionTile = tmp2(8915).CollectiblesOptionTile;
+  const CollectiblesOptionTile = tmp2(8917).CollectiblesOptionTile;
   const merged1 = Object.assign(merged);
   name = undefined;
   const tmp10 = jsx;

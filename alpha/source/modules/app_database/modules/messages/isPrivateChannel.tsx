@@ -1,10 +1,10 @@
-// Module ID: 9960
-// Function ID: 9961
+// Module ID: 9963
+// Function ID: 9964
 // Name: isPrivateChannel
 // Dependencies: [2]
 // Exports: isPrivateChannel
 
-// Module 9960 (isPrivateChannel)
+// Module 9963 (isPrivateChannel)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/app_database/modules/messages/isPrivateChannel.tsx");

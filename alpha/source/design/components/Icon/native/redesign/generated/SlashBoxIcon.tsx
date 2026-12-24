@@ -1,14 +1,14 @@
-// Module ID: 12700
-// Function ID: 12701
+// Module ID: 12706
+// Function ID: 12707
 // Name: SlashBoxIcon
-// Dependencies: [19, 21, 575, 6120, 12701, 2]
+// Dependencies: [19, 21, 575, 6120, 12707, 2]
 // Exports: SlashBoxIcon
 
-// Module 12700 (SlashBoxIcon)
+// Module 12706 (SlashBoxIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6120 */;
-import AssetRegistry from "AssetRegistry" /* 12701 */;
+import AssetRegistry from "AssetRegistry" /* 12707 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

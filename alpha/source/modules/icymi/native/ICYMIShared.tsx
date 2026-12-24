@@ -1,10 +1,10 @@
-// Module ID: 19385
-// Function ID: 19386
+// Module ID: 19398
+// Function ID: 19399
 // Name: ICYMIShared
-// Dependencies: [19, 17, 8455, 5250, 5311, 5330, 1392, 1071, 21, 9180, 15055, 6977, 9648, 11615, 7777, 7901, 7573, 6228, 6724, 19346, 1383, 575, 1189, 9031, 6873, 5946, 7031, 5925, 9290, 19386, 8087, 504, 6021, 9187, 5977, 6984, 9186, 12957, 9471, 1114, 19347, 6214, 5916, 5395, 1662, 5951, 8191, 6961, 7887, 6889, 2]
+// Dependencies: [19, 17, 8457, 5250, 5311, 5330, 1392, 1071, 21, 9182, 15065, 6977, 9651, 11618, 7777, 7902, 7573, 6228, 6724, 19359, 1383, 575, 1189, 9033, 6873, 5946, 7031, 5925, 9293, 19399, 8089, 504, 6021, 9189, 5977, 6984, 9188, 12965, 9474, 1114, 19360, 6214, 5916, 5395, 1662, 5951, 8193, 6961, 7888, 6889, 2]
 // Exports: AnnouncementContentPost, GuildEventPost, MessageContentPost, SimplePost, ThreadAsComments, navigateToPost, truncateUsername
 
-// Module 19385 (ICYMIShared)
+// Module 19398 (ICYMIShared)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
@@ -17,21 +17,21 @@ import flow_Client from "flow/Client" /* 6724 */;
 import GuildIcon from "GuildIcon" /* 6873 */;
 import MarkupUtilsDefault from "MarkupUtils" /* 6889 */;
 import ReadStateActionCreators from "ReadStateActionCreators" /* 7777 */;
-import safeTransitionToDefault from "safeTransitionTo" /* 7901 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
-import ClipView from "ClipView" /* 9031 */;
-import ICYMIUtils from "ICYMIUtils" /* 9186 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9187 */;
-import openDetailsActionSheet2 from "openDetailsActionSheet" /* 19386 */;
+import safeTransitionToDefault from "safeTransitionTo" /* 7902 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8193 */;
+import ClipView from "ClipView" /* 9033 */;
+import ICYMIUtils from "ICYMIUtils" /* 9188 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9189 */;
+import openDetailsActionSheet2 from "openDetailsActionSheet" /* 19399 */;
 import react from "react" /* 19 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8455 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8457 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 19346 */;
+import createICYMIStyles from "createICYMIStyles" /* 19359 */;
 import size_mod from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -131,7 +131,7 @@ class GuildContentPost {
     if (!hideTimestamp) {
       const obj8 = { lineClamp: 1, variant: "body-xs/normal", color: "text-muted", children: tmp2Result.getRelativeTimestamp(timestamp) };
       const Text = tmp2(5925).Text;
-      tmp2Result = guild(9290);
+      tmp2Result = guild(9293);
       tmp7Result = tmp7(Text, obj8);
     }
     items1[1] = tmp7Result;
@@ -157,7 +157,7 @@ class GuildContentPost {
         };
         const PressableOpacity = tmp2(7031).PressableOpacity;
         obj10 = { color: nativeDefault.colors.ICON_MUTED, size: "sm" };
-        MoreHorizontalIcon = tmp2(8087).MoreHorizontalIcon;
+        MoreHorizontalIcon = tmp2(8089).MoreHorizontalIcon;
         tmp7Result2 = tmp7(PressableOpacity, obj9);
       }
     }
@@ -700,7 +700,7 @@ export function ThreadAsComments(arg0) {
         const obj9 = { variant: "body-sm/semibold", color: "interactive-text-default", children: str };
         items5[1] = closure_18(tmp2(5925).Text, obj9);
         const obj10 = { style: tmp.chevron, size: "xxs" };
-        items5[2] = closure_18(tmp2(7887).ChevronSmallRightIcon, obj10);
+        items5[2] = closure_18(tmp2(7888).ChevronSmallRightIcon, obj10);
         items4[2] = closure_19(View, obj7);
         return closure_19(PressableHighlight, obj3);
       }
@@ -716,7 +716,7 @@ export function ThreadAsComments(arg0) {
     const obj14 = { style: tmp.commentsIcon };
     items8 = [closure_18(tmp2(6961).ChatIcon, obj14), ];
     const obj15 = { style: tmp.chevron, size: "xxs" };
-    items8[1] = closure_18(tmp2(7887).ChevronSmallRightIcon, obj15);
+    items8[1] = closure_18(tmp2(7888).ChevronSmallRightIcon, obj15);
     items7[1] = closure_19(View, obj13);
     return closure_19(PressableHighlight2, obj11);
   } else {

@@ -1,23 +1,23 @@
-// Module ID: 15235
-// Function ID: 15236
+// Module ID: 15245
+// Function ID: 15246
 // Name: OrbsBadgeCoachmark
-// Dependencies: [19, 17, 21, 5398, 6121, 15236, 1114, 5544, 11981, 2]
+// Dependencies: [19, 17, 21, 5398, 6121, 15246, 1114, 5544, 11984, 2]
 // Exports: default, useOrbsBadgeCoachmark
 
-// Module 15235 (OrbsBadgeCoachmark)
+// Module 15245 (OrbsBadgeCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import useCoachmark from "useCoachmark" /* 11981 */;
-import _modDef15236 from "module_15236" /* 15236 */;
+import useCoachmark from "useCoachmark" /* 11984 */;
+import _modDef15246 from "module_15246" /* 15246 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 function OrbsBadgeCoachmarkImg() {
   const tmp = closure_6();
-  const obj3 = { uri: _modDef15236 };
+  const obj3 = { uri: _modDef15246 };
   FastImageDefault;
   return <View style={tmp.coachmarkImageContainer}>{null}</View>;
 }

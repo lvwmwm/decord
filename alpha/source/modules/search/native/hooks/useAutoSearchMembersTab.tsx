@@ -1,16 +1,16 @@
-// Module ID: 20042
-// Function ID: 20043
+// Module ID: 20056
+// Function ID: 20057
 // Name: useAutoSearchMembersTab
-// Dependencies: [19, 12400, 12402, 1071, 12, 12393, 12416, 12385, 2]
+// Dependencies: [19, 12406, 12408, 1071, 12, 12399, 12422, 12391, 2]
 // Exports: useAutoSearchMembersTab
 
-// Module 20042 (useAutoSearchMembersTab)
+// Module 20056 (useAutoSearchMembersTab)
 import _mod12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
-import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12385 */;
-import SearchPlatformConstants from "SearchPlatformConstants" /* 12402 */;
+import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12391 */;
+import SearchPlatformConstants from "SearchPlatformConstants" /* 12408 */;
 import react from "react" /* 19 */;
-import SearchQueryStore from "SearchQueryStore" /* 12400 */;
+import SearchQueryStore from "SearchQueryStore" /* 12406 */;
 import size from "module_2" /* 2 */;
 
 let closure_5 = SearchPlatformConstants.SEARCH_TEXT_INPUT_DEBOUNCE_TIME;

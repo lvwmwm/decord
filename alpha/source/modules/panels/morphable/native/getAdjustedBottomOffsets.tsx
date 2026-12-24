@@ -1,10 +1,10 @@
-// Module ID: 20402
-// Function ID: 20403
+// Module ID: 20416
+// Function ID: 20417
 // Name: getAdjustedBottomOffsets
 // Dependencies: [1383, 2]
 // Exports: default
 
-// Module 20402 (getAdjustedBottomOffsets)
+// Module 20416 (getAdjustedBottomOffsets)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 10041
-// Function ID: 10042
+// Module ID: 10044
+// Function ID: 10045
 // Name: AdCreativeServerUtils
-// Dependencies: [6278, 10042, 10058, 2]
+// Dependencies: [6278, 10045, 10061, 2]
 // Exports: adCreativeFromServer
 
-// Module 10041 (AdCreativeServerUtils)
+// Module 10044 (AdCreativeServerUtils)
 import AdCreativeType from "AdCreativeType" /* 6278 */;
-import BountyTypes from "BountyTypes" /* 10042 */;
-import PlayableTypes from "PlayableTypes" /* 10058 */;
+import BountyTypes from "BountyTypes" /* 10045 */;
+import PlayableTypes from "PlayableTypes" /* 10061 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/ads/utils/AdCreativeServerUtils.tsx");

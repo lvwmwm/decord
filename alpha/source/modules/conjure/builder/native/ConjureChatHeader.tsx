@@ -1,17 +1,17 @@
-// Module ID: 19504
-// Function ID: 19505
+// Module ID: 19517
+// Function ID: 19518
 // Name: ConjureChatHeader
-// Dependencies: [19, 17, 21, 575, 5398, 1637, 9298, 15151, 1114, 7054, 2]
+// Dependencies: [19, 17, 21, 575, 5398, 1637, 9301, 15161, 1114, 7054, 2]
 // Exports: default
 
-// Module 19504 (ConjureChatHeader)
+// Module 19517 (ConjureChatHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import ArrowLargeLeftIcon2 from "ArrowLargeLeftIcon" /* 7054 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9298 */;
-import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15151 */;
+import ClientThemesOverrides from "ClientThemesOverrides" /* 9301 */;
+import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15161 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

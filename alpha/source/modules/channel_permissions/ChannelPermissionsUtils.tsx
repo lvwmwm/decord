@@ -1,10 +1,10 @@
-// Module ID: 9398
-// Function ID: 9399
+// Module ID: 9401
+// Function ID: 9402
 // Name: ChannelPermissionsUtils
-// Dependencies: [5253, 5268, 5306, 5311, 1392, 8186, 1071, 5309, 1114, 1083, 11, 5598, 1258, 5335, 9399, 2126, 6013, 2]
+// Dependencies: [5253, 5268, 5306, 5311, 1392, 8188, 1071, 5309, 1114, 1083, 11, 5598, 1258, 5335, 9402, 2126, 6013, 2]
 // Exports: canCreatePrivateChannel, extractPermissionOverwrites, flipEveryonePermission, getAllExistingRolesWithPermission, getExistingMembers, getExistingMembersRows, getExistingRoles, getExistingRolesRowWithPermissionDisabled, getExistingRolesRows, getMembersRows, getNoRolesRow, getPrivateChannelHintText, getRemoveTooltipHint, getRolesRows, getRolesRowsWithPermissionDisabled, getRowTypeLabel, grantUserChannelAccess, isEveryoneRoleId, isPrivateGuildChannel, isPrivateTextChannel, toggleChannelEveryonePermission
 
-// Module 9398 (ChannelPermissionsUtils)
+// Module 9401 (ChannelPermissionsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import intl8 from "intl" /* 1114 */;
@@ -15,8 +15,8 @@ import GuildRoleUtils from "GuildRoleUtils" /* 5309 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
 import UserUtilsDefault from "UserUtils" /* 5598 */;
 import ChannelUtils from "ChannelUtils" /* 6013 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8186 */;
-import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9399 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8188 */;
+import ChannelSettingsPermissionsActionCreators from "ChannelSettingsPermissionsActionCreators" /* 9402 */;
 import GuildRoleRecord from "GuildRoleRecord" /* 5306 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import UserStore from "UserStore" /* 1392 */;

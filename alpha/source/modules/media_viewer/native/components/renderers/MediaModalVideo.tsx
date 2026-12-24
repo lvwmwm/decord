@@ -1,12 +1,12 @@
-// Module ID: 15200
-// Function ID: 15201
+// Module ID: 15210
+// Function ID: 15211
 // Name: MediaModalVideo
-// Dependencies: [19, 21, 9117, 15201, 15202, 9142, 15203, 2]
+// Dependencies: [19, 21, 9119, 15211, 15212, 9144, 15213, 2]
 
-// Module 15200 (MediaModalVideo)
-import MediaViewerVideoPerfExperiment from "MediaViewerVideoPerfExperiment" /* 9117 */;
-import useMediaLoadingDefault from "useMediaLoading" /* 15201 */;
-import MediaModalSpoilerOverlayDefault from "MediaModalSpoilerOverlay" /* 15203 */;
+// Module 15210 (MediaModalVideo)
+import MediaViewerVideoPerfExperiment from "MediaViewerVideoPerfExperiment" /* 9119 */;
+import useMediaLoadingDefault from "useMediaLoading" /* 15211 */;
+import MediaModalSpoilerOverlayDefault from "MediaModalSpoilerOverlay" /* 15213 */;
 import react from "react" /* 19 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -14,7 +14,7 @@ import size from "module_2" /* 2 */;
 let closure_4;
 let hasOwnProperty;
 let tmp;
-const common_Video = tmp(9142);
+const common_Video = tmp(9144);
 let Fragment = Fragment_mod;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 const memoResult = react.memo(function MediaModalVideo(source) {
@@ -47,7 +47,7 @@ const memoResult = react.memo(function MediaModalVideo(source) {
   const tmp6 = react;
   if (hasError) {
     const obj2 = { style, status: "error" };
-    tmp8Result = React3(tmp4(15202), obj2);
+    tmp8Result = React3(tmp4(15212), obj2);
   } else {
     const Fragment = tmp6.Fragment;
     const obj3 = { controls, muted, onError: handleError, onLoad: handleLoad, onLoadStart: handleLoadStart, paused, source: tmp7, style, useTextureView: !isMediaViewerVideoPerfEnabled };
@@ -56,7 +56,7 @@ const memoResult = react.memo(function MediaModalVideo(source) {
     const tmp8 = hasOwnProperty;
     if (isLoadingVisible) {
       const obj4 = { style, status: "loading" };
-      tmp9Result = tmp9(tmp4(15202), obj4);
+      tmp9Result = tmp9(tmp4(15212), obj4);
     }
     const obj5 = { children: items1 };
     items1[1] = tmp9Result;

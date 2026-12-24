@@ -1,10 +1,10 @@
-// Module ID: 12946
-// Function ID: 12947
+// Module ID: 12954
+// Function ID: 12955
 // Name: ForumPostTitle
 // Dependencies: [19, 21, 5398, 1363, 5925, 2]
 // Exports: default
 
-// Module 12946 (ForumPostTitle)
+// Module 12954 (ForumPostTitle)
 import Fragment from "Fragment" /* 21 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import react from "react" /* 19 */;

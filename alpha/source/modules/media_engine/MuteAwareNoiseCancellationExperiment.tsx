@@ -1,10 +1,10 @@
-// Module ID: 16478
-// Function ID: 16479
+// Module ID: 16488
+// Function ID: 16489
 // Name: MuteAwareNoiseCancellationExperiment
 // Dependencies: [1456, 2]
 // Exports: getMuteAwareNoiseCancellationConfig
 
-// Module 16478 (MuteAwareNoiseCancellationExperiment)
+// Module 16488 (MuteAwareNoiseCancellationExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

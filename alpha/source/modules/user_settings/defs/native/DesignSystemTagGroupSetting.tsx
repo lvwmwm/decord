@@ -1,12 +1,12 @@
-// Module ID: 18458
-// Function ID: 18459
+// Module ID: 18470
+// Function ID: 18471
 // Name: DesignSystemTagGroupSetting
-// Dependencies: [8658, 1071, 12307, 18459, 2]
+// Dependencies: [8660, 1071, 12313, 18471, 2]
 
-// Module 18458 (DesignSystemTagGroupSetting)
+// Module 18470 (DesignSystemTagGroupSetting)
 import Constants from "Constants" /* 1071 */;
-import SettingsConstants from "SettingsConstants" /* 8658 */;
-import SettingBuilders from "SettingBuilders" /* 12307 */;
+import SettingsConstants from "SettingsConstants" /* 8660 */;
+import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

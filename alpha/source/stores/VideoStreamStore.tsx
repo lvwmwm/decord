@@ -1,9 +1,9 @@
-// Module ID: 10129
-// Function ID: 10130
+// Module ID: 10132
+// Function ID: 10133
 // Name: VideoStreamStore
 // Dependencies: [1071, 5602, 504, 572, 2]
 
-// Module 10129 (VideoStreamStore)
+// Module 10132 (VideoStreamStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

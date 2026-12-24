@@ -1,12 +1,12 @@
-// Module ID: 19941
-// Function ID: 19942
+// Module ID: 19955
+// Function ID: 19956
 // Name: search/useSuggestedSearches
-// Dependencies: [12386, 12387, 12411, 504, 2]
+// Dependencies: [12392, 12393, 12417, 504, 2]
 // Exports: useSuggestedSearches
 
-// Module 19941 (search/useSuggestedSearches)
-import SuggestedSearchStore2 from "SuggestedSearchStore" /* 12386 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 12387 */;
+// Module 19955 (search/useSuggestedSearches)
+import SuggestedSearchStore2 from "SuggestedSearchStore" /* 12392 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 12393 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

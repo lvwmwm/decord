@@ -1,9 +1,9 @@
-// Module ID: 9315
-// Function ID: 9316
+// Module ID: 9318
+// Function ID: 9319
 // Name: ForumPostUnreadCountStore
 // Dependencies: [6330, 5250, 5577, 504, 38, 572, 2]
 
-// Module 9315 (ForumPostUnreadCountStore)
+// Module 9318 (ForumPostUnreadCountStore)
 import _modDef38 from "module_38" /* 38 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

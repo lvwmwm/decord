@@ -1,10 +1,10 @@
-// Module ID: 14951
-// Function ID: 14952
+// Module ID: 14961
+// Function ID: 14962
 // Name: useIsGuestOrLurker
 // Dependencies: [5311, 5262, 1071, 504, 2]
 // Exports: default, isGuestOrLurkerInGuild
 
-// Module 14951 (useIsGuestOrLurker)
+// Module 14961 (useIsGuestOrLurker)
 import Constants from "Constants" /* 1071 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;

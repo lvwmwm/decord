@@ -1,10 +1,10 @@
-// Module ID: 10843
-// Function ID: 10844
+// Module ID: 10846
+// Function ID: 10847
 // Name: StageChannelRichPresenceUtils
 // Dependencies: [32, 502, 5250, 5262, 6247, 6242, 1071, 2]
 // Exports: isStageActivity, packStageChannelPartyId, shouldShowActivity
 
-// Module 10843 (StageChannelRichPresenceUtils)
+// Module 10846 (StageChannelRichPresenceUtils)
 import Constants from "Constants" /* 1071 */;
 import StageChannelsConstants from "StageChannelsConstants" /* 6242 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

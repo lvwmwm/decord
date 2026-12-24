@@ -1,10 +1,10 @@
-// Module ID: 16564
-// Function ID: 16565
+// Module ID: 16574
+// Function ID: 16575
 // Name: NewTag
 // Dependencies: [19, 17, 1071, 21, 5398, 575, 5952, 5925, 1114, 2]
 // Exports: default
 
-// Module 16564 (NewTag)
+// Module 16574 (NewTag)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

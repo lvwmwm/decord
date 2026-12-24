@@ -1,9 +1,9 @@
-// Module ID: 14080
-// Function ID: 14081
+// Module ID: 14088
+// Function ID: 14089
 // Name: JoinRequestRejectionReasonActionSheet
-// Dependencies: [5, 32, 19, 21, 5398, 8909, 6820, 5770, 6116, 1114, 5834, 7818, 7790, 7620, 6257, 5939, 2]
+// Dependencies: [5, 32, 19, 21, 5398, 8911, 6820, 5770, 6116, 1114, 5834, 7818, 7790, 7620, 6257, 5939, 2]
 
-// Module 14080 (JoinRequestRejectionReasonActionSheet)
+// Module 14088 (JoinRequestRejectionReasonActionSheet)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -60,8 +60,8 @@ class JoinRequestRejectionReasonActionSheet {
         if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
-          const obj2 = { value, done: true };
-          return obj2;
+          const obj3 = { value, done: true };
+          return obj3;
         } else {
           return { value: "JSON", done: null };
         }
@@ -75,16 +75,16 @@ class JoinRequestRejectionReasonActionSheet {
               throw value;
             } else if (arg0 === 2) {
               c4 = 3;
-              const obj3 = { value, done: true };
-              return obj3;
+              const obj4 = { value, done: true };
+              return obj4;
             } else {
               _undefined(true);
               c3 = 2;
-              const obj7 = userId(guildId[6]);
+              const obj2 = userId(guildId[6]);
               userId = 3;
               c4 = 1;
-              const obj4 = { value: obj7.updateGuildJoinRequest(guildId, userId, joinRequestId, tmp(guildId[7]).GuildJoinRequestApplicationStatuses.REJECTED, first), done: false };
-              return obj4;
+              const obj5 = { value: obj2.updateGuildJoinRequest(guildId, userId, joinRequestId, tmp(guildId[7]).GuildJoinRequestApplicationStatuses.REJECTED, first), done: false };
+              return obj5;
             }
           } else if (1 === userId) {
             c3 = 0;
@@ -104,13 +104,13 @@ class JoinRequestRejectionReasonActionSheet {
               const obj = { value, done: true };
               return obj;
             } else {
-              const obj5 = { text: intl.string(tmp(guildId[9]).t["TQY/Rd"]), variant: "critical" };
+              const obj6 = { text: intl.string(tmp(guildId[9]).t["TQY/Rd"]), variant: "critical" };
               const open = userId(guildId[8]).open;
-              const tmp29 = userId(guildId[8]);
+              const tmp41 = userId(guildId[8]);
               intl = tmp(guildId[9]).intl;
-              open("JOIN_REQUEST_REJECT", obj5);
-              const obj6 = userId(guildId[10]);
-              obj6.hideAllActionSheets();
+              open("JOIN_REQUEST_REJECT", obj6);
+              const obj7 = userId(guildId[10]);
+              obj7.hideAllActionSheets();
               c3 = 1;
             }
             c3 = 0;
@@ -118,12 +118,12 @@ class JoinRequestRejectionReasonActionSheet {
             c4 = 3;
             return { value: "JSON", done: null };
           }
-        } catch (tmp20) {
-          guildId = tmp20;
+        } catch (tmp32) {
+          guildId = tmp32;
           if (0 === c3) {
             c4 = 3;
-            throw tmp20;
-          } else if (1 === tmp22) {
+            throw tmp32;
+          } else if (1 === tmp34) {
             userId = 1;
           } else {
             userId = 2;

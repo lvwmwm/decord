@@ -1,10 +1,10 @@
-// Module ID: 10640
-// Function ID: 10641
+// Module ID: 10643
+// Function ID: 10644
 // Name: UserProfileWYSIWYGEditingExperiment
 // Dependencies: [1456, 2]
 // Exports: getIsEligibleForUserProfileWYSIWYGEditing, useIsEligibleForUserProfileWYSIWYGEditing
 
-// Module 10640 (UserProfileWYSIWYGEditingExperiment)
+// Module 10643 (UserProfileWYSIWYGEditingExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

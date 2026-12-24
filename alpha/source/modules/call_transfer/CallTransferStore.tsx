@@ -1,27 +1,47 @@
-// Module ID: 16075
-// Function ID: 16076
+// Module ID: 12144
+// Function ID: 12145
 // Name: CallTransferStore
-// Dependencies: [16076, 12, 504, 572, 2]
+// Dependencies: [12145, 12, 504, 572, 2]
 
-// Module 16075 (CallTransferStore)
+// Module 12144 (CallTransferStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import CallTransferTypes from "CallTransferTypes" /* 16076 */;
+import CallTransferTypes from "CallTransferTypes" /* 12145 */;
 import size from "module_2" /* 2 */;
 
 function reset() {
-  set.clear();
+
 }
-let obj2 = {};
-const set = new Set();
+let obj3 = {};
 const Store = get_initializedDefault.Store;
 class CallTransferStore extends Store {
   getDeviceInfo(arg0) {
-    return obj2[arg0];
+    let info;
+    if (obj3[arg0] != null) {
+      info = tmp.info;
+    }
+    return info;
   }
   supportsRemoteControls(sessionId) {
-    return set.has(sessionId);
+    let flag;
+    if (obj3[sessionId] != null) {
+      flag = tmp.remoteControls;
+    }
+    if (flag == null) {
+      flag = false;
+    }
+    return flag;
+  }
+  isMicUnavailable(sessionId) {
+    let flag;
+    if (obj3[sessionId] != null) {
+      flag = tmp.micUnavailable;
+    }
+    if (flag == null) {
+      flag = false;
+    }
+    return flag;
   }
 }
 const prototype = CallTransferStore.prototype;
@@ -39,10 +59,10 @@ let obj = {
       return false;
     } else {
       ({ platform, form_factor } = payload);
-      const TRANSFER_DEVICE_PLATFORMS = tmp(16076).TRANSFER_DEVICE_PLATFORMS;
+      const TRANSFER_DEVICE_PLATFORMS = tmp(12145).TRANSFER_DEVICE_PLATFORMS;
       let tmp3 = null;
       if (TRANSFER_DEVICE_PLATFORMS.includes(platform)) {
-        const TRANSFER_DEVICE_FORM_FACTORS = tmp(16076).TRANSFER_DEVICE_FORM_FACTORS;
+        const TRANSFER_DEVICE_FORM_FACTORS = tmp(12145).TRANSFER_DEVICE_FORM_FACTORS;
         tmp3 = null;
         if (TRANSFER_DEVICE_FORM_FACTORS.includes(form_factor)) {
           const obj = { platform, formFactor: form_factor, name: trimmed };
@@ -59,22 +79,14 @@ let obj = {
       if (null == tmp3) {
         return false;
       } else {
+        const obj2 = { info: tmp3, remoteControls: true === payload.remote_controls, micUnavailable: true === payload.mic_unavailable };
         const tmpResult = _mod12;
-        const isEqualResult = tmpResult.isEqual(obj2[from_session_id], tmp3);
-        if (isEqualResult) {
-          if (set.has(from_session_id) === (true === payload.remote_controls)) {
-            return false;
-          }
-        }
-        if (!isEqualResult) {
-          obj2 = {};
-          const merged = Object.assign(obj2);
-          obj2[from_session_id] = tmp3;
-        }
-        if (true === payload.remote_controls) {
-          set.add(from_session_id);
+        if (tmpResult.isEqual(obj3[from_session_id], obj2)) {
+          return false;
         } else {
-          set.delete(from_session_id);
+          obj3 = {};
+          const merged = Object.assign(obj3);
+          obj3[from_session_id] = obj2;
         }
       }
     }

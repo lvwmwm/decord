@@ -1,7 +1,7 @@
 // Module ID: 5985
 // Function ID: 5986
 // Name: StreamRTCConnection
-// Dependencies: [2147, 5617, 5804, 5986, 502, 5250, 6099, 2140, 5739, 5594, 5696, 1071, 5602, 1088, 1460, 5604, 6100, 5246, 5987, 6101, 12, 572, 6102, 5718, 5623, 6103, 1259, 5404, 15990, 10060, 5764, 5777, 5606, 5805, 15991, 15992, 15994, 5728, 15996, 15997, 2]
+// Dependencies: [2147, 5617, 5804, 5986, 502, 5250, 6099, 2140, 5739, 5594, 5696, 1071, 5602, 1088, 1460, 5604, 6100, 5246, 5987, 6101, 12, 572, 6102, 5718, 5623, 6103, 1259, 5404, 16001, 10063, 5764, 5777, 5606, 5805, 16002, 16003, 16005, 5728, 16007, 16008, 2]
 
 // Module 5985 (StreamRTCConnection)
 import _modDef12 from "module_12" /* 12 */;
@@ -18,10 +18,10 @@ import SoundshareStatsAggregatorDefault from "SoundshareStatsAggregator" /* 6100
 import VideoStreamStatsDefault from "VideoStreamStats" /* 6101 */;
 import _slicedToArrayDefault from "_slicedToArray" /* 6102 */;
 import GameAnalyticsUtils from "GameAnalyticsUtils" /* 6103 */;
-import getSoundshareAnalyticsContextDefault from "getSoundshareAnalyticsContext" /* 15990 */;
-import getStreamSourceMetadataDefault from "getStreamSourceMetadata" /* 15991 */;
-import ScreenShareDtxExperiment from "ScreenShareDtxExperiment" /* 15996 */;
-import ScreenShareDtxAvSyncExperiment from "ScreenShareDtxAvSyncExperiment" /* 15997 */;
+import getSoundshareAnalyticsContextDefault from "getSoundshareAnalyticsContext" /* 16001 */;
+import getStreamSourceMetadataDefault from "getStreamSourceMetadata" /* 16002 */;
+import ScreenShareDtxExperiment from "ScreenShareDtxExperiment" /* 16007 */;
+import ScreenShareDtxAvSyncExperiment from "ScreenShareDtxAvSyncExperiment" /* 16008 */;
 import ClipsStore from "ClipsStore" /* 2147 */;
 import ApplicationStreamingSettingsStore from "ApplicationStreamingSettingsStore" /* 5804 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;

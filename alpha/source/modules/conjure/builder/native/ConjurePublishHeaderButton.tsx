@@ -1,17 +1,17 @@
-// Module ID: 19538
-// Function ID: 19539
+// Module ID: 19551
+// Function ID: 19552
 // Name: ConjurePublishHeaderButton
-// Dependencies: [19, 17, 5835, 21, 5398, 1383, 575, 19539, 19544, 19559, 504, 11071, 9066, 5945, 1114, 4499, 12848, 5939, 6867, 2]
+// Dependencies: [19, 17, 5835, 21, 5398, 1383, 575, 19552, 19561, 19553, 19556, 504, 11074, 9068, 5945, 1114, 4499, 12856, 5939, 6867, 2]
 // Exports: default
 
-// Module 19538 (ConjurePublishHeaderButton)
+// Module 19551 (ConjurePublishHeaderButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9066 */;
-import useConjureStartPublishDefault from "useConjureStartPublish" /* 19539 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9068 */;
+import useConjureStartPublishDefault from "useConjureStartPublish" /* 19552 */;
 import react from "react" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5835 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -51,29 +51,31 @@ export default function ConjurePublishHeaderButton(project) {
   ({ publish, state, text, hint } = button);
   ({ publishOptions, variant } = button);
   importDefault = useConjureStartPublishDefault(project.id, publish, publishOptions);
-  const obj = project(19544);
+  const obj = project(19561);
   const publishReviewStatus = obj.usePublishReviewStatus((arg0) => arg0[project.id]);
-  const obj2 = project(19559);
-  const conjurePublishChanges = obj2.useConjurePublishChanges(project.id);
+  const obj2 = project(19553);
+  const conjurePublishStarting = obj2.useConjurePublishStarting(project.id);
+  const obj3 = project(19556);
+  const conjurePublishChanges = obj3.useConjurePublishChanges(project.id);
   const items = [ActionSheetStore];
-  const obj3 = project(504);
-  const stateFromStores = obj3.useStateFromStores(items, () => {
+  const obj4 = project(504);
+  const stateFromStores = obj4.useStateFromStores(items, () => {
     key = key.getKey();
     return key === project(dependencyMap[8]).CONJURE_PUBLISH_CHANGES_SHEET_KEY;
   });
-  const obj4 = project(11071);
-  let preparingPublish = obj4.usePreparingPublish(project.id);
-  const tmp8 = useMeasuredLayoutDefault();
-  const onLayout = tmp8.onLayout;
-  const tmp9 = closure_6(tmp8.width);
-  const obj5 = project(5945);
-  const color = obj5.useButtonTextColorStyles("primary").color;
+  const obj5 = project(11074);
+  let preparingPublish = obj5.usePreparingPublish(project.id);
+  const tmp9 = useMeasuredLayoutDefault();
+  const onLayout = tmp9.onLayout;
+  const tmp10 = closure_6(tmp9.width);
+  const obj6 = project(5945);
+  const color = obj6.useButtonTextColorStyles("primary").color;
   project(5945);
   if (null == publish) {
     return null;
   } else {
     let stringResult;
-    let str7;
+    let str6;
     const status = publish.status;
     let safetyHold;
     if (status != null) {
@@ -81,13 +83,13 @@ export default function ConjurePublishHeaderButton(project) {
     }
     let listed = conjurePublishChanges.listed;
     if (listed) {
-      const tmp3Result = project(19544);
+      const tmp3Result = project(19561);
       listed = tmp3Result.hasReviewableChanges(conjurePublishChanges);
     }
-    let tmp14 = "primary" === variant || listed;
+    let tmp15 = "primary" === variant || listed;
     if ("guild" !== project.install_scope) {
-      if (!tmp14) {
-        if (!("starting" === publishReviewStatus || "publishing" === state)) {
+      if (!tmp15) {
+        if (!(conjurePublishStarting || "publishing" === state)) {
           if (null == publishReviewStatus) {
             if (!stateFromStores) {
               if (true !== safetyHold) {
@@ -98,89 +100,89 @@ export default function ConjurePublishHeaderButton(project) {
         }
       }
     }
-    let tmp16 = conjurePublishChanges.listed && publish.isUpdate;
-    if (tmp16) {
-      const tmp3Result4 = project(11071);
-      tmp16 = !tmp3Result4.approvalPending(project.id);
+    let tmp17 = conjurePublishChanges.listed && publish.isUpdate;
+    if (tmp17) {
+      const tmp3Result4 = project(11074);
+      tmp17 = !tmp3Result4.approvalPending(project.id);
     }
-    if (tmp16) {
-      tmp16 = !tmp15;
+    if (tmp17) {
+      tmp17 = !tmp16;
     }
-    let tmp17 = tmp13;
-    if (!tmp17) {
-      if (tmp16) {
-        tmp14 = listed;
+    let tmp18 = tmp14;
+    if (!tmp18) {
+      if (tmp17) {
+        tmp15 = listed;
       }
-      tmp17 = tmp14;
+      tmp18 = tmp15;
     }
     if ("up_to_date" === state) {
-      if (!tmp17) {
+      if (!tmp18) {
         const intl = tmp3(1114).intl;
         stringResult = intl.string(_modDef4499.JLHlRK);
       }
     }
-    let tmp19 = "guild" === project.install_scope;
-    if (tmp19) {
-      const tmp3Result5 = project(12848);
-      tmp19 = "first_publish" === tmp3Result5.conjurePublishReviewReason(project, publish.status, null);
-    }
-    let tmp20 = tmp19;
+    let tmp20 = "guild" === project.install_scope;
     if (tmp20) {
+      const tmp3Result5 = project(12856);
+      tmp20 = "first_publish" === tmp3Result5.conjurePublishReviewReason(project, publish.status, null);
+    }
+    let tmp21 = tmp20;
+    if (tmp21) {
       if (!preparingPublish) {
         preparingPublish = "publishing" === state;
       }
-      tmp20 = preparingPublish;
+      tmp21 = preparingPublish;
     }
-    if (tmp20) {
+    if (tmp21) {
       const intl2 = tmp3(1114).intl;
       text = intl2.string(tmp(4499).ygxMYI);
     }
     const Button = tmp3(5939).Button;
-    if (tmp20) {
-      str7 = "primary";
+    if (tmp21) {
+      str6 = "primary";
     } else {
-      str7 = "secondary";
+      str6 = "secondary";
     }
-    let tmp21Result;
-    if (tmp20) {
+    let tmp22Result;
+    if (tmp21) {
       const ActivityIndicator = tmp3(6867).ActivityIndicator;
-      let str8 = 19.2;
+      let str7 = 19.2;
       const tmp3Result6 = project(1383);
       if (tmp3Result6.isIOS()) {
-        str8 = "small";
+        str7 = "small";
       }
-      const obj7 = { size: str8, color, style: items1 };
-      items1 = [tmp11, tmp9.spinner];
-      tmp21Result = tmp21(ActivityIndicator, obj7);
+      const obj8 = { size: str7, color, style: items1 };
+      items1 = [tmp12, tmp10.spinner];
+      tmp22Result = tmp22(ActivityIndicator, obj8);
     }
-    let tmp23;
-    if (tmp19) {
-      if (!tmp20) {
-        tmp23 = onLayout;
+    let tmp24;
+    if (tmp20) {
+      if (!tmp21) {
+        tmp24 = onLayout;
       }
     }
     let fn;
-    if (!tmp20) {
+    if (!tmp21) {
       fn = () => closure_1("header");
     }
-    let tmp24 = !tmp20;
-    if (tmp24) {
+    let tmp25 = !tmp21;
+    if (tmp25) {
       const disabled = publish.disabled || "opening" === publishReviewStatus;
-      tmp24 = disabled;
+      tmp25 = disabled;
     }
-    let str10 = "auto";
-    if (tmp20) {
-      str10 = "no-hide-descendants";
+    let str9 = "auto";
+    if (tmp21) {
+      str9 = "no-hide-descendants";
     }
     if (hint == null) {
       hint = stringResult;
     }
-    const tmp21Result3 = <Button size="sm" variant={str7} text={text} icon={tmp21Result} onLayout={tmp23} shrink onPress={fn} loading={!tmp20 && ("starting" === publishReviewStatus || "publishing" === state) && !publish.showsProgress} disabled={tmp24} accessible={!tmp20} importantForAccessibility={str10} accessibilityHint={hint} />;
-    let tmp21Result4 = tmp21Result3;
-    if (tmp20) {
-      const obj8 = { style: tmp9.adding, accessible: true, accessibilityRole: "button", accessibilityLabel: text, accessibilityState: { busy: true, disabled: true }, pointerEvents: "none", children: tmp21Result3 };
-      tmp21Result4 = tmp21(View, obj8);
+    const tmp22Result3 = <Button size="sm" variant={str6} text={text} icon={tmp22Result} onLayout={tmp24} shrink onPress={fn} loading={!tmp21 && (conjurePublishStarting || "publishing" === state) && !publish.showsProgress} disabled={tmp25} accessible={!tmp21} importantForAccessibility={str9} accessibilityHint={hint} />;
+    let tmp22Result4 = tmp22Result3;
+    if (tmp21) {
+      const obj9 = { style: tmp10.adding, accessible: true, accessibilityRole: "button", accessibilityLabel: text, accessibilityState: { busy: true, disabled: true }, pointerEvents: "none", children: tmp22Result3 };
+      tmp22Result4 = tmp22(View, obj9);
     }
-    return tmp21Result4;
+    return tmp22Result4;
   }
 };

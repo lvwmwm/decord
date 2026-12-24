@@ -1,14 +1,14 @@
-// Module ID: 17127
-// Function ID: 17128
+// Module ID: 17139
+// Function ID: 17140
 // Name: GridVerticalIcon
-// Dependencies: [19, 21, 575, 6120, 17128, 2]
+// Dependencies: [19, 21, 575, 6120, 17140, 2]
 // Exports: GridVerticalIcon
 
-// Module 17127 (GridVerticalIcon)
+// Module 17139 (GridVerticalIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6120 */;
-import AssetRegistry from "AssetRegistry" /* 17128 */;
+import AssetRegistry from "AssetRegistry" /* 17140 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

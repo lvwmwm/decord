@@ -1,9 +1,9 @@
-// Module ID: 10480
-// Function ID: 10481
+// Module ID: 10483
+// Function ID: 10484
 // Name: StorekitIAPQueue
-// Dependencies: [5, 17, 6054, 6194, 10461, 2]
+// Dependencies: [5, 17, 6054, 6194, 10464, 2]
 
-// Module 10480 (StorekitIAPQueue)
+// Module 10483 (StorekitIAPQueue)
 import react_native from "react-native" /* 17 */;
 import CountryCodeUtils from "CountryCodeUtils" /* 6054 */;
 import utils_PriceUtils from "utils/PriceUtils" /* 6194 */;

@@ -1,16 +1,16 @@
-// Module ID: 9370
-// Function ID: 9371
+// Module ID: 9373
+// Function ID: 9374
 // Name: ActionSheetDragHandle
-// Dependencies: [19, 17, 9362, 21, 5398, 575, 1114, 1662, 2]
+// Dependencies: [19, 17, 9365, 21, 5398, 575, 1114, 1662, 2]
 
-// Module 9370 (ActionSheetDragHandle)
+// Module 9373 (ActionSheetDragHandle)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ActionSheetDragHandleConstants from "ActionSheetDragHandleConstants" /* 9362 */;
+import ActionSheetDragHandleConstants from "ActionSheetDragHandleConstants" /* 9365 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 

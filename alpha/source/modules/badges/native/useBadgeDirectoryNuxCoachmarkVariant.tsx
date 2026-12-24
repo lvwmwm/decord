@@ -1,11 +1,11 @@
-// Module ID: 16322
-// Function ID: 16323
+// Module ID: 16332
+// Function ID: 16333
 // Name: useBadgeDirectoryNuxCoachmarkVariant
-// Dependencies: [32, 19, 16323, 2]
+// Dependencies: [32, 19, 16333, 2]
 // Exports: useBadgeDirectoryNuxCoachmarkVariant
 
-// Module 16322 (useBadgeDirectoryNuxCoachmarkVariant)
-import useBadgeDirectoryNuxPopoverVariant from "useBadgeDirectoryNuxPopoverVariant" /* 16323 */;
+// Module 16332 (useBadgeDirectoryNuxCoachmarkVariant)
+import useBadgeDirectoryNuxPopoverVariant from "useBadgeDirectoryNuxPopoverVariant" /* 16333 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 17739
-// Function ID: 17740
+// Module ID: 17751
+// Function ID: 17752
 // Name: QuestServerBlock
-// Dependencies: [32, 19, 17, 1392, 1071, 21, 5398, 575, 5916, 8532, 8881, 8276, 6214, 9582, 5952, 9580, 5271, 17740, 1419, 504, 5925, 6121, 6873, 9587, 1114, 2]
+// Dependencies: [32, 19, 17, 1392, 1071, 21, 5398, 575, 5916, 8534, 8883, 8278, 6214, 9585, 5952, 9583, 5271, 17752, 1419, 504, 5925, 6121, 6873, 9590, 1114, 2]
 // Exports: default
 
-// Module 17739 (QuestServerBlock)
+// Module 17751 (QuestServerBlock)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
@@ -14,12 +14,12 @@ import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import useThemeDefault from "useTheme" /* 6214 */;
 import GuildIconDefault from "GuildIcon" /* 6873 */;
-import inlineStyles from "inlineStyles" /* 8276 */;
-import _modDef8532 from "module_8532" /* 8532 */;
-import useAvatarColorDefault from "useAvatarColor" /* 8881 */;
-import GuildProfileView from "GuildProfileView" /* 9580 */;
-import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9582 */;
-import GuildBadgeV2Default from "GuildBadgeV2" /* 9587 */;
+import inlineStyles from "inlineStyles" /* 8278 */;
+import _modDef8534 from "module_8534" /* 8534 */;
+import useAvatarColorDefault from "useAvatarColor" /* 8883 */;
+import GuildProfileView from "GuildProfileView" /* 9583 */;
+import guild_profile_GuildProfileUtils from "guild_profile/GuildProfileUtils" /* 9585 */;
+import GuildBadgeV2Default from "GuildBadgeV2" /* 9590 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -50,14 +50,14 @@ function IconGlow(iconUrl) {
   const tmp = closure_12(false);
   const obj = useToken;
   const token = obj.useToken(nativeDefault.colors.CARD_BACKGROUND_DEFAULT);
-  const tmp3 = _modDef8532;
+  const tmp3 = _modDef8534;
   const tmp3Result = tmp3(useAvatarColorDefault(iconUrl, token));
   ({ h, s } = tmp3Result.toHsl());
   const obj2 = { h, s: Math.min(s, 0.5), l: min(obj4.toHsl().l, 0.8) };
   tmp3Result.toHsl();
   min = Math.min;
-  const tmp5 = _modDef8532;
-  obj4 = _modDef8532(token);
+  const tmp5 = _modDef8534;
+  obj4 = _modDef8534(token);
   const tmp5Result = tmp5(obj2);
   const toHexStringResult = tmp5Result.toHexString();
   const id = react.useId();
@@ -184,7 +184,7 @@ export default function QuestServerBlock(profile) {
     const obj = GuildRecordUtils;
     return obj.fromGuildProfile(profile);
   }, items);
-  const QuestJoinServerBannerExperiment = profile(17740).QuestJoinServerBannerExperiment;
+  const QuestJoinServerBannerExperiment = profile(17752).QuestJoinServerBannerExperiment;
   const showBanner = QuestJoinServerBannerExperiment.useConfig({ location: "quest_join_server_mobile_sheet" }).showBanner;
   let guildDiscoverySplashURL = null;
   if (showBanner) {
@@ -246,26 +246,26 @@ export default function QuestServerBlock(profile) {
   if (tmp16Result) {
     const size1 = { style: tmp7.edge, width: null, height: null, accessible: false, importantForAccessibility: "no-hide-descendants", children: items4 };
     ({ width: obj14.width, height: obj14.height } = size);
-    const Svg = tmp2(8276).Svg;
+    const Svg = tmp2(8278).Svg;
     const obj12 = { children: closure_11(RadialGradient, obj13) };
-    const Defs = tmp2(8276).Defs;
+    const Defs = tmp2(8278).Defs;
     obj13 = { id, cx: "50%", cy: "0%", rx: "75%", ry: "55%", children: items3 };
-    RadialGradient = tmp2(8276).RadialGradient;
+    RadialGradient = tmp2(8278).RadialGradient;
     const obj15 = { offset: "0", stopColor: token, stopOpacity: 0.5 };
-    items3 = [closure_10(profile(8276).Stop, obj15), , ];
+    items3 = [closure_10(profile(8278).Stop, obj15), , ];
     const obj16 = { offset: "0.6", stopColor: token, stopOpacity: 0.2 };
-    items3[1] = closure_10(profile(8276).Stop, obj16);
+    items3[1] = closure_10(profile(8278).Stop, obj16);
     const obj17 = { offset: "1", stopColor: token, stopOpacity: 0 };
-    items3[2] = closure_10(profile(8276).Stop, obj17);
+    items3[2] = closure_10(profile(8278).Stop, obj17);
     items4 = [closure_10(Defs, obj12), , ];
     const size2 = { x: 0.5, y: 0.5, width: Math.max(0, size.width - 1), height: Math.max(0, size.height - 1), rx: nativeDefault.space.PX_20 - 0.5, stroke: token1, strokeWidth: 1, fill: "none" };
     const _Math = Math;
-    const Rect = tmp2(8276).Rect;
+    const Rect = tmp2(8278).Rect;
     const _Math2 = Math;
     items4[1] = closure_10(Rect, size2);
     const size3 = { x: 0.5, y: 0.5, width: Math.max(0, size.width - 1), height: Math.max(0, size.height - 1), rx: nativeDefault.space.PX_20 - 0.5, stroke: "url(#" + id + ")", strokeWidth: 1, fill: "none" };
     const _Math3 = Math;
-    const Rect2 = tmp2(8276).Rect;
+    const Rect2 = tmp2(8278).Rect;
     const _Math4 = Math;
     const _HermesInternal = HermesInternal;
     items4[2] = closure_10(Rect2, size3);
@@ -295,21 +295,21 @@ export default function QuestServerBlock(profile) {
   const obj25 = { style: tmp7.footer, children: items9 };
   if (tmp16Result2) {
     const size4 = { style: tmp7.footerLine, width: size.width, height: 1, accessible: false, importantForAccessibility: "no-hide-descendants", children: items8 };
-    const Svg2 = tmp2(8276).Svg;
+    const Svg2 = tmp2(8278).Svg;
     const obj26 = { children: closure_11(LinearGradient, obj27) };
-    const Defs2 = tmp2(8276).Defs;
+    const Defs2 = tmp2(8278).Defs;
     obj27 = { id: id1, x1: "0", y1: "0", x2: "1", y2: "0", children: items7 };
-    LinearGradient = tmp2(8276).LinearGradient;
+    LinearGradient = tmp2(8278).LinearGradient;
     const obj28 = { offset: "0", stopColor: token1, stopOpacity: 0 };
-    items7 = [closure_10(profile(8276).Stop, obj28), , ];
+    items7 = [closure_10(profile(8278).Stop, obj28), , ];
     const obj29 = { offset: "0.5", stopColor: token1, stopOpacity: 0.6 };
-    items7[1] = closure_10(profile(8276).Stop, obj29);
+    items7[1] = closure_10(profile(8278).Stop, obj29);
     const obj30 = { offset: "1", stopColor: token1, stopOpacity: 0 };
-    items7[2] = closure_10(profile(8276).Stop, obj30);
+    items7[2] = closure_10(profile(8278).Stop, obj30);
     items8 = [closure_10(Defs2, obj26), ];
     const size5 = { width: "100%", height: 0.3, fill: "url(#" + id1 + ")" };
     const _HermesInternal2 = HermesInternal;
-    const Rect3 = tmp2(8276).Rect;
+    const Rect3 = tmp2(8278).Rect;
     items8[1] = closure_10(Rect3, size5);
     tmp16Result2 = tmp16(Svg2, size4);
   }

@@ -1,16 +1,16 @@
-// Module ID: 11306
-// Function ID: 11307
+// Module ID: 11309
+// Function ID: 11310
 // Name: ConjureDatabaseTab
-// Dependencies: [19, 21, 5924, 575, 5925, 1114, 4499, 11307, 7113, 7022, 5939, 2]
+// Dependencies: [19, 21, 5924, 575, 5925, 1114, 4499, 11310, 7113, 7022, 5939, 2]
 // Exports: default
 
-// Module 11306 (ConjureDatabaseTab)
+// Module 11309 (ConjureDatabaseTab)
 import nativeDefault from "native" /* 575 */;
 import intl12 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import useConjureDatabaseLastBackupsDefault from "useConjureDatabaseLastBackups" /* 11307 */;
+import useConjureDatabaseLastBackupsDefault from "useConjureDatabaseLastBackups" /* 11310 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

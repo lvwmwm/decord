@@ -1,10 +1,10 @@
-// Module ID: 18798
-// Function ID: 18799
+// Module ID: 18810
+// Function ID: 18811
 // Name: useFirstGloballyViewbleGuildChannelId
 // Dependencies: [5329, 1082, 504, 5335, 2]
 // Exports: useFirstGloballyViewbleGuildChannelId
 
-// Module 18798 (useFirstGloballyViewbleGuildChannelId)
+// Module 18810 (useFirstGloballyViewbleGuildChannelId)
 import Constants from "Constants" /* 1082 */;
 import PermissionUtilsAll from "PermissionUtils" /* 5335 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;

@@ -1,10 +1,10 @@
-// Module ID: 13553
-// Function ID: 13554
+// Module ID: 13561
+// Function ID: 13562
 // Name: SearchBarBottomBorder
 // Dependencies: [19, 21, 5398, 575, 1662, 5936, 5942, 2]
 // Exports: usePinnedSearchBarBottomBorder
 
-// Module 13553 (SearchBarBottomBorder)
+// Module 13561 (SearchBarBottomBorder)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;

@@ -1,10 +1,10 @@
-// Module ID: 11366
-// Function ID: 11367
+// Module ID: 11369
+// Function ID: 11370
 // Name: NotificationTextUtils
-// Dependencies: [5249, 5331, 5575, 5332, 8179, 5253, 5250, 5262, 5594, 5340, 5302, 5767, 7972, 6265, 5244, 1392, 11367, 1071, 5582, 1113, 6068, 5226, 1410, 11368, 11369, 6716, 5544, 11370, 8832, 6022, 1114, 9110, 6021, 6792, 8671, 3, 6793, 5598, 2126, 8828, 11375, 504, 2]
+// Dependencies: [5249, 5331, 5575, 5332, 8181, 5253, 5250, 5262, 5594, 5340, 5302, 5767, 7973, 6265, 5244, 1392, 11370, 1071, 5582, 1113, 6068, 5226, 1410, 11371, 11372, 6716, 5544, 11373, 8834, 6022, 1114, 9112, 6021, 6792, 8673, 3, 6793, 5598, 2126, 8830, 11378, 504, 2]
 // Exports: allowInAppNotifications, makeTextChatNotification, shouldIncludeSelectedChannel, shouldNotify, shouldNotifyForForumThreadCreation, shouldNotifyForReaction, shouldNotifyForSelectedChannel, useAllowInAppNotifications
 
-// Module 11366 (NotificationTextUtils)
+// Module 11369 (NotificationTextUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import get_initialized from "get initialized" /* 504 */;
 import ThreadConstants from "ThreadConstants" /* 1113 */;
@@ -21,18 +21,18 @@ import AgeGateUtils from "AgeGateUtils" /* 6068 */;
 import isMessageMentioned from "isMessageMentioned" /* 6716 */;
 import isSystemMessageDefault from "isSystemMessage" /* 6792 */;
 import isForwardMessage from "isForwardMessage" /* 6793 */;
-import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8671 */;
-import MessageParserDefault from "MessageParser" /* 8828 */;
-import IsolateString from "IsolateString" /* 8832 */;
-import getDisplayFilenameDefault from "getDisplayFilename" /* 9110 */;
-import ChannelVisibilityUtils from "ChannelVisibilityUtils" /* 11368 */;
-import ThreadNotificationSettings from "ThreadNotificationSettings" /* 11369 */;
-import FocusModeUtils from "FocusModeUtils" /* 11375 */;
+import SystemMessageUtilsDefault from "SystemMessageUtils" /* 8673 */;
+import MessageParserDefault from "MessageParser" /* 8830 */;
+import IsolateString from "IsolateString" /* 8834 */;
+import getDisplayFilenameDefault from "getDisplayFilename" /* 9112 */;
+import ChannelVisibilityUtils from "ChannelVisibilityUtils" /* 11371 */;
+import ThreadNotificationSettings from "ThreadNotificationSettings" /* 11372 */;
+import FocusModeUtils from "FocusModeUtils" /* 11378 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
 import MessageRequestStore from "MessageRequestStore" /* 5575 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
-import VoicePanelStore from "VoicePanelStore" /* 8179 */;
+import VoicePanelStore from "VoicePanelStore" /* 8181 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -40,11 +40,11 @@ import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
-import SelfPresenceStore from "SelfPresenceStore" /* 7972 */;
+import SelfPresenceStore from "SelfPresenceStore" /* 7973 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
 import UserRequiredActionStore from "UserRequiredActionStore" /* 5244 */;
 import UserStore from "UserStore" /* 1392 */;
-import RpcNotificationSettingsStore from "RpcNotificationSettingsStore" /* 11367 */;
+import RpcNotificationSettingsStore from "RpcNotificationSettingsStore" /* 11370 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -433,7 +433,7 @@ export function shouldIncludeSelectedChannel() {
       let tmp5 = null == rootNavigationRef || !rootNavigationRef.isReady();
       const tmp3 = require;
       if (!tmp5) {
-        const tmp3Result = tmp3(11370);
+        const tmp3Result = tmp3(11373);
         tmp5 = !tmp3Result.isChannelFocused();
       }
       flag = tmp5;

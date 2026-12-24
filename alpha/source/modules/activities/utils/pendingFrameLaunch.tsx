@@ -1,10 +1,10 @@
-// Module ID: 14661
-// Function ID: 14662
+// Module ID: 14670
+// Function ID: 14671
 // Name: pendingFrameLaunch
 // Dependencies: [2]
 // Exports: consumePendingFrameLaunch, stashPendingFrameLaunch
 
-// Module 14661 (pendingFrameLaunch)
+// Module 14670 (pendingFrameLaunch)
 import size from "module_2" /* 2 */;
 
 let closure_0 = {};

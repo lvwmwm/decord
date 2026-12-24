@@ -1,10 +1,10 @@
-// Module ID: 11203
-// Function ID: 11204
+// Module ID: 11206
+// Function ID: 11207
 // Name: getPlatform
 // Dependencies: [2155, 2]
 // Exports: default
 
-// Module 11203 (getPlatform)
+// Module 11206 (getPlatform)
 import EmbeddedActivitySupportedPlatforms from "EmbeddedActivitySupportedPlatforms" /* 2155 */;
 import size from "module_2" /* 2 */;
 

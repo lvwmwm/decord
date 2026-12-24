@@ -1,8 +1,8 @@
-// Module ID: 13220
-// Function ID: 13221
+// Module ID: 13228
+// Function ID: 13229
 // Dependencies: [2]
 
-// Module 13220
+// Module 13228
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_headwear_11_brain.webp.js");

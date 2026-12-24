@@ -1,24 +1,24 @@
-// Module ID: 9878
-// Function ID: 9879
+// Module ID: 9881
+// Function ID: 9882
 // Name: CampaignDevToolsUtils
-// Dependencies: [9829, 1394, 9879, 9882, 1237, 9832, 9883, 9884, 9885, 2117, 1114, 9831, 9886, 5234, 9887, 11, 9888, 9877, 2]
+// Dependencies: [9832, 1394, 9882, 9885, 1237, 9835, 9886, 9887, 9888, 2117, 1114, 9834, 9889, 5234, 9890, 11, 9891, 9880, 2]
 // Exports: campaignDetails, campaignDismissibleContents, campaignPreviewActions, campaignPromotionDismissalStatus, filterCampaigns, groupCampaignPreviewActions, groupCampaigns, resolveCampaignComponents, resolveCampaignPreviewComponents, serverCampaigns
 
-// Module 9878 (CampaignDevToolsUtils)
+// Module 9881 (CampaignDevToolsUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import intl from "intl" /* 1114 */;
 import ProtoUtils from "ProtoUtils" /* 1237 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
-import MarketingSurfaceType from "MarketingSurfaceType" /* 9831 */;
-import premium_marketing_component_properties from "premium_marketing_component_properties" /* 9832 */;
-import promotions_constants from "promotions/constants" /* 9877 */;
-import _extends from "_extends" /* 9879 */;
-import MarketingComponentPlatform from "MarketingComponentPlatform" /* 9882 */;
-import resolveLocalizedProperties2 from "resolveLocalizedProperties" /* 9883 */;
-import MarketingStringFormat from "MarketingStringFormat" /* 9886 */;
-import MobileBottomSheetDismissibleContent from "MobileBottomSheetDismissibleContent" /* 9887 */;
-import MarketingComponentRecord from "MarketingComponentRecord" /* 9829 */;
+import MarketingSurfaceType from "MarketingSurfaceType" /* 9834 */;
+import premium_marketing_component_properties from "premium_marketing_component_properties" /* 9835 */;
+import promotions_constants from "promotions/constants" /* 9880 */;
+import _extends from "_extends" /* 9882 */;
+import MarketingComponentPlatform from "MarketingComponentPlatform" /* 9885 */;
+import resolveLocalizedProperties2 from "resolveLocalizedProperties" /* 9886 */;
+import MarketingStringFormat from "MarketingStringFormat" /* 9889 */;
+import MobileBottomSheetDismissibleContent from "MobileBottomSheetDismissibleContent" /* 9890 */;
+import MarketingComponentRecord from "MarketingComponentRecord" /* 9832 */;
 import size from "module_2" /* 2 */;
 
 let _require, dependencyMap, map1, premium_type, set, set2;
@@ -277,7 +277,7 @@ const items10 = [dismissible_content.DismissibleContent.GUILD_BOOST_TAB_BANNER, 
 obj2[GUILD_BOOST_TAB_BANNER] = items10;
 let result = size.fileFinishedImporting("modules/devtools/CampaignDevToolsUtils.tsx");
 
-export function filterCampaigns(campaigns, query, arg2) {
+export function filterCampaigns(campaigns, normalizeResult, arg2) {
   let items;
   obj2 = {
     keys: items,
@@ -287,7 +287,7 @@ export function filterCampaigns(campaigns, query, arg2) {
   };
   items = [arg2, "id"];
   obj = _extends;
-  return obj.matchSorter(campaigns, query, obj2);
+  return obj.matchSorter(campaigns, normalizeResult, obj2);
 }
 export function groupCampaigns(arg0) {
   let closure_0 = arg0;

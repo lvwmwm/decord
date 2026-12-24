@@ -1,25 +1,25 @@
-// Module ID: 20483
-// Function ID: 20484
+// Module ID: 20497
+// Function ID: 20498
 // Name: VoicePanelHeaderSpeaker
-// Dependencies: [109, 19, 17, 20484, 5588, 5618, 20485, 5250, 5589, 1071, 21, 20486, 20468, 9498, 14853, 14791, 563, 15073, 14898, 19251, 1383, 9505, 5619, 1114, 9502, 9504, 20490, 15072, 7930, 5234, 6876, 20433, 15924, 2]
+// Dependencies: [109, 19, 17, 20498, 5588, 5618, 20499, 5250, 5589, 1071, 21, 20500, 20482, 9501, 14863, 14801, 563, 15083, 14908, 19264, 1383, 9508, 5619, 1114, 9505, 9507, 20504, 15082, 7931, 5234, 6876, 20447, 15935, 2]
 
-// Module 20483 (VoicePanelHeaderSpeaker)
+// Module 20497 (VoicePanelHeaderSpeaker)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import NativeViewDefault from "NativeView" /* 6876 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7930 */;
-import getConsoleIconDefault from "getConsoleIcon" /* 15073 */;
-import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20433 */;
-import ConsoleVoiceUpsellStore from "ConsoleVoiceUpsellStore" /* 20484 */;
-import useSpeakerTooltipsDefault from "useSpeakerTooltips" /* 20486 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
+import getConsoleIconDefault from "getConsoleIcon" /* 15083 */;
+import VoicePanelIconButtonDefault from "VoicePanelIconButton" /* 20447 */;
+import ConsoleVoiceUpsellStore from "ConsoleVoiceUpsellStore" /* 20498 */;
+import useSpeakerTooltipsDefault from "useSpeakerTooltips" /* 20500 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react_mod from "react" /* 19 */;
 import GameConsoleStore from "GameConsoleStore" /* 5588 */;
 import AudioRouteStore from "AudioRouteStore" /* 5618 */;
-import AudioRouteSwitchingStore from "AudioRouteSwitchingStore" /* 20485 */;
+import AudioRouteSwitchingStore from "AudioRouteSwitchingStore" /* 20499 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SessionsStore from "SessionsStore" /* 5589 */;
 import Fragment from "Fragment" /* 21 */;
@@ -29,7 +29,7 @@ let closure_14;
 let closure_15;
 let closure_16;
 let tmp;
-const showAudioOutputSelector = tmp(9505);
+const showAudioOutputSelector = tmp(9508);
 let closure_3 = ["ref"];
 let react = react_mod;
 const NativeModules = react_native.NativeModules;

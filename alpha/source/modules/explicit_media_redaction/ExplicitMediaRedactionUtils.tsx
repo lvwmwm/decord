@@ -1,10 +1,10 @@
-// Module ID: 8851
-// Function ID: 8852
+// Module ID: 8853
+// Function ID: 8854
 // Name: ExplicitMediaRedactionUtils
-// Dependencies: [5928, 5250, 8846, 6728, 1071, 1198, 1114, 1259, 8852, 6161, 6166, 6065, 6064, 6052, 8849, 2]
+// Dependencies: [5928, 5250, 8848, 6728, 1071, 1198, 1114, 1259, 8854, 6161, 6166, 6065, 6064, 6052, 8851, 2]
 // Exports: hasMessageSnapshotsWithAttachmentsOrEmbeds, isObscuredMediaBelowConstraints, isPendingScanVersion, redactionSettingToRenderedString, shouldAgeVerifyForExplicitMedia, trackExplicitMediaRedactableMessagedLoaded, trackExplicitMediaScanComplete, trackMediaRedactionAction, trackRedactableMessageLoaded, trackScanTiming, trackScanningTimedOut, trackToggleMediaObscurityV2, useShouldAgeVerifyForExplicitMedia, useShouldAgeVerifyForReason
 
-// Module 8851 (ExplicitMediaRedactionUtils)
+// Module 8853 (ExplicitMediaRedactionUtils)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
@@ -14,10 +14,10 @@ import AgeGatedFeature from "AgeGatedFeature" /* 6064 */;
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6065 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 6161 */;
 import MetricEvents from "MetricEvents" /* 6166 */;
-import SelfModUtils from "SelfModUtils" /* 8852 */;
+import SelfModUtils from "SelfModUtils" /* 8854 */;
 import DevSettingsStore from "DevSettingsStore" /* 5928 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import ExplicitMediaStore from "ExplicitMediaStore" /* 8846 */;
+import ExplicitMediaStore from "ExplicitMediaStore" /* 8848 */;
 import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 6728 */;
 import size from "module_2" /* 2 */;
 
@@ -25,7 +25,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let tmp;
-const ObscureMediaModels = tmp(8849);
+const ObscureMediaModels = tmp(8851);
 ({ EXPLICIT_MEDIA_MIN_HEIGHT: metroRequire, EXPLICIT_MEDIA_MIN_WIDTH: metroImportDefault, MESSAGE_SCAN_TIMEOUT: metroImportAll } = ExplicitMediaRedactionConstants);
 const AnalyticEvents = Constants.AnalyticEvents;
 const result = size.fileFinishedImporting("modules/explicit_media_redaction/ExplicitMediaRedactionUtils.tsx");

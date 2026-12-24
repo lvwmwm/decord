@@ -1,14 +1,14 @@
-// Module ID: 11991
-// Function ID: 11992
+// Module ID: 11994
+// Function ID: 11995
 // Name: NoResults
-// Dependencies: [19, 21, 9437, 11992, 11993, 11994, 5405, 6121, 2]
+// Dependencies: [19, 21, 9440, 11995, 11996, 11997, 5405, 6121, 2]
 // Exports: NoResults, getNoResultsSource, useNoResultsSource
 
-// Module 11991 (NoResults)
+// Module 11994 (NoResults)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5405 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import _mod9437 from "module_9437" /* 9437 */;
+import _mod9440 from "module_9440" /* 9440 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -27,21 +27,21 @@ const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("design/components/Illustration/native/redesign/generated/NoResults.tsx");
 
 export function getNoResultsSource(theme) {
-  const obj = _mod9437;
+  const obj = _mod9440;
   const obj2 = { dark, darker, light };
   return obj.getIllustrationSource(theme, obj2);
 }
 export function useNoResultsSource() {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9437;
+  const obj2 = _mod9440;
   const obj3 = { dark, darker, light };
   return obj2.getIllustrationSource(theme, obj3);
 }
 export function NoResults(arg0) {
   const obj = shared;
   const theme = obj.useThemeContext().theme;
-  const obj2 = _mod9437;
+  const obj2 = _mod9440;
   const obj3 = { dark, darker, light };
   const illustrationSource = obj2.getIllustrationSource(theme, obj3);
   FastImageDefault;

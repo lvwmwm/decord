@@ -1,18 +1,18 @@
-// Module ID: 19472
-// Function ID: 19473
+// Module ID: 19485
+// Function ID: 19486
 // Name: GuildSettingsModalMembersWithTabs
-// Dependencies: [19, 17, 5262, 5330, 1392, 21, 5398, 575, 9066, 18944, 504, 7939, 1114, 19473, 19474, 19481, 5770, 1509, 10247, 19476, 8093, 9487, 9479, 11270, 14058, 2]
+// Dependencies: [19, 17, 5262, 5330, 1392, 21, 5398, 575, 9068, 18956, 504, 7940, 1114, 19486, 19487, 19494, 5770, 1509, 10250, 19489, 8095, 9490, 9482, 11273, 14066, 2]
 
-// Module 19472 (GuildSettingsModalMembersWithTabs)
+// Module 19485 (GuildSettingsModalMembersWithTabs)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5770 */;
-import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7939 */;
-import ContextMenu2 from "ContextMenu" /* 10247 */;
-import MemberSafetyPageTypes from "MemberSafetyPageTypes" /* 19473 */;
-import GuildSettingsModalMembersDefault from "GuildSettingsModalMembers" /* 19474 */;
-import GuildSettingsModalMemberApplicationsDefault from "GuildSettingsModalMemberApplications" /* 19481 */;
+import MemberSafetyPermissionsUtils from "MemberSafetyPermissionsUtils" /* 7940 */;
+import ContextMenu2 from "ContextMenu" /* 10250 */;
+import MemberSafetyPageTypes from "MemberSafetyPageTypes" /* 19486 */;
+import GuildSettingsModalMembersDefault from "GuildSettingsModalMembers" /* 19487 */;
+import GuildSettingsModalMemberApplicationsDefault from "GuildSettingsModalMemberApplications" /* 19494 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
@@ -27,7 +27,7 @@ let c9;
 let metroImportAll;
 let obj2;
 let tmp2;
-const showMembersManagementActionSheet = tmp2(19476);
+const showMembersManagementActionSheet = tmp2(19489);
 const View = react_native.View;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);
 let obj = { container: obj2, content: { flex: 1 }, tabContainer: { marginTop: 12, minHeight: 32 } };

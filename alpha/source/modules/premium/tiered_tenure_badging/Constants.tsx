@@ -1,9 +1,9 @@
-// Module ID: 9097
-// Function ID: 9098
+// Module ID: 9099
+// Function ID: 9100
 // Name: Constants
 // Dependencies: [2]
 
-// Module 9097 (Constants)
+// Module 9099 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/premium/tiered_tenure_badging/Constants.tsx");

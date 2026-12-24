@@ -1,9 +1,9 @@
-// Module ID: 8014
-// Function ID: 8015
+// Module ID: 8016
+// Function ID: 8017
 // Name: EmbeddedActivityClientError
 // Dependencies: [2]
 
-// Module 8014 (EmbeddedActivityClientError)
+// Module 8016 (EmbeddedActivityClientError)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/errors/EmbeddedActivityClientError.tsx");

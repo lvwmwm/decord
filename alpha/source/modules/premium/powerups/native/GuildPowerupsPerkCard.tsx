@@ -1,10 +1,10 @@
-// Module ID: 14010
-// Function ID: 14011
+// Module ID: 14018
+// Function ID: 14019
 // Name: GuildPowerupsPerkCard
-// Dependencies: [19, 17, 21, 5398, 575, 6214, 5405, 14007, 13959, 5952, 5925, 13960, 1189, 1114, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 6214, 5405, 14015, 13967, 5952, 5925, 13968, 1189, 1114, 2]
 // Exports: default
 
-// Module 14010 (GuildPowerupsPerkCard)
+// Module 14018 (GuildPowerupsPerkCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -13,8 +13,8 @@ import shared from "shared" /* 5405 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import useThemeDefault from "useTheme" /* 6214 */;
-import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13959 */;
-import GuildPowerupsCardDefault from "GuildPowerupsCard" /* 14007 */;
+import GuildPowerupsImageDefault from "GuildPowerupsImage" /* 13967 */;
+import GuildPowerupsCardDefault from "GuildPowerupsCard" /* 14015 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -89,7 +89,7 @@ export default function GuildPowerupsPerkCard(arg0) {
   items3 = [React3(Text_Text.Text, { color: "text-strong", variant: "heading-md/semibold", children: title }), React3(Text_Text.Text, { variant: "body-sm/normal", children: description })];
   items4 = [hasOwnProperty(View, obj7), ];
   const obj8 = { status };
-  const GuildPowerupsCardFooter = tmp6(13960).GuildPowerupsCardFooter;
+  const GuildPowerupsCardFooter = tmp6(13968).GuildPowerupsCardFooter;
   const merged1 = Object.assign(merged);
   items4[1] = React3(GuildPowerupsCardFooter, obj8);
   items2[1] = hasOwnProperty(View, obj6);

@@ -1,8 +1,8 @@
-// Module ID: 17097
-// Function ID: 17098
+// Module ID: 17109
+// Function ID: 17110
 // Dependencies: [2]
 
-// Module 17097
+// Module 17109
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/premium/upsells/profiles/headers/cyberpunk_indi_header.png.js");

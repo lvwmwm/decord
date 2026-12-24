@@ -1,10 +1,10 @@
-// Module ID: 18776
-// Function ID: 18777
+// Module ID: 18788
+// Function ID: 18789
 // Name: FriendSuggestionUtils
 // Dependencies: [2]
 // Exports: getSuggestedContactNameForSuggestion
 
-// Module 18776 (FriendSuggestionUtils)
+// Module 18788 (FriendSuggestionUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/friend_suggestions/FriendSuggestionUtils.tsx");

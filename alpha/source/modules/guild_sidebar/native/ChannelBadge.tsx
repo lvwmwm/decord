@@ -1,15 +1,15 @@
-// Module ID: 18966
-// Function ID: 18967
+// Module ID: 18978
+// Function ID: 18979
 // Name: ChannelBadge
-// Dependencies: [19, 17, 2199, 21, 5398, 563, 18967, 13741, 5925, 2034, 2]
+// Dependencies: [19, 17, 2199, 21, 5398, 563, 18979, 13749, 5925, 2034, 2]
 // Exports: default
 
-// Module 18966 (ChannelBadge)
+// Module 18978 (ChannelBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import NumberUtils from "NumberUtils" /* 2034 */;
-import NewBadgeDefault from "NewBadge" /* 13741 */;
+import NewBadgeDefault from "NewBadge" /* 13749 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import createStyles from "createStyles" /* 5398 */;

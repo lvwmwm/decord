@@ -1,10 +1,10 @@
-// Module ID: 17016
-// Function ID: 17017
+// Module ID: 17027
+// Function ID: 17028
 // Name: EditUserProfileAvatar
-// Dependencies: [19, 17, 5399, 5311, 21, 5398, 7834, 7861, 2183, 10665, 9079, 504, 17017, 5834, 17018, 2128, 17010, 17010, 8892, 8907, 5226, 9091, 17019, 17012, 1114, 7031, 11145, 1189, 2]
+// Dependencies: [19, 17, 5399, 5311, 21, 5398, 7834, 7861, 2183, 10668, 9081, 504, 17028, 5834, 17029, 2128, 17020, 17020, 8894, 8909, 5226, 9093, 17030, 17022, 1114, 7031, 11148, 1189, 2]
 // Exports: default
 
-// Module 17016 (EditUserProfileAvatar)
+// Module 17027 (EditUserProfileAvatar)
 import react_native from "react-native" /* 17 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 let metroImportAll;
 let metroImportDefault;
 let tmp3;
-const ProfileCustomizationUtils = tmp3(8907);
+const ProfileCustomizationUtils = tmp3(8909);
 const View = react_native.View;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let closure_9 = createStyles.createStyles({ editIcon: { position: "absolute", right: -3 }, editButton: { position: "absolute", top: -8, right: -8 } });
@@ -57,6 +57,10 @@ export default function EditUserProfileAvatar(user) {
     flag2 = false;
   }
   ({ size, isUserProfileEditingRefresh } = user);
+  let flag3 = user.hideEditButton;
+  if (flag3 === undefined) {
+    flag3 = false;
+  }
   setPendingAvatar = undefined;
   let stateFromStores;
   let avatarDecoration;
@@ -155,7 +159,7 @@ export default function EditUserProfileAvatar(user) {
       guildId: tmp8,
       analyticsLocations
     };
-    const tmp4 = asyncRequire(17018, dependencyMap.paths);
+    const tmp4 = asyncRequire(17029, dependencyMap.paths);
     if (!flag) {
       editAvatarDecoration = function editAvatarDecoration() {
         const obj = user(flag[18]);
@@ -211,6 +215,9 @@ export default function EditUserProfileAvatar(user) {
     const obj5 = { style, children: items4 };
     items4 = [tmp19Result, ];
     const tmp26 = isUserProfileEditingRefresh;
+    if (result) {
+      result = !flag3;
+    }
     if (result) {
       const obj7 = { style: tmp.editButton, onPress, accessibilityLabel: intl2.string(tmp8(tmp3[24]).t["70lEQe"]), disabled };
       const tmp2Result5 = tmp2(tmp3[23]);

@@ -1,14 +1,14 @@
-// Module ID: 18136
-// Function ID: 18137
+// Module ID: 18148
+// Function ID: 18149
 // Name: FriendStreamNotificationsSetting
-// Dependencies: [8658, 12307, 1114, 5226, 18137, 2]
+// Dependencies: [8660, 12313, 1114, 5226, 18149, 2]
 
-// Module 18136 (FriendStreamNotificationsSetting)
+// Module 18148 (FriendStreamNotificationsSetting)
 import intl2 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import SettingsConstants from "SettingsConstants" /* 8658 */;
-import GoLiveNotificationUtils from "GoLiveNotificationUtils" /* 18137 */;
-import SettingBuilders from "SettingBuilders" /* 12307 */;
+import SettingsConstants from "SettingsConstants" /* 8660 */;
+import GoLiveNotificationUtils from "GoLiveNotificationUtils" /* 18149 */;
+import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

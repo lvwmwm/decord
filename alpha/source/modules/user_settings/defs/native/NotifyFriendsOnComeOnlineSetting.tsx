@@ -1,15 +1,15 @@
-// Module ID: 18630
-// Function ID: 18631
+// Module ID: 18642
+// Function ID: 18643
 // Name: NotifyFriendsOnComeOnlineSetting
-// Dependencies: [8658, 12307, 1114, 3235, 5226, 18140, 2]
+// Dependencies: [8660, 12313, 1114, 3235, 5226, 18152, 2]
 
-// Module 18630 (NotifyFriendsOnComeOnlineSetting)
+// Module 18642 (NotifyFriendsOnComeOnlineSetting)
 import intl2 from "intl" /* 1114 */;
 import _modDef3235 from "module_3235" /* 3235 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import SettingsConstants from "SettingsConstants" /* 8658 */;
-import FriendOnlineNotificationUtils from "FriendOnlineNotificationUtils" /* 18140 */;
-import SettingBuilders from "SettingBuilders" /* 12307 */;
+import SettingsConstants from "SettingsConstants" /* 8660 */;
+import FriendOnlineNotificationUtils from "FriendOnlineNotificationUtils" /* 18152 */;
+import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

@@ -1,12 +1,12 @@
-// Module ID: 20674
-// Function ID: 20675
+// Module ID: 20689
+// Function ID: 20690
 // Name: AudioSessionModeManager
-// Dependencies: [17, 5249, 6247, 5986, 502, 5250, 2140, 5302, 5590, 2127, 1071, 1383, 20675, 7785, 2]
+// Dependencies: [17, 5249, 6247, 5986, 502, 5250, 2140, 5302, 5590, 2127, 1071, 1383, 20690, 7785, 2]
 
-// Module 20674 (AudioSessionModeManager)
+// Module 20689 (AudioSessionModeManager)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
-import VoicePermissionManager from "VoicePermissionManager" /* 20675 */;
+import VoicePermissionManager from "VoicePermissionManager" /* 20690 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6247 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;

@@ -1,16 +1,16 @@
-// Module ID: 12014
-// Function ID: 12015
+// Module ID: 12017
+// Function ID: 12018
 // Name: GameOrganizationApplicationConfigStore
-// Dependencies: [12011, 504, 572, 2]
+// Dependencies: [12014, 504, 572, 2]
 
-// Module 12014 (GameOrganizationApplicationConfigStore)
+// Module 12017 (GameOrganizationApplicationConfigStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12011 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12014 */;
 import size from "module_2" /* 2 */;
 
 function storeConfig(id, application_config) {
-  const value = map.get(id);
+  const value = _Map1.get(id);
   let displayNoun;
   if (value != null) {
     displayNoun = value.displayNoun;
@@ -27,7 +27,8 @@ function storeConfig(id, application_config) {
     const _Map = Map;
     const self = this;
     const self2 = this;
-    map = new Map(map);
+    map = new Map(_Map1);
+    _Map1 = map;
     const obj = { displayNoun: null, characterMode: null };
     ({ display_noun: obj2.displayNoun, character_mode: obj2.characterMode } = application_config);
     const result = map.set(id, obj);
@@ -38,7 +39,7 @@ function storeConfig(id, application_config) {
 function handleOrganizationUpdate(applicationConfig) {
   applicationConfig = applicationConfig.applicationConfig;
   const applicationId = applicationConfig.gameOrganization.applicationId;
-  const value = map.get(applicationId);
+  const value = _Map1.get(applicationId);
   let displayNoun;
   if (value != null) {
     displayNoun = value.displayNoun;
@@ -55,7 +56,8 @@ function handleOrganizationUpdate(applicationConfig) {
     const _Map = Map;
     const self = this;
     const self2 = this;
-    map = new Map(map);
+    map = new Map(_Map1);
+    _Map1 = map;
     const obj = { displayNoun: null, characterMode: null };
     ({ display_noun: obj2.displayNoun, character_mode: obj2.characterMode } = applicationConfig);
     const result = map.set(applicationId, obj);
@@ -65,15 +67,28 @@ function handleOrganizationUpdate(applicationConfig) {
 }
 let closure_0 = { displayNoun: GameOrganizationInviteConstants.GameOrganizationDisplayNouns.GUILD, characterMode: GameOrganizationInviteConstants.GameOrganizationCharacterMode.SINGLE };
 let map = new Map();
-const Store = get_initializedDefault.Store;
-class GameOrganizationApplicationConfigStore extends Store {
+let _Map1 = map;
+const OfflineCacheStore = get_initializedDefault.OfflineCacheStore;
+class GameOrganizationApplicationConfigStore extends OfflineCacheStore {
+  initialize(arg0) {
+    let obj = arg0;
+    const _Map = Map;
+    const _Object = Object;
+    if (arg0 == null) {
+      obj = {};
+    }
+    _Map1 = new _Map(entries(obj));
+  }
+  getUserAgnosticState() {
+    return Object.fromEntries(_Map1);
+  }
   getConfigs() {
-    return map;
+    return _Map1;
   }
   getConfig(arg0) {
     let value;
     if (null != arg0) {
-      value = map.get(arg0);
+      value = _Map1.get(arg0);
     }
     if (value == null) {
       value = closure_0;
@@ -83,6 +98,7 @@ class GameOrganizationApplicationConfigStore extends Store {
 }
 const prototype = GameOrganizationApplicationConfigStore.prototype;
 GameOrganizationApplicationConfigStore.displayName = "GameOrganizationApplicationConfigStore";
+GameOrganizationApplicationConfigStore.persistKey = "GameOrganizationApplicationConfigStore";
 let obj = {
   GAME_ORGANIZATION_LINK_SUCCESS: handleOrganizationUpdate,
   GAME_ORGANIZATION_FETCH_SUCCESS: handleOrganizationUpdate,
@@ -90,7 +106,7 @@ let obj = {
     let applicationConfig;
     let applicationId;
     ({ applicationId, applicationConfig } = arg0);
-    const value = map.get(applicationId);
+    const value = _Map1.get(applicationId);
     let displayNoun;
     if (value != null) {
       displayNoun = value.displayNoun;
@@ -107,7 +123,8 @@ let obj = {
       const _Map = Map;
       const self = this;
       const self2 = this;
-      map = new Map(map);
+      map = new Map(_Map1);
+      _Map1 = map;
       const obj = { displayNoun: null, characterMode: null };
       ({ display_noun: obj2.displayNoun, character_mode: obj2.characterMode } = applicationConfig);
       const result = map.set(applicationId, obj);
@@ -119,7 +136,7 @@ let obj = {
     invite = invite.invite;
     const id = invite.application.id;
     const application_config = invite.application_config;
-    const value = map.get(id);
+    const value = _Map1.get(id);
     let displayNoun;
     if (value != null) {
       displayNoun = value.displayNoun;
@@ -136,7 +153,8 @@ let obj = {
       const _Map = Map;
       const self = this;
       const self2 = this;
-      map = new Map(map);
+      map = new Map(_Map1);
+      _Map1 = map;
       const obj = { displayNoun: null, characterMode: null };
       ({ display_noun: obj2.displayNoun, character_mode: obj2.characterMode } = application_config);
       const result = map.set(id, obj);

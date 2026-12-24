@@ -1,9 +1,9 @@
-// Module ID: 14780
-// Function ID: 14781
+// Module ID: 14790
+// Function ID: 14791
 // Name: SafeAreaDisabledStore
 // Dependencies: [560, 1266, 2]
 
-// Module 14780 (SafeAreaDisabledStore)
+// Module 14790 (SafeAreaDisabledStore)
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 

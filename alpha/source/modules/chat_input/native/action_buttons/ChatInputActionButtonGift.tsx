@@ -1,19 +1,19 @@
-// Module ID: 13698
-// Function ID: 13699
+// Module ID: 13706
+// Function ID: 13707
 // Name: ChatInputActionButtonGift
-// Dependencies: [32, 19, 17, 5399, 9827, 13450, 5245, 21, 5398, 575, 504, 9831, 2162, 13699, 9913, 5234, 13700, 13082, 1114, 5952, 13689, 5235, 13701, 2]
+// Dependencies: [32, 19, 17, 5399, 9830, 13458, 5245, 21, 5398, 575, 504, 9834, 2162, 13707, 9916, 5234, 13708, 13090, 1114, 5952, 13697, 5235, 13709, 2]
 
-// Module 13698 (ChatInputActionButtonGift)
+// Module 13706 (ChatInputActionButtonGift)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5235 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
-import ChatInputConstants from "ChatInputConstants" /* 13450 */;
+import ChatInputConstants from "ChatInputConstants" /* 13458 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import PromotionsStore from "PromotionsStore" /* 9827 */;
+import PromotionsStore from "PromotionsStore" /* 9830 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

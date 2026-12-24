@@ -1,10 +1,10 @@
-// Module ID: 8215
-// Function ID: 8216
+// Module ID: 8217
+// Function ID: 8218
 // Name: ModalScreen
-// Dependencies: [19, 17, 21, 575, 5398, 7518, 7576, 7536, 8216, 2]
+// Dependencies: [19, 17, 21, 575, 5398, 7518, 7576, 7536, 8218, 2]
 // Exports: ModalScreen
 
-// Module 8215 (ModalScreen)
+// Module 8217 (ModalScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7518 */;
@@ -19,7 +19,7 @@ let hasOwnProperty;
 let metroRequire;
 let obj3;
 let tmp3;
-const ExpressiveGradient = tmp3(8216);
+const ExpressiveGradient = tmp3(8218);
 const View = react_native.View;
 ({ jsx: hasOwnProperty, jsxs: metroRequire } = Fragment);
 let obj = { navigator: nativeDefault.colors.BACKGROUND_BASE_LOW, modal: nativeDefault.colors.BACKGROUND_SURFACE_HIGH };

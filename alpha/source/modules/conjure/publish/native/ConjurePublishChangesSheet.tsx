@@ -1,10 +1,10 @@
-// Module ID: 19560
-// Function ID: 19561
+// Module ID: 19575
+// Function ID: 19576
 // Name: ConjurePublishChangesSheet
-// Dependencies: [5, 19, 17, 21, 12849, 9063, 6138, 6977, 18077, 11332, 1114, 4499, 5398, 575, 5925, 7984, 5834, 19544, 9066, 5916, 11071, 19559, 5952, 671, 7790, 5939, 7876, 7817, 2]
+// Dependencies: [5, 19, 17, 21, 12857, 9065, 6138, 6977, 18089, 11335, 1114, 4499, 5398, 575, 5925, 5834, 19561, 9068, 5916, 11074, 19556, 19553, 5952, 671, 7790, 5939, 7876, 7817, 2]
 // Exports: default
 
-// Module 19560 (ConjurePublishChangesSheet)
+// Module 19575 (ConjurePublishChangesSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -13,19 +13,19 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834
 import Text_Text from "Text/Text" /* 5925 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
 import ImageIcon from "ImageIcon" /* 6977 */;
-import TagIcon from "TagIcon" /* 9063 */;
-import ShieldIcon from "ShieldIcon" /* 11332 */;
-import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12849 */;
-import ImageTextIcon from "ImageTextIcon" /* 18077 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 19544 */;
+import TagIcon from "TagIcon" /* 9065 */;
+import ShieldIcon from "ShieldIcon" /* 11335 */;
+import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12857 */;
+import ImageTextIcon from "ImageTextIcon" /* 18089 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19561 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import react from "react" /* 19 */;
+import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c4, c5, closure_2, group;
+let _require, c0, c1, group, importDefault;
 
 let metroImportDefault;
 let metroRequire;
@@ -72,6 +72,7 @@ function closeSheet() {
   obj = ActionSheetActionCreatorsDefault;
   obj.hideActionSheet(showConjurePublishSheet.CONJURE_PUBLISH_CHANGES_SHEET_KEY);
 }
+let react = react_mod;
 const View = react_native.View;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 let obj = { name: TagIcon.TagIcon, description: CircleInformationIcon.CircleInformationIcon, icon: ImageIcon.ImageIcon, cover: ImageTextIcon.ImageTextIcon, permission: ShieldIcon.ShieldIcon };
@@ -131,9 +132,9 @@ const result = size.fileFinishedImporting("modules/conjure/publish/native/Conjur
 
 export default function ConjurePublishChangesSheet(projectId) {
   let Button;
-  let closure_0;
+  let closure_1;
+  let closure_4;
   let closure_6;
-  let closure_7;
   let intl2;
   let intl3;
   let intl4;
@@ -148,35 +149,20 @@ export default function ConjurePublishChangesSheet(projectId) {
   let obj6;
   let obj8;
   let onLayout;
-  let publishOptions;
   let ref;
   let summaryItems;
   let tmp18Result;
+  _require = projectId;
   obj = function _handlePublish() {
     obj = _asyncToGenerator(async (arg0, value) => {
-      let c0;
-      let c1;
       let pendingBotPermissions;
-      let setState;
-      function allowBotPermissions(id, pendingBotPermissions) {
-        const f149489 = (arg0, arg1) => {
-          const timeout = setTimeout(() => {
-            const error = new Error("Timed out allowing bot permissions");
-            return closure_0(error);
-          }, 20000);
-        };
-        items = [, ];
-        obj = viewMounts(closure_1_2[15]);
-        items[0] = obj.approveConjureBotPermissions(id, pendingBotPermissions);
-        items[1] = new Promise(f149489);
-        new Promise(f149489);
-        const raceResult = race(items);
-        return raceResult.finally(() => clearTimeout(closure_0));
-      }
-      if (c5 === 2) {
-        c5 = 3;
+      let removedAppChannelIds;
+      let v3;
+      let viewPlacement;
+      if (c0 === 2) {
+        c0 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
+      } else if (tmp2 === 3) {
         if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
@@ -186,144 +172,56 @@ export default function ConjurePublishChangesSheet(projectId) {
           return { value: "JSON", done: null };
         }
       } else {
-        let c3;
         try {
-          let removedAppChannelIds;
-          c5 = 2;
-          if (0 === c4) {
+          c0 = 2;
+          if (0 === c1) {
             if (arg0 === 1) {
-              c5 = 3;
+              c0 = 3;
               throw value;
             } else if (arg0 === 2) {
-              c5 = 3;
+              c0 = 3;
               const obj3 = { value, done: true };
               return obj3;
             } else {
-              let viewMounts;
-              removedAppChannelIds = undefined;
-              const tmp72 = disabled;
-              if (!tmp72) {
-                const usePublishReviewStatus6 = setState(closure_2[17]).usePublishReviewStatus;
-                if (null == usePublishReviewStatus6.getState()[projectId]) {
-                  const usePublishReviewStatus7 = setState(closure_2[17]).usePublishReviewStatus;
-                  const obj4 = {};
-                  obj4[projectId] = "starting";
-                  usePublishReviewStatus7.setState(obj4);
-                  closure_1_13();
-                  ({ pendingBotPermissions, viewPlacement: c0, removedAppChannelIds: c1 } = conjurePublishChanges);
-                  c3 = 2;
-                  if (null != pendingBotPermissions) {
-                    c3 = 3;
-                    setState = allowBotPermissions(projectId, pendingBotPermissions);
-                    c4 = 4;
-                    c5 = 1;
-                    const obj5 = { value: setState, done: false };
+              const tmp16 = disabled;
+              if (!tmp16) {
+                const usePublishReviewStatus = c0(closure_1_2[16]).usePublishReviewStatus;
+                if (null == usePublishReviewStatus.getState()[closure_2_2]) {
+                  const tmp4Result = c0(closure_1_2[21]);
+                  if (!tmp4Result.isConjurePublishStarting(tmp6)) {
+                    closure_1_13();
+                    ({ pendingBotPermissions, viewPlacement, removedAppChannelIds } = conjurePublishChanges);
+                    const obj4 = { pendingBotPermissions, viewPlacement, removedAppChannelIds };
+                    c1 = 1;
+                    const tmp4Result2 = c0(closure_1_2[21]);
+                    c0 = 1;
+                    const obj5 = { value: tmp4Result2.publishConjureChanges(closure_2_0, obj4), done: false };
                     return obj5;
-                  } else {
-                    const tmp51 = setState(closure_2[20]);
-                    setState = closure_129_2;
-                    let tmp55;
-                    const runConjurePublishAction = tmp51.runConjurePublishAction;
-                    if (null != viewMounts) {
-                      const obj6 = { viewMounts, removedAppChannelIds };
-                      tmp55 = obj6;
-                    }
-                    setState = runConjurePublishAction(tmp52, tmp53, setState, tmp55);
-                    c4 = 5;
-                    c5 = 1;
-                    const obj7 = { value: setState, done: false };
-                    return obj7;
                   }
                 }
               }
             }
-          } else if (1 === c4) {
-            c3 = 0;
-            const usePublishReviewStatus5 = setState(closure_2[17]).usePublishReviewStatus;
-            const obj8 = {};
-            obj8[closure_129_1] = undefined;
-            setState = usePublishReviewStatus5.setState(obj8);
-            throw closure_2;
-          } else {
-            if (2 === c4) {
-              c3 = 1;
-              const platform2 = closure_129_2.platform;
-              setState = platform2.showError;
-              const intl2 = setState(closure_2[10]).intl;
-              setState(intl2.string(removedAppChannelIds(closure_2[11]).gMWZeG));
-            } else if (3 === c4) {
-              const platform = closure_129_2.platform;
-              const showError = platform.showError;
-              const intl = setState(closure_2[10]).intl;
-              showError(intl.string(removedAppChannelIds(closure_2[11])["Cf+Xxg"]));
-              c3 = 0;
-              const usePublishReviewStatus3 = setState(closure_2[17]).usePublishReviewStatus;
-              const obj9 = {};
-              obj9[closure_129_1] = undefined;
-              setState = usePublishReviewStatus3.setState(obj9);
-              c5 = 3;
-              const obj10 = { value: undefined, done: true };
-              return obj10;
-            } else if (4 === c4) {
-              if (arg0 === 1) {
-                c5 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c3 = 0;
-                const usePublishReviewStatus2 = setState(closure_2[17]).usePublishReviewStatus;
-                const obj11 = {};
-                obj11[closure_129_1] = undefined;
-                usePublishReviewStatus2.setState(obj11);
-                c5 = 3;
-                const obj12 = { value, done: true };
-                return obj12;
-              } else {
-                c3 = 2;
-              }
-            } else if (arg0 === 1) {
-              c5 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c3 = 0;
-              const usePublishReviewStatus = setState(closure_2[17]).usePublishReviewStatus;
-              obj = {};
-              obj[closure_129_1] = undefined;
-              usePublishReviewStatus.setState(obj);
-              c5 = 3;
-              const obj13 = { value, done: true };
-              return obj13;
-            } else {
-              c3 = 1;
-            }
-            c3 = 0;
-            const usePublishReviewStatus4 = setState(closure_2[17]).usePublishReviewStatus;
-            setState = usePublishReviewStatus4.setState;
-            const obj14 = {};
-            obj14[closure_129_1] = undefined;
-            setState(obj14);
+          } else if (arg0 === 1) {
+            c0 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c0 = 3;
+            obj = { value, done: true };
+            return obj;
           }
-          c5 = 3;
+          c0 = 3;
           return { value: "JSON", done: null };
-        } catch (tmp65) {
-          closure_2 = tmp65;
-          if (0 === c3) {
-            c5 = 3;
-            throw tmp65;
-          } else if (1 === c3) {
-            c4 = 1;
-          } else if (2 === c3) {
-            c4 = 2;
-          } else {
-            c4 = 3;
-          }
+        } catch (tmp12) {
+          c0 = 3;
+          throw tmp12;
         }
       }
     });
     return obj(...arguments);
   };
-  let tmp = projectId;
-  const tmp2 = publishOptions;
-  const tmp3 = projectId(publishOptions[18])();
+  let tmp = importDefault;
+  const tmp2 = projectId;
+  const tmp3 = require("useMeasuredLayout")();
   const height = tmp3.height;
   let num = 0;
   ({ ref, onLayout } = tmp3);
@@ -331,39 +229,36 @@ export default function ConjurePublishChangesSheet(projectId) {
   if (undefined !== height) {
     num = height;
   }
-  const tmp4Result = tmp4(num);
+  let tmp4Result = tmp4(num);
+  const tmp6 = _require;
   obj = require("useToken");
   const token = obj.useToken(tmp(tmp2[13]).colors.MOBILE_FLOATING_ACCESSORY_BACKGROUND);
   let tmp8 = closure_10();
-  _require = tmp8;
-  let intl = require("intl").intl;
+  importDefault = tmp8;
+  const intl = require("intl").intl;
   const stringResult = intl.string(tmp(tmp2[11]).oJcffl);
   projectId = projectId.projectId;
-  publishOptions = projectId.publishOptions;
-  const entryPoint = projectId.entryPoint;
-  const tmp10 = tmp(tmp2[20])(projectId, publishOptions);
+  const tmp10 = tmp(tmp2[19])(projectId, projectId.publishOptions);
   let obj2 = require("conjurePublishChanges");
   const conjurePublishChanges = obj2.useConjurePublishChanges(projectId);
-  let closure_5 = tmp12;
+  const tmp12 = null != tmp10 && conjurePublishChanges.listed;
+  react = tmp12;
   items = [tmp12];
-  const effect = conjurePublishChanges.useEffect(() => {
-    const tmp = closure_5;
+  const effect = react.useEffect(() => {
+    const tmp = closure_4;
     if (!tmp) {
       obj = ActionSheetActionCreatorsDefault;
       obj.hideActionSheet(showConjurePublishSheet.CONJURE_PUBLISH_CHANGES_SHEET_KEY);
     }
   }, items);
-  if (null != tmp10 && conjurePublishChanges.listed) {
-    ({ changes: closure_6, summaryItems, appChannelsLimitCaption: closure_7 } = conjurePublishChanges);
-    const tmp6Result = require("showConjurePublishSheet");
+  if (tmp12) {
+    ({ changes: View, summaryItems, appChannelsLimitCaption: closure_6 } = conjurePublishChanges);
+    const tmp6Result = tmp6(tmp2[16]);
     const hasReviewableChangesResult = tmp6Result.hasReviewableChanges(conjurePublishChanges);
     let tmp16 = hasReviewableChangesResult;
     if (!tmp16) {
-      let tmp17 = "up_to_date" !== tmp10.state;
-      if (tmp17) {
-        tmp17 = "auto_synced" !== tmp10.state;
-      }
-      tmp16 = tmp17;
+      tmp16 = "up_to_date" !== tmp10.state && "auto_synced" !== tmp10.state;
+      const tmp17 = "up_to_date" !== tmp10.state && "auto_synced" !== tmp10.state;
     }
     const disabled = tmp10.disabled;
     let obj3 = { pointerEvents: "none", colors: items1, style: tmp4Result.fade };
@@ -374,15 +269,15 @@ export default function ConjurePublishChangesSheet(projectId) {
     items1[0] = alphaResult.hex();
     items1[1] = token;
     const items2 = [closure_6(tmpResult, obj3), ];
-    let obj4 = { bottom: true, style: tmp4Result.footer, children: tmp20(tmp19, obj6) };
-    obj6 = { ref, onLayout, children: tmp20(Button, obj8) };
+    let obj4 = { bottom: true, style: tmp4Result.footer, children: closure_6(View, obj6) };
+    obj6 = { ref, onLayout, children: closure_6(Button, obj8) };
     const SafeAreaPaddingView = tmp6(tmp2[24]).SafeAreaPaddingView;
     let str3 = "secondary";
     Button = tmp6(tmp2[25]).Button;
     if (tmp16) {
       str3 = "primary";
     }
-    let obj7 = { pointerEvents: "box-none", children: items2 };
+    const obj7 = { pointerEvents: "box-none", children: items2 };
     obj8 = {
       variant: str3,
       text: intl2.string(tmp(tmp2[11]).OHxDZh),
@@ -393,16 +288,16 @@ export default function ConjurePublishChangesSheet(projectId) {
     };
     intl2 = tmp6(tmp2[10]).intl;
     items2[1] = closure_6(SafeAreaPaddingView, obj4);
-    let obj9 = { startExpanded: true, header: tmp20(tmp6(tmp2[27]).BottomSheetTitleHeader, obj10), dismissAccessibilityLabel: stringResult, footer: tmp18Result, children: tmp18(tmp19, obj11) };
-    tmp18Result = closure_7(closure_5, obj7);
+    const obj9 = { startExpanded: true, header: closure_6(tmp6(tmp2[27]).BottomSheetTitleHeader, obj10), dismissAccessibilityLabel: stringResult, footer: tmp18Result, children: disabled(View, obj11) };
+    tmp18Result = disabled(View, obj7);
     const ActionSheet = tmp6(tmp2[26]).ActionSheet;
+    let tmp20Result = null;
     obj10 = { title: stringResult };
     obj11 = { style: tmp4Result.content, children: items3 };
-    let tmp20Result = null;
     if (!hasReviewableChangesResult) {
       tmp20Result = null;
       if (!(summaryItems.length > 0 || conjurePublishChanges.summaryLoading)) {
-        let obj12 = { variant: "body-md/normal", color: "text-subtle", children: intl3.string(tmp(tmp2[11]).zujdWF) };
+        const obj12 = { variant: "body-md/normal", color: "text-subtle", children: intl3.string(tmp(tmp2[11]).zujdWF) };
         const Text = tmp6(tmp2[14]).Text;
         intl3 = tmp6(tmp2[10]).intl;
         tmp20Result = tmp20(Text, obj12);
@@ -411,18 +306,18 @@ export default function ConjurePublishChangesSheet(projectId) {
     items3 = [tmp20Result, , ];
     let tmp18Result2 = null;
     if (summaryItems.length > 0 || conjurePublishChanges.summaryLoading) {
-      let obj13 = { style: tmp8.section, children: items4 };
-      let obj14 = { variant: "body-sm/medium", color: "text-subtle", children: intl4.string(tmp(tmp2[11]).wwaNfN) };
+      const obj13 = { style: tmp8.section, children: items4 };
+      const obj14 = { variant: "body-sm/medium", color: "text-subtle", children: intl4.string(tmp(tmp2[11]).wwaNfN) };
       let Heading = tmp6(tmp2[14]).Heading;
       intl4 = tmp6(tmp2[10]).intl;
-      items4 = [tmp20(Heading, obj14), ];
+      items4 = [closure_6(Heading, obj14), ];
       const obj15 = { style: items5, children: mapped };
       items5 = [, ];
       ({ rows: arr6[0], summary: arr6[1] } = tmp8);
       if (summaryItems.length > 0) {
         mapped = summaryItems.map((children, index) => {
           obj = { variant: "body-md/normal", color: "text-default", children };
-          return closure_6(closure_0(publishOptions[14]).Text, obj, index);
+          return closure_6(projectId(projectId[14]).Text, obj, index);
         });
       } else {
         const obj16 = { variant: "body-sm/normal", color: "text-subtle", accessibilityLiveRegion: "polite", children: intl5.string(tmp(tmp2[11]).aXnW9Z) };
@@ -430,24 +325,24 @@ export default function ConjurePublishChangesSheet(projectId) {
         intl5 = tmp6(tmp2[10]).intl;
         mapped = tmp20(Text2, obj16);
       }
-      items4[1] = closure_6(closure_5, obj15);
+      items4[1] = closure_6(View, obj15);
       tmp18Result2 = tmp18(tmp19, obj13);
     }
     items3[1] = tmp18Result2;
-    items3[2] = obj.map((group) => {
+    items3[2] = items.map((group) => {
       let color;
       let label;
       group = group.group;
       ({ label, color } = group);
-      const found = closure_6.filter((group) => group.group === group);
+      const found = View.filter((group) => group.group === group);
       let tmp = null;
       if (0 !== found.length) {
-        const obj2 = { style: closure_0.section, children: items };
+        const obj2 = { style: closure_1.section, children: items };
         const obj3 = { variant: "body-sm/medium", color, children: label() };
         const Heading = Text_Text.Heading;
         items = [metroRequire(Heading, obj3), , ];
         const obj4 = {
-          style: closure_0.rows,
+          style: closure_1.rows,
           children: found.map((change) => {
               obj = { change };
               return closure_1_6(closure_1_12, obj, change.key);
@@ -461,7 +356,7 @@ export default function ConjurePublishChangesSheet(projectId) {
         const tmp8 = require;
         if ("cant_add" === group) {
           tmp7Result = null;
-          if (null != closure_7) {
+          if (null != closure_6) {
             obj = { variant: "body-xs/normal", color: "text-feedback-warning", children: tmp2 };
             tmp7Result = tmp7(tmp8(5925).Text, obj);
           }

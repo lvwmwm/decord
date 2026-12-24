@@ -1,14 +1,14 @@
-// Module ID: 19338
-// Function ID: 19339
+// Module ID: 19351
+// Function ID: 19352
 // Name: ForYouEmptyState
-// Dependencies: [19, 17, 21, 5398, 19339, 5925, 1114, 2]
+// Dependencies: [19, 17, 21, 5398, 19352, 5925, 1114, 2]
 // Exports: ForYouEmptyState
 
-// Module 19338 (ForYouEmptyState)
+// Module 19351 (ForYouEmptyState)
 import react_native from "react-native" /* 17 */;
 import intl3 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import MailboxSpotIllustration from "MailboxSpotIllustration" /* 19339 */;
+import MailboxSpotIllustration from "MailboxSpotIllustration" /* 19352 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

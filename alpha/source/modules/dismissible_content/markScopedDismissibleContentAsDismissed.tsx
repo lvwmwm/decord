@@ -1,12 +1,12 @@
-// Module ID: 9918
-// Function ID: 9919
+// Module ID: 9921
+// Function ID: 9922
 // Name: markScopedDismissibleContentAsDismissed
-// Dependencies: [7930, 5235, 2]
+// Dependencies: [7931, 5235, 2]
 // Exports: markScopedDismissibleContentAsDismissed
 
-// Module 9918 (markScopedDismissibleContentAsDismissed)
+// Module 9921 (markScopedDismissibleContentAsDismissed)
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5235 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7930 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/dismissible_content/markScopedDismissibleContentAsDismissed.tsx");

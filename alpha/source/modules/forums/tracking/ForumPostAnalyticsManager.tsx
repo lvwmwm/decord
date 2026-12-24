@@ -1,11 +1,11 @@
-// Module ID: 8461
-// Function ID: 8462
+// Module ID: 8463
+// Function ID: 8464
 // Name: ForumPostAnalyticsManager
-// Dependencies: [6330, 502, 5250, 7785, 11, 8462, 2]
+// Dependencies: [6330, 502, 5250, 7785, 11, 8464, 2]
 
-// Module 8461 (ForumPostAnalyticsManager)
+// Module 8463 (ForumPostAnalyticsManager)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import ForumUtils from "ForumUtils" /* 8462 */;
+import ForumUtils from "ForumUtils" /* 8464 */;
 import ActiveThreadsStore from "ActiveThreadsStore" /* 6330 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

@@ -1,17 +1,17 @@
-// Module ID: 15882
-// Function ID: 15883
+// Module ID: 15893
+// Function ID: 15894
 // Name: GameOrganizationActionCreators
-// Dependencies: [5, 2151, 1071, 12014, 12265, 572, 1289, 12012, 6078, 2]
+// Dependencies: [5, 2151, 1071, 12017, 12271, 572, 1289, 12015, 6078, 2]
 // Exports: fetchGameOrganization, fetchLinkableGameOrganizations, linkGameOrganization, unlinkGameOrganization
 
-// Module 15882 (GameOrganizationActionCreators)
+// Module 15893 (GameOrganizationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationRecord from "ApplicationRecord" /* 2151 */;
-import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12014 */;
-import GameOrganizationGameStore from "GameOrganizationGameStore" /* 12265 */;
+import GameOrganizationApplicationConfigStore from "GameOrganizationApplicationConfigStore" /* 12017 */;
+import GameOrganizationGameStore from "GameOrganizationGameStore" /* 12271 */;
 import size from "module_2" /* 2 */;
 
 let application, channel_link_options, closure_3, gameOrganization, game_organization_id, guild_id;
@@ -249,7 +249,7 @@ obj = function _linkGameOrganization() {
               body = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -354,52 +354,56 @@ obj = function _unlinkGameOrganization() {
             ({ gameOrganizationId: c0, applicationId: c1 } = closure_0);
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
-        } else if (1 === c5) {
-          if (arg0 === 1) {
+        } else {
+          let self;
+          if (1 === c5) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              const obj4 = { value, done: true };
+              return obj4;
+            } else {
+              c4 = 1;
+              const HTTP = closure_130_0(closure_130_2[6]).HTTP;
+              const request = { url: closure_130_5.GAME_ORGANIZATION_LINK(c0), query: obj5, rejectWithError: true };
+              const del = HTTP.del;
+              obj5 = { application_id };
+              self = del(request);
+              c5 = 3;
+              c6 = 1;
+              const obj6 = { value: self, done: false };
+              return obj6;
+            }
+          } else if (2 === c5) {
+            c4 = 0;
+            closure_2 = closure_3;
+            self = this;
+            const self2 = this;
+            const aPIError = new closure_130_0(closure_130_2[8]).APIError(closure_2);
+            throw aPIError;
+          } else if (arg0 === 1) {
             c6 = 3;
             throw value;
           } else if (arg0 === 2) {
+            c4 = 0;
             c6 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
+            obj = { value, done: true };
+            return obj;
           } else {
-            c4 = 1;
-            const HTTP = closure_130_0(closure_130_2[6]).HTTP;
-            const request = { url: closure_130_5.GAME_ORGANIZATION_LINK(c0), query: obj5, rejectWithError: true };
-            const del = HTTP.del;
-            obj5 = { application_id };
-            c5 = 3;
-            c6 = 1;
-            const obj6 = { value: del(request), done: false };
-            return obj6;
+            c4 = 0;
+            c6 = 3;
+            return { value: "JSON", done: null };
           }
-        } else if (2 === c5) {
-          c4 = 0;
-          closure_2 = closure_3;
-          const self2 = this;
-          const self = this;
-          const aPIError = new closure_130_0(closure_130_2[8]).APIError(closure_2);
-          throw aPIError;
-        } else if (arg0 === 1) {
-          c6 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c4 = 0;
-          c6 = 3;
-          obj = { value, done: true };
-          return obj;
-        } else {
-          c4 = 0;
-          c6 = 3;
-          return { value: "JSON", done: null };
         }
-      } catch (tmp15) {
-        closure_3 = tmp15;
+      } catch (tmp22) {
+        closure_3 = tmp22;
         if (0 === c4) {
           c6 = 3;
-          throw tmp15;
+          throw tmp22;
         } else {
           c5 = 2;
         }

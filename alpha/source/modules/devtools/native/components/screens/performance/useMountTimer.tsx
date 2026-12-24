@@ -1,10 +1,10 @@
-// Module ID: 18379
-// Function ID: 18380
+// Module ID: 18391
+// Function ID: 18392
 // Name: useMountTimer
 // Dependencies: [32, 19, 2]
 // Exports: default
 
-// Module 18379 (useMountTimer)
+// Module 18391 (useMountTimer)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

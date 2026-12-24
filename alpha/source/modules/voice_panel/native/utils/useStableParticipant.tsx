@@ -1,15 +1,15 @@
-// Module ID: 20478
-// Function ID: 20479
+// Module ID: 20492
+// Function ID: 20493
 // Name: useStableParticipant
-// Dependencies: [5578, 502, 2140, 1392, 5592, 558, 504, 6021, 10132, 12118, 2]
+// Dependencies: [5578, 502, 2140, 1392, 5592, 558, 504, 6021, 10135, 12122, 2]
 // Exports: default, isStableActivityParticipant, isStableParticipantWithUser, isStableStreamParticipant, isStableUserParticipant, stableParticipantHasVideo
 
-// Module 20478 (useStableParticipant)
+// Module 20492 (useStableParticipant)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import CallConstants from "CallConstants" /* 5592 */;
 import NicknameUtils from "NicknameUtils" /* 6021 */;
-import useAvatarDecoration from "useAvatarDecoration" /* 10132 */;
-import participantHasVideoDefault from "participantHasVideo" /* 12118 */;
+import useAvatarDecoration from "useAvatarDecoration" /* 10135 */;
+import participantHasVideoDefault from "participantHasVideo" /* 12122 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
@@ -57,7 +57,7 @@ export default function useStableParticipant(id, arg1, arg2) {
         const user = UserStore.getUser(tmp);
         if (null != user) {
           const id3 = user.id;
-          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: obj5.getName(closure_2, tmp3, user), userAvatarDecoration: obj6.getAvatarDecoration(user, closure_2), streamId: "String", ringing: null, hasVideo: "Italy", isSelf: id3 === id1 };
+          const obj3 = { type: ParticipantTypes.USER, id, user, selfVideo: false, canRenderVideo: false, userNick: obj5.getName(closure_2, tmp3, user), userAvatarDecoration: obj6.getAvatarDecoration(user, closure_2), streamId: "String", ringing: null, hasVideo: "APPLE_PURCHASES_FETCH_START", isSelf: id3 === id1 };
           id1 = AuthenticationStore.getId();
           obj5 = NicknameUtils;
           obj6 = useAvatarDecoration;

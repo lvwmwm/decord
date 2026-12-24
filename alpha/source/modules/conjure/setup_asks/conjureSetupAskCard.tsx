@@ -1,13 +1,13 @@
-// Module ID: 19679
-// Function ID: 19680
+// Module ID: 19693
+// Function ID: 19694
 // Name: conjureSetupAskCard
-// Dependencies: [19, 8050, 1114, 4499, 19617, 504, 19615, 19614, 19613, 11249, 2]
+// Dependencies: [19, 8052, 1114, 4499, 19631, 504, 19629, 19628, 19627, 11252, 2]
 // Exports: useConjureSetupAskCard
 
-// Module 19679 (conjureSetupAskCard)
-import conjureSettingsAsks from "conjureSettingsAsks" /* 19615 */;
+// Module 19693 (conjureSetupAskCard)
+import conjureSettingsAsks from "conjureSettingsAsks" /* 19629 */;
 import react from "react" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 8050 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 8052 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -91,7 +91,7 @@ export function useConjureSetupAskCard(projectId, merged) {
   const tmp2Result3 = require("conjureSetupAsk");
   const conjureSetupAskStateResult = tmp2Result3.conjureSetupAskState(obj5.ask, stateFromStores);
   let str = obj5.transitionId;
-  const useSecretRequestStatusChanged = tmp2(19613).useSecretRequestStatusChanged;
+  const useSecretRequestStatusChanged = tmp2(19627).useSecretRequestStatusChanged;
   require("ConjureSecretRequestState");
   if (str == null) {
     str = "";
@@ -128,7 +128,7 @@ export function useConjureSetupAskCard(projectId, merged) {
     flag = 1 === length;
   }
   if (flag) {
-    flag = keys[0] === tmp2(11249).CONJURE_OVERLAY_GAMES_SETTING_KEY;
+    flag = keys[0] === tmp2(11252).CONJURE_OVERLAY_GAMES_SETTING_KEY;
   }
   const obj7 = { state: conjureSetupAskStateResult, copy: obj9, awaiting: obj5.awaiting, note, tags: null, summary: null, editForm: obj10, entering: secretRequestStatusChanged, transitionId: obj5.transitionId, markSaved: callback };
   obj9 = { title: intl2.string(tmp10(4499)["jZjP+I"]), open: intl3.string(tmp10(4499).d49riY), saved: intl4.string(tmp10(4499).AxBLLy), canceled: intl5.string(tmp10(4499)["XXvWV+"]), superseded: intl6.string(tmp10(4499)["+uXDk+"]) };

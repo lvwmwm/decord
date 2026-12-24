@@ -1,10 +1,10 @@
-// Module ID: 11268
-// Function ID: 11269
+// Module ID: 11271
+// Function ID: 11272
 // Name: ConjureHistoryFormat
 // Dependencies: [6349, 5223, 1114, 4499, 2]
 // Exports: backupRow, formatAuthoredAt, formatHistoryDateTime, formatHistoryTime, groupHistoryByDay, historyDatabaseTitle, historyEnvironmentLabel, historyPreviewSha, historyRewindCopy, matchingPreviewBackup, namedVersionTitle, parseTimestampMs, versionTitle, visibleBackups
 
-// Module 11268 (ConjureHistoryFormat)
+// Module 11271 (ConjureHistoryFormat)
 import intl8 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import DateUtils from "DateUtils" /* 5223 */;

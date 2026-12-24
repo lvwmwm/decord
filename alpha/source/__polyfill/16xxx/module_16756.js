@@ -1,7 +1,17 @@
 // Module ID: 16756
 // Function ID: 16757
-// Dependencies: []
+// Dependencies: [16731]
 
 // Module 16756
+import _mod16731 from "module_16731" /* 16731 */;
 
-export default ["constructor", "hasOwnProperty", "isPrototypeOf", "propertyIsEnumerable", "toLocaleString", "toString", "valueOf"];
+let fn;
+if (_mod16731) {
+  fn = call.bind(call);
+} else {
+  fn = function() {
+    return call(...arguments);
+  };
+}
+
+export default fn;

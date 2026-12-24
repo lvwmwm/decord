@@ -1,17 +1,17 @@
-// Module ID: 11358
-// Function ID: 11359
+// Module ID: 11361
+// Function ID: 11362
 // Name: ChannelContainer
-// Dependencies: [19, 17, 5331, 5250, 5302, 1071, 5245, 21, 5398, 5547, 11359, 504, 10158, 6066, 7930, 5234, 12078, 12079, 12099, 2]
+// Dependencies: [19, 17, 5331, 5250, 5302, 1071, 5245, 21, 5398, 5547, 11362, 504, 10161, 6066, 7931, 5234, 12082, 12083, 12103, 2]
 // Exports: ChannelContainer
 
-// Module 11358 (ChannelContainer)
+// Module 11361 (ChannelContainer)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import useChatLayoutDefault from "useChatLayout" /* 5547 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7930 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
 import react_mod from "react" /* 19 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -26,8 +26,8 @@ let c10;
 let tmp;
 let tmp2;
 let unpackModuleId;
-const NotificationsDefault = tmp2(11359);
-const useChannelStylesShared = tmp(12078);
+const NotificationsDefault = tmp2(11362);
+const useChannelStylesShared = tmp(12082);
 function NotificationsContainer() {
   let tmp4 = null;
   const tmp = closure_12();
@@ -79,7 +79,7 @@ export function ChannelContainer(children) {
   let voiceChannelId = stateFromStoresObject.voiceChannelId;
   let tmp5 = !isStageChannel;
   if (isStageChannel) {
-    tmp5 = channelId(10158)(voiceChannelId);
+    tmp5 = channelId(10161)(voiceChannelId);
   }
   const items1 = [LurkingStore];
   let isPrivateResult = null != channel;
@@ -128,13 +128,13 @@ export function ChannelContainer(children) {
     tmp15 = null;
     if (stateFromStores) {
       const obj4 = { channel };
-      tmp15 = closure_10(tmp4(12079), obj4);
+      tmp15 = closure_10(tmp4(12083), obj4);
     }
   }
   items3 = [tmp15, children, ];
   if (tmp5) {
     const obj5 = { style: channelStyles.callPTTButton };
-    tmp5 = closure_10(tmp4(12099), obj5);
+    tmp5 = closure_10(tmp4(12103), obj5);
   }
   items3[2] = tmp5;
   items4 = [closure_11(closure_4, obj3), closure_10(NotificationsContainer, {})];

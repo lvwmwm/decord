@@ -1,10 +1,10 @@
-// Module ID: 14791
-// Function ID: 14792
+// Module ID: 14801
+// Function ID: 14802
 // Name: useVoiceStateForRemoteSession
 // Dependencies: [502, 5590, 5588, 504, 2]
 // Exports: default
 
-// Module 14791 (useVoiceStateForRemoteSession)
+// Module 14801 (useVoiceStateForRemoteSession)
 import get_initialized from "get initialized" /* 504 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import VoiceStateStore from "VoiceStateStore" /* 5590 */;

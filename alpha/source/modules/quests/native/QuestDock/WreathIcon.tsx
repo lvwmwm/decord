@@ -1,14 +1,14 @@
-// Module ID: 17677
-// Function ID: 17678
+// Module ID: 17689
+// Function ID: 17690
 // Name: WreathIcon
-// Dependencies: [19, 21, 575, 6120, 17678, 2]
+// Dependencies: [19, 21, 575, 6120, 17690, 2]
 // Exports: default
 
-// Module 17677 (WreathIcon)
+// Module 17689 (WreathIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6120 */;
-import AssetRegistry from "AssetRegistry" /* 17678 */;
+import AssetRegistry from "AssetRegistry" /* 17690 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

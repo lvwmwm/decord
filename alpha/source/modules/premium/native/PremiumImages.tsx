@@ -1,10 +1,9 @@
-// Module ID: 10352
-// Function ID: 10353
+// Module ID: 10355
+// Function ID: 10356
 // Name: PremiumImages
-// Dependencies: [10353, 10354, 10355, 10356, 10357, 10358, 10359, 10360, 10361, 10362, 10363, 10364, 10365, 10366, 10367, 10368, 10369, 10370, 10371, 10372, 10373, 10374, 10375, 10376, 10377, 10378, 10379, 10380, 10381, 10382, 10383, 10384, 10385, 10386, 10387, 10388, 10389, 10390, 10391, 10392, 10393, 10394, 10395, 10396, 10397, 10398, 10399, 10400, 10401, 10402, 10403, 10404, 10405, 10406, 10407, 10408, 10409, 10410, 10411, 10412, 10413, 10414, 10415, 10416, 10417, 10418, 10419, 10420, 10421, 10422, 10423, 10424, 10425, 10426, 10427, 10428, 10429, 10430, 10431, 10432, 10433, 10434, 10435, 10436, 10437, 10438, 10439, 10440, 2]
+// Dependencies: [10356, 10357, 10358, 10359, 10360, 10361, 10362, 10363, 10364, 10365, 10366, 10367, 10368, 10369, 10370, 10371, 10372, 10373, 10374, 10375, 10376, 10377, 10378, 10379, 10380, 10381, 10382, 10383, 10384, 10385, 10386, 10387, 10388, 10389, 10390, 10391, 10392, 10393, 10394, 10395, 10396, 10397, 10398, 10399, 10400, 10401, 10402, 10403, 10404, 10405, 10406, 10407, 10408, 10409, 10410, 10411, 10412, 10413, 10414, 10415, 10416, 10417, 10418, 10419, 10420, 10421, 10422, 10423, 10424, 10425, 10426, 10427, 10428, 10429, 10430, 10431, 10432, 10433, 10434, 10435, 10436, 10437, 10438, 10439, 10440, 10441, 10442, 10443, 2]
 
-// Module 10352 (PremiumImages)
-import _modDef10356 from "module_10356" /* 10356 */;
+// Module 10355 (PremiumImages)
 import _modDef10359 from "module_10359" /* 10359 */;
 import _modDef10362 from "module_10362" /* 10362 */;
 import _modDef10365 from "module_10365" /* 10365 */;
@@ -33,9 +32,9 @@ import _modDef10431 from "module_10431" /* 10431 */;
 import _modDef10434 from "module_10434" /* 10434 */;
 import _modDef10437 from "module_10437" /* 10437 */;
 import _modDef10440 from "module_10440" /* 10440 */;
-import PremiumImage_mod from "PremiumImage" /* 10353 */;
+import _modDef10443 from "module_10443" /* 10443 */;
+import PremiumImage_mod from "PremiumImage" /* 10356 */;
 import "AssetRegistry";
-import "module_10355";
 import "module_10358";
 import "module_10361";
 import "module_10364";
@@ -63,8 +62,9 @@ import "module_10427";
 import "module_10430";
 import "module_10433";
 import "module_10436";
-import AssetRegistry_mod from "AssetRegistry" /* 10438 */;
-import metadata_mod from "module_10439" /* 10439 */;
+import "module_10439";
+import AssetRegistry_mod from "AssetRegistry" /* 10441 */;
+import metadata_mod from "module_10442" /* 10442 */;
 import size from "module_2" /* 2 */;
 
 let AssetRegistry;
@@ -98,7 +98,7 @@ let remoteImage6;
 let remoteImage7;
 let remoteImage8;
 let remoteImage9;
-const obj = { boostActivated: remoteImage(AssetRegistry, metadata, _modDef10356, 277, 44), boostErrorHeaderBackground: remoteImage2(AssetRegistry, metadata, _modDef10359, 411, 134), boostHands: remoteImage3(AssetRegistry, metadata, _modDef10362, 140.5, 89.5), boostHeaderBackground: remoteImage4(AssetRegistry, metadata, _modDef10365, 411, 134), boostResubHeaderBackground: remoteImage5(AssetRegistry, metadata, _modDef10368, 411, 134), bundleActivatedDark: remoteImage6(AssetRegistry, metadata, _modDef10371, 302, 42), bundleActivatedLight: remoteImage7(AssetRegistry, metadata, _modDef10374, 302, 42), bundleBanner: remoteImage8(AssetRegistry, metadata, _modDef10377, 91, 90), bundleIcon: remoteImage9(AssetRegistry, metadata, _modDef10380, 52, 46), bundleLogo: remoteImage10(AssetRegistry, metadata, _modDef10383, 185, 32), bundleLogoBlack: remoteImage11(AssetRegistry, metadata, _modDef10386, 179, 32), errorHeaderBackground: remoteImage12(AssetRegistry, metadata, _modDef10389, 411, 134), resubHeaderBackground: remoteImage13(AssetRegistry, metadata, _modDef10392, 411, 134), tier0ActivatedDark: remoteImage14(AssetRegistry, metadata, _modDef10395, 278.5, 48), tier0ActivatedLight: remoteImage15(AssetRegistry, metadata, _modDef10398, 278.5, 48), tier0HeaderBackground: remoteImage16(AssetRegistry, metadata, _modDef10401, 411, 134), tier0Logo: remoteImage17(AssetRegistry, metadata, _modDef10404, 449.5, 245), tier0LogoBlack: remoteImage18(AssetRegistry, metadata, _modDef10407, 449.5, 245), tier0Wumpus: remoteImage19(AssetRegistry, metadata, _modDef10410, 88, 106), tier1HeaderBackground: remoteImage20(AssetRegistry, metadata, _modDef10413, 411, 134), tier1Logo: remoteImage21(AssetRegistry, metadata, _modDef10416, 179.5, 70), tier1LogoHorizontal: remoteImage22(AssetRegistry, metadata, _modDef10419, 155.5, 16), tier1LogoHorizontalBlack: remoteImage23(AssetRegistry, metadata, _modDef10422, 155, 16), tier1Wumpus: remoteImage24(AssetRegistry, metadata, _modDef10425, 87, 100), tier2ActivatedDark: remoteImage25(AssetRegistry, metadata, _modDef10428, 275, 42), tier2ActivatedLight: remoteImage26(AssetRegistry, metadata, _modDef10431, 279, 48), tier2HeaderBackground: remoteImage27(AssetRegistry, metadata, _modDef10434, 411, 134), tier2LogoBlack: remoteImage28(AssetRegistry, metadata, _modDef10437, 605.5, 244.5), tier2Wumpus: remoteImage29(AssetRegistry, metadata, _modDef10440, 106, 80) };
+const obj = { boostActivated: remoteImage(AssetRegistry, metadata, _modDef10359, 277, 44), boostErrorHeaderBackground: remoteImage2(AssetRegistry, metadata, _modDef10362, 411, 134), boostHands: remoteImage3(AssetRegistry, metadata, _modDef10365, 140.5, 89.5), boostHeaderBackground: remoteImage4(AssetRegistry, metadata, _modDef10368, 411, 134), boostResubHeaderBackground: remoteImage5(AssetRegistry, metadata, _modDef10371, 411, 134), bundleActivatedDark: remoteImage6(AssetRegistry, metadata, _modDef10374, 302, 42), bundleActivatedLight: remoteImage7(AssetRegistry, metadata, _modDef10377, 302, 42), bundleBanner: remoteImage8(AssetRegistry, metadata, _modDef10380, 91, 90), bundleIcon: remoteImage9(AssetRegistry, metadata, _modDef10383, 52, 46), bundleLogo: remoteImage10(AssetRegistry, metadata, _modDef10386, 185, 32), bundleLogoBlack: remoteImage11(AssetRegistry, metadata, _modDef10389, 179, 32), errorHeaderBackground: remoteImage12(AssetRegistry, metadata, _modDef10392, 411, 134), resubHeaderBackground: remoteImage13(AssetRegistry, metadata, _modDef10395, 411, 134), tier0ActivatedDark: remoteImage14(AssetRegistry, metadata, _modDef10398, 278.5, 48), tier0ActivatedLight: remoteImage15(AssetRegistry, metadata, _modDef10401, 278.5, 48), tier0HeaderBackground: remoteImage16(AssetRegistry, metadata, _modDef10404, 411, 134), tier0Logo: remoteImage17(AssetRegistry, metadata, _modDef10407, 449.5, 245), tier0LogoBlack: remoteImage18(AssetRegistry, metadata, _modDef10410, 449.5, 245), tier0Wumpus: remoteImage19(AssetRegistry, metadata, _modDef10413, 88, 106), tier1HeaderBackground: remoteImage20(AssetRegistry, metadata, _modDef10416, 411, 134), tier1Logo: remoteImage21(AssetRegistry, metadata, _modDef10419, 179.5, 70), tier1LogoHorizontal: remoteImage22(AssetRegistry, metadata, _modDef10422, 155.5, 16), tier1LogoHorizontalBlack: remoteImage23(AssetRegistry, metadata, _modDef10425, 155, 16), tier1Wumpus: remoteImage24(AssetRegistry, metadata, _modDef10428, 87, 100), tier2ActivatedDark: remoteImage25(AssetRegistry, metadata, _modDef10431, 275, 42), tier2ActivatedLight: remoteImage26(AssetRegistry, metadata, _modDef10434, 279, 48), tier2HeaderBackground: remoteImage27(AssetRegistry, metadata, _modDef10437, 411, 134), tier2LogoBlack: remoteImage28(AssetRegistry, metadata, _modDef10440, 605.5, 244.5), tier2Wumpus: remoteImage29(AssetRegistry, metadata, _modDef10443, 106, 80) };
 let PremiumImage = PremiumImage_mod;
 remoteImage = PremiumImage.remoteImage;
 PremiumImage = PremiumImage_mod;

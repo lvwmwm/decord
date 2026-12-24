@@ -1,13 +1,13 @@
-// Module ID: 11317
-// Function ID: 11318
+// Module ID: 11320
+// Function ID: 11321
 // Name: useConjureRemixFlow
-// Dependencies: [32, 5, 19, 5399, 502, 5262, 5552, 8049, 1114, 4499, 11020, 7984, 11036, 5490, 8017, 11318, 11325, 11326, 2]
+// Dependencies: [32, 5, 19, 5399, 502, 5262, 5552, 8051, 1114, 4499, 11023, 7986, 11039, 5490, 8019, 11321, 11328, 11329, 11323, 2]
 // Exports: default
 
-// Module 11317 (useConjureRemixFlow)
-import intl6 from "intl" /* 1114 */;
+// Module 11320 (useConjureRemixFlow)
+import intl7 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7984 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -15,44 +15,63 @@ import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjureRemixStore from "ConjureRemixStore" /* 8049 */;
+import ConjureRemixStore from "ConjureRemixStore" /* 8051 */;
 import size from "module_2" /* 2 */;
 
 let closure_3;
 
-function progressSubtitle(arg0, server) {
-  let stringResult;
-  if ("customize" === arg0) {
-    const intl3 = intl6.intl;
-    stringResult = intl3.string(_modDef4499.nPHAZU);
+function progressSubtitle(arg0, arg1, server) {
+  let stringResult1;
+  if ("convert" === arg0) {
+    let stringResult;
+    if (null == arg1) {
+      const intl6 = intl7.intl;
+      stringResult = intl6.string(_modDef4499["2TH5KD"]);
+    } else if (null != server) {
+      const intl5 = intl7.intl;
+      const obj2 = { server };
+      stringResult = intl5.formatToPlainString(_modDef4499["ic4+9u"], obj2);
+    } else {
+      const intl4 = intl7.intl;
+      stringResult = intl4.string(_modDef4499["5hZZcU"]);
+    }
+    stringResult1 = stringResult;
+  } else if ("customize" === arg0) {
+    const intl3 = intl7.intl;
+    stringResult1 = intl3.string(_modDef4499.nPHAZU);
   } else if (null != server) {
-    const intl2 = intl6.intl;
+    const intl2 = intl7.intl;
     obj = { server };
-    stringResult = intl2.formatToPlainString(_modDef4499["4PdfX/"], obj);
+    stringResult1 = intl2.formatToPlainString(_modDef4499["4PdfX/"], obj);
   } else {
-    const intl = intl6.intl;
-    stringResult = intl.string(_modDef4499.JdEug0);
+    const intl = intl7.intl;
+    stringResult1 = intl.string(_modDef4499.JdEug0);
   }
-  return stringResult;
+  return stringResult1;
 }
 function stepLabels(arg0, server, arg2) {
   let stringResult;
   let tmp7;
   let tmp9;
-  if ("customize" === arg0) {
-    const intl3 = intl6.intl;
+  if ("convert" === arg0) {
+    const intl4 = intl7.intl;
+    stringResult = intl4.string(_modDef4499.OiqZcK);
+    tmp7 = importDefault;
+    tmp9 = require;
+  } else if ("customize" === arg0) {
+    const intl3 = intl7.intl;
     stringResult = intl3.string(_modDef4499.f18FQe);
     tmp7 = importDefault;
     tmp9 = require;
   } else if (null != server) {
-    const intl2 = intl6.intl;
+    const intl2 = intl7.intl;
     obj = { server };
     stringResult = intl2.formatToPlainString(_modDef4499.kixDyu, obj);
     tmp7 = importDefault;
     tmp9 = require;
   } else {
     let FUZyEf;
-    const intl = intl6.intl;
+    const intl = intl7.intl;
     const string = intl.string;
     const tmp5 = _modDef4499;
     const tmp2 = require;
@@ -66,10 +85,10 @@ function stepLabels(arg0, server, arg2) {
     stringResult = string(FUZyEf);
     tmp9 = tmp2;
   }
-  const intl4 = tmp9(1114).intl;
-  const items = [intl4.string(tmp7(4499).hnnqud), , ];
   const intl5 = tmp9(1114).intl;
-  items[1] = intl5.string(tmp7(4499).b4zSWD);
+  const items = [intl5.string(tmp7(4499).hnnqud), , ];
+  const intl6 = tmp9(1114).intl;
+  items[1] = intl6.string(tmp7(4499).b4zSWD);
   items[2] = stringResult;
   return items;
 }
@@ -437,7 +456,6 @@ let react = react_mod;
 let result = size.fileFinishedImporting("modules/conjure/remix/useConjureRemixFlow.tsx");
 
 export default function useConjureRemixFlow(remix) {
-  let closure_4;
   let first;
   remix = remix.remix;
   const onComplete = remix.onComplete;
@@ -466,12 +484,12 @@ export default function useConjureRemixFlow(remix) {
     let c3;
     let c4;
     let intl;
-    let obj17;
-    let obj22;
+    let obj18;
+    let obj24;
+    let tmp;
     closure_0 = arg0;
     if (c8 === 2) {
       c8 = 3;
-      const str = "Generator functions may not be called on executing generators";
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp3 === 3) {
       if (arg0 === 1) {
@@ -489,17 +507,19 @@ export default function useConjureRemixFlow(remix) {
         let _null;
         let name;
         let closure_9;
-        let c10;
+        let closure_10;
         let c11;
-        let closure_12;
+        let c12;
+        let closure_13;
         let title;
         let projectId;
         let guildId;
-        let closure_17;
         let closure_18;
+        let c19;
+        let closure_20;
         let appChannelId;
-        let c20;
-        let closure_21;
+        let c22;
+        let closure_23;
         let sameAccount;
         let num = 2;
         c8 = 2;
@@ -513,6 +533,7 @@ export default function useConjureRemixFlow(remix) {
             const obj3 = { value, done: true };
             return obj3;
           } else {
+            closure_4 = tmp;
             c0 = undefined;
             c1 = undefined;
             _null = undefined;
@@ -523,24 +544,26 @@ export default function useConjureRemixFlow(remix) {
             let isMounted;
             name = undefined;
             closure_9 = undefined;
-            c10 = undefined;
+            closure_10 = undefined;
             c11 = undefined;
-            closure_12 = undefined;
+            c12 = undefined;
+            closure_13 = undefined;
             title = undefined;
             value = undefined;
             projectId = undefined;
             guildId = undefined;
-            closure_17 = undefined;
             closure_18 = undefined;
+            c19 = undefined;
+            closure_20 = undefined;
             appChannelId = undefined;
-            c20 = undefined;
-            closure_21 = undefined;
+            c22 = undefined;
+            closure_23 = undefined;
             sameAccount = function sameAccount() {
               return sameAccount.getId() === closure_5;
             };
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else {
           let updatePhase;
@@ -563,55 +586,35 @@ export default function useConjureRemixFlow(remix) {
               ref.current = true;
               ref = id.getId();
               isMounted = function isMounted() {
-                return _undefined4.current;
+                return _undefined3.current;
               };
               c6 = 1;
               updatePhase = function updatePhase(arg0) {
                 if (typeof isMounted === "function") {
-                  if (ref.current) {
+                  if (closure_2_4.current) {
                     closure_2_3(arg0);
                   }
                 } else {
                   throw new TypeError("Trying to call a non-function");
                 }
               };
-              setStep = function setStep(step, server, arg2) {
-                let stringResult;
-                let tmp;
-                let tmp2;
-                let tmpResult;
-                obj = { kind: "running", title, subtitle: stringResult, steps: tmpResult.buildConjureProgressSteps(closure_3_12(c10, server, c11), step, arg2) };
-                if ("customize" === c10) {
-                  const intl3 = _undefined(_undefined3[8]).intl;
-                  stringResult = intl3.string(_undefined2(_undefined3[9]).nPHAZU);
-                  tmp2 = _undefined3;
-                  tmp = _undefined;
-                } else if (null != server) {
-                  const intl2 = _undefined(_undefined3[8]).intl;
-                  const obj2 = { server };
-                  stringResult = intl2.formatToPlainString(_undefined2(_undefined3[9])["4PdfX/"], obj2);
-                  tmp2 = _undefined3;
-                  tmp = _undefined;
-                } else {
-                  tmp = _undefined;
-                  tmp2 = _undefined3;
-                  const intl = _undefined(_undefined3[8]).intl;
-                  stringResult = intl.string(_undefined2(_undefined3[9]).JdEug0);
-                }
-                tmpResult = tmp(tmp2[16]);
+              setStep = function setStep(step, c17, arg2, arg3) {
+                let obj2;
+                obj = { kind: "running", title, subtitle: closure_3_11(c11, c17, arg2), steps: obj2.buildConjureProgressSteps(closure_3_12(c11, arg2, c12), step, undefined) };
+                obj2 = _undefined(_undefined2[16]);
                 if (typeof isMounted === "function") {
-                  if (ref.current) {
+                  if (closure_2_4.current) {
                     closure_2_3(obj);
                   }
                 } else {
                   throw new TypeError("Trying to call a non-function");
                 }
               };
-              finishAndHandoff = function finishAndHandoff(projectId, c16, arg2, c20) {
+              finishAndHandoff = function finishAndHandoff(projectId, c17, arg2, c22) {
                 return obj(...arguments);
               };
               obj = function _finishAndHandoff() {
-                obj = _undefined4((projectId, guildId, destination, arg3) => {
+                obj = _undefined3((projectId, guildId, destination, arg3) => {
                   closure_3 = arg3;
                   c7 = 0;
                   c8 = 0;
@@ -654,7 +657,7 @@ export default function useConjureRemixFlow(remix) {
                           } else {
                             closure_5 = tmp2;
                             destination = closure_3;
-                            setStep(3, destination);
+                            setStep(3, guildId, destination);
                             if (isMounted()) {
                               if (sameAccount()) {
                                 num7 = destination;
@@ -696,20 +699,26 @@ export default function useConjureRemixFlow(remix) {
                 return obj(...arguments);
               };
               name = _null.trim();
-              const obj31 = closure_0(handoffDelayMs[15]);
-              closure_9 = obj31.conjureCopyKeepsUpdates(c0, c1, c4, c3);
-              hasProfileWidgetResult = "customize";
-              if (closure_9) {
-                hasProfileWidgetResult = "copy";
-              }
-              c10 = hasProfileWidgetResult;
-              hasProfileWidgetResult = "copy" === c10 && null == c1;
-              if (hasProfileWidgetResult) {
-                const obj32 = closure_0(handoffDelayMs[12]);
-                hasProfileWidgetResult = obj32.hasProfileWidget(c0);
+              const obj33 = closure_0(handoffDelayMs[15]);
+              closure_9 = obj33.conjureCopyKeepsUpdates(c0, c1, c4, c3);
+              const obj34 = closure_0(handoffDelayMs[10]);
+              closure_10 = obj34.conjureCopyChangesType(c0, c1);
+              hasProfileWidgetResult = "copy";
+              if (!closure_9) {
+                let str = "customize";
+                if (closure_10) {
+                  str = "convert";
+                }
+                hasProfileWidgetResult = str;
               }
               c11 = hasProfileWidgetResult;
-              let tmp166 = null;
+              hasProfileWidgetResult = "copy" === c11 && null == c1;
+              if (hasProfileWidgetResult) {
+                const obj35 = closure_0(handoffDelayMs[12]);
+                hasProfileWidgetResult = obj35.hasProfileWidget(c0);
+              }
+              c12 = hasProfileWidgetResult;
+              let tmp187 = null;
               if (null != c1) {
                 hasProfileWidgetResult = GuildStore.getGuild(c1);
                 name = undefined;
@@ -720,13 +729,13 @@ export default function useConjureRemixFlow(remix) {
                 if (name == null) {
                   c1 = null;
                 }
-                tmp166 = c1;
+                tmp187 = c1;
               }
-              closure_12 = tmp166;
-              let intl2 = closure_0(handoffDelayMs[8]).intl;
+              closure_13 = tmp187;
+              const intl2 = closure_0(handoffDelayMs[8]).intl;
               const obj5 = { projectName: name };
               title = intl2.formatToPlainString(onComplete(handoffDelayMs[9]).lDV3VN, obj5);
-              setStep(0, closure_12);
+              setStep(0, c1, closure_13);
               hasProfileWidgetResult = c1;
               const _confirm = closure_0.confirm;
               if (closure_9) {
@@ -772,7 +781,7 @@ export default function useConjureRemixFlow(remix) {
                     projectId = value.projectId;
                     hasProfileWidgetResult = value.guildId;
                     guildId = hasProfileWidgetResult;
-                    let tmp102 = null;
+                    let tmp116 = null;
                     if (null != guildId) {
                       hasProfileWidgetResult = GuildStore.getGuild(guildId);
                       let name1;
@@ -783,26 +792,38 @@ export default function useConjureRemixFlow(remix) {
                       if (name1 == null) {
                         _null = null;
                       }
-                      tmp102 = _null;
+                      tmp116 = _null;
                     }
-                    closure_17 = tmp102;
-                    const obj27 = closure_0(handoffDelayMs[15]);
-                    hasProfileWidgetResult = obj27.sendConjureCopyFirstMessage(c0, projectId, c1, c3);
-                    let tmp117 = closure_9;
-                    if (!tmp117) {
+                    closure_18 = tmp116;
+                    const obj29 = closure_0(handoffDelayMs[15]);
+                    hasProfileWidgetResult = obj29.sendConjureCopyFirstMessage(c0, projectId, c1, c3);
+                    c19 = hasProfileWidgetResult;
+                    let tmp131 = closure_9;
+                    if (!tmp131) {
                       hasProfileWidgetResult = guildId;
-                      tmp117 = null == guildId;
+                      tmp131 = null == guildId;
                     }
-                    if (!tmp117) {
+                    if (!tmp131) {
                       hasProfileWidgetResult = projectId;
-                      const obj28 = closure_0(handoffDelayMs[17]);
-                      const result = obj28.allowConjureRemixPermissions(projectId, c0.id);
+                      const obj30 = closure_0(handoffDelayMs[17]);
+                      const result = obj30.allowConjureRemixPermissions(projectId, c0.id);
                     }
-                    setStep(1, closure_17);
+                    setStep(1, guildId, closure_18);
                     hasProfileWidgetResult = waitForRemixSetup(projectId, (arg0) => {
+                      let obj2;
+                      let stringResult;
                       if ("preparing" === arg0) {
                         const intl = closure_0(handoffDelayMs[8]).intl;
-                        closure_1_23(1, closure_1_17, intl.string(onComplete(handoffDelayMs[9]).rwUuys));
+                        obj = { kind: "running", title, subtitle: closure_3_11(closure_1_11, guildId, closure_1_18), steps: obj2.buildConjureProgressSteps(closure_3_12(closure_1_11, closure_1_18, closure_1_12), 1, stringResult) };
+                        stringResult = intl.string(onComplete(handoffDelayMs[9]).rwUuys);
+                        obj2 = closure_0(handoffDelayMs[16]);
+                        if (typeof closure_1_6 === "function") {
+                          if (closure_4.current) {
+                            hasProfileWidgetResult(obj);
+                          }
+                        } else {
+                          throw new TypeError("Trying to call a non-function");
+                        }
                       }
                     });
                     c7 = 4;
@@ -839,83 +860,107 @@ export default function useConjureRemixFlow(remix) {
               const obj15 = { value, done: true };
               return obj15;
             } else {
-              closure_18 = value;
+              closure_20 = value;
               hasProfileWidgetResult = sameAccount();
               if (hasProfileWidgetResult) {
-                hasProfileWidgetResult = closure_18.ok;
-                if (hasProfileWidgetResult) {
-                  hasProfileWidgetResult = c10;
-                  if ("customize" === c10) {
-                    hasProfileWidgetResult = finishAndHandoff(projectId, guildId, closure_17, null);
+                hasProfileWidgetResult = closure_10;
+                if (closure_20.ok) {
+                  if (hasProfileWidgetResult) {
+                    hasProfileWidgetResult = projectId;
+                    const obj21 = closure_0(handoffDelayMs[18]);
+                    obj21.watchConjureMoveTurn(projectId, c19);
+                  }
+                  hasProfileWidgetResult = c11;
+                  if ("copy" !== c11) {
+                    hasProfileWidgetResult = finishAndHandoff(projectId, guildId, closure_18, null);
                     c7 = 5;
                     c8 = 1;
-                    const obj16 = { value: hasProfileWidgetResult, done: false };
-                    return obj16;
+                    const obj17 = { value: hasProfileWidgetResult, done: false };
+                    return obj17;
                   } else {
-                    setStep(2, closure_17);
+                    setStep(2, guildId, closure_18);
                     hasProfileWidgetResult = guildId;
                     if (null != guildId) {
-                      const obj21 = closure_0(handoffDelayMs[17]);
+                      const obj23 = closure_0(handoffDelayMs[17]);
                       hasProfileWidgetResult = {
                         onPreviewWaiting(arg0) {
+                                            let obj2;
                                             let num = 2;
-                                            const tmp = closure_1_23;
                                             if (arg0) {
                                               num = 1;
                                             }
                                             let stringResult;
-                                            const tmp2 = closure_1_17;
+                                            const tmp = guildId;
                                             if (arg0) {
                                               const intl = closure_0(handoffDelayMs[8]).intl;
                                               stringResult = intl.string(onComplete(handoffDelayMs[9]).rwUuys);
                                             }
-                                            tmp(num, tmp2, stringResult);
+                                            obj = { kind: "running", title, subtitle: closure_3_11(closure_1_11, tmp, closure_1_18), steps: obj2.buildConjureProgressSteps(closure_3_12(closure_1_11, closure_1_18, closure_1_12), num, stringResult) };
+                                            obj2 = closure_0(handoffDelayMs[16]);
+                                            if (typeof closure_1_6 === "function") {
+                                              if (closure_4.current) {
+                                                hasProfileWidgetResult(obj);
+                                              }
+                                            } else {
+                                              throw new TypeError("Trying to call a non-function");
+                                            }
                                           },
                         onConsentWaiting(arg0) {
+                                            let obj2;
                                             let stringResult;
-                                            const tmp = closure_1_23;
-                                            const tmp2 = closure_1_17;
+                                            const tmp = guildId;
                                             if (arg0) {
                                               const intl = closure_0(handoffDelayMs[8]).intl;
                                               stringResult = intl.string(onComplete(handoffDelayMs[9]).JZWWkt);
                                             }
-                                            tmp(2, tmp2, stringResult);
+                                            obj = { kind: "running", title, subtitle: closure_3_11(closure_1_11, tmp, closure_1_18), steps: obj2.buildConjureProgressSteps(closure_3_12(closure_1_11, closure_1_18, closure_1_12), 2, stringResult) };
+                                            obj2 = closure_0(handoffDelayMs[16]);
+                                            if (typeof closure_1_6 === "function") {
+                                              if (closure_4.current) {
+                                                hasProfileWidgetResult(obj);
+                                              }
+                                            } else {
+                                              throw new TypeError("Trying to call a non-function");
+                                            }
                                           }
                       };
                       c7 = 6;
                       c8 = 1;
-                      const obj18 = { value: obj21.publishConjureCopy(projectId, guildId, c0.id, hasProfileWidgetResult), done: false };
-                      return obj18;
+                      const obj19 = { value: obj23.publishConjureCopy(projectId, guildId, c0.id, hasProfileWidgetResult), done: false };
+                      return obj19;
                     } else {
                       hasProfileWidgetResult = function preparePersonalCopyLive(projectId, c0, arg2) {
                         return closure_1_15(...arguments);
                       };
                       c7 = 7;
                       c8 = 1;
-                      const obj19 = { value: hasProfileWidgetResult(projectId, c0, ref), done: false };
-                      return obj19;
+                      const obj20 = { value: hasProfileWidgetResult(projectId, c0, ref), done: false };
+                      return obj20;
                     }
                   }
                 } else {
-                  const obj20 = { kind: "failed", projectId, guildId, title, subtitle: progressSubtitle(c10, closure_17), steps: obj17.buildConjureProgressSteps(stepLabels(c10, closure_17, c11), 1, undefined, 1), error: intl.formatToPlainString(onComplete(handoffDelayMs[9]).Up6Ssw, obj22) };
-                  obj17 = closure_0(handoffDelayMs[16]);
+                  if (hasProfileWidgetResult) {
+                    const obj16 = closure_0(handoffDelayMs[18]);
+                    const result1 = obj16.cancelConjureMoveSettling(projectId);
+                  }
+                  const obj22 = { kind: "failed", projectId, guildId, title, subtitle: progressSubtitle(c11, guildId, closure_18), steps: obj18.buildConjureProgressSteps(stepLabels(c11, closure_18, c12), 1, undefined, 1), error: intl.formatToPlainString(onComplete(handoffDelayMs[9]).Up6Ssw, obj24) };
+                  obj18 = closure_0(handoffDelayMs[16]);
                   intl = closure_0(handoffDelayMs[8]).intl;
-                  obj22 = { reason: closure_18.reason };
-                  updatePhase(obj20);
+                  obj24 = { reason: closure_20.reason };
+                  updatePhase(obj22);
                   c6 = 0;
-                  hasProfileWidgetResult = ref;
                   ref.current = false;
                   c8 = 3;
-                  const obj23 = { value, done: true };
-                  return obj23;
+                  const obj25 = { value, done: true };
+                  return obj25;
                 }
               } else {
                 c6 = 0;
                 hasProfileWidgetResult = ref;
                 ref.current = false;
                 c8 = 3;
-                const obj24 = { value, done: true };
-                return obj24;
+                const obj26 = { value, done: true };
+                return obj26;
               }
             }
           } else if (5 === tmp4) {
@@ -926,15 +971,15 @@ export default function useConjureRemixFlow(remix) {
               c6 = 0;
               ref.current = false;
               c8 = 3;
-              const obj25 = { value, done: true };
-              return obj25;
+              const obj27 = { value, done: true };
+              return obj27;
             } else {
               hasProfileWidgetResult = value;
               c6 = 0;
               ref.current = false;
               c8 = 3;
-              const obj26 = { value: hasProfileWidgetResult, done: true };
-              return obj26;
+              const obj28 = { value: hasProfileWidgetResult, done: true };
+              return obj28;
             }
           } else if (6 === tmp4) {
             if (arg0 === 1) {
@@ -944,8 +989,8 @@ export default function useConjureRemixFlow(remix) {
               c6 = 0;
               ref.current = false;
               c8 = 3;
-              const obj29 = { value, done: true };
-              return obj29;
+              const obj31 = { value, done: true };
+              return obj31;
             } else {
               appChannelId = value;
               hasProfileWidgetResult = sameAccount();
@@ -955,19 +1000,19 @@ export default function useConjureRemixFlow(remix) {
                   const obj10 = closure_0(handoffDelayMs[17]);
                   hasProfileWidgetResult = obj10.resolveConjureCopyDestination(projectId, guildId, appChannelId.appChannelId);
                 }
-                c20 = hasProfileWidgetResult;
-                hasProfileWidgetResult = finishAndHandoff(projectId, guildId, closure_17, c20);
+                c22 = hasProfileWidgetResult;
+                hasProfileWidgetResult = finishAndHandoff(projectId, guildId, closure_18, c22);
                 c7 = 8;
                 c8 = 1;
-                const obj30 = { value: hasProfileWidgetResult, done: false };
-                return obj30;
+                const obj32 = { value: hasProfileWidgetResult, done: false };
+                return obj32;
               } else {
                 c6 = 0;
                 hasProfileWidgetResult = ref;
                 ref.current = false;
                 c8 = 3;
-                const obj33 = { value, done: true };
-                return obj33;
+                const obj36 = { value, done: true };
+                return obj36;
               }
             }
           } else if (7 === tmp4) {
@@ -978,26 +1023,26 @@ export default function useConjureRemixFlow(remix) {
               c6 = 0;
               ref.current = false;
               c8 = 3;
-              const obj34 = { value, done: true };
-              return obj34;
+              const obj37 = { value, done: true };
+              return obj37;
             } else {
               hasProfileWidgetResult = sameAccount();
               if (hasProfileWidgetResult) {
                 const obj6 = closure_0(handoffDelayMs[17]);
-                closure_21 = obj6.resolveConjureCopyDestination(projectId, null);
+                closure_23 = obj6.resolveConjureCopyDestination(projectId, null);
                 const tmp24 = null;
-                hasProfileWidgetResult = finishAndHandoff(projectId, null, null, closure_21);
+                hasProfileWidgetResult = finishAndHandoff(projectId, null, null, closure_23);
                 c7 = 9;
                 c8 = 1;
-                const obj35 = { value: hasProfileWidgetResult, done: false };
-                return obj35;
+                const obj38 = { value: hasProfileWidgetResult, done: false };
+                return obj38;
               } else {
                 c6 = 0;
                 hasProfileWidgetResult = ref;
                 ref.current = false;
                 c8 = 3;
-                const obj36 = { value, done: true };
-                return obj36;
+                const obj39 = { value, done: true };
+                return obj39;
               }
             }
           } else if (8 === tmp4) {
@@ -1009,15 +1054,15 @@ export default function useConjureRemixFlow(remix) {
               c6 = 0;
               ref.current = false;
               c8 = 3;
-              const obj37 = { value, done: true };
-              return obj37;
+              const obj40 = { value, done: true };
+              return obj40;
             } else {
               hasProfileWidgetResult = value;
               c6 = 0;
               ref.current = false;
               c8 = 3;
-              const obj38 = { value: hasProfileWidgetResult, done: true };
-              return obj38;
+              const obj41 = { value: hasProfileWidgetResult, done: true };
+              return obj41;
             }
           } else if (arg0 === 1) {
             c8 = 3;
@@ -1026,8 +1071,8 @@ export default function useConjureRemixFlow(remix) {
             c6 = 0;
             ref.current = false;
             c8 = 3;
-            const obj39 = { value, done: true };
-            return obj39;
+            const obj42 = { value, done: true };
+            return obj42;
           } else {
             hasProfileWidgetResult = value;
             c6 = 0;
@@ -1038,11 +1083,11 @@ export default function useConjureRemixFlow(remix) {
             return obj;
           }
         }
-      } catch (tmp187) {
-        ref = tmp187;
+      } catch (tmp209) {
+        ref = tmp209;
         if (0 === c6) {
           c8 = 3;
-          throw tmp187;
+          throw tmp209;
         } else {
           c7 = 2;
         }

@@ -1,12 +1,12 @@
-// Module ID: 7978
-// Function ID: 7979
+// Module ID: 7979
+// Function ID: 7980
 // Name: conjureChatTurns
-// Dependencies: [7979, 7980, 2]
+// Dependencies: [7980, 7981, 2]
 // Exports: findTurnSegment, hasOpenTurn, hasShownMessages, isCopyMarker, isOutsideTurn, isSegmentOfTurn, isStrandedSegment, replaceAt, resolveTurnIndex, setupRequestId, stoppable, turnSettled
 
-// Module 7978 (conjureChatTurns)
-import conjureStepTimeline from "conjureStepTimeline" /* 7979 */;
-import conjureChatHistory from "conjureChatHistory" /* 7980 */;
+// Module 7979 (conjureChatTurns)
+import conjureStepTimeline from "conjureStepTimeline" /* 7980 */;
+import conjureChatHistory from "conjureChatHistory" /* 7981 */;
 import size from "module_2" /* 2 */;
 
 function findOpenTurn(messages) {
@@ -213,13 +213,13 @@ export function resolveTurnIndex(value, activeTurnId) {
     return -1;
   }
 }
-export function replaceAt(value, diff, arg2) {
+export function replaceAt(value, findIndexResult, arg2) {
   const substr = value.slice();
-  substr[diff] = arg2;
+  substr[findIndexResult] = arg2;
   return substr;
 }
-export function isOutsideTurn(value2) {
-  return "side_reply" === value2.kind || "publish_notice" === value2.kind || "project_event" === value2.kind;
+export function isOutsideTurn(value) {
+  return "side_reply" === value.kind || "publish_notice" === value.kind || "project_event" === value.kind;
 }
 export function stoppable(role) {
   let tmp = "assistant" === role.role;
@@ -240,10 +240,10 @@ export function stoppable(role) {
   }
   return tmp;
 }
-export function isCopyMarker(role) {
-  let tmp = "user" === role.role && "" === role.content;
+export function isCopyMarker(nextResult) {
+  let tmp = "user" === nextResult.role && "" === nextResult.content;
   if (tmp) {
-    const attachments = role.attachments;
+    const attachments = nextResult.attachments;
     let num;
     if (attachments != null) {
       num = attachments.length;

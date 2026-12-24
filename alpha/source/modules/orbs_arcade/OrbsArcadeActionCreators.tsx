@@ -1,18 +1,18 @@
-// Module ID: 17624
-// Function ID: 17625
+// Module ID: 17636
+// Function ID: 17637
 // Name: OrbsArcadeActionCreators
-// Dependencies: [5, 502, 17618, 1071, 1088, 559, 572, 1289, 17620, 6079, 17619, 2]
+// Dependencies: [5, 502, 17630, 1071, 1088, 559, 572, 1289, 17632, 6079, 17631, 2]
 // Exports: claimOrbsArcadeRewards, ensureOrbsArcadeEnrollment, fetchOrbsArcadeGamesIfStale, resetOrbsArcadeGame
 
-// Module 17624 (OrbsArcadeActionCreators)
+// Module 17636 (OrbsArcadeActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17619 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17631 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17618 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17630 */;
 import Backoff from "Backoff" /* 559 */;
 import size from "module_2" /* 2 */;
 

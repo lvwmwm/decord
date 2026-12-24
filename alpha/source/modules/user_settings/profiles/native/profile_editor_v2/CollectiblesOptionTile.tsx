@@ -1,10 +1,10 @@
-// Module ID: 8915
-// Function ID: 8916
+// Module ID: 8917
+// Function ID: 8918
 // Name: CollectiblesOptionTile
-// Dependencies: [19, 17, 21, 5398, 575, 6985, 1114, 8916, 5432, 1258, 5836, 5837, 7031, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 6985, 1114, 8918, 5432, 1258, 5836, 5837, 7031, 2]
 // Exports: CollectiblesOptionTile
 
-// Module 8915 (CollectiblesOptionTile)
+// Module 8917 (CollectiblesOptionTile)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import HapticUtils from "HapticUtils" /* 5836 */;
@@ -65,7 +65,7 @@ export function CollectiblesOptionTile(onSelect) {
       intl = tmp2(1114).intl;
       tmp6 = obj2;
     } else if ("nitro" === badge) {
-      const obj3 = { icon: isSelected(8916).NitroWheelIcon, label: intl2.string(isSelected(1114).t.X3Ekj8) };
+      const obj3 = { icon: isSelected(8918).NitroWheelIcon, label: intl2.string(isSelected(1114).t.X3Ekj8) };
       intl2 = tmp2(1114).intl;
       tmp6 = obj3;
     }

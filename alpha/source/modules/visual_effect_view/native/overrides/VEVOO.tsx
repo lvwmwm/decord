@@ -1,9 +1,9 @@
-// Module ID: 18661
-// Function ID: 18662
+// Module ID: 18673
+// Function ID: 18674
 // Name: VEVOO
-// Dependencies: [19, 17, 5928, 573, 21, 5398, 575, 1662, 5936, 5942, 8420, 18662, 18664, 18665, 10847, 7106, 504, 18334, 2]
+// Dependencies: [19, 17, 5928, 573, 21, 5398, 575, 1662, 5936, 5942, 8422, 18674, 18676, 18677, 10850, 7106, 504, 18346, 2]
 
-// Module 18661 (VEVOO)
+// Module 18673 (VEVOO)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 573 */;
@@ -12,10 +12,10 @@ import _mod1662 from "module_1662" /* 1662 */;
 import spring_spring from "spring/spring" /* 5936 */;
 import springPresets from "springPresets" /* 5942 */;
 import XSmallIcon from "XSmallIcon" /* 7106 */;
-import ActionButtonDefault from "ActionButton" /* 10847 */;
-import VEVOOPropBlurAmountDefault from "VEVOOPropBlurAmount" /* 18662 */;
-import VEVOOPropTintColorDefault from "VEVOOPropTintColor" /* 18664 */;
-import VEVOOPropBlurEffectNameDefault from "VEVOOPropBlurEffectName" /* 18665 */;
+import ActionButtonDefault from "ActionButton" /* 10850 */;
+import VEVOOPropBlurAmountDefault from "VEVOOPropBlurAmount" /* 18674 */;
+import VEVOOPropTintColorDefault from "VEVOOPropTintColor" /* 18676 */;
+import VEVOOPropBlurEffectNameDefault from "VEVOOPropBlurEffectName" /* 18677 */;
 import react from "react" /* 19 */;
 import DevSettingsStore from "DevSettingsStore" /* 5928 */;
 import Fragment from "Fragment" /* 21 */;
@@ -81,7 +81,7 @@ function VisualEffectViewOverrideOverlay_(arg0) {
   const obj2 = { style: tmp.scrollView, children: metroImportDefault(FormSection, obj3) };
   const View = tmp2(1662).View;
   obj3 = { title: "Blur View Global Overrides", sectionBodyStyle: tmp.scrollViewContent, children: items3 };
-  FormSection = tmp4(8420).FormSection;
+  FormSection = tmp4(8422).FormSection;
   items3 = [metroRequire(VEVOOPropBlurAmountDefault, {}), metroRequire(VEVOOPropTintColorDefault, {}), metroRequire(VEVOOPropBlurEffectNameDefault, {})];
   items4 = [metroRequire(ScrollView, obj2), ];
   const obj4 = { styles: tmp.close, type: "neutral", IconComponent: XSmallIcon.XSmallIcon, onPress: onClose, accessibilityLabel: "Close" };

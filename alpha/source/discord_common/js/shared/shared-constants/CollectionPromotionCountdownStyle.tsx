@@ -1,9 +1,9 @@
-// Module ID: 8938
-// Function ID: 8939
+// Module ID: 8940
+// Function ID: 8941
 // Name: CollectionPromotionCountdownStyle
 // Dependencies: [2]
 
-// Module 8938 (CollectionPromotionCountdownStyle)
+// Module 8940 (CollectionPromotionCountdownStyle)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/CollectionPromotionCountdownStyle.tsx");

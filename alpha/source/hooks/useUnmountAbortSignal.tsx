@@ -1,10 +1,10 @@
-// Module ID: 7910
-// Function ID: 7911
+// Module ID: 7911
+// Function ID: 7912
 // Name: useUnmountAbortSignal
 // Dependencies: [6884, 5934, 2]
 // Exports: default, useUnmountAbortSignalWithDelay
 
-// Module 7910 (useUnmountAbortSignal)
+// Module 7911 (useUnmountAbortSignal)
 import useMountEffect from "useMountEffect" /* 5934 */;
 import reactDefault from "react" /* 6884 */;
 import size from "module_2" /* 2 */;

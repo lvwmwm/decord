@@ -1,9 +1,9 @@
-// Module ID: 10134
-// Function ID: 10135
+// Module ID: 10137
+// Function ID: 10138
 // Name: StatusBarManager
 // Dependencies: [17, 12, 1649, 2]
 
-// Module 10134 (StatusBarManager)
+// Module 10137 (StatusBarManager)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import react_nativeDefault from "react-native" /* 1649 */;

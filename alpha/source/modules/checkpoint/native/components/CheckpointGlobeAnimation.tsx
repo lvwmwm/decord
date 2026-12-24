@@ -1,14 +1,14 @@
-// Module ID: 13341
-// Function ID: 13342
+// Module ID: 13349
+// Function ID: 13350
 // Name: CheckpointGlobeAnimation
-// Dependencies: [21, 13342, 13343, 13344, 2]
+// Dependencies: [21, 13350, 13351, 13352, 2]
 // Exports: default
 
-// Module 13341 (CheckpointGlobeAnimation)
+// Module 13349 (CheckpointGlobeAnimation)
 import Fragment from "Fragment" /* 21 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13342 */;
-import _modDef13343 from "module_13343" /* 13343 */;
-import _modDef13344 from "module_13344" /* 13344 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13350 */;
+import _modDef13351 from "module_13351" /* 13351 */;
+import _modDef13352 from "module_13352" /* 13352 */;
 import size from "module_2" /* 2 */;
 
 const jsx = Fragment.jsx;
@@ -17,5 +17,5 @@ const result = size.fileFinishedImporting("modules/checkpoint/native/components/
 export default function CheckpointGlobeAnimation(style) {
   style = style.style;
   CheckpointApngPlayerDefault;
-  return <tmp animatedUri={_modDef13343} staticUri={_modDef13344} style={style} />;
+  return <tmp animatedUri={_modDef13351} staticUri={_modDef13352} style={style} />;
 };

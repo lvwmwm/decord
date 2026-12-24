@@ -1,8 +1,8 @@
-// Module ID: 14527
-// Function ID: 14528
+// Module ID: 14536
+// Function ID: 14537
 // Dependencies: [2]
 
-// Module 14527
+// Module 14536
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_marketing_profiles-2x.png.js");

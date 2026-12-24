@@ -1,20 +1,20 @@
-// Module ID: 19289
-// Function ID: 19290
+// Module ID: 19302
+// Function ID: 19303
 // Name: VoicePanelDockPTTButton
-// Dependencies: [19, 17, 5250, 2140, 12137, 21, 575, 5398, 12112, 1662, 16296, 504, 13864, 13865, 14924, 5951, 5936, 5836, 12100, 19290, 7510, 7189, 1715, 19292, 8273, 1114, 13131, 5998, 19293, 2]
+// Dependencies: [19, 17, 5250, 2140, 12141, 21, 575, 5398, 12116, 1662, 16306, 504, 13872, 13873, 14934, 5951, 5936, 5836, 12104, 19303, 7510, 7189, 1715, 19305, 8275, 1114, 13139, 5998, 19306, 2]
 
-// Module 19289 (VoicePanelDockPTTButton)
+// Module 19302 (VoicePanelDockPTTButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import spring_spring from "spring/spring" /* 5936 */;
 import timing_timing from "timing/timing" /* 5951 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
-import MediaEngineActionCreators from "MediaEngineActionCreators" /* 12100 */;
+import MediaEngineActionCreators from "MediaEngineActionCreators" /* 12104 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12137 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12141 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

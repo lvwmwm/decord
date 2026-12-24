@@ -1,10 +1,10 @@
-// Module ID: 20235
-// Function ID: 20236
+// Module ID: 20249
+// Function ID: 20250
 // Name: RestrictedMessagePreviewList
-// Dependencies: [19, 17, 6333, 21, 5398, 20236, 575, 6971, 5925, 1114, 6138, 5223, 7834, 504, 5977, 8588, 20237, 10255, 7031, 20238, 2]
+// Dependencies: [19, 17, 6333, 21, 5398, 20250, 575, 6971, 5925, 1114, 6138, 5223, 7834, 504, 5977, 8590, 20251, 10258, 7031, 20252, 2]
 // Exports: default
 
-// Module 20235 (RestrictedMessagePreviewList)
+// Module 20249 (RestrictedMessagePreviewList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -12,8 +12,8 @@ import DateUtils from "DateUtils" /* 5223 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
 import ImageWarningIcon from "ImageWarningIcon" /* 6971 */;
-import RestrictedMessagePreviewLayout from "RestrictedMessagePreviewLayout" /* 20236 */;
-import RestrictedBlockedMessageGroupDefault from "RestrictedBlockedMessageGroup" /* 20238 */;
+import RestrictedMessagePreviewLayout from "RestrictedMessagePreviewLayout" /* 20250 */;
+import RestrictedBlockedMessageGroupDefault from "RestrictedBlockedMessageGroup" /* 20252 */;
 import react from "react" /* 19 */;
 import MessageStore from "MessageStore" /* 6333 */;
 import Fragment from "Fragment" /* 21 */;

@@ -1,14 +1,14 @@
-// Module ID: 18246
-// Function ID: 18247
+// Module ID: 18258
+// Function ID: 18259
 // Name: UserSettingsDesignSystemsScreen
-// Dependencies: [19, 8658, 21, 12307, 17183, 2]
+// Dependencies: [19, 8660, 21, 12313, 17195, 2]
 // Exports: default
 
-// Module 18246 (UserSettingsDesignSystemsScreen)
+// Module 18258 (UserSettingsDesignSystemsScreen)
 import Fragment from "Fragment" /* 21 */;
-import SettingsConstants from "SettingsConstants" /* 8658 */;
-import SettingBuilders from "SettingBuilders" /* 12307 */;
-import SettingLayoutDefault from "SettingLayout" /* 17183 */;
+import SettingsConstants from "SettingsConstants" /* 8660 */;
+import SettingBuilders from "SettingBuilders" /* 12313 */;
+import SettingLayoutDefault from "SettingLayout" /* 17195 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

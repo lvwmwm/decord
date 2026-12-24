@@ -1,14 +1,14 @@
-// Module ID: 11303
-// Function ID: 11304
+// Module ID: 11306
+// Function ID: 11307
 // Name: ConjureAppIconTile
-// Dependencies: [19, 17, 21, 5398, 11304, 11301, 5925, 6996, 2]
+// Dependencies: [19, 17, 21, 5398, 11307, 11304, 5925, 6996, 2]
 // Exports: default
 
-// Module 11303 (ConjureAppIconTile)
+// Module 11306 (ConjureAppIconTile)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import useConjureProjectIcon from "useConjureProjectIcon" /* 11301 */;
-import useConjureDefaultAppIconDefault from "useConjureDefaultAppIcon" /* 11304 */;
+import useConjureProjectIcon from "useConjureProjectIcon" /* 11304 */;
+import useConjureDefaultAppIconDefault from "useConjureDefaultAppIcon" /* 11307 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

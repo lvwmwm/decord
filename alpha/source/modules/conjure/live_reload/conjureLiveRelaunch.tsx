@@ -1,11 +1,11 @@
-// Module ID: 11055
-// Function ID: 11056
+// Module ID: 11058
+// Function ID: 11059
 // Name: conjureLiveRelaunch
-// Dependencies: [8068, 2]
+// Dependencies: [8070, 2]
 // Exports: relaunchAppFramesForBuild, reloadAppFramesAfterDeploy
 
-// Module 11055 (conjureLiveRelaunch)
-import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8068 */;
+// Module 11058 (conjureLiveRelaunch)
+import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8070 */;
 import size from "module_2" /* 2 */;
 
 let set;
@@ -34,7 +34,7 @@ export function relaunchAppFramesForBuild(applicationId, build) {
     set = map1.set;
     const result1 = set(applicationId, obj3);
     const obj4 = ConjurePlatformUtilsDefault;
-    obj4.reloadAppFrames(applicationId);
+    obj4.reloadAppFrames(applicationId, { excludeLiveOverlay: true });
     flag = true;
   }
   return flag;
@@ -52,5 +52,5 @@ export function reloadAppFramesAfterDeploy(application_id) {
   const obj2 = { source: "deploy", at: Date.now() };
   const result = obj.set(application_id, obj2);
   const obj3 = ConjurePlatformUtilsDefault;
-  obj3.reloadAppFrames(application_id);
+  obj3.reloadAppFrames(application_id, { excludeLiveOverlay: true });
 }

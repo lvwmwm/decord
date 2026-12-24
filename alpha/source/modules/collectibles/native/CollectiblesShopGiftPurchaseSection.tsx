@@ -1,10 +1,10 @@
-// Module ID: 14332
-// Function ID: 14333
+// Module ID: 14341
+// Function ID: 14342
 // Name: CollectiblesShopGiftPurchaseSection
-// Dependencies: [5, 32, 19, 17, 9095, 6189, 1071, 1394, 21, 5398, 575, 7518, 504, 8980, 7834, 14324, 1259, 14333, 572, 5973, 5833, 14334, 2128, 1383, 10709, 10700, 5925, 1114, 5939, 2]
+// Dependencies: [5, 32, 19, 17, 9097, 6189, 1071, 1394, 21, 5398, 575, 7518, 504, 8982, 7834, 14333, 1259, 14342, 572, 5973, 5833, 14343, 2128, 1383, 10712, 10703, 5925, 1114, 5939, 2]
 // Exports: default
 
-// Module 14332 (CollectiblesShopGiftPurchaseSection)
+// Module 14341 (CollectiblesShopGiftPurchaseSection)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,7 +16,7 @@ import NativeCheckoutStore from "NativeCheckoutStore" /* 6189 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9097 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import Fragment from "Fragment" /* 21 */;

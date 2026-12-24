@@ -1,24 +1,24 @@
-// Module ID: 8964
-// Function ID: 8965
+// Module ID: 8966
+// Function ID: 8967
 // Name: CollectiblesSequencedOfferPromotionUtils
-// Dependencies: [8931, 7925, 8965, 8534, 8962, 2]
+// Dependencies: [8933, 7926, 8967, 8536, 8964, 2]
 // Exports: getActiveSequencedOfferPromotion, getNextSequencedOfferPromotion, getSequencedOfferPromotionForCollectiblesProduct, isOrbsBackPromotion
 
-// Module 8964 (CollectiblesSequencedOfferPromotionUtils)
-import StorefrontTypes from "StorefrontTypes" /* 7925 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8534 */;
-import CollectiblesPromotionDiscountUtils from "CollectiblesPromotionDiscountUtils" /* 8965 */;
-import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8931 */;
+// Module 8966 (CollectiblesSequencedOfferPromotionUtils)
+import StorefrontTypes from "StorefrontTypes" /* 7926 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8536 */;
+import CollectiblesPromotionDiscountUtils from "CollectiblesPromotionDiscountUtils" /* 8967 */;
+import StorefrontPromotionRecord from "StorefrontPromotionRecord" /* 8933 */;
 import size from "module_2" /* 2 */;
 
 let c2;
 let c3;
 let tmp3;
-const CollectiblesPromoPriceUtils = tmp3(8962);
+const CollectiblesPromoPriceUtils = tmp3(8964);
 function isSequencedOfferRewardAvailable(rewardStatus) {
   let tmp = null != rewardStatus && null != _false(rewardStatus);
   if (tmp) {
-    let tmp5 = rewardStatus.rewardStatus !== StorefrontTypes.StorefrontPromotionRewardEligibilityStatus.CONSUMED && rewardStatus.rewardStatus !== tmp3(7925).StorefrontPromotionRewardEligibilityStatus.NOT_ELIGIBLE;
+    let tmp5 = rewardStatus.rewardStatus !== StorefrontTypes.StorefrontPromotionRewardEligibilityStatus.CONSUMED && rewardStatus.rewardStatus !== tmp3(7926).StorefrontPromotionRewardEligibilityStatus.NOT_ELIGIBLE;
     if (tmp5) {
       let actionType;
       if (rewardStatus != null) {
@@ -30,7 +30,7 @@ function isSequencedOfferRewardAvailable(rewardStatus) {
           }
         }
       }
-      let tmp7 = actionType === tmp3(7925).StorefrontPromotionActionType.NON_COMMERCE_ORBS_BACK;
+      let tmp7 = actionType === tmp3(7926).StorefrontPromotionActionType.NON_COMMERCE_ORBS_BACK;
       if (!tmp7) {
         const tmp3Result = CollectiblesPromotionDiscountUtils;
         tmp7 = null != tmp3Result.getPromotionFiatPercentOff(rewardStatus);

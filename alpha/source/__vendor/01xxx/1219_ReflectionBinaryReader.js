@@ -23,7 +23,7 @@ class ReflectionBinaryReader {
 const entry = {
   key: "prepare",
   value: function prepare() {
-    const f127704 = (no) => {
+    const f127846 = (no) => {
       const items = [no.no, no];
       return items;
     };
@@ -33,8 +33,8 @@ const entry = {
       const _Map = Map;
       const self2 = this;
       const self3 = this;
-      self.fieldNoToField = new Map(fields.map(f127704));
-      map = new Map(fields.map(f127704));
+      self.fieldNoToField = new Map(fields.map(f127846));
+      map = new Map(fields.map(f127846));
     }
   }
 };

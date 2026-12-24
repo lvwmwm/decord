@@ -1,12 +1,12 @@
-// Module ID: 15539
-// Function ID: 15540
+// Module ID: 15550
+// Function ID: 15551
 // Name: conjurePreviewNativeSurfaces
-// Dependencies: [5579, 1071, 15540, 11044, 11042, 7966, 2]
+// Dependencies: [5579, 1071, 8002, 15551, 11047, 11045, 7967, 2]
 // Exports: beginNativeSurfaceSessionForFrame, holdPreviewGameCaptureAnswers
 
-// Module 15539 (conjurePreviewNativeSurfaces)
+// Module 15550 (conjurePreviewNativeSurfaces)
 import Constants from "Constants" /* 1071 */;
-import RpcCommandInterception from "RpcCommandInterception" /* 7966 */;
+import RpcCommandInterception from "RpcCommandInterception" /* 7967 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import size from "module_2" /* 2 */;
 
@@ -61,77 +61,78 @@ function answerFor(cmd) {
   let result;
   let subject;
   let tmp3;
-  let tmp9Result;
+  let tmp7Result2;
   _require = cmd;
   const found = closure_8.find((iframeId) => iframeId.iframeId === cmd.iframeId);
   let applicationId;
   if (cmd.cmd === RPCCommands.CAPTURE_SCREEN) {
     const frameByIframeId = FramesStore.getFrameByIframeId(cmd.iframeId);
-    applicationId = undefined;
-    if (frameByIframeId != null) {
-      applicationId = frameByIframeId.applicationId;
-    }
-    let tmp8 = null;
-    if (null != applicationId) {
-      obj = require("conjurePreviewGameCapture");
-      tmp8 = null;
-      if (obj.hasConjurePreviewGameCapture(applicationId)) {
-        let obj3;
-        if (cmd.cmd === RPCCommands.CAPTURE_SCREEN) {
-          let obj2 = { result: tmp9Result.readConjurePreviewGameCapture(applicationId), answered: "returned the selected game capture" };
-          obj3 = obj2;
-          tmp9Result = require("conjurePreviewGameCapture");
-        } else {
-          obj3 = { result: obj4, answered: "screen capture allowed for the selected game capture" };
-          obj4 = {
-            permissions: prop.map((permission) => {
-                      let conjureDevicePermissionStatus;
-                      if ("screen_capture" === permission) {
-                        conjureDevicePermissionStatus = { permission, state: "granted" };
-                        const obj2 = { permission, state: "granted" };
-                      } else {
-                        obj = applicationId(dependencyMap[4]);
-                        conjureDevicePermissionStatus = obj.getConjureDevicePermissionStatus(applicationId, permission);
-                      }
-                      return conjureDevicePermissionStatus;
-                    })
-          };
-          prop = tmp9(11044).CONJURE_DEVICE_PERMISSION_NAMES;
+    tmp3 = null;
+    if (null != frameByIframeId) {
+      obj = require("conjurePreviewSurface");
+      tmp3 = null;
+      if (obj.isConjurePreviewOverlayFrame(frameByIframeId)) {
+        applicationId = frameByIframeId.applicationId;
+        let tmp9 = null;
+        const tmp7Result = require("conjurePreviewGameCapture");
+        if (tmp7Result.hasConjurePreviewGameCapture(applicationId)) {
+          let obj3;
+          if (cmd.cmd === RPCCommands.CAPTURE_SCREEN) {
+            let obj2 = { result: tmp7Result2.readConjurePreviewGameCapture(applicationId), answered: "returned the selected game capture" };
+            obj3 = obj2;
+            tmp7Result2 = require("conjurePreviewGameCapture");
+          } else {
+            obj3 = { result: obj4, answered: "screen capture allowed for the selected game capture" };
+            obj4 = {
+              permissions: prop.map((permission) => {
+                          let conjureDevicePermissionStatus;
+                          if ("screen_capture" === permission) {
+                            conjureDevicePermissionStatus = { permission, state: "granted" };
+                            const obj2 = { permission, state: "granted" };
+                          } else {
+                            obj = applicationId(dependencyMap[5]);
+                            conjureDevicePermissionStatus = obj.getConjureDevicePermissionStatus(applicationId, permission);
+                          }
+                          return conjureDevicePermissionStatus;
+                        })
+            };
+            prop = tmp7(11047).CONJURE_DEVICE_PERMISSION_NAMES;
+          }
+          tmp9 = obj3;
         }
-        tmp8 = obj3;
+        tmp3 = tmp9;
       }
     }
-    tmp3 = tmp8;
   } else {
     tmp3 = null;
   }
   if (tmp3 == null) {
-    let tmp11 = null;
+    let tmp10 = null;
     if (null != found) {
-      let tmp12Result;
+      let tmp11Result;
       if (obj[cmd.cmd] != null) {
-        tmp12Result = tmp12(cmd);
+        tmp11Result = tmp11(cmd);
       }
-      if (tmp12Result == null) {
-        tmp12Result = null;
+      if (tmp11Result == null) {
+        tmp11Result = null;
       }
-      tmp11 = tmp12Result;
+      tmp10 = tmp11Result;
     }
-    tmp3 = tmp11;
+    tmp3 = tmp10;
   }
   if (null == tmp3) {
     return null;
   } else {
     ({ options, subject } = tmp3);
-    let tmp14 = null != found;
+    let tmp13 = null != found;
     ({ result, answered } = tmp3);
-    if (tmp14) {
-      tmp14 = cmd.cmd !== tmp2.GET_DEVICE_PERMISSIONS;
+    if (tmp13) {
+      tmp13 = cmd.cmd !== tmp2.GET_DEVICE_PERMISSIONS;
     }
-    if (tmp14) {
-      tmp14 = found.recorded.length < 20;
+    if (tmp13) {
+      tmp13 = found.recorded.length < 20;
     }
-    if (tmp14) {
+    if (tmp13) {
       const recorded = found.recorded;
       const obj5 = { command: cmd.cmd, answered };
       if (null != options) {
@@ -149,7 +150,7 @@ function answerFor(cmd) {
           obj8 = {};
         }
         const merged1 = Object.assign(obj8);
-        tmp15(obj5);
+        tmp14(obj5);
       }
       obj9 = {};
     }
@@ -215,15 +216,15 @@ let obj = {
   },
   [RPCCommands.REQUEST_DEVICE_PERMISSIONS]: (args) => {
     let found;
-    const f111838 = (permission) => ({ permission, state: "denied" });
+    const f111952 = (permission) => ({ permission, state: "denied" });
     if (Array.isArray(args.args.permissions)) {
       const permissions = args.args.permissions;
       found = permissions.filter((item) => typeof item === "string");
     } else {
       found = [];
     }
-    obj = { result: { permissions: found.map(f111838) }, answered: "denied; an agent may not grant device access", options: found };
-    ({ permissions: found.map(f111838) });
+    obj = { result: { permissions: found.map(f111952) }, answered: "denied; an agent may not grant device access", options: found };
+    ({ permissions: found.map(f111952) });
     return obj;
   },
   [RPCCommands.CAPTURE_SCREEN]: () => ({ result: { status: "permission_denied" }, answered: "denied; an agent may not capture the screen" }),
@@ -250,8 +251,8 @@ let obj = {
   [RPCCommands.HIDE_TOOLTIP]: () => ({ result: { hidden: true }, answered: "hidden" }),
   [RPCCommands.OPEN_MEDIA_VIEWER]: () => ({ result: { opened: true }, answered: "opened" }),
   [RPCCommands.SHOW_TOAST]: () => ({ result: { shown: true }, answered: "shown" }),
-  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "clearTimeout", answered: null }),
-  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "clearTimeout", answered: null })
+  [RPCCommands.OPEN_INVITE_DIALOG]: () => ({ result: "code", answered: "voice_isolation" }),
+  [RPCCommands.OPEN_SHARE_MOMENT_DIALOG]: () => ({ result: "code", answered: "voice_isolation" })
 };
 let closure_7 = {
   drain() {
@@ -287,8 +288,8 @@ export function beginNativeSurfaceSessionForFrame(iframeId, beneathBatches) {
       arr = closure_8;
     }
     let tmp7 = dependencyMap;
-    let setRpcCommandInterceptor = obj2(7966).setRpcCommandInterceptor;
-    obj2(7966);
+    let setRpcCommandInterceptor = obj2(7967).setRpcCommandInterceptor;
+    obj2(7967);
     if (arr.length > 0) {
       tmp10 = answerFor;
     } else {

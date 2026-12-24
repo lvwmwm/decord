@@ -1,29 +1,29 @@
-// Module ID: 10450
-// Function ID: 10451
+// Module ID: 10453
+// Function ID: 10454
 // Name: UserSettingsPremium
-// Dependencies: [32, 19, 17, 1392, 2187, 2188, 8570, 2127, 6204, 1071, 1394, 21, 1383, 10451, 8804, 5398, 10452, 1637, 7529, 7834, 7861, 5934, 1259, 504, 1509, 5265, 10453, 10455, 10457, 8573, 10328, 6218, 6217, 10508, 8808, 7526, 7530, 2183, 5214, 10509, 10549, 10555, 10556, 10324, 14505, 10486, 2]
+// Dependencies: [32, 19, 17, 1392, 2187, 2188, 8572, 2127, 6204, 1071, 1394, 21, 1383, 10454, 8806, 5398, 10455, 1637, 7529, 7834, 7861, 5934, 1259, 504, 1509, 5265, 10456, 10458, 10460, 8575, 10331, 6218, 6217, 10511, 8810, 7526, 7530, 2183, 5214, 10512, 10552, 10558, 10559, 10327, 14514, 10489, 2]
 // Exports: default
 
-// Module 10450 (UserSettingsPremium)
+// Module 10453 (UserSettingsPremium)
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7526 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
-import useAndroidAndLegacyIOSPremiumDiscountOffer2 from "useAndroidAndLegacyIOSPremiumDiscountOffer" /* 8804 */;
-import UserOfferActionCreators from "UserOfferActionCreators" /* 8808 */;
-import hooks_usePremiumDiscountOffer from "hooks/usePremiumDiscountOffer" /* 10451 */;
-import useStoreConnectionErrorAlertDefault from "useStoreConnectionErrorAlert" /* 10452 */;
-import BillingActionCreatorsDefault from "BillingActionCreators" /* 10457 */;
-import UserTrialActionCreatorsDefault from "UserTrialActionCreators" /* 10508 */;
+import useAndroidAndLegacyIOSPremiumDiscountOffer2 from "useAndroidAndLegacyIOSPremiumDiscountOffer" /* 8806 */;
+import UserOfferActionCreators from "UserOfferActionCreators" /* 8810 */;
+import hooks_usePremiumDiscountOffer from "hooks/usePremiumDiscountOffer" /* 10454 */;
+import useStoreConnectionErrorAlertDefault from "useStoreConnectionErrorAlert" /* 10455 */;
+import BillingActionCreatorsDefault from "BillingActionCreators" /* 10460 */;
+import UserTrialActionCreatorsDefault from "UserTrialActionCreators" /* 10511 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserStore from "UserStore" /* 1392 */;
 import SubscriptionPlanStore from "SubscriptionPlanStore" /* 2187 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
-import EntitlementStore from "EntitlementStore" /* 8570 */;
+import EntitlementStore from "EntitlementStore" /* 8572 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 import IAPStore from "IAPStore" /* 6204 */;
 import Constants from "Constants" /* 1071 */;
@@ -44,12 +44,12 @@ let metroRequire;
 let tmp3;
 const useMountEffectDefault = tmp3(5934);
 const AnalyticsLocationDefault = tmp3(7861);
-const BlockedPaymentsCountryDisplayDefault = tmp3(10486);
-const PremiumSubscriptionDetailsDefault = tmp3(10509);
-const PremiumBillingInfoDefault = tmp3(10549);
-const PremiumAccountCreditDefault = tmp3(10555);
-const PremiumNitroHomeDefault = tmp3(10556);
-const PremiumMarketingPageDefault = tmp3(14505);
+const BlockedPaymentsCountryDisplayDefault = tmp3(10489);
+const PremiumSubscriptionDetailsDefault = tmp3(10512);
+const PremiumBillingInfoDefault = tmp3(10552);
+const PremiumAccountCreditDefault = tmp3(10558);
+const PremiumNitroHomeDefault = tmp3(10559);
+const PremiumMarketingPageDefault = tmp3(14514);
 ({ ActivityIndicator: hasOwnProperty, View: metroRequire, ScrollView: metroImportDefault } = react_native);
 ({ AnalyticEvents: closure_14, AppStates: closure_15, UserSettingsSections: closure_16, USER_SETTINGS_CONTAINER_HORIZONTAL_PADDING } = Constants);
 ({ PremiumTypes: closure_17, PREMIUM_SUBSCRIPTION_APPLICATION: closure_18 } = PremiumConstants);
@@ -79,7 +79,7 @@ export default function UserSettingsPremium(applicationId) {
   let tmp14;
   let tmp34Result;
   let tmp34Result5;
-  const f100879 = () => {
+  const f100973 = () => {
     const items = [premiumTrialOffer.getPremiumTypeSubscription(), premiumTrialOffer.hasFetchedSubscriptions()];
     return items;
   };
@@ -148,8 +148,8 @@ export default function UserSettingsPremium(applicationId) {
   });
   const items3 = [premiumTrialOffer];
   const tmp6Result = applicationId(504);
-  [tmp13, tmp14] = tmp6Result.useStateFromStoresArray(items3, f100879);
-  _slicedToArray(tmp6Result.useStateFromStoresArray(items3, f100879), 2);
+  [tmp13, tmp14] = tmp6Result.useStateFromStoresArray(items3, f100973);
+  _slicedToArray(tmp6Result.useStateFromStoresArray(items3, f100973), 2);
   const tmp6Result13 = applicationId(1509);
   state = tmp6Result13.useNavigation();
   const items4 = [state2];
@@ -193,7 +193,7 @@ export default function UserSettingsPremium(applicationId) {
     }
     return flag;
   });
-  const tmp6Result20 = applicationId(10455);
+  const tmp6Result20 = applicationId(10458);
   const isPaymentsBlocked = tmp6Result20.useIsPaymentsBlocked();
   callback = settingNavigationRoute.useCallback(() => {
     const obj = BillingActionCreatorsDefault;
@@ -296,9 +296,9 @@ export default function UserSettingsPremium(applicationId) {
     let TIER_2_LEADING = premiumFeatureCardOrder;
     if (null == premiumFeatureCardOrder) {
       if (premiumTrialOfferPremiumType === TIER_0.TIER_0) {
-        premiumFeatureCardOrder = tmp6(10324).PremiumFeatureCardOrder.TIER_0_LEADING;
+        premiumFeatureCardOrder = tmp6(10327).PremiumFeatureCardOrder.TIER_0_LEADING;
       } else if (premiumTrialOfferPremiumType === tmp37.TIER_2) {
-        premiumFeatureCardOrder = tmp6(10324).PremiumFeatureCardOrder.TIER_2_LEADING;
+        premiumFeatureCardOrder = tmp6(10327).PremiumFeatureCardOrder.TIER_2_LEADING;
       }
       TIER_2_LEADING = premiumFeatureCardOrder;
     }
@@ -332,7 +332,7 @@ export default function UserSettingsPremium(applicationId) {
       stateFromStores3 = tmp34(PremiumAccountCreditDefault, obj12);
     }
     if (TIER_2_LEADING == null) {
-      TIER_2_LEADING = tmp6(10324).PremiumFeatureCardOrder.TIER_2_LEADING;
+      TIER_2_LEADING = tmp6(10327).PremiumFeatureCardOrder.TIER_2_LEADING;
     }
     tmp34Result4 = tmp34(tmp3Result, obj9);
   }

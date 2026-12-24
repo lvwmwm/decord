@@ -1,14 +1,14 @@
-// Module ID: 19853
-// Function ID: 19854
+// Module ID: 19867
+// Function ID: 19868
 // Name: createConjureVibeyardLinkProject
-// Dependencies: [5, 8036, 7997, 1114, 4499, 11053, 11071, 572, 7984, 7992, 11041, 11047, 11073, 2]
+// Dependencies: [5, 8038, 7999, 1114, 4499, 11056, 11074, 572, 7986, 7994, 11044, 11050, 11076, 2]
 // Exports: default
 
-// Module 19853 (createConjureVibeyardLinkProject)
-import ConjureConnectionStore2 from "ConjureConnectionStore" /* 8036 */;
-import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11053 */;
+// Module 19867 (createConjureVibeyardLinkProject)
+import ConjureConnectionStore2 from "ConjureConnectionStore" /* 8038 */;
+import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11056 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7997 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, closure_4, closure_5, connState, dispatch, externalAppName, guild_id, message, name, opened, projectId, v0;
@@ -242,7 +242,7 @@ obj = function _createConjureVibeyardLinkProject() {
                 message = undefined;
                 c5 = 1;
                 c6 = 1;
-                return { value: "formatToPlainString", done: true };
+                return { value: "formatToPlainString", done: null };
               }
             } else if (1 === tmp4) {
               if (arg0 === 1) {

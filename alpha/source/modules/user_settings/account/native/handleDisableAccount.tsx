@@ -1,17 +1,17 @@
-// Module ID: 17312
-// Function ID: 17313
+// Module ID: 17324
+// Function ID: 17325
 // Name: handleDisableAccount
-// Dependencies: [5, 5262, 1392, 17313, 1114, 7521, 5832, 17269, 2]
+// Dependencies: [5, 5262, 1392, 17325, 1114, 7521, 5832, 17281, 2]
 // Exports: default
 
-// Module 17312 (handleDisableAccount)
-import TeamActionCreatorsDefault from "TeamActionCreators" /* 17313 */;
+// Module 17324 (handleDisableAccount)
+import TeamActionCreatorsDefault from "TeamActionCreators" /* 17325 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
-let c1, c3, c5, closure_2, currentUser, guildsArray;
+let c1, c3, c5, c6, currentUser, guildsArray;
 
 let obj = function _hasOwnedTeams() {
   obj = _asyncToGenerator(async (arg0, value) => {
@@ -243,58 +243,100 @@ obj = function _showAccountRemovalAlert() {
 };
 obj = function _handleDisableAccount() {
   obj = _asyncToGenerator(async (arg0, value) => {
-    let flag;
     let tmp7;
     function showAccountRemovalAlert() {
       return closure_1_8(...arguments);
     }
     let closure_0 = arg0;
-    if (1 === c5) {
+    if (c6 === 2) {
+      c6 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
       if (arg0 === 1) {
-        let c6 = 3;
         throw value;
       } else if (arg0 === 2) {
-        c6 = 3;
-        const obj4 = { value, done: true };
-        return obj4;
+        const obj2 = { value, done: true };
+        return obj2;
       } else {
-        tmp7 = c7;
-        if (!tmp7) {
-          c7 = true;
-          let c4 = 1;
-          tmp7 = showAccountRemovalAlert(flag);
-          c5 = 3;
-          c6 = 1;
-          const obj5 = { value: tmp7, done: false };
-          return obj5;
+        return { value: "JSON", done: null };
+      }
+    } else {
+      let c4;
+      try {
+        let closure_2;
+        let flag;
+        c6 = 2;
+        if (0 === c5) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            closure_2 = tmp;
+            let closure_1 = tmp7;
+            flag = closure_0;
+            if (closure_0 === undefined) {
+              flag = false;
+            }
+            c5 = 1;
+            c6 = 1;
+            return { value: "formatToPlainString", done: null };
+          }
+        } else {
+          if (1 === c5) {
+            if (arg0 === 1) {
+              c6 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c6 = 3;
+              const obj4 = { value, done: true };
+              return obj4;
+            } else {
+              tmp7 = c7;
+              if (!tmp7) {
+                c7 = true;
+                c4 = 1;
+                tmp7 = showAccountRemovalAlert(flag);
+                c5 = 3;
+                c6 = 1;
+                const obj5 = { value: tmp7, done: false };
+                return obj5;
+              }
+            }
+          } else if (2 === c5) {
+            tmp7 = closure_2;
+            c4 = 0;
+            c7 = false;
+            throw closure_3;
+          } else if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c4 = 0;
+            c7 = false;
+            c6 = 3;
+            obj = { value, done: true };
+            return obj;
+          } else {
+            c4 = 0;
+            c7 = false;
+          }
+          c6 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp13) {
+        closure_3 = tmp13;
+        if (0 === c4) {
+          c6 = 3;
+          throw tmp13;
+        } else {
+          c5 = 2;
         }
       }
-    } else if (2 === c5) {
-      tmp7 = closure_2;
-      c4 = 0;
-      c7 = false;
-      throw closure_3;
-    } else if (arg0 === 1) {
-      c6 = 3;
-      throw value;
-    } else if (arg0 === 2) {
-      c4 = 0;
-      c7 = false;
-      c6 = 3;
-      obj = { value, done: true };
-      return obj;
-    } else {
-      c4 = 0;
-      c7 = false;
     }
-    await "JSON";
-    closure_2 = tmp;
-    let closure_1 = tmp7;
-    flag = closure_0;
-    if (closure_0 === undefined) {
-      flag = false;
-    }
-    return "formatToPlainString";
   });
   return obj(...arguments);
 };

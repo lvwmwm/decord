@@ -224,22 +224,22 @@ obj = function _deleteVideoFilterAsset() {
             c4 = 3;
             return { value, done: true };
           } else {
-            const obj7 = closure_130_0(closure_130_2[7]);
-            id = obj7.getLastUsedVideoBackgroundOption(closure_130_5.getCurrentUser());
-            const obj8 = closure_130_0(closure_130_2[8]);
-            const result = obj8.isCustomBackgroundOption(id) && id.id === videoFilterAsset.id;
+            const obj8 = closure_130_0(closure_130_2[7]);
+            id = obj8.getLastUsedVideoBackgroundOption(closure_130_5.getCurrentUser());
+            const obj9 = closure_130_0(closure_130_2[8]);
+            const result = obj9.isCustomBackgroundOption(id) && id.id === videoFilterAsset.id;
             if (result) {
               closure_130_10(null);
             }
-            const obj9 = { type: "VIDEO_FILTER_ASSET_DELETE_SUCCESS", videoFilterAsset };
+            const obj7 = { type: "VIDEO_FILTER_ASSET_DELETE_SUCCESS", videoFilterAsset };
             obj = closure_130_1(closure_130_2[5]);
-            obj.dispatch(obj9);
+            obj.dispatch(obj7);
             c4 = 3;
             return { value: "JSON", done: null };
           }
-        } catch (tmp19) {
+        } catch (tmp23) {
           c4 = 3;
-          throw tmp19;
+          throw tmp23;
         }
       }
     })();

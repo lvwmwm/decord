@@ -1,19 +1,19 @@
-// Module ID: 17018
-// Function ID: 17019
+// Module ID: 17029
+// Function ID: 17030
 // Name: ChangeAvatarActionSheet
-// Dependencies: [19, 17, 1392, 1071, 21, 5398, 575, 504, 2183, 17005, 1114, 7876, 7817, 8916, 7113, 7022, 8420, 17006, 7834, 17008, 17007, 2]
+// Dependencies: [19, 17, 1392, 1071, 21, 5398, 575, 504, 2183, 17015, 1114, 7876, 7817, 8918, 7113, 7022, 8422, 17016, 7834, 17018, 17017, 2]
 // Exports: default
 
-// Module 17018 (ChangeAvatarActionSheet)
+// Module 17029 (ChangeAvatarActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
-import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 17005 */;
-import UserProfileUpsellButtonDefault from "UserProfileUpsellButton" /* 17006 */;
-import ProfileEditNitroSubLabelDefault from "ProfileEditNitroSubLabel" /* 17007 */;
-import ProfileEditNitroUpsellRowDefault from "ProfileEditNitroUpsellRow" /* 17008 */;
+import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 17015 */;
+import UserProfileUpsellButtonDefault from "UserProfileUpsellButton" /* 17016 */;
+import ProfileEditNitroSubLabelDefault from "ProfileEditNitroSubLabel" /* 17017 */;
+import ProfileEditNitroUpsellRowDefault from "ProfileEditNitroUpsellRow" /* 17018 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
@@ -35,8 +35,8 @@ const TableRowGroup3 = tmp2(7113);
 const BottomSheetTitleHeader3 = tmp2(7817);
 const useAnalyticsLocations = tmp2(7834);
 const ActionSheet3 = tmp2(7876);
-const _mod8420 = tmp2(8420);
-const NitroWheelIcon = tmp2(8916);
+const _mod8422 = tmp2(8422);
+const NitroWheelIcon = tmp2(8918);
 const View = react_native.View;
 const AnalyticsObjects = Constants.AnalyticsObjects;
 ({ jsx: metroRequire, jsxs: metroImportDefault, Fragment: metroImportAll } = Fragment);
@@ -207,14 +207,14 @@ export default function ChangeAvatarActionSheet(showRemoveAvatar) {
         obj19 = { style: tmp.upsellTitleContainer, children: items5 };
         const TableRow3 = TableRow9.TableRow;
         const obj20 = { text: intl7.string(intl18.t.xZ0Wot) };
-        const FormLabel = _mod8420.FormLabel;
+        const FormLabel = _mod8422.FormLabel;
         intl7 = intl18.intl;
         items5 = [metroRequire(FormLabel, obj20), ];
         const obj21 = { style: tmp.nitroWheel, size: "sm" };
         items5[1] = metroRequire(NitroWheelIcon.NitroWheelIcon, obj21);
         obj22 = { children: items6 };
         const obj23 = { style: tmp.sublabel, numberOfLines: 3, text: intl8.string(intl18.t.L3UPqR) };
-        const FormSubLabel = _mod8420.FormSubLabel;
+        const FormSubLabel = _mod8422.FormSubLabel;
         intl8 = intl18.intl;
         items6 = [metroRequire(FormSubLabel, obj23), ];
         const obj24 = { style: tmp.upsellButton, children: metroRequire(tmp5Result4, obj25) };
@@ -231,14 +231,14 @@ export default function ChangeAvatarActionSheet(showRemoveAvatar) {
         obj27 = { style: tmp.upsellTitleContainer, children: metroRequire(FormLabel2, obj28) };
         const TableRow4 = TableRow9.TableRow;
         obj28 = { text: intl10.string(intl18.t.BVcYCx) };
-        FormLabel2 = _mod8420.FormLabel;
+        FormLabel2 = _mod8422.FormLabel;
         intl10 = intl18.intl;
         tmp12Result5 = tmp12(TableRow4, obj26);
       }
       items4[3] = tmp12Result5;
       let tmp12Result6 = flag;
       if (tmp12Result6) {
-        const obj29 = { label: metroRequire(_mod8420.FormLabel, obj30), onPress: handleRemoveAvatarSelect };
+        const obj29 = { label: metroRequire(_mod8422.FormLabel, obj30), onPress: handleRemoveAvatarSelect };
         const TableRow5 = TableRow9.TableRow;
         obj30 = { style: items7, text: stringResult };
         items7 = [, ];

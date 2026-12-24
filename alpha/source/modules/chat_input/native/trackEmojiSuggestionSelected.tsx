@@ -1,10 +1,10 @@
-// Module ID: 11563
-// Function ID: 11564
+// Module ID: 11566
+// Function ID: 11567
 // Name: trackEmojiSuggestionSelected
 // Dependencies: [1071, 5785, 2]
 // Exports: default
 
-// Module 11563 (trackEmojiSuggestionSelected)
+// Module 11566 (trackEmojiSuggestionSelected)
 import Constants from "Constants" /* 1071 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
 import size from "module_2" /* 2 */;

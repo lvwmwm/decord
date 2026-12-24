@@ -1,10 +1,10 @@
-// Module ID: 10158
-// Function ID: 10159
+// Module ID: 10161
+// Function ID: 10162
 // Name: useCanSpeakInChannel
 // Dependencies: [502, 504, 6015, 2]
 // Exports: default
 
-// Module 10158 (useCanSpeakInChannel)
+// Module 10161 (useCanSpeakInChannel)
 import get_initialized from "get initialized" /* 504 */;
 import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6015 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

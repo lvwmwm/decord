@@ -1,15 +1,15 @@
-// Module ID: 12497
-// Function ID: 12498
+// Module ID: 12503
+// Function ID: 12504
 // Name: ConversationPreviewMessage
-// Dependencies: [19, 17, 5399, 5311, 21, 8588, 8876, 5398, 575, 504, 6021, 8645, 5226, 5223, 1189, 5925, 10255, 2]
+// Dependencies: [19, 17, 5399, 5311, 21, 8590, 8878, 5398, 575, 504, 6021, 8647, 5226, 5223, 1189, 5925, 10258, 2]
 // Exports: default
 
-// Module 12497 (ConversationPreviewMessage)
+// Module 12503 (ConversationPreviewMessage)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DateUtils from "DateUtils" /* 5223 */;
-import RowGeneratorDefault from "RowGenerator" /* 8588 */;
-import RowGeneratorTypes from "RowGeneratorTypes" /* 8876 */;
+import RowGeneratorDefault from "RowGenerator" /* 8590 */;
+import RowGeneratorTypes from "RowGeneratorTypes" /* 8878 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;

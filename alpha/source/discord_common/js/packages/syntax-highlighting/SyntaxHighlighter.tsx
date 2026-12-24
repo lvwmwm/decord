@@ -1,10 +1,10 @@
-// Module ID: 8746
-// Function ID: 8747
+// Module ID: 8748
+// Function ID: 8749
 // Name: SyntaxHighlighter
 // Dependencies: [5, 2]
 // Exports: segment
 
-// Module 8746 (SyntaxHighlighter)
+// Module 8748 (SyntaxHighlighter)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -59,9 +59,9 @@ class SyntaxHighlighter {
               closure_0 = tmp;
               instance = undefined;
               const WebAssembly2 = globalThis.WebAssembly;
-              const tmp15 = closure_0 instanceof globalThis.WebAssembly.Module;
+              const tmp11 = closure_0 instanceof globalThis.WebAssembly.Module;
               const instantiateResult = globalThis.WebAssembly.instantiate(closure_0);
-              if (tmp15) {
+              if (tmp11) {
                 c2 = 2;
                 c3 = 1;
                 const obj4 = { value: instantiateResult, done: false };
@@ -101,9 +101,9 @@ class SyntaxHighlighter {
             const obj7 = { value: new SyntaxHighlighter(instance.exports), done: true };
             return obj7;
           }
-        } catch (tmp9) {
+        } catch (tmp13) {
           c3 = 3;
-          throw tmp9;
+          throw tmp13;
         }
       }
     })();

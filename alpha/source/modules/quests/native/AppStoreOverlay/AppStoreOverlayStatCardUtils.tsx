@@ -1,10 +1,10 @@
-// Module ID: 10080
-// Function ID: 10081
+// Module ID: 10083
+// Function ID: 10084
 // Name: AppStoreOverlayStatCardUtils
 // Dependencies: [2]
 // Exports: formatAppStoreChartRank, formatAppStoreRatingCount, formatAppStoreRatingValue, getAppStoreStarFillAmounts
 
-// Module 10080 (AppStoreOverlayStatCardUtils)
+// Module 10083 (AppStoreOverlayStatCardUtils)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/AppStoreOverlay/AppStoreOverlayStatCardUtils.tsx");

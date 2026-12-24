@@ -1,21 +1,21 @@
-// Module ID: 14095
-// Function ID: 14096
+// Module ID: 14103
+// Function ID: 14104
 // Name: VoiceMessageChat
-// Dependencies: [32, 19, 17, 5399, 13448, 13449, 21, 1662, 5398, 575, 1383, 5936, 5942, 5951, 5916, 6778, 5925, 2]
+// Dependencies: [32, 19, 17, 5399, 13456, 13457, 21, 1662, 5398, 575, 1383, 5936, 5942, 5951, 5916, 6778, 5925, 2]
 
-// Module 14095 (VoiceMessageChat)
+// Module 14103 (VoiceMessageChat)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import spring_spring from "spring/spring" /* 5936 */;
 import springPresets from "springPresets" /* 5942 */;
 import timing_timing from "timing/timing" /* 5951 */;
 import utils_TimeUtils from "utils/TimeUtils" /* 6778 */;
-import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 13448 */;
+import VoiceMessagesUIStore from "VoiceMessagesUIStore" /* 13456 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import VoiceMessageConstants from "VoiceMessageConstants" /* 13449 */;
+import VoiceMessageConstants from "VoiceMessageConstants" /* 13457 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1383 */;
@@ -189,7 +189,7 @@ function VoiceMessageStoreDuration(animationValue) {
   const items1 = [first];
   const effect1 = react.useEffect(() => {
     let flash;
-    const f145452 = (arg0) => !arg0;
+    const f145611 = (arg0) => !arg0;
     if (null != flash) {
       if (flash !== constants.ENDED) {
         let num = 1000;
@@ -201,10 +201,10 @@ function VoiceMessageStoreDuration(animationValue) {
           num = num2;
         }
         flash = function flash() {
-          closure_5(f145452);
+          closure_5(f145611);
           const timeout = setTimeout(flash, num);
         };
-        closure_5(f145452);
+        closure_5(f145611);
         const _setTimeout = setTimeout;
         let timeout = setTimeout(flash, num);
         return () => {

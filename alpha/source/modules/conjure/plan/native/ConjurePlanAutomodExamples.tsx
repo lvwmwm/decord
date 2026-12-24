@@ -1,16 +1,16 @@
-// Module ID: 19767
-// Function ID: 19768
+// Module ID: 19781
+// Function ID: 19782
 // Name: ConjurePlanAutomodExamples
-// Dependencies: [19, 17, 21, 5398, 575, 19768, 1189, 1419, 5925, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 19782, 1189, 1419, 5925, 2]
 // Exports: default
 
-// Module 19767 (ConjurePlanAutomodExamples)
+// Module 19781 (ConjurePlanAutomodExamples)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import ConjurePlanAutomodOutcomes from "ConjurePlanAutomodOutcomes" /* 19768 */;
+import ConjurePlanAutomodOutcomes from "ConjurePlanAutomodOutcomes" /* 19782 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

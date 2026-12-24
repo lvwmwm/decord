@@ -1,9 +1,9 @@
-// Module ID: 16970
-// Function ID: 16971
+// Module ID: 16980
+// Function ID: 16981
 // Name: LocalMessageCacheManager
-// Dependencies: [5, 32, 5341, 502, 5250, 6333, 11205, 1071, 16971, 3, 1088, 510, 2178, 5223, 11214, 6228, 12715, 12566, 2128, 2130, 572, 6722, 9243, 2]
+// Dependencies: [5, 32, 5341, 502, 5250, 6333, 11208, 1071, 16981, 3, 1088, 510, 2178, 5223, 11217, 6228, 12721, 12572, 2128, 2130, 572, 6722, 9247, 2]
 
-// Module 16970 (LocalMessageCacheManager)
+// Module 16980 (LocalMessageCacheManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Storage3 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -11,17 +11,17 @@ import DurationsDefault from "Durations" /* 1088 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import DateUtils from "DateUtils" /* 5223 */;
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
-import createMessageDefault from "createMessage" /* 11214 */;
-import UploadActionCreatorsDefault from "UploadActionCreators" /* 12715 */;
+import createMessageDefault from "createMessage" /* 11217 */;
+import UploadActionCreatorsDefault from "UploadActionCreators" /* 12721 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import MessageRecord from "MessageRecord" /* 5341 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6333 */;
-import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11205 */;
+import SendMessageOptionsStore from "SendMessageOptionsStore" /* 11208 */;
 import Constants from "Constants" /* 1071 */;
-import MutexUtils from "MutexUtils" /* 16971 */;
+import MutexUtils from "MutexUtils" /* 16981 */;
 import LifecycleManager from "LifecycleManager" /* 2130 */;
 import size from "module_2" /* 2 */;
 

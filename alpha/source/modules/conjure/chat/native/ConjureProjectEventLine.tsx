@@ -1,28 +1,28 @@
-// Module ID: 19673
-// Function ID: 19674
+// Module ID: 19687
+// Function ID: 19688
 // Name: ConjureProjectEventLine
-// Dependencies: [19, 17, 8045, 21, 5398, 575, 19666, 19662, 19674, 19643, 504, 19676, 5924, 5925, 19678, 2]
+// Dependencies: [19, 17, 8038, 8047, 21, 5398, 575, 19680, 19676, 5924, 5925, 19688, 19657, 504, 1114, 4499, 19690, 5939, 19692, 2]
 // Exports: default
 
-// Module 19673 (ConjureProjectEventLine)
+// Module 19687 (ConjureProjectEventLine)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
+import intl2 from "intl" /* 1114 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import Stack_Stack from "Stack/Stack" /* 5924 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import useConjureRemixSettingsRequestDefault from "useConjureRemixSettingsRequest" /* 19643 */;
-import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19662 */;
-import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19666 */;
-import useConjureProjectEventLineDefault from "useConjureProjectEventLine" /* 19674 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8038 */;
+import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19676 */;
+import ConjureSelectedMentionDefault from "ConjureSelectedMention" /* 19680 */;
 import react from "react" /* 19 */;
-import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8045 */;
+import ConjureManagedCopyStore from "ConjureManagedCopyStore" /* 8047 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
-let importDefault;
-
-let hasOwnProperty;
+let c9;
+let metroImportAll;
 let metroImportDefault;
-let metroRequire;
 let obj2;
 function renderMention(arg0, arg1, arg2) {
   let closure_0 = arg0;
@@ -35,77 +35,114 @@ function renderMention(arg0, arg1, arg2) {
     }
   };
   const tmp = ConjureSelectedMentionDefault;
-  return closure_5(tmp, obj, arg2);
+  return closure_7(tmp, obj, arg2);
+}
+function BulletList(arg0) {
+  let items;
+  ({ items, styles: require } = arg0);
+  let obj = {
+    spacing: 4,
+    children: items.map((children, index) => {
+      let items;
+      const obj = { style: require.bulletRow, children: items };
+      items = [metroImportDefault(Text_Text.Text, { variant: "body-md/normal", color: "text-muted", children: "\u2022" }), ];
+      const obj2 = { variant: "body-md/normal", color: "text-default", style: require.bulletText, children };
+      items[1] = metroImportDefault(Text_Text.Text, obj2);
+      return metroImportAll(View, obj, index);
+    })
+  };
+  const Stack = Stack_Stack.Stack;
+  return closure_7(Stack, obj);
 }
 const View = react_native.View;
-({ jsx: hasOwnProperty, jsxs: metroRequire, Fragment: metroImportDefault } = Fragment);
-let obj = { bulletRow: obj2, bulletText: { flex: 1 } };
+const sendUserMessage = ConjureConnectionStore.sendUserMessage;
+({ jsx: metroImportDefault, jsxs: metroImportAll, Fragment: c9 } = Fragment);
+let obj = { bulletRow: obj2, bulletText: { flex: 1 }, actions: { alignItems: "flex-start" } };
 obj2 = { flexDirection: "row", gap: nativeDefault.space.PX_8, paddingLeft: nativeDefault.space.PX_4 };
-let closure_8 = createStyles.createStyles(obj);
+let closure_10 = createStyles.createStyles(obj);
 const result = size.fileFinishedImporting("modules/conjure/chat/native/ConjureProjectEventLine.tsx");
 
 export default function ConjureProjectEventLine(projectId) {
-  let askId;
-  let closure_1;
+  let Button;
+  let canSend;
   let event;
-  let remixedEventBullets;
-  let tmp17Result2;
+  let intl;
+  let items4;
+  let obj6;
   projectId = projectId.projectId;
-  ({ askId, event } = projectId);
-  const onInputFocusChange = projectId.onInputFocusChange;
-  importDefault = closure_8();
-  const tmp3 = useConjureProjectEventLineDefault(projectId, event, renderMention);
-  const tmp4 = useConjureRemixSettingsRequestDefault(projectId, event, askId);
-  projectId(504);
-  [][0] = projectId;
-  if ("voice_channel_pin" === event.type) {
-    let obj2 = { projectId };
-    tmp17Result2 = closure_5(tmp(19676), obj2);
-  } else {
-    let tmp17Result;
-    let tmp10;
-    const tmp18 = closure_7;
-    if ("remixed" === event.type) {
-      const Stack = tmp5(5924).Stack;
-      const obj3 = { variant: "body-md/normal", color: "text-default", children: tmp3 };
-      let items = [closure_5(projectId(5925).Text, obj3), ];
-      const Stack2 = tmp5(5924).Stack;
-      let tmp13 = true === event.copy;
-      const getRemixedEventBullets = projectId(19674).getRemixedEventBullets;
-      projectId(19674);
-      if (!tmp13) {
-        tmp13 = tmp7;
-      }
-      const obj4 = { spacing: 8, children: items };
-      const obj5 = {
-        spacing: 4,
-        children: remixedEventBullets.map((children, index) => {
-              let items;
-              const obj = { style: closure_1.bulletRow, children: items };
-              items = [hasOwnProperty(Text_Text.Text, { variant: "body-md/normal", color: "text-muted", children: "\u2022" }), ];
-              const obj2 = { variant: "body-md/normal", color: "text-default", style: closure_1.bulletText, children };
-              items[1] = hasOwnProperty(Text_Text.Text, obj2);
-              return metroRequire(View, obj, index);
-            })
-      };
-      remixedEventBullets = getRemixedEventBullets(tmp13);
-      items[1] = closure_5(Stack2, obj5);
-      tmp17Result = tmp17(Stack, obj4);
-      tmp10 = tmp11;
-    } else {
-      let obj = { variant: "body-md/normal", color: "text-default", children: tmp3 };
-      tmp17Result = closure_5(tmp5(5925).Text, obj);
-      tmp10 = closure_5;
-    }
-    const items1 = [tmp17Result, ];
-    let tmp10Result = null;
-    if (null != tmp4) {
-      const obj6 = { projectId, kind: "settings", request: tmp4.request, askId, onInputFocusChange };
-      tmp10Result = tmp10(tmp(19678), obj6);
-    }
-    const obj7 = { children: items1 };
-    items1[1] = tmp10Result;
-    tmp17Result2 = tmp17(tmp18, obj7);
+  const askId = projectId.askId;
+  ({ event, canSend } = projectId);
+  if (canSend === undefined) {
+    canSend = false;
   }
-  return tmp17Result2;
+  const onInputFocusChange = projectId.onInputFocusChange;
+  const tmp = closure_10();
+  const tmp4 = askId(19688)(projectId, event, renderMention);
+  const tmp5 = askId(19657)(projectId, event, askId);
+  let obj = projectId(504);
+  const items = [ConjureManagedCopyStore];
+  const items1 = [projectId];
+  const items2 = [askId, projectId];
+  const stateFromStores = obj.useStateFromStores(items, () => null != ConjureManagedCopyStore.getCopy(projectId), items1);
+  if ("voice_channel_pin" === event.type) {
+    const obj2 = { projectId };
+    return closure_7(askId(19690), obj2);
+  } else if ("upstream_update_notice" === event.type) {
+    const Stack2 = tmp6(5924).Stack;
+    const obj3 = { variant: "body-md/normal", color: "text-default", children: tmp4 };
+    const items3 = [closure_7(projectId(5925).Text, obj3), , ];
+    const obj4 = { items: event.summary, styles: tmp };
+    items3[1] = closure_7(BulletList, obj4);
+    let tmp20Result = null;
+    const tmp19 = closure_8;
+    if (true !== event.auto_applied) {
+      const obj5 = { style: tmp.actions, children: closure_7(Button, obj6) };
+      obj6 = { variant: "secondary", size: "sm", text: intl.string(askId(4499).jNjtpQ), disabled: !canSend, onPress: tmp8 };
+      Button = tmp6(5939).Button;
+      intl = tmp6(1114).intl;
+      tmp20Result = tmp20(View, obj5);
+    }
+    const obj7 = { spacing: 8, children: items3 };
+    items3[2] = tmp20Result;
+    return tmp19(Stack2, obj7);
+  } else {
+    let remixedEventBullets;
+    if ("remixed" === event.type) {
+      let tmp10 = true === event.copy;
+      const getRemixedEventBullets = projectId(19688).getRemixedEventBullets;
+      projectId(19688);
+      if (!tmp10) {
+        tmp10 = stateFromStores;
+      }
+      remixedEventBullets = getRemixedEventBullets(tmp10, event.conversion);
+    } else {
+      remixedEventBullets = [];
+    }
+    if ("remixed" === event.type) {
+      let tmp11Result;
+      let tmp15;
+      if (remixedEventBullets.length > 0) {
+        const obj8 = { spacing: 8, children: items4 };
+        const Stack = tmp6(5924).Stack;
+        const obj9 = { variant: "body-md/normal", color: "text-default", children: tmp4 };
+        items4 = [closure_7(projectId(5925).Text, obj9), ];
+        const obj10 = { items: remixedEventBullets, styles: tmp };
+        items4[1] = closure_7(BulletList, obj10);
+        tmp11Result = tmp11(Stack, obj8);
+        tmp15 = closure_7;
+      }
+      const items5 = [tmp11Result, ];
+      let tmp15Result = null;
+      if (null != tmp5) {
+        const obj11 = { projectId, kind: "settings", request: tmp5.request, askId, onInputFocusChange };
+        tmp15Result = tmp15(tmp2(19692), obj11);
+      }
+      const obj12 = { children: items5 };
+      items5[1] = tmp15Result;
+      return closure_8(tmp12, obj12);
+    }
+    const obj13 = { variant: "body-md/normal", color: "text-default", children: tmp4 };
+    tmp11Result = closure_7(tmp6(5925).Text, obj13);
+    tmp15 = closure_7;
+  }
 };

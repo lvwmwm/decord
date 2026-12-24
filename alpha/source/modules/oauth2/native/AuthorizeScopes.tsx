@@ -1,10 +1,10 @@
-// Module ID: 15527
-// Function ID: 15528
+// Module ID: 15538
+// Function ID: 15539
 // Name: AuthorizeScopes
-// Dependencies: [19, 17, 21, 5398, 1114, 7145, 575, 7850, 5925, 6884, 6041, 8070, 6042, 2]
+// Dependencies: [19, 17, 21, 5398, 1114, 7145, 575, 7850, 5925, 6884, 6041, 8072, 6042, 2]
 // Exports: default
 
-// Module 15527 (AuthorizeScopes)
+// Module 15538 (AuthorizeScopes)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -108,7 +108,7 @@ export default function AuthorizeScopes(accountScopes) {
       PZpY9c = t["1Hz+Sl"];
       tmp5 = tmp15;
     }
-    let hasItem = integrationType === tmp5(8070).ApplicationIntegrationType.USER_INSTALL;
+    let hasItem = integrationType === tmp5(8072).ApplicationIntegrationType.USER_INSTALL;
     if (hasItem) {
       hasItem = requestedScopes.includes(tmp5(6042).OAuth2Scopes.APPLICATIONS_COMMANDS);
     }

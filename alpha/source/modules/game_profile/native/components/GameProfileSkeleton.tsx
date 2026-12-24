@@ -1,15 +1,15 @@
-// Module ID: 9705
-// Function ID: 9706
+// Module ID: 9708
+// Function ID: 9709
 // Name: GameProfileSkeleton
-// Dependencies: [19, 17, 21, 5398, 575, 9706, 1662, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 9709, 1662, 2]
 // Exports: GameProfileSkeletonButton, GameProfileSkeletonContainer
 
-// Module 9705 (GameProfileSkeleton)
+// Module 9708 (GameProfileSkeleton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
-import GameProfileSkeletonPulse from "GameProfileSkeletonPulse" /* 9706 */;
+import GameProfileSkeletonPulse from "GameProfileSkeletonPulse" /* 9709 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

@@ -1,12 +1,12 @@
-// Module ID: 11290
-// Function ID: 11291
+// Module ID: 11293
+// Function ID: 11294
 // Name: useConjureRevealedText
-// Dependencies: [32, 19, 5399, 504, 11291, 11292, 2]
+// Dependencies: [32, 19, 5399, 504, 11294, 11295, 2]
 // Exports: useConjureRevealedText
 
-// Module 11290 (useConjureRevealedText)
-import ConjureStreamReveal from "ConjureStreamReveal" /* 11291 */;
-import conjurePageVisibility from "conjurePageVisibility" /* 11292 */;
+// Module 11293 (useConjureRevealedText)
+import ConjureStreamReveal from "ConjureStreamReveal" /* 11294 */;
+import conjurePageVisibility from "conjurePageVisibility" /* 11295 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -47,7 +47,7 @@ export function useConjureRevealedText(source, streaming) {
   if (arr2.target !== source) {
     let obj3 = { target: source, length };
     if (streaming) {
-      let tmpResult = tmp(11291);
+      let tmpResult = tmp(11294);
       length = tmpResult.reconcileRevealedLength(arr2.target, source, arr2.length);
     } else {
       length = source.length;
@@ -119,7 +119,7 @@ export function useConjureRevealedText(source, streaming) {
           _undefined(obj2);
         }
       }
-      const tmpResult = tmp(11292);
+      const tmpResult = tmp(11295);
       return tmpResult.subscribePageVisibility(flushIfHidden);
     }
   }, items2);

@@ -1,15 +1,15 @@
-// Module ID: 19671
-// Function ID: 19672
+// Module ID: 19685
+// Function ID: 19686
 // Name: ConjureAttachmentPills
-// Dependencies: [32, 19, 17, 21, 5398, 575, 11187, 1114, 4499, 6121, 11142, 11188, 11183, 6113, 7024, 5925, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 11190, 1114, 4499, 6121, 11145, 11191, 11186, 6113, 7024, 5925, 2]
 // Exports: default
 
-// Module 19671 (ConjureAttachmentPills)
+// Module 19685 (ConjureAttachmentPills)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11183 */;
-import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11187 */;
-import openConjureNativeImages from "openConjureNativeImages" /* 11188 */;
+import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11186 */;
+import useConjureAttachmentImage from "useConjureAttachmentImage" /* 11190 */;
+import openConjureNativeImages from "openConjureNativeImages" /* 11191 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

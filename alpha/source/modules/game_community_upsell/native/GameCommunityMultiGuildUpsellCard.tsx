@@ -1,18 +1,18 @@
-// Module ID: 19021
-// Function ID: 19022
+// Module ID: 19033
+// Function ID: 19034
 // Name: GameCommunityMultiGuildUpsellCard
-// Dependencies: [5, 32, 19, 17, 5399, 5331, 5262, 1071, 21, 5398, 575, 504, 1419, 1453, 1503, 9204, 9203, 6800, 6804, 1114, 9031, 6121, 9587, 1189, 5925, 5939, 10247, 8273, 8087, 2]
+// Dependencies: [5, 32, 19, 17, 5399, 5331, 5262, 1071, 21, 5398, 575, 504, 1419, 1453, 1503, 9206, 9205, 6800, 6804, 1114, 9033, 6121, 9590, 1189, 5925, 5939, 10250, 8275, 8089, 2]
 // Exports: default
 
-// Module 19021 (GameCommunityMultiGuildUpsellCard)
+// Module 19033 (GameCommunityMultiGuildUpsellCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import ImageLoaderUtils from "ImageLoaderUtils" /* 1453 */;
-import MoreHorizontalIcon from "MoreHorizontalIcon" /* 8087 */;
-import IconButton2 from "IconButton" /* 8273 */;
-import transitionToGuild from "transitionToGuild" /* 9204 */;
+import MoreHorizontalIcon from "MoreHorizontalIcon" /* 8089 */;
+import IconButton2 from "IconButton" /* 8275 */;
+import transitionToGuild from "transitionToGuild" /* 9206 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

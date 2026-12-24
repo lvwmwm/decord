@@ -1,31 +1,31 @@
-// Module ID: 11394
-// Function ID: 11395
+// Module ID: 11397
+// Function ID: 11398
 // Name: InAppNotificationContainer
-// Dependencies: [32, 19, 17, 11395, 11380, 1071, 21, 1662, 5398, 11396, 11440, 11443, 11444, 11489, 11490, 12029, 12066, 12069, 12070, 1363, 12077, 11379, 504, 5934, 5951, 1715, 1259, 7189, 5936, 1189, 7790, 11423, 2]
+// Dependencies: [32, 19, 17, 11398, 11383, 1071, 21, 1662, 5398, 11399, 11443, 11446, 11447, 11492, 11493, 12033, 12070, 12073, 12074, 1363, 12081, 11382, 504, 5934, 5951, 1715, 1259, 7189, 5936, 1189, 7790, 11426, 2]
 // Exports: default
 
-// Module 11394 (InAppNotificationContainer)
+// Module 11397 (InAppNotificationContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import timing_timing from "timing/timing" /* 5951 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11379 */;
-import MessageNotificationDefault from "MessageNotification" /* 11396 */;
-import MessageFailedToSendNotificationDefault from "MessageFailedToSendNotification" /* 11440 */;
-import ForumThreadCreatedNotificationDefault from "ForumThreadCreatedNotification" /* 11443 */;
-import BugReporterNotification from "BugReporterNotification" /* 11444 */;
-import AlertNotificationDefault from "AlertNotification" /* 11489 */;
-import ReactionNotificationDefault from "ReactionNotification" /* 11490 */;
-import ReminderNotificationDefault from "ReminderNotification" /* 12029 */;
-import RestrictedHoursWarningNotificationDefault from "RestrictedHoursWarningNotification" /* 12066 */;
-import MessageRequestNotificationDefault from "MessageRequestNotification" /* 12069 */;
-import StageSpeakInviteNotificationDefault from "StageSpeakInviteNotification" /* 12070 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11382 */;
+import MessageNotificationDefault from "MessageNotification" /* 11399 */;
+import MessageFailedToSendNotificationDefault from "MessageFailedToSendNotification" /* 11443 */;
+import ForumThreadCreatedNotificationDefault from "ForumThreadCreatedNotification" /* 11446 */;
+import BugReporterNotification from "BugReporterNotification" /* 11447 */;
+import AlertNotificationDefault from "AlertNotification" /* 11492 */;
+import ReactionNotificationDefault from "ReactionNotification" /* 11493 */;
+import ReminderNotificationDefault from "ReminderNotification" /* 12033 */;
+import RestrictedHoursWarningNotificationDefault from "RestrictedHoursWarningNotification" /* 12070 */;
+import MessageRequestNotificationDefault from "MessageRequestNotification" /* 12073 */;
+import StageSpeakInviteNotificationDefault from "StageSpeakInviteNotification" /* 12074 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import NativeMenuStore from "NativeMenuStore" /* 11395 */;
-import InAppNotificationConstants from "InAppNotificationConstants" /* 11380 */;
+import NativeMenuStore from "NativeMenuStore" /* 11398 */;
+import InAppNotificationConstants from "InAppNotificationConstants" /* 11383 */;
 import Constants from "Constants" /* 1071 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

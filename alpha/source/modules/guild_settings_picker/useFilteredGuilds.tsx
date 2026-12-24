@@ -1,10 +1,10 @@
-// Module ID: 15801
-// Function ID: 15802
+// Module ID: 15812
+// Function ID: 15813
 // Name: useFilteredGuilds
 // Dependencies: [19, 5262, 6262, 1392, 504, 38, 2]
 // Exports: default
 
-// Module 15801 (useFilteredGuilds)
+// Module 15812 (useFilteredGuilds)
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import SortedGuildStore from "SortedGuildStore" /* 6262 */;

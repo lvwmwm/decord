@@ -115,16 +115,16 @@ if (!tmp5) {
 if (!tmp6) {
   const _Object = Object;
 } else {
-  fromEntries = function fromEntries(found) {
+  fromEntries = function fromEntries(_Map1) {
     let length;
     const obj = {};
     let num = 0;
-    if (0 < found.length) {
+    if (0 < _Map1.length) {
       do {
-        let tmp = found[num];
+        let tmp = _Map1[num];
         obj[tmp[0]] = tmp[1];
         num = num + 1;
-        length = found.length;
+        length = _Map1.length;
       } while (num < length);
     }
     return obj;

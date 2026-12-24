@@ -1,9 +1,9 @@
-// Module ID: 12354
-// Function ID: 12355
+// Module ID: 12360
+// Function ID: 12361
 // Name: ConjureSharedProjectStore
 // Dependencies: [504, 6048, 572, 2]
 
-// Module 12354 (ConjureSharedProjectStore)
+// Module 12360 (ConjureSharedProjectStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import conjureProjectLink from "conjureProjectLink" /* 6048 */;

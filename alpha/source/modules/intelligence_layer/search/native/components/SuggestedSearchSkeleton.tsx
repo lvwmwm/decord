@@ -1,16 +1,16 @@
-// Module ID: 20002
-// Function ID: 20003
+// Module ID: 20016
+// Function ID: 20017
 // Name: SuggestedSearchSkeleton
-// Dependencies: [19, 17, 12387, 9304, 21, 5398, 575, 1662, 5951, 2]
+// Dependencies: [19, 17, 12393, 9307, 21, 5398, 575, 1662, 5951, 2]
 // Exports: default
 
-// Module 20002 (SuggestedSearchSkeleton)
+// Module 20016 (SuggestedSearchSkeleton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5951 */;
-import SearchConstants from "SearchConstants" /* 9304 */;
-import SmartSearchConstants from "SmartSearchConstants" /* 12387 */;
+import SearchConstants from "SearchConstants" /* 9307 */;
+import SmartSearchConstants from "SmartSearchConstants" /* 12393 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

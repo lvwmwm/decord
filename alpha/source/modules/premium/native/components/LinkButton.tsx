@@ -1,10 +1,10 @@
-// Module ID: 10554
-// Function ID: 10555
+// Module ID: 10557
+// Function ID: 10558
 // Name: LinkButton
 // Dependencies: [19, 21, 5398, 7031, 5925, 2]
 // Exports: LinkButton
 
-// Module 10554 (LinkButton)
+// Module 10557 (LinkButton)
 import Pressables from "Pressables" /* 7031 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

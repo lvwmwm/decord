@@ -1,15 +1,15 @@
-// Module ID: 12243
-// Function ID: 12244
+// Module ID: 12249
+// Function ID: 12250
 // Name: AppChannelIcon
-// Dependencies: [19, 17, 21, 5398, 575, 11300, 11301, 12244, 6996, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 11303, 11304, 12250, 6996, 2]
 // Exports: default
 
-// Module 12243 (AppChannelIcon)
+// Module 12249 (AppChannelIcon)
 import nativeDefault from "native" /* 575 */;
 import AppsIcon from "AppsIcon" /* 6996 */;
-import ConjureProjectIcon from "ConjureProjectIcon" /* 11300 */;
-import useConjureProjectIcon from "useConjureProjectIcon" /* 11301 */;
-import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 12244 */;
+import ConjureProjectIcon from "ConjureProjectIcon" /* 11303 */;
+import useConjureProjectIcon from "useConjureProjectIcon" /* 11304 */;
+import ConjureAppSheetIconDefault from "ConjureAppSheetIcon" /* 12250 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

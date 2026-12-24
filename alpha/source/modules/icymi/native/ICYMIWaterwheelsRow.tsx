@@ -1,13 +1,13 @@
-// Module ID: 19410
-// Function ID: 19411
+// Module ID: 19423
+// Function ID: 19424
 // Name: ICYMIWaterwheelsRow
-// Dependencies: [19, 21, 19035, 19040, 2]
+// Dependencies: [19, 21, 19047, 19052, 2]
 // Exports: default
 
-// Module 19410 (ICYMIWaterwheelsRow)
+// Module 19423 (ICYMIWaterwheelsRow)
 import Fragment from "Fragment" /* 21 */;
-import useWaterwheelsActions from "useWaterwheelsActions" /* 19035 */;
-import WaterwheelsCard from "WaterwheelsCard" /* 19040 */;
+import useWaterwheelsActions from "useWaterwheelsActions" /* 19047 */;
+import WaterwheelsCard from "WaterwheelsCard" /* 19052 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

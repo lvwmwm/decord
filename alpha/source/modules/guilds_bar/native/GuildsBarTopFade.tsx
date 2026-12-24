@@ -1,14 +1,14 @@
-// Module ID: 19144
-// Function ID: 19145
+// Module ID: 19156
+// Function ID: 19157
 // Name: GuildsBarTopFade
-// Dependencies: [19, 21, 575, 5398, 5916, 5537, 1089, 1662, 5952, 12485, 2]
+// Dependencies: [19, 21, 575, 5398, 5916, 5537, 1089, 1662, 5952, 12491, 2]
 // Exports: default
 
-// Module 19144 (GuildsBarTopFade)
+// Module 19156 (GuildsBarTopFade)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
-import useAppFrameDefault from "useAppFrame" /* 12485 */;
+import useAppFrameDefault from "useAppFrame" /* 12491 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

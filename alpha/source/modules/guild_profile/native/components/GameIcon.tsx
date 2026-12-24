@@ -1,15 +1,15 @@
-// Module ID: 15053
-// Function ID: 15054
+// Module ID: 15063
+// Function ID: 15064
 // Name: GameIcon
-// Dependencies: [19, 17, 21, 5398, 575, 1419, 15054, 7031, 6121, 15055, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 1419, 15064, 7031, 6121, 15065, 2]
 // Exports: default
 
-// Module 15053 (GameIcon)
+// Module 15063 (GameIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import ClanGameplayActivity from "ClanGameplayActivity" /* 15054 */;
+import ClanGameplayActivity from "ClanGameplayActivity" /* 15064 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -77,7 +77,7 @@ export default function GameIcon(arg0) {
       if (tmp14Result) {
         const obj4 = { style: tmp.gameIconMask, children: hasOwnProperty(FireIcon2, obj5) };
         obj5 = { style: tmp.fireIcon, color: tmp15(575).unsafe_rawColors.ORANGE_260 };
-        FireIcon2 = tmp7(15055).FireIcon;
+        FireIcon2 = tmp7(15065).FireIcon;
         tmp14Result = tmp14(View, obj4);
       }
       items2[1] = tmp14Result;
@@ -93,7 +93,7 @@ export default function GameIcon(arg0) {
       if (tmp19Result) {
         const obj8 = { style: tmp.gameIconMask, children: hasOwnProperty(FireIcon, obj9) };
         obj9 = { style: tmp.fireIcon, color: tmp20(575).unsafe_rawColors.ORANGE_330 };
-        FireIcon = tmp7(15055).FireIcon;
+        FireIcon = tmp7(15065).FireIcon;
         tmp19Result = tmp19(tmp18, obj8);
       }
       items4[1] = tmp19Result;

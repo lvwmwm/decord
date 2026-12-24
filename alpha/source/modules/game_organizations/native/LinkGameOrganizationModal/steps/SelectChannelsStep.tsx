@@ -1,21 +1,21 @@
-// Module ID: 21128
-// Function ID: 21129
+// Module ID: 21142
+// Function ID: 21143
 // Name: SelectChannelsStep
-// Dependencies: [19, 5329, 21115, 21118, 1071, 21, 6970, 5925, 6022, 1114, 2771, 5924, 575, 17073, 21129, 21132, 21131, 7135, 1509, 12777, 504, 8215, 8217, 21120, 21133, 12785, 6257, 5939, 21134, 2]
+// Dependencies: [19, 5329, 21129, 21132, 1071, 21, 6970, 5925, 6022, 1114, 2771, 5924, 575, 17085, 21143, 21146, 21145, 7135, 1509, 12783, 504, 8217, 8219, 21134, 21147, 12793, 6257, 5939, 21148, 2]
 // Exports: SelectChannelsStep
 
-// Module 21128 (SelectChannelsStep)
+// Module 21142 (SelectChannelsStep)
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import TextIcon from "TextIcon" /* 6970 */;
-import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 21118 */;
-import openLinkGameOrganizationChannelActionSheetDefault from "openLinkGameOrganizationChannelActionSheet" /* 21129 */;
-import channelLinkChoiceOptions from "channelLinkChoiceOptions" /* 21131 */;
-import getSelectableChannelsForLobbyDefault from "getSelectableChannelsForLobby" /* 21132 */;
-import canCreateNewChannelForLobbyDefault from "canCreateNewChannelForLobby" /* 21133 */;
+import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 21132 */;
+import openLinkGameOrganizationChannelActionSheetDefault from "openLinkGameOrganizationChannelActionSheet" /* 21143 */;
+import channelLinkChoiceOptions from "channelLinkChoiceOptions" /* 21145 */;
+import getSelectableChannelsForLobbyDefault from "getSelectableChannelsForLobby" /* 21146 */;
+import canCreateNewChannelForLobbyDefault from "canCreateNewChannelForLobby" /* 21147 */;
 import react from "react" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21115 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21129 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -126,7 +126,7 @@ function ChannelLinkChoiceField(linkableChannels) {
     accessibilityValueText: tmp11,
     children: tmp9Result
   };
-  items[0] = tmp12(linkableChannels(17073), obj4);
+  items[0] = tmp12(linkableChannels(17085), obj4);
   let tmp12Result = null;
   const tmp15 = closure_10;
   if (null != new_channel_name) {

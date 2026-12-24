@@ -1,140 +1,201 @@
 // Module ID: 9541
 // Function ID: 9542
-// Dependencies: []
-// Exports: byteLength, fromByteArray, toByteArray
+// Dependencies: [41, 42, 93, 95, 98, 9536, 9542]
 
 // Module 9541
-let items = [];
-let items1 = [];
-let closure_2 = typeof Uint8Array !== "undefined" ? Uint8Array : Array;
-let num = 0;
-do {
-  items[num] = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/"[num];
-  let charCodeAt = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/".charCodeAt;
-  items1["ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/".charCodeAt(num)] = num;
-  num = num + 1;
-} while (num < 64);
-items1["-".charCodeAt(0)] = 62;
-items1["_".charCodeAt(0)] = 63;
+import _mod9536 from "module_9536" /* 9536 */;
+import _mod9542 from "module_9542" /* 9542 */;
+import _classCallCheck from "_classCallCheck" /* 41 */;
+import _createClass from "_createClass" /* 42 */;
+import c3 from "_possibleConstructorReturn" /* 93 */;
+import _getPrototypeOf from "_getPrototypeOf" /* 95 */;
+import _inherits from "_inherits" /* 98 */;
 
-export function byteLength(arr) {
-  if (0 < arr.length % 4) {
-    const _Error = Error;
-    const self = this;
-    const self2 = this;
-    const error = new Error("Invalid string. Length must be a multiple of 4");
-    throw error;
-  } else {
-    let index = arr.indexOf("=");
-    if (-1 === index) {
-      index = length;
-    }
-    items = [index, ];
-    let num2 = 0;
-    if (index !== arr.length) {
-      num2 = 4 - index % 4;
-    }
-    items[1] = num2;
-    return 3 * (items[0] + items[1]) / 4 - items[1];
+function _isNativeReflectConstruct() {
+  try {
+    const _Boolean = Boolean;
+    const _Reflect = Reflect;
+    const _Boolean2 = Boolean;
+    let closure_0 = !valueOf.call(Reflect.construct(Boolean, [], () => {
+
+    }));
+    _isNativeReflectConstruct = function _isNativeReflectConstruct() {
+      return closure_0;
+    };
+    return _isNativeReflectConstruct();
+  } catch (err) {
   }
 }
-export function toByteArray(arr) {
-  let tmp2;
-  let tmp3;
-  if (0 < arr.length % 4) {
-    const _Error = Error;
-    const self3 = this;
-    const self4 = this;
-    const error = new Error("Invalid string. Length must be a multiple of 4");
-    throw error;
-  } else {
-    let index = arr.indexOf("=");
-    if (-1 === index) {
-      index = length;
-    }
-    items = [index, ];
-    let num = 0;
-    if (index !== arr.length) {
-      num = 4 - index % 4;
-    }
-    items[1] = num;
-    [tmp2, tmp3] = items;
+const uint32Array = new Uint32Array([1116352408, 1899447441, 3049323471, 3921009573, 961987163, 1508970993, 2453635748, 2870763221, 3624381080, 310598401, 607225278, 1426881987, 1925078388, 2162078206, 2614888103, 3248222580, 3835390401, 4022224774, 264347078, 604807628, 770255983, 1249150122, 1555081692, 1996064986, 2554220882, 2821834349, 2952996808, 3210313671, 3336571891, 3584528711, 113926993, 338241895, 666307205, 773529912, 1294757372, 1396182291, 1695183700, 1986661051, 2177026350, 2456956037, 2730485921, 2820302411, 3259730800, 3345764771, 3516065817, 3600352804, 4094571909, 275423344, 430227734, 506948616, 659060556, 883997877, 958139571, 1322822218, 1537002063, 1747873779, 1955562222, 2024104815, 2227730452, 2361852424, 2428436474, 2756734187, 3204031479, 3329325298]);
+const uint32Array1 = new Uint32Array([1779033703, 3144134277, 1013904242, 2773480762, 1359893119, 2600822924, 528734635, 1541459225]);
+const uint32Array2 = new Uint32Array(64);
+class SHA256 {
+  constructor() {
+    let constructResult;
     const self = this;
-    const self2 = this;
-    const tmp5 = new closure_2(3 * (tmp2 + tmp3) / 4 - tmp3);
-    let diff = tmp2;
-    if (tmp3 > 0) {
-      diff = tmp2 - 4;
+    _classCallCheck(this, SHA256);
+    const items = [64, 32, 8, false];
+    const obj = _getPrototypeOf(SHA256);
+    const tmp2 = _getPrototypeOf;
+    const tmp3 = c3;
+    if (_isNativeReflectConstruct()) {
+      const _Reflect = Reflect;
+      constructResult = Reflect.construct(obj, items, tmp2(self).constructor);
+    } else {
+      constructResult = obj.apply(self, items);
     }
-    let num11 = 0;
-    let num12 = 0;
-    let num13 = 0;
-    let num14 = 0;
-    if (0 < diff) {
+    const tmp3Result = tmp3(self, constructResult);
+    tmp3Result.A = uint32Array1[0] | 0;
+    tmp3Result.B = uint32Array1[1] | 0;
+    tmp3Result.C = uint32Array1[2] | 0;
+    tmp3Result.D = uint32Array1[3] | 0;
+    tmp3Result.E = uint32Array1[4] | 0;
+    tmp3Result.F = uint32Array1[5] | 0;
+    tmp3Result.G = uint32Array1[6] | 0;
+    tmp3Result.H = uint32Array1[7] | 0;
+    return tmp3Result;
+  }
+}
+_inherits(SHA256, _mod9542.HashMD);
+const entry = {
+  key: "get",
+  value: function get() {
+    const items = [, , , , , , , ];
+    ({ A: arr[0], B: arr[1], C: arr[2], D: arr[3], E: arr[4], F: arr[5], G: arr[6], H: arr[7] } = this);
+    return items;
+  }
+};
+let items = [
+  entry,
+  {
+    key: "set",
+    value: function set(arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7) {
+
+    }
+  },
+  {
+    key: "process",
+    value: function process(getUint32, arg1) {
+      let A;
+      let B;
+      let C;
+      let D;
+      let E;
+      let F;
+      let G;
+      let H;
+      let num2;
+      let tmp22;
+      let tmp23;
+      let tmp24;
+      let tmp25;
+      let tmp26;
+      let tmp27;
+      let tmp28;
+      let tmp29;
+      let sum = arg1;
+      let num = 0;
       do {
-        let tmp9 = items1[arr.charCodeAt(arr, num12)] << 18;
-        let tmp10 = items1[arr.charCodeAt(arr, num12 + 1)] << 12;
-        let tmp11 = items1[arr.charCodeAt(arr, num12 + 2)] << 6;
-        let tmp12 = tmp9 | tmp10 | tmp11 | items1[arr.charCodeAt(arr, num12 + 3)];
-        let sum = num11 + 1;
-        tmp5[num11] = tmp12 >> 16 & 255;
-        let sum1 = sum + 1;
-        tmp5[sum] = tmp12 >> 8 & 255;
-        num11 = sum1 + 1;
-        tmp5[sum1] = 255 & tmp12;
-        num12 = num12 + 4;
-        num13 = num11;
-        num14 = num12;
-      } while (num12 < diff);
+        uint32Array2[num] = getUint32.getUint32(sum, false);
+        num = num + 1;
+        sum = sum + 4;
+        num2 = 16;
+      } while (num < 16);
+      do {
+        let tmp4 = uint32Array2[num2 - 15];
+        let tmp5 = uint32Array2[num2 - 2];
+        let rotrResult = _mod9536.rotr(tmp4, 7);
+        let tmp9 = rotrResult ^ _mod9536.rotr(tmp4, 18) ^ tmp4 >>> 3;
+        let rotrResult1 = _mod9536.rotr(tmp5, 17);
+        uint32Array2[num2] = (rotrResult1 ^ _mod9536.rotr(tmp5, 19) ^ tmp5 >>> 10) + uint32Array2[num2 - 7] + tmp9 + uint32Array2[num2 - 16] | 0;
+        num2 = num2 + 1;
+      } while (num2 < 64);
+      const self = this;
+      ({ A, B, C, D, E, F, G, H } = this);
+      let num3 = 0;
+      do {
+        let rotrResult2 = _mod9536.rotr(E, 6);
+        let tmp14 = rotrResult2 ^ _mod9536.rotr(E, 11);
+        let sum1 = H + (tmp14 ^ _mod9536.rotr(E, 25));
+        let tmp18 = sum1 + _mod9542.Chi(E, F, G) + uint32Array[num3] + uint32Array2[num3] | 0;
+        let rotrResult3 = _mod9536.rotr(A, 2);
+        let tmp20 = rotrResult3 ^ _mod9536.rotr(A, 13);
+        let tmp21 = tmp20 ^ _mod9536.rotr(A, 22);
+        tmp22 = D + tmp18 | 0;
+        tmp23 = tmp18 + (tmp21 + _mod9542.Maj(A, B, C) | 0) | 0;
+        num3 = num3 + 1;
+        H = G;
+        tmp24 = G;
+        G = F;
+        tmp25 = F;
+        F = E;
+        tmp26 = E;
+        E = tmp22;
+        D = C;
+        tmp27 = C;
+        C = B;
+        tmp28 = B;
+        B = A;
+        tmp29 = A;
+        A = tmp23;
+      } while (num3 < 64);
+      const result = self.set(tmp23 + self.A | 0, tmp29 + self.B | 0, tmp28 + self.C | 0, tmp27 + self.D | 0, tmp22 + self.E | 0, tmp26 + self.F | 0, tmp25 + self.G | 0, tmp24 + self.H | 0);
     }
-    let sum2 = num13;
-    if (2 === tmp3) {
-      sum2 = num13 + 1;
-      const tmp17 = items1[arr.charCodeAt(arr, num14)] << 2;
-      tmp5[num13] = 255 & (tmp17 | items1[arr.charCodeAt(arr, num14 + 1)] >> 4);
+  },
+  {
+    key: "roundClean",
+    value: function roundClean() {
+      uint32Array2.fill(0);
     }
-    if (1 === tmp3) {
-      const tmp19 = items1[arr.charCodeAt(arr, num14)] << 10;
-      const tmp20 = items1[arr.charCodeAt(arr, num14 + 1)] << 4;
-      const tmp21 = tmp19 | tmp20 | items1[arr.charCodeAt(arr, num14 + 2)] >> 2;
-      tmp5[sum2] = tmp21 >> 8 & 255;
-      tmp5[sum2 + 1] = 255 & tmp21;
+  },
+  {
+    key: "destroy",
+    value: function destroy() {
+      const result = this.set(0, 0, 0, 0, 0, 0, 0, 0);
+      const buffer = this.buffer;
+      buffer.fill(0);
     }
-    return tmp5;
+  }
+];
+const _moduleResult = _createClass(SHA256, items);
+let c9 = _moduleResult;
+class SHA224 {
+  constructor() {
+    let constructResult;
+    const self = this;
+    _classCallCheck(this, SHA224);
+    const obj = _getPrototypeOf(SHA224);
+    const tmp2 = _getPrototypeOf;
+    const tmp3 = c3;
+    if (_isNativeReflectConstruct()) {
+      const _Reflect = Reflect;
+      constructResult = Reflect.construct(obj, [], tmp2(self).constructor);
+    } else {
+      constructResult = obj.apply(self, undefined);
+    }
+    const tmp3Result = tmp3(self, constructResult);
+    tmp3Result.A = -1056596264;
+    tmp3Result.B = 914150663;
+    tmp3Result.C = 812702999;
+    tmp3Result.D = -150054599;
+    tmp3Result.E = -4191439;
+    tmp3Result.F = 1750603025;
+    tmp3Result.G = 1694076839;
+    tmp3Result.H = -1090891868;
+    tmp3Result.outputLen = 28;
+    return tmp3Result;
   }
 }
-export function fromByteArray(arg0) {
-  let sum;
-  const result = length % 3;
-  items = [];
-  const diff = length - result;
-  let num = 0;
-  if (0 < diff) {
-    do {
-      sum = num + 16383;
-      let sum2 = num;
-      let tmp5 = sum;
-      let push = items.push;
-      if (diff < sum) {
-        tmp5 = diff;
-      }
-      items1 = [];
-      if (sum2 < tmp5) {
-        do {
-          let sum1 = (arg0[sum2] << 16 & 16711680) + (arg0[sum2 + 1] << 8 & 65280) + (255 & arg0[sum2 + 2]);
-          let arr = items1.push(items[sum1 >> 18 & 63] + items[sum1 >> 12 & 63] + items[sum1 >> 6 & 63] + items[63 & sum1]);
-          sum2 = sum2 + 3;
-        } while (sum2 < tmp5);
-      }
-      let arr2 = push(items1.join(""));
-      num = sum;
-    } while (sum < diff);
-  }
-  if (1 === result) {
-    items.push(`${items[arg0[arg0.length - 1] >> 2]}${items[arg0[arg0.length - 1] << 4 & 63]}==`);
-  } else if (2 === result) {
-    const sum3 = (arg0[length - 2] << 8) + arg0[length - 1];
-    items.push(`${items[tmp13 >> 10]}${items[tmp13 >> 4 & 63]}${items[tmp13 << 2 & 63]}=`);
-  }
-  return items.join("");
-}
+_inherits(SHA224, _moduleResult);
+let closure_10 = _createClass(SHA224);
+const SHA256_export = _moduleResult;
+
+export { SHA256_export as SHA256 };
+export const sha256 = _mod9536.wrapConstructor(() => {
+  const tmp = new c9();
+  return tmp;
+});
+export const sha224 = _mod9536.wrapConstructor(() => {
+  const tmp = new closure_10();
+  return tmp;
+});

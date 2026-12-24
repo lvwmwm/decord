@@ -1,28 +1,28 @@
-// Module ID: 12136
-// Function ID: 12137
+// Module ID: 12140
+// Function ID: 12141
 // Name: VoicePanelDockLayout
-// Dependencies: [19, 5594, 8179, 12137, 504, 12139, 1637, 12143, 2]
+// Dependencies: [19, 5594, 8181, 12141, 504, 12143, 1637, 12149, 2]
 // Exports: useChannelDockHeight, useVoicePanelDockHeight
 
-// Module 12136 (VoicePanelDockLayout)
+// Module 12140 (VoicePanelDockLayout)
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12137 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12141 */;
 import react from "react" /* 19 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
-import VoicePanelStore from "VoicePanelStore" /* 8179 */;
+import VoicePanelStore from "VoicePanelStore" /* 8181 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require, importDefault;
 
 let tmp6;
-const MainTabsNavigatorPanelContextDefault = tmp6(12143);
-const f104907 = (voicePanelsWithDock) => voicePanelsWithDock.voicePanelsWithDock.size > 0;
-const f104908 = () => {
+const MainTabsNavigatorPanelContextDefault = tmp6(12149);
+const f105008 = (voicePanelsWithDock) => voicePanelsWithDock.voicePanelsWithDock.size > 0;
+const f105009 = () => {
   const tmp = closure_0 && null != RTCConnectionStore.getChannelId();
   return tmp;
 };
-const f104909 = () => {
+const f105010 = () => {
   const obj = closure_0(dependencyMap[5]);
   const dockedCall = obj.getDockedCall();
   let channelId;
@@ -34,7 +34,7 @@ const f104909 = () => {
   }
   return channelId;
 };
-const f104911 = (voicePanelsWithDock) => {
+const f105012 = (voicePanelsWithDock) => {
   const arr = Array.from(voicePanelsWithDock.voicePanelsWithDock);
   return arr.some((item) => {
     const voicePanelsPIP = voicePanelsWithDock.voicePanelsPIP;
@@ -44,14 +44,14 @@ const f104911 = (voicePanelsWithDock) => {
 function useChatDockHeight() {
   let closure_0;
   let closure_1;
-  let tmp = VoicePanelStore(f104907);
+  let tmp = VoicePanelStore(f105008);
   _require = tmp;
   let obj = require("get initialized");
   const items = [RTCConnectionStore];
   const items1 = [tmp];
-  const stateFromStores = obj.useStateFromStores(items, f104908, items1);
+  const stateFromStores = obj.useStateFromStores(items, f105009, items1);
   const obj2 = require("get initialized");
-  importDefault = obj2.useStateFromStores(require("CallTransferDockedCall").DOCK_STORES, f104909);
+  importDefault = obj2.useStateFromStores(require("CallTransferDockedCall").DOCK_STORES, f105010);
   const tmp4 = VoicePanelStore((voicePanelsWithDock) => {
     let hasItem = null != closure_1;
     if (hasItem) {
@@ -60,7 +60,7 @@ function useChatDockHeight() {
     }
     return hasItem;
   });
-  VoicePanelStore(f104911);
+  VoicePanelStore(f105012);
   const bottom = useSafeAreaInsetsDefault().bottom;
   if (!stateFromStores) {
     let num;
@@ -81,14 +81,14 @@ const result = size.fileFinishedImporting("modules/voice_panel/native/dock/Voice
 export function useVoicePanelDockHeight() {
   let closure_0;
   let closure_1;
-  const tmp = VoicePanelStore(f104907);
+  const tmp = VoicePanelStore(f105008);
   _require = tmp;
   const items = [RTCConnectionStore];
   const items1 = [tmp];
   const obj = require("get initialized");
-  const stateFromStores = obj.useStateFromStores(items, f104908, items1);
+  const stateFromStores = obj.useStateFromStores(items, f105009, items1);
   const obj2 = require("get initialized");
-  importDefault = obj2.useStateFromStores(require("CallTransferDockedCall").DOCK_STORES, f104909);
+  importDefault = obj2.useStateFromStores(require("CallTransferDockedCall").DOCK_STORES, f105010);
   const tmp3 = VoicePanelStore((voicePanelsWithDock) => {
     let hasItem = null != closure_1;
     if (hasItem) {
@@ -97,7 +97,7 @@ export function useVoicePanelDockHeight() {
     }
     return hasItem;
   });
-  VoicePanelStore(f104911);
+  VoicePanelStore(f105012);
   const bottom = useSafeAreaInsetsDefault().bottom;
   if (!stateFromStores) {
     let num;

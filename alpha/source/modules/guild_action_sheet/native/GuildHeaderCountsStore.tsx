@@ -1,12 +1,12 @@
-// Module ID: 15899
-// Function ID: 15900
+// Module ID: 15910
+// Function ID: 15911
 // Name: GuildHeaderCountsStore
-// Dependencies: [7971, 5250, 5766, 1392, 5590, 504, 572, 2]
+// Dependencies: [7972, 5250, 5766, 1392, 5590, 504, 572, 2]
 
-// Module 15899 (GuildHeaderCountsStore)
+// Module 15910 (GuildHeaderCountsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ChannelMemberStore from "ChannelMemberStore" /* 7971 */;
+import ChannelMemberStore from "ChannelMemberStore" /* 7972 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberCountStore from "GuildMemberCountStore" /* 5766 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -63,7 +63,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "floor", onlineCount: "match", memberCount: "AnalyticEvents" };
+      closure_6[guildId] = { activeChannelsCount: "fileBytes", onlineCount: "AnalyticEvents", memberCount: "AnalyticEvents" };
     }
     closure_6[guildId].memberCount = count;
   },
@@ -71,7 +71,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "floor", onlineCount: "match", memberCount: "AnalyticEvents" };
+      closure_6[guildId] = { activeChannelsCount: "fileBytes", onlineCount: "AnalyticEvents", memberCount: "AnalyticEvents" };
     }
     closure_6[guildId].onlineCount = count;
   },
@@ -79,7 +79,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "floor", onlineCount: "match", memberCount: "AnalyticEvents" };
+      closure_6[guildId] = { activeChannelsCount: "fileBytes", onlineCount: "AnalyticEvents", memberCount: "AnalyticEvents" };
     }
     closure_6[guildId].activeChannelsCount = count;
   }

@@ -1,16 +1,16 @@
-// Module ID: 19598
-// Function ID: 19599
+// Module ID: 7982
+// Function ID: 7983
 // Name: ConjureTimelineTree
 // Dependencies: [32, 4499, 1114, 2]
 // Exports: currentStepLine, describeNode, endsWithStreamedMessage, latestTodos, streamedContent, streamedMessages, turnLifecycle, turnSegments
 
-// Module 19598 (ConjureTimelineTree)
+// Module 7982 (ConjureTimelineTree)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
-let error, map, map1, map2, set, set2;
+let error, map, map1, map2, map3, set, set2;
 
 function isLegacyControlLineNode(label_key) {
   label_key = undefined;
@@ -152,7 +152,7 @@ function buildTimelineTree(steps, arg1) {
   map1 = new Map();
   let sum1 = 0;
   map2 = new Map();
-  const map3 = new Map();
+  map3 = new Map();
   const segmentOf = scanTurnColumn(steps).segmentOf;
   scanTurnColumn = cancelledLaneIds(steps);
   let closure_10 = legacyControlLineIds(steps);
@@ -509,6 +509,7 @@ function scanTurnColumn(arr) {
                 } else {
                   tmp.content = tmp28;
                 }
+                tmp.inReplyTo = tmp10.in_reply_to;
               }
               if (true === tmp10.message_finished) {
                 tmp = null;
@@ -568,6 +569,16 @@ function segmentDurations(steps) {
     continue;
   }
   return map;
+}
+function sharedScan(steps) {
+  let value = weakMap.get(steps);
+  obj = weakMap;
+  if (null == value) {
+    const tmp3 = scanTurnColumn(steps);
+    const result = obj.set(steps, tmp3);
+    value = tmp3;
+  }
+  return value;
 }
 function sharedTimelineTree(steps, flag) {
   let value = weakMap1.get(steps);
@@ -649,8 +660,16 @@ export function describeNode(currentStepResult) {
 export { buildTimelineTree };
 export { currentStep };
 export function streamedContent(steps) {
-  return scanTurnColumn(steps).items;
+  let value = weakMap.get(steps);
+  obj = weakMap;
+  if (null == value) {
+    const tmp3 = scanTurnColumn(steps);
+    const result = obj.set(steps, tmp3);
+    value = tmp3;
+  }
+  return value.items;
 }
+export { scanTurnColumn };
 export { segmentDurations };
 export { sharedTimelineTree };
 export function currentStepLine(steps) {
@@ -709,16 +728,6 @@ export function currentStepLine(steps) {
 export function turnSegments(steps, arg1) {
   let items4;
   let num2;
-  function sharedScan(steps) {
-    let value = weakMap.get(steps);
-    obj = weakMap;
-    if (null == value) {
-      const tmp3 = scanTurnColumn(steps);
-      const result = obj.set(steps, tmp3);
-      value = tmp3;
-    }
-    return value;
-  }
   obj = arg1;
   if (arg1 === undefined) {
     obj = {};
@@ -860,8 +869,16 @@ export function turnLifecycle(memo1, turnActive) {
   const merged1 = Object.assign(obj5);
   return obj3;
 }
+export { isTurnWorkFrame };
 export function streamedMessages(arr) {
-  let items = scanTurnColumn(arr).items;
+  obj = weakMap;
+  let value = weakMap.get(arr);
+  if (null == value) {
+    const tmp3 = scanTurnColumn(arr);
+    const result = obj.set(arr, tmp3);
+    value = tmp3;
+  }
+  let items = value.items;
   return items.flatMap((type) => {
     let items1;
     if ("message" === type.type) {

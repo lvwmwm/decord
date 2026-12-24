@@ -1,13 +1,13 @@
-// Module ID: 12848
-// Function ID: 12849
+// Module ID: 12856
+// Function ID: 12857
 // Name: conjurePublishReview
-// Dependencies: [5553, 4499, 1114, 11046, 2]
+// Dependencies: [5553, 4499, 1114, 11049, 2]
 // Exports: conjureAddedSurfaces, conjureIncludesBesideViews, conjurePlacesViewsAsFirstPublish, conjurePublishIncludes, conjurePublishReviewReason, conjureReviewComponents
 
-// Module 12848 (conjurePublishReview)
+// Module 12856 (conjurePublishReview)
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
-import ConjurePublishTypes from "ConjurePublishTypes" /* 11046 */;
+import ConjurePublishTypes from "ConjurePublishTypes" /* 11049 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -86,15 +86,15 @@ export function conjureAddedSurfaces(project) {
     return hasItem;
   });
 }
-export function conjurePublishReviewReason(project, publishStatus, stateFromStores2) {
+export function conjurePublishReviewReason(project, stateFromStores, stateFromStores2) {
   let _Set1;
   let tmp = null;
-  if (null != publishStatus) {
+  if (null != stateFromStores) {
     tmp = null;
-    if (true !== publishStatus.safetyHold) {
+    if (true !== stateFromStores.safetyHold) {
       let str2 = "first_publish";
-      const obj = _Set1(11046);
-      if (obj.isConjureLive(publishStatus.publishState)) {
+      const obj = _Set1(11049);
+      if (obj.isConjureLive(stateFromStores.publishState)) {
         let supported_surfaces = project.supported_surfaces;
         const _Set = Set;
         if (supported_surfaces == null) {
@@ -112,7 +112,7 @@ export function conjurePublishReviewReason(project, publishStatus, stateFromStor
           return hasItem;
         }).length <= 0) {
           let str;
-          let newAppChannels = publishStatus.newAppChannels;
+          let newAppChannels = stateFromStores.newAppChannels;
           if (newAppChannels == null) {
             newAppChannels = [];
           }
@@ -128,20 +128,20 @@ export function conjurePublishReviewReason(project, publishStatus, stateFromStor
   }
   return tmp;
 }
-export function conjurePlacesViewsAsFirstPublish(install_scope, status, conjureBotInGuild) {
-  let isConjureLiveResult = "guild" === install_scope && null != status;
+export function conjurePlacesViewsAsFirstPublish(install_scope, publishStatus, conjureBotInGuild) {
+  let isConjureLiveResult = "guild" === install_scope && null != publishStatus;
   if (isConjureLiveResult) {
     const obj = ConjurePublishTypes;
-    isConjureLiveResult = obj.isConjureLive(status.publishState);
+    isConjureLiveResult = obj.isConjureLive(publishStatus.publishState);
   }
   if (isConjureLiveResult) {
     isConjureLiveResult = false === conjureBotInGuild;
   }
   if (isConjureLiveResult) {
-    isConjureLiveResult = null != status.views;
+    isConjureLiveResult = null != publishStatus.views;
   }
   if (isConjureLiveResult) {
-    isConjureLiveResult = !status.views.placed;
+    isConjureLiveResult = !publishStatus.views.placed;
   }
   return isConjureLiveResult;
 }

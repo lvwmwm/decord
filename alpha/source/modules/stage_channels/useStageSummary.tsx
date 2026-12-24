@@ -1,10 +1,10 @@
-// Module ID: 14826
-// Function ID: 14827
+// Module ID: 14836
+// Function ID: 14837
 // Name: useStageSummary
 // Dependencies: [6255, 6249, 1114, 2]
 // Exports: default
 
-// Module 14826 (useStageSummary)
+// Module 14836 (useStageSummary)
 import intl3 from "intl" /* 1114 */;
 import StageChannelParticipants from "StageChannelParticipants" /* 6249 */;
 import StageChannelParticipantStoreHooks from "StageChannelParticipantStoreHooks" /* 6255 */;

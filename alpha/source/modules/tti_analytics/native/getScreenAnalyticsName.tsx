@@ -1,13 +1,13 @@
-// Module ID: 18740
-// Function ID: 18741
+// Module ID: 18752
+// Function ID: 18753
 // Name: getScreenAnalyticsName
-// Dependencies: [5250, 10024, 5256, 5544, 5543, 2]
+// Dependencies: [5250, 10027, 5256, 5544, 5543, 2]
 // Exports: default, getChannelScreenName
 
-// Module 18740 (getScreenAnalyticsName)
+// Module 18752 (getScreenAnalyticsName)
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
-import AcceptInviteConstants from "AcceptInviteConstants" /* 10024 */;
+import AcceptInviteConstants from "AcceptInviteConstants" /* 10027 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 14876
-// Function ID: 14877
+// Module ID: 14886
+// Function ID: 14887
 // Name: canChannelUseSoundboard
 // Dependencies: [5250, 5330, 5302, 1071, 504, 2]
 // Exports: canSelectedVoiceChannelUseSoundboard, default, useCanChannelUseSoundboard
 
-// Module 14876 (canChannelUseSoundboard)
+// Module 14886 (canChannelUseSoundboard)
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
@@ -49,21 +49,21 @@ export function canSelectedVoiceChannelUseSoundboard() {
   }
   return flag;
 }
-export function useCanChannelUseSoundboard(stateFromStores2) {
-  _require = stateFromStores2;
+export function useCanChannelUseSoundboard(channel) {
+  _require = channel;
   const items = [PermissionStore];
-  const items1 = [stateFromStores2];
+  const items1 = [channel];
   const obj = require("get initialized");
   return obj.useStateFromStores(items, () => {
     let flag = false;
-    if (null != stateFromStores2) {
+    if (null != channel) {
       const CALLABLE = hasOwnProperty.CALLABLE;
       flag = true;
-      if (!CALLABLE.has(stateFromStores2.type)) {
-        const canResult = PermissionStore.can(metroRequire.USE_SOUNDBOARD, stateFromStores2);
-        const canResult1 = PermissionStore.can(metroRequire.SPEAK, stateFromStores2);
-        flag = stateFromStores2.isGuildVoiceOrThread() && canResult && canResult1;
-        stateFromStores2.isGuildVoiceOrThread() && canResult && canResult1;
+      if (!CALLABLE.has(channel.type)) {
+        const canResult = PermissionStore.can(metroRequire.USE_SOUNDBOARD, channel);
+        const canResult1 = PermissionStore.can(metroRequire.SPEAK, channel);
+        flag = channel.isGuildVoiceOrThread() && canResult && canResult1;
+        channel.isGuildVoiceOrThread() && canResult && canResult1;
       }
     }
     return flag;

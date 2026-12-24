@@ -1,10 +1,10 @@
-// Module ID: 9568
-// Function ID: 9569
+// Module ID: 9571
+// Function ID: 9572
 // Name: hasFlag
 // Dependencies: [1071, 1410, 2]
 // Exports: default
 
-// Module 9568 (hasFlag)
+// Module 9571 (hasFlag)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
 import size from "module_2" /* 2 */;

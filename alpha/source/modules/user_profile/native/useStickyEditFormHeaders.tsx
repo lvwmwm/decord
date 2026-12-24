@@ -1,10 +1,10 @@
-// Module ID: 17033
-// Function ID: 17034
+// Module ID: 17044
+// Function ID: 17045
 // Name: useStickyEditFormHeaders
 // Dependencies: [19, 1662, 1715, 2]
 // Exports: default
 
-// Module 17033 (useStickyEditFormHeaders)
+// Module 17044 (useStickyEditFormHeaders)
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import react from "react" /* 19 */;
@@ -161,6 +161,7 @@ export default function useStickyEditFormHeaders(arg0, arg1, arg2) {
   const callback1 = obj6.useCallback((nativeEvent) => sharedValue4.set(nativeEvent.nativeEvent.layout.height), items9);
   const obj8 = {
     headerStyle: animatedStyle,
+    headerTranslateY: derivedValue,
     handleHeaderLayout: callback,
     tabsAnchorRef: ref,
     measureTabsY: react.useCallback(() => {

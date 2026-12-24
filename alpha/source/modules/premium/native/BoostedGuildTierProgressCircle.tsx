@@ -1,17 +1,17 @@
-// Module ID: 14567
-// Function ID: 14568
+// Module ID: 14576
+// Function ID: 14577
 // Name: BoostedGuildTierProgressCircle
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 14568, 14572, 14573, 14574, 8693, 6121, 8687, 14033, 5925, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 14577, 14581, 14582, 14583, 8695, 6121, 8689, 14041, 5925, 2]
 // Exports: default
 
-// Module 14567 (BoostedGuildTierProgressCircle)
+// Module 14576 (BoostedGuildTierProgressCircle)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import GuildBoostingUtils from "GuildBoostingUtils" /* 8687 */;
-import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8693 */;
-import ProgressCircleDefault from "ProgressCircle" /* 14033 */;
-import Tier048Px from "Tier048Px" /* 14568 */;
+import GuildBoostingUtils from "GuildBoostingUtils" /* 8689 */;
+import useGuildPowerupsBoostCountDefault from "useGuildPowerupsBoostCount" /* 8695 */;
+import ProgressCircleDefault from "ProgressCircle" /* 14041 */;
+import Tier048Px from "Tier048Px" /* 14577 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -75,11 +75,11 @@ export default function BoostedGuildTierProgressCircle(arg0) {
       if (guild.premiumTier !== hasOwnProperty.NONE) {
         const premiumTier = guild.premiumTier;
         if (hasOwnProperty.TIER_1 === premiumTier) {
-          tmp2Result4 = tmp2(14572);
+          tmp2Result4 = tmp2(14581);
         } else if (hasOwnProperty.TIER_2 === premiumTier) {
-          tmp2Result4 = tmp2(14573);
+          tmp2Result4 = tmp2(14582);
         } else if (hasOwnProperty.TIER_3 === premiumTier) {
-          tmp2Result4 = tmp2(14574);
+          tmp2Result4 = tmp2(14583);
         }
       }
       const obj5 = { source: tmp2Result4, style: tmp.guildTierIcon, accessibilityElementsHidden: true, importantForAccessibility: "no" };

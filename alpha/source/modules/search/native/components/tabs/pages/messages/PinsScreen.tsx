@@ -1,21 +1,21 @@
-// Module ID: 20035
-// Function ID: 20036
+// Module ID: 20049
+// Function ID: 20050
 // Name: messages/PinsScreen
-// Dependencies: [19, 12565, 8479, 12400, 9304, 9303, 1071, 21, 504, 19943, 12564, 6115, 19937, 12407, 20007, 19947, 19946, 20031, 2]
+// Dependencies: [19, 12571, 8481, 12406, 9307, 9306, 1071, 21, 504, 19957, 12570, 6115, 19951, 12413, 20021, 19961, 19960, 20045, 2]
 
-// Module 20035 (messages/PinsScreen)
+// Module 20049 (messages/PinsScreen)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
-import TrackingConstants from "TrackingConstants" /* 9303 */;
-import TrackingDefault from "Tracking" /* 12407 */;
-import ChannelPinActionCreatorsDefault from "ChannelPinActionCreators" /* 12564 */;
-import ChannelPinsStore2 from "ChannelPinsStore" /* 12565 */;
-import MessagesScreenDefault from "MessagesScreen" /* 20031 */;
+import TrackingConstants from "TrackingConstants" /* 9306 */;
+import TrackingDefault from "Tracking" /* 12413 */;
+import ChannelPinActionCreatorsDefault from "ChannelPinActionCreators" /* 12570 */;
+import ChannelPinsStore2 from "ChannelPinsStore" /* 12571 */;
+import MessagesScreenDefault from "MessagesScreen" /* 20045 */;
 import react from "react" /* 19 */;
-import SearchMessageStore from "SearchMessageStore" /* 8479 */;
-import SearchQueryStore from "SearchQueryStore" /* 12400 */;
-import SearchConstants from "SearchConstants" /* 9304 */;
+import SearchMessageStore from "SearchMessageStore" /* 8481 */;
+import SearchQueryStore from "SearchQueryStore" /* 12406 */;
+import SearchConstants from "SearchConstants" /* 9307 */;
 import size from "module_2" /* 2 */;
 
 const ChannelPinsStore = ChannelPinsStore2;

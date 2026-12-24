@@ -1,10 +1,10 @@
-// Module ID: 15127
-// Function ID: 15128
+// Module ID: 15137
+// Function ID: 15138
 // Name: ConversationCoachmark
-// Dependencies: [32, 19, 17, 5245, 21, 5234, 5398, 575, 5925, 1114, 9913, 11981, 2]
+// Dependencies: [32, 19, 17, 5245, 21, 5234, 5398, 575, 5925, 1114, 9916, 11984, 2]
 // Exports: ConversationCoachmark
 
-// Module 15127 (ConversationCoachmark)
+// Module 15137 (ConversationCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -50,7 +50,7 @@ export function ConversationCoachmark(arg0) {
   ({ children, isLast } = arg0);
   const tmp = closure_9();
   const ref = react.useRef(null);
-  let obj = first(9913);
+  let obj = first(9916);
   const tmp3 = _slicedToArray(obj.useSelectedDismissibleContent(items), 2);
   first = tmp3[0];
   dependencyMap = tmp5;
@@ -74,7 +74,7 @@ export function ConversationCoachmark(arg0) {
     intl2 = intl3.intl;
     return obj;
   }, items);
-  const obj2 = first(11981);
+  const obj2 = first(11984);
   const coachmark = obj2.useCoachmark(ref, memo);
   const items1 = [tmp3[1]];
   let coachmarkWrapper;

@@ -1,10 +1,10 @@
-// Module ID: 9369
-// Function ID: 9370
+// Module ID: 9372
+// Function ID: 9373
 // Name: CollapsibleFloatingActionButtonState
 // Dependencies: [19, 1662, 2]
 // Exports: useCollapsibleFloatingActionButtonScroll, useCollapsibleFloatingActionButtonState
 
-// Module 9369 (CollapsibleFloatingActionButtonState)
+// Module 9372 (CollapsibleFloatingActionButtonState)
 import _mod1662 from "module_1662" /* 1662 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

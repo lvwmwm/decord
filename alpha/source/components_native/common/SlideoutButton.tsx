@@ -1,9 +1,9 @@
-// Module ID: 11986
-// Function ID: 11987
+// Module ID: 11989
+// Function ID: 11990
 // Name: SlideoutButton
 // Dependencies: [19, 17, 1071, 21, 5398, 5395, 575, 7031, 1189, 2]
 
-// Module 11986 (SlideoutButton)
+// Module 11989 (SlideoutButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

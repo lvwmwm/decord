@@ -1,20 +1,20 @@
-// Module ID: 16345
-// Function ID: 16346
+// Module ID: 16355
+// Function ID: 16356
 // Name: useConjureServerWidgetOffers
-// Dependencies: [5, 19, 7985, 5262, 1392, 11035, 559, 16346, 16347, 8017, 1289, 504, 1456, 5790, 11034, 15391, 8029, 2]
+// Dependencies: [5, 19, 7987, 5262, 1392, 11038, 559, 16356, 16357, 8019, 1289, 504, 1456, 5790, 11037, 15402, 8031, 2]
 // Exports: default
 
-// Module 16345 (useConjureServerWidgetOffers)
+// Module 16355 (useConjureServerWidgetOffers)
 import BackoffDefault from "Backoff" /* 559 */;
-import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8029 */;
-import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16346 */;
-import useAddableWidgets from "useAddableWidgets" /* 16347 */;
+import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8031 */;
+import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16356 */;
+import useAddableWidgets from "useAddableWidgets" /* 16357 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7985 */;
+import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7987 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import UserStore from "UserStore" /* 1392 */;
-import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 11035 */;
+import ConjureServerWidgetStore from "ConjureServerWidgetStore" /* 11038 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -104,7 +104,7 @@ let obj = function _loadWidgetConfigs() {
                       closure_0 = undefined;
                       if (closure_0()) {
                         c6 = 3;
-                        const obj5 = { value: { v: "isArray" }, done: true };
+                        const obj5 = { value: { v: "useEffect" }, done: true };
                         return obj5;
                       } else {
                         c4 = 1;
@@ -159,7 +159,7 @@ let obj = function _loadWidgetConfigs() {
                         return obj10;
                       } else if (closure_130_0()) {
                         c6 = 3;
-                        const obj11 = { value: { v: "isArray" }, done: true };
+                        const obj11 = { value: { v: "useEffect" }, done: true };
                         return obj11;
                       } else {
                         c4 = 2;
@@ -185,12 +185,12 @@ let obj = function _loadWidgetConfigs() {
                     c6 = 3;
                     return { value: "JSON", done: null };
                   }
-                } catch (tmp30) {
-                  closure_3 = tmp30;
+                } catch (tmp32) {
+                  closure_3 = tmp32;
                   if (0 === c4) {
                     c6 = 3;
-                    throw tmp30;
-                  } else if (1 === tmp32) {
+                    throw tmp32;
+                  } else if (1 === tmp34) {
                     c5 = 1;
                   } else {
                     c5 = 4;
@@ -218,6 +218,7 @@ let obj = function _loadWidgetConfigs() {
           closure_2.return();
           throw closure_10;
         } else {
+          let method;
           if (2 === tmp3) {
             c9 = 2;
             if (arg0 === 1) {
@@ -228,7 +229,7 @@ let obj = function _loadWidgetConfigs() {
               if (arg0 === 2) {
                 c4 = value;
                 c9 = 1;
-                const method = HermesBuiltin.getMethod("return");
+                method = HermesBuiltin.getMethod("return");
                 if (method === undefined) {
                   c9 = 0;
                   closure_2.return();
@@ -280,6 +281,7 @@ let obj = function _loadWidgetConfigs() {
               }
             }
           }
+          const tmp34 = method;
           value2 = iter3.value;
           if (0 !== value2) {
             const tmp37 = value2;
@@ -294,7 +296,6 @@ let obj = function _loadWidgetConfigs() {
           }
           c9 = 0;
         }
-        const tmp30 = next;
         iter3 = next(tmp15);
         const tmp32 = iter3;
         HermesBuiltin.ensureObject("iterator.next() did not return an object");

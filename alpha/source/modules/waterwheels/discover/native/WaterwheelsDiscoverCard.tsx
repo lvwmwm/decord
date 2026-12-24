@@ -1,10 +1,10 @@
-// Module ID: 19023
-// Function ID: 19024
+// Module ID: 19035
+// Function ID: 19036
 // Name: WaterwheelsDiscoverCard
-// Dependencies: [32, 19, 17, 5768, 5262, 19024, 1071, 21, 575, 5398, 5271, 504, 9191, 19025, 19026, 1114, 2773, 5939, 7792, 19027, 5963, 5916, 1383, 2166, 6121, 5925, 9587, 10995, 5952, 671, 19028, 19029, 19031, 19034, 12613, 1245, 2]
+// Dependencies: [32, 19, 17, 5768, 5262, 19036, 1071, 21, 575, 5398, 5271, 504, 9193, 19037, 19038, 1114, 2773, 5939, 7792, 19039, 5963, 5916, 1383, 2166, 6121, 5925, 9590, 10998, 5952, 671, 19040, 19041, 19043, 19046, 12619, 1245, 2]
 // Exports: default
 
-// Module 19023 (WaterwheelsDiscoverCard)
+// Module 19035 (WaterwheelsDiscoverCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
@@ -18,9 +18,9 @@ import Text_Text from "Text/Text" /* 5925 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5963 */;
 import defaultMVCPConfig from "defaultMVCPConfig" /* 7792 */;
-import WaterwheelsDiscoverArtConstants from "WaterwheelsDiscoverArtConstants" /* 19024 */;
-import DiscoverShortWindowLayout from "DiscoverShortWindowLayout" /* 19027 */;
-import DiscoverServerCountsDefault from "DiscoverServerCounts" /* 19028 */;
+import WaterwheelsDiscoverArtConstants from "WaterwheelsDiscoverArtConstants" /* 19036 */;
+import DiscoverShortWindowLayout from "DiscoverShortWindowLayout" /* 19039 */;
+import DiscoverServerCountsDefault from "DiscoverServerCounts" /* 19040 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -199,11 +199,11 @@ function ServerRowCard(server) {
   }
   let num2 = 140;
   if (num <= 1) {
-    num2 = tmp11(19027).SERVER_IMAGE_HEIGHT;
+    num2 = tmp11(19039).SERVER_IMAGE_HEIGHT;
   }
   let DISCOVER_SHORT_WINDOW_ART_HEIGHT = num2;
   if (discoverShortWindow) {
-    DISCOVER_SHORT_WINDOW_ART_HEIGHT = tmp11(19027).DISCOVER_SHORT_WINDOW_ART_HEIGHT;
+    DISCOVER_SHORT_WINDOW_ART_HEIGHT = tmp11(19039).DISCOVER_SHORT_WINDOW_ART_HEIGHT;
   }
   const diff = tmp19(575).space.PX_192 + (scaledTextLineHeight - 18) * num + scaledTextLineHeight1 - 16;
   let tmp24 = items[Math.max(Math, 0, num - 1)];
@@ -323,13 +323,13 @@ function ServerRowCard(server) {
   let tmp47Result = null;
   if (null != result) {
     const obj23 = { guild: result, style: tmp.badge };
-    tmp47Result = tmp47(tmp19(9587), obj23);
+    tmp47Result = tmp47(tmp19(9590), obj23);
   }
   items8[1] = tmp47Result;
   items9 = [map1(metroImportDefault, obj21), ];
   const obj24 = { style: tmp.subtitle, children: items10 };
   const obj25 = { size: "custom", style: tmp.subtitleIcon, color: nativeDefault.colors.ICON_MUTED, accessible: false };
-  const ServerIcon = tmp11(10995).ServerIcon;
+  const ServerIcon = tmp11(10998).ServerIcon;
   items10 = [tmp47(ServerIcon, obj25), ];
   const obj26 = { variant: "body-xs/medium", color: "text-subtle", lineClamp: 1, style: tmp.name, children: intl5.string(_modDef2773.xDj1c6) };
   const Text = tmp11(5925).Text;
@@ -429,7 +429,7 @@ function WaterwheelsDiscoverCardContent(entry) {
           return dependencyMap(entry, arg0);
         }
     };
-    return closure_12(onAction(19029), obj2);
+    return closure_12(onAction(19041), obj2);
   } else if ("server_row" === type) {
     const obj3 = { server: card.layout, onAction, onProfileOpen: tmp3 };
     return closure_12(ServerRowCard, obj3);
@@ -437,7 +437,7 @@ function WaterwheelsDiscoverCardContent(entry) {
     if ("connection" === card.type) {
       const actions = card.actions;
       value = actions.find((type) => type.type === entry(dependencyMap[12]).WaterwheelsActionType.OPEN_CONNECTION);
-      const obj4 = { style: items2, children: closure_12(onAction(19031), obj5) };
+      const obj4 = { style: items2, children: closure_12(onAction(19043), obj5) };
       items2 = [, ];
       ({ row: arr4[0], connectionRow: arr4[1] } = tmp);
       obj5 = {
@@ -453,7 +453,7 @@ function WaterwheelsDiscoverCardContent(entry) {
       };
       return closure_12(closure_7, obj4);
     } else {
-      const obj = { style: tmp.row, children: closure_12(onAction(19034), obj6) };
+      const obj = { style: tmp.row, children: closure_12(onAction(19046), obj6) };
       obj6 = {
         post: card.layout,
         discoverSectionLabel: true,
@@ -519,7 +519,7 @@ export default function WaterwheelsDiscoverCard(entry) {
   };
   items = [entry.entry.key];
   obj2 = {};
-  const ErrorBoundary = require("module_12613").ErrorBoundary;
+  const ErrorBoundary = require("module_12619").ErrorBoundary;
   const merged = Object.assign(entry);
   return closure_12(ErrorBoundary, obj);
 };

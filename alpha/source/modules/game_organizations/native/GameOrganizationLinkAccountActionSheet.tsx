@@ -1,10 +1,10 @@
-// Module ID: 12818
-// Function ID: 12819
+// Module ID: 12826
+// Function ID: 12827
 // Name: GameOrganizationLinkAccountActionSheet
-// Dependencies: [1392, 21, 504, 11004, 7817, 12819, 7844, 2161, 1189, 1114, 2769, 5939, 9707, 575, 2]
+// Dependencies: [1392, 21, 504, 11007, 7817, 12827, 7844, 2161, 1189, 1114, 2769, 5939, 9710, 575, 2]
 // Exports: default
 
-// Module 12818 (GameOrganizationLinkAccountActionSheet)
+// Module 12826 (GameOrganizationLinkAccountActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,8 +12,8 @@ import native from "native" /* 1189 */;
 import getGameMediaRefURL from "getGameMediaRefURL" /* 2161 */;
 import _modDef2769 from "module_2769" /* 2769 */;
 import GameIcon from "GameIcon" /* 7844 */;
-import PromoSheet2 from "PromoSheet" /* 11004 */;
-import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12819 */;
+import PromoSheet2 from "PromoSheet" /* 11007 */;
+import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12827 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
@@ -62,6 +62,6 @@ export default function GameOrganizationLinkAccountActionSheet(arg0) {
   const Button = tmp(5939).Button;
   intl3 = tmp(1114).intl;
   ({ size: "sm", color: nativeDefault.colors.WHITE });
-  const ExperimentalGameControllerLinkIcon = tmp(9707).ExperimentalGameControllerLinkIcon;
+  const ExperimentalGameControllerLinkIcon = tmp(9710).ExperimentalGameControllerLinkIcon;
   return <PromoSheet header={null} illustration={null} title={intl.formatToPlainString(_modDef2769.a1DdcF, { gameName, displayNoun })} description={intl2.formatToPlainString(_modDef2769["xd+PSv"], { displayNoun })} actions={null} />;
 };

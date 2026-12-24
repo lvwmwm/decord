@@ -1,19 +1,19 @@
-// Module ID: 18389
-// Function ID: 18390
+// Module ID: 18401
+// Function ID: 18402
 // Name: BuildOverridesScreen
-// Dependencies: [5, 32, 19, 17, 12263, 21, 5398, 575, 7518, 504, 12763, 12765, 12764, 1380, 7868, 6115, 5924, 7113, 7022, 6134, 7506, 12839, 6141, 7111, 7114, 9063, 18390, 7135, 5939, 6130, 5925, 2]
+// Dependencies: [5, 32, 19, 17, 12269, 21, 5398, 575, 7518, 504, 12769, 12771, 12770, 1380, 7868, 6115, 5924, 7113, 7022, 6134, 7506, 12847, 6141, 7111, 7114, 9065, 18402, 7135, 5939, 6130, 5925, 2]
 
-// Module 18389 (BuildOverridesScreen)
+// Module 18401 (BuildOverridesScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12763 */;
-import RecentBuildOverrides from "RecentBuildOverrides" /* 12765 */;
+import build_overrides_BuildOverrideUtils from "build_overrides/BuildOverrideUtils" /* 12769 */;
+import RecentBuildOverrides from "RecentBuildOverrides" /* 12771 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import BuildOverrideStore from "BuildOverrideStore" /* 12263 */;
+import BuildOverrideStore from "BuildOverrideStore" /* 12269 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -262,8 +262,8 @@ const memoResult = react.memo(function BuildOverridesScreen() {
   const tmp5 = first1(react.useState({ type: "branch", id: "" }), 2);
   first = tmp5[0];
   dependencyMap = tmp5[1];
-  [arr2, _asyncToGenerator] = first1(react.useState(stateFromStores(12765).getRecentDeviceBuildOverrides), 2);
-  const tmp7 = first1(react.useState(stateFromStores(12765).getRecentDeviceBuildOverrides), 2);
+  [arr2, _asyncToGenerator] = first1(react.useState(stateFromStores(12771).getRecentDeviceBuildOverrides), 2);
+  const tmp7 = first1(react.useState(stateFromStores(12771).getRecentDeviceBuildOverrides), 2);
   const tmp8 = first1(react.useState(false), 2);
   first1 = tmp8[0];
   react = tmp8[1];
@@ -274,7 +274,7 @@ const memoResult = react.memo(function BuildOverridesScreen() {
   const tmp12 = first1(react.useState(), 2);
   const trimmed = str.trim();
   let str2 = "Discord Android";
-  if ("discord_ios" === stateFromStores(12763).DEVICE_FIELD) {
+  if ("discord_ios" === stateFromStores(12769).DEVICE_FIELD) {
     str2 = "Discord iOS";
   }
   const items1 = [stateFromStores];
@@ -324,7 +324,7 @@ const memoResult = react.memo(function BuildOverridesScreen() {
   let tmp18Result = null != stateFromStores;
   if (tmp18Result) {
     let obj5 = { children: items3 };
-    let obj6 = { icon: tmp16(tmp3(12839).RefreshIcon, {}), label: "Refresh override", onPress: tmp3(12763).refreshBuildOverride, arrow: true };
+    let obj6 = { icon: tmp16(tmp3(12847).RefreshIcon, {}), label: "Refresh override", onPress: tmp3(12769).refreshBuildOverride, arrow: true };
     const TableRow2 = tmp3(7022).TableRow;
     items3 = [tmp16(TableRow2, obj6), ];
     let obj7 = {
@@ -361,18 +361,18 @@ const memoResult = react.memo(function BuildOverridesScreen() {
     children: items6
   };
   const TableRadioGroup = tmp3(7111).TableRadioGroup;
-  const obj11 = { value: "branch", label: "Branch name", icon: tmp16(tmp3(9063).TagIcon, {}) };
+  const obj11 = { value: "branch", label: "Branch name", icon: tmp16(tmp3(9065).TagIcon, {}) };
   const TableRadioRow = tmp3(7114).TableRadioRow;
   items6 = [tmp16(TableRadioRow, obj11), ];
-  const obj12 = { value: "id", label: "Commit SHA", icon: tmp16(tmp3(18390).HashmarkIcon, {}) };
+  const obj12 = { value: "id", label: "Commit SHA", icon: tmp16(tmp3(18402).HashmarkIcon, {}) };
   const TableRadioRow2 = tmp3(7114).TableRadioRow;
   items6[1] = tmp16(TableRadioRow2, obj12);
   items5[1] = obj(TableRadioGroup, obj10);
   const TextInput = tmp3(7135).TextInput;
   if ("branch" === first.type) {
-    HashmarkIcon = tmp3(9063).TagIcon;
+    HashmarkIcon = tmp3(9065).TagIcon;
   } else {
-    HashmarkIcon = tmp3(18390).HashmarkIcon;
+    HashmarkIcon = tmp3(18402).HashmarkIcon;
   }
   const obj13 = {
     leadingIcon: HashmarkIcon,
@@ -422,7 +422,7 @@ const memoResult = react.memo(function BuildOverridesScreen() {
   items4[1] = obj(Stack2, obj14);
   const TableRowGroup3 = tmp3(7113).TableRowGroup;
   if (0 === arr2.length) {
-    const obj16 = { icon: tmp16(tmp3(12839).RefreshIcon, {}), label: "No recent builds", subLabel: "Your recent builds will appear here after you apply an override." };
+    const obj16 = { icon: tmp16(tmp3(12847).RefreshIcon, {}), label: "No recent builds", subLabel: "Your recent builds will appear here after you apply an override." };
     const TableRow5 = tmp3(7022).TableRow;
     mapped = tmp16(TableRow5, obj16);
   } else {

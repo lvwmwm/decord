@@ -1,10 +1,10 @@
-// Module ID: 14396
-// Function ID: 14397
+// Module ID: 14405
+// Function ID: 14406
 // Name: BadgeDetailsSheet
-// Dependencies: [5, 32, 19, 17, 5399, 1392, 14394, 9095, 1071, 7819, 21, 5398, 575, 6138, 5925, 1662, 14392, 504, 14397, 14398, 14399, 1715, 14400, 2162, 1396, 14401, 14410, 14411, 5834, 14395, 14387, 8441, 1114, 7038, 14412, 14391, 14417, 14420, 5939, 14421, 9100, 5951, 1637, 14393, 14350, 8909, 7821, 7818, 7161, 7823, 2]
+// Dependencies: [5, 32, 19, 17, 5399, 1392, 14403, 9097, 1071, 7819, 21, 5398, 575, 6138, 5925, 1662, 14401, 504, 14406, 14407, 14408, 1715, 14409, 2162, 1396, 14410, 14419, 14420, 5834, 14404, 14396, 8443, 1114, 7038, 14421, 14400, 14426, 14429, 5939, 14430, 9102, 5951, 1637, 14402, 14359, 8911, 7821, 7818, 7161, 7823, 2]
 // Exports: default
 
-// Module 14396 (BadgeDetailsSheet)
+// Module 14405 (BadgeDetailsSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -13,19 +13,19 @@ import Text_Text from "Text/Text" /* 5925 */;
 import timing_timing from "timing/timing" /* 5951 */;
 import CircleInformationIcon2 from "CircleInformationIcon" /* 6138 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7819 */;
-import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9100 */;
-import BadgeUtils from "BadgeUtils" /* 14392 */;
-import useBadgeDirectoryBadgeIndicators from "useBadgeDirectoryBadgeIndicators" /* 14393 */;
-import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 14395 */;
-import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14411 */;
+import BadgeDirectoryActionCreators from "BadgeDirectoryActionCreators" /* 9102 */;
+import BadgeUtils from "BadgeUtils" /* 14401 */;
+import useBadgeDirectoryBadgeIndicators from "useBadgeDirectoryBadgeIndicators" /* 14402 */;
+import openBadgeDetailsSheet from "openBadgeDetailsSheet" /* 14404 */;
+import trackBadgeDirectoryActionDefault from "trackBadgeDirectoryAction" /* 14420 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import UserStore from "UserStore" /* 1392 */;
-import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 14394 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
+import BadgeDirectorySeenStore from "BadgeDirectorySeenStore" /* 14403 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9097 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

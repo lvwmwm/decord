@@ -1,17 +1,17 @@
-// Module ID: 15058
-// Function ID: 15059
+// Module ID: 15068
+// Function ID: 15069
 // Name: GuildProfileGamesActionSheet
-// Dependencies: [19, 17, 21, 9597, 9606, 7022, 15053, 5398, 15057, 8909, 1114, 5834, 9576, 2128, 7818, 7161, 7113, 2]
+// Dependencies: [19, 17, 21, 9600, 9609, 7022, 15063, 5398, 15067, 8911, 1114, 5834, 9579, 2128, 7818, 7161, 7113, 2]
 // Exports: default
 
-// Module 15058 (GuildProfileGamesActionSheet)
+// Module 15068 (GuildProfileGamesActionSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import TableRow2 from "TableRow" /* 7022 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9597 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9606 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9600 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9609 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -43,9 +43,9 @@ export default function GuildProfileGamesActionSheet(profile) {
   const id = profile.id;
   const gameActivity = profile.gameActivity;
   const tmp = closure_7();
-  let obj = id(15057);
+  let obj = id(15067);
   const allGuildProfileGames = obj.useAllGuildProfileGames(profile);
-  const obj2 = id(8909);
+  const obj2 = id(8911);
   const bottomSheetRef = obj2.useBottomSheetRef().bottomSheetRef;
   const name = profile.name;
   const intl = id(1114).intl;
@@ -56,7 +56,7 @@ export default function GuildProfileGamesActionSheet(profile) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     ActionSheetActionCreatorsDefault;
     const obj = { guildId: id };
-    const tmp2 = asyncRequire(9576, dependencyMap.paths);
+    const tmp2 = asyncRequire(9579, dependencyMap.paths);
     openLazy(tmp2, "GuildProfileActionSheet:" + id, obj);
   }, items);
   const BottomSheet = id(7818).BottomSheet;

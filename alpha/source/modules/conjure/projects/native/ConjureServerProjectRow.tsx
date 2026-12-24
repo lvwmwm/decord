@@ -1,9 +1,9 @@
-// Module ID: 19847
-// Function ID: 19848
+// Module ID: 19861
+// Function ID: 19862
 // Name: ConjureServerProjectRow
-// Dependencies: [19, 17, 21, 575, 5398, 15023, 7990, 19596, 12360, 5598, 1114, 4499, 5925, 1189, 9361, 11300, 6867, 18950, 2]
+// Dependencies: [19, 17, 21, 575, 5398, 15033, 7992, 19611, 12366, 5598, 1114, 4499, 5925, 1189, 9364, 11303, 6867, 18962, 2]
 
-// Module 19847 (ConjureServerProjectRow)
+// Module 19861 (ConjureServerProjectRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;

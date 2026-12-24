@@ -1,10 +1,10 @@
-// Module ID: 17834
-// Function ID: 17835
+// Module ID: 17846
+// Function ID: 17847
 // Name: UserSettingsGuildRoleSubscriptionsCancel
-// Dependencies: [5, 32, 19, 17, 2188, 21, 5398, 575, 17835, 2178, 1114, 6873, 1189, 5925, 17826, 6121, 17843, 7834, 7861, 10327, 5833, 6156, 6115, 6080, 5939, 17831, 17821, 17844, 17845, 504, 2]
+// Dependencies: [5, 32, 19, 17, 2188, 21, 5398, 575, 17847, 2178, 1114, 6873, 1189, 5925, 17838, 6121, 17855, 7834, 7861, 10330, 5833, 6156, 6115, 6080, 5939, 17843, 17833, 17856, 17857, 504, 2]
 // Exports: default
 
-// Module 17834 (UserSettingsGuildRoleSubscriptionsCancel)
+// Module 17846 (UserSettingsGuildRoleSubscriptionsCancel)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
@@ -12,12 +12,12 @@ import _modDef2178 from "module_2178" /* 2178 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import GuildIconDefault from "GuildIcon" /* 6873 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17821 */;
-import FormSeparatorDefault from "FormSeparator" /* 17826 */;
-import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17831 */;
-import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17835 */;
-import AssetRegistryDefault from "AssetRegistry" /* 17843 */;
-import GuildRoleSubscriptionCardAll from "GuildRoleSubscriptionCard" /* 17845 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17833 */;
+import FormSeparatorDefault from "FormSeparator" /* 17838 */;
+import useManageSubscriptionCardDataDefault from "useManageSubscriptionCardData" /* 17843 */;
+import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17847 */;
+import AssetRegistryDefault from "AssetRegistry" /* 17855 */;
+import GuildRoleSubscriptionCardAll from "GuildRoleSubscriptionCard" /* 17857 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -36,7 +36,7 @@ let obj2;
 let obj4;
 let tmp2;
 let unpackModuleId;
-const FastAssetImageDefault = tmp2(17844);
+const FastAssetImageDefault = tmp2(17856);
 function WhatYouLose(subscription) {
   let guild;
   let intl3;
@@ -106,7 +106,7 @@ function CancelSubscriptionButtonFooter(guild) {
   const tmp2 = cancelSubscription(isPurchasedViaAppleGeneric.useState(false), 2);
   const tmp5 = subscription(7834);
   const analyticsLocations = tmp5(subscription(7861).GUILD_ROLE_SUBSCRIPTION_CANCELLATION_MODAL).analyticsLocations;
-  let obj = subscription(10327);
+  let obj = subscription(10330);
   const cancelSubscription1 = obj.useCancelSubscription(subscription.id, subscription.isACOM);
   cancelSubscription = cancelSubscription1.cancelSubscription;
   isPurchasedViaAppleGeneric = subscription.isPurchasedViaAppleGeneric;
@@ -347,7 +347,7 @@ function Content(subscription) {
 ({ jsx: c10, jsxs: unpackModuleId } = Fragment);
 let c12 = "M/DD/YY";
 let createStyles = createStyles_mod;
-let obj = { container: { flex: 1 }, body: { marginVertical: 24, marginHorizontal: 16 }, heroImage: { width: "100%", height: "unicodeVersion", aspectRatio: "<string:2353406737>" }, footer: obj2 };
+let obj = { container: { flex: 1 }, body: { marginVertical: 24, marginHorizontal: 16 }, heroImage: { width: "100%", height: "_desired", aspectRatio: "<string:2353406737>" }, footer: obj2 };
 obj2 = { borderTopColor: nativeDefault.colors.INTERACTIVE_BACKGROUND_HOVER, borderTopWidth: 1, padding: 16 };
 let closure_13 = createStyles.createStyles(obj);
 createStyles = createStyles_mod;

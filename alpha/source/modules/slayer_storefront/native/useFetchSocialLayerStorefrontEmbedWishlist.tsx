@@ -1,16 +1,16 @@
-// Module ID: 12352
-// Function ID: 12353
+// Module ID: 12358
+// Function ID: 12359
 // Name: useFetchSocialLayerStorefrontEmbedWishlist
-// Dependencies: [19, 8025, 8986, 502, 1392, 504, 8995, 8993, 8992, 2]
+// Dependencies: [19, 8027, 8988, 502, 1392, 504, 8997, 8995, 8994, 2]
 // Exports: useFetchSocialLayerStorefrontEmbedWishlist
 
-// Module 12352 (useFetchSocialLayerStorefrontEmbedWishlist)
-import WishlistFetchSource from "WishlistFetchSource" /* 8992 */;
-import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8993 */;
-import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8995 */;
+// Module 12358 (useFetchSocialLayerStorefrontEmbedWishlist)
+import WishlistFetchSource from "WishlistFetchSource" /* 8994 */;
+import WishlistActionCreatorsDefault from "WishlistActionCreators" /* 8995 */;
+import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8997 */;
 import react from "react" /* 19 */;
-import UserProfileStore from "UserProfileStore" /* 8025 */;
-import WishlistStore from "WishlistStore" /* 8986 */;
+import UserProfileStore from "UserProfileStore" /* 8027 */;
+import WishlistStore from "WishlistStore" /* 8988 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "default", wishlist: "2026-11-mobile-voice-message-playback-speed", updatedAt: "user", storedUpdatedAt: null, fetching: null, error: "contain" };
+let closure_8 = { user: "Array", profile: "formatToPlainString", wishlistId: "default", wishlist: "app", updatedAt: "overlay", storedUpdatedAt: "profile_widget", fetching: "bot", error: "automod" };
 const result = size.fileFinishedImporting("modules/slayer_storefront/native/useFetchSocialLayerStorefrontEmbedWishlist.tsx");
 
 export function useFetchSocialLayerStorefrontEmbedWishlist(arg0) {

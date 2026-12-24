@@ -1,14 +1,14 @@
-// Module ID: 9134
-// Function ID: 9135
+// Module ID: 9136
+// Function ID: 9137
 // Name: useMediaViewerSyncer
-// Dependencies: [19, 9135, 9105, 1662, 5936, 5942, 9136, 9137, 1637, 1715, 9109, 9138, 9111, 2]
+// Dependencies: [19, 9137, 9107, 1662, 5936, 5942, 9138, 9139, 1637, 1715, 9111, 9140, 9113, 2]
 // Exports: useHasThumbnails, useMediaViewerSyncer
 
-// Module 9134 (useMediaViewerSyncer)
+// Module 9136 (useMediaViewerSyncer)
 import _mod1662 from "module_1662" /* 1662 */;
-import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9111 */;
+import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9113 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 9135 */;
+import Constants from "Constants" /* 9137 */;
 import size_mod from "module_2" /* 2 */;
 
 let closure_2;

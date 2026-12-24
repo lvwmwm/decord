@@ -1,17 +1,17 @@
-// Module ID: 20009
-// Function ID: 20010
+// Module ID: 20023
+// Function ID: 20024
 // Name: ThreadMemberListHooks
-// Dependencies: [19, 5305, 7946, 1082, 5934, 12626, 12627, 504, 1114, 2]
+// Dependencies: [19, 5305, 7947, 1082, 5934, 12632, 12633, 504, 1114, 2]
 // Exports: useThreadMemberListSections
 
-// Module 20009 (ThreadMemberListHooks)
+// Module 20023 (ThreadMemberListHooks)
 import Constants from "Constants" /* 1082 */;
 import intl3 from "intl" /* 1114 */;
-import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12626 */;
-import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12627 */;
+import GuildSubscriptionsActionCreators from "GuildSubscriptionsActionCreators" /* 12632 */;
+import GuildChannelSubscriptions from "GuildChannelSubscriptions" /* 12633 */;
 import react from "react" /* 19 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
-import ThreadMemberListStore from "ThreadMemberListStore" /* 7946 */;
+import ThreadMemberListStore from "ThreadMemberListStore" /* 7947 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

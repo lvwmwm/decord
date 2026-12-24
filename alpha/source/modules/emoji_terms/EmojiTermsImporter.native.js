@@ -11,7 +11,7 @@ import size from "module_2" /* 2 */;
 
 let c2, c3;
 
-const f93338 = async (arg0, value) => {
+const f93414 = async (arg0, value) => {
   let closure_0;
   let obj3;
   if (c3 === 2) {
@@ -68,7 +68,7 @@ const f93338 = async (arg0, value) => {
     }
   }
 };
-let obj = { bg: _asyncToGenerator(f93338), cs: _asyncToGenerator(f93338), da: _asyncToGenerator(f93338), de: _asyncToGenerator(f93338), el: _asyncToGenerator(f93338), "en-US": _asyncToGenerator(f93338), "es-ES": _asyncToGenerator(f93338), "es-419": _asyncToGenerator(f93338), fi: _asyncToGenerator(f93338), fr: _asyncToGenerator(f93338), hr: _asyncToGenerator(f93338), hu: _asyncToGenerator(f93338), it: _asyncToGenerator(f93338), ja: _asyncToGenerator(f93338), ko: _asyncToGenerator(f93338), lt: _asyncToGenerator(f93338), nl: _asyncToGenerator(f93338), no: _asyncToGenerator(f93338), pl: _asyncToGenerator(f93338), "pt-BR": _asyncToGenerator(f93338), ro: _asyncToGenerator(f93338), ru: _asyncToGenerator(f93338), "sv-SE": _asyncToGenerator(f93338), th: _asyncToGenerator(f93338), tr: _asyncToGenerator(f93338), uk: _asyncToGenerator(f93338), vi: _asyncToGenerator(f93338), "zh-CN": _asyncToGenerator(f93338), hi: _asyncToGenerator(f93338) };
+let obj = { bg: _asyncToGenerator(f93414), cs: _asyncToGenerator(f93414), da: _asyncToGenerator(f93414), de: _asyncToGenerator(f93414), el: _asyncToGenerator(f93414), "en-US": _asyncToGenerator(f93414), "es-ES": _asyncToGenerator(f93414), "es-419": _asyncToGenerator(f93414), fi: _asyncToGenerator(f93414), fr: _asyncToGenerator(f93414), hr: _asyncToGenerator(f93414), hu: _asyncToGenerator(f93414), it: _asyncToGenerator(f93414), ja: _asyncToGenerator(f93414), ko: _asyncToGenerator(f93414), lt: _asyncToGenerator(f93414), nl: _asyncToGenerator(f93414), no: _asyncToGenerator(f93414), pl: _asyncToGenerator(f93414), "pt-BR": _asyncToGenerator(f93414), ro: _asyncToGenerator(f93414), ru: _asyncToGenerator(f93414), "sv-SE": _asyncToGenerator(f93414), th: _asyncToGenerator(f93414), tr: _asyncToGenerator(f93414), uk: _asyncToGenerator(f93414), vi: _asyncToGenerator(f93414), "zh-CN": _asyncToGenerator(f93414), hi: _asyncToGenerator(f93414) };
 let AssetRegistry = AssetRegistry_mod;
 const result = size.fileFinishedImporting("modules/emoji_terms/EmojiTermsImporter.native.js");
 

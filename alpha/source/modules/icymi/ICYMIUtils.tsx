@@ -1,24 +1,24 @@
-// Module ID: 9186
-// Function ID: 9187
+// Module ID: 9188
+// Function ID: 9189
 // Name: ICYMIUtils
-// Dependencies: [5, 6036, 5253, 5250, 5262, 9181, 1071, 9180, 9187, 9197, 6335, 9198, 8880, 9199, 1114, 2]
+// Dependencies: [5, 6036, 5253, 5250, 5262, 9183, 1071, 9182, 9189, 9199, 6335, 9200, 8882, 9201, 1114, 2]
 // Exports: compareGravityUnreadIds, contentTypeToText, createGravityMessageFromServer, customScoreToNumber, customStatusToContentInventoryEntry, determineContentType, hydrateItems, isChannelCustomScoreEligible, isGuildItem, isItemNSFW, itemToType, numberToCustomScore
 
-// Module 9186 (ICYMIUtils)
+// Module 9188 (ICYMIUtils)
 import intl11 from "intl" /* 1114 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6335 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8880 */;
-import ICYMITypes from "ICYMITypes" /* 9180 */;
-import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9187 */;
-import generateHydrationId from "generateHydrationId" /* 9197 */;
-import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 9198 */;
-import ForumPostMediaUtils from "ForumPostMediaUtils" /* 9199 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8882 */;
+import ICYMITypes from "ICYMITypes" /* 9182 */;
+import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9189 */;
+import generateHydrationId from "generateHydrationId" /* 9199 */;
+import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 9200 */;
+import ForumPostMediaUtils from "ForumPostMediaUtils" /* 9201 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import ICYMIUnreadStateStore from "ICYMIUnreadStateStore" /* 9181 */;
+import ICYMIUnreadStateStore from "ICYMIUnreadStateStore" /* 9183 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -391,11 +391,11 @@ export function determineContentType(channel, message) {
       let IMAGE;
       obj = ForumPostMediaUtils;
       if (obj.isValidImageAttachment(message.attachments[0])) {
-        IMAGE = tmp6(9180).ContentType.IMAGE;
+        IMAGE = tmp6(9182).ContentType.IMAGE;
       } else {
         const tmp6Result = ForumPostMediaUtils;
         const result = tmp6Result.isValidVideoAttachment(message.attachments[0]);
-        const ContentType = tmp6(9180).ContentType;
+        const ContentType = tmp6(9182).ContentType;
         IMAGE = result ? ContentType.VIDEO : ContentType.FILE;
       }
       INTERESTING = IMAGE;

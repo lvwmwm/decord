@@ -1,9 +1,9 @@
-// Module ID: 12431
-// Function ID: 12432
+// Module ID: 12437
+// Function ID: 12438
 // Name: AbstractSearchFetchManager
 // Dependencies: [2]
 
-// Module 12431 (AbstractSearchFetchManager)
+// Module 12437 (AbstractSearchFetchManager)
 import size from "module_2" /* 2 */;
 
 let result = size.fileFinishedImporting("modules/search/managers/AbstractSearchFetchManager.tsx");

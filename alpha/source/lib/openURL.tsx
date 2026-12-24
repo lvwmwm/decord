@@ -1,7 +1,7 @@
 // Module ID: 6109
 // Function ID: 6110
 // Name: openURL
-// Dependencies: [5, 6110, 8161, 2128, 2]
+// Dependencies: [5, 6110, 8163, 2128, 2]
 // Exports: default
 
 // Module 6109 (openURL)

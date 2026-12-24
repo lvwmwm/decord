@@ -1,11 +1,11 @@
-// Module ID: 20713
-// Function ID: 20714
+// Module ID: 20727
+// Function ID: 20728
 // Name: TopEmojisDataManager
-// Dependencies: [5767, 1395, 7785, 11541, 2]
+// Dependencies: [5767, 1395, 7785, 11544, 2]
 
-// Module 20713 (TopEmojisDataManager)
+// Module 20727 (TopEmojisDataManager)
 import EmojiConstants from "EmojiConstants" /* 1395 */;
-import TopEmojisUtils from "TopEmojisUtils" /* 11541 */;
+import TopEmojisUtils from "TopEmojisUtils" /* 11544 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;

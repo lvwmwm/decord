@@ -1,24 +1,24 @@
-// Module ID: 13568
-// Function ID: 13569
+// Module ID: 13576
+// Function ID: 13577
 // Name: NoPermsState
-// Dependencies: [19, 17, 21, 7122, 13569, 13570, 13571, 13572, 5398, 575, 5405, 6214, 13504, 11202, 6121, 5925, 1114, 2]
+// Dependencies: [19, 17, 21, 7122, 13577, 13578, 13579, 13580, 5398, 575, 5405, 6214, 13512, 11205, 6121, 5925, 1114, 2]
 // Exports: default
 
-// Module 13568 (NoPermsState)
+// Module 13576 (NoPermsState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import shared from "shared" /* 5405 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import useThemeDefault from "useTheme" /* 6214 */;
-import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13504 */;
+import AppLauncherNativeUtils from "AppLauncherNativeUtils" /* 13512 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import "module_13569";
-import metadata_mod from "module_13570" /* 13570 */;
+import "module_13577";
+import metadata_mod from "module_13578" /* 13578 */;
 import react_native2_mod from "react-native" /* 7122 */;
-import "module_13571";
-import metadata_mod2 from "module_13572" /* 13572 */;
+import "module_13579";
+import metadata_mod2 from "module_13580" /* 13580 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
@@ -49,7 +49,7 @@ export default function EmptyState() {
   const obj = shared;
   const tmp5 = obj.isThemeLight(useThemeDefault()) ? closure_7 : closure_6;
   const tmp2Result = AppLauncherNativeUtils;
-  const logAppLauncherEmptyStateView = tmp2Result.useLogAppLauncherEmptyStateView(tmp2(11202).AppLauncherEmptyStateType.HOME_NO_PERMISSIONS);
+  const logAppLauncherEmptyStateView = tmp2Result.useLogAppLauncherEmptyStateView(tmp2(11205).AppLauncherEmptyStateType.HOME_NO_PERMISSIONS);
   const obj2 = { style: tmp.container, children: items };
   items = [, ];
   const obj3 = { style: tmp.image, resizeMode: "contain", source: tmp5 };

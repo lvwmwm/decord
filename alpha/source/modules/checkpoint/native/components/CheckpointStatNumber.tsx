@@ -1,10 +1,10 @@
-// Module ID: 13339
-// Function ID: 13340
+// Module ID: 13347
+// Function ID: 13348
 // Name: CheckpointStatNumber
-// Dependencies: [19, 17, 6338, 21, 5398, 5513, 13340, 2]
+// Dependencies: [19, 17, 6338, 21, 5398, 5513, 13348, 2]
 // Exports: default, getCheckpointStatNumberDigitHeight, getCheckpointStatNumberShrinkRatio, getCheckpointStatNumberWidth, isCheckpointStatNumberShrunk
 
-// Module 13339 (CheckpointStatNumber)
+// Module 13347 (CheckpointStatNumber)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import CheckpointNumbersRive2 from "CheckpointNumbersRive" /* 5513 */;

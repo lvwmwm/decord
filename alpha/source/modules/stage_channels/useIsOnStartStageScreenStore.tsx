@@ -1,10 +1,10 @@
-// Module ID: 8180
-// Function ID: 8181
+// Module ID: 8182
+// Function ID: 8183
 // Name: useIsOnStartStageScreenStore
-// Dependencies: [19, 5330, 5302, 560, 1266, 504, 5257, 8181, 2]
+// Dependencies: [19, 5330, 5302, 560, 1266, 504, 5257, 8183, 2]
 // Exports: setIsOnStartStageScreen, useUpdateIsOnStartStageScreenEffect
 
-// Module 8180 (useIsOnStartStageScreenStore)
+// Module 8182 (useIsOnStartStageScreenStore)
 import react_native from "react-native" /* 1266 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5257 */;
 import react from "react" /* 19 */;
@@ -16,7 +16,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, dependencyMap;
 
-const f96056 = () => {
+const f96148 = () => {
   obj = { isOnStartStageScreen };
   return state.setState(obj);
 };
@@ -28,7 +28,7 @@ export function setIsOnStartStageScreen(arg0) {
   let closure_0;
   _require = arg0;
   obj = require("react-native");
-  obj.batchUpdates(f96056);
+  obj.batchUpdates(f96148);
 }
 export function useUpdateIsOnStartStageScreenEffect(id) {
   let closure_2;
@@ -40,7 +40,7 @@ export function useUpdateIsOnStartStageScreenEffect(id) {
   const items1 = [PermissionStore];
   const items2 = [id];
   const stateFromStores1 = obj2.useStateFromStores(items1, () => PermissionStore.can(StageChannelPermissions.MODERATE_STAGE_CHANNEL_PERMISSIONS, id), items2);
-  const tmp3 = stateFromStores1 && !stateFromStores(8181)(id.id);
+  const tmp3 = stateFromStores1 && !stateFromStores(8183)(id.id);
   dependencyMap = tmp3;
   const items3 = [stateFromStores, tmp3];
   const effect = react.useEffect(() => {
@@ -49,12 +49,12 @@ export function useUpdateIsOnStartStageScreenEffect(id) {
       if (!closure_2) {
         let c0 = false;
         const obj2 = react_native;
-        obj2.batchUpdates(f96056);
+        obj2.batchUpdates(f96148);
       }
     } else {
       let closure_0 = tmp;
       obj = react_native;
-      obj.batchUpdates(f96056);
+      obj.batchUpdates(f96148);
     }
   }, items3);
 }

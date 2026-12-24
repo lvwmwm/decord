@@ -1,13 +1,13 @@
-// Module ID: 8612
-// Function ID: 8613
+// Module ID: 8614
+// Function ID: 8615
 // Name: ConversationStore
-// Dependencies: [32, 502, 5250, 5340, 1392, 8613, 8614, 6335, 504, 572, 2]
+// Dependencies: [32, 502, 5250, 5340, 1392, 8615, 8616, 6335, 504, 572, 2]
 
-// Module 8612 (ConversationStore)
+// Module 8614 (ConversationStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6335 */;
-import ConversationMessageCacheUtils from "ConversationMessageCacheUtils" /* 8613 */;
+import ConversationMessageCacheUtils from "ConversationMessageCacheUtils" /* 8615 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -285,6 +285,12 @@ function evictWhere(fn) {
     continue;
   }
   return flag;
+}
+function resetState() {
+  map.clear();
+  map1.clear();
+  map2.clear();
+  map3.clear();
 }
 let map = new Map();
 const map1 = new Map();
@@ -675,12 +681,8 @@ let obj = {
   RELATIONSHIP_ADD: handleRelationshipUpdate,
   RELATIONSHIP_UPDATE: handleRelationshipUpdate,
   RELATIONSHIP_REMOVE: handleRelationshipUpdate,
-  LOGOUT: function handleLogout() {
-    map.clear();
-    map1.clear();
-    map2.clear();
-    map3.clear();
-  }
+  CONNECTION_OPEN: resetState,
+  LOGOUT: resetState
 };
 const conversationStore = new ConversationStore(DispatcherDefault, obj);
 let size = size_mod;

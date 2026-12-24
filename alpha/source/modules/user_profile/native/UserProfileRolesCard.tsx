@@ -1,7 +1,7 @@
 // Module ID: 7864
 // Function ID: 7865
 // Name: UserProfileRolesCard
-// Dependencies: [19, 17, 5311, 5305, 1071, 21, 5398, 575, 7865, 1258, 5952, 7866, 5226, 7868, 6115, 1114, 7867, 7873, 7882, 5925, 7884, 7031, 504, 5309, 7885, 2]
+// Dependencies: [19, 17, 5311, 5305, 1071, 21, 5398, 575, 7865, 1258, 5952, 7866, 5226, 7868, 6115, 1114, 7867, 7873, 7882, 5925, 7885, 7031, 504, 5309, 7886, 2]
 // Exports: default
 
 // Module 7864 (UserProfileRolesCard)
@@ -14,7 +14,7 @@ import ToastUtils from "ToastUtils" /* 6115 */;
 import useRoleGradient from "useRoleGradient" /* 7865 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
 import VerifiedRoleIconDefault from "VerifiedRoleIcon" /* 7882 */;
-import RoleIconDefault from "RoleIcon" /* 7884 */;
+import RoleIconDefault from "RoleIcon" /* 7885 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
@@ -222,7 +222,7 @@ export default function UserProfileRolesCard(userId) {
   let tmp4 = null;
   if (0 !== roles.length) {
     const obj2 = { title: intl.string(userId(1114).t["LPJmL/"]), style, children: closure_9(RolesList, obj3) };
-    const tmp7 = guildId(7885);
+    const tmp7 = guildId(7886);
     intl = tmp(1114).intl;
     obj3 = { guildId, guildMemberRoleIds: roles, variant: constants.OUTLINED };
     tmp4 = closure_9(tmp7, obj2);

@@ -1,13 +1,13 @@
-// Module ID: 13993
-// Function ID: 13994
+// Module ID: 14001
+// Function ID: 14002
 // Name: getGuildPowerupsBoostInfoText
-// Dependencies: [8698, 1114, 2967, 2]
+// Dependencies: [8700, 1114, 2967, 2]
 // Exports: getGuildPowerupsBoostInfoText
 
-// Module 13993 (getGuildPowerupsBoostInfoText)
+// Module 14001 (getGuildPowerupsBoostInfoText)
 import intl4 from "intl" /* 1114 */;
 import _modDef2967 from "module_2967" /* 2967 */;
-import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8698 */;
+import GuildPowerupsConstants from "GuildPowerupsConstants" /* 8700 */;
 import size from "module_2" /* 2 */;
 
 const BoostInfoType = GuildPowerupsConstants.BoostInfoType;

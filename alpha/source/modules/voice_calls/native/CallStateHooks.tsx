@@ -1,14 +1,14 @@
-// Module ID: 15103
-// Function ID: 15104
+// Module ID: 15113
+// Function ID: 15114
 // Name: CallStateHooks
-// Dependencies: [5578, 502, 8202, 5594, 1071, 5592, 504, 14791, 2]
+// Dependencies: [5578, 502, 8204, 5594, 1071, 5592, 504, 14801, 2]
 // Exports: default
 
-// Module 15103 (CallStateHooks)
+// Module 15113 (CallStateHooks)
 import CallConstants from "CallConstants" /* 5592 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 8202 */;
+import CallStore from "CallStore" /* 8204 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -21,7 +21,7 @@ let metroImportDefault;
 ({ EMPTY_STRING_SNOWFLAKE_ID: metroImportDefault, RTCConnectionStates: metroImportAll } = Constants);
 const ParticipantTypes = CallConstants.ParticipantTypes;
 let obj = {};
-const merged = Object.assign({ initialized: false, callId: "t" });
+const merged = Object.assign({ initialized: false, callId: "isArray" });
 let obj2 = { DISCONNECTED: "disconneted", DISCONNECTING: "disconnecting", CONNECTING: "connecting", RINGING: "ringing", CONNECTED: "connected" };
 const result = size.fileFinishedImporting("modules/voice_calls/native/CallStateHooks.tsx");
 
@@ -64,7 +64,7 @@ export default function _default() {
   }, items1);
   const participants = stateFromStores.getParticipants(tmp);
   let found = participants.filter((type) => type.type !== ParticipantTypes.ACTIVITY && type.user.id !== id);
-  const tmp3 = id(14791)();
+  const tmp3 = id(14801)();
   dependencyMap = tmp3;
   obj2 = require("get initialized");
   const items2 = [RTCConnectionStore];

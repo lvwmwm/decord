@@ -1,13 +1,13 @@
 // Module ID: 1240
 // Function ID: 1241
 // Name: resolveTheme
-// Dependencies: [1241, 1195, 1196, 1234, 1197, 9966, 1242, 1198, 2]
+// Dependencies: [1241, 1195, 1196, 1234, 1197, 9969, 1242, 1198, 2]
 // Exports: default
 
 // Module 1240 (resolveTheme)
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import ClientThemesUtils from "ClientThemesUtils" /* 1242 */;
-import AuthenticationUtils from "AuthenticationUtils" /* 9966 */;
+import AuthenticationUtils from "AuthenticationUtils" /* 9969 */;
 import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1241 */;
 import SelectivelySyncedUserSettingsStore from "SelectivelySyncedUserSettingsStore" /* 1195 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;

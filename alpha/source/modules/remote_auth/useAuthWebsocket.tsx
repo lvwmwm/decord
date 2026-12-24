@@ -1,13 +1,13 @@
-// Module ID: 18716
-// Function ID: 18717
+// Module ID: 18728
+// Function ID: 18729
 // Name: useAuthWebsocket
-// Dependencies: [5, 32, 19, 1071, 3, 18715, 559, 7510, 16016, 18717, 1109, 1289, 6074, 18719, 2]
+// Dependencies: [5, 32, 19, 1071, 3, 18727, 559, 7510, 16027, 18729, 1109, 1289, 6074, 18731, 2]
 // Exports: useAuthWebsocket
 
-// Module 18716 (useAuthWebsocket)
+// Module 18728 (useAuthWebsocket)
 import LoggerDefault from "Logger" /* 3 */;
-import typing from "typing" /* 18715 */;
-import RemoteAuthCryptoDefault from "RemoteAuthCrypto" /* 18717 */;
+import typing from "typing" /* 18727 */;
+import RemoteAuthCryptoDefault from "RemoteAuthCrypto" /* 18729 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -171,7 +171,7 @@ export function useAuthWebsocket(callback, arg1) {
                   heartbeat_interval = undefined;
                   c3 = 1;
                   c4 = 1;
-                  return { value: "formatToPlainString", done: true };
+                  return { value: "formatToPlainString", done: null };
                 }
               } else if (1 === tmp4) {
                 if (arg0 === 1) {

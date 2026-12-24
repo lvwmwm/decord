@@ -1,17 +1,17 @@
-// Module ID: 12233
-// Function ID: 12234
+// Module ID: 12239
+// Function ID: 12240
 // Name: PinotChannelLabel
-// Dependencies: [19, 17, 21, 5398, 1114, 3783, 12234, 12235, 12240, 2]
+// Dependencies: [19, 17, 21, 5398, 1114, 3783, 12240, 12241, 12246, 2]
 // Exports: PinotChannelLabel, getPinotChannelLabelText
 
-// Module 12233 (PinotChannelLabel)
+// Module 12239 (PinotChannelLabel)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef3783 from "module_3783" /* 3783 */;
-import PinotChannelLabelAnchor from "PinotChannelLabelAnchor" /* 12234 */;
-import useAttachPinotMemberCoachmark from "useAttachPinotMemberCoachmark" /* 12235 */;
-import ChannelHeaderShared from "ChannelHeaderShared" /* 12240 */;
+import PinotChannelLabelAnchor from "PinotChannelLabelAnchor" /* 12240 */;
+import useAttachPinotMemberCoachmark from "useAttachPinotMemberCoachmark" /* 12241 */;
+import ChannelHeaderShared from "ChannelHeaderShared" /* 12246 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

@@ -1,16 +1,16 @@
-// Module ID: 9988
-// Function ID: 9989
+// Module ID: 9991
+// Function ID: 9992
 // Name: ChannelListStore
-// Dependencies: [5249, 5303, 6036, 6329, 5332, 1234, 502, 7784, 5250, 9989, 5330, 5577, 5302, 6265, 1081, 9990, 12, 1258, 5320, 11, 504, 572, 2]
+// Dependencies: [5249, 5303, 6036, 6329, 5332, 1234, 502, 7784, 5250, 9992, 5330, 5577, 5302, 6265, 1081, 9993, 12, 1258, 5320, 11, 504, 572, 2]
 
-// Module 9988 (ChannelListStore)
+// Module 9991 (ChannelListStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5320 */;
-import ChannelListStateDefault from "ChannelListState" /* 9990 */;
+import ChannelListStateDefault from "ChannelListState" /* 9993 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import GatedChannelStore from "GatedChannelStore" /* 5303 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
@@ -20,7 +20,7 @@ import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import CategoryCollapseStore from "CategoryCollapseStore" /* 7784 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9989 */;
+import CollapsedVoiceChannelStore from "CollapsedVoiceChannelStore" /* 9992 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;

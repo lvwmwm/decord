@@ -1,9 +1,9 @@
-// Module ID: 8188
-// Function ID: 8189
+// Module ID: 8190
+// Function ID: 8191
 // Name: GuildTiVPlatformUtils
 // Dependencies: [1114, 2]
 
-// Module 8188 (GuildTiVPlatformUtils)
+// Module 8190 (GuildTiVPlatformUtils)
 import intl2 from "intl" /* 1114 */;
 import size from "module_2" /* 2 */;
 

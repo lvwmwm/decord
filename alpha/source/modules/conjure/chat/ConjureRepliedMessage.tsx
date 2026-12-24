@@ -1,60 +1,107 @@
-// Module ID: 19632
-// Function ID: 19633
+// Module ID: 19646
+// Function ID: 19647
 // Name: ConjureRepliedMessage
-// Dependencies: [7980, 7978, 2]
-// Exports: canReplyToConjureMessage, conjureMessageReplyId, conjureReplyPreviewFallback, repliedMessagesById
+// Dependencies: [7981, 1114, 4499, 7979, 7982, 2]
+// Exports: canReplyToConjureMessage, conjureMessageReplyId, repliesByMessage
 
-// Module 19632 (ConjureRepliedMessage)
-import conjureChatTurns from "conjureChatTurns" /* 7978 */;
-import conjureChatHistory from "conjureChatHistory" /* 7980 */;
+// Module 19646 (ConjureRepliedMessage)
+import intl3 from "intl" /* 1114 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import conjureChatTurns from "conjureChatTurns" /* 7979 */;
+import conjureChatHistory from "conjureChatHistory" /* 7981 */;
 import size from "module_2" /* 2 */;
 
-let map;
+let map, map1, set;
 
-const f121301 = (name) => name.name;
 function hasDurableReplyId(id) {
-  const isMatch = re2.test(id);
+  const isMatch = re3.test(id);
   const tmp2 = !isMatch && !id.startsWith("optimistic:");
   return tmp2;
 }
 function isUnreplyableRow(nextResult) {
-  return true === nextResult.interrupted || true === nextResult.continued || "side_reply" === nextResult.kind || "publish_notice" === nextResult.kind || "project_event" === nextResult.kind;
+  let tmp = true === nextResult.interrupted || true === nextResult.continued;
+  if (!tmp) {
+    let tmp2 = "side_reply" === nextResult.kind;
+    if (tmp2) {
+      const id = nextResult.id;
+      tmp2 = !id.startsWith("at:");
+    }
+    tmp = tmp2;
+  }
+  if (!tmp) {
+    tmp = "publish_notice" === nextResult.kind;
+  }
+  if (!tmp) {
+    let tmp3 = "project_event" === nextResult.kind;
+    if (tmp3) {
+      const projectEvent = nextResult.projectEvent;
+      let type;
+      if (projectEvent != null) {
+        type = projectEvent.type;
+      }
+      tmp3 = "upstream_update_notice" !== type || true === nextResult.projectEvent.auto_applied;
+    }
+    tmp = tmp3;
+  }
+  return tmp;
+}
+function conjureReplyPreviewFallback(proposal) {
+  proposal = proposal.proposal;
+  let summary;
+  if (proposal != null) {
+    summary = proposal.summary;
+  }
+  if (null != summary) {
+    const str = proposal.proposal.summary;
+    if ("" !== str.trim()) {
+      const str4 = proposal.proposal.summary;
+      return str4.trim();
+    }
+  }
+  if (null != proposal.attachments) {
+    if (proposal.attachments.length > 0) {
+      const attachments = proposal.attachments;
+      const mapped = attachments.map((name) => name.name);
+      return mapped.join(", ");
+    }
+  }
+  const projectEvent = proposal.projectEvent;
+  let type;
+  if (projectEvent != null) {
+    type = projectEvent.type;
+  }
+  if ("upstream_update_notice" === type) {
+    let formatToPlainStringResult;
+    const source_name = proposal.projectEvent.source_name;
+    if (null != source_name) {
+      const intl2 = intl3.intl;
+      const obj = { source: source_name };
+      formatToPlainStringResult = intl2.formatToPlainString(_modDef4499["uYy/XJ"], obj);
+    } else {
+      const intl = intl3.intl;
+      formatToPlainStringResult = intl.string(_modDef4499.wut0GX);
+    }
+    return formatToPlainStringResult;
+  }
 }
 function repliedMessageFromChatMessage(content, arg1) {
+  let tmp;
   let str = arg1;
   if (arg1 == null) {
     str = content.content;
   }
   if ("" === str.trim()) {
-    const proposal = content.proposal;
-    let summary;
-    if (proposal != null) {
-      summary = proposal.summary;
-    }
-    if (null != summary) {
-      const str2 = content.proposal.summary;
-      if ("" !== str2.trim()) {
-        const str4 = content.proposal.summary;
-        let trimmed = str4.trim();
-      }
-    }
-    if (null != content.attachments) {
-      if (content.attachments.length > 0) {
-        const attachments = content.attachments;
-        const mapped = attachments.map(f121301);
-        trimmed = mapped.join(", ");
-      }
-    }
+    tmp = conjureReplyPreviewFallback(content);
   }
   if ("assistant" === content.role) {
     if (true !== content.continued) {
       if (null != content.turn_id) {
         let id2;
         const id = content.id;
-        const tmp4 = require;
+        const tmp3 = require;
         if (!id.startsWith(conjureChatHistory.TURN_ENTRY_PREFIX)) {
           const _HermesInternal = HermesInternal;
-          id2 = "" + tmp4(7980).TURN_ENTRY_PREFIX + content.turn_id;
+          id2 = "" + tmp3(7981).TURN_ENTRY_PREFIX + content.turn_id;
         }
         const obj = { id: id2, role: content.role, content: str };
         if ("user" === content.role) {
@@ -81,101 +128,7 @@ function repliedMessageFromChatMessage(content, arg1) {
   }
   id2 = content.id;
 }
-const re2 = /^m\d+$/;
-let result = size.fileFinishedImporting("modules/conjure/chat/ConjureRepliedMessage.tsx");
-
-export function conjureMessageReplyId(role) {
-  if ("assistant" === role.role) {
-    if (true !== role.continued) {
-      if (null != role.turn_id) {
-        let id2;
-        const id = role.id;
-        const tmp2 = require;
-        if (!id.startsWith(conjureChatHistory.TURN_ENTRY_PREFIX)) {
-          const _HermesInternal = HermesInternal;
-          id2 = "" + tmp2(7980).TURN_ENTRY_PREFIX + role.turn_id;
-        }
-        return id2;
-      }
-    }
-  }
-  id2 = role.id;
-}
-export function conjureReplyPreviewFallback(proposal) {
-  let trimmed;
-  proposal = proposal.proposal;
-  let summary;
-  if (proposal != null) {
-    summary = proposal.summary;
-  }
-  if (null != summary) {
-    const str = proposal.proposal.summary;
-    if ("" !== str.trim()) {
-      const str4 = proposal.proposal.summary;
-      trimmed = str4.trim();
-    }
-    return trimmed;
-  }
-  if (null != proposal.attachments) {
-    if (proposal.attachments.length > 0) {
-      const attachments = proposal.attachments;
-      const mapped = attachments.map(f121301);
-      trimmed = mapped.join(", ");
-    }
-  }
-}
-export function canReplyToConjureMessage(message, arg1) {
-  const tmp = true === message.interrupted || true === message.continued || "side_reply" === message.kind || "publish_notice" === message.kind || "project_event" === message.kind;
-  if (!tmp) {
-    if ("assistant" === message.role) {
-      if (true !== message.continued) {
-        if (null != message.turn_id) {
-          let id2;
-          const id = message.id;
-          const tmp3 = require;
-          if (!id.startsWith(conjureChatHistory.TURN_ENTRY_PREFIX)) {
-            const _HermesInternal = HermesInternal;
-            id2 = "" + tmp3(7980).TURN_ENTRY_PREFIX + message.turn_id;
-          }
-          const isMatch = re2.test(id2);
-          const tmp8 = !isMatch && !id2.startsWith("optimistic:");
-          if (tmp8) {
-            let turnSettledResult;
-            let str7 = arg1;
-            if (arg1 == null) {
-              str7 = message.content;
-            }
-            const trimmed = str7.trim();
-            if ("user" === message.role) {
-              let tmp17 = "" !== trimmed;
-              if (!tmp17) {
-                tmp17 = null != message.attachments && message.attachments.length > 0;
-                const tmp18 = null != message.attachments && message.attachments.length > 0;
-              }
-              turnSettledResult = tmp17;
-            } else {
-              const obj = conjureChatTurns;
-              turnSettledResult = obj.turnSettled(message);
-              if (turnSettledResult) {
-                let tmp15 = "" !== trimmed || null != message.proposal;
-                if (!tmp15) {
-                  tmp15 = null != message.attachments && message.attachments.length > 0;
-                  const tmp16 = null != message.attachments && message.attachments.length > 0;
-                }
-                turnSettledResult = tmp15;
-              }
-            }
-            return turnSettledResult;
-          }
-        }
-      }
-    }
-    id2 = message.id;
-  }
-  return false;
-}
-export { repliedMessageFromChatMessage };
-export function repliedMessagesById(memo) {
+function repliedMessagesById(memo) {
   map = new Map();
   const iter = memo[Symbol.iterator]();
   const nextResult = iter.next();
@@ -194,6 +147,219 @@ export function repliedMessagesById(memo) {
         if (tmp8Result) {
           let result1 = map.set(tmp2.id, tmp7);
         }
+      }
+    }
+    continue;
+  }
+  return map;
+}
+const re3 = /^m\d+$/;
+let result = size.fileFinishedImporting("modules/conjure/chat/ConjureRepliedMessage.tsx");
+
+export function conjureMessageReplyId(role) {
+  if ("assistant" === role.role) {
+    if (true !== role.continued) {
+      if (null != role.turn_id) {
+        let id2;
+        const id = role.id;
+        const tmp2 = require;
+        if (!id.startsWith(conjureChatHistory.TURN_ENTRY_PREFIX)) {
+          const _HermesInternal = HermesInternal;
+          id2 = "" + tmp2(7981).TURN_ENTRY_PREFIX + role.turn_id;
+        }
+        return id2;
+      }
+    }
+  }
+  id2 = role.id;
+}
+export { conjureReplyPreviewFallback };
+export function canReplyToConjureMessage(message, arg1) {
+  let tmp = true === message.interrupted || true === message.continued;
+  if (!tmp) {
+    let tmp2 = "side_reply" === message.kind;
+    if (tmp2) {
+      const id = message.id;
+      tmp2 = !id.startsWith("at:");
+    }
+    tmp = tmp2;
+  }
+  if (!tmp) {
+    tmp = "publish_notice" === message.kind;
+  }
+  if (!tmp) {
+    let tmp3 = "project_event" === message.kind;
+    if (tmp3) {
+      const projectEvent = message.projectEvent;
+      let type;
+      if (projectEvent != null) {
+        type = projectEvent.type;
+      }
+      tmp3 = "upstream_update_notice" !== type || true === message.projectEvent.auto_applied;
+    }
+    tmp = tmp3;
+  }
+  if (!tmp) {
+    if ("assistant" === message.role) {
+      if (true !== message.continued) {
+        if (null != message.turn_id) {
+          let id3;
+          const id2 = message.id;
+          const tmp8 = require;
+          if (!id2.startsWith(conjureChatHistory.TURN_ENTRY_PREFIX)) {
+            const _HermesInternal = HermesInternal;
+            id3 = "" + tmp8(7981).TURN_ENTRY_PREFIX + message.turn_id;
+          }
+          const isMatch = re3.test(id3);
+          const tmp13 = !isMatch && !id3.startsWith("optimistic:");
+          if (tmp13) {
+            let turnSettledResult;
+            let str9 = arg1;
+            if (arg1 == null) {
+              str9 = message.content;
+            }
+            const trimmed = str9.trim();
+            if ("user" === message.role) {
+              let tmp22 = "" !== trimmed;
+              if (!tmp22) {
+                tmp22 = null != message.attachments && message.attachments.length > 0;
+                const tmp23 = null != message.attachments && message.attachments.length > 0;
+              }
+              turnSettledResult = tmp22;
+            } else {
+              const obj = conjureChatTurns;
+              turnSettledResult = obj.turnSettled(message);
+              if (turnSettledResult) {
+                let tmp17 = "" !== trimmed || null != message.proposal;
+                if (!tmp17) {
+                  tmp17 = null != message.attachments && message.attachments.length > 0;
+                  const tmp18 = null != message.attachments && message.attachments.length > 0;
+                }
+                if (!tmp17) {
+                  const projectEvent2 = message.projectEvent;
+                  let type1;
+                  if (projectEvent2 != null) {
+                    type1 = projectEvent2.type;
+                  }
+                  tmp17 = "upstream_update_notice" === type1 && true !== message.projectEvent.auto_applied;
+                }
+                turnSettledResult = tmp17;
+              }
+            }
+            return turnSettledResult;
+          }
+        }
+      }
+    }
+    id3 = message.id;
+  }
+  return false;
+}
+export { repliedMessageFromChatMessage };
+export { repliedMessagesById };
+export function repliesByMessage(memo) {
+  function resolve(inReplyTo) {
+    if (null != inReplyTo) {
+      return closure_1.get(inReplyTo);
+    }
+  }
+  let closure_1 = repliedMessagesById(memo);
+  map = new Map();
+  set = new Set();
+  let num = 0;
+  let c3 = 0;
+  const iter = memo[Symbol.iterator]();
+  const nextResult = iter.next();
+  while (iter !== undefined) {
+    let tmp2 = nextResult;
+    let tmp3 = require;
+    let obj3 = conjureChatTurns;
+    if (!obj3.isCopyMarker(nextResult)) {
+      let tmp6 = "user" === tmp2.role;
+      let in_reply_to = tmp2.in_reply_to;
+      if (!tmp6) {
+        tmp6 = "queued" === tmp2.acknowledges;
+      }
+      let resolveResult = resolve(in_reply_to, tmp6);
+      let tmp9 = resolveResult;
+      if (null != resolveResult) {
+        let obj = { direct: tmp9 };
+        let result = map.set(tmp2.render_id, obj);
+      }
+      if ("user" !== tmp2.role) {
+        let tmp20;
+        let tmp3Result = tmp3(7982);
+        let streamedContentResult = tmp3Result.streamedContent(tmp2.steps);
+        for (const item10079 of streamedContentResult) {
+          let tmp25 = item10079;
+          if ("message" === item10079.type) {
+            let resolveResult1 = resolve(tmp25.inReplyTo);
+            if (null != resolveResult1) {
+              let obj6 = tmp20;
+              if (tmp20 == null) {
+                let _Map = Map;
+                let self = this;
+                let self2 = this;
+                map1 = new Map();
+                tmp20 = map1;
+                obj6 = map1;
+              }
+              let result1 = obj6.set(tmp25.key, tmp28);
+            }
+            let id;
+            num = 0;
+            c3 = 0;
+          }
+          continue;
+        }
+        if (null != tmp20) {
+          let obj2 = { direct: tmp9, prose: tmp20 };
+          let result2 = map.set(tmp2.render_id, obj2);
+        }
+        let tmp39 = require;
+        let obj8 = conjureChatTurns;
+        let isOutsideTurnResult = obj8.isOutsideTurn(tmp2);
+        let turnSettledResult = !isOutsideTurnResult;
+        if (turnSettledResult) {
+          turnSettledResult = true !== tmp2.continued;
+        }
+        if (turnSettledResult) {
+          let tmp39Result = tmp39(7979);
+          turnSettledResult = tmp39Result.turnSettled(tmp2);
+        }
+        let isOutsideTurnResult1 = "" !== tmp2.content;
+        let tmp46 = turnSettledResult;
+        if (!isOutsideTurnResult1) {
+          let tmp39Result3 = tmp39(7979);
+          isOutsideTurnResult1 = tmp39Result3.isOutsideTurn(tmp2);
+        }
+        if (!isOutsideTurnResult1) {
+          isOutsideTurnResult1 = turnSettledResult;
+        }
+        if (!isOutsideTurnResult1) {
+          let steps = tmp2.steps;
+          isOutsideTurnResult1 = steps.some(tmp39(7982).isTurnWorkFrame);
+        }
+        if (!isOutsideTurnResult1) {
+          let tmp39Result4 = tmp39(7982);
+          isOutsideTurnResult1 = null != tmp39Result4.latestTodos(tmp2.steps);
+        }
+        if (isOutsideTurnResult1) {
+          id = undefined;
+          num = 0;
+          c3 = 0;
+        }
+        if (tmp46) {
+          let clearResult = set.clear();
+        }
+      } else {
+        if (null != tmp2.user_id) {
+          let addResult = set.add(tmp2.user_id);
+        }
+        id = tmp2.id;
+        let sum = num + 1;
+        num = sum;
+        c3 = sum;
       }
     }
     continue;

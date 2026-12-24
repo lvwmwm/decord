@@ -1,9 +1,9 @@
-// Module ID: 9433
-// Function ID: 9434
+// Module ID: 9436
+// Function ID: 9437
 // Name: void/TextInput/TextInput
 // Dependencies: [19, 17, 1071, 21, 5398, 575, 5405, 1383, 5395, 2]
 
-// Module 9433 (void/TextInput/TextInput)
+// Module 9436 (void/TextInput/TextInput)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

@@ -1,10 +1,10 @@
-// Module ID: 19590
-// Function ID: 19591
+// Module ID: 19605
+// Function ID: 19606
 // Name: ConjureInviteSheet
-// Dependencies: [19, 17, 1392, 21, 5398, 575, 19591, 11136, 7876, 7817, 1114, 4499, 7113, 7879, 5925, 7022, 7034, 9764, 8273, 7106, 504, 6021, 5598, 1189, 10851, 5916, 19592, 9428, 2]
+// Dependencies: [19, 17, 1392, 21, 5398, 575, 19606, 11139, 7876, 7817, 1114, 4499, 7113, 7879, 5925, 7022, 7034, 9767, 8275, 7106, 504, 6021, 5598, 1189, 10854, 5916, 19607, 9431, 2]
 // Exports: default
 
-// Module 19590 (ConjureInviteSheet)
+// Module 19605 (ConjureInviteSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,8 +14,8 @@ import UserUtils from "UserUtils" /* 5598 */;
 import useToken from "useToken" /* 5916 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import NicknameUtils from "NicknameUtils" /* 6021 */;
-import ConjureCollaboratorRolesSheetDefault from "ConjureCollaboratorRolesSheet" /* 11136 */;
-import useConjureRoleIconColorsDefault from "useConjureRoleIconColors" /* 19592 */;
+import ConjureCollaboratorRolesSheetDefault from "ConjureCollaboratorRolesSheet" /* 11139 */;
+import useConjureRoleIconColorsDefault from "useConjureRoleIconColors" /* 19607 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
@@ -33,7 +33,7 @@ let obj3;
 let obj4;
 let size;
 let tmp2;
-const ShieldUserIcon2 = tmp2(9428);
+const ShieldUserIcon2 = tmp2(9431);
 function OwnerRow(guildId) {
   let currentUser;
   let items1;
@@ -68,7 +68,7 @@ function OwnerRow(guildId) {
     const obj9 = { variant: "body-md/medium", color: "text-strong", lineClamp: 1, children: formatToPlainStringResult };
     items3 = [metroRequire(Text_Text.Text, obj9), ];
     const obj10 = { size: "xxs", color: nativeDefault.colors.ICON_FEEDBACK_WARNING };
-    const CrownIcon = tmp2(10851).CrownIcon;
+    const CrownIcon = tmp2(10854).CrownIcon;
     items3[1] = metroRequire(CrownIcon, obj10);
     items4 = [metroImportDefault(View, obj8), ];
     const obj11 = { variant: "body-sm/normal", color: "text-subtle", lineClamp: 1, children: userTag };

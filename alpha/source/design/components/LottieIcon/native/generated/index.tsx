@@ -1,26 +1,26 @@
-// Module ID: 18763
-// Function ID: 18764
-// Dependencies: [2, 15935, 15937, 15939, 15941, 15943, 14847, 15945, 15947, 15949, 15951, 15953, 15955, 15957, 15959, 15961, 15963, 10651, 10648]
+// Module ID: 18775
+// Function ID: 18776
+// Dependencies: [2, 15946, 15948, 15950, 15952, 15954, 14857, 15956, 15958, 15960, 15962, 15964, 15966, 15968, 15970, 15972, 15974, 10654, 10651]
 
-// Module 18763
-import SpendEarnOrbsLightThemeLottie from "SpendEarnOrbsLightThemeLottie" /* 10648 */;
-import SpendEarnOrbsLottie from "SpendEarnOrbsLottie" /* 10651 */;
-import CameraLottie from "CameraLottie" /* 14847 */;
-import MessagesTabLottie from "MessagesTabLottie" /* 15935 */;
-import ServerTabLottie from "ServerTabLottie" /* 15937 */;
-import YouTabLottie from "YouTabLottie" /* 15939 */;
-import NotificationsTabLottie from "NotificationsTabLottie" /* 15941 */;
-import MicrophoneLottie from "MicrophoneLottie" /* 15943 */;
-import NitroGem1Lottie from "NitroGem1Lottie" /* 15945 */;
-import NitroGem2Lottie from "NitroGem2Lottie" /* 15947 */;
-import NitroGem3Lottie from "NitroGem3Lottie" /* 15949 */;
-import NitroGem6Lottie from "NitroGem6Lottie" /* 15951 */;
-import NitroGem9Lottie from "NitroGem9Lottie" /* 15953 */;
-import NitroGem12Lottie from "NitroGem12Lottie" /* 15955 */;
-import NitroGem15Lottie from "NitroGem15Lottie" /* 15957 */;
-import NitroGem18Lottie from "NitroGem18Lottie" /* 15959 */;
-import NitroGem24Lottie from "NitroGem24Lottie" /* 15961 */;
-import MessageRequestLottie from "MessageRequestLottie" /* 15963 */;
+// Module 18775
+import SpendEarnOrbsLightThemeLottie from "SpendEarnOrbsLightThemeLottie" /* 10651 */;
+import SpendEarnOrbsLottie from "SpendEarnOrbsLottie" /* 10654 */;
+import CameraLottie from "CameraLottie" /* 14857 */;
+import MessagesTabLottie from "MessagesTabLottie" /* 15946 */;
+import ServerTabLottie from "ServerTabLottie" /* 15948 */;
+import YouTabLottie from "YouTabLottie" /* 15950 */;
+import NotificationsTabLottie from "NotificationsTabLottie" /* 15952 */;
+import MicrophoneLottie from "MicrophoneLottie" /* 15954 */;
+import NitroGem1Lottie from "NitroGem1Lottie" /* 15956 */;
+import NitroGem2Lottie from "NitroGem2Lottie" /* 15958 */;
+import NitroGem3Lottie from "NitroGem3Lottie" /* 15960 */;
+import NitroGem6Lottie from "NitroGem6Lottie" /* 15962 */;
+import NitroGem9Lottie from "NitroGem9Lottie" /* 15964 */;
+import NitroGem12Lottie from "NitroGem12Lottie" /* 15966 */;
+import NitroGem15Lottie from "NitroGem15Lottie" /* 15968 */;
+import NitroGem18Lottie from "NitroGem18Lottie" /* 15970 */;
+import NitroGem24Lottie from "NitroGem24Lottie" /* 15972 */;
+import MessageRequestLottie from "MessageRequestLottie" /* 15974 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("design/components/LottieIcon/native/generated/index.tsx");

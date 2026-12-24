@@ -1,14 +1,14 @@
-// Module ID: 13691
-// Function ID: 13692
+// Module ID: 13699
+// Function ID: 13700
 // Name: ChatInputActionButtonApps
-// Dependencies: [19, 17, 13450, 21, 13496, 13555, 13692, 13689, 5918, 13694, 1114, 2]
+// Dependencies: [19, 17, 13458, 21, 13504, 13563, 13700, 13697, 5918, 13702, 1114, 2]
 
-// Module 13691 (ChatInputActionButtonApps)
+// Module 13699 (ChatInputActionButtonApps)
 import react_native from "react-native" /* 17 */;
 import react_native2 from "react-native" /* 5918 */;
-import ChatInputConstants from "ChatInputConstants" /* 13450 */;
-import AppLauncherOnboardingActionCreators from "AppLauncherOnboardingActionCreators" /* 13555 */;
-import AppLauncherOnboardingChatInputButtonAnimation from "AppLauncherOnboardingChatInputButtonAnimation" /* 13692 */;
+import ChatInputConstants from "ChatInputConstants" /* 13458 */;
+import AppLauncherOnboardingActionCreators from "AppLauncherOnboardingActionCreators" /* 13563 */;
+import AppLauncherOnboardingChatInputButtonAnimation from "AppLauncherOnboardingChatInputButtonAnimation" /* 13700 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

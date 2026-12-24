@@ -1,10 +1,10 @@
-// Module ID: 15390
-// Function ID: 15391
+// Module ID: 15401
+// Function ID: 15402
 // Name: UserProfileAddGameActionSheet
-// Dependencies: [32, 19, 17, 502, 11028, 8979, 21, 5398, 575, 2161, 7022, 2162, 8390, 6121, 13802, 7518, 7585, 504, 15391, 8027, 15392, 9812, 15395, 15393, 15394, 11029, 5407, 1114, 5918, 9094, 9879, 5834, 15389, 7818, 7817, 7586, 6867, 5925, 7591, 2]
+// Dependencies: [32, 19, 17, 502, 11031, 8981, 21, 5398, 575, 2161, 7022, 2162, 8392, 6121, 13810, 7518, 7585, 504, 15402, 8029, 15403, 9815, 15406, 15404, 15405, 11032, 5407, 1114, 5918, 9096, 9882, 5834, 15400, 7818, 7817, 7586, 6867, 5925, 7591, 2]
 // Exports: default
 
-// Module 15390 (UserProfileAddGameActionSheet)
+// Module 15401 (UserProfileAddGameActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -13,17 +13,17 @@ import StringUtils from "StringUtils" /* 2162 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import TableRow2 from "TableRow" /* 7022 */;
-import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8027 */;
-import Constants from "Constants" /* 8979 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9094 */;
-import _extends from "_extends" /* 9879 */;
-import WidgetUtils from "WidgetUtils" /* 11029 */;
-import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13802 */;
-import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15389 */;
+import UserProfileGameWidgetTypes from "UserProfileGameWidgetTypes" /* 8029 */;
+import Constants from "Constants" /* 8981 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9096 */;
+import _extends from "_extends" /* 9882 */;
+import WidgetUtils from "WidgetUtils" /* 11032 */;
+import GamePlatformBadgeRowDefault from "GamePlatformBadgeRow" /* 13810 */;
+import openUserProfileAddGameActionSheet from "openUserProfileAddGameActionSheet" /* 15400 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import WidgetStore from "WidgetStore" /* 11028 */;
+import WidgetStore from "WidgetStore" /* 11031 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -39,7 +39,7 @@ let obj5;
 let obj6;
 let size;
 let tmp8;
-const UnknownGameIcon = tmp8(8390);
+const UnknownGameIcon = tmp8(8392);
 let _slicedToArray = _slicedToArray_mod;
 let react = react_mod;
 const View = react_native.View;
@@ -298,14 +298,14 @@ export default function UserProfileAddGameActionSheet(widgetType) {
     return trackUserProfileEditAction(obj);
   }, items8);
   const items9 = [tmp7, memo1];
-  callback1 = obj.useCallback((query) => {
+  callback1 = obj.useCallback((normalizeResult) => {
     const tmp = closure_4;
     if (!tmp) {
       let length;
-      if ("" !== query.trim()) {
+      if ("" !== normalizeResult.trim()) {
         const obj2 = { keys: ["label"] };
         const obj = _extends;
-        length = obj.matchSorter(memo1, query, obj2).length;
+        length = obj.matchSorter(memo1, normalizeResult, obj2).length;
       }
       return length;
     }

@@ -1,13 +1,13 @@
-// Module ID: 12238
-// Function ID: 12239
+// Module ID: 12244
+// Function ID: 12245
 // Name: PinotAnalytics
-// Dependencies: [1071, 1259, 12239, 2]
+// Dependencies: [1071, 1259, 12245, 2]
 // Exports: trackPinotNoticeAction, trackPinotNoticeViewed, trackPinotSettingsViewed
 
-// Module 12238 (PinotAnalytics)
+// Module 12244 (PinotAnalytics)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import PinotDraft from "PinotDraft" /* 12239 */;
+import PinotDraft from "PinotDraft" /* 12245 */;
 import size from "module_2" /* 2 */;
 
 let includedChannelIds;

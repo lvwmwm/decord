@@ -1,10 +1,10 @@
-// Module ID: 9571
-// Function ID: 9572
+// Module ID: 9574
+// Function ID: 9575
 // Name: useGetGameForAppId
-// Dependencies: [19, 2174, 2149, 7840, 9572, 504, 1258, 2]
+// Dependencies: [19, 2174, 2149, 7840, 9575, 504, 1258, 2]
 // Exports: default, useGetGameResultsForAppIds, useGetGamesForAppIds
 
-// Module 9571 (useGetGameForAppId)
+// Module 9574 (useGetGameForAppId)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7840 */;
 import react from "react" /* 19 */;
@@ -16,7 +16,7 @@ const require = globalThis.__r;
 let _require, importDefault;
 
 let tmp;
-const useGame = tmp(9572);
+const useGame = tmp(9575);
 const result = size.fileFinishedImporting("modules/games/hooks/useGetGameForAppId.tsx");
 
 export default function useGetGameForAppId(applicationId) {

@@ -1,10 +1,10 @@
-// Module ID: 21102
-// Function ID: 21103
+// Module ID: 21116
+// Function ID: 21117
 // Name: GuildSettingsRoleMembers
-// Dependencies: [32, 19, 17, 7796, 1071, 21, 5398, 575, 6116, 1114, 21076, 12957, 504, 5832, 9444, 1189, 1259, 5834, 21077, 2128, 10918, 8273, 7145, 7586, 6138, 5925, 7022, 12426, 2]
+// Dependencies: [32, 19, 17, 7796, 1071, 21, 5398, 575, 6116, 1114, 21090, 12965, 504, 5832, 9447, 1189, 1259, 5834, 21091, 2128, 10921, 8275, 7145, 7586, 6138, 5925, 7022, 12432, 2]
 // Exports: default
 
-// Module 21102 (GuildSettingsRoleMembers)
+// Module 21116 (GuildSettingsRoleMembers)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,7 +13,7 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9444 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9447 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7796 */;
@@ -147,7 +147,7 @@ export default function GuildSettingsRoleMembers(guild) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     ActionSheetActionCreatorsDefault;
     const obj2 = { guild, role };
-    const tmp3 = asyncRequire(21077, dependencyMap.paths);
+    const tmp3 = asyncRequire(21091, dependencyMap.paths);
     openLazy(tmp3, "role-add-members-" + guild.id + "-" + role.id, obj2);
   }, items3);
   closure_6 = found.useCallback((item) => {

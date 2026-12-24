@@ -1,13 +1,13 @@
-// Module ID: 8914
-// Function ID: 8915
+// Module ID: 8916
+// Function ID: 8917
 // Name: CollectiblesNoneOptionTile
-// Dependencies: [19, 21, 5398, 575, 1114, 8915, 1189, 8917, 5925, 2]
+// Dependencies: [19, 21, 5398, 575, 1114, 8917, 1189, 8919, 5925, 2]
 // Exports: CollectiblesNoneOptionTile
 
-// Module 8914 (CollectiblesNoneOptionTile)
+// Module 8916 (CollectiblesNoneOptionTile)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8917 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8919 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -45,7 +45,7 @@ export function CollectiblesNoneOptionTile(isGuildProfile) {
     tmp6 = tmp2;
   }
   const obj = { size, isSelected, onSelect, name: stringResult, children: items };
-  const CollectiblesOptionTile = tmp6(8915).CollectiblesOptionTile;
+  const CollectiblesOptionTile = tmp6(8917).CollectiblesOptionTile;
   const obj2 = { source: AssetRegistryDefault, size: tmp6(1189).IconSizes.LARGE, style: tmp.icon, resizeMode: "contain" };
   const Icon = tmp6(1189).Icon;
   items = [_false(Icon, obj2), ];

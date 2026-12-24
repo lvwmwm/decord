@@ -1,10 +1,10 @@
-// Module ID: 15393
-// Function ID: 15394
+// Module ID: 15404
+// Function ID: 15405
 // Name: useGameRecords
-// Dependencies: [2149, 9572, 504, 1258, 2]
+// Dependencies: [2149, 9575, 504, 1258, 2]
 // Exports: default
 
-// Module 15393 (useGameRecords)
+// Module 15404 (useGameRecords)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import GameStore from "GameStore" /* 2149 */;
 import size from "module_2" /* 2 */;

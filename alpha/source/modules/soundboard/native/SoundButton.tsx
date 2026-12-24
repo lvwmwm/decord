@@ -1,18 +1,18 @@
-// Module ID: 19272
-// Function ID: 19273
+// Module ID: 19291
+// Function ID: 19292
 // Name: SoundButton
-// Dependencies: [19, 17, 19264, 21, 1662, 5398, 575, 1383, 7031, 5936, 7798, 13098, 5916, 1089, 5951, 5952, 19273, 19274, 7834, 7861, 19276, 19277, 1114, 5925, 6985, 2]
+// Dependencies: [19, 17, 19285, 21, 1662, 5398, 575, 1383, 7031, 5936, 7798, 13106, 5916, 1089, 5951, 5952, 19292, 19293, 7834, 7861, 19295, 19296, 1114, 5925, 6985, 2]
 
-// Module 19272 (SoundButton)
+// Module 19291 (SoundButton)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import spring_spring from "spring/spring" /* 5936 */;
 import timing_timing from "timing/timing" /* 5951 */;
 import Pressables from "Pressables" /* 7031 */;
 import EmojiDefault from "Emoji" /* 7798 */;
-import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 13098 */;
-import SoundboardStyleConstants from "SoundboardStyleConstants" /* 19264 */;
-import openSoundboardSoundPreviewActionSheetDefault from "openSoundboardSoundPreviewActionSheet" /* 19277 */;
+import getSoundboardEmojiUrlDefault from "getSoundboardEmojiUrl" /* 13106 */;
+import SoundboardStyleConstants from "SoundboardStyleConstants" /* 19285 */;
+import openSoundboardSoundPreviewActionSheetDefault from "openSoundboardSoundPreviewActionSheet" /* 19296 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -281,6 +281,9 @@ let closure_18 = { code: "(function SoundButtonTsx2(){let[interpolate,progress,b
 const memoResult = react.memo(function SoundButtonComponent(sound) {
   let combined;
   let items6;
+  let newSheenStartTime;
+  let onPress;
+  let tmp25;
   sound = sound.sound;
   const channel = sound.channel;
   let flag = sound.isSectionLocked;
@@ -292,46 +295,48 @@ const memoResult = react.memo(function SoundButtonComponent(sound) {
   if (flag2 === undefined) {
     flag2 = false;
   }
-  const newSheenStartTime = sound.newSheenStartTime;
-  let playSoundboardSound;
+  ({ newSheenStartTime, onPress } = sound);
   let tmp = sound;
-  const obj = sound(playSoundboardSound[16]);
+  const tmp2 = onPress;
+  const obj = sound(onPress[16]);
   const buttonWidth = obj.useSoundButtonStyleConfig().buttonWidth;
   let tmp3 = null != sound.emojiId || null != sound.emojiName;
   const tmp4 = closure_13();
-  const tmp5 = channel(playSoundboardSound[17])(sound, channel.id);
-  playSoundboardSound = tmp5.playSoundboardSound;
+  const tmp5 = channel(tmp2[17])(sound, channel.id);
+  const playSoundboardSound = tmp5.playSoundboardSound;
   const isPlayingSound = tmp5.isPlayingSound;
-  const tmp6 = channel(playSoundboardSound[18]);
+  const tmp6 = channel(tmp2[18]);
   const analyticsLocations = tmp6(channel(tmp2[19]).SOUNDBOARD_BUTTON).analyticsLocations;
-  const tmpResult = tmp(playSoundboardSound[20]);
+  const tmpResult = tmp(tmp2[20]);
   const soundboardSoundLock = tmpResult.useSoundboardSoundLock(sound, channel);
   let isLocked = soundboardSoundLock.isLocked;
   const onLockedPress = soundboardSoundLock.onLockedPress;
-  const items = [analyticsLocations, onLockedPress, playSoundboardSound, isLocked];
+  const items = [analyticsLocations, onLockedPress, playSoundboardSound, isLocked, onPress, sound];
   const lockedAccessibilityHint = soundboardSoundLock.lockedAccessibilityHint;
-  const callback = analyticsLocations.useCallback(() => {
+  const callback = playSoundboardSound.useCallback(() => {
     const tmp = isLocked;
     if (tmp) {
       onLockedPress();
+    } else if (null != onPress) {
+      tmp2(sound);
     } else {
       playSoundboardSound(analyticsLocations);
     }
   }, items);
-  const tmpResult3 = tmp(playSoundboardSound[4]);
+  const tmpResult3 = tmp(tmp2[4]);
   const sharedValue = tmpResult3.useSharedValue(0);
-  const tmpResult4 = tmp(playSoundboardSound[4]);
+  const tmpResult4 = tmp(tmp2[4]);
   const sharedValue1 = tmpResult4.useSharedValue(0);
   const items1 = [sharedValue];
   const items2 = [sharedValue];
-  const callback1 = analyticsLocations.useCallback(() => {
+  const callback1 = playSoundboardSound.useCallback(() => {
     const result = sharedValue.set(1);
   }, items1);
   const items3 = [isPlayingSound, sharedValue1, sharedValue];
-  const callback2 = analyticsLocations.useCallback(() => {
+  const callback2 = playSoundboardSound.useCallback(() => {
     const result = sharedValue.set(0);
   }, items2);
-  const effect = analyticsLocations.useEffect(() => {
+  const effect = playSoundboardSound.useEffect(() => {
     let num = 0;
     set = sharedValue1.set;
     if (isPlayingSound) {
@@ -346,7 +351,7 @@ const memoResult = react.memo(function SoundButtonComponent(sound) {
   let buttonPressed = null;
   const tmp14 = useAnimation({ sharedValues: obj2, scaleFactors: { pressed: 0.95, playing: 1.05 } });
   const tmp15 = pressed.get() > 0;
-  const callback3 = analyticsLocations.useCallback(() => {
+  const callback3 = playSoundboardSound.useCallback(() => {
     openSoundboardSoundPreviewActionSheetDefault(channel, sound, analyticsLocations[analyticsLocations.length - 1]);
   }, items4);
   const tmp19 = closure_14;
@@ -367,7 +372,7 @@ const memoResult = react.memo(function SoundButtonComponent(sound) {
       buttonDisabled = tmp4.buttonDisabled;
     }
   }
-  const obj3 = { style: items5, accessibilityRole: "button", accessibilityLabel: combined, accessibilityHint: lockedAccessibilityHint, onPressIn: callback1, onPressOut: callback2, onPress: callback, onLongPress: callback3, children: items6 };
+  const obj3 = { style: items5, accessibilityRole: "button", accessibilityLabel: combined, accessibilityHint: lockedAccessibilityHint, onPressIn: callback1, onPressOut: callback2, onPress: callback, onLongPress: tmp25, children: items6 };
   items5[5] = buttonDisabled;
   items5[6] = style;
   const name = sound.name;
@@ -378,18 +383,22 @@ const memoResult = react.memo(function SoundButtonComponent(sound) {
   } else {
     combined = name;
   }
-  let tmp25 = isPlayingSound;
-  if (tmp25) {
+  tmp25 = undefined;
+  if (null == onPress) {
+    tmp25 = callback3;
+  }
+  let tmp26 = isPlayingSound;
+  if (tmp26) {
     const obj4 = { style: tmp4.playingBackground };
-    tmp25 = closure_6(tmp18, obj4);
+    tmp26 = onLockedPress(tmp18, obj4);
   }
-  items6 = [tmp25, , , , ];
-  let tmp27 = flag2 && !isPlayingSound;
-  if (tmp27) {
+  items6 = [tmp26, , , , ];
+  let tmp28 = flag2 && !isPlayingSound;
+  if (tmp28) {
     const obj5 = { style: tmp4.newBackground };
-    tmp27 = closure_6(tmp18, obj5);
+    tmp28 = onLockedPress(tmp18, obj5);
   }
-  items6[1] = tmp27;
+  items6[1] = tmp28;
   if (flag2) {
     flag2 = !isPlayingSound;
   }
@@ -398,12 +407,12 @@ const memoResult = react.memo(function SoundButtonComponent(sound) {
   }
   if (flag2) {
     const obj6 = { startTime: newSheenStartTime, buttonWidth };
-    flag2 = closure_6(NewSoundSheen, obj6);
+    flag2 = onLockedPress(NewSoundSheen, obj6);
   }
   items6[2] = flag2;
   if (tmp3) {
     const obj7 = { sharedValues: obj2, sound };
-    tmp3 = closure_6(SoundButtonEmoji, obj7);
+    tmp3 = onLockedPress(SoundButtonEmoji, obj7);
   }
   items6[3] = tmp3;
   const items7 = [tmp4.text, ];
@@ -414,17 +423,17 @@ const memoResult = react.memo(function SoundButtonComponent(sound) {
   }
   const obj8 = { lineClamp: 1, style: items7, variant: "body-sm/semibold", children: sound.name };
   items7[1] = textPlaying;
-  items6[4] = closure_6(Text, obj8);
+  items6[4] = onLockedPress(Text, obj8);
   const children = [closure_7(tmp19, obj3), ];
   if (isLocked) {
     isLocked = !flag;
   }
   if (isLocked) {
     const obj9 = { style: tmp4.lock };
-    isLocked = tmp33(tmp(tmp2[24]).LockIcon, obj9);
+    isLocked = tmp34(tmp(tmp2[24]).LockIcon, obj9);
   }
   children[1] = isLocked;
-  return closure_7(onLockedPress, { children });
+  return closure_7(isLocked, { children });
 });
 size = size_mod;
 let result = size.fileFinishedImporting("modules/soundboard/native/SoundButton.tsx");

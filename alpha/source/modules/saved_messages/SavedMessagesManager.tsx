@@ -1,10 +1,10 @@
-// Module ID: 20836
-// Function ID: 20837
+// Module ID: 20850
+// Function ID: 20851
 // Name: SavedMessagesManager
-// Dependencies: [5, 12038, 20837, 7785, 2]
+// Dependencies: [5, 12042, 20851, 7785, 2]
 
-// Module 20836 (SavedMessagesManager)
-import SavedMessagesActions from "SavedMessagesActions" /* 12038 */;
+// Module 20850 (SavedMessagesManager)
+import SavedMessagesActions from "SavedMessagesActions" /* 12042 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;

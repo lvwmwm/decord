@@ -1,10 +1,10 @@
-// Module ID: 13883
-// Function ID: 13884
+// Module ID: 13891
+// Function ID: 13892
 // Name: SpamMessageHamActionSheet
-// Dependencies: [32, 19, 17, 1392, 21, 5398, 575, 504, 13878, 6116, 1114, 5834, 7818, 7817, 7877, 8420, 5939, 2]
+// Dependencies: [32, 19, 17, 1392, 21, 5398, 575, 504, 13886, 6116, 1114, 5834, 7818, 7817, 7877, 8422, 5939, 2]
 // Exports: default
 
-// Module 13883 (SpamMessageHamActionSheet)
+// Module 13891 (SpamMessageHamActionSheet)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,8 +15,8 @@ import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7817 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
 import ActionSheetCloseButton from "ActionSheetCloseButton" /* 7877 */;
-import _mod8420 from "module_8420" /* 8420 */;
-import useMessageRequestActions from "useMessageRequestActions" /* 13878 */;
+import _mod8422 from "module_8422" /* 8422 */;
+import useMessageRequestActions from "useMessageRequestActions" /* 13886 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -114,7 +114,7 @@ export default function SpamMessageRequestHamActionSheet(arg0) {
       return closure_4(arg0);
     }
   };
-  const FormSwitchRow = _mod8420.FormSwitchRow;
+  const FormSwitchRow = _mod8422.FormSwitchRow;
   intl2 = intl4.intl;
   items2 = [closure_7(FormSwitchRow, obj8), ];
   const obj9 = { style: tmp.buttonContainer, children: closure_7(Button, obj10) };

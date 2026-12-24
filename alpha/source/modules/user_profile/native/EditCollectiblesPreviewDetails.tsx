@@ -1,18 +1,18 @@
-// Module ID: 15293
-// Function ID: 15294
+// Module ID: 15304
+// Function ID: 15305
 // Name: EditCollectiblesPreviewDetails
-// Dependencies: [19, 17, 2199, 21, 5398, 504, 2183, 8534, 5223, 5925, 1114, 8919, 2]
+// Dependencies: [19, 17, 2199, 21, 5398, 504, 2183, 8536, 5223, 5925, 1114, 8921, 2]
 // Exports: default
 
-// Module 15293 (EditCollectiblesPreviewDetails)
+// Module 15304 (EditCollectiblesPreviewDetails)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import intl6 from "intl" /* 1114 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
 import DateUtils from "DateUtils" /* 5223 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import CollectiblesUtils from "CollectiblesUtils" /* 8534 */;
-import useCollectiblesDataDefault from "useCollectiblesData" /* 8919 */;
+import CollectiblesUtils from "CollectiblesUtils" /* 8536 */;
+import useCollectiblesDataDefault from "useCollectiblesData" /* 8921 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import Fragment from "Fragment" /* 21 */;

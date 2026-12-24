@@ -1,10 +1,10 @@
-// Module ID: 15730
-// Function ID: 15731
+// Module ID: 15741
+// Function ID: 15742
 // Name: SteamContactSyncStep
-// Dependencies: [32, 19, 17, 5340, 1071, 6037, 21, 575, 5398, 5431, 5420, 7676, 7677, 15731, 15732, 5916, 15733, 1114, 2240, 504, 6121, 7675, 5925, 1419, 10764, 7021, 7022, 10989, 5939, 15703, 1637, 15734, 5908, 14139, 7587, 6985, 6143, 9614, 12839, 7145, 1510, 5918, 1383, 5407, 7113, 2]
+// Dependencies: [32, 19, 17, 5340, 1071, 6037, 21, 575, 5398, 5431, 5420, 7676, 7677, 15742, 15743, 5916, 15744, 1114, 2240, 504, 6121, 7675, 5925, 1419, 10767, 7021, 7022, 10992, 5939, 15714, 1637, 15745, 5908, 14147, 7587, 6985, 6143, 9617, 12847, 7145, 1510, 5918, 1383, 5407, 7113, 2]
 // Exports: default
 
-// Module 15730 (SteamContactSyncStep)
+// Module 15741 (SteamContactSyncStep)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -19,11 +19,11 @@ import useToken from "useToken" /* 5916 */;
 import Constants2 from "Constants" /* 6037 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import AssetRegistry from "AssetRegistry" /* 7675 */;
-import SteamFriendMatchingExperimentDefault from "SteamFriendMatchingExperiment" /* 15703 */;
-import LocalSvgDefault from "LocalSvg" /* 15731 */;
-import AssetRegistry2 from "AssetRegistry" /* 15732 */;
-import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15733 */;
-import useSteamContactSyncDefault from "useSteamContactSync" /* 15734 */;
+import SteamFriendMatchingExperimentDefault from "SteamFriendMatchingExperiment" /* 15714 */;
+import LocalSvgDefault from "LocalSvg" /* 15742 */;
+import AssetRegistry2 from "AssetRegistry" /* 15743 */;
+import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15744 */;
+import useSteamContactSyncDefault from "useSteamContactSync" /* 15745 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -310,7 +310,7 @@ let closure_18 = react.memo(function MatchRow(arg0) {
   items7 = [closure_10(tmp4Result5, obj24), ];
   const obj25 = { style: tmp.platformBadge, children: closure_10(ClydeIcon, obj26) };
   obj26 = { size: "xxs", color: nativeDefault.colors.TEXT_MUTED, accessible: false };
-  ClydeIcon = tmp2(10764).ClydeIcon;
+  ClydeIcon = tmp2(10767).ClydeIcon;
   items7[1] = closure_10(closure_6, obj25);
   items8 = [closure_11(closure_6, obj23), ];
   let tmp34Result = null;
@@ -361,7 +361,7 @@ let closure_18 = react.memo(function MatchRow(arg0) {
           return require(suggested_user.id);
         }
     };
-    tmp34Result6 = tmp34(tmp4(10989), obj32);
+    tmp34Result6 = tmp34(tmp4(10992), obj32);
   } else {
     const obj33 = {
       accessibilityRole: "none",
@@ -486,7 +486,7 @@ export default function SteamContactSyncStep(navigation) {
   const items4 = ["ok", "sending", "send_failed"];
   const tmp15 = items4.includes(status) && friend_suggestions.length > 0;
   closure_11 = tmp15;
-  const tmp6Result3 = tmp6(15733);
+  const tmp6Result3 = tmp6(15744);
   result1 = tmp6Result3.shouldShowSteamContactSyncHeaderSkip(status, tmp15);
   let num = 0;
   const tmp17 = disabled;
@@ -596,14 +596,14 @@ export default function SteamContactSyncStep(navigation) {
         } else if ("rate_limited" === status) {
           MagnifyingGlassIcon = tmp6(6143).ClockIcon;
         } else if ("ok" === status) {
-          MagnifyingGlassIcon = tmp6(9614).SteamNeutralIcon;
+          MagnifyingGlassIcon = tmp6(9617).SteamNeutralIcon;
         } else {
           if ("synced" !== status) {
             if ("saving_settings" !== status) {
               MagnifyingGlassIcon = tmp6(7145).CircleXIcon;
             }
           }
-          MagnifyingGlassIcon = tmp6(12839).RefreshIcon;
+          MagnifyingGlassIcon = tmp6(12847).RefreshIcon;
         }
       }
       const items19 = [isScreenReaderEnabled];
@@ -799,7 +799,7 @@ export default function SteamContactSyncStep(navigation) {
         let tmp45Result4 = null;
         if (tmp15) {
           const obj25 = { style: tmp17Result.connected, children: items28 };
-          items28 = [closure_10(tmp6(9614).SteamNeutralIcon, { size: "sm", accessible: false }), ];
+          items28 = [closure_10(tmp6(9617).SteamNeutralIcon, { size: "sm", accessible: false }), ];
           const obj26 = { variant: "body-sm/medium", color: "text-muted", children: intl13.string(_modDef2240.zRaFky) };
           const Text2 = tmp6(5925).Text;
           intl13 = tmp6(1114).intl;

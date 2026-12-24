@@ -1,9 +1,9 @@
-// Module ID: 15622
-// Function ID: 15623
+// Module ID: 15633
+// Function ID: 15634
 // Name: SequencedLottieAnimationView
 // Dependencies: [109, 19, 17, 21, 1118, 6809, 2]
 
-// Module 15622 (SequencedLottieAnimationView)
+// Module 15633 (SequencedLottieAnimationView)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AssetJsonUtils from "AssetJsonUtils" /* 1118 */;

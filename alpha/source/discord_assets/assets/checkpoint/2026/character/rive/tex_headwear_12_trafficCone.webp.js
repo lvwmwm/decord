@@ -1,8 +1,8 @@
-// Module ID: 13221
-// Function ID: 13222
+// Module ID: 13229
+// Function ID: 13230
 // Dependencies: [2]
 
-// Module 13221
+// Module 13229
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_headwear_12_trafficCone.webp.js");

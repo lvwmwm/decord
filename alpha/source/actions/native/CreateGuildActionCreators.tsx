@@ -1,10 +1,10 @@
-// Module ID: 14233
-// Function ID: 14234
+// Module ID: 14241
+// Function ID: 14242
 // Name: CreateGuildActionCreators
-// Dependencies: [5329, 1071, 10923, 2]
+// Dependencies: [5329, 1071, 10926, 2]
 // Exports: showInstantInviteModal
 
-// Module 14233 (CreateGuildActionCreators)
+// Module 14241 (CreateGuildActionCreators)
 import Constants from "Constants" /* 1071 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import size from "module_2" /* 2 */;

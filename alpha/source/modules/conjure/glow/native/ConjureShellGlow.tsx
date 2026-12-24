@@ -1,24 +1,24 @@
-// Module ID: 16204
-// Function ID: 16205
+// Module ID: 16214
+// Function ID: 16215
 // Name: ConjureShellGlow
-// Dependencies: [32, 19, 17, 5399, 1194, 21, 1383, 575, 671, 16205, 504, 5406, 8276, 5398, 1662, 5951, 5952, 16206, 7090, 2]
+// Dependencies: [32, 19, 17, 5399, 1194, 21, 1383, 575, 671, 16215, 504, 5406, 8278, 5398, 1662, 5951, 5952, 16216, 7090, 2]
 // Exports: ConjureProfileGlow, default
 
-// Module 16204 (ConjureShellGlow)
+// Module 16214 (ConjureShellGlow)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5951 */;
-import inlineStyles from "inlineStyles" /* 8276 */;
-import _mod16205 from "module_16205" /* 16205 */;
+import inlineStyles from "inlineStyles" /* 8278 */;
+import _mod16215 from "module_16215" /* 16215 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import Fragment from "Fragment" /* 21 */;
-import PlatformUtils from "PlatformUtils" /* 1383 */;
+import PlatformUtils_mod from "PlatformUtils" /* 1383 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -36,6 +36,7 @@ let unpackModuleId;
 let react = react_mod;
 ({ StyleSheet: hasOwnProperty, View: metroRequire } = react_native);
 ({ jsx: c9, jsxs: c10, Fragment: unpackModuleId } = Fragment);
+let PlatformUtils = PlatformUtils_mod;
 let closure_12 = PlatformUtils.isAndroid();
 let c13 = "rgb(225, 240, 255)";
 let c14 = "rgb(120, 60, 200)";
@@ -49,7 +50,7 @@ function pulseAt(arg0) {
   let tmp4;
   let tmp7;
   let tmp8;
-  let num = 1;
+  num = 1;
   let num2 = 1;
   if (1 < _undefined.length) {
     [first, tmp4] = _undefined[num2];
@@ -77,22 +78,27 @@ const start = { x: 0.5, y: 0 };
 const end = { x: 0.5, y: 1 };
 const start2 = { x: 0, y: 0.5 };
 const end2 = { x: 1, y: 0.5 };
-let closure_22 = _mod16205.CELL - 2 * _mod16205.CORNER;
-const first = _mod16205.TILES[0];
-const combined = first.concat(_mod16205.TILES[1]);
+let closure_22 = _mod16215.CELL - 2 * _mod16215.CORNER;
+const first = _mod16215.TILES[0];
+const combined = first.concat(_mod16215.TILES[1]);
 const mapped = combined.map((item) => {
   let x;
   let y;
   ({ x, y } = item);
-  const sum = x + _mod16205.CORNER;
-  return "M" + sum + " " + y + _mod16205.CORNER + "h" + closure_22 + "v" + closure_22 + "h-" + closure_22 + "Z";
+  const sum = x + _mod16215.CORNER;
+  return "M" + sum + " " + y + _mod16215.CORNER + "h" + closure_22 + "v" + closure_22 + "h-" + closure_22 + "Z";
 });
 const d = mapped.join("");
-let closure_24 = createStyles.createStyles((height) => ({ root: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, overflow: "hidden", zIndex: 0 }, band: { position: "absolute", left: 0, right: 0, bottom: 0, height }, sweep: { position: "absolute", top: 0, bottom: 0, left: 0, width: "200%" }, fill: { flex: 1 }, ditherClip: { position: "absolute", left: 0, right: 0, bottom: 0, overflow: "hidden" }, ditherField: { position: "absolute", left: 0, right: 0, bottom: 0, height } }));
-let closure_25 = { code: "(function ConjureShellGlowTsx2(){let[lift,pulseAt,pulse,bandHeight]=this.__closure;const scale=lift.get()*pulseAt(pulse.get());return{transform:[{translateY:bandHeight*(1-scale)/2},{scaleY:scale}]};})" };
-let closure_26 = { code: "(function ConjureShellGlowTsx3(){let[chromaMix,layerAlpha,driftBase,width]=this.__closure;return{opacity:(1-chromaMix.get())*layerAlpha,transform:[{translateX:-driftBase.get()*width}]};})" };
-let closure_27 = { code: "(function ConjureShellGlowTsx4(){let[chromaMix,layerAlpha,driftChroma,width]=this.__closure;return{opacity:chromaMix.get()*layerAlpha,transform:[{translateX:-driftChroma.get()*width}]};})" };
-let closure_28 = { code: "(function ConjureShellGlowTsx5(){let[ANDROID,bandHeight,lift,pulseAt,pulse,ditherHeight]=this.__closure;return{height:ANDROID?bandHeight*lift.get()*pulseAt(pulse.get()):ditherHeight.get()};})" };
+PlatformUtils = PlatformUtils_mod;
+let num = 1;
+if (PlatformUtils.isIOS()) {
+  num = 4;
+}
+let closure_25 = createStyles.createStyles((height) => ({ root: { position: "absolute", top: 0, left: 0, right: 0, bottom: 0, overflow: "hidden", zIndex: 0 }, band: { position: "absolute", left: 0, right: 0, bottom: 0, height }, sweep: { position: "absolute", top: 0, bottom: 0, left: 0, width: "200%" }, fill: { flex: 1 }, ditherClip: { position: "absolute", left: 0, right: 0, bottom: 0, overflow: "hidden" }, ditherField: { position: "absolute", left: 0, right: 0, bottom: 0, height } }));
+let closure_26 = { code: "(function ConjureShellGlowTsx2(){let[lift,pulseAt,pulse,bandHeight]=this.__closure;const scale=lift.get()*pulseAt(pulse.get());return{transform:[{translateY:bandHeight*(1-scale)/2},{scaleY:scale}]};})" };
+let closure_27 = { code: "(function ConjureShellGlowTsx3(){let[chromaMix,layerAlpha,driftBase,width]=this.__closure;return{opacity:(1-chromaMix.get())*layerAlpha,transform:[{translateX:-driftBase.get()*width}]};})" };
+let closure_28 = { code: "(function ConjureShellGlowTsx4(){let[chromaMix,layerAlpha,driftChroma,width]=this.__closure;return{opacity:chromaMix.get()*layerAlpha,transform:[{translateX:-driftChroma.get()*width}]};})" };
+let closure_29 = { code: "(function ConjureShellGlowTsx5(){let[ANDROID,bandHeight,lift,pulseAt,pulse,ditherHeight]=this.__closure;return{height:ANDROID?bandHeight*lift.get()*pulseAt(pulse.get()):ditherHeight.get()};})" };
 let size = size_mod;
 let result = size.fileFinishedImporting("modules/conjure/glow/native/ConjureShellGlow.tsx");
 
@@ -141,7 +147,7 @@ export default function ConjureShellGlow(thinking) {
   thinking = thinking.thinking;
   const bandHeight = thinking.bandHeight;
   const backgroundColor = thinking.backgroundColor;
-  let num = thinking.bleedBottom;
+  num = thinking.bleedBottom;
   if (num === undefined) {
     num = 0;
   }
@@ -152,7 +158,7 @@ export default function ConjureShellGlow(thinking) {
   let sharedValue1;
   let sharedValue4;
   let sharedValue5;
-  let tmp = closure_24(bandHeight);
+  let tmp = closure_25(bandHeight);
   let tmp2 = thinking;
   let obj = thinking(backgroundColor[10]);
   let items = [sharedValue2];
@@ -250,7 +256,7 @@ export default function ConjureShellGlow(thinking) {
   const effect = obj4.useEffect(() => {
     const Easing = _mod1662.Easing;
     const bezierResult = Easing.bezier(0.4, 0, 0.2, 1);
-    let num = 0;
+    num = 0;
     set = sharedValue.set;
     const withTiming = timing_timing.withTiming;
     timing_timing;
@@ -342,7 +348,7 @@ export default function ConjureShellGlow(thinking) {
     const obj3 = timing_timing;
     set2(obj3.withTiming(0, { duration: 700 }));
   }, items6);
-  const items7 = [closure_25, sharedValue, pulseAt, sharedValue1, bandHeight];
+  const items7 = [closure_26, sharedValue, pulseAt, sharedValue1, bandHeight];
   let c0;
   let c1;
   let c2;
@@ -367,7 +373,7 @@ export default function ConjureShellGlow(thinking) {
   ConjureShellGlowTsx2.__workletHash = 632311534862;
   ConjureShellGlowTsx2.__initData = tmp25;
   const animatedStyle = tmp2Result15.useAnimatedStyle(ConjureShellGlowTsx2);
-  const items9 = [closure_26, sharedValue2, num2, sharedValue4, tmp10];
+  const items9 = [closure_27, sharedValue2, num2, sharedValue4, tmp10];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -389,7 +395,7 @@ export default function ConjureShellGlow(thinking) {
   ConjureShellGlowTsx3.__workletHash = 17164869251802;
   ConjureShellGlowTsx3.__initData = tmp31;
   const animatedStyle1 = tmp2Result16.useAnimatedStyle(ConjureShellGlowTsx3);
-  const items11 = [closure_27, sharedValue2, num2, sharedValue5, tmp10];
+  const items11 = [closure_28, sharedValue2, num2, sharedValue5, tmp10];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -410,7 +416,7 @@ export default function ConjureShellGlow(thinking) {
   ConjureShellGlowTsx4.__workletHash = 6789154933248;
   ConjureShellGlowTsx4.__initData = tmp37;
   const animatedStyle2 = tmp2Result17.useAnimatedStyle(ConjureShellGlowTsx4);
-  const items13 = [closure_28, closure_12, bandHeight, sharedValue, tmp24, sharedValue1, sharedValue3];
+  const items13 = [closure_29, closure_12, bandHeight, sharedValue, tmp24, sharedValue1, sharedValue3];
   c0 = undefined;
   c1 = undefined;
   c2 = undefined;
@@ -521,10 +527,10 @@ export function ConjureProfileGlow(backgroundColor) {
   let items5;
   let items6;
   let items8;
+  let items9;
   let num4;
   let obj4;
   let obj7;
-  let size1;
   let theme;
   let tmp10;
   let tmp11;
@@ -558,43 +564,52 @@ export function ConjureProfileGlow(backgroundColor) {
     items4 = [ILLO_PURPLE_30, ILLO_PURPLE_40, ILLO_PURPLE_30];
     items5 = [hexResult, ILLO_PURPLE_402, unsafe_rawColors.ILLO_PINK_40, ILLO_PURPLE_402, hexResult];
   }
-  const obj5 = { style: hasOwnProperty.absoluteFill, pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: authStore(tmp6Result2, size1) };
+  const obj5 = { style: hasOwnProperty.absoluteFill, pointerEvents: "none", accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants", children: authStore(tmp6Result2, size) };
   [tmp9, tmp10, tmp11] = _slicedToArray(obj4.chroma, 3);
+  size = { width: "100%", height: `${100 * num}%`, children: items9 };
   _slicedToArray(obj4.chroma, 3);
   tmp6Result2 = inlineStylesDefault;
-  const Defs = tmp(8276).Defs;
+  const Defs = tmp(8278).Defs;
   const obj6 = { id: "glow", children: items6 };
-  const LinearGradient = tmp(8276).LinearGradient;
+  const LinearGradient = tmp(8278).LinearGradient;
   items6 = [React4(inlineStyles.Stop, { offset: 0, stopColor: tmp9 }), React4(inlineStyles.Stop, { offset: 0.5, stopColor: tmp10 }), React4(inlineStyles.Stop, { offset: 1, stopColor: tmp11 })];
   const items7 = [authStore(LinearGradient, obj6), , ];
-  size = { id: "pixels", patternUnits: "userSpaceOnUse", width: _mod16205.TILE, height: _mod16205.TILE, children: React4(Path, obj7) };
-  const Pattern = tmp(8276).Pattern;
-  obj7 = { d, fill: "none", stroke: stateFromStores1 ? c13 : c14, strokeOpacity: num4, strokeWidth: 2 * _mod16205.CORNER, strokeLinejoin: "round" };
+  const size1 = { id: "pixels", patternUnits: "userSpaceOnUse", width: _mod16215.TILE, height: _mod16215.TILE, children: React4(Path, obj7) };
+  const Pattern = tmp(8278).Pattern;
+  obj7 = { d, fill: "none", stroke: stateFromStores1 ? c13 : c14, strokeOpacity: num4, strokeWidth: 2 * _mod16215.CORNER, strokeLinejoin: "round" };
   num4 = 0.16;
-  Path = tmp(8276).Path;
+  Path = tmp(8278).Path;
   const tmp13 = metroRequire;
+  const tmp16 = num;
   if (stateFromStores1) {
     num4 = 0.18;
   }
   const obj8 = { children: items7 };
-  items7[1] = React4(Pattern, size);
+  items7[1] = React4(Pattern, size1);
   const obj9 = { id: "profileFade", x2: "0%", y2: "100%", children: items8 };
-  const LinearGradient2 = tmp(8276).LinearGradient;
+  const LinearGradient2 = tmp(8278).LinearGradient;
   items8 = [React4(inlineStyles.Stop, { offset: 0, stopColor: backgroundColor }), React4(inlineStyles.Stop, { offset: 0.16, stopColor: backgroundColor, stopOpacity: 0.65 }), React4(inlineStyles.Stop, { offset: 1, stopColor: backgroundColor, stopOpacity: 0 })];
   items7[2] = authStore(LinearGradient2, obj9);
-  const items9 = [authStore(Defs, obj8), , , ];
+  items9 = [authStore(Defs, obj8), , , , ];
+  const tmpResult = PlatformUtils;
+  let isIOSResult = tmpResult.isIOS();
+  if (isIOSResult) {
+    const size2 = { width: "100%", height: "100%", fill: backgroundColor };
+    isIOSResult = tmp12(tmp(8278).Rect, size2);
+  }
+  items9[1] = isIOSResult;
   let num5 = 0.2;
-  const Rect = tmp(8276).Rect;
+  const Rect = tmp(8278).Rect;
   if (stateFromStores1) {
     num5 = 0.3;
   }
-  items9[1] = React4(Rect, { width: "100%", height: "100%", fill: "url(#glow)", fillOpacity: num5 });
+  items9[2] = React4(Rect, { width: "100%", height: "100%", fill: "url(#glow)", fillOpacity: num5 });
   let tmp12Result = null;
   if (!stateFromStores) {
-    tmp12Result = tmp12(tmp(8276).Rect, { width: "100%", height: "100%", fill: "url(#pixels)" });
+    tmp12Result = tmp12(tmp(8278).Rect, { width: "100%", height: "100%", fill: "url(#pixels)" });
   }
-  size1 = { width: "100%", height: "100%", children: items9 };
-  items9[2] = tmp12Result;
-  items9[3] = React4(inlineStyles.Rect, { width: "100%", height: "100%", fill: "url(#profileFade)" });
+  items9[3] = tmp12Result;
+  const size3 = { width: "100%", height: `${100 / tmp16}%`, fill: "url(#profileFade)" };
+  items9[4] = React4(inlineStyles.Rect, size3);
   return React4(tmp13, obj5);
 }

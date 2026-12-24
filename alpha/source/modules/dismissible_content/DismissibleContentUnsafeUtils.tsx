@@ -1,23 +1,23 @@
-// Module ID: 7930
-// Function ID: 7931
+// Module ID: 7931
+// Function ID: 7932
 // Name: DismissibleContentUnsafeUtils
-// Dependencies: [5, 1234, 5767, 1088, 7931, 5241, 5235, 11, 5233, 504, 5231, 2]
+// Dependencies: [5, 1234, 5767, 1088, 7932, 5241, 5235, 11, 5233, 504, 5231, 2]
 // Exports: UNSAFE_isSnowflakeBoundDismissibleContentDismissed, UNSAFE_markDismissibleContentAsDismissed, UNSAFE_markSingleUseGuildDismissibleContentAsDismissed, UNSAFE_markSnowflakeBoundGuildDismissibleContentAsDismissed, UNSAFE_markTimeRecurringGuildDismissibleContentAsDismissed, useIsDismissibleContentDismissed_UNSAFE
 
-// Module 7930 (DismissibleContentUnsafeUtils)
+// Module 7931 (DismissibleContentUnsafeUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import Uint8ArrayUtils from "Uint8ArrayUtils" /* 5233 */;
 import DismissibleContentUtils from "DismissibleContentUtils" /* 5235 */;
 import DismissibleContentTypes from "DismissibleContentTypes" /* 5241 */;
-import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 7931 */;
+import NewUserDismissibleContentRegistry from "NewUserDismissibleContentRegistry" /* 7932 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c4, closure_5;
+let _require, c4, c5, closure_5;
 
 class UNSAFE_isDismissibleContentDismissed {
   constructor(GDM_INVITE_REMINDER, arg1) {
@@ -114,46 +114,81 @@ class UNSAFE_isDismissibleContentDismissed {
 }
 let obj = function _UNSAFE_markDismissibleContentAsDismissed() {
   obj = _asyncToGenerator(async (arg0, value) => {
-    let closure_2;
-    let closure_3;
     let obj4;
-    let obj6;
     let closure_0 = arg0;
     let closure_1 = value;
-    if (1 === c4) {
+    if (c5 === 2) {
+      c5 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
       if (arg0 === 1) {
-        let c5 = 3;
         throw value;
       } else if (arg0 === 2) {
-        c5 = 3;
-        const obj7 = { value, done: true };
-        return obj7;
-      } else if (!closure_131_6(closure_0, { bypassNewUserCheck: true })) {
-        const obj3 = closure_131_0(closure_131_2[6]);
-        const result = obj3.markDismissibleContentAsDismissedPreProcessing(closure_0, obj6);
-        c4 = 2;
-        c5 = 1;
-        const obj8 = { value: obj4.addDismissedContent(closure_0), done: false };
-        obj4 = closure_131_0(closure_131_2[10]);
-        return obj8;
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
       }
-    } else if (arg0 === 1) {
-      c5 = 3;
-      throw value;
-    } else if (arg0 === 2) {
-      c5 = 3;
-      const obj9 = { value, done: true };
-      return obj9;
     } else {
-      obj = closure_131_0(closure_131_2[6]);
-      const result1 = obj.markDismissibleContentAsDismissedPostProcessing(closure_0, obj6);
+      try {
+        let obj6;
+        c5 = 2;
+        if (0 === c4) {
+          if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            const obj5 = { value, done: true };
+            return obj5;
+          } else {
+            let closure_3 = tmp4;
+            let closure_2 = tmp;
+            obj6 = closure_1;
+            if (closure_1 === undefined) {
+              obj6 = {};
+            }
+            c4 = 1;
+            c5 = 1;
+            return { value: "formatToPlainString", done: null };
+          }
+        } else {
+          if (1 === c4) {
+            if (arg0 === 1) {
+              c5 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c5 = 3;
+              const obj7 = { value, done: true };
+              return obj7;
+            } else if (!closure_131_6(closure_0, { bypassNewUserCheck: true })) {
+              const obj3 = closure_131_0(closure_131_2[6]);
+              const result = obj3.markDismissibleContentAsDismissedPreProcessing(closure_0, obj6);
+              c4 = 2;
+              c5 = 1;
+              const obj8 = { value: obj4.addDismissedContent(closure_0), done: false };
+              obj4 = closure_131_0(closure_131_2[10]);
+              return obj8;
+            }
+          } else if (arg0 === 1) {
+            c5 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c5 = 3;
+            const obj9 = { value, done: true };
+            return obj9;
+          } else {
+            obj = closure_131_0(closure_131_2[6]);
+            const result1 = obj.markDismissibleContentAsDismissedPostProcessing(closure_0, obj6);
+          }
+          c5 = 3;
+          return { value: "JSON", done: null };
+        }
+      } catch (tmp23) {
+        c5 = 3;
+        throw tmp23;
+      }
     }
-    await "JSON";
-    obj6 = closure_1;
-    if (closure_1 === undefined) {
-      obj6 = {};
-    }
-    return "formatToPlainString";
   });
   return obj(...arguments);
 };
@@ -196,7 +231,7 @@ obj = function _UNSAFE_markSingleUseGuildDismissibleContentAsDismissed() {
             }
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === c5) {
           if (arg0 === 1) {

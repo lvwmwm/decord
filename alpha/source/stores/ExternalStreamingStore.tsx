@@ -1,9 +1,9 @@
-// Module ID: 15556
-// Function ID: 15557
+// Module ID: 15567
+// Function ID: 15568
 // Name: ExternalStreamingStore
-// Dependencies: [5, 7641, 5599, 1071, 1088, 1289, 7857, 572, 7969, 7643, 1348, 504, 2]
+// Dependencies: [5, 7641, 5599, 1071, 1088, 1289, 7857, 572, 7970, 7643, 1348, 504, 2]
 
-// Module 15556 (ExternalStreamingStore)
+// Module 15567 (ExternalStreamingStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;

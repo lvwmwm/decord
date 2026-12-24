@@ -1,10 +1,10 @@
-// Module ID: 17631
-// Function ID: 17632
+// Module ID: 17643
+// Function ID: 17644
 // Name: OrbsArcadeRewardChainCell
-// Dependencies: [32, 19, 17, 5399, 21, 5398, 575, 1662, 504, 5951, 5405, 5916, 17620, 1715, 671, 5952, 17632, 9736, 17633, 7850, 6808, 17634, 2]
+// Dependencies: [32, 19, 17, 5399, 21, 5398, 575, 1662, 504, 5951, 5405, 5916, 17632, 1715, 671, 5952, 17644, 9739, 17645, 7850, 6808, 17646, 2]
 // Exports: default, useOrbsArcadeRewardChainRowStyle, useOrbsArcadeRewardChainTimeline
 
-// Module 17631 (OrbsArcadeRewardChainCell)
+// Module 17643 (OrbsArcadeRewardChainCell)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -137,7 +137,7 @@ export default function OrbsArcadeRewardChainCell(arg0) {
   const token = obj2.useToken(ref(575).colors.ICON_STRONG);
   let obj3 = token1(5916);
   token1 = obj3.useToken(ref(575).colors.STATUS_POSITIVE);
-  const LOCKED = token1(17620).OrbsArcadeRewardStatus.LOCKED;
+  const LOCKED = token1(17632).OrbsArcadeRewardStatus.LOCKED;
   ref = react.useRef(null);
   let sum = null;
   if (null != grantAtMs) {
@@ -365,7 +365,7 @@ export default function OrbsArcadeRewardChainCell(arg0) {
   items19[1] = closure_8(View, obj8);
   if (isFocused) {
     const obj9 = { color: token, progress: derivedValue1, rewardSize: 50, strokeWidth };
-    tmp68Result = tmp68(tmp4(17632), obj9);
+    tmp68Result = tmp68(tmp4(17644), obj9);
   } else {
     tmp68Result = null;
   }
@@ -383,15 +383,15 @@ export default function OrbsArcadeRewardChainCell(arg0) {
     const obj11 = { children: items22 };
     items22 = [tmp68Result5, ];
     const obj12 = { color: token1, progress: derivedValue, rewardSize: 50, strokeWidth };
-    items22[1] = closure_8(ref(17632), obj12);
+    items22[1] = closure_8(ref(17644), obj12);
     tmp58Result = tmp58(tmp72, obj11);
   }
   items19[3] = tmp58Result;
-  if (reward.type === tmp2(17620).OrbsArcadeRewardType.FRACTIONAL_PREMIUM) {
-    tmp68Result6 = tmp68(tmp2(9736).NitroCoinSpotIllustration, { height: 30 });
+  if (reward.type === tmp2(17632).OrbsArcadeRewardType.FRACTIONAL_PREMIUM) {
+    tmp68Result6 = tmp68(tmp2(9739).NitroCoinSpotIllustration, { height: 30 });
   } else {
     const obj13 = { reward, size: 38 };
-    tmp68Result6 = tmp68(tmp4(17633), obj13);
+    tmp68Result6 = tmp68(tmp4(17645), obj13);
   }
   items19[4] = tmp68Result6;
   let tmp68Result7 = null;
@@ -409,7 +409,7 @@ export default function OrbsArcadeRewardChainCell(arg0) {
     tmp68Result8 = null;
     if (null != grantAtMs) {
       const obj16 = { pointerEvents: "none", style: tmp.confetti, children: closure_8(tmp4Result, obj17) };
-      obj17 = { ref, source: tmp2(17634), autoPlay: false, loop: false };
+      obj17 = { ref, source: tmp2(17646), autoPlay: false, loop: false };
       tmp4Result = ref(6808);
       tmp68Result8 = tmp68(tmp59, obj16);
     }

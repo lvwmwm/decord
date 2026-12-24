@@ -1,10 +1,10 @@
-// Module ID: 10755
-// Function ID: 10756
+// Module ID: 10758
+// Function ID: 10759
 // Name: redirectToSlayerStorefrontWeb
-// Dependencies: [5, 1071, 3, 6116, 1114, 9805, 5214, 2]
+// Dependencies: [5, 1071, 3, 6116, 1114, 9808, 5214, 2]
 // Exports: default
 
-// Module 10755 (redirectToSlayerStorefrontWeb)
+// Module 10758 (redirectToSlayerStorefrontWeb)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -59,7 +59,7 @@ let obj = function _redirectToSlayerStorefrontWeb() {
             closure_3 = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === c5) {
           if (arg0 === 1) {

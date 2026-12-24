@@ -1,9 +1,9 @@
-// Module ID: 16109
-// Function ID: 16110
+// Module ID: 16119
+// Function ID: 16120
 // Name: RequestReviewStore
-// Dependencies: [5823, 1249, 5302, 1071, 1634, 16110, 5606, 16111, 5544, 5543, 7159, 16113, 1091, 510, 1259, 504, 572, 2]
+// Dependencies: [5823, 1249, 5302, 1071, 1634, 16120, 5606, 16121, 5544, 5543, 7159, 16123, 1091, 510, 1259, 504, 572, 2]
 
-// Module 16109 (RequestReviewStore)
+// Module 16119 (RequestReviewStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage2 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -15,8 +15,8 @@ import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import TimeUtils from "TimeUtils" /* 5606 */;
 import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7159 */;
-import requestReviewModalDefault from "requestReviewModal" /* 16111 */;
-import InstallTime from "InstallTime" /* 16113 */;
+import requestReviewModalDefault from "requestReviewModal" /* 16121 */;
+import InstallTime from "InstallTime" /* 16123 */;
 import ExperimentStore from "ExperimentStore" /* 5823 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
@@ -31,7 +31,7 @@ function delayShowReviewRequestModal() {
   }
   obj = MetaQuestUtils;
   if (!obj.isMetaQuest()) {
-    const RequestReviewNoTTIExperiment = tmp4(16110).RequestReviewNoTTIExperiment;
+    const RequestReviewNoTTIExperiment = tmp4(16120).RequestReviewNoTTIExperiment;
     let skipTTICheck = RequestReviewNoTTIExperiment.getConfig({ location: "RequestReviewStore" }).skipTTICheck;
     let tmp6 = closure_10;
     if (tmp6) {

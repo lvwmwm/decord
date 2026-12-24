@@ -1,10 +1,10 @@
-// Module ID: 7887
-// Function ID: 7888
+// Module ID: 7888
+// Function ID: 7889
 // Name: ChevronSmallRightIcon
 // Dependencies: [19, 21, 575, 6120, 7036, 2]
 // Exports: ChevronSmallRightIcon
 
-// Module 7887 (ChevronSmallRightIcon)
+// Module 7888 (ChevronSmallRightIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6120 */;

@@ -1,9 +1,9 @@
-// Module ID: 16859
-// Function ID: 16860
+// Module ID: 16869
+// Function ID: 16870
 // Name: contextMenuIcons
 // Dependencies: [2]
 
-// Module 16859 (contextMenuIcons)
+// Module 16869 (contextMenuIcons)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/packages/rpc-schema/contextMenuIcons.tsx");

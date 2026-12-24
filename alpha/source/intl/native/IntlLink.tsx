@@ -1,10 +1,10 @@
-// Module ID: 10115
-// Function ID: 10116
+// Module ID: 10118
+// Function ID: 10119
 // Name: IntlLink
 // Dependencies: [19, 21, 5398, 575, 5412, 6113, 2077, 1189, 2]
 // Exports: IntlLink
 
-// Module 10115 (IntlLink)
+// Module 10118 (IntlLink)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2077 from "module_2077" /* 2077 */;

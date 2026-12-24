@@ -1,15 +1,15 @@
-// Module ID: 17079
-// Function ID: 17080
+// Module ID: 17091
+// Function ID: 17092
 // Name: UserProfileUpsellCard
-// Dependencies: [19, 17, 7886, 6207, 21, 5398, 575, 1189, 8916, 5925, 5952, 1091, 2]
+// Dependencies: [19, 17, 7887, 6207, 21, 5398, 575, 1189, 8918, 5925, 5952, 1091, 2]
 // Exports: default
 
-// Module 17079 (UserProfileUpsellCard)
+// Module 17091 (UserProfileUpsellCard)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import ColorConstants from "ColorConstants" /* 6207 */;
-import Constants from "Constants" /* 7886 */;
+import Constants from "Constants" /* 7887 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -73,7 +73,7 @@ export default function UserProfileUpsellCard(headerText) {
   if (null != headerText) {
     const obj3 = { style: tmp.titleContainer, children: items3 };
     const obj4 = { color: nativeDefault.colors.MOBILE_TEXT_HEADING_PRIMARY, size: "xs" };
-    const NitroWheelIcon = tmp3(8916).NitroWheelIcon;
+    const NitroWheelIcon = tmp3(8918).NitroWheelIcon;
     items3 = [closure_6(NitroWheelIcon, obj4), ];
     const obj5 = { variant: "heading-xs/semibold", children: headerText };
     items3[1] = closure_6(require("Text/Text").Text, obj5);

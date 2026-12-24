@@ -1,8 +1,8 @@
-// Module ID: 15012
-// Function ID: 15013
+// Module ID: 15022
+// Function ID: 15023
 // Dependencies: [2]
 
-// Module 15012
+// Module 15022
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/orbs/quest_reward_mobile_entry_dark.png.js");

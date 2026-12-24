@@ -1,9 +1,9 @@
-// Module ID: 7976
-// Function ID: 7977
+// Module ID: 7977
+// Function ID: 7978
 // Name: ConjureRichPresenceStore
-// Dependencies: [32, 5, 109, 502, 6238, 5302, 5767, 7977, 7983, 5552, 5256, 5788, 5554, 7978, 5787, 7984, 2128, 5790, 8036, 504, 572, 2]
+// Dependencies: [32, 5, 109, 502, 6238, 5302, 5767, 7978, 7985, 5552, 5256, 5788, 5554, 7979, 5787, 7986, 2128, 5790, 8038, 504, 572, 2]
 
-// Module 7976 (ConjureRichPresenceStore)
+// Module 7977 (ConjureRichPresenceStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
@@ -18,8 +18,8 @@ import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import IdleStore from "IdleStore" /* 6238 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
-import ConjureChatStore from "ConjureChatStore" /* 7977 */;
-import ConjurePagesStore from "ConjurePagesStore" /* 7983 */;
+import ConjureChatStore from "ConjureChatStore" /* 7978 */;
+import ConjurePagesStore from "ConjurePagesStore" /* 7985 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;
 
@@ -33,7 +33,7 @@ function updateActivity(withGracePeriod) {
   let obj8;
   let timeout;
   let timeout2;
-  const f95613 = () => {
+  const f95689 = () => {
     let found;
     let timeout = null;
     if (null != _null) {
@@ -51,7 +51,7 @@ function updateActivity(withGracePeriod) {
         timeout = null;
       }
       const _setTimeout = setTimeout;
-      timeout = setTimeout(f95613, closure_1_14);
+      timeout = setTimeout(f95689, closure_1_14);
       conjureRichPresenceStore.emitChange();
     }
   };
@@ -187,7 +187,7 @@ function updateActivity(withGracePeriod) {
         const tmp19 = require;
         if (null != obj2.conjureServerProjectGuildId(project)) {
           const messages = ConjureChatStore.getMessages(tmp11);
-          const tmp19Result = tmp19(7978);
+          const tmp19Result = tmp19(7979);
           const findOpenTurnResult = tmp19Result.findOpenTurn(messages);
           tmp18 = null;
           if (null != findOpenTurnResult) {
@@ -276,7 +276,7 @@ function updateActivity(withGracePeriod) {
         timeout2 = null;
       }
       let _setTimeout = setTimeout;
-      timeout2 = setTimeout(f95613, c14);
+      timeout2 = setTimeout(f95689, c14);
       flag = true;
     }
   }

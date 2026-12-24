@@ -1,20 +1,20 @@
-// Module ID: 9040
-// Function ID: 9041
+// Module ID: 9042
+// Function ID: 9043
 // Name: ProfileFrameSamplePreview
-// Dependencies: [19, 17, 9017, 7886, 21, 5398, 575, 9041, 5916, 9042, 9047, 7090, 6121, 9055, 2]
+// Dependencies: [19, 17, 9019, 7887, 21, 5398, 575, 9043, 5916, 9044, 9049, 7090, 6121, 9057, 2]
 // Exports: default
 
-// Module 9040 (ProfileFrameSamplePreview)
+// Module 9042 (ProfileFrameSamplePreview)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5916 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import _modDef7090 from "module_7090" /* 7090 */;
-import Constants from "Constants" /* 7886 */;
-import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 9017 */;
-import scaleProfileFrameDefault from "scaleProfileFrame" /* 9041 */;
-import ProfileFrameDefault from "ProfileFrame" /* 9042 */;
-import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 9047 */;
-import _modDef9055 from "module_9055" /* 9055 */;
+import Constants from "Constants" /* 7887 */;
+import CollectiblesPreviewConstants from "CollectiblesPreviewConstants" /* 9019 */;
+import scaleProfileFrameDefault from "scaleProfileFrame" /* 9043 */;
+import ProfileFrameDefault from "ProfileFrame" /* 9044 */;
+import ProfileFrameLayerOrder from "ProfileFrameLayerOrder" /* 9049 */;
+import _modDef9057 from "module_9057" /* 9057 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -105,7 +105,7 @@ export default function ProfileFrameSamplePreview(previewWidth) {
   items3[1] = tmp16;
   const obj16 = { style: items3, children: metroRequire(tmp3Result, obj17) };
   obj17 = { source: obj18, style: tmp.sampleProfile, resizeMode: "cover" };
-  obj18 = { uri: _modDef9055 };
+  obj18 = { uri: _modDef9057 };
   tmp3Result = FastImageDefault;
   items2[1] = metroRequire(React3, obj16);
   const obj19 = { frame: profileFrame, filterLayer: tmp10, profileThemeType: tmp11.PREVIEW, frameOrder: ProfileFrameLayerOrder.ProfileFrameLayerOrder.FRONT, containerWidth: result, containerHeight: previewHeight - overflowTop - overflowBottom };

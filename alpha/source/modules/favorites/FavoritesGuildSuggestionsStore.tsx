@@ -1,10 +1,10 @@
-// Module ID: 18931
-// Function ID: 18932
+// Module ID: 18943
+// Function ID: 18944
 // Name: FavoritesGuildSuggestionsStore
-// Dependencies: [32, 19, 5242, 1071, 5245, 560, 9913, 5234, 2]
+// Dependencies: [32, 19, 5242, 1071, 5245, 560, 9916, 5234, 2]
 // Exports: setFavoritesGuildSuggestions, useFavoritesGuildSuggestionCount, useFavoritesGuildSuggestions, useFavoritesGuildSuggestionsDismissal, useFavoritesGuildSuggestionsVisibility, useHasFavoritesGuildSuggestions
 
-// Module 18931 (FavoritesGuildSuggestionsStore)
+// Module 18943 (FavoritesGuildSuggestionsStore)
 import Constants from "Constants" /* 1071 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;

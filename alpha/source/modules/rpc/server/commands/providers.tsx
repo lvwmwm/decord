@@ -1,14 +1,14 @@
-// Module ID: 16894
-// Function ID: 16895
+// Module ID: 16904
+// Function ID: 16905
 // Name: providers
-// Dependencies: [5, 7641, 6083, 1071, 2153, 1082, 7857, 7961, 14746, 14749, 7643, 16873, 572, 1109, 8089, 2]
+// Dependencies: [5, 7641, 6083, 1071, 2153, 1082, 7857, 7962, 14756, 14759, 7643, 16883, 572, 1109, 8091, 2]
 
-// Module 16894 (providers)
+// Module 16904 (providers)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7857 */;
-import RPCErrorDefault from "RPCError" /* 7961 */;
-import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14746 */;
+import RPCErrorDefault from "RPCError" /* 7962 */;
+import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14756 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
 import Constants_mod from "Constants" /* 6083 */;
@@ -298,7 +298,7 @@ let closure_11 = _asyncToGenerator(async function(arg0, value) {
           access_token = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: true };
+          return { value: "formatToPlainString", done: null };
         }
       } else if (1 === c3) {
         if (arg0 === 1) {

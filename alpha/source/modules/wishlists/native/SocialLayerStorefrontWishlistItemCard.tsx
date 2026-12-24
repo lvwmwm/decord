@@ -1,15 +1,15 @@
-// Module ID: 14356
-// Function ID: 14357
+// Module ID: 14365
+// Function ID: 14366
 // Name: SocialLayerStorefrontWishlistItemCard
-// Dependencies: [19, 2174, 14354, 21, 5398, 575, 504, 9057, 6121, 8982, 2]
+// Dependencies: [19, 2174, 14363, 21, 5398, 575, 504, 9059, 6121, 8984, 2]
 // Exports: default
 
-// Module 14356 (SocialLayerStorefrontWishlistItemCard)
+// Module 14365 (SocialLayerStorefrontWishlistItemCard)
 import nativeDefault from "native" /* 575 */;
-import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 9057 */;
+import SlayerStorefrontItemCardDefault from "SlayerStorefrontItemCard" /* 9059 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import SentGiftsStore from "SentGiftsStore" /* 14354 */;
+import SentGiftsStore from "SentGiftsStore" /* 14363 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

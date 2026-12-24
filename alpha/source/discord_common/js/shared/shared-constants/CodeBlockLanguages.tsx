@@ -1,9 +1,9 @@
-// Module ID: 8749
-// Function ID: 8750
+// Module ID: 8751
+// Function ID: 8752
 // Name: CodeBlockLanguages
 // Dependencies: [2]
 
-// Module 8749 (CodeBlockLanguages)
+// Module 8751 (CodeBlockLanguages)
 import size from "module_2" /* 2 */;
 
 const set = new Set(["ada", "agda", "ansi", "asciidoc", "asm", "awk", "bash", "batch", "c", "c-sharp", "caddy", "capnp", "cedar", "cedarschema", "clojure", "cmake", "commonlisp", "cpp", "css", "d", "dart", "devicetree", "diff", "dockerfile", "dot", "elisp", "elixir", "elm", "erlang", "fish", "fsharp", "gleam", "glsl", "go", "graphql", "groovy", "haskell", "hcl", "hlsl", "html", "idris", "ini", "java", "javascript", "jinja2", "jq", "json", "julia", "kotlin", "lean", "lua", "luau", "markdown", "markdown_inline", "matlab", "meson", "ninja", "nix", "objc", "ocaml", "perl", "php", "postscript", "powershell", "prolog", "python", "query", "r", "rego", "rescript", "ron", "ruby", "rust", "scala", "scheme", "scss", "solidity", "sparql", "sql", "ssh-config", "starlark", "styx", "svelte", "swift", "textproto", "thrift", "tlaplus", "toml", "tsx", "typescript", "typst", "verilog", "vhdl", "vim", "vue", "wit", "x86asm", "xml", "yaml", "yuri", "zig", "zsh"]);

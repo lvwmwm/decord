@@ -1,11 +1,11 @@
-// Module ID: 21365
-// Function ID: 21366
+// Module ID: 21379
+// Function ID: 21380
 // Name: isVoiceRecordingAllowedForUser
-// Dependencies: [502, 2147, 15994, 2]
+// Dependencies: [502, 2147, 16005, 2]
 // Exports: isVoiceRecordingAllowedForUser
 
-// Module 21365 (isVoiceRecordingAllowedForUser)
-import isClipsEnabled from "isClipsEnabled" /* 15994 */;
+// Module 21379 (isVoiceRecordingAllowedForUser)
+import isClipsEnabled from "isClipsEnabled" /* 16005 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ClipsStore from "ClipsStore" /* 2147 */;
 import size from "module_2" /* 2 */;

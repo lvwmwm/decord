@@ -1,31 +1,31 @@
-// Module ID: 10128
-// Function ID: 10129
+// Module ID: 10131
+// Function ID: 10132
 // Name: ChannelRTCParticipants
-// Dependencies: [5249, 5579, 5593, 6247, 5986, 502, 8202, 5250, 2140, 6246, 1392, 10129, 5590, 5592, 1071, 5580, 5602, 6252, 5326, 7968, 12, 10130, 10131, 5787, 6021, 10132, 5987, 2]
+// Dependencies: [5249, 5579, 5593, 6247, 5986, 502, 8204, 5250, 2140, 6246, 1392, 10132, 5590, 5592, 1071, 5580, 5602, 6252, 5326, 7969, 12, 10133, 10134, 5787, 6021, 10135, 5987, 2]
 // Exports: activityParticipantIdToApplicationId, areParticipantsEqual, getEmbeddedActivityParticipantId, getFrameParticipantId
 
-// Module 10128 (ChannelRTCParticipants)
+// Module 10131 (ChannelRTCParticipants)
 import _mod12 from "module_12" /* 12 */;
 import Constants2 from "Constants" /* 1071 */;
 import ActivityTypes from "ActivityTypes" /* 5787 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
 import getParticipantUserKeyDefault from "getParticipantUserKey" /* 6252 */;
-import useIsSpeaking from "useIsSpeaking" /* 7968 */;
-import ContentClassificationEmbeddedActivityFilterExperiment2 from "ContentClassificationEmbeddedActivityFilterExperiment" /* 10130 */;
-import ContentClassificationReference from "ContentClassificationReference" /* 10131 */;
+import useIsSpeaking from "useIsSpeaking" /* 7969 */;
+import ContentClassificationEmbeddedActivityFilterExperiment2 from "ContentClassificationEmbeddedActivityFilterExperiment" /* 10133 */;
+import ContentClassificationReference from "ContentClassificationReference" /* 10134 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import SoundboardStore from "SoundboardStore" /* 5593 */;
 import StageChannelRoleStore from "StageChannelRoleStore" /* 6247 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import CallStore from "CallStore" /* 8202 */;
+import CallStore from "CallStore" /* 8204 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import SpeakingStore from "SpeakingStore" /* 6246 */;
 import UserStore from "UserStore" /* 1392 */;
-import VideoStreamStore from "VideoStreamStore" /* 10129 */;
+import VideoStreamStore from "VideoStreamStore" /* 10132 */;
 import VoiceStateStore from "VoiceStateStore" /* 5590 */;
 import CallConstants from "CallConstants" /* 5592 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
@@ -441,7 +441,7 @@ class ChannelRTCParticipants {
         }
         obj4 = NicknameUtilsDefault;
         poppedOutParticipants = self.poppedOutParticipants;
-        tmp8Result = tmp8(10132);
+        tmp8Result = tmp8(10135);
         items.push(obj);
       }
       let streamForUser = ApplicationStreamingStore.getStreamForUser(userId, guildId);

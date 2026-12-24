@@ -1,14 +1,14 @@
-// Module ID: 18340
-// Function ID: 18341
+// Module ID: 18352
+// Function ID: 18353
 // Name: OrbOnboardingPill
-// Dependencies: [19, 17, 21, 8957, 5925, 1114, 5398, 575, 2]
+// Dependencies: [19, 17, 21, 8959, 5925, 1114, 5398, 575, 2]
 
-// Module 18340 (OrbOnboardingPill)
+// Module 18352 (OrbOnboardingPill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import OrbsIcon from "OrbsIcon" /* 8957 */;
+import OrbsIcon from "OrbsIcon" /* 8959 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

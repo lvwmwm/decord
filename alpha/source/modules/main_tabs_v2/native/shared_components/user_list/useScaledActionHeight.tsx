@@ -1,10 +1,10 @@
-// Module ID: 10812
-// Function ID: 10813
+// Module ID: 10815
+// Function ID: 10816
 // Name: useScaledActionHeight
 // Dependencies: [5946, 5916, 575, 2]
 // Exports: default
 
-// Module 10812 (useScaledActionHeight)
+// Module 10815 (useScaledActionHeight)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5916 */;
 import useFontScale from "useFontScale" /* 5946 */;

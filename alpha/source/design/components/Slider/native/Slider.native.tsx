@@ -1,15 +1,15 @@
-// Module ID: 14865
-// Function ID: 14866
+// Module ID: 14875
+// Function ID: 14876
 // Name: Slider
-// Dependencies: [32, 19, 17, 21, 5398, 575, 5431, 9121, 5836, 5837, 5532, 14866, 14867, 1383, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 5431, 9123, 5836, 5837, 5532, 14876, 14877, 1383, 2]
 // Exports: Slider, useLatestSliderValue
 
-// Module 14865 (Slider)
+// Module 14875 (Slider)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import HapticUtils from "HapticUtils" /* 5836 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;
-import _modDef9121 from "module_9121" /* 9121 */;
+import _modDef9123 from "module_9123" /* 9123 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -182,15 +182,15 @@ export function Slider(maxValue) {
     testID,
     onResponderGrant: fn
   };
-  const tmp24 = _modDef9121;
+  const tmp24 = _modDef9123;
   if (value == null) {
     value = first1;
   }
   const tmp2Result = tmp2(5532);
   if (tmp2Result.isThemeDark(theme)) {
-    tmp2Result3 = tmp2(14866);
+    tmp2Result3 = tmp2(14876);
   } else {
-    tmp2Result3 = tmp2(14867);
+    tmp2Result3 = tmp2(14877);
   }
   tmp26 = undefined;
   if (null != formatValue) {

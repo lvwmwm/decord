@@ -1,18 +1,18 @@
-// Module ID: 9339
-// Function ID: 9340
+// Module ID: 9342
+// Function ID: 9343
 // Name: ScheduleUtils
-// Dependencies: [1392, 9340, 5255, 9341, 1114, 2178, 5223, 11, 1088, 12, 2]
+// Dependencies: [1392, 9343, 5255, 9344, 1114, 2178, 5223, 11, 1088, 12, 2]
 // Exports: areDatesIdentical, areSchedulesIdentical, convertJSDayToRRuleDay, generateNextRecurrences, getBaseScheduleForRecurrence, getEventTimeData, getInitialEventEndDate, getInitialEventStartDate, getNextBucketedTime, getNextRecurrenceIdInEvent, getNextRecurrenceInEvent, getRecurrenceOptions, getRecurrenceStatus, getScheduleForRecurrenceWithException, getScheduleFromEvent, getScheduleFromEventData, hasScheduleChanges, hasValidSchedule, isValidRecurrence, recurrenceOptionToRecurrenceRule, recurrenceRuleToOption
 
-// Module 9339 (ScheduleUtils)
+// Module 9342 (ScheduleUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _mod12 from "module_12" /* 12 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import intl9 from "intl" /* 1114 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import DateUtils from "DateUtils" /* 5223 */;
-import CreateGuildScheduledEventConstants from "CreateGuildScheduledEventConstants" /* 9340 */;
-import _mod9341 from "module_9341" /* 9341 */;
+import CreateGuildScheduledEventConstants from "CreateGuildScheduledEventConstants" /* 9343 */;
+import _mod9344 from "module_9344" /* 9344 */;
 import UserStore from "UserStore" /* 1392 */;
 import GuildScheduledEventsConstants from "GuildScheduledEventsConstants" /* 5255 */;
 import size from "module_2" /* 2 */;
@@ -34,7 +34,7 @@ function getRRule(byWeekday) {
   const byNWeekday = byWeekday.byNWeekday;
   if (byNWeekday != null) {
     mapped = byNWeekday.map((day) => {
-      const weekday = new _mod9341.Weekday(day.day, day.n);
+      const weekday = new _mod9344.Weekday(day.day, day.n);
       return weekday;
     });
   }
@@ -43,7 +43,7 @@ function getRRule(byWeekday) {
   date.setMilliseconds(0);
   const obj = { dtstart: date, until: date1, freq: null, interval: null, byweekday: tmp2, bymonth: tmp8, bymonthday: tmp11, byyearday: tmp14, count: byWeekday.count };
   date1 = null;
-  const RRule = _mod9341.RRule;
+  const RRule = _mod9344.RRule;
   if (null != byWeekday.end) {
     const _Date = Date;
     const self2 = this;
@@ -79,10 +79,10 @@ function getValidWeekdays(toDate) {
   let tmp5;
   const toDateResult = toDate.toDate();
   const day = toDateResult.getDay();
-  const weekday = new _mod9341.Weekday(items6[day]);
+  const weekday = new _mod9344.Weekday(items6[day]);
   const toDateResult1 = toDate.toDate();
   const uTCDay = toDateResult1.getUTCDay();
-  const weekday1 = new _mod9341.Weekday(items6[uTCDay]);
+  const weekday1 = new _mod9344.Weekday(items6[uTCDay]);
   if (weekday1.weekday - weekday.weekday > 0) {
     tmp5 = items2;
   } else {
@@ -94,10 +94,10 @@ function getValidWeekends(toDate) {
   let tmp5;
   const toDateResult = toDate.toDate();
   const day = toDateResult.getDay();
-  const weekday = new _mod9341.Weekday(items6[day]);
+  const weekday = new _mod9344.Weekday(items6[day]);
   const toDateResult1 = toDate.toDate();
   const uTCDay = toDateResult1.getUTCDay();
-  const weekday1 = new _mod9341.Weekday(items6[uTCDay]);
+  const weekday1 = new _mod9344.Weekday(items6[uTCDay]);
   if (weekday1.weekday - weekday.weekday > 0) {
     tmp5 = items5;
   } else {
@@ -107,13 +107,13 @@ function getValidWeekends(toDate) {
 }
 const RecurrenceOptions = CreateGuildScheduledEventConstants.RecurrenceOptions;
 ({ GuildScheduledEventEntityTypes: hasOwnProperty, GuildScheduledEventStatus: metroRequire } = GuildScheduledEventsConstants);
-let items = [_mod9341.RRule.MO.weekday, _mod9341.RRule.TU.weekday, _mod9341.RRule.WE.weekday, _mod9341.RRule.TH.weekday, _mod9341.RRule.FR.weekday];
-let items1 = [_mod9341.RRule.SU.weekday, _mod9341.RRule.MO.weekday, _mod9341.RRule.TU.weekday, _mod9341.RRule.WE.weekday, _mod9341.RRule.TH.weekday];
-let items2 = [_mod9341.RRule.TU.weekday, _mod9341.RRule.WE.weekday, _mod9341.RRule.TH.weekday, _mod9341.RRule.FR.weekday, _mod9341.RRule.SA.weekday];
-let items3 = [_mod9341.RRule.SA.weekday, _mod9341.RRule.SU.weekday];
-const items4 = [_mod9341.RRule.FR.weekday, _mod9341.RRule.SA.weekday];
-const items5 = [_mod9341.RRule.SU.weekday, _mod9341.RRule.MO.weekday];
-const items6 = [_mod9341.RRule.SU.weekday, _mod9341.RRule.MO.weekday, _mod9341.RRule.TU.weekday, _mod9341.RRule.WE.weekday, _mod9341.RRule.TH.weekday, _mod9341.RRule.FR.weekday, _mod9341.RRule.SA.weekday];
+let items = [_mod9344.RRule.MO.weekday, _mod9344.RRule.TU.weekday, _mod9344.RRule.WE.weekday, _mod9344.RRule.TH.weekday, _mod9344.RRule.FR.weekday];
+let items1 = [_mod9344.RRule.SU.weekday, _mod9344.RRule.MO.weekday, _mod9344.RRule.TU.weekday, _mod9344.RRule.WE.weekday, _mod9344.RRule.TH.weekday];
+let items2 = [_mod9344.RRule.TU.weekday, _mod9344.RRule.WE.weekday, _mod9344.RRule.TH.weekday, _mod9344.RRule.FR.weekday, _mod9344.RRule.SA.weekday];
+let items3 = [_mod9344.RRule.SA.weekday, _mod9344.RRule.SU.weekday];
+const items4 = [_mod9344.RRule.FR.weekday, _mod9344.RRule.SA.weekday];
+const items5 = [_mod9344.RRule.SU.weekday, _mod9344.RRule.MO.weekday];
+const items6 = [_mod9344.RRule.SU.weekday, _mod9344.RRule.MO.weekday, _mod9344.RRule.TU.weekday, _mod9344.RRule.WE.weekday, _mod9344.RRule.TH.weekday, _mod9344.RRule.FR.weekday, _mod9344.RRule.SA.weekday];
 const set = new Set([0, 6]);
 let result = size.fileFinishedImporting("modules/guild_scheduled_events/utils/ScheduleUtils.tsx");
 
@@ -274,7 +274,7 @@ export function getEventTimeData(scheduled_start_time, toISOStringResult1, arg2)
   dateFormatResult = dateFormat2(obj2, str4);
 }
 export function convertJSDayToRRuleDay(arg0) {
-  const weekday = new _mod9341.Weekday(items6[arg0]);
+  const weekday = new _mod9344.Weekday(items6[arg0]);
   return weekday;
 }
 export function getBaseScheduleForRecurrence(nextRecurrenceIdInEvent, guildEvent) {
@@ -502,10 +502,10 @@ export function isValidRecurrence(start, arg1) {
           if (uTCSeconds === date1.getUTCSeconds()) {
             const frequency = start.frequency;
             const tmp = require;
-            if (_mod9341.RRule.WEEKLY === frequency) {
+            if (_mod9344.RRule.WEEKLY === frequency) {
               const uTCDay = date.getUTCDay();
               return uTCDay === date1.getUTCDay();
-            } else if (tmp(9341).RRule.YEARLY === frequency) {
+            } else if (tmp(9344).RRule.YEARLY === frequency) {
               const uTCDate = date.getUTCDate();
               return uTCDate === date1.getUTCDate();
             } else {
@@ -537,7 +537,7 @@ export function recurrenceOptionToRecurrenceRule(c6, startOfResult) {
   const tmp2 = getValidWeekends(startOfResult);
   const toDateResult = startOfResult.toDate();
   const uTCDay = toDateResult.getUTCDay();
-  const weekday = new _mod9341.Weekday(items6[uTCDay]);
+  const weekday = new _mod9344.Weekday(items6[uTCDay]);
   const toDateResult1 = startOfResult.toDate();
   const ceilResult = ceil(toDateResult1.getUTCDate() / 7);
   const toDateResult2 = startOfResult.toDate();
@@ -545,45 +545,45 @@ export function recurrenceOptionToRecurrenceRule(c6, startOfResult) {
   let rRule6 = null;
   if (RecurrenceOptions.NONE !== c6) {
     if (RecurrenceOptions.WEEKLY === c6) {
-      const obj = { dtstart: toDateResult2, freq: _mod9341.RRule.WEEKLY };
-      const RRule6 = tmp4(9341).RRule;
+      const obj = { dtstart: toDateResult2, freq: _mod9344.RRule.WEEKLY };
+      const RRule6 = tmp4(9344).RRule;
       const self11 = this;
       const self12 = this;
       rRule6 = new RRule6(obj);
     } else if (RecurrenceOptions.BIWEEKLY === c6) {
-      const obj2 = { dtstart: toDateResult2, freq: _mod9341.RRule.WEEKLY, interval: 2 };
-      const RRule5 = tmp4(9341).RRule;
+      const obj2 = { dtstart: toDateResult2, freq: _mod9344.RRule.WEEKLY, interval: 2 };
+      const RRule5 = tmp4(9344).RRule;
       const self9 = this;
       const self10 = this;
       rRule6 = new RRule5(obj2);
     } else if (RecurrenceOptions.MONTHLY === c6) {
-      const obj3 = { dtstart: toDateResult2, freq: _mod9341.RRule.MONTHLY, byweekday: items };
-      const RRule4 = tmp4(9341).RRule;
+      const obj3 = { dtstart: toDateResult2, freq: _mod9344.RRule.MONTHLY, byweekday: items };
+      const RRule4 = tmp4(9344).RRule;
       items = [weekday.nth(ceilResult)];
       const self7 = this;
       const self8 = this;
       rRule6 = new RRule4(obj3);
     } else if (RecurrenceOptions.YEARLY === c6) {
-      const obj4 = { dtstart: toDateResult2, freq: _mod9341.RRule.YEARLY };
-      const RRule3 = tmp4(9341).RRule;
+      const obj4 = { dtstart: toDateResult2, freq: _mod9344.RRule.YEARLY };
+      const RRule3 = tmp4(9344).RRule;
       const self5 = this;
       const self6 = this;
       rRule6 = new RRule3(obj4);
     } else if (RecurrenceOptions.DAILY === c6) {
-      const obj5 = { dtstart: toDateResult2, freq: _mod9341.RRule.DAILY };
-      const RRule2 = tmp4(9341).RRule;
+      const obj5 = { dtstart: toDateResult2, freq: _mod9344.RRule.DAILY };
+      const RRule2 = tmp4(9344).RRule;
       const self3 = this;
       const self4 = this;
       rRule6 = new RRule2(obj5);
     } else if (RecurrenceOptions.WEEKDAY_ONLY === c6) {
-      const obj6 = { dtstart: toDateResult2, freq: _mod9341.RRule.DAILY, byweekday: tmp };
-      const RRule = tmp4(9341).RRule;
+      const obj6 = { dtstart: toDateResult2, freq: _mod9344.RRule.DAILY, byweekday: tmp };
+      const RRule = tmp4(9344).RRule;
       const self = this;
       const self2 = this;
       rRule6 = new RRule(obj6);
     } else if (RecurrenceOptions.WEEKEND_ONLY === c6) {
-      const obj7 = { dtstart: toDateResult2, freq: _mod9341.RRule.DAILY, byweekday: tmp2 };
-      const RRule7 = tmp4(9341).RRule;
+      const obj7 = { dtstart: toDateResult2, freq: _mod9344.RRule.DAILY, byweekday: tmp2 };
+      const RRule7 = tmp4(9344).RRule;
       const self13 = this;
       const self14 = this;
       rRule6 = new RRule7(obj7);
@@ -613,7 +613,7 @@ export function recurrenceRuleToOption(startDate, recurrenceRule) {
   } else {
     const tmp13 = getRRule(recurrenceRule);
     const freq = tmp13.options.freq;
-    if (_mod9341.RRule.WEEKLY === freq) {
+    if (_mod9344.RRule.WEEKLY === freq) {
       if (tmp13.options.interval >= 1) {
         let NONE;
         if (tmp13.options.interval <= 2) {
@@ -626,11 +626,11 @@ export function recurrenceRuleToOption(startDate, recurrenceRule) {
         return NONE;
       }
       NONE = RecurrenceOptions.NONE;
-    } else if (_mod9341.RRule.YEARLY === freq) {
+    } else if (_mod9344.RRule.YEARLY === freq) {
       return RecurrenceOptions.YEARLY;
-    } else if (_mod9341.RRule.MONTHLY === freq) {
+    } else if (_mod9344.RRule.MONTHLY === freq) {
       return RecurrenceOptions.MONTHLY;
-    } else if (_mod9341.RRule.DAILY === freq) {
+    } else if (_mod9344.RRule.DAILY === freq) {
       if (null != tmp13.options.byweekday) {
         let DAILY;
         if (0 !== tmp13.options.byweekday.length) {

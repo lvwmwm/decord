@@ -1,10 +1,10 @@
-// Module ID: 9441
-// Function ID: 9442
+// Module ID: 9444
+// Function ID: 9445
 // Name: AddMembersBody
-// Dependencies: [109, 32, 19, 17, 5311, 5305, 1392, 8186, 1082, 21, 5398, 575, 5335, 7518, 504, 5972, 9398, 1189, 1114, 9427, 5407, 7161, 9431, 6799, 5925, 8270, 9436, 2]
+// Dependencies: [109, 32, 19, 17, 5311, 5305, 1392, 8188, 1082, 21, 5398, 575, 5335, 7518, 504, 5972, 9401, 1189, 1114, 9430, 5407, 7161, 9434, 6799, 5925, 8272, 9439, 2]
 // Exports: default
 
-// Module 9441 (AddMembersBody)
+// Module 9444 (AddMembersBody)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl6 from "intl" /* 1114 */;
@@ -20,7 +20,7 @@ import react_native from "react-native" /* 17 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import UserStore from "UserStore" /* 1392 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8186 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8188 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -42,7 +42,7 @@ let obj5;
 let size;
 let size1;
 let tmp10;
-const ChannelPermissionsUtilsAll = tmp10(9398);
+const ChannelPermissionsUtilsAll = tmp10(9401);
 function _toPropertyKey(obj) {
   let StringResult = obj;
   if (typeof obj === "object") {
@@ -238,7 +238,7 @@ export default function AddMembersBody(pendingAdditions) {
     },
     autoFocus: true
   };
-  tmp4Result = tmp4(9431);
+  tmp4Result = tmp4(9434);
   intl3 = tmp6(1114).intl;
   const items5 = [closure_16(closure_7, obj9), , , ];
   let tmp27Result = null;
@@ -253,7 +253,7 @@ export default function AddMembersBody(pendingAdditions) {
   if (canEveryoneRoleResult) {
     const obj13 = { style: tmp3.adminWarning, children: closure_16(InlineNotice, obj14) };
     obj14 = { type: "warning", message: intl4.string(guild(1114).t["5f3HIC"]), role: "status" };
-    InlineNotice = tmp6(8270).InlineNotice;
+    InlineNotice = tmp6(8272).InlineNotice;
     intl4 = tmp6(1114).intl;
     canEveryoneRoleResult = tmp27(tmp28, obj13);
   }
@@ -263,7 +263,7 @@ export default function AddMembersBody(pendingAdditions) {
       let tmp27Result2;
       if (0 === membersRows.length) {
         const obj15 = { children: closure_16(EmptyState, obj16) };
-        obj16 = { Illustration: guild(9436).NoResultsAlt, style: null, bodyStyle: null, body: intl5.format(guild(1114).t.ErpIY3, obj17) };
+        obj16 = { Illustration: guild(9439).NoResultsAlt, style: null, bodyStyle: null, body: intl5.format(guild(1114).t.ErpIY3, obj17) };
         EmptyState = tmp6(1189).EmptyState;
         ({ emptyState: obj21.style, emptyStateText: obj21.bodyStyle } = tmp3);
         intl5 = tmp6(1114).intl;

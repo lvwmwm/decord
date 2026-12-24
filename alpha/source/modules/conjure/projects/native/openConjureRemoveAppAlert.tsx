@@ -1,12 +1,12 @@
-// Module ID: 19530
-// Function ID: 19531
+// Module ID: 19543
+// Function ID: 19544
 // Name: openConjureRemoveAppAlert
-// Dependencies: [32, 5, 19, 21, 5398, 13008, 1114, 4499, 6116, 5851, 13006, 5924, 5925, 13004, 11156, 7984, 5847, 2]
+// Dependencies: [32, 5, 19, 21, 5398, 13016, 1114, 4499, 6116, 5851, 13014, 5924, 5925, 13012, 11159, 7986, 5847, 2]
 // Exports: ConjureRemoveBotAlert, default
 
-// Module 19530 (openConjureRemoveAppAlert)
+// Module 19543 (openConjureRemoveAppAlert)
 import useAlertStore from "useAlertStore" /* 5847 */;
-import useConjureRemoveFromServer from "useConjureRemoveFromServer" /* 13008 */;
+import useConjureRemoveFromServer from "useConjureRemoveFromServer" /* 13016 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -103,7 +103,7 @@ function ConjureRemoveFromServerAlert(target) {
     return obj(...arguments);
   };
   const tmp = obj;
-  const tmp3 = obj(13008)(target);
+  const tmp3 = obj(13016)(target);
   ({ optionalItems, notes, error, submit: c0 } = tmp3);
   const body = tmp3.body;
   const tmp4 = closure_9();
@@ -117,7 +117,7 @@ function ConjureRemoveFromServerAlert(target) {
   Stack = require("Stack/Stack").Stack;
   if (optionalItems.length > 0) {
     let obj5 = { items: [], optionalItems };
-    tmp5Result = tmp5(tmp(13006), obj5);
+    tmp5Result = tmp5(tmp(13014), obj5);
   }
   items = [
     tmp5Result,
@@ -304,8 +304,8 @@ function ConjureDeleteProjectInServerAlert(arg0) {
         if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
-          const obj2 = { value, done: true };
-          return obj2;
+          const obj3 = { value, done: true };
+          return obj3;
         } else {
           return { value: "JSON", done: null };
         }
@@ -320,18 +320,18 @@ function ConjureDeleteProjectInServerAlert(arg0) {
               throw value;
             } else if (arg0 === 2) {
               c3 = 3;
-              const obj3 = { value, done: true };
-              return obj3;
+              const obj4 = { value, done: true };
+              return obj4;
             } else {
               tmp2 = undefined;
               tmp = undefined;
               _undefined(null);
-              const obj5 = tmp2(c2[15]);
+              const obj2 = tmp2(c2[15]);
               c2 = 1;
               c3 = 1;
-              const obj4 = { value: deleteProjectResult.catch(() => null), done: false };
-              deleteProjectResult = obj5.deleteProject(id.id);
-              return obj4;
+              const obj5 = { value: deleteProjectResult.catch(() => null), done: false };
+              deleteProjectResult = obj2.deleteProject(id.id);
+              return obj5;
             }
           } else if (arg0 === 1) {
             c3 = 3;
@@ -360,9 +360,9 @@ function ConjureDeleteProjectInServerAlert(arg0) {
               return { value: "JSON", done: null };
             }
           }
-        } catch (tmp20) {
+        } catch (tmp26) {
           c3 = 3;
-          throw tmp20;
+          throw tmp26;
         }
       }
     });
@@ -444,7 +444,7 @@ export function ConjureRemoveBotAlert(app) {
   app = app.app;
   let conjureServerApp;
   ({ applicationId, onPlainConfirm } = app);
-  let obj = conjureServerApp(13004);
+  let obj = conjureServerApp(13012);
   conjureServerApp = obj.useConjureServerApp(app.guildId, applicationId);
   if (conjureServerApp == null) {
     conjureServerApp = app;

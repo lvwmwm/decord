@@ -44,6 +44,17 @@ function requestedBeforeLastSave(id, savesCompletedAtRequest) {
   }
   return tmp;
 }
+function requestedBeforeDelete(id, savesCompletedAtRequest) {
+  let tmp = null != savesCompletedAtRequest;
+  if (tmp) {
+    let num = map5.get(id);
+    if (num == null) {
+      num = 0;
+    }
+    tmp = savesCompletedAtRequest < num;
+  }
+  return tmp;
+}
 function isRailProject(owner_user_id) {
   owner_user_id = owner_user_id.owner_user_id;
   const currentUser = UserStore.getCurrentUser();
@@ -67,13 +78,14 @@ let c15 = false;
 let userId = null;
 let c17 = 0;
 const map4 = new Map();
-let closure_20 = 0;
-let c21 = false;
-let maxProjects = null;
+const map5 = new Map();
+let closure_22 = 0;
 let c23 = false;
+let maxProjects = null;
+let c25 = false;
 let obj = null;
 const set4 = new Set();
-const map5 = new Map();
+const map6 = new Map();
 let unattempted = "unattempted";
 const Store = get_initializedDefault.Store;
 class ConjureProjectStore extends Store {
@@ -106,13 +118,13 @@ class ConjureProjectStore extends Store {
     return set3.has(id);
   }
   hasFetchedOwnedProjects() {
-    return c21;
+    return c23;
   }
   isReconnectListPending() {
     return c15;
   }
   getSessionGeneration() {
-    return closure_20;
+    return closure_22;
   }
   getSavesCompleted() {
     return c17;
@@ -124,7 +136,7 @@ class ConjureProjectStore extends Store {
     return maxProjects;
   }
   hasFetchedProjectLimit() {
-    return c23;
+    return c25;
   }
   getProject(arg0) {
     let value = map.get(arg0);
@@ -224,7 +236,7 @@ class ConjureProjectStore extends Store {
     return set4.has(id);
   }
   getGuildProjectsFetchState(guildId) {
-    let str = map5.get(guildId);
+    let str = map6.get(guildId);
     if (str == null) {
       str = "unattempted";
     }
@@ -245,7 +257,7 @@ class ConjureProjectStore extends Store {
 const prototype = ConjureProjectStore.prototype;
 obj = {
   LOGOUT: function handleLogout() {
-    closure_20 = closure_20 + 1;
+    closure_22 = closure_22 + 1;
     obj = map;
     if (0 === map.size) {
       if (0 === map1.size) {
@@ -255,16 +267,18 @@ obj = {
               if (0 === set.size) {
                 if (0 === set2.size) {
                   if (0 === set3.size) {
-                    const tmp5 = c15;
-                    if (!tmp5) {
+                    const tmp4 = c15;
+                    if (!tmp4) {
                       if (null == userId) {
                         if (0 === set4.size) {
                           if (null == obj) {
                             if (null == maxProjects) {
-                              const tmp10 = c23;
-                              if (!tmp10) {
+                              const tmp9 = c25;
+                              if (!tmp9) {
                                 if (0 === map4.size) {
-                                  return false;
+                                  if (0 === map5.size) {
+                                    return false;
+                                  }
                                 }
                               }
                             }
@@ -292,13 +306,14 @@ obj = {
     c15 = false;
     userId = null;
     set4.clear();
-    map5.clear();
+    map6.clear();
     obj = null;
-    c21 = false;
+    c23 = false;
     unattempted = "unattempted";
     maxProjects = null;
-    c23 = false;
+    c25 = false;
     map4.clear();
+    map5.clear();
   },
   CONJURE_PROJECTS_FETCH_START: function handleProjectsFetchStart(guildId) {
     guildId = guildId.guildId;
@@ -306,13 +321,14 @@ obj = {
       unattempted = "loading";
       c15 = false;
     } else {
-      const result = map5.set(guildId, "loading");
+      const result = map6.set(guildId, "loading");
     }
   },
-  CONJURE_PROJECTS_FETCH_SUCCESS: function handleProjectsFetchSuccess(savesCompletedAtRequest) {
+  CONJURE_PROJECTS_FETCH_SUCCESS: function handleProjectsFetchSuccess(arg0) {
     let first;
     let guildId;
     let projects;
+    let savesCompletedAtRequest;
     let tmp3;
     let tmp8;
     function syncRunning(projects) {
@@ -347,8 +363,7 @@ obj = {
         continue;
       }
     }
-    ({ projects, guildId } = savesCompletedAtRequest);
-    savesCompletedAtRequest = savesCompletedAtRequest.savesCompletedAtRequest;
+    ({ projects, guildId, savesCompletedAtRequest } = arg0);
     set = new Set(projects.map((id) => id.id));
     let tmp2 = map[Symbol.iterator]();
     while (tmp2 !== undefined) {
@@ -382,24 +397,26 @@ obj = {
     let nextResult = iter.next();
     while (iter !== undefined) {
       let tmp24 = nextResult;
-      let obj2 = map;
-      let tmp26 = null != map.get(nextResult.id);
-      if (tmp26) {
-        tmp26 = requestedBeforeLastSave(tmp24.id, savesCompletedAtRequest);
+      if (!requestedBeforeDelete(nextResult.id, savesCompletedAtRequest)) {
+        let obj2 = map;
+        let tmp28 = null != map.get(tmp24.id);
+        if (tmp28) {
+          tmp28 = requestedBeforeLastSave(tmp24.id, savesCompletedAtRequest);
+        }
+        if (!tmp28) {
+          let result = obj2.set(tmp24.id, tmp24);
+        }
+        let deleteResult2 = set1.delete(tmp24.id);
       }
-      if (!tmp26) {
-        let result = obj2.set(tmp24.id, tmp24);
-      }
-      let deleteResult2 = set1.delete(tmp24.id);
       continue;
     }
     syncRunning(projects);
     pruneProjectScopedState();
     if (null != guildId) {
       let addResult = set4.add(guildId);
-      const result1 = map5.set(guildId, "success");
+      const result1 = map6.set(guildId, "success");
     } else {
-      c21 = true;
+      c23 = true;
       unattempted = "success";
       ({ type: "success", fetchedAt: Date.now() });
       const _Date = Date;
@@ -412,7 +429,7 @@ obj = {
       ({ type: "error", fetchedAt: Date.now() });
       const _Date = Date;
     } else {
-      const result = map5.set(guildId, "error");
+      const result = map6.set(guildId, "error");
     }
   },
   CONJURE_PARTICIPATING_PROJECTS_MARK: function handleParticipatingProjectsMark(arg0) {
@@ -481,7 +498,7 @@ obj = {
       return false;
     } else {
       obj.clear();
-      const tmp2 = c21;
+      const tmp2 = c23;
       if (tmp2) {
         c15 = true;
       }
@@ -489,10 +506,11 @@ obj = {
   },
   CONJURE_PROJECT_LIMIT_FETCH_SETTLE: function handleProjectLimitFetchSettle(maxProjects) {
     maxProjects = maxProjects.maxProjects;
-    c23 = true;
+    c25 = true;
   },
   CONJURE_PROJECT_CREATE_SUCCESS: function handleProjectCreateSuccess(project) {
     project = project.project;
+    map5.delete(project.id);
     const result = map.set(project.id, project);
     set1.add(project.id);
   },
@@ -503,22 +521,31 @@ obj = {
     let tmp2 = null != savesCompletedAtRequest;
     saved = saved.saved;
     if (tmp2) {
-      let num = map4.get(tmp);
+      let num = map5.get(tmp);
       if (num == null) {
         num = 0;
       }
       tmp2 = savesCompletedAtRequest < num;
     }
-    if (tmp2) {
-      return false;
-    } else {
-      const result = map.set(project.id, project);
-      if (true === saved) {
-        const sum = c17 + 1;
-        c17 = sum;
-        const result1 = map4.set(project.id, sum);
+    if (!tmp2) {
+      let tmp5 = null != savesCompletedAtRequest;
+      if (tmp5) {
+        let num2 = map4.get(tmp4);
+        if (num2 == null) {
+          num2 = 0;
+        }
+        tmp5 = savesCompletedAtRequest < num2;
+      }
+      if (!tmp5) {
+        const result = map.set(project.id, project);
+        if (true === saved) {
+          const sum = c17 + 1;
+          c17 = sum;
+          const result1 = map4.set(project.id, sum);
+        }
       }
     }
+    return false;
   },
   CONJURE_PROJECT_INTEGRATION_STATUS_UPDATE: function handleProjectIntegrationStatusUpdate(projectId) {
     const result = map1.set(projectId.projectId, projectId.integrationStatus);
@@ -528,15 +555,20 @@ obj = {
   },
   CONJURE_PROJECT_DELETE_SUCCESS: function handleProjectDeleteSuccess(projectId) {
     projectId = projectId.projectId;
+    if (true !== projectId.forgotten) {
+      const sum = c17 + 1;
+      c17 = sum;
+      const result = map5.set(projectId, sum);
+    }
     set.delete(projectId);
     map.delete(projectId);
     set1.delete(projectId);
     map1.delete(projectId);
-    const tmp6 = map2[Symbol.iterator]();
-    while (tmp6 !== undefined) {
-      let tmp9 = _slicedToArray(tmp7, 2);
-      let first = tmp9[0];
-      if (tmp9[1] === projectId) {
+    const tmp10 = map2[Symbol.iterator]();
+    while (tmp10 !== undefined) {
+      let tmp13 = _slicedToArray(tmp11, 2);
+      let first = tmp13[0];
+      if (tmp13[1] === projectId) {
         let deleteResult4 = map2.delete(first);
       }
       continue;

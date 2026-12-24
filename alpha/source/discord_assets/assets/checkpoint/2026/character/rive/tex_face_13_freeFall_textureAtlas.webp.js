@@ -1,8 +1,8 @@
-// Module ID: 13206
-// Function ID: 13207
+// Module ID: 13214
+// Function ID: 13215
 // Dependencies: [2]
 
-// Module 13206
+// Module 13214
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_face_13_freeFall_textureAtlas.webp.js");

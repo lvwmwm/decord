@@ -1,10 +1,10 @@
-// Module ID: 11133
-// Function ID: 11134
+// Module ID: 11136
+// Function ID: 11137
 // Name: conjureSaveTimeout
 // Dependencies: [5, 2]
 // Exports: awaitConjureSaveAnswer, handleLateConjureSave
 
-// Module 11133 (conjureSaveTimeout)
+// Module 11136 (conjureSaveTimeout)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -43,7 +43,7 @@ obj = function _awaitConjureSaveAnswer() {
     } else {
       let c5;
       try {
-        let num8;
+        let num9;
         let c2;
         let promise;
         c7 = 2;
@@ -58,15 +58,15 @@ obj = function _awaitConjureSaveAnswer() {
           } else {
             let closure_3 = tmp;
             let closure_2 = tmp4;
-            num8 = closure_1;
+            num9 = closure_1;
             if (closure_1 === undefined) {
-              num8 = 15000;
+              num9 = 15000;
             }
             c2 = undefined;
             promise = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === c6) {
           if (arg0 === 1) {
@@ -76,7 +76,7 @@ obj = function _awaitConjureSaveAnswer() {
             c7 = 3;
             const obj4 = { value, done: true };
             return obj4;
-          } else if (null == num8) {
+          } else if (null == num9) {
             c7 = 3;
             const obj5 = { value: closure_131_1(closure_0), done: true };
             return obj5;
@@ -117,11 +117,11 @@ obj = function _awaitConjureSaveAnswer() {
           obj = { value, done: true };
           return obj;
         }
-      } catch (tmp21) {
-        closure_4 = tmp21;
+      } catch (tmp29) {
+        closure_4 = tmp29;
         if (0 === c5) {
           c7 = 3;
-          throw tmp21;
+          throw tmp29;
         } else {
           c6 = 2;
         }

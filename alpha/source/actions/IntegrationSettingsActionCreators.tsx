@@ -1,9 +1,9 @@
-// Module ID: 21036
-// Function ID: 21037
+// Module ID: 21050
+// Function ID: 21051
 // Name: IntegrationSettingsActionCreators
-// Dependencies: [5, 572, 21037, 9444, 20172, 2]
+// Dependencies: [5, 572, 21051, 9447, 20186, 2]
 
-// Module 21036 (IntegrationSettingsActionCreators)
+// Module 21050 (IntegrationSettingsActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -67,7 +67,7 @@ let obj = {
     let closure_1 = arg1;
     let closure_2 = arg2;
     return (async (arg0, value) => {
-      let obj9;
+      let obj6;
       if (c5 === 2) {
         c5 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -95,29 +95,29 @@ let obj = {
             } else {
               closure_0 = tmp4;
               c3 = 1;
-              const obj8 = closure_0(closure_2[1]);
-              obj8.dispatch({ type: "INTEGRATION_SETTINGS_SUBMITTING" });
+              const obj5 = closure_0(closure_2[1]);
+              obj5.dispatch({ type: "INTEGRATION_SETTINGS_SUBMITTING" });
               c4 = 2;
               c5 = 1;
-              const obj5 = { value: obj9.saveApplicationPermissions(closure_0, tmp, closure_2), done: false };
-              obj9 = tmp(closure_2[2]);
-              return obj5;
+              const obj7 = { value: obj6.saveApplicationPermissions(closure_0, tmp, closure_2), done: false };
+              obj6 = tmp(closure_2[2]);
+              return obj7;
             }
           } else {
             if (1 === c4) {
               c3 = 0;
               closure_0 = closure_2;
-              const obj6 = { type: "INTEGRATION_SETTINGS_SAVE_FAILURE", errors: closure_0.body };
+              const obj8 = { type: "INTEGRATION_SETTINGS_SAVE_FAILURE", errors: closure_0.body };
               const obj3 = closure_0(closure_2[1]);
-              obj3.dispatch(obj6);
+              obj3.dispatch(obj8);
             } else if (arg0 === 1) {
               c5 = 3;
               throw value;
             } else if (arg0 === 2) {
               c3 = 0;
               c5 = 3;
-              const obj7 = { value, done: true };
-              return obj7;
+              const obj9 = { value, done: true };
+              return obj9;
             } else {
               const obj = closure_0(closure_2[1]);
               obj.dispatch({ type: "INTEGRATION_SETTINGS_SAVE_SUCCESS" });
@@ -126,11 +126,11 @@ let obj = {
             c5 = 3;
             return { value: "JSON", done: null };
           }
-        } catch (tmp17) {
-          closure_2 = tmp17;
+        } catch (tmp25) {
+          closure_2 = tmp25;
           if (0 === c3) {
             c5 = 3;
-            throw tmp17;
+            throw tmp25;
           } else {
             c4 = 1;
           }

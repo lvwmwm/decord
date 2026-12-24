@@ -1,10 +1,10 @@
-// Module ID: 10098
-// Function ID: 10099
+// Module ID: 10101
+// Function ID: 10102
 // Name: IosAttributionSignRequest
 // Dependencies: [5, 1071, 1289, 1245, 2]
 // Exports: fetchIosAttributionSignedPayloads
 
-// Module 10098 (IosAttributionSignRequest)
+// Module 10101 (IosAttributionSignRequest)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -54,7 +54,7 @@ let obj = function _fetchIosAttributionSignedPayloads() {
               ({ metadataSealed: c0, impressionId: c1, specs: c2, signal: c3 } = closure_0);
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {

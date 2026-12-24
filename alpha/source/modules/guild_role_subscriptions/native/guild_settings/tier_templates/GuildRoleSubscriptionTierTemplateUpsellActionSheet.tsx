@@ -1,10 +1,10 @@
-// Module ID: 18990
-// Function ID: 18991
+// Module ID: 19002
+// Function ID: 19003
 // Name: GuildRoleSubscriptionTierTemplateUpsellActionSheet
-// Dependencies: [32, 19, 17, 5399, 1071, 5245, 21, 5398, 575, 10159, 563, 7818, 1114, 9142, 5925, 5924, 5939, 9444, 5834, 2]
+// Dependencies: [32, 19, 17, 5399, 1071, 5245, 21, 5398, 575, 10162, 563, 7818, 1114, 9144, 5925, 5924, 5939, 9447, 5834, 2]
 // Exports: default
 
-// Module 18990 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
+// Module 19002 (GuildRoleSubscriptionTierTemplateUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,8 +14,8 @@ import Stack_Stack from "Stack/Stack" /* 5924 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9444 */;
-import useIsScreenLandscape from "useIsScreenLandscape" /* 10159 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9447 */;
+import useIsScreenLandscape from "useIsScreenLandscape" /* 10162 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -98,7 +98,7 @@ export default function GuildRoleSubscriptionTierTemplateUpsellActionSheet(arg0)
     },
     children: items2
   };
-  const obj5 = { accessibilityRole: "image", accessibilityLabel: intl.string(intl6.t.gCgirr), children: closure_10(markAsDismissed(9142), size) };
+  const obj5 = { accessibilityRole: "image", accessibilityLabel: intl.string(intl6.t.gCgirr), children: closure_10(markAsDismissed(9144), size) };
   const BottomSheet = Sheet_BottomSheet.BottomSheet;
   intl = intl6.intl;
   size = { style: tmp.videoContainer, src, width: tmp3, height: tmp3 / 1.7289156626506024, muted: true, paused: stateFromStores, ariaHidden: true };

@@ -1,16 +1,16 @@
-// Module ID: 20787
-// Function ID: 20788
+// Module ID: 20801
+// Function ID: 20802
 // Name: resolveUserProfileCodedLink
-// Dependencies: [5, 5250, 8025, 1088, 559, 572, 8995, 1289, 12324, 5490, 12326, 2]
+// Dependencies: [5, 5250, 8027, 1088, 559, 572, 8997, 1289, 12330, 5490, 12332, 2]
 // Exports: default
 
-// Module 20787 (resolveUserProfileCodedLink)
+// Module 20801 (resolveUserProfileCodedLink)
 import BackoffDefault from "Backoff" /* 559 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import maybeFetchUserProfile from "maybeFetchUserProfile" /* 8995 */;
+import maybeFetchUserProfile from "maybeFetchUserProfile" /* 8997 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import UserProfileStore from "UserProfileStore" /* 8025 */;
+import UserProfileStore from "UserProfileStore" /* 8027 */;
 import Dispatcher from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

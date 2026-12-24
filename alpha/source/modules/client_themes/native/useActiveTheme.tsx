@@ -1,10 +1,10 @@
-// Module ID: 9300
-// Function ID: 9301
+// Module ID: 9303
+// Function ID: 9304
 // Name: useActiveTheme
 // Dependencies: [1196, 5422, 1241, 1197, 504, 5542, 2]
 // Exports: useIsClientThemeOrCustomThemeActive, useIsCustomThemeActive
 
-// Module 9300 (useActiveTheme)
+// Module 9303 (useActiveTheme)
 import get_initialized from "get initialized" /* 504 */;
 import useRoutedActiveGuildThemeDefault from "useRoutedActiveGuildTheme" /* 5542 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;

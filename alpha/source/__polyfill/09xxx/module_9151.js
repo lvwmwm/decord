@@ -1,7 +1,9 @@
 // Module ID: 9151
 // Function ID: 9152
-// Dependencies: []
+// Dependencies: [9152]
 
 // Module 9151
+import _modDef9152 from "module_9152" /* 9152 */;
 
-export default { NONE: "", INVERT: "CIColorInvert", MONOCHROME: "CIColorMonochrome", POSTERIZE: "CIColorPosterize", FALSE: "CIFalseColor", MAXIMUMCOMPONENT: "CIMaximumComponent", MINIMUMCOMPONENT: "CIMinimumComponent", CHROME: "CIPhotoEffectChrome", FADE: "CIPhotoEffectFade", INSTANT: "CIPhotoEffectInstant", MONO: "CIPhotoEffectMono", NOIR: "CIPhotoEffectNoir", PROCESS: "CIPhotoEffectProcess", TONAL: "CIPhotoEffectTonal", TRANSFER: "CIPhotoEffectTransfer", SEPIA: "CISepiaTone" };
+
+export default _modDef9152({ contain: null, cover: null, stretch: null });

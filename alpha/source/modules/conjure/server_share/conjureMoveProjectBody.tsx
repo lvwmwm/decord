@@ -1,10 +1,10 @@
-// Module ID: 19535
-// Function ID: 19536
+// Module ID: 19548
+// Function ID: 19549
 // Name: conjureMoveProjectBody
 // Dependencies: [5552, 1114, 4499, 2]
 // Exports: default
 
-// Module 19535 (conjureMoveProjectBody)
+// Module 19548 (conjureMoveProjectBody)
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;

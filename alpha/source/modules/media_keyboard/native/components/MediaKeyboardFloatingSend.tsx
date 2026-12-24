@@ -1,9 +1,9 @@
-// Module ID: 19578
-// Function ID: 19579
+// Module ID: 19593
+// Function ID: 19594
 // Name: MediaKeyboardFloatingSend
-// Dependencies: [32, 19, 17, 8456, 21, 5398, 575, 504, 1662, 1637, 5936, 5942, 671, 5952, 9368, 1114, 6132, 2]
+// Dependencies: [32, 19, 17, 8458, 21, 5398, 575, 504, 1662, 1637, 5936, 5942, 671, 5952, 9371, 1114, 6132, 2]
 
-// Module 19578 (MediaKeyboardFloatingSend)
+// Module 19593 (MediaKeyboardFloatingSend)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
@@ -11,7 +11,7 @@ import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8456 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8458 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -187,7 +187,7 @@ const memoResult = react.memo(function MediaKeyboardFloatingSendInner(arg0) {
   const merged = Object.assign(memo);
   items12 = [closure_6(tmp2Result, obj6), ];
   const obj7 = { accessibilityLabel: intl.string(require("intl").t.TXNS7S), icon: closure_6(require("SendMessageIcon").SendMessageIcon, {}), onPress: onSend, positionBottom: bottom };
-  const FloatingActionButton = tmp6(9368).FloatingActionButton;
+  const FloatingActionButton = tmp6(9371).FloatingActionButton;
   intl = tmp6(1114).intl;
   items12[1] = closure_6(FloatingActionButton, obj7);
   return closure_7(View, obj5);

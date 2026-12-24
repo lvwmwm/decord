@@ -1,12 +1,12 @@
-// Module ID: 8010
-// Function ID: 8011
+// Module ID: 8012
+// Function ID: 8013
 // Name: withTraceGrant
-// Dependencies: [8011, 8012, 2]
+// Dependencies: [8013, 8014, 2]
 // Exports: withTraceGrant
 
-// Module 8010 (withTraceGrant)
-import FrameTraceGrantConstants from "FrameTraceGrantConstants" /* 8011 */;
-import frameLaunchTracing from "frameLaunchTracing" /* 8012 */;
+// Module 8012 (withTraceGrant)
+import FrameTraceGrantConstants from "FrameTraceGrantConstants" /* 8013 */;
+import frameLaunchTracing from "frameLaunchTracing" /* 8014 */;
 import size from "module_2" /* 2 */;
 
 const TRACE_GRANT_PARAM = FrameTraceGrantConstants.TRACE_GRANT_PARAM;

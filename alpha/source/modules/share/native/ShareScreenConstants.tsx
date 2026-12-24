@@ -1,9 +1,9 @@
-// Module ID: 15666
-// Function ID: 15667
+// Module ID: 15677
+// Function ID: 15678
 // Name: ShareScreenConstants
 // Dependencies: [2]
 
-// Module 15666 (ShareScreenConstants)
+// Module 15677 (ShareScreenConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/share/native/ShareScreenConstants.tsx");

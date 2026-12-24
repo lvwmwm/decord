@@ -1,15 +1,15 @@
-// Module ID: 14542
-// Function ID: 14543
+// Module ID: 14551
+// Function ID: 14552
 // Name: usePremiumGroupFeaturesTableCardText
-// Dependencies: [2188, 2197, 1114, 3911, 1405, 8788, 14543, 504, 2]
+// Dependencies: [2188, 2197, 1114, 3911, 1405, 8790, 14552, 504, 2]
 // Exports: default
 
-// Module 14542 (usePremiumGroupFeaturesTableCardText)
+// Module 14551 (usePremiumGroupFeaturesTableCardText)
 import get_initialized from "get initialized" /* 504 */;
 import user from "user" /* 1405 */;
 import _modDef3911 from "module_3911" /* 3911 */;
-import PremiumGroupUtils from "PremiumGroupUtils" /* 8788 */;
-import usePremiumGroupPrimaryNameDefault from "usePremiumGroupPrimaryName" /* 14543 */;
+import PremiumGroupUtils from "PremiumGroupUtils" /* 8790 */;
+import usePremiumGroupPrimaryNameDefault from "usePremiumGroupPrimaryName" /* 14552 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
 import PremiumGroupConstants from "PremiumGroupConstants" /* 2197 */;
 import size from "module_2" /* 2 */;

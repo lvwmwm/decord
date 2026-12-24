@@ -1,12 +1,12 @@
-// Module ID: 15215
-// Function ID: 15216
+// Module ID: 15225
+// Function ID: 15226
 // Name: UserProfileGradientContainer
-// Dependencies: [19, 21, 15216, 5952, 2]
+// Dependencies: [19, 21, 15226, 5952, 2]
 
-// Module 15215 (UserProfileGradientContainer)
+// Module 15225 (UserProfileGradientContainer)
 import Fragment from "Fragment" /* 21 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
-import useUserProfileGradientColors from "useUserProfileGradientColors" /* 15216 */;
+import useUserProfileGradientColors from "useUserProfileGradientColors" /* 15226 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

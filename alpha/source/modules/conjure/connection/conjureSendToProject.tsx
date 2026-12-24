@@ -1,17 +1,20 @@
-// Module ID: 11321
-// Function ID: 11322
+// Module ID: 11325
+// Function ID: 11326
 // Name: conjureSendToProject
-// Dependencies: [5, 7994, 11322, 2]
-// Exports: publishConjureProjectOnSocket, sendConjureMessageToProject
+// Dependencies: [5, 7996, 11326, 2]
+// Exports: publishConjureProjectOnSocket, sendConjureCopyConversionToProject, sendConjureMessageToProject
 
-// Module 11321 (conjureSendToProject)
-import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7994 */;
+// Module 11325 (conjureSendToProject)
+import ConjureWorkerTickets from "ConjureWorkerTickets" /* 7996 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
 let c7, c8;
 
-let obj = function _sendConjureMessageToProject() {
+function sendMessageOnShortLivedSocket() {
+  return obj(...arguments);
+}
+let obj = function _sendMessageOnShortLivedSocket() {
   obj = _asyncToGenerator(async function(arg0, value, arg2) {
     let closure_4;
     let closure_5;
@@ -93,14 +96,19 @@ let obj = function _sendConjureMessageToProject() {
                 ticket,
                 onEvent(type) {
                   if ("hello" === type.type) {
-                    try {
-                      closure_2_6.sendUserMessage(closure_2_0, closure_2_1);
-                    } catch (tmp17) {
-                      closure_1(tmp17);
+                    const tmp14 = closure_2_1(type);
+                    if (null == tmp14) {
+                      closure_0();
+                    } else {
+                      try {
+                        closure_2_6.sendUserMessage(tmp14, closure_2_0);
+                      } catch (tmp19) {
+                        closure_1(tmp19);
+                      }
                     }
                   } else {
                     if ("user_message" === type.type) {
-                      if (type.nonce === closure_2_1) {
+                      if (type.nonce === closure_2_0) {
                         closure_0();
                       }
                     }
@@ -132,7 +140,6 @@ let obj = function _sendConjureMessageToProject() {
             return obj7;
           }
         } else if (2 === tmp4) {
-          const tmp17 = url;
           c6 = 0;
           const _clearTimeout3 = clearTimeout;
           clearTimeout(c2);
@@ -438,8 +445,27 @@ obj = function _publishConjureProjectOnSocket() {
 };
 const result = size.fileFinishedImporting("modules/conjure/connection/conjureSendToProject.tsx");
 
-export function sendConjureMessageToProject() {
-  return obj(...arguments);
+export function sendConjureMessageToProject(id, stringResult1, nonce) {
+  let closure_0 = stringResult1;
+  return sendMessageOnShortLivedSocket(id, nonce, () => closure_0);
+}
+export function sendConjureCopyConversionToProject(id, nonce) {
+  let closure_129_0;
+  let closure_129_1;
+  ({ changes: closure_129_0, fallbackContent: closure_129_1 } = nonce);
+  return sendMessageOnShortLivedSocket(id, nonce.nonce, (copy_conversion_wake) => {
+    let tmp;
+    if (true === copy_conversion_wake.copy_conversion_wake) {
+      let tmp2 = null;
+      if ("" !== closure_1_0) {
+        tmp2 = closure_1_0;
+      }
+      tmp = tmp2;
+    } else {
+      tmp = closure_1_1;
+    }
+    return tmp;
+  });
 }
 export function publishConjureProjectOnSocket() {
   return obj(...arguments);

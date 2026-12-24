@@ -1,10 +1,10 @@
-// Module ID: 19595
-// Function ID: 19596
+// Module ID: 19610
+// Function ID: 19611
 // Name: ConjureEditorIconButton
 // Dependencies: [19, 21, 575, 7027, 2]
 // Exports: default
 
-// Module 19595 (ConjureEditorIconButton)
+// Module 19610 (ConjureEditorIconButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconButton2 from "BaseIconButton" /* 7027 */;

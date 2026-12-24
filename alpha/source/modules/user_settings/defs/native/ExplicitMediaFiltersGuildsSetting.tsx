@@ -1,19 +1,19 @@
-// Module ID: 17336
-// Function ID: 17337
+// Module ID: 17348
+// Function ID: 17349
 // Name: ExplicitMediaFiltersGuildsSetting
-// Dependencies: [8658, 8514, 17322, 17331, 8851, 8509, 1114, 17332, 1198, 12307, 2]
+// Dependencies: [8660, 8516, 17334, 17343, 8853, 8511, 1114, 17344, 1198, 12313, 2]
 
-// Module 17336 (ExplicitMediaFiltersGuildsSetting)
+// Module 17348 (ExplicitMediaFiltersGuildsSetting)
 import intl4 from "intl" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
-import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8509 */;
-import useUserIsTeen from "useUserIsTeen" /* 8514 */;
-import SettingsConstants from "SettingsConstants" /* 8658 */;
-import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8851 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17322 */;
-import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 17331 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17332 */;
-import SettingBuilders from "SettingBuilders" /* 12307 */;
+import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8511 */;
+import useUserIsTeen from "useUserIsTeen" /* 8516 */;
+import SettingsConstants from "SettingsConstants" /* 8660 */;
+import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8853 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17334 */;
+import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 17343 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17344 */;
+import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

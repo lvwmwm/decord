@@ -1,21 +1,21 @@
-// Module ID: 18812
-// Function ID: 18813
+// Module ID: 18824
+// Function ID: 18825
 // Name: HappeningNowCustomStatus
-// Dependencies: [5, 32, 19, 17, 5786, 17912, 1082, 21, 5398, 575, 563, 6712, 9564, 18813, 18814, 10830, 9455, 17913, 1383, 6121, 10846, 1189, 5925, 2]
+// Dependencies: [5, 32, 19, 17, 5786, 17924, 1082, 21, 5398, 575, 563, 6712, 9567, 18825, 18826, 10833, 9458, 17925, 1383, 6121, 10849, 1189, 5925, 2]
 // Exports: CustomStatusActivityCard
 
-// Module 18812 (HappeningNowCustomStatus)
+// Module 18824 (HappeningNowCustomStatus)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import ActivityEmojiDefault from "ActivityEmoji" /* 10846 */;
+import ActivityEmojiDefault from "ActivityEmoji" /* 10849 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import PresenceStore from "PresenceStore" /* 5786 */;
-import HappeningNowConstants from "HappeningNowConstants" /* 17912 */;
+import HappeningNowConstants from "HappeningNowConstants" /* 17924 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -128,7 +128,7 @@ export function CustomStatusActivityCard(user) {
   ({ status, isMobileOnline, isVROnline } = stateFromStoresObject);
   let obj2 = { userId: user.id, guildId };
   let tmp10 = activity(6712)(obj2);
-  let obj3 = user(9564);
+  let obj3 = user(9567);
   const displayNameStylesFont = obj3.useDisplayNameStylesFont({ displayNameStyles: tmp10 });
   items1 = [activity.emoji];
   const effect = react.useEffect(() => {
@@ -227,16 +227,16 @@ export function CustomStatusActivityCard(user) {
   if (null != activity.emoji) {
     num = 1;
   }
-  const tmp6Result = user(10830);
+  const tmp6Result = user(10833);
   const gameMentionsAsPlainText = tmp6Result.useGameMentionsAsPlainText(activity.state);
   const items2 = [userTitle, , ];
-  const tmp6Result3 = user(9455);
+  const tmp6Result3 = user(9458);
   items2[1] = tmp6Result3.getStatusLabel(status);
   items2[2] = gameMentionsAsPlainText;
   const joined = items2.join(", ");
   let obj4 = { onPress, width: str, style: tmp.cardContainer, accessibilityLabel: joined, panelVariant, children: tmp15(tmp17, obj5) };
   str = "stretchy";
-  const tmp9Result = activity(17913);
+  const tmp9Result = activity(17925);
   if (fullwidth) {
     str = "full";
   }
@@ -258,7 +258,7 @@ export function CustomStatusActivityCard(user) {
       tmp15Result3 = tmp15Result;
     } else {
       let obj9 = { emoji: activity.emoji, size: v32, style: tmp.largeEmoji, animate: false };
-      tmp15Result3 = tmp15(tmp9(10846), obj9);
+      tmp15Result3 = tmp15(tmp9(10849), obj9);
     }
     items4 = [tmp15Result3, ];
     items4[1] = items1.map((item, index) => {
@@ -286,7 +286,7 @@ export function CustomStatusActivityCard(user) {
     const Avatar = tmp6(1189).Avatar;
     items6 = [tmp15(Avatar, obj11), , ];
     const obj12 = { noMargin: true, displayNameFont: displayNameStylesFont, children: userTitle };
-    items6[1] = closure_11(user(17913).HappeningNowCardHeader, obj12);
+    items6[1] = closure_11(user(17925).HappeningNowCardHeader, obj12);
     const state = activity.state;
     let num2;
     if (state != null) {
@@ -312,7 +312,7 @@ export function CustomStatusActivityCard(user) {
     items7 = [tmp15(Avatar2, obj16), ];
     const obj17 = { style: tmp.customStatusContextContainer, children: items8 };
     const obj18 = { noMargin: true, displayNameFont: displayNameStylesFont, children: userTitle };
-    items8 = [tmp15(tmp6(17913).HappeningNowCardHeader, obj18), ];
+    items8 = [tmp15(tmp6(17925).HappeningNowCardHeader, obj18), ];
     const obj19 = { ellipsizeMode: "tail", variant: "body-xs/medium", color: "text-default", lineClamp: num, maxFontSizeMultiplier: 2, children: gameMentionsAsPlainText };
     items8[1] = closure_11(user(5925).Text, obj19);
     items7[1] = closure_12(View, obj17);

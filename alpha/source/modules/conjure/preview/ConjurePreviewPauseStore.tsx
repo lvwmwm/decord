@@ -1,9 +1,9 @@
-// Module ID: 8067
-// Function ID: 8068
+// Module ID: 8069
+// Function ID: 8070
 // Name: ConjurePreviewPauseStore
 // Dependencies: [504, 572, 2]
 
-// Module 8067 (ConjurePreviewPauseStore)
+// Module 8069 (ConjurePreviewPauseStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

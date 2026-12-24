@@ -1,9 +1,9 @@
-// Module ID: 14509
-// Function ID: 14510
+// Module ID: 14518
+// Function ID: 14519
 // Name: IconButton/IconButton
 // Dependencies: [19, 21, 5398, 575, 6268, 7031, 1189, 2]
 
-// Module 14509 (IconButton/IconButton)
+// Module 14518 (IconButton/IconButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import LegacyTokens from "LegacyTokens" /* 6268 */;

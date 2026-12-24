@@ -1,10 +1,10 @@
-// Module ID: 8182
-// Function ID: 8183
+// Module ID: 8184
+// Function ID: 8185
 // Name: StartStageChannelActionSheet
-// Dependencies: [5, 32, 19, 17, 5254, 6242, 1071, 5255, 21, 5398, 575, 504, 6248, 5934, 1259, 2027, 8183, 5834, 6078, 5925, 1114, 7818, 7790, 7135, 8206, 5939, 2]
+// Dependencies: [5, 32, 19, 17, 5254, 6242, 1071, 5255, 21, 5398, 575, 504, 6248, 5934, 1259, 2027, 8185, 5834, 6078, 5925, 1114, 7818, 7790, 7135, 8208, 5939, 2]
 // Exports: default
 
-// Module 8182 (StartStageChannelActionSheet)
+// Module 8184 (StartStageChannelActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -247,7 +247,7 @@ export default function StartStageChannelEventActionSheet(channel) {
     style: tmp.ageVerificationNotice,
     channelId: channel.id
   };
-  items2[2] = closure_13(tmp12(8206), obj9);
+  items2[2] = closure_13(tmp12(8208), obj9);
   let tmp16Result = null;
   if (null != obj3) {
     const obj10 = { style: tmp.error, variant: "body-xs/medium", color: "text-feedback-critical", children: obj3.getAnyErrorMessage() };

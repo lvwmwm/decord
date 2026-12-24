@@ -1,15 +1,15 @@
-// Module ID: 15454
-// Function ID: 15455
+// Module ID: 15465
+// Function ID: 15466
 // Name: UserProfileApplicationWidgetBottomCollectionLayout
-// Dependencies: [19, 17, 21, 5398, 575, 15445, 11086, 6121, 15446, 5925, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 15456, 11089, 6121, 15457, 5925, 2]
 // Exports: default
 
-// Module 15454 (UserProfileApplicationWidgetBottomCollectionLayout)
+// Module 15465 (UserProfileApplicationWidgetBottomCollectionLayout)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import _mod11086 from "module_11086" /* 11086 */;
-import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15445 */;
+import _mod11089 from "module_11089" /* 11089 */;
+import UserProfileApplicationWidgetFieldUtils from "UserProfileApplicationWidgetFieldUtils" /* 15456 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -41,11 +41,11 @@ function CollectionItem(arg0) {
   if (componentConfig != null) {
     image = componentConfig.fields.image;
   }
-  const items = [_mod11086.ResolvedValueType.MEDIA];
+  const items = [_mod11089.ResolvedValueType.MEDIA];
   const fieldValue = resolveFieldValue(image, items);
-  const tmp2Result = _mod11086;
+  const tmp2Result = _mod11089;
   const singleStringOrSkeleton = tmp2Result.resolveSingleStringOrSkeleton(componentConfig, "name", resolveFieldValue);
-  const tmp2Result2 = _mod11086;
+  const tmp2Result2 = _mod11089;
   const singleStringOrSkeleton1 = tmp2Result2.resolveSingleStringOrSkeleton(componentConfig, "description", resolveFieldValue, false);
   const obj3 = { style: tmp.item, children: items1 };
   if (null != fieldValue) {
@@ -56,7 +56,7 @@ function CollectionItem(arg0) {
   } else {
     tmp12 = React3;
     const obj6 = { style: tmp.itemImage };
-    tmp13 = React3(tmp2(15446).ImageSkeleton, obj6);
+    tmp13 = React3(tmp2(15457).ImageSkeleton, obj6);
   }
   items1 = [tmp13, ];
   const obj7 = { style: tmp.itemContent, children: items2 };
@@ -64,7 +64,7 @@ function CollectionItem(arg0) {
     const obj8 = { variant: "body-xs/medium", lineClamp: 2, style: emojiOverflowStyle, children: singleStringOrSkeleton.text };
     tmp12Result = tmp12(tmp2(5925).Text, obj8);
   } else {
-    tmp12Result = tmp12(tmp2(15446).TextSkeleton, { variant: "body-xs/medium", widthChars: 6 });
+    tmp12Result = tmp12(tmp2(15457).TextSkeleton, { variant: "body-xs/medium", widthChars: 6 });
   }
   items2 = [tmp12Result, ];
   if ("value" === singleStringOrSkeleton1.status) {
@@ -73,7 +73,7 @@ function CollectionItem(arg0) {
   } else {
     tmp12Result2 = null;
     if ("skeleton" === singleStringOrSkeleton1.status) {
-      tmp12Result2 = tmp12(tmp2(15446).TextSkeleton, { variant: "footnote/medium", widthChars: 10 });
+      tmp12Result2 = tmp12(tmp2(15457).TextSkeleton, { variant: "footnote/medium", widthChars: 10 });
     }
   }
   items2[1] = tmp12Result2;

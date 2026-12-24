@@ -1,10 +1,10 @@
-// Module ID: 15654
-// Function ID: 15655
+// Module ID: 15665
+// Function ID: 15666
 // Name: MessageSurveyActions
 // Dependencies: [5777, 5764, 2]
 // Exports: fireMessageSendSurvey
 
-// Module 15654 (MessageSurveyActions)
+// Module 15665 (MessageSurveyActions)
 import SurveyActionTypes from "SurveyActionTypes" /* 5777 */;
 import size from "module_2" /* 2 */;
 

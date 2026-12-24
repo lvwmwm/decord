@@ -1,10 +1,10 @@
-// Module ID: 9409
-// Function ID: 9410
+// Module ID: 9412
+// Function ID: 9413
 // Name: TableRowApplicationIcon
 // Dependencies: [19, 21, 5398, 575, 6121, 1419, 2]
 // Exports: default
 
-// Module 9409 (TableRowApplicationIcon)
+// Module 9412 (TableRowApplicationIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;

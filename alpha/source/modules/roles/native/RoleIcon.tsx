@@ -1,10 +1,10 @@
-// Module ID: 7884
-// Function ID: 7885
+// Module ID: 7885
+// Function ID: 7886
 // Name: RoleIcon
 // Dependencies: [19, 17, 21, 1383, 6121, 5925, 2]
 // Exports: default
 
-// Module 7884 (RoleIcon)
+// Module 7885 (RoleIcon)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6121 */;

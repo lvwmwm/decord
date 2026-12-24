@@ -1,10 +1,10 @@
-// Module ID: 9100
-// Function ID: 9101
+// Module ID: 9102
+// Function ID: 9103
 // Name: BadgeDirectoryActionCreators
 // Dependencies: [5, 1392, 1071, 572, 1289, 6161, 6166, 559, 1088, 1245, 2]
 // Exports: ackBadge, fetchBadgeDirectory, fetchBadgeSummary, markBadgeDirectoryBadgeIndicatorSeen
 
-// Module 9100 (BadgeDirectoryActionCreators)
+// Module 9102 (BadgeDirectoryActionCreators)
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -506,122 +506,120 @@ export function fetchBadgeDirectory(id, arg1) {
     return requestBadgeDirectory(tmp, obj);
   } else {
     let value = map.get(tmp);
-    let request;
     const obj5 = map;
-    if (value != null) {
-      request = value.request;
+    if (null != value) {
+      return value.request;
     }
-    if (null != request) {
-      return request;
-    } else {
-      const value2 = map1.get(tmp);
-      let num;
-      if (value2 != null) {
-        num = value2.gateUntil;
-      }
-      if (num == null) {
-        num = 0;
-      }
+    const value2 = map1.get(tmp);
+    let num;
+    if (value2 != null) {
+      num = value2.gateUntil;
+    }
+    if (num == null) {
+      num = 0;
+    }
+    if (true !== obj.ignoreBackoff) {
       const _Date = Date;
       if (Date.now() < num) {
         let obj3 = id(572);
         let obj2 = { type: "BADGE_DIRECTORY_FETCH_FAILURE", userId: tmp };
         obj3.dispatch(obj2);
         return Promise.resolve();
-      } else {
-        const _Symbol = Symbol;
-        const SymbolResult = Symbol();
-        dependencyMap = SymbolResult;
-        const tmp9 = (async (arg0, value) => {
-          if (c4 === 2) {
-            c4 = 3;
-            throw new TypeError("Generator functions may not be called on executing generators");
-          } else if (tmp3 === 3) {
-            if (arg0 === 1) {
-              throw value;
-            } else if (arg0 === 2) {
-              const obj2 = { value, done: true };
-              return obj2;
-            } else {
-              return { value: "JSON", done: null };
-            }
-          } else {
-            let c3;
-            try {
-              c4 = 2;
-              if (0 === c1) {
-                if (arg0 === 1) {
-                  c4 = 3;
-                  throw value;
-                } else if (arg0 === 2) {
-                  c4 = 3;
-                  const obj3 = { value, done: true };
-                  return obj3;
-                } else {
-                  let closure_0 = tmp;
-                  c3 = 1;
-                  c1 = 2;
-                  c4 = 1;
-                  const obj4 = { value: requestBadgeDirectory(id, obj), done: false };
-                  return obj4;
-                }
-              } else if (1 === tmp4) {
-                c3 = 0;
-                value = map.get(closure_128_1);
-                let token;
-                const tmp26 = closure_2;
-                if (value != null) {
-                  token = value.token;
-                }
-                if (token === closure_128_2) {
-                  map.delete(closure_128_1);
-                }
-                throw tmp26;
-              } else if (arg0 === 1) {
-                c4 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c3 = 0;
-                const value3 = map.get(closure_128_1);
-                let token1;
-                if (value3 != null) {
-                  token1 = value3.token;
-                }
-                if (token1 === closure_128_2) {
-                  map.delete(closure_128_1);
-                }
-                c4 = 3;
-                obj = { value, done: true };
-                return obj;
-              } else {
-                c3 = 0;
-                const value4 = map.get(closure_128_1);
-                let token2;
-                if (value4 != null) {
-                  token2 = value4.token;
-                }
-                if (token2 === closure_128_2) {
-                  map.delete(closure_128_1);
-                }
-                c4 = 3;
-                return { value: "JSON", done: null };
-              }
-            } catch (tmp40) {
-              closure_2 = tmp40;
-              if (0 === c3) {
-                c4 = 3;
-                throw tmp40;
-              } else {
-                c1 = 1;
-              }
-            }
-          }
-        })();
-        let obj4 = { request: tmp9, token: SymbolResult };
-        const result = obj5.set(tmp, obj4);
-        return tmp9;
       }
     }
+    const _Symbol = Symbol;
+    const SymbolResult = Symbol();
+    dependencyMap = SymbolResult;
+    const _Date2 = Date;
+    const timestamp = Date.now();
+    const tmp12 = (async (arg0, value) => {
+      if (c4 === 2) {
+        c4 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
+        if (arg0 === 1) {
+          throw value;
+        } else if (arg0 === 2) {
+          const obj2 = { value, done: true };
+          return obj2;
+        } else {
+          return { value: "JSON", done: null };
+        }
+      } else {
+        let c3;
+        try {
+          c4 = 2;
+          if (0 === c1) {
+            if (arg0 === 1) {
+              c4 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c4 = 3;
+              const obj3 = { value, done: true };
+              return obj3;
+            } else {
+              let closure_0 = tmp;
+              c3 = 1;
+              c1 = 2;
+              c4 = 1;
+              const obj4 = { value: requestBadgeDirectory(id, obj), done: false };
+              return obj4;
+            }
+          } else if (1 === tmp4) {
+            c3 = 0;
+            value = map.get(closure_128_1);
+            let token;
+            const tmp26 = closure_2;
+            if (value != null) {
+              token = value.token;
+            }
+            if (token === closure_128_2) {
+              map.delete(closure_128_1);
+            }
+            throw tmp26;
+          } else if (arg0 === 1) {
+            c4 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c3 = 0;
+            const value3 = map.get(closure_128_1);
+            let token1;
+            if (value3 != null) {
+              token1 = value3.token;
+            }
+            if (token1 === closure_128_2) {
+              map.delete(closure_128_1);
+            }
+            c4 = 3;
+            obj = { value, done: true };
+            return obj;
+          } else {
+            c3 = 0;
+            const value4 = map.get(closure_128_1);
+            let token2;
+            if (value4 != null) {
+              token2 = value4.token;
+            }
+            if (token2 === closure_128_2) {
+              map.delete(closure_128_1);
+            }
+            c4 = 3;
+            return { value: "JSON", done: null };
+          }
+        } catch (tmp40) {
+          closure_2 = tmp40;
+          if (0 === c3) {
+            c4 = 3;
+            throw tmp40;
+          } else {
+            c1 = 1;
+          }
+        }
+      }
+    })();
+    let obj4 = { request: tmp12, token: SymbolResult, startedAt: timestamp };
+    const result = obj5.set(tmp, obj4);
+    return tmp12;
   }
 }
 export { fetchBadge };

@@ -1,16 +1,22 @@
-// Module ID: 12339
-// Function ID: 12340
+// Module ID: 12345
+// Function ID: 12346
 // Name: SelectedConversationStore
-// Dependencies: [5250, 12340, 572, 2]
+// Dependencies: [5250, 12346, 572, 2]
 
-// Module 12339 (SelectedConversationStore)
+// Module 12345 (SelectedConversationStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import ConversationConsumerStore from "ConversationConsumerStore" /* 12340 */;
+import ConversationConsumerStore from "ConversationConsumerStore" /* 12346 */;
 import size from "module_2" /* 2 */;
 
 let _null;
 
+function resetState() {
+  let c1 = null;
+  closure_2 = 0;
+  closure_3 = 0;
+  closure_4 = null;
+}
 let closure_2 = 0;
 let closure_3 = 0;
 let closure_4 = null;
@@ -68,6 +74,7 @@ const obj = {
       if (null == conversationId || _null.conversationId === conversationId) {
         _null = null;
         closure_3 = closure_2;
+        closure_4 = null;
       }
       tmp2 = tmp3;
     }
@@ -78,6 +85,7 @@ const obj = {
       if (_null.channelId !== tmp) {
         _null = null;
         closure_3 = closure_2;
+        closure_4 = null;
       }
     }
     return false;
@@ -93,6 +101,7 @@ const obj = {
     } else {
       _null = null;
       closure_3 = closure_2;
+      closure_4 = null;
     }
   },
   GUILD_DELETE: function handleGuildDelete(guild) {
@@ -103,6 +112,7 @@ const obj = {
       if (tmp4) {
         _null = null;
         closure_3 = closure_2;
+        closure_4 = null;
       }
       tmp = tmp4;
     }
@@ -116,10 +126,8 @@ const obj = {
     }
     closure_4 = { messageId };
   },
-  LOGOUT: function handleLogout() {
-    let c1 = null;
-    closure_3 = closure_2;
-  }
+  CONNECTION_OPEN: resetState,
+  LOGOUT: resetState
 };
 const selectedConversationStore = new SelectedConversationStore(DispatcherDefault, obj);
 const result = size.fileFinishedImporting("modules/conversations/SelectedConversationStore.tsx");

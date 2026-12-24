@@ -1,10 +1,10 @@
-// Module ID: 20284
-// Function ID: 20285
+// Module ID: 20298
+// Function ID: 20299
 // Name: GooglePlayPriceChangeActionSheet
-// Dependencies: [19, 17, 2188, 20285, 1071, 5245, 21, 5398, 575, 504, 2183, 6193, 7818, 5925, 1114, 2198, 5939, 2]
+// Dependencies: [19, 17, 2188, 20299, 1071, 5245, 21, 5398, 575, 504, 2183, 6193, 7818, 5925, 1114, 2198, 5939, 2]
 // Exports: default
 
-// Module 20284 (GooglePlayPriceChangeActionSheet)
+// Module 20298 (GooglePlayPriceChangeActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,7 +12,7 @@ import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import react from "react" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
-import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 20285 */;
+import GooglePlayPriceChangeStore from "GooglePlayPriceChangeStore" /* 20299 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

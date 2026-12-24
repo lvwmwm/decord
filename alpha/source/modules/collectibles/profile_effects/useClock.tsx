@@ -1,10 +1,10 @@
-// Module ID: 9025
-// Function ID: 9026
+// Module ID: 9027
+// Function ID: 9028
 // Name: useClock
 // Dependencies: [19, 38, 5934, 2]
 // Exports: default
 
-// Module 9025 (useClock)
+// Module 9027 (useClock)
 import _modDef38 from "module_38" /* 38 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

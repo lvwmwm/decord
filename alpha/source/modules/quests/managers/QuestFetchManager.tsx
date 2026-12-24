@@ -1,21 +1,21 @@
-// Module ID: 21374
-// Function ID: 21375
+// Module ID: 21388
+// Function ID: 21389
 // Name: QuestFetchManager
-// Dependencies: [5, 9895, 1088, 7785, 9920, 1245, 9931, 21375, 2]
+// Dependencies: [5, 9898, 1088, 7785, 9923, 1245, 9934, 21389, 2]
 
-// Module 21374 (QuestFetchManager)
+// Module 21388 (QuestFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
-import QuestsEligibility from "QuestsEligibility" /* 9920 */;
+import QuestsEligibility from "QuestsEligibility" /* 9923 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import QuestStore from "QuestStore" /* 9895 */;
+import QuestStore from "QuestStore" /* 9898 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;
 
 let c0;
 
 let tmp;
-const QuestActionCreators = tmp(9931);
+const QuestActionCreators = tmp(9934);
 const DAY = DurationsDefault.Millis.DAY;
 const HOUR = DurationsDefault.Millis.HOUR;
 const MINUTE = DurationsDefault.Millis.MINUTE;

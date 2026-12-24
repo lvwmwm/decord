@@ -1,10 +1,10 @@
-// Module ID: 10226
-// Function ID: 10227
+// Module ID: 10229
+// Function ID: 10230
 // Name: openPremiumUpsellActionSheet
-// Dependencies: [5834, 10227, 2128, 2]
+// Dependencies: [5834, 10230, 2128, 2]
 // Exports: default
 
-// Module 10226 (openPremiumUpsellActionSheet)
+// Module 10229 (openPremiumUpsellActionSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import size from "module_2" /* 2 */;
@@ -15,6 +15,6 @@ const result = size.fileFinishedImporting("modules/premium/roadblocks/native/uti
 export default function openPremiumUpsellActionSheet(featureName, analyticsLocations, arg2, appEntryKey) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { featureName, analyticsLocations, appEntryKey };
-  obj.openLazy(asyncRequire(10227, dependencyMap.paths), PremiumUpsellActionSheetKey, obj2, arg2);
+  obj.openLazy(asyncRequire(10230, dependencyMap.paths), PremiumUpsellActionSheetKey, obj2, arg2);
 };
 export const PREMIUM_UPSELL_ACTION_SHEET_KEY = "PremiumUpsellActionSheetKey";

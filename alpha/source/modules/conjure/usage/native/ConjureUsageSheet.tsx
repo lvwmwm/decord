@@ -1,17 +1,17 @@
-// Module ID: 19805
-// Function ID: 19806
+// Module ID: 19819
+// Function ID: 19820
 // Name: ConjureUsageSheet
-// Dependencies: [19, 17, 7977, 21, 5398, 575, 5925, 8039, 504, 7876, 7817, 1114, 4499, 5924, 2]
+// Dependencies: [19, 17, 7978, 21, 5398, 575, 5925, 8041, 504, 7876, 7817, 1114, 4499, 5924, 2]
 // Exports: default
 
-// Module 19805 (ConjureUsageSheet)
+// Module 19819 (ConjureUsageSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import ConjureUsageTypes from "ConjureUsageTypes" /* 8039 */;
+import ConjureUsageTypes from "ConjureUsageTypes" /* 8041 */;
 import react from "react" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7977 */;
+import ConjureChatStore from "ConjureChatStore" /* 7978 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -80,11 +80,11 @@ export default function ConjureUsageSheet(projectId) {
   if (null == stateFromStores) {
     return null;
   } else {
-    const sumTokenUsage = projectId(8039).sumTokenUsage;
-    projectId(8039);
-    const tmp2Result8 = projectId(8039);
+    const sumTokenUsage = projectId(8041).sumTokenUsage;
+    projectId(8041);
+    const tmp2Result8 = projectId(8041);
     const sumTokenUsageResult = tmp2Result8.sumTokenUsage(stateFromStores.orchestrator, stateFromStores.codegen);
-    const tmp2Result9 = projectId(8039);
+    const tmp2Result9 = projectId(8041);
     const obj2 = { header: closure_5(BottomSheetTitleHeader, obj3), children: closure_5(View, obj4) };
     const sumTokenUsageResult1 = sumTokenUsage(sumTokenUsageResult, tmp2Result9.usageOrEmpty(stateFromStores.compaction));
     const ActionSheet = tmp2(7876).ActionSheet;
@@ -100,7 +100,7 @@ export default function ConjureUsageSheet(projectId) {
     formatToPlainString = intl2.formatToPlainString;
     obj7 = { mp: runesFromUsdResult.toLocaleString() };
     gMuw5d = _modDef4499.gMuw5d;
-    const tmp2Result10 = projectId(8039);
+    const tmp2Result10 = projectId(8041);
     runesFromUsdResult = tmp2Result10.runesFromUsd(stateFromStores.cost_usd);
     items2 = [closure_5(Text, obj6), , ];
     const obj8 = { direction: "vertical", spacing: nativeDefault.space.PX_4, children: items3 };
@@ -113,15 +113,15 @@ export default function ConjureUsageSheet(projectId) {
     items3[1] = closure_5(RoleRow, obj10);
     const obj11 = { label: intl5.string(_modDef4499.ANCEo3), usage: tmp2Result11.usageOrEmpty(stateFromStores.compaction) };
     intl5 = tmp2(1114).intl;
-    tmp2Result11 = projectId(8039);
+    tmp2Result11 = projectId(8041);
     items3[2] = closure_5(RoleRow, obj11);
     const obj12 = { label: intl6.string(_modDef4499.ugL6D4), usage: tmp2Result12.usageOrEmpty(stateFromStores.classifier) };
     intl6 = tmp2(1114).intl;
-    tmp2Result12 = projectId(8039);
+    tmp2Result12 = projectId(8041);
     items3[3] = closure_5(RoleRow, obj12);
     const obj13 = { label: intl7.string(_modDef4499.DHr5On), usage: tmp2Result13.usageOrEmpty(stateFromStores.image) };
     intl7 = tmp2(1114).intl;
-    tmp2Result13 = projectId(8039);
+    tmp2Result13 = projectId(8041);
     items3[4] = closure_5(RoleRow, obj13);
     items2[1] = closure_6(Stack2, obj8);
     const obj14 = { style: tmp.row, children: items4 };
@@ -135,7 +135,7 @@ export default function ConjureUsageSheet(projectId) {
     const Text3 = tmp2(5925).Text;
     round = Math.round;
     const _HermesInternal = HermesInternal;
-    tmp2Result14 = projectId(8039);
+    tmp2Result14 = projectId(8041);
     items4[1] = closure_5(Text3, obj17);
     items2[2] = closure_6(View, obj14);
     return closure_5(ActionSheet, obj2);

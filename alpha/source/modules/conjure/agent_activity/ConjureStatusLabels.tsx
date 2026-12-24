@@ -1,13 +1,13 @@
-// Module ID: 19599
-// Function ID: 19600
+// Module ID: 19613
+// Function ID: 19614
 // Name: ConjureStatusLabels
-// Dependencies: [4499, 1114, 8039, 2]
+// Dependencies: [4499, 1114, 8041, 2]
 // Exports: connectionLabel, isPublishLineSwitch, isRecallingLine, recallingLine, retrySecondsLeft, retrySpokenLine, runesUsedLabels, thinkingLine
 
-// Module 19599 (ConjureStatusLabels)
+// Module 19613 (ConjureStatusLabels)
 import intl9 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureUsageTypes from "ConjureUsageTypes" /* 8039 */;
+import ConjureUsageTypes from "ConjureUsageTypes" /* 8041 */;
 import size from "module_2" /* 2 */;
 
 function thinkingLabel(retry) {

@@ -1,16 +1,16 @@
-// Module ID: 15829
-// Function ID: 15830
+// Module ID: 15840
+// Function ID: 15841
 // Name: ServerTagPreviewActionSheet
-// Dependencies: [19, 17, 9414, 21, 5398, 575, 9415, 9416, 15830, 5834, 5925, 1114, 5939, 7574, 7876, 7817, 2]
+// Dependencies: [19, 17, 9417, 21, 5398, 575, 9418, 9419, 15841, 5834, 5925, 1114, 5939, 7574, 7876, 7817, 2]
 // Exports: default
 
-// Module 15829 (ServerTagPreviewActionSheet)
+// Module 15840 (ServerTagPreviewActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import GuildProfileStore from "GuildProfileStore" /* 9414 */;
-import GuildProfileActionCreators from "GuildProfileActionCreators" /* 9416 */;
-import GuildSettingsServerTagPreviewDefault from "GuildSettingsServerTagPreview" /* 15830 */;
+import GuildProfileStore from "GuildProfileStore" /* 9417 */;
+import GuildProfileActionCreators from "GuildProfileActionCreators" /* 9419 */;
+import GuildSettingsServerTagPreviewDefault from "GuildSettingsServerTagPreview" /* 15841 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -37,7 +37,7 @@ export default function ServerTagPreviewActionSheet(guildId) {
   let tmp8;
   guildId = guildId.guildId;
   const tmp = closure_8();
-  let obj = guildId(9415);
+  let obj = guildId(9418);
   const guildProfile1 = obj.useGuildProfile(guildId);
   let guildProfile = guildProfile1.guildProfile;
   const items = [guildId];

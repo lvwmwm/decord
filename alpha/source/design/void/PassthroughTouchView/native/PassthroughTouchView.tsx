@@ -1,12 +1,12 @@
-// Module ID: 15920
-// Function ID: 15921
+// Module ID: 15931
+// Function ID: 15932
 // Name: PassthroughTouchView
-// Dependencies: [19, 21, 15921, 2]
+// Dependencies: [19, 21, 15932, 2]
 // Exports: default
 
-// Module 15920 (PassthroughTouchView)
+// Module 15931 (PassthroughTouchView)
 import Fragment from "Fragment" /* 21 */;
-import PassthroughTouchNativeComponentDefault from "PassthroughTouchNativeComponent" /* 15921 */;
+import PassthroughTouchNativeComponentDefault from "PassthroughTouchNativeComponent" /* 15932 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

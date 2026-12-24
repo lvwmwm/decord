@@ -1,16 +1,16 @@
-// Module ID: 13769
-// Function ID: 13770
+// Module ID: 13777
+// Function ID: 13778
 // Name: GuildDirectoryTemplatesIcons
-// Dependencies: [13770, 13771, 13772, 13773, 13774, 13775, 13776, 2]
+// Dependencies: [13778, 13779, 13780, 13781, 13782, 13783, 13784, 2]
 
-// Module 13769 (GuildDirectoryTemplatesIcons)
-import AssetRegistryDefault from "AssetRegistry" /* 13770 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13771 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 13772 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 13773 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 13774 */;
-import AssetRegistryDefault6 from "AssetRegistry" /* 13775 */;
-import AssetRegistryDefault7 from "AssetRegistry" /* 13776 */;
+// Module 13777 (GuildDirectoryTemplatesIcons)
+import AssetRegistryDefault from "AssetRegistry" /* 13778 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13779 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 13780 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 13781 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 13782 */;
+import AssetRegistryDefault6 from "AssetRegistry" /* 13783 */;
+import AssetRegistryDefault7 from "AssetRegistry" /* 13784 */;
 import size from "module_2" /* 2 */;
 
 const obj = { CREATE: AssetRegistryDefault, HUB_SCHOOL_CLUB: AssetRegistryDefault2, HUB_STUDY: AssetRegistryDefault3, HUB_CLASS: AssetRegistryDefault4, HUB_SOCIAL: AssetRegistryDefault5, HUB_MAJOR: AssetRegistryDefault6, HUB_DORM: AssetRegistryDefault7 };

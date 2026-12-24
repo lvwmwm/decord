@@ -1,14 +1,14 @@
 // Module ID: 5340
 // Function ID: 5341
 // Name: RelationshipStore
-// Dependencies: [32, 5341, 1392, 1071, 8195, 572, 504, 5319, 2]
+// Dependencies: [32, 5341, 1392, 1071, 8197, 572, 504, 5319, 2]
 
 // Module 5340 (RelationshipStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import GuildLeaderboardTypes from "GuildLeaderboardTypes" /* 5319 */;
-import RelationshipConstants from "RelationshipConstants" /* 8195 */;
+import RelationshipConstants from "RelationshipConstants" /* 8197 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import MessageRecord from "MessageRecord" /* 5341 */;
 import UserStore from "UserStore" /* 1392 */;

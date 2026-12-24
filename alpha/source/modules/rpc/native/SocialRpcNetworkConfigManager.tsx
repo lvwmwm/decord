@@ -1,9 +1,9 @@
-// Module ID: 21380
-// Function ID: 21381
+// Module ID: 21394
+// Function ID: 21395
 // Name: SocialRpcNetworkConfigManager
 // Dependencies: [17, 2199, 502, 1259, 1289, 7785, 1383, 2]
 
-// Module 21380 (SocialRpcNetworkConfigManager)
+// Module 21394 (SocialRpcNetworkConfigManager)
 import react_native from "react-native" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;

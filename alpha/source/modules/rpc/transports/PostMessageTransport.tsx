@@ -1,17 +1,17 @@
-// Module ID: 14742
-// Function ID: 14743
+// Module ID: 14752
+// Function ID: 14753
 // Name: PostMessageTransport
-// Dependencies: [32, 5, 5249, 5579, 6083, 1071, 5580, 1088, 14743, 568, 1109, 1259, 5320, 7961, 5581, 572, 8004, 8015, 5586, 14744, 8016, 5587, 7957, 2128, 14746, 14747, 2]
+// Dependencies: [32, 5, 5249, 5579, 6083, 1071, 5580, 1088, 14753, 568, 1109, 1259, 5320, 7962, 5581, 572, 8006, 8017, 5586, 14754, 8018, 5587, 7958, 2128, 14756, 14757, 2]
 
-// Module 14742 (PostMessageTransport)
+// Module 14752 (PostMessageTransport)
 import _mod568 from "module_568" /* 568 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import RPCErrorDefault from "RPCError" /* 7961 */;
-import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 8004 */;
-import RPCOpcodesDefault from "RPCOpcodes" /* 14743 */;
+import RPCErrorDefault from "RPCError" /* 7962 */;
+import FrameLaunchTimingManager from "FrameLaunchTimingManager" /* 8006 */;
+import RPCOpcodesDefault from "RPCOpcodes" /* 14753 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
@@ -737,7 +737,7 @@ class PostMessageTransport extends EventEmitter {
         const tmp41 = require;
         if (frameLaunchTimingForIframe != null) {
           const event = frameLaunchTimingForIframe.event;
-          const obj3 = { step: tmp41(8015).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
+          const obj3 = { step: tmp41(8017).LaunchStep.HANDSHAKE, sdkVersion: sdk_version };
           event(obj3);
         }
         return self.handleHandshake(iframeId, arr, postMessageToWebView);

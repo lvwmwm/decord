@@ -1,9 +1,9 @@
-// Module ID: 10333
-// Function ID: 10334
+// Module ID: 10336
+// Function ID: 10337
 // Name: RedeemedDiscountFromApiExperiment
 // Dependencies: [1456, 2]
 
-// Module 10333 (RedeemedDiscountFromApiExperiment)
+// Module 10336 (RedeemedDiscountFromApiExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

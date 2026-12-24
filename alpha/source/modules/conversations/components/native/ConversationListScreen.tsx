@@ -1,26 +1,26 @@
-// Module ID: 12493
-// Function ID: 12494
+// Module ID: 12499
+// Function ID: 12500
 // Name: ConversationListScreen
-// Dependencies: [5, 32, 19, 17, 12479, 5971, 21, 5398, 575, 12494, 5925, 1114, 1512, 1637, 12498, 504, 11, 12478, 12481, 7792, 2]
+// Dependencies: [5, 32, 19, 17, 12485, 5971, 21, 5398, 575, 12500, 5925, 1114, 1512, 1637, 12504, 504, 11, 12484, 12487, 7792, 2]
 // Exports: default
 
-// Module 12493 (ConversationListScreen)
+// Module 12499 (ConversationListScreen)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import ConversationsAnalytics2 from "ConversationsAnalytics" /* 12481 */;
-import ConversationListItemDefault from "ConversationListItem" /* 12494 */;
+import ConversationsAnalytics2 from "ConversationsAnalytics" /* 12487 */;
+import ConversationListItemDefault from "ConversationListItem" /* 12500 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelConversationsStore from "ChannelConversationsStore" /* 12479 */;
+import ChannelConversationsStore from "ChannelConversationsStore" /* 12485 */;
 import ConversationConstants from "ConversationConstants" /* 5971 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
-let dependencyMap, set;
+let c4, dependencyMap, set;
 
 let c10;
 let c9;
@@ -79,7 +79,7 @@ export default function ConversationListScreen() {
   const bottom = guildId(1637)().bottom;
   let tmp3 = closure_14(bottom);
   dependencyMap = tmp3;
-  let obj2 = channelId(12498);
+  let obj2 = channelId(12504);
   const conversationBackoffRef = obj2.useConversationBackoffRef();
   let obj3 = react;
   const tmp5 = first(react.useState(false), 2);
@@ -119,8 +119,9 @@ export default function ConversationListScreen() {
   let closure_0 = conversationBackoffRef(function*(arg0, value) {
     let obj3;
     let obj6;
-    if (ref === 2) {
-      ref = 3;
+    let tmp33;
+    if (c4 === 2) {
+      c4 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
     } else if (tmp3 === 3) {
       if (arg0 === 1) {
@@ -134,30 +135,33 @@ export default function ConversationListScreen() {
     } else {
       let c2;
       try {
-        ref = 2;
-        if (0 === guildId) {
+        let current;
+        c4 = 2;
+        if (0 === ref) {
           if (arg0 === 1) {
-            ref = 3;
+            c4 = 3;
             throw value;
           } else if (arg0 === 2) {
-            ref = 3;
+            c4 = 3;
             const obj4 = { value, done: true };
             return obj4;
           } else {
-            conversationIds = conversationIds.getConversationIds(tmp);
-            const tmp29 = tmp;
+            guildId = tmp;
+            current = ref.current;
+            conversationIds = conversationIds.getConversationIds(tmp33);
+            const tmp40 = tmp33;
             if (null != conversationIds) {
               if (conversationIds.length > 0) {
                 if (length.length > 0) {
                   if (length[0].conversationId === conversationIds[conversationIds.length - 1]) {
                     c2 = 1;
-                    const tmp16 = length[length.length - 1];
-                    const obj5 = { channelId: tmp29, guildId, direction: "before", anchor: tmp16.conversationId, limit, throwOnError: true, hydrateMessages: obj6 };
+                    const tmp26 = length[length.length - 1];
+                    const obj5 = { channelId: tmp40, guildId, direction: "before", anchor: tmp26.conversationId, limit, throwOnError: true, hydrateMessages: obj6 };
                     obj6 = { limit: limit2 };
-                    guildId = 2;
-                    ref = 1;
+                    ref = 2;
+                    c4 = 1;
                     const obj7 = { value: obj3.fetchChannelConversations(obj5), done: false };
-                    obj3 = tmp(closure_2_2[17]);
+                    obj3 = tmp33(closure_2_2[17]);
                     return obj7;
                   }
                 }
@@ -166,34 +170,40 @@ export default function ConversationListScreen() {
           }
         } else if (1 === tmp4) {
           c2 = 0;
-          const current = ref.current;
-          current.fail(closure_128_1);
-          closure_1_5(true);
-          ref = 3;
-          const obj8 = { value: undefined, done: true };
-          return obj8;
+          if (ref.current !== current) {
+            c4 = 3;
+            return { value: "JSON", done: null };
+          } else {
+            current.fail(closure_129_1);
+            closure_1_5(true);
+            c4 = 3;
+            const obj8 = { value: undefined, done: true };
+            return obj8;
+          }
         } else if (arg0 === 1) {
-          ref = 3;
+          c4 = 3;
           throw value;
         } else if (arg0 === 2) {
           c2 = 0;
-          ref = 3;
+          c4 = 3;
           const obj = { value, done: true };
           return obj;
         } else {
           c2 = 0;
         }
-        const current2 = ref.current;
-        current2.succeed();
-        closure_1_5(false);
-        ref = 3;
+        if (ref.current === current) {
+          current.succeed();
+          closure_1_5(false);
+        }
+        c4 = 3;
         return { value: "JSON", done: null };
-      } catch (tmp22) {
+      } catch (tmp32) {
+        tmp33 = c2;
         if (0 === c2) {
-          ref = 3;
-          throw tmp22;
+          c4 = 3;
+          throw tmp32;
         } else {
-          guildId = 1;
+          ref = 1;
         }
       }
     }

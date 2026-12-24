@@ -1,17 +1,17 @@
-// Module ID: 9904
-// Function ID: 9905
+// Module ID: 9907
+// Function ID: 9908
 // Name: QuestServerUtils
-// Dependencies: [32, 6178, 9905, 9900, 2]
+// Dependencies: [32, 6178, 9908, 9903, 2]
 // Exports: excludedQuestFromServer, getClaimedQuestWithUserStatusFromServer, isQuestWithKnownConfigVersion, questConfigFromServer, questUserStatusFromServer, questWithUserStatusFromServer, questsEntitlementsFromServer, questsRewardCodeFromServer
 
-// Module 9904 (QuestServerUtils)
+// Module 9907 (QuestServerUtils)
 import merged5 from "merged5" /* 6178 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 9900 */;
-import Quest from "Quest" /* 9905 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 9903 */;
+import Quest from "Quest" /* 9908 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
-const f99952 = (id) => {
+const f100046 = (id) => {
   const obj = Quest;
   return obj.questFromServerV2(id);
 };
@@ -72,7 +72,7 @@ function _questsEntitlementFromServer(skuId) {
       obj3 = { reward: obj4 };
       tmp2 = obj2;
       obj4 = { tag: quest_rewards.reward.tag };
-    } else if (tmp3(9900).QuestRewardTypes.REWARD_CODE === tag) {
+    } else if (tmp3(9903).QuestRewardTypes.REWARD_CODE === tag) {
       const obj5 = { tag: quest_rewards.reward.tag, rewardCode: obj6 };
       obj6 = { userId: null, questId: null, code: null, platform: null, claimedAt: null, tier };
       ({ user_id: obj8.userId, quest_id: obj8.questId, code: obj8.code, platform: obj8.platform, claimed_at: obj8.claimedAt, tier } = quest_rewards.reward.reward_code);
@@ -101,7 +101,7 @@ export function isQuestWithKnownConfigVersion(config) {
 export function questConfigFromServer(body) {
   const str = merged5;
   const match = str.match(body);
-  const withResult = match.with({ config_version: 2 }, f99952);
+  const withResult = match.with({ config_version: 2 }, f100046);
   return withResult.exhaustive();
 }
 export function questUserStatusFromServer(body) {
@@ -129,7 +129,7 @@ export function questWithUserStatusFromServer(body) {
   const str = merged5;
   const match = str.match(config);
   tmp = null;
-  withResult = match.with({ config_version: 2 }, f99952);
+  withResult = match.with({ config_version: 2 }, f100046);
   if (null != body.user_status) {
     const user_status = body.user_status;
     const obj2 = { userId: null, questId: null, enrolledAt: null, completedAt: null, claimedAt: null, claimedTier: claimed_tier, orbQuantityClaimed: orb_quantity_claimed, lastStreamHeartbeatAt: null, streamProgressSeconds: null, dismissedQuestContent: null, progress: progressFromServer(user_status.progress) };

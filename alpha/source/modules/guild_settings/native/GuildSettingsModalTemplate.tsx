@@ -1,10 +1,10 @@
-// Module ID: 21155
-// Function ID: 21156
+// Module ID: 21169
+// Function ID: 21170
 // Name: GuildSettingsModalTemplate
-// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 21156, 8420, 5925, 1114, 7574, 1509, 5851, 12749, 6078, 7050, 8093, 5924, 7135, 7620, 5939, 7575, 7024, 7850, 7145, 21157, 7868, 6115, 7136, 9361, 6134, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 21170, 8422, 5925, 1114, 7574, 1509, 5851, 12755, 6078, 7050, 8095, 5924, 7135, 7620, 5939, 7575, 7024, 7850, 7145, 21171, 7868, 6115, 7136, 9364, 6134, 2]
 // Exports: default
 
-// Module 21155 (GuildSettingsModalTemplate)
+// Module 21169 (GuildSettingsModalTemplate)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1114 */;
@@ -16,10 +16,10 @@ import CopyIcon2 from "CopyIcon" /* 6134 */;
 import Card_Card from "Card/Card" /* 7024 */;
 import Input2 from "Input" /* 7136 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 8093 */;
-import native from "native" /* 9361 */;
-import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12749 */;
-import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 21156 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 8095 */;
+import native from "native" /* 9364 */;
+import guild_templates_GuildTemplateActionCreatorsDefault from "guild_templates/GuildTemplateActionCreators" /* 12755 */;
+import GuildTemplateSettingsUtils from "GuildTemplateSettingsUtils" /* 21170 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -725,7 +725,7 @@ let closure_14 = react.memo(function TemplateControls(arg0) {
   };
   [first, _slicedToArray] = react.useState(false);
   const tmp3 = dependencyMap;
-  const tmp4 = guildTemplate(21157)(guildTemplate.code);
+  const tmp4 = guildTemplate(21171)(guildTemplate.code);
   react = tmp4;
   obj = { spacing: guildTemplate(575).space.PX_12, children: items };
   const Stack = Stack_Stack.Stack;
@@ -847,7 +847,7 @@ export default function GuildSettingsModalTemplate(arg0) {
     if (null != loadError) {
       const obj2 = { style: tmp.container, contentContainerStyle: items, children: metroImportDefault(Text_Text.Text, obj3) };
       items = [tmp.containerContent, contentContainerStyle];
-      const Form2 = tmp2(8420).Form;
+      const Form2 = tmp2(8422).Form;
       obj3 = { variant: "body-sm/normal", color: "text-feedback-critical", children: loadError.message };
       tmp12Result = metroImportDefault(Form2, obj2);
     } else if (tmp8) {
@@ -860,7 +860,7 @@ export default function GuildSettingsModalTemplate(arg0) {
   } else {
     const obj5 = { style: tmp.container, contentContainerStyle: items1, children: metroImportDefault(Text, obj6) };
     items1 = [tmp.containerContent, contentContainerStyle];
-    const Form = tmp2(8420).Form;
+    const Form = tmp2(8422).Form;
     obj6 = { variant: "body-sm/normal", color: "text-muted", children: intl.string(intl9.t.f0IPAG) };
     Text = tmp2(5925).Text;
     intl = tmp2(1114).intl;

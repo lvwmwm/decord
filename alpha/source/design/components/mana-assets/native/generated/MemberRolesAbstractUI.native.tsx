@@ -1,14 +1,14 @@
-// Module ID: 21080
-// Function ID: 21081
+// Module ID: 21094
+// Function ID: 21095
 // Name: MemberRolesAbstractUI
-// Dependencies: [19, 21, 21081, 21082, 21083, 7122, 6121, 2]
+// Dependencies: [19, 21, 21095, 21096, 21097, 7122, 6121, 2]
 
-// Module 21080 (MemberRolesAbstractUI)
+// Module 21094 (MemberRolesAbstractUI)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7122 */;
-import _modDef21081 from "module_21081" /* 21081 */;
-import _modDef21082 from "module_21082" /* 21082 */;
-import _modDef21083 from "module_21083" /* 21083 */;
+import _modDef21095 from "module_21095" /* 21095 */;
+import _modDef21096 from "module_21096" /* 21096 */;
+import _modDef21097 from "module_21097" /* 21097 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class MemberRolesAbstractUI {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef21081 };
+let obj2 = { uri: _modDef21095 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef21082 };
+let obj3 = { uri: _modDef21096 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef21083 };
+obj[3] = { uri: _modDef21097 };
 MemberRolesAbstractUI.asset = { kind: "illustration", width: 288, height: 192 };
-({ uri: _modDef21083 });
+({ uri: _modDef21097 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/MemberRolesAbstractUI.native.tsx");
 

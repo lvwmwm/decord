@@ -1,10 +1,10 @@
-// Module ID: 17575
-// Function ID: 17576
+// Module ID: 17587
+// Function ID: 17588
 // Name: AdvertiserCtaHelpers
 // Dependencies: [2]
 // Exports: getAdvertiserCtaInfo
 
-// Module 17575 (AdvertiserCtaHelpers)
+// Module 17587 (AdvertiserCtaHelpers)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/utils/AdvertiserCtaHelpers.tsx");

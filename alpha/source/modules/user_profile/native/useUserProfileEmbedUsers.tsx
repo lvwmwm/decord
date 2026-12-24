@@ -1,19 +1,19 @@
-// Module ID: 12315
-// Function ID: 12316
+// Module ID: 12321
+// Function ID: 12322
 // Name: useUserProfileEmbedUsers
-// Dependencies: [19, 5399, 8522, 8538, 8816, 1234, 5250, 5311, 5340, 6262, 5599, 1392, 8025, 12316, 504, 1456, 8858, 12324, 12325, 2]
+// Dependencies: [19, 5399, 8524, 8540, 8818, 1234, 5250, 5311, 5340, 6262, 5599, 1392, 8027, 12322, 504, 1456, 8860, 12330, 12331, 2]
 // Exports: default
 
-// Module 12315 (useUserProfileEmbedUsers)
-import NativeChatCapabilities from "NativeChatCapabilities" /* 8858 */;
-import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 12316 */;
-import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 12324 */;
-import UserProfileEmbedFrameFetchesDefault from "UserProfileEmbedFrameFetches" /* 12325 */;
+// Module 12321 (useUserProfileEmbedUsers)
+import NativeChatCapabilities from "NativeChatCapabilities" /* 8860 */;
+import UserProfileEmbedUsers from "UserProfileEmbedUsers" /* 12322 */;
+import UserProfileEmbedRenderingMobileExperiment from "UserProfileEmbedRenderingMobileExperiment" /* 12330 */;
+import UserProfileEmbedFrameFetchesDefault from "UserProfileEmbedFrameFetches" /* 12331 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8522 */;
-import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8538 */;
-import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8816 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8524 */;
+import CollectiblesPurchaseStore from "CollectiblesPurchaseStore" /* 8540 */;
+import UserAffinitiesV2Store from "UserAffinitiesV2Store" /* 8818 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -21,7 +21,7 @@ import RelationshipStore from "RelationshipStore" /* 5340 */;
 import SortedGuildStore from "SortedGuildStore" /* 6262 */;
 import StreamerModeStore from "StreamerModeStore" /* 5599 */;
 import UserStore from "UserStore" /* 1392 */;
-import UserProfileStore from "UserProfileStore" /* 8025 */;
+import UserProfileStore from "UserProfileStore" /* 8027 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

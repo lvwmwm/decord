@@ -1,10 +1,10 @@
-// Module ID: 12797
-// Function ID: 12798
+// Module ID: 12805
+// Function ID: 12806
 // Name: GameOrganizationLinkedServerCard
 // Dependencies: [19, 17, 21, 6873, 5398, 575, 1419, 7024, 5924, 5925, 1114, 2]
 // Exports: default
 
-// Module 12797 (GameOrganizationLinkedServerCard)
+// Module 12805 (GameOrganizationLinkedServerCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;

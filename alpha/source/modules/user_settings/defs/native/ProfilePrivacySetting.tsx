@@ -1,17 +1,17 @@
-// Module ID: 17355
-// Function ID: 17356
+// Module ID: 17367
+// Function ID: 17368
 // Name: ProfilePrivacySetting
-// Dependencies: [8658, 5226, 17356, 5834, 17357, 2128, 17321, 1114, 1198, 12307, 2]
+// Dependencies: [8660, 5226, 17368, 5834, 17369, 2128, 17333, 1114, 1198, 12313, 2]
 
-// Module 17355 (ProfilePrivacySetting)
+// Module 17367 (ProfilePrivacySetting)
 import intl7 from "intl" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import SettingsConstants from "SettingsConstants" /* 8658 */;
-import useProfilePrivacyLock from "useProfilePrivacyLock" /* 17321 */;
-import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 17356 */;
-import SettingBuilders from "SettingBuilders" /* 12307 */;
+import SettingsConstants from "SettingsConstants" /* 8660 */;
+import useProfilePrivacyLock from "useProfilePrivacyLock" /* 17333 */;
+import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 17368 */;
+import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 
 let tmp2;
@@ -40,7 +40,7 @@ let obj = {
       const obj4 = { direction: null, affectedGuildIds: null, settingName: null, mappedActivityValue: null };
       ({ direction: obj3.direction, affectedGuildIds: obj3.affectedGuildIds, settingName: obj3.settingName, mappedActivityValue: obj3.mappedActivityValue } = profileToActivityUpsell);
       const obj2 = ActionSheetActionCreatorsDefault;
-      obj2.openLazy(asyncRequire(17357, tmp3.paths), "ProfileToActivityPrivacyUpsellActionSheet", obj4);
+      obj2.openLazy(asyncRequire(17369, tmp3.paths), "ProfileToActivityPrivacyUpsellActionSheet", obj4);
     }
   },
   useOptions() {

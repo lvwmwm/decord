@@ -1,14 +1,14 @@
-// Module ID: 19968
-// Function ID: 19969
+// Module ID: 19982
+// Function ID: 19983
 // Name: FileOrLinkGridPlaceholder
-// Dependencies: [19, 21, 19943, 5946, 1662, 19969, 2]
+// Dependencies: [19, 21, 19957, 5946, 1662, 19983, 2]
 // Exports: default
 
-// Module 19968 (FileOrLinkGridPlaceholder)
+// Module 19982 (FileOrLinkGridPlaceholder)
 import Fragment from "Fragment" /* 21 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import useFontScale from "useFontScale" /* 5946 */;
-import usePlaceholderStyles from "usePlaceholderStyles" /* 19943 */;
+import usePlaceholderStyles from "usePlaceholderStyles" /* 19957 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 

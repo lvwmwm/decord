@@ -1,15 +1,15 @@
-// Module ID: 18345
-// Function ID: 18346
+// Module ID: 18357
+// Function ID: 18358
 // Name: DevToolsGuildPowerupsModal
-// Dependencies: [19, 21, 10889, 7534, 9282, 10899, 18346, 2]
+// Dependencies: [19, 21, 10892, 7534, 9285, 10902, 18358, 2]
 
-// Module 18345 (DevToolsGuildPowerupsModal)
+// Module 18357 (DevToolsGuildPowerupsModal)
 import Fragment from "Fragment" /* 21 */;
-import HeaderShared from "HeaderShared" /* 9282 */;
-import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10899 */;
-import DevToolsGuildPowerupsScreenDefault from "DevToolsGuildPowerupsScreen" /* 18346 */;
+import HeaderShared from "HeaderShared" /* 9285 */;
+import getNavigationModalPresentationDefault from "getNavigationModalPresentation" /* 10902 */;
+import DevToolsGuildPowerupsScreenDefault from "DevToolsGuildPowerupsScreen" /* 18358 */;
 import react from "react" /* 19 */;
-import NativeStackView from "NativeStackView" /* 10889 */;
+import NativeStackView from "NativeStackView" /* 10892 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

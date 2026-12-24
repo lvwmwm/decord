@@ -1,9 +1,9 @@
-// Module ID: 9049
-// Function ID: 9050
+// Module ID: 9051
+// Function ID: 9052
 // Name: ProfileFrameLayerAnchor
 // Dependencies: [2]
 
-// Module 9049 (ProfileFrameLayerAnchor)
+// Module 9051 (ProfileFrameLayerAnchor)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/ProfileFrameLayerAnchor.tsx");

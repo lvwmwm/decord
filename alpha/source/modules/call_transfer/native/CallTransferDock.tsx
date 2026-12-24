@@ -1,31 +1,36 @@
-// Module ID: 19237
-// Function ID: 19238
+// Module ID: 19250
+// Function ID: 19251
 // Name: CallTransferDock
-// Dependencies: [32, 19, 17, 8179, 5594, 21, 19238, 19240, 19242, 19244, 5398, 575, 504, 12139, 12141, 19246, 1114, 3651, 5407, 16296, 19250, 8273, 19245, 5836, 2]
-// Exports: CallTransferAnnouncer, CallTransferButton, TransferMomentIcon, useCallTransferPanel
+// Dependencies: [32, 19, 17, 8181, 5594, 21, 19251, 19253, 19255, 19257, 5398, 575, 504, 12143, 12147, 1114, 3651, 19259, 5407, 16306, 19263, 8275, 19258, 5836, 19271, 2]
+// Exports: CallTransferAnnouncer, CallTransferButton, CallTransferRemoteControlsButton, TransferMomentIcon, getHeldCallStatus, useCallTransferPanel
 
-// Module 19237 (CallTransferDock)
+// Module 19250 (CallTransferDock)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import nativeDefault from "native" /* 575 */;
+import native from "native" /* 575 */;
+import intl6 from "intl" /* 1114 */;
 import _modDef3651 from "module_3651" /* 3651 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import HapticUtils from "HapticUtils" /* 5836 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 16296 */;
-import ExperimentalBrowserTransferIcon from "ExperimentalBrowserTransferIcon" /* 19238 */;
-import ExperimentalScreenTransferIcon from "ExperimentalScreenTransferIcon" /* 19240 */;
-import ExperimentalLaptopTransferIcon from "ExperimentalLaptopTransferIcon" /* 19242 */;
-import ExperimentalMobilePhoneTransferIcon from "ExperimentalMobilePhoneTransferIcon" /* 19244 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19245 */;
-import useGuardedVoiceJoinDefault from "useGuardedVoiceJoin" /* 19250 */;
+import CallTransferDockedCall from "CallTransferDockedCall" /* 12143 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 16306 */;
+import ExperimentalBrowserTransferIcon from "ExperimentalBrowserTransferIcon" /* 19251 */;
+import ExperimentalScreenTransferIcon from "ExperimentalScreenTransferIcon" /* 19253 */;
+import ExperimentalLaptopTransferIcon from "ExperimentalLaptopTransferIcon" /* 19255 */;
+import ExperimentalMobilePhoneTransferIcon from "ExperimentalMobilePhoneTransferIcon" /* 19257 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19258 */;
+import CallTransferDevices from "CallTransferDevices" /* 19259 */;
+import useGuardedVoiceJoinDefault from "useGuardedVoiceJoin" /* 19263 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 19271 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import VoicePanelStore from "VoicePanelStore" /* 8179 */;
+import VoicePanelStore from "VoicePanelStore" /* 8181 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
+const nativeDefault = native;
 let _require, channels, dependencyMap;
 
 let obj3;
@@ -208,6 +213,12 @@ export function useCallTransferPanel() {
     }
   }, items1);
 }
+export function getHeldCallStatus(name, glyph) {
+  let intl;
+  obj = { text: intl.formatToPlainString(_modDef3651.TeD6sn, obj2), glyph, moment: false };
+  intl = intl6.intl;
+  return obj;
+}
 export { useCallTransferStatus };
 export function CallTransferAnnouncer(channelId) {
   let announcement;
@@ -264,4 +275,31 @@ export function CallTransferButton(arg0) {
   intl = require("intl").intl;
   intl2 = require("intl").intl;
   return <View style={items}>{null}</View>;
+}
+export function CallTransferRemoteControlsButton(arg0) {
+  let channelId;
+  let intl;
+  let intl2;
+  let obj5;
+  let onPress;
+  ({ channelId, onPress } = arg0);
+  const tmp = closure_10();
+  const tmp4 = useDockBoxShadowDefault;
+  const tmp4Result = tmp4(native.Shadow.SHADOW_LOW);
+  obj = CallTransferDockedCall;
+  const remoteControlsSessionId = obj.useRemoteControlsSessionId(channelId);
+  CallTransferDevices;
+  let tmp10 = null;
+  if (null != remoteControlsSessionId) {
+    const items = [tmp.button, ];
+    const obj3 = { boxShadow: tmp4Result };
+    items[1] = obj3;
+    ({ variant: "secondary", size: "sm", icon: AssetRegistryDefault2, accessibilityLabel: intl.string(intl6.t.PdRCRg), accessibilityHint: intl2.formatToPlainString(_modDef3651.uWHJZf, obj5), onPress });
+    const IconButton = tmp5(8275).IconButton;
+    intl = tmp5(1114).intl;
+    intl2 = tmp5(1114).intl;
+    tmp10 = <View style={items}>{null}</View>;
+    obj5 = { deviceName: tmp9 };
+  }
+  return tmp10;
 }

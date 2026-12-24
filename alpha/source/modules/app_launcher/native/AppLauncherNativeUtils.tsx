@@ -1,10 +1,10 @@
-// Module ID: 13504
-// Function ID: 13505
+// Module ID: 13512
+// Function ID: 13513
 // Name: AppLauncherNativeUtils
-// Dependencies: [19, 5250, 1392, 1508, 1071, 6895, 5785, 8485, 13505, 8483, 2126, 8475, 2116, 11200, 1419, 12702, 11592, 13510, 7840, 5836, 2]
+// Dependencies: [19, 5250, 1392, 1508, 1071, 6895, 5785, 8487, 13513, 8485, 2126, 8477, 2116, 11203, 1419, 12708, 11595, 13518, 7840, 5836, 2]
 // Exports: getAppLauncherIconSource, getInitialOptionValues, handleApplicationCommandSelected, handleApplicationSelected, handleViewAllSelected, useHandleActivityItemSelected, useLogAppLauncherEmptyStateView
 
-// Module 13504 (AppLauncherNativeUtils)
+// Module 13512 (AppLauncherNativeUtils)
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import AssetRegistryDefault from "AssetRegistry" /* 2116 */;
@@ -12,10 +12,10 @@ import Server from "Server" /* 2126 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
 import HapticUtils from "HapticUtils" /* 5836 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6895 */;
-import ApplicationCommandActionCreatorsAll from "ApplicationCommandActionCreators" /* 8475 */;
-import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8483 */;
-import AppLauncherUtils from "AppLauncherUtils" /* 11200 */;
-import FrecencySection from "FrecencySection" /* 13505 */;
+import ApplicationCommandActionCreatorsAll from "ApplicationCommandActionCreators" /* 8477 */;
+import ApplicationCommandUtils from "ApplicationCommandUtils" /* 8485 */;
+import AppLauncherUtils from "AppLauncherUtils" /* 11203 */;
+import FrecencySection from "FrecencySection" /* 13513 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -54,9 +54,9 @@ export function handleApplicationSelected(entrypoint) {
   const APPLICATION_COMMAND_SECTION_SELECTED = AnalyticEvents.APPLICATION_COMMAND_SECTION_SELECTED;
   AppAnalyticsUtils;
   if (application.id === BuiltInSectionId.BUILT_IN) {
-    APP = tmp(8485).ApplicationCommandTriggerSections.BUILT_IN;
+    APP = tmp(8487).ApplicationCommandTriggerSections.BUILT_IN;
   } else {
-    APP = tmp(8485).ApplicationCommandTriggerSections.APP;
+    APP = tmp(8487).ApplicationCommandTriggerSections.APP;
   }
   id = application.id;
   if (id == null) {

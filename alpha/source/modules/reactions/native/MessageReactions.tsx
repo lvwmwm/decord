@@ -1,10 +1,10 @@
-// Module ID: 11984
-// Function ID: 11985
+// Module ID: 11987
+// Function ID: 11988
 // Name: MessageReactions
-// Dependencies: [19, 6333, 21, 504, 7834, 7861, 11985, 2]
+// Dependencies: [19, 6333, 21, 504, 7834, 7861, 11988, 2]
 // Exports: default
 
-// Module 11984 (MessageReactions)
+// Module 11987 (MessageReactions)
 import Fragment from "Fragment" /* 21 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
@@ -80,11 +80,11 @@ export default function MessageReactions(emoji) {
   const AnalyticsLocationProvider = tmp4(7834).AnalyticsLocationProvider;
   if (items3.length > 0) {
     let obj3 = { channelId, messageId, emoji, reactions: items3, isSelectedBurst };
-    const MessageReactionsContent = tmp4(11985).MessageReactionsContent;
+    const MessageReactionsContent = tmp4(11988).MessageReactionsContent;
     let merged1 = Object.assign(merged);
     tmp9Result = tmp9(MessageReactionsContent, obj3);
   } else {
-    tmp9Result = tmp9(tmp4(11985).MessageReactionsEmpty, {});
+    tmp9Result = tmp9(tmp4(11988).MessageReactionsEmpty, {});
   }
   return jsx(AnalyticsLocationProvider, obj2);
 };

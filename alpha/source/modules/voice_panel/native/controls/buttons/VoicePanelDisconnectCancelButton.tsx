@@ -1,26 +1,26 @@
-// Module ID: 20578
-// Function ID: 20579
+// Module ID: 20593
+// Function ID: 20594
 // Name: VoicePanelDisconnectCancelButton
-// Dependencies: [32, 19, 5249, 5986, 5250, 8179, 12113, 21, 5398, 575, 12112, 10128, 1662, 1715, 10110, 5969, 12511, 14815, 8178, 6239, 14274, 20579, 9310, 20574, 1114, 2]
+// Dependencies: [32, 19, 5249, 5986, 5250, 8181, 12117, 21, 5398, 575, 12116, 10131, 1662, 1715, 10113, 5969, 12517, 14825, 8180, 6239, 14282, 20594, 9313, 20589, 1114, 2]
 // Exports: default
 
-// Module 20578 (VoicePanelDisconnectCancelButton)
+// Module 20593 (VoicePanelDisconnectCancelButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import ChannelRTCActionCreatorsDefault from "ChannelRTCActionCreators" /* 5969 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
-import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8178 */;
-import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10110 */;
-import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10128 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12113 */;
-import StreamActionCreators from "StreamActionCreators" /* 12511 */;
-import shouldShowEndStageModalDefault from "shouldShowEndStageModal" /* 14815 */;
+import StageChannelActionCreatorExtras from "StageChannelActionCreatorExtras" /* 8180 */;
+import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10113 */;
+import ChannelRTCParticipants from "ChannelRTCParticipants" /* 10131 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12117 */;
+import StreamActionCreators from "StreamActionCreators" /* 12517 */;
+import shouldShowEndStageModalDefault from "shouldShowEndStageModal" /* 14825 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import VoicePanelStore from "VoicePanelStore" /* 8179 */;
+import VoicePanelStore from "VoicePanelStore" /* 8181 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 

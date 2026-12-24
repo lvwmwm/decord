@@ -1,17 +1,17 @@
-// Module ID: 18306
-// Function ID: 18307
+// Module ID: 18318
+// Function ID: 18319
 // Name: MfaOptionScreen
-// Dependencies: [19, 17, 21, 7490, 18307, 7790, 5924, 5925, 18308, 6862, 2]
+// Dependencies: [19, 17, 21, 7490, 18319, 7790, 5924, 5925, 18320, 6862, 2]
 // Exports: default
 
-// Module 18306 (MfaOptionScreen)
+// Module 18318 (MfaOptionScreen)
 import react_native from "react-native" /* 17 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import BackgroundImageDefault from "BackgroundImage" /* 6862 */;
 import useWideAuthViewDefault from "useWideAuthView" /* 7490 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
-import MfaScreenUtilsDefault from "MfaScreenUtils" /* 18307 */;
+import MfaScreenUtilsDefault from "MfaScreenUtils" /* 18319 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -80,7 +80,7 @@ export default function MFAOptionScreen(arg0) {
   const Stack3 = tmp8(5924).Stack;
   if (tmp10Result5) {
     const obj8 = { props: screenProps };
-    tmp10Result5 = tmp10(tmp(18308), obj8);
+    tmp10Result5 = tmp10(tmp(18320), obj8);
   }
   items3[1] = tmp10Result5;
   items2[2] = hasOwnProperty(Stack3, obj7);

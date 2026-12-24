@@ -1,10 +1,10 @@
-// Module ID: 19177
-// Function ID: 19178
+// Module ID: 19189
+// Function ID: 19190
 // Name: FocusModeOptionsActionSheet
-// Dependencies: [19, 21, 1088, 1114, 11375, 7876, 7113, 7022, 2]
+// Dependencies: [19, 21, 1088, 1114, 11378, 7876, 7113, 7022, 2]
 // Exports: default
 
-// Module 19177 (FocusModeOptionsActionSheet)
+// Module 19189 (FocusModeOptionsActionSheet)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl5 from "intl" /* 1114 */;
 import react from "react" /* 19 */;
@@ -70,7 +70,7 @@ export default function FocusModeOptionsActionSheet(onSelect) {
   let intl3;
   let intl4;
   onSelect = onSelect.onSelect;
-  let obj = onSelect(11375);
+  let obj = onSelect(11378);
   const focusModeEnabled = obj.useFocusModeEnabled();
   const ActionSheet = onSelect(7876).ActionSheet;
   const obj2 = { title: intl.string(onSelect(1114).t["sNX1E+"]), hasIcons: false, children: items };

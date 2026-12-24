@@ -1,16 +1,16 @@
-// Module ID: 13721
-// Function ID: 13722
+// Module ID: 13729
+// Function ID: 13730
 // Name: JumpToPresentButton
-// Dependencies: [19, 17, 10137, 5980, 6333, 21, 5398, 575, 1383, 5916, 504, 12072, 1114, 13722, 13723, 13724, 2]
+// Dependencies: [19, 17, 10140, 5980, 6333, 21, 5398, 575, 1383, 5916, 504, 12076, 1114, 13730, 13731, 13732, 2]
 // Exports: default
 
-// Module 13721 (JumpToPresentButton)
+// Module 13729 (JumpToPresentButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5916 */;
 import react from "react" /* 19 */;
-import useChatBottomManagerUIStore_mod from "useChatBottomManagerUIStore" /* 10137 */;
+import useChatBottomManagerUIStore_mod from "useChatBottomManagerUIStore" /* 10140 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
 import MessageStore from "MessageStore" /* 6333 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -75,9 +75,9 @@ export default function JumpToPresentButton(channelId) {
     }
     return tmp;
   });
-  const obj2 = channelId(12072);
+  const obj2 = channelId(12076);
   const isVoicePanelMounted = obj2.useIsVoicePanelMounted(channelId);
-  const obj3 = channelId(12072);
+  const obj3 = channelId(12076);
   const isVoicePanelOpen = obj3.useIsVoicePanelOpen(channelId);
   const items1 = [MessageStore];
   const obj4 = channelId(504);
@@ -101,11 +101,11 @@ export default function JumpToPresentButton(channelId) {
   }
   const items3 = [tmp.container, tmp10];
   if (tmp5) {
-    const obj6 = { accessibilityLabel: stringResult, icon: screenIndex(13723), onPress: onJumpToPresent };
-    const tmp16 = screenIndex(13722);
+    const obj6 = { accessibilityLabel: stringResult, icon: screenIndex(13731), onPress: onJumpToPresent };
+    const tmp16 = screenIndex(13730);
     tmp12Result = tmp12(tmp16, obj6);
   } else {
-    tmp12Result = tmp12(tmp3(13724).MemoedVoicePanelDismissChatButton, {});
+    tmp12Result = tmp12(tmp3(13732).MemoedVoicePanelDismissChatButton, {});
   }
   return <tmp13 style={items3}>{tmp12Result}</tmp13>;
 };

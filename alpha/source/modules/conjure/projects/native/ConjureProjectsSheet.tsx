@@ -1,10 +1,10 @@
-// Module ID: 15036
-// Function ID: 15037
+// Module ID: 15046
+// Function ID: 15047
 // Name: ConjureProjectsSheet
-// Dependencies: [32, 19, 21, 5398, 575, 15037, 1637, 9921, 5934, 7984, 7876, 7817, 1114, 4499, 8273, 11337, 7161, 7586, 7113, 7022, 11300, 11266, 15040, 2]
+// Dependencies: [32, 19, 21, 5398, 575, 15047, 1637, 9924, 5934, 7986, 7876, 7817, 1114, 4499, 8275, 11340, 7161, 7586, 7113, 7022, 11303, 11269, 15050, 2]
 // Exports: default
 
-// Module 15036 (ConjureProjectsSheet)
+// Module 15046 (ConjureProjectsSheet)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
@@ -12,13 +12,13 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import useMountEffectDefault from "useMountEffect" /* 5934 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7817 */;
 import ActionSheet2 from "ActionSheet" /* 7876 */;
-import ConjureActionCreators from "ConjureActionCreators" /* 7984 */;
-import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 9921 */;
-import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11266 */;
-import ConjureProjectIcon from "ConjureProjectIcon" /* 11300 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11337 */;
-import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 15037 */;
-import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 15040 */;
+import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
+import useConjureEntryPointPlacementDefault from "useConjureEntryPointPlacement" /* 9924 */;
+import openConjureHomeScreenDefault from "openConjureHomeScreen" /* 11269 */;
+import ConjureProjectIcon from "ConjureProjectIcon" /* 11303 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11340 */;
+import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 15047 */;
+import ConjureProjectGroupListDefault from "ConjureProjectGroupList" /* 15050 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -73,7 +73,7 @@ export default function ConjureProjectsSheet() {
   tmp10Result = undefined;
   if ("you_screen" === placement) {
     const obj2 = { icon: AssetRegistryDefault, variant: "tertiary", size: "sm", accessibilityLabel: intl2.string(_modDef4499.qCBh6V), onPress: confirmPin };
-    const IconButton = tmp11(8273).IconButton;
+    const IconButton = tmp11(8275).IconButton;
     intl2 = tmp11(1114).intl;
     tmp10Result = tmp10(IconButton, obj2);
   }

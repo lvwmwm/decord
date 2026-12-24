@@ -1,22 +1,22 @@
-// Module ID: 16090
-// Function ID: 16091
+// Module ID: 16099
+// Function ID: 16100
 // Name: ContentInventoryActivityStore
-// Dependencies: [5250, 5786, 5590, 9176, 8880, 8884, 9198, 5787, 9003, 9002, 12, 504, 572, 2]
+// Dependencies: [5250, 5786, 5590, 9178, 8882, 8886, 9200, 5787, 9005, 9004, 12, 504, 572, 2]
 
-// Module 16090 (ContentInventoryActivityStore)
+// Module 16099 (ContentInventoryActivityStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ActivityTypes from "ActivityTypes" /* 5787 */;
-import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8880 */;
-import utils from "utils" /* 8884 */;
-import matchUtils from "matchUtils" /* 9002 */;
-import ContentInventoryTypes from "ContentInventoryTypes" /* 9003 */;
-import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 9198 */;
+import ContentInventoryEntryType from "ContentInventoryEntryType" /* 8882 */;
+import utils from "utils" /* 8886 */;
+import matchUtils from "matchUtils" /* 9004 */;
+import ContentInventoryTypes from "ContentInventoryTypes" /* 9005 */;
+import ContentInventoryAuthorType from "ContentInventoryAuthorType" /* 9200 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import PresenceStore from "PresenceStore" /* 5786 */;
 import VoiceStateStore from "VoiceStateStore" /* 5590 */;
-import ContentInventoryStore from "ContentInventoryStore" /* 9176 */;
+import ContentInventoryStore from "ContentInventoryStore" /* 9178 */;
 import size from "module_2" /* 2 */;
 
 let _require;
@@ -30,10 +30,10 @@ function getMatchingActivity(author_type) {
   let tmp3 = null;
   const obj = require("utils");
   if (!obj.isEntryExpired(author_type)) {
-    let tmpResult = tmp(8884);
+    let tmpResult = tmp(8886);
     let found;
     if (tmpResult.isEntryActive(author_type)) {
-      if (author_type.author_type === tmp(9198).ContentInventoryAuthorType.USER) {
+      if (author_type.author_type === tmp(9200).ContentInventoryAuthorType.USER) {
         const activities = PresenceStore.getActivities(author_type.author_id);
         found = activities.find((type) => {
           let result;

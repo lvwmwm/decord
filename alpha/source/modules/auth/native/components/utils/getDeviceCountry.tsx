@@ -1,10 +1,10 @@
-// Module ID: 18690
-// Function ID: 18691
+// Module ID: 18702
+// Function ID: 18703
 // Name: react-native
 // Dependencies: [1115, 2]
 // Exports: getDeviceCountry
 
-// Module 18690 (react-native)
+// Module 18702 (react-native)
 import react_native from "react-native" /* 1115 */;
 import size from "module_2" /* 2 */;
 

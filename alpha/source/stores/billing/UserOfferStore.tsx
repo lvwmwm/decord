@@ -1,7 +1,7 @@
 // Module ID: 6221
 // Function ID: 6222
 // Name: UserOfferStore
-// Dependencies: [6222, 6223, 8809, 6225, 1392, 8570, 2188, 1394, 1082, 15655, 6227, 12, 504, 1456, 15656, 2183, 15657, 572, 2]
+// Dependencies: [6222, 6223, 8811, 6225, 1392, 8572, 2188, 1394, 1082, 15666, 6227, 12, 504, 1456, 15667, 2183, 15668, 572, 2]
 
 // Module 6221 (UserOfferStore)
 import _modDef12 from "module_12" /* 12 */;
@@ -11,15 +11,15 @@ import Constants from "Constants" /* 1082 */;
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
 import OfferDateUtils from "OfferDateUtils" /* 6227 */;
-import ClearFetchingOfferCacheExperimentDefault from "ClearFetchingOfferCacheExperiment" /* 15655 */;
-import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15656 */;
-import shouldIncludeGenericTrialOffers from "shouldIncludeGenericTrialOffers" /* 15657 */;
+import ClearFetchingOfferCacheExperimentDefault from "ClearFetchingOfferCacheExperiment" /* 15666 */;
+import PremiumOfferReminderExperiment from "PremiumOfferReminderExperiment" /* 15667 */;
+import shouldIncludeGenericTrialOffers from "shouldIncludeGenericTrialOffers" /* 15668 */;
 import DiscountRecord from "DiscountRecord" /* 6222 */;
 import ReferralTrialStore from "ReferralTrialStore" /* 6223 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8809 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8811 */;
 import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6225 */;
 import UserStore from "UserStore" /* 1392 */;
-import EntitlementStore from "EntitlementStore" /* 8570 */;
+import EntitlementStore from "EntitlementStore" /* 8572 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;

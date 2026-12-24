@@ -1,22 +1,22 @@
-// Module ID: 15995
-// Function ID: 15996
+// Module ID: 16006
+// Function ID: 16007
 // Name: ClipsExperiment
-// Dependencies: [5928, 9936, 2140, 1392, 1394, 5602, 504, 2183, 1383, 2]
+// Dependencies: [5928, 9939, 2140, 1392, 1394, 5602, 504, 2183, 1383, 2]
 // Exports: areClipsAvailable, isClientClipsCapable, isClipsPlatformRequirementIgnored, isScreenshotKeybindEnabled, isUserPremiumTypeForClipsEarlyAccess, useIsClipsAvailable, useIsClipsPlatformSupported, useIsUserPremiumTypeForClipsEarlyAccess, useScreenshotKeybindEnabled
 
-// Module 15995 (ClipsExperiment)
+// Module 16006 (ClipsExperiment)
 import get_initialized from "get initialized" /* 504 */;
 import PlatformUtilsAll from "PlatformUtils" /* 1383 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;
 import Constants from "Constants" /* 5602 */;
 import DevSettingsStore from "DevSettingsStore" /* 5928 */;
-import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9936 */;
+import DeveloperExperimentStore from "DeveloperExperimentStore" /* 9939 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 
-const f112609 = () => {
+const f112723 = () => {
   isDeveloper = isDeveloper.isDeveloper && DevSettingsStore.get("clips_ignore_platform_requirement");
   return isDeveloper;
 };
@@ -53,7 +53,7 @@ export function useIsClipsPlatformSupported() {
   const items = [DevSettingsStore, DeveloperExperimentStore];
   const obj3 = get_initialized;
   if (!isDesktopResult) {
-    isDesktopResult = obj3.useStateFromStores(items, f112609);
+    isDesktopResult = obj3.useStateFromStores(items, f112723);
   }
   return isDesktopResult;
 }
@@ -65,7 +65,7 @@ export function useIsClipsAvailable() {
   const items = [DevSettingsStore, DeveloperExperimentStore];
   const obj3 = get_initialized;
   if (!isDesktopResult) {
-    isDesktopResult = obj3.useStateFromStores(items, f112609);
+    isDesktopResult = obj3.useStateFromStores(items, f112723);
   }
   const items1 = [UserStore];
   const tmp4Result = get_initialized;

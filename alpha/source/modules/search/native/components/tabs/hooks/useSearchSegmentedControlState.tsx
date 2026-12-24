@@ -1,13 +1,13 @@
-// Module ID: 20036
-// Function ID: 20037
+// Module ID: 20050
+// Function ID: 20051
 // Name: useSearchSegmentedControlState
-// Dependencies: [19, 1662, 9479, 1715, 2]
+// Dependencies: [19, 1662, 9482, 1715, 2]
 // Exports: useSearchSegmentedControlState
 
-// Module 20036 (useSearchSegmentedControlState)
+// Module 20050 (useSearchSegmentedControlState)
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;
-import SegmentedControlState from "SegmentedControlState" /* 9479 */;
+import SegmentedControlState from "SegmentedControlState" /* 9482 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

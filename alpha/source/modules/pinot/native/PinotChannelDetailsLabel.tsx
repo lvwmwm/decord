@@ -1,10 +1,10 @@
-// Module ID: 20053
-// Function ID: 20054
+// Module ID: 20067
+// Function ID: 20068
 // Name: PinotChannelDetailsLabel
-// Dependencies: [19, 21, 5398, 575, 12223, 1114, 3783, 7031, 6116, 5925, 2]
+// Dependencies: [19, 21, 5398, 575, 12229, 1114, 3783, 7031, 6116, 5925, 2]
 // Exports: PinotChannelDetailsLabel
 
-// Module 20053 (PinotChannelDetailsLabel)
+// Module 20067 (PinotChannelDetailsLabel)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef3783 from "module_3783" /* 3783 */;
@@ -29,7 +29,7 @@ export function PinotChannelDetailsLabel(channel) {
   let stringResult1;
   channel = channel.channel;
   const tmp = closure_5();
-  let obj = stringResult1(12223);
+  let obj = stringResult1(12229);
   if (obj.useIsPinotChannelLabelVisible(channel, "mobile_channel_details_label")) {
     const intl = tmp2(1114).intl;
     const stringResult = intl.string(_modDef3783.uneDIi);

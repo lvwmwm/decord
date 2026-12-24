@@ -1,9 +1,9 @@
-// Module ID: 16443
-// Function ID: 16444
+// Module ID: 16453
+// Function ID: 16454
 // Name: VoiceStateAnalytics
 // Dependencies: [5590, 5595, 5602, 12, 2]
 
-// Module 16443 (VoiceStateAnalytics)
+// Module 16453 (VoiceStateAnalytics)
 import _mod12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 5602 */;
 import VoiceStateStore from "VoiceStateStore" /* 5590 */;

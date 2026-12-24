@@ -1,16 +1,16 @@
-// Module ID: 16342
-// Function ID: 16343
+// Module ID: 16352
+// Function ID: 16353
 // Name: UserProfileWidgetsBoardTab
-// Dependencies: [19, 17, 21, 9074, 15431, 15467, 16343, 16356, 16373, 16374, 15384, 2]
+// Dependencies: [19, 17, 21, 9076, 15442, 15478, 16353, 16366, 16383, 16384, 15395, 2]
 // Exports: default
 
-// Module 16342 (UserProfileWidgetsBoardTab)
+// Module 16352 (UserProfileWidgetsBoardTab)
 import react_native from "react-native" /* 17 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9074 */;
-import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 15384 */;
-import MobileWidgetEditingExperiment from "MobileWidgetEditingExperiment" /* 15431 */;
-import useDisplayableBoardWidgets from "useDisplayableBoardWidgets" /* 15467 */;
-import ConjureServerWidgetUpsellDefault from "ConjureServerWidgetUpsell" /* 16343 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9076 */;
+import UserProfileWidgetsBoardDefault from "UserProfileWidgetsBoard" /* 15395 */;
+import MobileWidgetEditingExperiment from "MobileWidgetEditingExperiment" /* 15442 */;
+import useDisplayableBoardWidgets from "useDisplayableBoardWidgets" /* 15478 */;
+import ConjureServerWidgetUpsellDefault from "ConjureServerWidgetUpsell" /* 16353 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -19,7 +19,7 @@ let closure_4;
 let hasOwnProperty;
 let metroRequire;
 let tmp4;
-const ConjureServerWidgetUpsell = tmp4(16343);
+const ConjureServerWidgetUpsell = tmp4(16353);
 const View = react_native.View;
 ({ jsx: closure_4, Fragment: hasOwnProperty, jsxs: metroRequire } = Fragment);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileWidgetsBoardTab.tsx");
@@ -49,7 +49,7 @@ export default function UserProfileWidgetsBoardTab(isVisible) {
       let tmp7Result;
       if (!tmp6) {
         tmp11 = React3;
-        tmp7Result = React3(tmp(16356), {});
+        tmp7Result = React3(tmp(16366), {});
       }
       items[1] = tmp7Result;
       if (isCurrentUser) {
@@ -69,12 +69,12 @@ export default function UserProfileWidgetsBoardTab(isVisible) {
     tmp14 = !isMobileWidgetEditingEnabled;
   }
   if (tmp14) {
-    tmp14 = React3(tmp(16373), {});
+    tmp14 = React3(tmp(16383), {});
   }
   const items1 = [tmp14, , ];
   const obj6 = { children: items1 };
-  items1[1] = isCurrentUser && React3(tmp(16374), {});
-  const tmp16 = isCurrentUser && React3(tmp(16374), {});
+  items1[1] = isCurrentUser && React3(tmp(16384), {});
+  const tmp16 = isCurrentUser && React3(tmp(16384), {});
   items1[2] = React3(UserProfileWidgetsBoardDefault, { userId, isVisible, cardStyle });
   tmp7Result = tmp7(tmp13, obj6);
   tmp11 = React3;

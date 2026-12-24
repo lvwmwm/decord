@@ -1,10 +1,10 @@
-// Module ID: 14264
-// Function ID: 14265
+// Module ID: 14272
+// Function ID: 14273
 // Name: NavigationPathUtils
 // Dependencies: [1071, 5563, 2]
 // Exports: getSelectedSpecialNavigationPath, useSelectedSpecialNavigationPath
 
-// Module 14264 (NavigationPathUtils)
+// Module 14272 (NavigationPathUtils)
 import Constants from "Constants" /* 1071 */;
 import MemoryRouter from "MemoryRouter" /* 5563 */;
 import size from "module_2" /* 2 */;

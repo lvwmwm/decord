@@ -1,10 +1,10 @@
-// Module ID: 18856
-// Function ID: 18857
+// Module ID: 18868
+// Function ID: 18869
 // Name: VoiceUser
-// Dependencies: [19, 5249, 5986, 502, 2140, 5589, 5590, 21, 504, 18857, 2]
+// Dependencies: [19, 5249, 5986, 502, 2140, 5589, 5590, 21, 504, 18869, 2]
 // Exports: default
 
-// Module 18856 (VoiceUser)
+// Module 18868 (VoiceUser)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;

@@ -1,9 +1,9 @@
-// Module ID: 8046
-// Function ID: 8047
+// Module ID: 8048
+// Function ID: 8049
 // Name: ConjureModelSettingsStore
 // Dependencies: [504, 572, 2]
 
-// Module 8046 (ConjureModelSettingsStore)
+// Module 8048 (ConjureModelSettingsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

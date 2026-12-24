@@ -1,20 +1,20 @@
-// Module ID: 10933
-// Function ID: 10934
+// Module ID: 10936
+// Function ID: 10937
 // Name: HubProgressActionCreators
-// Dependencies: [5262, 10934, 1071, 5231, 1410, 2]
+// Dependencies: [5262, 10937, 1071, 5231, 1410, 2]
 // Exports: setHubProgressActionComplete, skipHubProgress
 
-// Module 10933 (HubProgressActionCreators)
+// Module 10936 (HubProgressActionCreators)
 import Constants from "Constants" /* 1071 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
-import HubProgressBarConstants from "HubProgressBarConstants" /* 10934 */;
+import HubProgressBarConstants from "HubProgressBarConstants" /* 10937 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f101653 = (hubProgress) => {
+const f101747 = (hubProgress) => {
   let flag = false;
   for (const item10008 of HUB_PROGRESS_STEP_ORDER) {
     let tmp = item10008;
@@ -44,12 +44,12 @@ export function setHubProgressActionComplete(guildId, JOIN_GUILD) {
     if (hasItem) {
       const items = [JOIN_GUILD];
       const obj = items(5231);
-      const result = obj.updateUserGuildSettings(guildId, f101653, items(5231).UserSettingsDelay.INFREQUENT_USER_ACTION);
+      const result = obj.updateUserGuildSettings(guildId, f101747, items(5231).UserSettingsDelay.INFREQUENT_USER_ACTION);
     }
   }
 }
 export function skipHubProgress(id) {
   _require = HUB_PROGRESS_STEP_ORDER;
   let obj = require("UserSettingsProtoActionCreators");
-  const result = obj.updateUserGuildSettings(id, f101653, require("UserSettingsProtoActionCreators").UserSettingsDelay.INFREQUENT_USER_ACTION);
+  const result = obj.updateUserGuildSettings(id, f101747, require("UserSettingsProtoActionCreators").UserSettingsDelay.INFREQUENT_USER_ACTION);
 }

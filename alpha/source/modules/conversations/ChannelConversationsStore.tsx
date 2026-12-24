@@ -1,17 +1,17 @@
-// Module ID: 12479
-// Function ID: 12480
+// Module ID: 12485
+// Function ID: 12486
 // Name: ChannelConversationsStore
-// Dependencies: [32, 5250, 5302, 12340, 8612, 12339, 5971, 1460, 11, 1258, 572, 2]
+// Dependencies: [32, 5250, 5302, 12346, 8614, 12345, 5971, 1460, 11, 1258, 572, 2]
 
-// Module 12479 (ChannelConversationsStore)
+// Module 12485 (ChannelConversationsStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import LRUCacheDefault from "LRUCache" /* 1460 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
-import ConversationConsumerStore from "ConversationConsumerStore" /* 12340 */;
-import ConversationStore from "ConversationStore" /* 8612 */;
-import SelectedConversationStore from "SelectedConversationStore" /* 12339 */;
+import ConversationConsumerStore from "ConversationConsumerStore" /* 12346 */;
+import ConversationStore from "ConversationStore" /* 8614 */;
+import SelectedConversationStore from "SelectedConversationStore" /* 12345 */;
 import ConversationConstants from "ConversationConstants" /* 5971 */;
 import size from "module_2" /* 2 */;
 
@@ -30,6 +30,11 @@ function evictChannel(arg0) {
   }
   return hasItem;
 }
+function resetState() {
+  navigation.reset();
+  map.clear();
+  closure_14 = closure_14 + 1;
+}
 ({ CONVERSATION_COLORS: metroImportAll, CONVERSATION_FEEDBACK_RATINGS_CACHE_MAX: c9, MAX_CONVERSATIONS_PER_CHANNEL: c10, MAX_CHANNELS_WITH_CONVERSATIONS } = ConversationConstants);
 let obj = {
   max: MAX_CHANNELS_WITH_CONVERSATIONS,
@@ -40,9 +45,13 @@ let obj = {
 let tmp4 = new LRUCacheDefault(obj);
 const unpackModuleId = tmp4;
 let map = new Map();
+let closure_14 = 0;
 class ChannelConversationsStore extends ConversationConsumerStore {
   initialize() {
     this.waitFor(ChannelStore, SelectedChannelStore, ConversationStore, SelectedConversationStore);
+  }
+  getCacheVersion() {
+    return closure_14;
   }
   hasChannelData(id) {
     return navigation.has(id);
@@ -468,10 +477,8 @@ let obj2 = {
     }
     return flag;
   },
-  LOGOUT: function handleLogout() {
-    navigation.reset();
-    map.clear();
-  }
+  CONNECTION_OPEN: resetState,
+  LOGOUT: resetState
 };
 const channelConversationsStore = new ChannelConversationsStore(DispatcherDefault, obj2);
 let result = size.fileFinishedImporting("modules/conversations/ChannelConversationsStore.tsx");

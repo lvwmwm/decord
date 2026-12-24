@@ -1,10 +1,10 @@
-// Module ID: 17809
-// Function ID: 17810
+// Module ID: 17821
+// Function ID: 17822
 // Name: PlayableActionCreators
-// Dependencies: [5, 1071, 6237, 9937, 9939, 1289, 572, 6079, 2]
+// Dependencies: [5, 1071, 6237, 9940, 9942, 1289, 572, 6079, 2]
 // Exports: claimPlayableReward, completePlayableLaunch, recordPlayableLaunch
 
-// Module 17809 (PlayableActionCreators)
+// Module 17821 (PlayableActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import SessionHeartbeatScheduler from "SessionHeartbeatScheduler" /* 6237 */;

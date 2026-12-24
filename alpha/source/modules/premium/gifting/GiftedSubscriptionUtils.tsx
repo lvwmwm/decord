@@ -1,12 +1,12 @@
-// Module ID: 14623
-// Function ID: 14624
+// Module ID: 14632
+// Function ID: 14633
 // Name: GiftedSubscriptionUtils
-// Dependencies: [1394, 14624, 1071, 11, 2]
+// Dependencies: [1394, 14633, 1071, 11, 2]
 // Exports: getGiftSubscriptionInterval, getGiftedSubscriptionRowState, getGiftedSubscriptions, getPendingGiftSubscriptionGrants
 
-// Module 14623 (GiftedSubscriptionUtils)
+// Module 14632 (GiftedSubscriptionUtils)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
-import GiftSubscriptionConstants from "GiftSubscriptionConstants" /* 14624 */;
+import GiftSubscriptionConstants from "GiftSubscriptionConstants" /* 14633 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

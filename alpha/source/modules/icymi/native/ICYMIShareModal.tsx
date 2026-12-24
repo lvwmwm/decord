@@ -1,10 +1,10 @@
-// Module ID: 19396
-// Function ID: 19397
+// Module ID: 19409
+// Function ID: 19410
 // Name: ICYMIShareModal
-// Dependencies: [32, 5, 19, 17, 5250, 1071, 9220, 5403, 21, 5398, 575, 9460, 1114, 19397, 6116, 7518, 15159, 15171, 5939, 5973, 9221, 1258, 8828, 6228, 1637, 1503, 1383, 9281, 14286, 2]
+// Dependencies: [32, 5, 19, 17, 5250, 1071, 9224, 5403, 21, 5398, 575, 9463, 1114, 19410, 6116, 7518, 15169, 15181, 5939, 5973, 9225, 1258, 8830, 6228, 1637, 1503, 1383, 9284, 14294, 2]
 // Exports: GameShareModal, GuildEventShareModal
 
-// Module 19396 (ICYMIShareModal)
+// Module 19409 (ICYMIShareModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,9 +13,9 @@ import PlatformUtils from "PlatformUtils" /* 1383 */;
 import MessageConstants from "MessageConstants" /* 5403 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
 import useSafeAreaInsetsKeyboardAwareDefault from "useSafeAreaInsetsKeyboardAware" /* 7518 */;
-import UserRowConstants from "UserRowConstants" /* 9220 */;
-import ShareEventUtils from "ShareEventUtils" /* 9460 */;
-import useShareChatInputActions from "useShareChatInputActions" /* 15159 */;
+import UserRowConstants from "UserRowConstants" /* 9224 */;
+import ShareEventUtils from "ShareEventUtils" /* 9463 */;
+import useShareChatInputActions from "useShareChatInputActions" /* 15169 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;
@@ -31,7 +31,7 @@ let closure_12;
 let obj2;
 let tmp5;
 let unpackModuleId;
-const ShareChatInputDefault = tmp5(15171);
+const ShareChatInputDefault = tmp5(15181);
 function GravityShareFooter(arg0) {
   let count;
   let handleMessageBlur;

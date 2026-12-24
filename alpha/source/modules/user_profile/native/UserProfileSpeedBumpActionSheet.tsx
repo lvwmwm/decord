@@ -1,9 +1,9 @@
-// Module ID: 16197
-// Function ID: 16198
+// Module ID: 16207
+// Function ID: 16208
 // Name: UserProfileSpeedBumpActionSheet
-// Dependencies: [32, 19, 17, 5250, 5311, 1392, 8979, 1071, 21, 5398, 575, 12188, 1114, 7113, 7022, 1189, 5405, 6214, 504, 8998, 7834, 7861, 9093, 16198, 1259, 8035, 5977, 7818, 7161, 12189, 7150, 5925, 6021, 5939, 7031, 5226, 2]
+// Dependencies: [32, 19, 17, 5250, 5311, 1392, 8981, 1071, 21, 5398, 575, 12194, 1114, 7113, 7022, 1189, 5405, 6214, 504, 9000, 7834, 7861, 9095, 16208, 1259, 8037, 5977, 7818, 7161, 12195, 7150, 5925, 6021, 5939, 7031, 5226, 2]
 
-// Module 16197 (UserProfileSpeedBumpActionSheet)
+// Module 16207 (UserProfileSpeedBumpActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
@@ -11,9 +11,9 @@ import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
 import TableRow2 from "TableRow" /* 7022 */;
-import UserActionCreators from "UserActionCreators" /* 8035 */;
-import Constants2 from "Constants" /* 8979 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12188 */;
+import UserActionCreators from "UserActionCreators" /* 8037 */;
+import Constants2 from "Constants" /* 8981 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12194 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

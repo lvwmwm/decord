@@ -1,16 +1,16 @@
-// Module ID: 12653
-// Function ID: 12654
+// Module ID: 12659
+// Function ID: 12660
 // Name: ChatGDMUpsellActionSheet
-// Dependencies: [19, 17, 21, 5398, 575, 1637, 7930, 5234, 5834, 7818, 12654, 5939, 1114, 7161, 5925, 12657, 6130, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 1637, 7931, 5234, 5834, 7818, 12660, 5939, 1114, 7161, 5925, 12663, 6130, 2]
 // Exports: default
 
-// Module 12653 (ChatGDMUpsellActionSheet)
+// Module 12659 (ChatGDMUpsellActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7930 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -68,7 +68,7 @@ export default function ChatGDMUpsellActionSheet(onClick) {
     onClick();
   }, items);
   let obj = { showGradient: true, scrollable: true, startExpanded: true, header: closure_5(View, obj2), footer: closure_6(View, obj3), children: closure_6(BottomSheetScrollView, obj8) };
-  obj2 = { style: tmp.titleImage, children: closure_5(onClick(12654).ChatGDMUpsellImage, { resizeMode: "contain" }) };
+  obj2 = { style: tmp.titleImage, children: closure_5(onClick(12660).ChatGDMUpsellImage, { resizeMode: "contain" }) };
   const BottomSheet = onClick(7818).BottomSheet;
   obj3 = { style: items1, children: items2 };
   items1 = [tmp.footer, ];
@@ -103,7 +103,7 @@ export default function ChatGDMUpsellActionSheet(onClick) {
   const obj12 = { style: tmp.innerContainer, children: items4 };
   items4 = [, ];
   const obj11 = { style: tmp.noticeContainer, children: items5 };
-  const obj13 = { style: tmp.item, children: closure_5(onClick(12657).TimerIcon, { size: "sm" }) };
+  const obj13 = { style: tmp.item, children: closure_5(onClick(12663).TimerIcon, { size: "sm" }) };
   items4[0] = closure_5(View, obj13);
   const obj14 = { style: tmp.text, variant: "body-sm/medium", color: "text-default", children: intl5.string(onClick(1114).t.Fq3DJb) };
   const Text3 = onClick(5925).Text;

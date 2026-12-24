@@ -1,10 +1,10 @@
-// Module ID: 15282
-// Function ID: 15283
+// Module ID: 15292
+// Function ID: 15293
 // Name: useHandleBuyNow
-// Dependencies: [5, 32, 19, 1071, 3, 14333, 8521, 5834, 10626, 1634, 9805, 5214, 6116, 1114, 2]
+// Dependencies: [5, 32, 19, 1071, 3, 14342, 8523, 5834, 10629, 1634, 9808, 5214, 6116, 1114, 2]
 // Exports: default, useHandleBuyNow
 
-// Module 15282 (useHandleBuyNow)
+// Module 15292 (useHandleBuyNow)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -106,7 +106,7 @@ function useHandleBuyNow(product) {
     },
     orderId
   };
-  const tmp3 = onBuySettled(14333)(obj);
+  const tmp3 = onBuySettled(14342)(obj);
   react = tmp3;
   let obj2 = {
     handleBuyNow: react.useCallback(isBuying(function*(arg0, value) {
@@ -155,8 +155,8 @@ function useHandleBuyNow(product) {
                 return obj6;
               } else {
                 c3 = 2;
-                const tmp43 = first;
-                if (tmp43) {
+                const tmp44 = first;
+                if (tmp44) {
                   c3 = 0;
                 } else {
                   v2(true);
@@ -233,12 +233,12 @@ function useHandleBuyNow(product) {
           }
           c5 = 3;
           return { value: "JSON", done: null };
-        } catch (tmp52) {
-          closure_2 = tmp52;
+        } catch (tmp53) {
+          closure_2 = tmp53;
           if (0 === c3) {
             c5 = 3;
-            throw tmp52;
-          } else if (1 === tmp54) {
+            throw tmp53;
+          } else if (1 === tmp55) {
             c4 = 1;
           } else {
             c4 = 2;

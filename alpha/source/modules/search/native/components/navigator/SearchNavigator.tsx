@@ -1,20 +1,20 @@
-// Module ID: 20198
-// Function ID: 20199
+// Module ID: 20212
+// Function ID: 20213
 // Name: SearchNavigator
-// Dependencies: [19, 9303, 19938, 1071, 21, 10889, 7534, 12407, 12484, 20199, 9282, 20193, 20194, 12486, 12487, 1363, 12499, 2]
+// Dependencies: [19, 9306, 19952, 1071, 21, 10892, 7534, 12413, 12490, 20213, 9285, 20207, 20208, 12492, 12493, 1363, 12505, 2]
 
-// Module 20198 (SearchNavigator)
+// Module 20212 (SearchNavigator)
 import Constants from "Constants" /* 1071 */;
 import utils_PlatformUtils from "utils/PlatformUtils" /* 1363 */;
-import TrackingConstants from "TrackingConstants" /* 9303 */;
-import TrackingDefault from "Tracking" /* 12407 */;
-import AppFrameContainerDefault from "AppFrameContainer" /* 12484 */;
-import ConversationNavigatorHeader from "ConversationNavigatorHeader" /* 12487 */;
-import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19938 */;
-import SearchNavigatorPreviewHeaderDefault from "SearchNavigatorPreviewHeader" /* 20193 */;
+import TrackingConstants from "TrackingConstants" /* 9306 */;
+import TrackingDefault from "Tracking" /* 12413 */;
+import AppFrameContainerDefault from "AppFrameContainer" /* 12490 */;
+import ConversationNavigatorHeader from "ConversationNavigatorHeader" /* 12493 */;
+import SearchNavigatorConstants from "SearchNavigatorConstants" /* 19952 */;
+import SearchNavigatorPreviewHeaderDefault from "SearchNavigatorPreviewHeader" /* 20207 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
-import NativeStackView from "NativeStackView" /* 10889 */;
+import NativeStackView from "NativeStackView" /* 10892 */;
 import size from "module_2" /* 2 */;
 
 let navigation;
@@ -93,7 +93,7 @@ const memoResult = react.memo(function SearchNavigator(route) {
   };
   items1[1] = closure_7(closure_9.Screen, obj6);
   const obj7 = {
-    name: searchContext(12486).ConversationNavigatorScreens.FOCUS,
+    name: searchContext(12492).ConversationNavigatorScreens.FOCUS,
     options(arg0) {
       let route;
       ({ route, navigation } = arg0);

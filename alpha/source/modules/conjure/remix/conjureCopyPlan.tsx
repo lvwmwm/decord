@@ -1,18 +1,96 @@
-// Module ID: 11318
-// Function ID: 11319
+// Module ID: 11321
+// Function ID: 11322
 // Name: conjureCopyPlan
-// Dependencies: [8036, 11020, 11319, 2]
-// Exports: conjureCopyKeepsUpdates, sendConjureCopyFirstMessage
+// Dependencies: [8038, 1114, 4499, 11322, 11023, 11323, 11324, 2]
+// Exports: conjureCopyChangesMaxLength, conjureCopyConversionMessage, conjureCopyKeepsUpdates, sendConjureCopyFirstMessage
 
-// Module 11318 (conjureCopyPlan)
-import ConjureConnectionStore from "ConjureConnectionStore" /* 8036 */;
-import ConjureRemix from "ConjureRemix" /* 11020 */;
-import startConjureScopeMigration from "startConjureScopeMigration" /* 11319 */;
+// Module 11321 (conjureCopyPlan)
+import intl3 from "intl" /* 1114 */;
+import _modDef4499 from "module_4499" /* 4499 */;
+import ConjureConnectionStore from "ConjureConnectionStore" /* 8038 */;
+import ConjureRemix from "ConjureRemix" /* 11023 */;
+import conjureUserMessageLimit from "conjureUserMessageLimit" /* 11322 */;
+import conjureMoveSettling from "conjureMoveSettling" /* 11323 */;
+import startConjureScopeMigration from "startConjureScopeMigration" /* 11324 */;
 import size from "module_2" /* 2 */;
 
 const sendUserMessage = ConjureConnectionStore.sendUserMessage;
 let result = size.fileFinishedImporting("modules/conjure/remix/conjureCopyPlan.tsx");
 
+export function conjureCopyConversionMessage(arg0, arg1) {
+  let S7cmxq;
+  let str = arg2;
+  if (arg2 === undefined) {
+    str = "";
+  }
+  let str2 = arg0;
+  if (arg0 == null) {
+    str2 = "";
+  }
+  const trimmed = str2.trim();
+  let str3 = "this app";
+  if ("" !== trimmed) {
+    str3 = trimmed;
+  }
+  const intl = intl3.intl;
+  const formatToPlainString = intl.formatToPlainString;
+  if ("added" === arg1) {
+    S7cmxq = _modDef4499.nN91Bk;
+  } else {
+    S7cmxq = _modDef4499.S7cmxq;
+  }
+  const formatToPlainStringResult = formatToPlainString(S7cmxq, { projectName: str3 });
+  const trimmed1 = str.trim();
+  let combined = formatToPlainStringResult;
+  if ("" !== trimmed1) {
+    const _HermesInternal = HermesInternal;
+    combined = "" + formatToPlainStringResult + "\n\n" + trimmed1;
+  }
+  return combined;
+}
+export function conjureCopyChangesMaxLength() {
+  let str = arg0;
+  if (arg0 === undefined) {
+    str = "";
+  }
+  let str2 = str;
+  const _Math = Math;
+  if (str == null) {
+    str2 = "";
+  }
+  const trimmed = str2.trim();
+  let str3 = "this app";
+  let str4 = "this app";
+  if ("" !== trimmed) {
+    str4 = trimmed;
+  }
+  const intl = intl3.intl;
+  const formatToPlainStringResult = intl.formatToPlainString(_modDef4499.nN91Bk, { projectName: str4 });
+  const trimmed1 = "".trim();
+  let combined = formatToPlainStringResult;
+  if ("" !== trimmed1) {
+    const _HermesInternal = HermesInternal;
+    combined = "" + formatToPlainStringResult + "\n\n" + trimmed1;
+  }
+  const length = combined.length;
+  if (str == null) {
+    str = "";
+  }
+  const trimmed2 = str.trim();
+  if ("" !== trimmed2) {
+    str3 = trimmed2;
+  }
+  const intl2 = tmp2(1114).intl;
+  const formatToPlainStringResult1 = intl2.formatToPlainString(_modDef4499.S7cmxq, { projectName: str3 });
+  const trimmed3 = "".trim();
+  let combined1 = formatToPlainStringResult1;
+  if ("" !== trimmed3) {
+    const _HermesInternal2 = HermesInternal;
+    combined1 = "" + formatToPlainStringResult1 + "\n\n" + trimmed3;
+  }
+  const maxResult = max(length, combined1.length);
+  return conjureUserMessageLimit.CONJURE_USER_MESSAGE_MAX_LENGTH - maxResult - 2;
+}
 export function conjureCopyKeepsUpdates(c0, c1, c4, c3) {
   let str = c3;
   if (c3 === undefined) {
@@ -33,15 +111,48 @@ export function sendConjureCopyFirstMessage(c0, projectId, c1, c3) {
   const trimmed = str.trim();
   const obj = ConjureRemix;
   if (obj.conjureCopyChangesType(c0, c1)) {
+    let S7cmxq;
     let str3 = "removed";
     if (null != c1) {
       str3 = "added";
     }
-    const sendConjureScopeMigrationMessage = startConjureScopeMigration.sendConjureScopeMigrationMessage;
+    const tmp2Result = conjureMoveSettling;
+    const result = tmp2Result.startConjureMoveSettling(projectId);
+    let str4 = c0.name;
+    let str5 = trimmed;
+    const sendConjureCopyConversion = startConjureScopeMigration.sendConjureCopyConversion;
     startConjureScopeMigration;
-    const tmp2Result2 = startConjureScopeMigration;
-    const result = sendConjureScopeMigrationMessage(projectId, tmp2Result2.conjureScopeMigrationMessage(str3, trimmed));
-  } else if ("" !== trimmed) {
-    sendUserMessage(projectId, trimmed);
+    if (trimmed === undefined) {
+      str5 = "";
+    }
+    if (str4 == null) {
+      str4 = "";
+    }
+    const trimmed1 = str4.trim();
+    let str6 = "this app";
+    if ("" !== trimmed1) {
+      str6 = trimmed1;
+    }
+    const intl = tmp2(1114).intl;
+    const formatToPlainString = intl.formatToPlainString;
+    if ("added" === str3) {
+      S7cmxq = _modDef4499.nN91Bk;
+    } else {
+      S7cmxq = _modDef4499.S7cmxq;
+    }
+    const obj2 = { projectName: str6 };
+    const formatToPlainStringResult = formatToPlainString(S7cmxq, obj2);
+    const trimmed2 = str5.trim();
+    let combined = formatToPlainStringResult;
+    if ("" !== trimmed2) {
+      const _HermesInternal = HermesInternal;
+      combined = "" + formatToPlainStringResult + "\n\n" + trimmed2;
+    }
+    return sendConjureCopyConversion(projectId, trimmed, combined);
+  } else {
+    if ("" !== trimmed) {
+      sendUserMessage(projectId, trimmed);
+    }
+    return Promise.resolve(true);
   }
 }

@@ -1,17 +1,17 @@
-// Module ID: 17088
-// Function ID: 17089
+// Module ID: 17100
+// Function ID: 17101
 // Name: UserProfileEditingFloatingNavBar
-// Dependencies: [19, 8979, 21, 6120, 10273, 7834, 9093, 17023, 9094, 5977, 17024, 17089, 17124, 17125, 1114, 17127, 7151, 2]
+// Dependencies: [19, 8981, 21, 6120, 10276, 7834, 9095, 17034, 9096, 5977, 17035, 17101, 17136, 17137, 1114, 17139, 7151, 2]
 // Exports: default
 
-// Module 17088 (UserProfileEditingFloatingNavBar)
+// Module 17100 (UserProfileEditingFloatingNavBar)
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
 import BaseIconImage2 from "BaseIconImage" /* 6120 */;
-import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9094 */;
-import AssetRegistryDefault from "AssetRegistry" /* 10273 */;
-import UserProfileEditorV2Route from "UserProfileEditorV2Route" /* 17024 */;
+import UserProfileAnalyticsUtils from "UserProfileAnalyticsUtils" /* 9096 */;
+import AssetRegistryDefault from "AssetRegistry" /* 10276 */;
+import UserProfileEditorV2Route from "UserProfileEditorV2Route" /* 17035 */;
 import react from "react" /* 19 */;
-import Constants from "Constants" /* 8979 */;
+import Constants from "Constants" /* 8981 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// Module ID: 16898
-// Function ID: 16899
+// Module ID: 16908
+// Function ID: 16909
 // Name: merged17
-// Dependencies: [5, 6083, 1071, 16899, 16900, 7961, 10507, 10506, 16901, 8573, 16855, 2]
+// Dependencies: [5, 6083, 1071, 16909, 16910, 7962, 10510, 10509, 16911, 8575, 16865, 2]
 
-// Module 16898 (merged17)
-import RPCErrorDefault from "RPCError" /* 7961 */;
-import EntitlementActionCreatorsAll from "EntitlementActionCreators" /* 8573 */;
-import validateTransportType from "validateTransportType" /* 16900 */;
+// Module 16908 (merged17)
+import RPCErrorDefault from "RPCError" /* 7962 */;
+import EntitlementActionCreatorsAll from "EntitlementActionCreators" /* 8575 */;
+import validateTransportType from "validateTransportType" /* 16910 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants_mod from "Constants" /* 6083 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16855 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16865 */;
 import size from "module_2" /* 2 */;
 
 let closure_3, subscription_plans;
@@ -47,6 +47,7 @@ let obj = function _getSubscriptionSkusViaListings() {
   obj = _asyncToGenerator(async (arg0, arg1) => {
     let c4;
     let closure_2;
+    let closure_0 = arg0;
     let closure_1 = arg1;
     if (arg0 === 1) {
       throw arg1;
@@ -55,6 +56,7 @@ let obj = function _getSubscriptionSkusViaListings() {
       return arg1;
     }
     let found = closure_1.filter((type) => type.type === constants2.SUBSCRIPTION_GROUP);
+    const tmp10 = globalThis;
     await Promise.all(found.map((() => {
       closure_0 = closure_1_4(function*(arg0, value) {
         let obj3;
@@ -208,7 +210,7 @@ obj = function _getSkusHandler() {
               closure_6 = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {

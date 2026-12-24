@@ -1,10 +1,10 @@
-// Module ID: 7933
-// Function ID: 7934
+// Module ID: 7934
+// Function ID: 7935
 // Name: canReviewGuildMemberApplications
 // Dependencies: [5262, 5330, 1071, 504, 6885, 2]
 // Exports: canReviewGuildMemberApplications, useCanReviewGuildMemberApplications
 
-// Module 7933 (canReviewGuildMemberApplications)
+// Module 7934 (canReviewGuildMemberApplications)
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import Constants from "Constants" /* 1071 */;

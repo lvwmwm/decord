@@ -1,22 +1,22 @@
-// Module ID: 9444
-// Function ID: 9445
+// Module ID: 9447
+// Function ID: 9448
 // Name: GuildSettingsActionCreators
-// Dependencies: [5, 5304, 5331, 502, 5311, 5262, 9445, 1071, 3, 572, 1289, 8203, 9451, 6779, 7522, 5772, 1267, 5406, 1114, 1100, 6830, 2]
+// Dependencies: [5, 5304, 5331, 502, 5311, 5262, 9448, 1071, 3, 572, 1289, 8205, 9454, 6779, 7522, 5772, 1267, 5406, 1114, 1100, 6830, 2]
 
-// Module 9444 (GuildSettingsActionCreators)
+// Module 9447 (GuildSettingsActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5772 */;
-import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8203 */;
+import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8205 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import ImpersonateStore from "ImpersonateStore" /* 5304 */;
 import LurkingStore from "LurkingStore" /* 5331 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9445 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9448 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

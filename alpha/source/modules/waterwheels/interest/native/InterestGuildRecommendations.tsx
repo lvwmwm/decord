@@ -1,10 +1,10 @@
-// Module ID: 15743
-// Function ID: 15744
+// Module ID: 15754
+// Function ID: 15755
 // Name: InterestGuildRecommendations
-// Dependencies: [32, 19, 17, 5252, 1071, 21, 7050, 5398, 575, 5925, 1114, 15744, 5916, 1419, 7031, 2773, 5834, 15745, 9031, 6873, 5924, 9587, 5271, 7887, 15748, 504, 15750, 15751, 1259, 7056, 7790, 9282, 15749, 1662, 15752, 5939, 2]
+// Dependencies: [32, 19, 17, 5252, 1071, 21, 7050, 5398, 575, 5925, 1114, 15755, 5916, 1419, 7031, 2773, 5834, 15756, 9033, 6873, 5924, 9590, 5271, 7888, 15759, 504, 15761, 15762, 1259, 7056, 7790, 9285, 15760, 1662, 15763, 5939, 2]
 // Exports: default
 
-// Module 15743 (InterestGuildRecommendations)
+// Module 15754 (InterestGuildRecommendations)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -13,12 +13,12 @@ import _modDef2773 from "module_2773" /* 2773 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import GuildIconDefault from "GuildIcon" /* 6873 */;
-import ClipViewDefault from "ClipView" /* 9031 */;
-import GuildBadgeV2Default from "GuildBadgeV2" /* 9587 */;
-import InterestGhostDefault from "InterestGhost" /* 15744 */;
-import InterestGuildProfileSheetDefault from "InterestGuildProfileSheet" /* 15745 */;
-import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 15748 */;
-import InterestGuildActions from "InterestGuildActions" /* 15749 */;
+import ClipViewDefault from "ClipView" /* 9033 */;
+import GuildBadgeV2Default from "GuildBadgeV2" /* 9590 */;
+import InterestGhostDefault from "InterestGhost" /* 15755 */;
+import InterestGuildProfileSheetDefault from "InterestGuildProfileSheet" /* 15756 */;
+import InterestGuildJoinButtonDefault from "InterestGuildJoinButton" /* 15759 */;
+import InterestGuildActions from "InterestGuildActions" /* 15760 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import GuildMembershipStore from "GuildMembershipStore" /* 5252 */;
@@ -270,7 +270,7 @@ let closure_15 = react.memo(function InterestGuildRow(guild) {
     hasItem = tmp10(tmp4Result, obj15);
   }
   items2[1] = hasItem;
-  items2[2] = closure_9(tmp2(7887).ChevronSmallRightIcon, { size: "xxs", accessible: false });
+  items2[2] = closure_9(tmp2(7888).ChevronSmallRightIcon, { size: "xxs", accessible: false });
   items3 = [closure_10(View, obj13), ];
   const obj18 = { style: tmp.online, children: items4 };
   items4 = [, ];

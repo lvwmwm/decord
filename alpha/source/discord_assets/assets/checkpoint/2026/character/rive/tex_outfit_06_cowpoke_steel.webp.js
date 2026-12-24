@@ -1,8 +1,8 @@
-// Module ID: 13254
-// Function ID: 13255
+// Module ID: 13262
+// Function ID: 13263
 // Dependencies: [2]
 
-// Module 13254
+// Module 13262
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/character/rive/tex_outfit_06_cowpoke_steel.webp.js");

@@ -1,17 +1,17 @@
-// Module ID: 13608
-// Function ID: 13609
+// Module ID: 13616
+// Function ID: 13617
 // Name: FrecencyCommandsSection
-// Dependencies: [19, 17, 1071, 21, 5398, 13586, 13609, 5785, 11202, 5925, 1114, 8485, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 13594, 13617, 5785, 11205, 5925, 1114, 8487, 2]
 // Exports: default
 
-// Module 13608 (FrecencyCommandsSection)
+// Module 13616 (FrecencyCommandsSection)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import AppAnalyticsUtils from "AppAnalyticsUtils" /* 5785 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
-import AppLauncherTypes from "AppLauncherTypes" /* 11202 */;
-import AppDetailContent from "AppDetailContent" /* 13586 */;
-import useFilterAndSortToOnlyFrecentCommandsDefault from "useFilterAndSortToOnlyFrecentCommands" /* 13609 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8487 */;
+import AppLauncherTypes from "AppLauncherTypes" /* 11205 */;
+import AppDetailContent from "AppDetailContent" /* 13594 */;
+import useFilterAndSortToOnlyFrecentCommandsDefault from "useFilterAndSortToOnlyFrecentCommands" /* 13617 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

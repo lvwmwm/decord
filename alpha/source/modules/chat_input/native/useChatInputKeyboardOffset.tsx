@@ -1,10 +1,10 @@
-// Module ID: 13854
-// Function ID: 13855
+// Module ID: 13862
+// Function ID: 13863
 // Name: useChatInputKeyboardOffset
 // Dependencies: [1651, 6869, 5993, 1637, 5916, 575, 1383, 1635, 2]
 // Exports: default
 
-// Module 13854 (useChatInputKeyboardOffset)
+// Module 13862 (useChatInputKeyboardOffset)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;

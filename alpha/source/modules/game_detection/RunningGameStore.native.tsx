@@ -1,14 +1,14 @@
 // Module ID: 2148
 // Function ID: 2149
 // Name: RunningGameStore
-// Dependencies: [2149, 2168, 2172, 16466, 504, 15557, 572, 2]
+// Dependencies: [2149, 2168, 2172, 16476, 504, 15568, 572, 2]
 // Exports: gameKey, getRawOverlayGameStatus, isDetectionEnabled, maybeTransformSubgame, transformForGameSettings
 
 // Module 2148 (RunningGameStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import SocialSdkGameResolver from "SocialSdkGameResolver" /* 15557 */;
-import OverlayTypes from "OverlayTypes" /* 16466 */;
+import SocialSdkGameResolver from "SocialSdkGameResolver" /* 15568 */;
+import OverlayTypes from "OverlayTypes" /* 16476 */;
 import GameStore from "GameStore" /* 2149 */;
 import DetectableGameStore from "DetectableGameStore" /* 2168 */;
 import LibraryApplicationStore from "LibraryApplicationStore" /* 2172 */;

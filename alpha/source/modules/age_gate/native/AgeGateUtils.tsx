@@ -1,10 +1,10 @@
-// Module ID: 11557
-// Function ID: 11558
+// Module ID: 11560
+// Function ID: 11561
 // Name: age_gate/AgeGateUtils
-// Dependencies: [5262, 5330, 1392, 1071, 1383, 7898, 2]
+// Dependencies: [5262, 5330, 1392, 1071, 1383, 7899, 2]
 // Exports: shouldNSFWGateGuild
 
-// Module 11557 (age_gate/AgeGateUtils)
+// Module 11560 (age_gate/AgeGateUtils)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 let hasOwnProperty;
 let metroRequire;
 let tmp;
-const AgeRestrictedContentSettingsUtils = tmp(7898);
+const AgeRestrictedContentSettingsUtils = tmp(7899);
 ({ GuildNSFWContentLevel: hasOwnProperty, Permissions: metroRequire } = Constants);
 const result = size.fileFinishedImporting("modules/age_gate/native/AgeGateUtils.tsx");
 

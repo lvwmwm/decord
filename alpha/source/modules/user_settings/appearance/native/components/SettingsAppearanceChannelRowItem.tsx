@@ -1,14 +1,14 @@
-// Module ID: 17908
-// Function ID: 17909
+// Module ID: 17920
+// Function ID: 17921
 // Name: SettingsAppearanceChannelRowItem
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 1189, 10253, 5925, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 1189, 10256, 5925, 2]
 // Exports: default
 
-// Module 17908 (SettingsAppearanceChannelRowItem)
+// Module 17920 (SettingsAppearanceChannelRowItem)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import GroupDMAvatar from "GroupDMAvatar" /* 10253 */;
+import GroupDMAvatar from "GroupDMAvatar" /* 10256 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

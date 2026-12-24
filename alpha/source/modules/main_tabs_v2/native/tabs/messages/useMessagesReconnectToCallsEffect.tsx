@@ -1,10 +1,10 @@
-// Module ID: 18782
-// Function ID: 18783
+// Module ID: 18794
+// Function ID: 18795
 // Name: useMessagesReconnectToCallsEffect
 // Dependencies: [32, 19, 5980, 5250, 5574, 572, 2]
 // Exports: default
 
-// Module 18782 (useMessagesReconnectToCallsEffect)
+// Module 18794 (useMessagesReconnectToCallsEffect)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

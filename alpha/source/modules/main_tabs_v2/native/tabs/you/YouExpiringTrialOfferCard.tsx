@@ -1,10 +1,10 @@
-// Module ID: 20129
-// Function ID: 20130
+// Module ID: 20143
+// Function ID: 20144
 // Name: YouExpiringTrialOfferCard
-// Dependencies: [19, 17, 16149, 1071, 6207, 1394, 21, 1088, 5398, 575, 20130, 1259, 1114, 2178, 563, 6218, 6215, 20128, 2198, 5925, 2183, 7031, 1189, 8916, 5952, 7885, 2]
+// Dependencies: [19, 17, 16159, 1071, 6207, 1394, 21, 1088, 5398, 575, 20144, 1259, 1114, 2178, 563, 6218, 6215, 20142, 2198, 5925, 2183, 7031, 1189, 8918, 5952, 7886, 2]
 // Exports: default
 
-// Module 20129 (YouExpiringTrialOfferCard)
+// Module 20143 (YouExpiringTrialOfferCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
@@ -14,9 +14,9 @@ import _modDef2178 from "module_2178" /* 2178 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import ColorConstants from "ColorConstants" /* 6207 */;
 import useCountdownDefault from "useCountdown" /* 6215 */;
-import NoticeActionCreatorsDefault from "NoticeActionCreators" /* 20130 */;
+import NoticeActionCreatorsDefault from "NoticeActionCreators" /* 20144 */;
 import react from "react" /* 19 */;
-import NoticeStore from "NoticeStore" /* 16149 */;
+import NoticeStore from "NoticeStore" /* 16159 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -35,7 +35,7 @@ let obj2;
 let obj3;
 let tmp;
 const HelpdeskUtilsDefault = tmp(2198);
-const UserProfileCardDefault = tmp(7885);
+const UserProfileCardDefault = tmp(7886);
 const View = react_native.View;
 ({ AnalyticEvents: metroRequire, HelpdeskArticles: metroImportDefault, HorizontalGradient: metroImportAll, NoticeTypes: c9 } = Constants);
 const Gradients = ColorConstants.Gradients;
@@ -87,7 +87,7 @@ export default function YouExpiringTrialOfferCard(navigateToPremium) {
     }
   }
   const time = tmp7(num, closure_15);
-  const tmp4Result = tmp4(20128);
+  const tmp4Result = tmp4(20142);
   shouldShowExpiringTrialOfferCard = tmp4Result.useShouldShowExpiringTrialOfferCard();
   const items1 = [stateFromStores, shouldShowExpiringTrialOfferCard, premiumTrialOffer];
   const effect = stateFromStores.useEffect(() => {

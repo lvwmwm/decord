@@ -1,10 +1,10 @@
-// Module ID: 14837
-// Function ID: 14838
+// Module ID: 14847
+// Function ID: 14848
 // Name: useCanRaiseHand
 // Dependencies: [5330, 1082, 504, 2]
 // Exports: useCanRaiseHand
 
-// Module 14837 (useCanRaiseHand)
+// Module 14847 (useCanRaiseHand)
 import Constants from "Constants" /* 1082 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import size from "module_2" /* 2 */;

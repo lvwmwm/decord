@@ -1,15 +1,15 @@
-// Module ID: 13416
-// Function ID: 13417
+// Module ID: 13424
+// Function ID: 13425
 // Name: useLastColorwayIdByOutfitId
-// Dependencies: [32, 19, 13105, 504, 6384, 6383, 2]
+// Dependencies: [32, 19, 13113, 504, 6384, 6383, 2]
 // Exports: default
 
-// Module 13416 (useLastColorwayIdByOutfitId)
+// Module 13424 (useLastColorwayIdByOutfitId)
 import get_initialized from "get initialized" /* 504 */;
 import CheckpointTrait from "CheckpointTrait" /* 6384 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import CheckpointStore from "CheckpointStore" /* 13105 */;
+import CheckpointStore from "CheckpointStore" /* 13113 */;
 import size from "module_2" /* 2 */;
 
 let map, map1;

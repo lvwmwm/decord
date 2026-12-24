@@ -1,15 +1,15 @@
-// Module ID: 9811
-// Function ID: 9812
+// Module ID: 9814
+// Function ID: 9815
 // Name: GameDetectionReportModal
-// Dependencies: [32, 19, 17, 21, 5398, 575, 1509, 9606, 9229, 9812, 9232, 5973, 1114, 8093, 7106, 7050, 5925, 7111, 7114, 7135, 5939, 7620, 7534, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 1509, 9609, 9233, 9815, 9236, 5973, 1114, 8095, 7106, 7050, 5925, 7111, 7114, 7135, 5939, 7620, 7534, 2]
 // Exports: default
 
-// Module 9811 (GameDetectionReportModal)
+// Module 9814 (GameDetectionReportModal)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1114 */;
 import NavigatorHeader from "NavigatorHeader" /* 7050 */;
 import Navigator from "Navigator" /* 7534 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9606 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9609 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

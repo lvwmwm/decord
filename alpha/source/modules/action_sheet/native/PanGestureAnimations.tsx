@@ -1,10 +1,10 @@
-// Module ID: 14980
-// Function ID: 14981
+// Module ID: 14990
+// Function ID: 14991
 // Name: PanGestureAnimations
 // Dependencies: [1189, 5936, 5951, 1662, 7189, 2]
 // Exports: default
 
-// Module 14980 (PanGestureAnimations)
+// Module 14990 (PanGestureAnimations)
 import native from "native" /* 1189 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import spring_spring from "spring/spring" /* 5936 */;

@@ -1,11 +1,11 @@
-// Module ID: 9193
-// Function ID: 9194
+// Module ID: 9195
+// Function ID: 9196
 // Name: DiscoverFetchFailureReason
-// Dependencies: [9192, 2]
+// Dependencies: [9194, 2]
 // Exports: classifyDiscoverHttpFailure, getDiscoverFetchFailureErrorKind
 
-// Module 9193 (DiscoverFetchFailureReason)
-import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 9192 */;
+// Module 9195 (DiscoverFetchFailureReason)
+import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 9194 */;
 import size from "module_2" /* 2 */;
 
 let closure_2 = { 1: "status_1xx", 2: "status_2xx", 3: "status_3xx" };

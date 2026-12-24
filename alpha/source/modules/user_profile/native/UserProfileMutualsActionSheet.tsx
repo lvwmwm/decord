@@ -1,22 +1,22 @@
-// Module ID: 14053
-// Function ID: 14054
+// Module ID: 14061
+// Function ID: 14062
 // Name: UserProfileMutualsActionSheet
-// Dependencies: [19, 17, 5786, 8979, 21, 5398, 575, 10132, 504, 7022, 1189, 6021, 10826, 6873, 5925, 9066, 12320, 9479, 12321, 14054, 14048, 12322, 14049, 1114, 11270, 14058, 2]
+// Dependencies: [19, 17, 5786, 8981, 21, 5398, 575, 10135, 504, 7022, 1189, 6021, 10829, 6873, 5925, 9068, 12326, 9482, 12327, 14062, 14056, 12328, 14057, 1114, 11273, 14066, 2]
 // Exports: default
 
-// Module 14053 (UserProfileMutualsActionSheet)
+// Module 14061 (UserProfileMutualsActionSheet)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
 import GuildIcon from "GuildIcon" /* 6873 */;
 import TableRow2 from "TableRow" /* 7022 */;
-import Constants from "Constants" /* 8979 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9066 */;
-import ActivityStatusDefault from "ActivityStatus" /* 10826 */;
-import useUserProfileMutualsDefault from "useUserProfileMutuals" /* 12320 */;
-import getMutualFriendsLabelDefault from "getMutualFriendsLabel" /* 12321 */;
-import getMutualGuildsLabelDefault from "getMutualGuildsLabel" /* 12322 */;
-import UserProfileStackedActionSheetDefault from "UserProfileStackedActionSheet" /* 14048 */;
+import Constants from "Constants" /* 8981 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9068 */;
+import ActivityStatusDefault from "ActivityStatus" /* 10829 */;
+import useUserProfileMutualsDefault from "useUserProfileMutuals" /* 12326 */;
+import getMutualFriendsLabelDefault from "getMutualFriendsLabel" /* 12327 */;
+import getMutualGuildsLabelDefault from "getMutualGuildsLabel" /* 12328 */;
+import UserProfileStackedActionSheetDefault from "UserProfileStackedActionSheet" /* 14056 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import PresenceStore from "PresenceStore" /* 5786 */;
@@ -49,7 +49,7 @@ function MutualFriendRow(mutualFriend) {
   const guildId = mutualFriend.guildId;
   ({ onPress, start, end } = mutualFriend);
   const tmp = closure_9();
-  let obj = user(10132);
+  let obj = user(10135);
   const avatarDecoration = obj.useAvatarDecoration(user);
   const items = [PresenceStore];
   const obj2 = user(504);
@@ -156,8 +156,8 @@ export default function UserProfileMutualsActionSheet(user) {
   useUserProfileMutualsDefault(user);
   let obj = { pageWidth: num, defaultIndex: num2, items };
   num2 = 0;
-  const useSegmentedControlState = user(9479).useSegmentedControlState;
-  user(9479);
+  const useSegmentedControlState = user(9482).useSegmentedControlState;
+  user(9482);
   if (section === UserProfileSections.MUTUAL_GUILDS) {
     num2 = 1;
   }
@@ -172,7 +172,7 @@ export default function UserProfileMutualsActionSheet(user) {
     tmp11 = closure_7(closure_3, obj3);
     tmp10 = closure_7;
   } else if (0 === mutualFriends.length) {
-    const obj4 = { style: tmp.emptyState, children: closure_7(user(14054).NoMutualFriends, {}) };
+    const obj4 = { style: tmp.emptyState, children: closure_7(user(14062).NoMutualFriends, {}) };
     tmp11 = closure_7(closure_3, obj4);
     tmp10 = closure_7;
   } else {
@@ -196,7 +196,7 @@ export default function UserProfileMutualsActionSheet(user) {
           return closure_1_7(MutualFriendRow, obj);
         }
     };
-    tmp11 = closure_7(tmp6(14048).UserProfileStackedActionSheetList, obj5);
+    tmp11 = closure_7(tmp6(14056).UserProfileStackedActionSheetList, obj5);
   }
   items = [obj2, ];
   let length1;
@@ -209,7 +209,7 @@ export default function UserProfileMutualsActionSheet(user) {
     const obj7 = { style: tmp.loadingState, children: tmp10(closure_4, {}) };
     tmp10Result = tmp10(closure_3, obj7);
   } else if (0 === mutualGuilds.length) {
-    const obj8 = { style: tmp.emptyState, children: tmp10(user(14049).NoMutualServers, {}) };
+    const obj8 = { style: tmp.emptyState, children: tmp10(user(14057).NoMutualServers, {}) };
     tmp10Result = tmp10(closure_3, obj8);
   } else {
     const obj9 = {
@@ -231,7 +231,7 @@ export default function UserProfileMutualsActionSheet(user) {
           return closure_1_7(MutualGuildRow, obj);
         }
     };
-    tmp10Result = tmp10(tmp6(14048).UserProfileStackedActionSheetList, obj9);
+    tmp10Result = tmp10(tmp6(14056).UserProfileStackedActionSheetList, obj9);
   }
   items[1] = obj6;
   const segmentedControlState = useSegmentedControlState(obj);
@@ -240,9 +240,9 @@ export default function UserProfileMutualsActionSheet(user) {
   intl = tmp6(1114).intl;
   obj11 = { style: tmp.container, ref, onLayout, children: items1 };
   items1 = [, ];
-  const obj12 = { children: tmp10(user(11270).Tabs, { state: segmentedControlState }) };
+  const obj12 = { children: tmp10(user(11273).Tabs, { state: segmentedControlState }) };
   items1[0] = tmp10(closure_3, obj12);
-  items1[1] = tmp10(user(14058).SegmentedControlPages, { state: segmentedControlState, bounces: false });
+  items1[1] = tmp10(user(14066).SegmentedControlPages, { state: segmentedControlState, bounces: false });
   return tmp10(tmp2Result4, obj10);
 };
 export { MutualGuildRow };

@@ -1,10 +1,10 @@
-// Module ID: 7905
-// Function ID: 7906
+// Module ID: 7906
+// Function ID: 7907
 // Name: useAppChannelApplication
 // Dependencies: [1071, 7835, 2]
 // Exports: useAppChannelApplication
 
-// Module 7905 (useAppChannelApplication)
+// Module 7906 (useAppChannelApplication)
 import Constants from "Constants" /* 1071 */;
 import ApplicationActionCreators from "ApplicationActionCreators" /* 7835 */;
 import size from "module_2" /* 2 */;

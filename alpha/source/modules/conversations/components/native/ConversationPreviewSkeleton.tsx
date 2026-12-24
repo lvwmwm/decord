@@ -1,10 +1,10 @@
-// Module ID: 12495
-// Function ID: 12496
+// Module ID: 12501
+// Function ID: 12502
 // Name: ConversationPreviewSkeleton
 // Dependencies: [19, 17, 5971, 21, 5398, 575, 1662, 5951, 2]
 // Exports: default
 
-// Module 12495 (ConversationPreviewSkeleton)
+// Module 12501 (ConversationPreviewSkeleton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;

@@ -1,13 +1,13 @@
-// Module ID: 19279
-// Function ID: 19280
+// Module ID: 19298
+// Function ID: 19299
 // Name: trackSoundPreviewed
-// Dependencies: [1392, 1071, 1259, 14869, 2]
+// Dependencies: [1392, 1071, 1259, 14879, 2]
 // Exports: default
 
-// Module 19279 (trackSoundPreviewed)
+// Module 19298 (trackSoundPreviewed)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import SoundboardUtils from "SoundboardUtils" /* 14869 */;
+import SoundboardUtils from "SoundboardUtils" /* 14879 */;
 import UserStore from "UserStore" /* 1392 */;
 import size from "module_2" /* 2 */;
 

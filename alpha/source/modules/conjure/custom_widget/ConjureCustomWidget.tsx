@@ -1,11 +1,12 @@
-// Module ID: 16367
-// Function ID: 16368
+// Module ID: 16377
+// Function ID: 16378
 // Name: ConjureCustomWidget
-// Dependencies: [5262, 504, 1456, 7904, 2]
+// Dependencies: [5262, 504, 1456, 7905, 15565, 2]
 // Exports: composeConjureCustomWidgetPrompt, useCanConjureCustomWidget
 
-// Module 16367 (ConjureCustomWidget)
-import ConjureUtils from "ConjureUtils" /* 7904 */;
+// Module 16377 (ConjureCustomWidget)
+import ConjureUtils from "ConjureUtils" /* 7905 */;
+import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15565 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import size from "module_2" /* 2 */;
 
@@ -36,6 +37,8 @@ export function useCanConjureCustomWidget(ConjureCustomWidgetAddOption_str, arg1
   }, items1);
 }
 export function composeConjureCustomWidgetPrompt(trimmed) {
-  const items = ["Build a profile card (an application profile widget) for my Discord profile.", "Read the data from the public source below \u2014 it must be reachable without a login.", "Recommend which fields the card should show and ask me to confirm or edit them before you build.", "", trimmed];
+  const obj = conjureLinkEmbeds;
+  const items = ["Build a profile widget for my Discord profile.", ...obj.conjureLinkUrls(trimmed).length > 0 ? ["Read the data from the public source below \u2014 it must be reachable without a login."] : [], "Recommend which fields the widget should show and ask me to confirm or edit them before you build.", "", trimmed];
+  obj.conjureLinkUrls(trimmed).length > 0 ? ["Read the data from the public source below \u2014 it must be reachable without a login."] : [];
   return items.join("\n");
 }

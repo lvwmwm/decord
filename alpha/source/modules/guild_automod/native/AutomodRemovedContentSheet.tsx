@@ -1,17 +1,17 @@
-// Module ID: 20672
-// Function ID: 20673
+// Module ID: 20687
+// Function ID: 20688
 // Name: AutomodRemovedContentSheet
-// Dependencies: [19, 17, 1071, 21, 8588, 5398, 575, 1114, 6335, 7876, 7817, 10255, 5925, 2]
+// Dependencies: [19, 17, 1071, 21, 8590, 5398, 575, 1114, 6335, 7876, 7817, 10258, 5925, 2]
 // Exports: default
 
-// Module 20672 (AutomodRemovedContentSheet)
+// Module 20687 (AutomodRemovedContentSheet)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6335 */;
-import RowGeneratorDefault from "RowGenerator" /* 8588 */;
-import ChatItemDefault from "ChatItem" /* 10255 */;
+import RowGeneratorDefault from "RowGenerator" /* 8590 */;
+import ChatItemDefault from "ChatItem" /* 10258 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

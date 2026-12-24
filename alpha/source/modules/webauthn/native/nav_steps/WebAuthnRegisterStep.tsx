@@ -1,10 +1,10 @@
-// Module ID: 17284
-// Function ID: 17285
+// Module ID: 17296
+// Function ID: 17297
 // Name: WebAuthnRegisterStep
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 7495, 1114, 1189, 1509, 1383, 17285, 7790, 17286, 5925, 6257, 5939, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 7495, 1114, 1189, 1509, 1383, 17297, 7790, 17298, 5925, 6257, 5939, 2]
 // Exports: default
 
-// Module 17284 (WebAuthnRegisterStep)
+// Module 17296 (WebAuthnRegisterStep)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
@@ -107,13 +107,13 @@ export default function WebAuthnRegisterStep() {
   let closure_5 = obj2.useMemo(() => obj4[first], items1);
   const items2 = [onRegisterSuccess, tmp11, tmp8];
   let closure_6 = obj2.useMemo(() => ({ onRegisterSuccess, setError: dependencyMap, setRegistering: importDefault }), items2);
-  const tmpResult = navigation(17285);
+  const tmpResult = navigation(17297);
   const announceError = tmpResult.useAnnounceError(tmp10);
   obj4 = { contentContainerStyle: tmp4.scrollContent, alwaysBounceVertical: false, children: closure_9(SafeAreaPaddingView, rect) };
   rect = { bottom: true, left: true, right: true, style: tmp4.flexContainer, children: items4 };
   const obj5 = { style: tmp4.centerFlex, children: items3 };
   SafeAreaPaddingView = tmp(7790).SafeAreaPaddingView;
-  items3 = [closure_8(navigation(17286).KeyImage, {}), , ];
+  items3 = [closure_8(navigation(17298).KeyImage, {}), , ];
   const obj6 = { style: tmp4.margin, variant: "body-md/normal", children: stringResult };
   const Text = tmp(5925).Text;
   const intl = tmp(1114).intl;

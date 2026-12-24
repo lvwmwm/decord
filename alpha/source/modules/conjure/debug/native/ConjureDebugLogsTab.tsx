@@ -1,18 +1,18 @@
-// Module ID: 19873
-// Function ID: 19874
+// Module ID: 19887
+// Function ID: 19888
 // Name: ConjureDebugLogsTab
-// Dependencies: [32, 19, 17, 8042, 21, 5398, 575, 19874, 13420, 7887, 5925, 19863, 1114, 4499, 7031, 7024, 1637, 504, 9479, 19875, 9480, 7586, 19877, 19878, 7792, 2]
+// Dependencies: [32, 19, 17, 8044, 21, 5398, 575, 19888, 13428, 7888, 5925, 19877, 1114, 4499, 7031, 7024, 1637, 504, 9482, 19889, 9483, 7586, 19891, 19892, 7792, 2]
 // Exports: default
 
-// Module 19873 (ConjureDebugLogsTab)
+// Module 19887 (ConjureDebugLogsTab)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureDebugJson from "ConjureDebugJson" /* 19874 */;
-import ConjureDebugLabels from "ConjureDebugLabels" /* 19875 */;
+import ConjureDebugJson from "ConjureDebugJson" /* 19888 */;
+import ConjureDebugLabels from "ConjureDebugLabels" /* 19889 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import ConjureDebugLogStore from "ConjureDebugLogStore" /* 8042 */;
+import ConjureDebugLogStore from "ConjureDebugLogStore" /* 8044 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -68,16 +68,16 @@ let closure_11 = react.memo(function LogRow(entry) {
     str = "text-feedback-critical";
   }
   if (expanded) {
-    ChevronSmallRightIcon = tmp3(13420).ChevronSmallDownIcon;
+    ChevronSmallRightIcon = tmp3(13428).ChevronSmallDownIcon;
     tmp6 = tmp3;
   } else {
-    ChevronSmallRightIcon = tmp3(7887).ChevronSmallRightIcon;
+    ChevronSmallRightIcon = tmp3(7888).ChevronSmallRightIcon;
     tmp6 = tmp3;
   }
   let obj = { style: tmp.row, children: items2 };
   const obj2 = { style: tmp.rowHead, children: items1 };
   const Text = tmp6(5925).Text;
-  const tmp6Result = tmp6(19863);
+  const tmp6Result = tmp6(19877);
   let ts = tmp6Result.formatClockTime(entry.ts);
   if (ts == null) {
     ts = entry.ts;

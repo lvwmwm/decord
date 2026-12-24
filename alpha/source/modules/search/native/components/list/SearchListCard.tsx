@@ -1,10 +1,10 @@
-// Module ID: 19969
-// Function ID: 19970
+// Module ID: 19983
+// Function ID: 19984
 // Name: SearchListCard
-// Dependencies: [19, 17, 21, 5398, 575, 1189, 5925, 5598, 6022, 10253, 6978, 1114, 6920, 7024, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 1189, 5925, 5598, 6022, 10256, 6978, 1114, 6920, 7024, 2]
 // Exports: SearchListCardContainer, SearchListCardContent, SearchListCardFooter, SearchListCardThumbnail
 
-// Module 19969 (SearchListCard)
+// Module 19983 (SearchListCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -26,7 +26,7 @@ let obj2;
 let obj3;
 let obj4;
 let tmp2;
-const GroupDMAvatarDefault = tmp2(10253);
+const GroupDMAvatarDefault = tmp2(10256);
 class SearchListContentAuthor {
   constructor(author) {
     let items;

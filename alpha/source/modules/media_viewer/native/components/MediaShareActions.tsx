@@ -1,12 +1,12 @@
-// Module ID: 9174
-// Function ID: 9175
+// Module ID: 9176
+// Function ID: 9177
 // Name: MediaShareActions
-// Dependencies: [19, 9175, 5250, 6333, 9205, 1071, 6728, 21, 563, 8851, 8875, 5834, 9109, 6018, 9206, 9105, 7868, 6115, 8154, 6113, 9215, 5965, 5547, 12567, 2128, 12552, 9210, 6136, 1114, 9278, 12868, 6130, 15154, 12051, 6971, 7876, 7878, 2]
+// Dependencies: [5, 19, 9177, 5250, 6333, 9207, 1071, 6728, 21, 563, 8853, 8877, 5834, 9111, 6018, 9208, 9107, 6115, 1114, 9211, 7868, 8156, 6113, 9219, 5965, 5547, 12573, 2128, 12558, 9214, 6136, 6134, 9281, 12876, 6130, 15164, 12055, 6971, 7876, 7878, 2]
 // Exports: default
 
-// Module 9174 (MediaShareActions)
+// Module 9176 (MediaShareActions)
 import Fragment from "Fragment" /* 21 */;
-import intl8 from "intl" /* 1114 */;
+import intl9 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import useChatLayout from "useChatLayout" /* 5547 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
@@ -14,54 +14,63 @@ import transitionToChannel from "transitionToChannel" /* 5965 */;
 import MediaFormatTesters from "MediaFormatTesters" /* 6018 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
 import LinkIcon from "LinkIcon" /* 6130 */;
+import CopyIcon from "CopyIcon" /* 6134 */;
 import DownloadIcon from "DownloadIcon" /* 6136 */;
 import ExplicitMediaRedactionConstants from "ExplicitMediaRedactionConstants" /* 6728 */;
 import ImageWarningIcon from "ImageWarningIcon" /* 6971 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
 import ActionSheet2 from "ActionSheet" /* 7876 */;
 import ActionSheetRow2 from "ActionSheetRow" /* 7878 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8154 */;
-import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 9105 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 9109 */;
-import showShareActionSheet from "showShareActionSheet" /* 9206 */;
-import ForwardModalUtils from "ForwardModalUtils" /* 9215 */;
-import ForwardingIconDefault from "ForwardingIcon" /* 9278 */;
-import ChatArrowRightIcon from "ChatArrowRightIcon" /* 12051 */;
-import ShareIcon from "ShareIcon" /* 12868 */;
-import WindowLaunchIcon from "WindowLaunchIcon" /* 15154 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8156 */;
+import MediaViewerAnalyticsManager from "MediaViewerAnalyticsManager" /* 9107 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 9111 */;
+import showShareActionSheet from "showShareActionSheet" /* 9211 */;
+import ForwardModalUtils from "ForwardModalUtils" /* 9219 */;
+import ForwardingIconDefault from "ForwardingIcon" /* 9281 */;
+import ChatArrowRightIcon from "ChatArrowRightIcon" /* 12055 */;
+import ShareIcon from "ShareIcon" /* 12876 */;
+import WindowLaunchIcon from "WindowLaunchIcon" /* 15164 */;
+import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import ICYMIStore from "ICYMIStore" /* 9175 */;
+import ICYMIStore from "ICYMIStore" /* 9177 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6333 */;
-import MessagePreviewStore from "MessagePreviewStore" /* 9205 */;
+import MessagePreviewStore from "MessagePreviewStore" /* 9207 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
+let c3;
+
 let c10;
 let c9;
-let metroImportAll;
+let unpackModuleId;
 function useMediaShareActions(source) {
   source = source.source;
   let disableDownload = source.disableDownload;
-  const shareable = source.shareable;
-  let obscure;
+  let shareable = source.shareable;
+  let stateFromStores;
   let action;
+  let sourceURI;
+  let callback1;
   let callback2;
+  let uri;
   let callback3;
   let callback4;
   let callback5;
   let callback6;
+  let callback7;
   let canForwardMessage;
   let videoSourceType;
   let mobileMediaViewerShareExperimentEnabled;
+  let prop;
   const channelId = source.channelId;
   const messageId = source.messageId;
   let tmp = source;
   let tmp2 = shareable;
-  let obj = source(shareable[8]);
-  let items = [obscure, messageId, action];
+  let obj = source(shareable[9]);
+  let items = [action, stateFromStores, sourceURI];
   let items1 = [channelId, messageId];
-  const stateFromStores = obj.useStateFromStores(items, () => {
+  stateFromStores = obj.useStateFromStores(items, () => {
     let tmp2 = null;
     if (null != channelId) {
       tmp2 = null;
@@ -78,41 +87,125 @@ function useMediaShareActions(source) {
     }
     return tmp2;
   }, items1);
-  let obj2 = source(shareable[9]);
+  let obj2 = source(shareable[10]);
   let result = obj2.shouldAgeVerifyForExplicitMedia();
-  let obj3 = source(shareable[10]);
-  obscure = obj3.getAttachmentObscurityProps({ attachment: source, shouldObscureSpoiler: true, enabledContentHarmTypeFlags: 0, shouldAgeVerify: result }).obscure;
-  let obj4 = channelId;
+  let obj3 = source(shareable[11]);
+  const obscure = obj3.getAttachmentObscurityProps({ attachment: source, shouldObscureSpoiler: true, enabledContentHarmTypeFlags: 0, shouldAgeVerify: result }).obscure;
+  let obj4 = messageId;
   const items2 = [source];
-  action = channelId.useCallback(() => {
+  action = messageId.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     obj.hideActionSheet();
     if (null != source.videoURI) {
-      const obj8 = { uri: source.videoURI, mediaType: callback2.VIDEO, contentType: null, fileSize: null };
+      const obj8 = { uri: source.videoURI, mediaType: unpackModuleId.VIDEO, contentType: null, fileSize: null };
       ({ contentType: obj3.contentType, size: obj3.fileSize } = source);
       const obj2 = MediaSourceUtil;
       const result = obj2.downloadMediaAssetWithContentType(obj8);
     } else if (null != source.sourceURI) {
       const obj4 = MediaFormatTesters;
-      const result1 = obj4.urlMatchesFileExtension(tmp3.sourceURI, React4);
-      const obj9 = { uri: source.sourceURI, mediaType: result1 ? callback2.GIF : callback2.IMAGE, contentType: null, fileSize: null };
+      const result1 = obj4.urlMatchesFileExtension(tmp3.sourceURI, authStore);
+      const obj9 = { uri: source.sourceURI, mediaType: result1 ? unpackModuleId.GIF : unpackModuleId.IMAGE, contentType: null, fileSize: null };
       ({ contentType: obj6.contentType, size: obj6.fileSize } = source);
       const obj5 = MediaSourceUtil;
       const result2 = obj5.downloadMediaAssetWithContentType(obj9);
     }
   }, items2);
-  const items3 = [source];
-  const callback1 = channelId.useCallback(() => {
+  sourceURI = undefined;
+  if (null == source.videoURI) {
+    if (null == source.embedURI) {
+      sourceURI = source.sourceURI;
+    }
+  }
+  const items3 = [sourceURI];
+  callback1 = obj4.useCallback(channelId(function*(arg0, value) {
+    let c2;
+    let closure_0;
+    let obj6;
+    let v1;
+    if (c3 === 2) {
+      c3 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp3 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        const obj2 = { value, done: true };
+        return obj2;
+      } else {
+        return { value: "JSON", done: null };
+      }
+    } else {
+      try {
+        c3 = 2;
+        if (0 === disableDownload) {
+          if (arg0 === 1) {
+            c3 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c3 = 3;
+            const obj3 = { value, done: true };
+            return obj3;
+          } else {
+            const obj5 = disableDownload(shareable[12]);
+            obj5.hideActionSheet();
+            if (null != sourceURI) {
+              shareable = 1;
+              disableDownload = 2;
+              c3 = 1;
+              const obj4 = { value: obj6.copyImageToClipboard(sourceURI), done: false };
+              obj6 = tmp(shareable[15]);
+              return obj4;
+            }
+          }
+        } else if (1 === tmp4) {
+          shareable = 0;
+          const presentFailedToast = tmp(shareable[17]).presentFailedToast;
+          const tmp16 = tmp(shareable[17]);
+          const intl = tmp(shareable[18]).intl;
+          presentFailedToast(intl.string(tmp(shareable[18]).t.PTPbjx));
+          const MediaViewerAnalytics2 = tmp(shareable[16]).MediaViewerAnalytics;
+          const obj7 = { url: closure_128_8, success: false };
+          const result = MediaViewerAnalytics2.trackMediaViewerImageCopied(obj7);
+        } else if (arg0 === 1) {
+          c3 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          shareable = 0;
+          c3 = 3;
+          const obj8 = { value, done: true };
+          return obj8;
+        } else {
+          const obj = tmp(shareable[15]);
+          obj.presentImageCopied();
+          const MediaViewerAnalytics = tmp(shareable[16]).MediaViewerAnalytics;
+          const obj9 = { url: closure_128_8, success: true };
+          const result1 = MediaViewerAnalytics.trackMediaViewerImageCopied(obj9);
+          shareable = 0;
+        }
+        c3 = 3;
+        return { value: "JSON", done: null };
+      } catch (tmp33) {
+        if (0 === shareable) {
+          c3 = 3;
+          throw tmp33;
+        } else {
+          disableDownload = 1;
+        }
+      }
+    }
+  }), items3);
+  const items4 = [source];
+  callback2 = obj4.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     obj.hideActionSheet();
     const obj2 = showShareActionSheet;
     const obj3 = { source };
-    obj2.showShareActionSheet(obj3, metroImportAll.MEDIA_VIEWER);
+    obj2.showShareActionSheet(obj3, callback1.MEDIA_VIEWER);
     const MediaViewerAnalytics = MediaViewerAnalyticsManager.MediaViewerAnalytics;
     const obj4 = { fileSize: source.size, mimeType: source.contentType };
     const result = MediaViewerAnalytics.trackMediaViewerShareButtonTapped(obj4);
-  }, items3);
-  let uri = source.shareURI;
+  }, items4);
+  uri = source.shareURI;
   if (uri == null) {
     uri = source.videoURI;
   }
@@ -122,8 +215,8 @@ function useMediaShareActions(source) {
   if (uri == null) {
     uri = source.uri;
   }
-  const items4 = [uri];
-  callback2 = obj4.useCallback(() => {
+  const items5 = [uri];
+  callback3 = obj4.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     obj.hideActionSheet();
     const obj2 = ClipboardUtils;
@@ -133,26 +226,25 @@ function useMediaShareActions(source) {
     const MediaViewerAnalytics = MediaViewerAnalyticsManager.MediaViewerAnalytics;
     const obj4 = { href: uri, success: true };
     const result = MediaViewerAnalytics.trackMediaViewerLinkCopied(obj4);
-  }, items4);
-  const items5 = [source];
-  callback3 = obj4.useCallback(() => {
-    let sourceURI;
+  }, items5);
+  const items6 = [source];
+  callback4 = obj4.useCallback(() => {
     let obj = ActionSheetActionCreatorsDefault;
     obj.hideActionSheet();
     if (null != source.sourceURI) {
       const obj3 = {
         href: tmp3.sourceURI,
         onConfirm() {
-            const obj = disableDownload(shareable[19]);
+            const obj = disableDownload(shareable[22]);
             obj.openURL(sourceURI.sourceURI);
           }
       };
       const obj2 = MaskedLinkUtils;
       obj2.handleClick(obj3);
     }
-  }, items5);
-  const items6 = [stateFromStores, source];
-  callback4 = obj4.useCallback(() => {
+  }, items6);
+  const items7 = [stateFromStores, source];
+  callback5 = obj4.useCallback(() => {
     let items;
     let items1;
     let obj4;
@@ -177,9 +269,9 @@ function useMediaShareActions(source) {
         obj2.openForwardModal(obj6);
       }
     }
-  }, items6);
-  const items7 = [source];
-  callback5 = obj4.useCallback(() => {
+  }, items7);
+  const items8 = [source];
+  callback6 = obj4.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     obj.hideActionSheet();
     const tmp4 = null != ChannelStore.getChannel(source.channelId) && null != source.channelId && null != source.messageId;
@@ -192,9 +284,9 @@ function useMediaShareActions(source) {
       const obj3 = { navigationReplace: !isChatLockedOpen };
       transitionToMessage(channelId, messageId, obj3);
     }
-  }, items7);
-  const items8 = [source];
-  callback6 = obj4.useCallback(() => {
+  }, items8);
+  const items9 = [source];
+  callback7 = obj4.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     obj.hideActionSheet();
     const attachmentId = source.attachmentId;
@@ -204,24 +296,31 @@ function useMediaShareActions(source) {
       const obj2 = { messageId: null, channelId: null, attachmentId };
       ({ messageId: obj3.messageId, channelId: obj3.channelId } = source);
       const tmpResult = ActionSheetActionCreatorsDefault;
-      tmpResult.openLazy(asyncRequire(12567, tmp2.paths), closure_11, obj2);
+      tmpResult.openLazy(asyncRequire(12573, tmp2.paths), closure_12, obj2);
     }
-  }, items8);
-  let tmpResult = tmp(tmp2[25]);
+  }, items9);
+  let tmpResult = tmp(tmp2[28]);
   canForwardMessage = tmpResult.useCanForwardMessage(stateFromStores);
   if (canForwardMessage) {
-    let tmp13 = null != source.attachmentId;
-    if (!tmp13) {
-      tmp13 = "embed" === source.accessoryType;
+    let tmp15 = null != source.attachmentId;
+    if (!tmp15) {
+      tmp15 = "embed" === source.accessoryType;
     }
-    canForwardMessage = tmp13;
+    canForwardMessage = tmp15;
   }
-  const tmpResult3 = tmp(tmp2[12]);
+  const tmpResult3 = tmp(tmp2[13]);
   videoSourceType = tmpResult3.getVideoSourceType(source);
-  const tmpResult4 = tmp(tmp2[26]);
+  const tmpResult4 = tmp(tmp2[29]);
   mobileMediaViewerShareExperimentEnabled = tmpResult4.useMobileMediaViewerShareExperimentEnabled("mediaViewerCopyLink");
-  const items9 = [mobileMediaViewerShareExperimentEnabled, disableDownload, callback2, callback4, callback5, callback3, callback6, action, callback1, obscure, shareable, canForwardMessage, videoSourceType, , , ];
-  ({ channelId: arr10[13], messageId: arr10[14], disableDownload: arr10[15] } = source);
+  if (null != sourceURI) {
+    prop = tmp(tmp2[18]).t["S/xNKV"];
+  } else if (null != source.videoURI) {
+    prop = tmp(tmp2[18]).t.JVuuz3;
+  } else {
+    prop = tmp(tmp2[18]).t["R3BPH+"];
+  }
+  const items10 = [mobileMediaViewerShareExperimentEnabled, disableDownload, callback1, callback3, callback5, callback6, callback4, callback7, action, callback2, sourceURI, obscure, prop, shareable, canForwardMessage, videoSourceType, , , ];
+  ({ channelId: arr11[16], messageId: arr11[17], disableDownload: arr11[18] } = source);
   return obj4.useMemo(() => {
     let intl;
     let intl2;
@@ -230,60 +329,67 @@ function useMediaShareActions(source) {
     let intl5;
     let intl6;
     let intl7;
+    let intl8;
     disableDownload = true === disableDownload || videoSourceType === MediaSourceUtil.VideoSourceType.WEB_FILE_IFRAME || source.disableDownload;
     const items = [];
     if (!disableDownload) {
       const push = items.push;
-      const obj = { IconComponent: DownloadIcon.DownloadIcon, label: intl.string(intl8.t["R3BPH+"]), action };
-      intl = intl8.intl;
+      const obj = { IconComponent: DownloadIcon.DownloadIcon, label: intl.string(prop), action };
+      intl = intl9.intl;
       push(obj);
+      if (null != sourceURI) {
+        const push2 = items.push;
+        const obj2 = { IconComponent: CopyIcon.CopyIcon, label: intl2.string(intl9.t.tvUqWn), action: callback1 };
+        intl2 = intl9.intl;
+        push2(obj2);
+      }
     }
-    const tmp13 = canForwardMessage;
-    if (tmp13) {
-      const push2 = items.push;
-      const obj2 = { IconComponent: ForwardingIconDefault, label: intl2.string(intl8.t.I3ltXO), action: callback4 };
-      intl2 = intl8.intl;
-      push2(obj2);
-    }
-    let tmp22 = shareable;
+    const tmp22 = canForwardMessage;
     if (tmp22) {
       const push3 = items.push;
-      const obj3 = { IconComponent: ShareIcon.ShareIcon, label: intl3.string(intl8.t.RDE0Sc), action: callback1 };
-      intl3 = intl8.intl;
+      const obj3 = { IconComponent: ForwardingIconDefault, label: intl3.string(intl9.t.I3ltXO), action: callback5 };
+      intl3 = intl9.intl;
       push3(obj3);
     }
-    if (tmp22) {
-      tmp22 = mobileMediaViewerShareExperimentEnabled;
-    }
-    if (tmp22) {
+    let tmp31 = shareable;
+    if (tmp31) {
       const push4 = items.push;
-      const obj4 = { IconComponent: LinkIcon.LinkIcon, label: intl4.string(intl8.t["92CPQ+"]), action: callback2 };
-      intl4 = intl8.intl;
+      const obj4 = { IconComponent: ShareIcon.ShareIcon, label: intl4.string(intl9.t.RDE0Sc), action: callback2 };
+      intl4 = intl9.intl;
       push4(obj4);
     }
-    const push5 = items.push;
-    const obj5 = { IconComponent: WindowLaunchIcon.WindowLaunchIcon, label: intl5.string(intl8.t.q5jLJB), action: callback3 };
-    intl5 = intl8.intl;
-    push5(obj5);
-    const tmp40 = null != source.channelId && null != source.messageId;
-    if (tmp40) {
-      const push6 = items.push;
-      const obj6 = { IconComponent: ChatArrowRightIcon.ChatArrowRightIcon, label: intl6.string(intl8.t["+TSRGD"]), action: callback5 };
-      intl6 = intl8.intl;
-      push6(obj6);
+    if (tmp31) {
+      tmp31 = mobileMediaViewerShareExperimentEnabled;
     }
-    const tmp49 = obscure;
+    if (tmp31) {
+      const push5 = items.push;
+      const obj5 = { IconComponent: LinkIcon.LinkIcon, label: intl5.string(intl9.t["92CPQ+"]), action: callback3 };
+      intl5 = intl9.intl;
+      push5(obj5);
+    }
+    const push6 = items.push;
+    const obj6 = { IconComponent: WindowLaunchIcon.WindowLaunchIcon, label: intl6.string(intl9.t.q5jLJB), action: callback4 };
+    intl6 = intl9.intl;
+    push6(obj6);
+    const tmp49 = null != source.channelId && null != source.messageId;
     if (tmp49) {
       const push7 = items.push;
-      const obj7 = { IconComponent: ImageWarningIcon.ImageWarningIcon, label: intl7.string(intl8.t.ZH7P2h), action: callback6 };
-      intl7 = intl8.intl;
+      const obj7 = { IconComponent: ChatArrowRightIcon.ChatArrowRightIcon, label: intl7.string(intl9.t["+TSRGD"]), action: callback6 };
+      intl7 = intl9.intl;
       push7(obj7);
     }
+    const tmp58 = obscure;
+    if (tmp58) {
+      const push8 = items.push;
+      const obj8 = { IconComponent: ImageWarningIcon.ImageWarningIcon, label: intl8.string(intl9.t.ZH7P2h), action: callback7 };
+      intl8 = intl9.intl;
+      push8(obj8);
+    }
     return items;
-  }, items9);
+  }, items10);
 }
-({ AnalyticsSections: metroImportAll, GIF_RE_IOS: c9, MediaType: c10 } = Constants);
-let closure_11 = ExplicitMediaRedactionConstants.EXPLICIT_MEDIA_FALSE_POSITIVE_ACTION_SHEET_KEY;
+({ AnalyticsSections: c9, GIF_RE_IOS: c10, MediaType: unpackModuleId } = Constants);
+let closure_12 = ExplicitMediaRedactionConstants.EXPLICIT_MEDIA_FALSE_POSITIVE_ACTION_SHEET_KEY;
 const jsx = Fragment.jsx;
 let result = size.fileFinishedImporting("modules/media_viewer/native/components/MediaShareActions.tsx");
 

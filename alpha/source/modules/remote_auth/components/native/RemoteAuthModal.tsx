@@ -1,10 +1,10 @@
-// Module ID: 15677
-// Function ID: 15678
+// Module ID: 15688
+// Function ID: 15689
 // Name: RemoteAuthModal
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 1637, 14200, 6859, 6121, 15676, 1662, 1289, 12, 15678, 5925, 1114, 1189, 6257, 5939, 5973, 15682, 6867, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 575, 1637, 14208, 6859, 6121, 15687, 1662, 1289, 12, 15689, 5925, 1114, 1189, 6257, 5939, 5973, 15693, 6867, 2]
 // Exports: default
 
-// Module 15677 (RemoteAuthModal)
+// Module 15688 (RemoteAuthModal)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -21,10 +21,10 @@ import FastImageDefault from "FastImage" /* 6121 */;
 import ButtonGroup2 from "ButtonGroup" /* 6257 */;
 import AuthBackgroundArtDefault from "AuthBackgroundArt" /* 6859 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6867 */;
-import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 14200 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15676 */;
-import QrLoginSpotIllustration from "QrLoginSpotIllustration" /* 15678 */;
-import QrSuccessSpotIllustration from "QrSuccessSpotIllustration" /* 15682 */;
+import useEaseInEaseOutLayoutAnimationsDefault from "useEaseInEaseOutLayoutAnimations" /* 14208 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15687 */;
+import QrLoginSpotIllustration from "QrLoginSpotIllustration" /* 15689 */;
+import QrSuccessSpotIllustration from "QrSuccessSpotIllustration" /* 15693 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

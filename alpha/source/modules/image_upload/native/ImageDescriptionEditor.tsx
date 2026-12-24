@@ -1,13 +1,13 @@
-// Module ID: 11951
-// Function ID: 11952
+// Module ID: 11954
+// Function ID: 11955
 // Name: ImageDescriptionEditor
-// Dependencies: [32, 19, 17, 11952, 21, 5398, 575, 1503, 1509, 7518, 11953, 9282, 1114, 7620, 10888, 2]
+// Dependencies: [32, 19, 17, 11955, 21, 5398, 575, 1503, 1509, 7518, 11956, 9285, 1114, 7620, 10891, 2]
 // Exports: ImageDescriptionModal
 
-// Module 11951 (ImageDescriptionEditor)
+// Module 11954 (ImageDescriptionEditor)
 import nativeDefault from "native" /* 575 */;
-import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10888 */;
-import AttachmentConstants from "AttachmentConstants" /* 11952 */;
+import ModalStackNavigatorDefault from "ModalStackNavigator" /* 10891 */;
+import AttachmentConstants from "AttachmentConstants" /* 11955 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -79,7 +79,7 @@ class ImageDescriptionEditor {
     const insets = tmp2(7518)({ includeKeyboardHeight: true }).insets;
     const obj3 = { insets, inputs: items, scrollViewRef: ref1 };
     items = [{ ref, offset: { type: "toBottom" } }];
-    value(11953)(obj3);
+    value(11956)(obj3);
     const items1 = [value];
     const effect = obj.useEffect(() => {
       closure_2.current = current;

@@ -1,18 +1,18 @@
-// Module ID: 8134
-// Function ID: 8135
+// Module ID: 8136
+// Function ID: 8137
 // Name: PlayStationLinkSuccess
-// Dependencies: [19, 17, 21, 5398, 8102, 8119, 6121, 5925, 1114, 7790, 5939, 2]
+// Dependencies: [19, 17, 21, 5398, 8104, 8121, 6121, 5925, 1114, 7790, 5939, 2]
 // Exports: PlayStationLinkSuccess
 
-// Module 8134 (PlayStationLinkSuccess)
+// Module 8136 (PlayStationLinkSuccess)
 import react_native from "react-native" /* 17 */;
 import intl4 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
-import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8102 */;
-import _modDef8119 from "module_8119" /* 8119 */;
+import TwoWayLinkStyles from "TwoWayLinkStyles" /* 8104 */;
+import _modDef8121 from "module_8121" /* 8121 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -41,7 +41,7 @@ export function PlayStationLinkSuccess(onClose) {
   const obj2 = { style: twoWayLinkStyles.container, children: items1 };
   const obj3 = { style: twoWayLinkStyles.content, children: items };
   const memo = react.useMemo(() => {
-    const obj = { uri: _modDef8119 };
+    const obj = { uri: _modDef8121 };
     return obj;
   }, []);
   items = [, , ];

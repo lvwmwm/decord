@@ -1,12 +1,12 @@
-// Module ID: 16610
-// Function ID: 16611
+// Module ID: 16620
+// Function ID: 16621
 // Name: DerivedQosDataStorage
-// Dependencies: [3, 16609, 2]
+// Dependencies: [3, 16619, 2]
 // Exports: setDerivedQosData
 
-// Module 16610 (DerivedQosDataStorage)
+// Module 16620 (DerivedQosDataStorage)
 import LoggerDefault from "Logger" /* 3 */;
-import react_nativeDefault from "react-native" /* 16609 */;
+import react_nativeDefault from "react-native" /* 16619 */;
 import size from "module_2" /* 2 */;
 
 const logger = new LoggerDefault("DerivedQosDataStorage");

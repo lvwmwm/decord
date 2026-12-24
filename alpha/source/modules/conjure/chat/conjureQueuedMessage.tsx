@@ -1,21 +1,22 @@
-// Module ID: 19608
-// Function ID: 19609
+// Module ID: 19622
+// Function ID: 19623
 // Name: conjureQueuedMessage
-// Dependencies: [19, 7977, 8053, 504, 1114, 4499, 2]
-// Exports: queuedMessageActionHandler, queuedPreview, queuedUserMessages, useConjureQueuedMessages, useConjureQueuedSteerable
+// Dependencies: [19, 7978, 8055, 504, 5405, 1114, 4499, 2]
+// Exports: queuedMessageActionHandler, queuedPreview, queuedUserMessages, useAnnounceQueuedMessages, useConjureQueuedMessages, useConjureQueuedSteerable
 
-// Module 19608 (conjureQueuedMessage)
+// Module 19622 (conjureQueuedMessage)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import conjureChatConnection from "conjureChatConnection" /* 8053 */;
+import shared from "shared" /* 5405 */;
+import conjureChatConnection from "conjureChatConnection" /* 8055 */;
 import react from "react" /* 19 */;
-import ConjureChatStore from "ConjureChatStore" /* 7977 */;
+import ConjureChatStore from "ConjureChatStore" /* 7978 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
 let _require;
 
-const f121211 = (role) => "user" === role.role && "queued" === role.disposition;
+const f121342 = (role) => "user" === role.role && "queued" === role.disposition;
 const result = size.fileFinishedImporting("modules/conjure/chat/conjureQueuedMessage.tsx");
 
 export function queuedMessageActionHandler(projectId, message, stateFromStores) {
@@ -38,7 +39,7 @@ export function queuedUserMessages(arr) {
   if (arg1 === undefined) {
     items = [];
   }
-  const found = arr.filter(f121211);
+  const found = arr.filter(f121342);
   let tmp3 = found;
   if (0 !== items.length) {
     const items1 = [];
@@ -65,7 +66,7 @@ export function useConjureQueuedMessages(projectId) {
     if (stateFromStores1 === undefined) {
       items = [];
     }
-    const found = arr.filter(f121211);
+    const found = arr.filter(f121342);
     let tmp3 = found;
     if (0 !== items.length) {
       const items1 = [];
@@ -74,6 +75,26 @@ export function useConjureQueuedMessages(projectId) {
     }
     return tmp3;
   }, items4);
+}
+export function useAnnounceQueuedMessages(queued) {
+  let current = queued;
+  const ref = react.useRef([]);
+  const items = [queued];
+  const effect = react.useEffect(() => {
+    current = ref.current;
+    ref.current = current;
+    const arr = current;
+    if (current.some((item) => {
+      let closure_0 = item;
+      return !current.some((id) => id.id === id.id);
+    })) {
+      const AccessibilityAnnouncer = shared.AccessibilityAnnouncer;
+      const announce = AccessibilityAnnouncer.announce;
+      const intl = intl2.intl;
+      const obj = { count: arr.length };
+      announce(intl.formatToPlainString(_modDef4499.REnNUn, obj), "polite");
+    }
+  }, items);
 }
 export function useConjureQueuedSteerable(projectId) {
   _require = projectId;

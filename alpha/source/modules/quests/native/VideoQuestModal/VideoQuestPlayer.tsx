@@ -1,21 +1,21 @@
-// Module ID: 17712
-// Function ID: 17713
+// Module ID: 17724
+// Function ID: 17725
 // Name: VideoQuestPlayer
-// Dependencies: [32, 19, 9897, 6271, 21, 17706, 9928, 10044, 5314, 17543, 17713, 9942, 17715, 1382, 10099, 9931, 17723, 17559, 1383, 2]
+// Dependencies: [32, 19, 9900, 6271, 21, 17718, 9931, 10047, 5314, 17555, 17725, 9945, 17727, 1382, 10102, 9934, 17735, 17571, 1383, 2]
 
-// Module 17712 (VideoQuestPlayer)
+// Module 17724 (VideoQuestPlayer)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 1382 */;
 import QuestConstants from "QuestConstants" /* 6271 */;
-import QuestActionCreators from "QuestActionCreators" /* 9931 */;
-import AssetUtils from "AssetUtils" /* 10044 */;
-import VideoQuestUtils from "VideoQuestUtils" /* 10099 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17543 */;
-import SimpleMuxWrapper from "SimpleMuxWrapper" /* 17715 */;
-import VideoQuestCaptions2 from "VideoQuestCaptions" /* 17723 */;
+import QuestActionCreators from "QuestActionCreators" /* 9934 */;
+import AssetUtils from "AssetUtils" /* 10047 */;
+import VideoQuestUtils from "VideoQuestUtils" /* 10102 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17555 */;
+import SimpleMuxWrapper from "SimpleMuxWrapper" /* 17727 */;
+import VideoQuestCaptions2 from "VideoQuestCaptions" /* 17735 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VideoQuestUIStore from "VideoQuestUIStore" /* 9897 */;
+import VideoQuestUIStore from "VideoQuestUIStore" /* 9900 */;
 import size from "module_2" /* 2 */;
 
 let nativeEvent;

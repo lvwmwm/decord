@@ -1,10 +1,10 @@
-// Module ID: 18974
-// Function ID: 18975
+// Module ID: 18986
+// Function ID: 18987
 // Name: InlineCustomEmojiLayout
 // Dependencies: [17, 1504, 5925, 5964, 5946, 2]
 // Exports: useInlineCustomEmojiLayout
 
-// Module 18974 (InlineCustomEmojiLayout)
+// Module 18986 (InlineCustomEmojiLayout)
 import react_native from "react-native" /* 17 */;
 import useFontScale from "useFontScale" /* 5946 */;
 import react_nativeDefault from "react-native" /* 5964 */;

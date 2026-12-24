@@ -1,24 +1,24 @@
-// Module ID: 19520
-// Function ID: 19521
+// Module ID: 19533
+// Function ID: 19534
 // Name: ConjureProjectMoreSheet
-// Dependencies: [19, 17, 19521, 5552, 21, 5398, 575, 5834, 12872, 15023, 11300, 5925, 1114, 4499, 5598, 7879, 7034, 7022, 7991, 15538, 19522, 19511, 19523, 11156, 19524, 12856, 19531, 11058, 7876, 7113, 2]
+// Dependencies: [19, 17, 19534, 5552, 21, 5398, 575, 5834, 12880, 15033, 11303, 5925, 1114, 4499, 5598, 7879, 7034, 7022, 7993, 15549, 19535, 19524, 19536, 11159, 19537, 12864, 19544, 11061, 7876, 7113, 2]
 // Exports: default
 
-// Module 19520 (ConjureProjectMoreSheet)
+// Module 19533 (ConjureProjectMoreSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import UserUtils from "UserUtils" /* 5598 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import ConjureSettingsSheet from "ConjureSettingsSheet" /* 11058 */;
-import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11300 */;
-import openConjureShareSheetDefault from "openConjureShareSheet" /* 12856 */;
-import useConjureProjectPeople from "useConjureProjectPeople" /* 12872 */;
-import conjureHomeProjectState from "conjureHomeProjectState" /* 15023 */;
-import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19531 */;
+import ConjureSettingsSheet from "ConjureSettingsSheet" /* 11061 */;
+import ConjureProjectIconDefault from "ConjureProjectIcon" /* 11303 */;
+import openConjureShareSheetDefault from "openConjureShareSheet" /* 12864 */;
+import useConjureProjectPeople from "useConjureProjectPeople" /* 12880 */;
+import conjureHomeProjectState from "conjureHomeProjectState" /* 15033 */;
+import showConjureMoveProjectSheetDefault from "showConjureMoveProjectSheet" /* 19544 */;
 import react from "react" /* 19 */;
-import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19521 */;
+import conjureDesignFeedbackStore from "conjureDesignFeedbackStore" /* 19534 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

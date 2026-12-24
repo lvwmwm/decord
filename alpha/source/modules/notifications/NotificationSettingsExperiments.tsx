@@ -1,9 +1,9 @@
-// Module ID: 16835
-// Function ID: 16836
+// Module ID: 16845
+// Function ID: 16846
 // Name: NotificationSettingsExperiments
 // Dependencies: [1456, 2]
 
-// Module 16835 (NotificationSettingsExperiments)
+// Module 16845 (NotificationSettingsExperiments)
 import ApexExperiment_mod from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

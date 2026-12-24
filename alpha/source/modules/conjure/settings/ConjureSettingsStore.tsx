@@ -1,9 +1,9 @@
-// Module ID: 8050
-// Function ID: 8051
+// Module ID: 8052
+// Function ID: 8053
 // Name: ConjureSettingsStore
 // Dependencies: [504, 572, 2]
 
-// Module 8050 (ConjureSettingsStore)
+// Module 8052 (ConjureSettingsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
@@ -56,6 +56,25 @@ let obj = {
       const result = obj.set(projectId, state);
     }
     return false;
+  },
+  CONJURE_PROJECT_DELETE_SUCCESS: function handleProjectDeleteSuccess(projectId) {
+    projectId = projectId.projectId;
+    const deleteResult = map.delete(projectId);
+    if (!deleteResult) {
+      if (!map1.delete(projectId)) {
+        return false;
+      }
+    }
+  },
+  LOGOUT: function handleLogout() {
+    const obj = map;
+    if (0 === map.size) {
+      if (0 === map1.size) {
+        return false;
+      }
+    }
+    obj.clear();
+    map1.clear();
   }
 };
 const conjureSettingsStore = new ConjureSettingsStore(DispatcherDefault, obj);

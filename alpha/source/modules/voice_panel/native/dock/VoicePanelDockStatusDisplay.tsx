@@ -1,23 +1,23 @@
-// Module ID: 19232
-// Function ID: 19233
+// Module ID: 19245
+// Function ID: 19246
 // Name: VoicePanelDockStatusDisplay
-// Dependencies: [32, 19, 17, 8202, 5250, 5590, 19233, 12137, 21, 5925, 5398, 575, 1662, 1114, 3619, 19234, 5951, 5936, 5431, 1715, 19237, 19258, 12112, 504, 2]
+// Dependencies: [32, 19, 17, 8204, 5250, 5590, 19246, 12141, 21, 5925, 5398, 575, 1662, 1114, 3619, 19247, 5951, 5936, 5431, 1715, 19250, 19272, 12116, 504, 2]
 
-// Module 19232 (VoicePanelDockStatusDisplay)
+// Module 19245 (VoicePanelDockStatusDisplay)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import spring_spring from "spring/spring" /* 5936 */;
 import timing_timing from "timing/timing" /* 5951 */;
-import VoicePanelDockStatusViews from "VoicePanelDockStatusViews" /* 19234 */;
+import VoicePanelDockStatusViews from "VoicePanelDockStatusViews" /* 19247 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import CallStore from "CallStore" /* 8202 */;
+import CallStore from "CallStore" /* 8204 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import VoiceStateStore from "VoiceStateStore" /* 5590 */;
-import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 19233 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12137 */;
+import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 19246 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12141 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -39,36 +39,38 @@ let obj2;
 let obj3;
 let obj4;
 let unpackModuleId;
-function TransferStatusText(status) {
-  let items;
-  let obj3;
-  let tmp11;
-  let tmp12;
-  let tmp5Result;
-  status = status.status;
-  let announcement;
-  const tmp = closure_17();
-  const tmp2 = authStore2;
-  if (status.moment) {
-    announcement = status.announcement;
+class TransferStatusText {
+  constructor(status) {
+    let items;
+    let obj3;
+    let tmp11;
+    let tmp12;
+    let tmp5Result;
+    status = status.status;
+    let announcement;
+    const tmp = closure_17();
+    const tmp2 = authStore2;
+    if (status.moment) {
+      announcement = status.announcement;
+    }
+    const moment = status.moment;
+    const obj = { accessible: true, accessibilityLabel: announcement, children: items };
+    const tmp8 = VoicePanelDockStatusViews;
+    if (moment) {
+      tmp5Result = tmp5(tmp8.DockYouTitle, {});
+      tmp11 = tmp6;
+      tmp12 = tmp5;
+    } else {
+      tmp5Result = tmp5(tmp8.DockChannelTitle, {});
+      tmp11 = tmp6;
+      tmp12 = tmp5;
+    }
+    items = [tmp5Result, ];
+    const obj2 = { style: tmp.transferSubtext, children: tmp12(tmp11(5925).Text, obj3) };
+    obj3 = { variant: "body-xs/medium", color: "text-voice-connected", lineClamp: 1, children: status.text };
+    items[1] = tmp12(hasOwnProperty, obj2);
+    return tmp2(hasOwnProperty, obj);
   }
-  const moment = status.moment;
-  const obj = { accessible: true, accessibilityLabel: announcement, children: items };
-  const tmp8 = VoicePanelDockStatusViews;
-  if (moment) {
-    tmp5Result = tmp5(tmp8.DockYouTitle, {});
-    tmp11 = tmp6;
-    tmp12 = tmp5;
-  } else {
-    tmp5Result = tmp5(tmp8.DockChannelTitle, {});
-    tmp11 = tmp6;
-    tmp12 = tmp5;
-  }
-  items = [tmp5Result, ];
-  const obj2 = { style: tmp.transferSubtext, children: tmp12(tmp11(5925).Text, obj3) };
-  obj3 = { variant: "body-xs/medium", color: "text-voice-connected", lineClamp: 1, children: status.text };
-  items[1] = tmp12(hasOwnProperty, obj2);
-  return tmp2(hasOwnProperty, obj);
 }
 function StatusText(status) {
   let Text;
@@ -708,7 +710,7 @@ let merged = Object.assign(StyleSheet.absoluteFillObject);
 obj3 = { borderRadius: DOCK_TILE_RADIUS, backgroundColor: nativeDefault.colors.BACKGROUND_FEEDBACK_MOD_POSITIVE };
 obj4 = { borderRadius: DOCK_TILE_RADIUS, borderWidth: 1, borderColor: nativeDefault.colors.BORDER_MUTED };
 let merged1 = Object.assign(StyleSheet.absoluteFillObject);
-let closure_17 = createStyles(obj);
+const authStore4 = createStyles(obj);
 let point = { x: 0, y: 0, delayMs: 0, faceLagMs: 0, textLagMs: 0, fadeStartProgress: 0.5, fadeMs: 120, fadeDelayMs: 0, fadeEasing: Easing.inOut(_mod1662.Easing.quad), spring: { mass: 0.5, stiffness: 300, damping: 15 } };
 Easing = _mod1662.Easing;
 let closure_20 = { code: "(function VoicePanelDockStatusDisplayTsx1(){let[SUBTEXT_GAP,nameHeight,NAME_LINE_HEIGHT,progress,subtextHeight]=this.__closure;const gap=SUBTEXT_GAP*nameHeight.get()/NAME_LINE_HEIGHT;return{transform:[{translateY:-progress.get()*(subtextHeight.get()+gap)/2}]};})" };
@@ -738,7 +740,7 @@ const memoResult = react.memo(function VoicePanelDockStatusDisplay() {
   let tmp13;
   let tmp14;
   let tmp19;
-  const f119870 = () => {
+  const f119987 = () => {
     let items;
     if ("channel" === obj6.kind) {
       items = [];
@@ -837,8 +839,8 @@ const memoResult = react.memo(function VoicePanelDockStatusDisplay() {
   }
   const tmp15 = first(obj.useState(() => ({ status: obj6, enter: null })), 2);
   first = tmp15[0];
-  [arr7, tmp19] = first(obj.useState(f119870), 2);
-  first(obj.useState(f119870), 2);
+  [arr7, tmp19] = first(obj.useState(f119987), 2);
+  first(obj.useState(f119987), 2);
   const tmp20 = first(obj.useState(() => {
     map = new Map();
     return map;
@@ -1181,3 +1183,4 @@ const memoResult = react.memo(function VoicePanelDockStatusDisplay() {
 let result = size.fileFinishedImporting("modules/voice_panel/native/dock/VoicePanelDockStatusDisplay.tsx");
 
 export default memoResult;
+export { TransferStatusText };

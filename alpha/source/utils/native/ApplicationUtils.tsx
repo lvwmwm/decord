@@ -1,10 +1,10 @@
-// Module ID: 12882
-// Function ID: 12883
+// Module ID: 12890
+// Function ID: 12891
 // Name: ApplicationUtils
-// Dependencies: [1071, 12838, 1259, 8154, 6113, 12883, 1083, 5973, 8072, 2128, 6042, 2]
+// Dependencies: [1071, 12846, 1259, 8156, 6113, 12891, 1083, 5973, 8074, 2128, 6042, 2]
 // Exports: installApplication, installPrivateChannelIntegration, openOAuth2Modal
 
-// Module 12882 (ApplicationUtils)
+// Module 12890 (ApplicationUtils)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -12,8 +12,8 @@ import asyncRequire from "asyncRequire" /* 2128 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import OAuth2Scopes from "OAuth2Scopes" /* 6042 */;
 import LinkingDefault from "Linking" /* 6113 */;
-import Constants2 from "Constants" /* 12838 */;
-import authorizeCallbackDefault from "authorizeCallback" /* 12883 */;
+import Constants2 from "Constants" /* 12846 */;
+import authorizeCallbackDefault from "authorizeCallback" /* 12891 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -47,7 +47,7 @@ export function installApplication(arg0) {
           obj.openURL(customInstallUrl);
         }
     };
-    const obj11 = customInstallUrl(8154);
+    const obj11 = customInstallUrl(8156);
     return obj11.handleClick(obj2);
   } else {
     if (null != integrationTypesConfig) {
@@ -97,7 +97,7 @@ export function installApplication(arg0) {
                 }
         };
         ModalActionCreatorsDefault;
-        const tmp25 = customInstallUrl(2128)(8072, dependencyMap.paths);
+        const tmp25 = customInstallUrl(2128)(8074, dependencyMap.paths);
         const merged = Object.assign(obj5);
         pushLazy2(tmp25, obj6, closure_5);
       }
@@ -153,7 +153,7 @@ export function installApplication(arg0) {
             }
       };
       ModalActionCreatorsDefault;
-      const tmp12 = customInstallUrl(2128)(8072, tmp36.paths);
+      const tmp12 = customInstallUrl(2128)(8074, tmp36.paths);
       const merged1 = Object.assign(obj10);
       pushLazy(tmp12, obj12, closure_5);
     }
@@ -176,7 +176,7 @@ export function openOAuth2Modal(arg0) {
     }
   };
   ModalActionCreatorsDefault;
-  const tmp3 = require("asyncRequire")(8072, dependencyMap.paths);
+  const tmp3 = require("asyncRequire")(8074, dependencyMap.paths);
   const merged = Object.assign(arg0);
   pushLazy(tmp3, obj2, closure_5);
 }
@@ -200,7 +200,7 @@ export function installPrivateChannelIntegration(arg0) {
   };
   ModalActionCreatorsDefault;
   items = [];
-  const tmp2 = asyncRequire(8072, dependencyMap.paths);
+  const tmp2 = asyncRequire(8074, dependencyMap.paths);
   items[0] = OAuth2Scopes.OAuth2Scopes.APPLICATIONS_COMMANDS;
   pushLazy(tmp2, obj, closure_5);
 }

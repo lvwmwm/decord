@@ -1,9 +1,9 @@
-// Module ID: 12453
-// Function ID: 12454
+// Module ID: 12459
+// Function ID: 12460
 // Name: GuildRoleConnectionsConnectAccountsActionSheet
-// Dependencies: [5, 32, 19, 17, 7774, 2199, 1411, 502, 5250, 7641, 5311, 5330, 7859, 1071, 21, 5398, 575, 6214, 7643, 1419, 5405, 1189, 6920, 6022, 5925, 1114, 7858, 12454, 7837, 9494, 12455, 12456, 12, 5916, 12457, 38, 6116, 6138, 12460, 5934, 8420, 7857, 504, 7860, 6800, 1259, 5785, 5834, 8441, 12461, 8089, 572, 5973, 8072, 2128, 8070, 12466, 7818, 12467, 7882, 5939, 2]
+// Dependencies: [5, 32, 19, 17, 7774, 2199, 1411, 502, 5250, 7641, 5311, 5330, 7859, 1071, 21, 5398, 575, 6214, 7643, 1419, 5405, 1189, 6920, 6022, 5925, 1114, 7858, 12460, 7837, 9497, 12461, 12462, 12, 5916, 12463, 38, 6116, 6138, 12466, 5934, 8422, 7857, 504, 7860, 6800, 1259, 5785, 5834, 8443, 12467, 8091, 572, 5973, 8074, 2128, 8072, 12472, 7818, 12473, 7882, 5939, 2]
 
-// Module 12453 (GuildRoleConnectionsConnectAccountsActionSheet)
+// Module 12459 (GuildRoleConnectionsConnectAccountsActionSheet)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -28,8 +28,8 @@ import PlatformsDefault from "Platforms" /* 7643 */;
 import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7857 */;
 import ConnectionsUtils from "ConnectionsUtils" /* 7858 */;
 import getConnectionsRolesDefault from "getConnectionsRoles" /* 7860 */;
-import openUserSettings from "openUserSettings" /* 8441 */;
-import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12466 */;
+import openUserSettings from "openUserSettings" /* 8443 */;
+import ConnectionsRoleActionCreators from "ConnectionsRoleActionCreators" /* 12472 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -781,7 +781,7 @@ function ConnectedUserAccountOptions(account) {
           obj.setFriendSync(account.type, account.id, enabled);
         }
     };
-    const FormSwitchRow = account(8420).FormSwitchRow;
+    const FormSwitchRow = account(8422).FormSwitchRow;
     intl = account(1114).intl;
     tmp13 = closure_29(FormSwitchRow, obj2);
   }
@@ -796,7 +796,7 @@ function ConnectedUserAccountOptions(account) {
           obj.setShowActivity(account.type, account.id, show_activity);
         }
     };
-    const FormSwitchRow2 = account(8420).FormSwitchRow;
+    const FormSwitchRow2 = account(8422).FormSwitchRow;
     intl2 = account(1114).intl;
     obj4 = { platform: value.name };
     tmp16 = closure_29(FormSwitchRow2, obj3);
@@ -822,7 +822,7 @@ function ConnectedUserAccountOptions(account) {
           const result = setMetadataVisibility(type, id, num);
         }
     };
-    const FormSwitchRow3 = account(8420).FormSwitchRow;
+    const FormSwitchRow3 = account(8422).FormSwitchRow;
     intl3 = account(1114).intl;
     tmp19 = closure_29(FormSwitchRow3, obj5);
   }
@@ -845,7 +845,7 @@ function ConnectedUserAccountOptions(account) {
       setVisibility(type, id, num);
     }
   };
-  const FormSwitchRow4 = account(8420).FormSwitchRow;
+  const FormSwitchRow4 = account(8422).FormSwitchRow;
   intl4 = account(1114).intl;
   items = [closure_29(FormSwitchRow4, obj7), tmp19, tmp16, tmp13];
   return closure_30(closure_8, obj6);
@@ -939,7 +939,7 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
     let tmp4;
     let tmp58;
     let tmp9;
-    const f105870 = () => {
+    const f105972 = () => {
       let tmp3;
       let tmp2 = null;
       if (null != initialAttemptedPlatformType) {
@@ -1046,8 +1046,8 @@ class GuildRoleConnectionsConnectAccountsActionSheet {
     const stateFromStores2 = obj3.useStateFromStores(items2, () => first2.getId());
     [first2, closure_13] = react.useState(null);
     [first3, closure_15] = react.useState(null);
-    [tmp27, c16] = react.useState(f105870);
-    _slicedToArray(react.useState(f105870), 2);
+    [tmp27, c16] = react.useState(f105972);
+    _slicedToArray(react.useState(f105972), 2);
     [arr6, c17] = react.useState(null);
     _slicedToArray(react.useState(null), 2);
     const tmp30 = role(initialAttemptedPlatformType[17])();

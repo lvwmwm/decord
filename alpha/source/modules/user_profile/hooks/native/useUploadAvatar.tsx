@@ -1,13 +1,13 @@
-// Module ID: 17017
-// Function ID: 17018
+// Module ID: 17028
+// Function ID: 17029
 // Name: useUploadAvatar
-// Dependencies: [5, 19, 1392, 1071, 1394, 563, 10190, 5834, 6746, 2183, 15725, 9079, 10637, 8902, 8907, 2]
+// Dependencies: [5, 19, 1392, 1071, 1394, 563, 10193, 5834, 6746, 2183, 15736, 9081, 10640, 8904, 8909, 2]
 // Exports: default
 
-// Module 17017 (useUploadAvatar)
+// Module 17028 (useUploadAvatar)
 import react from "react" /* 19 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10190 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10193 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;

@@ -1,17 +1,17 @@
-// Module ID: 10271
-// Function ID: 10272
+// Module ID: 10274
+// Function ID: 10275
 // Name: usePremiumFeatureUpsellGetNitro
-// Dependencies: [32, 19, 2188, 6221, 1394, 1071, 7834, 6187, 6156, 8808, 6115, 1114, 5991, 2]
+// Dependencies: [32, 19, 2188, 6221, 1394, 1071, 7834, 6187, 6156, 8810, 6115, 1114, 5991, 2]
 // Exports: default
 
-// Module 10271 (usePremiumFeatureUpsellGetNitro)
+// Module 10274 (usePremiumFeatureUpsellGetNitro)
 import Constants from "Constants" /* 1071 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import ChatInputUtils from "ChatInputUtils" /* 5991 */;
 import actions_BillingActionCreators from "actions/BillingActionCreators" /* 6156 */;
 import openPremiumPlanSelectionActionSheetDefault from "openPremiumPlanSelectionActionSheet" /* 6187 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
-import UserOfferActionCreators from "UserOfferActionCreators" /* 8808 */;
+import UserOfferActionCreators from "UserOfferActionCreators" /* 8810 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import SubscriptionStore from "SubscriptionStore" /* 2188 */;

@@ -1,10 +1,10 @@
-// Module ID: 10972
-// Function ID: 10973
+// Module ID: 10975
+// Function ID: 10976
 // Name: VisualEffectViewThemed
 // Dependencies: [19, 21, 6214, 5405, 5911, 2]
 // Exports: default
 
-// Module 10972 (VisualEffectViewThemed)
+// Module 10975 (VisualEffectViewThemed)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5405 */;
 import useThemeDefault from "useTheme" /* 6214 */;

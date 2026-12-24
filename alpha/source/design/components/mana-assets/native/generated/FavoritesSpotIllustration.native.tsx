@@ -1,14 +1,14 @@
-// Module ID: 11006
-// Function ID: 11007
+// Module ID: 11009
+// Function ID: 11010
 // Name: FavoritesSpotIllustration
-// Dependencies: [19, 21, 11007, 11008, 11009, 7122, 6121, 2]
+// Dependencies: [19, 21, 11010, 11011, 11012, 7122, 6121, 2]
 
-// Module 11006 (FavoritesSpotIllustration)
+// Module 11009 (FavoritesSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7122 */;
-import _modDef11007 from "module_11007" /* 11007 */;
-import _modDef11008 from "module_11008" /* 11008 */;
-import _modDef11009 from "module_11009" /* 11009 */;
+import _modDef11010 from "module_11010" /* 11010 */;
+import _modDef11011 from "module_11011" /* 11011 */;
+import _modDef11012 from "module_11012" /* 11012 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class FavoritesSpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef11007 };
+let obj2 = { uri: _modDef11010 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef11008 };
+let obj3 = { uri: _modDef11011 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef11009 };
+obj[3] = { uri: _modDef11012 };
 FavoritesSpotIllustration.asset = { kind: "illustration", width: 288, height: 162 };
-({ uri: _modDef11009 });
+({ uri: _modDef11012 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/FavoritesSpotIllustration.native.tsx");
 

@@ -1,10 +1,10 @@
-// Module ID: 8517
-// Function ID: 8518
+// Module ID: 8519
+// Function ID: 8520
 // Name: FamilyCenterConstants
 // Dependencies: [1088, 1080, 1114, 2935, 2]
 // Exports: ACCEPTED_LINK_REQUEST_TIMESTAMP_FORMATTER, FAMILY_CENTER_REQUEST_QR_CODE_URL, PENDING_LINK_REQUEST_TIMESTAMP_FORMATTER
 
-// Module 8517 (FamilyCenterConstants)
+// Module 8519 (FamilyCenterConstants)
 import DurationsDefault from "Durations" /* 1088 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;

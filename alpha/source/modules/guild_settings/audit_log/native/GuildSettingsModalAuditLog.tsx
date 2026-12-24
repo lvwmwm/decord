@@ -1,24 +1,24 @@
-// Module ID: 20940
-// Function ID: 20941
+// Module ID: 20954
+// Function ID: 20955
 // Name: GuildSettingsModalAuditLog
-// Dependencies: [32, 19, 17, 5250, 5262, 5302, 1392, 20941, 1071, 21, 5398, 575, 1509, 504, 20943, 5598, 1114, 7873, 20945, 20953, 8093, 20946, 6867, 7022, 5925, 7035, 1189, 20954, 7792, 7575, 2]
+// Dependencies: [32, 19, 17, 5250, 5262, 5302, 1392, 20955, 1071, 21, 5398, 575, 1509, 504, 20957, 5598, 1114, 7873, 20959, 20967, 8095, 20960, 6867, 7022, 5925, 7035, 1189, 20968, 7792, 7575, 2]
 // Exports: default
 
-// Module 20940 (GuildSettingsModalAuditLog)
+// Module 20954 (GuildSettingsModalAuditLog)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import showSimpleActionSheet2 from "showSimpleActionSheet" /* 7873 */;
-import AuditLogUtilsAll from "AuditLogUtils" /* 20943 */;
-import AuditLogActionCreators from "AuditLogActionCreators" /* 20946 */;
-import AuditLogDefault from "AuditLog" /* 20953 */;
+import AuditLogUtilsAll from "AuditLogUtils" /* 20957 */;
+import AuditLogActionCreators from "AuditLogActionCreators" /* 20960 */;
+import AuditLogDefault from "AuditLog" /* 20967 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import UserStore from "UserStore" /* 1392 */;
-import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20941 */;
+import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20955 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

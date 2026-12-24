@@ -1,22 +1,22 @@
-// Module ID: 14417
-// Function ID: 14418
+// Module ID: 14426
+// Function ID: 14427
 // Name: BadgeSocialComparison
-// Dependencies: [19, 17, 1392, 9095, 21, 5398, 575, 8980, 14418, 1114, 2162, 14391, 5925, 6121, 14419, 1662, 504, 14392, 2]
+// Dependencies: [19, 17, 1392, 9097, 21, 5398, 575, 8982, 14427, 1114, 2162, 14400, 5925, 6121, 14428, 1662, 504, 14401, 2]
 // Exports: default
 
-// Module 14417 (BadgeSocialComparison)
+// Module 14426 (BadgeSocialComparison)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import StringUtils from "StringUtils" /* 2162 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import BadgeId from "BadgeId" /* 8980 */;
-import BadgeArtImageDefault from "BadgeArtImage" /* 14391 */;
-import BadgeUtils from "BadgeUtils" /* 14392 */;
+import BadgeId from "BadgeId" /* 8982 */;
+import BadgeArtImageDefault from "BadgeArtImage" /* 14400 */;
+import BadgeUtils from "BadgeUtils" /* 14401 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9095 */;
+import BadgeDirectoryStore from "BadgeDirectoryStore" /* 9097 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -35,9 +35,9 @@ function getActivityStatCount(badge) {
   const tmp3 = badge_id === BadgeId.BadgeId.GAME_VARIETY || badge_id === BadgeId.BadgeId.STREAMING || badge_id === BadgeId.BadgeId.GAME_TIME;
   if (tmp3) {
     if (badge.badge_id === BadgeId.BadgeId.GAME_VARIETY) {
-      let HOURS = tmp(14418).BadgeUnit.GAMES;
+      let HOURS = tmp(14427).BadgeUnit.GAMES;
     } else {
-      HOURS = tmp(14418).BadgeUnit.HOURS;
+      HOURS = tmp(14427).BadgeUnit.HOURS;
     }
     const stats = badge.stats;
     let value;
@@ -83,7 +83,7 @@ function EligibleBadgeSocialComparison(arg0) {
   ({ contentOpacity, viewerTier, displayedTier } = arg0);
   const tmp = closure_8();
   let tmp3 = dependencyMap;
-  let obj = displayedUserId(14419);
+  let obj = displayedUserId(14428);
   const badgeSocialComparisonMobileEnabled = obj.useBadgeSocialComparisonMobileEnabled({ location: "BadgeSocialComparisonMobile" });
   const items = [closure_11, contentOpacity];
   let c0;
@@ -115,7 +115,7 @@ function EligibleBadgeSocialComparison(arg0) {
     tmp13Result = null;
     if (tmp9) {
       const badge_id = badge.badge_id;
-      const tmp11 = badge_id === displayedUserId(8980).BadgeId.GAME_VARIETY || badge_id === displayedUserId(8980).BadgeId.STREAMING || badge_id === displayedUserId(8980).BadgeId.GAME_TIME;
+      const tmp11 = badge_id === displayedUserId(8982).BadgeId.GAME_VARIETY || badge_id === displayedUserId(8982).BadgeId.STREAMING || badge_id === displayedUserId(8982).BadgeId.GAME_TIME;
       if (!tmp11) {
         const obj3 = { style: items6, pointerEvents: str, "aria-hidden": !isContentShown, children: tmp15(tmp16, obj4) };
         items6 = [tmp.wrapper, animatedStyle];

@@ -1,14 +1,14 @@
-// Module ID: 19434
-// Function ID: 19435
+// Module ID: 19447
+// Function ID: 19448
 // Name: NavigationTTIRegionDebugOverlay
-// Dependencies: [32, 19, 17, 21, 5398, 575, 12690, 12691, 19432, 12693, 5925, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 12696, 12697, 19445, 12699, 5925, 2]
 // Exports: NavigationTTIRegionDebugOverlay
 
-// Module 19434 (NavigationTTIRegionDebugOverlay)
+// Module 19447 (NavigationTTIRegionDebugOverlay)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12691 */;
-import NavigationTTIDebugFreeze from "NavigationTTIDebugFreeze" /* 12693 */;
+import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12697 */;
+import NavigationTTIDebugFreeze from "NavigationTTIDebugFreeze" /* 12699 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -274,14 +274,14 @@ export function NavigationTTIRegionDebugOverlay(name) {
   let tmp = closure_11();
   let tmp3 = dependencyMap;
   let tmp2 = name;
-  let obj = name(12690);
+  let obj = name(12696);
   const navTTISurface = obj.useNavTTISurface();
   [tmp6, c2] = _slicedToArray(react.useState(false), 2);
   const useSyncExternalStore = react.useSyncExternalStore;
   const tmp5 = _slicedToArray(react.useState(false), 2);
-  const subscribeNavigationTTIDebugFreezeTarget = name(12693).subscribeNavigationTTIDebugFreezeTarget;
-  const syncExternalStore = useSyncExternalStore(subscribeNavigationTTIDebugFreezeTarget, name(12693).getNavigationTTIDebugFreezeTarget, name(12693).getNavigationTTIDebugFreezeTarget);
-  let obj2 = name(12690);
+  const subscribeNavigationTTIDebugFreezeTarget = name(12699).subscribeNavigationTTIDebugFreezeTarget;
+  const syncExternalStore = useSyncExternalStore(subscribeNavigationTTIDebugFreezeTarget, name(12699).getNavigationTTIDebugFreezeTarget, name(12699).getNavigationTTIDebugFreezeTarget);
+  let obj2 = name(12696);
   const navTTISurface1 = obj2.useNavTTISurface();
   const items = [name, regionId, navTTISurface1, tracking];
   const callback = react.useCallback((arg0) => {

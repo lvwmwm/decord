@@ -1,10 +1,10 @@
-// Module ID: 8750
-// Function ID: 8751
+// Module ID: 8752
+// Function ID: 8753
 // Name: LinearSyntaxHighlightingExperiment
 // Dependencies: [1456, 6161, 6166, 2]
 // Exports: measureHighlight, usesLinearHighlighter
 
-// Module 8750 (LinearSyntaxHighlightingExperiment)
+// Module 8752 (LinearSyntaxHighlightingExperiment)
 import MonitoringAgentDefault from "MonitoringAgent" /* 6161 */;
 import MetricEvents from "MetricEvents" /* 6166 */;
 import ApexExperiment from "ApexExperiment" /* 1456 */;

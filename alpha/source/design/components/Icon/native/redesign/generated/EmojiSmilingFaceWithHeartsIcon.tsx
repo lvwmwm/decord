@@ -1,14 +1,14 @@
-// Module ID: 18025
-// Function ID: 18026
+// Module ID: 18037
+// Function ID: 18038
 // Name: EmojiSmilingFaceWithHeartsIcon
-// Dependencies: [19, 21, 575, 6120, 18026, 2]
+// Dependencies: [19, 21, 575, 6120, 18038, 2]
 // Exports: EmojiSmilingFaceWithHeartsIcon
 
-// Module 18025 (EmojiSmilingFaceWithHeartsIcon)
+// Module 18037 (EmojiSmilingFaceWithHeartsIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6120 */;
-import AssetRegistry from "AssetRegistry" /* 18026 */;
+import AssetRegistry from "AssetRegistry" /* 18038 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

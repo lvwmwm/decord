@@ -1,17 +1,17 @@
-// Module ID: 11166
-// Function ID: 11167
+// Module ID: 11169
+// Function ID: 11170
 // Name: conjureSettingsConnection
-// Dependencies: [5, 8050, 572, 8066, 11167, 559, 11169, 11163, 2]
+// Dependencies: [5, 8052, 572, 8068, 11170, 559, 11172, 11166, 2]
 // Exports: requestProjectRebuild, retryFailedOverlayProjectSettings, submitProjectSettings
 
-// Module 11166 (conjureSettingsConnection)
+// Module 11169 (conjureSettingsConnection)
 import BackoffDefault from "Backoff" /* 559 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 8066 */;
-import conjureWorkerFetch from "conjureWorkerFetch" /* 11167 */;
-import conjureSettingsSaveError2 from "conjureSettingsSaveError" /* 11169 */;
+import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 8068 */;
+import conjureWorkerFetch from "conjureWorkerFetch" /* 11170 */;
+import conjureSettingsSaveError2 from "conjureSettingsSaveError" /* 11172 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 8050 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 8052 */;
 import size from "module_2" /* 2 */;
 
 let c0, c1, c2, closure_5, closure_6, importDefault, rebuild_required, secrets, set, values;
@@ -228,8 +228,8 @@ obj = function _submitProjectSettings() {
     let c6 = 0;
     let c4 = 0;
     return (async function(arg0, value) {
-      let obj12;
-      let obj14;
+      let obj11;
+      let obj13;
       let obj5;
       if (c6 === 2) {
         c6 = 3;
@@ -262,8 +262,8 @@ obj = function _submitProjectSettings() {
               c5 = 1;
               c6 = 1;
               const obj4 = { method: "PUT", json };
-              const obj6 = { value: obj14.fetchConjureWorker(projectId, "/agent/settings", obj4), done: false };
-              obj14 = conjureWorkerFetch;
+              const obj6 = { value: obj11.fetchConjureWorker(projectId, "/agent/settings", obj4), done: false };
+              obj11 = conjureWorkerFetch;
               return obj6;
             }
           } else {
@@ -328,13 +328,13 @@ obj = function _submitProjectSettings() {
               values = closure_131_4.getSettings(projectId);
               const tmp23 = null != values && null != json.values;
               if (tmp23) {
-                const obj11 = { type: "CONJURE_SETTINGS_SET", projectId, settings: obj12 };
-                obj12 = { values: obj5.mergeSubmittedSettingValues(values.values, json.values) };
+                const obj12 = { type: "CONJURE_SETTINGS_SET", projectId, settings: obj13 };
+                obj13 = { values: obj5.mergeSubmittedSettingValues(values.values, json.values) };
                 const dispatch = closure_131_1(closure_131_2[2]).dispatch;
                 closure_131_1(closure_131_2[2]);
                 const merged = Object.assign(values);
                 obj5 = closure_131_0(closure_131_2[7]);
-                dispatch(obj11);
+                dispatch(obj12);
               }
               rebuild_required = undefined;
               if (rebuild_required != null) {
@@ -348,11 +348,11 @@ obj = function _submitProjectSettings() {
             const conjureSettingsSaveError = new closure_131_0(closure_131_2[6]).ConjureSettingsSaveError(closure_2.status, closure_3);
             throw conjureSettingsSaveError;
           }
-        } catch (tmp56) {
+        } catch (tmp60) {
           if (0 === c4) {
             c6 = 3;
-            throw tmp56;
-          } else if (1 === tmp57) {
+            throw tmp60;
+          } else if (1 === tmp61) {
             c5 = 2;
           } else {
             c5 = 3;

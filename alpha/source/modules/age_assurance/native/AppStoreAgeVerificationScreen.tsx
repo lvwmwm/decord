@@ -1,10 +1,10 @@
-// Module ID: 8393
-// Function ID: 8394
+// Module ID: 8395
+// Function ID: 8396
 // Name: AppStoreAgeVerificationScreen
-// Dependencies: [5, 32, 19, 17, 21, 6161, 6166, 1509, 6052, 8394, 8411, 8215, 8217, 5924, 5925, 1114, 3719, 6257, 5939, 6062, 2]
+// Dependencies: [5, 32, 19, 17, 21, 6161, 6166, 1509, 6052, 8396, 8413, 8217, 8219, 5924, 5925, 1114, 3719, 6257, 5939, 6062, 2]
 // Exports: default
 
-// Module 8393 (AppStoreAgeVerificationScreen)
+// Module 8395 (AppStoreAgeVerificationScreen)
 import react_native from "react-native" /* 17 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6062 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 6161 */;
@@ -192,8 +192,8 @@ export default function AppStoreAgeVerificationScreen(modalSessionId) {
       clearTimeout(closure_1);
     };
   }, items2);
-  const ModalScreen = modalSessionId(8215).ModalScreen;
-  const ModalContent = modalSessionId(8217).ModalContent;
+  const ModalScreen = modalSessionId(8217).ModalScreen;
+  const ModalContent = modalSessionId(8219).ModalContent;
   const Stack = modalSessionId(5924).Stack;
   if ("loading" === tmp5.type) {
     let obj3 = { children: items3 };

@@ -1,8 +1,8 @@
-// Module ID: 13120
-// Function ID: 13121
+// Module ID: 13128
+// Function ID: 13129
 // Dependencies: [2]
 
-// Module 13120
+// Module 13128
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/checkpoint_2026_share_card_texture.png.js");

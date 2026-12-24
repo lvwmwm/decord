@@ -1,13 +1,13 @@
-// Module ID: 18430
-// Function ID: 18431
+// Module ID: 18442
+// Function ID: 18443
 // Name: UserSettingsDesignSystemSegmentedControl
-// Dependencies: [32, 19, 17, 21, 5398, 575, 5925, 9066, 9479, 5924, 9480, 14058, 5939, 5407, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 5925, 9068, 9482, 5924, 9483, 14066, 5939, 5407, 2]
 // Exports: default
 
-// Module 18430 (UserSettingsDesignSystemSegmentedControl)
+// Module 18442 (UserSettingsDesignSystemSegmentedControl)
 import nativeDefault from "native" /* 575 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9066 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9068 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -74,13 +74,13 @@ export default function UserSettingsDesignSystemSegmentedControl() {
     }
     return items;
   }, items);
-  let obj = first(9479);
+  let obj = first(9482);
   const segmentedControlState = obj.useSegmentedControlState({ items: memo, pageWidth: num, defaultIndex: 1 });
   let obj2 = { children: closure_8(closure_5, obj3) };
   obj3 = { style: tmp5.container, ref, onLayout, children: closure_7(Stack, obj4) };
   obj4 = { spacing: 24, children: items1 };
   Stack = first(5924).Stack;
-  items1 = [closure_8(first(9480).SegmentedControl, { state: segmentedControlState }), closure_8(first(14058).SegmentedControlPages, { state: segmentedControlState }), ];
+  items1 = [closure_8(first(9483).SegmentedControl, { state: segmentedControlState }), closure_8(first(14066).SegmentedControlPages, { state: segmentedControlState }), ];
   const obj5 = { spacing: 8, direction: "horizontal", children: items2 };
   const Stack2 = first(5924).Stack;
   items2 = [, ];

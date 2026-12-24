@@ -1,17 +1,17 @@
-// Module ID: 8570
-// Function ID: 8571
+// Module ID: 8572
+// Function ID: 8573
 // Name: EntitlementStore
-// Dependencies: [2175, 2172, 6794, 1394, 504, 12, 8571, 8572, 2182, 1074, 572, 2]
+// Dependencies: [2175, 2172, 6794, 1394, 504, 12, 8573, 8574, 2182, 1074, 572, 2]
 
-// Module 8570 (EntitlementStore)
+// Module 8572 (EntitlementStore)
 import _modDef12 from "module_12" /* 12 */;
 import get_initializedAll from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import FractionalPremiumSKUs from "FractionalPremiumSKUs" /* 1074 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import EntitlementTypes from "EntitlementTypes" /* 2182 */;
-import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8571 */;
-import EntitlementSourceTypes from "EntitlementSourceTypes" /* 8572 */;
+import LibraryApplicationUtils from "LibraryApplicationUtils" /* 8573 */;
+import EntitlementSourceTypes from "EntitlementSourceTypes" /* 8574 */;
 import EntitlementRecord from "EntitlementRecord" /* 2175 */;
 import LibraryApplicationStore from "LibraryApplicationStore" /* 2172 */;
 import SKUStore from "SKUStore" /* 6794 */;

@@ -1,17 +1,17 @@
-// Module ID: 19293
-// Function ID: 19294
+// Module ID: 19306
+// Function ID: 19307
 // Name: VoicePanelDockPTTFloatingContent
-// Dependencies: [19, 17, 12137, 21, 575, 5398, 16296, 6214, 1662, 5911, 5405, 13130, 2]
+// Dependencies: [19, 17, 12141, 21, 575, 5398, 16306, 6214, 1662, 5911, 5405, 13138, 2]
 // Exports: default
 
-// Module 19293 (VoicePanelDockPTTFloatingContent)
+// Module 19306 (VoicePanelDockPTTFloatingContent)
 import native from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import shared from "shared" /* 5405 */;
 import VisualEffectViewDefault from "VisualEffectView" /* 5911 */;
 import useThemeDefault from "useTheme" /* 6214 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12137 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 16296 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12141 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 16306 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -232,7 +232,7 @@ export default function VoicePanelDockPTTFloatingContent(arg0) {
   items7 = [tmp.tile, { boxShadow: tmp4Result }, animatedStyle2];
   const View2 = tmp2(1662).View;
   obj6 = { size: "md", color: nativeDefault.colors.CONTROL_OVERLAY_PRIMARY_TEXT_DEFAULT };
-  MicrophoneIcon = tmp5(13130).MicrophoneIcon;
+  MicrophoneIcon = tmp5(13138).MicrophoneIcon;
   items6[1] = hasOwnProperty(View2, obj5);
   return metroRequire(View, obj);
 };

@@ -1,10 +1,10 @@
-// Module ID: 20892
-// Function ID: 20893
+// Module ID: 20906
+// Function ID: 20907
 // Name: GuildSettingsModalOverview
-// Dependencies: [19, 5268, 5250, 5329, 5766, 5330, 5340, 1392, 9445, 1071, 21, 5398, 575, 1114, 5431, 6115, 7050, 8093, 9444, 12084, 20893, 1410, 7873, 5833, 5957, 7135, 6022, 7113, 7022, 8673, 20695, 10857, 7879, 7111, 7114, 2198, 20896, 1419, 12130, 7620, 6827, 8420, 5924, 7575, 1509, 504, 2]
+// Dependencies: [19, 5268, 5250, 5329, 5766, 5330, 5340, 1392, 9448, 1071, 21, 5398, 575, 1114, 5431, 6115, 7050, 8095, 9447, 12088, 20907, 1410, 7873, 5833, 5957, 7135, 6022, 7113, 7022, 8675, 20710, 10860, 7879, 7111, 7114, 2198, 20910, 1419, 12134, 7620, 6827, 8422, 5924, 7575, 1509, 504, 2]
 // Exports: default
 
-// Module 20892 (GuildSettingsModalOverview)
+// Module 20906 (GuildSettingsModalOverview)
 import nativeDefault from "native" /* 575 */;
 import intl13 from "intl" /* 1114 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
@@ -27,12 +27,12 @@ import NavScrim from "NavScrim" /* 7575 */;
 import TextArea2 from "TextArea" /* 7620 */;
 import showSimpleActionSheet from "showSimpleActionSheet" /* 7873 */;
 import TableSwitchRow8 from "TableSwitchRow" /* 7879 */;
-import HeaderActionButton2 from "HeaderActionButton" /* 8093 */;
-import _mod8420 from "module_8420" /* 8420 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9444 */;
-import openChannelPickerDefault from "openChannelPicker" /* 12084 */;
-import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 12130 */;
-import AssetChooserDefault from "AssetChooser" /* 20896 */;
+import HeaderActionButton2 from "HeaderActionButton" /* 8095 */;
+import _mod8422 from "module_8422" /* 8422 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9447 */;
+import openChannelPickerDefault from "openChannelPicker" /* 12088 */;
+import ChannelSummariesExperiment from "ChannelSummariesExperiment" /* 12134 */;
+import AssetChooserDefault from "AssetChooser" /* 20910 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
@@ -40,7 +40,7 @@ import GuildMemberCountStore from "GuildMemberCountStore" /* 5766 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9445 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9448 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -465,7 +465,7 @@ class GuildSettingsModalOverview extends PureComponent {
       const intl = intl13.intl;
       channelName = intl.string(intl13.t.ibUhoa);
     }
-    const tmpResult = tmp(8673);
+    const tmpResult = tmp(8675);
     const result = tmpResult.isEligibleForRoleSubscriptionPurchaseSystemMessageSettings(guild);
     let hasFlagResult = result;
     if (!hasFlagResult) {
@@ -477,13 +477,13 @@ class GuildSettingsModalOverview extends PureComponent {
       const tmpResult14 = tmp(1410);
       hasFlagResult1 = tmpResult14.hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_ROLE_SUBSCRIPTION_PURCHASE_NOTIFICATION_REPLIES);
     }
-    const tmpResult15 = tmp(20695);
+    const tmpResult15 = tmp(20710);
     let result1 = tmpResult15.isPastVcActivityMessagesEnabled(guild.id, "GuildSettingsModalOverview");
     if (!result1) {
       const tmpResult16 = tmp(1410);
       result1 = tmpResult16.hasFlag(guild.systemChannelFlags, constants6.SUPPRESS_VOICE_SESSION_NOTIFICATIONS);
     }
-    const tmpResult17 = tmp(10857);
+    const tmpResult17 = tmp(10860);
     let guildSpaceExperimentEnabled = tmpResult17.getGuildSpaceExperimentEnabled(guild.id, "GuildSettingsModalOverview");
     const obj2 = { title: intl2.string(tmp(1114).t.DP39VH), description: intl3.string(tmp(1114).t.BT9zR3), hasIcons: false, children: items };
     const TableRowGroup = tmp(7113).TableRowGroup;
@@ -770,7 +770,7 @@ class GuildSettingsModalOverview extends PureComponent {
     const obj = { children: items2 };
     const obj2 = { style: tmp.overview, contentContainerStyle: items, children: closure_21(Stack, obj3) };
     items = [tmp.overviewContent, this.props.contentContainerStyle];
-    const Form = _mod8420.Form;
+    const Form = _mod8422.Form;
     obj3 = { style: tmp.stackPadding, spacing: nativeDefault.space.PX_24, children: items1 };
     Stack = Stack_Stack.Stack;
     items1 = [this.renderGuildName(), this.renderSummaries(), this.renderAFKSettings(), this.renderSystemMessageSettings(), this.renderDefaultNotificationSettings(), this.renderBoostProgressBar(), this.renderDescription(), this.renderBanner(), this.renderSplash(), this.renderDeleteGuild()];

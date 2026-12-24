@@ -1,13 +1,13 @@
-// Module ID: 7997
-// Function ID: 7998
+// Module ID: 7999
+// Function ID: 8000
 // Name: ConjurePublishStatusStore
-// Dependencies: [5552, 504, 558, 7998, 572, 2]
+// Dependencies: [5552, 504, 558, 8000, 572, 2]
 
-// Module 7997 (ConjurePublishStatusStore)
+// Module 7999 (ConjurePublishStatusStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import shallowEqual from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import conjureViewsStatus from "conjureViewsStatus" /* 7998 */;
+import conjureViewsStatus from "conjureViewsStatus" /* 8000 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;
 
@@ -50,8 +50,8 @@ class ConjurePublishStatusStore extends Store {
     }
     return value;
   }
-  getPublishProgress(projectId) {
-    let value = map3.get(projectId);
+  getPublishProgress(c0) {
+    let value = map3.get(c0);
     if (value == null) {
       value = null;
     }

@@ -1,10 +1,10 @@
-// Module ID: 8023
-// Function ID: 8024
+// Module ID: 8025
+// Function ID: 8026
 // Name: leaveFrame
 // Dependencies: [5579, 1258, 572, 2]
 // Exports: leaveFrame
 
-// Module 8023 (leaveFrame)
+// Module 8025 (leaveFrame)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import FramesStore from "FramesStore" /* 5579 */;

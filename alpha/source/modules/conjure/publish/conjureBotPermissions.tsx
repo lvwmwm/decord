@@ -1,13 +1,13 @@
-// Module ID: 7987
-// Function ID: 7988
+// Module ID: 7989
+// Function ID: 7990
 // Name: conjureBotPermissions
-// Dependencies: [1071, 1083, 7988, 2]
+// Dependencies: [1071, 1083, 7990, 2]
 // Exports: approvesConjureProjectPermissions, conjureBotPermissionEntries, conjureBotPermissionNames, conjureBotPermissionsWithin, conjureBotPermissionsWithout, conjurePendingBotPermissions
 
-// Module 7987 (conjureBotPermissions)
+// Module 7989 (conjureBotPermissions)
 import Constants from "Constants" /* 1071 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
-import permissions from "permissions" /* 7988 */;
+import permissions from "permissions" /* 7990 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

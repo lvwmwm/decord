@@ -1,15 +1,15 @@
-// Module ID: 17941
-// Function ID: 17942
+// Module ID: 17953
+// Function ID: 17954
 // Name: FavoritesGuildToggleSetting
-// Dependencies: [8658, 12307, 1114, 4077, 17942, 10998, 2]
+// Dependencies: [8660, 12313, 1114, 4077, 17954, 11001, 2]
 
-// Module 17941 (FavoritesGuildToggleSetting)
+// Module 17953 (FavoritesGuildToggleSetting)
 import intl2 from "intl" /* 1114 */;
 import _modDef4077 from "module_4077" /* 4077 */;
-import SettingsConstants from "SettingsConstants" /* 8658 */;
-import FavoritesActionCreators from "FavoritesActionCreators" /* 10998 */;
-import useIsFavoritesGuildVisibleDefault from "useIsFavoritesGuildVisible" /* 17942 */;
-import SettingBuilders from "SettingBuilders" /* 12307 */;
+import SettingsConstants from "SettingsConstants" /* 8660 */;
+import FavoritesActionCreators from "FavoritesActionCreators" /* 11001 */;
+import useIsFavoritesGuildVisibleDefault from "useIsFavoritesGuildVisible" /* 17954 */;
+import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

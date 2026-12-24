@@ -1,9 +1,9 @@
-// Module ID: 17609
-// Function ID: 17610
+// Module ID: 17621
+// Function ID: 17622
 // Name: BountiesCtaHeader
-// Dependencies: [109, 19, 17, 5399, 9894, 6271, 21, 575, 5944, 5398, 504, 9142, 17586, 10044, 5939, 1114, 5925, 17596, 6278, 9934, 6274, 9945, 17531, 17533, 17610, 17611, 1189, 17612, 17613, 5431, 17142, 15006, 2]
+// Dependencies: [109, 19, 17, 5399, 9897, 6271, 21, 575, 5944, 5398, 504, 9144, 17598, 10047, 5939, 1114, 5925, 17608, 6278, 9937, 6274, 9948, 17543, 17545, 17622, 17623, 1189, 17624, 17625, 5431, 17154, 15016, 2]
 
-// Module 17609 (BountiesCtaHeader)
+// Module 17621 (BountiesCtaHeader)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -12,21 +12,21 @@ import components_Button_Button from "components/Button/Button" /* 5939 */;
 import ButtonConstants from "ButtonConstants" /* 5944 */;
 import QuestTypes from "QuestTypes" /* 6274 */;
 import AdCreativeType from "AdCreativeType" /* 6278 */;
-import common_Video from "common/Video" /* 9142 */;
-import AnalyticsActions from "AnalyticsActions" /* 9934 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9945 */;
-import AssetUtils from "AssetUtils" /* 10044 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17531 */;
-import BountiesModalTypes from "BountiesModalTypes" /* 17533 */;
-import _modDef17586 from "module_17586" /* 17586 */;
-import openBountiesNuxPromoSheetDefault from "openBountiesNuxPromoSheet" /* 17596 */;
-import BountiesBannerBackgroundDefault from "BountiesBannerBackground" /* 17610 */;
-import _modDef17611 from "module_17611" /* 17611 */;
+import common_Video from "common/Video" /* 9144 */;
+import AnalyticsActions from "AnalyticsActions" /* 9937 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9948 */;
+import AssetUtils from "AssetUtils" /* 10047 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17543 */;
+import BountiesModalTypes from "BountiesModalTypes" /* 17545 */;
+import _modDef17598 from "module_17598" /* 17598 */;
+import openBountiesNuxPromoSheetDefault from "openBountiesNuxPromoSheet" /* 17608 */;
+import BountiesBannerBackgroundDefault from "BountiesBannerBackground" /* 17622 */;
+import _modDef17623 from "module_17623" /* 17623 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
-import AdContentSeenStore from "AdContentSeenStore" /* 9894 */;
+import AdContentSeenStore from "AdContentSeenStore" /* 9897 */;
 import QuestConstants from "QuestConstants" /* 6271 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -50,10 +50,10 @@ function StarfieldBackground(isInView) {
   const obj = get_initialized;
   let stateFromStores = obj.useStateFromStores(items, () => useReducedMotion.useReducedMotion);
   const obj2 = { source: obj3, poster: result, posterResizeMode: "cover", style: metroRequire.absoluteFillObject, resizeMode: "cover", muted: true, disableFocus: true, preventsDisplaySleepDuringVideoPlayback: false, paused: stateFromStores, importantForAccessibility: "no-hide-descendants" };
-  obj3 = { uri: _modDef17586 };
+  obj3 = { uri: _modDef17598 };
   const VideoComponent = common_Video.VideoComponent;
   const obj4 = AssetUtils;
-  result = obj4.convertVideoToFirstFrameImageWithMediaProxy(_modDef17586);
+  result = obj4.convertVideoToFirstFrameImageWithMediaProxy(_modDef17598);
   const tmp2 = authStore2;
   if (!stateFromStores) {
     stateFromStores = !isInView;
@@ -158,7 +158,7 @@ function BountiesCtaHeaderInner(bounties) {
   }
   let obj3 = { style: items3, children: closure_13(tmp11, obj4) };
   items3[1] = headerRoundedBottom;
-  obj4 = { uri: _modDef17611, isInView, style: items4, children: items5 };
+  obj4 = { uri: _modDef17623, isInView, style: items4, children: items5 };
   items4 = [tmp.header, tmp7Result && tmp.headerWithFooter, ];
   let headerRoundedBottom2 = tmp9Result2;
   tmp11 = BountiesBannerBackgroundDefault;

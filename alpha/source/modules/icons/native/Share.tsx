@@ -1,11 +1,11 @@
-// Module ID: 10949
-// Function ID: 10950
+// Module ID: 10952
+// Function ID: 10953
 // Name: Share
-// Dependencies: [1383, 10950, 10951, 2]
+// Dependencies: [1383, 10953, 10954, 2]
 
-// Module 10949 (Share)
-import AssetRegistryDefault from "AssetRegistry" /* 10950 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 10951 */;
+// Module 10952 (Share)
+import AssetRegistryDefault from "AssetRegistry" /* 10953 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 10954 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 

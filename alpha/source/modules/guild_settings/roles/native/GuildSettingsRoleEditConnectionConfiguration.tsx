@@ -1,10 +1,10 @@
-// Module ID: 21104
-// Function ID: 21105
+// Module ID: 21118
+// Function ID: 21119
 // Name: GuildSettingsRoleEditConnectionConfiguration
-// Dependencies: [32, 19, 17, 1071, 7859, 21, 5398, 575, 6214, 12454, 1189, 1419, 5405, 7022, 1114, 7031, 7106, 7879, 21105, 1383, 5925, 7643, 7113, 2]
+// Dependencies: [32, 19, 17, 1071, 7859, 21, 5398, 575, 6214, 12460, 1189, 1419, 5405, 7022, 1114, 7031, 7106, 7879, 21119, 1383, 5925, 7643, 7113, 2]
 // Exports: default
 
-// Module 21104 (GuildSettingsRoleEditConnectionConfiguration)
+// Module 21118 (GuildSettingsRoleEditConnectionConfiguration)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants2 from "Constants" /* 1071 */;
@@ -17,8 +17,8 @@ import useThemeDefault from "useTheme" /* 6214 */;
 import XSmallIcon from "XSmallIcon" /* 7106 */;
 import TableRowGroup3 from "TableRowGroup" /* 7113 */;
 import PlatformsDefault from "Platforms" /* 7643 */;
-import useGetOrFetchApplicationBatched2 from "useGetOrFetchApplicationBatched" /* 12454 */;
-import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 21105 */;
+import useGetOrFetchApplicationBatched2 from "useGetOrFetchApplicationBatched" /* 12460 */;
+import RoleConnectionRequirementUtils from "RoleConnectionRequirementUtils" /* 21119 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 7859 */;
@@ -244,7 +244,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
   }
   let tmp2 = metadataField;
   let tmp3 = dependencyMap;
-  let obj = metadataField(21105);
+  let obj = metadataField(21119);
   const realizedOperatorForResult = obj.realizedOperatorFor(operator);
   c7 = realizedOperatorForResult;
   value = undefined;
@@ -253,7 +253,7 @@ function NumericalConfigRule(existingPendingConfiguration) {
       value = iter.value;
     }
   }
-  const tmp2Result = tmp2(21105);
+  const tmp2Result = tmp2(21119);
   const str = tmp2Result.displayedValueFor(value, realizedOperatorForResult);
   str1 = str.toString();
   [value, tmp10] = react.useState(str1);

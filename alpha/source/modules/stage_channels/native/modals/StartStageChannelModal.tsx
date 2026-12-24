@@ -1,10 +1,10 @@
-// Module ID: 15082
-// Function ID: 15083
+// Module ID: 15092
+// Function ID: 15093
 // Name: StartStageChannelModal
-// Dependencies: [5, 32, 19, 17, 5254, 6242, 1071, 5255, 21, 5398, 575, 5973, 7031, 1114, 1189, 7624, 9489, 6873, 504, 7891, 8420, 5925, 13039, 15083, 15084, 5934, 1259, 2027, 8183, 7894, 6078, 13679, 15085, 8206, 5939, 7790, 6868, 2]
+// Dependencies: [5, 32, 19, 17, 5254, 6242, 1071, 5255, 21, 5398, 575, 5973, 7031, 1114, 1189, 7624, 9492, 6873, 504, 7892, 8422, 5925, 13047, 15093, 15094, 5934, 1259, 2027, 8185, 7895, 6078, 13687, 15095, 8208, 5939, 7790, 6868, 2]
 // Exports: default
 
-// Module 15082 (StartStageChannelModal)
+// Module 15092 (StartStageChannelModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -17,9 +17,9 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import GuildIcon from "GuildIcon" /* 6873 */;
 import Pressables from "Pressables" /* 7031 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7624 */;
-import HotspotStore2 from "HotspotStore" /* 7891 */;
-import _mod8420 from "module_8420" /* 8420 */;
-import StageSparkleDefault from "StageSparkle" /* 9489 */;
+import HotspotStore2 from "HotspotStore" /* 7892 */;
+import _mod8422 from "module_8422" /* 8422 */;
+import StageSparkleDefault from "StageSparkle" /* 9492 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -108,9 +108,9 @@ class NotificationToggle {
     });
     const obj = { DEPRECATED_style: tmp.notificationToggle, label: tmp7(metroImportDefault, obj2), onPress: onToggle, trailing: gesture(native.Checkbox, { selected: sendStartNotification }) };
     obj2 = { style: tmp.label, children: items1 };
-    const FormRow = _mod8420.FormRow;
+    const FormRow = _mod8422.FormRow;
     const obj3 = { text: intl.string(intl9.t.BYJgew) };
-    const FormLabel = _mod8420.FormLabel;
+    const FormLabel = _mod8422.FormLabel;
     intl = intl9.intl;
     items1 = [gesture(FormLabel, obj3), ];
     let tmp6Result = null;

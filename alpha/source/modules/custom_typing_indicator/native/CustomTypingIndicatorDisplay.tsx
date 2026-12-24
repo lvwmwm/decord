@@ -1,14 +1,14 @@
-// Module ID: 13466
-// Function ID: 13467
+// Module ID: 13474
+// Function ID: 13475
 // Name: CustomTypingIndicatorDisplay
-// Dependencies: [19, 21, 5398, 1114, 13453, 5924, 13467, 5925, 7031, 575, 2]
+// Dependencies: [19, 21, 5398, 1114, 13461, 5924, 13475, 5925, 7031, 575, 2]
 // Exports: default
 
-// Module 13466 (CustomTypingIndicatorDisplay)
+// Module 13474 (CustomTypingIndicatorDisplay)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
-import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13453 */;
-import CustomTypingIndicatorGlyphDefault from "CustomTypingIndicatorGlyph" /* 13467 */;
+import CustomTypingIndicatorUtils from "CustomTypingIndicatorUtils" /* 13461 */;
+import CustomTypingIndicatorGlyphDefault from "CustomTypingIndicatorGlyph" /* 13475 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

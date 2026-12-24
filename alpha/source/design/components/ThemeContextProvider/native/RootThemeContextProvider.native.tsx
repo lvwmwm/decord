@@ -1,10 +1,10 @@
-// Module ID: 14979
-// Function ID: 14980
+// Module ID: 14989
+// Function ID: 14990
 // Name: ThemeContextProvider/RootThemeContextProvider
 // Dependencies: [19, 1082, 21, 5431, 2]
 // Exports: DisableCustomTheme, RootThemeContextProvider
 
-// Module 14979 (ThemeContextProvider/RootThemeContextProvider)
+// Module 14989 (ThemeContextProvider/RootThemeContextProvider)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1082 */;
 import native from "native" /* 5431 */;

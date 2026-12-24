@@ -1,10 +1,10 @@
-// Module ID: 9313
-// Function ID: 9314
+// Module ID: 9316
+// Function ID: 9317
 // Name: ForumHooks
-// Dependencies: [5, 19, 6283, 6329, 6330, 8455, 5250, 6250, 5262, 5330, 5577, 1392, 9314, 8451, 9315, 8452, 8463, 1071, 5256, 1113, 504, 8462, 572, 12, 1258, 5934, 11, 8486, 5258, 8619, 6711, 8765, 9199, 9316, 7777, 2]
+// Dependencies: [5, 19, 6283, 6329, 6330, 8457, 5250, 6250, 5262, 5330, 5577, 1392, 9317, 8453, 9318, 8454, 8465, 1071, 5256, 1113, 504, 8464, 572, 12, 1258, 5934, 11, 8488, 5258, 8621, 6711, 8767, 9201, 9319, 7777, 2]
 // Exports: getForumPostAuthor, useAutomaticForumSearch, useCanManageChannel, useCanSearchForumPosts, useCanViewArchivedPosts, useChannelTemplate, useDefaultReactionEmoji, useExistingPin, useFacepileUsers, useForumActiveThreadIds, useForumPostAuthor, useForumPostFirstMessageMarkup, useForumPostMessageAuthor, useForumPostReadStates, useForumSearchQuery, useForumSearchState, useForumThreadsForChannelList, useHasForumSearchQuery, useLastActiveTimestamp, useLoadForumUnreadCounts, useMaxPossibleForumPostReactions, useMessageCount, useMostUsedReaction, useSomeForumPostReactions, useUnreadThreadsCountForParent
 
-// Module 9313 (ForumHooks)
+// Module 9316 (ForumHooks)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import _modDef12 from "module_12" /* 12 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -14,26 +14,26 @@ import ChannelConstants from "ChannelConstants" /* 5256 */;
 import ThreadSortOrder from "ThreadSortOrder" /* 5258 */;
 import useMessageAuthor from "useMessageAuthor" /* 6711 */;
 import ReadStateActionCreators from "ReadStateActionCreators" /* 7777 */;
-import ForumUtils from "ForumUtils" /* 8462 */;
-import ForumConstants from "ForumConstants" /* 8463 */;
-import ThreadUtils from "ThreadUtils" /* 8486 */;
-import renderMessageMarkupDefault from "renderMessageMarkup" /* 8765 */;
+import ForumUtils from "ForumUtils" /* 8464 */;
+import ForumConstants from "ForumConstants" /* 8465 */;
+import ThreadUtils from "ThreadUtils" /* 8488 */;
+import renderMessageMarkupDefault from "renderMessageMarkup" /* 8767 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6283 */;
 import ActiveJoinedThreadsStore from "ActiveJoinedThreadsStore" /* 6329 */;
 import ActiveThreadsStore from "ActiveThreadsStore" /* 6330 */;
-import ThreadMessageStore from "ThreadMessageStore" /* 8455 */;
+import ThreadMessageStore from "ThreadMessageStore" /* 8457 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildMemberRequesterStore from "GuildMemberRequesterStore" /* 6250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import UserStore from "UserStore" /* 1392 */;
-import ForumActivePostStore from "ForumActivePostStore" /* 9314 */;
-import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8451 */;
-import ForumPostUnreadCountStore from "ForumPostUnreadCountStore" /* 9315 */;
-import ForumSearchStore from "ForumSearchStore" /* 8452 */;
+import ForumActivePostStore from "ForumActivePostStore" /* 9317 */;
+import ForumPostMessagesStore from "ForumPostMessagesStore" /* 8453 */;
+import ForumPostUnreadCountStore from "ForumPostUnreadCountStore" /* 9318 */;
+import ForumSearchStore from "ForumSearchStore" /* 8454 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -44,9 +44,9 @@ let closure_20;
 let closure_21;
 let closure_22;
 let closure_23;
-const f98467 = (count) => count.count + count.burst_count;
-const f98468 = (burst_count) => burst_count.burst_count;
-const f98470 = () => PermissionStore.can(constants.READ_MESSAGE_HISTORY, closure_0);
+const f98561 = (count) => count.count + count.burst_count;
+const f98562 = (burst_count) => burst_count.burst_count;
+const f98564 = () => PermissionStore.can(constants.READ_MESSAGE_HISTORY, closure_0);
 const ForumTimestampFormats = ForumConstants.ForumTimestampFormats;
 ({ AnalyticsObjectTypes: closure_20, AnalyticsObjects: closure_21, EMPTY_STRING_SNOWFLAKE_ID: closure_22, Permissions: closure_23 } = Constants);
 const ChannelFlags = ChannelConstants.ChannelFlags;
@@ -180,7 +180,7 @@ export function useMostUsedReaction(reactions) {
       reactions = [];
     }
     if (0 !== reactions.length) {
-      const items = [f98467, f98468];
+      const items = [f98561, f98562];
       const obj = _modDef12;
       return obj.orderBy(reactions, items, ["desc", "desc"])[0];
     }
@@ -289,7 +289,7 @@ export function useSomeForumPostReactions(message) {
     }
     let orderByResult = reactions;
     if (flag) {
-      const items = [f98467, f98468];
+      const items = [f98561, f98562];
       const obj = _modDef12;
       orderByResult = obj.orderBy(reactions, items, ["desc", "desc"]);
     }
@@ -366,7 +366,7 @@ export function useMaxPossibleForumPostReactions(message) {
     if (reactions == null) {
       reactions = [];
     }
-    const items = [f98467, f98468];
+    const items = [f98561, f98562];
     const obj = _modDef12;
     return obj.orderBy(reactions, items, ["desc", "desc"]);
   }, items1);
@@ -675,7 +675,7 @@ export function useCanSearchForumPosts(channel) {
   _require = channel;
   const items = [PermissionStore];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f98470);
+  return obj.useStateFromStores(items, f98564);
 }
 export function useCanViewArchivedPosts(channel) {
   _require = channel;
@@ -729,7 +729,7 @@ export function useAutomaticForumSearch(channel, tagFilter, tagSetting) {
   _require = channel;
   let obj2 = require("get initialized");
   const items1 = [PermissionStore];
-  const stateFromStores = obj2.useStateFromStores(items1, f98470);
+  const stateFromStores = obj2.useStateFromStores(items1, f98564);
   const ref = isSearchLoading.useRef(null);
   const useRef = isSearchLoading.useRef;
   set = new Set();

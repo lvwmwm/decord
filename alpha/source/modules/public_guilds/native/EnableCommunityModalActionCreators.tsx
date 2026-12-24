@@ -1,13 +1,13 @@
-// Module ID: 21176
-// Function ID: 21177
+// Module ID: 21190
+// Function ID: 21191
 // Name: EnableCommunityModalActionCreators
-// Dependencies: [9445, 8732, 9444, 5973, 21177, 2128, 2]
+// Dependencies: [9448, 8734, 9447, 5973, 21191, 2128, 2]
 
-// Module 21176 (EnableCommunityModalActionCreators)
+// Module 21190 (EnableCommunityModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2128 */;
-import PublicGuildsConstants from "PublicGuildsConstants" /* 8732 */;
-import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9444 */;
-import GuildSettingsStore from "GuildSettingsStore" /* 9445 */;
+import PublicGuildsConstants from "PublicGuildsConstants" /* 8734 */;
+import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9447 */;
+import GuildSettingsStore from "GuildSettingsStore" /* 9448 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
@@ -29,7 +29,7 @@ let obj = {
     }
     updateGuild({ rulesChannelId });
     const tmpResult = ModalActionCreatorsDefault;
-    tmpResult.pushLazy(asyncRequire(21177, tmp2.paths), undefined, ENABLED_COMMUNITY_MODAL_KEY);
+    tmpResult.pushLazy(asyncRequire(21191, tmp2.paths), undefined, ENABLED_COMMUNITY_MODAL_KEY);
   },
   close() {
     const obj = ModalActionCreatorsDefault;

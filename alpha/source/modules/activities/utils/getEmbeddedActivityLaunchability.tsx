@@ -1,15 +1,15 @@
-// Module ID: 13430
-// Function ID: 13431
+// Module ID: 13438
+// Function ID: 13439
 // Name: getEmbeddedActivityLaunchability
-// Dependencies: [5250, 5262, 5330, 5590, 2153, 1071, 10154, 6068, 504, 1114, 2]
+// Dependencies: [5250, 5262, 5330, 5590, 2153, 1071, 10157, 6068, 504, 1114, 2]
 // Exports: getEmbeddedActivityLaunchabilityForChannel, getEmbeddedActivityLaunchabilityLabel, useEmbeddedActivityLaunchability
 
-// Module 13430 (getEmbeddedActivityLaunchability)
+// Module 13438 (getEmbeddedActivityLaunchability)
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
 import Constants2 from "Constants" /* 2153 */;
 import AgeGateUtils from "AgeGateUtils" /* 6068 */;
-import useIsActivitiesEnabledForCurrentPlatform from "useIsActivitiesEnabledForCurrentPlatform" /* 10154 */;
+import useIsActivitiesEnabledForCurrentPlatform from "useIsActivitiesEnabledForCurrentPlatform" /* 10157 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;

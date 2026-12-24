@@ -1,9 +1,9 @@
-// Module ID: 8474
-// Function ID: 8475
+// Module ID: 8476
+// Function ID: 8477
 // Name: DraftActionCreators
 // Dependencies: [572, 2]
 
-// Module 8474 (DraftActionCreators)
+// Module 8476 (DraftActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

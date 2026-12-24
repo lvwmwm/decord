@@ -1,27 +1,18 @@
 // Module ID: 16741
 // Function ID: 16742
-// Dependencies: [16739, 16713]
+// Dependencies: [16742]
 
 // Module 16741
-import _mod16713 from "module_16713" /* 16713 */;
-import _mod16739 from "module_16739" /* 16739 */;
+import prop_mod from "module_16742" /* 16742 */;
 
+let prop = prop_mod;
+if (prop) {
+  const _Symbol = Symbol;
+  prop = !Symbol.sham;
+}
+if (prop) {
+  const _Symbol2 = Symbol;
+  prop = typeof Symbol.iterator === "symbol";
+}
 
-export default function(arg0, arg1) {
-  let tmp3;
-  if (arguments.length < 2) {
-    const tmp7 = _mod16713[arg0];
-    let tmp8;
-    if (_mod16739(tmp7)) {
-      tmp8 = tmp7;
-    }
-    tmp3 = tmp8;
-  } else {
-    tmp3 = _mod16713[arg0];
-    const tmp = require;
-    if (tmp3) {
-      tmp3 = tmp(16713)[arg0][arg1];
-    }
-  }
-  return tmp3;
-};
+export default prop;

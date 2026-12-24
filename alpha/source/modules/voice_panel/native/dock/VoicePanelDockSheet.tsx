@@ -1,24 +1,24 @@
-// Module ID: 20470
-// Function ID: 20471
+// Module ID: 20484
+// Function ID: 20485
 // Name: VoicePanelDockSheet
-// Dependencies: [19, 17, 12113, 12137, 21, 12149, 5916, 575, 5395, 1662, 12112, 20471, 19210, 2]
+// Dependencies: [19, 17, 12117, 12141, 21, 12155, 5916, 575, 5395, 1662, 12116, 20485, 19222, 2]
 // Exports: VoicePanelContentWithDock, getDockSheetShadowOpacity, getDockSheetShape, getDockSheetSurfaceStyle, getDockSheetTransform, useDockSheetSurfaceFills
 
-// Module 20470 (VoicePanelDockSheet)
+// Module 20484 (VoicePanelDockSheet)
 import react_native from "react-native" /* 17 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import ColorUtils from "ColorUtils" /* 5395 */;
-import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12112 */;
-import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12149 */;
-import VoicePanelDockDefault from "VoicePanelDock" /* 19210 */;
-import useVoicePanelDockStatusDefault from "useVoicePanelDockStatus" /* 20471 */;
+import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
+import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12155 */;
+import VoicePanelDockDefault from "VoicePanelDock" /* 19222 */;
+import useVoicePanelDockStatusDefault from "useVoicePanelDockStatus" /* 20485 */;
 import react from "react" /* 19 */;
-import VoicePanelConstants from "VoicePanelConstants" /* 12113 */;
-import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12137 */;
+import VoicePanelConstants from "VoicePanelConstants" /* 12117 */;
+import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12141 */;
 import Fragment from "Fragment" /* 21 */;
 import size_mod from "module_2" /* 2 */;
 
-let diff, max, opacity, value;
+let diff, opacity, tmp4;
 
 let DOCK_PRESS_EXTENSION;
 let DOCK_SETTLE_PROGRESS;
@@ -182,13 +182,15 @@ const items7 = [tmp21, tmp22, tmp23];
 getDockSheetShadowOpacity.__closure = items7;
 getDockSheetShadowOpacity.__workletHash = 12557842886465;
 getDockSheetShadowOpacity.__initData = tmp20;
-let closure_9 = { code: "(function VoicePanelDockSheetTsx5(){let[dockMinimizeProgress,wrapperDimensions,dockJoinMorphOrigin,isDockConnected,mode,VoicePanelModes,SHEET_MORPH_JOINING_PANEL_FADE,isDockExpanding,SHEET_MORPH_EXPANDING_PANEL_FADE,SHEET_MORPH_DOCKING_PANEL_FADE,dockContentSwap,getSheetMorphFadeProgress,isDockRowTouchable]=this.__closure;const progress=1-dockMinimizeProgress.get();const{drawerHeight:drawerHeight}=wrapperDimensions.get();const isJoining=dockJoinMorphOrigin.get()!=null;if(!isDockConnected.get()||drawerHeight<=0){const isShowingContent=mode.get()!==VoicePanelModes.PIP||isJoining;return{opacity:isShowingContent?1:0,pointerEvents:'box-none'};}const fade=isJoining?SHEET_MORPH_JOINING_PANEL_FADE:isDockExpanding.get()?SHEET_MORPH_EXPANDING_PANEL_FADE:SHEET_MORPH_DOCKING_PANEL_FADE;return{opacity:Math.max(dockContentSwap.get(),getSheetMorphFadeProgress(progress,fade.start,fade.end)),pointerEvents:isDockRowTouchable(progress)?'none':'box-none'};})" };
+let closure_9 = { code: "(function VoicePanelDockSheetTsx5(){let[dockMinimizeProgress,wrapperDimensions,dockJoinMorphOrigin,isDockConnected,mode,VoicePanelModes,SHEET_MORPH_JOINING_PANEL_FADE,isRemoteDrawer,SHEET_MORPH_REMOTE_DRAWER_CLOSING_FADE,isDockExpanding,SHEET_MORPH_EXPANDING_PANEL_FADE,SHEET_MORPH_DOCKING_PANEL_FADE,getSheetMorphFadeProgress,isRemoteDrawerShown,dockContentSwap,isDockRowTouchable]=this.__closure;const progress=1-dockMinimizeProgress.get();const{drawerHeight:drawerHeight}=wrapperDimensions.get();const isJoining=dockJoinMorphOrigin.get()!=null;if(!isDockConnected.get()||drawerHeight<=0){const isShowingContent=mode.get()!==VoicePanelModes.PIP||isJoining;return{opacity:isShowingContent?1:0,pointerEvents:'box-none'};}const fade=isJoining?SHEET_MORPH_JOINING_PANEL_FADE:isRemoteDrawer.get()?SHEET_MORPH_REMOTE_DRAWER_CLOSING_FADE:isDockExpanding.get()?SHEET_MORPH_EXPANDING_PANEL_FADE:SHEET_MORPH_DOCKING_PANEL_FADE;const fadeProgress=getSheetMorphFadeProgress(progress,fade.start,fade.end);return{opacity:!isJoining&&isRemoteDrawerShown.get()?1:Math.max(dockContentSwap.get(),fadeProgress),pointerEvents:isDockRowTouchable(progress)?'none':'box-none'};})" };
 let closure_10 = react.memo(function SheetFullscreenContent(children) {
   let dockContentSwap;
   let dockJoinMorphOrigin;
   let dockMinimizeProgress;
   let isDockConnected;
   let isDockExpanding;
+  let isRemoteDrawer;
+  let isRemoteDrawerShown;
   let items2;
   let mode;
   let tmp10;
@@ -200,6 +202,9 @@ let closure_10 = react.memo(function SheetFullscreenContent(children) {
   let tmp16;
   let tmp17;
   let tmp18;
+  let tmp19;
+  let tmp20;
+  let tmp21;
   let tmp5;
   let tmp6;
   let tmp7;
@@ -209,17 +214,19 @@ let closure_10 = react.memo(function SheetFullscreenContent(children) {
   children = children.children;
   let tmp2 = dependencyMap;
   const context = react.useContext(VoicePanelStateContextDefault);
-  ({ dockContentSwap, isDockConnected, isDockExpanding, dockJoinMorphOrigin, mode, dockMinimizeProgress, wrapperDimensions } = context);
-  let tmp4 = _mod1662;
-  const items = [closure_9, dockMinimizeProgress, wrapperDimensions, dockJoinMorphOrigin, isDockConnected, mode, VoicePanelModes, , , , , , , ];
-  const useAnimatedStyle = tmp4.useAnimatedStyle;
+  ({ dockContentSwap, isDockConnected, isDockExpanding, isRemoteDrawer, isRemoteDrawerShown, dockJoinMorphOrigin, mode, dockMinimizeProgress, wrapperDimensions } = context);
+  const items = [closure_9, dockMinimizeProgress, wrapperDimensions, dockJoinMorphOrigin, isDockConnected, mode, VoicePanelModes, , , , , , , , , , ];
+  const useAnimatedStyle = _mod1662.useAnimatedStyle;
   items[7] = VoicePanelSheetMorph.SHEET_MORPH_JOINING_PANEL_FADE;
-  items[8] = isDockExpanding;
-  items[9] = VoicePanelSheetMorph.SHEET_MORPH_EXPANDING_PANEL_FADE;
-  items[10] = VoicePanelSheetMorph.SHEET_MORPH_DOCKING_PANEL_FADE;
-  items[11] = dockContentSwap;
-  items[12] = VoicePanelSheetMorph.getSheetMorphFadeProgress;
-  items[13] = VoicePanelSheetMorph.isDockRowTouchable;
+  items[8] = isRemoteDrawer;
+  items[9] = VoicePanelSheetMorph.SHEET_MORPH_REMOTE_DRAWER_CLOSING_FADE;
+  items[10] = isDockExpanding;
+  items[11] = VoicePanelSheetMorph.SHEET_MORPH_EXPANDING_PANEL_FADE;
+  items[12] = VoicePanelSheetMorph.SHEET_MORPH_DOCKING_PANEL_FADE;
+  items[13] = VoicePanelSheetMorph.getSheetMorphFadeProgress;
+  items[14] = isRemoteDrawerShown;
+  items[15] = dockContentSwap;
+  items[16] = VoicePanelSheetMorph.isDockRowTouchable;
   let c0;
   let c1;
   let c2;
@@ -233,7 +240,10 @@ let closure_10 = react.memo(function SheetFullscreenContent(children) {
   let c10;
   let c11;
   let c12;
-  [tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18] = items;
+  let c13;
+  let c14;
+  let c15;
+  [tmp5, tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21] = items;
   class VoicePanelDockSheetTsx5 {
     constructor() {
       diff = 1 - closure_0.get();
@@ -243,22 +253,31 @@ let closure_10 = react.memo(function SheetFullscreenContent(children) {
         num = 0;
         if (drawerHeight > 0) {
           if (tmp2) {
-            tmp4 = closure_6;
+            tmp5 = closure_6;
           } else {
             tmp3 = closure_7;
-            tmp4 = closure_7.get() ? closure_8 : closure_9;
+            if (closure_7.get()) {
+              tmp5 = closure_8;
+            } else {
+              tmp4 = closure_9;
+              tmp5 = closure_9.get() ? closure_10 : closure_11;
+            }
+          }
+          tmp6 = closure_12;
+          if (tmp2) {
+            tmp9 = globalThis;
+            _Math = Math;
+            tmp10 = closure_14;
+            num2 = Math.max(closure_14.get(), tmp7);
+          } else {
+            tmp8 = closure_13;
+            num2 = 1;
           }
           obj = { opacity: null, pointerEvents: null };
-          tmp5 = globalThis;
-          _Math = Math;
-          tmp6 = closure_10;
-          max = Math.max;
-          tmp8 = closure_11;
-          value = closure_10.get();
-          obj.opacity = max(value, closure_11(diff, tmp4.start, tmp4.end));
-          tmp9 = closure_12;
+          obj.opacity = num2;
+          tmp11 = closure_15;
           str = "box-none";
-          if (closure_12(diff)) {
+          if (closure_15(diff)) {
             str = "none";
           }
           obj.pointerEvents = str;
@@ -273,9 +292,9 @@ let closure_10 = react.memo(function SheetFullscreenContent(children) {
       return { opacity, pointerEvents: "box-none" };
     }
   }
-  const items1 = [tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18];
+  const items1 = [tmp6, tmp7, tmp8, tmp9, tmp10, tmp11, tmp12, tmp13, tmp14, tmp15, tmp16, tmp17, tmp18, tmp19, tmp20, tmp21];
   VoicePanelDockSheetTsx5.__closure = items1;
-  VoicePanelDockSheetTsx5.__workletHash = 14755707317578;
+  VoicePanelDockSheetTsx5.__workletHash = 10153951810125;
   VoicePanelDockSheetTsx5.__initData = tmp5;
   const animatedStyle = useAnimatedStyle(VoicePanelDockSheetTsx5);
   let obj = { style: items2, children };

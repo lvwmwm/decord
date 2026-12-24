@@ -1,10 +1,10 @@
-// Module ID: 11963
-// Function ID: 11964
+// Module ID: 11966
+// Function ID: 11967
 // Name: reactions/ReactionUtils
-// Dependencies: [5250, 6333, 5767, 1392, 1071, 1395, 21, 5342, 5836, 5837, 8629, 2183, 5834, 11964, 2128, 5991, 11975, 8630, 5785, 11984, 12001, 12002, 12003, 9721, 10338, 5832, 1114, 5925, 2]
+// Dependencies: [5250, 6333, 5767, 1392, 1071, 1395, 21, 5342, 5836, 5837, 8631, 2183, 5834, 11967, 2128, 5991, 11978, 8632, 5785, 11987, 12004, 12005, 12006, 9724, 10341, 5832, 1114, 5925, 2]
 // Exports: handleAddNewReactions, handleOutOfSuperReactions, handleRemoveAllReactions, handleViewPreviewReactions, handleViewReactions
 
-// Module 11963 (reactions/ReactionUtils)
+// Module 11966 (reactions/ReactionUtils)
 import Fragment from "Fragment" /* 21 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
@@ -15,12 +15,12 @@ import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import HapticUtils from "HapticUtils" /* 5836 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;
-import ReactionActionCreators from "ReactionActionCreators" /* 8629 */;
-import MessageReactionsTypes from "MessageReactionsTypes" /* 8630 */;
-import ReactionIcon from "ReactionIcon" /* 9721 */;
-import SuperReactionIcon from "SuperReactionIcon" /* 10338 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12002 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 12003 */;
+import ReactionActionCreators from "ReactionActionCreators" /* 8631 */;
+import MessageReactionsTypes from "MessageReactionsTypes" /* 8632 */;
+import ReactionIcon from "ReactionIcon" /* 9724 */;
+import SuperReactionIcon from "SuperReactionIcon" /* 10341 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12005 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12006 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6333 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
@@ -55,7 +55,7 @@ export function handleOutOfSuperReactions(onDismiss) {
     if (!obj.isPremium(currentUser)) {
       const obj3 = { onDismiss };
       const obj2 = ActionSheetActionCreatorsDefault;
-      openLazyResult = obj2.openLazy(tmp2(2128)(11964, tmp3.paths), "SuperReactionUpsellActionSheet", obj3);
+      openLazyResult = obj2.openLazy(tmp2(2128)(11967, tmp3.paths), "SuperReactionUpsellActionSheet", obj3);
     }
     return openLazyResult;
   }
@@ -81,7 +81,7 @@ export function handleAddNewReactions(channel, id, MESSAGE, burst) {
         const tmp14Result = require("PremiumUtils");
         if (!tmp14Result.isPremium(currentUser1)) {
           const obj3 = require("ActionSheetActionCreators");
-          obj3.openLazy(require("asyncRequire")(MESSAGE[13], MESSAGE.paths), "SuperReactionUpsellActionSheet", { onDismiss: "isArray" });
+          obj3.openLazy(require("asyncRequire")(MESSAGE[13], MESSAGE.paths), "SuperReactionUpsellActionSheet", { onDismiss: "useEffect" });
         }
       }
     }
@@ -174,7 +174,7 @@ export function handleViewReactions(isPoll) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     const obj3 = { messageId, channelId, emoji };
     ActionSheetActionCreatorsDefault;
-    const tmp21 = asyncRequire(11984, dependencyMap.paths);
+    const tmp21 = asyncRequire(11987, dependencyMap.paths);
     const merged2 = Object.assign(merged);
     openLazy(tmp21, "MessageReactions", obj3);
   }
@@ -183,7 +183,7 @@ export function handleViewReactions(isPoll) {
 export function handleViewPreviewReactions(id2, id, emoji) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { messageId: id2, channelId: id, emoji };
-  obj.openLazy(asyncRequire(12001, dependencyMap.paths), "MessagePreviewReactions", obj2);
+  obj.openLazy(asyncRequire(12004, dependencyMap.paths), "MessagePreviewReactions", obj2);
 }
 export const ADD_REACTION_ICONS = obj;
 export const ADD_REACTION_ICON_COMPONENTS = obj2;

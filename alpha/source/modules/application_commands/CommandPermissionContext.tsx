@@ -1,15 +1,15 @@
-// Module ID: 10169
-// Function ID: 10170
+// Module ID: 10172
+// Function ID: 10173
 // Name: CommandPermissionContext
-// Dependencies: [19, 5304, 5253, 5268, 502, 5250, 5311, 5262, 5330, 1392, 1071, 7898, 504, 1083, 2126, 2]
+// Dependencies: [19, 5304, 5253, 5268, 502, 5250, 5311, 5262, 5330, 1392, 1071, 7899, 504, 1083, 2126, 2]
 // Exports: buildPermissionContext, computeCommandContextType, getContextGuildId, usePermissionContext
 
-// Module 10169 (CommandPermissionContext)
+// Module 10172 (CommandPermissionContext)
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
 import Server from "Server" /* 2126 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
-import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7898 */;
+import AgeRestrictedContentSettingsUtils from "AgeRestrictedContentSettingsUtils" /* 7899 */;
 import react_mod from "react" /* 19 */;
 import ImpersonateStore from "ImpersonateStore" /* 5304 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

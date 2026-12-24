@@ -1,10 +1,10 @@
-// Module ID: 14602
-// Function ID: 14603
+// Module ID: 14611
+// Function ID: 14612
 // Name: PremiumSubscriptionUpsell
-// Dependencies: [19, 17, 2199, 1392, 1071, 6207, 1394, 21, 5398, 575, 7045, 1114, 2034, 504, 2183, 5952, 1091, 5925, 6121, 14603, 14604, 10446, 5939, 2]
+// Dependencies: [19, 17, 2199, 1392, 1071, 6207, 1394, 21, 5398, 575, 7045, 1114, 2034, 504, 2183, 5952, 1091, 5925, 6121, 14612, 14613, 10449, 5939, 2]
 // Exports: default
 
-// Module 14602 (PremiumSubscriptionUpsell)
+// Module 14611 (PremiumSubscriptionUpsell)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -16,9 +16,9 @@ import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import ColorConstants from "ColorConstants" /* 6207 */;
 import CheckmarkLargeIcon from "CheckmarkLargeIcon" /* 7045 */;
-import PremiumFeatureListDefault from "PremiumFeatureList" /* 10446 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14603 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 14604 */;
+import PremiumFeatureListDefault from "PremiumFeatureList" /* 10449 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14612 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 14613 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import LocaleStore from "LocaleStore" /* 2199 */;

@@ -1,9 +1,9 @@
-// Module ID: 10653
-// Function ID: 10654
+// Module ID: 10656
+// Function ID: 10657
 // Name: BalanceCounter
-// Dependencies: [32, 19, 21, 1662, 5412, 5936, 1715, 10654, 5925, 2]
+// Dependencies: [32, 19, 21, 1662, 5412, 5936, 1715, 10657, 5925, 2]
 
-// Module 10653 (BalanceCounter)
+// Module 10656 (BalanceCounter)
 import Fragment from "Fragment" /* 21 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import _mod1715 from "module_1715" /* 1715 */;

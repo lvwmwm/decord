@@ -1,17 +1,17 @@
-// Module ID: 12608
-// Function ID: 12609
+// Module ID: 12614
+// Function ID: 12615
 // Name: PlaintextFilePreviewModal
-// Dependencies: [5, 32, 19, 17, 1082, 21, 5398, 575, 5973, 12607, 8877, 12609, 6113, 8745, 12611, 5925, 1114, 6867, 12612, 12613, 12614, 12622, 7801, 7050, 10247, 8093, 8087, 12623, 2]
+// Dependencies: [5, 32, 19, 17, 1082, 21, 5398, 575, 5973, 12613, 8879, 12615, 6113, 8747, 12617, 5925, 1114, 6867, 12618, 12619, 12620, 12628, 7801, 7050, 10250, 8095, 8089, 12629, 2]
 // Exports: default
 
-// Module 12608 (PlaintextFilePreviewModal)
+// Module 12614 (PlaintextFilePreviewModal)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl4 from "intl" /* 1114 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import NavigatorHeader from "NavigatorHeader" /* 7050 */;
 import CheckmarkSmallIcon2 from "CheckmarkSmallIcon" /* 7801 */;
-import openPlaintextFilePreview from "openPlaintextFilePreview" /* 12607 */;
+import openPlaintextFilePreview from "openPlaintextFilePreview" /* 12613 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -53,7 +53,7 @@ function PlaintextFilePreviewContent(wordWrap) {
   const tmp = closure_11();
   const tmp2 = fileContents;
   let tmp3 = dependencyMap;
-  let obj = fileContents(12611);
+  let obj = fileContents(12617);
   const downloadedFile = obj.useDownloadedFile(url, undefined);
   ({ fileContents, hadError } = downloadedFile);
   let tmp5 = !renderMarkdown;
@@ -61,8 +61,8 @@ function PlaintextFilePreviewContent(wordWrap) {
   if (!renderMarkdown) {
     tmp5 = !hadError;
   }
-  const useLinearHighlightLanguage = tmp2(8745).useLinearHighlightLanguage;
-  tmp2(8745);
+  const useLinearHighlightLanguage = tmp2(8747).useLinearHighlightLanguage;
+  tmp2(8747);
   const parts = fileName.split(".");
   let tmp8 = null;
   const atResult = parts.at(-1);
@@ -192,7 +192,7 @@ function PlaintextFilePreviewContent(wordWrap) {
     return closure_8(closure_7, obj4);
   } else {
     let obj10;
-    const tmp2Result2 = tmp2(12611);
+    const tmp2Result2 = tmp2(12617);
     const bytesLeftNotice = tmp2Result2.getBytesLeftNotice(bytesLeft);
     const obj5 = { variant: "body-sm/normal", color: "text-default", style: tmp.code, selectable: true, children: items1 };
     let tmp15 = fileContents;
@@ -200,7 +200,7 @@ function PlaintextFilePreviewContent(wordWrap) {
     const tmp29 = closure_9;
     if (null != spans) {
       let obj7 = { text: fileContents, spans, maxRuns: 8192 };
-      tmp15 = closure_8(tmp2(12612).HighlightedCodeText, obj7);
+      tmp15 = closure_8(tmp2(12618).HighlightedCodeText, obj7);
     }
     items1 = [tmp15, ];
     let combined = null;
@@ -223,8 +223,8 @@ function PlaintextFilePreviewContent(wordWrap) {
     if (renderMarkdown) {
       const obj12 = { fallback: tmp19Result, children: closure_8(closure_6, obj13) };
       ({ scroller: obj8.style, scrollerContent: obj8.contentContainerStyle } = tmp);
-      obj13 = { style: null, contentContainerStyle: null, children: closure_8(linearHighlightLanguage(12614), obj14) };
-      const ErrorBoundary = tmp2(12613).ErrorBoundary;
+      obj13 = { style: null, contentContainerStyle: null, children: closure_8(linearHighlightLanguage(12620), obj14) };
+      const ErrorBoundary = tmp2(12619).ErrorBoundary;
       obj14 = { text: fileContents, notice: bytesLeftNotice };
       tmp19Result2 = tmp19(ErrorBoundary, obj12, url);
     }
@@ -258,7 +258,7 @@ export default function PlaintextFilePreviewModal(url) {
   dependencyMap = tmp;
   let obj = hasItem;
   [first, _slicedToArray] = hasItem.useState(true);
-  const MARKDOWN_LANGUAGES = url(12622).MARKDOWN_LANGUAGES;
+  const MARKDOWN_LANGUAGES = url(12628).MARKDOWN_LANGUAGES;
   const has = MARKDOWN_LANGUAGES.has;
   const parts = str.split(".");
   hasItem = has(parts.slice(-1)[0]);
@@ -371,5 +371,5 @@ export default function PlaintextFilePreviewModal(url) {
     return obj;
   }, items1);
   let obj2 = { screens: memo1, initialRouteName: constants.PREVIEW };
-  return memo(url(12623).Modal, obj2);
+  return memo(url(12629).Modal, obj2);
 };

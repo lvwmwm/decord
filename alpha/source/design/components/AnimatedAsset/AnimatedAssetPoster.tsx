@@ -1,11 +1,11 @@
-// Module ID: 18477
-// Function ID: 18478
+// Module ID: 18489
+// Function ID: 18490
 // Name: AnimatedAssetPoster
-// Dependencies: [18476, 18478, 2]
+// Dependencies: [18488, 18490, 2]
 // Exports: getAnimatedAssetPoster
 
-// Module 18477 (AnimatedAssetPoster)
-import AnimatedAssetLayout from "AnimatedAssetLayout" /* 18476 */;
+// Module 18489 (AnimatedAssetPoster)
+import AnimatedAssetLayout from "AnimatedAssetLayout" /* 18488 */;
 import size_mod from "module_2" /* 2 */;
 
 let c2 = 4096;
@@ -36,7 +36,7 @@ export function getAnimatedAssetPoster(usePlainPoster) {
   } else {
     if (null == measured) {
       if (tmp) {
-        return { url: "formatToPlainString", isProxy: true };
+        return { url: "formatToPlainString", isProxy: null };
       }
     }
     let ratio;
@@ -57,7 +57,7 @@ export function getAnimatedAssetPoster(usePlainPoster) {
       if (null != width) {
         const tmp3Result = AnimatedAssetLayout;
         let closure_0 = width * tmp3Result.getMediaWidthScale(ratio, asset, fit) * pixelRatio;
-        const WEBP_LADDER_WIDTHS = tmp3(18478).WEBP_LADDER_WIDTHS;
+        const WEBP_LADDER_WIDTHS = tmp3(18490).WEBP_LADDER_WIDTHS;
         const found = WEBP_LADDER_WIDTHS.find((item) => item >= closure_0);
         let combined;
         if (null != found) {

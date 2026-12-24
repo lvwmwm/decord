@@ -1,20 +1,15 @@
 // Module ID: 16744
 // Function ID: 16745
-// Dependencies: [16739, 16745]
+// Dependencies: [16723]
 
 // Module 16744
-import _mod16739 from "module_16739" /* 16739 */;
+import _mod16723 from "module_16723" /* 16723 */;
 
-let tmp;
-const _mod16745 = tmp(16745);
+const tmp = _mod16723.navigator && _mod16723.navigator.userAgent;
+let str = "";
+if (tmp) {
+  const _String = String;
+  str = String(tmp);
+}
 
-export default function(arg0) {
-  if (_mod16739(arg0)) {
-    return arg0;
-  } else {
-    const self = this;
-    const self2 = this;
-    const tmp4 = new TypeError(_mod16745(arg0) + " is not a function");
-    throw tmp4;
-  }
-};
+export default str;

@@ -1,18 +1,18 @@
-// Module ID: 18627
-// Function ID: 18628
+// Module ID: 18639
+// Function ID: 18640
 // Name: ActivityPrivacyDefaultSharingSetting
-// Dependencies: [19, 8658, 1198, 1114, 5226, 17356, 5834, 18628, 2128, 12307, 2]
+// Dependencies: [19, 8660, 1198, 1114, 5226, 17368, 5834, 18640, 2128, 12313, 2]
 
-// Module 18627 (ActivityPrivacyDefaultSharingSetting)
+// Module 18639 (ActivityPrivacyDefaultSharingSetting)
 import intl6 from "intl" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import SettingsConstants from "SettingsConstants" /* 8658 */;
-import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 17356 */;
+import SettingsConstants from "SettingsConstants" /* 8660 */;
+import ActivityPrivacyUpsellUtils from "ActivityPrivacyUpsellUtils" /* 17368 */;
 import react from "react" /* 19 */;
-import SettingBuilders from "SettingBuilders" /* 12307 */;
+import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;
@@ -62,7 +62,7 @@ let obj = {
       const obj2 = { direction: null, affectedGuildIds: null, settingName: activityRestrictionSettingName };
       ({ direction: obj4.direction, affectedGuildIds: obj4.affectedGuildIds } = affectedGuilds);
       const obj3 = ActionSheetActionCreatorsDefault;
-      obj3.openLazy(asyncRequire(18628, tmp3.paths), "ActivityPrivacyUpsellActionSheet", obj2);
+      obj3.openLazy(asyncRequire(18640, tmp3.paths), "ActivityPrivacyUpsellActionSheet", obj2);
     }
   }
 };

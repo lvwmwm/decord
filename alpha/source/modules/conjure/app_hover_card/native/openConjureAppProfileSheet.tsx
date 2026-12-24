@@ -1,10 +1,10 @@
-// Module ID: 12826
-// Function ID: 12827
+// Module ID: 12834
+// Function ID: 12835
 // Name: openConjureAppProfileSheet
-// Dependencies: [5, 2174, 5302, 5552, 12354, 5834, 12827, 2128, 12823, 5490, 2]
+// Dependencies: [5, 2174, 5302, 5552, 12360, 5834, 12835, 2128, 12831, 5490, 2]
 // Exports: default
 
-// Module 12826 (openConjureAppProfileSheet)
+// Module 12834 (openConjureAppProfileSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import utils_FunctionUtils from "utils/FunctionUtils" /* 5490 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
@@ -12,7 +12,7 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12354 */;
+import ConjureSharedProjectStore from "ConjureSharedProjectStore" /* 12360 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -21,7 +21,7 @@ let closure_7, closure_8;
 function openSheet(applicationId, guildId, ticket, channelId) {
   obj = ActionSheetActionCreatorsDefault;
   const obj2 = { applicationId, guildId, channelId, ticket };
-  obj.openLazy(asyncRequire(12827, dependencyMap.paths), ConjureAppProfileSheet, obj2);
+  obj.openLazy(asyncRequire(12835, dependencyMap.paths), ConjureAppProfileSheet, obj2);
 }
 let obj = function _openLiveOrSheet() {
   let paths;
@@ -127,6 +127,6 @@ export default function openConjureAppProfileSheet(applicationId, guildId, ticke
   }
   const obj2 = ActionSheetActionCreatorsDefault;
   const obj3 = { applicationId, guildId, channelId, ticket };
-  obj2.openLazy(asyncRequire(12827, dependencyMap.paths), ConjureAppProfileSheet, obj3);
+  obj2.openLazy(asyncRequire(12835, dependencyMap.paths), ConjureAppProfileSheet, obj3);
 };
 export const CONJURE_APP_PROFILE_SHEET_KEY = "ConjureAppProfileSheet";

@@ -1,15 +1,15 @@
-// Module ID: 12426
-// Function ID: 12427
+// Module ID: 12432
+// Function ID: 12433
 // Name: CirclePlusIcon
-// Dependencies: [19, 17, 21, 575, 6120, 12427, 12428, 2]
+// Dependencies: [19, 17, 21, 575, 6120, 12433, 12434, 2]
 // Exports: CirclePlusIcon
 
-// Module 12426 (CirclePlusIcon)
+// Module 12432 (CirclePlusIcon)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage3 from "BaseIconImage" /* 6120 */;
-import AssetRegistry from "AssetRegistry" /* 12427 */;
-import AssetRegistry2 from "AssetRegistry" /* 12428 */;
+import AssetRegistry from "AssetRegistry" /* 12433 */;
+import AssetRegistry2 from "AssetRegistry" /* 12434 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

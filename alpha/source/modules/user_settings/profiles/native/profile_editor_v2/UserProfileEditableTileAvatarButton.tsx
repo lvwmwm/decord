@@ -1,13 +1,13 @@
-// Module ID: 17051
-// Function ID: 17052
+// Module ID: 17063
+// Function ID: 17064
 // Name: UserProfileEditableTileAvatarButton
-// Dependencies: [19, 8899, 5311, 21, 504, 17049, 7834, 7861, 17052, 17053, 2]
+// Dependencies: [19, 8901, 5311, 21, 504, 17061, 7834, 7861, 17064, 17065, 2]
 // Exports: default
 
-// Module 17051 (UserProfileEditableTileAvatarButton)
+// Module 17063 (UserProfileEditableTileAvatarButton)
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;
-import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8899 */;
+import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8901 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
 import size from "module_2" /* 2 */;
 
@@ -43,8 +43,8 @@ export default function UserProfileEditableTileAvatarButton(disabled) {
     return obj;
   }, items1);
   ({ pendingAvatar, currentProfileAvatarHash } = stateFromStoresObject);
-  const obj2 = user(17049);
+  const obj2 = user(17061);
   const accessibilityValue = obj2.getAvatarAccessibleValue(avatarChange, currentProfileAvatarHash);
-  const onPress = guildId(17052)({ user, guildId, analyticsLocations, isTryItOut: false, isUserProfileEditingRefresh: true });
-  return jsx(guildId(17053), { user, guildId, avatarChange, accessibilityValue, onPress, disabled });
+  const onPress = guildId(17064)({ user, guildId, analyticsLocations, isTryItOut: false, isUserProfileEditingRefresh: true });
+  return jsx(guildId(17065), { user, guildId, avatarChange, accessibilityValue, onPress, disabled });
 };

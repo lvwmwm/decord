@@ -1,10 +1,10 @@
-// Module ID: 13535
-// Function ID: 13536
+// Module ID: 13543
+// Function ID: 13544
 // Name: useCustomKeyboardBottomSheetConfig
-// Dependencies: [19, 5399, 1383, 2030, 5993, 1635, 1503, 12147, 6884, 12146, 2]
+// Dependencies: [19, 5399, 1383, 2030, 5993, 1635, 1503, 12153, 6884, 12152, 2]
 // Exports: default
 
-// Module 13535 (useCustomKeyboardBottomSheetConfig)
+// Module 13543 (useCustomKeyboardBottomSheetConfig)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import KeyboardTypes from "KeyboardTypes" /* 1635 */;
 import useSystemKeyboardHeight from "useSystemKeyboardHeight" /* 2030 */;
@@ -25,7 +25,7 @@ export default function useCustomKeyboardBottomSheetConfig(forceMaxHeight) {
   let obj2;
   let str;
   let styles;
-  const f107732 = () => {
+  const f107841 = () => {
     const obj = { initialPosition: styles.height - minimum, animateOnMount: false };
     let tmp3 = obj;
     const obj2 = PlatformUtils;
@@ -64,8 +64,8 @@ export default function useCustomKeyboardBottomSheetConfig(forceMaxHeight) {
   minimum = tmp3.minimum;
   const maximum = tmp3.maximum;
   let items = [flag, maximum, minimum];
-  ({ initialPosition, animateOnMount } = require("react")(f107732));
-  const tmp4 = require("react")(f107732);
+  ({ initialPosition, animateOnMount } = require("react")(f107841));
+  const tmp4 = require("react")(f107841);
   let obj = { animateOnMount, enablePanDownToClose: flag2, accessible: obj2.isAndroid() && undefined, contentHeight: maximum, containerHeight: tmp2.height, enableDynamicSizing: false, initialPosition, keyboardBehavior: "extend", android_keyboardInputMode: str, snapPoints: memo };
   memo = maximum.useMemo(() => {
     let items1;

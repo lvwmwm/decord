@@ -1,16 +1,16 @@
-// Module ID: 12578
-// Function ID: 12579
+// Module ID: 12584
+// Function ID: 12585
 // Name: buildPlatformPollResources
-// Dependencies: [12, 12579, 5398, 575, 8620, 7812, 7042, 1421, 2]
+// Dependencies: [12, 12585, 5398, 575, 8622, 7812, 7042, 1421, 2]
 // Exports: buildPlatformPollResources, getAvatarUrl
 
-// Module 12578 (buildPlatformPollResources)
+// Module 12584 (buildPlatformPollResources)
 import nativeDefault from "native" /* 575 */;
 import utils_AvatarUtils from "utils/AvatarUtils" /* 1421 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7042 */;
 import AssetRegistryDefault2 from "AssetRegistry" /* 7812 */;
-import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8620 */;
-import PollStyles from "PollStyles" /* 12579 */;
+import renderer_EmbedUtils from "renderer/EmbedUtils" /* 8622 */;
+import PollStyles from "PollStyles" /* 12585 */;
 import module_12 from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 

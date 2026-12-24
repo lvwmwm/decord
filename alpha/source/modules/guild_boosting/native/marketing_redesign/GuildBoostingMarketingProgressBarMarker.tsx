@@ -1,20 +1,20 @@
-// Module ID: 15580
-// Function ID: 15581
+// Module ID: 15591
+// Function ID: 15592
 // Name: GuildBoostingMarketingProgressBarMarker
-// Dependencies: [19, 17, 1071, 21, 15581, 15582, 15583, 5398, 575, 6214, 1662, 5395, 5405, 5936, 14023, 6121, 12455, 5925, 8687, 2]
+// Dependencies: [19, 17, 1071, 21, 15592, 15593, 15594, 5398, 575, 6214, 1662, 5395, 5405, 5936, 14031, 6121, 12461, 5925, 8689, 2]
 // Exports: default
 
-// Module 15580 (GuildBoostingMarketingProgressBarMarker)
+// Module 15591 (GuildBoostingMarketingProgressBarMarker)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import spring_spring from "spring/spring" /* 5936 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import useThemeDefault from "useTheme" /* 6214 */;
-import AssetRegistryDefault from "AssetRegistry" /* 12455 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 15581 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 15582 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 15583 */;
+import AssetRegistryDefault from "AssetRegistry" /* 12461 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 15592 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 15593 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 15594 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -116,7 +116,7 @@ function ProgressBarMarkerInnerContent(arg0) {
   if (tier !== BoostedGuildTiers.NONE) {
     let tmp23Result;
     if (isDisabled) {
-      tmp23Result = tmp23(tmp5(14023).BoostGemSlashIcon, { size: "xxs", color: "currentColor" });
+      tmp23Result = tmp23(tmp5(14031).BoostGemSlashIcon, { size: "xxs", color: "currentColor" });
     } else {
       obj2 = { source: obj2[tier], style: items3 };
       items3 = [isTierUnlocked ? tmp.progressBarMarkerInnerCircleIconUnlocked : tmp.progressBarMarkerInnerCircleIcon, ];
@@ -254,7 +254,7 @@ export default function ProgressBarMarker(arg0) {
     items7 = [tmp25Result, ];
     const obj8 = { variant: "body-xs/medium", children: tmp5Result4.getTierName(tier, { useLevels: false }) };
     const Text = tmp5(5925).Text;
-    tmp5Result4 = sharedValue(8687);
+    tmp5Result4 = sharedValue(8689);
     items7[1] = closure_6(Text, obj8);
     items5[2] = closure_7(View, obj6);
     return closure_7(View, obj2);

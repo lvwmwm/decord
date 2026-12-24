@@ -1,10 +1,10 @@
-// Module ID: 10154
-// Function ID: 10155
+// Module ID: 10157
+// Function ID: 10158
 // Name: useIsActivitiesEnabledForCurrentPlatform
 // Dependencies: [5816, 2]
 // Exports: getIsActivitiesEnabledForCurrentPlatform, useIsActivitiesEnabledForCurrentPlatform
 
-// Module 10154 (useIsActivitiesEnabledForCurrentPlatform)
+// Module 10157 (useIsActivitiesEnabledForCurrentPlatform)
 import shared_PlatformUtils from "shared/PlatformUtils" /* 5816 */;
 import size from "module_2" /* 2 */;
 

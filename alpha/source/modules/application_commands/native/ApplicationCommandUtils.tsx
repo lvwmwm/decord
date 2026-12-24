@@ -1,20 +1,20 @@
-// Module ID: 13681
-// Function ID: 13682
+// Module ID: 13689
+// Function ID: 13690
 // Name: application_commands/ApplicationCommandUtils
-// Dependencies: [8449, 8456, 6895, 1419, 13682, 13683, 8485, 2116, 11911, 11916, 10181, 2]
+// Dependencies: [8451, 8458, 6895, 1419, 13690, 13691, 8487, 2116, 11914, 11919, 10184, 2]
 // Exports: getApplicationCommandsIconSource, openCommandAttachmentPreview
 
-// Module 13681 (application_commands/ApplicationCommandUtils)
+// Module 13689 (application_commands/ApplicationCommandUtils)
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import AssetRegistryDefault from "AssetRegistry" /* 2116 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6895 */;
-import DraftStore from "DraftStore" /* 8449 */;
-import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8485 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10181 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11911 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 13682 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 13683 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8456 */;
+import DraftStore from "DraftStore" /* 8451 */;
+import ApplicationCommandTypes from "ApplicationCommandTypes" /* 8487 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10184 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11914 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 13690 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 13691 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8458 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

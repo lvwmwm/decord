@@ -1,9 +1,9 @@
-// Module ID: 8204
-// Function ID: 8205
+// Module ID: 8206
+// Function ID: 8207
 // Name: GuildTemplateActionCreators
 // Dependencies: [1071, 572, 1289, 1259, 6233, 2]
 
-// Module 8204 (GuildTemplateActionCreators)
+// Module 8206 (GuildTemplateActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import Constants from "Constants" /* 1071 */;
@@ -18,13 +18,13 @@ let closure_4;
 const map = new Map();
 let obj = {
   resolveGuildTemplate(code) {
-    const f96121 = () => {
+    const f96213 = () => {
       let constants;
       let nextPromise;
       let obj = DispatcherDefault;
       if (obj.isDispatching()) {
         const resolved = Promise.resolve();
-        nextPromise = resolved.then(f96121);
+        nextPromise = resolved.then(f96213);
       } else {
         let obj2 = map;
         nextPromise = map.get(tmp);
@@ -36,15 +36,15 @@ let obj = {
           let obj4 = { url: _false.UNRESOLVED_GUILD_TEMPLATE(code), oldFormErrors: true, rejectWithError: true };
           const get = HTTP.get;
           const value = get(obj4);
-          const nextPromise1 = value.then(f96122, f96123);
-          const cleanupPromise = nextPromise1.finally(f96124);
+          const nextPromise1 = value.then(f96214, f96215);
+          const cleanupPromise = nextPromise1.finally(f96216);
           const result = obj2.set(tmp, cleanupPromise);
           nextPromise = cleanupPromise;
         }
       }
       return nextPromise;
     };
-    const f96122 = (body) => {
+    const f96214 = (body) => {
       body = body.body;
       const obj = closure_2_1(closure_2_2[3]);
       const obj2 = { resolved: true, guild_template_code: code, guild_template_name: body.name, guild_template_description: body.description, guild_template_guild_id: body.source_guild_id };
@@ -55,7 +55,7 @@ let obj = {
       const obj5 = { guildTemplate: closure_2_1(closure_2_2[4])(body), code };
       return obj5;
     };
-    const f96123 = () => {
+    const f96215 = () => {
       const obj = closure_2_1(closure_2_2[3]);
       const obj2 = { resolved: false, guild_template_code: code };
       obj.track(constants.GUILD_TEMPLATE_RESOLVED, obj2);
@@ -64,7 +64,7 @@ let obj = {
       obj3.dispatch(obj4);
       return { guildTemplate: null, code };
     };
-    const f96124 = () => {
+    const f96216 = () => {
       set.delete(closure_0);
     };
     _require = code;
@@ -73,7 +73,7 @@ let obj = {
     let obj = DispatcherDefault;
     if (obj.isDispatching()) {
       let resolved = Promise.resolve();
-      return resolved.then(f96121);
+      return resolved.then(f96213);
     } else {
       let obj2 = map;
       let value = map.get(code);
@@ -87,8 +87,8 @@ let obj = {
         let obj4 = { url: closure_3.UNRESOLVED_GUILD_TEMPLATE(code), oldFormErrors: true, rejectWithError: true };
         let get = HTTP.get;
         const value2 = get(obj4);
-        let nextPromise = value2.then(f96122, f96123);
-        let cleanupPromise = nextPromise.finally(f96124);
+        let nextPromise = value2.then(f96214, f96215);
+        let cleanupPromise = nextPromise.finally(f96216);
         let result = obj2.set(code, cleanupPromise);
         return cleanupPromise;
       }

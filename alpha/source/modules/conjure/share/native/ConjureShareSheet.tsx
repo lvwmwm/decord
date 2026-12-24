@@ -1,18 +1,18 @@
-// Module ID: 12857
-// Function ID: 12858
+// Module ID: 12865
+// Function ID: 12866
 // Name: ConjureShareSheet
-// Dependencies: [19, 17, 21, 5398, 575, 5834, 11069, 1114, 4499, 7876, 11300, 7817, 12858, 5939, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5834, 11072, 1114, 4499, 7876, 11303, 7817, 12866, 5939, 2]
 // Exports: default
 
-// Module 12857 (ConjureShareSheet)
+// Module 12865 (ConjureShareSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import ActionSheet2 from "ActionSheet" /* 7876 */;
-import useConjureSharingModeDefault from "useConjureSharingMode" /* 11069 */;
-import ConjureShareAccessDefault from "ConjureShareAccess" /* 12858 */;
+import useConjureSharingModeDefault from "useConjureSharingMode" /* 11072 */;
+import ConjureShareAccessDefault from "ConjureShareAccess" /* 12866 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -53,7 +53,7 @@ export default function ConjureShareSheet(projectId) {
   const ActionSheet = ActionSheet2.ActionSheet;
   if (null != project) {
     const obj2 = { project, size: "dialog" };
-    tmp7Result = tmp7(tmp2(11300), obj2);
+    tmp7Result = tmp7(tmp2(11303), obj2);
   }
   items = [tmp7Result, ];
   const BottomSheetTitleHeader = tmp5(7817).BottomSheetTitleHeader;

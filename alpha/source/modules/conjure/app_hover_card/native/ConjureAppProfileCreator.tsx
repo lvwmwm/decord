@@ -1,10 +1,10 @@
-// Module ID: 12873
-// Function ID: 12874
+// Module ID: 12881
+// Function ID: 12882
 // Name: ConjureAppProfileCreator
-// Dependencies: [19, 17, 5399, 5311, 21, 5398, 575, 504, 6712, 9564, 8645, 5598, 1114, 4499, 5977, 1189, 5925, 2]
+// Dependencies: [19, 17, 5399, 5311, 21, 5398, 575, 504, 6712, 9567, 8647, 5598, 1114, 4499, 5977, 1189, 5925, 2]
 // Exports: default
 
-// Module 12873 (ConjureAppProfileCreator)
+// Module 12881 (ConjureAppProfileCreator)
 import nativeDefault from "native" /* 575 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
 import react from "react" /* 19 */;
@@ -81,11 +81,11 @@ export default function ConjureAppProfileCreator(creator) {
   }
   const obj3 = { userId: creator.id, guildId };
   const tmp8 = guildId(6712)(obj3);
-  const tmpResult = tmp(9564);
+  const tmpResult = tmp(9567);
   const displayNameStylesFont = tmpResult.useDisplayNameStylesFont({ displayNameStyles: tmp8 });
-  const tmpResult4 = tmp(8645);
+  const tmpResult4 = tmp(8647);
   const processColorStringsArray = tmpResult4.useProcessColorStringsArray(colorStrings);
-  const tmpResult5 = tmp(8645);
+  const tmpResult5 = tmp(8647);
   const isRoleStyleAndRoleColorsEligibleForERC = tmpResult5.useIsRoleStyleAndRoleColorsEligibleForERC(guildId, creator.id, stateFromStores, processColorStringsArray);
   const tmp12 = closure_10();
   let nick;

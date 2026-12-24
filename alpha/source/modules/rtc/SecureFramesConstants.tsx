@@ -1,9 +1,9 @@
-// Module ID: 9543
-// Function ID: 9544
+// Module ID: 9546
+// Function ID: 9547
 // Name: SecureFramesConstants
 // Dependencies: [2]
 
-// Module 9543 (SecureFramesConstants)
+// Module 9546 (SecureFramesConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/rtc/SecureFramesConstants.tsx");

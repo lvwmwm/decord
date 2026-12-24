@@ -1,10 +1,10 @@
-// Module ID: 10111
-// Function ID: 10112
+// Module ID: 10114
+// Function ID: 10115
 // Name: activityLaunchErrorUtils
-// Dependencies: [5, 19, 10112, 5585, 1071, 21, 1114, 6848, 5107, 8014, 5226, 10113, 6341, 8865, 6074, 2198, 10114, 2]
+// Dependencies: [5, 19, 10115, 5585, 1071, 21, 1114, 6848, 5107, 8016, 5226, 10116, 6341, 8867, 6074, 2198, 10117, 2]
 // Exports: getActivityLaunchErrorInfo
 
-// Module 10111 (activityLaunchErrorUtils)
+// Module 10114 (activityLaunchErrorUtils)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl12 from "intl" /* 1114 */;
@@ -13,12 +13,12 @@ import UserSettings from "UserSettings" /* 5226 */;
 import DeveloperActivityShelfStore2 from "DeveloperActivityShelfStore" /* 5585 */;
 import InteractionCallbackErrorDefault from "InteractionCallbackError" /* 6341 */;
 import CopyRefreshV3Split from "CopyRefreshV3Split" /* 6848 */;
-import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 8014 */;
-import InteractionUtils from "InteractionUtils" /* 8865 */;
-import fetchDeveloperApplications from "fetchDeveloperApplications" /* 10113 */;
+import EmbeddedActivityClientErrorDefault from "EmbeddedActivityClientError" /* 8016 */;
+import InteractionUtils from "InteractionUtils" /* 8867 */;
+import fetchDeveloperApplications from "fetchDeveloperApplications" /* 10116 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
-import LocationMetadataStore from "LocationMetadataStore" /* 10112 */;
+import LocationMetadataStore from "LocationMetadataStore" /* 10115 */;
 import size from "module_2" /* 2 */;
 
 let c5, c6, fetchState;

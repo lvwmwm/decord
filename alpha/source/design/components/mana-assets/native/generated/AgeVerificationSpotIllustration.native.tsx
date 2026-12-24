@@ -1,14 +1,14 @@
-// Module ID: 8266
-// Function ID: 8267
+// Module ID: 8268
+// Function ID: 8269
 // Name: AgeVerificationSpotIllustration
-// Dependencies: [19, 21, 8267, 8268, 8269, 7122, 6121, 2]
+// Dependencies: [19, 21, 8269, 8270, 8271, 7122, 6121, 2]
 
-// Module 8266 (AgeVerificationSpotIllustration)
+// Module 8268 (AgeVerificationSpotIllustration)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7122 */;
-import _modDef8267 from "module_8267" /* 8267 */;
-import _modDef8268 from "module_8268" /* 8268 */;
 import _modDef8269 from "module_8269" /* 8269 */;
+import _modDef8270 from "module_8270" /* 8270 */;
+import _modDef8271 from "module_8271" /* 8271 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class AgeVerificationSpotIllustration {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef8267 };
+let obj2 = { uri: _modDef8269 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef8268 };
+let obj3 = { uri: _modDef8270 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef8269 };
+obj[3] = { uri: _modDef8271 };
 AgeVerificationSpotIllustration.asset = { kind: "illustration", width: 288, height: 192 };
-({ uri: _modDef8269 });
+({ uri: _modDef8271 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/AgeVerificationSpotIllustration.native.tsx");
 

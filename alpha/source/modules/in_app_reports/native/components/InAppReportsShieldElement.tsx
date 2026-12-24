@@ -1,13 +1,13 @@
-// Module ID: 8584
-// Function ID: 8585
+// Module ID: 8586
+// Function ID: 8587
 // Name: InAppReportsShieldElement
-// Dependencies: [19, 17, 21, 5398, 8218, 2]
+// Dependencies: [19, 17, 21, 5398, 8220, 2]
 // Exports: default
 
-// Module 8584 (InAppReportsShieldElement)
+// Module 8586 (InAppReportsShieldElement)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
-import ShieldSpotIllustration from "ShieldSpotIllustration" /* 8218 */;
+import ShieldSpotIllustration from "ShieldSpotIllustration" /* 8220 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

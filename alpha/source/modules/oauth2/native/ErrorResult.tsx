@@ -1,9 +1,9 @@
-// Module ID: 8084
-// Function ID: 8085
-// Dependencies: [19, 17, 21, 5398, 575, 7790, 6121, 8085, 5925, 1114, 5939, 5973, 2]
+// Module ID: 8086
+// Function ID: 8087
+// Dependencies: [19, 17, 21, 5398, 575, 7790, 6121, 8087, 5925, 1114, 5939, 5973, 2]
 // Exports: default
 
-// Module 8084
+// Module 8086
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -11,7 +11,7 @@ import Text_Text from "Text/Text" /* 5925 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8085 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8087 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

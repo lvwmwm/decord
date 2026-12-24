@@ -1,12 +1,12 @@
-// Module ID: 16973
-// Function ID: 16974
+// Module ID: 16983
+// Function ID: 16984
 // Name: DiscordGestureHandlerRootView
-// Dependencies: [19, 17, 21, 16974, 7189, 2]
+// Dependencies: [19, 17, 21, 16984, 7189, 2]
 // Exports: default
 
-// Module 16973 (DiscordGestureHandlerRootView)
+// Module 16983 (DiscordGestureHandlerRootView)
 import Fragment from "Fragment" /* 21 */;
-import DiscordGestureHandlerRootViewNativeComponentDefault from "DiscordGestureHandlerRootViewNativeComponent" /* 16974 */;
+import DiscordGestureHandlerRootViewNativeComponentDefault from "DiscordGestureHandlerRootViewNativeComponent" /* 16984 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import size from "module_2" /* 2 */;

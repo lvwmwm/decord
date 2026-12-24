@@ -1,7 +1,7 @@
 // Module ID: 5593
 // Function ID: 5594
 // Name: SoundboardStore
-// Dependencies: [32, 1234, 5594, 1392, 16445, 6910, 1071, 1081, 1088, 559, 5614, 2178, 12, 5226, 1259, 5762, 11, 504, 572, 2]
+// Dependencies: [32, 1234, 5594, 1392, 16455, 6910, 1071, 1081, 1088, 559, 5614, 2178, 12, 5226, 1259, 5762, 11, 504, 572, 2]
 
 // Module 5593 (SoundboardStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
@@ -20,12 +20,12 @@ import _slicedToArray from "_slicedToArray" /* 32 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 import UserStore from "UserStore" /* 1392 */;
-import TopSoundboardSoundStore from "TopSoundboardSoundStore" /* 16445 */;
+import TopSoundboardSoundStore from "TopSoundboardSoundStore" /* 16455 */;
 import SoundboardConstants from "SoundboardConstants" /* 6910 */;
 import module_12_mod from "module_12" /* 12 */;
 import size from "module_2" /* 2 */;
 
-let recentUses, set2;
+let closure_27, recentUses, set2;
 
 let EMPTY_SOUND_LIST;
 let c9;
@@ -99,7 +99,7 @@ const FetchState = { NOT_FETCHED: 0, [0]: "NOT_FETCHED", FETCHING: 1, [1]: "FETC
 const map = new Map();
 let premiumSounds = EMPTY_SOUND_LIST;
 const map1 = new Map();
-const map2 = new Map();
+new Map();
 let set = new Set();
 let NOT_FETCHED = FetchState.NOT_FETCHED;
 let result = 5 * DurationsDefault.Millis.SECOND;
@@ -149,7 +149,7 @@ let obj2 = {
 };
 const tmp12 = new FrecencyDefault(obj2);
 let closure_26 = tmp12;
-let closure_27 = [];
+const map2 = [];
 let c28 = false;
 let closure_29 = false;
 let module_12 = module_12_mod;

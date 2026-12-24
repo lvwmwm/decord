@@ -1,17 +1,17 @@
-// Module ID: 15443
-// Function ID: 15444
+// Module ID: 15454
+// Function ID: 15455
 // Name: UserProfileApplicationWidgetCard
-// Dependencies: [19, 17, 2199, 502, 21, 5398, 575, 11092, 15444, 15450, 15451, 15452, 15453, 15454, 15455, 5946, 504, 11086, 7840, 9572, 9597, 9606, 15456, 7837, 7834, 7861, 9093, 14037, 15460, 11085, 15464, 6042, 7888, 15400, 5925, 7885, 1114, 5939, 15465, 7031, 11441, 2]
+// Dependencies: [19, 17, 2199, 502, 21, 5398, 575, 11095, 15455, 15461, 15462, 15463, 15464, 15465, 15466, 5946, 504, 11089, 7840, 9575, 9600, 9609, 15467, 7837, 7834, 7861, 9095, 14045, 15471, 11088, 15475, 6042, 7889, 15411, 5925, 7886, 1114, 5939, 15476, 7031, 11444, 2]
 // Exports: default
 
-// Module 15443 (UserProfileApplicationWidgetCard)
+// Module 15454 (UserProfileApplicationWidgetCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
-import _mod11086 from "module_11086" /* 11086 */;
-import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 11092 */;
-import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15444 */;
-import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15450 */;
-import UserProfileApplicationWidgetTopConjureHeroLayoutDefault from "UserProfileApplicationWidgetTopConjureHeroLayout" /* 15451 */;
+import _mod11089 from "module_11089" /* 11089 */;
+import ApplicationWidgetLayoutName from "ApplicationWidgetLayoutName" /* 11095 */;
+import UserProfileApplicationWidgetTopHeroLayoutDefault from "UserProfileApplicationWidgetTopHeroLayout" /* 15455 */;
+import UserProfileApplicationWidgetTopContainedLayoutDefault from "UserProfileApplicationWidgetTopContainedLayout" /* 15461 */;
+import UserProfileApplicationWidgetTopConjureHeroLayoutDefault from "UserProfileApplicationWidgetTopConjureHeroLayout" /* 15462 */;
 import react from "react" /* 19 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -128,7 +128,7 @@ export default function UserProfileApplicationWidgetCard(userId) {
   stateFromStores = obj2.useStateFromStores(items, () => token.locale);
   const items1 = [stateFromStores];
   const memo = hasAlreadyLinked.useMemo(() => {
-    const obj = _mod11086;
+    const obj = _mod11089;
     return obj.createCompactNumberFormat(stateFromStores);
   }, items1);
   const items2 = [analyticsLocations];

@@ -1,10 +1,10 @@
-// Module ID: 9759
-// Function ID: 9760
+// Module ID: 9762
+// Function ID: 9763
 // Name: CollectiblesShopPricePlaceholder
 // Dependencies: [19, 21, 5398, 575, 1662, 5951, 2]
 // Exports: CollectiblesShopPricePlaceholder
 
-// Module 9759 (CollectiblesShopPricePlaceholder)
+// Module 9762 (CollectiblesShopPricePlaceholder)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;

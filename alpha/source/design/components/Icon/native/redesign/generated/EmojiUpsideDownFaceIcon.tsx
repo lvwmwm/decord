@@ -1,14 +1,14 @@
-// Module ID: 18017
-// Function ID: 18018
+// Module ID: 18029
+// Function ID: 18030
 // Name: EmojiUpsideDownFaceIcon
-// Dependencies: [19, 21, 575, 6120, 18018, 2]
+// Dependencies: [19, 21, 575, 6120, 18030, 2]
 // Exports: EmojiUpsideDownFaceIcon
 
-// Module 18017 (EmojiUpsideDownFaceIcon)
+// Module 18029 (EmojiUpsideDownFaceIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6120 */;
-import AssetRegistry from "AssetRegistry" /* 18018 */;
+import AssetRegistry from "AssetRegistry" /* 18030 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

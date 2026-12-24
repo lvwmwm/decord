@@ -1,12 +1,12 @@
-// Module ID: 14689
-// Function ID: 14690
+// Module ID: 14698
+// Function ID: 14699
 // Name: useStreamError
-// Dependencies: [14672, 5811, 504, 2]
+// Dependencies: [14681, 5811, 504, 2]
 // Exports: default
 
-// Module 14689 (useStreamError)
+// Module 14698 (useStreamError)
 import AVError from "AVError" /* 5811 */;
-import AVErrorStore from "AVErrorStore" /* 14672 */;
+import AVErrorStore from "AVErrorStore" /* 14681 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = { [AVError.AVError.STREAM_SOUNDSHARE_FAILED]: 0, [AVError.AVError.STREAM_SEND_HIGH_PACKET_LOSS]: 1, [AVError.AVError.STREAM_VIEW_HIGH_PACKET_LOSS]: 1, [AVError.AVError.STREAM_SEND_LOW_FPS]: 2, [AVError.AVError.STREAM_VIEW_LOW_FPS]: 2, [AVError.AVError.STREAM_BAD_NETWORK_QUALITY]: 3 };

@@ -1,16 +1,16 @@
-// Module ID: 8779
-// Function ID: 8780
+// Module ID: 8781
+// Function ID: 8782
 // Name: transformNativeMarkupLink
-// Dependencies: [5959, 6049, 6902, 8777, 8780, 6905, 2]
+// Dependencies: [5959, 6049, 6902, 8779, 8782, 6905, 2]
 // Exports: transformNativeLink
 
-// Module 8779 (transformNativeMarkupLink)
+// Module 8781 (transformNativeMarkupLink)
 import MarkupTypes from "MarkupTypes" /* 5959 */;
 import UnicodeSanitizationUtils from "UnicodeSanitizationUtils" /* 6049 */;
 import MarkupChannelMentionRule from "MarkupChannelMentionRule" /* 6902 */;
 import MarkupAttachmentLinkRule from "MarkupAttachmentLinkRule" /* 6905 */;
-import transformNativeMarkupMention from "transformNativeMarkupMention" /* 8777 */;
-import ChannelLinkUrls from "ChannelLinkUrls" /* 8780 */;
+import transformNativeMarkupMention from "transformNativeMarkupMention" /* 8779 */;
+import ChannelLinkUrls from "ChannelLinkUrls" /* 8782 */;
 import size from "module_2" /* 2 */;
 
 function stripCredentialsForDisplay(url) {

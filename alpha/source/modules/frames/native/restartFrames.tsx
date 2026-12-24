@@ -1,12 +1,12 @@
-// Module ID: 15120
-// Function ID: 15121
+// Module ID: 15130
+// Function ID: 15131
 // Name: restartFrames
-// Dependencies: [5579, 5580, 10106, 2]
+// Dependencies: [5579, 5580, 10109, 2]
 // Exports: restartAppFrames
 
-// Module 15120 (restartFrames)
+// Module 15130 (restartFrames)
 import FramesConstants from "FramesConstants" /* 5580 */;
-import FramesActionCreatorsDefault from "FramesActionCreators" /* 10106 */;
+import FramesActionCreatorsDefault from "FramesActionCreators" /* 10109 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import size from "module_2" /* 2 */;
 

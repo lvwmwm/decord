@@ -1,10 +1,10 @@
-// Module ID: 17441
-// Function ID: 17442
+// Module ID: 17453
+// Function ID: 17454
 // Name: FamilyCenterModalCancel
-// Dependencies: [19, 17, 21, 5398, 575, 13079, 5973, 6115, 1114, 13075, 38, 8215, 8217, 17436, 8094, 5925, 2935, 17401, 12785, 6257, 5939, 7050, 12623, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 13087, 5973, 6115, 1114, 13083, 38, 8217, 8219, 17448, 8096, 5925, 2935, 17413, 12793, 6257, 5939, 7050, 12629, 2]
 // Exports: default
 
-// Module 17441 (FamilyCenterModalCancel)
+// Module 17453 (FamilyCenterModalCancel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
@@ -31,7 +31,7 @@ function FamilyCenterModalCancelScreen(otherUser) {
   otherUser = otherUser.otherUser;
   let cancelLinkRequest;
   const tmp = closure_7();
-  const tmp2 = cancelLinkRequest(13079)();
+  const tmp2 = cancelLinkRequest(13087)();
   const callback = react.useCallback(() => {
     const arr = cancelLinkRequest(dependencyMap[6]);
     arr.pop();
@@ -42,7 +42,7 @@ function FamilyCenterModalCancelScreen(otherUser) {
     const intl = otherUser(dependencyMap[8]).intl;
     presentFailedToast(intl.string(otherUser(dependencyMap[8]).t.R0RpRX));
   }, []);
-  const obj = otherUser(13075);
+  const obj = otherUser(13083);
   const familyCenterActions = obj.useFamilyCenterActions({ onSuccess: callback, onError: callback1 });
   cancelLinkRequest = familyCenterActions.cancelLinkRequest;
   const isCancelLoading = familyCenterActions.isCancelLoading;
@@ -52,21 +52,21 @@ function FamilyCenterModalCancelScreen(otherUser) {
   }, items);
   cancelLinkRequest(38)(tmp2, "FamilyCenterCancelModal should only be rendered for parents.");
   const obj2 = { children: items2 };
-  const ModalScreen = otherUser(8215).ModalScreen;
+  const ModalScreen = otherUser(8217).ModalScreen;
   const obj3 = { children: closure_6(View, obj4) };
   obj4 = { style: tmp.header, children: items1 };
-  const ModalContent = otherUser(8217).ModalContent;
-  const obj5 = { otherUser, iconSrc: cancelLinkRequest(8094) };
-  const tmp8 = cancelLinkRequest(17436);
+  const ModalContent = otherUser(8219).ModalContent;
+  const obj5 = { otherUser, iconSrc: cancelLinkRequest(8096) };
+  const tmp8 = cancelLinkRequest(17448);
   items1 = [closure_5(tmp8, obj5), , ];
   const obj6 = { style: tmp.headerText, variant: "body-lg/semibold", children: intl.string(cancelLinkRequest(2935).HynllX) };
   const Text = otherUser(5925).Text;
   intl = otherUser(1114).intl;
   items1[1] = closure_5(Text, obj6);
-  items1[2] = closure_5(cancelLinkRequest(17401), { user: otherUser });
+  items1[2] = closure_5(cancelLinkRequest(17413), { user: otherUser });
   items2 = [closure_5(ModalContent, obj3), ];
   const obj7 = { children: closure_6(ButtonGroup, obj8) };
-  const ModalFooter = otherUser(12785).ModalFooter;
+  const ModalFooter = otherUser(12793).ModalFooter;
   obj8 = { children: items3 };
   ButtonGroup = otherUser(6257).ButtonGroup;
   const obj9 = { variant: "destructive", disabled: isCancelLoading, loading: isCancelLoading, text: intl2.string(cancelLinkRequest(2935).mK40bk), onPress: callback2 };
@@ -114,7 +114,7 @@ export default function FamilyCenterModalCancel(otherUser) {
     return obj;
   }, items);
   let obj = { initialRouteName: "CANCEL", screens: memo, headerBackTitle: intl.string(otherUser(1114).t["13/7kX"]) };
-  const Modal = otherUser(12623).Modal;
+  const Modal = otherUser(12629).Modal;
   intl = otherUser(1114).intl;
   return closure_5(Modal, obj);
 };

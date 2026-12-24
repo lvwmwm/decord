@@ -1,11 +1,11 @@
-// Module ID: 15575
-// Function ID: 15576
+// Module ID: 15586
+// Function ID: 15587
 // Name: orderMarketablePerksForDisplay
-// Dependencies: [32, 8617, 2]
+// Dependencies: [32, 8619, 2]
 // Exports: default
 
-// Module 15575 (orderMarketablePerksForDisplay)
-import Powerups from "Powerups" /* 8617 */;
+// Module 15586 (orderMarketablePerksForDisplay)
+import Powerups from "Powerups" /* 8619 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

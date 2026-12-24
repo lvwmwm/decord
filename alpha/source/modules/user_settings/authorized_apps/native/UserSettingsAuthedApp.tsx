@@ -1,10 +1,10 @@
-// Module ID: 17462
-// Function ID: 17463
+// Module ID: 17474
+// Function ID: 17475
 // Name: UserSettingsAuthedApp
-// Dependencies: [19, 17, 5249, 7774, 5250, 5340, 6265, 2199, 1071, 10880, 12186, 21, 5398, 575, 6138, 5925, 1509, 1510, 1114, 7842, 10110, 8079, 504, 14043, 1419, 5847, 14041, 5834, 12187, 2128, 1267, 8194, 8189, 7526, 7530, 8154, 5544, 7786, 7781, 11, 13509, 13606, 7113, 7879, 2440, 7022, 2]
+// Dependencies: [19, 17, 5249, 7774, 5250, 5340, 6265, 2199, 1071, 10883, 12192, 21, 5398, 575, 6138, 5925, 1509, 1510, 1114, 7842, 10113, 8081, 504, 14051, 1419, 5847, 14049, 5834, 12193, 2128, 1267, 8196, 8191, 7526, 7530, 8156, 5544, 7786, 7781, 11, 13517, 13614, 7113, 7879, 2440, 7022, 2]
 // Exports: default, handleDeleteApp
 
-// Module 17462 (UserSettingsAuthedApp)
+// Module 17474 (UserSettingsAuthedApp)
 import nativeDefault from "native" /* 575 */;
 import intl14 from "intl" /* 1114 */;
 import Link from "Link" /* 1510 */;
@@ -17,11 +17,11 @@ import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;
 import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7781 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7786 */;
 import AuthorizedAppsActionCreatorsDefault from "AuthorizedAppsActionCreators" /* 7842 */;
-import MaskedLinkUtils from "MaskedLinkUtils" /* 8154 */;
-import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10110 */;
-import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10880 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12186 */;
-import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 14041 */;
+import MaskedLinkUtils from "MaskedLinkUtils" /* 8156 */;
+import leaveEmbeddedActivity2 from "leaveEmbeddedActivity" /* 10113 */;
+import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10883 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12192 */;
+import UserSettingsAuthedAppDeleteWarningModalDefault from "UserSettingsAuthedAppDeleteWarningModal" /* 14049 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;

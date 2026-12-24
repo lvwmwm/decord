@@ -1,10 +1,10 @@
-// Module ID: 15984
-// Function ID: 15985
+// Module ID: 15995
+// Function ID: 15996
 // Name: ModalDisclaimer
 // Dependencies: [19, 17, 21, 5398, 5925, 2]
 // Exports: ModalDisclaimer
 
-// Module 15984 (ModalDisclaimer)
+// Module 15995 (ModalDisclaimer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;

@@ -1,16 +1,16 @@
-// Module ID: 16429
-// Function ID: 16430
+// Module ID: 16439
+// Function ID: 16440
 // Name: UserProfileRemediatedNotice
-// Dependencies: [19, 17, 5340, 1071, 21, 5398, 575, 9074, 563, 5925, 1114, 8194, 2]
+// Dependencies: [19, 17, 5340, 1071, 21, 5398, 575, 9076, 563, 5925, 1114, 8196, 2]
 // Exports: default
 
-// Module 16429 (UserProfileRemediatedNotice)
+// Module 16439 (UserProfileRemediatedNotice)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8194 */;
-import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9074 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8196 */;
+import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9076 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import Fragment from "Fragment" /* 21 */;

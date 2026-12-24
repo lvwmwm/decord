@@ -1,13 +1,13 @@
-// Module ID: 10703
-// Function ID: 10704
+// Module ID: 10706
+// Function ID: 10707
 // Name: usePremiumProductPricingString
-// Dependencies: [1394, 10326, 2183, 2]
+// Dependencies: [1394, 10329, 2183, 2]
 // Exports: default
 
-// Module 10703 (usePremiumProductPricingString)
+// Module 10706 (usePremiumProductPricingString)
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import PremiumUtils from "PremiumUtils" /* 2183 */;
-import usePremiumPlanPriceDefault from "usePremiumPlanPrice" /* 10326 */;
+import usePremiumPlanPriceDefault from "usePremiumPlanPrice" /* 10329 */;
 import size from "module_2" /* 2 */;
 
 const PRICE_PLACEHOLDER = PremiumConstants.PRICE_PLACEHOLDER;

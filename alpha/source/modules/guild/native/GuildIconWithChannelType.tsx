@@ -1,15 +1,15 @@
-// Module ID: 14279
-// Function ID: 14280
+// Module ID: 14287
+// Function ID: 14288
 // Name: GuildIconWithChannelType
-// Dependencies: [19, 17, 21, 6873, 575, 5398, 14061, 9031, 1189, 6920, 2]
+// Dependencies: [19, 17, 21, 6873, 575, 5398, 14069, 9033, 1189, 6920, 2]
 // Exports: GuildIconWithChannelType
 
-// Module 14279 (GuildIconWithChannelType)
+// Module 14287 (GuildIconWithChannelType)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import GuildIcon from "GuildIcon" /* 6873 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
-import ClipView from "ClipView" /* 9031 */;
+import ClipView from "ClipView" /* 9033 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -99,7 +99,7 @@ export function GuildIconWithChannelType(arg0) {
   }
   const diff = 1 - result;
   obj = { "aria-label": tmp, shape: ClipView.CutoutShape.Circle, size: memo, gap, depthX: diff, depthY: diff, children: items3 };
-  const Pile = tmp5(14061).Pile;
+  const Pile = tmp5(14069).Pile;
   const obj3 = { size: guildIconSize };
   const tmp17 = GuildIconDefault;
   const merged2 = Object.assign(merged);

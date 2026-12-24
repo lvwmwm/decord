@@ -1,10 +1,10 @@
-// Module ID: 17603
-// Function ID: 17604
+// Module ID: 17615
+// Function ID: 17616
 // Name: Shopfront
-// Dependencies: [5, 1071, 1289, 1342, 8575, 2]
+// Dependencies: [5, 1071, 1289, 1342, 8577, 2]
 // Exports: search
 
-// Module 17603 (Shopfront)
+// Module 17615 (Shopfront)
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
@@ -53,7 +53,7 @@ let obj = function _search() {
               aPIError = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {

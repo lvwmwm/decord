@@ -1,10 +1,10 @@
-// Module ID: 17535
-// Function ID: 17536
+// Module ID: 17547
+// Function ID: 17548
 // Name: BountiesModalConstants
 // Dependencies: [2]
 // Exports: getBountyVideoEndAppStoreSheetHeight, getBountyVideoEndPeekClipHeight, getBountyVideoEndPeekScale, getBountyVideoEndPeekTargetScale
 
-// Module 17535 (BountiesModalConstants)
+// Module 17547 (BountiesModalConstants)
 import size from "module_2" /* 2 */;
 
 let tmp2;

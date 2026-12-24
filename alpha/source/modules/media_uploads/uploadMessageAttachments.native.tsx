@@ -1,12 +1,12 @@
-// Module ID: 15653
-// Function ID: 15654
+// Module ID: 15664
+// Function ID: 15665
 // Name: uploadMessageAttachments
-// Dependencies: [5, 8615, 11509, 6335, 572, 2]
+// Dependencies: [5, 8617, 11512, 6335, 572, 2]
 // Exports: uploadMessageAttachments
 
-// Module 15653 (uploadMessageAttachments)
+// Module 15664 (uploadMessageAttachments)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UploadStore from "UploadStore" /* 8615 */;
+import UploadStore from "UploadStore" /* 8617 */;
 import size from "module_2" /* 2 */;
 
 let c5, id;
@@ -58,7 +58,7 @@ let obj = function _uploadMessageAttachments() {
             let message;
             c4 = 1;
             c5 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {

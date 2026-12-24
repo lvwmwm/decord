@@ -1,10 +1,10 @@
-// Module ID: 11313
-// Function ID: 11314
+// Module ID: 11316
+// Function ID: 11317
 // Name: ConjureModelLabels
 // Dependencies: [4499, 1114, 2]
 // Exports: modelTierMessage, tierTooltip
 
-// Module 11313 (ConjureModelLabels)
+// Module 11316 (ConjureModelLabels)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import size from "module_2" /* 2 */;

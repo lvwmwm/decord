@@ -316,6 +316,7 @@ export const timeToDisplayIntegration = () => {
                     timestamp = undefined;
                     tmp4 = undefined;
                     let NATIVE = timestamp(tmp4[2]).NATIVE;
+                    const tmp88 = globalThis;
                     const _HermesInternal5 = HermesInternal;
                     c2 = 1;
                     c3 = 1;
@@ -333,11 +334,11 @@ export const timeToDisplayIntegration = () => {
                   let tmp41;
                   timestamp = value;
                   let spans1 = event.spans;
-                  const tmp91 = event;
+                  const tmp95 = event;
                   if (!spans1) {
                     spans1 = [];
                   }
-                  tmp91.spans = spans1;
+                  tmp95.spans = spans1;
                   let spans = event.spans;
                   let found;
                   if (null !== spans) {
@@ -421,9 +422,9 @@ export const timeToDisplayIntegration = () => {
                   }
                   tmp27 = tmp41;
                 }
-              } catch (tmp85) {
+              } catch (tmp89) {
                 c3 = 3;
-                throw tmp85;
+                throw tmp89;
               }
             }
           });

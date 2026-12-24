@@ -1,9 +1,9 @@
-// Module ID: 7892
-// Function ID: 7893
+// Module ID: 7893
+// Function ID: 7894
 // Name: hotspot/HotspotStore
 // Dependencies: [1078, 504, 6755, 572, 2]
 
-// Module 7892 (hotspot/HotspotStore)
+// Module 7893 (hotspot/HotspotStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ConferenceModeConstants from "ConferenceModeConstants" /* 1078 */;

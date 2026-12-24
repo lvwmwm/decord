@@ -1,12 +1,12 @@
-// Module ID: 16572
-// Function ID: 16573
+// Module ID: 16582
+// Function ID: 16583
 // Name: WarningCircle
-// Dependencies: [19, 21, 8276, 2]
+// Dependencies: [19, 21, 8278, 2]
 // Exports: default
 
-// Module 16572 (WarningCircle)
+// Module 16582 (WarningCircle)
 import Fragment from "Fragment" /* 21 */;
-import inlineStyles from "inlineStyles" /* 8276 */;
+import inlineStyles from "inlineStyles" /* 8278 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

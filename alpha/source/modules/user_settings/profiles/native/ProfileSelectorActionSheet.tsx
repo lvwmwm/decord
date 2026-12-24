@@ -1,10 +1,10 @@
-// Module ID: 17041
-// Function ID: 17042
+// Module ID: 17053
+// Function ID: 17054
 // Name: ProfileSelectorActionSheet
-// Dependencies: [32, 19, 17, 5262, 6262, 17040, 21, 5398, 575, 7114, 1114, 10764, 6873, 504, 6269, 7518, 5848, 5407, 5834, 7818, 7817, 7586, 5925, 7792, 2]
+// Dependencies: [32, 19, 17, 5262, 6262, 17052, 21, 5398, 575, 7114, 1114, 10767, 6873, 504, 6269, 7518, 5848, 5407, 5834, 7818, 7817, 7586, 5925, 7792, 2]
 // Exports: default
 
-// Module 17041 (ProfileSelectorActionSheet)
+// Module 17053 (ProfileSelectorActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -12,7 +12,7 @@ import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import GuildIcon from "GuildIcon" /* 6873 */;
 import TableRadioRow2 from "TableRadioRow" /* 7114 */;
-import ProfileSelectorActionSheetConstants from "ProfileSelectorActionSheetConstants" /* 17040 */;
+import ProfileSelectorActionSheetConstants from "ProfileSelectorActionSheetConstants" /* 17052 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -78,7 +78,7 @@ let closure_13 = react.memo(function ProfileOptionRow(option) {
   }
   if ("main" === option.type) {
     const obj2 = { size: "md", color: nativeDefault.colors.ICON_DEFAULT };
-    const ClydeIcon = tmp2(10764).ClydeIcon;
+    const ClydeIcon = tmp2(10767).ClydeIcon;
     tmpResult = tmp(ClydeIcon, obj2);
   } else {
     const obj3 = { guild: option.guild, size: GuildIcon.GuildIconSizes.XSMALL };

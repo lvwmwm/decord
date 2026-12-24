@@ -1,10 +1,10 @@
-// Module ID: 10331
-// Function ID: 10332
+// Module ID: 10334
+// Function ID: 10335
 // Name: useStoreFrontPrice
 // Dependencies: [19, 2183, 2]
 // Exports: default
 
-// Module 10331 (useStoreFrontPrice)
+// Module 10334 (useStoreFrontPrice)
 import PremiumUtils from "PremiumUtils" /* 2183 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;

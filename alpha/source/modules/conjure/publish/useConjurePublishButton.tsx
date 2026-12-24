@@ -1,12 +1,12 @@
-// Module ID: 19510
-// Function ID: 19511
+// Module ID: 19523
+// Function ID: 19524
 // Name: useConjurePublishButton
-// Dependencies: [19, 11071, 1114, 4499, 2]
+// Dependencies: [19, 11074, 1114, 4499, 2]
 // Exports: default
 
-// Module 19510 (useConjurePublishButton)
+// Module 19523 (useConjurePublishButton)
 import intl5 from "intl" /* 1114 */;
-import useConjurePublishActionDefault from "useConjurePublishAction" /* 11071 */;
+import useConjurePublishActionDefault from "useConjurePublishAction" /* 11074 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

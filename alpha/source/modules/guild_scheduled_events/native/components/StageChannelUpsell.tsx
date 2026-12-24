@@ -1,10 +1,10 @@
-// Module ID: 9390
-// Function ID: 9391
+// Module ID: 9393
+// Function ID: 9394
 // Name: StageChannelUpsell
-// Dependencies: [32, 19, 17, 5253, 9391, 9347, 1071, 21, 5398, 575, 7031, 1189, 8094, 6121, 9392, 5925, 1114, 5939, 5973, 9393, 2128, 5834, 2]
+// Dependencies: [32, 19, 17, 5253, 9394, 9350, 1071, 21, 5398, 575, 7031, 1189, 8096, 6121, 9395, 5925, 1114, 5939, 5973, 9396, 2128, 5834, 2]
 // Exports: default
 
-// Module 9390 (StageChannelUpsell)
+// Module 9393 (StageChannelUpsell)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -18,10 +18,10 @@ import components_Button_Button from "components/Button/Button" /* 5939 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import Pressables from "Pressables" /* 7031 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8094 */;
-import GuildEventModalConstants from "GuildEventModalConstants" /* 9347 */;
-import StageChannelUpsellCardStore from "StageChannelUpsellCardStore" /* 9391 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 9392 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8096 */;
+import GuildEventModalConstants from "GuildEventModalConstants" /* 9350 */;
+import StageChannelUpsellCardStore from "StageChannelUpsellCardStore" /* 9394 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 9395 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -118,7 +118,7 @@ export default function StageChannelUpsell(arg0) {
               obj.popWithKey(closure_1_11);
             }
           };
-          obj2.pushLazy(asyncRequire(9393, dependencyMap.paths), obj3, CREATE_CHANNEL_MODAL_KEY);
+          obj2.pushLazy(asyncRequire(9396, dependencyMap.paths), obj3, CREATE_CHANNEL_MODAL_KEY);
           closure_2();
           const obj4 = ActionSheetActionCreatorsDefault;
           obj4.hideActionSheet();

@@ -1,14 +1,14 @@
-// Module ID: 12228
-// Function ID: 12229
+// Module ID: 12234
+// Function ID: 12235
 // Name: usePinotMemberCoachmark
-// Dependencies: [32, 19, 12229, 12224, 9913, 5234, 12232, 7930, 2]
+// Dependencies: [32, 19, 12235, 12230, 9916, 5234, 12238, 7931, 2]
 // Exports: useIsPinotMemberCoachmarkPending, usePinotMemberCoachmark
 
-// Module 12228 (usePinotMemberCoachmark)
+// Module 12234 (usePinotMemberCoachmark)
 import dismissible_content from "dismissible_content" /* 5234 */;
-import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7930 */;
-import useIsPinotMemberCoachmarkEligible from "useIsPinotMemberCoachmarkEligible" /* 12229 */;
-import PinotMemberNoticeActionCreators from "PinotMemberNoticeActionCreators" /* 12232 */;
+import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
+import useIsPinotMemberCoachmarkEligible from "useIsPinotMemberCoachmarkEligible" /* 12235 */;
+import PinotMemberNoticeActionCreators from "PinotMemberNoticeActionCreators" /* 12238 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -23,12 +23,12 @@ export function usePinotMemberCoachmark(channel, mobile_member_coachmark) {
   let items1;
   let pinotPromotableChannelId;
   const tmp2 = dependencyMap;
-  let obj = pinotPromotableChannelId(12229);
+  let obj = pinotPromotableChannelId(12235);
   const isPinotMemberCoachmarkEligible = obj.useIsPinotMemberCoachmarkEligible(channel, mobile_member_coachmark);
-  const obj2 = pinotPromotableChannelId(12224);
+  const obj2 = pinotPromotableChannelId(12230);
   pinotPromotableChannelId = obj2.usePinotPromotableChannelId(channel, mobile_member_coachmark);
-  const useSelectedDismissibleContent = pinotPromotableChannelId(9913).useSelectedDismissibleContent;
-  pinotPromotableChannelId(9913);
+  const useSelectedDismissibleContent = pinotPromotableChannelId(9916).useSelectedDismissibleContent;
+  pinotPromotableChannelId(9916);
   if (isPinotMemberCoachmarkEligible) {
     const items = [tmp(5234).DismissibleContent.PINOT_MEMBER_COACHMARK];
     items1 = items;

@@ -1,17 +1,17 @@
-// Module ID: 11198
-// Function ID: 11199
+// Module ID: 11201
+// Function ID: 11202
 // Name: tryJoinAsFrame
-// Dependencies: [5, 5249, 5578, 5250, 5786, 1071, 5580, 9568, 11199, 11195, 11219, 5320, 11235, 2160, 5581, 11243, 11245, 10106, 10128, 11246, 11247, 8191, 2]
+// Dependencies: [5, 5249, 5578, 5250, 5786, 1071, 5580, 9571, 11202, 11198, 11222, 5320, 11238, 2160, 5581, 11246, 11248, 10109, 10131, 11249, 11250, 8193, 2]
 // Exports: tryJoinAsFrame, tryStartAsEmbeddedApp
 
-// Module 11198 (tryJoinAsFrame)
+// Module 11201 (tryJoinAsFrame)
 import Constants from "Constants" /* 1071 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
-import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8191 */;
-import getOrFetchApplicationDefault from "getOrFetchApplication" /* 11195 */;
-import getFrameSurfaces from "getFrameSurfaces" /* 11199 */;
-import handleJoinEmbeddedActivityDefault from "handleJoinEmbeddedActivity" /* 11219 */;
-import handleUsePrimaryEntryPointAppCommandDefault from "handleUsePrimaryEntryPointAppCommand" /* 11247 */;
+import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8193 */;
+import getOrFetchApplicationDefault from "getOrFetchApplication" /* 11198 */;
+import getFrameSurfaces from "getFrameSurfaces" /* 11202 */;
+import handleJoinEmbeddedActivityDefault from "handleJoinEmbeddedActivity" /* 11222 */;
+import handleUsePrimaryEntryPointAppCommandDefault from "handleUsePrimaryEntryPointAppCommand" /* 11250 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
@@ -242,7 +242,7 @@ obj = function _startFrame() {
               frameParticipantId = undefined;
               referrerId = 1;
               source = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === referrerId) {
             if (arg0 === 1) {

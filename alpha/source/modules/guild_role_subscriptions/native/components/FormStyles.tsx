@@ -1,9 +1,9 @@
-// Module ID: 21292
-// Function ID: 21293
+// Module ID: 21306
+// Function ID: 21307
 // Name: FormStyles
 // Dependencies: [5398, 575, 2]
 
-// Module 21292 (FormStyles)
+// Module 21306 (FormStyles)
 import nativeDefault from "native" /* 575 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

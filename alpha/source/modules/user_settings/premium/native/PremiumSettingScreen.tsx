@@ -1,15 +1,15 @@
-// Module ID: 17493
-// Function ID: 17494
+// Module ID: 17505
+// Function ID: 17506
 // Name: PremiumSettingScreen
-// Dependencies: [19, 21, 7529, 1509, 7526, 10450, 2]
+// Dependencies: [19, 21, 7529, 1509, 7526, 10453, 2]
 // Exports: default
 
-// Module 17493 (PremiumSettingScreen)
+// Module 17505 (PremiumSettingScreen)
 import Fragment from "Fragment" /* 21 */;
 import useNavigation from "useNavigation" /* 1509 */;
 import UserSettingsModalActionCreatorsDefault from "UserSettingsModalActionCreators" /* 7526 */;
 import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7529 */;
-import UserSettingsPremiumDefault from "UserSettingsPremium" /* 10450 */;
+import UserSettingsPremiumDefault from "UserSettingsPremium" /* 10453 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

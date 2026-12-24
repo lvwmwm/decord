@@ -1,10 +1,10 @@
-// Module ID: 14128
-// Function ID: 14129
+// Module ID: 14136
+// Function ID: 14137
 // Name: RedesignContactSyncDiscoverabilityFooter
 // Dependencies: [1071, 21, 7113, 1114, 2198, 7879, 2]
 // Exports: default
 
-// Module 14128 (RedesignContactSyncDiscoverabilityFooter)
+// Module 14136 (RedesignContactSyncDiscoverabilityFooter)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;

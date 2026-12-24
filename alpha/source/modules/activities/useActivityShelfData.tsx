@@ -1,10 +1,10 @@
-// Module ID: 13493
-// Function ID: 13494
+// Module ID: 13501
+// Function ID: 13502
 // Name: useActivityShelfData
-// Dependencies: [19, 1392, 5584, 5249, 504, 7840, 1258, 5581, 11203, 1383, 11213, 2]
+// Dependencies: [19, 1392, 5584, 5249, 504, 7840, 1258, 5581, 11206, 1383, 11216, 2]
 // Exports: useActivityShelfData
 
-// Module 13493 (useActivityShelfData)
+// Module 13501 (useActivityShelfData)
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import react from "react" /* 19 */;

@@ -1,16 +1,16 @@
-// Module ID: 17318
-// Function ID: 17319
+// Module ID: 17330
+// Function ID: 17331
 // Name: FamilyCenterSettingsNotice
-// Dependencies: [19, 8184, 21, 8515, 17181, 2935, 10498, 8566, 6115, 1114, 2]
+// Dependencies: [19, 8186, 21, 8517, 17193, 2935, 10501, 8568, 6115, 1114, 2]
 // Exports: default
 
-// Module 17318 (FamilyCenterSettingsNotice)
+// Module 17330 (FamilyCenterSettingsNotice)
 import Fragment from "Fragment" /* 21 */;
 import _modDef2935 from "module_2935" /* 2935 */;
-import Constants from "Constants" /* 8184 */;
-import LayerActionCreators from "LayerActionCreators" /* 8566 */;
-import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10498 */;
-import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 17181 */;
+import Constants from "Constants" /* 8186 */;
+import LayerActionCreators from "LayerActionCreators" /* 8568 */;
+import openLinkedUsersChannelDefault from "openLinkedUsersChannel" /* 10501 */;
+import SafetySettingsNoticeDefault from "SafetySettingsNotice" /* 17193 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -20,7 +20,7 @@ const result = size.fileFinishedImporting("modules/user_settings/family_center/n
 
 export default function FamilyCenterSettingsParentalControlsNotice() {
   let activeLinkUserIds;
-  let obj = activeLinkUserIds(8515);
+  let obj = activeLinkUserIds(8517);
   activeLinkUserIds = obj.useActiveLinkUserIds();
   let tmp = SafetySettingsNoticeDefault;
   return <tmp label={_modDef2935.i284fU} noticeType={SafetySettingsNoticeType.CONTENT_AND_SOCIAL_PARENTAL_CONTROLS_NOTICE} labelHook={function handleMessageParentClick() {

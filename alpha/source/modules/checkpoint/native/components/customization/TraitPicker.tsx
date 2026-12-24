@@ -1,10 +1,10 @@
-// Module ID: 13409
-// Function ID: 13410
+// Module ID: 13417
+// Function ID: 13418
 // Name: TraitPicker
-// Dependencies: [19, 17, 21, 5398, 13407, 575, 6706, 1114, 3715, 5925, 13340, 1503, 5548, 13410, 6385, 6339, 13412, 2]
+// Dependencies: [19, 17, 21, 5398, 13415, 575, 6706, 1114, 3715, 5925, 13348, 1503, 5548, 13418, 6385, 6339, 13420, 2]
 // Exports: default, useTraitOptionSize
 
-// Module 13409 (TraitPicker)
+// Module 13417 (TraitPicker)
 import react2 from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -12,10 +12,10 @@ import _modDef3715 from "module_3715" /* 3715 */;
 import useWindowSizeClassifier from "useWindowSizeClassifier" /* 5548 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import CheckpointCustomizationUtils from "CheckpointCustomizationUtils" /* 6706 */;
-import CheckpointTextDefault from "CheckpointText" /* 13340 */;
-import TraitOptionList from "TraitOptionList" /* 13407 */;
-import TraitOptionDetailsDefault from "TraitOptionDetails" /* 13410 */;
-import useTraitPicker from "useTraitPicker" /* 13412 */;
+import CheckpointTextDefault from "CheckpointText" /* 13348 */;
+import TraitOptionList from "TraitOptionList" /* 13415 */;
+import TraitOptionDetailsDefault from "TraitOptionDetails" /* 13418 */;
+import useTraitPicker from "useTraitPicker" /* 13420 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

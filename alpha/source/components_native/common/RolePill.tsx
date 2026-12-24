@@ -1,10 +1,10 @@
-// Module ID: 10991
-// Function ID: 10992
+// Module ID: 10994
+// Function ID: 10995
 // Name: RolePill
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 5226, 7866, 7868, 6115, 7031, 7882, 7884, 5925, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 5226, 7866, 7868, 6115, 7031, 7882, 7885, 5925, 2]
 // Exports: default
 
-// Module 10991 (RolePill)
+// Module 10994 (RolePill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
@@ -115,7 +115,7 @@ export default function RolePill(role) {
   if (null != roleIconProps) {
     const obj9 = { style: tmp9.roleIcon, children: closure_6(tmp19, obj10) };
     obj10 = {};
-    tmp19 = combined(7884);
+    tmp19 = combined(7885);
     const merged = Object.assign(roleIconProps);
     tmp10Result2 = tmp10(tmp13, obj9);
   }

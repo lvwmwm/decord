@@ -1,20 +1,20 @@
-// Module ID: 12612
-// Function ID: 12613
+// Module ID: 12618
+// Function ID: 12619
 // Name: HighlightedCodeText
-// Dependencies: [19, 17, 21, 5398, 575, 8745, 8746, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 8747, 8748, 2]
 // Exports: HighlightedCodeText
 
-// Module 12612 (HighlightedCodeText)
+// Module 12618 (HighlightedCodeText)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8745 */;
+import MobileCodeHighlighter from "MobileCodeHighlighter" /* 8747 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
-const SyntaxHighlighter = tmp(8746);
+const SyntaxHighlighter = tmp(8748);
 const Text = react_native.Text;
 const jsx = Fragment.jsx;
 let createStyles = createStyles_mod;

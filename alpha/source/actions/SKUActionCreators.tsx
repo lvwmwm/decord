@@ -1,19 +1,19 @@
-// Module ID: 10506
-// Function ID: 10507
+// Module ID: 10509
+// Function ID: 10510
 // Name: SKUActionCreators
-// Dependencies: [5, 8929, 6794, 1071, 572, 6155, 1289, 5222, 10507, 8568, 6078, 6080, 5214, 6156, 6175, 1258, 2]
+// Dependencies: [5, 8931, 6794, 1071, 572, 6155, 1289, 5222, 10510, 8570, 6078, 6080, 5214, 6156, 6175, 1258, 2]
 // Exports: clearPurchaseError, fetchPublicSKU, fetchPublishedSKU, fetchSKU, fetchTestSKUsForApplication, grantChannelBranchEntitlement, orderSKU, previewPurchaseSku, purchaseSKU, resendPaymentVerificationEmail, showPurchaseConfirmationStep, updateSKUPaymentIsGift
 
-// Module 10506 (SKUActionCreators)
+// Module 10509 (SKUActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import BillingUtils from "BillingUtils" /* 5214 */;
 import StoreUtils from "StoreUtils" /* 6155 */;
 import PurchaseTokenUtils from "PurchaseTokenUtils" /* 6175 */;
-import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8568 */;
-import TestModeUtils from "TestModeUtils" /* 10507 */;
+import ShopVariantsReturnStyle from "ShopVariantsReturnStyle" /* 8570 */;
+import TestModeUtils from "TestModeUtils" /* 10510 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8929 */;
+import StorefrontPromotionOverrideStore from "StorefrontPromotionOverrideStore" /* 8931 */;
 import SKUStore from "SKUStore" /* 6794 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -324,97 +324,40 @@ obj = function _fetchPublishedSKU() {
   return obj(...arguments);
 };
 obj = function _fetchTestSKUsForApplication() {
-  obj = _asyncToGenerator(async function(arg0, value) {
+  obj = _asyncToGenerator(async function(arg0) {
+    let c4;
+    let c5;
+    let closure_2;
+    let closure_3;
     let obj6;
     let closure_0 = arg0;
-    let closure_1 = value;
-    if (c5 === 2) {
-      c5 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
-      if (arg0 === 1) {
-        throw value;
-      } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
-      } else {
-        return { value: "JSON", done: null };
-      }
-    } else {
-      try {
-        let flag;
-        let body;
-        c5 = 2;
-        if (0 === c4) {
-          if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
-          } else {
-            let closure_3 = tmp4;
-            let closure_2 = tmp;
-            flag = closure_1;
-            if (closure_1 === undefined) {
-              flag = true;
-            }
-            body = undefined;
-            c4 = 1;
-            c5 = 1;
-            return { value: "formatToPlainString", done: true };
-          }
-        } else if (1 === c4) {
-          if (arg0 === 1) {
-            c5 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c5 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            const obj11 = closure_131_0(closure_131_2[8]);
-            if (!obj11.isTestModeForApplication(closure_0)) {
-              const tmp12 = flag;
-              if (tmp12) {
-                const _Error = Error;
-                const self = this;
-                const self2 = this;
-                const error = new Error("this should only be used in test mode");
-                throw error;
-              }
-            }
-            const obj5 = { url: closure_131_7.APPLICATION_SKUS(closure_0), rejectWithError: obj6.rejectWithMigratedError() };
-            const httpGetWithCountryCodeQuery = closure_131_0(closure_131_2[5]).httpGetWithCountryCodeQuery;
-            const tmp20 = closure_131_0(closure_131_2[5]);
-            obj6 = closure_131_0(closure_131_2[6]);
-            c4 = 2;
-            c5 = 1;
-            const obj7 = { value: httpGetWithCountryCodeQuery(obj5), done: false };
-            return obj7;
-          }
-        } else if (arg0 === 1) {
-          c5 = 3;
-          throw value;
-        } else if (arg0 === 2) {
-          c5 = 3;
-          const obj8 = { value, done: true };
-          return obj8;
-        } else {
-          body = value.body;
-          const obj9 = { type: "SKUS_FETCH_SUCCESS", skus: body };
-          obj = closure_131_1(closure_131_2[4]);
-          obj.dispatch(obj9);
-          c5 = 3;
-          const obj10 = { value: body, done: true };
-          return obj10;
-        }
-      } catch (tmp26) {
-        c5 = 3;
-        throw tmp26;
+    let closure_1 = arg1;
+    let flag = closure_1;
+    if (closure_1 === undefined) {
+      flag = true;
+    }
+    await "formatToPlainString";
+    const obj11 = closure_131_0(closure_131_2[8]);
+    if (!obj11.isTestModeForApplication(closure_0)) {
+      const tmp12 = flag;
+      if (tmp12) {
+        const _Error = Error;
+        const self = this;
+        const self2 = this;
+        const error = new Error("this should only be used in test mode");
+        throw error;
       }
     }
+    const obj5 = { url: closure_131_7.APPLICATION_SKUS(closure_0), rejectWithError: obj6.rejectWithMigratedError() };
+    const httpGetWithCountryCodeQuery = closure_131_0(closure_131_2[5]).httpGetWithCountryCodeQuery;
+    const tmp20 = closure_131_0(closure_131_2[5]);
+    obj6 = closure_131_0(closure_131_2[6]);
+    await httpGetWithCountryCodeQuery(obj5);
+    const body = arg1.body;
+    const obj9 = { type: "SKUS_FETCH_SUCCESS", skus: body };
+    obj = closure_131_1(closure_131_2[4]);
+    obj.dispatch(obj9);
+    return body;
   });
   return obj(...arguments);
 };
@@ -474,7 +417,7 @@ obj = function _previewPurchaseSku() {
             billingError = undefined;
             apply_wallet_balance = 1;
             previous_total = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === apply_wallet_balance) {
           if (arg0 === 1) {
@@ -841,8 +784,8 @@ obj = function _purchaseSKU() {
                 const self2 = this;
                 billingError = new closure_136_0(closure_136_2[10]).BillingError(closure_19);
               }
-              const tmp111 = billingError.code !== closure_136_0(closure_136_2[11]).ErrorCodes.CONFIRMATION_REQUIRED && billingError.code !== closure_136_0(closure_136_2[11]).ErrorCodes.AUTHENTICATION_REQUIRED;
-              if (!tmp111) {
+              const tmp114 = billingError.code !== closure_136_0(closure_136_2[11]).ErrorCodes.CONFIRMATION_REQUIRED && billingError.code !== closure_136_0(closure_136_2[11]).ErrorCodes.AUTHENTICATION_REQUIRED;
+              if (!tmp114) {
                 BILLING_POPUP_BRIDGE_CALLBACK_REDIRECT_PREFIX = skuId;
                 const obj12 = { type: "SKU_PURCHASE_AWAIT_CONFIRMATION", skuId, isGift };
                 const obj16 = closure_136_1(closure_136_2[4]);
@@ -906,11 +849,11 @@ obj = function _purchaseSKU() {
                     body.quantity = quantity;
                   }
                   _false = c11;
-                  const tmp75 = body;
+                  const tmp78 = body;
                   if (c11 == null) {
                     _false = false;
                   }
-                  tmp75.apply_wallet_balance = _false;
+                  tmp78.apply_wallet_balance = _false;
                   if (null != c12) {
                     body.expected_payment_legs = c12.map((payment_gateway) => ({ payment_gateway: payment_gateway.payment_gateway, amount: payment_gateway.amount }));
                   }
@@ -973,14 +916,14 @@ obj = function _purchaseSKU() {
               } else {
                 closure_17 = value;
                 const obj26 = { skuId, libraryApplications: found, entitlements: closure_17.body.entitlements, giftCode: closure_17.body.gift_code, loadId };
-                const tmp155 = closure_136_17;
+                const tmp158 = closure_136_17;
                 if (null != closure_17.body.library_applications) {
                   const library_applications = closure_17.body.library_applications;
                   found = library_applications.filter(closure_136_0(closure_136_2[15]).isNotNullish);
                 } else {
                   found = [];
                 }
-                tmp155(obj26);
+                tmp158(obj26);
                 obj = { appliedUserDiscounts: closure_17.body.applied_user_discounts, redirectConfirmation: false };
                 const merged2 = Object.assign(closure_17.body);
                 country_code = 0;
@@ -992,11 +935,11 @@ obj = function _purchaseSKU() {
               }
             }
           }
-        } catch (tmp146) {
-          closure_10 = tmp146;
+        } catch (tmp149) {
+          closure_10 = tmp149;
           if (0 === country_code) {
             c12 = 3;
-            throw tmp146;
+            throw tmp149;
           } else {
             c11 = 1;
           }

@@ -1,10 +1,10 @@
-// Module ID: 11003
-// Function ID: 11004
+// Module ID: 11006
+// Function ID: 11007
 // Name: useTrackFavoritesGuildUpsellModalOpened
 // Dependencies: [19, 1071, 7834, 7861, 1259, 2]
 // Exports: default
 
-// Module 11003 (useTrackFavoritesGuildUpsellModalOpened)
+// Module 11006 (useTrackFavoritesGuildUpsellModalOpened)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;

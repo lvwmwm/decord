@@ -1,12 +1,12 @@
-// Module ID: 11524
-// Function ID: 11525
+// Module ID: 11527
+// Function ID: 11528
 // Name: usePressHorizontalAutocompleteItemHandler
-// Dependencies: [19, 1071, 11525, 2]
+// Dependencies: [19, 1071, 11528, 2]
 // Exports: usePressHorizontalAutocompleteItemHandler
 
-// Module 11524 (usePressHorizontalAutocompleteItemHandler)
+// Module 11527 (usePressHorizontalAutocompleteItemHandler)
 import Constants from "Constants" /* 1071 */;
-import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 11525 */;
+import autocompleter_AutocompleteUtils from "autocompleter/AutocompleteUtils" /* 11528 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

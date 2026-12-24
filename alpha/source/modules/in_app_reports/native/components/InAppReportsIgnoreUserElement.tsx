@@ -1,15 +1,15 @@
-// Module ID: 15483
-// Function ID: 15484
+// Module ID: 15494
+// Function ID: 15495
 // Name: InAppReportsIgnoreUserElement
-// Dependencies: [19, 5250, 5340, 1071, 21, 504, 6021, 5785, 8194, 15482, 1114, 7149, 2]
+// Dependencies: [19, 5250, 5340, 1071, 21, 504, 6021, 5785, 8196, 15493, 1114, 7149, 2]
 // Exports: default
 
-// Module 15483 (InAppReportsIgnoreUserElement)
+// Module 15494 (InAppReportsIgnoreUserElement)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8194 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8196 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;

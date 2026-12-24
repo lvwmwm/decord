@@ -1,18 +1,18 @@
-// Module ID: 9791
-// Function ID: 9792
+// Module ID: 9794
+// Function ID: 9795
 // Name: getGameProfileWebsiteData
-// Dependencies: [19, 21, 9609, 9418, 9606, 1114, 8759, 9792, 8761, 8763, 9794, 9796, 9798, 9800, 9802, 8256, 9655, 9618, 2]
+// Dependencies: [19, 21, 9612, 9421, 9609, 1114, 8761, 9795, 8763, 8765, 9797, 9799, 9801, 9803, 9805, 8258, 9658, 9621, 2]
 // Exports: default
 
-// Module 9791 (getGameProfileWebsiteData)
+// Module 9794 (getGameProfileWebsiteData)
 import Fragment from "Fragment" /* 21 */;
-import ThirdPartyGameApplicationWebsiteCategory from "ThirdPartyGameApplicationWebsiteCategory" /* 9609 */;
+import ThirdPartyGameApplicationWebsiteCategory from "ThirdPartyGameApplicationWebsiteCategory" /* 9612 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
 let tmp;
 const intl14 = tmp(1114);
-const GameProfileAnalyticUtils = tmp(9606);
+const GameProfileAnalyticUtils = tmp(9609);
 const jsx = Fragment.jsx;
 const result = size.fileFinishedImporting("modules/game_profile/native/utils/getGameProfileWebsiteData.tsx");
 

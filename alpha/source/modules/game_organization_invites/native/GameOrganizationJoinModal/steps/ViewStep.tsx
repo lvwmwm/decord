@@ -1,12 +1,11 @@
-// Module ID: 12781
-// Function ID: 12782
+// Module ID: 12788
+// Function ID: 12789
 // Name: ViewStep
-// Dependencies: [32, 19, 12011, 12780, 21, 1509, 12776, 12777, 12778, 1267, 12773, 8215, 8217, 5924, 575, 12782, 12783, 12785, 5939, 1114, 2]
+// Dependencies: [32, 19, 12787, 21, 1509, 12782, 12783, 12779, 12784, 12789, 1267, 8217, 8219, 5924, 575, 12790, 12791, 12793, 5939, 1114, 2]
 // Exports: ViewStep
 
-// Module 12781 (ViewStep)
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12011 */;
-import GameOrganizationJoinModalConstants from "GameOrganizationJoinModalConstants" /* 12780 */;
+// Module 12788 (ViewStep)
+import GameOrganizationJoinModalConstants from "GameOrganizationJoinModalConstants" /* 12787 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -15,16 +14,16 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-let metroImportAll;
 let metroImportDefault;
-const constants = GameOrganizationInviteConstants.GameOrganizationInviteJoinImpressionSteps;
-let closure_6 = GameOrganizationJoinModalConstants.GameOrganizationJoinScenes;
-({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
+let metroRequire;
+let closure_5 = GameOrganizationJoinModalConstants.GameOrganizationJoinScenes;
+({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 const result = size.fileFinishedImporting("modules/game_organization_invites/native/GameOrganizationJoinModal/steps/ViewStep.tsx");
 
 export function ViewStep(code) {
   let Button;
   let Stack;
+  let constants;
   let intl;
   let items;
   let items1;
@@ -38,18 +37,18 @@ export function ViewStep(code) {
   let found;
   let obj = require("useNavigation");
   _require = obj.useNavigation();
-  const tmp4 = selectedCharacterId(found[6])(code);
+  const tmp4 = selectedCharacterId(found[5])(code);
   let id;
-  const tmp5 = selectedCharacterId(found[7]);
+  const tmp5 = selectedCharacterId(found[6]);
   if (tmp4 != null) {
     id = tmp4.application.id;
   }
-  const obj2 = { invite: tmp4, step: constants.VIEW, type: require("discord_common/AnalyticsUtils").ImpressionTypes.MODAL };
   const tmp5Result = tmp5(id);
-  const tmp3Result = selectedCharacterId(found[8]);
-  tmp3Result(obj2);
   const tmpResult = require("useGameOrganizationCharacterEligibilityFetch");
   const data = tmpResult.useGameOrganizationCharacterEligibilityFetch(code).data;
+  const obj2 = { invite: tmp4, step: selectedCharacterId(found[9])(data), type: require("discord_common/AnalyticsUtils").ImpressionTypes.MODAL };
+  const tmp3Result = selectedCharacterId(found[8]);
+  tmp3Result(obj2);
   [selectedCharacterId, tmp12] = react.useState(null);
   found = undefined;
   if (data != null) {
@@ -59,16 +58,16 @@ export function ViewStep(code) {
   if (null != tmp4) {
     const obj3 = { children: items1 };
     const ModalScreen = tmp(tmp2[11]).ModalScreen;
-    const obj4 = { children: closure_8(Stack, obj5) };
+    const obj4 = { children: closure_7(Stack, obj5) };
     const ModalContent = tmp(tmp2[12]).ModalContent;
     obj5 = { spacing: selectedCharacterId(found[14]).space.PX_48, children: items };
     Stack = tmp(tmp2[13]).Stack;
     const obj6 = { invite: tmp4 };
-    items = [closure_7(selectedCharacterId(found[15]), obj6), ];
+    items = [closure_6(selectedCharacterId(found[15]), obj6), ];
     const obj7 = { characters: data, selectedCharacterId, onSelect: tmp12, displayNoun: tmp5Result.displayNoun };
-    items[1] = closure_7(selectedCharacterId(found[16]), obj7);
-    items1 = [closure_7(ModalContent, obj4), ];
-    const obj8 = { children: closure_7(Button, obj9) };
+    items[1] = closure_6(selectedCharacterId(found[16]), obj7);
+    items1 = [closure_6(ModalContent, obj4), ];
+    const obj8 = { children: closure_6(Button, obj9) };
     const ModalFooter = tmp(tmp2[17]).ModalFooter;
     obj9 = {
       text: intl.string(require("intl").t["3PatSz"]),
@@ -81,8 +80,8 @@ export function ViewStep(code) {
     };
     Button = tmp(tmp2[18]).Button;
     intl = tmp(tmp2[19]).intl;
-    items1[1] = closure_7(ModalFooter, obj8);
-    tmp14 = closure_8(ModalScreen, obj3);
+    items1[1] = closure_6(ModalFooter, obj8);
+    tmp14 = closure_7(ModalScreen, obj3);
   }
   return tmp14;
 }

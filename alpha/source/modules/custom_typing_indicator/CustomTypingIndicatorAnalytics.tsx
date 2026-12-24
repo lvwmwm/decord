@@ -1,10 +1,10 @@
-// Module ID: 13455
-// Function ID: 13456
+// Module ID: 13463
+// Function ID: 13464
 // Name: CustomTypingIndicatorAnalytics
 // Dependencies: [1405, 2]
 // Exports: getTypingIndicatorStyleAnalytics
 
-// Module 13455 (CustomTypingIndicatorAnalytics)
+// Module 13463 (CustomTypingIndicatorAnalytics)
 import user from "user" /* 1405 */;
 import size from "module_2" /* 2 */;
 

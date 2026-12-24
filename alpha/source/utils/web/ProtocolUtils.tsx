@@ -1,9 +1,9 @@
-// Module ID: 15509
-// Function ID: 15510
+// Module ID: 15520
+// Function ID: 15521
 // Name: ProtocolUtils
 // Dependencies: [5708, 2]
 
-// Module 15509 (ProtocolUtils)
+// Module 15520 (ProtocolUtils)
 import _modDef5708 from "module_5708" /* 5708 */;
 import size from "module_2" /* 2 */;
 

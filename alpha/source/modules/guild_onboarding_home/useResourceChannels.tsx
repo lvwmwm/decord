@@ -1,12 +1,12 @@
-// Module ID: 19461
-// Function ID: 19462
+// Module ID: 19474
+// Function ID: 19475
 // Name: useResourceChannels
-// Dependencies: [5250, 7935, 563, 2]
+// Dependencies: [5250, 7936, 563, 2]
 // Exports: default
 
-// Module 19461 (useResourceChannels)
+// Module 19474 (useResourceChannels)
 import ChannelStore from "ChannelStore" /* 5250 */;
-import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7935 */;
+import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7936 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// Module ID: 11978
-// Function ID: 11979
+// Module ID: 11981
+// Function ID: 11982
 // Name: DoubleTapEmojiUpdatedToast
 // Dependencies: [5399, 1395, 1419, 5908, 5407, 1114, 6116, 2]
 // Exports: getToastEmojiEntity, showDoubleTapEmojiUpdatedToast
 
-// Module 11978 (DoubleTapEmojiUpdatedToast)
+// Module 11981 (DoubleTapEmojiUpdatedToast)
 import intl3 from "intl" /* 1114 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;

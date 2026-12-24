@@ -1,10 +1,10 @@
-// Module ID: 19231
-// Function ID: 19232
+// Module ID: 19243
+// Function ID: 19244
 // Name: InAppReportsReportCallRow
 // Dependencies: [19, 21, 7022, 7034, 2]
 // Exports: default
 
-// Module 19231 (InAppReportsReportCallRow)
+// Module 19243 (InAppReportsReportCallRow)
 import Fragment from "Fragment" /* 21 */;
 import TableRow2 from "TableRow" /* 7022 */;
 import react from "react" /* 19 */;

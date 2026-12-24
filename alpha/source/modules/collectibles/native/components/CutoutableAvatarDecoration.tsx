@@ -1,10 +1,10 @@
-// Module ID: 9030
-// Function ID: 9031
+// Module ID: 9032
+// Function ID: 9033
 // Name: CutoutableAvatarDecoration
-// Dependencies: [19, 5399, 21, 563, 1419, 9031, 6121, 2]
+// Dependencies: [19, 5399, 21, 563, 1419, 9033, 6121, 2]
 // Exports: default
 
-// Module 9030 (CutoutableAvatarDecoration)
+// Module 9032 (CutoutableAvatarDecoration)
 import Fragment from "Fragment" /* 21 */;
 import AvatarUtils from "AvatarUtils" /* 1419 */;
 import react from "react" /* 19 */;

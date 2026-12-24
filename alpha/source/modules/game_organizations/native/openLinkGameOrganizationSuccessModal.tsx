@@ -1,13 +1,13 @@
-// Module ID: 21137
-// Function ID: 21138
+// Module ID: 21151
+// Function ID: 21152
 // Name: openLinkGameOrganizationSuccessModal
-// Dependencies: [21115, 5973, 21138, 2128, 2]
+// Dependencies: [21129, 5973, 21152, 2128, 2]
 // Exports: default
 
-// Module 21137 (openLinkGameOrganizationSuccessModal)
+// Module 21151 (openLinkGameOrganizationSuccessModal)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21115 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21129 */;
 import size from "module_2" /* 2 */;
 
 let closure_3 = GameOrganizationsConstants.LINK_GAME_ORGANIZATION_SUCCESS_MODAL_KEY;
@@ -15,5 +15,5 @@ const result = size.fileFinishedImporting("modules/game_organizations/native/ope
 
 export default function openLinkGameOrganizationSuccessModal(merged) {
   const obj = ModalActionCreatorsDefault;
-  obj.pushLazy(asyncRequire(21138, dependencyMap.paths), merged, closure_3);
+  obj.pushLazy(asyncRequire(21152, dependencyMap.paths), merged, closure_3);
 };

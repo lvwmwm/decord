@@ -1,10 +1,10 @@
-// Module ID: 12752
-// Function ID: 12753
+// Module ID: 12758
+// Function ID: 12759
 // Name: AcceptGuildTemplate
-// Dependencies: [19, 17, 5253, 5306, 1071, 6232, 21, 5398, 575, 6010, 6867, 1189, 12753, 1114, 38, 1637, 5307, 5925, 12755, 7135, 5939, 8426, 12, 9374, 12760, 12761, 10991, 1089, 2]
+// Dependencies: [19, 17, 5253, 5306, 1071, 6232, 21, 5398, 575, 6010, 6867, 1189, 12759, 1114, 38, 1637, 5307, 5925, 12761, 7135, 5939, 8428, 12, 9377, 12766, 12767, 10994, 1089, 2]
 // Exports: default
 
-// Module 12752 (AcceptGuildTemplate)
+// Module 12758 (AcceptGuildTemplate)
 import _modDef12 from "module_12" /* 12 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,9 +16,9 @@ import GuildRoleRecord from "GuildRoleRecord" /* 5306 */;
 import GuildRoleRecordUtilsAll from "GuildRoleRecordUtils" /* 5307 */;
 import GuildTemplatesConstants from "GuildTemplatesConstants" /* 6232 */;
 import ActivityIndicator_ActivityIndicator from "ActivityIndicator/ActivityIndicator" /* 6867 */;
-import RolePillDefault from "RolePill" /* 10991 */;
-import InvalidLink from "InvalidLink" /* 12753 */;
-import GuildIconUploaderDefault from "GuildIconUploader" /* 12755 */;
+import RolePillDefault from "RolePill" /* 10994 */;
+import InvalidLink from "InvalidLink" /* 12759 */;
+import GuildIconUploaderDefault from "GuildIconUploader" /* 12761 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
@@ -45,7 +45,7 @@ let obj7;
 let obj8;
 let tmp2;
 let unpackModuleId;
-const FormDividerDefault = tmp2(8426);
+const FormDividerDefault = tmp2(8428);
 function GuildTemplateResolving() {
   const obj = { style: closure_14().resolvingContainer, children: unpackModuleId(ActivityIndicator_ActivityIndicator.ActivityIndicator, {}) };
   return unpackModuleId(React3, obj);
@@ -189,11 +189,11 @@ function Channels(channels) {
     const type = children.type;
     const obj2 = { style: items, color: nativeDefault.unsafe_rawColors.PRIMARY_400, size: native.Icon.Sizes.CUSTOM, source: tmp10Result };
     if (isGuildVocalChannelType(type)) {
-      tmp10Result = tmp10(9374);
+      tmp10Result = tmp10(9377);
     } else if (type === tmp.GUILD_CATEGORY) {
-      tmp10Result = tmp10(12760);
+      tmp10Result = tmp10(12766);
     } else {
-      tmp10Result = tmp10(12761);
+      tmp10Result = tmp10(12767);
     }
     items1 = [unpackModuleId(Icon, obj2), ];
     const items2 = [closure_0.channelName, ];

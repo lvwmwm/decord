@@ -1,20 +1,20 @@
-// Module ID: 11444
-// Function ID: 11445
+// Module ID: 11447
+// Function ID: 11448
 // Name: BugReporterNotification
-// Dependencies: [19, 17, 11445, 1071, 21, 5398, 575, 1114, 6121, 11433, 11397, 11379, 5973, 11381, 11446, 2128, 8441, 2]
+// Dependencies: [19, 17, 11448, 1071, 21, 5398, 575, 1114, 6121, 11436, 11400, 11382, 5973, 11384, 11449, 2128, 8443, 2]
 // Exports: BugReporterNotification
 
-// Module 11444 (BugReporterNotification)
+// Module 11447 (BugReporterNotification)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import InAppNotificationUtils from "InAppNotificationUtils" /* 11379 */;
-import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11381 */;
+import InAppNotificationUtils from "InAppNotificationUtils" /* 11382 */;
+import InAppNotificationActionCreatorsDefault from "InAppNotificationActionCreators" /* 11384 */;
 import react from "react" /* 19 */;
-import BugReportStore from "BugReportStore" /* 11445 */;
+import BugReportStore from "BugReportStore" /* 11448 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -46,9 +46,9 @@ export function BugReporterNotification(notification) {
   }, []);
   let obj2 = { source: { uri: imageUri }, style: tmp.preview };
   const tmp3 = <View style={tmp.rightAccessoryContainer}>{null}</View>;
-  const NotificationPressable = notification(11433).NotificationPressable;
+  const NotificationPressable = notification(11436).NotificationPressable;
   let obj4 = { text: intl.string(notification(1114).t["hCx3j/"]) };
-  const SystemMessageText = notification(11397).SystemMessageText;
+  const SystemMessageText = notification(11400).SystemMessageText;
   intl = notification(1114).intl;
   return <NotificationPressable header={memo} rightAccessory={tmp3} onPress={function onPress() {
     const obj = BugReportStore;
@@ -65,7 +65,7 @@ export function BugReporterNotification(notification) {
       const obj10 = { screenshotUri: null, screenshot: null };
       ({ imageUri: obj7.screenshotUri, image: obj7.screenshot } = notification);
       const obj6 = ModalActionCreatorsDefault;
-      obj6.pushLazy(asyncRequire(11446, dependencyMap.paths), obj10);
+      obj6.pushLazy(asyncRequire(11449, dependencyMap.paths), obj10);
     }
   }} onSettingsPress={function onSettingsPress() {
     const obj = notification(dependencyMap[16]);

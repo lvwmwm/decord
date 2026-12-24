@@ -1,10 +1,10 @@
-// Module ID: 19555
-// Function ID: 19556
+// Module ID: 19571
+// Function ID: 19572
 // Name: ConjureAddToServerIncludes
-// Dependencies: [32, 19, 17, 7020, 5250, 21, 575, 5398, 5925, 1114, 4499, 9432, 7999, 7113, 6996, 7022, 504, 6022, 12849, 2]
+// Dependencies: [32, 19, 17, 7020, 5250, 21, 575, 5398, 5925, 1114, 4499, 9435, 8001, 7113, 6996, 7022, 504, 6022, 12857, 2]
 // Exports: default
 
-// Module 19555 (ConjureAddToServerIncludes)
+// Module 19571 (ConjureAddToServerIncludes)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -14,7 +14,7 @@ import useChannelNameDefault from "useChannelName" /* 6022 */;
 import AppsIcon2 from "AppsIcon" /* 6996 */;
 import TableRowConstants from "TableRowConstants" /* 7020 */;
 import TableRow2 from "TableRow" /* 7022 */;
-import ConjureViewsTypes from "ConjureViewsTypes" /* 7999 */;
+import ConjureViewsTypes from "ConjureViewsTypes" /* 8001 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -69,7 +69,7 @@ function ChannelName(placement) {
       return _undefined(null);
     }
   };
-  const BottomSheetTextInput = tmp4(9432).BottomSheetTextInput;
+  const BottomSheetTextInput = tmp4(9435).BottomSheetTextInput;
   const children = [metroImportDefault(BottomSheetTextInput, obj), ];
   let tmp10Result = null;
   const tmp8 = React4;

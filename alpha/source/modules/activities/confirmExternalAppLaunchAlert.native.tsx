@@ -1,10 +1,10 @@
-// Module ID: 11229
-// Function ID: 11230
+// Module ID: 11232
+// Function ID: 11233
 // Name: confirmExternalAppLaunchAlert
-// Dependencies: [19, 17, 2153, 21, 5398, 6121, 11230, 5925, 1114, 5939, 6113, 5832, 2]
+// Dependencies: [19, 17, 2153, 21, 5398, 6121, 11233, 5925, 1114, 5939, 6113, 5832, 2]
 // Exports: confirmExternalAppLaunchAlert
 
-// Module 11229 (confirmExternalAppLaunchAlert)
+// Module 11232 (confirmExternalAppLaunchAlert)
 import react_native from "react-native" /* 17 */;
 import intl4 from "intl" /* 1114 */;
 import Constants from "Constants" /* 2153 */;
@@ -13,7 +13,7 @@ import Text_Text from "Text/Text" /* 5925 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import LinkingDefault from "Linking" /* 6113 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import AssetRegistryDefault from "AssetRegistry" /* 11230 */;
+import AssetRegistryDefault from "AssetRegistry" /* 11233 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

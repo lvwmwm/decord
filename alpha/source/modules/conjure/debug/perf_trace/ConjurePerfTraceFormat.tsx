@@ -1,15 +1,15 @@
-// Module ID: 19861
-// Function ID: 19862
+// Module ID: 19875
+// Function ID: 19876
 // Name: ConjurePerfTraceFormat
-// Dependencies: [32, 19862, 1114, 4499, 8058, 19863, 2]
+// Dependencies: [32, 19876, 1114, 4499, 8060, 19877, 2]
 // Exports: formatDuration, formatSpanCount, formatTokens, perfCategoryTotal, perfNodeSections, perfNodeTimeLabel, perfSmallerLabel, perfTickLabel, perfTraceDuration, perfTraceSummary
 
-// Module 19861 (ConjurePerfTraceFormat)
+// Module 19875 (ConjurePerfTraceFormat)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 8058 */;
-import ConjurePerfTraceRounding from "ConjurePerfTraceRounding" /* 19862 */;
-import ConjureTimeFormat from "ConjureTimeFormat" /* 19863 */;
+import ConjurePerfTraceLayout from "ConjurePerfTraceLayout" /* 8060 */;
+import ConjurePerfTraceRounding from "ConjurePerfTraceRounding" /* 19876 */;
+import ConjureTimeFormat from "ConjureTimeFormat" /* 19877 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 
@@ -353,7 +353,7 @@ export function perfTraceDuration(trace) {
       str = "" + result1.toFixed(2) + "s";
     } else {
       str = "still running";
-      const tmp5Result = tmp5(8058);
+      const tmp5Result = tmp5(8060);
       if (tmp5Result.perfTraceInterrupted(trace)) {
         str = "interrupted";
       }

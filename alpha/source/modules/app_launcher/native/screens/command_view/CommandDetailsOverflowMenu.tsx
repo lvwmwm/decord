@@ -1,14 +1,14 @@
-// Module ID: 13620
-// Function ID: 13621
+// Module ID: 13628
+// Function ID: 13629
 // Name: CommandDetailsOverflowMenu
-// Dependencies: [19, 21, 5226, 1114, 7868, 6115, 11907, 10247, 8273, 8088, 2]
+// Dependencies: [19, 21, 5226, 1114, 7868, 6115, 11910, 10250, 8275, 8090, 2]
 // Exports: default
 
-// Module 13620 (CommandDetailsOverflowMenu)
+// Module 13628 (CommandDetailsOverflowMenu)
 import Fragment from "Fragment" /* 21 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
-import AssetRegistryDefault from "AssetRegistry" /* 8088 */;
+import AssetRegistryDefault from "AssetRegistry" /* 8090 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -29,11 +29,11 @@ export default function CommandDetailsOverflowMenu(commandId) {
               const obj2 = ToastUtils;
               obj2.presentIdCopied();
             },
-        IconComponent: commandId(11907).IdIcon
+        IconComponent: commandId(11910).IdIcon
       };
       intl = tmp(1114).intl;
       const items = [obj];
-      return jsx(commandId(10247).ContextMenu, {
+      return jsx(commandId(10250).ContextMenu, {
         items,
         children(ref) {
               ref = ref.ref;

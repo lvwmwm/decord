@@ -1,10 +1,10 @@
-// Module ID: 17292
-// Function ID: 17293
+// Module ID: 17304
+// Function ID: 17305
 // Name: WebAuthnNameStep
-// Dependencies: [5, 32, 19, 17, 1071, 21, 5398, 7529, 1509, 6088, 6116, 1114, 8420, 1189, 5939, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 5398, 7529, 1509, 6088, 6116, 1114, 8422, 1189, 5939, 2]
 // Exports: default
 
-// Module 17292 (WebAuthnNameStep)
+// Module 17304 (WebAuthnNameStep)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import useNavigation from "useNavigation" /* 1509 */;
@@ -24,7 +24,7 @@ let tmp;
 const intl4 = tmp(1114);
 const native = tmp(1189);
 const components_Button_Button = tmp(5939);
-const _mod8420 = tmp(8420);
+const _mod8422 = tmp(8422);
 const View = react_native.View;
 const UserSettingsSections = Constants.UserSettingsSections;
 ({ jsx: metroImportAll, jsxs: c9 } = Fragment);
@@ -149,12 +149,12 @@ export default function WebAuthnNameStep() {
   first1 = tmp5Result[0];
   let obj3 = { children: items };
   const tmp12 = tmp5Result[1];
-  const Form = _mod8420.Form;
+  const Form = _mod8422.Form;
   let obj4 = { showTopContainer: false, value: first1, onChange: tmp12, style: tmp3.margin, error: tmp9, title: intl.string(intl4.t["Jzd+z/"]), placeholder: intl2.string(intl4.t["I/sJtJ"]), disabled: first, clearButtonVisibility: native.ClearButtonVisibility.WITH_CONTENT, autoFocus: true, showBorder: true, required: true, large: true };
-  const FormInput = _mod8420.FormInput;
+  const FormInput = _mod8422.FormInput;
   intl = intl4.intl;
   intl2 = intl4.intl;
-  items = [closure_8(FormInput, obj4), closure_8(_mod8420.FormDivider, {}), ];
+  items = [closure_8(FormInput, obj4), closure_8(_mod8422.FormDivider, {}), ];
   let obj5 = { style: tmp3.margin, children: closure_8(Button, obj6) };
   obj6 = {
     onPress() {

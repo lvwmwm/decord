@@ -1,9 +1,9 @@
-// Module ID: 21361
-// Function ID: 21362
+// Module ID: 21375
+// Function ID: 21376
 // Name: clips/ClipsManager
-// Dependencies: [32, 5, 5617, 1234, 502, 5250, 2140, 5594, 5982, 1392, 2147, 6739, 1071, 5983, 5602, 21362, 7785, 15995, 5623, 5987, 1259, 5226, 572, 21363, 21364, 21365, 15994, 2]
+// Dependencies: [32, 5, 5617, 1234, 502, 5250, 2140, 5594, 5982, 1392, 2147, 6739, 1071, 5983, 5602, 21376, 7785, 16006, 5623, 5987, 1259, 5226, 572, 21377, 21378, 21379, 16005, 2]
 
-// Module 21361 (clips/ClipsManager)
+// Module 21375 (clips/ClipsManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5226 */;
@@ -12,8 +12,8 @@ import SystemAnalyticsStore from "SystemAnalyticsStore" /* 5617 */;
 import BaseConnectionEvent from "BaseConnectionEvent" /* 5623 */;
 import Constants3 from "Constants" /* 5983 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;
-import ClipsExperiment from "ClipsExperiment" /* 15995 */;
-import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 21363 */;
+import ClipsExperiment from "ClipsExperiment" /* 16006 */;
+import AutoclipsExperimentDefault from "AutoclipsExperiment" /* 21377 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
@@ -40,8 +40,8 @@ let closure_19;
 let closure_20;
 let closure_21;
 let tmp;
-const isClipsEnabled = tmp(15994);
-const isVoiceRecordingAllowedForUser = tmp(21365);
+const isClipsEnabled = tmp(16005);
+const isVoiceRecordingAllowedForUser = tmp(21379);
 function getCodecSurvey() {
   return obj(...arguments);
 }
@@ -521,7 +521,7 @@ class ClipsManager extends AutomaticLifecycleManager {
           let tmp7 = tmp6 && classification === tmp.MEETS_AUTO_ENABLE;
           let allowDefaultOn = null;
           if (true === nsfwAllowed) {
-            const tmp2Result = tmp2(21364);
+            const tmp2Result = tmp2(21378);
             allowDefaultOn = tmp2Result.getConfig({ location: "getClipsDefaultSettingsDecision" }).allowDefaultOn;
           }
           const obj2 = { clipsEnabled: tmp7, enableAutoclipping: tmp7, allowVoiceRecording: true === allowDefaultOn, nsfwAllowed, geoAllowed: allowDefaultOn };

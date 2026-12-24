@@ -1,13 +1,13 @@
-// Module ID: 9195
-// Function ID: 9196
+// Module ID: 9197
+// Function ID: 9198
 // Name: DiscoverFetchFailureTelemetry
-// Dependencies: [9193, 6161, 6166, 2]
+// Dependencies: [9195, 6161, 6166, 2]
 // Exports: reportDiscoverFetchFailure
 
-// Module 9195 (DiscoverFetchFailureTelemetry)
+// Module 9197 (DiscoverFetchFailureTelemetry)
 import MonitoringAgentDefault from "MonitoringAgent" /* 6161 */;
 import MetricEvents from "MetricEvents" /* 6166 */;
-import DiscoverFetchFailureReason from "DiscoverFetchFailureReason" /* 9193 */;
+import DiscoverFetchFailureReason from "DiscoverFetchFailureReason" /* 9195 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/icymi/DiscoverFetchFailureTelemetry.tsx");

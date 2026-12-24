@@ -1,13 +1,13 @@
-// Module ID: 7904
-// Function ID: 7905
+// Module ID: 7905
+// Function ID: 7906
 // Name: ConjureUtils
-// Dependencies: [2174, 5329, 5262, 5330, 5767, 1071, 5553, 5790, 7905, 2]
+// Dependencies: [2174, 5329, 5262, 5330, 5767, 1071, 5553, 5790, 7906, 2]
 // Exports: canAccessConjure, canStartConjureProject, conjureSettingChannels, conjureSettingsGuildId, eligibleConjureGuilds, findConjureChannelId, getConjureProjectAccessSettings, hasEligibleConjureGuild, isConjureChannelCandidate, isConjureGuildEligible, isConjureProjectInGuild, resolveConjureWorkspaceGuildId, useIsConjureChannelCandidate
 
-// Module 7904 (ConjureUtils)
+// Module 7905 (ConjureUtils)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5790 */;
-import useAppChannelApplication from "useAppChannelApplication" /* 7905 */;
+import useAppChannelApplication from "useAppChannelApplication" /* 7906 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import GuildChannelStore_mod from "GuildChannelStore" /* 5329 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -23,12 +23,12 @@ let ChannelTypes;
 let c3;
 let c9;
 let closure_4;
-const f95309 = (guildId) => {
+const f95385 = (guildId) => {
   const obj = ConjureGuildExperiment;
   const obj2 = { guildId: guildId.id, location: _location };
   return obj.isConjureGuildEnabled(obj2);
 };
-const f95310 = (id, id2) => {
+const f95386 = (id, id2) => {
   let num = -1;
   if (id.id >= id2.id) {
     let num2 = 0;
@@ -161,8 +161,8 @@ export function isConjureGuildEligible(guildId, location) {
 }
 export function eligibleConjureGuilds(arr, arg1) {
   let closure_0 = arg1;
-  const found = arr.filter(f95309);
-  return found.sort(f95310);
+  const found = arr.filter(f95385);
+  return found.sort(f95386);
 }
 export function hasEligibleConjureGuild(guildsArray, useIsOwnedConjureApplication) {
   const _location = useIsOwnedConjureApplication;
@@ -190,9 +190,9 @@ export function resolveConjureWorkspaceGuildId(ConjureChatStore) {
   }
   const guildsArray = GuildStore.getGuildsArray();
   _require = ConjureChatStore;
-  const found = guildsArray.filter(f95309);
+  const found = guildsArray.filter(f95385);
   id = undefined;
-  const first = found.sort(f95310)[0];
+  const first = found.sort(f95386)[0];
   if (first != null) {
     id = first.id;
   }

@@ -1,10 +1,10 @@
-// Module ID: 13101
-// Function ID: 13102
+// Module ID: 13109
+// Function ID: 13110
 // Name: ContentInventoryPlatformActionCreators
 // Dependencies: [5977, 2]
 // Exports: showUserProfile
 
-// Module 13101 (ContentInventoryPlatformActionCreators)
+// Module 13109 (ContentInventoryPlatformActionCreators)
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
 import size from "module_2" /* 2 */;
 

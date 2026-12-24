@@ -1,18 +1,30 @@
-// Module ID: 19544
-// Function ID: 19545
+// Module ID: 19561
+// Function ID: 19562
 // Name: showConjurePublishSheet
-// Dependencies: [5, 5552, 7997, 560, 5834, 19545, 2128, 11071, 19559, 12848, 8024, 5544, 11041, 19560, 1114, 4499, 2]
+// Dependencies: [5, 5552, 7999, 560, 19553, 11074, 5834, 19562, 2128, 19556, 12856, 8026, 5544, 11044, 19575, 1114, 4499, 2]
 // Exports: default, hasReviewableChanges
 
-// Module 19544 (showConjurePublishSheet)
+// Module 19561 (showConjurePublishSheet)
+import publishConjureChanges from "publishConjureChanges" /* 19553 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
-import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7997 */;
+import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;
 import module_560 from "module_560" /* 560 */;
 import size from "module_2" /* 2 */;
 
 let c8, c9, closure_6;
 
+let tmp;
+const useConjurePublishAction = tmp(11074);
+function publishInProgress(c0) {
+  obj = publishConjureChanges;
+  let result = obj.isConjurePublishStarting(c0);
+  if (!result) {
+    const tmpResult = useConjurePublishAction;
+    result = tmpResult.isConjureProjectPublishing(c0);
+  }
+  return result;
+}
 let obj = function _showConjurePublishSheet() {
   obj = _asyncToGenerator(async (arg0, value) => {
     let closure_4;
@@ -65,7 +77,7 @@ let obj = function _showConjurePublishSheet() {
             key = undefined;
             c8 = 1;
             c9 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === c8) {
           if (arg0 === 1) {
@@ -78,34 +90,33 @@ let obj = function _showConjurePublishSheet() {
           } else if ("publish" === str2) {
             c8 = 2;
             c9 = 1;
-            const obj7 = { value: obj19.openLazy(closure_133_0(closure_133_2[6])(closure_133_2[5], closure_133_2.paths), closure_133_6, closure_0), done: false };
-            obj19 = closure_133_1(closure_133_2[4]);
+            const obj7 = { value: obj19.openLazy(closure_133_0(closure_133_2[8])(closure_133_2[7], closure_133_2.paths), closure_133_6, closure_0), done: false };
+            obj19 = closure_133_1(closure_133_2[6]);
             return obj7;
           } else {
             projectId = closure_0.projectId;
             publishOptions = closure_0.publishOptions;
             if (null == closure_133_8.getState()[projectId]) {
-              const obj26 = closure_133_0(closure_133_2[7]);
-              if (!obj26.isConjureProjectPublishing(projectId)) {
+              if (!closure_133_9(projectId)) {
                 project = closure_133_4.getProject(projectId);
                 tmp = closure_133_5.getPublishStatus(projectId);
                 if (null != project) {
-                  const obj27 = closure_133_0(closure_133_2[8]);
-                  if (obj27.conjurePublishChangesListed(tmp)) {
-                    const conjurePlacesViewsAsFirstPublish = closure_133_0(closure_133_2[9]).conjurePlacesViewsAsFirstPublish;
+                  const obj25 = closure_133_0(closure_133_2[9]);
+                  if (obj25.conjurePublishChangesListed(tmp)) {
+                    const conjurePlacesViewsAsFirstPublish = closure_133_0(closure_133_2[10]).conjurePlacesViewsAsFirstPublish;
                     const install_scope = project.install_scope;
-                    const tmp63 = closure_133_0(closure_133_2[9]);
+                    const tmp63 = closure_133_0(closure_133_2[10]);
                     const guild_id = project.guild_id;
                     let c2 = guild_id;
-                    const readConjureBotInGuild = closure_133_0(closure_133_2[10]).readConjureBotInGuild;
+                    const readConjureBotInGuild = closure_133_0(closure_133_2[11]).readConjureBotInGuild;
                     const tmp65 = tmp;
-                    const tmp68 = closure_133_0(closure_133_2[10]);
+                    const tmp68 = closure_133_0(closure_133_2[11]);
                     const tmp69 = project;
                     if (guild_id == null) {
                       c2 = null;
                     }
                     if (!conjurePlacesViewsAsFirstPublish(install_scope, tmp65, readConjureBotInGuild(tmp69, c2))) {
-                      const obj13 = closure_133_0(closure_133_2[11]);
+                      const obj13 = closure_133_0(closure_133_2[12]);
                       const rootNavigationRef = obj13.getRootNavigationRef();
                       key = undefined;
                       if (rootNavigationRef != null) {
@@ -136,13 +147,13 @@ let obj = function _showConjurePublishSheet() {
                         tmp84 = 0 === c3;
                       }
                       if (tmp84) {
-                        const obj16 = closure_133_0(closure_133_2[12]);
+                        const obj16 = closure_133_0(closure_133_2[13]);
                         obj16.preparePublish(projectId);
                       }
                       c8 = 5;
                       c9 = 1;
                       const obj9 = { value: obj17.hydrateConjurePublishApplications(projectId), done: false };
-                      obj17 = closure_133_0(closure_133_2[8]);
+                      obj17 = closure_133_0(closure_133_2[9]);
                       return obj9;
                     }
                   }
@@ -175,8 +186,8 @@ let obj = function _showConjurePublishSheet() {
         } else if (4 === c8) {
           const platform = publishOptions.platform;
           const showError = platform.showError;
-          const intl = closure_133_0(closure_133_2[14]).intl;
-          showError(intl.string(closure_133_1(closure_133_2[15]).gMWZeG));
+          const intl = closure_133_0(closure_133_2[15]).intl;
+          showError(intl.string(closure_133_1(closure_133_2[16]).gMWZeG));
           c7 = 0;
           const obj12 = {};
           obj12[projectId] = undefined;
@@ -199,9 +210,8 @@ let obj = function _showConjurePublishSheet() {
               return obj15;
             } else {
               str = "cancelled";
-              const obj25 = closure_133_0(closure_133_2[7]);
-              if (!obj25.isConjureProjectPublishing(projectId)) {
-                const obj2 = closure_133_0(closure_133_2[11]);
+              if (!closure_133_9(projectId)) {
+                const obj2 = closure_133_0(closure_133_2[12]);
                 const rootNavigationRef1 = obj2.getRootNavigationRef();
                 let key1;
                 const tmp7 = key;
@@ -215,8 +225,8 @@ let obj = function _showConjurePublishSheet() {
                 if (tmp7 === key1) {
                   c8 = 6;
                   c9 = 1;
-                  const obj18 = { value: obj4.openLazy(closure_133_0(closure_133_2[6])(closure_133_2[13], closure_133_2.paths), closure_133_7, closure_0), done: false };
-                  obj4 = closure_133_1(closure_133_2[4]);
+                  const obj18 = { value: obj4.openLazy(closure_133_0(closure_133_2[8])(closure_133_2[14], closure_133_2.paths), closure_133_7, closure_0), done: false };
+                  obj4 = closure_133_1(closure_133_2[6]);
                   return obj18;
                 }
               }
@@ -262,7 +272,7 @@ let obj = function _showConjurePublishSheet() {
 const ConjurePublishSheet = "ConjurePublishSheet";
 const ConjurePublishChangesSheet = "ConjurePublishChangesSheet";
 obj = module_560.create(() => ({}));
-const result = size.fileFinishedImporting("modules/conjure/publish/native/showConjurePublishSheet.tsx");
+let result = size.fileFinishedImporting("modules/conjure/publish/native/showConjurePublishSheet.tsx");
 
 export default function showConjurePublishSheet() {
   return obj(...arguments);

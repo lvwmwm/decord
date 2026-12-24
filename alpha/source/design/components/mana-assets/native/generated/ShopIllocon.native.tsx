@@ -1,15 +1,15 @@
-// Module ID: 20299
-// Function ID: 20300
+// Module ID: 20313
+// Function ID: 20314
 // Name: ShopIllocon
-// Dependencies: [19, 21, 20300, 20301, 20302, 7122, 6121, 2]
+// Dependencies: [19, 21, 20314, 20315, 20316, 7122, 6121, 2]
 
-// Module 20299 (ShopIllocon)
+// Module 20313 (ShopIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import react_native from "react-native" /* 7122 */;
-import _modDef20300 from "module_20300" /* 20300 */;
-import _modDef20301 from "module_20301" /* 20301 */;
-import _modDef20302 from "module_20302" /* 20302 */;
+import _modDef20314 from "module_20314" /* 20314 */;
+import _modDef20315 from "module_20315" /* 20315 */;
+import _modDef20316 from "module_20316" /* 20316 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -38,13 +38,13 @@ class ShopIllocon {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20300 };
+let obj2 = { uri: _modDef20314 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef20301 };
-({ uri: _modDef20301 });
-obj[3] = { uri: _modDef20302 };
+obj[2] = { uri: _modDef20315 };
+({ uri: _modDef20315 });
+obj[3] = { uri: _modDef20316 };
 ShopIllocon.asset = { kind: "illocon", width: 64, height: 64 };
-({ uri: _modDef20302 });
+({ uri: _modDef20316 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ShopIllocon.native.tsx");
 

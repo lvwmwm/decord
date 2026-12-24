@@ -1,7 +1,7 @@
 // Module ID: 6240
 // Function ID: 6241
 // Name: SelectedChannelActionCreatorsAdditional
-// Dependencies: [5250, 5262, 6241, 5330, 5302, 5767, 1392, 5590, 6242, 6013, 6243, 6115, 6012, 6244, 5834, 6254, 2128, 5778, 15631, 1273, 572, 2]
+// Dependencies: [5250, 5262, 6241, 5330, 5302, 5767, 1392, 5590, 6242, 6013, 6243, 6115, 6012, 6244, 5834, 6254, 2128, 5778, 15642, 1273, 572, 2]
 // Exports: getChannelSelectionOrigin, selectVoiceChannelAdditional
 
 // Module 6240 (SelectedChannelActionCreatorsAdditional)

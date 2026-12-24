@@ -1,10 +1,10 @@
-// Module ID: 11005
-// Function ID: 11006
+// Module ID: 11008
+// Function ID: 11009
 // Name: Graphic
 // Dependencies: [19, 17, 21, 5398, 6121, 5431, 5529, 2]
 // Exports: Graphic
 
-// Module 11005 (Graphic)
+// Module 11008 (Graphic)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import native from "native" /* 5431 */;

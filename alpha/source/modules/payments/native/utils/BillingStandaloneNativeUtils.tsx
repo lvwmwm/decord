@@ -1,10 +1,10 @@
-// Module ID: 10552
-// Function ID: 10553
+// Module ID: 10555
+// Function ID: 10556
 // Name: BillingStandaloneNativeUtils
-// Dependencies: [6151, 1071, 3, 6181, 10553, 1634, 1091, 6113, 2]
+// Dependencies: [6151, 1071, 3, 6181, 10556, 1634, 1091, 6113, 2]
 // Exports: goToStandaloneGuildBoostCheckoutFromMobileApp, goToStandaloneNitroManagementFromMobileApp, goToStandalonePremiumCheckoutFromMobileApp
 
-// Module 10552 (BillingStandaloneNativeUtils)
+// Module 10555 (BillingStandaloneNativeUtils)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import LinkingDefault from "Linking" /* 6113 */;

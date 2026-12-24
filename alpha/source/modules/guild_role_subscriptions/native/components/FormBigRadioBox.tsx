@@ -1,16 +1,16 @@
-// Module ID: 21289
-// Function ID: 21290
+// Module ID: 21303
+// Function ID: 21304
 // Name: FormBigRadioBox
-// Dependencies: [19, 17, 21, 5398, 575, 5432, 13039, 7115, 5925, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5432, 13047, 7115, 5925, 2]
 // Exports: default
 
-// Module 21289 (FormBigRadioBox)
+// Module 21303 (FormBigRadioBox)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react_native2 from "react-native" /* 5432 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import FormRadio from "FormRadio" /* 7115 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 13039 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13047 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

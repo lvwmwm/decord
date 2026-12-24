@@ -1,10 +1,10 @@
-// Module ID: 19912
-// Function ID: 19913
+// Module ID: 19926
+// Function ID: 19927
 // Name: FrameSurfaceState
 // Dependencies: [19, 17, 21, 5398, 575, 5925, 6867, 2]
 // Exports: FrameSurfaceExplanation, FrameSurfaceLoading
 
-// Module 19912 (FrameSurfaceState)
+// Module 19926 (FrameSurfaceState)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;

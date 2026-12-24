@@ -1,12 +1,12 @@
-// Module ID: 17000
-// Function ID: 17001
+// Module ID: 17010
+// Function ID: 17011
 // Name: ProfileCustomizationSettingScreenExperimentWrapper
-// Dependencies: [19, 21, 17001, 17002, 17129, 2]
+// Dependencies: [19, 21, 17011, 17012, 17141, 2]
 // Exports: default
 
-// Module 17000 (ProfileCustomizationSettingScreenExperimentWrapper)
+// Module 17010 (ProfileCustomizationSettingScreenExperimentWrapper)
 import Fragment from "Fragment" /* 21 */;
-import UserProfileMobileEditingRefreshExperiment from "UserProfileMobileEditingRefreshExperiment" /* 17001 */;
+import UserProfileMobileEditingRefreshExperiment from "UserProfileMobileEditingRefreshExperiment" /* 17011 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 
@@ -19,9 +19,9 @@ export default function ProfileCustomizationSettingScreenExperimentWrapper() {
   const userProfileEditingRefreshConfig = obj.useUserProfileEditingRefreshConfig("ProfileCustomizationSettingScreenExperimentWrapper");
   if (userProfileEditingRefreshConfig.enabled) {
     const obj2 = { defaultSection: tmp3 };
-    tmp4Result = tmp4(tmp5(17002), obj2);
+    tmp4Result = tmp4(tmp5(17012), obj2);
   } else {
-    tmp4Result = tmp4(tmp5(17129), {});
+    tmp4Result = tmp4(tmp5(17141), {});
   }
   return tmp4Result;
 };

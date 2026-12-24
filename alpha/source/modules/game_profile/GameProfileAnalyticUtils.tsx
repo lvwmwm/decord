@@ -1,14 +1,14 @@
-// Module ID: 9606
-// Function ID: 9607
+// Module ID: 9609
+// Function ID: 9610
 // Name: GameProfileAnalyticUtils
-// Dependencies: [9176, 1071, 9183, 1273, 1259, 2]
+// Dependencies: [9178, 1071, 9185, 1273, 1259, 2]
 // Exports: generateViewId, getGuildIdAndVerifiedFromInvite, trackGameProfileAction, trackGameProfileClose, trackGameProfileEmbedAction, trackGameProfileFeedback, trackGameProfileOpen
 
-// Module 9606 (GameProfileAnalyticUtils)
+// Module 9609 (GameProfileAnalyticUtils)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import v1 from "v1" /* 1273 */;
-import ContentInventoryConstants from "ContentInventoryConstants" /* 9183 */;
-import ContentInventoryStore from "ContentInventoryStore" /* 9176 */;
+import ContentInventoryConstants from "ContentInventoryConstants" /* 9185 */;
+import ContentInventoryStore from "ContentInventoryStore" /* 9178 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

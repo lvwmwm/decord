@@ -1,17 +1,17 @@
-// Module ID: 19515
-// Function ID: 19516
+// Module ID: 19528
+// Function ID: 19529
 // Name: useConjurePreviewMenu
-// Dependencies: [19, 8050, 15460, 19516, 6115, 504, 19517, 19519, 1114, 4499, 2]
+// Dependencies: [19, 8052, 15471, 19529, 6115, 504, 19530, 19532, 1114, 4499, 2]
 // Exports: default
 
-// Module 19515 (useConjurePreviewMenu)
+// Module 19528 (useConjurePreviewMenu)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
-import conjureExternalConnections from "conjureExternalConnections" /* 19517 */;
-import conjureProjectMenuItems from "conjureProjectMenuItems" /* 19519 */;
+import conjureExternalConnections from "conjureExternalConnections" /* 19530 */;
+import conjureProjectMenuItems from "conjureProjectMenuItems" /* 19532 */;
 import react from "react" /* 19 */;
-import ConjureSettingsStore from "ConjureSettingsStore" /* 8050 */;
+import ConjureSettingsStore from "ConjureSettingsStore" /* 8052 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/preview/native/useConjurePreviewMenu.tsx");

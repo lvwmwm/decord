@@ -1,13 +1,13 @@
-// Module ID: 12378
-// Function ID: 12379
+// Module ID: 12384
+// Function ID: 12385
 // Name: isAlertOrActionSheetOpen
-// Dependencies: [5835, 12379, 5847, 2]
+// Dependencies: [5835, 12385, 5847, 2]
 // Exports: isAlertOrActionSheetOpen
 
-// Module 12378 (isAlertOrActionSheetOpen)
+// Module 12384 (isAlertOrActionSheetOpen)
 import useAlertStore2 from "useAlertStore" /* 5847 */;
 import ActionSheetStore from "ActionSheetStore" /* 5835 */;
-import AlertStore from "AlertStore" /* 12379 */;
+import AlertStore from "AlertStore" /* 12385 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("components_native/chat/isAlertOrActionSheetOpen.tsx");

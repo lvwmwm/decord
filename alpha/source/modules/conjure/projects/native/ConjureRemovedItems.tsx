@@ -1,10 +1,10 @@
-// Module ID: 13006
-// Function ID: 13007
+// Module ID: 13014
+// Function ID: 13015
 // Name: ConjureRemovedItems
-// Dependencies: [19, 17, 21, 5398, 575, 1114, 9494, 6996, 12603, 6964, 5924, 5925, 5432, 7041, 4499, 7113, 7021, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 1114, 9497, 6996, 12609, 6964, 5924, 5925, 5432, 7041, 4499, 7113, 7021, 2]
 // Exports: ConjureRemoveEverythingField, default, formatWithAppTag
 
-// Module 13006 (ConjureRemovedItems)
+// Module 13014 (ConjureRemovedItems)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -16,8 +16,8 @@ import AppsIcon from "AppsIcon" /* 6996 */;
 import TableCheckboxRow2 from "TableCheckboxRow" /* 7021 */;
 import FormCheckbox from "FormCheckbox" /* 7041 */;
 import TableRowGroup2 from "TableRowGroup" /* 7113 */;
-import BotTagDefault from "BotTag" /* 9494 */;
-import RobotIcon from "RobotIcon" /* 12603 */;
+import BotTagDefault from "BotTag" /* 9497 */;
+import RobotIcon from "RobotIcon" /* 12609 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment_mod from "Fragment" /* 21 */;

@@ -1,16 +1,16 @@
-// Module ID: 21019
-// Function ID: 21020
+// Module ID: 21033
+// Function ID: 21034
 // Name: GuildSettingsServerTagBadgeGrid
-// Dependencies: [19, 17, 8616, 21, 575, 5398, 21020, 13919, 5924, 5925, 1114, 21021, 21022, 15833, 7887, 2]
+// Dependencies: [19, 17, 8618, 21, 575, 5398, 21034, 13927, 5924, 5925, 1114, 21035, 21036, 15844, 7888, 2]
 // Exports: default
 
-// Module 21019 (GuildSettingsServerTagBadgeGrid)
+// Module 21033 (GuildSettingsServerTagBadgeGrid)
 import nativeDefault from "native" /* 575 */;
-import GuildTagConstants from "GuildTagConstants" /* 8616 */;
-import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13919 */;
-import useGuildTagBadgeCollectionDefault from "useGuildTagBadgeCollection" /* 21020 */;
-import GuildSettingsServerTagPickerCellDefault from "GuildSettingsServerTagPickerCell" /* 21021 */;
-import getGuildTagBadgeLabelDefault from "getGuildTagBadgeLabel" /* 21022 */;
+import GuildTagConstants from "GuildTagConstants" /* 8618 */;
+import openGuildPowerupsModalDefault from "openGuildPowerupsModal" /* 13927 */;
+import useGuildTagBadgeCollectionDefault from "useGuildTagBadgeCollection" /* 21034 */;
+import GuildSettingsServerTagPickerCellDefault from "GuildSettingsServerTagPickerCell" /* 21035 */;
+import getGuildTagBadgeLabelDefault from "getGuildTagBadgeLabel" /* 21036 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -99,7 +99,7 @@ export default function GuildSettingsServerTagBadgeGrid(guildId) {
     intl3 = tmp7(1114).intl;
     items2[1] = closure_7(Text2, obj6);
     const obj7 = { size: "md", color: nativeDefault.colors.ICON_SUBTLE };
-    const ChevronSmallRightIcon = tmp7(7887).ChevronSmallRightIcon;
+    const ChevronSmallRightIcon = tmp7(7888).ChevronSmallRightIcon;
     items2[2] = closure_7(ChevronSmallRightIcon, obj7);
     tmp6Result = tmp6(closure_4, obj4);
   }

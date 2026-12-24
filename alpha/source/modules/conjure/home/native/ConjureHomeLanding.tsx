@@ -1,16 +1,16 @@
-// Module ID: 19819
-// Function ID: 19820
+// Module ID: 19833
+// Function ID: 19834
 // Name: ConjureHomeLanding
-// Dependencies: [32, 19, 17, 21, 575, 5398, 19820, 1509, 1637, 19493, 1662, 19835, 18948, 1510, 19499, 11315, 5834, 11311, 11316, 19836, 19841, 7038, 1114, 4499, 5925, 19842, 19813, 19837, 19844, 13689, 17528, 2]
+// Dependencies: [32, 19, 17, 21, 575, 5398, 19834, 1509, 1637, 19506, 1662, 19849, 18960, 1510, 19512, 11318, 5834, 11314, 11319, 19850, 19855, 7038, 1114, 4499, 5925, 19856, 19827, 19851, 19858, 13697, 17540, 2]
 // Exports: default
 
-// Module 19819 (ConjureHomeLanding)
+// Module 19833 (ConjureHomeLanding)
 import nativeDefault from "native" /* 575 */;
 import Link from "Link" /* 1510 */;
 import ActionSheetActionCreators from "ActionSheetActionCreators" /* 5834 */;
-import ConjureEffortPicker from "ConjureEffortPicker" /* 11311 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19499 */;
-import ConjureHomeCarousel from "ConjureHomeCarousel" /* 19820 */;
+import ConjureEffortPicker from "ConjureEffortPicker" /* 11314 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19512 */;
+import ConjureHomeCarousel from "ConjureHomeCarousel" /* 19834 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -34,7 +34,7 @@ let obj7;
 let obj8;
 let obj9;
 let tmp;
-const ConjureLandingModelChoices = tmp(11316);
+const ConjureLandingModelChoices = tmp(11319);
 let _slicedToArray = _slicedToArray_mod;
 ({ ScrollView: hasOwnProperty, View: metroRequire } = react_native);
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
@@ -102,7 +102,7 @@ export default function ConjureHomeLanding(focusRequest) {
   let obj = navigation(1509);
   navigation = obj.useNavigation();
   const bottom = first(1637)().bottom;
-  const tmp7 = first(19493)();
+  const tmp7 = first(19506)();
   let obj2 = navigation(1662);
   const items = [closure_10, tmp7, bottom];
   let c0;
@@ -119,18 +119,18 @@ export default function ConjureHomeLanding(focusRequest) {
   ConjureHomeLandingTsx1.__workletHash = 1190769444170;
   ConjureHomeLandingTsx1.__initData = tmp8;
   const animatedStyle = obj2.useAnimatedStyle(ConjureHomeLandingTsx1);
-  [first, tmp15] = ref.useState(tmp3(19835).CONJURE_TARGET_USER);
-  const tmp3Result = tmp3(18948);
+  [first, tmp15] = ref.useState(tmp3(19849).CONJURE_TARGET_USER);
+  const tmp3Result = tmp3(18960);
   const conjureEligibleGuilds = tmp3Result.useConjureEligibleGuilds("ConjureHomeLanding");
   let CONJURE_TARGET_USER = first;
-  if (first !== tmp3(19835).CONJURE_TARGET_USER) {
+  if (first !== tmp3(19849).CONJURE_TARGET_USER) {
     CONJURE_TARGET_USER = first;
     if (!conjureEligibleGuilds.some((id) => id.id === first)) {
-      CONJURE_TARGET_USER = tmp3(19835).CONJURE_TARGET_USER;
+      CONJURE_TARGET_USER = tmp3(19849).CONJURE_TARGET_USER;
     }
   }
   let tmp16 = null;
-  if (CONJURE_TARGET_USER !== tmp3(19835).CONJURE_TARGET_USER) {
+  if (CONJURE_TARGET_USER !== tmp3(19849).CONJURE_TARGET_USER) {
     tmp16 = CONJURE_TARGET_USER;
   }
   dependencyMap = obj3.useRef(0);
@@ -162,7 +162,7 @@ export default function ConjureHomeLanding(focusRequest) {
       dispatch(str.replace(conjureStandaloneScenes.ConjureScreenScenes.CHAT, obj));
     }
   }, items2);
-  first(11315)();
+  first(11318)();
   [first1, onChange] = ref.useState(null);
   const items3 = [first1];
   const callback4 = obj3.useCallback(() => {
@@ -181,13 +181,13 @@ export default function ConjureHomeLanding(focusRequest) {
     obj2 = { initialSettings: CONJURE_DEFAULT_TIER_SETTINGS, onChange };
     showActionSheet(obj);
   }, items3);
-  const tmp28 = first(19836)({ guildId: tmp16, modelSettings: first1, onCreated: callback3 });
+  const tmp28 = first(19850)({ guildId: tmp16, modelSettings: first1, onCreated: callback3 });
   ({ sending, createError } = tmp28);
   const handleSend = tmp28.handleSend;
   const obj4 = { style: items4, children: items5 };
   items4 = [tmp2.root, animatedStyle];
   const View = tmp6(1662).View;
-  items5 = [closure_7(first(19841), {}), , , ];
+  items5 = [closure_7(first(19855), {}), , , ];
   const obj5 = { style: tmp2.scroll, contentContainerStyle: tmp2.content, keyboardShouldPersistTaps: "handled", onScrollBeginDrag: callback2, onTouchEnd: callback2, onScroll: callback, scrollEventThrottle: 100, children: items7 };
   const obj6 = { style: tmp2.hero, children: items6 };
   const obj7 = { style: tmp2.badgeRow, children: closure_7(Badge, obj8) };
@@ -205,13 +205,13 @@ export default function ConjureHomeLanding(focusRequest) {
   intl3 = tmp3(1114).intl;
   items6[2] = closure_7(Text2, obj11);
   items7 = [closure_8(onChange, obj6), , ];
-  const obj12 = { style: tmp2.carousel, onLayout: callback1, children: closure_7(first(19820), { onScreen: tmp18 }) };
+  const obj12 = { style: tmp2.carousel, onLayout: callback1, children: closure_7(first(19834), { onScreen: tmp18 }) };
   items7[1] = closure_7(onChange, obj12);
   const obj13 = { style: tmp2.showcase, children: items8 };
   const obj14 = { variant: "heading-lg/medium", color: "text-strong", accessibilityRole: "header", style: tmp2.showcaseTitle, children: intl4.string(first(4499).IiQEVd) };
   const Text3 = tmp3(5925).Text;
   intl4 = tmp3(1114).intl;
-  items8 = [closure_7(Text3, obj14), closure_7(first(19842), {})];
+  items8 = [closure_7(Text3, obj14), closure_7(first(19856), {})];
   items7[2] = closure_8(onChange, obj13);
   items5[1] = closure_8(first1, obj5);
   let tmp30Result = null;
@@ -221,13 +221,13 @@ export default function ConjureHomeLanding(focusRequest) {
     tmp30Result = tmp30(tmp3(5925).Text, obj15);
   }
   items5[2] = tmp30Result;
-  const obj16 = { projectId: tmp3(19837).CONJURE_HOME_DRAFT_KEY, canSend: true, running: false, onSendFiles: handleSend, sending, focusRequest, ref, placeholder: intl5.string(first(4499).Hy0OLY), stackedAccessory: closure_8(tmp31, obj17) };
-  const tmp6Result = first(19813);
+  const obj16 = { projectId: tmp3(19851).CONJURE_HOME_DRAFT_KEY, canSend: true, running: false, onSendFiles: handleSend, sending, focusRequest, ref, placeholder: intl5.string(first(4499).Hy0OLY), stackedAccessory: closure_8(tmp31, obj17) };
+  const tmp6Result = first(19827);
   intl5 = tmp3(1114).intl;
   obj17 = { style: tmp2.composerAccessory, children: items9 };
-  items9 = [closure_7(first(19844), { target: CONJURE_TARGET_USER, guilds: conjureEligibleGuilds, onChange: tmp15 }), ];
-  const obj18 = { IconComponent: tmp3(17528).FiltersHorizontalIcon, onPress: callback4, disabled: sending, accessibilityLabel: intl6.string(first(4499)["k2JN/p"]) };
-  const tmp6Result2 = first(13689);
+  items9 = [closure_7(first(19858), { target: CONJURE_TARGET_USER, guilds: conjureEligibleGuilds, onChange: tmp15 }), ];
+  const obj18 = { IconComponent: tmp3(17540).FiltersHorizontalIcon, onPress: callback4, disabled: sending, accessibilityLabel: intl6.string(first(4499)["k2JN/p"]) };
+  const tmp6Result2 = first(13697);
   intl6 = tmp3(1114).intl;
   items9[1] = closure_7(tmp6Result2, obj18);
   items5[3] = closure_7(tmp6Result, obj16);

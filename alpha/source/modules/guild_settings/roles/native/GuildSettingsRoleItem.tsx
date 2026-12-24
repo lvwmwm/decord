@@ -1,9 +1,9 @@
-// Module ID: 21084
-// Function ID: 21085
+// Module ID: 21098
+// Function ID: 21099
 // Name: GuildSettingsRoleItem
-// Dependencies: [5, 19, 17, 1071, 21, 5398, 575, 5925, 6899, 7866, 21085, 5833, 1114, 12466, 6800, 5957, 8273, 6141, 21086, 21087, 9428, 7884, 7882, 5952, 1258, 1089, 7022, 6979, 1189, 11562, 6985, 2771, 2]
+// Dependencies: [5, 19, 17, 1071, 21, 5398, 575, 5925, 6899, 7866, 21099, 5833, 1114, 12472, 6800, 5957, 8275, 6141, 21100, 21101, 9431, 7885, 7882, 671, 1089, 7883, 5952, 1258, 7022, 6979, 1189, 11565, 6985, 2771, 2]
 
-// Module 21084 (GuildSettingsRoleItem)
+// Module 21098 (GuildSettingsRoleItem)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5925 */;
@@ -31,7 +31,7 @@ const DEFAULT_ROLE_COLOR_HEX = Constants.DEFAULT_ROLE_COLOR_HEX;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let c9 = "body-md/semibold";
 let createStyles = createStyles_mod;
-let obj = { row: { flexDirection: "row", gap: 4, alignItems: "center" }, everyone: obj2, label: obj3, sparkleIcon: obj4, container: size, gradient: obj5, image: { tintColor: "white" } };
+let obj = { row: { flexDirection: "row", gap: 4, alignItems: "center" }, everyone: obj2, label: obj3, sparkleIcon: obj4, container: size, gradient: obj5 };
 obj2 = { tintColor: nativeDefault.colors.INTERACTIVE_TEXT_DEFAULT, backgroundColor: nativeDefault.colors.BACKGROUND_BASE_LOWEST, borderRadius: 20, padding: 8 };
 createStyles = createStyles.createStyles;
 let prop = Text_Text.TextStyleSheet["body-md/semibold"];
@@ -64,6 +64,7 @@ const memoResult = react.memo(function GuildSettingsRoleItem(guildId) {
   let isFirstRole;
   let isLastRole;
   let items3;
+  let items4;
   let items5;
   let locked;
   let numMembers;
@@ -78,7 +79,8 @@ const memoResult = react.memo(function GuildSettingsRoleItem(guildId) {
   let sortHandlers;
   let sorting;
   let stringResult;
-  let tmp38;
+  let tmp44;
+  let tmp5Result8;
   let tmp = importDefault;
   const tmp3 = require("useHasEnhancedRoleColors")(guildId.guildId, null);
   const tmp4 = closure_10();
@@ -115,7 +117,7 @@ const memoResult = react.memo(function GuildSettingsRoleItem(guildId) {
     let tmp17;
     let tmp18;
     let ShieldUserIcon;
-    let tmp23Result;
+    let tmp25;
     let tmp26;
     if (!locked) {
       let obj5 = { accessibilityLabel: intl3.formatToPlainString(tmp5(tmp2[12]).t.Zazao2, obj6), accessibilityHint: intl4.string(tmp5(tmp2[12]).t.BGMUFB), accessibilityActions: items, onAccessibilityAction: tmp12 };
@@ -241,7 +243,7 @@ const memoResult = react.memo(function GuildSettingsRoleItem(guildId) {
       const obj11 = {};
       const tmpResult = tmp(onMoveUp[21]);
       const merged1 = Object.assign(roleIconProps);
-      tmp23Result = closure_7(tmpResult, obj11);
+      tmp25 = closure_7(tmpResult, obj11);
       tmp26 = closure_7;
     } else {
       const tags3 = role.tags;
@@ -251,45 +253,59 @@ const memoResult = react.memo(function GuildSettingsRoleItem(guildId) {
       }
       if (null === guild_connections1) {
         const obj12 = { size: 32, guildId, role };
-        tmp23Result = closure_7(tmp(tmp2[22]), obj12);
+        tmp25 = closure_7(tmp(tmp2[22]), obj12);
         tmp26 = closure_7;
       } else {
         if (tmp3) {
           if (null != role.colors) {
             if (null != role.colors.secondary_color) {
+              const mix = tmp(onMoveUp[23]).mix;
+              const tmpResult3 = tmp(onMoveUp[23]);
+              const tmp5Result5 = role(onMoveUp[24]);
+              const int2hexResult = tmp5Result5.int2hex(role.colors.primary_color);
+              const tmp5Result6 = role(onMoveUp[24]);
+              const mixResult = mix(int2hexResult, tmp5Result6.int2hex(role.colors.secondary_color), 0.5, "rgb");
+              const hexResult = mixResult.hex();
               const obj13 = { style: tmp4.container, children: items3 };
+              const tmp5Result7 = role(onMoveUp[25]);
+              const iconColorOnRoleColor = tmp5Result7.getIconColorOnRoleColor(hexResult);
               const items2 = [role.colors.primary_color, role.colors.secondary_color, role.colors.tertiary_color];
               const obj14 = {
                 colors: found.map((item) => {
-                              const obj = role(onMoveUp[25]);
+                              const obj = role(onMoveUp[24]);
                               return obj.int2hex(item);
                             }),
                 start: { x: 0, y: 0 },
                 end: { x: 1, y: 0 },
                 style: tmp4.gradient
               };
-              const tmpResult2 = tmp(onMoveUp[23]);
-              found = items2.filter(tmp5(tmp2[24]).isNotNullish);
-              items3 = [closure_7(tmpResult2, obj14), ];
-              const obj15 = { size: "md", style: tmp4.image };
+              const tmpResult4 = tmp(onMoveUp[26]);
+              found = items2.filter(tmp5(tmp2[27]).isNotNullish);
+              items3 = [closure_7(tmpResult4, obj14), ];
+              const obj15 = { size: "md", color: iconColorOnRoleColor };
               items3[1] = closure_7(ShieldUserIcon, obj15);
-              tmp23Result = closure_8(closure_5, obj13);
+              tmp25 = closure_8(closure_5, obj13);
               tmp26 = closure_7;
             }
           }
         }
-        const items4 = [tmp4.container, ];
-        const obj17 = { backgroundColor: null != role.colorString ? role.colorString : DEFAULT_ROLE_COLOR_HEX };
-        items4[1] = obj17;
+        let colorString = role.colorString;
+        if (colorString == null) {
+          colorString = DEFAULT_ROLE_COLOR_HEX;
+        }
         const obj16 = { style: items4, children: closure_7(ShieldUserIcon, obj18) };
-        obj18 = { size: "md", style: tmp4.image };
-        tmp23Result = tmp23(closure_5, obj16);
-        tmp26 = tmp23;
+        items4 = [tmp4.container, ];
+        const obj17 = { backgroundColor: colorString };
+        items4[1] = obj17;
+        obj18 = { size: "md", color: tmp5Result8.getIconColorOnRoleColor(colorString) };
+        tmp5Result8 = role(onMoveUp[25]);
+        tmp25 = closure_7(closure_5, obj16);
+        tmp26 = closure_7;
       }
     }
-    const obj19 = { onLongPress, onPress: handlePress, disabled: sorting, draggable: flag2, dragHandlePressableProps: tmp17, trailing: tmp18, arrow: flag, icon: tmp26(closure_5, obj21), label: tmp38(closure_5, obj22), subLabel: stringResult, start: isFirstRole, end: isLastRole };
+    const obj19 = { onLongPress, onPress: handlePress, disabled: sorting, draggable: flag2, dragHandlePressableProps: tmp17, trailing: tmp18, arrow: flag, icon: tmp26(closure_5, obj21), label: tmp44(closure_5, obj22), subLabel: stringResult, start: isFirstRole, end: isLastRole };
     handlePress = undefined;
-    const TableRow = tmp5(tmp2[26]).TableRow;
+    const TableRow = tmp5(tmp2[28]).TableRow;
     if (!sorting) {
       handlePress = function handlePress() {
         if (importDefault != null) {
@@ -301,31 +317,31 @@ const memoResult = react.memo(function GuildSettingsRoleItem(guildId) {
       sorting = !flag2;
     }
     if (isEveryoneRole) {
-      obj21 = { style: tmp4.everyone, children: tmp26(role(onMoveUp[27]).GroupIcon, {}) };
-      const obj20 = { style: tmp4.everyone, children: tmp26(role(onMoveUp[27]).GroupIcon, {}) };
+      obj21 = { style: tmp4.everyone, children: tmp26(role(onMoveUp[29]).GroupIcon, {}) };
+      const obj20 = { style: tmp4.everyone, children: tmp26(role(onMoveUp[29]).GroupIcon, {}) };
     } else {
-      obj21 = { children: tmp23Result };
+      obj21 = { children: tmp25 };
     }
     obj22 = { style: tmp4.row, children: items5 };
     const obj23 = { lineClamp: 1, style: tmp4.label, variant, color: "interactive-text-active", children: role.name };
     items5 = [tmp26(tmp5(tmp2[7]).Text, obj23), , ];
     const tags2 = role.tags;
     let prop;
-    tmp38 = closure_8;
+    tmp44 = closure_8;
     if (tags2 != null) {
       prop = tags2.subscription_listing_id;
     }
     let tmp26Result = null;
     if (null != prop) {
-      const obj24 = { size: role(onMoveUp[28]).Icon.Sizes.REFRESH_SMALL_16, source: tmp(onMoveUp[29]), "aria-label": intl7.string(role(onMoveUp[12]).t.a2Ak8b), style: tmp4.sparkleIcon };
-      const Icon = tmp5(tmp2[28]).Icon;
+      const obj24 = { size: role(onMoveUp[30]).Icon.Sizes.REFRESH_SMALL_16, source: tmp(onMoveUp[31]), "aria-label": intl7.string(role(onMoveUp[12]).t.a2Ak8b), style: tmp4.sparkleIcon };
+      const Icon = tmp5(tmp2[30]).Icon;
       intl7 = tmp5(tmp2[12]).intl;
       tmp26Result = tmp26(Icon, obj24);
     }
     items5[1] = tmp26Result;
     let tmp26Result2 = null;
     if (locked) {
-      tmp26Result2 = tmp26(tmp5(tmp2[30]).LockIcon, { size: "xxs", color: "icon-subtle" });
+      tmp26Result2 = tmp26(tmp5(tmp2[32]).LockIcon, { size: "xxs", color: "icon-subtle" });
     }
     items5[2] = tmp26Result2;
     if (isEveryoneRole) {
@@ -337,7 +353,7 @@ const memoResult = react.memo(function GuildSettingsRoleItem(guildId) {
         const intl8 = tmp5(tmp2[12]).intl;
         const _HermesInternal2 = HermesInternal;
         const obj25 = { gameName: tmp7.gameName };
-        stringResult = "" + formatToPlainStringResult + " \u2022 " + intl8.formatToPlainString(tmp(tmp2[31]).mXhr51, obj25);
+        stringResult = "" + formatToPlainStringResult + " \u2022 " + intl8.formatToPlainString(tmp(tmp2[33]).mXhr51, obj25);
       }
     }
     return tmp26(TableRow, obj19);

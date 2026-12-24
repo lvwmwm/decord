@@ -1,18 +1,18 @@
-// Module ID: 13848
-// Function ID: 13849
+// Module ID: 13856
+// Function ID: 13857
 // Name: EmojiSuggestionBarLarge
-// Dependencies: [19, 17, 11553, 21, 5398, 575, 9066, 13849, 1662, 11571, 11593, 5431, 2]
+// Dependencies: [19, 17, 11556, 21, 5398, 575, 9068, 13857, 1662, 11574, 11596, 5431, 2]
 // Exports: EmojiSuggestionBarLarge
 
-// Module 13848 (EmojiSuggestionBarLarge)
+// Module 13856 (EmojiSuggestionBarLarge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5431 */;
-import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9066 */;
-import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11553 */;
-import EmojiPickerListRow from "EmojiPickerListRow" /* 11571 */;
-import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13849 */;
+import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9068 */;
+import EmojiPickerListConstants from "EmojiPickerListConstants" /* 11556 */;
+import EmojiPickerListRow from "EmojiPickerListRow" /* 11574 */;
+import EmojiSuggestionBarUtils from "EmojiSuggestionBarUtils" /* 13857 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -103,7 +103,7 @@ function EmojiSuggestionBarLargeAnimated(arg0) {
         if (locked) {
           openEmojiActionSheet = dependencyMap;
         } else {
-          openEmojiActionSheet = tmp8(11593).openEmojiActionSheet;
+          openEmojiActionSheet = tmp8(11596).openEmojiActionSheet;
         }
         const tmp8Result = EmojiSuggestionBarUtils;
         return tmp7(EmojiEntranceAnimation, obj2, tmp8Result.getEmojiEntranceKey(tmp, index));

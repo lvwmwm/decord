@@ -1,9 +1,9 @@
-// Module ID: 8452
-// Function ID: 8453
+// Module ID: 8454
+// Function ID: 8455
 // Name: ForumSearchStore
 // Dependencies: [5250, 504, 572, 2]
 
-// Module 8452 (ForumSearchStore)
+// Module 8454 (ForumSearchStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

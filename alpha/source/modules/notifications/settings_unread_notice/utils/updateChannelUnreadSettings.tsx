@@ -1,16 +1,16 @@
-// Module ID: 12256
-// Function ID: 12257
+// Module ID: 12262
+// Function ID: 12263
 // Name: updateChannelUnreadSettings
-// Dependencies: [6265, 1071, 6266, 1081, 7786, 11426, 7781, 2]
+// Dependencies: [6265, 1071, 6266, 1081, 7786, 11429, 7781, 2]
 // Exports: default
 
-// Module 12256 (updateChannelUnreadSettings)
+// Module 12262 (updateChannelUnreadSettings)
 import Constants from "Constants" /* 1071 */;
 import UserSettingsConstants from "UserSettingsConstants" /* 1081 */;
 import ReadStateConstants from "ReadStateConstants" /* 6266 */;
 import NotificationSettingsUtils from "NotificationSettingsUtils" /* 7781 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7786 */;
-import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 11426 */;
+import notificationSettingsFlagUtils from "notificationSettingsFlagUtils" /* 11429 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
 import size from "module_2" /* 2 */;
 

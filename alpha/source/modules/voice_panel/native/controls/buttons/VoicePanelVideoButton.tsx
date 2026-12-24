@@ -1,10 +1,10 @@
-// Module ID: 20580
-// Function ID: 20581
+// Module ID: 20595
+// Function ID: 20596
 // Name: VoicePanelVideoButton
-// Dependencies: [19, 17, 21, 12112, 20573, 19215, 20574, 1114, 15156, 5501, 11400, 16306, 2]
+// Dependencies: [19, 17, 21, 12116, 20588, 19227, 20589, 1114, 15166, 5501, 11403, 16316, 2]
 // Exports: default
 
-// Module 20580 (VoicePanelVideoButton)
+// Module 20595 (VoicePanelVideoButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import CameraRive2 from "CameraRive" /* 5501 */;
@@ -21,9 +21,9 @@ function VideoButtonRive(arg0) {
     str = "CamOn";
   }
   if (isVideoEnabled) {
-    let VideoSlashIcon = tmp3(11400).VideoIcon;
+    let VideoSlashIcon = tmp3(11403).VideoIcon;
   } else {
-    VideoSlashIcon = tmp3(16306).VideoSlashIcon;
+    VideoSlashIcon = tmp3(16316).VideoSlashIcon;
   }
   return <tmp2 style={{ width: 24, height: 24, pointerEvents: "none" }}>{null}</tmp2>;
 }
@@ -41,10 +41,10 @@ export default function VideoButton(arg0) {
   let isVideoEnabled;
   let color;
   ({ props, wrapperSpecs } = arg0);
-  const channelId = react.useContext(color(12112)).channelId;
-  const obj2 = isVideoEnabled(20573);
+  const channelId = react.useContext(color(12116)).channelId;
+  const obj2 = isVideoEnabled(20588);
   const voicePanelButtonStyles = obj2.useVoicePanelButtonStyles(wrapperSpecs);
-  const tmp5 = color(19215)(channelId, "VoicePanelVideoButton");
+  const tmp5 = color(19227)(channelId, "VoicePanelVideoButton");
   isVideoEnabled = tmp5.isVideoEnabled;
   ({ videoSupported, videoBlocked, onPress } = tmp5);
   const obj = react;
@@ -63,7 +63,7 @@ export default function VideoButton(arg0) {
   const items = [color, isVideoEnabled];
   let memo = obj.useMemo(() => <VideoButtonRive isVideoEnabled={isVideoEnabled} color={color} />, items);
   let tmp9 = !videoBlocked;
-  tmp(20574);
+  tmp(20589);
   if (!videoBlocked) {
     tmp9 = !videoSupported;
   }
@@ -77,7 +77,7 @@ export default function VideoButton(arg0) {
   }
   if (videoBlocked) {
     const obj3 = { color: voicePanelButtonStyles.iconFill.color };
-    memo = tmp7(tmp3(15156).VideoDenyIcon, obj3);
+    memo = tmp7(tmp3(15166).VideoDenyIcon, obj3);
   }
   return <tmpResult onPress={onPress} disabled={tmp9} props={props} accessibilityLabel={stringResult} style={isVideoEnabled ? voicePanelButtonStyles.iconBgSelected : voicePanelButtonStyles.iconBg}>{memo}</tmpResult>;
 };

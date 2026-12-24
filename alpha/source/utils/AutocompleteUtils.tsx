@@ -1,7 +1,7 @@
 // Module ID: 6269
 // Function ID: 6270
 // Name: AutocompleteUtils
-// Dependencies: [32, 6270, 6283, 5593, 6323, 6324, 6329, 5332, 5253, 5306, 1411, 5250, 6332, 5329, 5311, 5305, 5262, 6333, 5330, 5786, 5340, 5302, 5767, 1392, 6794, 1071, 6795, 5256, 3, 6796, 5271, 5972, 6797, 2162, 5598, 6798, 6326, 12, 2170, 1258, 6799, 5335, 6022, 15565, 1114, 11, 9879, 5226, 7934, 12440, 15566, 5231, 11660, 12286, 6909, 15567, 2]
+// Dependencies: [32, 6270, 6283, 5593, 6323, 6324, 6329, 5332, 5253, 5306, 1411, 5250, 6332, 5329, 5311, 5305, 5262, 6333, 5330, 5786, 5340, 5302, 5767, 1392, 6794, 1071, 6795, 5256, 3, 6796, 5271, 5972, 6797, 2162, 5598, 6798, 6326, 12, 2170, 1258, 6799, 5335, 6022, 15576, 1114, 11, 9882, 5226, 7935, 12446, 15577, 5231, 11663, 12292, 6909, 15578, 2]
 // Exports: getBoosterMap, getGameProfileMatchTier
 
 // Module 6269 (AutocompleteUtils)
@@ -25,9 +25,9 @@ import fuzzysearchDefault from "fuzzysearch" /* 6797 */;
 import sortByMatchScoreDefault from "sortByMatchScore" /* 6798 */;
 import GuildUtilsDefault from "GuildUtils" /* 6799 */;
 import isSoundValidDefault from "isSoundValid" /* 6909 */;
-import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7934 */;
-import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12440 */;
-import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15566 */;
+import OnboardingHomeUtils from "OnboardingHomeUtils" /* 7935 */;
+import useGuildOnboardingAvailable from "useGuildOnboardingAvailable" /* 12446 */;
+import compareChannelsByScoreAndPositionDefault from "compareChannelsByScoreAndPosition" /* 15577 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import InAppNavigationRecord from "InAppNavigationRecord" /* 6270 */;
 import EmojiStore from "EmojiStore" /* 6283 */;
@@ -73,8 +73,8 @@ let closure_42;
 let hasOwnProperty;
 let map1;
 let metroRequire;
-const f93248 = (author) => author.author.id;
-const f93249 = (author) => user.getUser(author.author.id);
+const f93323 = (author) => author.author.id;
+const f93324 = (author) => user.getUser(author.author.id);
 function NOOP() {
   return true;
 }
@@ -90,7 +90,7 @@ function calculateScore(score, boosters) {
   }
   return result * num2;
 }
-function getMatchValue(toLocaleLowerCaseResult1, nextResult, flag) {
+function getMatchValue(toLocaleLowerCaseResult1, normalizedQuery, flag) {
   let containQuery;
   let exactQuery;
   let queryLower;
@@ -103,7 +103,7 @@ function getMatchValue(toLocaleLowerCaseResult1, nextResult, flag) {
       return regExp.test(toLocaleLowerCaseResult1);
     });
   }
-  ({ exactQuery, containQuery, queryLower } = nextResult);
+  ({ exactQuery, containQuery, queryLower } = normalizedQuery);
   if (flag === undefined) {
     flag = true;
   }
@@ -137,6 +137,45 @@ function isValidGuildMember(joinedAt) {
   }
   return null != joinedAt && !joinedAt.isPending;
 }
+function getSearchNames(arg0) {
+  const obj = StringUtils;
+  const stripDiacriticsResult = obj.stripDiacritics(arg0);
+  items = [stripDiacriticsResult, ];
+  let normalizeResult = stripDiacriticsResult;
+  const obj2 = /^[ -~]*$/;
+  if (!obj2.test(stripDiacriticsResult)) {
+    const normalizer = StringUtils;
+    normalizeResult = normalizer.normalize(stripDiacriticsResult);
+  }
+  items[1] = normalizeResult;
+  return items;
+}
+function getRecordSearchNames(arg0, toLocaleLowerCaseResult) {
+  const value = weakMap.get(arg0);
+  let name;
+  const obj = weakMap;
+  if (value != null) {
+    name = value.name;
+  }
+  if (name === toLocaleLowerCaseResult) {
+    return value.variants;
+  } else {
+    const obj3 = StringUtils;
+    const stripDiacriticsResult = obj3.stripDiacritics(toLocaleLowerCaseResult);
+    items = [stripDiacriticsResult, ];
+    let normalizeResult = stripDiacriticsResult;
+    const obj4 = /^[ -~]*$/;
+    const tmp5 = require;
+    if (!obj4.test(stripDiacriticsResult)) {
+      const normalizer = tmp5(2162);
+      normalizeResult = normalizer.normalize(stripDiacriticsResult);
+    }
+    items[1] = normalizeResult;
+    const obj2 = { name: toLocaleLowerCaseResult, variants: items };
+    const result = obj.set(arg0, obj2);
+    return items;
+  }
+}
 function queryMemberList(allowSnowflake) {
   let boosters;
   let filter;
@@ -163,7 +202,7 @@ function queryMemberList(allowSnowflake) {
   const normalizer = StringUtils;
   const normalizeResult = normalizer.normalize(toLocaleLowerCaseResult);
   items = [];
-  const items1 = [];
+  items1 = [];
   let num = 0;
   let num2 = 0;
   if (0 < members.length) {
@@ -413,24 +452,117 @@ function isPartialTypeMatch(type, type2) {
   const tmp = type === GUILD_SELECTABLE_CHANNELS_KEY && authStore3(type2);
   return tmp;
 }
-function getBestScore(toLocaleLowerCaseResult, arr6, flag) {
+function createSearchQuery(query) {
+  let obj4;
+  let regExp;
+  let regExp1;
+  let regExp2;
+  let regExp3;
+  let flag = arg1;
+  if (arg1 === undefined) {
+    flag = false;
+  }
+  let flag2 = flag;
+  if (flag === undefined) {
+    flag2 = false;
+  }
+  const toLocaleLowerCaseResult = query.toLocaleLowerCase();
+  const obj = RegexUtilsDefault;
+  const str = obj.escape(toLocaleLowerCaseResult);
+  let replaced = str;
+  if (flag2) {
+    replaced = str.replace(" ", "( |-)");
+  }
+  const obj2 = { normalizedQuery: obj4 };
+  const obj3 = { queryLower: toLocaleLowerCaseResult, exactQuery: regExp, containQuery: regExp1, isFullMatch: flag2 };
+  regExp = new RegExp("^" + replaced, "i");
+  regExp1 = new RegExp(replaced, "i");
+  merged = Object.assign(obj3);
+  const normalizer = StringUtils;
+  const normalizeResult = normalizer.normalize(query.toLocaleLowerCase());
+  if (flag === undefined) {
+    flag = false;
+  }
+  const toLocaleLowerCaseResult1 = normalizeResult.toLocaleLowerCase();
+  const tmp3Result = RegexUtilsDefault;
+  const str4 = tmp3Result.escape(toLocaleLowerCaseResult1);
+  let replaced1 = str4;
+  if (flag) {
+    replaced1 = str4.replace(" ", "( |-)");
+  }
+  obj4 = { queryLower: toLocaleLowerCaseResult1, exactQuery: regExp2, containQuery: regExp3, isFullMatch: flag };
+  regExp2 = new RegExp("^" + replaced1, "i");
+  regExp3 = new RegExp(replaced1, "i");
+  return obj2;
+}
+function getLiteralMatchValue(toLocaleLowerCaseResult, nextResult, flag, recordSearchNames) {
+  let tmp;
+  [tmp] = recordSearchNames;
+  const tmp3 = getMatchValue(toLocaleLowerCaseResult, nextResult, flag);
+  let bound = tmp3;
+  const tmp2 = getMatchValue;
+  if (tmp3 !== c46) {
+    bound = tmp3;
+    if (tmp !== toLocaleLowerCaseResult) {
+      const _Math = Math;
+      bound = Math.max(tmp3, tmp2(tmp, nextResult, flag));
+    }
+  }
+  return bound;
+}
+function getLookalikeMatchValue(normalizedQuery, flag, recordSearchNames) {
+  let tmp;
+  let tmp2;
+  [tmp, tmp2] = recordSearchNames;
+  if (tmp2 !== tmp) {
+    if (null != normalizedQuery.normalizedQuery) {
+      const index = items1.indexOf(getMatchValue(tmp2, normalizedQuery.normalizedQuery, flag));
+      let num3 = 0;
+      if (-1 !== index) {
+        const _Math = Math;
+        num3 = arr[Math.min(Math, index + 1, arr.length - 1)];
+      }
+      return num3;
+    }
+  }
+  return 0;
+}
+function getBestScore(toLocaleLowerCaseResult, items1, flag, recordSearchNames) {
   let num = 0;
   let tmp = null;
-  const iter = arr6[Symbol.iterator]();
+  flag = false;
+  const iter = items1[Symbol.iterator]();
   const nextResult = iter.next();
   while (iter !== undefined) {
-    let tmp5 = getMatchValue(toLocaleLowerCaseResult, nextResult, flag);
-    if (tmp5 > num) {
-      num = tmp5;
-      tmp = nextResult;
+    let tmp3 = nextResult;
+    let tmp9 = getLiteralMatchValue(toLocaleLowerCaseResult, nextResult, flag, recordSearchNames);
+    if (tmp9 > 0) {
+      let tmp18 = !flag;
+      if (flag) {
+        tmp18 = tmp10 > num;
+      }
+      if (tmp18) {
+        num = tmp9;
+        tmp = nextResult;
+        flag = true;
+      }
+    } else {
+      let tmp11 = flag;
+      if (!tmp11) {
+        let tmp14 = getLookalikeMatchValue(tmp3, flag, recordSearchNames);
+        if (tmp14 > num) {
+          num = tmp14;
+          tmp = nextResult;
+        }
+      }
     }
     continue;
   }
   if (null != tmp) {
     if (tmp.isFullMatch) {
-      arr6.length = 0;
+      items1.length = 0;
     } else {
-      arr6.splice(arr6.indexOf(tmp), 1);
+      items1.splice(items1.indexOf(tmp), 1);
     }
   }
   return num;
@@ -620,7 +752,9 @@ let merged = Object.assign({ lastFrecencyVersion: null, lastRelationshipVersion:
 const map = new Map();
 merged[3] = map;
 let items = [GUILD_SELECTABLE_CHANNELS_KEY, GUILD_VOCAL_CHANNELS_KEY, ChannelTypes.GUILD_CATEGORY];
-let closure_66 = FunctionUtils.cachedFunction(() => {
+const weakMap = new WeakMap();
+let items1 = [10, 7, 5, 3, 1];
+let closure_73 = FunctionUtils.cachedFunction(() => {
   const channelsByRecipientId = new Map();
   const recipientsById = new Map();
   const recipients = [];
@@ -740,8 +874,8 @@ let obj = {
                   const messages = MessageStore.getMessages(id);
                   const tmp16Result = tmp16(messages.toArray());
                   const reversed = tmp16Result.reverse();
-                  const uniqByResult = reversed.uniqBy(f93248);
-                  const mapped1 = uniqByResult.map(f93249);
+                  const uniqByResult = reversed.uniqBy(f93323);
+                  const mapped1 = uniqByResult.map(f93324);
                   const found = mapped1.filter((isNonUserBot) => {
                     if (null == isNonUserBot) {
                       return false;
@@ -852,8 +986,8 @@ let obj = {
               const messages = MessageStore.getMessages(channelId);
               const tmp14Result = tmp14(messages.toArray());
               const reversed = tmp14Result.reverse();
-              const uniqByResult = reversed.uniqBy(f93248);
-              const mapped = uniqByResult.map(f93249);
+              const uniqByResult = reversed.uniqBy(f93323);
+              const mapped = uniqByResult.map(f93324);
               const found = mapped.filter((isNonUserBot) => {
                 if (null == isNonUserBot) {
                   return false;
@@ -956,47 +1090,20 @@ let obj = {
   queryChannels(fuzzy) {
     let guildId;
     let limit;
-    let obj8;
+    let obj9;
     let query;
+    let tmp3;
     let valueResult;
     function getSeparatedQueries(query, flag2) {
-      let regExp;
-      let regExp1;
       let flag = flag2;
       if (flag2 === undefined) {
         flag = false;
       }
       const parts = query.split(" ");
       const found = parts.filter((item) => "" !== item || flag);
-      const mapped = found.map((toLocaleLowerCase) => {
-        let regExp;
-        let regExp1;
-        const toLocaleLowerCaseResult = toLocaleLowerCase.toLocaleLowerCase();
-        const obj = { queryLower: toLocaleLowerCaseResult, exactQuery: regExp, containQuery: regExp1, isFullMatch: false };
-        const obj2 = closure_1_1(closure_1_3[31]);
-        regExp = new RegExp("^" + obj2.escape(toLocaleLowerCaseResult), "i");
-        const obj3 = closure_1_1(closure_1_3[31]);
-        regExp1 = new RegExp(obj3.escape(toLocaleLowerCaseResult), "i");
-        return obj;
-      });
+      const mapped = found.map((item) => closure_1_66(item));
       if (query.includes(" ")) {
-        let toLocaleLowerCaseResult = query.toLocaleLowerCase();
-        let obj = { queryLower: toLocaleLowerCaseResult, exactQuery: regExp, containQuery: regExp1, isFullMatch: true };
-        const _RegExp = RegExp;
-        const unshift = mapped.unshift;
-        let obj2 = closure_1(closure_3[31]);
-        const _HermesInternal = HermesInternal;
-        const self = this;
-        const self2 = this;
-        const str = obj2.escape(toLocaleLowerCaseResult);
-        regExp = new RegExp("^" + str.replace(" ", "( |-)"), "i");
-        const _RegExp2 = RegExp;
-        let obj3 = closure_1(closure_3[31]);
-        const self3 = this;
-        const self4 = this;
-        const str6 = obj3.escape(toLocaleLowerCaseResult);
-        regExp1 = new RegExp(str6.replace(" ", "( |-)"), "i");
-        unshift(obj);
+        mapped.unshift(closure_66(query, true));
       }
       return mapped;
     }
@@ -1038,14 +1145,15 @@ let obj = {
     }
     const allowSnowflake = fuzzy.allowSnowflake;
     const includeAllThreads = fuzzy.includeAllThreads;
-    const tmp2 = getSeparatedQueries(query, flag2);
-    let tmp3 = includesThreads(type);
+    let tmp = getSeparatedQueries(query, flag2);
+    const tmp2 = includesThreads(type);
     if (null != guildId) {
       const tmp13 = _modDef12;
       const tmp13Result = tmp13(GuildChannelStore.getChannels(guildId)[type]);
       let mapped = tmp13Result.map((channel) => channel.channel);
       const concat2 = mapped.concat;
-      if (tmp3) {
+      const tmp11 = importDefault;
+      if (tmp2) {
         let allThreadsForGuild;
         if (includeAllThreads) {
           allThreadsForGuild = ChannelStore.getAllThreadsForGuild(guildId);
@@ -1058,13 +1166,15 @@ let obj = {
       }
       const iter2 = concat2(items);
       valueResult = iter2.value();
+      tmp3 = tmp11;
     } else {
       let allActiveJoinedThreads;
+      tmp3 = importDefault;
       const tmp6 = _modDef12;
       const tmp6Result = tmp6(ChannelStore.loadAllGuildAndPrivateChannelsFromDisk());
       const values = tmp6Result.values();
       const concat = values.concat;
-      if (tmp3) {
+      if (tmp2) {
         allActiveJoinedThreads = ActiveJoinedThreadsStore.computeAllActiveJoinedThreads();
       } else {
         allActiveJoinedThreads = [];
@@ -1072,49 +1182,52 @@ let obj = {
       const iter = concat(allActiveJoinedThreads);
       valueResult = iter.value();
     }
-    let obj = {};
-    const items1 = [];
+    const obj = {};
+    items1 = [];
+    const tmp3Result = tmp3(12);
+    const memoizeResult = tmp3Result.memoize(getSearchNames);
     const maxScore = FrecencyStore.getMaxScore();
     const iter3 = valueResult[Symbol.iterator]();
     const nextResult = iter3.next();
     while (iter3 !== undefined) {
-      let obj4 = nextResult;
-      let tmp21 = type;
+      let obj5 = nextResult;
+      let tmp22 = type;
       let type2 = nextResult.type;
-      let tmp22 = type2;
-      let tmp23 = null != guildId;
+      let tmp23 = type2;
+      let tmp24 = null != guildId;
       if (type === type2) {
-        if (!gesture(obj4.type)) {
-          if (filter(obj4)) {
-            let tmp61;
+        if (!gesture(obj5.type)) {
+          if (filter(obj5)) {
+            let tmp68;
             let items2 = [];
-            let arraySpreadResult = HermesBuiltin.arraySpread(items2, tmp2, 0);
+            let arraySpreadResult = HermesBuiltin.arraySpread(items2, tmp, 0);
             let arr6 = items2;
-            let obj5 = useChannelName;
-            let channelName = obj5.computeChannelName(obj4, UserStore, RelationshipStore);
+            let obj6 = useChannelName;
+            let channelName = obj6.computeChannelName(obj5, UserStore, RelationshipStore);
             let toLocaleLowerCaseResult = channelName.toLocaleLowerCase();
-            let tmp55 = allowSnowflake;
-            if (tmp55) {
-              tmp55 = query === obj4.id;
-            }
-            let tmp57 = tmp55;
+            let tmp57 = allowSnowflake;
             if (tmp57) {
-              tmp61 = c46;
-            } else {
-              tmp61 = getBestScore(toLocaleLowerCaseResult, arr6, flag);
+              tmp57 = query === obj5.id;
             }
-            let sum = tmp61;
-            if (0 !== tmp61) {
+            let tmp59 = tmp57;
+            if (tmp59) {
+              tmp68 = c46;
+            } else {
+              tmp68 = getBestScore(toLocaleLowerCaseResult, items2, flag, getRecordSearchNames(obj5, toLocaleLowerCaseResult));
+            }
+            let sum = tmp68;
+            if (0 !== tmp68) {
               if (arr6.length > 0) {
-                let items3 = [getGuildName(obj4, obj), ];
-                items3[1] = getCategoryName(obj4, obj);
-                for (const item10147 of items3) {
-                  let tmp64 = item10147;
-                  if (null != item10147) {
-                    if ("" !== tmp64) {
-                      let tmp69 = getBestScore(tmp64, arr6, false);
-                      if (0 !== tmp69) {
-                        sum = sum + 0.5 * tmp70;
+                let items3 = [getGuildName(obj5, obj), ];
+                items3[1] = getCategoryName(obj5, obj);
+                for (const item10161 of items3) {
+                  let tmp71 = item10161;
+                  if (null != item10161) {
+                    if ("" !== tmp71) {
+                      let flag4 = false;
+                      let tmp77 = getBestScore(item10161, arr6, false, memoizeResult(tmp71));
+                      if (0 !== tmp77) {
+                        sum = sum + 0.5 * tmp78;
                       }
                     }
                   }
@@ -1127,35 +1240,35 @@ let obj = {
                 if (arr6.length <= 1) {
                   if (1 === arr6.length) {
                   }
-                  if (isPartialTypeMatch(type, obj4.type)) {
+                  if (isPartialTypeMatch(type, obj5.type)) {
                     let _Math2 = Math;
                     sum = Math.max(sum - 1, 0.5);
                   }
-                  if (obj4.isThread()) {
-                    if (!obj4.isActiveThread()) {
+                  if (obj5.isThread()) {
+                    if (!obj5.isActiveThread()) {
                       sum = sum - 3;
                     }
-                    if (!JoinedThreadsStore.hasJoined(obj4.id)) {
+                    if (!JoinedThreadsStore.hasJoined(obj5.id)) {
                       sum = sum - 5;
                     }
                   }
                   let _Math3 = Math;
-                  let scoreWithoutFetchingLatest = FrecencyStore.getScoreWithoutFetchingLatest(obj4.id);
+                  let scoreWithoutFetchingLatest = FrecencyStore.getScoreWithoutFetchingLatest(obj5.id);
                   if (scoreWithoutFetchingLatest == null) {
                     scoreWithoutFetchingLatest = 0 / maxScore;
                   }
-                  let num2 = 7;
+                  let num3 = 7;
                   let _Math4 = Math;
                   let min2 = Math.min;
                   let sum1 = sum + 3 * min(scoreWithoutFetchingLatest, 1);
                   if (sum >= 7) {
-                    num2 = c46;
+                    num3 = c46;
                   }
-                  let min2Result = min2(sum1, num2);
+                  let min2Result = min2(sum1, num3);
                   let push = items1.push;
-                  let tmp94 = AutocompleterResultTypes;
-                  let obj2 = { type: authStore3(obj4.type) ? tmp94.VOICE_CHANNEL : tmp94.TEXT_CHANNEL, record: obj4, score: calculateScore(min2Result, boosters[obj4.id]), comparator: obj8.computeChannelName(obj4, UserStore, RelationshipStore), sortable: toLocaleLowerCaseResult };
-                  obj8 = useChannelName;
+                  let tmp102 = AutocompleterResultTypes;
+                  let obj2 = { type: authStore3(obj5.type) ? tmp102.VOICE_CHANNEL : tmp102.TEXT_CHANNEL, record: obj5, score: calculateScore(min2Result, boosters[obj5.id]), comparator: obj9.computeChannelName(obj5, UserStore, RelationshipStore), sortable: toLocaleLowerCaseResult };
+                  obj9 = useChannelName;
                   let arr = push(obj2);
                 }
               }
@@ -1164,25 +1277,25 @@ let obj = {
         } else {
           let can = PermissionStore.can;
           if (flag3) {
-            let VIEW_CHANNEL = obj4.accessPermissions;
+            let VIEW_CHANNEL = obj5.accessPermissions;
           } else {
             VIEW_CHANNEL = constants2.VIEW_CHANNEL;
           }
         }
       } else {
-        let tmp24 = tmp23;
-        if (tmp24) {
-          let tmp31;
-          if (tmp21 === GUILD_SELECTABLE_CHANNELS_KEY) {
-            let tmp36 = closure_15(tmp22);
-            if (!tmp36) {
-              tmp36 = authStore3(tmp22);
+        let tmp25 = tmp24;
+        if (tmp25) {
+          let tmp32;
+          if (tmp22 === GUILD_SELECTABLE_CHANNELS_KEY) {
+            let tmp37 = closure_15(tmp23);
+            if (!tmp37) {
+              tmp37 = authStore3(tmp23);
             }
-            tmp31 = tmp36;
+            tmp32 = tmp37;
           } else {
-            tmp31 = tmp21 === GUILD_VOCAL_CHANNELS_KEY;
-            if (tmp31) {
-              tmp31 = authStore3(tmp22);
+            tmp32 = tmp22 === GUILD_VOCAL_CHANNELS_KEY;
+            if (tmp32) {
+              tmp32 = authStore3(tmp23);
             }
           }
         }
@@ -1190,8 +1303,8 @@ let obj = {
       continue;
     }
     const sorted = items1.sort(sortByMatchScoreDefault);
-    const tmp105 = null != limit && items1.length > limit;
-    if (tmp105) {
+    const tmp114 = null != limit && items1.length > limit;
+    if (tmp114) {
       items1.length = limit;
     }
     return items1;
@@ -1201,8 +1314,6 @@ let obj = {
     let filter;
     let limit;
     let query;
-    let regExp;
-    let regExp1;
     ({ query, limit } = fuzzy);
     if (limit === undefined) {
       limit = 10;
@@ -1219,35 +1330,26 @@ let obj = {
     if (boosters === undefined) {
       boosters = {};
     }
-    let str = "";
-    if ("" !== query) {
-      str = query.toLocaleLowerCase();
-    }
-    const obj = { exactQuery: regExp, containQuery: regExp1, queryLower: str };
-    const obj3 = RegexUtilsDefault;
-    regExp = new RegExp("^" + obj3.escape(str), "i");
-    const obj4 = RegexUtilsDefault;
-    regExp1 = new RegExp(obj4.escape(str), "i");
     items = [];
+    const tmp = createSearchQuery(query);
     const guildsArray = GuildStore.getGuildsArray();
-    const iter = guildsArray[Symbol.iterator]();
-    const nextResult = iter.next();
-    while (iter !== undefined) {
-      let tmp5 = nextResult;
-      if (filter(nextResult)) {
-        let name = tmp5.name;
+    for (const item10021 of guildsArray) {
+      let tmp3 = item10021;
+      if (filter(item10021)) {
+        let name = tmp3.name;
         let toLocaleLowerCaseResult = name.toLocaleLowerCase();
         if (allowSnowflake) {
-          if (query === tmp5.id) {
-            let tmp11 = c46;
-            if (tmp11 > 0) {
-              let obj2 = { type: AutocompleterResultTypes.GUILD, record: tmp5, score: calculateScore(tmp12, boosters[tmp5.id]), comparator: tmp5.name, sortable: toLocaleLowerCaseResult };
+          if (query === tmp3.id) {
+            let tmp14 = c46;
+            if (tmp14 > 0) {
+              let obj = { type: AutocompleterResultTypes.GUILD, record: tmp3, score: calculateScore(tmp15, boosters[tmp3.id]), comparator: tmp3.name, sortable: toLocaleLowerCaseResult };
               let push = items.push;
-              let arr = push(obj2);
+              let arr = push(obj);
             }
           }
         }
-        tmp11 = getMatchValue(toLocaleLowerCaseResult, obj, flag);
+        items1 = [tmp];
+        tmp14 = getBestScore(toLocaleLowerCaseResult, items1, flag, getRecordSearchNames(tmp3, toLocaleLowerCaseResult));
       }
       continue;
     }
@@ -1276,9 +1378,9 @@ let obj = {
     importDefault = undefined;
     const privateChannelsVersion = ChannelStore.getPrivateChannelsVersion();
     const version = RelationshipStore.getVersion();
-    ({ channelsByRecipientId: c0, recipientsById: c1, recipients } = closure_66(privateChannelsVersion, version, UserStore.getUserStoreVersion()));
+    ({ channelsByRecipientId: c0, recipientsById: c1, recipients } = closure_73(privateChannelsVersion, version, UserStore.getUserStoreVersion()));
     let obj = { query, members: recipients, limit: recipients.length, boosters };
-    const tmp3 = closure_66(privateChannelsVersion, version, UserStore.getUserStoreVersion());
+    const tmp3 = closure_73(privateChannelsVersion, version, UserStore.getUserStoreVersion());
     items = [];
     const arr = queryMemberList(obj);
     const item = arr.forEach((record) => {
@@ -1364,7 +1466,7 @@ let obj = {
       const obj2 = { score: num, names: tmp15 };
       tmp15 = mapped;
       if (groupDMQueryTokens.length > 1) {
-        const items1 = [];
+        items1 = [];
         const arraySpreadResult = HermesBuiltin.arraySpread(items1, mapped, 0);
         const nicknames = GuildMemberStore.getNicknames(id);
         HermesBuiltin.arraySpread(items1, nicknames.map(normalizeName), arraySpreadResult);
@@ -1397,7 +1499,7 @@ let obj = {
           let stripDiacritics2Result = stripDiacritics2(normalizer2.normalize(toLocaleLowerCaseResult));
           let tmp18 = stripDiacritics2Result;
           let score = getMatchValue(stripDiacritics2Result, obj, flag);
-          let items1 = [];
+          items1 = [];
           let recipients = tmp8.recipients;
           for (const item10112 of recipients) {
             let memoizeResultResult = memoizeResult(item10112);
@@ -1432,50 +1534,42 @@ let obj = {
     }
     return items;
   },
-  queryApplications(fuzzy) {
-    let limit;
-    let query;
-    let regExp;
-    let regExp1;
-    ({ query, limit } = fuzzy);
-    if (limit === undefined) {
-      limit = 10;
+  queryApplications(limit) {
+    let num = limit.limit;
+    const query = limit.query;
+    if (num === undefined) {
+      num = 10;
     }
-    let flag = fuzzy.fuzzy;
+    let flag = limit.fuzzy;
     if (flag === undefined) {
       flag = true;
     }
-    let filter = fuzzy.filter;
+    let filter = limit.filter;
     if (filter === undefined) {
       filter = NOOP;
     }
-    const toLocaleLowerCaseResult = query.toLocaleLowerCase();
-    const obj = { exactQuery: regExp, containQuery: regExp1, queryLower: toLocaleLowerCaseResult };
-    const obj2 = RegexUtilsDefault;
-    regExp = new RegExp("^" + obj2.escape(toLocaleLowerCaseResult), "i");
-    const obj3 = RegexUtilsDefault;
-    regExp1 = new RegExp(obj3.escape(toLocaleLowerCaseResult), "i");
     items = [];
-    const tmp4 = LAUNCHABLE_APPLICATIONS();
-    const iter = tmp4[Symbol.iterator]();
-    while (iter !== undefined) {
-      let application = iter.next().application;
-      let tmp5 = application;
+    const tmp = createSearchQuery(query);
+    const tmp2 = LAUNCHABLE_APPLICATIONS();
+    for (const item10018 of tmp2) {
+      let application = item10018.application;
+      let tmp3 = application;
       if (filter(application)) {
-        let name = tmp5.name;
-        let toLocaleLowerCaseResult1 = name.toLocaleLowerCase();
-        let tmp8 = toLocaleLowerCaseResult1;
-        let tmp10 = getMatchValue(toLocaleLowerCaseResult1, obj, flag);
-        if (tmp10 > 0) {
-          let obj4 = { type: AutocompleterResultTypes.APPLICATION, record: tmp5, score: tmp11, comparator: tmp5.name, sortable: tmp8 };
-          let arr = items.push(obj4);
+        let name = tmp3.name;
+        let toLocaleLowerCaseResult = name.toLocaleLowerCase();
+        items1 = [tmp];
+        let tmp6 = toLocaleLowerCaseResult;
+        let tmp12 = getBestScore(toLocaleLowerCaseResult, items1, flag, getRecordSearchNames(tmp3, toLocaleLowerCaseResult));
+        if (tmp12 > 0) {
+          let obj = { type: AutocompleterResultTypes.APPLICATION, record: tmp3, score: tmp13, comparator: tmp3.name, sortable: tmp6 };
+          let arr = items.push(obj);
         }
       }
       continue;
     }
     const sorted = items.sort(sortByMatchScoreDefault);
-    if (items.length > limit) {
-      items.length = limit;
+    if (items.length > num) {
+      items.length = num;
     }
     return items;
   },
@@ -1505,7 +1599,7 @@ let obj = {
     obj4[SHOP] = items;
     const SHOP_ORBS_TAB = metroRequire.SHOP_ORBS_TAB;
     const intl2 = intl13.intl;
-    const items1 = [intl2.string(intl13.t.ElYQFS), , ];
+    items1 = [intl2.string(intl13.t.ElYQFS), , ];
     const intl3 = intl13.intl;
     items1[1] = intl3.string(intl13.t.pWG4ze);
     const intl4 = intl13.intl;
@@ -1624,8 +1718,8 @@ let obj = {
         const messages = MessageStore.getMessages(channelId1);
         const tmp6Result = tmp6(messages.toArray());
         const reversed = tmp6Result.reverse();
-        const uniqByResult = reversed.uniqBy(f93248);
-        const mapped = uniqByResult.map(f93249);
+        const uniqByResult = reversed.uniqBy(f93323);
+        const mapped = uniqByResult.map(f93324);
         const found = mapped.filter((isNonUserBot) => {
           if (null == isNonUserBot) {
             return false;
@@ -1718,6 +1812,7 @@ let obj = {
     let users;
     let closure_7;
     let formatted;
+    let c9;
     let substr;
     let guildId;
     let globals;
@@ -1725,9 +1820,8 @@ let obj = {
       const self = this;
       if (flag6) {
         let queryGuildUsersResult;
-        let tmp = null;
         if (null != channel.guild_id) {
-          const obj2 = { guildId: channel.guild_id, query, limit, checkRecentlyTalkedOnEmptyQuery: flag8, request, allowSnowflake };
+          let obj2 = { guildId: channel.guild_id, query, limit, checkRecentlyTalkedOnEmptyQuery: flag8, request, allowSnowflake };
           queryGuildUsersResult = self.queryGuildUsers(obj2);
         }
         users = queryGuildUsersResult.map((record) => {
@@ -1743,6 +1837,11 @@ let obj = {
     }
     closure_7 = users.length;
     formatted = query.toLowerCase();
+    let tmp4 = channel;
+    let tmp5 = flag7;
+    let normalizer = channel(flag7[33]);
+    let normalizeResult = normalizer.normalize(query.toLocaleLowerCase());
+    c9 = normalizeResult;
     items = [];
     substr = items;
     let roles = items;
@@ -1750,17 +1849,47 @@ let obj = {
       roles = items;
       if (flag4) {
         guildId = channel.getGuildId();
-        let tmp5 = GuildStore;
+        const tmp9 = GuildStore;
         const guild = GuildStore.getGuild(guildId);
+        let tmp11 = null;
         roles = items;
         if (null != guild) {
-          const tmp34 = flag(flag7[37]);
-          const tmp34Result = tmp34(GuildRoleStore.getSortedRoles(guild.id));
-          const iter = tmp34Result.filter((item) => {
+          const tmp35 = flag(tmp5[37]);
+          const tmp35Result = tmp35(GuildRoleStore.getSortedRoles(guild.id));
+          const iter = tmp35Result.filter((item) => {
             let id;
             let mentionable;
             let name;
+            let tmp7;
+            let tmp8;
+            let variants;
             ({ mentionable, name, id } = item);
+            const toLocaleLowerCaseResult = name.toLocaleLowerCase();
+            const value = weakMap.get(item);
+            let name1;
+            const obj = weakMap;
+            if (value != null) {
+              name1 = value.name;
+            }
+            if (name1 === toLocaleLowerCaseResult) {
+              variants = value.variants;
+            } else {
+              const obj4 = StringUtils;
+              const stripDiacriticsResult = obj4.stripDiacritics(toLocaleLowerCaseResult);
+              variants = [stripDiacriticsResult, ];
+              let normalizeResult = stripDiacriticsResult;
+              const obj5 = /^[ -~]*$/;
+              const tmp20 = require;
+              if (!obj5.test(stripDiacriticsResult)) {
+                const normalizer = tmp20(2162);
+                normalizeResult = normalizer.normalize(stripDiacriticsResult);
+              }
+              variants[1] = normalizeResult;
+              const obj2 = { name: toLocaleLowerCaseResult, variants };
+              const result = obj.set(item, obj2);
+            }
+            [tmp7, tmp8] = variants;
+            _slicedToArray(variants, 2);
             if (!mentionable) {
               mentionable = flag;
             }
@@ -1768,39 +1897,84 @@ let obj = {
               mentionable = flag7;
             }
             if (mentionable) {
-              const tmp3 = fuzzysearchDefault;
-              let tmp3Result = tmp3(formatted, name.toLowerCase());
-              if (!tmp3Result) {
-                tmp3Result = allowSnowflake && tmp4 === id;
+              const tmp11 = fuzzysearchDefault;
+              let tmp13 = tmp11(formatted, name.toLowerCase()) || tmp9(6797)(tmp12, tmp7);
+              if (!tmp13) {
+                tmp13 = tmp8 !== tmp7 && tmp9(6797)(c9, tmp8);
+                const tmp14 = tmp8 !== tmp7 && tmp9(6797)(c9, tmp8);
               }
-              mentionable = tmp3Result;
+              if (!tmp13) {
+                tmp13 = allowSnowflake && formatted === id;
+              }
+              mentionable = tmp13;
             }
             if (mentionable) {
-              const obj = SnowflakeUtilsDefault;
-              mentionable = id !== obj.castGuildIdAsEveryoneGuildRoleId(guildId);
+              const obj3 = SnowflakeUtilsDefault;
+              mentionable = id !== obj3.castGuildIdAsEveryoneGuildRoleId(guildId);
             }
             return mentionable;
           });
-          const obj4 = { keys: ["name"] };
           const valueResult = iter.value();
-          const obj3 = channel(flag7[46]);
-          const matchSorterResult = obj3.matchSorter(valueResult, query, obj4);
-          substr = matchSorterResult.slice(0, limit - closure_7);
+          let obj3 = { keys: ["name"] };
+          const tmp4Result = tmp4(tmp5[46]);
+          let obj4 = { keys: items1 };
+          items1 = [
+            (name) => {
+                    let variants;
+                    name = name.name;
+                    const toLocaleLowerCaseResult = name.toLocaleLowerCase();
+                    const value = weakMap.get(name);
+                    let name1;
+                    const obj = weakMap;
+                    if (value != null) {
+                      name1 = value.name;
+                    }
+                    if (name1 === toLocaleLowerCaseResult) {
+                      variants = value.variants;
+                    } else {
+                      const obj3 = channel(flag7[33]);
+                      const stripDiacriticsResult = obj3.stripDiacritics(toLocaleLowerCaseResult);
+                      variants = [stripDiacriticsResult, ];
+                      let normalizeResult = stripDiacriticsResult;
+                      const obj4 = /^[ -~]*$/;
+                      const tmp6 = channel;
+                      const tmp7 = flag7;
+                      if (!obj4.test(stripDiacriticsResult)) {
+                        const normalizer = tmp6(tmp7[33]);
+                        normalizeResult = normalizer.normalize(stripDiacriticsResult);
+                      }
+                      variants[1] = normalizeResult;
+                      const obj2 = { name: toLocaleLowerCaseResult, variants };
+                      const result = obj.set(name, obj2);
+                    }
+                    return variants[1];
+                  }
+          ];
+          const matchSorterResult = tmp4Result.matchSorter(valueResult, query, obj3);
+          const tmp4Result2 = tmp4(tmp5[46]);
+          const items2 = [];
+          const matchSorterResult1 = tmp4Result2.matchSorter(valueResult, normalizeResult, obj4);
+          const uniq = flag(tmp5[37]).uniq;
+          flag(tmp5[37]);
+          HermesBuiltin.arraySpread(items2, matchSorterResult1, HermesBuiltin.arraySpread(items2, matchSorterResult, 0));
+          const uniqResult = uniq(items2);
+          substr = uniqResult.slice(0, limit - closure_7);
           closure_7 = closure_7 + substr.length;
           roles = substr;
         }
       }
     }
     globals = [];
-    const tmp9 = !channel.isPrivate() && flag && flag4;
+    let tmp13 = !channel.isPrivate() && flag && flag4;
     channel.isPrivate();
-    if (tmp9) {
-      let tmp14Result = closure_7 < limit;
-      if (tmp14Result) {
-        const tmp14 = flag(flag7[32]);
-        tmp14Result = tmp14(formatted, MENTION_EVERYONE().test);
+    if (tmp13) {
+      let tmp14 = closure_7;
+      let tmp17Result = closure_7 < limit;
+      if (tmp17Result) {
+        const tmp17 = flag(tmp5[32]);
+        tmp17Result = tmp17(formatted, MENTION_EVERYONE().test);
       }
-      if (tmp14Result) {
+      if (tmp17Result) {
         let arr = globals.push(MENTION_EVERYONE());
         closure_7 = closure_7 + 1;
       }
@@ -1808,8 +1982,8 @@ let obj = {
         flag2 = closure_7 < limit;
       }
       if (flag2) {
-        const tmp22 = flag(flag7[32]);
-        flag2 = tmp22(formatted, MENTION_HERE().test);
+        const tmp24 = flag(tmp5[32]);
+        flag2 = tmp24(formatted, MENTION_HERE().test);
       }
       if (flag2) {
         let arr2 = globals.push(MENTION_HERE());
@@ -1847,19 +2021,19 @@ let obj = {
         }
       }
     }
-    const IncludeGameMentionsInAutocomplete = channel(flag7[47]).IncludeGameMentionsInAutocomplete;
+    const IncludeGameMentionsInAutocomplete = tmp4(tmp5[47]).IncludeGameMentionsInAutocomplete;
     if (IncludeGameMentionsInAutocomplete.getSetting()) {
-      let tmp28;
+      let tmp30;
       if (MENTION_GAME != null) {
-        tmp28 = MENTION_GAME();
+        tmp30 = MENTION_GAME();
       }
-      maybePushOtherGlobal(tmp28);
+      maybePushOtherGlobal(tmp30);
     }
-    let tmp30;
+    let tmp32;
     if (MENTION_TIMESTAMP != null) {
-      tmp30 = MENTION_TIMESTAMP();
+      tmp32 = MENTION_TIMESTAMP();
     }
-    maybePushOtherGlobal(tmp30);
+    maybePushOtherGlobal(tmp32);
     return { users, globals, roles };
   },
   queryGuildMentionResults(canMentionUsers) {
@@ -2035,7 +2209,7 @@ let obj = {
     const obj7 = { id: StaticChannelId.CUSTOMIZE_COMMUNITY, name: intl3.string(intl13.t.h9mGOP) };
     intl3 = tmp5(1114).intl;
     items[2] = obj7;
-    const items1 = [];
+    items1 = [];
     const iter = items[Symbol.iterator]();
     const nextResult = iter.next();
     while (iter !== undefined) {
@@ -2086,7 +2260,7 @@ let obj = {
         return hasItem;
       },
       type,
-      allowEmptyQueries: null
+      allowEmptyQueries: "[object Uint8Array]"
     };
     queryChannelsResult = this.queryChannels(obj2);
     return obj;
@@ -2109,7 +2283,7 @@ let obj = {
       }
       return { channels: items };
     } else {
-      let items1 = [];
+      items1 = [];
       for (const item10012 of items) {
         let obj = {
           query,

@@ -803,8 +803,8 @@ export const appStartIntegration = () => {
                 return obj3;
               } else {
                 const type = tmp3;
-                const tmp4 = !c2 || type || "transaction" !== type.type;
-                if (!tmp4) {
+                const tmp5 = !c2 || type || "transaction" !== type.type;
+                if (!tmp5) {
                   c1 = 1;
                   c2 = 1;
                   const obj4 = { value: attachAppStartToTransactionEvent(type), done: false };
@@ -822,9 +822,9 @@ export const appStartIntegration = () => {
             c2 = 3;
             const obj5 = { value: closure_128_0, done: true };
             return obj5;
-          } catch (tmp9) {
+          } catch (tmp10) {
             c2 = 3;
-            throw tmp9;
+            throw tmp10;
           }
         }
       });

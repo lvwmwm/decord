@@ -1,20 +1,17 @@
 // Module ID: 16735
 // Function ID: 16736
-// Dependencies: [16720]
+// Dependencies: [16736, 16750]
 
 // Module 16735
-import _mod16720 from "module_16720" /* 16720 */;
+import _mod16736 from "module_16736" /* 16736 */;
+import _mod16750 from "module_16750" /* 16750 */;
 
-let _window = 0;
-let closure_1 = Math.random();
-let closure_2 = _mod16720((1).toString);
 
 export default (arg0) => {
-  let _window;
-  let str = "";
-  if (undefined !== arg0) {
-    str = arg0;
+  const tmp = _mod16736(arg0, "string");
+  let text = tmp;
+  if (!_mod16750(tmp)) {
+    text = `${tmp}`;
   }
-  _window = _window + 1;
-  return `Symbol(${str}` + ")_" + closure_2(_window + closure_1, 36);
+  return text;
 };

@@ -1,8 +1,8 @@
-// Module ID: 13148
-// Function ID: 13149
+// Module ID: 13156
+// Function ID: 13157
 // Dependencies: [2]
 
-// Module 13148
+// Module 13156
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/checkpoint/2026/sfx/transition-lab.mp3.js");

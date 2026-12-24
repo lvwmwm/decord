@@ -1,9 +1,9 @@
-// Module ID: 7920
-// Function ID: 7921
+// Module ID: 7921
+// Function ID: 7922
 // Name: SocialLayerStorefrontStore
 // Dependencies: [2199, 502, 504, 572, 2]
 
-// Module 7920 (SocialLayerStorefrontStore)
+// Module 7921 (SocialLayerStorefrontStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
@@ -416,7 +416,7 @@ obj = {
       const merged7 = Object.assign(obj12);
       obj12 = obj8;
     } else {
-      obj = { state: "error", fetchedAt: Date.now(), storefront: "t" };
+      obj = { state: "error", fetchedAt: Date.now(), storefront: "Date" };
       const _Date = Date;
       if (null != guildId) {
         const obj9 = {};

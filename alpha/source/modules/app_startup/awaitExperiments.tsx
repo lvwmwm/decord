@@ -1,11 +1,11 @@
-// Module ID: 16607
-// Function ID: 16608
+// Module ID: 16617
+// Function ID: 16618
 // Name: awaitExperiments
-// Dependencies: [10167, 2]
+// Dependencies: [10170, 2]
 // Exports: beginLoadedExperimentsTimeout, getPromise, onExperimentsLoaded
 
-// Module 16607 (awaitExperiments)
-import Future from "Future" /* 10167 */;
+// Module 16617 (awaitExperiments)
+import Future from "Future" /* 10170 */;
 import size from "module_2" /* 2 */;
 
 let c1;

@@ -1,10 +1,10 @@
-// Module ID: 10830
-// Function ID: 10831
+// Module ID: 10833
+// Function ID: 10834
 // Name: useGameMentionsAsPlainText
-// Dependencies: [19, 2149, 1392, 6896, 9572, 504, 2162, 7001, 1114, 2]
+// Dependencies: [19, 2149, 1392, 6896, 9575, 504, 2162, 7001, 1114, 2]
 // Exports: useGameMentionsAsPlainText
 
-// Module 10830 (useGameMentionsAsPlainText)
+// Module 10833 (useGameMentionsAsPlainText)
 import StringUtils from "StringUtils" /* 2162 */;
 import react from "react" /* 19 */;
 import GameStore from "GameStore" /* 2149 */;

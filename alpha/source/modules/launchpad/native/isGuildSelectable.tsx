@@ -1,13 +1,13 @@
-// Module ID: 20361
-// Function ID: 20362
+// Module ID: 20375
+// Function ID: 20376
 // Name: isGuildSelectable
-// Dependencies: [5254, 5986, 9285, 6265, 2]
+// Dependencies: [5254, 5986, 9288, 6265, 2]
 // Exports: default
 
-// Module 20361 (isGuildSelectable)
+// Module 20375 (isGuildSelectable)
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
-import GuildReadStateStore from "GuildReadStateStore" /* 9285 */;
+import GuildReadStateStore from "GuildReadStateStore" /* 9288 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;
 import size from "module_2" /* 2 */;
 

@@ -1,10 +1,10 @@
-// Module ID: 7926
-// Function ID: 7927
+// Module ID: 7927
+// Function ID: 7928
 // Name: SlayerStorefrontPriceUtils
 // Dependencies: [1071, 1082, 2]
 // Exports: getCountryPrices, hasPrice, isGiftPriceDifferent
 
-// Module 7926 (SlayerStorefrontPriceUtils)
+// Module 7927 (SlayerStorefrontPriceUtils)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import size from "module_2" /* 2 */;

@@ -1,9 +1,9 @@
-// Module ID: 10905
-// Function ID: 10906
+// Module ID: 10908
+// Function ID: 10909
 // Name: GroupDMInviteManagementScreen
-// Dependencies: [5, 32, 19, 17, 8164, 8445, 1071, 21, 5398, 575, 5934, 1289, 12, 10906, 7574, 1189, 10993, 10994, 1114, 7792, 7050, 1267, 7534, 2]
+// Dependencies: [5, 32, 19, 17, 8166, 8447, 1071, 21, 5398, 575, 5934, 1289, 12, 10909, 7574, 1189, 10996, 10997, 1114, 7792, 7050, 1267, 7534, 2]
 
-// Module 10905 (GroupDMInviteManagementScreen)
+// Module 10908 (GroupDMInviteManagementScreen)
 import _modDef12 from "module_12" /* 12 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,8 +14,8 @@ import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import InviteRecord from "InviteRecord" /* 8164 */;
-import ChannelSettingsStore from "ChannelSettingsStore" /* 8445 */;
+import InviteRecord from "InviteRecord" /* 8166 */;
+import ChannelSettingsStore from "ChannelSettingsStore" /* 8447 */;
 import Constants from "Constants" /* 1071 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -104,9 +104,9 @@ function GroupDMInviteManagement(channelId) {
               c3 = 3;
               return { value: "JSON", done: null };
             }
-          } catch (tmp12) {
+          } catch (tmp16) {
             c3 = 3;
-            throw tmp12;
+            throw tmp16;
           }
         }
       });
@@ -136,14 +136,14 @@ function GroupDMInviteManagement(channelId) {
   }, items);
   const callback = react.useCallback((code) => code.code, []);
   if (first1) {
+    const tmp16 = jsx;
     tmp13 = jsx(channelId(7574).SceneLoadingIndicator, {});
   } else if (0 === first.length) {
     const EmptyState = channelId(1189).EmptyState;
     const intl = channelId(1114).intl;
     const intl2 = channelId(1114).intl;
-    tmp13 = <EmptyState lightSource={tmp5(10993)} darkSource={tmp5(10994)} title={intl.string(channelId(1114).t["+nLJkZ"])} body={intl2.string(channelId(1114).t.F53CAc)} />;
+    tmp13 = <EmptyState lightSource={tmp5(10996)} darkSource={tmp5(10997)} title={intl.string(channelId(1114).t["+nLJkZ"])} body={intl2.string(channelId(1114).t.F53CAc)} />;
   } else {
-    const tmp12 = channelId;
     tmp13 = jsx(channelId(7792).FlashList, { contentContainerStyle: tmp.listContent, data: memo, keyExtractor: callback, renderItem: tmp10 });
   }
   return tmp13;

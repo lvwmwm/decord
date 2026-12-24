@@ -1,10 +1,10 @@
-// Module ID: 18934
-// Function ID: 18935
+// Module ID: 18946
+// Function ID: 18947
 // Name: GuildRoleSubscriptionsRow
-// Dependencies: [19, 1071, 5256, 5962, 21, 5398, 575, 1100, 5834, 18935, 2128, 13792, 1114, 14268, 2]
+// Dependencies: [19, 1071, 5256, 5962, 21, 5398, 575, 1100, 5834, 18947, 2128, 13800, 1114, 14276, 2]
 // Exports: default
 
-// Module 18934 (GuildRoleSubscriptionsRow)
+// Module 18946 (GuildRoleSubscriptionsRow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,8 +13,8 @@ import asyncRequire from "asyncRequire" /* 2128 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5962 */;
-import BaseChannelItemDefault from "BaseChannelItem" /* 13792 */;
-import AssetRegistryDefault from "AssetRegistry" /* 14268 */;
+import BaseChannelItemDefault from "BaseChannelItem" /* 13800 */;
+import AssetRegistryDefault from "AssetRegistry" /* 14276 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -55,9 +55,9 @@ export default function GuildRoleSubscriptionsRow(selected) {
         obj.hideActionSheet(closure_1_1);
       }
     };
-    obj.openLazy(asyncRequire(18935, dependencyMap.paths), c1, obj2);
+    obj.openLazy(asyncRequire(18947, dependencyMap.paths), c1, obj2);
   }, items1);
-  const ChannelModes = id(13792).ChannelModes;
+  const ChannelModes = id(13800).ChannelModes;
   if (selected) {
     DEFAULT = ChannelModes.SELECTED;
     tmp6 = tmp4;
@@ -68,9 +68,9 @@ export default function GuildRoleSubscriptionsRow(selected) {
   BaseChannelItemDefault;
   const intl = tmp6(1114).intl;
   let obj2 = { name: intl2.string(tmp6(1114).t["KzCF/6"]), mode: DEFAULT };
-  const BaseChannelName = tmp6(13792).BaseChannelName;
+  const BaseChannelName = tmp6(13800).BaseChannelName;
   intl2 = tmp6(1114).intl;
   ({ disableColor: true, mode: DEFAULT, source: AssetRegistryDefault });
-  const BaseChannelIcon = tmp6(13792).BaseChannelIcon;
+  const BaseChannelIcon = tmp6(13800).BaseChannelIcon;
   return <tmp8 onPress={callback} onLongPress={callback1} style={tmp.container} accessible accessibilityLabel={intl.string(tmp6(1114).t["KzCF/6"])} accessibilityState={{ selected }} mode={DEFAULT} name={null} icon={null} />;
 };

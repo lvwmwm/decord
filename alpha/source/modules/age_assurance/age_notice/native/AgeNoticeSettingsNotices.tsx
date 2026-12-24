@@ -1,10 +1,10 @@
-// Module ID: 17320
-// Function ID: 17321
+// Module ID: 17332
+// Function ID: 17333
 // Name: AgeNoticeSettingsNotices
-// Dependencies: [19, 17, 1392, 6071, 8184, 21, 5398, 575, 17182, 17211, 8270, 1114, 3751, 6062, 17223, 8207, 17321, 6072, 6065, 6052, 17322, 8514, 2]
+// Dependencies: [19, 17, 1392, 6071, 8186, 21, 5398, 575, 17194, 17223, 8272, 1114, 3751, 6062, 17235, 8209, 17333, 6072, 6065, 6052, 17334, 8516, 2]
 // Exports: ContentFiltersTeenNotice, ContentFiltersUnconfirmedNotice, MessageRequestsNotice, ProfilePrivacyNotice, shouldShowTeenNotice, shouldShowUnconfirmedNotice, useIsEnabled, useMessageRequestsNoticeVariant
 
-// Module 17320 (AgeNoticeSettingsNotices)
+// Module 17332 (AgeNoticeSettingsNotices)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -12,16 +12,16 @@ import _modDef3751 from "module_3751" /* 3751 */;
 import AgeVerificationUtils from "AgeVerificationUtils" /* 6052 */;
 import RegionalFeatureConfigUtils from "RegionalFeatureConfigUtils" /* 6065 */;
 import AgeNoticeConstants from "AgeNoticeConstants" /* 6071 */;
-import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8207 */;
-import useUserIsTeen from "useUserIsTeen" /* 8514 */;
-import SafetySettingsUtils from "SafetySettingsUtils" /* 17182 */;
-import useAgeGroupPresentation from "useAgeGroupPresentation" /* 17211 */;
-import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 17223 */;
-import useProfilePrivacyLock from "useProfilePrivacyLock" /* 17321 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17322 */;
+import AgeVerificationActionCreatorsDefault from "AgeVerificationActionCreators" /* 8209 */;
+import useUserIsTeen from "useUserIsTeen" /* 8516 */;
+import SafetySettingsUtils from "SafetySettingsUtils" /* 17194 */;
+import useAgeGroupPresentation from "useAgeGroupPresentation" /* 17223 */;
+import handleOpenUnconfirmedAgeGroupSupportArticle from "handleOpenUnconfirmedAgeGroupSupportArticle" /* 17235 */;
+import useProfilePrivacyLock from "useProfilePrivacyLock" /* 17333 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17334 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import Constants from "Constants" /* 8184 */;
+import Constants from "Constants" /* 8186 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
@@ -49,7 +49,7 @@ function TeenNotice(noticeType) {
     const result1 = obj2.trackSafetySettingsNoticeAnalytics(noticeType, metroImportDefault.LEARN_MORE);
   }, items1);
   let obj2 = { type: "info", message: intl.format(message, { handleOnAgeGatedContentHook: callback }), role: "status" };
-  const InlineNotice = noticeType(8270).InlineNotice;
+  const InlineNotice = noticeType(8272).InlineNotice;
   intl = noticeType(1114).intl;
   return <View style={tmp.container}>{null}</View>;
 }
@@ -93,7 +93,7 @@ function UnconfirmedNotice(noticeType) {
     const result1 = obj3.trackSafetySettingsNoticeAnalytics(AGE_CONFIRMATION_NOTICE, metroImportDefault.CONFIRM_AGE);
   }, items2);
   let obj2 = { type: "info", message: intl.format(message, { handleOnAgeGatedContentHook: callback }), role: "status", action: obj3 };
-  const InlineNotice = AGE_CONFIRMATION_NOTICE(8270).InlineNotice;
+  const InlineNotice = AGE_CONFIRMATION_NOTICE(8272).InlineNotice;
   intl = AGE_CONFIRMATION_NOTICE(1114).intl;
   obj3 = { text: intl2.string(AGE_CONFIRMATION_NOTICE(1114).t.FDSSia), onPress: callback1 };
   intl2 = AGE_CONFIRMATION_NOTICE(1114).intl;

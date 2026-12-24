@@ -1,10 +1,10 @@
-// Module ID: 13401
-// Function ID: 13402
+// Module ID: 13409
+// Function ID: 13410
 // Name: CheckpointHeader
-// Dependencies: [17, 13105, 6338, 21, 5398, 575, 5836, 5973, 6368, 6369, 1637, 504, 13402, 6991, 13342, 13133, 13113, 1114, 7106, 2]
+// Dependencies: [17, 13113, 6338, 21, 5398, 575, 5836, 5973, 6368, 6369, 1637, 504, 13410, 6991, 13350, 13141, 13121, 1114, 7106, 2]
 // Exports: default
 
-// Module 13401 (CheckpointHeader)
+// Module 13409 (CheckpointHeader)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -15,10 +15,10 @@ import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import _modDef6368 from "module_6368" /* 6368 */;
 import _modDef6369 from "module_6369" /* 6369 */;
 import XSmallIcon from "XSmallIcon" /* 7106 */;
-import CheckpointActionCreators from "CheckpointActionCreators" /* 13113 */;
-import CheckpointHeaderButtonDefault from "CheckpointHeaderButton" /* 13133 */;
-import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13342 */;
-import CheckpointStore from "CheckpointStore" /* 13105 */;
+import CheckpointActionCreators from "CheckpointActionCreators" /* 13121 */;
+import CheckpointHeaderButtonDefault from "CheckpointHeaderButton" /* 13141 */;
+import CheckpointApngPlayerDefault from "CheckpointApngPlayer" /* 13350 */;
+import CheckpointStore from "CheckpointStore" /* 13113 */;
 import CheckpointConstants from "CheckpointConstants" /* 6338 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -78,7 +78,7 @@ export default function CheckpointHeader(logoAnimatedUri) {
   const obj = get_initialized;
   const stateFromStores = obj.useStateFromStores(items, () => isMuted.isMuted);
   if (stateFromStores) {
-    VoiceNormalIcon = tmp8(13402).VoiceXIcon;
+    VoiceNormalIcon = tmp8(13410).VoiceXIcon;
   } else {
     VoiceNormalIcon = tmp8(6991).VoiceNormalIcon;
   }

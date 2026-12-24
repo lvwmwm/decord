@@ -789,7 +789,6 @@ const sidebars = {};
 let obj4 = {};
 obj = {};
 let c26 = "staging" === window.GLOBAL_ENV.RELEASE_CHANNEL || true;
-let closure_27 = {};
 let c29 = 604800000;
 let timestamp = Date.now();
 class ExperimentStore extends MobileCacheSnapshotStore {

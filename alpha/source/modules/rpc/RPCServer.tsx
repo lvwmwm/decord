@@ -1,16 +1,16 @@
-// Module ID: 7958
-// Function ID: 7959
+// Module ID: 7959
+// Function ID: 7960
 // Name: RPCServer
-// Dependencies: [5, 6083, 1071, 12, 7959, 7961, 7963, 1259, 38, 7964, 7966, 5246, 1088, 2]
+// Dependencies: [5, 6083, 1071, 12, 7960, 7962, 7964, 1259, 38, 7965, 7967, 5246, 1088, 2]
 
-// Module 7958 (RPCServer)
+// Module 7959 (RPCServer)
 import _modDef12 from "module_12" /* 12 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import Constants2 from "Constants" /* 6083 */;
-import transformUserDefault from "transformUser" /* 7959 */;
-import RPCErrorDefault from "RPCError" /* 7961 */;
-import validateScopeDefault from "validateScope" /* 7963 */;
-import RpcCommandInterception from "RpcCommandInterception" /* 7966 */;
+import transformUserDefault from "transformUser" /* 7960 */;
+import RPCErrorDefault from "RPCError" /* 7962 */;
+import validateScopeDefault from "validateScope" /* 7964 */;
+import RpcCommandInterception from "RpcCommandInterception" /* 7967 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -87,7 +87,7 @@ class RPCServer {
     this.onDisconnect(abortController, arg1);
   }
   handleRequest(socket, arg1) {
-    const f130912 = function() {
+    const f131054 = function() {
       return closure_0(...arguments);
     };
     let closure_2 = arg1;
@@ -162,6 +162,7 @@ class RPCServer {
                 return { value, done: true };
               } else {
                 c2 = 0;
+                let tmp6 = value;
                 closure_1 = undefined;
                 let args;
                 if (null != value.validation) {
@@ -211,18 +212,17 @@ class RPCServer {
               let obj = { value, done: true };
               return obj;
             }
-            let tmp6 = closure_1;
             c4 = 3;
             return { value, done: true };
-          } catch (tmp8) {
+          } catch (tmp10) {
             c4 = 3;
-            throw tmp8;
+            throw tmp10;
           }
         }
       })();
     });
-    const then2 = then(f130912).then;
-    then(f130912);
+    const then2 = then(f131054).then;
+    then(f131054);
     let closure_0 = self((command) => {
       let closure_1;
       let c3 = 0;

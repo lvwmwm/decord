@@ -1,13 +1,13 @@
-// Module ID: 20535
-// Function ID: 20536
+// Module ID: 20550
+// Function ID: 20551
 // Name: VoiceChannelAppSurface
-// Dependencies: [19, 21, 1637, 19563, 5581, 19898, 19901, 12837, 19908, 12841, 12845, 19912, 1114, 4597, 2]
+// Dependencies: [19, 21, 1637, 19578, 5581, 19912, 19915, 12845, 19922, 12849, 12853, 19926, 1114, 4597, 2]
 // Exports: default
 
-// Module 20535 (VoiceChannelAppSurface)
+// Module 20550 (VoiceChannelAppSurface)
 import Fragment from "Fragment" /* 21 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19563 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19578 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

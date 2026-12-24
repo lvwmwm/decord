@@ -1,10 +1,10 @@
-// Module ID: 15922
-// Function ID: 15923
+// Module ID: 15933
+// Function ID: 15934
 // Name: MenuGroup
 // Dependencies: [19, 17, 21, 5398, 575, 2]
 // Exports: MenuGroup
 
-// Module 15922 (MenuGroup)
+// Module 15933 (MenuGroup)
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

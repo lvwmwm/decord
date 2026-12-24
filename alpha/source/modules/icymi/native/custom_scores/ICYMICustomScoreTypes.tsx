@@ -1,9 +1,9 @@
-// Module ID: 19358
-// Function ID: 19359
+// Module ID: 19371
+// Function ID: 19372
 // Name: ICYMICustomScoreTypes
 // Dependencies: [2]
 
-// Module 19358 (ICYMICustomScoreTypes)
+// Module 19371 (ICYMICustomScoreTypes)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/icymi/native/custom_scores/ICYMICustomScoreTypes.tsx");

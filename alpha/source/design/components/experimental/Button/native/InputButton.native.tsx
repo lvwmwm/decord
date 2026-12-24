@@ -1,10 +1,10 @@
-// Module ID: 9365
-// Function ID: 9366
+// Module ID: 9368
+// Function ID: 9369
 // Name: InputButton
 // Dependencies: [109, 19, 17, 21, 5398, 575, 5944, 7155, 5940, 2]
 // Exports: InputButton
 
-// Module 9365 (InputButton)
+// Module 9368 (InputButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

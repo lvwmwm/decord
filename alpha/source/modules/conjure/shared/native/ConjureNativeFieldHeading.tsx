@@ -1,16 +1,16 @@
-// Module ID: 11253
-// Function ID: 11254
+// Module ID: 11256
+// Function ID: 11257
 // Name: ConjureNativeFieldHeading
-// Dependencies: [19, 17, 21, 5398, 575, 1114, 4499, 5925, 11171, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 1114, 4499, 5925, 11174, 2]
 // Exports: conjureFieldAccessibilityLabel, default
 
-// Module 11253 (ConjureNativeFieldHeading)
+// Module 11256 (ConjureNativeFieldHeading)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import ConjureNativeLinkedTextDefault from "ConjureNativeLinkedText" /* 11171 */;
+import ConjureNativeLinkedTextDefault from "ConjureNativeLinkedText" /* 11174 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

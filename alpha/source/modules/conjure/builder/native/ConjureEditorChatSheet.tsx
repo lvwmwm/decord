@@ -1,10 +1,10 @@
-// Module ID: 19585
-// Function ID: 19586
+// Module ID: 19600
+// Function ID: 19601
 // Name: ConjureEditorChatSheet
-// Dependencies: [32, 19, 17, 21, 5398, 575, 7159, 5991, 9299, 1637, 1503, 5916, 1662, 5936, 7189, 1715, 5942, 10816, 5925, 1114, 4499, 19586, 19588, 7823, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 7159, 5991, 9302, 1637, 1503, 5916, 1662, 5936, 7189, 1715, 5942, 10819, 5925, 1114, 4499, 19601, 19603, 7823, 2]
 // Exports: default
 
-// Module 19585 (ConjureEditorChatSheet)
+// Module 19600 (ConjureEditorChatSheet)
 import nativeDefault from "native" /* 575 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
@@ -15,7 +15,7 @@ import spring_spring from "spring/spring" /* 5936 */;
 import useKeyboardIsOpen from "useKeyboardIsOpen" /* 7159 */;
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
 import ActionSheetHeaderBar from "ActionSheetHeaderBar" /* 7823 */;
-import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9299 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9302 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -37,9 +37,9 @@ let tmp2;
 const _modDef1662 = tmp2(1662);
 const _modDef4499 = tmp2(4499);
 const ChatInputUtils = tmp(5991);
-const ThemedGradientDefault = tmp2(10816);
-const ConjureActiveUsersFacepileDefault = tmp2(19586);
-const ConjureInviteButtonDefault = tmp2(19588);
+const ThemedGradientDefault = tmp2(10819);
+const ConjureActiveUsersFacepileDefault = tmp2(19601);
+const ConjureInviteButtonDefault = tmp2(19603);
 function dismissKeyboardIfOpen() {
   const obj = useKeyboardIsOpen;
   if (obj.getKeyboardIsOpen()) {

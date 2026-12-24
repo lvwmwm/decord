@@ -1,18 +1,18 @@
-// Module ID: 11157
-// Function ID: 11158
+// Module ID: 11160
+// Function ID: 11161
 // Name: host_approval/ConjureHostApproval
-// Dependencies: [19, 17, 21, 5398, 575, 11158, 11159, 5925, 1114, 4499, 5924, 5939, 8060, 7113, 7022, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 11161, 11162, 5925, 1114, 4499, 5924, 5939, 8062, 7113, 7022, 2]
 // Exports: ConjureAllowedHostsSetting, ConjureHostApprovalCards
 
-// Module 11157 (host_approval/ConjureHostApproval)
+// Module 11160 (host_approval/ConjureHostApproval)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import ConjureHostApproval from "ConjureHostApproval" /* 8060 */;
-import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11158 */;
-import ConjureAwaitingUser from "ConjureAwaitingUser" /* 11159 */;
+import ConjureHostApproval from "ConjureHostApproval" /* 8062 */;
+import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11161 */;
+import ConjureAwaitingUser from "ConjureAwaitingUser" /* 11162 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -117,7 +117,7 @@ const result = size.fileFinishedImporting("modules/conjure/host_approval/native/
 export function ConjureHostApprovalCards(projectId) {
   projectId = projectId.projectId;
   const tmp = closure_6();
-  let obj = projectId(8060);
+  let obj = projectId(8062);
   const conjureHostApprovals = obj.useConjureHostApprovals(projectId);
   let tmp2 = null;
   if (0 !== conjureHostApprovals.length) {
@@ -138,7 +138,7 @@ export function ConjureAllowedHostsSetting(projectId) {
   let intl3;
   let mapped;
   projectId = projectId.projectId;
-  let obj = projectId(8060);
+  let obj = projectId(8062);
   const conjureAllowedHosts = obj.useConjureAllowedHosts(projectId);
   let tmp4Result2 = null;
   if (null != conjureAllowedHosts) {

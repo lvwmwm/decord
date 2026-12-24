@@ -1,12 +1,12 @@
-// Module ID: 8210
-// Function ID: 8211
+// Module ID: 8212
+// Function ID: 8213
 // Name: AgeVerificationIncodeMethodSelectScreen
-// Dependencies: [5, 32, 19, 1194, 6061, 8208, 21, 5398, 8211, 8215, 8217, 5924, 6867, 8218, 5925, 1114, 3719, 7113, 7022, 2]
+// Dependencies: [5, 32, 19, 1194, 6061, 8210, 21, 5398, 8213, 8217, 8219, 5924, 6867, 8220, 5925, 1114, 3719, 7113, 7022, 2]
 // Exports: default
 
-// Module 8210 (AgeVerificationIncodeMethodSelectScreen)
+// Module 8212 (AgeVerificationIncodeMethodSelectScreen)
 import AgeVerificationConstants from "AgeVerificationConstants" /* 6061 */;
-import AgeVerificationIncodeWebViewConstants from "AgeVerificationIncodeWebViewConstants" /* 8208 */;
+import AgeVerificationIncodeWebViewConstants from "AgeVerificationIncodeWebViewConstants" /* 8210 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -153,8 +153,8 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
     return closure_0(...arguments);
   }, items);
   const obj = { children: null };
-  const ModalScreen = onMethodSelected(8215).ModalScreen;
-  const ModalContent = onMethodSelected(8217).ModalContent;
+  const ModalScreen = onMethodSelected(8217).ModalScreen;
+  const ModalContent = onMethodSelected(8219).ModalContent;
   const obj2 = { children: null };
   if (tmp2) {
     let obj3 = { align: "center", justify: "center", spacing: 16, style: tmp5.loadingContainer, children: tmp6(tmp7(6867).ActivityIndicator, { size: "large" }) };
@@ -167,7 +167,7 @@ export default function AgeVerificationIncodeMethodSelectScreen(onMethodSelected
     const Stack = tmp7(5924).Stack;
     let obj5 = { align: "center", justify: "center", spacing: 16, children: items1 };
     const Stack2 = tmp7(5924).Stack;
-    items1 = [tmp6(tmp7(8218).ShieldSpotIllustration, { height: 100, width: 177 }), ];
+    items1 = [tmp6(tmp7(8220).ShieldSpotIllustration, { height: 100, width: 177 }), ];
     const obj6 = { align: "center", justify: "center", spacing: 8, children: items2 };
     const Stack3 = tmp7(5924).Stack;
     let obj7 = { accessibilityRole: "header", variant: "heading-xl/semibold", color: "mobile-text-heading-primary", style: tmp5.header, children: intl.string(trustedOrigin(3719).eZvwAe) };

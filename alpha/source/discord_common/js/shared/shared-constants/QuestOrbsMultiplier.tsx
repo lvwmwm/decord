@@ -1,9 +1,9 @@
-// Module ID: 10068
-// Function ID: 10069
+// Module ID: 10071
+// Function ID: 10072
 // Name: QuestOrbsMultiplier
 // Dependencies: [2]
 
-// Module 10068 (QuestOrbsMultiplier)
+// Module 10071 (QuestOrbsMultiplier)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/QuestOrbsMultiplier.tsx");

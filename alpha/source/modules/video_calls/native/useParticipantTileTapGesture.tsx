@@ -1,10 +1,10 @@
-// Module ID: 14668
-// Function ID: 14669
+// Module ID: 14677
+// Function ID: 14678
 // Name: useParticipantTileTapGesture
 // Dependencies: [7189, 2]
 // Exports: default
 
-// Module 14668 (useParticipantTileTapGesture)
+// Module 14677 (useParticipantTileTapGesture)
 import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
 import size from "module_2" /* 2 */;
 

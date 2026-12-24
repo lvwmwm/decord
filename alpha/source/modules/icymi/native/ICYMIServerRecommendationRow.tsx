@@ -1,10 +1,10 @@
-// Module ID: 19409
-// Function ID: 19410
+// Module ID: 19422
+// Function ID: 19423
 // Name: ICYMIServerRecommendationRow
-// Dependencies: [32, 5, 19, 17, 5399, 5262, 9175, 1071, 21, 19346, 575, 504, 1419, 5271, 9031, 6121, 6873, 9187, 6116, 1114, 6800, 5925, 5939, 19385, 7591, 2]
+// Dependencies: [32, 5, 19, 17, 5399, 5262, 9177, 1071, 21, 19359, 575, 504, 1419, 5271, 9033, 6121, 6873, 9189, 6116, 1114, 6800, 5925, 5939, 19398, 7591, 2]
 // Exports: ICYMIServerRecommendationRow
 
-// Module 19409 (ICYMIServerRecommendationRow)
+// Module 19422 (ICYMIServerRecommendationRow)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -13,17 +13,17 @@ import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
 import GuildIconDefault from "GuildIcon" /* 6873 */;
 import FastestListDefault from "FastestList" /* 7591 */;
-import ClipViewDefault from "ClipView" /* 9031 */;
-import ICYMIShared from "ICYMIShared" /* 19385 */;
+import ClipViewDefault from "ClipView" /* 9033 */;
+import ICYMIShared from "ICYMIShared" /* 19398 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import ICYMIStore from "ICYMIStore" /* 9175 */;
+import ICYMIStore from "ICYMIStore" /* 9177 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 19346 */;
+import createICYMIStyles from "createICYMIStyles" /* 19359 */;
 import size_mod from "module_2" /* 2 */;
 
 let c1, c2, c3, closure_0;
@@ -67,7 +67,7 @@ function CutoutGuildBanner(guild) {
     return obj.fromClientDiscoverableGuild(guild);
   }, items1);
   const obj4 = { cutouts: items2, children: tmp12Result };
-  size = { shape: guild(9031).CutoutShape.RoundedRect, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
+  size = { shape: guild(9033).CutoutShape.RoundedRect, x: 8, y: 46, width: 56, height: 56, cornerRadius: 20 };
   items2 = [size];
   const tmp10 = closure_15;
   const tmp14 = ClipViewDefault;

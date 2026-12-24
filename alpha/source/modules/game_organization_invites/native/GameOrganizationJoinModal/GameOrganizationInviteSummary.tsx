@@ -1,19 +1,19 @@
-// Module ID: 12782
-// Function ID: 12783
+// Module ID: 12790
+// Function ID: 12791
 // Name: GameOrganizationInviteSummary
-// Dependencies: [19, 21, 5398, 12777, 12668, 5924, 575, 12672, 5925, 1114, 2769, 12669, 6979, 2]
+// Dependencies: [19, 21, 5398, 12783, 12674, 5924, 575, 12678, 5925, 1114, 2769, 12675, 6979, 2]
 // Exports: default
 
-// Module 12782 (GameOrganizationInviteSummary)
+// Module 12790 (GameOrganizationInviteSummary)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import _modDef2769 from "module_2769" /* 2769 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import useGameOrganizationGameDefault from "useGameOrganizationGame" /* 12668 */;
-import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12669 */;
-import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12672 */;
-import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12777 */;
+import useGameOrganizationGameDefault from "useGameOrganizationGame" /* 12674 */;
+import getGameOrganizationGameDisplay from "getGameOrganizationGameDisplay" /* 12675 */;
+import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12678 */;
+import useGameOrganizationApplicationConfigDefault from "useGameOrganizationApplicationConfig" /* 12783 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

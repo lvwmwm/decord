@@ -1,8 +1,8 @@
-// Module ID: 10538
-// Function ID: 10539
+// Module ID: 10541
+// Function ID: 10542
 // Dependencies: [2]
 
-// Module 10538
+// Module 10541
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/premium/illustrations/img_what_you_lose_profile-2x.png.js");

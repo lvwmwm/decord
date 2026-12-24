@@ -1,14 +1,14 @@
-// Module ID: 18594
-// Function ID: 18595
+// Module ID: 18606
+// Function ID: 18607
 // Name: SafetyTermsOfServiceSetting
-// Dependencies: [8658, 1071, 6113, 12307, 1114, 2]
+// Dependencies: [8660, 1071, 6113, 12313, 1114, 2]
 
-// Module 18594 (SafetyTermsOfServiceSetting)
+// Module 18606 (SafetyTermsOfServiceSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import LinkingDefault from "Linking" /* 6113 */;
-import SettingsConstants from "SettingsConstants" /* 8658 */;
-import SettingBuilders from "SettingBuilders" /* 12307 */;
+import SettingsConstants from "SettingsConstants" /* 8660 */;
+import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 
 const MobileUserSettings = SettingsConstants.MobileUserSettings;

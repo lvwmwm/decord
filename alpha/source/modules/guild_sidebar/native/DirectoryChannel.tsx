@@ -1,15 +1,15 @@
-// Module ID: 18938
-// Function ID: 18939
+// Module ID: 18950
+// Function ID: 18951
 // Name: DirectoryChannel
-// Dependencies: [19, 5250, 5329, 5962, 6266, 21, 5398, 575, 563, 1100, 10877, 18850, 9455, 2]
+// Dependencies: [19, 5250, 5329, 5962, 6266, 21, 5398, 575, 563, 1100, 10880, 18862, 9458, 2]
 
-// Module 18938 (DirectoryChannel)
+// Module 18950 (DirectoryChannel)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5962 */;
 import ReadStateConstants from "ReadStateConstants" /* 6266 */;
-import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10877 */;
+import openChannelLongPressActionSheet from "openChannelLongPressActionSheet" /* 10880 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
@@ -54,9 +54,9 @@ const memoResult = react.memo(function DirectoryChannel(guildId) {
   let tmp7 = null;
   if (null != stateFromStores) {
     const obj3 = { channel: stateFromStores };
-    id(18850);
+    id(18862);
     const obj4 = { selected };
-    tmp7 = <tmp10 onPress={callback} onLongPress={tmp6} style={tmp.container} accessible accessibilityRole="button" accessibilityLabel={id(9455)(obj3)} accessibilityState={obj4} channel={stateFromStores} selected={selected} resolvedUnreadSetting={UnreadSetting.ONLY_MENTIONS} />;
+    tmp7 = <tmp10 onPress={callback} onLongPress={tmp6} style={tmp.container} accessible accessibilityRole="button" accessibilityLabel={id(9458)(obj3)} accessibilityState={obj4} channel={stateFromStores} selected={selected} resolvedUnreadSetting={UnreadSetting.ONLY_MENTIONS} />;
   }
   return tmp7;
 });

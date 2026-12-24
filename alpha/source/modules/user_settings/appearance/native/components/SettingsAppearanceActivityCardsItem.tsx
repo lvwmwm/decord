@@ -1,13 +1,13 @@
-// Module ID: 17910
-// Function ID: 17911
+// Module ID: 17922
+// Function ID: 17923
 // Name: SettingsAppearanceActivityCardsItem
-// Dependencies: [19, 21, 7792, 575, 17911, 2]
+// Dependencies: [19, 21, 7792, 575, 17923, 2]
 // Exports: default
 
-// Module 17910 (SettingsAppearanceActivityCardsItem)
+// Module 17922 (SettingsAppearanceActivityCardsItem)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import SettingsAppearanceActivityCardItemDefault from "SettingsAppearanceActivityCardItem" /* 17911 */;
+import SettingsAppearanceActivityCardItemDefault from "SettingsAppearanceActivityCardItem" /* 17923 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

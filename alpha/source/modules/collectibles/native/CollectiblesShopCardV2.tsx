@@ -1,20 +1,20 @@
-// Module ID: 9728
-// Function ID: 9729
+// Module ID: 9731
+// Function ID: 9732
 // Name: CollectiblesShopCardV2
-// Dependencies: [19, 17, 1194, 8522, 1073, 21, 5398, 575, 9729, 8533, 9730, 8924, 9062, 8977, 1114, 6116, 7834, 9731, 9059, 504, 5405, 7031, 8534, 5925, 8953, 8954, 8956, 8916, 8957, 8972, 9733, 9744, 8940, 5834, 8922, 2183, 9060, 9766, 9767, 1273, 2]
+// Dependencies: [19, 17, 1194, 8524, 1073, 21, 5398, 575, 9732, 8535, 9733, 8926, 9064, 8979, 1114, 6116, 7834, 9734, 9061, 504, 5405, 7031, 8536, 5925, 8955, 8956, 8958, 8918, 8959, 8974, 9736, 9747, 8942, 5834, 8924, 2183, 9062, 9769, 9770, 1273, 2]
 
-// Module 9728 (CollectiblesShopCardV2)
+// Module 9731 (CollectiblesShopCardV2)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import v1 from "v1" /* 1273 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
-import openProductDetailsActionSheet2 from "openProductDetailsActionSheet" /* 8922 */;
-import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8940 */;
+import openProductDetailsActionSheet2 from "openProductDetailsActionSheet" /* 8924 */;
+import CollectiblesAnalyticsContext from "CollectiblesAnalyticsContext" /* 8942 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
-import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8522 */;
+import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8524 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

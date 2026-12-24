@@ -1,18 +1,18 @@
-// Module ID: 12716
-// Function ID: 12717
+// Module ID: 12722
+// Function ID: 12723
 // Name: UserActivitySpotify
-// Dependencies: [5, 19, 17, 7949, 21, 1382, 1289, 6113, 11242, 5939, 8888, 1114, 1189, 2]
+// Dependencies: [5, 19, 17, 7950, 21, 1382, 1289, 6113, 11245, 5939, 8890, 1114, 1189, 2]
 // Exports: SpotifyPlayButton
 
-// Module 12716 (UserActivitySpotify)
+// Module 12722 (UserActivitySpotify)
 import native from "native" /* 1189 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import react_nativeAll from "react-native" /* 1382 */;
-import SpotifyUtils from "SpotifyUtils" /* 11242 */;
+import SpotifyUtils from "SpotifyUtils" /* 11245 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import SpotifyConstants from "SpotifyConstants" /* 7949 */;
+import SpotifyConstants from "SpotifyConstants" /* 7950 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -36,8 +36,8 @@ let obj = function _attributeInstall() {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj2 = { value, done: true };
-        return obj2;
+        const obj3 = { value, done: true };
+        return obj3;
       } else {
         return { value: "JSON", done: null };
       }
@@ -51,18 +51,18 @@ let obj = function _attributeInstall() {
             throw value;
           } else if (arg0 === 2) {
             c0 = 3;
-            const obj3 = { value, done: true };
-            return obj3;
+            const obj4 = { value, done: true };
+            return obj4;
           } else {
             c2 = 1;
-            const obj5 = react_nativeAll;
-            const Identifier = obj5.getConstants().Identifier;
+            const obj2 = react_nativeAll;
+            const Identifier = obj2.getConstants().Identifier;
             const HTTP = HTTPUtils.HTTP;
-            const obj4 = { url: metroImportDefault.INSTALL_ATTRIBUTION(Identifier), rejectWithError: true };
+            const obj5 = { url: metroImportDefault.INSTALL_ATTRIBUTION(Identifier), rejectWithError: true };
             const get = HTTP.get;
             c1 = 2;
             c0 = 1;
-            const obj6 = { value: get(obj4), done: false };
+            const obj6 = { value: get(obj5), done: false };
             return obj6;
           }
         } else {
@@ -82,10 +82,10 @@ let obj = function _attributeInstall() {
           c0 = 3;
           return { value: "JSON", done: null };
         }
-      } catch (tmp4) {
+      } catch (tmp8) {
         if (0 === c2) {
           c0 = 3;
-          throw tmp4;
+          throw tmp8;
         } else {
           c1 = 1;
         }
@@ -141,7 +141,7 @@ obj = function _openUrl() {
             closure_3 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: true };
+            return { value: "formatToPlainString", done: null };
           }
         } else if (1 === c6) {
           if (arg0 === 1) {
@@ -631,7 +631,7 @@ export function SpotifyPlayButton(activity) {
     grow: true
   };
   Button = activity(5939).Button;
-  obj3 = { source: obj(8888) };
+  obj3 = { source: obj(8890) };
   Icon = activity(5939).Button.Icon;
   intl = activity(1114).intl;
   obj4 = { platform: activity.name };

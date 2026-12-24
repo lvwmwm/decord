@@ -1,12 +1,12 @@
-// Module ID: 15550
-// Function ID: 15551
+// Module ID: 15561
+// Function ID: 15562
 // Name: conjurePreviewBotConnection
-// Dependencies: [5, 7993, 7984, 2]
+// Dependencies: [5, 7995, 7986, 2]
 // Exports: refreshAfterConjurePreviewBotReady, requestConjurePreviewBot
 
-// Module 15550 (conjurePreviewBotConnection)
-import ConjureActionCreators from "ConjureActionCreators" /* 7984 */;
-import conjureProjectSockets from "conjureProjectSockets" /* 7993 */;
+// Module 15561 (conjurePreviewBotConnection)
+import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
+import conjureProjectSockets from "conjureProjectSockets" /* 7995 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

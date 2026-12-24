@@ -1,14 +1,14 @@
-// Module ID: 13132
-// Function ID: 13133
+// Module ID: 13140
+// Function ID: 13141
 // Name: CheckpointShareCardFooter
-// Dependencies: [19, 17, 21, 5398, 575, 13128, 8276, 5925, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 13136, 8278, 5925, 2]
 // Exports: default
 
-// Module 13132 (CheckpointShareCardFooter)
+// Module 13140 (CheckpointShareCardFooter)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import inlineStylesDefault from "inlineStyles" /* 8276 */;
-import CheckpointShareCardContext from "CheckpointShareCardContext" /* 13128 */;
+import inlineStylesDefault from "inlineStyles" /* 8278 */;
+import CheckpointShareCardContext from "CheckpointShareCardContext" /* 13136 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -52,7 +52,7 @@ export default function CheckpointShareCardFooter(isCharacterAndStats) {
   size = { style: absoluteFill.absoluteFill, width, height, children: metroRequire(Path, obj2) };
   obj2 = { d: "M0 0H" + width - 13 + "L" + width + " 12V" + height + "H0Z", fill: primaryBackgroundColor };
   const tmp6 = inlineStylesDefault;
-  Path = tmp2(8276).Path;
+  Path = tmp2(8278).Path;
   items1 = [metroRequire(tmp6, size), ];
   const obj3 = { variant: "display-sm", style: tmp.footerTitle, allowFontScaling: false, children: "CHECKPOINT" };
   items1[1] = metroRequire(Text_Text.Text, obj3);

@@ -1,9 +1,9 @@
-// Module ID: 9499
-// Function ID: 9500
+// Module ID: 9502
+// Function ID: 9503
 // Name: AudioManagerStore
-// Dependencies: [5, 17, 5302, 1071, 5602, 9500, 3, 12, 1245, 504, 572, 2]
+// Dependencies: [5, 17, 5302, 1071, 5602, 9503, 3, 12, 1245, 504, 572, 2]
 
-// Module 9499 (AudioManagerStore)
+// Module 9502 (AudioManagerStore)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
@@ -12,7 +12,7 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import Constants2 from "Constants" /* 5602 */;
-import NativeAudioManagerModuleDefault from "NativeAudioManagerModule" /* 9500 */;
+import NativeAudioManagerModuleDefault from "NativeAudioManagerModule" /* 9503 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import size from "module_2" /* 2 */;

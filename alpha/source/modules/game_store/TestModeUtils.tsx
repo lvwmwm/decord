@@ -1,10 +1,10 @@
-// Module ID: 10507
-// Function ID: 10508
+// Module ID: 10510
+// Function ID: 10511
 // Name: TestModeUtils
 // Dependencies: [5585, 5584, 504, 2]
 // Exports: isAnyApplicationInTestMode, isTestModeForApplication, useIsTestModeForApplication
 
-// Module 10507 (TestModeUtils)
+// Module 10510 (TestModeUtils)
 import DeveloperActivityShelfStore from "DeveloperActivityShelfStore" /* 5585 */;
 import TestModeStore from "TestModeStore" /* 5584 */;
 import size from "module_2" /* 2 */;

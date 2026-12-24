@@ -1,9 +1,9 @@
-// Module ID: 12187
-// Function ID: 12188
+// Module ID: 12193
+// Function ID: 12194
 // Name: BlockConfirmationActionSheet
-// Dependencies: [5, 32, 19, 17, 5250, 5340, 1392, 8195, 12186, 1071, 8184, 21, 5398, 575, 12188, 1114, 6140, 7113, 7022, 1189, 1637, 7834, 7861, 10901, 504, 8035, 7818, 1259, 7161, 12189, 5925, 6021, 7150, 5834, 12190, 2128, 1267, 5939, 8194, 5908, 8190, 8189, 2198, 6113, 2]
+// Dependencies: [5, 32, 19, 17, 5250, 5340, 1392, 8197, 12192, 1071, 8186, 21, 5398, 575, 12194, 1114, 6140, 7113, 7022, 1189, 1637, 7834, 7861, 10904, 504, 8037, 7818, 1259, 7161, 12195, 5925, 6021, 7150, 5834, 12196, 2128, 1267, 5939, 8196, 5908, 8192, 8191, 2198, 6113, 2]
 
-// Module 12187 (BlockConfirmationActionSheet)
+// Module 12193 (BlockConfirmationActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1114 */;
@@ -16,18 +16,18 @@ import AssetRegistryDefault from "AssetRegistry" /* 6140 */;
 import TableRow2 from "TableRow" /* 7022 */;
 import TableRowGroup2 from "TableRowGroup" /* 7113 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
-import UserActionCreators from "UserActionCreators" /* 8035 */;
-import Constants2 from "Constants" /* 8184 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8194 */;
-import RelationshipConstants from "RelationshipConstants" /* 8195 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 12188 */;
+import UserActionCreators from "UserActionCreators" /* 8037 */;
+import Constants2 from "Constants" /* 8186 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8196 */;
+import RelationshipConstants from "RelationshipConstants" /* 8197 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 12194 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12186 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12192 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -183,7 +183,7 @@ const memoResult = react.memo(function BlockConfirmationActionSheet(userId) {
   const analyticsLocations = tmp4(items).analyticsLocations;
   const tmp5 = _slicedToArray(react.useState(false), 2);
   [tmp6, c5] = tmp5;
-  let closure_6 = channelId(10901)();
+  let closure_6 = channelId(10904)();
   let obj = userId(504);
   const items1 = [UserStore];
   const items2 = [userId];
@@ -241,7 +241,7 @@ const memoResult = react.memo(function BlockConfirmationActionSheet(userId) {
     const Avatar = tmp7(1189).Avatar;
     items8 = [tmp13(Avatar, obj9), ];
     const obj10 = { style: tmp.avatarIconContainer, children: closure_18(Icon, obj11) };
-    obj11 = { size: userId(1189).Icon.Sizes.MEDIUM, source: tmp2(12189) };
+    obj11 = { size: userId(1189).Icon.Sizes.MEDIUM, source: tmp2(12195) };
     Icon = tmp7(1189).Icon;
     items8[1] = closure_18(closure_6, obj10);
     items9 = [closure_19(closure_6, obj8), , ];
@@ -277,7 +277,7 @@ const memoResult = react.memo(function BlockConfirmationActionSheet(userId) {
               obj.track(constants3.USER_REMEDIATION_ACTION, obj2);
               const openLazy = ActionSheetActionCreatorsDefault.openLazy;
               ActionSheetActionCreatorsDefault;
-              const tmp3 = asyncRequire(12190, dependencyMap.paths);
+              const tmp3 = asyncRequire(12196, dependencyMap.paths);
               const obj3 = { userId, channelId, onBlock: dependencyMap, onSuccess: _slicedToArray, onIgnore: _asyncToGenerator, impressionName: discord_common_AnalyticsUtils.ImpressionNames.IGNORE_USER_CONFIRMATION };
               openLazy(tmp3, authStore2, obj3, "replaceTopSheet");
             },

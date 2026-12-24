@@ -1,10 +1,10 @@
-// Module ID: 11517
-// Function ID: 11518
+// Module ID: 11520
+// Function ID: 11521
 // Name: getPreCompressionFileSize
 // Dependencies: [5, 6746, 2]
 // Exports: getPreCompressionFileSize
 
-// Module 11517 (getPreCompressionFileSize)
+// Module 11520 (getPreCompressionFileSize)
 import utils_UploadUtils from "utils/UploadUtils" /* 6746 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

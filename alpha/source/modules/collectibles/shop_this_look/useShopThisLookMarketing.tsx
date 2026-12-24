@@ -1,12 +1,12 @@
-// Module ID: 16228
-// Function ID: 16229
+// Module ID: 16238
+// Function ID: 16239
 // Name: useShopThisLookMarketing
-// Dependencies: [32, 14382, 9913, 5234, 2]
+// Dependencies: [32, 14391, 9916, 5234, 2]
 // Exports: useShopThisLookMarketing
 
-// Module 16228 (useShopThisLookMarketing)
-import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9913 */;
-import useMaybeFetchEquippedCollectibleProducts from "useMaybeFetchEquippedCollectibleProducts" /* 14382 */;
+// Module 16238 (useShopThisLookMarketing)
+import useSelectedDismissibleContent from "useSelectedDismissibleContent" /* 9916 */;
+import useMaybeFetchEquippedCollectibleProducts from "useMaybeFetchEquippedCollectibleProducts" /* 14391 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

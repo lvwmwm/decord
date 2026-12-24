@@ -1,14 +1,14 @@
-// Module ID: 18559
-// Function ID: 18560
+// Module ID: 18571
+// Function ID: 18572
 // Name: CollectiblesShopViewAllCategoryItemsScreen
-// Dependencies: [19, 21, 7529, 1509, 18560, 2]
+// Dependencies: [19, 21, 7529, 1509, 18572, 2]
 // Exports: default
 
-// Module 18559 (CollectiblesShopViewAllCategoryItemsScreen)
+// Module 18571 (CollectiblesShopViewAllCategoryItemsScreen)
 import Fragment from "Fragment" /* 21 */;
 import useNavigation from "useNavigation" /* 1509 */;
 import useSettingNavigationRoute from "useSettingNavigationRoute" /* 7529 */;
-import CollectiblesShopViewAllCategoryItemsDefault from "CollectiblesShopViewAllCategoryItems" /* 18560 */;
+import CollectiblesShopViewAllCategoryItemsDefault from "CollectiblesShopViewAllCategoryItems" /* 18572 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

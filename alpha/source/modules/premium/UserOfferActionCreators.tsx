@@ -1,16 +1,16 @@
-// Module ID: 8808
-// Function ID: 8809
+// Module ID: 8810
+// Function ID: 8811
 // Name: UserOfferActionCreators
-// Dependencies: [5, 8809, 6225, 6221, 1394, 1071, 1383, 572, 1259, 1289, 1245, 7930, 5234, 5231, 2]
+// Dependencies: [5, 8811, 6225, 6221, 1394, 1071, 1383, 572, 1259, 1289, 1245, 7931, 5234, 5231, 2]
 // Exports: acknowledgeUserOffer, fetchChurnDiscountOffer, fetchExistingChurnDiscountOffer, fetchUserOffer, triggerUserOffer
 
-// Module 8808 (UserOfferActionCreators)
+// Module 8810 (UserOfferActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8809 */;
+import UserDiscountOfferRecord from "UserDiscountOfferRecord" /* 8811 */;
 import UserTrialOfferRecord from "UserTrialOfferRecord" /* 6225 */;
 import UserOfferStore from "UserOfferStore" /* 6221 */;
 import Constants from "Constants" /* 1071 */;
@@ -88,7 +88,7 @@ let obj = function _fetchUserOffer() {
               }
               obj5 = closure_2;
               if (closure_2 === undefined) {
-                obj5 = { offerId: "isArray" };
+                obj5 = { offerId: "useEffect" };
               }
               offerId = undefined;
               payment_gateway = undefined;
@@ -100,7 +100,7 @@ let obj = function _fetchUserOffer() {
               error = undefined;
               c13 = 1;
               c14 = 1;
-              return { value: "formatToPlainString", done: true };
+              return { value: "formatToPlainString", done: null };
             }
           } else if (1 === c13) {
             if (arg0 === 1) {

@@ -1,11 +1,11 @@
-// Module ID: 12871
-// Function ID: 12872
+// Module ID: 12879
+// Function ID: 12880
 // Name: conjureMakeYourOwnServerId
-// Dependencies: [5262, 7904, 2]
+// Dependencies: [5262, 7905, 2]
 // Exports: default
 
-// Module 12871 (conjureMakeYourOwnServerId)
-import ConjureUtils from "ConjureUtils" /* 7904 */;
+// Module 12879 (conjureMakeYourOwnServerId)
+import ConjureUtils from "ConjureUtils" /* 7905 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import size from "module_2" /* 2 */;
 

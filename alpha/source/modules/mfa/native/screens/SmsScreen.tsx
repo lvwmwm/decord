@@ -1,10 +1,10 @@
-// Module ID: 18314
-// Function ID: 18315
+// Module ID: 18326
+// Function ID: 18327
 // Name: SmsScreen
-// Dependencies: [5, 32, 19, 17, 1071, 21, 7490, 18307, 1114, 1289, 18311, 18306, 7135, 5939, 18309, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 7490, 18319, 1114, 1289, 18323, 18318, 7135, 5939, 18321, 2]
 // Exports: default
 
-// Module 18314 (SmsScreen)
+// Module 18326 (SmsScreen)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
@@ -246,7 +246,7 @@ export default function SmsScreen(mfaChallenge) {
   };
   let tmp = dependencyMap;
   const tmp2 = finish(7490)();
-  obj = finish(18307);
+  obj = finish(18319);
   const screenStyles = obj.useScreenStyles(tmp2);
   const tmp4 = first1(react.useState(null), 2);
   dependencyMap = tmp4[1];
@@ -289,10 +289,10 @@ export default function SmsScreen(mfaChallenge) {
     });
   }, items);
   let obj2 = { headerText: intl2.string(mfaChallenge(1114).t.o4JNrO), subtitle: tmp11, input: obj(c6, obj3), submit: tmp15(tmp17, obj6), screenProps: { mfaChallenge, finish }, mfaMethod: "sms" };
-  const tmp16 = finish(18306);
+  const tmp16 = finish(18318);
   intl2 = mfaChallenge(1114).intl;
   obj3 = { style: screenStyles.inputContainer, children: items1 };
-  let obj4 = { autoFocus: true, autoCapitalize: "characters", maxLength: mfaChallenge(18311).SMS_CODE_LENGTH, autoComplete: "sms-otp", textContentType: "oneTimeCode", keyboardType: "number-pad", onChange: handleChange, label: intl3.string(mfaChallenge(1114).t["/sHnXc"]), placeholder: intl4.string(mfaChallenge(1114).t.tARzgo), errorMessage: first };
+  let obj4 = { autoFocus: true, autoCapitalize: "characters", maxLength: mfaChallenge(18323).SMS_CODE_LENGTH, autoComplete: "sms-otp", textContentType: "oneTimeCode", keyboardType: "number-pad", onChange: handleChange, label: intl3.string(mfaChallenge(1114).t["/sHnXc"]), placeholder: intl4.string(mfaChallenge(1114).t.tARzgo), errorMessage: first };
   const TextInput = mfaChallenge(7135).TextInput;
   intl3 = mfaChallenge(1114).intl;
   intl4 = mfaChallenge(1114).intl;
@@ -317,14 +317,14 @@ export default function SmsScreen(mfaChallenge) {
     },
     disabled: tmp7
   };
-  tmp17 = finish(18309);
+  tmp17 = finish(18321);
   intl6 = mfaChallenge(1114).intl;
   const tmp9 = mfaChallenge;
   if (!tmp7) {
     tmp7 = tmp13;
   }
   if (!tmp7) {
-    tmp7 = first1.length !== tmp9(18311).SMS_CODE_LENGTH;
+    tmp7 = first1.length !== tmp9(18323).SMS_CODE_LENGTH;
   }
   return handleChange(tmp16, obj2);
 };

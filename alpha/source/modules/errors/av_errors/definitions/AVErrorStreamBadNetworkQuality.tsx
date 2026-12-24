@@ -1,13 +1,13 @@
-// Module ID: 21400
-// Function ID: 21401
+// Module ID: 21414
+// Function ID: 21415
 // Name: AVErrorStreamBadNetworkQuality
-// Dependencies: [5982, 1071, 5811, 21393, 1258, 2]
+// Dependencies: [5982, 1071, 5811, 21407, 1258, 2]
 
-// Module 21400 (AVErrorStreamBadNetworkQuality)
+// Module 21414 (AVErrorStreamBadNetworkQuality)
 import Constants from "Constants" /* 1071 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import AVError from "AVError" /* 5811 */;
-import AVErrorContext from "AVErrorContext" /* 21393 */;
+import AVErrorContext from "AVErrorContext" /* 21407 */;
 import StreamRTCConnectionStore from "StreamRTCConnectionStore" /* 5982 */;
 import size from "module_2" /* 2 */;
 

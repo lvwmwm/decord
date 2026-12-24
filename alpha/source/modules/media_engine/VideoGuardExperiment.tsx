@@ -1,9 +1,9 @@
-// Module ID: 15130
-// Function ID: 15131
+// Module ID: 15140
+// Function ID: 15141
 // Name: VideoGuardExperiment
 // Dependencies: [1456, 2]
 
-// Module 15130 (VideoGuardExperiment)
+// Module 15140 (VideoGuardExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

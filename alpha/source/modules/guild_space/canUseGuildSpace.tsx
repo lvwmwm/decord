@@ -1,12 +1,12 @@
-// Module ID: 10855
-// Function ID: 10856
+// Module ID: 10858
+// Function ID: 10859
 // Name: canUseGuildSpace
-// Dependencies: [5262, 5330, 1071, 504, 10856, 10857, 2]
+// Dependencies: [5262, 5330, 1071, 504, 10859, 10860, 2]
 // Exports: canUseGuildSpace, isGuildSpaceAdmin, isGuildSpaceVisible, isGuildSpaceVisibleToMembers, useCanUseGuildSpace, useIsGuildSpaceAdmin
 
-// Module 10855 (canUseGuildSpace)
+// Module 10858 (canUseGuildSpace)
 import Constants from "Constants" /* 1071 */;
-import GuildSpaceTypes from "GuildSpaceTypes" /* 10856 */;
+import GuildSpaceTypes from "GuildSpaceTypes" /* 10859 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import size from "module_2" /* 2 */;

@@ -1,10 +1,10 @@
-// Module ID: 8802
-// Function ID: 8803
+// Module ID: 8804
+// Function ID: 8805
 // Name: GenericUserOffersAndroidExperiment
 // Dependencies: [1456, 2]
 // Exports: isGenericOffersAndroidEnabled
 
-// Module 8802 (GenericUserOffersAndroidExperiment)
+// Module 8804 (GenericUserOffersAndroidExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

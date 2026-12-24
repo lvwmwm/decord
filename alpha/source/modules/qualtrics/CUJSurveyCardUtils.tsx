@@ -1,10 +1,10 @@
-// Module ID: 19204
-// Function ID: 19205
+// Module ID: 19216
+// Function ID: 19217
 // Name: CUJSurveyCardUtils
 // Dependencies: [32, 5775, 2]
 // Exports: getCUJSurveyCardTemplate
 
-// Module 19204 (CUJSurveyCardUtils)
+// Module 19216 (CUJSurveyCardUtils)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import QualtricsConstants from "QualtricsConstants" /* 5775 */;
 import size from "module_2" /* 2 */;

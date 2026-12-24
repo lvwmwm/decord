@@ -1,9 +1,9 @@
-// Module ID: 11909
-// Function ID: 11910
+// Module ID: 11912
+// Function ID: 11913
 // Name: ImageCarousel
-// Dependencies: [19, 17, 8449, 8456, 11910, 21, 5398, 575, 1662, 5951, 1189, 5936, 504, 11911, 11916, 38, 6735, 1114, 11955, 10972, 5925, 8140, 7151, 7031, 11471, 7486, 1503, 10181, 11917, 6734, 2]
+// Dependencies: [19, 17, 8451, 8458, 11913, 21, 5398, 575, 1662, 5951, 1189, 5936, 504, 11914, 11919, 38, 6735, 1114, 11958, 10975, 5925, 8142, 7151, 7031, 11474, 7486, 1503, 10184, 11920, 6734, 2]
 
-// Module 11909 (ImageCarousel)
+// Module 11912 (ImageCarousel)
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -17,18 +17,18 @@ import UploadPlatform from "UploadPlatform" /* 6735 */;
 import Pressables from "Pressables" /* 7031 */;
 import EyeIcon from "EyeIcon" /* 7151 */;
 import AssetRegistryDefault from "AssetRegistry" /* 7486 */;
-import PlayIcon from "PlayIcon" /* 8140 */;
-import DraftStore from "DraftStore" /* 8449 */;
-import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10181 */;
-import AttachmentPreviewDefault from "AttachmentPreview" /* 11471 */;
-import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11911 */;
-import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11916 */;
-import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11917 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 11955 */;
+import PlayIcon from "PlayIcon" /* 8142 */;
+import DraftStore from "DraftStore" /* 8451 */;
+import UploadAttachmentActionCreatorsDefault from "UploadAttachmentActionCreators" /* 10184 */;
+import AttachmentPreviewDefault from "AttachmentPreview" /* 11474 */;
+import showUploadPreviewActionSheetDefault from "showUploadPreviewActionSheet" /* 11914 */;
+import trackMediaDraftActionsOpened from "trackMediaDraftActionsOpened" /* 11919 */;
+import MediaKeyboardUtils from "MediaKeyboardUtils" /* 11920 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 11958 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import UploadAttachmentStore from "UploadAttachmentStore" /* 8456 */;
-import ImageCarouselConstants from "ImageCarouselConstants" /* 11910 */;
+import UploadAttachmentStore from "UploadAttachmentStore" /* 8458 */;
+import ImageCarouselConstants from "ImageCarouselConstants" /* 11913 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -218,7 +218,7 @@ class UploadAttachmentTile {
     const obj4 = { style: tmp.decorationsContainer, children: items1 };
     if (spoiler) {
       const obj5 = { style: tmp.spoilerOverlay };
-      tmp13 = unpackModuleId(tmp2(10972), obj5);
+      tmp13 = unpackModuleId(tmp2(10975), obj5);
     }
     items1 = [tmp13, , ];
     let tmp15 = null;

@@ -1,16 +1,16 @@
-// Module ID: 17010
-// Function ID: 17011
+// Module ID: 17020
+// Function ID: 17021
 // Name: ProfileGIFSelectActionSheet
-// Dependencies: [32, 5, 19, 17, 21, 5398, 575, 17005, 6766, 15725, 9079, 10637, 8902, 8907, 7525, 5834, 7818, 7817, 1114, 8916, 11633, 2]
+// Dependencies: [32, 5, 19, 17, 21, 5398, 575, 17015, 6766, 15736, 9081, 10640, 8904, 8909, 7525, 5834, 7818, 7817, 1114, 8918, 11636, 2]
 // Exports: default
 
-// Module 17010 (ProfileGIFSelectActionSheet)
+// Module 17020 (ProfileGIFSelectActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7817 */;
 import Sheet_BottomSheet from "Sheet/BottomSheet" /* 7818 */;
-import GIFPickerDefault from "GIFPicker" /* 11633 */;
-import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 17005 */;
+import GIFPickerDefault from "GIFPicker" /* 11636 */;
+import ProfileEditSheetNitroUpdatesExperiment from "ProfileEditSheetNitroUpdatesExperiment" /* 17015 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -25,7 +25,7 @@ let metroImportDefault;
 let obj2;
 let tmp2;
 const intl3 = tmp2(1114);
-const NitroWheelIcon = tmp2(8916);
+const NitroWheelIcon = tmp2(8918);
 const View = react_native.View;
 ({ jsx: metroImportDefault, jsxs: metroImportAll } = Fragment);
 let obj = { titleWrapper: { flex: 0 }, titleContainer: { justifyContent: "flex-start" }, gifPicker: obj2 };

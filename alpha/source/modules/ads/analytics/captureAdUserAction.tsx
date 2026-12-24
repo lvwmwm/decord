@@ -1,25 +1,25 @@
-// Module ID: 9933
-// Function ID: 9934
+// Module ID: 9936
+// Function ID: 9937
 // Name: captureAdUserAction
-// Dependencies: [5, 9895, 1071, 6278, 9934, 9939, 9945, 10033, 1259, 1273, 1383, 9951, 10034, 9946, 9903, 10035, 2]
+// Dependencies: [5, 9898, 1071, 6278, 9937, 9942, 9948, 10036, 1259, 1273, 1383, 9954, 10037, 9949, 9906, 10038, 2]
 // Exports: captureAdUserAction
 
-// Module 9933 (captureAdUserAction)
+// Module 9936 (captureAdUserAction)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import AdCreativeType from "AdCreativeType" /* 6278 */;
-import getQuestLogger from "getQuestLogger" /* 9903 */;
-import AnalyticsActions from "AnalyticsActions" /* 9934 */;
-import QuestDataUtils from "QuestDataUtils" /* 9939 */;
-import AnalyticsTypes from "AnalyticsTypes" /* 9945 */;
-import AdDataUtils from "AdDataUtils" /* 9946 */;
-import getDeviceMetadataDefault from "getDeviceMetadata" /* 9951 */;
-import QuestHomeSearchSession from "QuestHomeSearchSession" /* 10033 */;
-import BrandSafetyContext from "BrandSafetyContext" /* 10034 */;
-import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10035 */;
+import getQuestLogger from "getQuestLogger" /* 9906 */;
+import AnalyticsActions from "AnalyticsActions" /* 9937 */;
+import QuestDataUtils from "QuestDataUtils" /* 9942 */;
+import AnalyticsTypes from "AnalyticsTypes" /* 9948 */;
+import AdDataUtils from "AdDataUtils" /* 9949 */;
+import getDeviceMetadataDefault from "getDeviceMetadata" /* 9954 */;
+import QuestHomeSearchSession from "QuestHomeSearchSession" /* 10036 */;
+import BrandSafetyContext from "BrandSafetyContext" /* 10037 */;
+import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10038 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import QuestStore from "QuestStore" /* 9895 */;
+import QuestStore from "QuestStore" /* 9898 */;
 import size from "module_2" /* 2 */;
 
 let c2, c5, c7, c8, click_id;

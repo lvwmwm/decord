@@ -1,21 +1,21 @@
-// Module ID: 12312
-// Function ID: 12313
+// Module ID: 12318
+// Function ID: 12319
 // Name: MessagesHooks
-// Dependencies: [32, 19, 17, 12264, 10137, 6264, 5262, 5786, 504, 12, 558, 7835, 1258, 6035, 12313, 11962, 12314, 2]
+// Dependencies: [32, 19, 17, 12270, 10140, 6264, 5262, 5786, 504, 12, 558, 7835, 1258, 6035, 12319, 11965, 12320, 2]
 // Exports: useChatUpdatesQueue, useFetchMessageApplications, useFetchVoiceChannelInviteStartTimes, useMessageAuthorActivities, useMessagesLifecycle, useMessagesState, useScrollState
 
-// Module 12312 (MessagesHooks)
+// Module 12318 (MessagesHooks)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import shallowEqual from "shallowEqual" /* 558 */;
 import InviteTypeUtils from "InviteTypeUtils" /* 6035 */;
 import ApplicationActionCreatorsDefault from "ApplicationActionCreators" /* 7835 */;
-import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10137 */;
-import messages_MessagesUtils from "messages/MessagesUtils" /* 11962 */;
-import ChatUpdatesQueueDefault from "ChatUpdatesQueue" /* 12314 */;
+import useChatBottomManagerUIStore from "useChatBottomManagerUIStore" /* 10140 */;
+import messages_MessagesUtils from "messages/MessagesUtils" /* 11965 */;
+import ChatUpdatesQueueDefault from "ChatUpdatesQueue" /* 12320 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 12264 */;
+import VoiceChannelStartTimeStore from "VoiceChannelStartTimeStore" /* 12270 */;
 import GuildAvailabilityStore from "GuildAvailabilityStore" /* 6264 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PresenceStore from "PresenceStore" /* 5786 */;
@@ -128,7 +128,7 @@ export function useFetchVoiceChannelInviteStartTimes(stateFromStores4) {
             result = VoiceChannelStartTimeStore.hasRequestedStartTimes(tmp8);
           }
           if (!result) {
-            let tmp4Result = tmp4(12313);
+            let tmp4Result = tmp4(12319);
             let channelInfo = tmp4Result.fetchChannelInfo(tmp8);
           }
         }

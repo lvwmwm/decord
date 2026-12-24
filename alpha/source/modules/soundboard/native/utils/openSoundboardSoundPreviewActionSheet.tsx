@@ -1,10 +1,10 @@
-// Module ID: 19277
-// Function ID: 19278
+// Module ID: 19296
+// Function ID: 19297
 // Name: openSoundboardSoundPreviewActionSheet
-// Dependencies: [5834, 19278, 2128, 2]
+// Dependencies: [5834, 19297, 2128, 2]
 // Exports: default
 
-// Module 19277 (openSoundboardSoundPreviewActionSheet)
+// Module 19296 (openSoundboardSoundPreviewActionSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import size from "module_2" /* 2 */;
@@ -14,5 +14,5 @@ const result = size.fileFinishedImporting("modules/soundboard/native/utils/openS
 export default function openSoundboardSoundPreviewActionSheet(channel, sound, analyticsSource) {
   const obj = ActionSheetActionCreatorsDefault;
   const obj2 = { channel, sound, analyticsSource };
-  obj.openLazy(asyncRequire(19278, dependencyMap.paths), "SoundboardSoundPreviewActionSheet", obj2, "stack");
+  obj.openLazy(asyncRequire(19297, dependencyMap.paths), "SoundboardSoundPreviewActionSheet", obj2, "stack");
 };

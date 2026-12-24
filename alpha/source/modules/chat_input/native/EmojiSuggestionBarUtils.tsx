@@ -1,17 +1,17 @@
-// Module ID: 13849
-// Function ID: 13850
+// Module ID: 13857
+// Function ID: 13858
 // Name: EmojiSuggestionBarUtils
-// Dependencies: [32, 19, 5399, 1071, 21, 1189, 1662, 5936, 5431, 5951, 1715, 504, 7834, 7861, 13809, 13850, 13852, 11563, 10190, 2]
+// Dependencies: [32, 19, 5399, 1071, 21, 1189, 1662, 5936, 5431, 5951, 1715, 504, 7834, 7861, 13817, 13858, 13860, 11566, 10193, 2]
 // Exports: EmojiEntranceAnimation, getEmojiEntranceKey, getEmojiIdentity, sortEmojisForDisplay, useEmojiSuggestionBarState, useSuggestionBarHeight
 
-// Module 13849 (EmojiSuggestionBarUtils)
+// Module 13857 (EmojiSuggestionBarUtils)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import native from "native" /* 1189 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import native2 from "native" /* 5431 */;
 import spring_spring from "spring/spring" /* 5936 */;
-import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10190 */;
+import PremiumUpsellUtilsDefault from "PremiumUpsellUtils" /* 10193 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -210,13 +210,13 @@ export function useEmojiSuggestionBarState(merged, MAX_SUGGESTIONS_LARGE, minUnl
   const stateFromStores = obj2.useStateFromStores(items, () => setDataImmediate.useReducedMotion);
   let tmp5 = chatInputStateRef(7834);
   analyticsLocations = tmp5(chatInputStateRef(7861).EMOJI_SUGGESTIONS).analyticsLocations;
-  const tmp6 = chatInputStateRef(13809)(tmp3, 16);
+  const tmp6 = chatInputStateRef(13817)(tmp3, 16);
   setData = tmp6.setData;
   setDataImmediate = tmp6.setDataImmediate;
   const items1 = [setData];
   const imperativeHandle = setData.useImperativeHandle(ref, () => ({ setData }), items1);
   let obj3 = { channel, text, selectionStart, selectionEnd, enabled: focused, maxCount: MAX_SUGGESTIONS_LARGE, minUnlockedEmojis };
-  const tmp8 = chatInputStateRef(13850);
+  const tmp8 = chatInputStateRef(13858);
   if (focused) {
     focused = !suppressed;
   }

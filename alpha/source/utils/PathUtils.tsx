@@ -1,10 +1,10 @@
-// Module ID: 16468
-// Function ID: 16469
+// Module ID: 16478
+// Function ID: 16479
 // Name: PathUtils
 // Dependencies: [1383, 2]
 // Exports: pathBasename, pathFilenameWithoutExt, pathJoin
 
-// Module 16468 (PathUtils)
+// Module 16478 (PathUtils)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import size from "module_2" /* 2 */;
 

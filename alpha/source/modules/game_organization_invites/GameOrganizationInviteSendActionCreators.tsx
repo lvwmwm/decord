@@ -1,12 +1,12 @@
-// Module ID: 12684
-// Function ID: 12685
+// Module ID: 12690
+// Function ID: 12691
 // Name: GameOrganizationInviteSendActionCreators
-// Dependencies: [5, 12011, 1071, 5403, 5772, 1267, 5261, 6079, 8191, 12685, 6228, 12686, 2]
+// Dependencies: [5, 12014, 1071, 5403, 5772, 1267, 5261, 12023, 6079, 8193, 12691, 6228, 12692, 2]
 
-// Module 12684 (GameOrganizationInviteSendActionCreators)
+// Module 12690 (GameOrganizationInviteSendActionCreators)
 import Constants from "Constants" /* 1071 */;
 import MessageConstants from "MessageConstants" /* 5403 */;
-import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12011 */;
+import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12014 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 
@@ -25,6 +25,7 @@ let obj = {
       let obj4;
       let obj5;
       let target_user_id;
+      let tmp;
       if (c5 === 2) {
         c5 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -65,10 +66,11 @@ let obj = {
                           let code;
                           const exact = application_id(target_user_id[6]).exact;
                           application_id(target_user_id[6]);
+                          const tmp = target_user_id;
                           if (ok.ok) {
                             code = ok.body.code;
                           }
-                          const obj = { invite_code: code, target_user_id, source, max_uses, expires_at, application_id, game_organization_id, linked_guild_id };
+                          const obj = { invite_code: code, target_user_id, source, max_uses, expires_at, application_id, game_organization_id, linked_guild_id, character_mode: game_organization_id(tmp[7])(application_id) };
                           max_uses = undefined;
                           if (ok.ok) {
                             max_uses = ok.body.max_uses;
@@ -90,7 +92,7 @@ let obj = {
             application_id = target_user_id;
             const self = this;
             const self2 = this;
-            const tmp12 = new tmp(target_user_id[7])(application_id);
+            const tmp12 = new tmp(target_user_id[8])(application_id);
             throw tmp12;
           } else if (arg0 === 1) {
             c5 = 3;
@@ -154,7 +156,7 @@ let obj = {
               constants = 3;
               c5 = 1;
               const obj5 = { value: obj4.getOrEnsurePrivateChannel(closure_0), done: false };
-              obj4 = tmp(closure_2[8]);
+              obj4 = tmp(closure_2[9]);
               return obj5;
             }
           } else if (1 === constants) {
@@ -162,13 +164,13 @@ let obj = {
             tmp = closure_2;
             const self3 = this;
             const self4 = this;
-            const tmp23 = new tmp(closure_2[9])(constants.DM_CHANNEL, tmp);
+            const tmp23 = new tmp(closure_2[10])(constants.DM_CHANNEL, tmp);
             throw tmp23;
           } else if (2 === constants) {
             c3 = 0;
             const self = this;
             const self2 = this;
-            const tmp13 = new tmp(closure_2[9])(constants.MESSAGE, closure_2);
+            const tmp13 = new tmp(closure_2[10])(constants.MESSAGE, closure_2);
             throw tmp13;
           } else if (3 === constants) {
             if (arg0 === 1) {
@@ -182,8 +184,8 @@ let obj = {
             } else {
               closure_0 = value;
               c3 = 2;
-              const tmp38 = tmp(closure_2[10]);
-              const obj7 = { content: tmp(closure_2[11])(closure_129_1), tts: false, invalidEmojis: [], validNonShortcutEmojis: [] };
+              const tmp38 = tmp(closure_2[11]);
+              const obj7 = { content: tmp(closure_2[12])(closure_129_1), tts: false, invalidEmojis: [], validNonShortcutEmojis: [] };
               const sendMessage = tmp38.sendMessage;
               const obj8 = { location: constants2.GAME_ORGANIZATION_INVITE };
               constants = 4;

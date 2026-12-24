@@ -1,18 +1,18 @@
-// Module ID: 9927
-// Function ID: 9928
+// Module ID: 9930
+// Function ID: 9931
 // Name: QuestRewardDetailsBottomSheet
-// Dependencies: [19, 17, 1392, 21, 5398, 575, 9925, 5834, 9928, 10049, 9900, 1114, 504, 7818, 5924, 14999, 5925, 2]
+// Dependencies: [19, 17, 1392, 21, 5398, 575, 9928, 5834, 9931, 10052, 9903, 1114, 504, 7818, 5924, 15009, 5925, 2]
 // Exports: default
 
-// Module 9927 (QuestRewardDetailsBottomSheet)
+// Module 9930 (QuestRewardDetailsBottomSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 9900 */;
-import QuestUtils from "QuestUtils" /* 9925 */;
-import hooks_QuestHooks from "hooks/QuestHooks" /* 9928 */;
-import QuestRewardUtils from "QuestRewardUtils" /* 10049 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 9903 */;
+import QuestUtils from "QuestUtils" /* 9928 */;
+import hooks_QuestHooks from "hooks/QuestHooks" /* 9931 */;
+import QuestRewardUtils from "QuestRewardUtils" /* 10052 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import Fragment from "Fragment" /* 21 */;
@@ -57,14 +57,14 @@ function QuestRewardDetailsBottomSheet(quest) {
   let obj = quest(504);
   const items2 = [UserStore];
   const stateFromStores = obj.useStateFromStores(items2, () => currentUser.getCurrentUser());
-  const obj2 = quest(10049);
+  const obj2 = quest(10052);
   const defaultRewardName = obj2.getDefaultRewardName(quest.config, stateFromStores);
   const BottomSheet = quest(7818).BottomSheet;
   const obj3 = { direction: "vertical", spacing: memo(575).space.PX_16, style: tmp.wrapper, children: items5 };
   const Stack = quest(5924).Stack;
   const obj4 = { align: "center", direction: "horizontal", spacing: memo(575).space.PX_16, children: items3 };
   const Stack2 = quest(5924).Stack;
-  items3 = [closure_6(memo(14999), { quest, height: 56, width: 56, withAnimation: true }), ];
+  items3 = [closure_6(memo(15009), { quest, height: 56, width: 56, withAnimation: true }), ];
   const obj5 = { direction: "vertical", spacing: memo(575).space.PX_4, style: tmp.rewardDetailsCopy, children: items4 };
   const Stack3 = quest(5924).Stack;
   const obj6 = { variant: "body-sm/medium", color: "text-subtle", children: intl.string(quest(1114).t["jyYgZ+"]) };

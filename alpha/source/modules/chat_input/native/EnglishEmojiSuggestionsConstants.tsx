@@ -1,9 +1,9 @@
-// Module ID: 13851
-// Function ID: 13852
+// Module ID: 13859
+// Function ID: 13860
 // Name: EnglishEmojiSuggestionsConstants
 // Dependencies: [2]
 
-// Module 13851 (EnglishEmojiSuggestionsConstants)
+// Module 13859 (EnglishEmojiSuggestionsConstants)
 import size from "module_2" /* 2 */;
 
 const set = new Set(["aw", "bi", "dr", "ew", "ez", "gg", "go", "ha", "hi", "hm", "no", "np", "oh", "ok", "or", "tm", "tv", "ty", "wp", "xd", "yo"]);

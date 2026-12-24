@@ -1,245 +1,189 @@
 // Module ID: 9695
 // Function ID: 9696
-// Dependencies: [9693, 9683]
-// Exports: getFeed
+// Dependencies: [9682]
+// Exports: existsOne, filter, findAll, findOneChild
 
 // Module 9695
-import testElement from "testElement" /* 9693 */;
+import DomHandler from "DomHandler" /* 9682 */;
 
-let tmp;
-const _mod9683 = tmp(9683);
-function isValidFeed(arg0) {
-  return "rss" === arg0 || "feed" === arg0 || "rdf:RDF" === arg0;
-}
-let closure_2 = ["url", "type", "lang"];
-let closure_3 = ["fileSize", "bitrate", "framerate", "samplingrate", "channels", "duration", "height", "width"];
-
-export function getFeed(children) {
-  let elements;
-  let elements1;
-  let str2;
-  const f99399 = (attribs) => {
-    let num;
-    let num2;
-    attribs = attribs.attribs;
-    const obj = { medium: attribs.medium, isDefault: attribs.isDefault };
-    for (let num = 0; num < length.length; num = num + 1) {
-      let tmp = arr[num];
-      if (attribs[tmp]) {
-        obj[tmp] = attribs[tmp];
-      }
-    }
-    for (let num2 = 0; num2 < length2.length; num2 = num2 + 1) {
-      let tmp3 = arr2[num2];
-      if (attribs[tmp3]) {
-        let _parseInt = parseInt;
-        obj[tmp3] = parseInt(attribs[tmp3], 10);
-      }
-    }
-    if (attribs.expression) {
-      obj.expression = attribs.expression;
-    }
-    return obj;
-  };
-  let tmp = require;
-  let tmp2 = dependencyMap;
-  let first = testElement.getElementsByTagName(isValidFeed, children, true, 1)[0];
-  let tmp4 = null;
-  if (first) {
-    let tmp20;
-    let str = "feed";
-    if ("feed" === first.name) {
-      children = first.children;
-      const obj2 = {
-        type: "atom",
-        items: elements.map(function(children) {
-              let elements;
-              children = children.children;
-              const obj = { media: elements.map(f99399) };
-              elements = testElement.getElementsByTagName("media:content", children);
-              const str = _mod9683.textContent(testElement.getElementsByTagName("id", children, false, 1));
-              const trimmed = str.trim();
-              if (trimmed) {
-                obj.id = trimmed;
-              }
-              const str2 = _mod9683.textContent(testElement.getElementsByTagName("title", children, false, 1));
-              const trimmed1 = str2.trim();
-              if (trimmed1) {
-                obj.title = trimmed1;
-              }
-              const first = tmp(tmp2[0]).getElementsByTagName("link", children, true, 1)[0];
-              let href;
-              if (null !== first) {
-                if (undefined !== first) {
-                  href = first.attribs.href;
-                }
-              }
-              if (href) {
-                obj.link = href;
-              }
-              const str3 = _mod9683.textContent(testElement.getElementsByTagName("summary", children, false, 1));
-              let trimmed2 = str3.trim();
-              if (!trimmed2) {
-                const str5 = _mod9683.textContent(testElement.getElementsByTagName("content", children, false, 1));
-                trimmed2 = str5.trim();
-              }
-              if (trimmed2) {
-                obj.description = trimmed2;
-              }
-              const str6 = _mod9683.textContent(testElement.getElementsByTagName("updated", children, false, 1));
-              const trimmed3 = str6.trim();
-              if (trimmed3) {
-                const _Date = Date;
-                const self = this;
-                const self2 = this;
-                obj.pubDate = new Date(trimmed3);
-                const date = new Date(trimmed3);
-              }
-              return obj;
-            })
-      };
-      elements = testElement.getElementsByTagName("entry", children);
-      const str16 = _mod9683.textContent(testElement.getElementsByTagName("id", children, false, 1));
-      let trimmed = str16.trim();
-      if (trimmed) {
-        obj2.id = trimmed;
-      }
-      const str18 = _mod9683.textContent(testElement.getElementsByTagName("title", children, false, 1));
-      let trimmed1 = str18.trim();
-      if (trimmed1) {
-        obj2.title = trimmed1;
-      }
-      const first1 = testElement.getElementsByTagName("link", children, true, 1)[0];
-      let href;
-      if (null !== first1) {
-        if (undefined !== first1) {
-          href = first1.attribs.href;
-        }
-      }
-      if (href) {
-        obj2.link = href;
-      }
-      const str21 = _mod9683.textContent(testElement.getElementsByTagName("subtitle", children, false, 1));
-      let trimmed2 = str21.trim();
-      if (trimmed2) {
-        obj2.description = trimmed2;
-      }
-      const str23 = _mod9683.textContent(testElement.getElementsByTagName("updated", children, false, 1));
-      let trimmed3 = str23.trim();
-      if (trimmed3) {
-        const _Date2 = Date;
-        const self3 = this;
-        const self4 = this;
-        let date = new Date(trimmed3);
-        obj2.updated = date;
-      }
-      const str25 = _mod9683.textContent(testElement.getElementsByTagName("email", children, true, 1));
-      let trimmed4 = str25.trim();
-      tmp20 = obj2;
-      if (trimmed4) {
-        obj2.author = trimmed4;
-        tmp20 = obj2;
+function find(fn, arg1, arg2, arg3) {
+  const items = [];
+  let tmp = arg1;
+  if (!Array.isArray(arg1)) {
+    const items1 = [arg1];
+    tmp = items1;
+  }
+  let tmp2 = arg3;
+  const items2 = [tmp];
+  const items3 = [0];
+  while (true) {
+    if (items3[0] >= items2[0].length) {
+      if (1 === items3.length) {
+        return items;
+      } else {
+        let arr = items2.shift();
+        let arr2 = items3.shift();
+        continue;
       }
     } else {
-      const first2 = testElement.getElementsByTagName("channel", first.children, true, 1)[0];
-      let children1;
-      if (null !== first2) {
-        if (undefined !== first2) {
-          children1 = first2.children;
+      let tmp13 = +items3[0];
+      items3[0] = tmp13 + 1;
+      let tmp14 = items2[0][tmp13];
+      let diff = tmp2;
+      if (fn(tmp14)) {
+        let arr3 = items.push(tmp14);
+        diff = tmp2 - 1;
+        if (diff <= 0) {
+          break;
         }
       }
-      if (null === children1) {
-        children1 = [];
+      let hasChildrenResult = arg2;
+      if (hasChildrenResult) {
+        hasChildrenResult = DomHandler.hasChildren(tmp14);
       }
-      let obj = {
-        type: str2.substr(0, 3),
-        id: "",
-        items: elements1.map(function(children) {
-              let elements;
-              let length;
-              let length2;
-              children = children.children;
-              let obj = { media: elements.map(f99399) };
-              let tmp = require;
-              let tmp2 = dependencyMap;
-              elements = testElement.getElementsByTagName("media:content", children);
-              const str = _mod9683.textContent(testElement.getElementsByTagName("guid", children, false, 1));
-              const trimmed = str.trim();
-              if (trimmed) {
-                obj.id = trimmed;
-              }
-              const str2 = tmp(tmp2[1]).textContent(tmp(tmp2[0]).getElementsByTagName("title", children, false, 1));
-              const trimmed1 = str2.trim();
-              if (trimmed1) {
-                obj.title = trimmed1;
-              }
-              const str3 = tmp(tmp2[1]).textContent(tmp(tmp2[0]).getElementsByTagName("link", children, false, 1));
-              const trimmed2 = str3.trim();
-              if (trimmed2) {
-                obj.link = trimmed2;
-              }
-              const str4 = tmp(tmp2[1]).textContent(tmp(tmp2[0]).getElementsByTagName("description", children, false, 1));
-              const trimmed3 = str4.trim();
-              if (trimmed3) {
-                obj.description = trimmed3;
-              }
-              const str5 = tmp(tmp2[1]).textContent(tmp(tmp2[0]).getElementsByTagName("pubDate", children, false, 1));
-              let trimmed4 = str5.trim();
-              if (!trimmed4) {
-                const num = 1;
-                const str7 = tmp(tmp2[1]).textContent(tmp(tmp2[0]).getElementsByTagName("dc:date", children, false, 1));
-                trimmed4 = str7.trim();
-              }
-              if (trimmed4) {
-                const _Date = Date;
-                const self = this;
-                const self2 = this;
-                obj.pubDate = new Date(trimmed4);
-                const date = new Date(trimmed4);
-              }
-              return obj;
-            })
-      };
-      str2 = first.name;
-      let num = 3;
-      const num2 = 0;
-      let str3 = "item";
-      elements1 = testElement.getElementsByTagName("item", first.children);
-      let str4 = "title";
-      let str5 = _mod9683.textContent(testElement.getElementsByTagName("title", children1, false, 1));
-      const trimmed5 = str5.trim();
-      if (trimmed5) {
-        obj.title = trimmed5;
+      if (hasChildrenResult) {
+        hasChildrenResult = tmp14.children.length > 0;
       }
-      let str6 = "link";
-      let str7 = _mod9683.textContent(testElement.getElementsByTagName("link", tmp7, false, 1));
-      const trimmed6 = str7.trim();
-      if (trimmed6) {
-        obj.link = trimmed6;
+      tmp2 = diff;
+      if (!hasChildrenResult) {
+        continue;
+      } else {
+        let arr4 = items3.unshift(0);
+        let arr9 = items2.unshift(tmp14.children);
+        tmp2 = diff;
+        continue;
       }
-      const str9 = _mod9683.textContent(testElement.getElementsByTagName("description", children1, false, 1));
-      const trimmed7 = str9.trim();
-      if (trimmed7) {
-        obj.description = trimmed7;
-      }
-      const str11 = _mod9683.textContent(testElement.getElementsByTagName("lastBuildDate", children1, false, 1));
-      const trimmed8 = str11.trim();
-      if (trimmed8) {
-        let _Date = Date;
-        let self = this;
-        let self2 = this;
-        obj.updated = new Date(trimmed8);
-        const date1 = new Date(trimmed8);
-      }
-      const str13 = _mod9683.textContent(testElement.getElementsByTagName("managingEditor", children1, true, 1));
-      const trimmed9 = str13.trim();
-      tmp20 = obj;
-      if (trimmed9) {
-        obj.author = trimmed9;
-        tmp20 = obj;
-      }
+      continue;
     }
-    tmp4 = tmp20;
   }
-  return tmp4;
+  return items;
+}
+function findOne(fn, children, flag) {
+  let tmp;
+  if (undefined === flag) {
+    flag = true;
+  }
+  let arr = children;
+  if (!Array.isArray(children)) {
+    const items = [children];
+    arr = items;
+  }
+  let num = 0;
+  if (0 < arr.length) {
+    while (true) {
+      tmp = arr[num];
+      let tmp2 = require;
+      if (DomHandler.isTag(tmp)) {
+        if (fn(tmp)) {
+          break;
+        }
+      }
+      if (flag) {
+        if (tmp2(9682).hasChildren(tmp)) {
+          if (tmp.children.length > 0) {
+            let tmp6 = findOne(fn, tmp.children, true);
+            if (tmp6) {
+              return tmp6;
+            }
+          }
+        }
+      }
+      num = num + 1;
+    }
+    return tmp;
+  }
+  return null;
+}
+
+export function filter(arg0, arg1, arg2, arg3) {
+  let flag = arg2;
+  if (undefined === arg2) {
+    flag = true;
+  }
+  let num = arg3;
+  if (undefined === arg3) {
+    num = Infinity;
+  }
+  let tmp2 = arg1;
+  const tmp = find;
+  if (!Array.isArray(arg1)) {
+    const items = [arg1];
+    tmp2 = items;
+  }
+  return tmp(arg0, tmp2, flag, num);
+}
+export { find };
+export function findOneChild(arg0, arr) {
+  return arr.find(arg0);
+}
+export { findOne };
+export function existsOne(arg0, arg1) {
+  const f99480 = (children) => {
+    let isTagResult = DomHandler.isTag(children);
+    if (isTagResult) {
+      isTagResult = closure_0(children);
+    }
+    if (!isTagResult) {
+      let hasChildrenResult = DomHandler.hasChildren(children);
+      if (hasChildrenResult) {
+        children = children.children;
+        const _Array = Array;
+        let obj = children;
+        if (!Array.isArray(children)) {
+          const items = [children];
+          obj = items;
+        }
+        hasChildrenResult = obj.some(f99480);
+      }
+      isTagResult = hasChildrenResult;
+    }
+    return isTagResult;
+  };
+  let closure_0 = arg0;
+  let obj = arg1;
+  if (!Array.isArray(arg1)) {
+    let items = [arg1];
+    obj = items;
+  }
+  return obj.some(f99480);
+}
+export function findAll(fn, arg1) {
+  const items = [];
+  let tmp = arg1;
+  if (!Array.isArray(arg1)) {
+    const items1 = [arg1];
+    tmp = items1;
+  }
+  const items2 = [tmp];
+  const items3 = [0];
+  while (true) {
+    if (items3[0] >= items2[0].length) {
+      if (1 === items2.length) {
+        break;
+      } else {
+        let arr = items2.shift();
+        let arr2 = items3.shift();
+        continue;
+      }
+    } else {
+      let tmp9 = +items3[0];
+      items3[0] = tmp9 + 1;
+      let tmp10 = items2[0][tmp9];
+      let tmp11 = require;
+      let tmp2 = DomHandler.isTag(tmp10) && fn(tmp10);
+      if (tmp2) {
+        let arr3 = items.push(tmp10);
+      }
+      let tmp4 = tmp11(9682).hasChildren(tmp10) && tmp10.children.length > 0;
+      if (!tmp4) {
+        continue;
+      } else {
+        let arr4 = items3.unshift(0);
+        let arr9 = items2.unshift(tmp10.children);
+        continue;
+      }
+      continue;
+    }
+  }
+  return items;
 }

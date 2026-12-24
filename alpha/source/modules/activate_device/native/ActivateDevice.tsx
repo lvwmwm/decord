@@ -1,15 +1,15 @@
-// Module ID: 15781
-// Function ID: 15782
+// Module ID: 15792
+// Function ID: 15793
 // Name: ActivateDevice
-// Dependencies: [32, 19, 17, 21, 5398, 575, 15782, 15784, 12882, 8112, 15785, 6041, 15786, 2032, 15787, 15791, 15792, 6121, 1419, 15793, 7790, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 15793, 15795, 12890, 8114, 15796, 6041, 15797, 2032, 15798, 15802, 15803, 6121, 1419, 15804, 7790, 2]
 // Exports: ActivateDevice
 
-// Module 15781 (ActivateDevice)
+// Module 15792 (ActivateDevice)
 import nativeDefault from "native" /* 575 */;
 import react_nativeDefault from "react-native" /* 2032 */;
-import ConsoleOAuthApplications from "ConsoleOAuthApplications" /* 8112 */;
-import _modDef15785 from "module_15785" /* 15785 */;
-import _modDef15786 from "module_15786" /* 15786 */;
+import ConsoleOAuthApplications from "ConsoleOAuthApplications" /* 8114 */;
+import _modDef15796 from "module_15796" /* 15796 */;
+import _modDef15797 from "module_15797" /* 15797 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -104,14 +104,14 @@ export const ActivateDevice = (onClose) => {
       const userCodeData = first.userCodeData;
       const items = [ConsoleOAuthApplications.ConsoleOAuthApplications.PLAYSTATION_APPLICATION_ID, ConsoleOAuthApplications.ConsoleOAuthApplications.PLAYSTATION_STAGING_APPLICATION_ID];
       if (items.includes(userCodeData.clientId)) {
-        closure_3(_modDef15785);
+        closure_3(_modDef15796);
       } else {
         const scopes = userCodeData.scopes;
         if (scopes.some((item) => {
           const obj = first(first1[11]);
           return obj.isSocialLayerUmbrellaScope(item);
         })) {
-          closure_3(_modDef15786);
+          closure_3(_modDef15797);
         }
       }
     }
@@ -147,7 +147,7 @@ export const ActivateDevice = (onClose) => {
     }
   }
   const obj6 = { style: tmp.background, children: items6 };
-  const obj7 = { source: tmp7Result.makeSource(require("module_15793")), style: tmp.imageStyle };
+  const obj7 = { source: tmp7Result.makeSource(require("module_15804")), style: tmp.imageStyle };
   const tmp23 = require("FastImage");
   tmp7Result = first(first1[18]);
   items6 = [closure_8(tmp23, obj7), ];

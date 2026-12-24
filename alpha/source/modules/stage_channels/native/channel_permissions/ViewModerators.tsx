@@ -1,16 +1,16 @@
-// Module ID: 20154
-// Function ID: 20155
+// Module ID: 20168
+// Function ID: 20169
 // Name: ViewModerators
-// Dependencies: [5, 19, 5311, 5305, 5262, 1071, 8186, 21, 1259, 5834, 20155, 2128, 1509, 504, 6243, 9398, 5257, 2126, 5833, 1114, 8191, 9399, 6115, 1189, 9427, 5924, 7113, 7022, 12426, 2]
+// Dependencies: [5, 19, 5311, 5305, 5262, 1071, 8188, 21, 1259, 5834, 20169, 2128, 1509, 504, 6243, 9401, 5257, 2126, 5833, 1114, 8193, 9402, 6115, 1189, 9430, 5924, 7113, 7022, 12432, 2]
 // Exports: default, openAddModeratorsActionSheet
 
-// Module 20154 (ViewModerators)
+// Module 20168 (ViewModerators)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8186 */;
-import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9427 */;
+import ChannelPermissionsConstants from "ChannelPermissionsConstants" /* 8188 */;
+import ChannelOverwritesItemDefault from "ChannelOverwritesItem" /* 9430 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -211,7 +211,7 @@ export default function ViewModerators(channel) {
                     const _HermesInternal = HermesInternal;
                     ActionSheetActionCreatorsDefault;
                     const obj2 = { channel, canSkip: false };
-                    const tmp8 = asyncRequire(20155, dependencyMap.paths);
+                    const tmp8 = asyncRequire(20169, dependencyMap.paths);
                     openLazy(tmp8, "channel-add-moderators-" + channel.id, obj2);
                   }
                 },
@@ -260,6 +260,6 @@ export function openAddModeratorsActionSheet(channel) {
   const openLazy = ActionSheetActionCreatorsDefault.openLazy;
   ActionSheetActionCreatorsDefault;
   const obj2 = { channel, canSkip: flag };
-  const tmp3 = asyncRequire(20155, dependencyMap.paths);
+  const tmp3 = asyncRequire(20169, dependencyMap.paths);
   openLazy(tmp3, "channel-add-moderators-" + channel.id, obj2);
 }

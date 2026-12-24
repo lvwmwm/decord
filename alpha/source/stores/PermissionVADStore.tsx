@@ -1,9 +1,9 @@
-// Module ID: 16813
-// Function ID: 16814
+// Module ID: 16823
+// Function ID: 16824
 // Name: PermissionVADStore
 // Dependencies: [502, 5250, 2140, 5330, 5594, 5590, 1071, 572, 504, 2]
 
-// Module 16813 (PermissionVADStore)
+// Module 16823 (PermissionVADStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

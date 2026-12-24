@@ -1,10 +1,10 @@
-// Module ID: 13636
-// Function ID: 13637
+// Module ID: 13644
+// Function ID: 13645
 // Name: AppLauncherAutocompleteActionSheet
-// Dependencies: [32, 19, 17, 8476, 5262, 1071, 6895, 21, 12, 11204, 5398, 575, 563, 5834, 13631, 13632, 1114, 38, 7022, 6178, 5925, 1189, 13633, 2]
+// Dependencies: [32, 19, 17, 8478, 5262, 1071, 6895, 21, 12, 11207, 5398, 575, 563, 5834, 13639, 13640, 1114, 38, 7022, 6178, 5925, 1189, 13641, 2]
 // Exports: default
 
-// Module 13636 (AppLauncherAutocompleteActionSheet)
+// Module 13644 (AppLauncherAutocompleteActionSheet)
 import react_native from "react-native" /* 17 */;
 import _modDef38 from "module_38" /* 38 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,11 +16,11 @@ import Text_Text from "Text/Text" /* 5925 */;
 import merged5 from "merged5" /* 6178 */;
 import ApplicationCommandConstants from "ApplicationCommandConstants" /* 6895 */;
 import TableRow from "TableRow" /* 7022 */;
-import executeCommandDefault from "executeCommand" /* 11204 */;
-import AssetRegistryDefault from "AssetRegistry" /* 13633 */;
+import executeCommandDefault from "executeCommand" /* 11207 */;
+import AssetRegistryDefault from "AssetRegistry" /* 13641 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8476 */;
+import ApplicationCommandAutocompleteStore from "ApplicationCommandAutocompleteStore" /* 8478 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import Fragment from "Fragment" /* 21 */;
 import module_12 from "module_12" /* 12 */;

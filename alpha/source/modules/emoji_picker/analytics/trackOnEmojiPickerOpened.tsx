@@ -1,17 +1,17 @@
-// Module ID: 11543
-// Function ID: 11544
+// Module ID: 11546
+// Function ID: 11547
 // Name: trackOnEmojiPickerOpened
-// Dependencies: [19, 6283, 5250, 5302, 1071, 1395, 1230, 11544, 11545, 11546, 5785, 5348, 2]
+// Dependencies: [19, 6283, 5250, 5302, 1071, 1395, 1230, 11547, 11548, 11549, 5785, 5348, 2]
 // Exports: useTrackOnEmojiPickerOpenedForReactions
 
-// Module 11543 (trackOnEmojiPickerOpened)
+// Module 11546 (trackOnEmojiPickerOpened)
 import Constants from "Constants" /* 1071 */;
 import ExpressionPickerConstants from "ExpressionPickerConstants" /* 1230 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
 import EmojiUtilsDefault from "EmojiUtils" /* 5348 */;
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
-import ExpressionPickerSession from "ExpressionPickerSession" /* 11544 */;
-import useTopAndNewlyAddedEmojis from "useTopAndNewlyAddedEmojis" /* 11545 */;
+import ExpressionPickerSession from "ExpressionPickerSession" /* 11547 */;
+import useTopAndNewlyAddedEmojis from "useTopAndNewlyAddedEmojis" /* 11548 */;
 import react from "react" /* 19 */;
 import EmojiStore from "EmojiStore" /* 6283 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -21,7 +21,7 @@ import size from "module_2" /* 2 */;
 let animated;
 
 let tmp6;
-const useEmojiHotrail = tmp6(11546);
+const useEmojiHotrail = tmp6(11549);
 function trackOnEmojiPickerOpened(current) {
   let EXPRESSION_PICKER_OPENED;
   let analyticsObject;

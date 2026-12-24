@@ -1,13 +1,13 @@
-// Module ID: 12944
-// Function ID: 12945
+// Module ID: 12952
+// Function ID: 12953
 // Name: ForumPostTimestamp
-// Dependencies: [19, 12931, 21, 5398, 9313, 5925, 2]
+// Dependencies: [19, 12939, 21, 5398, 9316, 5925, 2]
 // Exports: default
 
-// Module 12944 (ForumPostTimestamp)
+// Module 12952 (ForumPostTimestamp)
 import Fragment from "Fragment" /* 21 */;
-import ForumHooks from "ForumHooks" /* 9313 */;
-import ForumChannelStore from "ForumChannelStore" /* 12931 */;
+import ForumHooks from "ForumHooks" /* 9316 */;
+import ForumChannelStore from "ForumChannelStore" /* 12939 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

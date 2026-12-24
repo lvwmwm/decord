@@ -1,20 +1,20 @@
-// Module ID: 20234
-// Function ID: 20235
+// Module ID: 20248
+// Function ID: 20249
 // Name: RestrictedMessagePreviewActions
-// Dependencies: [19, 17, 5340, 1071, 12186, 21, 5398, 575, 14034, 504, 8194, 10821, 14064, 5598, 5834, 12187, 2128, 8492, 8191, 5939, 1114, 5925, 2]
+// Dependencies: [19, 17, 5340, 1071, 12192, 21, 5398, 575, 14042, 504, 8196, 10824, 14072, 5598, 5834, 12193, 2128, 8494, 8193, 5939, 1114, 5925, 2]
 // Exports: default
 
-// Module 20234 (RestrictedMessagePreviewActions)
+// Module 20248 (RestrictedMessagePreviewActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import UserUtilsDefault from "UserUtils" /* 5598 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8194 */;
-import ReportModals from "ReportModals" /* 8492 */;
-import PeopleUtilsDefault from "PeopleUtils" /* 10821 */;
-import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12186 */;
-import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14064 */;
+import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8196 */;
+import ReportModals from "ReportModals" /* 8494 */;
+import PeopleUtilsDefault from "PeopleUtils" /* 10824 */;
+import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12192 */;
+import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14072 */;
 import react from "react" /* 19 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import Constants from "Constants" /* 1071 */;
@@ -111,7 +111,7 @@ export default function RestrictedMessagePreviewActions(channel) {
   const callback4 = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { userId: user.id, channelId: channel.id };
-    obj.openLazy(asyncRequire(12187, dependencyMap.paths), closure_8, obj2);
+    obj.openLazy(asyncRequire(12193, dependencyMap.paths), closure_8, obj2);
   }, items6);
   const items8 = [message, channel.id];
   const callback5 = react.useCallback(() => {
@@ -182,7 +182,7 @@ export default function RestrictedMessagePreviewActions(channel) {
     tmp18 = null;
     formatResult = null;
   } else if (constants2.PENDING_OUTGOING === stateFromStores) {
-    const obj11 = { size: "sm", variant: "active", text: intl3.string(channel(message[20]).t.xMH6vD), disabled: true, onPress: "Boolean" };
+    const obj11 = { size: "sm", variant: "active", text: intl3.string(channel(message[20]).t.xMH6vD), disabled: true, onPress: "Array" };
     const Button3 = tmp2(tmp3[19]).Button;
     intl3 = tmp2(tmp3[20]).intl;
     tmp19 = closure_9(Button3, obj11);

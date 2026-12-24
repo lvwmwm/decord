@@ -1,15 +1,16 @@
-// Module ID: 13646
-// Function ID: 13647
+// Module ID: 13654
+// Function ID: 13655
 // Name: AppLauncherRoleListActionSheet
-// Dependencies: [32, 19, 7796, 5306, 5305, 1071, 21, 13644, 9428, 504, 7797, 7022, 5925, 6979, 6797, 5834, 13631, 13632, 2]
+// Dependencies: [32, 19, 7796, 5306, 5305, 1071, 21, 7883, 13652, 9431, 504, 7797, 7022, 5925, 6979, 6797, 5834, 13639, 13640, 2]
 // Exports: default
 
-// Module 13646 (AppLauncherRoleListActionSheet)
+// Module 13654 (AppLauncherRoleListActionSheet)
 import Constants from "Constants" /* 1071 */;
 import GuildRoleRecord from "GuildRoleRecord" /* 5306 */;
 import GuildRoleMemberActionCreatorsAll from "GuildRoleMemberActionCreators" /* 7797 */;
-import ShieldUserIcon2 from "ShieldUserIcon" /* 9428 */;
-import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13644 */;
+import getIconColorOnRoleColor from "getIconColorOnRoleColor" /* 7883 */;
+import ShieldUserIcon from "ShieldUserIcon" /* 9431 */;
+import AppLauncherOptionIconDefault from "AppLauncherOptionIcon" /* 13652 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildRoleMemberCountStore from "GuildRoleMemberCountStore" /* 7796 */;
@@ -24,14 +25,21 @@ let unpackModuleId;
 class RoleIcon {
   constructor(role) {
     role = role.role;
-    let str = "interactive-text-default";
-    const tmp3 = AppLauncherOptionIconDefault;
-    const ShieldUserIcon = ShieldUserIcon2.ShieldUserIcon;
-    if (null != role) {
-      str = "white";
+    let colorString;
+    if (role != null) {
+      colorString = role.colorString;
     }
-    const obj2 = { icon: authStore(ShieldUserIcon, { size: "sm", color: str }), wrapperStyle: {} };
-    return authStore(tmp3, obj2);
+    if (colorString == null) {
+      colorString = DEFAULT_ROLE_COLOR_HEX;
+    }
+    let str = "interactive-text-default";
+    if (null != role) {
+      const obj2 = getIconColorOnRoleColor;
+      str = obj2.getIconColorOnRoleColor(colorString);
+    }
+    const obj3 = { icon: authStore(ShieldUserIcon.ShieldUserIcon, { size: "sm", color: str }), wrapperStyle: {} };
+    const tmp5 = AppLauncherOptionIconDefault;
+    return authStore(tmp5, obj3);
   }
 }
 class RoleRow {
@@ -107,7 +115,7 @@ export default function AppLauncherRoleListActionSheet(channel) {
     const str = closure_1_3;
     if (!tmp) {
       const str2 = id.name;
-      const tmp4 = onActionSheetDismiss(first[14]);
+      const tmp4 = onActionSheetDismiss(first[15]);
       const trimmed = str.trim();
       tmp = tmp4(trimmed, str2.toLowerCase());
     }
@@ -129,7 +137,7 @@ export default function AppLauncherRoleListActionSheet(channel) {
   items2[0] = closure_10(require("AppLauncherList").AppLauncherListSearchBar, obj3);
   const tmp7 = closure_11;
   if (0 === length) {
-    tmp8Result = tmp8(tmp4(tmp5[17]).AppLauncherListEmptyState, {});
+    tmp8Result = tmp8(tmp4(tmp5[18]).AppLauncherListEmptyState, {});
   } else {
     const obj4 = {
       ref,
@@ -143,7 +151,7 @@ export default function AppLauncherRoleListActionSheet(channel) {
             onPress() {
               const obj = { role: item };
               require(obj);
-              const obj2 = closure_1_1(first[15]);
+              const obj2 = closure_1_1(first[16]);
               obj2.hideActionSheet(closure_1_12);
               onActionSheetDismiss();
             },
@@ -153,7 +161,7 @@ export default function AppLauncherRoleListActionSheet(channel) {
           return closure_1_10(RoleRow, obj);
         }
     };
-    tmp8Result = tmp8(tmp4(tmp5[17]).AppLauncherList, obj4);
+    tmp8Result = tmp8(tmp4(tmp5[18]).AppLauncherList, obj4);
   }
   items2[1] = tmp8Result;
   return tmp7(AppLauncherCommandOptionActionSheet, obj2);

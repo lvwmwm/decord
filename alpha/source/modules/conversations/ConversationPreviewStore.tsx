@@ -1,14 +1,14 @@
-// Module ID: 20702
-// Function ID: 20703
+// Module ID: 16100
+// Function ID: 16101
 // Name: ConversationPreviewStore
-// Dependencies: [12340, 8612, 5971, 1460, 572, 2]
+// Dependencies: [12346, 8614, 5971, 1460, 572, 2]
 
-// Module 20702 (ConversationPreviewStore)
+// Module 16100 (ConversationPreviewStore)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import LRUCacheDefault from "LRUCache" /* 1460 */;
 import ConversationConstants from "ConversationConstants" /* 5971 */;
-import ConversationConsumerStore from "ConversationConsumerStore" /* 12340 */;
-import ConversationStore from "ConversationStore" /* 8612 */;
+import ConversationConsumerStore from "ConversationConsumerStore" /* 12346 */;
+import ConversationStore from "ConversationStore" /* 8614 */;
 import size from "module_2" /* 2 */;
 
 function removeMissingConversations() {
@@ -30,6 +30,9 @@ function removeMissingConversations() {
     continue;
   }
   return flag;
+}
+function resetState() {
+  navigation.reset();
 }
 let obj = { max: ConversationConstants.MAX_PREVIEW_CONVERSATIONS };
 let tmp3 = new LRUCacheDefault(obj);
@@ -59,9 +62,8 @@ const obj2 = {
   CONVERSATION_FETCH_FAILURE: removeMissingConversations,
   CHANNEL_DELETE: removeMissingConversations,
   GUILD_DELETE: removeMissingConversations,
-  LOGOUT: function handleLogout() {
-    navigation.reset();
-  }
+  CONNECTION_OPEN: resetState,
+  LOGOUT: resetState
 };
 const conversationPreviewStore = new ConversationPreviewStore(DispatcherDefault, obj2);
 let result = size.fileFinishedImporting("modules/conversations/ConversationPreviewStore.tsx");

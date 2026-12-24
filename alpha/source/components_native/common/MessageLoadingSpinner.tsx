@@ -1,10 +1,10 @@
-// Module ID: 14683
-// Function ID: 14684
+// Module ID: 14692
+// Function ID: 14693
 // Name: MessageLoadingSpinner
 // Dependencies: [19, 17, 21, 1383, 5916, 575, 6867, 2]
 // Exports: default
 
-// Module 14683 (MessageLoadingSpinner)
+// Module 14692 (MessageLoadingSpinner)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

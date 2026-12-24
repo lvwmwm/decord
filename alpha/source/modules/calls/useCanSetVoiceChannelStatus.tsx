@@ -1,10 +1,10 @@
-// Module ID: 19227
-// Function ID: 19228
+// Module ID: 19239
+// Function ID: 19240
 // Name: useCanSetVoiceChannelStatus
 // Dependencies: [5330, 1082, 5335, 504, 2]
 // Exports: _canSetVoiceChannelStatus, canSetVoiceChannelStatus, default
 
-// Module 19227 (useCanSetVoiceChannelStatus)
+// Module 19239 (useCanSetVoiceChannelStatus)
 import Constants from "Constants" /* 1082 */;
 import PermissionStore_mod from "PermissionStore" /* 5330 */;
 import size from "module_2" /* 2 */;

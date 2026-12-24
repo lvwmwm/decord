@@ -1,13 +1,13 @@
-// Module ID: 20528
-// Function ID: 20529
+// Module ID: 20542
+// Function ID: 20543
 // Name: GameTagChiplet
-// Dependencies: [19, 21, 5398, 9597, 9606, 9575, 6121, 2]
+// Dependencies: [19, 21, 5398, 9600, 9609, 9578, 6121, 2]
 
-// Module 20528 (GameTagChiplet)
+// Module 20542 (GameTagChiplet)
 import Fragment from "Fragment" /* 21 */;
-import GuildTag from "GuildTag" /* 9575 */;
-import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9597 */;
-import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9606 */;
+import GuildTag from "GuildTag" /* 9578 */;
+import useOpenGameProfileModalDefault from "useOpenGameProfileModal" /* 9600 */;
+import GameProfileAnalyticUtils from "GameProfileAnalyticUtils" /* 9609 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

@@ -1,8 +1,8 @@
-// Module ID: 20899
-// Function ID: 20900
+// Module ID: 20913
+// Function ID: 20914
 // Dependencies: [2]
 
-// Module 20899
+// Module 20913
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/guild_settings/overview/asset_gradient-3x.png.js");

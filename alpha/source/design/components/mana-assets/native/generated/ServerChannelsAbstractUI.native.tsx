@@ -1,14 +1,14 @@
-// Module ID: 9328
-// Function ID: 9329
+// Module ID: 9331
+// Function ID: 9332
 // Name: ServerChannelsAbstractUI
-// Dependencies: [19, 21, 9329, 9330, 9331, 7122, 6121, 2]
+// Dependencies: [19, 21, 9332, 9333, 9334, 7122, 6121, 2]
 
-// Module 9328 (ServerChannelsAbstractUI)
+// Module 9331 (ServerChannelsAbstractUI)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7122 */;
-import _modDef9329 from "module_9329" /* 9329 */;
-import _modDef9330 from "module_9330" /* 9330 */;
-import _modDef9331 from "module_9331" /* 9331 */;
+import _modDef9332 from "module_9332" /* 9332 */;
+import _modDef9333 from "module_9333" /* 9333 */;
+import _modDef9334 from "module_9334" /* 9334 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class ServerChannelsAbstractUI {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef9329 };
+let obj2 = { uri: _modDef9332 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef9330 };
+let obj3 = { uri: _modDef9333 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef9331 };
+obj[3] = { uri: _modDef9334 };
 ServerChannelsAbstractUI.asset = { kind: "illustration", width: 288, height: 162 };
-({ uri: _modDef9331 });
+({ uri: _modDef9334 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/ServerChannelsAbstractUI.native.tsx");
 

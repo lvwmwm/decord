@@ -1,9 +1,9 @@
-// Module ID: 8191
-// Function ID: 8192
+// Module ID: 8193
+// Function ID: 8194
 // Name: ChannelActionCreators
-// Dependencies: [32, 5, 8192, 5253, 5250, 5577, 1071, 8193, 1289, 5764, 5777, 6802, 5544, 5965, 6239, 572, 8158, 1259, 1100, 5405, 1114, 8203, 5968, 6155, 2]
+// Dependencies: [32, 5, 8194, 5253, 5250, 5577, 1071, 8195, 1289, 5764, 5777, 6802, 5544, 5965, 6239, 572, 8160, 1259, 1100, 5405, 1114, 8205, 5968, 6155, 2]
 
-// Module 8191 (ChannelActionCreators)
+// Module 8193 (ChannelActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl2 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -14,10 +14,10 @@ import RootNavigationRef from "RootNavigationRef" /* 5544 */;
 import QualtricsActionCreatorsDefault from "QualtricsActionCreators" /* 5764 */;
 import preloadChannelDefault from "preloadChannel" /* 5968 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
-import isChangelogChannelDefault from "isChangelogChannel" /* 8158 */;
+import isChangelogChannelDefault from "isChangelogChannel" /* 8160 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ChangelogStore from "ChangelogStore" /* 8192 */;
+import ChangelogStore from "ChangelogStore" /* 8194 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
 import Constants from "Constants" /* 1071 */;
@@ -492,7 +492,7 @@ let obj = {
     if (flag3 == null) {
       flag3 = false;
     }
-    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "JSON" }, silent: flag2 };
+    const obj2 = { type: "CHANNEL_DELETE", channel: { id, guild_id: "t", parent_id: "AnalyticEvents" }, silent: flag2 };
     const tmpResult2 = DispatcherDefault;
     tmpResult2.dispatch(obj2);
     if (flag) {

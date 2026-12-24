@@ -1,8 +1,8 @@
-// Module ID: 14803
-// Function ID: 14804
+// Module ID: 14813
+// Function ID: 14814
 // Dependencies: [2]
 
-// Module 14803
+// Module 14813
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/MicrophoneSpotIllustration-3x.png.js");

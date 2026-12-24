@@ -1,14 +1,14 @@
-// Module ID: 12650
-// Function ID: 12651
+// Module ID: 12656
+// Function ID: 12657
 // Name: ChatPlusIcon
-// Dependencies: [19, 21, 575, 6120, 12651, 2]
+// Dependencies: [19, 21, 575, 6120, 12657, 2]
 // Exports: ChatPlusIcon
 
-// Module 12650 (ChatPlusIcon)
+// Module 12656 (ChatPlusIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6120 */;
-import AssetRegistry from "AssetRegistry" /* 12651 */;
+import AssetRegistry from "AssetRegistry" /* 12657 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

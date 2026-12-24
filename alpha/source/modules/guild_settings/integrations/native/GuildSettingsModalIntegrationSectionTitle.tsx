@@ -1,10 +1,10 @@
-// Module ID: 21039
-// Function ID: 21040
+// Module ID: 21053
+// Function ID: 21054
 // Name: GuildSettingsModalIntegrationSectionTitle
 // Dependencies: [19, 21, 5398, 575, 5924, 5925, 2]
 // Exports: default
 
-// Module 21039 (GuildSettingsModalIntegrationSectionTitle)
+// Module 21053 (GuildSettingsModalIntegrationSectionTitle)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;
 import Text_Text from "Text/Text" /* 5925 */;

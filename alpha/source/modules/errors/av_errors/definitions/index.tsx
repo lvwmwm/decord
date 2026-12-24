@@ -1,27 +1,27 @@
-// Module ID: 21391
-// Function ID: 21392
+// Module ID: 21405
+// Function ID: 21406
 // Name: ErrorDefinitions
-// Dependencies: [5811, 21392, 21394, 21395, 21397, 21398, 21399, 21400, 21401, 21402, 21403, 21404, 21405, 21406, 21407, 21408, 21409, 21410, 2]
+// Dependencies: [5811, 21406, 21408, 21409, 21411, 21412, 21413, 21414, 21415, 21416, 21417, 21418, 21419, 21420, 21421, 21422, 21423, 21424, 2]
 
-// Module 21391 (ErrorDefinitions)
+// Module 21405 (ErrorDefinitions)
 import AVError from "AVError" /* 5811 */;
-import AVErrorNoAudioInputDetected from "AVErrorNoAudioInputDetected" /* 21392 */;
-import AVErrorNoInputDevices from "AVErrorNoInputDevices" /* 21394 */;
-import AVErrorStreamViewLowFPS from "AVErrorStreamViewLowFPS" /* 21395 */;
-import AVErrorStreamViewHighPacketLoss from "AVErrorStreamViewHighPacketLoss" /* 21397 */;
-import AVErrorStreamSendHighPacketLoss from "AVErrorStreamSendHighPacketLoss" /* 21398 */;
-import AVErrorStreamSendLowFPS from "AVErrorStreamSendLowFPS" /* 21399 */;
-import AVErrorStreamBadNetworkQuality from "AVErrorStreamBadNetworkQuality" /* 21400 */;
-import AVErrorStreamSoundshareFailed from "AVErrorStreamSoundshareFailed" /* 21401 */;
-import AVErrorStreamFailedToStart from "AVErrorStreamFailedToStart" /* 21402 */;
-import AVErrorStreamReconnecting from "AVErrorStreamReconnecting" /* 21403 */;
-import AVErrorScreenshareOSError from "AVErrorScreenshareOSError" /* 21404 */;
-import AVErrorAudioCaptureSampleRateMismatch from "AVErrorAudioCaptureSampleRateMismatch" /* 21405 */;
-import AVErrorVideoStreamSenderReadyTimeout from "AVErrorVideoStreamSenderReadyTimeout" /* 21406 */;
-import AVErrorVideoStreamReceiverReadyTimeout from "AVErrorVideoStreamReceiverReadyTimeout" /* 21407 */;
-import AVErrorVideoStreamSenderReadyTimeoutNoStream from "AVErrorVideoStreamSenderReadyTimeoutNoStream" /* 21408 */;
-import AVErrorVideoStreamReceiverReadyTimeoutNoStream from "AVErrorVideoStreamReceiverReadyTimeoutNoStream" /* 21409 */;
-import AVErrorCameraSendLowFPS from "AVErrorCameraSendLowFPS" /* 21410 */;
+import AVErrorNoAudioInputDetected from "AVErrorNoAudioInputDetected" /* 21406 */;
+import AVErrorNoInputDevices from "AVErrorNoInputDevices" /* 21408 */;
+import AVErrorStreamViewLowFPS from "AVErrorStreamViewLowFPS" /* 21409 */;
+import AVErrorStreamViewHighPacketLoss from "AVErrorStreamViewHighPacketLoss" /* 21411 */;
+import AVErrorStreamSendHighPacketLoss from "AVErrorStreamSendHighPacketLoss" /* 21412 */;
+import AVErrorStreamSendLowFPS from "AVErrorStreamSendLowFPS" /* 21413 */;
+import AVErrorStreamBadNetworkQuality from "AVErrorStreamBadNetworkQuality" /* 21414 */;
+import AVErrorStreamSoundshareFailed from "AVErrorStreamSoundshareFailed" /* 21415 */;
+import AVErrorStreamFailedToStart from "AVErrorStreamFailedToStart" /* 21416 */;
+import AVErrorStreamReconnecting from "AVErrorStreamReconnecting" /* 21417 */;
+import AVErrorScreenshareOSError from "AVErrorScreenshareOSError" /* 21418 */;
+import AVErrorAudioCaptureSampleRateMismatch from "AVErrorAudioCaptureSampleRateMismatch" /* 21419 */;
+import AVErrorVideoStreamSenderReadyTimeout from "AVErrorVideoStreamSenderReadyTimeout" /* 21420 */;
+import AVErrorVideoStreamReceiverReadyTimeout from "AVErrorVideoStreamReceiverReadyTimeout" /* 21421 */;
+import AVErrorVideoStreamSenderReadyTimeoutNoStream from "AVErrorVideoStreamSenderReadyTimeoutNoStream" /* 21422 */;
+import AVErrorVideoStreamReceiverReadyTimeoutNoStream from "AVErrorVideoStreamReceiverReadyTimeoutNoStream" /* 21423 */;
+import AVErrorCameraSendLowFPS from "AVErrorCameraSendLowFPS" /* 21424 */;
 import size from "module_2" /* 2 */;
 
 const obj = {};

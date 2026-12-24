@@ -1,9 +1,9 @@
-// Module ID: 19300
-// Function ID: 19301
+// Module ID: 19313
+// Function ID: 19314
 // Name: MentionActionCreators
 // Dependencies: [1071, 572, 1289, 2]
 
-// Module 19300 (MentionActionCreators)
+// Module 19313 (MentionActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
 import Constants from "Constants" /* 1071 */;

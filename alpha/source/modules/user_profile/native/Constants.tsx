@@ -1,9 +1,9 @@
-// Module ID: 7886
-// Function ID: 7887
+// Module ID: 7887
+// Function ID: 7888
 // Name: Constants
 // Dependencies: [1189, 7154, 2]
 
-// Module 7886 (Constants)
+// Module 7887 (Constants)
 import native from "native" /* 1189 */;
 import IconSize from "IconSize" /* 7154 */;
 import size from "module_2" /* 2 */;

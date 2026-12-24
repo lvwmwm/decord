@@ -1,29 +1,29 @@
-// Module ID: 9895
-// Function ID: 9896
+// Module ID: 9898
+// Function ID: 9899
 // Name: QuestStore
-// Dependencies: [32, 9896, 9897, 6271, 12, 6279, 9900, 9901, 9902, 1245, 6274, 9903, 9904, 9912, 504, 572, 2]
+// Dependencies: [32, 9899, 9900, 6271, 12, 6279, 9903, 9904, 9905, 1245, 6274, 9906, 9907, 9915, 504, 572, 2]
 
-// Module 9895 (QuestStore)
+// Module 9898 (QuestStore)
 import _mod12 from "module_12" /* 12 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import QuestConstants from "QuestConstants" /* 6271 */;
-import QuestRewardTypes from "QuestRewardTypes" /* 9900 */;
-import QuestUserStatusUtils from "QuestUserStatusUtils" /* 9901 */;
-import getQuestLogger from "getQuestLogger" /* 9903 */;
-import QuestServerUtils from "QuestServerUtils" /* 9904 */;
-import AdDecisionUtils from "AdDecisionUtils" /* 9912 */;
+import QuestRewardTypes from "QuestRewardTypes" /* 9903 */;
+import QuestUserStatusUtils from "QuestUserStatusUtils" /* 9904 */;
+import getQuestLogger from "getQuestLogger" /* 9906 */;
+import QuestServerUtils from "QuestServerUtils" /* 9907 */;
+import AdDecisionUtils from "AdDecisionUtils" /* 9915 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
-import ConsoleQuestUIStore from "ConsoleQuestUIStore" /* 9896 */;
-import VideoQuestUIStore from "VideoQuestUIStore" /* 9897 */;
+import ConsoleQuestUIStore from "ConsoleQuestUIStore" /* 9899 */;
+import VideoQuestUIStore from "VideoQuestUIStore" /* 9900 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c0, c10, c11, c27, c3, c4, c5, closure_25, map2, set, set2;
+let _require, c0, c10, c11, c27, c3, c4, c5, closure_25, map2, map3, set, set2;
 
 let tmp;
-const QuestExpirationUtils = tmp(9902);
+const QuestExpirationUtils = tmp(9905);
 function initializeState() {
   c3 = false;
   c4 = false;
@@ -419,7 +419,7 @@ let obj = {
       const self4 = this;
       const id = tmp3.id;
       set = new Map(closure_25).set;
-      const tmp22Result = tmp22(9902);
+      const tmp22Result = tmp22(9905);
       closure_25 = set(id, tmp22Result.isQuestExpired(tmp3));
       if (null != c34) {
         const _clearTimeout = clearTimeout;
@@ -486,11 +486,11 @@ let obj = {
       set = map1.set;
       let id = nextResult.id;
       let tmp15 = mapped;
-      let obj3 = mapped(9902);
+      let obj3 = mapped(9905);
       let result1 = set(id, obj3.isQuestExpired(nextResult));
       let targetedContent = nextResult.targetedContent;
       if (targetedContent.includes(mapped(6274).QuestContent.QUEST_BAR)) {
-        let tmp15Result = tmp15(9903);
+        let tmp15Result = tmp15(9906);
         let obj4 = { location: QuestsExperimentLocations.QUESTS_STORE };
         let questLogger = tmp15Result.getQuestLogger(obj4);
         let _HermesInternal2 = HermesInternal;
@@ -516,7 +516,7 @@ let obj = {
         let result3 = map.set(tmp28.id, tmp28);
         set2 = map1.set;
         let id2 = tmp28.id;
-        let obj8 = mapped(9902);
+        let obj8 = mapped(9905);
         let set2Result = set2(id2, obj8.isQuestExpired(tmp28));
       }
       continue;
@@ -610,7 +610,7 @@ let obj = {
           map2 = new Map(closure_25);
           closure_25 = map2;
           set = map2.set;
-          let tmp34Result = tmp34(9902);
+          let tmp34Result = tmp34(9905);
           let result4 = set(tmp10, tmp34Result.isQuestExpired(result2));
         }
       }
@@ -915,7 +915,7 @@ let obj = {
               const _Map3 = Map;
               const self5 = this;
               const self6 = this;
-              const map3 = new Map(map1);
+              map3 = new Map(map1);
               map1 = map3;
               set = map3.set;
               const obj4 = {};
@@ -1158,7 +1158,7 @@ let obj = {
       const _Map3 = Map;
       const self5 = this;
       const self6 = this;
-      const map3 = new Map(map);
+      map3 = new Map(map);
       map = map3;
       map3.delete(previewQuestUserStatus.questId);
       const state = VideoQuestUIStore.getState();

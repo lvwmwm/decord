@@ -1,10 +1,10 @@
-// Module ID: 13038
-// Function ID: 13039
+// Module ID: 13046
+// Function ID: 13047
 // Name: ClassificationDetail
-// Dependencies: [19, 17, 2199, 8239, 8213, 1071, 21, 5398, 575, 5925, 8214, 1114, 504, 3815, 13039, 6113, 11332, 7022, 5939, 13040, 13042, 1259, 13043, 6161, 6166, 13044, 7790, 13049, 8212, 2]
+// Dependencies: [19, 17, 2199, 8241, 8215, 1071, 21, 5398, 575, 5925, 8216, 1114, 504, 3815, 13047, 6113, 11335, 7022, 5939, 13048, 13050, 1259, 13051, 6161, 6166, 13052, 7790, 13057, 8214, 2]
 // Exports: default
 
-// Module 13038 (ClassificationDetail)
+// Module 13046 (ClassificationDetail)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
@@ -16,15 +16,15 @@ import LinkingDefault from "Linking" /* 6113 */;
 import MonitoringAgentDefault from "MonitoringAgent" /* 6161 */;
 import MetricEvents from "MetricEvents" /* 6166 */;
 import TableRow2 from "TableRow" /* 7022 */;
-import SafetyHubModels from "SafetyHubModels" /* 8214 */;
-import TouchableHitBoxDefault from "TouchableHitBox" /* 13039 */;
-import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 13043 */;
-import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 13044 */;
+import SafetyHubModels from "SafetyHubModels" /* 8216 */;
+import TouchableHitBoxDefault from "TouchableHitBox" /* 13047 */;
+import AutomatedUnderageAppealModalActionCreatorsDefault from "AutomatedUnderageAppealModalActionCreators" /* 13051 */;
+import AppealIngestionModalActionCreatorsDefault from "AppealIngestionModalActionCreators" /* 13052 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import SafetyHubStore from "SafetyHubStore" /* 8239 */;
-import SafetyHubConstants from "SafetyHubConstants" /* 8213 */;
+import SafetyHubStore from "SafetyHubStore" /* 8241 */;
+import SafetyHubConstants from "SafetyHubConstants" /* 8215 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -287,7 +287,7 @@ function ClassificationPolicyCard(policyExplainerLink) {
   const obj3 = { style: tmp.classificationPolicyCardIcon, children: closure_13(ShieldIcon, obj4) };
   obj4 = { size: "sm", color: nativeDefault.colors.TEXT_LINK };
   tmp2 = TouchableHitBoxDefault;
-  ShieldIcon = policyExplainerLink(11332).ShieldIcon;
+  ShieldIcon = policyExplainerLink(11335).ShieldIcon;
   items = [closure_13(closure_4, obj3), ];
   const obj5 = { style: tmp.classificationPolicyCardContent, children: closure_13(Text, obj6) };
   obj6 = { variant: "heading-sm/semibold", color: "mobile-text-heading-primary", children: intl.format(policyExplainerLink(1114).t.zxUdpj, { classificationDescription: classificationTypeText }) };

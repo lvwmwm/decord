@@ -1,23 +1,23 @@
-// Module ID: 19967
-// Function ID: 19968
+// Module ID: 19981
+// Function ID: 19982
 // Name: SearchMediaImage
-// Dependencies: [32, 19, 17, 5250, 8479, 1071, 21, 5398, 6214, 5405, 8849, 11946, 6971, 5911, 504, 9115, 1502, 12942, 1383, 6121, 1114, 9718, 11438, 1410, 6096, 9109, 9648, 11471, 2]
+// Dependencies: [32, 19, 17, 5250, 8481, 1071, 21, 5398, 6214, 5405, 8851, 11949, 6971, 5911, 504, 9117, 1502, 12950, 1383, 6121, 1114, 9721, 11441, 1410, 6096, 9111, 9651, 11474, 2]
 // Exports: SearchAttachmentMediaImage, SearchComponentMediaImage, SearchEmbedMediaImage, SearchFileMediaImage, SearchSoundMediaImage
 
-// Module 19967 (SearchMediaImage)
+// Module 19981 (SearchMediaImage)
 import Constants from "Constants" /* 1071 */;
 import ImageWarningIcon from "ImageWarningIcon" /* 6971 */;
-import ObscureMediaModels from "ObscureMediaModels" /* 8849 */;
-import MediaSourceUtil from "MediaSourceUtil" /* 9109 */;
-import CirclePlayIcon from "CirclePlayIcon" /* 9648 */;
-import AttachmentPreview from "AttachmentPreview" /* 11471 */;
-import generated_SpoilerIcon from "generated/SpoilerIcon" /* 11946 */;
-import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12942 */;
+import ObscureMediaModels from "ObscureMediaModels" /* 8851 */;
+import MediaSourceUtil from "MediaSourceUtil" /* 9111 */;
+import CirclePlayIcon from "CirclePlayIcon" /* 9651 */;
+import AttachmentPreview from "AttachmentPreview" /* 11474 */;
+import generated_SpoilerIcon from "generated/SpoilerIcon" /* 11949 */;
+import MessageAttachmentUtils from "MessageAttachmentUtils" /* 12950 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import SearchMessageStore from "SearchMessageStore" /* 8479 */;
+import SearchMessageStore from "SearchMessageStore" /* 8481 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;
@@ -194,7 +194,7 @@ export function SearchAttachmentMediaImage(attachment) {
   const authorId = attachment.authorId;
   const merged = Object.assign(attachment, Object.assign({ attachment: 0, channelId: 0, authorId: 0 }));
   dependencyMap = undefined;
-  let obj = attachment(11438);
+  let obj = attachment(11441);
   const enabledHarmTypesBitmaskForChannelAndAuthorId = obj.useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, authorId);
   let num = attachment.flags;
   const hasFlag = attachment(1410).hasFlag;
@@ -214,7 +214,7 @@ export function SearchAttachmentMediaImage(attachment) {
     return obj.getObscureReasonForAttachment(attachment, enabledHarmTypesBitmaskForChannelAndAuthorId, c2);
   }, items);
   const obj2 = { channelId, obscureReason: memo, mediaUrl: attachmentUrl };
-  const tmp2Result2 = attachment(9109);
+  const tmp2Result2 = attachment(9111);
   attachmentUrl = tmp2Result2.getAttachmentUrl(attachment);
   const merged1 = Object.assign(merged);
   ({ height: obj4.mediaHeight, width: obj4.mediaWidth } = attachment);
@@ -227,7 +227,7 @@ export function SearchEmbedMediaImage(embed) {
   const authorId = embed.authorId;
   const merged = Object.assign(embed, Object.assign({ embed: 0, sources: 0, messageId: 0, channelId: 0, authorId: 0 }));
   let tmp2 = embed;
-  let obj = embed(11438);
+  let obj = embed(11441);
   let closure_3 = obj.useEnabledHarmTypesBitmaskForChannelAndAuthorId(channelId, authorId);
   const obj2 = embed(6096);
   let closure_4 = obj2.useIsChannelSpoilerGated(ChannelStore.getChannel(channelId));
@@ -249,8 +249,8 @@ export function SearchEmbedMediaImage(embed) {
       if (flag2 == null) {
         flag2 = false;
       }
-      const getObscureReasonForEmbed = tmp2(12942).getObscureReasonForEmbed;
-      const tmp2Result = tmp2(12942);
+      const getObscureReasonForEmbed = tmp2(12950).getObscureReasonForEmbed;
+      const tmp2Result = tmp2(12950);
       if (!flag2) {
         flag2 = closure_4;
       }
@@ -265,7 +265,7 @@ export function SearchEmbedMediaImage(embed) {
   }
   let embedUrl = null;
   if (null != video) {
-    let tmp2Result = tmp2(9109);
+    let tmp2Result = tmp2(9111);
     const obj4 = { proxyURL: null, url: null };
     ({ proxyURL: obj5.proxyURL, url: obj5.url } = video);
     embedUrl = tmp2Result.getEmbedUrl(obj4);

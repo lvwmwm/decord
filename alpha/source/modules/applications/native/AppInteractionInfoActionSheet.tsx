@@ -1,16 +1,16 @@
-// Module ID: 12587
-// Function ID: 12588
+// Module ID: 12593
+// Function ID: 12594
 // Name: AppInteractionInfoActionSheet
-// Dependencies: [19, 1411, 5262, 1392, 21, 5398, 575, 7817, 1114, 7031, 7054, 8070, 504, 8035, 7022, 6873, 1189, 5977, 7818, 7113, 2]
+// Dependencies: [19, 1411, 5262, 1392, 21, 5398, 575, 7817, 1114, 7031, 7054, 8072, 504, 8037, 7022, 6873, 1189, 5977, 7818, 7113, 2]
 // Exports: default
 
-// Module 12587 (AppInteractionInfoActionSheet)
+// Module 12593 (AppInteractionInfoActionSheet)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
 import ArrowLargeLeftIcon from "ArrowLargeLeftIcon" /* 7054 */;
 import BottomSheetTitleHeader2 from "BottomSheetTitleHeader" /* 7817 */;
-import UserActionCreators from "UserActionCreators" /* 8035 */;
+import UserActionCreators from "UserActionCreators" /* 8037 */;
 import react_mod from "react" /* 19 */;
 import UserRecord from "UserRecord" /* 1411 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -80,13 +80,13 @@ export default function AppInteractionInfoActionSheet(message) {
   }, items);
   if (interactionMetadata != null) {
     const tmp4 = message;
-    tmp3 = interactionMetadata.authorizing_integration_owners[message(undefined, 8070).ApplicationIntegrationType.USER_INSTALL];
+    tmp3 = interactionMetadata.authorizing_integration_owners[message(undefined, 8072).ApplicationIntegrationType.USER_INSTALL];
   }
   dependencyMap = tmp3;
   const interactionMetadata2 = message.interactionMetadata;
   let tmp6;
   if (interactionMetadata2 != null) {
-    tmp6 = interactionMetadata2.authorizing_integration_owners[message(undefined, 8070).ApplicationIntegrationType.GUILD_INSTALL];
+    tmp6 = interactionMetadata2.authorizing_integration_owners[message(undefined, 8072).ApplicationIntegrationType.GUILD_INSTALL];
   }
   react = tmp6;
   const interactionMetadata3 = message.interactionMetadata;
