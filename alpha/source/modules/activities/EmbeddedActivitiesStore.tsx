@@ -1,7 +1,7 @@
 // Module ID: 5249
 // Function ID: 5250
 // Name: EmbeddedActivitiesStore
-// Dependencies: [32, 502, 5250, 5302, 1392, 2153, 5582, 1071, 10133, 10134, 5320, 5583, 16467, 1109, 11223, 572, 11234, 11206, 1383, 2126, 504, 2]
+// Dependencies: [32, 502, 5250, 5302, 1392, 2153, 5582, 1071, 10133, 10134, 5320, 5583, 16468, 1109, 11223, 572, 11234, 11206, 1383, 2126, 504, 2]
 
 // Module 5249 (EmbeddedActivitiesStore)
 import get_initializedDefault from "get initialized" /* 504 */;
@@ -28,7 +28,7 @@ let embeddedActivitiesForLocationIncludingHidden, importDefault, set3;
 let c10;
 let c9;
 let set1;
-const f91042 = (item) => {
+const f91055 = (item) => {
   closure_1_33(item);
 };
 function participantFromServer(userId) {
@@ -749,7 +749,7 @@ const obj2 = {
     let item = guilds.forEach((activity_instances) => {
       activity_instances = activity_instances.activity_instances;
       if (activity_instances != null) {
-        const item = activity_instances.forEach(f91042);
+        const item = activity_instances.forEach(f91055);
       }
     });
     id = AuthenticationStore.getId();
@@ -779,7 +779,7 @@ const obj2 = {
   GUILD_CREATE: function handleGuildCreate(guild) {
     const activity_instances = guild.guild.activity_instances;
     if (activity_instances != null) {
-      const item = activity_instances.forEach(f91042);
+      const item = activity_instances.forEach(f91055);
     }
   },
   CHANNEL_DELETE: function handleChannelDelete(channel) {

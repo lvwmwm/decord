@@ -32,7 +32,7 @@ const _mod739 = tmp2(739);
 const DEFAULT_TRANSPORT_BUFFER_SIZE = tmp2(742);
 const _INTERNAL_captureLog = tmp2(744);
 const _INTERNAL_captureMetric = tmp2(749);
-const f83320 = (item) => {
+const f83333 = (item) => {
   if (Array.isArray(item)) {
     let num4;
     const first = item[0];
@@ -91,7 +91,7 @@ function estimateMetricSizeInBytes(name) {
     c0 = 0;
     const _Object = Object;
     const values = Object.values(attributes);
-    const item = values.forEach(f83320);
+    const item = values.forEach(f83333);
     num3 = c0;
   }
   return num + 8 + num3;
@@ -109,7 +109,7 @@ function estimateLogSizeInBytes(message) {
     closure_0 = 0;
     const _Object = Object;
     const values = Object.values(attributes);
-    const item = values.forEach(f83320);
+    const item = values.forEach(f83333);
     num3 = closure_0;
   }
   return num + num3;
@@ -126,12 +126,12 @@ class Client {
   constructor(_options) {
     let envelopeEndpointWithUrlEncodedAuth;
     let recordDroppedEvent;
-    const f83317 = () => {
+    const f83330 = () => {
       sum = 0;
       clearTimeout(closure_3);
       c5 = false;
     };
-    const f83318 = (arg0) => {
+    const f83331 = (arg0) => {
       sum = sum + closure_1(arg0);
       if (sum >= 800000) {
         closure_2(self);
@@ -146,7 +146,7 @@ class Client {
         }
       }
     };
-    const f83319 = () => {
+    const f83332 = () => {
       closure_2(self);
     };
     const self = this;
@@ -208,9 +208,9 @@ class Client {
       let c3;
       c4 = 0;
       c5 = false;
-      self.on("flushLogs", f83317);
-      self.on("afterCaptureLog", f83318);
-      self.on("flush", f83319);
+      self.on("flushLogs", f83330);
+      self.on("afterCaptureLog", f83331);
+      self.on("flush", f83332);
     }
     let flag2 = self._options.enableMetrics;
     if (flag2 == null) {
@@ -230,9 +230,9 @@ class Client {
       closure_3 = undefined;
       let sum = 0;
       c5 = false;
-      self.on("flushMetrics", f83317);
-      self.on("afterCaptureMetric", f83318);
-      self.on("flush", f83319);
+      self.on("flushMetrics", f83330);
+      self.on("afterCaptureMetric", f83331);
+      self.on("flush", f83332);
     }
   }
 }
@@ -420,7 +420,7 @@ _false = _asyncToGenerator(async function(arg0) {
       return true;
     }
     self.emit("flush");
-    closure_2 = await self._isClientDoneProcessing(tmp10);
+    closure_2 = await self._isClientDoneProcessing(tmp15);
     closure_3 = await _transport.flush(closure_0);
     return closure_2 && closure_3;
   })();
@@ -826,7 +826,7 @@ React = _asyncToGenerator(async function(arg0) {
             closure_0 = closure_1;
             closure_1 = 0;
             if (closure_1) {
-              if (closure_1 >= tmp11) {
+              if (closure_1 >= tmp19) {
                 c5 = 3;
                 return { value: false, done: true };
               }
@@ -850,9 +850,9 @@ React = _asyncToGenerator(async function(arg0) {
         c5 = 1;
         const obj4 = { value: new Promise((arg0) => setTimeout(arg0, 1)), done: false };
         return obj4;
-      } catch (tmp16) {
+      } catch (tmp14) {
         c5 = 3;
-        throw tmp16;
+        throw tmp14;
       }
     }
   })();

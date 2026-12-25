@@ -1,10 +1,10 @@
-// Module ID: 21029
-// Function ID: 21030
+// Module ID: 21030
+// Function ID: 21031
 // Name: GuildSettingsModalServerTag
-// Dependencies: [5, 32, 19, 17, 9417, 5262, 9448, 1071, 8618, 21, 5398, 575, 1509, 9450, 504, 9418, 8905, 9419, 9447, 6115, 1114, 13927, 8619, 7050, 8095, 1510, 5833, 1189, 7574, 15070, 5925, 7113, 7879, 7022, 5924, 15844, 8422, 15841, 21030, 2]
+// Dependencies: [5, 32, 19, 17, 9417, 5262, 9448, 1071, 8618, 21, 5398, 575, 1509, 9450, 504, 9418, 8905, 9419, 9447, 6115, 1114, 13927, 8619, 7050, 8095, 1510, 5833, 1189, 7574, 15070, 5925, 7113, 7879, 7022, 5924, 15845, 8422, 15842, 21031, 2]
 // Exports: default
 
-// Module 21029 (GuildSettingsModalServerTag)
+// Module 21030 (GuildSettingsModalServerTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -426,7 +426,7 @@ export default function GuildSettingsModalServerTag(guildId) {
           if (tmp33Result) {
             size = { badge: null, primaryTintColor: badgeColorPrimary, secondaryTintColor: badgeColorSecondary, width: null, height: null };
             ({ badge: obj15.badge, badgeColorPrimary } = stateFromStores1);
-            const GuildBadge = tmp2(15844).GuildBadge;
+            const GuildBadge = tmp2(15845).GuildBadge;
             badgeColorSecondary = stateFromStores1.badgeColorSecondary;
             ({ SIZE_16: obj15.width, SIZE_16: obj15.height } = closure_12);
             tmp33Result = tmp33(GuildBadge, size);
@@ -452,12 +452,12 @@ export default function GuildSettingsModalServerTag(guildId) {
           items14[2] = closure_13(Text2, obj18);
           const obj19 = { guildId, tag: null, badge: null, primaryColor: null, secondaryColor: null, isDirty: result1 };
           ({ tag: obj21.tag, badge: obj21.badge, badgeColorPrimary: obj21.primaryColor, badgeColorSecondary: obj21.secondaryColor } = stateFromStores1);
-          items14[3] = closure_13(navigation(15841), obj19);
+          items14[3] = closure_13(navigation(15842), obj19);
           obj16.children = items14;
           tmp41 = obj16;
         } else {
           const obj20 = { guildId, onUnlockPress: callback2 };
-          const items15 = [tmp33(tmp40(21030), obj20), tmp32Result2];
+          const items15 = [tmp33(tmp40(21031), obj20), tmp32Result2];
           obj16.children = items15;
           tmp41 = obj16;
         }

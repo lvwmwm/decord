@@ -1,10 +1,10 @@
-// Module ID: 17256
-// Function ID: 17257
+// Module ID: 17257
+// Function ID: 17258
 // Name: SafetyHubViolationsContainer
-// Dependencies: [32, 19, 17, 8241, 8215, 1071, 21, 5398, 575, 13047, 8273, 5925, 1114, 14381, 13428, 8214, 11, 17257, 8216, 5973, 13045, 2128, 13050, 504, 1259, 13048, 2]
+// Dependencies: [32, 19, 17, 8241, 8215, 1071, 21, 5398, 575, 13047, 8273, 5925, 1114, 14381, 13428, 8214, 11, 17258, 8216, 5973, 13045, 2128, 13050, 504, 1259, 13048, 2]
 // Exports: ConnectedSafetyHubViolationsContainer
 
-// Module 17256 (SafetyHubViolationsContainer)
+// Module 17257 (SafetyHubViolationsContainer)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl4 from "intl" /* 1114 */;
@@ -258,7 +258,7 @@ class SafetyHubViolationsContainer {
     let obj11;
     let obj9;
     let status;
-    const f115395 = (classification) => {
+    const f115426 = (classification) => {
       const obj = { classification };
       return closure_1_11(ClassificationDetail, obj, classification.id);
     };
@@ -308,9 +308,9 @@ class SafetyHubViolationsContainer {
     items3[0] = closure_11(SafetyHubViolationsHeader, obj4);
     if (opened) {
       const obj5 = { style: tmp.separator };
-      const items4 = [closure_11(stateFromStores, obj5), memo.length > 0 && memo.map(f115395), , , ];
+      const items4 = [closure_11(stateFromStores, obj5), memo.length > 0 && memo.map(f115426), , , ];
       let tmp11Result = memo.length < classifications.length;
-      memo.length > 0 && memo.map(f115395);
+      memo.length > 0 && memo.map(f115426);
       if (tmp11Result) {
         const obj6 = { children: items5 };
         const obj7 = { style: tmp.separator };

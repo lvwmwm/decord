@@ -1,16 +1,16 @@
-// Module ID: 21351
-// Function ID: 21352
+// Module ID: 21352
+// Function ID: 21353
 // Name: GuildSettingsRoleSubscriptionEmojis
-// Dependencies: [19, 5262, 21, 12, 5352, 20986, 21352, 1114, 21301, 504, 5834, 21353, 2128, 21309, 2]
+// Dependencies: [19, 5262, 21, 12, 5352, 20987, 21353, 1114, 21302, 504, 5834, 21354, 2128, 21310, 2]
 // Exports: default
 
-// Module 21351 (GuildSettingsRoleSubscriptionEmojis)
+// Module 21352 (GuildSettingsRoleSubscriptionEmojis)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import RoleSubscriptionEmojiUtils from "RoleSubscriptionEmojiUtils" /* 5352 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 21309 */;
-import getMaxRoleSubscriptionEmojiSlotsDefault from "getMaxRoleSubscriptionEmojiSlots" /* 21352 */;
+import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 21310 */;
+import getMaxRoleSubscriptionEmojiSlotsDefault from "getMaxRoleSubscriptionEmojiSlots" /* 21353 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import module_12 from "module_12" /* 12 */;
@@ -23,7 +23,7 @@ function GuildSettingsRoleSubscriptionEmojisInner(guildId) {
   guildId = guildId.guildId;
   let tmp = guildId;
   let tmp2 = dependencyMap;
-  let obj = guildId(21301);
+  let obj = guildId(21302);
   const roleSubscriptionSettingsDisabled = obj.useRoleSubscriptionSettingsDisabled();
   const items = [GuildStore];
   const obj2 = guildId(504);
@@ -33,10 +33,10 @@ function GuildSettingsRoleSubscriptionEmojisInner(guildId) {
   } else {
     const intl = tmp(1114).intl;
     const formatToPlainString = intl.formatToPlainString;
-    const obj3 = { maxSlots: stateFromStores(21352)(stateFromStores) };
+    const obj3 = { maxSlots: stateFromStores(21353)(stateFromStores) };
     const H9Jxp6 = tmp(1114).t.H9Jxp6;
     formatToPlainString(H9Jxp6, obj3);
-    return jsx(tmp(20986).ManageEmojisModal, {
+    return jsx(tmp(20987).ManageEmojisModal, {
       guild: stateFromStores,
       headerDescription: formatToPlainString(H9Jxp6, obj3),
       computeEmojiItems,
@@ -72,7 +72,7 @@ function GuildSettingsRoleSubscriptionEmojisInner(guildId) {
                   closure_1(error);
                 }
               };
-              const tmp2 = asyncRequire(21353, dependencyMap.paths);
+              const tmp2 = asyncRequire(21354, dependencyMap.paths);
               openLazy(tmp2, "role-subscription-emoji-" + stateFromStores.id, obj);
             });
           }

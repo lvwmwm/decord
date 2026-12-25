@@ -1,10 +1,10 @@
-// Module ID: 19320
-// Function ID: 19321
+// Module ID: 19321
+// Function ID: 19322
 // Name: useGetOrFetchNotificationCenterItemApplications
 // Dependencies: [19, 9292, 7840, 2]
 // Exports: useGetOrFetchNotificationCenterItemsApplications
 
-// Module 19320 (useGetOrFetchNotificationCenterItemApplications)
+// Module 19321 (useGetOrFetchNotificationCenterItemApplications)
 import useGetOrFetchApplicationsDefault from "useGetOrFetchApplications" /* 7840 */;
 import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9292 */;
 import react from "react" /* 19 */;

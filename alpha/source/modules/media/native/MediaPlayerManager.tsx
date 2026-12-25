@@ -1,10 +1,10 @@
-// Module ID: 16964
-// Function ID: 16965
+// Module ID: 16965
+// Function ID: 16966
 // Name: MediaPlayerManager
-// Dependencies: [17, 5249, 8181, 5250, 6333, 5330, 2127, 1071, 5582, 16965, 1082, 3, 560, 1266, 2130, 5544, 572, 1383, 558, 6228, 11373, 2]
+// Dependencies: [17, 5249, 8181, 5250, 6333, 5330, 2127, 1071, 5582, 16966, 1082, 3, 560, 1266, 2130, 5544, 572, 1383, 558, 6228, 11373, 2]
 // Exports: isPlaybackComplete
 
-// Module 16964 (MediaPlayerManager)
+// Module 16965 (MediaPlayerManager)
 import LoggerDefault from "Logger" /* 3 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -21,7 +21,7 @@ import ChannelStore from "ChannelStore" /* 5250 */;
 import MessageStore from "MessageStore" /* 6333 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
-import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16965 */;
+import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16966 */;
 import module_560 from "module_560" /* 560 */;
 import LifecycleManager from "LifecycleManager" /* 2130 */;
 import size from "module_2" /* 2 */;
@@ -53,13 +53,13 @@ const useMediaPlayerManagerStore = module_560.create((arg0) => {
     wasPipClosedByUser: null,
     progress: null,
     rate: "formatToPlainString",
-    showPip: "\u0447\u0435\u0440\u0435\u0437 %s",
+    showPip: "[vandaag om] LT",
     closePip() {
       const obj = react_native;
       obj.batchUpdates(() => closure_1_0({ showPip: false }));
     },
     displayedMediaItemIdsPerChannel: {},
-    currentlyDisplayedChannelId: null
+    currentlyDisplayedChannelId: "[gisteren om] LT"
   };
   return obj;
 });
@@ -321,7 +321,7 @@ class MediaPlayerManager extends LifecycleManager {
       const tmp8 = source;
       if (!tmp7(activeMediaPlayerSource, tmp8)) {
         const setState = tmp.setState;
-        obj = { activeMediaPlayerSource: source, mediaSourceMessage: orFetchMediaSourceMessage, progress: "fileBytes", rate: false, isPlaying: false, wasPipClosedByUser: "subscriptionId" };
+        obj = { activeMediaPlayerSource: source, mediaSourceMessage: orFetchMediaSourceMessage, progress: "fileBytes", rate: false, isPlaying: false, wasPipClosedByUser: "onResponderEnd" };
         orFetchMediaSourceMessage = undefined;
         if (null != source) {
           orFetchMediaSourceMessage = self.getOrFetchMediaSourceMessage(tmp4);

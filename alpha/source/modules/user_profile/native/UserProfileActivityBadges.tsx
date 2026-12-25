@@ -1,10 +1,10 @@
-// Module ID: 16273
-// Function ID: 16274
+// Module ID: 16274
+// Function ID: 16275
 // Name: UserProfileActivityBadges
-// Dependencies: [19, 17, 21, 5398, 15476, 9570, 5788, 6996, 5787, 10836, 10841, 8100, 16274, 16275, 575, 16276, 8886, 6979, 5925, 12717, 2]
+// Dependencies: [19, 17, 21, 5398, 15476, 9570, 5788, 6996, 5787, 10836, 10841, 8100, 16275, 16276, 575, 16277, 8886, 6979, 5925, 12717, 2]
 // Exports: EpisodeBadge, PartyBadge, TimestampBadge
 
-// Module 16273 (UserProfileActivityBadges)
+// Module 16274 (UserProfileActivityBadges)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActivityTypes from "ActivityTypes" /* 5787 */;
@@ -12,9 +12,9 @@ import conjurePresenceActivity from "conjurePresenceActivity" /* 5788 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import utils from "utils" /* 8886 */;
 import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9570 */;
-import useTimestampTickedNow from "useTimestampTickedNow" /* 16274 */;
-import shouldShowActivityTimeBarDefault from "shouldShowActivityTimeBar" /* 16275 */;
-import Badges from "Badges" /* 16276 */;
+import useTimestampTickedNow from "useTimestampTickedNow" /* 16275 */;
+import shouldShowActivityTimeBarDefault from "shouldShowActivityTimeBar" /* 16276 */;
+import Badges from "Badges" /* 16277 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

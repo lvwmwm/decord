@@ -327,7 +327,7 @@ let obj = function _chatInputSendApplicationCommand() {
               closure_5 = undefined;
               c3 = 1;
               c4 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c3) {
             if (arg0 === 1) {
@@ -431,7 +431,7 @@ export function chatInputHandleSendText(text) {
               body: checkResult.body,
               confirmText: intl2.string(intl4.t.KJnHq3),
               onConfirm() {
-                          obj = { text: require, parsedMessage, tts: "backgroundColor", source: "<string:16777555>", params };
+                          obj = { text: require, parsedMessage, tts: "backgroundColor", source: true, params };
                           chatInputSendMessage(obj);
                         },
               cancelText: intl3.string(intl4.t.fsBWmS)
@@ -462,7 +462,7 @@ export function chatInputHandleSendText(text) {
             obj5.openLazy(tmp20(2128)(12936, tmp21.paths), "add-media-to-original-forum-post", obj4);
           }
         }
-        const obj6 = { text, parsedMessage: tmp2, tts: "backgroundColor", source: "t", params };
+        const obj6 = { text, parsedMessage: tmp2, tts: "backgroundColor", source: true, params };
         chatInputSendMessage(obj6);
       }
     }

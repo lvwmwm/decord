@@ -1,10 +1,10 @@
-// Module ID: 18816
-// Function ID: 18817
+// Module ID: 18817
+// Function ID: 18818
 // Name: useHappeningNowScrollBehavior
 // Dependencies: [32, 19, 2]
 // Exports: default, useHappeningNowScrollSnapping
 
-// Module 18816 (useHappeningNowScrollBehavior)
+// Module 18817 (useHappeningNowScrollBehavior)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

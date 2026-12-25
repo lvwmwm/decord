@@ -45,7 +45,7 @@ let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let unpackModuleId;
-const f109237 = (result) => {
+const f109266 = (result) => {
   closure_1_7(result);
 };
 function handleNameInputScreenOrSuggestions() {
@@ -729,7 +729,7 @@ export function upsellDismissed() {
 export function openContactSyncModal(initialRoutes, FRIENDS_ADD_FRIENDS_MODAL, arg2) {
   obj = ContactSyncUtils;
   const result = obj.checkContactPermissions();
-  result.then(f109237);
+  result.then(f109266);
   const tmp2 = dependencyMap;
   if (null == initialRoutes.initialRoutes) {
     gesture(map1.NORMAL);
@@ -778,7 +778,7 @@ export function openContactSyncModalDeeplink() {
   obj = {};
   const obj2 = ContactSyncUtils;
   const result = obj2.checkContactPermissions();
-  result.then(f109237);
+  result.then(f109266);
   const tmp2 = dependencyMap;
   if (null == obj.initialRoutes) {
     gesture(map1.NORMAL);
@@ -793,6 +793,6 @@ export function openContactSyncModalDeeplink() {
 export function refreshContactSyncPermissionStatus() {
   obj = ContactSyncUtils;
   const result = obj.checkContactPermissions();
-  result.then(f109237);
+  result.then(f109266);
 }
 export { closeContactSyncModal };

@@ -1,10 +1,10 @@
-// Module ID: 17522
-// Function ID: 17523
+// Module ID: 17523
+// Function ID: 17524
 // Name: OrbWalletUtils
 // Dependencies: [19, 9929, 1073, 1394, 7861, 7834, 6187, 5834, 8523, 9928, 6276, 2]
 // Exports: navigateToOrbsArcadeFromOrbWallet, navigateToShopFromOrbWallet, useOpenNitroCheckoutFromOrbWallet, useOrbWalletAnalyticsPage
 
-// Module 17522 (OrbWalletUtils)
+// Module 17523 (OrbWalletUtils)
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import PremiumConstants from "PremiumConstants" /* 1394 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;

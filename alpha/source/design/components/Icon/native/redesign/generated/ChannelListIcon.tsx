@@ -1,14 +1,14 @@
-// Module ID: 20896
-// Function ID: 20897
+// Module ID: 20897
+// Function ID: 20898
 // Name: ChannelListIcon
-// Dependencies: [19, 21, 575, 6120, 20897, 2]
+// Dependencies: [19, 21, 575, 6120, 20898, 2]
 // Exports: ChannelListIcon
 
-// Module 20896 (ChannelListIcon)
+// Module 20897 (ChannelListIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6120 */;
-import AssetRegistry from "AssetRegistry" /* 20897 */;
+import AssetRegistry from "AssetRegistry" /* 20898 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

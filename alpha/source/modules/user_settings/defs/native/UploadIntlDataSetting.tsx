@@ -1,9 +1,9 @@
-// Module ID: 18181
-// Function ID: 18182
+// Module ID: 18182
+// Function ID: 18183
 // Name: UploadIntlDataSetting
 // Dependencies: [5, 17, 1071, 21, 560, 1266, 1382, 1118, 1153, 1114, 1383, 1289, 6116, 6138, 12313, 12925, 14433, 2]
 
-// Module 18181 (UploadIntlDataSetting)
+// Module 18182 (UploadIntlDataSetting)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AssetJsonUtils from "AssetJsonUtils" /* 1118 */;

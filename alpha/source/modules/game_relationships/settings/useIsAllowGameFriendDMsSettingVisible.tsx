@@ -1,10 +1,10 @@
-// Module ID: 18619
-// Function ID: 18620
+// Module ID: 18620
+// Function ID: 18621
 // Name: useIsAllowGameFriendDMsSettingVisible
 // Dependencies: [10018, 504, 2]
 // Exports: useIsAllowGameFriendDMsSettingVisible
 
-// Module 18619 (useIsAllowGameFriendDMsSettingVisible)
+// Module 18620 (useIsAllowGameFriendDMsSettingVisible)
 import get_initialized from "get initialized" /* 504 */;
 import GameRelationshipStore from "GameRelationshipStore" /* 10018 */;
 import size from "module_2" /* 2 */;

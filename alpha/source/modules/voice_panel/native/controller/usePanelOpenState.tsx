@@ -1,10 +1,10 @@
-// Module ID: 20479
-// Function ID: 20480
+// Module ID: 20480
+// Function ID: 20481
 // Name: usePanelOpenState
 // Dependencies: [32, 19, 8181, 12117, 1071, 1662, 1715, 12143, 1109, 14998, 5557, 5570, 14991, 10110, 2]
 // Exports: default
 
-// Module 20479 (usePanelOpenState)
+// Module 20480 (usePanelOpenState)
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 12117 */;
 import CallTransferDockedCall from "CallTransferDockedCall" /* 12143 */;

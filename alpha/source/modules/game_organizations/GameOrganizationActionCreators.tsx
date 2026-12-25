@@ -1,10 +1,10 @@
-// Module ID: 15893
-// Function ID: 15894
+// Module ID: 15894
+// Function ID: 15895
 // Name: GameOrganizationActionCreators
 // Dependencies: [5, 2151, 1071, 12017, 12271, 572, 1289, 12015, 6078, 2]
 // Exports: fetchGameOrganization, fetchLinkableGameOrganizations, linkGameOrganization, unlinkGameOrganization
 
-// Module 15893 (GameOrganizationActionCreators)
+// Module 15894 (GameOrganizationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;
@@ -249,7 +249,7 @@ obj = function _linkGameOrganization() {
               body = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -354,56 +354,52 @@ obj = function _unlinkGameOrganization() {
             ({ gameOrganizationId: c0, applicationId: c1 } = closure_0);
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
-        } else {
-          let self;
-          if (1 === c5) {
-            if (arg0 === 1) {
-              c6 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c6 = 3;
-              const obj4 = { value, done: true };
-              return obj4;
-            } else {
-              c4 = 1;
-              const HTTP = closure_130_0(closure_130_2[6]).HTTP;
-              const request = { url: closure_130_5.GAME_ORGANIZATION_LINK(c0), query: obj5, rejectWithError: true };
-              const del = HTTP.del;
-              obj5 = { application_id };
-              self = del(request);
-              c5 = 3;
-              c6 = 1;
-              const obj6 = { value: self, done: false };
-              return obj6;
-            }
-          } else if (2 === c5) {
-            c4 = 0;
-            closure_2 = closure_3;
-            self = this;
-            const self2 = this;
-            const aPIError = new closure_130_0(closure_130_2[8]).APIError(closure_2);
-            throw aPIError;
-          } else if (arg0 === 1) {
+        } else if (1 === c5) {
+          if (arg0 === 1) {
             c6 = 3;
             throw value;
           } else if (arg0 === 2) {
-            c4 = 0;
             c6 = 3;
-            obj = { value, done: true };
-            return obj;
+            const obj4 = { value, done: true };
+            return obj4;
           } else {
-            c4 = 0;
-            c6 = 3;
-            return { value: "JSON", done: null };
+            c4 = 1;
+            const HTTP = closure_130_0(closure_130_2[6]).HTTP;
+            const request = { url: closure_130_5.GAME_ORGANIZATION_LINK(c0), query: obj5, rejectWithError: true };
+            const del = HTTP.del;
+            obj5 = { application_id };
+            c5 = 3;
+            c6 = 1;
+            const obj6 = { value: del(request), done: false };
+            return obj6;
           }
+        } else if (2 === c5) {
+          c4 = 0;
+          closure_2 = closure_3;
+          const self2 = this;
+          const self = this;
+          const aPIError = new closure_130_0(closure_130_2[8]).APIError(closure_2);
+          throw aPIError;
+        } else if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 0;
+          c6 = 3;
+          obj = { value, done: true };
+          return obj;
+        } else {
+          c4 = 0;
+          c6 = 3;
+          return { value: "JSON", done: null };
         }
-      } catch (tmp22) {
-        closure_3 = tmp22;
+      } catch (tmp15) {
+        closure_3 = tmp15;
         if (0 === c4) {
           c6 = 3;
-          throw tmp22;
+          throw tmp15;
         } else {
           c5 = 2;
         }

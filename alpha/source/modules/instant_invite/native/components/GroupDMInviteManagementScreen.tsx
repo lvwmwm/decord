@@ -104,9 +104,9 @@ function GroupDMInviteManagement(channelId) {
               c3 = 3;
               return { value: "JSON", done: null };
             }
-          } catch (tmp16) {
+          } catch (tmp12) {
             c3 = 3;
-            throw tmp16;
+            throw tmp12;
           }
         }
       });
@@ -136,7 +136,6 @@ function GroupDMInviteManagement(channelId) {
   }, items);
   const callback = react.useCallback((code) => code.code, []);
   if (first1) {
-    const tmp16 = jsx;
     tmp13 = jsx(channelId(7574).SceneLoadingIndicator, {});
   } else if (0 === first.length) {
     const EmptyState = channelId(1189).EmptyState;
@@ -144,6 +143,7 @@ function GroupDMInviteManagement(channelId) {
     const intl2 = channelId(1114).intl;
     tmp13 = <EmptyState lightSource={tmp5(10996)} darkSource={tmp5(10997)} title={intl.string(channelId(1114).t["+nLJkZ"])} body={intl2.string(channelId(1114).t.F53CAc)} />;
   } else {
+    const tmp12 = channelId;
     tmp13 = jsx(channelId(7792).FlashList, { contentContainerStyle: tmp.listContent, data: memo, keyExtractor: callback, renderItem: tmp10 });
   }
   return tmp13;

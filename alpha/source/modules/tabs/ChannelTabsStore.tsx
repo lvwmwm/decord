@@ -28,13 +28,13 @@ let c10;
 let tmp2;
 let unpackModuleId;
 const ChannelTabRoutes = tmp2(14298);
-const f109618 = (arg0) => {
+const f109647 = (arg0) => {
   const tmp = handleChannelSelect(arg0);
   const found = items.find((id) => id.id === closure_1_15);
   const hasItem = null != found && set.has(found.id) && setFirstPage(found);
   return false !== tmp || hasItem;
 };
-const f109620 = (id) => {
+const f109649 = (id) => {
   let diff;
   if (id.id !== closure_2_15) {
     return id;
@@ -49,9 +49,9 @@ const f109620 = (id) => {
     return obj;
   }
 };
-const f109628 = (pinned) => pinned.pinned;
-const f109629 = (pinned) => !pinned.pinned;
-const f109631 = (id) => id.id === closure_1_15;
+const f109657 = (pinned) => pinned.pinned;
+const f109658 = (pinned) => !pinned.pinned;
+const f109660 = (id) => id.id === closure_1_15;
 function _toPropertyKey(obj) {
   let StringResult = obj;
   if (typeof obj === "object") {
@@ -196,7 +196,7 @@ function navigateTo(routeTabForLocation2) {
           let tmp13;
           const tmp6 = getHistoryStep(found, routeTabForLocation2);
           if (null != tmp6) {
-            const found1 = items.find(f109631);
+            const found1 = items.find(f109660);
             let flag3 = false;
             if (tabsExperimentEnabled) {
               flag3 = false;
@@ -280,10 +280,10 @@ function navigateTo(routeTabForLocation2) {
                       return tmp;
                     });
                     const items1 = [];
-                    const arraySpreadResult = HermesBuiltin.arraySpread(items1, mapped.filter(f109628), 0);
-                    HermesBuiltin.arraySpread(items1, mapped.filter(f109629), arraySpreadResult);
+                    const arraySpreadResult = HermesBuiltin.arraySpread(items1, mapped.filter(f109657), 0);
+                    HermesBuiltin.arraySpread(items1, mapped.filter(f109658), arraySpreadResult);
                     _require = routeTabForLocation2;
-                    items = items1.map(f109620);
+                    items = items1.map(f109649);
                   }
                 }
                 const tmp19 = createTab(routeTabForLocation2);
@@ -298,7 +298,7 @@ function navigateTo(routeTabForLocation2) {
               tmp13 = tmp24;
             } else {
               _require = routeTabForLocation2;
-              items = items.map(f109620);
+              items = items.map(f109649);
             }
           }
           return tmp13;
@@ -475,14 +475,14 @@ function initializeTabs() {
             return tmp;
           });
           const items2 = [];
-          const arraySpreadResult = HermesBuiltin.arraySpread(items2, mapped.filter(f109628), 0);
-          HermesBuiltin.arraySpread(items2, mapped.filter(f109629), arraySpreadResult);
+          const arraySpreadResult = HermesBuiltin.arraySpread(items2, mapped.filter(f109657), 0);
+          HermesBuiltin.arraySpread(items2, mapped.filter(f109658), arraySpreadResult);
           items = items2;
         }
         flag2 = true;
         const tmp13Result2 = routeTabForLocation2(14298);
         if (!tmp13Result2.isSameTabLocation(atResult, routeTabForLocation2)) {
-          items = items.map(f109620);
+          items = items.map(f109649);
           flag2 = true;
         }
       }
@@ -685,7 +685,7 @@ function loadTabsForUser(id) {
     }
     return tmp2;
   });
-  items = [...mapped.filter(f109628), ...mapped.filter(f109629)];
+  items = [...mapped.filter(f109657), ...mapped.filter(f109658)];
   activeTabId = undefined;
   if (tmp6 != null) {
     activeTabId = tmp6.activeTabId;
@@ -1357,10 +1357,10 @@ let obj2 = {
     }
     return false;
   },
-  CHANNEL_TABS_BACK: f109618,
-  CHANNEL_TABS_FORWARD: f109618,
-  CHANNEL_TABS_NAVIGATE_ROUTE: f109618,
-  CHANNEL_SELECT: f109618,
+  CHANNEL_TABS_BACK: f109647,
+  CHANNEL_TABS_FORWARD: f109647,
+  CHANNEL_TABS_NAVIGATE_ROUTE: f109647,
+  CHANNEL_SELECT: f109647,
   CHANNEL_DELETE: handleChannelDelete,
   CONNECTION_OPEN: function handleConnectionOpen() {
     c20 = true;
@@ -1411,15 +1411,15 @@ let obj2 = {
     return flag;
   }
 };
-let f63792 = () => {
+let f63802 = () => {
   let c16;
-  const found = closure_14.find(f109631);
+  const found = closure_14.find(f109660);
   let flag = false;
   if (closure_22) {
     flag = false;
     if (null != found) {
       const sum = found.index + -1;
-      f63792 = sum;
+      f63802 = sum;
       let closure_1 = tmp4;
       flag = false;
       if (null != found.entries[sum]) {
@@ -1452,15 +1452,15 @@ let f63792 = () => {
   }
   return flag;
 };
-let f63793 = () => {
+let f63803 = () => {
   let c16;
-  const found = closure_14.find(f109631);
+  const found = closure_14.find(f109660);
   let flag = false;
   if (closure_22) {
     flag = false;
     if (null != found) {
       const sum = found.index + 1;
-      f63793 = sum;
+      f63803 = sum;
       let closure_1 = tmp4;
       flag = false;
       if (null != found.entries[sum]) {
@@ -1511,7 +1511,7 @@ function handleNavigateRoute(arg0) {
       if ("route" === found.kind) {
         const tmp36 = closure_35(found, obj);
         if (null != tmp36) {
-          const found1 = closure_14.find(f109631);
+          const found1 = closure_14.find(f109660);
           let flag3 = false;
           if (closure_22) {
             flag3 = false;
@@ -1597,7 +1597,7 @@ function handleNavigateRoute(arg0) {
             if (!hasItem1) {
               c16 = null;
             }
-            closure_14 = closure_14.map(f109620);
+            closure_14 = closure_14.map(f109649);
           }
         }
       }

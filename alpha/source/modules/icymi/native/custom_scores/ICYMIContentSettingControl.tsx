@@ -1,10 +1,10 @@
-// Module ID: 19366
-// Function ID: 19367
+// Module ID: 19367
+// Function ID: 19368
 // Name: ICYMIContentSettingControl
-// Dependencies: [32, 19, 17, 6265, 9177, 21, 5398, 575, 9188, 1114, 1189, 19367, 19368, 19369, 9482, 9483, 504, 19370, 5925, 7879, 6022, 2]
+// Dependencies: [32, 19, 17, 6265, 9177, 21, 5398, 575, 9188, 1114, 1189, 19368, 19369, 19370, 9482, 9483, 504, 19371, 5925, 7879, 6022, 2]
 // Exports: ChannelScoreSettings, GuildScoreSettings
 
-// Module 19366 (ICYMIContentSettingControl)
+// Module 19367 (ICYMIContentSettingControl)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -12,10 +12,10 @@ import native from "native" /* 1189 */;
 import ICYMIUtils from "ICYMIUtils" /* 9188 */;
 import SegmentedControlState from "SegmentedControlState" /* 9482 */;
 import SegmentedControl from "SegmentedControl" /* 9483 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19367 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 19368 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 19369 */;
-import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 19370 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19368 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 19369 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 19370 */;
+import NativeICYMIActionCreatorsDefault from "NativeICYMIActionCreators" /* 19371 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserGuildSettingsStore from "UserGuildSettingsStore" /* 6265 */;

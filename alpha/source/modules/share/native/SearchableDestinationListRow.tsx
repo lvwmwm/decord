@@ -1,10 +1,10 @@
-// Module ID: 18944
-// Function ID: 18945
+// Module ID: 18945
+// Function ID: 18946
 // Name: SearchableDestinationListRow
 // Dependencies: [19, 21, 9227, 9225, 10822, 10019, 10877, 10879, 1258, 2]
 // Exports: default
 
-// Module 18944 (SearchableDestinationListRow)
+// Module 18945 (SearchableDestinationListRow)
 import Fragment from "Fragment" /* 21 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;
 import formatResults from "formatResults" /* 9225 */;

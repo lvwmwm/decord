@@ -1,7 +1,7 @@
 // Module ID: 5594
 // Function ID: 5595
 // Name: RTCConnectionStore
-// Dependencies: [5588, 502, 5595, 1071, 5602, 3, 5604, 5718, 572, 16453, 5246, 5606, 504, 16454, 1259, 2128, 2]
+// Dependencies: [5588, 502, 5595, 1071, 5602, 3, 5604, 5718, 572, 16454, 5246, 5606, 504, 16455, 1259, 2128, 2]
 
 // Module 5594 (RTCConnectionStore)
 import LoggerDefault from "Logger" /* 3 */;
@@ -10,8 +10,8 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import Constants2 from "Constants" /* 5602 */;
 import TimeUtils from "TimeUtils" /* 5606 */;
-import VoiceStateAnalyticsDefault from "VoiceStateAnalytics" /* 16453 */;
-import trackVideoToggle from "trackVideoToggle" /* 16454 */;
+import VoiceStateAnalyticsDefault from "VoiceStateAnalytics" /* 16454 */;
+import trackVideoToggle from "trackVideoToggle" /* 16455 */;
 import GameConsoleStore from "GameConsoleStore" /* 5588 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import SortedVoiceStateStore from "SortedVoiceStateStore" /* 5595 */;

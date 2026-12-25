@@ -1,9 +1,9 @@
-// Module ID: 17076
-// Function ID: 17077
+// Module ID: 17077
+// Function ID: 17078
 // Name: EditProfileEffectSection
-// Dependencies: [19, 17, 8530, 9019, 21, 5398, 15301, 17075, 15302, 7861, 9029, 6121, 9057, 9022, 2]
+// Dependencies: [19, 17, 8530, 9019, 21, 5398, 15301, 17076, 15302, 7861, 9029, 6121, 9057, 9022, 2]
 
-// Module 17076 (EditProfileEffectSection)
+// Module 17077 (EditProfileEffectSection)
 import react_native from "react-native" /* 17 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
@@ -14,7 +14,7 @@ import useProfileEffectDefault from "useProfileEffect" /* 9029 */;
 import _modDef9057 from "module_9057" /* 9057 */;
 import useCollectibleListLayout from "useCollectibleListLayout" /* 15301 */;
 import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 15302 */;
-import useProfileEffectSections from "useProfileEffectSections" /* 17075 */;
+import useProfileEffectSections from "useProfileEffectSections" /* 17076 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

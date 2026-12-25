@@ -1,10 +1,10 @@
-// Module ID: 19319
-// Function ID: 19320
+// Module ID: 19320
+// Function ID: 19321
 // Name: NotificationCenterItemsActions
 // Dependencies: [5, 9291, 1071, 572, 5772, 1267, 5261, 9293, 1289, 5226, 2]
 // Exports: bulkMarkNotificationCenterItemsAcked, deleteNotificationCenterItem, fetchNotificationCenterItems, markNotificationCenterItemAcked, markNotificationCenterLocalItemsAcked, markNotificationCenterMentionAcked, resetNotificationCenter, setNotificationCenterActive, setNotificationCenterTabFocused
 
-// Module 19319 (NotificationCenterItemsActions)
+// Module 19320 (NotificationCenterItemsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;

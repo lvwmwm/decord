@@ -1,9 +1,9 @@
-// Module ID: 16394
-// Function ID: 16395
+// Module ID: 16395
+// Function ID: 16396
 // Name: WishlistVisibility
 // Dependencies: [2]
 
-// Module 16394 (WishlistVisibility)
+// Module 16395 (WishlistVisibility)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_common/js/shared/shared-constants/WishlistVisibility.tsx");

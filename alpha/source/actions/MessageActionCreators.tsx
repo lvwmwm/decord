@@ -1,7 +1,7 @@
 // Module ID: 6228
 // Function ID: 6229
 // Name: MessageActionCreators
-// Dependencies: [32, 5, 6229, 5980, 6230, 6231, 6234, 15649, 12276, 8613, 6324, 5986, 502, 5250, 12277, 5262, 6024, 6333, 5330, 5786, 5577, 10182, 1392, 1071, 12018, 6232, 5403, 17, 3, 6023, 15330, 6027, 15651, 15652, 5785, 9942, 6276, 9937, 1259, 6025, 6035, 9569, 6153, 572, 15657, 1114, 2198, 6736, 11217, 6178, 11025, 8853, 1289, 6335, 8634, 9, 9968, 6722, 11, 5277, 5297, 9957, 15658, 11514, 10925, 15659, 2183, 8832, 1410, 7944, 8629, 15660, 6730, 12725, 15664, 10189, 10246, 10279, 15665, 6821, 1088, 8597, 2126, 8448, 6337, 5405, 5764, 5777, 10699, 5832, 2]
+// Dependencies: [32, 5, 6229, 5980, 6230, 6231, 6234, 15650, 12276, 8613, 6324, 5986, 502, 5250, 12277, 5262, 6024, 6333, 5330, 5786, 5577, 10182, 1392, 1071, 12018, 6232, 5403, 17, 3, 6023, 15330, 6027, 15652, 15653, 5785, 9942, 6276, 9937, 1259, 6025, 6035, 9569, 6153, 572, 15658, 1114, 2198, 6736, 11217, 6178, 11025, 8853, 1289, 6335, 8634, 9, 9968, 6722, 11, 5277, 5297, 9957, 15659, 11514, 10925, 15660, 2183, 8832, 1410, 7944, 8629, 15661, 6730, 12725, 15665, 10189, 10246, 10279, 15666, 6821, 1088, 8597, 2126, 8448, 6337, 5405, 5764, 5777, 10699, 5832, 2]
 
 // Module 6228 (MessageActionCreators)
 import LoggerDefault from "Logger" /* 3 */;
@@ -29,15 +29,15 @@ import getInviteURLDefault from "getInviteURL" /* 10925 */;
 import createNonce from "createNonce" /* 11025 */;
 import createMessage from "createMessage" /* 11217 */;
 import MessageEmbedConstants from "MessageEmbedConstants" /* 12018 */;
-import appMessageEmbedTracking from "appMessageEmbedTracking" /* 15652 */;
-import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15659 */;
+import appMessageEmbedTracking from "appMessageEmbedTracking" /* 15653 */;
+import SentMessageIntentsHandlerDefault from "SentMessageIntentsHandler" /* 15660 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
 import GuildJoinRequestStore from "GuildJoinRequestStore" /* 6230 */;
 import GuildTemplateStore from "GuildTemplateStore" /* 6231 */;
 import MessageRoundtripTrackerStore from "MessageRoundtripTrackerStore" /* 6234 */;
-import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15649 */;
+import PoggermodeSettingsStore from "PoggermodeSettingsStore" /* 15650 */;
 import PendingReplyStore from "PendingReplyStore" /* 12276 */;
 import StickersStore from "StickersStore" /* 6324 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
@@ -447,7 +447,7 @@ let obj17 = {
   sendExplicitMediaClydeError(c0, attachments, EXPLICIT_MEDIA_ADD_MEDIA_TO_FORUM_POST_BLOCKED) {
     let message;
     let messageName;
-    const f93181 = () => {
+    const f93194 = () => {
       let intl;
       const obj = { message: intl.string(require("intl").t.i4AbAS), messageName: "BOT_GUILD_EXPLICIT_CONTENT" };
       intl = require("intl").intl;
@@ -471,8 +471,8 @@ let obj17 = {
         intl = require("intl").intl;
         return obj;
       });
-      ({ message, messageName } = withResult1.otherwise(f93181));
-      withResult1.otherwise(f93181);
+      ({ message, messageName } = withResult1.otherwise(f93194));
+      withResult1.otherwise(f93194);
       const obj8 = createNonce;
       const nonce = obj8.createNonce();
       obj17.sendBotMessage(c0, message, messageName, nonce);
@@ -2774,9 +2774,9 @@ let obj17 = {
         const obj = id(c3[43]);
         const obj2 = { type: "MESSAGE_DELETE", id, channelId, local };
         const dispatchResult = obj.dispatch(obj2);
-        dispatchResult.then(f148095);
+        dispatchResult.then(f148141);
       }
-      const f148095 = () => {
+      const f148141 = () => {
         const AccessibilityAnnouncer = channelId(closure_1_3[85]).AccessibilityAnnouncer;
         const announce = AccessibilityAnnouncer.announce;
         const intl = channelId(closure_1_3[45]).intl;
@@ -2837,7 +2837,7 @@ let obj17 = {
               const obj = id(c3[43]);
               const obj2 = { type: "MESSAGE_DELETE", id, channelId, local };
               const dispatchResult = obj.dispatch(obj2);
-              dispatchResult.then(f148095);
+              dispatchResult.then(f148141);
             });
           }
           c3 = 3;

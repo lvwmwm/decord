@@ -1,16 +1,16 @@
-// Module ID: 16605
-// Function ID: 16606
+// Module ID: 16606
+// Function ID: 16607
 // Name: CarouselPagination
-// Dependencies: [19, 17, 21, 5398, 575, 1662, 5951, 15929, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 1662, 5951, 15930, 2]
 // Exports: default
 
-// Module 16605 (CarouselPagination)
+// Module 16606 (CarouselPagination)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5951 */;
-import Easing_Easing from "Easing/Easing" /* 15929 */;
+import Easing_Easing from "Easing/Easing" /* 15930 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

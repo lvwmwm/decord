@@ -1,12 +1,12 @@
-// Module ID: 19810
-// Function ID: 19811
+// Module ID: 19811
+// Function ID: 19812
 // Name: useConjureMakePersonal
-// Dependencies: [5, 32, 19, 5552, 7999, 7986, 11159, 504, 18961, 11323, 1114, 4499, 11324, 2]
+// Dependencies: [5, 32, 19, 5552, 7999, 7986, 11159, 504, 18962, 11323, 1114, 4499, 11324, 2]
 // Exports: default
 
-// Module 19810 (useConjureMakePersonal)
+// Module 19811 (useConjureMakePersonal)
 import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
-import conjureChangeRows from "conjureChangeRows" /* 18961 */;
+import conjureChangeRows from "conjureChangeRows" /* 18962 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

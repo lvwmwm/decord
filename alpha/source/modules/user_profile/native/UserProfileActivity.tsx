@@ -1,10 +1,10 @@
-// Module ID: 16262
-// Function ID: 16263
+// Module ID: 16263
+// Function ID: 16264
 // Name: UserProfileActivity
-// Dependencies: [32, 19, 17, 2174, 16263, 5250, 5262, 5330, 5786, 5302, 7973, 5590, 8027, 7887, 1071, 21, 5398, 575, 1383, 5925, 8156, 16265, 5431, 10845, 1114, 12722, 6121, 1419, 9008, 8392, 5405, 10839, 5787, 9570, 16272, 16282, 7834, 7861, 16288, 9600, 9609, 16289, 504, 16290, 7031, 7886, 1189, 16275, 16295, 16296, 16299, 15373, 9094, 5789, 16192, 16271, 5939, 9096, 3587, 6116, 16303, 6011, 16304, 6239, 12517, 5834, 16297, 6022, 16305, 10848, 9458, 5973, 9325, 9206, 10110, 16307, 16309, 16310, 2]
+// Dependencies: [32, 19, 17, 2174, 16264, 5250, 5262, 5330, 5786, 5302, 7973, 5590, 8027, 7887, 1071, 21, 5398, 575, 1383, 5925, 8156, 16266, 5431, 10845, 1114, 12722, 6121, 1419, 9008, 8392, 5405, 10839, 5787, 9570, 16273, 16283, 7834, 7861, 16289, 9600, 9609, 16290, 504, 16291, 7031, 7886, 1189, 16276, 16296, 16297, 16300, 15373, 9094, 5789, 16193, 16272, 5939, 9096, 3587, 6116, 16304, 6011, 16305, 6239, 12517, 5834, 16298, 6022, 16306, 10848, 9458, 5973, 9325, 9206, 10110, 16308, 16310, 16311, 2]
 // Exports: default
 
-// Module 16262 (UserProfileActivity)
+// Module 16263 (UserProfileActivity)
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import Text_Text from "Text/Text" /* 5925 */;
@@ -19,12 +19,12 @@ import isEmbeddedActivityDefault from "isEmbeddedActivity" /* 9570 */;
 import closeVoicePanelsDefault from "closeVoicePanels" /* 10110 */;
 import StreamActionCreators from "StreamActionCreators" /* 12517 */;
 import UserActivitySpotify from "UserActivitySpotify" /* 12722 */;
-import UserProfileActivityButtons from "UserProfileActivityButtons" /* 16299 */;
+import UserProfileActivityButtons from "UserProfileActivityButtons" /* 16300 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
-import RequestToStreamStore from "RequestToStreamStore" /* 16263 */;
+import RequestToStreamStore from "RequestToStreamStore" /* 16264 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
@@ -366,11 +366,11 @@ class ActivityCard {
     const style = user.style;
     const tmp = closure_24();
     let tmp2 = activity;
-    const tmp4 = activity(16282)(activity);
+    const tmp4 = activity(16283)(activity);
     const tmp5 = activity(7834);
     const analyticsLocations = tmp5(activity(7861).USER_PROFILE_LIVE_ACTIVITY_CARD).analyticsLocations;
     let id;
-    const tmp6 = activity(16288);
+    const tmp6 = activity(16289);
     if (voiceChannel != null) {
       id = voiceChannel.id;
     }
@@ -388,7 +388,7 @@ class ActivityCard {
       }
     }, items);
     const obj2 = { userId: user.id, onAction: tmp6Result };
-    tmp2(16289)(obj2);
+    tmp2(16290)(obj2);
     const items1 = [GuildStore, VoiceStateStore, ChannelStore];
     const obj3 = user(504);
     const stateFromStores = obj3.useStateFromStores(items1, () => {
@@ -451,7 +451,7 @@ class ActivityCard {
       return obj;
     });
     ({ requestToStreamChannel, isConnectedToRequestToStreamChannel, isRequestOnCooldown } = stateFromStoresObject);
-    const obj6 = user(16290);
+    const obj6 = user(16291);
     requestToStreamData = obj6.useRequestToStreamData(user.id, requestToStreamChannel);
     let tmp39Result10 = null;
     if (activity.type !== user(5787).ActivityTypes.CUSTOM_STATUS) {
@@ -483,10 +483,10 @@ class ActivityCard {
         const obj12 = { user, activity, application: stateFromStores1, onAction: tmp6Result };
         items5 = [closure_21(ActivityCardBody, obj12), , , , ];
         let tmp39Result6 = null;
-        if (tmp2(16275)(activity)) {
+        if (tmp2(16276)(activity)) {
           ({ start, end } = activity.timestamps);
           const obj13 = { start, end };
-          tmp39Result6 = tmp39(tmp2(16295), obj13);
+          tmp39Result6 = tmp39(tmp2(16296), obj13);
         }
         items5[1] = tmp39Result6;
         let tmp39Result7 = null;
@@ -494,7 +494,7 @@ class ActivityCard {
           tmp39Result7 = null;
           if (null != stateFromStores) {
             const obj14 = { guild: stateFromStores, channel: voiceChannel, onAction: tmp6Result, style: tmp.voiceChannelDivider };
-            tmp39Result7 = tmp39(tmp2(16296), obj14);
+            tmp39Result7 = tmp39(tmp2(16297), obj14);
           }
         }
         items5[2] = tmp39Result7;
@@ -515,10 +515,10 @@ class ActivityCard {
           }
           if (tmp2(10845)(activity)) {
             const obj16 = { activity, onAction: tmp6Result };
-            tmp39Result8 = tmp39(tmp10(16299).PlayOnSpotifyButton, obj16);
+            tmp39Result8 = tmp39(tmp10(16300).PlayOnSpotifyButton, obj16);
           } else if (tmp2(9570)(activity)) {
             const obj17 = { user, currentUser, activity, application: stateFromStores1, onAction: tmp6Result };
-            tmp39Result8 = tmp39(tmp10(16299).JoinActivityButton, obj17);
+            tmp39Result8 = tmp39(tmp10(16300).JoinActivityButton, obj17);
           } else {
             if (tmp2(10839)(activity)) {
               let supported_platforms = activity.supported_platforms;
@@ -541,7 +541,7 @@ class ActivityCard {
                     if (null != activity.session_id) {
                       if (null != stateFromStores1) {
                         const obj18 = { user, currentUser, activity, application: stateFromStores1, onAction: tmp6Result };
-                        tmp39Result8 = tmp39(tmp10(16299).JoinGameActivityButton, obj18);
+                        tmp39Result8 = tmp39(tmp10(16300).JoinGameActivityButton, obj18);
                       }
                     }
                   }
@@ -550,18 +550,18 @@ class ActivityCard {
             }
             if (tmp2(9094)(activity)) {
               const obj19 = { activity, onAction: tmp6Result };
-              tmp39Result8 = tmp39(tmp10(16299).WatchActivityButton, obj19);
+              tmp39Result8 = tmp39(tmp10(16300).WatchActivityButton, obj19);
             } else {
               tmp39Result8 = null;
               if (!tmp2(5789)(activity)) {
-                if (tmp2(16192)(activity)) {
+                if (tmp2(16193)(activity)) {
                   const obj20 = { type: constants2.XBOX, onAction: tmp6Result };
-                  tmp39Result8 = tmp39(tmp10(16299).ConnectPlatformButton, obj20);
+                  tmp39Result8 = tmp39(tmp10(16300).ConnectPlatformButton, obj20);
                 } else {
                   tmp39Result8 = null;
-                  if (tmp2(16271)(activity)) {
+                  if (tmp2(16272)(activity)) {
                     const obj21 = { type: constants2.PLAYSTATION, onAction: tmp6Result };
-                    tmp39Result8 = tmp39(tmp10(16299).ConnectPlatformButton, obj21);
+                    tmp39Result8 = tmp39(tmp10(16300).ConnectPlatformButton, obj21);
                   }
                 }
               }
@@ -778,7 +778,7 @@ function VoiceCallActivityCard(arg0) {
   dependencyMap = undefined;
   ({ isInChannel, style } = arg0);
   let tmp = closure_24();
-  const tmp4 = stateFromStores(16297)(channel);
+  const tmp4 = stateFromStores(16298)(channel);
   const tmp5 = stateFromStores(6022)(channel);
   let obj = channel(504);
   const items = [GuildStore];
@@ -797,10 +797,10 @@ function VoiceCallActivityCard(arg0) {
   ({ newestAnalyticsLocation: c2, analyticsLocations } = tmp9(stateFromStores(7861).USER_PROFILE_VOICE_ACTIVITY_CARD));
   let obj3 = { display: "voice", activity: { type: "VOICE" }, voiceChannelId: channel.id, user, analyticsLocations };
   tmp9(stateFromStores(7861).USER_PROFILE_VOICE_ACTIVITY_CARD);
-  const tmp11 = stateFromStores(16288)(obj3);
+  const tmp11 = stateFromStores(16289)(obj3);
   let closure_3 = tmp11;
   const obj4 = { userId: user.id, onAction: tmp11 };
-  stateFromStores(16289)(obj4);
+  stateFromStores(16290)(obj4);
   const obj5 = { style: items2, title: null, titleStyle: null, children: null };
   items2 = [tmp.card, style];
   const tmp14 = stateFromStores(7886);
@@ -823,7 +823,7 @@ function VoiceCallActivityCard(arg0) {
     const obj7 = { users: tmp4, guildId: id, showBackground: true };
     id = undefined;
     const obj6 = { style: tmp.body, children: items3 };
-    const tmp2Result = stateFromStores(16305);
+    const tmp2Result = stateFromStores(16306);
     if (stateFromStores != null) {
       id = stateFromStores.id;
     }
@@ -893,7 +893,7 @@ function VoiceCallActivityCard(arg0) {
     items3[1] = closure_22(closure_7, obj8);
     const items7 = [closure_22(closure_7, obj6), ];
     const obj21 = { channel, isInChannel, onAction: tmp11 };
-    items7[1] = closure_21(channel(16299).VoiceChannelButtons, obj21);
+    items7[1] = closure_21(channel(16300).VoiceChannelButtons, obj21);
     obj5.children = items7;
     return closure_22(tmp14, obj5);
   }

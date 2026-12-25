@@ -1,10 +1,10 @@
-// Module ID: 18948
-// Function ID: 18949
+// Module ID: 18949
+// Function ID: 18950
 // Name: GuildHomeChannelRow
-// Dependencies: [19, 1071, 5256, 5962, 21, 5398, 575, 1100, 13800, 1114, 16447, 2]
+// Dependencies: [19, 1071, 5256, 5962, 21, 5398, 575, 1100, 13800, 1114, 16448, 2]
 // Exports: default
 
-// Module 18948 (GuildHomeChannelRow)
+// Module 18949 (GuildHomeChannelRow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -51,7 +51,7 @@ export default function GuildHomeChannelRow(selected) {
   ({ name: intl2.string(tmp5(1114).t.VbpLyU), mode: DEFAULT });
   const BaseChannelName = tmp5(13800).BaseChannelName;
   intl2 = tmp5(1114).intl;
-  ({ mode: DEFAULT, IconComponent: tmp5(16447).SignPostIcon });
+  ({ mode: DEFAULT, IconComponent: tmp5(16448).SignPostIcon });
   const BaseChannelIcon = tmp5(13800).BaseChannelIcon;
   return <tmp7 onPress={callback} style={tmp.container} accessible accessibilityLabel={intl.string(tmp5(1114).t.VbpLyU)} accessibilityState={{ selected }} mode={DEFAULT} name={null} icon={null} />;
 };

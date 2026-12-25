@@ -1,10 +1,10 @@
-// Module ID: 15917
-// Function ID: 15918
+// Module ID: 15918
+// Function ID: 15919
 // Name: GuildActionSheetProgress
-// Dependencies: [19, 21, 5398, 575, 13919, 7024, 15918, 2]
+// Dependencies: [19, 21, 5398, 575, 13919, 7024, 15919, 2]
 // Exports: default
 
-// Module 15917 (GuildActionSheetProgress)
+// Module 15918 (GuildActionSheetProgress)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import GuildProgressUtils from "GuildProgressUtils" /* 13919 */;

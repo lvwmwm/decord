@@ -1,10 +1,10 @@
-// Module ID: 21111
-// Function ID: 21112
+// Module ID: 21112
+// Function ID: 21113
 // Name: useGuildSettingsRoleExampleMessage
 // Dependencies: [19, 1411, 1071, 6335, 11217, 1114, 8037, 12069, 2]
 // Exports: useGuildSettingsRoleExampleMessage
 
-// Module 21111 (useGuildSettingsRoleExampleMessage)
+// Module 21112 (useGuildSettingsRoleExampleMessage)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import MessageRecordUtils from "MessageRecordUtils" /* 6335 */;

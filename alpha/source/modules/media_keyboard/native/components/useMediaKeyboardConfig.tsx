@@ -1,10 +1,10 @@
-// Module ID: 19591
-// Function ID: 19592
+// Module ID: 19592
+// Function ID: 19593
 // Name: useMediaKeyboardConfig
 // Dependencies: [19, 1633, 1071, 8629, 13694, 7946, 11236, 11920, 2126, 2]
 // Exports: default
 
-// Module 19591 (useMediaKeyboardConfig)
+// Module 19592 (useMediaKeyboardConfig)
 import MediaKeyboardConstants from "MediaKeyboardConstants" /* 1633 */;
 import Server from "Server" /* 2126 */;
 import useUploadDisabledDefault from "useUploadDisabled" /* 13694 */;

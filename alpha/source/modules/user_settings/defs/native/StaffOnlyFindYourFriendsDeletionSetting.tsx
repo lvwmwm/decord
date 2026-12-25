@@ -1,9 +1,9 @@
-// Module ID: 17359
-// Function ID: 17360
+// Module ID: 17360
+// Function ID: 17361
 // Name: StaffOnlyFindYourFriendsDeletionSetting
 // Dependencies: [5, 17, 8660, 21, 1261, 1266, 5314, 14130, 1342, 6116, 12313, 14433, 2]
 
-// Module 17359 (StaffOnlyFindYourFriendsDeletionSetting)
+// Module 17360 (StaffOnlyFindYourFriendsDeletionSetting)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import _slicedToArray from "_slicedToArray" /* 5314 */;
@@ -17,7 +17,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, c4, c5, closure_2;
 
-const f115538 = (isLoading) => isLoading.isLoading;
+const f115569 = (isLoading) => isLoading.isLoading;
 function setFindYourFriendsDeletionIsLoading(isLoading) {
   let state;
   _require = isLoading;
@@ -131,7 +131,7 @@ obj = {
   },
   parent: MobileUserSettings.CONTENT_AND_SOCIAL_DISCORD,
   useIsDisabled: function useIsFindYourFriendsDeletionDisabled() {
-    return closure_6(f115538, _slicedToArray.shallow);
+    return closure_6(f115569, _slicedToArray.shallow);
   },
   onPress: function onFindYourFriendsDeletionPress() {
     return obj(...arguments);
@@ -139,7 +139,7 @@ obj = {
   usePredicate: useIsStaffOrDeveloperSettingPredicate.useStaffOrDeveloperSettingPredicate,
   useTrailing: function useIsFindYourFriendsDeletionTrailing() {
     let tmp = null;
-    if (closure_6(f115538, _slicedToArray.shallow)) {
+    if (closure_6(f115569, _slicedToArray.shallow)) {
       tmp = <ActivityIndicator />;
     }
     return tmp;

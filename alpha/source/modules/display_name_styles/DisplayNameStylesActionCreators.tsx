@@ -1,10 +1,10 @@
-// Module ID: 17150
-// Function ID: 17151
+// Module ID: 17151
+// Function ID: 17152
 // Name: DisplayNameStylesActionCreators
 // Dependencies: [572, 2]
 // Exports: markDisplayNameStyleEffectSeen, markDisplayNameStyleFontSeen, markDisplayNameStyleNewEffectsBadgeDismissed, markDisplayNameStyleNewFontsBadgeDismissed
 
-// Module 17150 (DisplayNameStylesActionCreators)
+// Module 17151 (DisplayNameStylesActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;
 

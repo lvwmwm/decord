@@ -1,9 +1,9 @@
-// Module ID: 17327
-// Function ID: 17328
+// Module ID: 17328
+// Function ID: 17329
 // Name: SensitiveContentFilterSetting
-// Dependencies: [8660, 1071, 12313, 1114, 6971, 17328, 2]
+// Dependencies: [8660, 1071, 12313, 1114, 6971, 17329, 2]
 
-// Module 17327 (SensitiveContentFilterSetting)
+// Module 17328 (SensitiveContentFilterSetting)
 import Constants from "Constants" /* 1071 */;
 import intl7 from "intl" /* 1114 */;
 import ImageWarningIcon from "ImageWarningIcon" /* 6971 */;

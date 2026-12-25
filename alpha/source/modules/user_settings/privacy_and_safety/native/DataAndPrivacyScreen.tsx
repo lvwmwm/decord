@@ -1,10 +1,10 @@
-// Module ID: 18596
-// Function ID: 18597
+// Module ID: 18597
+// Function ID: 18598
 // Name: DataAndPrivacyScreen
-// Dependencies: [19, 6076, 8660, 1071, 21, 18588, 17333, 1114, 2198, 17331, 9545, 1509, 17372, 17375, 12313, 17329, 17195, 2]
+// Dependencies: [19, 6076, 8660, 1071, 21, 18589, 17334, 1114, 2198, 17332, 9545, 1509, 17373, 17376, 12313, 17330, 17196, 2]
 // Exports: default
 
-// Module 18596 (DataAndPrivacyScreen)
+// Module 18597 (DataAndPrivacyScreen)
 import intl8 from "intl" /* 1114 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
 import SecureFramesUtils from "SecureFramesUtils" /* 9545 */;
@@ -64,9 +64,9 @@ export default function DataAndPrivacySettings() {
   const tmp3 = dependencyMap;
   let obj = stackNavigation(1509);
   stackNavigation = obj.useStackNavigation();
-  let obj2 = stackNavigation(18588);
+  let obj2 = stackNavigation(18589);
   const pinotDataPrivacySections = obj2.usePinotDataPrivacySections();
-  let obj3 = stackNavigation(17333);
+  let obj3 = stackNavigation(17334);
   let obj4 = { settings: items, subLabel: format(prop, obj5) };
   items = [MobileUserSettings.USE_DATA_TO_IMPROVE_DISCORD];
   const isProfilePrivacyLocked = obj3.useIsProfilePrivacyLocked();
@@ -114,7 +114,7 @@ export default function DataAndPrivacySettings() {
   let tmp14;
   const push2 = items1.push;
   if (isProfilePrivacyLocked) {
-    tmp14 = closure_8(tmp2(17331).ProfilePrivacyNotice, {});
+    tmp14 = closure_8(tmp2(17332).ProfilePrivacyNotice, {});
   }
   const obj19 = { label: tmp14, settings: items6, subLabel: intl7.format(tmp2(1114).t.N1P5gE, obj20) };
   items6 = [MobileUserSettings.PROFILE_PRIVACY];
@@ -178,8 +178,8 @@ export default function DataAndPrivacySettings() {
     HermesBuiltin.arraySpread(items, items3, tmp3 + 1);
     return createList(obj);
   }, items8);
-  const obj23 = { screen: tmp2(17329).SettingsScreen.DATA_AND_PRIVACY };
-  const tmp9Result = items1(17329);
-  items9 = [closure_8(tmp9Result, obj23), closure_8(items1(17195), { node: memo })];
+  const obj23 = { screen: tmp2(17330).SettingsScreen.DATA_AND_PRIVACY };
+  const tmp9Result = items1(17330);
+  items9 = [closure_8(tmp9Result, obj23), closure_8(items1(17196), { node: memo })];
   return closure_10(closure_9, obj22);
 };

@@ -1,10 +1,10 @@
-// Module ID: 15669
-// Function ID: 15670
+// Module ID: 15670
+// Function ID: 15671
 // Name: usePremiumTrialOfferCandidates
 // Dependencies: [6221, 6223, 1394, 8809, 6220, 563, 2]
 // Exports: usePremiumTrialOfferCandidates
 
-// Module 15669 (usePremiumTrialOfferCandidates)
+// Module 15670 (usePremiumTrialOfferCandidates)
 import GenericUserOffersExperimentDefault from "GenericUserOffersExperiment" /* 8809 */;
 import UserOfferStore from "UserOfferStore" /* 6221 */;
 import ReferralTrialStore from "ReferralTrialStore" /* 6223 */;

@@ -1,10 +1,10 @@
-// Module ID: 19549
-// Function ID: 19550
+// Module ID: 19550
+// Function ID: 19551
 // Name: conjurePreviewOpenDestination
 // Dependencies: [19, 5250, 5330, 5340, 1392, 7999, 1071, 6022, 15157, 11062, 5554, 5581, 504, 2]
 // Exports: useConjurePreviewOpenDestination
 
-// Module 19549 (conjurePreviewOpenDestination)
+// Module 19550 (conjurePreviewOpenDestination)
 import conjureAppChannelNameDefault from "conjureAppChannelName" /* 15157 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

@@ -1,10 +1,10 @@
-// Module ID: 18954
-// Function ID: 18955
+// Module ID: 18955
+// Function ID: 18956
 // Name: HubSideBarProgressOverview
-// Dependencies: [19, 10937, 21, 14119, 1114, 13919, 15918, 5834, 14123, 2128, 2]
+// Dependencies: [19, 10937, 21, 14119, 1114, 13919, 15919, 5834, 14123, 2128, 2]
 // Exports: default
 
-// Module 18954 (HubSideBarProgressOverview)
+// Module 18955 (HubSideBarProgressOverview)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
@@ -45,7 +45,7 @@ export default function HubSidebarProgressOverview(guild) {
     }
     const _Math = Math;
     const bound = Math.max(tmp(13919).MIN_PROGRESS_PERCENT, 100 * size / tmp12);
-    return jsx(guild(15918).GuildProgressOverviewView, {
+    return jsx(guild(15919).GuildProgressOverviewView, {
       onPress: function handlePress() {
           const obj = ActionSheetActionCreatorsDefault;
           const obj2 = { guild, analyticsSource: "Channels Sidebar" };

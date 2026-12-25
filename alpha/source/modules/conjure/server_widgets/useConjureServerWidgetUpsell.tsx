@@ -1,17 +1,17 @@
-// Module ID: 16354
-// Function ID: 16355
+// Module ID: 16355
+// Function ID: 16356
 // Name: useConjureServerWidgetUpsell
-// Dependencies: [32, 5, 19, 7987, 1234, 5262, 1392, 8051, 11038, 5231, 1198, 510, 16355, 16360, 504, 5490, 8019, 15402, 8031, 15467, 7840, 11039, 16361, 16362, 1114, 4499, 5790, 12366, 2]
+// Dependencies: [32, 5, 19, 7987, 1234, 5262, 1392, 8051, 11038, 5231, 1198, 510, 16356, 16361, 504, 5490, 8019, 15402, 8031, 15467, 7840, 11039, 16362, 16363, 1114, 4499, 5790, 12366, 2]
 // Exports: dismissServerWidgetUpsell, useConjureCopyWidgetUpsellCard, useConjureCopyWidgetUpsellOffers, useConjureServerWidgetUpsellDetails, useConjureServerWidgetUpsellOffers
 
-// Module 16354 (useConjureServerWidgetUpsell)
+// Module 16355 (useConjureServerWidgetUpsell)
 import Storage4 from "Storage" /* 510 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import ApplicationWidgetConfigStore2 from "ApplicationWidgetConfigStore" /* 7987 */;
 import conjureCopyWidgetOffer from "conjureCopyWidgetOffer" /* 11039 */;
 import useUserProfileWidgetsDefault from "useUserProfileWidgets" /* 15402 */;
-import useConjureServerWidgetOffers from "useConjureServerWidgetOffers" /* 16355 */;
-import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 16360 */;
+import useConjureServerWidgetOffers from "useConjureServerWidgetOffers" /* 16356 */;
+import useIsWidgetLimitReachedDefault from "useIsWidgetLimitReached" /* 16361 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -449,7 +449,7 @@ export function useConjureCopyWidgetUpsellCard(userId, widget) {
     const merged = Object.assign(applicationId);
     return obj;
   }, items);
-  let obj2 = applicationId(16361);
+  let obj2 = applicationId(16362);
   const conjureWidgetAdd = obj2.useConjureWidgetAdd(_asyncToGenerator(async (arg0, value) => {
     let closure_0;
     if (c2 === 2) {

@@ -1,9 +1,9 @@
-// Module ID: 17878
-// Function ID: 17879
+// Module ID: 17879
+// Function ID: 17880
 // Name: NoiseSuppressionKrispSetting
 // Dependencies: [2140, 8660, 14891, 14892, 1114, 504, 12313, 2]
 
-// Module 17878 (NoiseSuppressionKrispSetting)
+// Module 17879 (NoiseSuppressionKrispSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl4 from "intl" /* 1114 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;

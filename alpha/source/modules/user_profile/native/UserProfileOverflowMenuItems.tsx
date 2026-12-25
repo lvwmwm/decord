@@ -1,10 +1,10 @@
-// Module ID: 16251
-// Function ID: 16252
+// Module ID: 16252
+// Function ID: 16253
 // Name: UserProfileOverflowMenuItems
-// Dependencies: [1071, 12192, 1114, 8196, 5834, 12196, 2128, 1267, 8191, 12193, 16252, 16252, 8494, 1383, 14072, 1259, 7868, 5598, 6115, 7874, 2]
+// Dependencies: [1071, 12192, 1114, 8196, 5834, 12196, 2128, 1267, 8191, 12193, 16253, 16253, 8494, 1383, 14072, 1259, 7868, 5598, 6115, 7874, 2]
 // Exports: getBlockMenuItem, getDeveloperCopyMenuItem, getIgnoreMenuItem, getReportMenuItem
 
-// Module 16251 (UserProfileOverflowMenuItems)
+// Module 16252 (UserProfileOverflowMenuItems)
 import intl6 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
@@ -18,7 +18,7 @@ import SafetyToastsActionCreatorsDefault from "SafetyToastsActionCreators" /* 81
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8196 */;
 import ReportModals from "ReportModals" /* 8494 */;
 import UserProfileAlertUtils from "UserProfileAlertUtils" /* 14072 */;
-import BotReportChooser from "BotReportChooser" /* 16252 */;
+import BotReportChooser from "BotReportChooser" /* 16253 */;
 import Constants from "Constants" /* 1071 */;
 import RestrictionConfirmationConstants from "RestrictionConfirmationConstants" /* 12192 */;
 import size from "module_2" /* 2 */;
@@ -180,7 +180,7 @@ export function getReportMenuItem(user, isInIarUserReportingExperiment) {
           if (user.bot) {
             const openLazy = ActionSheetActionCreatorsDefault.openLazy;
             const obj4 = { user, entrypoint, contextualGuildId: tmp3, contextualChannelId: importDefault };
-            const tmp19 = asyncRequire(16252, dependencyMap.paths);
+            const tmp19 = asyncRequire(16253, dependencyMap.paths);
             openLazy(tmp19, BotReportChooser.BOT_REPORT_CHOOSER_KEY, obj4, "replaceAll");
           } else {
             const obj2 = ReportModals;

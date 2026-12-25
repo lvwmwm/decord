@@ -1,9 +1,9 @@
-// Module ID: 18622
-// Function ID: 18623
+// Module ID: 18623
+// Function ID: 18624
 // Name: DoubleTapToReactSetting
 // Dependencies: [8660, 12313, 1114, 5226, 2]
 
-// Module 18622 (DoubleTapToReactSetting)
+// Module 18623 (DoubleTapToReactSetting)
 import intl2 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;

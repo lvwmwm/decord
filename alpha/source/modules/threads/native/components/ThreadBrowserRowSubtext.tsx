@@ -1,10 +1,10 @@
-// Module ID: 20042
-// Function ID: 20043
+// Module ID: 20043
+// Function ID: 20044
 // Name: ThreadBrowserRowSubtext
 // Dependencies: [19, 17, 5399, 5311, 1392, 8457, 1071, 1082, 21, 5398, 575, 504, 8488, 6899, 6800, 5925, 1114, 5598, 12965, 6711, 11, 1189, 8767, 8647, 2]
 // Exports: ThreadSubtext
 
-// Module 20042 (ThreadBrowserRowSubtext)
+// Module 20043 (ThreadBrowserRowSubtext)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;

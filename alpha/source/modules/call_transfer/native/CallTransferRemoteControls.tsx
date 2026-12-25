@@ -1,10 +1,10 @@
-// Module ID: 20546
-// Function ID: 20547
+// Module ID: 20547
+// Function ID: 20548
 // Name: CallTransferRemoteControls
-// Dependencies: [19, 17, 502, 5590, 12144, 1071, 12117, 12141, 21, 5398, 575, 7024, 14886, 19224, 14852, 19225, 504, 19259, 1114, 3651, 12116, 1662, 9113, 19265, 19247, 19245, 19250, 5924, 9520, 9522, 13138, 9501, 5833, 5836, 9516, 9518, 13974, 5939, 13973, 12292, 5231, 19282, 19280, 12143, 5834, 6116, 13972, 6940, 1109, 19229, 6125, 9314, 2]
+// Dependencies: [19, 17, 502, 5590, 12144, 1071, 12117, 12141, 21, 5398, 575, 7024, 14886, 19225, 14852, 19226, 504, 19260, 1114, 3651, 12116, 1662, 9113, 19266, 19248, 19246, 19251, 5924, 9520, 9522, 13138, 9501, 5833, 5836, 9516, 9518, 13974, 5939, 13973, 12292, 5231, 19283, 19281, 12143, 5834, 6116, 13972, 6940, 1109, 19230, 6125, 9314, 2]
 // Exports: CallTransferRemoteControls
 
-// Module 20546 (CallTransferRemoteControls)
+// Module 20547 (CallTransferRemoteControls)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -17,9 +17,9 @@ import Card_Card from "Card/Card" /* 7024 */;
 import CallsUtils from "CallsUtils" /* 9501 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 12117 */;
 import SoundboardActionCreators from "SoundboardActionCreators" /* 12292 */;
-import CallTransferActionCreators from "CallTransferActionCreators" /* 19265 */;
-import useSoundboardConfig from "useSoundboardConfig" /* 19280 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 19282 */;
+import CallTransferActionCreators from "CallTransferActionCreators" /* 19266 */;
+import useSoundboardConfig from "useSoundboardConfig" /* 19281 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 19283 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import VoiceStateStore from "VoiceStateStore" /* 5590 */;
@@ -114,11 +114,11 @@ export function CallTransferRemoteControls(channel) {
   let tmp2 = channel;
   let obj = channel(14886);
   const canChannelUseSoundboard = obj.useCanChannelUseSoundboard(channel);
-  let obj2 = channel(19224);
+  let obj2 = channel(19225);
   const canInviteMembers = obj2.useCanInviteMembers(channel.id);
   let tmp6 = sessionId;
   const tmp7 = sessionId(14852)(channel);
-  let obj3 = channel(19225);
+  let obj3 = channel(19226);
   dependencyMap = obj3.useInviteMembersCallback(channel.id);
   let obj4 = channel(504);
   const items = [flag3, flag4];
@@ -164,7 +164,7 @@ export function CallTransferRemoteControls(channel) {
   if (flag5 == null) {
     flag5 = false;
   }
-  const tmp2Result = tmp2(19259);
+  const tmp2Result = tmp2(19260);
   const transferDevice = tmp2Result.useTransferDevice(sessionId);
   name = transferDevice.name;
   const glyph = transferDevice.glyph;
@@ -238,16 +238,16 @@ export function CallTransferRemoteControls(channel) {
   View = tmp6(1662).View;
   const obj7 = { style: items8, children: items9 };
   items8 = [tmp.dockRow, animatedStyle1];
-  const obj8 = { style: tmp.tile, children: closure_10(tmp2(19247).DockChannelIcon, { streaming: false }) };
+  const obj8 = { style: tmp.tile, children: closure_10(tmp2(19248).DockChannelIcon, { streaming: false }) };
   const View2 = tmp6(1662).View;
   items9 = [closure_10(flag2, obj8), , ];
   const obj9 = { style: tmp.identity, children: closure_10(TransferStatusText, obj10) };
   obj10 = { status: tmp2Result8.getHeldCallStatus(name, glyph) };
-  TransferStatusText = tmp2(19245).TransferStatusText;
-  tmp2Result8 = tmp2(19250);
+  TransferStatusText = tmp2(19246).TransferStatusText;
+  tmp2Result8 = tmp2(19251);
   items9[1] = closure_10(flag2, obj9);
   const obj11 = { channelId: channel.id, sessionId };
-  items9[2] = closure_10(tmp2(19250).CallTransferButton, obj11);
+  items9[2] = closure_10(tmp2(19251).CallTransferButton, obj11);
   items10 = [closure_11(View2, obj7), ];
   const obj12 = { spacing: tmp6(575).space.PX_8, children: items12 };
   const Stack = tmp2(5924).Stack;

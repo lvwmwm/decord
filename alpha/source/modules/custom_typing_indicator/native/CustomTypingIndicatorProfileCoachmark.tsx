@@ -1,10 +1,10 @@
-// Module ID: 20126
-// Function ID: 20127
+// Module ID: 20127
+// Function ID: 20128
 // Name: CustomTypingIndicatorProfileCoachmark
 // Dependencies: [19, 17, 1071, 5245, 21, 5398, 575, 1114, 4501, 7834, 7861, 8443, 11984, 13466, 1405, 13469, 13470, 2]
 // Exports: default
 
-// Module 20126 (CustomTypingIndicatorProfileCoachmark)
+// Module 20127 (CustomTypingIndicatorProfileCoachmark)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

@@ -42,7 +42,7 @@ function measure(arg0) {
 }
 let obj = function _readManifest() {
   obj = _asyncToGenerator(async (arg0, value) => {
-    let obj3;
+    let obj6;
     if (c2 === 2) {
       c2 = 3;
       throw new TypeError("Generator functions may not be called on executing generators");
@@ -65,24 +65,24 @@ let obj = function _readManifest() {
             throw value;
           } else if (arg0 === 2) {
             c2 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
+            const obj3 = { value, done: true };
+            return obj3;
           } else {
             closure_0 = undefined;
             const _HermesInternal = HermesInternal;
             c1 = 1;
             c2 = 1;
-            const obj5 = { value: obj3.readFile("documents", "" + metroRequire + "/" + hasOwnProperty, "utf8"), done: false };
-            obj3 = FileManagerUtils;
-            return obj5;
+            const obj4 = { value: obj6.readFile("documents", "" + metroRequire + "/" + hasOwnProperty, "utf8"), done: false };
+            obj6 = FileManagerUtils;
+            return obj4;
           }
         } else if (arg0 === 1) {
           c2 = 3;
           throw value;
         } else if (arg0 === 2) {
           c2 = 3;
-          const obj6 = { value, done: true };
-          return obj6;
+          const obj5 = { value, done: true };
+          return obj5;
         } else {
           closure_0 = value;
           let parsed = null;
@@ -94,9 +94,9 @@ let obj = function _readManifest() {
           obj = { value: parsed, done: true };
           return obj;
         }
-      } catch (tmp16) {
+      } catch (tmp11) {
         c2 = 3;
-        throw tmp16;
+        throw tmp11;
       }
     }
   });

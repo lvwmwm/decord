@@ -1,12 +1,12 @@
-// Module ID: 20983
-// Function ID: 20984
+// Module ID: 20984
+// Function ID: 20985
 // Name: GuildSettingsModalIntegrationsApps
-// Dependencies: [19, 20973, 21, 5398, 5916, 575, 504, 7113, 20984, 9412, 7022, 5924, 5925, 17828, 12609, 20062, 12706, 2]
+// Dependencies: [19, 20974, 21, 5398, 5916, 575, 504, 7113, 20985, 9412, 7022, 5924, 5925, 17829, 12609, 20063, 12706, 2]
 // Exports: default
 
-// Module 20983 (GuildSettingsModalIntegrationsApps)
+// Module 20984 (GuildSettingsModalIntegrationsApps)
 import react from "react" /* 19 */;
-import ApplicationSubscriptionsStore from "ApplicationSubscriptionsStore" /* 20973 */;
+import ApplicationSubscriptionsStore from "ApplicationSubscriptionsStore" /* 20974 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

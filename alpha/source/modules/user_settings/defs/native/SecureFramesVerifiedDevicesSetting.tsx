@@ -1,9 +1,9 @@
-// Module ID: 18582
-// Function ID: 18583
+// Module ID: 18583
+// Function ID: 18584
 // Name: SecureFramesVerifiedDevicesSetting
-// Dependencies: [8660, 1071, 12313, 1114, 18583, 2]
+// Dependencies: [8660, 1071, 12313, 1114, 18584, 2]
 
-// Module 18582 (SecureFramesVerifiedDevicesSetting)
+// Module 18583 (SecureFramesVerifiedDevicesSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;

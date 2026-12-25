@@ -1,9 +1,9 @@
-// Module ID: 17869
-// Function ID: 17870
+// Module ID: 17870
+// Function ID: 17871
 // Name: VoiceSetting
-// Dependencies: [2140, 1071, 504, 1114, 12313, 13138, 17870, 2]
+// Dependencies: [2140, 1071, 504, 1114, 12313, 13138, 17871, 2]
 
-// Module 17869 (VoiceSetting)
+// Module 17870 (VoiceSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl3 from "intl" /* 1114 */;
 import MicrophoneIcon from "MicrophoneIcon" /* 13138 */;

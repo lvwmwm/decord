@@ -27,7 +27,7 @@ import PremiumConstants from "PremiumConstants" /* 1394 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let c2, c21, c22, closure_31, gift_info_options, importDefault, oldProductId, purchaseResult, v0;
+let c2, c21, c22, closure_31, gift_info_options, importDefault, oldProductId, v0;
 
 let c10;
 let c9;
@@ -36,41 +36,107 @@ let closure_15;
 let closure_18;
 let closure_19;
 let map1;
-const f100929 = (item) => map.set(item, closure_1);
-const f100935 = async () => {
+const f100943 = (item) => map.set(item, closure_1);
+const f100949 = async () => {
   closure_0 = [...arguments];
   let c5 = 0;
   let c6 = 0;
   let c4 = 0;
-  const iter = (async () => {
-    await "formatToPlainString";
-    const items = [];
-    HermesBuiltin.arraySpread(items, closure_0, 0);
-    await HermesBuiltin.apply(closure_130_0, items, undefined);
-    closure_2 = closure_3;
-    closure_1 = null != closure_2 && typeof closure_2 === "object";
-    const tmp10 = null != closure_2 && typeof closure_2 === "object";
-    const tmp14 = closure_1;
-    if (!tmp14) {
-      let tmp23;
-      const tmp20 = closure_1_53;
-      const tmp21 = closure_2;
-      if (null != closure_130_2) {
-        tmp23 = { source: tmp22 };
+  const iter = (async (arg0, value) => {
+    if (c6 === 2) {
+      c6 = 3;
+      throw new TypeError("Generator functions may not be called on executing generators");
+    } else if (tmp4 === 3) {
+      if (arg0 === 1) {
+        throw value;
+      } else if (arg0 === 2) {
+        return { value, done: true };
+      } else {
+        return { value: "JSON", done: null };
       }
-      const obj7 = { tags: tmp23 };
-      tmp20(tmp21, obj7);
-      const tmp25 = closure_1;
-      if (tmp25) {
-        set.add(closure_2);
+    } else {
+      try {
+        c6 = 2;
+        if (0 === c5) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            return { value, done: true };
+          } else {
+            closure_2 = tmp;
+            closure_1 = undefined;
+            c5 = 1;
+            c6 = 1;
+            return { value: "formatToPlainString", done: true };
+          }
+        } else if (1 === c5) {
+          if (arg0 === 1) {
+            c6 = 3;
+            throw value;
+          } else if (arg0 === 2) {
+            c6 = 3;
+            return { value, done: true };
+          } else {
+            c4 = 1;
+            const items = [];
+            HermesBuiltin.arraySpread(items, closure_0, 0);
+            c5 = 3;
+            c6 = 1;
+            const obj5 = { value: HermesBuiltin.apply(closure_130_0, items, undefined), done: false };
+            return obj5;
+          }
+        } else if (2 === c5) {
+          c4 = 0;
+          closure_2 = closure_3;
+          closure_1 = null != closure_2 && typeof closure_2 === "object";
+          const tmp10 = null != closure_2 && typeof closure_2 === "object";
+          const tmp14 = closure_1;
+          if (!tmp14) {
+            let tmp23;
+            const tmp20 = closure_1_53;
+            const tmp21 = closure_2;
+            if (null != closure_130_2) {
+              tmp23 = { source: tmp22 };
+              const obj6 = { source: tmp22 };
+            }
+            const obj7 = { tags: tmp23 };
+            tmp20(tmp21, obj7);
+            const tmp25 = closure_1;
+            if (tmp25) {
+              set.add(closure_2);
+            }
+          }
+          const tmp32 = closure_130_1;
+          if (tmp32) {
+            throw closure_2;
+          } else {
+            c6 = 3;
+            return { value: "JSON", done: null };
+          }
+        } else if (arg0 === 1) {
+          c6 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c4 = 0;
+          c6 = 3;
+          return { value, done: true };
+        } else {
+          c4 = 0;
+          c6 = 3;
+          return { value, done: true };
+        }
+      } catch (tmp44) {
+        closure_3 = tmp44;
+        if (0 === c4) {
+          c6 = 3;
+          throw tmp44;
+        } else {
+          c5 = 2;
+        }
       }
     }
-    const tmp32 = closure_130_1;
-    if (tmp32) {
-      throw closure_2;
-    }
-    await "JSON";
-    return value;
   })();
   iter.next();
   return iter;
@@ -180,7 +246,7 @@ let obj = function _fetchDesktopSubscriptionSkus() {
             user = undefined;
             c21 = 1;
             c22 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {
@@ -612,7 +678,7 @@ function retryFailedInAppSkus() {
           }
         }
       });
-      const item2 = found.forEach(f100929);
+      const item2 = found.forEach(f100943);
     } else {
       const tmp6 = c40;
       if (!tmp6) {
@@ -1070,7 +1136,7 @@ _asyncToGenerator(async (arg0, value) => {
           value = undefined;
           c5 = 1;
           c6 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === c5) {
         if (arg0 === 1) {
@@ -1153,7 +1219,7 @@ _asyncToGenerator(async (arg0, value) => {
   }
 });
 const loadSubscriptionSkus = "loadSubscriptionSkus";
-const importDefaultResultResult = _asyncToGenerator(f100935);
+const importDefaultResultResult = _asyncToGenerator(f100949);
 _asyncToGenerator(async () => {
   let closure_0 = arg0;
   let c5 = 0;
@@ -1214,7 +1280,7 @@ _asyncToGenerator(async () => {
             value = undefined;
             c5 = 1;
             c6 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c5) {
           if (arg0 === 1) {
@@ -1296,7 +1362,7 @@ _asyncToGenerator(async () => {
   return iter;
 });
 const loadInAppSkus = "loadInAppSkus";
-const importDefaultResultResult1 = _asyncToGenerator(f100935);
+const importDefaultResultResult1 = _asyncToGenerator(f100949);
 _asyncToGenerator(async (arg0, value) => {
   if (c0 === 2) {
     c0 = 3;
@@ -1346,7 +1412,7 @@ _asyncToGenerator(async (arg0, value) => {
   }
 });
 const loadSkus = "loadSkus";
-const importDefaultResultResult2 = _asyncToGenerator(f100935);
+const importDefaultResultResult2 = _asyncToGenerator(f100949);
 let tmp11 = new BackoffDefault(5000, 300000, true);
 let closure_29 = tmp11;
 let c30 = 0;
@@ -1364,6 +1430,7 @@ let tmp18 = new BackoffDefault(1000, 60000);
 let closure_39 = tmp18;
 let c40 = false;
 _asyncToGenerator(async (arg0, offer_id, arg2) => {
+  let trackResult;
   closure_0 = arg0;
   let closure_2 = arg2;
   let c8 = 0;
@@ -1399,17 +1466,17 @@ _asyncToGenerator(async (arg0, offer_id, arg2) => {
             closure_4 = undefined;
             closure_2 = state.getState().analyticsByProductId[product_id];
             v0 = 1;
-            purchaseResult = closure_1_21.purchase(product_id, offer_id, closure_2);
             c8 = 2;
             c9 = 1;
-            return { value: purchaseResult, done: false };
+            const obj4 = { value: closure_1_21.purchase(product_id, offer_id, closure_2), done: false };
+            return obj4;
           }
         } else if (1 === tmp4) {
           v0 = 0;
           message = closure_6;
           const obj5 = { tags: obj6 };
           obj6 = { productId: product_id };
-          purchaseResult = closure_1_53(message, obj5);
+          closure_1_53(message, obj5);
           succeededOnlyFields = closure_2;
           if (closure_2 == null) {
             succeededOnlyFields = {};
@@ -1421,7 +1488,7 @@ _asyncToGenerator(async (arg0, offer_id, arg2) => {
           const GPLAY_PURCHASE_FAILED = constants.GPLAY_PURCHASE_FAILED;
           offer_id(closure_2[19]);
           const merged = Object.assign(closure_4);
-          purchaseResult = track(GPLAY_PURCHASE_FAILED, obj7);
+          track(GPLAY_PURCHASE_FAILED, obj7);
           throw message;
         } else if (arg0 === 1) {
           c9 = 3;
@@ -1435,11 +1502,11 @@ _asyncToGenerator(async (arg0, offer_id, arg2) => {
           c9 = 3;
           return { value: "JSON", done: null };
         }
-      } catch (tmp37) {
-        closure_6 = tmp37;
+      } catch (tmp32) {
+        closure_6 = tmp32;
         if (0 === v0) {
           c9 = 3;
-          throw tmp37;
+          throw tmp32;
         } else {
           c8 = 1;
         }
@@ -1476,8 +1543,8 @@ let _require = _asyncToGenerator(async (arg0, value) => {
         } else {
           let closure_1 = tmp;
           _require = tmp4;
-          const obj6 = BillingPlatformUtils;
-          if (obj6.isGooglePlayBillingSupported()) {
+          const obj9 = BillingPlatformUtils;
+          if (obj9.isGooglePlayBillingSupported()) {
             c3 = 1;
             c4 = 2;
             c5 = 1;
@@ -1514,9 +1581,9 @@ let _require = _asyncToGenerator(async (arg0, value) => {
               }
             }
             if (true !== hasItem1) {
-              const obj7 = { tags: { source: "getUserCountry" } };
+              const obj6 = { tags: { source: "getUserCountry" } };
               const obj3 = closure_129_0(closure_129_2[24]);
-              const result = obj3.captureBillingException(_require, obj7);
+              const result = obj3.captureBillingException(_require, obj6);
             }
             c5 = 3;
             return { value: null, done: true };
@@ -1527,27 +1594,27 @@ let _require = _asyncToGenerator(async (arg0, value) => {
         if (_require != null) {
           message1 = _require.message;
         }
-        const obj8 = { error: message1 };
-        warn("[getUserCountry] Failed to get user country from Google Play Billing", obj8);
+        const obj7 = { error: message1 };
+        warn("[getUserCountry] Failed to get user country from Google Play Billing", obj7);
       } else if (arg0 === 1) {
         c5 = 3;
         throw value;
       } else if (arg0 === 2) {
         c3 = 0;
         c5 = 3;
-        const obj9 = { value, done: true };
-        return obj9;
+        const obj8 = { value, done: true };
+        return obj8;
       } else {
         c3 = 0;
         c5 = 3;
         obj = { value, done: true };
         return obj;
       }
-    } catch (tmp30) {
-      closure_2 = tmp30;
+    } catch (tmp28) {
+      closure_2 = tmp28;
       if (0 === c3) {
         c5 = 3;
-        throw tmp30;
+        throw tmp28;
       } else {
         c4 = 1;
       }
@@ -1556,7 +1623,7 @@ let _require = _asyncToGenerator(async (arg0, value) => {
 });
 let c1 = true;
 const getUserCountry = "getUserCountry";
-const importDefaultResultResult3 = _asyncToGenerator(f100935);
+const importDefaultResultResult3 = _asyncToGenerator(f100949);
 let items1 = [, , , , ];
 ({ SERVICE_DISCONNECTED: arr2[0], SERVICE_TIMEOUT: arr2[1], BILLING_UNAVAILABLE: arr2[2], BILLING_CLIENT_NOT_READY: arr2[3], DEVELOPER_ERROR: arr2[4] } = Constants.GPlayBillingResult);
 const set3 = new Set(items1.map(String));
@@ -1604,7 +1671,7 @@ export function ensureSkusLoaded(items) {
         }
         if (isOnlineResult) {
           const tmp13 = (async (arg0, value) => {
-            const f144768 = (item) => null != product.getProduct(item);
+            const f144811 = (item) => null != product.getProduct(item);
             if (c5 === 2) {
               c5 = 3;
               throw new TypeError("Generator functions may not be called on executing generators");
@@ -1642,7 +1709,7 @@ export function ensureSkusLoaded(items) {
                   c3 = 0;
                   c31 = null;
                   const tmp19 = closure_2;
-                  if (closure_129_0.every(f144768)) {
+                  if (closure_129_0.every(f144811)) {
                     closure_1_29.succeed();
                     let closure_30 = 0;
                   } else {
@@ -1657,7 +1724,7 @@ export function ensureSkusLoaded(items) {
                 } else if (arg0 === 2) {
                   c3 = 0;
                   c31 = null;
-                  if (closure_129_0.every(f144768)) {
+                  if (closure_129_0.every(f144811)) {
                     closure_1_29.succeed();
                     closure_30 = 0;
                   } else {
@@ -1671,7 +1738,7 @@ export function ensureSkusLoaded(items) {
                 } else {
                   c3 = 0;
                   c31 = null;
-                  if (closure_129_0.every(f144768)) {
+                  if (closure_129_0.every(f144811)) {
                     closure_1_29.succeed();
                     closure_30 = 0;
                   } else {
@@ -1818,7 +1885,7 @@ export function retainInAppSkus(c0) {
         }
       }
     });
-    const item2 = found.forEach(f100929);
+    const item2 = found.forEach(f100943);
   }
   const items1 = [...set1];
   if (items1.some(hasInAppSkuRetries)) {

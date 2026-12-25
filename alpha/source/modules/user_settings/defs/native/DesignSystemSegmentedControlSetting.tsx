@@ -1,9 +1,9 @@
-// Module ID: 18441
-// Function ID: 18442
+// Module ID: 18442
+// Function ID: 18443
 // Name: DesignSystemSegmentedControlSetting
-// Dependencies: [8660, 1071, 12313, 18442, 2]
+// Dependencies: [8660, 1071, 12313, 18443, 2]
 
-// Module 18441 (DesignSystemSegmentedControlSetting)
+// Module 18442 (DesignSystemSegmentedControlSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;

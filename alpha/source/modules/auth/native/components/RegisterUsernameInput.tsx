@@ -1,20 +1,20 @@
-// Module ID: 18709
-// Function ID: 18710
+// Module ID: 18710
+// Function ID: 18711
 // Name: RegisterUsernameInput
-// Dependencies: [109, 32, 19, 18685, 21, 5398, 1662, 17213, 5924, 7139, 575, 5925, 1114, 15994, 7135, 1383, 2]
+// Dependencies: [109, 32, 19, 18686, 21, 5398, 1662, 17214, 5924, 7139, 575, 5925, 1114, 15995, 7135, 1383, 2]
 // Exports: RegisterUsernameInput
 
-// Module 18709 (RegisterUsernameInput)
+// Module 18710 (RegisterUsernameInput)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import useFocusRefOnNavigationDefault from "useFocusRefOnNavigation" /* 15994 */;
-import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 17213 */;
+import useFocusRefOnNavigationDefault from "useFocusRefOnNavigation" /* 15995 */;
+import UniqueUsernamesTypes from "UniqueUsernamesTypes" /* 17214 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18685 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18686 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -160,7 +160,7 @@ export function RegisterUsernameInput(setUsername) {
     type = usernameStatus.type;
   }
   str2 = undefined;
-  if (type === tmp15(17213).NameValidationState.ERROR) {
+  if (type === tmp15(17214).NameValidationState.ERROR) {
     str2 = "error";
   }
   const obj6 = { children: items3 };

@@ -1,10 +1,10 @@
-// Module ID: 19862
-// Function ID: 19863
+// Module ID: 19863
+// Function ID: 19864
 // Name: conjureCreateForm
 // Dependencies: [2]
 // Exports: isConjureEligibleGuild
 
-// Module 19862 (conjureCreateForm)
+// Module 19863 (conjureCreateForm)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/create/conjureCreateForm.tsx");

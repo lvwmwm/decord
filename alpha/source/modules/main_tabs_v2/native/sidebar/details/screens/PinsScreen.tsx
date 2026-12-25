@@ -1,9 +1,9 @@
-// Module ID: 20209
-// Function ID: 20210
+// Module ID: 20210
+// Function ID: 20211
 // Name: PinsScreen
-// Dependencies: [19, 17, 5250, 9307, 21, 5398, 575, 1512, 504, 12390, 20049, 2]
+// Dependencies: [19, 17, 5250, 9307, 21, 5398, 575, 1512, 504, 12390, 20050, 2]
 
-// Module 20209 (PinsScreen)
+// Module 20210 (PinsScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

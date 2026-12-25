@@ -14,7 +14,7 @@ import Constants from "Constants" /* 1082 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let MAX_SAFE_INTEGER, c8, closure_15, closure_16, event_queue_batch_count, event_queue_batch_max_size, event_queue_rejection_count, fingerprint, first_seen_event_sequence_number, id, map, rpc_failure_count, rpc_success_count, set, telemetry_period_start_timestamp, trace, userId, v4Result;
+let MAX_SAFE_INTEGER, closure_15, closure_16, event_queue_batch_count, event_queue_batch_max_size, event_queue_rejection_count, fingerprint, first_seen_event_sequence_number, id, map, rpc_failure_count, rpc_success_count, set, telemetry_period_start_timestamp, trace, userId, v4Result;
 
 let closure_4;
 let hasOwnProperty;
@@ -196,201 +196,149 @@ export const analyticsTrackingStoreMaker = (getLaunchSignature) => {
       let c7;
       let closure_1;
       let closure_4;
+      let closure_5;
+      let flag;
+      let scienceBatchesResult;
+      let sendBatch;
       let substr;
-      let tmp3;
+      let tmp4;
       let closure_0 = arg0;
       let closure_2 = arg2;
-      if (c8 === 2) {
-        c8 = 3;
-        throw new TypeError("Generator functions may not be called on executing generators");
-      } else if (tmp3 === 3) {
+      if (1 === tmp4) {
         if (arg0 === 1) {
+          let c8 = 3;
           throw value;
         } else if (arg0 === 2) {
-          let obj2 = { value, done: true };
-          return obj2;
+          c8 = 3;
+          const obj5 = { value, done: true };
+          return obj5;
         } else {
+          let closure_3 = analyticsToken;
+          const _Date = Date;
+          const client_send_timestamp = Date.now();
+          closure_5 = closure_0.map((properties) => {
+            let obj2;
+            obj = { properties: obj2 };
+            const merged = Object.assign(properties);
+            obj2 = { client_send_timestamp };
+            const merged1 = Object.assign(properties.properties);
+            return obj;
+          });
+          c6 = false;
+          const obj9 = closure_0(closure_2[5]);
+          scienceBatchesResult = obj9.scienceBatches(closure_5, closure_3, (resolve) => {
+            c6 = true;
+            resolve = resolve.resolve;
+            if (resolve != null) {
+              resolve();
+            }
+            logger.warn("Dropping analytics event that exceeds the request byte budget");
+          });
+          logger = scienceBatchesResult;
+          const tmp51 = flag;
+          if (!tmp51) {
+            closure_8 = 0;
+            scienceBatchesResult = closure_8;
+          } else {
+            scienceBatchesResult = logger;
+            const warnResult = logger.warn("Dropping analytics group that cannot fit in one request");
+          }
+          c8 = 3;
           return { value: "JSON", done: null };
         }
       } else {
-        let closure_5;
-        try {
-          let flag;
-          let closure_3;
-          let sendBatch;
-          c8 = 2;
-          let tmp4 = logger;
-          if (0 === logger) {
-            if (arg0 === 1) {
-              c8 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c8 = 3;
-              const obj3 = { value, done: true };
-              return obj3;
-            } else {
-              let client_send_timestamp = tmp;
-              flag = undefined;
-              let obj4 = closure_2;
-              if (closure_2 === undefined) {
-                obj4 = {};
+        if (2 === tmp4) {
+          scienceBatchesResult = closure_5;
+          c6 = 0;
+          const status = closure_5;
+          if (413 === status.status) {
+            logger.warn("Dropping analytics batch rejected as too large");
+            const events = logger[closure_8].events;
+            const item = events.forEach((resolve) => {
+              resolve = resolve.resolve;
+              let resolveResult;
+              if (resolve != null) {
+                resolveResult = resolve();
               }
-              flag = obj4.requireSingleRequest ?? false;
-              closure_3 = undefined;
-              client_send_timestamp = undefined;
-              closure_5 = undefined;
-              c6 = undefined;
-              closure_8 = undefined;
-              sendBatch = function sendBatch(c7) {
-                const body = c7.body;
-                headers = undefined;
-                if (null != c6) {
-                  return tmp2(tmp, closure_3, body);
-                } else {
-                  let tmp3 = closure_1;
-                  if (closure_1 == null) {
-                    tmp3 = closure_2_2;
-                  }
-                  headers = { "Content-Type": "application/json" };
-                  const tmp4 = c24;
-                  if (!tmp4) {
-                    const obj2 = closure_0(closure_2[6]);
-                    headers[c6] = obj2.v4();
-                    c24 = true;
-                    v4Result = obj2.v4();
-                  }
-                  const HTTP = closure_0(closure_2[7]).HTTP;
-                  const request = { url: tmp3, headers, body, retries: 3, rejectWithError: false };
-                  const postResult = HTTP.post(request);
-                  return postResult.then((headers) => {
-                    if (obj[closure_2_6]) {
-                      let tmp3;
-                      if (headers != null) {
-                        headers = headers.headers;
-                        if (headers != null) {
-                          tmp3 = headers[tmp];
-                        }
-                      }
-                      if (tmp3 == null) {
-                        tmp3 = null;
-                      }
-                      c25 = tmp3;
-                    }
-                    return headers;
-                  });
-                }
-              };
-              logger = 1;
-              c8 = 1;
-              return { value: "formatToPlainString", done: null };
-            }
+              return resolveResult;
+            });
           } else {
-            let scienceBatchesResult;
-            if (1 === tmp4) {
-              if (arg0 === 1) {
-                c8 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c8 = 3;
-                const obj5 = { value, done: true };
-                return obj5;
-              } else {
-                closure_3 = analyticsToken;
-                const _Date = Date;
-                client_send_timestamp = Date.now();
-                closure_5 = closure_0.map((properties) => {
-                  let obj2;
-                  obj = { properties: obj2 };
-                  const merged = Object.assign(properties);
-                  obj2 = { client_send_timestamp };
-                  const merged1 = Object.assign(properties.properties);
-                  return obj;
-                });
-                c6 = false;
-                const obj9 = closure_0(closure_2[5]);
-                scienceBatchesResult = obj9.scienceBatches(closure_5, closure_3, (resolve) => {
-                  c6 = true;
-                  resolve = resolve.resolve;
-                  if (resolve != null) {
-                    resolve();
-                  }
-                  logger.warn("Dropping analytics event that exceeds the request byte budget");
-                });
-                logger = scienceBatchesResult;
-                const tmp51 = flag;
-                if (!tmp51) {
-                  closure_8 = 0;
-                  scienceBatchesResult = closure_8;
-                } else {
-                  scienceBatchesResult = logger;
-                  const warnResult = logger.warn("Dropping analytics group that cannot fit in one request");
-                }
-                c8 = 3;
-                return { value: "JSON", done: null };
-              }
-            } else {
-              if (2 === tmp4) {
-                scienceBatchesResult = closure_5;
-                c6 = 0;
-                const status = closure_5;
-                if (413 === status.status) {
-                  logger.warn("Dropping analytics batch rejected as too large");
-                  const events = logger[closure_8].events;
-                  const item = events.forEach((resolve) => {
-                    resolve = resolve.resolve;
-                    let resolveResult;
-                    if (resolve != null) {
-                      resolveResult = resolve();
-                    }
-                    return resolveResult;
-                  });
-                } else {
-                  const _Object = Object;
-                  scienceBatchesResult = status;
-                  const obj6 = { retryEvents: substr.flatMap((events) => events.events) };
-                  substr = logger.slice(closure_8);
-                  throw assign(status, obj6);
-                }
-              } else if (arg0 === 1) {
-                c8 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c6 = 0;
-                c8 = 3;
-                obj = { value, done: true };
-                return obj;
-              } else {
-                const events1 = logger[closure_8].events;
-                const item1 = events1.forEach((resolve) => {
-                  resolve = resolve.resolve;
-                  let resolveResult;
-                  if (resolve != null) {
-                    resolveResult = resolve();
-                  }
-                  return resolveResult;
-                });
-                c6 = 0;
-              }
-              closure_8 = closure_8 + 1;
-              scienceBatchesResult = closure_8;
+            const _Object = Object;
+            scienceBatchesResult = status;
+            const obj6 = { retryEvents: substr.flatMap((events) => events.events) };
+            substr = logger.slice(closure_8);
+            throw assign(status, obj6);
+          }
+        } else if (arg0 === 1) {
+          c8 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c6 = 0;
+          c8 = 3;
+          obj = { value, done: true };
+          return obj;
+        } else {
+          const events1 = logger[closure_8].events;
+          const item1 = events1.forEach((resolve) => {
+            resolve = resolve.resolve;
+            let resolveResult;
+            if (resolve != null) {
+              resolveResult = resolve();
             }
-            c6 = 1;
-            scienceBatchesResult = sendBatch(logger[closure_8]);
-            logger = 3;
-            c8 = 1;
-            const obj7 = { value: scienceBatchesResult, done: false };
-            return obj7;
-          }
-        } catch (tmp36) {
-          closure_5 = tmp36;
-          if (0 === c6) {
-            c8 = 3;
-            throw tmp36;
-          } else {
-            logger = 2;
-          }
+            return resolveResult;
+          });
+          c6 = 0;
         }
+        closure_8 = closure_8 + 1;
+        scienceBatchesResult = closure_8;
       }
+      scienceBatchesResult = sendBatch(logger[closure_8]);
+      await scienceBatchesResult;
+      let obj4 = closure_2;
+      if (closure_2 === undefined) {
+        obj4 = {};
+      }
+      flag = obj4.requireSingleRequest ?? false;
+      sendBatch = function sendBatch(c7) {
+        const body = c7.body;
+        headers = undefined;
+        if (null != c6) {
+          return tmp2(tmp, closure_3, body);
+        } else {
+          let tmp3 = closure_1;
+          if (closure_1 == null) {
+            tmp3 = closure_2_2;
+          }
+          headers = { "Content-Type": "application/json" };
+          const tmp4 = c24;
+          if (!tmp4) {
+            const obj2 = closure_0(closure_2[6]);
+            headers[c6] = obj2.v4();
+            c24 = true;
+            v4Result = obj2.v4();
+          }
+          const HTTP = closure_0(closure_2[7]).HTTP;
+          const request = { url: tmp3, headers, body, retries: 3, rejectWithError: false };
+          const postResult = HTTP.post(request);
+          return postResult.then((headers) => {
+            if (obj[closure_2_6]) {
+              let tmp3;
+              if (headers != null) {
+                headers = headers.headers;
+                if (headers != null) {
+                  tmp3 = headers[tmp];
+                }
+              }
+              if (tmp3 == null) {
+                tmp3 = null;
+              }
+              c25 = tmp3;
+            }
+            return headers;
+          });
+        }
+      };
+      return "formatToPlainString";
     });
     return obj(...arguments);
   };
@@ -546,14 +494,14 @@ export const analyticsTrackingStoreMaker = (getLaunchSignature) => {
       obj = {
         type: "timeout",
         id: setTimeout(() => {
-            const f147741 = () => {
+            const f147787 = () => {
               event_queue_rejection_count();
               if (typeof scheduleNextHeartbeat === "function") {
                 const result = 0.1 * scheduleDrain;
                 const _Math = Math;
                 const _Math2 = Math;
                 const _Math3 = Math;
-                ({ type: "timeout", id: setTimeout(f147741, Math.max(scheduleDrain + (Math.floor(Math.random() * result * 2) - result), drainEventsQueue)) });
+                ({ type: "timeout", id: setTimeout(f147787, Math.max(scheduleDrain + (Math.floor(Math.random() * result * 2) - result), drainEventsQueue)) });
                 const _setTimeout = setTimeout;
               } else {
                 throw new TypeError("Trying to call a non-function");
@@ -565,7 +513,7 @@ export const analyticsTrackingStoreMaker = (getLaunchSignature) => {
               let _Math = Math;
               let _Math2 = Math;
               let _Math3 = Math;
-              obj = { type: "timeout", id: setTimeout(f147741, Math.max(c9 + (Math.floor(Math.random() * result * 2) - result), c10)) };
+              obj = { type: "timeout", id: setTimeout(f147787, Math.max(c9 + (Math.floor(Math.random() * result * 2) - result), c10)) };
               let _setTimeout = setTimeout;
             } else {
               throw new TypeError("Trying to call a non-function");

@@ -64,7 +64,7 @@ let obj = function _unpublishProject() {
               ({ guildId: c1, alsoRemovePreviewBot: c2, deleteChannels: c3 } = closure_1);
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c6) {
             if (arg0 === 1) {
@@ -281,7 +281,7 @@ obj = function _refreshPublishedProject() {
               someResult1 = undefined;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {

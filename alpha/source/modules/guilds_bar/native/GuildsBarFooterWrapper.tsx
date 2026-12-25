@@ -1,16 +1,16 @@
-// Module ID: 19150
-// Function ID: 19151
+// Module ID: 19151
+// Function ID: 19152
 // Name: GuildsBarFooterWrapper
-// Dependencies: [19085, 21, 5398, 575, 5916, 18768, 6876, 2]
+// Dependencies: [19086, 21, 5398, 575, 5916, 18769, 6876, 2]
 // Exports: default
 
-// Module 19150 (GuildsBarFooterWrapper)
+// Module 19151 (GuildsBarFooterWrapper)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5916 */;
 import NativeViewDefault from "NativeView" /* 6876 */;
-import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18768 */;
-import GuildsBarConstants from "GuildsBarConstants" /* 19085 */;
+import useHomeDrawerGesture from "useHomeDrawerGesture" /* 18769 */;
+import GuildsBarConstants from "GuildsBarConstants" /* 19086 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 

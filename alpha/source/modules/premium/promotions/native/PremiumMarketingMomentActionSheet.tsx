@@ -1,10 +1,10 @@
-// Module ID: 18367
-// Function ID: 18368
+// Module ID: 18368
+// Function ID: 18369
 // Name: PremiumMarketingMomentActionSheet
 // Dependencies: [19, 17, 5399, 1071, 5245, 21, 5398, 575, 7821, 504, 7834, 572, 10624, 5932, 1267, 7818, 6736, 9144, 6121, 5925, 6113, 10277, 1114, 2]
 // Exports: default
 
-// Module 18367 (PremiumMarketingMomentActionSheet)
+// Module 18368 (PremiumMarketingMomentActionSheet)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;

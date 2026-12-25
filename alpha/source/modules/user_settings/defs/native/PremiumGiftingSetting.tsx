@@ -1,9 +1,9 @@
-// Module ID: 17514
-// Function ID: 17515
+// Module ID: 17515
+// Function ID: 17516
 // Name: PremiumGiftingSetting
 // Dependencies: [19, 1071, 21, 10458, 10487, 9829, 1189, 12313, 1114, 13090, 2196, 14631, 2]
 
-// Module 17514 (PremiumGiftingSetting)
+// Module 17515 (PremiumGiftingSetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;

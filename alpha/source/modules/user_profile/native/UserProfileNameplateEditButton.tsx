@@ -1,10 +1,10 @@
-// Module ID: 17171
-// Function ID: 17172
+// Module ID: 17172
+// Function ID: 17173
 // Name: UserProfileNameplateEditButton
-// Dependencies: [19, 17, 5311, 7887, 1082, 21, 5398, 575, 504, 8909, 17172, 5834, 17057, 2128, 17086, 1114, 9038, 1189, 8919, 2]
+// Dependencies: [19, 17, 5311, 7887, 1082, 21, 5398, 575, 504, 8909, 17173, 5834, 17058, 2128, 17087, 1114, 9038, 1189, 8919, 2]
 // Exports: default
 
-// Module 17171 (UserProfileNameplateEditButton)
+// Module 17172 (UserProfileNameplateEditButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
@@ -79,8 +79,8 @@ export default function UserProfileNameplateEditButton(user) {
   }
   const profilePreviewValue = getProfilePreviewValue(obj2);
   let skuId;
-  const useFetchNameplate = tmp3(17172).useFetchNameplate;
-  user(17172);
+  const useFetchNameplate = tmp3(17173).useFetchNameplate;
+  user(17173);
   if (profilePreviewValue != null) {
     skuId = profilePreviewValue.skuId;
   }
@@ -106,7 +106,7 @@ export default function UserProfileNameplateEditButton(user) {
   }
   const items1 = [user, nameplate, guildId];
   if (isFetching) {
-    const UserProfileEditFormButton2 = tmp3(17086).UserProfileEditFormButton;
+    const UserProfileEditFormButton2 = tmp3(17087).UserProfileEditFormButton;
     const intl4 = tmp3(1114).intl;
     const intl5 = tmp3(1114).intl;
     return <UserProfileEditFormButton2 label={intl4.string(user(1114).t.x5CoXR)} buttonText={intl5.string(user(1114).t.MKDeyL)} onPress={NOOP} leading={null} loading disabled hideArrow />;
@@ -129,7 +129,7 @@ export default function UserProfileNameplateEditButton(user) {
       }
     }
     const obj5 = { label: intl3.string(user(1114).t.x5CoXR), buttonText: formatToPlainStringResult, accessibilityValue: obj6, onPress: tmp14, leading: null };
-    const UserProfileEditFormButton = tmp3(17086).UserProfileEditFormButton;
+    const UserProfileEditFormButton = tmp3(17087).UserProfileEditFormButton;
     intl3 = tmp3(1114).intl;
     obj6 = { text: formatToPlainStringResult };
     if (null != nameplateData) {

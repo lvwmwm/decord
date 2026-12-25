@@ -1,10 +1,10 @@
-// Module ID: 18140
-// Function ID: 18141
+// Module ID: 18141
+// Function ID: 18142
 // Name: UserSettingsCommunityNotifications
 // Dependencies: [19, 11364, 21, 5398, 575, 504, 11, 8422, 5924, 7113, 7879, 1114, 5231, 2]
 // Exports: default
 
-// Module 18140 (UserSettingsCommunityNotifications)
+// Module 18141 (UserSettingsCommunityNotifications)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;

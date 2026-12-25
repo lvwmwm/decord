@@ -1,10 +1,10 @@
-// Module ID: 17468
-// Function ID: 17469
+// Module ID: 17469
+// Function ID: 17470
 // Name: shouldWarnConnectedAccountTwoWay
 // Dependencies: [1071, 2]
 // Exports: default
 
-// Module 17468 (shouldWarnConnectedAccountTwoWay)
+// Module 17469 (shouldWarnConnectedAccountTwoWay)
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

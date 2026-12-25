@@ -1,14 +1,14 @@
-// Module ID: 17134
-// Function ID: 17135
+// Module ID: 17135
+// Function ID: 17136
 // Name: TryItOutEditableTileAvatarButton
-// Dependencies: [19, 8901, 21, 504, 17065, 17061, 2]
+// Dependencies: [19, 8901, 21, 504, 17066, 17062, 2]
 // Exports: default
 
-// Module 17134 (TryItOutEditableTileAvatarButton)
+// Module 17135 (TryItOutEditableTileAvatarButton)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
-import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 17061 */;
-import EditableTileAvatarButtonDefault from "EditableTileAvatarButton" /* 17065 */;
+import UserProfileEditingAccessibilityUtils from "UserProfileEditingAccessibilityUtils" /* 17062 */;
+import EditableTileAvatarButtonDefault from "EditableTileAvatarButton" /* 17066 */;
 import react from "react" /* 19 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8901 */;
 import size from "module_2" /* 2 */;

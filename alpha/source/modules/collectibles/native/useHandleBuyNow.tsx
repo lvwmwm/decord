@@ -155,8 +155,8 @@ function useHandleBuyNow(product) {
                 return obj6;
               } else {
                 c3 = 2;
-                const tmp44 = first;
-                if (tmp44) {
+                const tmp43 = first;
+                if (tmp43) {
                   c3 = 0;
                 } else {
                   v2(true);
@@ -233,12 +233,12 @@ function useHandleBuyNow(product) {
           }
           c5 = 3;
           return { value: "JSON", done: null };
-        } catch (tmp53) {
-          closure_2 = tmp53;
+        } catch (tmp52) {
+          closure_2 = tmp52;
           if (0 === c3) {
             c5 = 3;
-            throw tmp53;
-          } else if (1 === tmp55) {
+            throw tmp52;
+          } else if (1 === tmp54) {
             c4 = 1;
           } else {
             c4 = 2;

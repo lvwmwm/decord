@@ -1,10 +1,10 @@
-// Module ID: 16391
-// Function ID: 16392
+// Module ID: 16392
+// Function ID: 16393
 // Name: useProfileNewContent
-// Dependencies: [8988, 1392, 8027, 16392, 16393, 504, 8036, 8035, 8987, 2]
+// Dependencies: [8988, 1392, 8027, 16393, 16394, 504, 8036, 8035, 8987, 2]
 // Exports: default
 
-// Module 16391 (useProfileNewContent)
+// Module 16392 (useProfileNewContent)
 import ProfileReadStateUtils from "ProfileReadStateUtils" /* 8035 */;
 import ProfileReadStateSection from "ProfileReadStateSection" /* 8036 */;
 import WishlistStore from "WishlistStore" /* 8988 */;

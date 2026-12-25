@@ -1,10 +1,10 @@
-// Module ID: 16426
-// Function ID: 16427
+// Module ID: 16427
+// Function ID: 16428
 // Name: useWishlistSuggestionsDismissibleContent
 // Dependencies: [32, 19, 8027, 5245, 1088, 504, 9916, 5234, 2]
 // Exports: default
 
-// Module 16426 (useWishlistSuggestionsDismissibleContent)
+// Module 16427 (useWishlistSuggestionsDismissibleContent)
 import DurationsDefault from "Durations" /* 1088 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;

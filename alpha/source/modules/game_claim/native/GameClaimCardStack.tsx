@@ -1,10 +1,10 @@
-// Module ID: 18932
-// Function ID: 18933
+// Module ID: 18933
+// Function ID: 18934
 // Name: GameClaimCardStack
 // Dependencies: [19, 17, 21, 575, 671, 5398, 6121, 9767, 2]
 // Exports: default
 
-// Module 18932 (GameClaimCardStack)
+// Module 18933 (GameClaimCardStack)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import FastImageDefault from "FastImage" /* 6121 */;

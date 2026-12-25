@@ -1,13 +1,13 @@
-// Module ID: 17126
-// Function ID: 17127
+// Module ID: 17127
+// Function ID: 17128
 // Name: UserProfileFloatingUpsell
-// Dependencies: [32, 19, 7887, 21, 5398, 17127, 1637, 2]
+// Dependencies: [32, 19, 7887, 21, 5398, 17128, 1637, 2]
 // Exports: default, useFloatingUpsellHeight
 
-// Module 17126 (UserProfileFloatingUpsell)
+// Module 17127 (UserProfileFloatingUpsell)
 import Fragment from "Fragment" /* 21 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
-import UserProfileUpsellCardV2 from "UserProfileUpsellCardV2" /* 17127 */;
+import UserProfileUpsellCardV2 from "UserProfileUpsellCardV2" /* 17128 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 7887 */;

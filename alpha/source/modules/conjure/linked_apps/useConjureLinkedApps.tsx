@@ -65,7 +65,6 @@ export default function useConjureLinkedApps(projectId, arg1) {
     tmp16[1](false);
     tmp19[1](false);
   }
-  const tmp29 = callers;
   const tmp28 = _require;
   let obj2 = require("get initialized");
   let items = [ConjureProjectStore];
@@ -98,10 +97,10 @@ export default function useConjureLinkedApps(projectId, arg1) {
   const items4 = [ConjureProjectStore];
   const items5 = [projectId];
   const stateFromStoresArray = obj3.useStateFromStoresArray(items4, () => {
-    const f133641 = (id) => id.id;
+    const f133681 = (id) => id.id;
     const items = [...ConjureProjectStore.getOwnedProjects(), ...ConjureProjectStore.getSharedWithMeProjects(), ...ConjureProjectStore.getRailProjects()];
-    const items1 = [...new Set(items.map(f133641))];
-    new Set(items.map(f133641));
+    const items1 = [...new Set(items.map(f133681))];
+    new Set(items.map(f133681));
     const found = items1.filter((item) => item !== current);
     return found.sort();
   }, items5);
@@ -330,7 +329,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
     let c6 = 0;
     let c4 = 0;
     return (async (arg0, value) => {
-      let obj2;
+      let obj5;
       let tmp;
       if (c6 === 2) {
         c6 = 3;
@@ -360,9 +359,9 @@ export default function useConjureLinkedApps(projectId, arg1) {
               c4 = 1;
               c5 = 2;
               c6 = 1;
-              const obj5 = { build };
-              const obj6 = { value: obj2.linkConjureApp(closure_0, closure_0, obj5), done: false };
-              obj2 = closure_0(callers[6]);
+              const obj4 = { build };
+              const obj6 = { value: obj5.linkConjureApp(closure_0, closure_0, obj4), done: false };
+              obj5 = closure_0(callers[6]);
               return obj6;
             }
           } else if (1 === c5) {
@@ -397,10 +396,10 @@ export default function useConjureLinkedApps(projectId, arg1) {
             c6 = 3;
             return { value: true, done: true };
           }
-        } catch (tmp29) {
+        } catch (tmp20) {
           if (0 === c4) {
             c6 = 3;
-            throw tmp29;
+            throw tmp20;
           } else {
             c5 = 1;
           }
@@ -499,7 +498,7 @@ export default function useConjureLinkedApps(projectId, arg1) {
     let c6 = 0;
     let c4 = 0;
     return (async (arg0, value) => {
-      let obj2;
+      let obj5;
       let tmp;
       if (c6 === 2) {
         c6 = 3;
@@ -530,9 +529,9 @@ export default function useConjureLinkedApps(projectId, arg1) {
               c4 = 1;
               v1 = 2;
               c6 = 1;
-              const obj5 = { build };
-              const obj6 = { value: obj2.linkConjureApp(closure_0, closure_0, obj5), done: false };
-              obj2 = closure_0(callers[6]);
+              const obj4 = { build };
+              const obj6 = { value: obj5.linkConjureApp(closure_0, closure_0, obj4), done: false };
+              obj5 = closure_0(callers[6]);
               return obj6;
             }
           } else if (1 === v1) {
@@ -567,10 +566,10 @@ export default function useConjureLinkedApps(projectId, arg1) {
             c6 = 3;
             return { value: true, done: true };
           }
-        } catch (tmp29) {
+        } catch (tmp20) {
           if (0 === c4) {
             c6 = 3;
-            throw tmp29;
+            throw tmp20;
           } else {
             v1 = 1;
           }

@@ -1,9 +1,9 @@
-// Module ID: 17303
-// Function ID: 17304
+// Module ID: 17304
+// Function ID: 17305
 // Name: AccountWebAuthnNameSetting
-// Dependencies: [8660, 1071, 12313, 1114, 17304, 2]
+// Dependencies: [8660, 1071, 12313, 1114, 17305, 2]
 
-// Module 17303 (AccountWebAuthnNameSetting)
+// Module 17304 (AccountWebAuthnNameSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;

@@ -1,9 +1,9 @@
-// Module ID: 18468
-// Function ID: 18469
+// Module ID: 18469
+// Function ID: 18470
 // Name: DesignSystemPileSetting
-// Dependencies: [8660, 1071, 12313, 18469, 2]
+// Dependencies: [8660, 1071, 12313, 18470, 2]
 
-// Module 18468 (DesignSystemPileSetting)
+// Module 18469 (DesignSystemPileSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;

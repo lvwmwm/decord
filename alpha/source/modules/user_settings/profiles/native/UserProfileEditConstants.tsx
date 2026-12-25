@@ -1,9 +1,9 @@
-// Module ID: 17144
-// Function ID: 17145
+// Module ID: 17145
+// Function ID: 17146
 // Name: UserProfileEditConstants
 // Dependencies: [2]
 
-// Module 17144 (UserProfileEditConstants)
+// Module 17145 (UserProfileEditConstants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/user_settings/profiles/native/UserProfileEditConstants.tsx");

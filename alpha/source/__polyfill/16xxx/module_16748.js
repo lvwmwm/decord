@@ -1,17 +1,9 @@
 // Module ID: 16748
 // Function ID: 16749
-// Dependencies: [16749]
+// Dependencies: [16734]
 
 // Module 16748
-import _mod16749 from "module_16749" /* 16749 */;
+import _mod16734 from "module_16734" /* 16734 */;
 
 
-export default (obj) => {
-  let tmp2;
-  if (typeof obj === "object") {
-    tmp2 = null !== obj;
-  } else {
-    tmp2 = _mod16749(obj);
-  }
-  return tmp2;
-};
+export default (arg0) => Object(_mod16734(arg0));

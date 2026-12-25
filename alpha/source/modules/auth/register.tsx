@@ -1,10 +1,10 @@
-// Module ID: 18695
-// Function ID: 18696
+// Module ID: 18696
+// Function ID: 18697
 // Name: register
-// Dependencies: [5, 15710, 502, 1071, 1096, 2178, 1259, 5772, 1267, 6079, 6159, 572, 18696, 18697, 18698, 2]
+// Dependencies: [5, 15711, 502, 1071, 1096, 2178, 1259, 5772, 1267, 6079, 6159, 572, 18697, 18698, 18699, 2]
 // Exports: default, registerPhone, scorePassword
 
-// Module 18695 (register)
+// Module 18696 (register)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
@@ -12,10 +12,10 @@ import _modDef2178 from "module_2178" /* 2178 */;
 import TrackedHTTPUtilsDefault from "TrackedHTTPUtils" /* 5772 */;
 import APIErrorDefault from "APIError" /* 6079 */;
 import SharedCaptchaUtils from "SharedCaptchaUtils" /* 6159 */;
-import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 18696 */;
-import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 18698 */;
+import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 18697 */;
+import AgeGateActionCreatorsAll from "AgeGateActionCreators" /* 18699 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 15710 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 15711 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 1071 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
@@ -142,7 +142,7 @@ obj = function _registerPhone() {
               phone = phone.phone;
               c5 = 1;
               c6 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c5) {
             if (arg0 === 1) {
@@ -273,7 +273,7 @@ function registerFull(giftCodeSKUId) {
   const post = tmp4Result4.post;
   tmp9 = undefined;
   if (null != birthday) {
-    tmp9 = tmp4(18697)(birthday);
+    tmp9 = tmp4(18698)(birthday);
   }
   checked = undefined;
   if (promoEmailConsent != null) {

@@ -1,14 +1,14 @@
-// Module ID: 17237
-// Function ID: 17238
+// Module ID: 17238
+// Function ID: 17239
 // Name: AccountAgeGroupAssignedAdultSetting
-// Dependencies: [8660, 1071, 12313, 1114, 3719, 17238, 17233, 2]
+// Dependencies: [8660, 1071, 12313, 1114, 3719, 17239, 17234, 2]
 
-// Module 17237 (AccountAgeGroupAssignedAdultSetting)
+// Module 17238 (AccountAgeGroupAssignedAdultSetting)
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef3719 from "module_3719" /* 3719 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
-import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 17238 */;
+import AgeGroupScreenRowProps from "AgeGroupScreenRowProps" /* 17239 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 

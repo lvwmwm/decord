@@ -1,10 +1,10 @@
-// Module ID: 21232
-// Function ID: 21233
+// Module ID: 21233
+// Function ID: 21234
 // Name: GuildSettingsRoleSubscriptionWelcomeView
-// Dependencies: [32, 19, 17, 17826, 1071, 21233, 21, 5398, 575, 13680, 1114, 21234, 5925, 21235, 1509, 5834, 21237, 2128, 21237, 8422, 5939, 1189, 7139, 21243, 21256, 21281, 21284, 21289, 21290, 1510, 5932, 1267, 7108, 21231, 6115, 7790, 21291, 2]
+// Dependencies: [32, 19, 17, 17827, 1071, 21234, 21, 5398, 575, 13680, 1114, 21235, 5925, 21236, 1509, 5834, 21238, 2128, 21238, 8422, 5939, 1189, 7139, 21244, 21257, 21282, 21285, 21290, 21291, 1510, 5932, 1267, 7108, 21232, 6115, 7790, 21292, 2]
 // Exports: default
 
-// Module 21232 (GuildSettingsRoleSubscriptionWelcomeView)
+// Module 21233 (GuildSettingsRoleSubscriptionWelcomeView)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
@@ -13,13 +13,13 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834
 import Text_Text from "Text/Text" /* 5925 */;
 import NavigatorConstants from "NavigatorConstants" /* 7108 */;
 import ErrorBlockDefault from "ErrorBlock" /* 13680 */;
-import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17826 */;
-import CreatorMonetizationEligibilityConstants from "CreatorMonetizationEligibilityConstants" /* 21233 */;
-import WarningNoticeDefault from "WarningNotice" /* 21234 */;
-import EligibilityActionSheet from "EligibilityActionSheet" /* 21237 */;
-import HowItWorksSectionDefault from "HowItWorksSection" /* 21243 */;
-import CreatorBenefitsSectionDefault from "CreatorBenefitsSection" /* 21256 */;
-import CreatorHighlightSectionDefault from "CreatorHighlightSection" /* 21281 */;
+import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17827 */;
+import CreatorMonetizationEligibilityConstants from "CreatorMonetizationEligibilityConstants" /* 21234 */;
+import WarningNoticeDefault from "WarningNotice" /* 21235 */;
+import EligibilityActionSheet from "EligibilityActionSheet" /* 21238 */;
+import HowItWorksSectionDefault from "HowItWorksSection" /* 21244 */;
+import CreatorBenefitsSectionDefault from "CreatorBenefitsSection" /* 21257 */;
+import CreatorHighlightSectionDefault from "CreatorHighlightSection" /* 21282 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -152,7 +152,7 @@ function StartEarningButton(isTermsAccepted) {
         navigation.push(constants.SECURITY);
       }
     };
-    const tmp2 = asyncRequire(21237, dependencyMap.paths);
+    const tmp2 = asyncRequire(21238, dependencyMap.paths);
     return openLazy(tmp2, EligibilityActionSheet.ELIGIBILITY_ACTION_SHEET_KEY, obj);
   }, items1);
   const obj2 = {

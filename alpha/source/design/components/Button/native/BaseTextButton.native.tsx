@@ -24,14 +24,14 @@ import size_mod from "module_2" /* 2 */;
 const module_1662 = _mod1662;
 let nativeEvent, num2, obj1;
 
-let bound;
-let bound1;
-let bound2;
 let hasOwnProperty;
 let metroImportAll;
 let metroImportDefault;
 let metroRequire;
 let obj2;
+let rect;
+let rect1;
+let rect2;
 let tmp4;
 const Text_Text = tmp4(5925);
 function CollapsingText(collapseText) {
@@ -454,12 +454,15 @@ let closure_18 = createStyles.createStyles((arg0, marginLeft) => {
     return { offset: {} };
   }
 });
-let obj3 = { sm: { top: bound, left: "t", right: "AnalyticEvents", bottom: bound }, md: { top: bound1, left: "t", right: "AnalyticEvents", bottom: bound1 }, lg: { top: bound2, left: "t", right: "AnalyticEvents", bottom: bound2 } };
+let obj3 = { sm: rect, md: rect1, lg: rect2 };
 const LARGE_BUTTON_HEIGHT = ButtonConstants.LARGE_BUTTON_HEIGHT;
-bound = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.SMALL_BUTTON_HEIGHT) / 2, 0);
+const bound = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.SMALL_BUTTON_HEIGHT) / 2, 0);
+rect = { top: bound, left: "t", right: "JSON", bottom: bound };
 const LARGE_BUTTON_HEIGHT2 = ButtonConstants.LARGE_BUTTON_HEIGHT;
-bound1 = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.MEDIUM_BUTTON_HEIGHT) / 2, 0);
-bound2 = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.LARGE_BUTTON_HEIGHT) / 2, 0);
+const bound1 = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.MEDIUM_BUTTON_HEIGHT) / 2, 0);
+rect1 = { top: bound1, left: "t", right: "JSON", bottom: bound1 };
+const bound2 = Math.max((ButtonConstants.MINIMUM_HIT_AREA - ButtonConstants.LARGE_BUTTON_HEIGHT) / 2, 0);
+rect2 = { top: bound2, left: "t", right: "JSON", bottom: bound2 };
 function getTextPlatformLineHeight(arg0, arg1) {
 
 }

@@ -1,10 +1,10 @@
-// Module ID: 21451
-// Function ID: 21452
+// Module ID: 21452
+// Function ID: 21453
 // Name: usePendingParentRequests
 // Dependencies: [32, 19, 8518, 1392, 8519, 504, 8517, 13083, 2]
 // Exports: useDerivedPendingRequests, usePendingRequestListController, usePendingRequestResolution
 
-// Module 21451 (usePendingParentRequests)
+// Module 21452 (usePendingParentRequests)
 import useUserLinks from "useUserLinks" /* 8517 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8519 */;
 import useFamilyCenterActions from "useFamilyCenterActions" /* 13083 */;
@@ -118,7 +118,7 @@ export function usePendingRequestListController(pendingRequests) {
   let tmp15;
   let tmp16;
   let tmp4;
-  const f126279 = () => {
+  const f126313 = () => {
     set = new Set();
     return set;
   };
@@ -147,8 +147,8 @@ export function usePendingRequestListController(pendingRequests) {
   const declineLinkRequest = familyCenterActions.declineLinkRequest;
   ({ isAcceptLoading, isDeclineLoading } = familyCenterActions);
   let closure_5 = tmp6;
-  [c6, c7] = tmp2(react.useState(f126279), 2);
-  tmp2(react.useState(f126279), 2);
+  [c6, c7] = tmp2(react.useState(f126313), 2);
+  tmp2(react.useState(f126313), 2);
   const callback = obj2.useCallback((arg0) => {
     let closure_0 = arg0;
     let tmp = _undefined3(function(has) {
@@ -231,7 +231,7 @@ export function usePendingRequestResolution(parent_id) {
   let stateFromStores;
   let tmp3;
   let tmp4;
-  const f126286 = () => {
+  const f126320 = () => {
     let str = "connected";
     if (stateFromStores !== UserLinkStatus.ACTIVE) {
       let str2;
@@ -255,8 +255,8 @@ export function usePendingRequestResolution(parent_id) {
     }
     return link_status;
   });
-  [tmp3, tmp4] = _slicedToArray(react.useState(f126286), 2);
-  const tmp2 = _slicedToArray(react.useState(f126286), 2);
+  [tmp3, tmp4] = _slicedToArray(react.useState(f126320), 2);
+  const tmp2 = _slicedToArray(react.useState(f126320), 2);
   const tmp5 = _slicedToArray(react.useState(stateFromStores), 2);
   const first = tmp5[0];
   if (stateFromStores !== first) {

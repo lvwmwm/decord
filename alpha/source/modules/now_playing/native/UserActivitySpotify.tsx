@@ -36,8 +36,8 @@ let obj = function _attributeInstall() {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
+        const obj2 = { value, done: true };
+        return obj2;
       } else {
         return { value: "JSON", done: null };
       }
@@ -51,18 +51,18 @@ let obj = function _attributeInstall() {
             throw value;
           } else if (arg0 === 2) {
             c0 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
+            const obj3 = { value, done: true };
+            return obj3;
           } else {
             c2 = 1;
-            const obj2 = react_nativeAll;
-            const Identifier = obj2.getConstants().Identifier;
+            const obj5 = react_nativeAll;
+            const Identifier = obj5.getConstants().Identifier;
             const HTTP = HTTPUtils.HTTP;
-            const obj5 = { url: metroImportDefault.INSTALL_ATTRIBUTION(Identifier), rejectWithError: true };
+            const obj4 = { url: metroImportDefault.INSTALL_ATTRIBUTION(Identifier), rejectWithError: true };
             const get = HTTP.get;
             c1 = 2;
             c0 = 1;
-            const obj6 = { value: get(obj5), done: false };
+            const obj6 = { value: get(obj4), done: false };
             return obj6;
           }
         } else {
@@ -82,10 +82,10 @@ let obj = function _attributeInstall() {
           c0 = 3;
           return { value: "JSON", done: null };
         }
-      } catch (tmp8) {
+      } catch (tmp4) {
         if (0 === c2) {
           c0 = 3;
-          throw tmp8;
+          throw tmp4;
         } else {
           c1 = 1;
         }
@@ -141,7 +141,7 @@ obj = function _openUrl() {
             closure_3 = undefined;
             c6 = 1;
             c7 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === c6) {
           if (arg0 === 1) {

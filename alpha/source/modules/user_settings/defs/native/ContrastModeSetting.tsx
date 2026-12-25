@@ -1,16 +1,16 @@
-// Module ID: 18045
-// Function ID: 18046
+// Module ID: 18046
+// Function ID: 18047
 // Name: ContrastModeSetting
-// Dependencies: [19, 5399, 8660, 21, 16831, 17941, 12432, 12313, 1114, 1189, 2]
+// Dependencies: [19, 5399, 8660, 21, 16832, 17942, 12432, 12313, 1114, 1189, 2]
 
-// Module 18045 (ContrastModeSetting)
+// Module 18046 (ContrastModeSetting)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
 import CirclePlusIcon from "CirclePlusIcon" /* 12432 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16831 */;
-import CircleMinusIcon from "CircleMinusIcon" /* 17941 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16832 */;
+import CircleMinusIcon from "CircleMinusIcon" /* 17942 */;
 import react from "react" /* 19 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;

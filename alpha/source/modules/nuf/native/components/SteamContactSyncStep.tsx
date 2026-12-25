@@ -1,10 +1,10 @@
-// Module ID: 15741
-// Function ID: 15742
+// Module ID: 15742
+// Function ID: 15743
 // Name: SteamContactSyncStep
-// Dependencies: [32, 19, 17, 5340, 1071, 6037, 21, 575, 5398, 5431, 5420, 7676, 7677, 15742, 15743, 5916, 15744, 1114, 2240, 504, 6121, 7675, 5925, 1419, 10767, 7021, 7022, 10992, 5939, 15714, 1637, 15745, 5908, 14147, 7587, 6985, 6143, 9617, 12847, 7145, 1510, 5918, 1383, 5407, 7113, 2]
+// Dependencies: [32, 19, 17, 5340, 1071, 6037, 21, 575, 5398, 5431, 5420, 7676, 7677, 15743, 15744, 5916, 15745, 1114, 2240, 504, 6121, 7675, 5925, 1419, 10767, 7021, 7022, 10992, 5939, 15715, 1637, 15746, 5908, 14147, 7587, 6985, 6143, 9617, 12847, 7145, 1510, 5918, 1383, 5407, 7113, 2]
 // Exports: default
 
-// Module 15741 (SteamContactSyncStep)
+// Module 15742 (SteamContactSyncStep)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -19,11 +19,11 @@ import useToken from "useToken" /* 5916 */;
 import Constants2 from "Constants" /* 6037 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import AssetRegistry from "AssetRegistry" /* 7675 */;
-import SteamFriendMatchingExperimentDefault from "SteamFriendMatchingExperiment" /* 15714 */;
-import LocalSvgDefault from "LocalSvg" /* 15742 */;
-import AssetRegistry2 from "AssetRegistry" /* 15743 */;
-import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15744 */;
-import useSteamContactSyncDefault from "useSteamContactSync" /* 15745 */;
+import SteamFriendMatchingExperimentDefault from "SteamFriendMatchingExperiment" /* 15715 */;
+import LocalSvgDefault from "LocalSvg" /* 15743 */;
+import AssetRegistry2 from "AssetRegistry" /* 15744 */;
+import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15745 */;
+import useSteamContactSyncDefault from "useSteamContactSync" /* 15746 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -486,7 +486,7 @@ export default function SteamContactSyncStep(navigation) {
   const items4 = ["ok", "sending", "send_failed"];
   const tmp15 = items4.includes(status) && friend_suggestions.length > 0;
   closure_11 = tmp15;
-  const tmp6Result3 = tmp6(15744);
+  const tmp6Result3 = tmp6(15745);
   result1 = tmp6Result3.shouldShowSteamContactSyncHeaderSkip(status, tmp15);
   let num = 0;
   const tmp17 = disabled;

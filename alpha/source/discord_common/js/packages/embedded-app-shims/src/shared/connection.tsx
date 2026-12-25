@@ -1,12 +1,12 @@
-// Module ID: 20735
-// Function ID: 20736
+// Module ID: 20736
+// Function ID: 20737
 // Name: connection
-// Dependencies: [20729, 20730, 2]
+// Dependencies: [20730, 20731, 2]
 // Exports: createChildConnector, offerOverWindow
 
-// Module 20735 (connection)
-import protocol from "protocol" /* 20729 */;
-import Safe4 from "Safe" /* 20730 */;
+// Module 20736 (connection)
+import protocol from "protocol" /* 20730 */;
+import Safe4 from "Safe" /* 20731 */;
 import size from "module_2" /* 2 */;
 
 let closure_3;
@@ -64,8 +64,8 @@ export function createChildConnector(onMessage, arg1) {
 }
 export function offerOverWindow(arg0, arg1, nonce, fn) {
   let port1;
-  const messageChannel = new port1(20730).Safe.Constructor.MessageChannel();
-  let Safe = port1(20730).Safe;
+  const messageChannel = new port1(20731).Safe.Constructor.MessageChannel();
+  let Safe = port1(20731).Safe;
   const MessageChannelResult = Safe.MessageChannel(messageChannel);
   port1 = MessageChannelResult.port1;
   const port2 = MessageChannelResult.port2;
@@ -90,11 +90,11 @@ export function offerOverWindow(arg0, arg1, nonce, fn) {
     }
   };
   fn(obj);
-  const Safe2 = port1(20730).Safe;
+  const Safe2 = port1(20731).Safe;
   const postMessage = Safe2.Window(arg0).postMessage;
   const WindowResult = Safe2.Window(arg0);
   const obj2 = { [closure_0(closure_1[0]).SHIM_MESSAGE_KEY]: "connection_open", nonce };
-  const Safe3 = port1(20730).Safe;
+  const Safe3 = port1(20731).Safe;
   const items = [port2];
   postMessage(obj2, arg1, Safe3.asIterable(items));
 }

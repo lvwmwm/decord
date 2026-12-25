@@ -1,9 +1,9 @@
-// Module ID: 20869
-// Function ID: 20870
+// Module ID: 20870
+// Function ID: 20871
 // Name: TelecomManager
-// Dependencies: [5, 17, 11391, 5986, 502, 8204, 5250, 2140, 11365, 5594, 5340, 5599, 1392, 1071, 5602, 3, 16959, 7785, 20870, 6239, 8195, 9325, 5752, 12739, 12740, 1634, 6022, 11390, 2]
+// Dependencies: [5, 17, 11391, 5986, 502, 8204, 5250, 2140, 11365, 5594, 5340, 5599, 1392, 1071, 5602, 3, 16960, 7785, 20871, 6239, 8195, 9325, 5752, 12739, 12740, 1634, 6022, 11390, 2]
 
-// Module 20869 (TelecomManager)
+// Module 20870 (TelecomManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import MetaQuestUtils from "MetaQuestUtils" /* 1634 */;
@@ -14,8 +14,8 @@ import CallActionCreatorsDefault from "CallActionCreators" /* 8195 */;
 import PrivateChannelCallUtils from "PrivateChannelCallUtils" /* 9325 */;
 import useHasVideoPermission from "useHasVideoPermission" /* 12739 */;
 import useScreenshareUtils from "useScreenshareUtils" /* 12740 */;
-import react_nativeDefault from "react-native" /* 16959 */;
-import react_nativeDefault2 from "react-native" /* 20870 */;
+import react_nativeDefault from "react-native" /* 16960 */;
+import react_nativeDefault2 from "react-native" /* 20871 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_native from "react-native" /* 17 */;
 import SoundpackStore from "SoundpackStore" /* 11391 */;
@@ -374,8 +374,8 @@ class TelecomManager extends AutomaticLifecycleManager {
       currentCall.info("Reporting incoming call to Telecom:", channelId, "callerName:", channelName);
       self.startRingtone();
       let tmp20 = null;
-      const reportIncomingCall = self(20870).reportIncomingCall;
-      self(20870);
+      const reportIncomingCall = self(20871).reportIncomingCall;
+      self(20871);
       if (null != guildId) {
         tmp20 = { guildId };
         const obj3 = { guildId };
@@ -402,7 +402,7 @@ class TelecomManager extends AutomaticLifecycleManager {
     const self = this;
     let closure_0 = channelId;
     obj.info("Cancelling incoming call:", channelId);
-    obj = self(20870);
+    obj = self(20871);
     const cancelIncomingCallResult = obj.cancelIncomingCall(channelId);
     const nextPromise = cancelIncomingCallResult.then(() => {
       self.clearCall(channelId);
@@ -831,7 +831,7 @@ class TelecomManager extends AutomaticLifecycleManager {
     let obj;
     const self = this;
     obj.info("Ending call:", channelId.channelId);
-    obj = self(20870);
+    obj = self(20871);
     const endCallResult = obj.endCall(channelId.channelId);
     const nextPromise = endCallResult.then((result) => {
       self.clearCall(channelId.channelId);
@@ -986,7 +986,7 @@ class TelecomManager extends AutomaticLifecycleManager {
             const result = self.clearPendingScreenShareOffSync();
             if (null != currentUserActiveStream && currentUserActiveStream.state === ApplicationStreamStates.ACTIVE) {
               obj.info("Syncing Discord -> Call Bar screen share state: true");
-              obj = self(20870);
+              obj = self(20871);
               obj.setScreenShareState(self.currentCall.channelId, true, true);
             } else {
               let channelId = self.currentCall.channelId;

@@ -1,15 +1,15 @@
-// Module ID: 17631
-// Function ID: 17632
+// Module ID: 17632
+// Function ID: 17633
 // Name: OrbsArcadeRewardUtils
-// Dependencies: [17632, 1114, 2]
+// Dependencies: [17633, 1114, 2]
 // Exports: getOrbsArcadeClaimableRewards, getOrbsArcadeFocusedReward, getOrbsArcadeRewardScoreLabel, hasOrbsArcadeUnclaimedRewards, hasOrbsArcadeUnlockedRewards, isOrbsArcadeEnrollmentOver, mustClaimOrbsArcadeRewardsToPlay
 
-// Module 17631 (OrbsArcadeRewardUtils)
+// Module 17632 (OrbsArcadeRewardUtils)
 import intl3 from "intl" /* 1114 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17632 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17633 */;
 import size from "module_2" /* 2 */;
 
-const f116148 = (pendingAt) => null != pendingAt.pendingAt && null == pendingAt.claimedAt;
+const f116179 = (pendingAt) => null != pendingAt.pendingAt && null == pendingAt.claimedAt;
 function getOrbsArcadeRewardStatus(reward, gameState, ownedRewardSkuIds) {
   let tmp;
   if (gameState != null) {
@@ -93,7 +93,7 @@ export function hasOrbsArcadeUnclaimedRewards(gameState) {
     rewardGrants = {};
   }
   const values2 = values(rewardGrants);
-  return values2.some(f116148);
+  return values2.some(f116179);
 }
 export function isOrbsArcadeEnrollmentOver(gameState) {
   let tmp = null != gameState.expiresAt;
@@ -113,7 +113,7 @@ export function isOrbsArcadeEnrollmentOver(gameState) {
       rewardGrants = {};
     }
     const values2 = values(rewardGrants);
-    tmp = !values2.some(f116148);
+    tmp = !values2.some(f116179);
   }
   return tmp;
 }
@@ -135,7 +135,7 @@ export function mustClaimOrbsArcadeRewardsToPlay(stateFromStores) {
       rewardGrants = {};
     }
     const values2 = values(rewardGrants);
-    someResult = values2.some(f116148);
+    someResult = values2.some(f116179);
   }
   return someResult;
 }

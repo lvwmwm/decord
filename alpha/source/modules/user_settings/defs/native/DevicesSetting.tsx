@@ -1,12 +1,12 @@
-// Module ID: 17483
-// Function ID: 17484
+// Module ID: 17484
+// Function ID: 17485
 // Name: DevicesSetting
-// Dependencies: [1071, 12313, 1114, 17484, 17486, 2]
+// Dependencies: [1071, 12313, 1114, 17485, 17487, 2]
 
-// Module 17483 (DevicesSetting)
+// Module 17484 (DevicesSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import LaptopPhoneIcon from "LaptopPhoneIcon" /* 17484 */;
+import LaptopPhoneIcon from "LaptopPhoneIcon" /* 17485 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 

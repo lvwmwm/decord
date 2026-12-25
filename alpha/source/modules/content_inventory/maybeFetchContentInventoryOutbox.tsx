@@ -1,12 +1,12 @@
-// Module ID: 16387
-// Function ID: 16388
+// Module ID: 16388
+// Function ID: 16389
 // Name: maybeFetchContentInventoryOutbox
-// Dependencies: [9003, 1088, 16388, 2]
+// Dependencies: [9003, 1088, 16389, 2]
 // Exports: default
 
-// Module 16387 (maybeFetchContentInventoryOutbox)
+// Module 16388 (maybeFetchContentInventoryOutbox)
 import DurationsDefault from "Durations" /* 1088 */;
-import ContentInventoryHttpApi from "ContentInventoryHttpApi" /* 16388 */;
+import ContentInventoryHttpApi from "ContentInventoryHttpApi" /* 16389 */;
 import ContentInventoryOutboxStore from "ContentInventoryOutboxStore" /* 9003 */;
 import size from "module_2" /* 2 */;
 

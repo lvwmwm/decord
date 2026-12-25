@@ -1,14 +1,14 @@
-// Module ID: 21471
-// Function ID: 21472
+// Module ID: 21472
+// Function ID: 21473
 // Name: CapGuildViewStore
-// Dependencies: [21472, 5256, 504, 1392, 572, 2]
+// Dependencies: [21473, 5256, 504, 1392, 572, 2]
 
-// Module 21471 (CapGuildViewStore)
+// Module 21472 (CapGuildViewStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import UserStore from "UserStore" /* 1392 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
-import CapGuildConstants from "CapGuildConstants" /* 21472 */;
+import CapGuildConstants from "CapGuildConstants" /* 21473 */;
 import size from "module_2" /* 2 */;
 
 const CAP_GUILD_ID = CapGuildConstants.CAP_GUILD_ID;

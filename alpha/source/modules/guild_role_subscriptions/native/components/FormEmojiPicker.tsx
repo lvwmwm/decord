@@ -1,10 +1,10 @@
-// Module ID: 21331
-// Function ID: 21332
+// Module ID: 21332
+// Function ID: 21333
 // Name: FormEmojiPicker
-// Dependencies: [19, 1395, 21, 5344, 17863, 5348, 1114, 17862, 7022, 9724, 5925, 11978, 2]
+// Dependencies: [19, 1395, 21, 5344, 17864, 5348, 1114, 17863, 7022, 9724, 5925, 11978, 2]
 // Exports: default
 
-// Module 21331 (FormEmojiPicker)
+// Module 21332 (FormEmojiPicker)
 import Fragment from "Fragment" /* 21 */;
 import EmojiConstants from "EmojiConstants" /* 1395 */;
 import openEmojiPickerActionSheet from "openEmojiPickerActionSheet" /* 11978 */;
@@ -32,7 +32,7 @@ export default function FormEmojiPicker(emoji) {
     }
     emojiId = convertSurrogateToName(emojiName, false);
   }
-  let obj = guildId(17863);
+  let obj = guildId(17864);
   const emojiByIdOrName = obj.useEmojiByIdOrName(guildId, emojiId);
   let allEmojiNamesString = null;
   if (null != emojiByIdOrName) {
@@ -42,7 +42,7 @@ export default function FormEmojiPicker(emoji) {
   const intl = tmp4(1114).intl;
   const stringResult = intl.string(guildId(1114).t.gXAN3P);
   if (null != emojiId) {
-    tmp10 = jsx(onChange(17862), { guildId, id: emojiId });
+    tmp10 = jsx(onChange(17863), { guildId, id: emojiId });
     tmp9 = jsx;
   } else {
     tmp9 = jsx;

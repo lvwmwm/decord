@@ -1,10 +1,10 @@
-// Module ID: 15709
-// Function ID: 15710
+// Module ID: 15710
+// Function ID: 15711
 // Name: NewUserUtils
-// Dependencies: [5, 15710, 7641, 1392, 5979, 14156, 13841, 1071, 14128, 6747, 15711, 14130, 1383, 6761, 15712, 13842, 1245, 15713, 9187, 15714, 10926, 572, 1510, 14133, 5973, 15708, 15715, 1100, 14243, 2]
+// Dependencies: [5, 15711, 7641, 1392, 5979, 14156, 13841, 1071, 14128, 6747, 15712, 14130, 1383, 6761, 15713, 13842, 1245, 15714, 9187, 15715, 10926, 572, 1510, 14133, 5973, 15709, 15716, 1100, 14243, 2]
 // Exports: continueToNextStep, getKeyForOnboardingStep
 
-// Module 15709 (NewUserUtils)
+// Module 15710 (NewUserUtils)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import router_utils from "router_utils" /* 1100 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -18,13 +18,13 @@ import ContactSyncConstants from "ContactSyncConstants" /* 14128 */;
 import NewUserAnalyticsUtils from "NewUserAnalyticsUtils" /* 14133 */;
 import NUFConstants from "NUFConstants" /* 14156 */;
 import nuf_NUFActionCreators from "nuf/NUFActionCreators" /* 14243 */;
-import NewUserModalTypes from "NewUserModalTypes" /* 15708 */;
-import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 15711 */;
-import InterestPickerExperiment from "InterestPickerExperiment" /* 15713 */;
-import SteamFriendMatchingExperiment from "SteamFriendMatchingExperiment" /* 15714 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15715 */;
+import NewUserModalTypes from "NewUserModalTypes" /* 15709 */;
+import MobileOnboardingFrictionExperimentDefault from "MobileOnboardingFrictionExperiment" /* 15712 */;
+import InterestPickerExperiment from "InterestPickerExperiment" /* 15714 */;
+import SteamFriendMatchingExperiment from "SteamFriendMatchingExperiment" /* 15715 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15716 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import ParentalConsentStore from "ParentalConsentStore" /* 15710 */;
+import ParentalConsentStore from "ParentalConsentStore" /* 15711 */;
 import ConnectedAccountsStore from "ConnectedAccountsStore" /* 7641 */;
 import UserStore from "UserStore" /* 1392 */;
 import NewUserStore from "NewUserStore" /* 5979 */;
@@ -33,7 +33,7 @@ import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
-let _require, c0, c1, c2, c4, c5, registration;
+let _require, c0, c1, c2, c4, c5, closure_5, registration;
 
 let c10;
 let c9;
@@ -142,74 +142,142 @@ function getNextOnboardingStep() {
 obj = function _getNextOnboardingStep() {
   obj = _asyncToGenerator(async (arg0, lastShownStepIndex) => {
     let closure_4;
-    let closure_5;
     let closure_0 = arg0;
     let closure_2 = arg2;
     let c6 = 0;
     let c7 = 0;
     const iter = (async (arg0, value) => {
-      let tmp5;
-      let flag = closure_0;
-      if (closure_0 === undefined) {
-        flag = false;
-      }
-      let sum = closure_2;
-      await "formatToPlainString";
-      registration = key;
-      if (key == null) {
-        registration = "registration";
-      }
-      let closure_3 = registration;
-      sum = sum + 1;
-      if (sum >= closure_133_20.length) {
-        closure_133_21(closure_3);
-        return { lastShownStepIndex, onboardingStepIndex: sum, continueNavigation: false };
-      }
-      const shouldShowStep = tmp.shouldShowStep;
-      let transitionStep = tmp.transitionStep;
-      await shouldShowStep();
-      if (2 === c6) {
+      if (c7 === 2) {
+        c7 = 3;
+        throw new TypeError("Generator functions may not be called on executing generators");
+      } else if (tmp3 === 3) {
         if (arg0 === 1) {
-          c7 = 3;
           throw value;
         } else if (arg0 === 2) {
-          c7 = 3;
           return { value, done: true };
-        } else if (value) {
-          let obj12;
-          lastShownStepIndex = sum;
-          const obj10 = { skip: flag };
-          const obj3 = closure_133_0(closure_133_2[23]);
-          obj3.trackNUFStep(closure_3, closure_133_20[sum].key, obj10);
-          if (null != transitionStep) {
-            closure_133_21(closure_133_20[sum].key);
-            transitionStep();
-            obj12 = { lastShownStepIndex, onboardingStepIndex: sum, continueNavigation: false };
-          } else {
-            obj12 = { lastShownStepIndex, onboardingStepIndex: sum, continueNavigation: null == transitionStep };
-            transitionStep = undefined;
-            if (closure_133_20[sum] != null) {
-              transitionStep = tmp25.transitionStep;
-            }
-          }
-          tmp5 = obj12;
         } else {
-          c6 = 3;
-          c7 = 1;
-          const obj13 = { value: closure_133_22(flag, lastShownStepIndex, sum), done: false };
-          return obj13;
+          return { value: "JSON", done: null };
         }
-      } else if (arg0 === 1) {
-        c7 = 3;
-        throw value;
       } else {
-        tmp5 = value;
-        if (arg0 === 2) {
+        try {
+          let sum;
+          let flag;
+          let closure_3;
+          let tmp;
+          let key2;
+          let shouldShowStep;
+          let transitionStep;
+          c7 = 2;
+          if (0 === c6) {
+            if (arg0 === 1) {
+              c7 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c7 = 3;
+              return { value, done: true };
+            } else {
+              closure_5 = tmp4;
+              lastShownStepIndex = undefined;
+              sum = undefined;
+              flag = closure_0;
+              if (closure_0 === undefined) {
+                flag = false;
+              }
+              sum = closure_2;
+              closure_3 = undefined;
+              tmp = undefined;
+              key2 = undefined;
+              shouldShowStep = undefined;
+              transitionStep = undefined;
+              c6 = 1;
+              c7 = 1;
+              return { value: "formatToPlainString", done: true };
+            }
+          } else if (1 === c6) {
+            if (arg0 === 1) {
+              c7 = 3;
+              throw value;
+            } else if (arg0 === 2) {
+              c7 = 3;
+              return { value, done: true };
+            } else {
+              let key;
+              if (closure_133_20[lastShownStepIndex] != null) {
+                key = tmp70.key;
+              }
+              registration = key;
+              if (key == null) {
+                registration = "registration";
+              }
+              closure_3 = registration;
+              sum = sum + 1;
+              if (sum >= closure_133_20.length) {
+                closure_133_21(closure_3);
+                c7 = 3;
+                return { value: { lastShownStepIndex, onboardingStepIndex: sum, continueNavigation: false }, done: true };
+              } else {
+                tmp = closure_133_20[sum];
+                key2 = tmp.key;
+                shouldShowStep = tmp.shouldShowStep;
+                transitionStep = tmp.transitionStep;
+                c6 = 2;
+                c7 = 1;
+                const obj8 = { value: shouldShowStep(), done: false };
+                return obj8;
+              }
+            }
+          } else {
+            let tmp5;
+            if (2 === c6) {
+              if (arg0 === 1) {
+                c7 = 3;
+                throw value;
+              } else if (arg0 === 2) {
+                c7 = 3;
+                return { value, done: true };
+              } else if (value) {
+                let obj12;
+                lastShownStepIndex = sum;
+                const obj10 = { skip: flag };
+                const obj3 = closure_133_0(closure_133_2[23]);
+                obj3.trackNUFStep(closure_3, key2, obj10);
+                if (null != transitionStep) {
+                  closure_133_21(key2);
+                  transitionStep();
+                  obj12 = { lastShownStepIndex, onboardingStepIndex: sum, continueNavigation: false };
+                  const obj11 = { lastShownStepIndex, onboardingStepIndex: sum, continueNavigation: false };
+                } else {
+                  obj12 = { lastShownStepIndex, onboardingStepIndex: sum, continueNavigation: null == transitionStep };
+                  transitionStep = undefined;
+                  if (closure_133_20[sum] != null) {
+                    transitionStep = tmp25.transitionStep;
+                  }
+                }
+                tmp5 = obj12;
+              } else {
+                c6 = 3;
+                c7 = 1;
+                const obj13 = { value: closure_133_22(flag, lastShownStepIndex, sum), done: false };
+                return obj13;
+              }
+            } else if (arg0 === 1) {
+              c7 = 3;
+              throw value;
+            } else {
+              tmp5 = value;
+              if (arg0 === 2) {
+                c7 = 3;
+                return { value, done: true };
+              }
+            }
+            c7 = 3;
+            return { value: tmp5, done: true };
+          }
+        } catch (tmp60) {
           c7 = 3;
-          return { value, done: true };
+          throw tmp60;
         }
       }
-      return tmp5;
     })();
     iter.next();
     return iter;

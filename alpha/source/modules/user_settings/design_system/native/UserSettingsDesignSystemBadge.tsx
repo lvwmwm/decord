@@ -1,10 +1,10 @@
-// Module ID: 18473
-// Function ID: 18474
+// Module ID: 18474
+// Function ID: 18475
 // Name: UserSettingsDesignSystemBadge
 // Dependencies: [32, 19, 17, 21, 5398, 575, 6985, 9065, 14411, 14413, 14415, 14417, 10087, 5924, 5925, 7038, 7111, 7114, 7135, 7879, 7024, 1189, 2]
 // Exports: default
 
-// Module 18473 (UserSettingsDesignSystemBadge)
+// Module 18474 (UserSettingsDesignSystemBadge)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;

@@ -1,10 +1,10 @@
-// Module ID: 16430
-// Function ID: 16431
+// Module ID: 16431
+// Function ID: 16432
 // Name: AddToWishlistItemCard
-// Dependencies: [5, 32, 19, 17, 1071, 21, 5398, 575, 16428, 8983, 8975, 1259, 8995, 6116, 1114, 8984, 9064, 2]
+// Dependencies: [5, 32, 19, 17, 1071, 21, 5398, 575, 16429, 8983, 8975, 1259, 8995, 6116, 1114, 8984, 9064, 2]
 // Exports: default
 
-// Module 16430 (AddToWishlistItemCard)
+// Module 16431 (AddToWishlistItemCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

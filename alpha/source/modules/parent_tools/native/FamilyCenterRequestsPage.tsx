@@ -1,10 +1,10 @@
-// Module ID: 17436
-// Function ID: 17437
+// Module ID: 17437
+// Function ID: 17438
 // Name: FamilyCenterRequestsPage
-// Dependencies: [19, 17, 8519, 12162, 21, 5398, 575, 8517, 13087, 13086, 1114, 2935, 5925, 12206, 17391, 7790, 17394, 17392, 17437, 17442, 17450, 2]
+// Dependencies: [19, 17, 8519, 12162, 21, 5398, 575, 8517, 13087, 13086, 1114, 2935, 5925, 12206, 17392, 7790, 17395, 17393, 17438, 17443, 17451, 2]
 // Exports: default
 
-// Module 17436 (FamilyCenterRequestsPage)
+// Module 17437 (FamilyCenterRequestsPage)
 import nativeDefault from "native" /* 575 */;
 import _modDef2935 from "module_2935" /* 2935 */;
 import Text_Text from "Text/Text" /* 5925 */;
@@ -14,10 +14,10 @@ import Constants from "Constants" /* 12162 */;
 import useHelpLineVisibility from "useHelpLineVisibility" /* 12206 */;
 import useAgeSpecificText from "useAgeSpecificText" /* 13086 */;
 import useIsParentExperienceDefault from "useIsParentExperience" /* 13087 */;
-import useShowParentAgeLockoutDefault from "useShowParentAgeLockout" /* 17391 */;
-import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 17394 */;
-import FamilyCenterAcceptedLinksDefault from "FamilyCenterAcceptedLinks" /* 17442 */;
-import FamilyCenterPendingLinksDefault from "FamilyCenterPendingLinks" /* 17450 */;
+import useShowParentAgeLockoutDefault from "useShowParentAgeLockout" /* 17392 */;
+import FamilyCenterParentalConsentNoticeDefault from "FamilyCenterParentalConsentNotice" /* 17395 */;
+import FamilyCenterAcceptedLinksDefault from "FamilyCenterAcceptedLinks" /* 17443 */;
+import FamilyCenterPendingLinksDefault from "FamilyCenterPendingLinks" /* 17451 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8519 */;
@@ -120,7 +120,7 @@ export default function FamilyCenterRequestsPage() {
   SafeAreaPaddingView = common_SafeAreaView.SafeAreaPaddingView;
   items = [metroImportAll(FamilyCenterParentalConsentNoticeDefault, {}), , , , , ];
   obj3 = { bottom: true, children: React4(_false, obj2) };
-  items[1] = metroImportAll(importDefault(tmp4 ? 17392 : 17437), {});
+  items[1] = metroImportAll(importDefault(tmp4 ? 17393 : 17438), {});
   items[2] = metroImportAll(FamilyCenterAcceptedLinksDefault, {});
   items[3] = metroImportAll(FamilyCenterPendingLinksDefault, {});
   items[4] = metroImportAll(FamilyCenterMaxConnectionsBlurb, {});

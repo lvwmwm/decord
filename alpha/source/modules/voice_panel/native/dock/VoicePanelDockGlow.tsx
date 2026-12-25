@@ -1,10 +1,10 @@
-// Module ID: 19220
-// Function ID: 19221
+// Module ID: 19221
+// Function ID: 19222
 // Name: VoicePanelDockGlow
-// Dependencies: [32, 19, 17, 12141, 21, 12116, 1662, 5951, 5916, 575, 19221, 8278, 9113, 13870, 13869, 13874, 5395, 12155, 5952, 2]
+// Dependencies: [32, 19, 17, 12141, 21, 12116, 1662, 5951, 5916, 575, 19222, 8278, 9113, 13870, 13869, 13874, 5395, 12155, 5952, 2]
 // Exports: VoicePanelDockBottomLine, VoicePanelDockGlow
 
-// Module 19220 (VoicePanelDockGlow)
+// Module 19221 (VoicePanelDockGlow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;

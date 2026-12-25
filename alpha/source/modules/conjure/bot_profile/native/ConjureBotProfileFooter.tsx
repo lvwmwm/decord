@@ -1,10 +1,10 @@
-// Module ID: 16211
-// Function ID: 16212
+// Module ID: 16212
+// Function ID: 16213
 // Name: ConjureBotProfileFooter
-// Dependencies: [32, 19, 17, 5835, 21, 5398, 575, 1383, 5963, 5834, 1637, 7821, 5431, 8985, 15226, 5946, 16212, 5939, 1114, 11327, 4499, 12877, 16214, 12881, 9364, 2]
+// Dependencies: [32, 19, 17, 5835, 21, 5398, 575, 1383, 5963, 5834, 1637, 7821, 5431, 8985, 15226, 5946, 16213, 5939, 1114, 11327, 4499, 12877, 16215, 12881, 9364, 2]
 // Exports: default
 
-// Module 16211 (ConjureBotProfileFooter)
+// Module 16212 (ConjureBotProfileFooter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;

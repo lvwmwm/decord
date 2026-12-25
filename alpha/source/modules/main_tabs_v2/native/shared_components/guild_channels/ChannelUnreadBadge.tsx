@@ -1,9 +1,9 @@
-// Module ID: 18779
-// Function ID: 18780
+// Module ID: 18780
+// Function ID: 18781
 // Name: ChannelUnreadBadge
 // Dependencies: [19, 17, 5962, 6266, 21, 5398, 11407, 5946, 9298, 2]
 
-// Module 18779 (ChannelUnreadBadge)
+// Module 18780 (ChannelUnreadBadge)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import useFontScale from "useFontScale" /* 5946 */;

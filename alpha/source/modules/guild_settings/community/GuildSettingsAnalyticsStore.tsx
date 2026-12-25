@@ -1,12 +1,12 @@
-// Module ID: 21209
-// Function ID: 21210
+// Module ID: 21210
+// Function ID: 21211
 // Name: GuildSettingsAnalyticsStore
-// Dependencies: [21210, 504, 572, 2]
+// Dependencies: [21211, 504, 572, 2]
 
-// Module 21209 (GuildSettingsAnalyticsStore)
+// Module 21210 (GuildSettingsAnalyticsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
-import createCompounderDefault from "createCompounder" /* 21210 */;
+import createCompounderDefault from "createCompounder" /* 21211 */;
 import size from "module_2" /* 2 */;
 
 let closure_3;

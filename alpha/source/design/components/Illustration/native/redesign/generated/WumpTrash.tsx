@@ -1,10 +1,10 @@
-// Module ID: 18715
-// Function ID: 18716
+// Module ID: 18716
+// Function ID: 18717
 // Name: WumpTrash
-// Dependencies: [19, 21, 9440, 18716, 18717, 5405, 6121, 2]
+// Dependencies: [19, 21, 9440, 18717, 18718, 5405, 6121, 2]
 // Exports: WumpTrash, getWumpTrashSource, useWumpTrashSource
 
-// Module 18715 (WumpTrash)
+// Module 18716 (WumpTrash)
 import Fragment from "Fragment" /* 21 */;
 import shared from "shared" /* 5405 */;
 import FastImageDefault from "FastImage" /* 6121 */;

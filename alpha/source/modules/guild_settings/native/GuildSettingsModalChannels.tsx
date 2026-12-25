@@ -1,10 +1,10 @@
-// Module ID: 18889
-// Function ID: 18890
+// Module ID: 18890
+// Function ID: 18891
 // Name: GuildSettingsModalChannels
-// Dependencies: [19, 17, 5250, 5262, 5330, 5340, 1392, 18887, 1071, 21, 5398, 6010, 575, 5601, 5431, 18890, 1114, 5405, 1089, 8422, 1189, 18892, 504, 6920, 6022, 7031, 1637, 5939, 7873, 9404, 9767, 5918, 5407, 5908, 14311, 5109, 8095, 5335, 18893, 7575, 8446, 18894, 18888, 12767, 17927, 14310, 11001, 12668, 6800, 6116, 1383, 5832, 1509, 38, 5946, 2]
+// Dependencies: [19, 17, 5250, 5262, 5330, 5340, 1392, 18888, 1071, 21, 5398, 6010, 575, 5601, 5431, 18891, 1114, 5405, 1089, 8422, 1189, 18893, 504, 6920, 6022, 7031, 1637, 5939, 7873, 9404, 9767, 5918, 5407, 5908, 14311, 5109, 8095, 5335, 18894, 7575, 8446, 18895, 18889, 12767, 17928, 14310, 11001, 12668, 6800, 6116, 1383, 5832, 1509, 38, 5946, 2]
 // Exports: default
 
-// Module 18889 (GuildSettingsModalChannels)
+// Module 18890 (GuildSettingsModalChannels)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import utils_ColorUtils from "utils/ColorUtils" /* 1089 */;
@@ -33,10 +33,10 @@ import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12668 */;
 import AssetRegistryDefault from "AssetRegistry" /* 12767 */;
 import canManageChannelListDefault from "canManageChannelList" /* 14310 */;
 import ChannelSortingUtils from "ChannelSortingUtils" /* 14311 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 17927 */;
-import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18888 */;
-import ChannelReorderActions from "ChannelReorderActions" /* 18890 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 18894 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 17928 */;
+import GuildSettingsModalChannelsActionCreatorsDefault from "GuildSettingsModalChannelsActionCreators" /* 18889 */;
+import ChannelReorderActions from "ChannelReorderActions" /* 18891 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 18895 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -44,7 +44,7 @@ import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
-import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18887 */;
+import GuildSettingsModalChannelsStore from "GuildSettingsModalChannelsStore" /* 18888 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -399,7 +399,7 @@ class Category extends PureComponent {
     } else {
       tmp3Result = null;
       if (null != sortHandlers) {
-        const obj7 = { source: tmp12(18892), style: actionIconStyle };
+        const obj7 = { source: tmp12(18893), style: actionIconStyle };
         const Icon = tmp6(1189).Icon;
         tmp3Result = tmp3(Icon, obj7);
       }
@@ -555,13 +555,13 @@ class GuildSettingsModalChannels extends PureComponent3 {
         let _setTimeout = setTimeout;
         tmp.focusTimer = setTimeout(() => {
           let retry;
-          const f148945 = () => {
+          const f148991 = () => {
             if (typeof retry === "function") {
               const diff = tmp - 1;
               if (retry.pendingFocusId === retry) {
                 if (0 < diff) {
                   const _setTimeout = setTimeout;
-                  retry.focusTimer = setTimeout(f148945, 100);
+                  retry.focusTimer = setTimeout(f148991, 100);
                 }
                 retry.revealPendingRow();
               }
@@ -579,7 +579,7 @@ class GuildSettingsModalChannels extends PureComponent3 {
             let c0 = 10;
             if (pendingFocusId.pendingFocusId === retry) {
               let _setTimeout = setTimeout;
-              pendingFocusId.focusTimer = setTimeout(f148945, 100);
+              pendingFocusId.focusTimer = setTimeout(f148991, 100);
               obj2.revealPendingRow();
             }
           }

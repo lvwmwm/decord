@@ -1,9 +1,9 @@
-// Module ID: 16159
-// Function ID: 16160
+// Module ID: 16160
+// Function ID: 16161
 // Name: NoticeStore
 // Dependencies: [6221, 1394, 1071, 510, 2178, 504, 572, 2]
 
-// Module 16159 (NoticeStore)
+// Module 16160 (NoticeStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage4 from "Storage" /* 510 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;

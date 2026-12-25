@@ -1,16 +1,16 @@
-// Module ID: 20420
-// Function ID: 20421
+// Module ID: 20421
+// Function ID: 20422
 // Name: conjureAppPictureInPictureActions
-// Dependencies: [5579, 5580, 1114, 4499, 15164, 19915, 14281, 14282, 14284, 7874, 14315, 2]
+// Dependencies: [5579, 5580, 1114, 4499, 15164, 19916, 14281, 14282, 14284, 7874, 14315, 2]
 // Exports: showConjureAppPictureInPictureActions
 
-// Module 20420 (conjureAppPictureInPictureActions)
+// Module 20421 (conjureAppPictureInPictureActions)
 import _modDef4499 from "module_4499" /* 4499 */;
 import FramesConstants from "FramesConstants" /* 5580 */;
 import Sheet_showSimpleActionSheet from "Sheet/showSimpleActionSheet" /* 7874 */;
 import closeFrameDefault from "closeFrame" /* 14284 */;
 import EmbeddedAppShimExperiment from "EmbeddedAppShimExperiment" /* 14315 */;
-import conjureBackgroundFrames from "conjureBackgroundFrames" /* 19915 */;
+import conjureBackgroundFrames from "conjureBackgroundFrames" /* 19916 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import size from "module_2" /* 2 */;
 

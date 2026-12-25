@@ -1,9 +1,9 @@
-// Module ID: 20156
-// Function ID: 20157
+// Module ID: 20157
+// Function ID: 20158
 // Name: ThreadAutoArchiveBottomSheet
 // Dependencies: [19, 5256, 21, 10183, 7111, 1114, 7114, 2]
 
-// Module 20156 (ThreadAutoArchiveBottomSheet)
+// Module 20157 (ThreadAutoArchiveBottomSheet)
 import Fragment from "Fragment" /* 21 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import TableRadioRow from "TableRadioRow" /* 7114 */;

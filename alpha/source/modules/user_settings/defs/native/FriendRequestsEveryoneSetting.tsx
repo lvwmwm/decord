@@ -1,14 +1,14 @@
-// Module ID: 17497
-// Function ID: 17498
+// Module ID: 17498
+// Function ID: 17499
 // Name: FriendRequestsEveryoneSetting
-// Dependencies: [19, 8660, 1071, 5226, 7530, 17334, 12313, 1114, 2]
+// Dependencies: [19, 8660, 1071, 5226, 7530, 17335, 12313, 1114, 2]
 
-// Module 17497 (FriendRequestsEveryoneSetting)
+// Module 17498 (FriendRequestsEveryoneSetting)
 import intl2 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import UserSettingsUtils from "UserSettingsUtils" /* 7530 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17334 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17335 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;

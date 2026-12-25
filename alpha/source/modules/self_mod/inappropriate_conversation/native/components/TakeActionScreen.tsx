@@ -1,10 +1,10 @@
-// Module ID: 18379
-// Function ID: 18380
+// Module ID: 18380
+// Function ID: 18381
 // Name: TakeActionScreen
 // Dependencies: [5, 32, 19, 17, 5340, 1392, 12162, 21, 5398, 575, 504, 12203, 12206, 1509, 8196, 8191, 12175, 8494, 6115, 1114, 5939, 12214, 11629, 6940, 12979, 6113, 5925, 2]
 // Exports: default
 
-// Module 18379 (TakeActionScreen)
+// Module 18380 (TakeActionScreen)
 import react_native from "react-native" /* 17 */;
 import react2 from "react" /* 19 */;
 import nativeDefault from "native" /* 575 */;

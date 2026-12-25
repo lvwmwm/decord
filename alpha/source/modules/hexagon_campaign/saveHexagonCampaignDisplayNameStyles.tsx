@@ -1,10 +1,10 @@
-// Module ID: 20343
-// Function ID: 20344
+// Module ID: 20344
+// Function ID: 20345
 // Name: saveHexagonCampaignDisplayNameStyles
 // Dependencies: [5, 7521, 2]
 // Exports: saveHexagonCampaignDisplayNameStyles
 
-// Module 20343 (saveHexagonCampaignDisplayNameStyles)
+// Module 20344 (saveHexagonCampaignDisplayNameStyles)
 import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7521 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;

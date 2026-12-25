@@ -1,15 +1,15 @@
-// Module ID: 17705
-// Function ID: 17706
+// Module ID: 17706
+// Function ID: 17707
 // Name: useQuestForPlacement
-// Dependencies: [19, 9932, 9898, 17706, 9934, 504, 15007, 9915, 9905, 6278, 2]
+// Dependencies: [19, 9932, 9898, 17707, 9934, 504, 15007, 9915, 9905, 6278, 2]
 // Exports: useAdDecisionForPlacement, useAdRefreshLoop, useDeliveredCreativeForPlacement
 
-// Module 17705 (useQuestForPlacement)
+// Module 17706 (useQuestForPlacement)
 import react from "react" /* 19 */;
 import AdCreativeType from "AdCreativeType" /* 6278 */;
 import QuestActionCreators from "QuestActionCreators" /* 9934 */;
 import useAdRefreshLoop2 from "useAdRefreshLoop" /* 15007 */;
-import ReturnFullQuestStatusInDecisionExperiment from "ReturnFullQuestStatusInDecisionExperiment" /* 17706 */;
+import ReturnFullQuestStatusInDecisionExperiment from "ReturnFullQuestStatusInDecisionExperiment" /* 17707 */;
 import AdDeliveryStore from "AdDeliveryStore" /* 9932 */;
 import QuestStore from "QuestStore" /* 9898 */;
 import size from "module_2" /* 2 */;

@@ -1,9 +1,9 @@
-// Module ID: 17170
-// Function ID: 17171
+// Module ID: 17171
+// Function ID: 17172
 // Name: EditProfileFrameSection
-// Dependencies: [19, 17, 8531, 9054, 21, 575, 5398, 15301, 17169, 15302, 7861, 9042, 2]
+// Dependencies: [19, 17, 8531, 9054, 21, 575, 5398, 15301, 17170, 15302, 7861, 9042, 2]
 
-// Module 17170 (EditProfileFrameSection)
+// Module 17171 (EditProfileFrameSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
@@ -12,7 +12,7 @@ import ProfileFrameSamplePreviewDefault from "ProfileFrameSamplePreview" /* 9042
 import ProfileFrameConstants from "ProfileFrameConstants" /* 9054 */;
 import useCollectibleListLayout from "useCollectibleListLayout" /* 15301 */;
 import CollectiblesEditUserProfileListItems from "CollectiblesEditUserProfileListItems" /* 15302 */;
-import useProfileFrameSections from "useProfileFrameSections" /* 17169 */;
+import useProfileFrameSections from "useProfileFrameSections" /* 17170 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

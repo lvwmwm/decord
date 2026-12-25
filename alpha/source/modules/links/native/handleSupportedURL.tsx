@@ -1,7 +1,7 @@
 // Module ID: 6185
 // Function ID: 6186
 // Name: handleSupportedURL
-// Dependencies: [109, 5, 5978, 6036, 5979, 6186, 10560, 502, 1071, 5256, 5983, 6747, 12846, 8519, 6151, 15677, 8660, 3, 14126, 5973, 5544, 15678, 5977, 8443, 14420, 14396, 9714, 12755, 2027, 12279, 1259, 12281, 7903, 12554, 10753, 10626, 10627, 6794, 7861, 13080, 15684, 14159, 8074, 2128, 12891, 12890, 15686, 15688, 1634, 6754, 15697, 6113, 15699, 5262, 9206, 9354, 9479, 9808, 12520, 14911, 5543, 6043, 1100, 572, 7857, 15702, 15703, 15704, 1384, 9447, 15790, 15805, 1383, 5833, 15814, 10926, 13070, 15831, 6156, 15832, 8523, 9549, 15923, 9937, 6276, 9928, 15006, 6277, 10677, 15924, 6258, 10110, 15925, 9609, 9604, 11269, 5790, 15523, 15521, 6145, 2]
+// Dependencies: [109, 5, 5978, 6036, 5979, 6186, 10560, 502, 1071, 5256, 5983, 6747, 12846, 8519, 6151, 15678, 8660, 3, 14126, 5973, 5544, 15679, 5977, 8443, 14420, 14396, 9714, 12755, 2027, 12279, 1259, 12281, 7903, 12554, 10753, 10626, 10627, 6794, 7861, 13080, 15685, 14159, 8074, 2128, 12891, 12890, 15687, 15689, 1634, 6754, 15698, 6113, 15700, 5262, 9206, 9354, 9479, 9808, 12520, 14911, 5543, 6043, 1100, 572, 7857, 15703, 15704, 15705, 1384, 9447, 15791, 15806, 1383, 5833, 15815, 10926, 13070, 15832, 6156, 15833, 8523, 9549, 15924, 9937, 6276, 9928, 15006, 6277, 10677, 15925, 6258, 10110, 15926, 9609, 9604, 11269, 5790, 15523, 15521, 6145, 2]
 // Exports: default
 
 // Module 6185 (handleSupportedURL)
@@ -40,10 +40,10 @@ import Constants3 from "Constants" /* 12846 */;
 import ApplicationUtils from "ApplicationUtils" /* 12890 */;
 import BountyActionCreators from "BountyActionCreators" /* 15006 */;
 import openConjureProjectLinkSheetDefault from "openConjureProjectLinkSheet" /* 15523 */;
-import ShareScreenConstants from "ShareScreenConstants" /* 15677 */;
-import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15684 */;
-import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15805 */;
-import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15923 */;
+import ShareScreenConstants from "ShareScreenConstants" /* 15678 */;
+import MidjourneyOnboardingUtils from "MidjourneyOnboardingUtils" /* 15685 */;
+import GuildSettingsPickerActionCreators from "GuildSettingsPickerActionCreators" /* 15806 */;
+import AgeKeyReturnHandler from "AgeKeyReturnHandler" /* 15924 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
@@ -450,7 +450,7 @@ export default function handleSupportedURL(payload) {
           pathname(null != remoteAuthFingerprint ? (() => {
             const obj = ModalActionCreatorsDefault;
             const obj2 = { remoteAuthFingerprint };
-            obj.pushLazy(asyncRequire(15688, dependencyMap.paths), obj2, "REMOTE_AUTH_MODAL");
+            obj.pushLazy(asyncRequire(15689, dependencyMap.paths), obj2, "REMOTE_AUTH_MODAL");
           }) : (() => {
             let paths;
             let tmp = inviteCode;
@@ -770,7 +770,7 @@ export default function handleSupportedURL(payload) {
                       id = undefined;
                       c9 = 1;
                       c10 = 1;
-                      return { value: "formatToPlainString", done: null };
+                      return { value: "formatToPlainString", done: true };
                     }
                     break;
                   }

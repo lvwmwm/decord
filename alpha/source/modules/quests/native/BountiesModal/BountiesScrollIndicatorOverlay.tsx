@@ -1,16 +1,16 @@
-// Module ID: 17584
-// Function ID: 17585
+// Module ID: 17585
+// Function ID: 17586
 // Name: BountiesScrollIndicatorOverlay
-// Dependencies: [32, 19, 17, 21, 6861, 5398, 575, 1662, 5951, 1715, 5952, 17585, 5925, 1114, 2]
+// Dependencies: [32, 19, 17, 21, 6861, 5398, 575, 1662, 5951, 1715, 5952, 17586, 5925, 1114, 2]
 // Exports: default
 
-// Module 17584 (BountiesScrollIndicatorOverlay)
+// Module 17585 (BountiesScrollIndicatorOverlay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import timingPresets from "timingPresets" /* 6861 */;
-import BountiesScrollIndicatorAnimationDefault from "BountiesScrollIndicatorAnimation" /* 17585 */;
+import BountiesScrollIndicatorAnimationDefault from "BountiesScrollIndicatorAnimation" /* 17586 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -90,7 +90,7 @@ export default function BountiesScrollIndicatorOverlay(enabled) {
   let items = [enabled];
   const effect = obj.useEffect(() => {
     let timeout;
-    const f148873 = () => {
+    const f148919 = () => {
       importDefault(closure_0);
       closure_0 = !closure_0;
       let num = 5000;
@@ -98,13 +98,13 @@ export default function BountiesScrollIndicatorOverlay(enabled) {
       if (closure_0) {
         num = closure_2_9;
       }
-      enabled = _setTimeout(f148873, num);
+      enabled = _setTimeout(f148919, num);
     };
     const tmp = timeout;
     if (tmp) {
       let c0 = false;
       let _setTimeout = setTimeout;
-      timeout = setTimeout(f148873, closure_1_9);
+      timeout = setTimeout(f148919, closure_1_9);
       return () => clearTimeout(closure_0);
     }
   }, items);

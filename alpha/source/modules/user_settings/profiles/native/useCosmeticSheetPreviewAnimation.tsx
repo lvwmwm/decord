@@ -1,10 +1,10 @@
-// Module ID: 17045
-// Function ID: 17046
+// Module ID: 17046
+// Function ID: 17047
 // Name: useCosmeticSheetPreviewAnimation
 // Dependencies: [19, 5835, 575, 1662, 504, 15297, 5951, 2]
 // Exports: default
 
-// Module 17045 (useCosmeticSheetPreviewAnimation)
+// Module 17046 (useCosmeticSheetPreviewAnimation)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5951 */;

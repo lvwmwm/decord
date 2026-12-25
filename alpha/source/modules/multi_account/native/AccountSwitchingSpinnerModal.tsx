@@ -1,9 +1,9 @@
-// Module ID: 20810
-// Function ID: 20811
+// Module ID: 20811
+// Function ID: 20812
 // Name: AccountSwitchingSpinnerModal
 // Dependencies: [19, 17, 21, 5398, 575, 12491, 1114, 6867, 1091, 2]
 
-// Module 20810 (AccountSwitchingSpinnerModal)
+// Module 20811 (AccountSwitchingSpinnerModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

@@ -1,12 +1,12 @@
-// Module ID: 17326
-// Function ID: 17327
+// Module ID: 17327
+// Function ID: 17328
 // Name: AccountDisableSetting
-// Dependencies: [8660, 17324, 12313, 1114, 2]
+// Dependencies: [8660, 17325, 12313, 1114, 2]
 
-// Module 17326 (AccountDisableSetting)
+// Module 17327 (AccountDisableSetting)
 import intl2 from "intl" /* 1114 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
-import handleDisableAccountDefault from "handleDisableAccount" /* 17324 */;
+import handleDisableAccountDefault from "handleDisableAccount" /* 17325 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 

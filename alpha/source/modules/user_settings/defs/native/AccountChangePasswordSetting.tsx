@@ -1,9 +1,9 @@
-// Module ID: 17258
-// Function ID: 17259
+// Module ID: 17259
+// Function ID: 17260
 // Name: AccountChangePasswordSetting
-// Dependencies: [8660, 1071, 12313, 1114, 17259, 2]
+// Dependencies: [8660, 1071, 12313, 1114, 17260, 2]
 
-// Module 17258 (AccountChangePasswordSetting)
+// Module 17259 (AccountChangePasswordSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;

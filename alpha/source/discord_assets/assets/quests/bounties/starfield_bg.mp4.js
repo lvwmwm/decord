@@ -1,8 +1,8 @@
-// Module ID: 17598
-// Function ID: 17599
+// Module ID: 17599
+// Function ID: 17600
 // Dependencies: [2]
 
-// Module 17598
+// Module 17599
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/quests/bounties/starfield_bg.mp4.js");

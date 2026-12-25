@@ -1,10 +1,10 @@
-// Module ID: 19550
-// Function ID: 19551
+// Module ID: 19551
+// Function ID: 19552
 // Name: ConjureProjectHeaderTitle
 // Dependencies: [19, 21, 5398, 575, 5925, 15161, 1114, 11303, 2]
 // Exports: default
 
-// Module 19550 (ConjureProjectHeaderTitle)
+// Module 19551 (ConjureProjectHeaderTitle)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;

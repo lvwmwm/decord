@@ -1,10 +1,10 @@
-// Module ID: 18226
-// Function ID: 18227
+// Module ID: 18227
+// Function ID: 18228
 // Name: openBuildOverridesSettings
 // Dependencies: [8660, 5834, 5973, 8443, 2]
 // Exports: openBuildOverridesSettings
 
-// Module 18226 (openBuildOverridesSettings)
+// Module 18227 (openBuildOverridesSettings)
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import openUserSettings from "openUserSettings" /* 8443 */;

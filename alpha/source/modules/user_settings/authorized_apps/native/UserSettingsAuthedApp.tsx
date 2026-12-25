@@ -1,10 +1,10 @@
-// Module ID: 17474
-// Function ID: 17475
+// Module ID: 17475
+// Function ID: 17476
 // Name: UserSettingsAuthedApp
 // Dependencies: [19, 17, 5249, 7774, 5250, 5340, 6265, 2199, 1071, 10883, 12192, 21, 5398, 575, 6138, 5925, 1509, 1510, 1114, 7842, 10113, 8081, 504, 14051, 1419, 5847, 14049, 5834, 12193, 2128, 1267, 8196, 8191, 7526, 7530, 8156, 5544, 7786, 7781, 11, 13517, 13614, 7113, 7879, 2440, 7022, 2]
 // Exports: default, handleDeleteApp
 
-// Module 17474 (UserSettingsAuthedApp)
+// Module 17475 (UserSettingsAuthedApp)
 import nativeDefault from "native" /* 575 */;
 import intl14 from "intl" /* 1114 */;
 import Link from "Link" /* 1510 */;

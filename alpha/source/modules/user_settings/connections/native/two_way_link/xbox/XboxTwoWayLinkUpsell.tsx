@@ -1,18 +1,18 @@
-// Module ID: 17469
-// Function ID: 17470
+// Module ID: 17470
+// Function ID: 17471
 // Name: XboxTwoWayLinkUpsell
-// Dependencies: [19, 1071, 21, 5398, 2198, 17470, 1114, 6121, 17471, 5234, 8092, 2]
+// Dependencies: [19, 1071, 21, 5398, 2198, 17471, 1114, 6121, 17472, 5234, 8092, 2]
 // Exports: XboxTwoWayLinkUpsell
 
-// Module 17469 (XboxTwoWayLinkUpsell)
+// Module 17470 (XboxTwoWayLinkUpsell)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import XboxLinkModalActionCreatorsDefault from "XboxLinkModalActionCreators" /* 8092 */;
-import OneWayToTwoWayLinkUpsell2 from "OneWayToTwoWayLinkUpsell" /* 17470 */;
-import AssetRegistryDefault from "AssetRegistry" /* 17471 */;
+import OneWayToTwoWayLinkUpsell2 from "OneWayToTwoWayLinkUpsell" /* 17471 */;
+import AssetRegistryDefault from "AssetRegistry" /* 17472 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import createStyles from "createStyles" /* 5398 */;

@@ -1,10 +1,10 @@
-// Module ID: 19288
-// Function ID: 19289
+// Module ID: 19289
+// Function ID: 19290
 // Name: useSortedGuildIdsForSoundboard
 // Dependencies: [19, 5330, 6262, 1392, 1071, 1082, 563, 2183, 2]
 // Exports: useSortedGuildIdsForSoundboard
 
-// Module 19288 (useSortedGuildIdsForSoundboard)
+// Module 19289 (useSortedGuildIdsForSoundboard)
 import Constants from "Constants" /* 1071 */;
 import Constants2 from "Constants" /* 1082 */;
 import PremiumUtilsDefault from "PremiumUtils" /* 2183 */;

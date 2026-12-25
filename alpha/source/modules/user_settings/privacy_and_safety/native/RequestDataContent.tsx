@@ -1,13 +1,13 @@
-// Module ID: 17379
-// Function ID: 17380
+// Module ID: 17380
+// Function ID: 17381
 // Name: RequestDataContent
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 1509, 1114, 7021, 5925, 2198, 7113, 5939, 5832, 17380, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 1509, 1114, 7021, 5925, 2198, 7113, 5939, 5832, 17381, 2]
 
-// Module 17379 (RequestDataContent)
+// Module 17380 (RequestDataContent)
 import Constants from "Constants" /* 1071 */;
 import intl11 from "intl" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
-import DataHarvestActionCreators from "DataHarvestActionCreators" /* 17380 */;
+import DataHarvestActionCreators from "DataHarvestActionCreators" /* 17381 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

@@ -1,14 +1,14 @@
-// Module ID: 18200
-// Function ID: 18201
+// Module ID: 18201
+// Function ID: 18202
 // Name: DeviceInfoSetting
-// Dependencies: [18199, 5355, 12313, 1114, 18201, 5226, 2]
+// Dependencies: [18200, 5355, 12313, 1114, 18202, 5226, 2]
 
-// Module 18200 (DeviceInfoSetting)
+// Module 18201 (DeviceInfoSetting)
 import intl2 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import DeviceUtils from "DeviceUtils" /* 5355 */;
-import CopyClientInfoSetting from "CopyClientInfoSetting" /* 18199 */;
-import MobilePhoneSettingsIcon from "MobilePhoneSettingsIcon" /* 18201 */;
+import CopyClientInfoSetting from "CopyClientInfoSetting" /* 18200 */;
+import MobilePhoneSettingsIcon from "MobilePhoneSettingsIcon" /* 18202 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 

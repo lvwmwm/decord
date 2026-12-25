@@ -1,18 +1,18 @@
-// Module ID: 19014
-// Function ID: 19015
+// Module ID: 19015
+// Function ID: 19016
 // Name: useGuildActionRows
-// Dependencies: [32, 7936, 9999, 1071, 13793, 7934, 7907, 7929, 7919, 7935, 563, 19015, 7938, 13741, 7940, 10858, 12446, 9294, 13955, 18968, 7944, 7943, 19016, 9916, 5234, 2]
+// Dependencies: [32, 7936, 9999, 1071, 13793, 7934, 7907, 7929, 7919, 7935, 563, 19016, 7938, 13741, 7940, 10858, 12446, 9294, 13955, 18969, 7944, 7943, 19017, 9916, 5234, 2]
 // Exports: default
 
-// Module 19014 (useGuildActionRows)
+// Module 19015 (useGuildActionRows)
 import Constants from "Constants" /* 1071 */;
 import useIsNewMemberDefault from "useIsNewMember" /* 7938 */;
 import GuildSidebarConstants from "GuildSidebarConstants" /* 9999 */;
 import useGuildOnboardingAvailableDefault from "useGuildOnboardingAvailable" /* 12446 */;
 import useCanSeeEventsInChannelListDefault from "useCanSeeEventsInChannelList" /* 13793 */;
 import useHasAllocateBoostPermissionDefault from "useHasAllocateBoostPermission" /* 13955 */;
-import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 18968 */;
-import useShowConjureChannelDefault from "useShowConjureChannel" /* 19015 */;
+import useTotalPossibleBoostCountDefault from "useTotalPossibleBoostCount" /* 18969 */;
+import useShowConjureChannelDefault from "useShowConjureChannel" /* 19016 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GuildOnboardingHomeSettingsStore from "GuildOnboardingHomeSettingsStore" /* 7936 */;
 import size from "module_2" /* 2 */;

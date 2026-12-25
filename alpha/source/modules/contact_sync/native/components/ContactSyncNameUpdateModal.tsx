@@ -1,10 +1,10 @@
-// Module ID: 17362
-// Function ID: 17363
+// Module ID: 17363
+// Function ID: 17364
 // Name: ContactSyncNameUpdateModal
 // Dependencies: [5, 32, 19, 17, 14128, 21, 5973, 5398, 575, 7108, 14130, 14134, 6116, 1114, 14148, 7050, 7534, 2]
 // Exports: default
 
-// Module 17362 (ContactSyncNameUpdateModal)
+// Module 17363 (ContactSyncNameUpdateModal)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

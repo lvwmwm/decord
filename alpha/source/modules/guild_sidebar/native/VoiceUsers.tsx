@@ -1,10 +1,10 @@
-// Module ID: 18867
-// Function ID: 18868
+// Module ID: 18868
+// Function ID: 18869
 // Name: VoiceUsers
-// Dependencies: [19, 17, 5311, 21, 5398, 575, 11407, 9302, 9514, 504, 18868, 5963, 1114, 13974, 5925, 17764, 12965, 18872, 2]
+// Dependencies: [19, 17, 5311, 21, 5398, 575, 11407, 9302, 9514, 504, 18869, 5963, 1114, 13974, 5925, 17765, 12965, 18873, 2]
 // Exports: default, getAudienceItemHeight
 
-// Module 18867 (VoiceUsers)
+// Module 18868 (VoiceUsers)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -106,7 +106,7 @@ let closure_12 = react.memo(function VoiceStateUserItem(voiceState) {
   }
   const obj3 = { style: userCollapsedOverlap, children: closure_6(tmpResult, obj6, user.id) };
   obj6 = { user, member, mute: null, deaf: null, selfVideo: null, selfMute: null, selfDeaf: null, suppress: null, collapsed, sessionId: result.sessionId, channel, isGuest };
-  tmpResult = tmp(18868);
+  tmpResult = tmp(18869);
   if (member == null) {
     member = storeMember;
   }

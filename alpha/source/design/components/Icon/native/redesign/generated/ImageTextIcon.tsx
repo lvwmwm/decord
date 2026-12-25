@@ -1,14 +1,14 @@
-// Module ID: 18089
-// Function ID: 18090
+// Module ID: 18090
+// Function ID: 18091
 // Name: ImageTextIcon
-// Dependencies: [19, 21, 575, 6120, 18090, 2]
+// Dependencies: [19, 21, 575, 6120, 18091, 2]
 // Exports: ImageTextIcon
 
-// Module 18089 (ImageTextIcon)
+// Module 18090 (ImageTextIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6120 */;
-import AssetRegistry from "AssetRegistry" /* 18090 */;
+import AssetRegistry from "AssetRegistry" /* 18091 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

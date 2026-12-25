@@ -1,10 +1,10 @@
-// Module ID: 17252
-// Function ID: 17253
+// Module ID: 17253
+// Function ID: 17254
 // Name: useSafetyHubLoading
 // Dependencies: [8241, 504, 2]
 // Exports: default
 
-// Module 17252 (useSafetyHubLoading)
+// Module 17253 (useSafetyHubLoading)
 import get_initialized from "get initialized" /* 504 */;
 import SafetyHubStore from "SafetyHubStore" /* 8241 */;
 import size from "module_2" /* 2 */;

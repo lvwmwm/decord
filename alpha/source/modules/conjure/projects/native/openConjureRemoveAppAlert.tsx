@@ -1,10 +1,10 @@
-// Module ID: 19543
-// Function ID: 19544
+// Module ID: 19544
+// Function ID: 19545
 // Name: openConjureRemoveAppAlert
 // Dependencies: [32, 5, 19, 21, 5398, 13016, 1114, 4499, 6116, 5851, 13014, 5924, 5925, 13012, 11159, 7986, 5847, 2]
 // Exports: ConjureRemoveBotAlert, default
 
-// Module 19543 (openConjureRemoveAppAlert)
+// Module 19544 (openConjureRemoveAppAlert)
 import useAlertStore from "useAlertStore" /* 5847 */;
 import useConjureRemoveFromServer from "useConjureRemoveFromServer" /* 13016 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
@@ -304,8 +304,8 @@ function ConjureDeleteProjectInServerAlert(arg0) {
         if (arg0 === 1) {
           throw value;
         } else if (arg0 === 2) {
-          const obj3 = { value, done: true };
-          return obj3;
+          const obj2 = { value, done: true };
+          return obj2;
         } else {
           return { value: "JSON", done: null };
         }
@@ -320,18 +320,18 @@ function ConjureDeleteProjectInServerAlert(arg0) {
               throw value;
             } else if (arg0 === 2) {
               c3 = 3;
-              const obj4 = { value, done: true };
-              return obj4;
+              const obj3 = { value, done: true };
+              return obj3;
             } else {
               tmp2 = undefined;
               tmp = undefined;
               _undefined(null);
-              const obj2 = tmp2(c2[15]);
+              const obj5 = tmp2(c2[15]);
               c2 = 1;
               c3 = 1;
-              const obj5 = { value: deleteProjectResult.catch(() => null), done: false };
-              deleteProjectResult = obj2.deleteProject(id.id);
-              return obj5;
+              const obj4 = { value: deleteProjectResult.catch(() => null), done: false };
+              deleteProjectResult = obj5.deleteProject(id.id);
+              return obj4;
             }
           } else if (arg0 === 1) {
             c3 = 3;
@@ -360,9 +360,9 @@ function ConjureDeleteProjectInServerAlert(arg0) {
               return { value: "JSON", done: null };
             }
           }
-        } catch (tmp26) {
+        } catch (tmp20) {
           c3 = 3;
-          throw tmp26;
+          throw tmp20;
         }
       }
     });

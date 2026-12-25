@@ -1,10 +1,10 @@
-// Module ID: 19247
-// Function ID: 19248
+// Module ID: 19248
+// Function ID: 19249
 // Name: VoicePanelDockStatusViews
-// Dependencies: [19, 17, 5399, 5593, 5250, 5262, 5340, 6246, 1392, 19246, 12141, 21, 5398, 575, 1383, 16306, 12116, 504, 19248, 6873, 1189, 5925, 1114, 6952, 6022, 6988, 6991, 6021, 1662, 5951, 19249, 7798, 13106, 5916, 5936, 13870, 13874, 6121, 2]
+// Dependencies: [19, 17, 5399, 5593, 5250, 5262, 5340, 6246, 1392, 19247, 12141, 21, 5398, 575, 1383, 16307, 12116, 504, 19249, 6873, 1189, 5925, 1114, 6952, 6022, 6988, 6991, 6021, 1662, 5951, 19250, 7798, 13106, 5916, 5936, 13870, 13874, 6121, 2]
 // Exports: DockChannelIcon, DockChannelTitle, DockFace, DockUserTitle, DockYouTitle
 
-// Module 19247 (VoicePanelDockStatusViews)
+// Module 19248 (VoicePanelDockStatusViews)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
@@ -13,7 +13,7 @@ import timing_timing from "timing/timing" /* 5951 */;
 import useChannelName from "useChannelName" /* 6022 */;
 import isRoleRequiredDefault from "isRoleRequired" /* 6952 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
-import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 19246 */;
+import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 19247 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -216,7 +216,7 @@ export function DockChannelIcon(streaming) {
   let channelId;
   let guildId;
   const tmp = closure_19();
-  const tmp4 = guildId(16306);
+  const tmp4 = guildId(16307);
   const tmp4Result = tmp4(channelId(575).Shadow.SHADOW_MEDIUM);
   const context = react.useContext(guildId(12116));
   channelId = context.channelId;
@@ -254,7 +254,7 @@ export function DockChannelIcon(streaming) {
     items4[1] = obj4;
     obj5 = { streaming, children: closure_16(tmp2Result3, obj6) };
     obj6 = { guild: stateFromStores, size: channelId(6873).GuildIconSizes.SMALL_32, style: tmp.guildIconAsset };
-    tmp2Result = guildId(19248);
+    tmp2Result = guildId(19249);
     tmp2Result3 = guildId(6873);
     tmp13 = closure_16(View, obj3);
   } else {
@@ -266,7 +266,7 @@ export function DockChannelIcon(streaming) {
       items5[1] = obj8;
       obj9 = { streaming, children: closure_16(Avatar, obj10) };
       obj10 = { user: stateFromStores1, guildId: "t", size: channelId(1189).AvatarSizes.REFRESH_MEDIUM_32 };
-      tmp2Result4 = guildId(19248);
+      tmp2Result4 = guildId(19249);
       Avatar = tmp5(1189).Avatar;
       tmp13 = closure_16(View, obj7);
     }

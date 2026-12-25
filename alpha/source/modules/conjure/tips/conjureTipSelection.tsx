@@ -1,10 +1,10 @@
-// Module ID: 19658
-// Function ID: 19659
+// Module ID: 19659
+// Function ID: 19660
 // Name: conjureTipSelection
 // Dependencies: [2]
 // Exports: selectConjureTips
 
-// Module 19658 (conjureTipSelection)
+// Module 19659 (conjureTipSelection)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/tips/conjureTipSelection.tsx");

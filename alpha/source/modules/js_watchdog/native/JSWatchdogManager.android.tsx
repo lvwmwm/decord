@@ -1,9 +1,9 @@
-// Module ID: 20797
-// Function ID: 20798
+// Module ID: 20798
+// Function ID: 20799
 // Name: JSWatchdogManager
-// Dependencies: [5, 1071, 3, 1088, 7785, 20798, 1245, 1259, 9955, 9941, 6237, 2]
+// Dependencies: [5, 1071, 3, 1088, 7785, 20799, 1245, 1259, 9955, 9941, 6237, 2]
 
-// Module 20797 (JSWatchdogManager)
+// Module 20798 (JSWatchdogManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

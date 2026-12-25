@@ -1,12 +1,12 @@
-// Module ID: 20422
-// Function ID: 20423
+// Module ID: 20423
+// Function ID: 20424
 // Name: ActivityPanelContainer
-// Dependencies: [19, 21, 20423, 20424, 20429, 2]
+// Dependencies: [19, 21, 20424, 20425, 20430, 2]
 
-// Module 20422 (ActivityPanelContainer)
+// Module 20423 (ActivityPanelContainer)
 import Fragment from "Fragment" /* 21 */;
-import ActivityPanelUtils from "ActivityPanelUtils" /* 20423 */;
-import ActivityPanelControllerDefault from "ActivityPanelController" /* 20424 */;
+import ActivityPanelUtils from "ActivityPanelUtils" /* 20424 */;
+import ActivityPanelControllerDefault from "ActivityPanelController" /* 20425 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

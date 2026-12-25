@@ -1,9 +1,9 @@
-// Module ID: 20745
-// Function ID: 20746
+// Module ID: 20746
+// Function ID: 20747
 // Name: FeedbackConfig
 // Dependencies: [5594, 12530, 7892, 2]
 
-// Module 20745 (FeedbackConfig)
+// Module 20746 (FeedbackConfig)
 import HotspotStore from "HotspotStore" /* 7892 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 import Constants from "Constants" /* 12530 */;

@@ -1,9 +1,9 @@
-// Module ID: 18899
-// Function ID: 18900
+// Module ID: 18900
+// Function ID: 18901
 // Name: LurkerServerPreviewJoinButton
 // Dependencies: [5, 32, 19, 5250, 5331, 1071, 21, 10936, 1198, 6800, 6804, 5939, 1114, 2]
 
-// Module 18899 (LurkerServerPreviewJoinButton)
+// Module 18900 (LurkerServerPreviewJoinButton)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;

@@ -1,15 +1,15 @@
-// Module ID: 19059
-// Function ID: 19060
+// Module ID: 19060
+// Function ID: 19061
 // Name: DiscoverAnnouncementCard
-// Dependencies: [19, 17, 1071, 21, 575, 5398, 18782, 5925, 1114, 5271, 2178, 2773, 6121, 9590, 6984, 2]
+// Dependencies: [19, 17, 1071, 21, 575, 5398, 18783, 5925, 1114, 5271, 2178, 2773, 6121, 9590, 6984, 2]
 // Exports: default
 
-// Module 19059 (DiscoverAnnouncementCard)
+// Module 19060 (DiscoverAnnouncementCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import useRelativeTimestamp from "useRelativeTimestamp" /* 18782 */;
+import useRelativeTimestamp from "useRelativeTimestamp" /* 18783 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

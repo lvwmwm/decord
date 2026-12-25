@@ -1,10 +1,10 @@
-// Module ID: 16437
-// Function ID: 16438
+// Module ID: 16438
+// Function ID: 16439
 // Name: HideFriendRequestNotesUtils
 // Dependencies: [5340, 5226, 8516, 504, 2]
 // Exports: useFriendRequestNote, useHideFriendRequestNotes
 
-// Module 16437 (HideFriendRequestNotesUtils)
+// Module 16438 (HideFriendRequestNotesUtils)
 import UserSettings from "UserSettings" /* 5226 */;
 import useUserIsTeen from "useUserIsTeen" /* 8516 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;

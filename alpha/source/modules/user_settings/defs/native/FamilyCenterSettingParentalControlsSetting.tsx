@@ -1,9 +1,9 @@
-// Module ID: 17455
-// Function ID: 17456
+// Module ID: 17456
+// Function ID: 17457
 // Name: FamilyCenterSettingParentalControlsSetting
-// Dependencies: [8660, 1071, 12313, 1114, 2935, 17456, 2]
+// Dependencies: [8660, 1071, 12313, 1114, 2935, 17457, 2]
 
-// Module 17455 (FamilyCenterSettingParentalControlsSetting)
+// Module 17456 (FamilyCenterSettingParentalControlsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef2935 from "module_2935" /* 2935 */;

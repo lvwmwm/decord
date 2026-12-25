@@ -1,9 +1,9 @@
-// Module ID: 18197
-// Function ID: 18198
+// Module ID: 18198
+// Function ID: 18199
 // Name: LogoutSetting
 // Dependencies: [21, 510, 1091, 6239, 13837, 7526, 6074, 5847, 5851, 1114, 12313, 14282, 2]
 
-// Module 18197 (LogoutSetting)
+// Module 18198 (LogoutSetting)
 import Storage2 from "Storage" /* 510 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import intl5 from "intl" /* 1114 */;

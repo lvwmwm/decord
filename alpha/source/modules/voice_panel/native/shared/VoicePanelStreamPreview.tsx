@@ -1,10 +1,10 @@
-// Module ID: 16304
-// Function ID: 16305
+// Module ID: 16305
+// Function ID: 16306
 // Name: VoicePanelStreamPreview
 // Dependencies: [32, 19, 17, 5986, 502, 21, 1662, 5939, 5398, 575, 14977, 504, 5987, 5951, 14970, 6121, 5925, 1114, 2]
 // Exports: VoicePanelStreamPreview
 
-// Module 16304 (VoicePanelStreamPreview)
+// Module 16305 (VoicePanelStreamPreview)
 import nativeDefault from "native" /* 575 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import StreamKeyUtils from "StreamKeyUtils" /* 5987 */;

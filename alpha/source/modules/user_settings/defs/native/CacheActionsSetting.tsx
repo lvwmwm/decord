@@ -1,9 +1,9 @@
-// Module ID: 18211
-// Function ID: 18212
+// Module ID: 18212
+// Function ID: 18213
 // Name: CacheActionsSetting
-// Dependencies: [5, 32, 19, 5980, 21, 5834, 6116, 6138, 1114, 504, 5226, 18212, 7876, 7817, 7113, 7022, 12925, 18216, 18213, 11188, 6867, 18217, 6145, 12313, 2]
+// Dependencies: [5, 32, 19, 5980, 21, 5834, 6116, 6138, 1114, 504, 5226, 18213, 7876, 7817, 7113, 7022, 12925, 18217, 18214, 11188, 6867, 18218, 6145, 12313, 2]
 
-// Module 18211 (CacheActionsSetting)
+// Module 18212 (CacheActionsSetting)
 import react from "react" /* 19 */;
 import get_initialized from "get initialized" /* 504 */;
 import UserSettings from "UserSettings" /* 5226 */;
@@ -11,10 +11,10 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
 import BrowserManager from "BrowserManager" /* 6145 */;
-import CacheActionsDiskUsageSection from "CacheActionsDiskUsageSection" /* 18212 */;
-import DiskUsageManagerDefault from "DiskUsageManager" /* 18213 */;
-import CacheActionCreators from "CacheActionCreators" /* 18216 */;
-import FileWarningIcon from "FileWarningIcon" /* 18217 */;
+import CacheActionsDiskUsageSection from "CacheActionsDiskUsageSection" /* 18213 */;
+import DiskUsageManagerDefault from "DiskUsageManager" /* 18214 */;
+import CacheActionCreators from "CacheActionCreators" /* 18217 */;
+import FileWarningIcon from "FileWarningIcon" /* 18218 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
@@ -36,7 +36,7 @@ const BottomSheetTitleHeader2 = tmp(7817);
 const ActionSheet2 = tmp(7876);
 const FileIcon = tmp(11188);
 const FileUpIcon = tmp(12925);
-const CacheActionsDiskUsageSectionDefault = tmp10(18212);
+const CacheActionsDiskUsageSectionDefault = tmp10(18213);
 function handleCacheActionPress(text) {
   const obj = ToastActionCreatorsDefault;
   const obj2 = { text, icon: CircleInformationIcon.CircleInformationIcon };

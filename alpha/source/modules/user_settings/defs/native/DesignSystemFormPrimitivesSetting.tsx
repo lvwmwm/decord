@@ -1,9 +1,9 @@
-// Module ID: 18477
-// Function ID: 18478
+// Module ID: 18478
+// Function ID: 18479
 // Name: DesignSystemFormPrimitivesSetting
-// Dependencies: [8660, 1071, 12313, 18478, 2]
+// Dependencies: [8660, 1071, 12313, 18479, 2]
 
-// Module 18477 (DesignSystemFormPrimitivesSetting)
+// Module 18478 (DesignSystemFormPrimitivesSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;

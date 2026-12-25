@@ -1,15 +1,15 @@
-// Module ID: 18698
-// Function ID: 18699
+// Module ID: 18699
+// Function ID: 18700
 // Name: AgeGateActionCreators
-// Dependencies: [1096, 1071, 18696, 1259, 1289, 18697, 572, 2]
+// Dependencies: [1096, 1071, 18697, 1259, 1289, 18698, 572, 2]
 // Exports: logoutUnderageNewUser, preventUnderageRegistration, submitDateOfBirth
 
-// Module 18698 (AgeGateActionCreators)
+// Module 18699 (AgeGateActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import AgeGateConstants from "AgeGateConstants" /* 1096 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 18696 */;
-import formatDateForAPIDefault from "formatDateForAPI" /* 18697 */;
+import trackAgeGateSubmittedDefault from "trackAgeGateSubmitted" /* 18697 */;
+import formatDateForAPIDefault from "formatDateForAPI" /* 18698 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 

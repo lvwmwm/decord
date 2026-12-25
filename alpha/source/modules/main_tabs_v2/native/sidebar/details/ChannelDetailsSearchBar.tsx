@@ -1,9 +1,9 @@
-// Module ID: 19933
-// Function ID: 19934
+// Module ID: 19934
+// Function ID: 19935
 // Name: ChannelDetailsSearchBar
-// Dependencies: [19, 12406, 9305, 10883, 21, 5398, 13791, 12390, 12413, 12422, 19934, 7031, 1114, 11649, 2]
+// Dependencies: [19, 12406, 9305, 10883, 21, 5398, 13791, 12390, 12413, 12422, 19935, 7031, 1114, 11649, 2]
 
-// Module 19933 (ChannelDetailsSearchBar)
+// Module 19934 (ChannelDetailsSearchBar)
 import Fragment from "Fragment" /* 21 */;
 import ChannelDetailsStore from "ChannelDetailsStore" /* 9305 */;
 import ChannelDetailsConstants from "ChannelDetailsConstants" /* 10883 */;

@@ -1,7 +1,7 @@
 // Module ID: 5960
 // Function ID: 5961
 // Name: MarkupReactRules
-// Dependencies: [19, 17, 5399, 5250, 5305, 1071, 5256, 1082, 21, 575, 5961, 5925, 5398, 5965, 5970, 5544, 5973, 5977, 5832, 1114, 7868, 6115, 6873, 1189, 1384, 8156, 6113, 12510, 12553, 7015, 504, 5395, 8647, 5834, 12630, 2128, 11, 8747, 12618, 5226, 6121, 11597, 12462, 16447, 16449, 6130, 12444, 16451, 12705, 11417, 5959, 1383, 6894, 6920, 11414, 11418, 2]
+// Dependencies: [19, 17, 5399, 5250, 5305, 1071, 5256, 1082, 21, 575, 5961, 5925, 5398, 5965, 5970, 5544, 5973, 5977, 5832, 1114, 7868, 6115, 6873, 1189, 1384, 8156, 6113, 12510, 12553, 7015, 504, 5395, 8647, 5834, 12630, 2128, 11, 8747, 12618, 5226, 6121, 11597, 12462, 16448, 16450, 6130, 12444, 16452, 12705, 11417, 5959, 1383, 6894, 6920, 11414, 11418, 2]
 // Exports: default, plainMentionRenderer, plainSpoilerRenderer
 
 // Module 5960 (MarkupReactRules)
@@ -78,7 +78,7 @@ class MarkupText {
     let tmp = null;
     const merged = Object.assign(color, Object.assign({ children: 0, color: 0, variant: 0 }));
     if (react.useContext(Spoiler.SpoilerHiddenContext)) {
-      const obj = { style: items, onPress: "code", onLongPress: "uint32", accessibilityRole: "match" };
+      const obj = { style: items, onPress: "backgroundColor", onLongPress: "DARK", accessibilityRole: "message" };
       items = [merged.style, obj.spoilerHiddenText];
       tmp = obj;
     }
@@ -713,7 +713,7 @@ function MarkupStaticRouteLink(state) {
   const node = state.node;
   ({ output, styles, variants } = state);
   let tmp = closure_16();
-  let SignPostIcon = state(16447).SignPostIcon;
+  let SignPostIcon = state(16448).SignPostIcon;
   const channelId = node.channelId;
   if (StaticChannelId.GUILD_HOME !== channelId) {
     if (StaticChannelId.SERVER_GUIDE !== channelId) {
@@ -724,7 +724,7 @@ function MarkupStaticRouteLink(state) {
           }
         }
       }
-      SignPostIcon = tmp2(16449).ChannelListMagnifyingGlassIcon;
+      SignPostIcon = tmp2(16450).ChannelListMagnifyingGlassIcon;
     }
     let str = "button";
     if (state.noStyleAndInteraction) {
@@ -798,7 +798,7 @@ function MarkupStaticRouteLink(state) {
       return tmp7Result;
     }
   }
-  SignPostIcon = tmp2(16447).SignPostIcon;
+  SignPostIcon = tmp2(16448).SignPostIcon;
 }
 function MarkupAttachmentLink(state) {
   let SMALL;
@@ -824,7 +824,7 @@ function MarkupAttachmentLink(state) {
     str2 = "body-xs/medium";
   }
   let obj = { variant: str2, style: tmp.channelMentionText, children: items };
-  const obj2 = { themedColor: node(575).colors.MENTION_FOREGROUND, source: node(16451), size: SMALL };
+  const obj2 = { themedColor: node(575).colors.MENTION_FOREGROUND, source: node(16452), size: SMALL };
   const ThemedIcon = tmp3(1189).ThemedIcon;
   const fontScale = closure_4.getFontScale();
   if (fontScale < 1) {

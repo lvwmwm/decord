@@ -1,13 +1,13 @@
-// Module ID: 18102
-// Function ID: 18103
+// Module ID: 18103
+// Function ID: 18104
 // Name: StickerAutocompleteSetting
-// Dependencies: [8660, 12313, 1114, 5226, 18095, 2]
+// Dependencies: [8660, 12313, 1114, 5226, 18096, 2]
 
-// Module 18102 (StickerAutocompleteSetting)
+// Module 18103 (StickerAutocompleteSetting)
 import intl2 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
-import UserSettingsText from "UserSettingsText" /* 18095 */;
+import UserSettingsText from "UserSettingsText" /* 18096 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 

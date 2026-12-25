@@ -1,10 +1,10 @@
-// Module ID: 17991
-// Function ID: 17992
+// Module ID: 17992
+// Function ID: 17993
 // Name: CustomTypingIndicatorEditScreen
-// Dependencies: [5, 32, 19, 17, 1392, 1071, 5245, 21, 5398, 575, 5234, 1510, 7834, 1509, 504, 7861, 12648, 17988, 9916, 5231, 1259, 13461, 1414, 1415, 5834, 17992, 2128, 17993, 1405, 10640, 8904, 7521, 6078, 17040, 1114, 13463, 10451, 13474, 6021, 5925, 4501, 17994, 7113, 7022, 2198, 5924, 5939, 8956, 12198, 18039, 10277, 2]
+// Dependencies: [5, 32, 19, 17, 1392, 1071, 5245, 21, 5398, 575, 5234, 1510, 7834, 1509, 504, 7861, 12648, 17989, 9916, 5231, 1259, 13461, 1414, 1415, 5834, 17993, 2128, 17994, 1405, 10640, 8904, 7521, 6078, 17041, 1114, 13463, 10451, 13474, 6021, 5925, 4501, 17995, 7113, 7022, 2198, 5924, 5939, 8956, 12198, 18040, 10277, 2]
 // Exports: default
 
-// Module 17991 (CustomTypingIndicatorEditScreen)
+// Module 17992 (CustomTypingIndicatorEditScreen)
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import user from "user" /* 1405 */;
@@ -178,7 +178,7 @@ function CustomTypingIndicatorEditScreenContent(mode) {
     const openLazy = ActionSheetActionCreatorsDefault.openLazy;
     const obj = { initialValue: first2, presets: obj2.getCustomTypingIndicatorSuggestionPresets(enabled), onChange, highlightedPresets: prop, onDismiss: tmp7 };
     ActionSheetActionCreatorsDefault;
-    const tmp4 = asyncRequire(17992, dependencyMap.paths);
+    const tmp4 = asyncRequire(17993, dependencyMap.paths);
     prop = undefined;
     obj2 = CustomTypingIndicatorUtils;
     if (closure_5) {
@@ -193,7 +193,7 @@ function CustomTypingIndicatorEditScreenContent(mode) {
   const callback3 = react.useCallback(() => {
     const obj = ActionSheetActionCreatorsDefault;
     const obj2 = { emojis: memo, initialAnimation: first3, onChange: onChange2 };
-    obj.openLazy(asyncRequire(17993, dependencyMap.paths), "CustomTypingIndicatorAnimationPickerSheet", obj2);
+    obj.openLazy(asyncRequire(17994, dependencyMap.paths), "CustomTypingIndicatorAnimationPickerSheet", obj2);
   }, items6);
   const ref = react.useRef(null);
   const items7 = [analyticsLocations, enabled];

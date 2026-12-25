@@ -1,10 +1,10 @@
-// Module ID: 15653
-// Function ID: 15654
+// Module ID: 15654
+// Function ID: 15655
 // Name: appMessageEmbedTrackingConfig
 // Dependencies: [502, 12018, 2]
 // Exports: trackingConfigWithDefaults
 
-// Module 15653 (appMessageEmbedTrackingConfig)
+// Module 15654 (appMessageEmbedTrackingConfig)
 import MessageEmbedConstants from "MessageEmbedConstants" /* 12018 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import size from "module_2" /* 2 */;

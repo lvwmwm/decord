@@ -1,10 +1,10 @@
-// Module ID: 20264
-// Function ID: 20265
+// Module ID: 20265
+// Function ID: 20266
 // Name: PlayableFrameBanner
-// Dependencies: [5, 32, 19, 17674, 1071, 21, 3, 575, 5398, 1637, 504, 10072, 6145, 1109, 572, 10061, 10074, 6278, 9948, 6274, 17588, 17587, 2]
+// Dependencies: [5, 32, 19, 17675, 1071, 21, 3, 575, 5398, 1637, 504, 10072, 6145, 1109, 572, 10061, 10074, 6278, 9948, 6274, 17589, 17588, 2]
 // Exports: default
 
-// Module 20264 (PlayableFrameBanner)
+// Module 20265 (PlayableFrameBanner)
 import LoggerDefault from "Logger" /* 3 */;
 import Fragment from "Fragment" /* 21 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -16,7 +16,7 @@ import PlayableTypes from "PlayableTypes" /* 10061 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import PlayableStore from "PlayableStore" /* 17674 */;
+import PlayableStore from "PlayableStore" /* 17675 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 

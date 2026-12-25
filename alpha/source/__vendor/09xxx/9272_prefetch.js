@@ -175,8 +175,8 @@ obj = function _prefetchOnAppStart() {
     let c9 = 0;
     let c7 = 0;
     return (async function(arg0, value) {
+      let obj10;
       let obj3;
-      let obj6;
       if (c9 === 2) {
         c9 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -213,8 +213,8 @@ obj = function _prefetchOnAppStart() {
               secureString = undefined;
               c8 = 1;
               c9 = 1;
-              const obj5 = { value: obj6.resolveRequestBody(closure_0, prefetchKey), done: false };
-              obj6 = serializeFormData;
+              const obj5 = { value: obj10.resolveRequestBody(closure_0, prefetchKey), done: false };
+              obj10 = serializeFormData;
               return obj5;
             }
           } else if (1 === c8) {
@@ -228,9 +228,9 @@ obj = function _prefetchOnAppStart() {
               prefetchKey = value;
               c8 = 2;
               c9 = 1;
-              const obj8 = { value: obj3.resolveBlobBody(prefetchKey), done: false };
+              const obj7 = { value: obj3.resolveBlobBody(prefetchKey), done: false };
               obj3 = closure_133_0(closure_133_1[2]);
-              return obj8;
+              return obj7;
             }
           } else {
             if (2 === c8) {
@@ -242,8 +242,8 @@ obj = function _prefetchOnAppStart() {
                 return { value, done: true };
               } else {
                 prefetchKey = value;
-                const obj10 = closure_133_0(closure_133_1[3]);
-                config = obj10.buildNitroRequest(closure_0, prefetchKey);
+                const obj9 = closure_133_0(closure_133_1[3]);
+                config = obj9.buildNitroRequest(closure_0, prefetchKey);
                 const headers1 = config.headers;
                 value = undefined;
                 if (headers1 != null) {
@@ -359,12 +359,12 @@ obj = function _prefetchOnAppStart() {
             c9 = 3;
             return { value: "JSON", done: null };
           }
-        } catch (tmp115) {
-          headers = tmp115;
+        } catch (tmp110) {
+          headers = tmp110;
           if (0 === c7) {
             c9 = 3;
-            throw tmp115;
-          } else if (1 === tmp117) {
+            throw tmp110;
+          } else if (1 === tmp112) {
             c8 = 3;
           } else {
             c8 = 4;

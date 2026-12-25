@@ -1,10 +1,10 @@
-// Module ID: 17318
-// Function ID: 17319
+// Module ID: 17319
+// Function ID: 17320
 // Name: BlockedUserRowV2
-// Dependencies: [19, 1392, 21, 8196, 7834, 1114, 5977, 7022, 1189, 17319, 5939, 504, 2]
+// Dependencies: [19, 1392, 21, 8196, 7834, 1114, 5977, 7022, 1189, 17320, 5939, 504, 2]
 // Exports: default
 
-// Module 17318 (BlockedUserRowV2)
+// Module 17319 (BlockedUserRowV2)
 import Fragment from "Fragment" /* 21 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8196 */;

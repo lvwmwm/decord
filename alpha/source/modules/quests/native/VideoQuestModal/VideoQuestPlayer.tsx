@@ -1,18 +1,18 @@
-// Module ID: 17724
-// Function ID: 17725
+// Module ID: 17725
+// Function ID: 17726
 // Name: VideoQuestPlayer
-// Dependencies: [32, 19, 9900, 6271, 21, 17718, 9931, 10047, 5314, 17555, 17725, 9945, 17727, 1382, 10102, 9934, 17735, 17571, 1383, 2]
+// Dependencies: [32, 19, 9900, 6271, 21, 17719, 9931, 10047, 5314, 17556, 17726, 9945, 17728, 1382, 10102, 9934, 17736, 17572, 1383, 2]
 
-// Module 17724 (VideoQuestPlayer)
+// Module 17725 (VideoQuestPlayer)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 1382 */;
 import QuestConstants from "QuestConstants" /* 6271 */;
 import QuestActionCreators from "QuestActionCreators" /* 9934 */;
 import AssetUtils from "AssetUtils" /* 10047 */;
 import VideoQuestUtils from "VideoQuestUtils" /* 10102 */;
-import AdsVideoTypes from "AdsVideoTypes" /* 17555 */;
-import SimpleMuxWrapper from "SimpleMuxWrapper" /* 17727 */;
-import VideoQuestCaptions2 from "VideoQuestCaptions" /* 17735 */;
+import AdsVideoTypes from "AdsVideoTypes" /* 17556 */;
+import SimpleMuxWrapper from "SimpleMuxWrapper" /* 17728 */;
+import VideoQuestCaptions2 from "VideoQuestCaptions" /* 17736 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import VideoQuestUIStore from "VideoQuestUIStore" /* 9900 */;

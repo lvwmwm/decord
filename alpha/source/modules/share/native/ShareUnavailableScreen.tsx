@@ -1,10 +1,10 @@
-// Module ID: 21509
-// Function ID: 21510
+// Module ID: 21510
+// Function ID: 21511
 // Name: ShareUnavailableScreen
 // Dependencies: [19, 17, 21, 5398, 575, 5924, 5925, 1114, 5939, 2]
 // Exports: default
 
-// Module 21509 (ShareUnavailableScreen)
+// Module 21510 (ShareUnavailableScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;

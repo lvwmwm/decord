@@ -1,10 +1,10 @@
-// Module ID: 18955
-// Function ID: 18956
+// Module ID: 18956
+// Function ID: 18957
 // Name: GuildMemberDashChannelRow
-// Dependencies: [19, 1071, 5256, 5962, 21, 5398, 575, 18956, 6820, 5770, 1100, 13800, 1114, 6979, 1189, 2]
+// Dependencies: [19, 1071, 5256, 5962, 21, 5398, 575, 18957, 6820, 5770, 1100, 13800, 1114, 6979, 1189, 2]
 // Exports: default
 
-// Module 18955 (GuildMemberDashChannelRow)
+// Module 18956 (GuildMemberDashChannelRow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import router_utils from "router_utils" /* 1100 */;
@@ -43,7 +43,7 @@ export default function GuildMemberDashChannelRow(arg0) {
   let hasItem;
   let tmp = closure_8();
   const id = guild.id;
-  let obj = id(18956);
+  let obj = id(18957);
   let num = obj.useSubmittedGuildJoinRequestTotal({ guildId: id });
   if (num == null) {
     num = 0;

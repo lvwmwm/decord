@@ -1,10 +1,10 @@
-// Module ID: 19039
-// Function ID: 19040
+// Module ID: 19040
+// Function ID: 19041
 // Name: DiscoverShortWindowLayout
 // Dependencies: [1503, 2]
 // Exports: anchorGradientStopsToBottom, isDiscoverShortWindow, useDiscoverShortWindow
 
-// Module 19039 (DiscoverShortWindowLayout)
+// Module 19040 (DiscoverShortWindowLayout)
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
 import size_mod from "module_2" /* 2 */;
 

@@ -1,13 +1,13 @@
-// Module ID: 20987
-// Function ID: 20988
+// Module ID: 20988
+// Function ID: 20989
 // Name: GuildSettingsEmojiStore
-// Dependencies: [20988, 5767, 1460, 1088, 504, 572, 2]
+// Dependencies: [20989, 5767, 1460, 1088, 504, 572, 2]
 
-// Module 20987 (GuildSettingsEmojiStore)
+// Module 20988 (GuildSettingsEmojiStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import DurationsDefault from "Durations" /* 1088 */;
-import EmojiRecord from "EmojiRecord" /* 20988 */;
+import EmojiRecord from "EmojiRecord" /* 20989 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 import LRUCache from "LRUCache" /* 1460 */;
 import size from "module_2" /* 2 */;

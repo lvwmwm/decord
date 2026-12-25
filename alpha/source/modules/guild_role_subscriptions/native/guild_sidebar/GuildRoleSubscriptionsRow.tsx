@@ -1,10 +1,10 @@
-// Module ID: 18946
-// Function ID: 18947
+// Module ID: 18947
+// Function ID: 18948
 // Name: GuildRoleSubscriptionsRow
-// Dependencies: [19, 1071, 5256, 5962, 21, 5398, 575, 1100, 5834, 18947, 2128, 13800, 1114, 14276, 2]
+// Dependencies: [19, 1071, 5256, 5962, 21, 5398, 575, 1100, 5834, 18948, 2128, 13800, 1114, 14276, 2]
 // Exports: default
 
-// Module 18946 (GuildRoleSubscriptionsRow)
+// Module 18947 (GuildRoleSubscriptionsRow)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -55,7 +55,7 @@ export default function GuildRoleSubscriptionsRow(selected) {
         obj.hideActionSheet(closure_1_1);
       }
     };
-    obj.openLazy(asyncRequire(18947, dependencyMap.paths), c1, obj2);
+    obj.openLazy(asyncRequire(18948, dependencyMap.paths), c1, obj2);
   }, items1);
   const ChannelModes = id(13800).ChannelModes;
   if (selected) {

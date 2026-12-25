@@ -1,15 +1,15 @@
-// Module ID: 18143
-// Function ID: 18144
+// Module ID: 18144
+// Function ID: 18145
 // Name: FriendAnniversaryNotificationSetting
-// Dependencies: [8660, 12313, 1114, 5226, 18144, 3395, 18121, 2]
+// Dependencies: [8660, 12313, 1114, 5226, 18145, 3395, 18122, 2]
 
-// Module 18143 (FriendAnniversaryNotificationSetting)
+// Module 18144 (FriendAnniversaryNotificationSetting)
 import intl2 from "intl" /* 1114 */;
 import _modDef3395 from "module_3395" /* 3395 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 18121 */;
-import FriendAnniversaryNotificationUtils from "FriendAnniversaryNotificationUtils" /* 18144 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 18122 */;
+import FriendAnniversaryNotificationUtils from "FriendAnniversaryNotificationUtils" /* 18145 */;
 import SettingBuilders_mod from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 

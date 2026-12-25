@@ -1,10 +1,10 @@
-// Module ID: 20031
-// Function ID: 20032
+// Module ID: 20032
+// Function ID: 20033
 // Name: useSearchMessageResultsAnalytics
 // Dependencies: [19, 12399, 12421, 2]
 // Exports: default
 
-// Module 20031 (useSearchMessageResultsAnalytics)
+// Module 20032 (useSearchMessageResultsAnalytics)
 import SearchUtils from "SearchUtils" /* 12399 */;
 import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12421 */;
 import react from "react" /* 19 */;

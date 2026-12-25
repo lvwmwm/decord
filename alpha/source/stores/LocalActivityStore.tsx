@@ -1,7 +1,7 @@
 // Module ID: 7974
 // Function ID: 7975
 // Name: LocalActivityStore
-// Dependencies: [32, 5249, 2174, 2148, 7975, 7976, 7949, 1234, 5986, 5250, 2168, 15567, 5302, 5589, 1071, 5226, 9077, 5787, 12, 15568, 15569, 6104, 1348, 8112, 12732, 1410, 504, 572, 2]
+// Dependencies: [32, 5249, 2174, 2148, 7975, 7976, 7949, 1234, 5986, 5250, 2168, 15568, 5302, 5589, 1071, 5226, 9077, 5787, 12, 15569, 15570, 6104, 1348, 8112, 12732, 1410, 504, 572, 2]
 
 // Module 7974 (LocalActivityStore)
 import _modDef12 from "module_12" /* 12 */;
@@ -23,7 +23,7 @@ import UserSettingsProtoStore from "UserSettingsProtoStore" /* 1234 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import DetectableGameStore from "DetectableGameStore" /* 2168 */;
-import ExternalStreamingStore from "ExternalStreamingStore" /* 15567 */;
+import ExternalStreamingStore from "ExternalStreamingStore" /* 15568 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import SessionsStore from "SessionsStore" /* 5589 */;
 import size from "module_2" /* 2 */;

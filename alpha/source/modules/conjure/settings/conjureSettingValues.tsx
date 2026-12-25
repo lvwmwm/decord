@@ -2,11 +2,13 @@
 // Function ID: 11167
 // Name: conjureSettingValues
 // Dependencies: [32, 2]
-// Exports: conjureSecretsSubmission, conjureSettingBaseline, conjureSettingDraftIsNoEdit, conjureSettingDraftMatchesStored, conjureSettingFilledValue, conjureSettingValuesEqual, conjureSettingValuesSubmission, mergeSubmittedSettingValues
+// Exports: conjureSecretsSubmission, conjureSettingBaseline, conjureSettingDraftIsNoEdit, conjureSettingDraftMatchesStored, conjureSettingFilledValue, conjureSettingValuesEqual, conjureSettingValuesSubmission, mergeSubmittedConnections, mergeSubmittedSecretStates, mergeSubmittedSettingValues
 
 // Module 11166 (conjureSettingValues)
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
+
+let set;
 
 function conjureSettingSubmitValue(found, num) {
   if ("number" === found.type) {
@@ -197,38 +199,46 @@ export function conjureSettingValuesSubmission(stateFromStores, arg1) {
   return obj3;
 }
 export function conjureSecretsSubmission(memo, secrets) {
+  let closure_0 = memo;
   if (0 === Object.keys(secrets).length) {
     return {};
   } else {
     let obj4;
     const obj2 = {};
     const _Object2 = Object;
-    function _loop2(item10009) {
-      memo = item10009;
-      const found = memo.find((key) => key.key === closure_0);
-      let hosts;
-      if (found != null) {
-        hosts = found.hosts;
-      }
-      const tmp3 = null != hosts && hosts.length > 0;
-      if (tmp3) {
-        obj2[item10009] = hosts;
+    function _loop2(arg0) {
+      closure_0 = arg0;
+      if (null == closure_2) {
+        return 1;
+      } else {
+        const found = closure_0.find((key) => key.key === closure_0);
+        let hosts;
+        if (found != null) {
+          hosts = found.hosts;
+        }
+        const tmp4 = null != hosts && hosts.length > 0;
+        if (tmp4) {
+          obj2[arg0] = hosts;
+        }
       }
     }
-    const keys = Object.keys(secrets);
-    for (const item10009 of keys) {
-      let _loop2Result = _loop2(item10009);
+    const entries = Object.entries(secrets);
+    const tmp12 = entries[Symbol.iterator]();
+    while (tmp12 !== undefined) {
+      let tmp4 = _slicedToArray;
+      let tmp5 = _slicedToArray(tmp2, 2);
+      let closure_2 = tmp5[1];
+      let _loop2Result = _loop2(tmp5[0]);
       continue;
     }
-    const obj = { secrets };
     const _Object = Object;
+    const obj = { secrets };
     if (Object.keys(obj2).length > 0) {
       obj4 = { hosts: obj2 };
       const obj3 = { hosts: obj2 };
     } else {
       obj4 = {};
     }
-    let tmp3 = obj;
     const merged = Object.assign(obj4);
     return obj;
   }
@@ -256,4 +266,67 @@ export function mergeSubmittedSettingValues(values, values2) {
     continue;
   }
   return obj3;
+}
+export function mergeSubmittedSecretStates(schema, secrets, secrets2) {
+  if (null == secrets2) {
+    const items = [];
+    HermesBuiltin.arraySpread(items, secrets, 0);
+    return items;
+  } else {
+    const _Set = Set;
+    const found = secrets.filter((set) => set.set);
+    const self = this;
+    const self2 = this;
+    set = new Set(found.map((name) => name.name));
+    const _Object = Object;
+    const entries = Object.entries(secrets2);
+    const tmp25 = set;
+    const tmp28 = entries[Symbol.iterator]();
+    while (tmp28 !== undefined) {
+      let tmp6 = _slicedToArray(tmp3, 2);
+      let first = tmp6[0];
+      if (null == tmp6[1]) {
+        let deleteResult = set.delete(first);
+      } else {
+        let addResult = set.add(first);
+      }
+      continue;
+    }
+    const found1 = schema.filter((type) => "secret" === type.type);
+    const mapped = found1.map((key) => key.key);
+    const items1 = [];
+    const items2 = [];
+    const arraySpreadResult4 = HermesBuiltin.arraySpread(items1, mapped.map((name) => {
+      const obj = { name, set: set.has(name) };
+      return obj;
+    }), 0);
+    HermesBuiltin.arraySpread(items2, tmp25, 0);
+    const found2 = items2.filter((item) => !mapped.includes(item));
+    HermesBuiltin.arraySpread(items1, found2.map((name) => ({ name, set: true })), arraySpreadResult4);
+    return items1;
+  }
+}
+export function mergeSubmittedConnections(connections, arr2) {
+  if (null != connections) {
+    const _Set = Set;
+    const found = arr2.filter((set) => set.set);
+    const self = this;
+    const self2 = this;
+    set = new Set(found.map((name) => name.name));
+    return connections.map((type) => {
+      let hasItem;
+      const str = type.type;
+      const str2 = str.toUpperCase();
+      const replaced = str2.replace(/-/g, "_");
+      const obj = { configured: hasItem };
+      const merged = Object.assign(type);
+      hasItem = set.has("" + replaced + "_CLIENT_ID");
+      const obj2 = set;
+      if (hasItem) {
+        const _HermesInternal = HermesInternal;
+        hasItem = obj2.has("" + replaced + "_CLIENT_SECRET");
+      }
+      return obj;
+    });
+  }
 }

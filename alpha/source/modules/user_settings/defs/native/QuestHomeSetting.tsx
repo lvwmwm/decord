@@ -1,9 +1,9 @@
-// Module ID: 17515
-// Function ID: 17516
+// Module ID: 17516
+// Function ID: 17517
 // Name: QuestHomeSetting
-// Dependencies: [1071, 12313, 1114, 9923, 15057, 17516, 9943, 6276, 2]
+// Dependencies: [1071, 12313, 1114, 9923, 15057, 17517, 9943, 6276, 2]
 
-// Module 17515 (QuestHomeSetting)
+// Module 17516 (QuestHomeSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import QuestContent from "QuestContent" /* 6276 */;

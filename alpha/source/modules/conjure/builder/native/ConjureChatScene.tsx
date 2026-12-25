@@ -1,10 +1,10 @@
-// Module ID: 19503
-// Function ID: 19504
+// Module ID: 19504
+// Function ID: 19505
 // Name: ConjureChatScene
-// Dependencies: [5, 32, 19, 17, 2127, 8038, 7991, 5552, 8050, 7999, 5580, 21, 5398, 575, 19504, 1509, 19505, 1637, 19506, 1651, 1715, 504, 19507, 7986, 11023, 7835, 11049, 19508, 19509, 15557, 19511, 19512, 5583, 19513, 6116, 5553, 19514, 11323, 11085, 1662, 19515, 19517, 5936, 5942, 8068, 8023, 19518, 19524, 5834, 11021, 1114, 4499, 17694, 11277, 6115, 11271, 11282, 11270, 19525, 8002, 15123, 15130, 1510, 19526, 19528, 19533, 19549, 11029, 19550, 19551, 9302, 10819, 5925, 5939, 19576, 19596, 19598, 19600, 19609, 11074, 11179, 19616, 5544, 5543, 7056, 2]
+// Dependencies: [5, 32, 19, 17, 2127, 8038, 7991, 5552, 8050, 7999, 5580, 21, 5398, 575, 19505, 1509, 19506, 1637, 19507, 1651, 1715, 504, 19508, 7986, 11023, 7835, 11049, 19509, 19510, 15558, 19512, 19513, 5583, 19514, 6116, 5553, 19515, 11323, 11085, 1662, 19516, 19518, 5936, 5942, 8068, 8023, 19519, 19525, 5834, 11021, 1114, 4499, 17695, 11277, 6115, 11271, 11282, 11270, 19526, 8002, 15123, 15130, 1510, 19527, 19529, 19534, 19550, 11029, 19551, 19552, 9302, 10819, 5925, 5939, 19577, 19597, 19599, 19601, 19610, 11074, 11179, 19617, 5544, 5543, 7056, 2]
 // Exports: default
 
-// Module 19503 (ConjureChatScene)
+// Module 19504 (ConjureChatScene)
 import nativeDefault from "native" /* 575 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import RootNavigationRef from "RootNavigationRef" /* 5544 */;
@@ -19,10 +19,10 @@ import ConjureRemixSheet from "ConjureRemixSheet" /* 11021 */;
 import ConjureRemix from "ConjureRemix" /* 11023 */;
 import ConjureHistorySheet from "ConjureHistorySheet" /* 11270 */;
 import restartFrames from "restartFrames" /* 15130 */;
-import InsetFrame from "InsetFrame" /* 19504 */;
-import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19512 */;
-import conjurePreviewTargets from "conjurePreviewTargets" /* 19515 */;
-import ConjureProjectMoreSheet from "ConjureProjectMoreSheet" /* 19533 */;
+import InsetFrame from "InsetFrame" /* 19505 */;
+import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19513 */;
+import conjurePreviewTargets from "conjurePreviewTargets" /* 19516 */;
+import ConjureProjectMoreSheet from "ConjureProjectMoreSheet" /* 19534 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -40,7 +40,7 @@ import size from "module_2" /* 2 */;
 const ConjureRemixSheetDefault = ConjureRemixSheet;
 const ConjureHistorySheetDefault = ConjureHistorySheet;
 const ConjureProjectMoreSheetDefault = ConjureProjectMoreSheet;
-let _require, c6, c7, closure_3, closure_4, navigation, set;
+let _require, c6, navigation, set;
 
 let c10;
 let closure_17;
@@ -135,6 +135,7 @@ export default function ConjureChatScene(guildId) {
   let bottom;
   let c20;
   let c31;
+  let closure_3;
   let entryPoint;
   let frameLaunchParams;
   let has_activity;
@@ -872,147 +873,99 @@ export default function ConjureChatScene(guildId) {
     let obj7;
     closure_0 = arg0;
     let closure_1 = value;
-    if (c7 === 2) {
-      c7 = 3;
-      throw new TypeError("Generator functions may not be called on executing generators");
-    } else if (tmp3 === 3) {
+    if (1 === c6) {
       if (arg0 === 1) {
+        let c7 = 3;
         throw value;
       } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
-      } else {
-        return { value: "JSON", done: null };
+        c7 = 3;
+        const obj5 = { value, done: true };
+        return obj5;
+      } else if (!ref.current) {
+        ref.current = true;
+        const obj6 = { text: intl2.string(projectId(navigation[51]).qqlUiW), icon: closure_0(navigation[52]).UndoIcon };
+        const open = projectId(navigation[34]).open;
+        const tmp40 = projectId(navigation[34]);
+        intl2 = closure_0(navigation[50]).intl;
+        open("CONJURE_VERSION_RESTORING", obj6);
+        let c5 = 2;
+        c6 = 4;
+        c7 = 1;
+        const obj8 = { value: obj7.restoreSourceHistoryEntry(closure_1, closure_0.sha), done: false };
+        obj7 = closure_0(navigation[53]);
+        return obj8;
       }
+    } else if (2 === c6) {
+      c5 = 0;
+      ref.current = false;
+      throw closure_4;
+    } else if (3 === c6) {
+      const presentError = closure_0(navigation[54]).presentError;
+      const tmp23 = closure_0(navigation[54]);
+      const intl = closure_0(navigation[50]).intl;
+      presentError(intl.string(projectId(navigation[51])["PSdo+w"]));
+      c5 = 0;
+      ref.current = false;
+      c7 = 3;
+      const obj9 = { value: undefined, done: true };
+      return obj9;
     } else {
-      let c5;
-      try {
-        let closure_2;
-        let c1;
-        c7 = 2;
-        if (0 === c6) {
-          if (arg0 === 1) {
-            c7 = 3;
-            throw value;
-          } else if (arg0 === 2) {
-            c7 = 3;
-            const obj4 = { value, done: true };
-            return obj4;
-          } else {
-            closure_3 = tmp;
-            closure_2 = tmp4;
-            c1 = undefined;
-            let tmp55 = closure_1;
-            if (closure_1 === undefined) {
-              tmp55 = null;
-            }
-            c1 = tmp55;
-            closure_2 = undefined;
-            c6 = 1;
+      if (4 === c6) {
+        if (arg0 === 1) {
+          c7 = 3;
+          throw value;
+        } else if (arg0 === 2) {
+          c5 = 0;
+          ref.current = false;
+          c7 = 3;
+          const obj10 = { value, done: true };
+          return obj10;
+        } else {
+          c5 = 1;
+          const obj11 = { text: formatToPlainString(Z4n6LX, obj13), icon: closure_0(navigation[52]).UndoIcon };
+          const open2 = projectId(navigation[34]).open;
+          const tmp73 = projectId(navigation[34]);
+          const intl3 = closure_0(navigation[50]).intl;
+          formatToPlainString = intl3.formatToPlainString;
+          obj13 = { title: obj15.versionTitle(closure_0.subject).short };
+          Z4n6LX = projectId(navigation[51]).Z4n6LX;
+          obj15 = closure_0(navigation[55]);
+          open2("CONJURE_VERSION_RESTORED", obj11);
+          if (null != c1) {
+            c6 = 5;
             c7 = 1;
-            return { value: "formatToPlainString", done: null };
+            const obj14 = { value: obj2.rewindDataAfterVersionRestore(closure_1, c1), done: false };
+            obj2 = closure_0(navigation[56]);
+            return obj14;
           }
-        } else {
-          if (1 === c6) {
-            if (arg0 === 1) {
-              c7 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c7 = 3;
-              const obj5 = { value, done: true };
-              return obj5;
-            } else if (!ref.current) {
-              ref.current = true;
-              const obj6 = { text: intl2.string(projectId(navigation[51]).qqlUiW), icon: closure_0(navigation[52]).UndoIcon };
-              const open = projectId(navigation[34]).open;
-              const tmp40 = projectId(navigation[34]);
-              intl2 = closure_0(navigation[50]).intl;
-              open("CONJURE_VERSION_RESTORING", obj6);
-              c5 = 2;
-              c6 = 4;
-              c7 = 1;
-              const obj8 = { value: obj7.restoreSourceHistoryEntry(closure_1, closure_0.sha), done: false };
-              obj7 = closure_0(navigation[53]);
-              return obj8;
-            }
-          } else if (2 === c6) {
-            c5 = 0;
-            ref.current = false;
-            throw closure_4;
-          } else if (3 === c6) {
-            const presentError = closure_0(navigation[54]).presentError;
-            const tmp23 = closure_0(navigation[54]);
-            const intl = closure_0(navigation[50]).intl;
-            presentError(intl.string(projectId(navigation[51])["PSdo+w"]));
-            c5 = 0;
-            ref.current = false;
-            c7 = 3;
-            const obj9 = { value: undefined, done: true };
-            return obj9;
-          } else {
-            if (4 === c6) {
-              if (arg0 === 1) {
-                c7 = 3;
-                throw value;
-              } else if (arg0 === 2) {
-                c5 = 0;
-                ref.current = false;
-                c7 = 3;
-                const obj10 = { value, done: true };
-                return obj10;
-              } else {
-                c5 = 1;
-                const obj11 = { text: formatToPlainString(Z4n6LX, obj13), icon: closure_0(navigation[52]).UndoIcon };
-                const open2 = projectId(navigation[34]).open;
-                const tmp73 = projectId(navigation[34]);
-                const intl3 = closure_0(navigation[50]).intl;
-                formatToPlainString = intl3.formatToPlainString;
-                obj13 = { title: obj15.versionTitle(closure_0.subject).short };
-                Z4n6LX = projectId(navigation[51]).Z4n6LX;
-                obj15 = closure_0(navigation[55]);
-                open2("CONJURE_VERSION_RESTORED", obj11);
-                if (null != c1) {
-                  c6 = 5;
-                  c7 = 1;
-                  const obj14 = { value: obj2.rewindDataAfterVersionRestore(closure_1, c1), done: false };
-                  obj2 = closure_0(navigation[56]);
-                  return obj14;
-                }
-              }
-            } else if (arg0 === 1) {
-              c7 = 3;
-              throw value;
-            } else if (arg0 === 2) {
-              c5 = 0;
-              ref.current = false;
-              c7 = 3;
-              const obj = { value, done: true };
-              return obj;
-            } else {
-              closure_2 = value;
-              if (null != closure_2) {
-                const obj12 = closure_0(navigation[54]);
-                obj12.presentError(closure_2);
-              }
-            }
-            c5 = 0;
-            ref.current = false;
-          }
-          c7 = 3;
-          return { value: "JSON", done: null };
         }
-      } catch (tmp56) {
-        closure_4 = tmp56;
-        if (0 === c5) {
-          c7 = 3;
-          throw tmp56;
-        } else if (1 === tmp58) {
-          c6 = 2;
-        } else {
-          c6 = 3;
+      } else if (arg0 === 1) {
+        c7 = 3;
+        throw value;
+      } else if (arg0 === 2) {
+        c5 = 0;
+        ref.current = false;
+        c7 = 3;
+        const obj = { value, done: true };
+        return obj;
+      } else {
+        let closure_2 = value;
+        if (null != closure_2) {
+          const obj12 = closure_0(navigation[54]);
+          obj12.presentError(closure_2);
         }
       }
+      c5 = 0;
+      ref.current = false;
     }
+    yield "JSON";
+    closure_2 = tmp4;
+    let tmp55 = closure_1;
+    if (closure_1 === undefined) {
+      tmp55 = null;
+    }
+    c1 = tmp55;
+    return "formatToPlainString";
   });
   const items33 = [projectId];
   callback8 = useCallback(function() {

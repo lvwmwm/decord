@@ -1,10 +1,10 @@
-// Module ID: 21023
-// Function ID: 21024
+// Module ID: 21024
+// Function ID: 21025
 // Name: SoundboardSoundCreationPreview
-// Dependencies: [32, 5, 19, 17, 5399, 6910, 5758, 21, 575, 5398, 5944, 21024, 5916, 1662, 9150, 7510, 11394, 1383, 21016, 504, 5951, 9086, 16968, 6115, 1114, 7031, 6867, 19614, 8142, 21025, 5925, 2]
+// Dependencies: [32, 5, 19, 17, 5399, 6910, 5758, 21, 575, 5398, 5944, 21025, 5916, 1662, 9150, 7510, 11394, 1383, 21017, 504, 5951, 9086, 16969, 6115, 1114, 7031, 6867, 19615, 8142, 21026, 5925, 2]
 // Exports: default
 
-// Module 21023 (SoundboardSoundCreationPreview)
+// Module 21024 (SoundboardSoundCreationPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
@@ -14,7 +14,7 @@ import ButtonConstants from "ButtonConstants" /* 5944 */;
 import timing_timing from "timing/timing" /* 5951 */;
 import SoundboardConstants from "SoundboardConstants" /* 6910 */;
 import TextTrackTypeDefault from "TextTrackType" /* 9150 */;
-import SoundboardWaveformTrimFrame from "SoundboardWaveformTrimFrame" /* 21024 */;
+import SoundboardWaveformTrimFrame from "SoundboardWaveformTrimFrame" /* 21025 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react_mod from "react" /* 19 */;

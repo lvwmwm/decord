@@ -1,10 +1,10 @@
-// Module ID: 17985
-// Function ID: 17986
+// Module ID: 17986
+// Function ID: 17987
 // Name: DisplayNameStylesEditPreview
-// Dependencies: [19, 17, 5399, 8901, 21, 5398, 575, 8909, 2118, 504, 9081, 9073, 1114, 3491, 10667, 17986, 15241, 10135, 10668, 5223, 1189, 9084, 10669, 10670, 5925, 2]
+// Dependencies: [19, 17, 5399, 8901, 21, 5398, 575, 8909, 2118, 504, 9081, 9073, 1114, 3491, 10667, 17987, 15241, 10135, 10668, 5223, 1189, 9084, 10669, 10670, 5925, 2]
 // Exports: default
 
-// Module 17985 (DisplayNameStylesEditPreview)
+// Module 17986 (DisplayNameStylesEditPreview)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;

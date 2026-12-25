@@ -1,10 +1,10 @@
-// Module ID: 17095
-// Function ID: 17096
+// Module ID: 17096
+// Function ID: 17097
 // Name: UserProfileWidgetEditingHeader
-// Dependencies: [19, 17, 502, 8981, 21, 5398, 575, 504, 15479, 5925, 1114, 5939, 9767, 9096, 5834, 16380, 2128, 8275, 13620, 17096, 2]
+// Dependencies: [19, 17, 502, 8981, 21, 5398, 575, 504, 15479, 5925, 1114, 5939, 9767, 9096, 5834, 16381, 2128, 8275, 13620, 17097, 2]
 // Exports: default
 
-// Module 17095 (UserProfileWidgetEditingHeader)
+// Module 17096 (UserProfileWidgetEditingHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
@@ -62,7 +62,7 @@ export default function UserProfileWidgetEditingHeader() {
       const obj2 = { userId: stateFromStores, action: constants.PRESS_ADD_WIDGET };
       const result = obj.trackUserProfileEditAction(obj2);
       const obj3 = ActionSheetActionCreatorsDefault;
-      obj3.openLazy(asyncRequire(16380, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
+      obj3.openLazy(asyncRequire(16381, dependencyMap.paths), "UserProfileWidgetAddActionSheet");
     }
   };
   const Button = stateFromStores(5939).Button;
@@ -80,7 +80,7 @@ export default function UserProfileWidgetEditingHeader() {
     onPress() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { returnFocusRef: ref };
-      return obj.openLazy(asyncRequire(17096, dependencyMap.paths), "UserProfileWidgetReorderActionSheet", obj2);
+      return obj.openLazy(asyncRequire(17097, dependencyMap.paths), "UserProfileWidgetReorderActionSheet", obj2);
     }
   };
   const IconButton = stateFromStores(8275).IconButton;

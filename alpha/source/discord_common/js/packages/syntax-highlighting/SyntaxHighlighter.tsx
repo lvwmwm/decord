@@ -59,9 +59,9 @@ class SyntaxHighlighter {
               closure_0 = tmp;
               instance = undefined;
               const WebAssembly2 = globalThis.WebAssembly;
-              const tmp11 = closure_0 instanceof globalThis.WebAssembly.Module;
+              const tmp15 = closure_0 instanceof globalThis.WebAssembly.Module;
               const instantiateResult = globalThis.WebAssembly.instantiate(closure_0);
-              if (tmp11) {
+              if (tmp15) {
                 c2 = 2;
                 c3 = 1;
                 const obj4 = { value: instantiateResult, done: false };
@@ -101,9 +101,9 @@ class SyntaxHighlighter {
             const obj7 = { value: new SyntaxHighlighter(instance.exports), done: true };
             return obj7;
           }
-        } catch (tmp13) {
+        } catch (tmp9) {
           c3 = 3;
-          throw tmp13;
+          throw tmp9;
         }
       }
     })();

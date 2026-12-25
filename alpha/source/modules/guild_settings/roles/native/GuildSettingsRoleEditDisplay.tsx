@@ -1,18 +1,18 @@
-// Module ID: 21105
-// Function ID: 21106
+// Module ID: 21106
+// Function ID: 21107
 // Name: GuildSettingsRoleEditDisplay
-// Dependencies: [19, 17, 5306, 21086, 21085, 1071, 21088, 21, 5398, 575, 6899, 504, 7867, 7866, 7885, 1189, 21106, 5834, 21107, 2128, 19094, 21104, 21109, 21110, 7135, 1114, 21112, 7113, 7022, 5952, 1258, 1089, 12983, 6138, 5925, 2967, 7879, 2]
+// Dependencies: [19, 17, 5306, 21087, 21086, 1071, 21089, 21, 5398, 575, 6899, 504, 7867, 7866, 7885, 1189, 21107, 5834, 21108, 2128, 19095, 21105, 21110, 21111, 7135, 1114, 21113, 7113, 7022, 5952, 1258, 1089, 12983, 6138, 5925, 2967, 7879, 2]
 // Exports: default
 
-// Module 21105 (GuildSettingsRoleEditDisplay)
+// Module 21106 (GuildSettingsRoleEditDisplay)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import GuildRoleRecord from "GuildRoleRecord" /* 5306 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
-import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 21085 */;
-import GuildSettingsRolesStore2 from "GuildSettingsRolesStore" /* 21086 */;
-import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 21088 */;
+import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 21086 */;
+import GuildSettingsRolesStore2 from "GuildSettingsRolesStore" /* 21087 */;
+import EnhancedRoleColorConstants from "EnhancedRoleColorConstants" /* 21089 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
@@ -139,7 +139,7 @@ export default function GuildSettingsRoleEditDisplay(guild) {
     const callback = SOLID.useCallback(() => {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { guildId: guild.id, roleId: id };
-      obj.openLazy(asyncRequire(21107, dependencyMap.paths), "RoleIcon", obj2);
+      obj.openLazy(asyncRequire(21108, dependencyMap.paths), "RoleIcon", obj2);
     }, items1);
     const items3 = [guild.id, role, id, SOLID];
     const callback1 = SOLID.useCallback(() => {
@@ -152,7 +152,7 @@ export default function GuildSettingsRoleEditDisplay(guild) {
               obj.updateRoleColor(role, arg0);
             }
         };
-        obj.openLazy(asyncRequire(19094, dependencyMap.paths), "RoleColorPicker", obj2);
+        obj.openLazy(asyncRequire(19095, dependencyMap.paths), "RoleColorPicker", obj2);
       } else if (tmp === tmp2.GRADIENT) {
         const obj4 = {
           colors,
@@ -162,7 +162,7 @@ export default function GuildSettingsRoleEditDisplay(guild) {
             }
         };
         const obj3 = ActionSheetActionCreatorsDefault;
-        obj3.openLazy(asyncRequire(21109, dependencyMap.paths), "RoleColorPicker", obj4);
+        obj3.openLazy(asyncRequire(21110, dependencyMap.paths), "RoleColorPicker", obj4);
       }
     }, items2);
     const callback2 = SOLID.useCallback(() => {
@@ -176,7 +176,7 @@ export default function GuildSettingsRoleEditDisplay(guild) {
           obj.updateRoleStyles(closure_1_2, currentStyle);
         }
       };
-      obj.openLazy(asyncRequire(21110, dependencyMap.paths), "EnhancedRoleColorsSelectStyleModal", obj2);
+      obj.openLazy(asyncRequire(21111, dependencyMap.paths), "EnhancedRoleColorsSelectStyleModal", obj2);
     }, items3);
     const obj6 = { label: intl.string(guild(id[25]).t.dLbkBk), value: name, disabled: tmp3, onChange: onNameChanged, maxLength, autoFocus: autoFocusInput, errorMessage: first };
     const TextInput = tmp4(tmp5[24]).TextInput;

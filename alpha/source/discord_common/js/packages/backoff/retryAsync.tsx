@@ -120,6 +120,7 @@ let obj = function _retryAsync() {
       let c5;
       let c6;
       let tmp2;
+      let tmp39;
       function getDelaySchedule(delayMs) {
         if (null != delayMs.delayMs) {
           return delayMs.delayMs;
@@ -265,14 +266,14 @@ let obj = function _retryAsync() {
                         }
                       } else if (1 === tmp4) {
                         _undefined = 0;
-                        const tmp20 = null == closure_131_2 || tmp52(closure_131_6, () => closure_2(closure_1_5, attempt));
-                        value = tmp20;
+                        const tmp18 = null == closure_131_2 || tmp50(closure_131_6, () => closure_2(closure_1_5, attempt));
+                        value = tmp18;
                         tmp(closure_131_6);
-                        const tmp30 = value;
-                        if (tmp30) {
+                        const tmp28 = value;
+                        if (tmp28) {
                           if (attempt < closure_131_1) {
-                            closure_2 = tmp52(closure_131_6, () => closure_2_8(attempt));
-                            tmp = tmp52(closure_131_6, () => {
+                            closure_2 = tmp50(closure_131_6, () => closure_2_8(attempt));
+                            tmp = tmp50(closure_131_6, () => {
                               let tmpResult;
                               if (closure_3 != null) {
                                 tmpResult = tmp(closure_1_5);
@@ -282,12 +283,12 @@ let obj = function _retryAsync() {
                             if (null != tmp) {
                               const _Number = Number;
                               if (Number.isFinite(tmp)) {
-                                let tmp41;
+                                let tmp39;
                                 if (tmp > closure_2) {
-                                  tmp41 = tmp;
+                                  tmp39 = tmp;
                                 }
-                                delayMs = tmp41;
-                                tmp52(closure_131_6, () => {
+                                delayMs = tmp39;
+                                tmp50(closure_131_6, () => {
                                   let tmpResult;
                                   if (c4 != null) {
                                     obj = { attempt, delayMs };
@@ -301,10 +302,10 @@ let obj = function _retryAsync() {
                                 return obj5;
                               }
                             }
-                            tmp41 = closure_2;
+                            tmp39 = closure_2;
                           }
                         }
-                        throw tmp52;
+                        throw tmp50;
                       } else if (2 === tmp4) {
                         if (arg0 === 1) {
                           c7 = 3;
@@ -347,10 +348,10 @@ let obj = function _retryAsync() {
                         c7 = 3;
                         return { value: "JSON", done: null };
                       }
-                    } catch (tmp52) {
+                    } catch (tmp50) {
                       if (0 === _undefined) {
                         c7 = 3;
-                        throw tmp52;
+                        throw tmp50;
                       } else {
                         _undefined2 = 1;
                       }
@@ -360,6 +361,7 @@ let obj = function _retryAsync() {
                 closure_10 = 1;
                 const tmp27 = _loop(closure_10);
                 iter3 = tmp27[tmp45.iterator]();
+                let tmp28 = iter3;
                 HermesBuiltin.ensureObject("iterator is not an object");
                 next = iter3.next;
                 c2 = undefined;
@@ -389,8 +391,8 @@ let obj = function _retryAsync() {
                     let obj4 = { value, done: true };
                     return obj4;
                   } else {
+                    let tmp18 = iter3;
                     const iter2 = method(c2);
-                    let tmp20 = iter2;
                     HermesBuiltin.ensureObject("iterator.return() did not return an object");
                     if (iter2.done) {
                       c10 = 3;
@@ -441,7 +443,6 @@ let obj = function _retryAsync() {
               closure_10 = closure_10 + 1;
             }
           }
-          let tmp30 = next;
           iter4 = next(tmp15);
           HermesBuiltin.ensureObject("iterator.next() did not return an object");
           if (!iter4.done) {
@@ -451,7 +452,6 @@ let obj = function _retryAsync() {
           }
         } catch (tmp39) {
           closure_8 = tmp39;
-          let tmp41 = v;
           if (0 === v) {
             c10 = 3;
             throw tmp39;

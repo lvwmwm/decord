@@ -1,12 +1,12 @@
-// Module ID: 21397
-// Function ID: 21398
+// Module ID: 21398
+// Function ID: 21399
 // Name: ForwardGuildBreadcrumbManager
-// Dependencies: [8641, 5262, 1071, 12332, 21398, 7785, 20806, 2]
+// Dependencies: [8641, 5262, 1071, 12332, 21399, 7785, 20807, 2]
 
-// Module 21397 (ForwardGuildBreadcrumbManager)
+// Module 21398 (ForwardGuildBreadcrumbManager)
 import Constants from "Constants" /* 1071 */;
-import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20806 */;
-import BasicGuildActionCreators from "BasicGuildActionCreators" /* 21398 */;
+import setupLoadFromMessageManagerHandlersDefault from "setupLoadFromMessageManagerHandlers" /* 20807 */;
+import BasicGuildActionCreators from "BasicGuildActionCreators" /* 21399 */;
 import BasicGuildStore from "BasicGuildStore" /* 8641 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;

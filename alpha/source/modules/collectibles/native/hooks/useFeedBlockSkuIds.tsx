@@ -1,12 +1,12 @@
-// Module ID: 18510
-// Function ID: 18511
+// Module ID: 18511
+// Function ID: 18512
 // Name: useFeedBlockSkuIds
-// Dependencies: [19, 6076, 1071, 504, 18511, 2]
+// Dependencies: [19, 6076, 1071, 504, 18512, 2]
 // Exports: default
 
-// Module 18510 (useFeedBlockSkuIds)
+// Module 18511 (useFeedBlockSkuIds)
 import Constants from "Constants" /* 1071 */;
-import ShopHomeSortType from "ShopHomeSortType" /* 18511 */;
+import ShopHomeSortType from "ShopHomeSortType" /* 18512 */;
 import react from "react" /* 19 */;
 import ConsentStore from "ConsentStore" /* 6076 */;
 import size from "module_2" /* 2 */;

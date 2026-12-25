@@ -1,7 +1,7 @@
 // Module ID: 5223
 // Function ID: 5224
 // Name: DateUtils
-// Dependencies: [2199, 3, 5224, 5226, 1198, 16471, 1114, 572, 2178, 16473, 2]
+// Dependencies: [2199, 3, 5224, 5226, 1198, 16472, 1114, 572, 2178, 16474, 2]
 // Exports: accessibilityLabelCalendarFormat, calendarFormat, calendarFormatCompact, dateStringToMoment, diffAsUnits, differenceInDays, formatDateForDatetimeLocal, getDaysRemainingInMonth, getESTDate, getMonthlyProgressPercentage, isSameDay, isSameHourMoment, isWithinInterval, unitsAsStrings, uses12HourClock
 
 // Module 5223 (DateUtils)
@@ -11,8 +11,8 @@ import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;
 import _modDef2178 from "module_2178" /* 2178 */;
 import react_nativeDefault from "react-native" /* 5224 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import SystemDateFormatter from "SystemDateFormatter" /* 16471 */;
-import makeDateFormatterDefault from "makeDateFormatter" /* 16473 */;
+import SystemDateFormatter from "SystemDateFormatter" /* 16472 */;
+import makeDateFormatterDefault from "makeDateFormatter" /* 16474 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
 import Dispatcher_mod from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

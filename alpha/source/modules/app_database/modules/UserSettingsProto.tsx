@@ -93,21 +93,21 @@ class UserSettingsProto {
               throw value;
             } else if (arg0 === 2) {
               c7 = 3;
-              let obj4 = { value, done: true };
-              return obj4;
+              let obj3 = { value, done: true };
+              return obj3;
             } else {
               closure_1 = undefined;
               closure_2 = undefined;
               value = undefined;
               c4 = undefined;
-              let _performance = performance;
+              let _performance2 = performance;
               closure_0 = performance.now();
-              let obj3 = closure_0(closure_1[4]);
-              let userSettingsResult = obj3.userSettings(closure_0);
+              let obj6 = closure_0(closure_1[4]);
+              let userSettingsResult = obj6.userSettings(closure_0);
               c6 = 1;
               c7 = 1;
-              let obj5 = { value: userSettingsResult.getMany(), done: false };
-              return obj5;
+              let obj4 = { value: userSettingsResult.getMany(), done: false };
+              return obj4;
             }
           } else if (1 === tmp5) {
             if (arg0 === 1) {
@@ -115,11 +115,11 @@ class UserSettingsProto {
               throw value;
             } else if (arg0 === 2) {
               c7 = 3;
-              let obj6 = { value, done: true };
-              return obj6;
+              let obj5 = { value, done: true };
+              return obj5;
             } else {
               closure_1 = value;
-              let _performance2 = performance;
+              let _performance = performance;
               closure_2 = performance.now();
               let _HermesInternal = HermesInternal;
               let str5 = "loaded in ";

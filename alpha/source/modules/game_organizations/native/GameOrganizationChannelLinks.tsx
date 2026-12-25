@@ -1,10 +1,10 @@
-// Module ID: 21159
-// Function ID: 21160
+// Module ID: 21160
+// Function ID: 21161
 // Name: GameOrganizationChannelLinks
 // Dependencies: [19, 21, 5398, 5924, 575, 7024, 6969, 5925, 1114, 2]
 // Exports: default
 
-// Module 21159 (GameOrganizationChannelLinks)
+// Module 21160 (GameOrganizationChannelLinks)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;

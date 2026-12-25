@@ -1,9 +1,9 @@
-// Module ID: 18481
-// Function ID: 18482
+// Module ID: 18482
+// Function ID: 18483
 // Name: DesignSystemAnimatedAssetSetting
-// Dependencies: [8660, 1071, 12313, 18482, 2]
+// Dependencies: [8660, 1071, 12313, 18483, 2]
 
-// Module 18481 (DesignSystemAnimatedAssetSetting)
+// Module 18482 (DesignSystemAnimatedAssetSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;

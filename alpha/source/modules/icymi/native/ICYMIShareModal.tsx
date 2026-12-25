@@ -1,10 +1,10 @@
-// Module ID: 19409
-// Function ID: 19410
+// Module ID: 19410
+// Function ID: 19411
 // Name: ICYMIShareModal
-// Dependencies: [32, 5, 19, 17, 5250, 1071, 9224, 5403, 21, 5398, 575, 9463, 1114, 19410, 6116, 7518, 15169, 15181, 5939, 5973, 9225, 1258, 8830, 6228, 1637, 1503, 1383, 9284, 14294, 2]
+// Dependencies: [32, 5, 19, 17, 5250, 1071, 9224, 5403, 21, 5398, 575, 9463, 1114, 19411, 6116, 7518, 15169, 15181, 5939, 5973, 9225, 1258, 8830, 6228, 1637, 1503, 1383, 9284, 14294, 2]
 // Exports: GameShareModal, GuildEventShareModal
 
-// Module 19409 (ICYMIShareModal)
+// Module 19410 (ICYMIShareModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

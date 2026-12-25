@@ -1,10 +1,10 @@
-// Module ID: 19909
-// Function ID: 19910
+// Module ID: 19910
+// Function ID: 19911
 // Name: ThreadParentMessage
 // Dependencies: [19, 8613, 6333, 21, 8590, 504, 7031, 1100, 10258, 2]
 // Exports: ThreadChannelStarterMessage, ThreadCreationStarterMessage
 
-// Module 19909 (ThreadParentMessage)
+// Module 19910 (ThreadParentMessage)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import router_utils from "router_utils" /* 1100 */;

@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 
 let c5, c6, closure_3, guildId;
 
-const f100485 = () => {
+const f100499 = () => {
   let obj = DatabaseDaosDefault;
   const databaseResult = obj.database();
   if (databaseResult != null) {
@@ -59,7 +59,7 @@ class NonGuildVersions {
       let tmp3 = SelectedGuildStore;
       const addChangeListener = SelectedGuildStore.addChangeListener;
       let obj2 = _modDef12;
-      addChangeListener(obj2.throttle(f100485, 10 * DurationsDefault.Millis.SECOND));
+      addChangeListener(obj2.throttle(f100499, 10 * DurationsDefault.Millis.SECOND));
     }
     return obj3;
   }
@@ -176,7 +176,7 @@ obj.actions = {
 if (isCacheEnabled.isCacheEnabled()) {
   let addChangeListener = SelectedGuildStore.addChangeListener;
   const importDefaultResult1 = _modDef12;
-  addChangeListener(importDefaultResult1.throttle(f100485, 10 * DurationsDefault.Millis.SECOND));
+  addChangeListener(importDefaultResult1.throttle(f100499, 10 * DurationsDefault.Millis.SECOND));
 }
 let result = size.fileFinishedImporting("modules/app_database/modules/NonGuildVersions.tsx");
 

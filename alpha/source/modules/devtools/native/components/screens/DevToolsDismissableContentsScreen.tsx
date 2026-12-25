@@ -1,10 +1,10 @@
-// Module ID: 18259
-// Function ID: 18260
+// Module ID: 18260
+// Function ID: 18261
 // Name: DevToolsDismissableContentsScreen
-// Dependencies: [32, 19, 17, 5237, 21, 5398, 575, 5234, 18260, 7879, 7113, 11017, 7022, 5231, 6141, 7035, 18261, 7586, 5925, 11582, 6797, 1637, 14846, 504, 7792, 2]
+// Dependencies: [32, 19, 17, 5237, 21, 5398, 575, 5234, 18261, 7879, 7113, 11017, 7022, 5231, 6141, 7035, 18262, 7586, 5925, 11582, 6797, 1637, 14846, 504, 7792, 2]
 // Exports: default
 
-// Module 18259 (DevToolsDismissableContentsScreen)
+// Module 18260 (DevToolsDismissableContentsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
@@ -20,8 +20,8 @@ import SearchBar from "SearchBar" /* 7586 */;
 import TableSwitchRow3 from "TableSwitchRow" /* 7879 */;
 import DismissibleContentFrameworkActionCreators from "DismissibleContentFrameworkActionCreators" /* 11017 */;
 import SearchEmpty from "SearchEmpty" /* 11582 */;
-import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 18260 */;
-import DoubleCheckmarkIcon from "DoubleCheckmarkIcon" /* 18261 */;
+import toggleDismissibleContentDismissStateDefault from "toggleDismissibleContentDismissState" /* 18261 */;
+import DoubleCheckmarkIcon from "DoubleCheckmarkIcon" /* 18262 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import DismissibleContentFrameworkStore from "DismissibleContentFrameworkStore" /* 5237 */;
@@ -130,7 +130,7 @@ export default function DevToolsDismissableContentsScreen() {
   let items4;
   let obj4;
   let tmp5;
-  const f117404 = (localeCompare, arg1) => localeCompare.localeCompare(arg1);
+  const f117435 = (localeCompare, arg1) => localeCompare.localeCompare(arg1);
   let tmp = callback1();
   let tmp2 = useSafeAreaInsetsDefault();
   const ref = initialSearchQuery.useRef(null);
@@ -173,7 +173,7 @@ export default function DevToolsDismissableContentsScreen() {
       }
       continue;
     }
-    const sorted = items.sort(f117404);
+    const sorted = items.sort(f117435);
     return items;
   });
   let items = [closure_6];
@@ -219,7 +219,7 @@ export default function DevToolsDismissableContentsScreen() {
       }
       continue;
     }
-    const sorted = items.sort(f117404);
+    const sorted = items.sort(f117435);
     tmp2(items);
     callback();
   }, items1);

@@ -1,10 +1,10 @@
-// Module ID: 20677
-// Function ID: 20678
+// Module ID: 20678
+// Function ID: 20679
 // Name: AgeGateVerify
 // Dependencies: [19, 21, 5398, 575, 12113, 6068, 5939, 8209, 6062, 7790, 5925, 6257, 2]
 // Exports: default
 
-// Module 20677 (AgeGateVerify)
+// Module 20678 (AgeGateVerify)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import AgeVerificationAnalyticsUtils from "AgeVerificationAnalyticsUtils" /* 6062 */;

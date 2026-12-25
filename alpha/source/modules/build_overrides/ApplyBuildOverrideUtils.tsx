@@ -209,11 +209,11 @@ obj = function _clearBuildOverride() {
     let c2;
     let c3;
     let closure_1;
-    let obj6;
+    let obj9;
     const HTTP = HTTPUtils.HTTP;
-    const obj4 = { url: obj6.getAPIEndpoint(closure_2_6), oldFormErrors: true, rejectWithError: false };
+    const obj4 = { url: obj9.getAPIEndpoint(closure_2_6), oldFormErrors: true, rejectWithError: false };
     const del = HTTP.del;
-    obj6 = BuildOverrideUtils;
+    obj9 = BuildOverrideUtils;
     const value = await del(obj4);
     await closure_129_3(value);
     return value;

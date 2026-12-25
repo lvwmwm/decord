@@ -1,15 +1,15 @@
-// Module ID: 20158
-// Function ID: 20159
+// Module ID: 20159
+// Function ID: 20160
 // Name: VoiceChannelAppSetting
-// Dependencies: [19, 21, 20159, 9409, 5581, 1114, 4597, 2]
+// Dependencies: [19, 21, 20160, 9409, 5581, 1114, 4597, 2]
 // Exports: default
 
-// Module 20158 (VoiceChannelAppSetting)
+// Module 20159 (VoiceChannelAppSetting)
 import Fragment from "Fragment" /* 21 */;
 import _modDef4597 from "module_4597" /* 4597 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import AppChannelApplicationSelectorDefault from "AppChannelApplicationSelector" /* 9409 */;
-import useVoiceChannelApp from "useVoiceChannelApp" /* 20159 */;
+import useVoiceChannelApp from "useVoiceChannelApp" /* 20160 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

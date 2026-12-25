@@ -1,13 +1,13 @@
-// Module ID: 19215
-// Function ID: 19216
+// Module ID: 19216
+// Function ID: 19217
 // Name: CUJSurveyCardHooks
-// Dependencies: [32, 5, 19, 5774, 504, 19216, 5764, 18369, 1245, 2]
+// Dependencies: [32, 5, 19, 5774, 504, 19217, 5764, 18370, 1245, 2]
 // Exports: useCUJSurveyCardController, useCUJSurveyCardDelivery
 
-// Module 19215 (CUJSurveyCardHooks)
+// Module 19216 (CUJSurveyCardHooks)
 import QualtricsActionCreators from "QualtricsActionCreators" /* 5764 */;
-import SurveyActionCreators from "SurveyActionCreators" /* 18369 */;
-import CUJSurveyCardUtils from "CUJSurveyCardUtils" /* 19216 */;
+import SurveyActionCreators from "SurveyActionCreators" /* 18370 */;
+import CUJSurveyCardUtils from "CUJSurveyCardUtils" /* 19217 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;

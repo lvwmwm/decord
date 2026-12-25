@@ -1,15 +1,15 @@
-// Module ID: 17077
-// Function ID: 17078
+// Module ID: 17078
+// Function ID: 17079
 // Name: UserProfileEditorV2ContentSection
-// Dependencies: [32, 19, 17, 7887, 21, 5398, 575, 17078, 17034, 5431, 17099, 2]
+// Dependencies: [32, 19, 17, 7887, 21, 5398, 575, 17079, 17035, 5431, 17100, 2]
 // Exports: default
 
-// Module 17077 (UserProfileEditorV2ContentSection)
+// Module 17078 (UserProfileEditorV2ContentSection)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 7887 */;
-import UserProfileEditorV2ContentTabPages from "UserProfileEditorV2ContentTabPages" /* 17078 */;
+import UserProfileEditorV2ContentTabPages from "UserProfileEditorV2ContentTabPages" /* 17079 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5398 */;

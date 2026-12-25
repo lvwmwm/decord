@@ -1,10 +1,10 @@
-// Module ID: 18428
-// Function ID: 18429
+// Module ID: 18429
+// Function ID: 18430
 // Name: UserSettingsDesignSystemLegacyButton
 // Dependencies: [19, 17, 21, 1189, 5925, 5939, 5398, 575, 5924, 8422, 2]
 // Exports: default
 
-// Module 18428 (UserSettingsDesignSystemLegacyButton)
+// Module 18429 (UserSettingsDesignSystemLegacyButton)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;

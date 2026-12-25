@@ -1,9 +1,9 @@
-// Module ID: 18440
-// Function ID: 18441
+// Module ID: 18441
+// Function ID: 18442
 // Name: DesignSystemsShadowsSetting
-// Dependencies: [8660, 1071, 12313, 18438, 2]
+// Dependencies: [8660, 1071, 12313, 18439, 2]
 
-// Module 18440 (DesignSystemsShadowsSetting)
+// Module 18441 (DesignSystemsShadowsSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;

@@ -1,10 +1,10 @@
-// Module ID: 18349
-// Function ID: 18350
+// Module ID: 18350
+// Function ID: 18351
 // Name: SimpleRequestOTPActionSheet
 // Dependencies: [5, 32, 19, 17, 1392, 6794, 1071, 1394, 21, 3, 1637, 10680, 504, 12290, 8523, 2117, 10331, 14342, 5834, 5833, 8536, 5924, 5925, 7024, 5939, 10778, 1273, 10492, 7818, 10771, 2]
 // Exports: default
 
-// Module 18349 (SimpleRequestOTPActionSheet)
+// Module 18350 (SimpleRequestOTPActionSheet)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
@@ -42,7 +42,7 @@ function GiftPurchaseSKUView(selectedSkuId) {
   let obj7;
   let tmp16;
   let tmp17;
-  const f117648 = () => {
+  const f117679 = () => {
     let items;
     if (null == c5) {
       items = ["Loading...", "Loading..."];
@@ -282,8 +282,8 @@ function GiftPurchaseSKUView(selectedSkuId) {
   obj7 = { isGift: true, options: { recipient_id: giftRecipientId, custom_message: giftMessage, gift_style: giftStyle } };
   closure_8 = tmp(14342)(obj6);
   const items5 = [product];
-  [tmp16, tmp17] = tmp3(obj.useMemo(f117648, items5), 2);
-  tmp3(obj.useMemo(f117648, items5), 2);
+  [tmp16, tmp17] = tmp3(obj.useMemo(f117679, items5), 2);
+  tmp3(obj.useMemo(f117679, items5), 2);
   if (!isFetching) {
     isFetching = first;
   }

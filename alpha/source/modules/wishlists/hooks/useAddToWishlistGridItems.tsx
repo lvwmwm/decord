@@ -1,12 +1,12 @@
-// Module ID: 16427
-// Function ID: 16428
+// Module ID: 16428
+// Function ID: 16429
 // Name: useAddToWishlistGridItems
-// Dependencies: [19, 1394, 10748, 16328, 2]
+// Dependencies: [19, 1394, 10748, 16329, 2]
 // Exports: useAddToWishlistGridItems
 
-// Module 16427 (useAddToWishlistGridItems)
+// Module 16428 (useAddToWishlistGridItems)
 import PremiumConstants from "PremiumConstants" /* 1394 */;
-import WishlistUtils from "WishlistUtils" /* 16328 */;
+import WishlistUtils from "WishlistUtils" /* 16329 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

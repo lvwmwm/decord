@@ -1,9 +1,9 @@
-// Module ID: 19167
-// Function ID: 19168
+// Module ID: 19168
+// Function ID: 19169
 // Name: YouBar
-// Dependencies: [5, 19, 17, 5422, 19168, 5767, 1392, 17682, 1071, 5245, 21, 5398, 575, 17673, 12146, 12140, 12155, 12350, 17681, 17686, 1662, 5936, 9187, 9198, 9924, 19169, 17224, 504, 10853, 19178, 5544, 5836, 1258, 12, 19112, 7861, 19179, 2128, 5543, 12711, 9206, 5234, 1114, 8443, 12149, 7189, 1715, 1189, 19193, 19194, 19195, 19200, 19202, 19204, 13868, 5431, 19205, 19206, 2]
+// Dependencies: [5, 19, 17, 5422, 19169, 5767, 1392, 17683, 1071, 5245, 21, 5398, 575, 17674, 12146, 12140, 12155, 12350, 17682, 17687, 1662, 5936, 9187, 9198, 9924, 19170, 17225, 504, 10853, 19179, 5544, 5836, 1258, 12, 19113, 7861, 19180, 2128, 5543, 12711, 9206, 5234, 1114, 8443, 12149, 7189, 1715, 1189, 19194, 19195, 19196, 19201, 19203, 19205, 13868, 5431, 19206, 19207, 2]
 
-// Module 19167 (YouBar)
+// Module 19168 (YouBar)
 import _mod12 from "module_12" /* 12 */;
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
@@ -19,17 +19,17 @@ import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
 import openUserSettings from "openUserSettings" /* 8443 */;
 import transitionToGuild from "transitionToGuild" /* 9206 */;
 import getNavigatorCurrentRouteDefault from "getNavigatorCurrentRoute" /* 12711 */;
-import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19112 */;
-import SurveyInviteStore from "SurveyInviteStore" /* 19168 */;
-import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 19205 */;
-import ConnectionBannerDefault from "ConnectionBanner" /* 19206 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19113 */;
+import SurveyInviteStore from "SurveyInviteStore" /* 19169 */;
+import YouBarFloatingShadeDefault from "YouBarFloatingShade" /* 19206 */;
+import ConnectionBannerDefault from "ConnectionBanner" /* 19207 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5422 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;
 import UserStore from "UserStore" /* 1392 */;
-import YouBarConstants from "YouBarConstants" /* 17682 */;
+import YouBarConstants from "YouBarConstants" /* 17683 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

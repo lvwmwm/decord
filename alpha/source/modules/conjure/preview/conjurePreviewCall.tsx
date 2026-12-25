@@ -15,6 +15,13 @@ class PreviewFrameCallTimeout extends Error {
     return tmp2;
   }
 }
+class PreviewFrameCallStopped extends Error {
+  constructor(c0) {
+    const tmp3 = new tmp("" + c0 + " was stopped before the preview frame took it", tmp2);
+    tmp3.name = "PreviewFrameCallStopped";
+    return tmp3;
+  }
+}
 const result = size.fileFinishedImporting("modules/conjure/preview/conjurePreviewCall.tsx");
 
 export function previewCallTypes(arg0) {
@@ -40,6 +47,7 @@ export function isResultEnvelope(parsed, acks, id) {
   return false;
 }
 export { PreviewFrameCallTimeout };
+export { PreviewFrameCallStopped };
 export function controlAnswerTimeoutMs(timeoutMs) {
   timeoutMs = timeoutMs.timeoutMs;
   let num = 20000;

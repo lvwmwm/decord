@@ -1,10 +1,10 @@
-// Module ID: 20953
-// Function ID: 20954
+// Module ID: 20954
+// Function ID: 20955
 // Name: ExemptChannelsActionSheet
-// Dependencies: [19, 7778, 5262, 5340, 1392, 21, 504, 7779, 6022, 6920, 7022, 20952, 1114, 2]
+// Dependencies: [19, 7778, 5262, 5340, 1392, 21, 504, 7779, 6022, 6920, 7022, 20953, 1114, 2]
 // Exports: default
 
-// Module 20953 (ExemptChannelsActionSheet)
+// Module 20954 (ExemptChannelsActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import utils_ChannelUtils from "utils/ChannelUtils" /* 6920 */;
 import react from "react" /* 19 */;
@@ -64,7 +64,7 @@ export default function ExemptChannelsActionSheet(guildId) {
     }
     return tmp4;
   }, items5);
-  stateFromStores(20952);
+  stateFromStores(20953);
   const intl = guildId(1114).intl;
   const intl2 = guildId(1114).intl;
   return <tmp5 title={intl.string(guildId(1114).t.OGiMXJ)} searchPlaceholder={intl2.string(guildId(1114).t.vephiL)} listId="automod-exempt-channels" items={memo} initialSelected={exemptChannels} getId={getChannelOptionId} getSearchText={getChannelOptionName} renderLabel={getChannelOptionName} renderIcon={callback} onSave={onSave} />;

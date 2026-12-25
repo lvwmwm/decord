@@ -1,10 +1,10 @@
-// Module ID: 18398
-// Function ID: 18399
+// Module ID: 18399
+// Function ID: 18400
 // Name: PhoenixSettingsScreen
-// Dependencies: [5, 32, 19, 17, 1392, 1071, 1394, 21, 5398, 575, 10451, 7861, 10327, 1114, 4979, 1383, 5939, 15065, 8792, 1637, 14438, 504, 2117, 14434, 18399, 5924, 5925, 2]
+// Dependencies: [5, 32, 19, 17, 1392, 1071, 1394, 21, 5398, 575, 10451, 7861, 10327, 1114, 4979, 1383, 5939, 15065, 8792, 1637, 14438, 504, 2117, 14434, 18400, 5924, 5925, 2]
 // Exports: default
 
-// Module 18398 (PhoenixSettingsScreen)
+// Module 18399 (PhoenixSettingsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,7 +12,7 @@ import PremiumConstants from "PremiumConstants" /* 1394 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
 import PremiumFeaturesCards from "PremiumFeaturesCards" /* 10327 */;
 import openPremiumModalDefault from "openPremiumModal" /* 10451 */;
-import switchToPhoenix from "switchToPhoenix" /* 18399 */;
+import switchToPhoenix from "switchToPhoenix" /* 18400 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

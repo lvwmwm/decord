@@ -1,10 +1,10 @@
-// Module ID: 17627
-// Function ID: 17628
+// Module ID: 17628
+// Function ID: 17629
 // Name: QuestHomeOrbShopRewardCard
-// Dependencies: [19, 17, 1392, 21, 5398, 575, 9731, 504, 2183, 8535, 9763, 17628, 9747, 2]
+// Dependencies: [19, 17, 1392, 21, 5398, 575, 9731, 504, 2183, 8535, 9763, 17629, 9747, 2]
 // Exports: default
 
-// Module 17627 (QuestHomeOrbShopRewardCard)
+// Module 17628 (QuestHomeOrbShopRewardCard)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import CollectiblesProductUtils from "CollectiblesProductUtils" /* 8535 */;
@@ -71,7 +71,7 @@ export default function QuestHomeOrbShopRewardCard(product) {
     size = { width: COLLECTIBLES_SHOP_CARD_WIDTH, height: COLLECTIBLES_SHOP_CARD_HEIGHT };
     items2[1] = size;
     let obj2 = { children: items3 };
-    const obj3 = { style: tmp5.assetTile, children: closure_6(stateFromStores(17628), obj4) };
+    const obj3 = { style: tmp5.assetTile, children: closure_6(stateFromStores(17629), obj4) };
     obj4 = { product, cardWidth: COLLECTIBLES_SHOP_CARD_WIDTH, cardHeight: COLLECTIBLES_SHOP_CARD_HEIGHT };
     items3 = [closure_6(closure_4, obj3), ];
     const obj5 = { product, collectibleProductState: null, hidePrice: true };

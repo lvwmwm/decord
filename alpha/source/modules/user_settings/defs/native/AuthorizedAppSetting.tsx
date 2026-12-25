@@ -1,9 +1,9 @@
-// Module ID: 17478
-// Function ID: 17479
+// Module ID: 17479
+// Function ID: 17480
 // Name: AuthorizedAppSetting
-// Dependencies: [8660, 1071, 12313, 17479, 2]
+// Dependencies: [8660, 1071, 12313, 17480, 2]
 
-// Module 17478 (AuthorizedAppSetting)
+// Module 17479 (AuthorizedAppSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;

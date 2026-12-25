@@ -1,10 +1,10 @@
-// Module ID: 17046
-// Function ID: 17047
+// Module ID: 17047
+// Function ID: 17048
 // Name: useProfileEditorExitHandling
 // Dependencies: [5, 32, 19, 10645, 10636, 7521, 11035, 5544, 1510, 1509, 5764, 5777, 15236, 2]
 // Exports: default
 
-// Module 17046 (useProfileEditorExitHandling)
+// Module 17047 (useProfileEditorExitHandling)
 import UserSettingsAccountActionCreators from "UserSettingsAccountActionCreators" /* 7521 */;
 import MainTabsConstants from "MainTabsConstants" /* 10636 */;
 import WidgetActionCreatorsDefault from "WidgetActionCreators" /* 11035 */;

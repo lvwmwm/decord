@@ -1,10 +1,10 @@
-// Module ID: 19410
-// Function ID: 19411
+// Module ID: 19411
+// Function ID: 19412
 // Name: reactionUtils
 // Dependencies: [8830, 6228, 2]
 // Exports: sendMessageWithEmbed, sendMessageWithoutContentInventoryEntry
 
-// Module 19410 (reactionUtils)
+// Module 19411 (reactionUtils)
 import MessageActionCreatorsDefault from "MessageActionCreators" /* 6228 */;
 import MessageParserDefault from "MessageParser" /* 8830 */;
 import size from "module_2" /* 2 */;

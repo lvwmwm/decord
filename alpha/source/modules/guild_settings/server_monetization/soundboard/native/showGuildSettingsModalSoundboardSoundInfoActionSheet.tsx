@@ -1,10 +1,10 @@
-// Module ID: 21027
-// Function ID: 21028
+// Module ID: 21028
+// Function ID: 21029
 // Name: showGuildSettingsModalSoundboardSoundInfoActionSheet
-// Dependencies: [5834, 21028, 2128, 2]
+// Dependencies: [5834, 21029, 2128, 2]
 // Exports: showGuildSettingsModalSoundboardSoundInfoActionSheet
 
-// Module 21027 (showGuildSettingsModalSoundboardSoundInfoActionSheet)
+// Module 21028 (showGuildSettingsModalSoundboardSoundInfoActionSheet)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import size from "module_2" /* 2 */;
@@ -25,5 +25,5 @@ export function showGuildSettingsModalSoundboardSoundInfoActionSheet(arg0) {
       obj.hideActionSheet(GuildSettingsModalSoundboardSoundInfoActionSheet);
     }
   };
-  obj.openLazy(asyncRequire(21028, dependencyMap.paths), GuildSettingsModalSoundboardSoundInfoActionSheet, obj2);
+  obj.openLazy(asyncRequire(21029, dependencyMap.paths), GuildSettingsModalSoundboardSoundInfoActionSheet, obj2);
 }

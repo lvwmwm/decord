@@ -1,9 +1,9 @@
-// Module ID: 21392
-// Function ID: 21393
+// Module ID: 21393
+// Function ID: 21394
 // Name: NativeExperimentBridgeManager
-// Dependencies: [5, 17, 1249, 2199, 502, 9146, 1383, 12081, 10034, 504, 10033, 1259, 21393, 1289, 7785, 2]
+// Dependencies: [5, 17, 1249, 2199, 502, 9146, 1383, 12081, 10034, 504, 10033, 1259, 21394, 1289, 7785, 2]
 
-// Module 21392 (NativeExperimentBridgeManager)
+// Module 21393 (NativeExperimentBridgeManager)
 import react_native from "react-native" /* 17 */;
 import get_initialized from "get initialized" /* 504 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -11,7 +11,7 @@ import HTTPUtils from "HTTPUtils" /* 1289 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import IOSAnchoredChatScrollerExperiment from "IOSAnchoredChatScrollerExperiment" /* 10033 */;
 import react_nativeDefault from "react-native" /* 10034 */;
-import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21393 */;
+import NotificationLoadMessagesExperimentDefault from "NotificationLoadMessagesExperiment" /* 21394 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import LocaleStore from "LocaleStore" /* 2199 */;

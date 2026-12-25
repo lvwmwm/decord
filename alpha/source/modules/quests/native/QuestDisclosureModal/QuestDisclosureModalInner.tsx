@@ -1,10 +1,10 @@
-// Module ID: 17700
-// Function ID: 17701
+// Module ID: 17701
+// Function ID: 17702
 // Name: QuestDisclosureModalInner
-// Dependencies: [17, 1071, 21, 5398, 575, 5226, 10998, 1114, 9421, 11261, 8100, 17701, 5925, 10057, 7024, 2198, 5939, 2]
+// Dependencies: [17, 1071, 21, 5398, 575, 5226, 10998, 1114, 9421, 11261, 8100, 17702, 5925, 10057, 7024, 2198, 5939, 2]
 // Exports: default
 
-// Module 17700 (QuestDisclosureModalInner)
+// Module 17701 (QuestDisclosureModalInner)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5925 */;

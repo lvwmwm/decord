@@ -1,19 +1,19 @@
-// Module ID: 19263
-// Function ID: 19264
+// Module ID: 19264
+// Function ID: 19265
 // Name: useGuardedVoiceJoin
-// Dependencies: [19, 5250, 21, 19264, 12116, 504, 12143, 6068, 6096, 8179, 19265, 6239, 5847, 19266, 19269, 19270, 15513, 2]
+// Dependencies: [19, 5250, 21, 19265, 12116, 504, 12143, 6068, 6096, 8179, 19266, 6239, 5847, 19267, 19270, 19271, 15513, 2]
 // Exports: default
 
-// Module 19263 (useGuardedVoiceJoin)
+// Module 19264 (useGuardedVoiceJoin)
 import Fragment from "Fragment" /* 21 */;
 import useAlertStore from "useAlertStore" /* 5847 */;
 import SelectedChannelActionCreatorsDefault from "SelectedChannelActionCreators" /* 6239 */;
 import StageChannelModalActionCreators from "StageChannelModalActionCreators" /* 8179 */;
 import VoicePanelSpoilerAlert from "VoicePanelSpoilerAlert" /* 15513 */;
-import CallTransferActionCreators from "CallTransferActionCreators" /* 19265 */;
-import VoicePanelNoJoinPermissionsAlert from "VoicePanelNoJoinPermissionsAlert" /* 19266 */;
-import VoicePanelMaxCapacityAlert from "VoicePanelMaxCapacityAlert" /* 19269 */;
-import VoicePanelNsfwAlert from "VoicePanelNsfwAlert" /* 19270 */;
+import CallTransferActionCreators from "CallTransferActionCreators" /* 19266 */;
+import VoicePanelNoJoinPermissionsAlert from "VoicePanelNoJoinPermissionsAlert" /* 19267 */;
+import VoicePanelMaxCapacityAlert from "VoicePanelMaxCapacityAlert" /* 19270 */;
+import VoicePanelNsfwAlert from "VoicePanelNsfwAlert" /* 19271 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import size from "module_2" /* 2 */;

@@ -1,11 +1,11 @@
-// Module ID: 17867
-// Function ID: 17868
+// Module ID: 17868
+// Function ID: 17869
 // Name: PremiumRestorationAlert
-// Dependencies: [19, 6204, 21, 17868, 504, 2]
+// Dependencies: [19, 6204, 21, 17869, 504, 2]
 
-// Module 17867 (PremiumRestorationAlert)
+// Module 17868 (PremiumRestorationAlert)
 import Fragment from "Fragment" /* 21 */;
-import UntouchableAlertDefault from "UntouchableAlert" /* 17868 */;
+import UntouchableAlertDefault from "UntouchableAlert" /* 17869 */;
 import react from "react" /* 19 */;
 import IAPStore from "IAPStore" /* 6204 */;
 import get_initialized from "get initialized" /* 504 */;

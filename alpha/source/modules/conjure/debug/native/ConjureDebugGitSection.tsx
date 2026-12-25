@@ -1,10 +1,10 @@
-// Module ID: 19898
-// Function ID: 19899
+// Module ID: 19899
+// Function ID: 19900
 // Name: ConjureDebugGitSection
-// Dependencies: [32, 19, 17, 21, 5398, 575, 6964, 10249, 15028, 19899, 9474, 19901, 10998, 19903, 12747, 11188, 7850, 8273, 7145, 18412, 18414, 19905, 19892, 1114, 4499, 5925, 5432, 5851, 5924, 7041, 5939, 11444, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 6964, 10249, 15028, 19900, 9474, 19902, 10998, 19904, 12747, 11188, 7850, 8273, 7145, 18413, 18415, 19906, 19893, 1114, 4499, 5925, 5432, 5851, 5924, 7041, 5939, 11444, 2]
 // Exports: ConjureDebugGitSection, ConjureDebugRestartAgent
 
-// Module 19898 (ConjureDebugGitSection)
+// Module 19899 (ConjureDebugGitSection)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -19,13 +19,13 @@ import ServerIcon from "ServerIcon" /* 10998 */;
 import FileIcon from "FileIcon" /* 11188 */;
 import SpeedometerIcon from "SpeedometerIcon" /* 12747 */;
 import CloudIcon from "CloudIcon" /* 15028 */;
-import ArrowSmallUpIcon from "ArrowSmallUpIcon" /* 18412 */;
-import ArrowSmallDownIcon from "ArrowSmallDownIcon" /* 18414 */;
-import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19892 */;
-import ListNumberedIcon from "ListNumberedIcon" /* 19899 */;
-import SaveIcon from "SaveIcon" /* 19901 */;
-import CloudDownloadIcon from "CloudDownloadIcon" /* 19903 */;
-import ConjureDebugGit from "ConjureDebugGit" /* 19905 */;
+import ArrowSmallUpIcon from "ArrowSmallUpIcon" /* 18413 */;
+import ArrowSmallDownIcon from "ArrowSmallDownIcon" /* 18415 */;
+import ConjureDebugPrimitives from "ConjureDebugPrimitives" /* 19893 */;
+import ListNumberedIcon from "ListNumberedIcon" /* 19900 */;
+import SaveIcon from "SaveIcon" /* 19902 */;
+import CloudDownloadIcon from "CloudDownloadIcon" /* 19904 */;
+import ConjureDebugGit from "ConjureDebugGit" /* 19906 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

@@ -1,9 +1,9 @@
-// Module ID: 17496
-// Function ID: 17497
+// Module ID: 17497
+// Function ID: 17498
 // Name: ClipsOptOutOfVoiceRecordingSetting
 // Dependencies: [5, 8660, 5226, 572, 12313, 1114, 2]
 
-// Module 17496 (ClipsOptOutOfVoiceRecordingSetting)
+// Module 17497 (ClipsOptOutOfVoiceRecordingSetting)
 import intl2 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;

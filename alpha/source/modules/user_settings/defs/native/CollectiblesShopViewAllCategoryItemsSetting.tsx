@@ -1,9 +1,9 @@
-// Module ID: 18570
-// Function ID: 18571
+// Module ID: 18571
+// Function ID: 18572
 // Name: CollectiblesShopViewAllCategoryItemsSetting
-// Dependencies: [1071, 12313, 14433, 18571, 2]
+// Dependencies: [1071, 12313, 14433, 18572, 2]
 
-// Module 18570 (CollectiblesShopViewAllCategoryItemsSetting)
+// Module 18571 (CollectiblesShopViewAllCategoryItemsSetting)
 import Constants from "Constants" /* 1071 */;
 import useIsStaffOrDeveloperSettingPredicate from "useIsStaffOrDeveloperSettingPredicate" /* 14433 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;

@@ -1,9 +1,9 @@
-// Module ID: 20682
-// Function ID: 20683
+// Module ID: 20683
+// Function ID: 20684
 // Name: AgeVerificationManager
 // Dependencies: [5, 8480, 5250, 6333, 5302, 1392, 1071, 3, 1093, 13074, 8417, 6228, 12026, 5231, 7785, 6052, 6065, 8512, 6722, 2]
 
-// Module 20682 (AgeVerificationManager)
+// Module 20683 (AgeVerificationManager)
 import LoggerDefault from "Logger" /* 3 */;
 import MessageEmbedTypes from "MessageEmbedTypes" /* 1093 */;
 import UserStore2 from "UserStore" /* 1392 */;

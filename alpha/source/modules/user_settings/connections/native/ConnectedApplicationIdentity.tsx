@@ -1,10 +1,10 @@
-// Module ID: 17466
-// Function ID: 17467
+// Module ID: 17467
+// Function ID: 17468
 // Name: ConnectedApplicationIdentity
-// Dependencies: [5, 32, 19, 17, 21, 5398, 17467, 1114, 1189, 5925, 12298, 5832, 17474, 5957, 1419, 5941, 8020, 8275, 9564, 7023, 7022, 7879, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 17468, 1114, 1189, 5925, 12298, 5832, 17475, 5957, 1419, 5941, 8020, 8275, 9564, 7023, 7022, 7879, 2]
 // Exports: default
 
-// Module 17466 (ConnectedApplicationIdentity)
+// Module 17467 (ConnectedApplicationIdentity)
 import react_native from "react-native" /* 17 */;
 import intl6 from "intl" /* 1114 */;
 import native from "native" /* 1189 */;

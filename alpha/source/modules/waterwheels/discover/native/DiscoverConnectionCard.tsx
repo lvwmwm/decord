@@ -1,10 +1,10 @@
-// Module ID: 19043
-// Function ID: 19044
+// Module ID: 19044
+// Function ID: 19045
 // Name: DiscoverConnectionCard
-// Dependencies: [19, 17, 21, 5398, 575, 1383, 7643, 5916, 19044, 6130, 1114, 2773, 5952, 671, 6121, 1419, 19045, 5925, 5939, 9710, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 1383, 7643, 5916, 19045, 6130, 1114, 2773, 5952, 671, 6121, 1419, 19046, 5925, 5939, 9710, 2]
 // Exports: default
 
-// Module 19043 (DiscoverConnectionCard)
+// Module 19044 (DiscoverConnectionCard)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import intl5 from "intl" /* 1114 */;
@@ -15,8 +15,8 @@ import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import LinkIcon2 from "LinkIcon" /* 6130 */;
 import PlatformsDefault from "Platforms" /* 7643 */;
-import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 19044 */;
-import AssetRegistry from "AssetRegistry" /* 19045 */;
+import WaterwheelsSectionLabelDefault from "WaterwheelsSectionLabel" /* 19045 */;
+import AssetRegistry from "AssetRegistry" /* 19046 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

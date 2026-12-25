@@ -1,10 +1,10 @@
-// Module ID: 15979
-// Function ID: 15980
+// Module ID: 15980
+// Function ID: 15981
 // Name: TableSliderRow
 // Dependencies: [32, 19, 17, 21, 5398, 7023, 14875, 7024, 5925, 2]
 // Exports: TableSliderRow
 
-// Module 15979 (TableSliderRow)
+// Module 15980 (TableSliderRow)
 import react_native from "react-native" /* 17 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import react2 from "react" /* 7023 */;

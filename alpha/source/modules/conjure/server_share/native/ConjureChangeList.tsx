@@ -1,10 +1,10 @@
-// Module ID: 19811
-// Function ID: 19812
+// Module ID: 19812
+// Function ID: 19813
 // Name: ConjureChangeList
-// Dependencies: [19, 17, 21, 12609, 6996, 18227, 8254, 8100, 11335, 6979, 11261, 11146, 10998, 10948, 5398, 575, 5924, 5925, 1114, 4499, 2]
+// Dependencies: [19, 17, 21, 12609, 6996, 18228, 8254, 8100, 11335, 6979, 11261, 11146, 10998, 10948, 5398, 575, 5924, 5925, 1114, 4499, 2]
 // Exports: default
 
-// Module 19811 (ConjureChangeList)
+// Module 19812 (ConjureChangeList)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -20,7 +20,7 @@ import MagicWandIcon from "MagicWandIcon" /* 11146 */;
 import UserIcon from "UserIcon" /* 11261 */;
 import ShieldIcon from "ShieldIcon" /* 11335 */;
 import RobotIcon from "RobotIcon" /* 12609 */;
-import BeakerIcon from "BeakerIcon" /* 18227 */;
+import BeakerIcon from "BeakerIcon" /* 18228 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

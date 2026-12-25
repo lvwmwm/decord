@@ -1,10 +1,10 @@
-// Module ID: 18528
-// Function ID: 18529
+// Module ID: 18529
+// Function ID: 18530
 // Name: useTrackProductCardImpression
 // Dependencies: [19, 8524, 1071, 8942, 504, 8926, 2183, 8536, 1259, 2]
 // Exports: useTrackProductCardImpression
 
-// Module 18528 (useTrackProductCardImpression)
+// Module 18529 (useTrackProductCardImpression)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import CollectiblesUtils from "CollectiblesUtils" /* 8536 */;

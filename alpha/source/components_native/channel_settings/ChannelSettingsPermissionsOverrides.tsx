@@ -1,21 +1,21 @@
-// Module ID: 20174
-// Function ID: 20175
+// Module ID: 20175
+// Function ID: 20176
 // Name: ChannelSettingsPermissionsOverrides
-// Dependencies: [32, 5, 19, 17, 20175, 5268, 5250, 5305, 5262, 5330, 5340, 1392, 1071, 21, 5398, 575, 504, 20177, 1509, 1637, 7906, 12668, 20176, 20180, 5335, 9403, 1083, 2126, 5598, 5832, 1114, 6113, 2198, 5257, 19774, 9285, 5925, 6022, 10921, 7022, 8272, 7113, 19778, 1383, 2]
+// Dependencies: [32, 5, 19, 17, 20176, 5268, 5250, 5305, 5262, 5330, 5340, 1392, 1071, 21, 5398, 575, 504, 20178, 1509, 1637, 7906, 12668, 20177, 20181, 5335, 9403, 1083, 2126, 5598, 5832, 1114, 6113, 2198, 5257, 19775, 9285, 5925, 6022, 10921, 7022, 8272, 7113, 19779, 1383, 2]
 // Exports: default
 
-// Module 20174 (ChannelSettingsPermissionsOverrides)
+// Module 20175 (ChannelSettingsPermissionsOverrides)
 import nativeDefault from "native" /* 575 */;
 import StageChannelPermissions from "StageChannelPermissions" /* 5257 */;
 import GuildRecord from "GuildRecord" /* 5268 */;
 import TableRowGroup2 from "TableRowGroup" /* 7113 */;
 import AppChannelPermissionUtils from "AppChannelPermissionUtils" /* 12668 */;
-import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19774 */;
+import PermissionSpecUtilsDefault from "PermissionSpecUtils" /* 19775 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 20175 */;
+import ChannelPermissionOverwriteEditStore from "ChannelPermissionOverwriteEditStore" /* 20176 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildRoleStore from "GuildRoleStore" /* 5305 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -206,9 +206,9 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
                       c0 = 3;
                       const obj6 = { value: tmp4, done: true };
                       return obj6;
-                    } catch (tmp12) {
+                    } catch (tmp8) {
                       c0 = 3;
-                      throw tmp12;
+                      throw tmp8;
                     }
                   }
                 });
@@ -247,7 +247,6 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
             } else {
               const type2 = effectiveOverwrite.type;
             }
-            const tmp12 = id;
             const tmp13 = id(tmp21[29]);
             let obj5 = {
               title: intl.string(channelId(section[30]).t.vElC9b),
@@ -338,7 +337,7 @@ export default function ChannelSettingsPermissionsOverrides(channelId) {
   let obj5 = { variant: "body-md/medium", color: "text-muted", children: tmp2Result.computeChannelName(stateFromStores, UserStore, RelationshipStore, true) };
   let Text = tmp2(5925).Text;
   tmp2Result = tmp2(6022);
-  let tmp12 = closure_20(Text, obj5);
+  const tmp12 = closure_20(Text, obj5);
   if (type === constants.MEMBER) {
     let obj6 = { userId: id, guildId: stateFromStores.guild_id, start: true, end: true, trailing: tmp12 };
     tmp11Result = tmp11(tmp5(10921), obj6);

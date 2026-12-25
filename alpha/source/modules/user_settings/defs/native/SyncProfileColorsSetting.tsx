@@ -1,13 +1,13 @@
-// Module ID: 18048
-// Function ID: 18049
+// Module ID: 18049
+// Function ID: 18050
 // Name: SyncProfileColorsSetting
-// Dependencies: [5399, 8660, 504, 12313, 1114, 16831, 2]
+// Dependencies: [5399, 8660, 504, 12313, 1114, 16832, 2]
 
-// Module 18048 (SyncProfileColorsSetting)
+// Module 18049 (SyncProfileColorsSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1114 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
-import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16831 */;
+import AccessibilityActionCreators from "AccessibilityActionCreators" /* 16832 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;

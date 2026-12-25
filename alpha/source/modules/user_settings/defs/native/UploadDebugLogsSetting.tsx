@@ -1,9 +1,9 @@
-// Module ID: 18180
-// Function ID: 18181
+// Module ID: 18181
+// Function ID: 18182
 // Name: UploadDebugLogsSetting
 // Dependencies: [5, 17, 1071, 21, 560, 1266, 1383, 11452, 6116, 1114, 6138, 12313, 2]
 
-// Module 18180 (UploadDebugLogsSetting)
+// Module 18181 (UploadDebugLogsSetting)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;

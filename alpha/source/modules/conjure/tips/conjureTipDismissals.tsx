@@ -1,10 +1,10 @@
-// Module ID: 19652
-// Function ID: 19653
+// Module ID: 19653
+// Function ID: 19654
 // Name: conjureTipDismissals
 // Dependencies: [19, 510, 2]
 // Exports: dismissConjureTip, useConjureTipDismissalsVersion
 
-// Module 19652 (conjureTipDismissals)
+// Module 19653 (conjureTipDismissals)
 import Storage4 from "Storage" /* 510 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;

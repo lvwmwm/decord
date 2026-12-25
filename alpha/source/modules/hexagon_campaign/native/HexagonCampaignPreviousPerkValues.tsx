@@ -1,15 +1,15 @@
-// Module ID: 17896
-// Function ID: 17897
+// Module ID: 17897
+// Function ID: 17898
 // Name: HexagonCampaignPreviousPerkValues
-// Dependencies: [5422, 1241, 1194, 1196, 5423, 1243, 1197, 16462, 1244, 5426, 17038, 2]
+// Dependencies: [5422, 1241, 1194, 1196, 5423, 1243, 1197, 16463, 1244, 5426, 17039, 2]
 // Exports: getHexagonCampaignClientThemeItem, saveHexagonCampaignPreviousClientTheme
 
-// Module 17896 (HexagonCampaignPreviousPerkValues)
+// Module 17897 (HexagonCampaignPreviousPerkValues)
 import ThemeConstants from "ThemeConstants" /* 1197 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5423 */;
 import HexagonCampaignUtils from "HexagonCampaignUtils" /* 5426 */;
-import MobileThemesUtils from "MobileThemesUtils" /* 16462 */;
-import HexagonActionCreators from "HexagonActionCreators" /* 17038 */;
+import MobileThemesUtils from "MobileThemesUtils" /* 16463 */;
+import HexagonActionCreators from "HexagonActionCreators" /* 17039 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5422 */;
 import CustomThemeMobileStore from "CustomThemeMobileStore" /* 1241 */;
 import ThemeStore from "ThemeStore" /* 1194 */;

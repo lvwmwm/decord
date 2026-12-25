@@ -1,17 +1,17 @@
-// Module ID: 19306
-// Function ID: 19307
+// Module ID: 19307
+// Function ID: 19308
 // Name: VoicePanelDockPTTFloatingContent
-// Dependencies: [19, 17, 12141, 21, 575, 5398, 16306, 6214, 1662, 5911, 5405, 13138, 2]
+// Dependencies: [19, 17, 12141, 21, 575, 5398, 16307, 6214, 1662, 5911, 5405, 13138, 2]
 // Exports: default
 
-// Module 19306 (VoicePanelDockPTTFloatingContent)
+// Module 19307 (VoicePanelDockPTTFloatingContent)
 import native from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import shared from "shared" /* 5405 */;
 import VisualEffectViewDefault from "VisualEffectView" /* 5911 */;
 import useThemeDefault from "useTheme" /* 6214 */;
 import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12141 */;
-import useDockBoxShadowDefault from "useDockBoxShadow" /* 16306 */;
+import useDockBoxShadowDefault from "useDockBoxShadow" /* 16307 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

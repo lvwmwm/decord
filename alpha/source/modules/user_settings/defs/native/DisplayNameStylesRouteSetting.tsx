@@ -1,9 +1,9 @@
-// Module ID: 17962
-// Function ID: 17963
+// Module ID: 17963
+// Function ID: 17964
 // Name: DisplayNameStylesRouteSetting
-// Dependencies: [1071, 12313, 1114, 3491, 17963, 2]
+// Dependencies: [1071, 12313, 1114, 3491, 17964, 2]
 
-// Module 17962 (DisplayNameStylesRouteSetting)
+// Module 17963 (DisplayNameStylesRouteSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef3491 from "module_3491" /* 3491 */;

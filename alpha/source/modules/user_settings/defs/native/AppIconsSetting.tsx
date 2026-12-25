@@ -1,13 +1,13 @@
-// Module ID: 18165
-// Function ID: 18166
+// Module ID: 18166
+// Function ID: 18167
 // Name: AppIconsSetting
-// Dependencies: [1071, 12313, 1114, 18166, 14496, 18167, 2]
+// Dependencies: [1071, 12313, 1114, 18167, 14496, 18168, 2]
 
-// Module 18165 (AppIconsSetting)
+// Module 18166 (AppIconsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import AppIconUtils from "AppIconUtils" /* 14496 */;
-import SettingsItemAppIconDefault from "SettingsItemAppIcon" /* 18166 */;
+import SettingsItemAppIconDefault from "SettingsItemAppIcon" /* 18167 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 

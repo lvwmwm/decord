@@ -1,10 +1,10 @@
-// Module ID: 17603
-// Function ID: 17604
+// Module ID: 17604
+// Function ID: 17605
 // Name: QuestHomeEmptyState
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 1114, 5916, 5547, 7790, 1383, 17604, 5952, 5925, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 1114, 5916, 5547, 7790, 1383, 17605, 5952, 5925, 2]
 // Exports: default
 
-// Module 17603 (QuestHomeEmptyState)
+// Module 17604 (QuestHomeEmptyState)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl3 from "intl" /* 1114 */;
@@ -13,7 +13,7 @@ import useChatLayoutDefault from "useChatLayout" /* 5547 */;
 import useToken from "useToken" /* 5916 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import common_SafeAreaView from "common/SafeAreaView" /* 7790 */;
-import QuestHomeEmptyStateImage from "QuestHomeEmptyStateImage" /* 17604 */;
+import QuestHomeEmptyStateImage from "QuestHomeEmptyStateImage" /* 17605 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

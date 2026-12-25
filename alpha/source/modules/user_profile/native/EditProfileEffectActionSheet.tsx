@@ -1,10 +1,10 @@
-// Module ID: 17074
-// Function ID: 17075
+// Module ID: 17075
+// Function ID: 17076
 // Name: EditProfileEffectActionSheet
-// Dependencies: [32, 19, 17, 8540, 8530, 1071, 21, 5398, 575, 9000, 8911, 7834, 7861, 1259, 8908, 10640, 8904, 7818, 7817, 1114, 8920, 8912, 504, 17075, 15299, 8909, 8997, 17076, 15304, 15305, 8921, 9072, 5952, 2]
+// Dependencies: [32, 19, 17, 8540, 8530, 1071, 21, 5398, 575, 9000, 8911, 7834, 7861, 1259, 8908, 10640, 8904, 7818, 7817, 1114, 8920, 8912, 504, 17076, 15299, 8909, 8997, 17077, 15304, 15305, 8921, 9072, 5952, 2]
 // Exports: default
 
-// Module 17074 (EditProfileEffectActionSheet)
+// Module 17075 (EditProfileEffectActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -14,7 +14,7 @@ import UserProfileSettingsActionCreators from "UserProfileSettingsActionCreators
 import useShopProductItems from "useShopProductItems" /* 8908 */;
 import maybeFetchUserProfileDefault from "maybeFetchUserProfile" /* 8997 */;
 import UserProfileActionCreators from "UserProfileActionCreators" /* 10640 */;
-import EditProfileEffectSection from "EditProfileEffectSection" /* 17076 */;
+import EditProfileEffectSection from "EditProfileEffectSection" /* 17077 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

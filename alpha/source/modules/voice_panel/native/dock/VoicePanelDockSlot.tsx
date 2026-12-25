@@ -1,20 +1,20 @@
-// Module ID: 19219
-// Function ID: 19220
+// Module ID: 19220
+// Function ID: 19221
 // Name: VoicePanelDockSlot
-// Dependencies: [19, 17, 17677, 13871, 21, 12155, 1662, 9113, 12116, 19220, 19222, 19307, 5936, 12146, 12350, 5549, 12149, 504, 2]
+// Dependencies: [19, 17, 17678, 13871, 21, 12155, 1662, 9113, 12116, 19221, 19223, 19308, 5936, 12146, 12350, 5549, 12149, 504, 2]
 
-// Module 19219 (VoicePanelDockSlot)
+// Module 19220 (VoicePanelDockSlot)
 import _mod1662 from "module_1662" /* 1662 */;
 import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions" /* 5549 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
 import MainTabsNavigatorPanelContextDefault from "MainTabsNavigatorPanelContext" /* 12149 */;
 import VoicePanelSheetMorph from "VoicePanelSheetMorph" /* 12155 */;
 import VoicePanelDockSlotStore from "VoicePanelDockSlotStore" /* 13871 */;
-import VoicePanelDockGlow from "VoicePanelDockGlow" /* 19220 */;
-import useVoicePanelDockMicLiveDefault from "useVoicePanelDockMicLive" /* 19307 */;
+import VoicePanelDockGlow from "VoicePanelDockGlow" /* 19221 */;
+import useVoicePanelDockMicLiveDefault from "useVoicePanelDockMicLive" /* 19308 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
-import QuestDockStore from "QuestDockStore" /* 17677 */;
+import QuestDockStore from "QuestDockStore" /* 17678 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 
@@ -30,7 +30,7 @@ let tmp6;
 const _modDef1662 = tmp(1662);
 const spring_spring = tmp(5936);
 const useStateFromSharedValueDefault = tmp(9113);
-const VoicePanelDockDefault = tmp(19222);
+const VoicePanelDockDefault = tmp(19223);
 function VoicePanelDockSlotDock(micLive) {
   let dockMinimizeProgress;
   let dockTouched;

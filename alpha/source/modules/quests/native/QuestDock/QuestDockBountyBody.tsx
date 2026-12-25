@@ -1,9 +1,9 @@
-// Module ID: 17815
-// Function ID: 17816
+// Module ID: 17816
+// Function ID: 17817
 // Name: QuestDockBountyBody
-// Dependencies: [19, 6271, 21, 17779, 17713, 17676, 17683, 10072, 1114, 10103, 9945, 9936, 10038, 6278, 9948, 6274, 17543, 17545, 10074, 17803, 10059, 17816, 8275, 15503, 2]
+// Dependencies: [19, 6271, 21, 17780, 17714, 17677, 17684, 10072, 1114, 10103, 9945, 9936, 10038, 6278, 9948, 6274, 17544, 17546, 10074, 17804, 10059, 17817, 8275, 15503, 2]
 
-// Module 17815 (QuestDockBountyBody)
+// Module 17816 (QuestDockBountyBody)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import QuestConstants from "QuestConstants" /* 6271 */;
@@ -15,8 +15,8 @@ import AnalyticsTypes from "AnalyticsTypes" /* 9948 */;
 import captureAdUserActionTypes from "captureAdUserActionTypes" /* 10038 */;
 import QuestPlatformUtils from "QuestPlatformUtils" /* 10074 */;
 import MobileQuestVideoWatchCtaCopy from "MobileQuestVideoWatchCtaCopy" /* 10103 */;
-import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17543 */;
-import BountiesModalTypes from "BountiesModalTypes" /* 17545 */;
+import BountiesModalActionCreatorsDefault from "BountiesModalActionCreators" /* 17544 */;
+import BountiesModalTypes from "BountiesModalTypes" /* 17546 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

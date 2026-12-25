@@ -1,9 +1,9 @@
-// Module ID: 18100
-// Function ID: 18101
+// Module ID: 18101
+// Function ID: 18102
 // Name: EmojiReactionsOnMessagesSetting
 // Dependencies: [8660, 12313, 1114, 5226, 2]
 
-// Module 18100 (EmojiReactionsOnMessagesSetting)
+// Module 18101 (EmojiReactionsOnMessagesSetting)
 import intl2 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;

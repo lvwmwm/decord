@@ -1,10 +1,10 @@
-// Module ID: 19223
-// Function ID: 19224
+// Module ID: 19224
+// Function ID: 19225
 // Name: useVoicePanelDockContextMenuItems
-// Dependencies: [109, 19, 1071, 12116, 14323, 19224, 14852, 19225, 19226, 19227, 10161, 6244, 1109, 19229, 1114, 6124, 19230, 19232, 3619, 16316, 11403, 12858, 6961, 10948, 19234, 2]
+// Dependencies: [109, 19, 1071, 12116, 14323, 19225, 14852, 19226, 19227, 19228, 10161, 6244, 1109, 19230, 1114, 6124, 19231, 19233, 3619, 16317, 11403, 12858, 6961, 10948, 19235, 2]
 // Exports: default
 
-// Module 19223 (useVoicePanelDockContextMenuItems)
+// Module 19224 (useVoicePanelDockContextMenuItems)
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import intl6 from "intl" /* 1114 */;
@@ -13,7 +13,7 @@ import UserPlusIcon from "UserPlusIcon" /* 6124 */;
 import ChatIcon from "ChatIcon" /* 6961 */;
 import SettingsIcon from "SettingsIcon" /* 10948 */;
 import ActivitiesIcon from "ActivitiesIcon" /* 12858 */;
-import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 19229 */;
+import trackVoicePanelTabOpened from "trackVoicePanelTabOpened" /* 19230 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react_mod from "react" /* 19 */;
 import size from "module_2" /* 2 */;
@@ -97,9 +97,9 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
       const obj2 = { label: closure_7.text, IconComponent: MobilePhoneShareIcon, action: tmp14.onPress };
       tmp14 = closure_7;
       if (closure_7.isActive) {
-        MobilePhoneShareIcon = tmp15(19230).MobilePhoneXIcon;
+        MobilePhoneShareIcon = tmp15(19231).MobilePhoneXIcon;
       } else {
-        MobilePhoneShareIcon = tmp15(19232).MobilePhoneShareIcon;
+        MobilePhoneShareIcon = tmp15(19233).MobilePhoneShareIcon;
       }
       push2(obj2);
     }
@@ -124,7 +124,7 @@ export default function useVoicePanelDockContextMenuItems(id, arg1) {
       }
       const obj3 = { label: stringResult, IconComponent: VideoIcon, action: closure_8.onPress };
       if (closure_8.isVideoEnabled) {
-        VideoIcon = tmp28(16316).VideoSlashIcon;
+        VideoIcon = tmp28(16317).VideoSlashIcon;
       } else {
         VideoIcon = tmp28(11403).VideoIcon;
       }

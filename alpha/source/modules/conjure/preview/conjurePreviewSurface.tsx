@@ -15,7 +15,7 @@ let set;
 
 let c3;
 let closure_4;
-const f95816 = (applicationId) => {
+const f95829 = (applicationId) => {
   let tmp = applicationId.applicationId === prop;
   if (tmp) {
     const surface = applicationId.surface;
@@ -107,7 +107,7 @@ export function getConjureBuilderPreviewFrames(prop) {
   if (arg1 === undefined) {
     allFrames = FramesStore.getAllFrames();
   }
-  return allFrames.filter(f95816);
+  return allFrames.filter(f95829);
 }
 export function setConjureBuilderPreviewShownFrame(arg0, frameSurface, id1) {
   let APP_CHANNEL = frameSurface;
@@ -138,7 +138,7 @@ export function getConjureBuilderPreviewShownFrameId(applicationId) {
 }
 export function getConjureBuilderPreviewFrame(prop) {
   const allFrames = FramesStore.getAllFrames();
-  const found = allFrames.filter(f95816);
+  const found = allFrames.filter(f95829);
   let closure_0 = map.get(prop);
   let found1 = found.find((id) => id.id === publishedRevision);
   if (found1 == null) {

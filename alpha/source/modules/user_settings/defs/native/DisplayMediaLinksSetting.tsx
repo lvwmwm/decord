@@ -1,9 +1,9 @@
-// Module ID: 18092
-// Function ID: 18093
+// Module ID: 18093
+// Function ID: 18094
 // Name: DisplayMediaLinksSetting
 // Dependencies: [8660, 12313, 1114, 5226, 2]
 
-// Module 18092 (DisplayMediaLinksSetting)
+// Module 18093 (DisplayMediaLinksSetting)
 import intl2 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;

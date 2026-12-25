@@ -1,14 +1,14 @@
-// Module ID: 17263
-// Function ID: 17264
+// Module ID: 17264
+// Function ID: 17265
 // Name: AccountEnable2faSetting
-// Dependencies: [1392, 8660, 17190, 17264, 5832, 1114, 12313, 2]
+// Dependencies: [1392, 8660, 17191, 17265, 5832, 1114, 12313, 2]
 
-// Module 17263 (AccountEnable2faSetting)
+// Module 17264 (AccountEnable2faSetting)
 import intl3 from "intl" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
-import SettingsAccountUtils from "SettingsAccountUtils" /* 17190 */;
-import TwoFASetupModalActionCreatorsDefault from "TwoFASetupModalActionCreators" /* 17264 */;
+import SettingsAccountUtils from "SettingsAccountUtils" /* 17191 */;
+import TwoFASetupModalActionCreatorsDefault from "TwoFASetupModalActionCreators" /* 17265 */;
 import UserStore from "UserStore" /* 1392 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;

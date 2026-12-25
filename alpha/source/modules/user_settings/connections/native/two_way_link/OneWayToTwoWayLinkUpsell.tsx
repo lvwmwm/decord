@@ -1,10 +1,10 @@
-// Module ID: 17470
-// Function ID: 17471
+// Module ID: 17471
+// Function ID: 17472
 // Name: OneWayToTwoWayLinkUpsell
 // Dependencies: [19, 17, 1071, 5245, 21, 5398, 575, 6010, 1189, 11906, 5925, 5939, 1114, 2]
 // Exports: OneWayToTwoWayLinkUpsell
 
-// Module 17470 (OneWayToTwoWayLinkUpsell)
+// Module 17471 (OneWayToTwoWayLinkUpsell)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

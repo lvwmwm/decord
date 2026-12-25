@@ -1,9 +1,9 @@
-// Module ID: 17877
-// Function ID: 17878
+// Module ID: 17878
+// Function ID: 17879
 // Name: AndroidMobileOverlaySetting
 // Dependencies: [14866, 8660, 504, 1114, 12313, 14889, 2]
 
-// Module 17877 (AndroidMobileOverlaySetting)
+// Module 17878 (AndroidMobileOverlaySetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1114 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;

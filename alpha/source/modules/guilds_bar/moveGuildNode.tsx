@@ -1,10 +1,10 @@
-// Module ID: 19139
-// Function ID: 19140
+// Module ID: 19140
+// Function ID: 19141
 // Name: moveGuildNode
 // Dependencies: [6262, 5793, 6800, 2]
 // Exports: default, persistGuildsBarOrder
 
-// Module 19139 (moveGuildNode)
+// Module 19140 (moveGuildNode)
 import UserSettingsActionCreators from "UserSettingsActionCreators" /* 5793 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;
 import SortedGuildStore from "SortedGuildStore" /* 6262 */;

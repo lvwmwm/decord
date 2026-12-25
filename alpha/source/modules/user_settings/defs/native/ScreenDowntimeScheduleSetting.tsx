@@ -1,15 +1,15 @@
-// Module ID: 18145
-// Function ID: 18146
+// Module ID: 18146
+// Function ID: 18147
 // Name: ScreenDowntimeScheduleSetting
-// Dependencies: [8660, 17435, 8517, 12313, 1114, 5226, 18121, 2]
+// Dependencies: [8660, 17436, 8517, 12313, 1114, 5226, 18122, 2]
 
-// Module 18145 (ScreenDowntimeScheduleSetting)
+// Module 18146 (ScreenDowntimeScheduleSetting)
 import intl2 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import useUserLinks from "useUserLinks" /* 8517 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
-import useUserIsTeenAgeGroupDefault from "useUserIsTeenAgeGroup" /* 17435 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 18121 */;
+import useUserIsTeenAgeGroupDefault from "useUserIsTeenAgeGroup" /* 17436 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 18122 */;
 import SettingBuilders_mod from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 

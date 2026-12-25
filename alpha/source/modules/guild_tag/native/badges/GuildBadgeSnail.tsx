@@ -1,12 +1,12 @@
-// Module ID: 15884
-// Function ID: 15885
+// Module ID: 15885
+// Function ID: 15886
 // Name: GuildBadgeSnail
-// Dependencies: [19, 21, 15846, 8278, 2]
+// Dependencies: [19, 21, 15847, 8278, 2]
 // Exports: GuildBadgeSnail
 
-// Module 15884 (GuildBadgeSnail)
+// Module 15885 (GuildBadgeSnail)
 import inlineStyles from "inlineStyles" /* 8278 */;
-import GuildBadgeUtils from "GuildBadgeUtils" /* 15846 */;
+import GuildBadgeUtils from "GuildBadgeUtils" /* 15847 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

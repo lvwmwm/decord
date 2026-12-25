@@ -1,9 +1,9 @@
-// Module ID: 17305
-// Function ID: 17306
+// Module ID: 17306
+// Function ID: 17307
 // Name: AccountWebAuthnEditSetting
-// Dependencies: [8660, 1071, 12313, 1114, 17306, 2]
+// Dependencies: [8660, 1071, 12313, 1114, 17307, 2]
 
-// Module 17305 (AccountWebAuthnEditSetting)
+// Module 17306 (AccountWebAuthnEditSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;

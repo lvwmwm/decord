@@ -1,9 +1,9 @@
-// Module ID: 18621
-// Function ID: 18622
+// Module ID: 18622
+// Function ID: 18623
 // Name: DoubleTapEmojiSetting
 // Dependencies: [5, 19, 8660, 1071, 1395, 21, 5398, 575, 5226, 8654, 1419, 7798, 11978, 1259, 7861, 11981, 12313, 1114, 2]
 
-// Module 18621 (DoubleTapEmojiSetting)
+// Module 18622 (DoubleTapEmojiSetting)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

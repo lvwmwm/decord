@@ -1,9 +1,9 @@
-// Module ID: 17211
-// Function ID: 17212
+// Module ID: 17212
+// Function ID: 17213
 // Name: AccountUsernameSetting
-// Dependencies: [19, 1392, 8660, 1071, 21, 504, 5598, 13039, 5925, 12313, 1114, 17212, 2]
+// Dependencies: [19, 1392, 8660, 1071, 21, 504, 5598, 13039, 5925, 12313, 1114, 17213, 2]
 
-// Module 17211 (AccountUsernameSetting)
+// Module 17212 (AccountUsernameSetting)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;

@@ -1,9 +1,9 @@
-// Module ID: 20530
-// Function ID: 20531
+// Module ID: 20531
+// Function ID: 20532
 // Name: ActivityItemMissingCard
-// Dependencies: [5, 19, 17, 21, 5398, 575, 12116, 7834, 14736, 13519, 7031, 20531, 20532, 6876, 2]
+// Dependencies: [5, 19, 17, 21, 5398, 575, 12116, 7834, 14736, 13519, 7031, 20532, 20533, 6876, 2]
 
-// Module 20530 (ActivityItemMissingCard)
+// Module 20531 (ActivityItemMissingCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import NativeViewDefault from "NativeView" /* 6876 */;
@@ -43,8 +43,8 @@ function ActivityItemEmptyCard(activity) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
+        const obj2 = { value, done: true };
+        return obj2;
       } else {
         return { value: "JSON", done: null };
       }
@@ -57,14 +57,14 @@ function ActivityItemEmptyCard(activity) {
             throw value;
           } else if (arg0 === 2) {
             activity = 3;
-            const obj4 = { value, done: true };
-            return obj4;
+            const obj3 = { value, done: true };
+            return obj3;
           } else {
-            const obj5 = { channelId, applicationId: application.id, launchId: activity.launchId, inputApplication: application, analyticsLocations };
+            const obj4 = { channelId, applicationId: application.id, launchId: activity.launchId, inputApplication: application, analyticsLocations };
             c1 = 1;
-            const obj2 = activity(channelId[8]);
+            const obj5 = activity(channelId[8]);
             activity = 1;
-            const obj6 = { value: obj2.maybeJoinEmbeddedActivity(obj5), done: false };
+            const obj6 = { value: obj5.maybeJoinEmbeddedActivity(obj4), done: false };
             return obj6;
           }
         } else if (arg0 === 1) {
@@ -78,9 +78,9 @@ function ActivityItemEmptyCard(activity) {
           activity = 3;
           return { value: "JSON", done: null };
         }
-      } catch (tmp10) {
+      } catch (tmp4) {
         activity = 3;
-        throw tmp10;
+        throw tmp4;
       }
     }
   }), items);

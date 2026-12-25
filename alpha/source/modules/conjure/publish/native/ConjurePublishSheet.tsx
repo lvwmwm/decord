@@ -1,10 +1,10 @@
-// Module ID: 19562
-// Function ID: 19563
+// Module ID: 19563
+// Function ID: 19564
 // Name: ConjurePublishSheet
-// Dependencies: [19, 17, 2174, 8027, 5552, 21, 5398, 575, 5834, 19561, 11074, 504, 9068, 8026, 7821, 19563, 12856, 5919, 1114, 4499, 7876, 5925, 7790, 5939, 19569, 6873, 1189, 2]
+// Dependencies: [19, 17, 2174, 8027, 5552, 21, 5398, 575, 5834, 19562, 11074, 504, 9068, 8026, 7821, 19564, 12856, 5919, 1114, 4499, 7876, 5925, 7790, 5939, 19570, 6873, 1189, 2]
 // Exports: default
 
-// Module 19562 (ConjurePublishSheet)
+// Module 19563 (ConjurePublishSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -14,7 +14,7 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834
 import GuildIcon from "GuildIcon" /* 6873 */;
 import conjureAppInServer from "conjureAppInServer" /* 8026 */;
 import useConjurePublishActionDefault from "useConjurePublishAction" /* 11074 */;
-import showConjurePublishSheet from "showConjurePublishSheet" /* 19561 */;
+import showConjurePublishSheet from "showConjurePublishSheet" /* 19562 */;
 import react from "react" /* 19 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import UserProfileStore from "UserProfileStore" /* 8027 */;
@@ -73,7 +73,7 @@ function PublishSheetBody(project) {
     transitionState = context.transitionState;
   }
   let tmp11 = null == transitionState;
-  const tmpResult = publish(19563);
+  const tmpResult = publish(19564);
   if (!tmp11) {
     tmp11 = "visible" === transitionState;
   }
@@ -113,7 +113,7 @@ function PublishSheetBody(project) {
   const obj8 = { variant: "primary", size: "md", text: publish.label, disabled, loading: review.saving, onPress: handlePublish };
   items3[1] = closure_8(project(5939).Button, obj8);
   items2[1] = closure_9(SafeAreaPaddingView, obj6);
-  obj9 = { style: tmp4Result.content, children: closure_8(publish(19569), { review, onConjureIcon }) };
+  obj9 = { style: tmp4Result.content, children: closure_8(publish(19570), { review, onConjureIcon }) };
   return closure_8(ActionSheet, obj3);
 }
 function PublishDestination(destination) {

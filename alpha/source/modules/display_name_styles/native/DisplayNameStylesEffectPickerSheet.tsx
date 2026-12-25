@@ -1,10 +1,10 @@
-// Module ID: 17971
-// Function ID: 17972
+// Module ID: 17972
+// Function ID: 17973
 // Name: DisplayNameStylesEffectPickerSheet
-// Dependencies: [32, 19, 17, 1401, 21, 5398, 575, 8911, 17966, 5836, 5834, 7818, 17969, 1114, 3491, 5939, 5924, 10672, 10669, 10670, 2]
+// Dependencies: [32, 19, 17, 1401, 21, 5398, 575, 8911, 17967, 5836, 5834, 7818, 17970, 1114, 3491, 5939, 5924, 10672, 10669, 10670, 2]
 // Exports: default
 
-// Module 17971 (DisplayNameStylesEffectPickerSheet)
+// Module 17972 (DisplayNameStylesEffectPickerSheet)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import DisplayNameStylesConstants from "DisplayNameStylesConstants" /* 1401 */;
@@ -115,7 +115,7 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
   let tmp3 = dependencyMap;
   let obj = userId(8911);
   const bottomSheetRef = obj.useBottomSheetRef().bottomSheetRef;
-  let obj2 = userId(17966);
+  let obj2 = userId(17967);
   const displayNameStylesNewEffects = obj2.useDisplayNameStylesNewEffects(closure_7);
   ({ dotEffectIds: c2, dismissEffectDot: c3 } = displayNameStylesNewEffects);
   [first, closure_5] = first.useState(selectedEffectId);
@@ -130,7 +130,7 @@ export default function DisplayNameStylesEffectPickerSheet(userId) {
     const obj3 = { ref: bottomSheetRef, header: closure_8(tmp12, obj4), children: closure_8(closure_5, obj6) };
     const BottomSheet = tmp2(7818).BottomSheet;
     obj4 = { title: intl.string(onSelectEffect(3491).RVtMxT), trailing: closure_8(Button, obj5) };
-    tmp12 = onSelectEffect(17969);
+    tmp12 = onSelectEffect(17970);
     intl = tmp2(1114).intl;
     obj5 = { text: intl2.string(userId(1114).t.XqMe3N), onPress: tmp8, variant: "primary", size: "sm" };
     Button = tmp2(5939).Button;

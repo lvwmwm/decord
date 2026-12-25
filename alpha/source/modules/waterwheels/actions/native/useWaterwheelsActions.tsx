@@ -1,10 +1,10 @@
-// Module ID: 19047
-// Function ID: 19048
+// Module ID: 19048
+// Function ID: 19049
 // Name: useWaterwheelsActions
-// Dependencies: [5, 19, 2149, 5768, 502, 5262, 13836, 1071, 6747, 6116, 9193, 1114, 2773, 8156, 19048, 572, 9601, 9576, 9604, 9609, 8091, 6804, 6762, 13849, 5770, 9194, 1289, 9205, 6805, 19038, 6800, 6949, 19049, 9189, 5836, 2]
+// Dependencies: [5, 19, 2149, 5768, 502, 5262, 13836, 1071, 6747, 6116, 9193, 1114, 2773, 8156, 19049, 572, 9601, 9576, 9604, 9609, 8091, 6804, 6762, 13849, 5770, 9194, 1289, 9205, 6805, 19039, 6800, 6949, 19050, 9189, 5836, 2]
 // Exports: useWaterwheelsActions
 
-// Module 19047 (useWaterwheelsActions)
+// Module 19048 (useWaterwheelsActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5770 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
@@ -16,8 +16,8 @@ import DiscoverRequestDeadline from "DiscoverRequestDeadline" /* 9194 */;
 import GuildDiscoveryUtils from "GuildDiscoveryUtils" /* 9205 */;
 import GameActionCreators from "GameActionCreators" /* 9576 */;
 import NotificationUtilsDefault from "NotificationUtils" /* 13849 */;
-import DiscoverJoiningState from "DiscoverJoiningState" /* 19038 */;
-import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 19048 */;
+import DiscoverJoiningState from "DiscoverJoiningState" /* 19039 */;
+import WaterwheelsDiscoverJoinAttribution from "WaterwheelsDiscoverJoinAttribution" /* 19049 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import GameStore from "GameStore" /* 2149 */;

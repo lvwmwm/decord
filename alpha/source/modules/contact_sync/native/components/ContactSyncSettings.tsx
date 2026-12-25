@@ -1,10 +1,10 @@
-// Module ID: 17361
-// Function ID: 17362
+// Module ID: 17362
+// Function ID: 17363
 // Name: ContactSyncSettings
-// Dependencies: [5, 19, 1392, 14129, 1071, 21, 14130, 6116, 1114, 14134, 1259, 14126, 504, 5226, 1410, 8422, 5973, 17362, 2128, 2]
+// Dependencies: [5, 19, 1392, 14129, 1071, 21, 14130, 6116, 1114, 14134, 1259, 14126, 504, 5226, 1410, 8422, 5973, 17363, 2128, 2]
 // Exports: default, handleSyncContacts
 
-// Module 17361 (ContactSyncSettings)
+// Module 17362 (ContactSyncSettings)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14126 */;
 import ContactSyncUtils from "ContactSyncUtils" /* 14130 */;

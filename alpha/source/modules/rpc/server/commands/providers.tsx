@@ -1,9 +1,9 @@
-// Module ID: 16904
-// Function ID: 16905
+// Module ID: 16905
+// Function ID: 16906
 // Name: providers
-// Dependencies: [5, 7641, 6083, 1071, 2153, 1082, 7857, 7962, 14756, 14759, 7643, 16883, 572, 1109, 8091, 2]
+// Dependencies: [5, 7641, 6083, 1071, 2153, 1082, 7857, 7962, 14756, 14759, 7643, 16884, 572, 1109, 8091, 2]
 
-// Module 16904 (providers)
+// Module 16905 (providers)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
 import ConnectedAccountsActionCreatorsDefault from "ConnectedAccountsActionCreators" /* 7857 */;
@@ -298,7 +298,7 @@ let closure_11 = _asyncToGenerator(async function(arg0, value) {
           access_token = undefined;
           c3 = 1;
           c4 = 1;
-          return { value: "formatToPlainString", done: null };
+          return { value: "formatToPlainString", done: true };
         }
       } else if (1 === c3) {
         if (arg0 === 1) {

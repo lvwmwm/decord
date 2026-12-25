@@ -1,9 +1,9 @@
-// Module ID: 18047
-// Function ID: 18048
+// Module ID: 18048
+// Function ID: 18049
 // Name: ToastDurationSetting
-// Dependencies: [19, 5399, 8660, 1071, 21, 1114, 504, 16831, 17941, 12432, 12313, 2]
+// Dependencies: [19, 5399, 8660, 1071, 21, 1114, 504, 16832, 17942, 12432, 12313, 2]
 
-// Module 18047 (ToastDurationSetting)
+// Module 18048 (ToastDurationSetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;

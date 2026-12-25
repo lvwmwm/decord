@@ -1,10 +1,10 @@
-// Module ID: 20446
-// Function ID: 20447
+// Module ID: 20447
+// Function ID: 20448
 // Name: QuestProgressBottomSheet
-// Dependencies: [5, 19, 17, 5579, 9898, 6271, 5582, 21, 5398, 575, 504, 15016, 6274, 8275, 8090, 1114, 10162, 7840, 9945, 13519, 9931, 15013, 17714, 10109, 5834, 9928, 9211, 10057, 7818, 6121, 5952, 1091, 15009, 9464, 17742, 5924, 5925, 5939, 17707, 2]
+// Dependencies: [5, 19, 17, 5579, 9898, 6271, 5582, 21, 5398, 575, 504, 15016, 6274, 8275, 8090, 1114, 10162, 7840, 9945, 13519, 9931, 15013, 17715, 10109, 5834, 9928, 9211, 10057, 7818, 6121, 5952, 1091, 15009, 9464, 17743, 5924, 5925, 5939, 17708, 2]
 // Exports: default
 
-// Module 20446 (QuestProgressBottomSheet)
+// Module 20447 (QuestProgressBottomSheet)
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
@@ -100,7 +100,7 @@ function QuestProgressBottomSheet(quest) {
   }
   const tmpResult5 = tmp(9931);
   const isQuestAccessSuspended = tmpResult5.useIsQuestAccessSuspended();
-  const tmpResult6 = tmp(17714);
+  const tmpResult6 = tmp(17715);
   let obj5 = { quest, questContent: tmp(6274).QuestContent.RUNNING_ACTIVITY, sourceQuestContent: tmp(6274).QuestContent.RUNNING_ACTIVITY };
   const questRewardClaimHandler = tmpResult6.useQuestRewardClaimHandler(obj5);
   ({ isClaiming, claim } = questRewardClaimHandler);
@@ -222,7 +222,7 @@ function QuestProgressBottomSheet(quest) {
   intl2 = tmp(1114).intl;
   items5 = [closure_11(IconButton, obj12), ];
   const obj13 = { quest, showShareLink: true, location: tmp12.QUEST_ACTIVITY_BOTTOM_SHEET, sourceQuestContent: tmp(6274).QuestContent.RUNNING_ACTIVITY, children: contextMenuButton };
-  const tmp7Result5 = claim(17742);
+  const tmp7Result5 = claim(17743);
   items5[1] = closure_11(tmp7Result5, obj13);
   items3[3] = closure_12(closure_5, obj11);
   const items6 = [closure_12(closure_5, obj6), ];
@@ -259,7 +259,7 @@ function QuestProgressBottomSheet(quest) {
   tmp7Result6 = undefined;
   if (isQuestAccessSuspended) {
     if (tmp15) {
-      tmp7Result6 = tmp7(17707);
+      tmp7Result6 = tmp7(17708);
     }
   }
   const obj19 = { handleDisabled: true, startExpanded: true, children: items6 };

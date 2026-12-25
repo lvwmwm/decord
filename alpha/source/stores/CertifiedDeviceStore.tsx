@@ -13,11 +13,11 @@ import CertifiedDeviceStoreRemovalExperiment from "CertifiedDeviceStoreRemovalEx
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import size from "module_2" /* 2 */;
 
-const f92109 = (item) => {
+const f92122 = (item) => {
   delete closure_1_7[item.id];
   return tmp;
 };
-const f92110 = (id) => {
+const f92123 = (id) => {
   closure_1_7[id.id] = id;
   return id;
 };
@@ -53,10 +53,10 @@ class CertifiedDeviceStore extends Store {
         });
         const tmp2 = closure_1_6;
         if (null != closure_1_6[arg1]) {
-          const item1 = arr.forEach(f92109);
+          const item1 = arr.forEach(f92122);
         }
         tmp2[arg1] = arr;
-        const item2 = arr.forEach(f92110);
+        const item2 = arr.forEach(f92123);
       });
     }
   }
@@ -200,10 +200,10 @@ let obj = {
     let devices;
     ({ applicationId, devices } = arg0);
     if (null != closure_6[applicationId]) {
-      const item = arr.forEach(f92109);
+      const item = arr.forEach(f92122);
     }
     closure_6[applicationId] = devices;
-    const item1 = devices.forEach(f92110);
+    const item1 = devices.forEach(f92123);
     const Storage = Storage2.Storage;
     const result = Storage.set(CertifiedDeviceStore_str, tmp);
   },

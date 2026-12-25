@@ -1,9 +1,9 @@
-// Module ID: 18623
-// Function ID: 18624
+// Module ID: 18624
+// Function ID: 18625
 // Name: ParentalControlsSensitiveContentFilterSetting
-// Dependencies: [8660, 1071, 12313, 1114, 6971, 18624, 2]
+// Dependencies: [8660, 1071, 12313, 1114, 6971, 18625, 2]
 
-// Module 18623 (ParentalControlsSensitiveContentFilterSetting)
+// Module 18624 (ParentalControlsSensitiveContentFilterSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import ImageWarningIcon from "ImageWarningIcon" /* 6971 */;

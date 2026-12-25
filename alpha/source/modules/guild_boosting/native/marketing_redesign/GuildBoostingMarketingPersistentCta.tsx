@@ -1,10 +1,10 @@
-// Module ID: 15582
-// Function ID: 15583
+// Module ID: 15583
+// Function ID: 15584
 // Name: GuildBoostingMarketingPersistentCta
 // Dependencies: [19, 17, 5399, 1071, 21, 5398, 575, 563, 1662, 5936, 5952, 6873, 5925, 14035, 2]
 // Exports: default
 
-// Module 15582 (GuildBoostingMarketingPersistentCta)
+// Module 15583 (GuildBoostingMarketingPersistentCta)
 import react_native from "react-native" /* 17 */;
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import nativeDefault from "native" /* 575 */;

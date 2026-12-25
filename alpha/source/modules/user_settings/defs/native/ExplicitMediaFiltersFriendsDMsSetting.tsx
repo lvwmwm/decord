@@ -1,16 +1,16 @@
-// Module ID: 17342
-// Function ID: 17343
+// Module ID: 17343
+// Function ID: 17344
 // Name: ExplicitMediaFiltersFriendsDMsSetting
-// Dependencies: [8660, 17343, 8853, 8511, 1114, 17344, 12313, 17346, 2]
+// Dependencies: [8660, 17344, 8853, 8511, 1114, 17345, 12313, 17347, 2]
 
-// Module 17342 (ExplicitMediaFiltersFriendsDMsSetting)
+// Module 17343 (ExplicitMediaFiltersFriendsDMsSetting)
 import intl4 from "intl" /* 1114 */;
 import SensitiveMediaExplicitRedactionSettingsUtils from "SensitiveMediaExplicitRedactionSettingsUtils" /* 8511 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
 import ExplicitMediaRedactionUtils from "ExplicitMediaRedactionUtils" /* 8853 */;
-import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 17343 */;
-import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17344 */;
-import useSensitiveMediaSettingDisabled from "useSensitiveMediaSettingDisabled" /* 17346 */;
+import useExplicitContentSettingsOrDefault from "useExplicitContentSettingsOrDefault" /* 17344 */;
+import ExplicitMediaRedactionNativeUtils from "ExplicitMediaRedactionNativeUtils" /* 17345 */;
+import useSensitiveMediaSettingDisabled from "useSensitiveMediaSettingDisabled" /* 17347 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 

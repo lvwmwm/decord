@@ -170,8 +170,8 @@ class TTITimer {
       return timeResult;
     }
   }
-  measureAsync(fn) {
-    let closure_0 = fn;
+  measureAsync(arg0) {
+    let closure_0 = arg0;
     const self = this;
     return (async (arg0, value) => {
       let obj5;

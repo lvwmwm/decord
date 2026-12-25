@@ -1,8 +1,8 @@
-// Module ID: 21258
-// Function ID: 21259
+// Module ID: 21259
+// Function ID: 21260
 // Dependencies: [2]
 
-// Module 21258
+// Module 21259
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/AvatarRoseExample-1x.png.js");

@@ -1,10 +1,10 @@
-// Module ID: 21155
-// Function ID: 21156
+// Module ID: 21156
+// Function ID: 21157
 // Name: getGameOrganizationServerErrorMessage
 // Dependencies: [6078, 2]
 // Exports: default
 
-// Module 21155 (getGameOrganizationServerErrorMessage)
+// Module 21156 (getGameOrganizationServerErrorMessage)
 import V6OrEarlierAPIError from "V6OrEarlierAPIError" /* 6078 */;
 import size from "module_2" /* 2 */;
 

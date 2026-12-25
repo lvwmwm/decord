@@ -1,16 +1,16 @@
-// Module ID: 18537
-// Function ID: 18538
+// Module ID: 18538
+// Function ID: 18539
 // Name: FeaturedCategorySubblock
-// Dependencies: [19, 8524, 1073, 1071, 21, 5398, 1509, 8942, 9764, 504, 18528, 18532, 7031, 1114, 575, 1259, 8523, 7861, 6121, 8536, 8955, 2]
+// Dependencies: [19, 8524, 1073, 1071, 21, 5398, 1509, 8942, 9764, 504, 18529, 18533, 7031, 1114, 575, 1259, 8523, 7861, 6121, 8536, 8955, 2]
 // Exports: default
 
-// Module 18537 (FeaturedCategorySubblock)
+// Module 18538 (FeaturedCategorySubblock)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8523 */;
-import VisibilitySensorDefault from "VisibilitySensor" /* 18532 */;
+import VisibilitySensorDefault from "VisibilitySensor" /* 18533 */;
 import react from "react" /* 19 */;
 import CollectiblesCategoryStore from "CollectiblesCategoryStore" /* 8524 */;
 import Constants from "Constants" /* 1071 */;
@@ -56,7 +56,7 @@ export default function _default(subblock) {
   let items = [closure_3];
   const stateFromStores = obj4.useStateFromStores(items, () => CollectiblesCategoryStore.getCategoryByStoreListingId(subblock.categoryStoreListingId));
   let unpublishedAt = subblock.unpublishedAt;
-  const obj5 = subblock(18528);
+  const obj5 = subblock(18529);
   const handleCardVisibilityChange = obj5.useTrackProductCardImpression(subblock.categoryStoreListingId, "mobile_home", "featured_block").handleCardVisibilityChange;
   if (unpublishedAt == null) {
     let unpublishedAt1;

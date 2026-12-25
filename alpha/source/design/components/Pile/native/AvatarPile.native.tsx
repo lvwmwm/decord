@@ -1,14 +1,14 @@
-// Module ID: 15996
-// Function ID: 15997
+// Module ID: 15997
+// Function ID: 15998
 // Name: AvatarPile
-// Dependencies: [19, 21, 15997, 14069, 14071, 9033, 14070, 2]
+// Dependencies: [19, 21, 15998, 14069, 14071, 9033, 14070, 2]
 // Exports: AvatarPile
 
-// Module 15996 (AvatarPile)
+// Module 15997 (AvatarPile)
 import ClipView from "ClipView" /* 9033 */;
 import Pile2 from "Pile" /* 14069 */;
 import ListUtils from "ListUtils" /* 14071 */;
-import CutoutableAvatarImage from "CutoutableAvatarImage" /* 15997 */;
+import CutoutableAvatarImage from "CutoutableAvatarImage" /* 15998 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

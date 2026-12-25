@@ -1,26 +1,20 @@
 // Module ID: 16759
 // Function ID: 16760
-// Dependencies: [16748, 16723]
+// Dependencies: [16727, 16728, 16760]
 
 // Module 16759
-import _mod16723 from "module_16723" /* 16723 */;
-import module_16748 from "module_16748" /* 16748 */;
+import _mod16728 from "module_16728" /* 16728 */;
+import _mod16760 from "module_16760" /* 16760 */;
+import getOwnPropertyDescriptor from "module_16727" /* 16727 */;
 
-let _moduleResult = module_16748(_mod16723.document);
-if (_moduleResult) {
-  const _module1 = module_16748;
-  _moduleResult = _module1(_mod16723.document.createElement);
-}
-let c2 = _moduleResult;
-
-export default (arg0) => {
-  let element;
-  const tmp = c2;
-  if (tmp) {
-    const _document = _mod16723.document;
-    element = _document.createElement(arg0);
-  } else {
-    element = {};
-  }
-  return element;
+const f69604 = () => {
+  const obj = {
+    get() {
+      return 7;
+    }
+  };
+  return 7 !== Object.defineProperty(_mod16760("div"), "a", obj).a;
 };
+!getOwnPropertyDescriptor && !_mod16728(f69604);
+
+export default !getOwnPropertyDescriptor && !_mod16728(f69604);

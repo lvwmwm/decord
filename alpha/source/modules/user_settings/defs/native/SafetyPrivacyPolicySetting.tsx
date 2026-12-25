@@ -1,9 +1,9 @@
-// Module ID: 18607
-// Function ID: 18608
+// Module ID: 18608
+// Function ID: 18609
 // Name: SafetyPrivacyPolicySetting
 // Dependencies: [8660, 1071, 6113, 12313, 1114, 2]
 
-// Module 18607 (SafetyPrivacyPolicySetting)
+// Module 18608 (SafetyPrivacyPolicySetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import LinkingDefault from "Linking" /* 6113 */;

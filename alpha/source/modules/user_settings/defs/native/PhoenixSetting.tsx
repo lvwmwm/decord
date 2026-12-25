@@ -1,9 +1,9 @@
-// Module ID: 18397
-// Function ID: 18398
+// Module ID: 18398
+// Function ID: 18399
 // Name: PhoenixSetting
-// Dependencies: [1071, 21, 14438, 7038, 8918, 14432, 12313, 1114, 4979, 15065, 18398, 2]
+// Dependencies: [1071, 21, 14438, 7038, 8918, 14432, 12313, 1114, 4979, 15065, 18399, 2]
 
-// Module 18397 (PhoenixSetting)
+// Module 18398 (PhoenixSetting)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;

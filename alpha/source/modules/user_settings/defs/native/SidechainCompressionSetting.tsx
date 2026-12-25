@@ -1,9 +1,9 @@
-// Module ID: 17881
-// Function ID: 17882
+// Module ID: 17882
+// Function ID: 17883
 // Name: SidechainCompressionSetting
 // Dependencies: [2140, 8660, 5602, 504, 12313, 1114, 5752, 2]
 
-// Module 17881 (SidechainCompressionSetting)
+// Module 17882 (SidechainCompressionSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1114 */;
 import Constants from "Constants" /* 5602 */;

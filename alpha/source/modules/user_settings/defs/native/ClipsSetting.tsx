@@ -1,12 +1,12 @@
-// Module ID: 17492
-// Function ID: 17493
+// Module ID: 17493
+// Function ID: 17494
 // Name: ClipsSetting
-// Dependencies: [1071, 12313, 1114, 17493, 17495, 2]
+// Dependencies: [1071, 12313, 1114, 17494, 17496, 2]
 
-// Module 17492 (ClipsSetting)
+// Module 17493 (ClipsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
-import ClipsIcon from "ClipsIcon" /* 17493 */;
+import ClipsIcon from "ClipsIcon" /* 17494 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 

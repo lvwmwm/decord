@@ -100,7 +100,7 @@ let obj = function _fetchUserOffer() {
               error = undefined;
               c13 = 1;
               c14 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c13) {
             if (arg0 === 1) {

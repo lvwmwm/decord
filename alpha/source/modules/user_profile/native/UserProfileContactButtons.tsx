@@ -1,10 +1,10 @@
-// Module ID: 16440
-// Function ID: 16441
+// Module ID: 16441
+// Function ID: 16442
 // Name: UserProfileContactButtons
-// Dependencies: [5, 19, 17, 5340, 1071, 21, 5398, 575, 5939, 7834, 9095, 16331, 504, 5598, 16441, 6124, 1114, 14072, 8196, 12710, 5834, 5973, 8193, 6115, 16443, 8275, 6961, 9311, 15142, 2]
+// Dependencies: [5, 19, 17, 5340, 1071, 21, 5398, 575, 5939, 7834, 9095, 16332, 504, 5598, 16442, 6124, 1114, 14072, 8196, 12710, 5834, 5973, 8193, 6115, 16444, 8275, 6961, 9311, 15142, 2]
 // Exports: default
 
-// Module 16440 (UserProfileContactButtons)
+// Module 16441 (UserProfileContactButtons)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -72,7 +72,7 @@ function FriendRequestButton(user) {
     _location = newestAnalyticsLocation;
   }
   dependencyMap = { location: _location };
-  const tmp3Result = user(16331);
+  const tmp3Result = user(16332);
   const gameFriendsForUser = tmp3Result.useGameFriendsForUser(user.id);
   const items = [RelationshipStore];
   const tmp3Result2 = user(504);
@@ -90,7 +90,7 @@ function FriendRequestButton(user) {
         let stringResult;
         let string2Result;
         if (stateFromStores === RelationshipTypes.PENDING_OUTGOING) {
-          UserPlusIcon = tmp3(16441).UserClockIcon;
+          UserPlusIcon = tmp3(16442).UserClockIcon;
         } else {
           UserPlusIcon = tmp3(6124).UserPlusIcon;
         }

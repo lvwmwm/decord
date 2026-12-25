@@ -1,9 +1,9 @@
-// Module ID: 17931
-// Function ID: 17932
+// Module ID: 17932
+// Function ID: 17933
 // Name: SettingsAppearanceChannelListPreviewNitroUpsell
 // Dependencies: [19, 17, 5399, 1071, 21, 1662, 5952, 5936, 5942, 5398, 575, 7834, 7861, 10451, 10327, 5939, 1114, 1189, 504, 8953, 2]
 
-// Module 17931 (SettingsAppearanceChannelListPreviewNitroUpsell)
+// Module 17932 (SettingsAppearanceChannelListPreviewNitroUpsell)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import spring_spring from "spring/spring" /* 5936 */;

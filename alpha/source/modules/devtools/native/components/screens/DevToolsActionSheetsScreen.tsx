@@ -1,10 +1,10 @@
-// Module ID: 18377
-// Function ID: 18378
+// Module ID: 18378
+// Function ID: 18379
 // Name: DevToolsActionSheetsScreen
-// Dependencies: [32, 19, 17, 21, 5398, 575, 15524, 12615, 5973, 18378, 2128, 5834, 7818, 7817, 7113, 7022, 8273, 7045, 5924, 7024, 5925, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 15524, 12615, 5973, 18379, 2128, 5834, 7818, 7817, 7113, 7022, 8273, 7045, 5924, 7024, 5925, 2]
 // Exports: default
 
-// Module 18377 (DevToolsActionSheetsScreen)
+// Module 18378 (DevToolsActionSheetsScreen)
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
@@ -116,7 +116,7 @@ let items = [
     description: "Shows safety warning for inappropriate conversations",
     show() {
       const obj = ModalActionCreatorsDefault;
-      return obj.pushLazy(asyncRequire(18378, dependencyMap.paths), { warningId: "test-warning-123", warningType: "inappropriate_conversation", senderId: "123456789", channelId: "987654321" }, "INAPPROPRIATE_CONVERSATION_TAKEOVER_MODAL");
+      return obj.pushLazy(asyncRequire(18379, dependencyMap.paths), { warningId: "test-warning-123", warningType: "inappropriate_conversation", senderId: "123456789", channelId: "987654321" }, "INAPPROPRIATE_CONVERSATION_TAKEOVER_MODAL");
     }
   }
 ];

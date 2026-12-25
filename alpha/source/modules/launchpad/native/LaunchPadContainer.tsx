@@ -1,10 +1,10 @@
-// Module ID: 20361
-// Function ID: 20362
+// Module ID: 20362
+// Function ID: 20363
 // Name: LaunchPadContainer
-// Dependencies: [19, 17, 12309, 21, 5398, 20362, 5852, 7189, 20363, 12310, 20391, 9113, 13494, 1662, 5936, 18746, 2]
+// Dependencies: [19, 17, 12309, 21, 5398, 20363, 5852, 7189, 20364, 12310, 20392, 9113, 13494, 1662, 5936, 18747, 2]
 // Exports: default
 
-// Module 20361 (LaunchPadContainer)
+// Module 20362 (LaunchPadContainer)
 import _mod1662 from "module_1662" /* 1662 */;
 import OverlayViewDefault from "OverlayView" /* 5852 */;
 import spring_spring from "spring/spring" /* 5936 */;
@@ -12,9 +12,9 @@ import LegacyBaseButton from "LegacyBaseButton" /* 7189 */;
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9113 */;
 import useLaunchPadTypeDefault from "useLaunchPadType" /* 12310 */;
 import useWindowDimensionsSharedValueDefault from "useWindowDimensionsSharedValue" /* 13494 */;
-import useLaunchPadGestureDefault from "useLaunchPadGesture" /* 20362 */;
-import LaunchPadWrapperDefault from "LaunchPadWrapper" /* 20363 */;
-import useLaunchPadStateDefault from "useLaunchPadState" /* 20391 */;
+import useLaunchPadGestureDefault from "useLaunchPadGesture" /* 20363 */;
+import LaunchPadWrapperDefault from "LaunchPadWrapper" /* 20364 */;
+import useLaunchPadStateDefault from "useLaunchPadState" /* 20392 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import LaunchPadConstants from "LaunchPadConstants" /* 12309 */;
@@ -171,7 +171,7 @@ export default function LaunchPadContainer(children) {
   LaunchPadContainerTsx3.__initData = tmp16;
   const animatedStyle = useAnimatedStyle(LaunchPadContainerTsx3);
   let obj2 = { value: gestureRef, children: items7 };
-  const Provider = tmp2(18746).Provider;
+  const Provider = tmp2(18747).Provider;
   const obj3 = { gesture, children: metroImportDefault(tmp25, obj4) };
   obj4 = { style: tmp.wrapper, children: metroImportDefault(View, obj5) };
   const GestureDetector = tmp9(7189).GestureDetector;

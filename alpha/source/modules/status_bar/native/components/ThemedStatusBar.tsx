@@ -1,10 +1,10 @@
-// Module ID: 17002
-// Function ID: 17003
+// Module ID: 17003
+// Function ID: 17004
 // Name: ThemedStatusBar
 // Dependencies: [19, 1194, 502, 21, 1506, 504, 5543, 5405, 14799, 10136, 2]
 // Exports: default
 
-// Module 17002 (ThemedStatusBar)
+// Module 17003 (ThemedStatusBar)
 import Fragment from "Fragment" /* 21 */;
 import get_initialized from "get initialized" /* 504 */;
 import AppEntryKeyContext from "AppEntryKeyContext" /* 1506 */;

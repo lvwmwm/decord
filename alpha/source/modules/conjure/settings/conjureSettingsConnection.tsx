@@ -228,9 +228,9 @@ obj = function _submitProjectSettings() {
     let c6 = 0;
     let c4 = 0;
     return (async function(arg0, value) {
-      let obj11;
-      let obj13;
-      let obj5;
+      let obj14;
+      let obj18;
+      let obj7;
       if (c6 === 2) {
         c6 = 3;
         throw new TypeError("Generator functions may not be called on executing generators");
@@ -245,6 +245,8 @@ obj = function _submitProjectSettings() {
       } else {
         try {
           let closure_4;
+          let settings;
+          let connections;
           c6 = 2;
           if (0 === c5) {
             if (arg0 === 1) {
@@ -258,13 +260,15 @@ obj = function _submitProjectSettings() {
               closure_3 = undefined;
               closure_4 = undefined;
               rebuild_required = undefined;
-              values = undefined;
+              settings = undefined;
+              secrets = undefined;
+              connections = undefined;
               c5 = 1;
               c6 = 1;
-              const obj4 = { method: "PUT", json };
-              const obj6 = { value: obj11.fetchConjureWorker(projectId, "/agent/settings", obj4), done: false };
-              obj11 = conjureWorkerFetch;
-              return obj6;
+              const obj6 = { method: "PUT", json };
+              const obj8 = { value: obj18.fetchConjureWorker(projectId, "/agent/settings", obj6), done: false };
+              obj18 = conjureWorkerFetch;
+              return obj8;
             }
           } else {
             if (1 === c5) {
@@ -281,15 +285,15 @@ obj = function _submitProjectSettings() {
                   c4 = 1;
                   c5 = 5;
                   c6 = 1;
-                  const obj8 = { value: closure_2.json(), done: false };
-                  return obj8;
+                  const obj10 = { value: closure_2.json(), done: false };
+                  return obj10;
                 } else {
                   closure_3 = null;
                   c4 = 2;
                   c5 = 4;
                   c6 = 1;
-                  const obj9 = { value: closure_2.text(), done: false };
-                  return obj9;
+                  const obj11 = { value: closure_2.text(), done: false };
+                  return obj11;
                 }
               }
             } else {
@@ -325,16 +329,33 @@ obj = function _submitProjectSettings() {
                 c4 = 0;
               }
               closure_131_6(projectId);
-              values = closure_131_4.getSettings(projectId);
-              const tmp23 = null != values && null != json.values;
-              if (tmp23) {
-                const obj12 = { type: "CONJURE_SETTINGS_SET", projectId, settings: obj13 };
-                obj13 = { values: obj5.mergeSubmittedSettingValues(values.values, json.values) };
-                const dispatch = closure_131_1(closure_131_2[2]).dispatch;
-                closure_131_1(closure_131_2[2]);
-                const merged = Object.assign(values);
-                obj5 = closure_131_0(closure_131_2[7]);
-                dispatch(obj12);
+              settings = closure_131_4.getSettings(projectId);
+              if (null != settings) {
+                if (null != json.values) {
+                  let obj16;
+                  const obj3 = closure_131_0(closure_131_2[7]);
+                  secrets = obj3.mergeSubmittedSecretStates(settings.schema, settings.secrets, json.secrets);
+                  if (null != json.secrets) {
+                    const obj4 = closure_131_0(closure_131_2[7]);
+                    connections = obj4.mergeSubmittedConnections(settings.connections, secrets);
+                  } else {
+                    connections = settings.connections;
+                  }
+                  const obj13 = { type: "CONJURE_SETTINGS_SET", projectId, settings: obj14 };
+                  obj14 = { values: obj7.mergeSubmittedSettingValues(settings.values, json.values), secrets };
+                  const dispatch = closure_131_1(closure_131_2[2]).dispatch;
+                  closure_131_1(closure_131_2[2]);
+                  const merged = Object.assign(settings);
+                  obj7 = closure_131_0(closure_131_2[7]);
+                  if (undefined !== connections) {
+                    obj16 = { connections };
+                    const obj15 = { connections };
+                  } else {
+                    obj16 = {};
+                  }
+                  const merged1 = Object.assign(obj16);
+                  dispatch(obj13);
+                }
               }
               rebuild_required = undefined;
               if (rebuild_required != null) {
@@ -348,11 +369,11 @@ obj = function _submitProjectSettings() {
             const conjureSettingsSaveError = new closure_131_0(closure_131_2[6]).ConjureSettingsSaveError(closure_2.status, closure_3);
             throw conjureSettingsSaveError;
           }
-        } catch (tmp60) {
+        } catch (tmp78) {
           if (0 === c4) {
             c6 = 3;
-            throw tmp60;
-          } else if (1 === tmp61) {
+            throw tmp78;
+          } else if (1 === tmp79) {
             c5 = 2;
           } else {
             c5 = 3;

@@ -1,9 +1,9 @@
-// Module ID: 18433
-// Function ID: 18434
+// Module ID: 18434
+// Function ID: 18435
 // Name: DesignSystemsExperimentalButtonsSetting
-// Dependencies: [8660, 1071, 12313, 18434, 2]
+// Dependencies: [8660, 1071, 12313, 18435, 2]
 
-// Module 18433 (DesignSystemsExperimentalButtonsSetting)
+// Module 18434 (DesignSystemsExperimentalButtonsSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;

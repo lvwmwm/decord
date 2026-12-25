@@ -1,10 +1,10 @@
-// Module ID: 20247
-// Function ID: 20248
+// Module ID: 20248
+// Function ID: 20249
 // Name: RestrictedMessagePreviewHeader
-// Dependencies: [19, 17, 13887, 21, 5398, 575, 7834, 5598, 5977, 7868, 6115, 5834, 14055, 2128, 9096, 9206, 5973, 7031, 1114, 1189, 5925, 20227, 6873, 20248, 2]
+// Dependencies: [19, 17, 13887, 21, 5398, 575, 7834, 5598, 5977, 7868, 6115, 5834, 14055, 2128, 9096, 9206, 5973, 7031, 1114, 1189, 5925, 20228, 6873, 20249, 2]
 // Exports: default
 
-// Module 20247 (RestrictedMessagePreviewHeader)
+// Module 20248 (RestrictedMessagePreviewHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2128 */;

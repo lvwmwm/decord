@@ -1,10 +1,10 @@
-// Module ID: 18366
-// Function ID: 18367
+// Module ID: 18367
+// Function ID: 18368
 // Name: MobileBottomSheetCopy
 // Dependencies: [1114, 9889, 14439, 2]
 // Exports: getMobileBottomSheetCopy
 
-// Module 18366 (MobileBottomSheetCopy)
+// Module 18367 (MobileBottomSheetCopy)
 import intl from "intl" /* 1114 */;
 import MarketingStringFormat from "MarketingStringFormat" /* 9889 */;
 import PromotionStringUtils from "PromotionStringUtils" /* 14439 */;

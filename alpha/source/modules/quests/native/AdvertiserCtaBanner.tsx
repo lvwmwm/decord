@@ -1,10 +1,10 @@
-// Module ID: 17588
-// Function ID: 17589
+// Module ID: 17589
+// Function ID: 17590
 // Name: AdvertiserCtaBanner
 // Dependencies: [109, 19, 17, 21, 1662, 575, 5398, 10047, 5945, 8425, 6121, 5925, 5939, 2]
 // Exports: default
 
-// Module 17588 (AdvertiserCtaBanner)
+// Module 17589 (AdvertiserCtaBanner)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import Text_Text from "Text/Text" /* 5925 */;

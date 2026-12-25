@@ -79,7 +79,7 @@ export default function UserSettingsPremium(applicationId) {
   let tmp14;
   let tmp34Result;
   let tmp34Result5;
-  const f100973 = () => {
+  const f100987 = () => {
     const items = [premiumTrialOffer.getPremiumTypeSubscription(), premiumTrialOffer.hasFetchedSubscriptions()];
     return items;
   };
@@ -148,8 +148,8 @@ export default function UserSettingsPremium(applicationId) {
   });
   const items3 = [premiumTrialOffer];
   const tmp6Result = applicationId(504);
-  [tmp13, tmp14] = tmp6Result.useStateFromStoresArray(items3, f100973);
-  _slicedToArray(tmp6Result.useStateFromStoresArray(items3, f100973), 2);
+  [tmp13, tmp14] = tmp6Result.useStateFromStoresArray(items3, f100987);
+  _slicedToArray(tmp6Result.useStateFromStoresArray(items3, f100987), 2);
   const tmp6Result13 = applicationId(1509);
   state = tmp6Result13.useNavigation();
   const items4 = [state2];

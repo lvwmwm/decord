@@ -71,9 +71,9 @@ let obj = function _createHandoffToken() {
               throw error;
             }
           }
-        } catch (tmp15) {
+        } catch (tmp11) {
           c3 = 3;
-          throw tmp15;
+          throw tmp11;
         }
       }
     })();

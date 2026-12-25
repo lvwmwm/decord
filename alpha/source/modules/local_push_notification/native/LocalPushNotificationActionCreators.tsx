@@ -1,10 +1,10 @@
-// Module ID: 21483
-// Function ID: 21484
+// Module ID: 21484
+// Function ID: 21485
 // Name: LocalPushNotificationActionCreators
 // Dependencies: [8071, 1071, 9955, 572, 1245, 1259, 6800, 11241, 2128, 5965, 6724, 11269, 2]
 // Exports: receiveLocalNotification
 
-// Module 21483 (LocalPushNotificationActionCreators)
+// Module 21484 (LocalPushNotificationActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;

@@ -1,10 +1,10 @@
-// Module ID: 18210
-// Function ID: 18211
+// Module ID: 18211
+// Function ID: 18212
 // Name: UserSettingsPushNotificationLogs
 // Dependencies: [5, 32, 19, 17, 1071, 21, 5398, 575, 7156, 510, 11454, 1637, 7586, 7031, 1114, 9211, 11456, 12876, 7792, 5925, 2]
 // Exports: default
 
-// Module 18210 (UserSettingsPushNotificationLogs)
+// Module 18211 (UserSettingsPushNotificationLogs)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

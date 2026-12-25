@@ -1,10 +1,10 @@
-// Module ID: 17461
-// Function ID: 17462
+// Module ID: 17462
+// Function ID: 17463
 // Name: ScheduleDowntimeScreen
-// Dependencies: [5, 32, 19, 17, 1392, 1071, 21, 5834, 9381, 2128, 5398, 575, 8272, 1114, 2935, 1509, 7529, 11367, 563, 17462, 17463, 6115, 6141, 5925, 7113, 7879, 7022, 7790, 5939, 2]
+// Dependencies: [5, 32, 19, 17, 1392, 1071, 21, 5834, 9381, 2128, 5398, 575, 8272, 1114, 2935, 1509, 7529, 11367, 563, 17463, 17464, 6115, 6141, 5925, 7113, 7879, 7022, 7790, 5939, 2]
 // Exports: default
 
-// Module 17461 (ScheduleDowntimeScreen)
+// Module 17462 (ScheduleDowntimeScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import intl11 from "intl" /* 1114 */;
@@ -546,7 +546,7 @@ export default function ScheduleDowntimeScreen() {
       arrow: true,
       onPress: function handleStartTimePress() {
           const intl = intl11.intl;
-          const f137935 = (first1) => {
+          const f137975 = (first1) => {
             closure_1_12(first1);
             obj = closure_2_0(rule[17]);
             const result = (obj.timeToMinutes(first1) + 540) % 1440;

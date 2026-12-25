@@ -1,17 +1,17 @@
-// Module ID: 16214
-// Function ID: 16215
+// Module ID: 16215
+// Function ID: 16216
 // Name: ConjureShellGlow
-// Dependencies: [32, 19, 17, 5399, 1194, 21, 1383, 575, 671, 16215, 504, 5406, 8278, 5398, 1662, 5951, 5952, 16216, 7090, 2]
+// Dependencies: [32, 19, 17, 5399, 1194, 21, 1383, 575, 671, 16216, 504, 5406, 8278, 5398, 1662, 5951, 5952, 16217, 7090, 2]
 // Exports: ConjureProfileGlow, default
 
-// Module 16214 (ConjureShellGlow)
+// Module 16215 (ConjureShellGlow)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import timing_timing from "timing/timing" /* 5951 */;
 import inlineStyles from "inlineStyles" /* 8278 */;
-import _mod16215 from "module_16215" /* 16215 */;
+import _mod16216 from "module_16216" /* 16216 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -78,15 +78,15 @@ const start = { x: 0.5, y: 0 };
 const end = { x: 0.5, y: 1 };
 const start2 = { x: 0, y: 0.5 };
 const end2 = { x: 1, y: 0.5 };
-let closure_22 = _mod16215.CELL - 2 * _mod16215.CORNER;
-const first = _mod16215.TILES[0];
-const combined = first.concat(_mod16215.TILES[1]);
+let closure_22 = _mod16216.CELL - 2 * _mod16216.CORNER;
+const first = _mod16216.TILES[0];
+const combined = first.concat(_mod16216.TILES[1]);
 const mapped = combined.map((item) => {
   let x;
   let y;
   ({ x, y } = item);
-  const sum = x + _mod16215.CORNER;
-  return "M" + sum + " " + y + _mod16215.CORNER + "h" + closure_22 + "v" + closure_22 + "h-" + closure_22 + "Z";
+  const sum = x + _mod16216.CORNER;
+  return "M" + sum + " " + y + _mod16216.CORNER + "h" + closure_22 + "v" + closure_22 + "h-" + closure_22 + "Z";
 });
 const d = mapped.join("");
 PlatformUtils = PlatformUtils_mod;
@@ -574,9 +574,9 @@ export function ConjureProfileGlow(backgroundColor) {
   const LinearGradient = tmp(8278).LinearGradient;
   items6 = [React4(inlineStyles.Stop, { offset: 0, stopColor: tmp9 }), React4(inlineStyles.Stop, { offset: 0.5, stopColor: tmp10 }), React4(inlineStyles.Stop, { offset: 1, stopColor: tmp11 })];
   const items7 = [authStore(LinearGradient, obj6), , ];
-  const size1 = { id: "pixels", patternUnits: "userSpaceOnUse", width: _mod16215.TILE, height: _mod16215.TILE, children: React4(Path, obj7) };
+  const size1 = { id: "pixels", patternUnits: "userSpaceOnUse", width: _mod16216.TILE, height: _mod16216.TILE, children: React4(Path, obj7) };
   const Pattern = tmp(8278).Pattern;
-  obj7 = { d, fill: "none", stroke: stateFromStores1 ? c13 : c14, strokeOpacity: num4, strokeWidth: 2 * _mod16215.CORNER, strokeLinejoin: "round" };
+  obj7 = { d, fill: "none", stroke: stateFromStores1 ? c13 : c14, strokeOpacity: num4, strokeWidth: 2 * _mod16216.CORNER, strokeLinejoin: "round" };
   num4 = 0.16;
   Path = tmp(8278).Path;
   const tmp13 = metroRequire;

@@ -1,15 +1,15 @@
-// Module ID: 20515
-// Function ID: 20516
+// Module ID: 20516
+// Function ID: 20517
 // Name: VoicePanelUserSheet
-// Dependencies: [5, 19, 17, 5250, 5340, 1392, 1071, 21, 5398, 575, 7834, 7861, 16237, 9095, 504, 13403, 5226, 16235, 5977, 1114, 16251, 8193, 6115, 1662, 10250, 8089, 6021, 16307, 20514, 9060, 7818, 1189, 6121, 5925, 16262, 16310, 2]
+// Dependencies: [5, 19, 17, 5250, 5340, 1392, 1071, 21, 5398, 575, 7834, 7861, 16238, 9095, 504, 13403, 5226, 16236, 5977, 1114, 16252, 8193, 6115, 1662, 10250, 8089, 6021, 16308, 20515, 9060, 7818, 1189, 6121, 5925, 16263, 16311, 2]
 // Exports: default
 
-// Module 20515 (VoicePanelUserSheet)
+// Module 20516 (VoicePanelUserSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import UserProfileActivity from "UserProfileActivity" /* 16262 */;
-import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20514 */;
+import UserProfileActivity from "UserProfileActivity" /* 16263 */;
+import VoicePanelUserActionCreators from "VoicePanelUserActionCreators" /* 20515 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -269,7 +269,7 @@ export default function VoicePanelUserSheet(userId) {
   const stateFromStores2 = obj4.useStateFromStores(items2, () => currentUser.getCurrentUser());
   const obj5 = channelId(6021);
   const name = obj5.useName(guildId, channelId, stateFromStores);
-  const live = userId(16307)(userId).live;
+  const live = userId(16308)(userId).live;
   let closure_5 = tmp8;
   const items3 = [null == stateFromStores || null == stateFromStores1 || null == stateFromStores2];
   const effect = stateFromStores2.useEffect(() => {
@@ -325,7 +325,7 @@ export default function VoicePanelUserSheet(userId) {
 
         ];
         const obj12 = { user: stateFromStores, channel: stateFromStores1, currentUser: stateFromStores2, style: tmp.card };
-        items6[2] = closure_11(userId(16310), obj12);
+        items6[2] = closure_11(userId(16311), obj12);
         return closure_11(BottomSheet, obj9);
       }
     }

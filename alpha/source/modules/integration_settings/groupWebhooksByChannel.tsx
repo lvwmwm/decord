@@ -1,10 +1,10 @@
-// Module ID: 21073
-// Function ID: 21074
+// Module ID: 21074
+// Function ID: 21075
 // Name: groupWebhooksByChannel
 // Dependencies: [2]
 // Exports: default
 
-// Module 21073 (groupWebhooksByChannel)
+// Module 21074 (groupWebhooksByChannel)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/integration_settings/groupWebhooksByChannel.tsx");

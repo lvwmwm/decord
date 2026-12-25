@@ -47,7 +47,7 @@ export default function AppealIngestionModal(classificationId) {
   let c0;
   let classification;
   let intl;
-  const f107246 = () => {
+  const f107275 = () => {
     let obj11;
     let obj3;
     let obj5;
@@ -152,8 +152,8 @@ export default function AppealIngestionModal(classificationId) {
   if (!flag2) {
     flag2 = false;
   }
-  let obj2 = { initialRouteName: constants.SPEED_BUMP, screens: flag(6884)(f107246), headerBackTitle: intl.string(require("intl").t["13/7kX"]), headerTitleAlign: "center" };
-  flag(6884)(f107246);
+  let obj2 = { initialRouteName: constants.SPEED_BUMP, screens: flag(6884)(f107275), headerBackTitle: intl.string(require("intl").t["13/7kX"]), headerTitleAlign: "center" };
+  flag(6884)(f107275);
   const Navigator = tmp(7534).Navigator;
   intl = tmp(1114).intl;
   return closure_11(Navigator, obj2);

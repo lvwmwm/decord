@@ -1,10 +1,10 @@
-// Module ID: 17451
-// Function ID: 17452
+// Module ID: 17452
+// Function ID: 17453
 // Name: FamilyCenterModalAccept
-// Dependencies: [19, 17, 21, 5398, 575, 5973, 6115, 1114, 13083, 8217, 8219, 17448, 6131, 5925, 2935, 17413, 13085, 12793, 6257, 5939, 7050, 12629, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5973, 6115, 1114, 13083, 8217, 8219, 17449, 6131, 5925, 2935, 17414, 13085, 12793, 6257, 5939, 7050, 12629, 2]
 // Exports: default
 
-// Module 17451 (FamilyCenterModalAccept)
+// Module 17452 (FamilyCenterModalAccept)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
@@ -59,13 +59,13 @@ function FamilyCenterModalAcceptScreen(otherUser) {
   const obj4 = { style: tmp.header, children: items1 };
   const ModalContent = otherUser(8219).ModalContent;
   const obj5 = { otherUser, iconSrc: acceptLinkRequest(6131), iconStyles: tmp.icon };
-  const tmp6 = acceptLinkRequest(17448);
+  const tmp6 = acceptLinkRequest(17449);
   items1 = [closure_5(tmp6, obj5), , ];
   const obj6 = { style: tmp.headerText, variant: "body-lg/semibold", children: intl.string(acceptLinkRequest(2935).rlNJwZ) };
   const Text = otherUser(5925).Text;
   intl = otherUser(1114).intl;
   items1[1] = closure_5(Text, obj6);
-  items1[2] = closure_5(acceptLinkRequest(17413), { user: otherUser });
+  items1[2] = closure_5(acceptLinkRequest(17414), { user: otherUser });
   items2 = [closure_6(View, obj4), closure_5(acceptLinkRequest(13085), {}), ];
   const obj7 = { style: tmp.disclaimer, variant: "body-xs/normal", color: "text-default", children: intl2.format(acceptLinkRequest(2935).snlFqR, obj8) };
   const Text2 = otherUser(5925).Text;

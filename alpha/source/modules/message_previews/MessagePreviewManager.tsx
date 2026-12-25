@@ -1,20 +1,20 @@
-// Module ID: 17948
-// Function ID: 17949
+// Module ID: 17949
+// Function ID: 17950
 // Name: MessagePreviewManager
-// Dependencies: [32, 5, 5980, 5253, 502, 5250, 16155, 1071, 3, 7785, 12, 5277, 572, 1289, 17949, 2]
+// Dependencies: [32, 5, 5980, 5253, 502, 5250, 16156, 1071, 3, 7785, 12, 5277, 572, 1289, 17950, 2]
 
-// Module 17948 (MessagePreviewManager)
+// Module 17949 (MessagePreviewManager)
 import LoggerDefault from "Logger" /* 3 */;
 import _modDef12 from "module_12" /* 12 */;
 import Constants from "Constants" /* 1071 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
-import RemoteFetchData from "RemoteFetchData" /* 17949 */;
+import RemoteFetchData from "RemoteFetchData" /* 17950 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import GatewayConnectionStore from "GatewayConnectionStore" /* 5980 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
-import MessagePreviewStore from "message_previews/MessagePreviewStore" /* 16155 */;
+import MessagePreviewStore from "message_previews/MessagePreviewStore" /* 16156 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;
 
@@ -114,7 +114,7 @@ class MessagePreviewManager extends AutomaticLifecycleManager {
               closure_4 = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else {
             let closure_1;

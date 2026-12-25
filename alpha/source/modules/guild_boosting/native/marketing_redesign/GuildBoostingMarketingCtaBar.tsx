@@ -1,10 +1,10 @@
-// Module ID: 15583
-// Function ID: 15584
+// Module ID: 15584
+// Function ID: 15585
 // Name: GuildBoostingMarketingCtaBar
-// Dependencies: [32, 19, 17, 1392, 8690, 1071, 1394, 21, 1088, 5398, 575, 1189, 1662, 5951, 7834, 7861, 563, 14511, 8812, 8695, 2183, 1405, 14584, 14586, 5952, 15584, 5925, 1114, 6873, 7031, 14571, 14035, 15587, 15588, 5939, 6258, 10677, 15589, 10451, 2]
+// Dependencies: [32, 19, 17, 1392, 8690, 1071, 1394, 21, 1088, 5398, 575, 1189, 1662, 5951, 7834, 7861, 563, 14511, 8812, 8695, 2183, 1405, 14584, 14586, 5952, 15585, 5925, 1114, 6873, 7031, 14571, 14035, 15588, 15589, 5939, 6258, 10677, 15590, 10451, 2]
 // Exports: default
 
-// Module 15583 (GuildBoostingMarketingCtaBar)
+// Module 15584 (GuildBoostingMarketingCtaBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import DurationsDefault from "Durations" /* 1088 */;
@@ -184,7 +184,7 @@ export default function GuildBoostingMarketingCtaBar(premiumGroupRole) {
   obj8 = { angle: 0, angleCenter: { x: 0.5, y: 0.5 }, colors: ["rgba(0, 0, 0, 0.7)", "rgba(0, 0, 0, 0)"], locations: [0.12, 0.5], useAngle: true, style: tmp.gradient, children: items5 };
   items5 = [, , , ];
   tmp4Result3 = first(5952);
-  items5[0] = closure_12(first(15584), { guild });
+  items5[0] = closure_12(first(15585), { guild });
   const obj9 = { style: tmp.headerContent, children: items6 };
   const obj10 = { style: tmp.heading, color: "text-overlay-light", variant: "display-sm", children: intl.string(guild(1114).t["AF+Tyh"]) };
   const Heading = tmp7(5925).Heading;
@@ -234,9 +234,9 @@ export default function GuildBoostingMarketingCtaBar(premiumGroupRole) {
   items6[4] = closure_12(first(14035), obj20);
   items5[1] = closure_13(memo, obj9);
   const obj21 = { style: tmp.headerStars };
-  items5[2] = closure_12(first(15587), obj21);
+  items5[2] = closure_12(first(15588), obj21);
   const obj22 = { style: tmp.headerWave };
-  items5[3] = closure_12(first(15588), obj22);
+  items5[3] = closure_12(first(15589), obj22);
   const items14 = [closure_12(tmp4Result, obj7), ];
   const obj23 = { style: items15, children: closure_12(Button, obj26) };
   items15 = [, ];
@@ -260,7 +260,7 @@ export default function GuildBoostingMarketingCtaBar(premiumGroupRole) {
       grow: true
     };
     intl5 = tmp7(1114).intl;
-    obj25 = { size: guild(1189).Icon.Sizes.SMALL, source: first(15589), style: tmp.giftIcon };
+    obj25 = { size: guild(1189).Icon.Sizes.SMALL, source: first(15590), style: tmp.giftIcon };
     Icon2 = tmp7(1189).Icon;
     obj26 = obj24;
   } else {

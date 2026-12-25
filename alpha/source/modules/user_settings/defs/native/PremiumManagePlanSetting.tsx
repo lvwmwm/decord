@@ -1,9 +1,9 @@
-// Module ID: 17506
-// Function ID: 17507
+// Module ID: 17507
+// Function ID: 17508
 // Name: PremiumManagePlanSetting
-// Dependencies: [8660, 1071, 12313, 1114, 17507, 2]
+// Dependencies: [8660, 1071, 12313, 1114, 17508, 2]
 
-// Module 17506 (PremiumManagePlanSetting)
+// Module 17507 (PremiumManagePlanSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;

@@ -1,9 +1,9 @@
-// Module ID: 17365
-// Function ID: 17366
+// Module ID: 17366
+// Function ID: 17367
 // Name: DiscoveryByEmailSetting
 // Dependencies: [8660, 1071, 1114, 5226, 1410, 14134, 12313, 2]
 
-// Module 17365 (DiscoveryByEmailSetting)
+// Module 17366 (DiscoveryByEmailSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import FlagUtils from "FlagUtils" /* 1410 */;

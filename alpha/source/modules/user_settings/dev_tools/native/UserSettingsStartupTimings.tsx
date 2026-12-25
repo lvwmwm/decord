@@ -1,10 +1,10 @@
-// Module ID: 18209
-// Function ID: 18210
+// Module ID: 18210
+// Function ID: 18211
 // Name: UserSettingsStartupTimings
 // Dependencies: [5, 32, 19, 17, 1365, 1071, 21, 5398, 575, 5925, 10028, 1637, 11457, 504, 9, 9955, 9211, 7792, 5924, 7113, 7021, 1366, 7022, 12876, 2]
 // Exports: default
 
-// Module 18209 (UserSettingsStartupTimings)
+// Module 18210 (UserSettingsStartupTimings)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

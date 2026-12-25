@@ -1,15 +1,15 @@
-// Module ID: 16858
-// Function ID: 16859
+// Module ID: 16859
+// Function ID: 16860
 // Name: validateConjureAppFrame
-// Dependencies: [2174, 5552, 5250, 1071, 8072, 5581, 16856, 11221, 7962, 2]
+// Dependencies: [2174, 5552, 5250, 1071, 8072, 5581, 16857, 11221, 7962, 2]
 // Exports: default, isUserScopedConjureApplication, isVoiceChannelInFrameGuild
 
-// Module 16858 (validateConjureAppFrame)
+// Module 16859 (validateConjureAppFrame)
 import Constants from "Constants" /* 1071 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import ApplicationIntegrationType from "ApplicationIntegrationType" /* 8072 */;
 import isConjureApplicationDefault from "isConjureApplication" /* 11221 */;
-import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16856 */;
+import validateEmbeddedAppFrameDefault from "validateEmbeddedAppFrame" /* 16857 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

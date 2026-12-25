@@ -1,10 +1,10 @@
-// Module ID: 15897
-// Function ID: 15898
+// Module ID: 15898
+// Function ID: 15899
 // Name: useLinkedGameOrganizationInviteSender
 // Dependencies: [19, 10990, 5262, 504, 12677, 12689, 12693, 2]
 // Exports: default
 
-// Module 15897 (useLinkedGameOrganizationInviteSender)
+// Module 15898 (useLinkedGameOrganizationInviteSender)
 import InstantInviteSendStateStore from "InstantInviteSendStateStore" /* 10990 */;
 import getGameOrganizationInviteSendStateKeyDefault from "getGameOrganizationInviteSendStateKey" /* 12677 */;
 import sendGameOrganizationInviteDefault from "sendGameOrganizationInvite" /* 12689 */;

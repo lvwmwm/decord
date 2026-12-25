@@ -1,10 +1,10 @@
-// Module ID: 20216
-// Function ID: 20217
+// Module ID: 20217
+// Function ID: 20218
 // Name: ContextMenuCommandRootScreen
-// Dependencies: [32, 19, 17, 5262, 6895, 21, 5398, 575, 504, 11214, 10173, 11207, 7518, 7585, 5963, 1114, 5925, 20217, 7586, 7591, 2]
+// Dependencies: [32, 19, 17, 5262, 6895, 21, 5398, 575, 504, 11214, 10173, 11207, 7518, 7585, 5963, 1114, 5925, 20218, 7586, 7591, 2]
 // Exports: default
 
-// Module 20216 (ContextMenuCommandRootScreen)
+// Module 20217 (ContextMenuCommandRootScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;

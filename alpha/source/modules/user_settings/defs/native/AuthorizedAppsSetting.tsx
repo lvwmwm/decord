@@ -1,9 +1,9 @@
-// Module ID: 17464
-// Function ID: 17465
+// Module ID: 17465
+// Function ID: 17466
 // Name: AuthorizedAppsSetting
-// Dependencies: [8660, 1071, 12313, 1114, 7504, 17465, 2]
+// Dependencies: [8660, 1071, 12313, 1114, 7504, 17466, 2]
 
-// Module 17464 (AuthorizedAppsSetting)
+// Module 17465 (AuthorizedAppsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import KeyIcon from "KeyIcon" /* 7504 */;

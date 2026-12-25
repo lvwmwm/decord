@@ -1,10 +1,10 @@
-// Module ID: 16057
-// Function ID: 16058
+// Module ID: 16058
+// Function ID: 16059
 // Name: getGatewayClientState
 // Dependencies: [32, 5, 10009, 10013, 10016, 10014, 5570, 2]
 // Exports: default
 
-// Module 16057 (getGatewayClientState)
+// Module 16058 (getGatewayClientState)
 import isCacheEnabled from "isCacheEnabled" /* 10009 */;
 import GuildVersionsDefault from "GuildVersions" /* 10013 */;
 import KvCacheVersionDefault from "KvCacheVersion" /* 10014 */;

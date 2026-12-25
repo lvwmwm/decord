@@ -1,9 +1,9 @@
-// Module ID: 20481
-// Function ID: 20482
+// Module ID: 20482
+// Function ID: 20483
 // Name: VoicePanelUI
-// Dependencies: [32, 19, 17, 5578, 9135, 8181, 12117, 12115, 5592, 12118, 21, 3, 5936, 5398, 575, 1662, 1634, 12116, 1637, 7189, 10150, 1715, 12121, 20482, 5836, 20483, 12155, 20411, 5916, 12123, 14799, 13494, 12127, 20467, 13547, 5710, 20484, 6162, 20486, 20487, 7834, 7861, 1266, 20488, 7826, 20489, 20510, 20543, 20548, 20551, 20552, 10110, 20553, 20555, 20565, 20574, 2]
+// Dependencies: [32, 19, 17, 5578, 9135, 8181, 12117, 12115, 5592, 12118, 21, 3, 5936, 5398, 575, 1662, 1634, 12116, 1637, 7189, 10150, 1715, 12121, 20483, 5836, 20484, 12155, 20412, 5916, 12123, 14799, 13494, 12127, 20468, 13547, 5710, 20485, 6162, 20487, 20488, 7834, 7861, 1266, 20489, 7826, 20490, 20511, 20544, 20549, 20552, 20553, 10110, 20554, 20556, 20566, 20575, 2]
 
-// Module 20481 (VoicePanelUI)
+// Module 20482 (VoicePanelUI)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
@@ -73,20 +73,20 @@ const updateSharedValueIfChangedDefault = tmp(12121);
 const calculateVoicePanelHeaderSpecsDefault = tmp2(12123);
 const VoicePanelPIPStateContext = tmp3(12127);
 const roundToNearestPixelDefault = tmp(13547);
-const PanelSizeUtils = tmp3(20467);
-const useControlsLockDefault = tmp2(20482);
-const VoicePanelDockSheet = tmp3(20484);
-const VoicePanelDockSheetLayersDefault = tmp(20486);
-const voicePanelLayoutTransitionDefault = tmp(20487);
-const useControlsHoverGestureDefault = tmp2(20488);
-const VoicePanelHeaderDefault = tmp2(20489);
-const VoicePanelCardViewDefault = tmp2(20510);
-const VoicePanelPreJoinContentDefault = tmp2(20543);
-const VoicePanelVoiceChannelAppDefault = tmp2(20548);
-const VoicePanelSystemUIManagerDefault = tmp2(20551);
-const VoicePanelAccessibilityViewDefault = tmp2(20552);
-const VoicePanelDismissableContentDefault = tmp2(20553);
-const VoicePanelControlsDefault = tmp2(20574);
+const PanelSizeUtils = tmp3(20468);
+const useControlsLockDefault = tmp2(20483);
+const VoicePanelDockSheet = tmp3(20485);
+const VoicePanelDockSheetLayersDefault = tmp(20487);
+const voicePanelLayoutTransitionDefault = tmp(20488);
+const useControlsHoverGestureDefault = tmp2(20489);
+const VoicePanelHeaderDefault = tmp2(20490);
+const VoicePanelCardViewDefault = tmp2(20511);
+const VoicePanelPreJoinContentDefault = tmp2(20544);
+const VoicePanelVoiceChannelAppDefault = tmp2(20549);
+const VoicePanelSystemUIManagerDefault = tmp2(20552);
+const VoicePanelAccessibilityViewDefault = tmp2(20553);
+const VoicePanelDismissableContentDefault = tmp2(20554);
+const VoicePanelControlsDefault = tmp2(20575);
 function NOOP() {
 
 }
@@ -2397,11 +2397,11 @@ const memoResult = react.memo(function VoicePanelUI() {
     const tmp123 = AnimatedWrapper;
     if (isDockEnabled) {
       const obj22 = { children: tmp117 };
-      tmp115Result = tmp115(tmp14(20484).VoicePanelContentWithDock, obj22);
+      tmp115Result = tmp115(tmp14(20485).VoicePanelContentWithDock, obj22);
     }
     items37[1] = tmp115(tmp123, obj21);
     obj23 = { children: items36 };
-    items37[2] = tmp115(tmp2(isDockEnabled ? 20555 : 20565), {});
+    items37[2] = tmp115(tmp2(isDockEnabled ? 20556 : 20566), {});
     const obj24 = { gestureState: sharedValue4 };
     items37[3] = tmp115(VoicePanelControlsDefault, obj24);
     items36[2] = tmp115(GestureDetector3, obj19);

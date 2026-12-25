@@ -1,15 +1,15 @@
-// Module ID: 20513
-// Function ID: 20514
+// Module ID: 20514
+// Function ID: 20515
 // Name: StreamVolumeMovedHint
-// Dependencies: [19, 17, 16312, 21, 5398, 575, 1662, 1114, 5407, 5925, 2]
+// Dependencies: [19, 17, 16313, 21, 5398, 575, 1662, 1114, 5407, 5925, 2]
 // Exports: default
 
-// Module 20513 (StreamVolumeMovedHint)
+// Module 20514 (StreamVolumeMovedHint)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;
-import StreamVolumeMovedStore2 from "StreamVolumeMovedStore" /* 16312 */;
+import StreamVolumeMovedStore2 from "StreamVolumeMovedStore" /* 16313 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

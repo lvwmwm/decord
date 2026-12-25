@@ -1,10 +1,10 @@
-// Module ID: 17388
-// Function ID: 17389
+// Module ID: 17389
+// Function ID: 17390
 // Name: useSelectedTab
 // Dependencies: [8518, 8519, 1071, 563, 8521, 1259, 2]
 // Exports: default
 
-// Module 17388 (useSelectedTab)
+// Module 17389 (useSelectedTab)
 import useStateFromStores from "useStateFromStores" /* 563 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

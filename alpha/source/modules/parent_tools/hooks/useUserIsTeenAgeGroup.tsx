@@ -1,10 +1,10 @@
-// Module ID: 17435
-// Function ID: 17436
+// Module ID: 17436
+// Function ID: 17437
 // Name: useUserIsTeenAgeGroup
 // Dependencies: [8518, 504, 2]
 // Exports: default
 
-// Module 17435 (useUserIsTeenAgeGroup)
+// Module 17436 (useUserIsTeenAgeGroup)
 import get_initialized from "get initialized" /* 504 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8518 */;
 import size from "module_2" /* 2 */;

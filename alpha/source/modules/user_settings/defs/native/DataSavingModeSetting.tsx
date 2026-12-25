@@ -1,14 +1,14 @@
-// Module ID: 18097
-// Function ID: 18098
+// Module ID: 18098
+// Function ID: 18099
 // Name: DataSavingModeSetting
-// Dependencies: [1196, 8660, 504, 18095, 5226, 12313, 1114, 2]
+// Dependencies: [1196, 8660, 504, 18096, 5226, 12313, 1114, 2]
 
-// Module 18097 (DataSavingModeSetting)
+// Module 18098 (DataSavingModeSetting)
 import get_initialized from "get initialized" /* 504 */;
 import intl2 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
-import UserSettingsText from "UserSettingsText" /* 18095 */;
+import UserSettingsText from "UserSettingsText" /* 18096 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;

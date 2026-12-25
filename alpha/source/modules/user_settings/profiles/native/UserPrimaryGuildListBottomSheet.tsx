@@ -1,10 +1,10 @@
-// Module ID: 17084
-// Function ID: 17085
+// Module ID: 17085
+// Function ID: 17086
 // Name: UserPrimaryGuildListBottomSheet
 // Dependencies: [32, 19, 17, 8618, 21, 5398, 1383, 575, 8905, 5432, 7022, 5834, 1114, 6873, 12198, 9578, 7115, 15072, 12, 5407, 15075, 15076, 7861, 7876, 7817, 5939, 7586, 7818, 5925, 7792, 8422, 2]
 // Exports: default
 
-// Module 17084 (UserPrimaryGuildListBottomSheet)
+// Module 17085 (UserPrimaryGuildListBottomSheet)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;

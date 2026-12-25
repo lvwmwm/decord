@@ -36,16 +36,16 @@ export default function ConjureManagedCopyStatus(projectId) {
   } else {
     let conjureCopySyncLineResult;
     const updatesPaused = tmp3.updatesPaused;
-    let tmp6 = updatesPaused;
+    let tmp7 = updatesPaused;
     const conjureCopySourceLine = conjureManagedCopyStatusText.conjureCopySourceLine;
     conjureManagedCopyStatusText;
     if (!updatesPaused) {
-      tmp6 = manualPublish;
+      tmp7 = manualPublish;
     }
-    const result = conjureCopySourceLine(tmp3, tmp6);
+    const result = conjureCopySourceLine(tmp3, tmp7);
     if (!manualPublish) {
       const tmp4Result2 = conjureManagedCopyStatusText;
-      conjureCopySyncLineResult = tmp4Result2.conjureCopySyncLine(lastSync, updatesPaused);
+      conjureCopySyncLineResult = tmp4Result2.conjureCopySyncLine(lastSync, updatesPaused, tmp6);
     } else {
       conjureCopySyncLineResult = null;
     }
@@ -57,9 +57,9 @@ export default function ConjureManagedCopyStatus(projectId) {
     items = [_false(Text, obj3), , ];
     const obj4 = { variant: "body-sm/normal", color: "text-subtle", children: result };
     items[1] = _false(Text_Text.Text, obj4);
-    let tmp10Result = null;
-    const tmp10 = _false;
-    const tmp9 = React3;
+    let tmp11Result = null;
+    const tmp10 = React3;
+    const tmp11 = _false;
     if (null != conjureCopySyncLineResult) {
       let str;
       const Text2 = tmp4(5925).Text;
@@ -73,9 +73,9 @@ export default function ConjureManagedCopyStatus(projectId) {
         str = "text-feedback-critical";
       }
       const obj5 = { variant: "body-sm/normal", color: str, children: conjureCopySyncLineResult };
-      tmp10Result = tmp10(Text2, obj5);
+      tmp11Result = tmp11(Text2, obj5);
     }
-    items[2] = tmp10Result;
-    return tmp9(Stack, obj2);
+    items[2] = tmp11Result;
+    return tmp10(Stack, obj2);
   }
 };

@@ -1,10 +1,10 @@
-// Module ID: 20859
-// Function ID: 20860
+// Module ID: 20860
+// Function ID: 20861
 // Name: BlockedUserInGdmActionSheet
-// Dependencies: [19, 17, 5250, 1392, 16173, 1071, 21, 5398, 575, 5925, 6021, 1114, 504, 1258, 1189, 11261, 10256, 7850, 6138, 1259, 7876, 6121, 12179, 7113, 7022, 5939, 5834, 20860, 8193, 2]
+// Dependencies: [19, 17, 5250, 1392, 16174, 1071, 21, 5398, 575, 5925, 6021, 1114, 504, 1258, 1189, 11261, 10256, 7850, 6138, 1259, 7876, 6121, 12179, 7113, 7022, 5939, 5834, 20861, 8193, 2]
 // Exports: default
 
-// Module 20859 (BlockedUserInGdmActionSheet)
+// Module 20860 (BlockedUserInGdmActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -15,11 +15,11 @@ import Text_Text from "Text/Text" /* 5925 */;
 import NicknameUtilsDefault from "NicknameUtils" /* 6021 */;
 import TableRow2 from "TableRow" /* 7022 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8193 */;
-import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 20860 */;
+import SharedSpacesWarningActionCreators from "SharedSpacesWarningActionCreators" /* 20861 */;
 import react_mod from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import UserStore from "UserStore" /* 1392 */;
-import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 16173 */;
+import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 16174 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

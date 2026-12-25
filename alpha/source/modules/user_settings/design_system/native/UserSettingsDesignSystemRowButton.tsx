@@ -1,10 +1,10 @@
-// Module ID: 18432
-// Function ID: 18433
+// Module ID: 18433
+// Function ID: 18434
 // Name: UserSettingsDesignSystemRowButton
 // Dependencies: [19, 17, 21, 8422, 5924, 575, 5925, 8424, 10949, 2]
 // Exports: default
 
-// Module 18432 (UserSettingsDesignSystemRowButton)
+// Module 18433 (UserSettingsDesignSystemRowButton)
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;
 import Text_Text from "Text/Text" /* 5925 */;

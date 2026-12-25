@@ -1,9 +1,9 @@
-// Module ID: 17364
-// Function ID: 17365
+// Module ID: 17365
+// Function ID: 17366
 // Name: DiscoveryByPhoneSetting
 // Dependencies: [8660, 1071, 1114, 5226, 1410, 14134, 12313, 2]
 
-// Module 17364 (DiscoveryByPhoneSetting)
+// Module 17365 (DiscoveryByPhoneSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import FlagUtils from "FlagUtils" /* 1410 */;

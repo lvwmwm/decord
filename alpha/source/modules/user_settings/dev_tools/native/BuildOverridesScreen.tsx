@@ -1,9 +1,9 @@
-// Module ID: 18401
-// Function ID: 18402
+// Module ID: 18402
+// Function ID: 18403
 // Name: BuildOverridesScreen
-// Dependencies: [5, 32, 19, 17, 12269, 21, 5398, 575, 7518, 504, 12769, 12771, 12770, 1380, 7868, 6115, 5924, 7113, 7022, 6134, 7506, 12847, 6141, 7111, 7114, 9065, 18402, 7135, 5939, 6130, 5925, 2]
+// Dependencies: [5, 32, 19, 17, 12269, 21, 5398, 575, 7518, 504, 12769, 12771, 12770, 1380, 7868, 6115, 5924, 7113, 7022, 6134, 7506, 12847, 6141, 7111, 7114, 9065, 18403, 7135, 5939, 6130, 5925, 2]
 
-// Module 18401 (BuildOverridesScreen)
+// Module 18402 (BuildOverridesScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
@@ -364,7 +364,7 @@ const memoResult = react.memo(function BuildOverridesScreen() {
   const obj11 = { value: "branch", label: "Branch name", icon: tmp16(tmp3(9065).TagIcon, {}) };
   const TableRadioRow = tmp3(7114).TableRadioRow;
   items6 = [tmp16(TableRadioRow, obj11), ];
-  const obj12 = { value: "id", label: "Commit SHA", icon: tmp16(tmp3(18402).HashmarkIcon, {}) };
+  const obj12 = { value: "id", label: "Commit SHA", icon: tmp16(tmp3(18403).HashmarkIcon, {}) };
   const TableRadioRow2 = tmp3(7114).TableRadioRow;
   items6[1] = tmp16(TableRadioRow2, obj12);
   items5[1] = obj(TableRadioGroup, obj10);
@@ -372,7 +372,7 @@ const memoResult = react.memo(function BuildOverridesScreen() {
   if ("branch" === first.type) {
     HashmarkIcon = tmp3(9065).TagIcon;
   } else {
-    HashmarkIcon = tmp3(18402).HashmarkIcon;
+    HashmarkIcon = tmp3(18403).HashmarkIcon;
   }
   const obj13 = {
     leadingIcon: HashmarkIcon,

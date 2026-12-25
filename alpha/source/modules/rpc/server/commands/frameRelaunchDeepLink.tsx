@@ -1,13 +1,13 @@
-// Module ID: 16939
-// Function ID: 16940
+// Module ID: 16940
+// Function ID: 16941
 // Name: frameRelaunchDeepLink
-// Dependencies: [6083, 1071, 16865, 16858, 7962, 6184, 8002, 2]
+// Dependencies: [6083, 1071, 16866, 16859, 7962, 6184, 8002, 2]
 
-// Module 16939 (frameRelaunchDeepLink)
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16858 */;
+// Module 16940 (frameRelaunchDeepLink)
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16859 */;
 import Constants_mod from "Constants" /* 6083 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16865 */;
+import CONTEXT_MENU_ICON_NAMES from "CONTEXT_MENU_ICON_NAMES" /* 16866 */;
 import size from "module_2" /* 2 */;
 
 let RPCCommands;

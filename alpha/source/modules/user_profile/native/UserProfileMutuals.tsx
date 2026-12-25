@@ -1,10 +1,10 @@
-// Module ID: 16433
-// Function ID: 16434
+// Module ID: 16434
+// Function ID: 16435
 // Name: UserProfileMutuals
-// Dependencies: [19, 17, 8981, 7887, 21, 5398, 9095, 12326, 12325, 5834, 14061, 2128, 5977, 9206, 7031, 15996, 1189, 5925, 12327, 14068, 6873, 12328, 2]
+// Dependencies: [19, 17, 8981, 7887, 21, 5398, 9095, 12326, 12325, 5834, 14061, 2128, 5977, 9206, 7031, 15997, 1189, 5925, 12327, 14068, 6873, 12328, 2]
 // Exports: default
 
-// Module 16433 (UserProfileMutuals)
+// Module 16434 (UserProfileMutuals)
 import react_native from "react-native" /* 17 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
@@ -98,7 +98,7 @@ export default function UserProfileMutuals(user) {
               return closure_1_6(Avatar, obj, user.id);
             })
       };
-      const AvatarPile = tmp2(15996).AvatarPile;
+      const AvatarPile = tmp2(15997).AvatarPile;
       items = [closure_6(AvatarPile, obj4), ];
       const obj5 = { variant, color, children: guildId(12327)(mutualFriends.length) };
       const Text = tmp2(5925).Text;

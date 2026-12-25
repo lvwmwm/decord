@@ -1,11 +1,11 @@
-// Module ID: 20597
-// Function ID: 20598
+// Module ID: 20598
+// Function ID: 20599
 // Name: useSoundboardCoachmark
-// Dependencies: [32, 19, 5250, 2140, 5594, 5595, 19281, 504, 14886, 20463, 9113, 5234, 9916, 20482, 2]
+// Dependencies: [32, 19, 5250, 2140, 5594, 5595, 19282, 504, 14886, 20464, 9113, 5234, 9916, 20483, 2]
 // Exports: default
 
-// Module 20597 (useSoundboardCoachmark)
-import useControlsLockDefault from "useControlsLock" /* 20482 */;
+// Module 20598 (useSoundboardCoachmark)
+import useControlsLockDefault from "useControlsLock" /* 20483 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
@@ -67,9 +67,9 @@ export default function useSoundboardCoachmark(arg0, selectedIndex) {
   const items4 = [tmp5];
   const tmpResult = tmp(504);
   const stateFromStores4 = tmpResult.useStateFromStores(items4, () => ChannelStore.getChannel(closure_0));
-  const tmpResult5 = tmp(20463);
+  const tmpResult5 = tmp(20464);
   const stageCTAProps = tmpResult5.useStageCTAProps(stateFromStores4);
-  const tmpResult6 = tmp(20463);
+  const tmpResult6 = tmp(20464);
   const floatingCTAProps = tmpResult6.useFloatingCTAProps(stateFromStores4);
   const tmpResult7 = tmp(9113);
   if (enabled) {

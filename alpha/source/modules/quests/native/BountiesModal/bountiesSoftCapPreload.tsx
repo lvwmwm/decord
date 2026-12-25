@@ -1,9 +1,9 @@
-// Module ID: 17583
-// Function ID: 17584
+// Module ID: 17584
+// Function ID: 17585
 // Name: bountiesSoftCapPreload
 // Dependencies: [2]
 
-// Module 17583 (bountiesSoftCapPreload)
+// Module 17584 (bountiesSoftCapPreload)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/quests/native/BountiesModal/bountiesSoftCapPreload.tsx");

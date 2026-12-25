@@ -11,7 +11,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-const f102529 = () => {
+const f102543 = () => {
   let copy = null;
   if (null != id) {
     copy = ConjureManagedCopyStore.getCopy(tmp);
@@ -26,23 +26,35 @@ export default function useConjureManagedCopy(arg0) {
   const items = [ConjureManagedCopyStore];
   const items1 = [arg0];
   const obj = require("get initialized");
-  return obj.useStateFromStores(items, f102529, items1);
+  return obj.useStateFromStores(items, f102543, items1);
 };
 export function useIsConjureManagedCopy(id) {
   _require = id;
   const items = [ConjureManagedCopyStore];
   const items1 = [id];
   const obj = require("get initialized");
-  return null != obj.useStateFromStores(items, f102529, items1);
+  return null != obj.useStateFromStores(items, f102543, items1);
 }
 export function useConjureCopyLastSync(projectId) {
+  let items2;
+  let items3;
+  let items4;
+  let items5;
+  let obj3;
+  let obj4;
   _require = projectId;
   const items = [ConjureManagedCopyStore];
   const items1 = [projectId];
   const obj = require("get initialized");
   const stateFromStores = obj.useStateFromStores(items, () => ConjureManagedCopyStore.getLastSync(projectId), items1);
+  const obj2 = { lastSync: stateFromStores, checking: obj3.useStateFromStores(items2, () => ConjureManagedCopyStore.isCheckingSync(projectId), items3), manualCheckedAtMs: obj4.useStateFromStores(items4, () => ConjureManagedCopyStore.getManualCheckedAtMs(projectId), items5), manualPublish: tmp3 };
+  items2 = [ConjureManagedCopyStore];
+  items3 = [projectId];
+  items4 = [ConjureManagedCopyStore];
+  items5 = [projectId];
+  obj3 = require("get initialized");
   let status;
-  const obj2 = { lastSync: stateFromStores, manualPublish: tmp3 };
+  obj4 = require("get initialized");
   if (stateFromStores != null) {
     status = stateFromStores.status;
   }

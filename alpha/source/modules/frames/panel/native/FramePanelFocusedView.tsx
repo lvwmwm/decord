@@ -1,15 +1,15 @@
-// Module ID: 20454
-// Function ID: 20455
+// Module ID: 20455
+// Function ID: 20456
 // Name: FramePanelFocusedView
-// Dependencies: [19, 5579, 5580, 5582, 21, 504, 20451, 1503, 1637, 20435, 10109, 20455, 19922, 12849, 12853, 2]
+// Dependencies: [19, 5579, 5580, 5582, 21, 504, 20452, 1503, 1637, 20436, 10109, 20456, 19923, 12849, 12853, 2]
 
-// Module 20454 (FramePanelFocusedView)
+// Module 20455 (FramePanelFocusedView)
 import Fragment from "Fragment" /* 21 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 10109 */;
 import FrameRenderTargetDefault from "FrameRenderTarget" /* 12849 */;
-import ConjureFrameUpdateBarDefault from "ConjureFrameUpdateBar" /* 19922 */;
-import ActivityPanelFocusedView from "ActivityPanelFocusedView" /* 20435 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 20451 */;
+import ConjureFrameUpdateBarDefault from "ConjureFrameUpdateBar" /* 19923 */;
+import ActivityPanelFocusedView from "ActivityPanelFocusedView" /* 20436 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 20452 */;
 import react from "react" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import FramesConstants from "FramesConstants" /* 5580 */;

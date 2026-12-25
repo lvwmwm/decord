@@ -144,9 +144,9 @@ obj = function _onCreateServer() {
           }
           c3 = 3;
           return { value: "JSON", done: null };
-        } catch (tmp10) {
+        } catch (tmp7) {
           c3 = 3;
-          throw tmp10;
+          throw tmp7;
         }
       }
     })();

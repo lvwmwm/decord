@@ -1,17 +1,17 @@
-// Module ID: 15745
-// Function ID: 15746
+// Module ID: 15746
+// Function ID: 15747
 // Name: useSteamContactSync
-// Dependencies: [5, 32, 19, 17, 502, 7641, 5340, 1071, 3, 504, 15744, 559, 15702, 15703, 7857, 1289, 6145, 1384, 7858, 8196, 2]
+// Dependencies: [5, 32, 19, 17, 502, 7641, 5340, 1071, 3, 504, 15745, 559, 15703, 15704, 7857, 1289, 6145, 1384, 7858, 8196, 2]
 // Exports: default
 
-// Module 15745 (useSteamContactSync)
+// Module 15746 (useSteamContactSync)
 import LoggerDefault from "Logger" /* 3 */;
 import react_native from "react-native" /* 17 */;
 import BackoffDefault from "Backoff" /* 559 */;
 import BrowserManager from "BrowserManager" /* 6145 */;
-import SteamContactSyncConnection from "SteamContactSyncConnection" /* 15702 */;
-import SteamContactSyncSettings from "SteamContactSyncSettings" /* 15703 */;
-import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15744 */;
+import SteamContactSyncConnection from "SteamContactSyncConnection" /* 15703 */;
+import SteamContactSyncSettings from "SteamContactSyncSettings" /* 15704 */;
+import SteamContactSyncUtils from "SteamContactSyncUtils" /* 15745 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
@@ -26,10 +26,10 @@ let c13, c7, c8, closure_1, closure_2, closure_4, closure_6, constants, set, set
 let c10;
 let closure_12;
 let unpackModuleId;
-const f112206 = (type) => type.type === constants.STEAM && !type.revoked;
+const f112237 = (type) => type.type === constants.STEAM && !type.revoked;
 function getSteamConnection() {
   const accounts = ConnectedAccountsStore.getAccounts();
-  return accounts.find(f112206);
+  return accounts.find(f112237);
 }
 const AppState = react_native.AppState;
 ({ PlatformTypes: c10, RelationshipTypes: unpackModuleId, WebBrowserType: closure_12 } = Constants);
@@ -1278,7 +1278,7 @@ export default function useSteamContactSync(current) {
             };
             c7 = 1;
             c8 = 1;
-            return { value: "formatToPlainString", done: null };
+            return { value: "formatToPlainString", done: true };
           }
         } else if (1 === tmp4) {
           if (arg0 === 1) {
@@ -2084,7 +2084,7 @@ export default function useSteamContactSync(current) {
                       callback12();
                     } else {
                       const accounts = ConnectedAccountsStore.getAccounts();
-                      if (null != accounts.find(f112206)) {
+                      if (null != accounts.find(f112237)) {
                         callback21();
                       } else {
                         callback12();

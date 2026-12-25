@@ -1,10 +1,10 @@
-// Module ID: 21510
-// Function ID: 21511
+// Module ID: 21511
+// Function ID: 21512
 // Name: executeHeadlessTask
-// Dependencies: [5, 17, 502, 20639, 1071, 3, 1245, 11516, 15, 9, 16056, 1259, 1267, 20741, 5246, 2]
+// Dependencies: [5, 17, 502, 20640, 1071, 3, 1245, 11516, 15, 9, 16057, 1259, 1267, 20742, 5246, 2]
 // Exports: default
 
-// Module 21510 (executeHeadlessTask)
+// Module 21511 (executeHeadlessTask)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import fast_connect from "fast_connect" /* 15 */;
@@ -13,10 +13,10 @@ import Constants from "Constants" /* 1071 */;
 import SentryUtilsDefault from "SentryUtils" /* 1245 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import RequestGatewaySocketAll from "RequestGatewaySocket" /* 11516 */;
-import PauseGatewaySocketAll from "PauseGatewaySocket" /* 16056 */;
+import PauseGatewaySocketAll from "PauseGatewaySocket" /* 16057 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
-import NativeAppStartup from "NativeAppStartup" /* 20639 */;
+import NativeAppStartup from "NativeAppStartup" /* 20640 */;
 import size from "module_2" /* 2 */;
 
 let closure_10, closure_7, closure_8, duration_ms, value2;

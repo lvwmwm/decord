@@ -1,9 +1,9 @@
-// Module ID: 18352
-// Function ID: 18353
+// Module ID: 18353
+// Function ID: 18354
 // Name: OrbOnboardingPill
 // Dependencies: [19, 17, 21, 8959, 5925, 1114, 5398, 575, 2]
 
-// Module 18352 (OrbOnboardingPill)
+// Module 18353 (OrbOnboardingPill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;

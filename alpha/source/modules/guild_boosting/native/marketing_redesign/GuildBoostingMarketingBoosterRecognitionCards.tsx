@@ -1,10 +1,10 @@
-// Module ID: 15605
-// Function ID: 15606
+// Module ID: 15606
+// Function ID: 15607
 // Name: GuildBoostingMarketingBoosterRecognitionCards
-// Dependencies: [19, 17, 21, 5398, 575, 5925, 1114, 15606, 10343, 15607, 14597, 15608, 9431, 15609, 8977, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5925, 1114, 15607, 10343, 15608, 14597, 15609, 9431, 15610, 8977, 2]
 // Exports: default
 
-// Module 15605 (GuildBoostingMarketingBoosterRecognitionCards)
+// Module 15606 (GuildBoostingMarketingBoosterRecognitionCards)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -13,10 +13,10 @@ import HeartIcon from "HeartIcon" /* 8977 */;
 import ShieldUserIcon from "ShieldUserIcon" /* 9431 */;
 import BoostGemIcon from "BoostGemIcon" /* 10343 */;
 import BoostTier3Icon from "BoostTier3Icon" /* 14597 */;
-import AssetRegistryDefault from "AssetRegistry" /* 15606 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 15607 */;
-import AssetRegistryDefault3 from "AssetRegistry" /* 15608 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 15609 */;
+import AssetRegistryDefault from "AssetRegistry" /* 15607 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 15608 */;
+import AssetRegistryDefault3 from "AssetRegistry" /* 15609 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 15610 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

@@ -1,9 +1,9 @@
-// Module ID: 18464
-// Function ID: 18465
+// Module ID: 18465
+// Function ID: 18466
 // Name: DesignSystemsNavigatorSetting
-// Dependencies: [8660, 1071, 12313, 18465, 2]
+// Dependencies: [8660, 1071, 12313, 18466, 2]
 
-// Module 18464 (DesignSystemsNavigatorSetting)
+// Module 18465 (DesignSystemsNavigatorSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;

@@ -14,7 +14,7 @@ import size from "module_2" /* 2 */;
 
 let closure_3 = ["_state", "_version"];
 const Store = Store2.Store;
-let closure_6 = { _state: "t", _version: "formatToPlainString" };
+let closure_6 = { _state: "paddingBottom", _version: "color" };
 let c7 = null;
 const logger = new logger_Logger.Logger("PersistedStore");
 let c9 = false;
@@ -276,7 +276,7 @@ class PersistedStore extends Store {
       if (PersistedStore.shouldClear(c7, EmojiStore)) {
         const Storage2 = Storage3.Storage;
         Storage2.remove(EmojiStore);
-        return { state: "formatToPlainString", requiresPersist: null };
+        return { state: "formatToPlainString", requiresPersist: true };
       }
     }
     let value = null;

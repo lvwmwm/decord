@@ -1,106 +1,88 @@
 // Module ID: 16524
 // Function ID: 16525
-// Dependencies: [16497, 16501, 16496]
+// Dependencies: [16520, 16521, 16518, 16522, 16519, 16523]
 
 // Module 16524
-import _mod16496 from "module_16496" /* 16496 */;
-import _mod16497 from "module_16497" /* 16497 */;
+import _mod16518 from "module_16518" /* 16518 */;
+import _mod16519 from "module_16519" /* 16519 */;
+import _mod16520 from "module_16520" /* 16520 */;
+import _mod16521 from "module_16521" /* 16521 */;
+import _mod16522 from "module_16522" /* 16522 */;
+import _mod16523 from "module_16523" /* 16523 */;
 
 
-export default (num, arg1) => {
-  if (num instanceof _mod16497) {
-    return num;
-  } else {
-    let StringResult = num;
-    if (typeof num === "number") {
-      const _String = String;
-      StringResult = String(num);
+export default function(version, arg1, version2, arg3) {
+  let tmp13;
+  let tmp13Result;
+  switch (arg1) {
+    case "===":
+    {
+      let version3 = version;
+      if (typeof version === "object") {
+        version3 = version.version;
+      }
+      let version4 = version2;
+      if (typeof version2 === "object") {
+        version4 = version2.version;
+      }
+      return version3 === version4;
     }
-    if (typeof StringResult !== "string") {
-      return null;
-    } else {
-      let match3;
-      const tmp3 = arg1 || {};
-      if (tmp3.rtl) {
-        let obj;
-        const includePrerelease2 = tmp3.includePrerelease;
-        const safeRe2 = tmp(16501).safeRe;
-        const t2 = tmp(16501).t;
-        if (includePrerelease2) {
-          obj = safeRe2[t2.COERCERTLFULL];
-        } else {
-          obj = safeRe2[t2.COERCERTL];
-        }
-        let match1 = obj.exec(StringResult);
-        let tmp7 = null;
-        let tmp9 = null;
-        if (match1) {
-          while (true) {
-            let tmp11 = tmp7;
-            let tmp12 = tmp7 && match1.index + match1[0].length === tmp11.index + tmp11[0].length;
-            if (!tmp12) {
-              tmp11 = match1;
-            }
-            obj.lastIndex = match1.index + match1[1].length + match1[2].length;
-            let match2 = obj.exec(StringResult);
-            tmp9 = tmp11;
-            if (!match2) {
-              break;
-            } else {
-              match1 = match2;
-              tmp7 = tmp11;
-              if (!tmp7) {
-                continue;
-              } else {
-                match1 = match2;
-                tmp7 = tmp11;
-                tmp9 = tmp11;
-                if (tmp11.index + tmp11[0].length === StringResult.length) {
-                  break;
-                }
-              }
-              continue;
-            }
-          }
-        }
-        obj.lastIndex = -1;
-        match3 = tmp9;
-      } else {
-        let tmp4;
-        const match = StringResult.match;
-        const includePrerelease = tmp3.includePrerelease;
-        const safeRe = tmp(16501).safeRe;
-        const t = tmp(16501).t;
-        if (includePrerelease) {
-          tmp4 = safeRe[t.COERCEFULL];
-        } else {
-          tmp4 = safeRe[t.COERCE];
-        }
-        match3 = match(tmp4);
+    case "!==":
+    {
+      if (typeof version === "object") {
+        const versionValue = version.version;
       }
-      if (null === match3) {
-        return null;
-      } else {
-        let str2 = "";
-        if (tmp3.includePrerelease) {
-          str2 = "";
-          if (match3[5]) {
-            const _HermesInternal = HermesInternal;
-            str2 = "-" + match3[5];
-          }
-        }
-        let str4 = "";
-        if (tmp3.includePrerelease) {
-          str4 = "";
-          if (match3[6]) {
-            const _HermesInternal2 = HermesInternal;
-            str4 = "+" + match3[6];
-          }
-        }
-        const _HermesInternal3 = HermesInternal;
-        const tmp21 = _mod16496;
-        return tmp21("" + match3[2] + "." + match3[3] || "0" + "." + match3[4] || "0" + str2 + str4, tmp3);
+      if (typeof version2 === "object") {
+        version2 = version2.version;
       }
+      return version !== version2;
+    }
+    case "":
+    {
+      tmp13 = _mod16520;
+      tmp13Result = tmp13(version, version2, arg3);
+      return tmp13Result;
+    }
+    case "=":
+    {
+      tmp13 = _mod16520;
+      tmp13Result = tmp13(version, version2, arg3);
+      return tmp13Result;
+    }
+    case "==":
+    {
+      tmp13 = _mod16520;
+      tmp13Result = tmp13(version, version2, arg3);
+      return tmp13Result;
+    }
+    case "!=":
+    {
+      return _mod16521(version, version2, arg3);
+    }
+    case ">":
+    {
+      return _mod16518(version, version2, arg3);
+    }
+    case ">=":
+    {
+      return _mod16522(version, version2, arg3);
+    }
+    case "<":
+    {
+      return _mod16519(version, version2, arg3);
+    }
+    case "<=":
+    {
+      return _mod16523(version, version2, arg3);
+    }
+    default:
+    {
+      const _TypeError = TypeError;
+      const _HermesInternal = HermesInternal;
+      const self = this;
+      const self2 = this;
+      const typeError = new TypeError("Invalid operator: " + arg1);
+      throw typeError;
     }
   }
 };

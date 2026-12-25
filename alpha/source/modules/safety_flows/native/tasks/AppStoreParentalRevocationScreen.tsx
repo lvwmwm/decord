@@ -1,10 +1,10 @@
-// Module ID: 21458
-// Function ID: 21459
+// Module ID: 21459
+// Function ID: 21460
 // Name: AppStoreParentalRevocationScreen
-// Dependencies: [19, 17, 21, 5398, 575, 6113, 8217, 8219, 5924, 5925, 1114, 3363, 12793, 21443, 14305, 12978, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 6113, 8217, 8219, 5924, 5925, 1114, 3363, 12793, 21444, 14305, 12978, 2]
 // Exports: default
 
-// Module 21458 (AppStoreParentalRevocationScreen)
+// Module 21459 (AppStoreParentalRevocationScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -17,7 +17,7 @@ import ModalContent2 from "ModalContent" /* 8219 */;
 import ModalFooter2 from "ModalFooter" /* 12793 */;
 import LinkExternalSmallIcon2 from "LinkExternalSmallIcon" /* 12978 */;
 import ModalActionButton2 from "ModalActionButton" /* 14305 */;
-import LogOutDisclaimerDefault from "LogOutDisclaimer" /* 21443 */;
+import LogOutDisclaimerDefault from "LogOutDisclaimer" /* 21444 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

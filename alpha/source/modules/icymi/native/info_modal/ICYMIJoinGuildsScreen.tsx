@@ -1,10 +1,10 @@
-// Module ID: 19389
-// Function ID: 19390
+// Module ID: 19390
+// Function ID: 19391
 // Name: ICYMIJoinGuildsScreen
-// Dependencies: [5, 32, 19, 17, 5399, 5262, 19388, 1071, 21, 19359, 575, 6873, 10998, 1662, 5951, 7591, 504, 1419, 9033, 6121, 7031, 5925, 5939, 7850, 1114, 1637, 16826, 9189, 6116, 5973, 19374, 7792, 2]
+// Dependencies: [5, 32, 19, 17, 5399, 5262, 19389, 1071, 21, 19360, 575, 6873, 10998, 1662, 5951, 7591, 504, 1419, 9033, 6121, 7031, 5925, 5939, 7850, 1114, 1637, 16827, 9189, 6116, 5973, 19375, 7792, 2]
 // Exports: default
 
-// Module 19389 (ICYMIJoinGuildsScreen)
+// Module 19390 (ICYMIJoinGuildsScreen)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
@@ -12,17 +12,17 @@ import GuildIcon from "GuildIcon" /* 6873 */;
 import ClipViewDefault from "ClipView" /* 9033 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9189 */;
 import ServerIcon2 from "ServerIcon" /* 10998 */;
-import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16826 */;
-import ICYMIInfoModalTypes from "ICYMIInfoModalTypes" /* 19374 */;
+import ICYMIAnalytics2 from "ICYMIAnalytics" /* 16827 */;
+import ICYMIInfoModalTypes from "ICYMIInfoModalTypes" /* 19375 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import ICYMIPopularGuildsStore from "ICYMIPopularGuildsStore" /* 19388 */;
+import ICYMIPopularGuildsStore from "ICYMIPopularGuildsStore" /* 19389 */;
 import Fragment from "Fragment" /* 21 */;
-import createICYMIStyles from "createICYMIStyles" /* 19359 */;
+import createICYMIStyles from "createICYMIStyles" /* 19360 */;
 import size_mod from "module_2" /* 2 */;
 
 const GuildIconDefault = GuildIcon;

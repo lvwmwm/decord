@@ -1,10 +1,10 @@
-// Module ID: 20580
-// Function ID: 20581
+// Module ID: 20581
+// Function ID: 20582
 // Name: getConsoleColor
 // Dependencies: [1071, 575, 2]
 // Exports: default
 
-// Module 20580 (getConsoleColor)
+// Module 20581 (getConsoleColor)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;

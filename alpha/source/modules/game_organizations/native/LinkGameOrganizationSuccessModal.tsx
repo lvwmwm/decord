@@ -1,10 +1,10 @@
-// Module ID: 21152
-// Function ID: 21153
+// Module ID: 21153
+// Function ID: 21154
 // Name: LinkGameOrganizationSuccessModal
-// Dependencies: [19, 5262, 21129, 21, 5973, 504, 8217, 8219, 5924, 575, 12827, 7844, 6873, 21134, 1114, 2771, 12793, 5939, 7534, 7050, 12629, 2]
+// Dependencies: [19, 5262, 21130, 21, 5973, 504, 8217, 8219, 5924, 575, 12827, 7844, 6873, 21135, 1114, 2771, 12793, 5939, 7534, 7050, 12629, 2]
 // Exports: default
 
-// Module 21152 (LinkGameOrganizationSuccessModal)
+// Module 21153 (LinkGameOrganizationSuccessModal)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef2771 from "module_2771" /* 2771 */;
@@ -16,8 +16,8 @@ import GameIcon from "GameIcon" /* 7844 */;
 import ModalScreen2 from "ModalScreen" /* 8217 */;
 import ModalContent2 from "ModalContent" /* 8219 */;
 import GameOrganizationLinkGraphicDefault from "GameOrganizationLinkGraphic" /* 12827 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21129 */;
-import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 21134 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21130 */;
+import LinkGameOrganizationStepHeaderDefault from "LinkGameOrganizationStepHeader" /* 21135 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import Fragment from "Fragment" /* 21 */;

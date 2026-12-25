@@ -1,10 +1,10 @@
-// Module ID: 15919
-// Function ID: 15920
+// Module ID: 15920
+// Function ID: 15921
 // Name: GuildProgressBar
 // Dependencies: [19, 17, 21, 5398, 13919, 575, 1662, 5951, 6861, 2]
 // Exports: default
 
-// Module 15919 (GuildProgressBar)
+// Module 15920 (GuildProgressBar)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

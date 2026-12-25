@@ -1,8 +1,8 @@
-// Module ID: 21186
-// Function ID: 21187
+// Module ID: 21187
+// Function ID: 21188
 // Dependencies: [2]
 
-// Module 21186
+// Module 21187
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/images/native/illustrations/intro_header_darker-2x.png.js");

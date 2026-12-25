@@ -661,7 +661,7 @@ obj = function _restoreDatabaseToTimestamp() {
     let c5 = 0;
     let c6 = 0;
     return (async (arg0, value, arg2) => {
-      let obj3;
+      let obj5;
       let obj6;
       if (c6 === 2) {
         c6 = 3;
@@ -687,12 +687,12 @@ obj = function _restoreDatabaseToTimestamp() {
             } else {
               closure_4 = settleDatabaseRestore;
               closure_3 = closure_0;
-              const obj5 = { method: "POST", json: obj6 };
+              const obj4 = { method: "POST", json: obj5 };
               c5 = 1;
               c6 = 1;
-              obj6 = { environment, timestampMs };
-              const obj7 = { value: obj3.fetchConjureWorker(closure_0, "/agent/database/restore", obj5), done: false };
-              obj3 = conjureWorkerFetch;
+              obj5 = { environment, timestampMs };
+              const obj7 = { value: obj6.fetchConjureWorker(closure_0, "/agent/database/restore", obj4), done: false };
+              obj6 = conjureWorkerFetch;
               return obj7;
             }
           } else if (arg0 === 1) {
@@ -706,9 +706,9 @@ obj = function _restoreDatabaseToTimestamp() {
             obj = { value: closure_4(closure_3, value), done: true };
             return obj;
           }
-        } catch (tmp12) {
+        } catch (tmp6) {
           c6 = 3;
-          throw tmp12;
+          throw tmp6;
         }
       }
     })();

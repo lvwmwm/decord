@@ -1,10 +1,10 @@
-// Module ID: 19512
-// Function ID: 19513
+// Module ID: 19513
+// Function ID: 19514
 // Name: conjureStandaloneScenes
 // Dependencies: [1071, 5256, 5543, 5544, 11268, 11269, 2]
 // Exports: projectOpener, pushServerProjectScreen, takeServerProjectEntryPoint
 
-// Module 19512 (conjureStandaloneScenes)
+// Module 19513 (conjureStandaloneScenes)
 import Constants from "Constants" /* 1071 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;

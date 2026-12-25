@@ -1,10 +1,10 @@
-// Module ID: 15679
-// Function ID: 15680
+// Module ID: 15680
+// Function ID: 15681
 // Name: AddFriendModal
-// Dependencies: [32, 19, 17, 1392, 1071, 14128, 21, 5398, 6010, 575, 14130, 5934, 1259, 1383, 1512, 5973, 5598, 1114, 9211, 8095, 15680, 7050, 5925, 15681, 15682, 1637, 7534, 2]
+// Dependencies: [32, 19, 17, 1392, 1071, 14128, 21, 5398, 6010, 575, 14130, 5934, 1259, 1383, 1512, 5973, 5598, 1114, 9211, 8095, 15681, 7050, 5925, 15682, 15683, 1637, 7534, 2]
 // Exports: default
 
-// Module 15679 (AddFriendModal)
+// Module 15680 (AddFriendModal)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

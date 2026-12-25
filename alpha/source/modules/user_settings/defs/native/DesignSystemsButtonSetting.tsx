@@ -1,9 +1,9 @@
-// Module ID: 18422
-// Function ID: 18423
+// Module ID: 18423
+// Function ID: 18424
 // Name: DesignSystemsButtonSetting
-// Dependencies: [8660, 1071, 12313, 18423, 2]
+// Dependencies: [8660, 1071, 12313, 18424, 2]
 
-// Module 18422 (DesignSystemsButtonSetting)
+// Module 18423 (DesignSystemsButtonSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;

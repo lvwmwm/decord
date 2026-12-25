@@ -1,10 +1,10 @@
-// Module ID: 20826
-// Function ID: 20827
+// Module ID: 20827
+// Function ID: 20828
 // Name: ParentalConsentWarningModal
-// Dependencies: [19, 17, 8518, 8519, 1071, 5245, 21, 5234, 8521, 5544, 8443, 5976, 5398, 575, 1637, 1114, 2935, 1259, 572, 5235, 5834, 5973, 20827, 2128, 7818, 5924, 20828, 5925, 5939, 2]
+// Dependencies: [19, 17, 8518, 8519, 1071, 5245, 21, 5234, 8521, 5544, 8443, 5976, 5398, 575, 1637, 1114, 2935, 1259, 572, 5235, 5834, 5973, 20828, 2128, 7818, 5924, 20829, 5925, 5939, 2]
 // Exports: default
 
-// Module 20826 (ParentalConsentWarningModal)
+// Module 20827 (ParentalConsentWarningModal)
 import react_native from "react-native" /* 17 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import nativeDefault from "native" /* 575 */;
@@ -137,7 +137,7 @@ export default function ParentalConsentWarningModal(daysRemaining) {
       });
     } else {
       const tmp2Result4 = ModalActionCreatorsDefault;
-      tmp2Result4.pushLazy(asyncRequire(20827, tmp3.paths));
+      tmp2Result4.pushLazy(asyncRequire(20828, tmp3.paths));
     }
   }, items2);
   const intl = daysRemaining(callback[15]).intl;

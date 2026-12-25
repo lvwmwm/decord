@@ -1,10 +1,10 @@
-// Module ID: 19569
-// Function ID: 19570
+// Module ID: 19570
+// Function ID: 19571
 // Name: ConjurePublishReviewDetails
-// Dependencies: [19, 17, 21, 9786, 6991, 5398, 575, 6116, 11142, 19570, 19571, 1114, 4499, 11335, 12856, 19572, 6995, 12857, 19573, 12976, 11144, 7135, 5553, 7620, 6121, 5925, 19574, 7038, 2]
+// Dependencies: [19, 17, 21, 9786, 6991, 5398, 575, 6116, 11142, 19571, 19572, 1114, 4499, 11335, 12856, 19573, 6995, 12857, 19574, 12976, 11144, 7135, 5553, 7620, 6121, 5925, 19575, 7038, 2]
 // Exports: default
 
-// Module 19569 (ConjurePublishReviewDetails)
+// Module 19570 (ConjurePublishReviewDetails)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -17,10 +17,10 @@ import ConjureManagedCopyStatusDefault from "ConjureManagedCopyStatus" /* 11142 
 import ShieldIcon from "ShieldIcon" /* 11335 */;
 import conjurePublishReview from "conjurePublishReview" /* 12856 */;
 import conjurePublishIncludeIcons from "conjurePublishIncludeIcons" /* 12857 */;
-import ConjureAddToServerProfileDefault from "ConjureAddToServerProfile" /* 19570 */;
-import ConjureAddToServerIncludesDefault from "ConjureAddToServerIncludes" /* 19571 */;
-import ConjurePublishRemixRowDefault from "ConjurePublishRemixRow" /* 19572 */;
-import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19573 */;
+import ConjureAddToServerProfileDefault from "ConjureAddToServerProfile" /* 19571 */;
+import ConjureAddToServerIncludesDefault from "ConjureAddToServerIncludes" /* 19572 */;
+import ConjurePublishRemixRowDefault from "ConjurePublishRemixRow" /* 19573 */;
+import ConjurePrivateAppChannelCheckboxDefault from "ConjurePrivateAppChannelCheckbox" /* 19574 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

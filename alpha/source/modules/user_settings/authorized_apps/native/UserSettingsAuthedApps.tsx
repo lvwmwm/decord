@@ -1,10 +1,10 @@
-// Module ID: 17476
-// Function ID: 17477
+// Module ID: 17477
+// Function ID: 17478
 // Name: UserSettingsAuthedApps
 // Dependencies: [19, 17, 7774, 1071, 21, 5398, 575, 8079, 9421, 15543, 6138, 504, 1510, 7842, 5925, 1114, 1509, 7022, 9412, 7526, 7530, 2]
 // Exports: AuthorizedAppRow, AuthorizedAppsEmpty, AuthorizedAppsHeader, DisclosureIcon, useAuthorizedApps
 
-// Module 17476 (UserSettingsAuthedApps)
+// Module 17477 (UserSettingsAuthedApps)
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;

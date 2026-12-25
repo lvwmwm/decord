@@ -1,10 +1,10 @@
-// Module ID: 16330
-// Function ID: 16331
+// Module ID: 16331
+// Function ID: 16332
 // Name: UserProfileGameFriendActionSheet
-// Dependencies: [5, 32, 19, 17, 5340, 1071, 21, 5398, 575, 14072, 7878, 7106, 1189, 5925, 16331, 7840, 6021, 8196, 6115, 5834, 7876, 7817, 1114, 2]
+// Dependencies: [5, 32, 19, 17, 5340, 1071, 21, 5398, 575, 14072, 7878, 7106, 1189, 5925, 16332, 7840, 6021, 8196, 6115, 5834, 7876, 7817, 1114, 2]
 // Exports: default
 
-// Module 16330 (UserProfileGameFriendActionSheet)
+// Module 16331 (UserProfileGameFriendActionSheet)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;

@@ -1,10 +1,10 @@
-// Module ID: 19568
-// Function ID: 19569
+// Module ID: 19569
+// Function ID: 19570
 // Name: requestConjureAppCover
 // Dependencies: [8038, 1114, 4499, 2]
 // Exports: default
 
-// Module 19568 (requestConjureAppCover)
+// Module 19569 (requestConjureAppCover)
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8038 */;

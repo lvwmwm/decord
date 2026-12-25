@@ -1,17 +1,17 @@
-// Module ID: 19551
-// Function ID: 19552
+// Module ID: 19552
+// Function ID: 19553
 // Name: ConjurePublishHeaderButton
-// Dependencies: [19, 17, 5835, 21, 5398, 1383, 575, 19552, 19561, 19553, 19556, 504, 11074, 9068, 5945, 1114, 4499, 12856, 5939, 6867, 2]
+// Dependencies: [19, 17, 5835, 21, 5398, 1383, 575, 19553, 19562, 19554, 19557, 504, 11074, 9068, 5945, 1114, 4499, 12856, 5939, 6867, 2]
 // Exports: default
 
-// Module 19551 (ConjurePublishHeaderButton)
+// Module 19552 (ConjurePublishHeaderButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9068 */;
-import useConjureStartPublishDefault from "useConjureStartPublish" /* 19552 */;
+import useConjureStartPublishDefault from "useConjureStartPublish" /* 19553 */;
 import react from "react" /* 19 */;
 import ActionSheetStore from "ActionSheetStore" /* 5835 */;
 import createStyles from "createStyles" /* 5398 */;
@@ -51,11 +51,11 @@ export default function ConjurePublishHeaderButton(project) {
   ({ publish, state, text, hint } = button);
   ({ publishOptions, variant } = button);
   importDefault = useConjureStartPublishDefault(project.id, publish, publishOptions);
-  const obj = project(19561);
+  const obj = project(19562);
   const publishReviewStatus = obj.usePublishReviewStatus((arg0) => arg0[project.id]);
-  const obj2 = project(19553);
+  const obj2 = project(19554);
   const conjurePublishStarting = obj2.useConjurePublishStarting(project.id);
-  const obj3 = project(19556);
+  const obj3 = project(19557);
   const conjurePublishChanges = obj3.useConjurePublishChanges(project.id);
   const items = [ActionSheetStore];
   const obj4 = project(504);
@@ -83,7 +83,7 @@ export default function ConjurePublishHeaderButton(project) {
     }
     let listed = conjurePublishChanges.listed;
     if (listed) {
-      const tmp3Result = project(19561);
+      const tmp3Result = project(19562);
       listed = tmp3Result.hasReviewableChanges(conjurePublishChanges);
     }
     let tmp15 = "primary" === variant || listed;

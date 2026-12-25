@@ -1,18 +1,18 @@
-// Module ID: 17374
-// Function ID: 17375
+// Module ID: 17375
+// Function ID: 17376
 // Name: UseDataToCustomizeDiscordSetting
-// Dependencies: [6076, 8660, 1071, 17334, 504, 5832, 1114, 5957, 17372, 17373, 12313, 2]
+// Dependencies: [6076, 8660, 1071, 17335, 504, 5832, 1114, 5957, 17373, 17374, 12313, 2]
 
-// Module 17374 (UseDataToCustomizeDiscordSetting)
+// Module 17375 (UseDataToCustomizeDiscordSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl5 from "intl" /* 1114 */;
 import AlertActionCreatorsDefault from "AlertActionCreators" /* 5832 */;
 import AlertDefault from "Alert" /* 5957 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
-import useParentalControlSettings from "useParentalControlSettings" /* 17334 */;
-import ConsentActionCreators from "ConsentActionCreators" /* 17372 */;
-import showDataPrivacyRateLimitAlert from "showDataPrivacyRateLimitAlert" /* 17373 */;
+import useParentalControlSettings from "useParentalControlSettings" /* 17335 */;
+import ConsentActionCreators from "ConsentActionCreators" /* 17373 */;
+import showDataPrivacyRateLimitAlert from "showDataPrivacyRateLimitAlert" /* 17374 */;
 import ConsentStore from "ConsentStore" /* 6076 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;

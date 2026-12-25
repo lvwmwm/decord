@@ -1,10 +1,10 @@
-// Module ID: 19572
-// Function ID: 19573
+// Module ID: 19573
+// Function ID: 19574
 // Name: ConjurePublishRemixRow
 // Dependencies: [19, 21, 7113, 7879, 1114, 4499, 2]
 // Exports: default
 
-// Module 19572 (ConjurePublishRemixRow)
+// Module 19573 (ConjurePublishRemixRow)
 import Fragment from "Fragment" /* 21 */;
 import intl3 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;

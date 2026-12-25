@@ -1,10 +1,10 @@
-// Module ID: 20718
-// Function ID: 20719
+// Module ID: 20719
+// Function ID: 20720
 // Name: DeclarativeSystemNotifPermissionManager
-// Dependencies: [18660, 7785, 2]
+// Dependencies: [18661, 7785, 2]
 
-// Module 20718 (DeclarativeSystemNotifPermissionManager)
-import DeclarativeSystemNotifPermissionActionCreators from "DeclarativeSystemNotifPermissionActionCreators" /* 18660 */;
+// Module 20719 (DeclarativeSystemNotifPermissionManager)
+import DeclarativeSystemNotifPermissionActionCreators from "DeclarativeSystemNotifPermissionActionCreators" /* 18661 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;
 

@@ -1,16 +1,16 @@
-// Module ID: 17526
-// Function ID: 17527
+// Module ID: 17527
+// Function ID: 17528
 // Name: OrbChallengeListItem
-// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 16179, 1114, 2503, 15010, 10059, 5939, 7888, 5925, 8959, 2]
+// Dependencies: [5, 32, 19, 17, 21, 5398, 575, 16180, 1114, 2503, 15010, 10059, 5939, 7888, 5925, 8959, 2]
 // Exports: OrbChallengeListItem
 
-// Module 17526 (OrbChallengeListItem)
+// Module 17527 (OrbChallengeListItem)
 import nativeDefault from "native" /* 575 */;
 import _modDef2503 from "module_2503" /* 2503 */;
 import OrbsIcon2 from "OrbsIcon" /* 8959 */;
 import _modDef10059 from "module_10059" /* 10059 */;
 import QuestDockRewardTileDefault from "QuestDockRewardTile" /* 15010 */;
-import OrbChallengeTypes from "OrbChallengeTypes" /* 16179 */;
+import OrbChallengeTypes from "OrbChallengeTypes" /* 16180 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

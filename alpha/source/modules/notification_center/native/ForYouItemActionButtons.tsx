@@ -1,10 +1,10 @@
-// Module ID: 19326
-// Function ID: 19327
+// Module ID: 19327
+// Function ID: 19328
 // Name: ForYouItemActionButtons
-// Dependencies: [5, 32, 19, 17, 5250, 1392, 1071, 21, 5398, 1109, 1662, 1715, 5951, 5924, 5939, 1114, 563, 8661, 18789, 6149, 6185, 10824, 9292, 8193, 8196, 6116, 12565, 1259, 2]
+// Dependencies: [5, 32, 19, 17, 5250, 1392, 1071, 21, 5398, 1109, 1662, 1715, 5951, 5924, 5939, 1114, 563, 8661, 18790, 6149, 6185, 10824, 9292, 8193, 8196, 6116, 12565, 1259, 2]
 // Exports: ForYouItemActionButtons, useItemActionButtonPropsV2
 
-// Module 19326 (ForYouItemActionButtons)
+// Module 19327 (ForYouItemActionButtons)
 import react_native from "react-native" /* 17 */;
 import intl20 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -19,7 +19,7 @@ import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8193 */;
 import RelationshipActionCreatorsDefault from "RelationshipActionCreators" /* 8196 */;
 import NotificationCenterItemsTypes from "NotificationCenterItemsTypes" /* 9292 */;
 import PeopleUtilsDefault from "PeopleUtils" /* 10824 */;
-import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18789 */;
+import AddFriendsScreenUtils from "AddFriendsScreenUtils" /* 18790 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;

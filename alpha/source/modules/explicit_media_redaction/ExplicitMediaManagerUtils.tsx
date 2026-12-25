@@ -1,10 +1,10 @@
-// Module ID: 20738
-// Function ID: 20739
+// Module ID: 20739
+// Function ID: 20740
 // Name: ExplicitMediaManagerUtils
 // Dependencies: [8456, 2]
 // Exports: hasAttachmentsEmbedsComponentsOrSnapshots, shouldJitterMessageScan
 
-// Module 20738 (ExplicitMediaManagerUtils)
+// Module 20739 (ExplicitMediaManagerUtils)
 import ThreadMembersStore from "ThreadMembersStore" /* 8456 */;
 import size from "module_2" /* 2 */;
 

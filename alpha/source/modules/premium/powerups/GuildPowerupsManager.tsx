@@ -1,15 +1,15 @@
-// Module ID: 20767
-// Function ID: 20768
+// Module ID: 20768
+// Function ID: 20769
 // Name: GuildPowerupsManager
-// Dependencies: [5262, 5330, 5767, 8699, 7785, 5270, 7943, 13955, 18908, 5816, 13936, 8692, 2]
+// Dependencies: [5262, 5330, 5767, 8699, 7785, 5270, 7943, 13955, 18909, 5816, 13936, 8692, 2]
 
-// Module 20767 (GuildPowerupsManager)
+// Module 20768 (GuildPowerupsManager)
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
 import shared_PlatformUtils from "shared/PlatformUtils" /* 5816 */;
 import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8692 */;
 import GuildPowerupsActionCreators from "GuildPowerupsActionCreators" /* 13936 */;
 import useHasAllocateBoostPermission from "useHasAllocateBoostPermission" /* 13955 */;
-import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18908 */;
+import useIsCurrentUserEligibleForPowerupUpsells from "useIsCurrentUserEligibleForPowerupUpsells" /* 18909 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import SelectedGuildStore from "SelectedGuildStore" /* 5767 */;

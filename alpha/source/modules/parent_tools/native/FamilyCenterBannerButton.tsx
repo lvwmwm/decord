@@ -1,10 +1,10 @@
-// Module ID: 17402
-// Function ID: 17403
+// Module ID: 17403
+// Function ID: 17404
 // Name: FamilyCenterBannerButton
-// Dependencies: [19, 17, 1392, 8518, 8519, 1071, 6747, 21, 5398, 575, 8517, 6115, 1114, 13083, 563, 15788, 1259, 15789, 5834, 17403, 2128, 5924, 5939, 12876, 2935, 17405, 5973, 1384, 13080, 1634, 6754, 15697, 2]
+// Dependencies: [19, 17, 1392, 8518, 8519, 1071, 6747, 21, 5398, 575, 8517, 6115, 1114, 13083, 563, 15789, 1259, 15790, 5834, 17404, 2128, 5924, 5939, 12876, 2935, 17406, 5973, 1384, 13080, 1634, 6754, 15698, 2]
 // Exports: FamilyCenterParentQRCodeButton, FamilyCenterTeenQRCodeButton
 
-// Module 17402 (FamilyCenterBannerButton)
+// Module 17403 (FamilyCenterBannerButton)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -16,8 +16,8 @@ import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6747 */;
 import useUserLinks from "useUserLinks" /* 8517 */;
-import shareGuardianConnectLink from "shareGuardianConnectLink" /* 15789 */;
-import QrCodeIcon from "QrCodeIcon" /* 17405 */;
+import shareGuardianConnectLink from "shareGuardianConnectLink" /* 15790 */;
+import QrCodeIcon from "QrCodeIcon" /* 17406 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
 import FamilyCenterStore from "FamilyCenterStore" /* 8518 */;
@@ -99,7 +99,7 @@ function FamilyCenterTeenQRCodeButtonInner() {
       obj.track(AnalyticEvents.FAMILY_CENTER_ACTION, obj2);
       const obj4 = { linkCode: tmp, expiresAt: stateFromStores2, onRefresh: getLinkCode2 };
       const obj3 = ActionSheetActionCreatorsDefault;
-      obj3.openLazy(asyncRequire(17403, dependencyMap.paths), metroImportDefault, obj4);
+      obj3.openLazy(asyncRequire(17404, dependencyMap.paths), metroImportDefault, obj4);
     }
   }, items4);
   const obj8 = { direction: "horizontal", spacing: getLinkCode2(stateFromStores[9]).space.PX_8, style: tmp.container, children: items5 };

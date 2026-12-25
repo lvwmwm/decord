@@ -1,10 +1,10 @@
-// Module ID: 16558
-// Function ID: 16559
+// Module ID: 16559
+// Function ID: 16560
 // Name: VoiceGatewayProtocolVersionExperiment
 // Dependencies: [1456, 2]
 // Exports: getVoiceGatewayProtocolVersion
 
-// Module 16558 (VoiceGatewayProtocolVersionExperiment)
+// Module 16559 (VoiceGatewayProtocolVersionExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

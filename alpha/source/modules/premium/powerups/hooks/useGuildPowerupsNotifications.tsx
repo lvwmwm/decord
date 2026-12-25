@@ -36,8 +36,8 @@ let closure_12;
 let closure_14;
 let map1;
 let unpackModuleId;
-const f108934 = () => notificationStateForGuild.getNotificationStateForGuild(closure_0);
-const f108935 = () => stateForGuild.getStateForGuild(closure_0);
+const f108963 = () => notificationStateForGuild.getNotificationStateForGuild(closure_0);
+const f108964 = () => stateForGuild.getStateForGuild(closure_0);
 function maybeGetPerkPurchaseablePopoutDCF(arg0, arg1, available) {
   let closure_0;
   function markAsDismissed(AUTO_DISMISS) {
@@ -164,7 +164,7 @@ function useGuildPowerupsNotificationIndicator(arg0, arg1, lastBoostCount) {
     let obj2;
     let obj5;
     if (null == closure_1) {
-      return { indicator: "formatToPlainString", showUnread: null };
+      return { indicator: "formatToPlainString", showUnread: true };
     } else {
       const unlockedPowerups = tmp2.unlockedPowerups;
       const _Object = Object;
@@ -219,7 +219,7 @@ function useGuildPowerupsNotificationIndicator(arg0, arg1, lastBoostCount) {
               obj2 = { type: GuildPowerupsNotification.GuildPowerupNotificationIndicatorType.UNREAD, count: diff };
             }
           }
-          obj3 = { indicator: "formatToPlainString", showUnread: null };
+          obj3 = { indicator: "formatToPlainString", showUnread: true };
         }
         return obj3;
       }
@@ -402,10 +402,10 @@ export default function useGuildPowerupsNotifications(arg0) {
   const items = [GuildPowerupsNotificationStore];
   const items1 = [arg0];
   const obj = require("useStateFromStores");
-  const stateFromStores = obj.useStateFromStores(items, f108934, items1);
+  const stateFromStores = obj.useStateFromStores(items, f108963, items1);
   const items2 = [GuildPowerupsStore];
   const obj2 = require("useStateFromStores");
-  const stateFromStores1 = obj2.useStateFromStores(items2, f108935);
+  const stateFromStores1 = obj2.useStateFromStores(items2, f108964);
   ({ indicator, showUnread } = useGuildPowerupsNotificationIndicator(arg0, stateFromStores1, stateFromStores));
   useGuildPowerupsNotificationIndicator(arg0, stateFromStores1, stateFromStores);
   const tmp6Result = useGuildPowerupsChannelListPopout(arg0, stateFromStores1);
@@ -470,10 +470,10 @@ export function useAutoDismissGuildPowerupsNotifications(guildId) {
   const items1 = [GuildPowerupsNotificationStore];
   const items2 = [guildId];
   const obj2 = require("useStateFromStores");
-  const stateFromStores1 = obj2.useStateFromStores(items1, f108934, items2);
+  const stateFromStores1 = obj2.useStateFromStores(items1, f108963, items2);
   const items3 = [GuildPowerupsStore];
   const obj3 = require("useStateFromStores");
-  const stateFromStores2 = obj3.useStateFromStores(items3, f108935);
+  const stateFromStores2 = obj3.useStateFromStores(items3, f108964);
   ({ indicator, showUnread } = useGuildPowerupsNotificationIndicator(guildId, stateFromStores2, stateFromStores1));
   useGuildPowerupsNotificationIndicator(guildId, stateFromStores2, stateFromStores1);
   let tmp12;

@@ -1,15 +1,15 @@
-// Module ID: 15820
-// Function ID: 15821
+// Module ID: 15821
+// Function ID: 15822
 // Name: EditableShareAttachments
-// Dependencies: [5, 19, 21, 5398, 6734, 15821, 10186, 7861, 6746, 11914, 11919, 5834, 11912, 2]
+// Dependencies: [5, 19, 21, 5398, 6734, 15822, 10186, 7861, 6746, 11914, 11919, 5834, 11912, 2]
 // Exports: default
 
-// Module 15820 (EditableShareAttachments)
+// Module 15821 (EditableShareAttachments)
 import Fragment from "Fragment" /* 21 */;
 import UploadDefault from "Upload" /* 6734 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
 import MediaDraftAnalytics from "MediaDraftAnalytics" /* 10186 */;
-import ShareUtils from "ShareUtils" /* 15821 */;
+import ShareUtils from "ShareUtils" /* 15822 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;

@@ -1,10 +1,10 @@
-// Module ID: 19647
-// Function ID: 19648
+// Module ID: 19648
+// Function ID: 19649
 // Name: confirmManagedCopyEdit
 // Dependencies: [5851, 1114, 4499, 2]
 // Exports: default
 
-// Module 19647 (confirmManagedCopyEdit)
+// Module 19648 (confirmManagedCopyEdit)
 import intl5 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import AlertModal from "AlertModal" /* 5851 */;

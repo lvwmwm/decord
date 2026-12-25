@@ -1,9 +1,9 @@
-// Module ID: 16851
-// Function ID: 16852
+// Module ID: 16852
+// Function ID: 16853
 // Name: PreloadedUserSettingsMigrations
 // Dependencies: [5250, 1071, 1198, 5233, 7892, 510, 1236, 504, 1229, 5234, 8485, 2]
 
-// Module 16851 (PreloadedUserSettingsMigrations)
+// Module 16852 (PreloadedUserSettingsMigrations)
 import get_initializedDefault from "get initialized" /* 504 */;
 import Storage4 from "Storage" /* 510 */;
 import Constants from "Constants" /* 1071 */;

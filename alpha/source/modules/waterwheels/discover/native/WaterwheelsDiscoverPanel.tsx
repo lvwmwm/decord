@@ -1,16 +1,16 @@
-// Module ID: 19034
-// Function ID: 19035
+// Module ID: 19035
+// Function ID: 19036
 // Name: WaterwheelsDiscoverPanel
-// Dependencies: [5, 32, 19, 17, 1249, 9177, 502, 1392, 9190, 1071, 21, 575, 5398, 5834, 15756, 19035, 9193, 17685, 19047, 9189, 19050, 19056, 1503, 5946, 9191, 8443, 19059, 19060, 7792, 19065, 19066, 1114, 2773, 9187, 504, 15715, 18796, 12619, 1245, 2]
+// Dependencies: [5, 32, 19, 17, 1249, 9177, 502, 1392, 9190, 1071, 21, 575, 5398, 5834, 15757, 19036, 9193, 17686, 19048, 9189, 19051, 19057, 1503, 5946, 9191, 8443, 19060, 19061, 7792, 19066, 19067, 1114, 2773, 9187, 504, 15716, 18797, 12619, 1245, 2]
 // Exports: default
 
-// Module 19034 (WaterwheelsDiscoverPanel)
+// Module 19035 (WaterwheelsDiscoverPanel)
 import nativeDefault from "native" /* 575 */;
 import openUserSettings from "openUserSettings" /* 8443 */;
 import WaterwheelsDiscoverContentTypesExperiment from "WaterwheelsDiscoverContentTypesExperiment" /* 9191 */;
-import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15715 */;
-import useWaterwheelsDiscoverAnalytics from "useWaterwheelsDiscoverAnalytics" /* 19056 */;
-import WaterwheelsDiscoverStatusDefault from "WaterwheelsDiscoverStatus" /* 19066 */;
+import WaterwheelsDiscoverNavigation from "WaterwheelsDiscoverNavigation" /* 15716 */;
+import useWaterwheelsDiscoverAnalytics from "useWaterwheelsDiscoverAnalytics" /* 19057 */;
+import WaterwheelsDiscoverStatusDefault from "WaterwheelsDiscoverStatus" /* 19067 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -788,11 +788,11 @@ export default function WaterwheelsDiscoverPanel(style) {
   }, items1);
   const obj3 = { style, children: tmp7Result };
   tmp7Result = null;
-  const tmp8 = gateReady(18796);
+  const tmp8 = gateReady(18797);
   if (waterwheelsDiscoverEnabled) {
     const obj4 = { style: tmp.content, children: closure_15(ErrorBoundary, obj5, userId) };
     obj5 = {
-      onReset: waterwheelsDiscoverEnabled(19050).retryWaterwheelsDiscover,
+      onReset: waterwheelsDiscoverEnabled(19051).retryWaterwheelsDiscover,
       onError(arg0) {
           const obj = gateReady(dependencyMap[38]);
           return obj.captureException(arg0, { tags: { feature: "waterwheels_discover" } });

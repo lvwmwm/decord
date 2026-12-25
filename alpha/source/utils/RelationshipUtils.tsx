@@ -1,16 +1,16 @@
-// Module ID: 20845
-// Function ID: 20846
+// Module ID: 20846
+// Function ID: 20847
 // Name: RelationshipUtils
-// Dependencies: [1071, 18147, 1419, 1114, 20846, 8193, 2]
+// Dependencies: [1071, 18148, 1419, 1114, 20847, 8193, 2]
 // Exports: showAcceptedNotification, showPendingNotification
 
-// Module 20845 (RelationshipUtils)
+// Module 20846 (RelationshipUtils)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8193 */;
-import NotificationActionCreatorsDefault from "NotificationActionCreators" /* 18147 */;
-import FriendsActionCreatorsDefault from "FriendsActionCreators" /* 20846 */;
+import NotificationActionCreatorsDefault from "NotificationActionCreators" /* 18148 */;
+import FriendsActionCreatorsDefault from "FriendsActionCreators" /* 20847 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

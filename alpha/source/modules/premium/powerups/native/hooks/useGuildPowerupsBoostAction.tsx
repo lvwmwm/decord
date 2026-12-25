@@ -1,10 +1,10 @@
-// Module ID: 18912
-// Function ID: 18913
+// Module ID: 18913
+// Function ID: 18914
 // Name: useGuildPowerupsBoostAction
 // Dependencies: [5, 19, 8690, 8700, 1071, 13984, 7834, 10460, 8692, 8689, 6258, 13985, 2]
 // Exports: default
 
-// Module 18912 (useGuildPowerupsBoostAction)
+// Module 18913 (useGuildPowerupsBoostAction)
 import useAnalyticsLocationsDefault from "useAnalyticsLocations" /* 7834 */;
 import useGuildBoostPurchaseHandlerDefault from "useGuildBoostPurchaseHandler" /* 13984 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;

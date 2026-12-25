@@ -1,9 +1,9 @@
-// Module ID: 16132
-// Function ID: 16133
+// Module ID: 16133
+// Function ID: 16134
 // Name: GuildMediaStateStore
-// Dependencies: [5249, 6036, 5254, 5253, 5986, 502, 5250, 5262, 5330, 5340, 5302, 6265, 5590, 1071, 1092, 5320, 16133, 9339, 11, 6012, 11236, 504, 558, 572, 2]
+// Dependencies: [5249, 6036, 5254, 5253, 5986, 502, 5250, 5262, 5330, 5340, 5302, 6265, 5590, 1071, 1092, 5320, 16134, 9339, 11, 6012, 11236, 504, 558, 572, 2]
 
-// Module 16132 (GuildMediaStateStore)
+// Module 16133 (GuildMediaStateStore)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import get_initializedDefault from "get initialized" /* 504 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
@@ -11,7 +11,7 @@ import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5320 */;
-import BlockedUserUtils from "BlockedUserUtils" /* 16133 */;
+import BlockedUserUtils from "BlockedUserUtils" /* 16134 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import GuildScheduledEventStore from "GuildScheduledEventStore" /* 6036 */;
 import StageInstanceStore from "StageInstanceStore" /* 5254 */;

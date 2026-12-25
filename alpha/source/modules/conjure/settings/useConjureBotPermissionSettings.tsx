@@ -280,8 +280,8 @@ export default function useConjureBotPermissionSettings(arg0) {
             closure_1_8(false);
             c5 = 2;
             const updateConjureBotPermissions = deny(requested[11]).updateConjureBotPermissions;
-            const tmp27 = deny(requested[11]);
-            const tmp28 = deny;
+            const tmp34 = deny(requested[11]);
+            const tmp35 = deny;
             if (closure_1) {
               const obj4 = { allow: deny };
               obj5 = obj4;
@@ -290,7 +290,7 @@ export default function useConjureBotPermissionSettings(arg0) {
             }
             c3 = 3;
             c6 = 1;
-            const obj6 = { value: updateConjureBotPermissions(tmp28, obj5), done: false };
+            const obj6 = { value: updateConjureBotPermissions(tmp35, obj5), done: false };
             return obj6;
           }
         } else if (1 === c3) {
@@ -318,12 +318,12 @@ export default function useConjureBotPermissionSettings(arg0) {
           c6 = 3;
           return { value: "JSON", done: null };
         }
-      } catch (tmp29) {
-        closure_4 = tmp29;
+      } catch (tmp19) {
+        closure_4 = tmp19;
         if (0 === c5) {
           c6 = 3;
-          throw tmp29;
-        } else if (1 === tmp31) {
+          throw tmp19;
+        } else if (1 === tmp21) {
           c3 = 1;
         } else {
           c3 = 2;

@@ -1,7 +1,7 @@
 // Module ID: 8067
 // Function ID: 8068
 // Name: conjurePreviewConnection
-// Dependencies: [5, 1392, 5552, 8068, 8070, 15556, 15549, 572, 11056, 7998, 8055, 7986, 8020, 7995, 11171, 11170, 15557, 2]
+// Dependencies: [5, 1392, 5552, 8068, 8070, 15557, 15549, 572, 11056, 7998, 8055, 7986, 8020, 7995, 11171, 11170, 15558, 2]
 // Exports: getOverlayBackgroundUrl, getPreviewScreenshotUrl, requestConjureCoverCapture, resetOverlayBackground, sendOverlayBackgroundBlur, uploadOverlayBackground
 
 // Module 8067 (conjurePreviewConnection)
@@ -14,7 +14,7 @@ import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 8068 
 import ConjurePlatformUtilsDefault from "ConjurePlatformUtils" /* 8070 */;
 import ConjurePublishActionCreators from "ConjurePublishActionCreators" /* 11056 */;
 import conjurePreviewControlLease from "conjurePreviewControlLease" /* 15549 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15556 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15557 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -698,10 +698,10 @@ obj = {
 
     });
   },
-  control_abort(arg0, projectId) {
+  control_abort(id, projectId) {
     projectId = projectId.projectId;
     obj = ConjurePlatformUtilsDefault;
-    obj.abortPreviewControl(projectId);
+    obj.abortPreviewControl(projectId, id.id);
   },
   control_claim(id, projectId) {
     projectId = projectId.projectId;

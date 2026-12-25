@@ -1,10 +1,10 @@
-// Module ID: 18175
-// Function ID: 18176
+// Module ID: 18176
+// Function ID: 18177
 // Name: ChannelListLayoutSetting
 // Dependencies: [8660, 5226, 1114, 9308, 12313, 2]
 // Exports: useChannelListLayoutPredicate
 
-// Module 18175 (ChannelListLayoutSetting)
+// Module 18176 (ChannelListLayoutSetting)
 import intl3 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;

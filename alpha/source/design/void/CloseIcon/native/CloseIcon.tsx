@@ -1,10 +1,10 @@
-// Module ID: 16570
-// Function ID: 16571
+// Module ID: 16571
+// Function ID: 16572
 // Name: CloseIcon
 // Dependencies: [19, 21, 8278, 2]
 // Exports: default
 
-// Module 16570 (CloseIcon)
+// Module 16571 (CloseIcon)
 import Fragment from "Fragment" /* 21 */;
 import inlineStyles from "inlineStyles" /* 8278 */;
 import react from "react" /* 19 */;

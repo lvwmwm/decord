@@ -1,10 +1,10 @@
-// Module ID: 20463
-// Function ID: 20464
+// Module ID: 20464
+// Function ID: 20465
 // Name: VoicePanelFloatingCTAUtils
-// Dependencies: [32, 19, 17, 5578, 20464, 6036, 5250, 5255, 21, 6214, 12116, 19304, 9339, 563, 9347, 9342, 9469, 5834, 9349, 20465, 9471, 8424, 9474, 1114, 7106, 19225, 11337, 12077, 12075, 8420, 14806, 12078, 5924, 575, 8275, 8185, 7801, 12080, 14795, 6987, 8180, 20466, 9917, 9113, 7931, 7139, 5234, 19282, 13972, 16464, 2]
+// Dependencies: [32, 19, 17, 5578, 20465, 6036, 5250, 5255, 21, 6214, 12116, 19305, 9339, 563, 9347, 9342, 9469, 5834, 9349, 20466, 9471, 8424, 9474, 1114, 7106, 19226, 11337, 12077, 12075, 8420, 14806, 12078, 5924, 575, 8275, 8185, 7801, 12080, 14795, 6987, 8180, 20467, 9917, 9113, 7931, 7139, 5234, 19283, 13972, 16465, 2]
 // Exports: useShouldShowFloatingCTA
 
-// Module 20463 (VoicePanelFloatingCTAUtils)
+// Module 20464 (VoicePanelFloatingCTAUtils)
 import react_native from "react-native" /* 17 */;
 import intl6 from "intl" /* 1114 */;
 import dismissible_content from "dismissible_content" /* 5234 */;
@@ -14,11 +14,11 @@ import XSmallIcon from "XSmallIcon" /* 7106 */;
 import DismissibleContentUnsafeUtils from "DismissibleContentUnsafeUtils" /* 7931 */;
 import StageChannelActionCreators from "StageChannelActionCreators" /* 8185 */;
 import speakOnStageDefault from "speakOnStage" /* 12080 */;
-import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 19282 */;
+import soundboard_SoundboardActionCreators from "soundboard/SoundboardActionCreators" /* 19283 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
-import EventBannerStore from "EventBannerStore" /* 20464 */;
+import EventBannerStore from "EventBannerStore" /* 20465 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
@@ -30,7 +30,7 @@ let closure_12;
 let tmp;
 let unpackModuleId;
 const SoundboardIcon = tmp(13972);
-const getDeviceSpecificString2 = tmp(16464);
+const getDeviceSpecificString2 = tmp(16465);
 function useStageCTAProps(stateFromStores) {
   let Icon;
   let Icon2;
@@ -53,7 +53,7 @@ function useStageCTAProps(stateFromStores) {
   let tmp = showControls;
   const context = react.useContext(showControls(12116));
   showControls = context.showControls;
-  const tmp4 = showControls(19304)(context.channelId);
+  const tmp4 = showControls(19305)(context.channelId);
   const obj2 = require("StageChannelUnifiedCallExperiment");
   const isStageUnifiedCall = obj2.useIsStageUnifiedCall(stateFromStores, "VoicePanelFloatingCTA");
   const tmp7 = showControls(12075)();
@@ -118,7 +118,7 @@ function useStageCTAProps(stateFromStores) {
     tmp16 = obj3;
   }
   _require = stateFromStores;
-  const tmp20 = tmp(19304)(obj.useContext(tmp(12116)).channelId);
+  const tmp20 = tmp(19305)(obj.useContext(tmp(12116)).channelId);
   const tmp5Result3 = require("StageChannelUnifiedCallExperiment");
   const isStageUnifiedCall1 = tmp5Result3.useIsStageUnifiedCall(stateFromStores, "VoicePanelFloatingCTA");
   let id2;
@@ -199,7 +199,7 @@ function useFloatingCTAProps(stateFromStores) {
   let nextRecurrenceIdInEvent;
   const tmp5 = setShowFloatingCTA(6214)();
   let id1;
-  const tmp6 = setShowFloatingCTA(19304)(react.useContext(setShowFloatingCTA(12116)).channelId);
+  const tmp6 = setShowFloatingCTA(19305)(react.useContext(setShowFloatingCTA(12116)).channelId);
   const useImminentUpcomingGuildEvents = require("useGuildScheduledEvents").useImminentUpcomingGuildEvents;
   require("useGuildScheduledEvents");
   if (stateFromStores != null) {
@@ -273,7 +273,7 @@ function useFloatingCTAProps(stateFromStores) {
   const context = obj.useContext(tmp(12116));
   ({ channelId, isDockEnabled } = context);
   const items4 = [ChannelRTCStore];
-  const tmp29 = tmp(19304)(channelId);
+  const tmp29 = tmp(19305)(channelId);
   const tmp7Result11 = require("useStateFromStores");
   const stateFromStores1 = tmp7Result11.useStateFromStores(items4, () => {
     let id;

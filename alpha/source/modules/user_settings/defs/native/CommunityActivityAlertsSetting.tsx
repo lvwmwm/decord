@@ -1,15 +1,15 @@
-// Module ID: 18139
-// Function ID: 18140
+// Module ID: 18140
+// Function ID: 18141
 // Name: CommunityActivityAlertsSetting
-// Dependencies: [11364, 8660, 1071, 504, 1114, 12313, 18140, 3395, 18121, 2]
+// Dependencies: [11364, 8660, 1071, 504, 1114, 12313, 18141, 3395, 18122, 2]
 
-// Module 18139 (CommunityActivityAlertsSetting)
+// Module 18140 (CommunityActivityAlertsSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef3395 from "module_3395" /* 3395 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
-import MobileNotifSettings from "MobileNotifSettings" /* 18121 */;
+import MobileNotifSettings from "MobileNotifSettings" /* 18122 */;
 import GuildIncidentsStore from "GuildIncidentsStore" /* 11364 */;
 import SettingBuilders_mod from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;

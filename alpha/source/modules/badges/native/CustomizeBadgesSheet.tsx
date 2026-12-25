@@ -1,10 +1,10 @@
-// Module ID: 17089
-// Function ID: 17090
+// Module ID: 17090
+// Function ID: 17091
 // Name: CustomizeBadgesSheet
-// Dependencies: [19, 17, 8901, 1392, 9097, 1071, 7819, 1394, 21, 5398, 575, 5836, 10251, 17090, 10250, 1114, 7151, 7149, 6138, 7024, 14399, 5925, 14401, 9364, 7510, 1662, 5951, 6861, 16397, 1715, 10252, 15435, 7189, 5407, 1637, 504, 2183, 7834, 7861, 7821, 10451, 10327, 9096, 1259, 17026, 6116, 7818, 17091, 6867, 7817, 7161, 2]
+// Dependencies: [19, 17, 8901, 1392, 9097, 1071, 7819, 1394, 21, 5398, 575, 5836, 10251, 17091, 10250, 1114, 7151, 7149, 6138, 7024, 14399, 5925, 14401, 9364, 7510, 1662, 5951, 6861, 16398, 1715, 10252, 15435, 7189, 5407, 1637, 504, 2183, 7834, 7861, 7821, 10451, 10327, 9096, 1259, 17027, 6116, 7818, 17092, 6867, 7817, 7161, 2]
 // Exports: default
 
-// Module 17089 (CustomizeBadgesSheet)
+// Module 17090 (CustomizeBadgesSheet)
 import nativeDefault from "native" /* 575 */;
 import intl7 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -31,8 +31,8 @@ import openPremiumModalDefault from "openPremiumModal" /* 10451 */;
 import BadgeCatalogIconDefault from "BadgeCatalogIcon" /* 14399 */;
 import BadgeUtils from "BadgeUtils" /* 14401 */;
 import useReorderAutoScroll from "useReorderAutoScroll" /* 15435 */;
-import PendingBadgeSettings from "PendingBadgeSettings" /* 16397 */;
-import BadgeGrid from "BadgeGrid" /* 17090 */;
+import PendingBadgeSettings from "PendingBadgeSettings" /* 16398 */;
+import BadgeGrid from "BadgeGrid" /* 17091 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import UserProfileSettingsStore from "UserProfileSettingsStore" /* 8901 */;
@@ -98,7 +98,7 @@ function BadgeVisibilityMenu(badge) {
   }
   const obj2 = { items, align: str, disableGesture: true, triggerOnLongPress: true, children };
   items = [obj];
-  const result = index % tmp2(17090).BADGE_GRID_COLUMNS;
+  const result = index % tmp2(17091).BADGE_GRID_COLUMNS;
   str = "right";
   if (0 !== result) {
     let str2 = "above";

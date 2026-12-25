@@ -1,10 +1,10 @@
-// Module ID: 18333
-// Function ID: 18334
+// Module ID: 18334
+// Function ID: 18335
 // Name: OverridePremiumTypeActions
 // Dependencies: [1392, 572, 11217, 2]
 // Exports: updateClientCreatedAtOverride, updateClientPremiumTypeOverride
 
-// Module 18333 (OverridePremiumTypeActions)
+// Module 18334 (OverridePremiumTypeActions)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import createMessage from "createMessage" /* 11217 */;
 import UserStore from "UserStore" /* 1392 */;

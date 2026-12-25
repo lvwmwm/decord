@@ -1,10 +1,10 @@
-// Module ID: 20198
-// Function ID: 20199
+// Module ID: 20199
+// Function ID: 20200
 // Name: IntegrationsSettingsEditLinkedLobby
-// Dependencies: [19, 17, 1392, 21, 5398, 575, 5925, 5916, 1509, 7834, 7861, 7840, 6022, 20199, 504, 10911, 5977, 1114, 8422, 5924, 1189, 1419, 7113, 7022, 2]
+// Dependencies: [19, 17, 1392, 21, 5398, 575, 5925, 5916, 1509, 7834, 7861, 7840, 6022, 20200, 504, 10911, 5977, 1114, 8422, 5924, 1189, 1419, 7113, 7022, 2]
 // Exports: default
 
-// Module 20198 (IntegrationsSettingsEditLinkedLobby)
+// Module 20199 (IntegrationsSettingsEditLinkedLobby)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;

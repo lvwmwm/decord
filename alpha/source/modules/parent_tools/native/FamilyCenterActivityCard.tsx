@@ -1,10 +1,10 @@
-// Module ID: 17410
-// Function ID: 17411
+// Module ID: 17411
+// Function ID: 17412
 // Name: FamilyCenterActivityCard
-// Dependencies: [19, 17, 8519, 1071, 21, 5398, 575, 13087, 8517, 8585, 13086, 1114, 2935, 1189, 17411, 5925, 13047, 5973, 17412, 2128, 10551, 17413, 17414, 13083, 5834, 6115, 5598, 9374, 1259, 13916, 17415, 17416, 17417, 17420, 17427, 2]
+// Dependencies: [19, 17, 8519, 1071, 21, 5398, 575, 13087, 8517, 8585, 13086, 1114, 2935, 1189, 17412, 5925, 13047, 5973, 17413, 2128, 10551, 17414, 17415, 13083, 5834, 6115, 5598, 9374, 1259, 13916, 17416, 17417, 17418, 17421, 17428, 2]
 // Exports: default
 
-// Module 17410 (FamilyCenterActivityCard)
+// Module 17411 (FamilyCenterActivityCard)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -19,12 +19,12 @@ import AssetRegistryDefault from "AssetRegistry" /* 10551 */;
 import TouchableHitBoxDefault from "TouchableHitBox" /* 13047 */;
 import useAgeSpecificText3 from "useAgeSpecificText" /* 13086 */;
 import useIsParentExperienceDefault from "useIsParentExperience" /* 13087 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 17411 */;
-import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 17413 */;
-import useSelectedTeenUser from "useSelectedTeenUser" /* 17414 */;
-import FamilyCenterActivityTotalDefault from "FamilyCenterActivityTotal" /* 17416 */;
-import FamilyCenterTopActivityDefault from "FamilyCenterTopActivity" /* 17417 */;
-import FamilyCenterActivitySectionDefault from "FamilyCenterActivitySection" /* 17420 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 17412 */;
+import FamilyCenterUsernameHeaderDefault from "FamilyCenterUsernameHeader" /* 17414 */;
+import useSelectedTeenUser from "useSelectedTeenUser" /* 17415 */;
+import FamilyCenterActivityTotalDefault from "FamilyCenterActivityTotal" /* 17417 */;
+import FamilyCenterTopActivityDefault from "FamilyCenterTopActivity" /* 17418 */;
+import FamilyCenterActivitySectionDefault from "FamilyCenterActivitySection" /* 17421 */;
 import react_mod from "react" /* 19 */;
 import FamilyCenterConstants from "FamilyCenterConstants" /* 8519 */;
 import Fragment from "Fragment" /* 21 */;
@@ -383,7 +383,7 @@ export default function FamilyCenterActivityCard() {
     items2[2] = tmp11Result;
     items1[1] = closure_9(View, obj5);
     items[1] = closure_9(View, obj4);
-    const obj8 = { style: tmp.settingsControls, children: closure_8(tmp14(17427), {}) };
+    const obj8 = { style: tmp.settingsControls, children: closure_8(tmp14(17428), {}) };
     items[2] = closure_8(View, obj8);
     return closure_9(View, obj2);
   }

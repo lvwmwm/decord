@@ -1266,7 +1266,7 @@ function createMessageContent(message) {
       }
       applicationIconSource = author.getAvatarSource(undefined);
     }
-    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: true, hasBailedAst: "/assets/design/components/Icon/native/redesign/generated/images" };
+    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: "secret", hasBailedAst: null };
   }
 }
 const processColor = react_native.processColor;

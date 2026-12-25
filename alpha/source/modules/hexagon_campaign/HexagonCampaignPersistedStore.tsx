@@ -1,9 +1,9 @@
-// Module ID: 16821
-// Function ID: 16822
+// Module ID: 16822
+// Function ID: 16823
 // Name: HexagonCampaignPersistedStore
 // Dependencies: [504, 572, 2]
 
-// Module 16821 (HexagonCampaignPersistedStore)
+// Module 16822 (HexagonCampaignPersistedStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import size from "module_2" /* 2 */;

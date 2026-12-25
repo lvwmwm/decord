@@ -1,10 +1,10 @@
-// Module ID: 18593
-// Function ID: 18594
+// Module ID: 18594
+// Function ID: 18595
 // Name: ManageSponsoredContentScreen
 // Dependencies: [19, 17, 1071, 21, 1198, 2404, 5226, 7879, 1114, 5398, 575, 7113, 2198, 2]
 // Exports: default
 
-// Module 18593 (ManageSponsoredContentScreen)
+// Module 18594 (ManageSponsoredContentScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

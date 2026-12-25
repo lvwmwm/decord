@@ -1,18 +1,18 @@
-// Module ID: 18711
-// Function ID: 18712
+// Module ID: 18712
+// Function ID: 18713
 // Name: VerifyPhone
-// Dependencies: [5, 32, 19, 18685, 18686, 1071, 21, 18682, 18700, 5934, 7581, 1114, 7614, 18712, 7615, 2]
+// Dependencies: [5, 32, 19, 18686, 18687, 1071, 21, 18683, 18701, 5934, 7581, 1114, 7614, 18713, 7615, 2]
 // Exports: default
 
-// Module 18711 (VerifyPhone)
+// Module 18712 (VerifyPhone)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
-import RegistrationUIStore from "RegistrationUIStore" /* 18685 */;
-import RegistrationBailoutButtonDefault from "RegistrationBailoutButton" /* 18712 */;
+import RegistrationUIStore from "RegistrationUIStore" /* 18686 */;
+import RegistrationBailoutButtonDefault from "RegistrationBailoutButton" /* 18713 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
-import RegistrationConstants from "RegistrationConstants" /* 18686 */;
+import RegistrationConstants from "RegistrationConstants" /* 18687 */;
 import size from "module_2" /* 2 */;
 
 let c2, c3, c4, closure_3;
@@ -53,8 +53,8 @@ export default function VerifyPhone(phone) {
   [tmp6, c6] = _slicedToArray(react.useState(false), 2);
   const tmp5 = _slicedToArray(react.useState(false), 2);
   let closure_7 = react.useRef(false);
-  const context = react.useContext(phone(18682).TrackRegistrationContext);
-  const tmp8 = onPhoneTokenReceived(18700);
+  const context = react.useContext(phone(18683).TrackRegistrationContext);
+  const tmp8 = onPhoneTokenReceived(18701);
   tmp8(closure_7(sourceState));
   const items = [context];
   const effect = react.useEffect(() => {

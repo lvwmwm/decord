@@ -1,9 +1,9 @@
-// Module ID: 21083
-// Function ID: 21084
+// Module ID: 21084
+// Function ID: 21085
 // Name: GuildSettingsRoleCreateModalActionCreators
-// Dependencies: [5973, 21084, 2128, 2]
+// Dependencies: [5973, 21085, 2128, 2]
 
-// Module 21083 (GuildSettingsRoleCreateModalActionCreators)
+// Module 21084 (GuildSettingsRoleCreateModalActionCreators)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
 import size from "module_2" /* 2 */;
@@ -12,7 +12,7 @@ const GUILD_SETTINGS_ROLE_CREATE_MODAL_KEY = "GUILD_SETTINGS_ROLE_CREATE_MODAL_K
 let obj = {
   open() {
     const obj = ModalActionCreatorsDefault;
-    obj.pushLazy(asyncRequire(21084, dependencyMap.paths), undefined, GUILD_SETTINGS_ROLE_CREATE_MODAL_KEY);
+    obj.pushLazy(asyncRequire(21085, dependencyMap.paths), undefined, GUILD_SETTINGS_ROLE_CREATE_MODAL_KEY);
   },
   close() {
     const obj = ModalActionCreatorsDefault;

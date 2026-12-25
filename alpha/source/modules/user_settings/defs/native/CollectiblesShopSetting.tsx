@@ -1,9 +1,9 @@
-// Module ID: 18502
-// Function ID: 18503
+// Module ID: 18503
+// Function ID: 18504
 // Name: CollectiblesShopSetting
-// Dependencies: [1071, 12313, 1114, 13604, 18503, 8523, 7861, 2]
+// Dependencies: [1071, 12313, 1114, 13604, 18504, 8523, 7861, 2]
 
-// Module 18502 (CollectiblesShopSetting)
+// Module 18503 (CollectiblesShopSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;

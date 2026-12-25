@@ -1,9 +1,9 @@
-// Module ID: 18638
-// Function ID: 18639
+// Module ID: 18639
+// Function ID: 18640
 // Name: ActivityPrivacyShareMyActivitySetting
 // Dependencies: [8660, 12313, 1114, 3235, 5226, 2]
 
-// Module 18638 (ActivityPrivacyShareMyActivitySetting)
+// Module 18639 (ActivityPrivacyShareMyActivitySetting)
 import intl2 from "intl" /* 1114 */;
 import _modDef3235 from "module_3235" /* 3235 */;
 import UserSettings from "UserSettings" /* 5226 */;

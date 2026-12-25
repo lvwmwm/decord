@@ -1,9 +1,9 @@
-// Module ID: 18122
-// Function ID: 18123
+// Module ID: 18123
+// Function ID: 18124
 // Name: SystemNotificationsSetting
 // Dependencies: [5, 8660, 1071, 6747, 13841, 6761, 13849, 1259, 13837, 12313, 1114, 2]
 
-// Module 18122 (SystemNotificationsSetting)
+// Module 18123 (SystemNotificationsSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import NativePermissionConstants from "NativePermissionConstants" /* 6747 */;

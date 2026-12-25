@@ -1,9 +1,9 @@
-// Module ID: 18099
-// Function ID: 18100
+// Module ID: 18100
+// Function ID: 18101
 // Name: EmbedAndLinkPreviewsSetting
 // Dependencies: [8660, 12313, 1114, 5226, 2]
 
-// Module 18099 (EmbedAndLinkPreviewsSetting)
+// Module 18100 (EmbedAndLinkPreviewsSetting)
 import intl2 from "intl" /* 1114 */;
 import UserSettings from "UserSettings" /* 5226 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;

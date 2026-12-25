@@ -1,9 +1,9 @@
-// Module ID: 20207
-// Function ID: 20208
+// Module ID: 20208
+// Function ID: 20209
 // Name: SearchNavigatorPreviewHeader
 // Dependencies: [19, 17, 21, 5398, 15144, 2]
 
-// Module 20207 (SearchNavigatorPreviewHeader)
+// Module 20208 (SearchNavigatorPreviewHeader)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import ChannelHeaderDefault from "ChannelHeader" /* 15144 */;

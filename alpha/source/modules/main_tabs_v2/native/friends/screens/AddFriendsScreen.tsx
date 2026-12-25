@@ -1,10 +1,10 @@
-// Module ID: 20094
-// Function ID: 20095
+// Module ID: 20095
+// Function ID: 20096
 // Name: AddFriendsScreen
-// Dependencies: [32, 5, 19, 17, 10018, 5340, 1392, 14150, 1071, 14128, 21, 5398, 575, 14126, 8164, 6115, 1114, 10925, 14130, 1383, 7834, 7861, 7585, 20095, 5934, 1259, 5977, 563, 12, 5598, 18791, 7840, 10819, 10950, 6867, 10816, 7022, 6119, 6980, 20096, 20097, 20099, 20100, 2]
+// Dependencies: [32, 5, 19, 17, 10018, 5340, 1392, 14150, 1071, 14128, 21, 5398, 575, 14126, 8164, 6115, 1114, 10925, 14130, 1383, 7834, 7861, 7585, 20096, 5934, 1259, 5977, 563, 12, 5598, 18792, 7840, 10819, 10950, 6867, 10816, 7022, 6119, 6980, 20097, 20098, 20100, 20101, 2]
 // Exports: default
 
-// Module 20094 (AddFriendsScreen)
+// Module 20095 (AddFriendsScreen)
 import _modDef12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -13,8 +13,8 @@ import InstantInviteActionCreatorsDefault from "InstantInviteActionCreators" /* 
 import ContactSyncModalActionCreators from "ContactSyncModalActionCreators" /* 14126 */;
 import ContactSyncConstants from "ContactSyncConstants" /* 14128 */;
 import FriendsScreenConstants from "FriendsScreenConstants" /* 14150 */;
-import IncomingRequestRow from "IncomingRequestRow" /* 20097 */;
-import ContactSuggestionRow2 from "ContactSuggestionRow" /* 20099 */;
+import IncomingRequestRow from "IncomingRequestRow" /* 20098 */;
+import ContactSuggestionRow2 from "ContactSuggestionRow" /* 20100 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -134,12 +134,12 @@ let props = function _handleShare() {
   return obj(...arguments);
 };
 function areHydratedGameFriendRequestRowStatesEqual(arr, arg1) {
-  const f122630 = (user, index) => user.user === closure_0[index].user && user.applicationId === closure_0[index].applicationId;
+  const f122664 = (user, index) => user.user === closure_0[index].user && user.applicationId === closure_0[index].applicationId;
   let closure_0 = arg1;
   let tmp = arr === arg1;
   if (!tmp) {
-    tmp = arr.length === arg1.length && arr.every(f122630);
-    const tmp2 = arr.length === arg1.length && arr.every(f122630);
+    tmp = arr.length === arg1.length && arr.every(f122664);
+    const tmp2 = arr.length === arg1.length && arr.every(f122664);
   }
   return tmp;
 }

@@ -1,12 +1,12 @@
-// Module ID: 21419
-// Function ID: 21420
+// Module ID: 21420
+// Function ID: 21421
 // Name: AVErrorAudioCaptureSampleRateMismatch
-// Dependencies: [5615, 2140, 5594, 1088, 5811, 21407, 2]
+// Dependencies: [5615, 2140, 5594, 1088, 5811, 21408, 2]
 
-// Module 21419 (AVErrorAudioCaptureSampleRateMismatch)
+// Module 21420 (AVErrorAudioCaptureSampleRateMismatch)
 import DurationsDefault from "Durations" /* 1088 */;
 import AVError from "AVError" /* 5811 */;
-import AVErrorContext from "AVErrorContext" /* 21407 */;
+import AVErrorContext from "AVErrorContext" /* 21408 */;
 import MediaEngineStatsStore from "MediaEngineStatsStore" /* 5615 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;

@@ -1,13 +1,13 @@
-// Module ID: 18361
-// Function ID: 18362
+// Module ID: 18362
+// Function ID: 18363
 // Name: DevToolsGuildTagBadgesScreen
-// Dependencies: [32, 19, 17, 8618, 21, 5398, 575, 5924, 5925, 5939, 15844, 2]
+// Dependencies: [32, 19, 17, 8618, 21, 5398, 575, 5924, 5925, 5939, 15845, 2]
 // Exports: default
 
-// Module 18361 (DevToolsGuildTagBadgesScreen)
+// Module 18362 (DevToolsGuildTagBadgesScreen)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import badges_GuildBadge from "badges/GuildBadge" /* 15844 */;
+import badges_GuildBadge from "badges/GuildBadge" /* 15845 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

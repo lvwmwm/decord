@@ -1,10 +1,10 @@
-// Module ID: 15830
-// Function ID: 15831
+// Module ID: 15831
+// Function ID: 15832
 // Name: ShareScreenFooter
 // Dependencies: [19, 21, 15169, 15170, 5939, 15181, 2]
 // Exports: default
 
-// Module 15830 (ShareScreenFooter)
+// Module 15831 (ShareScreenFooter)
 import Fragment from "Fragment" /* 21 */;
 import components_Button_Button from "components/Button/Button" /* 5939 */;
 import useShareChatInputActions from "useShareChatInputActions" /* 15169 */;

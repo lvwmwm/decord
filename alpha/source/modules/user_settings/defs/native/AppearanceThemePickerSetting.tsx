@@ -1,14 +1,14 @@
-// Module ID: 17890
-// Function ID: 17891
+// Module ID: 17891
+// Function ID: 17892
 // Name: AppearanceThemePickerSetting
-// Dependencies: [1194, 8660, 1071, 504, 12313, 1114, 17884, 17891, 2]
+// Dependencies: [1194, 8660, 1071, 504, 12313, 1114, 17885, 17892, 2]
 
-// Module 17890 (AppearanceThemePickerSetting)
+// Module 17891 (AppearanceThemePickerSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
-import AppearanceSetting from "AppearanceSetting" /* 17884 */;
+import AppearanceSetting from "AppearanceSetting" /* 17885 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;

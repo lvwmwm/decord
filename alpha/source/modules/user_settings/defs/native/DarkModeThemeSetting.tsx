@@ -1,15 +1,15 @@
-// Module ID: 17936
-// Function ID: 17937
+// Module ID: 17937
+// Function ID: 17938
 // Name: DarkModeThemeSetting
-// Dependencies: [1194, 1197, 8660, 1071, 504, 12313, 1114, 17934, 17937, 2]
+// Dependencies: [1194, 1197, 8660, 1071, 504, 12313, 1114, 17935, 17938, 2]
 
-// Module 17936 (DarkModeThemeSetting)
+// Module 17937 (DarkModeThemeSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import ThemeConstants from "ThemeConstants" /* 1197 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
-import useSyncedModeThemeName from "useSyncedModeThemeName" /* 17934 */;
+import useSyncedModeThemeName from "useSyncedModeThemeName" /* 17935 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;

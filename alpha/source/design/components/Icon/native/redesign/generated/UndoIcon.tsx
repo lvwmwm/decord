@@ -1,14 +1,14 @@
-// Module ID: 17694
-// Function ID: 17695
+// Module ID: 17695
+// Function ID: 17696
 // Name: UndoIcon
-// Dependencies: [19, 21, 575, 6120, 17695, 2]
+// Dependencies: [19, 21, 575, 6120, 17696, 2]
 // Exports: UndoIcon
 
-// Module 17694 (UndoIcon)
+// Module 17695 (UndoIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6120 */;
-import AssetRegistry from "AssetRegistry" /* 17695 */;
+import AssetRegistry from "AssetRegistry" /* 17696 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

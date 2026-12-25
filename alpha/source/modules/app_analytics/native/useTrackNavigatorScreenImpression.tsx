@@ -1,10 +1,10 @@
-// Module ID: 16985
-// Function ID: 16986
+// Module ID: 16986
+// Function ID: 16987
 // Name: useTrackNavigatorScreenImpression
 // Dependencies: [5932, 1267, 2]
 // Exports: useTrackNavigatorScreenImpression
 
-// Module 16985 (useTrackNavigatorScreenImpression)
+// Module 16986 (useTrackNavigatorScreenImpression)
 import discord_common_AnalyticsUtils from "discord_common/AnalyticsUtils" /* 1267 */;
 import useTrackImpressionDefault from "useTrackImpression" /* 5932 */;
 import size from "module_2" /* 2 */;

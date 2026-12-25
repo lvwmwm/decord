@@ -1,10 +1,10 @@
-// Module ID: 18957
-// Function ID: 18958
+// Module ID: 18958
+// Function ID: 18959
 // Name: ConjureChannelRow
-// Dependencies: [19, 17, 1071, 5256, 5962, 21, 5398, 575, 1100, 18958, 13800, 1114, 18959, 4499, 11146, 18962, 2]
+// Dependencies: [19, 17, 1071, 5256, 5962, 21, 5398, 575, 1100, 18959, 13800, 1114, 18960, 4499, 11146, 18963, 2]
 // Exports: default
 
-// Module 18957 (ConjureChannelRow)
+// Module 18958 (ConjureChannelRow)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -14,7 +14,7 @@ import _modDef4499 from "module_4499" /* 4499 */;
 import ChannelConstants from "ChannelConstants" /* 5256 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5962 */;
 import BaseChannelItemDefault from "BaseChannelItem" /* 13800 */;
-import useConjureGuildUnreadSummaryDefault from "useConjureGuildUnreadSummary" /* 18958 */;
+import useConjureGuildUnreadSummaryDefault from "useConjureGuildUnreadSummary" /* 18959 */;
 import react from "react" /* 19 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -66,7 +66,7 @@ export default function ConjureChannelRow(arg0) {
   }
   const intl = tmp7(1114).intl;
   const string = intl.string;
-  const tmp7Result = tmp7(18959);
+  const tmp7Result = tmp7(18960);
   const result = tmp7Result.isConjureStaffOnlyServer(guild);
   const tmp3Result = _modDef4499;
   const stringResult = string(result ? tmp3Result["4orqSc"] : tmp3Result.uk6jhJ);

@@ -1,10 +1,10 @@
-// Module ID: 18938
-// Function ID: 18939
+// Module ID: 18939
+// Function ID: 18940
 // Name: GuildProgressButton
-// Dependencies: [19, 21, 13660, 575, 5963, 13919, 13922, 8424, 18939, 1114, 14040, 2]
+// Dependencies: [19, 21, 13660, 575, 5963, 13919, 13922, 8424, 18940, 1114, 14040, 2]
 // Exports: default, getScaledGuildProgressButtonHeight
 
-// Module 18938 (GuildProgressButton)
+// Module 18939 (GuildProgressButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import useScaledTextLineHeight from "useScaledTextLineHeight" /* 5963 */;
@@ -44,7 +44,7 @@ export default function GuildProgressButton(guild) {
     obj2.openActionSheet(guild);
   }, items1);
   const RowButton = guild(8424).RowButton;
-  ({ source: completed(18939) });
+  ({ source: completed(18940) });
   const Icon = guild(8424).RowButton.Icon;
   const intl = guild(1114).intl;
   return <RowButton icon={null} label={intl.string(guild(1114).t.o3HK3d)} subLabel={subtitle} onPress={callback} trailing={null} />;

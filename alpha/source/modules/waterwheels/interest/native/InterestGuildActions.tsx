@@ -1,10 +1,10 @@
-// Module ID: 15760
-// Function ID: 15761
+// Module ID: 15761
+// Function ID: 15762
 // Name: InterestGuildActions
 // Dependencies: [5, 5768, 5252, 1071, 5770, 6800, 6804, 6115, 1114, 2773, 2]
 // Exports: getInterestGuildJoinsInFlight, joinInterestGuild
 
-// Module 15760 (InterestGuildActions)
+// Module 15761 (InterestGuildActions)
 import Constants from "Constants" /* 1071 */;
 import MemberVerificationTypes from "MemberVerificationTypes" /* 5770 */;
 import GuildActionCreatorsDefault from "GuildActionCreators" /* 6800 */;

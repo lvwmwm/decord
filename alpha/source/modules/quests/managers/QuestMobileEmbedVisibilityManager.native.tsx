@@ -1,9 +1,9 @@
-// Module ID: 21390
-// Function ID: 21391
+// Module ID: 21391
+// Function ID: 21392
 // Name: QuestMobileEmbedVisibilityManager
 // Dependencies: [32, 5835, 5578, 9305, 8181, 5253, 5250, 5302, 12385, 2127, 9898, 15017, 1071, 9906, 7785, 1460, 6027, 6274, 6278, 15018, 11373, 5543, 1091, 1092, 5847, 9948, 5544, 2]
 
-// Module 21390 (QuestMobileEmbedVisibilityManager)
+// Module 21391 (QuestMobileEmbedVisibilityManager)
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import ChannelTypes from "ChannelTypes" /* 1092 */;

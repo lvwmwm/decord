@@ -1,23 +1,27 @@
 // Module ID: 16730
 // Function ID: 16731
-// Dependencies: [16731]
+// Dependencies: [16731, 16728, 16733]
 
 // Module 16730
-import module_16731_mod from "module_16731" /* 16731 */;
+import _mod16728 from "module_16728" /* 16728 */;
+import _mod16731 from "module_16731" /* 16731 */;
+import _mod16733 from "module_16733" /* 16733 */;
 
-const call = prototype.call;
-let module_16731 = module_16731_mod;
-if (module_16731) {
-  const bind = prototype.bind;
-  module_16731 = bind.bind(call, call);
-}
-if (!module_16731) {
-  module_16731 = (arg0) => {
-    let closure_0 = arg0;
-    return function() {
-      return call(...arguments);
-    };
+let fn = Object;
+let closure_3 = _mod16731("".split);
+if (_mod16728(() => {
+  const obj = Object("z");
+  return !obj.propertyIsEnumerable(0);
+})) {
+  fn = (arg0) => {
+    let tmp2;
+    if ("String" === _mod16733(arg0)) {
+      tmp2 = closure_3(arg0, "");
+    } else {
+      tmp2 = Object(arg0);
+    }
+    return tmp2;
   };
 }
 
-export default module_16731;
+export default fn;

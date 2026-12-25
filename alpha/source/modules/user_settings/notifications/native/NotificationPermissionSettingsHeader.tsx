@@ -1,10 +1,10 @@
-// Module ID: 18118
-// Function ID: 18119
+// Module ID: 18119
+// Function ID: 18120
 // Name: NotificationPermissionSettingsHeader
 // Dependencies: [19, 17, 1071, 13841, 21, 5398, 575, 13842, 1259, 7024, 11352, 5925, 1114, 5939, 2]
 // Exports: default
 
-// Module 18118 (NotificationPermissionSettingsHeader)
+// Module 18119 (NotificationPermissionSettingsHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

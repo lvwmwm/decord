@@ -1,14 +1,14 @@
-// Module ID: 17807
-// Function ID: 17808
+// Module ID: 17808
+// Function ID: 17809
 // Name: useIsQuestDockModeActiveOrExiting
-// Dependencies: [19, 17679, 17680, 1662, 5936, 9113, 2]
+// Dependencies: [19, 17680, 17681, 1662, 5936, 9113, 2]
 // Exports: default
 
-// Module 17807 (useIsQuestDockModeActiveOrExiting)
+// Module 17808 (useIsQuestDockModeActiveOrExiting)
 import _mod1662 from "module_1662" /* 1662 */;
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9113 */;
-import QuestDockConstants from "QuestDockConstants" /* 17679 */;
-import QuestDockGestureContext from "QuestDockGestureContext" /* 17680 */;
+import QuestDockConstants from "QuestDockConstants" /* 17680 */;
+import QuestDockGestureContext from "QuestDockGestureContext" /* 17681 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

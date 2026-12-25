@@ -1,9 +1,9 @@
-// Module ID: 15910
-// Function ID: 15911
+// Module ID: 15911
+// Function ID: 15912
 // Name: GuildHeaderCountsStore
 // Dependencies: [7972, 5250, 5766, 1392, 5590, 504, 572, 2]
 
-// Module 15910 (GuildHeaderCountsStore)
+// Module 15911 (GuildHeaderCountsStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ChannelMemberStore from "ChannelMemberStore" /* 7972 */;
@@ -63,7 +63,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "fileBytes", onlineCount: "AnalyticEvents", memberCount: "AnalyticEvents" };
+      closure_6[guildId] = { activeChannelsCount: "layout", onlineCount: "fileBytes", memberCount: "rejectWithError" };
     }
     closure_6[guildId].memberCount = count;
   },
@@ -71,7 +71,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "fileBytes", onlineCount: "AnalyticEvents", memberCount: "AnalyticEvents" };
+      closure_6[guildId] = { activeChannelsCount: "layout", onlineCount: "fileBytes", memberCount: "rejectWithError" };
     }
     closure_6[guildId].onlineCount = count;
   },
@@ -79,7 +79,7 @@ const obj2 = {
     guildId = guildId.guildId;
     const count = guildId.count;
     if (null == closure_6[guildId]) {
-      closure_6[guildId] = { activeChannelsCount: "fileBytes", onlineCount: "AnalyticEvents", memberCount: "AnalyticEvents" };
+      closure_6[guildId] = { activeChannelsCount: "layout", onlineCount: "fileBytes", memberCount: "rejectWithError" };
     }
     closure_6[guildId].activeChannelsCount = count;
   }

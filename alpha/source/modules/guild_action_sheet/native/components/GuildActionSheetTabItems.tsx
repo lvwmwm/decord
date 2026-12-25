@@ -1,18 +1,18 @@
-// Module ID: 15912
-// Function ID: 15913
+// Module ID: 15913
+// Function ID: 15914
 // Name: GuildActionSheetTabItems
-// Dependencies: [19, 5250, 5329, 5302, 1071, 21, 15890, 8695, 504, 10929, 10926, 6257, 8275, 1114, 10343, 575, 5785, 15913, 15914, 5834, 6258, 11338, 8625, 7786, 10949, 9447, 15915, 2]
+// Dependencies: [19, 5250, 5329, 5302, 1071, 21, 15891, 8695, 504, 10929, 10926, 6257, 8275, 1114, 10343, 575, 5785, 15914, 15915, 5834, 6258, 11338, 8625, 7786, 10949, 9447, 15916, 2]
 // Exports: default
 
-// Module 15912 (GuildActionSheetTabItems)
+// Module 15913 (GuildActionSheetTabItems)
 import AppAnalyticsUtilsDefault from "AppAnalyticsUtils" /* 5785 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import BoostingActionCreatorsAll from "BoostingActionCreators" /* 6258 */;
 import NotificationSettingsModalActionCreatorsDefault from "NotificationSettingsModalActionCreators" /* 7786 */;
 import GuildSettingsActionCreatorsDefault from "GuildSettingsActionCreators" /* 9447 */;
 import utils_InstantInviteUtils from "utils/InstantInviteUtils" /* 10929 */;
-import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15913 */;
-import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15914 */;
+import GuildActionSheetAnalyticsUtils from "GuildActionSheetAnalyticsUtils" /* 15914 */;
+import GuildActionSheetTypes from "GuildActionSheetTypes" /* 15915 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
@@ -46,7 +46,7 @@ export default function GuildActionSheetTabItems(guild) {
   let obj7;
   guild = guild.guild;
   const tmp = guild;
-  let obj = guild(15890);
+  let obj = guild(15891);
   let canAccessSettings = obj.useGuildActionSheetPermissions(guild).canAccessSettings;
   let tmp3 = canAccessSettings;
   const total = canAccessSettings(8695)(guild.id).total;
@@ -162,6 +162,6 @@ export default function GuildActionSheetTabItems(guild) {
     canAccessSettings = tmp7(IconButton4, obj10);
   }
   items2[3] = canAccessSettings;
-  items2[4] = closure_12(tmp3(15915), { guild });
+  items2[4] = closure_12(tmp3(15916), { guild });
   return tmp6(ButtonGroup, obj4);
 };

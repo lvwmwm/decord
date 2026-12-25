@@ -1,14 +1,14 @@
-// Module ID: 17099
-// Function ID: 17100
+// Module ID: 17100
+// Function ID: 17101
 // Name: UserProfileStickyTabs
-// Dependencies: [32, 19, 17, 21, 5398, 575, 5431, 8985, 15226, 1662, 9068, 5991, 16431, 9482, 11273, 2]
+// Dependencies: [32, 19, 17, 21, 5398, 575, 5431, 8985, 15226, 1662, 9068, 5991, 16432, 9482, 11273, 2]
 
-// Module 17099 (UserProfileStickyTabs)
+// Module 17100 (UserProfileStickyTabs)
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import ChatInputUtils from "ChatInputUtils" /* 5991 */;
 import useMeasuredLayoutDefault from "useMeasuredLayout" /* 9068 */;
-import UserProfileTabPagesDefault from "UserProfileTabPages" /* 16431 */;
+import UserProfileTabPagesDefault from "UserProfileTabPages" /* 16432 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -127,7 +127,7 @@ const memoResult = react.memo(function UserProfileStickyTabs(onPageChange) {
     obj.dismissKeyboard();
     onPageChange(arg0);
   }, items6);
-  const tmp2Result6 = onPageChange(16431);
+  const tmp2Result6 = onPageChange(16432);
   const measuredTabItems = tmp2Result6.useMeasuredTabItems(items);
   ({ items: items2, pageHeights } = measuredTabItems);
   const tmp2Result7 = onPageChange(9482);

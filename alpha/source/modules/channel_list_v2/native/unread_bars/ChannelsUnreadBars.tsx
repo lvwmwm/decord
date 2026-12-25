@@ -1,9 +1,9 @@
-// Module ID: 18922
-// Function ID: 18923
+// Module ID: 18923
+// Function ID: 18924
 // Name: ChannelsUnreadBars
-// Dependencies: [32, 19, 17, 5399, 5332, 5250, 9288, 5577, 6265, 5962, 6266, 21, 5398, 9993, 5946, 7608, 17685, 551, 558, 504, 1662, 1715, 18875, 7491, 5836, 5837, 18923, 2]
+// Dependencies: [32, 19, 17, 5399, 5332, 5250, 9288, 5577, 6265, 5962, 6266, 21, 5398, 9993, 5946, 7608, 17686, 551, 558, 504, 1662, 1715, 18876, 7491, 5836, 5837, 18924, 2]
 
-// Module 18922 (ChannelsUnreadBars)
+// Module 18923 (ChannelsUnreadBars)
 import debounceDefault from "debounce" /* 551 */;
 import HapticUtils from "HapticUtils" /* 5836 */;
 import haptics_HapticFeedbackTypesDefault from "haptics/HapticFeedbackTypes" /* 5837 */;

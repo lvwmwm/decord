@@ -1,10 +1,10 @@
-// Module ID: 19540
-// Function ID: 19541
+// Module ID: 19541
+// Function ID: 19542
 // Name: conjureProjectActions
-// Dependencies: [5, 8038, 7999, 5552, 19541, 6115, 5851, 1114, 4499, 19542, 7868, 6116, 6134, 11159, 19543, 7986, 2]
+// Dependencies: [5, 8038, 7999, 5552, 19542, 6115, 5851, 1114, 4499, 19543, 7868, 6116, 6134, 11159, 19544, 7986, 2]
 // Exports: canUnpublishConjureUserApp, copyConjureProjectId, deleteConjureProject, exportConjureProject, importConjureProject
 
-// Module 19540 (conjureProjectActions)
+// Module 19541 (conjureProjectActions)
 import intl4 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;
@@ -13,7 +13,7 @@ import CopyIcon from "CopyIcon" /* 6134 */;
 import ClipboardUtils from "ClipboardUtils" /* 7868 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
 import conjureRemoveApp from "conjureRemoveApp" /* 11159 */;
-import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19543 */;
+import openConjureRemoveAppAlertDefault from "openConjureRemoveAppAlert" /* 19544 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8038 */;
 import ConjurePublishStatusStore from "ConjurePublishStatusStore" /* 7999 */;

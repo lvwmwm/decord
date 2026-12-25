@@ -1,10 +1,10 @@
-// Module ID: 20617
-// Function ID: 20618
+// Module ID: 20618
+// Function ID: 20619
 // Name: VoicePanelVoiceControlsButtons
-// Dependencies: [32, 19, 5249, 5578, 1196, 10141, 5986, 502, 2140, 5330, 5590, 1071, 20618, 5602, 21, 5833, 20619, 2128, 1114, 14908, 7113, 14852, 504, 6116, 15082, 15083, 7022, 7034, 12116, 19229, 6996, 6961, 19280, 13972, 12740, 1259, 14933, 14874, 5752, 7879, 9518, 19242, 9501, 9508, 7035, 19224, 19225, 11337, 14903, 5969, 11403, 14859, 20620, 10345, 12178, 10113, 20621, 8492, 572, 14864, 10948, 19241, 10161, 14795, 5257, 6248, 8183, 14829, 12080, 6987, 8180, 2]
+// Dependencies: [32, 19, 5249, 5578, 1196, 10141, 5986, 502, 2140, 5330, 5590, 1071, 20619, 5602, 21, 5833, 20620, 2128, 1114, 14908, 7113, 14852, 504, 6116, 15082, 15083, 7022, 7034, 12116, 19230, 6996, 6961, 19281, 13972, 12740, 1259, 14933, 14874, 5752, 7879, 9518, 19243, 9501, 9508, 7035, 19225, 19226, 11337, 14903, 5969, 11403, 14859, 20621, 10345, 12178, 10113, 20622, 8492, 572, 14864, 10948, 19242, 10161, 14795, 5257, 6248, 8183, 14829, 12080, 6987, 8180, 2]
 // Exports: ActivitiesButton, AudioRouteButton, DeafenSwitch, GameConsoles, HideNonVideoParticipants, HideSelfVideo, InviteButton, LeaveActivitiesButton, RTCDebugPanelButton, ReportStreamIssueButton, ShareActivityLogsButton, SoundboardButton, StageButtons, StreamVolumeItem, ToggleShowActivitiesDebugOverlay, VoiceSettingsButton
 
-// Module 20617 (VoicePanelVoiceControlsButtons)
+// Module 20618 (VoicePanelVoiceControlsButtons)
 import get_initialized from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import intl4 from "intl" /* 1114 */;
@@ -33,14 +33,14 @@ import SoundboardIcon from "SoundboardIcon" /* 13972 */;
 import useIsVoiceChannelFullDefault from "useIsVoiceChannelFull" /* 14852 */;
 import ChannelCallConnectingScreen from "ChannelCallConnectingScreen" /* 14864 */;
 import useMuteAwareLocalVolumeDefault from "useMuteAwareLocalVolume" /* 14933 */;
-import useCanInviteMembers from "useCanInviteMembers" /* 19224 */;
-import useInviteMembersCallback from "useInviteMembersCallback" /* 19225 */;
-import AssetRegistryDefault4 from "AssetRegistry" /* 19241 */;
-import AssetRegistryDefault5 from "AssetRegistry" /* 19242 */;
-import useSoundboardConfig from "useSoundboardConfig" /* 19280 */;
-import HideSelfStreamAndVideoConstants from "HideSelfStreamAndVideoConstants" /* 20618 */;
-import useHideSelfVideoDefault from "useHideSelfVideo" /* 20620 */;
-import ChannelCallUtils from "ChannelCallUtils" /* 20621 */;
+import useCanInviteMembers from "useCanInviteMembers" /* 19225 */;
+import useInviteMembersCallback from "useInviteMembersCallback" /* 19226 */;
+import AssetRegistryDefault4 from "AssetRegistry" /* 19242 */;
+import AssetRegistryDefault5 from "AssetRegistry" /* 19243 */;
+import useSoundboardConfig from "useSoundboardConfig" /* 19281 */;
+import HideSelfStreamAndVideoConstants from "HideSelfStreamAndVideoConstants" /* 20619 */;
+import useHideSelfVideoDefault from "useHideSelfVideo" /* 20621 */;
+import ChannelCallUtils from "ChannelCallUtils" /* 20622 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
@@ -455,7 +455,7 @@ export function HideSelfVideo() {
             const tmp2 = closure_0;
             if (!tmp2) {
               const VIDEO = constants.VIDEO;
-              const f141314 = () => f141314(!VIDEO);
+              const f141356 = () => f141356(!VIDEO);
               let obj = actions_AlertActionCreatorsDefault;
               const obj2 = {
                 importer() {

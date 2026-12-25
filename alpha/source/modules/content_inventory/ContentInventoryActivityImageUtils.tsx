@@ -1,10 +1,10 @@
-// Module ID: 16265
-// Function ID: 16266
+// Module ID: 16266
+// Function ID: 16267
 // Name: ContentInventoryActivityImageUtils
-// Dependencies: [19, 2174, 1071, 2153, 9005, 7970, 1114, 16266, 9575, 16267, 10846, 1419, 16192, 7643, 16271, 5788, 7840, 504, 1259, 9008, 2]
+// Dependencies: [19, 2174, 1071, 2153, 9005, 7970, 1114, 16267, 9575, 16268, 10846, 1419, 16193, 7643, 16272, 5788, 7840, 504, 1259, 9008, 2]
 // Exports: getApplicationImage, useImageForActivity, useImageForContentEntry
 
-// Module 16265 (ContentInventoryActivityImageUtils)
+// Module 16266 (ContentInventoryActivityImageUtils)
 import react from "react" /* 19 */;
 import intl5 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -18,9 +18,9 @@ import ContentInventoryTypes from "ContentInventoryTypes" /* 9005 */;
 import isCrunchyrollActivityDefault from "isCrunchyrollActivity" /* 9008 */;
 import useGame2 from "useGame" /* 9575 */;
 import StageChannelRichPresenceUtils from "StageChannelRichPresenceUtils" /* 10846 */;
-import isOnXboxDefault from "isOnXbox" /* 16192 */;
-import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 16266 */;
-import isOnPlayStationDefault from "isOnPlayStation" /* 16271 */;
+import isOnXboxDefault from "isOnXbox" /* 16193 */;
+import useEntryActivityAndApplicationDefault from "useEntryActivityAndApplication" /* 16267 */;
+import isOnPlayStationDefault from "isOnPlayStation" /* 16272 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -239,7 +239,7 @@ function useRichImageForActivity(activity, activityApplication) {
   }
   const data = useGame(canonicalGameId).data;
   if (null == activity) {
-    return { largeImage: "t", smallImage: "formatToPlainString" };
+    return { largeImage: "paddingBottom", smallImage: "color" };
   } else {
     let large_image;
     if (activity != null) {

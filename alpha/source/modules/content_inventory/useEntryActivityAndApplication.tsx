@@ -1,13 +1,13 @@
-// Module ID: 16266
-// Function ID: 16267
+// Module ID: 16267
+// Function ID: 16268
 // Name: useEntryActivityAndApplication
-// Dependencies: [32, 5249, 16099, 504, 7840, 2]
+// Dependencies: [32, 5249, 16100, 504, 7840, 2]
 // Exports: default
 
-// Module 16266 (useEntryActivityAndApplication)
+// Module 16267 (useEntryActivityAndApplication)
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
-import ContentInventoryActivityStore from "ContentInventoryActivityStore" /* 16099 */;
+import ContentInventoryActivityStore from "ContentInventoryActivityStore" /* 16100 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

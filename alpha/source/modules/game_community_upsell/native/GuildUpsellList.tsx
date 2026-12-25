@@ -1,18 +1,18 @@
-// Module ID: 19032
-// Function ID: 19033
+// Module ID: 19033
+// Function ID: 19034
 // Name: GuildUpsellList
-// Dependencies: [5, 32, 19, 17, 18264, 21, 5398, 575, 5932, 1267, 1510, 504, 7834, 7861, 19033, 7792, 2]
+// Dependencies: [5, 32, 19, 17, 18265, 21, 5398, 575, 5932, 1267, 1510, 504, 7834, 7861, 19034, 7792, 2]
 // Exports: GuildUpsellList
 
-// Module 19032 (GuildUpsellList)
+// Module 19033 (GuildUpsellList)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
-import GameCommunityMultiGuildUpsellCardDefault from "GameCommunityMultiGuildUpsellCard" /* 19033 */;
+import GameCommunityMultiGuildUpsellCardDefault from "GameCommunityMultiGuildUpsellCard" /* 19034 */;
 import _asyncToGenerator_mod from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 18264 */;
+import MobileGameCommunitiesStore from "MobileGameCommunitiesStore" /* 18265 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
 
@@ -84,8 +84,8 @@ export function GuildUpsellList(numColumns) {
   const items2 = [first1];
   const callback2 = first.useCallback(_asyncToGenerator(async () => {
     let closure_0;
-    const tmp21 = first1;
-    if (tmp21) {
+    const tmp19 = first1;
+    if (tmp19) {
       const tmp8 = first;
       if (first.numColumns !== numColumns) {
         if (!tmp8.isInHeader) {

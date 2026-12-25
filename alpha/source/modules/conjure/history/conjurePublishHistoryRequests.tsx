@@ -14,18 +14,18 @@ let obj = function _fetchPublishHistory() {
     let c3;
     let c4;
     let closure_2;
-    let tmp12;
+    let tmp10;
     let closure_0 = arg0;
     let closure_1 = arg1;
     const fetchConjureWorker = conjureWorkerFetch.fetchConjureWorker;
-    const tmp10 = closure_0;
-    const tmp11 = closure_1;
+    const tmp18 = closure_0;
+    const tmp19 = closure_1;
     if (null != closure_1) {
-      const obj4 = { before: tmp11 };
-      tmp12 = obj4;
+      const obj4 = { before: tmp19 };
+      tmp10 = obj4;
     }
-    const obj5 = { query: tmp12 };
-    closure_0 = await fetchConjureWorker(tmp10, "/agent/publish-history", obj5);
+    const obj5 = { query: tmp10 };
+    closure_0 = await fetchConjureWorker(tmp18, "/agent/publish-history", obj5);
     if (!closure_0.ok) {
       const _Error = Error;
       const _HermesInternal = HermesInternal;

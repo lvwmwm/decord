@@ -1,10 +1,10 @@
-// Module ID: 17072
-// Function ID: 17073
+// Module ID: 17073
+// Function ID: 17074
 // Name: UserProfileEditableTileBannerColorButton
-// Dependencies: [19, 17, 21, 5398, 9000, 17070, 8883, 9084, 575, 12981, 8904, 17060, 1114, 1089, 2]
+// Dependencies: [19, 17, 21, 5398, 9000, 17071, 8883, 9084, 575, 12981, 8904, 17061, 1114, 1089, 2]
 // Exports: default
 
-// Module 17072 (UserProfileEditableTileBannerColorButton)
+// Module 17073 (UserProfileEditableTileBannerColorButton)
 import Fragment from "Fragment" /* 21 */;
 import showCustomColorPickerActionSheetDefault from "showCustomColorPickerActionSheet" /* 12981 */;
 import react from "react" /* 19 */;

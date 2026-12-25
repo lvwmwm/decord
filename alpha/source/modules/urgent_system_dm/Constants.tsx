@@ -1,9 +1,9 @@
-// Module ID: 20874
-// Function ID: 20875
+// Module ID: 20875
+// Function ID: 20876
 // Name: Constants
 // Dependencies: [2]
 
-// Module 20874 (Constants)
+// Module 20875 (Constants)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/urgent_system_dm/Constants.tsx");

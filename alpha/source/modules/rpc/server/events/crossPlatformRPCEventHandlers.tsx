@@ -1,9 +1,9 @@
-// Module ID: 16943
-// Function ID: 16944
+// Module ID: 16944
+// Function ID: 16945
 // Name: crossPlatformRPCEventHandlers
-// Dependencies: [2174, 2148, 5268, 5986, 5250, 5311, 5262, 2140, 5594, 5302, 1392, 5590, 6083, 1071, 14756, 14759, 7962, 6068, 16861, 16855, 6042, 12, 16865, 16858, 7955, 6184, 16864, 1083, 558, 7960, 16944, 2]
+// Dependencies: [2174, 2148, 5268, 5986, 5250, 5311, 5262, 2140, 5594, 5302, 1392, 5590, 6083, 1071, 14756, 14759, 7962, 6068, 16862, 16856, 6042, 12, 16866, 16859, 7955, 6184, 16865, 1083, 558, 7960, 16945, 2]
 
-// Module 16943 (crossPlatformRPCEventHandlers)
+// Module 16944 (crossPlatformRPCEventHandlers)
 import _modDef12 from "module_12" /* 12 */;
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import BigFlagUtilsAll from "BigFlagUtils" /* 1083 */;
@@ -15,11 +15,11 @@ import transformUserDefault from "transformUser" /* 7960 */;
 import RPCErrorDefault from "RPCError" /* 7962 */;
 import createRpcJoiSchemaObjectDefault from "createRpcJoiSchemaObject" /* 14756 */;
 import RPCHelpers from "RPCHelpers" /* 14759 */;
-import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16855 */;
-import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16858 */;
-import guildVoice from "guildVoice" /* 16861 */;
-import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16864 */;
-import transformApplicationDefault from "transformApplication" /* 16944 */;
+import ConjureVoiceSessionCoordinatorDefault from "ConjureVoiceSessionCoordinator" /* 16856 */;
+import validateConjureAppFrameDefault from "validateConjureAppFrame" /* 16859 */;
+import guildVoice from "guildVoice" /* 16862 */;
+import activityInstanceConnectedParticipants from "activityInstanceConnectedParticipants" /* 16865 */;
+import transformApplicationDefault from "transformApplication" /* 16945 */;
 import ApplicationStore from "ApplicationStore" /* 2174 */;
 import RunningGameStore from "RunningGameStore" /* 2148 */;
 import ApplicationStreamingStore from "ApplicationStreamingStore" /* 5986 */;
@@ -33,7 +33,7 @@ import UserStore from "UserStore" /* 1392 */;
 import VoiceStateStore from "VoiceStateStore" /* 5590 */;
 import Constants_mod from "Constants" /* 6083 */;
 import Constants_mod2 from "Constants" /* 1071 */;
-import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16865 */;
+import CONTEXT_MENU_ICON_NAMES_mod from "CONTEXT_MENU_ICON_NAMES" /* 16866 */;
 import size from "module_2" /* 2 */;
 
 let application, gameForPID, streamerActiveStreamMetadata;
@@ -214,10 +214,10 @@ let obj4 = {
   handler(args) {
     const channel_id = args.args.channel_id;
     const socket = args.socket;
-    let obj = channel_id(16861);
+    let obj = channel_id(16862);
     const tmp = channel_id;
     if (obj.isGuildVoiceSocket(socket)) {
-      const tmpResult = tmp(16861);
+      const tmpResult = tmp(16862);
       const guildVoiceChannel = tmpResult.getGuildVoiceChannel(channel_id);
     }
     if (null == ChannelStore.getChannel(channel_id)) {
@@ -275,10 +275,10 @@ const obj6 = {
   handler(args) {
     const channel_id = args.args.channel_id;
     const socket = args.socket;
-    let obj = channel_id(16861);
+    let obj = channel_id(16862);
     const tmp = channel_id;
     if (obj.isGuildVoiceSocket(socket)) {
-      const tmpResult = tmp(16861);
+      const tmpResult = tmp(16862);
       const guildVoiceChannel = tmpResult.getGuildVoiceChannel(channel_id);
     }
     if (null == ChannelStore.getChannel(channel_id)) {
@@ -326,10 +326,10 @@ const obj8 = {
   handler(args) {
     const channel_id = args.args.channel_id;
     const socket = args.socket;
-    let obj = channel_id(16861);
+    let obj = channel_id(16862);
     const tmp = channel_id;
     if (obj.isGuildVoiceSocket(socket)) {
-      const tmpResult = tmp(16861);
+      const tmpResult = tmp(16862);
       const guildVoiceChannel = tmpResult.getGuildVoiceChannel(channel_id);
     }
     if (null == ChannelStore.getChannel(channel_id)) {
@@ -445,7 +445,7 @@ obj2[RPCEvents.VOICE_SESSION_PARTICIPANTS_UPDATE] = {
   handler(args) {
     const session_id = args.args.session_id;
     const socket = args.socket;
-    let obj = socket(16855);
+    let obj = socket(16856);
     const result = obj.validateEventSubscription(socket, session_id);
     return (prevState) => {
       prevState = prevState.prevState;

@@ -1,9 +1,9 @@
-// Module ID: 18104
-// Function ID: 18105
+// Module ID: 18105
+// Function ID: 18106
 // Name: InlineEmojiSuggestionsSetting
 // Dependencies: [8660, 1071, 1259, 5226, 12313, 1114, 13459, 2]
 
-// Module 18104 (InlineEmojiSuggestionsSetting)
+// Module 18105 (InlineEmojiSuggestionsSetting)
 import intl2 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import UserSettings from "UserSettings" /* 5226 */;

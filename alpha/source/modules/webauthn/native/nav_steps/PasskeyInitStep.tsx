@@ -1,10 +1,10 @@
-// Module ID: 17286
-// Function ID: 17287
+// Module ID: 17287
+// Function ID: 17288
 // Name: PasskeyInitStep
-// Dependencies: [5, 32, 19, 17, 17188, 1071, 21, 5398, 575, 504, 17287, 5925, 1114, 6257, 8275, 6141, 17279, 5832, 1189, 17291, 5834, 17292, 2128, 10249, 7113, 7022, 17293, 1509, 6088, 7497, 8095, 8422, 2]
+// Dependencies: [5, 32, 19, 17, 17189, 1071, 21, 5398, 575, 504, 17288, 5925, 1114, 6257, 8275, 6141, 17280, 5832, 1189, 17292, 5834, 17293, 2128, 10249, 7113, 7022, 17294, 1509, 6088, 7497, 8095, 8422, 2]
 // Exports: default
 
-// Module 17286 (PasskeyInitStep)
+// Module 17287 (PasskeyInitStep)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,7 +12,7 @@ import WebAuthnActionCreators from "WebAuthnActionCreators" /* 6088 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import WebAuthnStore from "WebAuthnStore" /* 17188 */;
+import WebAuthnStore from "WebAuthnStore" /* 17189 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;
@@ -53,7 +53,7 @@ function CredentialList(navigation) {
     let tmp7 = View;
     let obj2 = { style: tmp3.upsellContainer, children: items1 };
     let tmp8 = closure_9;
-    items1 = [closure_9(tmp(17287).PasskeysSpotIllustration, { scale: 0.6 }), ];
+    items1 = [closure_9(tmp(17288).PasskeysSpotIllustration, { scale: 0.6 }), ];
     let obj3 = { variant: "body-md/normal", style: tmp3.upsellText, children: intl2.string(tmp(1114).t.FSNwFW) };
     const Text = tmp(5925).Text;
     intl2 = tmp(1114).intl;

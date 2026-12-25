@@ -1,9 +1,9 @@
-// Module ID: 18150
-// Function ID: 18151
+// Module ID: 18151
+// Function ID: 18152
 // Name: VoiceActivityNotificationSetting
 // Dependencies: [8660, 1071, 5343, 12313, 1114, 5226, 1259, 2]
 
-// Module 18150 (VoiceActivityNotificationSetting)
+// Module 18151 (VoiceActivityNotificationSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

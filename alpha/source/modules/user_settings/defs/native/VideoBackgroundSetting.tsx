@@ -1,9 +1,9 @@
-// Module ID: 18650
-// Function ID: 18651
+// Module ID: 18651
+// Function ID: 18652
 // Name: VideoBackgroundSetting
 // Dependencies: [8660, 1071, 5783, 14899, 5778, 5781, 12313, 1114, 14869, 2]
 
-// Module 18650 (VideoBackgroundSetting)
+// Module 18651 (VideoBackgroundSetting)
 import intl2 from "intl" /* 1114 */;
 import applyBackgroundOption from "applyBackgroundOption" /* 5778 */;
 import VideoBackgroundActionCreators from "VideoBackgroundActionCreators" /* 5781 */;

@@ -1,16 +1,16 @@
-// Module ID: 19832
-// Function ID: 19833
+// Module ID: 19833
+// Function ID: 19834
 // Name: ConjureNativeQueuedBar
-// Dependencies: [32, 19, 17, 1392, 21, 5398, 575, 504, 19622, 1114, 4499, 7031, 5925, 12599, 11188, 14381, 13428, 7106, 2]
+// Dependencies: [32, 19, 17, 1392, 21, 5398, 575, 504, 19623, 1114, 4499, 7031, 5925, 12599, 11188, 14381, 13428, 7106, 2]
 // Exports: default
 
-// Module 19832 (ConjureNativeQueuedBar)
+// Module 19833 (ConjureNativeQueuedBar)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl8 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import conjureQueuedMessage from "conjureQueuedMessage" /* 19622 */;
+import conjureQueuedMessage from "conjureQueuedMessage" /* 19623 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;

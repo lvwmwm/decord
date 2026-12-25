@@ -1,18 +1,18 @@
-// Module ID: 19200
-// Function ID: 19201
+// Module ID: 19201
+// Function ID: 19202
 // Name: ConjureYouBarButton
-// Dependencies: [19, 17682, 21, 5398, 575, 15031, 1510, 19112, 7861, 15042, 15047, 19201, 15040, 11146, 2]
+// Dependencies: [19, 17683, 21, 5398, 575, 15031, 1510, 19113, 7861, 15042, 15047, 19202, 15040, 11146, 2]
 
-// Module 19200 (ConjureYouBarButton)
+// Module 19201 (ConjureYouBarButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
 import useConjureWandStatusDefault from "useConjureWandStatus" /* 15031 */;
 import openConjureProjectsSheetDefault from "openConjureProjectsSheet" /* 15042 */;
 import confirmConjureYouBarPinDefault from "confirmConjureYouBarPin" /* 15047 */;
-import YouBarConstants from "YouBarConstants" /* 17682 */;
-import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19112 */;
-import YouBarButtonDefault from "YouBarButton" /* 19201 */;
+import YouBarConstants from "YouBarConstants" /* 17683 */;
+import trackNavButtonClickedDefault from "trackNavButtonClicked" /* 19113 */;
+import YouBarButtonDefault from "YouBarButton" /* 19202 */;
 import react from "react" /* 19 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

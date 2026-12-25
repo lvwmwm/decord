@@ -1,12 +1,12 @@
-// Module ID: 17323
-// Function ID: 17324
+// Module ID: 17324
+// Function ID: 17325
 // Name: AccountDeleteSetting
-// Dependencies: [8660, 17324, 12313, 1114, 2]
+// Dependencies: [8660, 17325, 12313, 1114, 2]
 
-// Module 17323 (AccountDeleteSetting)
+// Module 17324 (AccountDeleteSetting)
 import intl2 from "intl" /* 1114 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
-import handleDisableAccountDefault from "handleDisableAccount" /* 17324 */;
+import handleDisableAccountDefault from "handleDisableAccount" /* 17325 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 

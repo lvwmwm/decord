@@ -1,10 +1,10 @@
-// Module ID: 20425
-// Function ID: 20426
+// Module ID: 20426
+// Function ID: 20427
 // Name: applyActivityOrientationLock
 // Dependencies: [2154, 15023, 2]
 // Exports: default
 
-// Module 20425 (applyActivityOrientationLock)
+// Module 20426 (applyActivityOrientationLock)
 import EmbeddedActivityOrientationLockState from "EmbeddedActivityOrientationLockState" /* 2154 */;
 import applyOrientationLock from "applyOrientationLock" /* 15023 */;
 import size from "module_2" /* 2 */;

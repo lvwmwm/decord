@@ -1,9 +1,9 @@
-// Module ID: 16196
-// Function ID: 16197
+// Module ID: 16197
+// Function ID: 16198
 // Name: RTCConnectionDesyncStore
 // Dependencies: [5591, 5250, 5594, 1392, 5590, 5595, 1071, 5592, 2169, 6021, 10135, 5623, 504, 572, 2]
 
-// Module 16196 (RTCConnectionDesyncStore)
+// Module 16197 (RTCConnectionDesyncStore)
 import get_initializedDefault from "get initialized" /* 504 */;
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import CachedEntriesMapDefault from "CachedEntriesMap" /* 2169 */;

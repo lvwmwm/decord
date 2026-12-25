@@ -1,9 +1,9 @@
-// Module ID: 20763
-// Function ID: 20764
+// Module ID: 20764
+// Function ID: 20765
 // Name: CallTransferManager
-// Dependencies: [5, 5578, 5593, 5986, 502, 5250, 2140, 5594, 1392, 1071, 6747, 5602, 3, 12147, 6754, 504, 5752, 12292, 14886, 14879, 5987, 7785, 5246, 12145, 19265, 19259, 6239, 12148, 12517, 2]
+// Dependencies: [5, 5578, 5593, 5986, 502, 5250, 2140, 5594, 1392, 1071, 6747, 5602, 3, 12147, 6754, 504, 5752, 12292, 14886, 14879, 5987, 7785, 5246, 12145, 19266, 19260, 6239, 12148, 12517, 2]
 
-// Module 20763 (CallTransferManager)
+// Module 20764 (CallTransferManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Timers from "Timers" /* 5246 */;
 import Constants2 from "Constants" /* 5602 */;
@@ -13,7 +13,7 @@ import CallTransferExperiment2 from "CallTransferExperiment" /* 12147 */;
 import CallTransferSession from "CallTransferSession" /* 12148 */;
 import SoundboardActionCreators from "SoundboardActionCreators" /* 12292 */;
 import StreamActionCreators from "StreamActionCreators" /* 12517 */;
-import CallTransferActionCreators from "CallTransferActionCreators" /* 19265 */;
+import CallTransferActionCreators from "CallTransferActionCreators" /* 19266 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import SoundboardStore from "SoundboardStore" /* 5593 */;
@@ -127,7 +127,7 @@ const tmp3 = new LoggerDefault("CallTransferManager");
 let closure_17 = tmp3;
 class CallTransferManager extends AutomaticLifecycleManager {
   constructor() {
-    const f141456 = async (arg0, value) => {
+    const f141498 = async (arg0, value) => {
       closure_0 = arg0;
       if (c6 === 2) {
         c6 = 3;
@@ -202,23 +202,23 @@ class CallTransferManager extends AutomaticLifecycleManager {
     applyArgumentsResult.watchedStreamCarryTimeout = timeout;
     applyArgumentsResult.askedDeviceInfoSessionIds = new Set();
     actions = { POST_CONNECTION_OPEN, VOICE_STATE_UPDATES: POST_CONNECTION_OPEN, PASSIVE_UPDATE_V2: POST_CONNECTION_OPEN, REMOTE_COMMAND_RECEIVED: POST_CONNECTION_OPEN, CALL_TRANSFER_WATCHED_STREAM_REQUESTED: POST_CONNECTION_OPEN, RTC_CONNECTION_STATE: POST_CONNECTION_OPEN };
-    const f124522 = () => {
-      const askedDeviceInfoSessionIds = f124522.askedDeviceInfoSessionIds;
+    const f124556 = () => {
+      const askedDeviceInfoSessionIds = f124556.askedDeviceInfoSessionIds;
       askedDeviceInfoSessionIds.clear();
-      f124522.queryOtherDeviceInfo();
+      f124556.queryOtherDeviceInfo();
     };
     new Set();
-    _asyncToGenerator(f141456);
-    const f124523 = (arg0) => f124523.handleVoiceStateUpdates(arg0);
-    _asyncToGenerator(f141456);
-    const f124524 = (arg0) => f124524.handleVoiceStateUpdates(arg0);
-    _asyncToGenerator(f141456);
-    const f124525 = (payload) => f124525.handleRemoteCommandReceived(payload);
-    _asyncToGenerator(f141456);
-    const f124526 = (sessionId) => f124526.handleWatchedStreamRequested(sessionId);
-    _asyncToGenerator(f141456);
-    const f124527 = (arg0) => f124527.handleRTCConnectionState(arg0);
-    _asyncToGenerator(f141456);
+    _asyncToGenerator(f141498);
+    const f124557 = (arg0) => f124557.handleVoiceStateUpdates(arg0);
+    _asyncToGenerator(f141498);
+    const f124558 = (arg0) => f124558.handleVoiceStateUpdates(arg0);
+    _asyncToGenerator(f141498);
+    const f124559 = (payload) => f124559.handleRemoteCommandReceived(payload);
+    _asyncToGenerator(f141498);
+    const f124560 = (sessionId) => f124560.handleWatchedStreamRequested(sessionId);
+    _asyncToGenerator(f141498);
+    const f124561 = (arg0) => f124561.handleRTCConnectionState(arg0);
+    _asyncToGenerator(f141498);
     applyArgumentsResult.actions = actions;
     let closure_0 = _asyncToGenerator(async (arg0, value) => {
       let closure_4;
@@ -323,7 +323,7 @@ class CallTransferManager extends AutomaticLifecycleManager {
               stream_key = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === tmp4) {
             if (arg0 === 1) {

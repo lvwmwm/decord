@@ -1,10 +1,10 @@
-// Module ID: 20451
-// Function ID: 20452
+// Module ID: 20452
+// Function ID: 20453
 // Name: FramePanelStateContext
-// Dependencies: [19, 20428, 2]
+// Dependencies: [19, 20429, 2]
 
-// Module 20451 (FramePanelStateContext)
-import ActivityPanelStateContext from "ActivityPanelStateContext" /* 20428 */;
+// Module 20452 (FramePanelStateContext)
+import ActivityPanelStateContext from "ActivityPanelStateContext" /* 20429 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

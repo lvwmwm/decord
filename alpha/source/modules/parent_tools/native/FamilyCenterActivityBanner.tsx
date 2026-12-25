@@ -1,10 +1,10 @@
-// Module ID: 17397
-// Function ID: 17398
+// Module ID: 17398
+// Function ID: 17399
 // Name: FamilyCenterActivityBanner
-// Dependencies: [19, 17, 21, 17398, 17399, 17400, 17401, 5398, 8517, 13087, 17402, 575, 13086, 1114, 2935, 6121, 7122, 5925, 2]
+// Dependencies: [19, 17, 21, 17399, 17400, 17401, 17402, 5398, 8517, 13087, 17403, 575, 13086, 1114, 2935, 6121, 7122, 5925, 2]
 // Exports: default
 
-// Module 17397 (FamilyCenterActivityBanner)
+// Module 17398 (FamilyCenterActivityBanner)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;
@@ -15,10 +15,10 @@ import react_native2 from "react-native" /* 7122 */;
 import useUserLinks from "useUserLinks" /* 8517 */;
 import useAgeSpecificText3 from "useAgeSpecificText" /* 13086 */;
 import useIsParentExperienceDefault from "useIsParentExperience" /* 13087 */;
-import _modDef17398 from "module_17398" /* 17398 */;
 import _modDef17399 from "module_17399" /* 17399 */;
 import _modDef17400 from "module_17400" /* 17400 */;
 import _modDef17401 from "module_17401" /* 17401 */;
+import _modDef17402 from "module_17402" /* 17402 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -27,7 +27,7 @@ import size_mod from "module_2" /* 2 */;
 let closure_4;
 let hasOwnProperty;
 let tmp2;
-const FamilyCenterBannerButton = tmp2(17402);
+const FamilyCenterBannerButton = tmp2(17403);
 function FamilyCenterActivityBannerButton() {
   let tmp2Result;
   const tmp = closure_8();
@@ -50,18 +50,18 @@ function FamilyCenterActivityBannerButton() {
 const View = react_native.View;
 ({ jsx: closure_4, jsxs: hasOwnProperty } = Fragment);
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef17398 };
+let obj2 = { uri: _modDef17399 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef17398 };
+let obj3 = { uri: _modDef17399 };
 obj[2] = obj3;
-let obj4 = { uri: _modDef17399 };
+let obj4 = { uri: _modDef17400 };
 obj[3] = obj4;
-let obj5 = { 1: null, 2: { uri: _modDef17400 }, 3: null };
-({ uri: _modDef17400 });
-obj5[2] = { uri: _modDef17400 };
-({ uri: _modDef17400 });
-obj5[3] = { uri: _modDef17401 };
+let obj5 = { 1: null, 2: { uri: _modDef17401 }, 3: null };
 ({ uri: _modDef17401 });
+obj5[2] = { uri: _modDef17401 };
+({ uri: _modDef17401 });
+obj5[3] = { uri: _modDef17402 };
+({ uri: _modDef17402 });
 let createStyles = createStyles_mod;
 let closure_8 = createStyles.createStyles({ container: { width: "100%" } });
 createStyles = createStyles_mod;

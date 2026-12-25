@@ -1,15 +1,15 @@
-// Module ID: 19376
-// Function ID: 19377
+// Module ID: 19377
+// Function ID: 19378
 // Name: GuildDiscoveryCategoryActionCreators
-// Dependencies: [5, 2199, 19377, 1071, 1289, 572, 2]
+// Dependencies: [5, 2199, 19378, 1071, 1289, 572, 2]
 // Exports: addGuildCategory, deleteGuildCategory, fetchMetadataForGuild, fetchSlugForGuild, maybeFetchGuildDiscoveryCategories, saveGuildMetadata, updateGuildDiscoveryMetadataAbout, updateGuildDiscoveryMetadataIsPublished, updateGuildDiscoveryMetadataReasonsToJoin, updateGuildDiscoveryMetadataSocialLinks, updateGuildEmojiDiscoverabilityEnabled, updateGuildKeywords, updateGuildPrimaryCategory
 
-// Module 19376 (GuildDiscoveryCategoryActionCreators)
+// Module 19377 (GuildDiscoveryCategoryActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 19377 */;
+import GuildDiscoveryCategoryStore from "GuildDiscoveryCategoryStore" /* 19378 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;
@@ -158,9 +158,9 @@ obj = function _fetchSlugForGuild() {
           } else {
             if (1 === c4) {
               c3 = 0;
-              const obj7 = { type: "GUILD_DISCOVERY_SLUG_FETCH_FAIL", guildId };
+              const obj8 = { type: "GUILD_DISCOVERY_SLUG_FETCH_FAIL", guildId };
               const obj2 = closure_130_1(closure_130_2[5]);
-              obj2.dispatch(obj7);
+              obj2.dispatch(obj8);
             } else if (arg0 === 1) {
               c5 = 3;
               throw value;
@@ -177,17 +177,17 @@ obj = function _fetchSlugForGuild() {
               const pathname = uRL.pathname;
               slug = pathname.slice(9);
               const obj9 = { type: "GUILD_DISCOVERY_SLUG_FETCH_SUCCESS", slug };
-              const obj8 = closure_130_1(closure_130_2[5]);
-              obj8.dispatch(obj9);
+              const obj7 = closure_130_1(closure_130_2[5]);
+              obj7.dispatch(obj9);
               c3 = 0;
             }
             c5 = 3;
             return { value: "JSON", done: null };
           }
-        } catch (tmp15) {
+        } catch (tmp11) {
           if (0 === c3) {
             c5 = 3;
-            throw tmp15;
+            throw tmp11;
           } else {
             c4 = 1;
           }
@@ -261,7 +261,7 @@ obj = function _saveGuildMetadata() {
               about = undefined;
               is_published = 1;
               reasons_to_join = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === is_published) {
             if (arg0 === 1) {

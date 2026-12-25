@@ -1,9 +1,9 @@
-// Module ID: 18420
-// Function ID: 18421
+// Module ID: 18421
+// Function ID: 18422
 // Name: DesignSystemsTextSetting
-// Dependencies: [8660, 1071, 12313, 18421, 2]
+// Dependencies: [8660, 1071, 12313, 18422, 2]
 
-// Module 18420 (DesignSystemsTextSetting)
+// Module 18421 (DesignSystemsTextSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;

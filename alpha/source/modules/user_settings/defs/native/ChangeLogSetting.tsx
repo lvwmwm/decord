@@ -1,13 +1,13 @@
-// Module ID: 18183
-// Function ID: 18184
+// Module ID: 18184
+// Function ID: 18185
 // Name: ChangeLogSetting
-// Dependencies: [1071, 12313, 1114, 6138, 18184, 2]
+// Dependencies: [1071, 12313, 1114, 6138, 18185, 2]
 
-// Module 18183 (ChangeLogSetting)
+// Module 18184 (ChangeLogSetting)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import CircleInformationIcon from "CircleInformationIcon" /* 6138 */;
-import ChangeLogModal from "ChangeLogModal" /* 18184 */;
+import ChangeLogModal from "ChangeLogModal" /* 18185 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;
 import size from "module_2" /* 2 */;
 

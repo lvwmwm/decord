@@ -1,10 +1,10 @@
-// Module ID: 19122
-// Function ID: 19123
+// Module ID: 19123
+// Function ID: 19124
 // Name: useHomeDrawerGuildTyping
-// Dependencies: [5332, 5253, 5250, 12957, 558, 19119, 19120, 504, 11, 2]
+// Dependencies: [5332, 5253, 5250, 12957, 558, 19120, 19121, 504, 11, 2]
 // Exports: useHomeDrawerGuildTyping
 
-// Module 19122 (useHomeDrawerGuildTyping)
+// Module 19123 (useHomeDrawerGuildTyping)
 import SnowflakeUtilsDefault from "SnowflakeUtils" /* 11 */;
 import shallowEqual from "shallowEqual" /* 558 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;

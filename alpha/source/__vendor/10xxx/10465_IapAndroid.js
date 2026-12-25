@@ -258,8 +258,8 @@ export const getPurchaseHistory = () => {
             return obj6;
           } else {
             c3 = 3;
-            const obj8 = { value, done: true };
-            return obj8;
+            const obj7 = { value, done: true };
+            return obj7;
           }
         } else if (2 === c2) {
           if (arg0 === 1) {
@@ -267,22 +267,22 @@ export const getPurchaseHistory = () => {
             throw value;
           } else if (arg0 === 2) {
             c3 = 3;
-            const obj9 = { value, done: true };
-            return obj9;
+            const obj8 = { value, done: true };
+            return obj8;
           } else {
             tmp = value;
             c2 = 3;
             c3 = 1;
-            const obj10 = { value: closure_1_4.getPurchaseHistoryByType(subs), done: false };
-            return obj10;
+            const obj9 = { value: closure_1_4.getPurchaseHistoryByType(subs), done: false };
+            return obj9;
           }
         } else if (arg0 === 1) {
           c3 = 3;
           throw value;
         } else if (arg0 === 2) {
           c3 = 3;
-          const obj11 = { value, done: true };
-          return obj11;
+          const obj10 = { value, done: true };
+          return obj10;
         } else {
           closure_1 = value;
           c3 = 3;
@@ -361,8 +361,8 @@ export const getAvailablePurchases = () => {
             return obj6;
           } else {
             c3 = 3;
-            const obj8 = { value, done: true };
-            return obj8;
+            const obj7 = { value, done: true };
+            return obj7;
           }
         } else if (2 === c2) {
           if (arg0 === 1) {
@@ -370,22 +370,22 @@ export const getAvailablePurchases = () => {
             throw value;
           } else if (arg0 === 2) {
             c3 = 3;
-            const obj9 = { value, done: true };
-            return obj9;
+            const obj8 = { value, done: true };
+            return obj8;
           } else {
             tmp = value;
             c2 = 3;
             c3 = 1;
-            const obj10 = { value: closure_1_4.getAvailableItemsByType(subs), done: false };
-            return obj10;
+            const obj9 = { value: closure_1_4.getAvailableItemsByType(subs), done: false };
+            return obj9;
           }
         } else if (arg0 === 1) {
           c3 = 3;
           throw value;
         } else if (arg0 === 2) {
           c3 = 3;
-          const obj11 = { value, done: true };
-          return obj11;
+          const obj10 = { value, done: true };
+          return obj10;
         } else {
           closure_1 = value;
           c3 = 3;

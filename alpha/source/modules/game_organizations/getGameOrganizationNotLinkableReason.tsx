@@ -1,10 +1,10 @@
-// Module ID: 21139
-// Function ID: 21140
+// Module ID: 21140
+// Function ID: 21141
 // Name: getGameOrganizationNotLinkableReason
 // Dependencies: [2771, 2]
 // Exports: default
 
-// Module 21139 (getGameOrganizationNotLinkableReason)
+// Module 21140 (getGameOrganizationNotLinkableReason)
 import _modDef2771 from "module_2771" /* 2771 */;
 import size from "module_2" /* 2 */;
 

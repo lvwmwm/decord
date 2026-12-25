@@ -1,10 +1,10 @@
-// Module ID: 21052
-// Function ID: 21053
+// Module ID: 21053
+// Function ID: 21054
 // Name: confirmDiscardIntegrationChanges
 // Dependencies: [5851, 1114, 2]
 // Exports: default
 
-// Module 21052 (confirmDiscardIntegrationChanges)
+// Module 21053 (confirmDiscardIntegrationChanges)
 import intl5 from "intl" /* 1114 */;
 import AlertModal from "AlertModal" /* 5851 */;
 import size from "module_2" /* 2 */;

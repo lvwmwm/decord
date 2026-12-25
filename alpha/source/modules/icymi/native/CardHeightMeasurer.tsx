@@ -1,9 +1,9 @@
-// Module ID: 19426
-// Function ID: 19427
+// Module ID: 19427
+// Function ID: 19428
 // Name: CardHeightMeasurer
-// Dependencies: [19, 17, 21, 19360, 9189, 2]
+// Dependencies: [19, 17, 21, 19361, 9189, 2]
 
-// Module 19426 (CardHeightMeasurer)
+// Module 19427 (CardHeightMeasurer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import ICYMIActionCreatorsDefault from "ICYMIActionCreators" /* 9189 */;
@@ -16,7 +16,7 @@ const memoResult = react.memo(function CardHeightMeasurer(itemId) {
   itemId = itemId.itemId;
   const children = itemId.children;
   const items = [itemId];
-  const width = react.useContext(itemId(19360).ICYMIContext).width;
+  const width = react.useContext(itemId(19361).ICYMIContext).width;
   return <View onLayout={react.useCallback((nativeEvent) => {
     const height = nativeEvent.nativeEvent.layout.height;
     const obj = ICYMIActionCreatorsDefault;

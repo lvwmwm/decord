@@ -1,9 +1,9 @@
-// Module ID: 21512
-// Function ID: 21513
+// Module ID: 21513
+// Function ID: 21514
 // Name: TTITestAction
-// Dependencies: [5, 20639, 5823, 5978, 502, 5250, 5546, 5262, 1071, 3, 572, 10028, 11458, 20796, 1377, 1382, 1259, 5543, 6228, 12699, 9247, 5965, 6074, 8164, 5966, 14997, 18216, 1199, 2]
+// Dependencies: [5, 20640, 5823, 5978, 502, 5250, 5546, 5262, 1071, 3, 572, 10028, 11458, 20797, 1377, 1382, 1259, 5543, 6228, 12699, 9247, 5965, 6074, 8164, 5966, 14997, 18217, 1199, 2]
 
-// Module 21512 (TTITestAction)
+// Module 21513 (TTITestAction)
 import LoggerDefault from "Logger" /* 3 */;
 import AnalyticsUtils from "AnalyticsUtils" /* 1259 */;
 import ProcessUtilsDefault from "ProcessUtils" /* 1377 */;
@@ -13,8 +13,8 @@ import PostConnectionCallbackStore from "PostConnectionCallbackStore" /* 5978 */
 import AuthenticationActionCreatorsDefault from "AuthenticationActionCreators" /* 6074 */;
 import react_nativeDefault from "react-native" /* 10028 */;
 import ComponentProfiler from "ComponentProfiler" /* 11458 */;
-import NativeAppStartup from "NativeAppStartup" /* 20639 */;
-import react_nativeDefault2 from "react-native" /* 20796 */;
+import NativeAppStartup from "NativeAppStartup" /* 20640 */;
+import react_nativeDefault2 from "react-native" /* 20797 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import ExperimentStore from "ExperimentStore" /* 5823 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
@@ -433,7 +433,7 @@ obj = function _setupTTITest() {
               error2 = undefined;
               c6 = 1;
               c7 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
             break;
           }
@@ -1034,13 +1034,13 @@ obj = function _apiLogin() {
             closure_0 = iter;
             obj = password(closure_2_2[10]);
             closure_1 = iter;
-            const f149706 = () => {
+            const f149753 = () => {
               const error = new Error("Unable to login " + closure_0 + ". Login failed with action '" + obj + "'");
               closure_2_1(error);
             };
             function handler(arg0) {
               obj.unsubscribe(closure_1, handler);
-              return f149706(arg0);
+              return f149753(arg0);
             }
             const subscription = obj.subscribe(iter, handler);
           }
@@ -1072,7 +1072,7 @@ function subscribeOnce(subscribe, arg1, arg2) {
   let closure_2 = arg2;
   function handler(arg0) {
     obj.unsubscribe(closure_1, handler);
-    return f149706(arg0);
+    return f149753(arg0);
   }
   return subscribe.subscribe("LOGIN_SUCCESS", handler);
 }

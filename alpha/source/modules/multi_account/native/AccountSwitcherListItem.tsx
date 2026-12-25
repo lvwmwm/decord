@@ -1,10 +1,10 @@
-// Module ID: 15829
-// Function ID: 15830
+// Module ID: 15830
+// Function ID: 15831
 // Name: AccountSwitcherListItem
 // Dependencies: [19, 17, 1411, 5599, 1392, 13844, 21, 5398, 504, 7850, 575, 6138, 5925, 1114, 7031, 5432, 1189, 5598, 2]
 // Exports: default
 
-// Module 15829 (AccountSwitcherListItem)
+// Module 15830 (AccountSwitcherListItem)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;

@@ -1,10 +1,10 @@
-// Module ID: 18124
-// Function ID: 18125
+// Module ID: 18125
+// Function ID: 18126
 // Name: CustomStatusNotificationSettings
 // Dependencies: [8660, 1071, 5343, 5226, 1198, 1259, 12313, 1114, 2]
 // Exports: onChange
 
-// Module 18124 (CustomStatusNotificationSettings)
+// Module 18125 (CustomStatusNotificationSettings)
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;
 import preloaded_user_settings from "preloaded_user_settings" /* 1198 */;

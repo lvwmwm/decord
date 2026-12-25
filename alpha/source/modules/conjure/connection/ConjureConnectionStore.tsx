@@ -1,7 +1,7 @@
 // Module ID: 8038
 // Function ID: 8039
 // Name: ConjureConnectionStore
-// Dependencies: [32, 5, 1392, 7978, 8039, 5552, 8042, 8043, 8044, 8046, 8047, 8048, 8049, 8050, 7999, 8051, 8052, 8053, 8054, 572, 8055, 8057, 8058, 8059, 8062, 8064, 8065, 8066, 8067, 11044, 11083, 11298, 11024, 11169, 15558, 15559, 15560, 15561, 8056, 15562, 15556, 7996, 11326, 559, 15563, 7995, 15564, 8070, 15565, 11025, 11171, 504, 2]
+// Dependencies: [32, 5, 1392, 7978, 8039, 5552, 8042, 8043, 8044, 8046, 8047, 8048, 8049, 8050, 7999, 8051, 8052, 8053, 8054, 572, 8055, 8057, 8058, 8059, 8062, 8064, 8065, 8066, 8067, 11044, 11083, 11298, 11024, 11169, 15559, 15560, 15561, 15562, 8056, 15563, 15557, 7996, 11326, 559, 15564, 7995, 15565, 8070, 15566, 11025, 11171, 504, 2]
 // Exports: closeConnection, interruptTurn, loadOlderHistory, openConjureBuilder, optimisticMessageId, resetHistoryPaging, sendUserMessage, showUserMessage, stageModelSettings, subscribeDebugBacklog, withdrawUserMessage
 
 // Module 8038 (ConjureConnectionStore)
@@ -26,12 +26,12 @@ import conjurePublishEvalConnection from "conjurePublishEvalConnection" /* 11083
 import conjureSettingsConnection from "conjureSettingsConnection" /* 11169 */;
 import conjureMediaTickets from "conjureMediaTickets" /* 11171 */;
 import conjurePublishScheduleRequests from "conjurePublishScheduleRequests" /* 11298 */;
-import conjurePreviewClaims from "conjurePreviewClaims" /* 15556 */;
-import conjureAppBuildRequestConnection from "conjureAppBuildRequestConnection" /* 15558 */;
-import conjureProjectConnection from "conjureProjectConnection" /* 15559 */;
-import conjureUsageConnection from "conjureUsageConnection" /* 15560 */;
-import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15561 */;
-import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15565 */;
+import conjurePreviewClaims from "conjurePreviewClaims" /* 15557 */;
+import conjureAppBuildRequestConnection from "conjureAppBuildRequestConnection" /* 15559 */;
+import conjureProjectConnection from "conjureProjectConnection" /* 15560 */;
+import conjureUsageConnection from "conjureUsageConnection" /* 15561 */;
+import conjurePreviewBotConnection from "conjurePreviewBotConnection" /* 15562 */;
+import conjureLinkEmbeds from "conjureLinkEmbeds" /* 15566 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import UserStore from "UserStore" /* 1392 */;
@@ -652,7 +652,7 @@ function connect(projectId) {
     const self3 = this;
     const self4 = this;
     tmp7 = new conjureWebSocket(559)(1000, 30000);
-    conjureSocketHeartbeat = new tmp22(15563).ConjureSocketHeartbeat(() => conjureWebSocket.sendPing(), () => {
+    conjureSocketHeartbeat = new tmp22(15564).ConjureSocketHeartbeat(() => conjureWebSocket.sendPing(), () => {
       const value = map.get(projectId);
       const tmp = projectId;
       if (null != value) {

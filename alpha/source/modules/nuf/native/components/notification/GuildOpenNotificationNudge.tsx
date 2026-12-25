@@ -1,17 +1,17 @@
-// Module ID: 19430
-// Function ID: 19431
+// Module ID: 19431
+// Function ID: 19432
 // Name: GuildOpenNotificationNudge
-// Dependencies: [32, 19, 5311, 5262, 5767, 6265, 13836, 13841, 1071, 21, 504, 19431, 1114, 18116, 13842, 7640, 5570, 9916, 5234, 13843, 5834, 19430, 2128, 2]
+// Dependencies: [32, 19, 5311, 5262, 5767, 6265, 13836, 13841, 1071, 21, 504, 19432, 1114, 18117, 13842, 7640, 5570, 9916, 5234, 13843, 5834, 19431, 2128, 2]
 // Exports: default, useGuildOpenNudge
 
-// Module 19430 (GuildOpenNotificationNudge)
+// Module 19431 (GuildOpenNotificationNudge)
 import Fragment from "Fragment" /* 21 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import GuildOnboardingUtils from "GuildOnboardingUtils" /* 7640 */;
 import PushNotificationPermissionStore2 from "PushNotificationPermissionStore" /* 13836 */;
 import PushNotificationActionCreators from "PushNotificationActionCreators" /* 13843 */;
-import NotificationNudgeBottomSheetDefault from "NotificationNudgeBottomSheet" /* 19431 */;
+import NotificationNudgeBottomSheetDefault from "NotificationNudgeBottomSheet" /* 19432 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -81,7 +81,7 @@ export function useGuildOpenNudge() {
     }
     return guildId;
   });
-  let obj2 = stateFromStores3(18116);
+  let obj2 = stateFromStores3(18117);
   const inHoldout = obj2.useConfig({ location: "useGuildOpenNudge" }).inHoldout;
   let obj3 = stateFromStores(13842);
   const canSeePushNotificationNudge = obj3.useCanSeePushNotificationNudge();
@@ -194,7 +194,7 @@ export function useGuildOpenNudge() {
       const result = obj.setPushPermissionReactivationSeen(PermissionPromptType.GUILD_OPEN_BOTTOM_SHEET);
       const obj3 = { guildId: tmp, markAsDismissed };
       const obj2 = ActionSheetActionCreatorsDefault;
-      obj2.openLazy(asyncRequire(19430, dependencyMap.paths), c16, obj3);
+      obj2.openLazy(asyncRequire(19431, dependencyMap.paths), c16, obj3);
     }
   }, items6);
 }

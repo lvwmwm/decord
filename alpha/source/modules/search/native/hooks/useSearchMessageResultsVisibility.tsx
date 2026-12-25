@@ -1,12 +1,12 @@
-// Module ID: 19944
-// Function ID: 19945
+// Module ID: 19945
+// Function ID: 19946
 // Name: useSearchMessageResultsVisibility
-// Dependencies: [19, 2127, 19945, 504, 1091, 12414, 2]
+// Dependencies: [19, 2127, 19946, 504, 1091, 12414, 2]
 // Exports: default
 
-// Module 19944 (useSearchMessageResultsVisibility)
+// Module 19945 (useSearchMessageResultsVisibility)
 import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12414 */;
-import useSearchResultsNavigationFocusedDefault from "useSearchResultsNavigationFocused" /* 19945 */;
+import useSearchResultsNavigationFocusedDefault from "useSearchResultsNavigationFocused" /* 19946 */;
 import react from "react" /* 19 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 import size from "module_2" /* 2 */;

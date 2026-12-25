@@ -167,15 +167,15 @@ class I18N extends EventEmitter {
     let getLanguages;
     let initialLocale;
     let tmp8;
-    const f86677 = (resolveLanguageLoaded) => {
+    const f86690 = (resolveLanguageLoaded) => {
       obj.resolveLanguageLoaded = resolveLanguageLoaded;
     };
     ({ initialLocale, getLanguages } = getMessages);
     getMessages = getMessages.getMessages;
     const obj = new I18N(tmp4, tmp3, new.target, this, tmp2, tmp, getLanguages);
     _instance_members_initializer_I18N_();
-    obj.initialLanguageLoad = new Promise(f86677);
-    new Promise(f86677);
+    obj.initialLanguageLoad = new Promise(f86690);
+    new Promise(f86690);
     obj._languages = getLanguages();
     if (null != window.Proxy) {
       const self2 = this;

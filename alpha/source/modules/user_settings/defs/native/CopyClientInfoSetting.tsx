@@ -1,10 +1,10 @@
-// Module ID: 18199
-// Function ID: 18200
+// Module ID: 18200
+// Function ID: 18201
 // Name: CopyClientInfoSetting
 // Dependencies: [12269, 21, 1382, 5834, 12769, 7868, 6115, 1114, 10033, 7878, 7876, 7817, 1383, 6134, 5355, 12313, 6817, 5226, 2]
 // Exports: getClientInfoString
 
-// Module 18199 (CopyClientInfoSetting)
+// Module 18200 (CopyClientInfoSetting)
 import intl8 from "intl" /* 1114 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import UserSettings from "UserSettings" /* 5226 */;

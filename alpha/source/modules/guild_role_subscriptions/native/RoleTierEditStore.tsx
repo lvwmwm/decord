@@ -1,14 +1,14 @@
-// Module ID: 21305
-// Function ID: 21306
+// Module ID: 21306
+// Function ID: 21307
 // Name: RoleTierEditStore
-// Dependencies: [32, 5, 1266, 1261, 7913, 5314, 5934, 17833, 2]
+// Dependencies: [32, 5, 1266, 1261, 7913, 5314, 5934, 17834, 2]
 // Exports: resetImperatively, useCurrentTierEditScene, useGroupCoverState, useGroupDescriptionState, useGroupIsFullGateState, usePriceTiersAvailableInGuild, useResetTierEditState
 
-// Module 21305 (RoleTierEditStore)
+// Module 21306 (RoleTierEditStore)
 import react_native from "react-native" /* 1266 */;
 import _slicedToArray2 from "_slicedToArray" /* 5314 */;
 import GuildRoleSubscriptionsHttpApiAll from "GuildRoleSubscriptionsHttpApi" /* 7913 */;
-import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17833 */;
+import GuildRoleSubscriptionsHooks from "GuildRoleSubscriptionsHooks" /* 17834 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import module_1261 from "module_1261" /* 1261 */;

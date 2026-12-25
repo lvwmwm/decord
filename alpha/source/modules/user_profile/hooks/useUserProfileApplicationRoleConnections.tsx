@@ -1,10 +1,10 @@
-// Module ID: 16409
-// Function ID: 16410
+// Module ID: 16410
+// Function ID: 16411
 // Name: useUserProfileApplicationRoleConnections
 // Dependencies: [19, 8027, 504, 2]
 // Exports: default
 
-// Module 16409 (useUserProfileApplicationRoleConnections)
+// Module 16410 (useUserProfileApplicationRoleConnections)
 import react from "react" /* 19 */;
 import UserProfileStore from "UserProfileStore" /* 8027 */;
 import size from "module_2" /* 2 */;

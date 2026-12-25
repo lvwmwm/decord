@@ -1,10 +1,10 @@
-// Module ID: 21157
-// Function ID: 21158
+// Module ID: 21158
+// Function ID: 21159
 // Name: GameOrganizationSection
 // Dependencies: [19, 17, 21, 5398, 575, 5924, 5925, 12430, 7031, 2]
 // Exports: default
 
-// Module 21157 (GameOrganizationSection)
+// Module 21158 (GameOrganizationSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;

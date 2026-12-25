@@ -1,9 +1,9 @@
-// Module ID: 18506
-// Function ID: 18507
+// Module ID: 18507
+// Function ID: 18508
 // Name: CollectiblesShopOpenTriggerPoint
 // Dependencies: [5824, 10508, 2]
 
-// Module 18506 (CollectiblesShopOpenTriggerPoint)
+// Module 18507 (CollectiblesShopOpenTriggerPoint)
 import ExperimentConstants from "ExperimentConstants" /* 5824 */;
 import Helpers from "Helpers" /* 10508 */;
 import size from "module_2" /* 2 */;

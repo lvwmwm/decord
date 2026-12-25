@@ -1,9 +1,9 @@
-// Module ID: 17816
-// Function ID: 17817
+// Module ID: 17817
+// Function ID: 17818
 // Name: QuestDockLimitedTimePill
 // Dependencies: [19, 17, 21, 5398, 575, 12663, 5925, 1114, 2]
 
-// Module 17816 (QuestDockLimitedTimePill)
+// Module 17817 (QuestDockLimitedTimePill)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;

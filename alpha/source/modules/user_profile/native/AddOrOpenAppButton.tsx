@@ -1,10 +1,10 @@
-// Module ID: 16261
-// Function ID: 16262
+// Module ID: 16262
+// Function ID: 16263
 // Name: AddOrOpenAppButton
 // Dependencies: [5, 32, 19, 10167, 1071, 1508, 21, 13612, 12890, 5834, 7868, 13597, 6115, 1384, 12978, 9767, 1114, 5939, 575, 7835, 8193, 5991, 1635, 1259, 2]
 // Exports: default
 
-// Module 16261 (AddOrOpenAppButton)
+// Module 16262 (AddOrOpenAppButton)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import AppLauncherNativeConstants from "AppLauncherNativeConstants" /* 1508 */;

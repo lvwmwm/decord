@@ -1,7 +1,7 @@
 // Module ID: 6800
 // Function ID: 6801
 // Name: GuildActionCreators
-// Dependencies: [109, 5, 6801, 502, 6263, 5329, 5262, 5302, 5767, 1392, 1071, 1096, 5832, 1114, 572, 6802, 6804, 1289, 6805, 7630, 2128, 6073, 7891, 7896, 5550, 7902, 15506, 5772, 1267, 5335, 1083, 8205, 5222, 1259, 15575, 1100, 6068, 6096, 2]
+// Dependencies: [109, 5, 6801, 502, 6263, 5329, 5262, 5302, 5767, 1392, 1071, 1096, 5832, 1114, 572, 6802, 6804, 1289, 6805, 7630, 2128, 6073, 7891, 7896, 5550, 7902, 15506, 5772, 1267, 5335, 1083, 8205, 5222, 1259, 15576, 1100, 6068, 6096, 2]
 
 // Module 6800 (GuildActionCreators)
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -17,7 +17,7 @@ import AgeGateUtils from "AgeGateUtils" /* 6068 */;
 import SpoilerChannelUtils from "SpoilerChannelUtils" /* 6096 */;
 import GuildTemplateTooltipActionCreatorsDefault from "GuildTemplateTooltipActionCreators" /* 8205 */;
 import LurkerActionCreators from "LurkerActionCreators" /* 15506 */;
-import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 15575 */;
+import getPreviousSafeRouteForNsfwReturnDefault from "getPreviousSafeRouteForNsfwReturn" /* 15576 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import BulkBanStore from "BulkBanStore" /* 6801 */;
@@ -133,7 +133,7 @@ let obj = function _joinGuild() {
               closure_11 = undefined;
               c7 = 1;
               c8 = 1;
-              return { value: "formatToPlainString", done: null };
+              return { value: "formatToPlainString", done: true };
             }
           } else if (1 === c7) {
             if (arg0 === 1) {
@@ -1532,13 +1532,13 @@ obj = {
   getGuildRoleConnectionsConfigurations(guildId) {
     return (async () => {
       let c1;
-      let obj4;
+      let obj7;
       let v3;
       const HTTP = guildId(dependencyMap[17]).HTTP;
-      const obj5 = { url: closure_1_16.GUILD_ROLE_CONNECTIONS_CONFIGURATIONS(closure_0), oldFormErrors: true, rejectWithError: obj4.rejectWithMigratedError() };
+      const obj4 = { url: closure_1_16.GUILD_ROLE_CONNECTIONS_CONFIGURATIONS(closure_0), oldFormErrors: true, rejectWithError: obj7.rejectWithMigratedError() };
       const get = HTTP.get;
-      obj4 = guildId(dependencyMap[17]);
-      await get(obj5);
+      obj7 = guildId(dependencyMap[17]);
+      await get(obj4);
       return arg1.body;
     })();
   }

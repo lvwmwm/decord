@@ -1,20 +1,20 @@
-// Module ID: 19674
-// Function ID: 19675
+// Module ID: 19675
+// Function ID: 19676
 // Name: ConjureMessageAuthor
-// Dependencies: [19, 17, 21, 5398, 575, 19665, 19675, 5925, 7031, 1114, 12366, 5598, 19676, 4499, 1189, 6121, 19679, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 19666, 19676, 5925, 7031, 1114, 12366, 5598, 19677, 4499, 1189, 6121, 19680, 2]
 // Exports: ConjureAvatar, ConjureHeader, ConjureUserAvatar, ConjureUserHeader
 
-// Module 19674 (ConjureMessageAuthor)
+// Module 19675 (ConjureMessageAuthor)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import FastImageDefault from "FastImage" /* 6121 */;
-import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19665 */;
-import ConjureMessageTime from "ConjureMessageTime" /* 19675 */;
-import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19676 */;
-import AssetRegistryDefault from "AssetRegistry" /* 19679 */;
+import ConjureNativeStatusLine from "ConjureNativeStatusLine" /* 19666 */;
+import ConjureMessageTime from "ConjureMessageTime" /* 19676 */;
+import ConjureMessageActionSheet from "ConjureMessageActionSheet" /* 19677 */;
+import AssetRegistryDefault from "AssetRegistry" /* 19680 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

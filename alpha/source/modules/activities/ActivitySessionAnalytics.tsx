@@ -1,10 +1,10 @@
-// Module ID: 16875
-// Function ID: 16876
+// Module ID: 16876
+// Function ID: 16877
 // Name: ActivitySessionAnalytics
-// Dependencies: [5, 2174, 5578, 9898, 5250, 5594, 1392, 16876, 5249, 1071, 11206, 1383, 14670, 8082, 10105, 6161, 11228, 1273, 11225, 5818, 1259, 10172, 6166, 10114, 2]
+// Dependencies: [5, 2174, 5578, 9898, 5250, 5594, 1392, 16877, 5249, 1071, 11206, 1383, 14670, 8082, 10105, 6161, 11228, 1273, 11225, 5818, 1259, 10172, 6166, 10114, 2]
 // Exports: getActiveAnalyticsSessionIDs, getShelfItemTrackingProperties, trackFrameSessionEnd, trackFrameSessionStart, trackFrameSessionStartFailed
 
-// Module 16875 (ActivitySessionAnalytics)
+// Module 16876 (ActivitySessionAnalytics)
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import v1 from "v1" /* 1273 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
@@ -23,7 +23,7 @@ import QuestStore from "QuestStore" /* 9898 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import RTCConnectionStore from "RTCConnectionStore" /* 5594 */;
 import UserStore from "UserStore" /* 1392 */;
-import ActivityShelfStore from "ActivityShelfStore" /* 16876 */;
+import ActivityShelfStore from "ActivityShelfStore" /* 16877 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
@@ -34,7 +34,7 @@ let closure_12;
 let map1;
 let tmp2;
 const QuestMatchingUtils = tmp2(10105);
-const f114593 = (userStatus) => {
+const f114624 = (userStatus) => {
   userStatus = userStatus.userStatus;
   let enrolledAt;
   if (userStatus != null) {
@@ -90,7 +90,7 @@ function maybeEmitFrameSessionMetricsForQuest(applicationId, name) {
     if (eligibleQuestsForApplicationId.length > 0) {
       const _HermesInternal2 = HermesInternal;
       const items = ["application_id:" + applicationId];
-      const found = eligibleQuestsForApplicationId.find(f114593);
+      const found = eligibleQuestsForApplicationId.find(f114624);
       let id;
       if (found != null) {
         id = found.id;
@@ -388,7 +388,7 @@ export function trackFrameSessionStart(applicationId, analyticsContext) {
         if (eligibleQuestsForApplicationId.length > 0) {
           const _HermesInternal2 = HermesInternal;
           const items2 = ["application_id:" + applicationId];
-          const found = eligibleQuestsForApplicationId.find(f114593);
+          const found = eligibleQuestsForApplicationId.find(f114624);
           let id;
           if (found != null) {
             id = found.id;

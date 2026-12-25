@@ -1,10 +1,10 @@
-// Module ID: 19362
-// Function ID: 19363
+// Module ID: 19363
+// Function ID: 19364
 // Name: ICYMICustomScoresModal
-// Dependencies: [19, 21, 10892, 5398, 575, 7534, 9285, 1114, 10902, 19363, 19364, 2]
+// Dependencies: [19, 21, 10892, 5398, 575, 7534, 9285, 1114, 10902, 19364, 19365, 2]
 // Exports: default
 
-// Module 19362 (ICYMICustomScoresModal)
+// Module 19363 (ICYMICustomScoresModal)
 import nativeDefault from "native" /* 575 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

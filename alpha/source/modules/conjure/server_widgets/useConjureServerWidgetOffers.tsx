@@ -1,14 +1,14 @@
-// Module ID: 16355
-// Function ID: 16356
+// Module ID: 16356
+// Function ID: 16357
 // Name: useConjureServerWidgetOffers
-// Dependencies: [5, 19, 7987, 5262, 1392, 11038, 559, 16356, 16357, 8019, 1289, 504, 1456, 5790, 11037, 15402, 8031, 2]
+// Dependencies: [5, 19, 7987, 5262, 1392, 11038, 559, 16357, 16358, 8019, 1289, 504, 1456, 5790, 11037, 15402, 8031, 2]
 // Exports: default
 
-// Module 16355 (useConjureServerWidgetOffers)
+// Module 16356 (useConjureServerWidgetOffers)
 import BackoffDefault from "Backoff" /* 559 */;
 import UserProfileApplicationWidgetTypes from "UserProfileApplicationWidgetTypes" /* 8031 */;
-import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16356 */;
-import useAddableWidgets from "useAddableWidgets" /* 16357 */;
+import ApplicationWidgetConfigStatus from "ApplicationWidgetConfigStatus" /* 16357 */;
+import useAddableWidgets from "useAddableWidgets" /* 16358 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import ApplicationWidgetConfigStore from "ApplicationWidgetConfigStore" /* 7987 */;
@@ -185,12 +185,12 @@ let obj = function _loadWidgetConfigs() {
                     c6 = 3;
                     return { value: "JSON", done: null };
                   }
-                } catch (tmp32) {
-                  closure_3 = tmp32;
+                } catch (tmp30) {
+                  closure_3 = tmp30;
                   if (0 === c4) {
                     c6 = 3;
-                    throw tmp32;
-                  } else if (1 === tmp34) {
+                    throw tmp30;
+                  } else if (1 === tmp32) {
                     c5 = 1;
                   } else {
                     c5 = 4;
@@ -218,7 +218,6 @@ let obj = function _loadWidgetConfigs() {
           closure_2.return();
           throw closure_10;
         } else {
-          let method;
           if (2 === tmp3) {
             c9 = 2;
             if (arg0 === 1) {
@@ -229,7 +228,7 @@ let obj = function _loadWidgetConfigs() {
               if (arg0 === 2) {
                 c4 = value;
                 c9 = 1;
-                method = HermesBuiltin.getMethod("return");
+                const method = HermesBuiltin.getMethod("return");
                 if (method === undefined) {
                   c9 = 0;
                   closure_2.return();
@@ -281,7 +280,6 @@ let obj = function _loadWidgetConfigs() {
               }
             }
           }
-          const tmp34 = method;
           value2 = iter3.value;
           if (0 !== value2) {
             const tmp37 = value2;
@@ -296,6 +294,7 @@ let obj = function _loadWidgetConfigs() {
           }
           c9 = 0;
         }
+        const tmp30 = next;
         iter3 = next(tmp15);
         const tmp32 = iter3;
         HermesBuiltin.ensureObject("iterator.next() did not return an object");

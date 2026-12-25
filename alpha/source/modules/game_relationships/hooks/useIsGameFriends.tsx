@@ -1,10 +1,10 @@
-// Module ID: 16395
-// Function ID: 16396
+// Module ID: 16396
+// Function ID: 16397
 // Name: useIsGameFriends
 // Dependencies: [32, 10018, 1071, 504, 6256, 2]
 // Exports: useIsGameFriends
 
-// Module 16395 (useIsGameFriends)
+// Module 16396 (useIsGameFriends)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import GameRelationshipStore from "GameRelationshipStore" /* 10018 */;

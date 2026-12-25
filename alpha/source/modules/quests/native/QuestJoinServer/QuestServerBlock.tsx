@@ -1,10 +1,10 @@
-// Module ID: 17751
-// Function ID: 17752
+// Module ID: 17752
+// Function ID: 17753
 // Name: QuestServerBlock
-// Dependencies: [32, 19, 17, 1392, 1071, 21, 5398, 575, 5916, 8534, 8883, 8278, 6214, 9585, 5952, 9583, 5271, 17752, 1419, 504, 5925, 6121, 6873, 9590, 1114, 2]
+// Dependencies: [32, 19, 17, 1392, 1071, 21, 5398, 575, 5916, 8534, 8883, 8278, 6214, 9585, 5952, 9583, 5271, 17753, 1419, 504, 5925, 6121, 6873, 9590, 1114, 2]
 // Exports: default
 
-// Module 17751 (QuestServerBlock)
+// Module 17752 (QuestServerBlock)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import GuildRecordUtils from "GuildRecordUtils" /* 5271 */;
@@ -184,7 +184,7 @@ export default function QuestServerBlock(profile) {
     const obj = GuildRecordUtils;
     return obj.fromGuildProfile(profile);
   }, items);
-  const QuestJoinServerBannerExperiment = profile(17752).QuestJoinServerBannerExperiment;
+  const QuestJoinServerBannerExperiment = profile(17753).QuestJoinServerBannerExperiment;
   const showBanner = QuestJoinServerBannerExperiment.useConfig({ location: "quest_join_server_mobile_sheet" }).showBanner;
   let guildDiscoverySplashURL = null;
   if (showBanner) {

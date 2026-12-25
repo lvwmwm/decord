@@ -1,10 +1,10 @@
-// Module ID: 18949
-// Function ID: 18950
+// Module ID: 18950
+// Function ID: 18951
 // Name: GuildActionRows
-// Dependencies: [19, 17, 9997, 5577, 5962, 7631, 6266, 21, 5398, 575, 12446, 7931, 5234, 563, 9993, 5973, 12445, 2128, 13800, 13744, 1114, 16449, 2]
+// Dependencies: [19, 17, 9997, 5577, 5962, 7631, 6266, 21, 5398, 575, 12446, 7931, 5234, 563, 9993, 5973, 12445, 2128, 13800, 13744, 1114, 16450, 2]
 // Exports: GuildRolesAndChannelsRow
 
-// Module 18949 (GuildActionRows)
+// Module 18950 (GuildActionRows)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -87,7 +87,7 @@ export function GuildRolesAndChannelsRow(guild) {
   } else {
     string2(t2.et6wav);
   }
-  ({ mode: SELECTED, IconComponent: guild(16449).ChannelListMagnifyingGlassIcon });
+  ({ mode: SELECTED, IconComponent: guild(16450).ChannelListMagnifyingGlassIcon });
   const BaseChannelIcon = tmp5(13800).BaseChannelIcon;
   return <tmp2Result onPress={callback} style={tmp.container} accessible accessibilityLabel={stringResult} accessibilityState={{ selected }} mode={SELECTED} name={null} icon={null} channelInfo={tmp11} />;
 }

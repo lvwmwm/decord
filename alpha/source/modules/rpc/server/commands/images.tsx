@@ -1,9 +1,9 @@
-// Module ID: 16890
-// Function ID: 16891
+// Module ID: 16891
+// Function ID: 16892
 // Name: images
 // Dependencies: [1392, 6083, 1071, 14756, 1419, 7962, 1500, 2]
 
-// Module 16890 (images)
+// Module 16891 (images)
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import ImageUtils from "ImageUtils" /* 1500 */;
 import Constants2 from "Constants" /* 6083 */;

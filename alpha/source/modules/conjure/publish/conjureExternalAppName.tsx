@@ -1,10 +1,10 @@
-// Module ID: 19522
-// Function ID: 19523
+// Module ID: 19523
+// Function ID: 19524
 // Name: conjureExternalAppName
 // Dependencies: [5553, 1114, 4499, 2]
 // Exports: conjureVibeyardLinkErrorMessage, parseConjureVibeyardLinkInput
 
-// Module 19522 (conjureExternalAppName)
+// Module 19523 (conjureExternalAppName)
 import intl5 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;

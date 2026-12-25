@@ -1,10 +1,10 @@
-// Module ID: 18765
-// Function ID: 18766
+// Module ID: 18766
+// Function ID: 18767
 // Name: useChannelListWidth
 // Dependencies: [12350, 5547, 5916, 575, 1091, 2]
 // Exports: default
 
-// Module 18765 (useChannelListWidth)
+// Module 18766 (useChannelListWidth)
 import nativeDefault from "native" /* 575 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;
 import useChatLayoutDefault from "useChatLayout" /* 5547 */;

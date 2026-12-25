@@ -1,9 +1,9 @@
-// Module ID: 18558
-// Function ID: 18559
+// Module ID: 18559
+// Function ID: 18560
 // Name: CollectiblesShopSearchResultTile
 // Dependencies: [19, 17, 1073, 21, 5398, 575, 9731, 9732, 8535, 9062, 9769, 9733, 7834, 8942, 9734, 5834, 8924, 7031, 9763, 9736, 6884, 1273, 2]
 
-// Module 18558 (CollectiblesShopSearchResultTile)
+// Module 18559 (CollectiblesShopSearchResultTile)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

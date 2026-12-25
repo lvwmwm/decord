@@ -1,10 +1,10 @@
-// Module ID: 20473
-// Function ID: 20474
+// Module ID: 20474
+// Function ID: 20475
 // Name: usePIPAvoidanceSpecs
-// Dependencies: [12117, 12115, 12118, 1662, 19506, 20415, 5916, 575, 10150, 20278, 20416, 12123, 12121, 2]
+// Dependencies: [12117, 12115, 12118, 1662, 19507, 20416, 5916, 575, 10150, 20279, 20417, 12123, 12121, 2]
 // Exports: default
 
-// Module 20473 (usePIPAvoidanceSpecs)
+// Module 20474 (usePIPAvoidanceSpecs)
 import nativeDefault from "native" /* 575 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import useToken from "useToken" /* 5916 */;
@@ -13,10 +13,10 @@ import VoicePanelConstants from "VoicePanelConstants" /* 12117 */;
 import MorphablePanelConstants from "MorphablePanelConstants" /* 12118 */;
 import updateSharedValueIfChangedDefault from "updateSharedValueIfChanged" /* 12121 */;
 import calculateVoicePanelHeaderSpecsDefault from "calculateVoicePanelHeaderSpecs" /* 12123 */;
-import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19506 */;
-import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 20278 */;
-import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 20415 */;
-import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 20416 */;
+import useAnimatedKeyboardHeightDefault from "useAnimatedKeyboardHeight" /* 19507 */;
+import getPIPBottomOffsetForPIPModeDefault from "getPIPBottomOffsetForPIPMode" /* 20279 */;
+import useScreenNameSharedValueDefault from "useScreenNameSharedValue" /* 20416 */;
+import getAdjustedBottomOffsetsDefault from "getAdjustedBottomOffsets" /* 20417 */;
 import size from "module_2" /* 2 */;
 
 let tmp;

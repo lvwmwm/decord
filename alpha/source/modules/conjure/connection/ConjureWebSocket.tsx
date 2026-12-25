@@ -478,6 +478,19 @@ class ConjureWebSocket {
     const error = new Error("WebSocket not open");
     throw error;
   }
+  sendCheckCopySync() {
+    const self = this;
+    if (null != this.socket) {
+      const _WebSocket = WebSocket;
+      if (self.socket.readyState === WebSocket.OPEN) {
+        const socket = self.socket;
+        const _JSON = JSON;
+        socket.send(JSON.stringify({ type: "check_copy_sync" }));
+      }
+    }
+    const error = new Error("WebSocket not open");
+    throw error;
+  }
   sendHostAccess(arg0) {
     const self = this;
     if (null != this.socket) {

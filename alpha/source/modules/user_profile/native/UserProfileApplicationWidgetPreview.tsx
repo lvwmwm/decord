@@ -1,10 +1,10 @@
-// Module ID: 16370
-// Function ID: 16371
+// Module ID: 16371
+// Function ID: 16372
 // Name: UserProfileApplicationWidgetPreview
 // Dependencies: [32, 19, 17, 502, 21, 575, 5398, 504, 15467, 11088, 11095, 11089, 15457, 15460, 6121, 2]
 // Exports: default
 
-// Module 16370 (UserProfileApplicationWidgetPreview)
+// Module 16371 (UserProfileApplicationWidgetPreview)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import useApplicationWidgetLayoutRendererPropsDefault from "useApplicationWidgetLayoutRendererProps" /* 15467 */;

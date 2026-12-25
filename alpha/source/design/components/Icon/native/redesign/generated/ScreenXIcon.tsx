@@ -1,10 +1,10 @@
-// Module ID: 20594
-// Function ID: 20595
+// Module ID: 20595
+// Function ID: 20596
 // Name: ScreenXIcon
 // Dependencies: [19, 21, 575, 6120, 12751, 2]
 // Exports: ScreenXIcon
 
-// Module 20594 (ScreenXIcon)
+// Module 20595 (ScreenXIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6120 */;

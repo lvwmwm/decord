@@ -1,9 +1,9 @@
-// Module ID: 19935
-// Function ID: 19936
+// Module ID: 19936
+// Function ID: 19937
 // Name: SearchBar
-// Dependencies: [19, 17, 5250, 5262, 5340, 1392, 12406, 9307, 9306, 1071, 21, 5398, 1114, 6022, 504, 19932, 5946, 12391, 12422, 5407, 12413, 12400, 9434, 19936, 2]
+// Dependencies: [19, 17, 5250, 5262, 5340, 1392, 12406, 9307, 9306, 1071, 21, 5398, 1114, 6022, 504, 19933, 5946, 12391, 12422, 5407, 12413, 12400, 9434, 19937, 2]
 
-// Module 19935 (SearchBar)
+// Module 19936 (SearchBar)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;

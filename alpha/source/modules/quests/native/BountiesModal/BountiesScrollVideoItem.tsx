@@ -1,10 +1,10 @@
-// Module ID: 17554
-// Function ID: 17555
+// Module ID: 17555
+// Function ID: 17556
 // Name: BountiesScrollVideoItem
-// Dependencies: [5, 32, 19, 17, 9754, 9933, 6271, 21, 17555, 504, 17556, 15006, 17562, 17564, 17565, 17560, 17568, 15016, 6278, 6276, 17590, 2]
+// Dependencies: [5, 32, 19, 17, 9754, 9933, 6271, 21, 17556, 504, 17557, 15006, 17563, 17565, 17566, 17561, 17569, 15016, 6278, 6276, 17591, 2]
 // Exports: BountiesScrollVideoItem
 
-// Module 17554 (BountiesScrollVideoItem)
+// Module 17555 (BountiesScrollVideoItem)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import QuestConstants from "QuestConstants" /* 6271 */;
@@ -58,7 +58,7 @@ function BountiesScrollVideoItemInner(bounty) {
   let tmp23;
   let tmp7;
   let tmp8;
-  const f115942 = () => {
+  const f115973 = () => {
     let currentBalance = null;
     if (isActive) {
       currentBalance = VirtualCurrencyStore.getCurrentBalance();
@@ -136,9 +136,9 @@ function BountiesScrollVideoItemInner(bounty) {
   }, items2);
   [tmp19, tmp20] = isActive(obj.useState(isActive), 2);
   isActive(obj.useState(isActive), 2);
-  [tmp22, tmp23] = isActive(obj.useState(f115942), 2);
+  [tmp22, tmp23] = isActive(obj.useState(f115973), 2);
   VirtualCurrencyStore = tmp23;
-  isActive(obj.useState(f115942), 2);
+  isActive(obj.useState(f115973), 2);
   const first = tmp5(obj.useState(0), 2)[0];
   isActive(obj.useState(0), 2);
   const tmp12 = flushProgress;

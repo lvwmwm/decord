@@ -1,10 +1,10 @@
-// Module ID: 17993
-// Function ID: 17994
+// Module ID: 17994
+// Function ID: 17995
 // Name: CustomTypingIndicatorAnimationPickerSheet
 // Dependencies: [32, 19, 17, 21, 5398, 575, 7024, 5925, 1405, 1114, 4501, 7876, 13475, 5924, 2]
 // Exports: default
 
-// Module 17993 (CustomTypingIndicatorAnimationPickerSheet)
+// Module 17994 (CustomTypingIndicatorAnimationPickerSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;

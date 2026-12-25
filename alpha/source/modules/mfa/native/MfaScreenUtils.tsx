@@ -1,9 +1,9 @@
-// Module ID: 18319
-// Function ID: 18320
+// Module ID: 18320
+// Function ID: 18321
 // Name: MfaScreenUtils
 // Dependencies: [5398, 7108, 575, 2]
 
-// Module 18319 (MfaScreenUtils)
+// Module 18320 (MfaScreenUtils)
 import nativeDefault from "native" /* 575 */;
 import NavigatorConstants from "NavigatorConstants" /* 7108 */;
 import createStyles_mod from "createStyles" /* 5398 */;

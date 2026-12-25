@@ -2,7 +2,7 @@
 // Function ID: 8066
 // Name: conjureManagedCopyConnection
 // Dependencies: [8047, 572, 7995, 2]
-// Exports: saveConjureDownstreamUpdates, setConjureDownstreamUpdates
+// Exports: checkConjureCopySync, saveConjureDownstreamUpdates, setConjureDownstreamUpdates
 
 // Module 8065 (conjureManagedCopyConnection)
 import DispatcherDefault from "Dispatcher" /* 572 */;
@@ -22,9 +22,16 @@ let obj = {
   },
   copy_sync(event, projectId) {
     projectId = projectId.projectId;
-    const obj = DispatcherDefault;
-    const obj2 = { type: "CONJURE_COPY_SYNC_SET", projectId, event };
-    obj.dispatch(obj2);
+    const value = map.get(projectId);
+    const obj = map;
+    if (null != value) {
+      const _clearTimeout = clearTimeout;
+      clearTimeout(value);
+      obj.delete(projectId);
+    }
+    const obj2 = DispatcherDefault;
+    const obj3 = { type: "CONJURE_COPY_SYNC_SET", projectId, event };
+    obj2.dispatch(obj3);
   },
   downstream_updates(event, projectId) {
     projectId = projectId.projectId;
@@ -33,7 +40,8 @@ let obj = {
     obj.dispatch(obj2);
   }
 };
-const result = size.fileFinishedImporting("modules/conjure/managed_copy/conjureManagedCopyConnection.tsx");
+const map = new Map();
+let result = size.fileFinishedImporting("modules/conjure/managed_copy/conjureManagedCopyConnection.tsx");
 
 export const managedCopyFrameHandlers = obj;
 export function setConjureDownstreamUpdates(projectId, enabled) {
@@ -46,6 +54,35 @@ export function setConjureDownstreamUpdates(projectId, enabled) {
     obj2.dispatch(obj3);
   }
   return sendOnConjureSocketResult;
+}
+export function checkConjureCopySync(projectId) {
+  _require = projectId;
+  let tmp = dependencyMap;
+  let obj = require("conjureProjectSockets");
+  if (obj.sendOnConjureSocket(projectId, "copy sync check", (sendCheckCopySync) => sendCheckCopySync.sendCheckCopySync())) {
+    let obj2 = DispatcherDefault;
+    const obj3 = { type: "CONJURE_COPY_SYNC_CHECK_REQUEST", projectId };
+    obj2.dispatch(obj3);
+    const value = map.get(projectId);
+    const obj4 = map;
+    if (null != value) {
+      const _clearTimeout = clearTimeout;
+      clearTimeout(value);
+    }
+    const _setTimeout = setTimeout;
+    const result = obj4.set(projectId, setTimeout(() => {
+      map.delete(projectId);
+      const tmp = projectId;
+      if (ConjureManagedCopyStore.isCheckingSync(projectId)) {
+        const obj2 = { type: "CONJURE_COPY_SYNC_CHECK_UNANSWERED", projectId: tmp };
+        const obj = DispatcherDefault;
+        obj.dispatch(obj2);
+      }
+    }, 90000));
+    return true;
+  } else {
+    return false;
+  }
 }
 export function saveConjureDownstreamUpdates(projectId, enabled) {
   let _Promise1;

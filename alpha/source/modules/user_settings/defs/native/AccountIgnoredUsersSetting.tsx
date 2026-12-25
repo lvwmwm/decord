@@ -1,9 +1,9 @@
-// Module ID: 17320
-// Function ID: 17321
+// Module ID: 17321
+// Function ID: 17322
 // Name: AccountIgnoredUsersSetting
-// Dependencies: [5340, 8660, 1071, 504, 1114, 12313, 7149, 17321, 2]
+// Dependencies: [5340, 8660, 1071, 504, 1114, 12313, 7149, 17322, 2]
 
-// Module 17320 (AccountIgnoredUsersSetting)
+// Module 17321 (AccountIgnoredUsersSetting)
 import get_initialized from "get initialized" /* 504 */;
 import Constants from "Constants" /* 1071 */;
 import intl2 from "intl" /* 1114 */;

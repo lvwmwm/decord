@@ -1,9 +1,9 @@
-// Module ID: 18462
-// Function ID: 18463
+// Module ID: 18463
+// Function ID: 18464
 // Name: DesignSystemsModalSetting
-// Dependencies: [8660, 1071, 12313, 18463, 2]
+// Dependencies: [8660, 1071, 12313, 18464, 2]
 
-// Module 18462 (DesignSystemsModalSetting)
+// Module 18463 (DesignSystemsModalSetting)
 import Constants from "Constants" /* 1071 */;
 import SettingsConstants from "SettingsConstants" /* 8660 */;
 import SettingBuilders from "SettingBuilders" /* 12313 */;

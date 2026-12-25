@@ -1,10 +1,10 @@
-// Module ID: 20408
-// Function ID: 20409
+// Module ID: 20409
+// Function ID: 20410
 // Name: useUserTileBackground
 // Dependencies: [9060, 9088, 2]
 // Exports: default
 
-// Module 20408 (useUserTileBackground)
+// Module 20409 (useUserTileBackground)
 import DominantColorUtils from "DominantColorUtils" /* 9060 */;
 import useProfileTileGradientDefault from "useProfileTileGradient" /* 9088 */;
 import size from "module_2" /* 2 */;

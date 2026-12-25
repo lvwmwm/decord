@@ -1,28 +1,28 @@
-// Module ID: 17665
-// Function ID: 17666
+// Module ID: 17666
+// Function ID: 17667
 // Name: OrbsArcadeRewardShelf
-// Dependencies: [19, 17, 2199, 17630, 21, 575, 5398, 5944, 504, 14069, 9033, 5925, 1114, 17631, 17645, 17648, 17632, 9739, 6215, 17666, 17654, 17647, 671, 17639, 17640, 5952, 12430, 2]
+// Dependencies: [19, 17, 2199, 17631, 21, 575, 5398, 5944, 504, 14069, 9033, 5925, 1114, 17632, 17646, 17649, 17633, 9739, 6215, 17667, 17655, 17648, 671, 17640, 17641, 5952, 12430, 2]
 // Exports: default
 
-// Module 17665 (OrbsArcadeRewardShelf)
+// Module 17666 (OrbsArcadeRewardShelf)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import intl4 from "intl" /* 1114 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import ButtonConstants from "ButtonConstants" /* 5944 */;
 import useCountdownDefault from "useCountdown" /* 6215 */;
-import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17631 */;
-import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17632 */;
-import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17639 */;
-import openOrbsArcadeSheets from "openOrbsArcadeSheets" /* 17640 */;
-import OrbsArcadeRewardPreviewDefault from "OrbsArcadeRewardPreview" /* 17645 */;
-import OrbsArcadeRewardStatusLabelDefault from "OrbsArcadeRewardStatusLabel" /* 17648 */;
-import OrbsArcadeWindowUtils from "OrbsArcadeWindowUtils" /* 17654 */;
-import ChestLogoSpotIllustration from "ChestLogoSpotIllustration" /* 17666 */;
+import OrbsArcadeRewardUtils from "OrbsArcadeRewardUtils" /* 17632 */;
+import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17633 */;
+import OrbsArcadeAnalytics from "OrbsArcadeAnalytics" /* 17640 */;
+import openOrbsArcadeSheets from "openOrbsArcadeSheets" /* 17641 */;
+import OrbsArcadeRewardPreviewDefault from "OrbsArcadeRewardPreview" /* 17646 */;
+import OrbsArcadeRewardStatusLabelDefault from "OrbsArcadeRewardStatusLabel" /* 17649 */;
+import OrbsArcadeWindowUtils from "OrbsArcadeWindowUtils" /* 17655 */;
+import ChestLogoSpotIllustration from "ChestLogoSpotIllustration" /* 17667 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import LocaleStore from "LocaleStore" /* 2199 */;
-import OrbsArcadeStore from "OrbsArcadeStore" /* 17630 */;
+import OrbsArcadeStore from "OrbsArcadeStore" /* 17631 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

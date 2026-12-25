@@ -1,10 +1,10 @@
-// Module ID: 16899
-// Function ID: 16900
+// Module ID: 16900
+// Function ID: 16901
 // Name: ActivityShareLinkModal
-// Dependencies: [5, 32, 19, 17, 5250, 1392, 5249, 9224, 5403, 21, 5398, 575, 504, 9225, 13597, 16898, 7840, 1258, 16900, 6228, 8830, 6116, 1114, 7868, 6115, 1503, 1383, 9284, 8095, 6130, 10819, 14294, 14304, 2]
+// Dependencies: [5, 32, 19, 17, 5250, 1392, 5249, 9224, 5403, 21, 5398, 575, 504, 9225, 13597, 16899, 7840, 1258, 16901, 6228, 8830, 6116, 1114, 7868, 6115, 1503, 1383, 9284, 8095, 6130, 10819, 14294, 14304, 2]
 // Exports: default
 
-// Module 16899 (ActivityShareLinkModal)
+// Module 16900 (ActivityShareLinkModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -17,7 +17,7 @@ import HeaderActionButton2 from "HeaderActionButton" /* 8095 */;
 import UserRowConstants from "UserRowConstants" /* 9224 */;
 import formatResults from "formatResults" /* 9225 */;
 import getApplicationInstallURL from "getApplicationInstallURL" /* 13597 */;
-import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16898 */;
+import openActivityShareLinkModal from "openActivityShareLinkModal" /* 16899 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;

@@ -118,7 +118,7 @@ export default function DMMessageStickerGreeting(channel) {
   const callback = react.useCallback(_asyncToGenerator(async (arg0, value) => {
     let closure_0;
     let closure_1;
-    let obj4;
+    let obj7;
     let tmp;
     if (c5 === 2) {
       c5 = 3;
@@ -127,8 +127,8 @@ export default function DMMessageStickerGreeting(channel) {
       if (arg0 === 1) {
         throw value;
       } else if (arg0 === 2) {
-        const obj3 = { value, done: true };
-        return obj3;
+        let obj2 = { value, done: true };
+        return obj2;
       } else {
         return { value: "JSON", done: null };
       }
@@ -143,8 +143,8 @@ export default function DMMessageStickerGreeting(channel) {
             throw value;
           } else if (arg0 === 2) {
             c5 = 3;
-            const obj5 = { value, done: true };
-            return obj5;
+            const obj3 = { value, done: true };
+            return obj3;
           } else {
             channel = tmp4;
             showErrorToast = function showErrorToast(intl) {
@@ -155,8 +155,8 @@ export default function DMMessageStickerGreeting(channel) {
               const obj2 = { text: intl, variant: "critical" };
               obj.open("HANDLE_WAVE_PRESS_TOAST", obj2);
             };
-            const tmp42 = first1;
-            if (!tmp42) {
+            const tmp35 = first1;
+            if (!tmp35) {
               v1(true);
               if (null !== first) {
                 v1(false);
@@ -165,14 +165,14 @@ export default function DMMessageStickerGreeting(channel) {
                 return { value: "JSON", done: null };
               } else {
                 c3 = 1;
-                let obj2 = channel(closure_2[14]);
-                const obj6 = { channelId: channel.id, source: "In-channel greet" };
-                obj2.trackWaveCtaClicked(obj6);
+                const obj4 = { channelId: channel.id, source: "In-channel greet" };
+                const obj5 = channel(closure_2[14]);
+                obj5.trackWaveCtaClicked(obj4);
                 c4 = 2;
                 c5 = 1;
-                const obj7 = { value: obj4.sendGreetMessage(channel.id, closure_1_14), done: false };
-                obj4 = tmp(closure_2[15]);
-                return obj7;
+                const obj6 = { value: obj7.sendGreetMessage(channel.id, closure_1_14), done: false };
+                obj7 = tmp(closure_2[15]);
+                return obj6;
               }
             }
           }
@@ -200,11 +200,11 @@ export default function DMMessageStickerGreeting(channel) {
         }
         c5 = 3;
         return { value: "JSON", done: null };
-      } catch (tmp35) {
-        closure_2 = tmp35;
+      } catch (tmp28) {
+        closure_2 = tmp28;
         if (0 === c3) {
           c5 = 3;
-          throw tmp35;
+          throw tmp28;
         } else {
           c4 = 1;
         }
@@ -288,7 +288,7 @@ export default function DMMessageStickerGreeting(channel) {
       tmp39Result = tmp39(PressableOpacity, obj8);
     } else {
       let tmp40Result2 = null;
-      let tmp42 = closure_12;
+      const tmp42 = closure_12;
       if (null != stateFromStores2) {
         const obj11 = { style: tmp4.stickerContainer, children: closure_10(showConvoStarterInDM(11442), obj12) };
         obj12 = { sticker: stateFromStores2, size: 100, animated: shouldAnimateSticker };
