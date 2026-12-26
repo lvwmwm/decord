@@ -6,9 +6,9 @@
 import _mod16727 from "module_16727" /* 16727 */;
 import _mod16728 from "module_16728" /* 16728 */;
 
-const f69622 = () => 42 !== Object.defineProperty(() => {
+const f69623 = () => 42 !== Object.defineProperty(() => {
 
 }, "prototype", { value: 42, writable: false }).prototype;
-_mod16727 && _mod16728(f69622);
+_mod16727 && _mod16728(f69623);
 
-export default _mod16727 && _mod16728(f69622);
+export default _mod16727 && _mod16728(f69623);

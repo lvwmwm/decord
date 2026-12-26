@@ -1,9 +1,9 @@
-// Module ID: 20490
-// Function ID: 20491
+// Module ID: 20491
+// Function ID: 20492
 // Name: VoicePanelHeader
-// Dependencies: [32, 19, 17, 5578, 5823, 14816, 502, 5250, 2140, 5340, 6246, 1392, 12117, 12120, 12115, 12141, 5592, 1082, 21, 5398, 575, 1662, 5936, 5942, 5910, 6876, 12116, 14947, 504, 14818, 12077, 20448, 1114, 14822, 8844, 14823, 5908, 19305, 20491, 12143, 6022, 1715, 5916, 12123, 5951, 1092, 19225, 19226, 20492, 7056, 20493, 5752, 9563, 9526, 19245, 5431, 19435, 20494, 13429, 20496, 15080, 20498, 20506, 11338, 20508, 20509, 2]
+// Dependencies: [32, 19, 17, 5578, 5823, 14816, 502, 5250, 2140, 5340, 6246, 1392, 12117, 12120, 12115, 12141, 5592, 1082, 21, 5398, 575, 1662, 5936, 5942, 5910, 6876, 12116, 14947, 504, 14818, 12077, 20449, 1114, 14822, 8844, 14823, 5908, 19305, 20492, 12143, 6022, 1715, 5916, 12123, 5951, 1092, 19225, 19226, 20493, 7056, 20494, 5752, 9563, 9526, 19245, 5431, 19435, 20495, 13429, 20497, 15080, 20499, 20507, 11338, 20509, 20510, 2]
 
-// Module 20490 (VoicePanelHeader)
+// Module 20491 (VoicePanelHeader)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1082 */;
 import intl5 from "intl" /* 1114 */;
@@ -18,8 +18,8 @@ import VoicePanelCardConstants from "VoicePanelCardConstants" /* 12120 */;
 import VoicePanelDockConstants from "VoicePanelDockConstants" /* 12141 */;
 import StageMusicActionCreators from "StageMusicActionCreators" /* 14823 */;
 import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 19305 */;
-import MobileGoLiveEntrypointExperimentDefault from "MobileGoLiveEntrypointExperiment" /* 20491 */;
-import useStableParticipant from "useStableParticipant" /* 20493 */;
+import MobileGoLiveEntrypointExperimentDefault from "MobileGoLiveEntrypointExperiment" /* 20492 */;
+import useStableParticipant from "useStableParticipant" /* 20494 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -58,15 +58,15 @@ const AssetRegistryDefault2 = tmp2(13429);
 const useMyCurrentStageChannelRoleDefault = tmp2(14947);
 const VoicePanelDockDragHandleDefault = tmp2(19245);
 const ThemedHeaderBackgroundGradientDefault = tmp2(19435);
-const VoicePanelIconButtonDefault = tmp2(20448);
-const useVoicePanelNavArrowPressedDefault = tmp2(20492);
-const useStableParticipantDefault = tmp2(20493);
-const VoicePanelHeaderUserStateDefault = tmp2(20494);
-const VoicePanelTitleButtonDefault = tmp2(20496);
-const VoicePanelHeaderSpeakerDefault = tmp2(20498);
-const VoiceChannelAppHeaderButtonsDefault = tmp2(20506);
-const AssetRegistryDefault3 = tmp2(20508);
-const VoicePanelHeaderChatButtonDefault = tmp2(20509);
+const VoicePanelIconButtonDefault = tmp2(20449);
+const useVoicePanelNavArrowPressedDefault = tmp2(20493);
+const useStableParticipantDefault = tmp2(20494);
+const VoicePanelHeaderUserStateDefault = tmp2(20495);
+const VoicePanelTitleButtonDefault = tmp2(20497);
+const VoicePanelHeaderSpeakerDefault = tmp2(20499);
+const VoiceChannelAppHeaderButtonsDefault = tmp2(20507);
+const AssetRegistryDefault3 = tmp2(20509);
+const VoicePanelHeaderChatButtonDefault = tmp2(20510);
 function MusicMuteButton(channelId) {
   let muted;
   let speaker;
@@ -90,7 +90,7 @@ function MusicMuteButton(channelId) {
   if (showStageMusicMuteButton) {
     if (speaker) {
       let stringResult;
-      const tmpResult = stateFromStores(20448);
+      const tmpResult = stateFromStores(20449);
       const intl = tmp4(1114).intl;
       const string = intl.string;
       const t = tmp4(1114).t;
@@ -860,7 +860,7 @@ const memoResult = react.memo(function VoicePanelHeader(layout) {
     flag = false;
   }
   if (channelType !== tmp5(1092).ChannelTypes.GUILD_STAGE_VOICE) {
-    flag = treatment === tmp5(20491).MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_CHAT;
+    flag = treatment === tmp5(20492).MobileGoLiveEntrypointTreatment.SCREENSHARE_REPLACES_CHAT;
   }
   const tmp5Result22 = tmp5(19225);
   let canInviteMembers = tmp5Result22.useCanInviteMembers(channelId);

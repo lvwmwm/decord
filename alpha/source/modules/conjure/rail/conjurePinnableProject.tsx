@@ -13,7 +13,7 @@ const set = new Set(items);
 const result = size.fileFinishedImporting("modules/conjure/rail/conjurePinnableProject.tsx");
 
 export function canPinConjureProjectToRail(project, arg1) {
-  const f102702 = (item) => set.has(item);
+  const f102709 = (item) => set.has(item);
   let tmp = null != project && "user" === project.install_scope;
   if (tmp) {
     const obj = ConjureProjectTypes;
@@ -23,11 +23,11 @@ export function canPinConjureProjectToRail(project, arg1) {
     let tmp4 = arg1;
     if (null == arg1) {
       const supported_surfaces = project.supported_surfaces;
-      let tmp5 = null != supported_surfaces && supported_surfaces.some(f102702);
+      let tmp5 = null != supported_surfaces && supported_surfaces.some(f102709);
       if (!tmp5) {
         const preview_supported_surfaces = project.preview_supported_surfaces;
-        tmp5 = null != preview_supported_surfaces && preview_supported_surfaces.some(f102702);
-        null != preview_supported_surfaces && preview_supported_surfaces.some(f102702);
+        tmp5 = null != preview_supported_surfaces && preview_supported_surfaces.some(f102709);
+        null != preview_supported_surfaces && preview_supported_surfaces.some(f102709);
       }
       tmp4 = tmp5;
     }

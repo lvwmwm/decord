@@ -1,18 +1,18 @@
-// Module ID: 20747
-// Function ID: 20748
+// Module ID: 20748
+// Function ID: 20749
 // Name: StreamFeedbackActionSheet
-// Dependencies: [19, 502, 1071, 12530, 21, 9569, 504, 1114, 3331, 12533, 20748, 1259, 20626, 20749, 5834, 20750, 2128, 6115, 2]
+// Dependencies: [19, 502, 1071, 12530, 21, 9569, 504, 1114, 3331, 12533, 20749, 1259, 20627, 20750, 5834, 20751, 2128, 6115, 2]
 // Exports: default
 
-// Module 20747 (StreamFeedbackActionSheet)
+// Module 20748 (StreamFeedbackActionSheet)
 import Fragment from "Fragment" /* 21 */;
 import Constants2 from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ToastUtils from "ToastUtils" /* 6115 */;
 import FeedbackUtils from "FeedbackUtils" /* 12533 */;
-import trackStreamProblemDefault from "trackStreamProblem" /* 20626 */;
-import shouldShowLogUploadForCategory from "shouldShowLogUploadForCategory" /* 20749 */;
+import trackStreamProblemDefault from "trackStreamProblem" /* 20627 */;
+import shouldShowLogUploadForCategory from "shouldShowLogUploadForCategory" /* 20750 */;
 import react from "react" /* 19 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;
 import Constants from "Constants" /* 12530 */;
@@ -140,7 +140,7 @@ export default function StreamFeedbackActionSheet(stream) {
             const obj7 = { mediaSessionId: null, rtcConnectionId: null };
             ({ media_session_id: obj6.mediaSessionId, rtc_connection_id: obj6.rtcConnectionId } = tmp9);
             const tmp22Result = tmp22(5834);
-            tmp22Result.openLazy(asyncRequire(20750, dependencyMap.paths), "UploadLogs", obj7);
+            tmp22Result.openLazy(asyncRequire(20751, dependencyMap.paths), "UploadLogs", obj7);
           }
         }
         const obj4 = ToastUtils;
@@ -148,7 +148,7 @@ export default function StreamFeedbackActionSheet(stream) {
       }
     }
   };
-  const tmp10Result = tmp10(20748);
+  const tmp10Result = tmp10(20749);
   const tmp11 = jsx;
   if (stateFromStores) {
     stringResult2 = stringResult1;

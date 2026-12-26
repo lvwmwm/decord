@@ -55,7 +55,7 @@ export default function useUserProfileActivity(arg0) {
     if (stateFromStores2 != null) {
       const entries = stateFromStores2.entries;
       found = entries.filter((extra) => {
-        const f146089 = (item) => {
+        const f146096 = (item) => {
           let result = null != item;
           if (result) {
             const obj = userProfileLiveActivities(closure_2_2[10]);
@@ -71,8 +71,8 @@ export default function useUserProfileActivity(arg0) {
           let result;
           const tmpResult = closure_2_0(stateFromStores2[9]);
           if (tmpResult.isListenedSessionEntry(extra)) {
-            result = extra.extra.entries.length > 0 && !userProfileLiveActivities.some(f146089);
-            const tmp7 = extra.extra.entries.length > 0 && !userProfileLiveActivities.some(f146089);
+            result = extra.extra.entries.length > 0 && !userProfileLiveActivities.some(f146096);
+            const tmp7 = extra.extra.entries.length > 0 && !userProfileLiveActivities.some(f146096);
           } else {
             const tmpResult3 = closure_2_0(stateFromStores2[9]);
             if (tmpResult3.isWatchedMediaEntry(extra)) {

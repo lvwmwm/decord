@@ -1,9 +1,9 @@
-// Module ID: 20865
-// Function ID: 20866
+// Module ID: 20866
+// Function ID: 20867
 // Name: StageSpeakInviteNotificationManager
 // Dependencies: [8181, 502, 5250, 5262, 5340, 5302, 1392, 5254, 1071, 13837, 1114, 6022, 11369, 11384, 11382, 7785, 6015, 12077, 2]
 
-// Module 20865 (StageSpeakInviteNotificationManager)
+// Module 20866 (StageSpeakInviteNotificationManager)
 import Constants from "Constants" /* 1071 */;
 import useAudienceRequestToSpeakState from "useAudienceRequestToSpeakState" /* 6015 */;
 import useChannelName from "useChannelName" /* 6022 */;

@@ -1,16 +1,16 @@
-// Module ID: 19814
-// Function ID: 19815
+// Module ID: 19815
+// Function ID: 19816
 // Name: ConjureDiscordAccessCard
-// Dependencies: [19, 21, 19815, 1114, 4499, 11161, 5924, 5925, 5939, 2]
+// Dependencies: [19, 21, 19816, 1114, 4499, 11161, 5924, 5925, 5939, 2]
 // Exports: default
 
-// Module 19814 (ConjureDiscordAccessCard)
+// Module 19815 (ConjureDiscordAccessCard)
 import intl9 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import Stack_Stack from "Stack/Stack" /* 5924 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import ConjureNativeCardSurfaceDefault from "ConjureNativeCardSurface" /* 11161 */;
-import useConjureDiscordAccessCardDefault from "useConjureDiscordAccessCard" /* 19815 */;
+import useConjureDiscordAccessCardDefault from "useConjureDiscordAccessCard" /* 19816 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

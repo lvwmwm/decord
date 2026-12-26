@@ -1,15 +1,15 @@
-// Module ID: 19583
-// Function ID: 19584
+// Module ID: 19584
+// Function ID: 19585
 // Name: ConjureDesignRemarkSheet
-// Dependencies: [32, 19, 17, 8038, 21, 5398, 575, 5834, 19584, 7876, 7817, 7620, 1114, 4499, 5939, 2]
+// Dependencies: [32, 19, 17, 8038, 21, 5398, 575, 5834, 19585, 7876, 7817, 7620, 1114, 4499, 5939, 2]
 // Exports: default
 
-// Module 19583 (ConjureDesignRemarkSheet)
+// Module 19584 (ConjureDesignRemarkSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ActionSheetActionCreatorsDefault from "ActionSheetActionCreators" /* 5834 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8038 */;
-import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19584 */;
+import ConjureDesignFeedback from "ConjureDesignFeedback" /* 19585 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;

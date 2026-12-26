@@ -1,12 +1,12 @@
-// Module ID: 21133
-// Function ID: 21134
+// Module ID: 21134
+// Function ID: 21135
 // Name: LinkGameOrganizationModalConstants
-// Dependencies: [21130, 5973, 2]
+// Dependencies: [21131, 5973, 2]
 // Exports: closeLinkGameOrganizationModal
 
-// Module 21133 (LinkGameOrganizationModalConstants)
+// Module 21134 (LinkGameOrganizationModalConstants)
 import ModalActionCreatorsDefault from "ModalActionCreators" /* 5973 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21130 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21131 */;
 import size from "module_2" /* 2 */;
 
 let LinkGameOrganizationStep;

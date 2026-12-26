@@ -1,9 +1,9 @@
-// Module ID: 19964
-// Function ID: 19965
+// Module ID: 19965
+// Function ID: 19966
 // Name: SearchListRow
 // Dependencies: [19, 17, 9307, 21, 5398, 575, 7031, 5925, 2]
 
-// Module 19964 (SearchListRow)
+// Module 19965 (SearchListRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Pressables from "Pressables" /* 7031 */;

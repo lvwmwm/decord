@@ -1,10 +1,10 @@
-// Module ID: 19577
-// Function ID: 19578
+// Module ID: 19578
+// Function ID: 19579
 // Name: ConjureNativePreview
-// Dependencies: [5, 32, 19, 17, 5579, 502, 5250, 5577, 2127, 19535, 5552, 7999, 1071, 5580, 21, 5398, 575, 1637, 5916, 1383, 7024, 5925, 19578, 15549, 504, 8002, 15123, 8070, 7835, 2160, 7986, 8025, 10109, 7518, 19579, 12845, 1114, 4499, 5939, 15130, 19580, 12849, 12853, 19582, 19585, 9076, 6214, 8985, 8031, 15467, 15454, 19586, 8068, 8193, 7777, 12105, 19588, 5553, 2]
+// Dependencies: [5, 32, 19, 17, 5579, 502, 5250, 5577, 2127, 19535, 5552, 7999, 1071, 5580, 21, 5398, 575, 1637, 5916, 1383, 7024, 5925, 19579, 15549, 504, 8002, 15123, 8070, 7835, 2160, 7986, 8025, 10109, 7518, 19580, 12845, 1114, 4499, 5939, 15130, 19581, 12849, 12853, 19583, 19586, 9076, 6214, 8985, 8031, 15467, 15454, 19587, 8068, 8193, 7777, 12105, 19589, 5553, 2]
 // Exports: default
 
-// Module 19577 (ConjureNativePreview)
+// Module 19578 (ConjureNativePreview)
 import nativeDefault from "native" /* 575 */;
 import intl9 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -24,10 +24,10 @@ import UserProfileSharedStylesDefault from "UserProfileSharedStyles" /* 9076 */;
 import FramesActionCreatorsDefault from "FramesActionCreators" /* 10109 */;
 import restartFrames from "restartFrames" /* 15130 */;
 import UserProfileApplicationWidgetCardDefault from "UserProfileApplicationWidgetCard" /* 15454 */;
-import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19578 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19579 */;
-import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19585 */;
-import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19586 */;
+import useEdgeOnlySwipeExitDefault from "useEdgeOnlySwipeExit" /* 19579 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19580 */;
+import useConjureAuthorizePreviewWidgetDefault from "useConjureAuthorizePreviewWidget" /* 19586 */;
+import ConjureProfileWidgetActionButtonDefault from "ConjureProfileWidgetActionButton" /* 19587 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -693,7 +693,7 @@ function PreviewBot(projectId) {
     const tmp32 = closure_24;
     const tmp4Result6 = tmp4(1383);
     if (tmp4Result6.isAndroid()) {
-      tmp32Result = tmp32(tmp4(19588).PortalKeyboardRenderer, { portal: true });
+      tmp32Result = tmp32(tmp4(19589).PortalKeyboardRenderer, { portal: true });
     }
     items9[1] = tmp32Result;
     tmp30Result = tmp30(tmp31, obj7);

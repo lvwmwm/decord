@@ -99,11 +99,11 @@ let closure_55;
 let closure_56;
 let tmp;
 const isOptInEnabled = tmp(9294);
-const f91608 = () => {
+const f91613 = () => {
   obj = DispatcherDefault;
   obj.dispatch({ type: "DECAY_READ_STATES" });
 };
-const f91611 = (type) => {
+const f91616 = (type) => {
   let last_pin_timestamp;
   if (closure_1_18(type.type)) {
     const value = closure_1_84.get(type.id);
@@ -143,7 +143,7 @@ function setDecayedReadStateTimer() {
   const timestamp1 = Date.now();
   closure_75 = timestamp1 - 3 * DurationsDefault.Millis.DAY;
   clearTimeout(timeout);
-  timeout = setTimeout(f91608, DurationsDefault.Millis.HOUR);
+  timeout = setTimeout(f91613, DurationsDefault.Millis.HOUR);
 }
 function parseTimestamp(arg0) {
   if (null == arg0) {
@@ -759,7 +759,7 @@ function handleMessageDelete(channelId) {
 }
 function handleLoadArchivedThreadsSuccess(threads) {
   threads = threads.threads;
-  const item = threads.forEach(f91611);
+  const item = threads.forEach(f91616);
 }
 function handleSearchMessagesSuccess(data) {
   data = data.data;
@@ -770,9 +770,9 @@ function handleSearchMessagesSuccess(data) {
     item = messages.forEach((arr) => {
       const mapped = arr.map((thread) => thread.thread);
       const found = mapped.filter(closure_1_0(closure_1_2[56]).isNotNullish);
-      const item = found.forEach(f91611);
+      const item = found.forEach(f91616);
     });
-    const item1 = threads.forEach(f91611);
+    const item1 = threads.forEach(f91616);
   });
 }
 function handleChannelDelete(channel) {
@@ -2920,7 +2920,7 @@ obj = {
     const timestamp1 = Date.now();
     closure_75 = timestamp1 - 3 * DurationsDefault.Millis.DAY;
     clearTimeout(timeout);
-    timeout = setTimeout(f91608, DurationsDefault.Millis.HOUR);
+    timeout = setTimeout(f91613, DurationsDefault.Millis.HOUR);
     token = null;
     const tmp5 = channelId !== selectedChannelId && null != channelId;
     if (tmp5) {
@@ -2950,7 +2950,7 @@ obj = {
     const timestamp1 = Date.now();
     closure_75 = timestamp1 - 3 * DurationsDefault.Millis.DAY;
     clearTimeout(timeout);
-    timeout = setTimeout(f91608, DurationsDefault.Millis.HOUR);
+    timeout = setTimeout(f91613, DurationsDefault.Millis.HOUR);
     const item = readStates.forEach(function(type) {
       let CHANNEL = type.type;
       if (CHANNEL == null) {
@@ -3059,7 +3059,7 @@ obj = {
     }
     const mapped = messages.map((thread) => thread.thread);
     const found = mapped.filter(GlobalUtils.isNotNullish);
-    const item = found.forEach(f91611);
+    const item = found.forEach(f91616);
   },
   MESSAGE_CREATE: function handleIncomingMessage(arg0) {
     let channelId2;

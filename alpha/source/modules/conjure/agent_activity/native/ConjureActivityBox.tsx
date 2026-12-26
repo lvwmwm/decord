@@ -1,17 +1,17 @@
-// Module ID: 19703
-// Function ID: 19704
+// Module ID: 19704
+// Function ID: 19705
 // Name: ConjureActivityBox
-// Dependencies: [32, 19, 17, 1071, 21, 5398, 19673, 575, 19704, 7982, 11134, 1114, 4499, 19666, 19750, 5925, 11145, 8273, 19751, 2]
+// Dependencies: [32, 19, 17, 1071, 21, 5398, 19674, 575, 19705, 7982, 11134, 1114, 4499, 19667, 19751, 5925, 11145, 8273, 19752, 2]
 // Exports: default, stretchOf
 
-// Module 19703 (ConjureActivityBox)
+// Module 19704 (ConjureActivityBox)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5925 */;
-import ConjureNativeStatusLineDefault from "ConjureNativeStatusLine" /* 19666 */;
-import conjureNativeChatLayout from "conjureNativeChatLayout" /* 19673 */;
-import ConjureSubagentMark from "ConjureSubagentMark" /* 19704 */;
+import ConjureNativeStatusLineDefault from "ConjureNativeStatusLine" /* 19667 */;
+import conjureNativeChatLayout from "conjureNativeChatLayout" /* 19674 */;
+import ConjureSubagentMark from "ConjureSubagentMark" /* 19705 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -30,7 +30,7 @@ let obj5;
 let tmp2;
 let tmp5;
 const WarningIcon2 = tmp2(8273);
-const ConjureNativeStepImagesDefault = tmp5(19751);
+const ConjureNativeStepImagesDefault = tmp5(19752);
 function TurnStatusLine(epoch) {
   let _undefined;
   let c3;

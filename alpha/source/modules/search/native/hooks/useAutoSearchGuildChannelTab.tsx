@@ -1,10 +1,10 @@
-// Module ID: 20056
-// Function ID: 20057
+// Module ID: 20057
+// Function ID: 20058
 // Name: useAutoSearchGuildChannelTab
 // Dependencies: [19, 12408, 12399, 12422, 12, 12391, 2]
 // Exports: useAutoSearchGuildChannelTab
 
-// Module 20056 (useAutoSearchGuildChannelTab)
+// Module 20057 (useAutoSearchGuildChannelTab)
 import _mod12 from "module_12" /* 12 */;
 import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12391 */;
 import SearchUtils from "SearchUtils" /* 12399 */;

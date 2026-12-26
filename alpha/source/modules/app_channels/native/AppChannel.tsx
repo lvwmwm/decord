@@ -1,30 +1,32 @@
-// Module ID: 19911
-// Function ID: 19912
+// Module ID: 19912
+// Function ID: 19913
 // Name: AppChannel
-// Dependencies: [19, 17, 19912, 1071, 21, 575, 5398, 19505, 2030, 12140, 7518, 19579, 19913, 19916, 19578, 12845, 7905, 5965, 12849, 12853, 19923, 8068, 19924, 19927, 1114, 7835, 6121, 1419, 11306, 5939, 5581, 19928, 9310, 11377, 19929, 12106, 2]
+// Dependencies: [19, 17, 19913, 1071, 21, 575, 5398, 19505, 9302, 19914, 9303, 1114, 2030, 12140, 7518, 19580, 19915, 19918, 19579, 12845, 7905, 5965, 12849, 12853, 19925, 8068, 19926, 7835, 6121, 1419, 11306, 5939, 5581, 19929, 9310, 11377, 19930, 12106, 2]
 // Exports: default
 
-// Module 19911 (AppChannel)
+// Module 19912 (AppChannel)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
-import intl6 from "intl" /* 1114 */;
+import intl4 from "intl" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import transitionToChannel from "transitionToChannel" /* 5965 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import ApplicationActionCreators from "ApplicationActionCreators" /* 7835 */;
 import ConjurePreviewActionCreators from "ConjurePreviewActionCreators" /* 8068 */;
+import useIsUsingClientThemeDefault from "useIsUsingClientTheme" /* 9302 */;
+import useActiveTheme from "useActiveTheme" /* 9303 */;
 import openChannelSecondaryViewChat from "openChannelSecondaryViewChat" /* 9310 */;
 import ConjureAppIconTileDefault from "ConjureAppIconTile" /* 11306 */;
 import conjureDMAppChannel from "conjureDMAppChannel" /* 11377 */;
 import useChannelContentGate from "useChannelContentGate" /* 12106 */;
 import InsetFrame from "InsetFrame" /* 19505 */;
-import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19579 */;
-import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19912 */;
-import FrameSurfaceState from "FrameSurfaceState" /* 19927 */;
-import useAppChannelClosedDefault from "useAppChannelClosed" /* 19928 */;
-import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19929 */;
+import getInlineFramePresentationDefault from "getInlineFramePresentation" /* 19580 */;
+import ConjureFrameUpdateStore from "ConjureFrameUpdateStore" /* 19913 */;
+import FrameSurfaceState from "FrameSurfaceState" /* 19914 */;
+import useAppChannelClosedDefault from "useAppChannelClosed" /* 19929 */;
+import useChannelAppFrameTeardownDefault from "useChannelAppFrameTeardown" /* 19930 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -34,6 +36,39 @@ let c9;
 let metroImportAll;
 let metroImportDefault;
 let size;
+function AppChannelMessage(arg0) {
+  let description;
+  let heading;
+  let str;
+  ({ description, heading } = arg0);
+  const obj = { heading, description, descriptionColor: str };
+  str = "text-muted";
+  const tmp = useIsUsingClientThemeDefault();
+  const FrameSurfaceExplanation = FrameSurfaceState.FrameSurfaceExplanation;
+  const tmp2 = metroImportDefault;
+  if (tmp) {
+    str = "text-default";
+  }
+  return tmp2(FrameSurfaceExplanation, obj);
+}
+function AppChannelError() {
+  let obj3;
+  const obj = useActiveTheme;
+  const isCustomThemeActive = obj.useIsCustomThemeActive();
+  const intl = intl4.intl;
+  const stringResult = intl.string(intl4.t.VquUff);
+  const intl2 = intl4.intl;
+  const stringResult1 = intl2.string(intl4.t["Sd9D/R"]);
+  const FrameSurfaceExplanation = FrameSurfaceState.FrameSurfaceExplanation;
+  const tmp4 = metroImportDefault;
+  if (isCustomThemeActive) {
+    obj3 = { heading: stringResult, description: stringResult1, descriptionColor: "text-default" };
+    const obj2 = { heading: stringResult, description: stringResult1, descriptionColor: "text-default" };
+  } else {
+    obj3 = { heading: stringResult, error: stringResult1 };
+  }
+  return tmp4(FrameSurfaceExplanation, obj3);
+}
 function OpenAppChannel(applicationId) {
   let bottom;
   let channel;
@@ -42,8 +77,6 @@ function OpenAppChannel(applicationId) {
   let intl;
   let intl2;
   let intl3;
-  let intl4;
-  let intl5;
   let items2;
   let items3;
   let items4;
@@ -59,11 +92,11 @@ function OpenAppChannel(applicationId) {
   left = undefined;
   let num2;
   let id;
-  const tmp3 = headerVisible(top[8])();
-  let obj = applicationId(top[9]);
+  const tmp3 = headerVisible(top[12])();
+  let obj = applicationId(top[13]);
   const channelDockHeight = obj.useChannelDockHeight();
   const tmp6 = closure_12(Math.max(tmp3, channelDockHeight));
-  const insets = headerVisible(top[10])().insets;
+  const insets = headerVisible(top[14])().insets;
   top = insets.top;
   ({ bottom, left } = insets);
   const right = insets.right;
@@ -81,20 +114,20 @@ function OpenAppChannel(applicationId) {
     const rect = { top, bottom: num2, left, right };
     return getInlineFramePresentationDefault(rect, headerVisible);
   }, items);
-  ({ frame, state } = headerVisible(top[12])({ applicationId, surface }));
-  headerVisible(top[12])({ applicationId, surface });
-  headerVisible(top[13])(applicationId, surface);
-  const tmpResult = headerVisible(top[14]);
-  tmpResult(state === applicationId(top[12]).FrameLifecycleState.Launched);
+  ({ frame, state } = headerVisible(top[16])({ applicationId, surface }));
+  headerVisible(top[16])({ applicationId, surface });
+  headerVisible(top[17])(applicationId, surface);
+  const tmpResult = headerVisible(top[18]);
+  tmpResult(state === applicationId(top[16]).FrameLifecycleState.Launched);
   let tmp16 = null;
   const obj2 = left;
-  const tmpResult3 = headerVisible(top[15]);
-  if (state === applicationId(top[12]).FrameLifecycleState.Launched) {
+  const tmpResult3 = headerVisible(top[19]);
+  if (state === applicationId(top[16]).FrameLifecycleState.Launched) {
     tmp16 = applicationId;
   }
   tmpResult3(tmp16);
   let id1;
-  const tmp4Result = applicationId(top[16]);
+  const tmp4Result = applicationId(top[20]);
   const isConjureChannelCandidate = tmp4Result.useIsConjureChannelCandidate(channel, "AppChannel");
   const tmp19 = num2;
   if (frame != null) {
@@ -107,15 +140,15 @@ function OpenAppChannel(applicationId) {
     const obj = transitionToChannel;
     obj.transitionToMessage(id, id.id);
   }, items1);
-  if (applicationId(top[12]).FrameLifecycleState.Launched === state) {
-    let tmp33Result;
-    const obj3 = { frameId: frame.id, level: applicationId(top[19]).FrameStackLevel.WithinAppContent, presentation: memo };
-    const tmpResult4 = headerVisible(top[18]);
-    const tmp30 = closure_7(tmpResult4, obj3);
-    let tmp28Result = null;
+  if (applicationId(top[16]).FrameLifecycleState.Launched === state) {
+    let tmp37Result;
+    const obj3 = { frameId: frame.id, level: applicationId(top[23]).FrameStackLevel.WithinAppContent, presentation: memo };
+    const tmpResult4 = headerVisible(top[22]);
+    const tmp34 = closure_7(tmpResult4, obj3);
+    let tmp32Result = null;
     if (tmp19Result) {
       let framedUpdateBar;
-      const ConjureFrameUpdateBarContent = tmp4(tmp2[20]).ConjureFrameUpdateBarContent;
+      const ConjureFrameUpdateBarContent = tmp4(tmp2[24]).ConjureFrameUpdateBarContent;
       if (channel.type === id.GUILD_APP) {
         framedUpdateBar = tmp6.framedUpdateBar;
       }
@@ -126,51 +159,44 @@ function OpenAppChannel(applicationId) {
               return obj.reloadConjureAppFrames(applicationId, { refresh: true });
             }
       };
-      tmp28Result = tmp28(ConjureFrameUpdateBarContent, obj4);
+      tmp32Result = tmp32(ConjureFrameUpdateBarContent, obj4);
     }
     const obj5 = { style: tmp6.container, children: items4 };
     if (channel.type === id.GUILD_APP) {
       const obj6 = { style: tmp6.frameStage, children: items2 };
-      items2 = [tmp28Result, ];
-      const obj7 = { children: tmp30 };
+      items2 = [tmp32Result, ];
+      const obj7 = { children: tmp34 };
       items2[1] = closure_7(applicationId(top[7]).InsetFrameCard, obj7);
-      tmp33Result = tmp33(tmp34, obj6);
+      tmp37Result = tmp37(tmp38, obj6);
     } else {
       const obj8 = { children: items3 };
-      items3 = [tmp30, tmp28Result];
-      tmp33Result = tmp33(closure_9, obj8);
+      items3 = [tmp34, tmp32Result];
+      tmp37Result = tmp37(closure_9, obj8);
     }
-    items4 = [tmp33Result, ];
-    let tmp28Result2 = null;
+    items4 = [tmp37Result, ];
+    let tmp32Result2 = null;
     if (isConjureChannelCandidate) {
       const obj9 = { channelId: id, onOpenChat: callback };
-      tmp28Result2 = tmp28(tmp(tmp2[22]), obj9);
+      tmp32Result2 = tmp32(tmp(tmp2[26]), obj9);
     }
-    items4[1] = tmp28Result2;
+    items4[1] = tmp32Result2;
     return closure_8(right, obj5);
-  } else if (applicationId(top[12]).FrameLifecycleState.RenderingElsewhere === state) {
-    const obj10 = { description: intl5.string(applicationId(top[24]).t["2KIDX+"]) };
-    const FrameSurfaceExplanation4 = tmp4(tmp2[23]).FrameSurfaceExplanation;
-    intl5 = tmp4(tmp2[24]).intl;
-    return closure_7(FrameSurfaceExplanation4, obj10);
-  } else if (applicationId(top[12]).FrameLifecycleState.NoApplication === state) {
-    const obj11 = { description: intl4.string(applicationId(top[24]).t.izggZO) };
-    const FrameSurfaceExplanation3 = tmp4(tmp2[23]).FrameSurfaceExplanation;
-    intl4 = tmp4(tmp2[24]).intl;
-    return closure_7(FrameSurfaceExplanation3, obj11);
-  } else if (applicationId(top[12]).FrameLifecycleState.DoesNotSupportSurface === state) {
-    const obj12 = { description: intl3.string(applicationId(top[24]).t["iUWcU/"]) };
-    const FrameSurfaceExplanation2 = tmp4(tmp2[23]).FrameSurfaceExplanation;
-    intl3 = tmp4(tmp2[24]).intl;
-    return closure_7(FrameSurfaceExplanation2, obj12);
-  } else if (applicationId(top[12]).FrameLifecycleState.Error === state) {
-    const obj13 = { heading: intl.string(applicationId(top[24]).t.VquUff), error: intl2.string(applicationId(top[24]).t["Sd9D/R"]) };
-    const FrameSurfaceExplanation = tmp4(tmp2[23]).FrameSurfaceExplanation;
-    intl = tmp4(tmp2[24]).intl;
-    intl2 = tmp4(tmp2[24]).intl;
-    return closure_7(FrameSurfaceExplanation, obj13);
+  } else if (applicationId(top[16]).FrameLifecycleState.RenderingElsewhere === state) {
+    const obj10 = { description: intl3.string(applicationId(top[11]).t["2KIDX+"]) };
+    intl3 = tmp4(tmp2[11]).intl;
+    return closure_7(AppChannelMessage, obj10);
+  } else if (applicationId(top[16]).FrameLifecycleState.NoApplication === state) {
+    const obj11 = { description: intl2.string(applicationId(top[11]).t.izggZO) };
+    intl2 = tmp4(tmp2[11]).intl;
+    return closure_7(AppChannelMessage, obj11);
+  } else if (applicationId(top[16]).FrameLifecycleState.DoesNotSupportSurface === state) {
+    const obj12 = { description: intl.string(applicationId(top[11]).t["iUWcU/"]) };
+    intl = tmp4(tmp2[11]).intl;
+    return closure_7(AppChannelMessage, obj12);
+  } else if (applicationId(top[16]).FrameLifecycleState.Error === state) {
+    return closure_7(AppChannelError, {});
   } else {
-    return closure_7(applicationId(top[23]).FrameSurfaceLoading, {});
+    return closure_7(applicationId(top[9]).FrameSurfaceLoading, {});
   }
 }
 function ClosedAppChannel(arg0) {
@@ -218,7 +244,7 @@ function ClosedAppChannel(arg0) {
   if (data != null) {
     name = data.name;
   }
-  obj15 = { text: intl.string(intl6.t.PPYvuv), onPress: onLaunch };
+  obj15 = { text: intl.string(intl4.t.PPYvuv), onPress: onLaunch };
   Button = tmp2(5939).Button;
   intl = tmp2(1114).intl;
   return metroImportDefault(FrameSurfaceExplanation, obj14);
@@ -293,11 +319,10 @@ export default function ConnectedAppChannel(channel) {
     const tmpResult2 = useChannelContentGate;
     result = tmpResult2.renderChannelContentGate(channelContentGate);
   } else if (null == application_id) {
-    const obj2 = { heading: intl.string(intl6.t.tU5fiM), description: intl2.string(intl6.t.E94mJf) };
-    const FrameSurfaceExplanation = tmp(19927).FrameSurfaceExplanation;
+    const obj2 = { heading: intl.string(intl4.t.tU5fiM), description: intl2.string(intl4.t.E94mJf) };
     intl = tmp(1114).intl;
     intl2 = tmp(1114).intl;
-    result = metroImportDefault(FrameSurfaceExplanation, obj2);
+    result = metroImportDefault(AppChannelMessage, obj2);
   } else {
     const obj3 = { applicationId: application_id, channel };
     result = metroImportDefault(AppChannel, obj3);

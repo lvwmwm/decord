@@ -1,10 +1,10 @@
-// Module ID: 20612
-// Function ID: 20613
+// Module ID: 20613
+// Function ID: 20614
 // Name: useShowConnectedControls
 // Dependencies: [19, 5250, 19305, 12116, 9113, 504, 2]
 // Exports: default
 
-// Module 20612 (useShowConnectedControls)
+// Module 20613 (useShowConnectedControls)
 import useStateFromSharedValueDefault from "useStateFromSharedValue" /* 9113 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
 import useIsConnectedToVoiceChannelDefault from "useIsConnectedToVoiceChannel" /* 19305 */;

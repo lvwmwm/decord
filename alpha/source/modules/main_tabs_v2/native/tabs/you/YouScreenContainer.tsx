@@ -1,9 +1,9 @@
-// Module ID: 20115
-// Function ID: 20116
+// Module ID: 20116
+// Function ID: 20117
 // Name: YouScreenContainer
-// Dependencies: [19, 17, 10636, 21, 5398, 575, 1637, 18760, 1503, 5547, 5355, 12490, 20116, 1363, 2]
+// Dependencies: [19, 17, 10636, 21, 5398, 575, 1637, 18760, 1503, 5547, 5355, 12490, 20117, 1363, 2]
 
-// Module 20115 (YouScreenContainer)
+// Module 20116 (YouScreenContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -67,12 +67,12 @@ const memoResult = react.memo(function YouScreenContainer(route) {
       tmp6Result2 = tmp6(tmp8, obj6);
     } else {
       const obj9 = { initialTab };
-      tmp6Result2 = tmp6(tmp2(20116), obj9);
+      tmp6Result2 = tmp6(tmp2(20117), obj9);
     }
     tmp6Result = tmp6(tmp8, obj5);
   } else {
     const obj10 = { initialTab };
-    tmp6Result = tmp6(tmp2(20116), obj10);
+    tmp6Result = tmp6(tmp2(20117), obj10);
   }
   return tmp6Result;
 });

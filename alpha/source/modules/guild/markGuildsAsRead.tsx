@@ -20,7 +20,7 @@ import size from "module_2" /* 2 */;
 
 let activeJoinedThreadsForGuild, channel;
 
-const f112587 = (channelId) => {
+const f112594 = (channelId) => {
   let fromTimestampResult;
   const obj = { channelId, readStateType: constants.CHANNEL, messageId: fromTimestampResult };
   channel = channel.getChannel(channelId);
@@ -62,7 +62,7 @@ export default function markGuildsAsRead(arr, source, onFinished) {
     }
     return items;
   });
-  const mapped = flatMapResult.map(f112587);
+  const mapped = flatMapResult.map(f112594);
   const item = arr.forEach((item) => {
     let obj2;
     let obj4;
@@ -83,7 +83,7 @@ export default function markGuildsAsRead(arr, source, onFinished) {
 };
 export function markChannelsAsRead(arr, source, onFinished) {
   let constants;
-  const mapped = arr.map(f112587);
+  const mapped = arr.map(f112594);
   let obj = AnalyticsUtilsDefault;
   const obj2 = { source, type: "guild" };
   obj.track(AnalyticEvents.MARK_AS_READ, obj2);

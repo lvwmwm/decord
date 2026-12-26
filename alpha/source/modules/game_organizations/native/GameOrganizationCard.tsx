@@ -1,10 +1,10 @@
-// Module ID: 21157
-// Function ID: 21158
+// Module ID: 21158
+// Function ID: 21159
 // Name: GameOrganizationCard
 // Dependencies: [19, 21, 575, 5398, 12675, 7024, 5924, 12678, 5925, 6121, 7848, 6979, 1114, 2769, 2]
 // Exports: default
 
-// Module 21157 (GameOrganizationCard)
+// Module 21158 (GameOrganizationCard)
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import FastImageDefault from "FastImage" /* 6121 */;

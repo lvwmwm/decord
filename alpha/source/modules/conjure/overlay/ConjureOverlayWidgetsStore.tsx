@@ -15,11 +15,11 @@ import size from "module_2" /* 2 */;
 
 let closure_7, closure_9, dependencyMap, widgetsByTypeAndLayout;
 
-const f113211 = (application_id) => application_id.application_id;
+const f113218 = (application_id) => application_id.application_id;
 function syncProjects() {
   let constants;
   let tmp3;
-  const f113213 = (item, index) => item === closure_0[index];
+  const f113220 = (item, index) => item === closure_0[index];
   function getLayoutApplicationIds() {
     set = new Set();
     widgetsByTypeAndLayout = widgetsByTypeAndLayout.getWidgetsByTypeAndLayout(constants.CONJURE, OVERLAY_V3_LAYOUT_ID);
@@ -36,7 +36,7 @@ function syncProjects() {
   let found = ownedProjects.filter(set(16095).isConjureOverlayApp);
   let closure_0 = found;
   const obj = ConjureProjectStore;
-  const tmp = found.length === found.length && found.every(f113213);
+  const tmp = found.length === found.length && found.every(f113220);
   if (!tmp) {
     if (0 === found.length) {
       found = items;
@@ -47,7 +47,7 @@ function syncProjects() {
   items = [...found];
   const items1 = [];
   const arraySpreadResult = HermesBuiltin.arraySpread(items1, closure_9, 0);
-  new Set(closure_9.map(f113211));
+  new Set(closure_9.map(f113218));
   const ownedProjects1 = obj.getOwnedProjects();
   HermesBuiltin.arraySpread(items1, ownedProjects1.filter((application_id) => {
     const obj = conjureOverlayApps;
@@ -60,7 +60,7 @@ function syncProjects() {
     return hasItem1;
   }), tmp3);
   closure_0 = items;
-  items.length === items.length && items.every(f113213);
+  items.length === items.length && items.every(f113220);
 }
 function handleLayoutChange() {
   syncProjects();
@@ -70,7 +70,7 @@ function markServerListStale(guildId) {
   guildId = guildId.guildId;
   items = [];
   const arraySpreadResult = HermesBuiltin.arraySpread(items, closure_9, 0);
-  set = new Set(closure_9.map(f113211));
+  set = new Set(closure_9.map(f113218));
   const ownedProjects = ConjureProjectStore.getOwnedProjects();
   HermesBuiltin.arraySpread(items, ownedProjects.filter((application_id) => {
     const obj = conjureOverlayApps;

@@ -1,9 +1,9 @@
-// Module ID: 20809
-// Function ID: 20810
+// Module ID: 20810
+// Function ID: 20811
 // Name: MetricKitManager
 // Dependencies: [7785, 2]
 
-// Module 20809 (MetricKitManager)
+// Module 20810 (MetricKitManager)
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;
 

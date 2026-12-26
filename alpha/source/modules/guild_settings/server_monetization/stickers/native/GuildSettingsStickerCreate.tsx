@@ -1,10 +1,10 @@
-// Module ID: 21008
-// Function ID: 21009
+// Module ID: 21009
+// Function ID: 21010
 // Name: GuildSettingsStickerCreate
-// Dependencies: [5, 32, 19, 17, 6283, 6324, 1071, 1395, 5229, 21, 5398, 575, 7518, 11956, 6884, 5344, 6746, 21009, 11662, 6720, 5925, 1114, 6084, 2198, 5939, 5924, 7031, 11442, 21010, 11978, 7798, 1419, 9724, 7135, 7620, 2]
+// Dependencies: [5, 32, 19, 17, 6283, 6324, 1071, 1395, 5229, 21, 5398, 575, 7518, 11956, 6884, 5344, 6746, 21010, 11662, 6720, 5925, 1114, 6084, 2198, 5939, 5924, 7031, 11442, 21011, 11978, 7798, 1419, 9724, 7135, 7620, 2]
 // Exports: default
 
-// Module 21008 (GuildSettingsStickerCreate)
+// Module 21009 (GuildSettingsStickerCreate)
 import nativeDefault from "native" /* 575 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
@@ -594,7 +594,7 @@ export default function GuildSettingsStickerCreate(stickerId) {
     obj19 = { uri: first1 };
     tmp35Result = tmp35(first, obj18);
   } else {
-    tmp35Result = tmp35(tmp34(21010).StickerPlusIcon, { size: "lg" });
+    tmp35Result = tmp35(tmp34(21011).StickerPlusIcon, { size: "lg" });
   }
   items4[1] = onPressEmoji(PressableHighlight, obj16);
   const obj20 = { variant: "body-sm/semibold", color: "text-subtle", style: tmp.stickerPreviewLabel, children: intl7.string(stickerId(1114).t["3BQmiC"]) };

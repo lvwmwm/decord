@@ -1,9 +1,9 @@
-// Module ID: 20018
-// Function ID: 20019
+// Module ID: 20019
+// Function ID: 20020
 // Name: ErrorScreen
 // Dependencies: [19, 17, 21, 5398, 7518, 5407, 5925, 2]
 
-// Module 20018 (ErrorScreen)
+// Module 20019 (ErrorScreen)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import AccessibilityAnnouncer2 from "AccessibilityAnnouncer" /* 5407 */;

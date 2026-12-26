@@ -1,9 +1,9 @@
-// Module ID: 20223
-// Function ID: 20224
+// Module ID: 20224
+// Function ID: 20225
 // Name: MessageRequestsScreenWithTabs
-// Dependencies: [19, 17, 21, 5398, 575, 9068, 9482, 1114, 20224, 20243, 9483, 14066, 12702, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 9068, 9482, 1114, 20225, 20244, 9483, 14066, 12702, 2]
 
-// Module 20223 (MessageRequestsScreenWithTabs)
+// Module 20224 (MessageRequestsScreenWithTabs)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -12,8 +12,8 @@ import SegmentedControlState from "SegmentedControlState" /* 9482 */;
 import SegmentedControl from "SegmentedControl" /* 9483 */;
 import TTIFirstContentfulPaint from "TTIFirstContentfulPaint" /* 12702 */;
 import SegmentedControlPages from "SegmentedControlPages" /* 14066 */;
-import MessageRequestListDefault from "MessageRequestList" /* 20224 */;
-import SpamMessageListDefault from "SpamMessageList" /* 20243 */;
+import MessageRequestListDefault from "MessageRequestList" /* 20225 */;
+import SpamMessageListDefault from "SpamMessageList" /* 20244 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

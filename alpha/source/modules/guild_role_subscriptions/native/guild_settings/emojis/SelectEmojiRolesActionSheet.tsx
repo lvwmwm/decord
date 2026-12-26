@@ -1,10 +1,10 @@
-// Module ID: 21354
-// Function ID: 21355
+// Module ID: 21355
+// Function ID: 21356
 // Name: SelectEmojiRolesActionSheet
 // Dependencies: [32, 19, 17, 5305, 21, 5398, 575, 1637, 7585, 17834, 504, 7031, 5925, 1114, 7817, 7818, 7591, 7021, 11141, 7038, 2]
 // Exports: default
 
-// Module 21354 (SelectEmojiRolesActionSheet)
+// Module 21355 (SelectEmojiRolesActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;

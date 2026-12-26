@@ -1,10 +1,10 @@
-// Module ID: 20084
-// Function ID: 20085
+// Module ID: 20085
+// Function ID: 20086
 // Name: FriendsScreen
-// Dependencies: [19, 17, 10018, 5340, 21, 5398, 575, 1509, 7834, 7861, 1637, 504, 20085, 2027, 5977, 20086, 20089, 19348, 6132, 1114, 7022, 12428, 17702, 5939, 10809, 12702, 2]
+// Dependencies: [19, 17, 10018, 5340, 21, 5398, 575, 1509, 7834, 7861, 1637, 504, 20086, 2027, 5977, 20087, 20090, 19348, 6132, 1114, 7022, 12428, 17702, 5939, 10809, 12702, 2]
 // Exports: default
 
-// Module 20084 (FriendsScreen)
+// Module 20085 (FriendsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;

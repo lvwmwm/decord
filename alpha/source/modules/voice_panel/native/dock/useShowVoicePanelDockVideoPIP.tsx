@@ -1,13 +1,13 @@
-// Module ID: 20564
-// Function ID: 20565
+// Module ID: 20565
+// Function ID: 20566
 // Name: useShowVoicePanelDockVideoPIP
-// Dependencies: [5578, 2140, 20563, 504, 12122, 2]
+// Dependencies: [5578, 2140, 20564, 504, 12122, 2]
 // Exports: default
 
-// Module 20564 (useShowVoicePanelDockVideoPIP)
+// Module 20565 (useShowVoicePanelDockVideoPIP)
 import ChannelRTCStore from "ChannelRTCStore" /* 5578 */;
 import MediaEngineStore from "MediaEngineStore" /* 2140 */;
-import VoicePanelDockPIPWatchPromptStore from "VoicePanelDockPIPWatchPromptStore" /* 20563 */;
+import VoicePanelDockPIPWatchPromptStore from "VoicePanelDockPIPWatchPromptStore" /* 20564 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

@@ -1,10 +1,10 @@
-// Module ID: 21090
-// Function ID: 21091
+// Module ID: 21091
+// Function ID: 21092
 // Name: GuildSettingsRoleTemplate
-// Dependencies: [32, 19, 17, 5399, 5262, 21086, 1071, 21, 5398, 575, 7491, 1503, 5908, 1662, 1259, 5785, 9123, 7031, 5925, 10713, 1189, 12461, 5939, 1114, 2]
+// Dependencies: [32, 19, 17, 5399, 5262, 21087, 1071, 21, 5398, 575, 7491, 1503, 5908, 1662, 1259, 5785, 9123, 7031, 5925, 10713, 1189, 12461, 5939, 1114, 2]
 // Exports: default
 
-// Module 21090 (GuildSettingsRoleTemplate)
+// Module 21091 (GuildSettingsRoleTemplate)
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -19,7 +19,7 @@ import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import GuildStore from "GuildStore" /* 5262 */;
-import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 21086 */;
+import GuildSettingsRoleConstants from "GuildSettingsRoleConstants" /* 21087 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

@@ -1,9 +1,9 @@
-// Module ID: 20544
-// Function ID: 20545
+// Module ID: 20545
+// Function ID: 20546
 // Name: VoicePanelPreJoinContent
-// Dependencies: [5, 32, 19, 17, 5249, 5588, 16170, 5986, 502, 5250, 2140, 5330, 5589, 1392, 5590, 5595, 12117, 12120, 1071, 16174, 5602, 21, 5398, 12123, 575, 12116, 504, 6068, 8179, 6239, 12517, 5987, 6876, 5925, 1114, 16305, 7840, 5320, 20534, 1503, 1662, 1715, 14733, 14736, 13519, 7031, 20532, 5939, 5932, 1267, 7139, 9512, 6021, 7022, 13547, 20483, 12265, 7834, 7861, 1259, 19241, 20545, 5431, 5936, 5942, 20547, 12143, 19305, 20548, 2]
+// Dependencies: [5, 32, 19, 17, 5249, 5588, 16170, 5986, 502, 5250, 2140, 5330, 5589, 1392, 5590, 5595, 12117, 12120, 1071, 16174, 5602, 21, 5398, 12123, 575, 12116, 504, 6068, 8179, 6239, 12517, 5987, 6876, 5925, 1114, 16305, 7840, 5320, 20535, 1503, 1662, 1715, 14733, 14736, 13519, 7031, 20533, 5939, 5932, 1267, 7139, 9512, 6021, 7022, 13547, 20484, 12265, 7834, 7861, 1259, 19241, 20546, 5431, 5936, 5942, 20548, 12143, 19305, 20549, 2]
 
-// Module 20544 (VoicePanelPreJoinContent)
+// Module 20545 (VoicePanelPreJoinContent)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl6 from "intl" /* 1114 */;
@@ -26,7 +26,7 @@ import CallTransferDockedCall from "CallTransferDockedCall" /* 12143 */;
 import StreamActionCreators from "StreamActionCreators" /* 12517 */;
 import roundToNearestPixelDefault from "roundToNearestPixel" /* 13547 */;
 import SharedSpaceWarningConstants from "SharedSpaceWarningConstants" /* 16174 */;
-import useControlsLockDefault from "useControlsLock" /* 20483 */;
+import useControlsLockDefault from "useControlsLock" /* 20484 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react_mod from "react" /* 19 */;
@@ -154,7 +154,7 @@ function ActivityInfo(activity) {
   let tmp14;
   let tmp15;
   let tmp8;
-  const f123970 = () => {
+  const f123978 = () => {
     const obj = activity(first[39]);
     return obj.getWindowDimensions().width - 2 * (EDGE_GUTTER + 16);
   };
@@ -174,8 +174,8 @@ function ActivityInfo(activity) {
   const context = react.useContext(analyticsLocations(application[25]));
   const channelId = context.channelId;
   const windowDimensions = context.windowDimensions;
-  [r10039, tmp8] = embeddedActivityJoinability(react.useState(f123970), 2);
-  embeddedActivityJoinability(react.useState(f123970), 2);
+  [r10039, tmp8] = embeddedActivityJoinability(react.useState(f123978), 2);
+  embeddedActivityJoinability(react.useState(f123978), 2);
   const items1 = [closure_31, windowDimensions];
   let c0;
   [tmp10, tmp11] = items1;
@@ -648,7 +648,7 @@ function RemoteControlsDrawerHost(channelId) {
   let tmp8 = null;
   const tmp = channelId;
   if (null != stateFromStores) {
-    const obj2 = { onLayout: callback, collapsable: false, children: closure_25(tmp(20547).CallTransferRemoteControls, obj3) };
+    const obj2 = { onLayout: callback, collapsable: false, children: closure_25(tmp(20548).CallTransferRemoteControls, obj3) };
     obj3 = { channel: stateFromStores, sessionId };
     const tmp4Result = NativeViewDefault;
     tmp8 = closure_25(tmp4Result, obj2);
@@ -706,7 +706,7 @@ function VoicePanelPreJoinTransitions() {
       };
       return obj;
     }
-  }, items1, channelId(20548).areVoicePanelPreJoinContentPropsEqual);
+  }, items1, channelId(20549).areVoicePanelPreJoinContentPropsEqual);
   const obj2 = { item: stateFromStores, renderItem };
   return closure_25(channelId(5431).TransitionItem, obj2);
 }

@@ -591,8 +591,8 @@ const items31 = [{ code: "(function contrastColor_Pnpm_ColorsTs25(color){let[con
 c0 = undefined;
 c1 = undefined;
 [tmp48, tmp49, tmp50] = items31;
-function contrastColor(arg0) {
-  const tmp = _slicedToArray(_undefined(arg0), 3);
+function contrastColor(reduced) {
+  const tmp = _slicedToArray(_undefined(reduced), 3);
   const tmp2 = tmp[1];
   const tmp3 = tmp[2];
   const result = 0.2126 * _undefined2(tmp[0]);

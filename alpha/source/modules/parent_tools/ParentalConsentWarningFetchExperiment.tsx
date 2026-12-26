@@ -1,10 +1,10 @@
-// Module ID: 20834
-// Function ID: 20835
+// Module ID: 20835
+// Function ID: 20836
 // Name: ParentalConsentWarningFetchExperiment
 // Dependencies: [1456, 2]
 // Exports: isParentalConsentWarningFetchEnabled
 
-// Module 20834 (ParentalConsentWarningFetchExperiment)
+// Module 20835 (ParentalConsentWarningFetchExperiment)
 import ApexExperiment from "ApexExperiment" /* 1456 */;
 import size from "module_2" /* 2 */;
 

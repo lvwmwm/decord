@@ -42,7 +42,7 @@ let obj = function _publishConjureChanges() {
       let c0;
       let c1;
       function allowBotPermissions(c0, c4) {
-        const f149035 = (arg0, arg1) => {
+        const f149042 = (arg0, arg1) => {
           const timeout = setTimeout(() => {
             const error = new Error("Timed out allowing bot permissions");
             return closure_0(error);
@@ -51,8 +51,8 @@ let obj = function _publishConjureChanges() {
         const items = [, ];
         obj = closure_1_0(closure_1_2[3]);
         items[0] = obj.approveConjureBotPermissions(c0, c4);
-        items[1] = new Promise(f149035);
-        new Promise(f149035);
+        items[1] = new Promise(f149042);
+        new Promise(f149042);
         const raceResult = race(items);
         return raceResult.finally(() => clearTimeout(closure_0));
       }

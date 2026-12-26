@@ -1,10 +1,10 @@
-// Module ID: 19827
-// Function ID: 19828
+// Module ID: 19828
+// Function ID: 19829
 // Name: ConjureCopyBar
 // Dependencies: [19, 17, 21, 5398, 575, 8272, 11161, 12847, 5925, 5939, 1114, 4499, 2]
 // Exports: default
 
-// Module 19827 (ConjureCopyBar)
+// Module 19828 (ConjureCopyBar)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;

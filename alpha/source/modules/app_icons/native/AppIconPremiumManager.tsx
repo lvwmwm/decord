@@ -1,9 +1,9 @@
-// Module ID: 20685
-// Function ID: 20686
+// Module ID: 20686
+// Function ID: 20687
 // Name: AppIconPremiumManager
 // Dependencies: [5, 16822, 1392, 10298, 1071, 5423, 3, 5424, 7785, 1383, 14496, 5426, 5427, 7931, 5234, 2183, 1259, 2]
 
-// Module 20685 (AppIconPremiumManager)
+// Module 20686 (AppIconPremiumManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;

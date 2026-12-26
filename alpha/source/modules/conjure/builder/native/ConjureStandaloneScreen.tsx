@@ -1,7 +1,7 @@
 // Module ID: 19503
 // Function ID: 19504
 // Name: ConjureStandaloneScreen
-// Dependencies: [32, 19, 17, 5311, 5262, 5330, 5552, 1071, 21, 5398, 575, 9287, 504, 5555, 19504, 1509, 19513, 19506, 12491, 19518, 5790, 9926, 7986, 7050, 1114, 4499, 19834, 19860, 19871, 19872, 19577, 7534, 2]
+// Dependencies: [32, 19, 17, 5311, 5262, 5330, 5552, 1071, 21, 5398, 575, 9287, 504, 5555, 19504, 1509, 19513, 19506, 12491, 19518, 5790, 9926, 7986, 7050, 1114, 4499, 19835, 19861, 19872, 19873, 19578, 7534, 2]
 // Exports: default
 
 // Module 19503 (ConjureStandaloneScreen)
@@ -16,8 +16,8 @@ import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
 import PressableNavigatorBackIcon from "PressableNavigatorBackIcon" /* 9287 */;
 import ConjureChatSceneDefault from "ConjureChatScene" /* 19504 */;
 import conjureStandaloneScenes from "conjureStandaloneScenes" /* 19513 */;
-import ConjureAddToServerSceneDefault from "ConjureAddToServerScene" /* 19871 */;
-import ConjureDebugSceneDefault from "ConjureDebugScene" /* 19872 */;
+import ConjureAddToServerSceneDefault from "ConjureAddToServerScene" /* 19872 */;
+import ConjureDebugSceneDefault from "ConjureDebugScene" /* 19873 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import GuildMemberStore from "GuildMemberStore" /* 5311 */;
@@ -255,10 +255,10 @@ export default function ConjureStandaloneScreen(guildId) {
       const children = [tmp4, ];
       if (closure_5) {
         const obj2 = { focusRequest };
-        tmp9Result = tmp9(tmp10(19834), obj2);
+        tmp9Result = tmp9(tmp10(19835), obj2);
       } else {
         const obj3 = { guildId };
-        tmp9Result = tmp9(tmp10(19860), obj3);
+        tmp9Result = tmp9(tmp10(19861), obj3);
       }
       children[1] = tmp9Result;
       return tmp(tmp2, { children });

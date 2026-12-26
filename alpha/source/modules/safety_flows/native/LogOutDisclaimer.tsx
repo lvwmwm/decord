@@ -1,10 +1,10 @@
-// Module ID: 21444
-// Function ID: 21445
+// Module ID: 21445
+// Function ID: 21446
 // Name: LogOutDisclaimer
 // Dependencies: [21, 15996, 5925, 1114, 3363, 6074, 2]
 // Exports: default
 
-// Module 21444 (LogOutDisclaimer)
+// Module 21445 (LogOutDisclaimer)
 import Fragment from "Fragment" /* 21 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef3363 from "module_3363" /* 3363 */;

@@ -15,7 +15,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, set;
 
-const f112157 = (userId) => {
+const f112164 = (userId) => {
   let tmp = null != userId && typeof userId.userId === "string" && userId.userId.length > 0 && typeof userId.issuedAt === "number";
   if (tmp) {
     const issuedAt = userId.issuedAt;
@@ -211,7 +211,7 @@ export function hasDisconnectedSteamContactSyncConnection(userId) {
     value = Storage.get(steamContactSyncDisconnectedConnections);
     const _Array = Array;
     if (Array.isArray(value)) {
-      found = value.filter(f112157);
+      found = value.filter(f112164);
     } else {
       found = [];
     }
@@ -242,7 +242,7 @@ export function setSteamContactSyncConnectionLinked(userId, arg1) {
   const Storage = Storage7.Storage;
   value = Storage.get(steamContactSyncDisconnectedConnections);
   if (Array.isArray(value)) {
-    found = value.filter(f112157);
+    found = value.filter(f112164);
   } else {
     found = [];
   }

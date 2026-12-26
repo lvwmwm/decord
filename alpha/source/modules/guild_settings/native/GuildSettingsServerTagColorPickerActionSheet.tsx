@@ -1,10 +1,10 @@
-// Module ID: 21033
-// Function ID: 21034
+// Module ID: 21034
+// Function ID: 21035
 // Name: GuildSettingsServerTagColorPickerActionSheet
 // Dependencies: [32, 19, 17, 8618, 21, 575, 5398, 12984, 5395, 1503, 1662, 14835, 1114, 9482, 5834, 7818, 7817, 5924, 9578, 15845, 5925, 9483, 12985, 9435, 5939, 2]
 // Exports: default
 
-// Module 21033 (GuildSettingsServerTagColorPickerActionSheet)
+// Module 21034 (GuildSettingsServerTagColorPickerActionSheet)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ColorUtils from "ColorUtils" /* 5395 */;

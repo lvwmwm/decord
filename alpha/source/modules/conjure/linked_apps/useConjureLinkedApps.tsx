@@ -97,10 +97,10 @@ export default function useConjureLinkedApps(projectId, arg1) {
   const items4 = [ConjureProjectStore];
   const items5 = [projectId];
   const stateFromStoresArray = obj3.useStateFromStoresArray(items4, () => {
-    const f133681 = (id) => id.id;
+    const f133688 = (id) => id.id;
     const items = [...ConjureProjectStore.getOwnedProjects(), ...ConjureProjectStore.getSharedWithMeProjects(), ...ConjureProjectStore.getRailProjects()];
-    const items1 = [...new Set(items.map(f133681))];
-    new Set(items.map(f133681));
+    const items1 = [...new Set(items.map(f133688))];
+    new Set(items.map(f133688));
     const found = items1.filter((item) => item !== current);
     return found.sort();
   }, items5);

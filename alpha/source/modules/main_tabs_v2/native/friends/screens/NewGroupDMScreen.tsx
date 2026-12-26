@@ -1,10 +1,10 @@
-// Module ID: 20093
-// Function ID: 20094
+// Module ID: 20094
+// Function ID: 20095
 // Name: NewGroupDMScreen
-// Dependencies: [32, 5, 19, 17, 5250, 16196, 5594, 1392, 9224, 1071, 21, 5398, 575, 8193, 9325, 8195, 11241, 5834, 504, 12646, 12650, 12645, 1259, 6116, 1114, 20092, 9285, 12651, 6115, 9302, 10950, 8164, 10925, 1189, 10809, 20025, 2]
+// Dependencies: [32, 5, 19, 17, 5250, 16196, 5594, 1392, 9224, 1071, 21, 5398, 575, 8193, 9325, 8195, 11241, 5834, 504, 12646, 12650, 12645, 1259, 6116, 1114, 20093, 9285, 12651, 6115, 9302, 10950, 8164, 10925, 1189, 10809, 20026, 2]
 // Exports: default
 
-// Module 20093 (NewGroupDMScreen)
+// Module 20094 (NewGroupDMScreen)
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
@@ -13,7 +13,7 @@ import ChannelActionCreatorsDefault from "ChannelActionCreators" /* 8193 */;
 import UserRowConstants from "UserRowConstants" /* 9224 */;
 import HeaderShared from "HeaderShared" /* 9285 */;
 import openGroupDMNitroCapLimitSheetDefault from "openGroupDMNitroCapLimitSheet" /* 12651 */;
-import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 20092 */;
+import GroupDMRecipientLimitTitleDefault from "GroupDMRecipientLimitTitle" /* 20093 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;

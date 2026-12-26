@@ -1,10 +1,10 @@
-// Module ID: 21334
-// Function ID: 21335
+// Module ID: 21335
+// Function ID: 21336
 // Name: GuildRoleSubscriptionBenefitTableRow
 // Dependencies: [19, 17, 17827, 21, 5398, 575, 17854, 6022, 5925, 1114, 17866, 7022, 17863, 2]
 // Exports: default
 
-// Module 21334 (GuildRoleSubscriptionBenefitTableRow)
+// Module 21335 (GuildRoleSubscriptionBenefitTableRow)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;

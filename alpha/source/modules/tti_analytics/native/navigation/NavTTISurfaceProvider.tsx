@@ -1,10 +1,10 @@
-// Module ID: 19931
-// Function ID: 19932
+// Module ID: 19932
+// Function ID: 19933
 // Name: NavTTISurfaceProvider
 // Dependencies: [109, 19, 17, 5928, 21, 19447, 19445, 19448, 19438, 12697, 504, 12696, 2]
 // Exports: NavTTISurfaceProvider
 
-// Module 19931 (NavTTISurfaceProvider)
+// Module 19932 (NavTTISurfaceProvider)
 import react_native from "react-native" /* 17 */;
 import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12697 */;
 import useComponentRenderSpan from "useComponentRenderSpan" /* 19445 */;

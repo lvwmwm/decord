@@ -8,7 +8,7 @@ import _mod16771 from "module_16771" /* 16771 */;
 
 let tmp;
 const _mod16775 = tmp(16775);
-const f114365 = (arg0, arg1, arg2) => {
+const f114372 = (arg0, arg1, arg2) => {
   const tmp3 = _mod16729(arg0);
   const tmp4 = _mod16771(tmp3);
   if (0 === tmp4) {
@@ -50,6 +50,6 @@ const f114365 = (arg0, arg1, arg2) => {
   }
 };
 let c0 = false;
-const obj = { includes: f114365, indexOf: f114365 };
+const obj = { includes: f114372, indexOf: f114372 };
 
 export default obj;

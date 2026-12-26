@@ -1,10 +1,10 @@
-// Module ID: 21241
-// Function ID: 21242
+// Module ID: 21242
+// Function ID: 21243
 // Name: useEnableMFAHook
 // Dependencies: [2]
 // Exports: useEnableMFAHook
 
-// Module 21241 (useEnableMFAHook)
+// Module 21242 (useEnableMFAHook)
 import size from "module_2" /* 2 */;
 
 function passthrough(arg0) {

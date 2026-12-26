@@ -1,10 +1,10 @@
-// Module ID: 20547
-// Function ID: 20548
+// Module ID: 20548
+// Function ID: 20549
 // Name: CallTransferRemoteControls
 // Dependencies: [19, 17, 502, 5590, 12144, 1071, 12117, 12141, 21, 5398, 575, 7024, 14886, 19225, 14852, 19226, 504, 19260, 1114, 3651, 12116, 1662, 9113, 19266, 19248, 19246, 19251, 5924, 9520, 9522, 13138, 9501, 5833, 5836, 9516, 9518, 13974, 5939, 13973, 12292, 5231, 19283, 19281, 12143, 5834, 6116, 13972, 6940, 1109, 19230, 6125, 9314, 2]
 // Exports: CallTransferRemoteControls
 
-// Module 20547 (CallTransferRemoteControls)
+// Module 20548 (CallTransferRemoteControls)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

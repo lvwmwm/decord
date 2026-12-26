@@ -1,10 +1,10 @@
-// Module ID: 21026
-// Function ID: 21027
+// Module ID: 21027
+// Function ID: 21028
 // Name: SoundboardWaveformDisplay
 // Dependencies: [32, 19, 17, 13457, 21, 5398, 14103, 575, 206, 13719, 2]
 // Exports: default
 
-// Module 21026 (SoundboardWaveformDisplay)
+// Module 21027 (SoundboardWaveformDisplay)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;

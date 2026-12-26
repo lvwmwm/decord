@@ -1,10 +1,10 @@
-// Module ID: 20249
-// Function ID: 20250
+// Module ID: 20250
+// Function ID: 20251
 // Name: RestrictedMessagePreviewActions
 // Dependencies: [19, 17, 5340, 1071, 12192, 21, 5398, 575, 14042, 504, 8196, 10824, 14072, 5598, 5834, 12193, 2128, 8494, 8193, 5939, 1114, 5925, 2]
 // Exports: default
 
-// Module 20249 (RestrictedMessagePreviewActions)
+// Module 20250 (RestrictedMessagePreviewActions)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import asyncRequire from "asyncRequire" /* 2128 */;
@@ -182,7 +182,7 @@ export default function RestrictedMessagePreviewActions(channel) {
     tmp18 = null;
     formatResult = null;
   } else if (constants2.PENDING_OUTGOING === stateFromStores) {
-    const obj11 = { size: "sm", variant: "active", text: intl3.string(channel(message[20]).t.xMH6vD), disabled: true, onPress: "Array" };
+    const obj11 = { size: "sm", variant: "active", text: intl3.string(channel(message[20]).t.xMH6vD), disabled: true, onPress: "Boolean" };
     const Button3 = tmp2(tmp3[19]).Button;
     intl3 = tmp2(tmp3[20]).intl;
     tmp19 = closure_9(Button3, obj11);

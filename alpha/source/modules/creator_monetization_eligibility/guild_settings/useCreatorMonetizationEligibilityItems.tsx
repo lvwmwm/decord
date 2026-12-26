@@ -1,10 +1,10 @@
-// Module ID: 21239
-// Function ID: 21240
+// Module ID: 21240
+// Function ID: 21241
 // Name: useCreatorMonetizationEligibilityItems
-// Dependencies: [5, 19, 1071, 21240, 21241, 1114, 2198, 6109, 21242, 2]
+// Dependencies: [5, 19, 1071, 21241, 21242, 1114, 2198, 6109, 21243, 2]
 // Exports: default
 
-// Module 21239 (useCreatorMonetizationEligibilityItems)
+// Module 21240 (useCreatorMonetizationEligibilityItems)
 import Constants from "Constants" /* 1071 */;
 import intl27 from "intl" /* 1114 */;
 import HelpdeskUtilsDefault from "HelpdeskUtils" /* 2198 */;
@@ -217,7 +217,7 @@ export default function useCreatorMonetizationEligibilityItems(arg0) {
         intl9 = tmp23(1114).intl;
         const intl10 = tmp23(1114).intl;
         formatToPlainString = intl10.formatToPlainString;
-        obj8 = { minimumAge: tmp25(21242)(tmp.minimumAgeInDays) };
+        obj8 = { minimumAge: tmp25(21243)(tmp.minimumAgeInDays) };
         Zwv84O = tmp23(1114).t.Zwv84O;
         push3(obj7);
       }

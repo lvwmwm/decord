@@ -1,14 +1,14 @@
-// Module ID: 20046
-// Function ID: 20047
+// Module ID: 20047
+// Function ID: 20048
 // Name: MessagesScreen
-// Dependencies: [19, 12406, 9307, 21, 12421, 12414, 20029, 504, 19952, 20031, 20005, 20030, 20047, 20036, 20022, 19961, 20049, 2]
+// Dependencies: [19, 12406, 9307, 21, 12421, 12414, 20030, 504, 19953, 20032, 20006, 20031, 20048, 20037, 20023, 19962, 20050, 2]
 
-// Module 20046 (MessagesScreen)
+// Module 20047 (MessagesScreen)
 import Fragment from "Fragment" /* 21 */;
 import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12414 */;
 import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12421 */;
-import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 20005 */;
-import BaseMessagesScreen from "BaseMessagesScreen" /* 20031 */;
+import MessageSearchResultParserDefault from "MessageSearchResultParser" /* 20006 */;
+import BaseMessagesScreen from "BaseMessagesScreen" /* 20032 */;
 import react from "react" /* 19 */;
 import SearchQueryStore from "SearchQueryStore" /* 12406 */;
 import SearchConstants from "SearchConstants" /* 9307 */;

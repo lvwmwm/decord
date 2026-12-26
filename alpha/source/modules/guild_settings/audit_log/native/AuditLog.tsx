@@ -1,9 +1,9 @@
-// Module ID: 20968
-// Function ID: 20969
+// Module ID: 20969
+// Function ID: 20970
 // Name: AuditLog
-// Dependencies: [19, 17, 1194, 1411, 5340, 1392, 1071, 21, 5398, 575, 1421, 1419, 7643, 5405, 7840, 5925, 1383, 5431, 20958, 5598, 1189, 1114, 5271, 6022, 6013, 2178, 1258, 1089, 11908, 7798, 7024, 20962, 7031, 5834, 5977, 17020, 504, 2]
+// Dependencies: [19, 17, 1194, 1411, 5340, 1392, 1071, 21, 5398, 575, 1421, 1419, 7643, 5405, 7840, 5925, 1383, 5431, 20959, 5598, 1189, 1114, 5271, 6022, 6013, 2178, 1258, 1089, 11908, 7798, 7024, 20963, 7031, 5834, 5977, 17020, 504, 2]
 
-// Module 20968 (AuditLog)
+// Module 20969 (AuditLog)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -19,7 +19,7 @@ import PlatformsDefault from "Platforms" /* 7643 */;
 import EmojiDefault from "Emoji" /* 7798 */;
 import useGetOrFetchApplications from "useGetOrFetchApplications" /* 7840 */;
 import AppliedForumTag from "AppliedForumTag" /* 11908 */;
-import AuditLogUtilsAll from "AuditLogUtils" /* 20958 */;
+import AuditLogUtilsAll from "AuditLogUtils" /* 20959 */;
 import react from "react" /* 19 */;
 import ThemeStore from "ThemeStore" /* 1194 */;
 import UserRecord from "UserRecord" /* 1411 */;
@@ -681,7 +681,7 @@ class AuditLog extends PureComponent {
     const obj5 = { style: tmp.rowContainer, children: null };
     const items2 = [, , , ];
     const obj6 = { action: log.action };
-    items2[0] = closure_14(user(20962), obj6);
+    items2[0] = closure_14(user(20963), obj6);
     const obj7 = {
       accessibilityRole: "button",
       accessibilityLabel: intl.string(tmp10(1114).t.iXAna6),

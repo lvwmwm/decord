@@ -5,7 +5,7 @@
 // Exports: default
 
 // Module 79 (insetsDiffer)
-let closure_0 = { top: "t", left: "Symbol", right: "y", bottom: "JSON" };
+let closure_0 = { top: "transform", left: "code", right: "guildId", bottom: "scales" };
 
 export default function insetsDiffer(arg0, arg1) {
   const rect = arg0 || closure_0;

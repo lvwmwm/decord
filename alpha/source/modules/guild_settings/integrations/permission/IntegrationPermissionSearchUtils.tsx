@@ -1,10 +1,10 @@
-// Module ID: 21065
-// Function ID: 21066
+// Module ID: 21066
+// Function ID: 21067
 // Name: fuzzysearch
 // Dependencies: [6797, 2]
 // Exports: filterPermissionSearchItems
 
-// Module 21065 (fuzzysearch)
+// Module 21066 (fuzzysearch)
 import fuzzysearchDefault from "fuzzysearch" /* 6797 */;
 import size from "module_2" /* 2 */;
 

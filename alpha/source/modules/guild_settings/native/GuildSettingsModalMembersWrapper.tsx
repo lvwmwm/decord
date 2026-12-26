@@ -1,9 +1,9 @@
-// Module ID: 21173
-// Function ID: 21174
+// Module ID: 21174
+// Function ID: 21175
 // Name: GuildSettingsModalMembersWrapper
 // Dependencies: [19, 21, 7934, 19486, 19488, 2]
 
-// Module 21173 (GuildSettingsModalMembersWrapper)
+// Module 21174 (GuildSettingsModalMembersWrapper)
 import Fragment from "Fragment" /* 21 */;
 import canReviewGuildMemberApplications from "canReviewGuildMemberApplications" /* 7934 */;
 import react from "react" /* 19 */;

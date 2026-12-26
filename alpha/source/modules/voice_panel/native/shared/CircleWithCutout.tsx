@@ -1,9 +1,9 @@
-// Module ID: 20593
-// Function ID: 20594
+// Module ID: 20594
+// Function ID: 20595
 // Name: CircleWithCutout
 // Dependencies: [19, 17, 21, 10154, 8278, 2]
 
-// Module 20593 (CircleWithCutout)
+// Module 20594 (CircleWithCutout)
 import react_native from "react-native" /* 17 */;
 import inlineStyles from "inlineStyles" /* 8278 */;
 import CircleWithCutoutUtils from "CircleWithCutoutUtils" /* 10154 */;

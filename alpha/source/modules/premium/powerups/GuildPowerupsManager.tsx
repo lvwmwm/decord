@@ -1,9 +1,9 @@
-// Module ID: 20768
-// Function ID: 20769
+// Module ID: 20769
+// Function ID: 20770
 // Name: GuildPowerupsManager
 // Dependencies: [5262, 5330, 5767, 8699, 7785, 5270, 7943, 13955, 18909, 5816, 13936, 8692, 2]
 
-// Module 20768 (GuildPowerupsManager)
+// Module 20769 (GuildPowerupsManager)
 import PseudoGuildLookup from "PseudoGuildLookup" /* 5270 */;
 import shared_PlatformUtils from "shared/PlatformUtils" /* 5816 */;
 import actions_BoostingActionCreators from "actions/BoostingActionCreators" /* 8692 */;

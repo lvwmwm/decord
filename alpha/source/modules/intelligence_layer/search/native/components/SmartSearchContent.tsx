@@ -1,15 +1,15 @@
-// Module ID: 20000
-// Function ID: 20001
+// Module ID: 20001
+// Function ID: 20002
 // Name: SmartSearchContent
-// Dependencies: [19, 21, 12396, 20001, 20002, 20012, 2]
+// Dependencies: [19, 21, 12396, 20002, 20003, 20013, 2]
 // Exports: SmartSearchContent
 
-// Module 20000 (SmartSearchContent)
+// Module 20001 (SmartSearchContent)
 import Fragment from "Fragment" /* 21 */;
 import SmartSearchTypes from "SmartSearchTypes" /* 12396 */;
-import SmartSearchSkeletonDefault from "SmartSearchSkeleton" /* 20001 */;
-import SmartSearchResults from "SmartSearchResults" /* 20002 */;
-import SuggestedSearchListDefault from "SuggestedSearchList" /* 20012 */;
+import SmartSearchSkeletonDefault from "SmartSearchSkeleton" /* 20002 */;
+import SmartSearchResults from "SmartSearchResults" /* 20003 */;
+import SuggestedSearchListDefault from "SuggestedSearchList" /* 20013 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

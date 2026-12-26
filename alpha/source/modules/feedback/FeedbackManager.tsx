@@ -1,14 +1,14 @@
-// Module ID: 20744
-// Function ID: 20745
+// Module ID: 20745
+// Function ID: 20746
 // Name: feedback/FeedbackManager
-// Dependencies: [7893, 20745, 12530, 20746, 5226, 510, 12, 7785, 2]
+// Dependencies: [7893, 20746, 12530, 20747, 5226, 510, 12, 7785, 2]
 
-// Module 20744 (feedback/FeedbackManager)
+// Module 20745 (feedback/FeedbackManager)
 import _mod12 from "module_12" /* 12 */;
 import UserSettings from "UserSettings" /* 5226 */;
-import FeedbackConfig from "FeedbackConfig" /* 20746 */;
+import FeedbackConfig from "FeedbackConfig" /* 20747 */;
 import HotspotStore from "hotspot/HotspotStore" /* 7893 */;
-import FeedbackOverrideStore from "FeedbackOverrideStore" /* 20745 */;
+import FeedbackOverrideStore from "FeedbackOverrideStore" /* 20746 */;
 import Constants from "Constants" /* 12530 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;
 import size from "module_2" /* 2 */;

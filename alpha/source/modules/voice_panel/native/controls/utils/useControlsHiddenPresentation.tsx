@@ -1,10 +1,10 @@
-// Module ID: 20583
-// Function ID: 20584
+// Module ID: 20584
+// Function ID: 20585
 // Name: useControlsHiddenPresentation
 // Dependencies: [12117, 5431, 1662, 5936, 1715, 2]
 // Exports: default
 
-// Module 20583 (useControlsHiddenPresentation)
+// Module 20584 (useControlsHiddenPresentation)
 import _mod1662 from "module_1662" /* 1662 */;
 import native from "native" /* 5431 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 12117 */;

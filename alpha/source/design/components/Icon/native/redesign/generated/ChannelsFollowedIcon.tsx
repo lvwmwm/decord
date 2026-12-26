@@ -1,14 +1,14 @@
-// Module ID: 20183
-// Function ID: 20184
+// Module ID: 20184
+// Function ID: 20185
 // Name: ChannelsFollowedIcon
-// Dependencies: [19, 21, 575, 6120, 20184, 2]
+// Dependencies: [19, 21, 575, 6120, 20185, 2]
 // Exports: ChannelsFollowedIcon
 
-// Module 20183 (ChannelsFollowedIcon)
+// Module 20184 (ChannelsFollowedIcon)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import BaseIconImage2 from "BaseIconImage" /* 6120 */;
-import AssetRegistry from "AssetRegistry" /* 20184 */;
+import AssetRegistry from "AssetRegistry" /* 20185 */;
 import react from "react" /* 19 */;
 import size from "module_2" /* 2 */;
 

@@ -145,7 +145,7 @@ let obj = function _initializeAndroidNotificationSettingsStore() {
   });
   return obj(...arguments);
 };
-let closure_4 = module_1261.createWithEqualityFn(() => ({ isLightsEnabled: "t", isVibrationsEnabled: "Symbol", isSoundsEnabled: "y", isNotifyEveryTime: "JSON" }));
+let closure_4 = module_1261.createWithEqualityFn(() => ({ isLightsEnabled: "transform", isVibrationsEnabled: "code", isSoundsEnabled: "guildId", isNotifyEveryTime: "scales" }));
 let result = size.fileFinishedImporting("modules/user_settings/notifications/native/stores/AndroidNotificationSettingsStore.tsx");
 
 export function initializeAndroidNotificationSettingsStore() {

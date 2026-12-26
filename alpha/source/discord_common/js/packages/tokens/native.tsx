@@ -46,20 +46,20 @@ let obj = {
   unsafe_rawColors: RawColors,
   shadows: mapValuesDefault(Shadows, (arg0) => {
     function resolve(isAndroid) {
-      return f82989(closure_0[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
+      return f82994(closure_0[isAndroid.theme].nativeStyles, isAndroid.isAndroid);
     }
     let closure_0 = arg0;
-    const f82985 = (shadowOffset, arg1) => {
+    const f82990 = (shadowOffset, arg1) => {
       shadowOffset = undefined;
       if (!arg1) {
         shadowOffset = shadowOffset.shadowOffset;
       }
       return shadowOffset;
     };
-    const f82986 = (shadowColorAndroid, arg1) => arg1 ? shadowColorAndroid.shadowColorAndroid : shadowColorAndroid.shadowColor;
-    const f82987 = (shadowOpacity) => shadowOpacity.shadowOpacity;
-    const f82988 = (shadowRadius) => shadowRadius.shadowRadius;
-    const f82989 = (elevation) => elevation.elevation;
+    const f82991 = (shadowColorAndroid, arg1) => arg1 ? shadowColorAndroid.shadowColorAndroid : shadowColorAndroid.shadowColor;
+    const f82992 = (shadowOpacity) => shadowOpacity.shadowOpacity;
+    const f82993 = (shadowRadius) => shadowRadius.shadowRadius;
+    const f82994 = (elevation) => elevation.elevation;
     return { shadowOffset: { resolve }, shadowColor: { resolve }, shadowOpacity: { resolve }, shadowRadius: { resolve }, elevation: { resolve } };
   }),
   radii: Radius.Radius,

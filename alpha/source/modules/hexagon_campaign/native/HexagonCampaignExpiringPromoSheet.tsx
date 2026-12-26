@@ -1,10 +1,10 @@
-// Module ID: 20349
-// Function ID: 20350
+// Module ID: 20350
+// Function ID: 20351
 // Name: HexagonCampaignExpiringPromoSheet
-// Dependencies: [19, 5423, 1071, 5245, 21, 17040, 6274, 5934, 9948, 10451, 10327, 17158, 11007, 20345, 1114, 4883, 5925, 10277, 2]
+// Dependencies: [19, 5423, 1071, 5245, 21, 17040, 6274, 5934, 9948, 10451, 10327, 17158, 11007, 20346, 1114, 4883, 5925, 10277, 2]
 // Exports: default
 
-// Module 20349 (HexagonCampaignExpiringPromoSheet)
+// Module 20350 (HexagonCampaignExpiringPromoSheet)
 import Fragment from "Fragment" /* 21 */;
 import DismissibleContentConstants from "DismissibleContentConstants" /* 5245 */;
 import HexagonCampaignConstants from "HexagonCampaignConstants" /* 5423 */;

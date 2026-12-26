@@ -1,25 +1,25 @@
-// Module ID: 20395
-// Function ID: 20396
+// Module ID: 20396
+// Function ID: 20397
 // Name: AppComponents
-// Dependencies: [21, 19588, 1383, 5543, 19429, 20277, 5997, 20296, 11362, 15982, 5851, 20396, 5408, 20404, 20414, 20423, 20450, 20459, 20630, 2]
+// Dependencies: [21, 19589, 1383, 5543, 19429, 20278, 5997, 20297, 11362, 15982, 5851, 20397, 5408, 20405, 20415, 20424, 20451, 20460, 20631, 2]
 
-// Module 20395 (AppComponents)
+// Module 20396 (AppComponents)
 import AccessibilityAnnouncerLiveRegion from "AccessibilityAnnouncerLiveRegion" /* 5408 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;
 import AlertModal from "AlertModal" /* 5851 */;
 import PortalKeyboard from "PortalKeyboard" /* 5997 */;
 import NotificationsDefault from "Notifications" /* 11362 */;
 import ContextMenuContainer from "ContextMenuContainer" /* 15982 */;
-import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19588 */;
-import MainShared from "MainShared" /* 20277 */;
-import MainViewTooltipActionSheetsV2Default from "MainViewTooltipActionSheetsV2" /* 20296 */;
-import FramePoolDefault from "FramePool" /* 20396 */;
-import ExternalPipViewDefault from "ExternalPipView" /* 20404 */;
-import ConjureAppPictureInPicturesDefault from "ConjureAppPictureInPictures" /* 20414 */;
-import ActivityPanelContainerDefault from "ActivityPanelContainer" /* 20423 */;
-import FramePanelContainerDefault from "FramePanelContainer" /* 20450 */;
-import VoicePanelContainerDefault from "VoicePanelContainer" /* 20459 */;
-import MediaPlaybackPanelContainerDefault from "MediaPlaybackPanelContainer" /* 20630 */;
+import PortalKeyboardRenderer from "PortalKeyboardRenderer" /* 19589 */;
+import MainShared from "MainShared" /* 20278 */;
+import MainViewTooltipActionSheetsV2Default from "MainViewTooltipActionSheetsV2" /* 20297 */;
+import FramePoolDefault from "FramePool" /* 20397 */;
+import ExternalPipViewDefault from "ExternalPipView" /* 20405 */;
+import ConjureAppPictureInPicturesDefault from "ConjureAppPictureInPictures" /* 20415 */;
+import ActivityPanelContainerDefault from "ActivityPanelContainer" /* 20424 */;
+import FramePanelContainerDefault from "FramePanelContainer" /* 20451 */;
+import VoicePanelContainerDefault from "VoicePanelContainer" /* 20460 */;
+import MediaPlaybackPanelContainerDefault from "MediaPlaybackPanelContainer" /* 20631 */;
 import Fragment_mod from "Fragment" /* 21 */;
 import PlatformUtils_mod from "PlatformUtils" /* 1383 */;
 import AppFreezer_mod from "AppFreezer" /* 19429 */;

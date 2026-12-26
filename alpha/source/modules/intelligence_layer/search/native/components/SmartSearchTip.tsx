@@ -1,9 +1,9 @@
-// Module ID: 20003
-// Function ID: 20004
+// Module ID: 20004
+// Function ID: 20005
 // Name: SmartSearchTip
 // Dependencies: [19, 17, 21, 5398, 575, 5925, 1114, 4723, 15997, 1189, 2]
 
-// Module 20003 (SmartSearchTip)
+// Module 20004 (SmartSearchTip)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;

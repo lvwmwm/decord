@@ -1,10 +1,10 @@
-// Module ID: 20020
-// Function ID: 20021
+// Module ID: 20021
+// Function ID: 20022
 // Name: useSearchScreenError
 // Dependencies: [19, 8481, 12406, 9307, 504, 12399, 1114, 6116, 2]
 // Exports: useMessageSearchErrorScreen, useMessageTabCountsErrorText
 
-// Module 20020 (useSearchScreenError)
+// Module 20021 (useSearchScreenError)
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
 import SearchConstants from "SearchConstants" /* 9307 */;
 import SearchUtils from "SearchUtils" /* 12399 */;

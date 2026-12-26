@@ -94,7 +94,7 @@ let obj2 = {
   CONJURE_PROJECT_PUBLISH_STATUS_UPDATE: function handlePublishStatus(arg0) {
     let projectId;
     let views;
-    const f139934 = (id) => id.id === voiceChannel;
+    const f139941 = (id) => id.id === voiceChannel;
     ({ projectId, views } = arg0);
     if (null != obj3.byProject[projectId]) {
       if (null != views) {
@@ -102,7 +102,7 @@ let obj2 = {
         let tmp3 = null != activity;
         if (tmp3) {
           const views2 = views.views;
-          tmp3 = !views2.some(f139934);
+          tmp3 = !views2.some(f139941);
         }
         if (!tmp3) {
           let isConjureLiveResult;
@@ -110,7 +110,7 @@ let obj2 = {
           let tmp4 = null != voiceChannel;
           if (tmp4) {
             const views3 = views.views;
-            tmp4 = !views3.some(f139934);
+            tmp4 = !views3.some(f139941);
           }
           if (!tmp4) {
             obj = ConjurePublishTypes;

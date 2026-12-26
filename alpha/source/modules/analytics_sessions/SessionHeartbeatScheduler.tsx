@@ -145,7 +145,7 @@ function isActive() {
   return items.length > 0;
 }
 function scheduleHeartbeatTracking() {
-  const f130056 = () => {
+  const f130064 = () => {
     trackHeartbeat();
     obj = {
       type: "interval",
@@ -181,8 +181,8 @@ function scheduleHeartbeatTracking() {
       SentryUtilsDefault;
       addBreadcrumb(obj3);
       const _setTimeout = setTimeout;
-      user = { type: "timeout", id: setTimeout(f130056, num) };
-      const obj4 = { type: "timeout", id: setTimeout(f130056, num) };
+      user = { type: "timeout", id: setTimeout(f130064, num) };
+      const obj4 = { type: "timeout", id: setTimeout(f130064, num) };
     }
   } else {
     let flag = false;

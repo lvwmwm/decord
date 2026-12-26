@@ -19,8 +19,8 @@ export function getTransformedBadgeColors(primaryLuminanceWeights) {
   let secondaryLuminanceWeights;
   let secondaryTintColor;
   let secondaryTintLuminances;
-  const f112583 = () => "#000000";
-  const f112584 = (item, index) => {
+  const f112590 = () => "#000000";
+  const f112591 = (item, index) => {
     const luminanceResult = obj4.luminance((item * secondaryLuminanceWeights[index].base + closure_2 * secondaryLuminanceWeights[index].tint) / (secondaryLuminanceWeights[index].base + secondaryLuminanceWeights[index].tint));
     return luminanceResult.hex();
   };
@@ -33,9 +33,9 @@ export function getTransformedBadgeColors(primaryLuminanceWeights) {
     if (obj.valid(primaryTintColor)) {
       const obj2 = tmp(671)(primaryTintColor);
       let closure_2 = obj2.luminance();
-      mapped = primaryTintLuminances.map(f112584);
+      mapped = primaryTintLuminances.map(f112591);
     } else {
-      mapped = primaryTintLuminances.map(f112583);
+      mapped = primaryTintLuminances.map(f112590);
     }
     primaryColorsTransformed = mapped;
   }
@@ -48,9 +48,9 @@ export function getTransformedBadgeColors(primaryLuminanceWeights) {
       if (obj3.valid(secondaryTintColor)) {
         const obj4 = tmp6(671)(secondaryTintColor);
         closure_2 = obj4.luminance();
-        mapped1 = secondaryTintLuminances.map(f112584);
+        mapped1 = secondaryTintLuminances.map(f112591);
       } else {
-        mapped1 = secondaryTintLuminances.map(f112583);
+        mapped1 = secondaryTintLuminances.map(f112590);
       }
       secondaryBaseColors = mapped1;
     }

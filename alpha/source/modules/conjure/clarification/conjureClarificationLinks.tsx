@@ -1,10 +1,10 @@
-// Module ID: 19626
-// Function ID: 19627
+// Module ID: 19627
+// Function ID: 19628
 // Name: conjureClarificationLinks
 // Dependencies: [11264, 2]
 // Exports: linkedPair, sendAfterLinkingApps
 
-// Module 19626 (conjureClarificationLinks)
+// Module 19627 (conjureClarificationLinks)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/clarification/conjureClarificationLinks.tsx");

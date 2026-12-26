@@ -1,10 +1,10 @@
-// Module ID: 19600
-// Function ID: 19601
+// Module ID: 19601
+// Function ID: 19602
 // Name: conjurePreviewTabIcon
 // Dependencies: [5581, 6996, 6991, 12858, 10345, 8100, 12609, 2]
 // Exports: previewTabIcon
 
-// Module 19600 (conjurePreviewTabIcon)
+// Module 19601 (conjurePreviewTabIcon)
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import VoiceNormalIcon from "VoiceNormalIcon" /* 6991 */;
 import AppsIcon from "AppsIcon" /* 6996 */;

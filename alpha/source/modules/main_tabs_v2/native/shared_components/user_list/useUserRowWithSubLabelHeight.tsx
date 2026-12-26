@@ -1,10 +1,10 @@
-// Module ID: 20096
-// Function ID: 20097
+// Module ID: 20097
+// Function ID: 20098
 // Name: useUserRowWithSubLabelHeight
 // Dependencies: [5916, 575, 5963, 5946, 13547, 19346, 2]
 // Exports: getUserRowWithSubLabelHeight, useUserRowWithSubLabelHeight
 
-// Module 20096 (useUserRowWithSubLabelHeight)
+// Module 20097 (useUserRowWithSubLabelHeight)
 import nativeDefault from "native" /* 575 */;
 import useToken from "useToken" /* 5916 */;
 import useFontScale from "useFontScale" /* 5946 */;

@@ -1,7 +1,7 @@
 // Module ID: 19518
 // Function ID: 19519
 // Name: ConjureChatHeader
-// Dependencies: [19, 17, 21, 575, 5398, 1637, 9301, 15161, 1114, 7054, 2]
+// Dependencies: [19, 17, 21, 575, 5398, 1637, 15161, 1114, 7054, 2]
 // Exports: default
 
 // Module 19518 (ConjureChatHeader)
@@ -10,7 +10,6 @@ import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import ArrowLargeLeftIcon2 from "ArrowLargeLeftIcon" /* 7054 */;
-import ClientThemesOverrides from "ClientThemesOverrides" /* 9301 */;
 import AnimatedPressableOpacityDefault from "AnimatedPressableOpacity" /* 15161 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
@@ -35,22 +34,18 @@ export default function ConjureChatHeader(arg0) {
   let actions;
   let intl;
   let items;
-  let items1;
-  let obj4;
+  let obj3;
   let onBack;
   let title;
   ({ title, actions, onBack } = arg0);
   const tmp = closure_7(useSafeAreaInsetsDefault().top);
-  const obj2 = { style: items, children: items1 };
-  items = [tmp.header, ];
-  const obj = ClientThemesOverrides;
-  items[1] = obj.useGradientTop();
-  const obj3 = { style: tmp.back, onPress: onBack, accessibilityRole: "button", accessibilityLabel: intl.string(intl2.t["13/7kX"]), children: React3(ArrowLargeLeftIcon, obj4) };
+  const obj = { style: tmp.header, children: items };
+  const obj2 = { style: tmp.back, onPress: onBack, accessibilityRole: "button", accessibilityLabel: intl.string(intl2.t["13/7kX"]), children: React3(ArrowLargeLeftIcon, obj3) };
   const tmp2 = AnimatedPressableOpacityDefault;
   intl = intl2.intl;
-  obj4 = { size: "md", color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT };
+  obj3 = { size: "md", color: nativeDefault.colors.INTERACTIVE_ICON_DEFAULT };
   ArrowLargeLeftIcon = ArrowLargeLeftIcon2.ArrowLargeLeftIcon;
-  items1 = [React3(tmp2, obj3), title, actions];
-  return hasOwnProperty(View, obj2);
+  items = [React3(tmp2, obj2), title, actions];
+  return hasOwnProperty(View, obj);
 };
 export const CONJURE_EDITOR_HEADER_HEIGHT = PX_48;

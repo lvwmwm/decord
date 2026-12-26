@@ -1,16 +1,16 @@
-// Module ID: 19597
-// Function ID: 19598
+// Module ID: 19598
+// Function ID: 19599
 // Name: ConjureEditorReplyPreview
-// Dependencies: [32, 19, 7978, 21, 5398, 575, 19598, 5405, 1662, 7024, 1114, 4499, 5925, 504, 2]
+// Dependencies: [32, 19, 7978, 21, 5398, 575, 19599, 5405, 1662, 7024, 1114, 4499, 5925, 504, 2]
 // Exports: default
 
-// Module 19597 (ConjureEditorReplyPreview)
+// Module 19598 (ConjureEditorReplyPreview)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef1662 from "module_1662" /* 1662 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import shared from "shared" /* 5405 */;
-import conjureMentions from "conjureMentions" /* 19598 */;
+import conjureMentions from "conjureMentions" /* 19599 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ConjureChatStore from "ConjureChatStore" /* 7978 */;
@@ -26,7 +26,7 @@ function ReplyBubble(summary) {
   summary = summary.summary;
   const onOpenChat = summary.onOpenChat;
   const tmp = closure_7();
-  let obj = summary(19598);
+  let obj = summary(19599);
   const items = [summary.text];
   const conjureMentionNames = obj.useConjureMentionNames(summary.text);
   const effect = react.useEffect(() => {

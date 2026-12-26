@@ -1,10 +1,10 @@
-// Module ID: 21331
-// Function ID: 21332
+// Module ID: 21332
+// Function ID: 21333
 // Name: GuildRoleSubscriptionBenefitModalHeader
 // Dependencies: [32, 19, 17, 21, 5398, 575, 17848, 7790, 13047, 5925, 1114, 7050, 2]
 // Exports: default
 
-// Module 21331 (GuildRoleSubscriptionBenefitModalHeader)
+// Module 21332 (GuildRoleSubscriptionBenefitModalHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;

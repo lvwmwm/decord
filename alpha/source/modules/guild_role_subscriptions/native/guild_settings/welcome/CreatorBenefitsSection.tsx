@@ -1,10 +1,10 @@
-// Module ID: 21257
-// Function ID: 21258
+// Module ID: 21258
+// Function ID: 21259
 // Name: CreatorBenefitsSection
-// Dependencies: [19, 17, 17827, 21, 5398, 575, 5405, 6214, 5925, 1114, 21258, 21262, 21266, 21270, 21274, 21278, 2]
+// Dependencies: [19, 17, 17827, 21, 5398, 575, 5405, 6214, 5925, 1114, 21259, 21263, 21267, 21271, 21275, 21279, 2]
 // Exports: default
 
-// Module 21257 (CreatorBenefitsSection)
+// Module 21258 (CreatorBenefitsSection)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl3 from "intl" /* 1114 */;
@@ -12,12 +12,12 @@ import shared from "shared" /* 5405 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import useThemeDefault from "useTheme" /* 6214 */;
 import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17827 */;
-import AvatarRoseExample from "AvatarRoseExample" /* 21258 */;
-import AvatarLokyExample from "AvatarLokyExample" /* 21262 */;
-import AvatarGraggleExample from "AvatarGraggleExample" /* 21266 */;
-import AvatarMoatmonsturrExample from "AvatarMoatmonsturrExample" /* 21270 */;
-import StarKeySpotIllustration from "StarKeySpotIllustration" /* 21274 */;
-import StarCoinsSpotIllustration from "StarCoinsSpotIllustration" /* 21278 */;
+import AvatarRoseExample from "AvatarRoseExample" /* 21259 */;
+import AvatarLokyExample from "AvatarLokyExample" /* 21263 */;
+import AvatarGraggleExample from "AvatarGraggleExample" /* 21267 */;
+import AvatarMoatmonsturrExample from "AvatarMoatmonsturrExample" /* 21271 */;
+import StarKeySpotIllustration from "StarKeySpotIllustration" /* 21275 */;
+import StarCoinsSpotIllustration from "StarCoinsSpotIllustration" /* 21279 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

@@ -1,9 +1,9 @@
-// Module ID: 20714
-// Function ID: 20715
+// Module ID: 20715
+// Function ID: 20716
 // Name: ConjureProjectReconnectManager
 // Dependencies: [5552, 7785, 5790, 7986, 2]
 
-// Module 20714 (ConjureProjectReconnectManager)
+// Module 20715 (ConjureProjectReconnectManager)
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5790 */;
 import ConjureActionCreators from "ConjureActionCreators" /* 7986 */;
 import ConjureProjectStore from "ConjureProjectStore" /* 5552 */;

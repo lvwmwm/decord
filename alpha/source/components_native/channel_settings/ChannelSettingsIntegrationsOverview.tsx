@@ -1,10 +1,10 @@
-// Module ID: 20182
-// Function ID: 20183
+// Module ID: 20183
+// Function ID: 20184
 // Name: ChannelSettingsIntegrationsOverview
-// Dependencies: [19, 5253, 5250, 1071, 21, 1509, 7840, 7113, 1114, 7022, 9412, 5398, 575, 504, 8422, 5924, 20063, 20183, 2]
+// Dependencies: [19, 5253, 5250, 1071, 21, 1509, 7840, 7113, 1114, 7022, 9412, 5398, 575, 504, 8422, 5924, 20064, 20184, 2]
 // Exports: default
 
-// Module 20182 (ChannelSettingsIntegrationsOverview)
+// Module 20183 (ChannelSettingsIntegrationsOverview)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -12,8 +12,8 @@ import intl5 from "intl" /* 1114 */;
 import useNavigation from "useNavigation" /* 1509 */;
 import ChannelRecord from "ChannelRecord" /* 5253 */;
 import TableRowApplicationIconDefault from "TableRowApplicationIcon" /* 9412 */;
-import WebhookIcon from "WebhookIcon" /* 20063 */;
-import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 20183 */;
+import WebhookIcon from "WebhookIcon" /* 20064 */;
+import ChannelsFollowedIcon from "ChannelsFollowedIcon" /* 20184 */;
 import react from "react" /* 19 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import Fragment from "Fragment" /* 21 */;

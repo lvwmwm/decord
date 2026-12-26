@@ -1,15 +1,15 @@
-// Module ID: 19745
-// Function ID: 19746
+// Module ID: 19746
+// Function ID: 19747
 // Name: BotIllocon
-// Dependencies: [19, 21, 19746, 19747, 19748, 7122, 6121, 2]
+// Dependencies: [19, 21, 19747, 19748, 19749, 7122, 6121, 2]
 
-// Module 19745 (BotIllocon)
+// Module 19746 (BotIllocon)
 import Fragment from "Fragment" /* 21 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import react_native from "react-native" /* 7122 */;
-import _modDef19746 from "module_19746" /* 19746 */;
 import _modDef19747 from "module_19747" /* 19747 */;
 import _modDef19748 from "module_19748" /* 19748 */;
+import _modDef19749 from "module_19749" /* 19749 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -38,13 +38,13 @@ class BotIllocon {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef19746 };
+let obj2 = { uri: _modDef19747 };
 obj[1] = obj2;
-obj[2] = { uri: _modDef19747 };
-({ uri: _modDef19747 });
-obj[3] = { uri: _modDef19748 };
-BotIllocon.asset = { kind: "illocon", width: 64, height: 64 };
+obj[2] = { uri: _modDef19748 };
 ({ uri: _modDef19748 });
+obj[3] = { uri: _modDef19749 };
+BotIllocon.asset = { kind: "illocon", width: 64, height: 64 };
+({ uri: _modDef19749 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BotIllocon.native.tsx");
 

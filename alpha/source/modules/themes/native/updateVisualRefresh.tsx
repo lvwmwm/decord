@@ -1,10 +1,10 @@
-// Module ID: 20360
-// Function ID: 20361
+// Module ID: 20361
+// Function ID: 20362
 // Name: react-native
 // Dependencies: [16834, 2]
 // Exports: updateVisualRefresh
 
-// Module 20360 (react-native)
+// Module 20361 (react-native)
 import react_nativeDefault from "react-native" /* 16834 */;
 import size from "module_2" /* 2 */;
 

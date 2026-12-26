@@ -21,7 +21,7 @@ let c11, c12, c7, closure_10, closure_4, error;
 
 let SPENDING_LIMIT_REACHED;
 let SPENDING_LIMIT_WILL_EXCEED;
-const f93130 = (reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED;
+const f93135 = (reason_code) => reason_code.reason_code === constants.PURCHASE_RESTRICTED;
 function getConflictingOrder(status) {
   let body1 = null;
   if (status instanceof HTTPUtils.HTTPResponseError) {
@@ -59,7 +59,7 @@ function getOrderSigningConstraintsError(status) {
                 if (prop == null) {
                   prop = [];
                 }
-                const someResult = prop.some(f93130);
+                const someResult = prop.some(f93135);
                 let orderSigningError = null;
                 if (someResult) {
                   obj = OrderSigningErrors;
@@ -654,7 +654,7 @@ class OrderSigningFailedWithConstraintsError extends BillingError {
     if (prop == null) {
       prop = [];
     }
-    const someResult = prop.some(f93130);
+    const someResult = prop.some(f93135);
     let orderSigningError = null;
     if (someResult) {
       let tmp3 = require;

@@ -1,10 +1,10 @@
-// Module ID: 19854
-// Function ID: 19855
+// Module ID: 19855
+// Function ID: 19856
 // Name: createConjureProjectAndOpen
-// Dependencies: [5, 19855, 2]
+// Dependencies: [5, 19856, 2]
 // Exports: default
 
-// Module 19854 (createConjureProjectAndOpen)
+// Module 19855 (createConjureProjectAndOpen)
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import size from "module_2" /* 2 */;
 

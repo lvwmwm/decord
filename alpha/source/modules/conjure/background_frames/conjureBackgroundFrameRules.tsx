@@ -1,10 +1,10 @@
-// Module ID: 19917
-// Function ID: 19918
+// Module ID: 19919
+// Function ID: 19920
 // Name: conjureBackgroundFrameRules
-// Dependencies: [5249, 5579, 1196, 19918, 15553, 5580, 8024, 16859, 5581, 8002, 2]
+// Dependencies: [5249, 5579, 1196, 19920, 15553, 5580, 8024, 16859, 5581, 8002, 2]
 // Exports: isBuilderPreviewFrame, shouldRunInBackgroundOnRelease
 
-// Module 19917 (conjureBackgroundFrameRules)
+// Module 19919 (conjureBackgroundFrameRules)
 import FramesConstants from "FramesConstants" /* 5580 */;
 import EmbeddedSurfaceType from "EmbeddedSurfaceType" /* 5581 */;
 import conjurePreviewSurface from "conjurePreviewSurface" /* 8002 */;
@@ -13,7 +13,7 @@ import validateConjureAppFrame from "validateConjureAppFrame" /* 16859 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;
-import VoiceChannelAppStore from "VoiceChannelAppStore" /* 19918 */;
+import VoiceChannelAppStore from "VoiceChannelAppStore" /* 19920 */;
 import ConjureBuilderPreviewStore from "ConjureBuilderPreviewStore" /* 15553 */;
 import size from "module_2" /* 2 */;
 

@@ -45,7 +45,7 @@ function WidgetCategoryEmptyState(tabName) {
   let obj2;
   tabName = tabName.tabName;
   const tmp = closure_9();
-  const obj = { style: tmp.emptyState, children: metroRequire(Text, obj2) };
+  const obj = { style: tmp.categoryEmptyState, children: metroRequire(Text, obj2) };
   obj2 = { variant: "body-md/medium", color: "text-subtle", style: tmp.emptyStateText, children: intl.formatToPlainString(intl7.t.mcdIFp, { tabName }) };
   Text = Text_Text.Text;
   intl = intl7.intl;
@@ -181,11 +181,11 @@ const View = react_native.View;
 ({ jsx: metroRequire, jsxs: metroImportDefault } = Fragment);
 const UserProfileWidgetAddActionSheet_str = "UserProfileWidgetAddActionSheet";
 let createStyles = createStyles_mod;
-let obj = { container: obj2, tabs: obj3, list: obj4, emptyState: obj5, emptyStateText: { textAlign: "center" } };
-obj2 = { flex: 1, gap: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_8 };
+let obj = { container: obj2, list: obj3, categoryEmptyState: obj4, widgetLimitState: obj5, emptyStateText: { textAlign: "center" } };
+obj2 = { flex: 1, paddingTop: nativeDefault.space.PX_8, marginHorizontal: -nativeDefault.space.PX_16 };
 createStyles = createStyles.createStyles;
-obj3 = { marginHorizontal: -nativeDefault.space.PX_16 };
-obj4 = { gap: nativeDefault.space.PX_12 };
+obj3 = { gap: nativeDefault.space.PX_12, paddingHorizontal: nativeDefault.space.PX_16, paddingTop: nativeDefault.space.PX_16 };
+obj4 = { paddingHorizontal: nativeDefault.space.PX_32, paddingTop: nativeDefault.space.PX_40, paddingBottom: nativeDefault.space.PX_24 };
 obj5 = { paddingVertical: nativeDefault.space.PX_24, paddingHorizontal: nativeDefault.space.PX_16 };
 let closure_9 = createStyles(obj);
 const result = size.fileFinishedImporting("modules/user_profile/native/UserProfileWidgetAddActionSheet.tsx");
@@ -273,7 +273,7 @@ export default function UserProfileWidgetAddActionSheet() {
   BottomSheetTitleHeader = tmp14(7817).BottomSheetTitleHeader;
   intl5 = tmp14(1114).intl;
   if (tmp5) {
-    const obj11 = { style: tmp2.emptyState, children: metroRequire(Text, obj12) };
+    const obj11 = { style: tmp2.widgetLimitState, children: metroRequire(Text, obj12) };
     obj12 = { variant: "body-md/medium", color: "text-subtle", style: tmp2.emptyStateText, children: formatToPlainString(PnKwcR, obj13) };
     Text = tmp14(5925).Text;
     const intl6 = tmp14(1114).intl;
@@ -283,7 +283,7 @@ export default function UserProfileWidgetAddActionSheet() {
     tmp21Result = tmp21(View, obj11);
   } else {
     const obj14 = { style: tmp2.container, onLayout: callback, children: items5 };
-    const obj15 = { style: tmp2.tabs, children: metroRequire(Tabs.Tabs, obj16) };
+    const obj15 = { children: metroRequire(Tabs.Tabs, obj16) };
     obj16 = { state: segmentedControlState };
     items5 = [metroRequire(View, obj15), ];
     const obj17 = { state: segmentedControlState, bounces: false };

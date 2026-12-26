@@ -1,18 +1,18 @@
-// Module ID: 19978
-// Function ID: 19979
+// Module ID: 19979
+// Function ID: 19980
 // Name: renderChannelContent
-// Dependencies: [19, 17, 5962, 6266, 21, 5398, 1383, 19975, 6952, 19979, 5925, 6985, 8273, 18865, 2]
+// Dependencies: [19, 17, 5962, 6266, 21, 5398, 1383, 19976, 6952, 19980, 5925, 6985, 8273, 18865, 2]
 // Exports: default
 
-// Module 19978 (renderChannelContent)
+// Module 19979 (renderChannelContent)
 import react_native from "react-native" /* 17 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import RedesignChannelListConstants from "RedesignChannelListConstants" /* 5962 */;
 import ReadStateConstants from "ReadStateConstants" /* 6266 */;
 import LockIcon from "LockIcon" /* 6985 */;
 import WarningIcon from "WarningIcon" /* 8273 */;
-import getLayoutStylesDefault from "getLayoutStyles" /* 19975 */;
-import ChannelTitleDefault from "ChannelTitle" /* 19979 */;
+import getLayoutStylesDefault from "getLayoutStyles" /* 19976 */;
+import ChannelTitleDefault from "ChannelTitle" /* 19980 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;

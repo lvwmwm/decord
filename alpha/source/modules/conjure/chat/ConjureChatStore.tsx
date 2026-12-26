@@ -21,8 +21,8 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let set3, set4, set5;
 
-const f95713 = (disposition) => "queued" === disposition.disposition;
-const f95714 = (disposition) => {
+const f95718 = (disposition) => "queued" === disposition.disposition;
+const f95719 = (disposition) => {
   if ("queued" !== disposition.disposition) {
     return disposition;
   } else {
@@ -30,7 +30,7 @@ const f95714 = (disposition) => {
     return _objectWithoutProperties(disposition, closure_1_4);
   }
 };
-const f95715 = (kind) => "preview_ready" === kind.kind;
+const f95720 = (kind) => "preview_ready" === kind.kind;
 function withoutDisposition(disposition) {
   if (null == disposition.disposition) {
     return disposition;
@@ -151,7 +151,7 @@ function releaseQueued(projectId, arg1) {
         let everyResult = null != tmp24 && "assistant" === tmp24.role && null == tmp24.turn_id;
         if (everyResult) {
           const steps = tmp24.steps;
-          everyResult = steps.every(f95715);
+          everyResult = steps.every(f95720);
         }
         if (everyResult) {
           const obj3 = conjureChatTurns;
@@ -494,7 +494,7 @@ function nextTurnPlaceholder(value4, findIndexResult) {
   let everyResult = null != tmp9 && "assistant" === tmp9.role && null == tmp9.turn_id;
   if (everyResult) {
     const steps = tmp9.steps;
-    everyResult = steps.every(f95715);
+    everyResult = steps.every(f95720);
   }
   if (everyResult) {
     const obj3 = conjureChatTurns;
@@ -887,8 +887,8 @@ let obj = {
           let tmp8 = items1;
           if (!result1) {
             let mapped = items1;
-            if (items1.some(f95713)) {
-              mapped = items1.map(f95714);
+            if (items1.some(f95718)) {
+              mapped = items1.map(f95719);
             }
             const push = mapped.push;
             const tmp30Result4 = conjureChatHistory;
@@ -917,7 +917,7 @@ let obj = {
         let everyResult = null != tmp23 && "assistant" === tmp23.role && null == tmp23.turn_id;
         if (everyResult) {
           const steps = tmp23.steps;
-          everyResult = steps.every(f95715);
+          everyResult = steps.every(f95720);
         }
         if (everyResult) {
           const tmp20Result = conjureChatTurns;
@@ -1226,7 +1226,7 @@ let obj = {
             let everyResult = null != tmp82 && "assistant" === tmp82.role && null == tmp82.turn_id;
             if (everyResult) {
               const steps = tmp82.steps;
-              everyResult = steps.every(f95715);
+              everyResult = steps.every(f95720);
             }
             if (everyResult) {
               const obj17 = conjureChatTurns;
@@ -1464,7 +1464,7 @@ let obj = {
             let everyResult = null != tmp14 && "assistant" === tmp14.role && null == tmp14.turn_id;
             if (everyResult) {
               const steps = tmp14.steps;
-              everyResult = steps.every(f95715);
+              everyResult = steps.every(f95720);
             }
             if (everyResult) {
               const obj5 = conjureChatTurns;
@@ -1824,8 +1824,8 @@ let obj = {
           flag = tmp10;
         }
         let mapped = value2;
-        if (value2.some(f95713)) {
-          mapped = value2.map(f95714);
+        if (value2.some(f95718)) {
+          mapped = value2.map(f95719);
         }
         if (flag) {
           const push = mapped.push;

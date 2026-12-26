@@ -1,10 +1,10 @@
-// Module ID: 20895
-// Function ID: 20896
+// Module ID: 20896
+// Function ID: 20897
 // Name: GuildSettingsModalLanding
-// Dependencies: [19, 5329, 5262, 5330, 1392, 18888, 9448, 1071, 21, 5785, 5398, 20896, 7022, 1114, 6138, 5335, 20897, 20162, 2771, 9710, 9450, 9065, 20899, 6130, 15351, 7113, 20900, 9724, 11405, 13972, 12603, 6979, 9431, 20901, 12609, 6817, 13023, 18236, 11658, 5916, 575, 1509, 504, 9447, 20903, 7917, 7944, 6115, 8422, 5924, 20198, 1419, 20904, 7575, 2]
+// Dependencies: [19, 5329, 5262, 5330, 1392, 18888, 9448, 1071, 21, 5785, 5398, 20897, 7022, 1114, 6138, 5335, 20898, 20163, 2771, 9710, 9450, 9065, 20900, 6130, 15351, 7113, 20901, 9724, 11405, 13972, 12603, 6979, 9431, 20902, 12609, 6817, 13023, 18236, 11658, 5916, 575, 1509, 504, 9447, 20904, 7917, 7944, 6115, 8422, 5924, 20199, 1419, 20905, 7575, 2]
 // Exports: default
 
-// Module 20895 (GuildSettingsModalLanding)
+// Module 20896 (GuildSettingsModalLanding)
 import intl9 from "intl" /* 1114 */;
 import AvatarUtilsDefault from "AvatarUtils" /* 1419 */;
 import _modDef2771 from "module_2771" /* 2771 */;
@@ -23,8 +23,8 @@ import RobotIcon from "RobotIcon" /* 12609 */;
 import HammerIcon from "HammerIcon" /* 13023 */;
 import SoundboardIcon from "SoundboardIcon" /* 13972 */;
 import AssetRegistryDefault from "AssetRegistry" /* 15351 */;
-import SoundboardMobileCreationExperimentDefault from "SoundboardMobileCreationExperiment" /* 20900 */;
-import ModerationIcon from "ModerationIcon" /* 20901 */;
+import SoundboardMobileCreationExperimentDefault from "SoundboardMobileCreationExperiment" /* 20901 */;
+import ModerationIcon from "ModerationIcon" /* 20902 */;
 import react from "react" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildStore from "GuildStore" /* 5262 */;
@@ -79,7 +79,7 @@ function SettingsSection(guild) {
   guild = guild.guild;
   ({ isGuildAdmin, canManageGuild, canManageChannels, pushScreen: importDefault } = guild);
   ({ canManageWebhooks, canUnlinkChannelLobbies, categories } = guild);
-  const obj = guild(20896);
+  const obj = guild(20897);
   const linkedGameOrganizationExperimentEnabled = obj.useLinkedGameOrganizationExperimentEnabled(guild.id, "GuildSettingsModalLanding");
   const obj2 = {
     label: intl.string(guild(1114).t["/dp6yY"]),
@@ -115,7 +115,7 @@ function SettingsSection(guild) {
     };
     const TableRow2 = tmp(7022).TableRow;
     intl2 = tmp(1114).intl;
-    obj6 = { IconComponent: guild(20897).ChannelListIcon };
+    obj6 = { IconComponent: guild(20898).ChannelListIcon };
     Icon2 = tmp(7022).TableRow.Icon;
     items.push(closure_15(TableRow2, obj5, "channels"));
   }
@@ -131,7 +131,7 @@ function SettingsSection(guild) {
     };
     const TableRow3 = tmp(7022).TableRow;
     intl3 = tmp(1114).intl;
-    obj8 = { IconComponent: guild(20162).PuzzlePieceIcon };
+    obj8 = { IconComponent: guild(20163).PuzzlePieceIcon };
     Icon3 = tmp(7022).TableRow.Icon;
     items.push(closure_15(TableRow3, obj7, "integrations"));
   }
@@ -169,7 +169,7 @@ function SettingsSection(guild) {
     items.push(closure_15(TableRow5, obj11, "server-tag"));
   }
   if (isGuildAdmin) {
-    const tmpResult2 = guild(20899);
+    const tmpResult2 = guild(20900);
     isGuildAdmin = tmpResult2.canSeeVanityUrlSettings(guild);
   }
   if (isGuildAdmin) {
@@ -609,7 +609,7 @@ function GuildSettingsModalLandingInner(guild) {
     }
   }, items2);
   ({ canManageGuild, isGuildAdmin, canManageRoles, canManageBans, canManageGuildExpressions, canManageChannels, canViewAuditLog, canManageWebhooks, canViewGuildAnalytics } = stateFromStoresObject);
-  const obj6 = guild(20903);
+  const obj6 = guild(20904);
   const tmp11 = obj6.useChannelsAllowedToUnlink(guild.id).length > 0;
   const obj7 = guild(7917);
   const canManageGuildRoleSubscriptions = obj7.useCanManageGuildRoleSubscriptions(guild);
@@ -655,7 +655,7 @@ function GuildSettingsModalLandingInner(guild) {
     text: guild.name,
     textAccessibilityRole: "header"
   };
-  items5[0] = closure_15(tmp3(20198), obj10);
+  items5[0] = closure_15(tmp3(20199), obj10);
   items5[1] = closure_15(SettingsSection, { guild, categories: stateFromStores, isGuildAdmin, canManageGuild, canManageChannels, canUnlinkChannelLobbies: tmp11, canManageWebhooks, pushScreen: callback });
   const obj11 = { guildId: guild.id, canManageGuildExpressions, canConfigureOfficialMessages: result, pushScreen: callback };
   items5[2] = closure_15(ExpressionSection, obj11);
@@ -666,7 +666,7 @@ function GuildSettingsModalLandingInner(guild) {
   const tmp16 = closure_17;
   if (tmp17Result) {
     const obj12 = { guild, pushScreen: callback };
-    tmp17Result = tmp17(tmp3(20904), obj12);
+    tmp17Result = tmp17(tmp3(20905), obj12);
   }
   const obj13 = { children: items6 };
   items5[6] = tmp17Result;

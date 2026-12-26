@@ -1,10 +1,10 @@
-// Module ID: 19593
-// Function ID: 19594
+// Module ID: 19594
+// Function ID: 19595
 // Name: MediaKeyboardAccessoriesContainer
 // Dependencies: [19, 17, 11398, 21, 1383, 5398, 1662, 504, 2]
 // Exports: default
 
-// Module 19593 (MediaKeyboardAccessoriesContainer)
+// Module 19594 (MediaKeyboardAccessoriesContainer)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import react from "react" /* 19 */;

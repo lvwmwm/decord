@@ -1,9 +1,9 @@
-// Module ID: 20070
-// Function ID: 20071
+// Module ID: 20071
+// Function ID: 20072
 // Name: ChannelDetailsTopic
-// Dependencies: [32, 19, 17, 1392, 10883, 1071, 21, 5398, 1383, 20071, 1662, 5936, 6889, 7018, 7031, 5925, 1114, 5952, 504, 5598, 6013, 2]
+// Dependencies: [32, 19, 17, 1392, 10883, 1071, 21, 5398, 1383, 20072, 1662, 5936, 6889, 7018, 7031, 5925, 1114, 5952, 504, 5598, 6013, 2]
 
-// Module 20070 (ChannelDetailsTopic)
+// Module 20071 (ChannelDetailsTopic)
 import Constants from "Constants" /* 1071 */;
 import UserUtilsDefault from "UserUtils" /* 5598 */;
 import ChannelUtils from "ChannelUtils" /* 6013 */;

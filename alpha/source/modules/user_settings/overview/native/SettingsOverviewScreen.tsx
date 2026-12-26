@@ -1,10 +1,10 @@
-// Module ID: 20259
-// Function ID: 20260
+// Module ID: 20260
+// Function ID: 20261
 // Name: SettingsOverviewScreen
 // Dependencies: [19, 2199, 8660, 21, 1114, 1258, 18122, 2183, 14433, 504, 12313, 17197, 2]
 // Exports: default
 
-// Module 20259 (SettingsOverviewScreen)
+// Module 20260 (SettingsOverviewScreen)
 import Fragment from "Fragment" /* 21 */;
 import intl8 from "intl" /* 1114 */;
 import GlobalUtils from "GlobalUtils" /* 1258 */;

@@ -1,12 +1,12 @@
-// Module ID: 20923
-// Function ID: 20924
+// Module ID: 20924
+// Function ID: 20925
 // Name: guild_automod/ExperimentUtils
-// Dependencies: [20924, 5790, 2]
+// Dependencies: [20925, 5790, 2]
 // Exports: useIsApplicationRuleEnabled
 
-// Module 20923 (guild_automod/ExperimentUtils)
+// Module 20924 (guild_automod/ExperimentUtils)
 import ConjureGuildExperiment from "ConjureGuildExperiment" /* 5790 */;
-import AutomodExperiment from "AutomodExperiment" /* 20924 */;
+import AutomodExperiment from "AutomodExperiment" /* 20925 */;
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/guild_automod/ExperimentUtils.tsx");

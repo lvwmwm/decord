@@ -12,10 +12,10 @@ import size from "module_2" /* 2 */;
 
 let locale;
 
-const f93724 = (item) => {
+const f93729 = (item) => {
   addSku(item);
 };
-const f93725 = (item) => {
+const f93730 = (item) => {
   addSku(item);
 };
 function addSku(sku) {
@@ -75,11 +75,11 @@ function handleStoreListing(sku) {
   addSku(sku.sku);
   if (null != sku.child_skus) {
     const child_skus = sku.child_skus;
-    const item = child_skus.forEach(f93724);
+    const item = child_skus.forEach(f93729);
   }
   if (null != sku.alternative_skus) {
     const alternative_skus = sku.alternative_skus;
-    const item1 = alternative_skus.forEach(f93725);
+    const item1 = alternative_skus.forEach(f93730);
   }
 }
 function handleEntitlementsFetch(arg0) {
@@ -214,11 +214,11 @@ const obj = {
     addSku(storeListing.sku);
     if (null != storeListing.child_skus) {
       const child_skus = storeListing.child_skus;
-      const item = child_skus.forEach(f93724);
+      const item = child_skus.forEach(f93729);
     }
     if (null != storeListing.alternative_skus) {
       const alternative_skus = storeListing.alternative_skus;
-      const item1 = alternative_skus.forEach(f93725);
+      const item1 = alternative_skus.forEach(f93730);
     }
     if (true === withGoogleSkuIds) {
       set1.delete(storeListing.sku.id);

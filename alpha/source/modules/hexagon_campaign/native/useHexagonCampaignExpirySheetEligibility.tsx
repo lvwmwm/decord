@@ -1,12 +1,12 @@
-// Module ID: 20357
-// Function ID: 20358
+// Module ID: 20358
+// Function ID: 20359
 // Name: useHexagonCampaignExpirySheetEligibility
-// Dependencies: [32, 19, 5422, 5980, 1194, 1392, 16822, 5423, 1197, 5426, 5428, 504, 14496, 5429, 20342, 7931, 5234, 20343, 2]
+// Dependencies: [32, 19, 5422, 5980, 1194, 1392, 16822, 5423, 1197, 5426, 5428, 504, 14496, 5429, 20343, 7931, 5234, 20344, 2]
 // Exports: useHexagonCampaignExpirySheetEligibility
 
-// Module 20357 (useHexagonCampaignExpirySheetEligibility)
+// Module 20358 (useHexagonCampaignExpirySheetEligibility)
 import ThemeConstants from "ThemeConstants" /* 1197 */;
-import restoreHexagonCampaignPerks from "restoreHexagonCampaignPerks" /* 20342 */;
+import restoreHexagonCampaignPerks from "restoreHexagonCampaignPerks" /* 20343 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ClientThemesBackgroundStore from "ClientThemesBackgroundStore" /* 5422 */;

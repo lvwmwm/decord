@@ -1,10 +1,10 @@
-// Module ID: 19605
-// Function ID: 19606
+// Module ID: 19606
+// Function ID: 19607
 // Name: useConjureInviteGuildId
 // Dependencies: [5552, 504, 2]
 // Exports: default
 
-// Module 19605 (useConjureInviteGuildId)
+// Module 19606 (useConjureInviteGuildId)
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5552 */;
 import size from "module_2" /* 2 */;
 

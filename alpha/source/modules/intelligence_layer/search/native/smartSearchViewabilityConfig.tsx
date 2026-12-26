@@ -1,9 +1,9 @@
-// Module ID: 20049
-// Function ID: 20050
+// Module ID: 20050
+// Function ID: 20051
 // Name: smartSearchViewabilityConfig
 // Dependencies: [12393, 9307, 12421, 12414, 2]
 
-// Module 20049 (smartSearchViewabilityConfig)
+// Module 20050 (smartSearchViewabilityConfig)
 import SearchConstants from "SearchConstants" /* 9307 */;
 import SmartSearchConstants from "SmartSearchConstants" /* 12393 */;
 import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager" /* 12414 */;

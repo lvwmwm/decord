@@ -1,10 +1,10 @@
-// Module ID: 19786
-// Function ID: 19787
+// Module ID: 19787
+// Function ID: 19788
 // Name: allowConjurePlanPermissions
-// Dependencies: [5, 5262, 5552, 1071, 4, 7989, 1083, 19765, 8026, 7986, 2]
+// Dependencies: [5, 5262, 5552, 1071, 4, 7989, 1083, 19766, 8026, 7986, 2]
 // Exports: default
 
-// Module 19786 (allowConjurePlanPermissions)
+// Module 19787 (allowConjurePlanPermissions)
 import logger_Logger from "logger/Logger" /* 4 */;
 import Constants from "Constants" /* 1071 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

@@ -1,9 +1,9 @@
-// Module ID: 21373
-// Function ID: 21374
+// Module ID: 21374
+// Function ID: 21375
 // Name: VoicePanelManager
 // Dependencies: [8204, 5250, 5594, 8181, 19247, 12077, 7785, 12146, 2]
 
-// Module 21373 (VoicePanelManager)
+// Module 21374 (VoicePanelManager)
 import StageChannelUnifiedCallExperiment from "StageChannelUnifiedCallExperiment" /* 12077 */;
 import MobileRTCV2Experiment from "MobileRTCV2Experiment" /* 12146 */;
 import VoicePanelDockStatusStore from "VoicePanelDockStatusStore" /* 19247 */;

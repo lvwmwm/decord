@@ -1,10 +1,10 @@
-// Module ID: 20893
-// Function ID: 20894
+// Module ID: 20894
+// Function ID: 20895
 // Name: NewTermsModal
 // Dependencies: [5, 32, 19, 17, 5244, 1071, 21, 5398, 575, 7873, 1114, 6074, 1637, 7056, 5919, 8037, 5932, 1267, 5925, 5939, 13047, 9490, 2]
 // Exports: default
 
-// Module 20893 (NewTermsModal)
+// Module 20894 (NewTermsModal)
 import nativeDefault from "native" /* 575 */;
 import intl10 from "intl" /* 1114 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;

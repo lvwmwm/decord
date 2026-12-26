@@ -1,14 +1,14 @@
-// Module ID: 20107
-// Function ID: 20108
+// Module ID: 20108
+// Function ID: 20109
 // Name: SuggestedFriendsScreen
-// Dependencies: [19, 17, 1071, 21, 5398, 575, 7834, 7861, 1259, 18792, 20096, 5977, 20100, 10819, 10816, 12428, 1114, 2]
+// Dependencies: [19, 17, 1071, 21, 5398, 575, 7834, 7861, 1259, 18792, 20097, 5977, 20101, 10819, 10816, 12428, 1114, 2]
 // Exports: default
 
-// Module 20107 (SuggestedFriendsScreen)
+// Module 20108 (SuggestedFriendsScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import showUserProfileActionSheetDefault from "showUserProfileActionSheet" /* 5977 */;
-import ContactSuggestionRow2 from "ContactSuggestionRow" /* 20100 */;
+import ContactSuggestionRow2 from "ContactSuggestionRow" /* 20101 */;
 import react from "react" /* 19 */;
 import Constants from "Constants" /* 1071 */;
 import Fragment from "Fragment" /* 21 */;

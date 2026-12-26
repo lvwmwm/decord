@@ -1,10 +1,10 @@
-// Module ID: 21228
-// Function ID: 21229
+// Module ID: 21229
+// Function ID: 21230
 // Name: GuildSettingsAnalyticsCard
-// Dependencies: [19, 17, 21, 5398, 575, 6116, 7024, 5925, 6138, 1114, 12258, 21229, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 6116, 7024, 5925, 6138, 1114, 12258, 21230, 2]
 // Exports: default
 
-// Module 21228 (GuildSettingsAnalyticsCard)
+// Module 21229 (GuildSettingsAnalyticsCard)
 import nativeDefault from "native" /* 575 */;
 import ToastActionCreatorsDefault from "ToastActionCreators" /* 6116 */;
 import react from "react" /* 19 */;
@@ -94,7 +94,7 @@ export default function GuildSettingsAnalyticsCard(metricKey) {
     let tmp7Result4 = null;
     if (isTrendingDown) {
       const obj8 = { size: "xxs", color: description(575).colors.TEXT_FEEDBACK_CRITICAL, accessible: true, accessibilityLabel: intl3.string(metricKey(1114).t.NLl6Q3) };
-      const ArrowLargeDownIcon = tmp4(21229).ArrowLargeDownIcon;
+      const ArrowLargeDownIcon = tmp4(21230).ArrowLargeDownIcon;
       intl3 = tmp4(1114).intl;
       tmp7Result4 = tmp7(ArrowLargeDownIcon, obj8);
     }

@@ -1,18 +1,18 @@
-// Module ID: 21132
-// Function ID: 21133
+// Module ID: 21133
+// Function ID: 21134
 // Name: LinkGameOrganizationModal
-// Dependencies: [32, 19, 21130, 21133, 21, 7534, 7050, 21134, 12629, 21136, 21137, 21138, 21143, 21150, 12821, 21142, 1114, 2]
+// Dependencies: [32, 19, 21131, 21134, 21, 7534, 7050, 21135, 12629, 21137, 21138, 21139, 21144, 21151, 12821, 21143, 1114, 2]
 // Exports: default
 
-// Module 21132 (LinkGameOrganizationModal)
+// Module 21133 (LinkGameOrganizationModal)
 import Fragment from "Fragment" /* 21 */;
 import NavigatorHeader from "NavigatorHeader" /* 7050 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21130 */;
-import NoLinkableGameOrganizationsScreenDefault from "NoLinkableGameOrganizationsScreen" /* 21134 */;
-import getInitialChannelLinkChoicesDefault from "getInitialChannelLinkChoices" /* 21137 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21131 */;
+import NoLinkableGameOrganizationsScreenDefault from "NoLinkableGameOrganizationsScreen" /* 21135 */;
+import getInitialChannelLinkChoicesDefault from "getInitialChannelLinkChoices" /* 21138 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 21133 */;
+import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 21134 */;
 import size from "module_2" /* 2 */;
 
 let metroImportDefault;

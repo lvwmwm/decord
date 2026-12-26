@@ -1,9 +1,9 @@
-// Module ID: 20386
-// Function ID: 20387
+// Module ID: 20387
+// Function ID: 20388
 // Name: shared/DMChannel
-// Dependencies: [19, 6266, 21, 5965, 10880, 5398, 575, 19975, 19144, 17947, 11, 5946, 20378, 7031, 19974, 20379, 11402, 9308, 6022, 2]
+// Dependencies: [19, 6266, 21, 5965, 10880, 5398, 575, 19976, 19144, 17947, 11, 5946, 20379, 7031, 19975, 20380, 11402, 9308, 6022, 2]
 
-// Module 20386 (shared/DMChannel)
+// Module 20387 (shared/DMChannel)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import transitionToChannel from "transitionToChannel" /* 5965 */;
@@ -36,7 +36,7 @@ const memoResult = react.memo(function DMChannel(navigationReplace) {
     flag = false;
   }
   const tmp = closure_6();
-  const tmp4 = flag(19975)();
+  const tmp4 = flag(19976)();
   let obj = channel(19144);
   const baseChannelUnreadBadgeState = obj.useBaseChannelUnreadBadgeState(channel, muted);
   ({ unread, mentionCount } = baseChannelUnreadBadgeState);
@@ -56,7 +56,7 @@ const memoResult = react.memo(function DMChannel(navigationReplace) {
   const tmp5Result = channel(5946);
   const fontScale = tmp5Result.useFontScale();
   const items = [tmp.pressable, { borderRadius: tmp4.container.borderRadius }];
-  const tmp2Result3 = flag(20378);
+  const tmp2Result3 = flag(20379);
   const obj3 = {
     onPress: react.useCallback(() => {
       const obj = transitionToChannel;
@@ -74,7 +74,7 @@ const memoResult = react.memo(function DMChannel(navigationReplace) {
   const merged = Object.assign(obj3);
   const obj4 = { channel, unread, resolvedUnreadSetting: UnreadSetting.ALL_MESSAGES, muted, mentionCount, unreadBadge: null, subtitle: tmp11Result, latestMessageTimestamp: extractTimestampResult, channelName: flag(6022)(channel), fontScale };
   tmp11Result = null != tmp7;
-  const tmp2Result4 = flag(19974);
+  const tmp2Result4 = flag(19975);
   if (tmp11Result) {
     const obj6 = { channel, message: tmp7, color: str, muted, layout: channel(9308).ChannelListLayoutTypes.COMPACT };
     const ChannelRowPreview = tmp5(11402).ChannelRowPreview;

@@ -1,10 +1,10 @@
-// Module ID: 20633
-// Function ID: 20634
+// Module ID: 20634
+// Function ID: 20635
 // Name: MediaPlaybackPanelUI
-// Dependencies: [32, 19, 14790, 16966, 12118, 12117, 21, 5398, 575, 1637, 1503, 20632, 1662, 10150, 12121, 20432, 5951, 6861, 5936, 20434, 7826, 7189, 20634, 2]
+// Dependencies: [32, 19, 14790, 16966, 12118, 12117, 21, 5398, 575, 1637, 1503, 20633, 1662, 10150, 12121, 20433, 5951, 6861, 5936, 20435, 7826, 7189, 20635, 2]
 // Exports: default
 
-// Module 20633 (MediaPlaybackPanelUI)
+// Module 20634 (MediaPlaybackPanelUI)
 import react2 from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
@@ -16,9 +16,9 @@ import timingPresets from "timingPresets" /* 6861 */;
 import cheapWorkletShallowEqual from "cheapWorkletShallowEqual" /* 10150 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 12117 */;
 import MorphablePanelConstants from "MorphablePanelConstants" /* 12118 */;
-import MorphablePanelUtils from "MorphablePanelUtils" /* 20432 */;
-import useMorphablePanelGesture from "useMorphablePanelGesture" /* 20434 */;
-import MediaPlaybackPanelStateContextDefault from "MediaPlaybackPanelStateContext" /* 20632 */;
+import MorphablePanelUtils from "MorphablePanelUtils" /* 20433 */;
+import useMorphablePanelGesture from "useMorphablePanelGesture" /* 20435 */;
+import MediaPlaybackPanelStateContextDefault from "MediaPlaybackPanelStateContext" /* 20633 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import SafeAreaDisabledStore from "SafeAreaDisabledStore" /* 14790 */;
 import MediaPlaybackPanelConstants from "MediaPlaybackPanelConstants" /* 16966 */;
@@ -37,7 +37,7 @@ let tmp3;
 const useSafeAreaInsetsDefault = tmp3(1637);
 const _modDef1662 = tmp3(1662);
 const updateSharedValueIfChangedDefault = tmp3(12121);
-const useMorphablePanelGestureDefault = tmp3(20434);
+const useMorphablePanelGestureDefault = tmp3(20435);
 const useContext = react2.useContext;
 ({ MEDIA_PLAYBACK_PANEL_LAYOUT_PHYSICS: metroImportDefault, MediaPlaybackPanelModes: metroImportAll } = MediaPlaybackPanelConstants);
 const IS_IOS = MorphablePanelConstants.IS_IOS;

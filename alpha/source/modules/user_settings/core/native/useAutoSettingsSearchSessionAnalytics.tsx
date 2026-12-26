@@ -1,10 +1,10 @@
-// Module ID: 20258
-// Function ID: 20259
+// Module ID: 20259
+// Function ID: 20260
 // Name: useAutoSettingsSearchSessionAnalytics
 // Dependencies: [19, 2127, 17198, 504, 1091, 6066, 5934, 7531, 2]
 // Exports: useAutoSettingsSearchSessionAnalytics
 
-// Module 20258 (useAutoSettingsSearchSessionAnalytics)
+// Module 20259 (useAutoSettingsSearchSessionAnalytics)
 import useMountEffectDefault from "useMountEffect" /* 5934 */;
 import usePreviousDefault from "usePrevious" /* 6066 */;
 import SettingSearchSessionAnalyticsManagerDefault from "SettingSearchSessionAnalyticsManager" /* 7531 */;

@@ -1,10 +1,10 @@
-// Module ID: 20591
-// Function ID: 20592
+// Module ID: 20592
+// Function ID: 20593
 // Name: VoicePanelConnectButton
-// Dependencies: [32, 19, 5250, 5594, 21, 5398, 575, 12116, 504, 12143, 1114, 3651, 19264, 20590, 5925, 2]
+// Dependencies: [32, 19, 5250, 5594, 21, 5398, 575, 12116, 504, 12143, 1114, 3651, 19264, 20591, 5925, 2]
 // Exports: default
 
-// Module 20591 (VoicePanelConnectButton)
+// Module 20592 (VoicePanelConnectButton)
 import Fragment from "Fragment" /* 21 */;
 import nativeDefault from "native" /* 575 */;
 import Text_Text from "Text/Text" /* 5925 */;
@@ -33,7 +33,7 @@ export default function ConnectButton(props) {
   let connectText;
   let stringResult;
   let tmp7;
-  const f124132 = () => _undefined(true);
+  const f124140 = () => _undefined(true);
   let channelId;
   dependencyMap = undefined;
   _slicedToArray = undefined;
@@ -55,9 +55,9 @@ export default function ConnectButton(props) {
       _slicedToArray = stringResult;
       const tmp2Result = channelId(19264);
       const items2 = [stringResult, tmp.connectText];
-      tmp2Result(channelId, react.useCallback(f124132, []));
-      channelId(20590);
-      return <tmp2Result2 onPress={tmp2Result(channelId, react.useCallback(f124132, []))} props={props} accessibilityLabel={stringResult} style={tmp.connectButton}>{react.useMemo(() => jsx(Text_Text.Text, { variant: "body-sm/semibold", color: "text-overlay-light", style: connectText.connectText, children }), items2)}</tmp2Result2>;
+      tmp2Result(channelId, react.useCallback(f124140, []));
+      channelId(20591);
+      return <tmp2Result2 onPress={tmp2Result(channelId, react.useCallback(f124140, []))} props={props} accessibilityLabel={stringResult} style={tmp.connectButton}>{react.useMemo(() => jsx(Text_Text.Text, { variant: "body-sm/semibold", color: "text-overlay-light", style: connectText.connectText, children }), items2)}</tmp2Result2>;
     }
     const intl = tmp4(1114).intl;
     let isGuildStageVoiceResult;

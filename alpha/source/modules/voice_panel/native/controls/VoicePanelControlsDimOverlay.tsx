@@ -1,9 +1,9 @@
-// Module ID: 20615
-// Function ID: 20616
+// Module ID: 20616
+// Function ID: 20617
 // Name: VoicePanelControlsDimOverlay
-// Dependencies: [19, 15928, 12117, 12115, 21, 12116, 1662, 20577, 5936, 16831, 5909, 2]
+// Dependencies: [19, 15928, 12117, 12115, 21, 12116, 1662, 20578, 5936, 16831, 5909, 2]
 
-// Module 20615 (VoicePanelControlsDimOverlay)
+// Module 20616 (VoicePanelControlsDimOverlay)
 import Fragment from "Fragment" /* 21 */;
 import VoicePanelControlsConstants from "VoicePanelControlsConstants" /* 12115 */;
 import VoicePanelStateContextDefault from "VoicePanelStateContext" /* 12116 */;
@@ -58,7 +58,7 @@ const memoResult = react.memo(function VoicePanelControlsDimOverlay(wrapperSpecs
   let items = [closure_9, windowDimensions, , , , , , , , , ];
   const useDerivedValue = setControlsMode(1662).useDerivedValue;
   const tmp4 = setControlsMode(1662);
-  items[2] = setControlsMode(20577).getDrawerSpec;
+  items[2] = setControlsMode(20578).getDrawerSpec;
   items[3] = safeArea;
   items[4] = controlsSpecs;
   items[5] = DRAWER;

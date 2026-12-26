@@ -1,10 +1,10 @@
-// Module ID: 20149
-// Function ID: 20150
+// Module ID: 20150
+// Function ID: 20151
 // Name: ChannelSettingsOverview
-// Dependencies: [5, 19, 17, 5332, 5253, 5268, 8447, 5250, 5329, 5262, 5330, 5577, 20150, 5340, 1392, 20151, 1071, 5256, 8465, 1113, 1082, 21, 5398, 575, 504, 11339, 20152, 1114, 5431, 12, 20153, 5785, 7050, 9285, 8446, 6116, 9407, 9408, 5344, 1410, 5405, 9403, 5833, 5925, 9447, 6022, 5957, 7905, 13012, 20154, 6078, 5544, 20156, 7135, 7620, 1383, 7113, 7879, 6068, 15980, 20157, 10183, 5337, 9409, 20158, 20159, 7111, 7114, 5258, 5260, 2198, 6013, 7022, 7946, 9431, 9465, 12024, 6130, 5259, 20161, 7628, 10910, 20162, 11337, 8448, 6143, 10851, 6985, 11341, 6128, 6141, 5924, 11962, 8275, 9767, 7031, 18899, 8422, 1509, 2]
+// Dependencies: [5, 19, 17, 5332, 5253, 5268, 8447, 5250, 5329, 5262, 5330, 5577, 20151, 5340, 1392, 20152, 1071, 5256, 8465, 1113, 1082, 21, 5398, 575, 504, 11339, 20153, 1114, 5431, 12, 20154, 5785, 7050, 9285, 8446, 6116, 9407, 9408, 5344, 1410, 5405, 9403, 5833, 5925, 9447, 6022, 5957, 7905, 13012, 20155, 6078, 5544, 20157, 7135, 7620, 1383, 7113, 7879, 6068, 15980, 20158, 10183, 5337, 9409, 20159, 20160, 7111, 7114, 5258, 5260, 2198, 6013, 7022, 7946, 9431, 9465, 12024, 6130, 5259, 20162, 7628, 10910, 20163, 11337, 8448, 6143, 10851, 6985, 11341, 6128, 6141, 5924, 11962, 8275, 9767, 7031, 18899, 8422, 1509, 2]
 // Exports: default
 
-// Module 20149 (ChannelSettingsOverview)
+// Module 20150 (ChannelSettingsOverview)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
@@ -50,12 +50,12 @@ import ChannelActionSheetUtils from "ChannelActionSheetUtils" /* 11341 */;
 import AvailableForumTagDefault from "AvailableForumTag" /* 11962 */;
 import threadActionSheets from "threadActionSheets" /* 12024 */;
 import TableSliderRow2 from "TableSliderRow" /* 15980 */;
-import ChannelSettingsConstants from "ChannelSettingsConstants" /* 20151 */;
-import SecondsSliderUtils from "SecondsSliderUtils" /* 20152 */;
-import RegionActionCreatorsDefault from "RegionActionCreators" /* 20153 */;
-import ChannelSettingsUtils from "ChannelSettingsUtils" /* 20156 */;
-import ThreadAutoArchiveBottomSheet from "ThreadAutoArchiveBottomSheet" /* 20157 */;
-import VoiceChannelAppSettingDefault from "VoiceChannelAppSetting" /* 20159 */;
+import ChannelSettingsConstants from "ChannelSettingsConstants" /* 20152 */;
+import SecondsSliderUtils from "SecondsSliderUtils" /* 20153 */;
+import RegionActionCreatorsDefault from "RegionActionCreators" /* 20154 */;
+import ChannelSettingsUtils from "ChannelSettingsUtils" /* 20157 */;
+import ThreadAutoArchiveBottomSheet from "ThreadAutoArchiveBottomSheet" /* 20158 */;
+import VoiceChannelAppSettingDefault from "VoiceChannelAppSetting" /* 20160 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
 import JoinedThreadsStore from "JoinedThreadsStore" /* 5332 */;
@@ -66,7 +66,7 @@ import GuildChannelStore from "GuildChannelStore" /* 5329 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import PermissionStore from "PermissionStore" /* 5330 */;
 import ReadStateStore from "ReadStateStore" /* 5577 */;
-import RegionStore from "RegionStore" /* 20150 */;
+import RegionStore from "RegionStore" /* 20151 */;
 import RelationshipStore from "RelationshipStore" /* 5340 */;
 import UserStore from "UserStore" /* 1392 */;
 import Constants from "Constants" /* 1071 */;
@@ -925,7 +925,7 @@ class ChannelSettingsOverview extends PureComponent {
           tmp5 = tmp;
         }
         const obj = { title: intl2.string(tmp5(1114).t.FGjMZS), description: stringResult, selected: autoArchiveDuration, channel, onSelectDuration: this.handleAutoArchiveDurationChange };
-        const AutoArchiveDurationOptions = tmp5(20157).AutoArchiveDurationOptions;
+        const AutoArchiveDurationOptions = tmp5(20158).AutoArchiveDurationOptions;
         intl2 = tmp5(1114).intl;
         const threadMetadata = channel.threadMetadata;
         autoArchiveDuration = undefined;
@@ -1010,7 +1010,7 @@ class ChannelSettingsOverview extends PureComponent {
         const tmp6 = importDefault;
         const tmp8 = AppChannelApplicationSelectorDefault;
         if (!canManageChannels) {
-          tmp9 = tmp6(20158)(channel);
+          tmp9 = tmp6(20159)(channel);
         }
         return tmp5(tmp8, obj);
       }
@@ -1461,7 +1461,7 @@ class ChannelSettingsOverview extends PureComponent {
       }
       obj3 = { text: stringResult };
       if (channel.defaultForumLayout === self(5259).ForumLayout.GRID) {
-        tmp2Result = tmp2(tmp3(20161).GridSquareIcon, {});
+        tmp2Result = tmp2(tmp3(20162).GridSquareIcon, {});
       } else {
         tmp2Result = tmp2(tmp3(7628).ListViewIcon, {});
       }

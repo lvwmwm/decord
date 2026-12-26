@@ -1,10 +1,10 @@
-// Module ID: 20557
-// Function ID: 20558
+// Module ID: 20558
+// Function ID: 20559
 // Name: VoicePanelDockPIPWatchPrompt
-// Dependencies: [19, 17, 5986, 1392, 1071, 21, 5398, 575, 12116, 7834, 7861, 12517, 1259, 20558, 504, 6021, 5431, 1662, 5951, 1715, 6876, 7038, 1114, 5925, 3619, 5939, 8275, 7106, 2]
+// Dependencies: [19, 17, 5986, 1392, 1071, 21, 5398, 575, 12116, 7834, 7861, 12517, 1259, 20559, 504, 6021, 5431, 1662, 5951, 1715, 6876, 7038, 1114, 5925, 3619, 5939, 8275, 7106, 2]
 // Exports: useVoicePanelDockWatchPromptActions
 
-// Module 20557 (VoicePanelDockPIPWatchPrompt)
+// Module 20558 (VoicePanelDockPIPWatchPrompt)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;

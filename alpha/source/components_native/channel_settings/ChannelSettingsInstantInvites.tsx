@@ -1,10 +1,10 @@
-// Module ID: 20165
-// Function ID: 20166
+// Module ID: 20166
+// Function ID: 20167
 // Name: ChannelSettingsInstantInvites
-// Dependencies: [32, 19, 17, 8447, 5250, 1071, 21, 5398, 575, 1637, 504, 8446, 10909, 1189, 10996, 10997, 1114, 7574, 20166, 7591, 2]
+// Dependencies: [32, 19, 17, 8447, 5250, 1071, 21, 5398, 575, 1637, 504, 8446, 10909, 1189, 10996, 10997, 1114, 7574, 20167, 7591, 2]
 // Exports: default
 
-// Module 20165 (ChannelSettingsInstantInvites)
+// Module 20166 (ChannelSettingsInstantInvites)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -154,7 +154,7 @@ export default function ConnectedChannelSettingsInstantInvites() {
   const tmp19 = closure_9;
   if (memo1.length > 0) {
     const obj8 = { item: memo1[0], onMeasured: callback };
-    tmp19Result = tmp19(tmp2(20166), obj8);
+    tmp19Result = tmp19(tmp2(20167), obj8);
   }
   items8[1] = tmp19Result;
   tmp17Result = tmp17(tmp18, obj7);

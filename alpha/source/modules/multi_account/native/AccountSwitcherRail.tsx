@@ -1,9 +1,9 @@
-// Module ID: 20075
-// Function ID: 20076
+// Module ID: 20076
+// Function ID: 20077
 // Name: AccountSwitcherRail
 // Dependencies: [19, 17, 1411, 5599, 1392, 13844, 15820, 13845, 1071, 21, 575, 5398, 5432, 5598, 1114, 6121, 1419, 7801, 6138, 1637, 5916, 15824, 504, 19185, 1259, 7861, 13848, 6124, 10948, 10250, 2]
 
-// Module 20075 (AccountSwitcherRail)
+// Module 20076 (AccountSwitcherRail)
 import get_initialized from "get initialized" /* 504 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;

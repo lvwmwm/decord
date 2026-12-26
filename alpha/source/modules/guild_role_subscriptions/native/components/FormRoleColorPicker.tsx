@@ -1,10 +1,10 @@
-// Module ID: 21343
-// Function ID: 21344
+// Module ID: 21344
+// Function ID: 21345
 // Name: FormRoleColorPicker
 // Dependencies: [19, 1071, 21, 5398, 5834, 19095, 2128, 15814, 12983, 1089, 2]
 // Exports: default
 
-// Module 21343 (FormRoleColorPicker)
+// Module 21344 (FormRoleColorPicker)
 import Fragment from "Fragment" /* 21 */;
 import Constants from "Constants" /* 1071 */;
 import asyncRequire from "asyncRequire" /* 2128 */;

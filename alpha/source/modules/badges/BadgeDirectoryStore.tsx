@@ -217,7 +217,7 @@ let obj = {
     let badges;
     let requestedAt;
     let userId;
-    const f97843 = (badge_id) => {
+    const f97848 = (badge_id) => {
       const acks = _undefined.acks;
       const value = acks.get(badge_id.badge_id);
       let value2 = null;
@@ -258,10 +258,10 @@ let obj = {
       }
     }
     peekResult.appliedRequestedAt = requestedAt;
-    peekResult.badges = new Map(badges.map(f97843));
+    peekResult.badges = new Map(badges.map(f97848));
     peekResult.catalogFetched = true;
     peekResult.fetchError = false;
-    new Map(badges.map(f97843));
+    new Map(badges.map(f97848));
     peekResult.fetchedAt = Date.now();
     const tmp8 = null != peekResult.invalidatedAt && requestedAt > peekResult.invalidatedAt;
     if (tmp8) {

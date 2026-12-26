@@ -1,15 +1,15 @@
-// Module ID: 19888
-// Function ID: 19889
+// Module ID: 19889
+// Function ID: 19890
 // Name: ConjureDebugLogsTab
-// Dependencies: [32, 19, 17, 8044, 21, 5398, 575, 19889, 13428, 7888, 5925, 19878, 1114, 4499, 7031, 7024, 1637, 504, 9482, 19890, 9483, 7586, 19892, 19893, 7792, 2]
+// Dependencies: [32, 19, 17, 8044, 21, 5398, 575, 19890, 13428, 7888, 5925, 19879, 1114, 4499, 7031, 7024, 1637, 504, 9482, 19891, 9483, 7586, 19893, 19894, 7792, 2]
 // Exports: default
 
-// Module 19888 (ConjureDebugLogsTab)
+// Module 19889 (ConjureDebugLogsTab)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
-import ConjureDebugJson from "ConjureDebugJson" /* 19889 */;
-import ConjureDebugLabels from "ConjureDebugLabels" /* 19890 */;
+import ConjureDebugJson from "ConjureDebugJson" /* 19890 */;
+import ConjureDebugLabels from "ConjureDebugLabels" /* 19891 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import ConjureDebugLogStore from "ConjureDebugLogStore" /* 8044 */;
@@ -77,7 +77,7 @@ let closure_11 = react.memo(function LogRow(entry) {
   let obj = { style: tmp.row, children: items2 };
   const obj2 = { style: tmp.rowHead, children: items1 };
   const Text = tmp6(5925).Text;
-  const tmp6Result = tmp6(19878);
+  const tmp6Result = tmp6(19879);
   let ts = tmp6Result.formatClockTime(entry.ts);
   if (ts == null) {
     ts = entry.ts;

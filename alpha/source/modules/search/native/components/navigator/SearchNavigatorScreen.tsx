@@ -1,10 +1,10 @@
-// Module ID: 20214
-// Function ID: 20215
+// Module ID: 20215
+// Function ID: 20216
 // Name: SearchNavigatorScreen
-// Dependencies: [19, 17, 21, 5398, 575, 19933, 5549, 20215, 7031, 1114, 7054, 10819, 19167, 19935, 19944, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 19934, 5549, 20216, 7031, 1114, 7054, 10819, 19167, 19936, 19945, 2]
 // Exports: default
 
-// Module 20214 (SearchNavigatorScreen)
+// Module 20215 (SearchNavigatorScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
@@ -12,9 +12,9 @@ import useBaseAppContainerDimensionsDefault from "useBaseAppContainerDimensions"
 import Pressables from "Pressables" /* 7031 */;
 import ArrowLargeLeftIcon2 from "ArrowLargeLeftIcon" /* 7054 */;
 import ThemedGradientDefault from "ThemedGradient" /* 10819 */;
-import SearchScreenSearchBarDefault from "SearchScreenSearchBar" /* 19935 */;
-import SearchScreenLayoutDefault from "SearchScreenLayout" /* 19944 */;
-import useSearchLayoutInsetTopDefault from "useSearchLayoutInsetTop" /* 20215 */;
+import SearchScreenSearchBarDefault from "SearchScreenSearchBar" /* 19936 */;
+import SearchScreenLayoutDefault from "SearchScreenLayout" /* 19945 */;
+import useSearchLayoutInsetTopDefault from "useSearchLayoutInsetTop" /* 20216 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
@@ -53,7 +53,7 @@ export default function SearchNavigatorScreen(navigation) {
   const searchContext = navigation.route.params.searchContext;
   const tmp = closure_8();
   importDefault = tmp;
-  let obj = navigation(19933);
+  let obj = navigation(19934);
   const searchSuggestionsGesture = obj.useSearchSuggestionsGesture(searchContext);
   ({ gesture, detectorRef, suggestionsContext } = searchSuggestionsGesture);
   const width = useBaseAppContainerDimensionsDefault().width;
@@ -76,7 +76,7 @@ export default function SearchNavigatorScreen(navigation) {
   }, items);
   items1 = [closure_5(ThemedGradientDefault, { absolute: true, wide: true, tall: true }), ];
   let obj3 = { value: suggestionsContext, children: closure_5(NonCollapsableGestureDetector, obj4) };
-  const SearchSuggestionsProvider = navigation(19933).SearchSuggestionsProvider;
+  const SearchSuggestionsProvider = navigation(19934).SearchSuggestionsProvider;
   obj4 = { gesture, children: closure_6(View, obj5) };
   obj5 = { ref: detectorRef, style: items2, children: items3 };
   items2 = [tmp.wrapper, { paddingTop: tmp3 }];

@@ -1,9 +1,9 @@
-// Module ID: 21388
-// Function ID: 21389
+// Module ID: 21389
+// Function ID: 21390
 // Name: OrbsArcadeFetchManager
 // Dependencies: [5579, 502, 17631, 5580, 1088, 17632, 7785, 17637, 17633, 2]
 
-// Module 21388 (OrbsArcadeFetchManager)
+// Module 21389 (OrbsArcadeFetchManager)
 import DurationsDefault from "Durations" /* 1088 */;
 import OrbsArcadeTypes from "OrbsArcadeTypes" /* 17633 */;
 import OrbsArcadeActionCreators from "OrbsArcadeActionCreators" /* 17637 */;

@@ -1,9 +1,9 @@
-// Module ID: 19932
-// Function ID: 19933
+// Module ID: 19933
+// Function ID: 19934
 // Name: ChannelDetails
-// Dependencies: [19, 17, 12406, 5250, 9305, 10883, 21, 575, 5398, 504, 12390, 19933, 7834, 7861, 1509, 13866, 5908, 7491, 1637, 1383, 5355, 9955, 12422, 12391, 1662, 5951, 6861, 5936, 12435, 5991, 7189, 19934, 19944, 20065, 20067, 20068, 20069, 20070, 5876, 2]
+// Dependencies: [19, 17, 12406, 5250, 9305, 10883, 21, 575, 5398, 504, 12390, 19934, 7834, 7861, 1509, 13866, 5908, 7491, 1637, 1383, 5355, 9955, 12422, 12391, 1662, 5951, 6861, 5936, 12435, 5991, 7189, 19935, 19945, 20066, 20068, 20069, 20070, 20071, 5876, 2]
 
-// Module 19932 (ChannelDetails)
+// Module 19933 (ChannelDetails)
 import nativeDefault from "native" /* 575 */;
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12391 */;

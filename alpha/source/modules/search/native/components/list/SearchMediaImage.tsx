@@ -1,10 +1,10 @@
-// Module ID: 19982
-// Function ID: 19983
+// Module ID: 19983
+// Function ID: 19984
 // Name: SearchMediaImage
 // Dependencies: [32, 19, 17, 5250, 8481, 1071, 21, 5398, 6214, 5405, 8851, 11949, 6971, 5911, 504, 9117, 1502, 12950, 1383, 6121, 1114, 9721, 11441, 1410, 6096, 9111, 9651, 11474, 2]
 // Exports: SearchAttachmentMediaImage, SearchComponentMediaImage, SearchEmbedMediaImage, SearchFileMediaImage, SearchSoundMediaImage
 
-// Module 19982 (SearchMediaImage)
+// Module 19983 (SearchMediaImage)
 import Constants from "Constants" /* 1071 */;
 import ImageWarningIcon from "ImageWarningIcon" /* 6971 */;
 import ObscureMediaModels from "ObscureMediaModels" /* 8851 */;

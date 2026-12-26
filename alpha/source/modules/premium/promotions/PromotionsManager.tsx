@@ -1,9 +1,9 @@
-// Module ID: 20841
-// Function ID: 20842
+// Module ID: 20842
+// Function ID: 20843
 // Name: PromotionsManager
 // Dependencies: [2199, 2188, 9830, 1082, 7785, 9894, 2182, 2]
 
-// Module 20841 (PromotionsManager)
+// Module 20842 (PromotionsManager)
 import Constants from "Constants" /* 1082 */;
 import EntitlementTypes from "EntitlementTypes" /* 2182 */;
 import PromotionsActionCreators from "PromotionsActionCreators" /* 9894 */;

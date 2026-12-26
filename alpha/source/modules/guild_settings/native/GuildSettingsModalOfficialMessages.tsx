@@ -1,10 +1,10 @@
-// Module ID: 21363
-// Function ID: 21364
+// Module ID: 21364
+// Function ID: 21365
 // Name: GuildSettingsModalOfficialMessages
 // Dependencies: [32, 19, 17, 7020, 5399, 5262, 9448, 5403, 1082, 21, 5398, 575, 1114, 17893, 12071, 17895, 1509, 504, 9447, 7050, 8095, 5834, 19095, 2128, 9068, 9482, 1662, 1715, 7022, 12983, 1089, 5925, 9483, 5223, 7944, 671, 1189, 17913, 2]
 // Exports: default
 
-// Module 21363 (GuildSettingsModalOfficialMessages)
+// Module 21364 (GuildSettingsModalOfficialMessages)
 import nativeDefault from "native" /* 575 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1082 */;

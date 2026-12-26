@@ -1,9 +1,9 @@
-// Module ID: 21401
-// Function ID: 21402
+// Module ID: 21402
+// Function ID: 21403
 // Name: GlobalDiscoveryServersFeaturedSearchManager
-// Dependencies: [5, 16130, 9449, 1071, 7785, 21402, 572, 1289, 1496, 21403, 9205, 2]
+// Dependencies: [5, 16130, 9449, 1071, 7785, 21403, 572, 1289, 1496, 21404, 9205, 2]
 
-// Module 21401 (GlobalDiscoveryServersFeaturedSearchManager)
+// Module 21402 (GlobalDiscoveryServersFeaturedSearchManager)
 import Constants from "Constants" /* 1071 */;
 import GlobalDiscoveryServersConstants from "GlobalDiscoveryServersConstants" /* 9449 */;
 import GlobalDiscoveryServersSearchResultsStoreDefault from "GlobalDiscoveryServersSearchResultsStore" /* 16130 */;

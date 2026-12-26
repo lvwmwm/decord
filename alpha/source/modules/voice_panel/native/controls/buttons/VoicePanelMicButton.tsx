@@ -1,10 +1,10 @@
-// Module ID: 20588
-// Function ID: 20589
+// Module ID: 20589
+// Function ID: 20590
 // Name: VoicePanelMicButton
-// Dependencies: [32, 19, 5588, 5304, 502, 5250, 2140, 5330, 1392, 5590, 21, 3, 5398, 504, 13873, 13872, 14934, 12116, 1662, 20483, 5836, 12104, 19304, 20573, 7510, 7189, 1715, 20589, 20590, 1114, 13138, 5925, 9520, 14905, 2]
+// Dependencies: [32, 19, 5588, 5304, 502, 5250, 2140, 5330, 1392, 5590, 21, 3, 5398, 504, 13873, 13872, 14934, 12116, 1662, 20484, 5836, 12104, 19304, 20574, 7510, 7189, 1715, 20590, 20591, 1114, 13138, 5925, 9520, 14905, 2]
 // Exports: MicButton, PTTButton
 
-// Module 20588 (VoicePanelMicButton)
+// Module 20589 (VoicePanelMicButton)
 import LoggerDefault from "Logger" /* 3 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import HapticUtils from "HapticUtils" /* 5836 */;

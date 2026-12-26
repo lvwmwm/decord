@@ -1,10 +1,10 @@
-// Module ID: 21031
-// Function ID: 21032
+// Module ID: 21032
+// Function ID: 21033
 // Name: GuildSettingsServerTagUpsellCard
 // Dependencies: [19, 17, 8699, 1071, 21, 5398, 575, 504, 8619, 13964, 13936, 5431, 5952, 5924, 13967, 5925, 1114, 5939, 18965, 2]
 // Exports: default
 
-// Module 21031 (GuildSettingsServerTagUpsellCard)
+// Module 21032 (GuildSettingsServerTagUpsellCard)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;

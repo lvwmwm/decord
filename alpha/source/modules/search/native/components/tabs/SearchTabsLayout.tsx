@@ -1,10 +1,10 @@
-// Module ID: 19947
-// Function ID: 19948
+// Module ID: 19948
+// Function ID: 19949
 // Name: SearchTabsLayout
-// Dependencies: [19, 17, 8481, 12406, 12423, 9307, 1071, 21, 5398, 12, 12413, 19948, 12399, 19949, 12414, 12391, 20051, 13866, 7189, 1662, 12421, 12435, 12436, 12422, 1109, 20052, 20054, 20055, 14066, 504, 20056, 20057, 20058, 20059, 2]
+// Dependencies: [19, 17, 8481, 12406, 12423, 9307, 1071, 21, 5398, 12, 12413, 19949, 12399, 19950, 12414, 12391, 20052, 13866, 7189, 1662, 12421, 12435, 12436, 12422, 1109, 20053, 20055, 20056, 14066, 504, 20057, 20058, 20059, 20060, 2]
 // Exports: default
 
-// Module 19947 (SearchTabsLayout)
+// Module 19948 (SearchTabsLayout)
 import react_native from "react-native" /* 17 */;
 import Constants from "Constants" /* 1071 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;
@@ -15,7 +15,7 @@ import SearchSessionAnalyticsManagerDefault from "SearchSessionAnalyticsManager"
 import SmartSearchAnalyticsManagerDefault from "SmartSearchAnalyticsManager" /* 12421 */;
 import SearchActionCreatorsDefault from "SearchActionCreators" /* 12435 */;
 import SearchTabsFetchManagerDefault from "SearchTabsFetchManager" /* 12436 */;
-import SearchTabsPageDefault from "SearchTabsPage" /* 19949 */;
+import SearchTabsPageDefault from "SearchTabsPage" /* 19950 */;
 import react from "react" /* 19 */;
 import SearchMessageStore from "SearchMessageStore" /* 8481 */;
 import SearchQueryStore from "SearchQueryStore" /* 12406 */;
@@ -330,13 +330,13 @@ export default function ConnectedSearchTabsLayout(searchContext) {
     set = new Set(candidateTabs);
     return set;
   }, items2);
-  const obj3 = searchContext(20056);
+  const obj3 = searchContext(20057);
   const autoSearchGuildChannelTab = obj3.useAutoSearchGuildChannelTab(searchContext, !memo.has(constants.GUILD_CHANNELS));
-  const obj4 = searchContext(20057);
+  const obj4 = searchContext(20058);
   const autoSearchMembersTab = obj4.useAutoSearchMembersTab(searchContext, !memo.has(constants.MEMBERS));
-  const obj5 = searchContext(20058);
+  const obj5 = searchContext(20059);
   const autoSearchPeopleTab = obj5.useAutoSearchPeopleTab(searchContext, !memo.has(constants.PEOPLE));
-  const obj6 = searchContext(20059);
+  const obj6 = searchContext(20060);
   const autoTrackSearchTabCountsViewedAnalytics = obj6.useAutoTrackSearchTabCountsViewedAnalytics({ searchContext, contextualProperties, visibleTabCounts, visibleTabs });
   return closure_12(closure_20, { searchContext, contextualProperties, visibleTabs, visibleTabCounts, width });
 };

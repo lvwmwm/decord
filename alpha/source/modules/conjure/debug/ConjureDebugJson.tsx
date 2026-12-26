@@ -1,10 +1,10 @@
-// Module ID: 19889
-// Function ID: 19890
+// Module ID: 19890
+// Function ID: 19891
 // Name: ConjureDebugJson
 // Dependencies: [2]
 // Exports: extractLogJson
 
-// Module 19889 (ConjureDebugJson)
+// Module 19890 (ConjureDebugJson)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/conjure/debug/ConjureDebugJson.tsx");

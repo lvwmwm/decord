@@ -1,9 +1,9 @@
-// Module ID: 20812
-// Function ID: 20813
+// Module ID: 20813
+// Function ID: 20814
 // Name: MultiAccountManager
 // Dependencies: [5250, 1392, 13844, 15820, 7785, 572, 16025, 5965, 2]
 
-// Module 20812 (MultiAccountManager)
+// Module 20813 (MultiAccountManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import transitionToChannel from "transitionToChannel" /* 5965 */;
 import GatewaySocket from "GatewaySocket" /* 16025 */;

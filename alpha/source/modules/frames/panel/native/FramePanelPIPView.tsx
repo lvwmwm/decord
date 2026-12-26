@@ -1,13 +1,13 @@
-// Module ID: 20454
-// Function ID: 20455
+// Module ID: 20455
+// Function ID: 20456
 // Name: FramePanelPIPView
-// Dependencies: [19, 5579, 5580, 20274, 21, 504, 20431, 20452, 12849, 12853, 2]
+// Dependencies: [19, 5579, 5580, 20275, 21, 504, 20432, 20453, 12849, 12853, 2]
 
-// Module 20454 (FramePanelPIPView)
+// Module 20455 (FramePanelPIPView)
 import Fragment from "Fragment" /* 21 */;
-import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 20274 */;
-import ActivityPanelPIPView from "ActivityPanelPIPView" /* 20431 */;
-import FramePanelStateContextDefault from "FramePanelStateContext" /* 20452 */;
+import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 20275 */;
+import ActivityPanelPIPView from "ActivityPanelPIPView" /* 20432 */;
+import FramePanelStateContextDefault from "FramePanelStateContext" /* 20453 */;
 import react_mod from "react" /* 19 */;
 import FramesStore from "FramesStore" /* 5579 */;
 import FramesConstants from "FramesConstants" /* 5580 */;

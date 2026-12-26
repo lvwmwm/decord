@@ -1,10 +1,10 @@
-// Module ID: 19807
-// Function ID: 19808
+// Module ID: 19808
+// Function ID: 19809
 // Name: useConjurePublishScheduleProposal
 // Dependencies: [5, 32, 19, 5552, 504, 11298, 11299, 1114, 4499, 11300, 2]
 // Exports: default
 
-// Module 19807 (useConjurePublishScheduleProposal)
+// Module 19808 (useConjurePublishScheduleProposal)
 import _modDef4499 from "module_4499" /* 4499 */;
 import ConjureProjectStore2 from "ConjureProjectStore" /* 5552 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;

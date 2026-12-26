@@ -1,10 +1,10 @@
-// Module ID: 20363
-// Function ID: 20364
+// Module ID: 20364
+// Function ID: 20365
 // Name: useLaunchPadGesture
 // Dependencies: [19, 12309, 5543, 1637, 7189, 5836, 1383, 13494, 12121, 1715, 2]
 // Exports: default
 
-// Module 20363 (useLaunchPadGesture)
+// Module 20364 (useLaunchPadGesture)
 import PlatformUtils from "PlatformUtils" /* 1383 */;
 import _mod1715 from "module_1715" /* 1715 */;
 import HapticUtils from "HapticUtils" /* 5836 */;

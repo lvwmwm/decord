@@ -1,9 +1,9 @@
-// Module ID: 20067
-// Function ID: 20068
+// Module ID: 20068
+// Function ID: 20069
 // Name: ChannelNameHeader
 // Dependencies: [19, 17, 5250, 5262, 5330, 5786, 1392, 1071, 21, 5398, 575, 504, 1189, 6022, 1509, 5965, 7031, 5925, 1114, 6013, 4435, 10256, 6920, 10669, 7834, 5977, 2]
 
-// Module 20067 (ChannelNameHeader)
+// Module 20068 (ChannelNameHeader)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 1189 */;

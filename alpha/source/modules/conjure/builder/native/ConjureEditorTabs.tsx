@@ -1,10 +1,10 @@
-// Module ID: 19599
-// Function ID: 19600
+// Module ID: 19600
+// Function ID: 19601
 // Name: ConjureEditorTabs
-// Dependencies: [19, 17, 21, 5398, 575, 19516, 1114, 4499, 19600, 15161, 5925, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 19516, 1114, 4499, 19601, 15161, 5925, 2]
 // Exports: default
 
-// Module 19599 (ConjureEditorTabs)
+// Module 19600 (ConjureEditorTabs)
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;

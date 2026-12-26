@@ -1,9 +1,9 @@
-// Module ID: 21470
-// Function ID: 21471
+// Module ID: 21471
+// Function ID: 21472
 // Name: FavoritesPseudoGuild
 // Dependencies: [5596, 19076, 5597, 1071, 1072, 19075, 1114, 2]
 
-// Module 21470 (FavoritesPseudoGuild)
+// Module 21471 (FavoritesPseudoGuild)
 import Constants from "Constants" /* 1071 */;
 import RouteConstants from "RouteConstants" /* 1072 */;
 import intl2 from "intl" /* 1114 */;

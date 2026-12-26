@@ -1,10 +1,10 @@
-// Module ID: 20358
-// Function ID: 20359
+// Module ID: 20359
+// Function ID: 20360
 // Name: AppToastContainer
 // Dependencies: [19, 21, 1637, 15989, 17674, 17686, 2]
 // Exports: default
 
-// Module 20358 (AppToastContainer)
+// Module 20359 (AppToastContainer)
 import Fragment from "Fragment" /* 21 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import ToastContainer from "ToastContainer" /* 15989 */;

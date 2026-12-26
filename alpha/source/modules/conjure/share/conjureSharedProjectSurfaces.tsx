@@ -12,7 +12,7 @@ import size from "module_2" /* 2 */;
 
 let set;
 
-const f105574 = (item) => closure_1_2[item];
+const f105581 = (item) => closure_1_2[item];
 let closure_2 = { [ConjureProjectTypes.ConjureSupportedSurface.APP_CHANNEL]: "app", [ConjureProjectTypes.ConjureSupportedSurface.VOICE_CHANNEL]: "app", [ConjureProjectTypes.ConjureSupportedSurface.ACTIVITY]: "app", [ConjureProjectTypes.ConjureSupportedSurface.OVERLAY]: "overlay", [ConjureProjectTypes.ConjureSupportedSurface.PROFILE_WIDGET]: "profile_widget", [ConjureProjectTypes.ConjureSupportedSurface.BOT]: "bot", [ConjureProjectTypes.ConjureSupportedSurface.APPLICATION_COMMANDS]: "bot", [ConjureProjectTypes.ConjureSupportedSurface.AUTOMOD]: "automod" };
 let closure_3 = ["app", "overlay", "profile_widget", "bot", "automod"];
 let closure_4 = ["app", "bot", "profile_widget", "overlay", "automod"];
@@ -20,11 +20,11 @@ const obj = { app: _modDef4499.BM4Ymz, overlay: _modDef4499["0mGHfU"], profile_w
 const result = size.fileFinishedImporting("modules/conjure/share/conjureSharedProjectSurfaces.tsx");
 
 export function conjureSharedProjectTypes(items) {
-  set = new Set(items.map(f105574));
+  set = new Set(items.map(f105581));
   return closure_3.filter((item) => set.has(item));
 }
 export function conjureSharedProjectPrimaryType(supported_surfaces) {
-  set = new Set(supported_surfaces.map(f105574));
+  set = new Set(supported_surfaces.map(f105581));
   let first = closure_4.filter((item) => set.has(item))[0];
   if (first == null) {
     first = null;

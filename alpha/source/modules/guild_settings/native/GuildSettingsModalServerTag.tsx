@@ -1,10 +1,10 @@
-// Module ID: 21030
-// Function ID: 21031
+// Module ID: 21031
+// Function ID: 21032
 // Name: GuildSettingsModalServerTag
-// Dependencies: [5, 32, 19, 17, 9417, 5262, 9448, 1071, 8618, 21, 5398, 575, 1509, 9450, 504, 9418, 8905, 9419, 9447, 6115, 1114, 13927, 8619, 7050, 8095, 1510, 5833, 1189, 7574, 15070, 5925, 7113, 7879, 7022, 5924, 15845, 8422, 15842, 21031, 2]
+// Dependencies: [5, 32, 19, 17, 9417, 5262, 9448, 1071, 8618, 21, 5398, 575, 1509, 9450, 504, 9418, 8905, 9419, 9447, 6115, 1114, 13927, 8619, 7050, 8095, 1510, 5833, 1189, 7574, 15070, 5925, 7113, 7879, 7022, 5924, 15845, 8422, 15842, 21032, 2]
 // Exports: default
 
-// Module 21030 (GuildSettingsModalServerTag)
+// Module 21031 (GuildSettingsModalServerTag)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -457,7 +457,7 @@ export default function GuildSettingsModalServerTag(guildId) {
           tmp41 = obj16;
         } else {
           const obj20 = { guildId, onUnlockPress: callback2 };
-          const items15 = [tmp33(tmp40(21031), obj20), tmp32Result2];
+          const items15 = [tmp33(tmp40(21032), obj20), tmp32Result2];
           obj16.children = items15;
           tmp41 = obj16;
         }

@@ -1,9 +1,9 @@
-// Module ID: 20764
-// Function ID: 20765
+// Module ID: 20765
+// Function ID: 20766
 // Name: CallTransferManager
 // Dependencies: [5, 5578, 5593, 5986, 502, 5250, 2140, 5594, 1392, 1071, 6747, 5602, 3, 12147, 6754, 504, 5752, 12292, 14886, 14879, 5987, 7785, 5246, 12145, 19266, 19260, 6239, 12148, 12517, 2]
 
-// Module 20764 (CallTransferManager)
+// Module 20765 (CallTransferManager)
 import LoggerDefault from "Logger" /* 3 */;
 import Timers from "Timers" /* 5246 */;
 import Constants2 from "Constants" /* 5602 */;
@@ -127,7 +127,7 @@ const tmp3 = new LoggerDefault("CallTransferManager");
 let closure_17 = tmp3;
 class CallTransferManager extends AutomaticLifecycleManager {
   constructor() {
-    const f141498 = async (arg0, value) => {
+    const f141505 = async (arg0, value) => {
       closure_0 = arg0;
       if (c6 === 2) {
         c6 = 3;
@@ -202,23 +202,23 @@ class CallTransferManager extends AutomaticLifecycleManager {
     applyArgumentsResult.watchedStreamCarryTimeout = timeout;
     applyArgumentsResult.askedDeviceInfoSessionIds = new Set();
     actions = { POST_CONNECTION_OPEN, VOICE_STATE_UPDATES: POST_CONNECTION_OPEN, PASSIVE_UPDATE_V2: POST_CONNECTION_OPEN, REMOTE_COMMAND_RECEIVED: POST_CONNECTION_OPEN, CALL_TRANSFER_WATCHED_STREAM_REQUESTED: POST_CONNECTION_OPEN, RTC_CONNECTION_STATE: POST_CONNECTION_OPEN };
-    const f124556 = () => {
-      const askedDeviceInfoSessionIds = f124556.askedDeviceInfoSessionIds;
+    const f124564 = () => {
+      const askedDeviceInfoSessionIds = f124564.askedDeviceInfoSessionIds;
       askedDeviceInfoSessionIds.clear();
-      f124556.queryOtherDeviceInfo();
+      f124564.queryOtherDeviceInfo();
     };
     new Set();
-    _asyncToGenerator(f141498);
-    const f124557 = (arg0) => f124557.handleVoiceStateUpdates(arg0);
-    _asyncToGenerator(f141498);
-    const f124558 = (arg0) => f124558.handleVoiceStateUpdates(arg0);
-    _asyncToGenerator(f141498);
-    const f124559 = (payload) => f124559.handleRemoteCommandReceived(payload);
-    _asyncToGenerator(f141498);
-    const f124560 = (sessionId) => f124560.handleWatchedStreamRequested(sessionId);
-    _asyncToGenerator(f141498);
-    const f124561 = (arg0) => f124561.handleRTCConnectionState(arg0);
-    _asyncToGenerator(f141498);
+    _asyncToGenerator(f141505);
+    const f124565 = (arg0) => f124565.handleVoiceStateUpdates(arg0);
+    _asyncToGenerator(f141505);
+    const f124566 = (arg0) => f124566.handleVoiceStateUpdates(arg0);
+    _asyncToGenerator(f141505);
+    const f124567 = (payload) => f124567.handleRemoteCommandReceived(payload);
+    _asyncToGenerator(f141505);
+    const f124568 = (sessionId) => f124568.handleWatchedStreamRequested(sessionId);
+    _asyncToGenerator(f141505);
+    const f124569 = (arg0) => f124569.handleRTCConnectionState(arg0);
+    _asyncToGenerator(f141505);
     applyArgumentsResult.actions = actions;
     let closure_0 = _asyncToGenerator(async (arg0, value) => {
       let closure_4;

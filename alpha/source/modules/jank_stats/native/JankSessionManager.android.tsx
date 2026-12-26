@@ -1,16 +1,16 @@
-// Module ID: 20792
-// Function ID: 20793
+// Module ID: 20793
+// Function ID: 20794
 // Name: JankSessionManager
-// Dependencies: [6236, 1071, 3, 7785, 18755, 1358, 18749, 20793, 18756, 20794, 1272, 9955, 2]
+// Dependencies: [6236, 1071, 3, 7785, 18755, 1358, 18749, 20794, 18756, 20795, 1272, 9955, 2]
 
-// Module 20792 (JankSessionManager)
+// Module 20793 (JankSessionManager)
 import LoggerDefault from "Logger" /* 3 */;
 import scienceBatches from "scienceBatches" /* 1272 */;
 import clientLaunchId from "clientLaunchId" /* 1358 */;
 import isJankScreenReportingEnabled from "isJankScreenReportingEnabled" /* 18749 */;
 import react_nativeDefault from "react-native" /* 18755 */;
-import JankNavigationReporterDefault from "JankNavigationReporter" /* 20793 */;
-import attachJankPanelReportersDefault from "attachJankPanelReporters" /* 20794 */;
+import JankNavigationReporterDefault from "JankNavigationReporter" /* 20794 */;
+import attachJankPanelReportersDefault from "attachJankPanelReporters" /* 20795 */;
 import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6236 */;
 import Constants from "Constants" /* 1071 */;
 import AutomaticLifecycleManager from "AutomaticLifecycleManager" /* 7785 */;

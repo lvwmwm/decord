@@ -26,7 +26,7 @@ const require = globalThis.__r;
 const ConjureProjectStore = ConjureProjectStore2;
 let _require, changed, editsByProjectId, map, set;
 
-const f121025 = (isObfuscated) => {
+const f121033 = (isObfuscated) => {
   let canResult = !isObfuscated.isObfuscated();
   isObfuscated.isObfuscated();
   if (canResult) {
@@ -37,7 +37,7 @@ const f121025 = (isObfuscated) => {
   }
   return canResult;
 };
-const f121026 = (id) => {
+const f121034 = (id) => {
   let obj2;
   const obj = { id: id.id, name: obj2.computeChannelName(id, closure_1_8, closure_1_7) };
   obj2 = closure_1_0(closure_1_2[12]);
@@ -234,7 +234,7 @@ export default function useConjurePublishChannelNames(arg0, views, viewPlacement
   let closure_0;
   let existing;
   let renames;
-  const f121040 = (proposedName) => {
+  const f121048 = (proposedName) => {
     let state;
     let value;
     const items = [proposedName.proposedName, ];
@@ -293,8 +293,8 @@ export default function useConjurePublishChannelNames(arg0, views, viewPlacement
             if (PermissionStore.can(Permissions.MANAGE_CHANNELS, guild)) {
               const obj = conjureAppInServer;
               const result = obj.findConjureAppChannels(guild.id, project.application_id);
-              const found = result.filter(f121025);
-              mapped = found.map(f121026);
+              const found = result.filter(f121033);
+              mapped = found.map(f121034);
             }
           }
           tmp6 = mapped;
@@ -348,14 +348,14 @@ export default function useConjurePublishChannelNames(arg0, views, viewPlacement
       }
       return obj;
     }),
-    added: new Map(added.map(f121040)),
+    added: new Map(added.map(f121048)),
     blocked,
     changed: null != renames && renames.length > 0,
     viewPlacement,
     renames
   };
   blocked = tmp2.blocked;
-  new Map(added.map(f121040));
+  new Map(added.map(f121048));
   return obj2;
 };
 export function setConjurePublishChannelEdit(arg0, arg1, arg2) {
@@ -441,8 +441,8 @@ export function readConjurePublishChannelRenames(c0) {
               if (PermissionStore.can(Permissions.MANAGE_CHANNELS, guild)) {
                 const tmp27Result = tmp27(8026);
                 const result2 = tmp27Result.findConjureAppChannels(guild.id, project1.application_id);
-                const found = result2.filter(f121025);
-                mapped1 = found.map(f121026);
+                const found = result2.filter(f121033);
+                mapped1 = found.map(f121034);
               }
             }
             tmp10 = mapped1;
@@ -509,8 +509,8 @@ export function clearInvalidConjurePublishChannelEdits(arg0) {
               if (PermissionStore.can(Permissions.MANAGE_CHANNELS, guild)) {
                 const tmp27Result = tmp27(8026);
                 const result2 = tmp27Result.findConjureAppChannels(guild.id, project1.application_id);
-                const found = result2.filter(f121025);
-                mapped1 = found.map(f121026);
+                const found = result2.filter(f121033);
+                mapped1 = found.map(f121034);
               }
             }
             tmp10 = mapped1;
@@ -592,8 +592,8 @@ export function useConjurePublishChannelEditState(arg0) {
               if (PermissionStore.can(Permissions.MANAGE_CHANNELS, guild)) {
                 let obj = conjureAppInServer;
                 const result = obj.findConjureAppChannels(guild.id, project.application_id);
-                const found = result.filter(f121025);
-                mapped = found.map(f121026);
+                const found = result.filter(f121033);
+                mapped = found.map(f121034);
               }
             }
             tmp6 = mapped;

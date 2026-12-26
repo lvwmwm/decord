@@ -1,10 +1,10 @@
-// Module ID: 20703
-// Function ID: 20704
+// Module ID: 20704
+// Function ID: 20705
 // Name: openChangelog
 // Dependencies: [5301, 5543, 5973, 18185, 2128, 2]
 // Exports: openChangelog
 
-// Module 20703 (openChangelog)
+// Module 20704 (openChangelog)
 import asyncRequire from "asyncRequire" /* 2128 */;
 import ChangelogConstants from "ChangelogConstants" /* 5301 */;
 import NavigationRouteUtils from "NavigationRouteUtils" /* 5543 */;

@@ -1,24 +1,24 @@
-// Module ID: 20436
-// Function ID: 20437
+// Module ID: 20437
+// Function ID: 20438
 // Name: ActivityPanelFocusedView
-// Dependencies: [19, 17, 5399, 5250, 5249, 5582, 20274, 1071, 12117, 11197, 21, 5398, 575, 1637, 504, 1503, 20427, 19507, 5431, 1662, 1715, 5951, 5936, 5905, 5320, 20429, 20437, 10166, 14737, 2]
+// Dependencies: [19, 17, 5399, 5250, 5249, 5582, 20275, 1071, 12117, 11197, 21, 5398, 575, 1637, 504, 1503, 20428, 19507, 5431, 1662, 1715, 5951, 5936, 5905, 5320, 20430, 20438, 10166, 14737, 2]
 // Exports: useBaseActivityPanelFocusedView
 
-// Module 20436 (ActivityPanelFocusedView)
+// Module 20437 (ActivityPanelFocusedView)
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import Constants2 from "Constants" /* 11197 */;
 import VoicePanelConstants from "VoicePanelConstants" /* 12117 */;
 import EmbeddedActivityViewDefault from "EmbeddedActivityView" /* 14737 */;
-import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20429 */;
+import ActivityPanelStateContextDefault from "ActivityPanelStateContext" /* 20430 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
 import ChannelStore from "ChannelStore" /* 5250 */;
 import EmbeddedActivitiesStore from "EmbeddedActivitiesStore" /* 5249 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
-import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 20274 */;
+import ActivityPanelNativeConstants from "ActivityPanelNativeConstants" /* 20275 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles_mod from "createStyles" /* 5398 */;
 import size_mod from "module_2" /* 2 */;

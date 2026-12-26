@@ -1,10 +1,10 @@
-// Module ID: 20052
-// Function ID: 20053
+// Module ID: 20053
+// Function ID: 20054
 // Name: NoSearchResultsScreen
-// Dependencies: [19, 12406, 21, 504, 12394, 20048, 12417, 20032, 12414, 12413, 20053, 20018, 1114, 2]
+// Dependencies: [19, 12406, 21, 504, 12394, 20049, 12417, 20033, 12414, 12413, 20054, 20019, 1114, 2]
 // Exports: default
 
-// Module 20052 (NoSearchResultsScreen)
+// Module 20053 (NoSearchResultsScreen)
 import Fragment from "Fragment" /* 21 */;
 import SmartSearchUtils from "SmartSearchUtils" /* 12394 */;
 import TrackingDefault from "Tracking" /* 12413 */;

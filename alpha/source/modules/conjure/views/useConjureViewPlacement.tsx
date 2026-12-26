@@ -370,12 +370,12 @@ export default function useConjureViewPlacement(install_scope, views) {
               removeAppChannel(key) {
                           let closure_0 = key;
                           return closure_13((appChannels) => {
-                            const f146777 = () => null;
+                            const f146784 = () => null;
                             const obj = {
                               appChannels: appChannels.flatMap((key) => {
                                 let tmp = key;
                                 if (key.key === closure_0) {
-                                  let items = f146780(key);
+                                  let items = f146787(key);
                                   if (items == null) {
                                     items = [];
                                   }
@@ -394,8 +394,8 @@ export default function useConjureViewPlacement(install_scope, views) {
                           let closure_1 = arg1;
                           let closure_2 = arg2;
                           return closure_13((appChannels) => {
-                            const f146778 = (originalName) => {
-                              const obj = { name: f146778 };
+                            const f146785 = (originalName) => {
+                              const obj = { name: f146785 };
                               const merged = Object.assign(originalName);
                               rememberName = undefined;
                               if (rememberName != null) {
@@ -416,7 +416,7 @@ export default function useConjureViewPlacement(install_scope, views) {
                               appChannels: appChannels.flatMap((key) => {
                                 let tmp = key;
                                 if (key.key === closure_0) {
-                                  let items = f146780(key);
+                                  let items = f146787(key);
                                   if (items == null) {
                                     items = [];
                                   }
@@ -434,8 +434,8 @@ export default function useConjureViewPlacement(install_scope, views) {
                           let closure_0 = key;
                           let closure_1 = arg1;
                           return closure_13((appChannels) => {
-                            const f146779 = (arg0) => {
-                              const obj = { view: f146779 };
+                            const f146786 = (arg0) => {
+                              const obj = { view: f146786 };
                               const merged = Object.assign(arg0);
                               return obj;
                             };
@@ -443,7 +443,7 @@ export default function useConjureViewPlacement(install_scope, views) {
                               appChannels: appChannels.flatMap((key) => {
                                 let tmp = key;
                                 if (key.key === closure_0) {
-                                  let items = f146780(key);
+                                  let items = f146787(key);
                                   if (items == null) {
                                     items = [];
                                   }
@@ -462,8 +462,8 @@ export default function useConjureViewPlacement(install_scope, views) {
                           let closure_0 = arg0;
                           let closure_1 = arg1;
                           return closure_13((appChannels) => {
-                            const f146780 = (arg0) => {
-                              const obj = { private: f146780 };
+                            const f146787 = (arg0) => {
+                              const obj = { private: f146787 };
                               const merged = Object.assign(arg0);
                               return obj;
                             };
@@ -471,7 +471,7 @@ export default function useConjureViewPlacement(install_scope, views) {
                               appChannels: appChannels.flatMap((key) => {
                                 let tmp = key;
                                 if (key.key === closure_0) {
-                                  let items = f146780(key);
+                                  let items = f146787(key);
                                   if (items == null) {
                                     items = [];
                                   }

@@ -36,8 +36,8 @@ let closure_12;
 let closure_14;
 let map1;
 let unpackModuleId;
-const f108963 = () => notificationStateForGuild.getNotificationStateForGuild(closure_0);
-const f108964 = () => stateForGuild.getStateForGuild(closure_0);
+const f108970 = () => notificationStateForGuild.getNotificationStateForGuild(closure_0);
+const f108971 = () => stateForGuild.getStateForGuild(closure_0);
 function maybeGetPerkPurchaseablePopoutDCF(arg0, arg1, available) {
   let closure_0;
   function markAsDismissed(AUTO_DISMISS) {
@@ -402,10 +402,10 @@ export default function useGuildPowerupsNotifications(arg0) {
   const items = [GuildPowerupsNotificationStore];
   const items1 = [arg0];
   const obj = require("useStateFromStores");
-  const stateFromStores = obj.useStateFromStores(items, f108963, items1);
+  const stateFromStores = obj.useStateFromStores(items, f108970, items1);
   const items2 = [GuildPowerupsStore];
   const obj2 = require("useStateFromStores");
-  const stateFromStores1 = obj2.useStateFromStores(items2, f108964);
+  const stateFromStores1 = obj2.useStateFromStores(items2, f108971);
   ({ indicator, showUnread } = useGuildPowerupsNotificationIndicator(arg0, stateFromStores1, stateFromStores));
   useGuildPowerupsNotificationIndicator(arg0, stateFromStores1, stateFromStores);
   const tmp6Result = useGuildPowerupsChannelListPopout(arg0, stateFromStores1);
@@ -470,10 +470,10 @@ export function useAutoDismissGuildPowerupsNotifications(guildId) {
   const items1 = [GuildPowerupsNotificationStore];
   const items2 = [guildId];
   const obj2 = require("useStateFromStores");
-  const stateFromStores1 = obj2.useStateFromStores(items1, f108963, items2);
+  const stateFromStores1 = obj2.useStateFromStores(items1, f108970, items2);
   const items3 = [GuildPowerupsStore];
   const obj3 = require("useStateFromStores");
-  const stateFromStores2 = obj3.useStateFromStores(items3, f108964);
+  const stateFromStores2 = obj3.useStateFromStores(items3, f108971);
   ({ indicator, showUnread } = useGuildPowerupsNotificationIndicator(guildId, stateFromStores2, stateFromStores1));
   useGuildPowerupsNotificationIndicator(guildId, stateFromStores2, stateFromStores1);
   let tmp12;

@@ -1,17 +1,17 @@
-// Module ID: 19610
-// Function ID: 19611
+// Module ID: 19611
+// Function ID: 19612
 // Name: ConjureEditorFooter
-// Dependencies: [109, 19, 17, 8038, 21, 1662, 5398, 575, 19611, 5944, 19612, 7992, 1114, 4499, 5945, 8089, 5952, 11146, 15941, 5925, 9016, 19615, 2]
+// Dependencies: [109, 19, 17, 8038, 21, 1662, 5398, 575, 19612, 5944, 19613, 7992, 1114, 4499, 5945, 8089, 5952, 11146, 15941, 5925, 9016, 19616, 2]
 // Exports: default
 
-// Module 19610 (ConjureEditorFooter)
+// Module 19611 (ConjureEditorFooter)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import ButtonConstants from "ButtonConstants" /* 5944 */;
 import LinearGradientDefault from "LinearGradient" /* 5952 */;
 import ConjureConnectionStore from "ConjureConnectionStore" /* 8038 */;
-import ConjureEditorIconButton from "ConjureEditorIconButton" /* 19611 */;
-import useConjureActivityLineDefault from "useConjureActivityLine" /* 19612 */;
+import ConjureEditorIconButton from "ConjureEditorIconButton" /* 19612 */;
+import useConjureActivityLineDefault from "useConjureActivityLine" /* 19613 */;
 import _objectWithoutProperties from "_objectWithoutProperties" /* 109 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -130,7 +130,7 @@ export default function ConjureEditorFooter(projectId) {
   items4[1] = closure_9(tmp20, obj6);
   let tmp16Result6 = null;
   if (null != tmp4) {
-    const obj12 = { IconComponent: projectId(19615).StopIcon, size: "sm", muted: true, onPress: callback, accessibilityLabel: intl4.string(_modDef4499.wiguT0) };
+    const obj12 = { IconComponent: projectId(19616).StopIcon, size: "sm", muted: true, onPress: callback, accessibilityLabel: intl4.string(_modDef4499.wiguT0) };
     const tmp2Result4 = ConjureEditorIconButtonDefault;
     intl4 = tmp6(1114).intl;
     tmp16Result6 = tmp16(tmp2Result4, obj12);

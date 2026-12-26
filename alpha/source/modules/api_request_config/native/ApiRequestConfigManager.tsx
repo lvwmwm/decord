@@ -1,9 +1,9 @@
-// Module ID: 21396
-// Function ID: 21397
+// Module ID: 21397
+// Function ID: 21398
 // Name: ApiRequestConfigManager
 // Dependencies: [17, 502, 1289, 1259, 7785, 1383, 2]
 
-// Module 21396 (ApiRequestConfigManager)
+// Module 21397 (ApiRequestConfigManager)
 import react_native from "react-native" /* 17 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import HTTPUtils from "HTTPUtils" /* 1289 */;

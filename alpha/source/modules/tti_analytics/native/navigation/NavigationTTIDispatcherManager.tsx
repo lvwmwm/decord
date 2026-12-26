@@ -1,9 +1,9 @@
-// Module ID: 21435
-// Function ID: 21436
+// Module ID: 21436
+// Function ID: 21437
 // Name: NavigationTTIDispatcherManager
 // Dependencies: [5250, 6333, 5302, 19438, 12697, 13451, 7785, 2]
 
-// Module 21435 (NavigationTTIDispatcherManager)
+// Module 21436 (NavigationTTIDispatcherManager)
 import NavigationSpanTrackerDefault from "NavigationSpanTracker" /* 12697 */;
 import navigationTTIEnabled from "navigationTTIEnabled" /* 19438 */;
 import ChannelStore from "ChannelStore" /* 5250 */;

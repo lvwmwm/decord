@@ -1,10 +1,10 @@
-// Module ID: 21451
-// Function ID: 21452
+// Module ID: 21452
+// Function ID: 21453
 // Name: ParentalConsentConnectionScreen
-// Dependencies: [5, 32, 19, 17, 8518, 1392, 8519, 21, 5398, 575, 21443, 21442, 13083, 5934, 20833, 17405, 8517, 504, 15790, 21452, 21438, 6116, 1114, 3363, 5834, 17404, 2128, 21446, 12793, 5924, 21453, 14305, 21454, 5925, 2935, 15788, 2]
+// Dependencies: [5, 32, 19, 17, 8518, 1392, 8519, 21, 5398, 575, 21444, 21443, 13083, 5934, 20834, 17405, 8517, 504, 15790, 21453, 21439, 6116, 1114, 3363, 5834, 17404, 2128, 21447, 12793, 5924, 21454, 14305, 21455, 5925, 2935, 15788, 2]
 // Exports: default
 
-// Module 21451 (ParentalConsentConnectionScreen)
+// Module 21452 (ParentalConsentConnectionScreen)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl5 from "intl" /* 1114 */;

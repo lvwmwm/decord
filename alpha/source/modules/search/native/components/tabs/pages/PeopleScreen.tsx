@@ -1,9 +1,9 @@
-// Module ID: 20019
-// Function ID: 20020
+// Module ID: 20020
+// Function ID: 20021
 // Name: PeopleScreen
-// Dependencies: [5, 32, 19, 12426, 12406, 9307, 9306, 21, 12399, 504, 19958, 19952, 8193, 12413, 20020, 20018, 19962, 2]
+// Dependencies: [5, 32, 19, 12426, 12406, 9307, 9306, 21, 12399, 504, 19959, 19953, 8193, 12413, 20021, 20019, 19963, 2]
 
-// Module 20019 (PeopleScreen)
+// Module 20020 (PeopleScreen)
 import Fragment from "Fragment" /* 21 */;
 import TrackingConstants from "TrackingConstants" /* 9306 */;
 import TrackingDefault from "Tracking" /* 12413 */;

@@ -1,10 +1,10 @@
-// Module ID: 21377
-// Function ID: 21378
+// Module ID: 21378
+// Function ID: 21379
 // Name: classifyClipsHardware
 // Dependencies: [6739, 2]
 // Exports: classifyClipsHardware
 
-// Module 21377 (classifyClipsHardware)
+// Module 21378 (classifyClipsHardware)
 import ClipsConstants from "ClipsConstants" /* 6739 */;
 import size from "module_2" /* 2 */;
 

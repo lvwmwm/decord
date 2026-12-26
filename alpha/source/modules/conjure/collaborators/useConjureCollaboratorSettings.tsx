@@ -1,10 +1,10 @@
-// Module ID: 19607
-// Function ID: 19608
+// Module ID: 19608
+// Function ID: 19609
 // Name: useConjureCollaboratorSettings
 // Dependencies: [32, 5, 19, 5305, 5552, 5553, 11073, 7986, 11064, 11140, 11057, 1114, 4499, 2]
 // Exports: default
 
-// Module 19607 (useConjureCollaboratorSettings)
+// Module 19608 (useConjureCollaboratorSettings)
 import ConjureProjectTypes from "ConjureProjectTypes" /* 5553 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
@@ -16,7 +16,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, c1, c5, closure_3, closure_5, closure_6, closure_7, importDefault, map;
 
-const f121262 = (id) => id.id;
+const f121270 = (id) => id.id;
 function existingRoleIds(arr, arr2) {
   if (0 === arr2.length) {
     return arr;
@@ -24,7 +24,7 @@ function existingRoleIds(arr, arr2) {
     const _Set = Set;
     const self = this;
     const self2 = this;
-    new Set(arr2.map(f121262));
+    new Set(arr2.map(f121270));
     let found = arr.filter((item) => set.has(item));
     if (found.length === arr.length) {
       found = arr;
@@ -197,7 +197,7 @@ export default function useConjureCollaboratorSettings(arg0, guildId) {
       const _Set = Set;
       const self = this;
       const self2 = this;
-      set = new Set(arr2.map(f121262));
+      set = new Set(arr2.map(f121270));
       let found = arr.filter((item) => set.has(item));
       if (found.length === selectedRoleIds.length) {
         found = arr;

@@ -1,10 +1,10 @@
-// Module ID: 20571
-// Function ID: 20572
+// Module ID: 20572
+// Function ID: 20573
 // Name: VoicePanelSecondaryPIPContent
-// Dependencies: [19, 5249, 5579, 5250, 5582, 5580, 11197, 21, 5398, 12116, 12127, 504, 5320, 1662, 13547, 11234, 20433, 12849, 12853, 14737, 2]
+// Dependencies: [19, 5249, 5579, 5250, 5582, 5580, 11197, 21, 5398, 12116, 12127, 504, 5320, 1662, 13547, 11234, 20434, 12849, 12853, 14737, 2]
 // Exports: default
 
-// Module 20571 (VoicePanelSecondaryPIPContent)
+// Module 20572 (VoicePanelSecondaryPIPContent)
 import Fragment from "Fragment" /* 21 */;
 import ActivityPanelConstants from "ActivityPanelConstants" /* 5582 */;
 import Constants from "Constants" /* 11197 */;
@@ -28,7 +28,7 @@ const _modDef1662 = tmp(1662);
 const isVoiceEmbeddedActivityDefault = tmp(11234);
 const FrameRenderTargetDefault = tmp(12849);
 const EmbeddedActivityViewDefault = tmp(14737);
-const getActivityContainerPIPStylesSpecDefault = tmp(20433);
+const getActivityContainerPIPStylesSpecDefault = tmp(20434);
 const ActivityPanelModes = ActivityPanelConstants.ActivityPanelModes;
 ({ asLaunched: metroImportAll, FrameLayoutModes: c9, getPipOrientationLockStateForFrame: c10 } = FramesConstants);
 const ActivityLayoutMode = Constants.ActivityLayoutMode;

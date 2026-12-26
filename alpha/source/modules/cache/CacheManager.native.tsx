@@ -1,9 +1,9 @@
-// Module ID: 20699
-// Function ID: 20700
+// Module ID: 20700
+// Function ID: 20701
 // Name: CacheManager
 // Dependencies: [5980, 9956, 3, 1088, 7785, 10014, 18217, 1383, 1091, 2]
 
-// Module 20699 (CacheManager)
+// Module 20700 (CacheManager)
 import LoggerDefault from "Logger" /* 3 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;

@@ -1,17 +1,17 @@
-// Module ID: 20031
-// Function ID: 20032
+// Module ID: 20032
+// Function ID: 20033
 // Name: BaseMessagesScreen
-// Dependencies: [19, 8481, 12406, 9307, 9306, 21, 12413, 504, 12399, 20020, 12396, 20032, 12414, 20033, 12391, 20034, 20035, 20018, 19962, 2]
+// Dependencies: [19, 8481, 12406, 9307, 9306, 21, 12413, 504, 12399, 20021, 12396, 20033, 12414, 20034, 12391, 20035, 20036, 20019, 19963, 2]
 // Exports: default, trackMessageItemPress
 
-// Module 20031 (BaseMessagesScreen)
+// Module 20032 (BaseMessagesScreen)
 import Fragment from "Fragment" /* 21 */;
 import TrackingConstants from "TrackingConstants" /* 9306 */;
 import SearchConstants from "SearchConstants" /* 9307 */;
 import SearchPlatformUtilsDefault from "SearchPlatformUtils" /* 12391 */;
 import SearchUtils from "SearchUtils" /* 12399 */;
 import TrackingDefault from "Tracking" /* 12413 */;
-import SearchHistoricalIndexingHeaderDefault from "SearchHistoricalIndexingHeader" /* 20034 */;
+import SearchHistoricalIndexingHeaderDefault from "SearchHistoricalIndexingHeader" /* 20035 */;
 import react from "react" /* 19 */;
 import SearchMessageStore from "SearchMessageStore" /* 8481 */;
 import SearchQueryStore from "SearchQueryStore" /* 12406 */;

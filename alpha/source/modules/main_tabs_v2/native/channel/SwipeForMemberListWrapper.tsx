@@ -1,10 +1,10 @@
-// Module ID: 19930
-// Function ID: 19931
+// Module ID: 19931
+// Function ID: 19932
 // Name: SwipeForMemberListWrapper
-// Dependencies: [32, 19, 17, 9305, 9286, 1071, 21, 3, 5398, 575, 5785, 12149, 5547, 1662, 5934, 6214, 7573, 5991, 12348, 1109, 18745, 9113, 18756, 14998, 5544, 5543, 5919, 1510, 19441, 13866, 18749, 18754, 18751, 7189, 19931, 13451, 19434, 10819, 7826, 19932, 14255, 2]
+// Dependencies: [32, 19, 17, 9305, 9286, 1071, 21, 3, 5398, 575, 5785, 12149, 5547, 1662, 5934, 6214, 7573, 5991, 12348, 1109, 18745, 9113, 18756, 14998, 5544, 5543, 5919, 1510, 19441, 13866, 18749, 18754, 18751, 7189, 19932, 13451, 19434, 10819, 7826, 19933, 14255, 2]
 // Exports: default
 
-// Module 19930 (SwipeForMemberListWrapper)
+// Module 19931 (SwipeForMemberListWrapper)
 import LoggerDefault from "Logger" /* 3 */;
 import nativeDefault from "native" /* 575 */;
 import ComponentDispatchUtils from "ComponentDispatchUtils" /* 1109 */;

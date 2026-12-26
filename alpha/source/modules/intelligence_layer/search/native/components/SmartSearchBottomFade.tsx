@@ -1,9 +1,9 @@
-// Module ID: 20014
-// Function ID: 20015
+// Module ID: 20015
+// Function ID: 20016
 // Name: SmartSearchBottomFade
-// Dependencies: [19, 1071, 21, 5398, 20015, 671, 5952, 2]
+// Dependencies: [19, 1071, 21, 5398, 20016, 671, 5952, 2]
 
-// Module 20014 (SmartSearchBottomFade)
+// Module 20015 (SmartSearchBottomFade)
 import Fragment from "Fragment" /* 21 */;
 import _modDef671 from "module_671" /* 671 */;
 import Constants from "Constants" /* 1071 */;
@@ -24,7 +24,7 @@ let closure_7 = createStyles.createStyles((height) => {
 const memoResult = react.memo(function SmartSearchBottomFade(height) {
   let searchHostSurfaceColor;
   const tmp = closure_7(height.height);
-  let obj = searchHostSurfaceColor(20015);
+  let obj = searchHostSurfaceColor(20016);
   searchHostSurfaceColor = obj.useSearchHostSurfaceColor();
   let items = [searchHostSurfaceColor];
   const memo = react.useMemo(() => {

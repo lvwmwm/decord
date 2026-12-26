@@ -1,10 +1,10 @@
-// Module ID: 21182
-// Function ID: 21183
+// Module ID: 21183
+// Function ID: 21184
 // Name: GuildSettingsModalCommunity
 // Dependencies: [19, 5250, 5329, 5330, 5340, 1392, 9448, 19385, 1071, 21, 5398, 575, 5916, 1509, 504, 9447, 1114, 8095, 7050, 6022, 5834, 9374, 2128, 8422, 5924, 7113, 7022, 2]
 // Exports: default
 
-// Module 21182 (GuildSettingsModalCommunity)
+// Module 21183 (GuildSettingsModalCommunity)
 import nativeDefault from "native" /* 575 */;
 import intl15 from "intl" /* 1114 */;
 import asyncRequire from "asyncRequire" /* 2128 */;

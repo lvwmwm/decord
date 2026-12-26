@@ -1,9 +1,9 @@
-// Module ID: 20872
-// Function ID: 20873
+// Module ID: 20873
+// Function ID: 20874
 // Name: ThreadManager
 // Dependencies: [502, 5250, 7785, 504, 572, 9319, 2]
 
-// Module 20872 (ThreadManager)
+// Module 20873 (ThreadManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import ForumActionCreatorsDefault from "ForumActionCreators" /* 9319 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

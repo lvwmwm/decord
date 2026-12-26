@@ -1,9 +1,9 @@
-// Module ID: 20803
-// Function ID: 20804
+// Module ID: 20804
+// Function ID: 20805
 // Name: useGameOrganizationInviteFetch
 // Dependencies: [5, 12013, 12014, 1071, 504, 1088, 12640, 12641, 2]
 
-// Module 20803 (useGameOrganizationInviteFetch)
+// Module 20804 (useGameOrganizationInviteFetch)
 import Constants from "Constants" /* 1071 */;
 import DurationsDefault from "Durations" /* 1088 */;
 import GameOrganizationInviteConstants from "GameOrganizationInviteConstants" /* 12014 */;

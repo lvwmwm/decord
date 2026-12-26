@@ -1,14 +1,14 @@
-// Module ID: 20345
-// Function ID: 20346
+// Module ID: 20346
+// Function ID: 20347
 // Name: BundleAbstractUI
-// Dependencies: [19, 21, 20346, 20347, 20348, 7122, 6121, 2]
+// Dependencies: [19, 21, 20347, 20348, 20349, 7122, 6121, 2]
 
-// Module 20345 (BundleAbstractUI)
+// Module 20346 (BundleAbstractUI)
 import Fragment from "Fragment" /* 21 */;
 import react_native from "react-native" /* 7122 */;
-import _modDef20346 from "module_20346" /* 20346 */;
 import _modDef20347 from "module_20347" /* 20347 */;
 import _modDef20348 from "module_20348" /* 20348 */;
+import _modDef20349 from "module_20349" /* 20349 */;
 import react from "react" /* 19 */;
 import size_mod from "module_2" /* 2 */;
 
@@ -41,13 +41,13 @@ class BundleAbstractUI {
 }
 const jsx = Fragment.jsx;
 let obj = { 1: null, 2: null, 3: null };
-let obj2 = { uri: _modDef20346 };
+let obj2 = { uri: _modDef20347 };
 obj[1] = obj2;
-let obj3 = { uri: _modDef20347 };
+let obj3 = { uri: _modDef20348 };
 obj[2] = obj3;
-obj[3] = { uri: _modDef20348 };
+obj[3] = { uri: _modDef20349 };
 BundleAbstractUI.asset = { kind: "illustration", width: 288, height: 162 };
-({ uri: _modDef20348 });
+({ uri: _modDef20349 });
 let size = size_mod;
 const result = size.fileFinishedImporting("design/components/mana-assets/native/generated/BundleAbstractUI.native.tsx");
 

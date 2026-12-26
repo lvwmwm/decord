@@ -1,10 +1,10 @@
-// Module ID: 21358
-// Function ID: 21359
+// Module ID: 21359
+// Function ID: 21360
 // Name: GuildRoleSubscriptionTierTemplateBasicInfo
 // Dependencies: [19, 17, 21, 5398, 575, 6121, 5925, 17852, 5939, 1114, 2]
 // Exports: GuildRoleSubscriptionTierTemplateBasicInfo
 
-// Module 21358 (GuildRoleSubscriptionTierTemplateBasicInfo)
+// Module 21359 (GuildRoleSubscriptionTierTemplateBasicInfo)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import intl2 from "intl" /* 1114 */;

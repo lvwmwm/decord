@@ -1,9 +1,9 @@
-// Module ID: 20816
-// Function ID: 20817
+// Module ID: 20817
+// Function ID: 20818
 // Name: NewUserManager
 // Dependencies: [5, 7489, 7641, 1392, 5979, 14156, 1071, 14210, 15739, 14126, 14155, 1091, 10926, 572, 7785, 14133, 14243, 2]
 
-// Module 20816 (NewUserManager)
+// Module 20817 (NewUserManager)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import Constants from "Constants" /* 1071 */;
 import ConstantsIOS from "ConstantsIOS" /* 1091 */;

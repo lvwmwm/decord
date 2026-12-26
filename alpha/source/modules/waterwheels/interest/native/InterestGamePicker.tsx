@@ -158,8 +158,8 @@ export default function InterestGamePicker(catalog) {
   let tmp95;
   let tmp96;
   let tmp97;
-  const f112352 = (item, index) => item !== first4[index];
-  const f112377 = (arr, index) => {
+  const f112359 = (item, index) => item !== first4[index];
+  const f112384 = (arr, index) => {
     let items;
     let onPress;
     let radius;
@@ -635,8 +635,8 @@ export default function InterestGamePicker(catalog) {
     let tmp71 = memo6.length > 0;
     const tmp70 = tmpResult[1];
     if (tmp71) {
-      tmp71 = memo6.length !== first4.length || memo6.some(f112352);
-      memo6.length !== first4.length || memo6.some(f112352);
+      tmp71 = memo6.length !== first4.length || memo6.some(f112359);
+      memo6.length !== first4.length || memo6.some(f112359);
     }
     if (tmp71) {
       tmp70(memo6);
@@ -1261,7 +1261,7 @@ export default function InterestGamePicker(catalog) {
     items42[2] = tmp115Result4;
     let tmp117Result6 = !tmp58 && !tmp63 && memo3.length > 0 && roundToNearestPixel2Result > 0;
     if (tmp117Result6) {
-      const obj41 = { games: memo3, columns: bound, sidePadding: result1, tileWidth: roundToNearestPixel2Result, columnGap: sum, radius: roundToNearestPixelResult, gridStyle: items45, onRevealedChange: setGridRevealed, children: roundToNearestPixel2Result > 0 && memo5.map(f112377) };
+      const obj41 = { games: memo3, columns: bound, sidePadding: result1, tileWidth: roundToNearestPixel2Result, columnGap: sum, radius: roundToNearestPixelResult, gridStyle: items45, onRevealedChange: setGridRevealed, children: roundToNearestPixel2Result > 0 && memo5.map(f112384) };
       items45 = [tmp11.grid, ];
       const obj42 = { paddingHorizontal: result1 };
       items45[1] = obj42;
@@ -1271,7 +1271,7 @@ export default function InterestGamePicker(catalog) {
         setGridRevealed = tmp6ResultResult.setGridRevealed;
       }
       let str = "browse";
-      roundToNearestPixel2Result > 0 && memo5.map(f112377);
+      roundToNearestPixel2Result > 0 && memo5.map(f112384);
       if (tmp49) {
         str = "search";
       }

@@ -1,10 +1,10 @@
-// Module ID: 20218
-// Function ID: 20219
+// Module ID: 20219
+// Function ID: 20220
 // Name: ContextMenuCommandItem
 // Dependencies: [19, 17, 21, 5398, 575, 7022, 12, 1114, 13689, 6121, 2126, 6132, 2]
 // Exports: ContextMenuCommandAppItem, ContextMenuCommandEmptyItem, ContextMenuCommandLoadingItem, default
 
-// Module 20218 (ContextMenuCommandItem)
+// Module 20219 (ContextMenuCommandItem)
 import _modDef12 from "module_12" /* 12 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

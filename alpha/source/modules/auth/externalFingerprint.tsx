@@ -1,10 +1,10 @@
-// Module ID: 21477
-// Function ID: 21478
+// Module ID: 21478
+// Function ID: 21479
 // Name: externalFingerprint
 // Dependencies: [502, 6043, 572, 2]
 // Exports: default
 
-// Module 21477 (externalFingerprint)
+// Module 21478 (externalFingerprint)
 import DispatcherDefault from "Dispatcher" /* 572 */;
 import _mod6043 from "module_6043" /* 6043 */;
 import AuthenticationStore from "AuthenticationStore" /* 502 */;

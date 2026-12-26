@@ -1,18 +1,18 @@
-// Module ID: 21335
-// Function ID: 21336
+// Module ID: 21336
+// Function ID: 21337
 // Name: AllChannelsSwitch
-// Dependencies: [19, 17, 17849, 21, 7111, 7114, 7022, 21336, 1114, 21337, 2]
+// Dependencies: [19, 17, 17849, 21, 7111, 7114, 7022, 21337, 1114, 21338, 2]
 // Exports: default
 
-// Module 21335 (AllChannelsSwitch)
+// Module 21336 (AllChannelsSwitch)
 import react_native from "react-native" /* 17 */;
 import intl3 from "intl" /* 1114 */;
 import TableRow from "TableRow" /* 7022 */;
 import TableRadioGroup2 from "TableRadioGroup" /* 7111 */;
 import TableRadioRow3 from "TableRadioRow" /* 7114 */;
 import GuildRoleSubscriptionEditStore from "GuildRoleSubscriptionEditStore" /* 17849 */;
-import AssetRegistryDefault from "AssetRegistry" /* 21336 */;
-import AssetRegistryDefault2 from "AssetRegistry" /* 21337 */;
+import AssetRegistryDefault from "AssetRegistry" /* 21337 */;
+import AssetRegistryDefault2 from "AssetRegistry" /* 21338 */;
 import react from "react" /* 19 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;

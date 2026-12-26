@@ -1,16 +1,16 @@
-// Module ID: 21139
-// Function ID: 21140
+// Module ID: 21140
+// Function ID: 21141
 // Name: LinkableGameOrganizationList
-// Dependencies: [19, 17, 21, 5398, 575, 1114, 2769, 21140, 5432, 7024, 5924, 12678, 5925, 6979, 21141, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 1114, 2769, 21141, 5432, 7024, 5924, 12678, 5925, 6979, 21142, 2]
 // Exports: default
 
-// Module 21139 (LinkableGameOrganizationList)
+// Module 21140 (LinkableGameOrganizationList)
 import nativeDefault from "native" /* 575 */;
 import react_native from "react-native" /* 5432 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import GameOrganizationIconDefault from "GameOrganizationIcon" /* 12678 */;
-import getGameOrganizationNotLinkableReasonDefault from "getGameOrganizationNotLinkableReason" /* 21140 */;
-import sortGameOrganizationsByLinkabilityDefault from "sortGameOrganizationsByLinkability" /* 21141 */;
+import getGameOrganizationNotLinkableReasonDefault from "getGameOrganizationNotLinkableReason" /* 21141 */;
+import sortGameOrganizationsByLinkabilityDefault from "sortGameOrganizationsByLinkability" /* 21142 */;
 import react from "react" /* 19 */;
 import react_native2 from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;

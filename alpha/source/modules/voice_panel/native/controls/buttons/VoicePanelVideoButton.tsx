@@ -1,10 +1,10 @@
-// Module ID: 20596
-// Function ID: 20597
+// Module ID: 20597
+// Function ID: 20598
 // Name: VoicePanelVideoButton
-// Dependencies: [19, 17, 21, 12116, 20589, 19228, 20590, 1114, 15166, 5501, 11403, 16317, 2]
+// Dependencies: [19, 17, 21, 12116, 20590, 19228, 20591, 1114, 15166, 5501, 11403, 16317, 2]
 // Exports: default
 
-// Module 20596 (VoicePanelVideoButton)
+// Module 20597 (VoicePanelVideoButton)
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
 import CameraRive2 from "CameraRive" /* 5501 */;
@@ -42,7 +42,7 @@ export default function VideoButton(arg0) {
   let color;
   ({ props, wrapperSpecs } = arg0);
   const channelId = react.useContext(color(12116)).channelId;
-  const obj2 = isVideoEnabled(20589);
+  const obj2 = isVideoEnabled(20590);
   const voicePanelButtonStyles = obj2.useVoicePanelButtonStyles(wrapperSpecs);
   const tmp5 = color(19228)(channelId, "VoicePanelVideoButton");
   isVideoEnabled = tmp5.isVideoEnabled;
@@ -63,7 +63,7 @@ export default function VideoButton(arg0) {
   const items = [color, isVideoEnabled];
   let memo = obj.useMemo(() => <VideoButtonRive isVideoEnabled={isVideoEnabled} color={color} />, items);
   let tmp9 = !videoBlocked;
-  tmp(20590);
+  tmp(20591);
   if (!videoBlocked) {
     tmp9 = !videoSupported;
   }

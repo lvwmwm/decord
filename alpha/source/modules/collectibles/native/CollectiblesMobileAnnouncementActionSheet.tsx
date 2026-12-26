@@ -1,10 +1,10 @@
-// Module ID: 20311
-// Function ID: 20312
+// Module ID: 20312
+// Function ID: 20313
 // Name: CollectiblesMobileAnnouncementActionSheet
-// Dependencies: [19, 17, 1073, 7819, 5245, 21, 5398, 575, 1503, 7161, 1637, 1662, 6121, 20312, 5925, 8523, 7861, 7818, 20313, 1114, 14182, 14170, 20314, 5939, 2]
+// Dependencies: [19, 17, 1073, 7819, 5245, 21, 5398, 575, 1503, 7161, 1637, 1662, 6121, 20313, 5925, 8523, 7861, 7818, 20314, 1114, 14182, 14170, 20315, 5939, 2]
 // Exports: default
 
-// Module 20311 (CollectiblesMobileAnnouncementActionSheet)
+// Module 20312 (CollectiblesMobileAnnouncementActionSheet)
 import nativeDefault from "native" /* 575 */;
 import CollectiblesShopConstants from "CollectiblesShopConstants" /* 1073 */;
 import useWindowDimensionsDefault from "useWindowDimensions" /* 1503 */;
@@ -17,8 +17,8 @@ import BottomSheetModal from "BottomSheetModal" /* 7161 */;
 import ActionSheetConstants from "ActionSheetConstants" /* 7819 */;
 import AnalyticsLocationDefault from "AnalyticsLocation" /* 7861 */;
 import CollectiblesActionCreators from "CollectiblesActionCreators" /* 8523 */;
-import _modDef20312 from "module_20312" /* 20312 */;
 import _modDef20313 from "module_20313" /* 20313 */;
+import _modDef20314 from "module_20314" /* 20314 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import Fragment from "Fragment" /* 21 */;
@@ -85,7 +85,7 @@ function CatEarsBackdrop() {
   items3[1] = rect;
   const View = tmp2(1662).View;
   obj5 = { source: obj6, style: tmp.mascotImage, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
-  obj6 = { uri: _modDef20312 };
+  obj6 = { uri: _modDef20313 };
   tmp2Result = FastImageDefault;
   return metroImportAll(View, obj3);
 }
@@ -169,7 +169,7 @@ export default function CollectiblesMobileAnnouncementActionSheet(markAsDismisse
   obj2 = { style: tmp.container, children: items3 };
   const BottomSheet = markAsDismissed(7818).BottomSheet;
   const obj3 = { source: obj4, style: tmp.framePreviewImage, accessibilityElementsHidden: true, importantForAccessibility: "no-hide-descendants" };
-  obj4 = { uri: _modDef20313 };
+  obj4 = { uri: _modDef20314 };
   const tmp7 = FastImageDefault;
   items3 = [closure_8(tmp7, obj3), , , ];
   const obj5 = { variant: "heading-xl/semibold", color: "text-strong", accessibilityRole: "header", style: tmp.headerText, children: intl.string(markAsDismissed(1114).t.vRCvqo) };
@@ -183,7 +183,7 @@ export default function CollectiblesMobileAnnouncementActionSheet(markAsDismisse
   const obj8 = { icon: closure_8(markAsDismissed(14170).HeartIllocon, { size: 32 }), text: intl3.string(markAsDismissed(1114).t.MkVbBY) };
   intl3 = markAsDismissed(1114).intl;
   items4[1] = closure_8(FeatureRow, obj8);
-  const obj9 = { icon: closure_8(markAsDismissed(20314).ShopIllocon, { size: 32 }), text: intl4.string(markAsDismissed(1114).t["/4bQuG"]) };
+  const obj9 = { icon: closure_8(markAsDismissed(20315).ShopIllocon, { size: 32 }), text: intl4.string(markAsDismissed(1114).t["/4bQuG"]) };
   intl4 = markAsDismissed(1114).intl;
   items4[2] = closure_8(FeatureRow, obj9);
   items3[2] = closure_9(closure_4, obj6);

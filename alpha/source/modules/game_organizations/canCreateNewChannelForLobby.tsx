@@ -1,12 +1,12 @@
-// Module ID: 21148
-// Function ID: 21149
+// Module ID: 21149
+// Function ID: 21150
 // Name: canCreateNewChannelForLobby
-// Dependencies: [32, 21130, 5256, 2]
+// Dependencies: [32, 21131, 5256, 2]
 // Exports: default
 
-// Module 21148 (canCreateNewChannelForLobby)
+// Module 21149 (canCreateNewChannelForLobby)
 import ChannelConstants from "ChannelConstants" /* 5256 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21130 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21131 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import size from "module_2" /* 2 */;
 

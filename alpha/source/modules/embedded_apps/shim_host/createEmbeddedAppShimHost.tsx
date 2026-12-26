@@ -1,12 +1,12 @@
-// Module ID: 20735
-// Function ID: 20736
+// Module ID: 20736
+// Function ID: 20737
 // Name: createEmbeddedAppShimHost
-// Dependencies: [20736, 12, 20730, 2]
+// Dependencies: [20737, 12, 20731, 2]
 // Exports: createEmbeddedAppShimHost
 
-// Module 20735 (createEmbeddedAppShimHost)
+// Module 20736 (createEmbeddedAppShimHost)
 import _mod12 from "module_12" /* 12 */;
-import protocol from "protocol" /* 20730 */;
+import protocol from "protocol" /* 20731 */;
 import size from "module_2" /* 2 */;
 
 const require = globalThis.__r;

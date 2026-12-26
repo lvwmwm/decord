@@ -27,7 +27,7 @@ let closure_4;
 function initializeNetworkInformation() {
   return obj(...arguments);
 }
-const f93223 = (arg0) => {
+const f93228 = (arg0) => {
   let obj2;
   nativeStats = arg0;
   if (null == closure_1_11) {
@@ -100,7 +100,7 @@ function receiveNetworkInfoformation(arg0) {
   const SystemResourceManager = React3.SystemResourceManager;
   const getNetworkUsage = SystemResourceManager.getNetworkUsage;
   if (getNetworkUsage != null) {
-    const networkUsage = getNetworkUsage(f93223);
+    const networkUsage = getNetworkUsage(f93228);
   }
 }
 function updateNetworkUsage() {
@@ -108,7 +108,7 @@ function updateNetworkUsage() {
   const SystemResourceManager = React3.SystemResourceManager;
   const getNetworkUsage = SystemResourceManager.getNetworkUsage;
   if (getNetworkUsage != null) {
-    const networkUsage = getNetworkUsage(f93223);
+    const networkUsage = getNetworkUsage(f93228);
   }
 }
 ({ NativeModules: closure_4, AppState } = react_native);

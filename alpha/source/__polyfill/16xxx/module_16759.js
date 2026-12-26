@@ -7,7 +7,7 @@ import _mod16728 from "module_16728" /* 16728 */;
 import _mod16760 from "module_16760" /* 16760 */;
 import getOwnPropertyDescriptor from "module_16727" /* 16727 */;
 
-const f69604 = () => {
+const f69605 = () => {
   const obj = {
     get() {
       return 7;
@@ -15,6 +15,6 @@ const f69604 = () => {
   };
   return 7 !== Object.defineProperty(_mod16760("div"), "a", obj).a;
 };
-!getOwnPropertyDescriptor && !_mod16728(f69604);
+!getOwnPropertyDescriptor && !_mod16728(f69605);
 
-export default !getOwnPropertyDescriptor && !_mod16728(f69604);
+export default !getOwnPropertyDescriptor && !_mod16728(f69605);

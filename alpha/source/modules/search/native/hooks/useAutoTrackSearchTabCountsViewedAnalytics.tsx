@@ -1,10 +1,10 @@
-// Module ID: 20059
-// Function ID: 20060
+// Module ID: 20060
+// Function ID: 20061
 // Name: useAutoTrackSearchTabCountsViewedAnalytics
 // Dependencies: [19, 9307, 12413, 2]
 // Exports: useAutoTrackSearchTabCountsViewedAnalytics
 
-// Module 20059 (useAutoTrackSearchTabCountsViewedAnalytics)
+// Module 20060 (useAutoTrackSearchTabCountsViewedAnalytics)
 import SearchConstants from "SearchConstants" /* 9307 */;
 import TrackingDefault from "Tracking" /* 12413 */;
 import react from "react" /* 19 */;

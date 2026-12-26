@@ -1,15 +1,15 @@
-// Module ID: 20284
-// Function ID: 20285
+// Module ID: 20285
+// Function ID: 20286
 // Name: Alerts
-// Dependencies: [19, 17, 5399, 16194, 16824, 12385, 21, 20285, 20286, 20290, 5398, 575, 504, 1662, 5431, 5951, 1715, 5936, 5942, 5833, 5919, 5904, 6868, 5852, 558, 20291, 2]
+// Dependencies: [19, 17, 5399, 16194, 16824, 12385, 21, 20286, 20287, 20291, 5398, 575, 504, 1662, 5431, 5951, 1715, 5936, 5942, 5833, 5919, 5904, 6868, 5852, 558, 20292, 2]
 
-// Module 20284 (Alerts)
+// Module 20285 (Alerts)
 import shallowEqualDefault from "shallowEqual" /* 558 */;
 import nativeDefault from "native" /* 575 */;
 import native from "native" /* 5431 */;
 import actions_AlertActionCreatorsDefault from "actions/AlertActionCreators" /* 5833 */;
 import OverlayViewDefault from "OverlayView" /* 5852 */;
-import ModalRegistryDefault from "ModalRegistry" /* 20285 */;
+import ModalRegistryDefault from "ModalRegistry" /* 20286 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
 import AccessibilityStore from "AccessibilityStore" /* 5399 */;
@@ -300,7 +300,7 @@ function renderAlertItem(arg0, item, transitionState, cleanUp) {
   const obj = { item, transitionState, cleanUp };
   return unpackModuleId(AlertWrapper, obj, arg0);
 }
-let closure_23 = Object.freeze({ renderAlert: "layout", renderKey: "fileBytes", props: "rejectWithError" });
+let closure_23 = Object.freeze({ renderAlert: "fileBytes", renderKey: "AnalyticEvents", props: "AnalyticEvents" });
 const memoResult = react.memo(function Alerts() {
   let alertDismissable;
   let ref;
@@ -337,7 +337,7 @@ const memoResult = react.memo(function Alerts() {
           return <component />;
         };
       } else {
-        return { renderAlert: "layout", renderKey: "fileBytes", props: "rejectWithError" };
+        return { renderAlert: "fileBytes", renderKey: "AnalyticEvents", props: "AnalyticEvents" };
       }
     }
   });

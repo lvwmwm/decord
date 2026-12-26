@@ -1,7 +1,7 @@
 // Module ID: 18740
 // Function ID: 18741
 // Name: MainTabs
-// Dependencies: [19, 17, 21, 5398, 575, 5539, 9303, 12491, 5916, 5431, 10819, 18741, 20075, 2]
+// Dependencies: [19, 17, 21, 5398, 575, 5539, 9303, 12491, 5916, 5431, 10819, 18741, 20076, 2]
 
 // Module 18740 (MainTabs)
 import nativeDefault from "native" /* 575 */;
@@ -85,7 +85,7 @@ const memoResult = react.memo(function MainTabs() {
   items6 = [metroRequire(ThemeContextProvider, obj4), ];
   let tmp12Result2 = null;
   if (null != styles.container) {
-    tmp12Result2 = tmp12(tmp(20075), {});
+    tmp12Result2 = tmp12(tmp(20076), {});
   }
   items6[1] = tmp12Result2;
   return metroRequire(React3, obj3);

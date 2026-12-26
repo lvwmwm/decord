@@ -1,10 +1,10 @@
-// Module ID: 21311
-// Function ID: 21312
+// Module ID: 21312
+// Function ID: 21313
 // Name: GuildSettingsRoleSubscriptionTiers
-// Dependencies: [32, 19, 17, 9448, 5262, 5324, 17827, 1071, 21, 5398, 575, 5834, 21312, 2128, 1114, 6193, 17852, 5925, 563, 17848, 7022, 6121, 11963, 1637, 1509, 17835, 21302, 15811, 17834, 12, 7050, 21314, 21315, 38, 7113, 12432, 21310, 2]
+// Dependencies: [32, 19, 17, 9448, 5262, 5324, 17827, 1071, 21, 5398, 575, 5834, 21313, 2128, 1114, 6193, 17852, 5925, 563, 17848, 7022, 6121, 11963, 1637, 1509, 17835, 21303, 15811, 17834, 12, 7050, 21315, 21316, 38, 7113, 12432, 21311, 2]
 // Exports: default
 
-// Module 21311 (GuildSettingsRoleSubscriptionTiers)
+// Module 21312 (GuildSettingsRoleSubscriptionTiers)
 import _mod12 from "module_12" /* 12 */;
 import nativeDefault from "native" /* 575 */;
 import intl4 from "intl" /* 1114 */;
@@ -14,9 +14,9 @@ import Text_Text from "Text/Text" /* 5925 */;
 import FastImageDefault from "FastImage" /* 6121 */;
 import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17827 */;
 import GuildRoleSubscriptionListingEditStateUtilsAll from "GuildRoleSubscriptionListingEditStateUtils" /* 17848 */;
-import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 21310 */;
-import GuildRoleSettingsActionCreatorsAll from "GuildRoleSettingsActionCreators" /* 21314 */;
-import GuildRoleSubscriptionsActionCreatorExtrasAll from "GuildRoleSubscriptionsActionCreatorExtras" /* 21315 */;
+import GuildSettingsRoleSubscriptionContainerDefault from "GuildSettingsRoleSubscriptionContainer" /* 21311 */;
+import GuildRoleSettingsActionCreatorsAll from "GuildRoleSettingsActionCreators" /* 21315 */;
+import GuildRoleSubscriptionsActionCreatorExtrasAll from "GuildRoleSubscriptionsActionCreatorExtras" /* 21316 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import react_native from "react-native" /* 17 */;
@@ -145,7 +145,7 @@ function EditListingButton(editStateId) {
     onLongPress() {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { editStateId, guildId: importDefault, groupListingId: importAll };
-      obj.openLazy(asyncRequire(21312, dependencyMap.paths), "TierArchiveOrDelete", obj2);
+      obj.openLazy(asyncRequire(21313, dependencyMap.paths), "TierArchiveOrDelete", obj2);
     }
   };
   let tmp11Result = tmp5;

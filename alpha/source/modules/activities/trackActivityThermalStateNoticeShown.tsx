@@ -1,10 +1,10 @@
-// Module ID: 20463
-// Function ID: 20464
+// Module ID: 20464
+// Function ID: 20465
 // Name: trackActivityThermalStateNoticeShown
 // Dependencies: [5250, 5594, 5249, 1071, 5320, 1259, 2]
 // Exports: trackActivityThermalStateNoticeShown
 
-// Module 20463 (trackActivityThermalStateNoticeShown)
+// Module 20464 (trackActivityThermalStateNoticeShown)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
 import embeddedActivityLocationUtils from "embeddedActivityLocationUtils" /* 5320 */;

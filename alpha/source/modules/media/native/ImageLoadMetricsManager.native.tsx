@@ -1,13 +1,13 @@
-// Module ID: 20789
-// Function ID: 20790
+// Module ID: 20790
+// Function ID: 20791
 // Name: ImageLoadMetricsManager
-// Dependencies: [17, 1249, 1196, 5739, 1071, 20790, 1456, 7785, 20791, 1259, 2]
+// Dependencies: [17, 1249, 1196, 5739, 1071, 20791, 1456, 7785, 20792, 1259, 2]
 
-// Module 20789 (ImageLoadMetricsManager)
+// Module 20790 (ImageLoadMetricsManager)
 import Constants from "Constants" /* 1071 */;
 import AnalyticsUtilsDefault from "AnalyticsUtils" /* 1259 */;
-import react_nativeDefault from "react-native" /* 20790 */;
-import buildImageLoadMetricProperties from "buildImageLoadMetricProperties" /* 20791 */;
+import react_nativeDefault from "react-native" /* 20791 */;
+import buildImageLoadMetricProperties from "buildImageLoadMetricProperties" /* 20792 */;
 import react_native from "react-native" /* 17 */;
 import ApexExperimentStore from "ApexExperimentStore" /* 1249 */;
 import UnsyncedUserSettingsStore from "UnsyncedUserSettingsStore" /* 1196 */;

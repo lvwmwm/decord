@@ -1,10 +1,10 @@
-// Module ID: 20960
-// Function ID: 20961
+// Module ID: 20961
+// Function ID: 20962
 // Name: GuildSettingsModalAuditLogFilter
-// Dependencies: [32, 19, 17, 1392, 20956, 1071, 21, 5398, 575, 1114, 5598, 20958, 5432, 10921, 7115, 1637, 1509, 6797, 20961, 1189, 14945, 20962, 7114, 7586, 11994, 7792, 7575, 2]
+// Dependencies: [32, 19, 17, 1392, 20957, 1071, 21, 5398, 575, 1114, 5598, 20959, 5432, 10921, 7115, 1637, 1509, 6797, 20962, 1189, 14945, 20963, 7114, 7586, 11994, 7792, 7575, 2]
 // Exports: createAuditLogFilterActionData, createAuditLogFilterUserData, default
 
-// Module 20960 (GuildSettingsModalAuditLogFilter)
+// Module 20961 (GuildSettingsModalAuditLogFilter)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,12 +13,12 @@ import react_native2 from "react-native" /* 5432 */;
 import UserUtilsDefault from "UserUtils" /* 5598 */;
 import FormRadio from "FormRadio" /* 7115 */;
 import DetailedGuildIdentityUserRowDefault from "DetailedGuildIdentityUserRow" /* 10921 */;
-import AuditLogUtils from "AuditLogUtils" /* 20958 */;
-import AuditLogActionCreators from "AuditLogActionCreators" /* 20961 */;
+import AuditLogUtils from "AuditLogUtils" /* 20959 */;
+import AuditLogActionCreators from "AuditLogActionCreators" /* 20962 */;
 import _slicedToArray_mod from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
 import UserStore from "UserStore" /* 1392 */;
-import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20956 */;
+import GuildSettingsAuditLogStore from "GuildSettingsAuditLogStore" /* 20957 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;
 import size from "module_2" /* 2 */;

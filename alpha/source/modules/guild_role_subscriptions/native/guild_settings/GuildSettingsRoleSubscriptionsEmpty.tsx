@@ -1,15 +1,15 @@
-// Module ID: 21230
-// Function ID: 21231
+// Module ID: 21231
+// Function ID: 21232
 // Name: GuildSettingsRoleSubscriptionsEmpty
-// Dependencies: [19, 5262, 1071, 1368, 21, 1509, 21231, 21232, 21233, 504, 2]
+// Dependencies: [19, 5262, 1071, 1368, 21, 1509, 21232, 21233, 21234, 504, 2]
 // Exports: default
 
-// Module 21230 (GuildSettingsRoleSubscriptionsEmpty)
+// Module 21231 (GuildSettingsRoleSubscriptionsEmpty)
 import Fragment from "Fragment" /* 21 */;
 import ApplicationConstants from "ApplicationConstants" /* 1368 */;
 import useNavigation from "useNavigation" /* 1509 */;
-import useGuildApplicationDefault from "useGuildApplication" /* 21231 */;
-import PlaceholderDefault from "Placeholder" /* 21232 */;
+import useGuildApplicationDefault from "useGuildApplication" /* 21232 */;
+import PlaceholderDefault from "Placeholder" /* 21233 */;
 import react from "react" /* 19 */;
 import GuildStore from "GuildStore" /* 5262 */;
 import Constants from "Constants" /* 1071 */;
@@ -24,14 +24,14 @@ function GuildSettingsRoleSubscriptionsEmptyContent(guild) {
   const str = obj.useNavigation();
   const tmp3 = useGuildApplicationDefault(guild.id, ApplicationTypes.GUILD_ROLE_SUBSCRIPTIONS);
   if (tmp3.loading) {
-    tmp7 = jsx(tmp2(21232), {});
+    tmp7 = jsx(tmp2(21233), {});
   } else {
     const features = guild.features;
     const tmp5 = constants;
     if (!features.has(constants.CREATOR_MONETIZABLE)) {
       const features2 = guild.features;
       if (!features2.has(tmp5.CREATOR_MONETIZABLE_PROVISIONAL)) {
-        tmp7 = jsx(tmp2(21233), { guild });
+        tmp7 = jsx(tmp2(21234), { guild });
       }
     }
     if (null == tmp4) {

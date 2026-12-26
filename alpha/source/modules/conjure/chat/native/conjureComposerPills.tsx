@@ -1,10 +1,10 @@
-// Module ID: 19829
-// Function ID: 19830
+// Module ID: 19830
+// Function ID: 19831
 // Name: conjureComposerPills
-// Dependencies: [32, 17, 1392, 11185, 11189, 5598, 19598, 1114, 4499, 12932, 2]
+// Dependencies: [32, 17, 1392, 11185, 11189, 5598, 19599, 1114, 4499, 12932, 2]
 // Exports: conjureFilePillIcon, conjurePillNodes, conjurePillText, conjureUserPillLabel, decodeConjurePills, encodeConjurePills
 
-// Module 19829 (conjureComposerPills)
+// Module 19830 (conjureComposerPills)
 import react_native from "react-native" /* 17 */;
 import intl2 from "intl" /* 1114 */;
 import _modDef4499 from "module_4499" /* 4499 */;
@@ -67,7 +67,7 @@ export function conjureUserPillLabel(id) {
 export function decodeConjurePills(draft) {
   map = new Map();
   let obj = {
-    text: draft.replace(map(19598).CONJURE_ANY_MENTION, (raw, arg1, arg2) => {
+    text: draft.replace(map(19599).CONJURE_ANY_MENTION, (raw, arg1, arg2) => {
       let combined;
       let uri;
       if (null != arg1) {

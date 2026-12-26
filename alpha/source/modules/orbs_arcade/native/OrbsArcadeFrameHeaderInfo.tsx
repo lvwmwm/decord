@@ -1,10 +1,10 @@
-// Module ID: 20275
-// Function ID: 20276
+// Module ID: 20276
+// Function ID: 20277
 // Name: OrbsArcadeFrameHeaderInfo
 // Dependencies: [19, 17, 2174, 17631, 21, 5398, 575, 5944, 504, 9753, 5925, 10647, 2]
 // Exports: default
 
-// Module 20275 (OrbsArcadeFrameHeaderInfo)
+// Module 20276 (OrbsArcadeFrameHeaderInfo)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import ButtonConstants from "ButtonConstants" /* 5944 */;

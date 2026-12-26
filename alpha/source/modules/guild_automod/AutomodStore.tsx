@@ -1,14 +1,14 @@
-// Module ID: 20918
-// Function ID: 20919
+// Module ID: 20919
+// Function ID: 20920
 // Name: AutomodStore
-// Dependencies: [32, 5, 19, 13030, 1071, 1261, 20919, 1266, 13035, 6078, 5314, 2]
+// Dependencies: [32, 5, 19, 13030, 1071, 1261, 20920, 1266, 13035, 6078, 5314, 2]
 // Exports: getRuleCountByTriggerType, useAutomodRulesList, useAutomodRulesLoadFailed, useSyncAutomodRules, useSyncAutomodRulesEffect
 
-// Module 20918 (AutomodStore)
+// Module 20919 (AutomodStore)
 import Constants from "Constants" /* 1071 */;
 import _slicedToArray2 from "_slicedToArray" /* 5314 */;
 import Constants2 from "Constants" /* 13030 */;
-import SystemRulesUtils from "SystemRulesUtils" /* 20919 */;
+import SystemRulesUtils from "SystemRulesUtils" /* 20920 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
 import react from "react" /* 19 */;
@@ -18,7 +18,7 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require, c0, c1, c6, c7, closure_5;
 
-const f124993 = (arg0) => {
+const f125001 = (arg0) => {
   const items = [, ];
   ({ syncRules: arr[0], fetching: arr[1] } = arg0);
   return items;
@@ -252,7 +252,7 @@ export function useSyncAutomodRules(arg0) {
   let first;
   let closure_0 = arg0;
   [first, closure_1] = react.useState(false);
-  const tmp3 = _slicedToArray(withEqualityFn(f124993, _slicedToArray2.shallow), 2);
+  const tmp3 = _slicedToArray(withEqualityFn(f125001, _slicedToArray2.shallow), 2);
   const first1 = tmp3[0];
   let closure_3 = tmp5;
   const items = [first, ];
@@ -337,7 +337,7 @@ export function useSyncAutomodRulesEffect(arg0) {
   let tmp8;
   _require = arg0;
   [first, closure_1] = react.useState(false);
-  [first1, tmp5] = withEqualityFn(f124993, require("_slicedToArray").shallow);
+  [first1, tmp5] = withEqualityFn(f125001, require("_slicedToArray").shallow);
   let closure_3 = tmp5;
   let items = [first, ];
   const items1 = [arg0, tmp5, first1];

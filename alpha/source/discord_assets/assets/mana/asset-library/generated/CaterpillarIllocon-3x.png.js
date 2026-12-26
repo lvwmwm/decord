@@ -1,8 +1,8 @@
-// Module ID: 19728
-// Function ID: 19729
+// Module ID: 19729
+// Function ID: 19730
 // Dependencies: [2]
 
-// Module 19728
+// Module 19729
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("../discord_assets/assets/mana/asset-library/generated/CaterpillarIllocon-3x.png.js");

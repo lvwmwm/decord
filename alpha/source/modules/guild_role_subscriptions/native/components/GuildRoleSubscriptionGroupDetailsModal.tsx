@@ -1,10 +1,10 @@
-// Module ID: 21305
-// Function ID: 21306
+// Module ID: 21306
+// Function ID: 21307
 // Name: GuildRoleSubscriptionGroupDetailsModal
-// Dependencies: [32, 19, 17, 21306, 17827, 1071, 21, 5398, 575, 21307, 21302, 7113, 1114, 21308, 5925, 17839, 7620, 21309, 2]
+// Dependencies: [32, 19, 17, 21307, 17827, 1071, 21, 5398, 575, 21308, 21303, 7113, 1114, 21309, 5925, 17839, 7620, 21310, 2]
 // Exports: default
 
-// Module 21305 (GuildRoleSubscriptionGroupDetailsModal)
+// Module 21306 (GuildRoleSubscriptionGroupDetailsModal)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import Constants from "Constants" /* 1071 */;
@@ -13,13 +13,13 @@ import Text_Text from "Text/Text" /* 5925 */;
 import TableRowGroup from "TableRowGroup" /* 7113 */;
 import TextArea2 from "TextArea" /* 7620 */;
 import FormSeparatorDefault from "FormSeparator" /* 17839 */;
-import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 21302 */;
-import FormStylesDefault from "FormStyles" /* 21307 */;
-import FormImagePicker from "FormImagePicker" /* 21308 */;
-import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 21309 */;
+import RoleSubscriptionSettingsDisabledContext from "RoleSubscriptionSettingsDisabledContext" /* 21303 */;
+import FormStylesDefault from "FormStyles" /* 21308 */;
+import FormImagePicker from "FormImagePicker" /* 21309 */;
+import GuildRoleSubscriptionTierEditStepDefault from "GuildRoleSubscriptionTierEditStep" /* 21310 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import react from "react" /* 19 */;
-import RoleTierEditStore from "RoleTierEditStore" /* 21306 */;
+import RoleTierEditStore from "RoleTierEditStore" /* 21307 */;
 import GuildRoleSubscriptionsConstants from "GuildRoleSubscriptionsConstants" /* 17827 */;
 import Fragment from "Fragment" /* 21 */;
 import createStyles from "createStyles" /* 5398 */;

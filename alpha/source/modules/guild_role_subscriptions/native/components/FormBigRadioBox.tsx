@@ -1,10 +1,10 @@
-// Module ID: 21304
-// Function ID: 21305
+// Module ID: 21305
+// Function ID: 21306
 // Name: FormBigRadioBox
 // Dependencies: [19, 17, 21, 5398, 575, 5432, 13047, 7115, 5925, 2]
 // Exports: default
 
-// Module 21304 (FormBigRadioBox)
+// Module 21305 (FormBigRadioBox)
 import react_native from "react-native" /* 17 */;
 import nativeDefault from "native" /* 575 */;
 import react_native2 from "react-native" /* 5432 */;

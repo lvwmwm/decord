@@ -1,10 +1,10 @@
-// Module ID: 19686
-// Function ID: 19687
+// Module ID: 19687
+// Function ID: 19688
 // Name: ConjureAttachmentPills
 // Dependencies: [32, 19, 17, 21, 5398, 575, 11190, 1114, 4499, 6121, 11145, 11191, 11186, 6113, 7024, 5925, 2]
 // Exports: default
 
-// Module 19686 (ConjureAttachmentPills)
+// Module 19687 (ConjureAttachmentPills)
 import nativeDefault from "native" /* 575 */;
 import _modDef4499 from "module_4499" /* 4499 */;
 import conjureAttachmentRequests from "conjureAttachmentRequests" /* 11186 */;

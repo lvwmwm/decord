@@ -1,10 +1,10 @@
-// Module ID: 20486
-// Function ID: 20487
+// Module ID: 20487
+// Function ID: 20488
 // Name: useVoicePanelDockStatus
 // Dependencies: [32, 19, 5578, 5593, 502, 5594, 6246, 1392, 5590, 19247, 5592, 6910, 12116, 504, 1088, 572, 2]
 // Exports: default
 
-// Module 20486 (useVoicePanelDockStatus)
+// Module 20487 (useVoicePanelDockStatus)
 import DurationsDefault from "Durations" /* 1088 */;
 import CallConstants from "CallConstants" /* 5592 */;
 import SoundboardConstants from "SoundboardConstants" /* 6910 */;

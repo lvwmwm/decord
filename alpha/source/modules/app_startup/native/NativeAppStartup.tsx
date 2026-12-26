@@ -1,10 +1,10 @@
-// Module ID: 20640
-// Function ID: 20641
+// Module ID: 20641
+// Function ID: 20642
 // Name: NativeAppStartup
-// Dependencies: [32, 5, 20641, 20643, 17, 20669, 2200, 5302, 2127, 6236, 20670, 1071, 9, 3, 21475, 1383, 9973, 21476, 10, 21478, 21479, 11461, 504, 1266, 1247, 21480, 2131, 21481, 16960, 572, 21482, 9955, 1245, 21483, 21484, 13837, 510, 1259, 16620, 5294, 9249, 5355, 21485, 1249, 9174, 10170, 2201, 1154, 21486, 2128, 21488, 16817, 10030, 21505, 21506, 21507, 9247, 9968, 9956, 5545, 1194, 5399, 16833, 20360, 20361, 1098, 16618, 6235, 16840, 16854, 9288, 21508, 7189, 6237, 9956, 2]
+// Dependencies: [32, 5, 20642, 20644, 17, 20670, 2200, 5302, 2127, 6236, 20671, 1071, 9, 3, 21476, 1383, 9973, 21477, 10, 21479, 21480, 11461, 504, 1266, 1247, 21481, 2131, 21482, 16960, 572, 21483, 9955, 1245, 21484, 21485, 13837, 510, 1259, 16620, 5294, 9249, 5355, 21486, 1249, 9174, 10170, 2201, 1154, 21487, 2128, 21489, 16817, 10030, 21506, 21507, 21508, 9247, 9968, 9956, 5545, 1194, 5399, 16833, 20361, 20362, 1098, 16618, 6235, 16840, 16854, 9288, 21509, 7189, 6237, 9956, 2]
 // Exports: init, initHeadlessTask
 
-// Module 20640 (NativeAppStartup)
+// Module 20641 (NativeAppStartup)
 import LoggerDefault from "Logger" /* 3 */;
 import TTITrackerDefault from "TTITracker" /* 9 */;
 import AppStartPerformanceDefault from "AppStartPerformance" /* 10 */;
@@ -18,18 +18,18 @@ import DatabaseManagerDefault from "DatabaseManager" /* 5294 */;
 import timeRequireDefault from "timeRequire" /* 9973 */;
 import Future from "Future" /* 10170 */;
 import react_nativeDefault from "react-native" /* 16620 */;
-import DeepLinkEventMapping from "DeepLinkEventMapping" /* 21478 */;
-import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 21479 */;
+import DeepLinkEventMapping from "DeepLinkEventMapping" /* 21479 */;
+import DeepLinkProcessorDefault from "DeepLinkProcessor" /* 21480 */;
 import _slicedToArray from "_slicedToArray" /* 32 */;
 import _asyncToGenerator from "_asyncToGenerator" /* 5 */;
-import module_20641 from "module_20641" /* 20641 */;
-import superagentPatch from "superagentPatch" /* 20643 */;
+import module_20642 from "module_20642" /* 20642 */;
+import superagentPatch from "superagentPatch" /* 20644 */;
 import react_native from "react-native" /* 17 */;
-import logThirdPartyImportsDone from "logThirdPartyImportsDone" /* 20669 */;
+import logThirdPartyImportsDone from "logThirdPartyImportsDone" /* 20670 */;
 import SelectedChannelStore from "SelectedChannelStore" /* 5302 */;
 import AppStateStore from "AppStateStore" /* 2127 */;
 import AnalyticsTrackingStore from "stores/AnalyticsTrackingStore" /* 6236 */;
-import ManagerRegistry from "ManagerRegistry" /* 20670 */;
+import ManagerRegistry from "ManagerRegistry" /* 20671 */;
 import Constants from "Constants" /* 1071 */;
 import size from "module_2" /* 2 */;
 
@@ -156,7 +156,7 @@ let obj = function _getInitialURLs() {
 function sharedInit() {
   let _true;
   let closure_1;
-  const f141385 = () => closure_1_0(closure_1_3[33]);
+  const f141392 = () => closure_1_0(closure_1_3[33]);
   function handleLocalNotification(getData) {
     const tmp = c0;
     if (tmp) {
@@ -284,7 +284,7 @@ function sharedInit() {
     closure_20.log("Push notification received, the app state is " + state);
     const tmp3 = c0;
     if (tmp3) {
-      timeRequireDefault("receiveNotification", f141385).default(arg0, false, state === constants.ACTIVE);
+      timeRequireDefault("receiveNotification", f141392).default(arg0, false, state === constants.ACTIVE);
       const tmp7 = importDefault;
       if (state !== constants.ACTIVE) {
         tmp7(9).extraProperties.tapped_notification = true;
@@ -301,7 +301,7 @@ function sharedInit() {
       const item = closure_1.forEach((item) => {
         const tmp = _true;
         if (tmp) {
-          closure_1(handleLocalNotification[16])("receiveNotification", f141385).default(item, false, false);
+          closure_1(handleLocalNotification[16])("receiveNotification", f141392).default(item, false, false);
           closure_1(handleLocalNotification[12]).extraProperties.tapped_notification = true;
         } else {
           closure_1_1.push(item);

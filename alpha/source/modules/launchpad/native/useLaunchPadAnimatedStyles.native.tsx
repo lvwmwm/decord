@@ -1,10 +1,10 @@
-// Module ID: 20365
-// Function ID: 20366
+// Module ID: 20366
+// Function ID: 20367
 // Name: useLaunchPadAnimatedStyles
 // Dependencies: [12309, 1383, 5398, 19507, 13494, 1637, 1662, 5936, 2]
 // Exports: default
 
-// Module 20365 (useLaunchPadAnimatedStyles)
+// Module 20366 (useLaunchPadAnimatedStyles)
 import useSafeAreaInsetsDefault from "useSafeAreaInsets" /* 1637 */;
 import _mod1662 from "module_1662" /* 1662 */;
 import spring_spring from "spring/spring" /* 5936 */;

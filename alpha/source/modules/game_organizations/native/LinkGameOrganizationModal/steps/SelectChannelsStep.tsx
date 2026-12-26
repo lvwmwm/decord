@@ -1,21 +1,21 @@
-// Module ID: 21143
-// Function ID: 21144
+// Module ID: 21144
+// Function ID: 21145
 // Name: SelectChannelsStep
-// Dependencies: [19, 5329, 21130, 21133, 1071, 21, 6970, 5925, 6022, 1114, 2771, 5924, 575, 17086, 21144, 21147, 21146, 7135, 1509, 12783, 504, 8217, 8219, 21135, 21148, 12793, 6257, 5939, 21149, 2]
+// Dependencies: [19, 5329, 21131, 21134, 1071, 21, 6970, 5925, 6022, 1114, 2771, 5924, 575, 17086, 21145, 21148, 21147, 7135, 1509, 12783, 504, 8217, 8219, 21136, 21149, 12793, 6257, 5939, 21150, 2]
 // Exports: SelectChannelsStep
 
-// Module 21143 (SelectChannelsStep)
+// Module 21144 (SelectChannelsStep)
 import Constants from "Constants" /* 1071 */;
 import Text_Text from "Text/Text" /* 5925 */;
 import TextIcon from "TextIcon" /* 6970 */;
-import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 21133 */;
-import openLinkGameOrganizationChannelActionSheetDefault from "openLinkGameOrganizationChannelActionSheet" /* 21144 */;
-import channelLinkChoiceOptions from "channelLinkChoiceOptions" /* 21146 */;
-import getSelectableChannelsForLobbyDefault from "getSelectableChannelsForLobby" /* 21147 */;
-import canCreateNewChannelForLobbyDefault from "canCreateNewChannelForLobby" /* 21148 */;
+import LinkGameOrganizationModalConstants from "LinkGameOrganizationModalConstants" /* 21134 */;
+import openLinkGameOrganizationChannelActionSheetDefault from "openLinkGameOrganizationChannelActionSheet" /* 21145 */;
+import channelLinkChoiceOptions from "channelLinkChoiceOptions" /* 21147 */;
+import getSelectableChannelsForLobbyDefault from "getSelectableChannelsForLobby" /* 21148 */;
+import canCreateNewChannelForLobbyDefault from "canCreateNewChannelForLobby" /* 21149 */;
 import react from "react" /* 19 */;
 import GuildChannelStore from "GuildChannelStore" /* 5329 */;
-import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21130 */;
+import GameOrganizationsConstants from "GameOrganizationsConstants" /* 21131 */;
 import Fragment from "Fragment" /* 21 */;
 import size from "module_2" /* 2 */;
 

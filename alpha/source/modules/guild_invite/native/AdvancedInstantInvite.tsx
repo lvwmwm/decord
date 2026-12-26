@@ -1,10 +1,10 @@
-// Module ID: 21369
-// Function ID: 21370
+// Module ID: 21370
+// Function ID: 21371
 // Name: AdvancedInstantInvite
-// Dependencies: [19, 17, 5340, 1392, 21, 5398, 6920, 6022, 21370, 10930, 21371, 5834, 21372, 2128, 12873, 1114, 6873, 7034, 5924, 575, 7113, 7022, 7879, 1410, 8178, 2]
+// Dependencies: [19, 17, 5340, 1392, 21, 5398, 6920, 6022, 21371, 10930, 21372, 5834, 21373, 2128, 12873, 1114, 6873, 7034, 5924, 575, 7113, 7022, 7879, 1410, 8178, 2]
 // Exports: default
 
-// Module 21369 (AdvancedInstantInvite)
+// Module 21370 (AdvancedInstantInvite)
 import react_native from "react-native" /* 17 */;
 import intl13 from "intl" /* 1114 */;
 import FlagUtils from "FlagUtils" /* 1410 */;
@@ -69,7 +69,7 @@ export default function AdvancedInstantInvite(maxAge) {
   let tmp29;
   let tmp33Result;
   let tmp33Result5;
-  const f126114 = (value) => value.value === maxUses;
+  const f126122 = (value) => value.value === maxUses;
   ({ channel, guild } = maxAge);
   maxAge = maxAge.maxAge;
   const onChangeMaxAge = maxAge.onChangeMaxAge;
@@ -122,7 +122,7 @@ export default function AdvancedInstantInvite(maxAge) {
     if (tmp) {
       const obj = ActionSheetActionCreatorsDefault;
       const obj2 = { assignableRoles, selectedRoleIds: roleIds, onSave: onChangeRoleIds };
-      obj.openLazy(asyncRequire(21372, dependencyMap.paths), "SelectInviteRolesActionSheet", obj2, "stack");
+      obj.openLazy(asyncRequire(21373, dependencyMap.paths), "SelectInviteRolesActionSheet", obj2, "stack");
     }
   }, items);
   const items2 = [maxUses, maxUsesOptions, onChangeMaxUses];
@@ -156,12 +156,12 @@ export default function AdvancedInstantInvite(maxAge) {
     const obj4 = { count: memo };
     formatToPlainStringResult = intl.formatToPlainString(guild(onChangeMaxAge[15]).t["eXU3/V"], obj4);
   }
-  const found = maxAgeOptions.find(f126114);
+  const found = maxAgeOptions.find(f126122);
   let label;
   if (found != null) {
     label = found.label;
   }
-  const found1 = maxUsesOptions.find(f126114);
+  const found1 = maxUsesOptions.find(f126122);
   let label1;
   if (found1 != null) {
     label1 = found1.label;

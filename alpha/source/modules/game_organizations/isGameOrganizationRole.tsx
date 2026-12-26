@@ -1,10 +1,10 @@
-// Module ID: 21101
-// Function ID: 21102
+// Module ID: 21102
+// Function ID: 21103
 // Name: isGameOrganizationRole
 // Dependencies: [2]
 // Exports: isGameOrganizationRole, isRoleFromGameOrganization
 
-// Module 21101 (isGameOrganizationRole)
+// Module 21102 (isGameOrganizationRole)
 import size from "module_2" /* 2 */;
 
 const result = size.fileFinishedImporting("modules/game_organizations/isGameOrganizationRole.tsx");
