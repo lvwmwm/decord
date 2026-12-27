@@ -53,10 +53,10 @@ class GuildMembershipStore extends Store {
     new Set(items);
   }
   handleCacheLoaded(guilds) {
-    const f91109 = (id) => id.id;
+    const f91111 = (id) => id.id;
     guilds = guilds.guilds;
-    this.guildIds = new Set(guilds.map(f91109));
-    new Set(guilds.map(f91109));
+    this.guildIds = new Set(guilds.map(f91111));
+    new Set(guilds.map(f91111));
   }
   handleCacheLoadedLazy(guilds) {
     guilds = guilds.guilds;

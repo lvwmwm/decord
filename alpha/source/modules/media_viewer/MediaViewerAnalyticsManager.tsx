@@ -23,7 +23,7 @@ let obj2 = {
   channelType: "AnalyticEvents",
   numMediaItems: "t",
   hasMediaOptions: "code",
-  source: false,
+  source: "IFRAME_MOUNT",
   incrementableActions: fromEntries(values.map((item) => {
     const items = [item, 0];
     return items;

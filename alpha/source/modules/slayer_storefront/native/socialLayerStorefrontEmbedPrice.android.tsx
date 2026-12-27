@@ -51,7 +51,7 @@ export function useFetchSocialLayerStorefrontEmbedPrices(singleSkuIds) {
   let items = [SKUStore];
   let items1 = [singleSkuIds];
   const stateFromStoresArray = obj.useStateFromStoresArray(items, () => {
-    const f134425 = (item) => {
+    const f134432 = (item) => {
       let items1;
       const value = closure_1_5.get(item);
       let tmp2;
@@ -69,8 +69,8 @@ export function useFetchSocialLayerStorefrontEmbedPrices(singleSkuIds) {
       }
       return items1;
     };
-    let items = [...new Set(singleSkuIds.flatMap(f134425))];
-    new Set(singleSkuIds.flatMap(f134425));
+    let items = [...new Set(singleSkuIds.flatMap(f134432))];
+    new Set(singleSkuIds.flatMap(f134432));
     return items;
   }, items1);
   let tmp2 = require("get initialized");

@@ -26,10 +26,10 @@ let c13, c7, c8, closure_1, closure_2, closure_4, closure_6, constants, set, set
 let c10;
 let closure_12;
 let unpackModuleId;
-const f112244 = (type) => type.type === constants.STEAM && !type.revoked;
+const f112247 = (type) => type.type === constants.STEAM && !type.revoked;
 function getSteamConnection() {
   const accounts = ConnectedAccountsStore.getAccounts();
-  return accounts.find(f112244);
+  return accounts.find(f112247);
 }
 const AppState = react_native.AppState;
 ({ PlatformTypes: c10, RelationshipTypes: unpackModuleId, WebBrowserType: closure_12 } = Constants);
@@ -2084,7 +2084,7 @@ export default function useSteamContactSync(current) {
                       callback12();
                     } else {
                       const accounts = ConnectedAccountsStore.getAccounts();
-                      if (null != accounts.find(f112244)) {
+                      if (null != accounts.find(f112247)) {
                         callback21();
                       } else {
                         callback12();

@@ -309,7 +309,7 @@ function isMessageInviteLookupPending(inviteKey) {
 }
 function tryReserve(arg0, arg1, aborted) {
   let closure_0;
-  const f124678 = (fn) => {
+  const f124684 = (fn) => {
     inviteKey = fn;
     function abort() {
       set.delete(obj);
@@ -376,7 +376,7 @@ function tryReserve(arg0, arg1, aborted) {
             let closure_1 = aborted;
             const self3 = this;
             const self4 = this;
-            str4 = new Promise(f124678);
+            str4 = new Promise(f124684);
           } else {
             str4 = "reserved";
             if (length + tmp3.size >= tmp10) {
@@ -384,7 +384,7 @@ function tryReserve(arg0, arg1, aborted) {
               closure_1 = aborted;
               const self = this;
               const self2 = this;
-              str4 = new Promise(f124678);
+              str4 = new Promise(f124684);
             }
           }
           str3 = str4;
@@ -864,7 +864,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
   if (signal != null) {
     const listener = signal.addEventListener("abort", cancelOrphanedLookup, { once: true });
   }
-  const f124680 = () => {
+  const f124686 = () => {
     const signal = obj.signal;
     const tmp = obj;
     if (signal != null) {
@@ -890,7 +890,7 @@ export function watchMessageInvite(arg0, extraOptions, arg2, arg3) {
   retry();
   return () => {
     abortController.abort();
-    f124680();
+    f124686();
     set1.delete(retry);
     const tmp4 = 0 === set1.size && null != c3;
     if (tmp4) {

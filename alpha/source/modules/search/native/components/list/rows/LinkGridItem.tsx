@@ -30,9 +30,9 @@ let closure_4;
 let hasOwnProperty;
 let metroImportAll;
 let unpackModuleId;
-const f122334 = (type) => {
+const f122340 = (type) => {
   if (Array.isArray(type)) {
-    const item = type.forEach(f122334);
+    const item = type.forEach(f122340);
   } else {
     if ("link" !== type.type) {
       if ("channelMention" !== type.type) {
@@ -42,7 +42,7 @@ const f122334 = (type) => {
           closure_1 = tmp2;
           const _Array = Array;
           if (Array.isArray(content)) {
-            const item1 = content.forEach(f122334);
+            const item1 = content.forEach(f122340);
           } else {
             if ("link" !== content.type) {
               if ("channelMention" !== content.type) {
@@ -67,7 +67,7 @@ const f122334 = (type) => {
       closure_1 = tmp2;
       const _Array2 = Array;
       if (Array.isArray(type)) {
-        const item2 = type.forEach(f122334);
+        const item2 = type.forEach(f122340);
       } else {
         if ("link" !== type.type) {
           if ("channelMention" !== type.type) {
@@ -90,7 +90,7 @@ function getLinkNodeAtIndex(content, diff, fn) {
   let closure_0 = diff;
   let closure_1 = fn;
   if (Array.isArray(content)) {
-    const item = content.forEach(f122334);
+    const item = content.forEach(f122340);
   } else {
     if ("link" !== content.type) {
       if ("channelMention" !== content.type) {
@@ -143,7 +143,7 @@ function LinkParsedGridItem(author) {
     let closure_0 = linkIndex;
     let closure_1 = closure_11;
     if (Array.isArray(type)) {
-      let item = type.forEach(f122334);
+      let item = type.forEach(f122340);
     } else {
       if ("link" !== type.type) {
         if ("channelMention" !== type.type) {
@@ -153,7 +153,7 @@ function LinkParsedGridItem(author) {
             closure_1 = tmp2;
             let _Array = Array;
             if (Array.isArray(content)) {
-              let item1 = content.forEach(f122334);
+              let item1 = content.forEach(f122340);
             } else {
               if ("link" !== content.type) {
                 if ("channelMention" !== content.type) {
@@ -178,7 +178,7 @@ function LinkParsedGridItem(author) {
         closure_1 = tmp2;
         let _Array2 = Array;
         if (Array.isArray(type)) {
-          let item2 = type.forEach(f122334);
+          let item2 = type.forEach(f122340);
         } else {
           if ("link" !== type.type) {
             if ("channelMention" !== type.type) {

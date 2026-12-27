@@ -102,7 +102,7 @@ function StageAudienceActionSheetContent(channel) {
   const memo = react.useMemo(() => {
     let intl;
     let intl2;
-    let obj3;
+    let obj2;
     let obj4;
     const items = [];
     const tmp = items;
@@ -110,21 +110,21 @@ function StageAudienceActionSheetContent(channel) {
       items.push({ type: "toggle" });
     }
     if (sortedRequestToSpeakParticipants.length > 0) {
-      const push2 = items.push;
-      const obj2 = { type: "header", label: intl2.formatToPlainString(canToggleRequestToSpeak(throttledStageAudience[10]).t["5z7q5a"], obj3) };
-      intl2 = canToggleRequestToSpeak(throttledStageAudience[10]).intl;
-      obj3 = { numHands: sortedRequestToSpeakParticipants.length };
-      push2(obj2);
+      let obj = { type: "header", label: intl.formatToPlainString(canToggleRequestToSpeak(throttledStageAudience[10]).t["5z7q5a"], obj2) };
+      const push = items.push;
+      intl = canToggleRequestToSpeak(throttledStageAudience[10]).intl;
+      obj2 = { numHands: sortedRequestToSpeakParticipants.length };
+      push(obj);
       const item = arr2.forEach((participant, index) => {
         const obj = { type: "request", participant, start: 0 === index, end: index === sortedRequestToSpeakParticipants.length - 1 };
         return items.push(obj);
       });
     }
-    let obj = { type: "header", label: intl.formatToPlainString(canToggleRequestToSpeak(throttledStageAudience[10]).t.vUrsZ9, obj4) };
-    const push = items.push;
-    intl = canToggleRequestToSpeak(throttledStageAudience[10]).intl;
+    const push2 = items.push;
+    const obj3 = { type: "header", label: intl2.formatToPlainString(canToggleRequestToSpeak(throttledStageAudience[10]).t.vUrsZ9, obj4) };
+    intl2 = canToggleRequestToSpeak(throttledStageAudience[10]).intl;
     obj4 = { audienceSize: throttledStageAudience.length };
-    push(obj);
+    push2(obj3);
     const arr3 = throttledStageAudience;
     if (0 === throttledStageAudience.length) {
       items.push({ type: "empty" });

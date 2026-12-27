@@ -24,7 +24,7 @@ function isStillCurrentUser(arg0) {
   return id === arg0;
 }
 function getConsentSession() {
-  const f124738 = (arg0) => {
+  const f124744 = (arg0) => {
     let closure_1_1 = arg0;
   };
   const currentUser = UserStore.getCurrentUser();
@@ -65,11 +65,11 @@ function getConsentSession() {
         reinstatement: null,
         settled: false,
         cancelled: false,
-        cancellation: new Promise(f124738),
+        cancellation: new Promise(f124744),
         cancel
       };
       _null = obj;
-      const promise2 = new Promise(f124738);
+      const promise2 = new Promise(f124744);
       const obj3 = AppStoreAgeSignalReport;
       let result = obj3.isAppStoreAgeSignalLaunchPending();
       const tmp18 = require;

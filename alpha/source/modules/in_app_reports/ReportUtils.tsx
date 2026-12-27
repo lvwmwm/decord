@@ -342,7 +342,7 @@ function genSubmitData(version, name, arr, email_token) {
   if (str == null) {
     str = "en";
   }
-  let obj2 = { channel_id: "t", message_id: "code", stage_instance_id: "__packager_asset", guild_id: "Button", guild_scheduled_event_id: "_desired", user_id: "paths", email_token: "Reflect", application_id: "has", entrypoint: "uri", widget_id: "code" };
+  let obj2 = { channel_id: "t", message_id: "code", stage_instance_id: "Text", guild_id: "Button", guild_scheduled_event_id: "_desired", user_id: "paths", email_token: "Reflect", application_id: "has", entrypoint: "uri", widget_id: "code" };
   const tmp = require;
   let tmp2 = dependencyMap;
   if (name.name !== MenuTypes.ReportNames.MESSAGE) {

@@ -431,7 +431,7 @@ export function chatInputHandleSendText(text) {
               body: checkResult.body,
               confirmText: intl2.string(intl4.t.KJnHq3),
               onConfirm() {
-                          obj = { text: require, parsedMessage, tts: "backgroundColor", source: 0.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006091834534440252, params };
+                          obj = { text: require, parsedMessage, tts: "backgroundColor", source: "<string:16777555>", params };
                           chatInputSendMessage(obj);
                         },
               cancelText: intl3.string(intl4.t.fsBWmS)
@@ -462,7 +462,7 @@ export function chatInputHandleSendText(text) {
             obj5.openLazy(tmp20(2128)(12936, tmp21.paths), "add-media-to-original-forum-post", obj4);
           }
         }
-        const obj6 = { text, parsedMessage: tmp2, tts: "backgroundColor", source: "t", params };
+        const obj6 = { text, parsedMessage: tmp2, tts: "backgroundColor", source: 1929445377, params };
         chatInputSendMessage(obj6);
       }
     }

@@ -568,7 +568,7 @@ export function useCommand(arg0, commandId) {
         }
       }
     }
-    return { command: "t", application: "formatToPlainString" };
+    return { command: "layout", application: "fileBytes" };
   }, items);
 }
 export { useCommandsForApplication };

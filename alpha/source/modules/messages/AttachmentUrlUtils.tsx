@@ -17,7 +17,7 @@ import size from "module_2" /* 2 */;
 
 let hostname;
 
-const f98083 = (arr) => {
+const f98085 = (arr) => {
   hostname = hostname.hostname;
   let flag = true;
   if (hostname !== arr) {
@@ -45,14 +45,14 @@ const f98083 = (arr) => {
   }
   return flag;
 };
-const f98084 = (item) => {
+const f98086 = (item) => {
   pathname = pathname.pathname;
   return pathname.startsWith(item);
 };
 function isRefreshableAttachmentUrl(toURLSafeResult) {
   let closure_0 = toURLSafeResult;
-  let tmp2 = closure_7.some(f98083) || false;
-  closure_7.some(f98083) || false;
+  let tmp2 = closure_7.some(f98085) || false;
+  closure_7.some(f98085) || false;
   if (tmp2) {
     let pathname = toURLSafeResult.pathname;
     let tmp4 = !pathname.startsWith("/external/");
@@ -64,9 +64,9 @@ function isRefreshableAttachmentUrl(toURLSafeResult) {
         const _Array = Array;
         closure_0 = toURLSafeResult;
         const arr = Array.from(ATTACHMENT_PATH_PREFIXES);
-        const someResult = arr.some(f98084);
-        hasItem = (obj.some(f98083) || false) && someResult;
-        (closure_7.some(f98083) || false) && someResult;
+        const someResult = arr.some(f98086);
+        hasItem = (obj.some(f98085) || false) && someResult;
+        (closure_7.some(f98085) || false) && someResult;
       }
       tmp4 = hasItem;
     }
@@ -224,8 +224,8 @@ items[1] = substr;
 function isAttachmentPathUrl(toURLSafeResult) {
   let closure_0 = toURLSafeResult;
   const arr = Array.from(ATTACHMENT_PATH_PREFIXES);
-  const someResult = arr.some(f98084);
-  const tmp2 = (closure_7.some(f98083) || false) && someResult;
+  const someResult = arr.some(f98086);
+  const tmp2 = (closure_7.some(f98085) || false) && someResult;
   return tmp2;
 }
 function getSignedAttachmentExpiration(searchParams) {

@@ -740,7 +740,7 @@ const memoResult = react.memo(function VoicePanelDockStatusDisplay() {
   let tmp13;
   let tmp14;
   let tmp19;
-  const f120025 = () => {
+  const f120028 = () => {
     let items;
     if ("channel" === obj6.kind) {
       items = [];
@@ -839,8 +839,8 @@ const memoResult = react.memo(function VoicePanelDockStatusDisplay() {
   }
   const tmp15 = first(obj.useState(() => ({ status: obj6, enter: null })), 2);
   first = tmp15[0];
-  [arr7, tmp19] = first(obj.useState(f120025), 2);
-  first(obj.useState(f120025), 2);
+  [arr7, tmp19] = first(obj.useState(f120028), 2);
+  first(obj.useState(f120028), 2);
   const tmp20 = first(obj.useState(() => {
     map = new Map();
     return map;

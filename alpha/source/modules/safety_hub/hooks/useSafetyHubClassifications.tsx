@@ -16,8 +16,8 @@ import size from "module_2" /* 2 */;
 const require = globalThis.__r;
 let _require;
 
-const f107262 = () => classifications.getClassifications();
-const f107263 = (id, id2) => {
+const f107265 = () => classifications.getClassifications();
+const f107266 = (id, id2) => {
   const obj = SnowflakeUtilsDefault;
   const extractTimestampResult = obj.extractTimestamp(id2.id);
   const obj2 = SnowflakeUtilsDefault;
@@ -29,8 +29,8 @@ const result = size.fileFinishedImporting("modules/safety_hub/hooks/useSafetyHub
 export function useSafetyHubClassifications() {
   const items = [SafetyHubStore];
   const obj = get_initialized;
-  const stateFromStoresArray = obj.useStateFromStoresArray(items, f107262);
-  return stateFromStoresArray.sort(f107263);
+  const stateFromStoresArray = obj.useStateFromStoresArray(items, f107265);
+  return stateFromStoresArray.sort(f107266);
 }
 export function useSafetyHubClassification(stateFromStores) {
   let USER;
@@ -107,8 +107,8 @@ export function useSafetyHubClassification(stateFromStores) {
 export function useActiveSafetyHubClassifications() {
   const items = [SafetyHubStore];
   const obj = get_initialized;
-  const stateFromStoresArray = obj.useStateFromStoresArray(items, f107262);
-  const sorted = stateFromStoresArray.sort(f107263);
+  const stateFromStoresArray = obj.useStateFromStoresArray(items, f107265);
+  const sorted = stateFromStoresArray.sort(f107266);
   let date = new Date();
   return sorted.filter((max_expiration_time) => {
     date = new Date(max_expiration_time.max_expiration_time);
@@ -119,8 +119,8 @@ export function useExpiredSafetyHubClassifications() {
   let classifications;
   let obj = get_initialized;
   const items = [SafetyHubStore];
-  const stateFromStoresArray = obj.useStateFromStoresArray(items, f107262);
-  const sorted = stateFromStoresArray.sort(f107263);
+  const stateFromStoresArray = obj.useStateFromStoresArray(items, f107265);
+  const sorted = stateFromStoresArray.sort(f107266);
   let date = new Date();
   return sorted.filter((max_expiration_time) => {
     date = new Date(max_expiration_time.max_expiration_time);

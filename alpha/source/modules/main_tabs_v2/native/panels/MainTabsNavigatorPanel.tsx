@@ -76,7 +76,7 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
   let tmp77;
   let tmp78;
   let type1;
-  const f139061 = () => first4;
+  const f139068 = () => first4;
   let flag = showHeaderGradient.showHeaderGradient;
   if (flag === undefined) {
     flag = true;
@@ -191,9 +191,9 @@ const memoResult = react.memo(function MainTabsNavigatorPanel(showHeaderGradient
     const obj = navigation(drawerWidth[9]);
     return obj.isActiveTabsGuilds(navigation.getState());
   });
-  [tmp25, c3] = obj3.useState(f139061);
+  [tmp25, c3] = obj3.useState(f139068);
   const items3 = [navigation];
-  _slicedToArray(obj3.useState(f139061), 2);
+  _slicedToArray(obj3.useState(f139068), 2);
   const effect1 = obj3.useEffect(() => {
     let addListenerResult1;
     let state;

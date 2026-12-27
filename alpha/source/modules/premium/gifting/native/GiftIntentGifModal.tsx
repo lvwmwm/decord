@@ -264,7 +264,7 @@ const result = size.fileFinishedImporting("modules/premium/gifting/native/GiftIn
 
 export default function GiftIntentGifModal(arg0) {
   let onDismiss;
-  const f106841 = () => {
+  const f106844 = () => {
     let channelId;
     let giftIntentType;
     let intl;
@@ -293,7 +293,7 @@ export default function GiftIntentGifModal(arg0) {
       onDismiss();
     }
   }, items);
-  obj = { initialRouteName: constants.GIFT_INTENT_GIF, screens: require("react")(f106841) };
-  require("react")(f106841);
+  obj = { initialRouteName: constants.GIFT_INTENT_GIF, screens: require("react")(f106844) };
+  require("react")(f106844);
   return closure_10(require("Navigator").Navigator, obj);
 };

@@ -2031,8 +2031,7 @@ const memoResult = react.memo(function VoicePanelCard(cleanUp) {
       tmp41 = isSelf;
     }
   }
-  const obj13 = { isRinging: tmp9, avatarURI: "Array", avatarDecoration: "color", layout: callback, layoutPhysics: memo, channelId };
-  tmp40 = isSelf(closure_42, obj13);
+  tmp40 = isSelf(closure_42, { isRinging: tmp9, avatarURI: "Array", avatarDecoration: "code", layout: callback, layoutPhysics: memo, channelId });
   tmp41 = isSelf;
 });
 size = size_mod;

@@ -1266,7 +1266,7 @@ function createMessageContent(message) {
       }
       applicationIconSource = author.getAvatarSource(undefined);
     }
-    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: "\uFEFF", hasBailedAst: "\u2022" };
+    parseMessageMarkupResult = { content: "String", hasSpoilerEmbeds: "installation", hasBailedAst: "2026-11-apex-launch-latch" };
   }
 }
 const processColor = react_native.processColor;

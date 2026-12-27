@@ -40,9 +40,9 @@ export default function QuestHomeSetting() {
   let tmp4;
   let tmp6;
   let tmp7;
-  const f115855 = (item) => closure_1_7(item);
-  const f115856 = (item) => null != item;
-  const f115857 = () => {
+  const f115858 = (item) => closure_1_7(item);
+  const f115859 = (item) => null != item;
+  const f115860 = () => {
     let SUGGESTED = QuestHomeNavigationStore.getField("sort");
     if (null == SUGGESTED) {
       SUGGESTED = constants.SUGGESTED;
@@ -52,15 +52,15 @@ export default function QuestHomeSetting() {
     }
     return SUGGESTED;
   };
-  const f115858 = () => {
+  const f115861 = () => {
     let found;
     const str = QuestHomeNavigationStore.getField("filter");
     if (null == str) {
       found = closure_1_10;
     } else {
       const parts = str.split(",");
-      const mapped = parts.map(f115855);
-      found = mapped.filter(f115856);
+      const mapped = parts.map(f115858);
+      found = mapped.filter(f115859);
       if (found.length <= 0) {
         found = closure_1_10;
       }
@@ -68,12 +68,12 @@ export default function QuestHomeSetting() {
     return found;
   };
   let tmp = closure_9();
-  [tmp3, tmp4] = _slicedToArray(react.useState(f115857), 2);
+  [tmp3, tmp4] = _slicedToArray(react.useState(f115860), 2);
   require = tmp4;
-  const tmp2 = _slicedToArray(react.useState(f115857), 2);
-  [tmp6, tmp7] = _slicedToArray(react.useState(f115858), 2);
+  const tmp2 = _slicedToArray(react.useState(f115860), 2);
+  [tmp6, tmp7] = _slicedToArray(react.useState(f115861), 2);
   importDefault = tmp7;
-  const tmp5 = _slicedToArray(react.useState(f115858), 2);
+  const tmp5 = _slicedToArray(react.useState(f115861), 2);
   const effect = react.useEffect(() => {
     const obj = { equalityFn: _slicedToArray2.shallow, fireImmediately: true };
     return QuestHomeNavigationStore.subscribe((self) => ({ sort: self.sort, filter: self.filter }), (self, self2) => {
@@ -95,8 +95,8 @@ export default function QuestHomeSetting() {
           found = closure_2_10;
         } else {
           const parts = str.split(",");
-          const mapped = parts.map(f115855);
-          found = mapped.filter(f115856);
+          const mapped = parts.map(f115858);
+          found = mapped.filter(f115859);
           if (found.length <= 0) {
             found = closure_2_10;
           }
